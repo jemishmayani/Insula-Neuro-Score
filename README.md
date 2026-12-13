@@ -4,7 +4,7 @@ Offline-first clinical calculation and reference app for Neurology, Neurosurgery
 
 > Not a diagnostic or treatment tool. The app calculates validated scores, explains them, and shows their limitations.
 
-## Status: v0.12.1. **Not clinically ready**
+## Status: v0.13.0. **Not clinically ready**
 
 87 scores and grades are implemented. Each was checked against its cited sources before implementation and is pending independent clinician review. Unresolved issues are listed in the [medical content audit](docs/MEDICAL-CONTENT-AUDIT.md).
 
@@ -39,6 +39,10 @@ Only implemented scores appear in the app.
 
 **Planned** (IDs reserved, not implemented): Helsinki CT, Stockholm CT, IMPACT, CRASH, SCIM III, WISCI II, RPA, Evans Index, FOHR.
 
+## Consent guide
+
+A **Consent** tab (v0.13) for residents taking consent for neurosurgical procedures: 10 sub-specialties, 43 procedures. Each procedure shows what to explain (purpose, the operation in simple words), the complications in **English, Hindi, Marathi or Gujarati**, procedure-specific points, a "Don't forget" checklist, and **How to put this on paper**: the full sentence pattern in the chosen language, with placeholders, signature block and Copy text. Content: `content_src/consent/` → `app/assets/content/consent.json`. Languages come from a registry, so adding one is a content change. All non-English wording needs review by native-speaking clinicians; it is a teaching aid, not a consent form. See [docs/CONSENT.md](docs/CONSENT.md).
+
 ## Principles
 
 - Calculates, explains and shows limitations. It never turns a threshold into a treatment instruction.
@@ -47,7 +51,7 @@ Only implemented scores appear in the app.
 
 ## Documentation
 
-[Architecture](docs/ARCHITECTURE.md) · [Score model](docs/SCORE-MODEL.md) · [Content audit](docs/CONTENT-AUDIT.md) · [Calculation audit](docs/CALCULATION-AUDIT.md) · [Medical content audit](docs/MEDICAL-CONTENT-AUDIT.md) · [Performance](docs/PERFORMANCE.md) · v0.10 notes: [docs/V0.10.md](docs/V0.10.md) · Phase reports: [1](docs/PHASE-1.md) [2](docs/PHASE-2.md) [3](docs/PHASE-3.md) [4](docs/PHASE-4.md) [5](docs/PHASE-5.md) [6](docs/PHASE-6.md) [7](docs/PHASE-7.md) [8](docs/PHASE-8.md)
+[Architecture](docs/ARCHITECTURE.md) · [Score model](docs/SCORE-MODEL.md) · [Content audit](docs/CONTENT-AUDIT.md) · [Calculation audit](docs/CALCULATION-AUDIT.md) · [Medical content audit](docs/MEDICAL-CONTENT-AUDIT.md) · [Performance](docs/PERFORMANCE.md) · [Consent guide](docs/CONSENT.md) · v0.10 notes: [docs/V0.10.md](docs/V0.10.md) · Phase reports: [1](docs/PHASE-1.md) [2](docs/PHASE-2.md) [3](docs/PHASE-3.md) [4](docs/PHASE-4.md) [5](docs/PHASE-5.md) [6](docs/PHASE-6.md) [7](docs/PHASE-7.md) [8](docs/PHASE-8.md)
 
 ## Repository layout
 
@@ -87,6 +91,7 @@ apt-get install android-sdk-platform-23 aapt apksigner zipalign dalvik-exchange 
 pip install playwright && playwright install chromium
 
 python3 content_src/build_scores.py      # score JSON from source
+python3 content_src/consent/build_consent.py  # consent guide JSON (fails on missing language strings or names from the drafts)
 python3 tools/consistency_check.py       # catalogue, JSON, links, fixtures and audit evidence agree
 node --test tests/engine/*.test.js      # engine unit + fixture tests
 python3 tests/calculator.test.py        # calculator UI tests
@@ -95,6 +100,7 @@ python3 tests/home.test.py              # personalization + performance
 python3 tests/library.test.py           # every calculator and guide in the UI
 python3 tests/guide.test.py             # guide structure, navigation, all related links, search
 python3 tests/journey.test.py           # full user journey (phone + tablet), errors, reduced motion
+python3 tests/consent.test.py           # consent guide: every procedure in every language, paper pattern, search
 python3 tests/perf.test.py              # performance under 4x CPU throttle
 python3 tests/audit.py                  # 585-render responsiveness/accessibility/contrast audit
 node tools/calc_audit.js                # calculation audit (all combinations)

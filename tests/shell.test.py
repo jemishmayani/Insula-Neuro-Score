@@ -66,7 +66,7 @@ async def main():
             check("home sections in v0.11 order (priority groups first)", order == ["home-priorityGroups", "home-favorites", "home-favoriteGuides", "home-recentCalc", "home-recentGuide", "home-priorityScores"], str(order))
             check("empty favourites shows EmptyState", await pg.locator("#home-favorites .empty-state").count() == 1)
             check("settings in top-right app bar", await pg.locator(".appbar a[aria-label=Settings]").count() == 1)
-            check("bottom nav has Home|Calculate|Guide", [t.strip() for t in await pg.locator(".bottomnav a").all_inner_texts()] == ["Home", "Calculate", "Guide"])
+            check("bottom nav has Home|Calculate|Guide|Consent", [t.strip() for t in await pg.locator(".bottomnav a").all_inner_texts()] == ["Home", "Calculate", "Guide", "Consent"])
 
             # search
             await pg.fill("#search", "spastic"); await pg.wait_for_timeout(50)

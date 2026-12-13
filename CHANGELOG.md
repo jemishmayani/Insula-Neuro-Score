@@ -3,6 +3,28 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.13.0] - 2026-12-13
+Consent guide: what to explain and how to write it, for 43 neurosurgical procedures in English, Hindi, Marathi and Gujarati.
+
+### Added
+- **Consent tab** (fourth tab): 10 sub-specialties (Neurotrauma, Neuro-oncology, Skull base & pituitary, Neurovascular, CSF & hydrocephalus, Spine, Functional & pain, Peripheral nerve & biopsy, Neurocritical care, General templates). Tap one to see its procedures.
+- **Procedure page:**
+  - Language picker (English · हिन्दी · मराठी · ગુજરાતી), remembered on the device.
+  - What to explain: purpose and a plain-language description.
+  - Complications in the chosen language with English underneath. Procedure-specific complications come first, then those common to most operations. Common / Uncommon / Rare bands are shown where the reference form gives them.
+  - Points for this procedure.
+  - A "Don't forget" checklist.
+  - **How to put this on paper:** the complete sentence pattern in the chosen language, with highlighted placeholders, the full risk list, procedure-specific sentences and a signature block, plus Copy text.
+- **Before you take consent:** who consents, what to explain, what to record and what not to write. Based on Samira Kohli v. Dr Prabha Manchanda (Supreme Court of India, 2008).
+- Search across procedures by name, alias or sub-specialty. Consent can be the startup screen.
+- Extensible language registry: adding a language is a content change. The build refuses missing strings and any patient or doctor name from the source drafts.
+- `tests/consent.test.py`: every procedure in every language, the paper pattern, copy, search, navigation and persistence. Consent screens were added to the accessibility audit.
+
+### Notes
+- Built from the department's consent drafts and 31 reference hospital consent forms. The sentence pattern is rewritten, not copied from the drafts. Liability-waiver and "no complaints" sentences are left out. Unsourced percentages are not shown. See docs/CONSENT.md.
+- All Hindi, Marathi and Gujarati wording needs review by native-speaking clinicians before use with patients. It is a teaching aid, not a consent form.
+- Two untitled drafts were not built: their procedure names are needed.
+
 ## [0.12.1] - 2026-10-13
 Result screen polish: aligned scale meters and collapsible sections.
 

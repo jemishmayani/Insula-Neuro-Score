@@ -22,7 +22,8 @@
       priorityScores: [],       // user-selected scores promoted to Home
       priorityGroups: ["quick-exam", "neurotrauma", "vascular"],   // groups promoted to Home; defaults = catalog.defaultPriorityGroups
       hiddenGroups: [], groupOrder: [],
-      homeSections: HOME_SECTIONS.map(function (id) { return { id: id, visible: true }; })
+      homeSections: HOME_SECTIONS.map(function (id) { return { id: id, visible: true }; }),
+      consentLang: "en"         // language for consent wording (a code from content/consent.json)
     };
   }
 
@@ -44,7 +45,8 @@
     if (!raw || typeof raw !== "object") return s;
     if (["system", "light", "dark"].indexOf(raw.theme) >= 0) s.theme = raw.theme;
     s.highContrast = raw.highContrast === true;
-    if (["home", "calculate", "guide"].indexOf(raw.startup) >= 0) s.startup = raw.startup;
+    if (["home", "calculate", "guide", "consent"].indexOf(raw.startup) >= 0) s.startup = raw.startup;
+    if (typeof raw.consentLang === "string" && /^[a-z]{2,3}$/.test(raw.consentLang)) s.consentLang = raw.consentLang;
     ["favorites", "favoriteGuides", "priorityScores", "priorityGroups", "hiddenGroups", "groupOrder"].forEach(function (k) { if (isStrArr(raw[k])) s[k] = uniq(raw[k]); });
     s.recentCalc = recents(raw.recentCalc); s.recentGuide = recents(raw.recentGuide);
     if (Array.isArray(raw.homeSections)) {

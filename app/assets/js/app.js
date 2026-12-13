@@ -35,7 +35,8 @@
   var TABS = [
     { id: "home", label: "Home", icon: "home", href: "#/home" },
     { id: "calculate", label: "Calculate", icon: "calculate", href: "#/calculate" },
-    { id: "guide", label: "Guide", icon: "guide", href: "#/guide" }
+    { id: "guide", label: "Guide", icon: "guide", href: "#/guide" },
+    { id: "consent", label: "Consent", icon: "consent", href: "#/consent" }
   ];
   var GUIDE_SECTIONS = [["overview", "Overview"], ["purpose", "Purpose"], ["population", "Intended population"], ["when", "When to use"], ["calculation", "Calculation"],
     ["interpretation", "Interpretation"], ["context", "Clinical context"], ["limitations", "Limitations"], ["confounders", "Confounders"], ["mistakes", "Common mistakes"],
@@ -136,6 +137,10 @@
       if (r.kind === "c") return "#/" + r.tab;
     }
     if (r.tab === "settings" && r.kind) return "#/settings";
+    if (r.tab === "consent" && r.kind) {
+      var cd = window.Consent.data(), cp = r.kind === "p" && cd && cd.byId[r.id];
+      return cp ? "#/consent/c/" + cp.specialty : "#/consent";
+    }
     var top = r.tab === "settings" ? null : "#/" + r.tab;
     if (r.tab === "settings" || top !== startHash()) return startHash();
     return null;
@@ -194,6 +199,7 @@
     if (r.tab === "settings" && !r.kind) return settingsScreen();
     if (r.tab === "settings" && r.kind === "pick") return pickerScreen(r.id);
     if (r.tab === "settings" && r.kind === "gallery") return galleryScreen();
+    if (r.tab === "consent") return consentScreen(r);
     notFound("This page does not exist.");
   }
   function notFound(msg) {
@@ -395,6 +401,31 @@
       '<div class="section guide-nav bottom" data-block="guide-nav-bottom">' + UI.PrimaryButton({ label: "Calculate this score", icon: "calculate", href: "#/calculate/s/" + s.id, replace: true, block: true }) + "</div>";
   }
 
+  /* ---------------- CONSENT ---------------- */
+  function consentScreen(r) {
+    var C = window.Consent, data = C.data();
+    if (!data) {
+      paint(frame({ title: "Consent", tab: "consent", back: !!r.kind, body: UI.LoadingState({ message: "Loading consent guide…", rows: 3 }) }), { title: "Consent" });
+      var at = location.hash;
+      C.load(loadJSON).then(function () { if (location.hash === at) consentScreen(parse()); }).catch(function (e) {
+        if (location.hash !== at) return;
+        paint(frame({ title: "Consent", tab: "consent", back: !!r.kind, body: UI.ErrorState({ title: "Consent guide could not be loaded", message: e.message, action: UI.PrimaryButton({ label: "Try again", icon: "reset", href: "#/consent" }) }) }), { title: "Consent" });
+      });
+      return;
+    }
+    if (!r.kind) return paint(frame({ title: "Consent", tab: "consent", body: C.rootBody(Store), wide: true }), { title: "Consent" });
+    if (r.kind === "checklist") return paint(frame({ title: "Before you take consent", tab: "consent", back: true, body: C.checklistBody() }), { title: "Consent checklist" });
+    if (r.kind === "c") {
+      var sp = data.specById[r.id]; if (!sp) return notFound("This sub-specialty does not exist.");
+      return paint(frame({ title: sp.name, tab: "consent", back: true, body: C.specialtyBody(sp) }), { title: sp.name });
+    }
+    if (r.kind === "p") {
+      var p = data.byId[r.id]; if (!p) return notFound("This procedure is not in the consent guide.");
+      return paint(frame({ title: "Consent", tab: "consent", back: true, body: C.procedureBody(p, Store) }), { title: p.name });
+    }
+    notFound("This page does not exist.");
+  }
+
   /* ---------------- SETTINGS ---------------- */
   function reorderRow(o) {
     var b = '<div class="reorder-row' + (o.hidden ? " is-hidden" : "") + (o.moved ? " is-moved" : "") + '"><span class="text"><span class="label">' + esc(o.label) + "</span>" + (o.desc ? '<span class="desc">' + esc(o.desc) + "</span>" : "") + "</span>" +
@@ -416,7 +447,7 @@
     var appearance = UI.Segmented({ label: "Appearance", act: "set-pref", key: "theme", value: st.theme, options: [{ value: "system", label: "System" }, { value: "light", label: "Light" }, { value: "dark", label: "Dark" }] }) +
       '<ul class="settings-list" style="margin-top:var(--space-3)"><li>' + UI.Toggle({ id: "hc", label: "High contrast", description: "Stronger borders and text", checked: st.highContrast, act: "toggle-contrast" }) + "</li></ul>" +
       '<p class="lede" style="margin-top:var(--space-2)">Text size follows your device font size setting.</p>';
-    var startup = UI.Segmented({ label: "Startup screen", act: "set-pref", key: "startup", value: st.startup, options: [{ value: "home", label: "Home" }, { value: "calculate", label: "Calculate" }, { value: "guide", label: "Guide" }] });
+    var startup = UI.Segmented({ label: "Startup screen", act: "set-pref", key: "startup", value: st.startup, options: [{ value: "home", label: "Home" }, { value: "calculate", label: "Calculate" }, { value: "guide", label: "Guide" }, { value: "consent", label: "Consent" }] });
     var homeLayout = '<ul class="settings-list">' + st.homeSections.map(function (h, i) {
       return reorderRow({ key: "homeSections", id: h.id, index: i, count: st.homeSections.length, label: HOME_SECTION_META[h.id].title, hidden: !h.visible,
         visibility: h.visible, visibilityAct: "toggle-section", moved: lastMoved && lastMoved.key === "homeSections" && lastMoved.index === i });
@@ -451,7 +482,7 @@
       UI.Section({ id: "s-data", title: "Data on this device", body: '<div class="btn-row">' +
         UI.SecondaryButton({ label: "Reset all settings", icon: "reset", act: "reset-all" }) + "</div>" +
         (Store.storageAvailable() ? "" : '<div style="margin-top:var(--space-3)">' + UI.WarningBanner({ title: "Settings cannot be saved", message: "Device storage is unavailable. Changes will last only until the app closes." }) + "</div>") }) +
-      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.12.1 (87 scores &amp; grades)</p>' +
+      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.13.0 (87 scores &amp; grades · consent guide for 43 procedures)</p>' +
         '<p class="lede">A clinical calculation tool and reference guide. It does not diagnose and does not make treatment decisions. Works fully offline; preferences are stored only on this device. No patient data is collected or stored.</p>' +
         UI.SecondaryButton({ label: "Design system", icon: "eye", href: "#/settings/gallery", block: true }) + "</div>" });
     paint(frame({ title: "Settings", tab: "", back: true, noSettings: true, body: body }), { title: "Settings", focusMain: false });
@@ -519,7 +550,7 @@
     var act = b.getAttribute("data-act"), d = b.dataset;
     switch (act) {
       case "back": if (!window.handleBack()) replaceTo(startHash()); break;
-      case "clear-search": var inp = document.getElementById(d.for); inp.value = ""; renderSearch(""); inp.focus(); break;
+      case "clear-search": var inp = document.getElementById(d.for); inp.value = ""; if (d.for === "consent-search") window.Consent.renderSearch(""); else renderSearch(""); inp.focus(); break;
       case "toggle-favorite": {
         var key = d.key || "favorites", on = Store.get()[key].indexOf(d.id) < 0, noun = key === "favoriteGuides" ? "favorite guides" : "favorite scores";
         Store.toggleIn(key, d.id);
@@ -578,6 +609,17 @@
         Store.toggleIn("hiddenGroups", d.id); categoryScreen(route.tab, d.id);
         toast(hiding ? cname + " hidden from lists" : cname + " shown in lists", hiding ? { label: "Undo", run: function () { Store.toggleIn("hiddenGroups", d.id); categoryScreen(route.tab, d.id); } } : null); break;
       }
+      case "consent-lang": {
+        Store.update(function (x) { x.consentLang = d.value; return x; });
+        var yy = window.scrollY; consentScreen(route); window.scrollTo(0, yy);
+        var nb = document.querySelector('[data-act="consent-lang"][data-value="' + d.value + '"]'); if (nb) nb.focus({ preventScroll: true });
+        announce("Language: " + window.Consent.langOf(d.value).name); break;
+      }
+      case "consent-copy": {
+        var cp2 = window.Consent.data().byId[d.id], txt = window.Consent.paperText(cp2, Store.get().consentLang || "en");
+        try { if (Android && Android.copy) Android.copy(txt); else navigator.clipboard.writeText(txt); toast("Consent text copied"); } catch (e) { toast("Copy failed"); }
+        break;
+      }
       case "reset-all":
         if (window.confirm("Reset appearance, startup screen, favourites, priority items, groups and Home layout to defaults?")) { Store.reset(); applyTheme(); settingsScreen(); toast("Settings reset"); }
         break;
@@ -596,7 +638,10 @@
     else if (act === "pick") { Store.toggleIn(t.dataset.key, t.dataset.id); }
     announce("Saved");
   });
-  document.addEventListener("input", function (ev) { if (ev.target.id === "search") renderSearch(ev.target.value); });
+  document.addEventListener("input", function (ev) {
+    if (ev.target.id === "search") renderSearch(ev.target.value);
+    else if (ev.target.id === "consent-search") window.Consent.renderSearch(ev.target.value);
+  });
   window.addEventListener("ins-config", function () { /* system font scale or orientation changed natively; layout is fluid */ });
 
   /* ---------------- boot ---------------- */
