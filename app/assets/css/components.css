@@ -670,17 +670,19 @@ ol.cs-risks { list-style: none; padding-left: 0; }
 
 /* Print / PDF: only the A4 sheet prints; on screen it is never shown. Margins come from @page (and, on Android, the print service). */
 #print-root { display: none; }
+@page { size: A4; margin: 14mm 14mm 13mm; }
 @media print {
   html, body { background: var(--print-paper); margin: 0; padding: 0; }
   body > :not(#print-root) { display: none !important; }
-  #print-root { display: block; }
+  #print-root { display: block; width: 180mm; max-width: 100%; box-sizing: border-box; overflow: hidden; }
+  .print-sheet, .print-sheet * { box-sizing: border-box; max-width: 100%; overflow-wrap: anywhere; }
 }
 .print-sheet { color: var(--print-ink); font-family: var(--font-family); font-size: 10.5pt; line-height: 1.5; }
 .print-sheet, .print-sheet * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }   /* keep the tinted boxes when printing */
 /* Letterhead (from Settings), then the details band with space to write */
 .print-sheet .ps-letter { margin: 0 0 4mm; }
 .print-sheet .ps-letter img { display: block; width: 100%; max-height: 42mm; object-fit: contain; object-position: left top; }
-.print-sheet .ps-details { display: grid; grid-template-columns: 1.4fr 1fr 0.8fr; gap: 3.5mm 6mm; padding: 4.5mm 5mm 5mm; margin: 0 0 6mm;
+.print-sheet .ps-details { display: grid; grid-template-columns: minmax(0,1.4fr) minmax(0,1fr) minmax(0,0.8fr); gap: 3.5mm 6mm; padding: 4.5mm 5mm 5mm; margin: 0 0 6mm;
   background: var(--print-tint); border: 0.3mm solid var(--print-line); border-top: 1.4mm solid var(--print-accent); border-radius: 2.5mm; }
 .print-sheet .ps-details .ps-wide { grid-column: 1 / -1; }
 .print-sheet .ps-f { display: flex; align-items: flex-end; gap: 2.5mm; min-width: 0; }
@@ -706,7 +708,7 @@ ol.cs-risks { list-style: none; padding-left: 0; }
 .print-sheet .ps-sign:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .print-sheet .ps-role { font-family: var(--font-display); font-weight: 600; font-size: 10.5pt; color: var(--print-accent); padding-bottom: 1.5mm; border-bottom: 0.3mm solid var(--print-line); }
 .print-sheet .ps-sig .ps-v { min-height: 15mm; }
-.print-sheet .ps-dt { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
+.print-sheet .ps-dt { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 5mm; }
 .print-sheet .ps-refused { display: flex; align-items: flex-end; gap: 3mm; margin-top: 5mm; padding: 3.5mm 4.5mm; border: 0.3mm dashed var(--print-dash); border-radius: 2.5mm; break-inside: avoid; }
 .print-sheet .ps-refused .ps-v { flex: 1; }
 .print-sheet .ps-note { margin: 4mm 0 0; padding: 3mm 4.5mm; border: 0.3mm dashed var(--print-dash); border-radius: 2.5mm; font-size: 9pt; }
@@ -845,3 +847,13 @@ main .searchbar { will-change: clip-path, opacity; }
   border: var(--border-width) solid var(--tone); border-radius: var(--radius-lg); box-shadow: 0 8px 22px var(--color-shadow); }
 @media (min-width: 840px) { .result-bar { left: calc(var(--rail-width) + var(--space-4)); right: var(--space-4); bottom: var(--space-4); } }
 .has-result-bar .content { padding-bottom: calc(54px + var(--space-10)); }
+
+/* Checkbox rows: box and text side by side, text wrapping in its own column */
+.cs-check-row { display: flex !important; align-items: flex-start; gap: var(--space-3); }
+.cs-check-row > input { flex: none; width: 22px; height: 22px; margin-top: 1px; }
+.cs-check-row > span { flex: 1; min-width: 0; }
+/* Refusal section: fewer nested frames. The inner "More risks" panel sits flat inside the section. */
+.cs-refusal-sec > .cl-body > .cl-inner > .cl-pad { padding-left: var(--space-3); padding-right: var(--space-3); }
+.collapsible.rf-more { background: transparent; border: 0; border-top: var(--border-width) solid var(--color-border); border-radius: 0; }
+.collapsible.rf-more > .cl-body > .cl-inner > .cl-pad { padding-left: 0; padding-right: 0; }
+.cs-refusal-sec .cs-form { background: transparent; border: 0; padding-left: 0; padding-right: 0; box-shadow: none; }

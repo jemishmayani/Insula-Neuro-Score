@@ -3,6 +3,14 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.19.4] - 2026-12-14
+### Fixed
+- **PDF margins:** the printed sheet now has its own 14 mm margins on every page and a fixed A4 width, so text no longer runs to the paper's edge or gets cut off on the right.
+- **Search bar:** on Calculate, Guide and Consent it stayed half-shrunk as an empty box at the top of the page. It now stays full until you scroll, never shrinks while you are typing, and the Home compact bar appears as soon as the header scrolls away.
+- **Home:** removed the large "All Home sections are hidden" card under the tiles.
+- **Tick-box rows:** the box and its text sit side by side, with the text wrapping in its own column.
+- **Refusal / LAMA panel:** fewer nested frames, so the risk lists no longer show stacked borders down the sides.
+
 ## [0.19.3] - 2026-12-14
 ### Added
 - **Docking search:** as you scroll down Calculate, Guide or Consent, the search bar shrinks away and a magnifier appears beside Settings. Tapping it scrolls back up and puts the cursor in the search box. On Home, a compact bar (logo, magnifier, Settings) slides in once the header has scrolled away.

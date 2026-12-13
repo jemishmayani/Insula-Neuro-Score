@@ -75,7 +75,7 @@ public class MainActivity extends Activity {
                 String name = "Insula Neuro Score" + (title == null || title.isEmpty() ? "" : " - " + title);
                 pm.print(name, web.createPrintDocumentAdapter(name),
                     new PrintAttributes.Builder().setMediaSize(PrintAttributes.MediaSize.ISO_A4)
-                        .setMinMargins(new PrintAttributes.Margins(600, 600, 600, 600)).build());   // about 15 mm on every side (mils)
+                        .setMinMargins(PrintAttributes.Margins.NO_MARGINS).build());   // the page margins come from the sheet's CSS (@page 14 mm)
             }});
         }
         @JavascriptInterface public void setSystemBars(final boolean dark) {

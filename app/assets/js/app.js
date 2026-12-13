@@ -212,12 +212,16 @@
     var bar = document.querySelector("main .searchbar, .hero .searchbar"), docks = document.querySelectorAll(".search-dock"), mini = document.querySelector(".mini-bar");
     if (!bar) return;
     var top = (document.querySelector(".appbar:not(.hero)") || { getBoundingClientRect: function () { return { bottom: 0 }; } }).getBoundingClientRect().bottom;
-    var r = bar.getBoundingClientRect(), p = Math.max(0, Math.min(1, (top + 56 - r.top) / 56));
+    // starts shrinking only once the bar reaches the app bar, and never while it is being typed in
+    var r = bar.getBoundingClientRect(), typing = bar.contains(document.activeElement) || !!(bar.querySelector("input") || {}).value;
+    var p = typing ? 0 : Math.max(0, Math.min(1, (top + 4 - r.top) / 56));
     if (!bar.closest(".hero")) { bar.style.clipPath = p ? "inset(0 0 0 " + (70 * p).toFixed(1) + "% round 14px)" : ""; bar.style.opacity = p ? (1 - 0.85 * p).toFixed(3) : ""; }
-    docks.forEach(function (d) { var on = p >= 1; d.classList.toggle("is-on", on); d.tabIndex = on ? 0 : -1; d.setAttribute("aria-hidden", String(!on)); });
-    if (mini) { var shown = r.bottom < 0; mini.classList.toggle("is-on", shown); mini.setAttribute("aria-hidden", String(!shown)); }
+    docks.forEach(function (d) { var on = p >= 0.98; d.classList.toggle("is-on", on); d.tabIndex = on ? 0 : -1; d.setAttribute("aria-hidden", String(!on)); });
+    if (mini) { var shown = r.top < 64 && !typing; mini.classList.toggle("is-on", shown); mini.setAttribute("aria-hidden", String(!shown)); }
   }
   window.addEventListener("scroll", function () { if (!dockRaf) dockRaf = requestAnimationFrame(dockUpdate); }, { passive: true });
+  document.addEventListener("focusin", function () { if (!dockRaf) dockRaf = requestAnimationFrame(dockUpdate); });
+  document.addEventListener("focusout", function () { setTimeout(dockUpdate, 0); });
   function paint(html, opts) {
     var prevFocusAct = null;
     root.innerHTML = '<div class="shell">' + html + "</div>";
@@ -330,7 +334,7 @@
         (t.id === "notes" && CASE.length ? '<span class="tile-count" aria-label="' + CASE.length + ' in this session">' + CASE.length + "</span>" : "") + "</a>"; }).join("") + "</nav>";
     var body = '<div id="search-results" aria-live="polite"></div><div id="page-body">' + tiles +
       sections.map(function (h) { return homeSection(h.id, st); }).join("") +
-      (sections.length ? "" : UI.EmptyState({ title: "All Home sections are hidden", message: "Choose which sections to show in Settings.", action: UI.SecondaryButton({ label: "Customise Home", href: "#/settings/home", icon: "settings" }) })) +
+
       '<div class="section home-foot"><a class="section-action" href="#/settings/home" data-nav>' + UI.icon("settings") + " Customise Home</a></div></div>";
     var mini = '<div class="mini-bar" aria-hidden="true"><img class="mini-mark" src="img/mark.svg" alt=""><span class="mini-wm" aria-hidden="true">INSULA</span>' +
       '<button type="button" class="icon-button search-dock is-mini" data-act="search-dock" data-for="search" aria-label="Search">' + UI.icon("search") + "</button>" +
@@ -614,7 +618,7 @@
       UI.Section({ id: "s-data", title: "Data on this device", body: '<div class="btn-row">' +
         UI.SecondaryButton({ label: "Reset all settings", icon: "reset", act: "reset-all" }) + "</div>" +
         (Store.storageAvailable() ? "" : '<div style="margin-top:var(--space-3)">' + UI.WarningBanner({ title: "Settings cannot be saved", message: "Device storage is unavailable. Changes will last only until the app closes." }) + "</div>") }) +
-      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.19.3 (87 scores &amp; grades · consent guide for 68 procedures)</p>' +
+      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.19.4 (87 scores &amp; grades · consent guide for 68 procedures)</p>' +
         '<p class="lede">A clinical calculation tool and reference guide. It does not diagnose and does not make treatment decisions. Works fully offline; preferences are stored only on this device. No patient data is collected or stored.</p>' +
         UI.SecondaryButton({ label: "Design system", icon: "eye", href: "#/settings/gallery", block: true }) + "</div>" });
     // Settings are grouped into pages: the index lists them; each page shows its own sections.
