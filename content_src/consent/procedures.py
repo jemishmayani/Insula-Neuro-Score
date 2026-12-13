@@ -561,7 +561,8 @@ proc("tracheostomy", "critical", "Tracheostomy (surgical or percutaneous)", ["se
         "मानेच्या पुढील बाजूने श्वासनलिकेत छिद्र करून श्वासाची नळी बसवली जाते.",
         "ગરદનના આગળના ભાગે શ્વાસનળીમાં કાણું કરી શ્વાસની નળી મૂકવામાં આવે છે."),
      [("bleeding", None), ("infection", None), ("injury_neck_structures", None), ("neck_vessels", None), ("trachea_injury", None), ("tube_block", None),
-      ("tube_displacement", None), ("pneumothorax", None), ("pneumomediastinum", None), ("te_fistula", None), ("death", None), ("anaesthesia", None)],
+      ("tube_displacement", None), ("pneumothorax", None), ("pneumomediastinum", None), ("te_fistula", None), ("oesophagus", None), ("trachea_fistula", None),
+      ("respiratory_failure", None), ("no_improvement", None), ("wound_dehiscence", None), ("resurgery", None), ("death", None)] + GENERAL_TAIL,
      ["draft"], ["Explain the plan for weaning and decannulation, and tracheostomy care if the patient goes home with it."], ["trach", "PCT"])
 
 # ======================= GENERAL TEMPLATES =======================
@@ -578,8 +579,4 @@ proc("general-spine", "general", "Spine surgery: general list", ["decompress_neu
       ("death", None)] + GENERAL_TAIL,
      ["draft"], ["For cervical or high thoracic surgery, add loss of power in arms and legs and breathing problems."], ["generic", "template"])
 
-# Drafts not built (procedure not named in the draft):
-NOT_BUILT = [
-    "Untitled list with oesophageal and tracheal fistula, respiratory failure and quadriplegia (probably an anterior cervical or craniovertebral junction operation): procedure name needed.",
-    "Untitled Marathi list with hydrocephalus, respiratory failure and quadriplegia: procedure name needed.",
-]
+NOT_BUILT = []

@@ -3,6 +3,13 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.13.1] - 2026-12-13
+Tracheostomy consent completed.
+
+### Changed
+- Tracheostomy now also lists injury to the food pipe, injury to the windpipe or a fistula, breathing failure, no improvement in the current condition, wound breakdown, need for another operation, and the standard intensive care, ventilator, rehabilitation, anaesthesia and position items (22 complications in all 4 languages). These come from a second tracheostomy draft; its brain and spine items are not included.
+- Removed the untitled draft with hydrocephalus and quadriplegia, at the department's request.
+
 ## [0.13.0] - 2026-12-13
 Consent guide: what to explain and how to write it, for 43 neurosurgical procedures in English, Hindi, Marathi and Gujarati.
 

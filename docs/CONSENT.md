@@ -45,10 +45,9 @@ Consent tab → sub-specialty → procedure → procedure page:
 - **Spelling corrected** in draft Marathi and Hindi (for example रक्तस्राव, दुभंगणे, झटके येणे, पुन्हा शस्त्रक्रिया).
 - **The drafts' "Neurodeficit / Sensory deficit" item is split into two complications,** because the draft's gloss (संवेदना संबंधित हानी) describes only sensory loss.
 
-## Not built (procedure name needed)
+## Tracheostomy
 
-- An untitled list with oesophageal and tracheal fistula, respiratory failure and quadriplegia (probably an anterior cervical or craniovertebral junction operation).
-- An untitled Marathi list with hydrocephalus, respiratory failure and quadriplegia.
+The Tracheostomy procedure combines the department's tracheostomy draft with a second draft list the department confirmed is also for tracheostomy. That second list's items for brain and spine surgery are not included: new neurological deficit, quadriplegia, subdural/extradural collection, CSF leak, implant failure or displacement, and recurrence. A further untitled draft (hydrocephalus, quadriplegia) was removed at the department's request.
 
 ## Adding a language
 
