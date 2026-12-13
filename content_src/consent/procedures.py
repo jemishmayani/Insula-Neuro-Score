@@ -10,16 +10,17 @@ Risk entries: (term_id, band) with band "c" common (>5%), "u" uncommon (1-5%), "
 """
 
 SPECIALTIES = [
-    ("trauma", "Neurotrauma", "tbi", "Head injury, haematomas, skull fractures, ICP monitoring"),
-    ("oncology", "Neuro-oncology", "oncology", "Brain tumours and biopsy"),
-    ("skullbase", "Skull base & pituitary", "consciousness", "Skull base tumours, pituitary and CSF leak repair"),
-    ("vascular", "Neurovascular", "sah", "Aneurysm, moyamoya, decompressive craniectomy for stroke"),
-    ("csf", "CSF & hydrocephalus", "ich", "EVD, shunts, ETV, Chiari and syrinx"),
-    ("spine", "Spine", "spine", "Cervical, thoracic and lumbar spine, including spinal tumours"),
-    ("functional", "Functional & pain", "neurology", "Deep brain stimulation and trigeminal neuralgia"),
-    ("peripheral", "Peripheral nerve & biopsy", "exam", "Entrapment neuropathies, nerve and muscle biopsy"),
-    ("critical", "Critical care procedures", "icu", "Intubation, lines, catheters, lumbar puncture, chest drain, tracheostomy, plasma exchange, transfusion"),
-    ("paediatric", "Paediatric neurosurgery", "consciousness", "Myelomeningocele repair and craniosynostosis"),
+    ("trauma", "Neurotrauma & cranial access", "tbi", "Head injury, haematomas, burr holes, skull fractures and skull repair"),
+    ("oncology", "Neuro-oncology", "oncology", "Brain tumours, awake surgery, biopsy, radiosurgery and laser therapy"),
+    ("skullbase", "Skull base & pituitary", "consciousness", "Skull base approaches, pituitary, optic nerve and CSF leak repair"),
+    ("vascular", "Neurovascular & endovascular", "sah", "Aneurysm, AVM, fistulas, carotid, bypass and stroke"),
+    ("csf", "CSF, hydrocephalus & cysts", "ich", "Drains, shunts, ETV, cysts, NPH tests, Chiari and syrinx"),
+    ("spine", "Spine & spinal cord", "spine", "Cervical, thoracic, lumbar and sacral spine, fusions and spinal cord tumours"),
+    ("functional", "Functional, epilepsy & pain", "functional", "Stimulators, pumps, epilepsy surgery, lesioning and trigeminal neuralgia"),
+    ("peripheral", "Peripheral nerve & biopsy", "exam", "Nerve entrapments, brachial plexus, nerve and muscle biopsy"),
+    ("paediatric", "Paediatric neurosurgery", "consciousness", "Congenital defects, craniosynostosis and infant hydrocephalus"),
+    ("critical", "Critical care & bedside procedures", "icu", "Airway, lines, tubes, ICP and brain oxygen monitors, drains, plasma exchange, transfusion"),
+    ("neurology", "Diagnostic & interventional neurology", "neurology", "EEG, EMG/NCS, sleep study, botulinum toxin, Doppler"),
     ("general", "General templates", "guide", "Start here when no specific procedure fits"),
 ]
 
@@ -135,7 +136,7 @@ proc("depressed-fracture-skullbase", "trauma", "Craniotomy, excision of depresse
       ("implant_displacement", None), ("infection", None), ("csf_leak", None), ("recurrence", None), ("wound_dehiscence", None), ("resurgery", None)] + GENERAL_TAIL,
      ["draft"], ["Ask which problem 'recurrence' refers to in your unit's draft (CSF leak or fracture-related) and say it in those words."])
 
-proc("icp-monitor", "trauma", "Intracranial pressure (ICP) monitor insertion",
+proc("icp-monitor", "critical", "Intracranial pressure (ICP) monitor insertion (intraparenchymal probe or subdural bolt)",
      ["monitor_icp"],
      pl("A thin pressure probe is placed through a small hole in the skull to measure the pressure inside the head.",
         "खोपड़ी में छोटे छेद से पतला प्रोब डालकर सिर के अंदर का दबाव मापा जाता है।",
@@ -317,19 +318,17 @@ proc("evd", "csf", "External ventricular drain (EVD) insertion",
       ("wound_dehiscence", None), ("resurgery", None)] + GENERAL_TAIL,
      ["draft", "form"], ["Explain that the drain is temporary and that a permanent shunt may be needed later."], ["EVD", "ventriculostomy"])
 
-proc("vp-shunt", "csf", "Ventricular shunt insertion (peritoneal, pleural or atrial)",
+proc("vp-shunt", "csf", "Ventriculoperitoneal (VP) shunt insertion",
      ["divert_csf", "lower_icp"],
-     pl("A thin tube (shunt) is placed under the skin to drain extra fluid from the brain to the abdomen, the chest lining or the heart.",
-        "त्वचा के नीचे पतली नली (शंट) लगाकर मस्तिष्क का अतिरिक्त पानी पेट, छाती की झिल्ली या दिल तक पहुँचाया जाता है।",
-        "त्वचेखालून पातळ नळी (शंट) बसवून मेंदूतील जास्तीचे पाणी पोट, छातीचे आवरण किंवा हृदयापर्यंत वळवले जाते.",
-        "ચામડી નીચે પાતળી નળી (શન્ટ) મૂકી મગજનું વધારાનું પ્રવાહી પેટ, છાતીના આવરણ કે હૃદય સુધી લઈ જવાય છે."),
+     pl("A thin tube (shunt) is placed under the skin to drain extra fluid from the brain to the abdomen.",
+        "त्वचा के नीचे पतली नली (शंट) लगाकर मस्तिष्क का अतिरिक्त पानी पेट तक पहुँचाया जाता है।",
+        "त्वचेखालून पातळ नळी (शंट) बसवून मेंदूतील जास्तीचे पाणी पोटापर्यंत वळवले जाते.",
+        "ચામડી નીચે પાતળી નળી (શન્ટ) મૂકી મગજનું વધારાનું પ્રવાહી પેટ સુધી લઈ જવાય છે."),
      [("infection", "c"), ("bleeding", "c"), ("shunt_misplacement", "u"), ("shunt_infection", "u"), ("shunt_malfunction", "u"), ("wound_sensation", "u"),
-      ("csf_leak", "u"), ("chest", "u"), ("dvt", "u"), ("pneumothorax", None), ("pleural_effusion", None), ("arrhythmia", None), ("endocarditis", None),
-      ("shunt_nephritis", None), ("overdrainage", None), ("abdominal_shunt", None), ("heart_attack", "r"), ("stroke", "r"), ("seizures", "r"), ("tunnel_injury", "r"), ("death", "r")] + GENERAL_TAIL,
+      ("csf_leak", "u"), ("chest", "u"), ("dvt", "u"), ("overdrainage", None), ("abdominal_shunt", None), ("heart_attack", "r"), ("stroke", "r"), ("seizures", "r"), ("tunnel_injury", "r"), ("death", "r")] + GENERAL_TAIL,
      ["form"],
-     ["Pleural shunt: air or fluid around the lung. Atrial shunt: rhythm problems, heart infection, kidney inflammation. Mention only those for the planned route.",
-      "Shunts often need revision over a lifetime: say so."],
-     ["VP shunt", "VA shunt", "hydrocephalus"])
+     ["For an atrial or pleural shunt, use the separate VA / VPl shunt entry.", "Shunts often need revision over a lifetime: say so."],
+     ["VP shunt", "hydrocephalus", "ventriculoperitoneal"])
 
 proc("etv", "csf", "Endoscopic procedure ± endoscopic third ventriculostomy (ETV)",
      ["bypass_block", "diagnosis"],
@@ -559,7 +558,7 @@ proc("nerve-biopsy", "peripheral", "Nerve biopsy", ["diagnosis"],
      ["form"], ["Name the nerve and side; the numb area is expected, explain where it will be."], ["sural nerve biopsy"])
 
 # ======================= NEUROCRITICAL CARE =======================
-proc("tracheostomy", "critical", "Tracheostomy (surgical or percutaneous)", ["secure_airway"],
+proc("tracheostomy", "critical", "Surgical (open) tracheostomy", ["secure_airway"],
      pl("An opening is made in the front of the neck into the windpipe and a breathing tube is placed.",
         "गर्दन के आगे श्वास नली में छेद करके सांस की नली (ट्यूब) लगाई जाती है।",
         "मानेच्या पुढील बाजूने श्वासनलिकेत छिद्र करून श्वासाची नळी बसवली जाते.",
@@ -567,7 +566,7 @@ proc("tracheostomy", "critical", "Tracheostomy (surgical or percutaneous)", ["se
      [("bleeding", None), ("infection", None), ("injury_neck_structures", None), ("neck_vessels", None), ("trachea_injury", None), ("tube_block", None),
       ("tube_displacement", None), ("pneumothorax", None), ("pneumomediastinum", None), ("te_fistula", None), ("oesophagus", None), ("trachea_fistula", None),
       ("respiratory_failure", None), ("surgical_emphysema", None), ("tracheal_stenosis", None), ("no_improvement", None), ("wound_dehiscence", None), ("resurgery", None), ("death", None)] + GENERAL_TAIL,
-     ["draft"], ["Explain the plan for weaning and decannulation, and tracheostomy care if the patient goes home with it."], ["trach", "PCT"])
+     ["draft"], ["Explain the plan for weaning and decannulation, and tracheostomy care if the patient goes home with it."], ["trach", "open tracheostomy", "surgical tracheostomy"])
 
 # ======================= GENERAL TEMPLATES =======================
 proc("general-craniotomy", "general", "Cranial surgery: general list", ["reduce_pressure"],

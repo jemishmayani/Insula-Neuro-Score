@@ -3,6 +3,28 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.20.0] - 2026-12-14
+### Added
+- **56 new consent procedures** (124 in all), each with purpose, the operation in simple words, complications and a suggested diagnosis in English, Hindi, Marathi and Gujarati, points for the resident, and the usual risks of refusing it:
+  - neurotrauma and cranial access: exploratory burr holes, twist-drill / SEPS drainage, custom-implant cranioplasty, ONSF;
+  - neuro-oncology: awake craniotomy with mapping, radiosurgery, LITT, Ommaya reservoir, pineal region surgery;
+  - skull base: orbitozygomatic and far-lateral craniotomy, optic nerve decompression;
+  - neurovascular: CEA, carotid stenting, EC–IC bypass, cavernoma, dural AV fistula, spinal vascular malformation, MMA embolisation;
+  - CSF: VA / VPl shunt, subduroperitoneal / cystoperitoneal shunt, arachnoid cyst fenestration, lumbar infusion / tap test;
+  - spine: ALIF, LLIF / XLIF / OLIF, thoracic corpectomy, intradural tumour, untethering, DREZ, sacrectomy / en bloc resection;
+  - functional: VNS, RNS, intrathecal baclofen pump, SCS, PNS, temporal lobectomy / SAH, corpus callosotomy, hemispherotomy, thalamotomy / pallidotomy / capsulotomy;
+  - peripheral nerve: ulnar transposition, radial tunnel / PIN, tarsal tunnel, thoracic outlet / suprascapular, brachial plexus surgery, temporal artery biopsy;
+  - paediatric: encephalocele, endoscopic strip craniectomy / springs, ETV/CPC;
+  - critical care: percutaneous tracheostomy, EVD removal / revision, brain oxygen (PbtO2) monitor;
+  - new **Diagnostic & interventional neurology** section: EEG / video-EEG, EMG / NCS, polysomnography, botulinum toxin, carotid and transcranial Doppler.
+
+### Changed
+- **Re-sorted procedure list:** 12 sub-specialties, each split into smaller groups (for example Lumbar, Spinal tumours and Spinal cord under Spine; Stimulators and pumps under Functional).
+- ICP monitor moved to Critical care. Tracheostomy is now "Surgical (open) tracheostomy", with percutaneous tracheostomy listed separately. Ventricular shunt is now the VP shunt; atrial and pleural shunts, with their own risks, have their own entry.
+
+### Notes
+- The new procedures have no frequency bands, because the reference forms do not cover them. All new non-English wording needs review by native-speaking clinicians.
+
 ## [0.19.4] - 2026-12-14
 ### Fixed
 - **PDF margins:** the printed sheet now has its own 14 mm margins on every page and a fixed A4 width, so text no longer runs to the paper's edge or gets cut off on the right.

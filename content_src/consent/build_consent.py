@@ -16,6 +16,7 @@ from pattern import LANGUAGES, CODES, PLACEHOLDERS, PATTERN, SIGNATURE, SAY, CHE
 from clinical import EN, NATIVE, PLAIN_TERMS  # noqa: E402
 from diagnoses import DX, GROUPS, EMERGENCY_DEFAULT  # noqa: E402
 import refusal as RF  # noqa: E402
+import expansion_terms, expansion_aims, expansion_procedures  # noqa: E402,F401  (v0.20 added procedures; extend T, A, P, DX and PROC_RISKS in place)
 from idiomatic import DX as DX_NATIVE, PLAIN as PLAIN_NATIVE, PATIENT_PREFIX, DOCTOR_PREFIX  # noqa: E402
 
 # Everyday words for the patient's family (Hindi/Marathi), applied to complications and aims.
