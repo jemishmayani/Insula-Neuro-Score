@@ -13,25 +13,44 @@ Consent tab → sub-specialty → procedure → procedure page:
 5. **Don't forget:** the general checklist (who consents, what to explain, recording, what not to write).
 6. **How to put this on paper:** the complete sentence pattern in the chosen language. It covers the diagnosis statement, need, operation name, simple description, purpose, full risk list, procedure-specific sentences, no-guarantee, alternatives and the result of not operating, extension of consent, blood, anaesthesia, questions answered, consent, interpreter (if used), and the doctor's declaration. It ends with a signature block (patient, two relatives, witness, interpreter, doctor: name, relation, signature, date, time). Placeholders are highlighted. **Copy text** copies the whole pattern.
 
-## Sub-specialties and procedures (43)
+## Sub-specialties and procedures (65)
 
 | Sub-specialty | Procedures |
 |---|---|
-| Neurotrauma | Burr hole evacuation; craniotomy and evacuation of haematoma; decompressive craniectomy with evacuation; elevation of depressed fracture; depressed fracture with skull base reconstruction; ICP monitor; pan-facial fracture fixation |
+| Neurotrauma | Burr hole evacuation; craniotomy and evacuation of haematoma; decompressive craniectomy with evacuation; elevation of depressed fracture; depressed fracture with skull base reconstruction; ICP monitor; pan-facial fracture fixation; cranioplasty; posterior fixation for spinal fracture |
 | Neuro-oncology | Posterior fossa craniotomy for tumour; craniotomy and resection of intrinsic lesion; brain biopsy |
-| Skull base & pituitary | Skull base tumour excision; transsphenoidal pituitary surgery; endoscopic CSF leak repair; anterior cranial fossa floor repair |
-| Neurovascular | Aneurysm clipping; dislodged coil retrieval; moyamoya EDAS; decompressive craniectomy for malignant MCA infarct |
-| CSF & hydrocephalus | EVD; ventricular shunt; ETV / neuroendoscopy; posterior fossa decompression; syrinx shunt |
-| Spine | ACDF; cervical laminectomy; laminoplasty; foraminotomy; lumbar discectomy / decompression; lumbar fusion; lumbar revision; lumbar disc replacement; dorsal laminectomy and fixation (spinal tumour); dorsal laminectomy, tumour excision and fixation |
-| Functional & pain | DBS; microvascular decompression; percutaneous procedure for trigeminal neuralgia |
+| Skull base & pituitary | Skull base tumour excision; transsphenoidal pituitary surgery; endoscopic CSF leak repair; anterior cranial fossa floor repair; retrosigmoid craniotomy for CP angle tumour |
+| Neurovascular | Aneurysm clipping; endovascular coiling; dislodged coil retrieval; AVM excision; diagnostic cerebral angiography (DSA); mechanical thrombectomy; moyamoya EDAS; decompressive craniectomy for malignant MCA infarct |
+| CSF & hydrocephalus | EVD; ventricular shunt; ETV / neuroendoscopy; posterior fossa decompression; syrinx shunt; lumbar drain |
+| Spine | ACDF; cervical laminectomy; laminoplasty; foraminotomy; lumbar discectomy / decompression; lumbar fusion; lumbar revision; lumbar disc replacement; dorsal laminectomy and fixation (spinal tumour); dorsal laminectomy, tumour excision and fixation; craniovertebral junction fixation; vertebroplasty / kyphoplasty |
+| Functional & pain | DBS; microvascular decompression; percutaneous procedure for trigeminal neuralgia; epilepsy surgery |
 | Peripheral nerve & biopsy | Carpal tunnel release; ulnar nerve decompression; muscle biopsy; nerve biopsy |
-| Neurocritical care | Tracheostomy |
+| Critical care procedures | Tracheostomy; lumbar puncture; central line; arterial line; urinary catheterisation; intubation and mechanical ventilation; nasogastric / orogastric tube; intercostal chest drain; therapeutic plasma exchange; blood and blood product transfusion |
+| Paediatric neurosurgery | Myelomeningocele repair; craniosynostosis surgery |
 | General templates | Cranial surgery general list; spine surgery general list |
+
+## Complications added to existing procedures (v0.14)
+
+| Procedure | Added |
+|---|---|
+| Transsphenoidal surgery | Diabetes insipidus; loss of smell; carotid artery injury; change in nose shape |
+| Aneurysm clipping | Bleeding from the aneurysm during surgery; vasospasm; hydrocephalus |
+| ACDF | Horner's syndrome; degeneration of other discs |
+| Cervical laminectomy, laminoplasty | C5 palsy; neck pain and stiffness |
+| Ventricular shunt | Over-drainage; abdominal problems |
+| ETV | Injury to nearby blood vessels |
+| Decompressive craniectomy (both) | Hydrocephalus; seizures (stroke) |
+| Microvascular decompression | Hearing loss; facial weakness; imbalance |
+| Tracheostomy | Surgical emphysema; tracheal stenosis |
+| Skull base tumour | Facial weakness; hearing loss; vision; swallowing / speech; hydrocephalus; meningitis |
+| Posterior fossa decompression | Pseudomeningocele; aseptic meningitis |
+| Moyamoya EDAS | Stroke |
 
 ## Sources
 
 - **Department consent drafts** (Marathi, Hindi, English): procedure lists, aims, complications and Marathi/Hindi wording.
 - **Reference hospital consent forms** (31 English PDFs): complications and frequency bands. The forms' wording is not reproduced; complications are written in the app's own words. The forms appear to follow a widely used Australian template and carry the hospital's document codes, so they should not be republished as they are.
+- **Standard clinical references:** used for the procedures and complications added in v0.14, which are not in the drafts or forms. Examples: the NEJM *Videos in Clinical Medicine* series (lumbar puncture, central venous catheterisation, arterial line placement, male urethral catheterisation, orotracheal intubation), British Thoracic Society pleural procedures guidance, NHS patient-safety guidance on nasogastric tube placement, ASFA guidelines for therapeutic apheresis, and standard neurosurgical texts. These lists have no frequency bands, and they need the same consultant review as the rest.
 - **Samira Kohli v. Dr Prabha Manchanda**, Supreme Court of India, (2008) 2 SCC 1: elements of real and valid consent (nature and purpose, benefits, alternatives, substantial risks, consequences of refusing; consent from the competent patient).
 
 ## Decisions made while building
@@ -59,4 +78,4 @@ The app reads the language list from the content, so no code change is needed. A
 
 ## Review status
 
-Build report (v0.13.0): Hindi 16 strings from department drafts and 149 drafted for the app; Marathi 42 and 123; Gujarati 0 and 165. Every non-English string needs review by a native-speaking clinician, and the English content needs review by a consultant neurosurgeon.
+Build report (v0.14.0): Hindi 16 strings from department drafts and 256 drafted for the app; Marathi 42 and 230; Gujarati 0 and 272. Every non-English string needs review by a native-speaking clinician, and the English content needs review by a consultant neurosurgeon.

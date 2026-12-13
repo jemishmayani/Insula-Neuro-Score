@@ -18,7 +18,8 @@ SPECIALTIES = [
     ("spine", "Spine", "spine", "Cervical, thoracic and lumbar spine, including spinal tumours"),
     ("functional", "Functional & pain", "neurology", "Deep brain stimulation and trigeminal neuralgia"),
     ("peripheral", "Peripheral nerve & biopsy", "exam", "Entrapment neuropathies, nerve and muscle biopsy"),
-    ("critical", "Neurocritical care procedures", "icu", "Tracheostomy"),
+    ("critical", "Critical care procedures", "icu", "Intubation, lines, catheters, lumbar puncture, chest drain, tracheostomy, plasma exchange, transfusion"),
+    ("paediatric", "Paediatric neurosurgery", "consciousness", "Myelomeningocele repair and craniosynostosis"),
     ("general", "General templates", "guide", "Start here when no specific procedure fits"),
 ]
 
@@ -104,7 +105,7 @@ proc("dc-evacuation", "trauma", "Decompressive craniectomy with evacuation of ha
         "ખોપરીના હાડકાનો મોટો ભાગ કાઢીને લોહીનો ગઠ્ઠો કાઢવામાં આવે છે અને સોજાવાળા મગજને જગ્યા અપાય છે; આવરણનું સમારકામ (ડ્યુરાપ્લાસ્ટી) થાય છે. હાડકું પછીના ઓપરેશનમાં પાછું મૂકાય છે.", "hi"),
      [("bleeding", None), ("no_improvement", None), ("collection", None), ("csf_leak", None), ("neurodeficit", None), ("weakness", None), ("paralysis", None),
       ("infection", None), ("seizures", None), ("meningitis", None), ("wound_dehiscence", None), ("resurgery", None), ("implant_failure", None),
-      ("implant_displacement", None), ("death", None)] + GENERAL_TAIL,
+      ("implant_displacement", None), ("hydrocephalus", None), ("death", None)] + GENERAL_TAIL,
      ["draft"],
      ["Explain that a second operation (cranioplasty) will be needed to replace the bone, and where the bone flap is kept.",
       "If this is an emergency, life-saving operation, say so in the consent and record the time."],
@@ -204,7 +205,8 @@ proc("skullbase-tumour", "skullbase", "Skull base surgery and excision of tumour
         "कवटीच्या तळाशी असलेली गाठ कवटी किंवा नाकाच्या मार्गाने काढली जाते; आवरणाची दुरुस्ती केली जाते.",
         "ખોપરીના તળિયાની ગાંઠ ખોપરી કે નાકના રસ્તે કાઢવામાં આવે છે; આવરણનું સમારકામ થાય છે.", "mr"),
      [("subtotal", None), ("bleeding", None), ("no_improvement", None), ("collection", None), ("csf_leak", None), ("neurodeficit", None),
-      ("sensory_deficit", None), ("weakness", None), ("paralysis", None), ("infection", None), ("wound_dehiscence", None), ("recurrence", None),
+      ("sensory_deficit", None), ("weakness", None), ("paralysis", None), ("facial_weakness", None), ("hearing_loss", None), ("vision", None),
+      ("bulbar", None), ("hydrocephalus", None), ("meningitis", None), ("infection", None), ("wound_dehiscence", None), ("recurrence", None),
       ("seizures", None), ("further_treatment", None), ("death", None)] + GENERAL_TAIL,
      ["draft"],
      ["Name the cranial nerves at risk for this tumour (for example vision, eye movement, facial nerve, hearing, swallowing).",
@@ -218,7 +220,8 @@ proc("transsphenoidal", "skullbase", "Transsphenoidal (endoscopic) removal of pi
         "पिट्युटरी गाठ नाकाच्या मार्गाने, सहसा एंडोस्कोपने, काढली जाते.",
         "પિટ્યુટરી ગાંઠ નાકના રસ્તે, સામાન્ય રીતે એન્ડોસ્કોપથી, કાઢવામાં આવે છે."),
      [("infection", "c"), ("bleeding", "c"), ("hormonal", "c"), ("csf_leak", "c"), ("subtotal", "c"), ("stroke", "u"), ("vision", "u"),
-      ("meningitis", "u"), ("heart_attack", "u"), ("chest", "u"), ("dvt", "u"), ("nasal_bleed", "r"), ("death", "r")] + GENERAL_TAIL,
+      ("meningitis", "u"), ("heart_attack", "u"), ("chest", "u"), ("dvt", "u"), ("nasal_bleed", "r"), ("death", "r"),
+      ("diabetes_insipidus", None), ("smell_loss", None), ("carotid", None), ("nasal_deformity", None)] + GENERAL_TAIL,
      ["form"], ["Long-term hormone replacement may be needed: say who will follow this up (endocrinology)."], ["pituitary adenoma", "TSS", "endoscopic pituitary"])
 
 proc("csf-leak-repair", "skullbase", "Endoscopic repair of CSF leak (CSF rhinorrhoea)",
@@ -251,7 +254,8 @@ proc("aneurysm-clipping", "vascular", "Craniotomy and clipping of cerebral aneur
         "कवटी उघडून ॲन्युरिझमच्या मानेवर लहान टायटॅनियम क्लिप लावली जाते, जेणेकरून त्यातून रक्तस्राव होणार नाही.",
         "ખોપરી ખોલીને એન્યુરિઝમની ગરદન પર નાની ટાઇટેનિયમ ક્લિપ મૂકવામાં આવે છે, જેથી તેમાંથી રક્તસ્રાવ ન થાય."),
      [("bleeding", None), ("infection", None), ("stroke", None), ("brain_injury", None), ("memory", None), ("csf_leak", None), ("seizures", None),
-      ("wound_sensation", None), ("incomplete_clipping", None), ("vision", None), ("meningitis", None), ("low_sodium", None),
+      ("wound_sensation", None), ("incomplete_clipping", None), ("aneurysm_rupture", None), ("vasospasm", None), ("hydrocephalus", None),
+      ("vision", None), ("meningitis", None), ("low_sodium", None),
       ("skull_deformity", None), ("heart_attack", None), ("chest", None), ("dvt", None), ("coma", None), ("death", None),
       ("no_improvement", None), ("resurgery", None)] + GENERAL_TAIL,
      ["form"],
@@ -278,7 +282,7 @@ proc("moyamoya-edas", "vascular", "Craniotomy with EDAS (encephalo-duro-arterio-
         "सिर की त्वचा की एक धमनी को मस्तिष्क की सतह पर रखा जाता है, ताकि अगले कुछ महीनों में मस्तिष्क में नई रक्त वाहिकाएँ बनें (अप्रत्यक्ष रिवैस्कुलराइज़ेशन)।",
         "डोक्याच्या त्वचेतील एक धमनी मेंदूच्या पृष्ठभागावर ठेवली जाते, जेणेकरून पुढील काही महिन्यांत मेंदूत नवीन रक्तवाहिन्या तयार होतील (अप्रत्यक्ष रिव्हॅस्क्युलरायझेशन).",
         "માથાની ચામડીની એક ધમનીને મગજની સપાટી પર મૂકવામાં આવે છે, જેથી આગામી મહિનાઓમાં મગજમાં નવી રક્તવાહિનીઓ બને (પરોક્ષ રિવાસ્ક્યુલરાઇઝેશન)."),
-     [("seizures", None), ("no_perfusion_change", None), ("reduced_perfusion", None), ("tia", None), ("ischaemia", None), ("bleeding", None),
+     [("seizures", None), ("no_perfusion_change", None), ("reduced_perfusion", None), ("tia", None), ("ischaemia", None), ("stroke", None), ("bleeding", None),
       ("no_improvement", None), ("collection", None), ("csf_leak", None), ("neurodeficit", None), ("infection", None), ("wound_dehiscence", None),
       ("icu", None), ("ventilator", None), ("rehab", None), ("anaesthesia", None), ("position", None)],
      ["draft"],
@@ -294,7 +298,7 @@ proc("dc-stroke", "vascular", "Decompressive craniectomy for malignant MCA infar
         "कवटीच्या हाडाचा मोठा भाग काढला जातो जेणेकरून सुजलेल्या मेंदूला जागा मिळेल; हाड पोटात किंवा मांडीत (किंवा बोन बँकेत) ठेवले जाते व नंतर परत बसवले जाते.",
         "ખોપરીના હાડકાનો મોટો ભાગ કાઢવામાં આવે છે જેથી સોજાવાળા મગજને જગ્યા મળે; હાડકું પેટ કે સાથળમાં (અથવા બોન બેંકમાં) રાખી પછીથી પાછું મૂકાય છે.", "mr"),
      [("bleeding", None), ("no_improvement", None), ("collection", None), ("csf_leak", None), ("neurodeficit", None), ("paralysis", None),
-      ("infection", None), ("wound_dehiscence", None), ("resurgery", None), ("death", None)] + GENERAL_TAIL,
+      ("infection", None), ("wound_dehiscence", None), ("resurgery", None), ("hydrocephalus", None), ("seizures", None), ("death", None)] + GENERAL_TAIL,
      ["draft"],
      ["The operation is done to save life; it does not reverse the stroke. Discuss the likely level of disability honestly, including survival with severe disability.",
       "Record where the bone flap will be kept and that a second operation (cranioplasty) is planned."],
@@ -321,7 +325,7 @@ proc("vp-shunt", "csf", "Ventricular shunt insertion (peritoneal, pleural or atr
         "ચામડી નીચે પાતળી નળી (શન્ટ) મૂકી મગજનું વધારાનું પ્રવાહી પેટ, છાતીના આવરણ કે હૃદય સુધી લઈ જવાય છે."),
      [("infection", "c"), ("bleeding", "c"), ("shunt_misplacement", "u"), ("shunt_infection", "u"), ("shunt_malfunction", "u"), ("wound_sensation", "u"),
       ("csf_leak", "u"), ("chest", "u"), ("dvt", "u"), ("pneumothorax", None), ("pleural_effusion", None), ("arrhythmia", None), ("endocarditis", None),
-      ("shunt_nephritis", None), ("heart_attack", "r"), ("stroke", "r"), ("seizures", "r"), ("tunnel_injury", "r"), ("death", "r")] + GENERAL_TAIL,
+      ("shunt_nephritis", None), ("overdrainage", None), ("abdominal_shunt", None), ("heart_attack", "r"), ("stroke", "r"), ("seizures", "r"), ("tunnel_injury", "r"), ("death", "r")] + GENERAL_TAIL,
      ["form"],
      ["Pleural shunt: air or fluid around the lung. Atrial shunt: rhythm problems, heart infection, kidney inflammation. Mention only those for the planned route.",
       "Shunts often need revision over a lifetime: say so."],
@@ -334,7 +338,7 @@ proc("etv", "csf", "Endoscopic procedure ± endoscopic third ventriculostomy (ET
         "एंडोस्कोप मेंदूच्या पाण्याच्या पोकळीत घालून पाण्याच्या प्रवाहासाठी नवीन मार्ग केला जातो; गरज असल्यास तपासणी, बायोप्सी किंवा सिस्ट काढली जाते.",
         "એન્ડોસ્કોપ મગજના પ્રવાહીવાળા ભાગમાં મૂકી પ્રવાહી વહેવા માટે નવો માર્ગ બનાવાય છે; જરૂર હોય તો તપાસ, બાયોપ્સી કે સિસ્ટ કાઢવામાં આવે છે."),
      [("infection", "c"), ("bleeding", "c"), ("hormonal", "c"), ("stroke", "u"), ("seizures", "u"), ("etv_failure", "u"), ("heart_attack", "u"),
-      ("chest", "u"), ("dvt", "u"), ("meningitis", "r"), ("vision", "r"), ("brain_injury", "r"), ("csf_leak", "r"), ("death", "r")] + GENERAL_TAIL,
+      ("chest", "u"), ("dvt", "u"), ("meningitis", "r"), ("vision", "r"), ("brain_injury", "r"), ("csf_leak", "r"), ("vessel_injury", "r"), ("death", "r")] + GENERAL_TAIL,
      ["form"], ["If ETV fails, a shunt may be needed: consent for that possibility if it may be done at the same sitting."], ["ETV", "neuroendoscopy"])
 
 proc("pf-decompression", "csf", "Posterior fossa decompression (Chiari, cerebellar stroke or bleed)",
@@ -345,7 +349,7 @@ proc("pf-decompression", "csf", "Posterior fossa decompression (Chiari, cerebell
         "ખોપરીના પાછળના (અને ક્યારેક ગરદનના ઉપરના) ભાગનું હાડકું કાઢીને મગજના નીચેના ભાગ પરનું દબાણ ઘટાડાય છે."),
      [("infection", "c"), ("bleeding", "c"), ("vomiting", "c"), ("csf_leak", "c"), ("stroke", "u"), ("hydrocephalus", "u"), ("not_cured", "u"),
       ("deterioration", "u"), ("vision", "u"), ("low_sodium", "u"), ("skull_deformity", "u"), ("heart_attack", "u"), ("chest", "u"), ("dvt", "u"),
-      ("cerebellar_mutism", "r"), ("sleep_apnoea", "r"), ("death", "r")] + GENERAL_TAIL,
+      ("cerebellar_mutism", "r"), ("sleep_apnoea", "r"), ("death", "r"), ("pseudomeningocele", None), ("aseptic_meningitis", None)] + GENERAL_TAIL,
      ["form"], None, ["Chiari", "PFD", "foramen magnum decompression"])
 
 proc("syrinx-shunt", "csf", "Syrinx shunt insertion",
@@ -370,7 +374,7 @@ proc("acdf", "spine", "Anterior cervical discectomy and fusion (ACDF)",
       ("quadriplegia", "u"), ("nerve_root_arm", "u"), ("persistent_pain", "u"), ("nonunion", "u"), ("graft_movement", "u"), ("dysphagia", "u"),
       ("heart_attack", "u"), ("chest", "u"), ("dvt", "u"), ("neck_haematoma_airway", "r"), ("death", "r"),
       ("no_improvement", None), ("csf_leak", None), ("neurodeficit", None), ("weakness", None), ("bowel_bladder", None), ("wound_dehiscence", None),
-      ("implant_failure", None), ("implant_displacement", None)] + GENERAL_TAIL,
+      ("implant_failure", None), ("implant_displacement", None), ("horner", None), ("adjacent_disc", None)] + GENERAL_TAIL,
      ["draft", "form"], ["Write the levels (for example C5-6) and whether a plate or a stand-alone cage is planned."], ["ACDF", "cervical disc"])
 
 proc("cervical-laminectomy", "spine", "Cervical laminectomy",
@@ -381,7 +385,7 @@ proc("cervical-laminectomy", "spine", "Cervical laminectomy",
         "ગરદનના પાછળના ભાગનું હાડકું કાઢીને કરોડરજ્જુ પરનું દબાણ ઘટાડાય છે."),
      [("infection", "c"), ("bleeding", "u"), ("stroke", "u"), ("nerve_root_arm", "u"), ("persistent_pain", "u"), ("deterioration", "u"), ("vision", "u"),
       ("heart_attack", "u"), ("chest", "u"), ("dvt", "u"), ("csf_leak", "r"), ("instability", "r"), ("quadriplegia", "r"), ("vertebral_artery", "r"),
-      ("meningitis", "r"), ("death", "r")] + GENERAL_TAIL,
+      ("meningitis", "r"), ("death", "r"), ("c5_palsy", None), ("axial_neck_pain", None)] + GENERAL_TAIL,
      ["form"], None, ["CSM", "cervical myelopathy"])
 
 proc("cervical-laminoplasty", "spine", "Cervical laminoplasty",
@@ -392,7 +396,7 @@ proc("cervical-laminoplasty", "spine", "Cervical laminoplasty",
         "ગરદનના પાછળના હાડકાની કમાન ખોલીને ખુલ્લી રાખવામાં આવે છે, જેથી કરોડરજ્જુને વધુ જગ્યા મળે."),
      [("infection", "c"), ("graft_site_pain", "c"), ("bleeding", "u"), ("stroke", "u"), ("persistent_pain", "u"), ("deterioration", "u"), ("vision", "u"),
       ("heart_attack", "u"), ("chest", "u"), ("dvt", "u"), ("csf_leak", "r"), ("instability", "r"), ("quadriplegia", "r"), ("vertebral_artery", "r"),
-      ("meningitis", "r"), ("death", "r")] + GENERAL_TAIL,
+      ("meningitis", "r"), ("death", "r"), ("c5_palsy", None), ("axial_neck_pain", None)] + GENERAL_TAIL,
      ["form"], None, ["laminoplasty"])
 
 proc("cervical-foraminotomy", "spine", "Cervical foraminotomy",
@@ -505,8 +509,8 @@ proc("mvd", "functional", "Microvascular decompression for trigeminal neuralgia"
         "કાનની પાછળના નાના કાણામાંથી ચહેરાની (ટ્રાઇજેમિનલ) ચેતા પર દબાણ કરતી રક્તવાહિનીને ખસેડી નાની ગાદીથી અલગ કરાય છે."),
      [("infection", "c"), ("bleeding", "c"), ("pain_recurrence", "c"), ("facial_numbness", "c"), ("stroke", "u"), ("csf_leak", "u"), ("chewing_weakness", "u"),
       ("corneal_numbness", "u"), ("heart_attack", "u"), ("chest", "u"), ("dvt", "u"), ("anaesthesia_dolorosa", "r"), ("meningitis", "r"),
-      ("seizures", "r"), ("hydrocephalus", "r"), ("bradycardia", "r"), ("death", "r")] + GENERAL_TAIL,
-     ["form"], ["Hearing loss is a recognised risk of MVD; the reference form does not list it. Add it if your unit counsels for it."], ["MVD", "trigeminal neuralgia"])
+      ("seizures", "r"), ("hydrocephalus", "r"), ("bradycardia", "r"), ("death", "r"), ("hearing_loss", None), ("facial_weakness", None), ("imbalance", None)] + GENERAL_TAIL,
+     ["form"], None, ["MVD", "trigeminal neuralgia"])
 
 proc("percutaneous-tn", "functional", "Percutaneous procedure for trigeminal neuralgia (radiofrequency or glycerol)",
      ["relieve_pain"],
@@ -562,7 +566,7 @@ proc("tracheostomy", "critical", "Tracheostomy (surgical or percutaneous)", ["se
         "ગરદનના આગળના ભાગે શ્વાસનળીમાં કાણું કરી શ્વાસની નળી મૂકવામાં આવે છે."),
      [("bleeding", None), ("infection", None), ("injury_neck_structures", None), ("neck_vessels", None), ("trachea_injury", None), ("tube_block", None),
       ("tube_displacement", None), ("pneumothorax", None), ("pneumomediastinum", None), ("te_fistula", None), ("oesophagus", None), ("trachea_fistula", None),
-      ("respiratory_failure", None), ("no_improvement", None), ("wound_dehiscence", None), ("resurgery", None), ("death", None)] + GENERAL_TAIL,
+      ("respiratory_failure", None), ("surgical_emphysema", None), ("tracheal_stenosis", None), ("no_improvement", None), ("wound_dehiscence", None), ("resurgery", None), ("death", None)] + GENERAL_TAIL,
      ["draft"], ["Explain the plan for weaning and decannulation, and tracheostomy care if the patient goes home with it."], ["trach", "PCT"])
 
 # ======================= GENERAL TEMPLATES =======================
@@ -578,5 +582,247 @@ proc("general-spine", "general", "Spine surgery: general list", ["decompress_neu
       ("csf_leak", None), ("implant_failure", None), ("implant_displacement", None), ("recurrence", None), ("wound_dehiscence", None), ("resurgery", None),
       ("death", None)] + GENERAL_TAIL,
      ["draft"], ["For cervical or high thoracic surgery, add loss of power in arms and legs and breathing problems."], ["generic", "template"])
+
+
+# ======================= v0.14 aims =======================
+aim("csf_sample", "To collect spinal fluid for tests", "जाँच के लिए मेरु द्रव का नमूना लेना", "तपासणीसाठी मेरुद्रवाचा नमुना घेणे", "તપાસ માટે કરોડરજ્જુના પ્રવાહીનો નમૂનો લેવો")
+aim("measure_csf", "To measure or lower the spinal fluid pressure", "मेरु द्रव का दबाव मापना या कम करना", "मेरुद्रवाचा दाब मोजणे किंवा कमी करणे", "કરોડરજ્જુના પ્રવાહીનું દબાણ માપવું કે ઘટાડવું")
+aim("lumbar_drain", "To drain spinal fluid for a few days (for example, to help a CSF leak heal)", "कुछ दिनों तक मेरु द्रव निकालना (जैसे CSF लीक ठीक होने में मदद के लिए)", "काही दिवस मेरुद्रव काढणे (उदा. CSF गळती भरून येण्यासाठी)", "થોડા દિવસ કરોડરજ્જુનું પ્રવાહી કાઢવું (જેમ કે CSF લીક રૂઝાવા માટે)")
+aim("central_access", "To give medicines, fluids and nutrition into a large vein, and to monitor pressures", "बड़ी नस में दवाएँ, तरल और पोषण देना तथा दबाव मापना", "मोठ्या शिरेत औषधे, द्रव व पोषण देणे आणि दाब मोजणे", "મોટી નસમાં દવાઓ, પ્રવાહી અને પોષણ આપવું તથા દબાણ માપવું")
+aim("bp_monitoring", "To monitor blood pressure continuously and take blood samples", "लगातार रक्तचाप मापना और खून के नमूने लेना", "सतत रक्तदाब मोजणे व रक्ताचे नमुने घेणे", "સતત બ્લડ પ્રેશર માપવું અને લોહીના નમૂના લેવા")
+aim("drain_urine", "To drain urine and measure urine output", "पेशाब निकालना और उसकी मात्रा मापना", "लघवी बाहेर काढणे व तिचे प्रमाण मोजणे", "પેશાબ કાઢવો અને તેનું પ્રમાણ માપવું")
+aim("airway_support", "To protect the airway and support breathing with a ventilator", "श्वास मार्ग की रक्षा करना और वेंटिलेटर से सांस में सहायता देना", "श्वासमार्गाचे संरक्षण करणे व व्हेंटिलेटरने श्वासाला आधार देणे", "શ્વાસમાર્ગનું રક્ષણ કરવું અને વેન્ટિલેટરથી શ્વાસમાં મદદ કરવી")
+aim("enteral_access", "To give feeds and medicines, or to empty the stomach", "खाना और दवाएँ देना, या पेट खाली करना", "अन्न व औषधे देणे किंवा पोट रिकामे करणे", "ખોરાક અને દવાઓ આપવી, અથવા પેટ ખાલી કરવું")
+aim("drain_chest", "To drain air, blood or fluid from around the lung", "फेफड़े के चारों ओर से हवा, खून या पानी निकालना", "फुफ्फुसाभोवतीची हवा, रक्त किंवा पाणी काढणे", "ફેફસાંની આસપાસથી હવા, લોહી કે પ્રવાહી કાઢવું")
+aim("remove_antibodies", "To remove harmful antibodies from the blood (for example in GBS or myasthenia)", "खून से हानिकारक एंटीबॉडी निकालना (जैसे GBS या मायस्थीनिया में)", "रक्तातील हानिकारक अँटिबॉडी काढणे (उदा. GBS किंवा मायस्थेनियामध्ये)", "લોહીમાંથી હાનિકારક એન્ટિબોડી કાઢવી (જેમ કે GBS કે માયસ્થેનિયામાં)")
+aim("transfuse", "To replace blood loss or correct low blood counts or clotting", "खून की कमी पूरी करना या रक्त कोशिकाओं / थक्के की कमी ठीक करना", "रक्तस्रावाची भरपाई करणे किंवा रक्तपेशी / गोठण्याची कमतरता दूर करणे", "લોહીની ખોટ પૂરી કરવી કે રક્તકણો / જામવાની ઊણપ સુધારવી")
+aim("image_vessels", "To show the blood vessels of the brain in detail", "मस्तिष्क की रक्त वाहिकाओं को विस्तार से देखना", "मेंदूच्या रक्तवाहिन्या सविस्तर पाहणे", "મગજની રક્તવાહિનીઓ વિગતે જોવી")
+aim("remove_clot_artery", "To remove the clot blocking a brain artery", "मस्तिष्क की धमनी को बंद करने वाले थक्के को निकालना", "मेंदूची धमनी बंद करणारी गुठळी काढणे", "મગજની ધમની બંધ કરતો ગઠ્ઠો કાઢવો")
+aim("restore_skull", "To replace the missing part of the skull, protect the brain and restore shape", "खोपड़ी के निकाले गए भाग को वापस लगाना, मस्तिष्क की रक्षा और आकार ठीक करना", "कवटीचा काढलेला भाग पुन्हा बसवणे, मेंदूचे संरक्षण व आकार पूर्ववत करणे", "ખોપરીનો કાઢેલો ભાગ ફરી મૂકવો, મગજનું રક્ષણ અને આકાર સુધારવો")
+aim("strengthen_vertebra", "To strengthen the broken vertebra and relieve pain", "टूटी कशेरुका को मज़बूत करना और दर्द कम करना", "तुटलेला मणका मजबूत करणे व वेदना कमी करणे", "તૂટેલા મણકાને મજબૂત કરવો અને દુખાવો ઘટાડવો")
+aim("control_seizures", "To stop or reduce seizures", "दौरों को रोकना या कम करना", "झटके थांबवणे किंवा कमी करणे", "ખેંચ બંધ કરવી કે ઘટાડવી")
+aim("remove_avm", "To remove the abnormal blood vessels and prevent bleeding", "असामान्य रक्त वाहिकाओं को निकालना और रक्तस्राव रोकना", "असामान्य रक्तवाहिन्या काढणे व रक्तस्राव टाळणे", "અસામાન્ય રક્તવાહિનીઓ કાઢવી અને રક્તસ્રાવ અટકાવવો")
+aim("close_defect", "To close the open defect on the back and prevent infection", "पीठ पर खुले दोष को बंद करना और संक्रमण रोकना", "पाठीवरील उघडा दोष बंद करणे व संसर्ग टाळणे", "પીઠ પરની ખુલ્લી ખામી બંધ કરવી અને ચેપ અટકાવવો")
+aim("reshape_skull", "To reshape the skull and give the brain room to grow", "खोपड़ी को सही आकार देना और मस्तिष्क को बढ़ने की जगह देना", "कवटीला योग्य आकार देणे व मेंदूला वाढण्यासाठी जागा देणे", "ખોપરીને યોગ્ય આકાર આપવો અને મગજને વધવા જગ્યા આપવી")
+
+LOCAL_TAIL = []   # bedside procedures under local anaesthetic or sedation: no operating-table items
+
+# ======================= CRITICAL CARE (v0.14) =======================
+proc("lumbar-puncture", "critical", "Lumbar puncture", ["csf_sample", "measure_csf"],
+     pl("A thin needle is passed between the bones of the lower back, under local anaesthetic, to collect spinal fluid.",
+        "लोकल एनेस्थीसिया देकर कमर की हड्डियों के बीच पतली सुई डालकर मेरु द्रव निकाला जाता है।",
+        "स्थानिक भूल देऊन कमरेच्या मणक्यांमधून पातळ सुई घालून मेरुद्रव काढले जाते.",
+        "લોકલ એનેસ્થેસિયા આપી કમરના મણકા વચ્ચેથી પાતળી સોય નાખીને કરોડરજ્જુનું પ્રવાહી કાઢવામાં આવે છે."),
+     [("pdph", None), ("back_pain", None), ("failed_procedure", None), ("nerve_root_irritation", None), ("spinal_haematoma", None), ("infection", None),
+      ("meningitis", None), ("csf_leak", None), ("herniation", None)],
+     ["clinical"],
+     ["If raised intracranial pressure or a mass lesion is possible, image the brain first.",
+      "Check platelets, clotting and anticoagulant or antiplatelet drugs before the procedure."],
+     ["LP", "spinal tap"])
+
+proc("central-line", "critical", "Central venous catheter (central line) insertion", ["central_access"],
+     pl("A thin tube is placed into a large vein in the neck, chest or groin, usually with ultrasound guidance, under local anaesthetic.",
+        "लोकल एनेस्थीसिया देकर, आमतौर पर अल्ट्रासाउंड की मदद से, गर्दन, छाती या जाँघ की बड़ी नस में पतली नली डाली जाती है।",
+        "स्थानिक भूल देऊन, सहसा अल्ट्रासाऊंडच्या मदतीने, मान, छाती किंवा जांघेतील मोठ्या शिरेत पातळ नळी घातली जाते.",
+        "લોકલ એનેસ્થેસિયા આપી, સામાન્ય રીતે અલ્ટ્રાસાઉન્ડની મદદથી, ગરદન, છાતી કે જાંઘની મોટી નસમાં પાતળી નળી મૂકવામાં આવે છે."),
+     [("local_bleeding", None), ("arterial_puncture", None), ("pneumothorax", None), ("haemothorax", None), ("line_infection", None), ("vein_thrombosis", None),
+      ("air_embolism_line", None), ("arrhythmia", None), ("misplacement", None), ("guidewire", None), ("nerve_injury_local", None), ("failed_procedure", None)],
+     ["clinical"],
+     ["With raised intracranial pressure, avoid a steep head-down position and prefer a site that does not obstruct neck veins if possible.",
+      "Confirm the tip position before use."],
+     ["CVC", "CVP line", "central line"])
+
+proc("arterial-line", "critical", "Arterial line insertion", ["bp_monitoring"],
+     pl("A thin tube is placed in an artery, usually at the wrist, to measure blood pressure beat by beat and take blood samples.",
+        "आमतौर पर कलाई की धमनी में पतली नली डाली जाती है, ताकि हर धड़कन का रक्तचाप मापा जा सके और खून के नमूने लिए जा सकें।",
+        "सहसा मनगटातील धमनीत पातळ नळी घातली जाते, जेणेकरून प्रत्येक ठोक्याचा रक्तदाब मोजता येईल व रक्ताचे नमुने घेता येतील.",
+        "સામાન્ય રીતે કાંડાની ધમનીમાં પાતળી નળી મૂકાય છે, જેથી દરેક ધબકારાનું બ્લડ પ્રેશર માપી શકાય અને લોહીના નમૂના લઈ શકાય."),
+     [("local_bleeding", None), ("limb_ischaemia", None), ("artery_block", None), ("line_infection", None), ("pseudoaneurysm", None),
+      ("nerve_injury_local", None), ("disconnection_bleed", None), ("failed_procedure", None)],
+     ["clinical"], ["Check the circulation of the hand before and after (for example, a modified Allen test, by local practice)."], ["art line", "radial line", "IBP"])
+
+proc("urinary-catheter", "critical", "Urinary catheterisation", ["drain_urine"],
+     pl("A soft tube is passed through the urine passage into the bladder, using local anaesthetic gel, and held with a small balloon.",
+        "लोकल एनेस्थीसिया जेल लगाकर पेशाब की नली से मूत्राशय में मुलायम नली डाली जाती है और छोटे गुब्बारे से रोकी जाती है।",
+        "स्थानिक भुलीचे जेल लावून मूत्रमार्गातून मूत्राशयात मऊ नळी घातली जाते व लहान फुग्याने धरून ठेवली जाते.",
+        "લોકલ એનેસ્થેસિયા જેલ લગાવી પેશાબની નળીમાંથી મૂત્રાશયમાં નરમ નળી મૂકાય છે અને નાના ફુગ્ગાથી રોકી રખાય છે."),
+     [("discomfort", None), ("uti", None), ("urethral_injury", None), ("catheter_block", None), ("bladder_spasm", None), ("paraphimosis", None),
+      ("stricture", None), ("retention_after", None), ("failed_procedure", None)],
+     ["clinical"], ["If it cannot be passed, do not force it; a urology opinion or a suprapubic catheter may be needed.", "Remove the catheter as soon as it is no longer needed."],
+     ["Foley", "catheter", "urinary catheterization"])
+
+proc("intubation", "critical", "Endotracheal intubation and mechanical ventilation", ["airway_support"],
+     pl("After medicines to sedate and relax the patient, a breathing tube is passed through the mouth into the windpipe and connected to a ventilator.",
+        "बेहोशी और मांसपेशियों को ढीला करने की दवा देने के बाद मुँह से श्वास नली में नली डालकर वेंटिलेटर से जोड़ी जाती है।",
+        "भूल व स्नायू शिथिल करणारी औषधे दिल्यानंतर तोंडातून श्वासनलिकेत नळी घालून व्हेंटिलेटरला जोडली जाते.",
+        "બેહોશી અને સ્નાયુ ઢીલા કરવાની દવા આપ્યા પછી મોઢેથી શ્વાસનળીમાં નળી નાખી વેન્ટિલેટર સાથે જોડાય છે."),
+     [("dental", None), ("sore_throat", None), ("airway_injury", None), ("low_oxygen", None), ("difficult_airway", None), ("oesophageal_intubation", None),
+      ("aspiration", None), ("low_bp", None), ("airway_spasm", None), ("icp_rise", None), ("vap", None), ("barotrauma", None), ("tracheal_stenosis", None),
+      ("ventilator", None), ("death", None)],
+     ["clinical"],
+     ["In trauma, keep the cervical spine protected (manual in-line stabilisation).",
+      "Explain that a tracheostomy may be needed if ventilation is prolonged."],
+     ["ETT", "intubation", "ventilation", "mechanical ventilation"])
+
+proc("ng-tube", "critical", "Nasogastric / orogastric tube insertion", ["enteral_access"],
+     pl("A thin tube is passed through the nose (or mouth) into the stomach. Its position is checked (pH or X-ray) before it is used.",
+        "नाक (या मुँह) से पतली नली पेट तक डाली जाती है। उपयोग से पहले उसकी स्थिति जाँची जाती है (pH या एक्स-रे)।",
+        "नाकातून (किंवा तोंडातून) पातळ नळी पोटापर्यंत घातली जाते. वापरापूर्वी तिची स्थिती तपासली जाते (pH किंवा एक्स-रे).",
+        "નાક (કે મોઢા)માંથી પાતળી નળી પેટ સુધી નાખવામાં આવે છે. વાપરતાં પહેલાં તેની સ્થિતિ તપાસાય છે (pH કે એક્સ-રે)."),
+     [("discomfort", None), ("nose_bleed", None), ("tube_in_lung", None), ("aspiration", None), ("intracranial_tube", None), ("oesophagus", None),
+      ("sinusitis", None), ("tube_displacement", None), ("tube_block", None)],
+     ["clinical"], ["Never feed before the position is confirmed.", "Use the mouth (orogastric) route if a skull-base fracture is suspected."], ["NG tube", "Ryle's tube", "OG tube", "feeding tube"])
+
+proc("chest-drain", "critical", "Intercostal chest drain insertion", ["drain_chest"],
+     pl("A tube is placed between the ribs into the chest, under local anaesthetic, to drain air, blood or fluid.",
+        "लोकल एनेस्थीसिया देकर पसलियों के बीच से छाती में नली डाली जाती है, ताकि हवा, खून या पानी निकले।",
+        "स्थानिक भूल देऊन बरगड्यांमधून छातीत नळी घातली जाते, जेणेकरून हवा, रक्त किंवा पाणी बाहेर येईल.",
+        "લોકલ એનેસ્થેસિયા આપી પાંસળીઓ વચ્ચેથી છાતીમાં નળી મૂકાય છે, જેથી હવા, લોહી કે પ્રવાહી નીકળે."),
+     [("discomfort", None), ("local_bleeding", None), ("haemothorax", None), ("organ_injury", None), ("infection", None), ("empyema", None),
+      ("surgical_emphysema", None), ("reexpansion", None), ("drain_dislodge", None), ("misplacement", None), ("failed_procedure", None), ("death", None)],
+     ["clinical"], ["Ultrasound guidance is recommended for fluid."], ["ICD", "intercostal drain", "chest tube"])
+
+proc("plasma-exchange", "critical", "Therapeutic plasma exchange (plasmapheresis)", ["remove_antibodies"],
+     pl("Blood is passed through a machine through a large-vein catheter; the plasma is removed and replaced with albumin or donor plasma. Usually 5 sessions over several days.",
+        "बड़ी नस की नली से खून मशीन से गुज़ारा जाता है; प्लाज़्मा निकालकर एल्ब्यूमिन या दाता के प्लाज़्मा से बदला जाता है। आमतौर पर कुछ दिनों में 5 सत्र।",
+        "मोठ्या शिरेतील नळीद्वारे रक्त यंत्रातून फिरवले जाते; प्लाझ्मा काढून अल्ब्युमिन किंवा दात्याच्या प्लाझ्माने बदलला जातो. सहसा काही दिवसांत 5 सत्रे.",
+        "મોટી નસની નળી દ્વારા લોહી મશીનમાંથી પસાર કરાય છે; પ્લાઝ્મા કાઢી આલ્બ્યુમિન કે દાતાના પ્લાઝ્માથી બદલાય છે. સામાન્ય રીતે થોડા દિવસોમાં 5 સત્ર."),
+     [("low_bp", None), ("citrate", None), ("replacement_reaction", None), ("clotting_low", None), ("electrolyte", None), ("line_infection", None),
+      ("arterial_puncture", None), ("pneumothorax", None), ("vein_thrombosis", None), ("partial_success", None)],
+     ["clinical"], ["The catheter insertion carries the central-line risks: consent for both.", "Explain intravenous immunoglobulin as the main alternative."], ["PLEX", "TPE", "plasmapheresis", "GBS", "myasthenia"])
+
+proc("transfusion", "critical", "Blood and blood product transfusion", ["transfuse"],
+     pl("Donated blood, platelets or plasma, tested and matched, are given through a vein.",
+        "जाँचा और मिलान किया गया दान का खून, प्लेटलेट या प्लाज़्मा नस से दिया जाता है।",
+        "तपासलेले व जुळवलेले दान केलेले रक्त, प्लेटलेट किंवा प्लाझ्मा शिरेतून दिले जाते.",
+        "તપાસેલું અને મેળવેલું દાનનું લોહી, પ્લેટલેટ કે પ્લાઝ્મા નસ દ્વારા અપાય છે."),
+     [("blood_reaction", None), ("infection_transmission", None), ("fluid_overload", None), ("trali", None), ("death", None)],
+     ["clinical"], ["Ask about previous reactions and religious or personal objections to blood."], ["blood transfusion", "PRBC", "FFP", "platelets"])
+
+proc("lumbar-drain", "csf", "Lumbar drain insertion", ["lumbar_drain"],
+     pl("A thin tube is passed into the spinal fluid space in the lower back, under local anaesthetic, and connected to a closed drainage bag.",
+        "लोकल एनेस्थीसिया देकर कमर में मेरु द्रव वाले भाग में पतली नली डालकर बंद थैली से जोड़ी जाती है।",
+        "स्थानिक भूल देऊन कमरेत मेरुद्रवाच्या जागेत पातळ नळी घालून बंद पिशवीला जोडली जाते.",
+        "લોકલ એનેસ્થેસિયા આપી કમરમાં કરોડરજ્જુના પ્રવાહીવાળા ભાગમાં પાતળી નળી મૂકી બંધ થેલી સાથે જોડાય છે."),
+     [("overdrainage", None), ("herniation", None), ("pdph", None), ("nerve_root_irritation", None), ("infection", None), ("meningitis", None),
+      ("catheter_block", None), ("catheter_displacement", None), ("catheter_fracture", None), ("csf_leak", None), ("pneumocephalus", None), ("spinal_haematoma", None)],
+     ["clinical"], ["Image the brain first: a lumbar drain is unsafe with obstructive hydrocephalus or a mass lesion."], ["lumbar drain", "LD"])
+
+# ======================= NEUROSURGICAL GAPS (v0.14) =======================
+proc("cranioplasty", "trauma", "Cranioplasty (replacement of skull bone or implant)", ["restore_skull"],
+     pl("The skin over the skull defect is reopened and the patient's own stored bone, or an implant (titanium, PMMA or PEEK), is fixed in place.",
+        "खोपड़ी के खाली भाग की त्वचा फिर से खोलकर मरीज़ की अपनी रखी हुई हड्डी या इम्प्लांट (टाइटेनियम, PMMA या PEEK) लगाया जाता है।",
+        "कवटीच्या रिकाम्या भागावरील त्वचा पुन्हा उघडून पेशंटचे स्वतःचे ठेवलेले हाड किंवा इम्प्लांट (टायटॅनियम, PMMA किंवा PEEK) बसवले जाते.",
+        "ખોપરીના ખાલી ભાગ પરની ચામડી ફરી ખોલી દર્દીનું પોતાનું રાખેલું હાડકું કે ઇમ્પ્લાન્ટ (ટાઇટેનિયમ, PMMA કે PEEK) મૂકવામાં આવે છે."),
+     [("infection", None), ("bleeding", None), ("collection", None), ("flap_resorption", None), ("implant_failure", None), ("implant_displacement", None),
+      ("skull_deformity", None), ("seizures", None), ("csf_leak", None), ("hydrocephalus", None), ("neurodeficit", None), ("wound_dehiscence", None),
+      ("resurgery", None), ("death", None)] + GENERAL_TAIL,
+     ["clinical"], ["Say whether the patient's own bone or an implant will be used, and that an infected flap or implant may need removal."], ["cranioplasty", "bone flap"])
+
+proc("spine-fracture-fixation", "trauma", "Posterior stabilisation (fixation) for spinal fracture ± decompression", ["stabilise", "decompress_neural", "early_mobilisation"],
+     pl("Screws and rods are placed in the vertebrae above and below the fracture to hold the spine, and bone pressing on the cord or nerves is removed if needed.",
+        "फ्रैक्चर के ऊपर और नीचे की कशेरुकाओं में स्क्रू और रॉड लगाकर रीढ़ को स्थिर किया जाता है, और ज़रूरत हो तो नसों पर दबाव डाल रही हड्डी निकाली जाती है।",
+        "फ्रॅक्चरच्या वरील व खालील मणक्यांत स्क्रू व रॉड बसवून मणका स्थिर केला जातो, व गरज असल्यास नसांवर दाब देणारे हाड काढले जाते.",
+        "ફ્રેક્ચરની ઉપર અને નીચેના મણકામાં સ્ક્રૂ અને રોડ મૂકી કરોડને સ્થિર કરાય છે, અને જરૂર હોય તો ચેતા પર દબાણ કરતું હાડકું કાઢવામાં આવે છે."),
+     [("no_improvement", None), ("neurodeficit", None), ("paraplegia", None), ("bowel_bladder", None), ("screw_misplacement", None), ("implant_failure", None),
+      ("implant_displacement", None), ("nonunion", None), ("dural_tear", None), ("csf_leak", None), ("persistent_pain", None), ("bleeding", None), ("infection", None),
+      ("wound_dehiscence", None), ("resurgery", None), ("dvt", None), ("chest", None), ("death", None)] + GENERAL_TAIL,
+     ["clinical"], ["State the present neurological level and grade, and that recovery depends mainly on the injury."], ["spine fracture", "pedicle screw fixation", "TLICS"])
+
+proc("cvj-fixation", "spine", "Craniovertebral junction fixation (C1–C2 or occipitocervical fusion)", ["decompress_neural", "stabilise"],
+     pl("The top of the neck is fixed with screws and rods (between the first two vertebrae, or from the skull to the neck) to make it stable and relieve pressure on the spinal cord.",
+        "गर्दन के ऊपरी भाग को स्क्रू और रॉड से (पहली दो कशेरुकाओं के बीच, या खोपड़ी से गर्दन तक) स्थिर किया जाता है, ताकि मेरुरज्जु पर दबाव कम हो।",
+        "मानेचा वरचा भाग स्क्रू व रॉडने (पहिल्या दोन मणक्यांमध्ये, किंवा कवटीपासून मानेपर्यंत) स्थिर केला जातो, जेणेकरून मज्जारज्जूवरील दाब कमी होईल.",
+        "ગરદનનો ઉપરનો ભાગ સ્ક્રૂ અને રોડથી (પહેલા બે મણકા વચ્ચે, કે ખોપરીથી ગરદન સુધી) સ્થિર કરાય છે, જેથી કરોડરજ્જુ પરનું દબાણ ઘટે."),
+     [("vertebral_artery", None), ("quadriplegia", None), ("respiratory_failure", None), ("dysphagia", None), ("neck_rotation", None), ("screw_misplacement", None),
+      ("implant_failure", None), ("nonunion", None), ("csf_leak", None), ("no_improvement", None), ("bleeding", None), ("infection", None), ("wound_dehiscence", None),
+      ("resurgery", None), ("death", None)] + GENERAL_TAIL,
+     ["clinical"], ["If transoral decompression is planned, consent for it separately (nasal / oral wound, swallowing, CSF leak, meningitis)."], ["CVJ", "AAD", "atlantoaxial", "basilar invagination", "occipitocervical"])
+
+proc("vertebroplasty", "spine", "Vertebroplasty / kyphoplasty", ["strengthen_vertebra"],
+     pl("Under X-ray guidance, a needle is passed into the broken vertebra and bone cement is injected to strengthen it.",
+        "एक्स-रे की मदद से टूटी कशेरुका में सुई डालकर हड्डी का सीमेंट भरा जाता है ताकि वह मज़बूत हो।",
+        "एक्स-रेच्या मदतीने तुटलेल्या मणक्यात सुई घालून हाडाचे सिमेंट भरले जाते, जेणेकरून तो मजबूत होईल.",
+        "એક્સ-રેની મદદથી તૂટેલા મણકામાં સોય નાખી હાડકાનું સિમેન્ટ ભરાય છે, જેથી તે મજબૂત થાય."),
+     [("cement_leak", None), ("not_cured", None), ("adjacent_fracture", None), ("nerve_root_leg", None), ("paraplegia", None), ("bleeding", None),
+      ("infection", None), ("radiation", None), ("death", None), ("anaesthesia", None)],
+     ["clinical"], ["Look for and mention osteoporosis treatment afterwards."], ["kyphoplasty", "vertebroplasty", "osteoporotic fracture"])
+
+proc("cpa-tumour", "skullbase", "Retrosigmoid craniotomy for cerebellopontine angle tumour (e.g. vestibular schwannoma)", ["remove_tumour", "reduce_pressure", "diagnosis"],
+     pl("The skull is opened behind the ear to remove the tumour lying between the brainstem and the inner ear, close to the facial and hearing nerves.",
+        "कान के पीछे खोपड़ी खोलकर ब्रेनस्टेम और अंदरूनी कान के बीच की गांठ निकाली जाती है, जो चेहरे और सुनने की नसों के पास होती है।",
+        "कानामागे कवटी उघडून ब्रेनस्टेम व आतील कान यांच्यामधील गाठ काढली जाते, जी चेहऱ्याच्या व ऐकण्याच्या नसांजवळ असते.",
+        "કાનની પાછળ ખોપરી ખોલી બ્રેનસ્ટેમ અને અંદરના કાન વચ્ચેની ગાંઠ કાઢવામાં આવે છે, જે ચહેરા અને સાંભળવાની ચેતાઓની નજીક હોય છે."),
+     [("facial_weakness", None), ("hearing_loss", None), ("imbalance", None), ("facial_numbness", None), ("corneal_numbness", None), ("bulbar", None),
+      ("subtotal", None), ("csf_leak", None), ("meningitis", None), ("hydrocephalus", None), ("bleeding", None), ("stroke", None), ("air_embolism", None),
+      ("recurrence", None), ("further_treatment", None), ("infection", None), ("wound_dehiscence", None), ("death", None)] + GENERAL_TAIL,
+     ["clinical"], ["Discuss observation and radiosurgery as alternatives for suitable tumours.", "Facial weakness may need eye care (lubricants, taping) and sometimes later surgery."],
+     ["CP angle", "vestibular schwannoma", "acoustic neuroma", "retrosigmoid"])
+
+proc("avm-excision", "vascular", "Craniotomy and excision of arteriovenous malformation (AVM)", ["remove_avm"],
+     pl("The skull is opened and the tangle of abnormal blood vessels is disconnected and removed.",
+        "खोपड़ी खोलकर असामान्य रक्त वाहिकाओं के गुच्छे को अलग करके निकाला जाता है।",
+        "कवटी उघडून असामान्य रक्तवाहिन्यांचा गुंता वेगळा करून काढला जातो.",
+        "ખોપરી ખોલી અસામાન્ય રક્તવાહિનીઓના ગૂંચળાને અલગ કરીને કાઢવામાં આવે છે."),
+     [("bleeding", None), ("stroke", None), ("neurodeficit", None), ("seizures", None), ("residual_avm", None), ("vision", None), ("speech", None),
+      ("memory", None), ("collection", None), ("csf_leak", None), ("infection", None), ("hydrocephalus", None), ("resurgery", None), ("death", None)] + GENERAL_TAIL,
+     ["clinical"], ["Discuss embolisation and radiosurgery as alternatives or additions; preoperative embolisation needs its own consent.", "A check angiogram after surgery is usually needed."], ["AVM", "arteriovenous malformation"])
+
+proc("dsa", "vascular", "Diagnostic cerebral angiography (DSA)", ["image_vessels"],
+     pl("A thin tube is passed from an artery in the groin or wrist up to the neck, and dye is injected while X-ray pictures are taken.",
+        "जाँघ या कलाई की धमनी से पतली नली गर्दन तक ले जाकर कंट्रास्ट दवा डाली जाती है और एक्स-रे चित्र लिए जाते हैं।",
+        "जांघ किंवा मनगटातील धमनीतून पातळ नळी मानेपर्यंत नेऊन कॉन्ट्रास्ट औषध दिले जाते व एक्स-रे फोटो घेतले जातात.",
+        "જાંઘ કે કાંડાની ધમનીમાંથી પાતળી નળી ગરદન સુધી લઈ જઈ કોન્ટ્રાસ્ટ દવા અપાય છે અને એક્સ-રે ચિત્રો લેવાય છે."),
+     [("groin", None), ("contrast_reaction", None), ("contrast_kidney", None), ("embolic_stroke", None), ("dissection", None), ("radiation", None),
+      ("failed_procedure", None), ("death", None)],
+     ["clinical"], ["Check kidney function, contrast allergy, and pregnancy where relevant."], ["DSA", "angiogram", "cerebral angiography", "four vessel"])
+
+proc("coiling", "vascular", "Endovascular coiling of aneurysm", ["secure_aneurysm"],
+     pl("Through a tube from the groin or wrist, soft platinum coils (sometimes with a stent or balloon) are placed inside the aneurysm to close it off.",
+        "जाँघ या कलाई से नली के रास्ते एन्यूरिज़्म के अंदर प्लैटिनम कॉइल (कभी स्टेंट या बैलून के साथ) रखकर उसे बंद किया जाता है।",
+        "जांघ किंवा मनगटातून नळीच्या मार्गाने ॲन्युरिझममध्ये प्लॅटिनम कॉइल (कधी स्टेंट किंवा बलूनसह) ठेवून ते बंद केले जाते.",
+        "જાંઘ કે કાંડામાંથી નળીના રસ્તે એન્યુરિઝમની અંદર પ્લેટિનમ કોઇલ (ક્યારેક સ્ટેન્ટ કે બલૂન સાથે) મૂકી તેને બંધ કરાય છે."),
+     [("aneurysm_rupture", None), ("embolic_stroke", None), ("coil_migration", None), ("incomplete_occlusion", None), ("vasospasm", None), ("hydrocephalus", None),
+      ("dissection", None), ("groin", None), ("contrast_reaction", None), ("contrast_kidney", None), ("radiation", None), ("open_surgery", None), ("death", None),
+      ("icu", None), ("ventilator", None), ("rehab", None), ("anaesthesia", None)],
+     ["clinical"], ["If a stent is used, blood-thinning medicines are needed afterwards: explain the bleeding risk.", "Discuss clipping as the alternative."], ["coiling", "endovascular", "EVT aneurysm"])
+
+proc("thrombectomy", "vascular", "Mechanical thrombectomy for acute ischaemic stroke", ["remove_clot_artery"],
+     pl("Through a tube from the groin or wrist, the clot blocking the brain artery is pulled out or sucked out with a special device.",
+        "जाँघ या कलाई से नली के रास्ते खास उपकरण से मस्तिष्क की धमनी को बंद करने वाला थक्का खींचकर या खींच-सोख कर निकाला जाता है।",
+        "जांघ किंवा मनगटातून नळीच्या मार्गाने विशेष उपकरणाने मेंदूची धमनी बंद करणारी गुठळी ओढून किंवा शोषून काढली जाते.",
+        "જાંઘ કે કાંડામાંથી નળીના રસ્તે ખાસ ઉપકરણથી મગજની ધમની બંધ કરતો ગઠ્ઠો ખેંચીને કે ચૂસીને કાઢવામાં આવે છે."),
+     [("haemorrhagic_transformation", None), ("failed_recanalisation", None), ("embolic_stroke", None), ("dissection", None), ("no_improvement", None),
+      ("groin", None), ("contrast_reaction", None), ("contrast_kidney", None), ("radiation", None), ("death", None),
+      ("icu", None), ("ventilator", None), ("rehab", None), ("anaesthesia", None)],
+     ["clinical"], ["Time matters: consent should not delay treatment; if the patient cannot consent and family are not available, follow emergency treatment policy."], ["thrombectomy", "MT", "stroke"])
+
+proc("epilepsy-surgery", "functional", "Epilepsy surgery (e.g. anterior temporal lobectomy)", ["control_seizures"],
+     pl("The skull is opened and the part of the brain causing the seizures is removed.",
+        "खोपड़ी खोलकर मस्तिष्क का वह भाग निकाला जाता है जिससे दौरे आते हैं।",
+        "कवटी उघडून झटके निर्माण करणारा मेंदूचा भाग काढला जातो.",
+        "ખોપરી ખોલી મગજનો તે ભાગ કાઢવામાં આવે છે જેનાથી ખેંચ આવે છે."),
+     [("seizures_persist", None), ("visual_field", None), ("memory", None), ("speech", None), ("psych", None), ("stroke", None), ("neurodeficit", None),
+      ("bleeding", None), ("collection", None), ("infection", None), ("csf_leak", None), ("wound_dehiscence", None), ("death", None)] + GENERAL_TAIL,
+     ["clinical"], ["Antiseizure medicines usually continue after surgery.", "Mention driving rules where relevant."], ["ATL", "temporal lobectomy", "epilepsy"])
+
+# ======================= PAEDIATRIC (v0.14) =======================
+proc("mmc-repair", "paediatric", "Myelomeningocele (open spina bifida) repair", ["close_defect"],
+     pl("The open sac on the baby's back is closed in layers, covering the spinal cord with skin.",
+        "बच्चे की पीठ पर खुली थैली को परतों में बंद करके मेरुरज्जु को त्वचा से ढका जाता है।",
+        "बाळाच्या पाठीवरील उघडी पिशवी थरांमध्ये बंद करून मज्जारज्जू त्वचेने झाकला जातो.",
+        "બાળકની પીઠ પરની ખુલ્લી કોથળી સ્તરોમાં બંધ કરી કરોડરજ્જુને ચામડીથી ઢાંકવામાં આવે છે."),
+     [("existing_deficit", None), ("hydrocephalus", None), ("csf_leak", None), ("wound_dehiscence", None), ("infection", None), ("meningitis", None),
+      ("tethering", None), ("bleeding", None), ("resurgery", None), ("death", None)] + GENERAL_TAIL,
+     ["clinical"], ["Most babies need a shunt or ETV for hydrocephalus: explain this before surgery.", "Explain long-term follow-up (bladder, orthopaedics, physiotherapy)."], ["MMC", "spina bifida", "meningomyelocele"])
+
+proc("craniosynostosis", "paediatric", "Craniosynostosis surgery (cranial vault remodelling)", ["reshape_skull"],
+     pl("The fused skull bones are removed, reshaped and fixed back (or released) so the skull has a better shape and the brain has room to grow.",
+        "आपस में जुड़ी खोपड़ी की हड्डियों को निकालकर, आकार देकर फिर से लगाया (या खोला) जाता है, ताकि खोपड़ी का आकार ठीक हो और मस्तिष्क बढ़ सके।",
+        "एकमेकांना जुळलेली कवटीची हाडे काढून, आकार देऊन पुन्हा बसवली (किंवा मोकळी केली) जातात, जेणेकरून कवटीचा आकार सुधारेल व मेंदूला वाढायला जागा मिळेल.",
+        "એકબીજા સાથે જોડાયેલાં ખોપરીનાં હાડકાં કાઢી, આકાર આપી ફરી મૂકાય (કે છૂટાં કરાય) છે, જેથી ખોપરીનો આકાર સુધરે અને મગજને વધવા જગ્યા મળે."),
+     [("blood_loss_major", None), ("air_embolism", None), ("csf_leak", None), ("eye_swelling", None), ("infection", None), ("reossification", None),
+      ("skull_deformity", None), ("seizures", None), ("brain_injury", None), ("implant_failure", None), ("resurgery", None), ("death", None)] + GENERAL_TAIL,
+     ["clinical"], ["Explain the blood transfusion plan; most children need blood.", "Swelling of the face and eyes for a few days is expected."], ["craniosynostosis", "CVR", "synostosis"])
 
 NOT_BUILT = []

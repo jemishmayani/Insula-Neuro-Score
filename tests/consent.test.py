@@ -30,6 +30,10 @@ async def main():
                 n = await pg.locator(".cs-row").count(); exp = len([x for x in D["procedures"] if x["specialty"] == s["id"]])
                 if n != exp: missing.append((s["id"], n, exp))
             check("each sub-specialty lists all its procedures", not missing, str(missing))
+            await pg.goto(U + "#/consent/c/critical"); await pg.wait_for_selector(".cs-row")
+            crit = await pg.locator(".cs-row a").evaluate_all("els => els.map(e => e.getAttribute('href').split('/').pop())")
+            need = ["lumbar-puncture", "central-line", "arterial-line", "urinary-catheter", "intubation", "tracheostomy"]
+            check("Critical care lists LP, central line, arterial line, urinary catheter, intubation, tracheostomy", all(n in crit for n in need), str(crit))
             await pg.goto(U + "#/consent/c/spine"); await pg.wait_for_selector(".cs-row")
             await pg.locator(".cs-row a").first.click(); await pg.wait_for_selector(".cs-risks")
             check("tapping a procedure opens its page", (await h()).startswith("#/consent/p/"))

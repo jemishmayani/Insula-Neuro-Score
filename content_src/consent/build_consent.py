@@ -101,7 +101,7 @@ out = dict(
     languages=LANGUAGES,
     specialties=[dict(id=s[0], name=s[1], glyph=s[2], description=s[3]) for s in SPECIALTIES],
     bands=dict(c="Common (more than 5%)", u="Uncommon (1–5%)", r="Rare (less than 1%)"),
-    sourceLabels=dict(draft="Department consent drafts", form="Reference hospital consent form"),
+    sourceLabels=dict(draft="Department consent drafts", form="Reference hospital consent form", clinical="Standard clinical references (listed in docs/CONSENT.md)"),
     terms=terms, aims=aims, procedures=procedures,
     pattern=dict(blocks=[{k: v for k, v in b.items()} for b in PATTERN], placeholders=PLACEHOLDERS, signature=SIGNATURE),
     checklist=[dict(id=c["id"], title=c["title"], items=[dict(text=i[0], source=i[1]) for i in c["items"]]) for c in CHECKLIST],
