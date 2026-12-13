@@ -325,13 +325,13 @@
   function segTarget(g) { return g.querySelector(':scope > [aria-pressed="true"], :scope > [aria-current="page"], :scope > .is-on'); }
   function segGroups() { return document.querySelectorAll(".segmented, .bottomnav"); }
   function placeSeg(g, animate) {
-    var t = segTarget(g); if (!t) { g.classList.remove("has-thumb"); return; }
+    var t = segTarget(g); if (!t) { if (g.classList.contains("has-thumb")) g.classList.remove("has-thumb"); return; }
     var x = t.offsetLeft, w = t.offsetWidth, y = t.offsetTop, h = t.offsetHeight, key = g.classList.contains("bottomnav") ? "nav" : segKey(g), prev = g._seg || segMemo[key];
     var same = prev && prev.x === x && prev.w === w && prev.y === y && prev.h === h;
     if (same && g._seg && g.classList.contains("has-thumb")) return;   // nothing moved: never interrupt a running slide
     g._seg = segMemo[key] = { x: x, w: w, y: y, h: h };
     g.style.setProperty("--seg-x", x + "px"); g.style.setProperty("--seg-w", w + "px"); g.style.setProperty("--seg-y", y + "px"); g.style.setProperty("--seg-h", h + "px");
-    g.classList.add("has-thumb");
+    if (!g.classList.contains("has-thumb")) g.classList.add("has-thumb");
     var reduce = global.matchMedia && global.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (!animate || !prev || same || reduce || Date.now() - segClickAt > 1500 || !g.animate) return;
     // Slide the gold thumb from where it was to the chosen option (Web Animations on the ::before thumb).
@@ -348,9 +348,12 @@
   function refreshSegs(animate) { if (typeof document === "undefined") return; segGroups().forEach(function (g) { placeSeg(g, animate); }); }
   if (typeof document !== "undefined" && global.MutationObserver) {
     var segQueued = false;
-    new MutationObserver(function () {
-      if (segQueued) return; segQueued = true;
-      (global.requestAnimationFrame || setTimeout)(function () { segQueued = false; refreshSegs(true); });
+    // Runs as a microtask right after the DOM changes, before the next paint, so the new state never flashes.
+    new MutationObserver(function (records) {
+      // ignore the class changes this code makes on the toggles themselves (has-thumb, is-sliding)
+      var relevant = records.some(function (m) { return !(m.type === "attributes" && m.attributeName === "class" && m.target.classList && (m.target.classList.contains("segmented") || m.target.classList.contains("bottomnav"))); });
+      if (!relevant || segQueued) return; segQueued = true;
+      Promise.resolve().then(function () { segQueued = false; refreshSegs(true); });
     }).observe(document.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["aria-pressed", "aria-current", "class"] });
     global.addEventListener("resize", function () { refreshSegs(false); });
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { refreshSegs(false); });

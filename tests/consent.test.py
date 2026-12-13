@@ -22,7 +22,9 @@ async def main():
             cards = await pg.locator("#specialties .category-card").count()
             check(f"all {len(D['specialties'])} sub-specialties listed", cards == len(D["specialties"]), str(cards))
             check("counts say 'procedures'", "procedure" in await pg.locator("#specialties .category-card").first.inner_text())
-            check("language picker shows every registered language", await pg.locator('[data-act="consent-lang"]').count() == len(LANGS))
+            check("no language picker on the consent root (it is on each procedure page)", await pg.locator('[data-act="consent-lang"]').count() == 0)
+            await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks")
+            check("procedure page: language picker shows every registered language", await pg.locator('[data-act="consent-lang"]').count() == len(LANGS))
             # ---- every sub-specialty lists its procedures, every procedure opens ----
             missing = []
             for s in D["specialties"]:
@@ -181,9 +183,10 @@ async def main():
             # ---- v0.17: refusal of treatment / LAMA ----
             await pg.goto(U + "#/consent/p/craniotomy-haematoma"); await pg.wait_for_selector(".cs-risks")
             await pg.click('[data-act="consent-lang"][data-value="en"]')
-            await pg.click('.cs-refusal-sec .cl-btn'); await pg.wait_for_timeout(350)
+            await pg.click('.cs-refusal-sec > .cl-h .cl-btn'); await pg.wait_for_timeout(350)
             await pg.fill("#csf-doctor-rf", "Ref Doctor"); await pg.fill("#csf-patient-rf", "Ref Patient")
             rf = await pg.locator("#rf-preview").inner_text()
+            check("an empty 'alternatives' field is left out of the preview", "alternatives discussed" not in rf and "Other options, and their limits" not in rf)
             check("refusal record: title, diagnosis, treatment advised, urgent, risks of refusing, return advice, change of mind", all(k in rf for k in [
                 "Informed Refusal of Treatment", "Ref Patient", "advised the following treatment", "needed urgently", "may happen if this treatment is not done", "Risk to life (death)",
                 "come back at once", "can be changed at any time", "do not give consent"]), rf[:300])
@@ -200,7 +203,7 @@ async def main():
             await pg.uncheck('[data-rf-risk="seizures"]'); await pg.fill("#csf-rf-other", "Bleeding may continue")
             rf = await pg.locator("#rf-preview").inner_text()
             check("risk list follows the ticks and adds other risks", "Fits (seizures)\nRisk" not in rf and "Bleeding may continue" in rf)
-            await pg.click('[data-act="consent-lang"][data-value="hi"]'); await pg.click('.cs-refusal-sec .cl-btn') if await pg.locator('.cs-refusal-sec .cl-btn').get_attribute("aria-expanded") == "false" else None
+            await pg.click('[data-act="consent-lang"][data-value="hi"]'); await pg.click('.cs-refusal-sec > .cl-h .cl-btn') if await pg.locator('.cs-refusal-sec > .cl-h .cl-btn').get_attribute("aria-expanded") == "false" else None
             await pg.wait_for_timeout(300)
             hi = await pg.locator("#rf-preview").inner_text()
             check("Hindi LAMA wording in Hindi with 'हमारा' resolved", "चिकित्सकीय सलाह के विरुद्ध" in hi and "हमारा" in hi and "मेरा / हमारा" not in hi, hi[:200])
@@ -260,11 +263,13 @@ async def main():
             sheet = await pg.evaluate("window.__sheet || ''")
             check("the chosen hospital's header prints at the top, above the details band", sheet.index("ps-letter") < sheet.index("ps-details") and "data:image/jpeg" in sheet)
             await pg.evaluate("window.dispatchEvent(new Event('afterprint'))")
-            if await pg.locator('.cs-refusal-sec .cl-btn').get_attribute("aria-expanded") == "false": await pg.click('.cs-refusal-sec .cl-btn'); await pg.wait_for_timeout(350)
+            if await pg.locator('.cs-refusal-sec > .cl-h .cl-btn').get_attribute("aria-expanded") == "false": await pg.click('.cs-refusal-sec > .cl-h .cl-btn'); await pg.wait_for_timeout(350)
             ticked = await pg.locator('[data-rf-risk]:checked').evaluate_all("els => els.map(e => e.getAttribute('data-rf-risk'))")
             first = await pg.locator('[data-rf-risk]').evaluate_all("els => els.slice(0, 5).map(e => e.getAttribute('data-rf-risk'))")
             check("refusal: EVD's own risks ticked and listed first (hydrocephalus, coma, herniation, vision, death)", ticked == D["refusal"]["procRisks"]["evd"] and first == D["refusal"]["procRisks"]["evd"], str(ticked))
-            check("refusal: more risks available to tick", await pg.locator('[data-rf-risk]').count() >= 25)
+            check("refusal: more risks available to tick, grouped by body system", await pg.locator('[data-rf-risk]').count() >= 25 and await pg.locator(".rf-more .rf-group-h").count() >= 4)
+            check("the usual risks are shown first; the rest wait under 'More risks to add'", await pg.locator(".rf-own [data-rf-risk]").count() == len(D["refusal"]["procRisks"]["evd"]) and await pg.locator(".rf-more .cl-btn").get_attribute("aria-expanded") == "false")
+            await pg.click(".rf-more .cl-btn"); await pg.wait_for_timeout(350)
             await pg.check('[data-rf-risk="infection"]')
             check("ticking another risk adds it", "Infection spreads" in await pg.locator("#rf-preview").inner_text())
             for k in ["savedDoctors", "savedHospitals"]:

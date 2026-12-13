@@ -164,6 +164,16 @@ RISKS = [
     _r("death", "Risk to life (death)", "जान का खतरा (मृत्यु)", "जिवाला धोका (मृत्यू)", "જીવનું જોખમ (મૃત્યુ)"),
 ]
 
+# How the risks are grouped on the form (English UI headings), in this order.
+RISK_GROUPS = [
+    ("brain", "Brain", ["coma", "herniation", "hydrocephalus", "rebleed", "stroke", "disability", "vision", "seizures", "tumour", "cosmetic", "development"]),
+    ("spine", "Spine, nerves and pain", ["paralysis", "nerve", "instability", "pain", "symptoms"]),
+    ("infection", "Infection and fluid leaks", ["infection", "csfleak"]),
+    ("body", "Breathing, feeding and the body", ["airway", "breathing", "aspiration", "lung", "nutrition", "retention", "blood", "hormones"]),
+    ("care", "Diagnosis and care", ["diagnosis", "monitoring", "disease"]),
+    ("general", "General", ["worse", "later", "death"]),
+]
+
 _CERV = ["worse", "paralysis", "breathing", "pain", "later"]
 PROC_RISKS = {
     "burr-hole-sdh": ["worse", "coma", "herniation", "disability", "seizures", "later", "death"],

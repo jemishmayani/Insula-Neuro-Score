@@ -198,11 +198,26 @@
 
   /* ---------------- frame ---------------- */
   function frame(o) {
-    var actions = (o.actions || []).concat(o.noSettings ? [] : [UI.IconButton({ icon: "settings", label: "Settings", href: "#/settings" })]);
+    var actions = (o.actions || []).concat(o.search ? [searchDock(o.search)] : []).concat(o.noSettings ? [] : [UI.IconButton({ icon: "settings", label: "Settings", href: "#/settings" })]);
     return UI.AppBar({ title: o.title, back: o.back, brand: o.brand, actions: actions }) +
       '<main id="main" class="content' + (o.wide ? " wide" : "") + '" tabindex="-1">' + o.body + "</main>" +
       UI.BottomNavigation({ active: o.tab, items: TABS });
   }
+  /* Search that docks: while scrolling down, the search bar shrinks into a magnifier beside Settings;
+     tapping the magnifier brings the bar back and focuses it. */
+  function searchDock(id) { return '<button type="button" class="icon-button search-dock" data-act="search-dock" data-for="' + id + '" aria-label="Search" tabindex="-1">' + UI.icon("search") + "</button>"; }
+  var dockRaf = 0;
+  function dockUpdate() {
+    dockRaf = 0;
+    var bar = document.querySelector("main .searchbar, .hero .searchbar"), docks = document.querySelectorAll(".search-dock"), mini = document.querySelector(".mini-bar");
+    if (!bar) return;
+    var top = (document.querySelector(".appbar:not(.hero)") || { getBoundingClientRect: function () { return { bottom: 0 }; } }).getBoundingClientRect().bottom;
+    var r = bar.getBoundingClientRect(), p = Math.max(0, Math.min(1, (top + 56 - r.top) / 56));
+    if (!bar.closest(".hero")) { bar.style.clipPath = p ? "inset(0 0 0 " + (70 * p).toFixed(1) + "% round 14px)" : ""; bar.style.opacity = p ? (1 - 0.85 * p).toFixed(3) : ""; }
+    docks.forEach(function (d) { var on = p >= 1; d.classList.toggle("is-on", on); d.tabIndex = on ? 0 : -1; d.setAttribute("aria-hidden", String(!on)); });
+    if (mini) { var shown = r.bottom < 0; mini.classList.toggle("is-on", shown); mini.setAttribute("aria-hidden", String(!shown)); }
+  }
+  window.addEventListener("scroll", function () { if (!dockRaf) dockRaf = requestAnimationFrame(dockUpdate); }, { passive: true });
   function paint(html, opts) {
     var prevFocusAct = null;
     root.innerHTML = '<div class="shell">' + html + "</div>";
@@ -213,6 +228,7 @@
     window.scrollTo(0, y);
     if (!goingBack && opts && opts.focusMain !== false) { var m = document.getElementById("main"); if (m) m.focus({ preventScroll: true }); }
     goingBack = false;
+    dockUpdate();
     return prevFocusAct;
   }
   function toast(msg, action) {
@@ -316,7 +332,10 @@
       sections.map(function (h) { return homeSection(h.id, st); }).join("") +
       (sections.length ? "" : UI.EmptyState({ title: "All Home sections are hidden", message: "Choose which sections to show in Settings.", action: UI.SecondaryButton({ label: "Customise Home", href: "#/settings/home", icon: "settings" }) })) +
       '<div class="section home-foot"><a class="section-action" href="#/settings/home" data-nav>' + UI.icon("settings") + " Customise Home</a></div></div>";
-    paint(hero + '<main id="main" class="content home" tabindex="-1">' + body + "</main>" + UI.BottomNavigation({ active: "home", items: TABS }), { title: "Home" });
+    var mini = '<div class="mini-bar" aria-hidden="true"><img class="mini-mark" src="img/mark.svg" alt=""><span class="mini-wm" aria-hidden="true">INSULA</span>' +
+      '<button type="button" class="icon-button search-dock is-mini" data-act="search-dock" data-for="search" aria-label="Search">' + UI.icon("search") + "</button>" +
+      UI.IconButton({ icon: "settings", label: "Settings", href: "#/settings" }) + "</div>";
+    paint(hero + mini + '<main id="main" class="content home" tabindex="-1">' + body + "</main>" + UI.BottomNavigation({ active: "home", items: TABS }), { title: "Home" });
   }
   function favoritesScreen() {
     var st = Store.get();
@@ -399,7 +418,7 @@
       UI.Section({ id: "cats", title: "Scores & Grades", body: cats.length ? '<div class="category-grid">' + cats.map(card).join("") + "</div>"
         : UI.EmptyState({ title: "All groups are hidden", message: "Show groups again in Settings.", action: UI.SecondaryButton({ label: "Manage groups", href: "#/settings/groups", icon: "settings" }) }) }) +
       (hiddenN ? '<p class="lede" style="margin-top:var(--space-4)">' + hiddenN + " hidden group" + (hiddenN > 1 ? "s" : "") + '. <a href="#/settings/groups" data-nav>Manage groups</a></p>' : "") + "</div>";
-    paint(frame({ title: tab === "calculate" ? "Calculate" : "Guide", tab: tab, body: body, wide: true }), { title: tab === "calculate" ? "Calculate" : "Guide" });
+    paint(frame({ title: tab === "calculate" ? "Calculate" : "Guide", tab: tab, body: body, wide: true, search: "search" }), { title: tab === "calculate" ? "Calculate" : "Guide" });
   }
   function categoryScreen(tab, catId) {
     var c = category(catId);
@@ -511,7 +530,7 @@
       });
       return;
     }
-    if (!r.kind) return paint(frame({ title: "Consent", tab: "consent", body: C.rootBody(Store), wide: true }), { title: "Consent" });
+    if (!r.kind) return paint(frame({ title: "Consent", tab: "consent", body: C.rootBody(Store), wide: true, search: "consent-search" }), { title: "Consent" });
     if (r.kind === "checklist") return paint(frame({ title: "Before you take consent", tab: "consent", back: true, body: C.checklistBody() }), { title: "Consent checklist" });
     if (r.kind === "c") {
       var sp = data.specById[r.id]; if (!sp) return notFound("This sub-specialty does not exist.");
@@ -595,7 +614,7 @@
       UI.Section({ id: "s-data", title: "Data on this device", body: '<div class="btn-row">' +
         UI.SecondaryButton({ label: "Reset all settings", icon: "reset", act: "reset-all" }) + "</div>" +
         (Store.storageAvailable() ? "" : '<div style="margin-top:var(--space-3)">' + UI.WarningBanner({ title: "Settings cannot be saved", message: "Device storage is unavailable. Changes will last only until the app closes." }) + "</div>") }) +
-      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.19.2 (87 scores &amp; grades · consent guide for 68 procedures)</p>' +
+      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.19.3 (87 scores &amp; grades · consent guide for 68 procedures)</p>' +
         '<p class="lede">A clinical calculation tool and reference guide. It does not diagnose and does not make treatment decisions. Works fully offline; preferences are stored only on this device. No patient data is collected or stored.</p>' +
         UI.SecondaryButton({ label: "Design system", icon: "eye", href: "#/settings/gallery", block: true }) + "</div>" });
     // Settings are grouped into pages: the index lists them; each page shows its own sections.
@@ -720,6 +739,12 @@
     var act = b.getAttribute("data-act"), d = b.dataset;
     switch (act) {
       case "back": if (!window.handleBack()) replaceTo(startHash()); break;
+      case "search-dock": {
+        var sInp = document.getElementById(d.for); if (!sInp) break;
+        var smooth = !(reduceMotion && reduceMotion.matches);
+        window.scrollTo({ top: 0, behavior: smooth ? "smooth" : "auto" });
+        setTimeout(function () { sInp.focus({ preventScroll: true }); }, smooth ? 380 : 0); break;
+      }
       case "clear-search": var inp = document.getElementById(d.for); inp.value = ""; if (d.for === "consent-search") window.Consent.renderSearch(""); else renderSearch(""); inp.focus(); break;
       case "toggle-favorite": {
         var key = d.key || "favorites", on = Store.get()[key].indexOf(d.id) < 0, noun = key === "favoriteGuides" ? "favorite guides" : "favorite scores";

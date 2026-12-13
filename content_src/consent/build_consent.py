@@ -175,7 +175,7 @@ out = dict(
     pattern=dict(blocks=[{k: v for k, v in b.items() if k not in ("origin", "why")} for b in PATTERN], placeholders=PLACEHOLDERS, signature=SIGNATURE, pronouns=PRONOUNS),
     checklist=[dict(id=c["id"], title=c["title"], items=[dict(text=i[0]) for i in c["items"]]) for c in CHECKLIST],
     notBuilt=NOT_BUILT,
-    refusal=dict(titles=RF.TITLES, blocks=RF.BLOCKS, risks=RF.RISKS, warn=RF.WARN, procRisks=RF.PROC_RISKS, placeholders=RF.PLACEHOLDERS, witness=RF.WITNESS, doctorNote=RF.DOCTOR_NOTE, ownDefaults=RF.OWN_DEFAULTS),
+    refusal=dict(titles=RF.TITLES, blocks=RF.BLOCKS, risks=RF.RISKS, warn=RF.WARN, procRisks=RF.PROC_RISKS, riskGroups=[dict(id=g[0], title=g[1], items=g[2]) for g in RF.RISK_GROUPS], placeholders=RF.PLACEHOLDERS, witness=RF.WITNESS, doctorNote=RF.DOCTOR_NOTE, ownDefaults=RF.OWN_DEFAULTS),
 )
 # Refusal / LAMA pattern: every string in every registered language; ids unique; default rules refer to real sub-specialties.
 for k, v in list(RF.TITLES.items()) + [("witness", RF.WITNESS)] + list(RF.PLACEHOLDERS.items()):
@@ -183,6 +183,9 @@ for k, v in list(RF.TITLES.items()) + [("witness", RF.WITNESS)] + list(RF.PLACEH
 for b in RF.BLOCKS:
     need_langs(b, f"refusal block {b['id']}")
 risk_ids = {x["id"] for x in RF.RISKS}
+grouped = [i for g in RF.RISK_GROUPS for i in g[2]]
+if sorted(grouped) != sorted(risk_ids):
+    errors.append("refusal: every risk must be in exactly one group (RISK_GROUPS)")
 for pid in ids:
     if pid not in RF.PROC_RISKS:
         errors.append(f"refusal: no default risks of refusing for {pid}")

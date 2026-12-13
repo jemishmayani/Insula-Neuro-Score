@@ -84,7 +84,6 @@
     }).join("");
     return UI.SearchBar({ id: "consent-search", placeholder: "Search procedures", label: "Search procedures" }) + '<div id="search-results" aria-live="polite"></div><div id="page-body">' +
       '<p class="lede">What to explain, which complications to mention and how to write the consent, for each procedure. A teaching aid: always use your hospital\'s approved consent form.</p>' +
-      langPicker(lc, store) +
       '<a class="cs-check-link" href="#/consent/checklist" data-nav><span class="row-icon" aria-hidden="true">' + UI.icon("consent") + '</span><span class="text"><span class="title">Before you take consent</span><span class="sub">Who consents, what to explain, what to record, what not to write</span></span>' + UI.icon("chevron", "chev") + "</a>" +
       UI.Section({ id: "specialties", title: "Sub-specialties", body: '<div class="category-grid">' + cards + "</div>" }) + "</div>";
   }
@@ -263,6 +262,7 @@
       if (b.decider && b.decider !== f.rfDecider) return;
       if (b.when === "urgent" && !f.rfUrgent) return;
       if (b.when === "reason" && !vals.reason) return;
+      if (b.id === "alternatives" && !vals.alternatives) return;   // left empty: not shown
       if (b.when === "interpreter" && !f.interpreter) return;
       var head = withNames(pronouns(b[lc] || b.en, lc, f.signer), f, lc);
       var v = b.id === "capacity_relative" ? Object.assign({}, vals, { relation: f.rfDrel.trim() }) : vals;
@@ -319,8 +319,9 @@
     var body = m.map(function (b) {
       if (b.kind === "title") return '<h1 class="ps-title" lang="' + lc + '">' + esc(b.text) + "</h1>";
       if (b.kind === "line") return '<p class="ps-line" lang="' + lc + '">' + htmlFill(b.text) + "</p>";
+      // Lists use a grid (not CSS columns) so a page break never cuts through a line; numbers are written out.
       if (b.kind === "list") return '<section class="ps-block' + (b.box ? " ps-box ps-" + b.box : "") + '" lang="' + lc + '"><p class="ps-line ps-lead">' + esc(b.text) + '</p><ol class="ps-list' + (b.items.length > 8 ? " two-col" : "") + '">' +
-        b.items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ol></section>";
+        b.items.map(function (i, k) { return '<li><span class="ps-n">' + (k + 1) + ".</span><span>" + esc(i) + "</span></li>"; }).join("") + "</ol></section>";
       if (b.kind === "footnote") return '<div class="ps-refused" lang="' + lc + '"><span>' + esc(b.text) + '</span><span class="ps-v"></span></div>';
       if (b.kind === "sign") return '<section class="ps-signs" lang="' + lc + '">' + b.rows.map(function (r) {
           var by = {}; r.fields.forEach(function (x) { by[x.key] = x; });
@@ -434,7 +435,16 @@
   }
   function refusalHTML(p, lc) {
     var f = form(p), RF = DATA.refusal;
-    var risks = rfRiskOrder(p).map(function (x) { return check(x.id, x.en, f.rfRisks[x.id], "data-rf-risk"); }).join("");
+    // Usual risks for this procedure first; every other risk sits in a "More risks" panel, grouped by body system.
+    var own = (RF.procRisks || {})[p.id] || [], byId = {}; RF.risks.forEach(function (x) { byId[x.id] = x; });
+    var box = function (x) { return check(x.id, x.en, f.rfRisks[x.id], "data-rf-risk"); };
+    var more = (RF.riskGroups || []).map(function (g) {
+      var items = g.items.filter(function (id) { return own.indexOf(id) < 0 && byId[id]; });
+      return items.length ? '<div class="rf-group"><h4 class="rf-group-h">' + esc(g.title) + '</h4><div class="cs-checks rf-list">' + items.map(function (id) { return box(byId[id]); }).join("") + "</div></div>" : "";
+    }).join("");
+    var nMore = RF.risks.length - own.length;
+    var risks = '<div class="cs-checks rf-list rf-own">' + own.map(function (id) { return byId[id] ? box(byId[id]) : ""; }).join("") + "</div>" +
+      UI.Collapsible({ key: "rf-more", title: "More risks to add", count: nMore, icon: "plus", open: false, cls: "rf-more", body: more });
     var warn = RF.warn.map(function (x) { return check(x.id, x.en, f.rfWarn[x.id], "data-rf-warn"); }).join("");
     var form_ = '<div class="cs-form">' + MEMO +
       seg("What is being recorded", "rf-mode-l", "rf-mode", [["refuse", "Refuses treatment"], ["lama", "Leaves (LAMA)"]], f.rfMode) +
@@ -443,7 +453,7 @@
       input("dx-rf", "Diagnosis in simple words (" + langOf(lc).name + ")", fieldVal(f, "dx", lc, dxDefault(p, lc)), { key: "dx", multiline: true, lang: lc }) +
       input("plain-rf", "Treatment advised, in simple words (" + langOf(lc).name + ")", fieldVal(f, "plain", lc, plainDefault(p, lc)), { key: "plain", multiline: true, lang: lc }) +
       '<div class="cs-checks">' + check("rfUrgent", "Treatment is needed urgently", f.rfUrgent) + "</div>" +
-      '<div class="cs-field"><span class="cs-field-l">Risks of refusing or delaying, explained</span><span class="cs-field-hint">Ticked: the usual risks for this procedure. Tick or untick to match what you explained.</span><div class="cs-checks">' + risks + "</div>" +
+      '<div class="cs-field"><span class="cs-field-l">Risks of refusing or delaying, explained</span><span class="cs-field-hint">Ticked: the usual risks for this procedure. Tick or untick to match what you explained.</span>' + risks +
         input("rf-other", "Other risks explained (" + langOf(lc).name + ", optional)", f.rfOther, { key: "rfOther", lang: lc }) + "</div>" +
       input("rf-alt", "Alternatives discussed, and their limits (" + langOf(lc).name + ")", f.rfAlt, { key: "rfAlt", multiline: true, lang: lc, placeholder: "e.g. treatment in another hospital; medicines alone, which cannot remove the clot" }) +
       seg("Who decided", "rf-dec-l", "rf-decider", [["patient", "The patient (able to decide)"], ["relative", "A relative (patient cannot decide)"]], f.rfDecider) +

@@ -3,6 +3,21 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.19.3] - 2026-12-14
+### Added
+- **Docking search:** as you scroll down Calculate, Guide or Consent, the search bar shrinks away and a magnifier appears beside Settings. Tapping it scrolls back up and puts the cursor in the search box. On Home, a compact bar (logo, magnifier, Settings) slides in once the header has scrolled away.
+
+### Changed
+- **Refusal / LAMA risks:** the usual risks for the procedure are listed first and ticked. All the others sit in a closed "More risks to add" panel, grouped under Brain; Spine, nerves and pain; Infection and fluid leaks; Breathing, feeding and the body; Diagnosis and care; and General. Each risk is a tidy row.
+- **Language picker:** it is now on each procedure page only, not at the top of the Consent section.
+- **Result bar on calculators:** a rounded floating card above the navigation bar, matching its shape.
+- **Paper preview:** the coloured strip at the top is removed, leaving an even sheet of paper.
+
+### Fixed
+- **Bottom navigation animation:** the new tab's gold background briefly flashed before the pill slid, so two tabs looked selected. Now only the sliding pill moves.
+- **Lines split across pages:** printed text no longer breaks mid-line across pages. Lists are laid out so a page break falls between lines, and paragraphs are not split at the bottom of a page.
+- **Empty "alternatives discussed":** when left empty, this line is left out of the preview, the copied text and the PDF.
+
 ## [0.19.2] - 2026-12-14
 ### Fixed
 - **Blanks on the printed sheet** (for example, "alternatives discussed" when left empty) are now neat writing lines with a small grey hint. They sit on the same line as the sentence, and the full stop follows the line.
