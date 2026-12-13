@@ -213,11 +213,13 @@
         details.map(function (d) { return controlHTML(d, answers[d.id]); }).join("") + "</section>" : "");
     el.innerHTML = '<div class="detail-grid two calc"><form class="calc-inputs" novalidate onsubmit="return false" aria-label="' + esc(score.abbreviation) + ' inputs">' +
       (score.calculatorNotice ? '<div class="calc-notice">' + (score.calculatorNotice.tone === "warning" ? UI.WarningBanner : UI.InfoBanner)({ title: score.calculatorNotice.title, message: score.calculatorNotice.message }) + "</div>" : "") +
+      (global.Diagrams && Diagrams.has(score.id) ? '<div class="calc-diagram">' + UI.Collapsible({ key: "diagram", title: Diagrams.title(score.id), icon: "target", open: true, cls: "diagram-sec", body: Diagrams.html(score.id) }) + "</div>" : "") +
       '<div class="calc-progress" aria-live="polite"></div>' + grouped + '</form><div class="aside"><section id="result" aria-label="Result" tabindex="-1"></section></div></div>' +
       '<button type="button" class="result-bar" data-act="calc-jump" aria-label="Jump to result"></button>';
 
     var last = null, lastSig = null, barHidden = false;
-    var plan = opts.onCase ? sitePlan(score) : null, virtualSite = null;
+    var plan = opts.onCase ? sitePlan(score) : null, virtualSite = null, diagramKey = null;
+    el.addEventListener("focusin", function (ev) { var k = ev.target.getAttribute && ev.target.getAttribute("data-input"); if (global.Diagrams && k !== diagramKey) { diagramKey = k; Diagrams.sync(el, score.id, answers, k); } });
     function caseUI() {
       if (!plan) return null;
       var saved = opts.caseSaved ? opts.caseSaved(score.id) : [], t = siteTarget(plan, answers, virtualSite);
@@ -227,6 +229,7 @@
     function update(changedId) {
       var r = Engine.calculate(score, answers); last = r;
       // Avoid unnecessary DOM work: rebuild the result panel only when the result actually changed.
+      if (global.Diagrams) Diagrams.sync(el, score.id, answers, diagramKey);
       var cui = caseUI();
       var sig = JSON.stringify([r.status, r.display, r.formula, r.state, r.warnings, r.insights, r.limitations, r.breakdown, cui && cui.key]);
       if (sig !== lastSig) {
@@ -386,6 +389,7 @@
 
     /* 1 Overview: highlight box, at-a-glance table, key warnings (limitations surfaced at the top) */
     var overview = infoBox(null, "<p>" + esc(g.what) + "</p>", "primary") +
+      (global.Diagrams && Diagrams.has(score.id) ? '<div class="guide-diagram" data-block="diagram"><h4 class="sub-h">' + UI.icon("target") + " " + esc(Diagrams.title(score.id)) + "</h4>" + Diagrams.html(score.id) + "</div>" : "") +
       factTable([["Type", esc(TYPE_LABEL[score.itemType] || "Score")], ["Result type", pres ? esc(pres.typeLabel) : ""]].concat(score.itemType === "rule" ? [] : [["Range", esc(rangeLabel(score))]]).concat([
                  ["Components", (function () { var n = score.inputDefinitions.filter(function (d) { return !d.detail; }).length; return n + (score.itemType === "score" ? " scored input" : " input") + (n === 1 ? "" : "s"); })()],
                  ["Version", esc(score.version.label)], ["Category", esc(score.subcategory)], ["Review", /pending/i.test(score.reviewStatus) ? "Pending independent clinician review" : esc(score.reviewStatus)]])) +

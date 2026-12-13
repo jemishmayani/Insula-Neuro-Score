@@ -150,6 +150,16 @@ async def main():
             check("case note carries the site label without typing", "MRC power (Right upper limb) 4/5" in await pg.inner_text("main"))
             await pg.goto(U + "#/calculate/s/hb"); await pg.wait_for_selector(".case-site")
             check("House-Brackmann: left and right only", await pg.locator(".case-site").count() == 2)
+            # ---- v0.21: measurement diagrams ----
+            for sid in ["ichvolume", "knosp", "meyerding", "andersondalonzo"]:
+                await pg.goto(U + "#/calculate/s/" + sid); await pg.wait_for_selector(".diagram-svg")
+                ok = await pg.evaluate("(() => { const s = document.querySelector('.diagram-svg'); return s.getAttribute('role') === 'img' && s.getAttribute('aria-label').length > 40 && [...s.querySelectorAll('text')].every(t => parseFloat(getComputedStyle(t).fontSize) >= 11); })()")
+                check(f"{sid}: measurement diagram with a label and legible text", ok)
+            await pg.goto(U + "#/calculate/s/knosp"); await pg.wait_for_selector(".diagram-svg")
+            await pick(pg, "g", "4"); await pg.wait_for_timeout(150)
+            check("Knosp: choosing 3A lights up its zone", await pg.evaluate("document.querySelector('[data-v=\"4\"]').classList.contains('is-hl')"))
+            await pg.goto(U + "#/guide/s/meyerding"); await pg.wait_for_selector(".guide-diagram .diagram-svg")
+            check("diagram also shown in the guide", True)
             check("no JavaScript errors", not errs, str(errs[:3]))
             await b.close()
     finally:
