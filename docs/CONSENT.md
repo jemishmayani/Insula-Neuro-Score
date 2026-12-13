@@ -60,6 +60,10 @@ Consent tab → sub-specialty → procedure → procedure page:
 
   A live preview updates as you type, and **Copy text** copies the filled-in consent. Typed details stay in memory only and are never written to device storage.
 
+## Native wording (v0.16)
+
+The diagnosis and "operation in simple words" for every procedure are written separately in Hindi, Marathi and Gujarati (`content_src/consent/idiomatic.py`), the way each language describes the condition to families, with the English clinical term in brackets. Complication and aim wording uses everyday vocabulary (`LAY` replacements in the build). Patient titles and the doctor's "Dr." prefix are localised and carried into the signature lines.
+
 ## Sources
 
 - **Department consent drafts** (Marathi, Hindi, English): procedure lists, aims, complications and Marathi/Hindi wording.

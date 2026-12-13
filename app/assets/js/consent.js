@@ -131,11 +131,16 @@
 
   /* ---- How to put this on paper: form state (memory only) ---- */
   function form(p) {
-    return FORMS[p.id] || (FORMS[p.id] = { doctor: "", patient: "", side: "", signer: "both", interpreter: false, ilang: "", iname: "", irel: "",
+    return FORMS[p.id] || (FORMS[p.id] = { doctor: "", patient: "", pprefix: "", side: "", signer: "both", interpreter: false, ilang: "", iname: "", irel: "",
       witness: true, blood: true, extension: true, emergency: !!p.emergency, dx: {}, plain: {} });
   }
   function dxDefault(p, lc) { return p.diagnosis ? (p.diagnosis[lc] || p.diagnosis.en) : ""; }
   function plainDefault(p, lc) { return tx(p.plain.t, lc).text; }
+  function docPrefix(lc) { var d = (DATA.prefixes || {}).doctor || {}; return d[lc] || d.en || "Dr."; }
+  function patPrefix(f, lc) {
+    var o = ((DATA.prefixes || {}).patient || []).filter(function (x) { return x.id === f.pprefix; })[0];
+    return o ? (o[lc] || o.en) : "";
+  }
   function fieldVal(f, key, lc, def) { return f[key][lc] != null ? f[key][lc] : def; }
   function pronouns(text, lc, signer) {
     if (signer === "both") return text;
@@ -151,14 +156,18 @@
   }
   function htmlFill(s) { return esc(s).replace(/\u0001/g, '<span class="cs-ph">').replace(/\u0002/g, "</span>").replace(/\u0003/g, '<span class="cs-filled">').replace(/\u0004/g, "</span>"); }
   function textFill(s) { return s.replace(/\u0001/g, "[").replace(/\u0002/g, "]").replace(/[\u0003\u0004]/g, ""); }
+  function cleanDoctor(v) { return v.trim().replace(/^(dr\.?|डॉ\.?|ડૉ\.?)\s*/i, ""); }
   function paperModel(p, lc) {
     var f = form(p);
     var vals = { operation: p.name, plain: fieldVal(f, "plain", lc, plainDefault(p, lc)).trim(), diagnosis: fieldVal(f, "dx", lc, dxDefault(p, lc)).trim(),
-      doctor: f.doctor.trim().replace(/^(dr\.?|डॉ\.?|ડૉ\.?)\s*/i, ""), patient: f.patient.trim(), side: f.side.trim(), language: f.ilang.trim(), interpreter: f.iname.trim(), relation: f.irel.trim() };
+      doctor: cleanDoctor(f.doctor), patient: f.patient.trim(), side: f.side.trim(), language: f.ilang.trim(), interpreter: f.iname.trim(), relation: f.irel.trim() };
     var out = [];
     DATA.pattern.blocks.forEach(function (b) {
       if (b.toggle && !f[b.toggle]) return;
       var head = pronouns(b[lc] || b.en, lc, f.signer);
+      var pp = patPrefix(f, lc);
+      head = head.split("{doctor}").join(docPrefix(lc) + " {doctor}");
+      if (pp) head = head.split("{patient}").join(pp + " {patient}");
       if (b.kind === "title") out.push({ kind: "title", text: head });
       else if (b.kind === "line") {
         if (b.id === "operation" && !vals.side) head = head.replace(/\s*\(\{side\}\)/, "");
@@ -178,8 +187,9 @@
         });
         out.push({ kind: "sign", rows: rows.map(function (r) {
           var filled = r.id === "patient" ? vals.patient : r.id === "doctor" ? vals.doctor : r.id === "interpreter" ? vals.interpreter : "";
+          var pre = r.id === "doctor" ? docPrefix(lc) : r.id === "patient" ? patPrefix(f, lc) : "";
           return { role: r[lc] || r.en, fields: ["name"].concat(r.relation ? ["relation"] : []).concat(["sign", "date", "time"]).map(function (k) {
-            return { label: fl[k][lc] || fl[k].en, value: k === "name" ? filled : (k === "relation" && r.id === "interpreter" ? vals.relation : "") }; }) }; }) });
+            return { label: fl[k][lc] || fl[k].en, pre: k === "name" ? pre : "", value: k === "name" ? filled : (k === "relation" && r.id === "interpreter" ? vals.relation : "") }; }) }; }) });
       }
     });
     return out;
@@ -191,7 +201,7 @@
       if (b.kind === "list") return '<div class="cs-p-line"><p lang="' + lc + '">' + esc(b.text) + '</p><ol lang="' + lc + '">' + b.items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ol></div>";
       if (b.kind === "sign") return '<div class="cs-sign" lang="' + lc + '">' + b.rows.map(function (r) {
           return '<div class="cs-sign-row"><b>' + esc(r.role) + "</b>" + r.fields.map(function (f) {
-            return '<span class="cs-sign-f">' + esc(f.label) + ":" + (f.value ? '<span class="cs-filled">' + esc(f.value) + "</span>" : "<i></i>") + "</span>"; }).join("") + "</div>"; }).join("") + "</div>";
+            return '<span class="cs-sign-f">' + esc(f.label) + ":" + (f.value ? '<span class="cs-filled">' + esc((f.pre ? f.pre + " " : "") + f.value) + "</span>" : (f.pre ? '<span class="cs-filled">' + esc(f.pre) + "</span>" : "") + "<i></i>") + "</span>"; }).join("") + "</div>"; }).join("") + "</div>";
       return "";
     }).join("");
   }
@@ -200,7 +210,7 @@
       if (b.kind === "title") return b.text;
       if (b.kind === "line") return textFill(b.text);
       if (b.kind === "list") return b.text + "\n" + b.items.map(function (i, k) { return (k + 1) + ". " + i; }).join("\n");
-      if (b.kind === "sign") return b.rows.map(function (r) { return r.role + "\n" + r.fields.map(function (f) { return "  " + f.label + ": " + (f.value || "____________"); }).join("\n"); }).join("\n\n");
+      if (b.kind === "sign") return b.rows.map(function (r) { return r.role + "\n" + r.fields.map(function (f) { return "  " + f.label + ": " + (f.pre ? f.pre + " " : "") + (f.value || "____________"); }).join("\n"); }).join("\n\n");
       return "";
     }).filter(Boolean).join("\n\n");
   }
@@ -210,6 +220,10 @@
     return '<div class="cs-field"><label for="csf-' + id + '">' + esc(label) + "</label>" + tag + ' id="csf-' + id + '" data-cs-field="' + id + '" autocomplete="off"' +
       (o.lang ? ' lang="' + esc(o.lang) + '"' : "") + (o.placeholder ? ' placeholder="' + esc(o.placeholder) + '"' : "") + (o.multiline ? ">" + esc(value) + "</textarea>" : ' value="' + esc(value) + '">') +
       (o.reset ? '<button type="button" class="cs-reset" data-cs-reset="' + id + '">Use suggested text</button>' : "") + "</div>";
+  }
+  function prefixed(id, label, pre, value) {
+    return '<div class="cs-field"><label for="csf-' + id + '">' + esc(label) + '</label><div class="cs-prefixed">' + pre +
+      '<input type="text" id="csf-' + id + '" data-cs-field="' + id + '" autocomplete="off" value="' + esc(value) + '"></div></div>';
   }
   function check(id, label, on) {
     return '<label class="cs-check-row"><input type="checkbox" data-cs-toggle="' + id + '"' + (on ? " checked" : "") + "><span>" + esc(label) + "</span></label>";
@@ -221,7 +235,9 @@
         return '<button type="button" data-act="consent-signer" data-value="' + o[0] + '" aria-pressed="' + (f.signer === o[0]) + '">' + o[1] + "</button>"; }).join("") + "</div></div>";
     var details = '<div class="cs-form">' +
       '<p class="cs-form-note">' + UI.icon("info") + "<span>What you type stays on this screen only. It is not saved on the device.</span></p>" +
-      '<div class="cs-form-grid">' + input("doctor", "Doctor's name", f.doctor, { placeholder: "Name (\"Dr\" is added)" }) + input("patient", "Patient's name", f.patient) + "</div>" +
+      '<div class="cs-form-grid">' + prefixed("doctor", "Doctor's name", '<span class="cs-pre" aria-hidden="true">' + esc(docPrefix("en")) + "</span>", f.doctor) +
+        prefixed("patient", "Patient's name", '<select class="cs-pre-sel" data-cs-field="pprefix" aria-label="Patient title"><option value="">Title</option>' +
+          ((DATA.prefixes || {}).patient || []).map(function (o) { return '<option value="' + esc(o.id) + '"' + (f.pprefix === o.id ? " selected" : "") + ">" + esc(o.en) + "</option>"; }).join("") + "</select>", f.patient) + "</div>" +
       input("dx", "Diagnosis in simple words (" + langOf(lc).name + ")", fieldVal(f, "dx", lc, dxDefault(p, lc)), { multiline: true, lang: lc, reset: !!p.diagnosis, placeholder: ph.diagnosis[lc] || ph.diagnosis.en }) +
       input("plain", "Operation in simple words (" + langOf(lc).name + ")", fieldVal(f, "plain", lc, plainDefault(p, lc)), { multiline: true, lang: lc, reset: true }) +
       input("side", "Side / level", f.side, { placeholder: "e.g. left, L4–L5" }) + signer +

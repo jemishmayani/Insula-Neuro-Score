@@ -543,6 +543,14 @@ ol.cs-risks > li::marker, ol.cs-aims > li::marker { color: var(--color-text-mute
   color: var(--color-text); background: var(--color-surface); border: var(--border-width) solid var(--color-border-strong); border-radius: var(--radius-md); line-height: 1.45; }
 .cs-field textarea { resize: vertical; min-height: 84px; }
 .cs-field input:focus-visible, .cs-field textarea:focus-visible { outline: 3px solid var(--color-primary); outline-offset: 1px; }
+.cs-prefixed { display: flex; align-items: stretch; border: var(--border-width) solid var(--color-border-strong); border-radius: var(--radius-md); background: var(--color-surface); overflow: hidden; }
+.cs-prefixed:focus-within { outline: 3px solid var(--color-primary); outline-offset: 1px; }
+.cs-prefixed input[type="text"] { border: 0; border-radius: 0; min-width: 0; flex: 1; }
+.cs-prefixed input[type="text"]:focus-visible { outline: none; }
+.cs-pre { display: flex; align-items: center; padding: 0 var(--space-3); font-weight: var(--weight-bold); color: var(--color-primary-text); background: var(--color-primary-container); }
+.cs-pre-sel { flex: none; border: 0; border-right: var(--border-width) solid var(--color-border-strong); padding: 0 var(--space-2); font: inherit; font-weight: var(--weight-bold);
+  color: var(--color-primary-text); background: var(--color-primary-container); min-height: 48px; }
+.cs-sign-f .cs-filled + .cs-filled { margin-left: 4px; }
 .cs-reset { margin-top: var(--space-1); background: none; border: 0; padding: var(--space-1) 0; min-height: 36px; font: inherit; font-size: var(--text-sm); font-weight: var(--weight-bold); color: var(--color-primary-text); cursor: pointer; }
 .cs-checks { display: grid; gap: var(--space-1); }
 .cs-check-row { display: flex; align-items: center; gap: var(--space-3); min-height: 44px; font-size: var(--text-sm); cursor: pointer; }

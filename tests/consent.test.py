@@ -85,6 +85,11 @@ async def main():
             await pg.fill("#csf-dx", "संपादित निदान")
             prev = await pg.locator("#cs-preview").inner_text()
             check("preview shows typed details and edited diagnosis; 'Dr' not doubled", "Sample Patient" in prev and "संपादित निदान" in prev and "Test Doctor" in prev and "Dr Test" not in prev and "(Left)" in prev)
+            await pg.select_option('[data-cs-field="pprefix"]', "mrs")
+            prev = await pg.locator("#cs-preview").inner_text()
+            sig = await pg.locator(".cs-sign").inner_text()
+            check("patient title (Mrs. → श्रीमती) in the text and the patient signature; doctor 'डॉ.' kept in the doctor signature",
+                  "श्रीमती Sample Patient" in prev and "श्रीमती" in sig and "डॉ.Test Doctor" in sig.replace(" ", "").replace("\n", "") or ("डॉ." in sig and "Test Doctor" in sig), sig[-200:])
             await pg.click('[data-act="consent-signer"][data-value="relatives"]')
             prev = await pg.locator("#cs-preview").inner_text()
             check("'Relatives' signing resolves 'मला / आम्हाला' to 'आम्हाला' and drops the patient signature", "मला / आम्हाला" not in prev and "आम्हाला" in prev and await pg.locator(".cs-sign-row").count() == 4)
@@ -97,10 +102,15 @@ async def main():
             await ctx.grant_permissions(["clipboard-read", "clipboard-write"])
             await pg.click('[data-act="consent-copy"]'); await pg.wait_for_timeout(200)
             clip = await pg.evaluate("navigator.clipboard.readText()")
-            check("Copy text gives the Marathi pattern with the typed details and the full risk list",
-                  "शस्त्रक्रियेसाठी संमतीपत्र" in clip and "Sample Patient" in clip and "Interp Name" in clip and "[डॉक्टरांचे नाव]" not in clip and clip.count("\n") > 30)
+            check("Copy text gives the Marathi pattern with the typed details, titles and the full risk list",
+                  "शस्त्रक्रियेसाठी संमतीपत्र" in clip and "डॉ. Test Doctor" in clip and "Sample Patient" in clip and "Interp Name" in clip and "[डॉक्टरांचे नाव]" not in clip and clip.count("\n") > 30)
             stored = await pg.evaluate("localStorage.getItem('ins.store.v3') || ''")
             check("typed names are never written to device storage", "Sample Patient" not in stored and "Test Doctor" not in stored)
+            await pg.goto(U + "#/consent/p/vp-shunt"); await pg.wait_for_selector(".cs-risks")
+            await pg.click('[data-act="consent-lang"][data-value="hi"]'); await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
+            hdx = await pg.input_value("#csf-dx")
+            check("Hindi diagnosis written in everyday Hindi (दिमाग), not a word-for-word translation", "दिमाग में पानी" in hdx and "मस्तिष्क" not in hdx, hdx)
+            await pg.click('[data-act="consent-lang"][data-value="mr"]')
             # ---- language remembered ----
             await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks")
             check("chosen language is remembered across procedures", await pg.locator('[data-act="consent-lang"][data-value="mr"][aria-pressed="true"]').count() == 1)

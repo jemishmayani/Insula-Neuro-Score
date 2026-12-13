@@ -15,6 +15,22 @@ from procedures import SPECIALTIES, A, P, NOT_BUILT  # noqa: E402
 from pattern import LANGUAGES, CODES, PLACEHOLDERS, PATTERN, SIGNATURE, SAY, CHECKLIST, CHECK_SOURCES, PRONOUNS  # noqa: E402
 from clinical import EN, NATIVE, PLAIN_TERMS  # noqa: E402
 from diagnoses import DX, GROUPS, EMERGENCY_DEFAULT  # noqa: E402
+from idiomatic import DX as DX_NATIVE, PLAIN as PLAIN_NATIVE, PATIENT_PREFIX, DOCTOR_PREFIX  # noqa: E402
+
+# Everyday words for the patient's family (Hindi/Marathi), applied to complications and aims.
+LAY = {
+    "hi": [("मस्तिष्कावरण शोथ", "दिमाग की झिल्ली में संक्रमण"), ("मस्तिष्कावरण की सूजन", "दिमाग की झिल्ली में सूजन"), ("मस्तिष्क-मेरु द्रव का", "दिमाग और रीढ़ के पानी का"), ("मस्तिष्क द्रव के", "दिमाग के पानी के"),
+           ("मस्तिष्क द्रव का", "दिमाग के पानी का"), ("मेरु द्रव का", "रीढ़ के पानी का"), ("मेरु द्रव की", "रीढ़ के पानी की"), ("मस्तिष्क-मेरु द्रव", "दिमाग और रीढ़ का पानी"), ("मस्तिष्क द्रव", "दिमाग का पानी"), ("मेरु द्रव", "रीढ़ का पानी"), ("मेरुरज्जु", "रीढ़ की मुख्य नस"),
+           ("मस्तिष्क", "दिमाग"), ("दिमागावरण", "मस्तिष्कावरण")],
+    "mr": [("मस्तिष्क-मेरुद्रव", "मेंदू व मणक्यातील पाणी"), ("मेरुद्रवाचा", "मणक्यातील पाण्याचा"), ("मेरुद्रव", "मणक्यातील पाणी"), ("मज्जारज्जूला", "मणक्यातील मुख्य नसेला"),
+           ("मज्जारज्जूभोवती", "मणक्यातील मुख्य नसेभोवती"), ("मज्जारज्जू", "मणक्यातील मुख्य नस")],
+}
+
+
+def lay(text, lc):
+    for a, b in LAY.get(lc, []):
+        text = text.replace(a, b)
+    return text
 
 OUT = os.path.join(HERE, "..", "..", "app", "assets", "content", "consent.json")
 CONTENT_VERSION = "1.0.0"
@@ -53,6 +69,8 @@ for tid in EN:
 for tid, t in T.items():
     if tid in EN:
         t["en"] = EN[tid]
+    for c in LAY:
+        t[c] = lay(t[c], c)
     clin = NATIVE.get(tid) or last_bracket(t["en"])
     if clin:
         clin = clin[0].upper() + clin[1:]
@@ -72,6 +90,8 @@ aims = {}
 for aid, a in A.items():
     need_langs(a, f"aim {aid}")
     a["en"] = with_anatomy(a["en"])
+    for c in LAY:
+        a[c] = lay(a[c], c)
     aims[aid] = dict(t=strings(a), src=a["src"])
 
 spec_ids = [s[0] for s in SPECIALTIES]
@@ -85,7 +105,11 @@ for p in P:
             errors.append(f"{where}: unknown aim {a}")
     need_langs(p["plain"], where + " plain")
     p["plain"]["en"] = with_anatomy(p["plain"]["en"])
+    if p["id"] in PLAIN_NATIVE:
+        p["plain"].update(PLAIN_NATIVE[p["id"]])
     dx = DX.get(p["id"])
+    if dx and p["id"] in DX_NATIVE:
+        dx = dict(dx, **DX_NATIVE[p["id"]])
     if dx:
         need_langs(dx, where + " diagnosis")
     seen, risks = set(), []
@@ -134,7 +158,7 @@ for sp, gs in GROUPS.items():
             errors.append(f"group {sp}: {i} is not a {sp} procedure")
     for i in [x for x in ids if spec_of[x] == sp and x not in listed]:
         errors.append(f"group {sp}: {i} is not in any group")
-for k in DX:
+for k in list(DX) + list(DX_NATIVE) + list(PLAIN_NATIVE):
     if k not in spec_of:
         errors.append(f"diagnosis for unknown procedure {k}")
 if len(ids) != len(set(ids)):
@@ -146,6 +170,7 @@ out = dict(
     specialties=[dict(id=s[0], name=s[1], glyph=s[2], description=s[3], groups=[dict(title=g[0], members=g[1]) for g in GROUPS.get(s[0], [])]) for s in SPECIALTIES],
     bands=dict(c="Common (more than 5%)", u="Uncommon (1–5%)", r="Rare (less than 1%)"),
     terms=terms, aims=aims, procedures=procedures,
+    prefixes=dict(patient=PATIENT_PREFIX, doctor=DOCTOR_PREFIX),
     pattern=dict(blocks=[{k: v for k, v in b.items() if k not in ("origin", "why")} for b in PATTERN], placeholders=PLACEHOLDERS, signature=SIGNATURE, pronouns=PRONOUNS),
     checklist=[dict(id=c["id"], title=c["title"], items=[dict(text=i[0]) for i in c["items"]]) for c in CHECKLIST],
     notBuilt=NOT_BUILT,
