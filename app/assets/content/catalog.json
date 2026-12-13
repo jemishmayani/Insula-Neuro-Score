@@ -10,6 +10,7 @@
    "description": "Bedside consciousness, power, facial nerve, reflex and tone grades",
    "include": [
     "gcs",
+    "pupils",
     "mrc",
     "hb",
     "dtr",
@@ -25,6 +26,7 @@
    "include": [
     "gcs",
     "gcsp",
+    "pupils",
     "marshall",
     "rotterdam",
     "iss"
@@ -282,7 +284,8 @@
     {
      "title": "Neurotrauma",
      "members": [
-      "markwalder"
+      "markwalder",
+      "pupils"
      ]
     },
     {
@@ -305,12 +308,20 @@
       "seddon",
       "sunderland"
      ]
+    },
+    {
+     "title": "Ventricular size (imaging)",
+     "members": [
+      "evans",
+      "fohr"
+     ]
     }
    ],
    "include": [
     "kps",
     "ecog",
-    "koos"
+    "koos",
+    "pupils"
    ]
   }
  ],
@@ -3381,6 +3392,112 @@
     "peripheral nerve injury"
    ],
    "status": "implemented"
+  },
+  {
+   "id": "evans",
+   "abbreviation": "Evans index",
+   "name": "Evans Index",
+   "category": "exam",
+   "summary": "A linear estimate of lateral ventricle size on axial CT or MRI.",
+   "aliases": [
+    "evans",
+    "evans ratio",
+    "evans' index",
+    "ventriculomegaly",
+    "frontal horn ratio",
+    "nph"
+   ],
+   "version": "Evans (1942): frontal horn width ÷ maximal inner skull diameter",
+   "itemType": "measurement",
+   "specialties": [
+    "Neurosurgery",
+    "Neurology",
+    "Neuroradiology"
+   ],
+   "keywords": [
+    "exam",
+    "examination",
+    "grade",
+    "grades",
+    "measurement",
+    "neurological examination",
+    "neurosurgery",
+    "neurosurgical",
+    "neurosurgical examination & grades",
+    "ventricular size (imaging)"
+   ],
+   "status": "implemented"
+  },
+  {
+   "id": "fohr",
+   "abbreviation": "FOHR",
+   "name": "Frontal and Occipital Horn Ratio",
+   "category": "exam",
+   "summary": "A linear estimate of lateral ventricle size that includes the occipital horns, which often enlarge more than the frontal horns in children.",
+   "aliases": [
+    "fohr",
+    "frontal occipital horn ratio",
+    "fronto-occipital horn ratio",
+    "for",
+    "ventricular size",
+    "paediatric hydrocephalus",
+    "pediatric hydrocephalus"
+   ],
+   "version": "O'Hayon et al. (1998): (frontal + occipital horn width) ÷ (2 × biparietal diameter)",
+   "itemType": "measurement",
+   "specialties": [
+    "Neurosurgery",
+    "Paediatric Neurosurgery",
+    "Neuroradiology"
+   ],
+   "keywords": [
+    "exam",
+    "examination",
+    "grade",
+    "grades",
+    "measurement",
+    "neurological examination",
+    "neurosurgery",
+    "neurosurgical",
+    "neurosurgical examination & grades",
+    "ventricular size (imaging)"
+   ],
+   "status": "implemented"
+  },
+  {
+   "id": "pupils",
+   "abbreviation": "Pupils",
+   "name": "Pupil Size and Reaction (each eye)",
+   "category": "tbi",
+   "summary": "Records each pupil's size and reaction to light, and gives the Pupil Reactivity Score used in GCS-P.",
+   "aliases": [
+    "pupils",
+    "pupil",
+    "pupillary",
+    "anisocoria",
+    "blown pupil",
+    "fixed dilated pupil",
+    "prs",
+    "pupil reactivity"
+   ],
+   "version": "Pupil size (mm) and light reaction for each eye, with the Pupil Reactivity Score (Brennan et al. 2018)",
+   "itemType": "score",
+   "specialties": [
+    "Neurosurgery",
+    "Neurocritical Care",
+    "Trauma",
+    "Emergency Medicine"
+   ],
+   "keywords": [
+    "head injury",
+    "polytrauma",
+    "pupils",
+    "score",
+    "tbi",
+    "trauma",
+    "traumatic brain injury"
+   ],
+   "status": "implemented"
   }
  ],
  "withheld": [
@@ -3593,20 +3710,6 @@
    "name": "Recursive Partitioning Analysis (brain metastases)",
    "abbreviation": "RPA",
    "category": "oncology",
-   "status": "planned"
-  },
-  {
-   "id": "evans",
-   "name": "Evans Index",
-   "abbreviation": "Evans Index",
-   "category": "exam",
-   "status": "planned"
-  },
-  {
-   "id": "fohr",
-   "name": "Frontal and Occipital Horn Ratio",
-   "abbreviation": "FOHR",
-   "category": "exam",
    "status": "planned"
   }
  ],

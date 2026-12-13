@@ -3,6 +3,18 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.22.0] - 2026-12-14
+### Added
+- **Both-sides chart** for MRC power, reflexes, clonus, spasticity (Ashworth), House–Brackmann and plantar response. Switch between "One at a time" and "Both sides chart". The chart lists every site, with left and right columns and one grade per cell; save the whole chart to case notes in one tap. MRC power is charted by muscle group (shoulder abduction to ankle plantarflexion). Empty cells are not recorded, and the chart shows what is already saved.
+- **Case notes grouped by site:** a score saved for several sites becomes one block, e.g. "Reflex grade – Biceps: L 2+, R 3+".
+- **Evans index:** frontal horn width ÷ inner skull diameter on the same slice, with a measurement diagram. Bands follow Evans: ≤0.25 not enlarged, 0.26–0.30 borderline, >0.30 ventriculomegaly.
+- **FOHR (frontal and occipital horn ratio):** (frontal + occipital) ÷ (2 × biparietal), with a diagram. Shows the reported normal value (about 0.37) without inventing a cut-off.
+- **Pupils:** size in mm and light reaction (brisk, sluggish, fixed, or not assessable) for each eye. Gives the Pupil Reactivity Score used in GCS-P, and flags asymmetry ≥1 mm and a dilated pupil >4 mm (Brain Trauma Foundation definitions). Listed under Traumatic brain injury, Neurotrauma and Quick exam.
+
+### Changed
+- **Side and site are no longer asked twice:** in lateralised scores the separate Side, Reflex, Joint and Muscle fields are removed from the form; the "Record for" picker sets them.
+- **Case notes block moved up:** it now sits straight under the result card, so you can save each site without scrolling.
+
 ## [0.21.0] - 2026-12-14
 ### Added
 - **Measurement diagrams** in the calculator and the guide for four imaging scores, showing where the lines and calipers go:

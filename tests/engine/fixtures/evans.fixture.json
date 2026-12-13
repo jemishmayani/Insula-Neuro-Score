@@ -1,0 +1,56 @@
+{
+ "scoreId": "evans",
+ "cases": [
+  {
+   "name": "0.32 ventriculomegaly",
+   "answers": {
+    "fh": "40",
+    "sk": "125"
+   },
+   "expect": {
+    "total": 0.32,
+    "display": "0.32",
+    "state": "enl"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "40/125 = 0.32",
+    "source": "Manual calculation from the published method"
+   }
+  },
+  {
+   "name": "0.28 borderline",
+   "answers": {
+    "fh": "35",
+    "sk": "125"
+   },
+   "expect": {
+    "total": 0.28,
+    "display": "0.28",
+    "state": "border"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "35/125 = 0.28",
+    "source": "Manual calculation from the published method"
+   }
+  },
+  {
+   "name": "0.24 normal",
+   "answers": {
+    "fh": "30",
+    "sk": "125"
+   },
+   "expect": {
+    "total": 0.24,
+    "display": "0.24",
+    "state": "norm"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "30/125 = 0.24",
+    "source": "Manual calculation from the published method"
+   }
+  }
+ ]
+}

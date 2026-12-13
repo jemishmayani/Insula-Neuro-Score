@@ -1,0 +1,207 @@
+{
+ "contentVersion": "6.0.0",
+ "lastReviewed": "2026-12-14",
+ "reviewStatus": "Drafted from verified sources; pending independent clinician review before clinical release.",
+ "aliases": [
+  "evans",
+  "evans ratio",
+  "evans' index",
+  "ventriculomegaly",
+  "frontal horn ratio",
+  "nph"
+ ],
+ "scoringRules": [],
+ "consistencyRules": [],
+ "commonErrors": [
+  "Measuring the skull diameter on a different slice from the frontal horns.",
+  "Using the outer table instead of the inner table.",
+  "Measuring the septum to one wall instead of wall to wall."
+ ],
+ "relatedScores": [
+  {
+   "id": "fohr",
+   "relation": "Includes occipital horns"
+  }
+ ],
+ "id": "evans",
+ "name": "Evans Index",
+ "abbreviation": "Evans index",
+ "category": "exam",
+ "subcategory": "Ventricular size (imaging)",
+ "specialties": [
+  "Neurosurgery",
+  "Neurology",
+  "Neuroradiology"
+ ],
+ "version": {
+  "label": "Evans (1942): frontal horn width ÷ maximal inner skull diameter",
+  "detail": "Both widths are measured on the same axial CT or MRI slice, at the level of the frontal horns. Evans described 0.20–0.25 as normal, 0.25–0.30 as early or questionable enlargement and over 0.30 as definite enlargement; over 0.30 is the threshold used in normal pressure hydrocephalus criteria."
+ },
+ "purpose": "A linear estimate of lateral ventricle size on axial CT or MRI.",
+ "intendedPopulation": "Adults with suspected ventriculomegaly, e.g. normal pressure hydrocephalus or follow-up of hydrocephalus.",
+ "resultPresentation": {
+  "type": "measurement",
+  "typeLabel": "Ventricular size ratio",
+  "meter": false
+ },
+ "calculatorNotice": {
+  "tone": "info",
+  "title": "Same slice, inner table",
+  "message": "Measure the widest span of the frontal horns, then the widest inner-table skull diameter on the same axial slice. Use the same unit for both."
+ },
+ "inputDefinitions": [
+  {
+   "id": "fh",
+   "type": "decimal",
+   "label": "Maximal width of the frontal horns",
+   "short": "Frontal horns",
+   "unit": "mm",
+   "min": 1,
+   "max": 250,
+   "decimals": 1,
+   "help": "Between the lateral walls of the two frontal horns, at their widest."
+  },
+  {
+   "id": "sk",
+   "type": "decimal",
+   "label": "Maximal inner skull diameter, same slice",
+   "short": "Inner skull",
+   "unit": "mm",
+   "min": 1,
+   "max": 250,
+   "decimals": 1,
+   "help": "Inner table to inner table, at the widest point of the same slice."
+  }
+ ],
+ "calculationMethod": {
+  "type": "expression",
+  "expression": "fh / sk",
+  "range": {
+   "min": 0,
+   "max": 1
+  },
+  "formula": "{fh} ÷ {sk}",
+  "display": "{fixed(total, 2)}",
+  "share": "Evans index {fixed(total, 2)} (frontal horns {fh} mm, inner skull {sk} mm)"
+ },
+ "interpretationRules": [
+  {
+   "when": "total > 0.30",
+   "state": "enl"
+  },
+  {
+   "when": "total > 0.25",
+   "state": "border"
+  },
+  {
+   "state": "norm"
+  }
+ ],
+ "resultStates": [
+  {
+   "id": "norm",
+   "tone": "favorable",
+   "label": "Not enlarged",
+   "summary": "Evans index 0.25 or less at this assessment: within the range Evans described as normal.",
+   "range": "≤0.25",
+   "detail": "A normal ratio does not exclude disproportionate enlargement of other parts of the ventricles."
+  },
+  {
+   "id": "border",
+   "tone": "low",
+   "label": "Borderline",
+   "summary": "Evans index over 0.25 and up to 0.30: early or questionable enlargement.",
+   "range": "0.26–0.30",
+   "detail": "Correlate with age, the rest of the imaging and previous scans."
+  },
+  {
+   "id": "enl",
+   "tone": "moderate",
+   "label": "Ventriculomegaly",
+   "summary": "Evans index over 0.30: ventricular enlargement.",
+   "range": ">0.30",
+   "detail": "Enlargement alone does not distinguish hydrocephalus from atrophy."
+  }
+ ],
+ "clinicalContext": [
+  {
+   "text": "Over 0.30 is the imaging criterion for ventricular enlargement in normal pressure hydrocephalus guidelines.",
+   "importance": "major"
+  },
+  {
+   "text": "Quick to measure on any axial CT or MRI without software."
+  }
+ ],
+ "clinicalInsights": [
+  {
+   "when": "total > 0.30",
+   "text": "Look for features that favour hydrocephalus over atrophy: disproportionately enlarged subarachnoid spaces, a narrow callosal angle, tight high-convexity sulci."
+  },
+  {
+   "text": "Use the same method on follow-up scans; small changes are within measurement error."
+  }
+ ],
+ "limitations": [
+  {
+   "text": "Varies with slice level and angle; it is a rough marker of ventricular volume.",
+   "importance": "major"
+  },
+  "Rises with age, and normal elderly people can exceed 0.30.",
+  "Insensitive to occipital or temporal horn enlargement.",
+  "Poor at detecting change after shunting compared with volume."
+ ],
+ "confounders": [
+  {
+   "factor": "Cerebral atrophy",
+   "effect": "Enlarges the ventricles without raised pressure."
+  },
+  {
+   "factor": "Slice choice",
+   "effect": "Measuring the skull on a lower slice lowers the ratio."
+  },
+  {
+   "factor": "Head tilt",
+   "effect": "An oblique slice changes both widths."
+  }
+ ],
+ "whatItDoesNotTellYou": [
+  "Whether the enlargement is hydrocephalus or atrophy.",
+  "Whether a shunt will help.",
+  "Intracranial pressure."
+ ],
+ "guideSections": {
+  "what": "The ratio of the widest span of the frontal horns to the widest inner skull diameter on the same axial slice.",
+  "whenToUse": "Suspected ventriculomegaly, normal pressure hydrocephalus work-up, and simple follow-up of ventricular size.",
+  "howToPerform": "Choose the axial slice where the frontal horns are widest. Measure between their lateral walls, then measure inner table to inner table at the widest point of that same slice. Divide.",
+  "clinicalContext": "Over 0.30 is the threshold used for ventriculomegaly in normal pressure hydrocephalus criteria."
+ },
+ "sources": [
+  {
+   "citation": "Evans WA Jr. An encephalographic ratio for estimating ventricular enlargement and cerebral atrophy. Arch Neurol Psychiatry. 1942;47(6):931-937."
+  },
+  {
+   "citation": "Zhou X, Xia J. Application of Evans index in normal pressure hydrocephalus patients: a mini review. Front Aging Neurosci. 2022;13:783092."
+  }
+ ],
+ "licensing": {
+  "status": "Published method with attribution",
+  "note": "No reproduction restrictions identified."
+ },
+ "components": [
+  {
+   "id": "c_fh",
+   "label": "Maximal width of the frontal horns",
+   "inputs": [
+    "fh"
+   ]
+  },
+  {
+   "id": "c_sk",
+   "label": "Maximal inner skull diameter, same slice",
+   "inputs": [
+    "sk"
+   ]
+  }
+ ],
+ "itemType": "measurement"
+}

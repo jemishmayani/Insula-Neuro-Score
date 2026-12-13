@@ -1,0 +1,63 @@
+{
+ "scoreId": "pupils",
+ "cases": [
+  {
+   "name": "both react",
+   "answers": {
+    "rs": "3",
+    "rr": "brisk",
+    "ls": "3",
+    "lr": "sluggish"
+   },
+   "expect": {
+    "total": 0,
+    "display": "PRS 0",
+    "state": "p0"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "no fixed pupil",
+    "source": "Manual calculation from the published method"
+   }
+  },
+  {
+   "name": "one fixed, anisocoria",
+   "answers": {
+    "rs": "3",
+    "rr": "brisk",
+    "ls": "6",
+    "lr": "fixed"
+   },
+   "expect": {
+    "total": 1,
+    "display": "PRS 1",
+    "state": "p1",
+    "insightsContains": "asymmetry"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "left fixed = 1",
+    "source": "Manual calculation from the published method"
+   }
+  },
+  {
+   "name": "both fixed",
+   "answers": {
+    "rs": "7",
+    "rr": "fixed",
+    "ls": "7",
+    "lr": "fixed"
+   },
+   "expect": {
+    "total": 2,
+    "display": "PRS 2",
+    "state": "p2"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "2 fixed",
+    "source": "Manual calculation from the published method"
+   }
+  }
+ ]
+}

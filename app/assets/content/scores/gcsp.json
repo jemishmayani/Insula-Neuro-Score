@@ -23,6 +23,10 @@
    "relation": "Underlying scale"
   },
   {
+   "id": "pupils",
+   "relation": "Record each pupil"
+  },
+  {
    "id": "gose",
    "relation": "Outcome after brain injury"
   },

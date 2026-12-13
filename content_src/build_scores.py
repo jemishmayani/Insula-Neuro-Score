@@ -415,6 +415,8 @@ if __name__ == "__main__":
     scores += library3.build()
     import library4, library5, library6   # v0.12 viva-yield expansion
     scores += library4.build() + library5.build() + library6.build()
+    import library7   # v0.22: Evans index, FOHR, pupils
+    scores += library7.build()
     library.UNDER_REVIEW.update(library2.UNDER_REVIEW_NEW)
     scores = [x for x in scores if x["id"] not in library.UNDER_REVIEW]   # verified but held back (e.g. licensing review)
     impl = {s["id"]: s for s in scores}

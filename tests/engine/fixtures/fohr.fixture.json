@@ -1,0 +1,41 @@
+{
+ "scoreId": "fohr",
+ "cases": [
+  {
+   "name": "0.37",
+   "answers": {
+    "f": "30",
+    "oc": "44",
+    "bpd": "100"
+   },
+   "expect": {
+    "total": 0.37,
+    "display": "0.37",
+    "state": "val"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "(30+44)/(2x100) = 0.37",
+    "source": "Manual calculation from the published method"
+   }
+  },
+  {
+   "name": "0.50",
+   "answers": {
+    "f": "45",
+    "oc": "55",
+    "bpd": "100"
+   },
+   "expect": {
+    "total": 0.5,
+    "display": "0.50",
+    "state": "val"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "(45+55)/200 = 0.50",
+    "source": "Manual calculation from the published method"
+   }
+  }
+ ]
+}

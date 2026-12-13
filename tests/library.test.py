@@ -12,6 +12,7 @@ async def fill_all(pg, sid):
     score = json.load(open(os.path.join(ROOT, "content", "scores", sid + ".json")))
     for d in score["inputDefinitions"]:
         f = f'.field[data-field="{d["id"]}"]'
+        if d.get("detail") and await pg.locator(f).count() == 0: continue   # side / site come from the "Record for" picker (v0.22)
         if d["type"] in ("single", "yesno"):
             await pg.locator(f'{f} input[type=radio]:not([value="__nt"])').nth(min(1, len(d.get("options", [1, 1])) - 1)).locator("xpath=..").click()
         elif d["type"] == "multi":

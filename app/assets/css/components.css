@@ -919,3 +919,19 @@ main .searchbar { will-change: clip-path, opacity; }
 .diagram-svg .dg-dot { fill: var(--color-accent); stroke: var(--color-text); stroke-width: 1; }
 .diagram-svg .dg-frac path { fill: none; stroke: var(--color-critical); stroke-width: 2.5; stroke-dasharray: 6 3; opacity: 0.55; }
 .diagram-svg .dg-frac.is-hl path { opacity: 1; stroke-width: 4; stroke-dasharray: none; }
+/* Recording view: one at a time, or both sides as a chart */
+.calc-mode { margin: 0 0 var(--space-3); }
+.calc.is-chart .result-bar, .is-chart > .result-bar { display: none; }
+.calc-chart-in { display: grid; gap: var(--space-3); }
+.calc-chart-in .field-help { margin: 0; }
+.chart-table { width: 100%; border-collapse: separate; border-spacing: 0 var(--space-1); }
+.chart-table th { text-align: left; font-size: var(--text-sm); font-weight: var(--weight-bold); padding: 0 var(--space-2) 0 0; }
+.chart-table thead th { color: var(--color-text-muted); font-weight: 600; padding-bottom: var(--space-1); }
+.chart-table td { padding: 0 0 0 var(--space-2); width: 34%; }
+.chart-sel select { width: 100%; min-height: 44px; font-size: var(--text-sm); text-overflow: ellipsis; }
+.chart-sel.is-saved select { border-color: var(--color-success); }
+.chart-sel.is-set select { border-color: var(--color-primary); }
+.chart-key summary { cursor: pointer; font-size: var(--text-sm); font-weight: var(--weight-bold); }
+.chart-key ul { margin: var(--space-2) 0 0; padding-left: var(--space-4); font-size: var(--text-sm); display: grid; gap: var(--space-1); }
+.chart-sel select { padding: 0 2rem 0 var(--space-3); }
+.diagram-svg .dg-csf { fill: var(--color-primary-container); stroke: var(--color-primary-text); stroke-width: 1.5; }

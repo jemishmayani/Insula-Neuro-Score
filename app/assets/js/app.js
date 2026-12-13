@@ -83,14 +83,28 @@
     var line = label ? caseLine(sc, r).replace(sc.abbreviation, sc.abbreviation + " (" + label + ")") : caseLine(sc, r);
     if (label && line.indexOf("(" + label + ")") < 0) line = sc.abbreviation + " (" + label + "): " + line;
     var i = CASE.map(function (x) { return x.key; }).indexOf(key), entry = { key: key, id: sc.id, abbr: sc.abbreviation + (label ? " · " + label : ""), line: line, details: o.details || [], at: Date.now(),
-      site: o.site || "", value: String(r.display == null ? "" : r.display).replace(/\s*\([^)]*\)\s*$/, "") };
+      site: o.site || "", value: String(r.display == null ? "" : r.display).replace(/\s*\([^)]*\)\s*$/, ""),
+      row: o.site ? (o.row || "") : "", side: o.site ? (o.side || "") : "", code: o.code || "", opt: o.opt == null ? "" : o.opt, extra: o.extra || "" };
     if (i >= 0) CASE[i] = entry; else CASE.push(entry);
     return i >= 0 ? "updated" : "added";
   }
   function caseText() {
     var d = new Date(), stamp = d.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) + " " + d.toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" });
     var out = ["Scores (" + stamp + ")"];
-    CASE.forEach(function (x) { out.push("• " + x.line); (x.details || []).forEach(function (dl) { out.push("    – " + dl); }); });
+    // Entries saved for a side (and limb, reflex or joint) are grouped by score: one line per site, left and right together.
+    var done = {};
+    CASE.forEach(function (x) {
+      if (x.site && x.side && x.code !== "") {
+        if (done[x.id]) return; done[x.id] = true;
+        var rows = [], byRow = {};
+        CASE.forEach(function (y) { if (y.id !== x.id || !y.site || !y.side || y.code === "") return; var k = y.row || ""; if (!byRow[k]) { byRow[k] = []; rows.push(k); } byRow[k].push(y.side + " " + y.code + (y.extra ? " (" + y.extra + ")" : "")); });
+        var name = x.abbr.split(" · ")[0];
+        if (rows.length === 1 && !rows[0]) out.push("• " + name + ": " + byRow[""].join(", "));
+        else { out.push("• " + name); rows.forEach(function (k) { out.push("    – " + (k || "Site") + ": " + byRow[k].join(", ")); }); }
+        return;
+      }
+      out.push("• " + x.line); (x.details || []).forEach(function (dl) { out.push("    – " + dl); });
+    });
     if (CASE_FREE.trim()) out.push("Notes: " + CASE_FREE.trim());
     return out.concat(["Calculated with Insula Neuro Score; interpret in clinical context."]).join("\n");
   }
@@ -479,9 +493,10 @@
         var answers = SESSION_ANSWERS[id] || (SESSION_ANSWERS[id] = window.InsulaEngine.engine.initialAnswers(sc));
         var recorded = false;
         window.Calculator.mount(host, sc, answers, { links: scoreLinks("calculate"), toast: toast, guideHref: "#/guide/s/" + id,
-          caseSaved: function (sid) { return CASE.filter(function (x) { return x.id === sid && x.site; }).map(function (x) { return { label: x.site, value: x.value }; }); },
+          caseSaved: function (sid) { return CASE.filter(function (x) { return x.id === sid && x.site; }).map(function (x) { return { label: x.site, value: x.value, opt: x.opt }; }); },
+          caseRemove: function (sid, site) { for (var i = CASE.length - 1; i >= 0; i--) if (CASE[i].id === sid && String(CASE[i].site).toLowerCase() === String(site).toLowerCase()) CASE.splice(i, 1); },
           onCase: function (scoreDoc, res, o) {
-            var how = caseAdd(scoreDoc, res, o);
+            var how = caseAdd(scoreDoc, res, o); if (o && o.quiet) return;
             toast(scoreDoc.abbreviation + (o && o.label ? " (" + o.label + ")" : "") + (how === "updated" ? " updated in" : " added to") + " case notes (" + CASE.length + ")", { label: "Open", run: function () { navigate("#/notes"); } });
           }, onResult: function (r) {
           // Record use only for a completed calculation (score id + time only; inputs are never stored).
@@ -620,7 +635,7 @@
       UI.Section({ id: "s-data", title: "Data on this device", body: '<div class="btn-row">' +
         UI.SecondaryButton({ label: "Reset all settings", icon: "reset", act: "reset-all" }) + "</div>" +
         (Store.storageAvailable() ? "" : '<div style="margin-top:var(--space-3)">' + UI.WarningBanner({ title: "Settings cannot be saved", message: "Device storage is unavailable. Changes will last only until the app closes." }) + "</div>") }) +
-      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.21.0 (87 scores &amp; grades · consent guide for 124 procedures)</p>' +
+      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.22.0 (90 scores &amp; grades · consent guide for 124 procedures)</p>' +
         '<p class="lede">A clinical calculation tool and reference guide. It does not diagnose and does not make treatment decisions. Works fully offline; preferences are stored only on this device. No patient data is collected or stored.</p>' +
         UI.SecondaryButton({ label: "Design system", icon: "eye", href: "#/settings/gallery", block: true }) + "</div>" });
     // Settings are grouped into pages: the index lists them; each page shows its own sections.

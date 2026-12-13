@@ -9,6 +9,9 @@ RELATED = {
     "mtici": [("collaterals", "Collateral grade"), ("aspects", "Early ischaemic change"), ("nihss", "Deficit severity")],
     "collaterals": [("mtici", "Reperfusion grade"), ("aspects", "Early ischaemic change")],
     "fazekas": [("toast", "Small-vessel occlusion subtype")],
+    "evans": [("fohr", "Includes occipital horns")],
+    "fohr": [("evans", "Frontal horns only")],
+    "pupils": [("gcsp", "Uses the Pupil Reactivity Score"), ("gcs", "Consciousness")],
     "ichvolume": [("ich", "Uses volume ≥30 mL"), ("bat", "Expansion risk"), ("func", "Uses volume")],
     "bat": [("ichvolume", "Haematoma volume"), ("ich", "Severity grade")],
     "suzuki": [("spetzler", "AVM grade")],
@@ -58,7 +61,7 @@ RELATED = {
     "ilae": [("engel", "Alternative outcome classification")],
     # Consciousness / outcome
     "gcs": [("gcsp", "Adds pupil reactivity"), ("gose", "Outcome after brain injury"), ("wfns", "SAH grade built on GCS")],
-    "gcsp": [("gcs", "Underlying scale"), ("gose", "Outcome after brain injury"), ("rotterdam", "CT prognostic score in TBI")],
+    "gcsp": [("gcs", "Underlying scale"), ("pupils", "Record each pupil"), ("gose", "Outcome after brain injury"), ("rotterdam", "CT prognostic score in TBI")],
     "gos": [("gose", "Extended 8-category version"), ("gcs", "Acute level of consciousness"), ("mrs", "Global disability scale")],
     "gose": [("gos", "Original 5-category scale"), ("gcs", "Acute level of consciousness"), ("gcsp", "Acute severity with pupils"), ("mrs", "Global disability scale")],
     # Stroke

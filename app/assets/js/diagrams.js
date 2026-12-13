@@ -106,6 +106,38 @@
     }
   };
 
+
+  /* Lateral ventricles on an axial slice (schematic): frontal horns forward (top), occipital horns behind (bottom). */
+  function ventricles(occ) {
+    return '<path class="dg-csf" d="M138 70 Q112 66 104 84 Q100 102 116 112 L134 118 L136 96 Z"/><path class="dg-csf" d="M142 70 Q168 66 176 84 Q180 102 164 112 L146 118 L144 96 Z"/>' +
+      (occ ? '<path class="dg-csf" d="M134 118 Q112 130 108 158 Q106 176 118 184 Q126 168 134 150 Z"/><path class="dg-csf" d="M146 118 Q168 130 172 158 Q174 176 162 184 Q154 168 146 150 Z"/>' : '<path class="dg-csf" d="M134 116 L124 168 Q128 174 133 170 L138 118 Z"/><path class="dg-csf" d="M146 116 L156 168 Q152 174 147 170 L142 118 Z"/>');
+  }
+  D.evans = {
+    title: "How to measure the Evans index",
+    caption: "Axial slice where the frontal horns are widest. A: widest span between the lateral walls of the frontal horns. B: widest inner-table skull diameter on the same slice. Evans index = A ÷ B.",
+    svg: function () {
+      return svg("evans", "0 0 280 230", "Evans index on an axial slice: A spans the lateral walls of the frontal horns at their widest; B spans the inner table of the skull at its widest on the same slice",
+        '<ellipse class="dg-bone" cx="140" cy="118" rx="104" ry="100"/><ellipse class="dg-brain" cx="140" cy="118" rx="97" ry="93"/>' +
+        '<line class="dg-mid" x1="140" y1="26" x2="140" y2="210"/>' + ventricles(false) +
+        cap(102, 92, 178, 92, "dg-a", "fh") + t(140, 86, "A", "dg-a-t", "middle") +
+        cap(43, 128, 237, 128, "dg-b", "sk") + t(140, 146, "B (inner table, same slice)", "dg-b-t dg-small", "middle") +
+        t(140, 18, "Front", "dg-m dg-small", "middle"));
+    }
+  };
+  D.fohr = {
+    title: "How to measure FOHR",
+    caption: "F: widest frontal horn span. O: widest occipital horn span (often on a different slice). B: widest biparietal inner-table diameter. FOHR = (F + O) ÷ (2 × B). Shown on one composite slice.",
+    svg: function () {
+      return svg("fohr", "0 0 280 230", "Frontal and occipital horn ratio: F spans the frontal horns at their widest, O spans the occipital horns at their widest, B is the widest biparietal inner-table diameter",
+        '<ellipse class="dg-bone" cx="140" cy="118" rx="104" ry="100"/><ellipse class="dg-brain" cx="140" cy="118" rx="97" ry="93"/>' +
+        '<line class="dg-mid" x1="140" y1="26" x2="140" y2="210"/>' + ventricles(true) +
+        cap(102, 88, 178, 88, "dg-a", "f") + t(140, 82, "F", "dg-a-t", "middle") +
+        cap(106, 170, 174, 170, "dg-c", "oc") + t(140, 196, "O", "dg-c-t", "middle") +
+        cap(43, 126, 237, 126, "dg-b", "bpd") + t(206, 120, "B", "dg-b-t", "middle") +
+        t(140, 18, "Front", "dg-m dg-small", "middle"));
+    }
+  };
+
   function html(id) {
     var d = D[id]; if (!d) return "";
     return '<figure class="diagram" data-diagram-for="' + id + '">' + d.svg() + '<figcaption class="diagram-cap">' + d.caption + " Schematic, not to scale.</figcaption></figure>";

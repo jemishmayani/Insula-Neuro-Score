@@ -10,11 +10,11 @@ Grades and classifications are examination findings or categories, not prognosti
 """
 ITEM_TYPES = {
     "score": ["gcs", "gcsp", "nihss", "aspects", "pcaspects", "abcd2", "race", "lams", "fasted", "ich", "func", "graeb",
-              "rotterdam", "rts", "iss", "triss", "sins", "mjoa", "rtokuhashi", "tomita", "gpa", "kps", "sofa", "mrcss", "chadsvasc", "hasbled", "slic", "tlics", "bat", "stess", "egos", "lansky"],
+              "rotterdam", "rts", "iss", "triss", "sins", "mjoa", "rtokuhashi", "tomita", "gpa", "kps", "sofa", "mrcss", "chadsvasc", "hasbled", "slic", "tlics", "bat", "stess", "egos", "lansky", "pupils"],
     "grade": ["mrc", "dtr", "mas", "hb", "hunthess", "wfns", "spetzler", "lawtonyoung", "markwalder", "frankel", "nurick", "ecog", "mrs", "mtici", "collaterals", "fazekas", "suzuki", "pfirrmann", "meyerding", "schizas", "koos", "simpson", "knosp", "hardy", "hoehnyahr", "gbsds", "sunderland"],
     "classification": ["fisher", "mfisher", "marshall", "gos", "gose", "borden", "cognard", "engel", "ilae", "gr", "clonus", "plantar", "toast", "ocsp", "raymondroy", "andersondalonzo", "levineedwards", "modic", "mgfa", "chiari", "seddon"],
     "rule": ["cchr", "nexus", "ccsr"],
-    "measurement": ["mts", "ichvolume", "cpp", "osmolality"],
+    "measurement": ["mts", "ichvolume", "cpp", "osmolality", "evans", "fohr"],
 }
 TYPE_LABEL = {"score": "Score", "grade": "Grade", "classification": "Classification", "measurement": "Measurement", "rule": "Decision rule"}
 TYPE_OF = {i: t for t, ids in ITEM_TYPES.items() for i in ids}
@@ -23,10 +23,10 @@ TYPE_OF = {i: t for t, ids in ITEM_TYPES.items() for i in ids}
 COLLECTIONS = [
     {"id": "quick-exam", "name": "Quick Clinical Examination", "glyph": "exam", "collection": True,
      "description": "Bedside consciousness, power, facial nerve, reflex and tone grades",
-     "include": ["gcs", "mrc", "hb", "dtr", "mas"]},
+     "include": ["gcs", "pupils", "mrc", "hb", "dtr", "mas"]},
     {"id": "neurotrauma", "name": "Neurotrauma", "glyph": "tbi", "collection": True,
      "description": "Consciousness, CT classification and injury severity",
-     "include": ["gcs", "gcsp", "marshall", "rotterdam", "iss"]},
+     "include": ["gcs", "gcsp", "pupils", "marshall", "rotterdam", "iss"]},
     {"id": "vascular", "name": "Vascular", "glyph": "sah", "collection": True,
      "description": "SAH grades, AVM grade and dural fistula classifications",
      "include": ["hunthess", "wfns", "mfisher", "spetzler", "borden", "cognard"]},
@@ -52,6 +52,6 @@ CATEGORY_GROUPS = {
                  {"title": "Brain metastases", "members": ["gpa"]}],
 }
 EXTRA_INCLUDES = {"oncology": ["sins"]}
-EXAM_GROUP_ADDITIONS = {"Vascular neurosurgery": ["suzuki", "raymondroy"], "Hearing and CPA": ["koos"]}
-EXAM_NEW_GROUPS = [{"title": "Peripheral nerve", "members": ["seddon", "sunderland"]}]
-EXAM_EXTRA_INCLUDES = ["koos"]
+EXAM_GROUP_ADDITIONS = {"Vascular neurosurgery": ["suzuki", "raymondroy"], "Hearing and CPA": ["koos"], "Neurotrauma": ["pupils"]}
+EXAM_NEW_GROUPS = [{"title": "Peripheral nerve", "members": ["seddon", "sunderland"]}, {"title": "Ventricular size (imaging)", "members": ["evans", "fohr"]}]
+EXAM_EXTRA_INCLUDES = ["koos", "pupils"]
