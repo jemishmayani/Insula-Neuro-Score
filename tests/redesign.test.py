@@ -29,6 +29,7 @@ async def main():
             # ---- tiles ----
             labels = [t.strip() for t in await pg.locator(".home-tile .tile-label").all_inner_texts()]
             check("seven tiles (Recents added), headings only", labels == ["Calculate", "Guide", "Consent", "Quick exam", "Recents", "Favourites", "Case notes"] and await pg.locator(".home-tile .sub, .home-tile p").count() == 0, str(labels))
+            await pg.wait_for_timeout(600)
             sizes = await pg.locator(".home-tile:not(.is-wide)").evaluate_all("els => els.map(e => [Math.round(e.getBoundingClientRect().height), getComputedStyle(e).borderRadius, getComputedStyle(e).backgroundColor])")
             check("all tiles share one design (same height, shape and colour; the last one spans the row)", len(set(map(tuple, sizes))) == 1 and await pg.locator(".home-tile.is-wide").count() == 1, str(sizes))
             check("no favourites or recents lists under the tiles", await pg.locator("#page-body #home-favorites, #page-body #home-recentCalc, #page-body #home-recentGuide").count() == 0)
@@ -60,11 +61,13 @@ async def main():
             # ---- capsule navigation ----
             await pg.goto(U + "#/home"); await pg.wait_for_selector(".home-tiles"); await pg.wait_for_timeout(150)
             x0 = await pg.evaluate("getComputedStyle(document.querySelector('.bottomnav')).getPropertyValue('--seg-x')")
-            await pg.click('.bottomnav a[data-tab="guide"]'); await pg.wait_for_timeout(60)
-            sliding = await pg.evaluate("document.querySelector('.bottomnav').classList.contains('is-sliding')")
+            await pg.click('.bottomnav a[data-tab="guide"]'); await pg.wait_for_timeout(80)
+            sliding = await pg.evaluate("document.querySelector('.bottomnav').classList.contains('is-sliding') && document.getAnimations().some(a => a.effect && a.effect.pseudoElement === '::before' && a.playState === 'running')")
+            await pg.wait_for_timeout(150)
+            mid = await pg.evaluate("document.getAnimations().filter(a => a.effect && a.effect.pseudoElement === '::before').length")
             await pg.wait_for_timeout(450)
             x1 = await pg.evaluate("getComputedStyle(document.querySelector('.bottomnav')).getPropertyValue('--seg-x')")
-            check("bottom navigation: the gold pill slides to the tapped tab", sliding and x0 != x1 and await pg.locator(".bottomnav.has-thumb").count() == 1, f"{x0} → {x1}")
+            check("bottom navigation: the gold pill slides to the tapped tab (animation keeps running, not cut short)", sliding and mid >= 1 and x0 != x1 and await pg.locator(".bottomnav.has-thumb").count() == 1, f"{x0} → {x1}")
             await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks")
             if await pg.locator('.cs-paper-sec .cl-btn').get_attribute("aria-expanded") == "false": await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
             w = await pg.evaluate("document.querySelector('#csf-patient').getBoundingClientRect().width")

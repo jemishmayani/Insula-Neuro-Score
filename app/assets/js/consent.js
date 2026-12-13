@@ -340,15 +340,25 @@
     var host = document.getElementById("print-root");
     if (!host) { host = document.createElement("div"); host.id = "print-root"; document.body.appendChild(host); }
     host.innerHTML = printHTML(p, lc, kind);
-    var cleanup = function () { host.innerHTML = ""; global.removeEventListener("afterprint", cleanup); };
+    // Print on a white page whatever the app theme (the theme comes back when printing ends or the app is back in view).
+    var root = document.documentElement, theme = root.getAttribute("data-theme");
+    root.setAttribute("data-theme", "light");
+    var done = false, cleanup = function () {
+      if (done) return; done = true;
+      host.innerHTML = ""; if (theme) root.setAttribute("data-theme", theme);
+      global.removeEventListener("afterprint", cleanup); document.removeEventListener("visibilitychange", onVis);
+    };
+    var onVis = function () { if (document.visibilityState === "visible") setTimeout(cleanup, 400); };
     global.addEventListener("afterprint", cleanup);
-    setTimeout(cleanup, 60000);   // names never linger in the page
+    setTimeout(function () { document.addEventListener("visibilitychange", onVis); }, 300);
+    setTimeout(cleanup, 600000);   // names never linger in the page
     try {
       if (global.Android && global.Android.print) global.Android.print(p.name);
       else global.print();
     } catch (e) { cleanup(); return false; }
     return true;
   }
+
 
   /* ---- form controls ---- */
   function input(id, label, value, o) {
@@ -420,7 +430,7 @@
         check("extension", "Additional procedure if something unexpected is found", f.extension) +
       "</div></div>";
     return details + '<h3 class="sub-h">Preview</h3><div class="cs-paper" id="cs-preview">' + previewHTML(p, lc, "consent") + "</div>" + outputButtons(p, "consent") +
-      '<p class="cs-legend"><span class="cs-ph">Highlighted</span> blanks are filled in by hand; <span class="cs-filled">underlined</span> text comes from the details above. Print / PDF lays this out on an A4 sheet with hospital fields and a signature table.</p>';
+      '<p class="cs-legend"><span class="cs-ph">Highlighted</span> blanks are filled in by hand; <span class="cs-filled">shaded blue</span> text comes from the details above. Print / PDF lays this out on an A4 sheet with hospital fields and a signature table.</p>';
   }
   function refusalHTML(p, lc) {
     var f = form(p), RF = DATA.refusal;

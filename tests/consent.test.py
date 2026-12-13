@@ -142,7 +142,9 @@ async def main():
             await pg.wait_for_timeout(200)
             check("language toggle is the app's sliding toggle (gold thumb)", await pg.locator(".segmented.cs-lang-seg.has-thumb").count() == 1)
             x0 = await pg.evaluate("getComputedStyle(document.querySelector('.cs-lang-seg')).getPropertyValue('--seg-x')")
-            await pg.click('[data-act="consent-lang"][data-value="mr"]'); await pg.wait_for_timeout(400)
+            await pg.click('[data-act="consent-lang"][data-value="mr"]'); await pg.wait_for_timeout(100)
+            check("language toggle animates the thumb when tapped", await pg.evaluate("document.getAnimations().some(a => a.effect && a.effect.pseudoElement === '::before')"))
+            await pg.wait_for_timeout(400)
             x1, bx = await pg.evaluate("[getComputedStyle(document.querySelector('.cs-lang-seg')).getPropertyValue('--seg-x'), document.querySelector('[data-act=consent-lang][data-value=mr]').offsetLeft + 'px']")
             check("thumb slides under the chosen language", x0 != x1 and x1.strip() == bx, f"{x0} → {x1} / {bx}")
             dots = await pg.locator(".cs-risk .cs-dot").count()
@@ -183,14 +185,14 @@ async def main():
             await pg.fill("#csf-doctor-rf", "Ref Doctor"); await pg.fill("#csf-patient-rf", "Ref Patient")
             rf = await pg.locator("#rf-preview").inner_text()
             check("refusal record: title, diagnosis, treatment advised, urgent, risks of refusing, return advice, change of mind", all(k in rf for k in [
-                "INFORMED REFUSAL OF TREATMENT", "Ref Patient", "advised the following treatment", "needed urgently", "may happen if this treatment is not done", "Risk to life (death)",
+                "Informed Refusal of Treatment", "Ref Patient", "advised the following treatment", "needed urgently", "may happen if this treatment is not done", "Risk to life (death)",
                 "come back at once", "can be changed at any time", "do not give consent"]), rf[:300])
             check("no liability waiver wording", not re.search(r"not (be )?responsible|no complaint|absolve|waive|indemnif", rf, re.I))
             check("refusal shares the names typed for the consent", await pg.input_value("#csf-doctor") == "Ref Doctor")
             check("refusal signatures: patient, 2 relatives, staff witness, doctor", await pg.locator(".rf-sign-row").count() == 5 and "Witness (staff)" in rf)
             await pg.click('[data-act="rf-mode"][data-value="lama"]')
             rf = await pg.locator("#rf-preview").inner_text()
-            check("LAMA: title, decision to leave, written summary given", "LEAVING AGAINST MEDICAL ADVICE (LAMA)" in rf and "leave the hospital against medical advice is my / our own" in rf and "written summary" in rf and "do not give consent" not in rf)
+            check("LAMA: title, decision to leave, written summary given", "Leaving Against Medical Advice (LAMA)" in rf and "leave the hospital against medical advice is my / our own" in rf and "written summary" in rf and "do not give consent" not in rf)
             await pg.click('[data-act="rf-decider"][data-value="relative"]'); await pg.fill("#csf-rf-dname", "Rel Name"); await pg.fill("#csf-rf-drel", "son")
             await pg.click('[data-act="consent-signer"][data-value="relatives"] >> nth=1')
             rf = await pg.locator("#rf-preview").inner_text()

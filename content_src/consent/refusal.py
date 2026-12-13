@@ -12,10 +12,10 @@ Blocks with "mode" appear only for that mode (refuse | lama); "when" names a for
 """
 
 TITLES = dict(
-    refuse=dict(en="INFORMED REFUSAL OF TREATMENT", hi="जानकारी समझकर इलाज से इनकार – घोषणा पत्र",
-                mr="माहिती समजून उपचार नाकारल्याचे निवेदन", gu="માહિતી સમજીને સારવારનો ઇનકાર – નિવેદન"),
-    lama=dict(en="LEAVING AGAINST MEDICAL ADVICE (LAMA)", hi="चिकित्सकीय सलाह के विरुद्ध अस्पताल छोड़ना (LAMA)",
-              mr="वैद्यकीय सल्ल्याविरुद्ध रुग्णालय सोडणे (LAMA)", gu="તબીબી સલાહ વિરુદ્ધ હોસ્પિટલ છોડવી (LAMA)"),
+    refuse=dict(en="Informed Refusal of Treatment", hi="सलाह दिए गए इलाज से इनकार का घोषणा-पत्र",
+                mr="सुचवलेले उपचार नाकारल्याचे घोषणापत्र", gu="સૂચવેલી સારવારના ઇનકારનું ઘોષણાપત્ર"),
+    lama=dict(en="Leaving Against Medical Advice (LAMA)", hi="चिकित्सकीय सलाह के विरुद्ध अस्पताल छोड़ने का घोषणा-पत्र (LAMA)",
+              mr="वैद्यकीय सल्ल्याविरुद्ध रुग्णालय सोडण्याचे घोषणापत्र (LAMA)", gu="તબીબી સલાહ વિરુદ્ધ હોસ્પિટલ છોડવાનું ઘોષણાપત્ર (LAMA)"),
 )
 
 BLOCKS = [

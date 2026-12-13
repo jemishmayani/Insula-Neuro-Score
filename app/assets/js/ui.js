@@ -320,23 +320,30 @@
      (positions are remembered per control label). Reduced motion: the thumb simply appears in place. */
   var segMemo = {}, segClickAt = 0;   // the thumb slides only after a tap on a toggle (not on page loads or navigation)
   if (typeof document !== "undefined") document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest(".segmented, .bottomnav")) segClickAt = Date.now(); }, true);
+  if (typeof document !== "undefined") document.addEventListener("pointerdown", function (e) { if (e.target.closest && e.target.closest(".segmented, .bottomnav")) segClickAt = Date.now(); }, true);
   function segKey(g) { return g.getAttribute("aria-label") || g.getAttribute("aria-labelledby") || ""; }
   function segTarget(g) { return g.querySelector(':scope > [aria-pressed="true"], :scope > [aria-current="page"], :scope > .is-on'); }
   function segGroups() { return document.querySelectorAll(".segmented, .bottomnav"); }
   function placeSeg(g, animate) {
     var t = segTarget(g); if (!t) { g.classList.remove("has-thumb"); return; }
     var x = t.offsetLeft, w = t.offsetWidth, y = t.offsetTop, h = t.offsetHeight, key = g.classList.contains("bottomnav") ? "nav" : segKey(g), prev = g._seg || segMemo[key];
+    var same = prev && prev.x === x && prev.w === w && prev.y === y && prev.h === h;
+    if (same && g._seg && g.classList.contains("has-thumb")) return;   // nothing moved: never interrupt a running slide
     g._seg = segMemo[key] = { x: x, w: w, y: y, h: h };
-    var set = function (v) { g.style.setProperty("--seg-x", v.x + "px"); g.style.setProperty("--seg-w", v.w + "px"); g.style.setProperty("--seg-y", v.y + "px"); g.style.setProperty("--seg-h", v.h + "px"); };
+    g.style.setProperty("--seg-x", x + "px"); g.style.setProperty("--seg-w", w + "px"); g.style.setProperty("--seg-y", y + "px"); g.style.setProperty("--seg-h", h + "px");
+    g.classList.add("has-thumb");
     var reduce = global.matchMedia && global.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (animate && prev && !reduce && Date.now() - segClickAt < 800 && (prev.x !== x || prev.w !== w || prev.y !== y)) {
-      g.classList.add("no-anim"); set(prev); g.classList.add("has-thumb");
-      void g.offsetWidth; g.classList.remove("no-anim"); g.classList.add("is-sliding"); set(g._seg);
-      clearTimeout(g._segT); g._segT = setTimeout(function () { g.classList.remove("is-sliding"); }, 340);
-    } else {
-      g.classList.add("no-anim"); set(g._seg); g.classList.add("has-thumb");
-      void g.offsetWidth; g.classList.remove("no-anim");
-    }
+    if (!animate || !prev || same || reduce || Date.now() - segClickAt > 1500 || !g.animate) return;
+    // Slide the gold thumb from where it was to the chosen option (Web Animations on the ::before thumb).
+    g.classList.add("is-sliding");
+    try {
+      var anim = g.animate([
+        { transform: "translate(" + prev.x + "px, " + prev.y + "px)", width: prev.w + "px", height: prev.h + "px" },
+        { transform: "translate(" + x + "px, " + y + "px)", width: w + "px", height: h + "px" }
+      ], { duration: 320, easing: "cubic-bezier(.2, 0, 0, 1)", pseudoElement: "::before" });
+      anim.onfinish = anim.oncancel = function () { g.classList.remove("is-sliding"); };
+    } catch (e) { g.classList.remove("is-sliding"); }
+    clearTimeout(g._segT); g._segT = setTimeout(function () { g.classList.remove("is-sliding"); }, 420);
   }
   function refreshSegs(animate) { if (typeof document === "undefined") return; segGroups().forEach(function (g) { placeSeg(g, animate); }); }
   if (typeof document !== "undefined" && global.MutationObserver) {

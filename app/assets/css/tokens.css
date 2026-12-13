@@ -56,7 +56,7 @@
 
   /* ---- Paper previews (same in both themes, so they read as a sheet of paper) ---- */
   --paper-bg: #FFFDF7; --paper-ink: #1F2A37; --paper-soft: #5A6473; --paper-edge: #E7DFC9; --paper-rule: rgba(18, 60, 105, 0.07); --paper-margin: rgba(214, 69, 65, 0.28);
-  --paper-mark: #FCEFC7; --paper-accent: #123C69;
+  --paper-mark: #FCEFC7; --paper-accent: #123C69; --paper-fill: #E4EDF8;
 
   /* ---- Motion ---- */
   --motion-fast: 140ms;

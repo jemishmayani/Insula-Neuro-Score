@@ -32,7 +32,7 @@ PLACEHOLDERS = {
 # Ordered pattern blocks. kind: line | aims | risks | say (procedure-specific sentences) | signatures
 PATTERN = [
     dict(id="title", kind="title", origin="draft",
-         en="Consent for operation", hi="ऑपरेशन के लिए सहमति पत्र", mr="शस्त्रक्रियेसाठी संमतीपत्र", gu="ઓપરેશન માટે સંમતિપત્રક"),
+         en="Consent for Operation", hi="ऑपरेशन के लिए सहमति-पत्र", mr="शस्त्रक्रियेसाठी संमतीपत्र", gu="ઓપરેશન માટે સંમતિપત્ર"),
     dict(id="diagnosis", kind="line", origin="draft",
          en="I / We have been told by {doctor}, in a language I / we understand, about the illness of the patient {patient}: {diagnosis}, and about the patient's present condition.",
          hi="मुझे / हमें {doctor} ने, मेरी / हमारी समझ में आने वाली भाषा में, मरीज़ {patient} की बीमारी – {diagnosis} – और उनकी वर्तमान स्थिति के बारे में समझाया है।",

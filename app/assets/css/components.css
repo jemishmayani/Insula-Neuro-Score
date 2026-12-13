@@ -735,11 +735,9 @@ ol.cs-risks { list-style: none; padding-left: 0; }
 /* A gold thumb (the ::before) slides under the chosen option; ui.js sets --seg-x / --seg-w. While it slides, the
    chosen option's own gold background is held back, so only the thumb moves; at rest the option carries the gold. */
 .segmented { position: relative; isolation: isolate; padding: 3px; gap: 0; background: var(--color-surface-sunken); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-pill); }
-.segmented::before { content: ""; position: absolute; z-index: -1; top: 3px; bottom: 3px; left: 0; width: var(--seg-w, 0); border-radius: var(--radius-pill);
-  background: var(--color-accent); box-shadow: 0 2px 8px var(--color-shadow); transform: translateX(var(--seg-x, 0)); opacity: 0;
-  transition: transform 280ms var(--motion-ease), width 280ms var(--motion-ease); }
+.segmented::before { content: ""; position: absolute; z-index: -1; top: 0; left: 0; width: var(--seg-w, 0); height: var(--seg-h, 0); border-radius: var(--radius-pill);
+  background: var(--color-accent); box-shadow: 0 2px 8px var(--color-shadow); transform: translate(var(--seg-x, 0), var(--seg-y, 0)); opacity: 0; }
 .segmented.has-thumb::before { opacity: 1; }
-.segmented.no-anim::before { transition: none; }
 .segmented > * { border-radius: var(--radius-pill); color: var(--color-text-muted); transition: color 200ms var(--motion-ease); }
 .segmented > [aria-pressed="true"], .segmented > [aria-current="page"], .segmented > .is-on { background: var(--color-accent); color: var(--color-on-accent); box-shadow: none; }
 .segmented.is-sliding > [aria-pressed="true"], .segmented.is-sliding > [aria-current="page"], .segmented.is-sliding > .is-on { background: transparent; }
@@ -764,23 +762,28 @@ ol.cs-risks { list-style: none; padding-left: 0; }
 .cs-prefixed input[type="text"] { flex: 1; min-width: 6rem; }
 .cs-names select:focus-visible, .cs-field input:focus-visible { outline-offset: 2px; }
 /* The previews look like a sheet of paper, not part of the app */
-.cs-paper, .rf-paper { position: relative; background: var(--paper-bg); color: var(--paper-ink); border: var(--border-width) solid var(--paper-edge); border-radius: 6px;
-  border-top: 4px solid var(--paper-accent); box-shadow: 0 1px 0 var(--paper-edge), 0 12px 28px var(--color-shadow); padding: var(--space-5) var(--space-5) var(--space-6);
-  font-family: var(--font-family); }
+.cs-paper, .rf-paper { position: relative; overflow: hidden; background: var(--paper-bg); color: var(--paper-ink); border: var(--border-width) solid var(--paper-edge); border-radius: 16px;
+  box-shadow: 0 12px 28px var(--color-shadow); padding: calc(var(--space-5) + 4px) var(--space-5) var(--space-6); font-family: var(--font-family); }
+.cs-paper::before, .rf-paper::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 4px; background: var(--paper-accent); }
+/* Title: bold and centred with a short gold rule (as on the printed sheet), no underline */
+.cs-paper .cs-p-title, .rf-paper .cs-p-title { text-decoration: none; font-family: var(--font-display); font-weight: var(--weight-semibold); font-size: var(--text-lg); color: var(--paper-accent); }
+.cs-paper .cs-p-title::after, .rf-paper .cs-p-title::after { content: ""; display: block; width: 56px; height: 3px; margin: var(--space-2) auto 0; border-radius: 2px; background: var(--brand-gold); }
+/* Details from the form: bold on a soft blue mark (no heavy underlines); blanks on a soft yellow mark */
+.cs-paper .cs-filled, .rf-paper .cs-filled { text-decoration: none; background: var(--paper-fill); border-radius: 4px; padding: 0 3px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .cs-paper .cs-p-title, .rf-paper .cs-p-title { color: var(--paper-ink); }
 .cs-paper .cs-ph, .rf-paper .cs-ph { background: var(--paper-mark); color: var(--paper-ink); }
-.cs-paper .cs-filled, .rf-paper .cs-filled { color: var(--paper-ink); text-decoration-color: var(--paper-accent); }
+.cs-paper .cs-filled, .rf-paper .cs-filled { color: var(--paper-ink); }
 .cs-paper .cs-sign-f, .rf-paper .cs-sign-f { color: var(--paper-soft); }
 .cs-paper .cs-sign-f i, .rf-paper .cs-sign-f i { border-bottom-color: var(--paper-soft); }
 .cs-paper .cs-sign-f .cs-filled, .rf-paper .cs-sign-f .cs-filled { color: var(--paper-ink); }
+.cs-legend .cs-filled { text-decoration: none; background: var(--paper-fill); color: var(--paper-ink); border-radius: 4px; padding: 0 3px; }
+.cs-legend .cs-ph { background: var(--paper-mark); color: var(--paper-ink); }
 @media print { :root, :root[data-theme="dark"] { color-scheme: light !important; background: var(--print-paper) !important; } }
 /* Bottom navigation: the gold pill slides between tabs */
 .bottomnav { isolation: isolate; }
 .bottomnav::before { content: ""; position: absolute; z-index: -1; left: 0; top: 0; width: var(--seg-w, 0); height: var(--seg-h, 0); border-radius: var(--radius-pill);
-  background: var(--color-accent); transform: translate(var(--seg-x, 0), var(--seg-y, 0)); opacity: 0;
-  transition: transform 320ms var(--motion-ease), width 320ms var(--motion-ease), height 320ms var(--motion-ease); }
+  background: var(--color-accent); transform: translate(var(--seg-x, 0), var(--seg-y, 0)); opacity: 0; }
 .bottomnav.has-thumb::before { opacity: 1; }
-.bottomnav.no-anim::before { transition: none; }
 .bottomnav.is-sliding a[aria-current="page"] { background: transparent; }
 @media (min-width: 840px), (orientation: landscape) and (min-width: 560px) and (max-height: 560px) { .bottomnav::before { border-radius: var(--radius-lg); } }
 
@@ -796,3 +799,20 @@ ol.cs-risks { list-style: none; padding-left: 0; }
 .crop-h { position: absolute; width: 28px; height: 28px; margin: -14px; border-radius: 50%; background: var(--color-accent); border: 3px solid var(--color-surface); }
 .crop-h.tl { left: 0; top: 0; cursor: nwse-resize; } .crop-h.tr { right: 0; top: 0; margin-right: -14px; cursor: nesw-resize; }
 .crop-h.bl { left: 0; bottom: 0; margin-bottom: -14px; cursor: nesw-resize; } .crop-h.br { right: 0; bottom: 0; margin: 0 -14px -14px 0; cursor: nwse-resize; }
+
+/* ================= v0.19.1: smooth motion wherever it helps (all off with reduced motion) ================= */
+.btn, .category-card, .score-card .open, .chip, .cs-check-link, .icon-button, .case-row .open { transition: transform var(--motion-fast) var(--motion-ease), background var(--motion-fast) var(--motion-ease), filter var(--motion-fast) var(--motion-ease); }
+.btn:active, .category-card:active, .chip:active, .cs-check-link:active { transform: scale(0.97); }
+.score-card .open:active { transform: scale(0.985); }
+.toggle .track, .toggle .track::after { transition-duration: 220ms; }
+.toast { animation: toast-in 240ms var(--motion-ease) both; }
+@keyframes toast-in { from { opacity: 0; transform: translate(-50%, 12px); } to { opacity: 1; transform: translate(-50%, 0); } }
+@media (prefers-reduced-motion: no-preference) {
+  .home-tile { animation: tile-in 360ms var(--motion-ease) both; }
+  .home-tile:nth-child(2) { animation-delay: 30ms; } .home-tile:nth-child(3) { animation-delay: 60ms; } .home-tile:nth-child(4) { animation-delay: 90ms; }
+  .home-tile:nth-child(5) { animation-delay: 120ms; } .home-tile:nth-child(6) { animation-delay: 150ms; } .home-tile:nth-child(7) { animation-delay: 180ms; }
+  @keyframes tile-in { from { opacity: 0; transform: translateY(10px) scale(0.98); } to { opacity: 1; transform: none; } }
+  .content { animation-duration: 200ms; }
+  .cs-interp:not([hidden]), .rf-decider:not([hidden]), .cs-nrel:not([hidden]) { animation: reveal 220ms var(--motion-ease) both; }
+  @keyframes reveal { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+}

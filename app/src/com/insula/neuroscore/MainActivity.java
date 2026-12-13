@@ -43,6 +43,7 @@ public class MainActivity extends Activity {
     private WebView web;
     private ValueCallback<Uri[]> fileCallback;   // pending image choice (hospital letterhead in Settings)
     private static final int PICK_IMAGE = 7;
+    private boolean restoreBarsOnResume = false, lastDark = false;
 
     public class Bridge {
         @JavascriptInterface public void copy(String text) {
@@ -67,6 +68,10 @@ public class MainActivity extends Activity {
             runOnUiThread(new Runnable() { public void run() {
                 PrintManager pm = (PrintManager) getSystemService(Context.PRINT_SERVICE);
                 if (pm == null || web == null) return;
+                // The WebView's own background shows in the page margins of the printed PDF: make it white while printing
+                // (dark theme otherwise prints navy margins). The theme's colour comes back when the app resumes.
+                web.setBackgroundColor(Color.WHITE);
+                restoreBarsOnResume = true;
                 String name = "Insula Neuro Score" + (title == null || title.isEmpty() ? "" : " - " + title);
                 pm.print(name, web.createPrintDocumentAdapter(name),
                     new PrintAttributes.Builder().setMediaSize(PrintAttributes.MediaSize.ISO_A4)
@@ -79,6 +84,7 @@ public class MainActivity extends Activity {
     }
 
     private void applyBars(boolean dark) {
+        lastDark = dark;
         Window w = getWindow();
         // Status bar matches the navy header band (light icons in both themes); navigation bar matches the page.
         int c = Color.parseColor(dark ? "#18263A" : "#F3F6FA");
@@ -177,6 +183,11 @@ public class MainActivity extends Activity {
         if (requestCode != PICK_IMAGE || fileCallback == null) return;
         fileCallback.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(resultCode, data));
         fileCallback = null;
+    }
+
+    @Override protected void onResume() {
+        super.onResume();
+        if (restoreBarsOnResume && web != null) { restoreBarsOnResume = false; applyBars(lastDark); }
     }
 
     @Override protected void onSaveInstanceState(Bundle out) { super.onSaveInstanceState(out); web.saveState(out); }
