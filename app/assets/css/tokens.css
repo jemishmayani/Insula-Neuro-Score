@@ -52,6 +52,7 @@
 
   /* ---- Print (A4 sheets are always black on white, whatever the theme) ---- */
   --print-ink: #000000; --print-paper: #FFFFFF; --print-soft: #444444; --print-rule: #999999; --print-dash: #555555; --print-fill: #EEF1F4; --print-na: #F3F3F3;
+  --print-accent: #123C69; --print-gold: #F2C14E; --print-gold-dark: #B8860B; --print-tint: #F4F7FB; --print-tint-warm: #FDF8EC; --print-line: #C9D3DF;
 
   /* ---- Motion ---- */
   --motion-fast: 140ms;
@@ -111,52 +112,52 @@
   --color-neutral: #5F6E74;      --color-neutral-container: #EDF1F2;
 }
 
-/* ---- Dark theme ---- */
+/* ---- Dark theme (v0.18: lighter slate-navy, calmer accents) ---- */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --color-bg: #0A1626;
-  --color-surface: #10213A;
-  --color-surface-raised: #142844;
-  --color-surface-sunken: #081220;
-  --color-text: #EAF0F7;
-  --color-text-muted: #9DB0C6;
-  --color-text-inverse: #0A1626;
-  --color-border: #24405F;
-  --color-border-strong: #3B5A7C;
-  --color-scrim: rgba(0, 0, 0, 0.6);
-  --color-shadow: rgba(0, 0, 0, 0.45);
+  --color-bg: #18263A;
+  --color-surface: #213350;
+  --color-surface-raised: #283C5C;
+  --color-surface-sunken: #142034;
+  --color-text: #EEF2F8;
+  --color-text-muted: #B3C1D4;
+  --color-text-inverse: #18263A;
+  --color-border: #344B6D;
+  --color-border-strong: #4D6589;
+  --color-scrim: rgba(5, 12, 22, 0.55);
+  --color-shadow: rgba(5, 12, 22, 0.40);
 
   --color-primary: #F2C14E;
   --color-primary-fill: #F2C14E;
   --color-on-primary: #123C69;
-  --color-primary-text: #F2C14E;
-  --color-primary-container: #2B2612;
-  --color-focus: #F2C14E;
+  --color-primary-text: #F6CF6E;
+  --color-primary-container: #2E4568;
+  --color-focus: #F6CF6E;
   --color-accent: #F2C14E;
   --color-on-accent: #123C69;
-  --color-accent-text: #F2C14E;
-  --color-accent-container: #2B2612;
+  --color-accent-text: #F6CF6E;
+  --color-accent-container: #2E4568;
 
-  --color-hdr: #0E2542;
-  --color-on-hdr: #EAF0F7;
-  --color-on-hdr-muted: #9DB0C6;
-  --color-hdr-line: #24405F;
-  --color-hdr-field: rgba(255, 255, 255, 0.08);
-  --color-hdr-contour: rgba(242, 193, 78, 0.16);
+  --color-hdr: #1E4A7C;
+  --color-on-hdr: #FFFFFF;
+  --color-on-hdr-muted: #CBD8E8;
+  --color-hdr-line: rgba(255, 255, 255, 0.16);
+  --color-hdr-field: rgba(255, 255, 255, 0.10);
+  --color-hdr-contour: rgba(242, 193, 78, 0.22);
   --color-hdr-accent: #F2C14E;
 
-  --color-band-common: #F59E0B;
-  --color-band-uncommon: #8FB0FF;
-  --color-band-rare: #7D90A8;
+  --color-band-common: #F5A524;
+  --color-band-uncommon: #8DB4FF;
+  --color-band-rare: #97A8BF;
 
-  --color-success: #55C99A;      --color-success-container: #12302A;
-  --color-warning: #E6C24A;      --color-warning-container: #33290C;
-  --color-moderate: #F39A55;     --color-moderate-container: #3A2312;
-  --color-concern: #FF7A6E;      --color-concern-container: #3D1715;
-  --color-critical: #FF8FB0;     --color-critical-container: #3A1222;
-  --color-error: #FF7A6E;        --color-error-container: #3D1715;
-  --color-info: #8DB2F2;         --color-info-container: #16264A;
-  --color-neutral: #A8B6BB;      --color-neutral-container: #1E2E34;
+  --color-success: #6FD3A8;      --color-success-container: #1F4140;
+  --color-warning: #EBCB62;      --color-warning-container: #3E3A24;
+  --color-moderate: #F5A86B;     --color-moderate-container: #45362D;
+  --color-concern: #FF8F85;      --color-concern-container: #4A2C35;
+  --color-critical: #FF9CBC;     --color-critical-container: #47293F;
+  --color-error: #FF8F85;        --color-error-container: #4A2C35;
+  --color-info: #9DBEF5;         --color-info-container: #273F66;
+  --color-neutral: #B5C2CF;      --color-neutral-container: #2B3D55;
 }
 
 /* ---- High contrast overrides ---- */

@@ -315,7 +315,40 @@
     return '<section class="section"' + (o.id ? ' id="' + esc(o.id) + '"' : "") + ' aria-labelledby="' + esc(o.id || o.title) + '-h"><div class="section-head"><h2 class="section-title" id="' + esc(o.id || o.title) + '-h">' + esc(o.title) + "</h2>" + (o.action || "") + "</div>" + o.body + "</section>";
   }
 
-  global.UI = { esc: esc, icon: icon, stateIcon: stateIcon, TONE_LABEL: TONE_LABEL,
+  /* ---------------- Sliding toggles ----------------
+     Every .segmented control gets a gold thumb that slides to the chosen option, including across re-renders
+     (positions are remembered per control label). Reduced motion: the thumb simply appears in place. */
+  var segMemo = {}, segClickAt = 0;   // the thumb slides only after a tap on a toggle (not on page loads or navigation)
+  if (typeof document !== "undefined") document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest(".segmented")) segClickAt = Date.now(); }, true);
+  function segKey(g) { return g.getAttribute("aria-label") || g.getAttribute("aria-labelledby") || ""; }
+  function segTarget(g) { return g.querySelector(':scope > [aria-pressed="true"], :scope > [aria-current="page"], :scope > .is-on'); }
+  function placeSeg(g, animate) {
+    var t = segTarget(g); if (!t) { g.classList.remove("has-thumb"); return; }
+    var x = t.offsetLeft, w = t.offsetWidth, key = segKey(g), prev = g._seg || segMemo[key];
+    g._seg = segMemo[key] = { x: x, w: w };
+    var reduce = global.matchMedia && global.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (animate && prev && !reduce && Date.now() - segClickAt < 800 && (prev.x !== x || prev.w !== w)) {
+      g.classList.add("no-anim"); g.style.setProperty("--seg-x", prev.x + "px"); g.style.setProperty("--seg-w", prev.w + "px"); g.classList.add("has-thumb");
+      void g.offsetWidth; g.classList.remove("no-anim"); g.classList.add("is-sliding");
+      g.style.setProperty("--seg-x", x + "px"); g.style.setProperty("--seg-w", w + "px");
+      clearTimeout(g._segT); g._segT = setTimeout(function () { g.classList.remove("is-sliding"); }, 300);
+    } else {
+      g.classList.add("no-anim"); g.style.setProperty("--seg-x", x + "px"); g.style.setProperty("--seg-w", w + "px"); g.classList.add("has-thumb");
+      void g.offsetWidth; g.classList.remove("no-anim");
+    }
+  }
+  function refreshSegs(animate) { if (typeof document === "undefined") return; document.querySelectorAll(".segmented").forEach(function (g) { placeSeg(g, animate); }); }
+  if (typeof document !== "undefined" && global.MutationObserver) {
+    var segQueued = false;
+    new MutationObserver(function () {
+      if (segQueued) return; segQueued = true;
+      (global.requestAnimationFrame || setTimeout)(function () { segQueued = false; refreshSegs(true); });
+    }).observe(document.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["aria-pressed", "aria-current", "class"] });
+    global.addEventListener("resize", function () { refreshSegs(false); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { refreshSegs(false); });
+  }
+
+  global.UI = { esc: esc, refreshSegs: refreshSegs, icon: icon, stateIcon: stateIcon, TONE_LABEL: TONE_LABEL,
     AppBar: AppBar, IconButton: IconButton, BottomNavigation: BottomNavigation, SearchBar: SearchBar, StatusBadge: StatusBadge,
     ScoreCard: ScoreCard, CardList: CardList, ScaleMeter: ScaleMeter, Collapsible: Collapsible, InsightCard: InsightCard, InsightSection: InsightSection, StateCard: StateCard, INSIGHT_TYPES: INSIGHT_TYPES, CategoryCard: CategoryCard, ResultCard: ResultCard, SectionCard: SectionCard,
     PrimaryButton: PrimaryButton, SecondaryButton: SecondaryButton, Toggle: Toggle, Segmented: Segmented,

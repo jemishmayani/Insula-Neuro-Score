@@ -18,15 +18,15 @@ async def main():
             for run in range(3):
                 ctx = await b.new_context(viewport={"width": 412, "height": 915}); pg = await ctx.new_page()
                 cdp = await ctx.new_cdp_session(pg); await cdp.send("Emulation.setCPUThrottlingRate", {"rate": 4})
-                await pg.goto(U); await pg.wait_for_selector("#home-favorites")
+                await pg.goto(U); await pg.wait_for_selector(".home-tiles")
                 m["cold start (Home ready)"].append(await pg.evaluate("performance.now()"))
                 m["tab navigation"].append(await pg.evaluate(TO, ["#/calculate", ".category-card"]))
-                m["Home render"].append(await pg.evaluate(TO, ["#/home", "#home-favorites"]))
+                m["Home render"].append(await pg.evaluate(TO, ["#/home", ".home-tiles"]))
                 m["search keystroke"].append(max(await pg.evaluate("""() => { const el = document.querySelector('#search'), out = [];
                     for (const q of ['g', 'gc', 'gcs', 'sah', 'spinal met', 'hemorrhage']) { const t0 = performance.now(); el.value = q; el.dispatchEvent(new Event('input', { bubbles: true })); out.push(performance.now() - t0); }
                     return out; }""")))
                 m["Guide open (first)"].append(await pg.evaluate(TO, ["#/guide/s/nihss", "#g-sources"]))
-                await pg.evaluate(TO, ["#/home", "#home-favorites"])
+                await pg.evaluate(TO, ["#/home", ".home-tiles"])
                 m["Guide open (repeat)"].append(await pg.evaluate(TO, ["#/guide/s/nihss", "#g-sources"]))
                 await pg.evaluate(TO, ["#/calculate/s/nihss", ".field"])
                 m["calculation update"].append(max(await pg.evaluate("""() => { const out = [];

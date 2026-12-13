@@ -140,7 +140,11 @@
     if (r.related.length) h += '<div class="result-block" data-block="related"><h3 class="result-h">Related scores</h3><div class="chip-row">' + r.related.map(function (x) {
       var l = links(x.id); return l ? '<a class="chip" href="' + l.href + '" data-nav>' + esc(l.label) + ' <span class="n">' + esc(x.relation) + "</span></a>" : ""; }).join("") + "</div></div>";
     var canShare = r.status === "complete" || r.status === "not-interpretable";
-    if (withCase) h += '<div class="result-block">' + UI.PrimaryButton({ label: "Add to case notes", icon: "notes", act: "calc-case", disabled: !canShare, block: true }) + "</div>";
+    if (withCase) h += '<div class="result-block case-add"><div class="case-add-fields"><div class="cs-field"><label for="case-label">Label for case notes (optional)</label>' +
+      '<input type="text" id="case-label" autocomplete="off" maxlength="60" placeholder="e.g. Right upper limb, Day 2, post-op"></div>' +
+      '<label class="cs-check-row"><input type="checkbox" id="case-detail"><span>Include each item in the note</span></label></div>' +
+      '<p class="field-help">Each label is kept as its own line, so the same score can be added for each limb, side or time.</p>' +
+      UI.PrimaryButton({ label: "Add to case notes", icon: "notes", act: "calc-case", disabled: !canShare, block: true }) + "</div>";
     h += '<div class="result-block btn-row">' + (guideHref ? UI.SecondaryButton({ label: "Guide", icon: "guide", href: guideHref, replace: true, data: { role: "open-guide" } }) : "") +
       UI.SecondaryButton({ label: "Reset", icon: "reset", act: "calc-reset" }) +
       UI.SecondaryButton({ label: "Copy result", icon: "copy", act: "calc-copy", disabled: !canShare }) +
@@ -273,7 +277,12 @@
       }
       else if (act === "calc-copy" && last) { var txt = shareText(score, last); try { if (Android && Android.copy) Android.copy(txt); else navigator.clipboard.writeText(txt); if (opts.toast) opts.toast("Result copied"); } catch (e) { if (opts.toast) opts.toast("Copy failed"); } }
       else if (act === "calc-share" && last) { var tx = shareText(score, last); try { if (Android && Android.share) Android.share(tx); else if (navigator.share) navigator.share({ text: tx }); else { navigator.clipboard.writeText(tx); if (opts.toast) opts.toast("Result copied"); } } catch (e) {} }
-      else if (act === "calc-case" && last && opts.onCase) opts.onCase(score, last);
+      else if (act === "calc-case" && last && opts.onCase) {
+        var lab = el.querySelector("#case-label"), det = el.querySelector("#case-detail");
+        var lines = shareText(score, last).split("\n"), items = lines.slice(1, -1).filter(function (l) { return l.indexOf("Note: ") !== 0; });
+        opts.onCase(score, last, { label: lab ? lab.value.trim() : "", details: det && det.checked ? items : [] });
+        if (lab) lab.value = "";
+      }
       else if (act === "calc-jump") { var res = document.getElementById("result"); res.scrollIntoView({ block: "start" }); res.focus({ preventScroll: true }); }
     });
     if (opts.noBar) { var nb = el.querySelector(".result-bar"); if (nb) nb.remove(); }

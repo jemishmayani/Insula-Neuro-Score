@@ -28,16 +28,20 @@ async def main():
             await go(pg, "#/home")
 
             # ---------- 1. order + empty states ----------
-            check("Home order: Search (in the header), tiles, Priority groups (default quick groups), Favorite scores, Favorite guides, Recent calculators, Recent guides, Priority scores",
+            check("Home order: Search (in the header), tiles, Priority groups (default quick groups), Priority scores",
                   await pg.evaluate("!!document.querySelector('.appbar.hero .searchbar #search') && document.querySelector('#page-body').firstElementChild.classList.contains('home-tiles')") and
-                  await home_ids(pg) == ["home-priorityGroups", "home-favorites", "home-favoriteGuides", "home-recentCalc", "home-recentGuide", "home-priorityScores"])
+                  await home_ids(pg) == ["home-priorityGroups", "home-priorityScores"])
             dchips = [c.split("\n")[0].strip() for c in await pg.locator("#home-priorityGroups .chip").all_inner_texts()]
             check("default priority groups on a fresh install: Quick Clinical Examination, Neurotrauma, Vascular", dchips == ["Quick Clinical Examination", "Neurotrauma", "Vascular"], str(dchips))
+            await go(pg, "#/favorites", "#home-favorites")
             empty = await pg.locator("#home-favorites .empty-state").inner_text()
             check("empty state copy: 'No favorite scores yet.' / 'Add a score to Favorites for one-tap access.'", "No favorite scores yet." in empty and "Add a score to Favorites for one-tap access." in empty)
-            for sec in ["favoriteGuides", "recentCalc", "recentGuide", "priorityScores"]:
+            for sec, scr in [("favoriteGuides", "#/favorites"), ("recentCalc", "#/recents"), ("recentGuide", "#/recents"), ("recentConsent", "#/recents"), ("priorityScores", "#/home")]:
+                await go(pg, scr, f"#home-{sec}")
                 check(f"empty state for {sec} has title + guidance", await pg.locator(f"#home-{sec} .empty-state h3").count() == 1 and await pg.locator(f"#home-{sec} .empty-state p").count() == 1)
+            await go(pg, "#/recents", "#home-recentCalc")
             check("recent calculators empty state states inputs are never stored", "never your inputs" in await pg.locator("#home-recentCalc .empty-state").inner_text())
+            await go(pg, "#/favorites", "#home-favorites")
             await pg.click("#home-favorites .empty-state .btn"); await pg.wait_for_selector(".category-grid")
             check("empty-state action navigates (Browse calculators)", await pg.evaluate("location.hash") == "#/calculate")
             await pg.screenshot(path=f"{SHOTS}/p5_empty.png")
@@ -55,16 +59,16 @@ async def main():
             await go(pg, "#/guide/c/spine", ".score-card")
             await pg.click(".score-card:has-text('SINS') [data-act=toggle-favorite]")
             check("star in Guide list adds to favorite guides", (await store(pg))["favoriteGuides"] == ["nihss", "sins"])
-            await go(pg, "#/home")
+            await go(pg, "#/favorites", "#home-favorites")
             check("Favorite scores section shows GCS", await titles(pg, "favorites") == ["GCS"])
             check("Favorite guides section shows NIHSS, SINS", await titles(pg, "favoriteGuides") == ["NIHSS", "SINS"])
             await pg.click("#home-favorites .home-row a.open"); await pg.wait_for_selector(".field")
             ok1 = await pg.evaluate("location.hash") == "#/calculate/s/gcs"
-            await go(pg, "#/home"); await pg.click("#home-favorites .home-row a.alt-view"); await pg.wait_for_selector("#g-sources")
+            await go(pg, "#/favorites", "#home-favorites"); await pg.click("#home-favorites .home-row a.alt-view"); await pg.wait_for_selector("#g-sources")
             check("favorite score: row opens calculator, second button opens guide (both one tap)", ok1 and await pg.evaluate("location.hash") == "#/guide/s/gcs")
-            await go(pg, "#/home"); await pg.click("#home-favoriteGuides .home-row:has-text('NIHSS') a.open"); await pg.wait_for_selector("#g-sources")
+            await go(pg, "#/favorites", "#home-favorites"); await pg.click("#home-favoriteGuides .home-row:has-text('NIHSS') a.open"); await pg.wait_for_selector("#g-sources")
             ok2 = await pg.evaluate("location.hash") == "#/guide/s/nihss"
-            await go(pg, "#/home"); await pg.click("#home-favoriteGuides .home-row:has-text('NIHSS') a.alt-view"); await pg.wait_for_selector(".field")
+            await go(pg, "#/favorites", "#home-favorites"); await pg.click("#home-favoriteGuides .home-row:has-text('NIHSS') a.alt-view"); await pg.wait_for_selector(".field")
             check("favorite guide: row opens guide, second button opens calculator", ok2 and await pg.evaluate("location.hash") == "#/calculate/s/nihss")
 
             # ---------- 3. recents ----------
@@ -85,13 +89,13 @@ async def main():
             check("recent guides capped at 10, newest first", len(rg) == 10 and rg[0]["id"] == "hb" and "gcs" not in [r["id"] for r in rg])
             raw = await pg.evaluate(f"localStorage.getItem('{KEY}')")
             check("history stores ids and times only (no inputs)", all(k not in raw for k in ['"e":', '"answers"', '"location":"', '"grade"']))
-            await go(pg, "#/home")
+            await go(pg, "#/recents", "#home-recentCalc")
             meta = await pg.locator("#home-recentCalc .home-row .row-meta").first.inner_text()
             check("recent row shows relative time ('Calculated just now')", meta == "Calculated just now", meta)
             check("recent rows offer both views", await pg.locator("#home-recentCalc .home-row a.alt-view").count() == 3)
             await pg.screenshot(path=f"{SHOTS}/p5_populated.png", full_page=True)
             await pg.click("#home-recentCalc [data-act=clear-recent]")
-            check("clear recent calculators from Home → empty state", await pg.locator("#home-recentCalc .empty-state").count() == 1 and (await store(pg))["recentCalc"] == [])
+            check("clear recent calculators from Recents → empty state", await pg.locator("#home-recentCalc .empty-state").count() == 1 and (await store(pg))["recentCalc"] == [])
             check("clear offers Undo", await pg.locator(".toast .toast-action").inner_text() == "Undo")
             await pg.click(".toast .toast-action")
             check("Undo restores recent calculators", [r["id"] for r in (await store(pg))["recentCalc"]] == ["gcs", "mrs", "sins"] and await pg.locator("#home-recentCalc .home-row").count() == 3)
@@ -108,12 +112,11 @@ async def main():
                 await go(pg, f"#/calculate/s/{sid}", "[data-act=toggle-priority]"); await pg.click("[data-act=toggle-priority]")
             check("promote score to Home from its screen", (await store(pg))["priorityScores"] == ["gcs", "nihss", "wfns", "sins"])
             await go(pg, "#/settings", "#s-home")
-            for _ in range(5):
-                idx = await pg.evaluate("[...document.querySelectorAll('#s-home .reorder-row .label')].map(e=>e.textContent).indexOf('Priority scores')")
-                await pg.click(f"#s-home [data-act=move][data-index='{idx}'][data-delta='-1']")
+            idx = await pg.evaluate("[...document.querySelectorAll('#s-home .reorder-row .label')].map(e=>e.textContent).indexOf('Priority scores')")
+            if idx > 0: await pg.click(f"#s-home [data-act=move][data-index='{idx}'][data-delta='-1']")
             await go(pg, "#/home")
             ids = await home_ids(pg)
-            check("Priority scores can be moved above everything else (first after Search)", ids[0] == "home-priorityScores", str(ids))
+            check("Priority scores can be moved above priority groups (first after the tiles)", ids[0] == "home-priorityScores", str(ids))
             check("priority shows GCS, NIHSS, WFNS, SINS in the user's order", await titles(pg, "priorityScores") == ["GCS", "NIHSS", "WFNS", "SINS"], str(await titles(pg, "priorityScores")))
             await pg.screenshot(path=f"{SHOTS}/p5_priority_top.png")
             await pg.click("#home-priorityScores [data-act=home-edit]")
@@ -186,10 +189,10 @@ async def main():
             s3, gone, ids = await migrated(v2default)
             check("v2 → v3: data kept, recents gain timestamps, key replaced", s3["v"] == 3 and s3["favorites"] == ["gcs"] and s3["favoriteGuides"] == [] and
                   s3["recentCalc"] == [{"id": "sins", "at": 0}, {"id": "gcs", "at": 0}] and s3["theme"] == "dark" and gone is None, str(s3)[:200])
-            check("v2 default layout → current default order", ids == ["home-priorityGroups", "home-favorites", "home-favoriteGuides", "home-recentCalc", "home-recentGuide", "home-priorityScores"], str(ids))
+            check("v2 default layout → current default order", ids == ["home-priorityGroups", "home-priorityScores"], str(ids))
             v2custom = copy.deepcopy(v2default); v2custom["homeSections"] = [{"id": i, "visible": i != "recentGuide"} for i in ["favorites", "priorityScores", "recentCalc", "priorityGroups", "recentGuide"]]
             s3, gone, ids = await migrated(v2custom)
-            check("v2 customised layout kept; favorite guides inserted after favorites", ids == ["home-favorites", "home-favoriteGuides", "home-priorityScores", "home-recentCalc", "home-priorityGroups"], str(ids))
+            check("v2 customised layout: the relative order of the Home sections that remain is kept", ids == ["home-priorityScores", "home-priorityGroups"], str(ids))
 
             # ---------- 9. performance with a large library ----------
             real = json.load(open(os.path.join(ROOT, "content", "catalog.json")))
@@ -209,7 +212,7 @@ async def main():
             await pp.evaluate(f"""localStorage.setItem('{KEY}', JSON.stringify({{v:3, favorites: Array.from({{length: 60}}, (_, i) => 'syn-' + i),
               favoriteGuides: Array.from({{length: 60}}, (_, i) => 'syn-' + (100 + i)), recentCalc: Array.from({{length: 10}}, (_, i) => ({{id: 'syn-' + (200 + i), at: Date.now() - i * 60000}})),
               priorityScores: ['gcs', 'nihss', 'syn-5'], priorityGroups: ['stroke', 'spine']}}))""")
-            reqs.clear(); t0 = time.time(); await pp.reload(); await pp.wait_for_selector("#home-favorites .home-row"); load_ms = (time.time() - t0) * 1000
+            reqs.clear(); t0 = time.time(); await pp.reload(); await pp.wait_for_selector("#home-priorityScores .home-row"); load_ms = (time.time() - t0) * 1000
             check(f"large library ({len(big['scores'])} scores): Home ready in {load_ms:.0f} ms (< 1500)", load_ms < 1500)
             check("startup + Home load no score or guide documents", not any("/content/scores/" in u for u in reqs), [u for u in reqs if "/content/scores/" in u][:3])
             render_ms = await pp.evaluate("""() => new Promise(res => { location.hash = '#/calculate'; setTimeout(() => {

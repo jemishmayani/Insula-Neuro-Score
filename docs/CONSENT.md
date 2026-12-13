@@ -99,11 +99,11 @@ Source: `content_src/consent/refusal.py`, built into `consent.json` under `refus
 - for LAMA, a written summary given;
 - an optional reason, the interpreter, the doctor's declaration, and signatures with a staff witness.
 
-Risks of refusing and the warning signs are ticked by default to suit the sub-specialty (`default` lists; spine has its own list) and stay editable. There is no liability waiver or "no complaints" wording. The printed sheet adds a "Refused to sign, witnessed by" line and a doctor's note for informing the senior and for MLC / police intimation. The build fails if any refusal string is missing in a registered language. A new language needs these strings too.
+Risks of refusing (31, in `RISKS`) are ticked by default per procedure (`PROC_RISKS`, which the build requires for every procedure) and listed first; the rest can be ticked. Warning signs are ticked by default to suit the sub-specialty (spine has its own list). All stay editable. There is no liability waiver or "no complaints" wording. The printed sheet adds a "Refused to sign, witnessed by" line and a doctor's note for informing the senior and for MLC / police intimation. The build fails if any refusal string is missing in a registered language. A new language needs these strings too.
 
 ## Print / PDF and relatives (v0.17)
 
-**Print / PDF** builds an A4 consent-addendum sheet in memory: hospital, UHID, IPD no. and ward / bed fields, the text in the chosen language, and a signature table. It is removed after printing. On Android, the system print service offers Save as PDF. **Relatives signing** (1–4) sets the number of relative signature rows in the preview, the copied text and the printed sheet.
+**Print / PDF** builds an A4 consent-addendum sheet in memory: a header with the hospital's name (from Settings → Consent forms) and Patient ID / UHID, IPD no., ward / bed and date; the text in the chosen language with boxed purpose and complications; bold **Dr.** and patient titles; and signature blocks with room to sign. It is removed after printing. On Android, the system print service offers Save as PDF. **Relatives signing** (1–4) sets the number of relative signature rows in the preview, the copied text and the printed sheet.
 
 ## Adding a language
 

@@ -49,6 +49,7 @@
                  action: { label: "Browse guides", href: "#/guide", icon: "guide" }, editable: true, picker: "favoriteGuides" },
     recentCalc: { title: "Recently used calculators", kind: "score", emptyTitle: "No recent calculations.", empty: "Scores you calculate appear here. Only the score and time are kept on this device, never your inputs.", icon: "clock", recent: true },
     recentGuide: { title: "Recently viewed guides", kind: "guide", emptyTitle: "No recently viewed guides.", empty: "Guides you open appear here.", icon: "clock", recent: true },
+    recentConsent: { title: "Recently opened consents", kind: "consent", emptyTitle: "No recently opened consents.", empty: "Consent pages you open appear here. Only the procedure and the time are kept, never names typed into the forms.", icon: "clock", recent: true },
     priorityScores: { title: "Priority scores", kind: "score", emptyTitle: "No priority scores yet.", empty: "Promote the scores you use most so they appear on Home in your order.", icon: "pin",
                  action: { label: "Choose priority scores", href: "#/settings/pick/priorityScores", icon: "plus" }, editable: true, picker: "priorityScores" },
     priorityGroups: { title: "Priority groups", kind: "group", emptyTitle: "No priority groups yet.", empty: "Promote score groups to Home for quick access.", icon: "pin",
@@ -62,26 +63,35 @@
     { id: "guide", label: "Guide", icon: "guide", href: "#/guide" },
     { id: "consent", label: "Consent", icon: "consent", href: "#/consent" },
     { id: "quick", label: "Quick exam", icon: "exam", href: "#/calculate/c/quick-exam" },
-    { id: "notes", label: "Case notes", icon: "notes", href: "#/notes" },
-    { id: "favorites", label: "Favourites", icon: "star", href: "#/favorites" }
+    { id: "recents", label: "Recents", icon: "clock", href: "#/recents" },
+    { id: "favorites", label: "Favourites", icon: "star", href: "#/favorites" },
+    { id: "notes", label: "Case notes", icon: "notes", href: "#/notes", wide: true }
   ];
 
   /* Case notes: scores grouped for one admission. Memory only: never written to device storage,
      gone when the app closes or the resident taps Clear. One line per score (a recalculation replaces it). */
-  var CASE = [];
+  var CASE = [], CASE_FREE = "";
   function caseLine(sc, r) {
     var main = r.shareText || (sc.abbreviation + " " + r.display);
     if (r.formula && main.indexOf(r.formula) < 0 && r.status === "complete") main += " (" + r.formula + ")";
     return main;
   }
-  function caseAdd(sc, r) {
-    var line = caseLine(sc, r), i = CASE.map(function (x) { return x.id; }).indexOf(sc.id), entry = { id: sc.id, abbr: sc.abbreviation, line: line, at: Date.now() };
+  /* One line per score and label: the same score can be kept per limb, side or time (e.g. MRC power, right upper limb). */
+  function caseAdd(sc, r, o) {
+    o = o || {};
+    var label = (o.label || "").trim(), key = sc.id + "|" + label.toLowerCase();
+    var line = label ? caseLine(sc, r).replace(sc.abbreviation, sc.abbreviation + " (" + label + ")") : caseLine(sc, r);
+    if (label && line.indexOf("(" + label + ")") < 0) line = sc.abbreviation + " (" + label + "): " + line;
+    var i = CASE.map(function (x) { return x.key; }).indexOf(key), entry = { key: key, id: sc.id, abbr: sc.abbreviation + (label ? " · " + label : ""), line: line, details: o.details || [], at: Date.now() };
     if (i >= 0) CASE[i] = entry; else CASE.push(entry);
     return i >= 0 ? "updated" : "added";
   }
   function caseText() {
     var d = new Date(), stamp = d.toLocaleDateString(undefined, { day: "numeric", month: "short", year: "numeric" }) + " " + d.toLocaleTimeString(undefined, { hour: "2-digit", minute: "2-digit" });
-    return ["Scores (" + stamp + ")"].concat(CASE.map(function (x) { return "• " + x.line; })).concat(["Calculated with Insula Neuro Score; interpret in clinical context."]).join("\n");
+    var out = ["Scores (" + stamp + ")"];
+    CASE.forEach(function (x) { out.push("• " + x.line); (x.details || []).forEach(function (dl) { out.push("    – " + dl); }); });
+    if (CASE_FREE.trim()) out.push("Notes: " + CASE_FREE.trim());
+    return out.concat(["Calculated with Insula Neuro Score; interpret in clinical context."]).join("\n");
   }
 
   /* ---------------- catalogue helpers ---------------- */
@@ -170,7 +180,7 @@
       return cp ? "#/consent/c/" + cp.specialty : "#/consent";
     }
     var top = r.tab === "settings" ? null : "#/" + r.tab;
-    if (r.tab === "notes" || r.tab === "favorites") return "#/home";
+    if (r.tab === "notes" || r.tab === "favorites" || r.tab === "recents") return "#/home";
     if (r.tab === "settings" || top !== startHash()) return startHash();
     return null;
   }
@@ -180,7 +190,7 @@
     var p = parentOf(route); if (p) { goingBack = true; replaceTo(p); return true; }
     return false;
   };
-  function hasInAppBack(r) { return depth > 0 || (!!r.kind) || r.tab === "settings" || r.tab === "notes" || r.tab === "favorites"; }
+  function hasInAppBack(r) { return depth > 0 || (!!r.kind) || r.tab === "settings" || r.tab === "notes" || r.tab === "favorites" || r.tab === "recents"; }
 
   window.addEventListener("hashchange", render);
 
@@ -231,6 +241,7 @@
     if (r.tab === "consent") return consentScreen(r);
     if (r.tab === "notes" && !r.kind) return notesScreen();
     if (r.tab === "favorites" && !r.kind) return favoritesScreen();
+    if (r.tab === "recents" && !r.kind) return recentsScreen();
     notFound("This page does not exist.");
   }
   function notFound(msg) {
@@ -297,7 +308,7 @@
       '<p class="hero-line">Your pocket <span class="hl">neuro</span> companion.</p>' +
       UI.SearchBar({ id: "search", placeholder: "Search scores and guides", label: "Search scores and guides" }) + "</header>";
     var tiles = '<nav class="home-tiles" aria-label="Sections">' + TILES.map(function (t) {
-      return '<a class="home-tile" href="' + t.href + '" data-nav data-zoom data-tile="' + t.id + '"><span class="tile-icon" aria-hidden="true">' + UI.icon(t.icon) + '</span><span class="tile-label">' + esc(t.label) + "</span>" +
+      return '<a class="home-tile' + (t.wide ? " is-wide" : "") + '" href="' + t.href + '" data-nav data-zoom data-tile="' + t.id + '"><span class="tile-icon" aria-hidden="true">' + UI.icon(t.icon) + '</span><span class="tile-label">' + esc(t.label) + "</span>" +
         (t.id === "notes" && CASE.length ? '<span class="tile-count" aria-label="' + CASE.length + ' in this session">' + CASE.length + "</span>" : "") + "</a>"; }).join("") + "</nav>";
     var body = '<div id="search-results" aria-live="polite"></div><div id="page-body">' + tiles +
       sections.map(function (h) { return homeSection(h.id, st); }).join("") +
@@ -309,12 +320,18 @@
     var st = Store.get();
     paint(frame({ title: "Favourites", tab: "home", back: true, body: homeSection("favorites", st) + homeSection("favoriteGuides", st) }), { title: "Favourites" });
   }
+  function recentsScreen() {
+    var st = Store.get();
+    paint(frame({ title: "Recents", tab: "home", back: true, body: '<p class="lede">Only the item and the time are kept on this device, never calculator inputs or names.</p>' +
+      homeSection("recentCalc", st) + homeSection("recentGuide", st) + homeSection("recentConsent", st) }), { title: "Recents" });
+  }
   function notesScreen() {
     var rows = CASE.map(function (x, i) {
       return '<li class="score-card case-row"><a class="open" href="#/calculate/s/' + esc(x.id) + '" data-nav><span class="text"><span class="title">' + esc(x.abbr) + '</span><span class="sub">' + esc(x.line) + "</span></span></a>" +
         UI.IconButton({ icon: "close", label: "Remove " + x.abbr + " from case notes", act: "case-remove", data: { index: i } }) + "</li>"; }).join("");
     var body = UI.InfoBanner({ title: "Kept in memory only", message: "Case notes are cleared when you tap Clear or close the app. Nothing is saved on the phone." }) +
       (CASE.length ? UI.Section({ id: "case-scores", title: CASE.length + " score" + (CASE.length === 1 ? "" : "s") + " in this session", body: '<ul class="card-list">' + rows + "</ul>" }) +
+        UI.Section({ id: "case-free-s", title: "Other notes (optional)", body: '<label class="vh" for="case-free">Other notes</label><textarea id="case-free" class="case-free" rows="3" placeholder="e.g. Power: right upper limb 3/5, left 5/5; pupils equal and reactive; plantar extensor on the right">' + esc(CASE_FREE) + "</textarea>" }) +
         UI.Section({ id: "case-note", title: "Note to paste", body: '<pre class="case-note" id="case-text">' + esc(caseText()) + "</pre>" +
           '<div class="btn-row" style="margin-top:var(--space-3)">' + UI.PrimaryButton({ label: "Copy note", icon: "copy", act: "case-copy" }) + UI.SecondaryButton({ label: "Share", icon: "share", act: "case-share" }) +
           UI.SecondaryButton({ label: "Clear", icon: "close", act: "case-clear" }) + "</div>" })
@@ -341,6 +358,19 @@
       else body = '<div class="chip-row">' + groups.map(function (c) {
           return '<a class="chip" href="#/calculate/c/' + c.id + '" data-nav>' + UI.icon(c.glyph) + esc(c.name) + ' <span class="n">' + scoresIn(c.id).length + "</span></a>"; }).join("") + "</div>";
       if (groups.length) action = editBtn(id, editing);
+    } else if (meta.kind === "consent") {
+      var cd = window.Consent.data();
+      if (!cd) {
+        window.Consent.load(loadJSON).then(function () { if (route.tab === "recents") recentsScreen(); }).catch(function () {});
+        body = UI.LoadingState({ message: "Loading…" });
+      } else {
+        var ce = st.recentConsent.filter(function (r) { return cd.byId[r.id]; });
+        body = ce.length ? UI.CardList(ce.map(function (e) {
+          var cp = cd.byId[e.id];
+          return '<li class="score-card home-row"><a class="open" href="#/consent/p/' + esc(cp.id) + '" data-nav><span class="row-icon" aria-hidden="true">' + UI.icon("consent") + '</span><span class="text"><span class="title">' + esc(cp.name) +
+            '</span><span class="sub">' + esc(cd.specById[cp.specialty].name) + '</span><span class="row-meta">Opened ' + esc(relTime(e.at)) + "</span></span></a></li>"; }), meta.title) : empty();
+        if (ce.length) action = '<button class="section-action" type="button" data-act="clear-recent" data-key="recentConsent">Clear</button>';
+      }
     } else {
       var entries = meta.recent ? st[id].filter(function (r) { return score(r.id); }) : st[id].filter(function (x) { return score(x); }).map(function (x) { return { id: x }; });
       if (!entries.length) body = empty();
@@ -423,9 +453,9 @@
         var answers = SESSION_ANSWERS[id] || (SESSION_ANSWERS[id] = window.InsulaEngine.engine.initialAnswers(sc));
         var recorded = false;
         window.Calculator.mount(host, sc, answers, { links: scoreLinks("calculate"), toast: toast, guideHref: "#/guide/s/" + id,
-          onCase: function (scoreDoc, res) {
-            var how = caseAdd(scoreDoc, res);
-            toast(scoreDoc.abbreviation + (how === "updated" ? " updated in" : " added to") + " case notes (" + CASE.length + ")", { label: "Open", run: function () { navigate("#/notes"); } });
+          onCase: function (scoreDoc, res, o) {
+            var how = caseAdd(scoreDoc, res, o);
+            toast(scoreDoc.abbreviation + (o && o.label ? " (" + o.label + ")" : "") + (how === "updated" ? " updated in" : " added to") + " case notes (" + CASE.length + ")", { label: "Open", run: function () { navigate("#/notes"); } });
           }, onResult: function (r) {
           // Record use only for a completed calculation (score id + time only; inputs are never stored).
           if ((r.status === "complete" || r.status === "not-interpretable") && !recorded) { recorded = true; Store.pushRecent("recentCalc", id); }
@@ -487,6 +517,7 @@
     }
     if (r.kind === "p") {
       var p = data.byId[r.id]; if (!p) return notFound("This procedure is not in the consent guide.");
+      Store.pushRecent("recentConsent", p.id);   // procedure id and time only
       return paint(frame({ title: "Consent", tab: "consent", back: true, body: C.procedureBody(p, Store) }), { title: p.name });
     }
     notFound("This page does not exist.");
@@ -533,26 +564,45 @@
       UI.Section({ id: "s-appearance", title: "Appearance", body: appearance }) +
       UI.Section({ id: "s-startup", title: "Startup screen", body: startup }) +
       UI.Section({ id: "s-consent-langs", title: "Consent languages", body: consentLangsBody(st) }) +
-      UI.Section({ id: "s-home", title: "Home layout", body: '<p class="lede">Order and show or hide the sections on Home.</p>' + homeLayout }) +
+      UI.Section({ id: "s-consent-names", title: "Consent forms: hospitals and doctors", body: '<p class="lede">Names saved here can be picked from a list on the consent and refusal forms; the default is filled in for you. Each hospital can have its own header image (letterhead), printed at the top of the PDF. Only these names and headers are saved, never patients\' details.</p>' +
+        namesList("savedHospitals", "defaultHospital", "Hospital", st) + namesList("savedDoctors", "defaultDoctor", "Doctor", st) }) +
+      UI.Section({ id: "s-home", title: "Home layout", body: '<p class="lede">Order and show or hide the sections below the tiles on Home. Favourites and recents have their own tiles.</p>' + homeLayout }) +
       UI.Section({ id: "s-favorites", title: "Favorite scores", body: favs }) +
       UI.Section({ id: "s-favguides", title: "Favorite guides", body: favGuides }) +
       UI.Section({ id: "s-priority", title: "Priority scores", body: prio }) +
       UI.Section({ id: "s-pgroups", title: "Priority groups", body: groups }) +
       UI.Section({ id: "s-groups", title: "Score groups in Calculate and Guide", body: '<p class="lede">Order the groups and choose which are visible. Hidden groups are also left out of Home.</p>' + groupVis }) +
-      UI.Section({ id: "s-history", title: "History", body: '<p class="lede">Kept only on this device: the score and the time. Calculator inputs are never stored.</p>' +
+      UI.Section({ id: "s-history", title: "History", body: '<p class="lede">Kept only on this device: the item and the time. Calculator inputs and names are never stored.</p>' +
         '<ul class="settings-list">' +
         '<li class="reorder-row"><span class="text"><span class="label">Recently used calculators</span><span class="desc">' + st.recentCalc.length + " item" + (st.recentCalc.length === 1 ? "" : "s") + "</span></span>" +
           UI.SecondaryButton({ label: "Clear", act: "clear-recent", data: { key: "recentCalc" }, disabled: !st.recentCalc.length }) + "</li>" +
         '<li class="reorder-row"><span class="text"><span class="label">Recently viewed guides</span><span class="desc">' + st.recentGuide.length + " item" + (st.recentGuide.length === 1 ? "" : "s") + "</span></span>" +
-          UI.SecondaryButton({ label: "Clear", act: "clear-recent", data: { key: "recentGuide" }, disabled: !st.recentGuide.length }) + "</li></ul>" +
-        '<div style="margin-top:var(--space-3)">' + UI.SecondaryButton({ label: "Clear all history", icon: "clock", act: "clear-recent", data: { key: "all" }, block: true, disabled: !st.recentCalc.length && !st.recentGuide.length }) + "</div>" }) +
+          UI.SecondaryButton({ label: "Clear", act: "clear-recent", data: { key: "recentGuide" }, disabled: !st.recentGuide.length }) + "</li>" +
+        '<li class="reorder-row"><span class="text"><span class="label">Recently opened consents</span><span class="desc">' + st.recentConsent.length + " item" + (st.recentConsent.length === 1 ? "" : "s") + "</span></span>" +
+          UI.SecondaryButton({ label: "Clear", act: "clear-recent", data: { key: "recentConsent" }, disabled: !st.recentConsent.length }) + "</li></ul>" +
+        '<div style="margin-top:var(--space-3)">' + UI.SecondaryButton({ label: "Clear all history", icon: "clock", act: "clear-recent", data: { key: "all" }, block: true, disabled: !st.recentCalc.length && !st.recentGuide.length && !st.recentConsent.length }) + "</div>" }) +
       UI.Section({ id: "s-data", title: "Data on this device", body: '<div class="btn-row">' +
         UI.SecondaryButton({ label: "Reset all settings", icon: "reset", act: "reset-all" }) + "</div>" +
         (Store.storageAvailable() ? "" : '<div style="margin-top:var(--space-3)">' + UI.WarningBanner({ title: "Settings cannot be saved", message: "Device storage is unavailable. Changes will last only until the app closes." }) + "</div>") }) +
-      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.17.0 (87 scores &amp; grades · consent guide for 68 procedures)</p>' +
+      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.18.0 (87 scores &amp; grades · consent guide for 68 procedures)</p>' +
         '<p class="lede">A clinical calculation tool and reference guide. It does not diagnose and does not make treatment decisions. Works fully offline; preferences are stored only on this device. No patient data is collected or stored.</p>' +
         UI.SecondaryButton({ label: "Design system", icon: "eye", href: "#/settings/gallery", block: true }) + "</div>" });
     paint(frame({ title: "Settings", tab: "", back: true, noSettings: true, body: body }), { title: "Settings", focusMain: false });
+  }
+  function namesList(key, defKey, noun, st) {
+    var list = st[key], inputId = "add-" + key;
+    var rows = list.length ? '<ul class="settings-list">' + list.map(function (n) {
+      var isDef = st[defKey] === n, hdr = noun === "Hospital" ? st.hospitalHeaders[n] : null;
+      var header = noun !== "Hospital" ? "" : '<div class="hdr-row">' + (hdr ? '<img class="hdr-thumb" src="' + hdr + '" alt="Header for ' + esc(n) + '">' : '<span class="hdr-none">No header image: the printed sheet starts with the details box.</span>') +
+        '<div class="btn-row"><label class="btn btn-secondary hdr-upload">' + UI.icon("plus") + "<span>" + (hdr ? "Replace header" : "Upload header") + '</span><input type="file" accept="image/png,image/jpeg,image/webp" class="vh" data-header="' + esc(n) + '"></label>' +
+        (hdr ? UI.SecondaryButton({ label: "Remove header", icon: "close", act: "header-remove", data: { name: n } }) : "") + "</div></div>";
+      return '<li class="names-item"><div class="reorder-row"><span class="text"><span class="label">' + (noun === "Doctor" ? "Dr. " : "") + esc(n) + "</span>" + (isDef ? '<span class="desc">Default: filled in on new forms</span>' : "") + "</span>" +
+        UI.IconButton({ icon: "star", label: (isDef ? "Default " : "Make default ") + noun.toLowerCase() + ": " + n, act: "names-default", pressed: isDef, data: { key: key, def: defKey, name: n } }) +
+        UI.IconButton({ icon: "close", label: "Remove " + n, act: "names-remove", data: { key: key, def: defKey, name: n } }) + "</div>" + header + "</li>"; }).join("") + "</ul>"
+      : UI.EmptyState({ compact: true, icon: noun === "Doctor" ? "consent" : "home", title: "No " + noun.toLowerCase() + "s saved", message: "Add one below to pick it from a list on the forms." });
+    return '<h3 class="sub-h">' + noun + "s</h3>" + rows + '<div class="names-add"><label class="vh" for="' + inputId + '">' + noun + " name</label>" +
+      (noun === "Doctor" ? '<span class="cs-pre" aria-hidden="true">Dr.</span>' : "") + '<input type="text" id="' + inputId + '" autocomplete="off" maxlength="120" placeholder="' + (noun === "Doctor" ? "Doctor's name" : "Hospital name") + '">' +
+      UI.SecondaryButton({ label: "Add", icon: "plus", act: "names-add", data: { key: key, def: defKey, input: inputId } }) + "</div>";
   }
   function consentLangsBody(st) {
     var C = window.Consent, data = C.data();
@@ -675,11 +725,11 @@
       }
       case "remove": Store.removeFrom(d.key, d.id); refocusAfterRender(settingsScreen, "#s-" + ({ favorites: "favorites", favoriteGuides: "favguides", priorityScores: "priority" }[d.key] || "pgroups") + "-h"); toast("Removed"); break;
       case "clear-recent": {
-        var keys = d.key === "all" ? ["recentCalc", "recentGuide"] : [d.key], snap = Store.snapshot(keys);
+        var keys = d.key === "all" ? ["recentCalc", "recentGuide", "recentConsent"] : [d.key], snap = Store.snapshot(keys);
         Store.update(function (x) { keys.forEach(function (k) { x[k] = []; }); return x; });
-        var redraw = function () { if (route.tab === "home") homeScreen(); else if (route.tab === "settings" && !route.kind) refocusAfterRender(settingsScreen, "#s-history-h"); };
+        var redraw = function () { if (route.tab === "home") homeScreen(); else if (route.tab === "recents") recentsScreen(); else if (route.tab === "settings" && !route.kind) refocusAfterRender(settingsScreen, "#s-history-h"); };
         redraw();
-        toast(d.key === "all" ? "History cleared" : d.key === "recentCalc" ? "Recent calculators cleared" : "Recent guides cleared", { label: "Undo", run: function () { Store.restore(snap); redraw(); announce("History restored"); } });
+        toast(d.key === "all" ? "History cleared" : d.key === "recentCalc" ? "Recent calculators cleared" : d.key === "recentConsent" ? "Recent consents cleared" : "Recent guides cleared", { label: "Undo", run: function () { Store.restore(snap); redraw(); announce("History restored"); } });
         break;
       }
       case "home-edit": homeEdit[d.key] = !homeEdit[d.key]; refocusAfterRender(homeScreen, '[data-act="home-edit"][data-key="' + d.key + '"]'); announce(homeEdit[d.key] ? "Editing " + HOME_SECTION_META[d.key].title : "Done"); break;
@@ -708,12 +758,8 @@
         toast(hiding ? cname + " hidden from lists" : cname + " shown in lists", hiding ? { label: "Undo", run: function () { Store.toggleIn("hiddenGroups", d.id); categoryScreen(route.tab, d.id); } } : null); break;
       }
       case "consent-lang": {
-        var slider = b.closest(".lang-slider"), from = slider ? Number(slider.getAttribute("data-index")) : 0;
         Store.update(function (x) { x.consentLang = d.value; return x; });
-        var yy = window.scrollY; consentScreen(route); window.scrollTo(0, yy);
-        // the thumb slides from the old language to the new one
-        var ns = document.querySelector(".lang-slider");
-        if (ns) { var to = ns.style.getPropertyValue("--i"); ns.classList.add("no-anim"); ns.style.setProperty("--i", from); void ns.offsetWidth; ns.classList.remove("no-anim"); ns.classList.add("is-sliding"); ns.style.setProperty("--i", to); setTimeout(function () { ns.classList.remove("is-sliding"); }, 300); }
+        var yy = window.scrollY; consentScreen(route); window.scrollTo(0, yy);   // the toggle's thumb slides on its own (ui.js)
         var nb = document.querySelector('[data-act="consent-lang"][data-value="' + d.value + '"]'); if (nb) nb.focus({ preventScroll: true });
         announce("Language: " + window.Consent.langOf(d.value).name); break;
       }
@@ -733,9 +779,20 @@
       }
       case "case-remove": CASE.splice(Number(d.index), 1); refocusAfterRender(notesScreen, "#case-scores-h", "#main"); announce("Removed"); break;
       case "case-clear": {
-        var keep = CASE.slice(); CASE = []; notesScreen();
-        toast("Case notes cleared", { label: "Undo", run: function () { CASE = keep; notesScreen(); } }); break;
+        var keep = CASE.slice(), keepFree = CASE_FREE; CASE = []; CASE_FREE = ""; notesScreen();
+        toast("Case notes cleared", { label: "Undo", run: function () { CASE = keep; CASE_FREE = keepFree; notesScreen(); } }); break;
       }
+      case "names-add": {
+        var inpN = document.getElementById(d.input), nm = inpN ? inpN.value.trim().replace(/^(dr\.?)\s*/i, "").slice(0, 120) : "";
+        if (!nm) { if (inpN) inpN.focus(); break; }
+        Store.update(function (x) { if (x[d.key].indexOf(nm) < 0) x[d.key].push(nm); if (!x[d.def]) x[d.def] = nm; return x; });
+        refocusAfterRender(settingsScreen, "#" + d.input); toast("Saved"); break;
+      }
+      case "header-remove": Store.update(function (x) { delete x.hospitalHeaders[d.name]; return x; }); refocusAfterRender(settingsScreen, "#s-consent-names-h"); toast("Header removed"); break;
+      case "names-remove": Store.update(function (x) { x[d.key] = x[d.key].filter(function (n) { return n !== d.name; }); if (x[d.def] === d.name) x[d.def] = x[d.key][0] || ""; if (d.key === "savedHospitals") delete x.hospitalHeaders[d.name]; return x; });
+        refocusAfterRender(settingsScreen, "#s-consent-names-h"); toast("Removed"); break;
+      case "names-default": Store.update(function (x) { x[d.def] = d.name; return x; });
+        refocusAfterRender(settingsScreen, '[data-act="names-default"][data-name="' + d.name.replace(/"/g, '\\"') + '"]'); announce(d.name + " is the default"); break;
       case "reset-all":
         if (window.confirm("Reset appearance, startup screen, favourites, priority items, groups and Home layout to defaults?")) { Store.reset(); applyTheme(); settingsScreen(); toast("Settings reset"); }
         break;
@@ -746,8 +803,40 @@
     var el = document.querySelector(selector); if (!el || el.disabled) el = fallback ? document.querySelector(fallback) : null;
     if (el) { if (el.tagName === "H2") el.setAttribute("tabindex", "-1"); el.focus({ preventScroll: true }); }
   }
+  /* Hospital letterhead: the chosen image is scaled to at most 1800 px wide and kept as a JPEG in the app's own storage. */
+  function readHeader(file, done) {
+    if (!file || !/^image\//.test(file.type)) { toast("Choose an image file (PNG or JPEG)"); return; }
+    var fr = new FileReader();
+    fr.onload = function () {
+      var img = new Image();
+      img.onload = function () {
+        var w = Math.min(1800, img.naturalWidth), h = Math.round(img.naturalHeight * w / img.naturalWidth);
+        if (h > w * 0.6) { h = Math.round(w * 0.6); }   // a letterhead is a band, not a page
+        var c = document.createElement("canvas"); c.width = w; c.height = h;
+        var g = c.getContext("2d"); g.fillStyle = "white"; g.fillRect(0, 0, w, h);
+        var sh = Math.min(img.naturalHeight, Math.round(img.naturalWidth * h / w));
+        g.drawImage(img, 0, 0, img.naturalWidth, sh, 0, 0, w, h);
+        var q = 0.88, url = c.toDataURL("image/jpeg", q);
+        while (url.length > 900000 && q > 0.4) { q -= 0.12; url = c.toDataURL("image/jpeg", q); }
+        done(url);
+      };
+      img.onerror = function () { toast("This image could not be read"); };
+      img.src = fr.result;
+    };
+    fr.readAsDataURL(file);
+  }
   document.addEventListener("change", function (ev) {
-    var t = ev.target, act = t.getAttribute("data-act"); if (!act) return;
+    var t = ev.target;
+    if (t.type === "file" && t.hasAttribute("data-header")) {
+      var hname = t.getAttribute("data-header");
+      readHeader(t.files && t.files[0], function (url) {
+        Store.update(function (x) { x.hospitalHeaders[hname] = url; return x; });
+        if (!Store.storageAvailable()) { toast("The image is too large to save on this device"); return; }
+        refocusAfterRender(settingsScreen, "#s-consent-names-h"); toast("Header saved for " + hname);
+      });
+      return;
+    }
+    var act = t.getAttribute("data-act"); if (!act) return;
     if (act === "toggle-contrast") { Store.update(function (s) { s.highContrast = t.checked; return s; }); applyTheme(); }
     else if (act === "toggle-section") { Store.update(function (s) { s.homeSections.forEach(function (h) { if (h.id === t.dataset.id) h.visible = t.checked; }); return s; }); t.closest(".reorder-row").classList.toggle("is-hidden", !t.checked); }
     else if (act === "toggle-group-visible") { Store.update(function (s) { var id = t.dataset.id; s.hiddenGroups = s.hiddenGroups.filter(function (x) { return x !== id; }); if (!t.checked) s.hiddenGroups.push(id); return s; }); t.closest(".reorder-row").classList.toggle("is-hidden", !t.checked); }
@@ -764,6 +853,7 @@
   document.addEventListener("input", function (ev) {
     if (ev.target.id === "search") renderSearch(ev.target.value);
     else if (ev.target.id === "consent-search") window.Consent.renderSearch(ev.target.value);
+    else if (ev.target.id === "case-free") { CASE_FREE = ev.target.value; var ctx2 = document.getElementById("case-text"); if (ctx2) ctx2.textContent = caseText(); }
   });
   window.addEventListener("ins-config", function () { /* system font scale or orientation changed natively; layout is fluid */ });
 

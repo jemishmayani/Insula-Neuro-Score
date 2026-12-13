@@ -16,6 +16,7 @@ import android.view.View;
 import android.view.Window;
 import android.webkit.JavascriptInterface;
 import android.webkit.ValueCallback;
+import android.webkit.WebChromeClient;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
@@ -40,6 +41,8 @@ public class MainActivity extends Activity {
     static final String HOST = "app.insula.local";
     static final String ORIGIN = "https://" + HOST + "/";
     private WebView web;
+    private ValueCallback<Uri[]> fileCallback;   // pending image choice (hospital letterhead in Settings)
+    private static final int PICK_IMAGE = 7;
 
     public class Bridge {
         @JavascriptInterface public void copy(String text) {
@@ -66,7 +69,8 @@ public class MainActivity extends Activity {
                 if (pm == null || web == null) return;
                 String name = "Insula Neuro Score" + (title == null || title.isEmpty() ? "" : " - " + title);
                 pm.print(name, web.createPrintDocumentAdapter(name),
-                    new PrintAttributes.Builder().setMediaSize(PrintAttributes.MediaSize.ISO_A4).build());
+                    new PrintAttributes.Builder().setMediaSize(PrintAttributes.MediaSize.ISO_A4)
+                        .setMinMargins(new PrintAttributes.Margins(600, 600, 600, 600)).build());   // about 15 mm on every side (mils)
             }});
         }
         @JavascriptInterface public void setSystemBars(final boolean dark) {
@@ -77,8 +81,8 @@ public class MainActivity extends Activity {
     private void applyBars(boolean dark) {
         Window w = getWindow();
         // Status bar matches the navy header band (light icons in both themes); navigation bar matches the page.
-        int c = Color.parseColor(dark ? "#0A1626" : "#F3F6FA");
-        w.setStatusBarColor(Color.parseColor(dark ? "#0E2542" : "#123C69"));
+        int c = Color.parseColor(dark ? "#18263A" : "#F3F6FA");
+        w.setStatusBarColor(Color.parseColor(dark ? "#1E4A7C" : "#123C69"));
         w.setNavigationBarColor(c);
         int flags = 0;
         if (!dark && Build.VERSION.SDK_INT >= 26) flags |= 0x00000010; // SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR
@@ -134,7 +138,7 @@ public class MainActivity extends Activity {
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
         s.setAllowFileAccess(false);
-        s.setAllowContentAccess(false);
+        s.setAllowContentAccess(true);   // lets the page read an image the user picks (hospital letterhead); pages are local only
         s.setSupportZoom(false);
         s.setTextZoom(Math.round(getResources().getConfiguration().fontScale * 100)); // honour system text size
         web.addJavascriptInterface(new Bridge(), "Android");
@@ -151,9 +155,28 @@ public class MainActivity extends Activity {
                 return true;
             }
         });
+        web.setWebChromeClient(new WebChromeClient() {
+            @Override public boolean onShowFileChooser(WebView view, ValueCallback<Uri[]> callback, FileChooserParams params) {
+                if (fileCallback != null) fileCallback.onReceiveValue(null);
+                fileCallback = callback;
+                Intent pick = new Intent(Intent.ACTION_GET_CONTENT);
+                pick.addCategory(Intent.CATEGORY_OPENABLE);
+                pick.setType("image/*");
+                try { startActivityForResult(Intent.createChooser(pick, "Choose the hospital header"), PICK_IMAGE); }
+                catch (Exception e) { fileCallback = null; callback.onReceiveValue(null); return false; }
+                return true;
+            }
+        });
         setContentView(web);
         if (savedInstanceState != null) web.restoreState(savedInstanceState);
         else web.loadUrl(ORIGIN + "index.html");
+    }
+
+    @Override protected void onActivityResult(int requestCode, int resultCode, Intent data) {
+        super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode != PICK_IMAGE || fileCallback == null) return;
+        fileCallback.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(resultCode, data));
+        fileCallback = null;
     }
 
     @Override protected void onSaveInstanceState(Bundle out) { super.onSaveInstanceState(out); web.saveState(out); }

@@ -60,11 +60,14 @@ async def main():
             pg = await newpage(412, 915, storage={})
             check("startup default = Home", await hashof(pg) == "#/home")
             await pg.screenshot(path=f"{SHOTS}/01_home_light.png")
-            for sid in ["favorites", "favoriteGuides", "recentCalc", "recentGuide", "priorityScores", "priorityGroups"]:
-                check(f"home section present: {sid}", await pg.locator(f"#home-{sid}").count() == 1)
-            order = await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e=>e.id)")
-            check("home sections in v0.11 order (priority groups first)", order == ["home-priorityGroups", "home-favorites", "home-favoriteGuides", "home-recentCalc", "home-recentGuide", "home-priorityScores"], str(order))
+            check("Home: tiles, then priority groups and priority scores (favourites and recents have their own tiles)",
+                  await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e=>e.id)") == ["home-priorityGroups", "home-priorityScores"] and await pg.locator(".home-tile").count() == 7)
+            await pg.goto(U + "#/favorites"); await pg.wait_for_selector("#home-favorites")
+            check("Favourites screen: favourite scores and guides", await pg.locator("#home-favoriteGuides").count() == 1)
             check("empty favourites shows EmptyState", await pg.locator("#home-favorites .empty-state").count() == 1)
+            await pg.goto(U + "#/recents"); await pg.wait_for_selector("#home-recentCalc")
+            check("Recents screen: calculators, guides and consents", await pg.locator("#home-recentGuide").count() == 1 and await pg.locator("#home-recentConsent").count() == 1)
+            await pg.goto(U + "#/home"); await pg.wait_for_selector(".home-tiles")
             check("settings in top-right app bar", await pg.locator(".appbar a[aria-label=Settings]").count() == 1)
             check("bottom nav has Home|Calculate|Guide|Consent", [t.strip() for t in await pg.locator(".bottomnav a").all_inner_texts()] == ["Home", "Calculate", "Guide", "Consent"])
 
@@ -121,10 +124,12 @@ async def main():
             await pg.goto(U + "#/calculate/s/nihss"); await pg.wait_for_selector(".appbar")
             check("detail star reflects favourite", await pg.locator(".appbar [data-act=toggle-favorite]").get_attribute("aria-pressed") == "true")
             await pg.click("[data-act=toggle-priority]")
-            await pg.goto(U + "#/home"); await pg.wait_for_selector("#home-favorites")
-            check("favourite shown on Home", await pg.locator("#home-favorites >> text=NIHSS").count() == 1)
+            await pg.goto(U + "#/favorites"); await pg.wait_for_selector("#home-favorites")
+            check("favourite shown in Favourites", await pg.locator("#home-favorites >> text=NIHSS").count() == 1)
+            await pg.goto(U + "#/recents"); await pg.wait_for_selector("#home-recentCalc")
             check("opening a calculator without calculating does not record use", await pg.locator("#home-recentCalc >> text=NIHSS").count() == 0)
             check("recent guides recorded", await pg.locator("#home-recentGuide >> text=GCS").count() == 1)
+            await pg.goto(U + "#/home"); await pg.wait_for_selector("#home-priorityScores")
             check("promote from detail adds NIHSS to priority", await pg.locator("#home-priorityScores >> text=NIHSS").count() == 1)
 
             # ---- settings: reordering ----
@@ -145,10 +150,14 @@ async def main():
             # home section reorder + visibility
             await pg.goto(U + "#/settings"); await pg.wait_for_selector("#s-home")
             await pg.click("#s-home [data-act=move][data-index='0'][data-delta='1']")
-            await pg.click("#s-home input[data-id=recentGuide]")
             await pg.goto(U + "#/home"); await pg.wait_for_selector(".section")
             ids = await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e=>e.id)")
-            check("Home section order + visibility applied", ids[:2] == ["home-favorites", "home-priorityGroups"] and "home-recentGuide" not in ids, str(ids))
+            ok_order = ids == ["home-priorityScores", "home-priorityGroups"]
+            await pg.goto(U + "#/settings"); await pg.wait_for_selector("#s-home"); await pg.click("#s-home input[data-id=priorityGroups]")
+            await pg.goto(U + "#/home"); await pg.wait_for_selector(".home-tiles")
+            ids = await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e=>e.id)")
+            check("Home section order + visibility applied", ok_order and ids == ["home-priorityScores"], str(ids))
+            await pg.goto(U + "#/settings"); await pg.wait_for_selector("#s-home"); await pg.click("#s-home input[data-id=priorityGroups]")
             # group order & hide
             await pg.goto(U + "#/settings"); await pg.wait_for_selector("#s-groups")
             await pg.click("#s-groups [data-act=move][data-index='1'][data-delta='-1']")

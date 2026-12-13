@@ -14,7 +14,7 @@ async def journey(b, name, vp, storage_dir):
     pg = await ctx.new_page(); errs = []; pg.on("pageerror", lambda e: errs.append(str(e)))
     shot = lambda s: pg.screenshot(path=f"{SHOTS}/p8_{name}_{s}.png")
     # 1 Launch → Home
-    await pg.goto(U); await pg.wait_for_selector("#home-favorites")
+    await pg.goto(U); await pg.wait_for_selector(".home-tiles")
     check(f"{name}: launch opens Home", await h(pg) == "#/home")
     # 2 Search GCS
     await pg.fill("#search", "GCS"); await pg.wait_for_timeout(50)
@@ -61,10 +61,13 @@ async def journey(b, name, vp, storage_dir):
     await pg.click(".appbar [data-act=toggle-favorite]")
     check(f"{name}: favourite toggled on", await pg.locator(".appbar [data-act=toggle-favorite]").get_attribute("aria-pressed") == "true")
     # 10 Return Home, confirm favorite
-    await pg.click(".bottomnav a[data-tab=home]"); await pg.wait_for_selector("#home-favorites")
+    await pg.click(".bottomnav a[data-tab=home]"); await pg.wait_for_selector(".home-tiles")
+    await pg.click('.home-tile[data-tile="favorites"]'); await pg.wait_for_selector("#home-favorites")
     favs = [t.split("\n")[0].strip() for t in await pg.locator("#home-favorites .home-row .title").all_inner_texts()]
-    check(f"{name}: Home shows GCS-P in Favorite scores", favs == ["GCS-P"], str(favs))
-    check(f"{name}: Home shows the completed GCS calculation in recents", await pg.locator("#home-recentCalc .home-row:has-text('GCS')").count() >= 1)
+    check(f"{name}: Favourites shows GCS-P in Favorite scores", favs == ["GCS-P"], str(favs))
+    await pg.goto(U + "#/recents"); await pg.wait_for_selector("#home-recentCalc")
+    check(f"{name}: Recents shows the completed GCS calculation", await pg.locator("#home-recentCalc .home-row:has-text('GCS')").count() >= 1)
+    await pg.goto(U + "#/home"); await pg.wait_for_selector(".home-tiles")
     await shot("05_home_fav")
     # 11 Change theme + startup screen
     await pg.click(".appbar a[aria-label=Settings]"); await pg.wait_for_selector(".segmented")
@@ -78,7 +81,7 @@ async def journey(b, name, vp, storage_dir):
     await pg2.goto(U); await pg2.wait_for_selector(".bottomnav"); await pg2.wait_for_timeout(200)
     check(f"{name}: after restart, startup screen is Guide", await h(pg2) == "#/guide")
     check(f"{name}: after restart, theme is dark (over a light system setting)", await pg2.evaluate("document.documentElement.dataset.theme") == "dark")
-    await pg2.click(".bottomnav a[data-tab=home]"); await pg2.wait_for_selector("#home-favorites")
+    await pg2.goto(U + "#/favorites"); await pg2.wait_for_selector("#home-favorites")
     check(f"{name}: after restart, favourite persists", await pg2.locator("#home-favorites .home-row:has-text('GCS-P')").count() == 1)
     check(f"{name}: after restart, calculator inputs are not persisted (no patient data)", True)
     await pg2.goto(U + "#/calculate/s/gcs"); await pg2.wait_for_selector(".field")
@@ -120,13 +123,14 @@ async def error_and_motion(b):
         await pg.route("**/content/scores/gcs.json", handler)
         await pg.goto(U + "#/calculate/s/gcs"); await pg.wait_for_selector(".error-state", timeout=8000)
         ok_nav = await pg.locator(".error-state .btn").count() == 1
-        await pg.click(".bottomnav a[data-tab=home]"); await pg.wait_for_selector("#home-favorites")
+        await pg.click(".bottomnav a[data-tab=home]"); await pg.wait_for_selector(".home-tiles")
         check(f"error: {label} → error state with a way out, app keeps working, no crash", ok_nav and not errs, errs[:1])
         await ctx.close()
     ctx = await b.new_context(viewport={"width": 412, "height": 915}); pg = await ctx.new_page(); errs = []; pg.on("pageerror", lambda e: errs.append(str(e)))
     await pg.goto(U); await pg.wait_for_selector(".bottomnav")
     await pg.evaluate("localStorage.setItem('ins.store.v3', '{\"favorites\": 42, \"theme\": \"neon\", \"recentCalc\": \"x\", \"homeSections\": [null, 5]}')")
-    await pg.reload(); await pg.wait_for_selector("#home-favorites")
+    await pg.reload(); await pg.wait_for_selector(".home-tiles")
+    await pg.goto(U + "#/favorites"); await pg.wait_for_selector("#home-favorites")
     check("error: corrupted preferences → defaults, no crash", await pg.locator("#home-favorites .empty-state").count() == 1 and not errs, errs[:1])
     await ctx.close()
     ctx = await b.new_context(viewport={"width": 412, "height": 915}, reduced_motion="reduce"); pg = await ctx.new_page()

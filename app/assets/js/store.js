@@ -1,14 +1,16 @@
 /* =========================================================================
    Insula Neuro Score — Local persistence (schema v3)
    One versioned record in localStorage. Stores preferences, score ids and
-   timestamps only — never calculator inputs or any patient data.
+   timestamps only — never calculator inputs or any patient data. (Hospital and doctor names and hospital
+   letterhead images saved in Settings are preferences, not patient data.)
    ========================================================================= */
 (function (global) {
   "use strict";
   var KEY = "ins.store.v3", V2_KEY = "ins.store.v2", LEGACY_KEY = "ins.prefs", VERSION = 3, RECENT_MAX = 10;
   /* Home order: search is fixed on top; these sections follow. v0.11: priority groups first, so the
      default quick groups (Quick Clinical Examination, Neurotrauma, Vascular) are the top level on Home. */
-  var HOME_SECTIONS = ["priorityGroups", "favorites", "favoriteGuides", "recentCalc", "recentGuide", "priorityScores"];
+  /* v0.18: Home is the tiles plus these sections; favourites and recents have their own screens (Home tiles). */
+  var HOME_SECTIONS = ["priorityGroups", "priorityScores"];
   var V2_DEFAULT_ORDER = ["priorityScores", "priorityGroups", "favorites", "recentCalc", "recentGuide"];
 
   function defaults() {
@@ -19,12 +21,16 @@
       favoriteGuides: [],       // favourite guides
       recentCalc: [],           // [{id, at}] completed calculations, newest first
       recentGuide: [],          // [{id, at}] opened guides, newest first
+      recentConsent: [],        // [{id, at}] opened consent procedures (procedure ids only), newest first
       priorityScores: [],       // user-selected scores promoted to Home
       priorityGroups: ["quick-exam", "neurotrauma", "vascular"],   // groups promoted to Home; defaults = catalog.defaultPriorityGroups
       hiddenGroups: [], groupOrder: [],
       homeSections: HOME_SECTIONS.map(function (id) { return { id: id, visible: true }; }),
       consentLang: "en",        // language for consent wording (a code from content/consent.json)
-      consentLangsOff: []       // consent languages switched off in Settings (codes); at least one stays on
+      consentLangsOff: [],      // consent languages switched off in Settings (codes); at least one stays on
+      savedDoctors: [], savedHospitals: [],   // names typed in Settings for the consent forms (never patient details)
+      defaultDoctor: "", defaultHospital: "",
+      hospitalHeaders: {}       // hospital name → its letterhead image (data URL), printed at the top of the PDF
     };
   }
 
@@ -48,9 +54,17 @@
     s.highContrast = raw.highContrast === true;
     if (["home", "calculate", "guide", "consent"].indexOf(raw.startup) >= 0) s.startup = raw.startup;
     if (typeof raw.consentLang === "string" && /^[a-z]{2,3}$/.test(raw.consentLang)) s.consentLang = raw.consentLang;
+    var names = function (a) { return isStrArr(a) ? uniq(a.map(function (x) { return x.trim().slice(0, 120); }).filter(Boolean)).slice(0, 30) : []; };
+    s.savedDoctors = names(raw.savedDoctors); s.savedHospitals = names(raw.savedHospitals);
+    s.defaultDoctor = typeof raw.defaultDoctor === "string" && s.savedDoctors.indexOf(raw.defaultDoctor) >= 0 ? raw.defaultDoctor : "";
+    if (raw.hospitalHeaders && typeof raw.hospitalHeaders === "object") Object.keys(raw.hospitalHeaders).forEach(function (k) {
+      var v = raw.hospitalHeaders[k];
+      if (s.savedHospitals.indexOf(k) >= 0 && typeof v === "string" && /^data:image\/(png|jpeg|webp);base64,/.test(v) && v.length < 2000000) s.hospitalHeaders[k] = v;
+    });
+    s.defaultHospital = typeof raw.defaultHospital === "string" && s.savedHospitals.indexOf(raw.defaultHospital) >= 0 ? raw.defaultHospital : "";
     if (isStrArr(raw.consentLangsOff)) s.consentLangsOff = uniq(raw.consentLangsOff.filter(function (c) { return /^[a-z]{2,3}$/.test(c); }));
     ["favorites", "favoriteGuides", "priorityScores", "priorityGroups", "hiddenGroups", "groupOrder"].forEach(function (k) { if (isStrArr(raw[k])) s[k] = uniq(raw[k]); });
-    s.recentCalc = recents(raw.recentCalc); s.recentGuide = recents(raw.recentGuide);
+    s.recentCalc = recents(raw.recentCalc); s.recentGuide = recents(raw.recentGuide); s.recentConsent = recents(raw.recentConsent);
     if (Array.isArray(raw.homeSections)) {
       var seen = {}, out = [];
       raw.homeSections.forEach(function (h) { if (h && HOME_SECTIONS.indexOf(h.id) >= 0 && !seen[h.id]) { seen[h.id] = 1; out.push({ id: h.id, visible: h.visible !== false }); } });

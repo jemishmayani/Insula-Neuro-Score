@@ -39,21 +39,17 @@
   function inLang(text, lc, cls) { return '<span lang="' + esc(lc) + '"' + (cls ? ' class="' + cls + '"' : "") + ">" + esc(text) + "</span>"; }
   function procsIn(spec) { return DATA.procedures.filter(function (p) { return p.specialty === spec; }); }
 
-  /* Sliding toggle: a gold thumb slides under the chosen language (animated by app.js after a change). */
+  /* Language toggle: the app's sliding toggle (only the languages switched on in Settings). */
   function langPicker(lc, store) {
-    var on = enabledLangs(store), i = Math.max(0, on.map(function (l) { return l.code; }).indexOf(lc));
+    var on = enabledLangs(store);
     if (on.length < 2) return '<div class="cs-lang"><span class="cs-lang-label">Language for the patient: <b lang="' + esc(on[0].code) + '">' + esc(on[0].native) + "</b></span></div>";
     return '<div class="cs-lang"><span class="cs-lang-label" id="cs-lang-l">Language for the patient</span>' +
-      '<div class="lang-slider cs-lang-seg" role="group" aria-labelledby="cs-lang-l" data-index="' + i + '" style="--n:' + on.length + ";--i:" + i + '"><span class="lang-thumb" aria-hidden="true"></span>' + on.map(function (l, k) {
-        return '<button type="button" data-act="consent-lang" data-value="' + esc(l.code) + '" data-index="' + k + '" aria-pressed="' + (l.code === lc) + '" lang="' + esc(l.code) + '"' +
+      '<div class="segmented cs-lang-seg" role="group" aria-labelledby="cs-lang-l">' + on.map(function (l) {
+        return '<button type="button" data-act="consent-lang" data-value="' + esc(l.code) + '" aria-pressed="' + (l.code === lc) + '" lang="' + esc(l.code) + '"' +
           (l.code !== "en" ? ' aria-label="' + esc(l.name) + '"' : "") + ">" + esc(l.native) + "</button>";
       }).join("") + "</div></div>";
   }
-  function reviewBanner(lc) {
-    if (lc === "en") return "";
-    var l = langOf(lc);
-    return UI.InfoBanner({ title: "Check the " + l.name + " wording", message: "Have a clinician who is a native " + l.name + " speaker review this wording before it is used for patients." });
-  }
+
 
   /* ---------------- search ---------------- */
   function search(q) {
@@ -122,11 +118,18 @@
       return '<span class="cs-key-i">' + dot(b) + '<span aria-hidden="true">' + { c: "Common (more than 5%)", u: "Uncommon (1–5%)", r: "Rare (less than 1%)", n: "Frequency not stated" }[b] + "</span></span>"; }).join("") +
       '<span class="cs-key-note">Approximate figures.</span></div>';
   }
-  function ordered(p) {
-    return p.risks.filter(function (r) { return !DATA.terms[r.term].general; }).concat(p.risks.filter(function (r) { return DATA.terms[r.term].general; }));
+  /* Most common first (common → uncommon → rare → frequency not stated), keeping the original order within a band. */
+  var BAND_RANK = { c: 0, u: 1, r: 2 };
+  function byBand(list) {
+    return list.map(function (r, i) { return { r: r, i: i }; }).sort(function (a, b) {
+      var x = BAND_RANK[a.r.band] != null ? BAND_RANK[a.r.band] : 3, y = BAND_RANK[b.r.band] != null ? BAND_RANK[b.r.band] : 3;
+      return x - y || a.i - b.i; }).map(function (o) { return o.r; });
   }
+  function specificRisks(p) { return byBand(p.risks.filter(function (r) { return !DATA.terms[r.term].general; })); }
+  function generalRisks(p) { return byBand(p.risks.filter(function (r) { return DATA.terms[r.term].general; })); }
+  function ordered(p) { return specificRisks(p).concat(generalRisks(p)); }
   function risksHTML(p, lc) {
-    var spec = p.risks.filter(function (r) { return !DATA.terms[r.term].general; }), gen = p.risks.filter(function (r) { return DATA.terms[r.term].general; });
+    var spec = specificRisks(p), gen = generalRisks(p);
     return (spec.length ? '<h3 class="sub-h">Specific to this procedure</h3><ol class="cs-risks">' + spec.map(function (r) { return riskItem(r, lc); }).join("") + "</ol>" : "") +
       (gen.length ? '<h3 class="sub-h">Also discuss (most operations)</h3><ol class="cs-risks" start="' + (spec.length + 1) + '">' + gen.map(function (r) { return riskItem(r, lc); }).join("") + "</ol>" : "") +
       dotKey();
@@ -154,13 +157,25 @@
     list.forEach(function (x) { o[x.id] = x["default"].indexOf(spec) >= 0 || (x["default"].indexOf("*") >= 0 && own.indexOf(spec) < 0); });
     return o;
   }
+  function prefs() { return global.Store ? global.Store.get() : {}; }
+  function rfRiskDefaults(p) {
+    var on = (DATA.refusal.procRisks || {})[p.id] || ["worse", "later", "death"], o = {};
+    DATA.refusal.risks.forEach(function (x) { o[x.id] = on.indexOf(x.id) >= 0; });
+    return o;
+  }
+  /* Risks of refusing: this procedure's own first (in its order), then the rest, unticked. */
+  function rfRiskOrder(p) {
+    var on = (DATA.refusal.procRisks || {})[p.id] || [], by = {};
+    DATA.refusal.risks.forEach(function (x) { by[x.id] = x; });
+    return on.map(function (id) { return by[id]; }).filter(Boolean).concat(DATA.refusal.risks.filter(function (x) { return on.indexOf(x.id) < 0; }));
+  }
   function form(p) {
     if (FORMS[p.id]) return FORMS[p.id];
-    var rf = DATA.refusal || { risks: [], warn: [] };
-    return (FORMS[p.id] = { doctor: "", patient: "", pprefix: "", side: "", signer: "both", nrel: 2, interpreter: false, ilang: "", iname: "", irel: "",
+    var rf = DATA.refusal || { risks: [], warn: [] }, st = prefs();
+    return (FORMS[p.id] = { doctor: st.defaultDoctor || "", hospital: st.defaultHospital || "", docMode: (st.savedDoctors || []).length ? "list" : "type", hospMode: (st.savedHospitals || []).length ? "list" : "type", patient: "", pprefix: "", side: "", signer: "both", nrel: 2, interpreter: false, ilang: "", iname: "", irel: "",
       witness: true, blood: true, extension: true, emergency: !!p.emergency, dx: {}, plain: {},
       rfMode: "refuse", rfUrgent: true, rfDecider: "patient", rfDname: "", rfDrel: "", rfAlt: "", rfOther: "", rfReason: "",
-      rfRisks: defaultsFor(rf.risks, p.specialty), rfWarn: defaultsFor(rf.warn, p.specialty) });
+      rfRisks: rfRiskDefaults(p), rfWarn: defaultsFor(rf.warn, p.specialty) });
   }
   function dxDefault(p, lc) { return p.diagnosis ? (p.diagnosis[lc] || p.diagnosis.en) : ""; }
   function plainDefault(p, lc) { return tx(p.plain.t, lc).text; }
@@ -182,8 +197,11 @@
       var ph = DATA.pattern.placeholders[k] || (extra || {})[k]; return "\u0001" + (ph ? (ph[lc] || ph.en) : k) + "\u0002";
     });
   }
-  function htmlFill(s) { return esc(s).replace(/\u0001/g, '<span class="cs-ph">').replace(/\u0002/g, "</span>").replace(/\u0003/g, '<span class="cs-filled">').replace(/\u0004/g, "</span>"); }
-  function textFill(s) { return s.replace(/\u0001/g, "[").replace(/\u0002/g, "]").replace(/[\u0003\u0004]/g, ""); }
+  /* Markers: \u0001…\u0002 blank to fill by hand, \u0003…\u0004 typed detail, \u0005…\u0006 title in bold (Dr., Mr., …). */
+  function htmlFill(s) { return esc(s).replace(/\u0001/g, '<span class="cs-ph">').replace(/\u0002/g, "</span>").replace(/\u0003/g, '<span class="cs-filled">').replace(/\u0004/g, "</span>")
+    .replace(/\u0005/g, '<b class="cs-title-b">').replace(/\u0006/g, "</b>"); }
+  function textFill(s) { return s.replace(/\u0001/g, "[").replace(/\u0002/g, "]").replace(/[\u0003\u0004\u0005\u0006]/g, ""); }
+  function bold(t) { return t ? "\u0005" + t + "\u0006" : ""; }
   function cleanDoctor(v) { return v.trim().replace(/^(dr\.?|डॉ\.?|ડૉ\.?)\s*/i, ""); }
   function baseVals(p, f, lc) {
     return { operation: p.name, plain: fieldVal(f, "plain", lc, plainDefault(p, lc)).trim(), diagnosis: fieldVal(f, "dx", lc, dxDefault(p, lc)).trim(),
@@ -191,8 +209,8 @@
   }
   function withNames(head, f, lc) {
     var pp = patPrefix(f, lc);
-    head = head.split("{doctor}").join(docPrefix(lc) + " {doctor}");
-    return pp ? head.split("{patient}").join(pp + " {patient}") : head;
+    head = head.split("{doctor}").join(bold(docPrefix(lc)) + " {doctor}");
+    return pp ? head.split("{patient}").join(bold(pp) + " {patient}") : head;
   }
   function nRelatives(f) { return Math.max(1, Math.min(4, f.nrel || 2)); }
   /* Signature rows: patient, N relatives (numbered when more than one), witness, interpreter, doctor. */
@@ -228,8 +246,8 @@
         if (b.id === "operation" && !vals.side) head = head.replace(/\s*\(\{side\}\)/, "");
         out.push({ kind: "line", text: fill(head, lc, vals) });
       }
-      else if (b.kind === "aims") out.push({ kind: "list", text: head, items: p.aims.map(function (a) { return tx(DATA.aims[a].t, lc).text; }) });
-      else if (b.kind === "risks") out.push({ kind: "list", text: head, items: ordered(p).map(function (r) { return tx(DATA.terms[r.term].t, lc).text; }) });
+      else if (b.kind === "aims") out.push({ kind: "list", box: "purpose", text: head, items: p.aims.map(function (a) { return tx(DATA.aims[a].t, lc).text; }) });
+      else if (b.kind === "risks") out.push({ kind: "list", box: "risks", text: head, items: ordered(p).map(function (r) { return tx(DATA.terms[r.term].t, lc).text; }) });
       else if (b.kind === "say") p.say.forEach(function (s) { out.push({ kind: "line", text: tx(s.t, lc).text }); });
       else if (b.kind === "signatures") out.push(signRows(f, lc, vals, false));
     });
@@ -250,11 +268,11 @@
       var v = b.id === "capacity_relative" ? Object.assign({}, vals, { relation: f.rfDrel.trim() }) : vals;
       if (b.kind === "line") out.push({ kind: "line", text: fill(head, lc, v, RF.placeholders) });
       else if (b.kind === "risks") {
-        var items = RF.risks.filter(function (x) { return f.rfRisks[x.id]; }).map(function (x) { return x[lc] || x.en; });
+        var items = rfRiskOrder(p).filter(function (x) { return f.rfRisks[x.id]; }).map(function (x) { return x[lc] || x.en; });
         if (f.rfOther.trim()) items.push(f.rfOther.trim());
-        out.push({ kind: "list", text: head, items: items });
+        out.push({ kind: "list", box: "risks", text: head, items: items });
       }
-      else if (b.kind === "warn") out.push({ kind: "list", text: head, items: RF.warn.filter(function (x) { return f.rfWarn[x.id]; }).map(function (x) { return x[lc] || x.en; }) });
+      else if (b.kind === "warn") out.push({ kind: "list", box: "warn", text: head, items: RF.warn.filter(function (x) { return f.rfWarn[x.id]; }).map(function (x) { return x[lc] || x.en; }) });
       else if (b.kind === "signatures") out.push(signRows(f, lc, vals, true));
       else if (b.kind === "footnote") out.push({ kind: "footnote", text: head });
     });
@@ -271,7 +289,8 @@
       if (b.kind === "footnote") return '<p class="cs-p-line cs-sign-f" lang="' + lc + '">' + esc(b.text) + "<i></i></p>";
       if (b.kind === "sign") return '<div class="' + signCls + '" lang="' + lc + '">' + b.rows.map(function (r) {
           return '<div class="' + rowCls + ' cs-sign-r"><b>' + esc(r.role) + "</b>" + r.fields.map(function (f) {
-            return '<span class="cs-sign-f">' + esc(f.label) + ":" + (f.value ? '<span class="cs-filled">' + esc((f.pre ? f.pre + " " : "") + f.value) + "</span>" : (f.pre ? '<span class="cs-filled">' + esc(f.pre) + "</span>" : "") + "<i></i>") + "</span>"; }).join("") + "</div>"; }).join("") + "</div>";
+            var pre = f.pre ? '<b class="cs-title-b">' + esc(f.pre) + "</b>" : "";
+            return '<span class="cs-sign-f">' + esc(f.label) + ":" + (f.value ? '<span class="cs-filled">' + pre + " " + esc(f.value) + "</span>" : (pre ? '<span class="cs-filled">' + pre + "</span>" : "") + "<i></i>") + "</span>"; }).join("") + "</div>"; }).join("") + "</div>";
       return "";
     }).join("");
   }
@@ -286,31 +305,36 @@
     }).filter(Boolean).join("\n\n");
   }
 
-  /* ---- Print / PDF: an A4 sheet for a hospital consent addendum, built only when asked and removed after printing ---- */
-  var HOSPITAL_FIELDS = ["Hospital", "UHID", "IPD no.", "Ward / bed"];
+  /* ---- Print / PDF: an A4 sheet for a hospital consent addendum, built only when asked and removed after printing ----
+     Header with room for the hospital's name and the patient's IDs; boxed purpose and complications; signature
+     blocks (not a table) with generous space; "Dr." and the patient's title in bold. */
   function printHTML(p, lc, kind) {
-    var m = modelFor(p, lc, kind), f = form(p);
-    var head = '<div class="ps-fields">' + HOSPITAL_FIELDS.map(function (k) { return '<span class="ps-field"><b>' + esc(k) + "</b><i></i></span>"; }).join("") + "</div>";
+    var m = modelFor(p, lc, kind), f = form(p), fl = DATA.pattern.signature.fields;
+    var line = function (label, value, cls, html) { return '<div class="ps-f' + (cls ? " " + cls : "") + '"><span class="ps-l">' + esc(label) + '</span><span class="ps-v">' + (html || (value ? esc(value) : "")) + "</span></div>"; };
+    var hosp = f.hospital.trim(), letter = hosp && (prefs().hospitalHeaders || {})[hosp], pp = patPrefix(f, lc);
+    var pname = f.patient.trim() ? (pp ? '<b class="cs-title-b">' + esc(pp) + "</b> " : "") + esc(f.patient.trim()) : "";
+    var head = (letter ? '<header class="ps-letter"><img src="' + letter + '" alt=""></header>' : "") +
+      '<section class="ps-details">' + line("Hospital name", hosp, "ps-wide") + line("Patient name", "", "ps-wide", pname) +
+      line("UHID / Patient ID", "") + line("Ward / bed no.", "") + line("Date", "") + "</section>";
     var body = m.map(function (b) {
       if (b.kind === "title") return '<h1 class="ps-title" lang="' + lc + '">' + esc(b.text) + "</h1>";
       if (b.kind === "line") return '<p class="ps-line" lang="' + lc + '">' + htmlFill(b.text) + "</p>";
-      if (b.kind === "list") return '<div class="ps-block" lang="' + lc + '"><p class="ps-line">' + esc(b.text) + '</p><ol class="ps-list' + (b.items.length > 8 ? " two-col" : "") + '">' + b.items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ol></div>";
-      if (b.kind === "footnote") return '<p class="ps-line ps-foot" lang="' + lc + '">' + esc(b.text) + " <i></i></p>";
-      if (b.kind === "sign") {
-        var fl = DATA.pattern.signature.fields, cols = ["name", "relation", "sign", "date", "time"];
-        return '<table class="ps-sign" lang="' + lc + '"><thead><tr><th></th>' + cols.map(function (k) { return "<th>" + esc(fl[k][lc] || fl[k].en) + "</th>"; }).join("") + "</tr></thead><tbody>" +
-          b.rows.map(function (r) {
-            var by = {}; r.fields.forEach(function (x) { by[x.key] = x; });
-            return "<tr><th>" + esc(r.role) + "</th>" + cols.map(function (k) {
-              var x = by[k]; if (!x) return '<td class="na"></td>';
-              return "<td>" + (x.value ? esc((x.pre ? x.pre + " " : "") + x.value) : x.pre ? esc(x.pre) : "") + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table>";
-      }
+      if (b.kind === "list") return '<section class="ps-block' + (b.box ? " ps-box ps-" + b.box : "") + '" lang="' + lc + '"><p class="ps-line ps-lead">' + esc(b.text) + '</p><ol class="ps-list' + (b.items.length > 8 ? " two-col" : "") + '">' +
+        b.items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ol></section>";
+      if (b.kind === "footnote") return '<div class="ps-refused" lang="' + lc + '"><span>' + esc(b.text) + '</span><span class="ps-v"></span></div>';
+      if (b.kind === "sign") return '<section class="ps-signs" lang="' + lc + '">' + b.rows.map(function (r) {
+          var by = {}; r.fields.forEach(function (x) { by[x.key] = x; });
+          var nm = by.name, pre = nm.pre ? '<b class="cs-title-b">' + esc(nm.pre) + "</b> " : "";
+          return '<div class="ps-sign"><b class="ps-role">' + esc(r.role) + "</b>" +
+            '<div class="ps-f"><span class="ps-l">' + esc(fl.name[lc] || fl.name.en) + '</span><span class="ps-v">' + pre + esc(nm.value || "") + "</span></div>" +
+            (by.relation ? '<div class="ps-f"><span class="ps-l">' + esc(fl.relation[lc] || fl.relation.en) + '</span><span class="ps-v">' + esc(by.relation.value || "") + "</span></div>" : "") +
+            '<div class="ps-f ps-sig"><span class="ps-l">' + esc(fl.sign[lc] || fl.sign.en) + '</span><span class="ps-v"></span></div>' +
+            '<div class="ps-dt">' + '<div class="ps-f"><span class="ps-l">' + esc(fl.date[lc] || fl.date.en) + '</span><span class="ps-v"></span></div>' +
+            '<div class="ps-f"><span class="ps-l">' + esc(fl.time[lc] || fl.time.en) + '</span><span class="ps-v"></span></div></div></div>'; }).join("") + "</section>";
       return "";
     }).join("");
     var note = kind === "refusal" ? '<p class="ps-note">' + esc(DATA.refusal.doctorNote) + "</p>" : "";
-    return '<article class="print-sheet" data-kind="' + kind + '">' + head + body + note +
-      '<footer class="ps-footer"><span>' + esc(p.name) + (kind === "refusal" ? " · " + (f.rfMode === "lama" ? "LAMA" : "Refusal of treatment") : " · Consent addendum") +
-      "</span><span>Prepared with Insula Neuro Score · use with your hospital's approved form</span></footer></article>";
+    return '<article class="print-sheet" data-kind="' + kind + '">' + head + body + note + "</article>";
   }
   function printSheet(p, lc, kind) {
     var host = document.getElementById("print-root");
@@ -346,10 +370,25 @@
     return '<div class="cs-field"><span class="cs-field-l" id="' + id + '">' + esc(label) + '</span><div class="segmented" role="group" aria-labelledby="' + id + '">' +
       options.map(function (o) { return '<button type="button" data-act="' + act + '" data-value="' + o[0] + '" aria-pressed="' + (value === o[0]) + '">' + esc(o[1]) + "</button>"; }).join("") + "</div></div>";
   }
+  /* Doctor and hospital: pick from the names saved in Settings, or type one (a sliding toggle chooses). */
+  function pickOrType(f, sfx, o) {
+    var saved = (prefs()[o.list] || []), mode = saved.length ? f[o.mode] : "type", id = "csf-" + o.key + sfx;
+    var toggle = saved.length ? '<div class="segmented cs-mode" role="group" aria-label="' + esc(o.label) + ': saved list or type a name">' +
+      [["list", "Saved"], ["type", "Type"]].map(function (x) { return '<button type="button" data-act="cs-namemode" data-field="' + o.mode + '" data-value="' + x[0] + '" aria-pressed="' + (mode === x[0]) + '">' + x[1] + "</button>"; }).join("") + "</div>" : "";
+    var ctl = mode === "list"
+      ? '<select id="' + id + '" data-cs-field="' + o.key + '"' + (o.pre ? "" : ' class="cs-select"') + ">" + (saved.indexOf(f[o.key]) < 0 ? '<option value="">Choose…</option>' : "") +
+          saved.map(function (n) { return '<option' + (n === f[o.key] ? " selected" : "") + ">" + esc(n) + "</option>"; }).join("") + "</select>"
+      : '<input type="text" id="' + id + '" data-cs-field="' + o.key + '" autocomplete="off" value="' + esc(f[o.key]) + '"' + (o.placeholder ? ' placeholder="' + esc(o.placeholder) + '"' : "") + ">";
+    return '<div class="cs-field"><div class="cs-field-top"><label for="' + id + '">' + esc(o.label) + "</label>" + toggle + "</div>" +
+      (o.pre ? '<div class="cs-prefixed">' + o.pre + ctl + "</div>" : ctl) +
+      (saved.length ? "" : '<span class="cs-field-hint">Save names in Settings → Consent forms to pick them from a list.</span>') + "</div>";
+  }
   function namesFields(f, sfx) {
-    return '<div class="cs-form-grid">' + prefixed("doctor" + sfx, "doctor", "Doctor's name", '<span class="cs-pre" aria-hidden="true">' + esc(docPrefix("en")) + "</span>", f.doctor) +
+    return '<div class="cs-names" data-sfx="' + sfx + '">' +
+      pickOrType(f, sfx, { key: "hospital", mode: "hospMode", list: "savedHospitals", label: "Hospital (for the printed sheet)", placeholder: "Hospital name" }) +
+      '<div class="cs-form-grid">' + pickOrType(f, sfx, { key: "doctor", mode: "docMode", list: "savedDoctors", label: "Doctor's name", pre: '<span class="cs-pre" aria-hidden="true">' + esc(docPrefix("en")) + "</span>" }) +
       prefixed("patient" + sfx, "patient", "Patient's name", '<select class="cs-pre-sel" data-cs-field="pprefix" aria-label="Patient title"><option value="">Title</option>' +
-        ((DATA.prefixes || {}).patient || []).map(function (o) { return '<option value="' + esc(o.id) + '"' + (f.pprefix === o.id ? " selected" : "") + ">" + esc(o.en) + "</option>"; }).join("") + "</select>", f.patient) + "</div>";
+        ((DATA.prefixes || {}).patient || []).map(function (o) { return '<option value="' + esc(o.id) + '"' + (f.pprefix === o.id ? " selected" : "") + ">" + esc(o.en) + "</option>"; }).join("") + "</select>", f.patient) + "</div></div>";
   }
   function signerFields(f, sfx) {
     return seg("Who is signing", "cs-signer-l" + sfx, "consent-signer", [["patient", "Patient"], ["relatives", "Relatives"], ["both", "Both"]], f.signer) +
@@ -385,7 +424,7 @@
   }
   function refusalHTML(p, lc) {
     var f = form(p), RF = DATA.refusal;
-    var risks = RF.risks.map(function (x) { return check(x.id, x.en, f.rfRisks[x.id], "data-rf-risk"); }).join("");
+    var risks = rfRiskOrder(p).map(function (x) { return check(x.id, x.en, f.rfRisks[x.id], "data-rf-risk"); }).join("");
     var warn = RF.warn.map(function (x) { return check(x.id, x.en, f.rfWarn[x.id], "data-rf-warn"); }).join("");
     var form_ = '<div class="cs-form">' + MEMO +
       seg("What is being recorded", "rf-mode-l", "rf-mode", [["refuse", "Refuses treatment"], ["lama", "Leaves (LAMA)"]], f.rfMode) +
@@ -394,7 +433,7 @@
       input("dx-rf", "Diagnosis in simple words (" + langOf(lc).name + ")", fieldVal(f, "dx", lc, dxDefault(p, lc)), { key: "dx", multiline: true, lang: lc }) +
       input("plain-rf", "Treatment advised, in simple words (" + langOf(lc).name + ")", fieldVal(f, "plain", lc, plainDefault(p, lc)), { key: "plain", multiline: true, lang: lc }) +
       '<div class="cs-checks">' + check("rfUrgent", "Treatment is needed urgently", f.rfUrgent) + "</div>" +
-      '<div class="cs-field"><span class="cs-field-l">Risks of refusing or delaying, explained</span><div class="cs-checks">' + risks + "</div>" +
+      '<div class="cs-field"><span class="cs-field-l">Risks of refusing or delaying, explained</span><span class="cs-field-hint">Ticked: the usual risks for this procedure. Tick or untick to match what you explained.</span><div class="cs-checks">' + risks + "</div>" +
         input("rf-other", "Other risks explained (" + langOf(lc).name + ", optional)", f.rfOther, { key: "rfOther", lang: lc }) + "</div>" +
       input("rf-alt", "Alternatives discussed, and their limits (" + langOf(lc).name + ")", f.rfAlt, { key: "rfAlt", multiline: true, lang: lc, placeholder: "e.g. treatment in another hospital; medicines alone, which cannot remove the clot" }) +
       seg("Who decided", "rf-dec-l", "rf-decider", [["patient", "The patient (able to decide)"], ["relative", "A relative (patient cannot decide)"]], f.rfDecider) +
@@ -411,7 +450,7 @@
     var lc = currentLang(store), spec = DATA.specById[p.specialty];
     var head = '<div class="detail-head"><p class="abbr cs-head">' + esc(p.name) + '</p><div class="badges"><a href="#/consent/c/' + esc(spec.id) + '" data-nav>' + esc(spec.name) + "</a></div>" + relatedHTML(p) + "</div>";
     var notes = p.notes.length ? UI.Collapsible({ key: "cs-notes", title: "Points for this procedure", icon: "bulb", count: p.notes.length, body: bulletList(p.notes) }) : "";
-    return head + langPicker(lc, store) + '<div id="cs-review">' + reviewBanner(lc) + "</div>" +
+    return head + langPicker(lc, store) +
       '<div class="cs-stack" data-proc="' + esc(p.id) + '">' +
       UI.Collapsible({ key: "cs-explain", title: "What to explain", icon: "compass", body: explainHTML(p, lc) }) +
       UI.Collapsible({ key: "cs-risks", title: "Complications to explain", icon: "warning", count: p.risks.length, body: risksHTML(p, lc) }) +
@@ -466,7 +505,7 @@
     refreshPreview(c);
   });
   document.addEventListener("click", function (ev) {
-    var b = ev.target.closest && ev.target.closest("[data-cs-reset], [data-cs-step], [data-act='consent-signer'], [data-act='rf-mode'], [data-act='rf-decider'], [data-act='consent-print']"); if (!b || b.disabled) return;
+    var b = ev.target.closest && ev.target.closest("[data-cs-reset], [data-cs-step], [data-act='consent-signer'], [data-act='rf-mode'], [data-act='rf-decider'], [data-act='consent-print'], [data-act='cs-namemode']"); if (!b || b.disabled) return;
     var c = ctx(b); if (!c) return;
     var act = b.getAttribute("data-act");
     if (b.hasAttribute("data-cs-reset")) {
@@ -480,6 +519,10 @@
       if (act === "rf-mode") c.f.rfMode = b.getAttribute("data-value"); else c.f.rfDecider = b.getAttribute("data-value");
       b.parentNode.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
       var dec = document.querySelector(".rf-decider"); if (dec) dec.hidden = c.f.rfDecider !== "relative";
+    } else if (act === "cs-namemode") {
+      c.f[b.getAttribute("data-field")] = b.getAttribute("data-value");
+      document.querySelectorAll(".cs-names").forEach(function (box) { box.outerHTML = namesFields(c.f, box.getAttribute("data-sfx")); });
+      var back = document.querySelector('[data-act="cs-namemode"][data-field="' + b.getAttribute("data-field") + '"][data-value="' + b.getAttribute("data-value") + '"]'); if (back) back.focus({ preventScroll: true });
     } else if (act === "consent-print") {
       printSheet(c.p, c.lc, b.getAttribute("data-kind") || "consent"); return;
     }
