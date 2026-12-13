@@ -711,7 +711,8 @@ ol.cs-risks { list-style: none; padding-left: 0; }
 .print-sheet .ps-refused { display: flex; align-items: flex-end; gap: 3mm; margin-top: 5mm; padding: 3.5mm 4.5mm; border: 0.3mm dashed var(--print-dash); border-radius: 2.5mm; break-inside: avoid; }
 .print-sheet .ps-refused .ps-v { flex: 1; }
 .print-sheet .ps-note { margin: 4mm 0 0; padding: 3mm 4.5mm; border: 0.3mm dashed var(--print-dash); border-radius: 2.5mm; font-size: 9pt; }
-.print-sheet .cs-ph { background: none; color: var(--print-ink); font-weight: 400; border-bottom: 0.3mm solid var(--print-ink); padding: 0 10mm 0 0; }
+.print-sheet .cs-ph { display: inline-block; min-width: 48mm; padding: 0 1.5mm; margin: 0 0.5mm; background: none; border-bottom: 0.3mm solid var(--print-ink);
+  font-size: 8pt; font-weight: 400; line-height: 1.05; color: var(--print-soft); text-align: left; vertical-align: baseline; }   /* a writing line with a small grey hint */
 .print-sheet .cs-filled { text-decoration: none; font-weight: 700; }
 .print-sheet .cs-title-b, .cs-title-b { font-weight: 700; }
 /* Settings: hospital headers */

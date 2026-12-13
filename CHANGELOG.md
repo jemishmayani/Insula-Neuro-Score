@@ -3,6 +3,10 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.19.2] - 2026-12-14
+### Fixed
+- **Blanks on the printed sheet** (for example, "alternatives discussed" when left empty) are now neat writing lines with a small grey hint. They sit on the same line as the sentence, and the full stop follows the line.
+
 ## [0.19.1] - 2026-12-14
 Print margins, animations, titles and the consent preview.
 
