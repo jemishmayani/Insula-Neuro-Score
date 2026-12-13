@@ -49,7 +49,7 @@ for (const id of ids) {
   for (const a of combos(defs, CAP)) {
     const r = E.calculate(s, a); evaluated++;
     statusCount[r.status] = (statusCount[r.status] || 0) + 1;
-    if (r.status === "complete" || (r.total != null && r.state)) {
+    if (r.status === "complete" || (r.total != null && r.state && r.status !== "invalid")) {   // an entry blocked by a consistency error shows no value
       const k = r.total + "|" + r.state.id;
       if (!totals.has(k)) totals.set(k, { total: r.total, display: r.display, state: r.state.id, label: r.state.label, tone: r.state.tone, range: r.state.range });
     }

@@ -11,7 +11,16 @@
   "nph"
  ],
  "scoringRules": [],
- "consistencyRules": [],
+ "consistencyRules": [
+  {
+   "when": "fh >= sk",
+   "severity": "error",
+   "inputs": [
+    "fh"
+   ],
+   "message": "The frontal horn width must be smaller than the inner skull diameter. Check the measurements and units."
+  }
+ ],
  "commonErrors": [
   "Measuring the skull diameter on a different slice from the frontal horns.",
   "Using the outer table instead of the inner table.",
@@ -111,7 +120,7 @@
    "tone": "low",
    "label": "Borderline",
    "summary": "Evans index over 0.25 and up to 0.30: early or questionable enlargement.",
-   "range": "0.26–0.30",
+   "range": "0.25–0.30",
    "detail": "Correlate with age, the rest of the imaging and previous scans."
   },
   {

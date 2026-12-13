@@ -188,16 +188,15 @@
     else total = X.evaluate(cm.expression, vars);
     if (typeof total === "number" && !isNaN(total)) total = Math.round(total * 1e6) / 1e6;
     vars.total = total; R.total = total; R.values.total = total;
-    if (total == null || (typeof total === "number" && (total < cm.range.min || total > cm.range.max))) {
-      R.status = "invalid"; R.errors.push({ inputId: null, message: "Result outside defined range" });
-      return finish(score, R, vars, stateOf("invalid", "Calculation error", "The result is outside the score's defined range. Check the inputs and report this score for review."));
-    }
-
-    // consistency rules (e.g. instrument rules that tie items together)
+    // consistency rules first, so an impossible entry gets its own message rather than a range error
     (score.consistencyRules || []).forEach(function (r) {
       if (X.evaluate(r.when, vars)) (r.severity === "error" ? R.errors : R.warnings).push({ message: r.message, inputs: r.inputs || [], inputId: (r.inputs || [])[0] || null });
     });
     if (R.errors.length) { R.status = "invalid"; return finish(score, R, vars, stateOf("invalid", "Check entries", R.errors[0].message)); }
+    if (total == null || (typeof total === "number" && (total < cm.range.min || total > cm.range.max))) {
+      R.status = "invalid"; R.errors.push({ inputId: null, message: "Result outside defined range" });
+      return finish(score, R, vars, stateOf("invalid", "Calculation error", "The result is outside the score's defined range. Check the inputs and report this score for review."));
+    }
 
     /* 5. Result state */
     var st = null;

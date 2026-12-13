@@ -18,7 +18,8 @@ async def fill_all(pg, sid):
         elif d["type"] == "multi":
             await pg.locator(f"{f} input[type=checkbox]").first.locator("xpath=..").click()
         elif d["type"] in ("integer", "number", "decimal"):
-            await pg.fill(f"#in-{d['id']}", str(d["max"] if sid == "rts" else (d["min"] + d["max"]) // 2))
+            RATIO = {"fh": 40, "sk": 125, "f": 30, "oc": 44, "bpd": 100}   # ratio scores need plausible, ordered widths
+            await pg.fill(f"#in-{d['id']}", str(RATIO[d["id"]] if sid in ("evans", "fohr") else d["max"] if sid == "rts" else (d["min"] + d["max"]) // 2))
         elif d["type"] == "measurement":
             await pg.fill(f"#in-{d['id']}", str((d["min"] + d["max"]) // 2))
         elif d["type"] == "dropdown":

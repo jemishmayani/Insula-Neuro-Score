@@ -12,7 +12,16 @@
   "pediatric hydrocephalus"
  ],
  "scoringRules": [],
- "consistencyRules": [],
+ "consistencyRules": [
+  {
+   "when": "max(f, oc) >= bpd",
+   "severity": "error",
+   "inputs": [
+    "bpd"
+   ],
+   "message": "Each horn width must be smaller than the biparietal diameter. Check the measurements and units."
+  }
+ ],
  "commonErrors": [
   "Forcing the frontal and occipital horns onto one slice that shows neither at its widest.",
   "Using the outer table for the biparietal diameter.",
