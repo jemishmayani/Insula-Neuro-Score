@@ -4,7 +4,7 @@ Offline-first clinical calculation and reference app for Neurology, Neurosurgery
 
 > Not a diagnostic or treatment tool. The app calculates validated scores, explains them, and shows their limitations.
 
-## Status: v0.14.0. **Not clinically ready**
+## Status: v0.15.0. **Not clinically ready**
 
 87 scores and grades are implemented. Each was checked against its cited sources before implementation and is pending independent clinician review. Unresolved issues are listed in the [medical content audit](docs/MEDICAL-CONTENT-AUDIT.md).
 
@@ -41,7 +41,7 @@ Only implemented scores appear in the app.
 
 ## Consent guide
 
-A **Consent** tab (v0.13) for residents taking consent for neurosurgical procedures: 11 sub-specialties, 65 procedures (including critical care procedures). Each procedure shows what to explain (purpose, the operation in simple words), the complications in **English, Hindi, Marathi or Gujarati**, procedure-specific points, a "Don't forget" checklist, and **How to put this on paper**: the full sentence pattern in the chosen language, with placeholders, signature block and Copy text. Content: `content_src/consent/` → `app/assets/content/consent.json`. Languages come from a registry, so adding one is a content change. All non-English wording needs review by native-speaking clinicians; it is a teaching aid, not a consent form. See [docs/CONSENT.md](docs/CONSENT.md).
+A **Consent** tab (v0.13) for residents taking consent for neurosurgical procedures: 11 sub-specialties, 68 procedures (including critical care procedures). Each procedure shows what to explain (purpose, the operation in simple words), the complications in **English, Hindi, Marathi or Gujarati**, procedure-specific points, a "Don't forget" checklist, and **How to put this on paper**: the full sentence pattern in the chosen language, with placeholders, signature block and Copy text. Content: `content_src/consent/` → `app/assets/content/consent.json`. Languages come from a registry, so adding one is a content change. All non-English wording needs review by native-speaking clinicians; it is a teaching aid, not a consent form. See [docs/CONSENT.md](docs/CONSENT.md).
 
 ## Principles
 

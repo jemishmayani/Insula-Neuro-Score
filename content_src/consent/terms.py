@@ -376,3 +376,11 @@ t("infection_transmission", "Very small risk of infection from donated blood (su
   "दान किए गए खून से संक्रमण का बहुत कम खतरा (जैसे हेपेटाइटिस या एचआईवी)", "दान केलेल्या रक्तातून संसर्गाचा अत्यल्प धोका (उदा. हिपॅटायटिस किंवा एचआयव्ही)", "દાનમાં મળેલા લોહીથી ચેપનું ખૂબ ઓછું જોખમ (જેમ કે હિપેટાઇટિસ કે HIV)")
 t("fluid_overload", "Fluid overload, causing breathlessness", "शरीर में अधिक तरल से सांस फूलना", "शरीरात जास्त द्रव साचून धाप लागणे", "શરીરમાં વધુ પ્રવાહીથી શ્વાસ ચડવો")
 t("trali", "Rare lung reaction causing sudden breathlessness (TRALI)", "फेफड़ों की दुर्लभ प्रतिक्रिया से अचानक सांस फूलना (TRALI)", "फुफ्फुसांची दुर्मीळ प्रतिक्रिया, अचानक धाप लागणे (TRALI)", "ફેફસાંની દુર્લભ પ્રતિક્રિયાથી અચાનક શ્વાસ ચડવો (TRALI)")
+
+# ======================= v0.15 =======================
+t("total_hearing_loss", "Complete, permanent hearing loss on the operated side; expected with this approach (total sensorineural hearing loss)",
+  "ऑपरेशन वाली तरफ सुनने की क्षमता पूरी तरह और स्थायी रूप से जाना; इस तरीके में यह अपेक्षित है", "शस्त्रक्रियेच्या बाजूला ऐकू येणे पूर्णपणे व कायमचे जाणे; या पद्धतीत हे अपेक्षित आहे", "ઓપરેશનવાળી બાજુ સાંભળવાની શક્તિ સંપૂર્ણ અને કાયમી રીતે જવી; આ પદ્ધતિમાં આ અપેક્ષિત છે")
+t("tinnitus", "Ringing or noise in the ear (tinnitus)", "कान में घंटी या आवाज़ सुनाई देना", "कानात घंटी किंवा आवाज ऐकू येणे", "કાનમાં ઘંટડી કે અવાજ સંભળાવો")
+t("fat_graft_site", "Bruising, fluid collection or infection where fat was taken from the abdomen (donor site complication)",
+  "पेट में जहाँ से चर्बी ली गई वहाँ नील, पानी जमा होना या संक्रमण", "पोटातून चरबी घेतलेल्या जागी काळेनिळे होणे, पाणी साचणे किंवा संसर्ग", "પેટમાંથી ચરબી લીધેલી જગ્યાએ ભૂરાશ, પ્રવાહી ભેગું થવું કે ચેપ")
+t("taste_change", "Change in taste on one side of the tongue (taste disturbance)", "जीभ के एक तरफ स्वाद में बदलाव", "जिभेच्या एका बाजूला चवीत बदल", "જીભની એક બાજુ સ્વાદમાં ફેરફાર")

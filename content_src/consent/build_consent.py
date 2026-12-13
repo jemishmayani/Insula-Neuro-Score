@@ -12,7 +12,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from terms import T  # noqa: E402
 from procedures import SPECIALTIES, A, P, NOT_BUILT  # noqa: E402
-from pattern import LANGUAGES, CODES, PLACEHOLDERS, PATTERN, SIGNATURE, SAY, CHECKLIST, CHECK_SOURCES  # noqa: E402
+from pattern import LANGUAGES, CODES, PLACEHOLDERS, PATTERN, SIGNATURE, SAY, CHECKLIST, CHECK_SOURCES, PRONOUNS  # noqa: E402
+from clinical import EN, NATIVE, PLAIN_TERMS  # noqa: E402
+from diagnoses import DX, GROUPS, EMERGENCY_DEFAULT  # noqa: E402
 
 OUT = os.path.join(HERE, "..", "..", "app", "assets", "content", "consent.json")
 CONTENT_VERSION = "1.0.0"
@@ -34,6 +36,30 @@ def strings(obj):
     return {c: obj[c] for c in CODES}
 
 
+def last_bracket(text):
+    m = re.findall(r"\(([^()]*)\)", text)
+    return m[-1] if m else ""
+
+
+def with_anatomy(text):
+    for word, clin in PLAIN_TERMS:
+        text = re.sub(r"\b(" + re.escape(word) + r")\b(?! \()", r"\1 (" + clin + ")", text, count=1, flags=re.I)
+    return text
+
+
+for tid in EN:
+    if tid not in T:
+        errors.append(f"clinical.EN for unknown term {tid}")
+for tid, t in T.items():
+    if tid in EN:
+        t["en"] = EN[tid]
+    clin = NATIVE.get(tid) or last_bracket(t["en"])
+    if clin:
+        clin = clin[0].upper() + clin[1:]
+        for c in CODES:
+            if c != "en" and not re.search(r"[A-Za-z]{3,}", t[c]):
+                t[c] = t[c] + " (" + clin + ")"
+
 terms = {}
 for tid, t in T.items():
     need_langs(t, f"term {tid}")
@@ -45,6 +71,7 @@ for tid, t in T.items():
 aims = {}
 for aid, a in A.items():
     need_langs(a, f"aim {aid}")
+    a["en"] = with_anatomy(a["en"])
     aims[aid] = dict(t=strings(a), src=a["src"])
 
 spec_ids = [s[0] for s in SPECIALTIES]
@@ -57,6 +84,10 @@ for p in P:
         if a not in A:
             errors.append(f"{where}: unknown aim {a}")
     need_langs(p["plain"], where + " plain")
+    p["plain"]["en"] = with_anatomy(p["plain"]["en"])
+    dx = DX.get(p["id"])
+    if dx:
+        need_langs(dx, where + " diagnosis")
     seen, risks = set(), []
     for r in p["risks"]:
         tid, band = r[0], r[1]
@@ -74,9 +105,10 @@ for p in P:
     for i, s in enumerate(say):
         need_langs(s, f"{where} say[{i}]")
     procedures.append(dict(id=p["id"], specialty=p["specialty"], name=p["name"], aims=p["aims"],
-                           plain=dict(t=strings(p["plain"]), src=p["plain"]["src"]), risks=risks, sources=p["sources"],
-                           notes=p["notes"], aliases=p["aliases"], bandNote=p["bandNote"],
-                           say=[dict(t=strings(s), origin=s["origin"]) for s in say]))
+                           plain=dict(t=strings(p["plain"]), src=p["plain"]["src"]), risks=risks,
+                           diagnosis=strings(dx) if dx else None, emergency=p["id"] in EMERGENCY_DEFAULT,
+                           notes=p["notes"], aliases=p["aliases"],
+                           say=[dict(t=strings(s)) for s in say]))
 for k in SAY:
     if k not in [p["id"] for p in P]:
         errors.append(f"SAY for unknown procedure {k}")
@@ -92,20 +124,30 @@ for k, f in SIGNATURE["fields"].items():
     need_langs(f, f"signature field {k}")
 
 ids = [p["id"] for p in P]
+spec_of = {p["id"]: p["specialty"] for p in P}
+for sp, gs in GROUPS.items():
+    if sp not in spec_ids:
+        errors.append(f"groups for unknown specialty {sp}")
+    listed = [i for _, m in gs for i in m]
+    for i in listed:
+        if spec_of.get(i) != sp:
+            errors.append(f"group {sp}: {i} is not a {sp} procedure")
+    for i in [x for x in ids if spec_of[x] == sp and x not in listed]:
+        errors.append(f"group {sp}: {i} is not in any group")
+for k in DX:
+    if k not in spec_of:
+        errors.append(f"diagnosis for unknown procedure {k}")
 if len(ids) != len(set(ids)):
     errors.append("duplicate procedure ids")
 
 out = dict(
     contentVersion=CONTENT_VERSION,
-    status="Drafted from the department's consent drafts and a reference hospital form; not reviewed. Non-English wording needs review by native-speaking clinicians.",
     languages=LANGUAGES,
-    specialties=[dict(id=s[0], name=s[1], glyph=s[2], description=s[3]) for s in SPECIALTIES],
+    specialties=[dict(id=s[0], name=s[1], glyph=s[2], description=s[3], groups=[dict(title=g[0], members=g[1]) for g in GROUPS.get(s[0], [])]) for s in SPECIALTIES],
     bands=dict(c="Common (more than 5%)", u="Uncommon (1–5%)", r="Rare (less than 1%)"),
-    sourceLabels=dict(draft="Department consent drafts", form="Reference hospital consent form", clinical="Standard clinical references (listed in docs/CONSENT.md)"),
     terms=terms, aims=aims, procedures=procedures,
-    pattern=dict(blocks=[{k: v for k, v in b.items()} for b in PATTERN], placeholders=PLACEHOLDERS, signature=SIGNATURE),
-    checklist=[dict(id=c["id"], title=c["title"], items=[dict(text=i[0], source=i[1]) for i in c["items"]]) for c in CHECKLIST],
-    checkSources=CHECK_SOURCES,
+    pattern=dict(blocks=[{k: v for k, v in b.items() if k not in ("origin", "why")} for b in PATTERN], placeholders=PLACEHOLDERS, signature=SIGNATURE, pronouns=PRONOUNS),
+    checklist=[dict(id=c["id"], title=c["title"], items=[dict(text=i[0]) for i in c["items"]]) for c in CHECKLIST],
     notBuilt=NOT_BUILT,
 )
 blob = json.dumps(out, ensure_ascii=False, indent=1)

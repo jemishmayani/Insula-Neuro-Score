@@ -3,6 +3,34 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.15.0] - 2026-12-13
+Consent guide: fill-in form, clinical terms and grouped procedures.
+
+### Added
+- **How to put this on paper:** a form to fill in:
+  - doctor's name, patient's name and side / level;
+  - the diagnosis in simple words (prefilled for each procedure in the chosen language, editable);
+  - the operation in simple words;
+  - who is signing (patient, relatives or both), which also sets the right "I / We" wording in each language;
+  - checkboxes for emergency, interpreter (language, name, relation), witness, blood transfusion and additional procedure.
+
+  A live preview updates as you type; **Copy text** copies the completed consent. Typed details are never saved on the device.
+- Translabyrinthine approach for CP angle tumour (next to retrosigmoid), anterior cervical corpectomy (ACCF), and cervical laminectomy with posterior fusion: 68 procedures.
+- Procedures are grouped inside each sub-specialty so related variants sit together, and each procedure page links to the others in its group.
+
+### Changed
+- Every complication now gives simple words with the clinical term in brackets, for example:
+  - "Need for another operation (re-surgery)";
+  - "Low blood sodium (hyponatraemia)";
+  - "Blood clot in the leg veins (deep vein thrombosis, DVT), which can travel to the lungs (pulmonary embolism, PE)";
+  - "Wound breakdown (wound dehiscence)";
+  - "Chest infection (pneumonia) or partial collapse of the lung (atelectasis)";
+  - windpipe (trachea), food pipe (oesophagus).
+
+  Hindi, Marathi and Gujarati lines carry the English clinical term too.
+- No sources are shown in the consent section.
+- Layout: collapsible sections have proper inner padding. Frequency tags sit beside each complication. Bullets are now dots instead of checkbox-like squares.
+
 ## [0.14.0] - 2026-12-13
 Consent guide: 65 procedures. Critical care procedures added, and gaps filled.
 

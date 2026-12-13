@@ -39,6 +39,12 @@ async def main():
             check("tapping a procedure opens its page", (await h()).startswith("#/consent/p/"))
             await pg.click('.appbar [data-act="back"]'); await pg.wait_for_selector(".cs-row")
             check("back returns to the sub-specialty list", await h() == "#/consent/c/spine")
+            await pg.goto(U + "#/consent/c/skullbase"); await pg.wait_for_selector(".cs-row")
+            order = await pg.locator(".cs-row a").evaluate_all("els => els.map(e => e.getAttribute('href').split('/').pop())")
+            check("related variants listed together (retrosigmoid next to translabyrinthine)", abs(order.index("cpa-tumour") - order.index("translab")) == 1, str(order))
+            check("sub-specialty list has group headings", await pg.locator(".group-h").count() >= 2)
+            await pg.goto(U + "#/consent/p/cpa-tumour"); await pg.wait_for_selector(".cs-risks")
+            check("procedure page links its related procedures", await pg.locator('.cs-related a[href="#/consent/p/translab"]').count() == 1)
             # ---- every procedure × every language ----
             bad = []
             for proc in D["procedures"]:
@@ -57,7 +63,13 @@ async def main():
             await pg.goto(U + "#/consent/p/pf-tumour"); await pg.wait_for_selector(".cs-risks")
             txt = await pg.locator("#main").inner_text()
             check("no 'Added' / 'Draft' / origin labels on items", not re.search(r"\bAdded\b|\bDraft\b|Recommended addition|From your drafts", txt))
+            check("no sources shown in the consent section", not re.search(r"Sources?:|department's consent drafts|reference hospital|hospital form", txt, re.I))
+            await pg.goto(U + "#/consent/p/lumbar-fusion"); await pg.wait_for_selector(".cs-risks")
+            await pg.click('[data-act="consent-lang"][data-value="en"]')
+            en = await pg.locator(".cs-risks").first.inner_text() + await pg.locator(".cs-risks").last.inner_text()
+            check("clinical terms in brackets (re-surgery, wound dehiscence, DVT / PE, pneumonia / atelectasis)", all(k in en for k in ["(re-surgery)", "(wound dehiscence)", "(deep vein thrombosis, DVT)", "(pulmonary embolism, PE)", "(pneumonia)", "(atelectasis)"]), en[:200])
             # ---- paper pattern ----
+            await pg.goto(U + "#/consent/p/pf-tumour"); await pg.wait_for_selector(".cs-risks")
             await pg.click('[data-act="consent-lang"][data-value="mr"]')
             sec = pg.locator(".cs-paper-sec .cl-btn")
             check("'How to put this on paper' is at the end and starts closed", await sec.get_attribute("aria-expanded") == "false" and
@@ -66,19 +78,36 @@ async def main():
             check("paper pattern opens from its heading", await sec.get_attribute("aria-expanded") == "true" and await pg.locator(".cs-paper").is_visible())
             ph = await pg.locator(".cs-paper .cs-ph").all_inner_texts()
             check("placeholders shown in the chosen language (Marathi)", "पेशंटचे नाव" in ph and "डॉक्टरांचे नाव" in ph, str(ph[:4]))
-            rows = await pg.locator(".cs-sign-row").count(); check("signature block: patient, 2 relatives, witness, interpreter, doctor", rows == 6, str(rows))
+            rows = await pg.locator(".cs-sign-row").count(); check("signature block by default: patient, 2 relatives, witness, doctor", rows == 5, str(rows))
+            dx = await pg.input_value("#csf-dx")
+            check("diagnosis prefilled in the chosen language (Marathi) and editable", "ट्यूमर" in dx or "गाठ" in dx, dx)
+            await pg.fill("#csf-doctor", "Dr Test Doctor"); await pg.fill("#csf-patient", "Sample Patient"); await pg.fill("#csf-side", "Left")
+            await pg.fill("#csf-dx", "संपादित निदान")
+            prev = await pg.locator("#cs-preview").inner_text()
+            check("preview shows typed details and edited diagnosis; 'Dr' not doubled", "Sample Patient" in prev and "संपादित निदान" in prev and "Test Doctor" in prev and "Dr Test" not in prev and "(Left)" in prev)
+            await pg.click('[data-act="consent-signer"][data-value="relatives"]')
+            prev = await pg.locator("#cs-preview").inner_text()
+            check("'Relatives' signing resolves 'मला / आम्हाला' to 'आम्हाला' and drops the patient signature", "मला / आम्हाला" not in prev and "आम्हाला" in prev and await pg.locator(".cs-sign-row").count() == 4)
+            await pg.check('[data-cs-toggle="interpreter"]'); await pg.fill("#csf-iname", "Interp Name")
+            check("interpreter toggle adds the interpreter line and signature", "Interp Name" in await pg.locator("#cs-preview").inner_text() and await pg.locator(".cs-sign-row").count() == 5)
+            await pg.uncheck('[data-cs-toggle="blood"]')
+            check("blood transfusion line can be removed", "रक्त देण्याची गरज" not in await pg.locator("#cs-preview").inner_text())
+            await pg.click('[data-cs-reset="dx"]')
+            check("'Use suggested text' restores the suggested diagnosis", await pg.input_value("#csf-dx") == dx)
             await ctx.grant_permissions(["clipboard-read", "clipboard-write"])
             await pg.click('[data-act="consent-copy"]'); await pg.wait_for_timeout(200)
             clip = await pg.evaluate("navigator.clipboard.readText()")
-            check("Copy text gives the Marathi pattern with [placeholders] and the full risk list",
-                  "शस्त्रक्रियेसाठी संमतीपत्र" in clip and "[पेशंटचे नाव]" in clip and clip.count("\n") > 30)
+            check("Copy text gives the Marathi pattern with the typed details and the full risk list",
+                  "शस्त्रक्रियेसाठी संमतीपत्र" in clip and "Sample Patient" in clip and "Interp Name" in clip and "[डॉक्टरांचे नाव]" not in clip and clip.count("\n") > 30)
+            stored = await pg.evaluate("localStorage.getItem('ins.store.v3') || ''")
+            check("typed names are never written to device storage", "Sample Patient" not in stored and "Test Doctor" not in stored)
             # ---- language remembered ----
             await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks")
             check("chosen language is remembered across procedures", await pg.locator('[data-act="consent-lang"][data-value="mr"][aria-pressed="true"]').count() == 1)
             await pg.reload(); await pg.wait_for_selector(".cs-risks")
             check("chosen language survives a restart", await pg.locator('[data-act="consent-lang"][data-value="mr"][aria-pressed="true"]').count() == 1)
             # ---- collapsible state and checklist ----
-            await pg.goto(U + "#/consent/checklist"); await pg.wait_for_selector(".cs-check-list")
+            await pg.goto(U + "#/consent/checklist"); await pg.wait_for_selector(".cs-bullets")
             check("checklist page lists all sections", await pg.locator(".cs-check").count() == len(D["checklist"]))
             # ---- search ----
             await pg.goto(U + "#/consent"); await pg.wait_for_selector("#consent-search")

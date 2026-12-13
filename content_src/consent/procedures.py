@@ -825,4 +825,39 @@ proc("craniosynostosis", "paediatric", "Craniosynostosis surgery (cranial vault 
       ("skull_deformity", None), ("seizures", None), ("brain_injury", None), ("implant_failure", None), ("resurgery", None), ("death", None)] + GENERAL_TAIL,
      ["clinical"], ["Explain the blood transfusion plan; most children need blood.", "Swelling of the face and eyes for a few days is expected."], ["craniosynostosis", "CVR", "synostosis"])
 
+
+# ======================= v0.15: related variants =======================
+proc("translab", "skullbase", "Translabyrinthine approach for cerebellopontine angle tumour", ["remove_tumour", "reduce_pressure", "diagnosis"],
+     pl("The bone behind the ear, including the hearing and balance organ, is drilled away to reach and remove the tumour; the opening is sealed with fat from the abdomen.",
+        "कान के पीछे की हड्डी, सुनने और संतुलन के अंग सहित, ड्रिल करके हटाई जाती है और गांठ निकाली जाती है; छेद को पेट की चर्बी से बंद किया जाता है।",
+        "कानामागचे हाड, ऐकण्याच्या व तोलाच्या अवयवासह, ड्रिलने काढून गाठ काढली जाते; छिद्र पोटातील चरबीने बंद केले जाते.",
+        "કાનની પાછળનું હાડકું, સાંભળવા અને સંતુલનના અંગ સહિત, ડ્રિલથી કાઢી ગાંઠ કાઢવામાં આવે છે; કાણું પેટની ચરબીથી બંધ કરાય છે."),
+     [("total_hearing_loss", None), ("facial_weakness", None), ("imbalance", None), ("tinnitus", None), ("taste_change", None), ("facial_numbness", None),
+      ("corneal_numbness", None), ("bulbar", None), ("subtotal", None), ("csf_leak", None), ("meningitis", None), ("fat_graft_site", None),
+      ("hydrocephalus", None), ("bleeding", None), ("stroke", None), ("recurrence", None), ("further_treatment", None), ("infection", None),
+      ("wound_dehiscence", None), ("death", None)] + GENERAL_TAIL,
+     ["clinical"], ["Chosen when useful hearing is already poor: confirm the hearing status and that the patient understands hearing on that side will be lost.",
+                    "Compare with the retrosigmoid approach, which can try to preserve hearing."], ["translabyrinthine", "vestibular schwannoma", "acoustic neuroma", "CP angle"])
+
+proc("accf", "spine", "Anterior cervical corpectomy and fusion (ACCF)", ["decompress_neural", "stabilise"],
+     pl("Through a cut in the front of the neck, one or more vertebral bodies and the discs are removed to free the spinal cord, and the gap is filled with a cage or bone graft and fixed with a plate.",
+        "गर्दन के आगे चीरा लगाकर एक या अधिक कशेरुकाएँ और डिस्क निकालकर मेरुरज्जु को मुक्त किया जाता है, और जगह केज या हड्डी से भरकर प्लेट से जोड़ी जाती है।",
+        "मानेच्या पुढील बाजूने छेद घेऊन एक किंवा अधिक मणके व चकत्या काढून मज्जारज्जू मोकळा केला जातो, व जागा केज किंवा हाडाने भरून प्लेटने स्थिर केली जाते.",
+        "ગરદનના આગળના ભાગે ચીરો મૂકી એક કે વધુ મણકા અને ડિસ્ક કાઢી કરોડરજ્જુ મુક્ત કરાય છે, અને જગ્યા કેજ કે હાડકાથી ભરી પ્લેટથી જોડાય છે."),
+     [("dysphagia", None), ("hoarseness", None), ("oesophagus", None), ("carotid", None), ("vertebral_artery", None), ("quadriplegia", None),
+      ("c5_palsy", None), ("nerve_root_arm", None), ("csf_leak", None), ("graft_movement", None), ("nonunion", None), ("implant_failure", None),
+      ("horner", None), ("neck_haematoma_airway", None), ("persistent_pain", None), ("adjacent_disc", None), ("no_improvement", None), ("bleeding", None),
+      ("infection", None), ("wound_dehiscence", None), ("resurgery", None), ("death", None)] + GENERAL_TAIL,
+     ["clinical"], ["Write the levels removed. CSF leak is more likely with ossified posterior longitudinal ligament (OPLL)."], ["ACCF", "corpectomy", "OPLL"])
+
+proc("posterior-cervical-fusion", "spine", "Cervical laminectomy and posterior fusion (lateral mass screws)", ["decompress_neural", "stabilise"],
+     pl("Bone at the back of the neck is removed to relieve pressure on the spinal cord, and the spine is fixed with screws and rods.",
+        "गर्दन के पीछे की हड्डी निकालकर मेरुरज्जु पर दबाव कम किया जाता है और रीढ़ को स्क्रू और रॉड से स्थिर किया जाता है।",
+        "मानेच्या मागील बाजूचे हाड काढून मज्जारज्जूवरील दाब कमी केला जातो व मणका स्क्रू व रॉडने स्थिर केला जातो.",
+        "ગરદનના પાછળના ભાગનું હાડકું કાઢી કરોડરજ્જુ પરનું દબાણ ઘટાડાય છે અને કરોડને સ્ક્રૂ અને રોડથી સ્થિર કરાય છે."),
+     [("c5_palsy", None), ("quadriplegia", None), ("vertebral_artery", None), ("nerve_root_arm", None), ("screw_misplacement", None), ("implant_failure", None),
+      ("nonunion", None), ("axial_neck_pain", None), ("neck_rotation", None), ("csf_leak", None), ("persistent_pain", None), ("no_improvement", None),
+      ("bleeding", None), ("infection", None), ("wound_dehiscence", None), ("resurgery", None), ("death", None)] + GENERAL_TAIL,
+     ["clinical"], ["Write the levels decompressed and fused."], ["lateral mass", "posterior cervical fusion", "laminectomy and fusion"])
+
 NOT_BUILT = []

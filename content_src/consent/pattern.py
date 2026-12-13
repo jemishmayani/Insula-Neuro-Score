@@ -43,6 +43,11 @@ PATTERN = [
          hi="ज़रूरी ऑपरेशन और उसकी आवश्यकता का कारण मुझे / हमें समझाया गया है।",
          mr="आवश्यक असलेली शस्त्रक्रिया आणि तिची गरज मला / आम्हाला स्पष्ट करून सांगितली आहे.",
          gu="જરૂરી ઓપરેશન અને તેની જરૂરિયાતનું કારણ મને / અમને સમજાવવામાં આવ્યું છે."),
+    dict(id="emergency", kind="line", origin="recommended", optional=True, toggle="emergency",
+         en="This is an emergency operation, needed to save life or prevent serious harm.",
+         hi="यह आपातकालीन ऑपरेशन है, जो जीवन बचाने या गंभीर नुकसान रोकने के लिए ज़रूरी है।",
+         mr="ही तातडीची शस्त्रक्रिया आहे, जी जीव वाचवण्यासाठी किंवा गंभीर हानी टाळण्यासाठी आवश्यक आहे.",
+         gu="આ તાત્કાલિક ઓપરેશન છે, જે જીવ બચાવવા અથવા ગંભીર નુકસાન અટકાવવા માટે જરૂરી છે."),
     dict(id="operation", kind="line", origin="draft",
          en="Name of the operation: {operation} ({side})", hi="ऑपरेशन का नाम: {operation} ({side})", mr="शस्त्रक्रियेचे नाव: {operation} ({side})", gu="ઓપરેશનનું નામ: {operation} ({side})"),
     dict(id="plain", kind="line", origin="draft",
@@ -65,12 +70,12 @@ PATTERN = [
          hi="इलाज के अन्य विकल्प, ऑपरेशन न कराने का विकल्प, और ऑपरेशन न कराने पर क्या हो सकता है, यह मुझे / हमें समझाया गया है।",
          mr="उपचारांचे इतर पर्याय, शस्त्रक्रिया न करण्याचा पर्याय आणि शस्त्रक्रिया न केल्यास काय होऊ शकते, हे मला / आम्हाला समजावून सांगितले आहे.",
          gu="સારવારના અન્ય વિકલ્પો, ઓપરેશન ન કરાવવાનો વિકલ્પ અને ઓપરેશન ન કરાવીએ તો શું થઈ શકે, તે મને / અમને સમજાવવામાં આવ્યું છે."),
-    dict(id="extension", kind="line", origin="recommended", why="Consent for one procedure does not cover a different one; state in advance what may be added.",
+    dict(id="extension", kind="line", origin="recommended", toggle="extension", why="Consent for one procedure does not cover a different one; state in advance what may be added.",
          en="If an unexpected finding during the operation makes an additional procedure necessary in the patient's interest, I / we agree that it may be done.",
          hi="ऑपरेशन के दौरान कोई अनपेक्षित स्थिति मिलने पर, मरीज़ के हित में कोई अतिरिक्त प्रक्रिया आवश्यक हो, तो उसे करने के लिए मेरी / हमारी सहमति है।",
          mr="शस्त्रक्रियेदरम्यान अनपेक्षित स्थिती आढळल्यास, पेशंटच्या हितासाठी आवश्यक असलेली अतिरिक्त प्रक्रिया करण्यास माझी / आमची संमती आहे.",
          gu="ઓપરેશન દરમિયાન અણધારી સ્થિતિ જણાય અને દર્દીના હિતમાં વધારાની પ્રક્રિયા જરૂરી હોય, તો તે કરવા માટે મારી / અમારી સંમતિ છે."),
-    dict(id="blood", kind="line", origin="recommended", why="Blood transfusion is common in neurosurgery and needs to be mentioned.",
+    dict(id="blood", kind="line", origin="recommended", toggle="blood", why="Blood transfusion is common in neurosurgery and needs to be mentioned.",
          en="A blood transfusion may be needed during or after the operation, and its risks have been explained to me / us.",
          hi="ऑपरेशन के दौरान या बाद में खून चढ़ाने की ज़रूरत पड़ सकती है, और उसके जोखिम मुझे / हमें समझाए गए हैं।",
          mr="शस्त्रक्रियेदरम्यान किंवा नंतर रक्त देण्याची गरज पडू शकते, व त्याचे धोके मला / आम्हाला समजावून सांगितले आहेत.",
@@ -90,7 +95,7 @@ PATTERN = [
          hi="उपरोक्त सब समझकर इस ऑपरेशन के लिए मेरी / हमारी सहमति है।",
          mr="वरील सर्व समजून घेऊन या शस्त्रक्रियेसाठी माझी / आमची संमती आहे.",
          gu="ઉપરનું બધું સમજીને આ ઓપરેશન માટે મારી / અમારી સંમતિ છે."),
-    dict(id="interpreter", kind="line", origin="draft", optional=True, why="Only when an interpreter was used (one of your drafts records this).",
+    dict(id="interpreter", kind="line", origin="draft", optional=True, toggle="interpreter", why="Only when an interpreter was used (one of your drafts records this).",
          en="This was explained in {language} with the help of {interpreter} ({relation}).",
          hi="यह {language} भाषा में {interpreter} ({relation}) की सहायता से समझाया गया।",
          mr="हे {language} भाषेत {interpreter} ({relation}) यांच्या मदतीने समजावून सांगितले.",
@@ -204,4 +209,12 @@ CHECK_SOURCES = {
     "draft": "Your department's consent drafts",
     "form": "Reference hospital consent form",
     "practice": "Good practice (editorial)",
+}
+
+# "I / We" forms, resolved by who is signing: (combined form, patient signs, relatives sign). Order matters (longest first).
+PRONOUNS = {
+    "en": [["I / We", "I", "We"], ["I / we", "I", "we"], ["me / us", "me", "us"], ["the patient / relatives", "the patient", "the relatives"]],
+    "hi": [["मुझे / हमें", "मुझे", "हमें"], ["मेरी / हमारी", "मेरी", "हमारी"], ["मरीज़ / रिश्तेदारों", "मरीज़", "रिश्तेदारों"]],
+    "mr": [["मला / आम्हाला", "मला", "आम्हाला"], ["माझी / आमची", "माझी", "आमची"], ["पेशंट / नातेवाइकांना", "पेशंटला", "नातेवाइकांना"]],
+    "gu": [["મને / અમને", "મને", "અમને"], ["મારી / અમારી", "મારી", "અમારી"], ["દર્દી / સગાંને", "દર્દીને", "સગાંને"]],
 }

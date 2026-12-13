@@ -13,16 +13,16 @@ Consent tab → sub-specialty → procedure → procedure page:
 5. **Don't forget:** the general checklist (who consents, what to explain, recording, what not to write).
 6. **How to put this on paper:** the complete sentence pattern in the chosen language. It covers the diagnosis statement, need, operation name, simple description, purpose, full risk list, procedure-specific sentences, no-guarantee, alternatives and the result of not operating, extension of consent, blood, anaesthesia, questions answered, consent, interpreter (if used), and the doctor's declaration. It ends with a signature block (patient, two relatives, witness, interpreter, doctor: name, relation, signature, date, time). Placeholders are highlighted. **Copy text** copies the whole pattern.
 
-## Sub-specialties and procedures (65)
+## Sub-specialties and procedures (68)
 
 | Sub-specialty | Procedures |
 |---|---|
 | Neurotrauma | Burr hole evacuation; craniotomy and evacuation of haematoma; decompressive craniectomy with evacuation; elevation of depressed fracture; depressed fracture with skull base reconstruction; ICP monitor; pan-facial fracture fixation; cranioplasty; posterior fixation for spinal fracture |
 | Neuro-oncology | Posterior fossa craniotomy for tumour; craniotomy and resection of intrinsic lesion; brain biopsy |
-| Skull base & pituitary | Skull base tumour excision; transsphenoidal pituitary surgery; endoscopic CSF leak repair; anterior cranial fossa floor repair; retrosigmoid craniotomy for CP angle tumour |
+| Skull base & pituitary | Skull base tumour excision; transsphenoidal pituitary surgery; endoscopic CSF leak repair; anterior cranial fossa floor repair; retrosigmoid craniotomy and translabyrinthine approach for CP angle tumour |
 | Neurovascular | Aneurysm clipping; endovascular coiling; dislodged coil retrieval; AVM excision; diagnostic cerebral angiography (DSA); mechanical thrombectomy; moyamoya EDAS; decompressive craniectomy for malignant MCA infarct |
 | CSF & hydrocephalus | EVD; ventricular shunt; ETV / neuroendoscopy; posterior fossa decompression; syrinx shunt; lumbar drain |
-| Spine | ACDF; cervical laminectomy; laminoplasty; foraminotomy; lumbar discectomy / decompression; lumbar fusion; lumbar revision; lumbar disc replacement; dorsal laminectomy and fixation (spinal tumour); dorsal laminectomy, tumour excision and fixation; craniovertebral junction fixation; vertebroplasty / kyphoplasty |
+| Spine | ACDF; anterior cervical corpectomy (ACCF); cervical laminectomy and posterior fusion; cervical laminectomy; laminoplasty; foraminotomy; lumbar discectomy / decompression; lumbar fusion; lumbar revision; lumbar disc replacement; dorsal laminectomy and fixation (spinal tumour); dorsal laminectomy, tumour excision and fixation; craniovertebral junction fixation; vertebroplasty / kyphoplasty |
 | Functional & pain | DBS; microvascular decompression; percutaneous procedure for trigeminal neuralgia; epilepsy surgery |
 | Peripheral nerve & biopsy | Carpal tunnel release; ulnar nerve decompression; muscle biopsy; nerve biopsy |
 | Critical care procedures | Tracheostomy; lumbar puncture; central line; arterial line; urinary catheterisation; intubation and mechanical ventilation; nasogastric / orogastric tube; intercostal chest drain; therapeutic plasma exchange; blood and blood product transfusion |
@@ -45,6 +45,20 @@ Consent tab → sub-specialty → procedure → procedure page:
 | Skull base tumour | Facial weakness; hearing loss; vision; swallowing / speech; hydrocephalus; meningitis |
 | Posterior fossa decompression | Pseudomeningocele; aseptic meningitis |
 | Moyamoya EDAS | Stroke |
+
+## What the app shows (v0.15)
+
+- No sources are shown in the app. They are kept here for review.
+- Procedures are grouped inside each sub-specialty, so related variants sit together (for example retrosigmoid and translabyrinthine approaches). Each procedure page links to the others in its group.
+- Every complication gives the simple words first and the clinical term in brackets (for example "Low blood sodium (hyponatraemia)" and "Blood clot in the leg veins (deep vein thrombosis, DVT), which can travel to the lungs (pulmonary embolism, PE)"). Hindi, Marathi and Gujarati lines carry the English clinical term in brackets when they do not already have one.
+- **How to put this on paper** has a fill-in form:
+  - doctor's name, patient's name and side / level;
+  - diagnosis in simple words (prefilled per procedure in the chosen language, editable, with "Use suggested text");
+  - the operation in simple words (prefilled, editable);
+  - who is signing (patient, relatives or both: this also changes "I / We" to the right form in each language);
+  - checkboxes for emergency, interpreter (language, name, relation), witness, blood transfusion and additional procedure.
+
+  A live preview updates as you type, and **Copy text** copies the filled-in consent. Typed details stay in memory only and are never written to device storage.
 
 ## Sources
 

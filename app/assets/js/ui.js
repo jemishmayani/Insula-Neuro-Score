@@ -200,7 +200,7 @@
       (o.count != null ? '<span class="cl-count" aria-label="' + o.count + " item" + (o.count === 1 ? "" : "s") + '">' + o.count + "</span>" : "") +
       (o.flag ? '<span class="cl-flag">' + icon("warning") + esc(o.flag) + "</span>" : "") +
       icon("chevron", "cl-chev") + "</button></h3>" +
-      '<div class="cl-body" id="' + id + '"><div class="cl-inner">' + o.body + "</div></div></section>";
+      '<div class="cl-body" id="' + id + '"><div class="cl-inner"><div class="cl-pad">' + o.body + "</div></div></div></section>";
   }
   function toggleCollapsible(btn) {
     var sec = btn.closest(".collapsible"), open = !sec.classList.contains("is-open");
