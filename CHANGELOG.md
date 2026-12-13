@@ -3,6 +3,14 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.20.1] - 2026-12-14
+### Added
+- **Case-note sites:** scores graded one side at a time show a "Record for" grid under the result. MRC power shows left/right upper and lower limb. Reflexes, clonus and spasticity show side by reflex, joint or muscle. House–Brackmann and plantar response show left and right. Tap a site and save: the note is labelled for you, with no typing. Saved sites are ticked and show their grade; the others are marked "not saved". Nothing is required, so you record only what you examined. An extra label (e.g. "deltoid", "Day 2") is optional.
+- **Refusal / LAMA:** a "Staff witness present" tick box. Untick it to leave out the witness signature block.
+
+### Fixed
+- **"More risks to add" would not close:** a panel inside an open section stayed open whatever you tapped. Each panel now opens and closes on its own.
+
 ## [0.20.0] - 2026-12-14
 ### Added
 - **56 new consent procedures** (124 in all), each with purpose, the operation in simple words, complications and a suggested diagnosis in English, Hindi, Marathi and Gujarati, points for the resident, and the usual risks of refusing it:

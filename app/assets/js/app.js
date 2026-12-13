@@ -82,7 +82,8 @@
     var label = (o.label || "").trim(), key = sc.id + "|" + label.toLowerCase();
     var line = label ? caseLine(sc, r).replace(sc.abbreviation, sc.abbreviation + " (" + label + ")") : caseLine(sc, r);
     if (label && line.indexOf("(" + label + ")") < 0) line = sc.abbreviation + " (" + label + "): " + line;
-    var i = CASE.map(function (x) { return x.key; }).indexOf(key), entry = { key: key, id: sc.id, abbr: sc.abbreviation + (label ? " · " + label : ""), line: line, details: o.details || [], at: Date.now() };
+    var i = CASE.map(function (x) { return x.key; }).indexOf(key), entry = { key: key, id: sc.id, abbr: sc.abbreviation + (label ? " · " + label : ""), line: line, details: o.details || [], at: Date.now(),
+      site: o.site || "", value: String(r.display == null ? "" : r.display).replace(/\s*\([^)]*\)\s*$/, "") };
     if (i >= 0) CASE[i] = entry; else CASE.push(entry);
     return i >= 0 ? "updated" : "added";
   }
@@ -478,6 +479,7 @@
         var answers = SESSION_ANSWERS[id] || (SESSION_ANSWERS[id] = window.InsulaEngine.engine.initialAnswers(sc));
         var recorded = false;
         window.Calculator.mount(host, sc, answers, { links: scoreLinks("calculate"), toast: toast, guideHref: "#/guide/s/" + id,
+          caseSaved: function (sid) { return CASE.filter(function (x) { return x.id === sid && x.site; }).map(function (x) { return { label: x.site, value: x.value }; }); },
           onCase: function (scoreDoc, res, o) {
             var how = caseAdd(scoreDoc, res, o);
             toast(scoreDoc.abbreviation + (o && o.label ? " (" + o.label + ")" : "") + (how === "updated" ? " updated in" : " added to") + " case notes (" + CASE.length + ")", { label: "Open", run: function () { navigate("#/notes"); } });
@@ -618,7 +620,7 @@
       UI.Section({ id: "s-data", title: "Data on this device", body: '<div class="btn-row">' +
         UI.SecondaryButton({ label: "Reset all settings", icon: "reset", act: "reset-all" }) + "</div>" +
         (Store.storageAvailable() ? "" : '<div style="margin-top:var(--space-3)">' + UI.WarningBanner({ title: "Settings cannot be saved", message: "Device storage is unavailable. Changes will last only until the app closes." }) + "</div>") }) +
-      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.20.0 (87 scores &amp; grades · consent guide for 124 procedures)</p>' +
+      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.20.1 (87 scores &amp; grades · consent guide for 124 procedures)</p>' +
         '<p class="lede">A clinical calculation tool and reference guide. It does not diagnose and does not make treatment decisions. Works fully offline; preferences are stored only on this device. No patient data is collected or stored.</p>' +
         UI.SecondaryButton({ label: "Design system", icon: "eye", href: "#/settings/gallery", block: true }) + "</div>" });
     // Settings are grouped into pages: the index lists them; each page shows its own sections.

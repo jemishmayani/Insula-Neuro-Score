@@ -107,7 +107,43 @@
     var last = d.split(" ").pop();
     return last.length <= 6 && /[0-9IVX+\-]/.test(last) ? last : "–";
   }
-  function resultHTML(score, r, links, guideHref, withCase) {
+  /* Case-note sites for scores graded one side (and limb, reflex or joint) at a time. Built from the score's own
+     "side" detail input and, when present, its reflex / joint / muscle input; MRC power gets upper and lower limb.
+     Nothing here changes a result: it only labels the line saved to case notes. */
+  var VIRTUAL_SITES = { mrc: [{ value: "upper limb", label: "Upper limb" }, { value: "lower limb", label: "Lower limb" }] };
+  function sitePlan(score) {
+    var side = score.inputDefinitions.filter(function (d) { return d.id === "side" && d.type === "single"; })[0];
+    if (!side) return null;
+    var siteDef = score.inputDefinitions.filter(function (d) { return d.detail && d.type === "single" && ["reflex", "site", "muscle"].indexOf(d.id) >= 0; })[0];
+    var sites = siteDef ? siteDef.options.filter(function (o) { return o.value !== "other"; }) : (VIRTUAL_SITES[score.id] || [null]);
+    var targets = [];
+    sites.forEach(function (st) { side.options.forEach(function (sd) {
+      var lab = sd.label + (st ? " " + String(st.label).toLowerCase() : "");
+      targets.push({ side: sd.value, site: st ? st.value : null, label: lab, key: lab.toLowerCase() });
+    }); });
+    return { sideId: side.id, siteId: siteDef ? siteDef.id : null, virtual: !siteDef && !!VIRTUAL_SITES[score.id], sides: side.options.length, targets: targets };
+  }
+  function siteHTML(plan, cur, saved) {
+    if (!plan) return "";
+    var savedBy = {}; (saved || []).forEach(function (x) { savedBy[String(x.label || "").toLowerCase()] = x; });
+    var done = plan.targets.filter(function (t) { return savedBy[t.key]; }).length;
+    return '<div class="case-sites"><span class="case-sites-l" id="case-sites-l">Record for</span>' +
+      '<div class="case-site-grid" role="group" aria-labelledby="case-sites-l" style="--cols:' + plan.sides + '">' + plan.targets.map(function (t) {
+        var on = cur && t.side === cur.side && (t.site == null || t.site === cur.site), sv = savedBy[t.key];
+        return '<button type="button" class="case-site' + (on ? " is-on" : "") + (sv ? " is-saved" : "") + '" data-act="case-site" data-side="' + esc(t.side) + '" data-site="' + esc(t.site == null ? "" : t.site) + '" aria-pressed="' + !!on + '">' +
+          '<span class="case-site-mark" aria-hidden="true">' + (sv ? UI.icon("success") : "") + '</span><span class="case-site-t">' + esc(t.label) + "</span>" +
+          (sv ? '<span class="case-site-v">' + esc(sv.value || "saved") + "</span>" : '<span class="case-site-v is-empty">not saved</span>') + "</button>";
+      }).join("") + "</div>" +
+      '<p class="field-help case-sites-help">' + done + " of " + plan.targets.length + " saved. Record only what you examined; the rest can stay empty.</p></div>";
+  }
+  function siteTarget(plan, answers, virtualSite) {
+    if (!plan || answers[plan.sideId] == null || typeof answers[plan.sideId] === "object") return null;
+    var site = plan.siteId ? answers[plan.siteId] : plan.virtual ? virtualSite : null;
+    if ((plan.siteId || plan.virtual) && (site == null || site === "other")) return { side: answers[plan.sideId], site: null, partial: true };
+    return plan.targets.filter(function (t) { return t.side === answers[plan.sideId] && t.site === (site == null ? null : site); })[0] || null;
+  }
+
+  function resultHTML(score, r, links, guideHref, withCase, caseUI) {
     var tone = r.state.tone, pres = r.presentation || {};
     var meter = r.bands ? UI.ScaleMeter({ min: r.range.min, max: r.range.max, value: r.status === "complete" ? r.total : null, bands: r.bands, label: score.abbreviation }) : "";
     var h = UI.ResultCard({ tone: tone, label: stateLabel(r), value: r.display, typeLabel: pres.typeLabel,
@@ -140,11 +176,12 @@
     if (r.related.length) h += '<div class="result-block" data-block="related"><h3 class="result-h">Related scores</h3><div class="chip-row">' + r.related.map(function (x) {
       var l = links(x.id); return l ? '<a class="chip" href="' + l.href + '" data-nav>' + esc(l.label) + ' <span class="n">' + esc(x.relation) + "</span></a>" : ""; }).join("") + "</div></div>";
     var canShare = r.status === "complete" || r.status === "not-interpretable";
-    if (withCase) h += '<div class="result-block case-add"><div class="case-add-fields"><div class="cs-field"><label for="case-label">Label for case notes (optional)</label>' +
-      '<input type="text" id="case-label" autocomplete="off" maxlength="60" placeholder="e.g. Right upper limb, Day 2, post-op"></div>' +
+    var cu = caseUI || {};
+    if (withCase) h += '<div class="result-block case-add">' + (cu.html || "") + '<div class="case-add-fields"><div class="cs-field"><label for="case-label">' + (cu.html ? "Extra label (optional)" : "Label for case notes (optional)") + '</label>' +
+      '<input type="text" id="case-label" autocomplete="off" maxlength="60" placeholder="' + (cu.html ? "e.g. deltoid, Day 2, post-op" : "e.g. Right upper limb, Day 2, post-op") + '"></div>' +
       '<label class="cs-check-row"><input type="checkbox" id="case-detail"><span>Include each item in the note</span></label></div>' +
-      '<p class="field-help">Each label is kept as its own line, so the same score can be added for each limb, side or time.</p>' +
-      UI.PrimaryButton({ label: "Add to case notes", icon: "notes", act: "calc-case", disabled: !canShare, block: true }) + "</div>";
+      (cu.html ? "" : '<p class="field-help">Each label is kept as its own line, so the same score can be added for each limb, side or time.</p>') +
+      UI.PrimaryButton({ label: cu.target ? (cu.saved ? "Update: " : "Save: ") + cu.target : "Add to case notes", icon: "notes", act: "calc-case", disabled: !canShare, block: true }) + "</div>";
     h += '<div class="result-block btn-row">' + (guideHref ? UI.SecondaryButton({ label: "Guide", icon: "guide", href: guideHref, replace: true, data: { role: "open-guide" } }) : "") +
       UI.SecondaryButton({ label: "Reset", icon: "reset", act: "calc-reset" }) +
       UI.SecondaryButton({ label: "Copy result", icon: "copy", act: "calc-copy", disabled: !canShare }) +
@@ -180,11 +217,23 @@
       '<button type="button" class="result-bar" data-act="calc-jump" aria-label="Jump to result"></button>';
 
     var last = null, lastSig = null, barHidden = false;
+    var plan = opts.onCase ? sitePlan(score) : null, virtualSite = null;
+    function caseUI() {
+      if (!plan) return null;
+      var saved = opts.caseSaved ? opts.caseSaved(score.id) : [], t = siteTarget(plan, answers, virtualSite);
+      var sv = t && !t.partial && saved.some(function (x) { return String(x.label || "").toLowerCase() === t.key; });
+      return { html: siteHTML(plan, t, saved), target: t && !t.partial ? t.label : "", saved: sv, key: JSON.stringify([saved, t, virtualSite]) };
+    }
     function update(changedId) {
       var r = Engine.calculate(score, answers); last = r;
       // Avoid unnecessary DOM work: rebuild the result panel only when the result actually changed.
-      var sig = JSON.stringify([r.status, r.display, r.formula, r.state, r.warnings, r.insights, r.limitations, r.breakdown]);
-      if (sig !== lastSig) { document.getElementById("result").innerHTML = resultHTML(score, r, links, opts.guideHref, !!opts.onCase); lastSig = sig; }
+      var cui = caseUI();
+      var sig = JSON.stringify([r.status, r.display, r.formula, r.state, r.warnings, r.insights, r.limitations, r.breakdown, cui && cui.key]);
+      if (sig !== lastSig) {
+        var keep = document.getElementById("case-label"), kept = keep ? keep.value : "";
+        document.getElementById("result").innerHTML = resultHTML(score, r, links, opts.guideHref, !!opts.onCase, cui); lastSig = sig;
+        var nl = document.getElementById("case-label"); if (nl && kept) nl.value = kept;
+      }
       // per-field errors & warning highlights
       score.inputDefinitions.forEach(function (d) {
         var f = el.querySelector('[data-field="' + d.id + '"]'); if (!f) return;
@@ -263,6 +312,14 @@
     });
     el.addEventListener("click", function (ev) {
       var b = ev.target.closest("button"); if (!b) return;
+      if (b.getAttribute("data-act") === "case-site" && plan) {
+        setAnswer(plan.sideId, b.getAttribute("data-side")); rerenderField(plan.sideId);
+        var st = b.getAttribute("data-site") || null;
+        if (plan.siteId) { setAnswer(plan.siteId, st == null ? undefined : st); rerenderField(plan.siteId); } else virtualSite = st;
+        opts.typing = false; update(plan.sideId);
+        var nb = document.querySelector('.case-site[aria-pressed="true"]'); if (nb) nb.focus({ preventScroll: true });
+        return;
+      }
       if (b.hasAttribute("data-step")) {
         var id = b.getAttribute("data-input"), d = def(id), inp = el.querySelector("#" + fieldId(d)), cur = Number(inp.value);
         var next = inp.value === "" || isNaN(cur) ? (Number(b.getAttribute("data-step")) > 0 ? d.min : d.max) : Math.round(cur) + Number(b.getAttribute("data-step"));
@@ -280,8 +337,11 @@
       else if (act === "calc-case" && last && opts.onCase) {
         var lab = el.querySelector("#case-label"), det = el.querySelector("#case-detail");
         var lines = shareText(score, last).split("\n"), items = lines.slice(1, -1).filter(function (l) { return l.indexOf("Note: ") !== 0; });
-        opts.onCase(score, last, { label: lab ? lab.value.trim() : "", details: det && det.checked ? items : [] });
+        var tg = siteTarget(plan, answers, virtualSite), extra = lab ? lab.value.trim() : "";
+        var site = tg && !tg.partial ? tg.label : "";
+        opts.onCase(score, last, { label: site ? site + (extra ? ", " + extra : "") : extra, site: site, details: det && det.checked ? items : [] });
         if (lab) lab.value = "";
+        if (plan) { lastSig = null; update(); }
       }
       else if (act === "calc-jump") { var res = document.getElementById("result"); res.scrollIntoView({ block: "start" }); res.focus({ preventScroll: true }); }
     });

@@ -173,7 +173,7 @@
     var rf = DATA.refusal || { risks: [], warn: [] }, st = prefs();
     return (FORMS[p.id] = { doctor: st.defaultDoctor || "", hospital: st.defaultHospital || "", docMode: (st.savedDoctors || []).length ? "list" : "type", hospMode: (st.savedHospitals || []).length ? "list" : "type", patient: "", pprefix: "", side: "", signer: "both", nrel: 2, interpreter: false, ilang: "", iname: "", irel: "",
       witness: true, blood: true, extension: true, emergency: !!p.emergency, dx: {}, plain: {},
-      rfMode: "refuse", rfUrgent: true, rfDecider: "patient", rfDname: "", rfDrel: "", rfAlt: "", rfOther: "", rfReason: "",
+      rfMode: "refuse", rfUrgent: true, rfWitness: true, rfDecider: "patient", rfDname: "", rfDrel: "", rfAlt: "", rfOther: "", rfReason: "",
       rfRisks: rfRiskDefaults(p), rfWarn: defaultsFor(rf.warn, p.specialty) });
   }
   function dxDefault(p, lc) { return p.diagnosis ? (p.diagnosis[lc] || p.diagnosis.en) : ""; }
@@ -223,7 +223,7 @@
         for (var k = 0; k < n; k++) rows.push({ r: r, label: (r[lc] || r.en) + (n > 1 ? " " + (k + 1) : "") });
         return;
       }
-      if (r.id === "witness") { if (refusal || f.witness) rows.push({ r: r, label: refusal ? (DATA.refusal.witness[lc] || DATA.refusal.witness.en) : (r[lc] || r.en) }); return; }
+      if (r.id === "witness") { if (refusal ? f.rfWitness !== false : f.witness) rows.push({ r: r, label: refusal ? (DATA.refusal.witness[lc] || DATA.refusal.witness.en) : (r[lc] || r.en) }); return; }
       if (r.id === "interpreter" && !f.interpreter) return;
       rows.push({ r: r, label: r[lc] || r.en });
     });
@@ -461,7 +461,7 @@
       '<p class="cs-field-hint">Before recording who decided, check and note the patient\'s level of consciousness (GCS) and pupils.</p>' +
       '<div class="cs-field"><span class="cs-field-l">Warning signs to come back for</span><div class="cs-checks">' + warn + "</div></div>" +
       input("rf-reason", "Reason given (optional)", f.rfReason, { key: "rfReason", lang: lc }) +
-      signerFields(f, "-rf") + '<div class="cs-checks">' + interpFields(f, "-rf") + "</div>" +
+      signerFields(f, "-rf") + '<div class="cs-checks">' + check("rfWitness", "Staff witness present (adds a witness signature block)", f.rfWitness !== false) + interpFields(f, "-rf") + "</div>" +
       '<p class="cs-field-hint">If someone declines to sign, write "Refused to sign" with the time, and have a member of staff witness it. Inform your senior, and follow your hospital\'s policy (including MLC or police intimation where it applies).</p>' +
       "</div>";
     return form_ + '<h3 class="sub-h">Preview</h3><div class="rf-paper" id="rf-preview">' + previewHTML(p, lc, "refusal") + "</div>" + outputButtons(p, "refusal");
