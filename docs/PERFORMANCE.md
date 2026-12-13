@@ -2,10 +2,10 @@
 
 | Measure | Median | Worst | Budget |
 |---|---|---|---|
-| cold start (Home ready) | 348 ms | 363 ms | 2500 ms |
-| tab navigation | 19 ms | 20 ms | 200 ms |
-| search keystroke | 7 ms | 8 ms | 60 ms |
-| calculation update | 24 ms | 25 ms | 50 ms |
-| Guide open (first) | 92 ms | 96 ms | 900 ms |
-| Guide open (repeat) | 59 ms | 60 ms | 350 ms |
-| Home render | 12 ms | 17 ms | 200 ms |
+| cold start (Home ready) | 336 ms | 348 ms | 2500 ms |
+| tab navigation | 22 ms | 25 ms | 200 ms |
+| search keystroke | 8 ms | 9 ms | 60 ms |
+| calculation update | 21 ms | 23 ms | 50 ms |
+| Guide open (first) | 101 ms | 102 ms | 900 ms |
+| Guide open (repeat) | 71 ms | 76 ms | 350 ms |
+| Home render | 17 ms | 23 ms | 200 ms |

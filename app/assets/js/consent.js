@@ -385,7 +385,7 @@
   }
   function namesFields(f, sfx) {
     return '<div class="cs-names" data-sfx="' + sfx + '">' +
-      pickOrType(f, sfx, { key: "hospital", mode: "hospMode", list: "savedHospitals", label: "Hospital (for the printed sheet)", placeholder: "Hospital name" }) +
+      pickOrType(f, sfx, { key: "hospital", mode: "hospMode", list: "savedHospitals", label: "Hospital", placeholder: "Hospital name" }) +
       '<div class="cs-form-grid">' + pickOrType(f, sfx, { key: "doctor", mode: "docMode", list: "savedDoctors", label: "Doctor's name", pre: '<span class="cs-pre" aria-hidden="true">' + esc(docPrefix("en")) + "</span>" }) +
       prefixed("patient" + sfx, "patient", "Patient's name", '<select class="cs-pre-sel" data-cs-field="pprefix" aria-label="Patient title"><option value="">Title</option>' +
         ((DATA.prefixes || {}).patient || []).map(function (o) { return '<option value="' + esc(o.id) + '"' + (f.pprefix === o.id ? " selected" : "") + ">" + esc(o.en) + "</option>"; }).join("") + "</select>", f.patient) + "</div></div>";

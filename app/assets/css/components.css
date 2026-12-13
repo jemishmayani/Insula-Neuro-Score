@@ -728,7 +728,7 @@ ol.cs-risks { list-style: none; padding-left: 0; }
 .cs-field-top label { margin: 0; }
 .cs-mode { flex: none; }
 .cs-mode > button { min-height: 44px; padding: 0 var(--space-4); font-size: var(--text-sm); flex: none; }
-.cs-field select { width: 100%; min-height: 48px; padding: 0 var(--space-3); font: inherit; color: var(--color-text); background: var(--color-surface); border: var(--border-width) solid var(--color-border-strong); border-radius: var(--radius-md); }
+.cs-field select:not(.cs-pre-sel) { width: 100%; min-height: 48px; padding: 0 var(--space-3); font: inherit; color: var(--color-text); background: var(--color-surface); border: var(--border-width) solid var(--color-border-strong); border-radius: var(--radius-md); }
 .cs-prefixed select:not(.cs-pre-sel) { border: 0; border-radius: 0; flex: 1; min-width: 0; }
 
 /* ================= v0.18: one sliding toggle style for every segmented control ================= */
@@ -755,3 +755,44 @@ ol.cs-risks { list-style: none; padding-left: 0; }
   border: var(--border-width) solid var(--color-border-strong); border-radius: var(--radius-md); }
 .case-add .field-help { margin: 0; }
 .case-free { min-height: 88px; resize: vertical; line-height: 1.5; }
+
+/* ================= v0.18: layout fixes, paper preview, sliding navigation ================= */
+.cs-names { display: grid; gap: var(--space-4); }
+.cs-names .cs-form-grid { gap: var(--space-4); }
+.cs-field-top label, .cs-field-top .cs-field-l { flex: 1 1 8rem; }
+.cs-prefixed .cs-pre-sel { flex: none; width: auto; max-width: 42%; }
+.cs-prefixed input[type="text"] { flex: 1; min-width: 6rem; }
+.cs-names select:focus-visible, .cs-field input:focus-visible { outline-offset: 2px; }
+/* The previews look like a sheet of paper, not part of the app */
+.cs-paper, .rf-paper { position: relative; background: var(--paper-bg); color: var(--paper-ink); border: var(--border-width) solid var(--paper-edge); border-radius: 6px;
+  border-top: 4px solid var(--paper-accent); box-shadow: 0 1px 0 var(--paper-edge), 0 12px 28px var(--color-shadow); padding: var(--space-5) var(--space-5) var(--space-6);
+  font-family: var(--font-family); }
+.cs-paper .cs-p-title, .rf-paper .cs-p-title { color: var(--paper-ink); }
+.cs-paper .cs-ph, .rf-paper .cs-ph { background: var(--paper-mark); color: var(--paper-ink); }
+.cs-paper .cs-filled, .rf-paper .cs-filled { color: var(--paper-ink); text-decoration-color: var(--paper-accent); }
+.cs-paper .cs-sign-f, .rf-paper .cs-sign-f { color: var(--paper-soft); }
+.cs-paper .cs-sign-f i, .rf-paper .cs-sign-f i { border-bottom-color: var(--paper-soft); }
+.cs-paper .cs-sign-f .cs-filled, .rf-paper .cs-sign-f .cs-filled { color: var(--paper-ink); }
+@media print { :root, :root[data-theme="dark"] { color-scheme: light !important; background: var(--print-paper) !important; } }
+/* Bottom navigation: the gold pill slides between tabs */
+.bottomnav { isolation: isolate; }
+.bottomnav::before { content: ""; position: absolute; z-index: -1; left: 0; top: 0; width: var(--seg-w, 0); height: var(--seg-h, 0); border-radius: var(--radius-pill);
+  background: var(--color-accent); transform: translate(var(--seg-x, 0), var(--seg-y, 0)); opacity: 0;
+  transition: transform 320ms var(--motion-ease), width 320ms var(--motion-ease), height 320ms var(--motion-ease); }
+.bottomnav.has-thumb::before { opacity: 1; }
+.bottomnav.no-anim::before { transition: none; }
+.bottomnav.is-sliding a[aria-current="page"] { background: transparent; }
+@media (min-width: 840px), (orientation: landscape) and (min-width: 560px) and (max-height: 560px) { .bottomnav::before { border-radius: var(--radius-lg); } }
+
+/* Header image cropper */
+.crop-modal { position: fixed; inset: 0; z-index: 80; display: grid; place-items: center; padding: var(--space-4); background: var(--color-scrim); }
+.crop-card { width: min(100%, 40rem); max-height: 100%; overflow: auto; display: grid; gap: var(--space-3); padding: var(--space-4); border-radius: var(--radius-xl); background: var(--color-surface); border: var(--border-width) solid var(--color-border); box-shadow: 0 20px 50px var(--color-shadow); }
+.crop-card h2 { margin: 0; font-family: var(--font-display); font-size: var(--text-xl); font-weight: var(--weight-semibold); }
+.crop-card p { margin: 0; font-size: var(--text-sm); color: var(--color-text-muted); }
+.crop-stage { position: relative; touch-action: none; user-select: none; -webkit-user-select: none; background: var(--print-paper); border-radius: var(--radius-md); overflow: hidden; }
+.crop-stage img { display: block; width: 100%; height: auto; pointer-events: none; }
+.crop-shade { position: absolute; inset: 0; pointer-events: none; }
+.crop-box { position: absolute; border: 2px solid var(--color-accent); box-shadow: 0 0 0 9999px var(--color-scrim); cursor: move; }
+.crop-h { position: absolute; width: 28px; height: 28px; margin: -14px; border-radius: 50%; background: var(--color-accent); border: 3px solid var(--color-surface); }
+.crop-h.tl { left: 0; top: 0; cursor: nwse-resize; } .crop-h.tr { right: 0; top: 0; margin-right: -14px; cursor: nesw-resize; }
+.crop-h.bl { left: 0; bottom: 0; margin-bottom: -14px; cursor: nesw-resize; } .crop-h.br { right: 0; bottom: 0; margin: 0 -14px -14px 0; cursor: nwse-resize; }

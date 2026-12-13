@@ -99,7 +99,7 @@ async def main():
             check("clear offers Undo", await pg.locator(".toast .toast-action").inner_text() == "Undo")
             await pg.click(".toast .toast-action")
             check("Undo restores recent calculators", [r["id"] for r in (await store(pg))["recentCalc"]] == ["gcs", "mrs", "sins"] and await pg.locator("#home-recentCalc .home-row").count() == 3)
-            await go(pg, "#/settings", "#s-history")
+            await go(pg, "#/settings/data", "#s-history")
             hist = await pg.locator("#s-history").inner_text()
             check("Settings History shows counts", "3 items" in hist and "10 items" in hist, hist[:120])
             await pg.click("#s-history button:has-text('Clear all history')")
@@ -111,7 +111,7 @@ async def main():
             for sid in ["gcs", "nihss", "wfns", "sins"]:
                 await go(pg, f"#/calculate/s/{sid}", "[data-act=toggle-priority]"); await pg.click("[data-act=toggle-priority]")
             check("promote score to Home from its screen", (await store(pg))["priorityScores"] == ["gcs", "nihss", "wfns", "sins"])
-            await go(pg, "#/settings", "#s-home")
+            await go(pg, "#/settings/home", "#s-home")
             idx = await pg.evaluate("[...document.querySelectorAll('#s-home .reorder-row .label')].map(e=>e.textContent).indexOf('Priority scores')")
             if idx > 0: await pg.click(f"#s-home [data-act=move][data-index='{idx}'][data-delta='-1']")
             await go(pg, "#/home")
@@ -132,7 +132,7 @@ async def main():
             check("Undo restores removed priority score in place", (await store(pg))["priorityScores"] == ["gcs", "nihss", "sins", "wfns"])
             await pg.click("#home-priorityScores [data-act=home-edit]")
             check("Done exits edit mode", await pg.locator("#home-priorityScores .home-row.is-editing").count() == 0)
-            await go(pg, "#/settings", "#s-priority")
+            await go(pg, "#/settings/home", "#s-priority")
             await pg.click("#s-priority [data-act=remove][data-id=wfns]")
             check("remove from priority in Settings", (await store(pg))["priorityScores"] == ["gcs", "nihss", "sins"])
 
@@ -157,7 +157,7 @@ async def main():
             check("hidden category's scores remain searchable", await pg.locator("#search-results .home-row:has-text('SINS')").count() == 1)
             await go(pg, "#/calculate/c/spine", "[data-act=hide-group]"); await pg.click("[data-act=hide-group]")
             check("show category again", "spine" not in (await store(pg))["hiddenGroups"])
-            await go(pg, "#/settings", "#s-groups")
+            await go(pg, "#/settings/groups", "#s-groups")
             await pg.click("#s-groups [data-act=move][data-key=groupOrder][data-index='4'][data-delta='-1']")   # Stroke above Consciousness
             await go(pg, "#/calculate", ".category-card")
             names = await pg.locator("#cats .category-card .name").all_inner_texts()
@@ -165,7 +165,7 @@ async def main():
 
             # ---------- 6. startup screen remembered ----------
             for choice, h in [("calculate", "#/calculate"), ("guide", "#/guide"), ("home", "#/home")]:
-                await go(pg, "#/settings", "#s-startup"); await pg.click(f"[data-act=set-pref][data-key=startup][data-value={choice}]")
+                await go(pg, "#/settings/home", "#s-startup"); await pg.click(f"[data-act=set-pref][data-key=startup][data-value={choice}]")
                 await pg.goto(U); await pg.reload(); await pg.wait_for_selector(".bottomnav"); await pg.wait_for_timeout(150)
                 check(f"startup = {choice} remembered across restart", await pg.evaluate("location.hash") == h)
 

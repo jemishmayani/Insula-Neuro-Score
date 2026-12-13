@@ -54,6 +54,10 @@
   --print-ink: #000000; --print-paper: #FFFFFF; --print-soft: #444444; --print-rule: #999999; --print-dash: #555555; --print-fill: #EEF1F4; --print-na: #F3F3F3;
   --print-accent: #123C69; --print-gold: #F2C14E; --print-gold-dark: #B8860B; --print-tint: #F4F7FB; --print-tint-warm: #FDF8EC; --print-line: #C9D3DF;
 
+  /* ---- Paper previews (same in both themes, so they read as a sheet of paper) ---- */
+  --paper-bg: #FFFDF7; --paper-ink: #1F2A37; --paper-soft: #5A6473; --paper-edge: #E7DFC9; --paper-rule: rgba(18, 60, 105, 0.07); --paper-margin: rgba(214, 69, 65, 0.28);
+  --paper-mark: #FCEFC7; --paper-accent: #123C69;
+
   /* ---- Motion ---- */
   --motion-fast: 140ms;
   --motion-med: 260ms;

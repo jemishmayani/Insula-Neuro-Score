@@ -70,8 +70,10 @@ async def journey(b, name, vp, storage_dir):
     await pg.goto(U + "#/home"); await pg.wait_for_selector(".home-tiles")
     await shot("05_home_fav")
     # 11 Change theme + startup screen
-    await pg.click(".appbar a[aria-label=Settings]"); await pg.wait_for_selector(".segmented")
+    await pg.click(".appbar a[aria-label=Settings]"); await pg.wait_for_selector(".settings-index")
+    await pg.click('.settings-index a[href="#/settings/appearance"]'); await pg.wait_for_selector(".segmented")
     await pg.click("[data-act=set-pref][data-key=theme][data-value=dark]")
+    await pg.goto(U + "#/settings/home"); await pg.wait_for_selector(".segmented")
     await pg.click("[data-act=set-pref][data-key=startup][data-value=guide]")
     check(f"{name}: dark theme applied immediately", await pg.evaluate("document.documentElement.dataset.theme") == "dark")
     state = await ctx.storage_state(); await ctx.close()

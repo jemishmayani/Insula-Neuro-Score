@@ -129,7 +129,7 @@ async def main():
             # ---- privacy and startup ----
             blob = json.dumps(D, ensure_ascii=False)
             check("no patient or doctor names from the drafts in the shipped content", not any(n.lower() in blob.lower() for n in NAMES))
-            await pg.goto(U + "#/settings"); await pg.click('[data-act="set-pref"][data-key="startup"][data-value="consent"]')
+            await pg.goto(U + "#/settings/home"); await pg.click('[data-act="set-pref"][data-key="startup"][data-value="consent"]')
             await pg.goto(U); await pg.wait_for_selector("#specialties")
             check("Consent can be the startup screen", await h() == "#/consent")
             store = await pg.evaluate("JSON.parse(localStorage.getItem('ins.store.v3'))")
@@ -216,7 +216,7 @@ async def main():
             shown = await pg.locator(".cs-risks").first.locator(".cs-dot").evaluate_all("els => els.map(e => e.getAttribute('aria-label'))")
             order_ix = [["Common", "Uncommon", "Rare", "Frequency not stated"].index(x) for x in shown]
             check("complications listed most common first (common → uncommon → rare)", order_ix == sorted(order_ix) and len(set(order_ix)) > 1, str(shown))
-            await pg.goto(U + "#/settings"); await pg.wait_for_selector("#add-savedHospitals")
+            await pg.goto(U + "#/settings/consent"); await pg.wait_for_selector("#add-savedHospitals")
             await pg.fill("#add-savedHospitals", "Insula Test Hospital"); await pg.click('[data-act="names-add"][data-key="savedHospitals"]')
             await pg.fill("#add-savedDoctors", "Dr. Saved One"); await pg.click('[data-act="names-add"][data-key="savedDoctors"]')
             await pg.fill("#add-savedDoctors", "Saved Two"); await pg.click('[data-act="names-add"][data-key="savedDoctors"]')
@@ -245,8 +245,10 @@ async def main():
             # hospital letterhead from Settings
             png = base64.b64decode("iVBORw0KGgoAAAANSUhEUgAAAAgAAAACCAIAAADq9gq6AAAAFklEQVR4nGNgYPjPwMDAxMDAwMDAAAAZNAEBpLn9dwAAAABJRU5ErkJggg==")
             hp = os.path.join(SHOTS, "header.png"); open(hp, "wb").write(png)
-            await pg.goto(U + "#/settings"); await pg.wait_for_selector('input[data-header="Insula Test Hospital"]')
-            await pg.set_input_files('input[data-header="Insula Test Hospital"]', hp); await pg.wait_for_selector("img.hdr-thumb")
+            await pg.goto(U + "#/settings/consent"); await pg.wait_for_selector('input[data-header="Insula Test Hospital"]')
+            await pg.set_input_files('input[data-header="Insula Test Hospital"]', hp); await pg.wait_for_selector(".crop-modal .crop-box")
+            check("choosing a header opens a cropper", await pg.locator('.crop-modal [data-act="crop-save"]').count() == 1)
+            await pg.click('.crop-modal [data-act="crop-save"]'); await pg.wait_for_selector("img.hdr-thumb")
             hdr = await pg.evaluate("JSON.parse(localStorage.getItem('ins.store.v3')).hospitalHeaders['Insula Test Hospital'] || ''")
             check("Settings: a header image can be uploaded for a hospital (kept as an image, shown as a preview)", hdr.startswith("data:image/jpeg;base64,"))
             await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks")
@@ -266,11 +268,11 @@ async def main():
             for k in ["savedDoctors", "savedHospitals"]:
                 await pg.evaluate(f"(() => {{ const s = JSON.parse(localStorage.getItem('ins.store.v3')); s.{k} = []; s.hospitalHeaders = {{}}; localStorage.setItem('ins.store.v3', JSON.stringify(s)); }})()")
             # ---- v0.17: consent languages can be switched off in Settings ----
-            await pg.goto(U + "#/settings"); await pg.wait_for_selector("#cl-gu")
+            await pg.goto(U + "#/settings/consent"); await pg.wait_for_selector("#cl-gu")
             await pg.uncheck("#cl-gu"); await pg.wait_for_timeout(100)
             await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks")
             check("a language switched off is hidden from the toggle", await pg.locator('[data-act="consent-lang"]').count() == len(LANGS) - 1 and await pg.locator('[data-act="consent-lang"][data-value="gu"]').count() == 0)
-            await pg.goto(U + "#/settings"); await pg.wait_for_selector("#cl-en")
+            await pg.goto(U + "#/settings/consent"); await pg.wait_for_selector("#cl-en")
             for c in ["en", "hi", "mr"]: await pg.click(f"#cl-{c}"); await pg.wait_for_timeout(120)
             st = await pg.evaluate("JSON.parse(localStorage.getItem('ins.store.v3')).consentLangsOff")
             check("at least one language always stays on", len(st) == len(LANGS) - 1, str(st))

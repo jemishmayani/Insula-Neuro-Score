@@ -3,6 +3,29 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.19.0] - 2026-12-13
+Settings pages, a sliding navigation bar, a header cropper and print fixes.
+
+### Added
+- **Crop the hospital header:** choosing a header image opens a cropper. Drag the box over the letterhead and drag a corner to resize, or keep the whole image.
+- **Sliding navigation bar:** the gold pill slides between Home, Calculate, Guide and Consent when you change tab.
+
+### Changed
+- **Settings is organised into pages**, each opened from a list:
+  - Appearance;
+  - Home and startup;
+  - Favourites;
+  - Score groups;
+  - Consent forms (languages, hospitals with their headers, doctors);
+  - History and data;
+  - About.
+- **Previews look like paper:** "How to put this on paper" and the refusal / LAMA previews sit on a cream sheet with a navy top edge, so they stand apart from the app in both themes.
+- **Hospital and doctor fields:** the label and the Saved / Type toggle share one row, with more space between fields.
+
+### Fixed
+- **Patient's name:** the name box was hidden behind the title dropdown, so the name could not be typed. The title is now a small dropdown beside the name box.
+- **Print margins in dark theme:** the margins printed in dark colours when the app used the dark theme. Printing now always uses a white page.
+
 ## [0.18.0] - 2026-12-13
 Home, sliding toggles, a calmer dark theme, a redesigned print sheet, saved names and case-note labels.
 

@@ -134,7 +134,7 @@ async def main():
 
             # ---- settings: reordering ----
             await pg.evaluate("(() => { const s = JSON.parse(localStorage.getItem('ins.store.v3')); s.priorityScores = ['gcs','nihss','ich','wfns']; localStorage.setItem('ins.store.v3', JSON.stringify(s)); })()")
-            await pg.goto(U + "#/settings"); await pg.reload(); await pg.wait_for_selector("#s-priority")
+            await pg.goto(U + "#/settings/home"); await pg.reload(); await pg.wait_for_selector("#s-priority")
             await pg.screenshot(path=f"{SHOTS}/05_settings.png", full_page=True)
             before = await pg.evaluate("JSON.parse(localStorage.getItem('ins.store.v3')).priorityScores")
             await pg.click("#s-priority [data-act=move][data-index='0'][data-delta='1']")
@@ -148,18 +148,18 @@ async def main():
             firsts = await pg.locator("#home-priorityScores .score-card .title").all_inner_texts()
             check("Home reflects priority order", firsts[0].startswith(score_abbr := {"gcs":"GCS","ich":"ICH Score","wfns":"WFNS","nihss":"NIHSS"}[after[0]]), f"{firsts}")
             # home section reorder + visibility
-            await pg.goto(U + "#/settings"); await pg.wait_for_selector("#s-home")
+            await pg.goto(U + "#/settings/home"); await pg.wait_for_selector("#s-home")
             await pg.click("#s-home [data-act=move][data-index='0'][data-delta='1']")
             await pg.goto(U + "#/home"); await pg.wait_for_selector(".section")
             ids = await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e=>e.id)")
             ok_order = ids == ["home-priorityScores", "home-priorityGroups"]
-            await pg.goto(U + "#/settings"); await pg.wait_for_selector("#s-home"); await pg.click("#s-home input[data-id=priorityGroups]")
+            await pg.goto(U + "#/settings/home"); await pg.wait_for_selector("#s-home"); await pg.click("#s-home input[data-id=priorityGroups]")
             await pg.goto(U + "#/home"); await pg.wait_for_selector(".home-tiles")
             ids = await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e=>e.id)")
             check("Home section order + visibility applied", ok_order and ids == ["home-priorityScores"], str(ids))
-            await pg.goto(U + "#/settings"); await pg.wait_for_selector("#s-home"); await pg.click("#s-home input[data-id=priorityGroups]")
+            await pg.goto(U + "#/settings/home"); await pg.wait_for_selector("#s-home"); await pg.click("#s-home input[data-id=priorityGroups]")
             # group order & hide
-            await pg.goto(U + "#/settings"); await pg.wait_for_selector("#s-groups")
+            await pg.goto(U + "#/settings/groups"); await pg.wait_for_selector("#s-groups")
             await pg.click("#s-groups [data-act=move][data-index='1'][data-delta='-1']")
             await pg.click("#s-groups input[data-id=oncology]")
             await pg.goto(U + "#/calculate"); await pg.wait_for_selector(".category-card")
@@ -172,11 +172,12 @@ async def main():
             await pg.goto(U + "#/settings/pick/priorityGroups"); await pg.wait_for_selector("input[data-act=pick]")
             await pg.click("#p-spine"); await pg.goto(U + "#/home"); await pg.wait_for_selector("#home-priorityGroups")
             check("priority group picker adds chip", await pg.locator("#home-priorityGroups >> text=Spine and spinal cord").count() == 1)
-            await pg.goto(U + "#/settings"); await pg.wait_for_selector("#s-favorites")
+            await pg.goto(U + "#/settings/favourites"); await pg.wait_for_selector("#s-favorites")
             await pg.click("#s-favorites [data-act=remove]")
             check("remove favourite in Settings", await pg.evaluate("JSON.parse(localStorage.getItem('ins.store.v3')).favorites.length") == 0)
 
             # ---- themes ----
+            await pg.goto(U + "#/settings/appearance"); await pg.wait_for_selector(".segmented")
             bg = lambda: pg.evaluate("getComputedStyle(document.body).backgroundColor")
             light_bg = await bg()
             await pg.click("[data-act=set-pref][data-key=theme][data-value=dark]")
@@ -186,12 +187,13 @@ async def main():
             await pg.screenshot(path=f"{SHOTS}/06_settings_dark.png")
             for path, name in [("#/home", "07_home_dark"), ("#/calculate/s/gcs", "08_detail_dark"), ("#/guide/s/gcs", "09_guide_dark")]:
                 await pg.goto(U + path); await pg.wait_for_selector(".bottomnav"); await pg.screenshot(path=f"{SHOTS}/{name}.png")
-            await pg.goto(U + "#/settings"); await pg.wait_for_selector(".segmented")
+            await pg.goto(U + "#/settings/appearance"); await pg.wait_for_selector(".segmented")
             await pg.click("[data-act=set-pref][data-key=theme][data-value=light]")
             check("light mode applied", await pg.evaluate("document.documentElement.dataset.theme") == "light" and await bg() == light_bg)
             await pg.click("#hc"); check("high contrast applied", await pg.evaluate("document.documentElement.dataset.contrast") == "high")
             await pg.click("#hc")
             # ---- startup preference ----
+            await pg.goto(U + "#/settings/home"); await pg.wait_for_selector(".segmented")
             await pg.click("[data-act=set-pref][data-key=startup][data-value=guide]")
             await pg.goto(U); await pg.wait_for_timeout(400)
             check("startup preference = Guide", await hashof(pg) == "#/guide")

@@ -319,25 +319,26 @@
      Every .segmented control gets a gold thumb that slides to the chosen option, including across re-renders
      (positions are remembered per control label). Reduced motion: the thumb simply appears in place. */
   var segMemo = {}, segClickAt = 0;   // the thumb slides only after a tap on a toggle (not on page loads or navigation)
-  if (typeof document !== "undefined") document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest(".segmented")) segClickAt = Date.now(); }, true);
+  if (typeof document !== "undefined") document.addEventListener("click", function (e) { if (e.target.closest && e.target.closest(".segmented, .bottomnav")) segClickAt = Date.now(); }, true);
   function segKey(g) { return g.getAttribute("aria-label") || g.getAttribute("aria-labelledby") || ""; }
   function segTarget(g) { return g.querySelector(':scope > [aria-pressed="true"], :scope > [aria-current="page"], :scope > .is-on'); }
+  function segGroups() { return document.querySelectorAll(".segmented, .bottomnav"); }
   function placeSeg(g, animate) {
     var t = segTarget(g); if (!t) { g.classList.remove("has-thumb"); return; }
-    var x = t.offsetLeft, w = t.offsetWidth, key = segKey(g), prev = g._seg || segMemo[key];
-    g._seg = segMemo[key] = { x: x, w: w };
+    var x = t.offsetLeft, w = t.offsetWidth, y = t.offsetTop, h = t.offsetHeight, key = g.classList.contains("bottomnav") ? "nav" : segKey(g), prev = g._seg || segMemo[key];
+    g._seg = segMemo[key] = { x: x, w: w, y: y, h: h };
+    var set = function (v) { g.style.setProperty("--seg-x", v.x + "px"); g.style.setProperty("--seg-w", v.w + "px"); g.style.setProperty("--seg-y", v.y + "px"); g.style.setProperty("--seg-h", v.h + "px"); };
     var reduce = global.matchMedia && global.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (animate && prev && !reduce && Date.now() - segClickAt < 800 && (prev.x !== x || prev.w !== w)) {
-      g.classList.add("no-anim"); g.style.setProperty("--seg-x", prev.x + "px"); g.style.setProperty("--seg-w", prev.w + "px"); g.classList.add("has-thumb");
-      void g.offsetWidth; g.classList.remove("no-anim"); g.classList.add("is-sliding");
-      g.style.setProperty("--seg-x", x + "px"); g.style.setProperty("--seg-w", w + "px");
-      clearTimeout(g._segT); g._segT = setTimeout(function () { g.classList.remove("is-sliding"); }, 300);
+    if (animate && prev && !reduce && Date.now() - segClickAt < 800 && (prev.x !== x || prev.w !== w || prev.y !== y)) {
+      g.classList.add("no-anim"); set(prev); g.classList.add("has-thumb");
+      void g.offsetWidth; g.classList.remove("no-anim"); g.classList.add("is-sliding"); set(g._seg);
+      clearTimeout(g._segT); g._segT = setTimeout(function () { g.classList.remove("is-sliding"); }, 340);
     } else {
-      g.classList.add("no-anim"); g.style.setProperty("--seg-x", x + "px"); g.style.setProperty("--seg-w", w + "px"); g.classList.add("has-thumb");
+      g.classList.add("no-anim"); set(g._seg); g.classList.add("has-thumb");
       void g.offsetWidth; g.classList.remove("no-anim");
     }
   }
-  function refreshSegs(animate) { if (typeof document === "undefined") return; document.querySelectorAll(".segmented").forEach(function (g) { placeSeg(g, animate); }); }
+  function refreshSegs(animate) { if (typeof document === "undefined") return; segGroups().forEach(function (g) { placeSeg(g, animate); }); }
   if (typeof document !== "undefined" && global.MutationObserver) {
     var segQueued = false;
     new MutationObserver(function () {

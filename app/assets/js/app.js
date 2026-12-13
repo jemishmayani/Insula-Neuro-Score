@@ -174,6 +174,8 @@
       if (r.kind === "s") { var s = score(r.id); return "#/" + r.tab + (s ? "/c/" + s.category : ""); }
       if (r.kind === "c") return "#/" + r.tab;
     }
+    if (r.tab === "settings" && r.kind === "pick") return "#/settings/" + ({ favorites: "favourites", favoriteGuides: "favourites" }[r.id] || "home");
+    if (r.tab === "settings" && r.kind === "gallery") return "#/settings/about";
     if (r.tab === "settings" && r.kind) return "#/settings";
     if (r.tab === "consent" && r.kind) {
       var cd = window.Consent.data(), cp = r.kind === "p" && cd && cd.byId[r.id];
@@ -235,7 +237,7 @@
     if ((r.tab === "calculate" || r.tab === "guide") && !r.kind) return rootListScreen(r.tab);
     if ((r.tab === "calculate" || r.tab === "guide") && r.kind === "c") return categoryScreen(r.tab, r.id);
     if ((r.tab === "calculate" || r.tab === "guide") && r.kind === "s") return detailScreen(r.tab, r.id);
-    if (r.tab === "settings" && !r.kind) return settingsScreen();
+    if (r.tab === "settings" && (!r.kind || SETTINGS_PAGES.some(function (x) { return x.id === r.kind; }))) return settingsScreen();
     if (r.tab === "settings" && r.kind === "pick") return pickerScreen(r.id);
     if (r.tab === "settings" && r.kind === "gallery") return galleryScreen();
     if (r.tab === "consent") return consentScreen(r);
@@ -312,8 +314,8 @@
         (t.id === "notes" && CASE.length ? '<span class="tile-count" aria-label="' + CASE.length + ' in this session">' + CASE.length + "</span>" : "") + "</a>"; }).join("") + "</nav>";
     var body = '<div id="search-results" aria-live="polite"></div><div id="page-body">' + tiles +
       sections.map(function (h) { return homeSection(h.id, st); }).join("") +
-      (sections.length ? "" : UI.EmptyState({ title: "All Home sections are hidden", message: "Choose which sections to show in Settings.", action: UI.SecondaryButton({ label: "Customise Home", href: "#/settings", icon: "settings" }) })) +
-      '<div class="section home-foot"><a class="section-action" href="#/settings" data-nav>' + UI.icon("settings") + " Customise Home</a></div></div>";
+      (sections.length ? "" : UI.EmptyState({ title: "All Home sections are hidden", message: "Choose which sections to show in Settings.", action: UI.SecondaryButton({ label: "Customise Home", href: "#/settings/home", icon: "settings" }) })) +
+      '<div class="section home-foot"><a class="section-action" href="#/settings/home" data-nav>' + UI.icon("settings") + " Customise Home</a></div></div>";
     paint(hero + '<main id="main" class="content home" tabindex="-1">' + body + "</main>" + UI.BottomNavigation({ active: "home", items: TABS }), { title: "Home" });
   }
   function favoritesScreen() {
@@ -395,8 +397,8 @@
     var body = searchBlock("search", tab === "calculate" ? "Search scores and grades" : "Search guides") + '<div id="page-body">' +
       (quick.length ? UI.Section({ id: "quick", title: "Quick groups", body: '<div class="category-grid">' + quick.map(card).join("") + "</div>" }) : "") +
       UI.Section({ id: "cats", title: "Scores & Grades", body: cats.length ? '<div class="category-grid">' + cats.map(card).join("") + "</div>"
-        : UI.EmptyState({ title: "All groups are hidden", message: "Show groups again in Settings.", action: UI.SecondaryButton({ label: "Manage groups", href: "#/settings", icon: "settings" }) }) }) +
-      (hiddenN ? '<p class="lede" style="margin-top:var(--space-4)">' + hiddenN + " hidden group" + (hiddenN > 1 ? "s" : "") + '. <a href="#/settings" data-nav>Manage groups</a></p>' : "") + "</div>";
+        : UI.EmptyState({ title: "All groups are hidden", message: "Show groups again in Settings.", action: UI.SecondaryButton({ label: "Manage groups", href: "#/settings/groups", icon: "settings" }) }) }) +
+      (hiddenN ? '<p class="lede" style="margin-top:var(--space-4)">' + hiddenN + " hidden group" + (hiddenN > 1 ? "s" : "") + '. <a href="#/settings/groups" data-nav>Manage groups</a></p>' : "") + "</div>";
     paint(frame({ title: tab === "calculate" ? "Calculate" : "Guide", tab: tab, body: body, wide: true }), { title: tab === "calculate" ? "Calculate" : "Guide" });
   }
   function categoryScreen(tab, catId) {
@@ -539,6 +541,15 @@
     }).join("") + "</ul>" : UI.EmptyState({ compact: true, icon: "inbox", title: "None selected", message: emptyMsg });
     return list + '<div style="margin-top:var(--space-3)">' + UI.SecondaryButton({ label: addLabel, icon: "plus", href: "#/settings/pick/" + key, block: true }) + "</div>";
   }
+  var SETTINGS_PAGES = [
+    { id: "appearance", title: "Appearance", icon: "eye", sub: "Theme (system, light, dark) and high contrast", sections: ["s-appearance"] },
+    { id: "home", title: "Home and startup", icon: "home", sub: "Startup screen, Home layout, priority scores and groups", sections: ["s-startup", "s-home", "s-priority", "s-pgroups"] },
+    { id: "favourites", title: "Favourites", icon: "star", sub: "Favourite scores and guides", sections: ["s-favorites", "s-favguides"] },
+    { id: "groups", title: "Score groups", icon: "list", sub: "Order and show or hide groups in Calculate and Guide", sections: ["s-groups"] },
+    { id: "consent", title: "Consent forms", icon: "consent", sub: "Languages, hospitals with their headers, doctors", sections: ["s-consent-langs", "s-consent-names"] },
+    { id: "data", title: "History and data", icon: "clock", sub: "Recent items, reset settings", sections: ["s-history", "s-data"] },
+    { id: "about", title: "About", icon: "info", sub: "Version, what the app does, design system", sections: ["s-about"] }
+  ];
   function settingsScreen() {
     var st = Store.get();
     var appearance = UI.Segmented({ label: "Appearance", act: "set-pref", key: "theme", value: st.theme, options: [{ value: "system", label: "System" }, { value: "light", label: "Light" }, { value: "dark", label: "Dark" }] }) +
@@ -560,7 +571,7 @@
         visibility: st.hiddenGroups.indexOf(c.id) < 0, visibilityAct: "toggle-group-visible", moved: lastMoved && lastMoved.key === "groupOrder" && lastMoved.index === i });
     }).join("") + "</ul>";
     lastMoved = null;
-    var body =
+    var all =
       UI.Section({ id: "s-appearance", title: "Appearance", body: appearance }) +
       UI.Section({ id: "s-startup", title: "Startup screen", body: startup }) +
       UI.Section({ id: "s-consent-langs", title: "Consent languages", body: consentLangsBody(st) }) +
@@ -584,10 +595,21 @@
       UI.Section({ id: "s-data", title: "Data on this device", body: '<div class="btn-row">' +
         UI.SecondaryButton({ label: "Reset all settings", icon: "reset", act: "reset-all" }) + "</div>" +
         (Store.storageAvailable() ? "" : '<div style="margin-top:var(--space-3)">' + UI.WarningBanner({ title: "Settings cannot be saved", message: "Device storage is unavailable. Changes will last only until the app closes." }) + "</div>") }) +
-      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.18.0 (87 scores &amp; grades · consent guide for 68 procedures)</p>' +
+      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.19.0 (87 scores &amp; grades · consent guide for 68 procedures)</p>' +
         '<p class="lede">A clinical calculation tool and reference guide. It does not diagnose and does not make treatment decisions. Works fully offline; preferences are stored only on this device. No patient data is collected or stored.</p>' +
         UI.SecondaryButton({ label: "Design system", icon: "eye", href: "#/settings/gallery", block: true }) + "</div>" });
-    paint(frame({ title: "Settings", tab: "", back: true, noSettings: true, body: body }), { title: "Settings", focusMain: false });
+    // Settings are grouped into pages: the index lists them; each page shows its own sections.
+    var page = SETTINGS_PAGES.filter(function (x) { return x.id === route.kind; })[0];
+    if (!page) {
+      var idx = '<ul class="card-list settings-index">' + SETTINGS_PAGES.map(function (x) {
+        return '<li class="score-card"><a class="open" href="#/settings/' + x.id + '" data-nav><span class="row-icon" aria-hidden="true">' + UI.icon(x.icon) + '</span><span class="text"><span class="title">' + esc(x.title) +
+          '</span><span class="sub">' + esc(x.sub) + "</span></span>" + UI.icon("chevron", "chev") + "</a></li>"; }).join("") + "</ul>";
+      paint(frame({ title: "Settings", tab: "", back: true, noSettings: true, body: idx }), { title: "Settings", focusMain: false });
+      return;
+    }
+    var tpl = document.createElement("template"); tpl.innerHTML = all;
+    var body = page.sections.map(function (id) { var el = tpl.content.getElementById(id); return el ? el.outerHTML : ""; }).join("");
+    paint(frame({ title: page.title, tab: "", back: true, noSettings: true, body: body }), { title: page.title, focusMain: false });
   }
   function namesList(key, defKey, noun, st) {
     var list = st[key], inputId = "add-" + key;
@@ -607,7 +629,7 @@
   function consentLangsBody(st) {
     var C = window.Consent, data = C.data();
     if (!data) {
-      C.load(loadJSON).then(function () { if (route.tab === "settings" && !route.kind) { var y = window.scrollY; settingsScreen(); window.scrollTo(0, y); } }).catch(function () {});
+      C.load(loadJSON).then(function () { if (route.tab === "settings" && route.kind === "consent") { var y = window.scrollY; settingsScreen(); window.scrollTo(0, y); } }).catch(function () {});
       return UI.LoadingState({ message: "Loading languages…" });
     }
     var off = st.consentLangsOff, onCount = data.languages.filter(function (l) { return off.indexOf(l.code) < 0; }).length;
@@ -727,7 +749,7 @@
       case "clear-recent": {
         var keys = d.key === "all" ? ["recentCalc", "recentGuide", "recentConsent"] : [d.key], snap = Store.snapshot(keys);
         Store.update(function (x) { keys.forEach(function (k) { x[k] = []; }); return x; });
-        var redraw = function () { if (route.tab === "home") homeScreen(); else if (route.tab === "recents") recentsScreen(); else if (route.tab === "settings" && !route.kind) refocusAfterRender(settingsScreen, "#s-history-h"); };
+        var redraw = function () { if (route.tab === "home") homeScreen(); else if (route.tab === "recents") recentsScreen(); else if (route.tab === "settings" && route.kind === "data") refocusAfterRender(settingsScreen, "#s-history-h"); };
         redraw();
         toast(d.key === "all" ? "History cleared" : d.key === "recentCalc" ? "Recent calculators cleared" : d.key === "recentConsent" ? "Recent consents cleared" : "Recent guides cleared", { label: "Undo", run: function () { Store.restore(snap); redraw(); announce("History restored"); } });
         break;
@@ -803,26 +825,68 @@
     var el = document.querySelector(selector); if (!el || el.disabled) el = fallback ? document.querySelector(fallback) : null;
     if (el) { if (el.tagName === "H2") el.setAttribute("tabindex", "-1"); el.focus({ preventScroll: true }); }
   }
-  /* Hospital letterhead: the chosen image is scaled to at most 1800 px wide and kept as a JPEG in the app's own storage. */
+  /* Hospital letterhead: the chosen image opens in a cropper (drag the box, drag a corner to resize); the cropped
+     part is scaled to at most 1800 px wide and kept as a JPEG in the app's own storage. */
+  function cropHeader(src, done) {
+    var img = new Image();
+    img.onload = function () {
+      var W = img.naturalWidth, H = img.naturalHeight;
+      // start with the whole width and a letterhead-shaped band from the top (at most the whole image)
+      var box = { x: 0, y: 0, w: 1, h: Math.min(1, (W / 4) / H) };
+      var m = document.createElement("div"); m.className = "crop-modal"; m.setAttribute("role", "dialog"); m.setAttribute("aria-modal", "true"); m.setAttribute("aria-labelledby", "crop-h");
+      m.innerHTML = '<div class="crop-card"><h2 id="crop-h">Crop the header</h2><p>Drag the box over the letterhead. Drag a corner to resize it.</p>' +
+        '<div class="crop-stage"><img alt="" src="' + src + '"><div class="crop-box"><span class="crop-h tl" data-h="tl"></span><span class="crop-h tr" data-h="tr"></span><span class="crop-h bl" data-h="bl"></span><span class="crop-h br" data-h="br"></span></div></div>' +
+        '<div class="btn-row">' + UI.SecondaryButton({ label: "Cancel", act: "crop-cancel" }) + UI.SecondaryButton({ label: "Whole image", act: "crop-all" }) + UI.PrimaryButton({ label: "Save header", icon: "plus", act: "crop-save" }) + "</div></div>";
+      document.body.appendChild(m);
+      var stage = m.querySelector(".crop-stage"), el = m.querySelector(".crop-box");
+      var draw = function () { el.style.left = box.x * 100 + "%"; el.style.top = box.y * 100 + "%"; el.style.width = box.w * 100 + "%"; el.style.height = box.h * 100 + "%"; };
+      draw();
+      var drag = null, MIN = 0.06;
+      stage.addEventListener("pointerdown", function (e) {
+        if (!e.target.closest(".crop-box")) return;
+        e.preventDefault(); stage.setPointerCapture(e.pointerId);
+        var r = stage.getBoundingClientRect();
+        drag = { h: e.target.getAttribute("data-h"), sx: e.clientX, sy: e.clientY, b: Object.assign({}, box), rw: r.width, rh: r.height };
+      });
+      stage.addEventListener("pointermove", function (e) {
+        if (!drag) return;
+        var dx = (e.clientX - drag.sx) / drag.rw, dy = (e.clientY - drag.sy) / drag.rh, b = drag.b, n = Object.assign({}, b);
+        if (!drag.h) { n.x = Math.max(0, Math.min(1 - b.w, b.x + dx)); n.y = Math.max(0, Math.min(1 - b.h, b.y + dy)); }
+        else {
+          if (drag.h.indexOf("l") > 0) { n.x = Math.max(0, Math.min(b.x + b.w - MIN, b.x + dx)); n.w = b.x + b.w - n.x; }
+          if (drag.h.indexOf("r") > 0) { n.w = Math.max(MIN, Math.min(1 - b.x, b.w + dx)); }
+          if (drag.h[0] === "t") { n.y = Math.max(0, Math.min(b.y + b.h - MIN, b.y + dy)); n.h = b.y + b.h - n.y; }
+          if (drag.h[0] === "b") { n.h = Math.max(MIN, Math.min(1 - b.y, b.h + dy)); }
+        }
+        box = n; draw();
+      });
+      var end = function () { drag = null; };
+      stage.addEventListener("pointerup", end); stage.addEventListener("pointercancel", end);
+      var close = function () { m.remove(); };
+      m.addEventListener("click", function (e) {
+        var b = e.target.closest("button[data-act]"); if (!b) return;
+        e.stopPropagation();
+        var act = b.getAttribute("data-act");
+        if (act === "crop-cancel") return close();
+        if (act === "crop-all") box = { x: 0, y: 0, w: 1, h: 1 };
+        var sx = Math.round(box.x * W), sy = Math.round(box.y * H), sw = Math.max(1, Math.round(box.w * W)), sh = Math.max(1, Math.round(box.h * H));
+        var w = Math.min(1800, sw), h = Math.round(sh * w / sw);
+        var c = document.createElement("canvas"); c.width = w; c.height = h;
+        var g = c.getContext("2d"); g.fillStyle = "white"; g.fillRect(0, 0, w, h); g.drawImage(img, sx, sy, sw, sh, 0, 0, w, h);
+        var q = 0.9, url = c.toDataURL("image/jpeg", q);
+        while (url.length > 900000 && q > 0.4) { q -= 0.12; url = c.toDataURL("image/jpeg", q); }
+        close(); done(url);
+      });
+      m.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+      var first = m.querySelector('[data-act="crop-save"]'); if (first) first.focus();
+    };
+    img.onerror = function () { toast("This image could not be read"); };
+    img.src = src;
+  }
   function readHeader(file, done) {
     if (!file || !/^image\//.test(file.type)) { toast("Choose an image file (PNG or JPEG)"); return; }
     var fr = new FileReader();
-    fr.onload = function () {
-      var img = new Image();
-      img.onload = function () {
-        var w = Math.min(1800, img.naturalWidth), h = Math.round(img.naturalHeight * w / img.naturalWidth);
-        if (h > w * 0.6) { h = Math.round(w * 0.6); }   // a letterhead is a band, not a page
-        var c = document.createElement("canvas"); c.width = w; c.height = h;
-        var g = c.getContext("2d"); g.fillStyle = "white"; g.fillRect(0, 0, w, h);
-        var sh = Math.min(img.naturalHeight, Math.round(img.naturalWidth * h / w));
-        g.drawImage(img, 0, 0, img.naturalWidth, sh, 0, 0, w, h);
-        var q = 0.88, url = c.toDataURL("image/jpeg", q);
-        while (url.length > 900000 && q > 0.4) { q -= 0.12; url = c.toDataURL("image/jpeg", q); }
-        done(url);
-      };
-      img.onerror = function () { toast("This image could not be read"); };
-      img.src = fr.result;
-    };
+    fr.onload = function () { cropHeader(fr.result, done); };
     fr.readAsDataURL(file);
   }
   document.addEventListener("change", function (ev) {
