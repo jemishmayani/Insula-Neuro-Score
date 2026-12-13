@@ -107,7 +107,7 @@
     var last = d.split(" ").pop();
     return last.length <= 6 && /[0-9IVX+\-]/.test(last) ? last : "–";
   }
-  function resultHTML(score, r, links, guideHref) {
+  function resultHTML(score, r, links, guideHref, withCase) {
     var tone = r.state.tone, pres = r.presentation || {};
     var meter = r.bands ? UI.ScaleMeter({ min: r.range.min, max: r.range.max, value: r.status === "complete" ? r.total : null, bands: r.bands, label: score.abbreviation }) : "";
     var h = UI.ResultCard({ tone: tone, label: stateLabel(r), value: r.display, typeLabel: pres.typeLabel,
@@ -140,6 +140,7 @@
     if (r.related.length) h += '<div class="result-block" data-block="related"><h3 class="result-h">Related scores</h3><div class="chip-row">' + r.related.map(function (x) {
       var l = links(x.id); return l ? '<a class="chip" href="' + l.href + '" data-nav>' + esc(l.label) + ' <span class="n">' + esc(x.relation) + "</span></a>" : ""; }).join("") + "</div></div>";
     var canShare = r.status === "complete" || r.status === "not-interpretable";
+    if (withCase) h += '<div class="result-block">' + UI.PrimaryButton({ label: "Add to case notes", icon: "notes", act: "calc-case", disabled: !canShare, block: true }) + "</div>";
     h += '<div class="result-block btn-row">' + (guideHref ? UI.SecondaryButton({ label: "Guide", icon: "guide", href: guideHref, replace: true, data: { role: "open-guide" } }) : "") +
       UI.SecondaryButton({ label: "Reset", icon: "reset", act: "calc-reset" }) +
       UI.SecondaryButton({ label: "Copy result", icon: "copy", act: "calc-copy", disabled: !canShare }) +
@@ -179,7 +180,7 @@
       var r = Engine.calculate(score, answers); last = r;
       // Avoid unnecessary DOM work: rebuild the result panel only when the result actually changed.
       var sig = JSON.stringify([r.status, r.display, r.formula, r.state, r.warnings, r.insights, r.limitations, r.breakdown]);
-      if (sig !== lastSig) { document.getElementById("result").innerHTML = resultHTML(score, r, links, opts.guideHref); lastSig = sig; }
+      if (sig !== lastSig) { document.getElementById("result").innerHTML = resultHTML(score, r, links, opts.guideHref, !!opts.onCase); lastSig = sig; }
       // per-field errors & warning highlights
       score.inputDefinitions.forEach(function (d) {
         var f = el.querySelector('[data-field="' + d.id + '"]'); if (!f) return;
@@ -272,6 +273,7 @@
       }
       else if (act === "calc-copy" && last) { var txt = shareText(score, last); try { if (Android && Android.copy) Android.copy(txt); else navigator.clipboard.writeText(txt); if (opts.toast) opts.toast("Result copied"); } catch (e) { if (opts.toast) opts.toast("Copy failed"); } }
       else if (act === "calc-share" && last) { var tx = shareText(score, last); try { if (Android && Android.share) Android.share(tx); else if (navigator.share) navigator.share({ text: tx }); else { navigator.clipboard.writeText(tx); if (opts.toast) opts.toast("Result copied"); } } catch (e) {} }
+      else if (act === "calc-case" && last && opts.onCase) opts.onCase(score, last);
       else if (act === "calc-jump") { var res = document.getElementById("result"); res.scrollIntoView({ block: "start" }); res.focus({ preventScroll: true }); }
     });
     if (opts.noBar) { var nb = el.querySelector(".result-bar"); if (nb) nb.remove(); }

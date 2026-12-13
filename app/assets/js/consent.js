@@ -2,7 +2,8 @@
    Insula Neuro Score — Consent guide
    Sub-specialties → procedures (grouped, related variants together) → procedure page:
    what to explain, complications in the chosen language, points to remember, and
-   "How to put this on paper" with fill-in details, a live preview and Copy text.
+   "How to put this on paper" with fill-in details, a live preview, Copy text and Print / PDF,
+   and a Refusal of treatment / LAMA record built on the same principles.
    Content: content/consent.json. Languages come from its registry.
    Details typed into the form (names, side) live only in memory for this session:
    they are never written to device storage.
@@ -24,15 +25,27 @@
     return LOADING;
   }
   function langOf(code) { return DATA.languages.filter(function (l) { return l.code === code; })[0] || DATA.languages[0]; }
-  function currentLang(store) { return langOf(store.get().consentLang).code; }
+  /* Languages switched on in Settings (at least one always stays on). */
+  function enabledLangs(store) {
+    var off = (store && store.get().consentLangsOff) || [];
+    var on = DATA.languages.filter(function (l) { return off.indexOf(l.code) < 0; });
+    return on.length ? on : DATA.languages.slice(0, 1);
+  }
+  function currentLang(store) {
+    var on = enabledLangs(store), lc = langOf(store.get().consentLang).code;
+    return on.some(function (l) { return l.code === lc; }) ? lc : on[0].code;
+  }
   function tx(obj, lc) { var v = obj && obj[lc]; return v ? { text: v, fallback: false } : { text: obj ? obj.en : "", fallback: lc !== "en" }; }
   function inLang(text, lc, cls) { return '<span lang="' + esc(lc) + '"' + (cls ? ' class="' + cls + '"' : "") + ">" + esc(text) + "</span>"; }
   function procsIn(spec) { return DATA.procedures.filter(function (p) { return p.specialty === spec; }); }
 
-  function langPicker(lc) {
+  /* Sliding toggle: a gold thumb slides under the chosen language (animated by app.js after a change). */
+  function langPicker(lc, store) {
+    var on = enabledLangs(store), i = Math.max(0, on.map(function (l) { return l.code; }).indexOf(lc));
+    if (on.length < 2) return '<div class="cs-lang"><span class="cs-lang-label">Language for the patient: <b lang="' + esc(on[0].code) + '">' + esc(on[0].native) + "</b></span></div>";
     return '<div class="cs-lang"><span class="cs-lang-label" id="cs-lang-l">Language for the patient</span>' +
-      '<div class="segmented cs-lang-seg" role="group" aria-labelledby="cs-lang-l">' + DATA.languages.map(function (l) {
-        return '<button type="button" data-act="consent-lang" data-value="' + esc(l.code) + '" aria-pressed="' + (l.code === lc) + '" lang="' + esc(l.code) + '"' +
+      '<div class="lang-slider cs-lang-seg" role="group" aria-labelledby="cs-lang-l" data-index="' + i + '" style="--n:' + on.length + ";--i:" + i + '"><span class="lang-thumb" aria-hidden="true"></span>' + on.map(function (l, k) {
+        return '<button type="button" data-act="consent-lang" data-value="' + esc(l.code) + '" data-index="' + k + '" aria-pressed="' + (l.code === lc) + '" lang="' + esc(l.code) + '"' +
           (l.code !== "en" ? ' aria-label="' + esc(l.name) + '"' : "") + ">" + esc(l.native) + "</button>";
       }).join("") + "</div></div>";
   }
@@ -75,7 +88,7 @@
     }).join("");
     return UI.SearchBar({ id: "consent-search", placeholder: "Search procedures", label: "Search procedures" }) + '<div id="search-results" aria-live="polite"></div><div id="page-body">' +
       '<p class="lede">What to explain, which complications to mention and how to write the consent, for each procedure. A teaching aid: always use your hospital\'s approved consent form.</p>' +
-      langPicker(lc) +
+      langPicker(lc, store) +
       '<a class="cs-check-link" href="#/consent/checklist" data-nav><span class="row-icon" aria-hidden="true">' + UI.icon("consent") + '</span><span class="text"><span class="title">Before you take consent</span><span class="sub">Who consents, what to explain, what to record, what not to write</span></span>' + UI.icon("chevron", "chev") + "</a>" +
       UI.Section({ id: "specialties", title: "Sub-specialties", body: '<div class="category-grid">' + cards + "</div>" }) + "</div>";
   }
@@ -96,22 +109,27 @@
   }
 
   /* ---------------- procedure page ---------------- */
-  var BAND = { c: "Common", u: "Uncommon", r: "Rare" };
+  var BAND = { c: "Common", u: "Uncommon", r: "Rare", n: "Frequency not stated" };
+  function dot(band) { return '<span class="cs-dot band-' + band + '" role="img" aria-label="' + BAND[band] + '"></span>'; }
   function riskItem(r, lc) {
     var t = DATA.terms[r.term], s = tx(t.t, lc);
-    var tag = r.band ? '<span class="cs-tag band-' + r.band + '">' + BAND[r.band] + "</span>" : (s.fallback ? '<span class="cs-tag">Not yet translated</span>' : "");
-    return '<li class="cs-risk" data-term="' + esc(r.term) + '"><div class="cs-risk-row"><span class="cs-risk-main">' + inLang(s.text, s.fallback ? "en" : lc, "cs-native") +
+    var tag = s.fallback ? '<span class="cs-tag">Not yet translated</span>' : "";
+    return '<li class="cs-risk" data-term="' + esc(r.term) + '"><div class="cs-risk-row">' + dot(r.band || "n") + '<span class="cs-risk-main">' + inLang(s.text, s.fallback ? "en" : lc, "cs-native") +
       (lc !== "en" ? '<span class="cs-en">' + esc(t.t.en) + "</span>" : "") + "</span>" + tag + "</div></li>";
+  }
+  function dotKey() {
+    return '<div class="cs-key" aria-label="Key to the coloured dots">' + ["c", "u", "r", "n"].map(function (b) {
+      return '<span class="cs-key-i">' + dot(b) + '<span aria-hidden="true">' + { c: "Common (more than 5%)", u: "Uncommon (1–5%)", r: "Rare (less than 1%)", n: "Frequency not stated" }[b] + "</span></span>"; }).join("") +
+      '<span class="cs-key-note">Approximate figures.</span></div>';
   }
   function ordered(p) {
     return p.risks.filter(function (r) { return !DATA.terms[r.term].general; }).concat(p.risks.filter(function (r) { return DATA.terms[r.term].general; }));
   }
   function risksHTML(p, lc) {
     var spec = p.risks.filter(function (r) { return !DATA.terms[r.term].general; }), gen = p.risks.filter(function (r) { return DATA.terms[r.term].general; });
-    var anyBand = p.risks.some(function (r) { return r.band; });
     return (spec.length ? '<h3 class="sub-h">Specific to this procedure</h3><ol class="cs-risks">' + spec.map(function (r) { return riskItem(r, lc); }).join("") + "</ol>" : "") +
       (gen.length ? '<h3 class="sub-h">Also discuss (most operations)</h3><ol class="cs-risks" start="' + (spec.length + 1) + '">' + gen.map(function (r) { return riskItem(r, lc); }).join("") + "</ol>" : "") +
-      (anyBand ? '<p class="cs-legend">Common: more than 5% · Uncommon: 1–5% · Rare: less than 1% (approximate).</p>' : "");
+      dotKey();
   }
   function explainHTML(p, lc) {
     var plain = tx(p.plain.t, lc);
@@ -129,10 +147,20 @@
       return '<a class="chip" href="#/consent/p/' + esc(m) + '" data-replace>' + esc(DATA.byId[m].name) + "</a>"; }).join("") + "</div></div>";
   }
 
-  /* ---- How to put this on paper: form state (memory only) ---- */
+  /* ---- Form state (memory only: never written to device storage; gone when the app closes) ---- */
+  /* Ticked by default: items naming this sub-specialty, plus "*" items unless the sub-specialty has its own list (e.g. spine). */
+  function defaultsFor(list, spec) {
+    var own = (DATA.refusal && DATA.refusal.ownDefaults) || [], o = {};
+    list.forEach(function (x) { o[x.id] = x["default"].indexOf(spec) >= 0 || (x["default"].indexOf("*") >= 0 && own.indexOf(spec) < 0); });
+    return o;
+  }
   function form(p) {
-    return FORMS[p.id] || (FORMS[p.id] = { doctor: "", patient: "", pprefix: "", side: "", signer: "both", interpreter: false, ilang: "", iname: "", irel: "",
-      witness: true, blood: true, extension: true, emergency: !!p.emergency, dx: {}, plain: {} });
+    if (FORMS[p.id]) return FORMS[p.id];
+    var rf = DATA.refusal || { risks: [], warn: [] };
+    return (FORMS[p.id] = { doctor: "", patient: "", pprefix: "", side: "", signer: "both", nrel: 2, interpreter: false, ilang: "", iname: "", irel: "",
+      witness: true, blood: true, extension: true, emergency: !!p.emergency, dx: {}, plain: {},
+      rfMode: "refuse", rfUrgent: true, rfDecider: "patient", rfDname: "", rfDrel: "", rfAlt: "", rfOther: "", rfReason: "",
+      rfRisks: defaultsFor(rf.risks, p.specialty), rfWarn: defaultsFor(rf.warn, p.specialty) });
   }
   function dxDefault(p, lc) { return p.diagnosis ? (p.diagnosis[lc] || p.diagnosis.en) : ""; }
   function plainDefault(p, lc) { return tx(p.plain.t, lc).text; }
@@ -148,26 +176,53 @@
     pairs.forEach(function (pr) { text = text.split(pr[0]).join(signer === "patient" ? pr[1] : pr[2]); });
     return text;
   }
-  function fill(str, lc, vals) {
+  function fill(str, lc, vals, extra) {
     return str.replace(/\{(\w+)\}/g, function (m, k) {
       if (vals[k]) return "\u0003" + vals[k] + "\u0004";
-      var ph = DATA.pattern.placeholders[k]; return "\u0001" + (ph ? (ph[lc] || ph.en) : k) + "\u0002";
+      var ph = DATA.pattern.placeholders[k] || (extra || {})[k]; return "\u0001" + (ph ? (ph[lc] || ph.en) : k) + "\u0002";
     });
   }
   function htmlFill(s) { return esc(s).replace(/\u0001/g, '<span class="cs-ph">').replace(/\u0002/g, "</span>").replace(/\u0003/g, '<span class="cs-filled">').replace(/\u0004/g, "</span>"); }
   function textFill(s) { return s.replace(/\u0001/g, "[").replace(/\u0002/g, "]").replace(/[\u0003\u0004]/g, ""); }
   function cleanDoctor(v) { return v.trim().replace(/^(dr\.?|डॉ\.?|ડૉ\.?)\s*/i, ""); }
-  function paperModel(p, lc) {
-    var f = form(p);
-    var vals = { operation: p.name, plain: fieldVal(f, "plain", lc, plainDefault(p, lc)).trim(), diagnosis: fieldVal(f, "dx", lc, dxDefault(p, lc)).trim(),
+  function baseVals(p, f, lc) {
+    return { operation: p.name, plain: fieldVal(f, "plain", lc, plainDefault(p, lc)).trim(), diagnosis: fieldVal(f, "dx", lc, dxDefault(p, lc)).trim(),
       doctor: cleanDoctor(f.doctor), patient: f.patient.trim(), side: f.side.trim(), language: f.ilang.trim(), interpreter: f.iname.trim(), relation: f.irel.trim() };
-    var out = [];
+  }
+  function withNames(head, f, lc) {
+    var pp = patPrefix(f, lc);
+    head = head.split("{doctor}").join(docPrefix(lc) + " {doctor}");
+    return pp ? head.split("{patient}").join(pp + " {patient}") : head;
+  }
+  function nRelatives(f) { return Math.max(1, Math.min(4, f.nrel || 2)); }
+  /* Signature rows: patient, N relatives (numbered when more than one), witness, interpreter, doctor. */
+  function signRows(f, lc, vals, refusal) {
+    var sg = DATA.pattern.signature, fl = sg.fields, rows = [], n = nRelatives(f);
+    sg.roles.forEach(function (r) {
+      if (r.id === "patient" && f.signer === "relatives") return;
+      if (r.id === "relative2") return;
+      if (r.id === "relative1") {
+        if (f.signer === "patient") return;
+        for (var k = 0; k < n; k++) rows.push({ r: r, label: (r[lc] || r.en) + (n > 1 ? " " + (k + 1) : "") });
+        return;
+      }
+      if (r.id === "witness") { if (refusal || f.witness) rows.push({ r: r, label: refusal ? (DATA.refusal.witness[lc] || DATA.refusal.witness.en) : (r[lc] || r.en) }); return; }
+      if (r.id === "interpreter" && !f.interpreter) return;
+      rows.push({ r: r, label: r[lc] || r.en });
+    });
+    return { kind: "sign", rows: rows.map(function (x) {
+      var r = x.r, filled = r.id === "patient" ? vals.patient : r.id === "doctor" ? vals.doctor : r.id === "interpreter" ? vals.interpreter : "";
+      var pre = r.id === "doctor" ? docPrefix(lc) : r.id === "patient" ? patPrefix(f, lc) : "";
+      return { role: x.label, id: r.id, fields: ["name"].concat(r.relation ? ["relation"] : []).concat(["sign", "date", "time"]).map(function (k) {
+        return { key: k, label: fl[k][lc] || fl[k].en, pre: k === "name" ? pre : "", value: k === "name" ? filled : (k === "relation" && r.id === "interpreter" ? vals.relation : "") }; }) }; }) };
+  }
+
+  /* ---- How to put this on paper (consent) ---- */
+  function paperModel(p, lc) {
+    var f = form(p), vals = baseVals(p, f, lc), out = [];
     DATA.pattern.blocks.forEach(function (b) {
       if (b.toggle && !f[b.toggle]) return;
-      var head = pronouns(b[lc] || b.en, lc, f.signer);
-      var pp = patPrefix(f, lc);
-      head = head.split("{doctor}").join(docPrefix(lc) + " {doctor}");
-      if (pp) head = head.split("{patient}").join(pp + " {patient}");
+      var head = withNames(pronouns(b[lc] || b.en, lc, f.signer), f, lc);
       if (b.kind === "title") out.push({ kind: "title", text: head });
       else if (b.kind === "line") {
         if (b.id === "operation" && !vals.side) head = head.replace(/\s*\(\{side\}\)/, "");
@@ -176,88 +231,187 @@
       else if (b.kind === "aims") out.push({ kind: "list", text: head, items: p.aims.map(function (a) { return tx(DATA.aims[a].t, lc).text; }) });
       else if (b.kind === "risks") out.push({ kind: "list", text: head, items: ordered(p).map(function (r) { return tx(DATA.terms[r.term].t, lc).text; }) });
       else if (b.kind === "say") p.say.forEach(function (s) { out.push({ kind: "line", text: tx(s.t, lc).text }); });
-      else if (b.kind === "signatures") {
-        var sg = DATA.pattern.signature, fl = sg.fields;
-        var rows = sg.roles.filter(function (r) {
-          if (r.id === "patient") return f.signer !== "relatives";
-          if (r.id.indexOf("relative") === 0) return f.signer !== "patient";
-          if (r.id === "witness") return f.witness;
-          if (r.id === "interpreter") return f.interpreter;
-          return true;
-        });
-        out.push({ kind: "sign", rows: rows.map(function (r) {
-          var filled = r.id === "patient" ? vals.patient : r.id === "doctor" ? vals.doctor : r.id === "interpreter" ? vals.interpreter : "";
-          var pre = r.id === "doctor" ? docPrefix(lc) : r.id === "patient" ? patPrefix(f, lc) : "";
-          return { role: r[lc] || r.en, fields: ["name"].concat(r.relation ? ["relation"] : []).concat(["sign", "date", "time"]).map(function (k) {
-            return { label: fl[k][lc] || fl[k].en, pre: k === "name" ? pre : "", value: k === "name" ? filled : (k === "relation" && r.id === "interpreter" ? vals.relation : "") }; }) }; }) });
-      }
+      else if (b.kind === "signatures") out.push(signRows(f, lc, vals, false));
     });
     return out;
   }
-  function previewHTML(p, lc) {
-    return paperModel(p, lc).map(function (b) {
+  /* ---- Refusal of treatment / LAMA ---- */
+  function refusalModel(p, lc) {
+    var f = form(p), RF = DATA.refusal, vals = baseVals(p, f, lc), out = [];
+    vals.alternatives = f.rfAlt.trim(); vals.decider = f.rfDname.trim(); vals.reason = f.rfReason.trim();
+    out.push({ kind: "title", text: RF.titles[f.rfMode][lc] || RF.titles[f.rfMode].en });
+    RF.blocks.forEach(function (b) {
+      if (b.mode && b.mode !== f.rfMode) return;
+      if (b.decider && b.decider !== f.rfDecider) return;
+      if (b.when === "urgent" && !f.rfUrgent) return;
+      if (b.when === "reason" && !vals.reason) return;
+      if (b.when === "interpreter" && !f.interpreter) return;
+      var head = withNames(pronouns(b[lc] || b.en, lc, f.signer), f, lc);
+      var v = b.id === "capacity_relative" ? Object.assign({}, vals, { relation: f.rfDrel.trim() }) : vals;
+      if (b.kind === "line") out.push({ kind: "line", text: fill(head, lc, v, RF.placeholders) });
+      else if (b.kind === "risks") {
+        var items = RF.risks.filter(function (x) { return f.rfRisks[x.id]; }).map(function (x) { return x[lc] || x.en; });
+        if (f.rfOther.trim()) items.push(f.rfOther.trim());
+        out.push({ kind: "list", text: head, items: items });
+      }
+      else if (b.kind === "warn") out.push({ kind: "list", text: head, items: RF.warn.filter(function (x) { return f.rfWarn[x.id]; }).map(function (x) { return x[lc] || x.en; }) });
+      else if (b.kind === "signatures") out.push(signRows(f, lc, vals, true));
+      else if (b.kind === "footnote") out.push({ kind: "footnote", text: head });
+    });
+    return out;
+  }
+  function modelFor(p, lc, kind) { return kind === "refusal" ? refusalModel(p, lc) : paperModel(p, lc); }
+
+  function previewHTML(p, lc, kind) {
+    var rowCls = kind === "refusal" ? "rf-sign-row" : "cs-sign-row", signCls = kind === "refusal" ? "rf-sign cs-sign-g" : "cs-sign";
+    return modelFor(p, lc, kind).map(function (b) {
       if (b.kind === "title") return '<p class="cs-p-title" lang="' + lc + '">' + esc(b.text) + "</p>";
       if (b.kind === "line") return '<p class="cs-p-line" lang="' + lc + '">' + htmlFill(b.text) + "</p>";
       if (b.kind === "list") return '<div class="cs-p-line"><p lang="' + lc + '">' + esc(b.text) + '</p><ol lang="' + lc + '">' + b.items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ol></div>";
-      if (b.kind === "sign") return '<div class="cs-sign" lang="' + lc + '">' + b.rows.map(function (r) {
-          return '<div class="cs-sign-row"><b>' + esc(r.role) + "</b>" + r.fields.map(function (f) {
+      if (b.kind === "footnote") return '<p class="cs-p-line cs-sign-f" lang="' + lc + '">' + esc(b.text) + "<i></i></p>";
+      if (b.kind === "sign") return '<div class="' + signCls + '" lang="' + lc + '">' + b.rows.map(function (r) {
+          return '<div class="' + rowCls + ' cs-sign-r"><b>' + esc(r.role) + "</b>" + r.fields.map(function (f) {
             return '<span class="cs-sign-f">' + esc(f.label) + ":" + (f.value ? '<span class="cs-filled">' + esc((f.pre ? f.pre + " " : "") + f.value) + "</span>" : (f.pre ? '<span class="cs-filled">' + esc(f.pre) + "</span>" : "") + "<i></i>") + "</span>"; }).join("") + "</div>"; }).join("") + "</div>";
       return "";
     }).join("");
   }
-  function paperText(p, lc) {
-    return paperModel(p, lc).map(function (b) {
+  function paperText(p, lc, kind) {
+    return modelFor(p, lc, kind).map(function (b) {
       if (b.kind === "title") return b.text;
       if (b.kind === "line") return textFill(b.text);
       if (b.kind === "list") return b.text + "\n" + b.items.map(function (i, k) { return (k + 1) + ". " + i; }).join("\n");
+      if (b.kind === "footnote") return b.text + " ____________";
       if (b.kind === "sign") return b.rows.map(function (r) { return r.role + "\n" + r.fields.map(function (f) { return "  " + f.label + ": " + (f.pre ? f.pre + " " : "") + (f.value || "____________"); }).join("\n"); }).join("\n\n");
       return "";
     }).filter(Boolean).join("\n\n");
   }
+
+  /* ---- Print / PDF: an A4 sheet for a hospital consent addendum, built only when asked and removed after printing ---- */
+  var HOSPITAL_FIELDS = ["Hospital", "UHID", "IPD no.", "Ward / bed"];
+  function printHTML(p, lc, kind) {
+    var m = modelFor(p, lc, kind), f = form(p);
+    var head = '<div class="ps-fields">' + HOSPITAL_FIELDS.map(function (k) { return '<span class="ps-field"><b>' + esc(k) + "</b><i></i></span>"; }).join("") + "</div>";
+    var body = m.map(function (b) {
+      if (b.kind === "title") return '<h1 class="ps-title" lang="' + lc + '">' + esc(b.text) + "</h1>";
+      if (b.kind === "line") return '<p class="ps-line" lang="' + lc + '">' + htmlFill(b.text) + "</p>";
+      if (b.kind === "list") return '<div class="ps-block" lang="' + lc + '"><p class="ps-line">' + esc(b.text) + '</p><ol class="ps-list' + (b.items.length > 8 ? " two-col" : "") + '">' + b.items.map(function (i) { return "<li>" + esc(i) + "</li>"; }).join("") + "</ol></div>";
+      if (b.kind === "footnote") return '<p class="ps-line ps-foot" lang="' + lc + '">' + esc(b.text) + " <i></i></p>";
+      if (b.kind === "sign") {
+        var fl = DATA.pattern.signature.fields, cols = ["name", "relation", "sign", "date", "time"];
+        return '<table class="ps-sign" lang="' + lc + '"><thead><tr><th></th>' + cols.map(function (k) { return "<th>" + esc(fl[k][lc] || fl[k].en) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+          b.rows.map(function (r) {
+            var by = {}; r.fields.forEach(function (x) { by[x.key] = x; });
+            return "<tr><th>" + esc(r.role) + "</th>" + cols.map(function (k) {
+              var x = by[k]; if (!x) return '<td class="na"></td>';
+              return "<td>" + (x.value ? esc((x.pre ? x.pre + " " : "") + x.value) : x.pre ? esc(x.pre) : "") + "</td>"; }).join("") + "</tr>"; }).join("") + "</tbody></table>";
+      }
+      return "";
+    }).join("");
+    var note = kind === "refusal" ? '<p class="ps-note">' + esc(DATA.refusal.doctorNote) + "</p>" : "";
+    return '<article class="print-sheet" data-kind="' + kind + '">' + head + body + note +
+      '<footer class="ps-footer"><span>' + esc(p.name) + (kind === "refusal" ? " · " + (f.rfMode === "lama" ? "LAMA" : "Refusal of treatment") : " · Consent addendum") +
+      "</span><span>Prepared with Insula Neuro Score · use with your hospital's approved form</span></footer></article>";
+  }
+  function printSheet(p, lc, kind) {
+    var host = document.getElementById("print-root");
+    if (!host) { host = document.createElement("div"); host.id = "print-root"; document.body.appendChild(host); }
+    host.innerHTML = printHTML(p, lc, kind);
+    var cleanup = function () { host.innerHTML = ""; global.removeEventListener("afterprint", cleanup); };
+    global.addEventListener("afterprint", cleanup);
+    setTimeout(cleanup, 60000);   // names never linger in the page
+    try {
+      if (global.Android && global.Android.print) global.Android.print(p.name);
+      else global.print();
+    } catch (e) { cleanup(); return false; }
+    return true;
+  }
+
+  /* ---- form controls ---- */
   function input(id, label, value, o) {
     o = o || {};
     var tag = o.multiline ? '<textarea rows="3"' : '<input type="text"';
-    return '<div class="cs-field"><label for="csf-' + id + '">' + esc(label) + "</label>" + tag + ' id="csf-' + id + '" data-cs-field="' + id + '" autocomplete="off"' +
+    var key = o.key || id;
+    return '<div class="cs-field"><label for="csf-' + id + '">' + esc(label) + "</label>" + tag + ' id="csf-' + id + '" data-cs-field="' + key + '" autocomplete="off"' +
       (o.lang ? ' lang="' + esc(o.lang) + '"' : "") + (o.placeholder ? ' placeholder="' + esc(o.placeholder) + '"' : "") + (o.multiline ? ">" + esc(value) + "</textarea>" : ' value="' + esc(value) + '">') +
-      (o.reset ? '<button type="button" class="cs-reset" data-cs-reset="' + id + '">Use suggested text</button>' : "") + "</div>";
+      (o.reset ? '<button type="button" class="cs-reset" data-cs-reset="' + key + '">Use suggested text</button>' : "") + "</div>";
   }
-  function prefixed(id, label, pre, value) {
+  function prefixed(id, key, label, pre, value) {
     return '<div class="cs-field"><label for="csf-' + id + '">' + esc(label) + '</label><div class="cs-prefixed">' + pre +
-      '<input type="text" id="csf-' + id + '" data-cs-field="' + id + '" autocomplete="off" value="' + esc(value) + '"></div></div>';
+      '<input type="text" id="csf-' + id + '" data-cs-field="' + key + '" autocomplete="off" value="' + esc(value) + '"></div></div>';
   }
-  function check(id, label, on) {
-    return '<label class="cs-check-row"><input type="checkbox" data-cs-toggle="' + id + '"' + (on ? " checked" : "") + "><span>" + esc(label) + "</span></label>";
+  function check(id, label, on, attr) {
+    return '<label class="cs-check-row"><input type="checkbox" ' + (attr || "data-cs-toggle") + '="' + id + '"' + (on ? " checked" : "") + "><span>" + esc(label) + "</span></label>";
   }
+  function seg(label, id, act, options, value) {
+    return '<div class="cs-field"><span class="cs-field-l" id="' + id + '">' + esc(label) + '</span><div class="segmented" role="group" aria-labelledby="' + id + '">' +
+      options.map(function (o) { return '<button type="button" data-act="' + act + '" data-value="' + o[0] + '" aria-pressed="' + (value === o[0]) + '">' + esc(o[1]) + "</button>"; }).join("") + "</div></div>";
+  }
+  function namesFields(f, sfx) {
+    return '<div class="cs-form-grid">' + prefixed("doctor" + sfx, "doctor", "Doctor's name", '<span class="cs-pre" aria-hidden="true">' + esc(docPrefix("en")) + "</span>", f.doctor) +
+      prefixed("patient" + sfx, "patient", "Patient's name", '<select class="cs-pre-sel" data-cs-field="pprefix" aria-label="Patient title"><option value="">Title</option>' +
+        ((DATA.prefixes || {}).patient || []).map(function (o) { return '<option value="' + esc(o.id) + '"' + (f.pprefix === o.id ? " selected" : "") + ">" + esc(o.en) + "</option>"; }).join("") + "</select>", f.patient) + "</div>";
+  }
+  function signerFields(f, sfx) {
+    return seg("Who is signing", "cs-signer-l" + sfx, "consent-signer", [["patient", "Patient"], ["relatives", "Relatives"], ["both", "Both"]], f.signer) +
+      '<div class="cs-field cs-nrel"' + (f.signer === "patient" ? " hidden" : "") + '><span class="cs-field-l" id="cs-nrel-l' + sfx + '">Relatives signing</span>' +
+      '<div class="cs-stepper" role="group" aria-labelledby="cs-nrel-l' + sfx + '"><button type="button" data-cs-step="-1" aria-label="Fewer relatives"' + (nRelatives(f) <= 1 ? " disabled" : "") + ">" + UI.icon("minus") +
+      '</button><output class="cs-nrel-n" aria-live="polite">' + nRelatives(f) + '</output><button type="button" data-cs-step="1" aria-label="More relatives"' + (nRelatives(f) >= 4 ? " disabled" : "") + ">" + UI.icon("plus") + "</button></div>" +
+      '<span class="cs-field-hint">One signature row for each relative (1 to 4).</span></div>';
+  }
+  function interpFields(f, sfx) {
+    return check("interpreter", "Interpreter used", f.interpreter) +
+      '<div class="cs-interp"' + (f.interpreter ? "" : " hidden") + '><div class="cs-form-grid">' + input("ilang" + sfx, "Language used", f.ilang, { key: "ilang" }) + input("iname" + sfx, "Interpreter's name", f.iname, { key: "iname" }) + "</div>" +
+      input("irel" + sfx, "Interpreter's relation or role", f.irel, { key: "irel" }) + "</div>";
+  }
+  function outputButtons(p, kind) {
+    return '<div class="btn-row cs-copy-row">' + UI.PrimaryButton({ label: "Copy text", icon: "copy", act: "consent-copy", data: { id: p.id, kind: kind } }) +
+      UI.SecondaryButton({ label: "Print / PDF", icon: "print", act: "consent-print", data: { id: p.id, kind: kind } }) + "</div>";
+  }
+  var MEMO = '<p class="cs-form-note">' + UI.icon("info") + "<span>What you type stays on this screen only. It is not saved on the device and is cleared when the app closes.</span></p>";
   function paperHTML(p, lc) {
     var f = form(p), ph = DATA.pattern.placeholders;
-    var signer = '<div class="cs-field"><span class="cs-field-l" id="cs-signer-l">Who is signing</span><div class="segmented" role="group" aria-labelledby="cs-signer-l">' +
-      [["patient", "Patient"], ["relatives", "Relatives"], ["both", "Both"]].map(function (o) {
-        return '<button type="button" data-act="consent-signer" data-value="' + o[0] + '" aria-pressed="' + (f.signer === o[0]) + '">' + o[1] + "</button>"; }).join("") + "</div></div>";
-    var details = '<div class="cs-form">' +
-      '<p class="cs-form-note">' + UI.icon("info") + "<span>What you type stays on this screen only. It is not saved on the device.</span></p>" +
-      '<div class="cs-form-grid">' + prefixed("doctor", "Doctor's name", '<span class="cs-pre" aria-hidden="true">' + esc(docPrefix("en")) + "</span>", f.doctor) +
-        prefixed("patient", "Patient's name", '<select class="cs-pre-sel" data-cs-field="pprefix" aria-label="Patient title"><option value="">Title</option>' +
-          ((DATA.prefixes || {}).patient || []).map(function (o) { return '<option value="' + esc(o.id) + '"' + (f.pprefix === o.id ? " selected" : "") + ">" + esc(o.en) + "</option>"; }).join("") + "</select>", f.patient) + "</div>" +
+    var details = '<div class="cs-form">' + MEMO + namesFields(f, "") +
       input("dx", "Diagnosis in simple words (" + langOf(lc).name + ")", fieldVal(f, "dx", lc, dxDefault(p, lc)), { multiline: true, lang: lc, reset: !!p.diagnosis, placeholder: ph.diagnosis[lc] || ph.diagnosis.en }) +
       input("plain", "Operation in simple words (" + langOf(lc).name + ")", fieldVal(f, "plain", lc, plainDefault(p, lc)), { multiline: true, lang: lc, reset: true }) +
-      input("side", "Side / level", f.side, { placeholder: "e.g. left, L4–L5" }) + signer +
+      input("side", "Side / level", f.side, { placeholder: "e.g. left, L4–L5" }) + signerFields(f, "") +
       '<div class="cs-checks">' +
-        check("emergency", "Emergency, life-saving operation", f.emergency) +
-        check("interpreter", "Interpreter used", f.interpreter) +
-        '<div class="cs-interp"' + (f.interpreter ? "" : " hidden") + '><div class="cs-form-grid">' + input("ilang", "Language used", f.ilang) + input("iname", "Interpreter's name", f.iname) + "</div>" + input("irel", "Interpreter's relation or role", f.irel) + "</div>" +
+        check("emergency", "Emergency, life-saving operation", f.emergency) + interpFields(f, "") +
         check("witness", "Witness present", f.witness) +
         check("blood", "Blood transfusion may be needed", f.blood) +
         check("extension", "Additional procedure if something unexpected is found", f.extension) +
       "</div></div>";
-    return details + '<h3 class="sub-h">Preview</h3><div class="cs-paper" id="cs-preview">' + previewHTML(p, lc) + "</div>" +
-      '<div class="btn-row cs-copy-row">' + UI.PrimaryButton({ label: "Copy text", icon: "copy", act: "consent-copy", data: { id: p.id } }) + "</div>" +
-      '<p class="cs-legend"><span class="cs-ph">Highlighted</span> blanks are filled in by hand; <span class="cs-filled">underlined</span> text comes from the details above.</p>';
+    return details + '<h3 class="sub-h">Preview</h3><div class="cs-paper" id="cs-preview">' + previewHTML(p, lc, "consent") + "</div>" + outputButtons(p, "consent") +
+      '<p class="cs-legend"><span class="cs-ph">Highlighted</span> blanks are filled in by hand; <span class="cs-filled">underlined</span> text comes from the details above. Print / PDF lays this out on an A4 sheet with hospital fields and a signature table.</p>';
+  }
+  function refusalHTML(p, lc) {
+    var f = form(p), RF = DATA.refusal;
+    var risks = RF.risks.map(function (x) { return check(x.id, x.en, f.rfRisks[x.id], "data-rf-risk"); }).join("");
+    var warn = RF.warn.map(function (x) { return check(x.id, x.en, f.rfWarn[x.id], "data-rf-warn"); }).join("");
+    var form_ = '<div class="cs-form">' + MEMO +
+      seg("What is being recorded", "rf-mode-l", "rf-mode", [["refuse", "Refuses treatment"], ["lama", "Leaves (LAMA)"]], f.rfMode) +
+      '<p class="cs-field-hint">Use it when, after a full explanation, the patient or the family decline the treatment advised (for example, evacuation of an extradural haematoma, or an EVD for acute hydrocephalus), or decide to leave against medical advice. Keep trying to help: the decision can be changed at any time.</p>' +
+      namesFields(f, "-rf") +
+      input("dx-rf", "Diagnosis in simple words (" + langOf(lc).name + ")", fieldVal(f, "dx", lc, dxDefault(p, lc)), { key: "dx", multiline: true, lang: lc }) +
+      input("plain-rf", "Treatment advised, in simple words (" + langOf(lc).name + ")", fieldVal(f, "plain", lc, plainDefault(p, lc)), { key: "plain", multiline: true, lang: lc }) +
+      '<div class="cs-checks">' + check("rfUrgent", "Treatment is needed urgently", f.rfUrgent) + "</div>" +
+      '<div class="cs-field"><span class="cs-field-l">Risks of refusing or delaying, explained</span><div class="cs-checks">' + risks + "</div>" +
+        input("rf-other", "Other risks explained (" + langOf(lc).name + ", optional)", f.rfOther, { key: "rfOther", lang: lc }) + "</div>" +
+      input("rf-alt", "Alternatives discussed, and their limits (" + langOf(lc).name + ")", f.rfAlt, { key: "rfAlt", multiline: true, lang: lc, placeholder: "e.g. treatment in another hospital; medicines alone, which cannot remove the clot" }) +
+      seg("Who decided", "rf-dec-l", "rf-decider", [["patient", "The patient (able to decide)"], ["relative", "A relative (patient cannot decide)"]], f.rfDecider) +
+      '<div class="cs-form-grid rf-decider"' + (f.rfDecider === "relative" ? "" : " hidden") + ">" + input("rf-dname", "Name of the relative deciding", f.rfDname, { key: "rfDname" }) + input("rf-drel", "Relation to the patient", f.rfDrel, { key: "rfDrel" }) + "</div>" +
+      '<p class="cs-field-hint">Before recording who decided, check and note the patient\'s level of consciousness (GCS) and pupils.</p>' +
+      '<div class="cs-field"><span class="cs-field-l">Warning signs to come back for</span><div class="cs-checks">' + warn + "</div></div>" +
+      input("rf-reason", "Reason given (optional)", f.rfReason, { key: "rfReason", lang: lc }) +
+      signerFields(f, "-rf") + '<div class="cs-checks">' + interpFields(f, "-rf") + "</div>" +
+      '<p class="cs-field-hint">If someone declines to sign, write "Refused to sign" with the time, and have a member of staff witness it. Inform your senior, and follow your hospital\'s policy (including MLC or police intimation where it applies).</p>' +
+      "</div>";
+    return form_ + '<h3 class="sub-h">Preview</h3><div class="rf-paper" id="rf-preview">' + previewHTML(p, lc, "refusal") + "</div>" + outputButtons(p, "refusal");
   }
   function procedureBody(p, store) {
     var lc = currentLang(store), spec = DATA.specById[p.specialty];
     var head = '<div class="detail-head"><p class="abbr cs-head">' + esc(p.name) + '</p><div class="badges"><a href="#/consent/c/' + esc(spec.id) + '" data-nav>' + esc(spec.name) + "</a></div>" + relatedHTML(p) + "</div>";
     var notes = p.notes.length ? UI.Collapsible({ key: "cs-notes", title: "Points for this procedure", icon: "bulb", count: p.notes.length, body: bulletList(p.notes) }) : "";
-    return head + langPicker(lc) + '<div id="cs-review">' + reviewBanner(lc) + "</div>" +
+    return head + langPicker(lc, store) + '<div id="cs-review">' + reviewBanner(lc) + "</div>" +
       '<div class="cs-stack" data-proc="' + esc(p.id) + '">' +
       UI.Collapsible({ key: "cs-explain", title: "What to explain", icon: "compass", body: explainHTML(p, lc) }) +
       UI.Collapsible({ key: "cs-risks", title: "Complications to explain", icon: "warning", count: p.risks.length, body: risksHTML(p, lc) }) +
@@ -265,6 +419,7 @@
       UI.Collapsible({ key: "cs-dontforget", title: "Don't forget", icon: "consent", open: false, count: DATA.checklist.reduce(function (n, c) { return n + c.items.length; }, 0),
         body: DATA.checklist.map(function (c) { return '<h3 class="sub-h">' + esc(c.title) + "</h3>" + bulletList(c.items.map(function (i) { return i.text; })); }).join("") }) +
       UI.Collapsible({ key: "cs-paper", title: "How to put this on paper", icon: "guide", open: false, cls: "cs-paper-sec", body: paperHTML(p, lc) }) +
+      (DATA.refusal ? UI.Collapsible({ key: "cs-refusal", title: "Refusal of treatment / LAMA", icon: "warning", open: false, cls: "cs-refusal-sec", body: refusalHTML(p, lc) }) : "") +
       "</div>" +
       '<p class="fineprint">A teaching aid. Use your hospital\'s approved consent form.</p>';
   }
@@ -273,36 +428,65 @@
   function ctx(el) {
     var host = el.closest("[data-proc]"); if (!host || !DATA) return null;
     var p = DATA.byId[host.getAttribute("data-proc")]; if (!p) return null;
-    var lc = langOf((global.Store && global.Store.get().consentLang) || "en").code;
+    var lc = currentLang(global.Store);
     return { p: p, lc: lc, f: form(p) };
   }
-  function refreshPreview(c) { var pv = document.getElementById("cs-preview"); if (pv) pv.innerHTML = previewHTML(c.p, c.lc); }
+  function refreshPreview(c) {
+    var pv = document.getElementById("cs-preview"); if (pv) pv.innerHTML = previewHTML(c.p, c.lc, "consent");
+    var rv = document.getElementById("rf-preview"); if (rv) rv.innerHTML = previewHTML(c.p, c.lc, "refusal");
+  }
+  function syncSigner(c) {
+    document.querySelectorAll('[data-act="consent-signer"]').forEach(function (x) { x.setAttribute("aria-pressed", String(x.getAttribute("data-value") === c.f.signer)); });
+    document.querySelectorAll(".cs-nrel").forEach(function (x) { x.hidden = c.f.signer === "patient"; });
+    var n = nRelatives(c.f);
+    document.querySelectorAll(".cs-nrel-n").forEach(function (x) { x.textContent = n; });
+    document.querySelectorAll('[data-cs-step="-1"]').forEach(function (x) { x.disabled = n <= 1; });
+    document.querySelectorAll('[data-cs-step="1"]').forEach(function (x) { x.disabled = n >= 4; });
+  }
   document.addEventListener("input", function (ev) {
     var k = ev.target.getAttribute && ev.target.getAttribute("data-cs-field"); if (!k) return;
     var c = ctx(ev.target); if (!c) return;
     if (k === "dx" || k === "plain") c.f[k][c.lc] = ev.target.value; else c.f[k] = ev.target.value;
+    // the same detail appears in both forms: keep the other copy in step
+    document.querySelectorAll('[data-cs-field="' + k + '"]').forEach(function (x) { if (x !== ev.target && x.value !== ev.target.value) x.value = ev.target.value; });
     refreshPreview(c);
   });
   document.addEventListener("change", function (ev) {
-    var k = ev.target.getAttribute && ev.target.getAttribute("data-cs-toggle"); if (!k) return;
-    var c = ctx(ev.target); if (!c) return;
-    c.f[k] = ev.target.checked;
-    if (k === "interpreter") { var box = document.querySelector(".cs-interp"); if (box) box.hidden = !ev.target.checked; }
+    var t = ev.target; if (!t.getAttribute) return;
+    var k = t.getAttribute("data-cs-toggle"), rk = t.getAttribute("data-rf-risk"), wk = t.getAttribute("data-rf-warn");
+    if (!k && !rk && !wk) return;
+    var c = ctx(t); if (!c) return;
+    if (rk) c.f.rfRisks[rk] = t.checked;
+    else if (wk) c.f.rfWarn[wk] = t.checked;
+    else {
+      c.f[k] = t.checked;
+      document.querySelectorAll('[data-cs-toggle="' + k + '"]').forEach(function (x) { x.checked = t.checked; });
+      if (k === "interpreter") document.querySelectorAll(".cs-interp").forEach(function (box) { box.hidden = !t.checked; });
+    }
     refreshPreview(c);
   });
   document.addEventListener("click", function (ev) {
-    var b = ev.target.closest && ev.target.closest("[data-cs-reset], [data-act='consent-signer']"); if (!b) return;
+    var b = ev.target.closest && ev.target.closest("[data-cs-reset], [data-cs-step], [data-act='consent-signer'], [data-act='rf-mode'], [data-act='rf-decider'], [data-act='consent-print']"); if (!b || b.disabled) return;
     var c = ctx(b); if (!c) return;
+    var act = b.getAttribute("data-act");
     if (b.hasAttribute("data-cs-reset")) {
       var k = b.getAttribute("data-cs-reset"); delete c.f[k][c.lc];
-      var el = document.getElementById("csf-" + k); if (el) el.value = k === "dx" ? dxDefault(c.p, c.lc) : plainDefault(c.p, c.lc);
-    } else {
-      c.f.signer = b.getAttribute("data-value");
+      document.querySelectorAll('[data-cs-field="' + k + '"]').forEach(function (el) { el.value = k === "dx" ? dxDefault(c.p, c.lc) : plainDefault(c.p, c.lc); });
+    } else if (b.hasAttribute("data-cs-step")) {
+      c.f.nrel = Math.max(1, Math.min(4, nRelatives(c.f) + Number(b.getAttribute("data-cs-step")))); syncSigner(c);
+    } else if (act === "consent-signer") {
+      c.f.signer = b.getAttribute("data-value"); syncSigner(c);
+    } else if (act === "rf-mode" || act === "rf-decider") {
+      if (act === "rf-mode") c.f.rfMode = b.getAttribute("data-value"); else c.f.rfDecider = b.getAttribute("data-value");
       b.parentNode.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+      var dec = document.querySelector(".rf-decider"); if (dec) dec.hidden = c.f.rfDecider !== "relative";
+    } else if (act === "consent-print") {
+      printSheet(c.p, c.lc, b.getAttribute("data-kind") || "consent"); return;
     }
     refreshPreview(c);
   });
 
   global.Consent = { load: load, rootBody: rootBody, specialtyBody: specialtyBody, procedureBody: procedureBody, checklistBody: checklistBody,
-    renderSearch: renderSearch, paperText: paperText, data: function () { return DATA; }, langOf: function (c) { return langOf(c); } };
+    renderSearch: renderSearch, paperText: paperText, printHTML: printHTML, enabledLangs: enabledLangs, currentLang: currentLang,
+    data: function () { return DATA; }, langOf: function (c) { return langOf(c); } };
 })(window);

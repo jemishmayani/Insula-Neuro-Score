@@ -28,8 +28,8 @@ async def main():
             await go(pg, "#/home")
 
             # ---------- 1. order + empty states ----------
-            check("Home order: Search, Priority groups (default quick groups), Favorite scores, Favorite guides, Recent calculators, Recent guides, Priority scores",
-                  await pg.evaluate("document.querySelector('#page-body').previousElementSibling.previousElementSibling.classList.contains('searchbar')") and
+            check("Home order: Search (in the header), tiles, Priority groups (default quick groups), Favorite scores, Favorite guides, Recent calculators, Recent guides, Priority scores",
+                  await pg.evaluate("!!document.querySelector('.appbar.hero .searchbar #search') && document.querySelector('#page-body').firstElementChild.classList.contains('home-tiles')") and
                   await home_ids(pg) == ["home-priorityGroups", "home-favorites", "home-favoriteGuides", "home-recentCalc", "home-recentGuide", "home-priorityScores"])
             dchips = [c.split("\n")[0].strip() for c in await pg.locator("#home-priorityGroups .chip").all_inner_texts()]
             check("default priority groups on a fresh install: Quick Clinical Examination, Neurotrauma, Vascular", dchips == ["Quick Clinical Examination", "Neurotrauma", "Vascular"], str(dchips))

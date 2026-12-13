@@ -4,7 +4,7 @@ Offline-first clinical calculation and reference app for Neurology, Neurosurgery
 
 > Not a diagnostic or treatment tool. The app calculates validated scores, explains them, and shows their limitations.
 
-## Status: v0.16.0. **Not clinically ready**
+## Status: v0.17.0. **Not clinically ready**
 
 87 scores and grades are implemented. Each was checked against its cited sources before implementation and is pending independent clinician review. Unresolved issues are listed in the [medical content audit](docs/MEDICAL-CONTENT-AUDIT.md).
 
@@ -41,7 +41,7 @@ Only implemented scores appear in the app.
 
 ## Consent guide
 
-A **Consent** tab (v0.13) for residents taking consent for neurosurgical procedures: 11 sub-specialties, 68 procedures (including critical care procedures). Each procedure shows what to explain (purpose, the operation in simple words), the complications in **English, Hindi, Marathi or Gujarati**, procedure-specific points, a "Don't forget" checklist, and **How to put this on paper**: the full sentence pattern in the chosen language, with placeholders, signature block and Copy text. Content: `content_src/consent/` → `app/assets/content/consent.json`. Languages come from a registry, so adding one is a content change. All non-English wording needs review by native-speaking clinicians; it is a teaching aid, not a consent form. See [docs/CONSENT.md](docs/CONSENT.md).
+A **Consent** tab (v0.13) for residents taking consent for neurosurgical procedures: 11 sub-specialties, 68 procedures (including critical care procedures). Each procedure shows what to explain (purpose, the operation in simple words), the complications in **English, Hindi, Marathi or Gujarati**, procedure-specific points, a "Don't forget" checklist, and **How to put this on paper**: the full sentence pattern in the chosen language, with placeholders, signature block (1–4 relatives), Copy text and Print / PDF on an A4 consent-addendum sheet, plus a **Refusal of treatment / LAMA** record in the same four languages. Content: `content_src/consent/` → `app/assets/content/consent.json`. Languages come from a registry, so adding one is a content change. All non-English wording needs review by native-speaking clinicians; it is a teaching aid, not a consent form. See [docs/CONSENT.md](docs/CONSENT.md).
 
 ## Principles
 
@@ -51,7 +51,7 @@ A **Consent** tab (v0.13) for residents taking consent for neurosurgical procedu
 
 ## Documentation
 
-[Architecture](docs/ARCHITECTURE.md) · [Score model](docs/SCORE-MODEL.md) · [Content audit](docs/CONTENT-AUDIT.md) · [Calculation audit](docs/CALCULATION-AUDIT.md) · [Medical content audit](docs/MEDICAL-CONTENT-AUDIT.md) · [Performance](docs/PERFORMANCE.md) · [Consent guide](docs/CONSENT.md) · v0.10 notes: [docs/V0.10.md](docs/V0.10.md) · Phase reports: [1](docs/PHASE-1.md) [2](docs/PHASE-2.md) [3](docs/PHASE-3.md) [4](docs/PHASE-4.md) [5](docs/PHASE-5.md) [6](docs/PHASE-6.md) [7](docs/PHASE-7.md) [8](docs/PHASE-8.md)
+[Architecture](docs/ARCHITECTURE.md) · [Score model](docs/SCORE-MODEL.md) · [Content audit](docs/CONTENT-AUDIT.md) · [Calculation audit](docs/CALCULATION-AUDIT.md) · [Medical content audit](docs/MEDICAL-CONTENT-AUDIT.md) · [Performance](docs/PERFORMANCE.md) · [Consent guide](docs/CONSENT.md) · Fonts: SIL Open Font License, [docs/fonts](docs/fonts) · v0.10 notes: [docs/V0.10.md](docs/V0.10.md) · Phase reports: [1](docs/PHASE-1.md) [2](docs/PHASE-2.md) [3](docs/PHASE-3.md) [4](docs/PHASE-4.md) [5](docs/PHASE-5.md) [6](docs/PHASE-6.md) [7](docs/PHASE-7.md) [8](docs/PHASE-8.md)
 
 ## Repository layout
 

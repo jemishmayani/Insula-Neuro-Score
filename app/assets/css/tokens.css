@@ -1,21 +1,21 @@
 /* =========================================================================
-   Insula Neuro Score — Design tokens
+   Insula Neuro Score — Design tokens (v0.17: Tide colours, Atlas layout, Poppins + Noto Sans)
    The ONLY file allowed to contain colour values. Screens and components
    reference semantic tokens (var(--color-…)) exclusively.
    ========================================================================= */
 
 :root {
-  /* ---- Brand ---- */
-  --brand-500: #00A6B2;            /* primary accent (fills, indicators) */
-  --brand-700: #00747D;            /* primary text/links on light: 5.1:1 on white */
-  --brand-300: #4FD0D9;            /* primary text/links on dark */
-  --brand-050: #E2F4F5;
-  --brand-900: #0F3236;
-  --brand-600: #00939E;            /* accessible teal for UI components on light surfaces (3.6:1 on white) */
-  --brand-mark-bg: #7E7B9A;        /* app icon background */
+  /* ---- Brand (v0.17 "Island": navy island, gold contours) ---- */
+  --brand-navy: #123C69;           /* island / header band */
+  --brand-gold: #F2C14E;           /* accent fills, active states */
+  --brand-gold-text: #8A5F00;      /* gold as text on light surfaces: 5.6:1 on white */
+  --brand-mark-bg: #F2C14E;        /* app icon background */
 
   /* ---- Typography ---- */
-  --font-family: "Atkinson", "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-family: "Noto Sans", "Noto Sans Devanagari", "Noto Sans Gujarati", "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Poppins", "Noto Sans", "Noto Sans Devanagari", "Noto Sans Gujarati", system-ui, sans-serif;   /* headings */
+  --font-wordmark: "Bebas Neue", "Poppins", system-ui, sans-serif;   /* INSULA wordmark only */
+  --weight-semibold: 600;
   --text-xs: 0.78rem;
   --text-sm: 0.875rem;
   --text-md: 1rem;
@@ -34,7 +34,9 @@
 
   /* ---- Shape ---- */
   --radius-sm: 4px;
-  --radius-md: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 22px;
   --radius-pill: 999px;
   --border-width: 1px;
   --border-width-strong: 1.5px;
@@ -42,36 +44,61 @@
   /* ---- Sizing ---- */
   --touch-target: 48px;
   --appbar-height: 56px;
-  --bottomnav-height: 64px;
+  --bottomnav-height: 84px;          /* space kept clear under content for the floating capsule */
+  --capsule-height: 62px;
   --rail-width: 88px;
   --content-max: 46rem;
   --content-wide-max: 76rem;
 
+  /* ---- Print (A4 sheets are always black on white, whatever the theme) ---- */
+  --print-ink: #000000; --print-paper: #FFFFFF; --print-soft: #444444; --print-rule: #999999; --print-dash: #555555; --print-fill: #EEF1F4; --print-na: #F3F3F3;
+
   /* ---- Motion ---- */
-  --motion-fast: 120ms;
+  --motion-fast: 140ms;
+  --motion-med: 260ms;
+  --motion-zoom: 320ms;
   --motion-ease: cubic-bezier(.2, 0, 0, 1);
 }
 
 /* ---- Light theme (default) ---- */
 :root, :root[data-theme="light"] {
   color-scheme: light;
-  --color-bg: #F5F8F9;
+  --color-bg: #F3F6FA;
   --color-surface: #FFFFFF;
   --color-surface-raised: #FFFFFF;
-  --color-surface-sunken: #EDF2F4;
-  --color-text: #13242B;
-  --color-text-muted: #56676E;
-  --color-text-inverse: #F5F8F9;
-  --color-border: #DAE2E5;
-  --color-border-strong: #B8C6CB;
-  --color-scrim: rgba(13, 24, 28, 0.45);
+  --color-surface-sunken: #EAF0F6;
+  --color-text: #10233A;
+  --color-text-muted: #56677B;
+  --color-text-inverse: #F3F6FA;
+  --color-border: #D6DFEA;
+  --color-border-strong: #A9B8C8;
+  --color-scrim: rgba(10, 22, 38, 0.45);
+  --color-shadow: rgba(10, 22, 38, 0.16);
 
-  --color-primary: var(--brand-600);       /* UI components (radios, toggles, bars): ≥3:1 on white */
-  --color-primary-fill: var(--brand-700);  /* filled buttons carrying text: 5.1:1 with white */
+  --color-primary: #123C69;                /* UI components (radios, toggles, bars) */
+  --color-primary-fill: #123C69;           /* filled buttons carrying text */
   --color-on-primary: #FFFFFF;
-  --color-primary-text: var(--brand-700);
-  --color-primary-container: var(--brand-050);
-  --color-focus: var(--brand-500);
+  --color-primary-text: #123C69;
+  --color-primary-container: #E3ECF6;
+  --color-focus: #2E6CB0;
+  --color-accent: var(--brand-gold);       /* gold fills (active nav, language thumb, tile press edge) */
+  --color-on-accent: #123C69;
+  --color-accent-text: var(--brand-gold-text);
+  --color-accent-container: #FFF6DE;
+
+  /* Navy header band (same family in both themes) */
+  --color-hdr: #123C69;
+  --color-on-hdr: #FFFFFF;
+  --color-on-hdr-muted: #C9D6E6;
+  --color-hdr-line: rgba(255, 255, 255, 0.18);
+  --color-hdr-field: rgba(255, 255, 255, 0.12);
+  --color-hdr-contour: rgba(242, 193, 78, 0.22);
+  --color-hdr-accent: #F2C14E;
+
+  /* Consent frequency dots */
+  --color-band-common: #D97706;
+  --color-band-uncommon: #3B6FD8;
+  --color-band-rare: #7C8A9C;
 
   /* Semantic */
   --color-success: #17775A;      --color-success-container: #E3F3EC;
@@ -87,23 +114,40 @@
 /* ---- Dark theme ---- */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --color-bg: #0D181C;
-  --color-surface: #13232A;
-  --color-surface-raised: #182C34;
-  --color-surface-sunken: #0A1316;
-  --color-text: #E5EEF0;
-  --color-text-muted: #9DB0B6;
-  --color-text-inverse: #0D181C;
-  --color-border: #24363D;
-  --color-border-strong: #3A5059;
+  --color-bg: #0A1626;
+  --color-surface: #10213A;
+  --color-surface-raised: #142844;
+  --color-surface-sunken: #081220;
+  --color-text: #EAF0F7;
+  --color-text-muted: #9DB0C6;
+  --color-text-inverse: #0A1626;
+  --color-border: #24405F;
+  --color-border-strong: #3B5A7C;
   --color-scrim: rgba(0, 0, 0, 0.6);
+  --color-shadow: rgba(0, 0, 0, 0.45);
 
-  --color-primary: var(--brand-500);
-  --color-primary-fill: var(--brand-500);
-  --color-on-primary: #00262A;
-  --color-primary-text: var(--brand-300);
-  --color-primary-container: var(--brand-900);
-  --color-focus: var(--brand-300);
+  --color-primary: #F2C14E;
+  --color-primary-fill: #F2C14E;
+  --color-on-primary: #123C69;
+  --color-primary-text: #F2C14E;
+  --color-primary-container: #2B2612;
+  --color-focus: #F2C14E;
+  --color-accent: #F2C14E;
+  --color-on-accent: #123C69;
+  --color-accent-text: #F2C14E;
+  --color-accent-container: #2B2612;
+
+  --color-hdr: #0E2542;
+  --color-on-hdr: #EAF0F7;
+  --color-on-hdr-muted: #9DB0C6;
+  --color-hdr-line: #24405F;
+  --color-hdr-field: rgba(255, 255, 255, 0.08);
+  --color-hdr-contour: rgba(242, 193, 78, 0.16);
+  --color-hdr-accent: #F2C14E;
+
+  --color-band-common: #F59E0B;
+  --color-band-uncommon: #8FB0FF;
+  --color-band-rare: #7D90A8;
 
   --color-success: #55C99A;      --color-success-container: #12302A;
   --color-warning: #E6C24A;      --color-warning-container: #33290C;
@@ -122,8 +166,8 @@
   --border-width: 1.5px;
   --border-width-strong: 2px;
 }
-:root[data-theme="light"][data-contrast="high"] { --color-primary-text: #005158; --color-border-strong: #6E8288; }
-:root[data-theme="dark"][data-contrast="high"]  { --color-primary-text: #8FEAF0; --color-border-strong: #7E959D; }
+:root[data-theme="light"][data-contrast="high"] { --color-primary-text: #0A2440; --color-border-strong: #5E7086; --color-accent-text: #6B4A00; }
+:root[data-theme="dark"][data-contrast="high"]  { --color-primary-text: #FFD873; --color-border-strong: #7E98B5; --color-accent-text: #FFD873; }
 
 /* ---- Result / status state mapping (consumed by StatusBadge, ResultCard) ---- */
 .tone-favorable, .tone-normal, .tone-success { --tone: var(--color-success); --tone-container: var(--color-success-container); }

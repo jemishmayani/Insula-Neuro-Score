@@ -10,6 +10,8 @@ import android.graphics.Color;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
+import android.print.PrintAttributes;
+import android.print.PrintManager;
 import android.view.View;
 import android.view.Window;
 import android.webkit.JavascriptInterface;
@@ -56,6 +58,17 @@ public class MainActivity extends Activity {
             catch (Exception e) { runOnUiThread(new Runnable() { public void run() {
                 Toast.makeText(MainActivity.this, "No browser available", Toast.LENGTH_SHORT).show(); }}); }
         }
+        /** Prints the current page through Android's print service (Save as PDF or a printer). The page's print
+            CSS shows only the A4 sheet the app has just built in memory; nothing is written to storage by the app. */
+        @JavascriptInterface public void print(final String title) {
+            runOnUiThread(new Runnable() { public void run() {
+                PrintManager pm = (PrintManager) getSystemService(Context.PRINT_SERVICE);
+                if (pm == null || web == null) return;
+                String name = "Insula Neuro Score" + (title == null || title.isEmpty() ? "" : " - " + title);
+                pm.print(name, web.createPrintDocumentAdapter(name),
+                    new PrintAttributes.Builder().setMediaSize(PrintAttributes.MediaSize.ISO_A4).build());
+            }});
+        }
         @JavascriptInterface public void setSystemBars(final boolean dark) {
             runOnUiThread(new Runnable() { public void run() { applyBars(dark); }});
         }
@@ -63,14 +76,12 @@ public class MainActivity extends Activity {
 
     private void applyBars(boolean dark) {
         Window w = getWindow();
-        int c = Color.parseColor(dark ? "#0D181C" : "#F5F8F9");
-        w.setStatusBarColor(c);
-        w.setNavigationBarColor(dark ? Color.parseColor("#13232A") : Color.WHITE);
+        // Status bar matches the navy header band (light icons in both themes); navigation bar matches the page.
+        int c = Color.parseColor(dark ? "#0A1626" : "#F3F6FA");
+        w.setStatusBarColor(Color.parseColor(dark ? "#0E2542" : "#123C69"));
+        w.setNavigationBarColor(c);
         int flags = 0;
-        if (!dark) {
-            flags |= View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR;
-            if (Build.VERSION.SDK_INT >= 26) flags |= 0x00000010; // SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR
-        }
+        if (!dark && Build.VERSION.SDK_INT >= 26) flags |= 0x00000010; // SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR
         w.getDecorView().setSystemUiVisibility(flags);
         if (web != null) web.setBackgroundColor(c);
     }

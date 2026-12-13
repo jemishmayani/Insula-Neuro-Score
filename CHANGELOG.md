@@ -3,6 +3,38 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.17.0] - 2026-12-13
+Redesign ("Island"), print and PDF, refusal of treatment / LAMA records, and case notes.
+
+### Added
+- **New look, light and dark:** the Island logo and app icon, a navy header with contour lines, the "Your pocket neuro companion." headline, and a floating capsule navigation bar. Settings has System, Light and Dark.
+- **Fonts, bundled for offline use:** Poppins for headings, Noto Sans for body text (the same family as the Hindi, Marathi and Gujarati text), and Bebas Neue for the INSULA wordmark.
+- **Home tiles:** Calculate, Guide, Consent, Quick exam, Case notes and Favourites. Tiles show headings only and give press feedback, and each section opens with a zoom out of the tapped tile. With reduced motion switched on, sections open without the zoom.
+- **Case notes:** add any completed score with "Add to case notes", then copy or share one note for the admission sheet (for example GCS, Marshall, Rotterdam and ISS). A recalculated score replaces its earlier line. Case notes are kept in memory only and cleared by Clear (with Undo) or when the app closes.
+- **Favourites screen:** your favourite scores and guides together in one place.
+- **Consent, Print / PDF:** an A4 sheet laid out as a hospital consent addendum, with fields for hospital, UHID, IPD no. and ward / bed, the full text in the chosen language, and a signature table (name, relation, signature, date, time). The sheet is built only when you print and removed afterwards; Android's print service offers Save as PDF.
+- **Consent, relatives signing:** choose 1–4 relatives. The preview, the copied text and the printed sheet then show one signature row per relative, numbered when there is more than one.
+- **Refusal of treatment / LAMA:** on every procedure page, in all four languages, built on the same Samira Kohli principles as the consent. The record covers:
+  - the diagnosis, the treatment advised and why, and whether it is urgent;
+  - the risks of refusing or delaying it (ticked by default to suit the sub-specialty and editable, with space for other risks), and the alternatives discussed;
+  - who decided (the patient, or a named relative when the patient cannot decide);
+  - the decision itself (refusal, or leaving against medical advice);
+  - the right to change the decision and be treated on return, the warning signs to come back for, and a written summary given (LAMA);
+  - an optional reason, the interpreter, the doctor's declaration and signatures (with a staff witness);
+  - a "Refused to sign, witnessed by" line.
+
+  The printed sheet adds a doctor's note for informing the senior and for MLC / police intimation. There is no liability-waiver wording.
+- **Settings, consent languages:** switch each consent language on or off. At least one always stays on, and languages added in future updates will appear here.
+
+### Changed
+- **Consent language picker:** a single sliding toggle, with a gold thumb that slides to the chosen language.
+- **Complications:** each has a coloured dot on the left (common, uncommon, rare, or frequency not stated), with a key at the end of the list. Screen readers read each dot's meaning aloud.
+- **Result cards:** a bolder, full-width coloured header with a larger number.
+
+### Notes
+- All refusal / LAMA wording in Hindi, Marathi and Gujarati is new and needs review by native-speaking clinicians, like the rest of the consent text.
+- Typed names, case notes and printed sheets are never written to device storage.
+
 ## [0.16.0] - 2026-12-13
 Consent guide: name titles and natively written descriptions.
 

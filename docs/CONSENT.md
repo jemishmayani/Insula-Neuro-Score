@@ -86,13 +86,32 @@ The diagnosis and "operation in simple words" for every procedure are written se
 
 The Tracheostomy procedure combines the department's tracheostomy draft with a second draft list the department confirmed is also for tracheostomy. That second list's items for brain and spine surgery are not included: new neurological deficit, quadriplegia, subdural/extradural collection, CSF leak, implant failure or displacement, and recurrence. A further untitled draft (hydrocephalus, quadriplegia) was removed at the department's request.
 
+## Refusal of treatment / LAMA (v0.17)
+
+Source: `content_src/consent/refusal.py`, built into `consent.json` under `refusal`. Each procedure page has a **Refusal of treatment / LAMA** section, built on the same Samira Kohli elements as the consent:
+
+- the diagnosis, the treatment advised and why, and urgency;
+- the consequences of refusing or delaying it;
+- the alternatives discussed;
+- who decided, and their capacity (the patient, or a named relative when the patient cannot decide);
+- the decision itself: refusal, or leaving against medical advice;
+- the right to change the decision and be treated on return, and the warning signs to come back for;
+- for LAMA, a written summary given;
+- an optional reason, the interpreter, the doctor's declaration, and signatures with a staff witness.
+
+Risks of refusing and the warning signs are ticked by default to suit the sub-specialty (`default` lists; spine has its own list) and stay editable. There is no liability waiver or "no complaints" wording. The printed sheet adds a "Refused to sign, witnessed by" line and a doctor's note for informing the senior and for MLC / police intimation. The build fails if any refusal string is missing in a registered language. A new language needs these strings too.
+
+## Print / PDF and relatives (v0.17)
+
+**Print / PDF** builds an A4 consent-addendum sheet in memory: hospital, UHID, IPD no. and ward / bed fields, the text in the chosen language, and a signature table. It is removed after printing. On Android, the system print service offers Save as PDF. **Relatives signing** (1–4) sets the number of relative signature rows in the preview, the copied text and the printed sheet.
+
 ## Adding a language
 
 1. Add it to `LANGUAGES` in `content_src/consent/pattern.py` (code, English name, native name, script).
-2. Add the string for that code to every entry in `terms.py`, the aims and simple descriptions in `procedures.py`, and the pattern, placeholders, signature labels and procedure-specific sentences in `pattern.py`.
+2. Add the string for that code to every entry in `terms.py`, the aims and simple descriptions in `procedures.py`, the pattern, placeholders, signature labels and procedure-specific sentences in `pattern.py`, and the refusal / LAMA strings in `refusal.py`.
 3. Run `python3 content_src/consent/build_consent.py`. It refuses to build while any string is missing, and prints how many strings came from department drafts and how many need review.
 
-The app reads the language list from the content, so no code change is needed. A new script may need a system font. Android includes Noto fonts for Indian scripts.
+The app reads the language list from the content, so no code change is needed. The app bundles Noto Sans Devanagari and Noto Sans Gujarati. A new script may need its Noto font added to `app/assets/fonts`. A new language can be switched on or off in Settings → Consent languages.
 
 ## Review status
 
