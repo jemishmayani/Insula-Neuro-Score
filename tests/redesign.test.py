@@ -181,6 +181,16 @@ async def main():
             await pg.goto(U + "#/calculate/s/evans"); await pg.wait_for_selector(".diagram-svg")
             await pg.fill('input[data-input="fh"]', "40"); await pg.fill('input[data-input="sk"]', "125"); await pg.wait_for_timeout(250)
             check("Evans 40/125 = 0.32, ventriculomegaly", "0.32" in await pg.inner_text("#result") and "Ventriculomegaly" in await pg.inner_text("#result"))
+            # ---- v0.23.2: previews update lazily but correctly ----
+            await pg.goto(U + "#/consent/p/acdf"); await pg.wait_for_selector(".cs-paper-sec")
+            if not await pg.locator(".cs-paper-sec.is-open").count(): await pg.click(".cs-paper-sec > .cl-h .cl-btn")
+            if await pg.locator(".cs-refusal-sec.is-open").count(): await pg.click(".cs-refusal-sec > .cl-h .cl-btn")
+            await pg.wait_for_timeout(300)
+            await pg.fill("#csf-patient", "Lazy Preview Name"); await pg.wait_for_timeout(100)
+            check("consent preview updates while typing", "Lazy Preview Name" in await pg.inner_text("#cs-preview"))
+            check("closed refusal section is not rebuilt while typing (not built yet, or marked stale)", await pg.locator("#rf-preview").count() == 0 or await pg.get_attribute("#rf-preview", "data-stale") == "refusal")
+            await pg.click(".cs-refusal-sec > .cl-h .cl-btn"); await pg.wait_for_timeout(300)
+            check("opening the refusal section draws the name typed earlier", "Lazy Preview Name" in await pg.inner_text("#rf-preview"))
             # ---- v0.23: medication reference ----
             await pg.goto(U + "#/guide"); await pg.wait_for_selector("#reference")
             check("Guide shows the medication reference card", await pg.locator('#reference a[href="#/drugs"]').count() == 1)

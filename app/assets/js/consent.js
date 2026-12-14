@@ -477,8 +477,8 @@
       notes +
       UI.Collapsible({ key: "cs-dontforget", title: "Don't forget", icon: "consent", open: false, count: DATA.checklist.reduce(function (n, c) { return n + c.items.length; }, 0),
         body: DATA.checklist.map(function (c) { return '<h3 class="sub-h">' + esc(c.title) + "</h3>" + bulletList(c.items.map(function (i) { return i.text; })); }).join("") }) +
-      UI.Collapsible({ key: "cs-paper", title: "How to put this on paper", icon: "guide", open: false, cls: "cs-paper-sec", body: paperHTML(p, lc) }) +
-      (DATA.refusal ? UI.Collapsible({ key: "cs-refusal", title: "Refusal of treatment / LAMA", icon: "warning", open: false, cls: "cs-refusal-sec", body: refusalHTML(p, lc) }) : "") +
+      UI.Collapsible({ key: "cs-paper", title: "How to put this on paper", icon: "guide", open: false, cls: "cs-paper-sec", lazy: function () { return paperHTML(p, lc); } }) +
+      (DATA.refusal ? UI.Collapsible({ key: "cs-refusal", title: "Refusal of treatment / LAMA", icon: "warning", open: false, cls: "cs-refusal-sec", lazy: function () { return refusalHTML(p, lc); } }) : "") +
       "</div>" +
       '<p class="fineprint">A teaching aid. Use your hospital\'s approved consent form.</p>';
   }
@@ -490,10 +490,21 @@
     var lc = currentLang(global.Store);
     return { p: p, lc: lc, f: form(p) };
   }
-  function refreshPreview(c) {
-    var pv = document.getElementById("cs-preview"); if (pv) pv.innerHTML = previewHTML(c.p, c.lc, "consent");
-    var rv = document.getElementById("rf-preview"); if (rv) rv.innerHTML = previewHTML(c.p, c.lc, "refusal");
+  /* Previews are re-rendered only while they can be seen, and only when the text changed.
+     A preview inside a closed section is marked stale and drawn when the section opens. */
+  function drawPreview(id, kind, c) {
+    var el = document.getElementById(id); if (!el) return;
+    if (el.closest(".collapsible:not(.is-open)")) { el.setAttribute("data-stale", kind); return; }
+    var html = previewHTML(c.p, c.lc, kind);
+    if (el._html !== html) { el.innerHTML = html; el._html = html; }
+    el.removeAttribute("data-stale");
   }
+  function refreshPreview(c) { drawPreview("cs-preview", "consent", c); drawPreview("rf-preview", "refusal", c); }
+  document.addEventListener("click", function (ev) {
+    var h = ev.target.closest && ev.target.closest(".cl-btn"); if (!h) return;
+    var sec = h.closest(".collapsible"); if (!sec || !sec.querySelector("[data-stale]")) return;
+    var c = ctx(sec); if (c) sec.querySelectorAll("[data-stale]").forEach(function (el) { drawPreview(el.id, el.getAttribute("data-stale"), c); });
+  });
   function syncSigner(c) {
     document.querySelectorAll('[data-act="consent-signer"]').forEach(function (x) { x.setAttribute("aria-pressed", String(x.getAttribute("data-value") === c.f.signer)); });
     document.querySelectorAll(".cs-nrel").forEach(function (x) { x.hidden = c.f.signer === "patient"; });

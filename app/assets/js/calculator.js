@@ -260,6 +260,9 @@
       var sv = t && !t.partial && saved.some(function (x) { return String(x.label || "").toLowerCase() === t.key; });
       return { html: siteHTML(plan, t, saved), target: t && !t.partial ? t.label : "", saved: sv, key: JSON.stringify([saved, t, virtualSite]) };
     }
+    var FIELDS = {}, lastProg = null, lastBar = null;
+    var requiredCount = score.inputDefinitions.filter(function (d) { return d.required !== false; }).length;
+    function fieldEl(id) { var f = FIELDS[id]; if (!f || !f.isConnected) f = FIELDS[id] = el.querySelector('[data-field="' + id + '"]'); return f; }
     function update(changedId) {
       var r = Engine.calculate(score, answers); last = r;
       // Avoid unnecessary DOM work: rebuild the result panel only when the result actually changed.
@@ -271,29 +274,36 @@
         document.getElementById("result").innerHTML = resultHTML(score, r, links, opts.guideHref, !!opts.onCase, cui); lastSig = sig;
         var nl = document.getElementById("case-label"); if (nl && kept) nl.value = kept;
       }
-      // per-field errors & warning highlights
+      // per-field errors & warning highlights (touch the DOM only where something changed)
+      var errBy = {}, warnBy = {}, missBy = {};
+      r.errors.forEach(function (e) { if (e.inputId && !errBy[e.inputId]) errBy[e.inputId] = e; });
+      r.warnings.forEach(function (w) { (w.inputs || []).forEach(function (i) { warnBy[i] = true; }); });
+      r.missing.forEach(function (i) { missBy[i] = true; });
       score.inputDefinitions.forEach(function (d) {
-        var f = el.querySelector('[data-field="' + d.id + '"]'); if (!f) return;
-        var err = r.errors.filter(function (e) { return e.inputId === d.id; })[0];
-        var warn = r.warnings.some(function (w) { return (w.inputs || []).indexOf(d.id) >= 0; });
-        var errEl = f.querySelector(".field-error");
-        // don't nag while a number is mid-entry
-        errEl.textContent = err && !(changedId === d.id && opts.typing) ? err.message : "";
-        f.classList.toggle("has-error", !!err); f.classList.toggle("has-warning", warn && !err);
-        var miss = r.missing.indexOf(d.id) >= 0; f.classList.toggle("is-missing", miss);
+        var f = fieldEl(d.id); if (!f) return;
+        var err = errBy[d.id], msg = err && !(changedId === d.id && opts.typing) ? err.message : "";   // don't nag while a number is mid-entry
+        var errEl = f.querySelector(".field-error"); if (errEl && errEl.textContent !== msg) errEl.textContent = msg;
+        f.classList.toggle("has-error", !!err); f.classList.toggle("has-warning", !!warnBy[d.id] && !err); f.classList.toggle("is-missing", !!missBy[d.id]);
       });
-      var total = score.inputDefinitions.filter(function (d) { return d.required !== false; }).length, done = total - r.missing.length;
-      el.querySelector(".calc-progress").innerHTML = '<span class="bar"><i style="width:' + Math.round(done / total * 100) + '%"></i></span>' + done + " of " + total + " answered";
+      var total = requiredCount, done = total - r.missing.length;
+      var prog = '<span class="bar"><i style="width:' + Math.round(done / total * 100) + '%"></i></span>' + done + " of " + total + " answered";
+      if (prog !== lastProg) { el.querySelector(".calc-progress").innerHTML = prog; lastProg = prog; }
       var bar = el.querySelector(".result-bar");
-      if (bar) bar.className = "result-bar tone-" + r.state.tone + (barHidden ? " is-hidden" : "");
+      var barCls = "result-bar tone-" + r.state.tone + (barHidden ? " is-hidden" : "");
+      if (bar && bar.className !== barCls) bar.className = barCls;
       // Compact only code-style formulas (e.g. "E3 + V4 + M5" → "E3 V4 M5"); other formulas are not shown in the bar.
       var compact = r.formula && /^[A-Z]+[A-Z0-9]*( \+ [A-Z]+[A-Z0-9]*)+$/.test(r.formula) ? r.formula.replace(/ \+ /g, " ") : null;
       var barValue = compact ? (r.status === "complete" ? compact + " = " + r.display : compact) : r.display;
-      if (bar) bar.innerHTML = UI.stateIcon(r.state.tone) + '<span class="rb-value' + (compact ? " has-formula" : "") + '">' + esc(barValue) + '</span><span class="rb-label">' + esc(r.status === "incomplete" ? done + " of " + total + " answered" : stateLabel(r)) + "</span>" + UI.icon("down");
+      var barHTML = UI.stateIcon(r.state.tone) + '<span class="rb-value' + (compact ? " has-formula" : "") + '">' + esc(barValue) + '</span><span class="rb-label">' + esc(r.status === "incomplete" ? done + " of " + total + " answered" : stateLabel(r)) + "</span>" + UI.icon("down");
+      if (bar && barHTML !== lastBar) { bar.innerHTML = barHTML; lastBar = barHTML; }
       if (opts.onResult) opts.onResult(r);
     }
     function setAnswer(id, v) { if (v === undefined) delete answers[id]; else answers[id] = v; }
     function def(id) { return score.inputDefinitions.filter(function (d) { return d.id === id; })[0]; }
+    function syncChoices(id) {
+      var f = fieldEl(id); if (!f) return;
+      [].forEach.call(f.querySelectorAll("label.choice, .choice-seg > label"), function (l) { var i = l.querySelector("input"); var on = !!(i && i.checked); if (l.classList.contains("is-on") !== on) l.classList.toggle("is-on", on); });
+    }
     function rerenderField(id) {
       var d = def(id), f = el.querySelector('[data-field="' + id + '"]'), tmp = document.createElement("div");
       if (!f) return; tmp.innerHTML = controlHTML(d, answers[id]); f.replaceWith(tmp.firstChild);
@@ -325,16 +335,22 @@
       if (part === "nt") { setAnswer(id, t.checked ? { nt: true } : undefined); rerenderField(id); }
       else if (part === "reason") { setAnswer(id, { nt: true, reason: t.value || undefined }); }
       else if (part === "unit") { var cur = answers[id] && !ntValue(answers[id]) ? answers[id] : {}; setAnswer(id, { value: cur.value, unit: t.value }); }
-      else if (d.type === "single") { setAnswer(id, t.value === "__nt" ? { nt: true } : t.value); rerenderField(id); if (t.value !== "__nt") setTimeout(function () { revealNext(id); }, 0); }
+      else if (d.type === "single") {
+        var wasNT = !!ntValue(answers[id]);
+        setAnswer(id, t.value === "__nt" ? { nt: true } : t.value);
+        // A plain choice only moves the highlight: no need to rebuild the field (keeps focus, avoids a layout pass).
+        if (wasNT || t.value === "__nt") rerenderField(id); else syncChoices(id);
+        if (t.value !== "__nt") setTimeout(function () { revealNext(id); }, 0);
+      }
       else if (d.type === "multi") {
         var checked = [].slice.call(el.querySelectorAll('input[name="' + id + '"]:checked')).map(function (x) { return x.value; });
         setAnswer(id, checked.length ? checked : undefined); rerenderField(id);
       }
-      else if (d.type === "yesno") { setAnswer(id, t.value); rerenderField(id); }
+      else if (d.type === "yesno") { setAnswer(id, t.value); syncChoices(id); }
       else if (d.type === "dropdown") setAnswer(id, t.value || undefined);
       else return;
       var nf = el.querySelector('[data-field="' + id + '"] [data-input="' + id + '"]' + (part ? '[data-part="' + part + '"]' : ':checked') ) || el.querySelector('[data-field="' + id + '"] [data-input]');
-      if (nf && (part || d.type !== "dropdown")) nf.focus({ preventScroll: true });
+      if (nf && nf !== document.activeElement && (part || d.type !== "dropdown")) nf.focus({ preventScroll: true });
       opts.typing = false; update(id);
     });
     el.addEventListener("input", function (ev) {
@@ -369,8 +385,8 @@
         if (opts.toast) opts.toast("Inputs cleared", { label: "Undo", run: function () { Object.keys(snap).forEach(function (k) { answers[k] = snap[k]; }); mount(el, score, answers, opts); } });
         var first = el.querySelector("[data-input]"); if (first) first.focus({ preventScroll: true }); window.scrollTo(0, 0);
       }
-      else if (act === "calc-copy" && last) { var txt = shareText(score, last); try { if (Android && Android.copy) Android.copy(txt); else navigator.clipboard.writeText(txt); if (opts.toast) opts.toast("Result copied"); } catch (e) { if (opts.toast) opts.toast("Copy failed"); } }
-      else if (act === "calc-share" && last) { var tx = shareText(score, last); try { if (Android && Android.share) Android.share(tx); else if (navigator.share) navigator.share({ text: tx }); else { navigator.clipboard.writeText(tx); if (opts.toast) opts.toast("Result copied"); } } catch (e) {} }
+      else if (act === "calc-copy" && last) UI.copyText(shareText(score, last), function (ok) { if (opts.toast) opts.toast(ok ? "Result copied" : "Copy failed"); });
+      else if (act === "calc-share" && last) UI.shareText(shareText(score, last), function (ok) { if (opts.toast) opts.toast(ok ? "Result copied" : "Copy failed"); });
       else if (act === "calc-case" && last && opts.onCase) {
         var lab = el.querySelector("#case-label"), det = el.querySelector("#case-detail");
         var lines = shareText(score, last).split("\n"), items = lines.slice(1, -1).filter(function (l) { return l.indexOf("Note: ") !== 0; });
@@ -424,8 +440,12 @@
     // Show the sticky result bar only while the result panel is out of view (any layout, any text size).
     var bar0 = el.querySelector(".result-bar"), resEl = document.getElementById("result");
     if (window.IntersectionObserver && bar0 && resEl) {
-      var io = new IntersectionObserver(function (es) { es.forEach(function (e) { barHidden = e.isIntersecting; bar0.classList.toggle("is-hidden", barHidden); }); }, { threshold: [0, 0.15] });
+      var io = new IntersectionObserver(function (es) {
+        if (!resEl.isConnected) { io.disconnect(); return; }   // the page was left: release the old calculator
+        es.forEach(function (e) { barHidden = e.isIntersecting; bar0.classList.toggle("is-hidden", barHidden); });
+      }, { threshold: [0, 0.15] });
       io.observe(resEl);
+      window.addEventListener("hashchange", function stop() { if (!resEl.isConnected) { io.disconnect(); window.removeEventListener("hashchange", stop); } });
     }
     return { result: function () { return last; } };
   }

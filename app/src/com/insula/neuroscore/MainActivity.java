@@ -187,20 +187,35 @@ public class MainActivity extends Activity {
 
     @Override protected void onResume() {
         super.onResume();
+        if (web != null) web.onResume();
         if (restoreBarsOnResume && web != null) { restoreBarsOnResume = false; applyBars(lastDark); }
     }
 
-    @Override protected void onSaveInstanceState(Bundle out) { super.onSaveInstanceState(out); web.saveState(out); }
+    // Pause animations in the background to save battery, but not while the print dialog is up
+    // (the page must keep laying out the sheet that is being printed).
+    @Override protected void onPause() {
+        super.onPause();
+        if (web != null && !restoreBarsOnResume) web.onPause();
+    }
+
+    @Override protected void onDestroy() {
+        if (web != null) { web.stopLoading(); web.removeJavascriptInterface("Android"); web.destroy(); web = null; }
+        super.onDestroy();
+    }
+
+    @Override protected void onSaveInstanceState(Bundle out) { super.onSaveInstanceState(out); if (web != null) web.saveState(out); }
 
     @Override
     public void onConfigurationChanged(Configuration c) {
         super.onConfigurationChanged(c);
+        if (web == null) return;
         web.getSettings().setTextZoom(Math.round(c.fontScale * 100));
         web.evaluateJavascript("window.dispatchEvent(new Event('ins-config'))", null);
     }
 
     @Override
     public void onBackPressed() {
+        if (web == null) { super.onBackPressed(); return; }
         web.evaluateJavascript("window.handleBack ? window.handleBack() : false", new ValueCallback<String>() {
             public void onReceiveValue(String handled) {
                 if (!"true".equals(handled)) MainActivity.super.onBackPressed();

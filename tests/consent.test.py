@@ -51,6 +51,7 @@ async def main():
             bad = []
             for proc in D["procedures"]:
                 await pg.goto(U + f"#/consent/p/{proc['id']}"); await pg.wait_for_selector(".cs-risks")
+                if not await pg.locator(".cs-paper-sec.is-open").count(): await pg.click(".cs-paper-sec > .cl-h .cl-btn")   # built on first open (v0.23.2)
                 for lc in LANGS:
                     await pg.click(f'[data-act="consent-lang"][data-value="{lc}"]'); await pg.wait_for_selector(f'[data-act="consent-lang"][data-value="{lc}"][aria-pressed="true"]')
                     n = await pg.locator(".cs-risk").count()
@@ -60,6 +61,7 @@ async def main():
                     if re.search(r"\{\w+\}", paper): bad.append((proc["id"], lc, "unfilled placeholder"))
                     if await pg.locator("#cs-review, .banner:has-text('wording')").count(): bad.append((proc["id"], lc, "wording-review note shown"))
             check(f"{len(D['procedures'])} procedures × {len(LANGS)} languages: every complication shown in the chosen language, paper pattern complete", not bad, str(bad[:5]))
+            if await pg.locator(".cs-paper-sec.is-open").count(): await pg.click(".cs-paper-sec > .cl-h .cl-btn")   # back to the default (closed)
             # ---- no source labelling, uniform list ----
             await pg.goto(U + "#/consent/p/pf-tumour"); await pg.wait_for_selector(".cs-risks")
             txt = await pg.locator("#main").inner_text()

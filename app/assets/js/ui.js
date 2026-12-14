@@ -194,10 +194,12 @@
   /* ---------------- Collapsible sections ----------------
      Heading = a full-width button with a chevron; body animates open/closed (grid-rows), reduced motion snaps.
      Open/closed choices are remembered per key for the session, so re-rendering a result keeps them. */
-  var collapseState = {};
+  var collapseState = {}, lazyBodies = {};
+  /* o.lazy: a function that builds the body; a closed section is left empty until it is first opened (smaller pages). */
   function Collapsible(o) {
     var open = o.key && collapseState.hasOwnProperty(o.key) ? collapseState[o.key] : o.open !== false;
     var id = "cl-" + (o.key || Math.random().toString(36).slice(2)).replace(/[^a-z0-9-]/gi, "-");
+    if (o.lazy) { if (open) { o.body = o.lazy(); delete lazyBodies[id]; } else { o.body = ""; lazyBodies[id] = o.lazy; } }
     return '<section class="collapsible' + (open ? " is-open" : "") + (o.cls ? " " + o.cls : "") + '"' + (o.attrs || "") + ">" +
       '<h3 class="result-h cl-h"><button type="button" class="cl-btn" data-collapse="' + esc(o.key || "") + '" aria-expanded="' + open + '" aria-controls="' + id + '">' +
       (o.icon ? '<span class="cl-icon" aria-hidden="true">' + icon(o.icon) + "</span>" : "") +
@@ -209,6 +211,8 @@
   }
   function toggleCollapsible(btn) {
     var sec = btn.closest(".collapsible"), open = !sec.classList.contains("is-open");
+    if (open) { var bid = btn.getAttribute("aria-controls"), fn = lazyBodies[bid], pad = fn && sec.querySelector(":scope > .cl-body > .cl-inner > .cl-pad");
+      if (pad) { pad.innerHTML = fn(); delete lazyBodies[bid]; } }
     sec.classList.toggle("is-open", open); btn.setAttribute("aria-expanded", String(open));
     if (btn.dataset.collapse) collapseState[btn.dataset.collapse] = open;
   }
@@ -327,7 +331,9 @@
   function segGroups() { return document.querySelectorAll(".segmented, .bottomnav"); }
   function placeSeg(g, animate) {
     var t = segTarget(g); if (!t) { if (g.classList.contains("has-thumb")) g.classList.remove("has-thumb"); return; }
-    var x = t.offsetLeft, w = t.offsetWidth, y = t.offsetTop, h = t.offsetHeight, key = g.classList.contains("bottomnav") ? "nav" : segKey(g), prev = g._seg || segMemo[key];
+    var x = t.offsetLeft, w = t.offsetWidth, y = t.offsetTop, h = t.offsetHeight;
+    if (!w) { if (g.classList.contains("has-thumb")) g.classList.remove("has-thumb"); return; }   // hidden for now: placed when it appears
+    var key = g.classList.contains("bottomnav") ? "nav" : segKey(g), prev = g._seg || segMemo[key];
     var same = prev && prev.x === x && prev.w === w && prev.y === y && prev.h === h;
     if (same && g._seg && g.classList.contains("has-thumb")) return;   // nothing moved: never interrupt a running slide
     g._seg = segMemo[key] = { x: x, w: w, y: y, h: h };
@@ -352,15 +358,47 @@
     // Runs as a microtask right after the DOM changes, before the next paint, so the new state never flashes.
     new MutationObserver(function (records) {
       // ignore the class changes this code makes on the toggles themselves (has-thumb, is-sliding)
-      var relevant = records.some(function (m) { return !(m.type === "attributes" && m.attributeName === "class" && m.target.classList && (m.target.classList.contains("segmented") || m.target.classList.contains("bottomnav"))); });
+      // Only changes that can move a thumb: inside a toggle, a toggle added, or a hidden toggle being revealed.
+      // (Re-rendering unrelated content, such as a live preview on every keystroke, no longer forces a layout read.)
+      var relevant = records.some(function (m) {
+        var t = m.target; if (!t || t.nodeType !== 1) return false;
+        if (m.type === "attributes") {
+          if (m.attributeName === "class" && (t.classList.contains("segmented") || t.classList.contains("bottomnav"))) return false;
+          if (t.parentElement && t.parentElement.closest && t.parentElement.closest(".segmented, .bottomnav")) return true;
+          return !!(t.querySelector && t.querySelector(".segmented:not(.has-thumb), .bottomnav:not(.has-thumb)"));
+        }
+        if (t.closest && t.closest(".segmented, .bottomnav")) return true;
+        for (var i = 0; i < m.addedNodes.length; i++) { var n = m.addedNodes[i]; if (n.nodeType === 1 && (n.matches(".segmented, .bottomnav") || n.querySelector(".segmented, .bottomnav"))) return true; }
+        return false;
+      });
       if (!relevant || segQueued) return; segQueued = true;
       Promise.resolve().then(function () { segQueued = false; refreshSegs(true); });
-    }).observe(document.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["aria-pressed", "aria-current", "class"] });
+    }).observe(document.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["aria-pressed", "aria-current", "class", "hidden"] });
     global.addEventListener("resize", function () { refreshSegs(false); });
     if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { refreshSegs(false); });
   }
 
-  global.UI = { esc: esc, refreshSegs: refreshSegs, icon: icon, stateIcon: stateIcon, TONE_LABEL: TONE_LABEL,
+  /* Copy and share that never leave an unhandled error: the Android bridge first, then the web APIs, then a
+     hidden-textarea fallback. done(ok) is called once with whether the text reached the clipboard. */
+  function legacyCopy(text) {
+    try { var t = document.createElement("textarea"); t.value = text; t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0";
+      document.body.appendChild(t); t.select(); var ok = document.execCommand && document.execCommand("copy"); t.remove(); return !!ok; } catch (e) { return false; }
+  }
+  function copyText(text, done) {
+    done = done || function () {};
+    var A = global.Android;
+    try { if (A && A.copy) { A.copy(text); done(true); return; } } catch (e) {}
+    if (global.navigator && navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(legacyCopy(text)); });
+    } else done(legacyCopy(text));
+  }
+  function shareText(text, done) {
+    var A = global.Android;
+    try { if (A && A.share) { A.share(text); return; } } catch (e) {}
+    if (global.navigator && navigator.share) navigator.share({ text: text }).catch(function (e) { if (!e || e.name !== "AbortError") copyText(text, done); });
+    else copyText(text, done);
+  }
+  global.UI = { esc: esc, refreshSegs: refreshSegs, copyText: copyText, shareText: shareText, icon: icon, stateIcon: stateIcon, TONE_LABEL: TONE_LABEL,
     AppBar: AppBar, IconButton: IconButton, BottomNavigation: BottomNavigation, SearchBar: SearchBar, StatusBadge: StatusBadge,
     ScoreCard: ScoreCard, CardList: CardList, ScaleMeter: ScaleMeter, Collapsible: Collapsible, InsightCard: InsightCard, InsightSection: InsightSection, StateCard: StateCard, INSIGHT_TYPES: INSIGHT_TYPES, CategoryCard: CategoryCard, ResultCard: ResultCard, SectionCard: SectionCard,
     PrimaryButton: PrimaryButton, SecondaryButton: SecondaryButton, Toggle: Toggle, Segmented: Segmented,

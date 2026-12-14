@@ -37,17 +37,19 @@
       groups().map(function (g) { return '<h3 class="sub-h group-h">' + esc(g.title) + '</h3><ul class="card-list">' + g.topics.map(card).join("") + "</ul>"; }).join("") +
       '<p class="lede drug-reviewed">Content checked against the cited sources on ' + esc(DATA.version) + ". Guidelines change: confirm against the current version.</p></div>";
   }
+  function hay(t) {
+    if (!t._hay) t._hay = [t.title, t.summary, t.group].concat(t.keywords).concat(t.points.map(function (p) { return p.text; }))
+      .concat(t.tables.map(function (tb) { return tb.rows.map(function (r) { return r.join(" "); }).join(" "); })).join(" | ").toLowerCase();
+    return t._hay;
+  }
+  function match(q) { q = String(q || "").trim().toLowerCase(); return q && DATA ? DATA.topics.filter(function (t) { return hay(t).indexOf(q) >= 0; }) : []; }
   function renderSearch(q) {
     var res = document.getElementById("drug-results"), body = document.getElementById("page-body"), clear = document.querySelector(".searchbar .clear");
     if (clear) clear.hidden = !q;
     if (!res) return;
     q = (q || "").trim().toLowerCase();
     if (!q) { res.innerHTML = ""; if (body) body.hidden = false; return; }
-    var hits = DATA.topics.filter(function (t) {
-      var hay = [t.title, t.summary, t.group].concat(t.keywords).concat(t.points.map(function (p) { return p.text; }))
-        .concat(t.tables.map(function (tb) { return tb.rows.map(function (r) { return r.join(" "); }).join(" "); })).join(" | ").toLowerCase();
-      return hay.indexOf(q) >= 0;
-    });
+    var hits = match(q);
     if (body) body.hidden = true;
     res.innerHTML = hits.length ? '<ul class="card-list">' + hits.map(card).join("") + "</ul>" : UI.EmptyState({ title: "No matching topic", message: "Try a drug name such as mannitol, levetiracetam or nimodipine." });
   }
@@ -130,5 +132,5 @@
       '<h3 class="sub-h">Sources</h3><ol class="drug-sources">' + order.map(function (s) { return "<li>" + esc(DATA.sources[s]) + "</li>"; }).join("") + "</ol></div>";
   }
 
-  global.Drugs = { load: load, data: function () { return DATA; }, rootBody: rootBody, topicBody: topicBody, renderSearch: renderSearch };
+  global.Drugs = { load: load, match: match, card: card, data: function () { return DATA; }, rootBody: rootBody, topicBody: topicBody, renderSearch: renderSearch };
 })(window);

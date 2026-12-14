@@ -3,6 +3,21 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.23.2] - 2026-12-14
+### Fixed
+- **Copy and Share could fail silently:** where the clipboard was blocked or a share was cancelled, the error went unhandled and no message appeared. Copy now falls back to a second method and says "Copy failed" if both fail; a cancelled share is ignored.
+- **Calculator memory leak:** each calculator you opened kept a hidden watcher alive after you left it. It is now released when you leave.
+- **Android:** the app now pauses background work when you switch away (not during printing), releases the web view when closed, and no longer risks a crash if Android rotates or presses Back while the view is being torn down.
+
+### Performance
+- **Consent procedure pages open about 40–50% faster:** "How to put this on paper" and "Refusal / LAMA" are built only when you first open them (about 600 fewer elements on each page).
+- **Typing in consent forms is about 35% lighter:** previews are redrawn only when visible and only when the text changed; a closed preview is updated when you open it.
+- **Fewer layout passes everywhere:** the sliding-toggle tracker now reacts only to changes that can move a toggle, instead of every change on the page. Calculator taps update only the parts of the page that changed.
+- **Fonts preloaded** for the first screen, so text no longer reflows when fonts arrive.
+
+### Added
+- **Search finds medicines:** searching on Home or Guide (e.g. "mannitol", "nimodipine") also lists matching medication-reference topics.
+
 ## [0.23.1] - 2026-12-14
 ### Changed
 - Medication reference: the large yellow warning banner is gone from every page. A single one-line note stays on the list page, and "Verify" flags are now small grey text under the item.

@@ -326,10 +326,17 @@
     var tab = route.tab === "guide" ? "guide" : "calculate", hits = search(q);
     if (body) body.hidden = true;
     var rows = route.tab === "home" ? hits.map(function (s) { return homeRow(s, "score"); }) : hits.map(function (s) { return scoreCard(s, tab, { withCategory: true, why: LAST_WHY[s.id] }); });
+    // Medicines too (Home and Guide): the reference loads on the first search that needs it.
+    var D = window.Drugs, meds = [];
+    if (D && route.tab !== "calculate" && q.trim().length >= 3) {
+      if (D.data()) meds = D.match(q);
+      else D.load(loadJSON).then(function () { var inp = document.getElementById("search"); if (inp && inp.value === q) renderSearch(q); }).catch(function () {});
+    }
     res.innerHTML = UI.Section({ id: "results", title: hits.length + " result" + (hits.length === 1 ? "" : "s"),
       body: hits.length ? UI.CardList(rows, "Search results")
-        : UI.EmptyState({ icon: "search", title: "No matching scores", message: "Try an abbreviation such as GCS or WFNS, or a topic such as sedation or spine." }) });
-    announce(hits.length + " results");
+        : UI.EmptyState({ icon: "search", title: "No matching scores", message: meds.length ? "See the medication reference below." : "Try an abbreviation such as GCS or WFNS, or a topic such as sedation or spine." }) }) +
+      (meds.length ? UI.Section({ id: "results-meds", title: "Medication reference", body: '<ul class="card-list">' + meds.map(D.card).join("") + "</ul>" }) : "");
+    announce(hits.length + " results" + (meds.length ? ", " + meds.length + " medication topics" : ""));
   }
 
   /* ---------------- HOME ---------------- */
@@ -660,7 +667,7 @@
       UI.Section({ id: "s-data", title: "Data on this device", body: '<div class="btn-row">' +
         UI.SecondaryButton({ label: "Reset all settings", icon: "reset", act: "reset-all" }) + "</div>" +
         (Store.storageAvailable() ? "" : '<div style="margin-top:var(--space-3)">' + UI.WarningBanner({ title: "Settings cannot be saved", message: "Device storage is unavailable. Changes will last only until the app closes." }) + "</div>") }) +
-      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.23.1 (90 scores &amp; grades · consent guide for 124 procedures · medication reference)</p>' +
+      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.23.2 (90 scores &amp; grades · consent guide for 124 procedures · medication reference)</p>' +
         '<p class="lede">A clinical calculation tool and reference guide. It does not diagnose and does not make treatment decisions. Works fully offline; preferences are stored only on this device. No patient data is collected or stored.</p>' +
         UI.SecondaryButton({ label: "Design system", icon: "eye", href: "#/settings/gallery", block: true }) + "</div>" });
     // Settings are grouped into pages: the index lists them; each page shows its own sections.
@@ -745,7 +752,7 @@
     loadJSON("content/dev/demo-inputs.json").then(function (sc) {
       var host = document.getElementById("demo-host"); if (!host) return;
       window.Calculator.mount(host, sc, SESSION_ANSWERS.__demo || (SESSION_ANSWERS.__demo = {}), { links: function () { return null; }, toast: toast, noBar: true }); document.body.classList.add("has-result-bar");
-    });
+    }).catch(function (e) { var host = document.getElementById("demo-host"); if (host) host.innerHTML = UI.ErrorState({ title: "Demo could not be loaded", message: e.message }); });
   }
 
   /* ---------------- events ---------------- */
@@ -858,16 +865,13 @@
       }
       case "consent-copy": {
         var cp2 = window.Consent.data().byId[d.id], txt = window.Consent.paperText(cp2, window.Consent.currentLang(Store), d.kind || "consent");
-        try { if (Android && Android.copy) Android.copy(txt); else navigator.clipboard.writeText(txt); toast(d.kind === "refusal" ? "Refusal text copied" : "Consent text copied"); } catch (e) { toast("Copy failed"); }
+        UI.copyText(txt, function (ok) { toast(ok ? (d.kind === "refusal" ? "Refusal text copied" : "Consent text copied") : "Copy failed"); });
         break;
       }
       case "case-copy": case "case-share": {
         var ct = caseText();
-        try {
-          if (act === "case-share" && Android && Android.share) Android.share(ct);
-          else if (act === "case-share" && navigator.share) navigator.share({ text: ct });
-          else { if (Android && Android.copy) Android.copy(ct); else navigator.clipboard.writeText(ct); toast("Case note copied"); }
-        } catch (e) { toast("Copy failed"); }
+        var said = function (ok) { toast(ok ? "Case note copied" : "Copy failed"); };
+        if (act === "case-share") UI.shareText(ct, said); else UI.copyText(ct, said);
         break;
       }
       case "case-remove": CASE.splice(Number(d.index), 1); refocusAfterRender(notesScreen, "#case-scores-h", "#main"); announce("Removed"); break;
