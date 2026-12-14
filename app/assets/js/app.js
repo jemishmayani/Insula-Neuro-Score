@@ -65,7 +65,7 @@
     { id: "quick", label: "Quick exam", icon: "exam", href: "#/calculate/c/quick-exam" },
     { id: "recents", label: "Recents", icon: "clock", href: "#/recents" },
     { id: "favorites", label: "Favourites", icon: "star", href: "#/favorites" },
-    { id: "drugs", label: "Medicines", icon: "pill", href: "#/drugs" },
+    { id: "drugs", label: "Drugs", icon: "pill", href: "#/drugs" },
     { id: "notes", label: "Case notes", icon: "notes", href: "#/notes" }
   ];
 
@@ -327,15 +327,15 @@
     if (body) body.hidden = true;
     var rows = route.tab === "home" ? hits.map(function (s) { return homeRow(s, "score"); }) : hits.map(function (s) { return scoreCard(s, tab, { withCategory: true, why: LAST_WHY[s.id] }); });
     // Medicines too (Home and Guide): the reference loads on the first search that needs it.
-    var D = window.Drugs, meds = [];
+    var D = window.Drugs, meds = [], medDrugs = [];
     if (D && route.tab !== "calculate" && q.trim().length >= 3) {
-      if (D.data()) meds = D.match(q);
+      if (D.data()) { meds = D.match(q); medDrugs = D.matchDrugs(q); }
       else D.load(loadJSON).then(function () { var inp = document.getElementById("search"); if (inp && inp.value === q) renderSearch(q); }).catch(function () {});
     }
     res.innerHTML = UI.Section({ id: "results", title: hits.length + " result" + (hits.length === 1 ? "" : "s"),
       body: hits.length ? UI.CardList(rows, "Search results")
         : UI.EmptyState({ icon: "search", title: "No matching scores", message: meds.length ? "See the medication reference below." : "Try an abbreviation such as GCS or WFNS, or a topic such as sedation or spine." }) }) +
-      (meds.length ? UI.Section({ id: "results-meds", title: "Medication reference", body: '<ul class="card-list">' + meds.map(D.card).join("") + "</ul>" }) : "");
+      (meds.length || medDrugs.length ? UI.Section({ id: "results-meds", title: "Drugs", body: '<ul class="card-list">' + medDrugs.map(D.drugCard).join("") + meds.map(D.card).join("") + "</ul>" }) : "");
     announce(hits.length + " results" + (meds.length ? ", " + meds.length + " medication topics" : ""));
   }
 
@@ -444,7 +444,7 @@
     var card = function (c) { return UI.CategoryCard({ category: c, href: "#/" + tab + "/c/" + c.id, count: scoresIn(c.id).length }); };
     var body = searchBlock("search", tab === "calculate" ? "Search scores and grades" : "Search guides") + '<div id="page-body">' +
       (tab === "guide" ? UI.Section({ id: "reference", title: "Reference", body: '<ul class="card-list"><li class="score-card"><a class="open" href="#/drugs" data-nav><span class="row-icon" aria-hidden="true">' + UI.icon("pill") +
-        '</span><span class="text"><span class="title">Medication reference</span><span class="sub">Steroids, antiseizure drugs, osmotherapy, reversal and other routine neuro medicines, with sources</span></span>' + UI.icon("chevron", "chev") + "</a></li></ul>" }) : "") +
+        '</span><span class="text"><span class="title">Drugs</span><span class="sub">Drug pages, dosing references, weight helper, steroids, osmotherapy, reversal and more, with sources</span></span>' + UI.icon("chevron", "chev") + "</a></li></ul>" }) : "") +
       (quick.length ? UI.Section({ id: "quick", title: "Quick groups", body: '<div class="category-grid">' + quick.map(card).join("") + "</div>" }) : "") +
       UI.Section({ id: "cats", title: "Scores & Grades", body: cats.length ? '<div class="category-grid">' + cats.map(card).join("") + "</div>"
         : UI.EmptyState({ title: "All groups are hidden", message: "Show groups again in Settings.", action: UI.SecondaryButton({ label: "Manage groups", href: "#/settings/groups", icon: "settings" }) }) }) +
@@ -581,18 +581,24 @@
   function drugsScreen(r) {
     var D = window.Drugs, data = D.data();
     if (!data) {
-      paint(frame({ title: "Medicines", tab: "guide", back: true, body: UI.LoadingState({ message: "Loading medication reference…", rows: 3 }) }), { title: "Medicines" });
+      paint(frame({ title: "Drugs", tab: "guide", back: true, body: UI.LoadingState({ message: "Loading medication reference…", rows: 3 }) }), { title: "Drugs" });
       var at = location.hash;
       D.load(loadJSON).then(function () { if (location.hash === at) drugsScreen(parse()); }).catch(function (e) {
         if (location.hash !== at) return;
-        paint(frame({ title: "Medicines", tab: "guide", back: true, body: UI.ErrorState({ title: "Medication reference could not be loaded", message: e.message, action: UI.PrimaryButton({ label: "Try again", icon: "reset", href: "#/drugs" }) }) }), { title: "Medicines" });
+        paint(frame({ title: "Drugs", tab: "guide", back: true, body: UI.ErrorState({ title: "Drugs could not be loaded", message: e.message, action: UI.PrimaryButton({ label: "Try again", icon: "reset", href: "#/drugs" }) }) }), { title: "Drugs" });
       });
       return;
     }
-    if (!r.kind) return paint(frame({ title: "Medicines", tab: "guide", back: true, body: D.rootBody(), wide: true, search: "drug-search" }), { title: "Medication reference" });
+    if (!r.kind) return paint(frame({ title: "Drugs", tab: "guide", back: true, body: D.rootBody(), wide: true, search: "drug-search" }), { title: "Drugs" });
     if (r.kind === "t") {
       var t = data.byId[r.id]; if (!t) return notFound("This medication topic does not exist.");
-      return paint(frame({ title: "Medicines", tab: "guide", back: true, body: '<h2 class="page-h">' + esc(t.title) + "</h2>" + D.topicBody(t) }), { title: t.title });
+      return paint(frame({ title: "Drugs", tab: "guide", back: true, body: '<h2 class="page-h">' + esc(t.title) + "</h2>" + D.topicBody(t) }), { title: t.title });
+    }
+    if (r.kind === "d") {
+      var m = data.drugById[r.id]; if (!m) return notFound("This medicine is not in the reference.");
+      if (CATALOG) { var nm = {}; CATALOG.scores.forEach(function (x) { nm[x.id] = x.abbreviation; }); D.setNames("score", nm); }
+      if (window.Consent && window.Consent.data()) { var cn = {}; window.Consent.data().procedures.forEach(function (x) { cn[x.id] = x.name; }); D.setNames("consent", cn); }
+      return paint(frame({ title: "Drugs", tab: "guide", back: true, body: '<h2 class="page-h">' + esc(m.name) + "</h2>" + D.drugBody(m) }), { title: m.name });
     }
     notFound("This page does not exist.");
   }
@@ -667,7 +673,7 @@
       UI.Section({ id: "s-data", title: "Data on this device", body: '<div class="btn-row">' +
         UI.SecondaryButton({ label: "Reset all settings", icon: "reset", act: "reset-all" }) + "</div>" +
         (Store.storageAvailable() ? "" : '<div style="margin-top:var(--space-3)">' + UI.WarningBanner({ title: "Settings cannot be saved", message: "Device storage is unavailable. Changes will last only until the app closes." }) + "</div>") }) +
-      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.23.2 (90 scores &amp; grades · consent guide for 124 procedures · medication reference)</p>' +
+      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.24.0 (90 scores &amp; grades · consent guide for 124 procedures · drug reference for 30 drugs)</p>' +
         '<p class="lede">A clinical calculation tool and reference guide. It does not diagnose and does not make treatment decisions. Works fully offline; preferences are stored only on this device. No patient data is collected or stored.</p>' +
         UI.SecondaryButton({ label: "Design system", icon: "eye", href: "#/settings/gallery", block: true }) + "</div>" });
     // Settings are grouped into pages: the index lists them; each page shows its own sections.

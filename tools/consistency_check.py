@@ -43,6 +43,13 @@ need(fxw <= wh, f"withheld fixtures for ids not withheld: {sorted(fxw - wh)}")
 related_src = open(os.path.join(ROOT, "content_src", "related.py")).read()
 leaked = [w for w in wh if re.search(r'"%s"' % re.escape(w), related_src)]
 need(not leaked, f"content_src/related.py still references withheld ids: {leaked}")
+# Drugs module: content valid (schema, citations, cross-links to scores and consent) and the shipped JSON up to date
+sys.path.insert(0, os.path.join(ROOT, "content_src", "drugs"))
+import build_drugs
+drug_out, drug_problems = build_drugs.payload()
+problems += ["drugs: " + p for p in drug_problems]
+shipped_drugs = open(os.path.join(A, "drugs.json"), encoding="utf-8").read()
+need(shipped_drugs == json.dumps(drug_out, ensure_ascii=False, indent=1), "drugs.json is out of date: run content_src/drugs/build_drugs.py")
 if problems:
     print("CONSISTENCY FAILED:"); [print(" -", p) for p in problems]; sys.exit(1)
-print(f"consistent: {len(impl)} implemented (JSON, catalogue, evidence, fixtures agree), {len(wh)} withheld (no JSON; {len(src_ids)} with retained source), {len(pl)} planned")
+print(f"consistent: {len(drug_out['drugs'])} drugs, {len(impl)} implemented (JSON, catalogue, evidence, fixtures agree), {len(wh)} withheld (no JSON; {len(src_ids)} with retained source), {len(pl)} planned")

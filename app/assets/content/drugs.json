@@ -24,7 +24,23 @@
   "bratzler": "Bratzler DW, Dellinger EP, Olsen KM, et al. Clinical practice guidelines for antimicrobial prophylaxis in surgery. Am J Health Syst Pharm. 2013;70(3):195-283.",
   "anderson1997": "Anderson GD, Pak C, Doane KW, et al. Revised Winter-Tozer equation for normalized phenytoin concentrations in trauma and elderly patients with hypoalbuminemia. Ann Pharmacother. 1997;31(3):279-284.",
   "phenytoin_tdm": "Phenytoin therapeutic drug monitoring: total 10–20 mg/L and free 1–2 mg/L are the widely used reference ranges (e.g. Barra ME et al., novel phenytoin correction equation in critically ill patients, 2020).",
-  "arith": "Derived by arithmetic from the stated concentration (NaCl 58.44 g/mol; mannitol 182.17 g/mol), assuming full dissociation of NaCl and ignoring the osmotic coefficient. Real measured osmolality is slightly lower."
+  "arith": "Derived by arithmetic from the stated concentration (NaCl 58.44 g/mol; mannitol 182.17 g/mol), assuming full dissociation of NaCl and ignoring the osmotic coefficient. Real measured osmolality is slightly lower.",
+  "pi": "Manufacturer's prescribing information / summary of product characteristics for the named medicine (e.g. DailyMed, electronic Medicines Compendium, CDSCO-approved package insert), current version.",
+  "degans": "de Gans J, van de Beek D; European Dexamethasone in Adulthood Bacterial Meningitis Study Investigators. Dexamethasone in adults with bacterial meningitis. N Engl J Med. 2002;347(20):1549-1556.",
+  "nice_ms": "National Institute for Health and Care Excellence. Multiple sclerosis in adults: management (NG220), 2022.",
+  "bornstein": "Bornstein SR, Allolio B, Arlt W, et al. Diagnosis and treatment of primary adrenal insufficiency: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab. 2016;101(2):364-389.",
+  "rampart": "Silbergleit R, Durkalski V, Lowenstein D, et al. Intramuscular versus intravenous therapy for prehospital status epilepticus (RAMPART). N Engl J Med. 2012;366(7):591-600.",
+  "reverse_ad": "Pollack CV Jr, Reilly PA, van Ryn J, et al. Idarucizumab for dabigatran reversal — full cohort analysis (RE-VERSE AD). N Engl J Med. 2017;377(5):431-441.",
+  "annexa_i": "Connolly SJ, Sharma M, Cohen AT, et al. Andexanet for factor Xa inhibitor-associated acute intracerebral hemorrhage (ANNEXA-I). N Engl J Med. 2024;390(19):1745-1755.",
+  "ultra": "Post R, Germans MR, Tjerkstra MA, et al. Ultra-early tranexamic acid after subarachnoid haemorrhage (ULTRA). Lancet. 2021;397(10269):112-118.",
+  "aha_ais2019": "Powers WJ, Rabinstein AA, Ackerson T, et al. Guidelines for the early management of patients with acute ischemic stroke: 2019 update. Stroke. 2019;50(12):e344-e418 (blood pressure treatment table).",
+  "valproate_reg": "Medicines and Healthcare products Regulatory Agency (UK) and European Medicines Agency: valproate pregnancy prevention programme and safety measures (2018, updated 2024).",
+  "ismp_high": "Institute for Safe Medication Practices. ISMP List of High-Alert Medications in Acute Care Settings (2024).",
+  "ismp_lasa": "Institute for Safe Medication Practices. ISMP List of Confused Drug Names, and Tall Man lettering recommendations (current edition).",
+  "ismp_txa": "Institute for Safe Medication Practices. Safety alerts on inadvertent intrathecal injection of tranexamic acid (2019–2023).",
+  "kochanek": "Kochanek PM, Tasker RC, Carney N, et al. Guidelines for the management of pediatric severe traumatic brain injury, third edition: update of the Brain Trauma Foundation guidelines. Pediatr Crit Care Med. 2019;20(3S Suppl 1):S1-S82.",
+  "tunkel": "Tunkel AR, Hartman BJ, Kaplan SL, et al. Practice guidelines for the management of bacterial meningitis (IDSA). Clin Infect Dis. 2004;39(9):1267-1284.",
+  "chop_se": "Children's Hospital of Philadelphia. Status epilepticus clinical pathway (emergency and inpatient), accessed 2026."
  },
  "topics": [
   {
@@ -126,6 +142,11 @@
     "oedema",
     "edema",
     "decadron"
+   ],
+   "drugs": [
+    "dexamethasone",
+    "hydrocortisone",
+    "methylprednisolone"
    ]
   },
   {
@@ -292,6 +313,19 @@
     "propofol",
     "pentobarbital",
     "seizure"
+   ],
+   "drugs": [
+    "diazepam",
+    "fosphenytoin",
+    "lacosamide",
+    "levetiracetam",
+    "lorazepam",
+    "midazolam",
+    "pentobarbital",
+    "phenobarbital",
+    "phenytoin",
+    "propofol",
+    "valproate"
    ]
   },
   {
@@ -381,6 +415,10 @@
     "levetiracetam",
     "phenytoin",
     "post-traumatic seizure"
+   ],
+   "drugs": [
+    "levetiracetam",
+    "phenytoin"
    ]
   },
   {
@@ -465,6 +503,9 @@
     "sheiner tozer",
     "dilantin",
     "eptoin"
+   ],
+   "drugs": [
+    "phenytoin"
    ]
   },
   {
@@ -593,6 +634,10 @@
     "icp",
     "cerebral oedema",
     "cerebral edema"
+   ],
+   "drugs": [
+    "hypertonic-saline",
+    "mannitol"
    ]
   },
   {
@@ -696,6 +741,15 @@
     "protamine",
     "desmopressin",
     "platelet"
+   ],
+   "drugs": [
+    "andexanet",
+    "desmopressin",
+    "idarucizumab",
+    "protamine",
+    "pcc",
+    "tranexamic-acid",
+    "vitamin-k"
    ]
   },
   {
@@ -777,6 +831,13 @@
     "tpa",
     "tnk",
     "stroke"
+   ],
+   "drugs": [
+    "alteplase",
+    "labetalol",
+    "nicardipine",
+    "nimodipine",
+    "tenecteplase"
    ]
   },
   {
@@ -848,6 +909,9 @@
     "gbs",
     "myasthenia",
     "crisis"
+   ],
+   "drugs": [
+    "ivig"
    ]
   },
   {
@@ -913,6 +977,9 @@
     "siadh",
     "cerebral salt wasting",
     "3% saline"
+   ],
+   "drugs": [
+    "hypertonic-saline"
    ]
   },
   {
@@ -982,6 +1049,3928 @@
     "prophylaxis",
     "surgical site infection",
     "vancomycin"
+   ],
+   "drugs": [
+    "cefazolin"
+   ]
+  }
+ ],
+ "drugs": [
+  {
+   "id": "alteplase",
+   "name": "Alteplase",
+   "class": "Recombinant tissue plasminogen activator",
+   "topics": [
+    "cerebrovascular"
+   ],
+   "pd": [
+    "Converts fibrin-bound plasminogen to plasmin, which lyses the occluding thrombus."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 4–5 min (hence bolus plus 60-min infusion)"
+    ],
+    [
+     "Clearance",
+     "Hepatic"
+    ]
+   ],
+   "indications": [
+    "Acute ischaemic stroke within the licensed time window in eligible patients"
+   ],
+   "dosing": [
+    [
+     "Acute ischaemic stroke",
+     "0.9 mg/kg (maximum 90 mg): 10% as an IV bolus over 1 min, the rest over 60 min"
+    ]
+   ],
+   "contra": [
+    "Intracranial haemorrhage on imaging",
+    "Other exclusions (recent major surgery, bleeding, anticoagulation, uncontrolled blood pressure and more): use the full guideline checklist"
+   ],
+   "interactions": [
+    "Anticoagulants and antiplatelets: bleeding risk",
+    "ACE inhibitors: higher angioedema risk"
+   ],
+   "adverse": [
+    "Symptomatic intracranial haemorrhage",
+    "Systemic bleeding",
+    "Orolingual angioedema"
+   ],
+   "monitor": [
+    "Neurological checks and blood pressure frequently for 24 h (per stroke protocol)",
+    "No antithrombotics for 24 h unless indicated"
+   ],
+   "special": [
+    "Tenecteplase is an alternative given as a single bolus"
+   ],
+   "refs": [
+    "aha_ais",
+    "pi"
+   ],
+   "synonyms": [
+    "rtPA",
+    "Actilyse",
+    "Activase"
+   ],
+   "tags": [
+    "Stroke",
+    "Neurovascular"
+   ],
+   "status": "pending_review",
+   "alert": {
+    "kind": "High-alert medicine · look-alike",
+    "text": "Thrombolytics are ISMP high-alert medicines. Activase (alteplase) and TNKase (tenecteplase) have been confused, and their doses differ. Confirm the drug, weight and dose with a second person."
+   },
+   "moa": "A tissue plasminogen activator: converts fibrin-bound plasminogen to plasmin, dissolving the clot blocking the artery.",
+   "adult": [
+    [
+     "Acute ischaemic stroke",
+     "0.9 mg/kg IV: 10% as a bolus over 1 min, the rest over 60 min",
+     "Maximum 90 mg"
+    ]
+   ],
+   "paeds": [
+    [
+     "Children",
+     "Not established in the cited guideline",
+     "Specialist paediatric stroke advice"
+    ]
+   ],
+   "calc": [
+    {
+     "label": "Ischaemic stroke: 0.9 mg/kg (max 90 mg)",
+     "kind": "dose",
+     "group": "adult",
+     "perKg": 0.9,
+     "unit": "mg",
+     "max": 90,
+     "conc": 1,
+     "concLabel": "1 mg/mL after reconstitution",
+     "split": [
+      {
+       "label": "Bolus over 1 min (10%)",
+       "frac": 0.1
+      },
+      {
+       "label": "Infusion over 60 min (90%)",
+       "frac": 0.9
+      }
+     ]
+    }
+   ],
+   "admin": [
+    [
+     "Routes",
+     "IV"
+    ],
+    [
+     "Line",
+     "Peripheral; dedicated line"
+    ],
+    [
+     "Preparation",
+     "Reconstitute with sterile water to 1 mg/mL; swirl, do not shake; discard the excess before giving"
+    ],
+    [
+     "Compatibility",
+     "Do not mix with other drugs"
+    ],
+    [
+     "End of infusion",
+     "Flush with sodium chloride 0.9% to give the drug left in the tubing"
+    ],
+    [
+     "Half-life",
+     "4–5 min"
+    ]
+   ],
+   "renal": [
+    [
+     "Kidney impairment",
+     "No dose adjustment"
+    ]
+   ],
+   "hepatic": [
+    [
+     "Liver impairment",
+     "No dose adjustment; bleeding risk higher with coagulopathy"
+    ]
+   ],
+   "neuro_ae": [
+    "Symptomatic intracranial haemorrhage",
+    "Orolingual angioedema (higher with ACE inhibitors)"
+   ],
+   "targets": [
+    "Neuro checks and blood pressure every 15 min for 2 h, every 30 min for 6 h, then hourly to 24 h",
+    "Blood pressure below 180/105 mmHg for 24 h",
+    "No antithrombotics for 24 h unless indicated"
+   ],
+   "pitfalls": [
+    "Giving the whole 100 mg vial instead of discarding the excess",
+    "Estimated rather than measured weight",
+    "Confusing with tenecteplase doses"
+   ],
+   "summary": "A clot-dissolving drug for stroke caused by a blocked artery. It works best when given early and carries a risk of bleeding into the brain.",
+   "links": {
+    "scores": [
+     "nihss",
+     "aspects",
+     "mrs"
+    ],
+    "consent": [
+     "thrombectomy"
+    ]
+   },
+   "cites": [
+    "aha_ais",
+    "aha_ais2019",
+    "ismp_high",
+    "ismp_lasa",
+    "pi"
+   ]
+  },
+  {
+   "id": "andexanet",
+   "name": "Andexanet alfa",
+   "class": "Recombinant factor Xa decoy (factor Xa inhibitor reversal)",
+   "topics": [
+    "reversal"
+   ],
+   "pd": [
+    "Modified, inactive factor Xa that binds apixaban and rivaroxaban (and other factor Xa inhibitors), reducing their anti-Xa activity."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "Within minutes of the bolus"
+    ],
+    [
+     "Duration",
+     "Anti-Xa activity returns within about 2 h after the infusion ends"
+    ]
+   ],
+   "indications": [
+    "Reversal of apixaban or rivaroxaban in life-threatening bleeding, including intracerebral haemorrhage"
+   ],
+   "dosing": [
+    [
+     "Low-dose regimen",
+     "400 mg IV bolus at 30 mg/min, then 4 mg/min for 120 min"
+    ],
+    [
+     "High-dose regimen",
+     "800 mg IV bolus at 30 mg/min, then 8 mg/min for 120 min"
+    ],
+    [
+     "Which regimen",
+     "Depends on the agent, its dose and the time since the last dose: follow the product information"
+    ]
+   ],
+   "contra": [
+    "Known hypersensitivity"
+   ],
+   "interactions": [
+    "Heparin given after andexanet may be ineffective (it binds the decoy)"
+   ],
+   "adverse": [
+    "Thromboembolism and ischaemic stroke (more frequent than usual care in ANNEXA-I)",
+    "Infusion reactions"
+   ],
+   "monitor": [
+    "Haemostatic response on repeat imaging",
+    "Signs of thrombosis"
+   ],
+   "special": [
+    "In ANNEXA-I it improved haemostatic efficacy in factor Xa inhibitor–associated ICH, with more thrombotic events",
+    "Availability and approvals differ between countries"
+   ],
+   "refs": [
+    "annexa_i",
+    "frontera2016",
+    "pi"
+   ]
+  },
+  {
+   "id": "cefazolin",
+   "name": "Cefazolin",
+   "class": "First-generation cephalosporin",
+   "topics": [
+    "prophylaxis"
+   ],
+   "pd": [
+    "Bactericidal: inhibits bacterial cell-wall synthesis by binding penicillin-binding proteins.",
+    "Covers methicillin-sensitive Staphylococcus aureus and streptococci; does not cover MRSA; poor CSF penetration (not for meningitis)."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 1.8 h (normal kidney function)"
+    ],
+    [
+     "Protein binding",
+     "About 80%"
+    ],
+    [
+     "Elimination",
+     "Renal, unchanged"
+    ]
+   ],
+   "indications": [
+    "Surgical prophylaxis for clean neurosurgical procedures, including spine and shunt surgery"
+   ],
+   "dosing": [
+    [
+     "Surgical prophylaxis, under 120 kg",
+     "2 g IV within 60 min before incision"
+    ],
+    [
+     "Surgical prophylaxis, 120 kg or more",
+     "3 g IV"
+    ],
+    [
+     "Redosing",
+     "Every 4 h during surgery, or after major blood loss"
+    ]
+   ],
+   "contra": [
+    "Anaphylaxis to cephalosporins",
+    "Caution with severe immediate-type penicillin allergy (cross-reactivity with cefazolin is low because of its distinct side chain)"
+   ],
+   "interactions": [
+    "Probenecid raises levels",
+    "Warfarin: INR may rise"
+   ],
+   "adverse": [
+    "Allergic reactions",
+    "Clostridioides difficile infection",
+    "Rarely seizures at high levels in kidney failure"
+   ],
+   "monitor": [
+    "Allergy history before the first dose"
+   ],
+   "special": [
+    "Kidney impairment does not change the single prophylactic dose but changes redosing"
+   ],
+   "refs": [
+    "bratzler",
+    "pi"
+   ]
+  },
+  {
+   "id": "desmopressin",
+   "name": "Desmopressin (DDAVP)",
+   "class": "Synthetic vasopressin V2 agonist",
+   "topics": [
+    "reversal"
+   ],
+   "pd": [
+    "V2 receptor agonist: releases von Willebrand factor and factor VIII from endothelium (haemostatic effect) and increases renal water reabsorption (antidiuretic effect).",
+    "Little vasopressor (V1) activity."
+   ],
+   "pk": [
+    [
+     "Onset (IV)",
+     "Haemostatic effect within 30 min"
+    ],
+    [
+     "Half-life",
+     "About 2–4 h"
+    ],
+    [
+     "Elimination",
+     "Renal"
+    ]
+   ],
+   "indications": [
+    "Antiplatelet-associated intracranial haemorrhage (may be considered)",
+    "Central diabetes insipidus (after pituitary surgery or brain injury)"
+   ],
+   "dosing": [
+    [
+     "Antiplatelet-associated ICH",
+     "0.4 mcg/kg IV once"
+    ],
+    [
+     "Central diabetes insipidus",
+     "Small IV/SC or oral doses titrated to urine output and sodium; follow local protocol"
+    ]
+   ],
+   "contra": [
+    "Hyponatraemia or a history of it",
+    "Conditions needing diuretics",
+    "Moderate to severe kidney impairment (caution)",
+    "Habitual or psychogenic polydipsia"
+   ],
+   "interactions": [
+    "Drugs that cause SIADH (carbamazepine, SSRIs) and NSAIDs raise the risk of hyponatraemia"
+   ],
+   "adverse": [
+    "Hyponatraemia and water intoxication, sometimes with seizures",
+    "Facial flushing, headache",
+    "Tachyphylaxis with repeated doses",
+    "Rarely thrombosis"
+   ],
+   "monitor": [
+    "Serum sodium and fluid balance (restrict free water after dosing)",
+    "Urine output in diabetes insipidus"
+   ],
+   "special": [
+    "Diabetes insipidus after pituitary surgery can be triphasic: re-check sodium often"
+   ],
+   "refs": [
+    "frontera2016",
+    "pi"
+   ]
+  },
+  {
+   "id": "dexamethasone",
+   "name": "Dexamethasone",
+   "class": "Long-acting glucocorticoid",
+   "topics": [
+    "steroids"
+   ],
+   "pd": [
+    "Binds the cytoplasmic glucocorticoid receptor; the complex alters gene transcription, suppressing inflammatory mediators (prostaglandins, cytokines) and leukocyte migration.",
+    "Reduces vasogenic oedema by restoring tight junctions and lowering capillary permeability around tumours; does not help cytotoxic oedema (stroke, TBI).",
+    "Glucocorticoid potency about 25–30 times hydrocortisone, with negligible mineralocorticoid (salt-retaining) effect."
+   ],
+   "pk": [
+    [
+     "Bioavailability (oral)",
+     "About 80–90%; oral and IV doses are interchangeable for most uses"
+    ],
+    [
+     "Onset",
+     "Hours; clinical improvement in tumour oedema usually within 24–72 h"
+    ],
+    [
+     "Plasma half-life",
+     "About 3–4 h"
+    ],
+    [
+     "Biological half-life",
+     "36–72 h (allows once or twice daily dosing)"
+    ],
+    [
+     "Metabolism",
+     "Hepatic, CYP3A4"
+    ],
+    [
+     "Excretion",
+     "Renal, as metabolites"
+    ]
+   ],
+   "indications": [
+    "Symptomatic vasogenic oedema from brain metastases or primary tumours",
+    "Adjunct in adult bacterial meningitis (pneumococcal), started with or before the first antibiotic dose",
+    "Malignant spinal cord compression",
+    "Prevention of postoperative nausea and vomiting"
+   ],
+   "dosing": [
+    [
+     "Brain metastases, mild symptoms",
+     "4–8 mg/day (CNS guideline starting dose)"
+    ],
+    [
+     "Brain metastases, severe raised ICP",
+     "16 mg/day or more may be considered"
+    ],
+    [
+     "Bacterial meningitis (adults)",
+     "10 mg IV every 6 h for 4 days, first dose with or before the first antibiotic"
+    ],
+    [
+     "Stopping",
+     "Taper after more than about 2–3 weeks of treatment to avoid adrenal insufficiency"
+    ]
+   ],
+   "contra": [
+    "Systemic fungal infection",
+    "Known hypersensitivity",
+    "Live vaccines during immunosuppressive doses",
+    "Not recommended in TBI, chronic subdural haematoma or for cytotoxic oedema (stroke, ICH)"
+   ],
+   "interactions": [
+    "CYP3A4 inducers (phenytoin, carbamazepine, phenobarbital, rifampicin) lower dexamethasone levels: larger doses may be needed",
+    "Dexamethasone can alter phenytoin levels: monitor",
+    "NSAIDs and anticoagulants: higher GI bleeding risk",
+    "Antidiabetic drugs and insulin: higher requirements",
+    "CYP3A4 inhibitors (azoles, macrolides, ritonavir) raise levels"
+   ],
+   "adverse": [
+    "Hyperglycaemia",
+    "Insomnia, agitation, steroid psychosis",
+    "Infection, including Pneumocystis with prolonged courses",
+    "Peptic ulceration and GI bleeding",
+    "Proximal myopathy",
+    "Osteoporosis, avascular necrosis",
+    "Adrenal suppression",
+    "Weight gain, Cushingoid features, oedema"
+   ],
+   "monitor": [
+    "Capillary blood glucose",
+    "Blood pressure",
+    "Mood and sleep",
+    "Signs of infection",
+    "Muscle strength with longer courses"
+   ],
+   "special": [
+    "Give in the morning or split morning and early afternoon to reduce insomnia",
+    "Consider gastric protection when other GI risks are present",
+    "Consider Pneumocystis prophylaxis with prolonged high doses (per local policy)",
+    "Steroids before biopsy can mask CNS lymphoma",
+    "Crosses the placenta: use the lowest effective dose in pregnancy"
+   ],
+   "refs": [
+    "cns_mets",
+    "liu2013",
+    "degans",
+    "btf4",
+    "dexcsdh",
+    "pi"
+   ],
+   "synonyms": [
+    "Decadron",
+    "Dexa"
+   ],
+   "tags": [
+    "Neuro-oncology",
+    "Infection",
+    "Neurosurgery"
+   ],
+   "status": "pending_review",
+   "alert": {
+    "kind": "Look-alike / sound-alike",
+    "text": "dexAMETHasone can be confused with dexmedeTOMIDine (ISMP). Check the drug and the route."
+   },
+   "moa": "A potent long-acting glucocorticoid. It reduces vasogenic oedema around tumours by tightening leaky capillaries; it does not help oedema from stroke or injury.",
+   "adult": [
+    [
+     "Brain metastases, mild symptoms",
+     "4–8 mg/day",
+     "Taper when possible"
+    ],
+    [
+     "Brain metastases, severe raised ICP",
+     "16 mg/day or more",
+     "Considered in severe symptoms"
+    ],
+    [
+     "Bacterial meningitis",
+     "10 mg IV every 6 h for 4 days",
+     "First dose with or before the first antibiotic"
+    ]
+   ],
+   "paeds": [
+    [
+     "Bacterial meningitis (H. influenzae; considered for pneumococcal)",
+     "0.15 mg/kg IV every 6 h for 2–4 days",
+     "With or before the first antibiotic"
+    ]
+   ],
+   "calc": [
+    {
+     "label": "Paediatric meningitis: 0.15 mg/kg per dose (adult cap 10 mg)",
+     "kind": "dose",
+     "group": "paediatric",
+     "perKg": 0.15,
+     "unit": "mg",
+     "max": 10,
+     "conc": 4,
+     "concLabel": "4 mg/mL"
+    }
+   ],
+   "admin": [
+    [
+     "Routes",
+     "IV, IM or oral"
+    ],
+    [
+     "Line",
+     "Peripheral"
+    ],
+    [
+     "Diluent",
+     "IV bolus, or diluted in sodium chloride 0.9% or glucose 5%"
+    ],
+    [
+     "Filter",
+     "Not required"
+    ],
+    [
+     "Onset",
+     "Hours"
+    ],
+    [
+     "Half-life",
+     "Plasma 3–4 h; biological 36–72 h"
+    ]
+   ],
+   "renal": [
+    [
+     "Kidney impairment",
+     "No adjustment"
+    ]
+   ],
+   "hepatic": [
+    [
+     "Liver impairment",
+     "No set adjustment; effects may be prolonged"
+    ]
+   ],
+   "neuro_ae": [
+    "Steroid psychosis, agitation, insomnia",
+    "Proximal myopathy",
+    "Masking of CNS lymphoma before biopsy"
+   ],
+   "targets": [
+    "Capillary glucose",
+    "Mood and sleep",
+    "Signs of infection"
+   ],
+   "pitfalls": [
+    "Name confusion with dexmedetomidine",
+    "Use in TBI or chronic subdural haematoma (harm in trials)",
+    "Stopping abruptly after weeks of use"
+   ],
+   "summary": "A steroid that reduces swelling around brain tumours and is given with antibiotics in some meningitis. It raises blood sugar and can affect mood and sleep.",
+   "links": {
+    "scores": [],
+    "consent": [
+     "craniotomy-tumour",
+     "transsphenoidal",
+     "awake-craniotomy"
+    ]
+   },
+   "cites": [
+    "cns_mets",
+    "degans",
+    "tunkel",
+    "dexcsdh",
+    "ismp_lasa",
+    "pi"
+   ]
+  },
+  {
+   "id": "diazepam",
+   "name": "Diazepam",
+   "class": "Benzodiazepine",
+   "topics": [
+    "status"
+   ],
+   "pd": [
+    "GABA-A positive allosteric modulator.",
+    "Highly lipid-soluble: very fast brain entry, then rapid redistribution to fat, so the anticonvulsant effect is short despite a long half-life."
+   ],
+   "pk": [
+    [
+     "Onset (IV)",
+     "1–3 min"
+    ],
+    [
+     "Duration of anticonvulsant effect",
+     "Often under 30 min (redistribution)"
+    ],
+    [
+     "Half-life",
+     "20–100 h; active metabolite desmethyldiazepam longer"
+    ],
+    [
+     "Metabolism",
+     "Hepatic CYP2C19 and CYP3A4"
+    ],
+    [
+     "Excretion",
+     "Renal, as metabolites"
+    ]
+   ],
+   "indications": [
+    "Status epilepticus (IV or rectal)",
+    "Muscle spasm and spasticity (outside this reference)"
+   ],
+   "dosing": [
+    [
+     "Status epilepticus, IV",
+     "0.15–0.2 mg/kg (maximum 10 mg per dose), may repeat once"
+    ],
+    [
+     "Status epilepticus, rectal",
+     "0.2–0.5 mg/kg (maximum 20 mg), single dose"
+    ]
+   ],
+   "contra": [
+    "Known hypersensitivity",
+    "Acute narrow-angle glaucoma",
+    "Severe respiratory insufficiency, severe hepatic impairment, sleep apnoea (caution or avoid)"
+   ],
+   "interactions": [
+    "Opioids and sedatives: additive respiratory depression",
+    "CYP3A4/2C19 inhibitors (omeprazole, fluconazole) raise levels",
+    "Inducers lower levels"
+   ],
+   "adverse": [
+    "Respiratory depression",
+    "Hypotension",
+    "Thrombophlebitis with IV injection",
+    "Prolonged sedation in elderly and liver disease"
+   ],
+   "monitor": [
+    "Airway and ventilation",
+    "Blood pressure",
+    "Seizure recurrence (short effect)"
+   ],
+   "special": [
+    "Follow with a longer-acting antiseizure medicine because the effect wears off quickly"
+   ],
+   "refs": [
+    "aes2016",
+    "ncs_se",
+    "pi"
+   ]
+  },
+  {
+   "id": "fosphenytoin",
+   "name": "Fosphenytoin",
+   "class": "Phenytoin prodrug",
+   "topics": [
+    "status"
+   ],
+   "pd": [
+    "Water-soluble prodrug converted to phenytoin by phosphatases (conversion half-life about 15 min).",
+    "Same anticonvulsant action as phenytoin, with less tissue injury and faster infusion."
+   ],
+   "pk": [
+    [
+     "Dose units",
+     "Phenytoin sodium equivalents (PE): 1 mg PE = 1 mg phenytoin sodium"
+    ],
+    [
+     "Conversion to phenytoin",
+     "Half-life about 15 min"
+    ],
+    [
+     "Kinetics after conversion",
+     "As phenytoin"
+    ]
+   ],
+   "indications": [
+    "Established status epilepticus (second line)",
+    "Loading when IV phenytoin is unsuitable"
+   ],
+   "dosing": [
+    [
+     "Status epilepticus",
+     "20 mg PE/kg IV (maximum 1500 mg PE), up to 150 mg PE/min"
+    ],
+    [
+     "Maintenance",
+     "4–6 mg PE/kg/day in divided doses, guided by levels"
+    ]
+   ],
+   "contra": [
+    "As phenytoin: sinus bradycardia, SA block, second- or third-degree AV block, Adams–Stokes",
+    "Known hypersensitivity to hydantoins"
+   ],
+   "interactions": [
+    "As phenytoin (enzyme induction and displacement)"
+   ],
+   "adverse": [
+    "Hypotension and arrhythmia (rate-related)",
+    "Paraesthesia and pruritus (groin) during infusion",
+    "Otherwise as phenytoin"
+   ],
+   "monitor": [
+    "ECG and blood pressure during loading",
+    "Phenytoin levels at least 2 h after IV dosing"
+   ],
+   "special": [
+    "Always prescribe and dispense in mg PE: dosing errors have caused deaths"
+   ],
+   "refs": [
+    "esett",
+    "aes2016",
+    "pi"
+   ],
+   "synonyms": [
+    "Cerebyx",
+    "Fos-PHT"
+   ],
+   "tags": [
+    "Epilepsy",
+    "Neurocritical care"
+   ],
+   "status": "pending_review",
+   "alert": {
+    "kind": "Look-alike / sound-alike and dosing units",
+    "text": "Cerebyx can be confused with Celebrex and Celexa (ISMP). Always prescribe and give in mg PE (phenytoin sodium equivalents): dose-unit errors have been fatal."
+   },
+   "moa": "A water-soluble prodrug converted to phenytoin within about 15 minutes, with the same anticonvulsant action and less tissue injury.",
+   "adult": [
+    [
+     "Status epilepticus",
+     "20 mg PE/kg IV",
+     "Maximum 1500 mg PE; up to 150 mg PE/min"
+    ],
+    [
+     "Maintenance",
+     "4–6 mg PE/kg/day in divided doses",
+     "Guided by phenytoin levels"
+    ]
+   ],
+   "paeds": [
+    [
+     "Status epilepticus",
+     "20 mg PE/kg IV",
+     "Maximum 1500 mg PE; no faster than 2 mg PE/kg/min or 150 mg PE/min, whichever is slower"
+    ]
+   ],
+   "calc": [
+    {
+     "label": "Status epilepticus: 20 mg PE/kg (max 1500 mg PE)",
+     "kind": "dose",
+     "group": "both",
+     "perKg": 20,
+     "unit": "mg PE",
+     "max": 1500,
+     "conc": 50,
+     "concLabel": "50 mg PE/mL"
+    }
+   ],
+   "admin": [
+    [
+     "Routes",
+     "IV (IM possible, but not for status epilepticus)"
+    ],
+    [
+     "Line",
+     "Peripheral"
+    ],
+    [
+     "Diluent",
+     "Sodium chloride 0.9% or glucose 5%, to 1.5–25 mg PE/mL"
+    ],
+    [
+     "Filter",
+     "Not required"
+    ],
+    [
+     "Rate",
+     "Adults up to 150 mg PE/min"
+    ],
+    [
+     "Conversion to phenytoin",
+     "Half-life about 15 min"
+    ],
+    [
+     "Levels",
+     "Check phenytoin at least 2 h after an IV dose"
+    ]
+   ],
+   "renal": [
+    [
+     "Kidney impairment",
+     "Faster conversion and a higher free phenytoin fraction: use free levels; phosphate load matters in kidney failure"
+    ]
+   ],
+   "hepatic": [
+    [
+     "Liver impairment",
+     "Higher free fraction: use free levels"
+    ]
+   ],
+   "neuro_ae": [
+    "As phenytoin: nystagmus, ataxia, sedation",
+    "Paraesthesia and itching (often groin) during infusion"
+   ],
+   "targets": [
+    "ECG and blood pressure during loading",
+    "Phenytoin levels (total and free)"
+   ],
+   "pitfalls": [
+    "Prescribing in mg instead of mg PE",
+    "Drawing levels too early after the dose"
+   ],
+   "summary": "A form of phenytoin that is easier on veins and can be given faster. Doses are written in 'PE' units.",
+   "links": {
+    "scores": [
+     "gcs"
+    ],
+    "consent": [
+     "craniotomy-haematoma"
+    ]
+   },
+   "cites": [
+    "esett",
+    "aes2016",
+    "ismp_lasa",
+    "pi"
+   ]
+  },
+  {
+   "id": "hydrocortisone",
+   "name": "Hydrocortisone",
+   "class": "Short-acting glucocorticoid with mineralocorticoid activity",
+   "topics": [
+    "steroids"
+   ],
+   "pd": [
+    "Identical to endogenous cortisol: glucocorticoid and significant mineralocorticoid effects (the reference for potency, 1).",
+    "Physiological replacement when the pituitary–adrenal axis is suppressed or deficient (pituitary surgery, prolonged steroids)."
+   ],
+   "pk": [
+    [
+     "Onset (IV)",
+     "Within 1 h"
+    ],
+    [
+     "Plasma half-life",
+     "About 1.5–2 h"
+    ],
+    [
+     "Biological half-life",
+     "8–12 h"
+    ],
+    [
+     "Metabolism",
+     "Hepatic"
+    ],
+    [
+     "Excretion",
+     "Renal"
+    ]
+   ],
+   "indications": [
+    "Adrenal crisis and adrenal insufficiency",
+    "Steroid cover after pituitary surgery or with suspected hypopituitarism",
+    "Stress dosing in patients on long-term steroids"
+   ],
+   "dosing": [
+    [
+     "Adrenal crisis (adults)",
+     "100 mg IV immediately, then 200 mg/24 h (continuous infusion or divided every 6 h)"
+    ],
+    [
+     "Perioperative steroid cover",
+     "Regimens vary by unit and surgery; follow local endocrine protocol"
+    ]
+   ],
+   "contra": [
+    "Systemic fungal infection (when not life-saving)",
+    "Known hypersensitivity"
+   ],
+   "interactions": [
+    "CYP3A4 inducers lower and inhibitors raise levels",
+    "Diuretics: hypokalaemia"
+   ],
+   "adverse": [
+    "Fluid retention and hypertension (mineralocorticoid effect)",
+    "Hypokalaemia",
+    "Hyperglycaemia",
+    "Other glucocorticoid effects with longer use"
+   ],
+   "monitor": [
+    "Blood pressure",
+    "Sodium and potassium",
+    "Glucose"
+   ],
+   "special": [
+    "In adrenal crisis, do not delay treatment for test results",
+    "Patients on long-term steroids need written sick-day rules"
+   ],
+   "refs": [
+    "bornstein",
+    "liu2013",
+    "pi"
+   ]
+  },
+  {
+   "id": "hypertonic-saline",
+   "name": "Hypertonic saline (3%–23.4% NaCl)",
+   "class": "Osmotic agent",
+   "topics": [
+    "osmotherapy",
+    "sodium"
+   ],
+   "pd": [
+    "Raises serum sodium and osmolality; sodium crosses the intact blood–brain barrier poorly (reflection coefficient close to 1), so water moves out of the brain.",
+    "Expands intravascular volume (useful when blood pressure is low) and may improve cerebral perfusion."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "Minutes"
+    ],
+    [
+     "Duration",
+     "Variable; depends on dose and sodium handling"
+    ],
+    [
+     "Elimination",
+     "Renal sodium excretion"
+    ]
+   ],
+   "indications": [
+    "Raised ICP and cerebral oedema",
+    "Severe symptomatic hyponatraemia (3%)"
+   ],
+   "dosing": [
+    [
+     "Raised ICP (practice examples)",
+     "3% at about 3 mL/kg, 7.5% 250 mL or 20% 10–20 mL, over about 10 min"
+    ],
+    [
+     "Severe symptomatic hyponatraemia",
+     "150 mL 3% over 20 min; repeat up to twice until sodium rises about 5 mmol/L"
+    ],
+    [
+     "Correction limit in hyponatraemia",
+     "No more than 10 mmol/L in the first 24 h, then 8 mmol/L per 24 h"
+    ]
+   ],
+   "contra": [
+    "Hypernatraemia",
+    "Fluid overload or decompensated heart failure (caution)",
+    "Chronic hyponatraemia without a correction plan (risk of osmotic demyelination)"
+   ],
+   "interactions": [
+    "Diuretics and desmopressin change sodium trajectory",
+    "Large chloride loads with other chloride-rich fluids worsen acidosis"
+   ],
+   "adverse": [
+    "Hypernatraemia and hyperchloraemic acidosis",
+    "Fluid overload and pulmonary oedema",
+    "Osmotic demyelination with over-rapid correction of chronic hyponatraemia",
+    "Phlebitis: solutions above about 3% need a central line",
+    "Hypokalaemia"
+   ],
+   "monitor": [
+    "Serum sodium every 4–6 h (more often in hyponatraemia correction)",
+    "Chloride and acid–base",
+    "Fluid balance"
+   ],
+   "special": [
+    "Concentrations and practice vary between units: label clearly and follow local protocol"
+   ],
+   "refs": [
+    "cook2020",
+    "nsw_tbi",
+    "hypona",
+    "arith"
+   ],
+   "synonyms": [
+    "HTS",
+    "3% NaCl",
+    "23.4% NaCl"
+   ],
+   "tags": [
+    "Neurocritical care",
+    "Neurotrauma"
+   ],
+   "status": "pending_review",
+   "alert": {
+    "kind": "High-alert medicine",
+    "text": "Concentrated sodium chloride (above 0.9%) is on the ISMP high-alert list. Store separately, label the concentration clearly, and double-check before giving."
+   },
+   "moa": "Raises serum sodium and osmolality; sodium crosses the intact blood–brain barrier poorly, so water leaves the brain. It also expands blood volume, which helps when blood pressure is low.",
+   "adult": [
+    [
+     "Raised ICP (practice examples)",
+     "3% at about 3 mL/kg; or 7.5% 250 mL; or 20% 10–20 mL; each over about 10 min",
+     "Strong solutions through a central line"
+    ],
+    [
+     "Severe symptomatic hyponatraemia",
+     "150 mL 3% over 20 min, repeat up to twice",
+     "Aim for about +5 mmol/L; no more than 10 mmol/L in 24 h"
+    ]
+   ],
+   "paeds": [
+    [
+     "Severe TBI, raised ICP",
+     "3% bolus 2–5 mL/kg over 10–20 min",
+     "Continuous 3% infusion 0.1–1 mL/kg/h is also described in the paediatric guideline"
+    ]
+   ],
+   "calc": [
+    {
+     "label": "Raised ICP: 3% at 3 mL/kg (adult practice example)",
+     "kind": "volume",
+     "group": "adult",
+     "perKg": 3,
+     "unit": "mL",
+     "max": null
+    },
+    {
+     "label": "Paediatric TBI: 3% at 2–5 mL/kg",
+     "kind": "volume",
+     "group": "paediatric",
+     "perKg": [
+      2,
+      5
+     ],
+     "unit": "mL",
+     "max": null
+    }
+   ],
+   "admin": [
+    [
+     "Routes",
+     "IV only"
+    ],
+    [
+     "Line",
+     "3% through a good peripheral vein is used in many units; above 3% needs a central line"
+    ],
+    [
+     "Diluent",
+     "Ready-made; do not mix with other drugs"
+    ],
+    [
+     "Filter",
+     "Not required"
+    ],
+    [
+     "Onset",
+     "Minutes"
+    ],
+    [
+     "Duration",
+     "Variable; follow serum sodium"
+    ]
+   ],
+   "renal": [
+    [
+     "Kidney impairment",
+     "No set adjustment; sodium and fluid accumulate: smaller boluses and closer sodium checks"
+    ]
+   ],
+   "hepatic": [
+    [
+     "Cirrhosis with chronic hyponatraemia",
+     "High risk of osmotic demyelination: correct slowly"
+    ]
+   ],
+   "neuro_ae": [
+    "Osmotic demyelination with over-rapid correction of chronic hyponatraemia",
+    "Rebound oedema if sodium falls quickly after prolonged hypernatraemia"
+   ],
+   "targets": [
+    "Serum sodium every 4–6 h (every 2–4 h when correcting hyponatraemia)",
+    "Chloride and acid–base",
+    "Fluid balance",
+    "ICP and CPP when monitored"
+   ],
+   "pitfalls": [
+    "Mix-ups between 3%, 7.5%, 20% and 23.4%",
+    "Treating chronic asymptomatic hyponatraemia with boluses",
+    "Peripheral infusion of strong solutions"
+   ],
+   "summary": "A strong salt solution given into a vein to reduce brain swelling, or to raise a dangerously low sodium slowly and safely.",
+   "links": {
+    "scores": [
+     "gcs",
+     "marshall"
+    ],
+    "consent": [
+     "dc-evacuation",
+     "icp-monitor",
+     "evd"
+    ]
+   },
+   "cites": [
+    "cook2020",
+    "nsw_tbi",
+    "hypona",
+    "kochanek",
+    "ismp_high"
+   ]
+  },
+  {
+   "id": "idarucizumab",
+   "name": "Idarucizumab",
+   "class": "Monoclonal antibody fragment (dabigatran reversal)",
+   "topics": [
+    "reversal"
+   ],
+   "pd": [
+    "Humanised antibody fragment that binds dabigatran with an affinity about 350 times that of thrombin, neutralising its anticoagulant effect within minutes."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "Immediate"
+    ],
+    [
+     "Half-life",
+     "Initial about 45 min; terminal about 10 h"
+    ],
+    [
+     "Elimination",
+     "Renal, protein catabolism"
+    ]
+   ],
+   "indications": [
+    "Reversal of dabigatran for life-threatening bleeding or urgent surgery"
+   ],
+   "dosing": [
+    [
+     "Dabigatran reversal",
+     "5 g IV (two 2.5 g vials, as consecutive infusions or bolus injections)"
+    ]
+   ],
+   "contra": [
+    "None absolute; known hypersensitivity (caution)"
+   ],
+   "interactions": [
+    "Specific to dabigatran: no effect on other anticoagulants"
+   ],
+   "adverse": [
+    "Thrombotic events (from underlying thrombotic risk)",
+    "Rebound dabigatran levels in a small number (rarely needs a second dose)",
+    "Hereditary fructose intolerance: sorbitol excipient"
+   ],
+   "monitor": [
+    "Clotting tests (dilute thrombin time or aPTT) after reversal"
+   ],
+   "special": [
+    "Restart anticoagulation when clinically safe"
+   ],
+   "refs": [
+    "reverse_ad",
+    "frontera2016",
+    "pi"
+   ]
+  },
+  {
+   "id": "ivig",
+   "name": "Intravenous immunoglobulin (IVIg)",
+   "class": "Pooled human immunoglobulin G",
+   "topics": [
+    "neuromuscular"
+   ],
+   "pd": [
+    "Several immunomodulatory actions: Fc-receptor blockade, neutralisation of pathogenic autoantibodies (anti-idiotypes), complement inhibition and cytokine modulation."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 3–4 weeks"
+    ],
+    [
+     "Peak",
+     "End of infusion"
+    ],
+    [
+     "Clearance",
+     "Catabolism"
+    ]
+   ],
+   "indications": [
+    "Guillain–Barré syndrome",
+    "Myasthenic crisis or exacerbation",
+    "CIDP and other immune neuropathies (outside this reference)"
+   ],
+   "dosing": [
+    [
+     "Guillain–Barré syndrome",
+     "0.4 g/kg/day for 5 days (2 g/kg total), within 2 weeks of onset"
+    ],
+    [
+     "Myasthenic crisis",
+     "2 g/kg total over 2–5 days"
+    ],
+    [
+     "Infusion rate",
+     "Start slowly and increase per product information"
+    ]
+   ],
+   "contra": [
+    "IgA deficiency with anti-IgA antibodies",
+    "Previous severe reaction to immunoglobulin",
+    "Caution: thrombotic risk, kidney impairment, heart failure"
+   ],
+   "interactions": [
+    "Live vaccines: reduced response for months after IVIg",
+    "Nephrotoxic drugs: AKI risk (sucrose-containing products)"
+   ],
+   "adverse": [
+    "Headache, fever, chills, flushing",
+    "Aseptic meningitis",
+    "Thrombosis (stroke, MI, DVT)",
+    "Acute kidney injury",
+    "Haemolysis",
+    "Fluid overload, TRALI"
+   ],
+   "monitor": [
+    "Vital signs during infusion",
+    "Kidney function",
+    "Haemoglobin (haemolysis)",
+    "Fluid balance"
+   ],
+   "special": [
+    "Pre-hydrate when safe; slower rates for high-risk patients",
+    "Plasma exchange is an equally effective alternative in GBS"
+   ],
+   "refs": [
+    "ean_gbs",
+    "mg_consensus",
+    "pi"
+   ]
+  },
+  {
+   "id": "labetalol",
+   "name": "Labetalol",
+   "class": "Combined alpha-1 and non-selective beta blocker",
+   "topics": [
+    "cerebrovascular"
+   ],
+   "pd": [
+    "Blocks alpha-1 and beta receptors (beta:alpha about 7:1 IV), lowering blood pressure without reflex tachycardia; little effect on intracranial pressure."
+   ],
+   "pk": [
+    [
+     "Onset (IV)",
+     "2–5 min"
+    ],
+    [
+     "Peak",
+     "5–15 min"
+    ],
+    [
+     "Duration",
+     "2–4 h (sometimes longer)"
+    ],
+    [
+     "Metabolism",
+     "Hepatic glucuronidation"
+    ]
+   ],
+   "indications": [
+    "Acute blood pressure lowering in intracerebral haemorrhage and before or after thrombolysis"
+   ],
+   "dosing": [
+    [
+     "Acute stroke blood pressure (example regimen)",
+     "10–20 mg IV over 1–2 min, may repeat; or infusion 2–8 mg/min (per guideline table)"
+    ],
+    [
+     "Spontaneous ICH target",
+     "Systolic about 140 mmHg, avoiding below 130 mmHg, with smooth control"
+    ]
+   ],
+   "contra": [
+    "Asthma or bronchospasm",
+    "Sinus bradycardia, second- or third-degree heart block",
+    "Decompensated heart failure, cardiogenic shock"
+   ],
+   "interactions": [
+    "Other negative chronotropes (verapamil, diltiazem, amiodarone): bradycardia and block",
+    "Insulin: masks hypoglycaemia"
+   ],
+   "adverse": [
+    "Hypotension, postural hypotension",
+    "Bradycardia",
+    "Bronchospasm",
+    "Hepatotoxicity (rare)"
+   ],
+   "monitor": [
+    "Blood pressure every 5–15 min during titration",
+    "Heart rate"
+   ],
+   "special": [
+    "Avoid large swings in blood pressure: smooth, sustained control is the aim"
+   ],
+   "refs": [
+    "aha_ich",
+    "aha_ais2019",
+    "pi"
+   ]
+  },
+  {
+   "id": "lacosamide",
+   "name": "Lacosamide",
+   "class": "Antiseizure medicine (slow-inactivation sodium-channel enhancer)",
+   "topics": [
+    "status"
+   ],
+   "pd": [
+    "Enhances slow inactivation of voltage-gated sodium channels, stabilising hyperexcitable neuronal membranes without the fast-inactivation effect of phenytoin."
+   ],
+   "pk": [
+    [
+     "Bioavailability (oral)",
+     "About 100%; IV and oral doses are the same"
+    ],
+    [
+     "Protein binding",
+     "Under 15%"
+    ],
+    [
+     "Half-life",
+     "About 13 h"
+    ],
+    [
+     "Metabolism",
+     "Hepatic (CYP2C19, 2C9, 3A4) to an inactive metabolite"
+    ],
+    [
+     "Excretion",
+     "Renal, about 40% unchanged"
+    ]
+   ],
+   "indications": [
+    "Focal epilepsy (monotherapy or add-on)",
+    "Primary generalised tonic–clonic seizures (add-on)",
+    "Established or refractory status epilepticus (off-label, second or third line)"
+   ],
+   "dosing": [
+    [
+     "Loading (product information)",
+     "200 mg IV or oral as a single dose, then maintenance 12 h later"
+    ],
+    [
+     "Status epilepticus (guideline-reported)",
+     "200–400 mg IV"
+    ],
+    [
+     "Maintenance",
+     "100–200 mg twice daily (maximum 400 mg/day as add-on; 600 mg/day as monotherapy in some labels)"
+    ]
+   ],
+   "contra": [
+    "Known hypersensitivity",
+    "Second- or third-degree AV block without a pacemaker (caution or avoid)"
+   ],
+   "interactions": [
+    "Other PR-prolonging drugs (beta blockers, calcium-channel blockers, carbamazepine, pregabalin): additive AV block risk",
+    "Strong CYP3A4/2C9 inhibitors in kidney or liver impairment raise levels"
+   ],
+   "adverse": [
+    "Dizziness, diplopia, ataxia, nausea",
+    "PR prolongation, AV block, bradycardia; atrial fibrillation or flutter in susceptible patients",
+    "Rarely DRESS"
+   ],
+   "monitor": [
+    "ECG (PR interval) before and after loading in cardiac disease, the elderly, or with other PR-prolonging drugs",
+    "Dizziness and falls"
+   ],
+   "special": [
+    "Few interactions make it useful in critically ill and older patients"
+   ],
+   "refs": [
+    "ncs_se",
+    "pi"
+   ],
+   "synonyms": [
+    "Vimpat",
+    "LCM"
+   ],
+   "tags": [
+    "Epilepsy",
+    "Neurocritical care"
+   ],
+   "status": "pending_review",
+   "alert": null,
+   "moa": "Enhances slow inactivation of sodium channels, calming hyperexcitable neurons. Few drug interactions.",
+   "adult": [
+    [
+     "Loading (product information)",
+     "200 mg IV or oral, then maintenance 12 h later",
+     "Single loading dose"
+    ],
+    [
+     "Status epilepticus (guideline-reported)",
+     "200–400 mg IV",
+     "Off-label"
+    ],
+    [
+     "Maintenance",
+     "100–200 mg twice daily",
+     "Maximum 400 mg/day as add-on"
+    ]
+   ],
+   "paeds": [
+    [
+     "Maintenance (under 50 kg, product information)",
+     "Start 1 mg/kg twice daily and titrate",
+     "Weight-band maximums apply; not above adult doses"
+    ]
+   ],
+   "calc": [
+    {
+     "label": "Paediatric starting dose: 1 mg/kg per dose, twice daily",
+     "kind": "dose",
+     "group": "paediatric",
+     "perKg": 1,
+     "unit": "mg",
+     "max": 100,
+     "conc": 10,
+     "concLabel": "10 mg/mL"
+    }
+   ],
+   "admin": [
+    [
+     "Routes",
+     "IV or oral (same dose)"
+    ],
+    [
+     "Line",
+     "Peripheral"
+    ],
+    [
+     "Diluent",
+     "Undiluted, or in sodium chloride 0.9%, glucose 5% or Ringer's lactate"
+    ],
+    [
+     "Filter",
+     "Not required"
+    ],
+    [
+     "Rate",
+     "Over 30–60 min (product information)"
+    ],
+    [
+     "Half-life",
+     "About 13 h"
+    ]
+   ],
+   "renal": [
+    [
+     "CrCl 30 or less, or end-stage kidney disease",
+     "Maximum 300 mg/day"
+    ],
+    [
+     "Haemodialysis",
+     "Supplement up to 50% of the daily dose after dialysis"
+    ]
+   ],
+   "hepatic": [
+    [
+     "Mild to moderate",
+     "Maximum 300 mg/day"
+    ],
+    [
+     "Severe",
+     "Not recommended"
+    ]
+   ],
+   "neuro_ae": [
+    "Dizziness, diplopia, ataxia",
+    "Falls in older patients"
+   ],
+   "targets": [
+    "ECG PR interval before and after loading when at cardiac risk",
+    "Seizure control"
+   ],
+   "pitfalls": [
+    "Combining with other PR-prolonging drugs",
+    "Missing the dose cap in kidney or liver impairment"
+   ],
+   "summary": "A newer seizure medicine with few interactions. It can slow heart conduction, so an ECG is checked in people with heart problems.",
+   "links": {
+    "scores": [],
+    "consent": [
+     "craniotomy-tumour"
+    ]
+   },
+   "cites": [
+    "ncs_se",
+    "pi"
+   ]
+  },
+  {
+   "id": "levetiracetam",
+   "name": "Levetiracetam",
+   "class": "Antiseizure medicine (SV2A ligand)",
+   "topics": [
+    "status",
+    "asm-prophylaxis"
+   ],
+   "pd": [
+    "Binds synaptic vesicle protein 2A (SV2A) and modulates neurotransmitter release; also inhibits N-type calcium channels.",
+    "Broad spectrum: focal and generalised seizures."
+   ],
+   "pk": [
+    [
+     "Bioavailability (oral)",
+     "About 100%; IV and oral doses are the same"
+    ],
+    [
+     "Peak (oral)",
+     "About 1 h"
+    ],
+    [
+     "Protein binding",
+     "Under 10%"
+    ],
+    [
+     "Half-life",
+     "6–8 h (longer in elderly and kidney impairment)"
+    ],
+    [
+     "Metabolism",
+     "Enzymatic hydrolysis in blood; no CYP involvement"
+    ],
+    [
+     "Excretion",
+     "Renal, about 66% unchanged"
+    ]
+   ],
+   "indications": [
+    "Focal and generalised epilepsy",
+    "Established status epilepticus (second line)",
+    "Seizure prophylaxis after brain injury or surgery (off-label; evidence weaker than for phenytoin in TBI)"
+   ],
+   "dosing": [
+    [
+     "Status epilepticus",
+     "60 mg/kg IV (maximum 4500 mg) over about 10–15 min"
+    ],
+    [
+     "Maintenance (normal kidney function)",
+     "500–1500 mg twice daily"
+    ],
+    [
+     "CrCl 50–80 mL/min",
+     "500–1000 mg every 12 h"
+    ],
+    [
+     "CrCl 30–50 mL/min",
+     "250–750 mg every 12 h"
+    ],
+    [
+     "CrCl under 30 mL/min",
+     "250–500 mg every 12 h"
+    ],
+    [
+     "Haemodialysis",
+     "500–1000 mg every 24 h, plus 250–500 mg after each dialysis"
+    ]
+   ],
+   "contra": [
+    "Known hypersensitivity"
+   ],
+   "interactions": [
+    "Few clinically important interactions (no enzyme induction or inhibition)",
+    "Other sedatives: additive drowsiness"
+   ],
+   "adverse": [
+    "Somnolence, dizziness",
+    "Irritability, aggression, depression; rarely psychosis or suicidal thoughts",
+    "Rarely severe skin reactions (SJS/TEN) and DRESS"
+   ],
+   "monitor": [
+    "Mood and behaviour",
+    "Kidney function for dosing"
+   ],
+   "special": [
+    "Routine levels are not needed",
+    "Relatively favourable pregnancy registry data compared with valproate",
+    "Behavioural effects are a common reason to switch"
+   ],
+   "refs": [
+    "esett",
+    "aes2016",
+    "btf4",
+    "pi"
+   ],
+   "synonyms": [
+    "Keppra",
+    "LEV"
+   ],
+   "tags": [
+    "Epilepsy",
+    "Neurocritical care",
+    "Neuro-oncology"
+   ],
+   "status": "pending_review",
+   "alert": {
+    "kind": "Look-alike / sound-alike",
+    "text": "levETIRAcetam can be confused with levOCARNitine and levoFLOXacin (ISMP). Use Tall Man lettering and check the indication."
+   },
+   "moa": "Binds synaptic vesicle protein 2A (SV2A) and reduces abnormal neurotransmitter release. Works for focal and generalised seizures.",
+   "adult": [
+    [
+     "Status epilepticus",
+     "60 mg/kg IV over about 10–15 min",
+     "Maximum 4500 mg"
+    ],
+    [
+     "Maintenance",
+     "500–1500 mg twice daily",
+     "Adjust for kidney function"
+    ]
+   ],
+   "paeds": [
+    [
+     "Status epilepticus",
+     "60 mg/kg IV",
+     "Maximum 4500 mg"
+    ],
+    [
+     "Maintenance (6 months to 16 years)",
+     "10 mg/kg twice daily, increasing to 30 mg/kg twice daily",
+     "Not above adult doses"
+    ]
+   ],
+   "calc": [
+    {
+     "label": "Status epilepticus: 60 mg/kg (max 4500 mg)",
+     "kind": "dose",
+     "group": "both",
+     "perKg": 60,
+     "unit": "mg",
+     "max": 4500,
+     "conc": 100,
+     "concLabel": "100 mg/mL (500 mg/5 mL vial), dilute before use"
+    },
+    {
+     "label": "Paediatric maintenance: 10–30 mg/kg per dose, twice daily",
+     "kind": "dose",
+     "group": "paediatric",
+     "perKg": [
+      10,
+      30
+     ],
+     "unit": "mg",
+     "max": 1500,
+     "conc": 100,
+     "concLabel": "100 mg/mL"
+    }
+   ],
+   "admin": [
+    [
+     "Routes",
+     "IV or oral (same dose)"
+    ],
+    [
+     "Line",
+     "Peripheral"
+    ],
+    [
+     "Diluent",
+     "Dilute in about 100 mL sodium chloride 0.9%, Ringer's lactate or glucose 5%"
+    ],
+    [
+     "Filter",
+     "Not required"
+    ],
+    [
+     "Rate",
+     "Over about 15 min (loading over 10–15 min)"
+    ],
+    [
+     "Onset / peak",
+     "Oral peak about 1 h"
+    ],
+    [
+     "Half-life",
+     "6–8 h"
+    ]
+   ],
+   "renal": [
+    [
+     "CrCl over 80",
+     "500–1500 mg every 12 h"
+    ],
+    [
+     "CrCl 50–80",
+     "500–1000 mg every 12 h"
+    ],
+    [
+     "CrCl 30–50",
+     "250–750 mg every 12 h"
+    ],
+    [
+     "CrCl under 30",
+     "250–500 mg every 12 h"
+    ],
+    [
+     "Haemodialysis",
+     "500–1000 mg every 24 h, plus 250–500 mg after dialysis"
+    ]
+   ],
+   "hepatic": [
+    [
+     "Liver impairment",
+     "No adjustment in the product information"
+    ]
+   ],
+   "neuro_ae": [
+    "Somnolence, dizziness",
+    "Irritability, aggression, depression; rarely psychosis or suicidal thoughts"
+   ],
+   "targets": [
+    "Seizure control (clinical, EEG if needed)",
+    "Mood and behaviour",
+    "Kidney function"
+   ],
+   "pitfalls": [
+    "Name confusion with levofloxacin",
+    "Forgetting kidney dosing in the elderly",
+    "Behavioural change mistaken for delirium or the underlying injury"
+   ],
+   "summary": "A seizure medicine given by mouth or drip. It has few interactions but can make some people irritable or low in mood.",
+   "links": {
+    "scores": [],
+    "consent": [
+     "craniotomy-tumour",
+     "awake-craniotomy",
+     "temporal-lobectomy"
+    ]
+   },
+   "cites": [
+    "esett",
+    "aes2016",
+    "ismp_lasa",
+    "pi"
+   ]
+  },
+  {
+   "id": "lorazepam",
+   "name": "Lorazepam",
+   "class": "Benzodiazepine",
+   "topics": [
+    "status"
+   ],
+   "pd": [
+    "Positive allosteric modulator of GABA-A receptors: increases the frequency of chloride-channel opening, hyperpolarising neurons.",
+    "Less lipid-soluble than diazepam, so it stays in the brain longer: the anticonvulsant effect lasts many hours after an IV dose."
+   ],
+   "pk": [
+    [
+     "Onset (IV)",
+     "1–3 min"
+    ],
+    [
+     "Duration of anticonvulsant effect",
+     "Several hours (commonly quoted 6–12 h)"
+    ],
+    [
+     "Half-life",
+     "About 10–20 h"
+    ],
+    [
+     "Metabolism",
+     "Hepatic glucuronidation (no CYP; no active metabolites)"
+    ],
+    [
+     "Excretion",
+     "Renal, as glucuronide"
+    ]
+   ],
+   "indications": [
+    "First-line treatment of status epilepticus",
+    "Acute agitation and alcohol withdrawal (outside this reference)"
+   ],
+   "dosing": [
+    [
+     "Status epilepticus",
+     "0.1 mg/kg IV (maximum 4 mg per dose), may repeat once after 5–10 min"
+    ]
+   ],
+   "contra": [
+    "Acute narrow-angle glaucoma",
+    "Known hypersensitivity to benzodiazepines",
+    "Caution: severe respiratory failure, myasthenia gravis, sleep apnoea"
+   ],
+   "interactions": [
+    "Opioids and other sedatives: additive respiratory depression",
+    "Valproate reduces lorazepam clearance (higher levels)",
+    "Probenecid raises levels"
+   ],
+   "adverse": [
+    "Respiratory depression",
+    "Hypotension",
+    "Sedation",
+    "Paradoxical agitation",
+    "Propylene glycol toxicity with prolonged infusions"
+   ],
+   "monitor": [
+    "Airway, breathing and oxygen saturation",
+    "Blood pressure",
+    "Seizure activity and consciousness"
+   ],
+   "special": [
+    "Usable in liver disease (no CYP metabolism)",
+    "IV vials need refrigeration: if unavailable, use IM midazolam or IV diazepam",
+    "Under-dosing in status epilepticus is common: give the full weight-based dose"
+   ],
+   "refs": [
+    "aes2016",
+    "ncs_se",
+    "pi"
+   ],
+   "synonyms": [
+    "Ativan",
+    "Calmese"
+   ],
+   "tags": [
+    "Epilepsy",
+    "Neurocritical care"
+   ],
+   "status": "pending_review",
+   "alert": null,
+   "moa": "Enhances GABA-A receptor activity. Stays in the brain longer than diazepam, so its anticonvulsant effect lasts hours.",
+   "adult": [
+    [
+     "Status epilepticus",
+     "0.1 mg/kg IV",
+     "Maximum 4 mg per dose; may repeat once after 5–10 min"
+    ]
+   ],
+   "paeds": [
+    [
+     "Status epilepticus",
+     "0.1 mg/kg IV",
+     "Maximum 4 mg per dose; may repeat once"
+    ]
+   ],
+   "calc": [
+    {
+     "label": "Status epilepticus: 0.1 mg/kg (max 4 mg)",
+     "kind": "dose",
+     "group": "both",
+     "perKg": 0.1,
+     "unit": "mg",
+     "max": 4,
+     "conc": 2,
+     "concLabel": "2 mg/mL (check vial: 2 or 4 mg/mL)"
+    }
+   ],
+   "admin": [
+    [
+     "Routes",
+     "IV (IM absorption is slower)"
+    ],
+    [
+     "Line",
+     "Peripheral"
+    ],
+    [
+     "Diluent",
+     "Dilute with an equal volume of sodium chloride 0.9% before IV injection"
+    ],
+    [
+     "Rate",
+     "No faster than 2 mg/min"
+    ],
+    [
+     "Storage",
+     "Refrigerate; protect from light"
+    ],
+    [
+     "Onset",
+     "1–3 min"
+    ],
+    [
+     "Half-life",
+     "10–20 h"
+    ]
+   ],
+   "renal": [
+    [
+     "Kidney failure",
+     "No adjustment for single doses; propylene glycol accumulates with infusions"
+    ]
+   ],
+   "hepatic": [
+    [
+     "Liver impairment",
+     "Glucuronidation (no CYP): often preferred; reduce in severe impairment"
+    ]
+   ],
+   "neuro_ae": [
+    "Sedation and respiratory depression",
+    "Paradoxical agitation"
+   ],
+   "targets": [
+    "Breathing, oxygen saturation, blood pressure",
+    "Seizure stopping within 5–10 min"
+   ],
+   "pitfalls": [
+    "Under-dosing",
+    "More than two benzodiazepine doses before second-line drugs",
+    "Warm-stored vials losing potency"
+   ],
+   "summary": "A fast seizure-stopping injection. It can cause drowsiness and slow breathing, so oxygen and airway support must be ready.",
+   "links": {
+    "scores": [],
+    "consent": [
+     "intubation"
+    ]
+   },
+   "cites": [
+    "aes2016",
+    "ncs_se",
+    "pi"
+   ]
+  },
+  {
+   "id": "mannitol",
+   "name": "Mannitol",
+   "class": "Osmotic agent",
+   "topics": [
+    "osmotherapy"
+   ],
+   "pd": [
+    "Raises plasma osmolality, drawing water out of brain tissue where the blood–brain barrier is intact.",
+    "Immediate rheological effect: lowers blood viscosity, improving microcirculatory flow and allowing reflex vasoconstriction that lowers cerebral blood volume and ICP.",
+    "Osmotic diuresis follows."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "Within 15–30 min"
+    ],
+    [
+     "Peak effect",
+     "About 30–60 min"
+    ],
+    [
+     "Duration",
+     "About 1.5–6 h"
+    ],
+    [
+     "Distribution",
+     "Extracellular; does not enter cells"
+    ],
+    [
+     "Elimination",
+     "Renal, unchanged; half-life about 1–2 h with normal kidney function, much longer in kidney failure"
+    ]
+   ],
+   "indications": [
+    "Raised ICP and cerebral oedema",
+    "Signs of herniation before definitive treatment"
+   ],
+   "dosing": [
+    [
+     "Raised ICP",
+     "0.25–1 g/kg IV over 15–30 min (20% solution: 1.25–5 mL/kg)"
+    ]
+   ],
+   "contra": [
+    "Anuria",
+    "Severe hypovolaemia or dehydration",
+    "Pulmonary oedema or severe heart failure",
+    "Active intracranial bleeding except during craniotomy (product information)"
+   ],
+   "interactions": [
+    "Other nephrotoxic drugs: higher AKI risk",
+    "Lithium: increased excretion"
+   ],
+   "adverse": [
+    "Hypotension and hypovolaemia from diuresis",
+    "Acute kidney injury, especially with high osmolar gap",
+    "Sodium and potassium disturbances",
+    "Rebound ICP rise with repeated doses",
+    "Fluid overload before diuresis in heart failure"
+   ],
+   "monitor": [
+    "Serum sodium and osmolality; osmolar gap (calculated vs measured)",
+    "Urine output and fluid balance",
+    "Kidney function"
+   ],
+   "special": [
+    "Use an in-line filter; warm crystals to redissolve",
+    "Replace urine losses to keep euvolaemia"
+   ],
+   "refs": [
+    "btf4",
+    "btf3",
+    "cook2020",
+    "pi"
+   ],
+   "synonyms": [
+    "Osmitrol",
+    "20% mannitol"
+   ],
+   "tags": [
+    "Neurocritical care",
+    "Neurotrauma"
+   ],
+   "status": "pending_review",
+   "alert": null,
+   "moa": "Raises plasma osmolality so water moves out of brain tissue where the blood–brain barrier is intact. It also thins the blood straight away, improving flow and lowering ICP before the diuresis starts.",
+   "adult": [
+    [
+     "Raised ICP / herniation",
+     "0.25–1 g/kg IV over 15–30 min",
+     "Repeat doses guided by osmolality and osmolar gap"
+    ]
+   ],
+   "paeds": [
+    [
+     "Raised ICP",
+     "0.25–1 g/kg IV (same weight-based range)",
+     "The 2019 paediatric severe TBI guideline found insufficient evidence for a recommendation on mannitol"
+    ]
+   ],
+   "calc": [
+    {
+     "label": "Raised ICP: 0.25–1 g/kg (20% solution)",
+     "kind": "dose",
+     "group": "both",
+     "perKg": [
+      0.25,
+      1
+     ],
+     "unit": "g",
+     "conc": 0.2,
+     "concLabel": "20% mannitol = 0.2 g/mL"
+    }
+   ],
+   "admin": [
+    [
+     "Routes",
+     "IV only"
+    ],
+    [
+     "Line",
+     "Peripheral or central (20% is hyperosmolar: watch for extravasation)"
+    ],
+    [
+     "Diluent",
+     "Given undiluted"
+    ],
+    [
+     "Filter",
+     "Use an in-line filter; warm the bag to redissolve crystals, cool before use"
+    ],
+    [
+     "Compatibility",
+     "Do not give through the same line as blood"
+    ],
+    [
+     "Onset",
+     "15–30 min"
+    ],
+    [
+     "Peak",
+     "About 30–60 min"
+    ],
+    [
+     "Half-life",
+     "About 1–2 h (much longer in kidney failure)"
+    ]
+   ],
+   "renal": [
+    [
+     "Anuria",
+     "Contraindicated"
+    ],
+    [
+     "Reduced kidney function",
+     "Use smaller doses and check the osmolar gap before each dose; high gaps raise AKI risk"
+    ]
+   ],
+   "hepatic": [
+    [
+     "Liver impairment",
+     "No adjustment"
+    ]
+   ],
+   "neuro_ae": [
+    "Rebound rise in ICP with repeated doses",
+    "Confusion or seizures from sodium shifts",
+    "Hypotension lowering cerebral perfusion pressure"
+   ],
+   "targets": [
+    "Serum osmolality (many protocols hold at about 320 mOsm/kg)",
+    "Osmolar gap (many protocols hold when about 20 or more)",
+    "Sodium, urine output and euvolaemia",
+    "ICP and CPP when monitored"
+   ],
+   "pitfalls": [
+    "Diuresis without fluid replacement causes hypotension and lowers CPP",
+    "Crystallised solution: warm and filter",
+    "Catheterise to measure urine output"
+   ],
+   "summary": "A sugar solution given into a vein that pulls water out of a swollen brain for a few hours. The kidneys then pass the water out, so fluids must be replaced.",
+   "links": {
+    "scores": [
+     "gcs",
+     "marshall",
+     "rotterdam"
+    ],
+    "consent": [
+     "dc-evacuation",
+     "craniotomy-haematoma",
+     "icp-monitor"
+    ]
+   },
+   "cites": [
+    "btf4",
+    "cook2020",
+    "kochanek",
+    "pi"
+   ]
+  },
+  {
+   "id": "methylprednisolone",
+   "name": "Methylprednisolone",
+   "class": "Intermediate-acting glucocorticoid",
+   "topics": [
+    "steroids"
+   ],
+   "pd": [
+    "Glucocorticoid receptor agonist (as dexamethasone) with potency about 5 times hydrocortisone and minimal mineralocorticoid activity.",
+    "At very high doses, proposed membrane-stabilising and anti-lipid-peroxidation effects (the rationale for its use in acute spinal cord injury)."
+   ],
+   "pk": [
+    [
+     "Onset (IV)",
+     "Within hours"
+    ],
+    [
+     "Plasma half-life",
+     "About 2–3 h"
+    ],
+    [
+     "Biological half-life",
+     "12–36 h"
+    ],
+    [
+     "Metabolism",
+     "Hepatic, CYP3A4"
+    ],
+    [
+     "Excretion",
+     "Renal, as metabolites"
+    ]
+   ],
+   "indications": [
+    "Multiple sclerosis relapse",
+    "Acute spinal cord injury (selected patients, within 8 h; guideline option, not standard everywhere)",
+    "Autoimmune and inflammatory neurological disease"
+   ],
+   "dosing": [
+    [
+     "MS relapse",
+     "0.5 g orally daily for 5 days; or 1 g IV daily for 3–5 days when oral treatment is unsuitable"
+    ],
+    [
+     "Acute spinal cord injury (NASCIS II regimen)",
+     "30 mg/kg IV over 15 min, then after 45 min 5.4 mg/kg/h for 23 h, started within 8 h of injury"
+    ],
+    [
+     "High-dose IV pulses",
+     "Infuse 1 g over at least 30 min (arrhythmia with rapid infusion)"
+    ]
+   ],
+   "contra": [
+    "Systemic fungal infection",
+    "Known hypersensitivity",
+    "Live vaccines during immunosuppressive doses"
+   ],
+   "interactions": [
+    "CYP3A4 inhibitors raise and inducers lower levels",
+    "NSAIDs: GI bleeding",
+    "Antidiabetic drugs: higher requirements",
+    "Potassium-wasting diuretics: hypokalaemia"
+   ],
+   "adverse": [
+    "Hyperglycaemia",
+    "Mood change, insomnia, psychosis",
+    "Infection (wound and respiratory infection were more frequent in spinal cord injury trials)",
+    "GI bleeding",
+    "Arrhythmia with rapid high-dose infusion",
+    "Myopathy, osteoporosis and adrenal suppression with longer use"
+   ],
+   "monitor": [
+    "Glucose",
+    "Blood pressure and ECG during high-dose pulses",
+    "Signs of infection"
+   ],
+   "special": [
+    "Short pulses (3–5 days) usually need no taper",
+    "Other societies advise against routine use in spinal cord injury: follow local policy"
+   ],
+   "refs": [
+    "aospine",
+    "nice_ms",
+    "liu2013",
+    "pi"
+   ]
+  },
+  {
+   "id": "midazolam",
+   "name": "Midazolam",
+   "class": "Benzodiazepine",
+   "topics": [
+    "status"
+   ],
+   "pd": [
+    "GABA-A positive allosteric modulator (as lorazepam).",
+    "Water-soluble in the vial (acidic pH) and lipid-soluble at body pH: rapid brain entry and reliable IM absorption."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "IV 1–3 min; IM about 5 min"
+    ],
+    [
+     "Half-life",
+     "About 1.5–3 h, much longer after prolonged infusion, in obesity, liver failure and with CYP3A4 inhibitors"
+    ],
+    [
+     "Metabolism",
+     "Hepatic CYP3A4 to α-hydroxymidazolam (active)"
+    ],
+    [
+     "Excretion",
+     "Renal; the active metabolite accumulates in kidney failure"
+    ]
+   ],
+   "indications": [
+    "Status epilepticus when there is no IV access (IM)",
+    "Refractory status epilepticus (infusion)",
+    "Procedural and ICU sedation"
+   ],
+   "dosing": [
+    [
+     "Status epilepticus, IM",
+     "10 mg for adults over 40 kg; 5 mg for 13–40 kg (single dose)"
+    ],
+    [
+     "Refractory status epilepticus",
+     "Load 0.2 mg/kg IV, then 0.05–2 mg/kg/h titrated to seizure control or EEG target"
+    ]
+   ],
+   "contra": [
+    "Known hypersensitivity",
+    "Acute narrow-angle glaucoma",
+    "Concurrent strong CYP3A4 inhibitors (relative: dose reduction and monitoring)"
+   ],
+   "interactions": [
+    "Strong CYP3A4 inhibitors (ketoconazole, itraconazole, clarithromycin, ritonavir) raise levels markedly",
+    "CYP3A4 inducers (rifampicin, phenytoin, carbamazepine) lower levels",
+    "Opioids, propofol and other sedatives: additive respiratory depression and hypotension"
+   ],
+   "adverse": [
+    "Respiratory depression",
+    "Hypotension",
+    "Tachyphylaxis with infusions",
+    "Withdrawal and delirium after prolonged infusion",
+    "Prolonged sedation from accumulation"
+   ],
+   "monitor": [
+    "Airway and ventilation",
+    "Blood pressure",
+    "Continuous EEG during infusions for refractory status"
+   ],
+   "special": [
+    "IM midazolam was at least as effective as IV lorazepam before hospital (RAMPART)",
+    "Wean infusions gradually"
+   ],
+   "refs": [
+    "aes2016",
+    "rampart",
+    "ncs_se",
+    "pi"
+   ],
+   "synonyms": [
+    "Versed",
+    "Mezolam"
+   ],
+   "tags": [
+    "Epilepsy",
+    "Neurocritical care"
+   ],
+   "status": "pending_review",
+   "alert": {
+    "kind": "High-alert medicine",
+    "text": "IV moderate sedation agents such as midazolam are ISMP high-alert medicines. Vials come in 1 mg/mL and 5 mg/mL: check the strength before drawing up."
+   },
+   "moa": "Enhances GABA-A receptor activity. Water-soluble in the vial and fat-soluble in the body, so it is absorbed well by injection into muscle or through the nose and cheek.",
+   "adult": [
+    [
+     "Status epilepticus, no IV access",
+     "10 mg IM (over 40 kg)",
+     "Single dose"
+    ],
+    [
+     "Refractory status epilepticus",
+     "0.2 mg/kg IV load, then 0.05–2 mg/kg/h",
+     "Titrate to EEG"
+    ]
+   ],
+   "paeds": [
+    [
+     "Status epilepticus, IM",
+     "5 mg for 13–40 kg; 10 mg over 40 kg",
+     "Single dose"
+    ],
+    [
+     "Status epilepticus, intranasal or buccal",
+     "0.3 mg/kg",
+     "Maximum 10 mg"
+    ]
+   ],
+   "calc": [
+    {
+     "label": "Intranasal / buccal: 0.3 mg/kg (max 10 mg)",
+     "kind": "dose",
+     "group": "paediatric",
+     "perKg": 0.3,
+     "unit": "mg",
+     "max": 10,
+     "conc": 5,
+     "concLabel": "5 mg/mL"
+    },
+    {
+     "label": "Refractory status: 0.2 mg/kg load",
+     "kind": "dose",
+     "group": "adult",
+     "perKg": 0.2,
+     "unit": "mg",
+     "max": null,
+     "conc": 5,
+     "concLabel": "5 mg/mL"
+    },
+    {
+     "label": "Refractory status infusion: 0.05–2 mg/kg/h",
+     "kind": "hourly",
+     "group": "adult",
+     "perKg": [
+      0.05,
+      2
+     ],
+     "unit": "mg/h",
+     "conc": 1,
+     "concLabel": "1 mg/mL infusion"
+    }
+   ],
+   "admin": [
+    [
+     "Routes",
+     "IV, IM, intranasal, buccal"
+    ],
+    [
+     "Line",
+     "Peripheral"
+    ],
+    [
+     "Diluent",
+     "Sodium chloride 0.9% or glucose 5% for infusions (e.g. 1 mg/mL)"
+    ],
+    [
+     "Filter",
+     "Not required"
+    ],
+    [
+     "Onset",
+     "IV 1–3 min; IM about 5–15 min"
+    ],
+    [
+     "Half-life",
+     "1.5–3 h; much longer after prolonged infusion"
+    ]
+   ],
+   "renal": [
+    [
+     "Kidney failure",
+     "Active metabolite accumulates: lower infusion rates and daily sedation review"
+    ]
+   ],
+   "hepatic": [
+    [
+     "Liver impairment",
+     "Reduced clearance (CYP3A4): lower doses"
+    ]
+   ],
+   "neuro_ae": [
+    "Excess sedation masking neurological examination",
+    "Delirium and withdrawal after prolonged infusion",
+    "Paradoxical agitation"
+   ],
+   "targets": [
+    "Oxygen saturation, breathing and blood pressure",
+    "Continuous EEG during refractory status",
+    "Sedation scale"
+   ],
+   "pitfalls": [
+    "1 mg/mL vs 5 mg/mL confusion",
+    "Strong CYP3A4 inhibitors (azoles, macrolides) prolong effect",
+    "Tachyphylaxis with long infusions"
+   ],
+   "summary": "A fast-acting sedative that can stop a seizure when given into a muscle, the nose or the cheek. It can slow breathing.",
+   "links": {
+    "scores": [],
+    "consent": [
+     "intubation"
+    ]
+   },
+   "cites": [
+    "aes2016",
+    "rampart",
+    "ncs_se",
+    "chop_se",
+    "ismp_high",
+    "pi"
+   ]
+  },
+  {
+   "id": "nicardipine",
+   "name": "Nicardipine",
+   "class": "Dihydropyridine calcium-channel blocker (IV)",
+   "topics": [
+    "cerebrovascular"
+   ],
+   "pd": [
+    "Arterial vasodilator through L-type calcium-channel blockade; titratable infusion for acute blood pressure control."
+   ],
+   "pk": [
+    [
+     "Onset (IV)",
+     "5–15 min"
+    ],
+    [
+     "Offset",
+     "About 30 min to several hours after stopping (accumulates with long infusions)"
+    ],
+    [
+     "Metabolism",
+     "Hepatic CYP3A4"
+    ]
+   ],
+   "indications": [
+    "Acute blood pressure lowering in intracerebral haemorrhage and around thrombolysis"
+   ],
+   "dosing": [
+    [
+     "Acute stroke blood pressure (guideline table)",
+     "Start 5 mg/h, increase by 2.5 mg/h every 5–15 min, maximum 15 mg/h"
+    ]
+   ],
+   "contra": [
+    "Advanced aortic stenosis",
+    "Known hypersensitivity"
+   ],
+   "interactions": [
+    "CYP3A4 inhibitors raise levels",
+    "Other antihypertensives: additive hypotension"
+   ],
+   "adverse": [
+    "Hypotension",
+    "Reflex tachycardia",
+    "Headache, flushing",
+    "Peripheral phlebitis (change peripheral site regularly)"
+   ],
+   "monitor": [
+    "Blood pressure every 5–15 min during titration",
+    "Heart rate",
+    "Infusion site"
+   ],
+   "special": [
+    "Large fluid volume with dilute solutions: count in fluid balance"
+   ],
+   "refs": [
+    "aha_ich",
+    "aha_ais2019",
+    "pi"
+   ]
+  },
+  {
+   "id": "nimodipine",
+   "name": "Nimodipine",
+   "class": "Dihydropyridine calcium-channel blocker",
+   "topics": [
+    "cerebrovascular"
+   ],
+   "pd": [
+    "Blocks L-type calcium channels with relative selectivity for cerebral vessels; improves outcome after aneurysmal SAH, probably through neuroprotection rather than by reversing angiographic vasospasm."
+   ],
+   "pk": [
+    [
+     "Bioavailability (oral)",
+     "About 13% (extensive first-pass CYP3A4 metabolism)"
+    ],
+    [
+     "Half-life",
+     "About 1–2 h (terminal about 8–9 h)"
+    ],
+    [
+     "Protein binding",
+     "Over 95%"
+    ],
+    [
+     "Metabolism",
+     "Hepatic CYP3A4"
+    ]
+   ],
+   "indications": [
+    "Prevention of delayed cerebral ischaemia after aneurysmal subarachnoid haemorrhage"
+   ],
+   "dosing": [
+    [
+     "Aneurysmal SAH",
+     "60 mg enterally every 4 h for 21 days, started early"
+    ],
+    [
+     "If blood pressure falls",
+     "30 mg every 2 h (same daily dose) is commonly used"
+    ]
+   ],
+   "contra": [
+    "Strong CYP3A4 inhibitors (some azoles, macrolides, HIV protease inhibitors)",
+    "Strong CYP3A4 inducers (phenytoin, carbamazepine, phenobarbital, rifampicin) — efficacy lost",
+    "Do not give capsule contents intravenously or by syringe into a vein"
+   ],
+   "interactions": [
+    "CYP3A4 inhibitors raise levels (hypotension)",
+    "CYP3A4 inducers markedly lower levels",
+    "Antihypertensives: additive hypotension",
+    "Grapefruit juice raises levels"
+   ],
+   "adverse": [
+    "Hypotension",
+    "Headache, flushing",
+    "Nausea; ileus",
+    "Raised liver enzymes"
+   ],
+   "monitor": [
+    "Blood pressure, especially after each dose"
+   ],
+   "special": [
+    "Hypotension may require smaller, more frequent doses rather than stopping",
+    "Enteral administration via feeding tube is possible (follow product guidance)"
+   ],
+   "refs": [
+    "aha_sah",
+    "pi"
+   ],
+   "synonyms": [
+    "Nimotop",
+    "Nymalize"
+   ],
+   "tags": [
+    "Neurovascular",
+    "Neurocritical care"
+   ],
+   "status": "pending_review",
+   "alert": {
+    "kind": "Never give the capsule contents IV · look-alike",
+    "text": "Injecting the liquid from nimodipine capsules intravenously has caused cardiac arrest and death. Use oral syringes only. niMODipine can be confused with NIFEdipine and niCARdipine (ISMP)."
+   },
+   "moa": "Blocks L-type calcium channels, with relative selectivity for brain vessels. Improves outcome after aneurysmal SAH, probably through neuroprotection rather than by reversing vasospasm.",
+   "adult": [
+    [
+     "Aneurysmal SAH",
+     "60 mg enterally every 4 h for 21 days",
+     "Start early"
+    ],
+    [
+     "If blood pressure falls",
+     "30 mg every 2 h",
+     "Same total daily dose"
+    ]
+   ],
+   "paeds": [
+    [
+     "Children",
+     "Not established in the cited sources",
+     "Specialist advice"
+    ]
+   ],
+   "calc": [],
+   "admin": [
+    [
+     "Routes",
+     "Oral or via feeding tube; an IV formulation (central line) exists in some countries"
+    ],
+    [
+     "Feeding tube",
+     "Use the oral solution, or draw capsule contents into an oral (enteral) syringe; flush with saline"
+    ],
+    [
+     "Food",
+     "Avoid grapefruit juice"
+    ],
+    [
+     "Peak",
+     "About 1 h"
+    ],
+    [
+     "Half-life",
+     "1–2 h (terminal 8–9 h)"
+    ]
+   ],
+   "renal": [
+    [
+     "Kidney impairment",
+     "No set adjustment; watch blood pressure"
+    ]
+   ],
+   "hepatic": [
+    [
+     "Cirrhosis",
+     "Reduce to 30 mg every 4 h (product information)"
+    ]
+   ],
+   "neuro_ae": [
+    "Hypotension that can worsen cerebral ischaemia"
+   ],
+   "targets": [
+    "Blood pressure after each dose (unit-specific targets)",
+    "Neurological checks for delayed cerebral ischaemia"
+   ],
+   "pitfalls": [
+    "IV injection of capsule contents",
+    "Strong CYP3A4 inducers (phenytoin, carbamazepine) remove the benefit",
+    "Stopping for hypotension instead of splitting the dose"
+   ],
+   "summary": "A tablet given every 4 hours for 3 weeks after a burst brain aneurysm to lower the risk of a later stroke. It can drop blood pressure.",
+   "links": {
+    "scores": [
+     "hunthess",
+     "wfns",
+     "fisher",
+     "mfisher"
+    ],
+    "consent": [
+     "aneurysm-clipping",
+     "coiling"
+    ]
+   },
+   "cites": [
+    "aha_sah",
+    "ismp_lasa",
+    "pi"
+   ]
+  },
+  {
+   "id": "pentobarbital",
+   "name": "Pentobarbital",
+   "class": "Barbiturate (anaesthetic doses)",
+   "topics": [
+    "status"
+   ],
+   "pd": [
+    "GABA-A potentiation; at high doses produces burst suppression and reduces cerebral metabolic rate and ICP."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 15–50 h, longer after prolonged infusion"
+    ],
+    [
+     "Metabolism",
+     "Hepatic"
+    ]
+   ],
+   "indications": [
+    "Refractory or super-refractory status epilepticus",
+    "Refractory intracranial hypertension (high-dose barbiturate therapy)"
+   ],
+   "dosing": [
+    [
+     "Refractory status epilepticus",
+     "5–15 mg/kg load, then 0.5–5 mg/kg/h, titrated to EEG burst suppression"
+    ]
+   ],
+   "contra": [
+    "Porphyria",
+    "Known barbiturate hypersensitivity",
+    "Haemodynamic instability without vasopressor support (relative)"
+   ],
+   "interactions": [
+    "Enzyme induction (as phenobarbital)",
+    "Additive sedation and hypotension"
+   ],
+   "adverse": [
+    "Hypotension needing vasopressors",
+    "Immunosuppression and infection",
+    "Ileus",
+    "Very prolonged sedation that delays neurological assessment"
+   ],
+   "monitor": [
+    "Continuous EEG",
+    "Blood pressure",
+    "Infection"
+   ],
+   "special": [
+    "Thiopental is used instead where pentobarbital is unavailable; dosing differs"
+   ],
+   "refs": [
+    "ncs_se",
+    "btf4",
+    "pi"
+   ]
+  },
+  {
+   "id": "phenobarbital",
+   "name": "Phenobarbital",
+   "class": "Barbiturate antiseizure medicine",
+   "topics": [
+    "status"
+   ],
+   "pd": [
+    "Prolongs GABA-A chloride-channel opening; at high concentrations activates the channel directly and reduces glutamate effects."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 80–100 h in adults"
+    ],
+    [
+     "Metabolism",
+     "Hepatic (CYP2C9, CYP2C19); strong enzyme inducer"
+    ],
+    [
+     "Excretion",
+     "About 25% unchanged in urine (increased by urinary alkalinisation)"
+    ]
+   ],
+   "indications": [
+    "Status epilepticus when first-line options are unavailable or as a second-line agent",
+    "Neonatal seizures (outside this reference)"
+   ],
+   "dosing": [
+    [
+     "Status epilepticus",
+     "15–20 mg/kg IV, given slowly (about 50–100 mg/min)"
+    ]
+   ],
+   "contra": [
+    "Acute intermittent porphyria",
+    "Severe respiratory depression without ventilatory support",
+    "Known hypersensitivity to barbiturates"
+   ],
+   "interactions": [
+    "Strong enzyme inducer: lowers levels of many drugs (warfarin, DOACs, steroids, oral contraceptives)",
+    "Valproate raises phenobarbital levels",
+    "Additive sedation with benzodiazepines and opioids"
+   ],
+   "adverse": [
+    "Respiratory depression (especially after benzodiazepines)",
+    "Hypotension",
+    "Prolonged sedation",
+    "Rash, rarely severe skin reactions"
+   ],
+   "monitor": [
+    "Airway, ventilation and blood pressure",
+    "Levels if prolonged use (usual range about 15–40 mg/L)"
+   ],
+   "special": [
+    "Have ventilatory support ready when giving after benzodiazepines"
+   ],
+   "refs": [
+    "aes2016",
+    "ncs_se",
+    "pi"
+   ]
+  },
+  {
+   "id": "phenytoin",
+   "name": "Phenytoin",
+   "class": "Antiseizure medicine (sodium-channel blocker)",
+   "topics": [
+    "status",
+    "asm-prophylaxis",
+    "phenytoin-levels"
+   ],
+   "pd": [
+    "Blocks voltage-gated sodium channels in a use-dependent way, limiting high-frequency repetitive firing.",
+    "Effective for focal and generalised tonic–clonic seizures; not for absence or myoclonic seizures."
+   ],
+   "pk": [
+    [
+     "Kinetics",
+     "Non-linear (saturable, Michaelis–Menten): small dose increases can cause large rises in level"
+    ],
+    [
+     "Protein binding",
+     "About 90% to albumin"
+    ],
+    [
+     "Half-life",
+     "About 22 h (7–42 h), longer at higher levels"
+    ],
+    [
+     "Metabolism",
+     "Hepatic CYP2C9 and CYP2C19; strong inducer of CYP3A4 and other enzymes"
+    ],
+    [
+     "Therapeutic range",
+     "Total 10–20 mg/L; free 1–2 mg/L"
+    ]
+   ],
+   "indications": [
+    "Established status epilepticus (second line)",
+    "Prevention of early post-traumatic seizures after severe TBI (7 days)",
+    "Focal and generalised tonic–clonic epilepsy"
+   ],
+   "dosing": [
+    [
+     "Status epilepticus, loading",
+     "20 mg/kg IV, no faster than 50 mg/min (25 mg/min in elderly or cardiac disease)"
+    ],
+    [
+     "Maintenance",
+     "About 300 mg/day (4–7 mg/kg/day) in divided doses, guided by levels"
+    ],
+    [
+     "Post-traumatic seizure prophylaxis",
+     "Load, then maintenance for 7 days"
+    ]
+   ],
+   "contra": [
+    "IV: sinus bradycardia, sinoatrial block, second- or third-degree AV block, Adams–Stokes syndrome",
+    "Known hypersensitivity to hydantoins",
+    "Prior phenytoin-induced liver injury"
+   ],
+   "interactions": [
+    "Lowers levels of many drugs by enzyme induction: dexamethasone, nimodipine, DOACs, oral contraceptives, many chemotherapy agents",
+    "Raised by amiodarone, fluconazole, isoniazid, omeprazole and others",
+    "Valproate displaces phenytoin from albumin (higher free fraction)",
+    "Warfarin: unpredictable INR changes",
+    "Continuous enteral feeds reduce absorption of oral suspension"
+   ],
+   "adverse": [
+    "IV: hypotension and arrhythmia (rate-related), purple glove syndrome, extravasation injury",
+    "Nystagmus, ataxia, sedation at high levels",
+    "Gingival hyperplasia, hirsutism, coarse facies",
+    "Rash; severe SJS/TEN (higher risk with HLA-B*1502, common in parts of Asia)",
+    "DRESS, hepatotoxicity, blood dyscrasias",
+    "Osteomalacia and folate deficiency with long use",
+    "Teratogenic (fetal hydantoin syndrome)"
+   ],
+   "monitor": [
+    "ECG and blood pressure during IV loading",
+    "Trough levels; free level when albumin is low or kidney function is poor",
+    "Liver function and blood count",
+    "Rash"
+   ],
+   "special": [
+    "Use albumin-corrected or free levels in critical illness",
+    "Through a large vein, flushed with saline (precipitates in glucose)",
+    "Consider HLA-B*1502 testing before starting in patients of Asian ancestry where available"
+   ],
+   "refs": [
+    "btf4",
+    "aes2016",
+    "esett",
+    "anderson1997",
+    "phenytoin_tdm",
+    "pi"
+   ],
+   "synonyms": [
+    "Dilantin",
+    "Eptoin",
+    "PHT"
+   ],
+   "tags": [
+    "Epilepsy",
+    "Neurotrauma",
+    "Neurocritical care"
+   ],
+   "status": "pending_review",
+   "alert": null,
+   "moa": "Blocks voltage-gated sodium channels in a use-dependent way, stopping rapid repetitive firing. Has non-linear kinetics, so small dose changes can cause large level changes.",
+   "adult": [
+    [
+     "Status epilepticus, loading",
+     "20 mg/kg IV",
+     "No faster than 50 mg/min (25 mg/min in elderly or cardiac disease)"
+    ],
+    [
+     "Maintenance",
+     "About 300 mg/day (4–7 mg/kg/day) in divided doses",
+     "Guided by levels"
+    ],
+    [
+     "Early post-traumatic seizure prophylaxis",
+     "Load, then maintenance for 7 days",
+     "Severe TBI"
+    ]
+   ],
+   "paeds": [
+    [
+     "Status epilepticus, loading",
+     "20 mg/kg IV",
+     "No faster than 1 mg/kg/min, and not above 50 mg/min"
+    ]
+   ],
+   "calc": [
+    {
+     "label": "Loading: 20 mg/kg",
+     "kind": "dose",
+     "group": "both",
+     "perKg": 20,
+     "unit": "mg",
+     "max": null,
+     "conc": 50,
+     "concLabel": "50 mg/mL"
+    }
+   ],
+   "admin": [
+    [
+     "Routes",
+     "IV or oral; never IM"
+    ],
+    [
+     "Line",
+     "Large peripheral or central vein; check the site often"
+    ],
+    [
+     "Diluent",
+     "Sodium chloride 0.9% only (precipitates in glucose)"
+    ],
+    [
+     "Filter",
+     "In-line filter (0.22–0.55 micron) for diluted infusions"
+    ],
+    [
+     "Rate",
+     "Adults ≤50 mg/min; children ≤1 mg/kg/min"
+    ],
+    [
+     "Compatibility",
+     "Flush with saline before and after; use diluted solution promptly"
+    ],
+    [
+     "Onset",
+     "Within the infusion"
+    ],
+    [
+     "Half-life",
+     "About 22 h (longer at high levels)"
+    ]
+   ],
+   "renal": [
+    [
+     "Kidney failure",
+     "No routine dose change, but the free fraction rises: use free levels"
+    ]
+   ],
+   "hepatic": [
+    [
+     "Liver impairment",
+     "Lower doses; follow free levels"
+    ]
+   ],
+   "neuro_ae": [
+    "Nystagmus, ataxia, dysarthria, sedation at high levels",
+    "Encephalopathy and paradoxical seizures with toxicity",
+    "Cerebellar atrophy with long use"
+   ],
+   "targets": [
+    "ECG and blood pressure during loading",
+    "Total level 10–20 mg/L; free level 1–2 mg/L",
+    "Albumin (corrected or free levels)"
+   ],
+   "pitfalls": [
+    "Mixing in glucose causes precipitation",
+    "Extravasation and purple glove syndrome",
+    "Enteral feeds reduce absorption of the suspension",
+    "Many interactions from enzyme induction",
+    "HLA-B*1502 and severe skin reactions in patients of Asian ancestry"
+   ],
+   "summary": "An older seizure medicine. The dose must be checked with blood levels, it interacts with many drugs and it must be given slowly into a good vein.",
+   "links": {
+    "scores": [
+     "gcs",
+     "marshall"
+    ],
+    "consent": [
+     "craniotomy-haematoma",
+     "dc-evacuation"
+    ]
+   },
+   "cites": [
+    "btf4",
+    "aes2016",
+    "anderson1997",
+    "phenytoin_tdm",
+    "pi"
+   ]
+  },
+  {
+   "id": "propofol",
+   "name": "Propofol",
+   "class": "IV anaesthetic (GABA-A potentiator)",
+   "topics": [
+    "status"
+   ],
+   "pd": [
+    "Potentiates GABA-A receptor function; reduces cerebral metabolic rate, cerebral blood flow and ICP.",
+    "Anticonvulsant at anaesthetic doses; used for refractory status epilepticus and ICU sedation."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "30–60 s"
+    ],
+    [
+     "Recovery",
+     "Rapid after short use; prolonged after long infusions"
+    ],
+    [
+     "Metabolism",
+     "Hepatic and extrahepatic conjugation"
+    ],
+    [
+     "Formulation",
+     "Lipid emulsion: 1% contains about 1.1 kcal/mL (count in nutrition)"
+    ]
+   ],
+   "indications": [
+    "Refractory status epilepticus",
+    "Sedation in neurocritical care and for ICP control",
+    "Induction and maintenance of anaesthesia"
+   ],
+   "dosing": [
+    [
+     "Refractory status epilepticus",
+     "1–2 mg/kg load, then 30–200 mcg/kg/min, titrated to EEG"
+    ],
+    [
+     "Propofol infusion syndrome risk",
+     "Higher with more than about 4 mg/kg/h (about 67 mcg/kg/min) for more than 48 h"
+    ]
+   ],
+   "contra": [
+    "Known hypersensitivity to propofol or its components",
+    "Caution with hypotension and haemodynamic instability"
+   ],
+   "interactions": [
+    "Additive sedation and hypotension with opioids, benzodiazepines and antihypertensives"
+   ],
+   "adverse": [
+    "Hypotension and bradycardia",
+    "Respiratory depression",
+    "Propofol infusion syndrome: metabolic acidosis, rhabdomyolysis, arrhythmia, kidney failure",
+    "Hypertriglyceridaemia and pancreatitis",
+    "Pain on injection"
+   ],
+   "monitor": [
+    "Blood pressure",
+    "Triglycerides, lactate, creatine kinase and ECG with prolonged infusions",
+    "Continuous EEG in refractory status"
+   ],
+   "special": [
+    "Use aseptic technique: lipid emulsion supports bacterial growth (change lines and vials per label)"
+   ],
+   "refs": [
+    "ncs_se",
+    "pi"
+   ],
+   "synonyms": [
+    "Diprivan"
+   ],
+   "tags": [
+    "Neurocritical care",
+    "Epilepsy"
+   ],
+   "status": "pending_review",
+   "alert": {
+    "kind": "High-alert medicine",
+    "text": "IV anaesthetic agents such as propofol are ISMP high-alert medicines. Give only where the airway and ventilation can be managed."
+   },
+   "moa": "Enhances GABA-A receptor activity; lowers cerebral metabolism, blood flow and ICP. Stops seizures at anaesthetic doses.",
+   "adult": [
+    [
+     "Refractory status epilepticus",
+     "1–2 mg/kg IV load, then 30–200 mcg/kg/min",
+     "Titrate to EEG"
+    ],
+    [
+     "ICU sedation",
+     "5–50 mcg/kg/min",
+     "Daily review"
+    ],
+    [
+     "Propofol infusion syndrome risk",
+     "Above about 4 mg/kg/h (67 mcg/kg/min) for over 48 h",
+     "Avoid prolonged high doses"
+    ]
+   ],
+   "paeds": [
+    [
+     "Children",
+     "Not recommended for prolonged ICU sedation (propofol infusion syndrome)",
+     "Anaesthetic use by specialists only"
+    ]
+   ],
+   "calc": [
+    {
+     "label": "Load: 1–2 mg/kg",
+     "kind": "dose",
+     "group": "adult",
+     "perKg": [
+      1,
+      2
+     ],
+     "unit": "mg",
+     "max": null,
+     "conc": 10,
+     "concLabel": "1% = 10 mg/mL"
+    },
+    {
+     "label": "Infusion 30–200 mcg/kg/min",
+     "kind": "rate",
+     "group": "adult",
+     "perKgMin": [
+      30,
+      200
+     ],
+     "conc": 10,
+     "concLabel": "1% = 10 mg/mL"
+    }
+   ],
+   "admin": [
+    [
+     "Routes",
+     "IV"
+    ],
+    [
+     "Line",
+     "Peripheral (pain on injection) or central"
+    ],
+    [
+     "Diluent",
+     "Undiluted, or glucose 5% to no less than 2 mg/mL"
+    ],
+    [
+     "Filter",
+     "Do not use filters under 5 micron (product information)"
+    ],
+    [
+     "Asepsis",
+     "Change tubing and opened vials within 12 h"
+    ],
+    [
+     "Onset",
+     "30–60 s"
+    ]
+   ],
+   "renal": [
+    [
+     "Kidney impairment",
+     "No adjustment"
+    ]
+   ],
+   "hepatic": [
+    [
+     "Liver impairment",
+     "No adjustment; titrate to effect"
+    ]
+   ],
+   "neuro_ae": [
+    "Hypotension lowering cerebral perfusion pressure",
+    "Myoclonic or seizure-like movements",
+    "Propofol infusion syndrome"
+   ],
+   "targets": [
+    "Blood pressure and CPP",
+    "Triglycerides, lactate, creatine kinase with prolonged infusion",
+    "Continuous EEG in refractory status"
+   ],
+   "pitfalls": [
+    "Calories from the lipid (about 1.1 kcal/mL) not counted",
+    "High doses for days (PRIS)",
+    "Contaminated opened vials"
+   ],
+   "summary": "A strong anaesthetic given by drip in intensive care to stop seizures that will not settle or to keep a patient sedated.",
+   "links": {
+    "scores": [],
+    "consent": [
+     "intubation"
+    ]
+   },
+   "cites": [
+    "ncs_se",
+    "ismp_high",
+    "pi"
+   ]
+  },
+  {
+   "id": "protamine",
+   "name": "Protamine sulfate",
+   "class": "Heparin antagonist",
+   "topics": [
+    "reversal"
+   ],
+   "pd": [
+    "Strongly basic protein that binds acidic heparin to form an inactive complex; fully neutralises unfractionated heparin and partly neutralises low-molecular-weight heparin."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "Within 5 min"
+    ],
+    [
+     "Duration",
+     "About 2 h (heparin rebound possible)"
+    ]
+   ],
+   "indications": [
+    "Reversal of unfractionated heparin; partial reversal of enoxaparin and other LMWH"
+   ],
+   "dosing": [
+    [
+     "Unfractionated heparin",
+     "1 mg per 100 units of heparin given in the previous 2–3 h (maximum 50 mg)"
+    ],
+    [
+     "Enoxaparin (within 8 h)",
+     "1 mg per 1 mg enoxaparin (partial reversal)"
+    ],
+    [
+     "Rate",
+     "Slow IV, no faster than about 5 mg/min"
+    ]
+   ],
+   "contra": [
+    "Known hypersensitivity to protamine"
+   ],
+   "interactions": [
+    "Excess protamine has its own anticoagulant effect"
+   ],
+   "adverse": [
+    "Hypotension, bradycardia",
+    "Anaphylaxis (higher risk with fish allergy, prior protamine-containing insulin or previous exposure)",
+    "Pulmonary hypertension"
+   ],
+   "monitor": [
+    "aPTT after reversal (heparin)",
+    "Blood pressure during injection"
+   ],
+   "special": [
+    "Give slowly; have resuscitation equipment ready"
+   ],
+   "refs": [
+    "frontera2016",
+    "pi"
+   ]
+  },
+  {
+   "id": "pcc",
+   "name": "Prothrombin complex concentrate (4-factor)",
+   "class": "Coagulation factor concentrate",
+   "topics": [
+    "reversal"
+   ],
+   "pd": [
+    "Contains factors II, VII, IX and X with proteins C and S (and small amounts of heparin in some products); replaces depleted vitamin K–dependent factors immediately."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "Within minutes of infusion"
+    ],
+    [
+     "Duration",
+     "Factor half-lives: VII about 6 h, II up to 60 h (hence vitamin K co-administration)"
+    ]
+   ],
+   "indications": [
+    "Urgent reversal of vitamin K antagonists in intracranial haemorrhage",
+    "Factor Xa inhibitor or direct thrombin inhibitor bleeding when a specific reversal agent is unavailable"
+   ],
+   "dosing": [
+    [
+     "Warfarin, INR 2 to under 4 (example product)",
+     "25 units/kg (maximum 2500 units)"
+    ],
+    [
+     "Warfarin, INR 4–6",
+     "35 units/kg (maximum 3500 units)"
+    ],
+    [
+     "Warfarin, INR above 6",
+     "50 units/kg (maximum 5000 units)"
+    ],
+    [
+     "Factor Xa inhibitors / dabigatran (guideline)",
+     "50 units/kg"
+    ],
+    [
+     "Fixed-dose regimens",
+     "Used in some hospitals: follow local protocol"
+    ]
+   ],
+   "contra": [
+    "Disseminated intravascular coagulation",
+    "Heparin-induced thrombocytopenia (heparin-containing products)",
+    "Known hypersensitivity"
+   ],
+   "interactions": [
+    "Concurrent procoagulants (tranexamic acid, factor VIIa) increase thrombotic risk"
+   ],
+   "adverse": [
+    "Thromboembolism (stroke, MI, DVT, PE)",
+    "Allergic reactions"
+   ],
+   "monitor": [
+    "INR 15–60 min after infusion",
+    "Signs of thrombosis"
+   ],
+   "special": [
+    "Dosing differs between products: check the product information"
+   ],
+   "refs": [
+    "frontera2016",
+    "pi"
+   ]
+  },
+  {
+   "id": "valproate",
+   "name": "Sodium valproate",
+   "class": "Antiseizure medicine (broad spectrum)",
+   "topics": [
+    "status"
+   ],
+   "pd": [
+    "Several actions: blocks voltage-gated sodium and T-type calcium channels and increases brain GABA.",
+    "Broad spectrum: generalised (including absence and myoclonic) and focal seizures."
+   ],
+   "pk": [
+    [
+     "Bioavailability (oral)",
+     "Near complete"
+    ],
+    [
+     "Protein binding",
+     "About 90%, saturable at higher levels"
+    ],
+    [
+     "Half-life",
+     "9–16 h"
+    ],
+    [
+     "Metabolism",
+     "Hepatic glucuronidation and beta-oxidation; enzyme inhibitor"
+    ],
+    [
+     "Therapeutic range",
+     "About 50–100 mg/L (total)"
+    ]
+   ],
+   "indications": [
+    "Established status epilepticus (second line)",
+    "Generalised and focal epilepsy",
+    "Migraine prophylaxis and bipolar disorder (outside this reference)"
+   ],
+   "dosing": [
+    [
+     "Status epilepticus",
+     "40 mg/kg IV (maximum 3000 mg)"
+    ],
+    [
+     "Maintenance",
+     "Start 10–15 mg/kg/day, increase as needed (maximum about 60 mg/kg/day), in divided doses"
+    ]
+   ],
+   "contra": [
+    "Liver disease or significant hepatic dysfunction",
+    "Mitochondrial disease (e.g. POLG mutations)",
+    "Urea cycle disorders",
+    "Pregnancy, and women who could become pregnant unless a pregnancy prevention programme is in place"
+   ],
+   "interactions": [
+    "Carbapenems (meropenem, imipenem) cause a large, rapid fall in valproate levels: avoid the combination",
+    "Raises lamotrigine and phenobarbital levels",
+    "Displaces phenytoin from albumin",
+    "Aspirin raises free valproate"
+   ],
+   "adverse": [
+    "Hepatotoxicity (highest risk in young children and with mitochondrial disease)",
+    "Pancreatitis",
+    "Hyperammonaemic encephalopathy",
+    "Thrombocytopenia and platelet dysfunction",
+    "Tremor, weight gain, hair loss",
+    "Major teratogen: neural tube defects and neurodevelopmental disorders"
+   ],
+   "monitor": [
+    "Liver function and platelets",
+    "Ammonia if confusion or drowsiness develops",
+    "Levels when toxicity or poor control is suspected"
+   ],
+   "special": [
+    "Platelet effects matter before neurosurgery",
+    "Strict pregnancy prevention requirements apply to girls and women"
+   ],
+   "refs": [
+    "esett",
+    "aes2016",
+    "valproate_reg",
+    "pi"
+   ],
+   "synonyms": [
+    "Sodium valproate",
+    "Valproic acid",
+    "Depacon",
+    "Epilim",
+    "VPA"
+   ],
+   "tags": [
+    "Epilepsy",
+    "Neurocritical care"
+   ],
+   "status": "pending_review",
+   "alert": {
+    "kind": "Teratogen",
+    "text": "Valproate causes birth defects and developmental disorders. A pregnancy prevention programme applies to girls and women who could become pregnant."
+   },
+   "moa": "Several actions: blocks sodium and T-type calcium channels and raises brain GABA. Broad spectrum, including generalised, absence and myoclonic seizures.",
+   "adult": [
+    [
+     "Status epilepticus",
+     "40 mg/kg IV over about 10 min",
+     "Maximum 3000 mg"
+    ],
+    [
+     "Maintenance",
+     "10–15 mg/kg/day, increasing as needed",
+     "Maximum about 60 mg/kg/day"
+    ]
+   ],
+   "paeds": [
+    [
+     "Status epilepticus",
+     "40 mg/kg IV",
+     "Maximum 3000 mg; avoid under 2 years and with suspected mitochondrial disease"
+    ]
+   ],
+   "calc": [
+    {
+     "label": "Status epilepticus: 40 mg/kg (max 3000 mg)",
+     "kind": "dose",
+     "group": "both",
+     "perKg": 40,
+     "unit": "mg",
+     "max": 3000,
+     "conc": 100,
+     "concLabel": "100 mg/mL"
+    }
+   ],
+   "admin": [
+    [
+     "Routes",
+     "IV or oral"
+    ],
+    [
+     "Line",
+     "Peripheral"
+    ],
+    [
+     "Diluent",
+     "At least 50 mL sodium chloride 0.9%, glucose 5% or Ringer's lactate"
+    ],
+    [
+     "Filter",
+     "Not required"
+    ],
+    [
+     "Rate",
+     "Routine infusion over 60 min; loading for status over about 10 min (as in ESETT)"
+    ],
+    [
+     "Half-life",
+     "9–16 h"
+    ]
+   ],
+   "renal": [
+    [
+     "Kidney impairment",
+     "No routine adjustment; free fraction rises (total levels mislead)"
+    ]
+   ],
+   "hepatic": [
+    [
+     "Liver disease",
+     "Contraindicated in significant hepatic dysfunction"
+    ]
+   ],
+   "neuro_ae": [
+    "Hyperammonaemic encephalopathy (drowsiness, confusion) even with normal liver tests",
+    "Tremor; reversible parkinsonism and cognitive slowing"
+   ],
+   "targets": [
+    "Liver tests and platelets",
+    "Ammonia if drowsy or confused",
+    "Total level about 50–100 mg/L"
+   ],
+   "pitfalls": [
+    "Carbapenems cause a large fall in levels",
+    "Platelet dysfunction before neurosurgery",
+    "Use in women who could become pregnant"
+   ],
+   "summary": "A broad seizure medicine. It must be avoided in pregnancy and liver disease, and blood tests for the liver and platelets are needed.",
+   "links": {
+    "scores": [],
+    "consent": [
+     "craniotomy-tumour",
+     "temporal-lobectomy"
+    ]
+   },
+   "cites": [
+    "esett",
+    "aes2016",
+    "valproate_reg",
+    "pi"
+   ]
+  },
+  {
+   "id": "tenecteplase",
+   "name": "Tenecteplase",
+   "class": "Recombinant tissue plasminogen activator (modified)",
+   "topics": [
+    "cerebrovascular"
+   ],
+   "pd": [
+    "Genetically modified tPA with greater fibrin specificity, resistance to PAI-1 and a longer half-life, so it can be given as one bolus."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "Initial about 20–24 min; terminal about 90–130 min"
+    ],
+    [
+     "Clearance",
+     "Hepatic"
+    ]
+   ],
+   "indications": [
+    "Acute ischaemic stroke in eligible patients"
+   ],
+   "dosing": [
+    [
+     "Acute ischaemic stroke",
+     "0.25 mg/kg (maximum 25 mg) as a single IV bolus"
+    ]
+   ],
+   "contra": [
+    "As alteplase: intracranial haemorrhage and the guideline exclusions"
+   ],
+   "interactions": [
+    "As alteplase"
+   ],
+   "adverse": [
+    "Symptomatic intracranial haemorrhage",
+    "Systemic bleeding",
+    "Angioedema"
+   ],
+   "monitor": [
+    "As alteplase"
+   ],
+   "special": [
+    "The stroke dose (0.25 mg/kg, max 25 mg) differs from the myocardial infarction dose: check the vial and dose"
+   ],
+   "refs": [
+    "aha_ais",
+    "pi"
+   ],
+   "synonyms": [
+    "TNK",
+    "TNKase",
+    "Metalyse"
+   ],
+   "tags": [
+    "Stroke",
+    "Neurovascular"
+   ],
+   "status": "pending_review",
+   "alert": {
+    "kind": "High-alert medicine · look-alike",
+    "text": "Thrombolytics are ISMP high-alert medicines; TNKase and Activase have been confused. The stroke dose (0.25 mg/kg, max 25 mg) is lower than the heart-attack dose."
+   },
+   "moa": "A modified tissue plasminogen activator with greater fibrin specificity and a longer half-life, so it can be given as one bolus.",
+   "adult": [
+    [
+     "Acute ischaemic stroke",
+     "0.25 mg/kg IV as a single bolus over about 5 s",
+     "Maximum 25 mg"
+    ]
+   ],
+   "paeds": [
+    [
+     "Children",
+     "Not established in the cited guideline",
+     "Specialist paediatric stroke advice"
+    ]
+   ],
+   "calc": [
+    {
+     "label": "Ischaemic stroke: 0.25 mg/kg (max 25 mg)",
+     "kind": "dose",
+     "group": "adult",
+     "perKg": 0.25,
+     "unit": "mg",
+     "max": 25,
+     "conc": 5,
+     "concLabel": "5 mg/mL after reconstitution"
+    }
+   ],
+   "admin": [
+    [
+     "Routes",
+     "IV bolus"
+    ],
+    [
+     "Line",
+     "Peripheral"
+    ],
+    [
+     "Preparation",
+     "Reconstitute with sterile water (5 mg/mL); swirl, do not shake"
+    ],
+    [
+     "Compatibility",
+     "Incompatible with glucose: flush the line with sodium chloride 0.9% before and after"
+    ],
+    [
+     "Half-life",
+     "Initial 20–24 min"
+    ]
+   ],
+   "renal": [
+    [
+     "Kidney impairment",
+     "No dose adjustment"
+    ]
+   ],
+   "hepatic": [
+    [
+     "Liver impairment",
+     "No dose adjustment; bleeding risk higher with coagulopathy"
+    ]
+   ],
+   "neuro_ae": [
+    "Symptomatic intracranial haemorrhage",
+    "Angioedema"
+   ],
+   "targets": [
+    "As alteplase: neuro checks and blood pressure on the stroke protocol for 24 h"
+   ],
+   "pitfalls": [
+    "Using myocardial-infarction weight bands (up to 50 mg)",
+    "Glucose in the line",
+    "Confusing with alteplase"
+   ],
+   "summary": "A clot-dissolving drug for stroke given as a single injection. The stroke dose is smaller than the dose for heart attacks.",
+   "links": {
+    "scores": [
+     "nihss",
+     "aspects",
+     "mrs"
+    ],
+    "consent": [
+     "thrombectomy"
+    ]
+   },
+   "cites": [
+    "aha_ais",
+    "ismp_high",
+    "ismp_lasa",
+    "pi"
+   ]
+  },
+  {
+   "id": "tranexamic-acid",
+   "name": "Tranexamic acid",
+   "class": "Antifibrinolytic (lysine analogue)",
+   "topics": [
+    "reversal"
+   ],
+   "pd": [
+    "Blocks lysine-binding sites on plasminogen, preventing its binding to fibrin and so inhibiting fibrinolysis."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 2 h"
+    ],
+    [
+     "Elimination",
+     "Renal, largely unchanged (reduce dose in kidney impairment)"
+    ]
+   ],
+   "indications": [
+    "Traumatic brain injury within 3 hours of injury (CRASH-3)",
+    "Surgical blood loss reduction (outside this reference)"
+   ],
+   "dosing": [
+    [
+     "TBI within 3 h",
+     "1 g IV over 10 min, then 1 g over 8 h"
+    ]
+   ],
+   "contra": [
+    "Active intravascular clotting or thromboembolic disease",
+    "Subarachnoid haemorrhage (product information): routine use in aSAH did not improve outcome (ULTRA)",
+    "History of seizures (caution; seizures with high doses)"
+   ],
+   "interactions": [
+    "Prothrombin complex concentrate and hormonal contraceptives: additive thrombotic risk"
+   ],
+   "adverse": [
+    "Seizures (dose-related)",
+    "Thromboembolism",
+    "Nausea, diarrhoea; hypotension with rapid injection"
+   ],
+   "monitor": [
+    "Kidney function (dose adjustment)",
+    "Signs of thrombosis"
+   ],
+   "special": [
+    "Benefit in TBI is time-dependent: earlier is better within the 3-hour window"
+   ],
+   "refs": [
+    "crash3",
+    "ultra",
+    "pi"
+   ],
+   "synonyms": [
+    "TXA",
+    "Cyklokapron"
+   ],
+   "tags": [
+    "Neurotrauma",
+    "Neurocritical care"
+   ],
+   "status": "pending_review",
+   "alert": {
+    "kind": "Wrong-route danger",
+    "text": "Tranexamic acid given intrathecally by mistake (vial mix-ups with spinal anaesthetics) causes seizures, arrhythmia and death. IV use only; store away from neuraxial drugs (ISMP)."
+   },
+   "moa": "Blocks the lysine-binding sites on plasminogen, preventing clot breakdown.",
+   "adult": [
+    [
+     "TBI within 3 h of injury",
+     "1 g IV over 10 min, then 1 g over 8 h",
+     "Benefit is time-dependent"
+    ]
+   ],
+   "paeds": [
+    [
+     "Children",
+     "Not established in CRASH-3 (adults only)",
+     "Follow local trauma protocol"
+    ]
+   ],
+   "calc": [],
+   "admin": [
+    [
+     "Routes",
+     "IV only, never intrathecal or epidural"
+    ],
+    [
+     "Line",
+     "Peripheral"
+    ],
+    [
+     "Diluent",
+     "Sodium chloride 0.9% or glucose 5% for the infusion"
+    ],
+    [
+     "Rate",
+     "Loading dose over 10 min (no faster than about 100 mg/min)"
+    ],
+    [
+     "Half-life",
+     "About 2 h"
+    ]
+   ],
+   "renal": [
+    [
+     "Kidney impairment",
+     "Reduce repeat or maintenance doses (product information table by serum creatinine)"
+    ]
+   ],
+   "hepatic": [
+    [
+     "Liver impairment",
+     "No adjustment"
+    ]
+   ],
+   "neuro_ae": [
+    "Seizures (dose-related)",
+    "Thrombotic stroke (rare)"
+   ],
+   "targets": [
+    "Time from injury at the first dose",
+    "Signs of thrombosis"
+   ],
+   "pitfalls": [
+    "Starting after 3 h",
+    "Wrong-route (intrathecal) administration",
+    "Routine use in aneurysmal SAH (no outcome benefit in ULTRA)"
+   ],
+   "summary": "A drug that slows the breakdown of blood clots. Given within 3 hours of a head injury, it can reduce deaths from bleeding.",
+   "links": {
+    "scores": [
+     "gcs",
+     "marshall",
+     "rotterdam"
+    ],
+    "consent": [
+     "craniotomy-haematoma"
+    ]
+   },
+   "cites": [
+    "crash3",
+    "ultra",
+    "ismp_txa",
+    "pi"
+   ]
+  },
+  {
+   "id": "vitamin-k",
+   "name": "Vitamin K1 (phytomenadione)",
+   "class": "Vitamin / coagulation cofactor",
+   "topics": [
+    "reversal"
+   ],
+   "pd": [
+    "Cofactor for gamma-carboxylation of factors II, VII, IX and X (and proteins C and S); restores synthesis of functional factors after vitamin K antagonists."
+   ],
+   "pk": [
+    [
+     "Onset (IV)",
+     "INR begins to fall within about 4–6 h"
+    ],
+    [
+     "Full effect",
+     "12–24 h"
+    ],
+    [
+     "Metabolism",
+     "Hepatic"
+    ]
+   ],
+   "indications": [
+    "Reversal of warfarin and other vitamin K antagonists (with PCC in bleeding)"
+   ],
+   "dosing": [
+    [
+     "VKA-associated intracranial haemorrhage",
+     "10 mg IV, given with PCC"
+    ]
+   ],
+   "contra": [
+    "Known hypersensitivity to the product"
+   ],
+   "interactions": [
+    "Restarting warfarin may be harder for several days after high doses"
+   ],
+   "adverse": [
+    "Anaphylactoid reactions with IV use (rare): give diluted and slowly"
+   ],
+   "monitor": [
+    "INR at intervals after reversal"
+   ],
+   "special": [
+    "PCC corrects the INR immediately; vitamin K sustains the correction"
+   ],
+   "refs": [
+    "frontera2016",
+    "pi"
    ]
   }
  ]

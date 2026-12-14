@@ -28,7 +28,7 @@ async def main():
             check("bundled fonts load offline (Poppins, Noto Sans, Bebas Neue)", all(any(n == x for x in loaded) for n in ["Poppins", "Noto Sans", "Bebas Neue"]), str(sorted(set(loaded))))
             # ---- tiles ----
             labels = [t.strip() for t in await pg.locator(".home-tile .tile-label").all_inner_texts()]
-            check("eight tiles (Medicines added), headings only", labels == ["Calculate", "Guide", "Consent", "Quick exam", "Recents", "Favourites", "Medicines", "Case notes"] and await pg.locator(".home-tile .sub, .home-tile p").count() == 0, str(labels))
+            check("eight tiles (Drugs added), headings only", labels == ["Calculate", "Guide", "Consent", "Quick exam", "Recents", "Favourites", "Drugs", "Case notes"] and await pg.locator(".home-tile .sub, .home-tile p").count() == 0, str(labels))
             await pg.wait_for_timeout(600)
             sizes = await pg.locator(".home-tile:not(.is-wide)").evaluate_all("els => els.map(e => [Math.round(e.getBoundingClientRect().height), getComputedStyle(e).borderRadius, getComputedStyle(e).backgroundColor])")
             check("all tiles share one design (same height, shape and colour), two per row", len(set(map(tuple, sizes))) == 1 and await pg.locator(".home-tile.is-wide").count() == 0, str(sizes))

@@ -1,12 +1,11 @@
 # -*- coding: utf-8 -*-
-"""Insula Neuro Score — medication reference (educational ranges, not prescriptions).
+"""Drugs module — topic pages (educational ranges, not prescriptions). Built by build_drugs.py.
 
 Every table and point names its sources by id (SOURCES below). Values are copied from the cited guideline, trial or
 review as published; derived numbers (osmolarity of a solution) are arithmetic and say so. Where a value was confirmed
 only from secondary material, the item carries "check": the text shown to the user flags it for verification.
-Builds app/assets/content/drugs.json.  Run: python3 content_src/drugs.py
+
 """
-import json, os, sys
 
 REVIEWED = "2026-12-14"
 
@@ -209,25 +208,3 @@ topic("prophylaxis", "Perioperative neurosurgery", "Surgical antibiotic prophyla
       [T("Cefazolin", ["Weight", "Dose", "Timing", "Redose"], [["Under 120 kg", "2 g IV", "≤60 min before incision", "Every 4 h"], ["120 kg or more", "3 g IV", "≤60 min before incision", "Every 4 h"]], ["bratzler"])],
       ["Serious beta-lactam allergy: vancomycin or clindamycin are used instead; vancomycin starts up to 120 minutes before incision.", "Follow local resistance patterns and hospital policy, including for shunts and implants."],
       ["bratzler"], keywords=["cefazolin", "antibiotic", "prophylaxis", "surgical site infection", "vancomycin"])
-
-
-def build():
-    ids = set()
-    for t in TOPICS:
-        assert t["id"] not in ids, t["id"]; ids.add(t["id"])
-        allsrc = list(t["src"]) + [s for p in t["points"] for s in p["src"]] + [s for tb in t["tables"] for s in tb["src"]]
-        for s in allsrc: assert s in SOURCES, (t["id"], s)
-        for tb in t["tables"]:
-            for r in tb["rows"]: assert len(r) == len(tb["cols"]), (t["id"], tb["title"], r)
-        for k in ("title", "summary", "group"): assert t[k], (t["id"], k)
-    used = {s for t in TOPICS for s in (list(t["src"]) + [x for p in t["points"] for x in p["src"]] + [x for tb in t["tables"] for x in tb["src"]])}
-    unused = set(SOURCES) - used
-    assert not unused, ("unused sources", unused)
-    out = {"version": REVIEWED, "disclaimer": DISCLAIMER, "sources": SOURCES, "topics": TOPICS}
-    p = os.path.join(os.path.dirname(__file__), "..", "app", "assets", "content", "drugs.json")
-    with open(p, "w", encoding="utf-8") as f: json.dump(out, f, ensure_ascii=False, indent=1)
-    print(f"drugs.json: {len(TOPICS)} topics, {sum(len(t['tables']) for t in TOPICS)} tables, {len(SOURCES)} sources")
-
-
-if __name__ == "__main__":
-    build()

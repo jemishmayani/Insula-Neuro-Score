@@ -3,6 +3,25 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.24.0] - 2026-12-14
+### Added
+- **Drugs module (was "Medicines"):** 30 drug pages. 15 high-yield neuro drugs have full pages: mannitol, 3% hypertonic saline, levetiracetam, phenytoin, fosphenytoin, valproate, lacosamide (new), nimodipine, dexamethasone, tranexamic acid, alteplase, tenecteplase, midazolam, propofol and lorazepam.
+  - **Header:** generic name, other names (brands), class, sub-specialty tags, review status badge, and a High-Alert / look-alike banner where ISMP lists the drug (for example concentrated saline, thrombolytics, midazolam, propofol, Cerebyx/Celebrex, nimodipine never IV, tranexamic acid never intrathecal).
+  - **Clinical and dosing reference:** mechanism of action, neuro indications, adult loading and maintenance doses with maximums and rates, and paediatric weight-based references with adult caps.
+  - **Weight-based helper:** type a weight to see the reference dose and volume (or pump rate in mL/h), with the maximum applied. The weight stays in the input only; it is never saved and is cleared when you leave the page.
+  - **Administration and compatibility, Safety and organ adjustments** (kidney and liver tables, major neuro adverse effects), **Monitoring and pitfalls** (bedside targets, interactions, practical pitfalls, plain-language summary), and links to related scores and consent procedures.
+  - The other 15 drugs keep detailed pharmacology pages (pharmacodynamics, pharmacokinetics, indications, doses by condition, contraindications, interactions, adverse effects, monitoring).
+  - **References** fold away at the bottom of every topic and drug page; open them when needed.
+- **Content pipeline:** drug content now lives in `content_src/drugs/` and is built by `build_drugs.py`, which refuses to build on missing fields, placeholder text, unknown references or broken links to scores and consent procedures. `tools/consistency_check.py` and CI check that the shipped file matches.
+- **Tests:** `tests/drugs.test.py` (pages, search, banner, helper, no storage of the weight, phone tables) and `tests/engine/dosecalc.test.js` (dose arithmetic, caps, rates, bad input). Drug pages added to the screen audit.
+
+### Fixed
+- **Drug tables on phones:** tables with four or more columns (such as steroid equivalence) now show as one card per row instead of squeezed columns; words no longer split mid-word; two-column tables (such as reversal) fit the screen without sideways scrolling.
+- The steroid converter's drop-down text no longer runs under its arrow.
+
+### Review status
+- Every drug page is marked **Pending review**. Doses and adjustments are drafted from the cited guidelines and product information and need pharmacist and clinician sign-off before clinical use.
+
 ## [0.23.2] - 2026-12-14
 ### Fixed
 - **Copy and Share could fail silently:** where the clipboard was blocked or a share was cancelled, the error went unhandled and no message appeared. Copy now falls back to a second method and says "Copy failed" if both fail; a cancelled share is ignored.

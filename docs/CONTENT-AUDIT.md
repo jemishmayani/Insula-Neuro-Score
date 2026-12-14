@@ -1,6 +1,6 @@
 # Content audit
 
-Generated from shipped content (catalogue v6.0.0). **87 implemented**, **20 withheld** and **9 planned** (neither shown in the app), 0 unverified.
+Generated from shipped content (catalogue v6.0.0). **90 implemented**, **20 withheld** and **7 planned** (neither shown in the app), 0 unverified.
 
 All implemented content was verified against the cited sources before implementation and is pending independent clinician review.
 
@@ -42,6 +42,7 @@ All implemented content was verified against the cited sources before implementa
 | IMPACT | Traumatic brain injury | — | No: planned (future queue), not shown | — | — | — | Not yet assessed |
 | ISS | Traumatic brain injury | ISS (Baker et al. 1974) | Yes | Yes: 8 manually verified cases; all-combination sweep; UI walkthrough | Baker et al. 1974 | 2026-10-02 (clinician review pending) | Published formula; AIS not reproduced |
 | Marshall | Traumatic brain injury | Marshall CT classification (1991) | Yes | Yes: 7 manually verified cases; all-combination sweep; UI walkthrough | Marshall et al. 1991 | 2026-10-02 (clinician review pending) | Published classification, original wording |
+| Pupils | Traumatic brain injury | Pupil size (mm) and light reaction for each eye, with the Pupil Reactivity Score (Brennan et al. 2018) | Yes | Yes: 3 manually verified cases; all-combination sweep; UI walkthrough | Brain 2000 | 2026-12-14 (clinician review pending) | Published definitions with attribution |
 | Rotterdam | Traumatic brain injury | Rotterdam CT score (Maas et al. 2005) | Yes | Yes: 3 manually verified cases; all-combination sweep; UI walkthrough | Maas et al. 2005 | 2026-10-02 (clinician review pending) | Published score, original wording |
 | RTS | Traumatic brain injury | RTS (Champion et al. 1989), weighted | Yes | Yes: 7 manually verified cases; all-combination sweep; UI walkthrough | Champion et al. 1989 (doi:10.1097/00005373-198905000-00017) | 2026-10-02 (clinician review pending) | Published score, original wording |
 | Stockholm CT | Traumatic brain injury | — | No: planned (future queue), not shown | — | — | — | Not yet assessed |
@@ -103,8 +104,8 @@ All implemented content was verified against the cited sources before implementa
 | Clonus | Neurosurgical Examination & Grades | Descriptive examination record: absent, unsustained or sustained | Yes | Yes: 4 manually verified cases; all-combination sweep; UI walkthrough | Zimmerman 2023 | 2026-10-08 (clinician review pending) | Descriptive terms |
 | Cognard | Neurosurgical Examination & Grades | Cognard revised classification (Cognard et al. 1995): I, IIa, IIb, IIa+b, III, IV, V | Yes | Yes: 5 manually verified cases; all-combination sweep; UI walkthrough | Cognard et al. 1995 | 2026-10-08 (clinician review pending) | Published classification with attribution |
 | Engel | Neurosurgical Examination & Grades | Engel classification (Engel et al. 1993), classes I–IV with subclasses | Yes | Yes: 5 manually verified cases; all-combination sweep; UI walkthrough | Engel et al. 1993 | 2026-10-08 (clinician review pending) | Published classification with attribution |
-| Evans Index | Neurosurgical Examination & Grades | — | No: planned (future queue), not shown | — | — | — | Not yet assessed |
-| FOHR | Neurosurgical Examination & Grades | — | No: planned (future queue), not shown | — | — | — | Not yet assessed |
+| Evans index | Neurosurgical Examination & Grades | Evans (1942): frontal horn width ÷ maximal inner skull diameter | Yes | Yes: 3 manually verified cases; all-combination sweep; UI walkthrough | Evans 1942 | 2026-12-14 (clinician review pending) | Published method with attribution |
+| FOHR | Neurosurgical Examination & Grades | O'Hayon et al. (1998): (frontal + occipital horn width) ÷ (2 × biparietal diameter) | Yes | Yes: 2 manually verified cases; all-combination sweep; UI walkthrough | O'Hayon et al. 1998 | 2026-12-14 (clinician review pending) | Published method with attribution |
 | Gardner-Robertson | Neurosurgical Examination & Grades | Gardner-Robertson modified hearing classification (1988) | Yes | Yes: 4 manually verified cases; all-combination sweep; UI walkthrough | Gardner 1988 | 2026-10-08 (clinician review pending) | Published classification with attribution |
 | House-Brackmann | Neurosurgical Examination & Grades | House-Brackmann grading system, grades I–VI (House & Brackmann 1985) | Yes | Yes: 4 manually verified cases; all-combination sweep; UI walkthrough | House 1985 | 2026-10-08 (clinician review pending) | Published grading system with attribution |
 | ILAE outcome | Neurosurgical Examination & Grades | ILAE outcome classification (Wieser et al. 2001), classes 1–6 with 1a | Yes | Yes: 5 manually verified cases; all-combination sweep; UI walkthrough | Wieser et al. 2001 | 2026-10-08 (clinician review pending) | Published classification with attribution |

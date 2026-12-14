@@ -1,0 +1,66 @@
+const test = require("node:test"), assert = require("node:assert/strict");
+const fs = require("fs"), path = require("path");
+const { ROOT } = require("./helpers");
+const D = require(path.join(ROOT, "js/engine/dosecalc.js"));
+const drugs = JSON.parse(fs.readFileSync(path.join(ROOT, "content/drugs.json"), "utf8")).drugs;
+const rule = (id, i = 0) => drugs.find((d) => d.id === id).calc[i];
+
+test("levetiracetam 60 mg/kg: 50 kg → 3000 mg, 30 mL at 100 mg/mL", () => {
+  const r = D.compute(rule("levetiracetam"), 50);
+  assert.equal(r.ok, true); assert.equal(r.low, 3000); assert.equal(r.volLow, 30); assert.equal(r.capped, false);
+});
+test("levetiracetam caps at 4500 mg (90 kg → 4500, not 5400)", () => {
+  const r = D.compute(rule("levetiracetam"), 90);
+  assert.equal(r.low, 4500); assert.equal(r.capped, true); assert.equal(r.volLow, 45);
+});
+test("fosphenytoin caps at 1500 mg PE", () => {
+  const r = D.compute(rule("fosphenytoin"), 100);
+  assert.equal(r.high, 1500); assert.equal(r.unit, "mg PE"); assert.equal(r.capped, true);
+});
+test("valproate 40 mg/kg, max 3000 mg", () => {
+  assert.equal(D.compute(rule("valproate"), 60).low, 2400);
+  assert.equal(D.compute(rule("valproate"), 80).low, 3000);
+});
+test("lorazepam 0.1 mg/kg, max 4 mg", () => {
+  assert.equal(D.compute(rule("lorazepam"), 25).low, 2.5);
+  assert.equal(D.compute(rule("lorazepam"), 70).low, 4);
+});
+test("mannitol 0.25–1 g/kg at 20%: 70 kg → 17.5–70 g, 87.5–350 mL", () => {
+  const r = D.compute(rule("mannitol"), 70);
+  assert.equal(r.low, 17.5); assert.equal(r.high, 70); assert.equal(r.volLow, 87.5); assert.equal(r.volHigh, 350);
+  assert.equal(r.lines[0].value, "17.5–70");
+});
+test("hypertonic saline paediatric 2–5 mL/kg: 20 kg → 40–100 mL", () => {
+  const r = D.compute(rule("hypertonic-saline", 1), 20);
+  assert.equal(r.low, 40); assert.equal(r.high, 100); assert.equal(r.lines[0].unit, "mL");
+});
+test("alteplase 0.9 mg/kg, max 90 mg, split 10% bolus / 90% infusion", () => {
+  const r = D.compute(rule("alteplase"), 80);
+  assert.equal(r.low, 72);
+  assert.deepEqual(r.lines.map((l) => l.value), ["72", "72", "7.2", "64.8"]);
+  assert.equal(D.compute(rule("alteplase"), 120).low, 90);
+});
+test("tenecteplase 0.25 mg/kg, max 25 mg (stroke dose)", () => {
+  assert.equal(D.compute(rule("tenecteplase"), 80).low, 20);
+  assert.equal(D.compute(rule("tenecteplase"), 110).low, 25);
+});
+test("propofol 30–200 mcg/kg/min at 10 mg/mL: 70 kg → 12.6–84 mL/h", () => {
+  const r = D.compute(rule("propofol", 1), 70);
+  assert.equal(r.unit, "mg/h"); assert.equal(D.round(r.volLow), 12.6); assert.equal(D.round(r.volHigh), 84);
+});
+test("midazolam paediatric intranasal 0.3 mg/kg capped at 10 mg", () => {
+  assert.equal(D.compute(rule("midazolam"), 20).low, 6);
+  assert.equal(D.compute(rule("midazolam"), 50).low, 10);
+});
+test("bad weights are refused, not guessed", () => {
+  for (const w of ["", "abc", "-5", "0", "0.1", "301", "70kg", null, undefined]) assert.equal(D.compute(rule("levetiracetam"), w).ok, false, String(w));
+  assert.equal(D.compute(rule("levetiracetam"), "70,5").kg, 70.5);
+});
+test("every shipped rule computes a finite result across weights", () => {
+  for (const d of drugs) for (const c of d.calc || []) for (const kg of [0.5, 3, 10, 25, 50, 70, 100, 150, 250]) {
+    const r = D.compute(c, kg);
+    assert.equal(r.ok, true, d.id); assert.ok(isFinite(r.low) && isFinite(r.high) && r.low <= r.high, d.id + " " + c.label);
+    if (c.max != null && c.kind !== "rate") assert.ok(r.high <= c.max + 1e-9, d.id + " exceeds cap");
+    r.lines.forEach((l) => assert.ok(!/NaN|Infinity|undefined/.test(l.value), d.id));
+  }
+});

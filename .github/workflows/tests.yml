@@ -13,6 +13,7 @@ jobs:
         run: |
           python3 content_src/build_scores.py
           python3 content_src/consent/build_consent.py
+          python3 content_src/drugs/build_drugs.py
           git diff --exit-code app/assets/content/
       - name: Catalogue, JSON, related links, fixtures and audit evidence agree
         run: python3 tools/consistency_check.py
@@ -22,3 +23,13 @@ jobs:
         run: node tools/calc_audit.js | tee /tmp/calc.txt && grep -q " 0 with issues" /tmp/calc.txt
       - name: Content audits
         run: python3 tools/medical_audit.py && python3 tools/content_audit.py
+  drugs-ui:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install Playwright (Chromium)
+        run: pip install playwright && python3 -m playwright install --with-deps chromium
+      - name: Drugs module UI, search and weight-helper tests
+        run: python3 tests/drugs.test.py
