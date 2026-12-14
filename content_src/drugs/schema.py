@@ -20,7 +20,7 @@ def _texts(o):
         for v in o: yield from _texts(v)
 
 
-def validate(drugs, topics, sources, score_ids, consent_ids, full_ids):
+def validate(drugs, topics, sources, score_ids, consent_ids, full_ids, alert_types=()):
     P = []
     tids = {t["id"] for t in topics}
     seen = set()
@@ -30,6 +30,10 @@ def validate(drugs, topics, sources, score_ids, consent_ids, full_ids):
         seen.add(i)
         for k in CORE:
             if not d.get(k): P.append(f"{i}: missing core field '{k}'")
+        for g in d.get("indications", []):
+            if not (isinstance(g, dict) and g.get("area") and g.get("items") and all(x.get("text") for x in g["items"])): P.append(f"{i}: indications must be grouped by area with at least one item")
+        for a in d.get("alerts", []):
+            if a.get("type") not in alert_types or not a.get("text"): P.append(f"{i}: alert needs a known type and text: {a}")
         for r in d.get("refs", []):
             if r not in sources: P.append(f"{i}: unknown reference '{r}'")
         for t in d.get("topics", []):
@@ -43,8 +47,6 @@ def validate(drugs, topics, sources, score_ids, consent_ids, full_ids):
             if d.get("status") == "verified" and not (d.get("reviewedBy") and d.get("reviewedOn")): P.append(f"{i}: verified entries need reviewedBy and reviewedOn")
             for c in d.get("cites", []):
                 if c not in sources: P.append(f"{i}: unknown citation '{c}'")
-            a = d.get("alert")
-            if a is not None and not (a.get("kind") and a.get("text")): P.append(f"{i}: alert needs kind and text")
             for row in d.get("adult", []) + d.get("paeds", []):
                 if len(row) != 3 or not all(row): P.append(f"{i}: dosing rows need condition, dose and limit/notes: {row}")
             for row in d.get("admin", []) + d.get("renal", []) + d.get("hepatic", []):

@@ -197,7 +197,7 @@
       var cd = window.Consent.data(), cp = r.kind === "p" && cd && cd.byId[r.id];
       return cp ? "#/consent/c/" + cp.specialty : "#/consent";
     }
-    if (r.tab === "drugs") return r.kind ? "#/drugs" : "#/guide";
+    if (r.tab === "drugs") return !r.kind ? "#/guide" : (r.kind === "t" || r.kind === "c") ? "#/drugs/protocols" : r.kind === "d" ? "#/drugs/monographs" : "#/drugs";
     var top = r.tab === "settings" ? null : "#/" + r.tab;
     if (r.tab === "notes" || r.tab === "favorites" || r.tab === "recents") return "#/home";
     if (r.tab === "settings" || top !== startHash()) return startHash();
@@ -205,6 +205,7 @@
   }
   /** Called by the native back button. Returns true if handled in-app (false = let Android close). */
   window.handleBack = function () {
+    if (UI.closeAlert && UI.closeAlert()) return true;
     if (depth > 0) { depth--; goingBack = true; history.back(); return true; }
     var p = parentOf(route); if (p) { goingBack = true; replaceTo(p); return true; }
     return false;
@@ -444,7 +445,7 @@
     var card = function (c) { return UI.CategoryCard({ category: c, href: "#/" + tab + "/c/" + c.id, count: scoresIn(c.id).length }); };
     var body = searchBlock("search", tab === "calculate" ? "Search scores and grades" : "Search guides") + '<div id="page-body">' +
       (tab === "guide" ? UI.Section({ id: "reference", title: "Reference", body: '<ul class="card-list"><li class="score-card"><a class="open" href="#/drugs" data-nav><span class="row-icon" aria-hidden="true">' + UI.icon("pill") +
-        '</span><span class="text"><span class="title">Drugs</span><span class="sub">Drug pages, dosing references, weight helper, steroids, osmotherapy, reversal and more, with sources</span></span>' + UI.icon("chevron", "chev") + "</a></li></ul>" }) : "") +
+        '</span><span class="text"><span class="title">Drugs</span><span class="sub">Clinical protocols &amp; calculators · Drug monographs</span></span>' + UI.icon("chevron", "chev") + "</a></li></ul>" }) : "") +
       (quick.length ? UI.Section({ id: "quick", title: "Quick groups", body: '<div class="category-grid">' + quick.map(card).join("") + "</div>" }) : "") +
       UI.Section({ id: "cats", title: "Scores & Grades", body: cats.length ? '<div class="category-grid">' + cats.map(card).join("") + "</div>"
         : UI.EmptyState({ title: "All groups are hidden", message: "Show groups again in Settings.", action: UI.SecondaryButton({ label: "Manage groups", href: "#/settings/groups", icon: "settings" }) }) }) +
@@ -590,15 +591,21 @@
       return;
     }
     if (!r.kind) return paint(frame({ title: "Drugs", tab: "guide", back: true, body: D.rootBody(), wide: true, search: "drug-search" }), { title: "Drugs" });
+    if (r.kind === "protocols") return paint(frame({ title: "Protocols & calculators", tab: "guide", back: true, body: D.protocolsBody(), wide: true, search: "drug-search" }), { title: D.titles.protocols });
+    if (r.kind === "monographs") return paint(frame({ title: "Drug monographs", tab: "guide", back: true, body: D.monographsBody(), wide: true, search: "drug-search" }), { title: D.titles.monographs });
     if (r.kind === "t") {
-      var t = data.byId[r.id]; if (!t) return notFound("This medication topic does not exist.");
-      return paint(frame({ title: "Drugs", tab: "guide", back: true, body: '<h2 class="page-h">' + esc(t.title) + "</h2>" + D.topicBody(t) }), { title: t.title });
+      var t = data.byId[r.id]; if (!t) return notFound("This protocol does not exist.");
+      return paint(frame({ title: "Protocols & calculators", tab: "guide", back: true, body: D.topicBody(t) }), { title: t.title });
+    }
+    if (r.kind === "c") {
+      var tp = D.toolPage(r.id); if (!tp) return notFound("This calculator does not exist.");
+      return paint(frame({ title: "Protocols & calculators", tab: "guide", back: true, body: tp }), { title: "Calculator" });
     }
     if (r.kind === "d") {
       var m = data.drugById[r.id]; if (!m) return notFound("This medicine is not in the reference.");
       if (CATALOG) { var nm = {}; CATALOG.scores.forEach(function (x) { nm[x.id] = x.abbreviation; }); D.setNames("score", nm); }
       if (window.Consent && window.Consent.data()) { var cn = {}; window.Consent.data().procedures.forEach(function (x) { cn[x.id] = x.name; }); D.setNames("consent", cn); }
-      return paint(frame({ title: "Drugs", tab: "guide", back: true, body: '<h2 class="page-h">' + esc(m.name) + "</h2>" + D.drugBody(m) }), { title: m.name });
+      return paint(frame({ title: "Drug monographs", tab: "guide", back: true, body: D.drugBody(m) }), { title: m.name });
     }
     notFound("This page does not exist.");
   }
@@ -673,7 +680,7 @@
       UI.Section({ id: "s-data", title: "Data on this device", body: '<div class="btn-row">' +
         UI.SecondaryButton({ label: "Reset all settings", icon: "reset", act: "reset-all" }) + "</div>" +
         (Store.storageAvailable() ? "" : '<div style="margin-top:var(--space-3)">' + UI.WarningBanner({ title: "Settings cannot be saved", message: "Device storage is unavailable. Changes will last only until the app closes." }) + "</div>") }) +
-      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.24.0 (90 scores &amp; grades · consent guide for 124 procedures · drug reference for 30 drugs)</p>' +
+      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.25.0 (90 scores &amp; grades · consent guide for 124 procedures · 10 drug protocols, 3 calculators, 30 drug monographs)</p>' +
         '<p class="lede">A clinical calculation tool and reference guide. It does not diagnose and does not make treatment decisions. Works fully offline; preferences are stored only on this device. No patient data is collected or stored.</p>' +
         UI.SecondaryButton({ label: "Design system", icon: "eye", href: "#/settings/gallery", block: true }) + "</div>" });
     // Settings are grouped into pages: the index lists them; each page shows its own sections.

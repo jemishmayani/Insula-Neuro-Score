@@ -181,11 +181,11 @@ svg.icon { width: 1.25em; height: 1.25em; flex: none; vertical-align: -0.25em; }
 :root[data-contrast="high"] .result-card { border-color: var(--tone); border-width: 2px; border-left-width: 8px; }
 
 /* ---------------- Banners ---------------- */
-.banner { display: flex; gap: var(--space-3); align-items: flex-start; padding: var(--space-3) var(--space-4); border-radius: var(--radius-md);
-  background: var(--tone-container); border: var(--border-width) solid var(--tone); color: var(--color-text); }
+.banner { display: flex; gap: var(--space-3); align-items: flex-start; padding: var(--space-2) var(--space-3); border-radius: var(--radius-md);
+  background: var(--color-surface-sunken); border: 0; border-left: 3px solid var(--tone); color: var(--color-text); }
 .banner > svg { color: var(--tone); margin-top: 2px; }
 .banner .text { flex: 1; min-width: 0; font-size: var(--text-sm); }
-.banner .text b { display: block; font-size: var(--text-md); }
+.banner .text b { display: block; font-size: var(--text-sm); }
 
 /* ---------------- EmptyState / ErrorState / LoadingState ---------------- */
 .empty-state, .error-state, .loading-state { text-align: center; padding: var(--space-6) var(--space-4); border-radius: var(--radius-md); }
@@ -447,7 +447,6 @@ table.g-facts th { width: 34%; color: var(--color-text-muted); font-weight: var(
 .g-points, .g-steps { margin: 0; padding-left: var(--space-5); } .g-points li, .g-steps li { margin: var(--space-1) 0; line-height: 1.5; }
 .g-steps li::marker { font-weight: var(--weight-bold); color: var(--color-primary-text); }
 .guide-warnings .sub-h { display: flex; align-items: center; gap: var(--space-2); color: var(--color-warning); margin-top: var(--space-2); }
-.toc a.toc-warn { border-color: var(--color-warning); color: var(--color-warning); }
 .g-cluster { margin-top: var(--space-4); } .g-cluster .sub-h { display: flex; align-items: center; gap: var(--space-2); }
 .related-row .row-icon { flex: none; width: 32px; height: 32px; border-radius: var(--radius-md); display: grid; place-items: center; background: var(--color-primary-container); color: var(--color-primary-text); }
 .related-row .open { gap: var(--space-3); }
@@ -1027,3 +1026,97 @@ main .searchbar { will-change: clip-path, opacity; }
 .dose-rule, .dose-rule > *, .dose-out > * { min-width: 0; }
 .drug-refs li, .drug-sources li { overflow-wrap: anywhere; min-width: 0; }
 .dose-rule-h .tag { flex: 0 1 auto; max-width: 100%; white-space: normal; }
+
+/* ---------------- Alert indicators (v0.25): quiet chips that open the detail on tap ---------------- */
+.alert-chip { --tone: var(--color-warning); display: inline-flex; align-items: center; gap: var(--space-1); min-height: var(--touch-target); padding: 0 var(--space-3);
+  border: var(--border-width) solid var(--color-border); border-radius: var(--radius-pill); background: var(--color-surface); color: var(--color-text-muted);
+  font: inherit; font-size: var(--text-sm); font-weight: var(--weight-semibold); cursor: pointer; max-width: 100%; text-align: left; line-height: var(--leading-tight); }
+.alert-chip svg { width: 16px; height: 16px; flex: none; color: var(--tone); }
+.alert-chip span { min-width: 0; overflow-wrap: break-word; }
+.alert-chip.tone-info { --tone: var(--color-info); }
+.alert-chip:active { background: var(--color-surface-sunken); }
+.alert-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); }
+.alert-dialog { --tone: var(--color-warning); border: 0; padding: 0; margin: auto auto 0; width: 100%; max-width: 560px; max-height: 80vh; border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  background: var(--color-surface-raised); color: var(--color-text); box-shadow: 0 -8px 32px var(--color-shadow); }
+@media (min-width: 640px) { .alert-dialog { margin: auto; border-radius: var(--radius-lg); } }
+.alert-dialog.tone-info { --tone: var(--color-info); }
+.alert-dialog::backdrop { background: var(--color-scrim); }
+.alert-dialog-in { display: grid; gap: var(--space-3); padding: var(--space-4); }
+.alert-dialog-h { display: flex; align-items: center; gap: var(--space-2); }
+.alert-dialog-h > svg { width: 22px; height: 22px; color: var(--tone); flex: none; }
+.alert-dialog-h h2 { flex: 1; margin: 0; font-size: var(--text-lg); min-width: 0; }
+.alert-dialog-h .icon-btn { flex: none; min-width: var(--touch-target); min-height: var(--touch-target); display: inline-grid; place-items: center; border: 0; background: transparent; color: var(--color-text-muted); border-radius: var(--radius-pill); }
+.alert-dialog-body { display: grid; gap: var(--space-3); overflow-y: auto; }
+.alert-item { padding-left: var(--space-3); border-left: 3px solid var(--tone); }
+.alert-item b { display: block; font-size: var(--text-sm); }
+.alert-item p { margin: var(--space-1) 0 0; line-height: var(--leading-normal); }
+
+/* ================= Drugs v0.25: hub, lists, protocol and monograph pages ================= */
+.hub-grid { display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); }
+.hub-card { display: flex; align-items: center; gap: var(--space-3); padding: var(--space-4); border-radius: var(--radius-lg); border: var(--border-width) solid var(--color-border);
+  background: var(--color-surface); color: var(--color-text); text-decoration: none; min-height: 112px; }
+.hub-card:active { background: var(--color-surface-sunken); }
+.hub-icon { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: var(--radius-md); background: var(--color-primary-container); color: var(--color-primary-text); }
+.hub-icon svg { width: 26px; height: 26px; }
+.hub-text { flex: 1; min-width: 0; display: grid; gap: var(--space-1); }
+.hub-title { font-weight: var(--weight-bold); font-size: var(--text-lg); line-height: var(--leading-tight); }
+.hub-sub { color: var(--color-text-muted); font-size: var(--text-sm); line-height: var(--leading-normal); }
+.hub-count { color: var(--color-primary-text); font-size: var(--text-sm); font-weight: var(--weight-semibold); }
+.hub-card > .chev { flex: none; color: var(--color-text-muted); }
+.filter-chips { display: flex; gap: var(--space-2); overflow-x: auto; padding-bottom: var(--space-1); scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.filter-chips::-webkit-scrollbar { display: none; }
+.filter-chip, .jump-chip { flex: none; min-height: var(--touch-target); padding: 0 var(--space-4); border-radius: var(--radius-pill); border: var(--border-width) solid var(--color-border);
+  background: var(--color-surface); color: var(--color-text); font: inherit; font-size: var(--text-sm); font-weight: var(--weight-semibold); cursor: pointer; white-space: nowrap; }
+.filter-chip[aria-pressed="true"] { background: var(--color-primary-fill); border-color: var(--color-primary-fill); color: var(--color-on-primary); }
+.drug-cross { margin: 0; font-size: var(--text-sm); color: var(--color-text-muted); }
+a.xref { color: var(--color-primary-text); font-weight: var(--weight-semibold); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+.alert-mark { display: inline-flex; vertical-align: -2px; margin-left: var(--space-1); color: var(--color-text-muted); }
+.alert-mark svg { width: 15px; height: 15px; }
+
+.mono-hero { display: grid; gap: var(--space-2); padding: var(--space-4); border-radius: var(--radius-lg); background: var(--color-surface); border: var(--border-width) solid var(--color-border); }
+.mono-hero > * { margin: 0; min-width: 0; }
+.mono-hero .page-h { margin: 0; font-size: var(--text-2xl); }
+.mono-hero .lede { margin: 0; }
+.mono-eyebrow { font-size: var(--text-xs); font-weight: var(--weight-bold); letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-primary-text); }
+.mono-class { font-weight: var(--weight-semibold); color: var(--color-text); }
+.mono-syn { color: var(--color-text-muted); font-size: var(--text-sm); }
+.mono-meta { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
+.mono-meta .tag { display: inline-flex; align-items: center; min-height: 26px; padding: 0 var(--space-2); border-radius: var(--radius-sm); background: var(--color-surface-sunken); color: var(--color-text-muted); font-size: var(--text-xs); font-weight: var(--weight-semibold); }
+.status-pill { display: inline-flex; align-items: center; gap: var(--space-1); min-height: 26px; padding: 0 var(--space-2); border-radius: var(--radius-pill); border: var(--border-width) dashed var(--color-border-strong); color: var(--color-text-muted); font-size: var(--text-xs); font-weight: var(--weight-semibold); }
+.status-pill.is-ok { border-style: solid; border-color: var(--color-success); color: var(--color-success); }
+.mono-summary { line-height: var(--leading-normal); color: var(--color-text); padding-top: var(--space-2); border-top: var(--border-width) solid var(--color-border); }
+.glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(140px, 100%), 1fr)); gap: var(--space-2); margin: 0; }
+.glance > div { padding: var(--space-2) var(--space-3); border-radius: var(--radius-md); background: var(--color-surface-sunken); min-width: 0; }
+.glance dt { font-size: var(--text-xs); font-weight: var(--weight-bold); color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.glance dd { margin: var(--space-1) 0 0; font-size: var(--text-sm); line-height: var(--leading-tight); }
+.mono-jump { display: flex; gap: var(--space-2); overflow-x: auto; scrollbar-width: none; padding: var(--space-1) 0; position: sticky; top: calc(var(--appbar-height) + env(safe-area-inset-top, 0px)); z-index: 2; background: var(--color-bg); }
+.mono-jump::-webkit-scrollbar { display: none; }
+.mono-jump .jump-chip { min-height: 44px; color: var(--color-primary-text); }
+.mono-sec { scroll-margin-top: calc(var(--appbar-height) + 72px); }
+.mono-card .cl-title { font-weight: var(--weight-bold); }
+.mono-card .cl-pad { display: grid; gap: var(--space-2); }
+.mono-card .cl-pad > * { min-width: 0; margin: 0; }
+section.mono-card { display: grid; gap: var(--space-2); padding: var(--space-4); border-radius: var(--radius-lg); background: var(--color-surface); border: var(--border-width) solid var(--color-border); }
+section.mono-card > * { min-width: 0; margin: 0; }
+section.mono-card .drug-tool { border: 0; padding: 0; }
+.mono-h { display: flex; align-items: center; gap: var(--space-2); margin: 0; font-size: var(--text-md); }
+.mono-h svg { width: 20px; height: 20px; color: var(--color-primary-text); flex: none; }
+.mono-label { margin: var(--space-2) 0 0; font-size: var(--text-xs); font-weight: var(--weight-bold); letter-spacing: 0.04em; text-transform: uppercase; color: var(--color-text-muted); }
+.ind-groups { display: grid; gap: var(--space-3); }
+.ind-group { display: grid; gap: var(--space-1); }
+.ind-group .mono-label { margin: 0; }
+.ind-list { list-style: none; margin: 0; padding: 0; display: grid; border: var(--border-width) solid var(--color-border); border-radius: var(--radius-md); overflow: hidden; }
+.ind-list li { display: grid; gap: 2px; padding: var(--space-2) var(--space-3); border-bottom: var(--border-width) solid var(--color-border); min-width: 0; }
+.ind-list li:last-child { border-bottom: 0; }
+.ind-text { line-height: var(--leading-normal); }
+.ind-note { font-size: var(--text-sm); color: var(--color-text-muted); }
+.dose-conc { font-size: var(--text-sm); color: var(--color-text-muted); }
+.mono .alert-chips, .mono-hero .alert-chips { margin-top: var(--space-1); }
+.dose-rule-h .tag { background: none; border: var(--border-width) solid var(--color-border-strong); border-radius: var(--radius-pill); padding: 0 var(--space-2); min-height: 22px; display: inline-flex; align-items: center; font-size: var(--text-xs); color: var(--color-text-muted); }
+.dose-rule-h { display: grid; gap: var(--space-1); justify-items: start; }
+.drug-cross a.xref { display: inline-block; max-width: 100%; }
+@media (max-width: 640px) { .drug-table.is-stack thead { display: none; } }
+.hub-card { flex-wrap: wrap; }
+.hub-text { flex: 1 1 10rem; }
+.hub-title, .hub-sub { overflow-wrap: anywhere; }
+.chip-link { overflow-wrap: anywhere; } .mono-hero .page-h { overflow-wrap: anywhere; }

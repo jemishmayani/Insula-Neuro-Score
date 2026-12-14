@@ -43,7 +43,7 @@ def R(label, kind, group, **k):
 
 FULL = {
 "mannitol": dict(
-    synonyms=["Osmitrol", "20% mannitol"], tags=["Neurocritical care", "Neurotrauma"], status="pending_review", alert=None,
+    synonyms=["Osmitrol", "20% mannitol"], tags=["Neurocritical care", "Neurotrauma"], status="pending_review",
     moa="Raises plasma osmolality so water moves out of brain tissue where the blood–brain barrier is intact. It also thins the blood straight away, improving flow and lowering ICP before the diuresis starts.",
     adult=[("Raised ICP / herniation", "0.25–1 g/kg IV over 15–30 min", "Repeat doses guided by osmolality and osmolar gap")],
     paeds=[("Raised ICP", "0.25–1 g/kg IV (same weight-based range)", "The 2019 paediatric severe TBI guideline found insufficient evidence for a recommendation on mannitol")],
@@ -62,7 +62,6 @@ FULL = {
 
 "hypertonic-saline": dict(
     synonyms=["HTS", "3% NaCl", "23.4% NaCl"], tags=["Neurocritical care", "Neurotrauma"], status="pending_review",
-    alert={"kind": "High-alert medicine", "text": "Concentrated sodium chloride (above 0.9%) is on the ISMP high-alert list. Store separately, label the concentration clearly, and double-check before giving."},
     moa="Raises serum sodium and osmolality; sodium crosses the intact blood–brain barrier poorly, so water leaves the brain. It also expands blood volume, which helps when blood pressure is low.",
     adult=[("Raised ICP (practice examples)", "3% at about 3 mL/kg; or 7.5% 250 mL; or 20% 10–20 mL; each over about 10 min", "Strong solutions through a central line"),
            ("Severe symptomatic hyponatraemia", "150 mL 3% over 20 min, repeat up to twice", "Aim for about +5 mmol/L; no more than 10 mmol/L in 24 h")],
@@ -82,7 +81,6 @@ FULL = {
 
 "levetiracetam": dict(
     synonyms=["Keppra", "LEV"], tags=["Epilepsy", "Neurocritical care", "Neuro-oncology"], status="pending_review",
-    alert={"kind": "Look-alike / sound-alike", "text": "levETIRAcetam can be confused with levOCARNitine and levoFLOXacin (ISMP). Use Tall Man lettering and check the indication."},
     moa="Binds synaptic vesicle protein 2A (SV2A) and reduces abnormal neurotransmitter release. Works for focal and generalised seizures.",
     adult=[("Status epilepticus", "60 mg/kg IV over about 10–15 min", "Maximum 4500 mg"), ("Maintenance", "500–1500 mg twice daily", "Adjust for kidney function")],
     paeds=[("Status epilepticus", "60 mg/kg IV", "Maximum 4500 mg"), ("Maintenance (6 months to 16 years)", "10 mg/kg twice daily, increasing to 30 mg/kg twice daily", "Not above adult doses")],
@@ -101,7 +99,7 @@ FULL = {
     cites=["esett", "aes2016", "ismp_lasa", "pi"]),
 
 "phenytoin": dict(
-    synonyms=["Dilantin", "Eptoin", "PHT"], tags=["Epilepsy", "Neurotrauma", "Neurocritical care"], status="pending_review", alert=None,
+    synonyms=["Dilantin", "Eptoin", "PHT"], tags=["Epilepsy", "Neurotrauma", "Neurocritical care"], status="pending_review",
     moa="Blocks voltage-gated sodium channels in a use-dependent way, stopping rapid repetitive firing. Has non-linear kinetics, so small dose changes can cause large level changes.",
     adult=[("Status epilepticus, loading", "20 mg/kg IV", "No faster than 50 mg/min (25 mg/min in elderly or cardiac disease)"),
            ("Maintenance", "About 300 mg/day (4–7 mg/kg/day) in divided doses", "Guided by levels"), ("Early post-traumatic seizure prophylaxis", "Load, then maintenance for 7 days", "Severe TBI")],
@@ -122,7 +120,6 @@ FULL = {
 
 "fosphenytoin": dict(
     synonyms=["Cerebyx", "Fos-PHT"], tags=["Epilepsy", "Neurocritical care"], status="pending_review",
-    alert={"kind": "Look-alike / sound-alike and dosing units", "text": "Cerebyx can be confused with Celebrex and Celexa (ISMP). Always prescribe and give in mg PE (phenytoin sodium equivalents): dose-unit errors have been fatal."},
     moa="A water-soluble prodrug converted to phenytoin within about 15 minutes, with the same anticonvulsant action and less tissue injury.",
     adult=[("Status epilepticus", "20 mg PE/kg IV", "Maximum 1500 mg PE; up to 150 mg PE/min"), ("Maintenance", "4–6 mg PE/kg/day in divided doses", "Guided by phenytoin levels")],
     paeds=[("Status epilepticus", "20 mg PE/kg IV", "Maximum 1500 mg PE; no faster than 2 mg PE/kg/min or 150 mg PE/min, whichever is slower")],
@@ -139,8 +136,7 @@ FULL = {
     cites=["esett", "aes2016", "ismp_lasa", "pi"]),
 
 "valproate": dict(
-    synonyms=["Sodium valproate", "Valproic acid", "Depacon", "Epilim", "VPA"], tags=["Epilepsy", "Neurocritical care"], status="pending_review",
-    alert={"kind": "Teratogen", "text": "Valproate causes birth defects and developmental disorders. A pregnancy prevention programme applies to girls and women who could become pregnant."},
+    synonyms=["Valproic acid", "Depacon", "Epilim", "VPA"], tags=["Epilepsy", "Neurocritical care"], status="pending_review",
     moa="Several actions: blocks sodium and T-type calcium channels and raises brain GABA. Broad spectrum, including generalised, absence and myoclonic seizures.",
     adult=[("Status epilepticus", "40 mg/kg IV over about 10 min", "Maximum 3000 mg"), ("Maintenance", "10–15 mg/kg/day, increasing as needed", "Maximum about 60 mg/kg/day")],
     paeds=[("Status epilepticus", "40 mg/kg IV", "Maximum 3000 mg; avoid under 2 years and with suspected mitochondrial disease")],
@@ -157,7 +153,7 @@ FULL = {
     cites=["esett", "aes2016", "valproate_reg", "pi"]),
 
 "lacosamide": dict(
-    synonyms=["Vimpat", "LCM"], tags=["Epilepsy", "Neurocritical care"], status="pending_review", alert=None,
+    synonyms=["Vimpat", "LCM"], tags=["Epilepsy", "Neurocritical care"], status="pending_review",
     moa="Enhances slow inactivation of sodium channels, calming hyperexcitable neurons. Few drug interactions.",
     adult=[("Loading (product information)", "200 mg IV or oral, then maintenance 12 h later", "Single loading dose"), ("Status epilepticus (guideline-reported)", "200–400 mg IV", "Off-label"),
            ("Maintenance", "100–200 mg twice daily", "Maximum 400 mg/day as add-on")],
@@ -176,7 +172,6 @@ FULL = {
 
 "nimodipine": dict(
     synonyms=["Nimotop", "Nymalize"], tags=["Neurovascular", "Neurocritical care"], status="pending_review",
-    alert={"kind": "Never give the capsule contents IV · look-alike", "text": "Injecting the liquid from nimodipine capsules intravenously has caused cardiac arrest and death. Use oral syringes only. niMODipine can be confused with NIFEdipine and niCARdipine (ISMP)."},
     moa="Blocks L-type calcium channels, with relative selectivity for brain vessels. Improves outcome after aneurysmal SAH, probably through neuroprotection rather than by reversing vasospasm.",
     adult=[("Aneurysmal SAH", "60 mg enterally every 4 h for 21 days", "Start early"), ("If blood pressure falls", "30 mg every 2 h", "Same total daily dose")],
     paeds=[("Children", "Not established in the cited sources", "Specialist advice")],
@@ -194,7 +189,6 @@ FULL = {
 
 "dexamethasone": dict(
     synonyms=["Decadron", "Dexa"], tags=["Neuro-oncology", "Infection", "Neurosurgery"], status="pending_review",
-    alert={"kind": "Look-alike / sound-alike", "text": "dexAMETHasone can be confused with dexmedeTOMIDine (ISMP). Check the drug and the route."},
     moa="A potent long-acting glucocorticoid. It reduces vasogenic oedema around tumours by tightening leaky capillaries; it does not help oedema from stroke or injury.",
     adult=[("Brain metastases, mild symptoms", "4–8 mg/day", "Taper when possible"), ("Brain metastases, severe raised ICP", "16 mg/day or more", "Considered in severe symptoms"),
            ("Bacterial meningitis", "10 mg IV every 6 h for 4 days", "First dose with or before the first antibiotic")],
@@ -213,7 +207,6 @@ FULL = {
 
 "tranexamic-acid": dict(
     synonyms=["TXA", "Cyklokapron"], tags=["Neurotrauma", "Neurocritical care"], status="pending_review",
-    alert={"kind": "Wrong-route danger", "text": "Tranexamic acid given intrathecally by mistake (vial mix-ups with spinal anaesthetics) causes seizures, arrhythmia and death. IV use only; store away from neuraxial drugs (ISMP)."},
     moa="Blocks the lysine-binding sites on plasminogen, preventing clot breakdown.",
     adult=[("TBI within 3 h of injury", "1 g IV over 10 min, then 1 g over 8 h", "Benefit is time-dependent")],
     paeds=[("Children", "Not established in CRASH-3 (adults only)", "Follow local trauma protocol")],
@@ -231,7 +224,6 @@ FULL = {
 
 "alteplase": dict(
     synonyms=["rtPA", "Actilyse", "Activase"], tags=["Stroke", "Neurovascular"], status="pending_review",
-    alert={"kind": "High-alert medicine · look-alike", "text": "Thrombolytics are ISMP high-alert medicines. Activase (alteplase) and TNKase (tenecteplase) have been confused, and their doses differ. Confirm the drug, weight and dose with a second person."},
     moa="A tissue plasminogen activator: converts fibrin-bound plasminogen to plasmin, dissolving the clot blocking the artery.",
     adult=[("Acute ischaemic stroke", "0.9 mg/kg IV: 10% as a bolus over 1 min, the rest over 60 min", "Maximum 90 mg")],
     paeds=[("Children", "Not established in the cited guideline", "Specialist paediatric stroke advice")],
@@ -249,7 +241,6 @@ FULL = {
 
 "tenecteplase": dict(
     synonyms=["TNK", "TNKase", "Metalyse"], tags=["Stroke", "Neurovascular"], status="pending_review",
-    alert={"kind": "High-alert medicine · look-alike", "text": "Thrombolytics are ISMP high-alert medicines; TNKase and Activase have been confused. The stroke dose (0.25 mg/kg, max 25 mg) is lower than the heart-attack dose."},
     moa="A modified tissue plasminogen activator with greater fibrin specificity and a longer half-life, so it can be given as one bolus.",
     adult=[("Acute ischaemic stroke", "0.25 mg/kg IV as a single bolus over about 5 s", "Maximum 25 mg")],
     paeds=[("Children", "Not established in the cited guideline", "Specialist paediatric stroke advice")],
@@ -266,7 +257,6 @@ FULL = {
 
 "midazolam": dict(
     synonyms=["Versed", "Mezolam"], tags=["Epilepsy", "Neurocritical care"], status="pending_review",
-    alert={"kind": "High-alert medicine", "text": "IV moderate sedation agents such as midazolam are ISMP high-alert medicines. Vials come in 1 mg/mL and 5 mg/mL: check the strength before drawing up."},
     moa="Enhances GABA-A receptor activity. Water-soluble in the vial and fat-soluble in the body, so it is absorbed well by injection into muscle or through the nose and cheek.",
     adult=[("Status epilepticus, no IV access", "10 mg IM (over 40 kg)", "Single dose"), ("Refractory status epilepticus", "0.2 mg/kg IV load, then 0.05–2 mg/kg/h", "Titrate to EEG")],
     paeds=[("Status epilepticus, IM", "5 mg for 13–40 kg; 10 mg over 40 kg", "Single dose"), ("Status epilepticus, intranasal or buccal", "0.3 mg/kg", "Maximum 10 mg")],
@@ -286,7 +276,6 @@ FULL = {
 
 "propofol": dict(
     synonyms=["Diprivan"], tags=["Neurocritical care", "Epilepsy"], status="pending_review",
-    alert={"kind": "High-alert medicine", "text": "IV anaesthetic agents such as propofol are ISMP high-alert medicines. Give only where the airway and ventilation can be managed."},
     moa="Enhances GABA-A receptor activity; lowers cerebral metabolism, blood flow and ICP. Stops seizures at anaesthetic doses.",
     adult=[("Refractory status epilepticus", "1–2 mg/kg IV load, then 30–200 mcg/kg/min", "Titrate to EEG"), ("ICU sedation", "5–50 mcg/kg/min", "Daily review"),
            ("Propofol infusion syndrome risk", "Above about 4 mg/kg/h (67 mcg/kg/min) for over 48 h", "Avoid prolonged high doses")],
@@ -304,7 +293,7 @@ FULL = {
     cites=["ncs_se", "ismp_high", "pi"]),
 
 "lorazepam": dict(
-    synonyms=["Ativan", "Calmese"], tags=["Epilepsy", "Neurocritical care"], status="pending_review", alert=None,
+    synonyms=["Ativan", "Calmese"], tags=["Epilepsy", "Neurocritical care"], status="pending_review",
     moa="Enhances GABA-A receptor activity. Stays in the brain longer than diazepam, so its anticonvulsant effect lasts hours.",
     adult=[("Status epilepticus", "0.1 mg/kg IV", "Maximum 4 mg per dose; may repeat once after 5–10 min")],
     paeds=[("Status epilepticus", "0.1 mg/kg IV", "Maximum 4 mg per dose; may repeat once")],

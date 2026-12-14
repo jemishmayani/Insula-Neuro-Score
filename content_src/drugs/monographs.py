@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Medicine pages for the medication reference: pharmacodynamics, pharmacokinetics, indications in neuro practice,
+"""NOTE: the indications listed here are superseded at build time by indications.py (all specialties, grouped by area).
+Medicine pages for the medication reference: pharmacodynamics, pharmacokinetics, indications in neuro practice,
 dosing by condition, contraindications, interactions, adverse effects, monitoring and general considerations.
 Adult doses. Each page lists its references (ids in drugs.SOURCES or MORE_SOURCES below).
 Drafted from product information, the cited guidelines and trials; pending pharmacist review."""

@@ -5,7 +5,7 @@ Run: python3 content_src/drugs/build_drugs.py        (--check: validate and comp
 import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..", ".."); A = os.path.join(ROOT, "app", "assets", "content")
 sys.path.insert(0, HERE)
-import topics as T, monographs as MO, neuro as N, schema
+import topics as T, monographs as MO, neuro as N, indications as IN, alerts as AL, families as FA, schema
 
 
 def tup(o):   # tuples → lists, as in JSON
@@ -18,6 +18,11 @@ def assemble():
     by = {d["id"]: d for d in core}
     for i, extra in N.FULL.items():
         if i in by: by[i].update(extra)
+    for i, d in by.items():   # indications across all specialties, and safety alerts as tappable indicators
+        d["indications"] = [{"area": a, "items": [{"text": t, "note": n} for t, n in items]} for a, items in IN.IND.get(i, [])]
+        d["alerts"] = [{"type": t, "text": x} for t, x in AL.ALERTS.get(i, [])]
+        d["family"] = next((f for f, _, ids in FA.FAMILIES if i in ids), None)
+        d["terms"] = FA.TERMS.get(i, [d["name"].split(" (")[0].lower()])
     drugs = tup(sorted(by.values(), key=lambda d: d["name"].lower()))
     topics = tup(T.TOPICS)
     for t in topics: t["drugs"] = [d["id"] for d in drugs if t["id"] in d["topics"]]
@@ -26,7 +31,7 @@ def assemble():
 
 def problems(sources, topics, drugs):
     cat = json.load(open(os.path.join(A, "catalog.json"))); con = json.load(open(os.path.join(A, "consent.json")))
-    P = schema.validate(drugs, topics, sources, {s["id"] for s in cat["scores"]}, {p["id"] for p in con["procedures"]}, set(N.FULL))
+    P = schema.validate(drugs, topics, sources, {s["id"] for s in cat["scores"]}, {p["id"] for p in con["procedures"]}, set(N.FULL), AL.TYPES)
     used = {s for t in topics for s in (t["src"] + [x for p in t["points"] for x in p["src"]] + [x for tb in t["tables"] for x in tb["src"]])}
     used |= {r for d in drugs for r in d["refs"] + d.get("cites", [])}
     for t in topics:
@@ -42,7 +47,13 @@ def problems(sources, topics, drugs):
 
 def payload():
     sources, topics, drugs = assemble()
-    return {"version": T.REVIEWED, "disclaimer": T.DISCLAIMER, "sources": sources, "topics": topics, "drugs": drugs}, problems(sources, topics, drugs)
+    P = problems(sources, topics, drugs)
+    ids = {d["id"] for d in drugs}
+    P += [f"{d['id']}: no family" for d in drugs if not d["family"]]
+    P += [f"indications.py: unknown drug {k}" for k in IN.IND if k not in ids] + [f"alerts.py: unknown drug {k}" for k in AL.ALERTS if k not in ids]
+    P += [f"families.py: unknown drug {x}" for _, _, xs in FA.FAMILIES for x in xs if x not in ids]
+    fams = [{"id": f, "title": t, "drugs": xs} for f, t, xs in FA.FAMILIES]
+    return {"version": T.REVIEWED, "disclaimer": T.DISCLAIMER, "sources": sources, "families": fams, "topics": topics, "drugs": drugs}, P
 
 
 if __name__ == "__main__":

@@ -26,7 +26,7 @@ async def main():
                 await open_guide(sid)
                 titles = [t.split("\n")[-1].strip() for t in await pg.locator(".guide-body > .section-card > h3").all_inner_texts()]
                 if titles != ORDER: bad_order.append(sid)
-                kw = await pg.locator("#g-overview [data-block=key-warnings] .insight-card, #g-overview [data-block=key-warnings] .banner").count()
+                kw = await pg.locator("#g-overview [data-block=key-warnings] .insight-card, #g-overview [data-block=key-warnings] .alert-chip").count()
                 if kw < 1: bad_lims.append(sid)
                 longest = await pg.evaluate("Math.max(...[...document.querySelectorAll('.guide-body p')].map(p => p.textContent.length))")
                 if longest > 420: long_paras.append(f"{sid}:{longest}")

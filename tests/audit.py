@@ -34,7 +34,7 @@ PROBE = r"""
   const ctrls = [...document.querySelectorAll('button, a[href], input:not(.vh):not([type=radio]):not([type=checkbox]), select, label.choice, .segmented > *, summary')].filter(vis);
   for (const e of ctrls) {
     const r = e.getBoundingClientRect();
-    const tiny = (r.height < 44 || r.width < 44) && !e.closest('.toc') && !e.matches('main p a, .sources a, .lede a, .badges a, .ins-body a');
+    const tiny = (r.height < 44 || r.width < 44) && !e.closest('.toc') && !e.matches('main p a, .sources a, .lede a, .badges a, .ins-body a, a.xref');
     if (tiny) out.small.push(label(e) + ' ' + Math.round(r.width) + 'x' + Math.round(r.height));
     const name = e.getAttribute('aria-label') || e.textContent.trim() || (e.id && document.querySelector('label[for="' + e.id + '"]')) || e.getAttribute('aria-labelledby');
     if (!name) out.unnamed.push(e.outerHTML.slice(0, 60));

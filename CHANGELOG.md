@@ -3,6 +3,29 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.25.0] - 2026-12-14
+### Changed
+- **Drugs is now two sections:**
+  - **Clinical protocols & calculators:** the 10 guideline-based dosing protocols (steroids, status epilepticus, osmotherapy, reversal, stroke, neuromuscular emergencies, sodium, prophylaxis) and the 3 calculators, which now also open on their own pages.
+  - **Drug monographs:** all 30 drugs, grouped by family (antiseizure, sedatives, osmotic agents, corticosteroids, haemostasis and reversal, thrombolytics, calcium-channel blockers and antihypertensives, immunotherapy, antimicrobials), with a family filter.
+- **Links both ways:** drug names in protocol text and tables link to their monographs. Each monograph links to its protocols, drugs in the same family, related scores and consent procedures. Each calculator links to its protocol and drugs.
+- **Drug pages redesigned** with one layout for all 30 drugs:
+  - A header card shows the class, other names, specialty tags, review status, a plain-language summary and at-a-glance route, onset and half-life.
+  - A bar of section shortcuts stays at the top while you scroll.
+  - Each section folds away: Indications, Dosing, Dose calculator, Pharmacology, Administration, Safety and organ adjustment, Interactions, Monitoring, Related, References.
+- **Indications cover every specialty, not only neurology:** grouped by area (for example cardiovascular, obstetrics, haematology, endocrine, psychiatry), each with a short qualifier such as "off-label", "second line" or a time window.
+- **Alerts are quiet:**
+  - Safety alerts (high-alert medicine, look-alike name, wrong route, boxed warning, pregnancy risk, dose-unit confusion) show as small indicators; tapping one opens the full alert, and Back closes it.
+  - In lists, a drug with alerts shows a small mark instead of a coloured tag.
+  - Calculator notices now show the same way.
+  - Remaining notes are flatter, and "Limitations" in the guide contents is no longer highlighted.
+
+### Fixed
+- Long drug names and headings wrap at large text sizes; wide tables no longer cause sideways scrolling at 200% text.
+
+### Review status
+- All drug content, including the new indications and alerts, is **pending pharmacist and clinician review**.
+
 ## [0.24.0] - 2026-12-14
 ### Added
 - **Drugs module (was "Medicines"):** 30 drug pages. 15 high-yield neuro drugs have full pages: mannitol, 3% hypertonic saline, levetiracetam, phenytoin, fosphenytoin, valproate, lacosamide (new), nimodipine, dexamethasone, tranexamic acid, alteplase, tenecteplase, midazolam, propofol and lorazepam.

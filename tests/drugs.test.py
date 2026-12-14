@@ -8,7 +8,7 @@ os.makedirs(SHOTS, exist_ok=True); PORT = 8793; U = f"http://localhost:{PORT}/in
 def check(n, c, info=""): results.append((n, bool(c))); print(("PASS " if c else "FAIL ") + n + (f"  [{info}]" if info and not c else ""))
 DATA = json.load(open(os.path.join(ROOT, "content", "drugs.json"), encoding="utf-8"))
 FULL = [d for d in DATA["drugs"] if d.get("moa")]
-SECTIONS = ["Clinical and dosing reference", "Weight-based helper", "Administration and compatibility", "Safety and organ adjustments", "Monitoring and pitfalls"]
+SECTIONS = ["ind", "dose", "pharm", "admin", "safety", "inter", "monitor", "related"]
 
 async def main():
     srv = subprocess.Popen([sys.executable, "-m", "http.server", str(PORT), "-d", ROOT], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL); time.sleep(1)
@@ -23,34 +23,56 @@ async def main():
             check("every full page has a review status and primary citations", all(d["status"] in ("pending_review", "verified") and d["cites"] for d in FULL))
             check("nothing is marked verified without a named reviewer", all(d["status"] != "verified" or d.get("reviewedBy") for d in DATA["drugs"] if "status" in d))
             # ---- list ----
-            await pg.goto(U + "#/drugs"); await pg.wait_for_selector('#page-body a[href^="#/drugs/d/"]')
-            n = await pg.locator('#page-body a[href^="#/drugs/d/"]').count()
-            check("Drugs A–Z lists every drug", n == len(DATA["drugs"]), f"{n} vs {len(DATA['drugs'])}")
-            check("high-alert drugs are tagged in the list", await pg.locator('a[href="#/drugs/d/midazolam"] .tag.is-alert').count() == 1)
+            await pg.goto(U + "#/drugs"); await pg.wait_for_selector(".hub-card")
+            check("hub offers the two sections", await pg.locator('.hub-card[href="#/drugs/protocols"]').count() == 1 and await pg.locator('.hub-card[href="#/drugs/monographs"]').count() == 1)
             check("app bar says Drugs", "Drugs" in await pg.locator(".appbar, header").first.inner_text())
+            await pg.goto(U + "#/drugs/monographs"); await pg.wait_for_selector('#page-body a[href^="#/drugs/d/"]')
+            n = await pg.locator('#page-body a[href^="#/drugs/d/"]').count()
+            check("monographs list every drug once", n == len(DATA["drugs"]), f"{n} vs {len(DATA['drugs'])}")
+            check("alerts show as a small mark in the list, not a coloured tag", await pg.locator('a[href="#/drugs/d/midazolam"] .alert-mark').count() == 1 and await pg.locator(".tag.is-alert").count() == 0)
+            await pg.click('[data-drug-filter="osmotic"]'); await pg.wait_for_timeout(100)
+            check("family filter narrows the list", await pg.locator('#mono-list a[href^="#/drugs/d/"]').count() == 2)
+            await pg.click('[data-drug-filter="all"]')
+            await pg.goto(U + "#/drugs/protocols"); await pg.wait_for_selector('#page-body a[href^="#/drugs/t/"]')
+            check("protocols list links protocols and calculators", await pg.locator('#page-body a[href^="#/drugs/t/"]').count() == len(DATA["topics"]) and await pg.locator('#page-body a[href^="#/drugs/c/"]').count() == 3)
+            check("protocols list links across to monographs", await pg.locator('#page-body a[href="#/drugs/monographs"]').count() == 1)
             # ---- search: by name, brand synonym and indication ----
             for q, want in [("mannitol", "mannitol"), ("keppra", "levetiracetam"), ("cerebyx", "fosphenytoin"), ("vasospasm", "nimodipine")]:
-                await pg.goto(U + "#/drugs"); await pg.fill("#page-body input[type=search], #drug-search", q); await pg.wait_for_timeout(250)
+                await pg.goto(U + "#/drugs"); await pg.fill("#drug-search", q); await pg.wait_for_timeout(250)
                 check(f"Drugs search '{q}' finds {want}", await pg.locator(f'a[href="#/drugs/d/{want}"]').count() >= 1)
             await pg.goto(U + "#/guide"); await pg.fill("#search", "tenecteplase"); await pg.wait_for_timeout(600)
             check("Guide search lists the drug page", await pg.locator('#results-meds a[href="#/drugs/d/tenecteplase"]').count() == 1)
             # ---- every full page ----
-            for d in FULL:
-                await pg.goto(U + "#/drugs/d/" + d["id"]); await pg.wait_for_selector(".drug-full")
-                heads = [h.strip() for h in await pg.locator(".drug-sec-h").all_inner_texts()]
-                ok = heads == SECTIONS
-                ok &= (await pg.locator(".drug-head .status-badge").count()) == 1
-                ok &= (await pg.locator(".drug-head .banner").count()) == (1 if d.get("alert") else 0)
-                ok &= (await pg.locator(".drug-refs").count()) == 1 and not await pg.locator(".drug-refs").evaluate("e => e.open === true || e.classList.contains('is-open')")
+            for d in DATA["drugs"]:
+                full = bool(d.get("moa"))
+                await pg.goto(U + "#/drugs/d/" + d["id"]); await pg.wait_for_selector(".mono-hero")
+                secs = [x.replace("sec-", "") for x in await pg.locator(".mono-sec").evaluate_all("es => es.map(e => e.id)")]
+                want = [x for x in SECTIONS if full or x != "admin"]
+                if d.get("calc"): want.insert(2, "calc")
+                ok = secs == want
+                ok &= (await pg.locator(".mono-hero .status-pill").count()) == 1
+                ok &= (await pg.locator(".mono-hero .alert-chip").count()) == len(d["alerts"])
+                ok &= (await pg.locator(".mono .banner").count()) == 0
+                ok &= (await pg.locator(".ind-group").count()) == len(d["indications"]) >= 1
+                ok &= (await pg.locator(".drug-refs").count()) == 1 and not await pg.locator(".drug-refs").evaluate("e => e.classList.contains('is-open')")
                 ok &= not await pg.evaluate("document.documentElement.scrollWidth > innerWidth + 1")
-                links = d["links"]["scores"] + d["links"]["consent"]
-                ok &= (await pg.locator('.drug-full a[href^="#/calculate/s/"], .drug-full a[href^="#/consent/p/"]').count()) == len(links)
-                check(f"{d['id']}: header, sections, banner, links, references, no overflow", ok, str(heads))
+                links = d.get("links", {}).get("scores", []) + d.get("links", {}).get("consent", [])
+                ok &= (await pg.locator('.mono a[href^="#/calculate/s/"], .mono a[href^="#/consent/p/"]').count()) == len(links)
+                ok &= (await pg.locator('.mono a[href^="#/drugs/t/"]').count()) >= len(d["topics"])
+                check(f"{d['id']}: hero, sections, alert indicators, indications, links, references, no overflow", ok, str(secs))
             # ---- banner wording ----
-            await pg.goto(U + "#/drugs/d/hypertonic-saline"); await pg.wait_for_selector(".drug-full")
-            check("High-Alert banner on concentrated saline", "High-alert" in await pg.locator(".drug-head .banner").inner_text())
-            await pg.goto(U + "#/drugs/d/nimodipine"); await pg.wait_for_selector(".drug-full")
-            check("nimodipine warns against IV use of capsule contents", "intravenously" in await pg.locator(".drug-head .banner").inner_text())
+            await pg.goto(U + "#/drugs/d/hypertonic-saline"); await pg.wait_for_selector(".mono-hero")
+            check("High-alert indicator on concentrated saline", "High-alert" in await pg.locator(".mono-hero .alert-chip").first.inner_text())
+            await pg.click(".mono-hero .alert-chip"); await pg.wait_for_timeout(200)
+            check("tapping the indicator opens the alert detail", await pg.evaluate("document.getElementById('alert-dialog').open") and "double-check" in await pg.locator("#alert-dialog").inner_text())
+            await pg.click("#alert-dialog [data-alert-close]"); await pg.wait_for_timeout(100)
+            check("the alert detail closes", not await pg.evaluate("document.getElementById('alert-dialog').open"))
+            await pg.click(".mono-hero .alert-chip"); await pg.wait_for_timeout(100)
+            check("Android back closes the alert first", await pg.evaluate("window.handleBack()") and not await pg.evaluate("document.getElementById('alert-dialog').open") and "hypertonic-saline" in await pg.evaluate("location.hash"))
+            await pg.goto(U + "#/drugs/d/nimodipine"); await pg.wait_for_selector(".mono-hero")
+            await pg.click(".mono-hero .alert-chip >> text=Wrong-route"); await pg.wait_for_timeout(200)
+            check("nimodipine wrong-route alert explains the IV danger", "intravenously" in await pg.locator("#alert-dialog").inner_text())
+            await pg.click("#alert-dialog [data-alert-close]")
             check("nimodipine shows that no weight-based dose applies", await pg.locator("#dose-kg").count() == 0)
             # ---- weight helper ----
             await pg.goto(U + "#/drugs/d/levetiracetam"); await pg.wait_for_selector("#dose-kg")
@@ -76,12 +98,25 @@ async def main():
             ap = await pg.locator('.dose-rule[data-rule="0"] .dose-res').inner_text()
             check("helper: alteplase 80 kg → 72 mg, bolus 7.2 mg, infusion 64.8 mg", all(x in ap for x in ["72 mg", "7.2 mg", "64.8 mg"]), ap)
             # ---- organ tables and references ----
-            await pg.goto(U + "#/drugs/d/levetiracetam"); await pg.wait_for_selector(".drug-full")
+            await pg.goto(U + "#/drugs/d/levetiracetam"); await pg.wait_for_selector(".mono-hero")
             check("kidney dosing table rows (CrCl bands)", await pg.locator(".drug-full dt:has-text('CrCl')").count() >= 3)
-            await pg.click(".drug-refs summary, .drug-refs .collapsible-head, .drug-refs button"); await pg.wait_for_timeout(300)
+            await pg.click(".drug-refs .cl-btn"); await pg.wait_for_timeout(300)
             check("references open on demand", await pg.locator(".drug-refs li").count() >= 3)
             # ---- cross-links work ----
-            await pg.goto(U + "#/drugs/d/nimodipine"); await pg.wait_for_selector(".drug-full")
+            await pg.goto(U + "#/drugs/d/levetiracetam"); await pg.wait_for_selector(".mono-hero")
+            ind = await pg.locator("#sec-ind .mono-label").all_inner_texts()
+            check("indications are grouped by specialty, not only neuro", len(ind) >= 2, str(ind))
+            await pg.click('[data-mono-jump="sec-safety"]'); await pg.wait_for_timeout(500)
+            check("jump bar opens and scrolls to a closed section", await pg.locator("#sec-safety .collapsible.is-open").count() == 1)
+            await pg.goto(U + "#/drugs/d/valproate"); await pg.wait_for_selector(".mono-hero")
+            check("monograph text links other drugs (valproate → phenytoin etc.)", await pg.locator('.mono a.xref[href^="#/drugs/d/"]').count() >= 1)
+            check("a monograph never links to itself", await pg.locator('.mono a.xref[href="#/drugs/d/valproate"]').count() == 0)
+            await pg.goto(U + "#/drugs/t/status"); await pg.wait_for_selector(".proto")
+            check("protocol tables link drug names to monographs", await pg.locator('.drug-table a.xref[href="#/drugs/d/lorazepam"]').count() == 1)
+            await pg.goto(U + "#/drugs/c/steroid"); await pg.wait_for_selector(".drug-tool")
+            await pg.select_option("#st-from", "dex"); await pg.fill("#st-dose", "4"); await pg.wait_for_timeout(100)
+            check("calculator page works on its own and links to its protocol", "21.3 mg" in await pg.inner_text(".drug-tool-out") and await pg.locator('a[href="#/drugs/t/steroids"]').count() == 1)
+            await pg.goto(U + "#/drugs/d/nimodipine"); await pg.wait_for_selector(".mono-hero")
             await pg.click('a[href="#/calculate/s/hunthess"]'); await pg.wait_for_timeout(600)
             check("cross-link opens the linked score", await pg.evaluate("location.hash") == "#/calculate/s/hunthess")
             # ---- phone tables (the reported breakage) ----

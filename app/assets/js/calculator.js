@@ -247,7 +247,7 @@
       '<button type="button" role="tab" data-act="calc-mode" data-value="one" aria-selected="' + !chartOn + '"' + (chartOn ? "" : ' class="is-on"') + ">One at a time</button>" +
       '<button type="button" role="tab" data-act="calc-mode" data-value="chart" aria-selected="' + chartOn + '"' + (chartOn ? ' class="is-on"' : "") + ">Both sides chart</button></div>" : "";
     el.innerHTML = modeSeg + (plan ? '<div class="calc-chart"' + (chartOn ? "" : " hidden") + "></div>" : "") + '<div class="detail-grid two calc"' + (chartOn ? " hidden" : "") + '><form class="calc-inputs" novalidate onsubmit="return false" aria-label="' + esc(score.abbreviation) + ' inputs">' +
-      (score.calculatorNotice ? '<div class="calc-notice">' + (score.calculatorNotice.tone === "warning" ? UI.WarningBanner : UI.InfoBanner)({ title: score.calculatorNotice.title, message: score.calculatorNotice.message }) + "</div>" : "") +
+      (score.calculatorNotice ? '<div class="calc-notice">' + UI.Notice(score.calculatorNotice) + "</div>" : "") +
       (global.Diagrams && Diagrams.has(score.id) ? '<div class="calc-diagram">' + UI.Collapsible({ key: "diagram", title: Diagrams.title(score.id), icon: "target", open: true, cls: "diagram-sec", body: Diagrams.html(score.id) }) + "</div>" : "") +
       '<div class="calc-progress" aria-live="polite"></div>' + grouped + '</form><div class="aside"><section id="result" aria-label="Result" tabindex="-1"></section></div></div>' +
       '<button type="button" class="result-bar" data-act="calc-jump" aria-label="Jump to result"></button>';
@@ -473,7 +473,7 @@
     var GI = I.forGuide(score), pres = I.presentation(score);
     var sec = function (t) { return GI.filter(function (x) { return x.type === t; })[0]; };
     var cards = function (t) { var x = sec(t); return x && x.items.length ? UI.InsightSection({ section: x, hideTitle: true }) : '<p class="lede">None listed.</p>'; };
-    var notice = score.calculatorNotice ? (score.calculatorNotice.tone === "warning" ? UI.WarningBanner : UI.InfoBanner)({ title: score.calculatorNotice.title, message: score.calculatorNotice.message }) : "";
+    var notice = score.calculatorNotice ? UI.Notice(score.calculatorNotice) : "";
     var noticeKey = score.calculatorNotice ? score.calculatorNotice.title.toLowerCase().slice(0, 30) : null;
     var majors = sec("limitation").items.filter(function (i) { return i.importance === "major" && !(noticeKey && i.text.toLowerCase().indexOf(noticeKey) === 0); });
     var allLims = sec("limitation").items.length;

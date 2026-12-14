@@ -42,6 +42,92 @@
   "tunkel": "Tunkel AR, Hartman BJ, Kaplan SL, et al. Practice guidelines for the management of bacterial meningitis (IDSA). Clin Infect Dis. 2004;39(9):1267-1284.",
   "chop_se": "Children's Hospital of Philadelphia. Status epilepticus clinical pathway (emergency and inpatient), accessed 2026."
  },
+ "families": [
+  {
+   "id": "antiseizure",
+   "title": "Antiseizure medicines",
+   "drugs": [
+    "levetiracetam",
+    "phenytoin",
+    "fosphenytoin",
+    "valproate",
+    "lacosamide",
+    "phenobarbital"
+   ]
+  },
+  {
+   "id": "sedation",
+   "title": "Benzodiazepines, sedatives and anaesthetics",
+   "drugs": [
+    "lorazepam",
+    "midazolam",
+    "diazepam",
+    "propofol",
+    "pentobarbital"
+   ]
+  },
+  {
+   "id": "osmotic",
+   "title": "Osmotic agents",
+   "drugs": [
+    "mannitol",
+    "hypertonic-saline"
+   ]
+  },
+  {
+   "id": "steroid",
+   "title": "Corticosteroids",
+   "drugs": [
+    "dexamethasone",
+    "methylprednisolone",
+    "hydrocortisone"
+   ]
+  },
+  {
+   "id": "haemostasis",
+   "title": "Haemostasis and anticoagulant reversal",
+   "drugs": [
+    "vitamin-k",
+    "pcc",
+    "idarucizumab",
+    "andexanet",
+    "protamine",
+    "desmopressin",
+    "tranexamic-acid"
+   ]
+  },
+  {
+   "id": "thrombolytic",
+   "title": "Thrombolytics",
+   "drugs": [
+    "alteplase",
+    "tenecteplase"
+   ]
+  },
+  {
+   "id": "vascular",
+   "title": "Calcium-channel blockers and antihypertensives",
+   "drugs": [
+    "nimodipine",
+    "labetalol",
+    "nicardipine"
+   ]
+  },
+  {
+   "id": "immuno",
+   "title": "Immunotherapy",
+   "drugs": [
+    "ivig"
+   ]
+  },
+  {
+   "id": "antimicrobial",
+   "title": "Antimicrobials",
+   "drugs": [
+    "cefazolin"
+   ]
+  }
+ ],
  "topics": [
   {
    "id": "steroids",
@@ -1077,7 +1163,37 @@
     ]
    ],
    "indications": [
-    "Acute ischaemic stroke within the licensed time window in eligible patients"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Acute ischaemic stroke",
+       "note": "within 4.5 h of onset in eligible patients"
+      }
+     ]
+    },
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Acute ST-elevation myocardial infarction",
+       "note": "when primary PCI is not available"
+      },
+      {
+       "text": "Massive pulmonary embolism with haemodynamic instability",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Occluded central venous access devices",
+       "note": "low-dose catheter clearance product"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -1119,10 +1235,6 @@
     "Neurovascular"
    ],
    "status": "pending_review",
-   "alert": {
-    "kind": "High-alert medicine · look-alike",
-    "text": "Thrombolytics are ISMP high-alert medicines. Activase (alteplase) and TNKase (tenecteplase) have been confused, and their doses differ. Confirm the drug, weight and dose with a second person."
-   },
    "moa": "A tissue plasminogen activator: converts fibrin-bound plasminogen to plasmin, dissolving the clot blocking the artery.",
    "adult": [
     [
@@ -1229,6 +1341,20 @@
     "ismp_high",
     "ismp_lasa",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Thrombolytics are ISMP high-alert medicines. Confirm the drug, the measured weight and the dose with a second person."
+    },
+    {
+     "type": "lasa",
+     "text": "Activase (alteplase) and TNKase (tenecteplase) have been confused; their doses differ. Alteplase is also sold as a low-dose catheter-clearance product (Cathflo): do not substitute."
+    }
+   ],
+   "family": "thrombolytic",
+   "terms": [
+    "alteplase"
    ]
   },
   {
@@ -1252,7 +1378,24 @@
     ]
    ],
    "indications": [
-    "Reversal of apixaban or rivaroxaban in life-threatening bleeding, including intracerebral haemorrhage"
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Life-threatening or uncontrolled bleeding on apixaban or rivaroxaban",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Intracerebral haemorrhage on a factor Xa inhibitor",
+       "note": "ANNEXA-I: better haemostasis, more thrombotic events"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -1290,6 +1433,16 @@
     "annexa_i",
     "frontera2016",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Thromboembolic events, ischaemic events, cardiac arrest and sudden death. Restart anticoagulation as soon as it is safe."
+    }
+   ],
+   "family": "haemostasis",
+   "terms": [
+    "andexanet"
    ]
   },
   {
@@ -1318,7 +1471,40 @@
     ]
    ],
    "indications": [
-    "Surgical prophylaxis for clean neurosurgical procedures, including spine and shunt surgery"
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Surgical prophylaxis: neurosurgery (craniotomy, spine, shunts)",
+       "note": null
+      },
+      {
+       "text": "Surgical prophylaxis: cardiac, orthopaedic, general and obstetric (caesarean) surgery",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Skin and soft tissue infections",
+       "note": null
+      },
+      {
+       "text": "Bone and joint infections",
+       "note": null
+      },
+      {
+       "text": "Meticillin-susceptible Staphylococcus aureus bacteraemia and endocarditis",
+       "note": null
+      },
+      {
+       "text": "Urinary tract infections",
+       "note": null
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -1356,6 +1542,11 @@
    "refs": [
     "bratzler",
     "pi"
+   ],
+   "alerts": [],
+   "family": "antimicrobial",
+   "terms": [
+    "cefazolin"
    ]
   },
   {
@@ -1384,8 +1575,59 @@
     ]
    ],
    "indications": [
-    "Antiplatelet-associated intracranial haemorrhage (may be considered)",
-    "Central diabetes insipidus (after pituitary surgery or brain injury)"
+    {
+     "area": "Endocrine",
+     "items": [
+      {
+       "text": "Central (cranial) diabetes insipidus",
+       "note": "including after pituitary surgery or brain injury"
+      }
+     ]
+    },
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Mild haemophilia A and type 1 von Willebrand disease",
+       "note": "bleeding or before procedures"
+      },
+      {
+       "text": "Uraemic platelet dysfunction",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Intracranial haemorrhage on antiplatelet drugs",
+       "note": "may be considered; weak evidence"
+      }
+     ]
+    },
+    {
+     "area": "Renal, fluids and metabolic",
+     "items": [
+      {
+       "text": "Primary nocturnal enuresis",
+       "note": "children"
+      },
+      {
+       "text": "Nocturia from nocturnal polyuria",
+       "note": "adults; hyponatraemia risk"
+      }
+     ]
+    },
+    {
+     "area": "Endocrine",
+     "items": [
+      {
+       "text": "Water deprivation test: telling cranial from nephrogenic diabetes insipidus",
+       "note": "diagnostic"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -1422,6 +1664,17 @@
    "refs": [
     "frontera2016",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Hyponatraemia, which can cause seizures, coma and death. Restrict fluids and check sodium."
+    }
+   ],
+   "family": "haemostasis",
+   "terms": [
+    "desmopressin",
+    "DDAVP"
    ]
   },
   {
@@ -1463,10 +1716,93 @@
     ]
    ],
    "indications": [
-    "Symptomatic vasogenic oedema from brain metastases or primary tumours",
-    "Adjunct in adult bacterial meningitis (pneumococcal), started with or before the first antibiotic dose",
-    "Malignant spinal cord compression",
-    "Prevention of postoperative nausea and vomiting"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Vasogenic oedema from brain metastases or primary brain tumours",
+       "note": null
+      },
+      {
+       "text": "Malignant spinal cord compression",
+       "note": null
+      },
+      {
+       "text": "Adjunct in bacterial meningitis",
+       "note": "started with or before the first antibiotic"
+      }
+     ]
+    },
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Prevention of chemotherapy-induced nausea and vomiting",
+       "note": null
+      },
+      {
+       "text": "Part of myeloma and lymphoma regimens",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Prevention of postoperative nausea and vomiting",
+       "note": null
+      },
+      {
+       "text": "Airway oedema before extubation",
+       "note": "selected patients"
+      }
+     ]
+    },
+    {
+     "area": "Respiratory",
+     "items": [
+      {
+       "text": "Croup in children",
+       "note": "single oral or IM dose"
+      },
+      {
+       "text": "COVID-19 needing oxygen",
+       "note": "RECOVERY trial"
+      }
+     ]
+    },
+    {
+     "area": "Obstetrics and gynaecology",
+     "items": [
+      {
+       "text": "Fetal lung maturation before preterm birth",
+       "note": "with betamethasone as alternative"
+      }
+     ]
+    },
+    {
+     "area": "Endocrine",
+     "items": [
+      {
+       "text": "Dexamethasone suppression test for Cushing's syndrome",
+       "note": "diagnostic"
+      },
+      {
+       "text": "Congenital adrenal hyperplasia",
+       "note": "selected adults"
+      }
+     ]
+    },
+    {
+     "area": "Immunology and rheumatology",
+     "items": [
+      {
+       "text": "Severe allergic and inflammatory conditions",
+       "note": null
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -1541,10 +1877,6 @@
     "Neurosurgery"
    ],
    "status": "pending_review",
-   "alert": {
-    "kind": "Look-alike / sound-alike",
-    "text": "dexAMETHasone can be confused with dexmedeTOMIDine (ISMP). Check the drug and the route."
-   },
    "moa": "A potent long-acting glucocorticoid. It reduces vasogenic oedema around tumours by tightening leaky capillaries; it does not help oedema from stroke or injury.",
    "adult": [
     [
@@ -1651,6 +1983,16 @@
     "dexcsdh",
     "ismp_lasa",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "lasa",
+     "text": "dexAMETHasone can be confused with dexmedeTOMIDine (ISMP). Check the drug and the route."
+    }
+   ],
+   "family": "steroid",
+   "terms": [
+    "dexamethasone"
    ]
   },
   {
@@ -1687,8 +2029,54 @@
     ]
    ],
    "indications": [
-    "Status epilepticus (IV or rectal)",
-    "Muscle spasm and spasticity (outside this reference)"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Status epilepticus",
+       "note": "IV or rectal; first line"
+      },
+      {
+       "text": "Seizure clusters",
+       "note": "rectal or intranasal rescue"
+      },
+      {
+       "text": "Muscle spasm and spasticity",
+       "note": "including tetanus"
+      }
+     ]
+    },
+    {
+     "area": "Psychiatry",
+     "items": [
+      {
+       "text": "Anxiety disorders",
+       "note": "short-term"
+      },
+      {
+       "text": "Alcohol withdrawal",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Critical care and anaesthesia",
+     "items": [
+      {
+       "text": "Premedication and sedation before procedures",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Obstetrics and gynaecology",
+     "items": [
+      {
+       "text": "Eclampsia",
+       "note": "only when magnesium sulfate is unavailable"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -1728,6 +2116,16 @@
     "aes2016",
     "ncs_se",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "With opioids: profound sedation, respiratory depression, coma and death. Monitor breathing."
+    }
+   ],
+   "family": "sedation",
+   "terms": [
+    "diazepam"
    ]
   },
   {
@@ -1756,8 +2154,23 @@
     ]
    ],
    "indications": [
-    "Established status epilepticus (second line)",
-    "Loading when IV phenytoin is unsuitable"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Established status epilepticus",
+       "note": "second line"
+      },
+      {
+       "text": "Loading or short-term replacement when oral phenytoin is not possible",
+       "note": null
+      },
+      {
+       "text": "Prevention and treatment of seizures during neurosurgery",
+       "note": null
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -1802,10 +2215,6 @@
     "Neurocritical care"
    ],
    "status": "pending_review",
-   "alert": {
-    "kind": "Look-alike / sound-alike and dosing units",
-    "text": "Cerebyx can be confused with Celebrex and Celexa (ISMP). Always prescribe and give in mg PE (phenytoin sodium equivalents): dose-unit errors have been fatal."
-   },
    "moa": "A water-soluble prodrug converted to phenytoin within about 15 minutes, with the same anticonvulsant action and less tissue injury.",
    "adult": [
     [
@@ -1906,6 +2315,24 @@
     "aes2016",
     "ismp_lasa",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "lasa",
+     "text": "Cerebyx (fosphenytoin) can be confused with Celebrex (celecoxib) and Celexa (citalopram)."
+    },
+    {
+     "type": "dose_unit",
+     "text": "Prescribe and give in mg PE (phenytoin sodium equivalents). Mix-ups between mg and mg PE have caused fatal overdoses."
+    },
+    {
+     "type": "boxed",
+     "text": "Cardiovascular risk with rapid infusion: hypotension and arrhythmias. Do not exceed 150 mg PE/min in adults; monitor ECG and blood pressure."
+    }
+   ],
+   "family": "antiseizure",
+   "terms": [
+    "fosphenytoin"
    ]
   },
   {
@@ -1942,9 +2369,72 @@
     ]
    ],
    "indications": [
-    "Adrenal crisis and adrenal insufficiency",
-    "Steroid cover after pituitary surgery or with suspected hypopituitarism",
-    "Stress dosing in patients on long-term steroids"
+    {
+     "area": "Endocrine",
+     "items": [
+      {
+       "text": "Adrenal crisis",
+       "note": null
+      },
+      {
+       "text": "Primary and secondary adrenal insufficiency (replacement)",
+       "note": null
+      },
+      {
+       "text": "Steroid cover after pituitary surgery or with suspected hypopituitarism",
+       "note": null
+      },
+      {
+       "text": "Stress dosing in patients on long-term steroids",
+       "note": "sick-day rules and surgery"
+      }
+     ]
+    },
+    {
+     "area": "Critical care and anaesthesia",
+     "items": [
+      {
+       "text": "Septic shock needing ongoing vasopressors",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Allergy and anaphylaxis",
+     "items": [
+      {
+       "text": "Anaphylaxis and severe allergic reactions",
+       "note": "adjunct after adrenaline"
+      }
+     ]
+    },
+    {
+     "area": "Respiratory",
+     "items": [
+      {
+       "text": "Acute severe asthma",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Gastroenterology",
+     "items": [
+      {
+       "text": "Acute severe ulcerative colitis and Crohn's flare",
+       "note": "IV or rectal"
+      }
+     ]
+    },
+    {
+     "area": "Dermatology",
+     "items": [
+      {
+       "text": "Inflammatory skin disease",
+       "note": "topical"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -1983,6 +2473,11 @@
     "bornstein",
     "liu2013",
     "pi"
+   ],
+   "alerts": [],
+   "family": "steroid",
+   "terms": [
+    "hydrocortisone"
    ]
   },
   {
@@ -2012,8 +2507,37 @@
     ]
    ],
    "indications": [
-    "Raised ICP and cerebral oedema",
-    "Severe symptomatic hyponatraemia (3%)"
+    {
+     "area": "Neurocritical care",
+     "items": [
+      {
+       "text": "Raised intracranial pressure and cerebral oedema",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Renal, fluids and metabolic",
+     "items": [
+      {
+       "text": "Severe symptomatic hyponatraemia",
+       "note": "3% NaCl bolus"
+      },
+      {
+       "text": "Hyponatraemia in SIADH or cerebral salt wasting",
+       "note": "slow infusion, with close monitoring"
+      }
+     ]
+    },
+    {
+     "area": "Respiratory",
+     "items": [
+      {
+       "text": "Bronchiolitis in infants and cystic fibrosis",
+       "note": "nebulised 3–7%"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -2069,10 +2593,6 @@
     "Neurotrauma"
    ],
    "status": "pending_review",
-   "alert": {
-    "kind": "High-alert medicine",
-    "text": "Concentrated sodium chloride (above 0.9%) is on the ISMP high-alert list. Store separately, label the concentration clearly, and double-check before giving."
-   },
    "moa": "Raises serum sodium and osmolality; sodium crosses the intact blood–brain barrier poorly, so water leaves the brain. It also expands blood volume, which helps when blood pressure is low.",
    "adult": [
     [
@@ -2185,6 +2705,18 @@
     "hypona",
     "kochanek",
     "ismp_high"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Concentrated sodium chloride (above 0.9%) is an ISMP high-alert medicine. Store it separately, label the concentration clearly, and double-check the strength (3%, 7.5%, 20%, 23.4%) before giving."
+    }
+   ],
+   "family": "osmotic",
+   "terms": [
+    "hypertonic saline",
+    "3% NaCl",
+    "3% saline"
    ]
   },
   {
@@ -2212,7 +2744,37 @@
     ]
    ],
    "indications": [
-    "Reversal of dabigatran for life-threatening bleeding or urgent surgery"
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Life-threatening or uncontrolled bleeding on dabigatran",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Emergency surgery or urgent procedures on dabigatran",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Intracranial haemorrhage on dabigatran",
+       "note": null
+      },
+      {
+       "text": "Before thrombolysis in stroke patients on dabigatran",
+       "note": "selected centres; off-label"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -2241,6 +2803,11 @@
     "reverse_ad",
     "frontera2016",
     "pi"
+   ],
+   "alerts": [],
+   "family": "haemostasis",
+   "terms": [
+    "idarucizumab"
    ]
   },
   {
@@ -2268,9 +2835,53 @@
     ]
    ],
    "indications": [
-    "Guillain–Barré syndrome",
-    "Myasthenic crisis or exacerbation",
-    "CIDP and other immune neuropathies (outside this reference)"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Guillain–Barré syndrome",
+       "note": "within 2 weeks of onset"
+      },
+      {
+       "text": "Myasthenic crisis or severe exacerbation",
+       "note": null
+      },
+      {
+       "text": "Chronic inflammatory demyelinating polyneuropathy",
+       "note": null
+      },
+      {
+       "text": "Multifocal motor neuropathy",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Immunology and rheumatology",
+     "items": [
+      {
+       "text": "Primary immunodeficiency",
+       "note": "replacement"
+      },
+      {
+       "text": "Kawasaki disease",
+       "note": "with aspirin"
+      },
+      {
+       "text": "Dermatomyositis",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Immune thrombocytopenia",
+       "note": "rapid platelet rise before surgery or in bleeding"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -2317,6 +2928,17 @@
     "ean_gbs",
     "mg_consensus",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Thrombosis, and kidney dysfunction or failure (higher with sucrose-containing products). Hydrate, give at the slowest practical rate and check kidney function."
+    }
+   ],
+   "family": "immuno",
+   "terms": [
+    "IVIg",
+    "intravenous immunoglobulin"
    ]
   },
   {
@@ -2348,7 +2970,41 @@
     ]
    ],
    "indications": [
-    "Acute blood pressure lowering in intracerebral haemorrhage and before or after thrombolysis"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Blood pressure lowering in intracerebral haemorrhage",
+       "note": null
+      },
+      {
+       "text": "Blood pressure control before, during and after thrombolysis",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Hypertensive emergency",
+       "note": "IV"
+      },
+      {
+       "text": "Chronic hypertension",
+       "note": "oral"
+      }
+     ]
+    },
+    {
+     "area": "Obstetrics and gynaecology",
+     "items": [
+      {
+       "text": "Hypertension in pregnancy and pre-eclampsia",
+       "note": "first line"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -2386,6 +3042,16 @@
     "aha_ich",
     "aha_ais2019",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "IV adrenergic antagonists such as labetalol are ISMP high-alert medicines."
+    }
+   ],
+   "family": "vascular",
+   "terms": [
+    "labetalol"
    ]
   },
   {
@@ -2421,9 +3087,32 @@
     ]
    ],
    "indications": [
-    "Focal epilepsy (monotherapy or add-on)",
-    "Primary generalised tonic–clonic seizures (add-on)",
-    "Established or refractory status epilepticus (off-label, second or third line)"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Focal epilepsy",
+       "note": "monotherapy or add-on"
+      },
+      {
+       "text": "Primary generalised tonic–clonic seizures",
+       "note": "add-on"
+      },
+      {
+       "text": "Established or refractory status epilepticus",
+       "note": "off-label; second or third line"
+      }
+     ]
+    },
+    {
+     "area": "Paediatrics and neonatology",
+     "items": [
+      {
+       "text": "Focal seizures from 4 years (or younger in some labels)",
+       "note": null
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -2472,7 +3161,6 @@
     "Neurocritical care"
    ],
    "status": "pending_review",
-   "alert": null,
    "moa": "Enhances slow inactivation of sodium channels, calming hyperexcitable neurons. Few drug interactions.",
    "adult": [
     [
@@ -2578,6 +3266,11 @@
    "cites": [
     "ncs_se",
     "pi"
+   ],
+   "alerts": [],
+   "family": "antiseizure",
+   "terms": [
+    "lacosamide"
    ]
   },
   {
@@ -2619,9 +3312,40 @@
     ]
    ],
    "indications": [
-    "Focal and generalised epilepsy",
-    "Established status epilepticus (second line)",
-    "Seizure prophylaxis after brain injury or surgery (off-label; evidence weaker than for phenytoin in TBI)"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Focal epilepsy",
+       "note": "monotherapy or add-on"
+      },
+      {
+       "text": "Myoclonic seizures in juvenile myoclonic epilepsy",
+       "note": "add-on"
+      },
+      {
+       "text": "Primary generalised tonic–clonic seizures",
+       "note": "add-on"
+      },
+      {
+       "text": "Established status epilepticus",
+       "note": "second line"
+      },
+      {
+       "text": "Seizure prophylaxis after brain injury or craniotomy",
+       "note": "off-label; weaker evidence than phenytoin in TBI"
+      }
+     ]
+    },
+    {
+     "area": "Paediatrics and neonatology",
+     "items": [
+      {
+       "text": "Focal seizures from 1 month of age",
+       "note": null
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -2686,10 +3410,6 @@
     "Neuro-oncology"
    ],
    "status": "pending_review",
-   "alert": {
-    "kind": "Look-alike / sound-alike",
-    "text": "levETIRAcetam can be confused with levOCARNitine and levoFLOXacin (ISMP). Use Tall Man lettering and check the indication."
-   },
    "moa": "Binds synaptic vesicle protein 2A (SV2A) and reduces abnormal neurotransmitter release. Works for focal and generalised seizures.",
    "adult": [
     [
@@ -2826,6 +3546,16 @@
     "aes2016",
     "ismp_lasa",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "lasa",
+     "text": "levETIRAcetam can be confused with levOCARNitine and levoFLOXacin (ISMP). Use Tall Man lettering and check the indication."
+    }
+   ],
+   "family": "antiseizure",
+   "terms": [
+    "levetiracetam"
    ]
   },
   {
@@ -2862,8 +3592,54 @@
     ]
    ],
    "indications": [
-    "First-line treatment of status epilepticus",
-    "Acute agitation and alcohol withdrawal (outside this reference)"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Status epilepticus",
+       "note": "first line, IV"
+      }
+     ]
+    },
+    {
+     "area": "Psychiatry",
+     "items": [
+      {
+       "text": "Acute agitation",
+       "note": null
+      },
+      {
+       "text": "Short-term treatment of anxiety",
+       "note": null
+      },
+      {
+       "text": "Catatonia",
+       "note": "first line"
+      }
+     ]
+    },
+    {
+     "area": "Critical care and anaesthesia",
+     "items": [
+      {
+       "text": "Premedication and sedation before procedures",
+       "note": null
+      },
+      {
+       "text": "Alcohol withdrawal",
+       "note": "useful in liver impairment"
+      }
+     ]
+    },
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Anticipatory and breakthrough nausea with chemotherapy",
+       "note": "adjunct"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -2912,7 +3688,6 @@
     "Neurocritical care"
    ],
    "status": "pending_review",
-   "alert": null,
    "moa": "Enhances GABA-A receptor activity. Stays in the brain longer than diazepam, so its anticonvulsant effect lasts hours.",
    "adult": [
     [
@@ -3006,6 +3781,20 @@
     "aes2016",
     "ncs_se",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "IV sedation agents including lorazepam are ISMP high-alert medicines."
+    },
+    {
+     "type": "boxed",
+     "text": "With opioids: profound sedation, respiratory depression, coma and death. Monitor breathing."
+    }
+   ],
+   "family": "sedation",
+   "terms": [
+    "lorazepam"
    ]
   },
   {
@@ -3043,8 +3832,55 @@
     ]
    ],
    "indications": [
-    "Raised ICP and cerebral oedema",
-    "Signs of herniation before definitive treatment"
+    {
+     "area": "Neurocritical care",
+     "items": [
+      {
+       "text": "Raised intracranial pressure and cerebral oedema",
+       "note": null
+      },
+      {
+       "text": "Signs of herniation before definitive treatment",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Brain relaxation during neurosurgery",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Ophthalmology",
+     "items": [
+      {
+       "text": "Acute angle-closure glaucoma and raised intraocular pressure",
+       "note": "short-term"
+      }
+     ]
+    },
+    {
+     "area": "Renal, fluids and metabolic",
+     "items": [
+      {
+       "text": "Promoting diuresis in selected poisonings and rhabdomyolysis",
+       "note": "historical; limited evidence"
+      }
+     ]
+    },
+    {
+     "area": "Respiratory",
+     "items": [
+      {
+       "text": "Bronchial challenge testing and cystic fibrosis",
+       "note": "inhaled powder"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -3093,7 +3929,6 @@
     "Neurotrauma"
    ],
    "status": "pending_review",
-   "alert": null,
    "moa": "Raises plasma osmolality so water moves out of brain tissue where the blood–brain barrier is intact. It also thins the blood straight away, improving flow and lowering ICP before the diuresis starts.",
    "adult": [
     [
@@ -3207,6 +4042,11 @@
     "cook2020",
     "kochanek",
     "pi"
+   ],
+   "alerts": [],
+   "family": "osmotic",
+   "terms": [
+    "mannitol"
    ]
   },
   {
@@ -3243,9 +4083,58 @@
     ]
    ],
    "indications": [
-    "Multiple sclerosis relapse",
-    "Acute spinal cord injury (selected patients, within 8 h; guideline option, not standard everywhere)",
-    "Autoimmune and inflammatory neurological disease"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Multiple sclerosis relapse",
+       "note": "high-dose pulse"
+      },
+      {
+       "text": "Optic neuritis",
+       "note": "speeds recovery"
+      },
+      {
+       "text": "Autoimmune encephalitis, CNS vasculitis and other inflammatory CNS disease",
+       "note": "pulse therapy"
+      },
+      {
+       "text": "Acute spinal cord injury",
+       "note": "selected patients within 8 h; not standard everywhere"
+      }
+     ]
+    },
+    {
+     "area": "Immunology and rheumatology",
+     "items": [
+      {
+       "text": "Flares of lupus, vasculitis and inflammatory arthritis",
+       "note": "pulse therapy"
+      },
+      {
+       "text": "Solid organ transplant rejection",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Respiratory",
+     "items": [
+      {
+       "text": "Acute asthma and COPD exacerbation",
+       "note": "when oral steroids cannot be taken"
+      }
+     ]
+    },
+    {
+     "area": "Allergy and anaphylaxis",
+     "items": [
+      {
+       "text": "Anaphylaxis",
+       "note": "adjunct after adrenaline; benefit uncertain"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -3294,6 +4183,11 @@
     "nice_ms",
     "liu2013",
     "pi"
+   ],
+   "alerts": [],
+   "family": "steroid",
+   "terms": [
+    "methylprednisolone"
    ]
   },
   {
@@ -3326,9 +4220,45 @@
     ]
    ],
    "indications": [
-    "Status epilepticus when there is no IV access (IM)",
-    "Refractory status epilepticus (infusion)",
-    "Procedural and ICU sedation"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Status epilepticus without IV access",
+       "note": "IM, intranasal or buccal"
+      },
+      {
+       "text": "Refractory status epilepticus",
+       "note": "infusion"
+      }
+     ]
+    },
+    {
+     "area": "Critical care and anaesthesia",
+     "items": [
+      {
+       "text": "Procedural sedation",
+       "note": null
+      },
+      {
+       "text": "ICU sedation",
+       "note": "infusion"
+      },
+      {
+       "text": "Premedication and induction of anaesthesia",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Palliative care: terminal agitation and palliative sedation",
+       "note": "subcutaneous"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -3381,10 +4311,6 @@
     "Neurocritical care"
    ],
    "status": "pending_review",
-   "alert": {
-    "kind": "High-alert medicine",
-    "text": "IV moderate sedation agents such as midazolam are ISMP high-alert medicines. Vials come in 1 mg/mL and 5 mg/mL: check the strength before drawing up."
-   },
    "moa": "Enhances GABA-A receptor activity. Water-soluble in the vial and fat-soluble in the body, so it is absorbed well by injection into muscle or through the nose and cheek.",
    "adult": [
     [
@@ -3511,6 +4437,20 @@
     "chop_se",
     "ismp_high",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "IV sedation agents such as midazolam are ISMP high-alert medicines. Vials come as 1 mg/mL and 5 mg/mL: check the strength before drawing up."
+    },
+    {
+     "type": "boxed",
+     "text": "Respiratory depression and arrest, especially with opioids or in older patients. Give only where breathing can be monitored and supported."
+    }
+   ],
+   "family": "sedation",
+   "terms": [
+    "midazolam"
    ]
   },
   {
@@ -3538,7 +4478,41 @@
     ]
    ],
    "indications": [
-    "Acute blood pressure lowering in intracerebral haemorrhage and around thrombolysis"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Blood pressure lowering in intracerebral haemorrhage and around thrombolysis",
+       "note": null
+      },
+      {
+       "text": "Blood pressure control after aneurysm securing",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Hypertensive emergency",
+       "note": "IV infusion"
+      },
+      {
+       "text": "Chronic stable angina and hypertension",
+       "note": "oral"
+      }
+     ]
+    },
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Perioperative hypertension",
+       "note": null
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -3572,6 +4546,16 @@
     "aha_ich",
     "aha_ais2019",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "lasa",
+     "text": "niCARdipine can be confused with NIFEdipine and niMODipine (ISMP)."
+    }
+   ],
+   "family": "vascular",
+   "terms": [
+    "nicardipine"
    ]
   },
   {
@@ -3603,7 +4587,15 @@
     ]
    ],
    "indications": [
-    "Prevention of delayed cerebral ischaemia after aneurysmal subarachnoid haemorrhage"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Prevention of delayed cerebral ischaemia after aneurysmal subarachnoid haemorrhage",
+       "note": "21 days"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -3652,10 +4644,6 @@
     "Neurocritical care"
    ],
    "status": "pending_review",
-   "alert": {
-    "kind": "Never give the capsule contents IV · look-alike",
-    "text": "Injecting the liquid from nimodipine capsules intravenously has caused cardiac arrest and death. Use oral syringes only. niMODipine can be confused with NIFEdipine and niCARdipine (ISMP)."
-   },
    "moa": "Blocks L-type calcium channels, with relative selectivity for brain vessels. Improves outcome after aneurysmal SAH, probably through neuroprotection rather than by reversing vasospasm.",
    "adult": [
     [
@@ -3740,6 +4728,20 @@
     "aha_sah",
     "ismp_lasa",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "route",
+     "text": "Never give nimodipine capsule contents intravenously: this has caused cardiac arrest and death. Use oral (enteral) syringes only."
+    },
+    {
+     "type": "lasa",
+     "text": "niMODipine can be confused with NIFEdipine and niCARdipine (ISMP)."
+    }
+   ],
+   "family": "vascular",
+   "terms": [
+    "nimodipine"
    ]
   },
   {
@@ -3763,8 +4765,28 @@
     ]
    ],
    "indications": [
-    "Refractory or super-refractory status epilepticus",
-    "Refractory intracranial hypertension (high-dose barbiturate therapy)"
+    {
+     "area": "Neurocritical care",
+     "items": [
+      {
+       "text": "Refractory and super-refractory status epilepticus",
+       "note": "anaesthetic infusion"
+      },
+      {
+       "text": "Refractory intracranial hypertension",
+       "note": "high-dose barbiturate therapy"
+      }
+     ]
+    },
+    {
+     "area": "Critical care and anaesthesia",
+     "items": [
+      {
+       "text": "Sedation for procedures in children",
+       "note": "selected centres"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -3799,6 +4821,16 @@
     "ncs_se",
     "btf4",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Anaesthetic-dose barbiturates need continuous monitoring and airway control; hypotension is common."
+    }
+   ],
+   "family": "sedation",
+   "terms": [
+    "pentobarbital"
    ]
   },
   {
@@ -3826,8 +4858,37 @@
     ]
    ],
    "indications": [
-    "Status epilepticus when first-line options are unavailable or as a second-line agent",
-    "Neonatal seizures (outside this reference)"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Established status epilepticus",
+       "note": "second line, or when other options are unavailable"
+      },
+      {
+       "text": "Generalised and focal epilepsy",
+       "note": "where cost and access matter"
+      }
+     ]
+    },
+    {
+     "area": "Paediatrics and neonatology",
+     "items": [
+      {
+       "text": "Neonatal seizures",
+       "note": "first line in many guidelines"
+      }
+     ]
+    },
+    {
+     "area": "Psychiatry",
+     "items": [
+      {
+       "text": "Alcohol withdrawal",
+       "note": "selected protocols"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -3862,6 +4923,11 @@
     "aes2016",
     "ncs_se",
     "pi"
+   ],
+   "alerts": [],
+   "family": "antiseizure",
+   "terms": [
+    "phenobarbital"
    ]
   },
   {
@@ -3900,9 +4966,45 @@
     ]
    ],
    "indications": [
-    "Established status epilepticus (second line)",
-    "Prevention of early post-traumatic seizures after severe TBI (7 days)",
-    "Focal and generalised tonic–clonic epilepsy"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Established status epilepticus",
+       "note": "second line"
+      },
+      {
+       "text": "Prevention of early post-traumatic seizures after severe TBI",
+       "note": "7 days"
+      },
+      {
+       "text": "Focal and generalised tonic–clonic epilepsy",
+       "note": null
+      },
+      {
+       "text": "Seizure prophylaxis around neurosurgery",
+       "note": "off-label"
+      }
+     ]
+    },
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Digoxin-induced ventricular arrhythmias",
+       "note": "historical; rarely used"
+      }
+     ]
+    },
+    {
+     "area": "Pain",
+     "items": [
+      {
+       "text": "Trigeminal neuralgia",
+       "note": "second line, when carbamazepine is unsuitable"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -3969,7 +5071,6 @@
     "Neurocritical care"
    ],
    "status": "pending_review",
-   "alert": null,
    "moa": "Blocks voltage-gated sodium channels in a use-dependent way, stopping rapid repetitive firing. Has non-linear kinetics, so small dose changes can cause large level changes.",
    "adult": [
     [
@@ -4087,6 +5188,16 @@
     "anderson1997",
     "phenytoin_tdm",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Cardiovascular risk with rapid IV infusion: hypotension and arrhythmias. Do not exceed 50 mg/min in adults (1–3 mg/kg/min or 50 mg/min in children); monitor ECG and blood pressure."
+    }
+   ],
+   "family": "antiseizure",
+   "terms": [
+    "phenytoin"
    ]
   },
   {
@@ -4119,9 +5230,36 @@
     ]
    ],
    "indications": [
-    "Refractory status epilepticus",
-    "Sedation in neurocritical care and for ICP control",
-    "Induction and maintenance of anaesthesia"
+    {
+     "area": "Critical care and anaesthesia",
+     "items": [
+      {
+       "text": "Induction and maintenance of general anaesthesia",
+       "note": null
+      },
+      {
+       "text": "Procedural sedation",
+       "note": null
+      },
+      {
+       "text": "ICU sedation of ventilated adults",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurocritical care",
+     "items": [
+      {
+       "text": "Refractory status epilepticus",
+       "note": "infusion"
+      },
+      {
+       "text": "Sedation for ICP control",
+       "note": null
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -4167,10 +5305,6 @@
     "Epilepsy"
    ],
    "status": "pending_review",
-   "alert": {
-    "kind": "High-alert medicine",
-    "text": "IV anaesthetic agents such as propofol are ISMP high-alert medicines. Give only where the airway and ventilation can be managed."
-   },
    "moa": "Enhances GABA-A receptor activity; lowers cerebral metabolism, blood flow and ICP. Stops seizures at anaesthetic doses.",
    "adult": [
     [
@@ -4286,6 +5420,16 @@
     "ncs_se",
     "ismp_high",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "IV anaesthetic agents such as propofol are ISMP high-alert medicines. Give only where the airway and ventilation can be managed."
+    }
+   ],
+   "family": "sedation",
+   "terms": [
+    "propofol"
    ]
   },
   {
@@ -4309,7 +5453,37 @@
     ]
    ],
    "indications": [
-    "Reversal of unfractionated heparin; partial reversal of enoxaparin and other LMWH"
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Reversal of unfractionated heparin",
+       "note": "full reversal"
+      },
+      {
+       "text": "Partial reversal of low-molecular-weight heparin",
+       "note": "about 60% of anti-Xa effect"
+      }
+     ]
+    },
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Reversal of heparin after cardiopulmonary bypass or vascular surgery",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Intracranial haemorrhage on heparin or LMWH",
+       "note": null
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -4346,6 +5520,16 @@
    "refs": [
     "frontera2016",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Severe hypotension, cardiovascular collapse, pulmonary oedema and pulmonary hypertension. Give slowly; higher risk with fish allergy, prior protamine or protamine insulin, and vasectomy."
+    }
+   ],
+   "family": "haemostasis",
+   "terms": [
+    "protamine"
    ]
   },
   {
@@ -4369,8 +5553,41 @@
     ]
    ],
    "indications": [
-    "Urgent reversal of vitamin K antagonists in intracranial haemorrhage",
-    "Factor Xa inhibitor or direct thrombin inhibitor bleeding when a specific reversal agent is unavailable"
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Urgent reversal of warfarin and other vitamin K antagonists in major bleeding",
+       "note": "with IV vitamin K"
+      },
+      {
+       "text": "Bleeding on a factor Xa inhibitor when andexanet is unavailable",
+       "note": "off-label"
+      },
+      {
+       "text": "Congenital deficiency of factors II, IX or X",
+       "note": "where specific concentrates are unavailable"
+      }
+     ]
+    },
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Urgent surgery in patients on vitamin K antagonists",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Intracranial haemorrhage on a vitamin K antagonist",
+       "note": "preferred over plasma"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -4416,6 +5633,18 @@
    "refs": [
     "frontera2016",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Arterial and venous thromboembolic complications. Weigh the bleeding risk against the thrombotic risk."
+    }
+   ],
+   "family": "haemostasis",
+   "terms": [
+    "prothrombin complex concentrate",
+    "PCC",
+    "4F-PCC"
    ]
   },
   {
@@ -4452,9 +5681,36 @@
     ]
    ],
    "indications": [
-    "Established status epilepticus (second line)",
-    "Generalised and focal epilepsy",
-    "Migraine prophylaxis and bipolar disorder (outside this reference)"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Generalised epilepsy, including absence and myoclonic seizures",
+       "note": null
+      },
+      {
+       "text": "Focal epilepsy",
+       "note": null
+      },
+      {
+       "text": "Established status epilepticus",
+       "note": "second line"
+      },
+      {
+       "text": "Migraine prophylaxis",
+       "note": "avoid in women who could become pregnant"
+      }
+     ]
+    },
+    {
+     "area": "Psychiatry",
+     "items": [
+      {
+       "text": "Acute mania and maintenance in bipolar disorder",
+       "note": null
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -4502,7 +5758,6 @@
     "pi"
    ],
    "synonyms": [
-    "Sodium valproate",
     "Valproic acid",
     "Depacon",
     "Epilim",
@@ -4513,10 +5768,6 @@
     "Neurocritical care"
    ],
    "status": "pending_review",
-   "alert": {
-    "kind": "Teratogen",
-    "text": "Valproate causes birth defects and developmental disorders. A pregnancy prevention programme applies to girls and women who could become pregnant."
-   },
    "moa": "Several actions: blocks sodium and T-type calcium channels and raises brain GABA. Broad spectrum, including generalised, absence and myoclonic seizures.",
    "adult": [
     [
@@ -4614,6 +5865,21 @@
     "aes2016",
     "valproate_reg",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "pregnancy",
+     "text": "Valproate causes birth defects and developmental disorders. A pregnancy prevention programme applies to girls and women who could become pregnant."
+    },
+    {
+     "type": "boxed",
+     "text": "Hepatotoxicity (highest risk under 2 years and with mitochondrial disease, such as POLG mutations) and pancreatitis."
+    }
+   ],
+   "family": "antiseizure",
+   "terms": [
+    "valproate",
+    "valproic acid"
    ]
   },
   {
@@ -4637,7 +5903,24 @@
     ]
    ],
    "indications": [
-    "Acute ischaemic stroke in eligible patients"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Acute ischaemic stroke",
+       "note": "0.25 mg/kg; guideline-supported alternative to alteplase"
+      }
+     ]
+    },
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Acute ST-elevation myocardial infarction",
+       "note": "weight-band dosing up to 50 mg"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -4676,10 +5959,6 @@
     "Neurovascular"
    ],
    "status": "pending_review",
-   "alert": {
-    "kind": "High-alert medicine · look-alike",
-    "text": "Thrombolytics are ISMP high-alert medicines; TNKase and Activase have been confused. The stroke dose (0.25 mg/kg, max 25 mg) is lower than the heart-attack dose."
-   },
    "moa": "A modified tissue plasminogen activator with greater fibrin specificity and a longer half-life, so it can be given as one bolus.",
    "adult": [
     [
@@ -4769,6 +6048,20 @@
     "ismp_high",
     "ismp_lasa",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Thrombolytics are ISMP high-alert medicines. Confirm the drug, weight and dose with a second person."
+    },
+    {
+     "type": "lasa",
+     "text": "TNKase and Activase have been confused. The stroke dose (0.25 mg/kg, maximum 25 mg) is lower than the heart-attack dose."
+    }
+   ],
+   "family": "thrombolytic",
+   "terms": [
+    "tenecteplase"
    ]
   },
   {
@@ -4792,8 +6085,63 @@
     ]
    ],
    "indications": [
-    "Traumatic brain injury within 3 hours of injury (CRASH-3)",
-    "Surgical blood loss reduction (outside this reference)"
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Traumatic brain injury within 3 h of injury",
+       "note": "CRASH-3: mild to moderate TBI"
+      }
+     ]
+    },
+    {
+     "area": "Emergency medicine",
+     "items": [
+      {
+       "text": "Major trauma with significant haemorrhage within 3 h",
+       "note": "CRASH-2"
+      }
+     ]
+    },
+    {
+     "area": "Obstetrics and gynaecology",
+     "items": [
+      {
+       "text": "Postpartum haemorrhage within 3 h of birth",
+       "note": "WOMAN trial"
+      },
+      {
+       "text": "Heavy menstrual bleeding",
+       "note": "oral"
+      }
+     ]
+    },
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Reducing blood loss in orthopaedic, cardiac and spine surgery",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Bleeding in haemophilia and von Willebrand disease, including dental extraction",
+       "note": null
+      },
+      {
+       "text": "Hereditary angioedema prophylaxis",
+       "note": "second line"
+      },
+      {
+       "text": "Epistaxis",
+       "note": "topical; off-label"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -4835,10 +6183,6 @@
     "Neurocritical care"
    ],
    "status": "pending_review",
-   "alert": {
-    "kind": "Wrong-route danger",
-    "text": "Tranexamic acid given intrathecally by mistake (vial mix-ups with spinal anaesthetics) causes seizures, arrhythmia and death. IV use only; store away from neuraxial drugs (ISMP)."
-   },
    "moa": "Blocks the lysine-binding sites on plasminogen, preventing clot breakdown.",
    "adult": [
     [
@@ -4918,6 +6262,17 @@
     "ultra",
     "ismp_txa",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "route",
+     "text": "Tranexamic acid given intrathecally by mistake (vial mix-ups with spinal anaesthetics) causes seizures, arrhythmia and death. IV or oral only; store away from neuraxial drugs (ISMP)."
+    }
+   ],
+   "family": "haemostasis",
+   "terms": [
+    "tranexamic acid",
+    "TXA"
    ]
   },
   {
@@ -4945,7 +6300,37 @@
     ]
    ],
    "indications": [
-    "Reversal of warfarin and other vitamin K antagonists (with PCC in bleeding)"
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Reversal of warfarin and other vitamin K antagonists",
+       "note": "oral for high INR without bleeding; IV for bleeding"
+      },
+      {
+       "text": "Vitamin K deficiency coagulopathy",
+       "note": "malabsorption, cholestasis, malnutrition, antibiotics"
+      }
+     ]
+    },
+    {
+     "area": "Paediatrics and neonatology",
+     "items": [
+      {
+       "text": "Prevention of vitamin K deficiency bleeding in newborns",
+       "note": "single IM dose at birth"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Intracranial haemorrhage on a vitamin K antagonist",
+       "note": "with PCC"
+      }
+     ]
+    }
    ],
    "dosing": [
     [
@@ -4971,6 +6356,17 @@
    "refs": [
     "frontera2016",
     "pi"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Severe, sometimes fatal reactions, including anaphylaxis, with IV use. Give IV slowly and only when another route is not suitable."
+    }
+   ],
+   "family": "haemostasis",
+   "terms": [
+    "vitamin K",
+    "phytomenadione"
    ]
   }
  ]

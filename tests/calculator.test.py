@@ -222,7 +222,7 @@ async def main():
             # Guide semantic cards
             for sid in ["gcs", "nihss", "mrs", "sins"]:
                 await pg.goto(U + f"#/guide/s/{sid}"); await pg.wait_for_selector("#g-sources")
-                kw = await pg.locator("#g-overview [data-block=key-warnings] .banner, #g-overview [data-block=key-warnings] .insight-card").count()
+                kw = await pg.locator("#g-overview [data-block=key-warnings] .alert-chip, #g-overview [data-block=key-warnings] .insight-card").count()
                 major = await pg.locator("#g-limitations .insight-card.is-major").count()
                 conf = await pg.locator("#g-confounders .insight-card[data-type=confounder] b").count()
                 bnd = await pg.locator("#g-boundaries .insight-card[data-type=boundary]").count()

@@ -194,8 +194,10 @@ async def main():
             # ---- v0.23: medication reference ----
             await pg.goto(U + "#/guide"); await pg.wait_for_selector("#reference")
             check("Guide shows the medication reference card", await pg.locator('#reference a[href="#/drugs"]').count() == 1)
-            await pg.goto(U + "#/drugs"); await pg.wait_for_selector(".drug-reviewed")
-            check("reference opens with a one-line note (no banner) and 10 topics", await pg.locator("#page-body .drug-note").count() == 1 and await pg.locator("#page-body .banner").count() == 0 and await pg.locator('#page-body a[href^="#/drugs/t/"]').count() == 10)
+            await pg.goto(U + "#/drugs"); await pg.wait_for_selector(".hub-card")
+            check("Drugs hub: two sections, one quiet note, no banner", await pg.locator(".hub-card").count() == 2 and await pg.locator("#page-body .drug-note").count() == 1 and await pg.locator("#page-body .banner").count() == 0)
+            await pg.goto(U + "#/drugs/protocols"); await pg.wait_for_selector('#page-body a[href^="#/drugs/t/"]')
+            check("protocols list: 10 protocols and 3 calculators", await pg.locator('#page-body a[href^="#/drugs/t/"]').count() == 10 and await pg.locator('#page-body a[href^="#/drugs/c/"]').count() == 3)
             await pg.fill("#drug-search", "levetiracetam"); await pg.wait_for_timeout(150)
             check("search finds topics by drug name", await pg.locator('#drug-results a[href="#/drugs/t/status"]').count() == 1)
             await pg.goto(U + "#/drugs/t/osmotherapy"); await pg.wait_for_selector(".drug-tool")
@@ -204,7 +206,7 @@ async def main():
             await pg.goto(U + "#/drugs/t/steroids"); await pg.wait_for_selector(".drug-tool")
             await pg.select_option("#st-from", "dex"); await pg.fill("#st-dose", "4"); await pg.wait_for_timeout(150)
             check("steroid tool: dexamethasone 4 mg ≈ methylprednisolone 21.3 mg", "21.3 mg" in await pg.inner_text(".drug-tool-out"))
-            check("every point and table cites a numbered source", await pg.evaluate("[...document.querySelectorAll('.drug-points li, .drug-table figcaption')].every(e => e.querySelector('.drug-ref'))") and await pg.locator(".drug-sources li").count() >= 3)
+            check("every point and table cites a numbered source", await pg.evaluate("[...document.querySelectorAll('.proto .drug-points li, .drug-table figcaption')].every(e => e.querySelector('.drug-ref'))") and await pg.locator(".drug-sources li").count() >= 3)
             check("no JavaScript errors", not errs, str(errs[:3]))
             await b.close()
     finally:

@@ -301,6 +301,51 @@
   function InfoBanner(o) { return Banner("info", "info", o); }
   function WarningBanner(o) { return Banner("warning", "warning", o); }
 
+  /** AlertChip({label, title, tone, items:[{label, text}], icon}) — a small, quiet indicator. Tapping it opens the full
+      alert text in a dialog, so warnings are available without being shouted on every screen. */
+  function AlertChip(o) {
+    var payload = JSON.stringify({ title: o.title || o.label, tone: o.tone || "warning", items: o.items });
+    return '<button type="button" class="alert-chip tone-' + esc(o.tone || "warning") + '" data-alert="' + esc(payload) + '" aria-haspopup="dialog">' +
+      icon(o.icon || (o.tone === "info" ? "info" : "warning")) + "<span>" + esc(o.label) + "</span></button>";
+  }
+  /** Notice({tone, title, message}) — a one-line note that opens its detail on tap (calculator notices etc.) */
+  function Notice(o) { return AlertChip({ label: o.title, title: o.title, tone: o.tone === "warning" ? "warning" : "info", items: [{ text: o.message }] }); }
+  function alertDialog() {
+    var d = document.getElementById("alert-dialog");
+    if (d) return d;
+    d = document.createElement("dialog"); d.id = "alert-dialog"; d.className = "alert-dialog";
+    d.setAttribute("aria-labelledby", "alert-dialog-h");
+    d.addEventListener("click", function (ev) {
+      if (ev.target === d || (ev.target.closest && ev.target.closest("[data-alert-close]"))) closeAlert();
+    });
+    document.body.appendChild(d); return d;
+  }
+  function openAlert(btn) {
+    var o; try { o = JSON.parse(btn.getAttribute("data-alert")); } catch (e) { return; }
+    var d = alertDialog();
+    d.className = "alert-dialog tone-" + (o.tone || "warning");
+    d.innerHTML = '<div class="alert-dialog-in"><div class="alert-dialog-h">' + icon(o.tone === "info" ? "info" : "warning") + '<h2 id="alert-dialog-h">' + esc(o.title) + "</h2>" +
+      '<button type="button" class="icon-btn" data-alert-close aria-label="Close">' + icon("close") + "</button></div>" +
+      '<div class="alert-dialog-body">' + (o.items || []).map(function (it) {
+        return '<div class="alert-item">' + (it.label ? "<b>" + esc(it.label) + "</b>" : "") + "<p>" + esc(it.text) + "</p></div>";
+      }).join("") + "</div></div>";
+    lastAlertBtn = btn;
+    if (d.showModal) { try { d.showModal(); } catch (e) { d.setAttribute("open", ""); } } else d.setAttribute("open", "");
+    var c = d.querySelector("[data-alert-close]"); if (c) c.focus();
+  }
+  var lastAlertBtn = null;
+  function closeAlert() {
+    var d = document.getElementById("alert-dialog");
+    if (!d || !d.hasAttribute("open")) return false;
+    if (d.close) d.close(); else d.removeAttribute("open");
+    if (lastAlertBtn && document.contains(lastAlertBtn)) lastAlertBtn.focus();
+    return true;
+  }
+  document.addEventListener("click", function (ev) {
+    var b = ev.target.closest && ev.target.closest("[data-alert]");
+    if (b) { ev.preventDefault(); openAlert(b); }
+  });
+
   /** ErrorState({title, message, action(html)}) */
   function ErrorState(o) {
     return '<div class="error-state" role="alert"><span class="glyph">' + icon("error") + "</span><h3>" + esc(o.title) + "</h3>" +
@@ -402,5 +447,5 @@
     AppBar: AppBar, IconButton: IconButton, BottomNavigation: BottomNavigation, SearchBar: SearchBar, StatusBadge: StatusBadge,
     ScoreCard: ScoreCard, CardList: CardList, ScaleMeter: ScaleMeter, Collapsible: Collapsible, InsightCard: InsightCard, InsightSection: InsightSection, StateCard: StateCard, INSIGHT_TYPES: INSIGHT_TYPES, CategoryCard: CategoryCard, ResultCard: ResultCard, SectionCard: SectionCard,
     PrimaryButton: PrimaryButton, SecondaryButton: SecondaryButton, Toggle: Toggle, Segmented: Segmented,
-    EmptyState: EmptyState, InfoBanner: InfoBanner, WarningBanner: WarningBanner, ErrorState: ErrorState, LoadingState: LoadingState, Section: Section };
+    EmptyState: EmptyState, InfoBanner: InfoBanner, WarningBanner: WarningBanner, AlertChip: AlertChip, Notice: Notice, closeAlert: closeAlert, ErrorState: ErrorState, LoadingState: LoadingState, Section: Section };
 })(window);
