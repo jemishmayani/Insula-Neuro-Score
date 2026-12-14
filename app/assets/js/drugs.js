@@ -21,7 +21,7 @@
     return LOADING;
   }
 
-  function disclaimer() { return UI.WarningBanner({ title: "Reference, not a prescription", message: DATA.disclaimer }); }
+  function disclaimer() { return '<p class="drug-note">' + esc(DATA.disclaimer) + "</p>"; }
   function card(t) {
     return '<li class="score-card"><a class="open" href="#/drugs/t/' + esc(t.id) + '" data-nav><span class="row-icon" aria-hidden="true">' + UI.icon("pill") +
       '</span><span class="text"><span class="title">' + esc(t.title) + '</span><span class="sub">' + esc(t.summary) + "</span></span>" + UI.icon("chevron", "chev") + "</a></li>";
@@ -60,7 +60,7 @@
     return order;
   }
   function cite(list, order) { return '<sup class="drug-ref">' + list.map(function (s) { return "[" + (order.indexOf(s) + 1) + "]"; }).join("") + "</sup>"; }
-  function checkNote(txt) { return txt ? '<span class="drug-check">' + UI.icon("warning") + " Verify: " + esc(txt) + "</span>" : ""; }
+  function checkNote(txt) { return txt ? '<span class="drug-check">Verify: ' + esc(txt) + "</span>" : ""; }
   function table(tb, order) {
     return '<figure class="drug-table"><figcaption>' + esc(tb.title) + cite(tb.src, order) + '</figcaption><div class="table-scroll"><table><thead><tr>' +
       tb.cols.map(function (c) { return '<th scope="col">' + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
@@ -123,7 +123,7 @@
 
   function topicBody(t) {
     var order = refs(t);
-    return '<div class="drug-topic">' + disclaimer() + '<p class="lede">' + esc(t.summary) + "</p>" +
+    return '<div class="drug-topic"><p class="lede">' + esc(t.summary) + "</p>" +
       '<h3 class="sub-h">Key points</h3><ul class="drug-points">' + t.points.map(function (p) { return "<li>" + esc(p.text) + cite(p.src, order) + checkNote(p.check) + "</li>"; }).join("") + "</ul>" +
       t.tables.map(function (tb) { return table(tb, order); }).join("") + toolHTML(t.tool) +
       (t.cautions.length ? '<h3 class="sub-h">Cautions</h3><ul class="drug-cautions">' + t.cautions.map(function (c) { return "<li>" + esc(c) + "</li>"; }).join("") + "</ul>" : "") +

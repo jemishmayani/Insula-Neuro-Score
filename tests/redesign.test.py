@@ -185,7 +185,7 @@ async def main():
             await pg.goto(U + "#/guide"); await pg.wait_for_selector("#reference")
             check("Guide shows the medication reference card", await pg.locator('#reference a[href="#/drugs"]').count() == 1)
             await pg.goto(U + "#/drugs"); await pg.wait_for_selector(".drug-reviewed")
-            check("reference opens with the not-a-prescription banner and 10 topics", "not a prescription" in (await pg.inner_text("#page-body")).lower() and await pg.locator('#page-body a[href^="#/drugs/t/"]').count() == 10)
+            check("reference opens with a one-line note (no banner) and 10 topics", await pg.locator("#page-body .drug-note").count() == 1 and await pg.locator("#page-body .banner").count() == 0 and await pg.locator('#page-body a[href^="#/drugs/t/"]').count() == 10)
             await pg.fill("#drug-search", "levetiracetam"); await pg.wait_for_timeout(150)
             check("search finds topics by drug name", await pg.locator('#drug-results a[href="#/drugs/t/status"]').count() == 1)
             await pg.goto(U + "#/drugs/t/osmotherapy"); await pg.wait_for_selector(".drug-tool")

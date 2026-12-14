@@ -960,3 +960,5 @@ main .searchbar { will-change: clip-path, opacity; }
 .drug-topic > *, .drug-table > *, .drug-tool > * { min-width: 0; }
 .drug-tool-grid { grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); }
 .drug-topic { overflow-wrap: anywhere; } .drug-points > li, .drug-cautions > li { min-width: 0; }
+.drug-note { margin: 0 0 var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted); }
+.drug-check { display: block; background: none; padding: 0; margin-top: var(--space-1); font-size: var(--text-xs, 0.75rem); font-style: italic; color: var(--color-text-muted); }

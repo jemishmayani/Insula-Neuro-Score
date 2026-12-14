@@ -36,8 +36,7 @@ SOURCES = {
     "arith": "Derived by arithmetic from the stated concentration (NaCl 58.44 g/mol; mannitol 182.17 g/mol), assuming full dissociation of NaCl and ignoring the osmotic coefficient. Real measured osmolality is slightly lower.",
 }
 
-DISCLAIMER = ("Educational reference ranges from the cited guidelines and trials. Not a prescription and not a substitute for your hospital protocol, "
-              "the current product information, or a pharmacist. Check indication, weight, kidney and liver function, interactions, pregnancy and allergies before any dose.")
+DISCLAIMER = "Educational ranges from the cited sources; follow your hospital protocol and the product information."
 
 
 def T(title, cols, rows, src, note=None, check=None):

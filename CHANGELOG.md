@@ -3,6 +3,10 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.23.1] - 2026-12-14
+### Changed
+- Medication reference: the large yellow warning banner is gone from every page. A single one-line note stays on the list page, and "Verify" flags are now small grey text under the item.
+
 ## [0.23.0] - 2026-12-14
 ### Added
 - **Medication reference** (Home tile "Medicines", and a Reference card on Guide): educational dosing ranges with the source cited on every point and table. Not a prescription; each page carries that warning.
