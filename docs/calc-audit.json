@@ -1321,6 +1321,70 @@
   "issues": []
  },
  {
+  "id": "evans",
+  "abbreviation": "Evans index",
+  "version": "Evans (1942): frontal horn width ÷ maximal inner skull diameter",
+  "method": "expression: fh / sk",
+  "declared": {
+   "min": 0,
+   "max": 1
+  },
+  "reachMin": 0.004,
+  "reachMax": 0.8756,
+  "space": 81,
+  "evaluated": 81,
+  "exhaustive": true,
+  "statusCount": {
+   "invalid": 45,
+   "complete": 36
+  },
+  "components": [
+   {
+    "id": "fh",
+    "label": "Maximal width of the frontal horns",
+    "type": "decimal",
+    "points": "1–250",
+    "nt": ""
+   },
+   {
+    "id": "sk",
+    "label": "Maximal inner skull diameter, same slice",
+    "type": "decimal",
+    "points": "1–250",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "norm",
+    "label": "Not enlarged",
+    "tone": "favorable",
+    "declared": "≤0.25",
+    "reached": "0.004–0.204981"
+   },
+   {
+    "id": "border",
+    "label": "Borderline",
+    "tone": "low",
+    "declared": "0.25–0.30",
+    "reached": "0.2532–0.289173"
+   },
+   {
+    "id": "enl",
+    "label": "Ventriculomegaly",
+    "tone": "moderate",
+    "declared": ">0.30",
+    "reached": "0.337061–0.8756"
+   }
+  ],
+  "boundaries": [
+   "0.204981→0.2532: norm → border",
+   "0.289173→0.337061: border → enl"
+  ],
+  "nt": [],
+  "issues": []
+ },
+ {
   "id": "fasted",
   "abbreviation": "FAST-ED",
   "version": "FAST-ED (Lima et al. 2016)",
@@ -1528,6 +1592,60 @@
    "2→3: g2 → g3",
    "3→4: g3 → g4"
   ],
+  "nt": [],
+  "issues": []
+ },
+ {
+  "id": "fohr",
+  "abbreviation": "FOHR",
+  "version": "O'Hayon et al. (1998): (frontal + occipital horn width) ÷ (2 × biparietal diameter)",
+  "method": "expression: (f + oc) / (2 * bpd)",
+  "declared": {
+   "min": 0,
+   "max": 1
+  },
+  "reachMin": 0.004,
+  "reachMax": 0.8756,
+  "space": 729,
+  "evaluated": 729,
+  "exhaustive": true,
+  "statusCount": {
+   "invalid": 525,
+   "complete": 204
+  },
+  "components": [
+   {
+    "id": "f",
+    "label": "Maximal width of the frontal horns",
+    "type": "decimal",
+    "points": "1–250",
+    "nt": ""
+   },
+   {
+    "id": "oc",
+    "label": "Maximal width of the occipital horns",
+    "type": "decimal",
+    "points": "1–250",
+    "nt": ""
+   },
+   {
+    "id": "bpd",
+    "label": "Maximal biparietal diameter (inner table)",
+    "type": "decimal",
+    "points": "1–250",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "val",
+    "label": "FOHR {fixed(total, 2)}",
+    "tone": "informational",
+    "declared": "",
+    "reached": "0.004–0.8756"
+   }
+  ],
+  "boundaries": [],
   "nt": [],
   "issues": []
  },
@@ -5515,6 +5633,98 @@
    "3→4: equivocal → none"
   ],
   "nt": [],
+  "issues": []
+ },
+ {
+  "id": "pupils",
+  "abbreviation": "Pupils",
+  "version": "Pupil size (mm) and light reaction for each eye, with the Pupil Reactivity Score (Brennan et al. 2018)",
+  "method": "expression: rr + lr",
+  "declared": {
+   "min": 0,
+   "max": 2
+  },
+  "reachMin": 0,
+  "reachMax": 2,
+  "space": 729,
+  "evaluated": 729,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 729
+  },
+  "components": [
+   {
+    "id": "rs",
+    "label": "Right pupil size",
+    "type": "decimal",
+    "points": "1–10",
+    "nt": ""
+   },
+   {
+    "id": "rr",
+    "label": "Right pupil reaction to light",
+    "type": "single",
+    "points": "brisk=0, sluggish=0, fixed=1",
+    "nt": "NT (Eye injury or swelling/Prior eye surgery or disease/Drug effect (e.g. dilating drops))"
+   },
+   {
+    "id": "ls",
+    "label": "Left pupil size",
+    "type": "decimal",
+    "points": "1–10",
+    "nt": ""
+   },
+   {
+    "id": "lr",
+    "label": "Left pupil reaction to light",
+    "type": "single",
+    "points": "brisk=0, sluggish=0, fixed=1",
+    "nt": "NT (Eye injury or swelling/Prior eye surgery or disease/Drug effect (e.g. dilating drops))"
+   }
+  ],
+  "states": [
+   {
+    "id": "p0",
+    "label": "Both pupils react",
+    "tone": "favorable",
+    "declared": "PRS 0",
+    "reached": "0"
+   },
+   {
+    "id": "p1",
+    "label": "One pupil fixed",
+    "tone": "high",
+    "declared": "PRS 1",
+    "reached": "1"
+   },
+   {
+    "id": "p2",
+    "label": "Both pupils fixed",
+    "tone": "critical",
+    "declared": "PRS 2",
+    "reached": "2"
+   }
+  ],
+  "boundaries": [
+   "0→1: p0 → p1",
+   "1→2: p1 → p2"
+  ],
+  "nt": [
+   {
+    "input": "rr",
+    "policy": "block",
+    "status": "not-interpretable",
+    "total": null,
+    "reasonsRequired": false
+   },
+   {
+    "input": "lr",
+    "policy": "block",
+    "status": "not-interpretable",
+    "total": null,
+    "reasonsRequired": false
+   }
+  ],
   "issues": []
  },
  {

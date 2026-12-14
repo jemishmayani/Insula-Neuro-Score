@@ -28,10 +28,10 @@ async def main():
             check("bundled fonts load offline (Poppins, Noto Sans, Bebas Neue)", all(any(n == x for x in loaded) for n in ["Poppins", "Noto Sans", "Bebas Neue"]), str(sorted(set(loaded))))
             # ---- tiles ----
             labels = [t.strip() for t in await pg.locator(".home-tile .tile-label").all_inner_texts()]
-            check("seven tiles (Recents added), headings only", labels == ["Calculate", "Guide", "Consent", "Quick exam", "Recents", "Favourites", "Case notes"] and await pg.locator(".home-tile .sub, .home-tile p").count() == 0, str(labels))
+            check("eight tiles (Medicines added), headings only", labels == ["Calculate", "Guide", "Consent", "Quick exam", "Recents", "Favourites", "Medicines", "Case notes"] and await pg.locator(".home-tile .sub, .home-tile p").count() == 0, str(labels))
             await pg.wait_for_timeout(600)
             sizes = await pg.locator(".home-tile:not(.is-wide)").evaluate_all("els => els.map(e => [Math.round(e.getBoundingClientRect().height), getComputedStyle(e).borderRadius, getComputedStyle(e).backgroundColor])")
-            check("all tiles share one design (same height, shape and colour; the last one spans the row)", len(set(map(tuple, sizes))) == 1 and await pg.locator(".home-tile.is-wide").count() == 1, str(sizes))
+            check("all tiles share one design (same height, shape and colour), two per row", len(set(map(tuple, sizes))) == 1 and await pg.locator(".home-tile.is-wide").count() == 0, str(sizes))
             check("no favourites or recents lists under the tiles", await pg.locator("#page-body #home-favorites, #page-body #home-recentCalc, #page-body #home-recentGuide").count() == 0)
             check("tiles give press feedback (scale on :active)", "home-tile:active { transform: scale(0.96)" in open(os.path.join(ROOT, "css", "components.css")).read())
             await pg.screenshot(path=f"{SHOTS}/v17_home_light.png")
@@ -181,6 +181,20 @@ async def main():
             await pg.goto(U + "#/calculate/s/evans"); await pg.wait_for_selector(".diagram-svg")
             await pg.fill('input[data-input="fh"]', "40"); await pg.fill('input[data-input="sk"]', "125"); await pg.wait_for_timeout(250)
             check("Evans 40/125 = 0.32, ventriculomegaly", "0.32" in await pg.inner_text("#result") and "Ventriculomegaly" in await pg.inner_text("#result"))
+            # ---- v0.23: medication reference ----
+            await pg.goto(U + "#/guide"); await pg.wait_for_selector("#reference")
+            check("Guide shows the medication reference card", await pg.locator('#reference a[href="#/drugs"]').count() == 1)
+            await pg.goto(U + "#/drugs"); await pg.wait_for_selector(".drug-reviewed")
+            check("reference opens with the not-a-prescription banner and 10 topics", "not a prescription" in (await pg.inner_text("#page-body")).lower() and await pg.locator('#page-body a[href^="#/drugs/t/"]').count() == 10)
+            await pg.fill("#drug-search", "levetiracetam"); await pg.wait_for_timeout(150)
+            check("search finds topics by drug name", await pg.locator('#drug-results a[href="#/drugs/t/status"]').count() == 1)
+            await pg.goto(U + "#/drugs/t/osmotherapy"); await pg.wait_for_selector(".drug-tool")
+            await pg.select_option("#os-sol", "nacl3"); await pg.fill("#os-vol", "250"); await pg.wait_for_timeout(150)
+            check("osmolar tool: 250 mL 3% NaCl = 257 mOsm, 128 mmol Na", "257 mOsm" in await pg.inner_text(".drug-tool-out") and "128 mmol" in await pg.inner_text(".drug-tool-out"))
+            await pg.goto(U + "#/drugs/t/steroids"); await pg.wait_for_selector(".drug-tool")
+            await pg.select_option("#st-from", "dex"); await pg.fill("#st-dose", "4"); await pg.wait_for_timeout(150)
+            check("steroid tool: dexamethasone 4 mg ≈ methylprednisolone 21.3 mg", "21.3 mg" in await pg.inner_text(".drug-tool-out"))
+            check("every point and table cites a numbered source", await pg.evaluate("[...document.querySelectorAll('.drug-points li, .drug-table figcaption')].every(e => e.querySelector('.drug-ref'))") and await pg.locator(".drug-sources li").count() >= 3)
             check("no JavaScript errors", not errs, str(errs[:3]))
             await b.close()
     finally:

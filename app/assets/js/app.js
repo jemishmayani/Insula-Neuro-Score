@@ -65,7 +65,8 @@
     { id: "quick", label: "Quick exam", icon: "exam", href: "#/calculate/c/quick-exam" },
     { id: "recents", label: "Recents", icon: "clock", href: "#/recents" },
     { id: "favorites", label: "Favourites", icon: "star", href: "#/favorites" },
-    { id: "notes", label: "Case notes", icon: "notes", href: "#/notes", wide: true }
+    { id: "drugs", label: "Medicines", icon: "pill", href: "#/drugs" },
+    { id: "notes", label: "Case notes", icon: "notes", href: "#/notes" }
   ];
 
   /* Case notes: scores grouped for one admission. Memory only: never written to device storage,
@@ -196,6 +197,7 @@
       var cd = window.Consent.data(), cp = r.kind === "p" && cd && cd.byId[r.id];
       return cp ? "#/consent/c/" + cp.specialty : "#/consent";
     }
+    if (r.tab === "drugs") return r.kind ? "#/drugs" : "#/guide";
     var top = r.tab === "settings" ? null : "#/" + r.tab;
     if (r.tab === "notes" || r.tab === "favorites" || r.tab === "recents") return "#/home";
     if (r.tab === "settings" || top !== startHash()) return startHash();
@@ -207,7 +209,7 @@
     var p = parentOf(route); if (p) { goingBack = true; replaceTo(p); return true; }
     return false;
   };
-  function hasInAppBack(r) { return depth > 0 || (!!r.kind) || r.tab === "settings" || r.tab === "notes" || r.tab === "favorites" || r.tab === "recents"; }
+  function hasInAppBack(r) { return depth > 0 || (!!r.kind) || r.tab === "settings" || r.tab === "drugs" || r.tab === "notes" || r.tab === "favorites" || r.tab === "recents"; }
 
   window.addEventListener("hashchange", render);
 
@@ -276,6 +278,7 @@
     if (r.tab === "settings" && r.kind === "pick") return pickerScreen(r.id);
     if (r.tab === "settings" && r.kind === "gallery") return galleryScreen();
     if (r.tab === "consent") return consentScreen(r);
+    if (r.tab === "drugs") return drugsScreen(r);
     if (r.tab === "notes" && !r.kind) return notesScreen();
     if (r.tab === "favorites" && !r.kind) return favoritesScreen();
     if (r.tab === "recents" && !r.kind) return recentsScreen();
@@ -433,6 +436,8 @@
     var quick = all.filter(function (c) { return c.collection; }), cats = all.filter(function (c) { return !c.collection; });
     var card = function (c) { return UI.CategoryCard({ category: c, href: "#/" + tab + "/c/" + c.id, count: scoresIn(c.id).length }); };
     var body = searchBlock("search", tab === "calculate" ? "Search scores and grades" : "Search guides") + '<div id="page-body">' +
+      (tab === "guide" ? UI.Section({ id: "reference", title: "Reference", body: '<ul class="card-list"><li class="score-card"><a class="open" href="#/drugs" data-nav><span class="row-icon" aria-hidden="true">' + UI.icon("pill") +
+        '</span><span class="text"><span class="title">Medication reference</span><span class="sub">Steroids, antiseizure drugs, osmotherapy, reversal and other routine neuro medicines, with sources</span></span>' + UI.icon("chevron", "chev") + "</a></li></ul>" }) : "") +
       (quick.length ? UI.Section({ id: "quick", title: "Quick groups", body: '<div class="category-grid">' + quick.map(card).join("") + "</div>" }) : "") +
       UI.Section({ id: "cats", title: "Scores & Grades", body: cats.length ? '<div class="category-grid">' + cats.map(card).join("") + "</div>"
         : UI.EmptyState({ title: "All groups are hidden", message: "Show groups again in Settings.", action: UI.SecondaryButton({ label: "Manage groups", href: "#/settings/groups", icon: "settings" }) }) }) +
@@ -565,6 +570,26 @@
     notFound("This page does not exist.");
   }
 
+  /* ---------------- MEDICATION REFERENCE (opened from Guide and Home; the Guide tab stays highlighted) ---------------- */
+  function drugsScreen(r) {
+    var D = window.Drugs, data = D.data();
+    if (!data) {
+      paint(frame({ title: "Medicines", tab: "guide", back: true, body: UI.LoadingState({ message: "Loading medication reference…", rows: 3 }) }), { title: "Medicines" });
+      var at = location.hash;
+      D.load(loadJSON).then(function () { if (location.hash === at) drugsScreen(parse()); }).catch(function (e) {
+        if (location.hash !== at) return;
+        paint(frame({ title: "Medicines", tab: "guide", back: true, body: UI.ErrorState({ title: "Medication reference could not be loaded", message: e.message, action: UI.PrimaryButton({ label: "Try again", icon: "reset", href: "#/drugs" }) }) }), { title: "Medicines" });
+      });
+      return;
+    }
+    if (!r.kind) return paint(frame({ title: "Medicines", tab: "guide", back: true, body: D.rootBody(), wide: true, search: "drug-search" }), { title: "Medication reference" });
+    if (r.kind === "t") {
+      var t = data.byId[r.id]; if (!t) return notFound("This medication topic does not exist.");
+      return paint(frame({ title: "Medicines", tab: "guide", back: true, body: '<h2 class="page-h">' + esc(t.title) + "</h2>" + D.topicBody(t) }), { title: t.title });
+    }
+    notFound("This page does not exist.");
+  }
+
   /* ---------------- SETTINGS ---------------- */
   function reorderRow(o) {
     var b = '<div class="reorder-row' + (o.hidden ? " is-hidden" : "") + (o.moved ? " is-moved" : "") + '"><span class="text"><span class="label">' + esc(o.label) + "</span>" + (o.desc ? '<span class="desc">' + esc(o.desc) + "</span>" : "") + "</span>" +
@@ -635,7 +660,7 @@
       UI.Section({ id: "s-data", title: "Data on this device", body: '<div class="btn-row">' +
         UI.SecondaryButton({ label: "Reset all settings", icon: "reset", act: "reset-all" }) + "</div>" +
         (Store.storageAvailable() ? "" : '<div style="margin-top:var(--space-3)">' + UI.WarningBanner({ title: "Settings cannot be saved", message: "Device storage is unavailable. Changes will last only until the app closes." }) + "</div>") }) +
-      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.22.0 (90 scores &amp; grades · consent guide for 124 procedures)</p>' +
+      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.23.0 (90 scores &amp; grades · consent guide for 124 procedures · medication reference)</p>' +
         '<p class="lede">A clinical calculation tool and reference guide. It does not diagnose and does not make treatment decisions. Works fully offline; preferences are stored only on this device. No patient data is collected or stored.</p>' +
         UI.SecondaryButton({ label: "Design system", icon: "eye", href: "#/settings/gallery", block: true }) + "</div>" });
     // Settings are grouped into pages: the index lists them; each page shows its own sections.
@@ -766,7 +791,7 @@
         window.scrollTo({ top: 0, behavior: smooth ? "smooth" : "auto" });
         setTimeout(function () { sInp.focus({ preventScroll: true }); }, smooth ? 380 : 0); break;
       }
-      case "clear-search": var inp = document.getElementById(d.for); inp.value = ""; if (d.for === "consent-search") window.Consent.renderSearch(""); else renderSearch(""); inp.focus(); break;
+      case "clear-search": var inp = document.getElementById(d.for); inp.value = ""; if (d.for === "consent-search") window.Consent.renderSearch(""); else if (d.for === "drug-search") window.Drugs.renderSearch(""); else renderSearch(""); inp.focus(); break;
       case "toggle-favorite": {
         var key = d.key || "favorites", on = Store.get()[key].indexOf(d.id) < 0, noun = key === "favoriteGuides" ? "favorite guides" : "favorite scores";
         Store.toggleIn(key, d.id);
@@ -963,6 +988,7 @@
   document.addEventListener("input", function (ev) {
     if (ev.target.id === "search") renderSearch(ev.target.value);
     else if (ev.target.id === "consent-search") window.Consent.renderSearch(ev.target.value);
+    else if (ev.target.id === "drug-search") window.Drugs.renderSearch(ev.target.value);
     else if (ev.target.id === "case-free") { CASE_FREE = ev.target.value; var ctx2 = document.getElementById("case-text"); if (ctx2) ctx2.textContent = caseText(); }
   });
   window.addEventListener("ins-config", function () { /* system font scale or orientation changed natively; layout is fluid */ });

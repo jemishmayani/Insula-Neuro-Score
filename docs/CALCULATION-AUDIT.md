@@ -21,9 +21,11 @@ Derived automatically from the shipped score files through the production engine
 | ECOG | select | 0–5 | 0–5 | 6 (all) | 6/6 | Yes | n/a | None |
 | EGOS | sum | 1–7 | 1–7 | 30 (all) | 3/3 | Yes | n/a | None |
 | Engel | select | 1–13 | 1–13 | 39 (all) | 4/4 | Yes | n/a | None |
+| Evans index | expression | 0–1 | 0.004–0.8756 | 81 (all) | 3/3 | Yes | n/a | None |
 | FAST-ED | sum | 0–9 | 0–9 | 162 (all) | 2/2 | Yes | n/a | None |
 | Fazekas | expression | 0–3 | 0–3 | 16 (all) | 4/4 | Yes | n/a | None |
 | Fisher | select | 1–4 | 1–4 | 4 (all) | 4/4 | Yes | n/a | None |
+| FOHR | expression | 0–1 | 0.004–0.8756 | 729 (all) | 1/1 | Yes | n/a | None |
 | Frankel | select | 1–5 | 1–5 | 5 (all) | 5/5 | Yes | n/a | None |
 | FUNC | sum | 0–11 | 0–11 | 108 (all) | 3/3 | Yes | n/a | None |
 | GBS disability | select | 0–6 | 0–6 | 7 (all) | 5/5 | Yes | n/a | None |
@@ -71,6 +73,7 @@ Derived automatically from the shipped score files through the production engine
 | pc-ASPECTS | expression | 0–10 | 0–10 | 256 (all) | 2/2 | Yes | n/a | None |
 | Pfirrmann | select | 1–5 | 1–5 | 5 (all) | 5/5 | Yes | n/a | None |
 | Plantar | select | 1–4 | 1–4 | 12 (all) | 4/4 | Yes | n/a | None |
+| Pupils | expression | 0–2 | 0–2 | 729 (all) | 3/3 | Yes | block | None |
 | RACE | sum | 0–9 | 0–9 | 162 (all) | 2/2 | Yes | n/a | None |
 | Raymond-Roy | select | 1–3 | 1–3 | 3 (all) | 3/3 | Yes | n/a | None |
 | Rotterdam | expression | 1–6 | 1–6 | 24 (all) | 6/6 | Yes | n/a | None |
@@ -417,6 +420,23 @@ Version: Engel classification (Engel et al. 1993), classes I–IV with subclasse
 
 Boundaries: 4→5: c1 → c2; 8→9: c2 → c3; 10→11: c3 → c4
 
+### Evans index
+
+Version: Evans (1942): frontal horn width ÷ maximal inner skull diameter. Method: `expression: fh / sk`.
+
+| Component | Points |
+|---|---|
+| Maximal width of the frontal horns | 1–250 |
+| Maximal inner skull diameter, same slice | 1–250 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| Not enlarged | favorable | ≤0.25 | 0.004–0.204981 |
+| Borderline | low | 0.25–0.30 | 0.2532–0.289173 |
+| Ventriculomegaly | moderate | >0.30 | 0.337061–0.8756 |
+
+Boundaries: 0.204981→0.2532: norm → border; 0.289173→0.337061: border → enl
+
 ### FAST-ED
 
 Version: FAST-ED (Lima et al. 2016). Method: `sum`.
@@ -470,6 +490,22 @@ Version: Original Fisher scale (1980). Method: `select`.
 | Grade 4 | moderate | 4 | 4 |
 
 Boundaries: 1→2: g1 → g2; 2→3: g2 → g3; 3→4: g3 → g4
+
+### FOHR
+
+Version: O'Hayon et al. (1998): (frontal + occipital horn width) ÷ (2 × biparietal diameter). Method: `expression: (f + oc) / (2 * bpd)`.
+
+| Component | Points |
+|---|---|
+| Maximal width of the frontal horns | 1–250 |
+| Maximal width of the occipital horns | 1–250 |
+| Maximal biparietal diameter (inner table) | 1–250 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| FOHR {fixed(total, 2)} | informational |  | 0.004–0.8756 |
+
+Boundaries: none (single state)
 
 ### Frankel
 
@@ -1385,6 +1421,27 @@ Version: Descriptive examination record: flexor, extensor, equivocal or no respo
 | No response | informational |  | 4 |
 
 Boundaries: 1→2: flexor → extensor; 2→3: extensor → equivocal; 3→4: equivocal → none
+
+### Pupils
+
+Version: Pupil size (mm) and light reaction for each eye, with the Pupil Reactivity Score (Brennan et al. 2018). Method: `expression: rr + lr`.
+
+| Component | Points |
+|---|---|
+| Right pupil size | 1–10 |
+| Right pupil reaction to light · NT (Eye injury or swelling/Prior eye surgery or disease/Drug effect (e.g. dilating drops)) | brisk=0, sluggish=0, fixed=1 |
+| Left pupil size | 1–10 |
+| Left pupil reaction to light · NT (Eye injury or swelling/Prior eye surgery or disease/Drug effect (e.g. dilating drops)) | brisk=0, sluggish=0, fixed=1 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| Both pupils react | favorable | PRS 0 | 0 |
+| One pupil fixed | high | PRS 1 | 1 |
+| Both pupils fixed | critical | PRS 2 | 2 |
+
+Boundaries: 0→1: p0 → p1; 1→2: p1 → p2
+
+Not testable: rr → not-interpretable; lr → not-interpretable
 
 ### RACE
 

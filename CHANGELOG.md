@@ -3,6 +3,24 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.23.0] - 2026-12-14
+### Added
+- **Medication reference** (Home tile "Medicines", and a Reference card on Guide): educational dosing ranges with the source cited on every point and table. Not a prescription; each page carries that warning.
+  - Corticosteroids: equivalence table, dexamethasone for brain metastases, and where steroids are not recommended (TBI, chronic subdural, spinal cord injury). Includes a steroid equivalence converter.
+  - Status epilepticus: benzodiazepines, second-line loading doses with maximums (ESETT / AES 2016), refractory infusions.
+  - Seizure prophylaxis: TBI, aneurysmal SAH, ICH, brain metastases.
+  - Phenytoin levels: reference ranges and albumin correction, with an estimate tool.
+  - Osmotherapy: mannitol and hypertonic saline doses, solution sodium and osmolarity, mannitol volumes, and an osmolar-load tool.
+  - Antithrombotic reversal and tranexamic acid (CRASH-3).
+  - Cerebrovascular: nimodipine, ICH blood pressure, tenecteplase and alteplase (2026 AHA/ASA).
+  - Neuromuscular: IVIg and plasma exchange for GBS and myasthenic crisis.
+  - Severe hyponatraemia: 3% saline boluses and correction limits.
+  - Surgical antibiotic prophylaxis (cefazolin).
+- Values confirmed only from secondary material are marked "Verify" on screen.
+
+### Changed
+- Home now has eight tiles, two per row (Medicines added; Case notes no longer spans the row).
+
 ## [0.22.0] - 2026-12-14
 ### Added
 - **Both-sides chart** for MRC power, reflexes, clonus, spasticity (Ashworth), House–Brackmann and plantar response. Switch between "One at a time" and "Both sides chart". The chart lists every site, with left and right columns and one grade per cell; save the whole chart to case notes in one tap. MRC power is charted by muscle group (shoulder abduction to ankle plantarflexion). Empty cells are not recorded, and the chart shows what is already saved.

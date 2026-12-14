@@ -61,7 +61,7 @@ async def main():
             check("startup default = Home", await hashof(pg) == "#/home")
             await pg.screenshot(path=f"{SHOTS}/01_home_light.png")
             check("Home: tiles, then priority groups and priority scores (favourites and recents have their own tiles)",
-                  await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e=>e.id)") == ["home-priorityGroups", "home-priorityScores"] and await pg.locator(".home-tile").count() == 7)
+                  await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e=>e.id)") == ["home-priorityGroups", "home-priorityScores"] and await pg.locator(".home-tile").count() == 8)
             await pg.goto(U + "#/favorites"); await pg.wait_for_selector("#home-favorites")
             check("Favourites screen: favourite scores and guides", await pg.locator("#home-favoriteGuides").count() == 1)
             check("empty favourites shows EmptyState", await pg.locator("#home-favorites .empty-state").count() == 1)
