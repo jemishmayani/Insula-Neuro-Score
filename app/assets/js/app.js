@@ -705,7 +705,7 @@
   var APP_VERSION = "0.26.0";   // fallback when the page runs outside the Android app; tools/consistency_check.py keeps it equal to the manifest
   var REPO = "jemishmayani/Insula-Neuro-Score", RELEASES_URL = "https://github.com/" + REPO + "/releases";
   var UPDATE = { state: "idle" };   // idle | checking | latest | available | error (memory only)
-  function appVersion() { try { var v = window.Android && Android.appVersion && Android.appVersion(); if (v) return String(v); } catch (e) {} return APP_VERSION; }
+  function appVersion() { try { var v = window.Android && window.Android.appVersion && window.Android.appVersion(); if (v) return String(v); } catch (e) {} return APP_VERSION; }
   /* Compares dotted versions ("v0.27.0" vs "0.26.0"): >0 when a is newer. */
   function cmpVersion(a, b) {
     var pa = String(a).replace(/^v/i, "").split(/[.+-]/), pb = String(b).replace(/^v/i, "").split(/[.+-]/);
@@ -742,7 +742,7 @@
     var url = "https://api.github.com/repos/" + REPO + "/releases/latest", finished = false;
     var once = function (code, text) { if (finished) return; finished = true; window.__insUpdate = null; done(code, text); };
     setTimeout(function () { once(0, ""); }, 20000);
-    if (window.Android && Android.checkUpdate) { window.__insUpdate = function (text, code) { once(code, text); }; try { Android.checkUpdate(url); } catch (e) { once(0, ""); } return; }
+    if (window.Android && window.Android.checkUpdate) { window.__insUpdate = function (text, code) { once(code, text); }; try { window.Android.checkUpdate(url); } catch (e) { once(0, ""); } return; }
     if (!window.fetch) return once(0, "");
     fetch(url, { headers: { Accept: "application/vnd.github+json" } }).then(function (r) { return r.text().then(function (t) { once(r.status, t); }); }).catch(function () { once(0, ""); });
   }
@@ -769,7 +769,7 @@
   }
   function openExternal(url) {
     if (!/^https:\/\//.test(url || "")) return;
-    try { if (window.Android && Android.openUrl) { Android.openUrl(url); return; } } catch (e) {}
+    try { if (window.Android && window.Android.openUrl) { window.Android.openUrl(url); return; } } catch (e) {}
     window.open(url, "_blank", "noopener");
   }
   function contentsBody() {
