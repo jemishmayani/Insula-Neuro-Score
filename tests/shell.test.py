@@ -208,7 +208,9 @@ async def main():
             await pg.evaluate(stub)
             await pg.evaluate("""window.__reply = [JSON.stringify({ tag_name: 'v99.0.0', published_at: '2027-01-05T10:00:00Z', html_url: 'https://github.com/jemishmayani/Insula-Neuro-Score/releases/tag/v99.0.0',
               assets: [{ name: 'InsulaNeuroScore-v99.0.0.apk', browser_download_url: 'https://github.com/jemishmayani/Insula-Neuro-Score/releases/download/v99.0.0/InsulaNeuroScore-v99.0.0.apk' }] }), 200]; 0""")
-            await pg.click('[data-act="check-update"]'); await pg.wait_for_selector('#s-updates .update-msg.is-new')
+            await pg.click('[data-act="check-update"]')
+            try: await pg.wait_for_selector('#s-updates .update-msg.is-new', timeout=8000)
+            except Exception: print("DEBUG errs:", pg.errs, "asked:", await pg.evaluate("window.__asked || null"), "html:", await pg.locator("#s-updates").inner_html())
             upd = await pg.locator("#s-updates").inner_text()
             check("update check asks only for the latest-release address", await pg.evaluate("window.__asked") == "https://api.github.com/repos/jemishmayani/Insula-Neuro-Score/releases/latest")
             check("a newer release shows its version, date and a download button", "Version 99.0.0 is available" in upd and "5 Jan 2027" in upd and await pg.locator('[data-act="open-update"]').count() == 2, upd)
