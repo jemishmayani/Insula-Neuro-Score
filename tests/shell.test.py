@@ -214,7 +214,7 @@ async def main():
             check("a newer release shows its version, date and a download button", "Version 99.0.0 is available" in upd and "5 Jan 2027" in upd and await pg.locator('[data-act="open-update"]').count() == 2, upd)
             await pg.click('[data-act="open-update"] >> nth=0')
             check("Download opens the release APK", (await pg.evaluate("window.__opened[0] || ''")).endswith(".apk"))
-            await pg.goto(U + "#/settings"); await pg.goto(U + "#/settings/about"); await pg.wait_for_selector("#s-updates")
+            await pg.reload(); await pg.wait_for_selector("#s-updates"); await pg.evaluate(stub)   # a fresh start clears the result shown
             await pg.evaluate("window.__reply = [JSON.stringify({ tag_name: 'v%s', html_url: 'https://github.com/x' }), 200]; 0" % ver)
             await pg.click('[data-act="check-update"]'); await pg.wait_for_selector('#s-updates .update-msg.is-ok')
             check("same version: says it is the latest", "You have the latest version" in await pg.locator("#s-updates").inner_text())
