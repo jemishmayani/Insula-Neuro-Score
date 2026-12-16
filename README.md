@@ -6,7 +6,7 @@ Offline-first clinical calculation and reference app for Neurology, Neurosurgery
 
 ## Status: v0.25.1. **Not clinically ready**
 
-90 scores and grades are implemented, with a consent guide for 124 procedures and a **Drugs** section in two parts: **Clinical protocols & calculators** (10 protocols, 3 calculators) and **Drug monographs** (30 drugs; 15 with full pages and a weight-based calculator that stores nothing). Drug content is built from `content_src/drugs/` by `build_drugs.py` and every page is **pending pharmacist review**. Each score was checked against its cited sources before implementation and is pending independent clinician review. Unresolved issues are listed in the [medical content audit](docs/MEDICAL-CONTENT-AUDIT.md).
+91 scores and grades are implemented, with a consent guide for 124 procedures and a **Drugs** section in two parts: **Clinical protocols & calculators** (10 protocols, 3 calculators) and **Drug monographs** (30 drugs; 15 with full pages and a weight-based calculator that stores nothing). Drug content is built from `content_src/drugs/` by `build_drugs.py` and every page is **pending pharmacist review**. Each score was checked against its cited sources before implementation and is pending independent clinician review. Unresolved issues are listed in the [medical content audit](docs/MEDICAL-CONTENT-AUDIT.md).
 
 - **What changed:** [CHANGELOG.md](CHANGELOG.md)
 - **Latest release notes:** [docs/releases/v0.25.1.md](docs/releases/v0.25.1.md)
@@ -22,7 +22,7 @@ Every item has a type: **Score** (points or a model give a total), **Grade** (on
 | Group | Implemented |
 |---|---|
 | Consciousness | GCS, GCS-P, GOS, GOSE |
-| Stroke | NIHSS, RACE, LAMS, FAST-ED · TOAST, Oxfordshire · ASPECTS, pc-ASPECTS, Fazekas · mTICI, ASITN/SIR collaterals · ABCD², CHA₂DS₂-VASc, HAS-BLED |
+| Stroke | NIHSS, RACE, LAMS, FAST-ED · TOAST, Oxfordshire · ASPECTS, pc-ASPECTS, Fazekas · mTICI, ASITN/SIR collaterals · ABCD², CHA₂DS₂-VASc, CHA₂DS₂-VA, HAS-BLED |
 | Intracerebral haemorrhage | ICH Score, FUNC, Graeb, ICH volume (ABC/2), BAT score |
 | Subarachnoid haemorrhage | Hunt & Hess, WFNS, Fisher, Modified Fisher |
 | Traumatic brain injury | Marshall, Rotterdam, RTS, ISS, TRISS, Canadian CT Head Rule, Markwalder |
@@ -122,4 +122,4 @@ When no release exists yet for that version, the workflow creates the tag and th
 
 Without `KEYSTORE`, `build.sh` generates `keystore/local.keystore`. **Never commit keystores.** Updates must be signed with the same key.
 
-Minimum Android 7.0 (API 24), target API 34.
+Minimum Android 7.0 (API 24), target API 36 (Android 16, as Google Play requires from 31 August 2026). The app is drawn edge to edge on Android 15 and later, and back gestures use the Android 13+ back callback on Android 16. Settings are not included in Android backups.

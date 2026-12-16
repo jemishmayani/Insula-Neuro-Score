@@ -10,7 +10,7 @@ Grades and classifications are examination findings or categories, not prognosti
 """
 ITEM_TYPES = {
     "score": ["gcs", "gcsp", "nihss", "aspects", "pcaspects", "abcd2", "race", "lams", "fasted", "ich", "func", "graeb",
-              "rotterdam", "rts", "iss", "triss", "sins", "mjoa", "rtokuhashi", "tomita", "gpa", "kps", "sofa", "mrcss", "chadsvasc", "hasbled", "slic", "tlics", "bat", "stess", "egos", "lansky", "pupils"],
+              "rotterdam", "rts", "iss", "triss", "sins", "mjoa", "rtokuhashi", "tomita", "gpa", "kps", "sofa", "mrcss", "chadsvasc", "chadsva", "hasbled", "slic", "tlics", "bat", "stess", "egos", "lansky", "pupils"],
     "grade": ["mrc", "dtr", "mas", "hb", "hunthess", "wfns", "spetzler", "lawtonyoung", "markwalder", "frankel", "nurick", "ecog", "mrs", "mtici", "collaterals", "fazekas", "suzuki", "pfirrmann", "meyerding", "schizas", "koos", "simpson", "knosp", "hardy", "hoehnyahr", "gbsds", "sunderland"],
     "classification": ["fisher", "mfisher", "marshall", "gos", "gose", "borden", "cognard", "engel", "ilae", "gr", "clonus", "plantar", "toast", "ocsp", "raymondroy", "andersondalonzo", "levineedwards", "modic", "mgfa", "chiari", "seddon"],
     "rule": ["cchr", "nexus", "ccsr"],
@@ -40,7 +40,7 @@ CATEGORY_GROUPS = {
                {"title": "Mechanism and syndrome", "members": ["toast", "ocsp"]},
                {"title": "Imaging", "members": ["aspects", "pcaspects", "fazekas"]},
                {"title": "Thrombectomy", "members": ["mtici", "collaterals"]},
-               {"title": "Risk", "members": ["abcd2", "chadsvasc", "hasbled"]}],
+               {"title": "Risk", "members": ["abcd2", "chadsvasc", "chadsva", "hasbled"]}],
     "spine": [{"title": "Spine trauma", "members": ["nexus", "ccsr", "slic", "tlics", "andersondalonzo", "levineedwards"]},
               {"title": "Spinal cord injury and myelopathy", "members": ["frankel", "nurick", "mjoa"]},
               {"title": "Degenerative spine", "members": ["pfirrmann", "modic", "meyerding", "schizas"]},

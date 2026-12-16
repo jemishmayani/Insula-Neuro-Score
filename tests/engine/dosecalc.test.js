@@ -25,6 +25,12 @@ test("lorazepam 0.1 mg/kg, max 4 mg", () => {
   assert.equal(D.compute(rule("lorazepam"), 25).low, 2.5);
   assert.equal(D.compute(rule("lorazepam"), 70).low, 4);
 });
+test("lacosamide child start 1 mg/kg, 50 mg twice daily from 50 kg (product information)", () => {
+  assert.equal(D.compute(rule("lacosamide"), 40).low, 40);
+  assert.equal(D.compute(rule("lacosamide"), 40).capped, false);
+  const r = D.compute(rule("lacosamide"), 80);
+  assert.equal(r.low, 50); assert.equal(r.capped, true); assert.equal(r.volLow, 5);
+});
 test("mannitol 0.25–1 g/kg at 20%: 70 kg → 17.5–70 g, 87.5–350 mL", () => {
   const r = D.compute(rule("mannitol"), 70);
   assert.equal(r.low, 17.5); assert.equal(r.high, 70); assert.equal(r.volLow, 87.5); assert.equal(r.volHigh, 350);

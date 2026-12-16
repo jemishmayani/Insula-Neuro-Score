@@ -11,6 +11,7 @@ Derived automatically from the shipped score files through the production engine
 | Borden | select | 1–3 | 1–3 | 9 (all) | 3/3 | Yes | n/a | None |
 | Canadian CT Head | expression | 0–3 | 0–3 | 256 (all) | 4/4 | Yes | n/a | None |
 | Canadian C-spine | expression | 0–5 | 0–5 | 1,536 (all) | 6/6 | Yes | n/a | None |
+| CHA₂DS₂-VA | sum | 0–8 | 0–8 | 96 (all) | 3/3 | Yes | n/a | None |
 | CHA₂DS₂-VASc | sum | 0–9 | 0–9 | 192 (all) | 4/4 | Yes | n/a | None |
 | Chiari | select | 1–4 | 1–4 | 4 (all) | 4/4 | Yes | n/a | None |
 | Clonus | select | 0–2 | 0–2 | 135 (all) | 3/3 | Yes | n/a | None |
@@ -233,6 +234,27 @@ Version: Canadian C-spine Rule (Stiell et al. 2001). Method: `expression: applie
 | Rule criteria not met | low |  | 1 |
 
 Boundaries: 0→1: na → clear; 1→2: clear → high; 2→3: high → nolow; 3→4: nolow → rot; 4→5: rot → unable
+
+### CHA₂DS₂-VA
+
+Version: CHA₂DS₂-VA (2024 ESC atrial fibrillation guideline). Method: `sum`.
+
+| Component | Points |
+|---|---|
+| Congestive heart failure or LV systolic dysfunction | no=0, yes=1 |
+| Hypertension | no=0, yes=1 |
+| Age | lt65=0, 65to74=1, ge75=2 |
+| Diabetes mellitus | no=0, yes=1 |
+| Previous stroke, TIA or arterial thromboembolism | no=0, yes=2 |
+| Vascular disease (previous MI, peripheral arterial disease or aortic plaque) | no=0, yes=1 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| CHA₂DS₂-VA 0 | low | 0 | 0 |
+| CHA₂DS₂-VA 1 | informational | 1 | 1 |
+| CHA₂DS₂-VA {total} | informational | 2–8 | 2–8 |
+
+Boundaries: 0→1: low → one; 1→2: one → two
 
 ### CHA₂DS₂-VASc
 

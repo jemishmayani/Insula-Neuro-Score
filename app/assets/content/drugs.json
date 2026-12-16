@@ -3184,16 +3184,21 @@
      "Maintenance (under 50 kg, product information)",
      "Start 1 mg/kg twice daily and titrate",
      "Weight-band maximums apply; not above adult doses"
+    ],
+    [
+     "Maintenance (50 kg or more, product information)",
+     "Start 50 mg twice daily",
+     "Adult dosing"
     ]
    ],
    "calc": [
     {
-     "label": "Paediatric starting dose: 1 mg/kg per dose, twice daily",
+     "label": "Paediatric starting dose: 1 mg/kg per dose, twice daily (50 mg from 50 kg)",
      "kind": "dose",
      "group": "paediatric",
      "perKg": 1,
      "unit": "mg",
-     "max": 100,
+     "max": 50,
      "conc": 10,
      "concLabel": "10 mg/mL"
     }

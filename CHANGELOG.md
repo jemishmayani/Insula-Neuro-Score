@@ -3,6 +3,20 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [Unreleased]
+### Added
+- **CHA₂DS₂-VA score** (2024 ESC atrial fibrillation guideline): CHA₂DS₂-VASc without the sex category, 0–8, with the guideline's advice (score 1: consider anticoagulation; 2 or more: anticoagulation recommended). Listed under Stroke → Risk next to CHA₂DS₂-VASc, which now links to it. Pending clinician review like every score.
+
+### Changed
+- **Targets Android 16 (API 36)**, which Google Play requires for new apps and updates from 31 August 2026:
+  - On Android 15 and later the app is drawn edge to edge; the page now sits inside the status bar, navigation bar, camera cut-out and keyboard, and the bar areas keep the theme colours.
+  - On Android 16 the back gesture and button go through the new back callback, so open sheets and screens still close before the app is left.
+- **Settings are no longer copied into Android backups** (`allowBackup` off), so hospital letterheads and other settings stay on the phone.
+- **Every push now builds the APK** in CI, so a build problem shows before a release.
+
+### Fixed
+- **Lacosamide child dose:** the weight calculator now gives 50 mg twice daily from 50 kg, as the product information says. Before, it went up to 100 mg per dose for heavier children. A row for 50 kg or more was added to the children's dosing table.
+
 ## [0.25.1] - 2026-12-16
 ### Fixed
 - **Settings stop saving after a large letterhead:** when a hospital letterhead image does not fit in device storage, the app now undoes that one change and keeps your other settings saving. Before, every later change (favourites, recents, theme) failed to save until the app was closed, and was then lost. The message now suggests cropping the image smaller or removing another header.

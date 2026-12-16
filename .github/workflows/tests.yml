@@ -37,3 +37,16 @@ jobs:
         if: failure()
         uses: actions/upload-artifact@v4
         with: { name: ui-screenshots, path: tests/shots, if-no-files-found: ignore }
+  apk:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Android build tools
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q android-sdk-platform-23 aapt apksigner zipalign dalvik-exchange
+      - name: Build the APK (local test key; releases are signed by release.yml)
+        run: bash app/build.sh
+      - name: Keep the test APK (signed with a test key, so uninstall the store or release version before installing it)
+        uses: actions/upload-artifact@v4
+        with: { name: test-apk, path: app/build/InsulaNeuroScore.apk, retention-days: 14 }

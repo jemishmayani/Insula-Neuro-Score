@@ -95,6 +95,7 @@
      "members": [
       "abcd2",
       "chadsvasc",
+      "chadsva",
       "hasbled"
      ]
     }
@@ -3496,6 +3497,46 @@
     "tbi",
     "trauma",
     "traumatic brain injury"
+   ],
+   "status": "implemented"
+  },
+  {
+   "id": "chadsva",
+   "abbreviation": "CHA₂DS₂-VA",
+   "name": "CHA₂DS₂-VA Score",
+   "category": "stroke",
+   "summary": "Estimates thromboembolic stroke risk in atrial fibrillation, as used by the 2024 ESC guideline to guide oral anticoagulation.",
+   "aliases": [
+    "cha2ds2-va",
+    "chadsva",
+    "cha2-va",
+    "esc 2024 af",
+    "atrial fibrillation stroke risk",
+    "anticoagulation"
+   ],
+   "version": "CHA₂DS₂-VA (2024 ESC atrial fibrillation guideline)",
+   "itemType": "score",
+   "specialties": [
+    "Stroke",
+    "Neurology",
+    "Cardiology"
+   ],
+   "keywords": [
+    "af",
+    "atrial fibrillation",
+    "cerebrovascular",
+    "esc 2024",
+    "ischaemic",
+    "ischemic",
+    "lvo",
+    "score",
+    "secondary prevention",
+    "stroke",
+    "stroke mechanism and prevention",
+    "stroke risk in atrial fibrillation",
+    "stroke subtype",
+    "thrombectomy",
+    "tia"
    ],
    "status": "implemented"
   }

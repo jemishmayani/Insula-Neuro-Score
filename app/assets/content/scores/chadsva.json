@@ -1,0 +1,323 @@
+{
+ "contentVersion": "6.0.0",
+ "lastReviewed": "2026-12-16",
+ "reviewStatus": "Drafted from verified sources; pending independent clinician review before clinical release.",
+ "aliases": [
+  "cha2ds2-va",
+  "chadsva",
+  "cha2-va",
+  "esc 2024 af",
+  "atrial fibrillation stroke risk",
+  "anticoagulation"
+ ],
+ "scoringRules": [],
+ "consistencyRules": [],
+ "commonErrors": [
+  "Scoring 1 for age 75+ (it scores 2).",
+  "Adding a point for female sex (that is CHA₂DS₂-VASc).",
+  "Applying the thresholds to hypertrophic cardiomyopathy or amyloidosis, where anticoagulation is recommended regardless."
+ ],
+ "relatedScores": [
+  {
+   "id": "chadsvasc",
+   "relation": "Original version with sex category"
+  },
+  {
+   "id": "hasbled",
+   "relation": "Bleeding risk"
+  },
+  {
+   "id": "toast",
+   "relation": "Stroke mechanism"
+  }
+ ],
+ "id": "chadsva",
+ "name": "CHA₂DS₂-VA Score",
+ "abbreviation": "CHA₂DS₂-VA",
+ "category": "stroke",
+ "subcategory": "Stroke risk in atrial fibrillation",
+ "specialties": [
+  "Stroke",
+  "Neurology",
+  "Cardiology"
+ ],
+ "version": {
+  "label": "CHA₂DS₂-VA (2024 ESC atrial fibrillation guideline)",
+  "detail": "CHA₂DS₂-VASc without the sex category. Total 0–8. The original CHA₂DS₂-VASc (0–9) is a separate calculator."
+ },
+ "purpose": "Estimates thromboembolic stroke risk in atrial fibrillation, as used by the 2024 ESC guideline to guide oral anticoagulation.",
+ "intendedPopulation": "Adults with atrial fibrillation without a mechanical heart valve or moderate–severe mitral stenosis.",
+ "resultPresentation": {
+  "type": "prognostic-category",
+  "typeLabel": "Stroke risk score",
+  "meter": false
+ },
+ "inputDefinitions": [
+  {
+   "id": "chf",
+   "type": "single",
+   "label": "Congestive heart failure or LV systolic dysfunction",
+   "short": "C",
+   "options": [
+    {
+     "value": "no",
+     "label": "Absent",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Present",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "htn",
+   "type": "single",
+   "label": "Hypertension",
+   "short": "H",
+   "options": [
+    {
+     "value": "no",
+     "label": "Absent",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Present",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "single",
+   "label": "Age",
+   "short": "Age",
+   "options": [
+    {
+     "value": "lt65",
+     "label": "Under 65",
+     "points": 0
+    },
+    {
+     "value": "65to74",
+     "label": "65–74",
+     "points": 1
+    },
+    {
+     "value": "ge75",
+     "label": "75 or older",
+     "points": 2
+    }
+   ]
+  },
+  {
+   "id": "dm",
+   "type": "single",
+   "label": "Diabetes mellitus",
+   "short": "D",
+   "options": [
+    {
+     "value": "no",
+     "label": "Absent",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Present",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "stroke",
+   "type": "single",
+   "label": "Previous stroke, TIA or arterial thromboembolism",
+   "short": "S₂",
+   "options": [
+    {
+     "value": "no",
+     "label": "Absent",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Present",
+     "points": 2
+    }
+   ]
+  },
+  {
+   "id": "vasc",
+   "type": "single",
+   "label": "Vascular disease (previous MI, peripheral arterial disease or aortic plaque)",
+   "short": "V",
+   "options": [
+    {
+     "value": "no",
+     "label": "Absent",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Present",
+     "points": 1
+    }
+   ]
+  }
+ ],
+ "calculationMethod": {
+  "type": "sum",
+  "range": {
+   "min": 0,
+   "max": 8
+  },
+  "display": "{total}",
+  "share": "CHA₂DS₂-VA {total}"
+ },
+ "interpretationRules": [
+  {
+   "when": "total == 0",
+   "state": "low"
+  },
+  {
+   "when": "total == 1",
+   "state": "one"
+  },
+  {
+   "state": "two"
+  }
+ ],
+ "resultStates": [
+  {
+   "id": "low",
+   "tone": "low",
+   "label": "CHA₂DS₂-VA 0",
+   "summary": "No risk factors in the score.",
+   "range": "0",
+   "detail": "The 2024 ESC guideline does not advise anticoagulation on the score alone; reassess as risk factors change."
+  },
+  {
+   "id": "one",
+   "tone": "informational",
+   "label": "CHA₂DS₂-VA 1",
+   "summary": "One risk factor.",
+   "range": "1",
+   "detail": "The 2024 ESC guideline advises considering oral anticoagulation, weighed with bleeding risk and patient preference."
+  },
+  {
+   "id": "two",
+   "tone": "informational",
+   "label": "CHA₂DS₂-VA {total}",
+   "summary": "Two or more points: clearly raised thromboembolic risk.",
+   "range": "2–8",
+   "detail": "The 2024 ESC guideline recommends oral anticoagulation, preferably a DOAC, unless there is a mechanical valve or moderate–severe mitral stenosis."
+  }
+ ],
+ "clinicalContext": [
+  {
+   "text": "The 2024 ESC guideline's score for deciding on anticoagulation in atrial fibrillation, used with a bleeding risk assessment.",
+   "importance": "major"
+  },
+  {
+   "text": "Sex was removed because female sex is an age-dependent risk modifier rather than a risk factor; the score treats everyone the same."
+  }
+ ],
+ "clinicalInsights": [
+  {
+   "when": "stroke == 2",
+   "text": "After stroke, TIA or arterial thromboembolism the score is at least 2."
+  },
+  {
+   "text": "Anticoagulation is recommended in atrial fibrillation with hypertrophic cardiomyopathy or cardiac amyloidosis whatever the score."
+  },
+  {
+   "text": "Assess bleeding risk alongside and address modifiable risk factors."
+  }
+ ],
+ "limitations": [
+  {
+   "text": "Not for mechanical valves or moderate–severe mitral stenosis.",
+   "importance": "major"
+  },
+  "The guideline suggests it where no locally validated risk tool is used.",
+  "Event rates per point vary between cohorts.",
+  "Does not include renal function, AF burden or imaging markers."
+ ],
+ "confounders": [
+  {
+   "factor": "Undocumented history",
+   "effect": "Under-scores vascular disease or prior TIA."
+  },
+  {
+   "factor": "Definition differences",
+   "effect": "e.g. what counts as vascular disease."
+  }
+ ],
+ "whatItDoesNotTellYou": [
+  "Bleeding risk.",
+  "Whether a stroke was cardioembolic.",
+  "The choice of anticoagulant."
+ ],
+ "guideSections": {
+  "what": "A 0–8 point score of stroke risk factors in atrial fibrillation: CHA₂DS₂-VASc without the sex category.",
+  "whenToUse": "Atrial fibrillation, including after stroke or TIA, where the 2024 ESC guideline is followed.",
+  "howToPerform": "Score each factor present: CHF 1, hypertension 1, age 75+ 2, diabetes 1, prior stroke/TIA/arterial thromboembolism 2, vascular disease 1, age 65–74 1.",
+  "clinicalContext": "Score 2 or more: anticoagulation recommended. Score 1: anticoagulation considered. Weighed with bleeding risk and patient preference."
+ },
+ "sources": [
+  {
+   "citation": "Van Gelder IC, Rienstra M, Bunting KV, et al. 2024 ESC Guidelines for the management of atrial fibrillation developed in collaboration with the European Association for Cardio-Thoracic Surgery (EACTS). Eur Heart J. 2024;45(36):3314-3414."
+  }
+ ],
+ "licensing": {
+  "status": "Published score with attribution",
+  "note": "No reproduction restrictions identified."
+ },
+ "components": [
+  {
+   "id": "c_chf",
+   "label": "Congestive heart failure or LV systolic dysfunction",
+   "inputs": [
+    "chf"
+   ]
+  },
+  {
+   "id": "c_htn",
+   "label": "Hypertension",
+   "inputs": [
+    "htn"
+   ]
+  },
+  {
+   "id": "c_age",
+   "label": "Age",
+   "inputs": [
+    "age"
+   ]
+  },
+  {
+   "id": "c_dm",
+   "label": "Diabetes mellitus",
+   "inputs": [
+    "dm"
+   ]
+  },
+  {
+   "id": "c_stroke",
+   "label": "Previous stroke, TIA or arterial thromboembolism",
+   "inputs": [
+    "stroke"
+   ]
+  },
+  {
+   "id": "c_vasc",
+   "label": "Vascular disease (previous MI, peripheral arterial disease or aortic plaque)",
+   "inputs": [
+    "vasc"
+   ]
+  }
+ ],
+ "itemType": "score"
+}

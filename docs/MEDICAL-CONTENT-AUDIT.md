@@ -15,6 +15,7 @@ Legend: **Verified** = matched a primary or authoritative source; **Verified (se
 | ABCD² | ABCD² (Johnston et al. 2007) | Verified | Verified | Verified | Editorial | Verified | 6 hand-calculated cases; 72 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-10-02 |
 | ASITN/SIR collaterals | ASITN/SIR collateral flow grading (Higashida et al. 2003) | Verified | Verified | Verified | Editorial | Verified (secondary) | 3 hand-calculated cases; 5 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-10-13 |
 | ASPECTS | ASPECTS (Barber et al. 2000), non-contrast CT | Verified (secondary) | Verified | Verified | Editorial | Verified (secondary) | 5 hand-calculated cases; 1,024 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-10-02 |
+| CHA₂DS₂-VA | CHA₂DS₂-VA (2024 ESC atrial fibrillation guideline) | Verified (secondary) | Verified (secondary) | Verified | Editorial | Verified (secondary) | 6 hand-calculated cases; 96 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-12-16 |
 | CHA₂DS₂-VASc | CHA₂DS₂-VASc (Lip et al. 2010) | Verified | Verified (secondary) | Verified | Editorial | Verified (secondary) | 5 hand-calculated cases; 192 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-10-13 |
 | FAST-ED | FAST-ED (Lima et al. 2016) | Verified (secondary) | Verified (secondary) | Verified | Editorial | Verified (secondary) | 4 hand-calculated cases; 162 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-10-03 |
 | Fazekas | Fazekas scale (Fazekas et al. 1987) | Verified | Verified | Verified | Editorial | Verified (secondary) | 4 hand-calculated cases; 16 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-10-13 |
@@ -107,7 +108,7 @@ Legend: **Verified** = matched a primary or authoritative source; **Verified (se
 
 ## 2. Calculation audit
 
-All 90 implemented scores were evaluated through the production engine: **1,049,519 input combinations** (exhaustive where the input space allows; otherwise a 300,000 sample plus every extreme and one-step variant).
+All 91 implemented scores were evaluated through the production engine: **1,049,615 input combinations** (exhaustive where the input space allows; otherwise a 300,000 sample plus every extreme and one-step variant).
 
 For every score the audit confirmed: every component's point values; reachable minimum and maximum equal the declared range; every result state is reached, and only within its stated range; every threshold boundary; missing input → incomplete; not-testable input → blocked or excluded-and-flagged as designed. **Internal calculation issues found: 0.** Full per-score tables (components, states, boundaries): [CALCULATION-AUDIT.md](CALCULATION-AUDIT.md).
 
@@ -116,43 +117,44 @@ Internal consistency does not prove source fidelity: the source column above and
 ## 3. Unresolved issues
 
 1. **GCS-P**: The 1–8 'severe range' is not defined in the original publication (secondary sources only). Content now states this; clinician to confirm whether any band should be shown.
-2. **CHA₂DS₂-VASc**: Interpretation avoids per-point stroke rates and guideline treatment thresholds; clinician to confirm the wording suits local guidance.
-3. **FAST-ED**: No derivation cut-off is applied (not verified); some EMS services use question-based neglect adaptations.
-4. **LAMS**: Exact item wording ('drifts down', 'falls rapidly', 'weak grip', 'no grip') confirmed in secondary material only; check against Llanes 2004.
-5. **NIHSS**: UN (untestable) items contribute 0 and are flagged; NINDS does not define how UN enters the total. Convention to be confirmed by a stroke clinician.
-6. **NIHSS**: Only two coma auto-scoring rules (items 8, 9) are encoded, as warnings; NINDS instructions for other items in coma not encoded.
-7. **TOAST**: Subtype definitions and the probable/possible rule are paraphrased from secondary reproductions; check wording against Adams 1993.
-8. **ICH Score**: Score 6: the app states no derivation patient scored 6 (abstract reports scores up to 5); some summaries list 6 as 100%. Confirm against the paper.
-9. **ICH Score**: Removed unverified cohort size from content (sources give 152 and 161).
-10. **Marshall**: Category is derived from findings using the standard order of precedence; confirm with a neuroradiologist for mixed-lesion edge cases.
-11. **Pupils**: BTF prognosis chapter seen on braintrauma.org, not the 2000 journal print; confirm the citation details.
-12. **RTS**: The '<4' threshold is described in secondary sources as proposed for identifying severe injury; confirm wording.
-13. **Canadian C-spine**: Dangerous mechanism wording varies slightly between reproductions (e.g. ≥3 ft/1 m vs 3 feet).
-14. **Chiari**: Attribution of types to Chiari's 1891 vs 1896 papers was not confirmed; the ≥5 mm threshold is a later radiological convention.
-15. **Meyerding**: Boundary convention (e.g. exactly 25% or 50%) differs between sources; the app lists ranges as I ≤25%, II 26–50%, etc.
-16. **SLIC**: One reference encodes 'incomplete cord injury with ongoing compression' as a single 4-point neurological category; the app uses the original form (incomplete 3, plus 1 for continuous cord compression with a deficit). Totals are equivalent for incomplete injuries; confirm handling for compression with complete or root injury.
-17. **TLICS**: One secondary table reverses complete/incomplete cord points; the app follows the original (incomplete 3, complete 2).
-18. **GPA**: Middle age band printed as 50–59 or 50–60 in different reproductions; implemented as 50–60 (lowest band is >60).
-19. **Hardy**: Extrasellar stage wording varies between reproductions, and original Hardy/Wilson papers were not seen.
-20. **Revised Tokuhashi**: CONFLICT: 'Metastases in the vertebral body' is ≥3/2/1 in one reproduction and ≥3/1–2/0 in two others (WJO 2016, PMC review). Implementation uses ≥3/2/1. A user textbook table (Spine Surgery and Peripheral Nerve Surgery 2025, Table 8.1) also shows ≥3/2/1, but that table mixes the 1990 and 2005 versions, so it is weak evidence. Verify against the original 2005 paper (Spine 30:2186) before clinical use. A notice in the calculator states this.
-21. **Simpson grade**: Recurrence percentages are from the 1957 series as summarised by Radiopaedia; grade IV given as 39–44%.
-22. **Tomita**: One review table (Global Spine J 2018) gives 3 points for rapid growth; the original 2–10 range requires 4. Implementation uses 4; noted for review.
-23. **CPP**: Guideline numbers are quoted as context for severe TBI; confirm they suit local protocols.
-24. **Osmolality**: The >10 mOsm/kg osmolar gap threshold is conventional; laboratories differ.
-25. **SOFA**: Reproductions differ at some boundaries (dopamine ≤5 vs <5; creatinine >5.0 vs ≥5.0; one table gives platelets <25); implementation follows the Sepsis-3 table.
-26. **SOFA**: PaO2/FiO2 <200 without respiratory support is not explicitly assigned in the table.
-27. **EGOS**: The guideline states both 6-month and '3 months or later' timepoints; the app uses the original 6-month outcome.
-28. **Clonus**: Descriptive record, not a validated scale; clinician to confirm the wording of 'unsustained'.
-29. **Evans index**: Evans 1942 full text not seen; the 0.25–0.30 'borderline' band is reported in reviews citing the original. Clinician to confirm the three bands.
-30. **Gardner-Robertson**: Discordant PTA/SDS: HNO 2021 review states Gardner-Robertson assigns the better class while Silverstein assigns the poorer, and calls the rule contradictory; other sources assign the poorer class. The app reports both classes and assigns none. Confirm against the 1988 paper.
-31. **Lawton-Young**: No Supp-SM threshold (e.g. ≤6) is shown: not confirmed from an accessible source in this session.
-32. **Markwalder**: Originating paper: cited as Markwalder et al. J Neurosurg 1981;55:390 and Markwalder 1981 review (54:637); confirm which introduced the scale.
-33. **MTS**: StrokEngine states X definitions are identical in Tardieu and MTS, including X5 'joint immovable'; some reproductions of the MTS list X0–X4 only. Confirm against Boyd & Graham 1999.
-34. **MTS**: R2−R1 is reported as an absolute difference because angle conventions differ between joints.
-35. **Reflex grade**: The '+' notation (1+–4+) is display convention; the NINDS paper uses plain numerals. Scales that use 5 for sustained clonus are a different version and are not combined.
-36. **Suzuki stage**: Stage II description was not given by the source consulted; wording follows standard reproductions.
-37. **RASS (withheld)**: Licensing: VCU lists RASS as a licensable technology; confirm terms before reinstating.
-38. **RASS (withheld)**: Terminology: 'Drowsy' sustained awakening is '>10 s' in most sources and '≥10 s' in VCU's description.
+2. **CHA₂DS₂-VA**: Guideline full text not seen; items, thresholds and the HCM/amyloidosis statement are from two summaries. Clinician to confirm against the guideline's tables.
+3. **CHA₂DS₂-VASc**: Interpretation avoids per-point stroke rates and guideline treatment thresholds; clinician to confirm the wording suits local guidance.
+4. **FAST-ED**: No derivation cut-off is applied (not verified); some EMS services use question-based neglect adaptations.
+5. **LAMS**: Exact item wording ('drifts down', 'falls rapidly', 'weak grip', 'no grip') confirmed in secondary material only; check against Llanes 2004.
+6. **NIHSS**: UN (untestable) items contribute 0 and are flagged; NINDS does not define how UN enters the total. Convention to be confirmed by a stroke clinician.
+7. **NIHSS**: Only two coma auto-scoring rules (items 8, 9) are encoded, as warnings; NINDS instructions for other items in coma not encoded.
+8. **TOAST**: Subtype definitions and the probable/possible rule are paraphrased from secondary reproductions; check wording against Adams 1993.
+9. **ICH Score**: Score 6: the app states no derivation patient scored 6 (abstract reports scores up to 5); some summaries list 6 as 100%. Confirm against the paper.
+10. **ICH Score**: Removed unverified cohort size from content (sources give 152 and 161).
+11. **Marshall**: Category is derived from findings using the standard order of precedence; confirm with a neuroradiologist for mixed-lesion edge cases.
+12. **Pupils**: BTF prognosis chapter seen on braintrauma.org, not the 2000 journal print; confirm the citation details.
+13. **RTS**: The '<4' threshold is described in secondary sources as proposed for identifying severe injury; confirm wording.
+14. **Canadian C-spine**: Dangerous mechanism wording varies slightly between reproductions (e.g. ≥3 ft/1 m vs 3 feet).
+15. **Chiari**: Attribution of types to Chiari's 1891 vs 1896 papers was not confirmed; the ≥5 mm threshold is a later radiological convention.
+16. **Meyerding**: Boundary convention (e.g. exactly 25% or 50%) differs between sources; the app lists ranges as I ≤25%, II 26–50%, etc.
+17. **SLIC**: One reference encodes 'incomplete cord injury with ongoing compression' as a single 4-point neurological category; the app uses the original form (incomplete 3, plus 1 for continuous cord compression with a deficit). Totals are equivalent for incomplete injuries; confirm handling for compression with complete or root injury.
+18. **TLICS**: One secondary table reverses complete/incomplete cord points; the app follows the original (incomplete 3, complete 2).
+19. **GPA**: Middle age band printed as 50–59 or 50–60 in different reproductions; implemented as 50–60 (lowest band is >60).
+20. **Hardy**: Extrasellar stage wording varies between reproductions, and original Hardy/Wilson papers were not seen.
+21. **Revised Tokuhashi**: CONFLICT: 'Metastases in the vertebral body' is ≥3/2/1 in one reproduction and ≥3/1–2/0 in two others (WJO 2016, PMC review). Implementation uses ≥3/2/1. A user textbook table (Spine Surgery and Peripheral Nerve Surgery 2025, Table 8.1) also shows ≥3/2/1, but that table mixes the 1990 and 2005 versions, so it is weak evidence. Verify against the original 2005 paper (Spine 30:2186) before clinical use. A notice in the calculator states this.
+22. **Simpson grade**: Recurrence percentages are from the 1957 series as summarised by Radiopaedia; grade IV given as 39–44%.
+23. **Tomita**: One review table (Global Spine J 2018) gives 3 points for rapid growth; the original 2–10 range requires 4. Implementation uses 4; noted for review.
+24. **CPP**: Guideline numbers are quoted as context for severe TBI; confirm they suit local protocols.
+25. **Osmolality**: The >10 mOsm/kg osmolar gap threshold is conventional; laboratories differ.
+26. **SOFA**: Reproductions differ at some boundaries (dopamine ≤5 vs <5; creatinine >5.0 vs ≥5.0; one table gives platelets <25); implementation follows the Sepsis-3 table.
+27. **SOFA**: PaO2/FiO2 <200 without respiratory support is not explicitly assigned in the table.
+28. **EGOS**: The guideline states both 6-month and '3 months or later' timepoints; the app uses the original 6-month outcome.
+29. **Clonus**: Descriptive record, not a validated scale; clinician to confirm the wording of 'unsustained'.
+30. **Evans index**: Evans 1942 full text not seen; the 0.25–0.30 'borderline' band is reported in reviews citing the original. Clinician to confirm the three bands.
+31. **Gardner-Robertson**: Discordant PTA/SDS: HNO 2021 review states Gardner-Robertson assigns the better class while Silverstein assigns the poorer, and calls the rule contradictory; other sources assign the poorer class. The app reports both classes and assigns none. Confirm against the 1988 paper.
+32. **Lawton-Young**: No Supp-SM threshold (e.g. ≤6) is shown: not confirmed from an accessible source in this session.
+33. **Markwalder**: Originating paper: cited as Markwalder et al. J Neurosurg 1981;55:390 and Markwalder 1981 review (54:637); confirm which introduced the scale.
+34. **MTS**: StrokEngine states X definitions are identical in Tardieu and MTS, including X5 'joint immovable'; some reproductions of the MTS list X0–X4 only. Confirm against Boyd & Graham 1999.
+35. **MTS**: R2−R1 is reported as an absolute difference because angle conventions differ between joints.
+36. **Reflex grade**: The '+' notation (1+–4+) is display convention; the NINDS paper uses plain numerals. Scales that use 5 for sustained clonus are a different version and are not combined.
+37. **Suzuki stage**: Stage II description was not given by the source consulted; wording follows standard reproductions.
+38. **RASS (withheld)**: Licensing: VCU lists RASS as a licensable technology; confirm terms before reinstating.
+39. **RASS (withheld)**: Terminology: 'Drowsy' sustained awakening is '>10 s' in most sources and '≥10 s' in VCU's description.
 
 ### Applies to all scores
 - **Limitations, confounders and clinical-context text** is editorial (source-supported, not scoring rules) and requires clinician review.
@@ -166,6 +168,7 @@ Internal consistency does not prove source fidelity: the source column above and
 
 **Interpretation or wording (review before release):**
 - **GCS-P**
+- **CHA₂DS₂-VA**
 - **CHA₂DS₂-VASc**
 - **CPP**
 - **Canadian C-spine**
@@ -197,7 +200,7 @@ Internal consistency does not prove source fidelity: the source column above and
 - **TOAST**
 - **Tomita**
 
-**Secondary-source verification only (confirm against primary full text):** ASITN/SIR collaterals, ASPECTS, CHA₂DS₂-VASc, FAST-ED, Fazekas, HAS-BLED, LAMS, mTICI, Oxfordshire (OCSP), pc-ASPECTS, RACE, TOAST, BAT score, Graeb, ICH volume (ABC/2), Fisher, Hunt & Hess, Canadian CT Head, ISS, Marshall, Pupils, Rotterdam, RTS, TRISS, Canadian C-spine, Chiari, Frankel, Levine-Edwards, Meyerding, mJOA, Modic, Nurick, Pfirrmann, Schizas, SLIC, Hardy, Knosp, Koos, KPS, Lansky, Revised Tokuhashi, Simpson grade, Tomita, Osmolality, STESS, GBS disability, Borden, Clonus, Cognard, Engel, Evans index, Gardner-Robertson, House-Brackmann, Lawton-Young, Markwalder, MAS, MRC power, MRC-SS, MTS, Plantar, Raymond-Roy, Seddon, Spetzler-Martin, Sunderland, Suzuki stage.
+**Secondary-source verification only (confirm against primary full text):** ASITN/SIR collaterals, ASPECTS, CHA₂DS₂-VA, CHA₂DS₂-VASc, FAST-ED, Fazekas, HAS-BLED, LAMS, mTICI, Oxfordshire (OCSP), pc-ASPECTS, RACE, TOAST, BAT score, Graeb, ICH volume (ABC/2), Fisher, Hunt & Hess, Canadian CT Head, ISS, Marshall, Pupils, Rotterdam, RTS, TRISS, Canadian C-spine, Chiari, Frankel, Levine-Edwards, Meyerding, mJOA, Modic, Nurick, Pfirrmann, Schizas, SLIC, Hardy, Knosp, Koos, KPS, Lansky, Revised Tokuhashi, Simpson grade, Tomita, Osmolality, STESS, GBS disability, Borden, Clonus, Cognard, Engel, Evans index, Gardner-Robertson, House-Brackmann, Lawton-Young, Markwalder, MAS, MRC power, MRC-SS, MTS, Plantar, Raymond-Roy, Seddon, Spetzler-Martin, Sunderland, Suzuki stage.
 
 **Withheld (not shown in the app):** FOUR (Licensing); mGraeb (Verification); AIS (Licensing / version); ODI (Licensing); Tokuhashi (1990) (Verification); RASS (Licensing); JOA (Version); SOFA-2 (Verification); DS-GPA (Version); Sunnybrook (Verification / licensing); Paediatric GCS (Version); EMSE (Verification); RANO (Version); McDonald 2017 (Scope); WHO CNS5 (Scope); AO Spine (Licensing); EDSS (Licensing); ALSFRS-R (Licensing); CAM-ICU (Licensing); BD/DNC checklist (Scope). Reasons: [CONTENT-AUDIT.md](CONTENT-AUDIT.md).
 

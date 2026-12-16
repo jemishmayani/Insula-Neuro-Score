@@ -12,8 +12,11 @@ import android.os.Build;
 import android.os.Bundle;
 import android.print.PrintAttributes;
 import android.print.PrintManager;
+import android.view.Gravity;
 import android.view.View;
+import android.view.ViewGroup;
 import android.view.Window;
+import android.view.WindowInsets;
 import android.webkit.JavascriptInterface;
 import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
@@ -22,12 +25,16 @@ import android.webkit.WebResourceResponse;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.widget.FrameLayout;
 import android.widget.Toast;
 
 import java.io.ByteArrayInputStream;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.InputStream;
+import java.lang.reflect.InvocationHandler;
+import java.lang.reflect.Method;
+import java.lang.reflect.Proxy;
 import java.util.HashMap;
 import java.util.Map;
 
@@ -41,6 +48,11 @@ public class MainActivity extends Activity {
     static final String HOST = "app.insula.local";
     static final String ORIGIN = "https://" + HOST + "/";
     private WebView web;
+    // Android 15+ draws apps edge to edge (behind the status and navigation bars) and ignores bar colours.
+    // The WebView sits inside the bars' insets; the frame paints the navigation-bar area and statusBg the
+    // status-bar area in the theme colours that applyBars would otherwise give the bars themselves.
+    private FrameLayout frame;
+    private View statusBg;
     private ValueCallback<Uri[]> fileCallback;   // pending image choice (hospital letterhead in Settings)
     private static final int PICK_IMAGE = 7;
     private boolean restoreBarsOnResume = false, lastDark = false;
@@ -94,6 +106,73 @@ public class MainActivity extends Activity {
         if (!dark && Build.VERSION.SDK_INT >= 26) flags |= 0x00000010; // SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR
         w.getDecorView().setSystemUiVisibility(flags);
         if (web != null) web.setBackgroundColor(c);
+        if (frame != null) frame.setBackgroundColor(c);
+        if (statusBg != null) statusBg.setBackgroundColor(Color.parseColor(dark ? "#1E4A7C" : "#123C69"));
+    }
+
+    /** Left, top, right and bottom insets of the system bars, display cutout and keyboard (Android 11+ API, by reflection
+        because the app compiles against an older platform). Falls back to the system-window insets. */
+    private static int[] barInsets(WindowInsets in) {
+        try {
+            Class<?> type = Class.forName("android.view.WindowInsets$Type");
+            int mask = (Integer) type.getMethod("systemBars").invoke(null) | (Integer) type.getMethod("ime").invoke(null)
+                     | (Integer) type.getMethod("displayCutout").invoke(null);
+            Object i = WindowInsets.class.getMethod("getInsets", int.class).invoke(in, mask);
+            Class<?> c = i.getClass();
+            return new int[] { c.getField("left").getInt(i), c.getField("top").getInt(i), c.getField("right").getInt(i), c.getField("bottom").getInt(i) };
+        } catch (Exception e) {
+            return new int[] { in.getSystemWindowInsetLeft(), in.getSystemWindowInsetTop(), in.getSystemWindowInsetRight(), in.getSystemWindowInsetBottom() };
+        }
+    }
+
+    private void fitInsideBars() {
+        frame.setOnApplyWindowInsetsListener(new View.OnApplyWindowInsetsListener() {
+            public WindowInsets onApplyWindowInsets(View v, WindowInsets in) {
+                int[] b = barInsets(in);
+                FrameLayout.LayoutParams wl = (FrameLayout.LayoutParams) web.getLayoutParams();
+                wl.setMargins(b[0], b[1], b[2], b[3]);   // the bottom inset includes the keyboard, so pages resize as with adjustResize
+                web.setLayoutParams(wl);
+                FrameLayout.LayoutParams sl = (FrameLayout.LayoutParams) statusBg.getLayoutParams();
+                sl.height = b[1];
+                statusBg.setLayoutParams(sl);
+                return in.consumeSystemWindowInsets();
+            }
+        });
+        // Keep the 3-button navigation bar the page colour rather than a translucent scrim.
+        try { Window.class.getMethod("setNavigationBarContrastEnforced", boolean.class).invoke(getWindow(), false); } catch (Exception ignored) { }
+    }
+
+    /** Android 16 no longer calls onBackPressed for apps that target it: back arrives through an OnBackInvokedCallback
+        (Android 13+ API, registered by reflection). Older versions keep using onBackPressed below. */
+    private void registerBack() {
+        try {
+            Class<?> cb = Class.forName("android.window.OnBackInvokedCallback");
+            Class<?> disp = Class.forName("android.window.OnBackInvokedDispatcher");
+            Object callback = Proxy.newProxyInstance(cb.getClassLoader(), new Class<?>[] { cb }, new InvocationHandler() {
+                public Object invoke(Object proxy, Method m, Object[] args) {
+                    String n = m.getName();
+                    if (n.equals("onBackInvoked")) { goBack(); return null; }
+                    if (n.equals("hashCode")) return System.identityHashCode(proxy);
+                    if (n.equals("equals")) return proxy == args[0];
+                    if (n.equals("toString")) return "InsulaBack";
+                    return null;
+                }
+            });
+            Object dispatcher = Activity.class.getMethod("getOnBackInvokedDispatcher").invoke(this);
+            disp.getMethod("registerOnBackInvokedCallback", int.class, cb).invoke(dispatcher, 0, callback);   // PRIORITY_DEFAULT
+        } catch (Exception ignored) { }
+    }
+
+    /** Back: the page closes its own sheet or screen first; otherwise the app leaves as the system would. */
+    private void goBack() {
+        if (web == null) { leave(); return; }
+        web.evaluateJavascript("window.handleBack ? window.handleBack() : false", new ValueCallback<String>() {
+            public void onReceiveValue(String handled) { if (!"true".equals(handled)) leave(); }
+        });
+    }
+    private void leave() {
+        if (Build.VERSION.SDK_INT < 36) { MainActivity.super.onBackPressed(); return; }
+        if (isTaskRoot()) moveTaskToBack(true); else finish();   // Android 12+ keeps a root activity alive on back
     }
 
     private boolean systemDark() {
@@ -173,7 +252,14 @@ public class MainActivity extends Activity {
                 return true;
             }
         });
-        setContentView(web);
+        frame = new FrameLayout(this);
+        statusBg = new View(this);
+        frame.addView(web, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT));
+        frame.addView(statusBg, new FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, 0, Gravity.TOP));
+        applyBars(lastDark);
+        if (Build.VERSION.SDK_INT >= 35) fitInsideBars();
+        if (Build.VERSION.SDK_INT >= 36) registerBack();
+        setContentView(frame);
         if (savedInstanceState != null) web.restoreState(savedInstanceState);
         else web.loadUrl(ORIGIN + "index.html");
     }
@@ -214,12 +300,5 @@ public class MainActivity extends Activity {
     }
 
     @Override
-    public void onBackPressed() {
-        if (web == null) { super.onBackPressed(); return; }
-        web.evaluateJavascript("window.handleBack ? window.handleBack() : false", new ValueCallback<String>() {
-            public void onReceiveValue(String handled) {
-                if (!"true".equals(handled)) MainActivity.super.onBackPressed();
-            }
-        });
-    }
+    public void onBackPressed() { goBack(); }   // Android 15 and older
 }

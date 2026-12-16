@@ -18,6 +18,10 @@
   {
    "id": "chadsvasc",
    "relation": "Stroke risk"
+  },
+  {
+   "id": "chadsva",
+   "relation": "Stroke risk (ESC 2024)"
   }
  ],
  "id": "hasbled",

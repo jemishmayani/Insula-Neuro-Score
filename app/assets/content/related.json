@@ -282,6 +282,7 @@
     "toast",
     "ocsp",
     "chadsvasc",
+    "chadsva",
     "hasbled"
    ],
    "description": "Mechanism, syndrome and atrial fibrillation risk scores used after ischaemic stroke."

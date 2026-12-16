@@ -4,8 +4,9 @@ RELATED = {
     # v0.12
     "toast": [("ocsp", "Clinical syndrome"), ("nihss", "Deficit severity"), ("chadsvasc", "AF stroke risk")],
     "ocsp": [("toast", "Mechanism"), ("nihss", "Deficit severity")],
-    "chadsvasc": [("hasbled", "Bleeding risk"), ("toast", "Stroke mechanism"), ("abcd2", "Risk after TIA")],
-    "hasbled": [("chadsvasc", "Stroke risk")],
+    "chadsvasc": [("chadsva", "2024 ESC version without sex"), ("hasbled", "Bleeding risk"), ("toast", "Stroke mechanism"), ("abcd2", "Risk after TIA")],
+    "chadsva": [("chadsvasc", "Original version with sex category"), ("hasbled", "Bleeding risk"), ("toast", "Stroke mechanism")],
+    "hasbled": [("chadsvasc", "Stroke risk"), ("chadsva", "Stroke risk (ESC 2024)")],
     "mtici": [("collaterals", "Collateral grade"), ("aspects", "Early ischaemic change"), ("nihss", "Deficit severity")],
     "collaterals": [("mtici", "Reperfusion grade"), ("aspects", "Early ischaemic change")],
     "fazekas": [("toast", "Small-vessel occlusion subtype")],
@@ -310,7 +311,7 @@ CLUSTERS += [
 
 CLUSTERS += [
  {"id": "stroke-mechanism", "title": "Stroke mechanism and prevention", "keywords": ["stroke subtype", "secondary prevention", "atrial fibrillation"],
-  "members": ["toast", "ocsp", "chadsvasc", "hasbled"], "description": "Mechanism, syndrome and atrial fibrillation risk scores used after ischaemic stroke."},
+  "members": ["toast", "ocsp", "chadsvasc", "chadsva", "hasbled"], "description": "Mechanism, syndrome and atrial fibrillation risk scores used after ischaemic stroke."},
  {"id": "thrombectomy", "title": "Thrombectomy", "keywords": ["thrombectomy", "reperfusion", "lvo"],
   "members": ["aspects", "collaterals", "mtici"], "description": "Imaging selection and angiographic grades around endovascular treatment."},
  {"id": "ich-expansion", "title": "ICH volume and expansion", "keywords": ["haematoma", "hematoma", "expansion"],
@@ -342,7 +343,7 @@ CATEGORY_KEYWORDS = {
     "functional": ["outcome", "disability", "function", "functional"],
     "neurocritical": ["icu", "critical care", "intensive care"],
 }
-EXTRA_KEYWORDS = {"toast": ["ischaemic stroke", "ischemic stroke"], "ocsp": ["stroke syndrome"], "chadsvasc": ["atrial fibrillation", "af"], "hasbled": ["bleeding", "atrial fibrillation"],
+EXTRA_KEYWORDS = {"toast": ["ischaemic stroke", "ischemic stroke"], "ocsp": ["stroke syndrome"], "chadsvasc": ["atrial fibrillation", "af"], "chadsva": ["atrial fibrillation", "af", "esc 2024"], "hasbled": ["bleeding", "atrial fibrillation"],
                   "mtici": ["thrombectomy", "reperfusion"], "collaterals": ["thrombectomy"], "fazekas": ["white matter", "mri"], "ichvolume": ["haematoma", "hematoma"], "bat": ["haematoma expansion"],
                   "suzuki": ["moyamoya"], "raymondroy": ["aneurysm", "coiling"], "cchr": ["head injury", "ct head"], "nexus": ["c-spine", "neck"], "ccsr": ["c-spine", "neck"],
                   "slic": ["cervical spine"], "tlics": ["thoracolumbar"], "andersondalonzo": ["odontoid", "dens"], "levineedwards": ["hangman"], "pfirrmann": ["disc"], "modic": ["endplate"],

@@ -569,6 +569,97 @@
   "issues": []
  },
  {
+  "id": "chadsva",
+  "abbreviation": "CHA₂DS₂-VA",
+  "version": "CHA₂DS₂-VA (2024 ESC atrial fibrillation guideline)",
+  "method": "sum",
+  "declared": {
+   "min": 0,
+   "max": 8
+  },
+  "reachMin": 0,
+  "reachMax": 8,
+  "space": 96,
+  "evaluated": 96,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 96
+  },
+  "components": [
+   {
+    "id": "chf",
+    "label": "Congestive heart failure or LV systolic dysfunction",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "htn",
+    "label": "Hypertension",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "age",
+    "label": "Age",
+    "type": "single",
+    "points": "lt65=0, 65to74=1, ge75=2",
+    "nt": ""
+   },
+   {
+    "id": "dm",
+    "label": "Diabetes mellitus",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "stroke",
+    "label": "Previous stroke, TIA or arterial thromboembolism",
+    "type": "single",
+    "points": "no=0, yes=2",
+    "nt": ""
+   },
+   {
+    "id": "vasc",
+    "label": "Vascular disease (previous MI, peripheral arterial disease or aortic plaque)",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "low",
+    "label": "CHA₂DS₂-VA 0",
+    "tone": "low",
+    "declared": "0",
+    "reached": "0"
+   },
+   {
+    "id": "one",
+    "label": "CHA₂DS₂-VA 1",
+    "tone": "informational",
+    "declared": "1",
+    "reached": "1"
+   },
+   {
+    "id": "two",
+    "label": "CHA₂DS₂-VA {total}",
+    "tone": "informational",
+    "declared": "2–8",
+    "reached": "2–8"
+   }
+  ],
+  "boundaries": [
+   "0→1: low → one",
+   "1→2: one → two"
+  ],
+  "nt": [],
+  "issues": []
+ },
+ {
   "id": "chadsvasc",
   "abbreviation": "CHA₂DS₂-VASc",
   "version": "CHA₂DS₂-VASc (Lip et al. 2010)",

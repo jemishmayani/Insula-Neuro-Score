@@ -1,6 +1,6 @@
 # Content audit
 
-Generated from shipped content (catalogue v6.0.0). **90 implemented**, **20 withheld** and **7 planned** (neither shown in the app), 0 unverified.
+Generated from shipped content (catalogue v6.0.0). **91 implemented**, **20 withheld** and **7 planned** (neither shown in the app), 0 unverified.
 
 All implemented content was verified against the cited sources before implementation and is pending independent clinician review.
 
@@ -15,6 +15,7 @@ All implemented content was verified against the cited sources before implementa
 | ABCD² | Stroke | ABCD² (Johnston et al. 2007) | Yes | Yes: 6 manually verified cases; all-combination sweep; UI walkthrough | Johnston et al. 2007 (doi:10.1016/S0140-6736(07)60150-0) | 2026-10-02 (clinician review pending) | Published score, original wording |
 | ASITN/SIR collaterals | Stroke | ASITN/SIR collateral flow grading (Higashida et al. 2003) | Yes | Yes: 3 manually verified cases; all-combination sweep; UI walkthrough | Higashida et al. 2003 | 2026-10-13 (clinician review pending) | Published grading with attribution |
 | ASPECTS | Stroke | ASPECTS (Barber et al. 2000), non-contrast CT | Yes | Yes: 5 manually verified cases; all-combination sweep; UI walkthrough | Barber et al. 2000 | 2026-10-02 (clinician review pending) | Published scoring method, original wording |
+| CHA₂DS₂-VA | Stroke | CHA₂DS₂-VA (2024 ESC atrial fibrillation guideline) | Yes | Yes: 6 manually verified cases; all-combination sweep; UI walkthrough | Van et al. 2024 | 2026-12-16 (clinician review pending) | Published score with attribution |
 | CHA₂DS₂-VASc | Stroke | CHA₂DS₂-VASc (Lip et al. 2010) | Yes | Yes: 5 manually verified cases; all-combination sweep; UI walkthrough | Lip et al. 2010 | 2026-10-13 (clinician review pending) | Published score with attribution |
 | FAST-ED | Stroke | FAST-ED (Lima et al. 2016) | Yes | Yes: 4 manually verified cases; all-combination sweep; UI walkthrough | Lima et al. 2016 | 2026-10-03 (clinician review pending) | Published scale, original wording |
 | Fazekas | Stroke | Fazekas scale (Fazekas et al. 1987) | Yes | Yes: 4 manually verified cases; all-combination sweep; UI walkthrough | Fazekas et al. 1987 | 2026-10-13 (clinician review pending) | Published scale with attribution |

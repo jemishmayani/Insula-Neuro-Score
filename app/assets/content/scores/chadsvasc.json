@@ -15,9 +15,13 @@
  "commonErrors": [
   "Scoring 1 for age 75+ (it scores 2).",
   "Treating female sex alone as a risk factor.",
-  "Mixing with the CHA₂DS₂-VA version."
+  "Mixing with the CHA₂DS₂-VA version (use its own calculator)."
  ],
  "relatedScores": [
+  {
+   "id": "chadsva",
+   "relation": "2024 ESC version without sex"
+  },
   {
    "id": "hasbled",
    "relation": "Bleeding risk"
@@ -43,7 +47,7 @@
  ],
  "version": {
   "label": "CHA₂DS₂-VASc (Lip et al. 2010)",
-  "detail": "Total 0–9. The 2024 ESC guideline's CHA₂DS₂-VA (sex category removed) is a different version and is not combined."
+  "detail": "Total 0–9. The 2024 ESC guideline's CHA₂DS₂-VA (sex category removed) is a separate calculator."
  },
  "purpose": "Estimates thromboembolic stroke risk in non-valvular atrial fibrillation.",
  "intendedPopulation": "Adults with atrial fibrillation without moderate-severe mitral stenosis or mechanical valves.",

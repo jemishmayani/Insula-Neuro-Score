@@ -1,0 +1,125 @@
+{
+ "scoreId": "chadsva",
+ "cases": [
+  {
+   "name": "no factors",
+   "answers": {
+    "chf": "no",
+    "htn": "no",
+    "age": "lt65",
+    "dm": "no",
+    "stroke": "no",
+    "vasc": "no"
+   },
+   "expect": {
+    "total": 0,
+    "state": "low"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "0",
+    "source": "Manual calculation from the 2024 ESC CHA₂DS₂-VA scoring rules"
+   }
+  },
+  {
+   "name": "hypertension only",
+   "answers": {
+    "chf": "no",
+    "htn": "yes",
+    "age": "lt65",
+    "dm": "no",
+    "stroke": "no",
+    "vasc": "no"
+   },
+   "expect": {
+    "total": 1,
+    "state": "one"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1 (H)",
+    "source": "Manual calculation from the 2024 ESC CHA₂DS₂-VA scoring rules"
+   }
+  },
+  {
+   "name": "age 65–74 only",
+   "answers": {
+    "chf": "no",
+    "htn": "no",
+    "age": "65to74",
+    "dm": "no",
+    "stroke": "no",
+    "vasc": "no"
+   },
+   "expect": {
+    "total": 1,
+    "state": "one"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1 (age 65–74)",
+    "source": "Manual calculation from the 2024 ESC CHA₂DS₂-VA scoring rules"
+   }
+  },
+  {
+   "name": "age 75 or older only",
+   "answers": {
+    "chf": "no",
+    "htn": "no",
+    "age": "ge75",
+    "dm": "no",
+    "stroke": "no",
+    "vasc": "no"
+   },
+   "expect": {
+    "total": 2,
+    "state": "two"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "2 (age ≥75)",
+    "source": "Manual calculation from the 2024 ESC CHA₂DS₂-VA scoring rules"
+   }
+  },
+  {
+   "name": "previous stroke only",
+   "answers": {
+    "chf": "no",
+    "htn": "no",
+    "age": "lt65",
+    "dm": "no",
+    "stroke": "yes",
+    "vasc": "no"
+   },
+   "expect": {
+    "total": 2,
+    "state": "two"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "2 (S₂)",
+    "source": "Manual calculation from the 2024 ESC CHA₂DS₂-VA scoring rules"
+   }
+  },
+  {
+   "name": "all factors",
+   "answers": {
+    "chf": "yes",
+    "htn": "yes",
+    "age": "ge75",
+    "dm": "yes",
+    "stroke": "yes",
+    "vasc": "yes"
+   },
+   "expect": {
+    "total": 8,
+    "state": "two"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1+1+2+1+2+1 = 8",
+    "source": "Manual calculation from the 2024 ESC CHA₂DS₂-VA scoring rules"
+   }
+  }
+ ]
+}
