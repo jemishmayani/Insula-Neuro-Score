@@ -7,6 +7,16 @@ The app is **not clinically ready** in any version listed here; see [docs/MEDICA
 ### Added
 - **Check for updates** in Settings → About: reads the latest release number from the app's public GitHub release page and, when a newer version exists, shows its version and date with buttons to download the APK or read what is new. This is the only time the app goes online, and only when the button is tapped; the app now holds Android's INTERNET permission for it. Nothing about the user or patients is sent.
 - **Editable operation name on consent and refusal / LAMA forms:** the standard name is filled in and can be changed to match the operation planned (approach, side, level). The edited name is used in the preview, Copy text and Print / PDF, and "Use the standard name" puts it back. Like every other detail typed on these forms it stays on the screen only.
+- **61 new drug monographs (91 in all)**, each with doses checked against a cited label (DailyMed, UK SmPC) or guideline and marked pending pharmacist review:
+  - **Antimicrobials:** ceftriaxone, cefuroxime, cefepime, ceftazidime, meropenem, piperacillin-tazobactam, vancomycin, linezolid, metronidazole, ampicillin, aciclovir, with separate CNS (meningitis and ventriculitis) doses.
+  - **Corticosteroids:** prednisolone, fludrocortisone.
+  - **Antiseizure medicines:** carbamazepine, oxcarbazepine, lamotrigine, topiramate, clobazam, clonazepam, brivaracetam.
+  - **Outpatient neuro and spine:** pregabalin, gabapentin, amitriptyline, duloxetine, baclofen, tizanidine, acetazolamide, pantoprazole, ondansetron, aspirin, clopidogrel, atorvastatin.
+  - **Paracetamol and NSAIDs:** paracetamol, ibuprofen, diclofenac, ketorolac, naproxen, etoricoxib, celecoxib.
+  - **Opioids and reversal:** morphine, fentanyl, remifentanil, tramadol, tapentadol, naloxone.
+  - **Sedatives, induction and anaesthetic agents:** dexmedetomidine, ketamine, etomidate, thiopental, sevoflurane.
+  - **Local anaesthetics:** lidocaine, bupivacaine, ropivacaine.
+  - **Paralytics and reversal:** rocuronium, suxamethonium, vecuronium, atracurium, cisatracurium, sugammadex, neostigmine, glycopyrronium.
 
 ### Changed
 - **About is organised into sections:** the app card with the installed version, Updates, What is inside (counts read from the content itself, so they never go stale), Privacy and safety, and More (release notes and source code, design system).

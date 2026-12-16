@@ -1,9 +1,10 @@
 # -*- coding: utf-8 -*-
 """Schema for the Drugs module. validate() returns a list of problems; build_drugs.py fails on any.
-Tiers: every drug has the core page fields; drugs in neuro.FULL must also carry every full-page field."""
+Tiers: every drug has the core page fields; drugs in neuro.FULL must also carry every full-page field.
+Protocol links (topics) are optional: a monograph need not belong to a protocol page, but any it names must exist."""
 import re
 
-CORE = ["id", "name", "class", "topics", "pd", "pk", "indications", "dosing", "contra", "interactions", "adverse", "monitor", "refs"]
+CORE = ["id", "name", "class", "pd", "pk", "indications", "dosing", "contra", "interactions", "adverse", "monitor", "refs"]
 FULL = ["synonyms", "tags", "status", "moa", "adult", "paeds", "calc", "admin", "renal", "hepatic", "neuro_ae", "targets", "pitfalls", "summary", "links", "cites"]
 STATUSES = {"pending_review", "verified"}
 CALC_KINDS = {"dose", "volume", "rate", "hourly"}
@@ -36,6 +37,7 @@ def validate(drugs, topics, sources, score_ids, consent_ids, full_ids, alert_typ
             if a.get("type") not in alert_types or not a.get("text"): P.append(f"{i}: alert needs a known type and text: {a}")
         for r in d.get("refs", []):
             if r not in sources: P.append(f"{i}: unknown reference '{r}'")
+        if not isinstance(d.get("topics"), list): P.append(f"{i}: topics must be a list (empty when the drug has no protocol page)")
         for t in d.get("topics", []):
             if t not in tids: P.append(f"{i}: unknown topic '{t}'")
         for s in _texts(d):

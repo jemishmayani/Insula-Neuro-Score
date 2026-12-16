@@ -6,23 +6,51 @@ import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..", ".."); A = os.path.join(ROOT, "app", "assets", "content")
 sys.path.insert(0, HERE)
 import topics as T, monographs as MO, neuro as N, indications as IN, alerts as AL, families as FA, schema
+import importlib
+# Further monograph batches (v0.27+): each module has SOURCES, DRUGS, IND, ALERTS, TERMS and FAMILIES
+# (family id, title or None to join an existing family, [drug ids]).
+BATCHES = [importlib.import_module(m) for m in ("more_antimicrobials", "more_steroids_asm", "more_opd", "more_analgesics", "more_opioids", "more_anaesthesia", "more_nmb") if os.path.exists(os.path.join(HERE, m + ".py"))]
 
 
 def tup(o):   # tuples → lists, as in JSON
     return json.loads(json.dumps(o))
 
 
+def merged():
+    """Indications, alerts, link terms and families from the original files plus every batch (a batch may add drugs
+    to an existing family by giving its id with title None)."""
+    ind = dict(IN.IND); alerts = dict(AL.ALERTS); terms = dict(FA.TERMS); fams = [[f, t, list(ids)] for f, t, ids in FA.FAMILIES]
+    for B in BATCHES:
+        for k, v in B.IND.items():
+            if k in ind: raise SystemExit(f"{B.__name__}: indications for {k} already defined")
+            ind[k] = v
+        alerts.update(B.ALERTS); terms.update(getattr(B, "TERMS", {}))
+        for f, t, ids in B.FAMILIES:
+            have = next((x for x in fams if x[0] == f), None)
+            if have: have[2] += [i for i in ids if i not in have[2]]
+            elif t: fams.append([f, t, list(ids)])
+            else: raise SystemExit(f"{B.__name__}: family {f} needs a title")
+    return ind, alerts, terms, [tuple(x) for x in fams]
+
+
+IND, ALERTS, TERMS, FAMILIES = merged()
+
+
 def assemble():
     sources = dict(T.SOURCES); sources.update(MO.MORE_SOURCES); sources.update(N.NEW_SOURCES)
     core = [dict(d) for d in MO.DRUGS] + [dict(N.LACOSAMIDE_CORE)]
+    for B in BATCHES:
+        dup = set(B.SOURCES) & set(sources)
+        if dup: raise SystemExit(f"{B.__name__}: source ids already defined elsewhere: {sorted(dup)}")
+        sources.update(B.SOURCES); core += [dict(d) for d in B.DRUGS]
     by = {d["id"]: d for d in core}
     for i, extra in N.FULL.items():
         if i in by: by[i].update(extra)
     for i, d in by.items():   # indications across all specialties, and safety alerts as tappable indicators
-        d["indications"] = [{"area": a, "items": [{"text": t, "note": n} for t, n in items]} for a, items in IN.IND.get(i, [])]
-        d["alerts"] = [{"type": t, "text": x} for t, x in AL.ALERTS.get(i, [])]
-        d["family"] = next((f for f, _, ids in FA.FAMILIES if i in ids), None)
-        d["terms"] = FA.TERMS.get(i, [d["name"].split(" (")[0].lower()])
+        d["indications"] = [{"area": a, "items": [{"text": t, "note": n} for t, n in items]} for a, items in IND.get(i, [])]
+        d["alerts"] = [{"type": t, "text": x} for t, x in ALERTS.get(i, [])]
+        d["family"] = next((f for f, _, ids in FAMILIES if i in ids), None)
+        d["terms"] = TERMS.get(i, [d["name"].split(" (")[0].lower()])
     drugs = tup(sorted(by.values(), key=lambda d: d["name"].lower()))
     topics = tup(T.TOPICS)
     for t in topics: t["drugs"] = [d["id"] for d in drugs if t["id"] in d["topics"]]
@@ -50,9 +78,10 @@ def payload():
     P = problems(sources, topics, drugs)
     ids = {d["id"] for d in drugs}
     P += [f"{d['id']}: no family" for d in drugs if not d["family"]]
-    P += [f"indications.py: unknown drug {k}" for k in IN.IND if k not in ids] + [f"alerts.py: unknown drug {k}" for k in AL.ALERTS if k not in ids]
-    P += [f"families.py: unknown drug {x}" for _, _, xs in FA.FAMILIES for x in xs if x not in ids]
-    fams = [{"id": f, "title": t, "drugs": xs} for f, t, xs in FA.FAMILIES]
+    P += [f"indications: unknown drug {k}" for k in IND if k not in ids] + [f"alerts: unknown drug {k}" for k in ALERTS if k not in ids]
+    P += [f"families: unknown drug {x}" for _, _, xs in FAMILIES for x in xs if x not in ids]
+    P += [f"{d['id']}: no indications" for d in drugs if not d["indications"]]
+    fams = [{"id": f, "title": t, "drugs": xs} for f, t, xs in FAMILIES]
     return {"version": T.REVIEWED, "disclaimer": T.DISCLAIMER, "sources": sources, "families": fams, "topics": topics, "drugs": drugs}, P
 
 
