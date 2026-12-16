@@ -19,7 +19,8 @@ def static_checks():
             if hexre.search(line): offenders.append(f"{os.path.basename(f)}:{i}")
     check("no colour values outside tokens.css", not offenders, ", ".join(offenders))
     js = open(ROOT + "/js/app.js").read() + open(ROOT + "/js/ui.js").read()
-    check("no network APIs besides the local JSON loader", js.count("fetch(") == 1 and "XMLHttpRequest" not in js and "WebSocket" not in js)
+    check("no network APIs besides the local JSON loader and the update check", js.count("fetch(") == 2 and js.count("fetch(url,") == 1 and "XMLHttpRequest" not in js and "WebSocket" not in js)
+    check("the update check only reads the app's own GitHub release", 'REPO = "jemishmayani/Insula-Neuro-Score"' in js and js.count('"https://api.github.com/repos/" + REPO + "/releases/latest"') == 1)
     comps = ["AppBar","BottomNavigation","SearchBar","ScoreCard","CategoryCard","ResultCard","StatusBadge","SectionCard","PrimaryButton","SecondaryButton","Toggle","EmptyState","InfoBanner","WarningBanner","ErrorState","LoadingState"]
     ui = open(ROOT + "/js/ui.js").read()
     missing = [c for c in comps if ("function " + c + "(") not in ui]
@@ -195,7 +196,8 @@ async def main():
             # ---- v0.27: About and the update check (the Android bridge is stubbed; nothing goes online in tests) ----
             await pg.goto(U + "#/settings/about"); await pg.wait_for_selector("#s-updates")
             ver = re.search(r'versionName="([^"]+)"', open(os.path.join(ROOT, "..", "AndroidManifest.xml")).read()).group(1)
-            check("About shows the app name, maker and version", all(k in await pg.locator("#s-about").inner_text() for k in ["Insula Neuro Score", "Insula Neurosciences", "Version " + ver]))
+            about_txt = await pg.locator("#s-about").inner_text()
+            check("About shows the app name, maker and version", all(k in about_txt for k in ["Insula Neuro Score", "Insula Neurosciences", "Version " + ver]))
             check("About page has updates, contents, privacy and more sections", all([await pg.locator(f"#{x}").count() == 1 for x in ["s-updates", "s-contents", "s-privacy", "s-more"]]))
             await pg.wait_for_function("document.querySelector('#s-contents') && document.querySelector('#s-contents').innerText.includes('Drug monographs')")
             cont = await pg.locator("#s-contents").inner_text()
