@@ -47,7 +47,7 @@
   "detail": "Both widths are measured on the same axial CT or MRI slice, at the level of the frontal horns. Evans described 0.20–0.25 as normal, 0.25–0.30 as early or questionable enlargement and over 0.30 as definite enlargement; over 0.30 is the threshold used in normal pressure hydrocephalus criteria."
  },
  "purpose": "A linear estimate of lateral ventricle size on axial CT or MRI.",
- "intendedPopulation": "Adults with suspected ventriculomegaly, e.g. normal pressure hydrocephalus or follow-up of hydrocephalus.",
+ "intendedPopulation": "Adults having CT or MRI of the brain.",
  "resultPresentation": {
   "type": "measurement",
   "typeLabel": "Ventricular size ratio",
@@ -182,7 +182,7 @@
   "what": "The ratio of the widest span of the frontal horns to the widest inner skull diameter on the same axial slice.",
   "whenToUse": "Suspected ventriculomegaly, normal pressure hydrocephalus work-up, and simple follow-up of ventricular size.",
   "howToPerform": "Choose the axial slice where the frontal horns are widest. Measure between their lateral walls, then measure inner table to inner table at the widest point of that same slice. Divide.",
-  "clinicalContext": "Over 0.30 is the threshold used for ventriculomegaly in normal pressure hydrocephalus criteria."
+  "clinicalContext": "A screening measure only: normal pressure hydrocephalus also needs the typical clinical features."
  },
  "sources": [
   {

@@ -168,7 +168,7 @@
   "what": "The sum of the widest frontal and widest occipital horn spans, divided by twice the widest biparietal inner diameter.",
   "whenToUse": "Paediatric hydrocephalus and shunt follow-up on CT, MRI or ultrasound.",
   "howToPerform": "Find the slice where the frontal horns are widest and measure wall to wall. Find the slice where the occipital horns are widest and measure wall to wall. Measure the widest inner-table biparietal diameter. FOHR = (frontal + occipital) ÷ (2 × biparietal).",
-  "clinicalContext": "Normal reported value about 0.37 in children; interpret as a trend on serial imaging."
+  "clinicalContext": "A quick linear measure of ventricular size, used mainly in children with hydrocephalus."
  },
  "sources": [
   {

@@ -78,7 +78,7 @@ M("enoxaparin", "Enoxaparin", "Low molecular weight heparin (parenteral anticoag
    "Injection-site bruising and haematoma", "Raised transaminases"],
   ["Platelet count and full blood count; stop if platelets fall below 100,000/mm3", "Kidney function (CrCl) at the start and when it changes",
    "Neurological checks for spinal haematoma after neuraxial procedures and spine surgery", "Anti-Xa levels in kidney impairment, extremes of weight, pregnancy or bleeding; aPTT and PT are not useful"],
-  ["Boxed warning: spinal or epidural haematoma, which can cause permanent paralysis, with neuraxial anaesthesia, epidural catheters, traumatic or repeated puncture, and a history of spinal deformity or spinal surgery",
+  [
    "Protamine reverses enoxaparin only partly (CHEST 2012: 1 mg per 100 anti-Xa units if given within 8 h, maximum single dose 50 mg)",
    "Exposure is higher in women under 45 kg and men under 57 kg on prophylactic doses: watch for bleeding",
    "Older patients bleed more on treatment doses", "Valve thrombosis has been reported in pregnant women with mechanical heart valves",
@@ -191,7 +191,7 @@ M("esmolol", "Esmolol", "Ultra-short-acting beta-1-selective (cardioselective) b
   ["The AHA 2022 ICH guideline sets a blood pressure target but names no preferred drug; esmolol is an option where a very short-acting agent is wanted",
    "Hypotension usually reverses within 30 min of reducing or stopping the infusion",
    "Avoid small veins and butterfly needles",
-   "Massive overdoses have followed dilution errors; use premixed bags where possible and check the strength (10 mg/mL or 20 mg/mL)"],
+   ],
   ["icu_brevibloc", "aha_ich", "ismp_high", "ismp_lasa", "pi"]),
 
 M("hydralazine", "Hydralazine", "Direct arteriolar vasodilator", ["cerebrovascular"],
@@ -278,7 +278,6 @@ IND = {
     (NCC, [("New atrial fibrillation with rapid ventricular rate after neurosurgery or brain injury", "when rate control fails or rhythm control is needed")]),
     (CV, [("Ventricular fibrillation and unstable ventricular tachycardia", None), ("Atrial fibrillation and flutter", "licensed in the UK; off-label for IV use in the US"),
           ("Cardiac arrest with shock-refractory VF or pulseless VT", "300 mg IV")]),
-    (EM, [("Shock-refractory cardiac arrest", None)]),
 ],
 "esmolol": [
     (NEURO, [("Emergence hypertension and tachycardia after craniotomy", "short-acting, titratable")]),

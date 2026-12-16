@@ -181,7 +181,7 @@ M("topiramate", "Topiramate", "Antiseizure medicine (broad spectrum; carbonic an
   ["Cognitive slowing, word-finding difficulty, memory and concentration problems", "Paraesthesia", "Weight loss and reduced appetite", "Depression and mood change",
    "Metabolic acidosis (low bicarbonate)", "Kidney stones", "Acute myopia and secondary angle-closure glaucoma (typically within 1 month of starting)",
    "Reduced sweating and hyperthermia (mainly children)", "Teratogenic: oral clefts and small-for-gestational-age babies"],
-  ["Serum bicarbonate at baseline and periodically", "Eye pain or blurred vision: urgent eye review", "Cognition and mood", "Weight", "Pregnancy status"],
+  ["Serum bicarbonate at baseline and periodically", "Cognition and mood", "Weight", "Pregnancy status"],
   ["Encourage good fluid intake to reduce stone risk", "Sudden eye pain or blurred vision means stopping the drug and urgent ophthalmology review",
    "Titrate slowly to limit cognitive effects", "Name confusion: Topamax and Toprol-XL (metoprolol)"],
   ["sa_topamax_pi", "sa_mhra_topiramate", "ismp_lasa", "pi"]),
@@ -226,7 +226,7 @@ M("clonazepam", "Clonazepam", "Benzodiazepine (antiseizure and antipanic)", ["st
   ["Breathing, oxygen saturation and blood pressure during IV use", "Sedation and mood", "Signs of misuse or dependence"],
   ["Dilute each 1 mg ampoule with the 1 mL diluent supplied before IV injection; for infusion use at least 85 mL per 1 mg, not sodium bicarbonate solution; avoid PVC sets where possible",
    "Injection availability varies by country; where unavailable use lorazepam, diazepam or midazolam",
-   "Name confusion: clonazePAM with cloBAZam, cloNIDine, LORazepam, ALPRAZolam and cloZAPine; KlonoPIN with cloNIDine"],
+   ],
   ["sa_klonopin_pi", "sa_rivotril_nz", "ismp_lasa", "pi"]),
 
 M("brivaracetam", "Brivaracetam", "Antiseizure medicine (SV2A ligand)", ["status"],

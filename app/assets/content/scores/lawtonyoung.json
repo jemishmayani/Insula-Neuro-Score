@@ -17,8 +17,7 @@
  ],
  "consistencyRules": [],
  "commonErrors": [
-  "Scoring ruptured presentation as 1 (unruptured scores 1).",
-  "Reporting the combined grade without the Spetzler-Martin grade used."
+  "Scoring ruptured presentation as 1 (unruptured scores 1)."
  ],
  "relatedScores": [
   {

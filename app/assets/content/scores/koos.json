@@ -38,7 +38,7 @@
   "label": "Koos et al. (1998), grades 1–4",
   "detail": "Extrameatal extension and relation to the brainstem on MRI."
  },
- "purpose": "Grades vestibular schwannoma extension.",
+ "purpose": "Describes how far the tumour has grown, from within the internal auditory canal to compressing the brainstem.",
  "intendedPopulation": "Patients with vestibular schwannoma on MRI.",
  "resultPresentation": {
   "type": "imaging-classification",
@@ -168,7 +168,7 @@
  ],
  "guideSections": {
   "what": "Four grades of vestibular schwannoma extension.",
-  "whenToUse": "MRI of vestibular schwannoma.",
+  "whenToUse": "Reporting MRI at diagnosis and on follow-up, and when discussing treatment options.",
   "howToPerform": "Assess intracanalicular versus cisternal extension and brainstem contact or displacement.",
   "clinicalContext": "Used with growth, hearing and patient factors."
  },

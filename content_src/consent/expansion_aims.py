@@ -25,7 +25,8 @@ aim("test_shunt", "To test whether draining fluid improves walking, memory and b
 aim("release_cord", "To free the tethered spinal cord and prevent further damage", "बँधी हुई रीढ़ की नस को मुक्त करके आगे का नुकसान रोकना",
     "अडकलेली मणक्यातील मुख्य नस मोकळी करून पुढील नुकसान टाळणे", "બંધાયેલી કરોડરજ્જુને મુક્ત કરી આગળનું નુકસાન અટકાવવું")
 aim("reduce_spasticity", "To reduce stiffness and spasms (spasticity)", "अकड़न और ऐंठन कम करना", "ताठरपणा व आकडी कमी करणे", "જડતા અને ખેંચ ઘટાડવી")
-aim("deliver_stim", "To control symptoms with gentle electrical stimulation", "हल्की विद्युत उत्तेजना से लक्षणों को नियंत्रित करना", "सौम्य विद्युत उत्तेजनेने लक्षणे नियंत्रित करणे", "હળવા વિદ્યુત ઉત્તેજનથી લક્ષણો નિયંત્રિત કરવાં")
+aim("deliver_stim", "To place a device that gives gentle electrical stimulation", "हल्की विद्युत उत्तेजना देने वाला उपकरण लगाना", "सौम्य विद्युत उत्तेजना देणारे उपकरण बसवणे", "હળવું વિદ્યુત ઉત્તેજન આપતું ઉપકરણ મૂકવું")
+aim("measure_csf_pressure", "To measure the spinal fluid (CSF) pressure", "रीढ़ के पानी का दबाव मापना", "मणक्यातील पाण्याचा दाब मोजणे", "કરોડરજ્જુના પ્રવાહીનું દબાણ માપવું")
 aim("restore_function", "To restore movement and feeling in the arm", "बाँह में हिलने-डुलने और महसूस करने की क्षमता वापस लाना", "हातात हालचाल व संवेदना परत आणणे", "હાથમાં હલનચલન અને સંવેદના પાછી લાવવી")
 aim("remove_drain", "To remove or reposition the brain drain safely", "दिमाग की नली (ड्रेन) को सुरक्षित रूप से निकालना या सही जगह लगाना", "मेंदूतील नळी (ड्रेन) सुरक्षितपणे काढणे किंवा योग्य जागी बसवणे", "મગજની નળી (ડ્રેન) સુરક્ષિત રીતે કાઢવી કે યોગ્ય જગ્યાએ મૂકવી")
 aim("monitor_oxygen", "To measure the oxygen level in the brain and guide treatment", "दिमाग में ऑक्सीजन का स्तर मापकर इलाज तय करना", "मेंदूतील ऑक्सिजनची पातळी मोजून उपचार ठरवणे", "મગજમાં ઓક્સિજનનું પ્રમાણ માપી સારવાર નક્કી કરવી")

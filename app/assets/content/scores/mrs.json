@@ -26,7 +26,7 @@
   "detail": "Standard UK-TIA wording with grade 6 (dead), as used in stroke trials. Variant wordings (e.g. adding 'neurological' to each grade) are not combined. Structured interview instruments are not reproduced."
  },
  "purpose": "A global measure of disability and dependence in daily activities. It describes functional status, not the severity of a neurological deficit.",
- "intendedPopulation": "Adults after stroke and other neurological conditions, typically at baseline (pre-morbid), discharge and follow-up.",
+ "intendedPopulation": "Adults after stroke and other neurological conditions.",
  "resultPresentation": {
   "type": "functional-status",
   "typeLabel": "Functional status",

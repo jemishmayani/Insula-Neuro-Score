@@ -50,7 +50,7 @@ def build():
                      "Unreliable when intubated (RTS respiratory and verbal components).", "ISS counts one injury per region and depends on AIS coding."],
         confounders=conf(("Intubation or sedation", "Distorts GCS and respiratory rate in the RTS."), ("Incomplete injury coding", "Underestimates ISS."), ("Pre-hospital interventions", "Alter first recorded physiology."), ("AIS version", "Severity codes differ between AIS versions.")),
         whatItDoesNotTellYou=["An individual patient's outcome.", "Which injuries are present.", "Quality of care on its own."],
-        commonErrors=["Using the 1987 and 1995 coefficient sets interchangeably.", "Using the penetrating model for children under 15.", "Entering raw values instead of RTS codes into the formula."],
+        commonErrors=["Using the 1987 and 1995 coefficient sets interchangeably.", "Entering raw values instead of RTS codes into the formula."],
         guideSections={"what": "A logistic model estimating probability of survival from RTS, ISS, age and mechanism.",
             "whenToUse": "Trauma registry and quality review; research comparisons between systems.",
             "howToPerform": "Enter mechanism and age group. Enter the first recorded GCS, systolic BP and respiratory rate. Enter the highest AIS severity for each body region. The app derives RTS and ISS and applies the 1995 coefficients.",

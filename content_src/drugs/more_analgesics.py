@@ -189,7 +189,7 @@ M("celecoxib", "Celecoxib", "Selective COX-2 inhibitor", [],
    "Lithium: raised levels", "Methotrexate and ciclosporin: toxicity", "Fluconazole (CYP2C9 inhibitor) doubles levels: use the lowest dose", "Raises levels of CYP2D6 substrates"],
   ["Cardiovascular thrombotic events", "Hypertension and oedema", "GI ulceration and bleeding", "Acute kidney injury", "Rash; rarely serious skin reactions"],
   ["Blood pressure", "Kidney function", "Signs of GI bleeding"],
-  ["Avoid in advanced renal disease", "Celecoxib, citalopram and fosphenytoin have confused brand names (CeleBREX, CeleXA, Cerebyx)",
+  ["Avoid in advanced renal disease",
    "Pregnancy: avoid from about 30 weeks; from about 20 weeks only if needed at the lowest dose"],
   ["an_celecoxib", "an_prospect_spine", "an_prospect_cranio", "ismp_lasa", "pi"]),
 ]

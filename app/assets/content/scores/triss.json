@@ -41,7 +41,6 @@
  "consistencyRules": [],
  "commonErrors": [
   "Using the 1987 and 1995 coefficient sets interchangeably.",
-  "Using the penetrating model for children under 15.",
   "Entering raw values instead of RTS codes into the formula."
  ],
  "relatedScores": [

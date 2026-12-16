@@ -106,7 +106,7 @@ M("memantine", "Memantine", "NMDA receptor antagonist", [],
   ["Kidney function for dosing", "Confusion or agitation after dose increases"],
   ["Acetazolamide, often used in neurosurgical and idiopathic intracranial hypertension practice, alkalinises urine and can cause memantine to accumulate",
    "Not systematically studied in seizure disorders",
-   "Memantine has been confused with methadone (ISMP); write the full generic name"],
+   ],
   ["nm_namenda", "ismp_lasa", "pi"]),
 
 M("colistin", "Colistin (colistimethate sodium)", "Polymyxin antibiotic", [],
@@ -157,7 +157,7 @@ M("amphotericin-b-liposomal", "Amphotericin B (liposomal)", "Polyene antifungal 
   ["Infusion reactions (fever, chills, rigors, flushing, back and chest pain)", "Anaphylaxis (rare)", "Kidney injury",
    "Hypokalaemia and hypomagnesaemia", "Anaemia", "Raised liver enzymes"],
   ["Creatinine, potassium and magnesium at least daily during induction", "Blood count", "Fluid balance", "Infusion reactions with the first doses"],
-  ["Conventional and liposomal amphotericin B are not interchangeable mg for mg: the conventional (deoxycholate) form must never exceed 1.5 mg/kg/day, and giving a liposomal dose as conventional amphotericin has caused fatal cardiac arrest",
+  [
    "Prehydration with 500–1000 mL normal saline before each dose and routine potassium and magnesium supplementation reduce kidney injury and electrolyte loss",
    "The single 10 mg/kg cryptococcal regimen was studied in people with HIV; induction in other patients follows local or specialist protocols",
    "Mucormycosis, including COVID-19-associated rhino-orbito-cerebral disease, is common in India; delay in starting a full dose and in surgery worsens survival",
@@ -191,7 +191,7 @@ M("fluconazole", "Fluconazole", "Triazole antifungal", [],
    "Fluconazole alone is not adequate induction for cryptococcal meningitis; it is given with amphotericin B and flucytosine, or with flucytosine where amphotericin is unavailable",
    "Infected ventricular drains and shunts should be removed in Candida CNS infection where possible",
    "Avoid in pregnancy unless the benefit outweighs the risk; advise effective contraception with 400–800 mg/day and for about 1 week after the last dose",
-   "Diflucan (fluconazole) has been confused with Diprivan (propofol) (ISMP)"],
+   ],
   ["nm_hiv_oi", "nm_who_crypto", "nm_idsa_cand", "ab_idsa2017", "nm_diflucan", "ismp_lasa", "pi"]),
 ]
 
@@ -207,7 +207,6 @@ IND = {
 ],
 "memantine": [
     (NEURO, [("Moderate to severe Alzheimer's dementia", "alone or with a cholinesterase inhibitor")]),
-    (PSY, [("Moderate to severe Alzheimer's dementia in old-age psychiatry", None)]),
 ],
 "colistin": [
     (NCC, [("Postneurosurgical meningitis and ventriculitis caused by carbapenem-resistant Gram-negative bacteria", "IV plus intraventricular")]),

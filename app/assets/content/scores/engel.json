@@ -246,7 +246,6 @@
    "importance": "major",
    "text": "Key terms ('disabling', 'rare', 'worthwhile') are subjective, which lowers agreement between centres."
   },
-  "Does not capture quality of life, cognition or medication burden.",
   "Outcome can change with longer follow-up."
  ],
  "confounders": [
@@ -266,7 +265,7 @@
  ],
  "guideSections": {
   "what": "Four outcome classes after epilepsy surgery (I–IV), each with subclasses.",
-  "whenToUse": "Reporting seizure outcome after resective or other epilepsy surgery.",
+  "whenToUse": "At follow-up visits after surgery and in outcome reports, often alongside the ILAE classification.",
   "howToPerform": "Review the seizure history since surgery, including seizure type, frequency, the most recent 2 years and medication changes. Choose the subclass that fits and record the follow-up duration.",
   "clinicalContext": "An outcome classification; consider quality of life, cognition and medication alongside it."
  },

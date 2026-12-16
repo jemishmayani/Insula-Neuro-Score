@@ -210,7 +210,7 @@
  ],
  "guideSections": {
   "what": "A 0–4 CT grade from cisternal blood thickness and IVH.",
-  "whenToUse": "Admission CT in aneurysmal SAH.",
+  "whenToUse": "At admission, to flag patients who need a closer watch for delayed vasospasm.",
   "howToPerform": "0 none; 1 thin, no IVH; 2 thin + IVH; 3 thick, no IVH; 4 thick + IVH.",
   "clinicalContext": "Used with clinical grading."
  },

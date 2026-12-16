@@ -40,7 +40,7 @@
   "label": "GOS, five categories (Jennett & Bond 1975)",
   "detail": "1 = death, 2 = vegetative state, 3 = severe disability, 4 = moderate disability, 5 = good recovery. Structured interview guidance (Wilson et al. 1998) is not reproduced."
  },
- "purpose": "Global functional outcome after brain injury.",
+ "purpose": "Records how independent the patient is after brain injury, from death to good recovery.",
  "intendedPopulation": "Adults after traumatic or non-traumatic acute brain injury, usually after discharge.",
  "resultPresentation": {
   "type": "disability",

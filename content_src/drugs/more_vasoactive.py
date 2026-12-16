@@ -140,7 +140,7 @@ M("vasopressin", "Vasopressin", "Non-catecholamine vasopressor (arginine vasopre
 
 M("dopamine", "Dopamine", "Catecholamine inotrope and vasopressor (dose-dependent)", [],
   ["Dose-dependent receptor effects (label): below 5 mcg/kg/min mainly dopamine D1 and D2 receptors (vasodilation); 5–10 mcg/kg/min beta-1 (heart rate and contractility); above 10 mcg/kg/min alpha-1 (vasoconstriction).",
-   "About a quarter of the dose is converted to noradrenaline in adrenergic nerve terminals.",
+   
    "Its chronotropic action is why it is sometimes used for bradycardia with hypotension, but it has been linked with more arrhythmias than noradrenaline."],
   [("Onset", "Within 5 min of IV administration"), ("Half-life", "Less than 2 min"), ("Metabolism", "About 25% is converted to noradrenaline in adrenergic nerve terminals")],
   ["Shock with hypotension, including neurogenic shock with bradycardia, where noradrenaline is unavailable or unsuitable", "Bradycardia with haemodynamic compromise not responding to atropine"],

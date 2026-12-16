@@ -14,8 +14,7 @@
  "consistencyRules": [],
  "commonErrors": [
   "Scoring 1 for age 75+ (it scores 2).",
-  "Adding a point for female sex (that is CHA₂DS₂-VASc).",
-  "Applying the thresholds to hypertrophic cardiomyopathy or amyloidosis, where anticoagulation is recommended regardless."
+  "Adding a point for female sex (that is CHA₂DS₂-VASc)."
  ],
  "relatedScores": [
   {

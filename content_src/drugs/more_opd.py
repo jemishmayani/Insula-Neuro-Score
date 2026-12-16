@@ -302,7 +302,7 @@ M("clopidogrel", "Clopidogrel", "P2Y12 receptor antagonist (thienopyridine) anti
   ["Bleeding, including intracranial haemorrhage", "Bruising and epistaxis", "Thrombotic thrombocytopenic purpura (rare, sometimes fatal)", "Rash and diarrhoea"],
   ["Signs of bleeding", "Full blood count if TTP is suspected"],
   ["ESO recommends 21 days of aspirin plus clopidogrel, started within 24 h, after minor stroke or high-risk TIA, then a single antiplatelet; long-term dual therapy is not recommended",
-   "Not for routine use when the patient needs anticoagulation", "Consider another P2Y12 inhibitor in known CYP2C19 poor metabolisers",
+   "Not for routine use when the patient needs anticoagulation",
    "Neurointerventional and neurosurgical decisions on stopping depend on stent timing: discuss with the interventionist before any interruption",
    "Premature stopping raises the risk of stent thrombosis and stroke; restart as soon as bleeding risk allows"],
   ["opd_plavix", "opd_eso_dapt", "opd_chance", "opd_point", "ismp_lasa", "pi"]),
@@ -333,19 +333,16 @@ M("atorvastatin", "Atorvastatin", "HMG-CoA reductase inhibitor (statin)", ["cere
 IND = {
 "pregabalin": [
     (NEURO, [("Painful diabetic peripheral neuropathy", "first-line option (NICE CG173)"), ("Post-herpetic neuralgia", None), ("Neuropathic pain after spinal cord injury", None),
-             ("Add-on treatment of focal seizures", None), ("Radicular pain and sciatica", "off-label; NICE advises against gabapentinoids for sciatica")]),
+             ("Add-on treatment of focal seizures", "children too: weight-based dosing (US label)"), ("Radicular pain and sciatica", "off-label; NICE advises against gabapentinoids for sciatica")]),
     (IMM, [("Fibromyalgia", "US label")]),
     (PSY, [("Generalised anxiety disorder", "UK and EU label")]),
-    (PAED, [("Add-on treatment of focal seizures", "weight-based dosing; US label")]),
 ],
 "gabapentin": [
-    (NEURO, [("Post-herpetic neuralgia", None), ("Peripheral neuropathic pain", "first-line option (NICE CG173); UK licence"), ("Add-on treatment of focal seizures", None),
+    (NEURO, [("Post-herpetic neuralgia", None), ("Peripheral neuropathic pain", "first-line option (NICE CG173); UK licence"), ("Add-on treatment of focal seizures", "children too; age limits differ by label"),
              ("Radicular pain and sciatica", "off-label; NICE advises against gabapentinoids for sciatica")]),
-    (PAED, [("Add-on treatment of focal seizures in children", "age limits differ by label")]),
 ],
 "amitriptyline": [
-    (NEURO, [("Neuropathic pain", "first-line option (NICE CG173)"), ("Prophylaxis of chronic tension-type headache", "low dose; licensed in the UK, off-label elsewhere"),
-             ("Migraine prophylaxis", "low dose; licensed in the UK, off-label elsewhere")]),
+    (NEURO, [("Neuropathic pain", "first-line option (NICE CG173)"), ("Prophylaxis of chronic tension-type headache and migraine", "low dose; licensed in the UK, off-label elsewhere")]),
     (PSY, [("Major depressive disorder", "higher doses; now rarely first line")]),
     (PAED, [("Nocturnal enuresis", "UK licence, specialist use, after ECG")]),
 ],

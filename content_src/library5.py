@@ -35,7 +35,7 @@ def build():
         confounders=conf(("Intoxication", "Makes GCS and amnesia unreliable."), ("Anticoagulation", "Outside the rule; risk of haemorrhage is higher.")),
         whatItDoesNotTellYou=["Whether CT will show injury.", "Need for admission or observation.", "C-spine status (see Canadian C-spine Rule)."],
         commonErrors=["Applying the rule to anticoagulated patients or children.", "Using the arrival GCS instead of the 2-hour GCS."],
-        relatedScores=[], guideSections={"what": "A decision rule with five high-risk and two medium-risk factors for CT after minor head injury.", "whenToUse": "Adults with minor head injury (GCS 13–15) and LOC, amnesia or disorientation.",
+        relatedScores=[], guideSections={"what": "A decision rule with five high-risk and two medium-risk factors for CT after minor head injury.", "whenToUse": "Deciding whether CT is needed after a minor head injury.",
             "howToPerform": "Confirm the rule applies. Check each high-risk and medium-risk factor. Any factor present meets the rule's criteria for CT.", "clinicalContext": "Supports, but does not replace, clinical judgement and local protocol."},
         sources=[{"citation": "Stiell IG, Wells GA, Vandemheen K, et al. The Canadian CT Head Rule for patients with minor head injury. Lancet. 2001;357(9266):1391-1396."}],
         licensing={"status": "Published decision rule with attribution", "note": "No reproduction restrictions identified."}))
@@ -58,7 +58,7 @@ def build():
         limitations=[C("Criteria terms are subjective (e.g. distracting injury), which reduces reliability.", True), "Lower sensitivity reported in older adults in some studies."],
         confounders=conf(("Intoxication", "Makes examination unreliable."), ("Communication barriers", "Limit tenderness and neurological assessment.")),
         whatItDoesNotTellYou=["Which imaging modality to use.", "Ligamentous injury without bony injury."], commonErrors=["Scoring paraspinal tenderness as midline tenderness."],
-        guideSections={"what": "Five clinical criteria; when all are absent the patient is low risk for cervical spine injury.", "whenToUse": "Blunt trauma patients considered for cervical spine imaging.",
+        guideSections={"what": "Five clinical criteria; when all are absent the patient is low risk for cervical spine injury.", "whenToUse": "Before ordering cervical spine imaging, to decide whether it is needed.",
             "howToPerform": "Assess each criterion; if any is present the rule's imaging criteria are met.", "clinicalContext": "Supports, but does not replace, clinical judgement."},
         sources=[{"citation": "Hoffman JR, Mower WR, Wolfson AB, Todd KH, Zucker MI. Validity of a set of clinical criteria to rule out injury to the cervical spine in patients with blunt trauma. N Engl J Med. 2000;343(2):94-99."}],
         licensing={"status": "Published decision rule with attribution", "note": "No reproduction restrictions identified."}))
@@ -98,7 +98,7 @@ def build():
         confounders=conf(("Intoxication or reduced alertness", "Outside the rule."), ("Distracting injuries", "Can make examination unreliable.")),
         whatItDoesNotTellYou=["Which imaging modality to use.", "Ligamentous injury without bony injury.", "Head injury risk (see Canadian CT Head Rule)."],
         commonErrors=["Testing rotation before excluding high-risk factors.", "Applying to patients with GCS below 15."],
-        guideSections={"what": "A three-step rule for cervical spine radiography in alert, stable trauma patients.", "whenToUse": "Alert (GCS 15), stable adults after blunt head or neck trauma.",
+        guideSections={"what": "A three-step rule for cervical spine radiography in alert, stable trauma patients.", "whenToUse": "Deciding whether cervical spine imaging is needed after blunt trauma.",
             "howToPerform": "1) Any high-risk factor → criteria met. 2) If no low-risk factor → criteria met. 3) Otherwise ask the patient to rotate 45° each way; unable → criteria met.", "clinicalContext": "Supports, but does not replace, clinical judgement."},
         sources=[{"citation": "Stiell IG, Wells GA, Vandemheen KL, et al. The Canadian C-spine rule for radiography in alert and stable trauma patients. JAMA. 2001;286(15):1841-1848."},
                  {"citation": "Stiell IG, Clement CM, McKnight RD, et al. The Canadian C-spine rule versus the NEXUS low-risk criteria in patients with trauma. N Engl J Med. 2003;349(26):2510-2518."}],
@@ -169,7 +169,7 @@ def build():
         clinicalContext=[C("Type II fractures have the highest non-union risk, especially with displacement, comminution or older age.", True)],
         clinicalInsights=[{"when": "t == 2", "text": "Displacement, angulation, comminution and age influence healing; describe them with the type."}],
         limitations=[C("Describes level only; displacement and stability are described separately.", True), "Distinguishing low type II from shallow type III fractures varies between readers."], confounders=conf(("Os odontoideum", "Can mimic a type II fracture."),),
-        whatItDoesNotTellYou=["Stability or the need for fixation on its own."], commonErrors=["Mistaking os odontoideum for an acute fracture."],
+        whatItDoesNotTellYou=["Stability or the need for fixation on its own."], commonErrors=["Calling a fracture that extends into the C2 body type II (it is type III)."],
         guideSections={"what": "Three types of odontoid fracture by level.", "whenToUse": "C2 dens fractures on CT.", "howToPerform": "Identify the fracture level on sagittal and coronal CT.", "clinicalContext": "Used with displacement, age and comorbidity in management planning."},
         sources=[{"citation": "Anderson LD, D'Alonzo RT. Fractures of the odontoid process of the axis. J Bone Joint Surg Am. 1974;56(8):1663-1674."}],
         licensing={"status": "Published classification with attribution", "note": "No reproduction restrictions identified."}))
@@ -274,7 +274,7 @@ def build():
     L.append(mk(id="koos", name="Koos Grading of Vestibular Schwannoma", abbreviation="Koos", aliases=["koos", "vestibular schwannoma", "acoustic neuroma", "cpa tumour", "cpa tumor"],
         category="oncology", subcategory="Tumour grading: skull base", specialties=["Neurosurgery", "Otolaryngology", "Radiation Oncology"],
         version={"label": "Koos et al. (1998), grades 1–4", "detail": "Extrameatal extension and relation to the brainstem on MRI."},
-        purpose="Grades vestibular schwannoma extension.", intendedPopulation="Patients with vestibular schwannoma on MRI.", resultPresentation={"type": "imaging-classification", "typeLabel": "Tumour grade", "meter": False},
+        purpose="Describes how far the tumour has grown, from within the internal auditory canal to compressing the brainstem.", intendedPopulation="Patients with vestibular schwannoma on MRI.", resultPresentation={"type": "imaging-classification", "typeLabel": "Tumour grade", "meter": False},
         inputDefinitions=[levels("g", "Tumour extension", "Grade", [(c, "Grade %s: %s" % (c, lab), None) for c, lab, _ in kz])],
         calculationMethod={"type": "select", "input": "g", "range": {"min": 1, "max": 4}, "display": "Koos {g_code}", "share": "Koos grade {g_code}"},
         interpretationRules=r, resultStates=s,
@@ -282,7 +282,7 @@ def build():
         clinicalInsights=[{"when": "g == 4", "text": "Brainstem compression: correlate with hydrocephalus and cranial nerve function."}],
         limitations=[C("Describes extension, not volume or growth rate.", True), "Boundaries between grades 2 and 3 vary between readers."], confounders=conf(("Cystic tumours", "May behave differently from solid tumours of similar grade."),),
         whatItDoesNotTellYou=["Growth rate.", "Hearing status (see Gardner-Robertson)."], commonErrors=["Grading on CT alone."],
-        guideSections={"what": "Four grades of vestibular schwannoma extension.", "whenToUse": "MRI of vestibular schwannoma.", "howToPerform": "Assess intracanalicular versus cisternal extension and brainstem contact or displacement.", "clinicalContext": "Used with growth, hearing and patient factors."},
+        guideSections={"what": "Four grades of vestibular schwannoma extension.", "whenToUse": "Reporting MRI at diagnosis and on follow-up, and when discussing treatment options.", "howToPerform": "Assess intracanalicular versus cisternal extension and brainstem contact or displacement.", "clinicalContext": "Used with growth, hearing and patient factors."},
         sources=[{"citation": "Koos WT, Day JD, Matula C, Levy DI. Neurotopographic considerations in the microsurgical treatment of small acoustic neurinomas. J Neurosurg. 1998;88(3):506-512."}],
         licensing={"status": "Published grading with attribution", "note": "No reproduction restrictions identified."}))
 

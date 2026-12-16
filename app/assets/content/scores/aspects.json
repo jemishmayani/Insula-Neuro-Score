@@ -10,9 +10,7 @@
  "scoringRules": [],
  "consistencyRules": [],
  "commonErrors": [
-  "Counting old infarcts as acute change.",
-  "Using inconsistent window settings.",
-  "Reporting the total without the affected regions."
+  "Using inconsistent window settings."
  ],
  "relatedScores": [
   {

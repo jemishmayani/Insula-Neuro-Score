@@ -12,6 +12,12 @@ The app is **not clinically ready** in any version listed here; see [docs/MEDICA
 - **Drug monographs are listed by family** (antiseizure, opioids, antimicrobials and so on), each family on its own page, in place of one long filtered list.
 - **Consent pages** split into Explain, Risks, Checklist and Paper tabs; related procedures moved into the Explain tab.
 
+### Fixed
+- **The same point said twice on one page.** EVD's purpose said lowering pressure twice; it now reads "To drain fluid from the brain" and "To lower raised pressure inside the head". Three other consent purposes were fixed the same way (cyst shunt, lumbar infusion test, nerve and spinal cord stimulators), in English, Hindi, Marathi and Gujarati. 21 risks that repeated a broader risk on the same procedure (for example "weakness" beside "new weakness, numbness or speech problems") were removed from 17 procedures, and the consent build now refuses these pairs.
+- **Drug pages:** 26 drugs no longer list the same effect, check or warning twice on one tab (for example "Other adverse effects" repeating the neurological effects above it). The More tab no longer repeats the mechanism from Overview or administration rows already shown under pharmacokinetics. Three protocol tables that only restated the key points were removed.
+- **Score guides:** 42 points in 30 guides that repeated another point on the same tab were removed or reworded, mostly "When to use" boxes that restated the intended population (for example the Canadian C-Spine Rule, NEXUS and Modified Fisher) and common mistakes that repeated a confounder (for example ASPECTS and the plantar response).
+- The new and reworded text is pending clinician review, and the Hindi, Marathi and Gujarati consent text pending review by native speakers.
+
 ## [0.27.0] - 2026-12-17
 ### Added
 - **Check for updates** in Settings → About: reads the latest release number from the app's public GitHub release page and, when a newer version exists, shows its version and date with buttons to download the APK or read what is new. This is the only time the app goes online, and only when the button is tapped; the app now holds Android's INTERNET permission for it. Nothing about the user or patients is sent.

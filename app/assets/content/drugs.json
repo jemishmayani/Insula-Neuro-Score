@@ -916,44 +916,7 @@
      ]
     }
    ],
-   "tables": [
-    {
-     "title": "Summary",
-     "cols": [
-      "Condition",
-      "Prophylaxis?",
-      "Duration if used"
-     ],
-     "rows": [
-      [
-       "Severe TBI",
-       "Phenytoin recommended for early seizures",
-       "7 days"
-      ],
-      [
-       "Aneurysmal SAH (seizure occurred)",
-       "Treat new-onset seizures",
-       "7 days"
-      ],
-      [
-       "Spontaneous ICH, no seizure",
-       "Not recommended",
-       "—"
-      ],
-      [
-       "Brain metastases, no seizure",
-       "Not routinely",
-       "—"
-      ]
-     ],
-     "src": [
-      "btf4",
-      "aha_sah",
-      "aha_ich",
-      "cns_mets"
-     ]
-    }
-   ],
+   "tables": [],
    "cautions": [
     "Practice varies for craniotomy for tumour without seizures; follow local policy.",
     "Levetiracetam can cause irritability and mood change; phenytoin has many interactions and needs levels."
@@ -2311,43 +2274,6 @@
    ],
    "tables": [
     {
-     "title": "Targets",
-     "cols": [
-      "Condition",
-      "Target",
-      "Source"
-     ],
-     "rows": [
-      [
-       "Severe TBI",
-       "CPP 60–70; SBP ≥100 (50–69 y) or ≥110 mmHg",
-       "BTF 4th edition"
-      ],
-      [
-       "Acute spinal cord injury",
-       "MAP 85–90 mmHg for 7 days, or 75–80 to 90–95 mmHg for 3–7 days",
-       "AANS/CNS 2013; AO Spine 2024"
-      ],
-      [
-       "Spontaneous ICH",
-       "SBP about 140, not below 130 mmHg",
-       "AHA/ASA 2022"
-      ],
-      [
-       "aSAH with DCI",
-       "Raise pressure; no set target",
-       "AHA/ASA 2023"
-      ]
-     ],
-     "src": [
-      "btf4",
-      "va_ryken2013",
-      "va_kwon2024",
-      "aha_ich",
-      "aha_sah"
-     ]
-    },
-    {
      "title": "Drugs (adults)",
      "cols": [
       "Drug",
@@ -3304,35 +3230,6 @@
       "icu_lovenox"
      ],
      "note": "Pending pharmacist review."
-    },
-    {
-     "title": "Earliest start of prophylaxis",
-     "cols": [
-      "Situation",
-      "Timing"
-     ],
-     "rows": [
-      [
-       "Elective craniotomy",
-       "Within 24 h after surgery"
-      ],
-      [
-       "ICH",
-       "24–48 h from onset, haematoma stable"
-      ],
-      [
-       "Aneurysmal SAH",
-       "At least 24 h after securing the aneurysm"
-      ],
-      [
-       "Spinal cord injury",
-       "Within 72 h, once bleeding is controlled"
-      ]
-     ],
-     "src": [
-      "icu_ncs_vte",
-      "aha_ich"
-     ]
     }
    ],
    "cautions": [
@@ -3891,9 +3788,7 @@
     "ACE inhibitors: higher angioedema risk"
    ],
    "adverse": [
-    "Symptomatic intracranial haemorrhage",
-    "Systemic bleeding",
-    "Orolingual angioedema"
+    "Systemic bleeding"
    ],
    "monitor": [
     "Neurological checks and blood pressure frequently for 24 h (per stroke protocol)",
@@ -4091,15 +3986,6 @@
        "note": "300 mg IV"
       }
      ]
-    },
-    {
-     "area": "Emergency medicine",
-     "items": [
-      {
-       "text": "Shock-refractory cardiac arrest",
-       "note": null
-      }
-     ]
     }
    ],
    "dosing": [
@@ -4232,11 +4118,7 @@
        "note": "first-line option (NICE CG173)"
       },
       {
-       "text": "Prophylaxis of chronic tension-type headache",
-       "note": "low dose; licensed in the UK, off-label elsewhere"
-      },
-      {
-       "text": "Migraine prophylaxis",
+       "text": "Prophylaxis of chronic tension-type headache and migraine",
        "note": "low dose; licensed in the UK, off-label elsewhere"
       }
      ]
@@ -4450,7 +4332,6 @@
     "Infusion reactions with the first doses"
    ],
    "special": [
-    "Conventional and liposomal amphotericin B are not interchangeable mg for mg: the conventional (deoxycholate) form must never exceed 1.5 mg/kg/day, and giving a liposomal dose as conventional amphotericin has caused fatal cardiac arrest",
     "Prehydration with 500–1000 mL normal saline before each dose and routine potassium and magnesium supplementation reduce kidney injury and electrolyte loss",
     "The single 10 mg/kg cryptococcal regimen was studied in people with HIV; induction in other patients follows local or specialist protocols",
     "Mucormycosis, including COVID-19-associated rhino-orbito-cerebral disease, is common in India; delay in starting a full dose and in surgery worsens survival",
@@ -7255,7 +7136,6 @@
    ],
    "special": [
     "Avoid in advanced renal disease",
-    "Celecoxib, citalopram and fosphenytoin have confused brand names (CeleBREX, CeleXA, Cerebyx)",
     "Pregnancy: avoid from about 30 weeks; from about 20 weeks only if needed at the lowest dose"
    ],
    "refs": [
@@ -7665,8 +7545,7 @@
    ],
    "special": [
     "Dilute each 1 mg ampoule with the 1 mL diluent supplied before IV injection; for infusion use at least 85 mL per 1 mg, not sodium bicarbonate solution; avoid PVC sets where possible",
-    "Injection availability varies by country; where unavailable use lorazepam, diazepam or midazolam",
-    "Name confusion: clonazePAM with cloBAZam, cloNIDine, LORazepam, ALPRAZolam and cloZAPine; KlonoPIN with cloNIDine"
+    "Injection availability varies by country; where unavailable use lorazepam, diazepam or midazolam"
    ],
    "refs": [
     "sa_klonopin_pi",
@@ -7807,7 +7686,6 @@
    "special": [
     "ESO recommends 21 days of aspirin plus clopidogrel, started within 24 h, after minor stroke or high-risk TIA, then a single antiplatelet; long-term dual therapy is not recommended",
     "Not for routine use when the patient needs anticoagulation",
-    "Consider another P2Y12 inhibitor in known CYP2C19 poor metabolisers",
     "Neurointerventional and neurosurgical decisions on stopping depend on stent timing: discuss with the interventionist before any interruption",
     "Premature stopping raises the risk of stent thrombosis and stroke; restart as soon as bleeding risk allows"
    ],
@@ -8511,10 +8389,8 @@
    ],
    "adverse": [
     "Hyperglycaemia",
-    "Insomnia, agitation, steroid psychosis",
     "Infection, including Pneumocystis with prolonged courses",
     "Peptic ulceration and GI bleeding",
-    "Proximal myopathy",
     "Osteoporosis, avascular necrosis",
     "Adrenal suppression",
     "Weight gain, Cushingoid features, oedema"
@@ -9372,7 +9248,6 @@
    "topics": [],
    "pd": [
     "Dose-dependent receptor effects (label): below 5 mcg/kg/min mainly dopamine D1 and D2 receptors (vasodilation); 5–10 mcg/kg/min beta-1 (heart rate and contractility); above 10 mcg/kg/min alpha-1 (vasoconstriction).",
-    "About a quarter of the dose is converted to noradrenaline in adrenergic nerve terminals.",
     "Its chronotropic action is why it is sometimes used for bradycardia with hypotension, but it has been linked with more arrhythmias than noradrenaline."
    ],
    "pk": [
@@ -9813,7 +9688,6 @@
     "Anti-Xa levels in kidney impairment, extremes of weight, pregnancy or bleeding; aPTT and PT are not useful"
    ],
    "special": [
-    "Boxed warning: spinal or epidural haematoma, which can cause permanent paralysis, with neuraxial anaesthesia, epidural catheters, traumatic or repeated puncture, and a history of spinal deformity or spinal surgery",
     "Protamine reverses enoxaparin only partly (CHEST 2012: 1 mg per 100 anti-Xa units if given within 8 h, maximum single dose 50 mg)",
     "Exposure is higher in women under 45 kg and men under 57 kg on prophylactic doses: watch for bleeding",
     "Older patients bleed more on treatment doses",
@@ -10179,8 +10053,7 @@
    "special": [
     "The AHA 2022 ICH guideline sets a blood pressure target but names no preferred drug; esmolol is an option where a very short-acting agent is wanted",
     "Hypotension usually reverses within 30 min of reducing or stopping the infusion",
-    "Avoid small veins and butterfly needles",
-    "Massive overdoses have followed dilution errors; use premixed bags where possible and check the strength (10 mg/mL or 20 mg/mL)"
+    "Avoid small veins and butterfly needles"
    ],
    "refs": [
     "icu_brevibloc",
@@ -10809,8 +10682,7 @@
     "Review antiseizure medicines before starting: phenytoin and carbamazepine toxicity are common and predictable",
     "Fluconazole alone is not adequate induction for cryptococcal meningitis; it is given with amphotericin B and flucytosine, or with flucytosine where amphotericin is unavailable",
     "Infected ventricular drains and shunts should be removed in Candida CNS infection where possible",
-    "Avoid in pregnancy unless the benefit outweighs the risk; advise effective contraception with 400–800 mg/day and for about 1 week after the last dose",
-    "Diflucan (fluconazole) has been confused with Diprivan (propofol) (ISMP)"
+    "Avoid in pregnancy unless the benefit outweighs the risk; advise effective contraception with 400–800 mg/day and for about 1 week after the last dose"
    ],
    "refs": [
     "nm_hiv_oi",
@@ -11147,7 +11019,6 @@
    ],
    "adverse": [
     "Hypotension and arrhythmia (rate-related)",
-    "Paraesthesia and pruritus (groin) during infusion",
     "Otherwise as phenytoin"
    ],
    "monitor": [
@@ -11498,20 +11369,11 @@
       },
       {
        "text": "Add-on treatment of focal seizures",
-       "note": null
+       "note": "children too; age limits differ by label"
       },
       {
        "text": "Radicular pain and sciatica",
        "note": "off-label; NICE advises against gabapentinoids for sciatica"
-      }
-     ]
-    },
-    {
-     "area": "Paediatrics and neonatology",
-     "items": [
-      {
-       "text": "Add-on treatment of focal seizures in children",
-       "note": "age limits differ by label"
       }
      ]
     }
@@ -12948,7 +12810,6 @@
    "adverse": [
     "Hypernatraemia and hyperchloraemic acidosis",
     "Fluid overload and pulmonary oedema",
-    "Osmotic demyelination with over-rapid correction of chronic hyponatraemia",
     "Phlebitis: solutions above about 3% need a central line",
     "Hypokalaemia"
    ],
@@ -14753,8 +14614,6 @@
     "Other sedatives: additive drowsiness"
    ],
    "adverse": [
-    "Somnolence, dizziness",
-    "Irritability, aggression, depression; rarely psychosis or suicidal thoughts",
     "Rarely severe skin reactions (SJS/TEN) and DRESS"
    ],
    "monitor": [
@@ -15588,7 +15447,6 @@
     "Respiratory depression",
     "Hypotension",
     "Sedation",
-    "Paradoxical agitation",
     "Propylene glycol toxicity with prolonged infusions"
    ],
    "monitor": [
@@ -15989,7 +15847,6 @@
     "Hypotension and hypovolaemia from diuresis",
     "Acute kidney injury, especially with high osmolar gap",
     "Sodium and potassium disturbances",
-    "Rebound ICP rise with repeated doses",
     "Fluid overload before diuresis in heart failure"
    ],
    "monitor": [
@@ -16176,15 +16033,6 @@
        "note": "alone or with a cholinesterase inhibitor"
       }
      ]
-    },
-    {
-     "area": "Psychiatry",
-     "items": [
-      {
-       "text": "Moderate to severe Alzheimer's dementia in old-age psychiatry",
-       "note": null
-      }
-     ]
     }
    ],
    "dosing": [
@@ -16233,8 +16081,7 @@
    ],
    "special": [
     "Acetazolamide, often used in neurosurgical and idiopathic intracranial hypertension practice, alkalinises urine and can cause memantine to accumulate",
-    "Not systematically studied in seizure disorders",
-    "Memantine has been confused with methadone (ISMP); write the full generic name"
+    "Not systematically studied in seizure disorders"
    ],
    "refs": [
     "nm_namenda",
@@ -17050,7 +16897,7 @@
    "pk": [
     [
      "Onset",
-     "IV 1–3 min; IM about 5 min"
+     "IV 1–3 min; IM about 5–15 min"
     ],
     [
      "Half-life",
@@ -17130,7 +16977,6 @@
     "Respiratory depression",
     "Hypotension",
     "Tachyphylaxis with infusions",
-    "Withdrawal and delirium after prolonged infusion",
     "Prolonged sedation from accumulation"
    ],
    "monitor": [
@@ -20380,7 +20226,6 @@
    ],
    "adverse": [
     "IV: hypotension and arrhythmia (rate-related), purple glove syndrome, extravasation injury",
-    "Nystagmus, ataxia, sedation at high levels",
     "Gingival hyperplasia, hirsutism, coarse facies",
     "Rash; severe SJS/TEN (higher risk with HLA-B*1502, common in parts of Asia)",
     "DRESS, hepatotoxicity, blood dyscrasias",
@@ -20507,13 +20352,11 @@
    ],
    "targets": [
     "ECG and blood pressure during loading",
-    "Total level 10–20 mg/L; free level 1–2 mg/L",
-    "Albumin (corrected or free levels)"
+    "Total level 10–20 mg/L; free level 1–2 mg/L"
    ],
    "pitfalls": [
     "Mixing in glucose causes precipitation",
     "Extravasation and purple glove syndrome",
-    "Enteral feeds reduce absorption of the suspension",
     "Many interactions from enzyme induction",
     "HLA-B*1502 and severe skin reactions in patients of Asian ancestry"
    ],
@@ -21236,7 +21079,7 @@
       },
       {
        "text": "Add-on treatment of focal seizures",
-       "note": null
+       "note": "children too: weight-based dosing (US label)"
       },
       {
        "text": "Radicular pain and sciatica",
@@ -21259,15 +21102,6 @@
       {
        "text": "Generalised anxiety disorder",
        "note": "UK and EU label"
-      }
-     ]
-    },
-    {
-     "area": "Paediatrics and neonatology",
-     "items": [
-      {
-       "text": "Add-on treatment of focal seizures",
-       "note": "weight-based dosing; US label"
       }
      ]
     }
@@ -23381,9 +23215,7 @@
     "Total level about 50–100 mg/L"
    ],
    "pitfalls": [
-    "Carbapenems cause a large fall in levels",
-    "Platelet dysfunction before neurosurgery",
-    "Use in women who could become pregnant"
+    "Platelet dysfunction before neurosurgery"
    ],
    "summary": "A broad seizure medicine. It must be avoided in pregnancy and liver disease, and blood tests for the liver and platelets are needed.",
    "links": {
@@ -24045,9 +23877,7 @@
     "As alteplase"
    ],
    "adverse": [
-    "Symptomatic intracranial haemorrhage",
-    "Systemic bleeding",
-    "Angioedema"
+    "Systemic bleeding"
    ],
    "monitor": [
     "As alteplase"
@@ -24859,7 +24689,6 @@
    ],
    "monitor": [
     "Serum bicarbonate at baseline and periodically",
-    "Eye pain or blurred vision: urgent eye review",
     "Cognition and mood",
     "Weight",
     "Pregnancy status"
@@ -25140,7 +24969,6 @@
     "Prothrombin complex concentrate and hormonal contraceptives: additive thrombotic risk"
    ],
    "adverse": [
-    "Seizures (dose-related)",
     "Thromboembolism",
     "Nausea, diarrhoea; hypotension with rapid injection"
    ],

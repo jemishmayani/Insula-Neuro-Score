@@ -303,6 +303,10 @@
     if ((L.consent || []).length) h += sub("Consent procedures") + '<div class="drug-chips">' + L.consent.map(function (id) { return chip("#/consent/p/" + id, consentName(id)); }).join("") + "</div>";
     return h;
   }
+  /* The mechanism (m.moa) is the plain-language version of Pharmacodynamics, so the More tab shows only the fuller list.
+     Administration leaves out timing rows (onset, peak, half-life) that Pharmacokinetics already gives; the Overview tiles still use them. */
+  function rowKey(r) { return String(r[0]).toLowerCase().replace(/ effect$/, ""); }
+  function adminOnly(m) { var pk = (m.pk || []).map(rowKey); return (m.admin || []).filter(function (r) { return pk.indexOf(rowKey(r)) < 0; }); }
   function drugBody(m) {
     resetLinks();
     var full = !!m.moa, fam = DATA.familyById[m.family];
@@ -315,13 +319,15 @@
       (m.neuro_ae ? sub("Neurological adverse effects") + list(m.neuro_ae, m.id) + sub("Other adverse effects") : sub("Adverse effects")) + list(m.adverse, m.id);
     var monitor = sub(full ? "Bedside monitoring targets" : "What to monitor") + list(full ? m.targets : m.monitor, m.id) +
       (m.pitfalls ? sub("Practical pitfalls") + list(m.pitfalls, m.id) : "") + (m.special && m.special.length ? sub("General considerations") + list(m.special, m.id) : "");
+    /* Without a written summary the Overview opens with the first pharmacodynamics point, so More does not repeat it. */
+    var pdMore = full ? m.pd : m.pd.slice(1);
     var tabs = [
       { id: "overview", label: "Overview", body: blk(null, '<p class="mono-summary">' + esc(full ? m.summary : m.pd[0]) + "</p>" + glance(m)) + sec("ind", "guide", "Indications", indications(m)) },
       { id: "dosing", label: "Dosing", body: sec("dose", "pill", "Dosing", protoLine + dosing) + (m.calc && m.calc.length ? sec("calc", "calculate", "Weight-based dose", helperBody(m)) : "") },
       { id: "safety", label: "Safety", body: sec("safety", "warning", "Safety and organ adjustment", safety) + sec("inter", "list", "Interactions", list(m.interactions, m.id)) +
           sec("monitor", "eye", "Monitoring and practical points", monitor) },
-      { id: "more", label: "More", body: sec("pharm", "bulb", "Mechanism and pharmacology", (full ? sub("Mechanism of action") + "<p>" + lk(m.moa, m.id) + "</p>" : "") + sub("Pharmacodynamics") + list(m.pd, m.id) + sub("Pharmacokinetics") + pairs(m.pk, "", m.id)) +
-          (full ? sec("admin", "pill", "Administration and compatibility", pairs(m.admin, "", m.id)) : "") + sec("related", "compass", "Related", related(m)) +
+      { id: "more", label: "More", body: sec("pharm", "bulb", "Mechanism and pharmacology", (pdMore.length ? sub("Pharmacodynamics") + list(pdMore, m.id) : "") + sub("Pharmacokinetics") + pairs(m.pk, "", m.id)) +
+          (full ? sec("admin", "pill", "Administration and compatibility", pairs(adminOnly(m), "", m.id)) : "") + sec("related", "compass", "Related", related(m)) +
           note(DATA.disclaimer + " Not a prescription. " + (m.status === "verified" ? "Reviewed." : "Pending pharmacist and clinician review.")) +
           refsBlock((m.cites || []).concat(m.refs).filter(function (x, i, a) { return a.indexOf(x) === i; })) }
     ];

@@ -183,7 +183,7 @@
  ],
  "guideSections": {
   "what": "A four-grade CT classification of SAH blood.",
-  "whenToUse": "Admission CT in aneurysmal SAH, where the original scale is used.",
+  "whenToUse": "Where a protocol or study uses the original scale; the modified Fisher scale is now more often used.",
   "howToPerform": "Choose the grade that best describes the admission CT.",
   "clinicalContext": "Used with clinical grading; specify the scale version."
  },

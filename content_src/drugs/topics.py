@@ -107,11 +107,7 @@ topic("asm-prophylaxis", "Perioperative neurosurgery", "Seizure prophylaxis: whe
        P("Aneurysmal SAH: for new-onset seizures after aSAH, antiseizure medication for 7 days is recommended.", ["aha_sah"]),
        P("Spontaneous ICH: prophylactic antiseizure medication is not recommended in patients without seizures.", ["aha_ich"]),
        P("Brain metastases: prophylactic antiseizure medication is not recommended for routine use in patients who have not had a seizure.", ["cns_mets"])],
-      [T("Summary", ["Condition", "Prophylaxis?", "Duration if used"],
-         [["Severe TBI", "Phenytoin recommended for early seizures", "7 days"],
-          ["Aneurysmal SAH (seizure occurred)", "Treat new-onset seizures", "7 days"],
-          ["Spontaneous ICH, no seizure", "Not recommended", "—"],
-          ["Brain metastases, no seizure", "Not routinely", "—"]], ["btf4", "aha_sah", "aha_ich", "cns_mets"])],
+      [],
       ["Practice varies for craniotomy for tumour without seizures; follow local policy.", "Levetiracetam can cause irritability and mood change; phenytoin has many interactions and needs levels."],
       ["btf4", "aha_sah", "aha_ich", "cns_mets"], keywords=["seizure prophylaxis", "antiepileptic", "anticonvulsant", "levetiracetam", "phenytoin", "post-traumatic seizure"])
 

@@ -12,7 +12,6 @@
  "scoringRules": [],
  "consistencyRules": [],
  "commonErrors": [
-  "Recording withdrawal as an extensor response.",
   "Forcing an equivocal response into flexor or extensor.",
   "Using too strong a stimulus."
  ],
@@ -43,7 +42,7 @@
   "label": "Descriptive examination record: flexor, extensor, equivocal or no response",
   "detail": "Standard descriptive categories. The extensor response (Babinski sign) is upward movement of the great toe from contraction of extensor hallucis longus."
  },
- "purpose": "Records the response of the great toe to stimulation of the lateral sole.",
+ "purpose": "A bedside sign of a lesion in the corticospinal (upper motor neuron) pathway.",
  "intendedPopulation": "Any patient undergoing neurological examination. An extensor response is expected in infants.",
  "resultPresentation": {
   "type": "examination-grade",
@@ -211,7 +210,6 @@
    "importance": "major",
    "text": "Inter-observer agreement is only moderate, particularly for equivocal responses."
   },
-  "Withdrawal movements can be mistaken for an extensor response.",
   "Normal in infants."
  ],
  "confounders": [
@@ -234,7 +232,7 @@
  ],
  "guideSections": {
   "what": "A record of the great-toe response to stimulation of the lateral sole: flexor (normal after infancy), extensor (Babinski sign), equivocal, or no response.",
-  "whenToUse": "Every neurological examination where an upper motor neuron lesion is possible.",
+  "whenToUse": "Whenever an upper motor neuron lesion needs to be confirmed or excluded.",
   "howToPerform": "With the patient relaxed, stroke the lateral border of the sole from heel towards the little toe, then across the ball of the foot, using a blunt object. Watch the first movement of the great toe. Test both sides.",
   "clinicalContext": "Interpret with reflexes, tone, clonus and power."
  },

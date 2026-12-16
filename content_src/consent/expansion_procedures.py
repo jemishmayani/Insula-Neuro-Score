@@ -69,7 +69,7 @@ add("awake-craniotomy", "oncology", "Awake craniotomy with brain mapping", ["saf
        "ऑपरेशन के कुछ हिस्से में मरीज़ को आराम से जगाकर रखा जाता है, ताकि ज़रूरी हिस्सों के पास से गाँठ निकालते समय बोलना और हिलना-डुलना जाँचा जा सके।",
        "शस्त्रक्रियेच्या काही भागात पेशंटला आरामात जागे ठेवले जाते, म्हणजे महत्त्वाच्या भागांजवळून गाठ काढताना बोलणे व हालचाल तपासता येईल.",
        "ઓપરેશનના થોડા ભાગમાં દર્દીને આરામથી જાગતા રાખવામાં આવે છે, જેથી મહત્ત્વના ભાગો પાસેથી ગાંઠ કાઢતી વખતે બોલવું અને હલનચલન તપાસી શકાય."),
-    ["awake_discomfort", "intraop_seizure", "convert_ga", "speech", "neurodeficit", "subtotal", "bleeding", "infection", "seizures", "brain_swelling",
+    ["awake_discomfort", "intraop_seizure", "convert_ga", "neurodeficit", "subtotal", "bleeding", "infection", "seizures", "brain_swelling",
      "csf_leak", "further_treatment", "recurrence", "resurgery", "death"] + G,
     ("Tumour near the speech or movement areas of the brain (eloquent-area glioma or lesion)",
      "दिमाग के बोलने या हिलने-डुलने वाले हिस्से के पास गाँठ (एलोक्वेंट एरिया ग्लियोमा)", "मेंदूच्या बोलण्याच्या किंवा हालचालीच्या भागाजवळ गाठ (एलोक्वेंट एरिया ग्लायोमा)",
@@ -138,7 +138,7 @@ add("far-lateral", "skullbase", "Far-lateral craniotomy", ["remove_tumour", "red
        "सिर के पीछे और बगल में, गर्दन के ऊपरी हिस्से के पास खोपड़ी खोलकर ब्रेनस्टेम के सामने की गाँठ या एन्यूरिज़्म तक पहुँचा जाता है।",
        "डोक्याच्या मागे व बाजूला, मानेच्या वरच्या भागाजवळ कवटी उघडून ब्रेनस्टेमच्या पुढील गाठीपर्यंत किंवा ॲन्युरिझमपर्यंत पोहोचले जाते.",
        "માથાની પાછળ અને બાજુએ, ગરદનના ઉપરના ભાગ પાસે ખોપરી ખોલી બ્રેઇનસ્ટેમની આગળની ગાંઠ કે એન્યુરિઝમ સુધી પહોંચાય છે."),
-    ["bulbar", "hoarseness", "dysphagia", "vertebral_artery", "csf_leak", "pseudomeningocele", "imbalance", "neurodeficit", "hydrocephalus", "bleeding", "infection",
+    ["bulbar", "hoarseness", "vertebral_artery", "csf_leak", "pseudomeningocele", "imbalance", "neurodeficit", "hydrocephalus", "bleeding", "infection",
      "subtotal", "resurgery", "death"] + G,
     ("Tumour or aneurysm in front of the lower brainstem (foramen magnum / vertebral artery lesion)", "निचले ब्रेनस्टेम के सामने गाँठ या एन्यूरिज़्म (फोरामेन मैग्नम लीज़न)",
      "खालच्या ब्रेनस्टेमच्या पुढे गाठ किंवा ॲन्युरिझम (फोरामेन मॅग्नम लीजन)", "નીચેના બ્રેઇનસ્ટેમની આગળ ગાંઠ કે એન્યુરિઝમ (ફોરામેન મેગ્નમ લીઝન)"),
@@ -238,7 +238,7 @@ add("va-vpl-shunt", "csf", "Ventriculoatrial (VA) or ventriculopleural (VPl) shu
      "मेंदूत पाणी साचणे, जेव्हा पोटात शंट टाकता येत नाही (हायड्रोसेफलस)", "મગજમાં પાણી ભરાવું, જ્યારે પેટમાં શન્ટ મૂકી શકાય નહીં (હાઇડ્રોસેફાલસ)"),
     ["hydrocephalus", "vision", "coma", "disability"], ["State the planned route (atrial or pleural) and mention only its own risks."], ["VA shunt", "VPl shunt", "ventriculoatrial", "ventriculopleural"])
 
-add("cyst-shunt", "csf", "Subduroperitoneal or cystoperitoneal shunt", ["drain_cyst", "lower_icp"],
+add("cyst-shunt", "csf", "Subduroperitoneal or cystoperitoneal shunt", ["drain_cyst"],
     pl("A thin tube under the skin drains fluid from a collection over the brain or from a cyst into the abdomen.",
        "त्वचा के नीचे पतली नली दिमाग पर जमा पानी या सिस्ट का पानी पेट में पहुँचाती है।",
        "त्वचेखालील पातळ नळी मेंदूवर साचलेले पाणी किंवा सिस्टमधील पाणी पोटात नेते.",
@@ -259,7 +259,7 @@ add("cyst-fenestration", "csf", "Fenestration of intracranial arachnoid cyst (en
     ("Fluid-filled cyst inside the head (arachnoid cyst)", "सिर के अंदर पानी से भरी थैली (एरेक्नॉइड सिस्ट)", "डोक्याच्या आत पाण्याने भरलेली पिशवी (ॲरॅक्नॉइड सिस्ट)",
      "માથાની અંદર પાણી ભરેલી કોથળી (એરેક્નોઇડ સિસ્ટ)"), ["worse", "seizures", "hydrocephalus"], None, ["arachnoid cyst", "fenestration"])
 
-add("lumbar-infusion", "csf", "Lumbar infusion test / tap test / extended lumbar drainage (for normal pressure hydrocephalus)", ["test_shunt", "measure_csf"],
+add("lumbar-infusion", "csf", "Lumbar infusion test / tap test / extended lumbar drainage (for normal pressure hydrocephalus)", ["test_shunt", "measure_csf_pressure"],
     pl("Through a needle or thin tube in the lower back, brain fluid is removed (or fluid is infused) to see whether walking, memory and bladder control improve.",
        "कमर के निचले हिस्से में सुई या पतली नली से दिमाग का पानी निकाला जाता है (या पानी डाला जाता है), यह देखने के लिए कि चलना, याददाश्त और पेशाब पर नियंत्रण सुधरता है या नहीं।",
        "कमरेच्या खालच्या भागात सुई किंवा पातळ नळीने मेंदूचे पाणी काढले जाते (किंवा पाणी सोडले जाते), हे पाहण्यासाठी की चालणे, स्मरणशक्ती व लघवीवरील नियंत्रण सुधारते का.",
@@ -503,7 +503,7 @@ add("encephalocele", "paediatric", "Encephalocele repair", ["close_defect"],
        "खोपड़ी के छेद से बाहर निकली थैली (जिसमें दिमाग की झिल्ली और कभी-कभी दिमाग होता है) की मरम्मत की जाती है और छेद बंद किया जाता है।",
        "कवटीच्या छिद्रातून बाहेर आलेली पिशवी (ज्यात मेंदूचे आवरण व कधी मेंदू असतो) दुरुस्त केली जाते आणि छिद्र बंद केले जाते.",
        "ખોપરીના કાણામાંથી બહાર આવેલી કોથળી (જેમાં મગજનું પડ અને ક્યારેક મગજ હોય છે)નું સમારકામ કરી કાણું બંધ કરાય છે."),
-    ["csf_leak", "hydrocephalus", "permanent_shunt", "infection", "meningitis", "bleeding", "blood_loss_major", "development_delay", "existing_deficit", "seizures", "skull_deformity", "resurgery", "death"] + G,
+    ["csf_leak", "hydrocephalus", "infection", "meningitis", "bleeding", "blood_loss_major", "development_delay", "existing_deficit", "seizures", "skull_deformity", "resurgery", "death"] + G,
     ("Bulge of brain covering or brain through a gap in the skull, present at birth (encephalocele)", "जन्म से खोपड़ी के छेद से दिमाग की झिल्ली या दिमाग का बाहर निकलना (एनसेफ़ेलोसील)",
      "जन्मतः कवटीच्या छिद्रातून मेंदूचे आवरण किंवा मेंदू बाहेर येणे (एन्सेफॅलोसील)", "જન્મથી ખોપરીના કાણામાંથી મગજનું પડ કે મગજ બહાર આવવું (એન્સેફેલોસીલ)"),
     ["infection", "hydrocephalus", "development", "death"], None, ["encephalocele"])
@@ -543,7 +543,7 @@ add("evd-removal", "critical", "External ventricular drain (EVD) removal or beds
        "दिमाग की नली (ड्रेन) की ज़रूरत न रहने पर उसे निकाला जाता है (या सही जगह या बदला जाता है), और पानी न रिसे इसलिए त्वचा पर टाँका लगाया जाता है।",
        "मेंदूतील नळीची (ड्रेन) गरज न राहिल्यावर ती काढली जाते (किंवा योग्य जागी किंवा बदलली जाते), आणि पाणी गळू नये म्हणून त्वचेला टाका घातला जातो.",
        "મગજની નળી (ડ્રેન)ની જરૂર ન રહે ત્યારે તેને કાઢવામાં આવે છે (કે યોગ્ય જગ્યાએ કે બદલાય છે), અને પાણી ન ઝરે તે માટે ચામડી પર ટાંકો મૂકાય છે."),
-    ["csf_leak", "hydrocephalus", "permanent_shunt", "bleeding", "infection", "meningitis", "catheter_fracture", "failed_procedure"],
+    ["csf_leak", "hydrocephalus", "bleeding", "infection", "meningitis", "catheter_fracture", "failed_procedure"],
     ("Brain drain that is no longer needed, or has blocked or moved (external ventricular drain in place)", "दिमाग की नली जिसकी अब ज़रूरत नहीं, या जो बंद हो गई या खिसक गई (EVD)",
      "मेंदूतील नळी जिची आता गरज नाही, किंवा जी बंद पडली किंवा सरकली (EVD)", "મગજની નળી જેની હવે જરૂર નથી, કે જે બંધ થઈ ગઈ કે ખસી ગઈ (EVD)"),
     ["infection", "hydrocephalus", "coma"], ["Watch for a rise in pressure and for fluid leak from the site after removal."], ["EVD removal", "EVD revision", "drain removal"])

@@ -3,7 +3,8 @@
 
 Run: python3 content_src/consent/build_consent.py
 Fails (exit 1) when: a referenced term or aim is missing; a registered language is missing from any string;
-a procedure is in an unknown sub-specialty; a duplicate risk appears in one procedure; or identifying names
+a procedure is in an unknown sub-specialty; a duplicate risk appears in one procedure; a procedure lists a risk or aim
+that another of its risks or aims already says (REPEATS below); or identifying names
 from the source drafts appear anywhere in the output.
 """
 import json, os, re, sys
@@ -96,6 +97,16 @@ for aid, a in A.items():
         a[c] = lay(a[c], c)
     aims[aid] = dict(t=strings(a), src=a["src"])
 
+# Pairs that say the same thing to the family. A procedure may list either one, never both.
+# The broad risk "neurodeficit" already names new weakness, numbness and speech problems; the more severe
+# items (paralysis, paraplegia, lost vision) stay beside it because they spell out the worse outcome.
+REPEATS = [
+    ("risk", "neurodeficit", "weakness"), ("risk", "neurodeficit", "sensory_deficit"), ("risk", "neurodeficit", "speech"),
+    ("risk", "bulbar", "pseudobulbar"), ("risk", "bulbar", "dysphagia"), ("risk", "trachea_injury", "trachea_fistula"),
+    ("risk", "te_fistula", "trachea_fistula"), ("risk", "ischaemia", "reduced_perfusion"), ("risk", "hydrocephalus", "permanent_shunt"),
+    ("aim", "drain_cyst", "lower_icp"), ("aim", "test_shunt", "measure_csf"),
+]
+
 spec_ids = [s[0] for s in SPECIALTIES]
 procedures, used_terms = [], set()
 for p in P:
@@ -127,6 +138,10 @@ for p in P:
         if p.get("bandNote"):
             band = None
         risks.append(dict(term=tid, band=band))
+    for kind, x, y in REPEATS:
+        have = seen if kind == "risk" else set(p["aims"])
+        if x in have and y in have:
+            errors.append(f"{where}: {kind}s {x} and {y} say the same thing; keep one")
     say = SAY.get(p["id"], [])
     for i, s in enumerate(say):
         need_langs(s, f"{where} say[{i}]")

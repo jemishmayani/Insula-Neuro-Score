@@ -246,7 +246,7 @@ scores.append(base(
   category="functional", subcategory="Global disability and dependence", specialties=["Stroke", "Neurology", "Neurosurgery", "Rehabilitation"],
   version={"label": "Modified Rankin Scale 0–6 (van Swieten et al. 1988)", "detail": "Standard UK-TIA wording with grade 6 (dead), as used in stroke trials. Variant wordings (e.g. adding 'neurological' to each grade) are not combined. Structured interview instruments are not reproduced."},
   purpose="A global measure of disability and dependence in daily activities. It describes functional status, not the severity of a neurological deficit.",
-  intendedPopulation="Adults after stroke and other neurological conditions, typically at baseline (pre-morbid), discharge and follow-up.",
+  intendedPopulation="Adults after stroke and other neurological conditions.",
   resultPresentation={"type": "functional-status", "typeLabel": "Functional status", "meter": True},
   calculatorNotice={"tone": "info", "title": "Functional outcome scale",
     "message": "mRS grades disability and dependence in daily life. It is not a neurological severity score, and it reflects function from all causes, not only the neurological condition."},

@@ -335,7 +335,7 @@
  ],
  "guideSections": {
   "what": "A decision rule with five high-risk and two medium-risk factors for CT after minor head injury.",
-  "whenToUse": "Adults with minor head injury (GCS 13–15) and LOC, amnesia or disorientation.",
+  "whenToUse": "Deciding whether CT is needed after a minor head injury.",
   "howToPerform": "Confirm the rule applies. Check each high-risk and medium-risk factor. Any factor present meets the rule's criteria for CT.",
   "clinicalContext": "Supports, but does not replace, clinical judgement and local protocol."
  },

@@ -115,8 +115,6 @@ t("target_missed", "The lesion may not be reached (brain shift), needing further
   "गांठ तक न पहुँच पाना (मस्तिष्क का खिसकना)", "गाठीपर्यंत पोहोचता न येणे (मेंदू सरकल्यामुळे)", "ગાંઠ સુધી ન પહોંચી શકાય (મગજ ખસવાથી)")
 t("bulbar", "Bulbar palsy (difficulty swallowing and speaking)",
   "निगलने और बोलने में कठिनाई (बल्बर पाल्सी)", "गिळण्यास व बोलण्यास त्रास (बल्बर पाल्सी)", "ગળવામાં અને બોલવામાં તકલીફ (બલ્બર પાલ્સી)")
-t("pseudobulbar", "Pseudobulbar palsy (difficulty swallowing and speaking)",
-  "निगलने और बोलने में कठिनाई (स्यूडोबल्बर पाल्सी)", "गिळण्यास व बोलण्यास त्रास (स्यूडोबल्बर पाल्सी)", "ગળવામાં અને બોલવામાં તકલીફ (સ્યુડોબલ્બર પાલ્સી)")
 t("cerebellar_mutism", "Cerebellar mutism (inability to speak, usually temporary)",
   "कुछ समय तक बोल न पाना (सेरिबेलर म्यूटिज़्म)", "काही काळ बोलता न येणे (सेरिबेलर म्युटिझम)", "થોડા સમય માટે બોલી ન શકવું (સેરિબેલર મ્યુટિઝમ)")
 t("air_embolism", "Air embolism (air entering a vein during surgery)",
@@ -147,7 +145,6 @@ t("ischaemia", "Reduced blood supply to the brain (ischaemia or infarct)",
 t("tia", "Temporary drop in blood supply to the brain (TIA)",
   "मस्तिष्क की रक्त आपूर्ति का अस्थायी रूप से कम होना (TIA)", "मेंदूचा रक्तपुरवठा तात्पुरता कमी होणे (TIA)", "મગજનો રક્તપુરવઠો થોડા સમય માટે ઘટવો (TIA)", "mr")
 t("no_perfusion_change", "No change in blood flow to the brain", "मस्तिष्क के रक्त प्रवाह में कोई बदलाव न होना", "रक्तप्रवाहामध्ये काहीही बदल न होणे", "મગજના લોહીના પ્રવાહમાં કોઈ ફેરફાર ન થવો", "mr")
-t("reduced_perfusion", "Reduced blood flow to the brain", "मस्तिष्क का रक्त प्रवाह कम होना", "रक्तप्रवाह कमी होणे", "મગજનો લોહીનો પ્રવાહ ઘટવો", "mr")
 t("incomplete_clipping", "Complete clipping may not be possible, leaving some risk of bleeding",
   "एन्यूरिज़्म का पूरी तरह क्लिप न हो पाना, जिससे रक्तस्राव का कुछ खतरा बना रहे", "ॲन्युरिझम पूर्णपणे क्लिप न होणे, त्यामुळे रक्तस्रावाचा काही धोका राहणे", "એન્યુરિઝમ પૂરેપૂરું ક્લિપ ન થઈ શકે, જેથી રક્તસ્રાવનું થોડું જોખમ રહે")
 t("coil_migration", "Coil migration or displacement", "कॉइल का खिसकना", "कॉइल सरकणे / विस्थापित होणे", "કોઇલ ખસી જવી")
@@ -208,7 +205,6 @@ t("carotid", "Injury to the carotid artery, which may cause a stroke", "कै�
 t("dysphagia", "Difficulty swallowing", "निगलने में कठिनाई", "गिळण्यास त्रास होणे", "ગળવામાં તકલીફ", "mr")
 t("hoarseness", "Hoarse voice (voice-box nerve injury), usually temporary", "आवाज़ बैठ जाना (स्वरयंत्र की नस को चोट)", "आवाज कर्कश होणे (स्वरयंत्राच्या नसेला इजा)", "અવાજ બેસી જવો (સ્વરપેટીની ચેતાને ઈજા)", "mr")
 t("oesophagus", "Injury to the food pipe, or a fistula", "भोजन नली को चोट या फिस्टुला", "अन्ननलिकेला इजा किंवा फिस्टुला", "અન્નનળીને ઈજા કે ફિસ્ટ્યુલા")
-t("trachea_fistula", "Injury to the windpipe, or a fistula", "श्वास नली को चोट या फिस्टुला", "श्वासनलिकेला इजा किंवा फिस्टुला", "શ્વાસનળીને ઈજા કે ફિસ્ટ્યુલા")
 t("graft_movement", "The graft or cage may move, causing swallowing difficulty", "ग्राफ्ट / केज का खिसकना, जिससे निगलने में तकलीफ", "ग्राफ्ट / केज सरकणे, त्यामुळे गिळण्यास त्रास", "ગ્રાફ્ટ / કેજ ખસી જવું, જેથી ગળવામાં તકલીફ")
 t("neck_haematoma_airway", "Breathing difficulty from neck swelling or bleeding, possibly needing a tracheostomy",
   "गर्दन में सूजन या खून जमने से सांस लेने में तकलीफ, ट्रेकियोस्टॉमी की ज़रूरत पड़ सकती है", "मानेत सूज किंवा रक्त साचल्याने श्वास घेण्यास त्रास, ट्रेकिओस्टोमीची गरज पडू शकते", "ગરદનમાં સોજો કે લોહી ભરાવાથી શ્વાસમાં તકલીફ, ટ્રેકિઓસ્ટોમીની જરૂર પડી શકે")

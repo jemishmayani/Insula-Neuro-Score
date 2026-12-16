@@ -35,7 +35,7 @@ def build():
     L.append(mk(id="evans", name="Evans Index", abbreviation="Evans index", aliases=["evans", "evans ratio", "evans' index", "ventriculomegaly", "frontal horn ratio", "nph"],
         category="exam", subcategory="Ventricular size (imaging)", specialties=["Neurosurgery", "Neurology", "Neuroradiology"],
         version={"label": "Evans (1942): frontal horn width ÷ maximal inner skull diameter", "detail": "Both widths are measured on the same axial CT or MRI slice, at the level of the frontal horns. Evans described 0.20–0.25 as normal, 0.25–0.30 as early or questionable enlargement and over 0.30 as definite enlargement; over 0.30 is the threshold used in normal pressure hydrocephalus criteria."},
-        purpose="A linear estimate of lateral ventricle size on axial CT or MRI.", intendedPopulation="Adults with suspected ventriculomegaly, e.g. normal pressure hydrocephalus or follow-up of hydrocephalus.",
+        purpose="A linear estimate of lateral ventricle size on axial CT or MRI.", intendedPopulation="Adults having CT or MRI of the brain.",
         resultPresentation=MEAS("Ventricular size ratio"),
         calculatorNotice={"tone": "info", "title": "Same slice, inner table", "message": "Measure the widest span of the frontal horns, then the widest inner-table skull diameter on the same axial slice. Use the same unit for both."},
         inputDefinitions=[mm("fh", "Maximal width of the frontal horns", "Frontal horns", "Between the lateral walls of the two frontal horns, at their widest."),
@@ -55,7 +55,7 @@ def build():
         commonErrors=["Measuring the skull diameter on a different slice from the frontal horns.", "Using the outer table instead of the inner table.", "Measuring the septum to one wall instead of wall to wall."],
         guideSections={"what": "The ratio of the widest span of the frontal horns to the widest inner skull diameter on the same axial slice.", "whenToUse": "Suspected ventriculomegaly, normal pressure hydrocephalus work-up, and simple follow-up of ventricular size.",
                        "howToPerform": "Choose the axial slice where the frontal horns are widest. Measure between their lateral walls, then measure inner table to inner table at the widest point of that same slice. Divide.",
-                       "clinicalContext": "Over 0.30 is the threshold used for ventriculomegaly in normal pressure hydrocephalus criteria."},
+                       "clinicalContext": "A screening measure only: normal pressure hydrocephalus also needs the typical clinical features."},
         sources=EVANS_SRC, licensing={"status": "Published method with attribution", "note": "No reproduction restrictions identified."}))
 
     # ---------------------------------------------------------------- FOHR
@@ -82,7 +82,7 @@ def build():
         commonErrors=["Forcing the frontal and occipital horns onto one slice that shows neither at its widest.", "Using the outer table for the biparietal diameter.", "Mixing mm and cm between inputs."],
         guideSections={"what": "The sum of the widest frontal and widest occipital horn spans, divided by twice the widest biparietal inner diameter.", "whenToUse": "Paediatric hydrocephalus and shunt follow-up on CT, MRI or ultrasound.",
                        "howToPerform": "Find the slice where the frontal horns are widest and measure wall to wall. Find the slice where the occipital horns are widest and measure wall to wall. Measure the widest inner-table biparietal diameter. FOHR = (frontal + occipital) ÷ (2 × biparietal).",
-                       "clinicalContext": "Normal reported value about 0.37 in children; interpret as a trend on serial imaging."},
+                       "clinicalContext": "A quick linear measure of ventricular size, used mainly in children with hydrocephalus."},
         sources=FOHR_SRC, licensing={"status": "Published method with attribution", "note": "No reproduction restrictions identified."}))
 
     # ---------------------------------------------------------------- Pupils

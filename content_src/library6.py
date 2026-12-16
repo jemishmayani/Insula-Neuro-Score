@@ -94,7 +94,7 @@ def build():
         clinicalContext=[C("A simple global staging used in clinical description and trial eligibility (e.g. for deep brain stimulation selection).", True)], clinicalInsights=[{"text": "Record whether the patient was assessed 'on' or 'off' medication."}],
         limitations=[C("Weighted to motor and postural impairment; non-motor symptoms are not captured.", True), "Coarse; insensitive to change."], confounders=conf(("Medication state", "On/off state changes the stage."),),
         whatItDoesNotTellYou=["Non-motor symptoms.", "Response to levodopa."], commonErrors=["Using half-stages from the modified version."],
-        guideSections={"what": "Five stages from unilateral disease to wheelchair or bed bound.", "whenToUse": "Describing Parkinson's disease severity.", "howToPerform": "Assess laterality, balance (pull test) and independence; choose the stage.", "clinicalContext": "Used with MDS-UPDRS and functional assessment."},
+        guideSections={"what": "Five stages from unilateral disease to wheelchair or bed bound.", "whenToUse": "At clinic visits to follow progression, and in research to group patients by stage.", "howToPerform": "Assess laterality, balance (pull test) and independence; choose the stage.", "clinicalContext": "Used with MDS-UPDRS and functional assessment."},
         sources=[{"citation": "Hoehn MM, Yahr MD. Parkinsonism: onset, progression and mortality. Neurology. 1967;17(5):427-442."},
                  {"citation": "Goetz CG, Poewe W, Rascol O, et al. Movement Disorder Society Task Force report on the Hoehn and Yahr staging scale: status and recommendations. Mov Disord. 2004;19(9):1020-1028."}],
         licensing={"status": "Published staging with attribution", "note": "No reproduction restrictions identified. MDS-UPDRS (licensed) is not included."}))
@@ -126,7 +126,7 @@ def build():
     L.append(mk(id="egos", name="Erasmus GBS Outcome Score", abbreviation="EGOS", aliases=["egos", "erasmus", "gbs outcome", "guillain-barre prognosis"],
         category="neurology", subcategory="Neuromuscular", specialties=["Neurology", "Neurocritical Care"],
         version={"label": "EGOS (van Koningsveld et al. 2007)", "detail": "Age (>60 = 1, 41–60 = 0.5, ≤40 = 0) + preceding diarrhoea within 4 weeks (1) + GBS disability grade at 2 weeks after admission (0–1 = 1, 2 = 2, 3 = 3, 4 = 4, 5 = 5). Total 1–7. The modified EGOS (mEGOS) uses MRC sum score and is a different score."},
-        purpose="Estimates the probability of being unable to walk independently at 6 months in Guillain-Barré syndrome.", intendedPopulation="Patients with GBS, scored 2 weeks after hospital admission.",
+        purpose="Estimates the probability of being unable to walk independently at 6 months in Guillain-Barré syndrome.", intendedPopulation="Patients with Guillain-Barré syndrome.",
         resultPresentation={"type": "prognostic-category", "typeLabel": "Prognostic score", "meter": True},
         inputDefinitions=[single("age", "Age at onset", "Age", [o("le40", "40 years or younger", 0), o("41to60", "41–60 years", 0.5, "0.5"), o("gt60", "Over 60 years", 1)]),
                           yn("diar", "Diarrhoea in the 4 weeks before onset", "Diarrhoea"),
@@ -136,10 +136,10 @@ def build():
         resultStates=[st("low", "low", "EGOS {total}", "Lower scores: lower probability of being unable to walk at 6 months.", "1–3", None, 1, 3),
                       st("mid", "moderate", "EGOS {total}", "Intermediate probability of being unable to walk independently at 6 months.", "3.5–5", None, 3.5, 5),
                       st("high", "high", "EGOS {total}", "Higher scores: higher probability of being unable to walk independently at 6 months.", "5.5–7", "A group-level estimate; recovery continues beyond 6 months in many patients. Integrate with the clinical course.", 5.5, 7)],
-        clinicalContext=[C("Helps counsel patients and families and stratify patients for trials.", True)], clinicalInsights=[{"text": "Score at 2 weeks after admission, when the disability grade is known."}],
+        clinicalContext=[C("Helps counsel patients and families and stratify patients for trials.", True)], clinicalInsights=[],
         limitations=[C("Derived in Dutch cohorts; calibration varies between populations.", True), "Group-level prediction; not for individual treatment decisions."], confounders=conf(("Timing", "Scoring before 2 weeks uses the wrong disability grade."),),
-        whatItDoesNotTellYou=["Need for ventilation (see EGRIS).", "Outcome beyond 6 months."], commonErrors=["Using the admission disability grade instead of the 2-week grade.", "Confusing EGOS with mEGOS."],
-        guideSections={"what": "A 1–7 score from age, preceding diarrhoea and disability at 2 weeks.", "whenToUse": "GBS at 2 weeks after admission.", "howToPerform": "Score age band, diarrhoea history and the GBS disability grade; sum.", "clinicalContext": "A prognostic aid for counselling."},
+        whatItDoesNotTellYou=["Need for ventilation (see EGRIS).", "Outcome beyond 6 months."], commonErrors=["Confusing EGOS with mEGOS."],
+        guideSections={"what": "A 1–7 score from age, preceding diarrhoea and disability at 2 weeks.", "whenToUse": "Two weeks after hospital admission, when the disability grade at that point is known.", "howToPerform": "Score age band, diarrhoea history and the GBS disability grade; sum.", "clinicalContext": "A prognostic aid for counselling."},
         sources=[{"citation": "van Koningsveld R, Steyerberg EW, Hughes RAC, Swan AV, van Doorn PA, Jacobs BC. A clinical prognostic scoring system for Guillain-Barré syndrome. Lancet Neurol. 2007;6(7):589-594."}],
         licensing={"status": "Published score with attribution", "note": "No reproduction restrictions identified."}))
 
@@ -159,7 +159,7 @@ def build():
         clinicalContext=[C("Standard description of disease severity and pattern, used for trial entry and communication.", True)], clinicalInsights=[{"when": "cls == 3 || cls == 5 || cls == 7", "text": "Bulbar or respiratory predominance: correlate with respiratory function and swallowing."}],
         limitations=[C("Designed to classify maximum severity; not a sensitive measure of change (use quantitative scales).", True), "Mild, moderate and severe are not defined numerically."], confounders=conf(("Treatment", "Classification at maximum severity versus current status differs."),),
         whatItDoesNotTellYou=["Response to treatment.", "Antibody status."], commonErrors=["Using MGFA class as an outcome measure."],
-        guideSections={"what": "Five classes of myasthenic weakness, with a/b subclasses by distribution.", "whenToUse": "Describing myasthenia gravis severity.", "howToPerform": "Assess ocular, limb, axial, bulbar and respiratory weakness; choose the class.", "clinicalContext": "Used with quantitative MG scores and respiratory monitoring."},
+        guideSections={"what": "Five classes of myasthenic weakness, with a/b subclasses by distribution.", "whenToUse": "In clinical records and in trial inclusion criteria.", "howToPerform": "Assess ocular, limb, axial, bulbar and respiratory weakness; choose the class.", "clinicalContext": "Used with quantitative MG scores and respiratory monitoring."},
         sources=[{"citation": "Jaretzki A 3rd, Barohn RJ, Ernstoff RM, et al. Myasthenia gravis: recommendations for clinical research standards. Task Force of the Medical Scientific Advisory Board of the Myasthenia Gravis Foundation of America. Neurology. 2000;55(1):16-23."}],
         licensing={"status": "Published classification with attribution", "note": "No reproduction restrictions identified."}))
 
@@ -179,7 +179,7 @@ def build():
         clinicalContext=[C("Types I and II are common in clinical practice; type II accompanies myelomeningocele.", True)], clinicalInsights=[{"when": "t == 1", "text": "Tonsillar descent alone, without symptoms or syrinx, is often an incidental finding."}],
         limitations=[C("Anatomical classification; symptoms correlate poorly with the degree of tonsillar descent.", True), "Types IV and later additions are inconsistently defined between sources."], confounders=conf(("Intracranial hypotension", "Can cause acquired tonsillar descent."),),
         whatItDoesNotTellYou=["Whether symptoms are due to the malformation.", "Need for surgery."], commonErrors=["Calling acquired tonsillar descent from low CSF pressure a Chiari I malformation."],
-        guideSections={"what": "Four classical types of hindbrain malformation.", "whenToUse": "MRI of the posterior fossa and craniovertebral junction.", "howToPerform": "Identify which structures are displaced and any associated dysraphism or encephalocele.", "clinicalContext": "Correlate with symptoms, syrinx and CSF flow."},
+        guideSections={"what": "Four classical types of hindbrain malformation.", "whenToUse": "Naming the type of malformation when reporting MRI or planning treatment.", "howToPerform": "Identify which structures are displaced and any associated dysraphism or encephalocele.", "clinicalContext": "Correlate with symptoms, syrinx and CSF flow."},
         sources=[{"citation": "Chiari H. Über Veränderungen des Kleinhirns infolge von Hydrocephalie des Grosshirns. Dtsch Med Wochenschr. 1891;17:1172-1175."}],
         licensing={"status": "Classical classification", "note": "No reproduction restrictions identified."}))
 
@@ -198,7 +198,7 @@ def build():
         clinicalContext=[C("Determines expected recovery and whether surgical repair may be needed.", True)], clinicalInsights=[{"text": "The class is often clear only with time and serial neurophysiology; early injuries can be mixed."}],
         limitations=[C("Often cannot be determined at presentation; mixed injuries are common.", True), "Does not separate the degrees within axonotmesis that differ in recovery (see Sunderland)."], confounders=conf(("Timing of neurophysiology", "Wallerian degeneration takes days to show."),),
         whatItDoesNotTellYou=["The level of injury.", "Timing of repair."], commonErrors=["Classifying before neurophysiology can distinguish conduction block from axonal loss."],
-        guideSections={"what": "Three classes of nerve injury.", "whenToUse": "Peripheral nerve trauma.", "howToPerform": "Combine mechanism, examination, serial neurophysiology and operative findings.", "clinicalContext": "Guides expectations and timing of surgery."},
+        guideSections={"what": "Three classes of nerve injury.", "whenToUse": "After a nerve injury, once examination and nerve studies are available.", "howToPerform": "Combine mechanism, examination, serial neurophysiology and operative findings.", "clinicalContext": "Guides expectations and timing of surgery."},
         sources=[{"citation": "Seddon HJ. Three types of nerve injury. Brain. 1943;66(4):237-288."}],
         licensing={"status": "Classical classification", "note": "No reproduction restrictions identified."}))
 
@@ -218,7 +218,7 @@ def build():
         clinicalContext=[C("Refines Seddon's axonotmesis into degrees with different recovery potential.", True)], clinicalInsights=[{"when": "d >= 4", "text": "Fourth and fifth degree injuries do not recover usefully without repair."}],
         limitations=[C("The degree is usually inferred over time; not directly visible clinically.", True), "Third and fourth degree injuries are hard to separate without surgical exploration."], confounders=conf(("Mixed injuries", "Different fascicles can have different degrees."),),
         whatItDoesNotTellYou=["Injury level.", "Timing of surgery."], commonErrors=["Assigning a degree on day one without follow-up."],
-        guideSections={"what": "Five degrees of nerve injury.", "whenToUse": "Peripheral nerve trauma.", "howToPerform": "Combine clinical recovery, serial neurophysiology and operative findings.", "clinicalContext": "Guides decisions about exploration and repair."},
+        guideSections={"what": "Five degrees of nerve injury.", "whenToUse": "After a nerve injury, when a finer grade than Seddon's is needed.", "howToPerform": "Combine clinical recovery, serial neurophysiology and operative findings.", "clinicalContext": "Guides decisions about exploration and repair."},
         sources=[{"citation": "Sunderland S. A classification of peripheral nerve injuries producing loss of function. Brain. 1951;74(4):491-516."}],
         licensing={"status": "Classical classification", "note": "No reproduction restrictions identified."}))
     return L

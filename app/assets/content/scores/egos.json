@@ -11,7 +11,6 @@
  "scoringRules": [],
  "consistencyRules": [],
  "commonErrors": [
-  "Using the admission disability grade instead of the 2-week grade.",
   "Confusing EGOS with mEGOS."
  ],
  "relatedScores": [
@@ -38,7 +37,7 @@
   "detail": "Age (>60 = 1, 41–60 = 0.5, ≤40 = 0) + preceding diarrhoea within 4 weeks (1) + GBS disability grade at 2 weeks after admission (0–1 = 1, 2 = 2, 3 = 3, 4 = 4, 5 = 5). Total 1–7. The modified EGOS (mEGOS) uses MRC sum score and is a different score."
  },
  "purpose": "Estimates the probability of being unable to walk independently at 6 months in Guillain-Barré syndrome.",
- "intendedPopulation": "Patients with GBS, scored 2 weeks after hospital admission.",
+ "intendedPopulation": "Patients with Guillain-Barré syndrome.",
  "resultPresentation": {
   "type": "prognostic-category",
   "typeLabel": "Prognostic score",
@@ -180,11 +179,7 @@
    "importance": "major"
   }
  ],
- "clinicalInsights": [
-  {
-   "text": "Score at 2 weeks after admission, when the disability grade is known."
-  }
- ],
+ "clinicalInsights": [],
  "limitations": [
   {
    "text": "Derived in Dutch cohorts; calibration varies between populations.",
@@ -204,7 +199,7 @@
  ],
  "guideSections": {
   "what": "A 1–7 score from age, preceding diarrhoea and disability at 2 weeks.",
-  "whenToUse": "GBS at 2 weeks after admission.",
+  "whenToUse": "Two weeks after hospital admission, when the disability grade at that point is known.",
   "howToPerform": "Score age band, diarrhoea history and the GBS disability grade; sum.",
   "clinicalContext": "A prognostic aid for counselling."
  },
