@@ -23,7 +23,7 @@ jobs:
         run: node tools/calc_audit.js | tee /tmp/calc.txt && grep -q " 0 with issues" /tmp/calc.txt
       - name: Content audits
         run: python3 tools/medical_audit.py && python3 tools/content_audit.py
-  drugs-ui:
+  ui:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
@@ -31,5 +31,9 @@ jobs:
         with: { python-version: "3.12" }
       - name: Install Playwright (Chromium)
         run: pip install playwright && python3 -m playwright install --with-deps chromium
-      - name: Drugs module UI, search and weight-helper tests
-        run: python3 tests/drugs.test.py
+      - name: Screen tests (shell, calculator, Home, library, guide, journey, consent, redesign, drugs)
+        run: tests/run_ui.sh
+      - name: Keep the screenshots when a screen test fails
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with: { name: ui-screenshots, path: tests/shots, if-no-files-found: ignore }

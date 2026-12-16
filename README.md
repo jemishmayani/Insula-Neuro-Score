@@ -31,13 +31,13 @@ Every item has a type: **Score** (points or a model give a total), **Grade** (on
 | Functional and disability | mRS |
 | Neurocritical care | SOFA (original), STESS, CPP, calculated osmolality |
 | General neurology | Hoehn & Yahr, GBS disability scale, EGOS, MGFA |
-| **Neurosurgical Examination & Grades** | **Motor:** MRC power, MRC sum score · **Reflexes:** reflex grade, clonus, plantar · **Tone:** Modified Ashworth, Modified Tardieu · **Facial nerve:** House-Brackmann · **Hearing/CPA:** Gardner-Robertson, Koos · **Vascular:** Spetzler-Martin, Lawton-Young, Borden, Cognard, Suzuki, Raymond-Roy · **Neurotrauma:** Markwalder · **Functional:** KPS, ECOG · **Epilepsy surgery:** Engel, ILAE · **Peripheral nerve:** Seddon, Sunderland |
+| **Neurosurgical Examination & Grades** | **Motor:** MRC power, MRC sum score · **Reflexes:** reflex grade, clonus, plantar · **Tone:** Modified Ashworth, Modified Tardieu · **Facial nerve:** House-Brackmann · **Hearing/CPA:** Gardner-Robertson, Koos · **Vascular:** Spetzler-Martin, Lawton-Young, Borden, Cognard, Suzuki, Raymond-Roy · **Neurotrauma:** Markwalder · **Hydrocephalus:** Evans index, FOHR · **Functional:** KPS, ECOG · **Epilepsy surgery:** Engel, ILAE · **Peripheral nerve:** Seddon, Sunderland |
 
 Only implemented scores appear in the app.
 
 **Withheld** (recorded in `catalog.json` with the reason; no JSON ships, no links, not shown): licensing (FOUR, RASS, ODI, ASIA/AIS, AO Spine, EDSS, ALSFRS-R, CAM-ICU), version (JOA, DS-GPA, Paediatric GCS, RANO), verification (Modified Graeb, Tokuhashi 1990, SOFA-2, Sunnybrook, EMSE), scope (McDonald 2017, WHO CNS5, brain death checklist). RASS's verified content is kept only in `content_src/withheld.py`, which is never built.
 
-**Planned** (IDs reserved, not implemented): Helsinki CT, Stockholm CT, IMPACT, CRASH, SCIM III, WISCI II, RPA, Evans Index, FOHR.
+**Planned** (IDs reserved, not implemented): Helsinki CT, Stockholm CT, IMPACT, CRASH, SCIM III, WISCI II, RPA.
 
 ## Consent guide
 
@@ -93,7 +93,8 @@ pip install playwright && playwright install chromium
 python3 content_src/build_scores.py      # score JSON from source
 python3 content_src/consent/build_consent.py  # consent guide JSON (fails on missing language strings or names from the drafts)
 python3 tools/consistency_check.py       # catalogue, JSON, links, fixtures and audit evidence agree
-node --test tests/engine/*.test.js      # engine unit + fixture tests
+node --test tests/engine/*.test.js      # engine unit + fixture tests (and settings storage)
+tests/run_ui.sh                         # every screen test suite below (what CI runs)
 python3 tests/calculator.test.py        # calculator UI tests
 python3 tests/shell.test.py             # shell regression
 python3 tests/home.test.py              # personalization + performance

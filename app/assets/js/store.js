@@ -127,6 +127,17 @@
       listeners.forEach(function (l) { l(state); });
       return state;
     },
+    /* Like update, but for a change that may not fit in device storage (a hospital letterhead image). When storage
+       worked before and this save fails, the change is undone and the previous settings stay saved, so one image
+       that is too large cannot stop every later setting from saving. Returns true when the change was saved. */
+    tryUpdate: function (fn) {
+      var before = state, wasOk = storageOk;
+      Store.update(fn);
+      if (storageOk || !wasOk) return storageOk;
+      state = before; persist(state);
+      listeners.forEach(function (l) { l(state); });
+      return false;
+    },
     subscribe: function (fn) { listeners.push(fn); },
     reset: function () { state = defaults(); persist(state); listeners.forEach(function (l) { l(state); }); },
     storageAvailable: function () { return storageOk; },

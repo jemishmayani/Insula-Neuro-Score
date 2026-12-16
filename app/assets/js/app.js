@@ -982,8 +982,10 @@
     if (t.type === "file" && t.hasAttribute("data-header")) {
       var hname = t.getAttribute("data-header");
       readHeader(t.files && t.files[0], function (url) {
-        Store.update(function (x) { x.hospitalHeaders[hname] = url; return x; });
-        if (!Store.storageAvailable()) { toast("The image is too large to save on this device"); return; }
+        if (!Store.tryUpdate(function (x) { x.hospitalHeaders[hname] = url; return x; })) {
+          toast(Store.storageAvailable() ? "Not enough space to save this header. Crop it smaller or remove another header." : "The image is too large to save on this device");
+          return;
+        }
         refocusAfterRender(settingsScreen, "#s-consent-names-h"); toast("Header saved for " + hname);
       });
       return;

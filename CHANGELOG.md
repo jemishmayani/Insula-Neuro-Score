@@ -3,6 +3,13 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [Unreleased]
+### Fixed
+- **Settings stop saving after a large letterhead:** when a hospital letterhead image does not fit in device storage, the app now undoes that one change and keeps your other settings saving. Before, every later change (favourites, recents, theme) failed to save until the app was closed, and was then lost. The message now suggests cropping the image smaller or removing another header.
+
+### Changed
+- **All screen tests run on every push and before every release** (`tests/run_ui.sh`): shell, calculator, Home, library, guide, journey, consent, redesign and drugs. Before, CI ran only the drugs screen tests, and a release could publish without any screen test. Screenshots are kept when a screen test fails. The performance and layout audits are still run by hand.
+
 ## [0.25.0] - 2026-12-14
 ### Changed
 - **Drugs is now two sections:**

@@ -63,6 +63,12 @@ jobs:
           node --test tests/engine/*.test.js
           node tools/calc_audit.js | tee /tmp/calc.txt && grep -q " 0 with issues" /tmp/calc.txt
 
+      - name: Screen tests
+        if: steps.ver.outputs.skip != 'true'
+        run: |
+          pip install playwright && python3 -m playwright install --with-deps chromium
+          tests/run_ui.sh
+
       - name: Install Android build tools
         if: steps.ver.outputs.skip != 'true'
         run: |
