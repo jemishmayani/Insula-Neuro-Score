@@ -3,7 +3,7 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
-## [Unreleased]
+## [0.26.0] - 2026-12-16
 ### Added
 - **CHA₂DS₂-VA score** (2024 ESC atrial fibrillation guideline): CHA₂DS₂-VASc without the sex category, 0–8, with the guideline's advice (score 1: consider anticoagulation; 2 or more: anticoagulation recommended). Listed under Stroke → Risk next to CHA₂DS₂-VASc, which now links to it. Pending clinician review like every score.
 
