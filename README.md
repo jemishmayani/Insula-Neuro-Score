@@ -47,7 +47,7 @@ A **Consent** tab (v0.13) for residents taking consent for neurosurgical procedu
 
 - Calculates, explains and shows limitations. It never turns a threshold into a treatment instruction.
 - Never invents criteria or combines versions. Uncertain items are flagged or withheld.
-- Fully offline. Inputs are never stored; only score IDs and times are kept for recent items.
+- Fully offline. Inputs are never stored; only score IDs and times are kept for recent items. The one network request is the optional **Check for updates** in Settings → About, which reads the latest release number from this repository's public GitHub releases.
 
 ## Documentation
 

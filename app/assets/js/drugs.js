@@ -367,5 +367,5 @@
 
   global.Drugs = { setNames: setNames, drugBody: drugBody, matchDrugs: matchDrugs, drugCard: drugCard, load: load, match: match, card: card,
     data: function () { return DATA; }, rootBody: rootBody, protocolsBody: protocolsBody, monographsBody: monographsBody, toolPage: toolPage,
-    topicBody: topicBody, renderSearch: renderSearch, titles: { protocols: PROTOCOLS, monographs: MONOGRAPHS }, _lk: lk };
+    topicBody: topicBody, renderSearch: renderSearch, toolCount: function () { return Object.keys(TOOLS).length; }, titles: { protocols: PROTOCOLS, monographs: MONOGRAPHS }, _lk: lk };
 })(window);

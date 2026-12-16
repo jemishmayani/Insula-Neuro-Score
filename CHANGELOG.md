@@ -3,6 +3,17 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [Unreleased]
+### Added
+- **Check for updates** in Settings → About: reads the latest release number from the app's public GitHub release page and, when a newer version exists, shows its version and date with buttons to download the APK or read what is new. This is the only time the app goes online, and only when the button is tapped; the app now holds Android's INTERNET permission for it. Nothing about the user or patients is sent.
+- **Editable operation name on consent and refusal / LAMA forms:** the standard name is filled in and can be changed to match the operation planned (approach, side, level). The edited name is used in the preview, Copy text and Print / PDF, and "Use the standard name" puts it back. Like every other detail typed on these forms it stays on the screen only.
+
+### Changed
+- **About is organised into sections:** the app card with the installed version, Updates, What is inside (counts read from the content itself, so they never go stale), Privacy and safety, and More (release notes and source code, design system).
+
+### Fixed
+- **Dark mode no longer flashes light when printing:** pressing Print / PDF on a consent or refusal / LAMA form switched the whole app to the light theme for a moment before the print screen opened. The printed sheet already uses its own fixed black-on-white colours, so the theme is now left alone.
+
 ## [0.26.0] - 2026-12-16
 ### Added
 - **CHA₂DS₂-VA score** (2024 ESC atrial fibrillation guideline): CHA₂DS₂-VASc without the sex category, 0–8, with the guideline's advice (score 1: consider anticoagulation; 2 or more: anticoagulation recommended). Listed under Stroke → Risk next to CHA₂DS₂-VASc, which now links to it. Pending clinician review like every score.

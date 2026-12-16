@@ -171,11 +171,13 @@
   function form(p) {
     if (FORMS[p.id]) return FORMS[p.id];
     var rf = DATA.refusal || { risks: [], warn: [] }, st = prefs();
-    return (FORMS[p.id] = { doctor: st.defaultDoctor || "", hospital: st.defaultHospital || "", docMode: (st.savedDoctors || []).length ? "list" : "type", hospMode: (st.savedHospitals || []).length ? "list" : "type", patient: "", pprefix: "", side: "", signer: "both", nrel: 2, interpreter: false, ilang: "", iname: "", irel: "",
+    return (FORMS[p.id] = { doctor: st.defaultDoctor || "", hospital: st.defaultHospital || "", docMode: (st.savedDoctors || []).length ? "list" : "type", hospMode: (st.savedHospitals || []).length ? "list" : "type", patient: "", pprefix: "", opname: "", side: "", signer: "both", nrel: 2, interpreter: false, ilang: "", iname: "", irel: "",
       witness: true, blood: true, extension: true, emergency: !!p.emergency, dx: {}, plain: {},
       rfMode: "refuse", rfUrgent: true, rfWitness: true, rfDecider: "patient", rfDname: "", rfDrel: "", rfAlt: "", rfOther: "", rfReason: "",
       rfRisks: rfRiskDefaults(p), rfWarn: defaultsFor(rf.warn, p.specialty) });
   }
+  /* The operation's name as printed: the standard name unless the user typed their own (e.g. the exact surgery planned). */
+  function opName(p, f) { return (f.opname || "").trim() || p.name; }
   function dxDefault(p, lc) { return p.diagnosis ? (p.diagnosis[lc] || p.diagnosis.en) : ""; }
   function plainDefault(p, lc) { return tx(p.plain.t, lc).text; }
   function docPrefix(lc) { var d = (DATA.prefixes || {}).doctor || {}; return d[lc] || d.en || "Dr."; }
@@ -203,7 +205,7 @@
   function bold(t) { return t ? "\u0005" + t + "\u0006" : ""; }
   function cleanDoctor(v) { return v.trim().replace(/^(dr\.?|डॉ\.?|ડૉ\.?)\s*/i, ""); }
   function baseVals(p, f, lc) {
-    return { operation: p.name, plain: fieldVal(f, "plain", lc, plainDefault(p, lc)).trim(), diagnosis: fieldVal(f, "dx", lc, dxDefault(p, lc)).trim(),
+    return { operation: opName(p, f), plain: fieldVal(f, "plain", lc, plainDefault(p, lc)).trim(), diagnosis: fieldVal(f, "dx", lc, dxDefault(p, lc)).trim(),
       doctor: cleanDoctor(f.doctor), patient: f.patient.trim(), side: f.side.trim(), language: f.ilang.trim(), interpreter: f.iname.trim(), relation: f.irel.trim() };
   }
   function withNames(head, f, lc) {
@@ -341,12 +343,11 @@
     var host = document.getElementById("print-root");
     if (!host) { host = document.createElement("div"); host.id = "print-root"; document.body.appendChild(host); }
     host.innerHTML = printHTML(p, lc, kind);
-    // Print on a white page whatever the app theme (the theme comes back when printing ends or the app is back in view).
-    var root = document.documentElement, theme = root.getAttribute("data-theme");
-    root.setAttribute("data-theme", "light");
+    // The sheet always prints black on white: its colours are the fixed --print-* tokens and the print CSS forces a light
+    // page, so the app's theme is left alone (switching it made a dark-mode screen flash light before the PDF opened).
     var done = false, cleanup = function () {
       if (done) return; done = true;
-      host.innerHTML = ""; if (theme) root.setAttribute("data-theme", theme);
+      host.innerHTML = "";
       global.removeEventListener("afterprint", cleanup); document.removeEventListener("visibilitychange", onVis);
     };
     var onVis = function () { if (document.visibilityState === "visible") setTimeout(cleanup, 400); };
@@ -354,7 +355,7 @@
     setTimeout(function () { document.addEventListener("visibilitychange", onVis); }, 300);
     setTimeout(cleanup, 600000);   // names never linger in the page
     try {
-      if (global.Android && global.Android.print) global.Android.print(p.name);
+      if (global.Android && global.Android.print) global.Android.print(opName(p, form(p)));
       else global.print();
     } catch (e) { cleanup(); return false; }
     return true;
@@ -368,7 +369,8 @@
     var key = o.key || id;
     return '<div class="cs-field"><label for="csf-' + id + '">' + esc(label) + "</label>" + tag + ' id="csf-' + id + '" data-cs-field="' + key + '" autocomplete="off"' +
       (o.lang ? ' lang="' + esc(o.lang) + '"' : "") + (o.placeholder ? ' placeholder="' + esc(o.placeholder) + '"' : "") + (o.multiline ? ">" + esc(value) + "</textarea>" : ' value="' + esc(value) + '">') +
-      (o.reset ? '<button type="button" class="cs-reset" data-cs-reset="' + key + '">Use suggested text</button>' : "") + "</div>";
+      (o.hint ? '<span class="cs-field-hint">' + esc(o.hint) + "</span>" : "") +
+      (o.reset ? '<button type="button" class="cs-reset" data-cs-reset="' + key + '">' + esc(o.resetLabel || "Use suggested text") + "</button>" : "") + "</div>";
   }
   function prefixed(id, key, label, pre, value) {
     return '<div class="cs-field"><label for="csf-' + id + '">' + esc(label) + '</label><div class="cs-prefixed">' + pre +
@@ -413,6 +415,11 @@
       '<div class="cs-interp"' + (f.interpreter ? "" : " hidden") + '><div class="cs-form-grid">' + input("ilang" + sfx, "Language used", f.ilang, { key: "ilang" }) + input("iname" + sfx, "Interpreter's name", f.iname, { key: "iname" }) + "</div>" +
       input("irel" + sfx, "Interpreter's relation or role", f.irel, { key: "irel" }) + "</div>";
   }
+  /* Operation name: the standard name is filled in; edit it to match the surgery planned. Used in the preview, Copy text and Print / PDF. */
+  function opField(p, f, sfx, label) {
+    return input("opname" + sfx, label, opName(p, f), { key: "opname", placeholder: p.name, reset: true, resetLabel: "Use the standard name",
+      hint: "Shown in the preview, Copy text and Print / PDF. Change it to match the operation planned, e.g. the exact approach or level." });
+  }
   function outputButtons(p, kind) {
     return '<div class="btn-row cs-copy-row">' + UI.PrimaryButton({ label: "Copy text", icon: "copy", act: "consent-copy", data: { id: p.id, kind: kind } }) +
       UI.SecondaryButton({ label: "Print / PDF", icon: "print", act: "consent-print", data: { id: p.id, kind: kind } }) + "</div>";
@@ -420,7 +427,7 @@
   var MEMO = '<p class="cs-form-note">' + UI.icon("info") + "<span>What you type stays on this screen only. It is not saved on the device and is cleared when the app closes.</span></p>";
   function paperHTML(p, lc) {
     var f = form(p), ph = DATA.pattern.placeholders;
-    var details = '<div class="cs-form">' + MEMO + namesFields(f, "") +
+    var details = '<div class="cs-form">' + MEMO + namesFields(f, "") + opField(p, f, "", "Name of the operation") +
       input("dx", "Diagnosis in simple words (" + langOf(lc).name + ")", fieldVal(f, "dx", lc, dxDefault(p, lc)), { multiline: true, lang: lc, reset: !!p.diagnosis, placeholder: ph.diagnosis[lc] || ph.diagnosis.en }) +
       input("plain", "Operation in simple words (" + langOf(lc).name + ")", fieldVal(f, "plain", lc, plainDefault(p, lc)), { multiline: true, lang: lc, reset: true }) +
       input("side", "Side / level", f.side, { placeholder: "e.g. left, L4–L5" }) + signerFields(f, "") +
@@ -449,7 +456,7 @@
     var form_ = '<div class="cs-form">' + MEMO +
       seg("What is being recorded", "rf-mode-l", "rf-mode", [["refuse", "Refuses treatment"], ["lama", "Leaves (LAMA)"]], f.rfMode) +
       '<p class="cs-field-hint">Use it when, after a full explanation, the patient or the family decline the treatment advised (for example, evacuation of an extradural haematoma, or an EVD for acute hydrocephalus), or decide to leave against medical advice. Keep trying to help: the decision can be changed at any time.</p>' +
-      namesFields(f, "-rf") +
+      namesFields(f, "-rf") + opField(p, f, "-rf", "Name of the treatment advised") +
       input("dx-rf", "Diagnosis in simple words (" + langOf(lc).name + ")", fieldVal(f, "dx", lc, dxDefault(p, lc)), { key: "dx", multiline: true, lang: lc }) +
       input("plain-rf", "Treatment advised, in simple words (" + langOf(lc).name + ")", fieldVal(f, "plain", lc, plainDefault(p, lc)), { key: "plain", multiline: true, lang: lc }) +
       '<div class="cs-checks">' + check("rfUrgent", "Treatment is needed urgently", f.rfUrgent) + "</div>" +
@@ -540,8 +547,9 @@
     var c = ctx(b); if (!c) return;
     var act = b.getAttribute("data-act");
     if (b.hasAttribute("data-cs-reset")) {
-      var k = b.getAttribute("data-cs-reset"); delete c.f[k][c.lc];
-      document.querySelectorAll('[data-cs-field="' + k + '"]').forEach(function (el) { el.value = k === "dx" ? dxDefault(c.p, c.lc) : plainDefault(c.p, c.lc); });
+      var k = b.getAttribute("data-cs-reset");
+      if (k === "opname") c.f.opname = ""; else delete c.f[k][c.lc];
+      document.querySelectorAll('[data-cs-field="' + k + '"]').forEach(function (el) { el.value = k === "opname" ? c.p.name : k === "dx" ? dxDefault(c.p, c.lc) : plainDefault(c.p, c.lc); });
     } else if (b.hasAttribute("data-cs-step")) {
       c.f.nrel = Math.max(1, Math.min(4, nRelatives(c.f) + Number(b.getAttribute("data-cs-step")))); syncSigner(c);
     } else if (act === "consent-signer") {

@@ -28,10 +28,16 @@ import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
 import android.widget.Toast;
 
+import org.json.JSONObject;
+
 import java.io.ByteArrayInputStream;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.io.Reader;
+import java.net.HttpURLConnection;
+import java.net.URL;
 import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.Method;
 import java.lang.reflect.Proxy;
@@ -47,6 +53,8 @@ import java.util.Map;
 public class MainActivity extends Activity {
     static final String HOST = "app.insula.local";
     static final String ORIGIN = "https://" + HOST + "/";
+    /** The only address the app ever contacts, and only when the user taps Check for updates in Settings → About. */
+    static final String LATEST_RELEASE = "https://api.github.com/repos/jemishmayani/Insula-Neuro-Score/releases/latest";
     private WebView web;
     // Android 15+ draws apps edge to edge (behind the status and navigation bars) and ignores bar colours.
     // The WebView sits inside the bars' insets; the frame paints the navigation-bar area and statusBg the
@@ -89,6 +97,36 @@ public class MainActivity extends Activity {
                     new PrintAttributes.Builder().setMediaSize(PrintAttributes.MediaSize.ISO_A4)
                         .setMinMargins(PrintAttributes.Margins.NO_MARGINS).build());   // the page margins come from the sheet's CSS (@page 14 mm)
             }});
+        }
+        /** Installed version name (from the manifest), shown in Settings → About and compared with the latest release. */
+        @JavascriptInterface public String appVersion() {
+            try { return getPackageManager().getPackageInfo(getPackageName(), 0).versionName; } catch (Exception e) { return ""; }
+        }
+        /** Reads the latest release's JSON from GitHub off the UI thread and hands it to the page as
+            window.__insUpdate(text, httpStatus); status 0 means no connection. Only LATEST_RELEASE can be read. */
+        @JavascriptInterface public void checkUpdate(final String url) {
+            if (!LATEST_RELEASE.equals(url)) return;
+            new Thread(new Runnable() { public void run() {
+                int code = 0; String body = "";
+                HttpURLConnection c = null;
+                try {
+                    c = (HttpURLConnection) new URL(LATEST_RELEASE).openConnection();
+                    c.setConnectTimeout(10000); c.setReadTimeout(10000); c.setUseCaches(false);
+                    c.setRequestProperty("Accept", "application/vnd.github+json");
+                    c.setRequestProperty("User-Agent", "InsulaNeuroScore-Android");
+                    code = c.getResponseCode();
+                    InputStream in = code >= 400 ? c.getErrorStream() : c.getInputStream();
+                    if (in != null) {
+                        StringBuilder sb = new StringBuilder(); char[] buf = new char[4096]; int n;
+                        Reader r = new InputStreamReader(in, "UTF-8");
+                        while ((n = r.read(buf)) > 0 && sb.length() < 512000) sb.append(buf, 0, n);
+                        r.close(); body = sb.toString();
+                    }
+                } catch (Exception e) { code = 0; body = ""; }
+                finally { if (c != null) c.disconnect(); }
+                final String js = "window.__insUpdate && window.__insUpdate(" + JSONObject.quote(body) + "," + code + ")";
+                runOnUiThread(new Runnable() { public void run() { if (web != null) web.evaluateJavascript(js, null); }});
+            }}).start();
         }
         @JavascriptInterface public void setSystemBars(final boolean dark) {
             runOnUiThread(new Runnable() { public void run() { applyBars(dark); }});

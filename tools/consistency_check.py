@@ -50,6 +50,10 @@ drug_out, drug_problems = build_drugs.payload()
 problems += ["drugs: " + p for p in drug_problems]
 shipped_drugs = open(os.path.join(A, "drugs.json"), encoding="utf-8").read()
 need(shipped_drugs == json.dumps(drug_out, ensure_ascii=False, indent=1), "drugs.json is out of date: run content_src/drugs/build_drugs.py")
+# app version: the fallback shown in Settings → About must match the manifest
+manifest = open(os.path.join(ROOT, "app", "AndroidManifest.xml")).read()
+mv = re.search(r'android:versionName="([^"]+)"', manifest); av = re.search(r'var APP_VERSION = "([^"]+)"', open(os.path.join(ROOT, "app", "assets", "js", "app.js")).read())
+need(mv and av and mv.group(1) == av.group(1), f"app.js APP_VERSION {av and av.group(1)} differs from AndroidManifest versionName {mv and mv.group(1)}")
 if problems:
     print("CONSISTENCY FAILED:"); [print(" -", p) for p in problems]; sys.exit(1)
 print(f"consistent: {len(drug_out['drugs'])} drugs, {len(impl)} implemented (JSON, catalogue, evidence, fixtures agree), {len(wh)} withheld (no JSON; {len(src_ids)} with retained source), {len(pl)} planned")

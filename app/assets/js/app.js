@@ -1,7 +1,7 @@
 /* =========================================================================
    Insula Neuro Score — App shell (Phase 1)
    Screens: Home (hero, tiles) · Calculate · Guide · Score detail (Calculate/Guide) · Consent ·
-   Case notes · Favourites · Settings. No calculator logic, no network, no patient data stored.
+   Case notes · Favourites · Settings. No calculator logic, no patient data stored; the only network use is the optional update check in Settings → About.
    ========================================================================= */
 (function () {
   "use strict";
@@ -633,7 +633,7 @@
     { id: "groups", title: "Score groups", icon: "list", sub: "Order and show or hide groups in Calculate and Guide", sections: ["s-groups"] },
     { id: "consent", title: "Consent forms", icon: "consent", sub: "Languages, hospitals with their headers, doctors", sections: ["s-consent-langs", "s-consent-names"] },
     { id: "data", title: "History and data", icon: "clock", sub: "Recent items, reset settings", sections: ["s-history", "s-data"] },
-    { id: "about", title: "About", icon: "info", sub: "Version, what the app does, design system", sections: ["s-about"] }
+    { id: "about", title: "About", icon: "info", sub: "Version, updates, what is inside, privacy", sections: ["s-about", "s-updates", "s-contents", "s-privacy", "s-more"] }
   ];
   function settingsScreen() {
     var st = Store.get();
@@ -680,8 +680,13 @@
       UI.Section({ id: "s-data", title: "Data on this device", body: '<div class="btn-row">' +
         UI.SecondaryButton({ label: "Reset all settings", icon: "reset", act: "reset-all" }) + "</div>" +
         (Store.storageAvailable() ? "" : '<div style="margin-top:var(--space-3)">' + UI.WarningBanner({ title: "Settings cannot be saved", message: "Device storage is unavailable. Changes will last only until the app closes." }) + "</div>") }) +
-      UI.Section({ id: "s-about", title: "About", body: '<div class="about"><p><b>Insula Neuro Score</b> · Insula Neurosciences<br>Version 0.26.0 (91 scores &amp; grades · consent guide for 124 procedures · 10 drug protocols, 3 calculators, 30 drug monographs)</p>' +
-        '<p class="lede">A clinical calculation tool and reference guide. It does not diagnose and does not make treatment decisions. Works fully offline; preferences are stored only on this device. No patient data is collected or stored.</p>' +
+      UI.Section({ id: "s-about", title: "About", body: aboutCard() }) +
+      UI.Section({ id: "s-updates", title: "Updates", body: updatesBody() }) +
+      UI.Section({ id: "s-contents", title: "What is inside", body: contentsBody() }) +
+      UI.Section({ id: "s-privacy", title: "Privacy and safety", body: '<div class="about"><p>A clinical calculation tool and reference guide. It does not diagnose and does not make treatment decisions. Check every result against the patient and your hospital protocols.</p>' +
+        "<p>Works offline. Preferences, saved hospital and doctor names, and letterheads are stored only on this device. No patient data is collected or stored.</p>" +
+        "<p>The app goes online only when you tap Check for updates, to read the latest version number from the app's public release page on GitHub. Nothing about you or your patients is sent.</p></div>" }) +
+      UI.Section({ id: "s-more", title: "More", body: '<div class="btn-stack">' + UI.SecondaryButton({ label: "Release notes and source code", icon: "guide", act: "open-releases", block: true }) +
         UI.SecondaryButton({ label: "Design system", icon: "eye", href: "#/settings/gallery", block: true }) + "</div>" });
     // Settings are grouped into pages: the index lists them; each page shows its own sections.
     var page = SETTINGS_PAGES.filter(function (x) { return x.id === route.kind; })[0];
@@ -695,6 +700,96 @@
     var tpl = document.createElement("template"); tpl.innerHTML = all;
     var body = page.sections.map(function (id) { var el = tpl.content.getElementById(id); return el ? el.outerHTML : ""; }).join("");
     paint(frame({ title: page.title, tab: "", back: true, noSettings: true, body: body }), { title: page.title, focusMain: false });
+  }
+  /* ---------------- About: version, update check, contents ---------------- */
+  var APP_VERSION = "0.26.0";   // fallback when the page runs outside the Android app; tools/consistency_check.py keeps it equal to the manifest
+  var REPO = "jemishmayani/Insula-Neuro-Score", RELEASES_URL = "https://github.com/" + REPO + "/releases";
+  var UPDATE = { state: "idle" };   // idle | checking | latest | available | error (memory only)
+  function appVersion() { try { var v = window.Android && Android.appVersion && Android.appVersion(); if (v) return String(v); } catch (e) {} return APP_VERSION; }
+  /* Compares dotted versions ("v0.27.0" vs "0.26.0"): >0 when a is newer. */
+  function cmpVersion(a, b) {
+    var pa = String(a).replace(/^v/i, "").split(/[.+-]/), pb = String(b).replace(/^v/i, "").split(/[.+-]/);
+    for (var i = 0; i < 3; i++) { var x = parseInt(pa[i], 10) || 0, y = parseInt(pb[i], 10) || 0; if (x !== y) return x - y; }
+    return 0;
+  }
+  function aboutCard() {
+    return '<div class="about-app"><img class="about-mark" src="img/mark.svg" alt="" width="56" height="56"><div class="about-id"><b>Insula Neuro Score</b>' +
+      '<span>Insula Neurosciences</span><span class="about-ver">Version ' + esc(appVersion()) + "</span></div></div>";
+  }
+  function updateMessage() {
+    var u = UPDATE;
+    if (u.state === "checking") return '<p class="update-msg" role="status">Checking for updates…</p>';
+    if (u.state === "latest") return '<p class="update-msg is-ok" role="status">' + UI.icon("success") + "<span>You have the latest version (" + esc(appVersion()) + ").</span></p>";
+    if (u.state === "available") return '<p class="update-msg is-new" role="status">' + UI.icon("info") + "<span>Version " + esc(u.version) + " is available" + (u.date ? ", released " + esc(u.date) : "") +
+      ". You have " + esc(appVersion()) + ".</span></p>" + '<div class="btn-stack">' + UI.PrimaryButton({ label: "Download version " + u.version, icon: "down", act: "open-update", data: { url: u.apk || u.page }, block: true }) +
+      UI.SecondaryButton({ label: "What's new", icon: "guide", act: "open-update", data: { url: u.page }, block: true }) + "</div>" +
+      '<p class="lede">The download is an APK file. Open it to install the update over the current app; your settings stay.</p>';
+    if (u.state === "error") return '<p class="update-msg is-error" role="status">' + UI.icon("warning") + "<span>" + esc(u.message) + "</span></p>";
+    return '<p class="update-msg">Checks the app\'s public release page for a newer version. Needs an internet connection.</p>';
+  }
+  function updatesBody() {
+    return '<div class="update-box" id="update-box">' + updateMessage() + "</div>" + (UPDATE.state === "available" ? "" : '<div style="margin-top:var(--space-3)">' +
+      UI.SecondaryButton({ label: UPDATE.state === "checking" ? "Checking…" : "Check for updates", icon: "reset", act: "check-update", block: true, disabled: UPDATE.state === "checking" }) + "</div>");
+  }
+  function paintUpdates() {
+    var sec = document.getElementById("s-updates"); if (!sec) return;
+    var head = sec.querySelector(".section-head"); sec.innerHTML = ""; if (head) sec.appendChild(head);
+    var tpl = document.createElement("template"); tpl.innerHTML = updatesBody(); sec.appendChild(tpl.content);
+  }
+  /* The release page's latest-release JSON, read by the Android app (the page itself has no network access)
+     or by fetch in a browser. Calls done(status, text). */
+  function fetchLatest(done) {
+    var url = "https://api.github.com/repos/" + REPO + "/releases/latest", finished = false;
+    var once = function (code, text) { if (finished) return; finished = true; window.__insUpdate = null; done(code, text); };
+    setTimeout(function () { once(0, ""); }, 20000);
+    if (window.Android && Android.checkUpdate) { window.__insUpdate = function (text, code) { once(code, text); }; try { Android.checkUpdate(url); } catch (e) { once(0, ""); } return; }
+    if (!window.fetch) return once(0, "");
+    fetch(url, { headers: { Accept: "application/vnd.github+json" } }).then(function (r) { return r.text().then(function (t) { once(r.status, t); }); }).catch(function () { once(0, ""); });
+  }
+  function checkUpdate() {
+    if (UPDATE.state === "checking") return;
+    UPDATE = { state: "checking" }; paintUpdates();
+    fetchLatest(function (code, text) {
+      var rel = null; try { rel = JSON.parse(text); } catch (e) {}
+      if (code === 200 && rel && rel.tag_name) {
+        var v = String(rel.tag_name).replace(/^v/i, ""), apk = (rel.assets || []).filter(function (a) { return /\.apk$/i.test(a.name || ""); })[0];
+        var page = /^https:\/\/github\.com\//.test(rel.html_url || "") ? rel.html_url : RELEASES_URL;
+        var date = rel.published_at ? new Date(rel.published_at) : null;
+        UPDATE = cmpVersion(v, appVersion()) > 0
+          ? { state: "available", version: v, page: page, apk: apk && /^https:\/\/github\.com\//.test(apk.browser_download_url || "") ? apk.browser_download_url : null,
+              date: date && !isNaN(date) ? date.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : "" }
+          : { state: "latest" };
+      } else if (code === 0) UPDATE = { state: "error", message: "Could not reach the release page. Check your internet connection and try again." };
+      else if (code === 403 || code === 429) UPDATE = { state: "error", message: "Too many checks from this network just now. Try again in a while." };
+      else UPDATE = { state: "error", message: "Could not read the latest version (error " + code + "). Try again later." };
+      paintUpdates();
+      announce(UPDATE.state === "available" ? "Version " + UPDATE.version + " is available" : UPDATE.state === "latest" ? "You have the latest version" : "Update check failed");
+      var b = document.querySelector('#s-updates [data-act="check-update"], #s-updates [data-act="open-update"]'); if (b) b.focus({ preventScroll: true });
+    });
+  }
+  function openExternal(url) {
+    if (!/^https:\/\//.test(url || "")) return;
+    try { if (window.Android && Android.openUrl) { Android.openUrl(url); return; } } catch (e) {}
+    window.open(url, "_blank", "noopener");
+  }
+  function contentsBody() {
+    var C = window.Consent && window.Consent.data(), D = window.Drugs && window.Drugs.data(), rows = [];
+    if (!C || !D) {
+      Promise.all([window.Consent.load(loadJSON), window.Drugs.load(loadJSON)]).then(function () {
+        var sec = document.getElementById("s-contents"); if (route.tab === "settings" && route.kind === "about" && sec) { var tpl = document.createElement("template"); tpl.innerHTML = UI.Section({ id: "s-contents", title: "What is inside", body: contentsBody() }); sec.replaceWith(tpl.content); }
+      }).catch(function () {});
+    }
+    var n = CATALOG ? CATALOG.scores.length : 0;
+    rows.push(["Scores and grades", n + " calculators and grading systems"]);
+    if (C) rows.push(["Consent guide", C.procedures.length + " procedures in " + C.languages.length + " languages, with refusal of treatment / LAMA"]);
+    if (D) {
+      var calcs = window.Drugs.toolCount ? window.Drugs.toolCount() : 0;
+      rows.push(["Drug protocols", D.topics.length + " protocols" + (calcs ? " and " + calcs + " calculators" : "")]);
+      rows.push(["Drug monographs", D.drugs.length + " drugs in " + D.families.length + " groups"]);
+    }
+    return '<ul class="settings-list about-contents">' + rows.map(function (r) { return '<li class="reorder-row"><span class="text"><span class="label">' + esc(r[0]) + '</span><span class="desc">' + esc(r[1]) + "</span></span></li>"; }).join("") + "</ul>" +
+      (C && D ? "" : '<p class="lede">Counting the consent guide and drugs…</p>') +
+      '<p class="lede">Every item is checked against its cited sources and is pending independent clinician and pharmacist review.</p>';
   }
   function namesList(key, defKey, noun, st) {
     var list = st[key], inputId = "add-" + key;
@@ -876,6 +971,9 @@
         var nb = document.querySelector('[data-act="consent-lang"][data-value="' + d.value + '"]'); if (nb) nb.focus({ preventScroll: true });
         announce("Language: " + window.Consent.langOf(d.value).name); break;
       }
+      case "check-update": checkUpdate(); break;
+      case "open-update": openExternal(d.url); break;
+      case "open-releases": openExternal(RELEASES_URL); break;
       case "consent-copy": {
         var cp2 = window.Consent.data().byId[d.id], txt = window.Consent.paperText(cp2, window.Consent.currentLang(Store), d.kind || "consent");
         UI.copyText(txt, function (ok) { toast(ok ? (d.kind === "refusal" ? "Refusal text copied" : "Consent text copied") : "Copy failed"); });

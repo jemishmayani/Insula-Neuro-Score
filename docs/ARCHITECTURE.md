@@ -1,7 +1,7 @@
 # Architecture (Phase 1 shell)
 
 ## Native shell
-`MainActivity` hosts a WebView that serves `assets/` from a private origin, `https://app.insula.local/`. Every other request is blocked, so the app cannot make network calls.
+`MainActivity` hosts a WebView that serves `assets/` from a private origin, `https://app.insula.local/`. Every other request from the page is blocked, so the page cannot make network calls. The only network access is the native `checkUpdate` bridge (Settings → About → Check for updates), which reads `api.github.com/repos/jemishmayani/Insula-Neuro-Score/releases/latest` when the user taps the button; it needs the INTERNET permission and sends nothing about the user.
 
 Other native behaviour:
 - **Rotation.** Orientation changes are handled without recreating the activity, so route and state survive rotation.

@@ -4,6 +4,8 @@
     android:versionCode="39"
     android:versionName="0.26.0">
     <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="36" />
+    <!-- Used only when the user taps Check for updates (Settings, About): reads the latest release from GitHub. -->
+    <uses-permission android:name="android.permission.INTERNET" />
     <application
         android:label="Insula Neuro Score"
         android:icon="@mipmap/ic_launcher"
