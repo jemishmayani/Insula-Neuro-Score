@@ -4,6 +4,8 @@ All notable changes to Insula Neuro Score. Versions follow the Android `versionN
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
 ## [Unreleased]
+
+## [0.28.0] - 2026-12-17
 ### Added
 - **14 new drug protocols (24 in all)**, each citing its sources and marked pending pharmacist review, with doses taken from the linked monograph pages so the two never disagree: pain after craniotomy and spine surgery; sedation and analgesia in the neuro ICU; intubation in brain injury and reversal of neuromuscular block; local anaesthetic doses and toxicity (LAST); opioid overdose and naloxone; blood pressure targets and vasopressors (TBI, spinal cord injury, ICH, SAH); potassium, magnesium and phosphate replacement; diabetes insipidus and SIADH after pituitary surgery; steroid cover and adrenal crisis; first antibiotics for meningitis and ventriculitis; acute migraine; neuropathic pain and spasticity; delirium and agitation; VTE prophylaxis and restarting anticoagulation. Points resting on general teaching carry a Verify note.
 
