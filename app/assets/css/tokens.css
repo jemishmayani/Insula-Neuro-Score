@@ -77,6 +77,7 @@
   --color-text-inverse: #F3F6FA;
   --color-border: #D6DFEA;
   --color-border-strong: #A9B8C8;
+  --color-rule: #E3E8EF;                   /* hairlines in the calm pages (v0.28) */
   --color-scrim: rgba(10, 22, 38, 0.45);
   --color-shadow: rgba(10, 22, 38, 0.16);
 
@@ -128,6 +129,7 @@
   --color-text-inverse: #18263A;
   --color-border: #344B6D;
   --color-border-strong: #4D6589;
+  --color-rule: #2E4462;
   --color-scrim: rgba(5, 12, 22, 0.55);
   --color-shadow: rgba(5, 12, 22, 0.40);
 
@@ -168,6 +170,7 @@
 :root[data-contrast="high"] {
   --color-text-muted: var(--color-text);
   --color-border: var(--color-border-strong);
+  --color-rule: var(--color-border-strong);
   --border-width: 1.5px;
   --border-width-strong: 2px;
 }

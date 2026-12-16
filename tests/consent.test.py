@@ -23,7 +23,7 @@ async def main():
             check(f"all {len(D['specialties'])} sub-specialties listed", cards == len(D["specialties"]), str(cards))
             check("counts say 'procedures'", "procedure" in await pg.locator("#specialties .category-card").first.inner_text())
             check("no language picker on the consent root (it is on each procedure page)", await pg.locator('[data-act="consent-lang"]').count() == 0)
-            await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks")
+            await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks", state="attached")
             check("procedure page: language picker shows every registered language", await pg.locator('[data-act="consent-lang"]').count() == len(LANGS))
             # ---- every sub-specialty lists its procedures, every procedure opens ----
             missing = []
@@ -37,7 +37,7 @@ async def main():
             need = ["lumbar-puncture", "central-line", "arterial-line", "urinary-catheter", "intubation", "tracheostomy"]
             check("Critical care lists LP, central line, arterial line, urinary catheter, intubation, tracheostomy", all(n in crit for n in need), str(crit))
             await pg.goto(U + "#/consent/c/spine"); await pg.wait_for_selector(".cs-row")
-            await pg.locator(".cs-row a").first.click(); await pg.wait_for_selector(".cs-risks")
+            await pg.locator(".cs-row a").first.click(); await pg.wait_for_selector(".cs-risks", state="attached")
             check("tapping a procedure opens its page", (await h()).startswith("#/consent/p/"))
             await pg.click('.appbar [data-act="back"]'); await pg.wait_for_selector(".cs-row")
             check("back returns to the sub-specialty list", await h() == "#/consent/c/spine")
@@ -45,12 +45,13 @@ async def main():
             order = await pg.locator(".cs-row a").evaluate_all("els => els.map(e => e.getAttribute('href').split('/').pop())")
             check("related variants listed together (retrosigmoid next to translabyrinthine)", abs(order.index("cpa-tumour") - order.index("translab")) == 1, str(order))
             check("sub-specialty list has group headings", await pg.locator(".group-h").count() >= 2)
-            await pg.goto(U + "#/consent/p/cpa-tumour"); await pg.wait_for_selector(".cs-risks")
+            await pg.goto(U + "#/consent/p/cpa-tumour"); await pg.wait_for_selector(".cs-risks", state="attached")
             check("procedure page links its related procedures", await pg.locator('.cs-related a[href="#/consent/p/translab"]').count() == 1)
             # ---- every procedure × every language ----
             bad = []
             for proc in D["procedures"]:
-                await pg.goto(U + f"#/consent/p/{proc['id']}"); await pg.wait_for_selector(".cs-risks")
+                await pg.goto(U + f"#/consent/p/{proc['id']}"); await pg.wait_for_selector(".cs-risks", state="attached")
+                await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); 
                 if not await pg.locator(".cs-paper-sec.is-open").count(): await pg.click(".cs-paper-sec > .cl-h .cl-btn")   # built on first open (v0.23.2)
                 for lc in LANGS:
                     await pg.click(f'[data-act="consent-lang"][data-value="{lc}"]'); await pg.wait_for_selector(f'[data-act="consent-lang"][data-value="{lc}"][aria-pressed="true"]')
@@ -63,20 +64,23 @@ async def main():
             check(f"{len(D['procedures'])} procedures × {len(LANGS)} languages: every complication shown in the chosen language, paper pattern complete", not bad, str(bad[:5]))
             if await pg.locator(".cs-paper-sec.is-open").count(): await pg.click(".cs-paper-sec > .cl-h .cl-btn")   # back to the default (closed)
             # ---- no source labelling, uniform list ----
-            await pg.goto(U + "#/consent/p/pf-tumour"); await pg.wait_for_selector(".cs-risks")
+            await pg.goto(U + "#/consent/p/pf-tumour"); await pg.wait_for_selector(".cs-risks", state="attached")
             txt = await pg.locator("#main").inner_text()
             check("no 'Added' / 'Draft' / origin labels on items", not re.search(r"\bAdded\b|\bDraft\b|Recommended addition|From your drafts", txt))
             check("no sources shown in the consent section", not re.search(r"Sources?:|department's consent drafts|reference hospital|hospital form", txt, re.I))
-            await pg.goto(U + "#/consent/p/lumbar-fusion"); await pg.wait_for_selector(".cs-risks")
+            await pg.goto(U + "#/consent/p/lumbar-fusion"); await pg.wait_for_selector(".cs-risks", state="attached")
             await pg.click('[data-act="consent-lang"][data-value="en"]')
             en = await pg.locator(".cs-risks").first.inner_text() + await pg.locator(".cs-risks").last.inner_text()
             check("clinical terms in brackets (re-surgery, wound dehiscence, DVT / PE, pneumonia / atelectasis)", all(k in en for k in ["(re-surgery)", "(wound dehiscence)", "(deep vein thrombosis, DVT)", "(pulmonary embolism, PE)", "(pneumonia)", "(atelectasis)"]), en[:200])
             # ---- paper pattern ----
-            await pg.goto(U + "#/consent/p/pf-tumour"); await pg.wait_for_selector(".cs-risks")
+            await pg.goto(U + "#/consent/p/pf-tumour"); await pg.wait_for_selector(".cs-risks", state="attached")
             await pg.click('[data-act="consent-lang"][data-value="mr"]')
+            check("procedure page opens on Explain, with Risks, Checklist and On paper as tabs", await pg.locator('[data-ptabs="consent"] [data-ptab]').count() == 4
+                  and await pg.locator(".cs-explain-sec").is_visible() and not await pg.locator(".cs-risks-sec").is_visible())
+            await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); 
             sec = pg.locator(".cs-paper-sec .cl-btn")
             check("'How to put this on paper' then 'Refusal / LAMA' end the page, both start closed", await sec.get_attribute("aria-expanded") == "false" and
-                  await pg.evaluate("(() => { const s = [...document.querySelectorAll('.cs-stack > .collapsible')]; return s[s.length-2].classList.contains('cs-paper-sec') && s[s.length-1].classList.contains('cs-refusal-sec') && !s[s.length-1].classList.contains('is-open'); })()"))
+                  await pg.evaluate("(() => { const s = [...document.querySelectorAll('.cs-stack .collapsible')]; return s[s.length-2].classList.contains('cs-paper-sec') && s[s.length-1].classList.contains('cs-refusal-sec') && !s[s.length-1].classList.contains('is-open'); })()"))
             await sec.click(); await pg.wait_for_timeout(350)
             check("paper pattern opens from its heading", await sec.get_attribute("aria-expanded") == "true" and await pg.locator(".cs-paper").is_visible())
             ph = await pg.locator(".cs-paper .cs-ph").all_inner_texts()
@@ -109,15 +113,15 @@ async def main():
                   "शस्त्रक्रियेसाठी संमतीपत्र" in clip and "डॉ. Test Doctor" in clip and "Sample Patient" in clip and "Interp Name" in clip and "[डॉक्टरांचे नाव]" not in clip and clip.count("\n") > 30)
             stored = await pg.evaluate("localStorage.getItem('ins.store.v3') || ''")
             check("typed names are never written to device storage", "Sample Patient" not in stored and "Test Doctor" not in stored)
-            await pg.goto(U + "#/consent/p/vp-shunt"); await pg.wait_for_selector(".cs-risks")
-            await pg.click('[data-act="consent-lang"][data-value="hi"]'); await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
+            await pg.goto(U + "#/consent/p/vp-shunt"); await pg.wait_for_selector(".cs-risks", state="attached")
+            await pg.click('[data-act="consent-lang"][data-value="hi"]'); await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
             hdx = await pg.input_value("#csf-dx")
             check("Hindi diagnosis written in everyday Hindi (दिमाग), not a word-for-word translation", "दिमाग में पानी" in hdx and "मस्तिष्क" not in hdx, hdx)
             await pg.click('[data-act="consent-lang"][data-value="mr"]')
             # ---- language remembered ----
-            await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks")
+            await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks", state="attached")
             check("chosen language is remembered across procedures", await pg.locator('[data-act="consent-lang"][data-value="mr"][aria-pressed="true"]').count() == 1)
-            await pg.reload(); await pg.wait_for_selector(".cs-risks")
+            await pg.reload(); await pg.wait_for_selector(".cs-risks", state="attached")
             check("chosen language survives a restart", await pg.locator('[data-act="consent-lang"][data-value="mr"][aria-pressed="true"]').count() == 1)
             # ---- collapsible state and checklist ----
             await pg.goto(U + "#/consent/checklist"); await pg.wait_for_selector(".cs-bullets")
@@ -141,7 +145,7 @@ async def main():
             await pg.goto(U + "#/consent/p/nope"); await pg.wait_for_selector(".error-state")
             check("unknown procedure shows Not found", "not in the consent guide" in await pg.locator(".error-state").inner_text())
             # ---- v0.17: sliding language toggle, coloured dots with key ----
-            await pg.goto(U + "#/consent/p/burr-hole-sdh"); await pg.wait_for_selector(".cs-risks")
+            await pg.goto(U + "#/consent/p/burr-hole-sdh"); await pg.wait_for_selector(".cs-risks", state="attached")
             await pg.click('[data-act="consent-lang"][data-value="en"]')
             await pg.wait_for_timeout(200)
             check("language toggle is the app's sliding toggle (gold thumb)", await pg.locator(".segmented.cs-lang-seg.has-thumb").count() == 1)
@@ -157,7 +161,7 @@ async def main():
             key = await pg.locator(".cs-key").inner_text()
             check("key to the dots at the end of the list (common, uncommon, rare, not stated)", all(k in key for k in ["Common", "Uncommon", "Rare", "not stated"]) and await pg.locator(".cs-tag.band-c").count() == 0)
             # ---- v0.17: relatives count ----
-            await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
+            await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
             await pg.click('[data-act="consent-signer"][data-value="both"]')
             check("relatives stepper shown with 2 by default", await pg.locator(".cs-paper-sec .cs-nrel-n").inner_text() == "2" and await pg.locator(".cs-sign-row").count() == 5)
             await pg.click('.cs-paper-sec [data-cs-step="1"]'); await pg.click('.cs-paper-sec [data-cs-step="1"]')
@@ -197,9 +201,9 @@ async def main():
             await pg.click('.cs-paper-sec [data-cs-reset="opname"]')
             check("'Use the standard name' restores the standard name", await pg.input_value("#csf-opname") == std and "Left frontal" not in await pg.locator("#cs-preview").inner_text())
             # ---- v0.17: refusal of treatment / LAMA ----
-            await pg.goto(U + "#/consent/p/craniotomy-haematoma"); await pg.wait_for_selector(".cs-risks")
+            await pg.goto(U + "#/consent/p/craniotomy-haematoma"); await pg.wait_for_selector(".cs-risks", state="attached")
             await pg.click('[data-act="consent-lang"][data-value="en"]')
-            await pg.click('.cs-refusal-sec > .cl-h .cl-btn'); await pg.wait_for_timeout(350)
+            await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); await pg.click('.cs-refusal-sec > .cl-h .cl-btn'); await pg.wait_for_timeout(350)
             await pg.fill("#csf-doctor-rf", "Ref Doctor"); await pg.fill("#csf-patient-rf", "Ref Patient")
             rf = await pg.locator("#rf-preview").inner_text()
             check("an empty 'alternatives' field is left out of the preview", "alternatives discussed" not in rf and "Other options, and their limits" not in rf)
@@ -239,7 +243,7 @@ async def main():
             stored = await pg.evaluate("localStorage.getItem('ins.store.v3') || ''")
             check("refusal names never written to device storage", "Ref Patient" not in stored and "Rel Name" not in stored and "Print Patient" not in stored)
             # ---- v0.18: order, saved names, print layout, procedure-specific refusal risks ----
-            await pg.goto(U + "#/consent/p/lumbar-fusion"); await pg.wait_for_selector(".cs-risks")
+            await pg.goto(U + "#/consent/p/lumbar-fusion"); await pg.wait_for_selector(".cs-risks", state="attached")
             shown = await pg.locator(".cs-risks").first.locator(".cs-dot").evaluate_all("els => els.map(e => e.getAttribute('aria-label'))")
             order_ix = [["Common", "Uncommon", "Rare", "Frequency not stated"].index(x) for x in shown]
             check("complications listed most common first (common → uncommon → rare)", order_ix == sorted(order_ix) and len(set(order_ix)) > 1, str(shown))
@@ -251,8 +255,8 @@ async def main():
             check("Settings saves hospitals and doctors; the first becomes the default; 'Dr.' is not doubled", st["savedDoctors"] == ["Saved One", "Saved Two"] and st["defaultDoctor"] == "Saved One" and st["defaultHospital"] == "Insula Test Hospital", str(st.get("savedDoctors")))
             await pg.click('[data-act="names-default"][data-name="Saved Two"]')
             check("another name can be made the default", (await pg.evaluate("JSON.parse(localStorage.getItem('ins.store.v3')).defaultDoctor")) == "Saved Two")
-            await pg.reload(); await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks")
-            await pg.click('[data-act="consent-lang"][data-value="en"]'); await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
+            await pg.reload(); await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks", state="attached")
+            await pg.click('[data-act="consent-lang"][data-value="en"]'); await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
             check("doctor and hospital prefilled from the defaults, picked from a dropdown", await pg.input_value("#csf-doctor") == "Saved Two" and await pg.evaluate("document.querySelector('#csf-doctor').tagName") == "SELECT"
                   and await pg.input_value("#csf-hospital") == "Insula Test Hospital")
             await pg.click('.cs-paper-sec [data-act="cs-namemode"][data-field="docMode"][data-value="type"]')
@@ -278,7 +282,8 @@ async def main():
             await pg.click('.crop-modal [data-act="crop-save"]'); await pg.wait_for_selector("img.hdr-thumb")
             hdr = await pg.evaluate("JSON.parse(localStorage.getItem('ins.store.v3')).hospitalHeaders['Insula Test Hospital'] || ''")
             check("Settings: a header image can be uploaded for a hospital (kept as an image, shown as a preview)", hdr.startswith("data:image/jpeg;base64,"))
-            await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks")
+            await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks", state="attached")
+            await pg.click('[data-ptabs="consent"] [data-ptab="paper"]')
             if await pg.locator('.cs-paper-sec .cl-btn').get_attribute("aria-expanded") == "false": await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
             await pg.evaluate("window.print = () => { window.__sheet = document.getElementById('print-root').innerHTML; }; 0")
             await pg.click('.cs-paper-sec [data-act="consent-print"]'); await pg.wait_for_timeout(100)
@@ -299,7 +304,7 @@ async def main():
             # ---- v0.17: consent languages can be switched off in Settings ----
             await pg.goto(U + "#/settings/consent"); await pg.wait_for_selector("#cl-gu")
             await pg.uncheck("#cl-gu"); await pg.wait_for_timeout(100)
-            await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks")
+            await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks", state="attached")
             check("a language switched off is hidden from the toggle", await pg.locator('[data-act="consent-lang"]').count() == len(LANGS) - 1 and await pg.locator('[data-act="consent-lang"][data-value="gu"]').count() == 0)
             await pg.goto(U + "#/settings/consent"); await pg.wait_for_selector("#cl-en")
             for c in ["en", "hi", "mr"]: await pg.click(f"#cl-{c}"); await pg.wait_for_timeout(120)
@@ -307,7 +312,7 @@ async def main():
             check("at least one language always stays on", len(st) == len(LANGS) - 1, str(st))
             await pg.evaluate("(() => { const s = JSON.parse(localStorage.getItem('ins.store.v3')); s.consentLangsOff = []; localStorage.setItem('ins.store.v3', JSON.stringify(s)); })()")
             await pg.reload(); await pg.wait_for_selector(".bottomnav")
-            await pg.goto(U + "#/consent/p/lumbar-fusion"); await pg.wait_for_selector(".cs-risks")
+            await pg.goto(U + "#/consent/p/lumbar-fusion"); await pg.wait_for_selector(".cs-risks", state="attached")
             await pg.click('[data-act="consent-lang"][data-value="gu"]'); await pg.screenshot(path=f"{SHOTS}/consent_gu.png", full_page=True)
             check("no JavaScript errors", not errs, str(errs[:3]))
             await b.close()

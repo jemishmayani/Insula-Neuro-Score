@@ -185,6 +185,10 @@
   function startHash() { return "#/" + Store.get().startup; }
   function navigate(hash) { if (hash === location.hash) return; scrollMemory[location.hash] = window.scrollY; depth++; location.hash = hash; }
   function replaceTo(hash) { scrollMemory[location.hash] = window.scrollY; location.replace(hash); }
+  function drugParent(id) {
+    var d = window.Drugs && window.Drugs.data(), m = d && d.drugById[id];
+    return m && d.familyById[m.family] ? "#/drugs/f/" + m.family : "#/drugs/monographs";
+  }
   function parentOf(r) {
     if (r.tab === "calculate" || r.tab === "guide") {
       if (r.kind === "s") { var s = score(r.id); return "#/" + r.tab + (s ? "/c/" + s.category : ""); }
@@ -197,7 +201,7 @@
       var cd = window.Consent.data(), cp = r.kind === "p" && cd && cd.byId[r.id];
       return cp ? "#/consent/c/" + cp.specialty : "#/consent";
     }
-    if (r.tab === "drugs") return !r.kind ? "#/guide" : (r.kind === "t" || r.kind === "c") ? "#/drugs/protocols" : r.kind === "d" ? "#/drugs/monographs" : "#/drugs";
+    if (r.tab === "drugs") return !r.kind ? "#/guide" : (r.kind === "t" || r.kind === "c") ? "#/drugs/protocols" : r.kind === "f" ? "#/drugs/monographs" : r.kind === "d" ? drugParent(r.id) : "#/drugs";
     var top = r.tab === "settings" ? null : "#/" + r.tab;
     if (r.tab === "notes" || r.tab === "favorites" || r.tab === "recents") return "#/home";
     if (r.tab === "settings" || top !== startHash()) return startHash();
@@ -218,7 +222,7 @@
   function frame(o) {
     var actions = (o.actions || []).concat(o.search ? [searchDock(o.search)] : []).concat(o.noSettings ? [] : [UI.IconButton({ icon: "settings", label: "Settings", href: "#/settings" })]);
     return UI.AppBar({ title: o.title, back: o.back, brand: o.brand, actions: actions }) +
-      '<main id="main" class="content' + (o.wide ? " wide" : "") + '" tabindex="-1">' + o.body + "</main>" +
+      '<main id="main" class="content calm' + (o.wide ? " wide" : "") + '" tabindex="-1">' + o.body + "</main>" +
       UI.BottomNavigation({ active: o.tab, items: TABS });
   }
   /* Search that docks: while scrolling down, the search bar shrinks into a magnifier beside Settings;
@@ -265,9 +269,12 @@
   }
   function announce(msg) { live.textContent = ""; setTimeout(function () { live.textContent = msg; }, 30); }
 
+  var lastRendered = null;
   function render() {
     document.querySelectorAll(".toast").forEach(function (t) { t.remove(); });
     route = parse();
+    if (location.hash !== lastRendered && !goingBack) UI.forgetTabs(location.hash);
+    lastRendered = location.hash;
     if (!CATALOG) return;
     var r = route;
     if (!r.tab) { location.replace(startHash()); return; }
@@ -485,11 +492,13 @@
     var st = Store.get(), fav = st[fk].indexOf(id) >= 0, prio = st.priorityScores.indexOf(id) >= 0, c = category(s.category);
     var implemented = s.status === "implemented";
     var badge = badgeFor(s);
-    var head = '<div class="detail-head"><p class="abbr">' + esc(s.abbreviation) + '</p><p class="name">' + esc(s.name) + '</p><div class="badges">' + badge +
-      '<a href="#/' + tab + "/c/" + c.id + '" data-nav>' + esc(c.name) + "</a>" + '<span id="version-label"></span></div></div>';
-    var toggle = '<nav class="segmented" aria-label="Score view" style="margin-top:var(--space-4)">' +
-      '<a href="#/calculate/s/' + id + '" data-replace' + (tab === "calculate" ? ' aria-current="page"' : "") + ">" + UI.icon("calculate") + "Calculate</a>" +
-      '<a href="#/guide/s/' + id + '" data-replace' + (tab === "guide" ? ' aria-current="page"' : "") + ">" + UI.icon("guide") + "Guide</a></nav>";
+    var routeTabs = { key: "view", label: "Score view", active: tab, items: [{ id: "calculate", label: "Calculate", href: "#/calculate/s/" + id }, { id: "guide", label: "Guide", href: "#/guide/s/" + id }] };
+    var guideTabs = tab === "guide" && implemented ? { key: "guide", label: "Guide sections", items: window.Calculator.guideTabs } : null;
+    var guideNav = guideTabs ? '<div class="phead-act guide-nav top" data-block="guide-nav-top">' + UI.PrimaryButton({ label: "Calculate", icon: "calculate", href: "#/calculate/s/" + id, replace: true }) +
+      '<a class="g-jump" href="#" data-jump="g-related">Related scores</a></div>' : "";
+    var head = UI.PageHead({ cls: "detail-head", kicker: c.name, title: s.abbreviation, titleCls: "abbr", sub: s.name !== s.abbreviation ? s.name : "",
+      meta: badge + '<span id="version-label"></span>', extra: guideNav, tabs: guideTabs || routeTabs });
+    var toggle = "";
     var prioBtn = UI.SecondaryButton({ label: prio ? "On Home (priority)" : "Add to Home priority", icon: "pin", act: "toggle-priority", data: { id: id } });
     var inner = implemented ? '<div id="score-host">' + UI.LoadingState({ message: "Loading " + s.abbreviation + "…", rows: 3 }).replace("loading-state", "loading-state delayed") + "</div>" : (tab === "calculate" ? calcShell(s) : guideShell(s));
     var body = head + toggle + inner + '<div class="section btn-row">' + prioBtn + "</div>";
@@ -520,6 +529,7 @@
       } else {
         // Score content is immutable for the session, so the generated Guide is cached per score.
         host.innerHTML = GUIDE_CACHE[id] || (GUIDE_CACHE[id] = window.Calculator.guideHTML(sc, scoreLinks("guide"), "#/calculate/s/" + id, { clusters: RELATED, entry: score }));
+        UI.syncTabs("guide");
       }
       if (restoreY) window.scrollTo(0, restoreY);
     }).catch(function (e) {
@@ -593,6 +603,10 @@
     if (!r.kind) return paint(frame({ title: "Drugs", tab: "guide", back: true, body: D.rootBody(), wide: true, search: "drug-search" }), { title: "Drugs" });
     if (r.kind === "protocols") return paint(frame({ title: "Protocols & calculators", tab: "guide", back: true, body: D.protocolsBody(), wide: true, search: "drug-search" }), { title: D.titles.protocols });
     if (r.kind === "monographs") return paint(frame({ title: "Drug monographs", tab: "guide", back: true, body: D.monographsBody(), wide: true, search: "drug-search" }), { title: D.titles.monographs });
+    if (r.kind === "f") {
+      var f = data.familyById[r.id]; if (!f) return notFound("This drug family does not exist.");
+      return paint(frame({ title: f.title, tab: "guide", back: true, body: D.familyBody(f), wide: true, search: "drug-search" }), { title: f.title });
+    }
     if (r.kind === "t") {
       var t = data.byId[r.id]; if (!t) return notFound("This protocol does not exist.");
       return paint(frame({ title: "Protocols & calculators", tab: "guide", back: true, body: D.topicBody(t) }), { title: t.title });
@@ -886,7 +900,7 @@
     var a = ev.target.closest("a");
     if (a && a.hasAttribute("data-jump")) {
       ev.preventDefault(); var t = document.getElementById(a.getAttribute("data-jump"));
-      if (t) { t.scrollIntoView({ block: "start" }); var h = t.querySelector("h3"); h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
+      if (t) { UI.reveal(t); t.scrollIntoView({ block: "start" }); var h = t.querySelector("h3"); h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
       return;
     }
     if (a && a.hasAttribute("data-replace")) { ev.preventDefault(); replaceTo(a.getAttribute("href")); return; }

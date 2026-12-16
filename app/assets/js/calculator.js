@@ -565,15 +565,14 @@
       calculation: calculation, interpretation: interp, context: context, limitations: cards("limitation"), confounders: cards("confounder"),
       mistakes: '<ul class="insight-list">' + score.commonErrors.map(function (t) { return UI.InsightCard({ type: "warning", item: { text: t } }); }).join("") + "</ul>",
       boundaries: cards("boundary"), related: related || '<p class="lede">None listed.</p>', version: version, sources: sources };
-    var toc = '<nav class="toc" aria-label="Guide sections">' + GUIDE.map(function (x, i) {
-      return '<a href="#" data-jump="g-' + x[0] + '"' + (x[0] === "limitations" ? ' class="toc-warn"' : "") + ">" + (i + 1) + ". " + esc(x[1]) + "</a>"; }).join("") + "</nav>";
-    return '<div class="guide-nav top" data-block="guide-nav-top">' + UI.PrimaryButton({ label: "Calculate", icon: "calculate", href: calcHref, replace: true }) +
-        '<a class="g-jump" href="#" data-jump="g-related">Related scores →</a></div>' +
-      UI.Section({ id: "contents", title: "Contents", body: toc }) + '<div class="section guide-body">' +
-      GUIDE.map(function (x, i) { return UI.SectionCard({ id: "g-" + x[0], number: i + 1, title: x[1], body: body[x[0]] }); }).join("") + "</div>" +
+    // One part at a time (v0.28): the 14 sections, in their usual order, under four tabs.
+    var card = function (x) { var i = GUIDE.map(function (y) { return y[0]; }).indexOf(x); return UI.SectionCard({ id: "g-" + x, number: i + 1, title: GUIDE[i][1], body: body[x] }); };
+    return '<div class="guide-body">' + UI.TabPanels({ key: "guide", items: GUIDE_TABS.map(function (t) { return { id: t.id, body: t.sections.map(card).join("") }; }) }) + "</div>" +
       '<div class="section guide-nav bottom" data-block="guide-nav-bottom">' + UI.PrimaryButton({ label: "Calculate this score", icon: "calculate", href: calcHref, replace: true, block: true }) + "</div>";
   }
   guideHTML.SECTIONS = GUIDE;
+  var GUIDE_TABS = [{ id: "overview", label: "Overview", sections: ["overview", "purpose", "population", "when"] }, { id: "scoring", label: "Scoring", sections: ["calculation"] },
+    { id: "results", label: "Results", sections: ["interpretation", "context", "limitations", "confounders", "mistakes", "boundaries"] }, { id: "more", label: "More", sections: ["related", "version", "sources"] }];
 
-  global.Calculator = { mount: mount, guideHTML: guideHTML };
+  global.Calculator = { mount: mount, guideHTML: guideHTML, guideTabs: GUIDE_TABS.map(function (t) { return { id: t.id, label: t.label }; }) };
 })(window);

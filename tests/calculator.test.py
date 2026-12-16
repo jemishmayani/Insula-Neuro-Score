@@ -45,8 +45,8 @@ async def main():
 
             # answers survive Calculate → Guide → Calculate
             await pick(pg, "e", "3")
-            await pg.click(".segmented >> text=Guide"); await pg.wait_for_selector("#g-sources")
-            titles = await pg.locator(".section-card > h3").all_inner_texts()
+            await pg.click(".ptabs a:has-text("Guide")"); await pg.wait_for_selector("#g-sources", state="attached")
+            titles = await pg.locator(".section-card > h3").evaluate_all("hs => hs.map(h => [...h.childNodes].filter(n => !(n.classList && n.classList.contains('num'))).map(n => n.textContent).join('').trim())")
             check("GCS guide: 14 sections in Phase 7 order", [t.split("\n")[-1].strip() for t in titles] == ["Overview", "Purpose", "Intended population", "When to use", "Calculation", "Interpretation", "Clinical context", "Limitations", "Confounders", "Common mistakes", "What it does not tell you", "Related scores", "Version", "Sources"], str(titles[:6]))
             check("guide interpretation lists all states as state cards", await pg.locator("#g-interpretation .state-card").count() == 4)
             check("guide shows version + review status", "Pending" in await pg.locator("#g-version").inner_text() or "pending" in await pg.locator("#g-version").inner_text())
@@ -142,11 +142,11 @@ async def main():
             # ---- Guide <-> Calculate for all four ----
             for sid in ["gcs", "nihss", "mrs", "sins"]:
                 await pg.goto(U + f"#/calculate/s/{sid}"); await pg.wait_for_selector(".field")
-                await pg.click('.segmented a:has-text("Guide")'); await pg.wait_for_selector("#g-sources")
+                await pg.click('.ptabs a:has-text("Guide")'); await pg.wait_for_selector("#g-sources", state="attached")
                 ok1 = await pg.evaluate("location.hash") == f"#/guide/s/{sid}" and await pg.locator(".section-card").count() == 14
                 await pg.click(".btn-primary:has-text('Calculate this score') >> nth=0"); await pg.wait_for_selector(".field")
                 ok2 = await pg.evaluate("location.hash") == f"#/calculate/s/{sid}"
-                await pg.goto(U + f"#/guide/s/{sid}"); await pg.wait_for_selector("#g-sources")
+                await pg.goto(U + f"#/guide/s/{sid}"); await pg.wait_for_selector("#g-sources", state="attached")
                 srcs = await pg.locator("#g-sources li").count()
                 check(f"{sid}: Calculate → Guide → Calculate, 14 sections, {srcs} sources", ok1 and ok2 and srcs >= 2)
                 r = await pg.evaluate("window.handleBack()"); await pg.wait_for_timeout(150)
@@ -174,7 +174,7 @@ async def main():
                 barvis = await sp.locator(".result-bar").is_visible() or await sp.evaluate("(() => { const r = document.querySelector('#result').getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0; })()")
                 check(f"small phone 320px: {sid} completes, no overflow, result always visible (panel or bar)", over and barvis and (await state(sp))["tone"] != "tone-incomplete")
                 await sp.screenshot(path=f"{SHOTS}/p3_small_{sid}.png")
-                await sp.goto(U + f"#/guide/s/{sid}"); await sp.wait_for_selector("#g-sources")
+                await sp.goto(U + f"#/guide/s/{sid}"); await sp.wait_for_selector("#g-sources", state="attached")
                 check(f"small phone 320px: {sid} guide no overflow", await sp.evaluate("document.documentElement.scrollWidth <= window.innerWidth"))
 
             # ---- Phase 4: clinical insight presentation, all four scores ----
@@ -221,7 +221,7 @@ async def main():
             await pg.screenshot(path=f"{SHOTS}/p4_nihss0.png")
             # Guide semantic cards
             for sid in ["gcs", "nihss", "mrs", "sins"]:
-                await pg.goto(U + f"#/guide/s/{sid}"); await pg.wait_for_selector("#g-sources")
+                await pg.goto(U + f"#/guide/s/{sid}"); await pg.wait_for_selector("#g-sources", state="attached")
                 kw = await pg.locator("#g-overview [data-block=key-warnings] .alert-chip, #g-overview [data-block=key-warnings] .insight-card").count()
                 major = await pg.locator("#g-limitations .insight-card.is-major").count()
                 conf = await pg.locator("#g-confounders .insight-card[data-type=confounder] b").count()
@@ -243,7 +243,7 @@ async def main():
             for sid in ["gcs", "nihss", "mrs"]:
                 await tp.goto(U + f"#/calculate/s/{sid}"); await tp.wait_for_selector(".field")
                 check(f"tablet: {sid} two-pane, no overflow", await tp.evaluate("document.querySelector('.aside').getBoundingClientRect().left > document.querySelector('.calc-inputs').getBoundingClientRect().right && document.documentElement.scrollWidth <= innerWidth"))
-            await tp.goto(U + "#/guide/s/nihss"); await tp.wait_for_selector("#g-sources"); await tp.screenshot(path=f"{SHOTS}/p3_tablet_nihss_guide.png")
+            await tp.goto(U + "#/guide/s/nihss"); await tp.wait_for_selector("#g-sources", state="attached"); await tp.screenshot(path=f"{SHOTS}/p3_tablet_nihss_guide.png")
             check("no JS errors", not errs, errs[:3])
             await b.close()
     finally: srv.terminate()

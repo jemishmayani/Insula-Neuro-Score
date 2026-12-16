@@ -18,13 +18,13 @@ async def main():
             errs = []; pg.on("pageerror", lambda e: errs.append(str(e)))
             await pg.goto(U); await pg.wait_for_selector(".bottomnav")
             hashof = lambda: pg.evaluate("location.hash")
-            async def open_guide(sid): await pg.goto(U + f"#/guide/s/{sid}"); await pg.wait_for_selector("#g-sources")
+            async def open_guide(sid): await pg.goto(U + f"#/guide/s/{sid}"); await pg.wait_for_selector("#g-sources", state="attached")
 
             # ---------- 1. structure, hierarchy, limitations prominence: every implemented guide ----------
             bad_order, bad_lims, long_paras, missing_parts = [], [], [], []
             for sid in IMPL:
                 await open_guide(sid)
-                titles = [t.split("\n")[-1].strip() for t in await pg.locator(".guide-body > .section-card > h3").all_inner_texts()]
+                titles = await pg.locator(".guide-body > .ppanel > .section-card > h3").evaluate_all("hs => hs.map(h => [...h.childNodes].filter(n => !(n.classList && n.classList.contains('num'))).map(n => n.textContent).join('').trim())")
                 if titles != ORDER: bad_order.append(sid)
                 kw = await pg.locator("#g-overview [data-block=key-warnings] .insight-card, #g-overview [data-block=key-warnings] .alert-chip").count()
                 if kw < 1: bad_lims.append(sid)
@@ -36,14 +36,21 @@ async def main():
                     states: document.querySelectorAll('#g-interpretation .state-card').length, warn: document.querySelectorAll('#g-mistakes .insight-card').length })""")
                 if not (parts["facts"] and parts["box"] >= 2 and parts["tables"] >= 1 and parts["steps"] >= 1 and parts["lim"] >= 2 and parts["conf"] >= 1 and parts["states"] >= 1 and parts["warn"] >= 1):
                     missing_parts.append(f"{sid}:{parts}")
-            check(f"all {len(IMPL)} guides: 14 sections in the Phase 7 order", not bad_order, str(bad_order))
+            check(f"all {len(IMPL)} guides: 14 sections in the Phase 7 order, split over four tabs", not bad_order, str(bad_order))
             check("all guides: limitations surfaced in Overview (key warnings) and full section at position 8 of 14", not bad_lims and ORDER.index("Limitations") == 7, str(bad_lims))
             check("all guides: no paragraph over 420 characters", not long_paras, str(long_paras[:5]))
             check("all guides: fact table, highlight boxes, component tables, numbered steps, limitation/confounder/state/warning cards", not missing_parts, str(missing_parts[:2]))
             await open_guide("gcs")
             await pg.click("#g-overview [data-block=key-warnings] .g-jump"); await pg.wait_for_timeout(200)
             in_view = await pg.evaluate("(() => { const r = document.querySelector('#g-limitations').getBoundingClientRect(); return r.top >= 0 && r.top < innerHeight / 2; })()")
-            check("'See all limitations' jumps to the Limitations section", in_view)
+            check("'See all limitations' opens the Results tab at the Limitations section", in_view and await pg.locator('[data-ptabs="guide"] [data-ptab="results"]').get_attribute("aria-selected") == "true")
+            await open_guide("gcs")
+            vis = await pg.evaluate("[...document.querySelectorAll('.guide-body .ppanel')].filter(p => !p.hidden).map(p => p.dataset.ppanel)")
+            check("a guide opens on its Overview tab only", vis == ["overview"], str(vis))
+            await pg.click('[data-ptabs="guide"] [data-ptab="scoring"]'); await pg.wait_for_timeout(50)
+            await open_guide("sins"); await pg.goto(U + "#/guide/s/gcs"); await pg.wait_for_selector("#g-sources", state="attached")
+            vis = await pg.evaluate("[...document.querySelectorAll('.guide-body .ppanel')].filter(p => !p.hidden).map(p => p.dataset.ppanel)")
+            check("opening a guide afresh starts on Overview again", vis == ["overview"], str(vis))
             await pg.screenshot(path=f"{SHOTS}/p7_gcs_limitations.png")
 
             # ---------- 2. top and bottom navigation on every guide ----------
@@ -83,7 +90,7 @@ async def main():
                     key = (t["id"], t["kind"])
                     if key in seen: continue
                     seen.add(key)
-                    await open_guide(sid)
+                    await open_guide(sid); await pg.click('[data-ptabs="guide"] [data-ptab="more"]')
                     await pg.locator("#g-related " + t["sel"]).first.click()
                     want = BY[t["id"]]["abbreviation"]
                     try: await pg.wait_for_function("w => { const a = document.querySelector('.detail-head .abbr'); return a && a.textContent.trim() === w; }", arg=want, timeout=3000)
@@ -116,18 +123,18 @@ async def main():
             r = await gsearch("spinal metastasis"); check("keyword search (spinal metastasis → SINS, Tokuhashi, Tomita)", {"SINS", "Revised Tokuhashi", "Tomita"} <= set(r), str(r))
             r = await gsearch("hemorrhage"); r2 = await gsearch("haemorrhage"); check("spelling variants (hemorrhage / haemorrhage) both find ICH", "ICH Score" in r and "ICH Score" in r2)
             r = await gsearch("tia"); check("keyword search (TIA → ABCD²)", "ABCD²" in r, str(r))
-            await pg.locator("#search-results .score-card a.open").first.click(); await pg.wait_for_selector("#g-sources")
+            await pg.locator("#search-results .score-card a.open").first.click(); await pg.wait_for_selector("#g-sources", state="attached")
             check("search result opens the guide", (await hashof()).startswith("#/guide/s/"))
 
             # ---------- 6. layouts ----------
             for name, vp, scheme in [("small", {"width": 320, "height": 640}, "light"), ("tablet", {"width": 1280, "height": 900}, "dark")]:
                 c = await b.new_context(viewport=vp, device_scale_factor=2 if name == "small" else 1, color_scheme=scheme); q = await c.new_page()
                 for sid in ["gcs", "iss", "sins"]:
-                    await q.goto(U + f"#/guide/s/{sid}"); await q.wait_for_selector("#g-sources")
+                    await q.goto(U + f"#/guide/s/{sid}"); await q.wait_for_selector("#g-sources", state="attached")
                     if not await q.evaluate("document.documentElement.scrollWidth <= innerWidth"): check(f"{name}: {sid} guide overflows", False)
                 check(f"{name}: guides fit without horizontal scroll", True)
-                await q.goto(U + "#/guide/s/sins"); await q.wait_for_selector("#g-sources"); await q.screenshot(path=f"{SHOTS}/p7_{name}_sins.png")
-                await q.goto(U + "#/guide/s/iss"); await q.wait_for_selector("#g-sources"); await q.locator("#g-calculation").screenshot(path=f"{SHOTS}/p7_{name}_iss_calc.png")
+                await q.goto(U + "#/guide/s/sins"); await q.wait_for_selector("#g-sources", state="attached"); await q.screenshot(path=f"{SHOTS}/p7_{name}_sins.png")
+                await q.goto(U + "#/guide/s/iss"); await q.wait_for_selector("#g-sources", state="attached"); await q.click('[data-ptabs="guide"] [data-ptab="scoring"]'); await q.locator("#g-calculation").screenshot(path=f"{SHOTS}/p7_{name}_iss_calc.png")
                 await c.close()
             check("no JS errors", not errs, errs[:3])
             await b.close()

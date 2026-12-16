@@ -365,6 +365,77 @@
     return '<section class="section"' + (o.id ? ' id="' + esc(o.id) + '"' : "") + ' aria-labelledby="' + esc(o.id || o.title) + '-h"><div class="section-head"><h2 class="section-title" id="' + esc(o.id || o.title) + '-h">' + esc(o.title) + "</h2>" + (o.action || "") + "</div>" + o.body + "</section>";
   }
 
+  /* ---------------- Page head and tabs (v0.28 calm design) ----------------
+     A page shows one part at a time: a plain head (kicker, title, subtitle, a quiet meta line) with underline tabs,
+     and one panel per tab. Hidden panels stay in the page, so search, jump links and the browser's find still work.
+     The chosen tab is remembered per page for this session only (in memory). */
+  var tabMemo = {};
+  function tabKey(k) { return String(k).replace(/[^a-z0-9-]/gi, "-"); }
+  function mk(key) { return (typeof location !== "undefined" ? location.hash : "") + "|" + key; }
+  function tabActive(key, items) { var a = tabMemo[mk(key)]; return items.some(function (i) { return i.id === a; }) ? a : items[0].id; }
+  /** TabBar({key, label, items:[{id, label, href}]}) — buttons switch panels; items with href are page links (Calculate | Guide). */
+  function TabBar(t) {
+    var act = t.active || tabActive(t.key, t.items);
+    return '<div class="ptabs" role="tablist" aria-label="' + esc(t.label || "Sections") + '" data-ptabs="' + esc(t.key) + '">' + t.items.map(function (it) {
+      var on = it.id === act;
+      if (it.href) return '<a class="ptab" role="tab" href="' + esc(it.href) + '" data-replace aria-selected="' + on + '"' + (on ? ' aria-current="page"' : "") + ">" + esc(it.label) + "</a>";
+      return '<button type="button" class="ptab" role="tab" id="ptab-' + tabKey(t.key) + "-" + esc(it.id) + '" aria-controls="ppanel-' + tabKey(t.key) + "-" + esc(it.id) +
+        '" aria-selected="' + on + '" tabindex="' + (on ? 0 : -1) + '" data-ptab="' + esc(it.id) + '">' + esc(it.label) + (it.count != null ? ' <span class="ptab-n">' + esc(it.count) + "</span>" : "") + "</button>";
+    }).join("") + "</div>";
+  }
+  /** TabPanels({key, items:[{id, body}]}) — the panel bodies, one shown. */
+  function TabPanels(t) {
+    var act = tabActive(t.key, t.items);
+    return t.items.map(function (it) {
+      return '<section class="ppanel" role="tabpanel" id="ppanel-' + tabKey(t.key) + "-" + esc(it.id) + '" aria-labelledby="ptab-' + tabKey(t.key) + "-" + esc(it.id) +
+        '" data-ppanel="' + esc(it.id) + '" data-ptabs-for="' + esc(t.key) + '" tabindex="-1"' + (it.id === act ? "" : " hidden") + ">" + it.body + "</section>";
+    }).join("");
+  }
+  /** PageHead({kicker, title, titleCls, sub, meta(html), extra(html), tabs:{key,label,items}, cls}) */
+  function PageHead(o) {
+    return '<header class="phead' + (o.tabs ? " has-tabs" : "") + (o.cls ? " " + o.cls : "") + '">' + (o.kicker ? '<p class="phead-k">' + esc(o.kicker) + "</p>" : "") +
+      '<h2 class="phead-t' + (o.titleCls ? " " + o.titleCls : "") + '">' + esc(o.title) + "</h2>" + (o.sub ? '<p class="phead-s">' + esc(o.sub) + "</p>" : "") +
+      (o.meta ? '<div class="phead-m">' + o.meta + "</div>" : "") + (o.extra || "") + (o.tabs ? TabBar(o.tabs) : "") + "</header>";
+  }
+  /** A page opened afresh starts on its first tab; going back keeps the tab that was open. */
+  function forgetTabs(hash) { Object.keys(tabMemo).forEach(function (k) { if (k.indexOf(hash + "|") === 0) delete tabMemo[k]; }); }
+  function showTab(key, id, focus, noScroll) {
+    var bar = document.querySelector('[data-ptabs="' + key + '"]'); if (!bar) return false;
+    var btn = bar.querySelector('[data-ptab="' + id + '"]'); if (!btn) return false;
+    tabMemo[mk(key)] = id;
+    bar.querySelectorAll("[data-ptab]").forEach(function (b) { var on = b === btn; b.setAttribute("aria-selected", String(on)); b.tabIndex = on ? 0 : -1; });
+    document.querySelectorAll('[data-ptabs-for="' + key + '"]').forEach(function (p) { p.hidden = p.getAttribute("data-ppanel") !== id; });
+    if (focus) btn.focus({ preventScroll: true });
+    // keep the tabs in view: if the page was scrolled past them, bring them up under the app bar
+    var app = document.querySelector(".appbar"), top = app ? app.getBoundingClientRect().bottom : 0, r = bar.getBoundingClientRect();
+    if (!noScroll && r.top < top) window.scrollBy(0, r.top - top - 4);
+    return true;
+  }
+  /** Re-apply the remembered tab after a panel set was put back from a cache. */
+  function syncTabs(key) {
+    var bar = document.querySelector('[data-ptabs="' + key + '"]'); if (!bar) return;
+    var ids = [].map.call(bar.querySelectorAll("[data-ptab]"), function (b) { return { id: b.getAttribute("data-ptab") }; });
+    if (ids.length) showTab(key, tabActive(key, ids), false, true);
+  }
+  /** If el sits in a hidden tab panel, show that tab first (jump links, search hits, tests). */
+  function reveal(el) {
+    var p = el && el.closest && el.closest("[data-ptabs-for]");
+    if (p && p.hidden) showTab(p.getAttribute("data-ptabs-for"), p.getAttribute("data-ppanel"));
+    return el;
+  }
+  if (typeof document !== "undefined") {
+    document.addEventListener("click", function (e) {
+      var b = e.target.closest && e.target.closest("button[data-ptab]"); if (!b) return;
+      var bar = b.closest("[data-ptabs]"); if (bar) { e.preventDefault(); showTab(bar.getAttribute("data-ptabs"), b.getAttribute("data-ptab")); }
+    });
+    document.addEventListener("keydown", function (e) {
+      var b = e.target.closest && e.target.closest("button[data-ptab]"); if (!b || ["ArrowLeft", "ArrowRight", "Home", "End"].indexOf(e.key) < 0) return;
+      var bar = b.closest("[data-ptabs]"), all = [].slice.call(bar.querySelectorAll("button[data-ptab]")), i = all.indexOf(b);
+      var n = e.key === "Home" ? 0 : e.key === "End" ? all.length - 1 : (i + (e.key === "ArrowRight" ? 1 : -1) + all.length) % all.length;
+      e.preventDefault(); showTab(bar.getAttribute("data-ptabs"), all[n].getAttribute("data-ptab"), true);
+    });
+  }
+
   /* ---------------- Sliding toggles ----------------
      Every .segmented control gets a gold thumb that slides to the chosen option, including across re-renders
      (positions are remembered per control label). Reduced motion: the thumb simply appears in place. */
@@ -447,5 +518,6 @@
     AppBar: AppBar, IconButton: IconButton, BottomNavigation: BottomNavigation, SearchBar: SearchBar, StatusBadge: StatusBadge,
     ScoreCard: ScoreCard, CardList: CardList, ScaleMeter: ScaleMeter, Collapsible: Collapsible, InsightCard: InsightCard, InsightSection: InsightSection, StateCard: StateCard, INSIGHT_TYPES: INSIGHT_TYPES, CategoryCard: CategoryCard, ResultCard: ResultCard, SectionCard: SectionCard,
     PrimaryButton: PrimaryButton, SecondaryButton: SecondaryButton, Toggle: Toggle, Segmented: Segmented,
+    PageHead: PageHead, TabBar: TabBar, TabPanels: TabPanels, showTab: showTab, reveal: reveal, forgetTabs: forgetTabs, syncTabs: syncTabs,
     EmptyState: EmptyState, InfoBanner: InfoBanner, WarningBanner: WarningBanner, AlertChip: AlertChip, Notice: Notice, closeAlert: closeAlert, ErrorState: ErrorState, LoadingState: LoadingState, Section: Section };
 })(window);

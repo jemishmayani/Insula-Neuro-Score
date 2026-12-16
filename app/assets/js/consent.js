@@ -473,20 +473,21 @@
       "</div>";
     return form_ + '<h3 class="sub-h">Preview</h3><div class="rf-paper" id="rf-preview">' + previewHTML(p, lc, "refusal") + "</div>" + outputButtons(p, "refusal");
   }
+  function blk(title, body, cls) { return '<section class="blk' + (cls ? " " + cls : "") + '">' + (title ? '<h3 class="blk-h">' + esc(title) + "</h3>" : "") + body + "</section>"; }
   function procedureBody(p, store) {
     var lc = currentLang(store), spec = DATA.specById[p.specialty];
-    var head = '<div class="detail-head"><p class="abbr cs-head">' + esc(p.name) + '</p><div class="badges"><a href="#/consent/c/' + esc(spec.id) + '" data-nav>' + esc(spec.name) + "</a></div>" + relatedHTML(p) + "</div>";
-    var notes = p.notes.length ? UI.Collapsible({ key: "cs-notes", title: "Points for this procedure", icon: "bulb", count: p.notes.length, body: bulletList(p.notes) }) : "";
-    return head + langPicker(lc, store) +
-      '<div class="cs-stack" data-proc="' + esc(p.id) + '">' +
-      UI.Collapsible({ key: "cs-explain", title: "What to explain", icon: "compass", body: explainHTML(p, lc) }) +
-      UI.Collapsible({ key: "cs-risks", title: "Complications to explain", icon: "warning", count: p.risks.length, body: risksHTML(p, lc) }) +
-      notes +
-      UI.Collapsible({ key: "cs-dontforget", title: "Don't forget", icon: "consent", open: false, count: DATA.checklist.reduce(function (n, c) { return n + c.items.length; }, 0),
-        body: DATA.checklist.map(function (c) { return '<h3 class="sub-h">' + esc(c.title) + "</h3>" + bulletList(c.items.map(function (i) { return i.text; })); }).join("") }) +
-      UI.Collapsible({ key: "cs-paper", title: "How to put this on paper", icon: "guide", open: false, cls: "cs-paper-sec", lazy: function () { return paperHTML(p, lc); } }) +
-      (DATA.refusal ? UI.Collapsible({ key: "cs-refusal", title: "Refusal of treatment / LAMA", icon: "warning", open: false, cls: "cs-refusal-sec", lazy: function () { return refusalHTML(p, lc); } }) : "") +
-      "</div>" +
+    var tabs = [
+      { id: "explain", label: "Explain", body: blk(null, explainHTML(p, lc), "cs-explain-sec") + (p.notes.length ? blk("Points for this procedure", bulletList(p.notes), "cs-notes-sec") : "") },
+      { id: "risks", label: "Risks", count: p.risks.length, body: blk(null, risksHTML(p, lc), "cs-risks-sec") },
+      { id: "checklist", label: "Checklist", body: blk(null, DATA.checklist.map(function (c) { return '<h3 class="sub-h">' + esc(c.title) + "</h3>" + bulletList(c.items.map(function (i) { return i.text; })); }).join(""), "cs-dontforget-sec") },
+      { id: "paper", label: "On paper", body:
+          UI.Collapsible({ key: "cs-paper", title: "How to put this on paper", icon: "guide", open: false, cls: "cs-paper-sec", lazy: function () { return paperHTML(p, lc); } }) +
+          (DATA.refusal ? UI.Collapsible({ key: "cs-refusal", title: "Refusal of treatment / LAMA", icon: "warning", open: false, cls: "cs-refusal-sec", lazy: function () { return refusalHTML(p, lc); } }) : "") }
+    ];
+    var head = UI.PageHead({ cls: "detail-head cs-phead", kicker: "Consent", title: p.name, titleCls: "cs-head",
+      meta: '<a href="#/consent/c/' + esc(spec.id) + '" data-nav>' + esc(spec.name) + "</a>",
+      extra: relatedHTML(p) + langPicker(lc, store), tabs: { key: "consent", label: "Consent sections", items: tabs } });
+    return head + '<div class="cs-stack" data-proc="' + esc(p.id) + '">' + UI.TabPanels({ key: "consent", items: tabs }) + "</div>" +
       '<p class="fineprint">A teaching aid. Use your hospital\'s approved consent form.</p>';
   }
 

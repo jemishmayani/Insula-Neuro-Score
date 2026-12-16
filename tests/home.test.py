@@ -10,7 +10,7 @@ KEY = "ins.store.v3"
 async def store(pg): return await pg.evaluate(f"JSON.parse(localStorage.getItem('{KEY}') || 'null')")
 async def home_ids(pg): return await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e => e.id)")
 async def titles(pg, sec): return [t.split("\n")[0].replace("Placeholder", "").strip() for t in await pg.locator(f"#home-{sec} .home-row .title").all_inner_texts()]
-async def go(pg, h, sel=".bottomnav"): await pg.goto(U + h); await pg.wait_for_selector(sel)
+async def go(pg, h, sel=".bottomnav"): await pg.goto(U + h); await pg.wait_for_selector(sel, state="attached")
 async def pick(pg, inp, val): await pg.click(f'.field[data-field="{inp}"] input[value="{val}"] >> xpath=..')
 async def complete(pg, sid):
     fills = {"gcs": [("e", "3"), ("v", "4"), ("m", "6")], "mrs": [("grade", "2")],
@@ -64,9 +64,9 @@ async def main():
             check("Favorite guides section shows NIHSS, SINS", await titles(pg, "favoriteGuides") == ["NIHSS", "SINS"])
             await pg.click("#home-favorites .home-row a.open"); await pg.wait_for_selector(".field")
             ok1 = await pg.evaluate("location.hash") == "#/calculate/s/gcs"
-            await go(pg, "#/favorites", "#home-favorites"); await pg.click("#home-favorites .home-row a.alt-view"); await pg.wait_for_selector("#g-sources")
+            await go(pg, "#/favorites", "#home-favorites"); await pg.click("#home-favorites .home-row a.alt-view"); await pg.wait_for_selector("#g-sources", state="attached")
             check("favorite score: row opens calculator, second button opens guide (both one tap)", ok1 and await pg.evaluate("location.hash") == "#/guide/s/gcs")
-            await go(pg, "#/favorites", "#home-favorites"); await pg.click("#home-favoriteGuides .home-row:has-text('NIHSS') a.open"); await pg.wait_for_selector("#g-sources")
+            await go(pg, "#/favorites", "#home-favorites"); await pg.click("#home-favoriteGuides .home-row:has-text('NIHSS') a.open"); await pg.wait_for_selector("#g-sources", state="attached")
             ok2 = await pg.evaluate("location.hash") == "#/guide/s/nihss"
             await go(pg, "#/favorites", "#home-favorites"); await pg.click("#home-favoriteGuides .home-row:has-text('NIHSS') a.alt-view"); await pg.wait_for_selector(".field")
             check("favorite guide: row opens guide, second button opens calculator", ok2 and await pg.evaluate("location.hash") == "#/calculate/s/nihss")

@@ -1,6 +1,6 @@
 """v0.17 redesign: Island theme (light and dark), hero Home with tiles and zoom, Favourites, Case notes (memory only), fonts.
 Run: python3 tests/redesign.test.py"""
-import asyncio, os, subprocess, sys, time
+import asyncio, json, os, subprocess, sys, time
 from playwright.async_api import async_playwright
 ROOT = os.path.join(os.path.dirname(__file__), "..", "app", "assets"); SHOTS = os.path.join(os.path.dirname(__file__), "shots")
 os.makedirs(SHOTS, exist_ok=True); PORT = 8774; U = f"http://localhost:{PORT}/index.html"; results = []
@@ -46,14 +46,14 @@ async def main():
             check("Back from Favourites returns Home", await h() == "#/home")
             await pg.click('.home-tile[data-tile="quick"]'); await pg.wait_for_timeout(700)
             check("Quick exam tile opens the quick examination group", await h() == "#/calculate/c/quick-exam")
-            await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks")
+            await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks", state="attached")
             await pg.goto(U + "#/home"); await pg.wait_for_selector(".home-tiles")
             await pg.click('.home-tile[data-tile="recents"]'); await pg.wait_for_timeout(700)
             check("Recents tile: recent calculators, guides and consents", await h() == "#/recents" and await pg.locator("#home-recentConsent .home-row:has-text('EVD')").count() + await pg.locator("#home-recentConsent .home-row:has-text('External ventricular')").count() >= 1)
             # ---- sliding toggles everywhere ----
             await pg.goto(U + "#/calculate/s/gcs"); await pg.wait_for_selector(".field")
             await pg.wait_for_timeout(200)
-            check("Calculate / Guide switch is a sliding toggle with a gold thumb", await pg.evaluate("document.querySelector('.segmented[aria-label=\"Score view\"]').classList.contains('has-thumb')"))
+            check("Calculate / Guide switch is a pair of underline tabs in the page head", await pg.evaluate("(() => { const t = document.querySelector('.phead .ptabs[aria-label=\"Score view\"]'); return !!t && t.querySelector('[aria-selected=true]').textContent.trim() === 'Calculate'; })()"))
             await pg.goto(U + "#/settings/appearance"); await pg.wait_for_selector(".segmented"); await pg.wait_for_timeout(200)
             check("Settings toggles slide too", await pg.locator(".segmented.has-thumb").count() >= 1)
             await pg.goto(U + "#/settings"); await pg.wait_for_selector(".settings-index")
@@ -76,7 +76,8 @@ async def main():
             await pg.wait_for_timeout(450)
             x1 = await pg.evaluate("getComputedStyle(document.querySelector('.bottomnav')).getPropertyValue('--seg-x')")
             check("bottom navigation: the gold pill slides to the tapped tab (animation keeps running, not cut short)", sliding and mid >= 1 and x0 != x1 and await pg.locator(".bottomnav.has-thumb").count() == 1, f"{x0} → {x1}")
-            await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks")
+            await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks", state="attached")
+            await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); 
             if await pg.locator('.cs-paper-sec .cl-btn').get_attribute("aria-expanded") == "false": await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
             w = await pg.evaluate("document.querySelector('#csf-patient').getBoundingClientRect().width")
             check("patient's name box is visible beside the title", w > 120, str(w))
@@ -132,8 +133,8 @@ async def main():
             check("reduced motion: tiles open at once without the zoom", await q.evaluate("location.hash") == "#/guide" and await q.locator(".zoom-veil").count() == 0)
             await rm.close()
             # ---- v0.20.1: nested panel closes, refusal witness option, case-note sites ----
-            await pg.goto(U + "#/consent/p/vertebroplasty"); await pg.wait_for_selector(".cs-refusal-sec")
-            await pg.click('.cs-refusal-sec > .cl-h .cl-btn'); await pg.wait_for_timeout(350)
+            await pg.goto(U + "#/consent/p/vertebroplasty"); await pg.wait_for_selector(".cs-refusal-sec", state="attached")
+            await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); await pg.click('.cs-refusal-sec > .cl-h .cl-btn'); await pg.wait_for_timeout(350)
             await pg.click('.rf-more > .cl-h .cl-btn'); await pg.wait_for_timeout(350)
             await pg.click('.rf-more > .cl-h .cl-btn'); await pg.wait_for_timeout(400)
             check("More risks panel closes inside the open refusal section", await pg.evaluate("document.querySelector('.rf-more > .cl-body').getBoundingClientRect().height") < 2)
@@ -182,7 +183,8 @@ async def main():
             await pg.fill('input[data-input="fh"]', "40"); await pg.fill('input[data-input="sk"]', "125"); await pg.wait_for_timeout(250)
             check("Evans 40/125 = 0.32, ventriculomegaly", "0.32" in await pg.inner_text("#result") and "Ventriculomegaly" in await pg.inner_text("#result"))
             # ---- v0.23.2: previews update lazily but correctly ----
-            await pg.goto(U + "#/consent/p/acdf"); await pg.wait_for_selector(".cs-paper-sec")
+            await pg.goto(U + "#/consent/p/acdf"); await pg.wait_for_selector(".cs-paper-sec", state="attached")
+            await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); 
             if not await pg.locator(".cs-paper-sec.is-open").count(): await pg.click(".cs-paper-sec > .cl-h .cl-btn")
             if await pg.locator(".cs-refusal-sec.is-open").count(): await pg.click(".cs-refusal-sec > .cl-h .cl-btn")
             await pg.wait_for_timeout(300)
@@ -194,16 +196,16 @@ async def main():
             # ---- v0.23: medication reference ----
             await pg.goto(U + "#/guide"); await pg.wait_for_selector("#reference")
             check("Guide shows the medication reference card", await pg.locator('#reference a[href="#/drugs"]').count() == 1)
-            await pg.goto(U + "#/drugs"); await pg.wait_for_selector(".hub-card")
-            check("Drugs hub: two sections, one quiet note, no banner", await pg.locator(".hub-card").count() == 2 and await pg.locator("#page-body .drug-note").count() == 1 and await pg.locator("#page-body .banner").count() == 0)
+            await pg.goto(U + "#/drugs"); await pg.wait_for_selector(".hub-list")
+            check("Drugs hub: two sections, one quiet note, no banner", await pg.locator(".hub-list > li").count() == 2 and await pg.locator("#page-body .drug-note").count() == 1 and await pg.locator("#page-body .banner").count() == 0)
             await pg.goto(U + "#/drugs/protocols"); await pg.wait_for_selector('#page-body a[href^="#/drugs/t/"]')
-            check("protocols list: 10 protocols and 3 calculators", await pg.locator('#page-body a[href^="#/drugs/t/"]').count() == 10 and await pg.locator('#page-body a[href^="#/drugs/c/"]').count() == 3)
+            check("protocols list: every protocol and the 3 calculators", await pg.locator('#page-body a[href^="#/drugs/t/"]').count() == len(json.load(open(os.path.join(ROOT, "content", "drugs.json"), encoding="utf-8"))["topics"]) and await pg.locator('#page-body a[href^="#/drugs/c/"]').count() == 3)
             await pg.fill("#drug-search", "levetiracetam"); await pg.wait_for_timeout(150)
             check("search finds topics by drug name", await pg.locator('#drug-results a[href="#/drugs/t/status"]').count() == 1)
-            await pg.goto(U + "#/drugs/t/osmotherapy"); await pg.wait_for_selector(".drug-tool")
+            await pg.goto(U + "#/drugs/t/osmotherapy"); await pg.wait_for_selector(".proto"); await pg.click('[data-ptab="doses"]'); await pg.wait_for_selector(".drug-tool")
             await pg.select_option("#os-sol", "nacl3"); await pg.fill("#os-vol", "250"); await pg.wait_for_timeout(150)
             check("osmolar tool: 250 mL 3% NaCl = 257 mOsm, 128 mmol Na", "257 mOsm" in await pg.inner_text(".drug-tool-out") and "128 mmol" in await pg.inner_text(".drug-tool-out"))
-            await pg.goto(U + "#/drugs/t/steroids"); await pg.wait_for_selector(".drug-tool")
+            await pg.goto(U + "#/drugs/t/steroids"); await pg.wait_for_selector(".proto"); await pg.click('[data-ptab="doses"]'); await pg.wait_for_selector(".drug-tool")
             await pg.select_option("#st-from", "dex"); await pg.fill("#st-dose", "4"); await pg.wait_for_timeout(150)
             check("steroid tool: dexamethasone 4 mg ≈ methylprednisolone 21.3 mg", "21.3 mg" in await pg.inner_text(".drug-tool-out"))
             check("every point and table cites a numbered source", await pg.evaluate("[...document.querySelectorAll('.proto .drug-points li, .drug-table figcaption')].every(e => e.querySelector('.drug-ref'))") and await pg.locator(".drug-sources li").count() >= 3)

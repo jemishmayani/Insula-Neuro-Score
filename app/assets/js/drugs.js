@@ -86,46 +86,32 @@
     return order.map(function (g) { return { title: g, topics: by[g] }; });
   }
 
-  /* ---------------- hub and the two lists ---------------- */
-  function hubCard(href, icon, title, text, count) {
-    return '<a class="hub-card" href="' + href + '" data-nav><span class="hub-icon" aria-hidden="true">' + UI.icon(icon) + '</span><span class="hub-text"><span class="hub-title">' + esc(title) +
-      '</span><span class="hub-sub">' + esc(text) + '</span><span class="hub-count">' + esc(count) + "</span></span>" + UI.icon("chevron", "chev") + "</a>";
-  }
+  /* ---------------- hub and the lists (v0.28: plain lists, one family per page) ---------------- */
+  function famRow(f) { var n = f.drugs.filter(function (id) { return DATA.drugById[id]; }).length; return row("#/drugs/f/" + f.id, "pill", f.title, n + " drug" + (n === 1 ? "" : "s")); }
   function rootBody() {
     var toolIds = Object.keys(TOOLS);
-    return searchBlock() + '<div id="page-body"><div class="hub-grid">' +
-      hubCard("#/drugs/protocols", "guide", PROTOCOLS, "Guideline-based dosing protocols (steroids, status epilepticus, osmotherapy, reversal, stroke and more) with bedside calculators.", DATA.topics.length + " protocols · " + toolIds.length + " calculators") +
-      hubCard("#/drugs/monographs", "pill", MONOGRAPHS, "One page per drug: indications across specialties, dosing, pharmacology, administration, safety and monitoring.", DATA.drugs.length + " drugs") +
-      '</div><h3 class="sub-h group-h">Calculators</h3><ul class="card-list">' + toolIds.map(toolCard).join("") + "</ul>" +
+    return searchBlock() + '<div id="page-body">' +
+      UI.Section({ id: "drug-ref", title: "Reference", body: '<ul class="card-list hub-list">' +
+        row("#/drugs/protocols", "guide", PROTOCOLS, DATA.topics.length + " protocols · " + toolIds.length + " calculators") +
+        row("#/drugs/monographs", "pill", MONOGRAPHS, DATA.drugs.length + " drugs in " + DATA.families.length + " families") + "</ul>" }) +
+      UI.Section({ id: "drug-tools", title: "Calculators", body: '<ul class="card-list">' + toolIds.map(toolCard).join("") + "</ul>" }) +
       note("Educational reference drawn from the cited guidelines and product information. Not a prescription: follow your hospital protocol. Content pending pharmacist review; checked against sources on " + DATA.version + ".") + "</div>";
   }
   function protocolsBody() {
-    return searchBlock() + '<div id="page-body"><p class="lede">Guideline-based dosing protocols. Drug names link to their monographs.</p>' +
+    return searchBlock() + '<div id="page-body">' +
       topicGroups().map(function (g) { return '<h3 class="sub-h group-h">' + esc(g.title) + '</h3><ul class="card-list">' + g.topics.map(card).join("") + "</ul>"; }).join("") +
       '<h3 class="sub-h group-h">Calculators</h3><ul class="card-list">' + Object.keys(TOOLS).map(toolCard).join("") + "</ul>" +
       '<p class="drug-cross">Looking for a single drug? ' + '<a class="xref" href="#/drugs/monographs" data-nav>' + MONOGRAPHS + "</a></p></div>";
   }
-  var FILTER = "all";   // in memory only
-  function monographList() {
-    var fams = FILTER === "all" ? DATA.families : DATA.families.filter(function (f) { return f.id === FILTER; });
-    return fams.map(function (f) {
-      var ds = f.drugs.map(function (id) { return DATA.drugById[id]; }).filter(Boolean).sort(function (a, b) { return a.name.localeCompare(b.name); });
-      return '<h3 class="sub-h group-h">' + esc(f.title) + '</h3><ul class="card-list">' + ds.map(drugCard).join("") + "</ul>";
-    }).join("");
-  }
   function monographsBody() {
-    var chips = [{ id: "all", title: "All" }].concat(DATA.families.map(function (f) { return { id: f.id, title: f.title.split(",")[0].split(" and ")[0] }; }));
-    return searchBlock() + '<div id="page-body"><div class="filter-chips" role="group" aria-label="Filter by drug family">' +
-      chips.map(function (c) { return '<button type="button" class="filter-chip" data-drug-filter="' + esc(c.id) + '" aria-pressed="' + (FILTER === c.id) + '">' + esc(c.title) + "</button>"; }).join("") +
-      '</div><div id="mono-list">' + monographList() + "</div>" +
+    return searchBlock() + '<div id="page-body"><h3 class="sub-h group-h">' + DATA.families.length + ' families</h3><ul class="card-list" id="mono-families">' + DATA.families.map(famRow).join("") + "</ul>" +
       '<p class="drug-cross">Dosing by clinical situation: <a class="xref" href="#/drugs/protocols" data-nav>' + PROTOCOLS + "</a></p></div>";
   }
-  document.addEventListener("click", function (ev) {
-    var b = ev.target.closest && ev.target.closest("[data-drug-filter]"); if (!b || !DATA) return;
-    FILTER = b.getAttribute("data-drug-filter");
-    document.querySelectorAll("[data-drug-filter]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
-    var l = document.getElementById("mono-list"); if (l) l.innerHTML = monographList();
-  });
+  function familyBody(f) {
+    var ds = f.drugs.map(function (id) { return DATA.drugById[id]; }).filter(Boolean).sort(function (a, b) { return a.name.localeCompare(b.name); });
+    return searchBlock() + '<div id="page-body"><h3 class="sub-h group-h">' + ds.length + " drug" + (ds.length === 1 ? "" : "s") + '</h3><ul class="card-list" id="mono-list">' + ds.map(drugCard).join("") + "</ul>" +
+      '<p class="drug-cross">Other families: <a class="xref" href="#/drugs/monographs" data-nav>' + MONOGRAPHS + "</a></p></div>";
+  }
 
   /* ---------------- search ---------------- */
   function hay(t) {
@@ -176,27 +162,29 @@
     return UI.Collapsible({ key: key || "drug-refs", title: "References", icon: "guide", open: false, count: order.length, cls: "drug-refs",
       body: '<ol class="drug-sources">' + order.map(function (s) { return "<li>" + esc(DATA.sources[s]) + "</li>"; }).join("") + "</ol>" });
   }
+  function blk(title, body, cls, id) { return '<section class="blk' + (cls ? " " + cls : "") + '"' + (id ? ' id="' + id + '"' : "") + ">" + (title ? '<h3 class="blk-h">' + esc(title) + "</h3>" : "") + body + "</section>"; }
+  function pending(txt) { return '<span class="rv"><span class="rv-dot" aria-hidden="true"></span>' + esc(txt) + "</span>"; }
   function topicBody(t) {
     resetLinks();
     var order = refs(t);
     var drugs = (t.drugs || []).map(function (id) { return DATA.drugById[id]; }).filter(Boolean);
-    return '<div class="drug-topic proto">' +
-      '<header class="mono-hero"><p class="mono-eyebrow">' + esc(PROTOCOLS) + " · " + esc(t.group) + '</p><h2 class="page-h">' + esc(t.title) + '</h2><p class="lede">' + esc(t.summary) + "</p>" +
-      (drugs.length ? '<p class="mono-label">Drug monographs</p><div class="drug-chips">' + drugs.map(function (m) { return chip("#/drugs/d/" + m.id, m.name); }).join("") + "</div>" : "") + "</header>" +
-      '<section class="mono-card"><h3 class="mono-h">' + UI.icon("guide") + ' Key points</h3><ul class="drug-points">' +
-        t.points.map(function (p) { return "<li>" + lk(p.text) + cite(p.src, order) + checkNote(p.check) + "</li>"; }).join("") + "</ul></section>" +
-      t.tables.map(function (tb) { return '<section class="mono-card">' + table(tb, order) + "</section>"; }).join("") +
-      (t.tool ? '<section class="mono-card">' + toolHTML(t.tool) + '<p class="drug-cross"><a class="xref" href="#/drugs/c/' + esc(t.tool) + '" data-nav>Open the calculator on its own page</a></p></section>' : "") +
-      (t.cautions.length ? '<section class="mono-card"><h3 class="mono-h">' + UI.icon("info") + ' Cautions</h3><ul class="drug-cautions">' + t.cautions.map(function (c) { return "<li>" + lk(c) + "</li>"; }).join("") + "</ul></section>" : "") +
-      note(DATA.disclaimer + " Not a prescription.") + refsBlock(order) + "</div>";
+    var tabs = [{ id: "points", label: "Key points", body: blk(null, '<ul class="drug-points">' + t.points.map(function (p) { return "<li>" + lk(p.text) + cite(p.src, order) + checkNote(p.check) + "</li>"; }).join("") + "</ul>") +
+        (drugs.length ? blk("Drugs in this protocol", '<div class="drug-chips">' + drugs.map(function (m) { return chip("#/drugs/d/" + m.id, m.name); }).join("") + "</div>") : "") }];
+    if (t.tables.length || t.tool) tabs.push({ id: "doses", label: "Doses", body: t.tables.map(function (tb) { return blk(null, table(tb, order)); }).join("") +
+      (t.tool ? blk(TOOLS[t.tool].title, toolHTML(t.tool, true) + '<p class="drug-cross"><a class="xref" href="#/drugs/c/' + esc(t.tool) + '" data-nav>Open the calculator on its own page</a></p>') : "") });
+    if (t.cautions.length) tabs.push({ id: "cautions", label: "Cautions", body: blk(null, '<ul class="drug-cautions caution">' + t.cautions.map(function (c) { return "<li>" + lk(c) + "</li>"; }).join("") + "</ul>") });
+    tabs.push({ id: "sources", label: "Sources", body: blk(null, '<ol class="drug-sources">' + order.map(function (s) { return "<li>" + esc(DATA.sources[s]) + "</li>"; }).join("") + "</ol>") + note(DATA.disclaimer + " Not a prescription.") });
+    return '<div class="drug-topic proto">' + UI.PageHead({ cls: "mono-hero", kicker: "Protocol · " + t.group, title: t.title, sub: t.summary,
+        meta: pending("Pending pharmacist review") + (drugs.length ? "<span>" + drugs.length + " drug" + (drugs.length === 1 ? "" : "s") + "</span>" : "") + "<span>" + order.length + " source" + (order.length === 1 ? "" : "s") + "</span>",
+        tabs: { key: "proto", label: "Protocol sections", items: tabs } }) + UI.TabPanels({ key: "proto", items: tabs }) + "</div>";
   }
   function toolPage(id) {
     var t = TOOLS[id]; if (!t) return null;
     var topic = DATA.topics.filter(function (x) { return x.tool === id; })[0];
-    return '<div class="drug-topic proto"><header class="mono-hero"><p class="mono-eyebrow">' + esc(PROTOCOLS) + " · Calculator</p><h2 class=\"page-h\">" + esc(t.title) + '</h2><p class="lede">' + esc(t.sub) + "</p></header>" +
-      '<section class="mono-card">' + toolHTML(id, true) + "</section>" +
-      (topic ? '<p class="drug-cross">Protocol: <a class="xref" href="#/drugs/t/' + esc(topic.id) + '" data-nav>' + esc(topic.title) + "</a></p>" : "") +
-      (t.drugs ? '<p class="mono-label">Drug monographs</p><div class="drug-chips">' + t.drugs.map(function (d) { var m = DATA.drugById[d]; return m ? chip("#/drugs/d/" + d, m.name) : ""; }).join("") + "</div>" : "") +
+    return '<div class="drug-topic proto">' + UI.PageHead({ cls: "mono-hero", kicker: "Calculator", title: t.title, sub: t.sub }) +
+      blk(null, toolHTML(id, true)) +
+      blk("Related", (topic ? '<p class="drug-cross">Protocol: <a class="xref" href="#/drugs/t/' + esc(topic.id) + '" data-nav>' + esc(topic.title) + "</a></p>" : "") +
+        (t.drugs ? '<div class="drug-chips">' + t.drugs.map(function (d) { var m = DATA.drugById[d]; return m ? chip("#/drugs/d/" + d, m.name) : ""; }).join("") + "</div>" : "")) +
       note("Unit arithmetic only, from standard equivalence and concentration values. Not a prescription.") + "</div>";
   }
 
@@ -270,7 +258,7 @@
   }
   function renderHelper(input) {
     var m = DATA && DATA.drugById[input.getAttribute("data-dose-kg")]; if (!m || !global.DoseCalc) return;
-    var box = input.closest(".mono-card"); if (!box) return;
+    var box = input.closest(".mono-sec"); if (!box) return;
     m.calc.forEach(function (c, i) {
       var el = box.querySelector('[data-rule="' + i + '"] .dose-res'); if (!el) return;
       if (!input.value.trim()) { el.textContent = "Enter a weight"; el.className = "dose-res"; return; }
@@ -303,9 +291,7 @@
     }).join("") + "</div>";
   }
   function topicChips(m) { return m.topics.map(function (id) { var t = DATA.byId[id]; return t ? chip("#/drugs/t/" + id, topicShort(t)) : ""; }).join(""); }
-  function sec(key, icon, title, body, open) {
-    return '<div class="mono-sec" id="sec-' + key + '">' + UI.Collapsible({ key: "mono-" + key, title: title, icon: icon, open: open !== false, cls: "mono-card", body: body }) + "</div>";
-  }
+  function sec(key, icon, title, body) { return blk(title, body, "mono-sec", "sec-" + key); }
   function related(m) {
     var L = m.links || {}, h = "";
     var topics = topicChips(m);
@@ -320,45 +306,29 @@
   function drugBody(m) {
     resetLinks();
     var full = !!m.moa, fam = DATA.familyById[m.family];
-    var status = m.status === "verified" ? '<span class="status-pill is-ok">Verified' + (m.reviewedOn ? " " + esc(m.reviewedOn) : "") + "</span>" : '<span class="status-pill">Pending review</span>';
-    var hero = '<header class="mono-hero"><p class="mono-eyebrow">' + esc(MONOGRAPHS) + (fam ? " · " + esc(fam.title) : "") + "</p>" +
-      '<h2 class="page-h">' + esc(m.name) + "</h2>" +
-      '<p class="mono-class">' + esc(m["class"]) + "</p>" +
-      (m.synonyms && m.synonyms.length ? '<p class="mono-syn">Also: ' + esc(m.synonyms.join(" · ")) + "</p>" : "") +
-      '<div class="mono-meta">' + status + (m.tags || []).map(function (t) { return '<span class="tag">' + esc(t) + "</span>"; }).join("") + "</div>" +
-      alertChips(m) +
-      '<p class="mono-summary">' + esc(full ? m.summary : m.pd[0]) + "</p>" + glance(m) + "</header>";
-    var nav = [["ind", "Indications"], ["dose", "Dosing"]].concat(m.calc && m.calc.length ? [["calc", "Calculator"]] : []).concat([["pharm", "Pharmacology"]])
-      .concat(full ? [["admin", "Administration"]] : []).concat([["safety", "Safety"], ["inter", "Interactions"], ["monitor", "Monitoring"], ["related", "Related"]]);
-    var jump = '<nav class="mono-jump" aria-label="On this page">' + nav.map(function (n) { return '<button type="button" class="jump-chip" data-mono-jump="sec-' + n[0] + '">' + esc(n[1]) + "</button>"; }).join("") + "</nav>";
-    var protoLine = topicChips(m) ? '<p class="drug-cross">Protocol: ' + m.topics.map(function (id) { var t = DATA.byId[id]; return t ? '<a class="xref" href="#/drugs/t/' + esc(id) + '" data-nav>' + esc(topicShort(t)) + "</a>" : ""; }).join(" · ") + "</p>" : "";
+    var status = m.status === "verified" ? '<span class="status-pill is-ok">Verified' + (m.reviewedOn ? " " + esc(m.reviewedOn) : "") + "</span>" : '<span class="status-pill"><span class="rv-dot" aria-hidden="true"></span>Pending review</span>';
+    var protoLine = topicChips(m) ? '<p class="drug-cross guide-line"><span class="mono-label">Guideline</span> ' + m.topics.map(function (id) { var t = DATA.byId[id]; return t ? '<a class="xref" href="#/drugs/t/' + esc(id) + '" data-nav>' + esc(topicShort(t)) + "</a>" : ""; }).join(" · ") + "</p>" : "";
     var dosing = full ? sub("Adult: loading and maintenance, with maximums and rates") + doseRows(m.adult) + sub("Paediatric: weight-based reference (adult caps apply)") + doseRows(m.paeds)
                       : sub("Adult dosing by condition") + pairs(m.dosing, "is-dose", m.id);
     var safety = sub("Contraindications and cautions") + list(m.contra, m.id) +
       (m.renal ? sub("Kidney impairment (CrCl / eGFR)") + pairs(m.renal, "is-dose", m.id) : "") + (m.hepatic ? sub("Liver impairment") + pairs(m.hepatic, "is-dose", m.id) : "") +
-      (m.neuro_ae ? sub("Neurological adverse effects") + list(m.neuro_ae, m.id) + sub("Other adverse effects") : sub("Adverse effects")) + list(m.adverse, m.id) +
-      (m.alerts && m.alerts.length ? sub("Safety alerts") + alertChips(m) : "");
+      (m.neuro_ae ? sub("Neurological adverse effects") + list(m.neuro_ae, m.id) + sub("Other adverse effects") : sub("Adverse effects")) + list(m.adverse, m.id);
     var monitor = sub(full ? "Bedside monitoring targets" : "What to monitor") + list(full ? m.targets : m.monitor, m.id) +
       (m.pitfalls ? sub("Practical pitfalls") + list(m.pitfalls, m.id) : "") + (m.special && m.special.length ? sub("General considerations") + list(m.special, m.id) : "");
-    return '<div class="drug-topic mono' + (full ? " drug-full" : "") + '">' + hero + jump +
-      sec("ind", "guide", "Indications", indications(m)) +
-      sec("dose", "pill", "Dosing", protoLine + dosing) +
-      (m.calc && m.calc.length ? sec("calc", "calculate", "Weight-based dose calculator", helperBody(m)) : "") +
-      sec("pharm", "bulb", "Mechanism and pharmacology", (full ? sub("Mechanism of action") + "<p>" + lk(m.moa, m.id) + "</p>" : "") + sub("Pharmacodynamics") + list(m.pd, m.id) + sub("Pharmacokinetics") + pairs(m.pk, "", m.id), false) +
-      (full ? sec("admin", "pill", "Administration and compatibility", pairs(m.admin, "", m.id), false) : "") +
-      sec("safety", "warning", "Safety and organ adjustment", safety, false) +
-      sec("inter", "list", "Drug interactions", list(m.interactions, m.id), false) +
-      sec("monitor", "eye", "Monitoring and practical points", monitor, false) +
-      sec("related", "compass", "Related", related(m)) +
-      note(DATA.disclaimer + " Not a prescription. " + (m.status === "verified" ? "Reviewed." : "Pending pharmacist and clinician review.")) +
-      refsBlock((m.cites || []).concat(m.refs).filter(function (x, i, a) { return a.indexOf(x) === i; })) + "</div>";
+    var tabs = [
+      { id: "overview", label: "Overview", body: blk(null, '<p class="mono-summary">' + esc(full ? m.summary : m.pd[0]) + "</p>" + glance(m)) + sec("ind", "guide", "Indications", indications(m)) },
+      { id: "dosing", label: "Dosing", body: sec("dose", "pill", "Dosing", protoLine + dosing) + (m.calc && m.calc.length ? sec("calc", "calculate", "Weight-based dose", helperBody(m)) : "") },
+      { id: "safety", label: "Safety", body: sec("safety", "warning", "Safety and organ adjustment", safety) + sec("inter", "list", "Interactions", list(m.interactions, m.id)) +
+          sec("monitor", "eye", "Monitoring and practical points", monitor) },
+      { id: "more", label: "More", body: sec("pharm", "bulb", "Mechanism and pharmacology", (full ? sub("Mechanism of action") + "<p>" + lk(m.moa, m.id) + "</p>" : "") + sub("Pharmacodynamics") + list(m.pd, m.id) + sub("Pharmacokinetics") + pairs(m.pk, "", m.id)) +
+          (full ? sec("admin", "pill", "Administration and compatibility", pairs(m.admin, "", m.id)) : "") + sec("related", "compass", "Related", related(m)) +
+          note(DATA.disclaimer + " Not a prescription. " + (m.status === "verified" ? "Reviewed." : "Pending pharmacist and clinician review.")) +
+          refsBlock((m.cites || []).concat(m.refs).filter(function (x, i, a) { return a.indexOf(x) === i; })) }
+    ];
+    var head = UI.PageHead({ cls: "mono-hero", kicker: "Drug" + (fam ? " · " + fam.title : ""), title: m.name, sub: m["class"] + (m.synonyms && m.synonyms.length ? " · also " + m.synonyms.slice(0, 3).join(", ") : ""),
+      meta: status + (m.tags || []).slice(0, 3).map(function (t) { return '<span class="tag">' + esc(t) + "</span>"; }).join(""), extra: alertChips(m), tabs: { key: "drug", label: "Drug sections", items: tabs } });
+    return '<div class="drug-topic mono' + (full ? " drug-full" : "") + '">' + head + UI.TabPanels({ key: "drug", items: tabs }) + "</div>";
   }
-  document.addEventListener("click", function (ev) {
-    var b = ev.target.closest && ev.target.closest("[data-mono-jump]"); if (!b) return;
-    var el = document.getElementById(b.getAttribute("data-mono-jump")); if (!el) return;
-    var btn = el.querySelector(".cl-btn"); if (btn && btn.getAttribute("aria-expanded") === "false") btn.click();
-    el.scrollIntoView({ behavior: "smooth", block: "start" });
-  });
 
   var NAMES = { score: {}, consent: {} };
   function scoreName(id) { return NAMES.score[id] || id.toUpperCase(); }
@@ -367,5 +337,5 @@
 
   global.Drugs = { setNames: setNames, drugBody: drugBody, matchDrugs: matchDrugs, drugCard: drugCard, load: load, match: match, card: card,
     data: function () { return DATA; }, rootBody: rootBody, protocolsBody: protocolsBody, monographsBody: monographsBody, toolPage: toolPage,
-    topicBody: topicBody, renderSearch: renderSearch, toolCount: function () { return Object.keys(TOOLS).length; }, titles: { protocols: PROTOCOLS, monographs: MONOGRAPHS }, _lk: lk };
+    topicBody: topicBody, familyBody: familyBody, renderSearch: renderSearch, toolCount: function () { return Object.keys(TOOLS).length; }, titles: { protocols: PROTOCOLS, monographs: MONOGRAPHS }, _lk: lk };
 })(window);
