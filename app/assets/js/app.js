@@ -702,7 +702,7 @@
     paint(frame({ title: page.title, tab: "", back: true, noSettings: true, body: body }), { title: page.title, focusMain: false });
   }
   /* ---------------- About: version, update check, contents ---------------- */
-  var APP_VERSION = "0.26.0";   // fallback when the page runs outside the Android app; tools/consistency_check.py keeps it equal to the manifest
+  var APP_VERSION = "0.27.0";   // fallback when the page runs outside the Android app; tools/consistency_check.py keeps it equal to the manifest
   var REPO = "jemishmayani/Insula-Neuro-Score", RELEASES_URL = "https://github.com/" + REPO + "/releases";
   var UPDATE = { state: "idle" };   // idle | checking | latest | available | error (memory only)
   function appVersion() { try { var v = window.Android && window.Android.appVersion && window.Android.appVersion(); if (v) return String(v); } catch (e) {} return APP_VERSION; }
