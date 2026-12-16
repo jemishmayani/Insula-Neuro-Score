@@ -5,3 +5,4 @@ keystore/
 tests/shots/
 __pycache__/
 .DS_Store
+screens/

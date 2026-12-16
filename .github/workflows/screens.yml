@@ -1,0 +1,17 @@
+name: screens
+# Phone-sized screenshots of the main screens (light and dark), kept as an artifact for design review.
+on:
+  workflow_dispatch:
+  push:
+    branches: [calm-design]
+jobs:
+  screens:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install playwright && python3 -m playwright install --with-deps chromium
+      - run: python3 tools/screens.py screens
+      - uses: actions/upload-artifact@v4
+        with: { name: screens, path: screens, retention-days: 7 }
