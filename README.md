@@ -6,7 +6,7 @@ Offline-first clinical calculation and reference app for Neurology, Neurosurgery
 
 ## Status: v0.26.0. **Not clinically ready**
 
-91 scores and grades are implemented, with a consent guide for 124 procedures and a **Drugs** section in two parts: **Clinical protocols & calculators** (10 protocols, 3 calculators) and **Drug monographs** (91 drugs; 15 with full pages and a weight-based calculator that stores nothing). Drug content is built from `content_src/drugs/` by `build_drugs.py` and every page is **pending pharmacist review**. Each score was checked against its cited sources before implementation and is pending independent clinician review. Unresolved issues are listed in the [medical content audit](docs/MEDICAL-CONTENT-AUDIT.md).
+91 scores and grades are implemented, with a consent guide for 124 procedures and a **Drugs** section in two parts: **Clinical protocols & calculators** (10 protocols, 3 calculators) and **Drug monographs** (153 drugs; 15 with full pages and a weight-based calculator that stores nothing). Drug content is built from `content_src/drugs/` by `build_drugs.py` and every page is **pending pharmacist review**. Each score was checked against its cited sources before implementation and is pending independent clinician review. Unresolved issues are listed in the [medical content audit](docs/MEDICAL-CONTENT-AUDIT.md).
 
 - **What changed:** [CHANGELOG.md](CHANGELOG.md)
 - **Latest release notes:** [docs/releases/v0.26.0.md](docs/releases/v0.26.0.md)

@@ -9,7 +9,7 @@ import topics as T, monographs as MO, neuro as N, indications as IN, alerts as A
 import importlib
 # Further monograph batches (v0.27+): each module has SOURCES, DRUGS, IND, ALERTS, TERMS and FAMILIES
 # (family id, title or None to join an existing family, [drug ids]).
-BATCHES = [importlib.import_module(m) for m in ("more_antimicrobials", "more_steroids_asm", "more_opd", "more_analgesics", "more_opioids", "more_anaesthesia", "more_nmb") if os.path.exists(os.path.join(HERE, m + ".py"))]
+BATCHES = [importlib.import_module(m) for m in ("more_antimicrobials", "more_steroids_asm", "more_opd", "more_analgesics", "more_opioids", "more_anaesthesia", "more_nmb", "more_electrolytes", "more_neuroendo", "more_vasoactive", "more_migraine", "more_pain", "more_icu", "more_neuro_misc") if os.path.exists(os.path.join(HERE, m + ".py"))]
 
 
 def tup(o):   # tuples → lists, as in JSON
