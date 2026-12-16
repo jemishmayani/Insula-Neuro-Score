@@ -11,7 +11,10 @@ async def main():
             for f in sorted(glob.glob(os.path.join(REPO, "tools", "mock", "*.html"))):
                 n = os.path.basename(f)[:-5]
                 await pg.goto(f"http://localhost:{PORT}/tools/mock/{n}.html"); await pg.wait_for_timeout(600)
-                await pg.screenshot(path=os.path.join(OUT, f"mock-{n}.png")); print("shot", n)
+                await pg.screenshot(path=os.path.join(OUT, f"mock-{n}.png"))
+                h = await pg.evaluate("document.documentElement.scrollHeight")
+                await pg.set_viewport_size({"width": 390, "height": h}); await pg.wait_for_timeout(200)
+                await pg.screenshot(path=os.path.join(OUT, f"mock-{n}-full.png")); await pg.set_viewport_size({"width": 390, "height": 844}); print("shot", n)
             await b.close()
     finally: srv.terminate()
 asyncio.run(main())

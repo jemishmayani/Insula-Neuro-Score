@@ -32,7 +32,7 @@ ul.bul { margin: 0; padding-left: 18px; } ul.bul li { margin: 4px 0; } ul.bul li
 .kv { display: grid; grid-template-columns: 112px 1fr; gap: 0; margin: 0; }
 .kv dt, .kv dd { margin: 0; padding: 9px 0; border-top: 1px solid var(--rule); font-size: 14px; }
 .kv dt { color: var(--soft); } .kv dt:first-of-type, .kv dt:first-of-type + dd { border-top: 0; padding-top: 2px; }
-.caution { border-left: 3px solid var(--color-warning); padding: 2px 0 2px 12px; margin: 0; }
+.caution { border-left: 3px solid var(--color-warning); padding: 2px 0 2px 30px; margin: 0; }
 .caution li { margin: 6px 0; }
 .dose { padding: 12px 0; border-top: 1px solid var(--rule); } .dose:first-of-type { border-top: 0; padding-top: 2px; }
 .dose .ind { font-weight: 600; font-size: 14.5px; }
