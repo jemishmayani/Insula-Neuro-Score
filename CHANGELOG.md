@@ -3,7 +3,7 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
-## [Unreleased]
+## [0.25.1] - 2026-12-16
 ### Fixed
 - **Settings stop saving after a large letterhead:** when a hospital letterhead image does not fit in device storage, the app now undoes that one change and keeps your other settings saving. Before, every later change (favourites, recents, theme) failed to save until the app was closed, and was then lost. The message now suggests cropping the image smaller or removing another header.
 
