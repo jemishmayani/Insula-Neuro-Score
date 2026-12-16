@@ -477,7 +477,7 @@
   function procedureBody(p, store) {
     var lc = currentLang(store), spec = DATA.specById[p.specialty];
     var tabs = [
-      { id: "explain", label: "Explain", body: blk(null, explainHTML(p, lc), "cs-explain-sec") + (p.notes.length ? blk("Points for this procedure", bulletList(p.notes), "cs-notes-sec") : "") },
+      { id: "explain", label: "Explain", body: blk(null, explainHTML(p, lc), "cs-explain-sec") + (p.notes.length ? blk("Points for this procedure", bulletList(p.notes), "cs-notes-sec") : "") + (relatedHTML(p) ? blk(null, relatedHTML(p), "cs-related-sec") : "") },
       { id: "risks", label: "Risks", count: p.risks.length, body: blk(null, risksHTML(p, lc), "cs-risks-sec") },
       { id: "checklist", label: "Checklist", body: blk(null, DATA.checklist.map(function (c) { return '<h3 class="sub-h">' + esc(c.title) + "</h3>" + bulletList(c.items.map(function (i) { return i.text; })); }).join(""), "cs-dontforget-sec") },
       { id: "paper", label: "On paper", body:
@@ -486,7 +486,7 @@
     ];
     var head = UI.PageHead({ cls: "detail-head cs-phead", kicker: "Consent", title: p.name, titleCls: "cs-head",
       meta: '<a href="#/consent/c/' + esc(spec.id) + '" data-nav>' + esc(spec.name) + "</a>",
-      extra: relatedHTML(p) + langPicker(lc, store), tabs: { key: "consent", label: "Consent sections", items: tabs } });
+      extra: langPicker(lc, store), tabs: { key: "consent", label: "Consent sections", items: tabs } });
     return head + '<div class="cs-stack" data-proc="' + esc(p.id) + '">' + UI.TabPanels({ key: "consent", items: tabs }) + "</div>" +
       '<p class="fineprint">A teaching aid. Use your hospital\'s approved consent form.</p>';
   }

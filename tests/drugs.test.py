@@ -110,7 +110,8 @@ async def main():
             check("kidney dosing table rows (CrCl bands)", await pg.locator(".drug-full dt:has-text('CrCl')").count() >= 3)
             await pg.click(TAB("more")); await pg.click(".drug-refs .cl-btn"); await pg.wait_for_timeout(300)
             check("references open on demand", await pg.locator(".drug-refs li").count() >= 3)
-            # ---- cross-links work ----
+            # ---- cross-links work (leave the page first: a same-hash goto does not reopen it) ----
+            await pg.goto(U + "#/drugs"); await pg.wait_for_timeout(100)
             await pg.goto(U + "#/drugs/d/levetiracetam"); await pg.wait_for_selector(".mono-hero")
             ind = await pg.locator("#sec-ind .mono-label").all_inner_texts()
             check("indications are grouped by specialty, not only neuro", len(ind) >= 2, str(ind))

@@ -90,7 +90,7 @@ async def main():
             await pg.wait_for_selector(".field")
             check("WFNS detail is now a live calculator (Phase 6)", await pg.locator(".field").count() == 2 and await pg.locator(".result-card.tone-incomplete").count() == 1)
             await pg.screenshot(path=f"{SHOTS}/03_detail_calc.png")
-            await pg.click(".ptabs a:has-text("Guide")"); await pg.wait_for_selector(".section-card")
+            await pg.click('.ptabs a:has-text("Guide")'); await pg.wait_for_selector(".section-card")
             check("Calculate→Guide toggle", await hashof(pg) == "#/guide/s/wfns" and await pg.locator(".section-card").count() == 14)
             check("guide has top 'Calculate' and bottom 'Calculate this score'", await pg.locator("[data-block=guide-nav-top] .btn-primary").count() == 1 and await pg.locator("[data-block=guide-nav-bottom] >> text=Calculate this score").count() == 1)
             await pg.screenshot(path=f"{SHOTS}/04_detail_guide.png")

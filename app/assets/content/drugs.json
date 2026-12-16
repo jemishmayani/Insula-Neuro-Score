@@ -305,7 +305,8 @@
   "nm_who_crypto": "World Health Organization. Guidelines for diagnosing, preventing and managing cryptococcal disease among adults, adolescents and children living with HIV. Geneva: WHO; 2022.",
   "nm_cornely": "Cornely OA, Alastruey-Izquierdo A, Arenz D, Chen SCA, Dannaoui E, Hochhegger B, et al. Global guideline for the diagnosis and management of mucormycosis: an initiative of the European Confederation of Medical Mycology in cooperation with the Mycoses Study Group Education and Research Consortium. Lancet Infect Dis. 2019;19(12):e405-e421.",
   "nm_idsa_cand": "Pappas PG, Kauffman CA, Andes DR, Clancy CJ, Marr KA, Ostrosky-Zeichner L, et al. Clinical practice guideline for the management of candidiasis: 2016 update by the Infectious Diseases Society of America. Clin Infect Dis. 2016;62(4):e1-e50.",
-  "nm_diflucan": "Diflucan (fluconazole) tablets and oral suspension prescribing information, Roerig (Pfizer), updated Apr 2026 (DailyMed setid f694c617-3383-416c-91b6-b94fda371204)."
+  "nm_diflucan": "Diflucan (fluconazole) tablets and oral suspension prescribing information, Roerig (Pfizer), updated Apr 2026 (DailyMed setid f694c617-3383-416c-91b6-b94fda371204).",
+  "p2_woodcock2020": "Woodcock T, Barker P, Daniel S, et al. Guidelines for the management of glucocorticoids during the peri-operative period for patients with adrenal insufficiency: guidelines from the Association of Anaesthetists, the Royal College of Physicians and the Society for Endocrinology UK. Anaesthesia. 2020;75(5):654-663."
  },
  "families": [
   {
@@ -1623,6 +1624,1746 @@
     "cefuroxime",
     "vancomycin"
    ]
+  },
+  {
+   "id": "pain-neurosurgery",
+   "group": "Perioperative neurosurgery",
+   "title": "Pain after craniotomy and spine surgery",
+   "summary": "Regular paracetamol and an NSAID where safe, local anaesthetic at the wound, and opioids for breakthrough pain.",
+   "points": [
+    {
+     "text": "Start paracetamol before or during surgery and continue it regularly afterwards: 1 g IV or orally every 6 h, maximum 4 g in 24 h (lower in adults under 50 kg or with risk factors for liver injury).",
+     "src": [
+      "an_prospect_cranio",
+      "an_prospect_spine",
+      "an_apap_iv"
+     ]
+    },
+    {
+     "text": "Add an NSAID or COX-2 inhibitor unless contraindicated. After craniotomy the timing is a surgical decision because of bleeding risk; ketorolac is contraindicated with suspected or confirmed cerebrovascular bleeding or incomplete haemostasis.",
+     "src": [
+      "an_prospect_cranio",
+      "an_prospect_spine",
+      "an_ketorolac"
+     ]
+    },
+    {
+     "text": "Craniotomy: PROSPECT recommends a scalp block or incision-site infiltration with local anaesthetic, with opioids kept for rescue.",
+     "src": [
+      "an_prospect_cranio"
+     ]
+    },
+    {
+     "text": "Complex spine surgery: PROSPECT adds intravenous dexamethasone and wound infiltration or a fascial plane block to paracetamol and an NSAID, with opioids for rescue.",
+     "src": [
+      "an_prospect_spine"
+     ],
+     "check": "Elements beyond paracetamol and an NSAID are summarised; confirm the exact recommendations and doses in the PROSPECT paper."
+    },
+    {
+     "text": "Breakthrough pain: titrate small IV opioid doses to effect with sedation and respiratory monitoring, and switch to oral as soon as the patient is eating.",
+     "src": [
+      "op_morphine_uk",
+      "pn_dilaudid_us",
+      "pn_oxynorm_uk"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "Usual adult doses (normal kidney and liver function)",
+     "cols": [
+      "Drug",
+      "Dose",
+      "Limit"
+     ],
+     "rows": [
+      [
+       "Paracetamol",
+       "1 g IV or oral every 6 h",
+       "4 g in 24 h"
+      ],
+      [
+       "Ibuprofen",
+       "400 mg oral every 4–6 h, or 400–800 mg IV every 6 h",
+       "3200 mg/day"
+      ],
+      [
+       "Celecoxib",
+       "400 mg once, then 200 mg twice daily as required",
+       "Halve in moderate liver impairment"
+      ],
+      [
+       "Ketorolac (under 65 years)",
+       "30 mg IV every 6 h",
+       "120 mg/day, 5 days in total"
+      ],
+      [
+       "Morphine IV",
+       "2.5–15 mg, titrated, not more often than every 4 h (UK SmPC)",
+       "Lower doses in kidney impairment"
+      ],
+      [
+       "Oxycodone oral (opioid-naive)",
+       "5 mg every 4–6 h",
+       "Halve the starting dose in kidney or liver impairment"
+      ]
+     ],
+     "src": [
+      "an_apap_iv",
+      "an_ibu",
+      "an_ibu_iv",
+      "an_celecoxib",
+      "an_ketorolac",
+      "op_morphine_uk",
+      "pn_oxynorm_uk"
+     ],
+     "note": "Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Opioids sedate and raise CO2: use the smallest effective dose so that the neurological examination stays reliable.",
+    "NSAIDs: avoid with active bleeding, recent GI bleeding, kidney impairment, heart failure or a high bleeding risk; check with the surgeon after craniotomy.",
+    "Count paracetamol from every source, including combination tablets, against the 4 g daily maximum."
+   ],
+   "src": [
+    "an_prospect_cranio",
+    "an_prospect_spine",
+    "an_apap_iv",
+    "an_ketorolac",
+    "an_ibu",
+    "an_celecoxib",
+    "op_morphine_uk",
+    "pn_oxynorm_uk"
+   ],
+   "tool": null,
+   "keywords": [
+    "postoperative pain",
+    "analgesia",
+    "craniotomy",
+    "spine surgery",
+    "prospect",
+    "multimodal",
+    "paracetamol",
+    "nsaid",
+    "opioid"
+   ],
+   "drugs": [
+    "bupivacaine",
+    "celecoxib",
+    "diclofenac",
+    "etoricoxib",
+    "hydromorphone",
+    "ibuprofen",
+    "ketorolac",
+    "morphine",
+    "oxycodone",
+    "paracetamol",
+    "ropivacaine",
+    "tapentadol",
+    "tramadol"
+   ]
+  },
+  {
+   "id": "icu-sedation",
+   "group": "Neurocritical care",
+   "title": "Sedation and analgesia in the neuro ICU",
+   "summary": "Treat pain first, sedate as lightly as the brain allows, and go deeper only for a reason such as raised ICP.",
+   "points": [
+    {
+     "text": "Treat pain before adding a sedative (analgesia-first), using an opioid at the lowest effective dose.",
+     "src": [
+      "op_padis"
+     ]
+    },
+    {
+     "text": "In the general ICU, PADIS suggests light rather than deep sedation, and propofol or dexmedetomidine rather than a benzodiazepine for ventilated adults.",
+     "src": [
+      "op_padis"
+     ]
+    },
+    {
+     "text": "The 2025 PADIS update suggests dexmedetomidine over propofol when light sedation or less delirium is the priority.",
+     "src": [
+      "ga_padis2025"
+     ]
+    },
+    {
+     "text": "Severe TBI: propofol is recommended to control ICP but has not been shown to improve mortality or 6-month outcome. High-dose barbiturates are for ICP that stays raised despite maximum standard medical and surgical treatment, not for prevention.",
+     "src": [
+      "btf4"
+     ]
+    },
+    {
+     "text": "When a neurological examination matters, prefer short-acting drugs (propofol, remifentanil, dexmedetomidine) and plan daily interruptions unless ICP or seizures make that unsafe.",
+     "src": [
+      "op_padis",
+      "op_remi_uk"
+     ],
+     "check": "Applying daily sedation interruption to brain-injured patients is practice guidance; PADIS does not address raised ICP specifically."
+    }
+   ],
+   "tables": [
+    {
+     "title": "Infusion doses (adults)",
+     "cols": [
+      "Drug",
+      "Start",
+      "Usual range",
+      "Watch"
+     ],
+     "rows": [
+      [
+       "Propofol",
+       "5 mcg/kg/min, up in 5–10 mcg/kg/min steps",
+       "5–50 mcg/kg/min",
+       "PRIS above about 4 mg/kg/h for over 48 h"
+      ],
+      [
+       "Dexmedetomidine",
+       "0.7 mcg/kg/h without a loading dose (UK SmPC)",
+       "0.2–1.4 mcg/kg/h",
+       "Bradycardia, hypotension"
+      ],
+      [
+       "Fentanyl",
+       "About 0.1 mcg/kg/min after a bolus (UK SmPC)",
+       "0.05–0.08 mcg/kg/min keeps spontaneous breathing",
+       "Accumulates with long infusions"
+      ],
+      [
+       "Remifentanil",
+       "0.1–0.15 mcg/kg/min (UK SmPC)",
+       "Up to 0.74 mcg/kg/min; add a sedative above 0.2",
+       "No boluses; not beyond 3 days"
+      ],
+      [
+       "Midazolam",
+       "Bolus 0.2 mg/kg (status epilepticus regimen)",
+       "0.05–2 mg/kg/h for refractory seizures",
+       "Accumulates; delirium"
+      ]
+     ],
+     "src": [
+      "pi",
+      "ga_dexmed_uk",
+      "op_fentanyl_uk",
+      "op_remi_uk",
+      "ncs_se"
+     ],
+     "note": "Propofol ICU sedation doses are from the product information. Pending pharmacist review.",
+     "check": "Confirm the propofol ICU sedation range against the product in use."
+    }
+   ],
+   "cautions": [
+    "Propofol infusion syndrome (acidosis, rising lactate and triglycerides, arrhythmia): risk rises with high doses for long periods; check triglycerides and lactate.",
+    "Hypotension from sedatives lowers cerebral perfusion pressure: have a vasopressor ready.",
+    "Never give a neuromuscular blocker without adequate sedation and analgesia."
+   ],
+   "src": [
+    "op_padis",
+    "ga_padis2025",
+    "btf4",
+    "ga_dexmed_uk",
+    "op_fentanyl_uk",
+    "op_remi_uk",
+    "ncs_se",
+    "pi"
+   ],
+   "tool": null,
+   "keywords": [
+    "sedation",
+    "analgesia",
+    "propofol",
+    "dexmedetomidine",
+    "fentanyl",
+    "remifentanil",
+    "midazolam",
+    "padis",
+    "rass",
+    "pris",
+    "icp"
+   ],
+   "drugs": [
+    "dexmedetomidine",
+    "fentanyl",
+    "ketamine",
+    "midazolam",
+    "morphine",
+    "pentobarbital",
+    "propofol",
+    "remifentanil"
+   ]
+  },
+  {
+   "id": "rsi-brain",
+   "group": "Neurocritical care",
+   "title": "Intubation in brain injury, and reversal of neuromuscular block",
+   "summary": "Induction and paralysis doses for rapid sequence intubation, the haemodynamic goals, and how to reverse rocuronium.",
+   "points": [
+    {
+     "text": "Avoid hypotension and hypoxia around intubation: in severe TBI keep systolic pressure at least 100 mmHg (age 50–69) or 110 mmHg (age 15–49 or over 70).",
+     "src": [
+      "btf4"
+     ]
+    },
+    {
+     "text": "Ketamine can be used for induction in brain injury: a systematic review found no clinically meaningful rise in ICP and no worse outcomes.",
+     "src": [
+      "ga_cohen2015"
+     ]
+    },
+    {
+     "text": "Pretreatment with IV lidocaine to blunt the ICP rise has no good evidence of better neurological outcome.",
+     "src": [
+      "ga_robinson2001"
+     ]
+    },
+    {
+     "text": "Rocuronium 1.2 mg/kg gives the fastest onset but about an hour of block; sugammadex 16 mg/kg can reverse it about 3 minutes after the dose.",
+     "src": [
+      "nmb_roc",
+      "nmb_sug"
+     ]
+    },
+    {
+     "text": "Suxamethonium is contraindicated after the acute phase of spinal cord injury, stroke, Guillain–Barré syndrome, major burns or prolonged immobilisation (hyperkalaemic cardiac arrest), and with a history of malignant hyperthermia.",
+     "src": [
+      "nmb_sux_us",
+      "nmb_sux_uk"
+     ]
+    },
+    {
+     "text": "After intubation, avoid prolonged prophylactic hyperventilation (PaCO2 25 mmHg or less) in severe TBI.",
+     "src": [
+      "btf4"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "Induction and paralysis (adults)",
+     "cols": [
+      "Drug",
+      "IV dose",
+      "Comment"
+     ],
+     "rows": [
+      [
+       "Ketamine",
+       "1–4.5 mg/kg (average 2 mg/kg)",
+       "Supports blood pressure"
+      ],
+      [
+       "Etomidate",
+       "0.2–0.6 mg/kg (usual 0.3 mg/kg)",
+       "Haemodynamically stable"
+      ],
+      [
+       "Thiopental",
+       "4–6 mg/kg after a test dose (UK SmPC)",
+       "Lowers ICP; causes hypotension"
+      ],
+      [
+       "Fentanyl",
+       "Adjunct, titrated",
+       "Hypotension with sedatives"
+      ],
+      [
+       "Rocuronium",
+       "0.6–1.2 mg/kg",
+       "1.2 mg/kg for rapid sequence"
+      ],
+      [
+       "Suxamethonium",
+       "1 mg/kg (UK)",
+       "See contraindications"
+      ]
+     ],
+     "src": [
+      "ga_ketalar",
+      "ga_etomidate",
+      "ga_thiopental_uk",
+      "op_fentanyl_us",
+      "nmb_roc",
+      "nmb_sux_uk"
+     ],
+     "note": "Pending pharmacist review."
+    },
+    {
+     "title": "Reversing neuromuscular block",
+     "cols": [
+      "Depth of block",
+      "Drug and dose"
+     ],
+     "rows": [
+      [
+       "Moderate (second twitch present)",
+       "Sugammadex 2 mg/kg, or neostigmine 0.03 mg/kg with glycopyrronium 0.2 mg per 1 mg neostigmine"
+      ],
+      [
+       "Deep (1–2 post-tetanic counts)",
+       "Sugammadex 4 mg/kg"
+      ],
+      [
+       "Immediate, 3 min after rocuronium 1.2 mg/kg",
+       "Sugammadex 16 mg/kg"
+      ],
+      [
+       "Suxamethonium",
+       "Do not give neostigmine (prolongs phase I block)"
+      ]
+     ],
+     "src": [
+      "nmb_sug",
+      "nmb_neo_us",
+      "nmb_glyco"
+     ],
+     "note": "Neostigmine only once the first twitch is at least 10% of baseline; maximum 0.07 mg/kg or 5 mg. Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Sugammadex is not recommended with creatinine clearance under 30 mL/min.",
+    "Re-paralysis after sugammadex: wait 5 minutes before rocuronium 1.2 mg/kg, or 4 hours before 0.6 mg/kg.",
+    "Never paralyse without the means to ventilate and secure the airway."
+   ],
+   "src": [
+    "btf4",
+    "ga_cohen2015",
+    "ga_robinson2001",
+    "nmb_roc",
+    "nmb_sug",
+    "nmb_sux_us",
+    "nmb_sux_uk",
+    "ga_ketalar",
+    "ga_etomidate",
+    "ga_thiopental_uk",
+    "op_fentanyl_us",
+    "nmb_neo_us",
+    "nmb_glyco"
+   ],
+   "tool": null,
+   "keywords": [
+    "rsi",
+    "rapid sequence",
+    "intubation",
+    "induction",
+    "ketamine",
+    "etomidate",
+    "rocuronium",
+    "suxamethonium",
+    "succinylcholine",
+    "sugammadex",
+    "neostigmine",
+    "reversal",
+    "paralysis"
+   ],
+   "drugs": [
+    "etomidate",
+    "fentanyl",
+    "glycopyrrolate",
+    "ketamine",
+    "lidocaine",
+    "neostigmine",
+    "propofol",
+    "rocuronium",
+    "sugammadex",
+    "suxamethonium",
+    "thiopental"
+   ]
+  },
+  {
+   "id": "local-anaesthetic",
+   "group": "Perioperative neurosurgery",
+   "title": "Local anaesthetic doses and toxicity (LAST)",
+   "summary": "Maximum doses for scalp blocks and wound infiltration, and what to do if toxicity starts.",
+   "points": [
+    {
+     "text": "Before a scalp block or infiltration, work out the maximum dose for the patient's weight, and count drug the surgeon and anaesthetist give from the same total.",
+     "src": [
+      "ga_aoa_last",
+      "ga_asra_last"
+     ],
+     "check": "Shared counting is practice guidance; the labels give the maximum doses."
+    },
+    {
+     "text": "Early signs of toxicity: perioral numbness, tinnitus, agitation or confusion, then seizures, arrhythmia and cardiovascular collapse.",
+     "src": [
+      "ga_asra_last"
+     ]
+    },
+    {
+     "text": "If toxicity is suspected: stop injecting, call for help, manage the airway, treat seizures with a benzodiazepine and give 20% lipid emulsion.",
+     "src": [
+      "ga_aoa_last",
+      "ga_asra_last"
+     ]
+    },
+    {
+     "text": "Lipid emulsion 20%: 1.5 mL/kg IV over 2–3 min, then 15 mL/kg/h; repeat the bolus at 5 and 10 min and double the infusion to 30 mL/kg/h if unstable; maximum cumulative 12 mL/kg.",
+     "src": [
+      "ga_aoa_last"
+     ]
+    },
+    {
+     "text": "In cardiac arrest from LAST use smaller adrenaline doses (1 mcg/kg or less), avoid vasopressin, and expect resuscitation to be prolonged.",
+     "src": [
+      "ga_asra_last"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "Maximum single doses (adults)",
+     "cols": [
+      "Drug",
+      "Plain",
+      "With adrenaline"
+     ],
+     "rows": [
+      [
+       "Lidocaine",
+       "4.5 mg/kg, not over 300 mg",
+       "7 mg/kg, not over 500 mg"
+      ],
+      [
+       "Bupivacaine",
+       "2 mg/kg in any 4 h, single dose up to 150 mg (UK SmPC)",
+       "US label: up to 225 mg"
+      ],
+      [
+       "Ropivacaine",
+       "Infiltration up to 200 mg (label)",
+       "Not stated separately"
+      ]
+     ],
+     "src": [
+      "ga_xylocaine",
+      "ga_bupi_uk",
+      "ga_marcaine",
+      "ga_naropin"
+     ],
+     "note": "A 1% solution has 10 mg/mL, 0.5% has 5 mg/mL and 0.25% has 2.5 mg/mL. Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Doses are lower with frailty, heart failure, liver disease and in highly vascular sites such as the scalp.",
+    "Keep lipid emulsion where blocks are done."
+   ],
+   "src": [
+    "ga_aoa_last",
+    "ga_asra_last",
+    "ga_xylocaine",
+    "ga_bupi_uk",
+    "ga_marcaine",
+    "ga_naropin"
+   ],
+   "tool": null,
+   "keywords": [
+    "local anaesthetic",
+    "local anesthetic",
+    "last",
+    "toxicity",
+    "lipid emulsion",
+    "intralipid",
+    "scalp block",
+    "lidocaine",
+    "bupivacaine",
+    "ropivacaine",
+    "maximum dose"
+   ],
+   "drugs": [
+    "bupivacaine",
+    "lidocaine",
+    "ropivacaine"
+   ]
+  },
+  {
+   "id": "opioid-reversal",
+   "group": "Neurocritical care",
+   "title": "Opioid overdose and naloxone",
+   "summary": "Support breathing first, then titrate naloxone: small doses after surgery, larger doses in overdose.",
+   "points": [
+    {
+     "text": "Ventilate first: bag–mask ventilation while naloxone acts.",
+     "src": [
+      "op_naloxone"
+     ]
+    },
+    {
+     "text": "Opioid overdose: naloxone 0.4–2 mg IV, repeated every 2–3 min as needed; if there is no response after 10 mg, question the diagnosis. IM or SC if there is no IV access.",
+     "src": [
+      "op_naloxone"
+     ]
+    },
+    {
+     "text": "After surgery: 0.1–0.2 mg IV every 2–3 min, aiming for adequate breathing and alertness, not full reversal of pain relief.",
+     "src": [
+      "op_naloxone"
+     ]
+    },
+    {
+     "text": "Naloxone often wears off before the opioid does: watch for re-sedation for as long as the opioid acts, and consider an infusion after long-acting opioids.",
+     "src": [
+      "op_naloxone"
+     ]
+    },
+    {
+     "text": "Abrupt reversal can cause a surge in blood pressure, arrhythmia and pulmonary oedema, a particular concern after craniotomy or aneurysm surgery.",
+     "src": [
+      "op_naloxone"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "Naloxone (adults)",
+     "cols": [
+      "Situation",
+      "Dose"
+     ],
+     "rows": [
+      [
+       "Overdose",
+       "0.4–2 mg IV, every 2–3 min"
+      ],
+      [
+       "Postoperative depression",
+       "0.1–0.2 mg IV, every 2–3 min, titrated"
+      ],
+      [
+       "Infusion",
+       "2 mg in 500 mL (4 mcg/mL), rate titrated to response"
+      ]
+     ],
+     "src": [
+      "op_naloxone"
+     ],
+     "note": "Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Buprenorphine: large doses may be needed and reversal may be incomplete.",
+    "Tramadol overdose: naloxone may increase the risk of seizures.",
+    "Opioid-dependent patients can go into acute withdrawal."
+   ],
+   "src": [
+    "op_naloxone"
+   ],
+   "tool": null,
+   "keywords": [
+    "naloxone",
+    "narcan",
+    "opioid overdose",
+    "respiratory depression",
+    "reversal",
+    "resedation"
+   ],
+   "drugs": [
+    "buprenorphine",
+    "fentanyl",
+    "hydromorphone",
+    "morphine",
+    "naloxone",
+    "oxycodone",
+    "tramadol"
+   ]
+  },
+  {
+   "id": "bp-targets",
+   "group": "Neurocritical care",
+   "title": "Blood pressure targets and vasopressors",
+   "summary": "Pressure goals in TBI, spinal cord injury, ICH and SAH, and the drugs used to reach them.",
+   "points": [
+    {
+     "text": "Severe TBI: keep CPP 60–70 mmHg and systolic pressure at least 100 mmHg (age 50–69) or 110 mmHg (age 15–49 or over 70). Avoid pushing CPP above 70 mmHg with fluids and pressors.",
+     "src": [
+      "btf4"
+     ]
+    },
+    {
+     "text": "Acute spinal cord injury: MAP 85–90 mmHg for the first 7 days (AANS/CNS 2013); the 2024 AO Spine guideline suggests at least 75–80 mmHg and not above 90–95 mmHg for 3–7 days.",
+     "src": [
+      "va_ryken2013",
+      "va_kwon2024"
+     ]
+    },
+    {
+     "text": "Spontaneous ICH: aim for systolic about 140 mmHg, avoiding below 130 mmHg, with smooth control.",
+     "src": [
+      "aha_ich"
+     ]
+    },
+    {
+     "text": "Aneurysmal SAH with delayed cerebral ischaemia: raising blood pressure can help (no target set); prophylactic haemodynamic augmentation and hypervolaemia should not be used.",
+     "src": [
+      "aha_sah"
+     ]
+    },
+    {
+     "text": "Noradrenaline is the usual first vasopressor; phenylephrine is a pure alpha agonist that can cause reflex bradycardia.",
+     "src": [
+      "va_ssc2021",
+      "va_phenyl"
+     ],
+     "check": "Choice of vasopressor in neurocritical care is mostly extrapolated from septic shock guidance."
+    }
+   ],
+   "tables": [
+    {
+     "title": "Targets",
+     "cols": [
+      "Condition",
+      "Target",
+      "Source"
+     ],
+     "rows": [
+      [
+       "Severe TBI",
+       "CPP 60–70; SBP ≥100 (50–69 y) or ≥110 mmHg",
+       "BTF 4th edition"
+      ],
+      [
+       "Acute spinal cord injury",
+       "MAP 85–90 mmHg for 7 days, or 75–80 to 90–95 mmHg for 3–7 days",
+       "AANS/CNS 2013; AO Spine 2024"
+      ],
+      [
+       "Spontaneous ICH",
+       "SBP about 140, not below 130 mmHg",
+       "AHA/ASA 2022"
+      ],
+      [
+       "aSAH with DCI",
+       "Raise pressure; no set target",
+       "AHA/ASA 2023"
+      ]
+     ],
+     "src": [
+      "btf4",
+      "va_ryken2013",
+      "va_kwon2024",
+      "aha_ich",
+      "aha_sah"
+     ]
+    },
+    {
+     "title": "Drugs (adults)",
+     "cols": [
+      "Drug",
+      "Dose"
+     ],
+     "rows": [
+      [
+       "Noradrenaline",
+       "0.1–0.2 mcg/kg/min to start, steps of 0.05–0.1 (UK)"
+      ],
+      [
+       "Phenylephrine",
+       "50–250 mcg IV bolus (often 50–100 mcg first); infusion 0.5–1.4 mcg/kg/min"
+      ],
+      [
+       "Vasopressin",
+       "0.01–0.03 units/min, added to noradrenaline"
+      ],
+      [
+       "Labetalol",
+       "10–20 mg IV over 1–2 min, may repeat; infusion 2–8 mg/min"
+      ],
+      [
+       "Nicardipine",
+       "5 mg/h, up 2.5 mg/h every 5–15 min, maximum 15 mg/h"
+      ]
+     ],
+     "src": [
+      "va_norad_uk",
+      "va_phenyl",
+      "va_vasostrict",
+      "aha_ich",
+      "aha_ais2019"
+     ],
+     "note": "Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Correct hypovolaemia before or alongside a vasopressor.",
+    "Noradrenaline extravasation: stop the infusion and infiltrate phentolamine 5–10 mg in 10–15 mL of 0.9% saline."
+   ],
+   "src": [
+    "btf4",
+    "va_ryken2013",
+    "va_kwon2024",
+    "aha_ich",
+    "aha_sah",
+    "va_ssc2021",
+    "va_norad_uk",
+    "va_phenyl",
+    "va_vasostrict",
+    "aha_ais2019",
+    "va_levophed"
+   ],
+   "tool": null,
+   "keywords": [
+    "blood pressure",
+    "map",
+    "cpp",
+    "vasopressor",
+    "noradrenaline",
+    "norepinephrine",
+    "phenylephrine",
+    "vasopressin",
+    "labetalol",
+    "nicardipine",
+    "spinal cord injury",
+    "tbi",
+    "ich",
+    "sah"
+   ],
+   "drugs": [
+    "esmolol",
+    "hydralazine",
+    "labetalol",
+    "nicardipine",
+    "noradrenaline",
+    "phenylephrine",
+    "vasopressin"
+   ]
+  },
+  {
+   "id": "electrolytes",
+   "group": "Neurocritical care",
+   "title": "Potassium, magnesium and phosphate replacement",
+   "summary": "Safe IV rates and concentrations for the three electrolytes most often replaced in the ICU.",
+   "points": [
+    {
+     "text": "Potassium IV: up to 10 mmol/h at up to 40 mmol/L for most patients; faster rates (up to 20, or 40 mmol/h when below 2 mmol/L with ECG changes) only with continuous ECG monitoring.",
+     "src": [
+      "el_kcl_premix",
+      "el_kcl_uk"
+     ]
+    },
+    {
+     "text": "Concentrated potassium (40 mmol in 100 mL) goes only through a central line. Follow the local protocol for peripheral limits.",
+     "src": [
+      "el_kcl_premix",
+      "ismp_high"
+     ]
+    },
+    {
+     "text": "Correct low magnesium with low potassium: hypokalaemia is hard to correct while magnesium is low.",
+     "src": [
+      "el_mgso4"
+     ],
+     "check": "General teaching; the label does not state this directly."
+    },
+    {
+     "text": "Phosphate dose depends on the serum level and actual body weight; potassium phosphate is contraindicated with eGFR below 30.",
+     "src": [
+      "el_kphos"
+     ]
+    },
+    {
+     "text": "Aneurysmal SAH: routine IV magnesium is not recommended to prevent delayed cerebral ischaemia; correct a low level as usual.",
+     "src": [
+      "aha_sah"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "Replacement (adults)",
+     "cols": [
+      "Electrolyte",
+      "Dose",
+      "Rate or limit"
+     ],
+     "rows": [
+      [
+       "Potassium chloride IV",
+       "Usually 10–20 mmol per bag",
+       "10 mmol/h peripherally; up to 200 mmol/day (US label)"
+      ],
+      [
+       "Potassium chloride oral",
+       "40–100 mmol/day in divided doses",
+       "No more than 20 mmol per dose"
+      ],
+      [
+       "Magnesium sulfate, severe low",
+       "5 g (about 20 mmol) in 1 L over 3 h",
+       "No faster than 150 mg/min"
+      ],
+      [
+       "Magnesium sulfate, torsades",
+       "2 g IV over 1–2 min",
+       "Repeat after 5–10 min if needed"
+      ],
+      [
+       "Phosphate, serum below 0.32 mmol/L",
+       "0.44–0.64 mmol/kg IV",
+       "Peripheral up to 6.8 mmol/h"
+      ],
+      [
+       "Phosphate, serum 0.32–0.55 mmol/L",
+       "0.32–0.43 mmol/kg IV",
+       "Maximum single dose 45 mmol"
+      ]
+     ],
+     "src": [
+      "el_kcl_premix",
+      "el_kcl_oral",
+      "el_mgso4",
+      "el_merck_tdp",
+      "el_kphos"
+     ],
+     "note": "Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Recheck levels after each replacement; reduce doses in kidney impairment.",
+    "Refeeding risk: check phosphate, potassium and magnesium before and during feeding."
+   ],
+   "src": [
+    "el_kcl_premix",
+    "el_kcl_uk",
+    "el_kcl_oral",
+    "el_mgso4",
+    "el_merck_tdp",
+    "el_kphos",
+    "el_nice_refeed",
+    "aha_sah",
+    "ismp_high"
+   ],
+   "tool": null,
+   "keywords": [
+    "potassium",
+    "hypokalaemia",
+    "hypokalemia",
+    "magnesium",
+    "hypomagnesaemia",
+    "phosphate",
+    "hypophosphataemia",
+    "electrolyte",
+    "replacement",
+    "kcl"
+   ],
+   "drugs": [
+    "magnesium-sulfate",
+    "phosphate",
+    "potassium-chloride"
+   ]
+  },
+  {
+   "id": "di-siadh",
+   "group": "Perioperative neurosurgery",
+   "title": "Sodium after pituitary surgery: diabetes insipidus and SIADH",
+   "summary": "How to tell the two apart and treat each, including the triphasic response.",
+   "points": [
+    {
+     "text": "Central diabetes insipidus: large volumes of dilute urine with a rising sodium. Replace losses and give desmopressin, titrated to urine output and sodium.",
+     "src": [
+      "ne_fleseriu2016"
+     ],
+     "check": "Diagnostic thresholds (for example urine output over 250–300 mL/h with urine osmolality under 300 mOsm/kg) vary by unit; use the local protocol."
+    },
+    {
+     "text": "The response after pituitary surgery can be triphasic: diabetes insipidus, then a phase of SIADH with low sodium around days 5–10, then sometimes permanent diabetes insipidus. Check sodium often, including after discharge.",
+     "src": [
+      "ne_fleseriu2016"
+     ],
+     "check": "Timing of the phases is general teaching."
+    },
+    {
+     "text": "Desmopressin causes water retention: stop or hold it if sodium falls, and restrict free water after a dose.",
+     "src": [
+      "pi"
+     ]
+    },
+    {
+     "text": "SIADH: fluid restriction is first-line for moderate low sodium; severe symptoms need 3% saline boluses with a rise of no more than 10 mmol/L in 24 hours.",
+     "src": [
+      "hypona"
+     ]
+    },
+    {
+     "text": "Do not fluid-restrict a patient who is volume depleted from salt wasting.",
+     "src": [
+      "hypona"
+     ],
+     "check": "General teaching; the guideline does not address neurosurgical salt wasting specifically."
+    },
+    {
+     "text": "Tolvaptan is contraindicated in hypovolaemic hyponatraemia and is not for severe symptoms; the European guideline does not recommend vasopressin-receptor antagonists for SIADH.",
+     "src": [
+      "el_samsca",
+      "hypona"
+     ],
+     "check": "Confirm the European guideline wording on vaptans."
+    }
+   ],
+   "tables": [
+    {
+     "title": "Telling them apart",
+     "cols": [
+      "",
+      "Diabetes insipidus",
+      "SIADH"
+     ],
+     "rows": [
+      [
+       "Sodium",
+       "Rising",
+       "Falling"
+      ],
+      [
+       "Urine",
+       "Large volume, dilute",
+       "Small volume, concentrated"
+      ],
+      [
+       "Treatment",
+       "Fluids and desmopressin",
+       "Fluid restriction; 3% saline if severe"
+      ],
+      [
+       "Avoid",
+       "Over-replacing desmopressin",
+       "Correcting too fast"
+      ]
+     ],
+     "src": [
+      "ne_fleseriu2016",
+      "hypona"
+     ],
+     "note": "Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Desmopressin doses differ by route (oral, nasal, IV or SC) and product: follow the local endocrine protocol.",
+    "Check cortisol before thyroxine is started after pituitary surgery."
+   ],
+   "src": [
+    "ne_fleseriu2016",
+    "hypona",
+    "el_samsca",
+    "pi"
+   ],
+   "tool": null,
+   "keywords": [
+    "diabetes insipidus",
+    "di",
+    "siadh",
+    "pituitary",
+    "desmopressin",
+    "ddavp",
+    "triphasic",
+    "hypernatraemia",
+    "hyponatraemia",
+    "transsphenoidal"
+   ],
+   "drugs": [
+    "desmopressin",
+    "hydrocortisone",
+    "hypertonic-saline",
+    "sodium-chloride-oral",
+    "tolvaptan"
+   ]
+  },
+  {
+   "id": "steroid-cover",
+   "group": "Perioperative neurosurgery",
+   "title": "Steroid cover for surgery and adrenal crisis",
+   "summary": "Stress-dose hydrocortisone for patients with adrenal insufficiency or long-term steroids, and emergency treatment of adrenal crisis.",
+   "points": [
+    {
+     "text": "Adrenal crisis: hydrocortisone 100 mg IV at once, then 200 mg over 24 hours (continuous infusion or divided every 6 h), with IV fluids. Do not wait for test results.",
+     "src": [
+      "bornstein"
+     ]
+    },
+    {
+     "text": "Major surgery in a patient with adrenal insufficiency: hydrocortisone 100 mg IV at induction, then 200 mg over 24 hours while nil by mouth, then double the usual oral dose for 48 hours or longer if recovery is slow.",
+     "src": [
+      "p2_woodcock2020"
+     ],
+     "check": "Summarised from the 2020 guideline; confirm the regimen for minor and intermediate surgery in the paper."
+    },
+    {
+     "text": "Patients who have taken 5 mg prednisolone a day or more (or an equivalent) for over 4 weeks may have a suppressed adrenal axis and need the same cover.",
+     "src": [
+      "p2_woodcock2020"
+     ],
+     "check": "Confirm the threshold in the guideline."
+    },
+    {
+     "text": "After pituitary surgery, units use either routine cover or a cortisol-guided approach: follow the local endocrine protocol.",
+     "src": [
+      "ne_fleseriu2016"
+     ],
+     "check": "Practice varies; the guideline does not set one regimen."
+    },
+    {
+     "text": "Replace cortisol before starting thyroxine in hypopituitarism: thyroxine can precipitate adrenal crisis.",
+     "src": [
+      "ne_fleseriu2016"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "Hydrocortisone (adults)",
+     "cols": [
+      "Situation",
+      "Dose"
+     ],
+     "rows": [
+      [
+       "Adrenal crisis",
+       "100 mg IV, then 200 mg/24 h"
+      ],
+      [
+       "Major surgery",
+       "100 mg IV at induction, then 200 mg/24 h"
+      ],
+      [
+       "After major surgery, eating again",
+       "Double the usual oral dose for 48 h or more"
+      ]
+     ],
+     "src": [
+      "bornstein",
+      "p2_woodcock2020"
+     ],
+     "note": "Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Dexamethasone given for oedema also covers adrenal insufficiency, but not mineralocorticoid needs.",
+    "Patients on long-term steroids need written sick-day rules and a steroid card."
+   ],
+   "src": [
+    "bornstein",
+    "p2_woodcock2020",
+    "ne_fleseriu2016"
+   ],
+   "tool": null,
+   "keywords": [
+    "steroid cover",
+    "stress dose",
+    "adrenal crisis",
+    "adrenal insufficiency",
+    "hydrocortisone",
+    "perioperative steroids",
+    "hypopituitarism",
+    "addison"
+   ],
+   "drugs": [
+    "dexamethasone",
+    "fludrocortisone",
+    "hydrocortisone",
+    "levothyroxine",
+    "prednisolone"
+   ]
+  },
+  {
+   "id": "meningitis",
+   "group": "Neurocritical care",
+   "title": "Meningitis and ventriculitis: first antibiotics",
+   "summary": "Empirical antibiotics for community-acquired meningitis and for shunt, drain or post-operative ventriculitis.",
+   "points": [
+    {
+     "text": "Community-acquired bacterial meningitis in adults: ceftriaxone 2 g IV every 12 h, with vancomycin where penicillin-resistant pneumococci are a concern, and ampicillin when Listeria is a risk (older age, immunosuppression).",
+     "src": [
+      "tunkel",
+      "ab_nice_men"
+     ]
+    },
+    {
+     "text": "Dexamethasone 10 mg IV every 6 h for 4 days, starting with or just before the first antibiotic dose.",
+     "src": [
+      "degans"
+     ]
+    },
+    {
+     "text": "Healthcare-associated ventriculitis or meningitis (shunts, drains, after surgery): vancomycin plus an anti-pseudomonal beta-lactam such as cefepime, ceftazidime or meropenem.",
+     "src": [
+      "ab_idsa2017"
+     ]
+    },
+    {
+     "text": "Remove an infected shunt or drain where possible; intraventricular antibiotics are for infections that respond poorly to IV treatment.",
+     "src": [
+      "ab_idsa2017"
+     ]
+    },
+    {
+     "text": "Suspected encephalitis: start aciclovir 10 mg/kg IV every 8 h at once, pending CSF PCR.",
+     "src": [
+      "ab_aciclovir_pi",
+      "ab_idsa_enceph"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "CNS doses (adults, normal kidney function)",
+     "cols": [
+      "Drug",
+      "Dose"
+     ],
+     "rows": [
+      [
+       "Ceftriaxone",
+       "2 g IV every 12 h"
+      ],
+      [
+       "Vancomycin",
+       "30–60 mg/kg/day in 2–3 doses; trough 15–20 mg/L"
+      ],
+      [
+       "Ampicillin",
+       "2 g IV every 4 h"
+      ],
+      [
+       "Cefepime",
+       "2 g IV every 8 h"
+      ],
+      [
+       "Ceftazidime",
+       "2 g IV every 8 h"
+      ],
+      [
+       "Meropenem",
+       "2 g IV every 8 h"
+      ],
+      [
+       "Linezolid (off-label)",
+       "600 mg every 12 h"
+      ],
+      [
+       "Aciclovir",
+       "10 mg/kg IV every 8 h"
+      ]
+     ],
+     "src": [
+      "ab_idsa2017",
+      "tunkel",
+      "ab_aciclovir_pi"
+     ],
+     "note": "Adjust beta-lactams, vancomycin and aciclovir in kidney impairment. Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Do not delay antibiotics for imaging or lumbar puncture when bacterial meningitis is likely; take blood cultures first.",
+    "Narrow treatment once the organism and its sensitivities are known, and follow local resistance patterns."
+   ],
+   "src": [
+    "tunkel",
+    "ab_nice_men",
+    "degans",
+    "ab_idsa2017",
+    "ab_aciclovir_pi",
+    "ab_idsa_enceph"
+   ],
+   "tool": null,
+   "keywords": [
+    "meningitis",
+    "ventriculitis",
+    "evd infection",
+    "shunt infection",
+    "empirical antibiotics",
+    "ceftriaxone",
+    "vancomycin",
+    "meropenem",
+    "cefepime",
+    "listeria",
+    "aciclovir",
+    "encephalitis"
+   ],
+   "drugs": [
+    "aciclovir",
+    "ampicillin",
+    "cefepime",
+    "ceftazidime",
+    "ceftriaxone",
+    "dexamethasone",
+    "linezolid",
+    "meropenem",
+    "vancomycin"
+   ]
+  },
+  {
+   "id": "acute-migraine",
+   "group": "Neurology & stroke",
+   "title": "Acute migraine and status migrainosus",
+   "summary": "Parenteral treatment in the emergency department and oral treatment at home.",
+   "points": [
+    {
+     "text": "Before treating a new or changed headache as migraine, exclude secondary causes such as subarachnoid haemorrhage, arterial dissection or raised intracranial pressure.",
+     "src": [
+      "mi_imitrex_tab"
+     ]
+    },
+    {
+     "text": "Emergency department: IV metoclopramide, IV prochlorperazine and subcutaneous sumatriptan should be offered.",
+     "src": [
+      "mi_orr2016"
+     ]
+    },
+    {
+     "text": "Dexamethasone should be offered to prevent the headache coming back. Opioids are not first-line treatment for migraine.",
+     "src": [
+      "mi_orr2016"
+     ],
+     "check": "Dexamethasone doses in the trials vary, and the opioid wording is summarised; confirm both in the paper or local protocol."
+    },
+    {
+     "text": "At home: a triptan combined with an NSAID or paracetamol, with an antiemetic if needed.",
+     "src": [
+      "mi_nice_cg150"
+     ]
+    },
+    {
+     "text": "Triptans are contraindicated with coronary or cerebrovascular disease, uncontrolled hypertension, and hemiplegic or brainstem migraine.",
+     "src": [
+      "mi_imitrex_tab",
+      "mi_maxalt"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "Doses (adults)",
+     "cols": [
+      "Drug",
+      "Dose",
+      "Limit"
+     ],
+     "rows": [
+      [
+       "Metoclopramide",
+       "10 mg IV over at least 3 min",
+       "30 mg/day, 5 days"
+      ],
+      [
+       "Prochlorperazine",
+       "10 mg IV, no faster than 5 mg/min",
+       "40 mg/day"
+      ],
+      [
+       "Sumatriptan SC",
+       "6 mg; repeat after at least 1 h",
+       "12 mg in 24 h"
+      ],
+      [
+       "Sumatriptan oral",
+       "50–100 mg; repeat after at least 2 h",
+       "200 mg in 24 h"
+      ],
+      [
+       "Rizatriptan",
+       "10 mg (5 mg with propranolol)",
+       "30 mg in 24 h"
+      ]
+     ],
+     "src": [
+      "mi_mcp_uk",
+      "mi_mhra_mcp",
+      "mi_stemetil",
+      "mi_imitrex_inj",
+      "mi_imitrex_tab",
+      "mi_maxalt"
+     ],
+     "note": "Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Metoclopramide and prochlorperazine can cause akathisia and dystonia.",
+    "Frequent use of acute treatments can cause medication-overuse headache: look at preventive treatment."
+   ],
+   "src": [
+    "mi_imitrex_tab",
+    "mi_orr2016",
+    "mi_nice_cg150",
+    "mi_maxalt",
+    "mi_mcp_uk",
+    "mi_mhra_mcp",
+    "mi_stemetil",
+    "mi_imitrex_inj"
+   ],
+   "tool": null,
+   "keywords": [
+    "migraine",
+    "status migrainosus",
+    "headache",
+    "emergency department",
+    "triptan",
+    "sumatriptan",
+    "metoclopramide",
+    "prochlorperazine",
+    "rizatriptan"
+   ],
+   "drugs": [
+    "dexamethasone",
+    "ibuprofen",
+    "metoclopramide",
+    "paracetamol",
+    "prochlorperazine",
+    "rizatriptan",
+    "sumatriptan"
+   ]
+  },
+  {
+   "id": "neuropathic-spasticity",
+   "group": "Neurology & stroke",
+   "title": "Neuropathic pain and spasticity",
+   "summary": "First-line drugs for neuropathic pain, and oral antispasticity drugs with their titration.",
+   "points": [
+    {
+     "text": "Neuropathic pain: offer amitriptyline, duloxetine, gabapentin or pregabalin first; if one does not work or is not tolerated, switch to one of the others.",
+     "src": [
+      "opd_nice_np"
+     ]
+    },
+    {
+     "text": "Tramadol only for acute rescue; capsaicin cream for localised pain if oral treatment is not wanted.",
+     "src": [
+      "opd_nice_np"
+     ]
+    },
+    {
+     "text": "A meta-analysis supports tricyclics, SNRIs, gabapentin and pregabalin as first-line; capsaicin 8% patches, lidocaine plasters and tramadol as second-line.",
+     "src": [
+      "pn_neupsig"
+     ]
+    },
+    {
+     "text": "Spasticity: baclofen or tizanidine, started low and increased every few days to effect.",
+     "src": [
+      "opd_baclofen_oral",
+      "opd_zanaflex"
+     ]
+    },
+    {
+     "text": "Never stop baclofen abruptly: withdrawal can cause hallucinations, seizures and high fever. Reduce tizanidine by 2–4 mg a day.",
+     "src": [
+      "opd_baclofen_oral",
+      "opd_zanaflex"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "Starting and target doses (adults)",
+     "cols": [
+      "Drug",
+      "Start",
+      "Usual or maximum"
+     ],
+     "rows": [
+      [
+       "Amitriptyline",
+       "10–25 mg at night",
+       "25–75 mg at night"
+      ],
+      [
+       "Duloxetine",
+       "60 mg once daily",
+       "Avoid if GFR under 30"
+      ],
+      [
+       "Gabapentin",
+       "300 mg day 1, up to 300 mg three times daily by day 3",
+       "Maximum 3600 mg/day"
+      ],
+      [
+       "Pregabalin",
+       "75 mg twice daily",
+       "Up to 300 mg twice daily"
+      ],
+      [
+       "Baclofen",
+       "5 mg three times daily",
+       "Maximum 80 mg/day"
+      ],
+      [
+       "Tizanidine",
+       "2 mg every 6–8 h",
+       "Maximum 36 mg/day"
+      ]
+     ],
+     "src": [
+      "opd_amitrip_uk",
+      "opd_cymbalta_eu",
+      "opd_neurontin_uk",
+      "opd_lyrica",
+      "opd_baclofen_oral",
+      "opd_zanaflex"
+     ],
+     "note": "Reduce gabapentin and pregabalin in kidney impairment. Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Gabapentinoids with opioids increase the risk of respiratory depression.",
+    "Tizanidine with strong CYP1A2 inhibitors (fluvoxamine, ciprofloxacin) is contraindicated."
+   ],
+   "src": [
+    "opd_nice_np",
+    "pn_neupsig",
+    "opd_baclofen_oral",
+    "opd_zanaflex",
+    "opd_amitrip_uk",
+    "opd_cymbalta_eu",
+    "opd_neurontin_uk",
+    "opd_lyrica"
+   ],
+   "tool": null,
+   "keywords": [
+    "neuropathic pain",
+    "spasticity",
+    "radiculopathy",
+    "amitriptyline",
+    "duloxetine",
+    "gabapentin",
+    "pregabalin",
+    "baclofen",
+    "tizanidine",
+    "muscle relaxant"
+   ],
+   "drugs": [
+    "amitriptyline",
+    "baclofen",
+    "capsaicin",
+    "duloxetine",
+    "gabapentin",
+    "nortriptyline",
+    "pregabalin",
+    "tizanidine"
+   ]
+  },
+  {
+   "id": "delirium",
+   "group": "Neurocritical care",
+   "title": "Delirium and agitation",
+   "summary": "Look for the cause first; antipsychotics are not routine, and only for distress or danger.",
+   "points": [
+    {
+     "text": "Screen regularly with a validated tool such as CAM-ICU or ICDSC, and look for causes: pain, hypoxia, infection, drugs, withdrawal, retention and sleep loss.",
+     "src": [
+      "op_padis"
+     ]
+    },
+    {
+     "text": "PADIS suggests not routinely using haloperidol or an atypical antipsychotic to treat or prevent delirium in critically ill adults.",
+     "src": [
+      "op_padis"
+     ]
+    },
+    {
+     "text": "Short-term antipsychotic use is reasonable for distress (anxiety, hallucinations) or agitation that puts the patient or others at risk.",
+     "src": [
+      "op_padis"
+     ],
+     "check": "Wording summarised from the guideline."
+    },
+    {
+     "text": "Dexmedetomidine is suggested for ventilated adults whose agitation prevents weaning or extubation.",
+     "src": [
+      "op_padis"
+     ]
+    },
+    {
+     "text": "In the Devlin pilot trial, quetiapine 50 mg every 12 h with as-needed haloperidol shortened time to first delirium resolution.",
+     "src": [
+      "icu_devlin2010"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "Doses (adults)",
+     "cols": [
+      "Drug",
+      "Dose",
+      "Limit"
+     ],
+     "rows": [
+      [
+       "Haloperidol (UK licence)",
+       "1–10 mg IM; repeat at 2–4 h intervals",
+       "10 mg/day; 5 mg/day in older adults"
+      ],
+      [
+       "Quetiapine (trial regimen)",
+       "50 mg every 12 h, up 50 mg a day",
+       "200 mg every 12 h"
+      ],
+      [
+       "Dexmedetomidine",
+       "0.2–1.4 mcg/kg/h (UK SmPC)",
+       "No loading dose"
+      ]
+     ],
+     "src": [
+      "icu_haloperidol_uk",
+      "icu_devlin2010",
+      "ga_dexmed_uk"
+     ],
+     "note": "Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Antipsychotics prolong QT: check the ECG and potassium and magnesium; IV haloperidol needs ECG monitoring.",
+    "Avoid haloperidol in Parkinson's disease and dementia with Lewy bodies.",
+    "Benzodiazepines can worsen delirium, except in alcohol or benzodiazepine withdrawal."
+   ],
+   "src": [
+    "op_padis",
+    "icu_devlin2010",
+    "icu_haloperidol_uk",
+    "ga_dexmed_uk"
+   ],
+   "tool": null,
+   "keywords": [
+    "delirium",
+    "agitation",
+    "confusion",
+    "cam-icu",
+    "haloperidol",
+    "quetiapine",
+    "dexmedetomidine",
+    "antipsychotic"
+   ],
+   "drugs": [
+    "dexmedetomidine",
+    "haloperidol",
+    "quetiapine"
+   ]
+  },
+  {
+   "id": "vte-neuro",
+   "group": "Neurocritical care",
+   "title": "VTE prophylaxis and restarting anticoagulation",
+   "summary": "When heparin can start after neurosurgery, ICH, SAH and spinal cord injury, and when anticoagulation can resume after ICH.",
+   "points": [
+    {
+     "text": "Use intermittent pneumatic compression from the day of admission in patients with ICH who cannot walk.",
+     "src": [
+      "aha_ich"
+     ]
+    },
+    {
+     "text": "Elective craniotomy: start low-dose heparin or enoxaparin within 24 h after surgery, with compression devices.",
+     "src": [
+      "icu_ncs_vte"
+     ]
+    },
+    {
+     "text": "ICH: low-dose heparin or enoxaparin 24–48 h from onset once the haematoma is stable and any coagulopathy is corrected.",
+     "src": [
+      "icu_ncs_vte",
+      "aha_ich"
+     ]
+    },
+    {
+     "text": "Aneurysmal SAH: heparin at least 24 h after the aneurysm is secured. Spinal cord injury: once bleeding is controlled, within 72 h of injury.",
+     "src": [
+      "icu_ncs_vte"
+     ]
+    },
+    {
+     "text": "Atrial fibrillation after anticoagulant-associated ICH: restarting anticoagulation at about 7–8 weeks may be reasonable, weighing each patient's risks; left atrial appendage closure is an option when anticoagulation is not.",
+     "src": [
+      "aha_ich"
+     ],
+     "check": "Summarised from the 2022 guideline; confirm the exact wording and class of recommendation."
+    }
+   ],
+   "tables": [
+    {
+     "title": "Prophylactic doses (adults)",
+     "cols": [
+      "Drug",
+      "Dose",
+      "Kidney impairment"
+     ],
+     "rows": [
+      [
+       "Unfractionated heparin",
+       "5,000 units SC every 8–12 h",
+       "No label adjustment"
+      ],
+      [
+       "Enoxaparin",
+       "40 mg SC once daily",
+       "30 mg once daily if CrCl under 30 mL/min"
+      ]
+     ],
+     "src": [
+      "icu_heparin",
+      "icu_lovenox"
+     ],
+     "note": "Pending pharmacist review."
+    },
+    {
+     "title": "Earliest start of prophylaxis",
+     "cols": [
+      "Situation",
+      "Timing"
+     ],
+     "rows": [
+      [
+       "Elective craniotomy",
+       "Within 24 h after surgery"
+      ],
+      [
+       "ICH",
+       "24–48 h from onset, haematoma stable"
+      ],
+      [
+       "Aneurysmal SAH",
+       "At least 24 h after securing the aneurysm"
+      ],
+      [
+       "Spinal cord injury",
+       "Within 72 h, once bleeding is controlled"
+      ]
+     ],
+     "src": [
+      "icu_ncs_vte",
+      "aha_ich"
+     ]
+    }
+   ],
+   "cautions": [
+    "Neuraxial catheters: at least 12 h after a prophylactic enoxaparin dose before placement or removal.",
+    "Check platelets for heparin-induced thrombocytopenia."
+   ],
+   "src": [
+    "aha_ich",
+    "icu_ncs_vte",
+    "icu_heparin",
+    "icu_lovenox"
+   ],
+   "tool": null,
+   "keywords": [
+    "vte",
+    "dvt",
+    "pe",
+    "thromboprophylaxis",
+    "heparin",
+    "enoxaparin",
+    "lmwh",
+    "restart anticoagulation",
+    "atrial fibrillation",
+    "ich",
+    "sah",
+    "craniotomy"
+   ],
+   "drugs": [
+    "enoxaparin",
+    "heparin"
+   ]
   }
  ],
  "drugs": [
@@ -1776,7 +3517,9 @@
    "id": "aciclovir",
    "name": "Aciclovir (acyclovir)",
    "class": "Nucleoside analogue antiviral",
-   "topics": [],
+   "topics": [
+    "meningitis"
+   ],
    "pd": [
     "Phosphorylated by viral thymidine kinase, then by host kinases, to aciclovir triphosphate, which inhibits viral DNA polymerase and terminates the DNA chain.",
     "Active against herpes simplex virus 1 and 2 and varicella-zoster virus; selective for infected cells."
@@ -2451,7 +4194,9 @@
    "id": "amitriptyline",
    "name": "Amitriptyline",
    "class": "Tricyclic antidepressant",
-   "topics": [],
+   "topics": [
+    "neuropathic-spasticity"
+   ],
    "pd": [
     "Inhibits reuptake of noradrenaline and serotonin; at low doses the analgesic effect in neuropathic pain and headache prophylaxis is separate from its antidepressant effect.",
     "Also blocks muscarinic, histamine H1, alpha-1 adrenergic receptors and cardiac sodium channels, which explains sedation, anticholinergic effects, postural hypotension and toxicity in overdose."
@@ -2745,7 +4490,9 @@
    "id": "ampicillin",
    "name": "Ampicillin",
    "class": "Aminopenicillin",
-   "topics": [],
+   "topics": [
+    "meningitis"
+   ],
    "pd": [
     "Bactericidal cell-wall synthesis inhibitor.",
     "The drug of choice for Listeria monocytogenes (cephalosporins do not cover it); also covers enterococci and penicillin-sensitive streptococci."
@@ -3386,7 +5133,9 @@
    "id": "baclofen",
    "name": "Baclofen",
    "class": "Centrally acting muscle relaxant (GABA-B agonist)",
-   "topics": [],
+   "topics": [
+    "neuropathic-spasticity"
+   ],
    "pd": [
     "Agonist at GABA-B receptors in the spinal cord, reducing release of excitatory neurotransmitters and inhibiting mono- and polysynaptic reflexes.",
     "Reduces spasticity, flexor spasms and clonus of spinal origin; intrathecal delivery by pump reaches the spinal cord at much lower doses."
@@ -3769,7 +5518,10 @@
    "id": "bupivacaine",
    "name": "Bupivacaine",
    "class": "Long-acting amide local anaesthetic",
-   "topics": [],
+   "topics": [
+    "pain-neurosurgery",
+    "local-anaesthetic"
+   ],
    "pd": [
     "Blocks voltage-gated sodium channels; long duration of sensory block.",
     "More cardiotoxic than lidocaine: binds cardiac sodium channels avidly, so cardiac arrest from toxicity is difficult to resuscitate."
@@ -3917,7 +5669,9 @@
    "id": "buprenorphine",
    "name": "Buprenorphine (transdermal)",
    "class": "Partial mu-opioid agonist (7-day transdermal patch for chronic pain)",
-   "topics": [],
+   "topics": [
+    "opioid-reversal"
+   ],
    "pd": [
     "Partial agonist at mu-opioid receptors with high receptor affinity and slow dissociation, giving long-lasting analgesia from a low-dose patch.",
     "The 7-day patch delivers a fixed rate in micrograms per hour; plasma levels build over about 3 days, so it is unsuitable for acute pain.",
@@ -4482,7 +6236,9 @@
    "id": "capsaicin",
    "name": "Capsaicin (topical)",
    "class": "Topical TRPV1 agonist (8% patch; 0.075% cream)",
-   "topics": [],
+   "topics": [
+    "neuropathic-spasticity"
+   ],
    "pd": [
     "Highly selective agonist at the TRPV1 receptor on nociceptive nerve endings; initial activation causes burning, then desensitisation.",
     "The high-concentration 8% patch reduces epidermal nerve fibre density in the treated area, giving pain relief that can last weeks to months after a single application."
@@ -4850,7 +6606,9 @@
    "id": "cefepime",
    "name": "Cefepime",
    "class": "Fourth-generation cephalosporin (anti-pseudomonal)",
-   "topics": [],
+   "topics": [
+    "meningitis"
+   ],
    "pd": [
     "Bactericidal cell-wall synthesis inhibitor, more stable to many beta-lactamases than third-generation cephalosporins.",
     "Covers Pseudomonas aeruginosa, Enterobacterales and meticillin-sensitive staphylococci; not MRSA, enterococci, Listeria or anaerobes."
@@ -4966,7 +6724,9 @@
    "id": "ceftazidime",
    "name": "Ceftazidime",
    "class": "Third-generation cephalosporin (anti-pseudomonal)",
-   "topics": [],
+   "topics": [
+    "meningitis"
+   ],
    "pd": [
     "Bactericidal cell-wall synthesis inhibitor with strong activity against Pseudomonas aeruginosa and Enterobacterales.",
     "Weak against Gram-positive organisms; no activity against MRSA, enterococci, Listeria or anaerobes."
@@ -5095,7 +6855,9 @@
    "id": "ceftriaxone",
    "name": "Ceftriaxone",
    "class": "Third-generation cephalosporin",
-   "topics": [],
+   "topics": [
+    "meningitis"
+   ],
    "pd": [
     "Bactericidal: inhibits bacterial cell-wall synthesis by binding penicillin-binding proteins.",
     "Covers Streptococcus pneumoniae, Neisseria meningitidis, Haemophilus influenzae and many Enterobacterales; no useful activity against Pseudomonas, Listeria, enterococci or MRSA.",
@@ -5372,7 +7134,9 @@
    "id": "celecoxib",
    "name": "Celecoxib",
    "class": "Selective COX-2 inhibitor",
-   "topics": [],
+   "topics": [
+    "pain-neurosurgery"
+   ],
    "pd": [
     "Selective COX-2 inhibition: analgesic and anti-inflammatory with less GI injury than non-selective NSAIDs and no effect on platelet function at therapeutic doses.",
     "Carries the same boxed cardiovascular thrombotic and GI warnings as other NSAIDs."
@@ -6460,7 +8224,8 @@
    "name": "Desmopressin (DDAVP)",
    "class": "Synthetic vasopressin V2 agonist",
    "topics": [
-    "reversal"
+    "reversal",
+    "di-siadh"
    ],
    "pd": [
     "V2 receptor agonist: releases von Willebrand factor and factor VIII from endothelium (haemostatic effect) and increases renal water reabsorption (antidiuretic effect).",
@@ -6588,7 +8353,10 @@
    "name": "Dexamethasone",
    "class": "Long-acting glucocorticoid",
    "topics": [
-    "steroids"
+    "steroids",
+    "steroid-cover",
+    "meningitis",
+    "acute-migraine"
    ],
    "pd": [
     "Binds the cytoplasmic glucocorticoid receptor; the complex alters gene transcription, suppressing inflammatory mediators (prostaglandins, cytokines) and leukocyte migration.",
@@ -6905,7 +8673,10 @@
    "id": "dexmedetomidine",
    "name": "Dexmedetomidine",
    "class": "Selective alpha-2 adrenergic agonist (sedative)",
-   "topics": [],
+   "topics": [
+    "icu-sedation",
+    "delirium"
+   ],
    "pd": [
     "Centrally acting, relatively selective alpha-2 agonist: reduces noradrenergic activity in the locus coeruleus, giving sedation from which patients can often be roused, with mild analgesia.",
     "Causes little respiratory depression at sedative doses, which is why it suits sedation where neurological examination or cooperation is needed.",
@@ -7189,7 +8960,9 @@
    "id": "diclofenac",
    "name": "Diclofenac",
    "class": "Non-selective NSAID (acetic acid derivative)",
-   "topics": [],
+   "topics": [
+    "pain-neurosurgery"
+   ],
    "pd": [
     "Inhibits COX-1 and COX-2 (relatively COX-2 preferential), reducing prostaglandin synthesis: analgesic, anti-inflammatory and antipyretic.",
     "Higher arterial thrombotic risk than some other NSAIDs, particularly at 150 mg/day and with long-term use."
@@ -7725,7 +9498,9 @@
    "id": "duloxetine",
    "name": "Duloxetine",
    "class": "Serotonin–noradrenaline reuptake inhibitor (SNRI)",
-   "topics": [],
+   "topics": [
+    "neuropathic-spasticity"
+   ],
    "pd": [
     "Inhibits serotonin and noradrenaline reuptake, enhancing descending inhibitory pain pathways in the spinal cord.",
     "Licensed for painful diabetic neuropathy and (US) chronic musculoskeletal pain; also an antidepressant and anxiolytic."
@@ -7883,7 +9658,9 @@
    "id": "enoxaparin",
    "name": "Enoxaparin",
    "class": "Low molecular weight heparin (parenteral anticoagulant)",
-   "topics": [],
+   "topics": [
+    "vte-neuro"
+   ],
    "pd": [
     "Low molecular weight heparin that binds antithrombin, with relatively more activity against factor Xa than against thrombin.",
     "Predictable SC absorption allows fixed or weight-based doses without routine laboratory monitoring."
@@ -8274,7 +10051,8 @@
    "name": "Esmolol",
    "class": "Ultra-short-acting beta-1-selective (cardioselective) blocker",
    "topics": [
-    "cerebrovascular"
+    "cerebrovascular",
+    "bp-targets"
    ],
    "pd": [
     "Selective beta-1 blockade slows the heart rate and AV conduction and lowers blood pressure; some beta-2 blockade appears at higher doses.",
@@ -8434,7 +10212,9 @@
    "id": "etomidate",
    "name": "Etomidate",
    "class": "IV anaesthetic (imidazole, GABA-A potentiator)",
-   "topics": [],
+   "topics": [
+    "rsi-brain"
+   ],
    "pd": [
     "Hypnotic that potentiates GABA-A receptor function; no analgesic effect.",
     "Notable haemodynamic stability: up to 0.6 mg/kg has little effect on cardiac output or blood pressure, even in severe cardiovascular disease.",
@@ -8549,7 +10329,9 @@
    "id": "etoricoxib",
    "name": "Etoricoxib",
    "class": "Selective COX-2 inhibitor",
-   "topics": [],
+   "topics": [
+    "pain-neurosurgery"
+   ],
    "pd": [
     "Selective COX-2 inhibition: analgesic and anti-inflammatory with less effect on gastric mucosa and no effect on platelet function at therapeutic doses.",
     "Thrombotic cardiovascular risk (myocardial infarction, stroke) may rise with dose and duration, and hypertension is more frequent and severe than with some other NSAIDs."
@@ -8696,7 +10478,11 @@
    "id": "fentanyl",
    "name": "Fentanyl",
    "class": "Synthetic opioid agonist (phenylpiperidine; potent mu-opioid agonist)",
-   "topics": [],
+   "topics": [
+    "icu-sedation",
+    "rsi-brain",
+    "opioid-reversal"
+   ],
    "pd": [
     "Potent mu-opioid agonist, much more potent than morphine; doses are in micrograms.",
     "Rapid onset and short action after a single IV dose (redistribution); repeated doses or infusions accumulate.",
@@ -9051,7 +10837,8 @@
    "name": "Fludrocortisone",
    "class": "Mineralocorticoid (synthetic corticosteroid)",
    "topics": [
-    "sodium"
+    "sodium",
+    "steroid-cover"
    ],
    "pd": [
     "Potent mineralocorticoid: acts on renal distal tubule receptors to increase sodium reabsorption and potassium and hydrogen ion excretion, expanding plasma volume.",
@@ -9668,7 +11455,9 @@
    "id": "gabapentin",
    "name": "Gabapentin",
    "class": "Gabapentinoid (alpha-2-delta calcium-channel ligand)",
-   "topics": [],
+   "topics": [
+    "neuropathic-spasticity"
+   ],
    "pd": [
     "Binds the alpha-2-delta subunit of voltage-gated calcium channels, reducing excitatory neurotransmitter release.",
     "Absorption is saturable, so higher doses give proportionally less drug; dose titration takes several days."
@@ -10013,7 +11802,9 @@
    "id": "glycopyrrolate",
    "name": "Glycopyrronium (glycopyrrolate)",
    "class": "Antimuscarinic (quaternary ammonium)",
-   "topics": [],
+   "topics": [
+    "rsi-brain"
+   ],
    "pd": [
     "Blocks muscarinic receptors: reduces salivary, bronchial and gastric secretions and prevents vagal bradycardia.",
     "Quaternary structure limits passage across the blood–brain barrier, so it causes fewer central effects than atropine (useful when an unclouded neurological examination matters).",
@@ -10149,7 +11940,9 @@
    "id": "haloperidol",
    "name": "Haloperidol",
    "class": "Butyrophenone (typical) antipsychotic",
-   "topics": [],
+   "topics": [
+    "delirium"
+   ],
    "pd": [
     "Potent dopamine D2 receptor antagonist; calms agitation and psychotic symptoms with little respiratory depression or hypotension.",
     "D2 blockade in the basal ganglia causes extrapyramidal effects and worsens parkinsonism."
@@ -10305,7 +12098,8 @@
    "name": "Heparin (unfractionated)",
    "class": "Indirect thrombin and factor Xa inhibitor (parenteral anticoagulant)",
    "topics": [
-    "reversal"
+    "reversal",
+    "vte-neuro"
    ],
    "pd": [
     "Binds antithrombin and changes its shape, greatly speeding inhibition of activated clotting factors, particularly thrombin (IIa) and factor Xa.",
@@ -10634,7 +12428,8 @@
    "name": "Hydralazine",
    "class": "Direct arteriolar vasodilator",
    "topics": [
-    "cerebrovascular"
+    "cerebrovascular",
+    "bp-targets"
    ],
    "pd": [
     "Relaxes arteriolar smooth muscle directly, lowering peripheral resistance; veins are little affected.",
@@ -10773,7 +12568,9 @@
    "name": "Hydrocortisone",
    "class": "Short-acting glucocorticoid with mineralocorticoid activity",
    "topics": [
-    "steroids"
+    "steroids",
+    "di-siadh",
+    "steroid-cover"
    ],
    "pd": [
     "Identical to endogenous cortisol: glucocorticoid and significant mineralocorticoid effects (the reference for potency, 1).",
@@ -10917,7 +12714,10 @@
    "id": "hydromorphone",
    "name": "Hydromorphone",
    "class": "Opioid agonist (hydrogenated ketone of morphine; high-potency full mu-opioid agonist)",
-   "topics": [],
+   "topics": [
+    "pain-neurosurgery",
+    "opioid-reversal"
+   ],
    "pd": [
     "Full mu-opioid agonist with the same effects and risks as morphine, but several times more potent per milligram.",
     "Oral hydromorphone 1.3 mg is roughly equal to oral morphine 10 mg, so a dose written for morphine given as hydromorphone is a serious overdose.",
@@ -11068,7 +12868,8 @@
    "class": "Osmotic agent",
    "topics": [
     "osmotherapy",
-    "sodium"
+    "sodium",
+    "di-siadh"
    ],
    "pd": [
     "Raises serum sodium and osmolality; sodium crosses the intact blood–brain barrier poorly (reflection coefficient close to 1), so water moves out of the brain.",
@@ -11305,7 +13106,10 @@
    "id": "ibuprofen",
    "name": "Ibuprofen",
    "class": "Non-selective NSAID (propionic acid derivative)",
-   "topics": [],
+   "topics": [
+    "pain-neurosurgery",
+    "acute-migraine"
+   ],
    "pd": [
     "Reversibly inhibits cyclo-oxygenase 1 and 2, reducing prostaglandin synthesis: analgesic, anti-inflammatory and antipyretic.",
     "COX-1 inhibition reversibly impairs platelet aggregation and gastric mucosal protection; renal prostaglandin inhibition can reduce kidney blood flow in volume-depleted patients."
@@ -11849,7 +13653,10 @@
    "id": "ketamine",
    "name": "Ketamine",
    "class": "Dissociative anaesthetic (NMDA receptor antagonist)",
-   "topics": [],
+   "topics": [
+    "icu-sedation",
+    "rsi-brain"
+   ],
    "pd": [
     "Non-competitive antagonist of the NMDA receptor, producing dissociative anaesthesia with profound analgesia; airway reflexes and spontaneous breathing are relatively preserved.",
     "Sympathomimetic: blood pressure, heart rate and cardiac index usually rise, which helps in hypotensive or shocked patients; direct myocardial depression can show in catecholamine-depleted patients."
@@ -11990,7 +13797,9 @@
    "id": "ketorolac",
    "name": "Ketorolac",
    "class": "Non-selective NSAID (parenteral)",
-   "topics": [],
+   "topics": [
+    "pain-neurosurgery"
+   ],
    "pd": [
     "Potent COX-1 and COX-2 inhibition: analgesia comparable to moderate opioid doses for short-term postoperative pain.",
     "Inhibits platelet function; renal and GI toxicity rise with dose, duration, age and volume depletion."
@@ -12141,7 +13950,8 @@
    "name": "Labetalol",
    "class": "Combined alpha-1 and non-selective beta blocker",
    "topics": [
-    "cerebrovascular"
+    "cerebrovascular",
+    "bp-targets"
    ],
    "pd": [
     "Blocks alpha-1 and beta receptors (beta:alpha about 7:1 IV), lowering blood pressure without reflex tachycardia; little effect on intracranial pressure."
@@ -13266,7 +15076,9 @@
    "id": "levothyroxine",
    "name": "Levothyroxine",
    "class": "Synthetic thyroxine (T4)",
-   "topics": [],
+   "topics": [
+    "steroid-cover"
+   ],
    "pd": [
     "Synthetic T4, converted peripherally to active T3, which acts on nuclear thyroid hormone receptors to regulate metabolism.",
     "Replaces thyroid hormone in primary hypothyroidism and in central (secondary or tertiary) hypothyroidism after pituitary surgery, radiotherapy or apoplexy."
@@ -13402,7 +15214,10 @@
    "id": "lidocaine",
    "name": "Lidocaine (lignocaine)",
    "class": "Amide local anaesthetic (sodium-channel blocker)",
-   "topics": [],
+   "topics": [
+    "rsi-brain",
+    "local-anaesthetic"
+   ],
    "pd": [
     "Blocks voltage-gated sodium channels in nerve membranes, stopping impulse initiation and conduction.",
     "Intermediate potency and duration; adding adrenaline slows absorption, prolongs the block and raises the maximum safe dose."
@@ -13540,7 +15355,9 @@
    "id": "linezolid",
    "name": "Linezolid",
    "class": "Oxazolidinone",
-   "topics": [],
+   "topics": [
+    "meningitis"
+   ],
    "pd": [
     "Inhibits bacterial protein synthesis at the 50S ribosomal subunit; mainly bacteriostatic against staphylococci and enterococci.",
     "Covers MRSA, vancomycin-resistant enterococci and streptococci; no Gram-negative activity. Also a weak reversible monoamine oxidase inhibitor."
@@ -13911,7 +15728,9 @@
    "id": "magnesium-sulfate",
    "name": "Magnesium sulfate",
    "class": "Electrolyte replacement and anticonvulsant in eclampsia",
-   "topics": [],
+   "topics": [
+    "electrolytes"
+   ],
    "pd": [
     "Replaces magnesium, a cofactor for Na+/K+-ATPase; deficiency causes refractory hypokalaemia and hypocalcaemia, arrhythmia (including torsades de pointes) and neuromuscular irritability.",
     "Blocks calcium entry at the neuromuscular junction and acts as an NMDA receptor antagonist; prevents and controls eclamptic seizures.",
@@ -14437,7 +16256,9 @@
    "id": "meropenem",
    "name": "Meropenem",
    "class": "Carbapenem",
-   "topics": [],
+   "topics": [
+    "meningitis"
+   ],
    "pd": [
     "Bactericidal cell-wall synthesis inhibitor, stable to most extended-spectrum beta-lactamases (ESBL).",
     "Broad cover: Gram-positive and Gram-negative bacteria including Pseudomonas and anaerobes; not MRSA, Enterococcus faecium or carbapenemase producers."
@@ -14793,7 +16614,9 @@
    "id": "metoclopramide",
    "name": "Metoclopramide",
    "class": "Dopamine D2 receptor antagonist (antiemetic and prokinetic)",
-   "topics": [],
+   "topics": [
+    "acute-migraine"
+   ],
    "pd": [
     "Blocks dopamine D2 receptors in the chemoreceptor trigger zone and speeds gastric emptying, relieving migraine-associated nausea and improving absorption of oral treatments.",
     "Given IV it also relieves migraine headache itself and is a first-choice parenteral treatment in the emergency department."
@@ -15217,7 +17040,8 @@
    "name": "Midazolam",
    "class": "Benzodiazepine",
    "topics": [
-    "status"
+    "status",
+    "icu-sedation"
    ],
    "pd": [
     "GABA-A positive allosteric modulator (as lorazepam).",
@@ -15600,7 +17424,11 @@
    "id": "morphine",
    "name": "Morphine",
    "class": "Opioid agonist (full mu-opioid agonist)",
-   "topics": [],
+   "topics": [
+    "pain-neurosurgery",
+    "icu-sedation",
+    "opioid-reversal"
+   ],
    "pd": [
     "Full agonist at mu-opioid receptors in the brain and spinal cord: analgesia, sedation, respiratory depression, miosis, reduced gut motility.",
     "Respiratory depression raises arterial CO2; in patients with raised intracranial pressure or a brain tumour who are not ventilated, CO2 retention can raise ICP further.",
@@ -15772,7 +17600,9 @@
    "id": "naloxone",
    "name": "Naloxone",
    "class": "Opioid antagonist",
-   "topics": [],
+   "topics": [
+    "opioid-reversal"
+   ],
    "pd": [
     "Competitive antagonist at mu-, kappa- and delta-opioid receptors: reverses opioid respiratory depression, sedation and hypotension.",
     "Its action is often shorter than that of the opioid being reversed, so respiratory depression can return (re-sedation)."
@@ -16047,7 +17877,9 @@
    "id": "neostigmine",
    "name": "Neostigmine",
    "class": "Anticholinesterase (quaternary ammonium)",
-   "topics": [],
+   "topics": [
+    "rsi-brain"
+   ],
    "pd": [
     "Inhibits acetylcholinesterase, increasing acetylcholine at the neuromuscular junction, which overcomes a competitive (non-depolarising) block once recovery has begun.",
     "Muscarinic effects (bradycardia, secretions, bronchospasm, bowel activity) need an anticholinergic, usually glycopyrronium.",
@@ -16163,7 +17995,8 @@
    "name": "Nicardipine",
    "class": "Dihydropyridine calcium-channel blocker (IV)",
    "topics": [
-    "cerebrovascular"
+    "cerebrovascular",
+    "bp-targets"
    ],
    "pd": [
     "Arterial vasodilator through L-type calcium-channel blockade; titratable infusion for acute blood pressure control."
@@ -16453,7 +18286,9 @@
    "id": "noradrenaline",
    "name": "Noradrenaline (norepinephrine)",
    "class": "Catecholamine vasopressor (alpha agonist with beta-1 activity)",
-   "topics": [],
+   "topics": [
+    "bp-targets"
+   ],
    "pd": [
     "Strong alpha-adrenergic peripheral vasoconstrictor with beta-adrenergic inotropic action on the heart; raises systemic vascular resistance and mean arterial pressure.",
     "Its modest beta-1 effect tends to keep heart rate and cardiac output better than a pure alpha agonist, which is why it is often chosen first in acute spinal cord injury and septic shock.",
@@ -16630,7 +18465,9 @@
    "id": "nortriptyline",
    "name": "Nortriptyline",
    "class": "Tricyclic antidepressant (secondary amine)",
-   "topics": [],
+   "topics": [
+    "neuropathic-spasticity"
+   ],
    "pd": [
     "Inhibits noradrenaline and, less, serotonin reuptake; in neuropathic pain it strengthens descending inhibitory pathways at doses below those used for depression.",
     "A secondary amine and the active metabolite of amitriptyline, with less sedation and fewer anticholinergic effects than amitriptyline, though the same cardiac cautions apply."
@@ -17419,7 +19256,10 @@
    "id": "oxycodone",
    "name": "Oxycodone",
    "class": "Opioid agonist (full mu-opioid agonist; immediate-release and prolonged-release oral forms)",
-   "topics": [],
+   "topics": [
+    "pain-neurosurgery",
+    "opioid-reversal"
+   ],
    "pd": [
     "Full agonist at mu-opioid receptors in the brain and spinal cord: analgesia, sedation, respiratory depression, miosis and reduced gut motility.",
     "Oral oxycodone is roughly twice as potent as oral morphine (10 mg oxycodone is about equal to 20 mg morphine).",
@@ -17716,7 +19556,10 @@
    "id": "paracetamol",
    "name": "Paracetamol (acetaminophen)",
    "class": "Non-opioid analgesic and antipyretic",
-   "topics": [],
+   "topics": [
+    "pain-neurosurgery",
+    "acute-migraine"
+   ],
    "pd": [
     "Central analgesic and antipyretic action; the exact mechanism is not fully established (central COX inhibition and descending serotonergic pathways are proposed).",
     "Little peripheral anti-inflammatory effect and no effect on platelet function, so it does not add bleeding risk after surgery.",
@@ -18106,7 +19949,8 @@
    "name": "Pentobarbital",
    "class": "Barbiturate (anaesthetic doses)",
    "topics": [
-    "status"
+    "status",
+    "icu-sedation"
    ],
    "pd": [
     "GABA-A potentiation; at high doses produces burst suppression and reduces cerebral metabolic rate and ICP."
@@ -18291,7 +20135,9 @@
    "id": "phenylephrine",
    "name": "Phenylephrine",
    "class": "Selective alpha-1 adrenergic agonist vasopressor",
-   "topics": [],
+   "topics": [
+    "bp-targets"
+   ],
    "pd": [
     "Pure alpha-1 agonist: raises systemic vascular resistance and blood pressure with no direct inotropic or chronotropic effect.",
     "The rise in pressure causes reflex bradycardia and can lower cardiac output, which matters in neurogenic shock with bradycardia.",
@@ -18704,7 +20550,9 @@
    "id": "phosphate",
    "name": "Phosphate (potassium or sodium phosphate)",
    "class": "Electrolyte replacement (phosphate salt)",
-   "topics": [],
+   "topics": [
+    "electrolytes"
+   ],
    "pd": [
     "Replaces phosphate needed for ATP, 2,3-DPG and cell membranes; severe hypophosphataemia causes muscle weakness (including respiratory muscle failure), confusion, seizures and haemolysis.",
     "Refeeding drives phosphate, potassium and magnesium into cells as insulin rises, so levels fall in the first days of feeding.",
@@ -18969,7 +20817,9 @@
    "id": "potassium-chloride",
    "name": "Potassium chloride",
    "class": "Electrolyte replacement (potassium salt)",
-   "topics": [],
+   "topics": [
+    "electrolytes"
+   ],
    "pd": [
     "Replaces intracellular potassium, the main determinant of the resting membrane potential of nerve, cardiac and skeletal muscle cells.",
     "Both low and high serum potassium cause arrhythmia; rapid IV delivery raises plasma potassium faster than cells can take it up, so the infusion rate, not only the total dose, determines safety.",
@@ -19120,7 +20970,8 @@
    "class": "Intermediate-acting oral glucocorticoid",
    "topics": [
     "steroids",
-    "neuromuscular"
+    "neuromuscular",
+    "steroid-cover"
    ],
    "pd": [
     "Glucocorticoid receptor agonist: alters gene transcription, suppressing cytokines, prostaglandins, T-cell activation and antibody production.",
@@ -19334,7 +21185,9 @@
    "id": "pregabalin",
    "name": "Pregabalin",
    "class": "Gabapentinoid (alpha-2-delta calcium-channel ligand)",
-   "topics": [],
+   "topics": [
+    "neuropathic-spasticity"
+   ],
    "pd": [
     "Binds the alpha-2-delta subunit of voltage-gated calcium channels in the central nervous system, reducing release of excitatory neurotransmitters from hyperexcited neurones.",
     "Used for neuropathic pain and as add-on treatment for focal seizures; it has no action at GABA receptors despite its structure."
@@ -19495,7 +21348,9 @@
    "id": "prochlorperazine",
    "name": "Prochlorperazine",
    "class": "Phenothiazine dopamine D2 receptor antagonist (antiemetic)",
-   "topics": [],
+   "topics": [
+    "acute-migraine"
+   ],
    "pd": [
     "Blocks dopamine D2 receptors in the chemoreceptor trigger zone, giving antiemetic and anti-vertigo effects.",
     "Given IV or IM it relieves acute migraine headache as well as nausea; it is an antipsychotic at higher doses."
@@ -19641,7 +21496,9 @@
    "name": "Propofol",
    "class": "IV anaesthetic (GABA-A potentiator)",
    "topics": [
-    "status"
+    "status",
+    "icu-sedation",
+    "rsi-brain"
    ],
    "pd": [
     "Potentiates GABA-A receptor function; reduces cerebral metabolic rate, cerebral blood flow and ICP.",
@@ -20272,7 +22129,9 @@
    "id": "quetiapine",
    "name": "Quetiapine",
    "class": "Atypical antipsychotic (dibenzothiazepine)",
-   "topics": [],
+   "topics": [
+    "delirium"
+   ],
    "pd": [
     "Antagonist at dopamine D2 and serotonin 5-HT2A receptors, with marked histamine H1 and alpha-1 blockade (sedation, postural hypotension); its metabolite norquetiapine adds anticholinergic effects.",
     "Low D2 occupancy means fewer extrapyramidal effects, so it is often preferred when parkinsonism is a concern."
@@ -20423,7 +22282,9 @@
    "id": "remifentanil",
    "name": "Remifentanil",
    "class": "Ultra-short-acting synthetic opioid agonist (esterase-metabolised)",
-   "topics": [],
+   "topics": [
+    "icu-sedation"
+   ],
    "pd": [
     "Potent mu-opioid agonist broken down by non-specific blood and tissue esterases, so its effect ends within minutes of stopping regardless of infusion length.",
     "Allows deep intraoperative analgesia with rapid emergence for early neurological assessment after craniotomy.",
@@ -20558,7 +22419,9 @@
    "id": "rizatriptan",
    "name": "Rizatriptan",
    "class": "Triptan (serotonin 5-HT1B/1D receptor agonist)",
-   "topics": [],
+   "topics": [
+    "acute-migraine"
+   ],
    "pd": [
     "Selective 5-HT1B/1D receptor agonist with the same actions and vascular cautions as sumatriptan.",
     "Higher oral bioavailability and faster absorption than oral sumatriptan; available as tablets and orally disintegrating tablets."
@@ -20674,7 +22537,9 @@
    "id": "rocuronium",
    "name": "Rocuronium",
    "class": "Non-depolarising neuromuscular blocker (aminosteroid)",
-   "topics": [],
+   "topics": [
+    "rsi-brain"
+   ],
    "pd": [
     "Competes with acetylcholine at nicotinic receptors of the motor end plate, causing flaccid paralysis without analgesia or sedation.",
     "Fastest onset of the non-depolarising blockers: at 1.2 mg/kg it gives intubating conditions close to suxamethonium, so it is the usual alternative when suxamethonium is contraindicated.",
@@ -20833,7 +22698,10 @@
    "id": "ropivacaine",
    "name": "Ropivacaine",
    "class": "Long-acting amide local anaesthetic (S-enantiomer)",
-   "topics": [],
+   "topics": [
+    "pain-neurosurgery",
+    "local-anaesthetic"
+   ],
    "pd": [
     "Blocks voltage-gated sodium channels; supplied as the pure S-enantiomer.",
     "Onset, depth and duration of sensory block are broadly similar to bupivacaine."
@@ -21222,7 +23090,8 @@
    "name": "Sodium chloride tablets (oral salt)",
    "class": "Oral sodium supplement",
    "topics": [
-    "sodium"
+    "sodium",
+    "di-siadh"
    ],
    "pd": [
     "Replaces sodium and chloride by mouth; increases solute intake, which raises water excretion in SIADH and replaces losses in salt wasting.",
@@ -21550,7 +23419,9 @@
    "id": "sugammadex",
    "name": "Sugammadex",
    "class": "Selective relaxant binding agent (modified gamma-cyclodextrin)",
-   "topics": [],
+   "topics": [
+    "rsi-brain"
+   ],
    "pd": [
     "Forms a tight complex with rocuronium or vecuronium in plasma, lowering the free drug available at the end plate and reversing block without any anticholinesterase effect.",
     "Does not reverse suxamethonium or benzylisoquinolinium blockers (atracurium, cisatracurium).",
@@ -21670,7 +23541,9 @@
    "id": "sumatriptan",
    "name": "Sumatriptan",
    "class": "Triptan (serotonin 5-HT1B/1D receptor agonist)",
-   "topics": [],
+   "topics": [
+    "acute-migraine"
+   ],
    "pd": [
     "Selective 5-HT1B/1D receptor agonist: constricts dilated cranial blood vessels and inhibits release of inflammatory neuropeptides from trigeminal nerve endings.",
     "Treats an attack once it has started; it does not prevent migraine or cluster attacks.",
@@ -21828,7 +23701,9 @@
    "id": "suxamethonium",
    "name": "Suxamethonium (succinylcholine)",
    "class": "Depolarising neuromuscular blocker",
-   "topics": [],
+   "topics": [
+    "rsi-brain"
+   ],
    "pd": [
     "Acts like acetylcholine at the motor end plate, causing persistent depolarisation (fasciculations, then flaccid paralysis); not reversed by anticholinesterases in phase I block.",
     "Very fast onset and short duration because plasma cholinesterase hydrolyses it rapidly.",
@@ -21996,7 +23871,9 @@
    "id": "tapentadol",
    "name": "Tapentadol",
    "class": "Opioid agonist with noradrenaline reuptake inhibition",
-   "topics": [],
+   "topics": [
+    "pain-neurosurgery"
+   ],
    "pd": [
     "Mu-opioid agonist and noradrenaline reuptake inhibitor; both contribute to analgesia.",
     "Unlike tramadol it needs no metabolic activation (no active metabolites), so CYP2D6 genotype does not alter its effect.",
@@ -22412,7 +24289,8 @@
    "name": "Thiopental (thiopentone)",
    "class": "Ultrashort-acting barbiturate (IV anaesthetic)",
    "topics": [
-    "status"
+    "status",
+    "rsi-brain"
    ],
    "pd": [
     "Potentiates GABA-A receptor function; dose-related depression of the central nervous system from sedation to anaesthesia.",
@@ -22531,7 +24409,9 @@
    "id": "tizanidine",
    "name": "Tizanidine",
    "class": "Centrally acting alpha-2 adrenergic agonist (muscle relaxant)",
-   "topics": [],
+   "topics": [
+    "neuropathic-spasticity"
+   ],
    "pd": [
     "Central alpha-2 agonist that increases presynaptic inhibition of spinal motor neurones, reducing spasticity.",
     "Short-acting: effect peaks within a few hours, so dosing is timed to activities that need tone reduction."
@@ -22746,7 +24626,8 @@
    "name": "Tolvaptan",
    "class": "Selective vasopressin V2 receptor antagonist (vaptan)",
    "topics": [
-    "sodium"
+    "sodium",
+    "di-siadh"
    ],
    "pd": [
     "Blocks vasopressin V2 receptors in the renal collecting duct, causing free-water excretion (aquaresis) without sodium loss.",
@@ -23016,7 +24897,10 @@
    "id": "tramadol",
    "name": "Tramadol",
    "class": "Weak opioid agonist with serotonin and noradrenaline reuptake inhibition",
-   "topics": [],
+   "topics": [
+    "pain-neurosurgery",
+    "opioid-reversal"
+   ],
    "pd": [
     "Racemic tramadol inhibits serotonin and noradrenaline reuptake; its CYP2D6 metabolite O-desmethyltramadol (M1) is the main mu-opioid agonist.",
     "Analgesia therefore depends on CYP2D6 activity: ultra-rapid metabolisers form more M1 (toxicity), poor metabolisers less (weaker effect).",
@@ -23378,7 +25262,8 @@
    "name": "Vancomycin",
    "class": "Glycopeptide",
    "topics": [
-    "prophylaxis"
+    "prophylaxis",
+    "meningitis"
    ],
    "pd": [
     "Inhibits cell-wall synthesis by binding D-alanyl-D-alanine; bactericidal against most Gram-positive organisms.",
@@ -23521,7 +25406,9 @@
    "id": "vasopressin",
    "name": "Vasopressin",
    "class": "Non-catecholamine vasopressor (arginine vasopressin)",
-   "topics": [],
+   "topics": [
+    "bp-targets"
+   ],
    "pd": [
     "Constricts vascular smooth muscle through V1 receptors, independent of adrenergic receptors, so it still works when catecholamine responsiveness is blunted.",
     "Its antidiuretic (V2) action can lower plasma sodium during infusion, and reversible diabetes insipidus can follow its withdrawal.",

@@ -1249,3 +1249,4 @@ a.xref { color: var(--color-primary-text); font-weight: var(--weight-semibold); 
 .calm .choice.is-on .choice-label { font-weight: 600; }
 .calm .choice-pts { font-weight: var(--weight-regular); }
 .calm .segmented { border-color: var(--color-rule); }
+.blk.cs-related-sec .cs-related { margin-top: 0; }

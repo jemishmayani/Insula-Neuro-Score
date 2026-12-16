@@ -45,7 +45,7 @@ async def main():
 
             # answers survive Calculate → Guide → Calculate
             await pick(pg, "e", "3")
-            await pg.click(".ptabs a:has-text("Guide")"); await pg.wait_for_selector("#g-sources", state="attached")
+            await pg.click('.ptabs a:has-text("Guide")'); await pg.wait_for_selector("#g-sources", state="attached")
             titles = await pg.locator(".section-card > h3").evaluate_all("hs => hs.map(h => [...h.childNodes].filter(n => !(n.classList && n.classList.contains('num'))).map(n => n.textContent).join('').trim())")
             check("GCS guide: 14 sections in Phase 7 order", [t.split("\n")[-1].strip() for t in titles] == ["Overview", "Purpose", "Intended population", "When to use", "Calculation", "Interpretation", "Clinical context", "Limitations", "Confounders", "Common mistakes", "What it does not tell you", "Related scores", "Version", "Sources"], str(titles[:6]))
             check("guide interpretation lists all states as state cards", await pg.locator("#g-interpretation .state-card").count() == 4)

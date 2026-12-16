@@ -44,7 +44,7 @@ async def main():
             await pg.click("#g-overview [data-block=key-warnings] .g-jump"); await pg.wait_for_timeout(200)
             in_view = await pg.evaluate("(() => { const r = document.querySelector('#g-limitations').getBoundingClientRect(); return r.top >= 0 && r.top < innerHeight / 2; })()")
             check("'See all limitations' opens the Results tab at the Limitations section", in_view and await pg.locator('[data-ptabs="guide"] [data-ptab="results"]').get_attribute("aria-selected") == "true")
-            await open_guide("gcs")
+            await pg.goto(U + "#/guide"); await pg.wait_for_timeout(100); await open_guide("gcs")   # a fresh visit (same-hash goto is a no-op)
             vis = await pg.evaluate("[...document.querySelectorAll('.guide-body .ppanel')].filter(p => !p.hidden).map(p => p.dataset.ppanel)")
             check("a guide opens on its Overview tab only", vis == ["overview"], str(vis))
             await pg.click('[data-ptabs="guide"] [data-ptab="scoring"]'); await pg.wait_for_timeout(50)

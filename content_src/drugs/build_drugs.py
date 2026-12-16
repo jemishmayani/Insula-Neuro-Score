@@ -6,6 +6,7 @@ import json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..", ".."); A = os.path.join(ROOT, "app", "assets", "content")
 sys.path.insert(0, HERE)
 import topics as T, monographs as MO, neuro as N, indications as IN, alerts as AL, families as FA, schema
+import protocols2 as PR2   # v0.28 protocol pages: adds to T.TOPICS on import; LINKS ties them to drugs
 import importlib
 # Further monograph batches (v0.27+): each module has SOURCES, DRUGS, IND, ALERTS, TERMS and FAMILIES
 # (family id, title or None to join an existing family, [drug ids]).
@@ -43,9 +44,17 @@ def assemble():
         dup = set(B.SOURCES) & set(sources)
         if dup: raise SystemExit(f"{B.__name__}: source ids already defined elsewhere: {sorted(dup)}")
         sources.update(B.SOURCES); core += [dict(d) for d in B.DRUGS]
+    dup = set(PR2.SOURCES) & set(sources)
+    if dup: raise SystemExit(f"protocols2: source ids already defined elsewhere: {sorted(dup)}")
+    sources.update(PR2.SOURCES)
     by = {d["id"]: d for d in core}
     for i, extra in N.FULL.items():
         if i in by: by[i].update(extra)
+    for tid, ids in PR2.LINKS.items():   # link the v0.28 protocols from their drugs
+        bad = [i for i in ids if i not in by]
+        if bad: raise SystemExit(f"protocols2: {tid} links unknown drugs {bad}")
+        for i in ids:
+            by[i]["topics"] = list(by[i].get("topics", [])) + ([tid] if tid not in by[i].get("topics", []) else [])
     for i, d in by.items():   # indications across all specialties, and safety alerts as tappable indicators
         d["indications"] = [{"area": a, "items": [{"text": t, "note": n} for t, n in items]} for a, items in IND.get(i, [])]
         d["alerts"] = [{"type": t, "text": x} for t, x in ALERTS.get(i, [])]

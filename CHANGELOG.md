@@ -3,6 +3,15 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [Unreleased]
+### Added
+- **14 new drug protocols (24 in all)**, each citing its sources and marked pending pharmacist review, with doses taken from the linked monograph pages so the two never disagree: pain after craniotomy and spine surgery; sedation and analgesia in the neuro ICU; intubation in brain injury and reversal of neuromuscular block; local anaesthetic doses and toxicity (LAST); opioid overdose and naloxone; blood pressure targets and vasopressors (TBI, spinal cord injury, ICH, SAH); potassium, magnesium and phosphate replacement; diabetes insipidus and SIADH after pituitary surgery; steroid cover and adrenal crisis; first antibiotics for meningitis and ventriculitis; acute migraine; neuropathic pain and spasticity; delirium and agitation; VTE prophylaxis and restarting anticoagulation. Points resting on general teaching carry a Verify note.
+
+### Changed
+- **Calmer design on every page except Home:** each score, guide, drug, protocol and consent page opens with a plain header and a row of tabs (for example Overview, Scoring, Results, More on a guide; Overview, Dosing, Safety, More on a drug), so one part shows at a time instead of a long stack of coloured sections. Sections are flat white blocks with thin rules; icons, numbered badges and tinted panels are gone from lists and guides. A tab remembers its place when you go back, and starts on the first tab when you open a page afresh.
+- **Drug monographs are listed by family** (antiseizure, opioids, antimicrobials and so on), each family on its own page, in place of one long filtered list.
+- **Consent pages** split into Explain, Risks, Checklist and Paper tabs; related procedures moved into the Explain tab.
+
 ## [0.27.0] - 2026-12-17
 ### Added
 - **Check for updates** in Settings → About: reads the latest release number from the app's public GitHub release page and, when a newer version exists, shows its version and date with buttons to download the APK or read what is new. This is the only time the app goes online, and only when the button is tapped; the app now holds Android's INTERNET permission for it. Nothing about the user or patients is sent.

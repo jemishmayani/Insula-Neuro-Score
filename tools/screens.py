@@ -8,7 +8,7 @@ PORT = 8811; U = f"http://localhost:{PORT}/index.html"
 PAGES = [("calculate", "#/calculate"), ("calc-group", "#/calculate/c/stroke"), ("calc-gcs", "#/calculate/s/gcs"), ("calc-nihss", "#/calculate/s/nihss"),
          ("calc-ich", "#/calculate/s/ich"), ("guide", "#/guide"), ("guide-gcs", "#/guide/s/gcs"), ("guide-hunthess", "#/guide/s/hunthess"),
          ("drugs", "#/drugs"), ("drugs-protocols", "#/drugs/protocols"), ("drugs-monographs", "#/drugs/monographs"),
-         ("drug-mannitol", "#/drugs/d/mannitol"), ("drug-ceftriaxone", "#/drugs/d/ceftriaxone"), ("protocol-status", "#/drugs/t/status"),
+         ("drug-mannitol", "#/drugs/d/mannitol"), ("drug-ceftriaxone", "#/drugs/d/ceftriaxone"), ("protocol-status", "#/drugs/t/status"), ("protocol-bp", "#/drugs/t/bp-targets"), ("protocol-disiadh", "#/drugs/t/di-siadh"), ("family-opioid", "#/drugs/f/opioid"),
          ("tool-steroid", "#/drugs/c/steroid"), ("consent", "#/consent"), ("consent-group", "#/consent/c/trauma"), ("consent-evd", "#/consent/p/evd"),
          ("settings", "#/settings"), ("settings-about", "#/settings/about"), ("recents", "#/recents"), ("notes", "#/notes"), ("home", "#/home")]
 
