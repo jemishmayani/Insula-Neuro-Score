@@ -1341,3 +1341,5 @@ details.acc { scroll-margin-top: calc(var(--appbar-height) + var(--space-4)); }
 .cs-page .acc-body .collapsible + .collapsible { margin-top: var(--space-3); }
 .cs-page .acc-body .sub-h:first-child { margin-top: 0; }
 .cs-page .cs-stack { display: block; }
+.guide-body table.g-facts th { width: auto; white-space: nowrap; }
+.cs-page .cs-notes-sec, .cs-page .cs-related-sec { margin-top: var(--space-5); }
