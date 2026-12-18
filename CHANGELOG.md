@@ -4,6 +4,8 @@ All notable changes to Insula Neuro Score. Versions follow the Android `versionN
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
 ## [Unreleased]
+
+## [0.30.0] - 2026-12-18
 ### Added
 - **A full page for every drug (252):** a short summary, then folding sections in the order of a printed drug reference: adult dosing by indication and route, children's dosing, kidney and liver, pregnancy and breastfeeding, how it works, side effects (common and serious), interactions, contraindications and warnings (with any boxed warning), how to give it, monitoring, all uses, related pages, points to verify and sources. Adult dosing starts open, and Expand all opens the rest. Page text loads when the drug is opened (content/drug-pages/). Written from cited labels and guidelines in the app's own words, pending pharmacist review.
 - **Most asked in vivas:** each Exam & viva specialty now opens on ranked lists of the protocols, medicines and scores examiners ask about most, each opening the app's own page. The order is an editorial reading of the curricula, question banks and textbooks, pending review by the specialty editors.
