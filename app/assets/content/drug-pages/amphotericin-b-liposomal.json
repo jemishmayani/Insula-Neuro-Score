@@ -1,0 +1,136 @@
+{
+ "summary": "Lipid formulation of amphotericin B for cryptococcal meningitis, mucormycosis including rhino-orbito-cerebral disease, CNS candidiasis and other invasive fungal infection. Not interchangeable mg for mg with conventional amphotericin.",
+ "adult": [
+  {
+   "for": "Cryptococcal meningitis in HIV (WHO preferred induction)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "10 mg/kg as a single dose on day 1",
+      "Plus flucytosine 25 mg/kg orally 6-hourly and fluconazole 1200 mg daily for 14 days",
+      "Alternative: 3 to 4 mg/kg daily with flucytosine for 2 weeks (US label 6 mg/kg daily)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Mucormycosis, including rhino-orbito-cerebral",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "5 mg/kg daily; 10 mg/kg daily with CNS involvement",
+      "With urgent surgical debridement"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "CNS candidiasis (meningitis, ventriculitis, shunt infection)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "5 mg/kg daily, with or without flucytosine 25 mg/kg 6-hourly",
+      "Remove infected drains and shunts where possible"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Other invasive fungal infection and febrile neutropenia",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Systemic Aspergillus, Candida, Cryptococcus: 3 to 5 mg/kg daily",
+      "Empirical in febrile neutropenia: 3 mg/kg daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "All indications (1 month and older)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Same mg/kg doses as adults",
+      "CNS infection: 3 to 5 mg/kg daily (IDSA 2017)",
+      "Cryptococcal meningitis: WHO single 10 mg/kg regimen also covers children"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established under 1 month of age.",
+ "renal": [
+  "No set adjustment; used in kidney impairment with close monitoring",
+  "Less nephrotoxic than conventional amphotericin"
+ ],
+ "hepatic": [
+  "No set adjustment"
+ ],
+ "pregnancy": [
+  "No adequate human studies; amphotericin is the preferred antifungal for serious infection in pregnancy"
+ ],
+ "lactation": [
+  "Unknown whether it enters milk; the label advises stopping breastfeeding or the drug"
+ ],
+ "moa": "Binds ergosterol in the fungal cell membrane, forming pores that leak ions so the cell dies. The liposome carries it to infected tissue with less kidney exposure.",
+ "adverse": {
+  "common": [
+   "Infusion reactions: fever, chills, rigors, flushing, back or chest pain",
+   "Electrolytes: hypokalaemia, hypomagnesaemia",
+   "Gastrointestinal: nausea, vomiting",
+   "Laboratory: raised creatinine and liver enzymes"
+  ],
+  "serious": [
+   "Anaphylaxis (rare)",
+   "Acute kidney injury",
+   "Severe hypokalaemia with arrhythmia",
+   "Anaemia"
+  ]
+ },
+ "interactions": [
+  "Nephrotoxic drugs (aminoglycosides, colistin, vancomycin, ciclosporin, contrast): more kidney injury",
+  "Corticosteroids: more hypokalaemia",
+  "Digoxin and neuromuscular blockers: effects increased by hypokalaemia",
+  "Flucytosine: more flucytosine toxicity"
+ ],
+ "contra": [
+  "Hypersensitivity to amphotericin B or components, unless benefit clearly outweighs risk"
+ ],
+ "cautions": [
+  "Never substitute conventional amphotericin at liposomal doses: fatal cardiac arrest",
+  "Mucormycosis is common in India: start a full dose and surgery early",
+  "Prehydrate with 500 to 1000 mL sodium chloride 0.9%"
+ ],
+ "boxed": [],
+ "admin": [
+  "Reconstitute with sterile water only; dilute in glucose 5% to 1 to 2 mg/mL (0.2 to 0.5 mg/mL in small children)",
+  "Flush lines with glucose 5%; do not mix with saline",
+  "Infuse over 2 hours, shortening to 1 hour if tolerated; in-line filter at least 1 micron"
+ ],
+ "monitor": [
+  "Creatinine, potassium and magnesium daily during induction",
+  "Blood count",
+  "Fluid balance",
+  "Infusion reactions with early doses"
+ ],
+ "refs": [
+  "nm_ambisome",
+  "nm_who_crypto",
+  "nm_hiv_oi",
+  "nm_cornely",
+  "nm_idsa_cand",
+  "ab_idsa2017",
+  "ismp_lasa"
+ ],
+ "check": [
+  "That the WHO single 10 mg/kg regimen applies to children rests on the WHO guideline text, not seen in full here"
+ ]
+}

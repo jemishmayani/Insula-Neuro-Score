@@ -1,0 +1,138 @@
+{
+ "summary": "Antimuscarinic used for vagal bradycardia during neurosurgery, to dry secretions, and in large titrated doses for organophosphorus and carbamate poisoning, a leading poisoning in India.",
+ "adult": [
+  {
+   "for": "Organophosphorus or carbamate poisoning",
+   "routes": [
+    {
+     "route": "IV bolus, doubling",
+     "lines": [
+      "Start 1 to 2 mg, then double the dose every 5 minutes until atropinised",
+      "Targets: clear chest, heart rate above 80, systolic BP above 80 mmHg, dry axillae, pupils no longer pinpoint",
+      "Then infuse 10 to 20% of the total loading dose per hour and titrate"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Symptomatic bradycardia",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 mg every 3 to 5 minutes, maximum 3 mg (AHA)",
+      "Coronary disease: limit total to 0.03 to 0.04 mg/kg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Vagal bradycardia in surgery, antisialagogue",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.3 to 0.6 mg, repeated as needed; label range 0.5 to 1 mg"
+     ]
+    },
+    {
+     "route": "IM or SC",
+     "lines": [
+      "0.3 to 0.6 mg, 30 to 60 minutes before anaesthesia"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Bradycardia or antisialagogue",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.01 to 0.03 mg/kg (label); paediatric dosing is not well studied",
+      "Paediatric overdose of 10 mg or less can be fatal"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Organophosphorus poisoning",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.02 to 0.05 mg/kg, repeated or doubled every 5 minutes to the same targets"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; up to half is excreted unchanged",
+  "Not removed by dialysis"
+ ],
+ "hepatic": [
+  "No dose change; largely broken down in the liver"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; never withhold in poisoning or symptomatic bradycardia"
+ ],
+ "lactation": [
+  "Traces enter milk; the label suggests pumping and discarding for 24 hours after a dose if practical"
+ ],
+ "moa": "Competitively blocks acetylcholine at muscarinic receptors in the heart, glands, gut and bronchi. It does not act at the neuromuscular junction, so it does not reverse weakness in poisoning. As a tertiary amine it enters the brain.",
+ "adverse": {
+  "common": [
+   "Anticholinergic: dry mouth, blurred vision, photophobia, flushing",
+   "Cardiovascular: tachycardia",
+   "Urinary retention and constipation, especially in older people",
+   "Reduced sweating and heat intolerance"
+  ],
+  "serious": [
+   "Atropine toxicity in poisoning: agitated delirium, hyperthermia, ileus; pause and restart at a lower rate",
+   "Myocardial ischaemia in coronary disease",
+   "Acute angle-closure glaucoma"
+  ]
+ },
+ "interactions": [
+  "Other antimuscarinics (tricyclics, antihistamines, phenothiazines, ipratropium): additive effects",
+  "Pralidoxime: atropinisation may appear sooner",
+  "Mexiletine: absorption slowed"
+ ],
+ "contra": [
+  "None in life-threatening use (label)"
+ ],
+ "cautions": [
+  "Angle-closure glaucoma",
+  "Prostatic enlargement or urinary retention",
+  "Pyloric obstruction or ileus",
+  "Chronic lung disease: thick secretions",
+  "Fever: impairs heat loss"
+ ],
+ "boxed": [],
+ "admin": [
+  "Indian ampoules are usually 0.6 mg/mL; large poisoning doses need many ampoules ready",
+  "Give fast IV push; slow small doses may briefly slow the heart",
+  "Record timing, as dilated pupils confuse neurological examination and brainstem assessment"
+ ],
+ "monitor": [
+  "Heart rate, BP, chest secretions, pupils, axillary sweat and temperature every 5 to 15 minutes while titrating",
+  "Bowel sounds and bladder",
+  "Mental state for toxicity",
+  "Neck flexion power for the intermediate syndrome"
+ ],
+ "refs": [
+  "r3a_atropine",
+  "p3_eddleston2008",
+  "va_aha_als2025",
+  "r3a_protopam"
+ ],
+ "check": [
+  "The doubling regimen and its targets are from the Eddleston review, not a label; confirm the exact starting dose",
+  "Paediatric poisoning dose (0.02 to 0.05 mg/kg) rests on secondary sources",
+  "The 0.3 to 0.6 mg perioperative dose is common practice; the label states 0.5 to 1 mg"
+ ]
+}

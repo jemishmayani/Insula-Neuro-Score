@@ -1,0 +1,97 @@
+{
+ "summary": "Newer oral antiseizure medicine for drug-resistant focal seizures in adults, used as add-on therapy. Highly effective but needs a slow two-weekly titration because DRESS occurred with fast schedules.",
+ "adult": [
+  {
+   "for": "Focal-onset seizures, add-on (adults)",
+   "routes": [
+    {
+     "route": "Oral, once daily",
+     "lines": [
+      "12.5 mg daily for weeks 1 and 2",
+      "25 mg for weeks 3 and 4, then 50 mg for weeks 5 and 6",
+      "100 mg for weeks 7 and 8, 150 mg for weeks 9 and 10",
+      "Target 200 mg once daily from week 11",
+      "If needed, raise by 50 mg every 2 weeks to a maximum of 400 mg daily"
+     ]
+    },
+    {
+     "route": "Crushed tablet or nasogastric tube",
+     "lines": [
+      "Tablets can be crushed, mixed with about 25 mL water and swallowed or given down an NG tube (US label)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not licensed under 18 years; safety and efficacy in children are not established.",
+ "renal": [
+  "Mild to severe impairment: use with caution and consider a lower dose",
+  "UK SmPC suggests a maximum of 300 mg daily in kidney impairment",
+  "End-stage kidney disease on dialysis: not recommended"
+ ],
+ "hepatic": [
+  "Mild or moderate impairment (Child-Pugh A or B): maximum 200 mg daily; consider lower",
+  "Severe impairment: not recommended"
+ ],
+ "pregnancy": [
+  "Animal data suggest possible fetal harm; no adequate human data",
+  "Not recommended in women who could become pregnant unless using effective contraception",
+  "Enrol exposed pregnancies in an antiseizure drug pregnancy registry"
+ ],
+ "lactation": [
+  "No human milk data; passes into milk in animals",
+  "Weigh the benefit of breastfeeding against the need for treatment; watch the infant for sleepiness"
+ ],
+ "moa": "Reduces the persistent (late) sodium current that sustains repetitive firing, and acts as a positive allosteric modulator of GABA-A receptors at a site distinct from benzodiazepines.",
+ "adverse": {
+  "common": [
+   "Neurological: somnolence and fatigue (dose related), dizziness, headache, gait disturbance",
+   "Visual: diplopia, blurred vision",
+   "Gastrointestinal: nausea, constipation"
+  ],
+  "serious": [
+   "DRESS or multi-organ hypersensitivity, mainly with fast titration",
+   "Dose-related QT shortening",
+   "Suicidal thoughts or behaviour",
+   "Raised liver enzymes"
+  ]
+ },
+ "interactions": [
+  "Phenytoin: levels rise; lower phenytoin gradually by up to 50% during titration",
+  "Phenobarbital and clobazam: levels rise; consider dose reduction",
+  "Lamotrigine and carbamazepine: levels fall; increase dose if needed",
+  "Hormonal contraceptives: may fail; add non-hormonal contraception",
+  "CYP3A4 and CYP2B6 substrates fall; CYP2C19 substrates rise",
+  "Alcohol and other CNS depressants: additive sedation",
+  "Other QT-shortening drugs: use with caution"
+ ],
+ "contra": [
+  "Familial short QT syndrome",
+  "Hypersensitivity to cenobamate or excipients"
+ ],
+ "cautions": [
+  "Never speed up the titration",
+  "Advise against driving until the effect is known",
+  "Stop at once if rash with fever, lymph node swelling or organ involvement appears"
+ ],
+ "boxed": [],
+ "admin": [
+  "Take once daily at the same time, with or without food",
+  "Taper over at least 2 weeks when stopping"
+ ],
+ "monitor": [
+  "Rash, fever and liver tests during titration",
+  "ECG if other QT-shortening drugs are used",
+  "Levels of phenytoin, phenobarbital and clobazam when starting",
+  "Mood and suicidality"
+ ],
+ "refs": [
+  "r3n_ontozry",
+  "d02_xcopri"
+ ],
+ "check": [
+  "UK 300 mg daily ceiling in kidney impairment: confirm in current Ontozry SmPC",
+  "Availability in India: confirm whether cenobamate is approved by CDSCO"
+ ]
+}

@@ -4,6 +4,17 @@ All notable changes to Insula Neuro Score. Versions follow the Android `versionN
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
 ## [Unreleased]
+### Added
+- **A full page for every drug (252):** a short summary, then folding sections in the order of a printed drug reference: adult dosing by indication and route, children's dosing, kidney and liver, pregnancy and breastfeeding, how it works, side effects (common and serious), interactions, contraindications and warnings (with any boxed warning), how to give it, monitoring, all uses, related pages, points to verify and sources. Adult dosing starts open, and Expand all opens the rest. Page text loads when the drug is opened (content/drug-pages/). Written from cited labels and guidelines in the app's own words, pending pharmacist review.
+- **Most asked in vivas:** each Exam & viva specialty now opens on ranked lists of the protocols, medicines and scores examiners ask about most, each opening the app's own page. The order is an editorial reading of the curricula, question banks and textbooks, pending review by the specialty editors.
+- **30 new protocols (70 in all)** for viva-favourite subjects, among them ICH, myasthenic crisis, GBS, refractory status, aneurysmal SAH, the first hour of TBI, brain stem death certification (India), tetanus, pituitary apoplexy, EVD and shunt care, cord compression and cauda equina, chronic subdural haematoma, and neuro anaesthesia for craniotomy, aneurysm, posterior fossa, transsphenoidal, spine and neurointervention cases with neuromonitoring and TIVA.
+- **19 new drugs** asked in vivas: temozolomide, bevacizumab, methotrexate, 5-ALA, indocyanine green, adenosine, papaverine, tirofiban, sufentanil, eculizumab, tacrolimus, amifampridine, deflazacort, corticotropin, apomorphine, primidone, penicillamine, trientine and zinc.
+
+### Changed
+- **Calmer pages:** protocol pages and exam notes use the same folding sections in place of tabs, with key points open first.
+
+### Removed
+- **Viva questions and answers** from Exam & viva. The revision notes keep their key points, pitfalls, Verify notes, links and sources.
 
 ## [0.29.0] - 2026-12-18
 ### Added

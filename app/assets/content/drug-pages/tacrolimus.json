@@ -1,0 +1,103 @@
+{
+ "summary": "Calcineurin inhibitor used to prevent transplant rejection and, off-label outside Japan, as a steroid-sparing drug in myasthenia gravis. It is a classic cause of PRES and tremor.",
+ "adult": [
+  {
+   "for": "Myasthenia gravis (off-label outside Japan)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "About 3 mg once daily, or 0.1 mg/kg/day in two doses",
+      "Adjust to trough level and response"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Transplant rejection prophylaxis",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "Weight-based dose by organ type, adjusted to whole-blood trough levels"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Transplant rejection prophylaxis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Weight-based dose by organ, often higher per kg than adults, adjusted to trough level"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change for kinetics, but it is nephrotoxic: reduce or stop if creatinine rises"
+ ],
+ "hepatic": [
+  "Severe impairment raises levels: lower doses and closer trough monitoring"
+ ],
+ "pregnancy": [
+  "Used in transplant pregnancies when needed; risk of preterm birth and neonatal hyperkalaemia"
+ ],
+ "lactation": [
+  "Passes into milk in small amounts; many transplant units allow breastfeeding with infant monitoring"
+ ],
+ "moa": "Binds FKBP-12 inside T cells; the complex blocks calcineurin, so the transcription factor NFAT is not activated and interleukin-2 is not made, halting T-cell activation.",
+ "adverse": {
+  "common": [
+   "Tremor and headache",
+   "Hypertension",
+   "Hyperglycaemia",
+   "Diarrhoea",
+   "Hyperkalaemia and hypomagnesaemia"
+  ],
+  "serious": [
+   "Nephrotoxicity",
+   "Posterior reversible encephalopathy syndrome and seizures",
+   "Serious infections and lymphoma",
+   "QT prolongation"
+  ]
+ },
+ "interactions": [
+  "Azoles, macrolides, diltiazem and grapefruit raise levels",
+  "Rifampicin, carbamazepine, phenytoin and phenobarbital lower levels",
+  "Nephrotoxic drugs and potassium-sparing diuretics"
+ ],
+ "contra": [
+  "Hypersensitivity to tacrolimus; IV product with castor oil derivative sensitivity"
+ ],
+ "cautions": [
+  "Long QT",
+  "Diabetes",
+  "Existing kidney disease"
+ ],
+ "boxed": [
+  "Malignancies and serious infections; prescribe only with experience in immunosuppression"
+ ],
+ "admin": [
+  "Take at the same times each day, consistently with or without food",
+  "Do not substitute brands or formulations without monitoring"
+ ],
+ "monitor": [
+  "Trough levels",
+  "Creatinine, potassium, magnesium, glucose",
+  "Blood pressure"
+ ],
+ "refs": [
+  "r4_prograf",
+  "mg_consensus",
+  "d11_lactmed"
+ ],
+ "check": [
+  "The myasthenia gravis dose is from Japanese practice and published series, not a US label"
+ ]
+}

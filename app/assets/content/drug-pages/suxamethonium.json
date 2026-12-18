@@ -1,0 +1,135 @@
+{
+ "summary": "Depolarising neuromuscular blocker with the fastest onset and shortest action, used for emergency rapid sequence intubation. It can cause fatal hyperkalaemia in denervation, prolonged immobility and myopathy, and it triggers malignant hyperthermia.",
+ "adult": [
+  {
+   "for": "Rapid sequence intubation",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "1 mg/kg (UK label); 1.5 mg/kg gives no better conditions than 1 mg/kg (meta-analysis)",
+      "US label: average 0.6 mg/kg, range 0.3 to 1.1 mg/kg",
+      "Onset 30 to 60 seconds; recovery in about 4 to 6 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "No IV access",
+   "routes": [
+    {
+     "route": "IM",
+     "lines": [
+      "Up to 3 to 4 mg/kg, maximum 150 mg total; onset about 2 to 3 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Prolonged procedures (rarely used)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Dilute to 1 mg/mL; average 2.5 to 4.3 mg/minute with nerve-stimulator monitoring",
+      "Risk of phase II block with large total doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Emergency intubation only (laryngospasm, difficult airway, full stomach)",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "Infants and small children: 2 mg/kg",
+      "Older children and adolescents: 1 mg/kg",
+      "Bradycardia is more frequent than in adults: have atropine ready"
+     ]
+    },
+    {
+     "route": "IM",
+     "lines": [
+      "Up to 3 to 4 mg/kg, maximum 150 mg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change, but avoid when potassium is already raised"
+ ],
+ "hepatic": [
+  "Severe liver disease lowers plasma cholinesterase, so the block may last longer"
+ ],
+ "pregnancy": [
+  "Commonly used for caesarean section",
+  "Plasma cholinesterase falls by about 24% in pregnancy and after delivery, which can prolong apnoea"
+ ],
+ "lactation": [
+  "No data; it is hydrolysed in seconds, so infant exposure is unlikely"
+ ],
+ "moa": "Acts like acetylcholine at the motor end plate, causing persistent depolarisation: fasciculations, then flaccid paralysis. Plasma cholinesterase breaks it down within minutes; anticholinesterases do not reverse it.",
+ "adverse": {
+  "common": [
+   "Musculoskeletal: fasciculations and postoperative myalgia",
+   "Eye: rise in intraocular pressure",
+   "Cardiovascular: bradycardia, especially in children and after a second dose",
+   "Metabolic: potassium rises by about 0.5 mmol/L"
+  ],
+  "serious": [
+   "Metabolic: life-threatening hyperkalaemia and cardiac arrest after denervation, upper motor neurone injury, burns, trauma or immobility",
+   "Malignant hyperthermia",
+   "Prolonged apnoea with atypical or low plasma cholinesterase",
+   "Immune: anaphylaxis",
+   "Muscle: rhabdomyolysis in undiagnosed myopathy",
+   "Possible transient rise in intracranial pressure"
+  ]
+ },
+ "interactions": [
+  "Neostigmine and other anticholinesterases: prolong phase I block; never use them to reverse it",
+  "Magnesium, lithium, lidocaine, quinidine, beta blockers, some antibiotics and volatile anaesthetics: enhance the block",
+  "Drugs that lower plasma cholinesterase (oral contraceptives, glucocorticoids, some MAO inhibitors): prolong the effect",
+  "Digoxin: arrhythmia with the potassium rise"
+ ],
+ "contra": [
+  "Personal or family history of malignant hyperthermia",
+  "After the acute phase of major burns, multiple trauma, extensive denervation or upper motor neurone injury (spinal cord injury, stroke with weakness, Guillain-Barre syndrome, prolonged immobility)",
+  "Skeletal muscle myopathies such as Duchenne muscular dystrophy",
+  "Hyperkalaemia",
+  "Known low or atypical plasma cholinesterase",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Hyperkalaemia risk rises over days after injury and peaks about 7 to 10 days later",
+  "Raised ICP: weigh a possible small transient rise against securing the airway quickly",
+  "Myasthenia gravis: resistance, then risk of phase II block",
+  "Open eye injury"
+ ],
+ "boxed": [
+  "Hyperkalaemic rhabdomyolysis, ventricular arrhythmia, cardiac arrest and death in apparently healthy children, often with undiagnosed muscular dystrophy; reserve use in children for emergency airway control"
+ ],
+ "admin": [
+  "Give as an undiluted IV bolus; dilute only for infusion (1 to 2 mg/mL in 0.9% sodium chloride or 5% glucose)",
+  "Store refrigerated as the product label states",
+  "Dantrolene must be immediately available wherever it is used",
+  "Store segregated with a paralysing agent warning label"
+ ],
+ "monitor": [
+  "ECG and heart rate",
+  "Potassium before use in at-risk neuro patients",
+  "End-tidal carbon dioxide and temperature for malignant hyperthermia",
+  "Nerve stimulator with repeat doses or infusion"
+ ],
+ "refs": [
+  "nmb_sux_us",
+  "nmb_sux_uk",
+  "nmb_putzu",
+  "nmb_ismp_tmsbp",
+  "ismp_high"
+ ]
+}

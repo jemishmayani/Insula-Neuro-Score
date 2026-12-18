@@ -1,0 +1,128 @@
+{
+ "summary": "Second-generation cephalosporin used for surgical prophylaxis and for respiratory, skin and urinary infections. Widely used for neurosurgical prophylaxis in Indian units where cefazolin is unavailable; not a first-choice drug for meningitis.",
+ "adult": [
+  {
+   "for": "Surgical prophylaxis (including neurosurgery by local policy)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1.5 g IV 30 to 60 minutes before incision",
+      "Redose every 4 hours during long surgery",
+      "Stop within 24 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Bacterial meningitis (not first choice)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Up to 3 g every 8 hours (label maximum)",
+      "Ceftriaxone is preferred: slower CSF sterilisation reported with cefuroxime"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Other infection (pneumonia, skin, urinary, bone)",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "750 mg to 1.5 g every 8 hours",
+      "Life-threatening infection: 1.5 g every 6 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Surgical prophylaxis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 mg/kg single dose (maximum 1.5 g)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Infection (over 3 months)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 to 100 mg/kg a day in divided doses every 6 to 8 hours",
+      "Bone and joint: 150 mg/kg a day every 8 hours",
+      "Meningitis (label, not preferred): 200 to 240 mg/kg a day every 6 to 8 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established under 3 months of age.",
+ "renal": [
+  "CrCl above 20 mL/min: usual dose",
+  "CrCl 10 to 20 mL/min: 750 mg every 12 hours",
+  "CrCl under 10 mL/min: 750 mg every 24 hours",
+  "Haemodialysis: extra dose after each session"
+ ],
+ "hepatic": [
+  "No dose change needed"
+ ],
+ "pregnancy": [
+  "No fetal harm in animals or wide clinical use; use when needed"
+ ],
+ "lactation": [
+  "Passes into milk in small amounts; generally compatible"
+ ],
+ "moa": "Cell-wall synthesis inhibitor binding penicillin-binding proteins. Covers MSSA, streptococci, Haemophilus and some Enterobacterales; not Pseudomonas, anaerobes, enterococci or MRSA.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: diarrhoea, nausea",
+   "Skin: rash",
+   "Laboratory: eosinophilia, transient raised liver enzymes",
+   "Local: phlebitis"
+  ],
+  "serious": [
+   "Anaphylaxis",
+   "Clostridioides difficile infection",
+   "Hearing loss reported in children treated for meningitis",
+   "Seizures with high doses in kidney failure"
+  ]
+ },
+ "interactions": [
+  "Probenecid: raises levels",
+  "Loop diuretics and aminoglycosides: watch kidney function at high doses",
+  "Do not mix in the same bag as aminoglycosides"
+ ],
+ "contra": [
+  "Allergy to cephalosporins"
+ ],
+ "cautions": [
+  "Severe immediate penicillin allergy",
+  "Kidney impairment: adjust dose"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV injection over 3 to 5 minutes, or infusion",
+  "Reconstituted solution: 24 hours at room temperature"
+ ],
+ "monitor": [
+  "Allergy history before the first dose",
+  "Kidney function for dosing"
+ ],
+ "refs": [
+  "ab_cefuroxime_pi",
+  "bratzler",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Neurosurgical use in Indian units is local practice, not a guideline recommendation"
+ ]
+}

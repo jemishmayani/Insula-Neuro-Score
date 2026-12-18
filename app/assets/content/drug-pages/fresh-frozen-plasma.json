@@ -1,0 +1,110 @@
+{
+ "summary": "Plasma frozen soon after donation, containing all clotting factors. Used for bleeding with multiple factor deficiency, such as massive haemorrhage, DIC or liver disease, when no specific concentrate is available.",
+ "adult": [
+  {
+   "for": "Bleeding with clotting factor deficiency, massive haemorrhage, DIC",
+   "routes": [
+    {
+     "route": "IV transfusion",
+     "lines": [
+      "10 to 15 mL/kg (about 3 to 4 units in an adult)",
+      "Reassess bleeding and repeat clotting tests after each dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Warfarin-associated ICH when PCC is unavailable or contraindicated",
+   "routes": [
+    {
+     "route": "IV transfusion",
+     "lines": [
+      "10 to 15 mL/kg with vitamin K 10 mg IV",
+      "Large volumes are slow and correct the INR less fully than PCC"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Bleeding or procedure with clotting factor deficiency",
+   "routes": [
+    {
+     "route": "IV transfusion",
+     "lines": [
+      "10 to 15 mL/kg",
+      "Expected to raise factor activity by about 20% in an infant",
+      "Smaller divided units exist for neonates"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change",
+  "Watch for volume overload (TACO) in kidney failure"
+ ],
+ "hepatic": [
+  "Do not give to correct an abnormal INR in a non-bleeding patient before a procedure",
+  "INR overstates bleeding risk in liver disease"
+ ],
+ "pregnancy": [
+  "Used in obstetric haemorrhage and DIC; no specific restriction"
+ ],
+ "lactation": [
+  "No restriction"
+ ],
+ "moa": "Replaces all soluble clotting factors, including factors V and VIII, fibrinogen and natural anticoagulants. A dose of 10 to 15 mL/kg aims for at least 30% of normal factor levels.",
+ "adverse": {
+  "common": [
+   "Allergic reactions: urticaria, itching",
+   "Febrile non-haemolytic reactions"
+  ],
+  "serious": [
+   "Transfusion-associated circulatory overload (TACO)",
+   "Transfusion-related acute lung injury (TRALI)",
+   "Anaphylaxis, especially with IgA deficiency",
+   "Transfusion-transmitted infection (rare)"
+  ]
+ },
+ "interactions": [
+  "Calcium-containing fluids such as Ringer's lactate: may clot citrated plasma in the line",
+  "Citrate in large volumes: low ionised calcium in massive transfusion",
+  "Does not reverse direct oral anticoagulants"
+ ],
+ "contra": [
+  "Volume replacement alone",
+  "Correcting abnormal tests in patients who are not bleeding and not having a procedure",
+  "Warfarin reversal when PCC is available",
+  "Reversal of direct oral anticoagulants"
+ ],
+ "cautions": [
+  "Heart failure or kidney failure: volume overload",
+  "IgA deficiency with anti-IgA antibodies",
+  "Thawing takes 20 to 30 minutes; ask early in massive haemorrhage"
+ ],
+ "boxed": [],
+ "admin": [
+  "Must be ABO compatible; Rh D need not match",
+  "Thaw at 37 degrees; give soon after, or keep refrigerated up to 5 days",
+  "Use a standard blood giving set with filter; only 0.9% saline in the line",
+  "Usual rate about 10 to 20 mL/kg/h if not bleeding briskly"
+ ],
+ "monitor": [
+  "PT, INR, aPTT and fibrinogen after each dose",
+  "Temperature, pulse, blood pressure and breathing at start, 15 minutes and end",
+  "Oxygen saturation and fluid balance for TACO or TRALI"
+ ],
+ "refs": [
+  "r3a_nice_ng24",
+  "r3a_cbs_guide",
+  "d04_cbs_peds",
+  "frontera2016"
+ ],
+ "check": [
+  "Indian FFP units are often about 200 to 250 mL; confirm local unit volume",
+  "Infusion rate is general transfusion teaching, not from the cited guidelines"
+ ]
+}

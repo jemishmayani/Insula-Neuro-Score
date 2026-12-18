@@ -1,0 +1,121 @@
+{
+ "summary": "Dopamine D2 antagonist antiemetic and prokinetic. Given IV for acute migraine in the emergency department and for postoperative nausea; restricted to short courses because of extrapyramidal effects.",
+ "adult": [
+  {
+   "for": "Acute migraine in the emergency department",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "10 mg by slow injection over at least 3 minutes, or infused over 15 to 20 minutes",
+      "20 or 40 mg gave no extra benefit in a dose-finding trial"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Nausea and vomiting, including postoperative",
+   "routes": [
+    {
+     "route": "IV, IM or oral",
+     "lines": [
+      "10 mg up to three times daily, at least 6 hours apart",
+      "Maximum 30 mg or 0.5 mg/kg in 24 hours, for up to 5 days",
+      "Postoperative: 10 mg single dose (UK)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Second line: delayed chemotherapy nausea or established postoperative nausea, 1 to 18 years",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.1 to 0.15 mg/kg up to three times daily; maximum 0.5 mg/kg in 24 hours",
+      "10 to 14 kg: 1 mg; 15 to 19 kg: 2 mg; 20 to 29 kg: 2.5 mg",
+      "30 to 60 kg: 5 mg; over 60 kg: 10 mg",
+      "Maximum 48 hours for postoperative and 5 days for chemotherapy nausea"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "CrCl 15 to 60 mL/min: halve the dose",
+  "CrCl 15 mL/min or less: reduce the daily dose by 75%"
+ ],
+ "hepatic": [
+  "Severe impairment: halve the dose"
+ ],
+ "pregnancy": [
+  "Large data set shows no malformation risk; can be used if needed",
+  "Avoid near term: neonatal extrapyramidal effects"
+ ],
+ "lactation": [
+  "Low levels in milk; not recommended in the UK SmPC"
+ ],
+ "moa": "Blocks D2 receptors in the chemoreceptor trigger zone and gut, and at higher doses 5-HT3 receptors. It also enhances acetylcholine release in the upper gut, speeding gastric emptying.",
+ "adverse": {
+  "common": [
+   "Nervous system: drowsiness, restlessness",
+   "Extrapyramidal: akathisia, more with fast IV injection",
+   "Gut: diarrhoea",
+   "Cardiovascular: hypotension"
+  ],
+  "serious": [
+   "Acute dystonia, oculogyric crisis, mainly in young adults and children",
+   "Tardive dyskinesia, possibly irreversible, with longer use",
+   "Neuroleptic malignant syndrome",
+   "Bradycardia, heart block, QT prolongation and cardiac arrest after IV use",
+   "Methaemoglobinaemia"
+  ]
+ },
+ "interactions": [
+  "Levodopa and dopamine agonists: mutual antagonism; contraindicated",
+  "Antipsychotics, including prochlorperazine: additive extrapyramidal effects and NMS",
+  "Suxamethonium and mivacurium: block may be prolonged",
+  "SSRIs: serotonin syndrome reported",
+  "Alcohol and CNS depressants: additive sedation",
+  "QT-prolonging drugs: arrhythmia risk"
+ ],
+ "contra": [
+  "Gut haemorrhage, obstruction or perforation",
+  "Phaeochromocytoma",
+  "History of tardive dyskinesia or dystonia from neuroleptics",
+  "Epilepsy",
+  "Parkinson's disease, or levodopa or dopamine agonists",
+  "Previous metoclopramide methaemoglobinaemia or NADH cytochrome b5 reductase deficiency",
+  "Children under 1 year"
+ ],
+ "cautions": [
+  "Conduction disease, electrolyte disturbance or bradycardia",
+  "Older adults: tardive dyskinesia risk",
+  "Kidney or severe liver impairment: reduce dose"
+ ],
+ "boxed": [
+  "Tardive dyskinesia, which may be irreversible; avoid use beyond 12 weeks (US label)"
+ ],
+ "admin": [
+  "IV over at least 3 minutes; fast injection causes anxiety and restlessness",
+  "Treat acute dystonia with an anticholinergic such as procyclidine or benzatropine, or diphenhydramine",
+  "India: 10 mg tablets and 10 mg/2 mL injection widely used"
+ ],
+ "monitor": [
+  "Akathisia and dystonia during and after the dose",
+  "Heart rate and blood pressure with IV use",
+  "Total daily dose and duration"
+ ],
+ "refs": [
+  "mi_mcp_uk",
+  "mi_reglan_inj",
+  "mi_mhra_mcp",
+  "mi_friedman2011",
+  "mi_orr2016",
+  "mi_nice_cg150"
+ ],
+ "check": []
+}

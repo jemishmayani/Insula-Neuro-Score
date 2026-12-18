@@ -1,0 +1,124 @@
+{
+ "summary": "Short-acting ergot dopamine agonist used for hyperprolactinaemia (especially when pregnancy is planned), acromegaly and Parkinson's disease. Also used off-label for neuroleptic malignant syndrome.",
+ "adult": [
+  {
+   "for": "Hyperprolactinaemia",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "1.25 to 2.5 mg at bedtime with food",
+      "Increase by 2.5 mg every 2 to 7 days as tolerated",
+      "Usual 2.5 to 15 mg daily in divided doses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acromegaly",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "1.25 to 2.5 mg at bedtime for 3 days, then increase every 3 to 7 days",
+      "Usual 20 to 30 mg daily; maximum 100 mg daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Neuroleptic malignant syndrome (off-label)",
+   "routes": [
+    {
+     "route": "Oral or nasogastric",
+     "lines": [
+      "2.5 mg two or three times daily, increasing as needed, with stopping the causal drug and supportive care"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Prolactin-secreting adenoma, 11 to 15 years",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "1.25 to 2.5 mg daily, increased as tolerated",
+      "Usual range 2.5 to 10 mg daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Mainly liver-metabolised: use lower doses in liver impairment"
+ ],
+ "pregnancy": [
+  "Most pregnancy data of the dopamine agonists; usually stopped once pregnancy is confirmed",
+  "Restart if a macroprolactinoma enlarges symptomatically in pregnancy"
+ ],
+ "lactation": [
+  "Suppresses lactation; avoid if breastfeeding (not used for routine postpartum suppression)"
+ ],
+ "moa": "Stimulates D2 receptors, lowering prolactin and paradoxically lowering growth hormone in acromegaly. In NMS it restores dopamine tone in the hypothalamus and basal ganglia.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea, vomiting, constipation",
+   "Neurological: headache, dizziness, drowsiness",
+   "Cardiovascular: postural hypotension, especially with the first dose",
+   "Nasal congestion"
+  ],
+  "serious": [
+   "Hypertension, stroke, seizures and MI in the postpartum period",
+   "Psychosis, hallucinations and confusion",
+   "Pleuropulmonary and retroperitoneal fibrosis with long use",
+   "Impulse control disorders",
+   "CSF rhinorrhoea with large tumours"
+  ]
+ },
+ "interactions": [
+  "Antipsychotics and metoclopramide: reduce effect",
+  "Macrolides and CYP3A4 inhibitors: raise levels",
+  "Other ergot alkaloids and triptans: vasospasm",
+  "Alcohol: poorer tolerance"
+ ],
+ "contra": [
+  "Uncontrolled hypertension",
+  "Hypersensitivity to ergot alkaloids",
+  "Hypertensive disorders of pregnancy and postpartum period",
+  "Severe psychotic disorders"
+ ],
+ "cautions": [
+  "Cardiovascular disease, psychiatric history",
+  "Peptic ulcer",
+  "Visual field checks through pregnancy in macroadenoma"
+ ],
+ "boxed": [],
+ "admin": [
+  "Always with food; start at bedtime",
+  "Increase slowly to limit nausea and dizziness",
+  "Patients resistant or intolerant should usually switch to cabergoline"
+ ],
+ "monitor": [
+  "Prolactin or IGF-1 and GH after dose changes",
+  "Blood pressure, including postural",
+  "Visual fields and MRI in macroadenoma",
+  "Mental state"
+ ],
+ "refs": [
+  "ne_parlodel_pi",
+  "ne_melmed2011",
+  "ne_katznelson2014",
+  "pi"
+ ],
+ "check": [
+  "NMS dosing is off-label and based on case series and general teaching",
+  "Confirm the 11 to 15 year paediatric range against the current Parlodel label"
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "summary": "Phosphodiesterase III inhibitor with reversible antiplatelet and vasodilator effects. Licensed for intermittent claudication; used in East Asia for secondary stroke prevention with lower bleeding risk than aspirin.",
+ "adult": [
+  {
+   "for": "Intermittent claudication",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "100 mg twice daily, 30 minutes before breakfast and the evening meal",
+      "Review at 3 months; stop if walking has not improved",
+      "50 mg twice daily with strong CYP3A4 or CYP2C19 inhibitors"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Secondary prevention of non-cardioembolic ischaemic stroke (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "100 mg twice daily alone (CSPS 2), or added to aspirin or clopidogrel in high-risk patients (CSPS.com)",
+      "Trials were done in Japan; use outside East Asia is less established"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children are not established.",
+ "renal": [
+  "No change if creatinine clearance is above 25 mL/min",
+  "Contraindicated at 25 mL/min or below (UK)"
+ ],
+ "hepatic": [
+  "No change in mild impairment",
+  "Contraindicated in moderate or severe impairment (UK)"
+ ],
+ "pregnancy": [
+  "Contraindicated (UK); animal studies showed reproductive toxicity"
+ ],
+ "lactation": [
+  "Not recommended"
+ ],
+ "moa": "Inhibits phosphodiesterase III, raising cyclic AMP in platelets and vascular smooth muscle. This gives reversible platelet inhibition and arterial vasodilatation. Platelet function recovers within about 4 days of stopping.",
+ "adverse": {
+  "common": [
+   "CNS: headache (very common), dizziness",
+   "Gastrointestinal: diarrhoea and abnormal stools (very common), nausea, dyspepsia",
+   "Cardiovascular: palpitations, tachycardia, oedema",
+   "Bruising and rash"
+  ],
+  "serious": [
+   "Angina, arrhythmia and ventricular ectopy",
+   "Worsening heart failure",
+   "Bleeding, including retinal haemorrhage",
+   "Thrombocytopenia, agranulocytosis and aplastic anaemia (rare)"
+  ]
+ },
+ "interactions": [
+  "CYP3A4 inhibitors (erythromycin, clarithromycin, ketoconazole) and CYP2C19 inhibitors (omeprazole): halve the dose",
+  "Aspirin, clopidogrel, anticoagulants: more bleeding; avoid with two or more other antithrombotic drugs",
+  "Statins metabolised by CYP3A4: levels rise",
+  "Antihypertensives: added hypotension and reflex tachycardia",
+  "Smoking lowers its levels"
+ ],
+ "contra": [
+  "Heart failure of any severity",
+  "Creatinine clearance 25 mL/min or less; moderate or severe liver impairment",
+  "Pregnancy",
+  "Bleeding tendency, including haemorrhagic stroke within 6 months, active peptic ulcer or proliferative diabetic retinopathy",
+  "Ventricular tachycardia, fibrillation, QTc prolongation or severe tachyarrhythmia",
+  "Unstable angina, MI or coronary intervention within 6 months",
+  "Two or more additional antiplatelet or anticoagulant drugs"
+ ],
+ "cautions": [
+  "Atrial fibrillation or flutter and ectopy",
+  "Stable coronary disease: monitor closely",
+  "Dizziness may affect driving"
+ ],
+ "boxed": [
+  "Contraindicated in heart failure of any severity, because related PDE III inhibitors reduced survival in advanced heart failure."
+ ],
+ "admin": [
+  "Take on an empty stomach; food raises levels and side effects",
+  "Stop 5 days before elective surgery when antiplatelet cover is not needed (UK)"
+ ],
+ "monitor": [
+  "Blood count, especially in the first months",
+  "Heart rate, rhythm, angina and signs of heart failure",
+  "Bleeding"
+ ],
+ "refs": [
+  "d10_cilostazol_uk",
+  "r3a_pletal",
+  "d10_csps2",
+  "d10_cspscom"
+ ],
+ "check": [
+  "Stroke prevention doses come from Japanese trials; no Western licence or guideline endorses it as first line"
+ ]
+}

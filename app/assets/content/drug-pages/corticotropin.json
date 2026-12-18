@@ -1,0 +1,92 @@
+{
+ "summary": "ACTH preparation given by injection. Its main neuro use is infantile spasms; tetracosactide depot is the form used outside the US.",
+ "adult": [
+  {
+   "for": "MS relapse (US label)",
+   "routes": [
+    {
+     "route": "IM or SC",
+     "lines": [
+      "80 to 120 units daily for 2 to 3 weeks"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Infantile spasms, under 2 years (US label)",
+   "routes": [
+    {
+     "route": "IM",
+     "lines": [
+      "150 units/m2 per day in 2 divided doses for 2 weeks",
+      "Then taper over 2 weeks"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No specific guidance; watch fluid and sodium retention"
+ ],
+ "hepatic": [
+  "No specific guidance"
+ ],
+ "pregnancy": [
+  "Can harm the fetus in animal studies; use only if clearly needed"
+ ],
+ "lactation": [
+  "Unknown; weigh benefit against risk"
+ ],
+ "moa": "Stimulates the adrenal cortex to make cortisol, corticosterone and androgens, and may act directly on brain melanocortin receptors, which may explain its effect on spasms.",
+ "adverse": {
+  "common": [
+   "Irritability and sleep disturbance",
+   "Hypertension",
+   "Weight gain and Cushingoid appearance",
+   "Hyperglycaemia"
+  ],
+  "serious": [
+   "Serious infection",
+   "Hypokalaemia",
+   "Cardiac hypertrophy in infants",
+   "Adrenal suppression",
+   "GI bleeding"
+  ]
+ },
+ "interactions": [
+  "Live vaccines",
+  "Antidiabetic drugs",
+  "Diuretics (hypokalaemia)"
+ ],
+ "contra": [
+  "IV use",
+  "Scleroderma, osteoporosis, systemic fungal infection, ocular herpes simplex",
+  "Recent surgery, peptic ulcer, heart failure, uncontrolled hypertension",
+  "Primary adrenal insufficiency or overactivity",
+  "Suspected congenital infection in infants",
+  "Porcine protein sensitivity (Acthar)"
+ ],
+ "cautions": [
+  "Diabetes",
+  "Psychiatric illness",
+  "Hypothyroidism"
+ ],
+ "boxed": [],
+ "admin": [
+  "Warm the gel to room temperature before injecting",
+  "Never give intravenously"
+ ],
+ "monitor": [
+  "Blood pressure, glucose and electrolytes",
+  "Weight",
+  "Infection signs",
+  "EEG response in infantile spasms"
+ ],
+ "refs": [
+  "r4_acthar",
+  "p4_iciss"
+ ]
+}

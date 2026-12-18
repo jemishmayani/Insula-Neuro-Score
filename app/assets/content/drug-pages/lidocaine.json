@@ -1,0 +1,156 @@
+{
+ "summary": "Intermediate-acting amide local anaesthetic used for scalp and pin-site infiltration, nerve blocks and epidurals. A separate IV product is an antiarrhythmic, and IV doses before intubation in head injury lack outcome evidence.",
+ "adult": [
+  {
+   "for": "Scalp block, pin-site and wound infiltration",
+   "routes": [
+    {
+     "route": "Infiltration",
+     "lines": [
+      "0.5 to 1% solution within the maximum dose",
+      "Maximum 4.5 mg/kg plain (not over 300 mg) or 7 mg/kg with adrenaline (not over 500 mg)",
+      "Add every site (scalp block, pins, wound) into one total"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Peripheral nerve block and epidural",
+   "routes": [
+    {
+     "route": "Perineural",
+     "lines": [
+      "Brachial plexus: 1.5% solution 15 to 20 mL (225 to 300 mg)"
+     ]
+    },
+    {
+     "route": "Epidural",
+     "lines": [
+      "Test dose 3 mL of 1.5% with adrenaline 1:200,000 (45 mg with 15 micrograms adrenaline)",
+      "Use only preservative-free single-dose solutions"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Blunting the response to laryngoscopy (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1.5 mg/kg about 2 to 3 minutes before laryngoscopy",
+      "A review found no evidence that it improves outcome in head injury"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Shock-refractory VF or pulseless VT",
+   "routes": [
+    {
+     "route": "IV or IO (antiarrhythmic product)",
+     "lines": [
+      "1 to 1.5 mg/kg as an alternative to amiodarone; follow the ALS algorithm"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Local and regional anaesthesia",
+   "routes": [
+    {
+     "route": "Infiltration or block",
+     "lines": [
+      "Dose by age, weight and condition, within the adult mg/kg maximum",
+      "Label example: 75 to 100 mg for a 23 kg 5-year-old",
+      "IV regional anaesthesia: 0.25 to 0.5% solution, total 3 mg/kg or less"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Shock-refractory VF or pulseless VT",
+   "routes": [
+    {
+     "route": "IV or IO",
+     "lines": [
+      "1 mg/kg as an alternative to amiodarone (PALS 2025)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Kinetics of lidocaine itself are unchanged",
+  "Metabolites can accumulate with repeated doses or infusions"
+ ],
+ "hepatic": [
+  "Half-life can double or more",
+  "Moderate to severe impairment: reduce the dose and watch closely for toxicity"
+ ],
+ "pregnancy": [
+  "Decades of use show no link with birth defects or miscarriage",
+  "Neuraxial use can cause maternal hypotension; monitor the fetal heart"
+ ],
+ "lactation": [
+  "Small amounts in milk and poor oral absorption by the infant; compatible with breastfeeding"
+ ],
+ "moa": "Blocks voltage-gated sodium channels from inside the nerve membrane, stopping impulse generation and conduction. Adding adrenaline slows absorption, prolongs the block and raises the safe maximum dose.",
+ "adverse": {
+  "common": [
+   "Local: pain, bruising or swelling at the injection site",
+   "Nervous system: transient perioral tingling, light-headedness at higher levels",
+   "Cardiovascular: hypotension and bradycardia after neuraxial block"
+  ],
+  "serious": [
+   "Local anaesthetic systemic toxicity: tinnitus, metallic taste, confusion, seizures, then bradycardia, arrhythmia and cardiac arrest",
+   "Blood: methaemoglobinaemia",
+   "Immune: allergic reactions (rare)",
+   "Neuraxial: high or total spinal block after accidental intrathecal injection",
+   "Joint: chondrolysis with intra-articular infusions (unapproved use)"
+  ]
+ },
+ "interactions": [
+  "Other local anaesthetics: toxicity is additive; count every source",
+  "Beta blockers and cimetidine: reduce lidocaine clearance",
+  "Class I antiarrhythmics: additive cardiac effects",
+  "Drugs that cause methaemoglobinaemia (nitrates, dapsone, sulfonamides): higher risk"
+ ],
+ "contra": [
+  "Hypersensitivity to amide local anaesthetics or other product components"
+ ],
+ "cautions": [
+  "Heart block, severe bradycardia or shock",
+  "Liver disease",
+  "Adrenaline-containing solutions in end-artery sites (digits, penis) per local practice",
+  "G6PD deficiency or methaemoglobinaemia risk"
+ ],
+ "boxed": [],
+ "admin": [
+  "Calculate the maximum dose in mg before starting",
+  "Aspirate before injecting and give in small increments",
+  "Multi-dose vials (methylparaben) are not for epidural or caudal use; no formulation is for intrathecal use",
+  "Solutions with adrenaline contain sodium metabisulfite",
+  "Keep 20% lipid emulsion available: 1.5 mL/kg IV over 2 to 3 minutes, then 15 mL/kg/hour, for systemic toxicity"
+ ],
+ "monitor": [
+  "Talk to the patient and watch for early CNS symptoms",
+  "ECG, blood pressure and oxygen saturation with larger doses",
+  "Block level and haemodynamics after neuraxial use"
+ ],
+ "refs": [
+  "ga_xylocaine",
+  "ga_aoa_last",
+  "ga_asra_last",
+  "ga_robinson2001",
+  "va_aha_als2025",
+  "d03_aha_pals2025"
+ ],
+ "check": [
+  "IV 1.5 mg/kg before laryngoscopy is common practice, not a labelled dose",
+  "Adult ALS lidocaine dose of 1 to 1.5 mg/kg was not re-read in the 2025 AHA text"
+ ]
+}

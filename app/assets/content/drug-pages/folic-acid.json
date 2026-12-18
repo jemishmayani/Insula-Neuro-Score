@@ -1,0 +1,126 @@
+{
+ "summary": "Folate supplement used for folate-deficient megaloblastic anaemia, deficiency from antiseizure medicines, and before conception to prevent neural tube defects. Never give alone for undiagnosed megaloblastic anaemia.",
+ "adult": [
+  {
+   "for": "Folate-deficient megaloblastic anaemia",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "5 mg daily for 4 months",
+      "Up to 15 mg daily in malabsorption",
+      "Exclude or treat B12 deficiency first"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Folate deficiency from antiseizure medicines",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "5 mg daily",
+      "Recheck antiseizure drug levels after starting"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Neural tube defect prevention",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "All women: 400 micrograms daily from before conception to 12 weeks (WHO)",
+      "High risk (previous affected pregnancy, antiseizure medicines, diabetes): 5 mg daily before conception and through the first trimester",
+      "India gives iron with 500 micrograms folic acid in antenatal care"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Chronic haemolysis or dialysis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "5 mg every 1 to 7 days depending on diet and disease"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Folate deficiency (UK SmPC)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Under 1 year: 500 micrograms/kg daily",
+      "Over 1 year: adult doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; removed by haemodialysis, so dialysis patients often need supplements"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Recommended; deficiency causes neural tube defects and other complications"
+ ],
+ "lactation": [
+  "Passes into milk; no harm to infants"
+ ],
+ "moa": "Reduced to tetrahydrofolate, which carries one-carbon units for purine and thymidine synthesis. This supports DNA synthesis in dividing cells, red cell production and neural tube closure.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: bloating, flatulence, nausea, loss of appetite"
+  ],
+  "serious": [
+   "Masking of B12 deficiency, allowing subacute combined degeneration of the cord to progress",
+   "Allergic reactions including anaphylaxis (rare)"
+  ]
+ },
+ "interactions": [
+  "Phenytoin, phenobarbital and primidone: their levels may fall; monitor and adjust",
+  "Fluorouracil and capecitabine: increased toxicity; avoid",
+  "Trimethoprim and co-trimoxazole: reduce effect",
+  "Sulfasalazine, colestyramine and antacids: reduce absorption; separate doses",
+  "Methotrexate: folic acid is used to reduce toxicity in low-dose regimens"
+ ],
+ "contra": [
+  "Malignant disease, unless anaemia is from folate deficiency",
+  "Hypersensitivity to folic acid"
+ ],
+ "cautions": [
+  "Undiagnosed megaloblastic anaemia or possible B12 deficiency: check B12 first",
+  "Folate-dependent tumours",
+  "Not for routine use in patients with coronary stents"
+ ],
+ "boxed": [],
+ "admin": [
+  "Oral, once daily, with or without food",
+  "Take 1 hour before or 4 to 6 hours after colestyramine, and 2 hours before antacids"
+ ],
+ "monitor": [
+  "Haemoglobin, MCV and reticulocytes in anaemia",
+  "B12 level before starting",
+  "Antiseizure drug levels when starting or stopping"
+ ],
+ "refs": [
+  "r3n_folic",
+  "d10_who_anc2016",
+  "r3n_nice_ng217"
+ ],
+ "check": [
+  "The 5 mg dose for women on antiseizure medicines is common UK practice; NICE NG217 mentions supplementation without stating the dose",
+  "Indian antenatal iron and folic acid content (500 micrograms) follows Anaemia Mukt Bharat; confirm the current MoHFW schedule"
+ ]
+}

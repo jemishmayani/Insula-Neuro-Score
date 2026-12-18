@@ -1,0 +1,137 @@
+{
+ "summary": "Sodium-channel antiseizure medicine and first-line drug for trigeminal neuralgia. HLA-B*1502, common in parts of India, raises the risk of SJS and TEN; it also induces liver enzymes and can lower sodium.",
+ "adult": [
+  {
+   "for": "Focal epilepsy and generalised tonic-clonic seizures",
+   "routes": [
+    {
+     "route": "Oral (tablets or extended release)",
+     "lines": [
+      "Start 200 mg twice daily (or 100 mg twice daily in the elderly)",
+      "Increase by up to 200 mg/day each week; usual 800 to 1200 mg/day in 2 or 3 doses",
+      "Maximum usually 1200 mg/day, occasionally 1600 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Trigeminal neuralgia",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 100 mg twice daily; increase by 100 to 200 mg/day only as needed for pain",
+      "Usual 400 to 800 mg/day; maximum 1200 mg/day",
+      "Try lowering the dose every 3 months once pain-free"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Epilepsy, under 6 years",
+   "routes": [
+    {
+     "route": "Oral (suspension or tablets)",
+     "lines": [
+      "10 to 20 mg/kg/day in 2 or 3 doses (4 doses with suspension)",
+      "Increase weekly; maximum 35 mg/kg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epilepsy, 6 to 12 years",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "100 mg twice daily; increase by up to 100 mg/day each week",
+      "Usual 400 to 800 mg/day; maximum 1000 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No set dose change; use with care in severe impairment"
+ ],
+ "hepatic": [
+  "Use with caution and lower doses; avoid in active or severe liver disease",
+  "Stop if liver injury develops"
+ ],
+ "pregnancy": [
+  "Increased risk of malformations, especially neural tube defects (about 1%), dose-related",
+  "Give folic acid before conception; consider levels in pregnancy"
+ ],
+ "lactation": [
+  "Passes into milk; generally compatible",
+  "Watch the infant for drowsiness, poor feeding, jaundice or rash"
+ ],
+ "moa": "Blocks voltage-gated sodium channels in a use-dependent way, limiting repetitive firing. Induces its own metabolism over 3 to 5 weeks (autoinduction) and that of many other drugs.",
+ "adverse": {
+  "common": [
+   "Neurological: dizziness, diplopia, ataxia, drowsiness",
+   "Gastrointestinal: nausea, vomiting",
+   "Blood: mild leucopenia",
+   "Electrolytes: mild hyponatraemia"
+  ],
+  "serious": [
+   "Skin: SJS and TEN (HLA-B*1502), DRESS (HLA-A*3101)",
+   "Blood: aplastic anaemia and agranulocytosis",
+   "Electrolytes: severe hyponatraemia and SIADH",
+   "Liver: hepatitis",
+   "Cardiac: AV block and bradycardia",
+   "Seizures: can worsen absence and myoclonic seizures"
+  ]
+ },
+ "interactions": [
+  "Lowers levels of many drugs: warfarin, DOACs, dexamethasone, hormonal contraceptives, nimodipine, lamotrigine, valproate, many chemotherapy drugs",
+  "CYP3A4 inhibitors (clarithromycin, erythromycin, fluconazole, diltiazem, verapamil, isoniazid) cause toxicity",
+  "Phenytoin, phenobarbital and rifampicin lower carbamazepine levels",
+  "Valproate and brivaracetam raise the epoxide metabolite",
+  "Diuretics and SSRIs: more hyponatraemia",
+  "MAO inhibitors and nefazodone: contraindicated"
+ ],
+ "contra": [
+  "History of bone marrow depression",
+  "Hypersensitivity to carbamazepine or tricyclic compounds",
+  "Within 14 days of an MAO inhibitor; use with nefazodone",
+  "HLA-B*1502 carriers, unless the benefit clearly outweighs the risk",
+  "Atrioventricular block"
+ ],
+ "cautions": [
+  "Asian ancestry, including Indian: test HLA-B*1502 before starting where possible",
+  "Elderly, diuretics: hyponatraemia",
+  "Mixed seizure types with absences: may worsen them",
+  "Porphyria"
+ ],
+ "boxed": [
+  "Serious skin reactions (SJS, TEN) strongly linked to HLA-B*1502; screen at-risk ancestry before starting",
+  "Aplastic anaemia and agranulocytosis: check blood counts before and during treatment"
+ ],
+ "admin": [
+  "Give with food; swallow extended-release tablets whole",
+  "Suspension gives higher peaks: start lower and give more often",
+  "Do not give suspension with other liquid medicines in the same tube; flush well",
+  "Stop at the first rash unless clearly unrelated"
+ ],
+ "monitor": [
+  "HLA-B*1502 before starting in patients of Asian ancestry",
+  "Full blood count and liver tests at baseline and periodically",
+  "Sodium, especially in the elderly",
+  "Level 4 to 12 mg/L when toxicity, poor control or interactions are suspected"
+ ],
+ "refs": [
+  "sa_tegretol_pi",
+  "sa_ean_tn",
+  "d01_mhra_asm2021",
+  "d01_lactmed",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Paediatric doses are from the Tegretol label as previously summarised in this app; label not re-fetched for this page"
+ ]
+}

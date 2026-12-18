@@ -16,6 +16,7 @@ jobs:
           python3 content_src/drugs/build_drugs.py
           python3 content_src/exam/build_exam.py
           git diff --exit-code app/assets/content/
+          test -z "$(git status --porcelain app/assets/content/)" || { git status --porcelain app/assets/content/; exit 1; }
       - name: Catalogue, JSON, related links, fixtures and audit evidence agree
         run: python3 tools/consistency_check.py
       - name: Engine, fixture, safety and fuzz tests

@@ -1,0 +1,94 @@
+{
+ "summary": "Potent irreversible P2Y12 antagonist used with aspirin in acute coronary syndrome treated with PCI. Contraindicated after stroke or TIA, which matters when neurology reviews cardiac patients.",
+ "adult": [
+  {
+   "for": "Acute coronary syndrome managed with PCI",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "60 mg loading dose, then 10 mg once daily",
+      "With aspirin 75 to 325 mg daily",
+      "Weight under 60 kg: consider 5 mg daily (not prospectively studied)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Patient with a new stroke or TIA while on prasugrel",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Stop prasugrel and switch to another antiplatelet in discussion with cardiology"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not established in children; a trial in sickle cell disease did not meet its goal.",
+ "renal": [
+  "No dose change",
+  "Limited experience in end-stage kidney disease, where bleeding risk is higher"
+ ],
+ "hepatic": [
+  "No change in mild or moderate impairment",
+  "Severe impairment not studied; bleeding risk is higher"
+ ],
+ "pregnancy": [
+  "No human data; animal studies showed no malformations",
+  "Weigh benefit against possible risk"
+ ],
+ "lactation": [
+  "No human data; metabolites found in rat milk; weigh infant risk against maternal need"
+ ],
+ "moa": "A prodrug converted in the gut and liver to an active metabolite that binds the P2Y12 receptor permanently. Platelets stay inhibited for their lifespan, so recovery takes 5 to 9 days.",
+ "adverse": {
+  "common": [
+   "Haematological: epistaxis, bruising, gastrointestinal bleeding",
+   "Cardiovascular: hypertension, hypotension",
+   "Headache, back pain, nausea, dyspnoea"
+  ],
+  "serious": [
+   "Major and fatal bleeding, higher than with clopidogrel",
+   "Intracranial haemorrhage, more frequent in patients with prior stroke",
+   "Thrombotic thrombocytopenic purpura, even within 2 weeks",
+   "Angioedema and other hypersensitivity, including in people allergic to clopidogrel"
+  ]
+ },
+ "interactions": [
+  "Warfarin and other anticoagulants: more bleeding",
+  "Long-term NSAIDs: more bleeding",
+  "Morphine and other opioids: slower, lower active metabolite levels",
+  "Fibrinolytics and other antiplatelets: additive bleeding"
+ ],
+ "contra": [
+  "Prior TIA or stroke",
+  "Active pathological bleeding",
+  "Hypersensitivity to prasugrel"
+ ],
+ "cautions": [
+  "Age 75 or over: generally not recommended unless diabetes or prior MI",
+  "Weight under 60 kg",
+  "Surgery: stop at least 7 days before where possible"
+ ],
+ "boxed": [
+  "Significant, sometimes fatal, bleeding. Contraindicated after TIA or stroke. Generally not recommended at 75 or over. Do not start before urgent CABG; stop at least 7 days before surgery where possible."
+ ],
+ "admin": [
+  "Once daily with or without food",
+  "Do not stop early without cardiology advice: stent thrombosis risk rises"
+ ],
+ "monitor": [
+  "Signs of bleeding",
+  "Platelet count and blood film if TTP is suspected"
+ ],
+ "refs": [
+  "r3a_effient",
+  "frontera2016"
+ ],
+ "check": [
+  "Reversal in prasugrel-associated ICH (platelet transfusion if surgery is needed) is summarised from NCS 2016; confirm current guidance"
+ ]
+}

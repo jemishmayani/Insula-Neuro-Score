@@ -1,0 +1,102 @@
+{
+ "summary": "Fibrinogen-rich fraction made by thawing plasma slowly. Used to correct low fibrinogen in bleeding, including thrombolysis-related intracranial haemorrhage, obstetric bleeding and massive transfusion.",
+ "adult": [
+  {
+   "for": "Bleeding with fibrinogen below 1.5 g/L (below 2 g/L in obstetric or cardiac bleeding)",
+   "routes": [
+    {
+     "route": "IV transfusion",
+     "lines": [
+      "2 pools (about 10 units) per transfusion",
+      "Or about 1 unit per 10 kg as a first dose",
+      "Recheck fibrinogen and repeat as needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "ICH after alteplase or tenecteplase",
+   "routes": [
+    {
+     "route": "IV transfusion",
+     "lines": [
+      "10 units at once",
+      "Give more if fibrinogen stays below 1.5 g/L",
+      "Use tranexamic acid if cryoprecipitate is unavailable or contraindicated"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Bleeding with low fibrinogen",
+   "routes": [
+    {
+     "route": "IV transfusion",
+     "lines": [
+      "About 1 unit per 10 kg as a first dose, then by fibrinogen level"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; small volume"
+ ],
+ "hepatic": [
+  "Do not give to raise fibrinogen in non-bleeding patients before procedures"
+ ],
+ "pregnancy": [
+  "Key treatment in obstetric haemorrhage; aim fibrinogen above 2 g/L"
+ ],
+ "lactation": [
+  "No restriction"
+ ],
+ "moa": "Each unit holds about 300 to 370 mg of fibrinogen in about 10 to 15 mL, with factor VIII, von Willebrand factor, factor XIII and fibronectin. Ten units give about 3 to 4 g of fibrinogen.",
+ "adverse": {
+  "common": [
+   "Allergic and febrile reactions"
+  ],
+  "serious": [
+   "TRALI and anaphylaxis (rare)",
+   "Thrombosis with large doses",
+   "Transfusion-transmitted infection (rare; pooled donors)"
+  ]
+ },
+ "interactions": [
+  "Antifibrinolytics: complementary effect; watch for thrombosis",
+  "Fibrinogen concentrate: an alternative, do not double dose",
+  "Only 0.9% saline in the same line"
+ ],
+ "contra": [
+  "Raising fibrinogen in patients who are not bleeding and not having a high-risk procedure",
+  "Factor VIII deficiency or von Willebrand disease when specific concentrates are available"
+ ],
+ "cautions": [
+  "Give ABO-compatible units where possible, especially in children",
+  "Pooled products expose the patient to several donors"
+ ],
+ "boxed": [],
+ "admin": [
+  "Thaw and give within 4 hours; do not refrigerate after thawing",
+  "Use a standard blood giving set with filter",
+  "Infuse over about 30 minutes per pool"
+ ],
+ "monitor": [
+  "Fibrinogen (Clauss) before and after each dose",
+  "Viscoelastic tests where available",
+  "Transfusion observations at start, 15 minutes and end"
+ ],
+ "refs": [
+  "r3a_nice_ng24",
+  "r3a_cbs_guide",
+  "frontera2016"
+ ],
+ "check": [
+  "Thrombolysis-related ICH dose is from the NCS 2016 guideline as summarised elsewhere",
+  "Paediatric dose uses the generic CBS rule; a paediatric guideline was not read",
+  "Indian blood banks may issue single units; confirm local pooling"
+ ]
+}

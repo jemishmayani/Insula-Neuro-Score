@@ -1,0 +1,135 @@
+{
+ "summary": "Potassium salt used to treat and prevent hypokalaemia, common in neuro ICU patients on mannitol, diuretics, steroids or insulin. Concentrated IV potassium is a high-alert medicine: always diluted, rate-limited and never given as a push.",
+ "adult": [
+  {
+   "for": "Hypokalaemia, oral",
+   "routes": [
+    {
+     "route": "Oral (tablets or syrup)",
+     "lines": [
+      "Treatment: 40 to 100 mmol per day in divided doses, no more than 20 mmol per dose",
+      "Prevention: 20 mmol per day",
+      "Take with food and a full glass of water"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hypokalaemia, IV",
+   "routes": [
+    {
+     "route": "IV infusion, peripheral",
+     "lines": [
+      "Usually up to 10 mmol/h at no more than 40 mmol/L",
+      "Serum potassium below 2.5 mmol/L: up to 20 mmol/h (0.3 mmol/kg/h); daily total up to 2 to 3 mmol/kg",
+      "Serum potassium below 2 mmol/L with ECG changes: up to 40 mmol/h only with continuous ECG monitoring"
+     ]
+    },
+    {
+     "route": "IV infusion, central line",
+     "lines": [
+      "Concentrated premixed bags (40 mmol in 100 mL) only through a central line",
+      "Use infusion pumps for all IV potassium"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "DKA",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Potassium below 3.5 mmol/L: replace at 10 mmol/h and delay insulin",
+      "3.5 to 5 mmol/L: add 20 to 30 mmol per litre of fluid to keep 4 to 5 mmol/L"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Hypokalaemia",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Dilute to 20 to 40 mmol/L",
+      "Symptomatic hypokalaemia: UK SmPC allows up to 1 mmol/kg/h, maximum 20 mmol/h, with ECG monitoring",
+      "Maintenance and nutrition: no more than 3 mmol/kg/day after the first month"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Use with great care; potassium accumulates in kidney failure",
+  "Severe kidney impairment or dialysis: manage with nephrology and frequent levels"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Correcting a low potassium is safe and needed in pregnancy"
+ ],
+ "lactation": [
+  "Compatible; normal doses do not change breast milk potassium"
+ ],
+ "moa": "Replaces potassium, the main intracellular cation, restoring the resting membrane potential of nerve, muscle and heart cells.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal (oral): nausea, vomiting, abdominal discomfort, diarrhoea",
+   "Local (IV): pain and phlebitis at the infusion site",
+   "Metabolic: hyperchloraemic acidosis with large volumes"
+  ],
+  "serious": [
+   "Hyperkalaemia with arrhythmia or cardiac arrest from fast or concentrated infusion",
+   "Extravasation injury",
+   "Oral solid forms: GI ulceration or stricture"
+  ]
+ },
+ "interactions": [
+  "Potassium-sparing diuretics, ACE inhibitors, ARBs: hyperkalaemia",
+  "Heparin, ciclosporin, tacrolimus, NSAIDs: hyperkalaemia",
+  "Suxamethonium: severe hyperkalaemia",
+  "Digoxin: low potassium worsens toxicity, high potassium reduces effect",
+  "Anticholinergics: slower GI transit raises ulcer risk with solid oral forms"
+ ],
+ "contra": [
+  "Hyperkalaemia",
+  "Hyperchloraemia",
+  "Solid oral forms with amiloride or triamterene, or with delayed GI transit"
+ ],
+ "cautions": [
+  "Kidney impairment, adrenal insufficiency, heart disease",
+  "Correct magnesium too or potassium will not hold",
+  "Rhabdomyolysis, burns, acidosis: shifts can raise potassium suddenly"
+ ],
+ "boxed": [],
+ "admin": [
+  "Never give concentrate undiluted or as an IV push",
+  "Use premixed bags where available; if adding to a bag, invert and mix thoroughly before hanging",
+  "Indian 15% ampoules hold 20 mmol in 10 mL (2 mmol/mL); store concentrate away from other diluents",
+  "Prefer oral replacement when the gut works and potassium is above 2.5 mmol/L"
+ ],
+ "monitor": [
+  "Serum potassium 2 to 4 hours after IV replacement, sooner with fast rates",
+  "Continuous ECG for rates above 10 mmol/h",
+  "Magnesium, kidney function and urine output",
+  "Infusion site"
+ ],
+ "refs": [
+  "el_kcl_premix",
+  "el_kcl_uk",
+  "el_kcl_oral",
+  "d05_hhs2024",
+  "el_nice_refeed",
+  "ismp_high",
+  "pi"
+ ],
+ "check": [
+  "Many paediatric units use lower IV rates (around 0.2 to 0.5 mmol/kg/h) than the SmPC maximum; follow the local paediatric protocol",
+  "The 2 to 4 hour recheck interval is general teaching"
+ ]
+}

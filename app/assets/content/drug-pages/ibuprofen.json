@@ -1,0 +1,167 @@
+{
+ "summary": "Non-selective NSAID for mild to moderate pain, fever and inflammation. Given orally or IV, it is part of multimodal analgesia after spine surgery and a first choice for acute low back pain and headache.",
+ "adult": [
+  {
+   "for": "Acute and postoperative pain, including after spine surgery",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "400 mg every 4 to 6 hours as needed, with food",
+      "Maximum 3200 mg/day under prescription; keep courses short"
+     ]
+    },
+    {
+     "route": "IV infusion",
+     "lines": [
+      "400 to 800 mg over at least 30 minutes every 6 hours as needed",
+      "Maximum 3200 mg/day; hydrate the patient first"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Fever",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "400 mg, then 400 mg every 4 to 6 hours or 100 to 200 mg every 4 hours as needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute low back pain, sciatica, migraine and tension-type headache",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "400 mg every 4 to 6 hours for a short course; NSAIDs are preferred over paracetamol for low back pain (NICE, ACP)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Rheumatoid arthritis and osteoarthritis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "1200 to 3200 mg/day in 3 or 4 divided doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Fever or pain",
+   "routes": [
+    {
+     "route": "IV infusion over at least 10 minutes",
+     "lines": [
+      "3 to under 6 months: 10 mg/kg as a single dose only, maximum 100 mg",
+      "6 months to under 12 years: 10 mg/kg every 4 to 6 hours, maximum 400 mg per dose",
+      "12 to 17 years: 400 mg every 4 to 6 hours",
+      "Daily maximum 40 mg/kg or 2400 mg, whichever is less"
+     ]
+    },
+    {
+     "route": "Oral suspension (100 mg/5 mL)",
+     "lines": [
+      "20 to 30 mg/kg/day in divided doses every 6 to 8 hours, at least 4 hours apart",
+      "Not under 3 months or under 5 kg unless advised by a doctor"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Juvenile idiopathic arthritis (specialist)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "30 to 40 mg/kg/day in 3 or 4 divided doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Avoid in advanced renal disease unless benefit outweighs the risk",
+  "Correct dehydration first; monitor creatinine and potassium in older, dehydrated or ICU patients",
+  "Contraindicated in renal failure (UK SmPC)"
+ ],
+ "hepatic": [
+  "Contraindicated in severe hepatic failure (UK SmPC)",
+  "Stop if liver tests rise persistently"
+ ],
+ "pregnancy": [
+  "20 to 30 weeks: only if needed, lowest dose, shortest time (risk of oligohydramnios and fetal kidney dysfunction)",
+  "From about 30 weeks: avoid (premature closure of the ductus arteriosus); contraindicated in the third trimester in the UK"
+ ],
+ "lactation": [
+  "Very low amounts pass into milk; no infant harm reported; suitable during breastfeeding"
+ ],
+ "moa": "Reversibly inhibits COX-1 and COX-2, so less prostaglandin is made, giving analgesic, anti-inflammatory and antipyretic effects. COX-1 block also reduces platelet aggregation, gastric protection and kidney blood flow when the patient is volume depleted.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: dyspepsia, nausea, flatulence, abdominal pain",
+   "Nervous system: headache, dizziness",
+   "Fluid: mild oedema and fluid retention"
+  ],
+  "serious": [
+   "Gastrointestinal: ulceration, bleeding and perforation",
+   "Cardiovascular: myocardial infarction and stroke, more with high doses and long use; hypertension and heart failure",
+   "Renal: acute kidney injury and hyperkalaemia",
+   "Respiratory: bronchospasm in aspirin-sensitive asthma",
+   "Skin and immune: serious skin reactions, DRESS and anaphylaxis (rare)"
+  ]
+ },
+ "interactions": [
+  "Anticoagulants, antiplatelets, SSRIs and SNRIs: higher bleeding risk",
+  "Low-dose aspirin: may blunt its antiplatelet effect; avoid regular use together",
+  "ACE inhibitors, ARBs and diuretics: weaker effect and risk of acute kidney injury",
+  "Lithium: raised lithium levels",
+  "Methotrexate: more toxicity",
+  "Corticosteroids: more GI bleeding"
+ ],
+ "contra": [
+  "Hypersensitivity to ibuprofen",
+  "Asthma, urticaria or allergic reactions after aspirin or another NSAID",
+  "Pain around CABG surgery",
+  "Active peptic ulcer or GI bleeding",
+  "Severe heart, liver or kidney failure",
+  "Third trimester of pregnancy"
+ ],
+ "cautions": [
+  "Previous GI bleeding or ulcer, older age, steroid or anticoagulant use: consider GI protection",
+  "Hypertension, heart failure or cardiovascular disease",
+  "Dehydration and hypovolaemia"
+ ],
+ "boxed": [
+  "US class boxed warning: higher risk of serious cardiovascular thrombotic events (heart attack, stroke) and of serious GI bleeding, ulceration and perforation; contraindicated for pain around CABG surgery"
+ ],
+ "admin": [
+  "Oral: take with food or milk",
+  "IV vials (100 mg/mL) must be diluted to 4 mg/mL or less in 0.9% sodium chloride, 5% glucose or Hartmann's",
+  "Infuse over at least 30 minutes in adults and at least 10 minutes in children",
+  "Ready-mixed 4 mg/mL bags are for 800 mg doses only; do not dilute them"
+ ],
+ "monitor": [
+  "Creatinine, potassium and urine output",
+  "Blood pressure",
+  "Signs of GI bleeding",
+  "Liver tests with long use"
+ ],
+ "refs": [
+  "an_ibu",
+  "an_ibu_iv",
+  "d03_ibu_susp_uk",
+  "an_nice_lbp",
+  "an_acp_lbp",
+  "an_prospect_spine"
+ ]
+}

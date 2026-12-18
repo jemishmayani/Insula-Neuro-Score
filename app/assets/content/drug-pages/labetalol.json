@@ -1,0 +1,156 @@
+{
+ "summary": "Combined alpha-1 and beta blocker given by IV bolus or infusion for severe hypertension. It is a first-line agent for blood pressure control in stroke, ICH and pre-eclampsia, and does not raise ICP.",
+ "adult": [
+  {
+   "for": "Acute stroke and ICH (blood pressure lowering)",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "10 to 20 mg over 1 to 2 minutes; may repeat once",
+      "Before thrombolysis aim for below 185/110 mmHg; after, keep below 180/105 mmHg",
+      "ICH: aim for systolic about 140 mmHg, avoiding below 130, with smooth control"
+     ]
+    },
+    {
+     "route": "IV infusion",
+     "lines": [
+      "2 to 8 mg/min after a bolus, titrated to target"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Severe hypertension (label)",
+   "routes": [
+    {
+     "route": "Repeated IV injection",
+     "lines": [
+      "20 mg over 2 minutes",
+      "Then 40 or 80 mg every 10 minutes until controlled",
+      "Maximum cumulative dose 300 mg"
+     ]
+    },
+    {
+     "route": "IV infusion",
+     "lines": [
+      "2 mg/min, adjusted to response",
+      "Usual total 50 to 200 mg; up to 300 mg"
+     ]
+    },
+    {
+     "route": "Switch to oral",
+     "lines": [
+      "Start when diastolic pressure begins to rise: 200 mg, then 200 to 400 mg 6 to 12 hours later",
+      "Titrate daily up to 2,400 mg per day in 2 or 3 doses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Severe hypertension in pregnancy or postpartum",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "20 mg over 2 minutes; recheck in 10 minutes",
+      "If still 160/110 or higher, give 40 mg, then 80 mg, 10 minutes apart",
+      "Switch agent if not controlled; hold if maternal heart rate below 60"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Severe hypertension with symptoms (specialist)",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "0.2 to 1 mg/kg per dose, maximum 40 mg"
+     ]
+    },
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.25 to 3 mg/kg/h",
+      "Lower pressure by no more than 25% of the planned fall in the first 8 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not licensed for children; doses are from the AAP 2017 guideline.",
+ "renal": [
+  "No dose change; half-life is not altered and dialysis removes under 1%",
+  "Transient rises in urea and creatinine can occur"
+ ],
+ "hepatic": [
+  "Use with caution; metabolism is reduced",
+  "Rare severe hepatocellular injury: stop if jaundice or raised transaminases appear"
+ ],
+ "pregnancy": [
+  "First-line agent for severe hypertension in pregnancy",
+  "Neonates may have bradycardia, hypotension, hypoglycaemia and breathing depression; observe after birth"
+ ],
+ "lactation": [
+  "Very small amounts enter milk; compatible with breastfeeding"
+ ],
+ "moa": "Blocks alpha-1 receptors (vasodilatation) and beta-1 and beta-2 receptors (no reflex tachycardia). The beta to alpha ratio is about 7 to 1 IV. Cerebral blood flow and ICP are little affected.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: postural hypotension (very common after IV doses), dizziness",
+   "Gastrointestinal: nausea, vomiting",
+   "Scalp tingling, sweating, flushing"
+  ],
+  "serious": [
+   "Bradycardia and heart block",
+   "Bronchospasm in asthma or COPD",
+   "Worsening heart failure",
+   "Severe hepatocellular injury (rare)",
+   "Excessive fall in pressure causing cerebral or optic nerve infarction"
+  ]
+ },
+ "interactions": [
+  "Verapamil, diltiazem, amiodarone, digoxin: bradycardia and AV block",
+  "Inhalational anaesthetics: synergistic hypotension",
+  "Insulin and sulfonylureas: masks hypoglycaemia",
+  "Beta agonists: effect blunted",
+  "Furosemide and bicarbonate: precipitate in the same line"
+ ],
+ "contra": [
+  "Asthma or bronchospasm",
+  "Overt heart failure or cardiogenic shock",
+  "Heart block greater than first degree, severe bradycardia",
+  "Severe prolonged hypotension"
+ ],
+ "cautions": [
+  "Phaeochromocytoma: paradoxical hypertension reported",
+  "Diabetes",
+  "Keep patients supine for 3 hours after IV doses"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give bolus doses undiluted over 2 minutes",
+  "Infusion: dilute to 1 mg/mL (200 mg in 200 mL) and run by pump",
+  "Check blood pressure at 5 and 10 minutes after each bolus"
+ ],
+ "monitor": [
+  "Blood pressure every 5 to 15 minutes while titrating",
+  "Heart rate and ECG",
+  "Liver tests if treatment continues"
+ ],
+ "refs": [
+  "d04_labetalol_iv",
+  "aha_ich",
+  "aha_ais2019",
+  "d04_acog767",
+  "d04_aap_htn",
+  "ismp_high"
+ ],
+ "check": [
+  "Pregnancy dosing read from a protocol reproducing the ACOG algorithm, not the ACOG text itself",
+  "Paediatric doses confirmed from a secondary summary of the AAP 2017 table"
+ ]
+}

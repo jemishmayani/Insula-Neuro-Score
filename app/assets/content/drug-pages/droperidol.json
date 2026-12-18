@@ -1,0 +1,108 @@
+{
+ "summary": "Butyrophenone dopamine antagonist used in low doses to prevent and treat postoperative nausea and vomiting. A boxed warning on QT prolongation limits its use; not widely marketed in India.",
+ "adult": [
+  {
+   "for": "Postoperative nausea and vomiting",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "Label: maximum initial dose 2.5 mg; further 1.25 mg doses only with caution",
+      "Consensus PONV guidelines use 0.625 to 1.25 mg IV at the end of surgery",
+      "Obtain a 12-lead ECG first; do not give if the QTc is prolonged"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Older or debilitated patients",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "Start with a reduced dose; age over 65 adds to QT risk"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Postoperative nausea and vomiting, age 2 to 12",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "Maximum initial dose 0.1 mg/kg",
+      "Not established under 2 years"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No set dose change; use with caution as clearance partly depends on the kidney"
+ ],
+ "hepatic": [
+  "No set dose change; use with caution as it is cleared by the liver"
+ ],
+ "pregnancy": [
+  "Human data are inadequate; use only if clearly needed",
+  "Not recommended during labour and delivery"
+ ],
+ "lactation": [
+  "Unknown whether it enters breast milk; use with caution"
+ ],
+ "moa": "Blocks dopamine D2 receptors in the chemoreceptor trigger zone. Low doses are antiemetic; higher doses sedate and tranquillise. It also blocks cardiac potassium channels, which prolongs the QT interval.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: mild hypotension and tachycardia",
+   "CNS: drowsiness, restlessness, anxiety, dysphoria",
+   "Extrapyramidal: akathisia and dystonia"
+  ],
+  "serious": [
+   "QT prolongation, torsades de pointes and cardiac arrest, including at standard doses",
+   "Neuroleptic malignant syndrome",
+   "Laryngospasm, bronchospasm, anaphylaxis (rare)"
+  ]
+ },
+ "interactions": [
+  "Other QT-prolonging drugs (ondansetron, haloperidol, amiodarone, macrolides, quinolones): avoid",
+  "Drugs causing low potassium or magnesium: correct electrolytes first",
+  "Opioids, anaesthetics and benzodiazepines: additive sedation; reduce both",
+  "Levodopa and dopamine agonists: mutual antagonism; avoid in Parkinson disease",
+  "MAOIs: use with extreme caution"
+ ],
+ "contra": [
+  "Known or suspected QT prolongation (QTc above 440 ms in men, above 450 ms in women), including congenital long QT",
+  "Hypersensitivity to droperidol"
+ ],
+ "cautions": [
+  "Risk factors for QT prolongation: heart failure, bradycardia, hypokalaemia, hypomagnesaemia, age over 65, alcohol misuse",
+  "Phaeochromocytoma: severe hypertension reported",
+  "Parkinson disease and other movement disorders",
+  "Sedation and extrapyramidal signs can cloud neurological assessment after craniotomy"
+ ],
+ "boxed": [
+  "QT prolongation and torsades de pointes, some fatal. ECG before every dose; avoid with prolonged QTc; monitor ECG for 2 to 3 hours after. Reserve for patients who fail other treatments."
+ ],
+ "admin": [
+  "Give slowly IV or deep IM",
+  "Have fluids and other measures ready for hypotension; avoid adrenaline, which may lower pressure further"
+ ],
+ "monitor": [
+  "12-lead ECG before, and continuous ECG for 2 to 3 hours after",
+  "Potassium and magnesium",
+  "Blood pressure and level of sedation",
+  "Extrapyramidal signs and temperature"
+ ],
+ "refs": [
+  "r3a_droperidol",
+  "p3_gan2020"
+ ],
+ "check": [
+  "The 0.625 to 1.25 mg end-of-surgery dose is from the 2020 consensus PONV guideline, not the US label; check the current fifth consensus (2026)",
+  "Availability in India is limited; confirm a local source before relying on it"
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "summary": "Synthetic beta-1 agonist inotrope that raises cardiac output with little effect on blood pressure. It is used for low output from heart failure or septic cardiomyopathy, usually alongside a vasopressor.",
+ "adult": [
+  {
+   "for": "Cardiac decompensation and low cardiac output",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Start 0.5 to 1 microgram/kg/minute; titrate every few minutes",
+      "Usual range 2 to 20 micrograms/kg/minute; up to 40 rarely needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Septic shock with cardiac dysfunction and persisting hypoperfusion",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Add to noradrenaline, or use adrenaline alone (SSC 2021); dose as above"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Low output from stress cardiomyopathy after SAH (off-label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Dose as above with echocardiographic guidance; specialist decision"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Low cardiac output",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Raises output in all paediatric age groups (label); no separate dose given",
+      "Adult micrograms/kg/minute range is used in practice",
+      "In premature neonates it raises blood pressure less well than dopamine"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No label adjustment"
+ ],
+ "hepatic": [
+  "No label adjustment"
+ ],
+ "pregnancy": [
+  "No adequate human studies; use only if clearly needed"
+ ],
+ "lactation": [
+  "Unknown whether it enters milk; the label advises stopping breastfeeding during treatment"
+ ],
+ "moa": "Mainly stimulates beta-1 receptors, increasing contractility with a modest rise in heart rate. Mild beta-2 and alpha-1 effects roughly balance, so blood pressure changes little.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: rise in heart rate (5 to 15 beats/minute) and systolic pressure (10 to 20 mmHg)",
+   "Cardiac: ventricular ectopic beats",
+   "Metabolic: mild fall in potassium",
+   "Local: phlebitis"
+  ],
+  "serious": [
+   "Cardiac: ventricular tachycardia; fast ventricular response in atrial fibrillation; myocardial ischaemia",
+   "Cardiovascular: sudden hypotension",
+   "Immune: hypersensitivity, including sulfite reactions",
+   "Skin: necrosis after infiltration (rare)"
+  ]
+ },
+ "interactions": [
+  "Recent beta blockers: weaker effect",
+  "Nitroprusside: higher output and lower wedge pressure together"
+ ],
+ "contra": [
+  "Hypertrophic obstructive cardiomyopathy (idiopathic hypertrophic subaortic stenosis)",
+  "Hypersensitivity to dobutamine"
+ ],
+ "cautions": [
+  "Hypovolaemia: correct first",
+  "Atrial fibrillation: control the rate first",
+  "Severe aortic stenosis or other fixed obstruction",
+  "Recent myocardial infarction"
+ ],
+ "boxed": [],
+ "admin": [
+  "Dilute the 12.5 mg/mL vial to at least 50 mL in 5% glucose or 0.9% sodium chloride; use within 24 hours",
+  "Do not add to sodium bicarbonate or other alkaline solutions",
+  "Can run peripherally, through a pump"
+ ],
+ "monitor": [
+  "Continuous ECG and blood pressure",
+  "Cardiac output, echocardiography or filling pressures where available",
+  "Potassium",
+  "Lactate and urine output"
+ ],
+ "refs": [
+  "va_dobutamine",
+  "va_ssc2021",
+  "aha_sah",
+  "ismp_high",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Use after SAH for stress cardiomyopathy is not addressed by the label; confirm against the AHA 2023 SAH guideline text",
+  "Paediatric use of the adult micrograms/kg/minute range is general practice"
+ ]
+}

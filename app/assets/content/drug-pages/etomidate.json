@@ -1,0 +1,86 @@
+{
+ "summary": "Short-acting IV hypnotic with outstanding haemodynamic stability, used for induction and RSI when blood pressure must be protected, including head injury. A single dose suppresses adrenal steroid synthesis for hours.",
+ "adult": [
+  {
+   "for": "Induction of anaesthesia or RSI",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.2 to 0.6 mg/kg over 30 to 60 seconds; usual dose 0.3 mg/kg",
+      "Lower doses in older patients; blood pressure can still fall in hypertension"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Induction (over 10 years)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.2 to 0.6 mg/kg, usually 0.3 mg/kg, as in adults"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "US label: not recommended under 10 years for lack of data, although 0.3 mg/kg is widely used for paediatric RSI.",
+ "renal": [
+  "No set adjustment; lower protein binding in uraemia may increase free drug, so titrate"
+ ],
+ "hepatic": [
+  "Cirrhosis prolongs half-life; recovery may be slower"
+ ],
+ "pregnancy": [
+  "Limited human data; use if the benefit justifies the risk"
+ ],
+ "lactation": [
+  "Unknown passage into milk; breastfeeding can usually resume after recovery"
+ ],
+ "moa": "Imidazole hypnotic that enhances GABA-A receptor function with no analgesic effect. Lowers cerebral blood flow and oxygen use and moderately lowers ICP, with little change in cardiac output or blood pressure.",
+ "adverse": {
+  "common": [
+   "Musculoskeletal: myoclonus and involuntary movements (about a third)",
+   "Local: pain on injection",
+   "Gastrointestinal: postoperative nausea and vomiting"
+  ],
+  "serious": [
+   "Adrenal suppression: cortisol and aldosterone fall for about 6 to 8 hours after one dose",
+   "Apnoea, hypoventilation or laryngospasm",
+   "Seizure-like activity in patients with epilepsy"
+  ]
+ },
+ "interactions": [
+  "Opioids, benzodiazepines and other sedatives: additive sedation and apnoea",
+  "Antihypertensives and other anaesthetics: additive hypotension"
+ ],
+ "contra": [
+  "Hypersensitivity to etomidate"
+ ],
+ "cautions": [
+  "Septic shock or adrenal insufficiency: weigh the adrenal effect; consider steroid cover",
+  "Never use as a long-term infusion",
+  "Pre-existing epilepsy: myoclonus can be mistaken for seizures"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give into a large vein over 30 to 60 seconds",
+  "Formulations: 2 mg/mL in propylene glycol, or a lipid emulsion that hurts less on injection",
+  "An opioid or benzodiazepine before induction reduces myoclonus"
+ ],
+ "monitor": [
+  "Blood pressure and heart rate",
+  "Airway and oxygen saturation",
+  "Consider adrenal insufficiency if shock persists after a dose"
+ ],
+ "refs": [
+  "ga_etomidate"
+ ],
+ "check": [
+  "Renal and hepatic statements rest on general pharmacokinetic teaching, not the label",
+  "Paediatric use under 10 years is off-label practice"
+ ]
+}

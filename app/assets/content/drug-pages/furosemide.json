@@ -1,0 +1,135 @@
+{
+ "summary": "Potent loop diuretic used for fluid overload, pulmonary oedema and hyperkalaemia, and as an adjunct with oral salt in SIADH. Not a recommended treatment for raised ICP, and volume depletion after SAH is harmful.",
+ "adult": [
+  {
+   "for": "Oedema and fluid overload",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "20 to 40 mg as a single dose, IV over 1 to 2 minutes",
+      "Increase by 20 mg no sooner than 2 hours after the previous dose",
+      "High-dose infusion no faster than 4 mg/min"
+     ]
+    },
+    {
+     "route": "Oral",
+     "lines": [
+      "20 to 80 mg once daily, increased by 20 to 40 mg every 6 to 8 hours as needed",
+      "Up to 600 mg/day in severe oedema"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute pulmonary oedema",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "40 mg over 1 to 2 minutes; 80 mg if no response within 1 hour"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hypertension",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "40 mg twice daily initially"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Oedema",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "1 mg/kg slowly; increase by 1 mg/kg no sooner than 2 hours later",
+      "No more than 6 mg/kg per dose",
+      "Preterm infants: no more than 1 mg/kg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Higher doses needed in kidney impairment; stop if oliguria and azotaemia worsen",
+  "Higher ototoxicity risk in severe kidney failure: give slowly"
+ ],
+ "hepatic": [
+  "Cirrhosis with ascites: start low in hospital; sudden fluid shifts can trigger encephalopathy"
+ ],
+ "pregnancy": [
+  "No proven fetal harm but can reduce placental perfusion; use only when needed"
+ ],
+ "lactation": [
+  "Passes into milk and may suppress milk supply"
+ ],
+ "moa": "Blocks the Na-K-2Cl cotransporter in the thick ascending loop of Henle, causing a large sodium, chloride and water diuresis with potassium, magnesium and calcium loss.",
+ "adverse": {
+  "common": [
+   "Fluid and electrolytes: hypokalaemia, hyponatraemia, hypomagnesaemia, dehydration",
+   "Cardiovascular: postural hypotension",
+   "Metabolic: hyperuricaemia, hyperglycaemia",
+   "Dizziness, headache"
+  ],
+  "serious": [
+   "Ototoxicity: tinnitus and deafness with fast IV doses or kidney failure",
+   "Severe hypovolaemia and acute kidney injury",
+   "Pancreatitis, interstitial nephritis",
+   "Stevens-Johnson syndrome and other severe skin reactions",
+   "Agranulocytosis and other blood dyscrasias"
+  ]
+ },
+ "interactions": [
+  "Aminoglycosides, cisplatin, vancomycin: more ototoxicity and nephrotoxicity",
+  "Lithium: toxicity from reduced clearance",
+  "NSAIDs: weaker diuresis and kidney injury",
+  "Digoxin: hypokalaemia raises toxicity",
+  "ACE inhibitors and ARBs: first-dose hypotension and kidney injury",
+  "Phenytoin reduces its effect"
+ ],
+ "contra": [
+  "Anuria",
+  "Hypersensitivity to furosemide"
+ ],
+ "cautions": [
+  "Sulfonamide allergy",
+  "Hypovolaemia; after SAH keep the patient euvolaemic",
+  "Gout, diabetes, prostatic obstruction",
+  "Hepatic coma"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV over 1 to 2 minutes; infusions no faster than 4 mg/min",
+  "Precipitates in acidic fluids: dilute in sodium chloride 0.9% or Hartmann's",
+  "Do not mix with labetalol, ciprofloxacin or milrinone",
+  "Morning dosing for oral use to avoid night-time diuresis"
+ ],
+ "monitor": [
+  "Urine output, fluid balance and weight",
+  "Sodium, potassium, magnesium and creatinine daily in hospital",
+  "Blood pressure, including postural",
+  "Hearing with high doses"
+ ],
+ "refs": [
+  "el_furo_iv",
+  "el_furo_oral",
+  "el_ukka_k",
+  "hypona",
+  "aha_sah",
+  "ismp_lasa",
+  "pi"
+ ],
+ "check": [
+  "Use in raised ICP is not supported by the guidelines cited; any such use is local practice"
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "summary": "Triazole antifungal and primary treatment for CNS aspergillosis. Not active against Mucorales, and contraindicated with carbamazepine and phenobarbital.",
+ "adult": [
+  {
+   "for": "CNS aspergillosis and other invasive aspergillosis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "6 mg/kg every 12 hours for 2 doses, then 4 mg/kg every 12 hours",
+      "Reduce to 3 mg/kg every 12 hours if not tolerated",
+      "Combine with surgery where feasible; guide by trough levels"
+     ]
+    },
+    {
+     "route": "Oral",
+     "lines": [
+      "40 kg or more: 400 mg every 12 hours for 2 doses, then 200 mg every 12 hours (up to 300 mg)",
+      "Under 40 kg: 200 mg every 12 hours for 2 doses, then 100 mg every 12 hours (up to 150 mg)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "With phenytoin (avoid if possible)",
+   "routes": [
+    {
+     "route": "IV or oral",
+     "lines": [
+      "Maintenance 5 mg/kg IV or 400 mg orally every 12 hours",
+      "Monitor phenytoin levels"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Invasive aspergillosis (2 to under 12 years; 12 to 14 years under 50 kg)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Loading 9 mg/kg every 12 hours for the first 24 hours",
+      "Then 8 mg/kg every 12 hours; adjust in 1 mg/kg steps"
+     ]
+    },
+    {
+     "route": "Oral",
+     "lines": [
+      "9 mg/kg every 12 hours (maximum 350 mg), only after clear improvement on IV"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established under 2 years. 12 to 14 years weighing 50 kg or more, and 15 years and older, take adult doses.",
+ "renal": [
+  "CrCl under 50 mL/min: IV vehicle (SBECD) accumulates; prefer oral unless IV is justified",
+  "Oral dosing needs no kidney adjustment; not removed enough by haemodialysis to change dose"
+ ],
+ "hepatic": [
+  "Child-Pugh A or B: usual loading dose, then halve the maintenance dose",
+  "Child-Pugh C: not studied; use only if benefit outweighs risk"
+ ],
+ "pregnancy": [
+  "Reproductive toxicity in animals; avoid unless benefit clearly outweighs risk",
+  "Effective contraception during treatment"
+ ],
+ "lactation": [
+  "Stop breastfeeding during treatment"
+ ],
+ "moa": "Inhibits fungal CYP51, blocking ergosterol synthesis. Fungicidal against Aspergillus and active against Candida, Scedosporium and Fusarium; good CNS penetration. Inhibits human CYP2C19, 2C9 and 3A4.",
+ "adverse": {
+  "common": [
+   "Visual disturbance (blurring, altered colour, photophobia), usually transient",
+   "Skin: rash, photosensitivity",
+   "Nervous system: headache, hallucinations",
+   "Laboratory: raised liver enzymes"
+  ],
+  "serious": [
+   "Hepatotoxicity",
+   "QTc prolongation and torsade de pointes",
+   "Severe skin reactions; squamous cell carcinoma with long-term phototoxicity",
+   "Periostitis with high fluoride on long courses",
+   "Adrenal insufficiency, especially with corticosteroids"
+  ]
+ },
+ "interactions": [
+  "Carbamazepine, phenobarbital, rifampicin, St John's wort: contraindicated (voriconazole levels collapse)",
+  "Phenytoin: lowers voriconazole and voriconazole raises phenytoin",
+  "Ciclosporin: halve the dose; tacrolimus: one third; check levels",
+  "Midazolam and other CYP3A4 substrates: higher levels",
+  "Omeprazole 40 mg or more: halve omeprazole",
+  "Other QT-prolonging drugs: caution"
+ ],
+ "contra": [
+  "Rifampicin, carbamazepine, phenobarbital or St John's wort",
+  "High-dose ritonavir; efavirenz 400 mg or more a day at standard doses",
+  "Pimozide, quinidine, ivabradine, ergot alkaloids, sirolimus and other listed CYP3A4 substrates",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Neurosurgical patients on carbamazepine or phenobarbital: switch, for example to levetiracetam, before starting",
+  "Not for rhino-orbito-cerebral mucormycosis: use liposomal amphotericin",
+  "Avoid sunlight on long courses"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV infusion over 1 to 3 hours, no faster than 3 mg/kg per hour; not as a bolus",
+  "Oral: take at least 1 hour before or after food",
+  "Switch IV to oral when clinically appropriate"
+ ],
+ "monitor": [
+  "Liver tests at baseline, weekly for the first month, then monthly",
+  "Potassium, magnesium and calcium; ECG if QT risk",
+  "Trough levels where available",
+  "Visual symptoms and skin"
+ ],
+ "refs": [
+  "r3n_vfend",
+  "r3n_idsa_asp",
+  "ab_idsa2017"
+ ],
+ "check": [
+  "Switching to levetiracetam to avoid the interaction is general teaching"
+ ]
+}

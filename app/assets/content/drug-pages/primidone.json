@@ -1,0 +1,101 @@
+{
+ "summary": "Older barbiturate antiseizure drug, metabolised partly to phenobarbital. Now used mainly, at low doses, for essential tremor.",
+ "adult": [
+  {
+   "for": "Focal and generalised tonic-clonic seizures",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Days 1 to 3: 100 to 125 mg at bedtime",
+      "Days 4 to 6: twice daily; days 7 to 9: three times daily",
+      "Maintenance 250 mg three to four times daily; maximum 2 g/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Essential tremor (off-label in many countries)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 12.5 to 25 mg at bedtime",
+      "Increase slowly; usual 50 to 250 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Epilepsy, under 8 years (US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 50 mg at bedtime and increase over 10 days",
+      "Maintenance 125 to 250 mg three times daily (10 to 25 mg/kg/day)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Phenobarbital accumulates: reduce dose or lengthen the interval in impairment"
+ ],
+ "hepatic": [
+  "Use with caution; can precipitate encephalopathy in severe disease"
+ ],
+ "pregnancy": [
+  "Raised risk of malformations; neonatal bleeding and withdrawal. Folic acid before conception and vitamin K for the newborn"
+ ],
+ "lactation": [
+  "Passes into milk; watch the infant for sedation and poor feeding"
+ ],
+ "moa": "Primidone and its metabolites phenobarbital and phenylethylmalonamide reduce neuronal excitability; phenobarbital prolongs GABA-A channel opening. The mechanism in tremor is unclear.",
+ "adverse": {
+  "common": [
+   "Sedation, dizziness, ataxia",
+   "Nausea",
+   "First-dose acute toxic reaction"
+  ],
+  "serious": [
+   "Megaloblastic anaemia",
+   "Osteomalacia",
+   "Suicidal thoughts",
+   "Serious skin reactions",
+   "Withdrawal seizures"
+  ]
+ },
+ "interactions": [
+  "Enzyme inducer: lowers contraceptives, warfarin, DOACs, steroids and other antiseizure drugs",
+  "Valproate and phenytoin raise phenobarbital",
+  "Alcohol and CNS depressants"
+ ],
+ "contra": [
+  "Porphyria",
+  "Hypersensitivity to phenobarbital"
+ ],
+ "cautions": [
+  "Respiratory disease",
+  "Depression",
+  "Older patients (falls)"
+ ],
+ "boxed": [],
+ "admin": [
+  "Start at bedtime",
+  "Do not stop suddenly"
+ ],
+ "monitor": [
+  "Primidone and phenobarbital levels when needed",
+  "Blood count",
+  "Mood"
+ ],
+ "refs": [
+  "r4_mysoline",
+  "r4_zesiewicz2011",
+  "d11_lactmed"
+ ]
+}

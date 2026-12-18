@@ -1,0 +1,146 @@
+{
+ "summary": "Botulinum toxin type A injected into muscle to prevent headache in chronic migraine and to treat focal spasticity, cervical dystonia and blepharospasm. Units are specific to this product.",
+ "adult": [
+  {
+   "for": "Chronic migraine (15 or more headache days a month)",
+   "routes": [
+    {
+     "route": "IM, PREEMPT protocol",
+     "lines": [
+      "155 units as 5 units (0.1 mL) at each of 31 sites in 7 head and neck muscle groups",
+      "Repeat every 12 weeks",
+      "Reconstitute 100 units in 2 mL or 200 units in 4 mL of 0.9% sodium chloride"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Upper or lower limb spasticity",
+   "routes": [
+    {
+     "route": "IM, guided by EMG, ultrasound or stimulation",
+     "lines": [
+      "Upper limb: 75 to 400 units divided among chosen muscles",
+      "Lower limb: 300 to 400 units divided among 5 muscles",
+      "Re-treat no sooner than 12 weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Cervical dystonia",
+   "routes": [
+    {
+     "route": "IM",
+     "lines": [
+      "Dose individualised; start lower in toxin-naive patients",
+      "Keep sternocleidomastoid dose at 100 units or less to limit dysphagia"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maximum dose, adults",
+   "routes": [
+    {
+     "route": "All indications combined",
+     "lines": [
+      "No more than 400 units in any 3-month period"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Spasticity (2 years and older)",
+   "routes": [
+    {
+     "route": "IM",
+     "lines": [
+      "Upper limb: 3 to 6 units/kg per session, capped at the lower of 6 units/kg or 200 units",
+      "Lower limb: 4 to 8 units/kg per session, capped at the lower of 8 units/kg or 300 units",
+      "Total in 3 months: no more than the lower of 10 units/kg or 340 units"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Neurogenic detrusor overactivity (5 years and older)",
+   "routes": [
+    {
+     "route": "Intradetrusor",
+     "lines": [
+      "34 kg or more: 200 units",
+      "Under 34 kg: 6 units/kg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Blepharospasm is licensed from 12 years; chronic migraine and cervical dystonia are adult indications only.",
+ "renal": [
+  "No dose change; systemic exposure is negligible"
+ ],
+ "hepatic": [
+  "No dose change; systemic exposure is negligible"
+ ],
+ "pregnancy": [
+  "Animal data suggest possible fetal harm; avoid unless clearly needed"
+ ],
+ "lactation": [
+  "Unknown whether it enters milk; systemic levels are undetectable, so transfer is unlikely"
+ ],
+ "moa": "Enters cholinergic nerve terminals and cleaves SNAP-25, blocking acetylcholine release and weakening the injected muscle for about 3 months. In chronic migraine it may also reduce release of pain peptides from sensory nerves.",
+ "adverse": {
+  "common": [
+   "Musculoskeletal: neck pain and local weakness after migraine injections",
+   "Eyes: ptosis after forehead injections",
+   "Headache or migraine flare in the first week",
+   "Local: pain or bruising at the site"
+  ],
+  "serious": [
+   "Spread of toxin effect: generalised weakness, diplopia, dysphagia, dysarthria or breathing difficulty, hours to weeks later",
+   "Aspiration pneumonia from dysphagia, especially after neck injections",
+   "Hypersensitivity, including anaphylaxis",
+   "Urinary retention after intradetrusor injection"
+  ]
+ },
+ "interactions": [
+  "Aminoglycosides and other drugs that impair neuromuscular transmission: stronger effect",
+  "Neuromuscular blockers and muscle relaxants: additive weakness",
+  "Another botulinum toxin product within a few months: excessive weakness"
+ ],
+ "contra": [
+  "Hypersensitivity to any botulinum toxin product or excipient",
+  "Infection at the planned injection site",
+  "Intradetrusor use with urinary tract infection or urinary retention"
+ ],
+ "cautions": [
+  "Myasthenia gravis, Lambert-Eaton syndrome or motor neurone disease: higher risk of severe weakness",
+  "Existing dysphagia or poor respiratory reserve",
+  "Not for episodic migraine (fewer than 15 headache days a month)"
+ ],
+ "boxed": [
+  "Distant spread of toxin effect can cause swallowing and breathing problems that may be fatal, hours to weeks after injection"
+ ],
+ "admin": [
+  "Prescribe in onabotulinumtoxinA units by brand; never convert to another toxin's units",
+  "Use a fine needle (30 gauge for migraine sites)",
+  "Discard reconstituted toxin after 24 hours (refrigerated)",
+  "Only trained injectors should give it"
+ ],
+ "monitor": [
+  "Swallowing, speech and breathing after injection, especially with neck or high doses",
+  "Headache diary before each 12-weekly cycle",
+  "Spasticity scores and function at review"
+ ],
+ "refs": [
+  "mi_botox",
+  "mi_sign155",
+  "mi_nice_cg150"
+ ],
+ "check": [
+  "The 24-hour discard time and needle size follow the US label; confirm against the product in use"
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "summary": "Unfractionated heparin, a short-acting parenteral anticoagulant that is fully reversible with protamine. Preferred over LMWH when bleeding risk is high or surgery may follow soon, in severe kidney failure, and for VTE prophylaxis after aneurysmal SAH.",
+ "adult": [
+  {
+   "for": "VTE prophylaxis (including after craniotomy, ICH, TBI, aneurysmal SAH)",
+   "routes": [
+    {
+     "route": "SC",
+     "lines": [
+      "5,000 units every 8 to 12 hours",
+      "Elective craniotomy: start within 24 hours after surgery with compression devices (NCS 2016)",
+      "ICH: start 24 to 48 hours from onset once the haematoma is stable",
+      "Aneurysmal SAH: start at least 24 hours after the aneurysm is secured"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Treatment of VTE or cerebral venous thrombosis",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "80 units/kg bolus, then 18 units/kg/h",
+      "Adjust to aPTT or anti-Xa by the local nomogram; therapeutic anti-Xa 0.3 to 0.7 units/mL",
+      "CVT: anticoagulate even with haemorrhagic venous infarction; ESO prefers LMWH unless rapid reversal may be needed"
+     ]
+    },
+    {
+     "route": "SC, weight-adjusted",
+     "lines": [
+      "333 units/kg first dose, then 250 units/kg twice daily without monitoring (CHEST 2012)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute coronary syndromes, PCI, bypass, dialysis circuits",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Doses follow the cardiology or dialysis protocol"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Treatment of thrombosis",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Loading 75 to 100 units/kg over 10 minutes",
+      "Infants: 25 to 30 units/kg/h (average 28 under 2 months)",
+      "Children over 1 year: 18 to 20 units/kg/h",
+      "Target aPTT 60 to 85 seconds (anti-Xa about 0.35 to 0.7 units/mL)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Use preservative-free heparin in neonates and infants.",
+ "renal": [
+  "No dose change; preferred anticoagulant in severe kidney failure",
+  "Higher hyperkalaemia risk in chronic kidney disease: check potassium"
+ ],
+ "hepatic": [
+  "No set adjustment; liver disease with coagulopathy raises bleeding risk"
+ ],
+ "pregnancy": [
+  "Does not cross the placenta; suitable in pregnancy",
+  "Use preservative-free vials"
+ ],
+ "lactation": [
+  "Not excreted in useful amounts and not absorbed orally; compatible with breastfeeding (use preservative-free products)"
+ ],
+ "moa": "Binds antithrombin and speeds its inhibition of thrombin and factor Xa many-fold. It stops clot growth but does not dissolve existing clot.",
+ "adverse": {
+  "common": [
+   "Haematology: minor bleeding, bruising",
+   "Local: injection-site haematoma and irritation",
+   "Liver: raised transaminases",
+   "Metabolic: hyperkalaemia with longer courses"
+  ],
+  "serious": [
+   "Major bleeding, including intracranial and wound haemorrhage",
+   "Heparin-induced thrombocytopenia with arterial or venous thrombosis, typically 5 to 10 days after starting",
+   "Anaphylaxis",
+   "Osteoporosis with long-term use",
+   "Benzyl alcohol toxicity (gasping syndrome) in neonates with preserved vials"
+  ]
+ },
+ "interactions": [
+  "Antiplatelets, NSAIDs and other anticoagulants: more bleeding",
+  "Thrombolytics: bleeding; hold for 24 hours after stroke thrombolysis",
+  "Warfarin: overlap until the INR is in range for 2 days; heparin can raise the PT",
+  "Nitroglycerin infusion may reduce the heparin effect: check aPTT",
+  "Drugs that raise potassium (ACE inhibitors, spironolactone): hyperkalaemia"
+ ],
+ "contra": [
+  "History of HIT or HIT with thrombosis",
+  "Uncontrolled active bleeding, except from DIC",
+  "Hypersensitivity to heparin or pork products",
+  "Full doses where coagulation cannot be monitored",
+  "Preserved vials in neonates and infants"
+ ],
+ "cautions": [
+  "Recent neurosurgery, spinal or eye surgery",
+  "Age over 60, especially women: more bleeding",
+  "Neuraxial anaesthesia: follow timing rules",
+  "Several vial strengths look alike; check before drawing up"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV bolus and infusion, or deep SC into the abdomen; never IM",
+  "Use standard concentrations and a weight-based nomogram",
+  "Protamine reverses it: about 1 mg per 100 units given in the past 2 to 3 hours, maximum 50 mg"
+ ],
+ "monitor": [
+  "aPTT or anti-Xa about every 4 to 6 hours early in IV treatment and after changes, then daily once stable",
+  "Platelets at baseline and every 2 to 3 days; suspect HIT if they fall by 50% or new thrombosis appears",
+  "Haemoglobin, wound and neuro checks after cranial surgery",
+  "Potassium on longer courses"
+ ],
+ "refs": [
+  "icu_heparin",
+  "icu_chest_ufh",
+  "icu_ncs_vte",
+  "aha_ich",
+  "p3_ferro2017",
+  "ismp_high",
+  "pi"
+ ],
+ "check": [
+  "Platelet monitoring frequency and the 50% fall rule for HIT are general teaching, not stated in the label",
+  "Paediatric anti-Xa range is from the CHEST paediatric guideline, not the label"
+ ]
+}

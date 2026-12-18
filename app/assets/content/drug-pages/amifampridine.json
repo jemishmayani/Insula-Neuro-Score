@@ -1,0 +1,85 @@
+{
+ "summary": "Potassium channel blocker that increases acetylcholine release. It is the symptomatic treatment of Lambert-Eaton myasthenic syndrome.",
+ "adult": [
+  {
+   "for": "Lambert-Eaton myasthenic syndrome",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 15 to 30 mg daily in 3 to 4 doses",
+      "Increase by 5 mg every 3 to 4 days",
+      "Maximum 20 mg per dose and 100 mg per day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Lambert-Eaton myasthenic syndrome, age 6 and over (US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Under 45 kg: start 5 to 15 mg daily in divided doses, maximum 50 mg/day",
+      "45 kg or more: adult dosing"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Start at the lowest dose and titrate slowly"
+ ],
+ "hepatic": [
+  "Start at the lowest dose and titrate slowly"
+ ],
+ "pregnancy": [
+  "Limited data; use only if clearly needed"
+ ],
+ "lactation": [
+  "No data; weigh benefit against risk"
+ ],
+ "moa": "Blocks presynaptic voltage-gated potassium channels, prolonging the action potential at the nerve terminal so more calcium enters through the remaining channels and more acetylcholine is released.",
+ "adverse": {
+  "common": [
+   "Perioral and limb tingling",
+   "Upper respiratory infection",
+   "Abdominal pain, nausea, diarrhoea",
+   "Headache"
+  ],
+  "serious": [
+   "Seizures",
+   "Severe hypersensitivity"
+  ]
+ },
+ "interactions": [
+  "Drugs that lower seizure threshold",
+  "Cholinergic and anticholinergic drugs",
+  "QT-prolonging drugs"
+ ],
+ "contra": [
+  "History of seizures",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Slow NAT2 acetylators have higher levels",
+  "Long QT"
+ ],
+ "boxed": [],
+ "admin": [
+  "Can be taken with or without food; spread doses through the day"
+ ],
+ "monitor": [
+  "Muscle strength and side effects",
+  "ECG at baseline and periodically"
+ ],
+ "refs": [
+  "r4_firdapse"
+ ],
+ "check": [
+  "Search for small cell lung cancer in LEMS is general teaching"
+ ]
+}

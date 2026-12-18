@@ -1,0 +1,148 @@
+{
+ "summary": "Pure opioid antagonist that reverses opioid-induced respiratory depression and coma within minutes. Its effect is shorter than most opioids, so re-sedation is common and repeat doses or an infusion may be needed.",
+ "adult": [
+  {
+   "for": "Suspected opioid overdose",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.4 to 2 mg, repeated every 2 to 3 minutes as needed",
+      "If no response after 10 mg, reconsider the diagnosis",
+      "In opioid-dependent patients start lower (for example 0.04 to 0.1 mg) to avoid violent withdrawal"
+     ]
+    },
+    {
+     "route": "IM or SC",
+     "lines": [
+      "0.4 mg, repeated every 2 to 3 minutes; slower onset"
+     ]
+    },
+    {
+     "route": "Intranasal",
+     "lines": [
+      "4 mg spray into one nostril; repeat in the other nostril after 2 to 3 minutes if needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Postoperative opioid depression",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.1 to 0.2 mg every 2 to 3 minutes until breathing and alertness are adequate without severe pain",
+      "Further doses may be needed at 1 to 2 hour intervals"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Re-sedation after long-acting opioids",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "For example 2 mg in 500 mL (4 micrograms/mL), titrated to response",
+      "A common start is two-thirds of the effective bolus dose per hour"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Opioid overdose",
+   "routes": [
+    {
+     "route": "IV, IM or SC",
+     "lines": [
+      "0.01 mg/kg; if no response give 0.1 mg/kg (US label)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Postoperative opioid depression",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.005 to 0.01 mg/kg every 2 to 3 minutes until breathing recovers"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Neonatal opioid depression",
+   "routes": [
+    {
+     "route": "IV, IM or SC",
+     "lines": [
+      "0.01 mg/kg, repeat every 2 to 3 minutes",
+      "Avoid in babies of opioid-dependent mothers: can cause neonatal seizures"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; titrate to effect"
+ ],
+ "hepatic": [
+  "No dose change; clearance may be slower in liver disease"
+ ],
+ "pregnancy": [
+  "Use when needed to save the mother's life",
+  "Can precipitate fetal withdrawal in opioid-dependent mothers; titrate"
+ ],
+ "lactation": [
+  "Poorly absorbed orally by the infant; compatible with breastfeeding"
+ ],
+ "moa": "Competitive antagonist with high affinity at mu, kappa and delta opioid receptors, displacing agonists. Onset IV within 2 minutes; effect lasts about 30 to 90 minutes.",
+ "adverse": {
+  "common": [
+   "Acute withdrawal: agitation, sweating, vomiting, tachycardia, yawning",
+   "Return of pain after surgery",
+   "Nausea and vomiting"
+  ],
+  "serious": [
+   "Pulmonary oedema, hypertension, ventricular arrhythmias and cardiac arrest after abrupt reversal",
+   "Seizures, especially after tramadol overdose",
+   "Re-sedation and respiratory arrest when naloxone wears off"
+  ]
+ },
+ "interactions": [
+  "Opioid analgesics: reverses analgesia",
+  "Buprenorphine: high and repeated doses may be needed; reversal may be incomplete",
+  "Tramadol overdose: may increase seizure risk"
+ ],
+ "contra": [
+  "Hypersensitivity to naloxone"
+ ],
+ "cautions": [
+  "Opioid dependence: titrate small doses",
+  "Heart disease or cardiotoxic drugs",
+  "Observe for at least 2 hours, longer after long-acting or prolonged-release opioids"
+ ],
+ "boxed": [],
+ "admin": [
+  "Ventilate with bag and mask while waiting for effect",
+  "IV is fastest in hospital; IM or intranasal without access",
+  "Dilute infusions in sodium chloride 0.9% or glucose 5%; use within 24 hours"
+ ],
+ "monitor": [
+  "Respiratory rate, oxygen saturation and conscious level",
+  "Re-sedation for several hours",
+  "Withdrawal symptoms and pain"
+ ],
+ "refs": [
+  "op_naloxone"
+ ],
+ "check": [
+  "Low starting dose in dependence and the two-thirds infusion rule rest on toxicology teaching",
+  "Intranasal 4 mg dose is from the Narcan spray label, not the cited injection label"
+ ]
+}

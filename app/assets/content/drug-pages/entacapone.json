@@ -1,0 +1,87 @@
+{
+ "summary": "Peripheral COMT inhibitor taken with every levodopa dose to prolong its effect in Parkinson's disease with end-of-dose wearing off.",
+ "adult": [
+  {
+   "for": "Parkinson's disease with end-of-dose fluctuations",
+   "routes": [
+    {
+     "route": "Oral tablet",
+     "lines": [
+      "200 mg with each levodopa dose",
+      "Maximum 200 mg ten times a day (2000 mg/day)",
+      "Reduce levodopa by about 10 to 30% over the first days to weeks"
+     ]
+    },
+    {
+     "route": "Combined tablet",
+     "lines": [
+      "Levodopa, carbidopa and entacapone tablets replace separate tablets at matching strengths"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "No paediatric indication.",
+ "renal": [
+  "No dose change; a longer dosing interval may be needed on dialysis"
+ ],
+ "hepatic": [
+  "Contraindicated in hepatic impairment"
+ ],
+ "pregnancy": [
+  "Not recommended; no adequate human data"
+ ],
+ "lactation": [
+  "Passes into milk in animals; avoid breastfeeding"
+ ],
+ "moa": "Reversibly inhibits catechol-O-methyltransferase in the gut and periphery, cutting conversion of levodopa to 3-O-methyldopa. More levodopa reaches the brain for longer, smoothing its effect.",
+ "adverse": {
+  "common": [
+   "Motor: dyskinesia",
+   "Gut: nausea, diarrhoea, abdominal pain",
+   "Urine: harmless reddish-brown discolouration",
+   "Sleep: insomnia, somnolence"
+  ],
+  "serious": [
+   "Severe persistent diarrhoea and colitis",
+   "Hallucinations and confusion",
+   "Neuroleptic malignant syndrome or rhabdomyolysis after abrupt withdrawal",
+   "Hepatitis",
+   "Impulse control disorders"
+  ]
+ },
+ "interactions": [
+  "Non-selective MAO inhibitors: contraindicated",
+  "Selegiline above 10 mg/day: avoid",
+  "Adrenaline, noradrenaline, dopamine, isoprenaline, apomorphine: effects may be enhanced",
+  "Iron: separate by at least 2 to 3 hours",
+  "Warfarin: monitor INR"
+ ],
+ "contra": [
+  "Hepatic impairment",
+  "Phaeochromocytoma",
+  "Non-selective MAO inhibitors",
+  "Previous neuroleptic malignant syndrome or non-traumatic rhabdomyolysis",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Ischaemic heart disease",
+  "Anorexia, weight loss or ongoing diarrhoea"
+ ],
+ "boxed": [],
+ "admin": [
+  "Take at the same time as each levodopa dose, with or without food",
+  "Taper rather than stop abruptly"
+ ],
+ "monitor": [
+  "Dyskinesia and levodopa dose",
+  "Weight and bowel habit",
+  "Liver function if weight loss or anorexia"
+ ],
+ "refs": [
+  "r3n_entacapone",
+  "nm_nice_ng71"
+ ],
+ "check": []
+}

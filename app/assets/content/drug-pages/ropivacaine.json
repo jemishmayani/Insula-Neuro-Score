@@ -1,0 +1,113 @@
+{
+ "summary": "Long-acting amide local anaesthetic (pure S-enantiomer) for scalp blocks, nerve blocks, epidurals and long postoperative infusions. It is somewhat less cardiotoxic than bupivacaine, but toxicity still occurs.",
+ "adult": [
+  {
+   "for": "Scalp block, infiltration and field block",
+   "routes": [
+    {
+     "route": "Infiltration",
+     "lines": [
+      "5 mg/mL, 1 to 40 mL (5 to 200 mg), or 2 mg/mL, 1 to 100 mL (2 to 200 mg)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Major nerve block",
+   "routes": [
+    {
+     "route": "Perineural (for example brachial plexus)",
+     "lines": [
+      "5 mg/mL, 35 to 50 mL (175 to 250 mg)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epidural for surgery",
+   "routes": [
+    {
+     "route": "Lumbar epidural",
+     "lines": [
+      "5 mg/mL 15 to 30 mL (75 to 150 mg) or 7.5 mg/mL 15 to 25 mL (113 to 188 mg)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Postoperative or labour epidural infusion",
+   "routes": [
+    {
+     "route": "Epidural infusion",
+     "lines": [
+      "2 mg/mL at 6 to 14 mL/hour (12 to 28 mg/hour), for up to 72 hours",
+      "Cumulative doses up to 770 mg in 24 hours have been tolerated"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "The US label says safety in children is not established. Paediatric caudal and epidural doses exist in some European labels but are specialist anaesthetic practice.",
+ "renal": [
+  "Drug and metabolites are renally excreted: start at the low end and watch for toxicity"
+ ],
+ "hepatic": [
+  "Metabolised in the liver: use cautiously, especially with repeat doses or infusions in severe liver disease"
+ ],
+ "pregnancy": [
+  "Widely used for labour epidurals; local anaesthetics cross the placenta",
+  "Watch for maternal hypotension; use left lateral tilt and fetal heart monitoring"
+ ],
+ "lactation": [
+  "Low levels found in milk with no infant reactions; compatible with breastfeeding"
+ ],
+ "moa": "Blocks voltage-gated sodium channels in nerve membranes. As the pure S-enantiomer it has less cardiac sodium-channel affinity than bupivacaine, with a slightly greater separation between sensory and motor block.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: hypotension, bradycardia",
+   "Gastrointestinal: nausea, vomiting",
+   "Nervous system: paraesthesia, headache",
+   "Other: fever, urinary retention, back pain"
+  ],
+  "serious": [
+   "Local anaesthetic systemic toxicity: seizures, arrhythmia and cardiac arrest after accidental intravascular injection",
+   "Blood: methaemoglobinaemia",
+   "Neuraxial: high block, nerve injury",
+   "Joint: chondrolysis with intra-articular infusions"
+  ]
+ },
+ "interactions": [
+  "Fluvoxamine and other strong CYP1A2 inhibitors: clearance falls by up to 70%; avoid long infusions",
+  "Other local anaesthetics: additive toxicity",
+  "Class III antiarrhythmics (amiodarone): additive cardiac effects"
+ ],
+ "contra": [
+  "Hypersensitivity to ropivacaine or other amide local anaesthetics",
+  "IV regional anaesthesia (Bier block)"
+ ],
+ "cautions": [
+  "Impaired cardiovascular function or heart block",
+  "Severe liver disease",
+  "Infusions longer than about 70 hours in debilitated patients"
+ ],
+ "boxed": [],
+ "admin": [
+  "Aspirate and inject in increments; use a test dose for epidurals",
+  "Single-use, preservative-free: discard unused solution",
+  "Label epidural lines and pumps clearly",
+  "Have lipid emulsion available (see lidocaine)"
+ ],
+ "monitor": [
+  "Blood pressure and heart rate",
+  "Early signs of toxicity during and after large blocks",
+  "Block level and motor function during epidural infusions"
+ ],
+ "refs": [
+  "ga_naropin",
+  "ga_aoa_last",
+  "ga_asra_last",
+  "ismp_lasa",
+  "ismp_high"
+ ]
+}

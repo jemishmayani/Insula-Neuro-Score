@@ -1,0 +1,108 @@
+{
+ "summary": "Multireceptor somatostatin analogue for Cushing's disease when pituitary surgery is not possible or has failed, and as a monthly depot for acromegaly. Hyperglycaemia is its main limiting effect.",
+ "adult": [
+  {
+   "for": "Cushing's disease",
+   "routes": [
+    {
+     "route": "SC injection",
+     "lines": [
+      "0.6 mg or 0.9 mg SC twice daily to start",
+      "Range 0.3 to 0.9 mg twice daily, titrated by urine free cortisol",
+      "Reduce by 0.3 mg steps for adverse effects"
+     ]
+    },
+    {
+     "route": "Depot IM (UK)",
+     "lines": [
+      "10 mg deep IM every 4 weeks",
+      "Maximum 40 mg every 4 weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acromegaly",
+   "routes": [
+    {
+     "route": "Depot IM (UK)",
+     "lines": [
+      "40 mg deep IM every 4 weeks",
+      "May rise to 60 mg every 4 weeks if GH or IGF-1 is still high after 3 months"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children are not established.",
+ "renal": [
+  "No dose change needed"
+ ],
+ "hepatic": [
+  "Child-Pugh A: no change",
+  "Child-Pugh B (SC): start 0.3 mg twice daily, maximum 0.6 mg twice daily",
+  "Child-Pugh B (depot): acromegaly 20 mg, maximum 40 mg; Cushing's 10 mg, maximum 20 mg every 4 weeks",
+  "Child-Pugh C: avoid"
+ ],
+ "pregnancy": [
+  "Human data are insufficient; developmental delay in rabbits",
+  "Fertility may improve with cortisol control: advise contraception"
+ ],
+ "lactation": [
+  "No human data; passes into rat milk; weigh benefit against risk"
+ ],
+ "moa": "Somatostatin analogue binding receptor subtypes 1, 2, 3 and especially 5, which corticotroph adenomas express. It lowers ACTH and cortisol, and GH and IGF-1, but strongly suppresses insulin and incretins.",
+ "adverse": {
+  "common": [
+   "Metabolic: hyperglycaemia and new diabetes",
+   "Gastrointestinal: diarrhoea, nausea, abdominal pain",
+   "Hepatobiliary: gallstones",
+   "General: headache, fatigue"
+  ],
+  "serious": [
+   "Hypocortisolism and adrenal insufficiency",
+   "Severe hyperglycaemia, more with HbA1c above 8%",
+   "Bradycardia and QT prolongation",
+   "Raised liver enzymes, rarely with jaundice",
+   "Suppression of other pituitary hormones"
+  ]
+ },
+ "interactions": [
+  "QT-prolonging drugs: additive QT effect",
+  "Bradycardic drugs (beta-blockers, calcium channel blockers): additive bradycardia",
+  "Ciclosporin: levels may fall",
+  "Bromocriptine: levels may rise; consider a lower dose",
+  "Antidiabetic treatment often needs starting or increasing"
+ ],
+ "contra": [
+  "Severe hepatic impairment (Child-Pugh C)",
+  "Hypersensitivity to pasireotide or excipients"
+ ],
+ "cautions": [
+  "Poorly controlled diabetes: optimise first with endocrine input",
+  "Heart disease, bradycardia or long QT",
+  "After pituitary surgery or radiotherapy: other axes may fail",
+  "Availability and cost may limit use in India"
+ ],
+ "boxed": [],
+ "admin": [
+  "SC into the top of the thigh or the abdomen; rotate sites",
+  "Depot: deep IM gluteal injection by a health professional every 4 weeks",
+  "Missed SC dose: give the next at the usual time, do not double"
+ ],
+ "monitor": [
+  "Fasting glucose and HbA1c before starting; glucose weekly for 2 to 3 months and after dose rises",
+  "ECG before starting; correct potassium and magnesium first",
+  "Liver tests at 1 to 2 weeks, monthly for 3 months, then 6-monthly",
+  "Gallbladder ultrasound before and periodically",
+  "Urine free cortisol, symptoms of adrenal insufficiency, TSH and free T4"
+ ],
+ "refs": [
+  "ne_signifor_pi",
+  "ne_signifor_lar_smpc",
+  "ne_nieman2015",
+  "ne_katznelson2014"
+ ],
+ "check": []
+}

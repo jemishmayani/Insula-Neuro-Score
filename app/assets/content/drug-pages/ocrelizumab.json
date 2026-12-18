@@ -1,0 +1,120 @@
+{
+ "summary": "Anti-CD20 antibody that depletes B cells. Used every 6 months for active relapsing MS and early primary progressive MS.",
+ "adult": [
+  {
+   "for": "Relapsing MS or early primary progressive MS",
+   "routes": [
+    {
+     "route": "IV infusion, first dose",
+     "lines": [
+      "600 mg as two 300 mg infusions 2 weeks apart",
+      "Each 300 mg in 250 mL: start 30 mL/h, raise by 30 mL/h every 30 minutes to 180 mL/h (about 2.5 hours)"
+     ]
+    },
+    {
+     "route": "IV infusion, later doses",
+     "lines": [
+      "600 mg every 6 months, at least 5 months apart",
+      "Standard: 600 mg in 500 mL, start 40 mL/h, raise by 40 mL/h every 30 minutes to 200 mL/h (about 3.5 hours)",
+      "Short 2-hour schedule only if no previous serious infusion reaction"
+     ]
+    },
+    {
+     "route": "Premedication",
+     "lines": [
+      "Methylprednisolone 100 mg IV about 30 minutes before",
+      "Antihistamine 30 to 60 minutes before; consider paracetamol"
+     ]
+    },
+    {
+     "route": "Subcutaneous product",
+     "lines": [
+      "A separate 920 mg subcutaneous product is given every 6 months; the IV doses above do not apply to it"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Relapsing MS, 10 years and over (UK SmPC)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Under 35 kg: first dose two 150 mg infusions 2 weeks apart, then 300 mg every 6 months",
+      "35 kg or more: adult dosing",
+      "Premedicate with methylprednisolone 2 mg/kg if under 40 kg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Not formally studied; no dose change expected, as it is cleared by catabolism"
+ ],
+ "hepatic": [
+  "Not formally studied; no dose change expected"
+ ],
+ "pregnancy": [
+  "Avoid unless the benefit outweighs the risk; crosses the placenta and can deplete B cells in the infant",
+  "Contraception during treatment and for 4 months after the last dose (UK); the US label says 6 months",
+  "Delay live vaccines for exposed infants until B cells recover"
+ ],
+ "lactation": [
+  "UK SmPC: can be used from a few days after birth; milk transfer is minimal"
+ ],
+ "moa": "Binds CD20 on pre-B and mature B cells and removes them by antibody-dependent cytotoxicity and complement. Stem cells and plasma cells lack CD20, so immunoglobulin production is partly preserved.",
+ "adverse": {
+  "common": [
+   "Infusion reactions, up to 24 hours after: itch, rash, throat irritation, flushing",
+   "Infection: upper respiratory infection, herpes",
+   "Laboratory: falling IgM and IgG over time"
+  ],
+  "serious": [
+   "Severe infusion reaction or anaphylaxis",
+   "Hepatitis B reactivation",
+   "Serious infection with low immunoglobulins",
+   "Late-onset neutropenia",
+   "PML (rare)",
+   "Malignancy, including breast cancer"
+  ]
+ },
+ "interactions": [
+  "Live vaccines: not during treatment or until B cells recover; give non-live vaccines at least 6 weeks before starting",
+  "Antihypertensives: consider holding for 12 hours before and during infusions",
+  "Other immunosuppressants: additive infection risk"
+ ],
+ "contra": [
+  "Active infection",
+  "Active hepatitis B",
+  "Severe immunocompromise",
+  "Known active malignancy",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Low immunoglobulins with recurrent infections",
+  "Previous immunosuppressive therapy: allow its effect to wane first"
+ ],
+ "boxed": [],
+ "admin": [
+  "Dilute in sodium chloride 0.9% and give through a dedicated line with a 0.2 or 0.22 micron in-line filter",
+  "Never give as a push or bolus",
+  "Mild reaction: halve the rate; severe: stop, restart at half rate once settled; life-threatening: stop permanently",
+  "Observe for at least 1 hour after each infusion"
+ ],
+ "monitor": [
+  "Hepatitis B serology before starting",
+  "Immunoglobulins at baseline and if infections recur",
+  "Neutrophils if infection occurs",
+  "Routine breast cancer screening"
+ ],
+ "refs": [
+  "r3n_ocrevus",
+  "nice_ms"
+ ],
+ "check": [
+  "Subcutaneous 920 mg product details (premedication, site) not taken from a label here; check before use"
+ ]
+}

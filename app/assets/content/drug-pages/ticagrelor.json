@@ -1,0 +1,116 @@
+{
+ "summary": "Reversible oral P2Y12 antagonist that does not need liver activation. Used with aspirin for a short course after minor stroke or high-risk TIA, and for acute coronary syndrome.",
+ "adult": [
+  {
+   "for": "Minor ischaemic stroke (NIHSS 5 or less) or high-risk TIA",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "180 mg loading dose, then 90 mg twice daily for up to 30 days",
+      "Aspirin 300 to 325 mg load, then 75 to 100 mg daily",
+      "Not for NIHSS above 5 or patients who had thrombolysis (label)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Minor stroke or TIA in CYP2C19 loss-of-function carriers (CHANCE-2)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "180 mg load, then 90 mg twice daily for 90 days",
+      "Aspirin for the first 21 days only"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute coronary syndrome or prior MI",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "180 mg load, then 90 mg twice daily for a year, then 60 mg twice daily",
+      "With aspirin 75 to 100 mg daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not established in children; a trial in sickle cell disease did not show benefit.",
+ "renal": [
+  "No dose change",
+  "Not studied in dialysis; exposure is higher on haemodialysis and it is not dialysable"
+ ],
+ "hepatic": [
+  "Avoid in severe impairment",
+  "Moderate impairment: limited data, higher exposure; weigh risk and benefit",
+  "Mild: no change"
+ ],
+ "pregnancy": [
+  "Human data limited to case reports; animal studies showed harm at high doses",
+  "Use only if the benefit is clear"
+ ],
+ "lactation": [
+  "Breastfeeding is not recommended (label)"
+ ],
+ "moa": "Binds the platelet P2Y12 ADP receptor reversibly and blocks ADP-driven activation. It acts directly and also through an active metabolite. Platelet function returns as the drug clears, over 3 to 5 days.",
+ "adverse": {
+  "common": [
+   "Respiratory: dyspnoea in about 14 to 21%, usually mild and self-limiting",
+   "Haematological: bruising, epistaxis, minor bleeding",
+   "CNS: dizziness; gastrointestinal: nausea, diarrhoea",
+   "Raised uric acid and creatinine"
+  ],
+  "serious": [
+   "Major and fatal bleeding, including intracranial haemorrhage",
+   "Ventricular pauses, bradyarrhythmia and AV block",
+   "Central sleep apnoea and Cheyne-Stokes breathing"
+  ]
+ },
+ "interactions": [
+  "Strong CYP3A inhibitors (clarithromycin, ketoconazole, ritonavir): avoid",
+  "Strong CYP3A inducers (rifampicin, phenytoin, carbamazepine, phenobarbital): avoid; effect becomes unreliable",
+  "Aspirin above 100 mg daily: reduces benefit",
+  "Simvastatin or lovastatin above 40 mg daily: avoid; rosuvastatin levels rise",
+  "Digoxin: monitor levels",
+  "Morphine and other opioids: slower, weaker absorption",
+  "Anticoagulants, other antiplatelets, NSAIDs: more bleeding"
+ ],
+ "contra": [
+  "History of intracranial haemorrhage",
+  "Active pathological bleeding",
+  "Hypersensitivity to ticagrelor"
+ ],
+ "cautions": [
+  "Sick sinus syndrome or high-grade AV block without a pacemaker",
+  "Asthma or COPD (dyspnoea)",
+  "Can give falsely negative functional tests for heparin-induced thrombocytopenia"
+ ],
+ "boxed": [
+  "Significant, sometimes fatal, bleeding. Do not use with active bleeding or prior intracranial haemorrhage. Do not start before urgent CABG.",
+  "Aspirin doses above 100 mg daily reduce its effectiveness."
+ ],
+ "admin": [
+  "With or without food",
+  "Tablets can be crushed in water and swallowed or given through a nasogastric tube",
+  "Missed dose: take the next one at the usual time",
+  "Stop 5 days before surgery with major bleeding risk where possible; restart once haemostasis is secure"
+ ],
+ "monitor": [
+  "Signs of bleeding; haemoglobin if suspected",
+  "Heart rate and rhythm in those at risk of bradycardia",
+  "Breathlessness"
+ ],
+ "refs": [
+  "r3a_brilinta",
+  "d10_chance2",
+  "frontera2016"
+ ],
+ "check": [
+  "No approved reversal agent; NCS 2016 suggests platelet transfusion only for antiplatelet-associated ICH needing surgery; confirm current guidance"
+ ]
+}

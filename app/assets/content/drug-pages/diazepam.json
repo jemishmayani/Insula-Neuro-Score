@@ -1,0 +1,157 @@
+{
+ "summary": "Long-acting, highly lipid-soluble benzodiazepine. Enters the brain fast but redistributes quickly, so its anticonvulsant effect is short. Used IV or rectally for seizures, and for tetanus, muscle spasm and alcohol withdrawal.",
+ "adult": [
+  {
+   "for": "Convulsive status epilepticus",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.15 to 0.2 mg/kg, maximum 10 mg per dose; may repeat once (AES 2016)",
+      "US label: 5 to 10 mg every 10 to 15 minutes, maximum 30 mg",
+      "Follow with a longer-acting antiseizure drug because the effect wears off quickly"
+     ]
+    },
+    {
+     "route": "Rectal",
+     "lines": [
+      "0.2 mg/kg, maximum 20 mg, single dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Tetanus or severe muscle spasm",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "5 to 10 mg, then 5 to 10 mg every 3 to 4 hours as needed",
+      "Tetanus may need much larger doses or infusions under ICU care"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute alcohol withdrawal",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "10 mg, then 5 to 10 mg in 3 to 4 hours if needed"
+     ]
+    },
+    {
+     "route": "Oral",
+     "lines": [
+      "Symptom-triggered or fixed reducing regimens per local protocol"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Convulsive status epilepticus",
+   "routes": [
+    {
+     "route": "IV (3 months to 17 years)",
+     "lines": [
+      "0.2 mg/kg (maximum 8 mg) over 1 minute",
+      "If needed, 0.1 mg/kg (maximum 4 mg) 5 minutes later (US label)"
+     ]
+    },
+    {
+     "route": "Rectal",
+     "lines": [
+      "0.2 to 0.5 mg/kg, maximum 20 mg, single dose (AES 2016)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Tetanus",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "Infants over 30 days: 1 to 2 mg slowly, every 3 to 4 hours as needed",
+      "5 years and over: 5 to 10 mg every 3 to 4 hours as needed"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Safety in neonates 30 days or younger is not established.",
+ "renal": [
+  "Active metabolites are renally excreted: use caution and lower repeated doses",
+  "Propylene glycol in the injection can accumulate in kidney impairment"
+ ],
+ "hepatic": [
+  "CYP2C19 and CYP3A4 metabolism: half-life rises sharply in cirrhosis",
+  "Reduce dose; avoid in severe impairment (can precipitate encephalopathy)"
+ ],
+ "pregnancy": [
+  "Late-pregnancy use can cause neonatal hypotonia, hypothermia, sedation and withdrawal",
+  "Treat status epilepticus in pregnancy without delay"
+ ],
+ "lactation": [
+  "Passes into milk and the long half-life lets it build up in the infant",
+  "US label advises against breastfeeding during treatment; single doses are less of a concern"
+ ],
+ "moa": "Positive allosteric modulator of GABA-A receptors. High lipid solubility gives rapid brain entry, then redistribution to fat ends the clinical effect within about 30 minutes despite a half-life of 20 to 100 hours.",
+ "adverse": {
+  "common": [
+   "Neurological: drowsiness, ataxia, amnesia",
+   "Local: pain and thrombophlebitis with IV injection",
+   "Muscle weakness"
+  ],
+  "serious": [
+   "Respiratory depression and apnoea",
+   "Hypotension",
+   "Prolonged sedation in older adults and liver disease from accumulation of desmethyldiazepam",
+   "Dependence and withdrawal seizures after long use"
+  ]
+ },
+ "interactions": [
+  "Opioids and other sedatives: additive respiratory depression",
+  "CYP2C19 or CYP3A4 inhibitors (omeprazole, fluconazole, fluvoxamine): higher levels",
+  "Enzyme inducers (rifampicin, carbamazepine, phenytoin): lower levels",
+  "Valproate displaces diazepam from protein and raises free levels",
+  "Alcohol: additive CNS depression"
+ ],
+ "contra": [
+  "Hypersensitivity to diazepam",
+  "Acute narrow-angle glaucoma",
+  "Shock, coma or acute alcohol intoxication with depressed vital signs (injection)",
+  "Severe respiratory insufficiency, sleep apnoea, severe hepatic impairment, myasthenia gravis (oral products)"
+ ],
+ "cautions": [
+  "Older or debilitated adults: start with 2 to 5 mg",
+  "Reduce concurrent opioid doses by at least one-third"
+ ],
+ "boxed": [
+  "US class warning: with opioids, profound sedation, respiratory depression, coma and death",
+  "US class warning: abuse, misuse and addiction; dependence and life-threatening withdrawal if stopped abruptly"
+ ],
+ "admin": [
+  "Inject undiluted IV, no faster than 5 mg (1 mL) per minute, into a large vein",
+  "Do not mix or dilute with other drugs or fluids: it precipitates",
+  "Avoid small hand veins and intra-arterial injection",
+  "IM absorption is slow and erratic; prefer IV or rectal",
+  "Adsorbs to PVC tubing; avoid prolonged infusions through PVC"
+ ],
+ "monitor": [
+  "Airway, breathing and oxygen saturation",
+  "Blood pressure",
+  "Seizure recurrence after 20 to 30 minutes"
+ ],
+ "refs": [
+  "d02_diazepam_us",
+  "aes2016",
+  "ncs_se"
+ ],
+ "check": [
+  "Valproate protein-binding interaction and PVC adsorption rest on general pharmacology teaching"
+ ]
+}

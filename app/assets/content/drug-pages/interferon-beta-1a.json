@@ -1,0 +1,95 @@
+{
+ "summary": "Injected immunomodulatory cytokine for relapsing multiple sclerosis. A long-established, modestly effective option that is safe in pregnancy and breastfeeding.",
+ "adult": [
+  {
+   "for": "Relapsing MS: Rebif (subcutaneous)",
+   "routes": [
+    {
+     "route": "Subcutaneous",
+     "lines": [
+      "44 micrograms three times a week, on the same days, at least 48 hours apart",
+      "Titrate: 8.8 micrograms for 2 weeks, 22 micrograms for 2 weeks, then 44 micrograms",
+      "22 micrograms three times a week if the higher dose is not tolerated"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Relapsing MS: Avonex (intramuscular)",
+   "routes": [
+    {
+     "route": "Intramuscular",
+     "lines": [
+      "30 micrograms once a week",
+      "Optional titration in quarter-dose steps to full dose by week 4"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "No dosing recommendation under 18 years; adolescent safety data look similar to adults.",
+ "renal": [
+  "Use with care in severe kidney impairment; check kidney function"
+ ],
+ "hepatic": [
+  "Use with care in liver disease; check liver tests"
+ ],
+ "pregnancy": [
+  "Registry data show no rise in major malformations; may be used if clinically needed"
+ ],
+ "lactation": [
+  "Negligible amounts in milk; can be used while breastfeeding"
+ ],
+ "moa": "Binds type I interferon receptors and shifts immune responses: fewer pro-inflammatory cytokines, less T cell activation and reduced migration of immune cells across the blood-brain barrier.",
+ "adverse": {
+  "common": [
+   "Flu-like symptoms after injection, mostly in the first months",
+   "Injection site reactions (Rebif)",
+   "Raised liver enzymes, low white cells",
+   "Headache, depression"
+  ],
+  "serious": [
+   "Severe liver injury (rare)",
+   "Depression and suicidal thoughts",
+   "Thrombotic microangiopathy and nephrotic syndrome",
+   "Thyroid dysfunction",
+   "Injection site necrosis; seizures; worsening heart failure"
+  ]
+ },
+ "interactions": [
+  "Other hepatotoxic drugs: additive liver injury",
+  "Myelosuppressive drugs: more cytopenias",
+  "Antiseizure medicines: use with care in epilepsy"
+ ],
+ "contra": [
+  "Current severe depression or suicidal ideation",
+  "Hypersensitivity to interferon beta"
+ ],
+ "cautions": [
+  "History of depression or seizures",
+  "Heart disease",
+  "Thyroid, liver or kidney disease"
+ ],
+ "boxed": [],
+ "admin": [
+  "Take paracetamol or ibuprofen before each injection and for 24 hours after",
+  "Inject in the evening to sleep through flu-like effects",
+  "Rotate sites; let syringes reach room temperature first"
+ ],
+ "monitor": [
+  "Blood counts and liver tests at 1, 3 and 6 months, then periodically",
+  "Thyroid function at baseline and every 6 to 12 months if abnormal",
+  "Kidney function, urine protein and blood pressure",
+  "Mood"
+ ],
+ "refs": [
+  "r3n_rebif",
+  "d07_avonex",
+  "nice_ms",
+  "pi"
+ ],
+ "check": [
+  "Evening injection advice is general teaching"
+ ]
+}

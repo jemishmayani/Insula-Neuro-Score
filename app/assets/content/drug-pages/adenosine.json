@@ -1,0 +1,97 @@
+{
+ "summary": "Ultra-short-acting antiarrhythmic given as a rapid IV bolus. It converts supraventricular tachycardia and, in larger doses, gives seconds of asystole to soften an aneurysm during clipping.",
+ "adult": [
+  {
+   "for": "Paroxysmal supraventricular tachycardia",
+   "routes": [
+    {
+     "route": "Rapid IV bolus",
+     "lines": [
+      "6 mg followed at once by a saline flush",
+      "If no response in 1 to 2 minutes, 12 mg; may repeat 12 mg once",
+      "Use smaller doses (about 3 mg) through a central line"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Flow arrest during aneurysm clipping (off-label)",
+   "routes": [
+    {
+     "route": "Rapid IV bolus, central line",
+     "lines": [
+      "About 0.3 to 0.4 mg/kg ideal body weight",
+      "A median of 0.34 mg/kg gave about 57 seconds of profound hypotension (Guinn 2011)",
+      "External pacing pads on before the first dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Supraventricular tachycardia",
+   "routes": [
+    {
+     "route": "Rapid IV bolus",
+     "lines": [
+      "Under 50 kg: 0.05 to 0.1 mg/kg, increased by 0.05 to 0.1 mg/kg steps to a maximum single dose of 0.3 mg/kg (label)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Endogenous compound; used for SVT in pregnancy when needed"
+ ],
+ "lactation": [
+  "Very short half-life; no special precautions"
+ ],
+ "moa": "Activates A1 receptors in the AV node, briefly blocking conduction, and A2A receptors on vessels, causing vasodilation. Cleared from blood within seconds.",
+ "adverse": {
+  "common": [
+   "Flushing, chest tightness, dyspnoea",
+   "Headache, light-headedness",
+   "Brief sense of impending doom"
+  ],
+  "serious": [
+   "Prolonged asystole or heart block",
+   "Bronchospasm",
+   "Atrial fibrillation or ventricular arrhythmia"
+  ]
+ },
+ "interactions": [
+  "Dipyridamole: greatly enhances effect",
+  "Theophylline and caffeine: block effect",
+  "Carbamazepine: more heart block"
+ ],
+ "contra": [
+  "Second- or third-degree AV block or sick sinus syndrome without a pacemaker",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Asthma or COPD with bronchospasm",
+  "Heart transplant recipients are very sensitive"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give as fast as possible into a large vein, then flush with 20 mL saline",
+  "Record a rhythm strip during the dose"
+ ],
+ "monitor": [
+  "Continuous ECG",
+  "Blood pressure",
+  "Defibrillator and pacing ready"
+ ],
+ "refs": [
+  "r4_adenosine",
+  "p4_guinn2011"
+ ]
+}

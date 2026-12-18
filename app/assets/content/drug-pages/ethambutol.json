@@ -1,0 +1,118 @@
+{
+ "summary": "First-line TB drug used to protect the companion drugs from resistance. Its key risk is optic neuropathy, which is hard to detect in unconscious patients with TB meningitis and in young children.",
+ "adult": [
+  {
+   "for": "Tuberculosis",
+   "routes": [
+    {
+     "route": "Oral, daily",
+     "lines": [
+      "15 mg/kg (range 12 to 18) once daily (NTEP); maximum 1.6 g (ATS weight bands)",
+      "India: in HRZE and HRE FDCs (E 275 mg per tablet) by weight band",
+      "ATS by weight: 40 to 55 kg 800 mg; 56 to 75 kg 1200 mg; 76 to 90 kg 1600 mg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Tuberculous meningitis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "WHO and ATS: first 2 months only",
+      "NTEP STW 2022: continued as HRE for at least 10 months",
+      "ICMR adult TBM workflow 2022: dropped after 2 months because of toxicity"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Tuberculosis, including the 12-month TBM regimen",
+   "routes": [
+    {
+     "route": "Oral, daily",
+     "lines": [
+      "20 mg/kg (range 15 to 25) once daily; maximum 1.5 g (NTEP)",
+      "India: 100 mg tablets alongside the dispersible paediatric FDC"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Tuberculous meningitis, short intensive regimen (WHO 2022)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Not used: ethionamide 20 mg/kg (maximum 750 mg) replaces it, as it enters the CSF better"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Toxicity more likely as it is cleared by the kidney",
+  "Creatinine clearance below 30 mL/min or haemodialysis: 15 to 25 mg/kg three times a week, after dialysis (ATS)"
+ ],
+ "hepatic": [
+  "No dose change; useful in regimens for patients with liver disease"
+ ],
+ "pregnancy": [
+  "Safe in pregnancy"
+ ],
+ "lactation": [
+  "Compatible with breastfeeding"
+ ],
+ "moa": "Inhibits mycobacterial arabinosyl transferases, blocking arabinogalactan synthesis in the cell wall. Mainly bacteriostatic; enters CSF only when the meninges are inflamed.",
+ "adverse": {
+  "common": [
+   "Gut: nausea, abdominal pain",
+   "Metabolic: raised uric acid",
+   "Headache, dizziness"
+  ],
+  "serious": [
+   "Optic neuropathy: blurred vision, central scotoma, red-green colour loss; dose and duration related",
+   "Peripheral neuropathy",
+   "Hypersensitivity and rash; thrombocytopenia (rare)"
+  ]
+ },
+ "interactions": [
+  "Aluminium hydroxide antacids: reduce absorption; separate doses"
+ ],
+ "contra": [
+  "Existing optic neuritis, unless benefit clearly outweighs risk",
+  "Patients who cannot report visual change, unless benefit clearly outweighs risk",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Kidney impairment",
+  "Young children and unconscious patients",
+  "Diabetic or other existing eye disease"
+ ],
+ "boxed": [],
+ "admin": [
+  "Once daily, with food if it upsets the stomach",
+  "Tell patients to stop and report at once if vision changes"
+ ],
+ "monitor": [
+  "Baseline acuity, colour vision (Ishihara), fields and fundi, each eye separately",
+  "Ask about vision at every visit; repeat testing monthly at higher doses or in kidney impairment",
+  "Kidney function"
+ ],
+ "refs": [
+  "r3n_ethambutol",
+  "r3n_ats_tb2016",
+  "d07_who_tb5",
+  "d07_ntep_stw",
+  "d07_ntep_paed",
+  "r3n_icmr_tbm",
+  "pi"
+ ],
+ "check": [
+  "Monthly eye checks at higher doses or in kidney impairment is general teaching"
+ ]
+}

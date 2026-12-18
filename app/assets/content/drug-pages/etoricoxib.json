@@ -1,0 +1,115 @@
+{
+ "summary": "Once-daily selective COX-2 inhibitor for arthritis, acute gout and short-term pain, often prescribed in India for back pain. It is not FDA approved and is contraindicated after stroke or TIA and in uncontrolled hypertension.",
+ "adult": [
+  {
+   "for": "Osteoarthritis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "30 mg once daily; maximum 60 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Rheumatoid arthritis and ankylosing spondylitis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "60 mg once daily; maximum 90 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute gout",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "120 mg once daily, only while symptoms are acute; maximum 8 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Pain after dental surgery",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "90 mg once daily; maximum 3 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not for children or adolescents under 16 years (UK SmPC).",
+ "renal": [
+  "CrCl 30 mL/min or more: no change",
+  "CrCl under 30 mL/min: contraindicated"
+ ],
+ "hepatic": [
+  "Child-Pugh 5 to 6: maximum 60 mg/day",
+  "Child-Pugh 7 to 9: maximum 30 mg/day",
+  "Child-Pugh 10 or more: contraindicated"
+ ],
+ "pregnancy": [
+  "Contraindicated throughout pregnancy (UK SmPC)"
+ ],
+ "lactation": [
+  "Contraindicated during breastfeeding (UK SmPC)"
+ ],
+ "moa": "Selectively inhibits COX-2, giving analgesic and anti-inflammatory effects with less gastric injury and no platelet effect at usual doses. Loss of COX-2 prostacyclin may tip the balance toward thrombosis and raise blood pressure.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: hypertension, oedema",
+   "Gastrointestinal: dyspepsia, abdominal pain, diarrhoea",
+   "Nervous system: dizziness, headache",
+   "Liver: raised transaminases"
+  ],
+  "serious": [
+   "Cardiovascular: myocardial infarction and stroke, rising with dose and duration",
+   "Gastrointestinal: ulceration and bleeding (less than non-selective NSAIDs)",
+   "Renal: acute kidney injury",
+   "Skin and immune: anaphylaxis, angioedema, severe skin reactions"
+  ]
+ },
+ "interactions": [
+  "Warfarin: INR may rise",
+  "ACE inhibitors, ARBs and diuretics: weaker effect and renal risk",
+  "Lithium and methotrexate: raised levels and toxicity",
+  "Low-dose aspirin: more GI complications; do not stop aspirin used for prevention",
+  "Rifampicin: lowers etoricoxib levels"
+ ],
+ "contra": [
+  "Ischaemic heart disease, peripheral arterial disease or cerebrovascular disease (including previous stroke or TIA)",
+  "Heart failure NYHA II to IV",
+  "Hypertension persistently above 140/90 mmHg",
+  "Active peptic ulcer or GI bleeding; inflammatory bowel disease",
+  "CrCl under 30 mL/min; severe hepatic dysfunction",
+  "Pregnancy and breastfeeding",
+  "Aspirin- or NSAID-induced asthma, urticaria or angioedema"
+ ],
+ "cautions": [
+  "Cardiovascular risk factors (diabetes, smoking, high cholesterol)",
+  "Dehydration",
+  "Not FDA approved; doses follow the UK SmPC"
+ ],
+ "boxed": [],
+ "admin": [
+  "Once daily, with or without food",
+  "Use the lowest dose for the shortest time and review the need regularly"
+ ],
+ "monitor": [
+  "Blood pressure within 2 weeks of starting and periodically",
+  "Creatinine",
+  "Cardiovascular risk factors"
+ ],
+ "refs": [
+  "an_etoricoxib"
+ ]
+}

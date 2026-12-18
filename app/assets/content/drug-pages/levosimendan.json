@@ -1,0 +1,104 @@
+{
+ "summary": "Calcium sensitiser and vasodilator given as a 24 hour infusion for acutely decompensated heart failure. Active metabolites keep its effect going for days; it is not licensed in the US.",
+ "adult": [
+  {
+   "for": "Acutely decompensated severe chronic heart failure",
+   "routes": [
+    {
+     "route": "IV loading dose",
+     "lines": [
+      "6 to 12 micrograms/kg over 10 minutes",
+      "Use 6 micrograms/kg if already on IV vasodilators or inotropes",
+      "Many omit the load when systolic pressure is low"
+     ]
+    },
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.1 micrograms/kg/min for 24 hours",
+      "Reduce to 0.05 or stop for hypotension or tachycardia",
+      "Increase to 0.2 micrograms/kg/min if tolerated and more effect is needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Neurogenic stunned myocardium after SAH (off-label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Same infusion, usually without a load",
+      "Keep a vasopressor ready to protect CPP"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not recommended under 18 years because experience is very limited.",
+ "renal": [
+  "Caution in mild to moderate impairment; monitor for at least 5 days",
+  "Contraindicated if CrCl is below 30 mL/min (metabolites accumulate)"
+ ],
+ "hepatic": [
+  "Caution in mild to moderate impairment; monitor for at least 5 days",
+  "Contraindicated in severe liver impairment"
+ ],
+ "pregnancy": [
+  "No human data; animal studies show reproductive toxicity",
+  "Use only if the benefit outweighs the risk"
+ ],
+ "lactation": [
+  "Passes into milk in animals; do not breastfeed during treatment and while metabolites persist"
+ ],
+ "moa": "Binds cardiac troponin C and makes it more sensitive to calcium, so contraction improves without more calcium entry. It also opens ATP-sensitive potassium channels in vessels, causing dilatation.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: hypotension, headache, tachycardia, atrial fibrillation, extrasystoles",
+   "Hypokalaemia",
+   "Gastrointestinal: nausea, vomiting, diarrhoea",
+   "Fall in haemoglobin"
+  ],
+  "serious": [
+   "Ventricular tachycardia (very common) and rarely VF",
+   "Myocardial ischaemia",
+   "Prolonged hypotension for days, which may reduce cerebral perfusion"
+  ]
+ },
+ "interactions": [
+  "Isosorbide mononitrate and other vasodilators: marked hypotension",
+  "QT-prolonging drugs: additive QT effect",
+  "Sensitive CYP2C8 substrates (pioglitazone, repaglinide): avoid where possible"
+ ],
+ "contra": [
+  "Severe hypotension and tachycardia",
+  "Mechanical obstruction to ventricular filling or outflow",
+  "CrCl below 30 mL/min or severe liver impairment",
+  "History of torsades de pointes",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Correct hypovolaemia and potassium before starting",
+  "Long QTc, rapid AF or ongoing ischaemia",
+  "Anaemia with ischaemic heart disease"
+ ],
+ "boxed": [],
+ "admin": [
+  "Dilute only in 5% glucose: 10 mL in 500 mL gives 0.05 mg/mL; 5 mL in 500 mL gives 0.025 mg/mL",
+  "Infuse by pump through a peripheral or central line",
+  "Use within 24 hours of dilution"
+ ],
+ "monitor": [
+  "ECG, blood pressure and heart rate for at least 3 days after the infusion",
+  "Potassium and QTc",
+  "Urine output"
+ ],
+ "refs": [
+  "r3a_simdax"
+ ],
+ "check": [
+  "Use in stunned myocardium after SAH rests on case series, not trials",
+  "Confirm local availability; marketed in India, not in the US"
+ ]
+}

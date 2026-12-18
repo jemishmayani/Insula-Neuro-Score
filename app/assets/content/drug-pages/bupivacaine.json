@@ -1,0 +1,134 @@
+{
+ "summary": "Long-acting amide local anaesthetic for scalp blocks, infiltration, nerve blocks, epidurals and spinal anaesthesia. It is more cardiotoxic than lidocaine, and cardiac arrest from toxicity is hard to resuscitate.",
+ "adult": [
+  {
+   "for": "Scalp block and local infiltration",
+   "routes": [
+    {
+     "route": "Infiltration",
+     "lines": [
+      "0.25% solution: up to 175 mg plain or 225 mg with adrenaline"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Peripheral nerve block",
+   "routes": [
+    {
+     "route": "Perineural",
+     "lines": [
+      "0.25 to 0.5% solution: 25 to 175 mg plain or up to 225 mg with adrenaline"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epidural anaesthesia",
+   "routes": [
+    {
+     "route": "Lumbar epidural",
+     "lines": [
+      "0.25 to 0.5% solution, 10 to 20 mL (25 to 100 mg), in increments",
+      "0.75% (75 to 150 mg) only for non-obstetric surgery needing a dense block"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Spinal anaesthesia",
+   "routes": [
+    {
+     "route": "Intrathecal (hyperbaric 0.5% in glucose)",
+     "lines": [
+      "Usually 7.5 to 15 mg (1.5 to 3 mL), by procedure and patient height",
+      "Use only products labelled for spinal use"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maximum doses",
+   "routes": [
+    {
+     "route": "All routes combined",
+     "lines": [
+      "US label: may repeat every 3 hours; do not exceed 400 mg in 24 hours",
+      "UK SmPC: single dose up to 150 mg; no more than 2 mg/kg in any 4 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "The US label does not recommend bupivacaine under 12 years; continuous infusions in children have caused seizures. Paediatric caudal and regional doses are specialist anaesthetic practice.",
+ "renal": [
+  "Excreted by the kidney: toxicity risk may be higher; reduce repeat doses"
+ ],
+ "hepatic": [
+  "Moderate to severe impairment: consider lower doses and closer monitoring, especially with repeat doses"
+ ],
+ "pregnancy": [
+  "Obstetric epidural: use only 0.25% or 0.5%, in 3 to 5 mL increments, not more than 50 to 100 mg per dosing interval",
+  "0.75% is not for obstetric anaesthesia; paracervical block is contraindicated"
+ ],
+ "lactation": [
+  "Passes into milk in small amounts; use when clearly indicated; harm to the infant is unlikely"
+ ],
+ "moa": "Blocks voltage-gated sodium channels to stop nerve conduction, with a long sensory block. It binds cardiac sodium channels tightly and dissociates slowly, which explains its cardiotoxicity.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: hypotension and bradycardia after neuraxial block",
+   "Gastrointestinal: nausea and vomiting",
+   "Neuraxial: urinary retention, pruritus with added opioids"
+  ],
+  "serious": [
+   "Cardiac: ventricular arrhythmia, profound hypotension and cardiac arrest resistant to resuscitation",
+   "Nervous system: tinnitus, perioral numbness, agitation, seizures",
+   "Neuraxial: high or total spinal block, nerve injury",
+   "Blood: methaemoglobinaemia",
+   "Joint: chondrolysis with intra-articular infusions"
+  ]
+ },
+ "interactions": [
+  "Other local anaesthetics: additive toxicity",
+  "Class III antiarrhythmics (amiodarone): additive cardiac effects",
+  "Beta blockers: reduced clearance"
+ ],
+ "contra": [
+  "Obstetric paracervical block",
+  "IV regional anaesthesia (Bier block)",
+  "Hypersensitivity to amide local anaesthetics",
+  "0.75% for obstetric anaesthesia"
+ ],
+ "cautions": [
+  "Heart block, cardiovascular disease",
+  "Liver disease",
+  "Hypovolaemia before neuraxial block"
+ ],
+ "boxed": [
+  "Cardiac arrest with difficult resuscitation or death after epidural use in obstetrics, mostly with 0.75%; 0.75% is not recommended for obstetric anaesthesia"
+ ],
+ "admin": [
+  "Aspirate, use an epidural test dose and inject slowly in increments",
+  "Use preservative-free solutions for neuraxial use",
+  "Plain and hyperbaric (heavy) spinal solutions are different products: check the label",
+  "Label epidural lines and pumps; have lipid emulsion available (see lidocaine)"
+ ],
+ "monitor": [
+  "ECG, blood pressure and oxygen saturation",
+  "Early CNS symptoms of toxicity",
+  "Block height and motor function after neuraxial use"
+ ],
+ "refs": [
+  "ga_marcaine",
+  "ga_bupi_uk",
+  "ga_aoa_last",
+  "ga_asra_last",
+  "ismp_high",
+  "ismp_lasa"
+ ],
+ "check": [
+  "The spinal dose of 7.5 to 15 mg hyperbaric 0.5% rests on general practice; the hyperbaric product label was not read"
+ ]
+}

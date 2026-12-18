@@ -1,0 +1,108 @@
+{
+ "summary": "VMAT2 inhibitor that depletes presynaptic dopamine, used for Huntington's chorea, other hyperkinetic disorders and tardive dyskinesia. Can cause depression and suicidality.",
+ "adult": [
+  {
+   "for": "Huntington's chorea and other hyperkinetic disorders",
+   "routes": [
+    {
+     "route": "Oral tablet, UK schedule",
+     "lines": [
+      "12.5 to 25 mg/day to start, increased every 4 to 7 days",
+      "Split into two or three doses once titrating",
+      "Maximum 200 mg/day; no benefit at maximum within 7 days makes response unlikely"
+     ]
+    },
+    {
+     "route": "Oral tablet, US schedule",
+     "lines": [
+      "12.5 mg once daily for 1 week, then twice daily, rising by 12.5 mg weekly",
+      "Genotype CYP2D6 before exceeding 50 mg/day",
+      "Maximum 100 mg/day (37.5 mg per dose); poor metabolisers 50 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Tardive dyskinesia",
+   "routes": [
+    {
+     "route": "Oral tablet",
+     "lines": [
+      "12.5 mg/day to start, titrated to response",
+      "Stop if no clear benefit or side effects are not tolerated"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children are not established.",
+ "renal": [
+  "Not studied; titrate with care"
+ ],
+ "hepatic": [
+  "Contraindicated in any hepatic impairment: metabolism falls and half-life lengthens"
+ ],
+ "pregnancy": [
+  "Not recommended; reproductive toxicity in animals",
+  "Women who could become pregnant should use contraception"
+ ],
+ "lactation": [
+  "Contraindicated"
+ ],
+ "moa": "Reversibly inhibits vesicular monoamine transporter 2, so dopamine, serotonin and noradrenaline are not stored in vesicles and are broken down. Dopamine depletion reduces chorea.",
+ "adverse": {
+  "common": [
+   "Nervous system: sedation, drowsiness",
+   "Psychiatric: depression, anxiety, insomnia",
+   "Motor: parkinsonism, akathisia",
+   "Gut: nausea"
+  ],
+  "serious": [
+   "Depression and suicidality",
+   "Neuroleptic malignant syndrome",
+   "Dysphagia and aspiration pneumonia",
+   "QTc prolongation",
+   "Orthostatic hypotension and falls"
+  ]
+ },
+ "interactions": [
+  "MAO inhibitors: contraindicated; allow at least 14 days",
+  "Paroxetine, fluoxetine, quinidine (strong CYP2D6 inhibitors): halve the dose; US maximum 50 mg/day",
+  "Antipsychotics and other dopamine antagonists: more parkinsonism, NMS and QT effects",
+  "Levodopa: effect reduced",
+  "QT-prolonging drugs: caution",
+  "Alcohol and sedatives: additive sedation"
+ ],
+ "contra": [
+  "Active suicidality or poorly controlled depression",
+  "MAO inhibitors",
+  "Hepatic impairment",
+  "Parkinsonism or hypokinetic-rigid syndromes",
+  "Breastfeeding",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Huntington's disease: high background rate of depression",
+  "Congenital long QT or arrhythmia",
+  "Reduce the dose if akathisia, parkinsonism, depression or excessive sedation appear"
+ ],
+ "boxed": [
+  "Depression and suicidality, especially in Huntington's disease (US label)"
+ ],
+ "admin": [
+  "Give with or without food",
+  "After more than 5 days off, restart at 12.5 mg twice daily for 7 days, then titrate"
+ ],
+ "monitor": [
+  "Mood and suicidal thoughts at every visit",
+  "Swallowing",
+  "Parkinsonism and akathisia",
+  "ECG with other QT risks"
+ ],
+ "refs": [
+  "r3n_xenazine",
+  "pi"
+ ],
+ "check": []
+}

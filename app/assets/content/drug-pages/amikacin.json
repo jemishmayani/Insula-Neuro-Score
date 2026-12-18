@@ -1,0 +1,158 @@
+{
+ "summary": "Aminoglycoside antibiotic for serious Gram-negative infection, including Pseudomonas and Acinetobacter resistant to gentamicin. In neurosurgical units it is used for Gram-negative meningitis and ventriculitis, sometimes with intraventricular doses.",
+ "adult": [
+  {
+   "for": "Serious Gram-negative infection",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "15 mg/kg once daily, or 7.5 mg/kg every 12 hours",
+      "Maximum 1.5 g a day; usual course 7 to 10 days",
+      "Use twice-daily dosing in endocarditis and febrile neutropenia"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Gram-negative meningitis or ventriculitis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "15 mg/kg a day in 3 doses (every 8 hours), with peak and trough levels (IDSA 2017)"
+     ]
+    },
+    {
+     "route": "Intraventricular (specialist)",
+     "lines": [
+      "Usually 30 mg once daily (range 5 to 50 mg), given with IV therapy",
+      "Clamp the drain for 15 to 60 minutes after each dose",
+      "Adjust dose and interval to CSF levels, ventricle size and drain output"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Drug-resistant tuberculosis",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "Specialist regimens only; injectable agents are now rarely used in WHO and NTEP regimens"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Serious infection, 4 weeks to 12 years",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "15 to 20 mg/kg a day, once daily or as 7.5 mg/kg every 12 hours",
+      "Avoid once-daily dosing if creatinine clearance is below 20 mL/min/1.73 m2"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Neonates",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Term: 10 mg/kg first dose, then 7.5 mg/kg every 12 hours",
+      "Preterm: 7.5 mg/kg every 12 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Meningitis or ventriculitis, infants and children",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "22.5 mg/kg a day in 3 doses (every 8 hours), with levels (IDSA 2017)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Give a normal first dose of 7.5 mg/kg, then cut maintenance doses in line with creatinine clearance",
+  "Lengthen the interval by trough level; avoid once-daily dosing below 20 mL/min",
+  "Haemodialysis: 5 mg/kg after each session is a common regimen"
+ ],
+ "hepatic": [
+  "No dose change needed"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; aminoglycosides have caused irreversible congenital deafness",
+  "Use only for serious infection with no safer option, and tell the patient of the risk"
+ ],
+ "lactation": [
+  "Not known whether it enters breast milk; the label advises stopping either breastfeeding or the drug"
+ ],
+ "moa": "Binds the bacterial 30S ribosomal subunit and causes misreading of mRNA, killing bacteria in a concentration-dependent way. Its side chain protects it from many enzymes that inactivate gentamicin and tobramycin.",
+ "adverse": {
+  "common": [
+   "Kidney: rise in creatinine, usually reversible on stopping",
+   "Ear: tinnitus, high-frequency hearing loss, vertigo or unsteadiness",
+   "Skin: rash, injection-site pain"
+  ],
+  "serious": [
+   "Permanent cochlear or vestibular damage, more likely with high levels, long courses or the m.1555A>G mitochondrial variant",
+   "Acute kidney injury",
+   "Neuromuscular block and apnoea, especially after anaesthesia or neuromuscular blockers",
+   "Severe allergy or bronchospasm from the sulfite preservative in some products",
+   "Clostridioides difficile diarrhoea"
+  ]
+ },
+ "interactions": [
+  "Vancomycin, colistin, polymyxin B, amphotericin B, ciclosporin, tacrolimus, cisplatin: more kidney and ear toxicity; avoid together",
+  "Loop diuretics (furosemide): more ototoxicity, especially when given IV quickly",
+  "Neuromuscular blockers and anaesthetics: prolonged block and respiratory depression",
+  "Cephalosporins: more nephrotoxicity",
+  "Penicillins: inactivate amikacin if mixed; give separately",
+  "Bisphosphonates: more hypocalcaemia"
+ ],
+ "contra": [
+  "Hypersensitivity to amikacin",
+  "Previous serious reaction to any aminoglycoside",
+  "Sulfite allergy, for products containing sodium metabisulfite"
+ ],
+ "cautions": [
+  "Myasthenia gravis or parkinsonism: may worsen weakness",
+  "Known m.1555A>G variant or family history of aminoglycoside deafness: choose another drug",
+  "Older age, dehydration, kidney impairment and courses over 7 days"
+ ],
+ "boxed": [
+  "US label: ototoxicity, nephrotoxicity and neuromuscular block with respiratory paralysis; avoid other neurotoxic or nephrotoxic drugs and potent diuretics"
+ ],
+ "admin": [
+  "IV: dilute in 100 to 200 mL saline or 5% glucose and infuse over 30 to 60 minutes; infants over 1 to 2 hours",
+  "IM: same dose as IV",
+  "Never mix in the same bag or line with beta-lactams",
+  "Intraventricular: preservative-free product only, by a trained clinician"
+ ],
+ "monitor": [
+  "Trough level before the next dose and peak level where used; avoid peaks above 35 mg/L and troughs above 10 mg/L (US label)",
+  "Creatinine and urine output at least every 2 to 3 days",
+  "Hearing and balance; audiometry for courses beyond a week",
+  "CSF levels when given intraventricularly"
+ ],
+ "refs": [
+  "r3a_amikacin",
+  "d07_amikacin_uk",
+  "ab_idsa2017",
+  "pi"
+ ],
+ "check": [
+  "Intraventricular dose (30 mg, range 5 to 50 mg) is from the IDSA dosing table as usually quoted; confirm against the full guideline and local protocol"
+ ]
+}

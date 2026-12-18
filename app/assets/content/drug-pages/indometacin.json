@@ -1,0 +1,123 @@
+{
+ "summary": "Non-selective NSAID. In headache practice a complete response to indometacin defines paroxysmal hemicrania and hemicrania continua; it is also used for arthritis and gout.",
+ "adult": [
+  {
+   "for": "Paroxysmal hemicrania or hemicrania continua (diagnostic trial, off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start at least 150 mg/day in divided doses (ICHD-3)",
+      "Increase to 225 mg/day if needed to confirm response",
+      "Once controlled, find the lowest dose that keeps attacks away",
+      "Give with food and a proton pump inhibitor"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Arthritis, ankylosing spondylitis",
+   "routes": [
+    {
+     "route": "Rectal suppository",
+     "lines": [
+      "100 mg at night, repeated in the morning if needed"
+     ]
+    },
+    {
+     "route": "Oral capsules",
+     "lines": [
+      "50 to 200 mg/day in divided doses with food"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute gout",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "150 to 200 mg/day in divided doses until the attack settles, then reduce"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not recommended in children (safety not established in the UK SmPC). IV indometacin for patent ductus arteriosus in preterm neonates is a separate neonatal product.",
+ "renal": [
+  "Avoid in significant impairment; can cause acute kidney injury and hyperkalaemia",
+  "Use the lowest dose and check creatinine if unavoidable"
+ ],
+ "hepatic": [
+  "Use with caution; stop if liver tests rise",
+  "Avoid in severe impairment"
+ ],
+ "pregnancy": [
+  "Avoid from 20 weeks: fetal kidney damage and low amniotic fluid (FDA 2020)",
+  "Contraindicated in the third trimester: premature ductus closure"
+ ],
+ "lactation": [
+  "Contraindicated while breastfeeding in the UK SmPC"
+ ],
+ "moa": "Inhibits COX-1 and COX-2, cutting prostaglandin synthesis. Its unique effect in trigeminal autonomic headaches may involve lowering CSF pressure and nitric oxide pathways, beyond COX inhibition.",
+ "adverse": {
+  "common": [
+   "Nervous system: headache, dizziness, light-headedness (frequent with indometacin)",
+   "Gut: dyspepsia, nausea, abdominal pain",
+   "Fluid retention and raised blood pressure"
+  ],
+  "serious": [
+   "GI ulceration, bleeding and perforation",
+   "Heart attack and stroke risk with longer use",
+   "Acute kidney injury and hyperkalaemia",
+   "Bronchospasm in aspirin-sensitive asthma",
+   "Corneal deposits and retinal changes with long use"
+  ]
+ },
+ "interactions": [
+  "Anticoagulants, antiplatelets, SSRIs: bleeding",
+  "Lithium and methotrexate: toxicity",
+  "ACE inhibitors, ARBs and diuretics: kidney injury and weaker BP control",
+  "Potassium-sparing diuretics: hyperkalaemia; avoid with triamterene",
+  "Ciclosporin and tacrolimus: nephrotoxicity",
+  "Probenecid: raises indometacin levels",
+  "Other NSAIDs and aspirin: avoid combining"
+ ],
+ "contra": [
+  "Active or past peptic ulcer or GI bleeding",
+  "Aspirin or NSAID-induced asthma, urticaria or rhinitis",
+  "Severe heart failure",
+  "Proctitis or recent rectal bleeding (suppositories)",
+  "Third trimester of pregnancy and breastfeeding"
+ ],
+ "cautions": [
+  "Older age, steroids or anticoagulants: add gastroprotection",
+  "Hypertension, heart disease or stroke history",
+  "Epilepsy, parkinsonism or psychiatric illness: CNS effects may worsen"
+ ],
+ "boxed": [
+  "NSAIDs raise the risk of serious heart attack and stroke; avoid after coronary bypass surgery",
+  "NSAIDs can cause serious, sometimes fatal, GI bleeding, ulceration and perforation"
+ ],
+ "admin": [
+  "Take capsules with food or milk",
+  "Give a PPI with long-term use",
+  "Insert suppositories at night"
+ ],
+ "monitor": [
+  "Blood pressure and creatinine during long use",
+  "Haemoglobin and GI symptoms",
+  "Eye examination if used long term"
+ ],
+ "refs": [
+  "r3n_indometacin",
+  "r3n_ichd3",
+  "d09_fda_nsaid20"
+ ],
+ "check": [
+  "The US boxed NSAID warning is from the class labelling, not the UK suppository SmPC",
+  "Oral capsule doses for arthritis and gout are from general labelling; confirm with the Indian product leaflet"
+ ]
+}

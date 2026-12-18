@@ -1,0 +1,109 @@
+{
+ "summary": "Four-factor prothrombin complex concentrate contains factors II, VII, IX and X with proteins C and S. It is the first choice to reverse warfarin in intracranial haemorrhage and an option for factor Xa inhibitors.",
+ "adult": [
+  {
+   "for": "Warfarin or other VKA reversal with major bleeding (Kcentra label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "INR 2 to under 4: 25 units/kg (maximum 2,500 units)",
+      "INR 4 to 6: 35 units/kg (maximum 3,500 units)",
+      "INR above 6: 50 units/kg (maximum 5,000 units)",
+      "Give vitamin K 10 mg IV at the same time",
+      "Repeat dosing is not recommended"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "VKA-associated ICH (guidelines)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "INR 2.0 or more: PCC preferred over plasma",
+      "INR 1.3 to 1.9: PCC is reasonable",
+      "Recheck INR 15 to 60 minutes after the dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Factor Xa inhibitor (apixaban, rivaroxaban) or dabigatran ICH when specific antidote unavailable",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "50 units/kg",
+      "Give activated charcoal if the last dose was within 2 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children have not been studied; dosing is specialist only.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "No dose change; in liver disease the INR may not reflect bleeding risk"
+ ],
+ "pregnancy": [
+  "No human or animal data; use only if clearly needed"
+ ],
+ "lactation": [
+  "No data; use only if clearly needed"
+ ],
+ "moa": "Directly replaces the vitamin K-dependent clotting factors that warfarin depletes, correcting the INR within minutes. Factor VII lasts about 5 hours, so vitamin K is needed to sustain the effect.",
+ "adverse": {
+  "common": [
+   "Headache, nausea, vomiting",
+   "Cardiovascular: hypotension, tachycardia",
+   "Hypokalaemia"
+  ],
+  "serious": [
+   "Arterial and venous thrombosis: stroke, MI, PE, DVT",
+   "Hypersensitivity and anaphylaxis",
+   "Heparin-induced thrombocytopenia with heparin-containing products"
+  ]
+ },
+ "interactions": [
+  "Tranexamic acid and other antifibrinolytics: higher thrombosis risk",
+  "Other procoagulants (factor VIIa, andexanet): avoid combining",
+  "Do not mix with other drugs in the line"
+ ],
+ "contra": [
+  "Disseminated intravascular coagulation",
+  "Known heparin-induced thrombocytopenia (products contain heparin)",
+  "Anaphylaxis to the product or its components"
+ ],
+ "cautions": [
+  "Recent thrombosis, MI, stroke or unstable angina within 3 months",
+  "Products differ in factor content (3-factor vs 4-factor); check the vial",
+  "Made from human plasma: small infection risk"
+ ],
+ "boxed": [
+  "Fatal and non-fatal arterial and venous thromboembolic events; weigh reversal benefit against thrombosis risk"
+ ],
+ "admin": [
+  "Reconstitute and start within 4 hours",
+  "Infuse at 0.12 mL/kg/min (about 3 units/kg/min), maximum 210 units/min",
+  "Dose is in factor IX units; use actual weight up to 100 kg"
+ ],
+ "monitor": [
+  "INR 15 to 60 minutes after the dose and again at 6 to 8 hours",
+  "Haematoma size on repeat imaging",
+  "Signs of thrombosis"
+ ],
+ "refs": [
+  "d04_kcentra",
+  "frontera2016",
+  "aha_ich"
+ ],
+ "check": [
+  "Several hospitals use fixed doses (for example 1,500 to 2,000 units); follow local protocol",
+  "Confirm which PCC products and strengths are stocked in India"
+ ]
+}

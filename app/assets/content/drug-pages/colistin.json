@@ -1,0 +1,120 @@
+{
+ "summary": "Polymyxin (colistimethate) reserved for carbapenem-resistant Gram-negative infection such as Acinetobacter. For ventriculitis it is given intraventricularly as well as IV because CSF penetration is poor.",
+ "adult": [
+  {
+   "for": "Carbapenem-resistant ventriculitis or meningitis (with IV therapy)",
+   "routes": [
+    {
+     "route": "Intraventricular (specialist)",
+     "lines": [
+      "125,000 IU (about 4 mg CBA) once daily (UK SmPC); IDSA 2017 lists about 10 mg CBA daily",
+      "Preservative-free only; clamp the drain 15 to 60 minutes after the dose",
+      "Continue until CSF cultures are negative, with IV colistin"
+     ]
+    },
+    {
+     "route": "IV",
+     "lines": [
+      "Give the systemic regimen below with the intraventricular doses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Systemic carbapenem-resistant Gram-negative infection",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Loading 9 million IU (300 mg CBA) over 30 to 60 minutes",
+      "Maintenance 9 million IU a day in 2 to 3 doses (UK); consensus 300 to 360 mg CBA a day in 2 doses",
+      "First maintenance dose 12 to 24 hours after the load",
+      "Combine with at least one other active drug for invasive CRE"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Systemic infection (40 kg or less)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "75,000 to 150,000 IU/kg a day in 3 divided doses, by lean body weight",
+      "Over 40 kg: adult dosing",
+      "No data on a loading dose or kidney dosing in children"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "No paediatric intraventricular dose is given in the SmPC; specialist microbiology advice only.",
+ "renal": [
+  "Give the full loading dose whatever the kidney function",
+  "CrCl 30 to 49 mL/min: 5.5 to 7.5 million IU a day",
+  "CrCl 10 to 29 mL/min: 4.5 to 5.5 million IU a day; under 10 mL/min: 3.5 million IU a day",
+  "Haemodialysis and CRRT: follow the polymyxin consensus doses and give after dialysis"
+ ],
+ "hepatic": [
+  "No data; use with care"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; possible fetal toxicity; use only for life-threatening infection"
+ ],
+ "lactation": [
+  "Passes into milk; use only if clearly needed"
+ ],
+ "moa": "Cationic polypeptide that binds lipopolysaccharide and disrupts the Gram-negative outer and inner membranes. Colistimethate is an inactive prodrug converted slowly to colistin.",
+ "adverse": {
+  "common": [
+   "Kidney: rising creatinine",
+   "Nervous system: perioral and limb paraesthesia, dizziness",
+   "Local: pain at injection site"
+  ],
+  "serious": [
+   "Acute kidney injury (about 20 to 50%), dose-related and usually reversible",
+   "Neuromuscular blockade with apnoea, more in kidney impairment and myasthenia",
+   "Confusion, slurred speech, visual disturbance, psychosis",
+   "Chemical ventriculitis with intraventricular use",
+   "Pseudo-Bartter syndrome"
+  ]
+ },
+ "interactions": [
+  "Neuromuscular blockers: prolonged block and apnoea",
+  "Aminoglycosides: avoid; additive kidney and neuromuscular toxicity",
+  "Vancomycin, amphotericin B, contrast, cephalosporins: more kidney injury",
+  "Macrolides and fluoroquinolones: caution in myasthenia"
+ ],
+ "contra": [
+  "Hypersensitivity to colistimethate or polymyxin B"
+ ],
+ "cautions": [
+  "Myasthenia gravis: use with great caution",
+  "Units cause errors: million IU (UK, EU, India) versus mg CBA (US); 1 million IU is about 33 mg CBA",
+  "Never prescribe in mg of colistimethate sodium",
+  "Polymyxin B is preferred for systemic use where available; colistin for lower urinary infection"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV infusion over 30 to 60 minutes in 50 mL sodium chloride 0.9%",
+  "Bolus up to 2 million IU over 5 minutes only through an implanted port",
+  "Intraventricular: preservative-free, small volume, aseptic technique, by trained staff"
+ ],
+ "monitor": [
+  "Creatinine and urine output daily",
+  "Neurological symptoms, muscle power and breathing effort",
+  "Electrolytes",
+  "CSF cultures and cell counts during intraventricular therapy"
+ ],
+ "refs": [
+  "nm_colomycin",
+  "nm_colymycin",
+  "nm_tsuji",
+  "ab_idsa2017"
+ ],
+ "check": [
+  "Intraventricular dose: SmPC 125,000 IU differs from the IDSA 2017 table figure (about 10 mg CBA); follow local microbiology protocol"
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "summary": "Ultra-short-acting opioid broken down by blood and tissue esterases, so its effect ends within minutes whatever the duration. Ideal for neuroanaesthesia when a fast neurological assessment is needed.",
+ "adult": [
+  {
+   "for": "Induction of anaesthesia",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.5 to 1 microgram/kg/min with a hypnotic",
+      "Optional bolus 1 microgram/kg over at least 30 seconds"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance of anaesthesia",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Start 0.25 micrograms/kg/min with propofol or isoflurane",
+      "Range 0.05 to 2 micrograms/kg/min; boluses 0.5 to 1 microgram/kg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Ventilated ICU patients",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Start 0.1 to 0.15 micrograms/kg/min",
+      "Titrate by 0.025 micrograms/kg/min at least 5 minutes apart; usual maximum 0.74",
+      "Add a sedative if 0.2 micrograms/kg/min is not enough; no boluses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Maintenance of anaesthesia",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "1 to 12 years: 0.25 micrograms/kg/min, range 0.05 to 1.3 micrograms/kg/min (US label)",
+      "Birth to 2 months: 0.4 micrograms/kg/min with nitrous oxide, range 0.4 to 1 microgram/kg/min (US label)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "UK SmPCs restrict use in young infants; follow local paediatric anaesthetic guidance.",
+ "renal": [
+  "No dose change: esterase metabolism; the acid metabolite has negligible activity"
+ ],
+ "hepatic": [
+  "No dose change; patients with severe liver disease may be more sensitive to respiratory depression"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; used in labour PCA in some units with one-to-one monitoring"
+ ],
+ "lactation": [
+  "Unknown passage into milk, but very short half-life; breastfeeding can resume after recovery"
+ ],
+ "moa": "Selective mu-opioid agonist with an ester link hydrolysed by non-specific esterases. Context-sensitive half-time stays about 3 to 4 minutes regardless of infusion length.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: bradycardia, hypotension",
+   "Gastrointestinal: nausea and vomiting",
+   "Shivering on emergence"
+  ],
+  "serious": [
+   "Respiratory depression and apnoea",
+   "Muscle rigidity with boluses",
+   "Rebound pain and opioid-induced hyperalgesia without transition analgesia",
+   "Acute tolerance with high-dose infusions"
+  ]
+ },
+ "interactions": [
+  "Propofol, volatile agents and benzodiazepines: additive respiratory depression and hypotension; reduce doses",
+  "Beta blockers and calcium-channel blockers: more bradycardia and hypotension"
+ ],
+ "contra": [
+  "Epidural or intrathecal use (contains glycine)",
+  "Sole agent for induction",
+  "Hypersensitivity to remifentanil or fentanyl analogues"
+ ],
+ "cautions": [
+  "Plan longer-acting analgesia before stopping",
+  "Older adults: halve starting doses",
+  "Obesity: dose on ideal body weight"
+ ],
+ "boxed": [
+  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
+  "US class warning: risk with benzodiazepines or other CNS depressants"
+ ],
+ "admin": [
+  "Reconstitute and dilute to 20 to 250 micrograms/mL; often 50 micrograms/mL in adults",
+  "Give by infusion pump into a fast-flowing line close to the cannula",
+  "Flush or remove the line after stopping to avoid an accidental bolus",
+  "Check concentration and pump units: rates are in micrograms/kg/min"
+ ],
+ "monitor": [
+  "Continuous ECG, blood pressure, oxygen saturation and end-tidal CO2",
+  "Pain on emergence",
+  "Muscle rigidity after boluses"
+ ],
+ "refs": [
+  "op_remi_us",
+  "op_remi_uk",
+  "op_padis"
+ ],
+ "check": [
+  "Paediatric doses from the US label; UK age limits differ by product"
+ ]
+}

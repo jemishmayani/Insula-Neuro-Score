@@ -1,0 +1,87 @@
+{
+ "summary": "Muscle relaxant used for short courses as an add-on for painful muscle contracture in acute spinal conditions. EU limits it to 7 days orally or 5 days IM because a metabolite damages dividing cells.",
+ "adult": [
+  {
+   "for": "Painful muscle contracture in acute spinal pathology (16 years and older)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "8 mg every 12 hours",
+      "Maximum 16 mg/day, for no more than 7 days"
+     ]
+    },
+    {
+     "route": "IM",
+     "lines": [
+      "4 mg every 12 hours",
+      "Maximum 8 mg/day, for no more than 5 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Contraindicated under 16 years.",
+ "renal": [
+  "No data; keep to the short course and lowest dose"
+ ],
+ "hepatic": [
+  "Avoid in liver disease; hepatitis has been reported, mostly with NSAIDs or paracetamol"
+ ],
+ "pregnancy": [
+  "Contraindicated throughout pregnancy (aneuploidy risk)",
+  "Women of childbearing potential must use effective contraception"
+ ],
+ "lactation": [
+  "Contraindicated"
+ ],
+ "moa": "Acts as a GABA-A receptor modulator with a myorelaxant effect; it also antagonises glycine receptors, which explains its proconvulsant risk. Its metabolite 3-demethylthiocolchicine can cause abnormal chromosome numbers in dividing cells.",
+ "adverse": {
+  "common": [
+   "Gut: diarrhoea and stomach pain, also nausea and vomiting",
+   "Nervous system: drowsiness",
+   "Skin: itching, urticaria"
+  ],
+  "serious": [
+   "Seizures, especially in epilepsy or brain injury",
+   "Angioedema and anaphylaxis, mainly after IM injection",
+   "Vasovagal syncope after IM injection",
+   "Cytolytic or cholestatic hepatitis"
+  ]
+ },
+ "interactions": [
+  "NSAIDs and paracetamol: severe hepatitis reported with combined use (Indian label)",
+  "Other sedatives and alcohol: more drowsiness"
+ ],
+ "contra": [
+  "Pregnancy and breastfeeding",
+  "Women of childbearing potential without contraception",
+  "Under 16 years",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Epilepsy, recent craniotomy or head injury: avoid or use with great care",
+  "Men: possible effect on fertility from aneuploidy",
+  "Indian fixed-dose combinations with aceclofenac or etoricoxib: check the course length"
+ ],
+ "boxed": [
+  "EMA 2013: restricted to short courses at limited doses because a metabolite causes aneuploidy, a risk for birth defects, miscarriage, reduced male fertility and cancer"
+ ],
+ "admin": [
+  "Stop if diarrhoea develops",
+  "Confirm a woman is not pregnant before starting"
+ ],
+ "monitor": [
+  "Pregnancy status",
+  "Seizures in at-risk patients",
+  "Liver symptoms if combined with an NSAID or paracetamol"
+ ],
+ "refs": [
+  "pn_ema_tcc",
+  "pn_myoril_in"
+ ],
+ "check": [
+  "Renal dosing is not addressed in the EMA or Indian labels read"
+ ]
+}

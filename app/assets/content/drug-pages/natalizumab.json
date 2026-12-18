@@ -1,0 +1,96 @@
+{
+ "summary": "Humanised antibody against alpha-4 integrin that stops leucocytes entering the CNS. A high-efficacy therapy for highly active relapsing-remitting MS; the key risk is progressive multifocal leukoencephalopathy.",
+ "adult": [
+  {
+   "for": "Highly active or rapidly evolving severe relapsing-remitting MS",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "300 mg every 4 weeks, diluted in 100 mL sodium chloride 0.9%, infused over about 1 hour",
+      "Never give as a bolus",
+      "Reassess if no benefit after 6 months, and again after 2 years because PML risk rises"
+     ]
+    },
+    {
+     "route": "Extended interval dosing",
+     "lines": [
+      "Every 6 weeks has been suggested to lower PML risk in anti-JCV positive patients; efficacy is not established"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy under 18 years are not established.",
+ "renal": [
+  "Not studied; population pharmacokinetics suggest no dose change"
+ ],
+ "hepatic": [
+  "Not studied; no dose change expected",
+  "Stop if significant liver injury develops"
+ ],
+ "pregnancy": [
+  "Consider stopping if pregnancy occurs, weighing the risk of MS returning",
+  "Exposure late in pregnancy can cause neonatal thrombocytopenia and anaemia; check the baby's blood count"
+ ],
+ "lactation": [
+  "Passes into breast milk; the UK SmPC advises stopping breastfeeding during treatment"
+ ],
+ "moa": "Binds the alpha-4 subunit of integrins on leucocytes and blocks their attachment to VCAM-1 on brain endothelium, so far fewer immune cells cross into the CNS.",
+ "adverse": {
+  "common": [
+   "Infection: urinary and nasopharyngeal infections",
+   "General: headache, fatigue, dizziness, joint pain",
+   "Infusion: urticaria and mild infusion reactions"
+  ],
+  "serious": [
+   "Progressive multifocal leukoencephalopathy, up to about 6 months after the last dose",
+   "Herpes encephalitis, meningitis and acute retinal necrosis",
+   "Anaphylaxis, usually within 2 hours of the infusion",
+   "Liver injury",
+   "Thrombocytopenia",
+   "Persistent neutralising antibodies with loss of effect"
+  ]
+ },
+ "interactions": [
+  "Other disease-modifying, immunosuppressive or antineoplastic drugs: contraindicated",
+  "Short courses of corticosteroids for relapses: acceptable",
+  "Live vaccines: avoid",
+  "IVIg or plasma exchange: can disturb anti-JCV antibody results"
+ ],
+ "contra": [
+  "PML",
+  "Raised risk of opportunistic infection, including immunocompromise",
+  "Combination with other DMTs",
+  "Active malignancy, except basal cell carcinoma",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Prior immunosuppressant use and anti-JCV antibodies raise PML risk",
+  "Older adults over 65: not recommended for lack of data",
+  "Restarting after 6 months off: return to full observation for the next 12 infusions"
+ ],
+ "boxed": [
+  "Progressive multifocal leukoencephalopathy: risk rises with anti-JCV antibodies, treatment beyond 2 years and prior immunosuppressants (US label)"
+ ],
+ "admin": [
+  "Dilute 300 mg (15 mL) in 100 mL sodium chloride 0.9%; mix gently, do not shake",
+  "Infuse over about 1 hour",
+  "Observe during and for 1 hour after each of the first 12 infusions"
+ ],
+ "monitor": [
+  "Anti-JCV antibody index every 6 months while negative",
+  "MRI at baseline and at least yearly; abbreviated MRI every 3 to 6 months in higher PML risk",
+  "Liver function",
+  "New neurological, cognitive or visual symptoms"
+ ],
+ "refs": [
+  "r3n_tysabri",
+  "nice_ms",
+  "pi"
+ ],
+ "check": [
+  "Extended interval dosing is not in the licence; check local MS service protocol"
+ ]
+}

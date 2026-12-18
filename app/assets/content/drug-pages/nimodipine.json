@@ -1,0 +1,100 @@
+{
+ "summary": "Calcium channel blocker given for 21 days after aneurysmal subarachnoid haemorrhage to reduce delayed ischaemic deficits and improve outcome. Its main problem is hypotension.",
+ "adult": [
+  {
+   "for": "Aneurysmal SAH, prevention of delayed cerebral ischaemia",
+   "routes": [
+    {
+     "route": "Oral or nasogastric",
+     "lines": [
+      "60 mg every 4 hours for 21 days, started within 96 hours",
+      "Give 1 hour before or 2 hours after feeds",
+      "If blood pressure falls, give 30 mg every 2 hours (same daily dose)"
+     ]
+    },
+    {
+     "route": "IV infusion (0.02%, central line)",
+     "lines": [
+      "1 mg/h (about 15 micrograms/kg/h) for 2 hours",
+      "Then 2 mg/h if blood pressure is stable",
+      "Start at 0.5 mg/h if under 70 kg or blood pressure is unstable",
+      "Give for 5 to 14 days; oral plus IV course no longer than 21 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy under 18 years are not established.",
+ "renal": [
+  "No dose change; under 1% excreted unchanged",
+  "With the IV form, monitor kidney function if on nephrotoxic drugs"
+ ],
+ "hepatic": [
+  "Cirrhosis: 30 mg every 4 hours orally",
+  "Monitor blood pressure and pulse closely"
+ ],
+ "pregnancy": [
+  "Animal studies show fetal harm; no adequate human data",
+  "Use only when the maternal benefit justifies it; SAH treatment usually does"
+ ],
+ "lactation": [
+  "Passes into milk at levels near maternal plasma",
+  "UK advice is not to breastfeed during treatment"
+ ],
+ "moa": "Blocks L-type calcium channels, with a stronger effect on brain arteries because it is lipophilic. It improves outcome after SAH without reliably reversing angiographic vasospasm, so neuroprotection is the likely mechanism.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: hypotension (about 5%), flushing, headache",
+   "Gastrointestinal: nausea, diarrhoea",
+   "Raised liver enzymes"
+  ],
+  "serious": [
+   "Hypotension worsening cerebral ischaemia",
+   "Cardiac arrest and death after capsule contents were injected IV",
+   "Paralytic ileus (rare)",
+   "Thrombocytopenia (IV form, uncommon)"
+  ]
+ },
+ "interactions": [
+  "Strong CYP3A4 inducers (phenytoin, carbamazepine, phenobarbital, rifampicin): levels fall sharply, avoid",
+  "Strong CYP3A4 inhibitors (clarithromycin, ketoconazole, ritonavir): avoid, risk of severe hypotension",
+  "Moderate inhibitors (diltiazem, verapamil, fluconazole, erythromycin): watch blood pressure",
+  "Valproate and cimetidine raise levels",
+  "Other antihypertensives: additive hypotension",
+  "Grapefruit juice raises levels"
+ ],
+ "contra": [
+  "No contraindications in the US oral label",
+  "Strong CYP3A4 inducers or inhibitors (avoid)",
+  "IV form: within a month of MI or unstable angina",
+  "Never inject capsule or tablet contents IV"
+ ],
+ "cautions": [
+  "Systolic pressure below 100 mmHg",
+  "Cerebral oedema or very raised ICP",
+  "IV form contains about 24% ethanol and reacts with PVC"
+ ],
+ "boxed": [],
+ "admin": [
+  "Use oral (enteral) syringes only for liquid doses",
+  "Via tube: give the dose, then flush with 10 to 20 mL saline",
+  "IV: central line, pump, with a co-infusion of about 40 mL/h; polyethylene tubing only",
+  "India: 30 mg tablets are standard, so 60 mg is two tablets"
+ ],
+ "monitor": [
+  "Blood pressure before and after each dose",
+  "Neurological checks for delayed ischaemia",
+  "Liver enzymes; platelets with the IV form"
+ ],
+ "refs": [
+  "d04_nymalize",
+  "d04_nimotop_iv",
+  "aha_sah",
+  "ismp_lasa"
+ ],
+ "check": [
+  "The 30 mg every 2 hours schedule is common practice, not a label dose",
+  "Confirm Indian IV and tablet strengths stocked locally"
+ ]
+}

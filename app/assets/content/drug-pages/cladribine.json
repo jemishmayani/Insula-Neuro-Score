@@ -1,0 +1,106 @@
+{
+ "summary": "Oral purine analogue that causes lasting reduction of B and T lymphocytes. Given as two short treatment courses a year apart for highly active relapsing MS, with no treatment in years 3 and 4.",
+ "adult": [
+  {
+   "for": "Highly active relapsing MS",
+   "routes": [
+    {
+     "route": "Oral tablet (10 mg)",
+     "lines": [
+      "Cumulative 3.5 mg/kg over 2 years: 1.75 mg/kg in each treatment year",
+      "Each year: two treatment weeks, at the start of month 1 and month 2",
+      "Each treatment week: 10 or 20 mg once daily for 4 to 5 days, by weight band"
+     ]
+    },
+    {
+     "route": "Weight bands (tablets per week, week 1 then week 2)",
+     "lines": [
+      "40 to under 50 kg: 4 and 4",
+      "50 to under 60 kg: 5 and 5; 60 to under 70 kg: 6 and 6; 70 to under 80 kg: 7 and 7",
+      "80 to under 90 kg: 8 and 7; 90 to under 100 kg: 9 and 8",
+      "100 to under 110 kg: 10 and 9; 110 kg and over: 10 and 10"
+     ]
+    },
+    {
+     "route": "Before each treatment year",
+     "lines": [
+      "Lymphocytes normal before year 1 and at least 800 cells/mm3 before year 2",
+      "Year 2 may be delayed up to 6 months for lymphocytes to recover"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not established under 18 years.",
+ "renal": [
+  "CrCl 60 to 89 mL/min: no dose change",
+  "CrCl under 60 mL/min: contraindicated"
+ ],
+ "hepatic": [
+  "Moderate or severe impairment (Child-Pugh above 6): not recommended"
+ ],
+ "pregnancy": [
+  "Contraindicated; teratogenic in animals",
+  "Exclude pregnancy before each treatment year",
+  "Contraception for at least 6 months after the last dose in women and 3 months in men"
+ ],
+ "lactation": [
+  "Contraindicated during treatment and for 1 week after the last dose"
+ ],
+ "moa": "A deoxyadenosine analogue that is phosphorylated inside lymphocytes, which have high deoxycytidine kinase activity. The active nucleotide builds up and kills the cells, causing a selective, sustained fall in B and T cells followed by gradual reconstitution.",
+ "adverse": {
+  "common": [
+   "Blood: lymphopenia, often grade 3 for months",
+   "Infection: herpes zoster, oral herpes",
+   "Skin: rash, alopecia"
+  ],
+  "serious": [
+   "Severe lymphopenia below 200 cells/mm3",
+   "Opportunistic infection and tuberculosis reactivation",
+   "Malignancy",
+   "Liver injury",
+   "Hypersensitivity"
+  ]
+ },
+ "interactions": [
+  "Other oral medicines: take at least 3 hours apart on treatment days",
+  "ENT1, CNT3 or BCRP inhibitors (eltrombopag, nifedipine, ciclosporin): avoid on treatment days",
+  "Strong BCRP or P-gp inducers (rifampicin, St John's wort): may lower exposure",
+  "Interferon beta and other immunosuppressants: additive lymphopenia",
+  "Live vaccines: not within 4 to 6 weeks before treatment or while white cells are low"
+ ],
+ "contra": [
+  "HIV infection",
+  "Active chronic infection such as TB or hepatitis",
+  "Active malignancy",
+  "Starting in immunocompromised patients",
+  "CrCl under 60 mL/min",
+  "Pregnancy and breastfeeding"
+ ],
+ "cautions": [
+  "Previous or current malignancy: weigh risk carefully",
+  "Varicella antibody negative: vaccinate first",
+  "Transfusion: irradiate cellular blood products"
+ ],
+ "boxed": [
+  "Malignancy and risk of teratogenicity (US label)"
+ ],
+ "admin": [
+  "Swallow whole with water, with or without food; do not chew",
+  "Handle with dry hands and wash hands afterwards",
+  "Missed dose: take the same day if remembered; otherwise extend the treatment week by one day"
+ ],
+ "monitor": [
+  "Lymphocytes before each year and at 2 and 6 months after each course",
+  "TB, hepatitis B and C screening and liver tests before years 1 and 2",
+  "Varicella antibodies",
+  "Consider herpes prophylaxis if lymphocytes fall below 200 cells/mm3"
+ ],
+ "refs": [
+  "r3n_mavenclad",
+  "nice_ms",
+  "pi"
+ ],
+ "check": []
+}

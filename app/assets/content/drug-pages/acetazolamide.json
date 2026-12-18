@@ -1,0 +1,144 @@
+{
+ "summary": "Carbonic anhydrase inhibitor used to lower CSF production in idiopathic intracranial hypertension, as an add-on in epilepsy, for glaucoma, and to prevent acute mountain sickness.",
+ "adult": [
+  {
+   "for": "Idiopathic intracranial hypertension (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "IIHTT: 500 mg twice daily, increased by 250 mg/day each week as tolerated",
+      "Maximum 4 g/day; many tolerate only 1 to 2 g/day",
+      "UK consensus: common start 250 to 500 mg twice daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epilepsy (add-on, including catamenial seizures)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "250 to 1000 mg/day in divided doses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Glaucoma",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "250 mg to 1 g per 24 hours, divided above 250 mg"
+     ]
+    },
+    {
+     "route": "IV (acetazolamide sodium, where stocked)",
+     "lines": [
+      "500 mg for acute angle closure before definitive treatment"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute mountain sickness prevention",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "500 to 1000 mg/day in divided doses, starting 24 to 48 hours before ascent",
+      "Continue for at least 48 hours at altitude"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Epilepsy (UK SmPC)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "8 to 30 mg/kg/day in divided doses",
+      "Maximum 750 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Paediatric IIH dosing is off-label and specialist only.",
+ "renal": [
+  "Contraindicated in marked kidney disease",
+  "Accumulates and worsens acidosis in impairment; reduce dose or lengthen interval"
+ ],
+ "hepatic": [
+  "Contraindicated in marked liver disease and cirrhosis: can precipitate hepatic encephalopathy"
+ ],
+ "pregnancy": [
+  "Teratogenic in animals; UK SmPC advises against use, especially in the first trimester",
+  "In IIH, discuss risks and consider stopping during pregnancy"
+ ],
+ "lactation": [
+  "Low levels in milk; harm unlikely, but use with great caution"
+ ],
+ "moa": "Inhibits carbonic anhydrase in the choroid plexus, kidney and eye, reducing CSF and aqueous humour production and causing a bicarbonate diuresis. The resulting metabolic acidosis also raises the seizure threshold and stimulates breathing at altitude.",
+ "adverse": {
+  "common": [
+   "Nervous system: tingling of hands, feet and lips, fatigue, low mood",
+   "Taste: carbonated drinks taste flat or metallic",
+   "Gut: nausea, diarrhoea, poor appetite",
+   "Kidney: polyuria"
+  ],
+  "serious": [
+   "Metabolic acidosis and hypokalaemia",
+   "Kidney stones",
+   "Severe skin reactions: Stevens-Johnson syndrome, toxic epidermal necrolysis",
+   "Blood disorders: agranulocytosis, aplastic anaemia",
+   "Fulminant hepatic necrosis (rare)"
+  ]
+ },
+ "interactions": [
+  "High-dose aspirin: salicylate toxicity and severe acidosis",
+  "Topiramate and zonisamide: more acidosis and kidney stones",
+  "Other diuretics and steroids: hypokalaemia",
+  "Phenytoin: raised phenytoin levels and osteomalacia",
+  "Lithium: lower lithium levels"
+ ],
+ "contra": [
+  "Low sodium or potassium",
+  "Hyperchloraemic acidosis",
+  "Marked kidney or liver disease, including cirrhosis",
+  "Adrenal insufficiency",
+  "Long-term use in chronic angle-closure glaucoma",
+  "Sulfonamide hypersensitivity"
+ ],
+ "cautions": [
+  "Older people and urinary obstruction",
+  "Respiratory acidosis or severe COPD",
+  "Not a substitute for CSF diversion or optic nerve sheath fenestration when vision is failing"
+ ],
+ "boxed": [],
+ "admin": [
+  "Take with food",
+  "Slow-release capsules (250 to 500 mg) can be given once or twice daily",
+  "Encourage fluids to lower stone risk"
+ ],
+ "monitor": [
+  "Sodium, potassium and bicarbonate at baseline and periodically",
+  "Visual fields, acuity and papilloedema in IIH",
+  "Blood count if long term"
+ ],
+ "refs": [
+  "opd_iihtt",
+  "opd_mollan",
+  "opd_diamox_uk",
+  "opd_diamox_us"
+ ],
+ "check": [
+  "IV 500 mg dose for acute angle closure is from general practice; IV product not covered by the labels cited",
+  "Renal interval adjustment numbers vary by reference; confirm locally"
+ ]
+}

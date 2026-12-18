@@ -1,0 +1,97 @@
+{
+ "summary": "Guanosine analogue antiviral for CMV disease. In neurology it is used with foscarnet for CMV encephalitis, ventriculitis and polyradiculopathy in immunocompromised patients.",
+ "adult": [
+  {
+   "for": "CMV encephalitis, ventriculitis or polyradiculopathy",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "5 mg/kg every 12 hours, with foscarnet (NIH OI guideline)",
+      "At least 21 days, guided by response",
+      "Start ART within 2 weeks in HIV"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "CMV disease (retinitis, colitis) and pre-emptive therapy",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Induction 5 mg/kg every 12 hours for 14 to 21 days (7 to 14 days pre-emptive)",
+      "Maintenance 5 mg/kg daily 7 days a week, or 6 mg/kg daily 5 days a week"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "The UK SmPC gives no treatment dose under 12 years; prophylaxis uses a BSA and creatinine clearance formula. Congenital CMV and CNS disease need specialist dosing.",
+ "renal": [
+  "CrCl 50 to 69 mL/min: induction 2.5 mg/kg every 12 hours; maintenance 2.5 mg/kg daily",
+  "CrCl 25 to 49 mL/min: induction 2.5 mg/kg daily; maintenance 1.25 mg/kg daily",
+  "CrCl 10 to 24 mL/min: induction 1.25 mg/kg daily; maintenance 0.625 mg/kg daily",
+  "Under 10 mL/min: 1.25 mg/kg (induction) or 0.625 mg/kg three times a week after dialysis"
+ ],
+ "hepatic": [
+  "Not studied; no set adjustment"
+ ],
+ "pregnancy": [
+  "Teratogenic in animals; avoid unless the mother's need outweighs fetal risk",
+  "Women: contraception for 30 days after; men: barrier contraception for 90 days after"
+ ],
+ "lactation": [
+  "Contraindicated; stop breastfeeding during treatment"
+ ],
+ "moa": "Phosphorylated first by a CMV kinase (UL97) and then by host enzymes to ganciclovir triphosphate, which inhibits viral DNA polymerase. It also affects dividing human cells, hence marrow toxicity.",
+ "adverse": {
+  "common": [
+   "Blood: neutropenia, anaemia, thrombocytopenia",
+   "General: fever",
+   "Gastrointestinal: diarrhoea, nausea",
+   "Local: phlebitis"
+  ],
+  "serious": [
+   "Severe neutropenia and thrombocytopenia",
+   "Kidney impairment",
+   "Seizures, confusion and other CNS effects",
+   "Infertility, fetal toxicity and potential carcinogenicity"
+  ]
+ },
+ "interactions": [
+  "Imipenem-cilastatin: seizures; avoid",
+  "Mycophenolate, zidovudine, co-trimoxazole and other myelosuppressants: additive marrow toxicity",
+  "Ciclosporin, tacrolimus, amphotericin B, foscarnet: more kidney injury",
+  "Probenecid: raises ganciclovir levels"
+ ],
+ "contra": [
+  "Hypersensitivity to ganciclovir or valganciclovir",
+  "Breastfeeding"
+ ],
+ "cautions": [
+  "Do not start if neutrophils under 500 per microlitre, platelets under 25,000 per microlitre or haemoglobin under 8 g/dL",
+  "Kidney impairment: adjust dose",
+  "Handle as a cytotoxic: avoid skin contact with powder or solution"
+ ],
+ "boxed": [
+  "Haematological toxicity, impaired fertility, fetal toxicity, mutagenesis and carcinogenesis (US label)"
+ ],
+ "admin": [
+  "IV infusion over 1 hour at no more than 10 mg/mL, in at least 100 mL",
+  "Never as a rapid bolus, IM or SC (pH about 11)",
+  "Use a large vein with good flow"
+ ],
+ "monitor": [
+  "White cell count every 2 days for the first 14 days, daily if low or kidney impairment",
+  "Full blood count including platelets throughout",
+  "Creatinine to adjust dose",
+  "CSF CMV PCR to guide CNS treatment"
+ ],
+ "refs": [
+  "r3n_cymevene",
+  "d06_nih_cmv"
+ ],
+ "check": []
+}

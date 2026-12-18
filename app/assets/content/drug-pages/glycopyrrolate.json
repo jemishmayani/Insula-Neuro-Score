@@ -1,0 +1,128 @@
+{
+ "summary": "Quaternary antimuscarinic given with neostigmine to block its muscarinic effects, and used to treat intraoperative bradycardia and dry secretions. It does not cross the blood-brain barrier, so central effects are few.",
+ "adult": [
+  {
+   "for": "With neostigmine for reversal",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.2 mg for each 1 mg of neostigmine, given at the same time"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Intraoperative bradycardia or vagal reflexes",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.1 mg, repeated every 2 to 3 minutes as needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Pre-anaesthetic drying of secretions",
+   "routes": [
+    {
+     "route": "IM",
+     "lines": [
+      "0.004 mg/kg 30 to 60 minutes before induction"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Anaesthesia",
+   "routes": [
+    {
+     "route": "IM (pre-anaesthetic)",
+     "lines": [
+      "0.004 mg/kg 30 to 60 minutes before induction; under 2 years may need up to 0.009 mg/kg"
+     ]
+    },
+    {
+     "route": "IV (intraoperative)",
+     "lines": [
+      "0.004 mg/kg, maximum 0.1 mg per dose, every 2 to 3 minutes as needed",
+      "With neostigmine: 0.2 mg per 1 mg neostigmine"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Chronic drooling in neurological conditions, 3 to 16 years",
+   "routes": [
+    {
+     "route": "Oral solution",
+     "lines": [
+      "Start 0.02 mg/kg three times daily; increase every 5 to 7 days as tolerated (US label)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Elimination falls in kidney failure (half-life about 47 minutes versus 19); a lower dose may be needed"
+ ],
+ "hepatic": [
+  "No specific advice in the label"
+ ],
+ "pregnancy": [
+  "Caesarean data show no harm to mother or baby; little crosses the placenta"
+ ],
+ "lactation": [
+  "No data; it may reduce milk supply"
+ ],
+ "moa": "Competitively blocks muscarinic receptors, raising heart rate and drying secretions. Being a quaternary amine, it hardly crosses the blood-brain barrier or placenta.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: tachycardia",
+   "Anticholinergic: dry mouth, urinary retention, constipation",
+   "Eye: blurred vision",
+   "Skin: reduced sweating"
+  ],
+  "serious": [
+   "Eye: acute angle-closure glaucoma",
+   "Heat illness from reduced sweating",
+   "Cardiac: arrhythmia",
+   "Immune: hypersensitivity"
+  ]
+ },
+ "interactions": [
+  "Other anticholinergics (phenothiazines, antiparkinson drugs, tricyclic antidepressants): additive effects",
+  "Solid oral potassium chloride: slower gut transit may worsen gut injury"
+ ],
+ "contra": [
+  "Hypersensitivity to glycopyrronium",
+  "For repeated use: glaucoma, obstructive uropathy, bowel obstruction or paralytic ileus, myasthenia gravis, severe ulcerative colitis or toxic megacolon, unstable cardiovascular state in acute bleeding"
+ ],
+ "cautions": [
+  "Fever or hot environments",
+  "Tachyarrhythmia, heart failure, thyrotoxicosis",
+  "Older men with prostate enlargement"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give IM or IV undiluted, or through a running saline line",
+  "Compatible in the same syringe with neostigmine",
+  "Not compatible with Hartmann's or with alkaline drugs (thiopental, sodium bicarbonate, diazepam, dexamethasone)",
+  "Vials with benzyl alcohol are not for newborns"
+ ],
+ "monitor": [
+  "Heart rate",
+  "Urine output and bladder",
+  "Bowel function with oral use"
+ ],
+ "refs": [
+  "nmb_glyco",
+  "nmb_glyco_oral",
+  "nmb_neo_us",
+  "ismp_lasa"
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "summary": "IV calcium salt used to protect the heart in severe hyperkalaemia, to treat symptomatic hypocalcaemia (tetany, seizures, laryngospasm), and as the antidote for magnesium toxicity and calcium channel blocker poisoning.",
+ "adult": [
+  {
+   "for": "Hyperkalaemia with ECG changes",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "30 mL of 10% (6.8 mmol) over 10 minutes",
+      "Repeat after 5 to 10 minutes if ECG changes persist",
+      "Does not lower potassium; start insulin-glucose too"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute symptomatic hypocalcaemia",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "10 to 20 mL of 10% (2.25 to 4.5 mmol) slowly, no faster than 2 mL/min",
+      "Then infusion adjusted to serum calcium (US label 5.4 to 21.5 mg/kg/h)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Magnesium toxicity",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "10 mL of 10% (1 g) over 10 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Calcium channel blocker poisoning",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "3 to 6 g (30 to 60 mL of 10%) every 10 to 20 minutes, or infusion 0.06 to 0.12 g/kg/h (expert consensus)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Hyperkalaemia or cardiac arrest",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.5 mL/kg of 10% (0.11 mmol/kg) over 5 to 10 minutes",
+      "Children 20 kg or more: maximum 20 mL per dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute symptomatic hypocalcaemia",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Age-banded initial doses in the UK SmPC, roughly 0.1 to 0.9 mL/kg of 10%",
+      "Severe neonatal or infant symptoms may need up to 2 mL/kg",
+      "Repeat by measured calcium; no IM use in children"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Start at the low end and check calcium every 4 hours",
+  "Watch calcium-phosphate balance in chronic kidney disease"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; use when the maternal condition needs it with calcium monitoring"
+ ],
+ "lactation": [
+  "Calcium passes into milk; usual therapeutic use is compatible"
+ ],
+ "moa": "Raises ionised calcium, which restores the threshold potential of heart and nerve cells. This counters the membrane effects of high potassium or magnesium without changing their levels.",
+ "adverse": {
+  "common": [
+   "Vascular: flushing, warmth, hypotension with fast injection",
+   "Cardiac: bradycardia",
+   "Gastrointestinal: nausea, chalky taste",
+   "Local: burning at the injection site"
+  ],
+  "serious": [
+   "Arrhythmia and cardiac arrest with rapid injection, especially on digoxin",
+   "Extravasation: calcinosis cutis and tissue necrosis",
+   "Fatal ceftriaxone-calcium precipitates in neonates",
+   "Hypercalcaemia"
+  ]
+ },
+ "interactions": [
+  "Digoxin: arrhythmia; give slowly with ECG only if essential",
+  "Ceftriaxone: do not give together in neonates; flush lines between in older patients",
+  "Sodium bicarbonate and phosphate: precipitate in the same line",
+  "Calcium channel blockers: calcium reduces their effect",
+  "Thiazides: hypercalcaemia"
+ ],
+ "contra": [
+  "Hypercalcaemia",
+  "Hypercalciuria",
+  "Neonates receiving ceftriaxone",
+  "Digoxin therapy, unless IV calcium is essential"
+ ],
+ "cautions": [
+  "Kidney impairment and sarcoidosis",
+  "Use a large, free-flowing vein; avoid small hand veins and scalp veins",
+  "Calcium chloride 10% has about three times more calcium per mL: confirm which salt is meant"
+ ],
+ "boxed": [],
+ "admin": [
+  "10% calcium gluconate holds 2.25 mmol calcium in 10 mL",
+  "Slow IV injection; dilute in sodium chloride 0.9% or glucose 5% for infusion",
+  "Not IM in children; IV is preferred in adults too",
+  "Separate line or flush before and after bicarbonate or phosphate"
+ ],
+ "monitor": [
+  "Continuous ECG during bolus doses",
+  "Ionised or corrected calcium every 4 to 6 hours during infusion",
+  "Magnesium and phosphate",
+  "Infusion site for extravasation"
+ ],
+ "refs": [
+  "el_cagluc_uk",
+  "el_cagluc_us",
+  "el_ukka_k",
+  "el_stonge_ccb",
+  "pi"
+ ],
+ "check": [
+  "The 1 g dose for magnesium toxicity follows obstetric practice and is not stated as such in the cited labels"
+ ]
+}

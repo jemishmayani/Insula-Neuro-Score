@@ -1,0 +1,125 @@
+{
+ "summary": "Weak opioid that also blocks serotonin and noradrenaline reuptake. Widely used for postoperative and musculoskeletal pain in India, but lowers the seizure threshold and causes serotonin syndrome, so use cautiously in neuro patients.",
+ "adult": [
+  {
+   "for": "Moderate to severe acute pain",
+   "routes": [
+    {
+     "route": "IV, IM or SC",
+     "lines": [
+      "50 to 100 mg every 4 to 6 hours",
+      "IV slowly over 2 to 3 minutes or by infusion",
+      "Maximum 400 mg daily"
+     ]
+    },
+    {
+     "route": "Oral immediate release",
+     "lines": [
+      "50 to 100 mg every 4 to 6 hours as needed; maximum 400 mg daily",
+      "Starting at 25 mg daily and titrating improves tolerance"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Older adults",
+   "routes": [
+    {
+     "route": "Any route",
+     "lines": [
+      "Over 75 years: maximum 300 mg daily; consider longer intervals"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Acute pain (UK SmPC, 1 to 12 years)",
+   "routes": [
+    {
+     "route": "IV, IM or SC",
+     "lines": [
+      "1 to 2 mg/kg per dose",
+      "Maximum 8 mg/kg or 400 mg daily, whichever is lower"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "US label: contraindicated under 12 years and under 18 after tonsillectomy or adenoidectomy, because ultra-rapid CYP2D6 metabolisers can stop breathing. Not for under 1 year.",
+ "renal": [
+  "CrCl under 30 mL/min: every 12 hours, maximum 200 mg daily (US)",
+  "Dialysis removes little; avoid extended-release products"
+ ],
+ "hepatic": [
+  "Cirrhosis: 50 mg every 12 hours (US)",
+  "UK: lengthen the dosing interval"
+ ],
+ "pregnancy": [
+  "UK SmPC: avoid; crosses the placenta",
+  "Prolonged use causes neonatal withdrawal"
+ ],
+ "lactation": [
+  "UK SmPC: avoid, or stop breastfeeding during repeated treatment; a single dose usually needs no interruption",
+  "US: not recommended"
+ ],
+ "moa": "Racemic drug: the parent compound inhibits serotonin and noradrenaline reuptake, and the CYP2D6 metabolite O-desmethyltramadol (M1) is a mu-opioid agonist. Analgesia depends on CYP2D6 activity.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea, vomiting, constipation, dry mouth",
+   "Neurological: dizziness, drowsiness, headache",
+   "Sweating"
+  ],
+  "serious": [
+   "Seizures, especially above 400 mg daily, in epilepsy, head injury or with other proconvulsants",
+   "Serotonin syndrome",
+   "Respiratory depression, especially in CYP2D6 ultra-rapid metabolisers",
+   "Hyponatraemia (SIADH) and hypoglycaemia",
+   "Dependence and misuse"
+  ]
+ },
+ "interactions": [
+  "SSRIs, SNRIs, tricyclics, triptans, linezolid, MAOIs: serotonin syndrome and seizures",
+  "CYP2D6 inhibitors (fluoxetine, paroxetine, bupropion): less analgesia, more serotonergic toxicity",
+  "Carbamazepine: lowers levels and adds seizure risk; avoid",
+  "Benzodiazepines and other CNS depressants: respiratory depression",
+  "Warfarin: INR may rise",
+  "Ondansetron may reduce its analgesic effect"
+ ],
+ "contra": [
+  "MAOI use now or within 14 days",
+  "Uncontrolled epilepsy",
+  "Acute intoxication with alcohol, hypnotics, opioids or psychotropics",
+  "Significant respiratory depression; paralytic ileus",
+  "US: under 12 years; under 18 after tonsillectomy or adenoidectomy"
+ ],
+ "cautions": [
+  "Recent head injury, raised ICP, brain tumour or craniotomy: lowers seizure threshold",
+  "Patients on antidepressants",
+  "In India tramadol is a psychotropic substance under the NDPS Act; watch for misuse"
+ ],
+ "boxed": [
+  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
+  "US class warning: ultra-rapid CYP2D6 metabolism has caused child deaths",
+  "US class warning: CYP2D6 and CYP3A4 interactions; risk with benzodiazepines; neonatal withdrawal"
+ ],
+ "admin": [
+  "IV: inject over 2 to 3 minutes or infuse; rapid injection causes nausea",
+  "Give an antiemetic with the first IV doses"
+ ],
+ "monitor": [
+  "Pain score, sedation and respiratory rate",
+  "Seizures in neurosurgical and epileptic patients",
+  "Sodium and glucose in older adults",
+  "Serotonin syndrome features"
+ ],
+ "refs": [
+  "op_tramadol_us",
+  "op_tramadol_uk"
+ ],
+ "check": [
+  "Ondansetron interaction rests on small studies",
+  "Indian NDPS scheduling of tramadol (2018 notification): confirm current status"
+ ]
+}

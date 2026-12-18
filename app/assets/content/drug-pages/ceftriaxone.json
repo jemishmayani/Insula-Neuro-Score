@@ -1,0 +1,161 @@
+{
+ "summary": "Third-generation cephalosporin and the backbone of empirical treatment for community-acquired bacterial meningitis. The meningitic dose is double the usual dose.",
+ "adult": [
+  {
+   "for": "Bacterial meningitis (CNS dose)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g IV every 12 hours (4 g a day)",
+      "Add vancomycin where penicillin-resistant pneumococci are a concern",
+      "Add ampicillin or amoxicillin if over 50 or immunocompromised (Listeria)",
+      "Usual course 7 to 14 days by organism"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Brain abscess (community-acquired, off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g IV every 12 hours with metronidazole",
+      "Usually 6 to 8 weeks guided by imaging"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Surgical prophylaxis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g IV single dose before incision (guideline); label 1 g",
+      "Cefazolin is preferred for neurosurgery"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Other serious infection (pneumonia, sepsis, pyelonephritis)",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "1 to 2 g once daily, or divided 12-hourly; maximum 4 g a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Bacterial meningitis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "100 mg/kg first dose (maximum 4 g)",
+      "Then 100 mg/kg a day (maximum 4 g) once daily or 12-hourly",
+      "Not in premature or jaundiced neonates; use cefotaxime there"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Surgical prophylaxis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 to 75 mg/kg single dose (maximum 2 g)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Other serious infection",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "50 to 75 mg/kg a day in 1 or 2 doses; maximum 2 g a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No change in kidney failure alone",
+  "Severe kidney impairment: neurotoxicity reported; consider dose reduction",
+  "Not removed by dialysis; no extra dose needed"
+ ],
+ "hepatic": [
+  "No change with liver impairment alone",
+  "Combined kidney and liver impairment: maximum 2 g a day"
+ ],
+ "pregnancy": [
+  "Widely used; no fetal harm shown; avoid near term only if neonatal jaundice is a concern"
+ ],
+ "lactation": [
+  "Low levels in milk; compatible with breastfeeding"
+ ],
+ "moa": "Binds penicillin-binding proteins and blocks cell-wall synthesis. Covers pneumococci, meningococci, Haemophilus and many Enterobacterales, and penetrates inflamed meninges. No useful activity against Listeria, Pseudomonas, enterococci or MRSA.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: diarrhoea",
+   "Skin: rash",
+   "Laboratory: eosinophilia, raised liver enzymes",
+   "Local: pain at the IM site"
+  ],
+  "serious": [
+   "Anaphylaxis",
+   "Clostridioides difficile infection",
+   "Biliary sludge or pseudolithiasis and rarely renal calcium-ceftriaxone precipitates",
+   "Immune haemolytic anaemia",
+   "Encephalopathy, myoclonus and non-convulsive status epilepticus, mostly in kidney failure"
+  ]
+ },
+ "interactions": [
+  "Calcium-containing IV fluids: never mix or give at the same time in one line; in adults give sequentially with a flush",
+  "Warfarin: INR may rise"
+ ],
+ "contra": [
+  "Anaphylaxis to cephalosporins",
+  "Premature neonates up to 41 weeks postmenstrual age",
+  "Jaundiced neonates (bilirubin displacement)",
+  "Neonates 28 days or younger needing IV calcium, including parenteral nutrition"
+ ],
+ "cautions": [
+  "Severe immediate penicillin allergy",
+  "Not adequate alone for postneurosurgical or shunt infection (no Pseudomonas cover)",
+  "Write the indication on the prescription so the meningitic dose is not halved"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV infusion over 30 minutes; 60 minutes in neonates",
+  "Do not dilute in Ringer's or Hartmann's solution",
+  "IM: may be reconstituted with lidocaine; never give that solution IV"
+ ],
+ "monitor": [
+  "Clinical response, temperature and CSF where indicated",
+  "Blood count and liver tests on long courses",
+  "Mental state in kidney failure",
+  "Abdominal pain on long courses (biliary sludge)"
+ ],
+ "refs": [
+  "tunkel",
+  "ab_nice_men",
+  "ab_ceftriaxone_pi",
+  "ab_ceftriaxone_smpc",
+  "bratzler",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Brain abscess regimen and duration rest on general teaching, not a primary label"
+ ]
+}

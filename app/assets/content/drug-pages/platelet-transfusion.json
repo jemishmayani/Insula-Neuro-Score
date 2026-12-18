@@ -1,0 +1,125 @@
+{
+ "summary": "Pooled whole blood or apheresis platelets given to prevent or treat bleeding from a low count or platelet dysfunction. Neurosurgery and intracranial bleeding need the highest threshold.",
+ "adult": [
+  {
+   "for": "Thresholds for prophylactic transfusion",
+   "routes": [
+    {
+     "route": "IV transfusion, one adult dose",
+     "lines": [
+      "Neurosurgery, ICH or severe TBI: keep above 100 x 10^9/L",
+      "Lumbar puncture: 40 x 10^9/L; epidural insertion or removal: 80 x 10^9/L",
+      "Major surgery: 50 x 10^9/L; central line: 20 x 10^9/L"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Active bleeding or stable thrombocytopenia",
+   "routes": [
+    {
+     "route": "IV transfusion",
+     "lines": [
+      "One adult dose (one apheresis or pooled unit), then recheck",
+      "Each dose should raise the count by about 15 to 25 x 10^9/L",
+      "Reversible marrow failure without bleeding: threshold 10 x 10^9/L"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Antiplatelet-associated ICH",
+   "routes": [
+    {
+     "route": "IV transfusion",
+     "lines": [
+      "Consider only before emergency neurosurgery",
+      "Routine transfusion in non-surgical ICH worsened outcome (PATCH)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Bleeding or procedure, infants and children",
+   "routes": [
+    {
+     "route": "IV transfusion",
+     "lines": [
+      "5 to 10 mL/kg",
+      "Expected rise in a term infant 50 to 100 x 10^9/L",
+      "Neonatal thresholds: below 20 if stable, 50 if bleeding or for a procedure"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Uraemic platelet dysfunction responds poorly; consider desmopressin and dialysis first",
+  "Watch for volume overload"
+ ],
+ "hepatic": [
+  "Splenic pooling lowers the increment in portal hypertension"
+ ],
+ "pregnancy": [
+  "Give Rh D negative platelets to Rh D negative women of childbearing age, or give anti-D"
+ ],
+ "lactation": [
+  "No restriction"
+ ],
+ "moa": "Replaces functional platelets that form the primary haemostatic plug. They circulate for a few days; increments fall with fever, sepsis, DIC, splenomegaly or HLA antibodies.",
+ "adverse": {
+  "common": [
+   "Febrile non-haemolytic reactions",
+   "Allergic reactions: urticaria, itching"
+  ],
+  "serious": [
+   "Bacterial sepsis (platelets are stored warm)",
+   "TRALI and TACO",
+   "Anaphylaxis",
+   "Platelet refractoriness from HLA alloimmunisation"
+  ]
+ },
+ "interactions": [
+  "Ticagrelor: still-circulating drug inactivates transfused platelets",
+  "Clopidogrel and prasugrel: less effect within hours of the last dose",
+  "Only 0.9% saline in the same line"
+ ],
+ "contra": [
+  "TTP unless bleeding is life-threatening",
+  "Heparin-induced thrombocytopenia and immune thrombocytopenia without serious bleeding",
+  "Routine prophylaxis in chronic marrow failure",
+  "Antiplatelet dysfunction without severe bleeding or surgery"
+ ],
+ "cautions": [
+  "Use ABO-compatible platelets where possible",
+  "Rh D matching in girls and women of childbearing age",
+  "Irradiated products for at-risk patients"
+ ],
+ "boxed": [],
+ "admin": [
+  "Do not refrigerate; store at 20 to 24 degrees with agitation",
+  "Give through a fresh blood or platelet giving set over about 30 minutes",
+  "Check the count 10 to 60 minutes after transfusion"
+ ],
+ "monitor": [
+  "Platelet count 10 to 60 minutes after transfusion",
+  "Temperature, pulse and blood pressure at start, 15 minutes and end",
+  "Signs of sepsis during or soon after"
+ ],
+ "refs": [
+  "r3a_bsh_plt",
+  "r3a_nice_ng24",
+  "r3a_cbs_guide",
+  "d04_cbs_peds",
+  "frontera2016",
+  "r3a_brilinta"
+ ],
+ "check": [
+  "PATCH trial result is general teaching; the trial was not read for this page",
+  "In India, one random donor unit per 10 kg is common practice; confirm local products",
+  "Rh D advice is general transfusion teaching"
+ ]
+}

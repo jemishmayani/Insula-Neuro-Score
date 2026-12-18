@@ -1,0 +1,879 @@
+# -*- coding: utf-8 -*-
+"""Batch d04: vasoactive and antihypertensive infusions, antiarrhythmics, reversal agents and blood components.
+Every line is written in our own words from the cited labels and guidelines."""
+
+SOURCES = {
+    "d04_nymalize": "Nymalize (nimodipine) oral solution prescribing information, Azurity Pharmaceuticals, revised Aug 2024 (DailyMed setid e660fa26-b5c4-4d6d-8887-9e22b6666a10).",
+    "d04_nimotop_iv": "Nimotop 0.02% Solution for Infusion (nimodipine) SmPC, Laboratoire XO, electronic Medicines Compendium, revised 2 May 2025.",
+    "d04_labetalol_iv": "Labetalol Hydrochloride Injection USP prescribing information, Hikma Pharmaceuticals USA, text revised Jan 2020, label updated Jul 2024 (DailyMed setid 30f9fdef-8781-4327-9a8d-812cb31ff041).",
+    "d04_nicardipine_iv": "Nicardipine Hydrochloride Injection prescribing information (vials and premixed bags), Hikma Pharmaceuticals USA, revised Aug 2024 (DailyMed setid 18fb1c2b-0c1e-436c-a5b6-d4840b5da228).",
+    "d04_phytonadione": "Phytonadione Injectable Emulsion USP 10 mg/mL prescribing information, Gland Pharma, revised Jun 2024 (DailyMed setid c375bfab-5a4b-40f3-a783-8372158af860).",
+    "d04_kcentra": "Kcentra (prothrombin complex concentrate, human) prescribing information, CSL Behring, revised May 2023 (FDALabel setid eee1afb8-324c-42e4-8bf0-f0c9da5e6d42).",
+    "d04_praxbind_uk": "Praxbind (idarucizumab) 2.5 g/50 mL solution for injection or infusion SmPC, Boehringer Ingelheim, electronic Medicines Compendium, revised Jan 2025.",
+    "d04_andexxa_us": "Andexxa (coagulation factor Xa, recombinant, inactivated-zhzo) prescribing information, AstraZeneca (Alexion), revised May 2025 (DailyMed setid 2d9d90a6-63e6-46ef-96ff-dd6519ae7b6c).",
+    "d04_fda_andexxa": "US Food and Drug Administration. Update on safety of Andexxa: FDA safety communication, 18 Dec 2025 (US sales ended 22 Dec 2025).",
+    "d04_ondexxya_uk": "Ondexxya (andexanet alfa) 200 mg powder for solution for infusion SmPC, AstraZeneca, electronic Medicines Compendium, revised 19 Feb 2026.",
+    "d04_protamine": "Protamine Sulfate Injection USP 10 mg/mL prescribing information, Fresenius Kabi USA, effective Feb 2025 (FDALabel setid e1964129-33f4-4e4e-86e3-8e6a4e65bd83).",
+    "d04_ddavp_us": "Desmopressin Acetate Injection 4 micrograms/mL prescribing information, Armas Pharmaceuticals (manufactured by Caplin Steriles), revised Jun 2026 (DailyMed setid 673cd9ab-b714-49ee-9ce7-c99be605c30e).",
+    "d04_ddavp_uk": "DDAVP/Desmopressin Injection 4 micrograms/mL SmPC, Ferring Pharmaceuticals, electronic Medicines Compendium, revised 2 Sep 2026.",
+    "d04_cyklo_us": "Cyklokapron (tranexamic acid) injection prescribing information, Pfizer, revised Aug 2025.",
+    "d04_cyklo_uk": "Cyklokapron 100 mg/mL solution for injection or infusion SmPC, Pfizer, electronic Medicines Compendium, revised Aug 2025.",
+    "d04_who_pph": "World Health Organization. WHO recommendation on tranexamic acid for the treatment of postpartum haemorrhage. Geneva: WHO; 2017.",
+    "d04_primacor_uk": "Primacor (milrinone) 1 mg/mL solution for injection SmPC, Sanofi, electronic Medicines Compendium, revised 17 Sep 2019.",
+    "d04_aap_htn": "Flynn JT, Kaelber DC, Baker-Smith CM, et al. Clinical practice guideline for screening and management of high blood pressure in children and adolescents. Pediatrics. 2017;140(3):e20171904.",
+    "d04_aha_pals": "Part 8: Pediatric Advanced Life Support. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care, with the 2025 pediatric cardiac arrest algorithm.",
+    "d04_acog767": "American College of Obstetricians and Gynecologists. Committee Opinion No. 767: Emergent therapy for acute-onset, severe hypertension during pregnancy and the postpartum period. Obstet Gynecol. 2019;133(2):e174-e180.",
+    "d04_cbs_peds": "Lau W. Neonatal and pediatric transfusion. Chapter 13 in: Clinical Guide to Transfusion. Ottawa: Canadian Blood Services; 2017, last updated 2024.",
+}
+
+DETAIL = {
+    # ------------------------------------------------------------------ milrinone
+    "milrinone": {
+        "summary": "Phosphodiesterase-3 inhibitor that raises cardiac output and dilates vessels (an inodilator). Used short term for low output heart failure and after cardiac surgery; it often lowers blood pressure.",
+        "adult": [
+            {"for": "Acute decompensated heart failure or low cardiac output", "routes": [
+                {"route": "IV loading dose", "lines": ["50 micrograms/kg over 10 minutes", "Many omit or halve the load when blood pressure is low"]},
+                {"route": "IV infusion", "lines": ["0.375 to 0.75 micrograms/kg/min; standard 0.5 micrograms/kg/min", "Maximum 1.13 mg/kg per day", "Titrate to response; slow or stop if blood pressure falls too far"]},
+            ]},
+            {"for": "Low output in the neuro ICU (for example stunned myocardium after SAH)", "routes": [
+                {"route": "IV infusion", "lines": ["Same doses as above, without a load if blood pressure or CPP is borderline", "Have a vasopressor running or ready to protect perfusion pressure"]},
+            ]},
+        ],
+        "paeds": [
+            {"for": "Low cardiac output, including after congenital heart surgery (UK licence)", "routes": [
+                {"route": "IV loading dose", "lines": ["50 to 75 micrograms/kg over 30 to 60 minutes"]},
+                {"route": "IV infusion", "lines": ["0.25 to 0.75 micrograms/kg/min for up to 35 hours", "Not recommended in children with kidney impairment (no data)", "Preterm infants clear it slowly; use lower doses"]},
+            ]},
+        ],
+        "paeds_note": "Not licensed for children in the US.",
+        "renal": ["Load unchanged; cut the infusion by creatinine clearance", "CrCl 50: 0.43; 40: 0.38; 30: 0.33; 20: 0.28; 10: 0.23; 5: 0.20 micrograms/kg/min", "Effects last many hours after stopping in kidney failure"],
+        "hepatic": ["No adjustment given in the labels; mostly cleared unchanged by the kidney"],
+        "pregnancy": ["Animal data show no malformations; human data lacking", "Use only if the benefit clearly outweighs the risk"],
+        "lactation": ["Unknown whether it enters breast milk; weigh the need for treatment against breastfeeding"],
+        "moa": "Blocks phosphodiesterase type III in heart and vascular muscle, so cAMP rises. In the heart this increases contractility and relaxation; in vessels it causes dilatation. It works without beta receptors.",
+        "adverse": {
+            "common": ["Cardiovascular: ventricular ectopy and non-sustained VT (about 12% overall), hypotension", "Supraventricular arrhythmias", "Headache", "Hypokalaemia"],
+            "serious": ["Sustained VT, VF and rarely torsades de pointes", "Profound hypotension lowering cerebral perfusion pressure", "Thrombocytopenia, more often in children and with longer infusions", "Bronchospasm and anaphylaxis (rare)"],
+        },
+        "interactions": ["Furosemide: precipitates when injected into a milrinone line", "Other vasodilators and sedatives: additive hypotension", "Catecholamines: additive inotropy and arrhythmia risk"],
+        "contra": ["Hypersensitivity to milrinone", "Severe hypovolaemia (UK)", "Severe obstructive aortic or pulmonary valve disease instead of surgery"],
+        "cautions": ["Atrial flutter or fibrillation: ventricular rate may rise", "Raised ICP: falls in blood pressure can drop CPP", "Long-term oral use increased death in heart failure; keep infusions short"],
+        "boxed": [],
+        "admin": ["Dilute in 0.45% or 0.9% saline or 5% glucose, commonly to 200 micrograms/mL", "Give the infusion by pump; correct potassium first", "Do not give furosemide through the same line"],
+        "monitor": ["Continuous ECG", "Blood pressure, ideally arterial line", "Potassium, magnesium and kidney function", "Platelets during longer infusions"],
+        "refs": ["va_milrinone", "d04_primacor_uk", "ismp_high"],
+        "check": ["Use for cerebral vasospasm after SAH is off-label and has no agreed dose", "Omitting the load in low blood pressure is common practice, not a label instruction"],
+    },
+
+    # ------------------------------------------------------------------ ephedrine
+    "ephedrine": {
+        "summary": "Mixed direct and indirect sympathomimetic given as IV boluses to treat hypotension during anaesthesia. It raises heart rate as well as blood pressure, so it suits hypotension with a slow pulse.",
+        "adult": [
+            {"for": "Hypotension during general or neuraxial anaesthesia", "routes": [
+                {"route": "IV bolus (5 mg/mL)", "lines": ["5 to 10 mg by slow injection", "Repeat as needed to a total of 50 mg", "Switch to another pressor if the response fades"]},
+            ]},
+        ],
+        "paeds": [],
+        "paeds_note": "Safety and efficacy in children are not established in the US labels; paediatric dosing is specialist practice.",
+        "renal": ["No set adjustment", "Elimination slows in kidney impairment; watch for a longer effect after the first bolus"],
+        "hepatic": ["No dosing advice in the label"],
+        "pregnancy": ["Widely used for spinal hypotension at caesarean section", "Crosses the placenta; neonatal acidosis has been reported, so check cord gases if large doses were needed"],
+        "lactation": ["Found in breast milk in a single report; a few anaesthetic doses are unlikely to harm the infant"],
+        "moa": "Stimulates alpha and beta receptors directly and releases noradrenaline from nerve endings. Blood pressure rises through higher cardiac output and vascular tone. Repeated doses deplete noradrenaline stores, causing tachyphylaxis.",
+        "adverse": {
+            "common": ["Cardiovascular: tachycardia, palpitations, reactive hypertension", "Gastrointestinal: nausea and vomiting", "Dizziness and restlessness"],
+            "serious": ["Ventricular ectopy and arrhythmias", "Severe postpartum hypertension or stroke with ergot oxytocics", "Tachyphylaxis leaving hypotension untreated"],
+        },
+        "interactions": ["Oxytocin, ergometrine, MAO inhibitors, clonidine, propofol, atropine: stronger pressor effect", "Alpha and beta blockers, reserpine: weaker effect", "Digoxin: more arrhythmias", "Theophylline: more nausea and nervousness", "Rocuronium: faster onset of block when given at induction"],
+        "contra": ["None listed in the US labels", "Avoid where tachycardia would be harmful, such as severe coronary disease (general teaching)"],
+        "cautions": ["Two strengths exist; 50 mg/mL must be diluted to 5 mg/mL", "Confusion with epinephrine (adrenaline) has caused errors", "Prophylactic use causes more hypertension than treating as needed"],
+        "boxed": [],
+        "admin": ["Use 5 mg/mL ready-to-use syringes undiluted", "Dilute 50 mg/mL vials: 1 mL plus 9 mL saline or 5% glucose gives 5 mg/mL", "Give by slow IV injection"],
+        "monitor": ["Blood pressure and heart rate after every bolus", "ECG in patients with heart disease"],
+        "refs": ["va_ephedrine", "ismp_lasa"],
+        "check": ["Indian vials are often 30 mg/mL or 50 mg/mL; confirm strength and dilution locally"],
+    },
+
+    # ------------------------------------------------------------------ levosimendan
+    "levosimendan": {
+        "summary": "Calcium sensitiser and vasodilator given as a 24 hour infusion for acutely decompensated heart failure. Active metabolites keep its effect going for days; it is not licensed in the US.",
+        "adult": [
+            {"for": "Acutely decompensated severe chronic heart failure", "routes": [
+                {"route": "IV loading dose", "lines": ["6 to 12 micrograms/kg over 10 minutes", "Use 6 micrograms/kg if already on IV vasodilators or inotropes", "Many omit the load when systolic pressure is low"]},
+                {"route": "IV infusion", "lines": ["0.1 micrograms/kg/min for 24 hours", "Reduce to 0.05 or stop for hypotension or tachycardia", "Increase to 0.2 micrograms/kg/min if tolerated and more effect is needed"]},
+            ]},
+            {"for": "Neurogenic stunned myocardium after SAH (off-label)", "routes": [
+                {"route": "IV infusion", "lines": ["Same infusion, usually without a load", "Keep a vasopressor ready to protect CPP"]},
+            ]},
+        ],
+        "paeds": [],
+        "paeds_note": "Not recommended under 18 years because experience is very limited.",
+        "renal": ["Caution in mild to moderate impairment; monitor for at least 5 days", "Contraindicated if CrCl is below 30 mL/min (metabolites accumulate)"],
+        "hepatic": ["Caution in mild to moderate impairment; monitor for at least 5 days", "Contraindicated in severe liver impairment"],
+        "pregnancy": ["No human data; animal studies show reproductive toxicity", "Use only if the benefit outweighs the risk"],
+        "lactation": ["Passes into milk in animals; do not breastfeed during treatment and while metabolites persist"],
+        "moa": "Binds cardiac troponin C and makes it more sensitive to calcium, so contraction improves without more calcium entry. It also opens ATP-sensitive potassium channels in vessels, causing dilatation.",
+        "adverse": {
+            "common": ["Cardiovascular: hypotension, headache, tachycardia, atrial fibrillation, extrasystoles", "Hypokalaemia", "Gastrointestinal: nausea, vomiting, diarrhoea", "Fall in haemoglobin"],
+            "serious": ["Ventricular tachycardia (very common) and rarely VF", "Myocardial ischaemia", "Prolonged hypotension for days, which may reduce cerebral perfusion"],
+        },
+        "interactions": ["Isosorbide mononitrate and other vasodilators: marked hypotension", "QT-prolonging drugs: additive QT effect", "Sensitive CYP2C8 substrates (pioglitazone, repaglinide): avoid where possible"],
+        "contra": ["Severe hypotension and tachycardia", "Mechanical obstruction to ventricular filling or outflow", "CrCl below 30 mL/min or severe liver impairment", "History of torsades de pointes", "Hypersensitivity"],
+        "cautions": ["Correct hypovolaemia and potassium before starting", "Long QTc, rapid AF or ongoing ischaemia", "Anaemia with ischaemic heart disease"],
+        "boxed": [],
+        "admin": ["Dilute only in 5% glucose: 10 mL in 500 mL gives 0.05 mg/mL; 5 mL in 500 mL gives 0.025 mg/mL", "Infuse by pump through a peripheral or central line", "Use within 24 hours of dilution"],
+        "monitor": ["ECG, blood pressure and heart rate for at least 3 days after the infusion", "Potassium and QTc", "Urine output"],
+        "refs": ["r3a_simdax"],
+        "check": ["Use in stunned myocardium after SAH rests on case series, not trials", "Confirm local availability; marketed in India, not in the US"],
+    },
+
+    # ------------------------------------------------------------------ nimodipine
+    "nimodipine": {
+        "summary": "Calcium channel blocker given for 21 days after aneurysmal subarachnoid haemorrhage to reduce delayed ischaemic deficits and improve outcome. Its main problem is hypotension.",
+        "adult": [
+            {"for": "Aneurysmal SAH, prevention of delayed cerebral ischaemia", "routes": [
+                {"route": "Oral or nasogastric", "lines": ["60 mg every 4 hours for 21 days, started within 96 hours", "Give 1 hour before or 2 hours after feeds", "If blood pressure falls, give 30 mg every 2 hours (same daily dose)"]},
+                {"route": "IV infusion (0.02%, central line)", "lines": ["1 mg/h (about 15 micrograms/kg/h) for 2 hours", "Then 2 mg/h if blood pressure is stable", "Start at 0.5 mg/h if under 70 kg or blood pressure is unstable", "Give for 5 to 14 days; oral plus IV course no longer than 21 days"]},
+            ]},
+        ],
+        "paeds": [],
+        "paeds_note": "Safety and efficacy under 18 years are not established.",
+        "renal": ["No dose change; under 1% excreted unchanged", "With the IV form, monitor kidney function if on nephrotoxic drugs"],
+        "hepatic": ["Cirrhosis: 30 mg every 4 hours orally", "Monitor blood pressure and pulse closely"],
+        "pregnancy": ["Animal studies show fetal harm; no adequate human data", "Use only when the maternal benefit justifies it; SAH treatment usually does"],
+        "lactation": ["Passes into milk at levels near maternal plasma", "UK advice is not to breastfeed during treatment"],
+        "moa": "Blocks L-type calcium channels, with a stronger effect on brain arteries because it is lipophilic. It improves outcome after SAH without reliably reversing angiographic vasospasm, so neuroprotection is the likely mechanism.",
+        "adverse": {
+            "common": ["Cardiovascular: hypotension (about 5%), flushing, headache", "Gastrointestinal: nausea, diarrhoea", "Raised liver enzymes"],
+            "serious": ["Hypotension worsening cerebral ischaemia", "Cardiac arrest and death after capsule contents were injected IV", "Paralytic ileus (rare)", "Thrombocytopenia (IV form, uncommon)"],
+        },
+        "interactions": ["Strong CYP3A4 inducers (phenytoin, carbamazepine, phenobarbital, rifampicin): levels fall sharply, avoid", "Strong CYP3A4 inhibitors (clarithromycin, ketoconazole, ritonavir): avoid, risk of severe hypotension", "Moderate inhibitors (diltiazem, verapamil, fluconazole, erythromycin): watch blood pressure", "Valproate and cimetidine raise levels", "Other antihypertensives: additive hypotension", "Grapefruit juice raises levels"],
+        "contra": ["No contraindications in the US oral label", "Strong CYP3A4 inducers or inhibitors (avoid)", "IV form: within a month of MI or unstable angina", "Never inject capsule or tablet contents IV"],
+        "cautions": ["Systolic pressure below 100 mmHg", "Cerebral oedema or very raised ICP", "IV form contains about 24% ethanol and reacts with PVC"],
+        "boxed": [],
+        "admin": ["Use oral (enteral) syringes only for liquid doses", "Via tube: give the dose, then flush with 10 to 20 mL saline", "IV: central line, pump, with a co-infusion of about 40 mL/h; polyethylene tubing only", "India: 30 mg tablets are standard, so 60 mg is two tablets"],
+        "monitor": ["Blood pressure before and after each dose", "Neurological checks for delayed ischaemia", "Liver enzymes; platelets with the IV form"],
+        "refs": ["d04_nymalize", "d04_nimotop_iv", "aha_sah", "ismp_lasa"],
+        "check": ["The 30 mg every 2 hours schedule is common practice, not a label dose", "Confirm Indian IV and tablet strengths stocked locally"],
+    },
+
+    # ------------------------------------------------------------------ labetalol
+    "labetalol": {
+        "summary": "Combined alpha-1 and beta blocker given by IV bolus or infusion for severe hypertension. It is a first-line agent for blood pressure control in stroke, ICH and pre-eclampsia, and does not raise ICP.",
+        "adult": [
+            {"for": "Acute stroke and ICH (blood pressure lowering)", "routes": [
+                {"route": "IV bolus", "lines": ["10 to 20 mg over 1 to 2 minutes; may repeat once", "Before thrombolysis aim for below 185/110 mmHg; after, keep below 180/105 mmHg", "ICH: aim for systolic about 140 mmHg, avoiding below 130, with smooth control"]},
+                {"route": "IV infusion", "lines": ["2 to 8 mg/min after a bolus, titrated to target"]},
+            ]},
+            {"for": "Severe hypertension (label)", "routes": [
+                {"route": "Repeated IV injection", "lines": ["20 mg over 2 minutes", "Then 40 or 80 mg every 10 minutes until controlled", "Maximum cumulative dose 300 mg"]},
+                {"route": "IV infusion", "lines": ["2 mg/min, adjusted to response", "Usual total 50 to 200 mg; up to 300 mg"]},
+                {"route": "Switch to oral", "lines": ["Start when diastolic pressure begins to rise: 200 mg, then 200 to 400 mg 6 to 12 hours later", "Titrate daily up to 2,400 mg per day in 2 or 3 doses"]},
+            ]},
+            {"for": "Severe hypertension in pregnancy or postpartum", "routes": [
+                {"route": "IV bolus", "lines": ["20 mg over 2 minutes; recheck in 10 minutes", "If still 160/110 or higher, give 40 mg, then 80 mg, 10 minutes apart", "Switch agent if not controlled; hold if maternal heart rate below 60"]},
+            ]},
+        ],
+        "paeds": [
+            {"for": "Severe hypertension with symptoms (specialist)", "routes": [
+                {"route": "IV bolus", "lines": ["0.2 to 1 mg/kg per dose, maximum 40 mg"]},
+                {"route": "IV infusion", "lines": ["0.25 to 3 mg/kg/h", "Lower pressure by no more than 25% of the planned fall in the first 8 hours"]},
+            ]},
+        ],
+        "paeds_note": "Not licensed for children; doses are from the AAP 2017 guideline.",
+        "renal": ["No dose change; half-life is not altered and dialysis removes under 1%", "Transient rises in urea and creatinine can occur"],
+        "hepatic": ["Use with caution; metabolism is reduced", "Rare severe hepatocellular injury: stop if jaundice or raised transaminases appear"],
+        "pregnancy": ["First-line agent for severe hypertension in pregnancy", "Neonates may have bradycardia, hypotension, hypoglycaemia and breathing depression; observe after birth"],
+        "lactation": ["Very small amounts enter milk; compatible with breastfeeding"],
+        "moa": "Blocks alpha-1 receptors (vasodilatation) and beta-1 and beta-2 receptors (no reflex tachycardia). The beta to alpha ratio is about 7 to 1 IV. Cerebral blood flow and ICP are little affected.",
+        "adverse": {
+            "common": ["Cardiovascular: postural hypotension (very common after IV doses), dizziness", "Gastrointestinal: nausea, vomiting", "Scalp tingling, sweating, flushing"],
+            "serious": ["Bradycardia and heart block", "Bronchospasm in asthma or COPD", "Worsening heart failure", "Severe hepatocellular injury (rare)", "Excessive fall in pressure causing cerebral or optic nerve infarction"],
+        },
+        "interactions": ["Verapamil, diltiazem, amiodarone, digoxin: bradycardia and AV block", "Inhalational anaesthetics: synergistic hypotension", "Insulin and sulfonylureas: masks hypoglycaemia", "Beta agonists: effect blunted", "Furosemide and bicarbonate: precipitate in the same line"],
+        "contra": ["Asthma or bronchospasm", "Overt heart failure or cardiogenic shock", "Heart block greater than first degree, severe bradycardia", "Severe prolonged hypotension"],
+        "cautions": ["Phaeochromocytoma: paradoxical hypertension reported", "Diabetes", "Keep patients supine for 3 hours after IV doses"],
+        "boxed": [],
+        "admin": ["Give bolus doses undiluted over 2 minutes", "Infusion: dilute to 1 mg/mL (200 mg in 200 mL) and run by pump", "Check blood pressure at 5 and 10 minutes after each bolus"],
+        "monitor": ["Blood pressure every 5 to 15 minutes while titrating", "Heart rate and ECG", "Liver tests if treatment continues"],
+        "refs": ["d04_labetalol_iv", "aha_ich", "aha_ais2019", "d04_acog767", "d04_aap_htn", "ismp_high"],
+        "check": ["Pregnancy dosing read from a protocol reproducing the ACOG algorithm, not the ACOG text itself", "Paediatric doses confirmed from a secondary summary of the AAP 2017 table"],
+    },
+
+    # ------------------------------------------------------------------ nicardipine
+    "nicardipine": {
+        "summary": "Dihydropyridine calcium channel blocker given as an IV infusion for smooth, titratable blood pressure control. Widely used after ICH, around thrombolysis and after aneurysm securing.",
+        "adult": [
+            {"for": "Acute stroke, ICH and SAH blood pressure control", "routes": [
+                {"route": "IV infusion", "lines": ["Start 5 mg/h", "Increase by 2.5 mg/h every 5 to 15 minutes, maximum 15 mg/h", "Reduce to 3 mg/h once at target"]},
+            ]},
+            {"for": "Short-term treatment of hypertension (label)", "routes": [
+                {"route": "IV infusion", "lines": ["Start 5 mg/h; raise by 2.5 mg/h every 15 minutes (or every 5 minutes for faster control)", "Maximum 15 mg/h", "For hypotension or tachycardia stop, then restart at 3 to 5 mg/h"]},
+                {"route": "Switch to oral", "lines": ["Oral 20, 30 or 40 mg every 8 hours equals about 0.5, 1.2 or 2.2 mg/h", "Give the first capsule 1 hour before stopping the infusion"]},
+            ]},
+        ],
+        "paeds": [
+            {"for": "Severe hypertension with symptoms (specialist)", "routes": [
+                {"route": "IV infusion", "lines": ["Optional bolus 30 micrograms/kg, maximum 2 mg", "Start 0.5 to 1 micrograms/kg/min; titrate to a maximum of 4 micrograms/kg/min"]},
+            ]},
+        ],
+        "paeds_note": "Not licensed under 18 years; doses are from the AAP 2017 guideline.",
+        "renal": ["Exposure rises in moderate impairment; titrate carefully"],
+        "hepatic": ["Extensively metabolised by the liver; consider lower doses", "Caution in portal hypertension"],
+        "pregnancy": ["Animal data show embryolethality; limited human data", "Used in some units for severe pre-eclampsia; use only if benefit outweighs risk"],
+        "lactation": ["Minimal transfer to milk; the US label advises against breastfeeding during treatment"],
+        "moa": "Blocks L-type calcium channels, more in vascular than cardiac muscle. Systemic vascular resistance falls, lowering blood pressure with little negative inotropy.",
+        "adverse": {
+            "common": ["Headache (about 13%)", "Cardiovascular: hypotension, reflex tachycardia", "Nausea and vomiting", "Phlebitis at peripheral sites"],
+            "serious": ["Excessive hypotension in acute stroke or ICH", "Angina or worsening heart failure", "AV block (rare)", "Thrombocytopenia (rare)"],
+        },
+        "interactions": ["CYP3A4 inhibitors and cimetidine: higher levels", "Ciclosporin and tacrolimus: levels rise; monitor", "Other antihypertensives and sedatives: additive hypotension", "Beta blockers: generally fine but watch in heart failure"],
+        "contra": ["Advanced aortic stenosis", "Hypersensitivity"],
+        "cautions": ["Heart failure", "Abrupt beta-blocker withdrawal is not covered", "Large fluid volume with dilute solutions"],
+        "boxed": [],
+        "admin": ["Dilute 25 mg vials in 240 mL to 0.1 mg/mL, or use premixed bags", "Central line or large peripheral vein; change a peripheral site every 12 hours", "Infusion pump only"],
+        "monitor": ["Blood pressure every 5 to 15 minutes while titrating", "Heart rate", "Infusion site", "Fluid balance"],
+        "refs": ["d04_nicardipine_iv", "aha_ich", "aha_ais2019", "d04_aap_htn"],
+        "check": ["Availability of IV nicardipine in India is limited; confirm local stock", "Paediatric doses confirmed from a secondary summary of the AAP 2017 table"],
+    },
+
+    # ------------------------------------------------------------------ amiodarone
+    "amiodarone": {
+        "summary": "Broad-spectrum antiarrhythmic used IV for shock-refractory VF or pulseless VT and for unstable ventricular and atrial tachyarrhythmias. Its very long half-life means effects and interactions persist for weeks.",
+        "adult": [
+            {"for": "Cardiac arrest with shock-refractory VF or pulseless VT", "routes": [
+                {"route": "IV or IO bolus", "lines": ["300 mg as the first dose", "A second dose of 150 mg may follow if VF or VT persists"]},
+            ]},
+            {"for": "Recurrent VF or unstable VT (US label)", "routes": [
+                {"route": "IV infusion", "lines": ["150 mg over 10 minutes", "Then 1 mg/min for 6 hours, then 0.5 mg/min for 18 hours (about 1,000 mg in 24 hours)", "Breakthrough: extra 150 mg over 10 minutes", "Continue 0.5 mg/min; usually 48 to 96 hours"]},
+            ]},
+            {"for": "Atrial fibrillation or flutter with fast rate, including after neurosurgery (UK licence)", "routes": [
+                {"route": "IV infusion", "lines": ["5 mg/kg over 20 minutes to 2 hours", "Then up to 1,200 mg per 24 hours"]},
+                {"route": "Switch to oral", "lines": ["After under 1 week IV: 800 to 1,600 mg per day", "After 1 to 3 weeks IV: 600 to 800 mg per day; after over 3 weeks: 400 mg per day"]},
+            ]},
+        ],
+        "paeds": [
+            {"for": "Shock-refractory VF or pulseless VT", "routes": [
+                {"route": "IV or IO bolus", "lines": ["5 mg/kg, maximum 300 mg", "May repeat up to 3 doses in total; later doses maximum 150 mg", "Lidocaine 1 mg/kg is the alternative"]},
+            ]},
+        ],
+        "paeds_note": "Outside arrest, IV use in children is not licensed in the US and is specialist only.",
+        "renal": ["No adjustment; kidney disease does not change its kinetics", "Not removed by dialysis"],
+        "hepatic": ["No set adjustment", "Monitor liver enzymes; stop if they rise progressively"],
+        "pregnancy": ["Avoid unless the arrhythmia is life-threatening", "Can cause neonatal hypothyroidism, goitre and bradycardia"],
+        "lactation": ["Enters milk in significant amounts; do not breastfeed"],
+        "moa": "Mainly blocks potassium channels, prolonging repolarisation and refractoriness in all cardiac tissue. It also blocks sodium and calcium channels and beta receptors, slowing AV conduction.",
+        "adverse": {
+            "common": ["Cardiovascular: hypotension during infusion (about 16%), bradycardia", "Raised liver enzymes", "Nausea", "Phlebitis with peripheral infusion"],
+            "serious": ["AV block and asystole", "QT prolongation and torsades de pointes (under 2%)", "Acute liver injury with fast high-concentration loading", "ARDS and pulmonary toxicity", "Hyper or hypothyroidism", "Optic neuropathy with long-term use"],
+        },
+        "interactions": ["Warfarin: INR rises; cut the dose by a third to a half", "Digoxin: levels rise; halve the dose", "Simvastatin and atorvastatin at high doses: myopathy", "Sofosbuvir regimens: severe bradycardia", "QT-prolonging drugs (haloperidol, ondansetron, macrolides, quetiapine): torsades", "Beta blockers, verapamil, diltiazem: bradycardia and block", "Ciclosporin and tacrolimus: levels rise"],
+        "contra": ["Cardiogenic shock", "Marked sinus bradycardia or second or third degree AV block without a pacemaker", "Iodine or amiodarone hypersensitivity", "Thyroid dysfunction (UK, oral and non-emergency use)"],
+        "cautions": ["Correct potassium and magnesium first", "More sensitive to inhalational anaesthetics during surgery", "Contains benzyl alcohol and leaches DEHP from PVC"],
+        "boxed": [],
+        "admin": ["Dilute in 5% glucose only", "Concentrations above 2 mg/mL need a central line", "Use a volumetric pump and an in-line filter", "For infusions over 2 hours use glass or polyolefin containers"],
+        "monitor": ["Continuous ECG, blood pressure and QTc during loading", "Liver function at baseline and during treatment", "Thyroid function at baseline", "Chest X-ray if new breathlessness or cough", "INR if on warfarin"],
+        "refs": ["icu_amio_us", "icu_amio_uk", "va_aha_als2025", "d04_aha_pals", "ismp_high"],
+        "check": ["Adult arrest timing (after which shock) differs between AHA and ERC algorithms; follow the local algorithm"],
+    },
+
+    # ------------------------------------------------------------------ esmolol
+    "esmolol": {
+        "summary": "Ultra-short-acting cardioselective beta blocker given by infusion. It controls heart rate and blood pressure minute by minute and wears off within 10 to 20 minutes, useful at emergence from craniotomy.",
+        "adult": [
+            {"for": "Perioperative tachycardia and hypertension, including emergence after craniotomy", "routes": [
+                {"route": "IV, immediate control", "lines": ["1 mg/kg over 30 seconds", "Then 150 micrograms/kg/min if needed; titrate"]},
+                {"route": "IV, gradual control", "lines": ["500 micrograms/kg over 1 minute, then 50 micrograms/kg/min for 4 minutes", "Then titrate as below"]},
+            ]},
+            {"for": "AF or flutter rate control, sinus tachycardia", "routes": [
+                {"route": "IV infusion", "lines": ["Optional 500 micrograms/kg over 1 minute", "Start 50 micrograms/kg/min; raise in steps to a maximum of 200 micrograms/kg/min", "Hypertension may need 250 to 300 micrograms/kg/min"]},
+            ]},
+        ],
+        "paeds": [
+            {"for": "Severe hypertension with symptoms (specialist)", "routes": [
+                {"route": "IV infusion", "lines": ["100 to 500 micrograms/kg/min", "Lower pressure by no more than 25% of the planned fall in the first 8 hours"]},
+            ]},
+        ],
+        "paeds_note": "Not licensed for children; doses are from the AAP 2017 guideline.",
+        "renal": ["No adjustment for short infusions", "The inactive acid metabolite accumulates in end-stage kidney disease (half-life about 48 hours)"],
+        "hepatic": ["No adjustment; broken down by red cell esterases"],
+        "pregnancy": ["Animal data show fetal loss at high doses", "Use near delivery has caused persistent fetal bradycardia"],
+        "lactation": ["Unknown whether it enters milk; very short half-life limits exposure"],
+        "moa": "Selectively blocks beta-1 receptors, slowing heart rate and AV conduction and lowering blood pressure. Red cell esterases hydrolyse it, giving a half-life of about 9 minutes.",
+        "adverse": {
+            "common": ["Cardiovascular: hypotension (asymptomatic in about 25%)", "Infusion-site inflammation", "Nausea, dizziness, somnolence"],
+            "serious": ["Bradycardia, heart block and cardiac arrest", "Acute heart failure", "Bronchospasm", "Skin necrosis after extravasation", "Masked hypoglycaemia"],
+        },
+        "interactions": ["Verapamil or diltiazem IV: cardiac arrest reported; avoid close together", "Digoxin: bradycardia, digoxin level rises", "Suxamethonium: block prolonged slightly", "Vasopressors: do not use esmolol to treat their tachycardia", "Clonidine: stop the beta blocker first when stopping both"],
+        "contra": ["Severe bradycardia, heart block above first degree, sick sinus syndrome", "Decompensated heart failure or cardiogenic shock", "Pulmonary hypertension", "Recent IV verapamil", "Hypersensitivity"],
+        "cautions": ["Reactive airways: use the lowest effective dose", "Phaeochromocytoma without alpha blockade", "Hypovolaemia: reflex tachycardia may be protective"],
+        "boxed": [],
+        "admin": ["Use premixed 10 mg/mL or 20 mg/mL bags where possible", "Avoid small veins and butterfly needles", "Do not mix with bicarbonate or furosemide"],
+        "monitor": ["Continuous blood pressure, heart rate and ECG", "Infusion site", "Glucose in fasting or diabetic patients"],
+        "refs": ["icu_brevibloc", "aha_ich", "d04_aap_htn", "ismp_high", "ismp_lasa"],
+        "check": ["Paediatric dose range confirmed from a secondary summary of the AAP 2017 table"],
+    },
+
+    # ------------------------------------------------------------------ hydralazine
+    "hydralazine": {
+        "summary": "Direct arteriolar vasodilator given by IV bolus or IM. A standard drug for severe hypertension in pregnancy; in brain injury it is second line because boluses act unpredictably.",
+        "adult": [
+            {"for": "Severe hypertension in pregnancy or postpartum", "routes": [
+                {"route": "IV bolus", "lines": ["5 to 10 mg over 2 minutes; recheck in 20 minutes", "If still 160/110 or higher, give 10 mg", "Switch agent if not controlled after 20 mg"]},
+            ]},
+            {"for": "Severe hypertension when titratable infusions are not available", "routes": [
+                {"route": "Slow IV (UK)", "lines": ["5 to 10 mg, repeated after 20 to 30 minutes if needed"]},
+                {"route": "IV or IM (US)", "lines": ["20 to 40 mg, repeated as needed", "Use lower doses with marked kidney damage"]},
+                {"route": "IV infusion (UK)", "lines": ["Start 200 to 300 micrograms/min", "Maintenance usually 50 to 150 micrograms/min"]},
+            ]},
+        ],
+        "paeds": [
+            {"for": "Severe hypertension (specialist)", "routes": [
+                {"route": "IV bolus", "lines": ["0.1 to 0.2 mg/kg, up to 0.4 mg/kg per dose, every 4 to 6 hours (AAP)", "US label: 1.7 to 3.5 mg/kg per day in 4 to 6 divided doses"]},
+            ]},
+        ],
+        "paeds_note": "",
+        "renal": ["Half-life lengthens greatly when CrCl is below 20 mL/min", "Lower the dose or widen the interval"],
+        "hepatic": ["Adjust dose or interval to response (UK)"],
+        "pregnancy": ["Long used for severe hypertension in pregnancy", "May cause maternal hypotension and fetal distress; monitor the fetus"],
+        "lactation": ["Enters milk in small amounts; generally regarded as compatible with breastfeeding"],
+        "moa": "Relaxes arteriolar smooth muscle directly, probably by altering calcium handling. Peripheral resistance falls, triggering reflex tachycardia and a rise in cardiac output.",
+        "adverse": {
+            "common": ["Cardiovascular: reflex tachycardia, palpitations, headache, flushing", "Gastrointestinal: nausea, vomiting", "Fluid retention"],
+            "serious": ["Overshoot hypotension reducing cerebral or placental perfusion", "Angina and myocardial ischaemia", "Drug-induced lupus with long use", "Blood dyscrasias, peripheral neuritis (rare)"],
+        },
+        "interactions": ["Other antihypertensives and diazoxide: profound hypotension", "MAO inhibitors: use with caution", "Beta blockers: blunt reflex tachycardia"],
+        "contra": ["Coronary artery disease (US)", "Mitral valve rheumatic disease (US)", "Dissecting aortic aneurysm, severe tachycardia, outflow obstruction (UK)", "Idiopathic SLE, porphyria (UK)"],
+        "cautions": ["Raised ICP or recent stroke: falls in pressure may worsen ischaemia", "May dilate cerebral vessels; data in brain injury are poor", "Slow acetylators: higher lupus risk"],
+        "boxed": [],
+        "admin": ["Use promptly after drawing up", "Discard if discoloured; avoid contact with metal", "Most patients can switch to oral within 24 to 48 hours"],
+        "monitor": ["Blood pressure every 5 to 15 minutes after each dose", "Heart rate", "Fetal heart rate in pregnancy", "Full blood count and ANA with prolonged use"],
+        "refs": ["icu_hydralazine_us", "icu_hydralazine_uk", "d04_acog767", "d04_aap_htn", "aha_ich", "ismp_lasa"],
+        "check": ["Pregnancy dosing read from a protocol reproducing the ACOG algorithm", "AAP paediatric dose confirmed from a secondary summary"],
+    },
+
+    # ------------------------------------------------------------------ clonidine
+    "clonidine": {
+        "summary": "Central alpha-2 agonist that lowers sympathetic outflow. The injection is licensed in the UK for hypertensive crisis; in ICU it is also used off-label for sedation and withdrawal.",
+        "adult": [
+            {"for": "Hypertensive crisis (UK licence)", "routes": [
+                {"route": "Slow IV injection", "lines": ["150 to 300 micrograms over 10 to 15 minutes", "May repeat up to 750 micrograms in 24 hours"]},
+            ]},
+            {"for": "Adjunct sedation or alcohol or opioid withdrawal (off-label)", "routes": [
+                {"route": "IV or enteral", "lines": ["No licensed dose; follow local ICU protocol"]},
+            ]},
+        ],
+        "paeds": [],
+        "paeds_note": "The injection is contraindicated in children in the UK SmPC.",
+        "renal": ["Half-life up to 41 hours in severe impairment; adjust to response", "Little removed by dialysis; no supplementary dose"],
+        "hepatic": ["No specific advice; abnormal liver tests and hepatitis are rare"],
+        "pregnancy": ["Limited data; may slow fetal heart rate", "Use only if essential, with monitoring of mother and baby"],
+        "lactation": ["Passes into milk; not recommended while breastfeeding"],
+        "moa": "Stimulates alpha-2 receptors in the brainstem, cutting sympathetic outflow, heart rate and blood pressure. Rapid IV injection can briefly raise pressure through peripheral alpha stimulation.",
+        "adverse": {
+            "common": ["Nervous system: sedation, dizziness, headache", "Cardiovascular: orthostatic hypotension", "Dry mouth, constipation, nausea"],
+            "serious": ["Bradycardia and AV block", "Rebound hypertension if stopped suddenly after regular use", "Depression, hallucinations (rare)"],
+        },
+        "interactions": ["Beta blockers and digoxin: bradycardia and heart block", "Beta blocker co-therapy: stop the beta blocker days before tapering clonidine", "Tricyclics and alpha-blocking antipsychotics: weaker effect, orthostatic hypotension", "Mirtazapine may abolish its effect", "Alcohol and CNS depressants: more sedation"],
+        "contra": ["Severe bradyarrhythmia from sick sinus syndrome or second or third degree AV block", "Children (injection)", "Hypersensitivity"],
+        "cautions": ["Cerebrovascular or coronary insufficiency: avoid sudden large falls", "Depression, polyneuropathy, Raynaud's", "Sedation and bradycardia can cloud neurological assessment"],
+        "boxed": [],
+        "admin": ["Give slowly over 10 to 15 minutes", "Compatible with 0.9% saline and 5% glucose", "Taper rather than stop abruptly after prolonged use"],
+        "monitor": ["Blood pressure and heart rate", "Sedation score and neurological examination", "Blood pressure for 24 to 48 hours after stopping"],
+        "refs": ["r3a_clonidine_uk", "r3a_metoprolol_iv"],
+        "check": ["No primary source gives ICU sedation or withdrawal doses; local protocol only", "Indian injection availability varies; confirm local product"],
+    },
+
+    # ------------------------------------------------------------------ glyceryl trinitrate
+    "glyceryl-trinitrate": {
+        "summary": "Organic nitrate given by IV infusion for perioperative hypertension, acute heart failure and angina. It is contraindicated with raised intracranial pressure, so it is rarely used in brain injury.",
+        "adult": [
+            {"for": "Perioperative hypertension, acute heart failure, unstable angina", "routes": [
+                {"route": "IV infusion", "lines": ["Start 5 micrograms/min with non-absorbing tubing", "Increase by 5 micrograms/min every 3 to 5 minutes", "If no response at 20, use steps of 10 to 20 micrograms/min", "Once responding, make smaller and less frequent changes"]},
+            ]},
+        ],
+        "paeds": [],
+        "paeds_note": "Safety not established in children; published studies used 0.5 to 5 micrograms/kg/min (specialist use only).",
+        "renal": ["No set adjustment; watch total fluid volume"],
+        "hepatic": ["No set adjustment; caution in severe disease"],
+        "pregnancy": ["No adequate studies; use only if clearly needed"],
+        "lactation": ["Unknown whether it enters milk; short infusions unlikely to matter"],
+        "moa": "Releases nitric oxide, relaxing vascular smooth muscle. Veins dilate more than arteries, cutting preload; arteriolar and coronary dilatation also occur. Cerebral vessels dilate too, which can raise ICP.",
+        "adverse": {
+            "common": ["Headache (most common)", "Cardiovascular: hypotension, tachycardia, light-headedness", "Flushing"],
+            "serious": ["Severe hypotension and syncope, sometimes with paradoxical bradycardia", "Rise in intracranial pressure", "Methaemoglobinaemia (rare)", "Rebound hypertension and angina on stopping"],
+        },
+        "interactions": ["PDE5 inhibitors (sildenafil, tadalafil, vardenafil) and riociguat: profound hypotension, contraindicated", "Other antihypertensives and calcium channel blockers: additive hypotension", "Heparin: higher GTN doses may reduce its effect"],
+        "contra": ["Raised intracranial pressure", "Pericardial tamponade, restrictive cardiomyopathy or constrictive pericarditis", "PDE5 inhibitors or riociguat", "Allergy to nitrates"],
+        "cautions": ["Hypovolaemia or low blood pressure", "Tolerance after 24 to 48 hours of continuous use", "Diabetes (glucose diluent)"],
+        "boxed": [],
+        "admin": ["Use glass or non-PVC bags and non-absorbing tubing; PVC absorbs 20 to 60%", "Flush the line when changing concentration", "Infusion pump only; do not add other drugs"],
+        "monitor": ["Blood pressure every 5 to 15 minutes while titrating", "Heart rate", "Neurological status if any intracranial pathology", "Methaemoglobin if oxygenation worsens unexpectedly"],
+        "refs": ["r3a_gtn"],
+        "check": [],
+    },
+
+    # ------------------------------------------------------------------ sodium nitroprusside
+    "sodium-nitroprusside": {
+        "summary": "Potent arterial and venous dilator with onset and offset within minutes, used for hypertensive crisis and controlled hypotension. Cyanide and thiocyanate toxicity limit dose and duration.",
+        "adult": [
+            {"for": "Hypertensive crisis", "routes": [
+                {"route": "IV infusion", "lines": ["Start 0.3 micrograms/kg/min", "Increase every few minutes to effect; average 3 micrograms/kg/min", "Maximum 10 micrograms/kg/min for no more than 10 minutes", "Stop if pressure is not controlled after 10 minutes at the maximum"]},
+            ]},
+            {"for": "Controlled hypotension during surgery", "routes": [
+                {"route": "IV infusion", "lines": ["Same titration; correct anaemia and hypovolaemia first", "Not for patients with poor cerebral circulation"]},
+            ]},
+        ],
+        "paeds": [
+            {"for": "Hypertensive crisis (US licence)", "routes": [
+                {"route": "IV infusion", "lines": ["Start 0.3 micrograms/kg/min; maximum 10 micrograms/kg/min", "Children under 10 kg may need lower rates", "Same cyanide limits as adults"]},
+            ]},
+        ],
+        "paeds_note": "",
+        "renal": ["Thiocyanate accumulates; half-life of about 3 days doubles or triples in kidney failure", "In anuria, limit prolonged infusions to 1 microgram/kg/min", "Dialysis removes thiocyanate but not cyanide"],
+        "hepatic": ["Use with caution; cyanide is cleared in the liver"],
+        "pregnancy": ["Crosses the placenta; fetal cyanide risk in animals", "Use only if clearly needed and briefly"],
+        "lactation": ["Unknown whether it enters milk; decide between drug and breastfeeding"],
+        "moa": "Reacts with haemoglobin to release nitric oxide, relaxing arterial and venous smooth muscle. Preload and afterload fall within a minute. The reaction also releases cyanide, converted to thiocyanate using thiosulfate.",
+        "adverse": {
+            "common": ["Cardiovascular: excessive hypotension, reflex tachycardia", "Nausea, sweating, headache, restlessness, muscle twitching when pressure falls fast"],
+            "serious": ["Cyanide toxicity: lactic acidosis, high venous oxygen, confusion, death", "Thiocyanate toxicity: tinnitus, confusion, seizures", "Rise in intracranial pressure", "Methaemoglobinaemia", "Irreversible ischaemia from sudden falls in pressure"],
+        },
+        "interactions": ["Other antihypertensives and inhalational anaesthetics: additive hypotension", "Sildenafil and other PDE5 inhibitors: marked hypotension", "Sodium thiosulfate may slightly enhance its effect"],
+        "contra": ["Compensatory hypertension (coarctation, arteriovenous shunt)", "Controlled hypotension with inadequate cerebral circulation", "Leber's optic atrophy or tobacco amblyopia", "Acute heart failure with low systemic resistance"],
+        "cautions": ["Raised ICP: use with extreme caution", "Older patients and those on other antihypertensives are more sensitive", "B12 deficiency and hypothyroidism"],
+        "boxed": ["Never inject undiluted; dilute in 5% glucose", "Can drop blood pressure precipitously; monitor continuously", "Produces cyanide above 2 micrograms/kg/min; maximum rate for 10 minutes only"],
+        "admin": ["Dilute 50 mg in 250 to 1,000 mL 5% glucose", "Protect the bag from light; tubing need not be covered", "Discard blue, green or red solutions; use within 24 hours", "Volumetric pump only, ideally with an arterial line"],
+        "monitor": ["Continuous arterial blood pressure", "Lactate, acid-base and venous oxygen saturation", "Thiocyanate level if infused for more than 2 to 3 days or in kidney failure", "Neurological status and ICP where measured"],
+        "refs": ["r3a_snp", "d04_aap_htn"],
+        "check": [],
+    },
+
+    # ------------------------------------------------------------------ clevidipine
+    "clevidipine": {
+        "summary": "Ultra-short-acting IV dihydropyridine in a lipid emulsion. It lowers blood pressure within minutes and wears off in 5 to 15 minutes, so it is easy to titrate in stroke and ICH.",
+        "adult": [
+            {"for": "Acute stroke and ICH blood pressure control", "routes": [
+                {"route": "IV infusion", "lines": ["Start 1 to 2 mg/h", "Double every 2 to 5 minutes until target; maximum 21 mg/h"]},
+            ]},
+            {"for": "Hypertension when oral therapy is not possible (label)", "routes": [
+                {"route": "IV infusion", "lines": ["Start 1 to 2 mg/h; double every 90 seconds initially", "Near target, smaller steps every 5 to 10 minutes", "Usual 4 to 6 mg/h; most need 16 mg/h or less; up to 32 mg/h briefly", "No more than 1,000 mL (about 21 mg/h average) per 24 hours"]},
+            ]},
+        ],
+        "paeds": [],
+        "paeds_note": "Safety and efficacy under 18 years are not established.",
+        "renal": ["No adjustment; cleared by blood esterases", "Start at 1 to 2 mg/h"],
+        "hepatic": ["No adjustment; cleared by blood esterases", "Start at 1 to 2 mg/h"],
+        "pregnancy": ["Animal studies show fetal harm and prolonged labour", "Use only if benefit justifies the risk"],
+        "lactation": ["Unknown whether it enters milk; very short half-life"],
+        "moa": "Blocks L-type calcium channels in arterial smooth muscle, lowering resistance without reducing venous return. Blood and tissue esterases hydrolyse it, giving a terminal half-life of about 15 minutes.",
+        "adverse": {
+            "common": ["Headache, nausea, vomiting", "Cardiovascular: reflex tachycardia, atrial fibrillation (perioperative)"],
+            "serious": ["Excessive hypotension", "Worsening heart failure from negative inotropy", "Acute kidney injury (perioperative trials)", "Hypertriglyceridaemia and pancreatitis from the lipid load"],
+        },
+        "interactions": ["Other antihypertensives: additive hypotension", "Propofol and parenteral nutrition lipid: count total lipid", "Beta blockers: not a substitute when stopping them"],
+        "contra": ["Soy or egg allergy", "Defective lipid metabolism, such as pathological hyperlipidaemia or acute pancreatitis with hyperlipidaemia", "Severe aortic stenosis"],
+        "cautions": ["Heart failure", "Treat reflex tachycardia by lowering the dose, not with a beta blocker", "Watch for rebound hypertension after long infusions"],
+        "boxed": [],
+        "admin": ["Give undiluted through a dedicated peripheral or central line", "Use strict asepsis; discard an opened vial after 12 hours", "Invert gently before use; do not use if separated"],
+        "monitor": ["Blood pressure every 5 to 15 minutes while titrating", "Heart rate", "Triglycerides with infusions over 24 hours"],
+        "refs": ["r3a_cleviprex", "aha_ais2019", "aha_ich"],
+        "check": ["Clevidipine is not marketed in India; confirm availability"],
+    },
+
+    # ------------------------------------------------------------------ metoprolol
+    "metoprolol": {
+        "summary": "Cardioselective beta-1 blocker given IV in small boluses for acute myocardial infarction and, off-label, for rate control of atrial fibrillation. Needs a stable blood pressure.",
+        "adult": [
+            {"for": "Acute myocardial infarction (label)", "routes": [
+                {"route": "IV bolus", "lines": ["5 mg, repeated twice at about 2 minute intervals (15 mg total)", "Monitor blood pressure, heart rate and ECG between doses"]},
+                {"route": "Switch to oral", "lines": ["If tolerated, 50 mg orally every 6 hours for 48 hours, starting 15 minutes after the last IV dose"]},
+            ]},
+            {"for": "Rate control of atrial fibrillation or flutter (off-label)", "routes": [
+                {"route": "IV bolus", "lines": ["2.5 to 5 mg over 2 minutes, repeated up to 3 doses", "Avoid in hypotension or decompensated heart failure"]},
+            ]},
+        ],
+        "paeds": [],
+        "paeds_note": "Safety and effectiveness of IV metoprolol in children are not established.",
+        "renal": ["No adjustment needed"],
+        "hepatic": ["Mainly metabolised by the liver (CYP2D6); start at lower doses in impairment"],
+        "pregnancy": ["No clear link with malformations; growth restriction data are mixed", "Neonates may have bradycardia, hypotension and hypoglycaemia"],
+        "lactation": ["Small amounts in milk; compatible, but watch the infant for bradycardia"],
+        "moa": "Blocks beta-1 receptors, slowing sinus rate and AV conduction and reducing contractility and oxygen demand. Selectivity is lost at high concentrations.",
+        "adverse": {
+            "common": ["Cardiovascular: hypotension, bradycardia, first degree heart block", "Tiredness, dizziness"],
+            "serious": ["Second or third degree heart block", "Worsening heart failure", "Bronchospasm", "Masked hypoglycaemia", "Rebound angina if stopped suddenly in coronary disease"],
+        },
+        "interactions": ["CYP2D6 inhibitors (fluoxetine, paroxetine, quinidine): levels roughly double", "Verapamil, diltiazem, digoxin, amiodarone: bradycardia and block", "Clonidine: stop metoprolol days before tapering clonidine", "Reserpine and MAO inhibitors: additive hypotension", "Adrenaline: weaker response in anaphylaxis"],
+        "contra": ["Heart rate below 45/min", "Second or third degree block, or PR 0.24 s or more, unless paced", "Systolic pressure below 100 mmHg", "Decompensated heart failure", "Hypersensitivity"],
+        "cautions": ["Phaeochromocytoma: give an alpha blocker first", "Bronchospastic disease: cautious use with a bronchodilator ready", "Stunned myocardium after SAH: check cardiac function first"],
+        "boxed": [],
+        "admin": ["Give undiluted by slow IV injection over 1 to 2 minutes", "Check blood pressure and heart rate before each dose"],
+        "monitor": ["Blood pressure, heart rate and ECG", "Signs of heart failure", "Glucose in diabetic patients"],
+        "refs": ["r3a_metoprolol_iv", "ismp_high"],
+        "check": ["Oral follow-on regimen is from the oral metoprolol label, not read for this page", "AF rate-control bolus dose is general teaching from AF guidelines, not the IV label"],
+    },
+
+    # ------------------------------------------------------------------ vitamin K
+    "vitamin-k": {
+        "summary": "Vitamin K1 (phytomenadione) restores clotting factors II, VII, IX and X. Given IV with PCC to reverse warfarin in intracranial bleeding, and IM to every newborn to prevent bleeding.",
+        "adult": [
+            {"for": "Warfarin or other VKA-associated intracranial haemorrhage", "routes": [
+                {"route": "Slow IV", "lines": ["10 mg, together with PCC", "PCC corrects the INR at once; vitamin K sustains it", "Recheck INR at 6 to 8 hours and repeat if needed"]},
+            ]},
+            {"for": "Anticoagulant-induced prothrombin deficiency (label)", "routes": [
+                {"route": "SC preferred; IV or IM if unavoidable", "lines": ["2.5 to 10 mg, up to 25 mg; rarely 50 mg", "Repeat if PT has not shortened 6 to 8 hours later"]},
+            ]},
+            {"for": "Hypoprothrombinaemia from other causes", "routes": [
+                {"route": "SC, IV or IM", "lines": ["2.5 to 25 mg depending on severity", "Remove interfering drugs where possible"]},
+            ]},
+        ],
+        "paeds": [
+            {"for": "Prevention of vitamin K deficiency bleeding of the newborn", "routes": [
+                {"route": "IM", "lines": ["0.5 to 1 mg once, within 1 hour of birth", "Indian national practice: 1 mg, or 0.5 mg if under 1,000 g"]},
+            ]},
+            {"for": "Treatment of bleeding in the newborn", "routes": [
+                {"route": "SC or IM", "lines": ["1 mg; higher doses if the mother took oral anticoagulants"]},
+            ]},
+        ],
+        "paeds_note": "",
+        "renal": ["No dose change", "Product contains aluminium; avoid long courses in kidney failure"],
+        "hepatic": ["Response may be poor in severe liver disease", "Do not repeat large doses if the first dose fails"],
+        "pregnancy": ["No animal studies; use only if clearly needed"],
+        "lactation": ["Unknown whether it enters milk; caution, though harm is unlikely"],
+        "moa": "Cofactor for the liver enzyme that carboxylates factors II, VII, IX and X and proteins C and S, making them active. Effect starts in 1 to 2 hours; INR may normalise in 12 to 14 hours.",
+        "adverse": {
+            "common": ["Local: pain and swelling at the injection site", "Flushing, taste change, dizziness"],
+            "serious": ["Anaphylactoid reactions with shock and cardiac arrest, mostly after IV doses", "Neonatal haemolysis and jaundice with excessive doses", "Overcorrection restoring a clotting risk"],
+        },
+        "interactions": ["Warfarin and other VKAs: temporary resistance after large doses", "Heparin: not reversed by vitamin K", "Salicylates and some antibiotics deepen hypoprothrombinaemia; stop them where possible"],
+        "contra": ["Hypersensitivity to the product"],
+        "cautions": ["IV route only where the benefit justifies the anaphylaxis risk", "Use preservative-free diluents in neonates (benzyl alcohol toxicity)", "Use the lowest effective dose in patients needing ongoing anticoagulation"],
+        "boxed": ["Severe and fatal hypersensitivity reactions have followed IV and IM injection, even when diluted; use SC when feasible"],
+        "admin": ["IV: dilute in saline or 5% glucose and give no faster than 1 mg/min", "Use the diluted solution at once", "Oral tablets are an option for non-urgent warfarin overdose without bleeding"],
+        "monitor": ["INR or PT at 6 to 8 hours and daily", "Blood pressure and signs of anaphylaxis during IV injection", "Bilirubin in neonates given higher doses"],
+        "refs": ["d04_phytonadione", "frontera2016", "aha_ich", "r3a_warfarin"],
+        "check": ["Indian newborn dosing by birth weight read from a secondary report of the national guideline", "Oral vitamin K for non-bleeding overanticoagulation is general teaching"],
+    },
+
+    # ------------------------------------------------------------------ PCC
+    "pcc": {
+        "summary": "Four-factor prothrombin complex concentrate contains factors II, VII, IX and X with proteins C and S. It is the first choice to reverse warfarin in intracranial haemorrhage and an option for factor Xa inhibitors.",
+        "adult": [
+            {"for": "Warfarin or other VKA reversal with major bleeding (Kcentra label)", "routes": [
+                {"route": "IV infusion", "lines": ["INR 2 to under 4: 25 units/kg (maximum 2,500 units)", "INR 4 to 6: 35 units/kg (maximum 3,500 units)", "INR above 6: 50 units/kg (maximum 5,000 units)", "Give vitamin K 10 mg IV at the same time", "Repeat dosing is not recommended"]},
+            ]},
+            {"for": "VKA-associated ICH (guidelines)", "routes": [
+                {"route": "IV infusion", "lines": ["INR 2.0 or more: PCC preferred over plasma", "INR 1.3 to 1.9: PCC is reasonable", "Recheck INR 15 to 60 minutes after the dose"]},
+            ]},
+            {"for": "Factor Xa inhibitor (apixaban, rivaroxaban) or dabigatran ICH when specific antidote unavailable", "routes": [
+                {"route": "IV infusion", "lines": ["50 units/kg", "Give activated charcoal if the last dose was within 2 hours"]},
+            ]},
+        ],
+        "paeds": [],
+        "paeds_note": "Safety and efficacy in children have not been studied; dosing is specialist only.",
+        "renal": ["No dose change"],
+        "hepatic": ["No dose change; in liver disease the INR may not reflect bleeding risk"],
+        "pregnancy": ["No human or animal data; use only if clearly needed"],
+        "lactation": ["No data; use only if clearly needed"],
+        "moa": "Directly replaces the vitamin K-dependent clotting factors that warfarin depletes, correcting the INR within minutes. Factor VII lasts about 5 hours, so vitamin K is needed to sustain the effect.",
+        "adverse": {
+            "common": ["Headache, nausea, vomiting", "Cardiovascular: hypotension, tachycardia", "Hypokalaemia"],
+            "serious": ["Arterial and venous thrombosis: stroke, MI, PE, DVT", "Hypersensitivity and anaphylaxis", "Heparin-induced thrombocytopenia with heparin-containing products"],
+        },
+        "interactions": ["Tranexamic acid and other antifibrinolytics: higher thrombosis risk", "Other procoagulants (factor VIIa, andexanet): avoid combining", "Do not mix with other drugs in the line"],
+        "contra": ["Disseminated intravascular coagulation", "Known heparin-induced thrombocytopenia (products contain heparin)", "Anaphylaxis to the product or its components"],
+        "cautions": ["Recent thrombosis, MI, stroke or unstable angina within 3 months", "Products differ in factor content (3-factor vs 4-factor); check the vial", "Made from human plasma: small infection risk"],
+        "boxed": ["Fatal and non-fatal arterial and venous thromboembolic events; weigh reversal benefit against thrombosis risk"],
+        "admin": ["Reconstitute and start within 4 hours", "Infuse at 0.12 mL/kg/min (about 3 units/kg/min), maximum 210 units/min", "Dose is in factor IX units; use actual weight up to 100 kg"],
+        "monitor": ["INR 15 to 60 minutes after the dose and again at 6 to 8 hours", "Haematoma size on repeat imaging", "Signs of thrombosis"],
+        "refs": ["d04_kcentra", "frontera2016", "aha_ich"],
+        "check": ["Several hospitals use fixed doses (for example 1,500 to 2,000 units); follow local protocol", "Confirm which PCC products and strengths are stocked in India"],
+    },
+
+    # ------------------------------------------------------------------ idarucizumab
+    "idarucizumab": {
+        "summary": "Humanised antibody fragment that binds dabigatran and reverses its effect within minutes. Used for dabigatran-associated ICH or before urgent surgery.",
+        "adult": [
+            {"for": "Dabigatran reversal for life-threatening bleeding or urgent surgery", "routes": [
+                {"route": "IV", "lines": ["5 g as two 2.5 g vials, given back to back", "Each vial over 5 to 10 minutes as an infusion, or as a bolus", "A second 5 g may be considered if bleeding recurs with prolonged clotting times"]},
+            ]},
+        ],
+        "paeds": [],
+        "paeds_note": "Safety and efficacy under 18 years are not established in the UK SmPC.",
+        "renal": ["No dose change", "Kidney impairment raises dabigatran levels, so rebound is more likely; recheck clotting"],
+        "hepatic": ["No dose change"],
+        "pregnancy": ["No data; may be used if the expected benefit outweighs risk"],
+        "lactation": ["Unknown whether it enters milk"],
+        "moa": "Binds dabigatran and its active metabolites about 300 times more tightly than dabigatran binds thrombin, neutralising it at once. It has no effect on other anticoagulants.",
+        "adverse": {
+            "common": ["No adverse reactions identified in trials", "Transient proteinuria (not kidney damage)"],
+            "serious": ["Thrombosis from the underlying condition once anticoagulation is reversed", "Hypersensitivity (rare)"],
+        },
+        "interactions": ["Does not reverse heparins, factor Xa inhibitors or warfarin", "Do not mix with other drugs in the line"],
+        "contra": ["None"],
+        "cautions": ["Hereditary fructose intolerance: dose contains 4 g sorbitol", "Contains 50 mg sodium per dose"],
+        "boxed": [],
+        "admin": ["Flush the line with 0.9% saline before and after", "No other infusion through the same line during dosing", "Dabigatran may restart 24 hours later if stable; other anticoagulants any time"],
+        "monitor": ["aPTT, dilute thrombin time or ecarin clotting time before and after", "Repeat clotting tests if bleeding continues", "Haematoma on repeat imaging"],
+        "refs": ["d04_praxbind_uk", "reverse_ad", "frontera2016", "aha_ich", "r3a_pradaxa"],
+        "check": ["Confirm local stock in India; available through the dabigatran manufacturer"],
+    },
+
+    # ------------------------------------------------------------------ andexanet
+    "andexanet": {
+        "summary": "Recombinant factor Xa decoy that binds apixaban and rivaroxaban. It improved haemostasis in factor Xa inhibitor ICH but raised thrombosis; it was withdrawn from the US in December 2025.",
+        "adult": [
+            {"for": "Life-threatening bleeding on apixaban or rivaroxaban (UK licence)", "routes": [
+                {"route": "Low dose", "lines": ["400 mg IV bolus at about 30 mg/min", "Then 4 mg/min for 120 minutes (480 mg)", "For apixaban 5 mg or less, or rivaroxaban 10 mg or less"]},
+                {"route": "High dose", "lines": ["800 mg IV bolus at about 30 mg/min", "Then 8 mg/min for 120 minutes (960 mg)", "For higher doses of apixaban or rivaroxaban"]},
+            ]},
+        ],
+        "paeds": [],
+        "paeds_note": "Not studied in children.",
+        "renal": ["No dose change"],
+        "hepatic": ["No dose change"],
+        "pregnancy": ["No data; not recommended"],
+        "lactation": ["Unknown; stop breastfeeding during treatment"],
+        "moa": "A modified, inactive factor Xa that soaks up factor Xa inhibitors. It also binds tissue factor pathway inhibitor, which adds an independent procoagulant effect.",
+        "adverse": {
+            "common": ["Fever", "Infusion reactions (mild)", "Urinary tract infection and pneumonia (bleeding trials)"],
+            "serious": ["Thrombosis: ischaemic stroke, MI, DVT, PE (about 10 to 15%)", "Cardiac arrest and sudden death", "Heparin unresponsiveness"],
+        },
+        "interactions": ["Unfractionated heparin given afterwards may not work; avoid before heparinisation", "PCC, factor VIIa and plasma: avoid unless essential", "Not for edoxaban, enoxaparin or other heparins"],
+        "contra": ["Hypersensitivity, including to hamster proteins"],
+        "cautions": ["Not for pre-treatment before urgent surgery", "Unknown dose or timing: no dose recommendation in the UK SmPC", "Anti-Xa assays underestimate reversal"],
+        "boxed": ["Thromboembolism, ischaemic events, cardiac arrest and sudden death; restart anticoagulation as soon as safe"],
+        "admin": ["Reconstitute each 200 mg vial with 20 mL water; give undiluted", "Use a 0.2 or 0.22 micron in-line filter", "Start the infusion within 2 minutes of the bolus"],
+        "monitor": ["Clinical haemostasis and haematoma growth", "Signs of thrombosis for weeks", "Restart anticoagulation when safe; effect lasts about 2 hours"],
+        "refs": ["d04_ondexxya_uk", "d04_andexxa_us", "d04_fda_andexxa", "annexa_i", "aha_ich"],
+        "check": ["Not approved in India; PCC 50 units/kg is the usual alternative", "Check whether it is still marketed in your country after the 2025 US withdrawal"],
+    },
+
+    # ------------------------------------------------------------------ protamine
+    "protamine": {
+        "summary": "Strongly basic protein that binds and neutralises heparin. Used to reverse unfractionated heparin and, partly, enoxaparin in bleeding or after bypass.",
+        "adult": [
+            {"for": "Unfractionated heparin reversal", "routes": [
+                {"route": "Slow IV injection", "lines": ["1 mg per 100 units of heparin given in the previous 2 to 3 hours", "Maximum single dose 50 mg", "If 30 minutes have passed since heparin, half the dose may be enough"]},
+            ]},
+            {"for": "Enoxaparin reversal (partial)", "routes": [
+                {"route": "Slow IV injection", "lines": ["Within 8 hours: 1 mg per 1 mg enoxaparin", "After 8 hours or for a second dose: 0.5 mg per 1 mg", "Neutralises about 60% of anti-Xa activity"]},
+            ]},
+        ],
+        "paeds": [],
+        "paeds_note": "Safety in children is not established in the label; in practice the same heparin-based calculation is used under specialist advice.",
+        "renal": ["No dose change"],
+        "hepatic": ["No dose change"],
+        "pregnancy": ["No animal studies; use only if clearly needed"],
+        "lactation": ["Unknown whether it enters milk; caution"],
+        "moa": "Positively charged protamine binds negatively charged heparin, forming an inactive salt. Onset is within 5 minutes. Excess protamine has a weak anticoagulant effect of its own.",
+        "adverse": {
+            "common": ["Cardiovascular: sudden hypotension, bradycardia", "Flushing, warmth, dyspnoea", "Nausea, vomiting"],
+            "serious": ["Anaphylaxis and circulatory collapse", "Catastrophic pulmonary vasoconstriction and pulmonary hypertension", "Non-cardiogenic pulmonary oedema", "Heparin rebound bleeding 30 minutes to 18 hours later"],
+        },
+        "interactions": ["NPH or protamine zinc insulin users: higher allergy risk", "Incompatible with several penicillins and cephalosporins in the line", "Does not reverse fondaparinux or direct oral anticoagulants"],
+        "contra": ["Previous intolerance to protamine", "Bleeding without prior heparin"],
+        "cautions": ["Fish allergy, vasectomy or infertile men, prior protamine exposure", "Severe left ventricular dysfunction or pulmonary hypertension", "Doses above 50 mg in a short time"],
+        "boxed": ["Can cause severe hypotension, collapse, pulmonary oedema and pulmonary hypertension; have vasopressors and resuscitation ready"],
+        "admin": ["Give very slowly over about 10 minutes (no faster than 5 mg/min)", "May be diluted in saline or 5% glucose; do not store", "Guide further doses by aPTT or ACT"],
+        "monitor": ["Blood pressure, heart rate and oxygen saturation during injection", "aPTT or ACT 5 to 15 minutes after the dose", "Watch for rebound bleeding for 18 hours"],
+        "refs": ["d04_protamine", "icu_lovenox", "frontera2016"],
+        "check": [],
+    },
+
+    # ------------------------------------------------------------------ desmopressin
+    "desmopressin": {
+        "summary": "Synthetic vasopressin V2 agonist. Used for central diabetes insipidus after pituitary surgery or brain injury, and to boost factor VIII and von Willebrand factor in bleeding.",
+        "adult": [
+            {"for": "Central diabetes insipidus", "routes": [
+                {"route": "IV, SC or IM", "lines": ["US: 2 to 4 micrograms daily in 1 or 2 doses", "UK: 1 to 4 micrograms once daily", "Titrate to urine output and sodium; give the next dose when polyuria returns"]},
+            ]},
+            {"for": "Antiplatelet-associated ICH", "routes": [
+                {"route": "IV infusion", "lines": ["0.4 micrograms/kg once"]},
+            ]},
+            {"for": "Haemophilia A or type 1 von Willebrand disease", "routes": [
+                {"route": "IV infusion", "lines": ["0.3 to 0.4 micrograms/kg over 15 to 30 minutes; US maximum 20 micrograms", "Give 30 minutes before surgery; may repeat every 12 hours", "Response falls with repeated doses"]},
+            ]},
+        ],
+        "paeds": [
+            {"for": "Central diabetes insipidus", "routes": [
+                {"route": "IV, SC or IM (UK)", "lines": ["Start 0.4 micrograms once daily in children and infants", "Strict fluid restriction and sodium checks"]},
+            ]},
+            {"for": "Haemophilia A or type 1 von Willebrand disease (from 3 months)", "routes": [
+                {"route": "IV infusion", "lines": ["0.3 micrograms/kg in 10 mL saline (10 kg or less) or 50 mL (over 10 kg)", "Give over 15 to 30 minutes"]},
+            ]},
+        ],
+        "paeds_note": "",
+        "renal": ["US: contraindicated if CrCl below 50 mL/min", "UK: use with caution; antidiuretic effect is prolonged"],
+        "hepatic": ["No adjustment"],
+        "pregnancy": ["Long experience without clear harm", "Monitor blood pressure; pre-eclampsia risk noted"],
+        "lactation": ["Negligible transfer to milk; compatible with breastfeeding"],
+        "moa": "Stimulates V2 receptors in the collecting duct, increasing water reabsorption. It also releases factor VIII and von Willebrand factor from endothelium, which improves platelet adhesion. It has little vasopressor effect.",
+        "adverse": {
+            "common": ["Headache, facial flushing, abdominal cramps, nausea", "Fluid retention"],
+            "serious": ["Hyponatraemia with seizures, coma or death", "Thrombosis with haemostatic use", "Hypotension with reflex tachycardia, or hypertension", "Anaphylaxis (rare, IV)"],
+        },
+        "interactions": ["SSRIs, tricyclics, carbamazepine, oxcarbazepine, lamotrigine, opioids, thiazides, NSAIDs: more hyponatraemia", "Loop diuretics and glucocorticoids: contraindicated in the US label", "Other vasoconstrictors: may need a lower dose"],
+        "contra": ["Hyponatraemia now or in the past, or SIADH", "Habitual or psychogenic polydipsia", "Heart failure or conditions needing diuretics", "Type 2B von Willebrand disease (haemostatic use)", "CrCl below 50 mL/min (US)"],
+        "cautions": ["Raised intracranial pressure: fluid retention may worsen it", "Infants and older adults: higher hyponatraemia risk", "Coronary or hypertensive heart disease"],
+        "boxed": ["Can cause severe hyponatraemia; confirm normal sodium before starting and check it within 7 days and periodically"],
+        "admin": ["For DI give undiluted IV or SC", "For haemostasis dilute in 50 mL saline and infuse over 15 to 30 minutes", "Restrict fluids from 1 hour before to 8 hours after a dose"],
+        "monitor": ["Serum sodium every 6 to 12 hours in acute DI", "Urine output, urine osmolality and fluid balance", "Blood pressure during infusion", "Factor VIII and VWF levels with repeated haemostatic doses"],
+        "refs": ["d04_ddavp_us", "d04_ddavp_uk", "frontera2016"],
+        "check": ["Benefit of desmopressin in antiplatelet ICH is uncertain; guideline support is weak"],
+    },
+
+    # ------------------------------------------------------------------ tranexamic acid
+    "tranexamic-acid": {
+        "summary": "Lysine analogue antifibrinolytic. Given within 3 hours of traumatic brain injury and other trauma, for postpartum haemorrhage, and in surgery to reduce bleeding. Not for aneurysmal SAH.",
+        "adult": [
+            {"for": "Traumatic brain injury within 3 hours (CRASH-3)", "routes": [
+                {"route": "IV", "lines": ["1 g over 10 minutes", "Then 1 g infused over 8 hours", "Earlier is better; no benefit shown after 3 hours"]},
+            ]},
+            {"for": "Postpartum haemorrhage (WHO)", "routes": [
+                {"route": "IV", "lines": ["1 g over 10 minutes, within 3 hours of birth", "Second 1 g if bleeding continues after 30 minutes or restarts within 24 hours"]},
+            ]},
+            {"for": "Local or general fibrinolysis, surgical bleeding (UK licence)", "routes": [
+                {"route": "Slow IV", "lines": ["Local: 0.5 to 1 g two or three times daily", "General: 1 g (about 15 mg/kg) every 6 to 8 hours"]},
+            ]},
+            {"for": "Thrombolysis-related ICH when cryoprecipitate is unavailable", "routes": [
+                {"route": "IV", "lines": ["10 to 15 mg/kg over 20 minutes"]},
+            ]},
+        ],
+        "paeds": [
+            {"for": "Bleeding in licensed indications (from 1 year, UK)", "routes": [
+                {"route": "IV", "lines": ["About 20 mg/kg per day in divided doses", "Cardiac surgery: 10 mg/kg after induction, then 10 mg/kg/h (literature)"]},
+            ]},
+        ],
+        "paeds_note": "CRASH-3 enrolled adults only; paediatric trauma dosing follows local protocol.",
+        "renal": ["Creatinine 120 to 249 micromol/L: 10 mg/kg every 12 hours", "250 to 500: 10 mg/kg every 24 hours", "Above 500: 5 mg/kg every 24 hours"],
+        "hepatic": ["No adjustment"],
+        "pregnancy": ["Crosses the placenta; cord levels match maternal", "Standard treatment for postpartum haemorrhage"],
+        "lactation": ["Present in milk at low levels; short courses compatible with breastfeeding"],
+        "moa": "Blocks lysine binding sites on plasminogen, so plasmin cannot bind and break down fibrin. Clots are stabilised. More than 95% is excreted unchanged in urine; half-life about 2 hours.",
+        "adverse": {
+            "common": ["Gastrointestinal: nausea, vomiting, diarrhoea", "Hypotension with rapid injection", "Dizziness"],
+            "serious": ["Seizures, especially with high doses or kidney failure", "Arterial and venous thrombosis", "Fatal seizures and arrhythmias if given intrathecally by mistake", "Visual disturbance, colour vision change", "Anaphylaxis (rare)"],
+        },
+        "interactions": ["PCC, factor IX complex and anti-inhibitor concentrates: higher thrombosis risk", "Combined hormonal contraceptives: higher thrombosis risk", "Do not mix with blood products or penicillins in the line"],
+        "contra": ["Intrathecal, epidural, intraventricular or intracerebral use", "Subarachnoid haemorrhage (cerebral oedema and infarction reported)", "Active arterial or venous thrombosis", "History of seizures (UK)", "Hypersensitivity"],
+        "cautions": ["DIC: only with predominant fibrinolysis and severe bleeding", "Upper urinary tract bleeding: clot obstruction", "Reduce dose in kidney impairment"],
+        "boxed": ["IV use only; inadvertent neuraxial injection has caused seizures, arrhythmias and death"],
+        "admin": ["Give no faster than 1 mL/min (100 mg/min)", "Dilute infusions in 0.9% saline or 5% glucose", "Label syringes IV only; store away from spinal anaesthetic drugs"],
+        "monitor": ["Seizure activity, especially in kidney impairment", "Signs of thrombosis", "Creatinine before repeat doses"],
+        "refs": ["crash3", "d04_cyklo_us", "d04_cyklo_uk", "d04_who_pph", "ultra", "frontera2016", "ismp_txa"],
+        "check": ["WHO PPH dose and second-dose rule recalled from the guideline; full text not opened", "TXA dose for thrombolysis-related ICH is from the NCS 2016 guideline as summarised elsewhere"],
+    },
+
+    # ------------------------------------------------------------------ fresh frozen plasma
+    "fresh-frozen-plasma": {
+        "summary": "Plasma frozen soon after donation, containing all clotting factors. Used for bleeding with multiple factor deficiency, such as massive haemorrhage, DIC or liver disease, when no specific concentrate is available.",
+        "adult": [
+            {"for": "Bleeding with clotting factor deficiency, massive haemorrhage, DIC", "routes": [
+                {"route": "IV transfusion", "lines": ["10 to 15 mL/kg (about 3 to 4 units in an adult)", "Reassess bleeding and repeat clotting tests after each dose"]},
+            ]},
+            {"for": "Warfarin-associated ICH when PCC is unavailable or contraindicated", "routes": [
+                {"route": "IV transfusion", "lines": ["10 to 15 mL/kg with vitamin K 10 mg IV", "Large volumes are slow and correct the INR less fully than PCC"]},
+            ]},
+        ],
+        "paeds": [
+            {"for": "Bleeding or procedure with clotting factor deficiency", "routes": [
+                {"route": "IV transfusion", "lines": ["10 to 15 mL/kg", "Expected to raise factor activity by about 20% in an infant", "Smaller divided units exist for neonates"]},
+            ]},
+        ],
+        "paeds_note": "",
+        "renal": ["No dose change", "Watch for volume overload (TACO) in kidney failure"],
+        "hepatic": ["Do not give to correct an abnormal INR in a non-bleeding patient before a procedure", "INR overstates bleeding risk in liver disease"],
+        "pregnancy": ["Used in obstetric haemorrhage and DIC; no specific restriction"],
+        "lactation": ["No restriction"],
+        "moa": "Replaces all soluble clotting factors, including factors V and VIII, fibrinogen and natural anticoagulants. A dose of 10 to 15 mL/kg aims for at least 30% of normal factor levels.",
+        "adverse": {
+            "common": ["Allergic reactions: urticaria, itching", "Febrile non-haemolytic reactions"],
+            "serious": ["Transfusion-associated circulatory overload (TACO)", "Transfusion-related acute lung injury (TRALI)", "Anaphylaxis, especially with IgA deficiency", "Transfusion-transmitted infection (rare)"],
+        },
+        "interactions": ["Calcium-containing fluids such as Ringer's lactate: may clot citrated plasma in the line", "Citrate in large volumes: low ionised calcium in massive transfusion", "Does not reverse direct oral anticoagulants"],
+        "contra": ["Volume replacement alone", "Correcting abnormal tests in patients who are not bleeding and not having a procedure", "Warfarin reversal when PCC is available", "Reversal of direct oral anticoagulants"],
+        "cautions": ["Heart failure or kidney failure: volume overload", "IgA deficiency with anti-IgA antibodies", "Thawing takes 20 to 30 minutes; ask early in massive haemorrhage"],
+        "boxed": [],
+        "admin": ["Must be ABO compatible; Rh D need not match", "Thaw at 37 degrees; give soon after, or keep refrigerated up to 5 days", "Use a standard blood giving set with filter; only 0.9% saline in the line", "Usual rate about 10 to 20 mL/kg/h if not bleeding briskly"],
+        "monitor": ["PT, INR, aPTT and fibrinogen after each dose", "Temperature, pulse, blood pressure and breathing at start, 15 minutes and end", "Oxygen saturation and fluid balance for TACO or TRALI"],
+        "refs": ["r3a_nice_ng24", "r3a_cbs_guide", "d04_cbs_peds", "frontera2016"],
+        "check": ["Indian FFP units are often about 200 to 250 mL; confirm local unit volume", "Infusion rate is general transfusion teaching, not from the cited guidelines"],
+    },
+
+    # ------------------------------------------------------------------ cryoprecipitate
+    "cryoprecipitate": {
+        "summary": "Fibrinogen-rich fraction made by thawing plasma slowly. Used to correct low fibrinogen in bleeding, including thrombolysis-related intracranial haemorrhage, obstetric bleeding and massive transfusion.",
+        "adult": [
+            {"for": "Bleeding with fibrinogen below 1.5 g/L (below 2 g/L in obstetric or cardiac bleeding)", "routes": [
+                {"route": "IV transfusion", "lines": ["2 pools (about 10 units) per transfusion", "Or about 1 unit per 10 kg as a first dose", "Recheck fibrinogen and repeat as needed"]},
+            ]},
+            {"for": "ICH after alteplase or tenecteplase", "routes": [
+                {"route": "IV transfusion", "lines": ["10 units at once", "Give more if fibrinogen stays below 1.5 g/L", "Use tranexamic acid if cryoprecipitate is unavailable or contraindicated"]},
+            ]},
+        ],
+        "paeds": [
+            {"for": "Bleeding with low fibrinogen", "routes": [
+                {"route": "IV transfusion", "lines": ["About 1 unit per 10 kg as a first dose, then by fibrinogen level"]},
+            ]},
+        ],
+        "paeds_note": "",
+        "renal": ["No dose change; small volume"],
+        "hepatic": ["Do not give to raise fibrinogen in non-bleeding patients before procedures"],
+        "pregnancy": ["Key treatment in obstetric haemorrhage; aim fibrinogen above 2 g/L"],
+        "lactation": ["No restriction"],
+        "moa": "Each unit holds about 300 to 370 mg of fibrinogen in about 10 to 15 mL, with factor VIII, von Willebrand factor, factor XIII and fibronectin. Ten units give about 3 to 4 g of fibrinogen.",
+        "adverse": {
+            "common": ["Allergic and febrile reactions"],
+            "serious": ["TRALI and anaphylaxis (rare)", "Thrombosis with large doses", "Transfusion-transmitted infection (rare; pooled donors)"],
+        },
+        "interactions": ["Antifibrinolytics: complementary effect; watch for thrombosis", "Fibrinogen concentrate: an alternative, do not double dose", "Only 0.9% saline in the same line"],
+        "contra": ["Raising fibrinogen in patients who are not bleeding and not having a high-risk procedure", "Factor VIII deficiency or von Willebrand disease when specific concentrates are available"],
+        "cautions": ["Give ABO-compatible units where possible, especially in children", "Pooled products expose the patient to several donors"],
+        "boxed": [],
+        "admin": ["Thaw and give within 4 hours; do not refrigerate after thawing", "Use a standard blood giving set with filter", "Infuse over about 30 minutes per pool"],
+        "monitor": ["Fibrinogen (Clauss) before and after each dose", "Viscoelastic tests where available", "Transfusion observations at start, 15 minutes and end"],
+        "refs": ["r3a_nice_ng24", "r3a_cbs_guide", "frontera2016"],
+        "check": ["Thrombolysis-related ICH dose is from the NCS 2016 guideline as summarised elsewhere", "Paediatric dose uses the generic CBS rule; a paediatric guideline was not read", "Indian blood banks may issue single units; confirm local pooling"],
+    },
+
+    # ------------------------------------------------------------------ platelets
+    "platelet-transfusion": {
+        "summary": "Pooled whole blood or apheresis platelets given to prevent or treat bleeding from a low count or platelet dysfunction. Neurosurgery and intracranial bleeding need the highest threshold.",
+        "adult": [
+            {"for": "Thresholds for prophylactic transfusion", "routes": [
+                {"route": "IV transfusion, one adult dose", "lines": ["Neurosurgery, ICH or severe TBI: keep above 100 x 10^9/L", "Lumbar puncture: 40 x 10^9/L; epidural insertion or removal: 80 x 10^9/L", "Major surgery: 50 x 10^9/L; central line: 20 x 10^9/L"]},
+            ]},
+            {"for": "Active bleeding or stable thrombocytopenia", "routes": [
+                {"route": "IV transfusion", "lines": ["One adult dose (one apheresis or pooled unit), then recheck", "Each dose should raise the count by about 15 to 25 x 10^9/L", "Reversible marrow failure without bleeding: threshold 10 x 10^9/L"]},
+            ]},
+            {"for": "Antiplatelet-associated ICH", "routes": [
+                {"route": "IV transfusion", "lines": ["Consider only before emergency neurosurgery", "Routine transfusion in non-surgical ICH worsened outcome (PATCH)"]},
+            ]},
+        ],
+        "paeds": [
+            {"for": "Bleeding or procedure, infants and children", "routes": [
+                {"route": "IV transfusion", "lines": ["5 to 10 mL/kg", "Expected rise in a term infant 50 to 100 x 10^9/L", "Neonatal thresholds: below 20 if stable, 50 if bleeding or for a procedure"]},
+            ]},
+        ],
+        "paeds_note": "",
+        "renal": ["Uraemic platelet dysfunction responds poorly; consider desmopressin and dialysis first", "Watch for volume overload"],
+        "hepatic": ["Splenic pooling lowers the increment in portal hypertension"],
+        "pregnancy": ["Give Rh D negative platelets to Rh D negative women of childbearing age, or give anti-D"],
+        "lactation": ["No restriction"],
+        "moa": "Replaces functional platelets that form the primary haemostatic plug. They circulate for a few days; increments fall with fever, sepsis, DIC, splenomegaly or HLA antibodies.",
+        "adverse": {
+            "common": ["Febrile non-haemolytic reactions", "Allergic reactions: urticaria, itching"],
+            "serious": ["Bacterial sepsis (platelets are stored warm)", "TRALI and TACO", "Anaphylaxis", "Platelet refractoriness from HLA alloimmunisation"],
+        },
+        "interactions": ["Ticagrelor: still-circulating drug inactivates transfused platelets", "Clopidogrel and prasugrel: less effect within hours of the last dose", "Only 0.9% saline in the same line"],
+        "contra": ["TTP unless bleeding is life-threatening", "Heparin-induced thrombocytopenia and immune thrombocytopenia without serious bleeding", "Routine prophylaxis in chronic marrow failure", "Antiplatelet dysfunction without severe bleeding or surgery"],
+        "cautions": ["Use ABO-compatible platelets where possible", "Rh D matching in girls and women of childbearing age", "Irradiated products for at-risk patients"],
+        "boxed": [],
+        "admin": ["Do not refrigerate; store at 20 to 24 degrees with agitation", "Give through a fresh blood or platelet giving set over about 30 minutes", "Check the count 10 to 60 minutes after transfusion"],
+        "monitor": ["Platelet count 10 to 60 minutes after transfusion", "Temperature, pulse and blood pressure at start, 15 minutes and end", "Signs of sepsis during or soon after"],
+        "refs": ["r3a_bsh_plt", "r3a_nice_ng24", "r3a_cbs_guide", "d04_cbs_peds", "frontera2016", "r3a_brilinta"],
+        "check": ["PATCH trial result is general teaching; the trial was not read for this page", "In India, one random donor unit per 10 kg is common practice; confirm local products", "Rh D advice is general transfusion teaching"],
+    },
+}

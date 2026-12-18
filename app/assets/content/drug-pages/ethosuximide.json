@@ -1,0 +1,107 @@
+{
+ "summary": "Succinimide antiseizure medicine and a first-line choice for childhood absence epilepsy. It treats absences only, so tonic-clonic seizures need another drug.",
+ "adult": [
+  {
+   "for": "Absence seizures (adults and children over 6 years)",
+   "routes": [
+    {
+     "route": "Oral (capsules or syrup)",
+     "lines": [
+      "Start 500 mg/day; increase by 250 mg every 4 to 7 days until controlled",
+      "Usual 1000 to 1500 mg/day in 2 doses; above 1500 mg/day only under close supervision (maximum 2000 mg/day)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Absence seizures, 3 to 6 years",
+   "routes": [
+    {
+     "route": "Oral (syrup or capsules)",
+     "lines": [
+      "Start 250 mg/day; increase by small steps every 4 to 7 days",
+      "Optimal dose for most children about 20 mg/kg/day, in 1 or 2 doses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Absence seizures, 6 years and over",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "As adults: start 500 mg/day and increase by 250 mg every 4 to 7 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No set dose change; use with caution"
+ ],
+ "hepatic": [
+  "No set dose change; use with caution and check liver tests"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; human data are limited",
+  "Do not stop abruptly in pregnancy"
+ ],
+ "lactation": [
+  "Passes into milk in high amounts (infant levels close to maternal)",
+  "Watch the infant for sedation, poor feeding and irritability"
+ ],
+ "moa": "Blocks low-threshold T-type calcium currents in thalamic neurones, which drive the 3 Hz spike-wave discharges of absence seizures.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea, vomiting, abdominal pain, anorexia",
+   "Neurological: drowsiness, dizziness, headache, hiccups",
+   "Behaviour: irritability"
+  ],
+  "serious": [
+   "Blood: agranulocytosis, aplastic anaemia, pancytopenia",
+   "Immune: drug-induced lupus",
+   "Psychiatric: psychosis and depression",
+   "Skin: SJS and DRESS",
+   "Seizures: may increase tonic-clonic seizures in mixed epilepsy when used alone"
+  ]
+ },
+ "interactions": [
+  "Valproate can raise or lower ethosuximide levels",
+  "May raise phenytoin levels",
+  "Carbamazepine, phenytoin and phenobarbital lower ethosuximide levels"
+ ],
+ "contra": [
+  "Hypersensitivity to succinimides",
+  "Porphyria",
+  "Soya allergy (some capsules contain soya oil)"
+ ],
+ "cautions": [
+  "Mixed seizure types: add a drug for tonic-clonic seizures",
+  "Liver or kidney disease"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give with food to reduce stomach upset",
+  "Twice-daily dosing reduces side effects",
+  "Reduce or stop if leucocytes fall below 3500/mm3 or granulocytes below 25%"
+ ],
+ "monitor": [
+  "Full blood count monthly at first, then less often",
+  "Liver tests and urinalysis periodically",
+  "Level 40 to 100 mg/L as a guide",
+  "Mood"
+ ],
+ "refs": [
+  "d01_zarontin_pi",
+  "r3n_emeside",
+  "r3n_nice_ng217",
+  "d01_lactmed"
+ ],
+ "check": [
+  "Ethosuximide supply in India is limited; confirm local availability"
+ ]
+}

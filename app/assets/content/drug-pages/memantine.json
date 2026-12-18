@@ -1,0 +1,87 @@
+{
+ "summary": "NMDA receptor antagonist for moderate to severe Alzheimer's dementia, alone or with a cholinesterase inhibitor. Mostly cleared unchanged by the kidney.",
+ "adult": [
+  {
+   "for": "Moderate to severe Alzheimer's dementia",
+   "routes": [
+    {
+     "route": "Oral tablet, UK schedule",
+     "lines": [
+      "Week 1: 5 mg once daily; week 2: 10 mg; week 3: 15 mg",
+      "From week 4: 20 mg once daily at the same time each day"
+     ]
+    },
+    {
+     "route": "Oral tablet, US schedule",
+     "lines": [
+      "5 mg once daily, rising by 5 mg weekly",
+      "Target 10 mg twice daily",
+      "Extended-release capsules: 7 mg rising weekly to 28 mg once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "No paediatric indication or data.",
+ "renal": [
+  "CrCl 50 to 80 mL/min: no change",
+  "CrCl 30 to 49: 10 mg daily; may rise to 20 mg after 7 days if tolerated (UK)",
+  "CrCl 5 to 29: 10 mg daily (UK) or 5 mg twice daily (US)"
+ ],
+ "hepatic": [
+  "Child-Pugh A or B: no change",
+  "Severe: not recommended"
+ ],
+ "pregnancy": [
+  "Not unless clearly needed; reduced fetal growth in animals"
+ ],
+ "lactation": [
+  "Probably passes into milk; women taking memantine should not breastfeed"
+ ],
+ "moa": "Uncompetitive, low to moderate affinity antagonist at NMDA glutamate receptors. It is thought to damp sustained low-level glutamate activity while allowing normal signalling.",
+ "adverse": {
+  "common": [
+   "Nervous system: dizziness, headache, somnolence",
+   "Gut: constipation",
+   "Cardiovascular: hypertension",
+   "Breathing: dyspnoea"
+  ],
+  "serious": [
+   "Confusion, agitation and hallucinations",
+   "Seizures (uncommon)",
+   "Venous thromboembolism (uncommon)",
+   "Heart failure (uncommon)"
+  ]
+ },
+ "interactions": [
+  "Urine alkalinisers (acetazolamide, sodium bicarbonate): reduced clearance and accumulation",
+  "Amantadine, ketamine, dextromethorphan: other NMDA antagonists, risk of CNS toxicity",
+  "Cimetidine, ranitidine, quinidine, nicotine: shared renal secretion may raise levels",
+  "Warfarin: monitor INR"
+ ],
+ "contra": [
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Epilepsy or history of seizures",
+  "Recent MI, uncontrolled hypertension or heart failure",
+  "Conditions that raise urine pH, such as renal tubular acidosis or a strict vegetarian diet"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give with or without food",
+  "Oral solution available for patients who cannot swallow tablets"
+ ],
+ "monitor": [
+  "Creatinine clearance for dosing",
+  "Confusion or agitation after dose increases",
+  "Blood pressure"
+ ],
+ "refs": [
+  "d08_ebixa",
+  "nm_namenda",
+  "r3n_nice_ng97"
+ ],
+ "check": []
+}

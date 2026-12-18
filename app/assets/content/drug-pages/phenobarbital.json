@@ -1,0 +1,147 @@
+{
+ "summary": "Barbiturate antiseizure medicine. It is the WHO first-line drug for neonatal seizures, a second- or third-line drug in status epilepticus, and a cheap long-term option widely used in India.",
+ "adult": [
+  {
+   "for": "Established or refractory status epilepticus",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "15 to 20 mg/kg at 50 to 100 mg/min",
+      "A further 5 to 10 mg/kg may follow if seizures continue",
+      "Be ready to ventilate, especially after benzodiazepines"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epilepsy (maintenance)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "60 to 180 mg/day, often as one bedtime dose; label range up to 200 mg/day in 2 or 3 doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Neonatal seizures",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "20 mg/kg over 15 minutes into a large vein",
+      "If seizures continue or recur after 15 minutes, a second 10 to 20 mg/kg (maximum total load 40 mg/kg)",
+      "Maintenance 4.5 mg/kg/day in 2 or 3 doses, starting 8 to 12 hours after the load, for up to 5 days (US label)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Status epilepticus in children",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "15 to 20 mg/kg (maximum 1000 mg) over at least 10 to 20 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epilepsy (maintenance)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 3 to 6 mg/kg/day in 2 or 3 doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "About a quarter is excreted unchanged: reduce dose and lengthen interval in severe impairment",
+  "UK label contraindicates severe kidney impairment",
+  "Removed by haemodialysis"
+ ],
+ "hepatic": [
+  "Reduce dose in liver impairment; avoid in severe disease or hepatic encephalopathy"
+ ],
+ "pregnancy": [
+  "Higher risk of malformations (about 6 to 7%, dose-related) and possible neurodevelopmental effects",
+  "Neonatal withdrawal and bleeding: give vitamin K to mother and newborn",
+  "Women who could become pregnant need effective contraception, continued for 2 months after stopping (UK label)"
+ ],
+ "lactation": [
+  "Passes into milk and can sedate the infant; UK label advises against breastfeeding",
+  "If used, watch for drowsiness and poor feeding"
+ ],
+ "moa": "Barbiturate that prolongs GABA-A chloride channel opening and, at high doses, opens it directly; it also reduces glutamate excitation. Very long half-life (about 80 to 120 hours in adults).",
+ "adverse": {
+  "common": [
+   "Neurological: sedation, ataxia, cognitive slowing",
+   "Behaviour: hyperactivity and irritability in children",
+   "Mood: depression in adults"
+  ],
+  "serious": [
+   "Respiratory depression and apnoea, especially after benzodiazepines",
+   "Hypotension with IV loading",
+   "Skin: SJS, TEN and DRESS",
+   "Dependence and withdrawal seizures if stopped abruptly",
+   "Bone: osteomalacia with long use",
+   "Fetal harm"
+  ]
+ },
+ "interactions": [
+  "Strong enzyme inducer: lowers warfarin, DOACs, steroids, hormonal contraceptives, many antiseizure and HIV drugs",
+  "Valproate raises phenobarbital levels; watch for ammonia rise too",
+  "Benzodiazepines, opioids and alcohol: additive respiratory depression",
+  "Paracetamol: liver toxicity reported",
+  "Primidone is converted to phenobarbital"
+ ],
+ "contra": [
+  "Acute intermittent porphyria",
+  "Severe respiratory depression without ventilatory support",
+  "Hypersensitivity to barbiturates",
+  "UK label: severe liver or kidney impairment"
+ ],
+ "cautions": [
+  "Elderly: confusion and falls",
+  "Depression and substance misuse",
+  "Opioid co-prescription"
+ ],
+ "boxed": [
+  "US neonatal product: with opioids, profound sedation and respiratory depression; withdrawal reactions after long use; abuse and dependence"
+ ],
+ "admin": [
+  "IV slowly into a large vein; the solution is strongly alkaline and injures tissue on extravasation",
+  "Dilute concentrated (200 mg/mL) ampoules before IV use, per product",
+  "Do not give intra-arterially",
+  "Taper slowly when stopping"
+ ],
+ "monitor": [
+  "Airway, breathing, oxygen saturation and blood pressure during loading",
+  "Sedation level",
+  "Level about 15 to 40 mg/L when needed",
+  "Liver tests and blood count on long use"
+ ],
+ "refs": [
+  "d01_sezaby_pi",
+  "d01_phenobarb_uk",
+  "d01_who_neonatal",
+  "aes2016",
+  "ncs_se",
+  "d01_mhra_asm2021",
+  "d01_lactmed"
+ ],
+ "check": [
+  "Adult oral maintenance of 60 to 180 mg/day rests on general teaching; the UK elixir label gives 60 to 200 mg/day",
+  "Paediatric status maximum of 1000 mg and dilution of Indian 200 mg/mL ampoules: confirm with the local product",
+  "Neonatal maintenance practice in India often uses 3 to 5 mg/kg/day, per WHO 2011"
+ ]
+}

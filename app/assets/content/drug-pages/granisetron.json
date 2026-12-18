@@ -1,0 +1,104 @@
+{
+ "summary": "Long-acting 5-HT3 antagonist antiemetic used to prevent and treat postoperative nausea and vomiting, including after craniotomy, and chemotherapy-induced nausea. Available in India as injection and tablets.",
+ "adult": [
+  {
+   "for": "Postoperative nausea and vomiting",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Prevention: 1 mg over 30 seconds before induction or before reversal of anaesthesia",
+      "Treatment: 1 mg over 30 seconds",
+      "Consensus guidelines give a range of 0.35 to 3 mg IV at the end of surgery"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Chemotherapy-induced nausea and vomiting",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "10 micrograms/kg over 5 minutes, within 30 minutes before chemotherapy, on chemotherapy days only"
+     ]
+    },
+    {
+     "route": "Oral",
+     "lines": [
+      "2 mg once daily or 1 mg twice daily on chemotherapy days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Chemotherapy-induced nausea and vomiting, age 2 to 16",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "10 micrograms/kg within 30 minutes before chemotherapy"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not recommended for postoperative nausea in children: efficacy was not shown and QT prolongation was seen in a paediatric trial.",
+ "renal": [
+  "No dose change; clearance unchanged in severe kidney failure"
+ ],
+ "hepatic": [
+  "No dose change advised, although clearance is roughly halved"
+ ],
+ "pregnancy": [
+  "Animal studies showed no harm; human data limited; use only if clearly needed"
+ ],
+ "lactation": [
+  "Unknown whether it enters breast milk; use with caution"
+ ],
+ "moa": "Blocks serotonin 5-HT3 receptors on vagal afferents in the gut and in the chemoreceptor trigger zone. It has a longer half-life than ondansetron and does not speed gut transit.",
+ "adverse": {
+  "common": [
+   "CNS: headache",
+   "Gastrointestinal: constipation, abdominal pain",
+   "General: fever and asthenia; raised liver enzymes after surgery"
+  ],
+  "serious": [
+   "QT prolongation",
+   "Serotonin syndrome with other serotonergic drugs, some cases fatal",
+   "Hypersensitivity, including in people allergic to other 5-HT3 antagonists"
+  ]
+ },
+ "interactions": [
+  "Serotonergic drugs (SSRIs, SNRIs, MAOIs, fentanyl, tramadol, lithium, methylene blue): serotonin syndrome",
+  "Other QT-prolonging drugs: additive effect",
+  "Enzyme inducers such as phenobarbital: clearance rises by about a quarter"
+ ],
+ "contra": [
+  "Hypersensitivity to granisetron or any component"
+ ],
+ "cautions": [
+  "Arrhythmia, conduction disease, electrolyte imbalance or other QT drugs",
+  "Abdominal or spinal surgery: can mask ileus or gastric distension; not a substitute for nasogastric suction"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give undiluted over 30 seconds for PONV",
+  "For chemotherapy, may dilute in 20 to 50 mL saline or glucose 5% and infuse over 5 minutes",
+  "Multi-dose vials contain parabens"
+ ],
+ "monitor": [
+  "ECG when QT risk factors are present",
+  "Signs of serotonin syndrome with other serotonergic drugs",
+  "Bowel sounds and distension after abdominal surgery"
+ ],
+ "refs": [
+  "r3a_granisetron",
+  "p3_gan2020"
+ ],
+ "check": [
+  "The oral chemotherapy dose and the 0.35 to 3 mg PONV range are from general teaching and the 2020 consensus guideline rather than the cited injection label"
+ ]
+}

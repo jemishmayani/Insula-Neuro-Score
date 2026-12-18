@@ -1,0 +1,143 @@
+{
+ "summary": "Ultra-short-acting barbiturate for IV induction and for lowering ICP or stopping seizures in ventilated patients. Still widely used in India, including as barbiturate coma where pentobarbital is unavailable.",
+ "adult": [
+  {
+   "for": "Induction of anaesthesia",
+   "routes": [
+    {
+     "route": "IV (2 to 2.5% solution)",
+     "lines": [
+      "4 to 6 mg/kg, after a 25 to 75 mg test dose",
+      "Inject slowly, 50 to 75 mg every 20 to 40 seconds to effect",
+      "Lower doses in older patients and after opioid premedication"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Raised ICP with controlled ventilation",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "1.5 to 3 mg/kg, repeated as needed"
+     ]
+    },
+    {
+     "route": "IV infusion (barbiturate coma)",
+     "lines": [
+      "Local protocols commonly load 3 to 5 mg/kg, then 1 to 5 mg/kg/h titrated to burst suppression"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Refractory convulsions",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "75 to 125 mg (3 to 5 mL of 2.5%) as soon as possible",
+      "Refractory status needs intubation and an EEG-guided infusion"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Induction of anaesthesia",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Newborns: 3 to 4 mg/kg",
+      "Infants: 5 to 8 mg/kg; children: 5 to 6 mg/kg",
+      "Further 1 mg/kg doses as needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Convulsions",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 mg/kg, titrated to effect; maximum 5 mg/kg/h"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Safety in raised ICP in children is not established in the SmPC.",
+ "renal": [
+  "Use caution; reduce doses in severe kidney disease"
+ ],
+ "hepatic": [
+  "Reduce the dose: mainly metabolised by the liver"
+ ],
+ "pregnancy": [
+  "Has been used in pregnancy without harm; use when the benefit outweighs the risk",
+  "Crosses the placenta; may depress the newborn"
+ ],
+ "lactation": [
+  "Passes into milk",
+  "Express milk before, or suspend breastfeeding for at least 12 hours after, induction"
+ ],
+ "moa": "Barbiturate that prolongs GABA-A channel opening. Highly lipid-soluble, so it reaches the brain in one arm-brain time, then redistributes. Lowers cerebral metabolic rate, blood flow and ICP.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: hypotension and myocardial depression",
+   "Respiratory: apnoea, cough, hiccup",
+   "Delayed waking after repeated doses or infusion"
+  ],
+  "serious": [
+   "Laryngospasm and bronchospasm",
+   "Severe arterial spasm and gangrene after intra-arterial injection; necrosis after extravasation",
+   "Hypokalaemia during infusion, then rebound hyperkalaemia on stopping",
+   "Immunosuppression and infection during prolonged coma",
+   "Anaphylactoid reactions (rare)"
+  ]
+ },
+ "interactions": [
+  "Opioids: more respiratory depression; reduce the dose",
+  "Midazolam and probenecid: potentiate thiopental",
+  "Beta blockers and calcium-channel blockers: larger fall in blood pressure",
+  "Enzyme induction with prolonged infusion lowers levels of other drugs"
+ ],
+ "contra": [
+  "Porphyria",
+  "Hypersensitivity to barbiturates",
+  "Respiratory obstruction or acute asthma",
+  "Severe shock",
+  "Dystrophia myotonica"
+ ],
+ "cautions": [
+  "Raised ICP or asthma: reduce dose and inject slowly",
+  "Constrictive pericarditis or poor cardiac reserve",
+  "Older adults"
+ ],
+ "boxed": [],
+ "admin": [
+  "Reconstitute to 2 to 2.5% for bolus use; do not use below 2% in water (haemolysis)",
+  "Infusions of 0.2 or 0.4% only through a central line",
+  "pH 10 to 11: confirm venous placement; stop if limb pain occurs",
+  "Do not mix with acidic drugs such as suxamethonium",
+  "Use within 24 hours refrigerated or 6 hours at room temperature"
+ ],
+ "monitor": [
+  "Invasive blood pressure, ICP and CPP",
+  "Continuous EEG during barbiturate coma",
+  "Potassium during and after infusion",
+  "Temperature and infection markers"
+ ],
+ "refs": [
+  "ga_thiopental_uk",
+  "btf4"
+ ],
+ "check": [
+  "Thiopental infusion dosing for barbiturate coma varies by unit; not in the SmPC",
+  "Indian availability of thiopental brands: confirm current supply"
+ ]
+}

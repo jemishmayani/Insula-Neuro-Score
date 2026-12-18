@@ -1,0 +1,91 @@
+{
+ "summary": "Oral disease-modifying therapy for relapsing multiple sclerosis. Flushing and gut upset are common early; lymphopenia raises the risk of progressive multifocal leukoencephalopathy.",
+ "adult": [
+  {
+   "for": "Relapsing-remitting MS",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "120 mg twice daily for 7 days, then 240 mg twice daily",
+      "If not tolerated: 120 mg twice daily for up to 1 month, then back to 240 mg twice daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Relapsing-remitting MS, 13 years and over",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Same as adults: 120 mg twice daily for 7 days, then 240 mg twice daily",
+      "No dose can be recommended for ages 10 to 12"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; use with care in severe impairment",
+  "Check kidney function before starting, at 3 and 6 months, then every 6 to 12 months"
+ ],
+ "hepatic": [
+  "No dose change; use with care in severe impairment"
+ ],
+ "pregnancy": [
+  "Preferably avoid; use only if clearly needed"
+ ],
+ "lactation": [
+  "Unknown if it enters milk; choose between stopping breastfeeding or the drug"
+ ],
+ "moa": "Converted to monomethyl fumarate, which activates the Nrf2 antioxidant pathway and the HCA2 receptor. It shifts immune cells to an anti-inflammatory profile and lowers lymphocyte counts.",
+ "adverse": {
+  "common": [
+   "Flushing, mostly in the first month",
+   "Gut: diarrhoea, nausea, abdominal pain",
+   "Blood: lymphopenia",
+   "Liver: raised enzymes; urine: proteinuria"
+  ],
+  "serious": [
+   "Progressive multifocal leukoencephalopathy, especially with prolonged lymphopenia",
+   "Herpes zoster and other serious infections",
+   "Drug-induced liver injury",
+   "Anaphylaxis and angioedema; Fanconi syndrome (rare)"
+  ]
+ },
+ "interactions": [
+  "Other fumaric acid derivatives: avoid",
+  "Nephrotoxic drugs (aminoglycosides, diuretics, NSAIDs, lithium): more kidney effects",
+  "Live vaccines: generally not recommended",
+  "Strong alcohol within an hour of a dose: more gut upset"
+ ],
+ "contra": [
+  "Suspected or confirmed progressive multifocal leukoencephalopathy",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Severe lymphopenia: do not start",
+  "Severe kidney or liver impairment",
+  "Severe active gut disease"
+ ],
+ "boxed": [],
+ "admin": [
+  "Take with food; swallow capsules whole",
+  "A short course of 75 mg non-enteric-coated aspirin before doses may reduce flushing"
+ ],
+ "monitor": [
+  "Full blood count with lymphocytes before starting and every 3 months",
+  "Stop if lymphocytes stay below 0.5 x 10^9/L for over 6 months",
+  "Kidney and liver tests",
+  "Baseline MRI within 3 months before starting"
+ ],
+ "refs": [
+  "r3n_tecfidera",
+  "nice_ms",
+  "pi"
+ ]
+}

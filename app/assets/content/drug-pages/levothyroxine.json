@@ -1,0 +1,142 @@
+{
+ "summary": "Synthetic T4 for primary hypothyroidism and for central hypothyroidism after pituitary surgery, radiotherapy or apoplexy. In hypopituitarism, cortisol must be replaced first.",
+ "adult": [
+  {
+   "for": "Central hypothyroidism after pituitary surgery, radiotherapy or apoplexy",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Average about 1.6 micrograms/kg a day",
+      "Titrate by free T4 to the mid or upper half of the range; TSH is unreliable",
+      "Replace cortisol first, or give empirical glucocorticoid, before starting",
+      "Recheck free T4 about 6 to 8 weeks after pituitary surgery"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Primary hypothyroidism",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Full replacement about 1.6 micrograms/kg a day",
+      "Titrate by 12.5 to 25 micrograms every 4 to 6 weeks by TSH",
+      "Older or cardiac patients: start lower and titrate every 6 to 8 weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Myxoedema coma",
+   "routes": [
+    {
+     "route": "IV injection",
+     "lines": [
+      "Loading dose 300 to 500 micrograms IV",
+      "Then 50 to 100 micrograms IV once daily until able to take oral",
+      "Use the lower end in older or cardiac patients; boluses above 500 micrograms risk cardiac events",
+      "Give stress-dose hydrocortisone first unless adrenal function is known to be normal"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hypothyroidism in pregnancy",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Existing treatment with raised TSH: increase by 12.5 to 25 micrograms a day, check TSH every 4 weeks",
+      "New diagnosis: 1.6 micrograms/kg a day if TSH is 10 or more, 1 microgram/kg if below 10",
+      "Return to the pre-pregnancy dose after delivery"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Congenital and acquired hypothyroidism",
+   "routes": [
+    {
+     "route": "Oral (daily dose by age)",
+     "lines": [
+      "0 to 3 months: 10 to 15 micrograms/kg",
+      "3 to 6 months: 8 to 10 micrograms/kg; 6 to 12 months: 6 to 8 micrograms/kg",
+      "1 to 5 years: 5 to 6 micrograms/kg; 6 to 12 years: 4 to 5 micrograms/kg",
+      "Over 12 years, growth incomplete: 2 to 3 micrograms/kg; growth complete: 1.6 micrograms/kg",
+      "Start at once in congenital hypothyroidism; lower start in infants at risk of heart failure"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change needed"
+ ],
+ "hepatic": [
+  "No dose change needed; titrate by thyroid tests"
+ ],
+ "pregnancy": [
+  "Continue; requirement usually rises",
+  "Check TSH and free T4 when pregnancy is confirmed and at least each trimester"
+ ],
+ "lactation": [
+  "Passes into milk in small amounts; no harm reported; continue"
+ ],
+ "moa": "Synthetic T4, converted in tissues to T3, which acts on nuclear thyroid hormone receptors to regulate metabolism, heart rate and growth.",
+ "adverse": {
+  "common": [
+   "Over-replacement: palpitations, tremor, insomnia, heat intolerance, weight loss",
+   "Cardiovascular: tachycardia",
+   "Infants: hyperactivity when started at full dose"
+  ],
+  "serious": [
+   "Atrial fibrillation, angina or myocardial infarction, mainly in older or cardiac patients",
+   "Adrenal crisis if glucocorticoid deficiency is untreated",
+   "Bone loss with long-term over-treatment",
+   "Unmasking of diabetes insipidus in hypopituitarism"
+  ]
+ },
+ "interactions": [
+  "Calcium, iron, antacids and phosphate binders: separate by at least 4 hours",
+  "Proton pump inhibitors and sucralfate: less absorption",
+  "Rifampicin and phenobarbital speed clearance; phenytoin and carbamazepine lower T4",
+  "Warfarin: effect rises as the patient becomes euthyroid; check INR",
+  "Insulin and oral hypoglycaemics: needs may change"
+ ],
+ "contra": [
+  "Uncorrected adrenal insufficiency",
+  "Not for obesity or weight loss"
+ ],
+ "cautions": [
+  "Heart disease and older age: start low",
+  "Hypopituitarism: test and replace cortisol before thyroxine",
+  "Indian tablets come in many strengths (for example Thyronorm, Eltroxin): check the strength in micrograms"
+ ],
+ "boxed": [
+  "Not for obesity or weight loss; large doses can cause serious or fatal toxicity, especially with sympathomimetic amines"
+ ],
+ "admin": [
+  "Oral: once daily on an empty stomach, 30 to 60 minutes before breakfast",
+  "Infants: crush the tablet into 5 to 10 mL water and give at once; not with soya formula",
+  "IV: reconstitute with 5 mL sodium chloride 0.9%; give alone, not added to other fluids",
+  "Oral levothyroxine is not advised for myxoedema coma"
+ ],
+ "monitor": [
+  "Primary hypothyroidism: TSH 6 to 8 weeks after each change",
+  "Central hypothyroidism: free T4",
+  "Infants: TSH and T4 at 2 and 4 weeks, then every 3 to 12 months",
+  "Heart rate and angina in older or cardiac patients"
+ ],
+ "refs": [
+  "ne_synthroid_pi",
+  "d06_levo_inj_pi",
+  "ne_fleseriu2016",
+  "ismp_lasa"
+ ],
+ "check": []
+}

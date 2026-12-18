@@ -1,0 +1,130 @@
+{
+ "summary": "Vitamin K1 (phytomenadione) restores clotting factors II, VII, IX and X. Given IV with PCC to reverse warfarin in intracranial bleeding, and IM to every newborn to prevent bleeding.",
+ "adult": [
+  {
+   "for": "Warfarin or other VKA-associated intracranial haemorrhage",
+   "routes": [
+    {
+     "route": "Slow IV",
+     "lines": [
+      "10 mg, together with PCC",
+      "PCC corrects the INR at once; vitamin K sustains it",
+      "Recheck INR at 6 to 8 hours and repeat if needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Anticoagulant-induced prothrombin deficiency (label)",
+   "routes": [
+    {
+     "route": "SC preferred; IV or IM if unavoidable",
+     "lines": [
+      "2.5 to 10 mg, up to 25 mg; rarely 50 mg",
+      "Repeat if PT has not shortened 6 to 8 hours later"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hypoprothrombinaemia from other causes",
+   "routes": [
+    {
+     "route": "SC, IV or IM",
+     "lines": [
+      "2.5 to 25 mg depending on severity",
+      "Remove interfering drugs where possible"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Prevention of vitamin K deficiency bleeding of the newborn",
+   "routes": [
+    {
+     "route": "IM",
+     "lines": [
+      "0.5 to 1 mg once, within 1 hour of birth",
+      "Indian national practice: 1 mg, or 0.5 mg if under 1,000 g"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Treatment of bleeding in the newborn",
+   "routes": [
+    {
+     "route": "SC or IM",
+     "lines": [
+      "1 mg; higher doses if the mother took oral anticoagulants"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change",
+  "Product contains aluminium; avoid long courses in kidney failure"
+ ],
+ "hepatic": [
+  "Response may be poor in severe liver disease",
+  "Do not repeat large doses if the first dose fails"
+ ],
+ "pregnancy": [
+  "No animal studies; use only if clearly needed"
+ ],
+ "lactation": [
+  "Unknown whether it enters milk; caution, though harm is unlikely"
+ ],
+ "moa": "Cofactor for the liver enzyme that carboxylates factors II, VII, IX and X and proteins C and S, making them active. Effect starts in 1 to 2 hours; INR may normalise in 12 to 14 hours.",
+ "adverse": {
+  "common": [
+   "Local: pain and swelling at the injection site",
+   "Flushing, taste change, dizziness"
+  ],
+  "serious": [
+   "Anaphylactoid reactions with shock and cardiac arrest, mostly after IV doses",
+   "Neonatal haemolysis and jaundice with excessive doses",
+   "Overcorrection restoring a clotting risk"
+  ]
+ },
+ "interactions": [
+  "Warfarin and other VKAs: temporary resistance after large doses",
+  "Heparin: not reversed by vitamin K",
+  "Salicylates and some antibiotics deepen hypoprothrombinaemia; stop them where possible"
+ ],
+ "contra": [
+  "Hypersensitivity to the product"
+ ],
+ "cautions": [
+  "IV route only where the benefit justifies the anaphylaxis risk",
+  "Use preservative-free diluents in neonates (benzyl alcohol toxicity)",
+  "Use the lowest effective dose in patients needing ongoing anticoagulation"
+ ],
+ "boxed": [
+  "Severe and fatal hypersensitivity reactions have followed IV and IM injection, even when diluted; use SC when feasible"
+ ],
+ "admin": [
+  "IV: dilute in saline or 5% glucose and give no faster than 1 mg/min",
+  "Use the diluted solution at once",
+  "Oral tablets are an option for non-urgent warfarin overdose without bleeding"
+ ],
+ "monitor": [
+  "INR or PT at 6 to 8 hours and daily",
+  "Blood pressure and signs of anaphylaxis during IV injection",
+  "Bilirubin in neonates given higher doses"
+ ],
+ "refs": [
+  "d04_phytonadione",
+  "frontera2016",
+  "aha_ich",
+  "r3a_warfarin"
+ ],
+ "check": [
+  "Indian newborn dosing by birth weight read from a secondary report of the national guideline",
+  "Oral vitamin K for non-bleeding overanticoagulation is general teaching"
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "summary": "Broad-spectrum antiseizure medicine and mood stabiliser, among the preferred options in pregnancy. It must be started slowly because fast titration, and valproate, raise the risk of serious rash.",
+ "adult": [
+  {
+   "for": "Epilepsy, with valproate",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "25 mg on alternate days for 2 weeks, then 25 mg daily for 2 weeks",
+      "Then increase by 25 to 50 mg/day every 1 to 2 weeks; maintenance 100 to 200 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epilepsy, without valproate or enzyme inducers",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "25 mg daily for 2 weeks, then 50 mg daily for 2 weeks",
+      "Then increase by 50 mg/day every 1 to 2 weeks; maintenance 225 to 375 mg/day in 2 doses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epilepsy, with carbamazepine, phenytoin, phenobarbital or primidone (no valproate)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "50 mg daily for 2 weeks, then 100 mg/day in 2 doses for 2 weeks",
+      "Then increase by 100 mg/day every 1 to 2 weeks; maintenance 300 to 500 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Bipolar disorder (maintenance)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Same slow titration; target 200 mg/day (100 mg with valproate, 400 mg with inducers)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Epilepsy, 2 to 12 years, with valproate",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "0.15 mg/kg/day for 2 weeks, then 0.3 mg/kg/day for 2 weeks",
+      "Maintenance 1 to 5 mg/kg/day; maximum 200 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epilepsy, 2 to 12 years, no valproate or inducers",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "0.3 mg/kg/day for 2 weeks, then 0.6 mg/kg/day for 2 weeks",
+      "Maintenance 4.5 to 7.5 mg/kg/day; maximum 300 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epilepsy, 2 to 12 years, with enzyme inducers (no valproate)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "0.6 mg/kg/day for 2 weeks, then 1.2 mg/kg/day for 2 weeks",
+      "Maintenance 5 to 15 mg/kg/day; maximum 400 mg/day",
+      "Round down to whole dispersible tablets; do not start if the dose rounds to zero"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Same starting doses; lower maintenance may suffice in significant impairment",
+  "Inactive metabolite accumulates; little removed by dialysis"
+ ],
+ "hepatic": [
+  "Moderate or severe impairment without ascites: reduce all doses by about 25%",
+  "With ascites: reduce by about 50%"
+ ],
+ "pregnancy": [
+  "Among the lower-risk antiseizure medicines for major malformations (UK review 2021)",
+  "Clearance rises steeply in pregnancy: check levels each trimester and reduce after delivery"
+ ],
+ "lactation": [
+  "Passes into milk; infant levels can reach a third or more of maternal levels",
+  "Generally continued; watch for rash, apnoea, drowsiness and poor feeding"
+ ],
+ "moa": "Blocks voltage-gated sodium channels and reduces glutamate release. Cleared by glucuronidation, which valproate inhibits and enzyme inducers and oestrogens speed up.",
+ "adverse": {
+  "common": [
+   "Neurological: dizziness, diplopia, ataxia, headache",
+   "Gastrointestinal: nausea",
+   "Sleep: insomnia",
+   "Skin: benign rash (about 10%)"
+  ],
+  "serious": [
+   "Skin: SJS and TEN (about 0.1 to 0.3% of adults, higher in children)",
+   "DRESS and haemophagocytic lymphohistiocytosis (HLH)",
+   "Aseptic meningitis",
+   "Cardiac: conduction slowing and arrhythmia in structural or ischaemic heart disease",
+   "Blood dyscrasias"
+  ]
+ },
+ "interactions": [
+  "Valproate more than doubles lamotrigine levels: use the valproate schedule",
+  "Carbamazepine, phenytoin, phenobarbital, primidone and rifampicin lower levels by about 40 to 50%",
+  "Oestrogen-containing contraceptives halve levels; levels rise in the pill-free week",
+  "Pregnancy lowers levels",
+  "Adding or stopping valproate or an inducer needs a dose change"
+ ],
+ "contra": [
+  "Known hypersensitivity, including previous lamotrigine rash"
+ ],
+ "cautions": [
+  "Previous rash with another antiseizure medicine",
+  "Structural or ischaemic heart disease: ECG first",
+  "Myoclonic epilepsy: may worsen myoclonus"
+ ],
+ "boxed": [
+  "Serious, sometimes fatal, rashes including SJS and TEN, usually within 2 to 8 weeks; risk rises with valproate, a high starting dose or faster titration"
+ ],
+ "admin": [
+  "Follow the titration exactly; give starter packs where available",
+  "After a gap of more than 5 half-lives (about 5 days), restart the titration, not the old dose",
+  "Dispersible tablets can be dispersed in water or chewed",
+  "Stop at the first rash unless clearly not drug-related"
+ ],
+ "monitor": [
+  "Rash, fever and lymph nodes in the first 2 months",
+  "Levels in pregnancy, with contraceptive changes or interacting drugs",
+  "ECG in heart disease"
+ ],
+ "refs": [
+  "sa_lamictal_pi",
+  "d01_mhra_asm2021",
+  "d01_lactmed",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Paediatric schedules are from the Lamictal label as previously summarised; label not re-fetched for this page"
+ ]
+}

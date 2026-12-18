@@ -1,0 +1,156 @@
+{
+ "summary": "Older sodium-channel blocking antiseizure medicine, still widely used in India for status epilepticus and early post-traumatic seizure prophylaxis. Non-linear kinetics, many interactions and IV toxicity need careful dosing and level checks.",
+ "adult": [
+  {
+   "for": "Established status epilepticus",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "20 mg/kg (guideline dose; label 10 to 15 mg/kg)",
+      "No faster than 50 mg/min; 25 mg/min in the elderly or with heart disease",
+      "Extra 5 to 10 mg/kg may be given if seizures continue, guided by a level"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Early post-traumatic seizure prophylaxis (severe TBI)",
+   "routes": [
+    {
+     "route": "IV, then oral",
+     "lines": [
+      "Load as above, then maintenance for 7 days; does not prevent late seizures"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance",
+   "routes": [
+    {
+     "route": "IV or oral",
+     "lines": [
+      "About 300 mg/day (4 to 7 mg/kg/day) in 1 to 3 doses, starting 12 to 24 hours after loading",
+      "Change by 25 to 50 mg steps, because levels rise steeply"
+     ]
+    },
+    {
+     "route": "Oral loading (non-urgent)",
+     "lines": [
+      "1 g in three doses (400, 300 and 300 mg) 2 hours apart, then maintenance from the next day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Established status epilepticus",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "15 to 20 mg/kg at 1 to 3 mg/kg/min, not faster than 50 mg/min"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 5 mg/kg/day in 2 or 3 doses; usual 4 to 8 mg/kg/day; maximum 300 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No routine dose change",
+  "Uraemia and low albumin raise the free fraction, so a normal total level may hide toxicity: use free levels"
+ ],
+ "hepatic": [
+  "Use lower doses and follow free levels",
+  "Contraindicated after previous phenytoin liver injury"
+ ],
+ "pregnancy": [
+  "Higher risk of malformations (fetal hydantoin syndrome, clefts, heart defects) and possible neurodevelopmental effects",
+  "Levels fall: monitor; give vitamin K to the newborn"
+ ],
+ "lactation": [
+  "Low amounts in milk; generally compatible",
+  "Watch the infant for drowsiness and poor feeding"
+ ],
+ "moa": "Blocks voltage-gated sodium channels in a use-dependent way, stopping rapid repetitive firing. Metabolism saturates in the usual range, so small dose changes can cause large level changes.",
+ "adverse": {
+  "common": [
+   "Neurological (dose-related): nystagmus, ataxia, dysarthria, sedation",
+   "Gums and skin: gingival overgrowth, hirsutism, coarse facies",
+   "Gastrointestinal: nausea",
+   "Local: pain and phlebitis at the IV site"
+  ],
+  "serious": [
+   "Cardiovascular: hypotension, bradycardia and arrhythmia with fast IV infusion",
+   "Local: purple glove syndrome and tissue necrosis after extravasation",
+   "Skin: SJS and TEN (higher risk with HLA-B*1502 and CYP2C9*3), DRESS",
+   "Liver injury and blood dyscrasias",
+   "Bone: osteomalacia; folate deficiency with megaloblastic anaemia",
+   "Toxicity: encephalopathy and paradoxical seizures"
+  ]
+ },
+ "interactions": [
+  "Strong enzyme inducer: lowers dexamethasone, nimodipine, DOACs, hormonal contraceptives, many chemotherapy and HIV drugs",
+  "Levels raised by amiodarone, fluconazole, isoniazid, omeprazole, cimetidine",
+  "Levels lowered by carbamazepine, rifampicin and chronic alcohol",
+  "Valproate displaces it from albumin: free level rises",
+  "Warfarin: unpredictable INR changes",
+  "Continuous tube feeds reduce absorption of oral suspension: hold feeds around doses"
+ ],
+ "contra": [
+  "IV use: sinus bradycardia, SA block, second- or third-degree AV block, Adams-Stokes syndrome",
+  "Hypersensitivity to hydantoins",
+  "Previous phenytoin liver injury",
+  "Use with delavirdine"
+ ],
+ "cautions": [
+  "Heart disease, hypotension and the elderly: infuse slowly",
+  "Asian ancestry, including Indian: consider HLA-B*1502 testing where available",
+  "Porphyria",
+  "Absence seizures: not effective"
+ ],
+ "boxed": [
+  "Hypotension and arrhythmia with fast IV infusion: adults no faster than 50 mg/min",
+  "Children no faster than 1 to 3 mg/kg/min or 50 mg/min, whichever is slower; monitor the ECG"
+ ],
+ "admin": [
+  "Give into a large vein through a large cannula; flush with sodium chloride 0.9% before and after",
+  "Dilute only in sodium chloride 0.9% (precipitates in glucose), at least 5 mg/mL; use an in-line 0.22 to 0.55 micron filter; finish within 1 to 4 hours",
+  "Do not give IM: absorption is erratic and causes necrosis",
+  "Draw a level 1 to 2 hours after a loading dose, and troughs once steady (5 to 7 days)"
+ ],
+ "monitor": [
+  "ECG and blood pressure during IV loading",
+  "Total level 10 to 20 mg/L; free level 1 to 2 mg/L when albumin is low, in kidney failure or critical illness",
+  "Infusion site",
+  "Liver function, blood count and rash in the first weeks"
+ ],
+ "refs": [
+  "d01_dilantin_inj",
+  "aes2016",
+  "esett",
+  "btf4",
+  "anderson1997",
+  "phenytoin_tdm",
+  "d01_mhra_asm2021",
+  "d01_lactmed",
+  "pi"
+ ],
+ "check": [
+  "Oral loading schedule and paediatric oral maintenance are from the Dilantin oral label (not fetched for this page)",
+  "The extra 5 to 10 mg/kg top-up rests on status guideline practice"
+ ]
+}

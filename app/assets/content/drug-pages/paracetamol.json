@@ -1,0 +1,151 @@
+{
+ "summary": "Non-opioid analgesic and antipyretic. It is the base of multimodal analgesia after craniotomy and spine surgery and the usual first drug for fever in brain injury. It does not affect platelets, so it adds no bleeding risk.",
+ "adult": [
+  {
+   "for": "Pain after craniotomy or spine surgery, and fever in neurocritical care",
+   "routes": [
+    {
+     "route": "IV infusion (10 mg/mL)",
+     "lines": [
+      "50 kg or more: 1 g over 15 minutes every 6 hours (or 650 mg every 4 hours)",
+      "Under 50 kg: 15 mg/kg every 6 hours, maximum 750 mg per dose",
+      "Daily maximum 4 g from all sources (US label 75 mg/kg/day under 50 kg; UK SmPC 60 mg/kg/day for 33 to 50 kg)",
+      "Give regularly, started during surgery, with an NSAID unless contraindicated (PROSPECT)"
+     ]
+    },
+    {
+     "route": "Oral",
+     "lines": [
+      "500 mg to 1 g every 4 to 6 hours, at least 4 hours apart",
+      "Maximum 4 g in 24 hours",
+      "Indian tablets come as 500 mg and 650 mg: count every strength and combination product toward the daily total"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Risk factors for liver injury (alcohol, malnutrition, dehydration, liver disease)",
+   "routes": [
+    {
+     "route": "IV or oral",
+     "lines": [
+      "Maximum 3 g in 24 hours (UK SmPC)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Headache, low back pain and other mild to moderate pain",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "1 g every 4 to 6 hours as needed, maximum 4 g/day",
+      "For low back pain, NICE advises against paracetamol alone; combine with other treatment"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Fever or pain",
+   "routes": [
+    {
+     "route": "IV infusion over 15 minutes",
+     "lines": [
+      "Neonates (32 weeks gestation or more) to 28 days: 12.5 mg/kg every 6 hours, maximum 50 mg/kg/day",
+      "29 days to under 2 years: 15 mg/kg every 6 hours, maximum 60 mg/kg/day",
+      "2 to 12 years: 15 mg/kg every 6 hours or 12.5 mg/kg every 4 hours, maximum 750 mg per dose and 75 mg/kg/day",
+      "Draw the dose into a syringe; the 100 mL bag is not for patients under 50 kg"
+     ]
+    },
+    {
+     "route": "Oral suspension (120 mg/5 mL)",
+     "lines": [
+      "UK label by age: 3 to 6 months 60 mg; 6 to 24 months 120 mg; 2 to 4 years 180 mg; 4 to 6 years 240 mg",
+      "Each dose at least 4 hours apart, no more than 4 doses in 24 hours",
+      "Not under 2 months; 2 to 3 months only if over 4 kg and born after 37 weeks",
+      "Weight-based 15 mg/kg per dose is the common Indian practice"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "CrCl 30 mL/min or less: give IV doses at least 6 hours apart",
+  "Consider a lower total daily dose in severe impairment (US label)"
+ ],
+ "hepatic": [
+  "IV form contraindicated in severe hepatic impairment or severe active liver disease",
+  "Mild to moderate liver disease or chronic alcohol use: maximum 3 g/day and monitor liver tests"
+ ],
+ "pregnancy": [
+  "Analgesic of choice in pregnancy; use the lowest effective dose for the shortest time",
+  "Large epidemiological studies show no clear link with birth defects or miscarriage"
+ ],
+ "lactation": [
+  "Passes into milk in small amounts (about 1 to 2% of the maternal dose); compatible with breastfeeding"
+ ],
+ "moa": "Acts centrally to relieve pain and lower fever, probably through central COX inhibition and descending serotonergic pathways. It has little peripheral anti-inflammatory effect and no effect on platelets.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea and vomiting (IV use)",
+   "Nervous system: headache, insomnia",
+   "Cardiovascular: hypotension during IV infusion, mainly in the critically ill"
+  ],
+  "serious": [
+   "Liver: hepatotoxicity and acute liver failure in overdose, or at lower doses with risk factors",
+   "Medication error: tenfold overdose from mg and mL confusion with the IV solution, mostly in infants",
+   "Skin: Stevens-Johnson syndrome, toxic epidermal necrolysis and acute generalised exanthematous pustulosis (rare)",
+   "Immune: anaphylaxis (rare)",
+   "Metabolic: high anion gap metabolic acidosis (pyroglutamic acidosis) with flucloxacillin or in malnourished patients"
+  ]
+ },
+ "interactions": [
+  "Warfarin: regular use for several days can raise the INR",
+  "Flucloxacillin: pyroglutamic acidosis, mainly with sepsis, malnutrition or kidney disease",
+  "Other paracetamol-containing products: risk of unintended overdose",
+  "Enzyme-inducing antiepileptics (phenytoin, carbamazepine, phenobarbital) and isoniazid: may raise the risk of liver injury",
+  "Metoclopramide speeds and colestyramine reduces oral absorption"
+ ],
+ "contra": [
+  "Hypersensitivity to paracetamol",
+  "Severe hepatic impairment or severe active liver disease (IV form)"
+ ],
+ "cautions": [
+  "Weight under 50 kg, chronic malnutrition, dehydration or chronic alcohol use",
+  "Severe renal impairment",
+  "Prolonged high-dose use"
+ ],
+ "boxed": [
+  "IV form (US): medication errors and hepatotoxicity; dose by weight under 50 kg and keep the total from all sources within the daily maximum"
+ ],
+ "admin": [
+  "IV: infuse over 15 minutes; the solution is 10 mg/mL, so prescribe in mg and convert to mL deliberately",
+  "For doses under 60 mL, use a syringe pump rather than the bag",
+  "Do not give IV and oral doses together beyond the daily maximum",
+  "Oral: with or without food"
+ ],
+ "monitor": [
+  "Total daily dose from all routes and products",
+  "Weight before IV dosing",
+  "Liver tests with prolonged use or risk factors",
+  "Temperature and pain scores"
+ ],
+ "refs": [
+  "an_apap_iv",
+  "an_apap_iv_uk",
+  "an_apap_oral",
+  "d03_apap_susp_uk",
+  "an_mhra_apap",
+  "an_prospect_cranio",
+  "an_prospect_spine",
+  "an_nice_lbp"
+ ],
+ "check": [
+  "Oral 15 mg/kg per dose in children is common practice; the UK suspension label doses by age band",
+  "The interaction with enzyme-inducing antiepileptics and isoniazid rests on general teaching"
+ ]
+}

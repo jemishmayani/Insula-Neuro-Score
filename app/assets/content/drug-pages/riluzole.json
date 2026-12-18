@@ -1,0 +1,80 @@
+{
+ "summary": "Glutamate release inhibitor that modestly extends survival or time to ventilation in amyotrophic lateral sclerosis. Started by motor neurone disease specialists.",
+ "adult": [
+  {
+   "for": "Amyotrophic lateral sclerosis",
+   "routes": [
+    {
+     "route": "Oral tablet",
+     "lines": [
+      "50 mg every 12 hours (100 mg/day)",
+      "Higher doses add no useful benefit",
+      "Oral suspension and dissolving film forms exist for patients with dysphagia"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not recommended in children: no safety or efficacy data.",
+ "renal": [
+  "Not recommended: repeated-dose studies not done"
+ ],
+ "hepatic": [
+  "Contraindicated in liver disease or with baseline transaminases above 3 times the upper limit",
+  "Stop if ALT reaches 5 times the upper limit"
+ ],
+ "pregnancy": [
+  "Contraindicated in the UK SmPC; no human data"
+ ],
+ "lactation": [
+  "Contraindicated; unknown whether it passes into milk"
+ ],
+ "moa": "Thought to reduce presynaptic glutamate release, block voltage-gated sodium channels and interfere with postsynaptic excitatory amino acid effects, lessening excitotoxic injury to motor neurones.",
+ "adverse": {
+  "common": [
+   "General: asthenia",
+   "Gut: nausea, abdominal pain, diarrhoea",
+   "Liver: raised ALT, usually in the first 3 months",
+   "Nervous system: dizziness, circumoral paraesthesia, somnolence"
+  ],
+  "serious": [
+   "Hepatitis and marked transaminase rise",
+   "Severe neutropenia (rare)",
+   "Interstitial lung disease",
+   "Pancreatitis (rare)"
+  ]
+ },
+ "interactions": [
+  "CYP1A2 inhibitors (fluvoxamine, ciprofloxacin, theophylline, caffeine in high doses): may raise levels",
+  "CYP1A2 inducers (smoking, rifampicin, omeprazole, charcoal-grilled food): may lower levels",
+  "Hepatotoxic drugs: additive liver risk"
+ ],
+ "contra": [
+  "Liver disease or baseline transaminases above 3 times the upper limit",
+  "Pregnancy and breastfeeding",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "History of abnormal liver tests",
+  "Fever: check white count for neutropenia",
+  "New dry cough or breathlessness: image the chest"
+ ],
+ "boxed": [],
+ "admin": [
+  "Take at the same times each day",
+  "US label: at least 1 hour before or 2 hours after a meal; high-fat food lowers absorption"
+ ],
+ "monitor": [
+  "ALT monthly for 3 months, every 3 months for the rest of year 1, then periodically",
+  "White cell count if febrile",
+  "Chest imaging if respiratory symptoms appear"
+ ],
+ "refs": [
+  "r3n_riluzole",
+  "pi"
+ ],
+ "check": [
+  "Meal timing advice is from the US label; the UK SmPC gives none"
+ ]
+}

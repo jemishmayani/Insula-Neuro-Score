@@ -1,0 +1,101 @@
+{
+ "summary": "Modified tissue plasminogen activator with a longer half-life and more fibrin specificity, given as a single IV bolus. Now licensed for acute ischaemic stroke at 0.25 mg/kg (maximum 25 mg) and for STEMI at a higher, weight-banded dose.",
+ "adult": [
+  {
+   "for": "Acute ischaemic stroke",
+   "routes": [
+    {
+     "route": "IV bolus (5 mg/mL)",
+     "lines": [
+      "0.25 mg/kg actual weight, maximum 25 mg (5 mL)",
+      "Single bolus over about 5 seconds",
+      "Same eligibility, time window and blood pressure limits as alteplase",
+      "ESO 2021 suggests it over alteplase for large vessel occlusion before thrombectomy"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "STEMI when PCI is not available",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "Weight bands: under 60 kg 30 mg; 60 to 69 kg 35 mg; 70 to 79 kg 40 mg; 80 to 89 kg 45 mg; 90 kg or more 50 mg",
+      "Give with aspirin and an anticoagulant"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children are not established. Paediatric use is specialist only.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "No dose change; cleared by the liver, and liver disease raises bleeding risk"
+ ],
+ "pregnancy": [
+  "No human data; do not withhold life-saving reperfusion for fetal concerns alone"
+ ],
+ "lactation": [
+  "No data"
+ ],
+ "moa": "Converts fibrin-bound plasminogen to plasmin to lyse the clot. Changes to the molecule slow its clearance and resist plasminogen activator inhibitor 1, so one bolus is enough.",
+ "adverse": {
+  "common": [
+   "Bleeding from puncture sites, gums and nose",
+   "Bruising",
+   "Nausea"
+  ],
+  "serious": [
+   "Symptomatic intracranial haemorrhage (3.4% in the stroke trial in the label)",
+   "Major systemic bleeding, sometimes a day or more after the dose",
+   "Anaphylaxis and angioedema",
+   "Reperfusion arrhythmias",
+   "Cholesterol embolism"
+  ]
+ },
+ "interactions": [
+  "Heparin, aspirin and other antithrombotics: more bleeding",
+  "ACE inhibitors: angioedema risk, as with alteplase",
+  "Coagulation tests may be unreliable during therapy"
+ ],
+ "contra": [
+  "Active intracranial haemorrhage",
+  "Active internal bleeding",
+  "Intracranial or spinal surgery or trauma within 2 months",
+  "Intracranial neoplasm, AVM or aneurysm",
+  "Known bleeding diathesis",
+  "Severe uncontrolled hypertension"
+ ],
+ "cautions": [
+  "Age 65 and over: more bleeding in trials",
+  "Left heart thrombus (mitral stenosis, AF): embolic risk",
+  "Do not use STEMI weight bands for stroke"
+ ],
+ "boxed": [],
+ "admin": [
+  "Reconstitute with the supplied sterile water to 5 mg/mL; swirl gently, do not shake",
+  "Draw up the stroke dose and discard the rest of a 50 mg vial",
+  "Precipitates with glucose: flush with sodium chloride 0.9% before and after",
+  "Indian tenecteplase products exist with their own leaflets; confirm the dose and vial strength for the product in hand"
+ ],
+ "monitor": [
+  "As alteplase: neuro checks and blood pressure on the stroke protocol for 24 hours",
+  "Bleeding and angioedema",
+  "Repeat imaging at 24 hours before antithrombotics"
+ ],
+ "refs": [
+  "d05_tnkase",
+  "aha_ais",
+  "p3_berge2021",
+  "ismp_high",
+  "ismp_lasa",
+  "pi"
+ ],
+ "check": [
+  "Indian tenecteplase for stroke has been approved since about 2016; confirm whether the local leaflet dose matches 0.25 mg/kg"
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "summary": "Oral purine antimetabolite used as a steroid-sparing immunosuppressant in myasthenia gravis, NMOSD and other neuroimmune disease. Full effect takes 6 to 18 months; check TPMT and monitor blood counts.",
+ "adult": [
+  {
+   "for": "Myasthenia gravis, NMOSD and other neuroimmune disease (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Target 2 to 3 mg/kg a day; SmPC range for autoimmune disease 1 to 3 mg/kg a day",
+      "Start 50 mg daily and increase by 50 mg every 1 to 2 weeks",
+      "Keep steroids until it takes effect, then taper to the lowest effective dose"
+     ]
+    },
+    {
+     "route": "TPMT result",
+     "lines": [
+      "Intermediate activity: start at a reduced dose",
+      "Very low or absent activity: avoid"
+     ]
+    },
+    {
+     "route": "With allopurinol",
+     "lines": [
+      "Cut azathioprine to one quarter of the usual dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Used by paediatric specialists at similar mg/kg doses; no neurological licence.",
+ "renal": [
+  "Consider a lower dose and monitor blood counts closely"
+ ],
+ "hepatic": [
+  "Consider a lower dose; check liver tests often"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; use only if benefit outweighs risk",
+  "Often continued in pregnancy for autoimmune disease under specialist care"
+ ],
+ "lactation": [
+  "Small amounts of metabolite enter milk; often considered compatible; check the infant's blood count if concerned"
+ ],
+ "moa": "A prodrug of 6-mercaptopurine. Its thioguanine nucleotides block purine synthesis and induce apoptosis of activated T and B lymphocytes, reducing autoantibody production.",
+ "adverse": {
+  "common": [
+   "Gut: nausea, vomiting (take with food)",
+   "Blood: leucopenia",
+   "Flu-like hypersensitivity: fever, rash, myalgia in the first weeks"
+  ],
+  "serious": [
+   "Bone marrow suppression, including aplastic anaemia",
+   "Serious infections, including viral and opportunistic",
+   "Hepatotoxicity, including non-cirrhotic portal hypertension",
+   "Pancreatitis",
+   "Skin cancer and lymphoma with long-term use",
+   "Progressive multifocal leukoencephalopathy (very rare)"
+  ]
+ },
+ "interactions": [
+  "Allopurinol and febuxostat: severe myelosuppression; reduce dose to 25% with allopurinol, avoid febuxostat",
+  "Other myelosuppressants and co-trimoxazole: additive marrow toxicity",
+  "Aminosalicylates (mesalazine, sulfasalazine): may need lower azathioprine doses",
+  "Warfarin: effect may fall",
+  "Non-depolarising neuromuscular blockers: effect opposed; suxamethonium potentiated",
+  "Live vaccines: avoid during treatment and for 3 months after"
+ ],
+ "contra": [
+  "Hypersensitivity to azathioprine or 6-mercaptopurine"
+ ],
+ "cautions": [
+  "Low TPMT or NUDT15 activity",
+  "Hepatitis B carriers and patients without varicella immunity",
+  "Sun exposure: use sun protection"
+ ],
+ "boxed": [
+  "US label: long-term immunosuppression raises the risk of malignancy, including lymphoma and hepatosplenic T-cell lymphoma"
+ ],
+ "admin": [
+  "Take with or after food; swallow whole and do not split",
+  "Handle as a cytotoxic drug"
+ ],
+ "monitor": [
+  "Full blood count weekly for 8 weeks, then at least every 3 months",
+  "Liver tests regularly",
+  "TPMT (and NUDT15 where available) before starting",
+  "Skin checks with long-term use"
+ ],
+ "refs": [
+  "r3n_azathioprine",
+  "r3n_mg2016",
+  "mg_consensus",
+  "p3_kumpfel2023",
+  "pi"
+ ],
+ "check": [
+  "Starting dose and titration steps are general teaching",
+  "TPMT-based dose reduction amounts follow pharmacogenetic guidance not cited here",
+  "Breastfeeding compatibility rests on secondary sources"
+ ]
+}

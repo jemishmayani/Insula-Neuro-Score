@@ -1,0 +1,169 @@
+{
+ "summary": "Bactericidal first-line TB drug that enters the CSF well, so it is central to tuberculous meningitis treatment. Always given with other TB drugs; give pyridoxine to prevent neuropathy.",
+ "adult": [
+  {
+   "for": "Tuberculosis, all forms",
+   "routes": [
+    {
+     "route": "Oral, daily",
+     "lines": [
+      "5 mg/kg (range 4 to 6) once daily; maximum 300 mg (WHO, NTEP)",
+      "India: 4-drug FDC tablets (H 75, R 150, Z 400, E 275 mg) by weight band",
+      "FDC tablets: 25 to 34 kg 2; 35 to 49 kg 3; 50 to 64 kg 4; 65 to 75 kg 5; over 75 kg 6"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Tuberculous meningitis",
+   "routes": [
+    {
+     "route": "WHO and ATS/CDC/IDSA",
+     "lines": [
+      "2 months of HRZE, then HR for 10 months (12 months in all); ATS allows 9 to 12 months"
+     ]
+    },
+    {
+     "route": "India, NTEP STW 2022",
+     "lines": [
+      "2 months of HRZE, then HRE for at least 10 months, using FDCs by weight band"
+     ]
+    },
+    {
+     "route": "India, ICMR adult TBM workflow 2022",
+     "lines": [
+      "2 months of HRZE (or HRZS), then HRZ for at least 10 months; ethambutol is dropped for toxicity"
+     ]
+    },
+    {
+     "route": "Corticosteroids",
+     "lines": [
+      "Add dexamethasone 0.4 mg/kg/day IV in 3 to 4 doses while in hospital, then a tapering oral steroid for 8 to 12 weeks in all (ICMR, NTEP)",
+      "WHO: dexamethasone or prednisolone tapered over 6 to 8 weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "TB preventive treatment",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "300 mg (5 mg/kg) daily for 6 months (6H)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Tuberculosis, including the 12-month TBM regimen",
+   "routes": [
+    {
+     "route": "Oral, daily",
+     "lines": [
+      "10 mg/kg (range 7 to 15) once daily; maximum 300 mg (WHO, NTEP)",
+      "India: dispersible FDC HRZ 50/75/150 mg with ethambutol 100 mg by weight band",
+      "TBM in India: 2HRZE then 10HRE; prednisolone 2 mg/kg/day for 4 weeks, then taper over 4 weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Tuberculous meningitis, short intensive regimen (WHO 2022)",
+   "routes": [
+    {
+     "route": "Oral, daily for 6 months",
+     "lines": [
+      "About 20 mg/kg (15 to 20); maximum 400 mg, with high-dose rifampicin, pyrazinamide and ethionamide",
+      "Not for children with HIV or with suspected drug resistance"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change",
+  "On haemodialysis, give after the session",
+  "Give pyridoxine: kidney failure raises the neuropathy risk"
+ ],
+ "hepatic": [
+  "Avoid in acute liver disease",
+  "In stable chronic liver disease, use with frequent liver tests or a regimen with fewer hepatotoxic drugs",
+  "Stop if ALT is above 3 times normal with symptoms or jaundice, or above 5 times without symptoms"
+ ],
+ "pregnancy": [
+  "Safe and recommended; give pyridoxine with it"
+ ],
+ "lactation": [
+  "Compatible with breastfeeding; give the mother pyridoxine and watch the infant for jaundice"
+ ],
+ "moa": "A prodrug activated by mycobacterial KatG. The active form blocks InhA and stops mycolic acid synthesis, killing actively dividing bacilli. It is metabolised by acetylation, which varies by genotype.",
+ "adverse": {
+  "common": [
+   "Liver: asymptomatic rise in transaminases",
+   "Nerves: tingling and numbness in hands and feet",
+   "Gut: nausea, epigastric discomfort",
+   "Skin: rash, acne"
+  ],
+  "serious": [
+   "Hepatitis, sometimes fatal; higher with age, alcohol, slow acetylation, HIV and malnutrition",
+   "Peripheral neuropathy",
+   "Seizures, especially in overdose (treat with pyridoxine)",
+   "Optic neuritis (rare); drug-induced lupus",
+   "Severe skin reactions (Stevens-Johnson syndrome, TEN, DRESS)"
+  ]
+ },
+ "interactions": [
+  "Phenytoin: metabolism inhibited, toxicity",
+  "Carbamazepine: levels can rise markedly; monitor and reduce",
+  "Valproate: higher risk of liver injury (monitor liver tests)",
+  "Rifampicin: more liver injury",
+  "Disulfiram: behavioural and coordination changes",
+  "Azole antifungals: azole levels fall",
+  "Paracetamol in regular high doses: more hepatotoxicity",
+  "Tyramine and histamine-rich foods: flushing, headache, palpitations"
+ ],
+ "contra": [
+  "Previous isoniazid-induced liver injury",
+  "Acute liver disease",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Alcohol misuse, HIV, diabetes, malnutrition, kidney failure",
+  "Epilepsy: important interactions with phenytoin and carbamazepine",
+  "Older age"
+ ],
+ "boxed": [
+  "US label: severe and sometimes fatal hepatitis; risk rises with age and daily alcohol use"
+ ],
+ "admin": [
+  "Give on an empty stomach, 1 hour before or 2 hours after food, at the same time each day",
+  "Give pyridoxine 10 mg daily (NTEP)",
+  "In unconscious patients, crush the FDC and give by nasogastric tube"
+ ],
+ "monitor": [
+  "Liver tests at baseline and whenever symptoms occur; regularly in high-risk patients",
+  "Symptoms of neuropathy",
+  "Antiseizure medicine levels",
+  "Weight each month, to adjust the FDC band"
+ ],
+ "refs": [
+  "r3n_isoniazid",
+  "r3n_ats_tb2016",
+  "r3n_who_tb4",
+  "d07_who_tb5",
+  "d07_ntep_stw",
+  "d07_ntep_paed",
+  "d07_icmr_ptbm",
+  "r3n_icmr_tbm",
+  "pi"
+ ],
+ "check": [
+  "The WHO module 4 chapter gives no separate adult TBM duration; the 12-month figure follows older WHO advice and ATS",
+  "Nasogastric administration of crushed FDCs is general teaching",
+  "The UK SmPC allows up to 10 mg/kg in early TBM; WHO and NTEP use standard doses in adults"
+ ]
+}

@@ -515,10 +515,22 @@
     if (global.navigator && navigator.share) navigator.share({ text: text }).catch(function (e) { if (!e || e.name !== "AbortError") copyText(text, done); });
     else copyText(text, done);
   }
+  /* Folding sections (v0.30): a white sheet of <details> rows, one open by default, and an Expand all button.
+     The click handler for [data-act=acc-all] lives in drugs.js and works inside .drug-page or .acc-page. */
+  function Acc(id, title, body, open, count) {
+    if (!body) return "";
+    return '<details class="acc" id="acc-' + id + '"' + (open ? " open" : "") + '><summary><span class="acc-t">' + esc(title) + "</span>" +
+      (count != null ? '<span class="acc-n">' + esc(String(count)) + "</span>" : "") + '<span class="acc-chev" aria-hidden="true">' + icon("down") + "</span></summary>" +
+      '<div class="acc-body">' + body + "</div></details>";
+  }
+  function AccGroup(secs, tools) {
+    return (tools === false ? "" : '<div class="acc-tools"><button type="button" class="acc-all" data-act="acc-all" aria-pressed="false">Expand all</button></div>') +
+      '<div class="acc-group">' + secs + "</div>";
+  }
   global.UI = { esc: esc, refreshSegs: refreshSegs, copyText: copyText, shareText: shareText, icon: icon, stateIcon: stateIcon, TONE_LABEL: TONE_LABEL,
     AppBar: AppBar, IconButton: IconButton, BottomNavigation: BottomNavigation, SearchBar: SearchBar, StatusBadge: StatusBadge,
     ScoreCard: ScoreCard, CardList: CardList, ScaleMeter: ScaleMeter, Collapsible: Collapsible, InsightCard: InsightCard, InsightSection: InsightSection, StateCard: StateCard, INSIGHT_TYPES: INSIGHT_TYPES, CategoryCard: CategoryCard, ResultCard: ResultCard, SectionCard: SectionCard,
     PrimaryButton: PrimaryButton, SecondaryButton: SecondaryButton, Toggle: Toggle, Segmented: Segmented,
     PageHead: PageHead, TabBar: TabBar, TabPanels: TabPanels, showTab: showTab, reveal: reveal, forgetTabs: forgetTabs, syncTabs: syncTabs,
-    EmptyState: EmptyState, InfoBanner: InfoBanner, WarningBanner: WarningBanner, AlertChip: AlertChip, Notice: Notice, closeAlert: closeAlert, ErrorState: ErrorState, LoadingState: LoadingState, Section: Section };
+    EmptyState: EmptyState, InfoBanner: InfoBanner, WarningBanner: WarningBanner, AlertChip: AlertChip, Notice: Notice, closeAlert: closeAlert, ErrorState: ErrorState, LoadingState: LoadingState, Section: Section, Acc: Acc, AccGroup: AccGroup };
 })(window);

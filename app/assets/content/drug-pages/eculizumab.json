@@ -1,0 +1,94 @@
+{
+ "summary": "Complement C5 inhibitor given by IV infusion for refractory AChR-antibody-positive generalised myasthenia gravis and AQP4-positive NMOSD. It carries a serious risk of meningococcal infection.",
+ "adult": [
+  {
+   "for": "Generalised myasthenia gravis and NMOSD",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "900 mg weekly for 4 weeks",
+      "1200 mg in week 5",
+      "Then 1200 mg every 2 weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "After plasma exchange or IVIg",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Supplemental dose within the times set in the label, because these treatments remove the drug"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Generalised myasthenia gravis, age 6 and over (label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Weight-band dosing as set out in the label"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Human IgG crosses the placenta; use only if clearly needed"
+ ],
+ "lactation": [
+  "Very little is likely to reach the infant; usually acceptable"
+ ],
+ "moa": "Binds complement protein C5 and stops it splitting into C5a and C5b, so the membrane attack complex cannot form and damage the neuromuscular junction or astrocytes.",
+ "adverse": {
+  "common": [
+   "Headache",
+   "Upper respiratory and urinary infections",
+   "Nausea, diarrhoea"
+  ],
+  "serious": [
+   "Meningococcal sepsis and meningitis",
+   "Disseminated gonococcal infection",
+   "Infusion reactions"
+  ]
+ },
+ "interactions": [
+  "Plasma exchange and IVIg lower levels"
+ ],
+ "contra": [
+  "Unresolved meningococcal infection",
+  "Not vaccinated against meningococcus, unless delay is riskier"
+ ],
+ "cautions": [
+  "Any active systemic infection"
+ ],
+ "boxed": [
+  "Life-threatening and fatal meningococcal infections: vaccinate at least 2 weeks before the first dose and watch for early signs"
+ ],
+ "admin": [
+  "Dilute to 5 mg/mL and infuse over 35 minutes in adults",
+  "Observe for an hour after the infusion"
+ ],
+ "monitor": [
+  "Fever, headache, neck stiffness or rash: treat as meningococcal infection",
+  "Myasthenia symptoms if doses are delayed or stopped"
+ ],
+ "refs": [
+  "r4_soliris",
+  "mg_consensus",
+  "d11_lactmed"
+ ]
+}

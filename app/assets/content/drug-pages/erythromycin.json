@@ -1,0 +1,107 @@
+{
+ "summary": "Macrolide antibiotic that also stimulates motilin receptors. In neuro ICU it is mainly used as a short-course prokinetic for feed intolerance; it raises carbamazepine and midazolam levels.",
+ "adult": [
+  {
+   "for": "Prokinetic for gastric feed intolerance (ICU)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "100 to 250 mg three times a day for 24 to 48 hours (ESPEN 2023)",
+      "Stop after about 3 days: tachyphylaxis",
+      "Consider post-pyloric feeding if intolerance persists"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Severe infection (for example Legionella, when IV needed)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "15 to 20 mg/kg a day, up to 4 g a day",
+      "Continuous infusion, or a quarter of the daily dose no more often than 6-hourly",
+      "Switch to oral as soon as possible"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Severe infection",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "15 to 20 mg/kg a day, by continuous or 6-hourly infusion"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Prokinetic use in children is off-label and specialist only. Infantile hypertrophic pyloric stenosis is reported after use in young infants.",
+ "renal": [
+  "No set adjustment; hearing loss is more likely in kidney failure at high doses",
+  "Not removed by dialysis"
+ ],
+ "hepatic": [
+  "Use with care; monitor liver tests; hearing loss more likely at high doses"
+ ],
+ "pregnancy": [
+  "Crosses the placenta at low levels; use when clearly needed"
+ ],
+ "lactation": [
+  "Passes into milk; generally compatible; watch the infant for diarrhoea"
+ ],
+ "moa": "Binds the 50S ribosomal subunit and blocks protein synthesis. Separately it acts as a motilin receptor agonist, triggering antral contractions and faster gastric emptying.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea, cramps, diarrhoea",
+   "Local: venous irritation and phlebitis",
+   "Laboratory: raised liver enzymes"
+  ],
+  "serious": [
+   "QT prolongation and torsade de pointes",
+   "Cholestatic hepatitis",
+   "Reversible hearing loss at high doses or in kidney or liver failure",
+   "Clostridioides difficile infection",
+   "Worsening weakness in myasthenia gravis"
+  ]
+ },
+ "interactions": [
+  "Carbamazepine, valproate, phenytoin: levels may rise; carbamazepine toxicity is common",
+  "Midazolam, ciclosporin, theophylline: higher levels",
+  "Simvastatin, lovastatin and colchicine: toxicity",
+  "Warfarin: INR rises; digoxin levels rise",
+  "QT-prolonging drugs (including fluconazole): additive risk"
+ ],
+ "contra": [
+  "Hypersensitivity to macrolides",
+  "Terfenadine, astemizole, cisapride, pimozide, ergotamine or dihydroergotamine",
+  "Lovastatin or simvastatin"
+ ],
+ "cautions": [
+  "Long QT, low potassium or magnesium",
+  "Myasthenia gravis",
+  "Keep prokinetic courses short to limit resistance"
+ ],
+ "boxed": [],
+ "admin": [
+  "Never as an IV push",
+  "Reconstitute with 10 mL sterile water, then dilute in sodium chloride 0.9% to 1 to 5 mg/mL",
+  "Intermittent doses over 20 to 60 minutes; use within 8 hours"
+ ],
+ "monitor": [
+  "ECG (QTc) before and during treatment",
+  "Gastric residual volume and feed tolerance",
+  "Levels of carbamazepine and other interacting antiseizure medicines",
+  "Liver tests on longer courses"
+ ],
+ "refs": [
+  "r3a_espen2023",
+  "r3a_erythro_iv"
+ ],
+ "check": []
+}

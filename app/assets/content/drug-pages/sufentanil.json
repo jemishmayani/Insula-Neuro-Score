@@ -1,0 +1,112 @@
+{
+ "summary": "Potent short-acting opioid used intravenously in balanced anaesthesia and TIVA, including neuroanaesthesia, and epidurally in labour.",
+ "adult": [
+  {
+   "for": "Analgesic adjunct in balanced anaesthesia",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 to 2 mcg/kg at induction",
+      "10 to 25 mcg increments as needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Infusion during TIVA (practice)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "About 0.2 to 0.5 mcg/kg/h after a loading dose",
+      "Stop 30 to 60 minutes before the end of surgery"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Labour analgesia",
+   "routes": [
+    {
+     "route": "Epidural",
+     "lines": [
+      "10 to 15 mcg with bupivacaine (label)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Anaesthesia for cardiovascular surgery (label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "10 to 25 mcg/kg with 100% oxygen; maintenance 25 to 50 mcg increments"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; titrate to effect"
+ ],
+ "hepatic": [
+  "Clearance falls in severe impairment: titrate carefully"
+ ],
+ "pregnancy": [
+  "Neonatal respiratory depression after labour use; have naloxone ready"
+ ],
+ "lactation": [
+  "Small amounts pass into milk; a single perioperative dose is acceptable"
+ ],
+ "moa": "Strong mu-opioid agonist about 5 to 10 times as potent as fentanyl. Highly lipid soluble, so it acts within minutes and, after infusions of a few hours, wears off faster than fentanyl.",
+ "adverse": {
+  "common": [
+   "Respiratory depression",
+   "Nausea and vomiting",
+   "Bradycardia and hypotension",
+   "Pruritus"
+  ],
+  "serious": [
+   "Apnoea",
+   "Chest wall rigidity with large rapid doses",
+   "Serotonin syndrome with serotonergic drugs"
+  ]
+ },
+ "interactions": [
+  "CYP3A4 inhibitors raise levels",
+  "Benzodiazepines and other depressants: profound respiratory depression",
+  "MAO inhibitors and serotonergic drugs"
+ ],
+ "contra": [
+  "Hypersensitivity",
+  "Use without airway support and monitoring"
+ ],
+ "cautions": [
+  "Raised ICP with spontaneous breathing (hypercapnia)",
+  "Elderly and obese patients"
+ ],
+ "boxed": [
+  "Life-threatening respiratory depression; risks with CYP3A4 inhibitors and with benzodiazepines; addiction and misuse"
+ ],
+ "admin": [
+  "Dosed in micrograms; label syringes clearly",
+  "Give rapid boluses slowly to reduce rigidity"
+ ],
+ "monitor": [
+  "Respiratory rate, SpO2 and end-tidal CO2",
+  "Heart rate and blood pressure"
+ ],
+ "refs": [
+  "r4_sufenta",
+  "ismp_high",
+  "d11_lactmed"
+ ],
+ "check": [
+  "Infusion rates are common practice, not from the label"
+ ]
+}

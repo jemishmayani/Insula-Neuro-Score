@@ -1,0 +1,121 @@
+{
+ "summary": "Oxime that reactivates acetylcholinesterase inhibited by organophosphorus compounds, given with atropine for nicotinic weakness. Its benefit in pesticide poisoning is uncertain, but Indian practice often uses it.",
+ "adult": [
+  {
+   "for": "Organophosphorus poisoning (label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "1 to 2 g in 100 mL saline over 15 to 30 minutes",
+      "Second 1 to 2 g after about 1 hour if weakness persists, then every 10 to 12 hours if needed",
+      "Never faster than 200 mg/minute"
+     ]
+    },
+    {
+     "route": "IM (field use)",
+     "lines": [
+      "600 mg, repeated at 15-minute intervals to 1.8 g; severe cases 3 doses in quick succession"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Infusion regimens used in trials",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "WHO-style: at least 30 mg/kg load, then 8 mg/kg/hour",
+      "Pawar (India): 2 g load, then 1 g/hour for 48 hours, then 1 g every 4 hours until weaned from ventilation"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Organophosphorus poisoning, age 16 and under (label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "20 to 50 mg/kg (maximum 2 g) over 15 to 30 minutes, then 10 to 20 mg/kg/hour",
+      "Or repeat 20 to 50 mg/kg after 1 hour, then every 10 to 12 hours"
+     ]
+    },
+    {
+     "route": "IM",
+     "lines": [
+      "Under 40 kg: 15 mg/kg per injection, up to 45 mg/kg per series",
+      "40 kg or more: adult dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Excreted in urine: reduce the dose in kidney impairment"
+ ],
+ "hepatic": [
+  "No dose change stated"
+ ],
+ "pregnancy": [
+  "No animal or human data; give if clearly needed, as untreated poisoning is far more dangerous"
+ ],
+ "lactation": [
+  "Unknown; use with caution"
+ ],
+ "moa": "Binds the phosphorylated enzyme and pulls off the organophosphate, restoring acetylcholinesterase before the bond 'ages'. It acts mainly at the neuromuscular junction, so it helps weakness that atropine cannot.",
+ "adverse": {
+  "common": [
+   "CNS: dizziness, headache, drowsiness, blurred vision, diplopia",
+   "Gastrointestinal: nausea",
+   "Local pain after IM injection",
+   "Transient rise in liver enzymes and CK"
+  ],
+  "serious": [
+   "Rapid injection: laryngospasm, muscle rigidity, tachycardia and cardiac arrest",
+   "Hypertension",
+   "Possible harm in some trials (Sri Lanka)"
+  ]
+ },
+ "interactions": [
+  "Atropine: atropinisation appears sooner; titrate atropine carefully",
+  "Succinylcholine: prolonged paralysis after organophosphate exposure",
+  "Avoid morphine, theophylline, aminophylline, reserpine and phenothiazines in organophosphate poisoning",
+  "Barbiturates are potentiated; use with care for seizures"
+ ],
+ "contra": [
+  "No absolute contraindication (label)"
+ ],
+ "cautions": [
+  "Myasthenia gravis: may trigger a crisis",
+  "Carbamate poisoning, especially carbaryl: not indicated",
+  "Not effective for inorganic phosphorus or organophosphates without anticholinesterase activity"
+ ],
+ "boxed": [],
+ "admin": [
+  "Start early, ideally before ageing occurs, after atropine and airway care",
+  "Dilute in saline and infuse; use a slow 5-minute injection of 50 mg/mL only if infusion is not possible",
+  "Continue supportive ventilation; the oxime does not replace it"
+ ],
+ "monitor": [
+  "Neck flexion power, breathing and need for ventilation",
+  "Heart rate and blood pressure during infusion",
+  "Red cell cholinesterase where available",
+  "Watch for the intermediate syndrome 1 to 4 days after exposure"
+ ],
+ "refs": [
+  "r3a_protopam",
+  "r3a_eddleston2009",
+  "d10_pawar2006",
+  "r3a_eyer2006",
+  "p3_eddleston2008"
+ ],
+ "check": [
+  "Pawar regimen details (2 g load, 1 g/hour for 48 hours, then 4-hourly) are from memory of the trial report; confirm against the paper",
+  "Trials disagree on benefit; follow local poison centre advice"
+ ]
+}

@@ -2,17 +2,33 @@
 """Build app/assets/content/drugs.json from content_src/drugs/ (topics, core pages, full pages).
 Fails on missing required fields, unverified placeholders, unknown references and broken cross-links.
 Run: python3 content_src/drugs/build_drugs.py        (--check: validate and compare with the shipped file, write nothing)"""
-import json, os, sys
+import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..", ".."); A = os.path.join(ROOT, "app", "assets", "content")
 sys.path.insert(0, HERE)
 import topics as T, monographs as MO, neuro as N, indications as IN, alerts as AL, families as FA, schema
 import protocols2 as PR2   # v0.28 protocol pages: adds to T.TOPICS on import; LINKS ties them to drugs
 import importlib
 # Protocol modules after topics.py: each adds to T.TOPICS on import and has SOURCES and LINKS (protocol id -> drug ids).
-PROTOCOL_MODS = [PR2] + [importlib.import_module(m) for m in ("protocols3",) if os.path.exists(os.path.join(HERE, m + ".py"))]
+PROTOCOL_MODS = [PR2] + [importlib.import_module(m) for m in ("protocols3", "protocols4") if os.path.exists(os.path.join(HERE, m + ".py"))]
 # Further monograph batches (v0.27+): each module has SOURCES, DRUGS, IND, ALERTS, TERMS and FAMILIES
 # (family id, title or None to join an existing family, [drug ids]).
-BATCHES = [importlib.import_module(m) for m in ("more_antimicrobials", "more_steroids_asm", "more_opd", "more_analgesics", "more_opioids", "more_anaesthesia", "more_nmb", "more_electrolytes", "more_neuroendo", "more_vasoactive", "more_migraine", "more_pain", "more_icu", "more_neuro_misc", "more_r3_neurology", "more_r3_neuroinfect", "more_r3_anaes", "more_r3_critical") if os.path.exists(os.path.join(HERE, m + ".py"))]
+BATCHES = [importlib.import_module(m) for m in ("more_antimicrobials", "more_steroids_asm", "more_opd", "more_analgesics", "more_opioids", "more_anaesthesia", "more_nmb", "more_electrolytes", "more_neuroendo", "more_vasoactive", "more_migraine", "more_pain", "more_icu", "more_neuro_misc", "more_r3_neurology", "more_r3_neuroinfect", "more_r3_anaes", "more_r3_critical", "more_r4_viva") if os.path.exists(os.path.join(HERE, m + ".py"))]
+
+
+# Full drug pages (v0.30): detail/d01.py ... each has SOURCES and DETAIL {drug id: page}. Every drug must have one.
+# The pages ship as content/drug-pages/<id>.json and load when a drug is opened, so drugs.json stays small for search.
+import detail.check as DCHECK
+DETAIL_MODS = [importlib.import_module("detail." + m) for m in sorted(f[:-3] for f in os.listdir(os.path.join(HERE, "detail")) if re.fullmatch(r"d\d\d\.py", f))]
+PAGES_DIR = os.path.join(A, "drug-pages")
+
+
+def detail_pages():
+    pages = {}
+    for DM in DETAIL_MODS:
+        for k, v in DM.DETAIL.items():
+            if k in pages: raise SystemExit(f"{DM.__name__}: {k} already has a page")
+            pages[k] = v
+    return pages
 
 
 def tup(o):   # tuples → lists, as in JSON
@@ -50,6 +66,10 @@ def assemble():
         dup = set(PM.SOURCES) & set(sources)
         if dup: raise SystemExit(f"{PM.__name__}: source ids already defined elsewhere: {sorted(dup)}")
         sources.update(PM.SOURCES)
+    for DM in DETAIL_MODS:
+        dup = set(DM.SOURCES) & set(sources)
+        if dup: raise SystemExit(f"{DM.__name__}: source ids already defined elsewhere: {sorted(dup)}")
+        sources.update(DM.SOURCES)
     by = {d["id"]: d for d in core}
     for i, extra in N.FULL.items():
         if i in by: by[i].update(extra)
@@ -74,6 +94,10 @@ def problems(sources, topics, drugs):
     P = schema.validate(drugs, topics, sources, {s["id"] for s in cat["scores"]}, {p["id"] for p in con["procedures"]}, set(N.FULL), AL.TYPES)
     used = {s for t in topics for s in (t["src"] + [x for p in t["points"] for x in p["src"]] + [x for tb in t["tables"] for x in tb["src"]])}
     used |= {r for d in drugs for r in d["refs"] + d.get("cites", [])}
+    pages = detail_pages()
+    used |= {r for pg in pages.values() for r in pg.get("refs", [])}
+    P += DCHECK.validate(pages, sources, {d["id"] for d in drugs})
+    P += [f"{d['id']}: no full drug page in detail/" for d in drugs if d["id"] not in pages]
     for t in topics:
         for s in t["src"] + [x for p in t["points"] for x in p["src"]] + [x for tb in t["tables"] for x in tb["src"]]:
             if s not in sources: P.append(f"topic {t['id']}: unknown source {s}")
@@ -106,5 +130,10 @@ if __name__ == "__main__":
         same = os.path.exists(path) and open(path, encoding="utf-8").read() == text
         print("drugs.json up to date" if same else "drugs.json is out of date: run content_src/drugs/build_drugs.py"); sys.exit(0 if same else 1)
     open(path, "w", encoding="utf-8").write(text)
-    full = sum(1 for d in out["drugs"] if d["id"] in N.FULL)
-    print(f"drugs.json: {len(out['drugs'])} drugs ({full} full pages, all pending review), {len(out['topics'])} topics, {len(out['sources'])} sources")
+    os.makedirs(PAGES_DIR, exist_ok=True)
+    pages = detail_pages()
+    for f in os.listdir(PAGES_DIR):
+        if f.endswith(".json") and f[:-5] not in pages: os.remove(os.path.join(PAGES_DIR, f))
+    for k, v in pages.items():
+        open(os.path.join(PAGES_DIR, k + ".json"), "w", encoding="utf-8").write(json.dumps(tup(v), ensure_ascii=False, indent=1))
+    print(f"drugs.json: {len(out['drugs'])} drugs ({len(pages)} full pages in drug-pages/, all pending review), {len(out['topics'])} topics, {len(out['sources'])} sources")

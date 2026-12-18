@@ -1,0 +1,121 @@
+{
+ "summary": "Ultra-short-acting cardioselective beta blocker given by infusion. It controls heart rate and blood pressure minute by minute and wears off within 10 to 20 minutes, useful at emergence from craniotomy.",
+ "adult": [
+  {
+   "for": "Perioperative tachycardia and hypertension, including emergence after craniotomy",
+   "routes": [
+    {
+     "route": "IV, immediate control",
+     "lines": [
+      "1 mg/kg over 30 seconds",
+      "Then 150 micrograms/kg/min if needed; titrate"
+     ]
+    },
+    {
+     "route": "IV, gradual control",
+     "lines": [
+      "500 micrograms/kg over 1 minute, then 50 micrograms/kg/min for 4 minutes",
+      "Then titrate as below"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "AF or flutter rate control, sinus tachycardia",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Optional 500 micrograms/kg over 1 minute",
+      "Start 50 micrograms/kg/min; raise in steps to a maximum of 200 micrograms/kg/min",
+      "Hypertension may need 250 to 300 micrograms/kg/min"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Severe hypertension with symptoms (specialist)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "100 to 500 micrograms/kg/min",
+      "Lower pressure by no more than 25% of the planned fall in the first 8 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not licensed for children; doses are from the AAP 2017 guideline.",
+ "renal": [
+  "No adjustment for short infusions",
+  "The inactive acid metabolite accumulates in end-stage kidney disease (half-life about 48 hours)"
+ ],
+ "hepatic": [
+  "No adjustment; broken down by red cell esterases"
+ ],
+ "pregnancy": [
+  "Animal data show fetal loss at high doses",
+  "Use near delivery has caused persistent fetal bradycardia"
+ ],
+ "lactation": [
+  "Unknown whether it enters milk; very short half-life limits exposure"
+ ],
+ "moa": "Selectively blocks beta-1 receptors, slowing heart rate and AV conduction and lowering blood pressure. Red cell esterases hydrolyse it, giving a half-life of about 9 minutes.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: hypotension (asymptomatic in about 25%)",
+   "Infusion-site inflammation",
+   "Nausea, dizziness, somnolence"
+  ],
+  "serious": [
+   "Bradycardia, heart block and cardiac arrest",
+   "Acute heart failure",
+   "Bronchospasm",
+   "Skin necrosis after extravasation",
+   "Masked hypoglycaemia"
+  ]
+ },
+ "interactions": [
+  "Verapamil or diltiazem IV: cardiac arrest reported; avoid close together",
+  "Digoxin: bradycardia, digoxin level rises",
+  "Suxamethonium: block prolonged slightly",
+  "Vasopressors: do not use esmolol to treat their tachycardia",
+  "Clonidine: stop the beta blocker first when stopping both"
+ ],
+ "contra": [
+  "Severe bradycardia, heart block above first degree, sick sinus syndrome",
+  "Decompensated heart failure or cardiogenic shock",
+  "Pulmonary hypertension",
+  "Recent IV verapamil",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Reactive airways: use the lowest effective dose",
+  "Phaeochromocytoma without alpha blockade",
+  "Hypovolaemia: reflex tachycardia may be protective"
+ ],
+ "boxed": [],
+ "admin": [
+  "Use premixed 10 mg/mL or 20 mg/mL bags where possible",
+  "Avoid small veins and butterfly needles",
+  "Do not mix with bicarbonate or furosemide"
+ ],
+ "monitor": [
+  "Continuous blood pressure, heart rate and ECG",
+  "Infusion site",
+  "Glucose in fasting or diabetic patients"
+ ],
+ "refs": [
+  "icu_brevibloc",
+  "aha_ich",
+  "d04_aap_htn",
+  "ismp_high",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Paediatric dose range confirmed from a secondary summary of the AAP 2017 table"
+ ]
+}

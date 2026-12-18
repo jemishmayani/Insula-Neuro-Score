@@ -1,0 +1,134 @@
+{
+ "summary": "Fourth-generation anti-pseudomonal cephalosporin. Paired with vancomycin for empirical treatment of postneurosurgical meningitis, ventriculitis and drain infections.",
+ "adult": [
+  {
+   "for": "Healthcare-associated ventriculitis or meningitis, shunt or drain infection (CNS dose)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g IV every 8 hours (6 g a day), with vancomycin",
+      "Not a US-labelled indication; dose from the IDSA 2017 guideline",
+      "Remove infected hardware where possible"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Febrile neutropenia (empirical)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g every 8 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Pneumonia or complicated intra-abdominal infection",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 to 2 g every 8 to 12 hours; 2 g every 8 hours for Pseudomonas",
+      "Intra-abdominal: with metronidazole"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Meningitis or ventriculitis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 mg/kg every 8 hours (150 mg/kg a day); maximum 2 g a dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Febrile neutropenia or Pseudomonas pneumonia (2 months to 16 years)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 mg/kg every 8 hours; maximum adult dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Pneumonia, urinary or skin infection",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 mg/kg every 12 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "For the 2 g every 8 hours regimen:",
+  "CrCl 30 to 60 mL/min: 2 g every 12 hours",
+  "CrCl 11 to 29 mL/min: 2 g every 24 hours",
+  "CrCl under 11 mL/min: 1 g every 24 hours",
+  "Haemodialysis: 1 g every 24 hours, after dialysis on dialysis days"
+ ],
+ "hepatic": [
+  "No dose change needed"
+ ],
+ "pregnancy": [
+  "No increased risk seen with cephalosporins; use when needed"
+ ],
+ "lactation": [
+  "Very small amounts in milk; compatible with breastfeeding"
+ ],
+ "moa": "Cell-wall synthesis inhibitor more stable to many beta-lactamases than third-generation agents. Covers Pseudomonas, Enterobacterales and MSSA; not MRSA, enterococci, Listeria or anaerobes.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: diarrhoea, nausea",
+   "Skin: rash",
+   "Laboratory: positive Coombs test, raised liver enzymes",
+   "Local: phlebitis"
+  ],
+  "serious": [
+   "Neurotoxicity: encephalopathy, aphasia, myoclonus, seizures, non-convulsive status epilepticus, sometimes fatal",
+   "Anaphylaxis",
+   "Clostridioides difficile infection"
+  ]
+ },
+ "interactions": [
+  "Aminoglycosides and loop diuretics: additive kidney toxicity"
+ ],
+ "contra": [
+  "Anaphylaxis to cephalosporins, penicillins or other beta-lactams"
+ ],
+ "cautions": [
+  "Kidney impairment and older age: highest neurotoxicity risk",
+  "New confusion or drowsiness on cefepime: think drug neurotoxicity or NCSE and get an EEG",
+  "Carbapenem-resistant Gram-negatives are common in Indian ICUs: choose by local antibiogram"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV infusion over about 30 minutes",
+  "Extended infusion is used in some ICUs by local protocol"
+ ],
+ "monitor": [
+  "Kidney function before and during treatment",
+  "Mental state; EEG if confusion or reduced consciousness",
+  "CSF cultures in ventriculitis"
+ ],
+ "refs": [
+  "ab_idsa2017",
+  "tunkel",
+  "ab_cefepime_pi"
+ ],
+ "check": []
+}

@@ -1,0 +1,136 @@
+{
+ "summary": "Selective alpha-2 agonist that gives rousable sedation with little respiratory depression. Suits neuro ICU patients who need regular examination, awake craniotomy and awake fibreoptic intubation. Bradycardia and hypotension are expected.",
+ "adult": [
+  {
+   "for": "Sedation of ventilated ICU patients",
+   "routes": [
+    {
+     "route": "IV infusion (US label)",
+     "lines": [
+      "Optional load 1 microgram/kg over 10 minutes (often omitted)",
+      "Maintain 0.2 to 0.7 micrograms/kg/h; label limits continuous use to 24 hours"
+     ]
+    },
+    {
+     "route": "IV infusion (UK SmPC)",
+     "lines": [
+      "Start 0.7 micrograms/kg/h in already sedated patients",
+      "Adjust within 0.2 to 1.4 micrograms/kg/h; no loading dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Procedural sedation (non-intubated)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Load 1 microgram/kg over 10 minutes (0.5 microgram/kg if over 65)",
+      "Then 0.6 micrograms/kg/h, range 0.2 to 1 microgram/kg/h"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Awake fibreoptic intubation",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Load 1 microgram/kg over 10 minutes, then 0.7 micrograms/kg/h until the tube is secured"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Awake craniotomy (off-label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Low-dose infusions titrated to keep the patient cooperative for mapping; follow local protocol"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Procedural sedation, non-intubated (1 month to under 18 years)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "1 month to under 2 years: load 1.5 micrograms/kg over 10 minutes",
+      "2 to under 18 years: load 2 micrograms/kg over 10 minutes",
+      "Then start 1.5 micrograms/kg/h, titrated within 0.5 to 1.5 micrograms/kg/h"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Paediatric ICU sedation is off-label.",
+ "renal": [
+  "No dose change; pharmacokinetics are not altered in severe kidney impairment"
+ ],
+ "hepatic": [
+  "Clearance falls with severity (about half in severe impairment): consider a lower dose"
+ ],
+ "pregnancy": [
+  "Limited human data; crosses the placenta",
+  "Use only if the benefit justifies the risk"
+ ],
+ "lactation": [
+  "Small amounts pass into milk; limited data",
+  "Watch the infant if breastfeeding during continued infusion"
+ ],
+ "moa": "Activates central alpha-2A receptors in the locus coeruleus, reducing noradrenergic output to give sleep-like, rousable sedation and mild analgesia. Peripheral alpha-2 effects lower heart rate and blood pressure.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: hypotension, bradycardia",
+   "Transient hypertension during the loading dose",
+   "Dry mouth, nausea"
+  ],
+  "serious": [
+   "Sinus arrest and heart block, especially with high vagal tone or other negative chronotropes",
+   "Withdrawal (agitation, tachycardia, hypertension) after stopping a long infusion",
+   "Higher mortality in ICU patients aged 65 or under in SPICE III",
+   "Hyperthermia resistant to cooling (rare)"
+  ]
+ },
+ "interactions": [
+  "Anaesthetics, sedatives and opioids: enhanced effect; lower doses of either",
+  "Beta blockers, digoxin, other negative chronotropes: additive bradycardia",
+  "Vasodilators and antihypertensives: additive hypotension"
+ ],
+ "contra": [
+  "Hypersensitivity",
+  "UK SmPC: second or third degree heart block unless paced, uncontrolled hypotension, acute cerebrovascular conditions"
+ ],
+ "cautions": [
+  "Not a reliable sole agent for deep sedation or with neuromuscular blockade",
+  "Severe brain injury: may lower cerebral blood flow; protect CPP",
+  "Hypovolaemia, diabetes, older adults"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give only by infusion pump",
+  "Premixed bags are 4 micrograms/mL; dilute concentrate (100 micrograms/mL) to 4 or 8 micrograms/mL in sodium chloride 0.9%",
+  "Do not run in the same line as blood or plasma; incompatible with amphotericin B and diazepam",
+  "Taper rather than stop abruptly after long infusions"
+ ],
+ "monitor": [
+  "Continuous ECG, blood pressure and oxygen saturation",
+  "Sedation score (RASS); arousable patients can still be adequately sedated",
+  "Withdrawal signs after stopping"
+ ],
+ "refs": [
+  "ga_precedex",
+  "ga_dexmed_uk",
+  "ga_padis2025"
+ ],
+ "check": [
+  "Awake craniotomy dosing varies by centre; no labelled regimen"
+ ]
+}

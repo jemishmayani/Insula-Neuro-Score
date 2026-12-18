@@ -1,0 +1,119 @@
+{
+ "summary": "Inhaled gas with analgesic and weak anaesthetic effect, used as a carrier in general anaesthesia and as 50% Entonox for short procedures. Expands air spaces and raises CBF, so avoid in pneumocephalus.",
+ "adult": [
+  {
+   "for": "General anaesthesia (adjunct)",
+   "routes": [
+    {
+     "route": "Inhaled",
+     "lines": [
+      "50 to 70% in oxygen, often 66% with oxygen 33%",
+      "Always give with at least 30% oxygen"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Analgesia or sedation",
+   "routes": [
+    {
+     "route": "Inhaled (Entonox 50:50)",
+     "lines": [
+      "Self-administered via demand valve; effect within 1 to 2 minutes",
+      "Do not exceed 70 to 75% nitrous oxide"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Duration",
+   "routes": [
+    {
+     "route": "Limit",
+     "lines": [
+      "Up to 6 hours without blood checks in patients with no risk factors",
+      "Longer or repeated use: check B12 status and blood count"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Procedural analgesia",
+   "routes": [
+    {
+     "route": "Inhaled",
+     "lines": [
+      "Self-administered 50:50 mixture in cooperative children, usually over about 5 years",
+      "Concentrations as in adults with continuous supervision"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; eliminated unchanged by the lungs"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Avoid in early pregnancy unless needed; widely used in labour as Entonox",
+  "Inactivates B12 and can impair folate metabolism"
+ ],
+ "lactation": [
+  "Eliminated within minutes; no interruption of breastfeeding needed"
+ ],
+ "moa": "Antagonises NMDA receptors and releases endogenous opioids. MAC is about 104%, so it cannot give anaesthesia alone at normal pressure. Oxidises vitamin B12, inhibiting methionine synthase.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea and vomiting",
+   "Neurological: dizziness, euphoria, light-headedness",
+   "Ear pain from middle ear pressure"
+  ],
+  "serious": [
+   "Expansion of air spaces: pneumothorax, pneumocephalus, bowel distension, air embolism",
+   "Diffusion hypoxaemia after stopping high concentrations",
+   "Megaloblastic anaemia and subacute combined degeneration with prolonged use or B12 deficiency",
+   "Raised cerebral blood flow and ICP",
+   "Recreational abuse and myeloneuropathy"
+  ]
+ },
+ "interactions": [
+  "Inhaled anaesthetics, opioids and benzodiazepines: additive effects",
+  "Methotrexate: increased antifolate toxicity",
+  "Vitamin B12: inactivated"
+ ],
+ "contra": [
+  "Pneumothorax, pneumopericardium, bullous emphysema, air embolism",
+  "Pneumocephalus, recent craniotomy, severe head injury or raised ICP",
+  "Recent intraocular gas injection, diving, bowel obstruction or distension",
+  "B12 or folate deficiency, or inherited defects of this pathway",
+  "Reduced consciousness when used for analgesia"
+ ],
+ "cautions": [
+  "Middle ear surgery and recent tympanoplasty",
+  "Heart failure",
+  "Occupational exposure: scavenge"
+ ],
+ "boxed": [],
+ "admin": [
+  "Deliver through equipment that prevents oxygen falling below 21% (30% in anaesthesia)",
+  "Give 100% oxygen for 3 to 5 minutes after stopping high concentrations",
+  "Store Entonox cylinders above 10 degrees C to stop the gases separating"
+ ],
+ "monitor": [
+  "Oxygen saturation",
+  "Level of consciousness during analgesia",
+  "B12 status and blood count with repeated or prolonged exposure"
+ ],
+ "refs": [
+  "r3a_n2o"
+ ],
+ "check": [
+  "Age for self-administered Entonox in children rests on general teaching",
+  "Entonox cylinder storage temperature: confirm with the local gas supplier"
+ ]
+}

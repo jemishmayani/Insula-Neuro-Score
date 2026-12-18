@@ -1,0 +1,129 @@
+{
+ "summary": "Tricyclic antidepressant used at low doses for neuropathic pain and to prevent migraine and chronic tension-type headache. Very toxic in overdose.",
+ "adult": [
+  {
+   "for": "Neuropathic pain",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 to 25 mg at night",
+      "Increase by 10 to 25 mg every 3 to 7 days as tolerated",
+      "Usual 25 to 75 mg at night; avoid single doses above 75 mg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Migraine or chronic tension-type headache prevention",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 to 25 mg at night, usual 25 to 75 mg (UK licence; off-label elsewhere)",
+      "Judge effect after 6 to 8 weeks at a stable dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Depression",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "25 mg twice daily, increased by 25 mg every other day",
+      "Maximum 150 mg/day; rarely first line now"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Nocturnal enuresis (UK licence, after ECG)",
+   "routes": [
+    {
+     "route": "Oral, at bedtime",
+     "lines": [
+      "6 to 10 years: 10 to 20 mg",
+      "11 years and older: 25 to 50 mg",
+      "No more than 3 months, then review"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Use for pain or headache in children is off-label and specialist only.",
+ "renal": [
+  "No set adjustment; use with care and start low"
+ ],
+ "hepatic": [
+  "Contraindicated in severe liver disease",
+  "Otherwise start low and increase slowly"
+ ],
+ "pregnancy": [
+  "Use only if needed; neonatal withdrawal and anticholinergic effects after late exposure"
+ ],
+ "lactation": [
+  "Small amounts in milk; low doses are often used, but weigh risk and watch the infant for sedation"
+ ],
+ "moa": "Blocks noradrenaline and serotonin reuptake, strengthening descending pain inhibition at low doses. It also blocks muscarinic, H1 and alpha-1 receptors and cardiac sodium channels, which causes most adverse effects.",
+ "adverse": {
+  "common": [
+   "Anticholinergic: dry mouth, constipation, urinary retention, blurred vision",
+   "Nervous system: sedation, dizziness",
+   "Cardiovascular: postural hypotension, tachycardia",
+   "Weight gain"
+  ],
+  "serious": [
+   "QT prolongation, conduction block and arrhythmia; overdose causes seizures, coma and death",
+   "Confusion and delirium in older people",
+   "Seizures (lowered threshold)",
+   "Serotonin syndrome with serotonergic drugs",
+   "Hyponatraemia"
+  ]
+ },
+ "interactions": [
+  "MAO inhibitors and linezolid: serotonin syndrome; contraindicated",
+  "Fluoxetine, paroxetine, bupropion (CYP2D6 inhibitors): higher levels",
+  "Tramadol and other serotonergic drugs: serotonin syndrome and seizures",
+  "QT-prolonging drugs (haloperidol, ondansetron, macrolides): arrhythmia",
+  "Alcohol, opioids, sedatives: additive sedation",
+  "Other anticholinergics: retention, ileus, confusion"
+ ],
+ "contra": [
+  "Recent myocardial infarction",
+  "Heart block, arrhythmia or coronary insufficiency",
+  "With an MAO inhibitor or within 14 days of one",
+  "Severe liver disease",
+  "Mania"
+ ],
+ "cautions": [
+  "Angle-closure glaucoma and prostatic enlargement",
+  "Epilepsy",
+  "Older people: falls and confusion",
+  "Prescribe small quantities to anyone at risk of self-harm"
+ ],
+ "boxed": [
+  "Antidepressants raise the risk of suicidal thoughts and behaviour in children, adolescents and young adults; watch all patients for worsening mood"
+ ],
+ "admin": [
+  "Give once at night to use the sedation",
+  "Warn about morning drowsiness and driving",
+  "Taper over weeks when stopping"
+ ],
+ "monitor": [
+  "ECG before starting in heart disease, older people or doses above 75 mg",
+  "Mood and suicidal thoughts early on",
+  "Postural blood pressure and falls"
+ ],
+ "refs": [
+  "opd_amitrip_uk",
+  "opd_amitrip_us",
+  "opd_nice_np"
+ ],
+ "check": [
+  "Enuresis doses by age follow the UK SmPC; confirm on the current leaflet"
+ ]
+}

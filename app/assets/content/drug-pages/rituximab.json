@@ -1,0 +1,135 @@
+{
+ "summary": "Anti-CD20 monoclonal antibody that depletes B cells. In neurology it is used off-label for NMOSD, MuSK and refractory myasthenia gravis and autoimmune encephalitis. Screen for hepatitis B first.",
+ "adult": [
+  {
+   "for": "NMOSD (AQP4 antibody)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "1000 mg twice, 2 weeks apart, or 375 mg/m2 weekly for 4 weeks",
+      "Repeat about every 6 months, or when B cells repopulate (NEMOS)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Myasthenia gravis (MuSK or refractory)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Same induction regimens as above; early option in MuSK disease (consensus 2020)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Autoimmune encephalitis, second line",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "375 mg/m2 weekly for 4 weeks, or 1000 mg twice 2 weeks apart (Abboud 2021)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Licensed autoimmune uses",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Rheumatoid arthritis: 1000 mg, repeated after 2 weeks",
+      "GPA and MPA induction: 375 mg/m2 weekly for 4 weeks"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "GPA and MPA (licensed, 2 years and over)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "375 mg/m2 weekly for 4 weeks, with steroids"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Neurological use in children (NMOSD, autoimmune encephalitis) follows specialist protocols.",
+ "renal": [
+  "No dose change needed"
+ ],
+ "hepatic": [
+  "No data; hepatitis B reactivation can cause fulminant hepatitis"
+ ],
+ "pregnancy": [
+  "Avoid; effective contraception during and for 12 months after the last dose",
+  "Exposed newborns may have B-cell depletion; delay their live vaccines"
+ ],
+ "lactation": [
+  "IgG passes into milk in small amounts and is poorly absorbed; data are limited"
+ ],
+ "moa": "Binds CD20 on pre-B and mature B cells and kills them by complement, antibody-dependent cytotoxicity and apoptosis. Plasma cells lack CD20, so existing antibody levels fall only slowly.",
+ "adverse": {
+  "common": [
+   "Infusion reactions: fever, rigors, rash, hypotension, mostly with the first dose",
+   "Infections: respiratory and urinary",
+   "Blood: neutropenia"
+  ],
+  "serious": [
+   "Severe infusion reactions, bronchospasm, cardiac events",
+   "Hepatitis B reactivation",
+   "Progressive multifocal leukoencephalopathy",
+   "Late-onset neutropenia; hypogammaglobulinaemia",
+   "Severe mucocutaneous reactions (rare); interstitial lung disease"
+  ]
+ },
+ "interactions": [
+  "Live vaccines: avoid; give non-live vaccines at least 4 weeks before the first dose",
+  "Antihypertensives: consider holding for 12 hours before infusion",
+  "Other immunosuppressants: additive infection risk"
+ ],
+ "contra": [
+  "Active severe infection",
+  "Severely immunocompromised state",
+  "Severe heart failure (NYHA IV) or uncontrolled heart disease",
+  "Hypersensitivity to rituximab or murine proteins"
+ ],
+ "cautions": [
+  "Hepatitis B core antibody positive: give antiviral prophylaxis",
+  "Low immunoglobulins before treatment",
+  "Heart disease"
+ ],
+ "boxed": [
+  "US label: fatal infusion reactions, severe mucocutaneous reactions, hepatitis B reactivation and progressive multifocal leukoencephalopathy"
+ ],
+ "admin": [
+  "Premedicate with paracetamol, an antihistamine and methylprednisolone 100 mg IV, finished 30 minutes before",
+  "First infusion: start 50 mg/h, increase by 50 mg/h every 30 minutes to 400 mg/h",
+  "Later infusions: start 100 mg/h, increase by 100 mg/h every 30 minutes to 400 mg/h",
+  "India: several biosimilars are available and widely used"
+ ],
+ "monitor": [
+  "Hepatitis B surface antigen and core antibody before treatment",
+  "Immunoglobulins before each course",
+  "Observations during infusion",
+  "CD19 B-cell counts to time re-dosing in NMOSD",
+  "Neutrophils if fever develops"
+ ],
+ "refs": [
+  "r3n_mabthera",
+  "mg_consensus",
+  "p3_kumpfel2023",
+  "p3_abboud2021",
+  "pi"
+ ],
+ "check": [
+  "Lower-dose regimens (for example 100 to 500 mg) used in some Indian centres for NMOSD or myasthenia rest on observational studies, not on cited guidance"
+ ]
+}

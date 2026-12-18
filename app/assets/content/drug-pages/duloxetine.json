@@ -1,0 +1,143 @@
+{
+ "summary": "SNRI licensed for painful diabetic neuropathy and, in the US, chronic musculoskeletal pain and fibromyalgia. Also treats depression and generalised anxiety.",
+ "adult": [
+  {
+   "for": "Painful diabetic peripheral neuropathy",
+   "routes": [
+    {
+     "route": "Oral, gastro-resistant capsule",
+     "lines": [
+      "60 mg once daily; 30 mg for 1 to 2 weeks first improves tolerance",
+      "EU allows up to 120 mg/day in 2 doses; US maximum 60 mg/day",
+      "Review response at 2 months, then every 3 months"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Chronic low back pain, osteoarthritis or fibromyalgia (US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "30 mg once daily for 1 week, then 60 mg once daily",
+      "Maximum 60 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Depression or generalised anxiety disorder",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "60 mg once daily (40 to 60 mg for depression)",
+      "Maximum 120 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Generalised anxiety disorder (7 to 17 years, US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "30 mg once daily for 2 weeks, then 30 to 60 mg once daily",
+      "Maximum 120 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Fibromyalgia (13 to 17 years, US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "30 mg once daily, may increase to 60 mg once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not licensed for neuropathic pain in children.",
+ "renal": [
+  "Avoid when CrCl is below 30 mL/min",
+  "Mild to moderate impairment: no change"
+ ],
+ "hepatic": [
+  "Avoid in any liver disease causing hepatic impairment",
+  "Avoid with heavy alcohol use"
+ ],
+ "pregnancy": [
+  "Late exposure: neonatal adaptation problems and higher postpartum haemorrhage risk",
+  "Use only if benefit outweighs risk"
+ ],
+ "lactation": [
+  "Passes into milk at low levels; EU label advises against breastfeeding"
+ ],
+ "moa": "Blocks reuptake of serotonin and noradrenaline, boosting descending inhibitory pain pathways in the spinal cord. The analgesic effect is independent of mood change.",
+ "adverse": {
+  "common": [
+   "Gut: nausea (often early), dry mouth, constipation, reduced appetite",
+   "Nervous system: somnolence, dizziness, headache, insomnia",
+   "Sweating and fatigue",
+   "Sexual dysfunction"
+  ],
+  "serious": [
+   "Raised blood pressure; orthostatic hypotension and falls",
+   "Hyponatraemia (SIADH), mainly in older people",
+   "Liver injury, including hepatitis and jaundice",
+   "Serotonin syndrome",
+   "Bleeding, especially with antiplatelets or anticoagulants",
+   "Discontinuation syndrome"
+  ]
+ },
+ "interactions": [
+  "Fluvoxamine, ciprofloxacin, enoxacin (strong CYP1A2 inhibitors): contraindicated",
+  "MAO inhibitors, linezolid, IV methylene blue: serotonin syndrome; contraindicated",
+  "Tramadol, triptans, other antidepressants: serotonin syndrome",
+  "CYP2D6 substrates (TCAs, flecainide, metoprolol): levels rise",
+  "Aspirin, NSAIDs, clopidogrel, warfarin, DOACs: bleeding",
+  "Smoking lowers levels by inducing CYP1A2"
+ ],
+ "contra": [
+  "With or within 14 days of an MAO inhibitor",
+  "Strong CYP1A2 inhibitors",
+  "Liver disease with impairment",
+  "CrCl below 30 mL/min",
+  "Uncontrolled hypertension (do not start)"
+ ],
+ "cautions": [
+  "Angle-closure glaucoma risk",
+  "Bipolar disorder: may trigger mania",
+  "Seizure history",
+  "Older people: sodium and falls"
+ ],
+ "boxed": [
+  "Antidepressants raise the risk of suicidal thoughts and behaviour in children, adolescents and young adults; watch all patients for worsening mood"
+ ],
+ "admin": [
+  "Swallow capsules whole; do not crush or open",
+  "Take with food to reduce nausea",
+  "Taper over at least 2 weeks when stopping"
+ ],
+ "monitor": [
+  "Blood pressure at baseline and during treatment",
+  "Sodium in older people or with diuretics",
+  "Mood and suicidal thoughts",
+  "Liver tests if symptoms of liver injury"
+ ],
+ "refs": [
+  "opd_cymbalta_us",
+  "opd_cymbalta_eu",
+  "opd_nice_np"
+ ],
+ "check": [
+  "Paediatric GAD and fibromyalgia doses follow the US Cymbalta label; confirm against the current revision"
+ ]
+}

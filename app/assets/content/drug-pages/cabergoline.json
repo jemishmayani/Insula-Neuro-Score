@@ -1,0 +1,101 @@
+{
+ "summary": "Long-acting ergot-derived dopamine agonist, first-line treatment for most prolactinomas, including macroadenomas with visual loss. Also used to stop lactation and as adjunct therapy in acromegaly.",
+ "adult": [
+  {
+   "for": "Hyperprolactinaemia and prolactinoma",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "0.25 to 0.5 mg once or twice a week",
+      "Increase by 0.25 to 0.5 mg a week every 4 weeks by prolactin",
+      "Usual 1 mg a week; up to 2 mg a week (higher in resistant tumours)",
+      "Consider tapering after 2 years with normal prolactin and no visible tumour"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Inhibition of lactation",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Prevent: 1 mg single dose on the first day after delivery",
+      "Suppress established lactation: 0.25 mg every 12 hours for 2 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety in children is not established in the labels. Used in adolescents with prolactinoma by paediatric endocrinologists.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Use lower doses in severe liver impairment (Child-Pugh C); UK SmPC lists hepatic insufficiency as a contraindication"
+ ],
+ "pregnancy": [
+  "Stop when pregnancy is confirmed unless a macroadenoma needs ongoing control; UK advises stopping a month before planned conception"
+ ],
+ "lactation": [
+  "Suppresses lactation; women who wish to breastfeed should not take it"
+ ],
+ "moa": "Stimulates D2 receptors on pituitary lactotrophs, suppressing prolactin secretion and shrinking prolactinomas. Its long half-life allows weekly dosing.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea, constipation, abdominal pain",
+   "Neurological: headache, dizziness, fatigue",
+   "Cardiovascular: postural hypotension",
+   "Mood change, depression"
+  ],
+  "serious": [
+   "Cardiac valve fibrosis (mainly at Parkinson's disease doses)",
+   "Pulmonary, pleural, pericardial or retroperitoneal fibrosis",
+   "Impulse control disorders (gambling, hypersexuality)",
+   "CSF rhinorrhoea after shrinkage of invasive macroadenomas",
+   "Sudden sleep onset"
+  ]
+ },
+ "interactions": [
+  "Dopamine antagonists (antipsychotics, metoclopramide): reduce effect",
+  "Macrolides and other CYP3A4 inhibitors: higher levels",
+  "Other ergot alkaloids: avoid",
+  "Antihypertensives: more postural hypotension"
+ ],
+ "contra": [
+  "Hypersensitivity to ergot derivatives",
+  "Cardiac valvulopathy on echocardiography (long-term use)",
+  "History of fibrotic disorders",
+  "Uncontrolled hypertension or pre-eclampsia",
+  "Puerperal psychosis history"
+ ],
+ "cautions": [
+  "Raynaud's, peptic ulcer, psychiatric history",
+  "Invasive macroadenoma: warn about clear nasal drip",
+  "Warn about impulse control symptoms"
+ ],
+ "boxed": [],
+ "admin": [
+  "With food to reduce nausea; start at bedtime",
+  "Dose is weekly, not daily: Indian brands (for example Cabgolin) come as 0.25 and 0.5 mg tablets",
+  "Echocardiogram at baseline and periodically on long-term treatment"
+ ],
+ "monitor": [
+  "Prolactin 1 month after each dose change",
+  "MRI at about 3 months for macroadenomas; visual fields if chiasm involved",
+  "Echocardiogram every 1 to 2 years on prolonged treatment",
+  "Mood and impulse control"
+ ],
+ "refs": [
+  "ne_dostinex_pi",
+  "ne_dostinex_smpc",
+  "ne_melmed2011",
+  "ne_hermann2025",
+  "pi"
+ ],
+ "check": [
+  "Echocardiography interval varies between guidelines; confirm with local endocrine practice"
+ ]
+}

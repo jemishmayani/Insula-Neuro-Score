@@ -1,0 +1,131 @@
+{
+ "summary": "Anti-pseudomonal penicillin with a beta-lactamase inhibitor for hospital pneumonia, intra-abdominal and soft tissue infection. Not recommended for meningitis or ventriculitis.",
+ "adult": [
+  {
+   "for": "CNS infection",
+   "routes": [
+    {
+     "route": "Not recommended",
+     "lines": [
+      "Not among IDSA 2017 agents for meningitis or ventriculitis; use cefepime, ceftazidime or meropenem"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hospital-acquired pneumonia",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "4.5 g every 6 hours, infused over 30 minutes",
+      "Extended 4-hour infusion of 4.5 g every 8 hours is used by many ICUs"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Intra-abdominal, skin and other infection",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "3.375 g every 6 hours, or 4.5 g every 8 hours",
+      "Usual course 7 to 10 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Appendicitis or peritonitis (up to 40 kg)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 to 9 months: 90 mg/kg (80 mg piperacillin) every 8 hours",
+      "Over 9 months: 112.5 mg/kg (100 mg piperacillin) every 8 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hospital-acquired pneumonia (up to 40 kg)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 to 9 months: 90 mg/kg every 6 hours",
+      "Over 9 months: 112.5 mg/kg every 6 hours",
+      "Over 40 kg: adult dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "No paediatric kidney dosing has been set.",
+ "renal": [
+  "CrCl 20 to 40 mL/min: 2.25 g every 6 hours (pneumonia 3.375 g every 6 hours)",
+  "CrCl under 20 mL/min: 2.25 g every 8 hours (pneumonia 2.25 g every 6 hours)",
+  "Haemodialysis: 2.25 g every 12 hours (pneumonia every 8 hours) plus 0.75 g after each session"
+ ],
+ "hepatic": [
+  "No dose change needed"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; human data limited; penicillins are generally used when needed"
+ ],
+ "lactation": [
+  "Piperacillin passes into milk in small amounts; generally compatible"
+ ],
+ "moa": "Piperacillin blocks cell-wall synthesis; tazobactam inhibits many beta-lactamases. Covers Pseudomonas, Enterobacterales, anaerobes and enterococci (ampicillin-sensitive); unreliable for ESBL bacteraemia.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: diarrhoea, nausea",
+   "Skin: rash",
+   "Laboratory: hypokalaemia, raised liver enzymes",
+   "Local: phlebitis"
+  ],
+  "serious": [
+   "Anaphylaxis and severe skin reactions",
+   "Clostridioides difficile infection",
+   "Seizures or neuromuscular excitability at high doses in kidney impairment",
+   "Bleeding, leukopenia or neutropenia on long courses",
+   "Acute kidney injury in critical illness, more with vancomycin",
+   "Haemophagocytic lymphohistiocytosis (rare)"
+  ]
+ },
+ "interactions": [
+  "Vancomycin: more acute kidney injury",
+  "Non-depolarising neuromuscular blockers (vecuronium): prolonged block",
+  "Methotrexate: reduced clearance",
+  "Heparin and oral anticoagulants: check coagulation more often",
+  "Aminoglycosides: inactivated if mixed in the same bag"
+ ],
+ "contra": [
+  "Allergy to penicillins, cephalosporins or beta-lactamase inhibitors"
+ ],
+ "cautions": [
+  "Sodium load: 2.84 mmol per gram of piperacillin",
+  "Choose by local antibiogram; very widely used in Indian hospitals"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV infusion over 30 minutes; extended infusion by local protocol",
+  "Give aminoglycosides separately"
+ ],
+ "monitor": [
+  "Kidney function, especially with vancomycin",
+  "Blood count on courses over 21 days",
+  "Electrolytes, including potassium and sodium"
+ ],
+ "refs": [
+  "ab_piptaz_pi",
+  "ab_idsa2017",
+  "bratzler"
+ ],
+ "check": [
+  "Extended-infusion 4.5 g every 8 hours is practice-based, not in the US label"
+ ]
+}

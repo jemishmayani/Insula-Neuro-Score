@@ -1,0 +1,99 @@
+{
+ "summary": "Weak opioid prodrug converted to morphine by CYP2D6, so effect varies widely between people. Used briefly for mild to moderate pain; ultra-rapid metabolisers can develop fatal respiratory depression.",
+ "adult": [
+  {
+   "for": "Acute mild to moderate pain",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "30 to 60 mg up to every 6 hours (UK); maximum 240 mg daily",
+      "Limit treatment to 3 days where possible",
+      "US label allows 15 to 60 mg every 4 hours, maximum 360 mg daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Acute moderate pain (12 to 18 years, UK)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "30 to 60 mg every 6 hours as needed; maximum 240 mg daily",
+      "Only when paracetamol or ibuprofen are not enough; limit to 3 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Contraindicated under 12 years and under 18 after tonsillectomy or adenoidectomy.",
+ "renal": [
+  "Avoid or reduce the dose; morphine metabolites accumulate"
+ ],
+ "hepatic": [
+  "Avoid or reduce the dose",
+  "Start lower or at longer intervals (US)"
+ ],
+ "pregnancy": [
+  "Avoid regular use, especially near term (neonatal withdrawal and respiratory depression)"
+ ],
+ "lactation": [
+  "UK: contraindicated during breastfeeding",
+  "Infant deaths occurred with maternal ultra-rapid metabolism"
+ ],
+ "moa": "Prodrug: about 5 to 10% is O-demethylated by CYP2D6 to morphine, which provides most of the analgesia. Poor metabolisers get little effect; ultra-rapid metabolisers get high morphine levels.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: constipation, nausea, vomiting",
+   "Neurological: drowsiness, dizziness"
+  ],
+  "serious": [
+   "Respiratory depression, particularly in ultra-rapid metabolisers and children",
+   "Medication-overuse headache with frequent use",
+   "Dependence and misuse"
+  ]
+ },
+ "interactions": [
+  "CYP2D6 inhibitors (fluoxetine, paroxetine, bupropion): less analgesia; stopping them raises morphine",
+  "CYP3A4 inhibitors: more codeine shunted to morphine; risk of fatal respiratory depression",
+  "Benzodiazepines and other CNS depressants: respiratory depression",
+  "Other opioids: additive effects"
+ ],
+ "contra": [
+  "Children under 12 years",
+  "Under 18 after tonsillectomy or adenoidectomy",
+  "Known CYP2D6 ultra-rapid metabolisers",
+  "Breastfeeding (UK)",
+  "Significant respiratory depression; paralytic ileus"
+ ],
+ "cautions": [
+  "Head injury or raised ICP",
+  "Older adults: lower doses",
+  "Migraine and chronic headache: avoid regular use"
+ ],
+ "boxed": [
+  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
+  "US class warning: ultra-rapid CYP2D6 metabolism has caused child deaths",
+  "US class warning: CYP interactions, benzodiazepines and neonatal withdrawal"
+ ],
+ "admin": [
+  "Take with food or milk if nausea",
+  "Give a laxative if used for more than a few days"
+ ],
+ "monitor": [
+  "Pain relief (poor metabolisers may get none)",
+  "Sedation and breathing",
+  "Frequency of use in headache patients"
+ ],
+ "refs": [
+  "pn_codeine_uk",
+  "pn_codeine_us",
+  "pn_cdc2022"
+ ],
+ "check": [
+  "UK 12 to 18 year dosing: confirm in the current codeine SmPC section 4.2"
+ ]
+}

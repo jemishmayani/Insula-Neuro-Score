@@ -1,0 +1,106 @@
+{
+ "summary": "Oral 5-HT1B/1D agonist for acute migraine, as a tablet or orally disintegrating wafer. Propranolol raises its levels, so the dose is halved.",
+ "adult": [
+  {
+   "for": "Acute migraine",
+   "routes": [
+    {
+     "route": "Tablet or orally disintegrating tablet",
+     "lines": [
+      "10 mg; 5 mg in the US label is also an option",
+      "Repeat after at least 2 hours if the headache returns",
+      "Maximum 2 doses in 24 hours (UK) or 30 mg (US)"
+     ]
+    },
+    {
+     "route": "Patients taking propranolol",
+     "lines": [
+      "5 mg per dose, at least 2 hours after propranolol",
+      "US maximum 15 mg in 24 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Acute migraine, 6 to 17 years (US label)",
+   "routes": [
+    {
+     "route": "Tablet or orally disintegrating tablet",
+     "lines": [
+      "Under 40 kg: 5 mg",
+      "40 kg or more: 10 mg",
+      "Single dose; a second dose in 24 hours was not studied",
+      "On propranolol: 5 mg only if 40 kg or more; avoid if under 40 kg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established under 18 in the UK SmPC.",
+ "renal": [
+  "Mild to moderate: 5 mg dose (UK)",
+  "Severe: contraindicated (UK)"
+ ],
+ "hepatic": [
+  "Mild to moderate: 5 mg dose (UK)",
+  "Severe: contraindicated (UK)"
+ ],
+ "pregnancy": [
+  "Can be considered if clinically needed; limited data in later trimesters"
+ ],
+ "lactation": [
+  "Passes into milk at low levels; avoid breastfeeding for 12 hours after a dose (UK)"
+ ],
+ "moa": "Agonist at 5-HT1B receptors on cranial vessels and 5-HT1D receptors on trigeminal nerve endings, causing vasoconstriction and blocking neuropeptide release.",
+ "adverse": {
+  "common": [
+   "Nervous system: dizziness, somnolence, paraesthesia",
+   "General: fatigue, chest or throat tightness",
+   "Gut: dry mouth, nausea"
+  ],
+  "serious": [
+   "Myocardial ischaemia and arrhythmia (rare)",
+   "Stroke (rare)",
+   "Serotonin syndrome",
+   "Angioedema and anaphylaxis (rare)",
+   "Medication-overuse headache with frequent use"
+  ]
+ },
+ "interactions": [
+  "Propranolol: rizatriptan levels up about 70%; use 5 mg",
+  "MAO-A inhibitors: contraindicated",
+  "Ergot drugs or another triptan within 24 hours: additive vasospasm",
+  "SSRIs, SNRIs and other serotonergic drugs: serotonin syndrome"
+ ],
+ "contra": [
+  "Ischaemic heart disease, coronary vasospasm or other significant cardiovascular disease",
+  "Previous stroke or TIA",
+  "Uncontrolled hypertension",
+  "Peripheral vascular disease",
+  "Hemiplegic migraine or migraine with brainstem aura",
+  "MAO-A inhibitor within 2 weeks; ergot or triptan within 24 hours",
+  "Severe renal or hepatic impairment (UK)"
+ ],
+ "cautions": [
+  "Cardiovascular risk factors",
+  "Phenylketonuria: wafers contain aspartame",
+  "Over 65: not systematically studied"
+ ],
+ "boxed": [],
+ "admin": [
+  "Wafer: place on the tongue to dissolve; no water needed, but absorption is slightly slower",
+  "Do not take a second dose for an attack that did not respond to the first"
+ ],
+ "monitor": [
+  "Cardiovascular risk before first use",
+  "Days of acute medicine use each month"
+ ],
+ "refs": [
+  "d08_maxalt_uk",
+  "mi_maxalt",
+  "mi_nice_cg150"
+ ],
+ "check": []
+}

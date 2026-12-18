@@ -1,0 +1,159 @@
+{
+ "summary": "Oral intermediate-acting glucocorticoid. In neurology it treats Bell's palsy, giant cell arteritis, myasthenia gravis, CIDP and infantile spasms, and follows IV methylprednisolone in optic neuritis.",
+ "adult": [
+  {
+   "for": "Bell's palsy (16 years and over)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "50 mg once daily for 10 days, started within 72 hours of onset",
+      "Alternative: 60 mg daily for 5 days, then reduce by 10 mg/day (10 days in all)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Giant cell arteritis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "40 to 60 mg daily; use 60 mg with jaw claudication or visual symptoms",
+      "With visual loss, many give IV methylprednisolone first",
+      "Taper to zero over 12 to 18 months if the disease stays quiet"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Myasthenia gravis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start low (10 to 20 mg/day) and raise by 5 to 10 mg every few days to about 1 mg/kg/day, or start high in hospital",
+      "Ocular disease often settles on about 15 mg/day",
+      "Taper slowly once goals are met"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "CIDP",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "60 mg daily, then taper slowly over 6 to 8 months by response",
+      "Avoid as first line in pure motor CIDP"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Infantile spasms (specialist)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "High dose: 40 mg/day in divided doses, raised to 60 mg/day if spasms continue after 1 week",
+      "Usually given with vigabatrin, then tapered over about 2 weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "General anti-inflammatory use",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "1 to 2 mg/kg/day, usually not above 60 mg/day, then taper to the lowest effective dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change needed"
+ ],
+ "hepatic": [
+  "Active drug, so no conversion is needed; clearance may fall in severe liver disease, so watch for stronger effects"
+ ],
+ "pregnancy": [
+  "Mostly inactivated by the placenta; acceptable when needed",
+  "High doses carry a small risk of oral clefts in early pregnancy, maternal diabetes and preterm birth"
+ ],
+ "lactation": [
+  "Compatible; above about 20 mg/day some advise feeding just before the dose or waiting 4 hours"
+ ],
+ "moa": "Active glucocorticoid that suppresses inflammatory gene transcription, cytokines and autoantibody-driven inflammation. About 4 times as potent as hydrocortisone, with modest salt retention.",
+ "adverse": {
+  "common": [
+   "Metabolic: hyperglycaemia, weight gain, fluid retention",
+   "Neuropsychiatric: insomnia, mood change",
+   "Gastrointestinal: dyspepsia",
+   "Skin: bruising and acne"
+  ],
+  "serious": [
+   "Neuromuscular: transient worsening of myasthenic weakness when starting, sometimes to crisis",
+   "Infection",
+   "Neuropsychiatric: psychosis",
+   "Musculoskeletal: osteoporosis, avascular necrosis, proximal myopathy",
+   "Eye: cataract and glaucoma",
+   "Endocrine: adrenal suppression"
+  ]
+ },
+ "interactions": [
+  "Enzyme inducers (rifampicin, phenytoin, carbamazepine, phenobarbital) lower levels",
+  "CYP3A inhibitors (ritonavir, cobicistat, ketoconazole) raise levels",
+  "Oestrogen-containing contraceptives raise levels",
+  "Warfarin: monitor INR",
+  "NSAIDs: more GI bleeding",
+  "Live vaccines: avoid during immunosuppressive doses"
+ ],
+ "contra": [
+  "Systemic infection without specific treatment",
+  "Ocular herpes simplex",
+  "Known hypersensitivity"
+ ],
+ "cautions": [
+  "Myasthenia gravis: start low or in hospital",
+  "Diabetes, hypertension, peptic ulcer",
+  "Latent tuberculosis and hepatitis B: screen before long courses",
+  "Do not confuse with prednisone, which is less used in India"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give as a single morning dose with food",
+  "Do not stop abruptly after more than 3 weeks of high doses; taper",
+  "Add calcium, vitamin D and a bisphosphonate when use beyond 3 months is planned",
+  "Give a steroid card and sick-day rules"
+ ],
+ "monitor": [
+  "Glucose and blood pressure",
+  "Weight and mood",
+  "Bulbar and respiratory function in the first weeks in myasthenia",
+  "Bone health with courses over 3 months",
+  "Eye checks on long-term use"
+ ],
+ "refs": [
+  "sa_pred_smpc",
+  "sa_davenport_bell",
+  "sa_aaohns_bell",
+  "sa_bsr_gca",
+  "mg_consensus",
+  "sa_sanders2016",
+  "sa_ean_cidp",
+  "r3n_nice_ng217",
+  "liu2013"
+ ],
+ "check": [
+  "Infantile spasms high-dose regimen follows the UKISS and ICISS trials; confirm the local protocol",
+  "Paediatric general range 1 to 2 mg/kg/day rests on general teaching"
+ ]
+}

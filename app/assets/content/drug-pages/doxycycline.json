@@ -1,0 +1,121 @@
+{
+ "summary": "Tetracycline antibiotic and first-line treatment for scrub typhus and other rickettsial infections in India, including meningoencephalitis. Start it on suspicion rather than waiting for test results.",
+ "adult": [
+  {
+   "for": "Scrub typhus or other rickettsial disease, uncomplicated",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "100 mg twice daily for 7 days (adults over 45 kg)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Severe disease, including meningoencephalitis",
+   "routes": [
+    {
+     "route": "IV, then oral",
+     "lines": [
+      "100 mg IV every 12 hours, then oral to complete 7 to 15 days",
+      "If IV doxycycline is unavailable, give oral or nasogastric doxycycline, or IV azithromycin",
+      "Alternative: chloramphenicol 50 to 100 mg/kg a day IV in 4 doses (DHR-ICMR)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Other infections (label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "200 mg on day 1 (100 mg every 12 hours), then 100 mg daily",
+      "Use 100 mg every 12 hours throughout for severe infection"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Rickettsial disease, children under 45 kg",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "4.5 mg/kg a day in 2 doses (DHR-ICMR)",
+      "Over 45 kg: adult dose",
+      "Short courses are accepted at any age for suspected rickettsial disease"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change needed"
+ ],
+ "hepatic": [
+  "Use with care in liver disease or with other hepatotoxic drugs"
+ ],
+ "pregnancy": [
+  "DHR-ICMR lists it as contraindicated; use azithromycin instead",
+  "Tetracyclines given after mid-pregnancy can stain the baby's teeth"
+ ],
+ "lactation": [
+  "Small amounts enter milk; a short course is unlikely to harm the infant, but avoid long courses"
+ ],
+ "moa": "Binds the 30S ribosomal subunit and blocks aminoacyl-tRNA attachment, stopping bacterial protein synthesis. It is lipid-soluble and reaches intracellular organisms such as Orientia and Rickettsia.",
+ "adverse": {
+  "common": [
+   "Gut: nausea, vomiting, epigastric pain",
+   "Oesophagus: irritation if swallowed lying down or with little water",
+   "Skin: photosensitivity, rash"
+  ],
+  "serious": [
+   "Idiopathic intracranial hypertension: headache, blurred vision, papilloedema",
+   "Oesophageal ulcer",
+   "Severe skin reactions (Stevens-Johnson syndrome, DRESS)",
+   "Clostridioides difficile diarrhoea",
+   "Permanent tooth discolouration with repeated courses before age 8"
+  ]
+ },
+ "interactions": [
+  "Antacids, calcium, magnesium, iron, zinc and bismuth: reduce absorption; separate by 2 to 3 hours",
+  "Carbamazepine, phenytoin and barbiturates: shorten its half-life",
+  "Warfarin: effect may rise; check INR",
+  "Isotretinoin and other retinoids: avoid (intracranial hypertension)",
+  "Penicillins: may blunt their bactericidal effect"
+ ],
+ "contra": [
+  "Hypersensitivity to any tetracycline",
+  "Pregnancy (DHR-ICMR)"
+ ],
+ "cautions": [
+  "Children under 8 for long or repeated courses",
+  "Sun exposure",
+  "Liver disease"
+ ],
+ "boxed": [],
+ "admin": [
+  "Swallow with a full glass of water, sitting up, and not at bedtime; food reduces nausea",
+  "IV: infuse slowly, as the product label directs, and protect from light",
+  "Can be crushed and given by nasogastric tube in unconscious patients"
+ ],
+ "monitor": [
+  "Fever should settle within about 48 hours; if not, reconsider the diagnosis",
+  "Headache or visual symptoms (intracranial hypertension)",
+  "Liver tests in severe disease"
+ ],
+ "refs": [
+  "r3a_icmr_rick",
+  "r3a_doryx",
+  "pi"
+ ],
+ "check": [
+  "DHR-ICMR describes IV doxycycline over about 30 minutes; most product labels advise a slower infusion; follow the product in use",
+  "Nasogastric use and short-course safety in young children rest on general teaching"
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "summary": "Glycopeptide for MRSA and coagulase-negative staphylococci. A core drug for empirical meningitis cover where pneumococcal resistance is a concern and for postneurosurgical ventriculitis and shunt infection.",
+ "adult": [
+  {
+   "for": "Meningitis and ventriculitis (CNS dose)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "30 to 60 mg/kg a day IV in 2 to 3 divided doses (every 8 to 12 hours)",
+      "Keep trough 15 to 20 mg/L (IDSA 2017)",
+      "Combine with ceftriaxone (community) or cefepime, ceftazidime or meropenem (healthcare-associated)"
+     ]
+    },
+    {
+     "route": "Intraventricular (specialist)",
+     "lines": [
+      "10 to 20 mg once daily via the drain, with IV therapy, preservative-free",
+      "Clamp the drain 15 to 60 minutes after the dose",
+      "Adjust by CSF levels and drain output"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Neurosurgical prophylaxis (MRSA carrier or severe beta-lactam allergy)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "15 mg/kg IV, starting within 120 minutes before incision",
+      "Infuse over 1 to 2 hours; no intraoperative redose usually needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Serious MRSA infection (bacteraemia, pneumonia, osteomyelitis)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Loading 20 to 35 mg/kg (actual body weight, maximum 3 g) in the critically ill",
+      "Then 15 to 20 mg/kg every 8 to 12 hours, aiming for AUC 400 to 600 mg·h/L"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Meningitis and ventriculitis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Neonates 0 to 7 days: 20 to 30 mg/kg a day every 8 to 12 hours",
+      "Neonates 8 to 28 days: 30 to 45 mg/kg a day every 6 to 8 hours",
+      "Infants and children: 60 mg/kg a day every 6 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Surgical prophylaxis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "15 mg/kg within 120 minutes before incision"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Other serious infection",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 month and older: 10 mg/kg every 6 hours (label); adjust by levels",
+      "Neonates: 15 mg/kg first dose, then 10 mg/kg every 12 hours in week 1, every 8 hours to 1 month"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "First dose at least 15 mg/kg whatever the kidney function",
+  "Then adjust dose and interval to levels",
+  "Anuria: about 15 mg/kg, then redose by level"
+ ],
+ "hepatic": [
+  "No dose change needed"
+ ],
+ "pregnancy": [
+  "No harm seen in second and third trimester data; use when needed and monitor levels"
+ ],
+ "lactation": [
+  "Passes into milk but poorly absorbed orally by the infant; generally compatible"
+ ],
+ "moa": "Binds the D-alanyl-D-alanine end of cell-wall precursors and blocks cell-wall synthesis. Active only against Gram-positive organisms, including MRSA; penetrates CSF poorly unless meninges are inflamed.",
+ "adverse": {
+  "common": [
+   "Infusion reaction with rapid infusion: flushing, itch, hypotension",
+   "Local: phlebitis",
+   "Skin: rash"
+  ],
+  "serious": [
+   "Acute kidney injury, more with high troughs and piperacillin-tazobactam",
+   "Ototoxicity",
+   "Reversible neutropenia and thrombocytopenia",
+   "DRESS and other severe skin reactions",
+   "Clostridioides difficile infection"
+  ]
+ },
+ "interactions": [
+  "Piperacillin-tazobactam: more kidney injury",
+  "Aminoglycosides, amphotericin B, colistin, contrast: additive kidney and ear toxicity",
+  "IV anaesthetic agents: more flushing and hypotension; finish vancomycin before induction"
+ ],
+ "contra": [
+  "Known hypersensitivity to vancomycin"
+ ],
+ "cautions": [
+  "Kidney impairment and older age",
+  "Existing hearing loss",
+  "Infusion reaction is not an allergy: slow the rate"
+ ],
+ "boxed": [],
+ "admin": [
+  "Infuse each dose over at least 60 minutes (10 mg/minute or slower)",
+  "Dilute to 5 mg/mL; up to 10 mg/mL if fluid restricted",
+  "Use preservative-free solution for intraventricular doses"
+ ],
+ "monitor": [
+  "CNS infection: trough before the 4th dose, target 15 to 20 mg/L",
+  "Other serious MRSA infection: AUC by Bayesian software or two levels",
+  "Creatinine at least every 2 to 3 days",
+  "Blood count and hearing on long courses"
+ ],
+ "refs": [
+  "ab_idsa2017",
+  "tunkel",
+  "ab_vanco2020",
+  "bratzler",
+  "ab_vancomycin_pi"
+ ],
+ "check": [
+  "Intraventricular dose range 10 to 20 mg is from the IDSA 2017 table; confirm against the full guideline before use"
+ ]
+}

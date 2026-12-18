@@ -1,0 +1,142 @@
+{
+ "summary": "Triazole antifungal for cryptococcal meningitis (with amphotericin and flucytosine), consolidation and maintenance, CNS candidiasis step-down and candidaemia. It raises phenytoin and carbamazepine levels.",
+ "adult": [
+  {
+   "for": "Cryptococcal meningitis",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "Induction: 1200 mg daily for 14 days with liposomal amphotericin and flucytosine (WHO)",
+      "Consolidation: 800 mg daily for at least 8 weeks",
+      "Maintenance: 200 mg daily until immune recovery on ART",
+      "US label: 400 mg day 1, then 200 to 400 mg daily for 10 to 12 weeks after negative CSF culture"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "CNS candidiasis, step-down after response",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "400 to 800 mg (6 to 12 mg/kg) daily",
+      "Continue until CSF, symptoms and imaging have resolved"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Candidaemia (alternative or step-down)",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "800 mg (12 mg/kg) load, then 400 mg (6 mg/kg) daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Cryptococcal meningitis and CNS candidiasis",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "12 mg/kg once daily (IDSA 2017)",
+      "WHO cryptococcal induction: 12 mg/kg daily, maximum 800 mg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Systemic candidiasis",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "3 months and older: 25 mg/kg day 1 (maximum 800 mg), then 12 mg/kg daily (maximum 400 mg)",
+      "Under 3 months: 25 mg/kg day 1, then 12 mg/kg daily (9 mg/kg if under 30 weeks gestation)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Give the usual loading dose",
+  "CrCl 50 mL/min or less: 50% of the usual dose",
+  "Haemodialysis: full dose after each session"
+ ],
+ "hepatic": [
+  "No set adjustment; stop if clinical liver disease develops"
+ ],
+ "pregnancy": [
+  "Avoid unless life-threatening infection; high doses in the first trimester linked to birth defects",
+  "Women on 400 to 800 mg a day: contraception during and for 1 week after"
+ ],
+ "lactation": [
+  "Low levels after single doses; no data for high doses; use with caution"
+ ],
+ "moa": "Inhibits fungal lanosterol 14-alpha-demethylase (CYP51), stopping ergosterol synthesis. Fungistatic against Candida and Cryptococcus; good CSF penetration. Inhibits human CYP2C9, 2C19 and 3A4.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea, abdominal pain, diarrhoea",
+   "Nervous system: headache",
+   "Skin: rash",
+   "Laboratory: raised liver enzymes"
+  ],
+  "serious": [
+   "Hepatotoxicity, rarely fatal",
+   "QT prolongation and torsade de pointes",
+   "Exfoliative skin reactions",
+   "Anaphylaxis (rare)",
+   "Adrenal insufficiency (rare)"
+  ]
+ },
+ "interactions": [
+  "Phenytoin: levels rise; check levels",
+  "Carbamazepine: levels rise; risk of toxicity",
+  "Clobazam and other CYP2C19 substrates: higher levels",
+  "Midazolam: higher levels and longer sedation",
+  "Warfarin: INR rises",
+  "Ciclosporin and tacrolimus: levels rise",
+  "Rifampicin: lowers fluconazole levels",
+  "QT-prolonging drugs: additive risk"
+ ],
+ "contra": [
+  "Hypersensitivity to fluconazole or other azoles",
+  "QT-prolonging CYP3A4 substrates: erythromycin, pimozide, quinidine"
+ ],
+ "cautions": [
+  "Review antiseizure medicines before starting",
+  "Not adequate alone for cryptococcal induction",
+  "Liver disease, heart disease or electrolyte disturbance"
+ ],
+ "boxed": [],
+ "admin": [
+  "Oral and IV doses are the same (bioavailability over 90%)",
+  "IV infusion no faster than about 10 mL per minute"
+ ],
+ "monitor": [
+  "Liver tests on long courses",
+  "ECG and potassium with other QT-prolonging drugs",
+  "Phenytoin and carbamazepine levels",
+  "Kidney function for dosing"
+ ],
+ "refs": [
+  "nm_diflucan",
+  "nm_who_crypto",
+  "nm_hiv_oi",
+  "nm_idsa_cand",
+  "ab_idsa2017",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Paediatric WHO cryptococcal dose (12 mg/kg, maximum 800 mg) not confirmed in the full WHO text here",
+  "IV infusion rate of 10 mL per minute is from general teaching"
+ ]
+}

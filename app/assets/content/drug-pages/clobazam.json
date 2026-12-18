@@ -1,0 +1,149 @@
+{
+ "summary": "1,5-benzodiazepine used as add-on treatment for epilepsy, including Lennox-Gastaut syndrome, and for short courses around seizure clusters or menstruation. Widely used in India; tolerance and dependence limit long-term benefit.",
+ "adult": [
+  {
+   "for": "Epilepsy, add-on",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 10 mg at night (5 mg in the elderly); usual 20 to 30 mg/day",
+      "Maximum 60 mg/day (UK) or 40 mg/day (US, Lennox-Gastaut syndrome)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Lennox-Gastaut syndrome, over 30 kg (US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 mg/day, then 20 mg/day from day 7 and 40 mg/day from day 14, in 2 doses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Seizure clusters or catamenial seizures (local practice)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Short courses such as 10 mg twice daily for 2 to 10 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Anxiety (short term)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "20 to 30 mg/day in divided doses or at night; 10 to 20 mg/day in the elderly"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Epilepsy, 6 years and over (UK label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 5 mg daily; usual maintenance 0.3 to 1 mg/kg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Lennox-Gastaut syndrome, 2 years and over, 30 kg or less (US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "5 mg/day, then 10 mg/day from day 7 and 20 mg/day from day 14, in 2 doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No set dose change; patients may be more sensitive, so start low"
+ ],
+ "hepatic": [
+  "Mild to moderate: start at 5 mg/day and titrate slowly",
+  "Severe: contraindicated (UK)"
+ ],
+ "pregnancy": [
+  "UK label contraindicates the first trimester",
+  "Late pregnancy use can cause floppy infant syndrome and neonatal withdrawal"
+ ],
+ "lactation": [
+  "Passes into milk; UK label advises against breastfeeding",
+  "If continued, watch the infant for sedation and poor feeding"
+ ],
+ "moa": "Positive allosteric modulator of GABA-A receptors. As a 1,5-benzodiazepine it is somewhat less sedating than 1,4-benzodiazepines; its long-lived active metabolite N-desmethylclobazam gives much of the effect.",
+ "adverse": {
+  "common": [
+   "Neurological: somnolence, fatigue, dizziness, ataxia",
+   "Behaviour: irritability, aggression, drooling in children",
+   "Constipation and appetite change"
+  ],
+  "serious": [
+   "Respiratory depression with opioids or other depressants",
+   "Dependence and withdrawal seizures on abrupt stopping",
+   "Tolerance to the antiseizure effect over months",
+   "Skin: SJS and TEN (rare)",
+   "Suicidal thoughts (class warning)"
+  ]
+ },
+ "interactions": [
+  "Opioids: profound sedation, respiratory depression, coma and death",
+  "Alcohol and other CNS depressants: additive sedation",
+  "CYP2C19 inhibitors (fluconazole, fluvoxamine, omeprazole) raise the active metabolite: lower the dose",
+  "Hormonal contraceptives metabolised by CYP3A4 may be less effective",
+  "Can raise levels of drugs cleared by CYP2D6"
+ ],
+ "contra": [
+  "Myasthenia gravis",
+  "Severe respiratory insufficiency or sleep apnoea",
+  "Severe liver impairment",
+  "History of drug or alcohol dependence (UK)",
+  "First trimester of pregnancy and breastfeeding (UK)",
+  "Known hypersensitivity to benzodiazepines"
+ ],
+ "cautions": [
+  "Elderly and CYP2C19 poor metabolisers: start at 5 mg/day",
+  "Respiratory disease",
+  "Depression"
+ ],
+ "boxed": [
+  "With opioids: profound sedation, respiratory depression, coma and death",
+  "Abuse, misuse and addiction; dependence and withdrawal reactions if stopped suddenly"
+ ],
+ "admin": [
+  "Oral; tablets can be crushed into soft food",
+  "Give single doses at night",
+  "Taper gradually after long use"
+ ],
+ "monitor": [
+  "Sedation and breathing, especially with opioids",
+  "Mood and behaviour",
+  "Loss of effect over time",
+  "Signs of misuse"
+ ],
+ "refs": [
+  "sa_frisium_smpc",
+  "sa_onfi_pi",
+  "d01_lactmed",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Cluster and catamenial short-course regimens are local practice, not label doses"
+ ]
+}

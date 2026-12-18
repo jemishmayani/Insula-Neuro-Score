@@ -1,0 +1,110 @@
+{
+ "summary": "Oral 11-beta-hydroxylase inhibitor that lowers cortisol within hours. Used to control Cushing's syndrome before surgery, after non-curative surgery or while awaiting radiotherapy, and as a test of ACTH reserve.",
+ "adult": [
+  {
+   "for": "Cushing's syndrome",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 250 to 1500 mg a day in 3 to 4 doses, by severity (about 750 mg a day for moderate disease)",
+      "Maintenance usually 500 mg to 6 g a day in 3 to 4 doses",
+      "Adjust every few days by cortisol, weekly at first",
+      "Block-and-replace: once cortisol is normal, block fully and add physiological glucocorticoid"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Test of pituitary ACTH reserve",
+   "routes": [
+    {
+     "route": "Oral, single-dose test",
+     "lines": [
+      "30 mg/kg (maximum 3 g) at midnight with milk or yoghurt",
+      "Blood for 11-deoxycortisol and cortisol early next morning; keep suspected adrenal insufficiency in hospital overnight"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Test of pituitary ACTH reserve",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Single-dose test: 30 mg/kg, as for adults",
+      "Multiple-dose test: 15 mg/kg (minimum 250 mg) every 4 hours for 6 doses, in hospital"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "No fixed dose for paediatric Cushing's syndrome; individualise by cortisol under specialist care.",
+ "renal": [
+  "No specific guidance in the SmPC; titrate by cortisol and watch potassium"
+ ],
+ "hepatic": [
+  "Response may be slower in cirrhosis because cortisol is cleared more slowly"
+ ],
+ "pregnancy": [
+  "Limited human data; use only if benefit outweighs risk and watch blood pressure",
+  "Crosses the placenta: check neonatal cortisol and electrolytes"
+ ],
+ "lactation": [
+  "Stop breastfeeding during treatment; milk data are insufficient"
+ ],
+ "moa": "Blocks 11-beta-hydroxylase, the last step of cortisol synthesis. Upstream precursors (11-deoxycortisol, 11-deoxycorticosterone, androgens) build up, causing hypertension, hypokalaemia and hirsutism with long use.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea, vomiting, abdominal pain, mostly during titration",
+   "Nervous system: dizziness, sedation, headache",
+   "Skin: hirsutism and acne with longer use",
+   "Metabolic: hypokalaemia"
+  ],
+  "serious": [
+   "Adrenal insufficiency (weakness, vomiting, hypotension)",
+   "Hypertension from mineralocorticoid precursors",
+   "QTc prolongation",
+   "Pneumocystis pneumonia in severe Cushing's syndrome",
+   "Raised liver enzymes; rarely cytopenias"
+  ]
+ },
+ "interactions": [
+  "Paracetamol: toxicity may be increased",
+  "Antiseizure medicines, antidepressants, antipsychotics and corticosteroids: alter test results",
+  "Antihypertensives and potassium-wasting diuretics: watch blood pressure and potassium"
+ ],
+ "contra": [
+  "Primary adrenal insufficiency",
+  "Hypersensitivity to metyrapone or excipients (parabens)"
+ ],
+ "cautions": [
+  "Reduced adrenal reserve or hypopituitarism: risk of acute adrenal crisis",
+  "Heart disease or electrolyte disturbance (QTc)",
+  "Causes dizziness: no driving until it settles",
+  "Do not confuse with metyrosine"
+ ],
+ "boxed": [],
+ "admin": [
+  "Take with milk or after food to reduce nausea",
+  "Give a steroid emergency card and sick-day rules when block-and-replace is used",
+  "Start in hospital in severe hypercortisolism"
+ ],
+ "monitor": [
+  "Serum or urine cortisol weekly while titrating, then every 1 to 2 months",
+  "Use an assay that does not cross-react with 11-deoxycortisol (LC-MS/MS or specific immunoassay)",
+  "Potassium before starting and during treatment",
+  "Blood pressure; ECG in heart disease"
+ ],
+ "refs": [
+  "ne_metyrapone_smpc",
+  "ne_nieman2015",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Kidney dosing: no statement found in the SmPC"
+ ]
+}

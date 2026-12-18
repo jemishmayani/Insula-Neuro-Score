@@ -1,0 +1,137 @@
+{
+ "summary": "Irreversible COX-1 inhibitor antiplatelet. Given within 24 hours of ischaemic stroke once haemorrhage is excluded, with clopidogrel for 21 days after minor stroke or high-risk TIA, and long term for secondary prevention.",
+ "adult": [
+  {
+   "for": "Acute ischaemic stroke",
+   "routes": [
+    {
+     "route": "Oral, rectal or by tube",
+     "lines": [
+      "300 mg as soon as possible within 24 hours, after imaging excludes haemorrhage",
+      "Continue 300 mg daily for 2 weeks, then long-term antithrombotic",
+      "After thrombolysis, start per protocol, usually after the 24-hour scan"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Dual antiplatelet therapy after minor stroke or high-risk TIA",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "CHANCE: 75 to 300 mg on day 1, then 75 mg daily with clopidogrel",
+      "Continue both for 21 days, then a single antiplatelet (ESO)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Secondary prevention after stroke, TIA or vascular disease",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "75 to 150 mg once daily (UK); 50 to 325 mg once daily (US professional labelling)",
+      "India: 75 or 150 mg tablets are standard"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Suspected acute myocardial infarction",
+   "routes": [
+    {
+     "route": "Oral, chewed",
+     "lines": [
+      "160 to 162.5 mg as soon as infarction is suspected (US professional labelling), then daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Kawasaki disease (specialist)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Dosed by the paediatric cardiology team with IV immunoglobulin, then low-dose antiplatelet"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Avoid under 16 years because of Reye's syndrome, except for specialist indications such as Kawasaki disease or after cardiac surgery.",
+ "renal": [
+  "Avoid in severe impairment (GFR under 10 mL/min)",
+  "Low dose is usually acceptable in milder impairment; watch for kidney injury and bleeding"
+ ],
+ "hepatic": [
+  "Avoid in severe impairment: bleeding risk"
+ ],
+ "pregnancy": [
+  "Low dose (75 to 150 mg) is used to prevent pre-eclampsia in high-risk pregnancy",
+  "Avoid analgesic doses in the third trimester: ductus closure and bleeding"
+ ],
+ "lactation": [
+  "Low antiplatelet doses are generally acceptable; avoid regular analgesic doses (theoretical Reye's risk)"
+ ],
+ "moa": "Acetylates COX-1 in platelets for their 7 to 10 day lifespan, stopping thromboxane A2 production and platelet aggregation. Higher doses also inhibit COX-2, giving analgesic and anti-inflammatory effects.",
+ "adverse": {
+  "common": [
+   "Gut: dyspepsia, nausea, gastric erosions",
+   "Bleeding: bruising, nosebleeds"
+  ],
+  "serious": [
+   "GI ulceration and major bleeding",
+   "Intracranial haemorrhage",
+   "Bronchospasm and angioedema in aspirin-sensitive asthma",
+   "Salicylate toxicity at high doses: tinnitus, acidosis, confusion",
+   "Reye's syndrome in children"
+  ]
+ },
+ "interactions": [
+  "Anticoagulants, other antiplatelets, thrombolytics: bleeding",
+  "Ibuprofen and naproxen taken before aspirin can block its antiplatelet effect",
+  "NSAIDs, SSRIs, steroids: GI bleeding",
+  "Methotrexate: toxicity",
+  "High-dose aspirin with acetazolamide: severe acidosis"
+ ],
+ "contra": [
+  "Active peptic ulcer or bleeding",
+  "Haemophilia and other bleeding disorders",
+  "Aspirin or NSAID hypersensitivity",
+  "Children under 16 except specialist use",
+  "Severe kidney or liver failure"
+ ],
+ "cautions": [
+  "Previous peptic ulcer: add a PPI",
+  "Uncontrolled hypertension: higher bleeding risk",
+  "Elective spine or cranial surgery: weigh stent and stroke risk against bleeding with the treating cardiologist or neurologist",
+  "G6PD deficiency: haemolysis at higher doses"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give with or after food",
+  "Dispersible tablets can go by nasogastric tube; rectal 300 mg if swallowing is unsafe",
+  "Enteric-coated tablets: do not crush"
+ ],
+ "monitor": [
+  "Signs of bleeding and haemoglobin",
+  "GI symptoms",
+  "Kidney function with other nephrotoxins"
+ ],
+ "refs": [
+  "opd_nice_stroke",
+  "opd_eso_dapt",
+  "opd_chance",
+  "opd_cfr_aspirin",
+  "opd_aspirin_uk"
+ ],
+ "check": [
+  "Pre-eclampsia dosing (75 to 150 mg) follows obstetric guidance such as NICE NG133, not cited here",
+  "DAPT aspirin dosing follows CHANCE; confirm with the local stroke protocol"
+ ]
+}

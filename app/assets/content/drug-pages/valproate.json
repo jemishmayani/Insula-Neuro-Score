@@ -1,0 +1,157 @@
+{
+ "summary": "Broad-spectrum antiseizure medicine, also used for migraine prevention and bipolar disorder. It is an effective second-line drug in status epilepticus, but a major teratogen and a cause of liver failure, pancreatitis and hyperammonaemia.",
+ "adult": [
+  {
+   "for": "Established status epilepticus",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "40 mg/kg (maximum 3000 mg) over about 10 minutes",
+      "Avoid in women who could become pregnant if an alternative exists"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epilepsy (focal, generalised, absence, myoclonic)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 10 to 15 mg/kg/day (often 500 mg/day in 2 doses)",
+      "Increase by 5 to 10 mg/kg/day each week; usual 1000 to 2000 mg/day; maximum 60 mg/kg/day"
+     ]
+    },
+    {
+     "route": "IV (when oral not possible)",
+     "lines": [
+      "Same total daily dose as oral, in divided doses, each over 60 minutes and not faster than 20 mg/min"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Migraine prevention (not in women who could become pregnant)",
+   "routes": [
+    {
+     "route": "Oral (divalproex extended release)",
+     "lines": [
+      "500 mg once daily for 1 week, then up to 1000 mg once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Established status epilepticus",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "40 mg/kg (maximum 3000 mg) over about 10 minutes",
+      "Avoid under 2 years and with suspected mitochondrial or metabolic disease"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epilepsy",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 10 to 15 mg/kg/day in 2 doses",
+      "Increase weekly by 5 to 10 mg/kg/day; usual 20 to 30 mg/kg/day; maximum 60 mg/kg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No routine dose change",
+  "Free fraction rises, so total levels underestimate exposure; judge by clinical effect"
+ ],
+ "hepatic": [
+  "Contraindicated in liver disease or significant liver dysfunction"
+ ],
+ "pregnancy": [
+  "Avoid: about 10% risk of major malformations (neural tube defects and others) and 30 to 40% risk of neurodevelopmental disorders",
+  "UK and EU: not for girls or women who could become pregnant outside a pregnancy prevention programme",
+  "UK 2024: two specialists must agree before starting it in anyone under 55 years",
+  "Indian prescribers should counsel the same way, as no national programme exists"
+ ],
+ "lactation": [
+  "Low levels in milk (1 to 10% of maternal); generally compatible",
+  "Watch the infant for jaundice, bruising or bleeding"
+ ],
+ "moa": "Several actions: blocks sodium and T-type calcium channels and raises brain GABA. This explains its broad spectrum across focal, generalised, absence and myoclonic seizures.",
+ "adverse": {
+  "common": [
+   "Neurological: tremor, drowsiness",
+   "Gastrointestinal: nausea, dyspepsia",
+   "Metabolic: weight gain, polycystic ovaries and menstrual change",
+   "Skin and hair: hair thinning"
+  ],
+  "serious": [
+   "Liver: fatal hepatotoxicity, mostly in the first 6 months, highest under 2 years and with POLG disease",
+   "Pancreas: haemorrhagic pancreatitis",
+   "Brain: hyperammonaemic encephalopathy, even with normal liver tests",
+   "Blood: dose-related thrombocytopenia and platelet dysfunction",
+   "Hypothermia; DRESS",
+   "Fetal harm: malformations and neurodevelopmental disorders"
+  ]
+ },
+ "interactions": [
+  "Carbapenems (meropenem, imipenem) drop valproate levels sharply within a day: avoid the combination",
+  "Raises lamotrigine levels about 2-fold: use the valproate lamotrigine schedule",
+  "Raises phenobarbital levels; displaces phenytoin and raises its free fraction",
+  "Topiramate: hyperammonaemia and hypothermia",
+  "Aspirin raises free valproate",
+  "Enzyme inducers lower valproate levels"
+ ],
+ "contra": [
+  "Liver disease or significant liver dysfunction",
+  "POLG-related mitochondrial disease, and children under 2 suspected of it",
+  "Urea cycle disorders",
+  "Pregnancy, and women who could become pregnant outside a pregnancy prevention programme (UK, EU)",
+  "Known hypersensitivity"
+ ],
+ "cautions": [
+  "Before neurosurgery: check platelets and consider platelet function",
+  "Metabolic disorders and unexplained encephalopathy: check ammonia",
+  "Elderly: start low and titrate slowly"
+ ],
+ "boxed": [
+  "Hepatotoxicity, sometimes fatal, highest in children under 2 and with mitochondrial disease",
+  "Fetal risk: neural tube defects, other malformations and lower IQ",
+  "Pancreatitis, sometimes haemorrhagic and fatal"
+ ],
+ "admin": [
+  "IV: dilute in at least 50 mL sodium chloride 0.9%, glucose 5% or Ringer's lactate",
+  "Routine IV doses over 60 minutes; status loading over about 10 minutes",
+  "Do not crush enteric-coated or extended-release tablets",
+  "Start folic acid in women who may become pregnant"
+ ],
+ "monitor": [
+  "Liver function before starting and often in the first 6 months",
+  "Platelets",
+  "Ammonia if drowsy, confused or vomiting",
+  "Total level about 50 to 100 mg/L when toxicity or poor control is suspected",
+  "Pregnancy status and contraception"
+ ],
+ "refs": [
+  "d01_depakene_pi",
+  "esett",
+  "aes2016",
+  "valproate_reg",
+  "d01_mhra_asm2021",
+  "d01_lactmed"
+ ],
+ "check": [
+  "Rapid IV loading over 10 minutes follows ESETT and status guidelines, not the IV label",
+  "Migraine dose is from the divalproex extended-release label, not fetched for this page"
+ ]
+}

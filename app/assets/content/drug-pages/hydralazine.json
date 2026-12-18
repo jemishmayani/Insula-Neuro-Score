@@ -1,0 +1,126 @@
+{
+ "summary": "Direct arteriolar vasodilator given by IV bolus or IM. A standard drug for severe hypertension in pregnancy; in brain injury it is second line because boluses act unpredictably.",
+ "adult": [
+  {
+   "for": "Severe hypertension in pregnancy or postpartum",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "5 to 10 mg over 2 minutes; recheck in 20 minutes",
+      "If still 160/110 or higher, give 10 mg",
+      "Switch agent if not controlled after 20 mg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Severe hypertension when titratable infusions are not available",
+   "routes": [
+    {
+     "route": "Slow IV (UK)",
+     "lines": [
+      "5 to 10 mg, repeated after 20 to 30 minutes if needed"
+     ]
+    },
+    {
+     "route": "IV or IM (US)",
+     "lines": [
+      "20 to 40 mg, repeated as needed",
+      "Use lower doses with marked kidney damage"
+     ]
+    },
+    {
+     "route": "IV infusion (UK)",
+     "lines": [
+      "Start 200 to 300 micrograms/min",
+      "Maintenance usually 50 to 150 micrograms/min"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Severe hypertension (specialist)",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "0.1 to 0.2 mg/kg, up to 0.4 mg/kg per dose, every 4 to 6 hours (AAP)",
+      "US label: 1.7 to 3.5 mg/kg per day in 4 to 6 divided doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Half-life lengthens greatly when CrCl is below 20 mL/min",
+  "Lower the dose or widen the interval"
+ ],
+ "hepatic": [
+  "Adjust dose or interval to response (UK)"
+ ],
+ "pregnancy": [
+  "Long used for severe hypertension in pregnancy",
+  "May cause maternal hypotension and fetal distress; monitor the fetus"
+ ],
+ "lactation": [
+  "Enters milk in small amounts; generally regarded as compatible with breastfeeding"
+ ],
+ "moa": "Relaxes arteriolar smooth muscle directly, probably by altering calcium handling. Peripheral resistance falls, triggering reflex tachycardia and a rise in cardiac output.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: reflex tachycardia, palpitations, headache, flushing",
+   "Gastrointestinal: nausea, vomiting",
+   "Fluid retention"
+  ],
+  "serious": [
+   "Overshoot hypotension reducing cerebral or placental perfusion",
+   "Angina and myocardial ischaemia",
+   "Drug-induced lupus with long use",
+   "Blood dyscrasias, peripheral neuritis (rare)"
+  ]
+ },
+ "interactions": [
+  "Other antihypertensives and diazoxide: profound hypotension",
+  "MAO inhibitors: use with caution",
+  "Beta blockers: blunt reflex tachycardia"
+ ],
+ "contra": [
+  "Coronary artery disease (US)",
+  "Mitral valve rheumatic disease (US)",
+  "Dissecting aortic aneurysm, severe tachycardia, outflow obstruction (UK)",
+  "Idiopathic SLE, porphyria (UK)"
+ ],
+ "cautions": [
+  "Raised ICP or recent stroke: falls in pressure may worsen ischaemia",
+  "May dilate cerebral vessels; data in brain injury are poor",
+  "Slow acetylators: higher lupus risk"
+ ],
+ "boxed": [],
+ "admin": [
+  "Use promptly after drawing up",
+  "Discard if discoloured; avoid contact with metal",
+  "Most patients can switch to oral within 24 to 48 hours"
+ ],
+ "monitor": [
+  "Blood pressure every 5 to 15 minutes after each dose",
+  "Heart rate",
+  "Fetal heart rate in pregnancy",
+  "Full blood count and ANA with prolonged use"
+ ],
+ "refs": [
+  "icu_hydralazine_us",
+  "icu_hydralazine_uk",
+  "d04_acog767",
+  "d04_aap_htn",
+  "aha_ich",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Pregnancy dosing read from a protocol reproducing the ACOG algorithm",
+  "AAP paediatric dose confirmed from a secondary summary"
+ ]
+}

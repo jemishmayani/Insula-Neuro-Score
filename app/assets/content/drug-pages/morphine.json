@@ -1,0 +1,152 @@
+{
+ "summary": "Reference full mu-opioid agonist for moderate to severe pain, given IV, SC, IM or orally. Its active metabolites build up in kidney failure, and it can mask pupil and conscious-level signs in brain injury.",
+ "adult": [
+  {
+   "for": "Acute severe pain",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2.5 to 15 mg titrated to response, no more often than every 4 hours (UK SmPC)",
+      "US label: 0.1 to 0.2 mg/kg every 4 hours, injected slowly",
+      "In practice, titrate 1 to 2 mg every 5 minutes with monitoring"
+     ]
+    },
+    {
+     "route": "SC or IM",
+     "lines": [
+      "10 mg every 4 hours if needed (range 5 to 20 mg)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Patient-controlled analgesia",
+   "routes": [
+    {
+     "route": "IV PCA",
+     "lines": [
+      "Typical bolus 1 mg with 5-minute lockout; no background infusion in opioid-naive patients"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Acute pain (1 to 12 years)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "100 to 200 micrograms/kg every 4 hours, over at least 5 minutes",
+      "Infusion of 20 micrograms/kg/h may follow"
+     ]
+    },
+    {
+     "route": "SC or IM",
+     "lines": [
+      "1 to 5 years: 2.5 to 5 mg every 4 hours",
+      "6 to 12 years: 5 to 10 mg every 4 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute pain (13 to 17 years)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2.5 to 10 mg over at least 5 minutes; infusion 20 micrograms/kg/h may follow"
+     ]
+    },
+    {
+     "route": "SC or IM",
+     "lines": [
+      "10 mg every 4 hours if needed"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Martindale SmPC does not recommend this injection under 1 year; neonatal and infant dosing is specialist only.",
+ "renal": [
+  "Morphine-6-glucuronide accumulates: prolonged sedation and respiratory depression",
+  "Reduce maintenance doses in moderate to severe impairment",
+  "Children: 75% dose if CrCl 10 to 50, 50% if under 10 mL/min/1.73 m2",
+  "Prefer fentanyl in severe kidney failure"
+ ],
+ "hepatic": [
+  "Can precipitate hepatic encephalopathy: avoid or reduce dose",
+  "Start low and extend the dosing interval"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; avoid in labour where possible (neonatal respiratory depression)",
+  "Long-term use causes neonatal opioid withdrawal syndrome"
+ ],
+ "lactation": [
+  "Small amounts in milk; occasional doses are compatible",
+  "Watch the infant for drowsiness and poor feeding with repeated doses"
+ ],
+ "moa": "Full agonist at mu-opioid receptors in the brain, spinal cord and gut, reducing pain transmission and perception. Releases histamine, causing itch and vasodilation.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea, vomiting, constipation",
+   "Neurological: sedation, confusion in older adults, miosis",
+   "Skin: itch, flushing",
+   "Urinary retention"
+  ],
+  "serious": [
+   "Respiratory depression, worse with sedatives and kidney failure",
+   "Hypotension and bradycardia",
+   "Raised ICP from hypercapnia in non-ventilated brain injury",
+   "Dependence, tolerance and addiction"
+  ]
+ },
+ "interactions": [
+  "Benzodiazepines, gabapentinoids, propofol and alcohol: profound sedation and respiratory depression",
+  "MAOIs: contraindicated",
+  "Serotonergic drugs: serotonin syndrome reported",
+  "Buprenorphine and other mixed agonist-antagonists: reduced analgesia or withdrawal",
+  "Rifampicin: lower morphine levels"
+ ],
+ "contra": [
+  "Significant respiratory depression",
+  "Acute or severe asthma in an unmonitored setting",
+  "Paralytic ileus or GI obstruction",
+  "MAOI use now or within 14 days",
+  "UK SmPC: head injury, coma or raised ICP (masks neurological signs)"
+ ],
+ "cautions": [
+  "Non-ventilated brain injury: hypercapnia raises ICP",
+  "Older adults, hypothyroidism, adrenal insufficiency",
+  "Biliary colic, prostatic enlargement"
+ ],
+ "boxed": [
+  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
+  "US class warning: risk with benzodiazepines or other CNS depressants",
+  "US class warning: neonatal opioid withdrawal syndrome with prolonged use in pregnancy"
+ ],
+ "admin": [
+  "Dilute to 1 mg/mL for IV titration; inject over 4 to 5 minutes",
+  "Keep naloxone at the bedside",
+  "In India, prescribe under NDPS rules; recognised medical institutions can stock morphine"
+ ],
+ "monitor": [
+  "Respiratory rate, sedation score and oxygen saturation",
+  "Pain score",
+  "Pupils and GCS in brain-injured patients",
+  "Kidney function with repeated dosing"
+ ],
+ "refs": [
+  "d02_morphine_uk",
+  "op_morphine_us",
+  "op_morphine_uk",
+  "op_padis"
+ ],
+ "check": [
+  "PCA settings and 1 to 2 mg titration rest on general practice, not the label",
+  "NDPS recognised medical institution rules: confirm current Indian notification"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "summary": "Organic nitrate given by IV infusion for perioperative hypertension, acute heart failure and angina. It is contraindicated with raised intracranial pressure, so it is rarely used in brain injury.",
+ "adult": [
+  {
+   "for": "Perioperative hypertension, acute heart failure, unstable angina",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Start 5 micrograms/min with non-absorbing tubing",
+      "Increase by 5 micrograms/min every 3 to 5 minutes",
+      "If no response at 20, use steps of 10 to 20 micrograms/min",
+      "Once responding, make smaller and less frequent changes"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety not established in children; published studies used 0.5 to 5 micrograms/kg/min (specialist use only).",
+ "renal": [
+  "No set adjustment; watch total fluid volume"
+ ],
+ "hepatic": [
+  "No set adjustment; caution in severe disease"
+ ],
+ "pregnancy": [
+  "No adequate studies; use only if clearly needed"
+ ],
+ "lactation": [
+  "Unknown whether it enters milk; short infusions unlikely to matter"
+ ],
+ "moa": "Releases nitric oxide, relaxing vascular smooth muscle. Veins dilate more than arteries, cutting preload; arteriolar and coronary dilatation also occur. Cerebral vessels dilate too, which can raise ICP.",
+ "adverse": {
+  "common": [
+   "Headache (most common)",
+   "Cardiovascular: hypotension, tachycardia, light-headedness",
+   "Flushing"
+  ],
+  "serious": [
+   "Severe hypotension and syncope, sometimes with paradoxical bradycardia",
+   "Rise in intracranial pressure",
+   "Methaemoglobinaemia (rare)",
+   "Rebound hypertension and angina on stopping"
+  ]
+ },
+ "interactions": [
+  "PDE5 inhibitors (sildenafil, tadalafil, vardenafil) and riociguat: profound hypotension, contraindicated",
+  "Other antihypertensives and calcium channel blockers: additive hypotension",
+  "Heparin: higher GTN doses may reduce its effect"
+ ],
+ "contra": [
+  "Raised intracranial pressure",
+  "Pericardial tamponade, restrictive cardiomyopathy or constrictive pericarditis",
+  "PDE5 inhibitors or riociguat",
+  "Allergy to nitrates"
+ ],
+ "cautions": [
+  "Hypovolaemia or low blood pressure",
+  "Tolerance after 24 to 48 hours of continuous use",
+  "Diabetes (glucose diluent)"
+ ],
+ "boxed": [],
+ "admin": [
+  "Use glass or non-PVC bags and non-absorbing tubing; PVC absorbs 20 to 60%",
+  "Flush the line when changing concentration",
+  "Infusion pump only; do not add other drugs"
+ ],
+ "monitor": [
+  "Blood pressure every 5 to 15 minutes while titrating",
+  "Heart rate",
+  "Neurological status if any intracranial pathology",
+  "Methaemoglobin if oxygenation worsens unexpectedly"
+ ],
+ "refs": [
+  "r3a_gtn"
+ ],
+ "check": []
+}

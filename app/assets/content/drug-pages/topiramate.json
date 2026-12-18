@@ -1,0 +1,150 @@
+{
+ "summary": "Broad-spectrum antiseizure medicine and migraine preventive that also weakly inhibits carbonic anhydrase. Cognitive slowing, acidosis, stones, angle-closure glaucoma and fetal risk limit its use.",
+ "adult": [
+  {
+   "for": "Epilepsy, monotherapy",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "25 mg twice daily in week 1, then increase each dose by 25 to 50 mg weekly",
+      "Target 200 mg twice daily by week 6; many control on 100 mg twice daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epilepsy, add-on",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 25 to 50 mg/day; increase by 25 to 50 mg/day each week",
+      "Usual 200 to 400 mg/day in 2 doses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Migraine prevention",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "25 mg at night in week 1, then add 25 mg each week",
+      "Target 50 mg twice daily (100 mg/day)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Epilepsy, add-on, 2 to 16 years",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 25 mg (or 1 to 3 mg/kg) at night for 1 week",
+      "Increase by 1 to 3 mg/kg/day every 1 to 2 weeks; usual 5 to 9 mg/kg/day in 2 doses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epilepsy, monotherapy, 2 to under 10 years",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 25 mg at night; increase over 5 to 7 weeks to the label weight-based target"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Migraine prevention, 12 to 17 years",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "25 mg at night, increasing weekly to 50 mg twice daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "CrCl below 70 mL/min/1.73 m2: use half the usual dose",
+  "Haemodialysis removes it fast: a supplementary dose may be needed"
+ ],
+ "hepatic": [
+  "Clearance falls; use with caution"
+ ],
+ "pregnancy": [
+  "Oral clefts, small-for-gestational-age babies and a possible 2 to 3 times higher risk of neurodevelopmental disorders",
+  "UK 2024: pregnancy prevention programme; not for migraine prevention in pregnancy or in women not using effective contraception"
+ ],
+ "lactation": [
+  "Passes into milk in moderate amounts; watch the infant for diarrhoea, drowsiness and poor weight gain"
+ ],
+ "moa": "Blocks sodium channels, enhances GABA-A activity, blocks AMPA and kainate glutamate receptors and weakly inhibits carbonic anhydrase. Mostly excreted unchanged in urine.",
+ "adverse": {
+  "common": [
+   "Neurological: cognitive slowing, word-finding difficulty, poor concentration",
+   "Sensory: paraesthesia",
+   "Metabolic: weight loss and poor appetite",
+   "Psychiatric: low mood, irritability",
+   "Taste change for fizzy drinks"
+  ],
+  "serious": [
+   "Eye: acute myopia and secondary angle-closure glaucoma, usually in the first month",
+   "Metabolic acidosis",
+   "Kidney stones",
+   "Reduced sweating and hyperthermia, mainly in children",
+   "Hyperammonaemia, especially with valproate",
+   "Fetal harm"
+  ]
+ },
+ "interactions": [
+  "Valproate: hyperammonaemic encephalopathy and hypothermia",
+  "Hormonal contraceptives: less effective, especially above 200 mg/day",
+  "Acetazolamide, zonisamide and the ketogenic diet: more acidosis and stones",
+  "Phenytoin and carbamazepine lower topiramate levels",
+  "Lithium and metformin: monitor at higher doses"
+ ],
+ "contra": [
+  "Known hypersensitivity",
+  "UK: pregnancy for migraine prevention; women who could become pregnant outside the prevention programme"
+ ],
+ "cautions": [
+  "Kidney stones, metabolic acidosis or angle-closure glaucoma",
+  "Depression",
+  "Children in hot weather: keep hydrated"
+ ],
+ "boxed": [],
+ "admin": [
+  "Oral twice daily; swallow tablets whole, or open sprinkle capsules onto soft food",
+  "Titrate slowly to limit cognitive effects",
+  "Encourage good fluid intake",
+  "Withdraw gradually"
+ ],
+ "monitor": [
+  "Serum bicarbonate at baseline and periodically",
+  "Cognition and mood",
+  "Weight and growth in children",
+  "Sudden eye pain or blurred vision: stop and refer urgently",
+  "Pregnancy status"
+ ],
+ "refs": [
+  "sa_topamax_pi",
+  "sa_mhra_topiramate",
+  "d01_mhra_asm2021",
+  "d01_lactmed",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Paediatric doses are from the Topamax label as previously summarised; label not re-fetched for this page"
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "summary": "Somatostatin analogue used in acromegaly (after non-curative surgery), TSH-secreting adenomas and neuroendocrine tumours. In ICU it is used for variceal bleeding and sulfonylurea-induced hypoglycaemia.",
+ "adult": [
+  {
+   "for": "Acromegaly",
+   "routes": [
+    {
+     "route": "SC (short-acting)",
+     "lines": [
+      "50 micrograms three times daily, titrated to GH and IGF-1",
+      "Most need 100 to 200 micrograms three times daily; maximum 500 micrograms three times daily"
+     ]
+    },
+    {
+     "route": "IM depot (LAR)",
+     "lines": [
+      "20 mg deep gluteal every 4 weeks for 3 months after at least 2 weeks of SC tolerance",
+      "Then 10 to 40 mg every 4 weeks by GH and IGF-1"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "TSH-secreting pituitary adenoma",
+   "routes": [
+    {
+     "route": "IM depot (LAR)",
+     "lines": [
+      "20 mg every 4 weeks for 3 months, then adjust by TSH and free T4 (UK)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute variceal bleeding (with endoscopic therapy)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 micrograms bolus, then 50 micrograms/h for 2 to 5 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Carcinoid syndrome and VIPoma",
+   "routes": [
+    {
+     "route": "SC or LAR",
+     "lines": [
+      "SC 100 to 600 micrograms/day in 2 to 4 doses",
+      "LAR 20 mg every 4 weeks, then 10 to 30 mg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children are not established. Specialist use only (for example congenital hyperinsulinism, chylothorax).",
+ "renal": [
+  "Dialysis-dependent kidney failure: start LAR at 10 mg every 4 weeks"
+ ],
+ "hepatic": [
+  "Cirrhosis: start LAR at 10 mg every 4 weeks"
+ ],
+ "pregnancy": [
+  "Limited data; stop if pregnancy occurs unless clearly needed"
+ ],
+ "lactation": [
+  "Unknown; avoid breastfeeding"
+ ],
+ "moa": "Binds somatostatin receptors (mainly SSTR2 and SSTR5) to inhibit growth hormone, TSH, insulin, glucagon and gut hormone secretion. It also reduces splanchnic blood flow and portal pressure.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: diarrhoea, abdominal pain, nausea, flatulence, fat malabsorption",
+   "Metabolic: hyper- or hypoglycaemia",
+   "Local: pain at injection site",
+   "Headache"
+  ],
+  "serious": [
+   "Gallstones and biliary sludge with long-term use",
+   "Bradycardia and conduction disturbance",
+   "Hypothyroidism",
+   "Pancreatitis",
+   "Vitamin B12 deficiency with long use"
+  ]
+ },
+ "interactions": [
+  "Ciclosporin: absorption falls, levels drop",
+  "Insulin and oral hypoglycaemics: dose changes needed",
+  "Beta blockers and calcium channel blockers: added bradycardia",
+  "Bromocriptine: levels rise"
+ ],
+ "contra": [
+  "Hypersensitivity to octreotide or excipients"
+ ],
+ "cautions": [
+  "Gallbladder disease",
+  "Diabetes",
+  "Bradycardia or conduction disease",
+  "Routine pre-operative use in acromegaly is not advised except in severe airway or cardiac disease"
+ ],
+ "boxed": [],
+ "admin": [
+  "SC: rotate sites; warm to room temperature",
+  "LAR: reconstitute and give deep gluteal IM by trained staff; never IV or SC",
+  "Short-acting ampoules (50 and 100 micrograms) and LAR are available in India",
+  "Do not confuse Sandostatin with Sandimmune (ciclosporin)"
+ ],
+ "monitor": [
+  "GH and IGF-1 at 3 months and after dose changes",
+  "Glucose, thyroid function, heart rate",
+  "Gallbladder ultrasound if symptoms",
+  "Vitamin B12 periodically on long-term use"
+ ],
+ "refs": [
+  "ne_sandostatin_lar_pi",
+  "ne_sandostatin_lar_smpc",
+  "ne_katznelson2014",
+  "d05_baveno7",
+  "ismp_lasa",
+  "pi"
+ ],
+ "check": [
+  "Variceal bleeding dose (50 micrograms bolus then 50 micrograms/h) is standard practice; Baveno VII advises vasoactive drugs for 2 to 5 days without giving the dose",
+  "Sulfonylurea-induced hypoglycaemia use (50 to 100 micrograms SC every 6 to 12 hours) is off-label teaching and is not listed above"
+ ]
+}

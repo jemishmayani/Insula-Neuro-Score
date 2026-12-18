@@ -1,0 +1,106 @@
+{
+ "summary": "Inexpensive volatile anaesthetic used for maintenance; pungent, so IV induction is usual. Widely used in Indian theatres. Above about 1 MAC it dilates cerebral vessels and can raise ICP.",
+ "adult": [
+  {
+   "for": "Induction (uncommon)",
+   "routes": [
+    {
+     "route": "Inhaled",
+     "lines": [
+      "1.5 to 3% inspired gives surgical anaesthesia in 7 to 10 minutes",
+      "Cough, breath holding and laryngospasm are common"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance of anaesthesia",
+   "routes": [
+    {
+     "route": "Inhaled",
+     "lines": [
+      "1 to 2.5% with nitrous oxide; add 0.5 to 1% when given with oxygen alone",
+      "MAC in oxygen about 1.15% in middle age, lower with age",
+      "Neurosurgery: keep at or below about 1 MAC with mild hyperventilation"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Maintenance of anaesthesia",
+   "routes": [
+    {
+     "route": "Inhaled",
+     "lines": [
+      "After IV or sevoflurane induction; MAC is higher in infants (about 1.6 to 1.9%)",
+      "Not suited to mask induction because of airway irritation"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; minimal metabolism to fluoride"
+ ],
+ "hepatic": [
+  "Contraindicated after unexplained hepatitis with a previous halogenated anaesthetic",
+  "Otherwise no dose change"
+ ],
+ "pregnancy": [
+  "Relaxes the uterus at higher concentrations",
+  "FDA class warning on repeated or long third-trimester exposure"
+ ],
+ "lactation": [
+  "Negligible transfer; breastfeeding can resume once awake"
+ ],
+ "moa": "Enhances GABA-A and glycine receptor function and inhibits excitatory channels. Lowers cerebral metabolic rate; cerebral vasodilation increases above about 1 MAC.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: hypotension from vasodilation, reflex tachycardia",
+   "Respiratory: dose-related depression; airway irritation at induction",
+   "Shivering, nausea and vomiting, emergence delirium"
+  ],
+  "serious": [
+   "Malignant hyperthermia in susceptible patients",
+   "Postoperative hepatitis (rare, occasionally fatal)",
+   "Hyperkalaemia in children with neuromuscular disease",
+   "QT prolongation",
+   "Raised ICP at high concentrations"
+  ]
+ },
+ "interactions": [
+  "Neuromuscular blockers: potentiated",
+  "Nitrous oxide, opioids and benzodiazepines: lower MAC",
+  "Calcium-channel blockers: marked hypotension; beta blockers: exaggerated effects",
+  "Adrenaline: myocardial sensitisation"
+ ],
+ "contra": [
+  "Known or suspected susceptibility to malignant hyperthermia",
+  "Sensitivity to isoflurane or other halogenated agents",
+  "Hepatitis or unexplained liver dysfunction after a previous halogenated anaesthetic"
+ ],
+ "cautions": [
+  "Raised ICP",
+  "Coronary disease: avoid tachycardia",
+  "Dantrolene must be available"
+ ],
+ "boxed": [],
+ "admin": [
+  "Agent-specific calibrated vaporiser",
+  "Scavenge waste gas"
+ ],
+ "monitor": [
+  "End-tidal agent and MAC",
+  "Blood pressure, ECG, end-tidal CO2, temperature"
+ ],
+ "refs": [
+  "r3a_forane",
+  "p3_hopkins2021"
+ ],
+ "check": [
+  "Age-specific MAC values: verify against the current Forane label table"
+ ]
+}

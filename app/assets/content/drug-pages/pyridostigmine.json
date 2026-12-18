@@ -1,0 +1,118 @@
+{
+ "summary": "Oral acetylcholinesterase inhibitor for symptomatic treatment of myasthenia gravis. Doses are titrated to strength and side effects; excess causes cholinergic crisis.",
+ "adult": [
+  {
+   "for": "Myasthenia gravis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 30 to 60 mg 3 to 4 times a day and titrate",
+      "Usual 30 to 120 mg a dose; total commonly 300 to 1200 mg a day (UK SmPC)",
+      "Time doses before meals when bulbar weakness affects eating"
+     ]
+    },
+    {
+     "route": "Nil by mouth (ICU or perioperative)",
+     "lines": [
+      "Switch to parenteral neostigmine: 60 mg oral pyridostigmine is roughly 0.5 mg IV or 1.5 mg IM neostigmine",
+      "Many units hold pyridostigmine while the patient is ventilated, to reduce secretions"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Paralytic ileus or postoperative urinary retention",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "60 to 240 mg a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Myasthenia gravis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Under 6 years: start 30 mg; 6 to 12 years: start 60 mg",
+      "Increase by 15 to 30 mg a day to best response",
+      "Total usually 30 to 360 mg a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Excreted largely unchanged in urine: lower doses may be needed; titrate to effect"
+ ],
+ "hepatic": [
+  "No dose change described"
+ ],
+ "pregnancy": [
+  "No harm to pregnancy seen in myasthenia; avoid excessive doses",
+  "IV anticholinesterases can trigger uterine contractions late in pregnancy",
+  "Watch the newborn for transient neonatal myasthenia"
+ ],
+ "lactation": [
+  "Only negligible amounts enter milk; compatible with breastfeeding"
+ ],
+ "moa": "Reversibly inhibits acetylcholinesterase at the neuromuscular junction, so acetylcholine lasts longer and activates more of the remaining receptors. It is a quaternary amine and does not cross into the brain.",
+ "adverse": {
+  "common": [
+   "Muscarinic: diarrhoea, abdominal cramps, nausea, salivation, sweating",
+   "Respiratory: more bronchial secretions",
+   "Nicotinic: muscle cramps and fasciculations"
+  ],
+  "serious": [
+   "Cholinergic crisis with overdose: weakness, respiratory failure, bradycardia, miosis",
+   "Bradycardia and heart block",
+   "Bromide rash"
+  ]
+ },
+ "interactions": [
+  "Non-depolarising neuromuscular blockers: effect opposed; suxamethonium: block prolonged",
+  "Aminoglycosides, magnesium, some anaesthetics: weaken neuromuscular transmission",
+  "Atropine and anticholinergics: oppose muscarinic effects",
+  "Corticosteroids: early worsening of myasthenia may occur when started",
+  "Beta-blockers: more bradycardia",
+  "Methylcellulose: can block absorption"
+ ],
+ "contra": [
+  "Mechanical bowel or urinary obstruction",
+  "Hypersensitivity to pyridostigmine or bromides"
+ ],
+ "cautions": [
+  "Asthma or COPD",
+  "Bradycardia, heart block, recent coronary occlusion",
+  "Epilepsy, parkinsonism, peptic ulcer, hyperthyroidism, kidney impairment"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give at the patient's usual times, including in hospital; missed doses cause weakness",
+  "Food may reduce gut side effects",
+  "India: 60 mg tablets are standard"
+ ],
+ "monitor": [
+  "Bulbar and limb strength through the day against dose times",
+  "Vital capacity if weakness increases",
+  "Heart rate",
+  "Gut side effects"
+ ],
+ "refs": [
+  "r3n_mestinon",
+  "mg_consensus",
+  "r3n_mg2016",
+  "pi"
+ ],
+ "check": [
+  "The oral pyridostigmine to neostigmine conversion is general teaching; check against local guidance",
+  "Starting dose of 30 to 60 mg 3 to 4 times daily and holding during ventilation are general teaching"
+ ]
+}

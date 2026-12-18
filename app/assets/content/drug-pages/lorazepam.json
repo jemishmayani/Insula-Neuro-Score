@@ -1,0 +1,140 @@
+{
+ "summary": "Intermediate-acting benzodiazepine and a first-line IV drug for status epilepticus. Its anticonvulsant effect lasts hours, longer than diazepam. Also used for premedication, agitation, catatonia and alcohol withdrawal.",
+ "adult": [
+  {
+   "for": "Convulsive status epilepticus",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.1 mg/kg, maximum 4 mg per dose (AES 2016)",
+      "US label: 4 mg slowly at 2 mg/min",
+      "Repeat once after 5 to 15 minutes if seizures continue",
+      "Then load a second-line drug; do not give more than two benzodiazepine doses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Premedication and procedural sedation",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "About 0.044 mg/kg, maximum 2 mg, 15 to 20 minutes before the procedure"
+     ]
+    },
+    {
+     "route": "IM",
+     "lines": [
+      "0.05 mg/kg, maximum 4 mg, at least 2 hours before surgery"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute agitation or catatonia",
+   "routes": [
+    {
+     "route": "IV, IM or oral",
+     "lines": [
+      "1 to 2 mg, repeated according to response and sedation",
+      "Catatonia: a positive response to a lorazepam challenge supports the diagnosis"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Convulsive status epilepticus",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.1 mg/kg, maximum 4 mg per dose; may repeat once (AES 2016)",
+      "Paradoxical excitation is more common under 8 years"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "US label: efficacy in paediatric status epilepticus not established; guideline dosing is shown.",
+ "renal": [
+  "Single doses: no change",
+  "Label does not recommend it in kidney failure",
+  "Propylene glycol and polyethylene glycol in the vehicle can accumulate with repeated doses or infusions"
+ ],
+ "hepatic": [
+  "Glucuronidated, no CYP metabolism or active metabolite, so often preferred in liver disease",
+  "Use lower doses in severe impairment; label advises against use in hepatic failure",
+  "Can precipitate hepatic encephalopathy"
+ ],
+ "pregnancy": [
+  "Late-pregnancy use can cause neonatal sedation, floppiness and withdrawal",
+  "Parenteral use in labour is not recommended; status epilepticus in pregnancy should still be treated"
+ ],
+ "lactation": [
+  "Passes into breast milk",
+  "Single doses are compatible; watch the infant for sedation and poor feeding with repeated doses"
+ ],
+ "moa": "Positive allosteric modulator of GABA-A receptors: increases how often the chloride channel opens, hyperpolarising neurons. Lower lipid solubility than diazepam keeps it in the brain longer.",
+ "adverse": {
+  "common": [
+   "Neurological: sedation, dizziness, unsteadiness, amnesia",
+   "Paradoxical agitation, especially in children and older adults",
+   "Local: pain at the injection site"
+  ],
+  "serious": [
+   "Respiratory depression and apnoea",
+   "Hypotension",
+   "Propylene glycol toxicity with high doses: lactic acidosis, hyperosmolality, kidney injury",
+   "Dependence and withdrawal seizures after prolonged use"
+  ]
+ },
+ "interactions": [
+  "Opioids, propofol and other sedatives: additive respiratory depression",
+  "Valproate: lorazepam clearance falls; halve the lorazepam dose",
+  "Probenecid: halve the lorazepam dose",
+  "Clozapine: marked sedation and respiratory collapse reported with benzodiazepines",
+  "Alcohol: additive CNS depression"
+ ],
+ "contra": [
+  "Hypersensitivity to benzodiazepines or the vehicle (propylene glycol, polyethylene glycol, benzyl alcohol)",
+  "Acute narrow-angle glaucoma",
+  "Sleep apnoea or severe respiratory insufficiency, unless ventilated",
+  "Intra-arterial injection",
+  "Premature infants (benzyl alcohol)"
+ ],
+ "cautions": [
+  "Myasthenia gravis",
+  "Older or debilitated patients: lower doses",
+  "Under-dosing in status epilepticus is a common error"
+ ],
+ "boxed": [
+  "US class warning: with opioids, profound sedation, respiratory depression, coma and death",
+  "US class warning: abuse, misuse and addiction; dependence and life-threatening withdrawal if stopped abruptly"
+ ],
+ "admin": [
+  "Dilute the IV dose with an equal volume of sodium chloride 0.9% just before use",
+  "Inject no faster than 2 mg/min into a free-flowing vein",
+  "Stop if the patient reports pain: check for intra-arterial injection or extravasation",
+  "IM absorption is slower; IV is preferred in status epilepticus",
+  "Store vials in a refrigerator, protected from light"
+ ],
+ "monitor": [
+  "Airway, respiratory rate and oxygen saturation",
+  "Blood pressure",
+  "Seizure cessation within 5 to 10 minutes",
+  "Osmolar gap and lactate with high cumulative doses"
+ ],
+ "refs": [
+  "d02_ativan",
+  "aes2016",
+  "ncs_se"
+ ],
+ "check": [
+  "Catatonia challenge dosing rests on psychiatric teaching, not the label",
+  "Indian cold-chain practice: confirm local storage requirements for lorazepam vials"
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "summary": "Injectable dopamine agonist that rescues 'off' periods in advanced Parkinson's disease within minutes; also given as a continuous subcutaneous infusion.",
+ "adult": [
+  {
+   "for": "'Off' episodes in Parkinson's disease",
+   "routes": [
+    {
+     "route": "SC injection (pen)",
+     "lines": [
+      "Test dose 2 mg under supervision with lying and standing BP",
+      "Increase by 1 mg steps; usual 3 to 6 mg per dose",
+      "Maximum 6 mg per dose and 20 mg per day (US label)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Severe motor fluctuations",
+   "routes": [
+    {
+     "route": "Continuous SC infusion",
+     "lines": [
+      "Usually started at 1 mg/h during waking hours and adjusted by the specialist team"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not used in children.",
+ "renal": [
+  "Mild to moderate impairment: start with 1 mg test dose (US label)"
+ ],
+ "hepatic": [
+  "Mild to moderate impairment: use with caution; higher exposure"
+ ],
+ "pregnancy": [
+  "Limited data; avoid unless needed"
+ ],
+ "lactation": [
+  "Unknown; may suppress prolactin and milk supply"
+ ],
+ "moa": "Stimulates D1 and D2 receptors directly, bypassing the failing nigrostriatal neurones. Given subcutaneously it acts in about 10 minutes and lasts about an hour.",
+ "adverse": {
+  "common": [
+   "Nausea and vomiting",
+   "Yawning, somnolence",
+   "Dizziness and orthostatic hypotension",
+   "Injection-site nodules",
+   "Dyskinesia"
+  ],
+  "serious": [
+   "Profound hypotension with 5-HT3 antagonists",
+   "Sudden sleep attacks",
+   "Hallucinations and impulse control disorders",
+   "QT prolongation",
+   "Haemolytic anaemia with infusion"
+  ]
+ },
+ "interactions": [
+  "5-HT3 antagonists (ondansetron and others): contraindicated",
+  "Antihypertensives and nitrates",
+  "Dopamine antagonists reduce its effect"
+ ],
+ "contra": [
+  "Concomitant 5-HT3 antagonists",
+  "Hypersensitivity, including to sulfite"
+ ],
+ "cautions": [
+  "Heart disease and long QT",
+  "Psychosis or dementia"
+ ],
+ "boxed": [],
+ "admin": [
+  "Rotate injection sites",
+  "Start an antiemetic that is not a dopamine antagonist before the first doses"
+ ],
+ "monitor": [
+  "Lying and standing blood pressure",
+  "ECG",
+  "Blood count and Coombs test on long-term infusion"
+ ],
+ "refs": [
+  "r4_apokyn",
+  "nm_nice_ng71"
+ ],
+ "check": [
+  "Infusion starting rates are UK practice, not from the US label"
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "summary": "Free radical scavenger given in cycles to slow functional decline in a selected group with amyotrophic lateral sclerosis. In India and Japan an IV form is also marketed for acute ischaemic stroke.",
+ "adult": [
+  {
+   "for": "Amyotrophic lateral sclerosis (US label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "60 mg over 60 minutes",
+      "Cycle 1: daily for 14 days, then 14 days off",
+      "Later cycles: daily on 10 of 14 days, then 14 days off"
+     ]
+    },
+    {
+     "route": "Oral suspension",
+     "lines": [
+      "105 mg (5 mL) each morning on the same cycle schedule",
+      "Take fasting overnight and wait 1 hour before eating"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute ischaemic stroke (Indian label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "30 mg diluted in saline over 30 minutes, twice daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety in children is not established.",
+ "renal": [
+  "No dose change for the degrees of impairment studied (US label)"
+ ],
+ "hepatic": [
+  "No dose change for mild or moderate impairment (US label)"
+ ],
+ "pregnancy": [
+  "No adequate human data; developmental toxicity in animals at high doses",
+  "Use only if the benefit clearly outweighs the risk"
+ ],
+ "lactation": [
+  "Unknown in humans; passes into animal milk. Weigh benefit to mother against risk to infant"
+ ],
+ "moa": "Scavenges hydroxyl and peroxyl radicals and inhibits lipid peroxidation, reducing oxidative stress thought to damage motor neurones and ischaemic brain tissue.",
+ "adverse": {
+  "common": [
+   "Skin: contusion",
+   "Nervous system: gait disturbance, headache",
+   "Skin: eczema, contact dermatitis"
+  ],
+  "serious": [
+   "Hypersensitivity reactions and anaphylaxis",
+   "Sulfite allergy reactions (IV product contains sodium bisulfite), more often in asthma",
+   "Acute kidney injury and liver dysfunction reported with the stroke regimen"
+  ]
+ },
+ "interactions": [
+  "No clinically important interactions in the US label",
+  "Nephrotoxic drugs: caution with the stroke regimen"
+ ],
+ "contra": [
+  "Hypersensitivity to edaravone or excipients"
+ ],
+ "cautions": [
+  "Asthma or sulfite sensitivity",
+  "Kidney impairment when used for stroke"
+ ],
+ "boxed": [],
+ "admin": [
+  "ALS: give the two 30 mg bags consecutively over a total of 60 minutes",
+  "Stop the infusion at once if hypersensitivity appears",
+  "Oral suspension: shake well; may be given through a nasogastric or PEG tube"
+ ],
+ "monitor": [
+  "Hypersensitivity during and after infusion",
+  "Kidney and liver function with the stroke regimen",
+  "Functional ALS rating scores"
+ ],
+ "refs": [
+  "r3n_radicava",
+  "d08_edavon_in",
+  "pi"
+ ],
+ "check": [
+  "Stroke use (start within 24 hours, up to 14 days) reflects Japanese practice; not FDA approved for stroke",
+  "Kidney and liver injury with stroke use is from Japanese postmarketing reports, not the US label"
+ ]
+}

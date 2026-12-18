@@ -1,0 +1,166 @@
+{
+ "summary": "Trimethoprim with sulfamethoxazole. Neuro uses include Toxoplasma encephalitis, Listeria meningitis in penicillin allergy and Nocardia brain abscess; it also treats and prevents Pneumocystis pneumonia.",
+ "adult": [
+  {
+   "for": "Toxoplasma encephalitis",
+   "routes": [
+    {
+     "route": "IV or oral",
+     "lines": [
+      "Trimethoprim 5 mg/kg with sulfamethoxazole 25 mg/kg twice daily",
+      "At least 6 weeks, then secondary prophylaxis"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Listeria meningitis (penicillin allergy)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Trimethoprim 10 to 20 mg/kg a day in divided doses every 6 to 12 hours",
+      "At least 21 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Nocardia brain abscess (specialist)",
+   "routes": [
+    {
+     "route": "IV or oral",
+     "lines": [
+      "High-dose regimen (trimethoprim about 15 mg/kg a day) with a second agent; long courses",
+      "No consensus dose in the SmPC; follow infection advice"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Pneumocystis pneumonia and standard infections",
+   "routes": [
+    {
+     "route": "IV or oral",
+     "lines": [
+      "PCP treatment: trimethoprim 15 to 20 mg/kg a day in divided doses for 14 to 21 days",
+      "Standard IV dose: 960 mg every 12 hours",
+      "PCP and Toxoplasma prophylaxis: one 960 mg tablet daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Listeria meningitis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Trimethoprim 10 to 20 mg/kg a day every 6 to 12 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Standard infection (6 weeks to 12 years)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "About trimethoprim 6 mg/kg a day in 2 doses",
+      "6 weeks to 5 months: 120 mg every 12 hours; 6 months to 5 years: 240 mg; 6 to 12 years: 480 mg",
+      "Severe infection: up to 50% more"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Pneumocystis pneumonia",
+   "routes": [
+    {
+     "route": "IV or oral",
+     "lines": [
+      "Trimethoprim 15 to 20 mg/kg a day in 2 or more doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Avoid in infants under 6 weeks (kernicterus risk).",
+ "renal": [
+  "CrCl 15 to 30 mL/min: half dose",
+  "CrCl under 15 mL/min: not recommended unless levels can be monitored",
+  "Measure sulfamethoxazole levels every 2 to 3 days in kidney impairment"
+ ],
+ "hepatic": [
+  "Contraindicated in severe hepatic impairment"
+ ],
+ "pregnancy": [
+  "Contraindicated in the first trimester (folate antagonist)",
+  "Avoid near term (neonatal jaundice); give folic acid if used"
+ ],
+ "lactation": [
+  "Passes into milk; avoid if the infant is under 8 weeks, jaundiced or G6PD deficient"
+ ],
+ "moa": "Sulfamethoxazole blocks dihydropteroate synthase and trimethoprim blocks dihydrofolate reductase, two steps in bacterial folate synthesis. The pair is synergistic and active against Toxoplasma, Pneumocystis, Listeria and Nocardia.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea, vomiting",
+   "Skin: rash, itch",
+   "Electrolytes: hyperkalaemia, hyponatraemia",
+   "Laboratory: rising creatinine from blocked secretion"
+  ],
+  "serious": [
+   "Stevens-Johnson syndrome, TEN and DRESS, highest in the first weeks",
+   "Bone marrow suppression and megaloblastic anaemia",
+   "Haemolysis in G6PD deficiency",
+   "Aseptic meningitis",
+   "Hepatitis"
+  ]
+ },
+ "interactions": [
+  "Methotrexate: serious toxicity",
+  "Warfarin: INR rises",
+  "Phenytoin: levels rise",
+  "ACE inhibitors, ARBs, spironolactone: hyperkalaemia",
+  "Pyrimethamine above 25 mg a week: megaloblastic anaemia",
+  "Ciclosporin: worse kidney function",
+  "Digoxin: levels rise in older people"
+ ],
+ "contra": [
+  "Hypersensitivity to sulfonamides or trimethoprim",
+  "Severe liver impairment",
+  "Severe kidney impairment without level monitoring",
+  "Previous drug-induced immune thrombocytopenia with either component",
+  "Acute porphyria",
+  "First trimester of pregnancy"
+ ],
+ "cautions": [
+  "HIV: adverse reactions are more frequent",
+  "G6PD deficiency (common in parts of India)",
+  "Older people and folate deficiency"
+ ],
+ "boxed": [],
+ "admin": [
+  "Dilute IV: 5 mL in 125 mL, 10 mL in 250 mL; infuse over 60 to 90 minutes",
+  "Fluid restriction: 5 mL in 75 mL glucose 5% over up to 1 hour",
+  "Discard if cloudy or crystals form"
+ ],
+ "monitor": [
+  "Potassium and sodium",
+  "Full blood count on long courses",
+  "Kidney function; drug levels in kidney impairment",
+  "Rash, especially in the first weeks"
+ ],
+ "refs": [
+  "r3n_cotrimoxazole",
+  "r3n_nih_toxo",
+  "tunkel",
+  "ab_idsa2017"
+ ],
+ "check": [
+  "Nocardia brain abscess dosing rests on general teaching; the SmPC states no consensus dose"
+ ]
+}

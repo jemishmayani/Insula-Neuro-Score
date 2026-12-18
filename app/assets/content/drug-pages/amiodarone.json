@@ -1,0 +1,142 @@
+{
+ "summary": "Broad-spectrum antiarrhythmic used IV for shock-refractory VF or pulseless VT and for unstable ventricular and atrial tachyarrhythmias. Its very long half-life means effects and interactions persist for weeks.",
+ "adult": [
+  {
+   "for": "Cardiac arrest with shock-refractory VF or pulseless VT",
+   "routes": [
+    {
+     "route": "IV or IO bolus",
+     "lines": [
+      "300 mg as the first dose",
+      "A second dose of 150 mg may follow if VF or VT persists"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Recurrent VF or unstable VT (US label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "150 mg over 10 minutes",
+      "Then 1 mg/min for 6 hours, then 0.5 mg/min for 18 hours (about 1,000 mg in 24 hours)",
+      "Breakthrough: extra 150 mg over 10 minutes",
+      "Continue 0.5 mg/min; usually 48 to 96 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Atrial fibrillation or flutter with fast rate, including after neurosurgery (UK licence)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "5 mg/kg over 20 minutes to 2 hours",
+      "Then up to 1,200 mg per 24 hours"
+     ]
+    },
+    {
+     "route": "Switch to oral",
+     "lines": [
+      "After under 1 week IV: 800 to 1,600 mg per day",
+      "After 1 to 3 weeks IV: 600 to 800 mg per day; after over 3 weeks: 400 mg per day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Shock-refractory VF or pulseless VT",
+   "routes": [
+    {
+     "route": "IV or IO bolus",
+     "lines": [
+      "5 mg/kg, maximum 300 mg",
+      "May repeat up to 3 doses in total; later doses maximum 150 mg",
+      "Lidocaine 1 mg/kg is the alternative"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Outside arrest, IV use in children is not licensed in the US and is specialist only.",
+ "renal": [
+  "No adjustment; kidney disease does not change its kinetics",
+  "Not removed by dialysis"
+ ],
+ "hepatic": [
+  "No set adjustment",
+  "Monitor liver enzymes; stop if they rise progressively"
+ ],
+ "pregnancy": [
+  "Avoid unless the arrhythmia is life-threatening",
+  "Can cause neonatal hypothyroidism, goitre and bradycardia"
+ ],
+ "lactation": [
+  "Enters milk in significant amounts; do not breastfeed"
+ ],
+ "moa": "Mainly blocks potassium channels, prolonging repolarisation and refractoriness in all cardiac tissue. It also blocks sodium and calcium channels and beta receptors, slowing AV conduction.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: hypotension during infusion (about 16%), bradycardia",
+   "Raised liver enzymes",
+   "Nausea",
+   "Phlebitis with peripheral infusion"
+  ],
+  "serious": [
+   "AV block and asystole",
+   "QT prolongation and torsades de pointes (under 2%)",
+   "Acute liver injury with fast high-concentration loading",
+   "ARDS and pulmonary toxicity",
+   "Hyper or hypothyroidism",
+   "Optic neuropathy with long-term use"
+  ]
+ },
+ "interactions": [
+  "Warfarin: INR rises; cut the dose by a third to a half",
+  "Digoxin: levels rise; halve the dose",
+  "Simvastatin and atorvastatin at high doses: myopathy",
+  "Sofosbuvir regimens: severe bradycardia",
+  "QT-prolonging drugs (haloperidol, ondansetron, macrolides, quetiapine): torsades",
+  "Beta blockers, verapamil, diltiazem: bradycardia and block",
+  "Ciclosporin and tacrolimus: levels rise"
+ ],
+ "contra": [
+  "Cardiogenic shock",
+  "Marked sinus bradycardia or second or third degree AV block without a pacemaker",
+  "Iodine or amiodarone hypersensitivity",
+  "Thyroid dysfunction (UK, oral and non-emergency use)"
+ ],
+ "cautions": [
+  "Correct potassium and magnesium first",
+  "More sensitive to inhalational anaesthetics during surgery",
+  "Contains benzyl alcohol and leaches DEHP from PVC"
+ ],
+ "boxed": [],
+ "admin": [
+  "Dilute in 5% glucose only",
+  "Concentrations above 2 mg/mL need a central line",
+  "Use a volumetric pump and an in-line filter",
+  "For infusions over 2 hours use glass or polyolefin containers"
+ ],
+ "monitor": [
+  "Continuous ECG, blood pressure and QTc during loading",
+  "Liver function at baseline and during treatment",
+  "Thyroid function at baseline",
+  "Chest X-ray if new breathlessness or cough",
+  "INR if on warfarin"
+ ],
+ "refs": [
+  "icu_amio_us",
+  "icu_amio_uk",
+  "va_aha_als2025",
+  "d04_aha_pals",
+  "ismp_high"
+ ],
+ "check": [
+  "Adult arrest timing (after which shock) differs between AHA and ERC algorithms; follow the local algorithm"
+ ]
+}

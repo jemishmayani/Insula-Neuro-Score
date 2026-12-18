@@ -1,0 +1,127 @@
+{
+ "summary": "Long-acting non-selective NSAID taken twice daily for acute pain, low back pain, arthritis, gout and dysmenorrhoea. It shares the class cardiovascular, GI and kidney risks.",
+ "adult": [
+  {
+   "for": "Acute pain, including low back pain, tendonitis, bursitis and dysmenorrhoea",
+   "routes": [
+    {
+     "route": "Oral naproxen",
+     "lines": [
+      "500 mg, then 250 mg every 6 to 8 hours as needed",
+      "Maximum 1250 mg/day"
+     ]
+    },
+    {
+     "route": "Oral naproxen sodium",
+     "lines": [
+      "550 mg, then 550 mg every 12 hours or 275 mg every 6 to 8 hours",
+      "Maximum 1375 mg on the first day, then 1100 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Rheumatoid arthritis, osteoarthritis and ankylosing spondylitis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "250 to 500 mg twice daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute gout",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "750 mg, then 250 mg every 8 hours until the attack settles"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Juvenile arthritis, 2 years and older (specialist)",
+   "routes": [
+    {
+     "route": "Oral suspension",
+     "lines": [
+      "About 10 mg/kg/day in 2 divided doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "CrCl under 30 mL/min: not recommended",
+  "Correct dehydration first; monitor creatinine in mild to moderate impairment"
+ ],
+ "hepatic": [
+  "Use the lowest effective dose in liver disease; unbound drug rises in chronic alcoholic liver disease"
+ ],
+ "pregnancy": [
+  "20 to 30 weeks: only if needed, lowest dose, shortest time",
+  "Avoid from about 30 weeks (premature ductal closure, oligohydramnios)"
+ ],
+ "lactation": [
+  "Passes into milk; its long half-life makes ibuprofen a better choice for short-term use when breastfeeding"
+ ],
+ "moa": "Reversibly inhibits COX-1 and COX-2, reducing prostaglandin synthesis. Its long half-life of 12 to 17 hours allows twice-daily dosing.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: dyspepsia, heartburn, nausea, abdominal pain",
+   "Nervous system: drowsiness, dizziness, headache",
+   "Fluid: oedema"
+  ],
+  "serious": [
+   "Gastrointestinal: ulceration, bleeding and perforation",
+   "Cardiovascular: myocardial infarction, stroke, hypertension, heart failure",
+   "Renal: acute kidney injury, hyperkalaemia",
+   "Immune and skin: anaphylaxis, severe skin reactions"
+  ]
+ },
+ "interactions": [
+  "Anticoagulants, antiplatelets, SSRIs and SNRIs: higher bleeding risk",
+  "ACE inhibitors, ARBs, beta blockers and diuretics: weaker effect and renal risk",
+  "Lithium: raised levels",
+  "Methotrexate: more toxicity",
+  "Probenecid: raised naproxen levels and longer half-life"
+ ],
+ "contra": [
+  "Hypersensitivity to naproxen",
+  "Asthma, urticaria or allergic reactions after aspirin or another NSAID",
+  "Pain around CABG surgery"
+ ],
+ "cautions": [
+  "Previous GI bleeding or ulcer",
+  "Cardiovascular disease, hypertension, heart failure",
+  "Older patients",
+  "Write which salt is meant: naproxen 250 mg equals naproxen sodium 275 mg"
+ ],
+ "boxed": [
+  "US class boxed warning: higher risk of serious cardiovascular thrombotic events (heart attack, stroke) and of serious GI bleeding, ulceration and perforation; contraindicated for pain around CABG surgery"
+ ],
+ "admin": [
+  "Take with food or milk",
+  "Enteric-coated tablets are not for initial treatment of acute pain (slow onset)",
+  "Do not crush or chew enteric-coated or prolonged-release forms"
+ ],
+ "monitor": [
+  "Creatinine and blood pressure",
+  "Signs of GI bleeding"
+ ],
+ "refs": [
+  "an_naproxen",
+  "an_nice_lbp",
+  "an_acp_lbp"
+ ],
+ "check": [
+  "Paediatric juvenile arthritis dose of 10 mg/kg/day is from the US label suspension section, not re-read for this page",
+  "Preference for ibuprofen over naproxen in breastfeeding is general teaching"
+ ]
+}

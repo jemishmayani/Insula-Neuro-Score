@@ -1,0 +1,132 @@
+{
+ "summary": "Benzylisoquinolinium neuromuscular blocker, a purified isomer of atracurium, with organ-independent elimination and little histamine release. It is the usual choice for sustained paralysis in the ICU, including raised ICP and severe ARDS.",
+ "adult": [
+  {
+   "for": "Intubation and maintenance in theatre",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "Intubation 0.15 to 0.2 mg/kg",
+      "Maintenance 0.03 mg/kg, first about 40 to 50 minutes after 0.15 mg/kg"
+     ]
+    },
+    {
+     "route": "IV infusion",
+     "lines": [
+      "3 micrograms/kg/minute initially, then 1 to 2 micrograms/kg/minute"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Sustained paralysis in ICU",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "About 3 micrograms/kg/minute (range 0.5 to 10.2), titrated by train-of-four and clinical review",
+      "Use only with deep sedation and analgesia; review need daily (SCCM)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Myasthenia gravis and other neuromuscular disease",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "Maximum initial bolus 0.02 mg/kg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Intubation and maintenance",
+   "routes": [
+    {
+     "route": "IV bolus over 5 to 10 seconds",
+     "lines": [
+      "1 to 23 months: 0.15 mg/kg",
+      "2 to 12 years: 0.1 to 0.15 mg/kg",
+      "Not established under 1 month"
+     ]
+    },
+    {
+     "route": "IV infusion (2 years and older)",
+     "lines": [
+      "3 micrograms/kg/minute after spontaneous recovery from the bolus, then 1 to 2 micrograms/kg/minute"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Usual dose; in end-stage kidney disease onset is about 1 minute slower, so allow an extra minute before intubation",
+  "Laudanosine may accumulate with long infusions"
+ ],
+ "hepatic": [
+  "No dose change; recovery is not altered",
+  "Laudanosine may accumulate with long infusions"
+ ],
+ "pregnancy": [
+  "No clinical trial data; no fetal harm in animals",
+  "Prefer benzyl alcohol-free vials",
+  "Magnesium enhances the block"
+ ],
+ "lactation": [
+  "No data; prefer benzyl alcohol-free vials"
+ ],
+ "moa": "Competitive nicotinic antagonist at the motor end plate. It degrades by Hofmann elimination at body pH and temperature, forming laudanosine, so clearance is largely independent of kidney and liver function.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: bradycardia and hypotension (uncommon)",
+   "Skin: flushing or rash (uncommon)"
+  ],
+  "serious": [
+   "Long ICU use: prolonged block, weakness and myopathy",
+   "Immune: anaphylaxis",
+   "Respiratory: bronchospasm (rare)",
+   "Awareness if sedation is inadequate"
+  ]
+ },
+ "interactions": [
+  "Chronic phenytoin or carbamazepine: shorter block and higher infusion needs",
+  "Volatile anaesthetics, aminoglycosides, magnesium, lithium, local anaesthetics, procainamide and quinidine: prolonged block",
+  "Suxamethonium given first: faster onset, same duration"
+ ],
+ "contra": [
+  "Hypersensitivity to cisatracurium",
+  "Multiple-dose vials with benzyl alcohol: neonates and low-birth-weight infants"
+ ],
+ "cautions": [
+  "Hemiparesis or paraparesis: resistance in affected limbs; monitor a non-paretic limb (stroke, spinal cord injury)",
+  "Burns: resistance",
+  "Paralysis hides seizures and the neurological examination",
+  "Stop before clinical brain death testing (SCCM)"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV only",
+  "Do not dilute in plain Hartmann's; not compatible at the Y-site with propofol or ketorolac or with alkaline drugs",
+  "Store at 2 to 8 C; once at room temperature, use within 21 days",
+  "Multiple-dose vials contain benzyl alcohol",
+  "Store segregated with a paralysing agent warning label"
+ ],
+ "monitor": [
+  "Train-of-four with clinical assessment (SCCM)",
+  "Deep sedation and analgesia before and during paralysis",
+  "Eye care: lubrication and lid closure",
+  "Pressure areas and DVT prophylaxis"
+ ],
+ "refs": [
+  "nmb_cis",
+  "nmb_sccm",
+  "nmb_ismp_tmsbp",
+  "ismp_high"
+ ]
+}

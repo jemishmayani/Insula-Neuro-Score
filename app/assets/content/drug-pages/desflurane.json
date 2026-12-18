@@ -1,0 +1,119 @@
+{
+ "summary": "Least soluble volatile anaesthetic, giving the fastest wake-up, useful in obese patients and long cases. Pungent, so not for mask induction in children. Has a very high climate impact.",
+ "adult": [
+  {
+   "for": "Induction by mask (uncommon)",
+   "routes": [
+    {
+     "route": "Inhaled",
+     "lines": [
+      "Start about 3%, increase by 0.5 to 1% every 2 to 3 breaths",
+      "End-tidal 4 to 11% gives anaesthesia in 2 to 4 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance of anaesthesia",
+   "routes": [
+    {
+     "route": "Inhaled",
+     "lines": [
+      "2.5 to 8.5% with or without nitrous oxide",
+      "MAC in oxygen about 6% in middle age",
+      "Avoid rapid increases: they cause tachycardia and hypertension"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Intracranial lesions",
+   "routes": [
+    {
+     "route": "Inhaled",
+     "lines": [
+      "0.8 MAC or less, with barbiturate induction and hyperventilation until the dura is open (label)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Maintenance in intubated children",
+   "routes": [
+    {
+     "route": "Inhaled",
+     "lines": [
+      "After IV or sevoflurane induction; MAC is higher in infants",
+      "Not for maintenance via mask or laryngeal mask in non-intubated children (airway events)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Contraindicated for induction in children.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Avoid after unexplained liver dysfunction with a previous halogenated anaesthetic"
+ ],
+ "pregnancy": [
+  "Uterine relaxation at higher concentrations",
+  "FDA class warning on repeated or long third-trimester exposure"
+ ],
+ "lactation": [
+  "Negligible transfer; breastfeeding can resume once awake"
+ ],
+ "moa": "Volatile ether acting on GABA-A, glycine and NMDA receptors. Very low blood solubility gives fast onset and offset. Causes dose-related cerebral vasodilation and rise in CSF pressure.",
+ "adverse": {
+  "common": [
+   "Respiratory: cough, breath holding, laryngospasm with mask use",
+   "Postoperative nausea and vomiting",
+   "Tachycardia and hypertension with rapid concentration rises"
+  ],
+  "serious": [
+   "Malignant hyperthermia",
+   "Hyperkalaemia in children with neuromuscular disease",
+   "Rise in CSF pressure",
+   "QT prolongation and torsades (reported)",
+   "Carbon monoxide formation with dry CO2 absorbent"
+  ]
+ },
+ "interactions": [
+  "Opioids and benzodiazepines: lower MAC",
+  "Nitrous oxide: lowers MAC",
+  "Neuromuscular blockers: lower doses needed"
+ ],
+ "contra": [
+  "Known or suspected susceptibility to malignant hyperthermia",
+  "Induction of anaesthesia in children",
+  "Sensitivity to halogenated agents",
+  "Unexplained liver dysfunction after a previous halogenated anaesthetic"
+ ],
+ "cautions": [
+  "Coronary disease: avoid tachycardia",
+  "Raised ICP",
+  "Dantrolene must be available"
+ ],
+ "boxed": [],
+ "admin": [
+  "Needs a heated, pressurised desflurane vaporiser",
+  "Use fresh CO2 absorbent",
+  "Use low fresh gas flows and scavenging to limit environmental release"
+ ],
+ "monitor": [
+  "End-tidal agent and MAC",
+  "Heart rate and blood pressure during concentration changes",
+  "End-tidal CO2 and temperature"
+ ],
+ "refs": [
+  "r3a_suprane",
+  "p3_hopkins2021"
+ ],
+ "check": [
+  "Age-specific MAC values: verify against the current Suprane label",
+  "Environmental phase-out policies differ by country; India has no national restriction confirmed"
+ ]
+}

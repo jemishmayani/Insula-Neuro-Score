@@ -1,0 +1,106 @@
+{
+ "summary": "High-potency full mu-opioid agonist, roughly 5 times as potent as morphine by mouth and more by injection. Useful in opioid tolerance; mix-ups with morphine cause serious overdoses.",
+ "adult": [
+  {
+   "for": "Acute pain",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.2 to 1 mg every 2 to 3 hours, injected slowly over 2 to 3 minutes",
+      "Start at 0.2 mg in opioid-naive, older or frail patients"
+     ]
+    },
+    {
+     "route": "SC or IM",
+     "lines": [
+      "1 to 2 mg every 2 to 3 hours as needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Severe pain, oral immediate release",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "1.3 mg every 4 hours, increased as needed (UK)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "UK capsules are not for children under 12 years; US injection safety in children is not established. Specialist use only.",
+ "renal": [
+  "Start at one-quarter to one-half of the usual dose and titrate",
+  "Metabolite (H3G) can accumulate and cause neuroexcitation"
+ ],
+ "hepatic": [
+  "Start at one-quarter to one-half of the usual dose",
+  "UK oral product: contraindicated in hepatic impairment"
+ ],
+ "pregnancy": [
+  "Prolonged use causes neonatal withdrawal; avoid near delivery"
+ ],
+ "lactation": [
+  "Passes into milk; not recommended during breastfeeding"
+ ],
+ "moa": "Semi-synthetic hydrogenated ketone of morphine and full mu-opioid agonist, glucuronidated to hydromorphone-3-glucuronide without active opioid metabolites.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea, vomiting, constipation",
+   "Neurological: sedation, dizziness",
+   "Itch, sweating"
+  ],
+  "serious": [
+   "Respiratory depression",
+   "Hypotension",
+   "Myoclonus or neurotoxicity from metabolite accumulation in kidney failure",
+   "Dependence and misuse"
+  ]
+ },
+ "interactions": [
+  "Benzodiazepines, gabapentinoids and other CNS depressants: profound sedation and death",
+  "MAOIs: contraindicated (UK)",
+  "Mixed agonist-antagonists: withdrawal",
+  "Serotonergic drugs: serotonin syndrome reported"
+ ],
+ "contra": [
+  "Significant respiratory depression",
+  "Paralytic ileus or GI obstruction",
+  "Acute or severe asthma unmonitored",
+  "Coma (UK)",
+  "Hepatic impairment (UK oral)",
+  "MAOI use within 2 weeks (UK)",
+  "Sulfite hypersensitivity (US injection)"
+ ],
+ "cautions": [
+  "Head injury and raised ICP",
+  "Older adults",
+  "High-potency injections only in opioid-tolerant patients"
+ ],
+ "boxed": [
+  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
+  "US class warning: medication errors with high-potency formulations; confirm the concentration",
+  "US class warning: benzodiazepines and neonatal withdrawal"
+ ],
+ "admin": [
+  "Check the strength before every dose; never substitute mg for mg with morphine",
+  "IV slowly over 2 to 3 minutes",
+  "Keep naloxone available"
+ ],
+ "monitor": [
+  "Respiratory rate, sedation and oxygen saturation",
+  "Pain score",
+  "Myoclonus in kidney impairment"
+ ],
+ "refs": [
+  "pn_dilaudid_us",
+  "pn_palladone_uk"
+ ],
+ "check": [
+  "Not widely available in India: confirm local availability"
+ ]
+}

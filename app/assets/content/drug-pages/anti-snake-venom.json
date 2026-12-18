@@ -1,0 +1,131 @@
+{
+ "summary": "Indian polyvalent equine antivenom against the big four snakes (cobra, common krait, Russell's viper, saw-scaled viper). Given IV only, when there are signs of systemic envenoming, following the MoHFW 2017 Standard Treatment Guidelines.",
+ "adult": [
+  {
+   "for": "When to give (STG)",
+   "routes": [
+    {
+     "route": "Indications",
+     "lines": [
+      "Give only for systemic envenoming: non-clotting 20WBCT, bleeding, neuroparalysis, shock, AKI or rapidly spreading swelling",
+      "Do not give for a bite with no signs; observe for 24 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Neurotoxic envenoming (cobra, krait)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "10 vials over 30 to 60 minutes",
+      "If no improvement after 1 hour, a further 10 vials",
+      "Maximum 20 vials; may repeat after 2 to 3 hours if signs relapse"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Haemotoxic envenoming (vipers), low-dose regimen",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "10 vials (Russell's viper) or 6 vials (saw-scaled viper) over 30 minutes",
+      "Then 2 vials in 100 mL saline every 6 hours until clotting returns or for 3 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Haemotoxic envenoming, high-dose regimen",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "10 vials over 30 minutes, then 6 vials every 6 hours until clotting returns and swelling settles",
+      "Repeat within 1 to 2 hours if bleeding is brisk",
+      "Reconsider after 30 vials if there is no proven systemic bleeding; give FFP or cryoprecipitate for persistent coagulopathy"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Any systemic envenoming",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Same number of vials as adults; the venom dose is the same",
+      "Dilute in 5 to 10 mL/kg saline, no more than 200 mL in the bag"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; Russell's viper bites often cause AKI needing dialysis",
+  "In oliguria, restrict fluid and give the full dose by pump over 30 minutes"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Same dose as other patients; get obstetric review for fetal assessment"
+ ],
+ "lactation": [
+  "Not a reason to withhold antivenom"
+ ],
+ "moa": "Purified equine immunoglobulin fragments that bind circulating venom toxins and neutralise them. It cannot reverse damage already done, so early treatment matters. Each vial neutralises about 6 mg of Russell's viper venom.",
+ "adverse": {
+  "common": [
+   "Early reactions within hours: urticaria, itching, fever, rigors (pyrogenic), nausea",
+   "Mild hypotension during the infusion"
+  ],
+  "serious": [
+   "Anaphylaxis: bronchospasm, angioedema, shock",
+   "Late serum sickness 5 to 24 days later: fever, joint pain, rash, lymphadenopathy"
+  ]
+ },
+ "interactions": [
+  "Heparin and antifibrinolytics: avoid in viper coagulopathy",
+  "Aspirin and NSAIDs: avoid",
+  "Sedatives, opioids and neuromuscular blockers: mask neuroparalysis; avoid unless ventilated"
+ ],
+ "contra": [
+  "No absolute contraindication when systemic envenoming is present",
+  "Previous equine serum reaction or atopy: give with premedication and anaphylaxis treatment ready"
+ ],
+ "cautions": [
+  "Not effective for sea snakes or hump-nosed pit viper",
+  "Never give IM or into the bite",
+  "Do not give a test dose: skin and eye tests do not predict reactions"
+ ],
+ "boxed": [],
+ "admin": [
+  "Reconstitute each vial in 10 mL water or saline; swirl, do not shake",
+  "Draw up adrenaline in two syringes before starting; doctor at the bedside for the first part",
+  "Premedication: adrenaline 0.25 mg (0.1%) SC, omitted in hypertension or heart disease; children 0.005 mg/kg",
+  "Reaction: stop ASV, give adrenaline 0.5 mg IM (children 0.01 mg/kg), chlorpheniramine 10 mg IV (children 0.2 mg/kg), fluids; restart slowly once settled",
+  "Neurotoxic bites: trial of atropine 0.6 mg then neostigmine 1.5 mg IV; continue 0.5 mg every 30 minutes for 5 doses if ptosis improves by half. Not for krait",
+  "Give tetanus toxoid after clotting is corrected"
+ ],
+ "monitor": [
+  "20WBCT hourly for 3 hours, then 6-hourly for 24 hours",
+  "Ptosis, eye movements, neck flexion, swallowing, single breath count",
+  "Urine output, creatinine and potassium",
+  "Vital signs and skin every 15 minutes during infusion"
+ ],
+ "refs": [
+  "r3a_stg_snake"
+ ],
+ "check": [
+  "The STG gives both 30 minutes and 1 hour for the initial infusion; follow local protocol",
+  "The STG high-risk premedication dose of chlorpheniramine appears misprinted; confirm before use",
+  "Timing of serum sickness (5 to 24 days) and the single breath count rest on general teaching, not the STG"
+ ]
+}

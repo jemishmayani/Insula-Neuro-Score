@@ -1,0 +1,152 @@
+{
+ "summary": "Atypical antipsychotic used off-label for agitated delirium in ICU and for psychosis in Parkinson's disease or Lewy body dementia. Licensed for schizophrenia, bipolar disorder and as an add-on for depression.",
+ "adult": [
+  {
+   "for": "ICU delirium with agitation (off-label)",
+   "routes": [
+    {
+     "route": "Oral or enteral tube",
+     "lines": [
+      "50 mg every 12 hours (Devlin 2010 regimen)",
+      "Increase daily by 50 mg per dose if needed, maximum 200 mg every 12 hours",
+      "Review daily; stop when delirium resolves"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Psychosis in Parkinson's disease or Lewy body dementia (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 12.5 to 25 mg at night and increase slowly"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Schizophrenia (label)",
+   "routes": [
+    {
+     "route": "Oral, immediate release",
+     "lines": [
+      "25 mg twice daily on day 1, rising to 300 to 400 mg/day by day 4",
+      "Range 150 to 750 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Bipolar mania (label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "100 mg/day in 2 doses on day 1, increase by up to 100 mg/day",
+      "Target 400 to 800 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Schizophrenia (13 to 17 years, US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "50 mg/day on day 1, then 100, 200, 300 and 400 mg/day by day 5, in 2 or 3 doses",
+      "Range 400 to 800 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Bipolar mania (10 to 17 years, US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Same titration to 400 mg/day by day 5",
+      "Range 400 to 600 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Children and adolescents need blood pressure checks, as quetiapine can raise it in this age group.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Start 25 mg/day and increase by 25 to 50 mg/day"
+ ],
+ "pregnancy": [
+  "Third-trimester exposure: neonatal extrapyramidal and withdrawal symptoms",
+  "Use only if benefit justifies risk"
+ ],
+ "lactation": [
+  "Passes into milk in small amounts; weigh benefit and watch the infant for sedation"
+ ],
+ "moa": "Blocks serotonin 5-HT2A and dopamine D2 receptors, with fast D2 dissociation and so few extrapyramidal effects. Strong H1 and alpha-1 block explains sedation and hypotension.",
+ "adverse": {
+  "common": [
+   "Nervous system: sedation, dizziness, headache",
+   "Cardiovascular: postural hypotension, tachycardia",
+   "Anticholinergic: dry mouth, constipation",
+   "Metabolic: weight gain, raised glucose and lipids"
+  ],
+  "serious": [
+   "QT prolongation",
+   "Neuroleptic malignant syndrome",
+   "Syncope and falls",
+   "Seizures",
+   "Neutropenia and agranulocytosis (rare)",
+   "Tardive dyskinesia"
+  ]
+ },
+ "interactions": [
+  "Strong CYP3A4 inhibitors (clarithromycin, ketoconazole, ritonavir): reduce dose to one sixth",
+  "CYP3A4 inducers (phenytoin, carbamazepine, rifampicin): levels fall sharply; may need up to 5 times the dose",
+  "QT-prolonging drugs: additive risk",
+  "Opioids, benzodiazepines, alcohol: sedation and respiratory depression",
+  "Antihypertensives: postural hypotension"
+ ],
+ "contra": [
+  "Hypersensitivity",
+  "Strong CYP3A4 inhibitors (UK SmPC)"
+ ],
+ "cautions": [
+  "Congenital long QT or other QT-prolonging drugs",
+  "Older people: falls, confusion and stroke risk in dementia",
+  "Diabetes: check glucose",
+  "Do not continue ICU-started doses after discharge without a reason"
+ ],
+ "boxed": [
+  "Antipsychotics raise the risk of death in older people with dementia-related psychosis; not approved for that use",
+  "Antidepressant-indication warning: suicidal thoughts in children, adolescents and young adults"
+ ],
+ "admin": [
+  "Immediate-release tablets can be crushed and given by tube",
+  "Do not crush extended-release tablets",
+  "Give most of the dose at night to use the sedation"
+ ],
+ "monitor": [
+  "QTc when combined with other QT drugs",
+  "Blood pressure lying and standing",
+  "Glucose, lipids and weight with longer use",
+  "Daily review of need in ICU"
+ ],
+ "refs": [
+  "icu_seroquel",
+  "icu_devlin2010",
+  "op_padis",
+  "pi"
+ ],
+ "check": [
+  "Low starting doses for Parkinson's or Lewy body psychosis are general practice, not a label dose",
+  "Contraindication with strong CYP3A4 inhibitors is UK SmPC wording; the US label reduces the dose instead"
+ ]
+}

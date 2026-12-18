@@ -1,0 +1,106 @@
+{
+ "summary": "Anticholinesterase used to reverse non-depolarising block once recovery has started, always with glycopyrronium or atropine. It is also used parenterally in myasthenia gravis when oral pyridostigmine cannot be given.",
+ "adult": [
+  {
+   "for": "Reversal of non-depolarising neuromuscular block",
+   "routes": [
+    {
+     "route": "IV over at least 1 minute",
+     "lines": [
+      "0.03 to 0.07 mg/kg, maximum 0.07 mg/kg or 5 mg, whichever is less",
+      "Use 0.03 mg/kg for shorter-acting blockers or when the second twitch is present; 0.07 mg/kg for weaker recovery",
+      "Give only once the first twitch is at least 10% of baseline",
+      "UK label: 2.5 mg, maximum 5 mg per dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Myasthenia gravis (no enteral route)",
+   "routes": [
+    {
+     "route": "SC or IM",
+     "lines": [
+      "1 to 2.5 mg repeated through the day; usual total 5 to 20 mg daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Reversal of non-depolarising neuromuscular block",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.03 to 0.07 mg/kg, maximum 0.07 mg/kg or 5 mg",
+      "Give the anticholinergic first and see its effect in infants and neonates"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change, but half-life is longer in kidney failure",
+  "Watch that the neuromuscular block does not outlast the reversal"
+ ],
+ "hepatic": [
+  "No dose change; block from liver-cleared relaxants may outlast reversal"
+ ],
+ "pregnancy": [
+  "No drug-related risk identified; data come mostly from caesarean and labour"
+ ],
+ "lactation": [
+  "Not enough data; weigh benefit"
+ ],
+ "moa": "Inhibits acetylcholinesterase, so more acetylcholine reaches the end plate to compete with the relaxant. Muscarinic effects (bradycardia, secretions, gut activity) need an anticholinergic.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: bradycardia",
+   "Gastrointestinal: nausea, vomiting, abdominal cramps, increased bowel activity",
+   "Secretions: salivation, sweating"
+  ],
+  "serious": [
+   "Cardiac: heart block and asystole, especially without an anticholinergic",
+   "Respiratory: bronchospasm and excess secretions",
+   "Neuromuscular: weakness when given with little block left; cholinergic crisis in overdose",
+   "Immune: hypersensitivity"
+  ]
+ },
+ "interactions": [
+  "Suxamethonium: does not reverse it and prolongs phase I block",
+  "Glycopyrronium or atropine: give before or with neostigmine",
+  "Aminoglycosides and other drugs with neuromuscular blocking effect: weaker reversal"
+ ],
+ "contra": [
+  "Hypersensitivity to neostigmine",
+  "Peritonitis or mechanical obstruction of the bowel or urinary tract"
+ ],
+ "cautions": [
+  "Asthma, bradycardia, recent coronary event, arrhythmia",
+  "Epilepsy and parkinsonism",
+  "Deep block with no twitches: will not reverse; use sugammadex for rocuronium or vecuronium",
+  "In myasthenia, distinguish cholinergic from myasthenic crisis"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV slowly over at least 1 minute",
+  "Give glycopyrronium 0.2 mg per 1 mg neostigmine, at the same time or just before; give the anticholinergic first if bradycardic",
+  "Check the ampoule strength: concentrations differ between products"
+ ],
+ "monitor": [
+  "Heart rate and ECG",
+  "Train-of-four ratio of 0.9 or more before extubation",
+  "Breathing in recovery"
+ ],
+ "refs": [
+  "nmb_neo_us",
+  "nmb_neo_uk",
+  "nmb_glyco"
+ ],
+ "check": [
+  "The 0.9 train-of-four ratio target is consensus practice, not stated on this label"
+ ]
+}

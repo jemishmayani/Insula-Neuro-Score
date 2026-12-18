@@ -1,0 +1,97 @@
+{
+ "summary": "Oral alkylating chemotherapy that crosses the blood-brain barrier. It is the standard drug given with radiotherapy and then as maintenance for glioblastoma (the Stupp protocol).",
+ "adult": [
+  {
+   "for": "Newly diagnosed glioblastoma, with radiotherapy",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "75 mg/m2 once daily for 42 days (up to 49) during radiotherapy 60 Gy in 30 fractions",
+      "Give Pneumocystis prophylaxis during this phase"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Glioblastoma, maintenance after a 4-week break",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Cycle 1: 150 mg/m2 once daily on days 1 to 5 of a 28-day cycle",
+      "Cycles 2 to 6: 200 mg/m2 if the blood count allowed it",
+      "Start each cycle only with ANC at least 1.5 x 10^9/L and platelets at least 100 x 10^9/L"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Refractory anaplastic astrocytoma",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "150 mg/m2 once daily on days 1 to 5 of a 28-day cycle, adjusted by blood counts"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not licensed for children in the US; paediatric neuro-oncology protocols set the dose.",
+ "renal": [
+  "No dose change for creatinine clearance above 36 mL/min; not studied in severe impairment or dialysis"
+ ],
+ "hepatic": [
+  "No change in mild to moderate impairment; use with caution in severe impairment"
+ ],
+ "pregnancy": [
+  "Can harm the fetus: avoid, and use effective contraception during treatment and for months afterwards (women and men)"
+ ],
+ "lactation": [
+  "Stop breastfeeding during treatment and for at least a week after the last dose"
+ ],
+ "moa": "Breaks down without enzymes into MTIC, which methylates guanine in DNA. Unrepaired O6-methylguanine triggers cell death, so tumours that cannot repair it (MGMT promoter methylated) respond better.",
+ "adverse": {
+  "common": [
+   "Gut: nausea, vomiting, constipation",
+   "General: fatigue, headache, alopecia",
+   "Blood: lymphopenia"
+  ],
+  "serious": [
+   "Thrombocytopenia and neutropenia",
+   "Pneumocystis pneumonia",
+   "Hepatotoxicity",
+   "Myelodysplasia and secondary leukaemia"
+  ]
+ },
+ "interactions": [
+  "Valproate slightly reduces clearance",
+  "Other marrow-suppressing drugs add to toxicity",
+  "Avoid live vaccines"
+ ],
+ "contra": [
+  "Hypersensitivity to temozolomide or dacarbazine"
+ ],
+ "cautions": [
+  "Older patients and women have more marrow toxicity",
+  "Long steroid courses raise the infection risk"
+ ],
+ "boxed": [],
+ "admin": [
+  "Take on an empty stomach at the same time each day, often at bedtime",
+  "Give an antiemetic before each dose",
+  "Swallow capsules whole; do not open or chew them"
+ ],
+ "monitor": [
+  "Blood count weekly during the concurrent phase and before each cycle",
+  "Liver function before and during treatment"
+ ],
+ "refs": [
+  "r4_temodar",
+  "p4_stupp2005",
+  "p4_perry2017",
+  "d11_lactmed"
+ ]
+}

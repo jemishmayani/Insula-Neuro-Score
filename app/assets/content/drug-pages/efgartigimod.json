@@ -1,0 +1,96 @@
+{
+ "summary": "Neonatal Fc receptor blocker that lowers IgG, including pathogenic autoantibodies. Licensed for AChR antibody positive generalised myasthenia gravis and, as a subcutaneous product, for CIDP.",
+ "adult": [
+  {
+   "for": "Generalised myasthenia gravis (AChR antibody positive)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "10 mg/kg over 1 hour once weekly for 4 weeks (one cycle); 1200 mg per infusion if 120 kg or more",
+      "Further cycles by clinical response; earliest 7 weeks after the first dose of the last cycle"
+     ]
+    },
+    {
+     "route": "Subcutaneous (1000 mg syringe)",
+     "lines": [
+      "1000 mg once weekly for 4 weeks per cycle",
+      "First cycle and first dose of the second cycle under supervision"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "CIDP",
+   "routes": [
+    {
+     "route": "Subcutaneous",
+     "lines": [
+      "1000 mg once weekly; may move to every other week if stable",
+      "Assess response at 3 to 6 months"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children have not been established.",
+ "renal": [
+  "No change in mild impairment; very limited data in moderate or severe impairment"
+ ],
+ "hepatic": [
+  "No data"
+ ],
+ "pregnancy": [
+  "No human data; use only if benefit outweighs risk",
+  "Expect lower passive antibody protection in the newborn after third-trimester exposure"
+ ],
+ "lactation": [
+  "No human data; use only if benefit outweighs risk"
+ ],
+ "moa": "A modified IgG1 Fc fragment that binds the neonatal Fc receptor and stops it recycling IgG. IgG, including autoantibodies, is then degraded faster; levels fall by about 60 to 70%.",
+ "adverse": {
+  "common": [
+   "Injection site reactions (subcutaneous)",
+   "Infections: upper respiratory, urinary, bronchitis",
+   "Headache, nausea, myalgia"
+  ],
+  "serious": [
+   "Hypersensitivity, including anaphylaxis",
+   "Serious infection"
+  ]
+ },
+ "interactions": [
+  "IVIg and IgG monoclonal antibodies: their levels fall; start them at least 2 weeks after the last dose",
+  "Plasma exchange and immunoadsorption: remove efgartigimod",
+  "Live vaccines: not recommended; give at least 4 weeks before or 2 weeks after treatment"
+ ],
+ "contra": [
+  "Hypersensitivity to efgartigimod or excipients"
+ ],
+ "cautions": [
+  "Active serious infection: consider delaying",
+  "Myasthenic crisis (MGFA class V): not studied",
+  "Reducing other myasthenia treatments: monitor closely"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV: dilute in saline and infuse over 1 hour through a 0.2 micron filter",
+  "Subcutaneous: inject over 20 to 30 seconds into the abdomen; never IV",
+  "Observe for 30 to 60 minutes after early doses",
+  "Check current availability and approval in India"
+ ],
+ "monitor": [
+  "Signs of infection",
+  "Hypersensitivity during and after dosing",
+  "Myasthenia or INCAT scores to time further cycles"
+ ],
+ "refs": [
+  "r3n_vyvgart",
+  "d07_vyvgart_sc",
+  "pi"
+ ],
+ "check": [
+  "The in-line filter detail and the size of IgG reduction are from general product information, not confirmed in the cited SmPC text"
+ ]
+}

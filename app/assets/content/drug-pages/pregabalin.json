@@ -1,0 +1,136 @@
+{
+ "summary": "Gabapentinoid used first line for neuropathic pain (diabetic neuropathy, post-herpetic neuralgia, spinal cord injury pain) and as add-on treatment for focal seizures. Dose by kidney function.",
+ "adult": [
+  {
+   "for": "Diabetic peripheral neuropathy",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "50 mg three times daily, or 75 mg twice daily",
+      "Raise to 300 mg/day within 1 week; US maximum 300 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Post-herpetic neuralgia or other peripheral neuropathic pain",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "150 mg/day in 2 or 3 doses, raised to 300 mg/day within 1 week",
+      "Up to 600 mg/day after 2 to 4 more weeks if needed and tolerated"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Neuropathic pain after spinal cord injury",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "75 mg twice daily, raised to 150 mg twice daily within 1 week",
+      "Up to 300 mg twice daily if needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Focal seizures (add-on)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "150 mg/day in 2 or 3 doses",
+      "Increase weekly to a maximum of 600 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Focal seizures, add-on (1 month and older, US label)",
+   "routes": [
+    {
+     "route": "Oral solution or capsules",
+     "lines": [
+      "30 kg or more: start 2.5 mg/kg/day, maximum 10 mg/kg/day (not over 600 mg/day), in 2 or 3 doses",
+      "Under 30 kg: start 3.5 mg/kg/day, maximum 14 mg/kg/day, in 3 doses (2 or 3 from age 4)",
+      "Increase about weekly"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not licensed for pain in children.",
+ "renal": [
+  "CrCl 30 to 60 mL/min: 75 to 300 mg/day in 2 or 3 doses",
+  "CrCl 15 to 30: 25 to 150 mg/day in 1 or 2 doses",
+  "CrCl under 15: 25 to 75 mg once daily",
+  "Haemodialysis: add a single supplementary dose after each 4-hour session"
+ ],
+ "hepatic": [
+  "No dose change; not metabolised by the liver"
+ ],
+ "pregnancy": [
+  "A Nordic study of over 2,700 first-trimester exposures found slightly more major malformations (MHRA 2022)",
+  "Avoid unless clearly needed; use effective contraception and the lowest effective dose"
+ ],
+ "lactation": [
+  "Passes into breast milk; breastfeeding is not recommended in the label"
+ ],
+ "moa": "Binds the alpha-2-delta subunit of presynaptic voltage-gated calcium channels and reduces release of glutamate, substance P and noradrenaline from overactive neurones. It does not act on GABA receptors.",
+ "adverse": {
+  "common": [
+   "Nervous system: dizziness, somnolence, ataxia, blurred vision, poor concentration",
+   "Fluid and weight: peripheral oedema, weight gain",
+   "Mood: euphoria, irritability",
+   "Gut: dry mouth, constipation"
+  ],
+  "serious": [
+   "Respiratory depression, especially with opioids, in older people or with lung disease",
+   "Angioedema and hypersensitivity",
+   "Misuse, dependence and withdrawal on abrupt stopping",
+   "Suicidal thoughts (antiseizure medicine class warning)",
+   "Heart failure worsening from oedema"
+  ]
+ },
+ "interactions": [
+  "Opioids, benzodiazepines, alcohol and other CNS depressants: sedation and respiratory depression, sometimes fatal",
+  "ACE inhibitors: possible additive angioedema risk",
+  "Pioglitazone: more oedema and weight gain",
+  "Pharmacokinetic interactions are minimal"
+ ],
+ "contra": [
+  "Hypersensitivity to pregabalin, including past angioedema"
+ ],
+ "cautions": [
+  "History of substance misuse",
+  "Older people: falls from dizziness and sedation",
+  "Heart failure (NYHA III or IV)",
+  "Do not stop abruptly; taper over at least 1 week"
+ ],
+ "boxed": [],
+ "admin": [
+  "Take with or without food",
+  "Check total daily dose when given in Indian fixed-dose combinations (for example with methylcobalamin or nortriptyline)",
+  "Taper over at least 1 week when stopping"
+ ],
+ "monitor": [
+  "Creatinine clearance before starting and when kidney function changes",
+  "Sedation and breathing with opioids",
+  "Mood, misuse and weight"
+ ],
+ "refs": [
+  "opd_lyrica",
+  "opd_nice_np",
+  "d09_mhra_pregabalin",
+  "opd_nice_ng59"
+ ],
+ "check": [
+  "The 600 mg/day ceiling for peripheral neuropathic pain other than diabetic neuropathy follows the UK and EU label; the US caps diabetic neuropathy at 300 mg/day"
+ ]
+}

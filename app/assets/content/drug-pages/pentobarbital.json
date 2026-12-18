@@ -1,0 +1,138 @@
+{
+ "summary": "Barbiturate given by infusion to induce burst suppression in refractory status epilepticus and refractory raised ICP. Effective but causes marked hypotension and very prolonged sedation; often unavailable in India, where thiopental is used.",
+ "adult": [
+  {
+   "for": "Refractory and super-refractory status epilepticus",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Load 5 to 15 mg/kg at no more than 50 mg/min; extra 5 to 10 mg/kg if needed",
+      "Then 0.5 to 5 mg/kg/h titrated to burst suppression on EEG"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Refractory raised ICP (barbiturate coma)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "10 mg/kg over 30 minutes, then 5 mg/kg/h for 3 hours",
+      "Then 1 mg/kg/h, titrated to burst suppression or ICP",
+      "Only with haemodynamic stability; prophylactic use is not recommended (BTF)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Sedation (label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "100 mg in a 70 kg adult, then small increments; total 200 to 500 mg"
+     ]
+    },
+    {
+     "route": "IM",
+     "lines": [
+      "150 to 200 mg as a single deep injection"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Sedation (label)",
+   "routes": [
+    {
+     "route": "IM",
+     "lines": [
+      "2 to 6 mg/kg once, maximum 100 mg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Refractory status epilepticus or raised ICP",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Specialist use; mg/kg dosing similar to adults, titrated to EEG burst suppression"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Reduce dose in kidney impairment (label)"
+ ],
+ "hepatic": [
+  "Reduce dose and start low in liver disease",
+  "Do not give with signs of impending hepatic coma"
+ ],
+ "pregnancy": [
+  "Barbiturates can harm the fetus and cause neonatal withdrawal and respiratory depression",
+  "Use only for life-threatening indications"
+ ],
+ "lactation": [
+  "Small amounts pass into milk; use caution"
+ ],
+ "moa": "Prolongs GABA-A channel opening and at high doses opens the channel directly. Produces dose-related suppression of EEG activity and cerebral metabolic rate, lowering cerebral blood flow and ICP.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: hypotension needing vasopressors",
+   "Gastrointestinal: ileus and feed intolerance",
+   "Hypothermia"
+  ],
+  "serious": [
+   "Cardiovascular collapse and myocardial depression",
+   "Immunosuppression and pneumonia",
+   "Very prolonged coma after stopping, delaying brain-death testing and prognosis",
+   "Tissue necrosis or gangrene after extravasation or intra-arterial injection",
+   "Hepatic dysfunction and hypokalaemia"
+  ]
+ },
+ "interactions": [
+  "Potent enzyme inducer: lowers warfarin, corticosteroids, doxycycline, hormonal contraceptives and many antiseizure drugs",
+  "Valproate: slows barbiturate metabolism",
+  "Phenytoin: unpredictable changes in levels",
+  "Other CNS depressants and alcohol: additive",
+  "MAOIs: prolonged barbiturate effect"
+ ],
+ "contra": [
+  "Porphyria, current or past",
+  "Barbiturate hypersensitivity"
+ ],
+ "cautions": [
+  "Needs intubation, ventilation, arterial line and vasopressor support",
+  "Shock or uncorrected hypovolaemia"
+ ],
+ "boxed": [],
+ "admin": [
+  "Highly alkaline: give into a large or central vein",
+  "IV no faster than 50 mg/min",
+  "Stop at once if the patient reports limb pain during injection",
+  "Do not use if a precipitate is visible"
+ ],
+ "monitor": [
+  "Continuous EEG, aiming for burst suppression",
+  "Invasive blood pressure, CPP and ICP",
+  "Temperature, infection markers, bowel function",
+  "Serum levels where available"
+ ],
+ "refs": [
+  "d02_nembutal",
+  "ncs_se",
+  "btf4"
+ ],
+ "check": [
+  "Paediatric infusion dosing is specialist and was not confirmed in a primary paediatric source",
+  "Unavailability of pentobarbital in India: confirm with CDSCO listings"
+ ]
+}

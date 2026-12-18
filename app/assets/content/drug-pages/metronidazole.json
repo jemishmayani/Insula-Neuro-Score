@@ -1,0 +1,140 @@
+{
+ "summary": "Nitroimidazole for anaerobic infection. A standard partner drug for brain abscess, and used for surgical prophylaxis in contaminated procedures.",
+ "adult": [
+  {
+   "for": "Brain abscess and other anaerobic CNS infection",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Label: 15 mg/kg loading, then 7.5 mg/kg every 6 hours (about 500 mg), each over 1 hour",
+      "UK practice: 500 mg every 8 hours",
+      "Maximum 4 g a day; combine with ceftriaxone or cefotaxime",
+      "Switch to oral (same dose) when absorbing"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Surgical prophylaxis (contaminated surgery, with a cephalosporin)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "500 mg IV before incision (guideline); UK SmPC allows 1 to 1.5 g",
+      "No redose needed for most procedures"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Intra-abdominal infection and Clostridioides difficile (oral)",
+   "routes": [
+    {
+     "route": "IV or oral",
+     "lines": [
+      "500 mg every 8 hours IV or orally, usually 7 to 10 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Anaerobic infection including brain abscess",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "8 weeks to 12 years: 7.5 mg/kg every 8 hours; up to 40 mg/kg a day in severe infection",
+      "Under 8 weeks: 15 mg/kg once daily or 7.5 mg/kg every 12 hours",
+      "Under 4 months (US label): 15 mg/kg load, then 7.5 mg/kg every 6 to 12 hours by postmenstrual age"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Surgical prophylaxis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "15 mg/kg before incision (guideline); UK SmPC 20 to 30 mg/kg under 12 years",
+      "Newborns under 40 weeks gestation: 10 mg/kg single dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No routine reduction, including anuria",
+  "Haemodialysis: give the dose after the session"
+ ],
+ "hepatic": [
+  "Severe impairment or hepatic encephalopathy: reduce the dose and monitor levels if available",
+  "Cockayne syndrome: severe, sometimes fatal liver failure"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; no teratogenicity shown; use when clearly needed"
+ ],
+ "lactation": [
+  "Milk levels similar to plasma; the UK SmPC advises stopping breastfeeding or the drug"
+ ],
+ "moa": "Reduced inside anaerobic cells to reactive intermediates that break DNA. Kills anaerobic bacteria and protozoa; no activity against aerobes.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: metallic taste, nausea, anorexia",
+   "Urine: dark discolouration",
+   "Nervous system: headache, dizziness"
+  ],
+  "serious": [
+   "Encephalopathy, often cerebellar, with dentate nucleus signal change on MRI",
+   "Peripheral and optic neuropathy with long courses",
+   "Seizures and aseptic meningitis",
+   "Severe liver injury in Cockayne syndrome",
+   "Leucopenia on long courses"
+  ]
+ },
+ "interactions": [
+  "Alcohol: disulfiram-like reaction; avoid during and for 3 days after",
+  "Disulfiram: psychosis; do not use within 2 weeks",
+  "Warfarin: INR rises",
+  "Lithium: levels may rise",
+  "Phenytoin and phenobarbital: lower metronidazole levels; metronidazole may raise phenytoin",
+  "Busulfan: toxicity rises"
+ ],
+ "contra": [
+  "Disulfiram within the previous 2 weeks",
+  "Cockayne syndrome",
+  "Hypersensitivity to nitroimidazoles"
+ ],
+ "cautions": [
+  "Courses over 10 days, as in brain abscess: watch for ataxia, neuropathy and confusion",
+  "Active CNS disease or epilepsy",
+  "Severe liver disease"
+ ],
+ "boxed": [
+  "Carcinogenic in mice and rats: avoid unnecessary use and keep to recognised indications"
+ ],
+ "admin": [
+  "IV infusion of 500 mg/100 mL over 20 to 60 minutes (about 5 mL per minute)",
+  "No dilution needed; do not add other drugs",
+  "Oral bioavailability is near complete"
+ ],
+ "monitor": [
+  "Neurological symptoms (ataxia, dysarthria, numbness) on long courses",
+  "Blood count on long courses",
+  "Liver tests in liver disease",
+  "INR on warfarin"
+ ],
+ "refs": [
+  "ab_metronidazole_pi",
+  "d06_metro_smpc",
+  "bratzler",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Brain abscess duration and combination follow general teaching; no primary label covers it"
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "summary": "Catecholamine whose effect changes with dose: dopaminergic at low rates, beta-1 at moderate rates and alpha at high rates. It is now a second-line agent, used when noradrenaline is unavailable or for bradycardia with poor perfusion.",
+ "adult": [
+  {
+   "for": "Shock",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Start 2 to 5 micrograms/kg/minute; titrate in steps of 5 to 10 micrograms/kg/minute",
+      "Maximum 50 micrograms/kg/minute",
+      "SSC 2021: only if noradrenaline is unavailable, watching for arrhythmia"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Bradycardia with compromise after atropine fails",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "May be considered (AHA 2025); titrate to heart rate and perfusion"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Patients on MAO inhibitors",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Start at no more than one-tenth of the usual dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Shock",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Used from birth to adolescence at adult micrograms/kg/minute doses (label)",
+      "Never infuse through an umbilical artery catheter",
+      "Extravasation: phentolamine 0.1 to 0.2 mg/kg, maximum 10 mg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Low-dose dopamine does not protect the kidney; SSC 2021 recommends against it for that purpose",
+  "In hypovolaemia it can reduce renal perfusion despite normal pressure"
+ ],
+ "hepatic": [
+  "No label adjustment"
+ ],
+ "pregnancy": [
+  "No human data; do not withhold in life-threatening hypotension",
+  "With some oxytocics it can cause severe maternal hypertension"
+ ],
+ "lactation": [
+  "No data"
+ ],
+ "moa": "Below about 5 micrograms/kg/minute it stimulates dopamine receptors in renal and mesenteric vessels; at 5 to 10 it stimulates beta-1 receptors; above 10 alpha-1 vasoconstriction predominates. It also releases noradrenaline from nerve endings.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: palpitations, tachycardia, ectopic beats",
+   "Gastrointestinal: nausea, vomiting",
+   "Nervous system: headache, anxiety"
+  ],
+  "serious": [
+   "Cardiac: tachyarrhythmia and angina; more arrhythmia than noradrenaline in shock and spinal cord injury",
+   "Ischaemia: severe peripheral and visceral vasoconstriction",
+   "Local: necrosis after extravasation",
+   "Immune: allergic reactions in sulfite-sensitive patients"
+  ]
+ },
+ "interactions": [
+  "MAO inhibitors: greatly increased effect; reduce the dose",
+  "Tricyclic antidepressants: stronger cardiovascular effect",
+  "Halogenated anaesthetics: arrhythmia",
+  "Phenytoin: hypotension and bradycardia reported with IV phenytoin during dopamine infusion"
+ ],
+ "contra": [
+  "Phaeochromocytoma"
+ ],
+ "cautions": [
+  "Correct hypovolaemia, acidosis and hypoxia first",
+  "Peripheral vascular disease",
+  "Wean gradually; abrupt stop can cause hypotension"
+ ],
+ "boxed": [],
+ "admin": [
+  "Dilute the 40 mg/mL vial (for example 200 mg in 250 mL gives 800 micrograms/mL); use within 24 hours",
+  "Large vein and infusion pump, preferably in a monitored setting",
+  "Do not run with sodium bicarbonate or other alkaline solutions, blood or iron salts",
+  "Extravasation: infiltrate phentolamine 5 to 10 mg in 10 to 15 mL 0.9% sodium chloride"
+ ],
+ "monitor": [
+  "Continuous ECG and blood pressure",
+  "Skin of the extremities",
+  "Infusion site for free flow and extravasation",
+  "Urine output"
+ ],
+ "refs": [
+  "va_dopamine",
+  "va_ssc2021",
+  "va_aha_als2025",
+  "va_taman2025",
+  "va_kwon2024",
+  "ismp_high",
+  "ismp_lasa"
+ ],
+ "check": [
+  "The phenytoin interaction rests on general teaching, not the current dopamine label"
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "summary": "Benzimidazole anthelmintic used for viable parenchymal neurocysticercosis, given with corticosteroids, and for hydatid disease. Never start it before raised intracranial pressure is controlled.",
+ "adult": [
+  {
+   "for": "Neurocysticercosis, 1 or 2 viable parenchymal cysts",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "15 mg/kg a day in 2 doses with food, for 10 to 14 days; maximum 1200 mg a day (IDSA/ASTMH 2017)",
+      "US label: 400 mg twice daily (60 kg and over) for 8 to 30 days",
+      "Start corticosteroids before the first dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Neurocysticercosis, more than 2 viable cysts",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Albendazole 15 mg/kg a day plus praziquantel 50 mg/kg a day for 10 to 14 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Subarachnoid or ventricular neurocysticercosis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Specialist only: longer courses, often with neuroendoscopic removal or CSF diversion"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Cystic hydatid disease",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "400 mg twice daily (15 mg/kg a day if under 60 kg) for 28 days, then 14 days off; up to 3 cycles"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Neurocysticercosis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "15 mg/kg a day in 2 doses with food for 10 to 14 days; maximum 800 mg a day (label) or 1200 mg (IDSA)",
+      "Give with corticosteroids, as in adults"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Intestinal worms (deworming)",
+   "routes": [
+    {
+     "route": "Oral, single dose",
+     "lines": [
+      "1 to 2 years: 200 mg; 2 years and over: 400 mg (India's National Deworming Day)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change described"
+ ],
+ "hepatic": [
+  "Higher levels and more hepatotoxicity; check liver tests closely and stop if enzymes rise markedly"
+ ],
+ "pregnancy": [
+  "Avoid: teratogenic in animals",
+  "Do a pregnancy test before treatment and use effective contraception during and after it"
+ ],
+ "lactation": [
+  "Small amounts enter milk; single deworming doses are acceptable, and longer courses need specialist judgement"
+ ],
+ "moa": "Binds parasite beta-tubulin and blocks microtubule assembly, so glucose uptake fails and the parasite dies. Its active metabolite, albendazole sulfoxide, reaches the brain and cysts.",
+ "adverse": {
+  "common": [
+   "Neurological: headache and dizziness, often from cyst inflammation",
+   "Gut: abdominal pain, nausea",
+   "Liver: raised enzymes",
+   "Hair: reversible thinning with long courses"
+  ],
+  "serious": [
+   "Seizures, raised intracranial pressure or new deficit as cysts die",
+   "Bone marrow suppression (agranulocytosis, pancytopenia), including fatal cases",
+   "Hepatitis",
+   "Retinal damage when retinal cysts are present",
+   "Severe skin reactions (rare)"
+  ]
+ },
+ "interactions": [
+  "Dexamethasone: albendazole sulfoxide levels about 56% higher",
+  "Praziquantel: sulfoxide exposure about 50% higher",
+  "Cimetidine: higher levels in bile and cyst fluid",
+  "Carbamazepine, phenytoin and phenobarbital: may lower levels",
+  "Theophylline: check levels"
+ ],
+ "contra": [
+  "Hypersensitivity to benzimidazoles",
+  "Neurocysticercosis with untreated hydrocephalus or diffuse cerebral oedema (IDSA)"
+ ],
+ "cautions": [
+  "Liver disease",
+  "Low blood counts",
+  "Ocular cysticercosis: examine the fundi first; eye cysts need surgery"
+ ],
+ "boxed": [],
+ "admin": [
+  "Take with a fatty meal to improve absorption",
+  "Tablets may be crushed or chewed for children",
+  "Continue antiseizure medicine throughout"
+ ],
+ "monitor": [
+  "Fundoscopy before treatment",
+  "Full blood count and liver tests at the start and every 2 weeks on long courses",
+  "Neurological status and seizures during treatment",
+  "Repeat MRI at about 6 months to judge cyst resolution"
+ ],
+ "refs": [
+  "r3n_albenza",
+  "r3n_idsa_ncc",
+  "pi"
+ ],
+ "check": [
+  "Deworming doses follow India's National Deworming Day practice, not a cited source",
+  "Contraception duration after the last dose varies between label versions; check the current label",
+  "Repeat MRI at about 6 months is general teaching"
+ ]
+}

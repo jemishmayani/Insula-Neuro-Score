@@ -1,0 +1,91 @@
+{
+ "summary": "Fully human monoclonal antibody against the CGRP receptor, given as a monthly subcutaneous injection to prevent episodic and chronic migraine after oral preventives have failed.",
+ "adult": [
+  {
+   "for": "Migraine prevention (episodic or chronic)",
+   "routes": [
+    {
+     "route": "SC injection (prefilled pen or syringe)",
+     "lines": [
+      "70 mg once a month",
+      "Increase to 140 mg once a month if response to 70 mg is not enough",
+      "Judge benefit after about 3 months using a headache diary"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "When to start",
+   "routes": [
+    {
+     "route": "Guideline criteria",
+     "lines": [
+      "AHS 2021: after failure or intolerance of 8-week trials of at least 2 established oral preventives",
+      "SIGN 155: chronic migraine, after medication overuse is dealt with and at least 3 oral preventives have failed"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children have not been established; specialist use only.",
+ "renal": [
+  "No dose change in mild or moderate impairment",
+  "Not studied when eGFR is below 30 mL/min/1.73 m2"
+ ],
+ "hepatic": [
+  "No dose change expected; not formally studied"
+ ],
+ "pregnancy": [
+  "No adequate human data; monkey studies showed no harm",
+  "SIGN 155 advises avoiding CGRP antibodies in pregnancy and stopping them 6 months before trying to conceive"
+ ],
+ "lactation": [
+  "Unknown whether it enters breast milk; SIGN 155 advises avoiding while breastfeeding"
+ ],
+ "moa": "Binds the CGRP receptor and stops CGRP, released from trigeminal nerve endings, from activating it. This damps neurogenic vasodilation and pain signalling thought to drive migraine attacks.",
+ "adverse": {
+  "common": [
+   "Local: injection-site pain, redness or swelling",
+   "Gut: constipation, more often at 140 mg",
+   "Musculoskeletal: muscle cramps and spasms"
+  ],
+  "serious": [
+   "Constipation with serious complications, some needing surgery",
+   "New or worse hypertension, sometimes needing treatment",
+   "Hypersensitivity: rash, angioedema, anaphylaxis, sometimes days after injection",
+   "Raynaud's phenomenon, new or worse"
+  ]
+ },
+ "interactions": [
+  "Opioids, anticholinergics and other constipating drugs: higher risk of serious constipation",
+  "Drugs that raise blood pressure: watch for hypertension",
+  "No cytochrome P450 interactions expected"
+ ],
+ "contra": [
+  "Serious hypersensitivity to erenumab or an excipient"
+ ],
+ "cautions": [
+  "Existing severe constipation or a gut motility disorder",
+  "Uncontrolled hypertension or cardiovascular disease",
+  "Raynaud's phenomenon or other vasospastic disease"
+ ],
+ "boxed": [],
+ "admin": [
+  "Let the pen sit at room temperature for at least 30 minutes; do not warm or shake",
+  "Inject into abdomen, thigh or upper arm, avoiding tender, bruised or scarred skin",
+  "Can be kept at room temperature for up to 7 days",
+  "Missed dose: give as soon as possible, then monthly from that date"
+ ],
+ "monitor": [
+  "Blood pressure before starting and at follow-up",
+  "Bowel habit",
+  "Headache diary: monthly migraine days and acute medicine use"
+ ],
+ "refs": [
+  "mi_aimovig",
+  "mi_ahs2021",
+  "mi_sign155"
+ ],
+ "check": []
+}

@@ -1,0 +1,130 @@
+{
+ "summary": "5-HT3 receptor antagonist antiemetic used to prevent and treat postoperative nausea and vomiting, including after craniotomy and spine surgery, and for chemotherapy or radiotherapy-related nausea.",
+ "adult": [
+  {
+   "for": "Postoperative nausea and vomiting",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Prevention: 4 mg undiluted over at least 30 seconds, ideally 2 to 5 minutes, at induction or end of surgery",
+      "Treatment: 4 mg if no prophylaxis was given"
+     ]
+    },
+    {
+     "route": "Oral",
+     "lines": [
+      "16 mg 1 hour before induction"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Chemotherapy-induced nausea and vomiting",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.15 mg/kg over 15 minutes, 30 minutes before chemotherapy, then at 4 and 8 hours",
+      "Maximum 16 mg per dose"
+     ]
+    },
+    {
+     "route": "Oral",
+     "lines": [
+      "8 mg 30 minutes before, again 8 hours later, then 8 mg every 12 hours for 1 to 2 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Postoperative nausea and vomiting (1 month to 12 years)",
+   "routes": [
+    {
+     "route": "IV over at least 30 seconds",
+     "lines": [
+      "40 kg or less: 0.1 mg/kg",
+      "Over 40 kg: 4 mg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Chemotherapy-induced nausea and vomiting (6 months and older)",
+   "routes": [
+    {
+     "route": "IV infusion over 15 minutes",
+     "lines": [
+      "0.15 mg/kg, 30 minutes before chemotherapy, then at 4 and 8 hours",
+      "Maximum 16 mg per dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Single oral doses for gastroenteritis in children are off-label in many countries.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Severe impairment (Child-Pugh 10 or more): maximum 8 mg/day"
+ ],
+ "pregnancy": [
+  "First 12 weeks: small rise in oral clefts, about 3 extra per 10,000 births (MHRA 2020)",
+  "Hyperemesis: second line after licensed options; decide jointly with the patient"
+ ],
+ "lactation": [
+  "Low levels in milk; IV doses up to 4 mg/day are unlikely to matter"
+ ],
+ "moa": "Blocks 5-HT3 receptors on vagal afferents in the gut and in the chemoreceptor trigger zone, stopping the vomiting reflex triggered by serotonin release.",
+ "adverse": {
+  "common": [
+   "Nervous system: headache",
+   "Gut: constipation",
+   "Flushing or warmth"
+  ],
+  "serious": [
+   "QT prolongation and torsades de pointes, dose related",
+   "Serotonin syndrome with serotonergic drugs",
+   "Masking of ileus or gastric distension",
+   "Hypersensitivity, including anaphylaxis"
+  ]
+ },
+ "interactions": [
+  "Apomorphine: profound hypotension and loss of consciousness; contraindicated",
+  "QT-prolonging drugs (haloperidol, quetiapine, amiodarone, macrolides): additive QT risk",
+  "SSRIs, SNRIs, tramadol, fentanyl, methylene blue: serotonin syndrome",
+  "Tramadol: weaker analgesia"
+ ],
+ "contra": [
+  "Hypersensitivity",
+  "With apomorphine",
+  "Congenital long QT syndrome (avoid)"
+ ],
+ "cautions": [
+  "Correct low potassium and magnesium first",
+  "Older people: IV doses of 8 mg or less, infused over 15 minutes (UK)",
+  "Persistent vomiting after neurosurgery can signal raised ICP, hydrocephalus or bleeding: assess before treating"
+ ],
+ "boxed": [],
+ "admin": [
+  "Single IV dose no more than 16 mg",
+  "Orally disintegrating tablets dissolve on the tongue without water"
+ ],
+ "monitor": [
+  "ECG in patients with QT risk factors or on other QT drugs",
+  "Electrolytes",
+  "Bowel function"
+ ],
+ "refs": [
+  "opd_zofran_iv",
+  "opd_zofran_oral",
+  "d09_mhra_ondansetron",
+  "pi"
+ ],
+ "check": [
+  "UK limit of 8 mg per IV dose in over-65s or over-75s (chemotherapy dosing) recalled from the SmPC; confirm on emc"
+ ]
+}

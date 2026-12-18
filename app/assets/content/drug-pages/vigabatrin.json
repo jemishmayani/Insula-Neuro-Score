@@ -1,0 +1,117 @@
+{
+ "summary": "Irreversible GABA transaminase inhibitor, first-line for infantile spasms (especially with tuberous sclerosis) and a last-resort add-on for refractory focal seizures. It causes permanent visual field loss in about a third of patients.",
+ "adult": [
+  {
+   "for": "Refractory focal seizures (add-on)",
+   "routes": [
+    {
+     "route": "Oral (tablets or powder)",
+     "lines": [
+      "Start 1 g/day in 1 or 2 doses; increase by 500 mg each week",
+      "Usual 2 to 3 g/day; maximum 3 g/day",
+      "Stop if no clear benefit within 3 months"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Infantile spasms (1 month to 2 years)",
+   "routes": [
+    {
+     "route": "Oral (powder dissolved in water)",
+     "lines": [
+      "Start 50 mg/kg/day in 2 doses",
+      "Increase by 25 to 50 mg/kg/day every 3 days; maximum 150 mg/kg/day",
+      "Often combined with high-dose prednisolone, except in tuberous sclerosis"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Refractory focal seizures, 10 to 16 years (US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 500 mg/day; increase weekly by 500 mg to 2000 mg/day (25 to 60 kg); over 60 kg use adult doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "CrCl over 50 to 80 mL/min: reduce dose by 25%",
+  "CrCl over 30 to 50: reduce by 50%",
+  "CrCl over 10 to 30: reduce by 75%",
+  "No data for infants with kidney impairment"
+ ],
+ "hepatic": [
+  "No dose change; it is not metabolised by the liver",
+  "Falsely lowers ALT and AST results"
+ ],
+ "pregnancy": [
+  "Animal studies showed harm; human data are limited",
+  "Use only if the benefit clearly justifies the risk"
+ ],
+ "lactation": [
+  "Passes into milk; decide between stopping the drug or breastfeeding"
+ ],
+ "moa": "Irreversibly inhibits GABA transaminase, the enzyme that breaks down GABA, so brain GABA rises. Effect lasts days despite a short half-life because new enzyme must be made.",
+ "adverse": {
+  "common": [
+   "Neurological: sedation, fatigue, dizziness",
+   "Metabolic: weight gain",
+   "Psychiatric: irritability, agitation, depression",
+   "Peripheral oedema in adults"
+  ],
+  "serious": [
+   "Eye: permanent concentric visual field loss in about one third; rarely retinal damage reducing acuity",
+   "Brain: MRI signal changes and intramyelinic oedema in infants",
+   "Encephalopathy soon after starting",
+   "Psychosis; suicidal thoughts",
+   "Seizures: new or worse myoclonic seizures",
+   "Anaemia and peripheral neuropathy"
+  ]
+ },
+ "interactions": [
+  "Phenytoin levels fall by about 16 to 33% (usually not significant)",
+  "Clonazepam: more sedation",
+  "Other retinotoxic drugs: avoid"
+ ],
+ "contra": [
+  "Known hypersensitivity",
+  "Existing visual field defects (avoid)"
+ ],
+ "cautions": [
+  "Psychiatric history",
+  "Kidney impairment",
+  "Absence and myoclonic epilepsy: may worsen",
+  "Not to be started alone except for infantile spasms"
+ ],
+ "boxed": [
+  "Permanent vision loss, including tunnel vision; no dose is free of risk. Test vision at baseline and regularly; use only when benefit outweighs risk (US REMS programme)"
+ ],
+ "admin": [
+  "Oral once or twice daily, with or without food",
+  "Dissolve the powder in water just before giving",
+  "Withdraw gradually over 2 to 4 weeks"
+ ],
+ "monitor": [
+  "Visual field testing at baseline (within 4 weeks of starting), at least every 3 months, and 3 to 6 months after stopping",
+  "Visual acuity; electroretinography in infants where available",
+  "Mood and weight",
+  "Seizure response at 3 months"
+ ],
+ "refs": [
+  "d01_sabril_pi",
+  "r3n_sabril",
+  "r3n_nice_ng217",
+  "d01_lactmed"
+ ],
+ "check": [
+  "Visual field testing interval differs: US label at least every 3 months, UK label every 6 months"
+ ]
+}

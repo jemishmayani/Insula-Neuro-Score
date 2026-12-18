@@ -1,0 +1,84 @@
+{
+ "summary": "Short-acting IV glycoprotein IIb/IIIa platelet blocker. Licensed for acute coronary syndrome; used off-label as rescue for thrombus during neurointervention.",
+ "adult": [
+  {
+   "for": "Non-ST-elevation acute coronary syndrome (label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "25 mcg/kg over 5 minutes or less",
+      "Then 0.15 mcg/kg/min for up to 18 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Rescue during neurointervention (off-label)",
+   "routes": [
+    {
+     "route": "Intra-arterial or IV",
+     "lines": [
+      "Bolus and infusion doses vary between centres; follow the local protocol"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not established in children.",
+ "renal": [
+  "Creatinine clearance 60 mL/min or less: keep the bolus, halve the infusion to 0.075 mcg/kg/min",
+  "Removed by haemodialysis"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Limited human data; use only if needed"
+ ],
+ "lactation": [
+  "No data; avoid breastfeeding during infusion"
+ ],
+ "moa": "Blocks the platelet glycoprotein IIb/IIIa receptor so fibrinogen cannot link platelets, stopping aggregation whatever the trigger. The block reverses within hours of stopping.",
+ "adverse": {
+  "common": [
+   "Minor bleeding at access sites",
+   "Bradycardia, dizziness"
+  ],
+  "serious": [
+   "Major and intracranial bleeding",
+   "Acute profound thrombocytopenia"
+  ]
+ },
+ "interactions": [
+  "Heparin, antiplatelets, thrombolytics and anticoagulants: more bleeding"
+ ],
+ "contra": [
+  "Active bleeding or bleeding diathesis",
+  "Major surgery or severe trauma in the past month",
+  "Thrombocytopenia with previous glycoprotein IIb/IIIa exposure",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Recent stroke or intracranial haemorrhage",
+  "Severe uncontrolled hypertension"
+ ],
+ "boxed": [],
+ "admin": [
+  "Use the premixed bag; calculate by weight",
+  "Bolus from the infusion bag or vial, not by mixing"
+ ],
+ "monitor": [
+  "Platelet count within 6 hours and daily",
+  "Haemoglobin",
+  "ACT or aPTT with heparin"
+ ],
+ "refs": [
+  "r4_aggrastat",
+  "ismp_high"
+ ],
+ "check": [
+  "Neurointerventional use rests on case series and Asian trials; doses vary"
+ ]
+}

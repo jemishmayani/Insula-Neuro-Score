@@ -1,0 +1,135 @@
+{
+ "summary": "Typical antipsychotic used briefly for distressing agitation in delirium and for acute agitation or psychosis. Also used for tics, chorea and palliative nausea. Watch the QT interval and extrapyramidal effects.",
+ "adult": [
+  {
+   "for": "Distressing agitation in delirium, when non-drug measures fail",
+   "routes": [
+    {
+     "route": "IM (UK licence)",
+     "lines": [
+      "1 to 10 mg, repeat at 2 to 4 hour intervals if needed",
+      "Maximum 10 mg/day",
+      "Older adults: start 0.5 mg, maximum 5 mg/day"
+     ]
+    },
+    {
+     "route": "IV (off-label)",
+     "lines": [
+      "Only with ECG monitoring under a local protocol: higher risk of QT prolongation and torsades"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute agitation in schizophrenia (US label)",
+   "routes": [
+    {
+     "route": "IM",
+     "lines": [
+      "2 to 5 mg, repeated as often as hourly if needed",
+      "Maximum 20 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Psychosis, maintenance",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Moderate symptoms: 0.5 to 2 mg two or three times daily",
+      "Severe symptoms: 3 to 5 mg two or three times daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Psychosis, Tourette syndrome or severe behaviour disorders (3 to 12 years, 15 to 40 kg, US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 0.5 mg/day, increase by 0.5 mg every 5 to 7 days",
+      "Psychosis: 0.05 to 0.15 mg/kg/day in 2 or 3 doses",
+      "Tourette or behaviour disorders: 0.05 to 0.075 mg/kg/day",
+      "Little extra benefit above 6 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not for children under 3. Injection is not approved for children in the US.",
+ "renal": [
+  "No adjustment usually needed; start low in severe impairment"
+ ],
+ "hepatic": [
+  "Halve the starting dose and titrate slowly (UK SmPC)"
+ ],
+ "pregnancy": [
+  "Third-trimester exposure: neonatal extrapyramidal and withdrawal symptoms",
+  "Use only if benefit justifies risk"
+ ],
+ "lactation": [
+  "Passes into milk; US label advises against breastfeeding, UK asks for a risk-benefit decision"
+ ],
+ "moa": "Strong dopamine D2 antagonist in mesolimbic pathways, which calms agitation and psychosis. D2 block in the nigrostriatal pathway causes extrapyramidal effects and in the chemoreceptor trigger zone is antiemetic.",
+ "adverse": {
+  "common": [
+   "Extrapyramidal: akathisia, acute dystonia, parkinsonism",
+   "Nervous system: sedation",
+   "Cardiovascular: postural hypotension (less than with other antipsychotics)"
+  ],
+  "serious": [
+   "QT prolongation, torsades de pointes and sudden death",
+   "Neuroleptic malignant syndrome",
+   "Tardive dyskinesia with longer use",
+   "Lowered seizure threshold",
+   "Laryngeal dystonia"
+  ]
+ },
+ "interactions": [
+  "QT-prolonging drugs (ondansetron, amiodarone, macrolides, fluoroquinolones, quetiapine): additive risk",
+  "Levodopa and dopamine agonists: opposing effects",
+  "CYP3A4 or CYP2D6 inhibitors raise levels; carbamazepine, phenytoin, rifampicin lower them",
+  "Lithium: neurotoxicity reported",
+  "CNS depressants: additive sedation"
+ ],
+ "contra": [
+  "Parkinson's disease",
+  "Dementia with Lewy bodies",
+  "Coma or severe CNS depression",
+  "Known QT prolongation or congenital long QT",
+  "Recent myocardial infarction or uncompensated heart failure"
+ ],
+ "cautions": [
+  "Correct potassium and magnesium first",
+  "Rigidity and sedation can cloud the neurological examination after brain injury",
+  "PADIS 2018: do not use routinely to prevent or treat ICU delirium; look for the cause first",
+  "Stop once the agitation settles; do not continue to the ward without a reason"
+ ],
+ "boxed": [
+  "Antipsychotics raise the risk of death in older people with dementia-related psychosis; not approved for that use"
+ ],
+ "admin": [
+  "Lactate injection is for IM use in the label",
+  "Decanoate (depot) is IM only and never given IV",
+  "Have an anticholinergic ready for acute dystonia"
+ ],
+ "monitor": [
+  "ECG and QTc before and during repeated doses, especially IV",
+  "Potassium and magnesium",
+  "Extrapyramidal signs and temperature (NMS)"
+ ],
+ "refs": [
+  "icu_haloperidol_uk",
+  "icu_haloperidol_us",
+  "d09_haloperidol_tab",
+  "op_padis"
+ ],
+ "check": [
+  "UK hepatic advice (halve starting dose) recalled from the SmPC; confirm on the current emc text"
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "summary": "Carbapenem with broad Gram-negative, Gram-positive and anaerobic cover. Used for postneurosurgical meningitis and ventriculitis, ESBL infection and resistant Gram-negative sepsis; it sharply lowers valproate levels.",
+ "adult": [
+  {
+   "for": "Bacterial meningitis and ventriculitis (CNS dose)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g IV every 8 hours (6 g a day)",
+      "With vancomycin for empirical healthcare-associated ventriculitis",
+      "Usually infused over 30 minutes; extended infusion by local protocol"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Brain abscess after neurosurgery or with resistant organisms",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g IV every 8 hours, with vancomycin if MRSA is possible"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Other serious infection (intra-abdominal, pneumonia, sepsis)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 g every 8 hours",
+      "Complicated skin infection: 500 mg every 8 hours (1 g if Pseudomonas)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Meningitis or ventriculitis (3 months and older)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "40 mg/kg every 8 hours; maximum 2 g a dose",
+      "Over 50 kg: 2 g every 8 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Intra-abdominal infection",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "3 months and older: 20 mg/kg every 8 hours (maximum 1 g)",
+      "Neonates under 32 weeks gestation: 20 mg/kg every 12 hours if under 2 weeks old, every 8 hours after",
+      "Neonates 32 weeks or more: 20 mg/kg every 8 hours under 2 weeks old, 30 mg/kg every 8 hours after"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "CrCl 26 to 50 mL/min: full dose every 12 hours",
+  "CrCl 10 to 25 mL/min: half dose every 12 hours",
+  "CrCl under 10 mL/min: half dose every 24 hours",
+  "Dialysis data are limited; give the dose after haemodialysis"
+ ],
+ "hepatic": [
+  "No dose change needed"
+ ],
+ "pregnancy": [
+  "Human data insufficient; no malformations in animals; use when clearly needed"
+ ],
+ "lactation": [
+  "Passes into milk; weigh benefit; watch the infant for diarrhoea"
+ ],
+ "moa": "Cell-wall synthesis inhibitor stable to most ESBLs and AmpC enzymes. Covers Pseudomonas, Acinetobacter (variable), Enterobacterales and anaerobes; not MRSA, Enterococcus faecium or carbapenemase producers.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: diarrhoea, nausea",
+   "Skin: rash, itch",
+   "Laboratory: raised liver enzymes, thrombocytosis",
+   "Local: injection-site inflammation"
+  ],
+  "serious": [
+   "Seizures, mainly with CNS disease, meningitis or kidney impairment",
+   "Breakthrough seizures with valproate",
+   "Anaphylaxis and severe skin reactions",
+   "Clostridioides difficile infection"
+  ]
+ },
+ "interactions": [
+  "Valproate: levels fall rapidly and seizures may break through; avoid the combination and switch the antiseizure medicine",
+  "Probenecid: raises meropenem levels"
+ ],
+ "contra": [
+  "Anaphylaxis to carbapenems or severe reaction to other beta-lactams"
+ ],
+ "cautions": [
+  "Raising the valproate dose does not overcome the interaction",
+  "Reserve for resistant organisms to limit carbapenem resistance, a major problem in Indian ICUs",
+  "Kidney impairment and older age: adjust dose"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV infusion over 15 to 30 minutes, or 1 g doses as a 3 to 5 minute bolus",
+  "Infusions in saline are stable only about 1 hour at room temperature",
+  "Do not mix with other drugs"
+ ],
+ "monitor": [
+  "Kidney function for dosing",
+  "Seizure activity, especially with CNS disease",
+  "Valproate level and seizure control if exposure was unavoidable"
+ ],
+ "refs": [
+  "ab_idsa2017",
+  "tunkel",
+  "ab_nice_men",
+  "ab_meropenem_pi",
+  "ab_meropenem_smpc"
+ ],
+ "check": [
+  "Meropenem for post-neurosurgical brain abscess rests on general teaching"
+ ]
+}

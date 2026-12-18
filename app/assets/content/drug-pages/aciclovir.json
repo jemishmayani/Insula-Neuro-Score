@@ -1,0 +1,131 @@
+{
+ "summary": "Antiviral that must be started at once whenever herpes simplex encephalitis is suspected, before imaging or CSF results. Also treats VZV encephalitis and serious zoster.",
+ "adult": [
+  {
+   "for": "Herpes simplex encephalitis (suspected or proven)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "10 mg/kg every 8 hours, each over at least 1 hour",
+      "14 to 21 days (IDSA 2008); label gives 10 days",
+      "Dose on ideal body weight in obesity",
+      "Keep well hydrated"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Varicella-zoster encephalitis or disseminated zoster",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "10 to 15 mg/kg every 8 hours for 10 to 14 days (IDSA 2008)",
+      "Immunocompromised zoster (label): 10 mg/kg every 8 hours for 7 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Herpes simplex encephalitis (3 months to 12 years)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "20 mg/kg every 8 hours, each over 1 hour",
+      "Label 10 days; many guidelines give 14 to 21 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Neonatal herpes simplex",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Postmenstrual age 34 weeks or more: 20 mg/kg every 8 hours for 21 days",
+      "Under 34 weeks: 20 mg/kg every 12 hours for 21 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Varicella-zoster in immunocompromised children (under 12 years)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "20 mg/kg every 8 hours for 7 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "CrCl 25 to 50 mL/min: full dose every 12 hours",
+  "CrCl 10 to 25 mL/min: full dose every 24 hours",
+  "CrCl under 10 mL/min: half dose every 24 hours",
+  "Haemodialysis: give the dose after each session"
+ ],
+ "hepatic": [
+  "No dose change needed"
+ ],
+ "pregnancy": [
+  "Registry data show no rise in birth defects; give when indicated, as HSE is life-threatening"
+ ],
+ "lactation": [
+  "Passes into milk at low infant doses; generally compatible"
+ ],
+ "moa": "Phosphorylated by viral thymidine kinase, then by host enzymes, to aciclovir triphosphate. This blocks viral DNA polymerase and ends the DNA chain, so it acts mainly in infected cells.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea, vomiting",
+   "Skin: rash",
+   "Local: phlebitis",
+   "Laboratory: rising creatinine"
+  ],
+  "serious": [
+   "Acute kidney injury from crystals, more with bolus doses or dehydration",
+   "Neurotoxicity: confusion, tremor, hallucinations, seizures, more in kidney failure",
+   "Severe tissue injury from extravasation (alkaline, pH about 11)",
+   "Thrombotic microangiopathy in the immunocompromised"
+  ]
+ },
+ "interactions": [
+  "Nephrotoxic drugs (aminoglycosides, vancomycin, contrast, NSAIDs, ciclosporin): additive kidney injury",
+  "Probenecid and cimetidine: raise aciclovir levels",
+  "Mycophenolate: both levels rise in kidney impairment"
+ ],
+ "contra": [
+  "Hypersensitivity to aciclovir or valaciclovir"
+ ],
+ "cautions": [
+  "Obesity: use ideal body weight",
+  "Dehydration or kidney impairment",
+  "Drug neurotoxicity can mimic worsening encephalitis"
+ ],
+ "boxed": [],
+ "admin": [
+  "Dilute to 7 mg/mL or less and infuse over at least 1 hour",
+  "Never give as a bolus, IM or SC",
+  "Use each diluted dose within 24 hours; do not refrigerate (crystals)"
+ ],
+ "monitor": [
+  "Creatinine daily during IV treatment",
+  "Fluid balance and urine output",
+  "Mental state",
+  "Infusion site"
+ ],
+ "refs": [
+  "ab_idsa_enceph",
+  "ab_nice_men",
+  "ab_aciclovir_pi",
+  "ismp_lasa"
+ ],
+ "check": []
+}

@@ -1,0 +1,114 @@
+{
+ "summary": "Intermediate-acting benzylisoquinolinium neuromuscular blocker cleared by Hofmann elimination and ester hydrolysis, so its action does not depend on kidney or liver function. It releases histamine at larger or faster doses.",
+ "adult": [
+  {
+   "for": "Intubation",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "0.4 to 0.5 mg/kg",
+      "Cardiovascular disease or histamine-release risk: 0.3 to 0.4 mg/kg slowly or in divided doses over 1 minute",
+      "After suxamethonium: 0.3 to 0.4 mg/kg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance in theatre",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "0.08 to 0.1 mg/kg as the block recovers"
+     ]
+    },
+    {
+     "route": "IV infusion",
+     "lines": [
+      "9 to 10 micrograms/kg/minute initially, then 5 to 9 micrograms/kg/minute"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Intubation and maintenance",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "2 years and older: adult doses",
+      "1 month to 2 years: 0.3 to 0.4 mg/kg; top-ups may be needed more often",
+      "Not established under 1 month"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; duration does not depend on kidney function",
+  "Laudanosine accumulates more with long infusions in kidney failure"
+ ],
+ "hepatic": [
+  "No dose change; elimination does not rely on the liver",
+  "Laudanosine levels are higher in liver failure with long infusions"
+ ],
+ "pregnancy": [
+  "Use only if the benefit justifies the risk",
+  "At caesarean 0.3 mg/kg caused no harm to neonates; small amounts cross the placenta",
+  "Magnesium sulfate may make reversal harder"
+ ],
+ "lactation": [
+  "Unknown whether it enters milk; use with caution"
+ ],
+ "moa": "Competitive nicotinic antagonist at the motor end plate. It breaks down spontaneously at body pH and temperature (Hofmann elimination) and by ester hydrolysis, producing laudanosine.",
+ "adverse": {
+  "common": [
+   "Histamine release: flushing, mild hypotension and tachycardia",
+   "Skin: erythema or wheals along the vein"
+  ],
+  "serious": [
+   "Respiratory: bronchospasm",
+   "Immune: anaphylaxis",
+   "Residual paralysis",
+   "Long ICU use: residual weakness (class effect)"
+  ]
+ },
+ "interactions": [
+  "Aminoglycosides, polymyxins, lithium, magnesium, procainamide and quinidine: enhanced block",
+  "Volatile anaesthetics: enhanced block",
+  "Chronic phenytoin or carbamazepine: may raise dose needs; monitor with a nerve stimulator"
+ ],
+ "contra": [
+  "Hypersensitivity to atracurium",
+  "Benzyl alcohol hypersensitivity (multiple-dose vials)"
+ ],
+ "cautions": [
+  "Asthma or history of histamine-related reactions: give slowly",
+  "Myasthenia gravis: profound effect; use small doses",
+  "Burns: resistance",
+  "Hypothermia or acidosis slows Hofmann elimination"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV only; never IM; give after loss of consciousness",
+  "Dilute infusions in 0.9% sodium chloride or 5% glucose, not Hartmann's; use within 24 hours",
+  "Do not mix with alkaline drugs such as thiopental",
+  "Store at 2 to 8 C; once at room temperature, use within 14 days",
+  "Multiple-dose vials contain benzyl alcohol: avoid in neonates"
+ ],
+ "monitor": [
+  "Train-of-four",
+  "Blood pressure and heart rate after the bolus",
+  "Depth of sedation"
+ ],
+ "refs": [
+  "nmb_atr",
+  "nmb_cis",
+  "nmb_sccm",
+  "ismp_high"
+ ]
+}

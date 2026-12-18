@@ -1,0 +1,106 @@
+{
+ "summary": "Partial mu-opioid agonist with a ceiling on respiratory depression. Used as a 7-day patch for chronic pain and sublingually for opioid use disorder. Its strong receptor binding blunts other opioids and naloxone.",
+ "adult": [
+  {
+   "for": "Chronic pain, 7-day transdermal patch",
+   "routes": [
+    {
+     "route": "Transdermal",
+     "lines": [
+      "Opioid-naive: 5 micrograms/hour, worn for 7 days",
+      "From under 30 mg oral morphine daily: 5 micrograms/hour; from 30 to 80 mg: taper, then 10 micrograms/hour (US)",
+      "Adjust no sooner than every 3 days",
+      "Maximum 20 micrograms/hour (US, QTc); 40 micrograms/hour as two patches (UK)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Opioid use disorder",
+   "routes": [
+    {
+     "route": "Sublingual",
+     "lines": [
+      "Specialist initiation once withdrawal has begun, then titrate to a daily maintenance dose",
+      "In India, offered through government opioid substitution therapy centres"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Patches are not recommended under 18 years.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Mild to moderate impairment: no change; monitor",
+  "Severe impairment: use with caution, if at all",
+  "CYP3A4 metabolism; can raise liver enzymes"
+ ],
+ "pregnancy": [
+  "Prolonged use causes neonatal withdrawal, often milder than with methadone",
+  "Sublingual buprenorphine is a standard choice for opioid use disorder in pregnancy"
+ ],
+ "lactation": [
+  "Passes into milk in small amounts with poor oral absorption",
+  "UK patch SmPC advises against breastfeeding; in opioid use disorder breastfeeding is usually encouraged"
+ ],
+ "moa": "High-affinity partial mu agonist and kappa antagonist with slow dissociation from the receptor. Gives analgesia with a ceiling on respiratory depression and blocks full agonists.",
+ "adverse": {
+  "common": [
+   "Skin: patch-site itch and redness",
+   "Gastrointestinal: nausea, constipation",
+   "Neurological: dizziness, somnolence, headache"
+  ],
+  "serious": [
+   "Respiratory depression, mainly with benzodiazepines, alcohol or in the opioid-naive",
+   "QTc prolongation above 20 micrograms/hour (US)",
+   "Precipitated withdrawal if started in patients on full agonists",
+   "Hepatitis (rare)"
+  ]
+ },
+ "interactions": [
+  "CYP3A4 inhibitors raise and inducers lower levels",
+  "Benzodiazepines, gabapentinoids and alcohol: respiratory depression and death",
+  "Full agonists: competition at the receptor; extra opioid may work less well",
+  "QT-prolonging drugs: additive risk",
+  "Naloxone: larger, repeated doses may be needed"
+ ],
+ "contra": [
+  "Significant respiratory depression",
+  "Paralytic ileus or GI obstruction",
+  "Acute or severe asthma unmonitored",
+  "UK patch: opioid dependence treatment, myasthenia gravis, delirium tremens, MAOIs within 2 weeks",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Fever or external heat increase absorption from the patch",
+  "Head injury and raised ICP",
+  "Long QT"
+ ],
+ "boxed": [
+  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
+  "US class warning: accidental exposure, neonatal withdrawal and risk with benzodiazepines"
+ ],
+ "admin": [
+  "Apply to clean, hairless skin on the upper arm, upper chest, upper back or side of chest",
+  "Rotate sites; do not reuse a site for 3 to 4 weeks",
+  "Avoid heat pads and hot baths over the patch",
+  "Fold used patches sticky side in before disposal"
+ ],
+ "monitor": [
+  "Pain, sedation and breathing after starting or increasing",
+  "Patch site",
+  "ECG if at risk of QT prolongation"
+ ],
+ "refs": [
+  "pn_butrans_us",
+  "pn_butrans_uk",
+  "pn_cdc2022"
+ ],
+ "check": [
+  "Sublingual dosing for opioid use disorder is not covered by the cited patch labels",
+  "Indian opioid substitution therapy programme details: confirm with NACO or MoHFW"
+ ]
+}

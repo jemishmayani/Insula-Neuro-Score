@@ -1,0 +1,89 @@
+{
+ "summary": "Calcium-entry blocker with antihistamine action, widely used in India for migraine prophylaxis. Not licensed in the UK or US; can cause weight gain, depression and parkinsonism.",
+ "adult": [
+  {
+   "for": "Migraine prophylaxis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "18 to 64 years: 10 mg once daily at night",
+      "65 years and over: 5 mg once daily at night",
+      "Stop if no clear benefit after 2 months"
+     ]
+    },
+    {
+     "route": "Maintenance",
+     "lines": [
+      "Same daily dose with two drug-free days each week",
+      "Interrupt after 6 months; restart only if migraine returns"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not licensed for children in the cited Irish and Canadian labels. Specialists in India sometimes use 5 mg at night for paediatric migraine.",
+ "renal": [
+  "Under 1% excreted unchanged in urine; no dose change expected"
+ ],
+ "hepatic": [
+  "Hepatic metabolism (CYP2D6); use with caution and consider a lower dose"
+ ],
+ "pregnancy": [
+  "No adequate human data; avoid unless clearly needed"
+ ],
+ "lactation": [
+  "Passes into animal milk; avoid breastfeeding"
+ ],
+ "moa": "Blocks calcium entry into cells, protecting against cellular calcium overload, and has antihistamine and weak dopamine-blocking action, which explains the sedation and extrapyramidal effects.",
+ "adverse": {
+  "common": [
+   "Metabolic: weight gain and increased appetite",
+   "Nervous system: drowsiness, fatigue",
+   "Gut: nausea, heartburn",
+   "Sleep: insomnia"
+  ],
+  "serious": [
+   "Depression, especially in women with a history of depression",
+   "Extrapyramidal symptoms and parkinsonism, mainly in older people",
+   "Galactorrhoea (rare)"
+  ]
+ },
+ "interactions": [
+  "Alcohol, hypnotics and sedatives: additive drowsiness",
+  "Antipsychotics and metoclopramide: additive extrapyramidal effects",
+  "Enzyme inducers (carbamazepine, phenytoin): lower flunarizine levels"
+ ],
+ "contra": [
+  "Current depression or history of recurrent depression",
+  "Pre-existing parkinsonism or other extrapyramidal disorder",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Older adults: start at 5 mg and watch for parkinsonism",
+  "Long half-life with repeated dosing: do not exceed the recommended dose",
+  "Driving: sedation"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give at night to use the sedation",
+  "India: 5 and 10 mg tablets widely available"
+ ],
+ "monitor": [
+  "Mood at each review",
+  "Tremor, rigidity and slowness, especially over 65",
+  "Weight",
+  "Response at 2 months and need to continue at 6 months"
+ ],
+ "refs": [
+  "mi_flunarizine_ie",
+  "mi_flunarizine_ca",
+  "mi_nice_esuom33",
+  "mi_sign155"
+ ],
+ "check": [
+  "Pregnancy, lactation and hepatic advice summarised from general label teaching; confirm in the Irish SmPC",
+  "Paediatric 5 mg dose reflects Indian practice, not a label"
+ ]
+}

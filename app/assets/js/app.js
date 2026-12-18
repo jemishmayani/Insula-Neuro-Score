@@ -678,6 +678,13 @@
       var m = data.drugById[r.id]; if (!m) return notFound("This medicine is not in the reference.");
       if (CATALOG) { var nm = {}; CATALOG.scores.forEach(function (x) { nm[x.id] = x.abbreviation; }); D.setNames("score", nm); }
       if (window.Consent && window.Consent.data()) { var cn = {}; window.Consent.data().procedures.forEach(function (x) { cn[x.id] = x.name; }); D.setNames("consent", cn); }
+      if (!D.page(m.id)) {
+        var dat = location.hash;
+        D.loadPage(m.id, loadJSON).then(function () { if (location.hash === dat) drugsScreen(parse()); }).catch(function (e) {
+          if (location.hash !== dat) return;
+          paint(frame({ title: "Drug monographs", tab: "guide", back: true, body: UI.ErrorState({ title: "This drug page could not be loaded", message: e.message, action: UI.PrimaryButton({ label: "Try again", icon: "reset", href: dat }) }) }), { title: m.name });
+        });
+      }
       return paint(frame({ title: "Drug monographs", tab: "guide", back: true, body: D.drugBody(m) }), { title: m.name });
     }
     notFound("This page does not exist.");
@@ -703,6 +710,9 @@
     if (!r.kind) return paint(frame({ title: "Exam & viva", tab: "guide", back: true, body: E.rootBody(), wide: true, search: "exam-search" }), { title: "Exam & viva" });
     if (r.kind === "s") {
       var sp = data.specById[r.id]; if (!sp) return notFound("This specialty is not in Exam & viva.");
+      examNames(E);
+      // the ranked lists show drug and protocol names: load the drug data once, then redraw
+      if (!window.Drugs.data()) window.Drugs.load(loadJSON).then(function () { if (location.hash === at) { examNames(E); var y = window.scrollY; examScreen(parse()); window.scrollTo(0, y); } }).catch(function () {});
       return paint(frame({ title: sp.name, tab: "guide", back: true, body: E.specialtyBody(sp), wide: true, search: "exam-search" }), { title: sp.name });
     }
     if (r.kind === "t") {
@@ -1026,7 +1036,6 @@
         if (nxt) nxt.focus({ preventScroll: true });
         break;
       }
-      case "viva-all": window.Exam.toggleAll(b); break;
       case "toggle-favorite": {
         var key = d.key || "favorites", on = Store.get()[key].indexOf(d.id) < 0, noun = key === "favoriteGuides" ? "favorite guides" : "favorite scores";
         Store.toggleIn(key, d.id);

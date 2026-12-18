@@ -1,0 +1,132 @@
+{
+ "summary": "Non-selective NSAID used widely in India as tablets, IM injection and IV infusion for musculoskeletal, postoperative and renal colic pain. It carries a higher arterial thrombotic risk than some NSAIDs, and its IV contraindications cover many neurosurgical patients.",
+ "adult": [
+  {
+   "for": "Postoperative pain",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "75 mg infused over 30 minutes to 2 hours; may repeat once after 4 to 6 hours",
+      "Maximum 150 mg in 24 hours and no more than 2 days; never as an IV bolus"
+     ]
+    },
+    {
+     "route": "IV infusion, to prevent postoperative pain",
+     "lines": [
+      "25 to 50 mg over 15 minutes to 1 hour after surgery, then about 5 mg/hour, maximum 150 mg/day"
+     ]
+    },
+    {
+     "route": "IM",
+     "lines": [
+      "75 mg once daily by deep gluteal injection; twice daily in severe cases, using the other buttock",
+      "Maximum 150 mg/day for 2 days, then switch to oral or rectal"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute low back and musculoskeletal pain",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Prolonged-release 75 mg once or twice daily, maximum 150 mg/day",
+      "Use the lowest dose for the shortest time"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Renal colic",
+   "routes": [
+    {
+     "route": "IM",
+     "lines": [
+      "75 mg; a further 75 mg after 30 minutes if needed"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "The UK injection and prolonged-release labels do not recommend these products in children. Oral use in juvenile arthritis is specialist only.",
+ "renal": [
+  "Contraindicated in renal failure",
+  "IV use contraindicated in moderate or severe impairment (creatinine above 160 micromol/L) and in hypovolaemia or dehydration",
+  "Monitor creatinine and potassium in any kidney impairment"
+ ],
+ "hepatic": [
+  "Contraindicated in hepatic failure",
+  "Liver enzymes often rise; check liver tests during longer courses and stop if hepatitis develops"
+ ],
+ "pregnancy": [
+  "Contraindicated in the last trimester",
+  "First and second trimesters: avoid unless clearly needed, at the lowest dose; from 20 weeks it can reduce amniotic fluid"
+ ],
+ "lactation": [
+  "Small amounts pass into milk; the UK labels advise against use while breastfeeding"
+ ],
+ "moa": "Inhibits COX-1 and COX-2, with some COX-2 preference, reducing prostaglandin synthesis for analgesic, anti-inflammatory and antipyretic effects. The COX-2 preference may explain its higher arterial thrombotic risk.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: dyspepsia, nausea, diarrhoea, abdominal pain",
+   "Nervous system: headache, dizziness",
+   "Liver: raised transaminases",
+   "Local: pain and induration at the IM site; rash"
+  ],
+  "serious": [
+   "Cardiovascular: myocardial infarction and stroke, especially at 150 mg/day and with long use",
+   "Gastrointestinal: ulceration, bleeding and perforation",
+   "Liver: hepatitis, rarely fulminant",
+   "Renal: acute kidney injury, fluid retention, hyperkalaemia",
+   "Skin: injection site necrosis and Nicolau syndrome after IM injection; severe skin reactions",
+   "Immune: anaphylaxis and bronchospasm"
+  ]
+ },
+ "interactions": [
+  "Anticoagulants (including low-dose heparin for IV use), antiplatelets, SSRIs and SNRIs: higher bleeding risk",
+  "ACE inhibitors, ARBs and diuretics: weaker effect and risk of acute kidney injury",
+  "Lithium and methotrexate: raised levels and toxicity",
+  "Ciclosporin and tacrolimus: more nephrotoxicity",
+  "Strong CYP2C9 inhibitors (voriconazole) raise levels"
+ ],
+ "contra": [
+  "Active or previous peptic ulcer, GI bleeding or perforation",
+  "Heart failure (NYHA II to IV), ischaemic heart disease, peripheral arterial disease or cerebrovascular disease, including previous stroke or TIA",
+  "Hepatic or renal failure",
+  "Last trimester of pregnancy",
+  "Aspirin- or NSAID-induced asthma, urticaria or rhinitis",
+  "IV use: other NSAIDs or anticoagulants, bleeding disorders, history of intracranial bleeding, high-bleeding-risk surgery, asthma, hypovolaemia, moderate or severe kidney impairment"
+ ],
+ "cautions": [
+  "Hypertension, diabetes, high cholesterol or smoking (cardiovascular risk)",
+  "Older or frail patients",
+  "After cranial surgery: check the IV contraindications before use"
+ ],
+ "boxed": [
+  "US labels carry the NSAID class boxed warning for cardiovascular thrombotic events and GI bleeding, and contraindicate use around CABG surgery"
+ ],
+ "admin": [
+  "IV: dilute 75 mg in 100 to 500 mL of 0.9% sodium chloride or 5% glucose buffered with sodium bicarbonate, then infuse; never give as a bolus",
+  "IM: deep into the upper outer gluteal muscle with a long needle; avoid subcutaneous or fat injection",
+  "Oral: swallow prolonged-release tablets whole with food"
+ ],
+ "monitor": [
+  "Creatinine, potassium and urine output",
+  "Liver tests with longer courses",
+  "Blood pressure",
+  "IM injection site"
+ ],
+ "refs": [
+  "an_diclo_inj",
+  "an_diclo_sr",
+  "an_nice_lbp",
+  "pi"
+ ],
+ "check": [
+  "Breastfeeding advice and the bicarbonate-buffered dilution are from the UK SmPC; confirm against the Indian product insert in use",
+  "US boxed warning statement rests on US diclofenac labels, not fetched for this page"
+ ]
+}

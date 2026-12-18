@@ -1,0 +1,83 @@
+{
+ "summary": "Long-acting acetylcholinesterase inhibitor that gives modest symptomatic benefit in Alzheimer's dementia. It prolongs suxamethonium block and can slow the heart.",
+ "adult": [
+  {
+   "for": "Alzheimer's dementia, mild to severe",
+   "routes": [
+    {
+     "route": "Oral tablet or orally disintegrating tablet",
+     "lines": [
+      "5 mg once daily at bedtime",
+      "After 4 to 6 weeks, increase to 10 mg once daily if tolerated",
+      "US label: 23 mg once daily may follow at least 3 months on 10 mg in moderate to severe disease"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "No paediatric indication.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Mild to moderate: no change, titrate by tolerance; clearance about 20% lower in cirrhosis",
+  "Severe: no data"
+ ],
+ "pregnancy": [
+  "No adequate human data; not recommended unless clearly needed"
+ ],
+ "lactation": [
+  "Unknown whether it passes into milk; avoid breastfeeding"
+ ],
+ "moa": "Reversibly inhibits acetylcholinesterase, raising acetylcholine at cortical cholinergic synapses. It does not slow the underlying disease. Peripheral vagal effects can slow heart rate and AV conduction.",
+ "adverse": {
+  "common": [
+   "Gut: nausea, diarrhoea, vomiting, anorexia, more at higher doses",
+   "Sleep: insomnia, vivid dreams",
+   "Muscle: cramps; general fatigue"
+  ],
+  "serious": [
+   "Bradycardia, heart block, syncope and falls",
+   "Peptic ulcer and gastrointestinal bleeding, more with NSAIDs and at 23 mg",
+   "Seizures (rare)",
+   "QT prolongation and torsade de pointes",
+   "Neuroleptic malignant syndrome and rhabdomyolysis (rare)"
+  ]
+ },
+ "interactions": [
+  "Suxamethonium: exaggerated and prolonged block",
+  "Anticholinergic drugs: opposing effects",
+  "Beta-blockers, digoxin, rate-slowing calcium channel blockers: additive bradycardia",
+  "Ketoconazole, quinidine (CYP3A4 and CYP2D6 inhibitors): raise levels",
+  "Rifampicin, phenytoin, carbamazepine: lower levels",
+  "QT-prolonging drugs: caution"
+ ],
+ "contra": [
+  "Hypersensitivity to donepezil or piperidine derivatives"
+ ],
+ "cautions": [
+  "Sick sinus syndrome or conduction disease",
+  "Peptic ulcer history or NSAID use",
+  "Asthma or obstructive airways disease",
+  "Seizure disorder",
+  "Bladder outflow obstruction"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give in the evening, with or without food",
+  "Swallow the 23 mg tablet whole",
+  "Tell the anaesthetist: the effect can last days after the last dose"
+ ],
+ "monitor": [
+  "Pulse, falls and syncope",
+  "Weight and gut symptoms",
+  "ECG if conduction disease or QT-prolonging drugs"
+ ],
+ "refs": [
+  "nm_aricept",
+  "nm_donepezil_gen",
+  "r3n_nice_ng97"
+ ],
+ "check": []
+}

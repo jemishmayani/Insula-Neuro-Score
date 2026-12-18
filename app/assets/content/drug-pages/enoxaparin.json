@@ -1,0 +1,145 @@
+{
+ "summary": "Low molecular weight heparin given SC once or twice daily with predictable effect and no routine monitoring. Used for VTE prophylaxis after neurosurgery, ICH, TBI and spinal cord injury, and for treatment of VTE and cerebral venous thrombosis.",
+ "adult": [
+  {
+   "for": "VTE prophylaxis (medical, surgical and neurosurgical)",
+   "routes": [
+    {
+     "route": "SC",
+     "lines": [
+      "40 mg once daily",
+      "Elective craniotomy: start within 24 hours after surgery with compression devices (NCS 2016)",
+      "ICH: start 24 to 48 hours from onset once the haematoma is stable",
+      "Spinal cord injury: start within 72 hours once bleeding is controlled"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Treatment of DVT, PE or cerebral venous thrombosis",
+   "routes": [
+    {
+     "route": "SC",
+     "lines": [
+      "1 mg/kg every 12 hours",
+      "Or 1.5 mg/kg once daily for selected inpatients",
+      "CVT: ESO 2017 prefers LMWH to UFH in the acute phase"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Unstable angina or NSTEMI",
+   "routes": [
+    {
+     "route": "SC",
+     "lines": [
+      "1 mg/kg every 12 hours with aspirin"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Treatment of thrombosis",
+   "routes": [
+    {
+     "route": "SC",
+     "lines": [
+      "Under 2 months: 1.5 mg/kg every 12 hours",
+      "2 months and over: 1 mg/kg every 12 hours",
+      "Adjust to anti-Xa 0.5 to 1 units/mL, 4 to 6 hours after a dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Prophylaxis",
+   "routes": [
+    {
+     "route": "SC",
+     "lines": [
+      "Under 2 months: 0.75 mg/kg every 12 hours",
+      "2 months and over: 0.5 mg/kg every 12 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not licensed in children in the US label; doses are from the CHEST 2012 paediatric guideline.",
+ "renal": [
+  "CrCl below 30 mL/min: prophylaxis 30 mg once daily; treatment 1 mg/kg once daily",
+  "Consider anti-Xa monitoring or switch to UFH in severe or unstable kidney function",
+  "Double neuraxial timing intervals at CrCl below 30 mL/min"
+ ],
+ "hepatic": [
+  "No set adjustment; use with care in liver disease with coagulopathy"
+ ],
+ "pregnancy": [
+  "Does not cross the placenta; preferred anticoagulant in pregnancy",
+  "Mechanical heart valves in pregnancy need dose adjustment by anti-Xa"
+ ],
+ "lactation": [
+  "Minimal transfer and not absorbed orally; compatible with breastfeeding"
+ ],
+ "moa": "Binds antithrombin and mainly inhibits factor Xa, with less effect on thrombin than UFH. Its longer half-life and predictable SC absorption allow fixed or weight-based dosing.",
+ "adverse": {
+  "common": [
+   "Local: bruising, pain and haematoma at the injection site",
+   "Haematology: minor bleeding, anaemia",
+   "Liver: raised transaminases"
+  ],
+  "serious": [
+   "Major bleeding, including intracranial and retroperitoneal",
+   "Spinal or epidural haematoma after neuraxial procedures (boxed)",
+   "Heparin-induced thrombocytopenia (less often than UFH)",
+   "Hyperkalaemia",
+   "Valve thrombosis in pregnant women with mechanical valves"
+  ]
+ },
+ "interactions": [
+  "Antiplatelets, NSAIDs, other anticoagulants: more bleeding and spinal haematoma risk",
+  "Thrombolytics: bleeding",
+  "Potassium-raising drugs: hyperkalaemia",
+  "Not interchangeable unit for unit with UFH or other LMWHs"
+ ],
+ "contra": [
+  "Active major bleeding",
+  "HIT within the past 100 days or with circulating antibodies",
+  "Hypersensitivity to enoxaparin, heparin or pork products",
+  "Benzyl alcohol hypersensitivity (multi-dose vial)"
+ ],
+ "cautions": [
+  "Low body weight (women under 45 kg, men under 57 kg): more exposure",
+  "Older patients on treatment doses",
+  "Recent brain, spine or eye surgery",
+  "Neuraxial catheters: at least 12 hours after a prophylactic dose and 24 hours after a treatment dose"
+ ],
+ "boxed": [
+  "Spinal or epidural haematoma with neuraxial anaesthesia or spinal puncture, which may cause permanent paralysis"
+ ],
+ "admin": [
+  "Deep SC into the abdominal wall, alternating sides; do not expel the air bubble from prefilled syringes",
+  "Do not rub the site",
+  "Protamine reverses it only partly: 1 mg per 1 mg enoxaparin given in the past 8 hours"
+ ],
+ "monitor": [
+  "Platelets at baseline and during treatment",
+  "Creatinine clearance at the start and with changes",
+  "Anti-Xa in kidney failure, extremes of weight, pregnancy and children",
+  "Neuro checks for spinal haematoma after neuraxial procedures and spine surgery"
+ ],
+ "refs": [
+  "icu_lovenox",
+  "icu_ncs_vte",
+  "aha_ich",
+  "p3_ferro2017",
+  "d05_monagle2012",
+  "icu_chest_ufh",
+  "pi"
+ ],
+ "check": [
+  "Paediatric doses and anti-Xa targets are from the 2012 CHEST paediatric guideline; confirm against the local paediatric haematology protocol"
+ ]
+}

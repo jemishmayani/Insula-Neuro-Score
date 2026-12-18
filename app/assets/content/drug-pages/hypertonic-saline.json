@@ -1,0 +1,145 @@
+{
+ "summary": "Concentrated sodium chloride (3% to 23.4%) given intravenously to lower raised intracranial pressure, and 3% to treat severe symptomatic hyponatraemia. It is a high-alert medicine because strengths are easily confused.",
+ "adult": [
+  {
+   "for": "Raised intracranial pressure (practice examples)",
+   "routes": [
+    {
+     "route": "3% NaCl bolus",
+     "lines": [
+      "About 3 mL/kg (often 150 to 250 mL) over 10 to 20 minutes"
+     ]
+    },
+    {
+     "route": "7.5% or 20% to 23.4% NaCl",
+     "lines": [
+      "7.5%: 250 mL over about 10 minutes; 20%: 10 to 20 mL; 23.4%: 30 mL over 10 to 20 minutes",
+      "Strengths above 3% only through a central line"
+     ]
+    },
+    {
+     "route": "Continuous 3% infusion",
+     "lines": [
+      "Used in some units to hold sodium in a set target band, such as 145 to 155 mmol/L; follow local protocol"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Severe symptomatic hyponatraemia (seizures, coma, vomiting)",
+   "routes": [
+    {
+     "route": "3% NaCl bolus",
+     "lines": [
+      "150 mL over 20 minutes; check sodium, then repeat up to twice until sodium rises by about 5 mmol/L",
+      "Limit the rise to 10 mmol/L in the first 24 hours and 8 mmol/L in each later 24 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Severe TBI with raised ICP",
+   "routes": [
+    {
+     "route": "3% NaCl bolus",
+     "lines": [
+      "2 to 5 mL/kg over 10 to 20 minutes"
+     ]
+    },
+    {
+     "route": "3% NaCl infusion",
+     "lines": [
+      "0.1 to 1 mL/kg/h, using the lowest dose that holds ICP below 20 mmHg"
+     ]
+    },
+    {
+     "route": "23.4% NaCl (refractory ICP)",
+     "lines": [
+      "0.5 mL/kg, maximum 30 mL, through a central line"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Severe symptomatic hyponatraemia",
+   "routes": [
+    {
+     "route": "3% NaCl bolus",
+     "lines": [
+      "2 mL/kg (maximum 100 mL) over 10 minutes, repeated up to 3 times until symptoms settle"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No set dose change; sodium and water accumulate, so give smaller boluses and check sodium more often"
+ ],
+ "hepatic": [
+  "Cirrhosis with chronic hyponatraemia carries a high risk of osmotic demyelination: correct slowly and aim lower"
+ ],
+ "pregnancy": [
+  "No specific risk from the salt itself; manage sodium and fluid as for any adult"
+ ],
+ "lactation": [
+  "Compatible"
+ ],
+ "moa": "Raises serum sodium and osmolality. Sodium crosses the intact blood-brain barrier poorly, so water leaves the brain. It also expands circulating volume, which helps when blood pressure is low.",
+ "adverse": {
+  "common": [
+   "Electrolytes: hypernatraemia, hyperchloraemic metabolic acidosis, hypokalaemia",
+   "Local: phlebitis and pain with peripheral 3%",
+   "Fluid: rise in blood volume"
+  ],
+  "serious": [
+   "Neurological: osmotic demyelination after too rapid correction of chronic hyponatraemia",
+   "Neurological: rebound oedema if sodium falls quickly after prolonged hypernatraemia",
+   "Cardiorespiratory: pulmonary oedema and heart failure",
+   "Kidney: acute kidney injury with sustained sodium above about 160 mmol/L",
+   "Local: tissue necrosis after extravasation of strong solutions"
+  ]
+ },
+ "interactions": [
+  "Desmopressin and diuretics change the sodium course: recalculate the plan",
+  "Other chloride-rich fluids add to hyperchloraemic acidosis",
+  "Mannitol: additive osmotic and fluid shifts"
+ ],
+ "contra": [
+  "Existing hypernatraemia",
+  "Chronic asymptomatic hyponatraemia (bolus treatment is not indicated)"
+ ],
+ "cautions": [
+  "Heart failure or fluid overload",
+  "Chronic hyponatraemia with alcoholism, malnutrition, hypokalaemia or liver disease: highest risk of osmotic demyelination",
+  "Avoid sustained sodium above 160 mmol/L in children for more than 72 hours"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV only; label the strength in large letters and double-check before giving",
+  "3% can run through a large peripheral vein in many units; anything stronger needs a central line",
+  "Do not add other drugs to the bag",
+  "Where ready-made 3% is not stocked, prepare it from a written unit recipe and label it clearly"
+ ],
+ "monitor": [
+  "Serum sodium every 4 to 6 hours, and every 2 to 4 hours during hyponatraemia correction",
+  "Chloride, potassium and acid-base",
+  "Fluid balance and urine output",
+  "ICP and CPP where monitored"
+ ],
+ "refs": [
+  "cook2020",
+  "kochanek",
+  "hypona",
+  "nsw_tbi",
+  "ismp_high",
+  "arith"
+ ],
+ "check": [
+  "Adult ICP bolus volumes are practice examples from units and reviews, not a single guideline dose",
+  "Paediatric hyponatraemia bolus (2 mL/kg, maximum 100 mL) rests on paediatric practice, not a primary label",
+  "Availability of ready-made 3% bags varies across Indian hospitals"
+ ]
+}

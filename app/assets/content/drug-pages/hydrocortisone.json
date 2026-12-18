@@ -1,0 +1,157 @@
+{
+ "summary": "Short-acting glucocorticoid with useful mineralocorticoid activity. It is the drug of choice for adrenal crisis and steroid cover around surgery, and is given in septic shock that needs ongoing vasopressors.",
+ "adult": [
+  {
+   "for": "Adrenal crisis",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "100 mg at once; do not wait for test results",
+      "Then 200 mg per 24 hours, as a continuous infusion or 50 mg every 6 hours",
+      "Give IV fluid (sodium chloride 0.9%) and treat the cause; taper to oral over 1 to 3 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Septic shock needing ongoing vasopressors",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "200 mg/day, as 50 mg every 6 hours or a continuous infusion",
+      "Usually started when noradrenaline is 0.25 micrograms/kg/min or more for at least 4 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Perioperative cover in patients on long-term steroids, including pituitary surgery",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Commonly 50 to 100 mg at induction, then 50 to 100 mg every 6 to 8 hours for major surgery, tapering over 1 to 3 days",
+      "Follow the local endocrine protocol"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Chronic adrenal insufficiency (replacement)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "15 to 25 mg/day in 2 or 3 doses, the largest on waking",
+      "Double or triple the dose during fever or illness (sick-day rules)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Adrenal crisis",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "50 mg/m2 at once (roughly 25 mg in infants, 50 mg in young children, 100 mg in older children)",
+      "Then 50 to 100 mg/m2/day in divided doses or by infusion"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Chronic adrenal insufficiency (replacement)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "About 8 mg/m2/day in 3 or 4 doses, adjusted to growth and symptoms"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "General anti-inflammatory use (label)",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "Not less than 0.56 mg/kg/day, in 3 or 4 divided doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change needed"
+ ],
+ "hepatic": [
+  "No set dose change"
+ ],
+ "pregnancy": [
+  "Mostly inactivated by the placenta; preferred glucocorticoid for adrenal replacement in pregnancy",
+  "Replacement needs often rise in the third trimester; give stress doses in labour"
+ ],
+ "lactation": [
+  "Compatible at replacement doses"
+ ],
+ "moa": "Identical to the body's cortisol. It acts on glucocorticoid receptors and, at doses above about 50 mg/day, on mineralocorticoid receptors, so it restores both glucocorticoid and salt-retaining activity in adrenal failure.",
+ "adverse": {
+  "common": [
+   "Fluid and electrolytes: sodium and water retention, oedema, hypokalaemia",
+   "Cardiovascular: hypertension",
+   "Metabolic: hyperglycaemia",
+   "Neuropsychiatric: insomnia and mood change"
+  ],
+  "serious": [
+   "Hypernatraemia if high doses continue beyond 48 to 72 hours",
+   "Infection",
+   "Neuromuscular weakness in septic shock",
+   "Gastrointestinal bleeding",
+   "Long-term: Cushingoid features, osteoporosis, adrenal suppression"
+  ]
+ },
+ "interactions": [
+  "CYP3A4 inducers (rifampicin, phenytoin, carbamazepine) speed its breakdown: replacement doses may need to double",
+  "CYP3A4 inhibitors raise levels",
+  "Diuretics and amphotericin: hypokalaemia",
+  "Insulin and oral hypoglycaemics: higher requirements"
+ ],
+ "contra": [
+  "Systemic fungal infection, unless the steroid is life-saving",
+  "Known hypersensitivity"
+ ],
+ "cautions": [
+  "Heart failure and hypertension, because of salt retention",
+  "Diabetes",
+  "Never stop abruptly after long use"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV push over 30 seconds (100 mg) to 10 minutes (500 mg), IV infusion, or IM",
+  "IV is preferred in an emergency; IM if no access",
+  "For infusion, dilute in glucose 5% or sodium chloride 0.9%",
+  "Give every patient on long-term steroids a steroid card and written sick-day rules"
+ ],
+ "monitor": [
+  "Blood pressure",
+  "Sodium and potassium",
+  "Glucose",
+  "In replacement: wellbeing, weight and blood pressure rather than cortisol levels"
+ ],
+ "refs": [
+  "d01_solucortef_pi",
+  "bornstein",
+  "d01_ssc2021",
+  "liu2013"
+ ],
+ "check": [
+  "Perioperative cover doses vary between endocrine guidelines; confirm the local protocol"
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "summary": "Copper chelator for Wilson disease, better tolerated than penicillamine and often preferred in neurological disease.",
+ "adult": [
+  {
+   "for": "Wilson disease",
+   "routes": [
+    {
+     "route": "Oral (trientine hydrochloride)",
+     "lines": [
+      "750 to 1250 mg/day in 2 to 4 doses; maximum 2 g/day (US label)",
+      "Guidelines: 900 to 2700 mg/day initially, 900 to 1500 mg/day maintenance"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Wilson disease (US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "500 to 750 mg/day in divided doses; maximum 1500 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Little data; use with caution"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Continue in Wilson disease at the lowest effective dose; stopping risks liver failure"
+ ],
+ "lactation": [
+  "Little data; weigh benefit against risk"
+ ],
+ "moa": "A polyamine that chelates copper and increases urinary copper excretion, and may reduce intestinal copper absorption.",
+ "adverse": {
+  "common": [
+   "Nausea",
+   "Iron deficiency"
+  ],
+  "serious": [
+   "Early neurological worsening",
+   "Colitis",
+   "Lupus-like reactions",
+   "Hypersensitivity"
+  ]
+ },
+ "interactions": [
+  "Iron and mineral supplements: separate by 2 hours",
+  "Zinc: take at different times"
+ ],
+ "contra": [
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Iron deficiency",
+  "Neurological Wilson disease (start low)"
+ ],
+ "boxed": [],
+ "admin": [
+  "Take on an empty stomach",
+  "Swallow capsules whole",
+  "Hydrochloride and tetrahydrochloride salts have different doses"
+ ],
+ "monitor": [
+  "24-hour urinary copper and non-caeruloplasmin copper",
+  "Blood count and iron studies"
+ ],
+ "refs": [
+  "r4_syprine",
+  "p4_aasld_wilson",
+  "p4_easl_wilson"
+ ]
+}

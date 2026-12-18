@@ -1,0 +1,102 @@
+{
+ "summary": "Acetylcholinesterase and butyrylcholinesterase inhibitor for mild to moderate Alzheimer's dementia and Parkinson's disease dementia. Available as capsules and a daily patch.",
+ "adult": [
+  {
+   "for": "Alzheimer's dementia or Parkinson's disease dementia",
+   "routes": [
+    {
+     "route": "Oral capsule",
+     "lines": [
+      "1.5 mg twice daily with meals",
+      "Raise by 1.5 mg twice daily at intervals of at least 2 weeks",
+      "Maintenance 3 to 6 mg twice daily; maximum 6 mg twice daily"
+     ]
+    },
+    {
+     "route": "Transdermal patch (Alzheimer's)",
+     "lines": [
+      "4.6 mg/24 h; after at least 4 weeks raise to 9.5 mg/24 h",
+      "13.3 mg/24 h only after 6 months on 9.5 mg with meaningful decline"
+     ]
+    },
+    {
+     "route": "Switching oral to patch",
+     "lines": [
+      "3 or 6 mg/day: 4.6 mg/24 h",
+      "9 mg/day: 9.5 mg/24 h if well tolerated, otherwise 4.6",
+      "12 mg/day: 9.5 mg/24 h; apply first patch the day after the last oral dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "No paediatric indication.",
+ "renal": [
+  "No dose change, but titrate carefully by tolerance"
+ ],
+ "hepatic": [
+  "Mild to moderate: titrate carefully; may tolerate only lower doses",
+  "Severe: not studied; use with great caution"
+ ],
+ "pregnancy": [
+  "Not unless clearly needed; no human data"
+ ],
+ "lactation": [
+  "Passes into animal milk; do not breastfeed"
+ ],
+ "moa": "Pseudo-irreversible carbamate inhibitor of acetylcholinesterase and butyrylcholinesterase, raising brain acetylcholine. It is broken down by the cholinesterases themselves, with little liver involvement.",
+ "adverse": {
+  "common": [
+   "Gut: nausea, vomiting, diarrhoea, anorexia, dose-related",
+   "Weight loss",
+   "Nervous system: dizziness, headache, tremor",
+   "Skin: application site redness and itch with the patch"
+  ],
+  "serious": [
+   "Bradycardia, heart block and syncope",
+   "Severe vomiting with dehydration, sometimes oesophageal rupture",
+   "Worsening parkinsonism in Parkinson's disease dementia",
+   "Seizures (rare)",
+   "Allergic contact dermatitis spreading beyond the patch"
+  ]
+ },
+ "interactions": [
+  "Suxamethonium-type relaxants: block may be exaggerated",
+  "Other cholinomimetics: do not combine",
+  "Anticholinergics (oxybutynin, tolterodine): opposing effects",
+  "Beta-blockers and other bradycardic drugs: bradycardia and syncope",
+  "Metoclopramide: additive extrapyramidal effects; avoid",
+  "QT-prolonging drugs: caution"
+ ],
+ "contra": [
+  "Hypersensitivity to rivastigmine or other carbamates",
+  "Previous allergic contact dermatitis to the patch"
+ ],
+ "cautions": [
+  "Sick sinus syndrome or conduction disease",
+  "Peptic ulcer",
+  "Asthma or COPD",
+  "Seizure disorder",
+  "Body weight under 50 kg: more adverse effects"
+ ],
+ "boxed": [],
+ "admin": [
+  "Capsules: with morning and evening meals, swallowed whole",
+  "Patch: apply to clean, dry, hairless skin on the back, upper arm or chest; replace every 24 hours",
+  "Remove the old patch first; do not reuse the same site within 14 days",
+  "Restart at the lowest dose after more than 3 days off"
+ ],
+ "monitor": [
+  "Weight",
+  "Pulse",
+  "Tremor and parkinsonism",
+  "Skin at patch sites"
+ ],
+ "refs": [
+  "r3n_rivastigmine_caps",
+  "r3n_exelon_patch",
+  "r3n_nice_ng97"
+ ],
+ "check": []
+}

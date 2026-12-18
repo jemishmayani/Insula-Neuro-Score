@@ -1,0 +1,142 @@
+{
+ "summary": "Potent parenteral NSAID for short-term moderately severe pain, giving analgesia close to a moderate opioid dose. Treatment is capped at 5 days, and the label contraindicates it in cerebrovascular bleeding and before major surgery.",
+ "adult": [
+  {
+   "for": "Short-term moderately severe postoperative pain, under 65 years",
+   "routes": [
+    {
+     "route": "IV or IM, single dose",
+     "lines": [
+      "30 mg IV (bolus over at least 15 seconds) or 60 mg IM"
+     ]
+    },
+    {
+     "route": "IV or IM, repeated doses",
+     "lines": [
+      "30 mg every 6 hours, maximum 120 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Short-term pain at 65 years or older, under 50 kg, or with raised creatinine",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "Single dose 15 mg IV or 30 mg IM",
+      "Repeated doses 15 mg every 6 hours, maximum 60 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "After spine surgery (with the surgeon's agreement)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Use a short course at the lower dose; effects on fusion depend on dose and duration (PROSPECT)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Continuation after parenteral therapy",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 mg every 4 to 6 hours, maximum 40 mg/day",
+      "All routes combined must not exceed 5 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "The US label says ketorolac is not indicated in children; safety below 17 years is not established.",
+ "renal": [
+  "Contraindicated in advanced renal impairment or risk of renal failure from volume depletion",
+  "Moderately raised creatinine: use the reduced dose (15 mg every 6 hours, maximum 60 mg/day)",
+  "Correct hypovolaemia before the first dose"
+ ],
+ "hepatic": [
+  "Use with caution in liver disease",
+  "Stop if signs of liver disease, eosinophilia or rash develop"
+ ],
+ "pregnancy": [
+  "Avoid from about 30 weeks (premature ductal closure)",
+  "20 to 30 weeks: limit dose and duration",
+  "Contraindicated during labour and delivery"
+ ],
+ "lactation": [
+  "Passes into milk in low amounts (about 0.4% of the maternal dose); use with caution"
+ ],
+ "moa": "Strongly inhibits COX-1 and COX-2, blocking prostaglandin synthesis. It inhibits platelet function, and its renal and GI toxicity rise with dose, duration, age and volume depletion.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: abdominal pain, dyspepsia, nausea",
+   "Nervous system: headache, drowsiness, dizziness",
+   "Fluid: oedema",
+   "Local: injection site pain"
+  ],
+  "serious": [
+   "Bleeding: surgical-site and postoperative bleeding",
+   "Gastrointestinal: ulceration, bleeding and perforation",
+   "Renal: acute kidney injury",
+   "Cardiovascular: thrombotic events, hypertension",
+   "Immune: anaphylactoid reactions, bronchospasm, severe skin reactions"
+  ]
+ },
+ "interactions": [
+  "Aspirin and other NSAIDs: contraindicated",
+  "Probenecid and pentoxifylline: contraindicated",
+  "Anticoagulants, therapeutic heparin, antiplatelets, SSRIs and SNRIs: higher bleeding risk",
+  "ACE inhibitors, ARBs and diuretics: renal impairment",
+  "Lithium and methotrexate: raised levels and toxicity"
+ ],
+ "contra": [
+  "Suspected or confirmed cerebrovascular bleeding, bleeding disorder, incomplete haemostasis or high bleeding risk",
+  "Prophylactic analgesia before any major surgery",
+  "Active or previous peptic ulcer or GI bleeding",
+  "Advanced renal impairment or volume depletion",
+  "Pain around CABG surgery",
+  "Aspirin, other NSAIDs, probenecid or pentoxifylline",
+  "Intrathecal or epidural use",
+  "Labour and delivery",
+  "Aspirin- or NSAID-induced allergy"
+ ],
+ "cautions": [
+  "Age 65 or over, weight under 50 kg",
+  "After cranial surgery: PROSPECT could not conclude on safety after craniotomy",
+  "Name confusion with ketamine (Ketalar): check drug and strength"
+ ],
+ "boxed": [
+  "Maximum 5 days of injection and tablets combined",
+  "GI bleeding, ulceration and perforation",
+  "Cardiovascular thrombotic events; contraindicated around CABG",
+  "Renal failure risk; correct hypovolaemia first",
+  "Bleeding risk; contraindicated in cerebrovascular bleeding and before major surgery",
+  "Lower doses at 65 years or older, under 50 kg, or with raised creatinine",
+  "Hypersensitivity reactions; not for intrathecal or epidural use"
+ ],
+ "admin": [
+  "IV: bolus over at least 15 seconds",
+  "IM: slowly and deep into the muscle",
+  "Do not give intrathecally or epidurally (contains alcohol)",
+  "Record the start date and stop by day 5"
+ ],
+ "monitor": [
+  "Creatinine, urine output and potassium",
+  "Wound and drain output",
+  "Signs of GI bleeding",
+  "Number of days of treatment"
+ ],
+ "refs": [
+  "an_ketorolac",
+  "an_prospect_cranio",
+  "an_prospect_spine",
+  "ismp_lasa"
+ ]
+}

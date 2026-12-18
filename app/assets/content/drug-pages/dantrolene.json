@@ -1,0 +1,117 @@
+{
+ "summary": "Ryanodine receptor antagonist that stops excess calcium release in skeletal muscle. It is the specific treatment for malignant hyperthermia and is used in some severe hyperthermic drug reactions.",
+ "adult": [
+  {
+   "for": "Malignant hyperthermia crisis",
+   "routes": [
+    {
+     "route": "IV bolus, 20 mg vials",
+     "lines": [
+      "2.5 mg/kg rapidly (about 200 mg in an adult)",
+      "Then 1 mg/kg every 5 minutes until end-tidal CO2 is below 6 kPa and temperature below 38.5 °C",
+      "Keep giving beyond 10 mg/kg if signs persist; up to 40 mg/kg has been used",
+      "If large doses fail, reconsider the diagnosis"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "After control of the crisis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 mg/kg as needed for recrudescence; watch for 24 hours or more in critical care"
+     ]
+    },
+    {
+     "route": "Oral (US label)",
+     "lines": [
+      "4 to 8 mg/kg/day in 4 divided doses for 1 to 3 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Malignant hyperthermia crisis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Same mg/kg doses as adults"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change",
+  "Each 20 mg vial contains 3 g mannitol, which adds diuresis; count it if mannitol is given for myoglobinuria"
+ ],
+ "hepatic": [
+  "No dose change for crisis use",
+  "Hepatotoxicity is linked to dose and duration; avoid long courses in liver disease"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; limited data",
+  "Do not withhold in an MH crisis"
+ ],
+ "lactation": [
+  "Enters milk; stop breastfeeding and restart 60 hours after the last dose (UK SmPC)"
+ ],
+ "moa": "Binds the ryanodine receptor (RyR1) in skeletal muscle and reduces calcium release from the sarcoplasmic reticulum. This stops the runaway muscle metabolism, heat and CO2 production of MH. It has little effect on the heart.",
+ "adverse": {
+  "common": [
+   "Neuromuscular: muscle weakness, loss of grip strength",
+   "CNS: drowsiness, dizziness",
+   "Local: phlebitis from the alkaline solution (pH about 9.5)"
+  ],
+  "serious": [
+   "Respiratory weakness after recovery or prophylactic use",
+   "Hepatotoxicity",
+   "Pulmonary oedema, partly from the large fluid and mannitol load",
+   "Hyperkalaemia and cardiovascular collapse with calcium-channel blockers",
+   "Tissue necrosis if extravasated; anaphylaxis (rare)"
+  ]
+ },
+ "interactions": [
+  "Verapamil and diltiazem: hyperkalaemia and cardiovascular collapse; never combine in a crisis",
+  "Non-depolarising relaxants such as vecuronium: block may be prolonged",
+  "CNS depressants: additive drowsiness"
+ ],
+ "contra": [
+  "None in an MH crisis",
+  "Hypersensitivity to dantrolene or mannitol (UK)"
+ ],
+ "cautions": [
+  "Lung or neuromuscular disease: watch breathing after doses",
+  "Liver disease with prolonged use"
+ ],
+ "boxed": [],
+ "admin": [
+  "Mix each 20 mg vial with 60 mL water for injection without preservative; shake until clear",
+  "Never mix with saline or glucose 5%",
+  "Assign several people to reconstitute; it is slow and labour intensive",
+  "Give into a large, free-flowing vein; protect from light and use within 6 hours",
+  "Ryanodex 250 mg vials need only 5 mL water"
+ ],
+ "monitor": [
+  "End-tidal CO2, minute ventilation, heart rate and core temperature",
+  "Arterial gases, potassium, CK (peaks at 12 to 24 hours), urine myoglobin and coagulation",
+  "Urine output above 1 mL/kg/hour",
+  "Liver enzymes after repeated doses"
+ ],
+ "refs": [
+  "r3a_dantrolene",
+  "d10_dantrium_uk",
+  "d10_aoa_mh2021",
+  "p3_hopkins2021",
+  "r3a_mhaus"
+ ],
+ "check": [
+  "Availability of dantrolene in Indian hospitals is variable; each theatre suite should confirm its stock (MH guidelines suggest about 36 vials of 20 mg)"
+ ]
+}

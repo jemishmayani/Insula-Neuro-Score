@@ -1,0 +1,116 @@
+{
+ "summary": "Oral immunosuppressant used off-label as a steroid-sparing agent in myasthenia gravis, NMOSD and other neuroimmune disease. A major teratogen: strict contraception is essential.",
+ "adult": [
+  {
+   "for": "Myasthenia gravis, NMOSD and other neuroimmune disease (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 500 mg twice daily and increase over 2 to 4 weeks",
+      "Usual target 1 to 1.5 g twice daily",
+      "Full effect may take 6 to 12 months; keep steroids meanwhile"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Transplantation (licensed)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Kidney: 1 g twice daily",
+      "Heart or liver: 1.5 g twice daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Kidney transplantation (licensed, 2 to 18 years)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "600 mg/m2 twice daily; maximum 2 g a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Neurological use in children is specialist only.",
+ "renal": [
+  "GFR below 25 mL/min/1.73 m2: avoid more than 1 g twice daily"
+ ],
+ "hepatic": [
+  "No change needed in stable liver disease; monitor"
+ ],
+ "pregnancy": [
+  "Contraindicated: miscarriage and major malformations (ear, face, heart)",
+  "Two negative pregnancy tests 8 to 10 days apart before starting"
+ ],
+ "lactation": [
+  "Contraindicated"
+ ],
+ "moa": "Its active form, mycophenolic acid, inhibits inosine monophosphate dehydrogenase. Lymphocytes depend on this pathway for guanine synthesis, so T and B cell proliferation is selectively reduced.",
+ "adverse": {
+  "common": [
+   "Gut: diarrhoea, nausea, vomiting, abdominal pain",
+   "Blood: leucopenia, anaemia",
+   "Infections: urinary, respiratory, herpes"
+  ],
+  "serious": [
+   "Serious and opportunistic infections, including CMV",
+   "Progressive multifocal leukoencephalopathy",
+   "Pure red cell aplasia; severe neutropenia",
+   "Hypogammaglobulinaemia and bronchiectasis",
+   "Lymphoma and skin cancer"
+  ]
+ },
+ "interactions": [
+  "Azathioprine: do not combine",
+  "Aciclovir, ganciclovir and valganciclovir: both levels rise",
+  "Proton pump inhibitors and antacids: lower exposure",
+  "Colestyramine and sevelamer: reduce absorption",
+  "Rifampicin: lowers exposure",
+  "Live vaccines: avoid"
+ ],
+ "contra": [
+  "Pregnancy, unless no suitable alternative",
+  "Breastfeeding",
+  "Women of childbearing potential without highly effective contraception",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Active gut disease",
+  "Hepatitis B or C carriers",
+  "Recurrent infection"
+ ],
+ "boxed": [
+  "US label: embryofetal toxicity, malignancies and serious infections"
+ ],
+ "admin": [
+  "Take at regular 12-hour intervals; do not crush tablets",
+  "Highly effective contraception before, during and for 6 weeks after (women); men or partners for 90 days after",
+  "No blood donation during and for 6 weeks after"
+ ],
+ "monitor": [
+  "Full blood count weekly for a month, twice monthly for 2 months, then monthly in year 1",
+  "Pregnancy tests",
+  "Immunoglobulins if infections recur",
+  "New neurological symptoms (PML)"
+ ],
+ "refs": [
+  "r3n_cellcept",
+  "mg_consensus",
+  "r3n_mg2016",
+  "p3_kumpfel2023",
+  "pi"
+ ],
+ "check": [
+  "Neurological starting dose and titration are general teaching",
+  "Hepatic advice is general teaching"
+ ]
+}

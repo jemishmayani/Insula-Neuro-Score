@@ -1,0 +1,115 @@
+{
+ "summary": "Alkylating agent used as IV pulse therapy for severe or refractory neuroimmune disease, such as autoimmune encephalitis, CNS vasculitis and neuropsychiatric lupus. It is cytotoxic, with marrow, bladder and fertility risks.",
+ "adult": [
+  {
+   "for": "Severe autoimmune disease (UK SmPC)",
+   "routes": [
+    {
+     "route": "IV pulse",
+     "lines": [
+      "500 to 1000 mg/m2 once a month"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Refractory autoimmune encephalitis",
+   "routes": [
+    {
+     "route": "IV pulse",
+     "lines": [
+      "750 mg/m2 monthly, usually for 3 to 6 months (Abboud 2021)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Dose changes before each pulse",
+   "routes": [
+    {
+     "route": "By blood counts",
+     "lines": [
+      "Full dose if white cells above 4000/microlitre and platelets above 100,000",
+      "Half dose if white cells 2500 to 4000 or platelets 50,000 to 100,000",
+      "Withhold below these values"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Paediatric neuroimmune use follows specialist protocols only.",
+ "renal": [
+  "GFR below 10 mL/min: reduce dose by half",
+  "Dialysable; give after haemodialysis"
+ ],
+ "hepatic": [
+  "Bilirubin 3.1 to 5 mg/dL: reduce dose by a quarter",
+  "Severe impairment may reduce activation"
+ ],
+ "pregnancy": [
+  "Teratogenic and fetotoxic; avoid, especially in the first trimester",
+  "Contraception for 12 months after treatment (women) and 6 months (men)"
+ ],
+ "lactation": [
+  "Contraindicated"
+ ],
+ "moa": "A prodrug activated in the liver to phosphoramide mustard, which cross-links DNA and kills dividing cells. Lymphocytes, especially B cells, are very sensitive, which gives strong immunosuppression.",
+ "adverse": {
+  "common": [
+   "Gut: nausea and vomiting",
+   "Hair: alopecia",
+   "Blood: leucopenia, lowest at 1 to 2 weeks",
+   "Amenorrhoea"
+  ],
+  "serious": [
+   "Serious infection, including Pneumocystis",
+   "Haemorrhagic cystitis; bladder cancer later",
+   "Infertility in both sexes",
+   "Hyponatraemia (SIADH)",
+   "Cardiotoxicity at high doses; pulmonary toxicity",
+   "Secondary malignancy, including leukaemia"
+  ]
+ },
+ "interactions": [
+  "Allopurinol, azathioprine and other myelosuppressants: more marrow toxicity",
+  "Azole antifungals, ciprofloxacin and CYP inducers or inhibitors: change activation",
+  "Suxamethonium: prolonged apnoea if given within 10 days",
+  "Anthracyclines: more cardiotoxicity",
+  "Live vaccines: avoid"
+ ],
+ "contra": [
+  "Acute infection or urinary tract infection",
+  "Existing marrow failure",
+  "Urinary outflow obstruction or acute urothelial toxicity",
+  "Breastfeeding",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Diabetes, kidney or liver impairment",
+  "Previous radiotherapy or cardiotoxic drugs",
+  "Fertility: counsel and offer sperm or oocyte preservation"
+ ],
+ "boxed": [],
+ "admin": [
+  "Infuse in saline over 30 minutes to 2 hours, preferably in the morning",
+  "Hydrate well before and for 24 hours after; empty the bladder often",
+  "Give mesna and antiemetics per local protocol",
+  "Prepare and handle as a cytotoxic"
+ ],
+ "monitor": [
+  "Full blood count before each pulse and at 10 to 14 days",
+  "Urine for blood",
+  "Sodium, creatinine and liver tests",
+  "Signs of infection"
+ ],
+ "refs": [
+  "r3n_cyclophosphamide",
+  "p3_abboud2021",
+  "ismp_high",
+  "pi"
+ ],
+ "check": [
+  "Nadir blood count timing and Pneumocystis prophylaxis practice rest on general teaching"
+ ]
+}

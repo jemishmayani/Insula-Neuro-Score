@@ -1,0 +1,114 @@
+{
+ "summary": "Potent arterial and venous dilator with onset and offset within minutes, used for hypertensive crisis and controlled hypotension. Cyanide and thiocyanate toxicity limit dose and duration.",
+ "adult": [
+  {
+   "for": "Hypertensive crisis",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Start 0.3 micrograms/kg/min",
+      "Increase every few minutes to effect; average 3 micrograms/kg/min",
+      "Maximum 10 micrograms/kg/min for no more than 10 minutes",
+      "Stop if pressure is not controlled after 10 minutes at the maximum"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Controlled hypotension during surgery",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Same titration; correct anaemia and hypovolaemia first",
+      "Not for patients with poor cerebral circulation"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Hypertensive crisis (US licence)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Start 0.3 micrograms/kg/min; maximum 10 micrograms/kg/min",
+      "Children under 10 kg may need lower rates",
+      "Same cyanide limits as adults"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Thiocyanate accumulates; half-life of about 3 days doubles or triples in kidney failure",
+  "In anuria, limit prolonged infusions to 1 microgram/kg/min",
+  "Dialysis removes thiocyanate but not cyanide"
+ ],
+ "hepatic": [
+  "Use with caution; cyanide is cleared in the liver"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; fetal cyanide risk in animals",
+  "Use only if clearly needed and briefly"
+ ],
+ "lactation": [
+  "Unknown whether it enters milk; decide between drug and breastfeeding"
+ ],
+ "moa": "Reacts with haemoglobin to release nitric oxide, relaxing arterial and venous smooth muscle. Preload and afterload fall within a minute. The reaction also releases cyanide, converted to thiocyanate using thiosulfate.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: excessive hypotension, reflex tachycardia",
+   "Nausea, sweating, headache, restlessness, muscle twitching when pressure falls fast"
+  ],
+  "serious": [
+   "Cyanide toxicity: lactic acidosis, high venous oxygen, confusion, death",
+   "Thiocyanate toxicity: tinnitus, confusion, seizures",
+   "Rise in intracranial pressure",
+   "Methaemoglobinaemia",
+   "Irreversible ischaemia from sudden falls in pressure"
+  ]
+ },
+ "interactions": [
+  "Other antihypertensives and inhalational anaesthetics: additive hypotension",
+  "Sildenafil and other PDE5 inhibitors: marked hypotension",
+  "Sodium thiosulfate may slightly enhance its effect"
+ ],
+ "contra": [
+  "Compensatory hypertension (coarctation, arteriovenous shunt)",
+  "Controlled hypotension with inadequate cerebral circulation",
+  "Leber's optic atrophy or tobacco amblyopia",
+  "Acute heart failure with low systemic resistance"
+ ],
+ "cautions": [
+  "Raised ICP: use with extreme caution",
+  "Older patients and those on other antihypertensives are more sensitive",
+  "B12 deficiency and hypothyroidism"
+ ],
+ "boxed": [
+  "Never inject undiluted; dilute in 5% glucose",
+  "Can drop blood pressure precipitously; monitor continuously",
+  "Produces cyanide above 2 micrograms/kg/min; maximum rate for 10 minutes only"
+ ],
+ "admin": [
+  "Dilute 50 mg in 250 to 1,000 mL 5% glucose",
+  "Protect the bag from light; tubing need not be covered",
+  "Discard blue, green or red solutions; use within 24 hours",
+  "Volumetric pump only, ideally with an arterial line"
+ ],
+ "monitor": [
+  "Continuous arterial blood pressure",
+  "Lactate, acid-base and venous oxygen saturation",
+  "Thiocyanate level if infused for more than 2 to 3 days or in kidney failure",
+  "Neurological status and ICP where measured"
+ ],
+ "refs": [
+  "r3a_snp",
+  "d04_aap_htn"
+ ],
+ "check": []
+}

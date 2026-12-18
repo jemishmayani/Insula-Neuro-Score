@@ -1,0 +1,105 @@
+{
+ "summary": "Non-ergot dopamine agonist for Parkinson's disease, alone or with levodopa, and for restless legs syndrome. Metabolised by CYP1A2, so ciprofloxacin and smoking change its levels.",
+ "adult": [
+  {
+   "for": "Parkinson's disease",
+   "routes": [
+    {
+     "route": "Immediate-release tablet",
+     "lines": [
+      "Week 1: 0.25 mg three times daily; week 2: 0.5 mg; week 3: 0.75 mg; week 4: 1 mg three times daily",
+      "Then raise by 0.5 to 1 mg three times daily each week; response usually at 3 to 9 mg/day",
+      "Maximum 24 mg/day"
+     ]
+    },
+    {
+     "route": "Prolonged-release tablet",
+     "lines": [
+      "2 mg once daily for 1 week, then 4 mg once daily",
+      "Raise by 2 mg at intervals of at least 1 week; maximum 24 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Restless legs syndrome",
+   "routes": [
+    {
+     "route": "Immediate-release tablet",
+     "lines": [
+      "Days 1 to 2: 0.25 mg once daily up to 3 hours before bed; rest of week 1: 0.5 mg",
+      "Week 2: 1 mg; then by 0.5 mg weekly to 2 mg",
+      "Maximum 4 mg once daily; review need at 12 weeks"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not recommended under 18 years.",
+ "renal": [
+  "CrCl 30 to 50 mL/min: no change",
+  "CrCl under 30 mL/min without dialysis: contraindicated",
+  "Haemodialysis: Parkinson's start 0.25 mg three times daily, maximum 18 mg/day; restless legs maximum 3 mg/day"
+ ],
+ "hepatic": [
+  "Contraindicated in hepatic impairment (UK SmPC)"
+ ],
+ "pregnancy": [
+  "Avoid unless benefit outweighs risk; levels rise during pregnancy"
+ ],
+ "lactation": [
+  "Do not use: may inhibit lactation"
+ ],
+ "moa": "Non-ergot agonist at D2 and D3 dopamine receptors, stimulating striatal receptors directly.",
+ "adverse": {
+  "common": [
+   "Gut: nausea, vomiting, abdominal pain",
+   "Sleep: somnolence",
+   "Cardiovascular: postural hypotension, leg oedema",
+   "Motor: dyskinesia with levodopa"
+  ],
+  "serious": [
+   "Sudden onset of sleep",
+   "Impulse control disorders",
+   "Hallucinations and psychosis",
+   "Augmentation in restless legs syndrome",
+   "Withdrawal syndrome and neuroleptic malignant-like syndrome on abrupt stopping"
+  ]
+ },
+ "interactions": [
+  "Ciprofloxacin, fluvoxamine (CYP1A2 inhibitors): raise levels; ciprofloxacin AUC up 84%",
+  "Oestrogens and HRT: raise levels",
+  "Smoking: starting or stopping may need dose change",
+  "Antipsychotics and metoclopramide: oppose effect",
+  "Levodopa: reduce levodopa by about 20% when adding"
+ ],
+ "contra": [
+  "CrCl under 30 mL/min without regular haemodialysis",
+  "Hepatic impairment",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Severe cardiovascular disease",
+  "Psychosis or history of impulse control problems",
+  "Driving"
+ ],
+ "boxed": [],
+ "admin": [
+  "Parkinson's: preferably with meals to reduce nausea",
+  "Swallow prolonged-release tablets whole",
+  "Re-titrate after an interruption of 1 day or more (a few days for restless legs)",
+  "Stop by tapering over 1 week"
+ ],
+ "monitor": [
+  "Sleepiness and driving",
+  "Impulse control behaviours",
+  "Blood pressure"
+ ],
+ "refs": [
+  "d08_ropinirole_uk",
+  "r3n_requip",
+  "nm_nice_ng71"
+ ],
+ "check": []
+}

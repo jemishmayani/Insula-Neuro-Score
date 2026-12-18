@@ -1,0 +1,91 @@
+{
+ "summary": "Oral salt tablets used to replace sodium in salt depletion and to support serum sodium in SIADH (with fluid restriction or loop diuretic) and cerebral salt wasting (with fluids or fludrocortisone).",
+ "adult": [
+  {
+   "for": "Sodium chloride deficiency and salt wasting",
+   "routes": [
+    {
+     "route": "Oral (600 mg tablets, about 10 mmol sodium each)",
+     "lines": [
+      "Prevention: 2.4 to 4.8 g (40 to 80 mmol sodium) per day in divided doses",
+      "Severe depletion or renal salt wasting: up to 12 g (about 200 mmol) per day, with enough fluid"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "SIADH (second line)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "European guideline: oral salt with a low-dose loop diuretic as a second-line option",
+      "Dose by unit protocol and serum sodium"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "No paediatric dose in the cited SmPC; doses are weight-based by specialist and unit protocol.",
+ "renal": [
+  "Use with care; sodium and fluid retention in kidney failure"
+ ],
+ "hepatic": [
+  "Avoid in cirrhosis with ascites unless there is clear salt depletion"
+ ],
+ "pregnancy": [
+  "No specific risk when replacing a deficit"
+ ],
+ "lactation": [
+  "Compatible"
+ ],
+ "moa": "Adds solute and sodium. In SIADH the extra solute raises urine output of free water; in salt wasting it replaces sodium lost in urine.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea, vomiting, abdominal cramps",
+   "Thirst",
+   "Ankle swelling"
+  ],
+  "serious": [
+   "Fluid overload and pulmonary oedema in heart or kidney failure",
+   "Hypernatraemia",
+   "Overcorrection of chronic hyponatraemia with osmotic demyelination"
+  ]
+ },
+ "interactions": [
+  "Lithium: high salt intake lowers lithium levels",
+  "Corticosteroids and fludrocortisone: added sodium and fluid retention",
+  "Loop diuretics: used together in SIADH to increase free water loss"
+ ],
+ "contra": [
+  "Oedema, heart failure or other states where sodium retention is harmful",
+  "Primary or secondary aldosteronism",
+  "Hypernatraemia"
+ ],
+ "cautions": [
+  "Hypertension",
+  "Distinguish SIADH from cerebral salt wasting before choosing fluid restriction",
+  "Keep within correction limits"
+ ],
+ "boxed": [],
+ "admin": [
+  "Swallow slow-release tablets whole with about 70 mL water each",
+  "Indian plain salt tablets and capsules vary in strength: calculate mmol of sodium per tablet (1 g sodium chloride is about 17 mmol)",
+  "Spread doses through the day with meals"
+ ],
+ "monitor": [
+  "Serum sodium daily in hospital, more often early",
+  "Fluid balance, weight and blood pressure",
+  "Watch for oedema"
+ ],
+ "refs": [
+  "el_slow_na",
+  "hypona",
+  "aha_sah",
+  "pi"
+ ],
+ "check": [
+  "No label or guideline gives a specific oral salt dose for SIADH or cerebral salt wasting"
+ ]
+}

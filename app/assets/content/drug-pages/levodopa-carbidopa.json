@@ -1,0 +1,109 @@
+{
+ "summary": "Dopamine precursor with a peripheral decarboxylase inhibitor; the most effective symptomatic treatment for Parkinson's disease. Doses are time-critical: never stop abruptly, including around surgery.",
+ "adult": [
+  {
+   "for": "Parkinson's disease",
+   "routes": [
+    {
+     "route": "Oral tablet (25/100)",
+     "lines": [
+      "Start one tablet three times daily",
+      "Increase by one tablet every day or every other day as needed, up to eight tablets a day",
+      "Give at least 70 to 100 mg carbidopa a day to block peripheral decarboxylase"
+     ]
+    },
+    {
+     "route": "Oral tablet (10/100)",
+     "lines": [
+      "One tablet three or four times daily, up to eight a day",
+      "Often supplies too little carbidopa; swap for 25/100 if nausea persists"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Perioperative and nil by mouth in neuro-ICU",
+   "routes": [
+    {
+     "route": "Oral or nasogastric",
+     "lines": [
+      "Continue usual doses at usual times; oral doses allowed with clear fluids up to 2 hours before surgery",
+      "If nil by mouth, give dispersible levodopa by nasogastric tube; get specialist advice on the equivalent dose",
+      "No enteral route: ask the Parkinson's team about a rotigotine patch"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not established under 18 years. Low doses are used by specialists for dopa-responsive dystonia.",
+ "renal": [
+  "No specific dose change; use with caution in severe impairment"
+ ],
+ "hepatic": [
+  "No specific dose change; use with caution in severe impairment"
+ ],
+ "pregnancy": [
+  "Limited human data; malformations in animal studies",
+  "Use only if benefit outweighs risk; usually continued in established Parkinson's disease"
+ ],
+ "lactation": [
+  "Levodopa passes into milk and may suppress lactation; weigh benefit and risk"
+ ],
+ "moa": "Levodopa crosses the blood-brain barrier and is decarboxylated to dopamine, replacing striatal dopamine lost in Parkinson's disease. Carbidopa blocks peripheral dopa decarboxylase without entering the brain, so more levodopa reaches the brain with less nausea.",
+ "adverse": {
+  "common": [
+   "Gut: nausea, anorexia",
+   "Motor: dyskinesia, wearing off",
+   "Cardiovascular: orthostatic hypotension",
+   "Psychiatric: vivid dreams, confusion"
+  ],
+  "serious": [
+   "Hallucinations and psychosis",
+   "Sudden onset of sleep",
+   "Impulse control disorders and dopamine dysregulation syndrome",
+   "Parkinsonism-hyperpyrexia (neuroleptic malignant-like) syndrome after missed, reduced or stopped doses",
+   "Melanoma: link uncertain, skin checks advised"
+  ]
+ },
+ "interactions": [
+  "Dopamine antagonists (metoclopramide, prochlorperazine, haloperidol, risperidone): reduce effect, can cause severe deterioration",
+  "Non-selective MAO inhibitors: hypertensive crisis; contraindicated",
+  "Reserpine and tetrabenazine: oppose effect",
+  "Antihypertensives: additive postural hypotension",
+  "Iron salts: reduce absorption",
+  "High-protein meals: compete for absorption",
+  "Isoniazid: may reduce effect"
+ ],
+ "contra": [
+  "Non-selective MAO inhibitors, or within 2 weeks of stopping one",
+  "Narrow-angle glaucoma",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Severe cardiovascular or pulmonary disease, asthma, peptic ulcer",
+  "Psychosis or history of impulse control problems",
+  "Open-angle glaucoma: monitor eye pressure",
+  "Driving: warn about sudden sleep"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give at the exact prescribed times; flag as time-critical on the chart",
+  "Do not crush or split modified-release tablets",
+  "For nausea use domperidone, ondansetron or cyclizine, not metoclopramide or prochlorperazine",
+  "India: co-careldopa 10/100, 25/100 and 25/250 tablets are widely available; co-beneldopa is an alternative"
+ ],
+ "monitor": [
+  "Doses given on time",
+  "Rigidity, swallowing and conscious level after surgery",
+  "Temperature and creatine kinase after missed doses",
+  "Lying and standing blood pressure",
+  "Hallucinations, sleepiness and impulse control"
+ ],
+ "refs": [
+  "nm_sinemet",
+  "nm_pduk_emerg",
+  "nm_nice_ng71"
+ ],
+ "check": []
+}

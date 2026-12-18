@@ -1,0 +1,133 @@
+{
+ "summary": "Newer sodium-channel antiseizure medicine with few interactions, given orally or IV at the same dose. Used for focal epilepsy and off-label in status epilepticus; it lengthens the PR interval.",
+ "adult": [
+  {
+   "for": "Status epilepticus (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "200 to 400 mg over 15 minutes or more; reported doses up to about 10 mg/kg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Focal epilepsy, add-on (also generalised tonic-clonic seizures)",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "Start 50 mg twice daily; increase by 50 mg twice daily each week",
+      "Maintenance 100 to 200 mg twice daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Focal epilepsy, monotherapy",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "Start 100 mg twice daily; increase by 50 mg twice daily each week to 150 to 200 mg twice daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Optional loading",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "Single 200 mg dose, then maintenance 12 hours later, under supervision"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Focal epilepsy, 1 month and older (label)",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "Under 6 kg: start 1 mg/kg twice daily; maintenance 3.75 to 7.5 mg/kg twice daily",
+      "6 to under 30 kg: start 1 mg/kg twice daily; maintenance 3 to 6 mg/kg twice daily",
+      "30 to under 50 kg: start 1 mg/kg twice daily; maintenance 2 to 4 mg/kg twice daily",
+      "Increase by 1 mg/kg twice daily each week; 50 kg and over use adult doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Mild to moderate impairment: no change",
+  "CrCl below 30 mL/min or end-stage disease: reduce the maximum dose by 25% (about 300 mg/day)",
+  "Haemodialysis removes it: consider a supplement of up to 50% after a 4-hour session"
+ ],
+ "hepatic": [
+  "Mild to moderate: reduce the maximum dose by 25% and monitor",
+  "Severe: not recommended"
+ ],
+ "pregnancy": [
+  "Human data are too limited to judge risk; use the lowest effective dose",
+  "Prefer an antiseizure medicine with more pregnancy data where possible"
+ ],
+ "lactation": [
+  "Passes into milk; watch the infant for drowsiness"
+ ],
+ "moa": "Enhances slow inactivation of voltage-gated sodium channels, stabilising hyperexcitable membranes without blocking normal firing. Little protein binding and few interactions.",
+ "adverse": {
+  "common": [
+   "Neurological: dizziness, diplopia, ataxia, headache, somnolence",
+   "Gastrointestinal: nausea, vomiting",
+   "Tremor and blurred vision"
+  ],
+  "serious": [
+   "Cardiac: PR prolongation, AV block, bradycardia, rare ventricular arrhythmia",
+   "Cardiac: atrial fibrillation or flutter in susceptible patients",
+   "Falls from dizziness, especially in the elderly",
+   "DRESS",
+   "Suicidal thoughts (class warning)"
+  ]
+ },
+ "interactions": [
+  "Other PR-prolonging drugs (beta blockers, calcium-channel blockers, carbamazepine, lamotrigine, pregabalin): more AV block",
+  "Strong CYP3A4 or CYP2C9 inhibitors raise levels in kidney or liver impairment",
+  "Enzyme inducers lower levels by about 15 to 30%"
+ ],
+ "contra": [
+  "Known hypersensitivity",
+  "Second- or third-degree AV block without a pacemaker (avoid)"
+ ],
+ "cautions": [
+  "Conduction disease, severe heart disease or sodium channelopathy (such as Brugada)",
+  "Elderly: falls",
+  "Dose caps in kidney and liver impairment"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV and oral doses are the same",
+  "Infuse IV over 30 to 60 minutes (adults over 15 minutes if needed)",
+  "Can be given undiluted or in sodium chloride 0.9%, glucose 5% or Ringer's lactate",
+  "ECG before and after loading in cardiac disease or with other PR-prolonging drugs"
+ ],
+ "monitor": [
+  "ECG (PR interval) when at cardiac risk",
+  "Dizziness and falls",
+  "Mood"
+ ],
+ "refs": [
+  "d01_vimpat_pi",
+  "ncs_se",
+  "d01_mhra_asm2021",
+  "d01_lactmed"
+ ],
+ "check": [
+  "Status epilepticus doses are off-label, from observational data and guideline reviews"
+ ]
+}

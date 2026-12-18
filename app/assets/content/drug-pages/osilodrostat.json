@@ -1,0 +1,83 @@
+{
+ "summary": "Potent oral 11-beta-hydroxylase inhibitor for adults with Cushing's syndrome, including Cushing's disease, when surgery is not possible or not curative.",
+ "adult": [
+  {
+   "for": "Cushing's syndrome or disease",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 2 mg twice daily",
+      "Increase by 1 to 2 mg twice daily, no more often than every 2 weeks",
+      "Usual maintenance 2 to 7 mg twice daily; maximum 30 mg twice daily",
+      "Correct potassium and magnesium and take a baseline ECG first"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children are not established.",
+ "renal": [
+  "No dose change needed",
+  "Urine free cortisol is harder to interpret in moderate to severe impairment"
+ ],
+ "hepatic": [
+  "Child-Pugh A: no change",
+  "Child-Pugh B: start 1 mg twice daily",
+  "Child-Pugh C: start 1 mg once daily in the evening",
+  "Monitor cortisol more often"
+ ],
+ "pregnancy": [
+  "No human data; embryo-fetal harm in animals at high exposure",
+  "Untreated Cushing's syndrome itself carries maternal and fetal risk"
+ ],
+ "lactation": [
+  "Do not breastfeed during treatment and for 1 week after the last dose"
+ ],
+ "moa": "Inhibits CYP11B1 (11-beta-hydroxylase), blocking the final step of cortisol synthesis, and also aldosterone synthase. Precursors and androgens rise.",
+ "adverse": {
+  "common": [
+   "General: fatigue, oedema, decreased appetite",
+   "Gastrointestinal: nausea, diarrhoea",
+   "Musculoskeletal: arthralgia, myalgia",
+   "Nervous system: headache",
+   "Skin in women: hirsutism, hypertrichosis, acne"
+  ],
+  "serious": [
+   "Adrenal insufficiency, which can occur at any dose and persist after stopping",
+   "QTc prolongation",
+   "Hypokalaemia and hypertension from precursor build-up"
+  ]
+ },
+ "interactions": [
+  "Strong CYP3A4 inhibitors (clarithromycin, itraconazole): halve the dose",
+  "Strong CYP3A4 and CYP2B6 inducers (carbamazepine, phenytoin, phenobarbital, rifampicin): may need a higher dose; reduce when the inducer stops",
+  "Narrow-range CYP1A2 or CYP2C19 substrates (theophylline, tizanidine): use with care",
+  "Other QT-prolonging drugs: additive risk"
+ ],
+ "contra": [
+  "None listed in the US label apart from hypersensitivity"
+ ],
+ "cautions": [
+  "QTc above 480 ms: consider pausing",
+  "Hepatic impairment",
+  "Supply and cost may be limiting in India: confirm before planning"
+ ],
+ "boxed": [],
+ "admin": [
+  "Take with or without food, at about the same times each day",
+  "Teach the symptoms of adrenal insufficiency; give glucocorticoid and hold the dose if they occur"
+ ],
+ "monitor": [
+  "Urine free cortisol and serum cortisol every 1 to 2 weeks while titrating, then every 1 to 2 months",
+  "ECG before starting, within 1 week, and as needed",
+  "Potassium, magnesium and blood pressure",
+  "Cortisol after stopping, as suppression can persist"
+ ],
+ "refs": [
+  "ne_isturisa_pi",
+  "ne_nieman2015"
+ ],
+ "check": []
+}

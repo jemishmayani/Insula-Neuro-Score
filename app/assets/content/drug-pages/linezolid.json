@@ -1,0 +1,120 @@
+{
+ "summary": "Oxazolidinone active against MRSA, VRE and other resistant Gram-positives, with good CSF and oral penetration. An alternative to vancomycin for staphylococcal ventriculitis and shunt infection.",
+ "adult": [
+  {
+   "for": "Ventriculitis, meningitis or shunt infection (CNS dose, off-label)",
+   "routes": [
+    {
+     "route": "IV or oral",
+     "lines": [
+      "600 mg every 12 hours",
+      "Use when vancomycin fails, cannot be used or the MIC is high"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Brain abscess with MRSA (off-label)",
+   "routes": [
+    {
+     "route": "IV or oral",
+     "lines": [
+      "600 mg every 12 hours; watch counts and vision on long courses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Pneumonia, complicated skin infection, VRE infection",
+   "routes": [
+    {
+     "route": "IV or oral",
+     "lines": [
+      "600 mg every 12 hours for 10 to 14 days",
+      "VRE: 14 to 28 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Meningitis, ventriculitis and other serious infection",
+   "routes": [
+    {
+     "route": "IV or oral",
+     "lines": [
+      "Birth to 11 years: 10 mg/kg every 8 hours",
+      "Preterm under 34 weeks, under 7 days old: start 10 mg/kg every 12 hours; all neonates 8-hourly by day 7",
+      "12 years and older: 600 mg every 12 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; metabolites accumulate in severe impairment",
+  "Haemodialysis: give the dose after dialysis",
+  "More thrombocytopenia in severe kidney impairment"
+ ],
+ "hepatic": [
+  "No dose change; more thrombocytopenia in moderate to severe liver impairment"
+ ],
+ "pregnancy": [
+  "No drug-related birth defects identified in case reports; use if needed"
+ ],
+ "lactation": [
+  "Passes into milk (about 6 to 9% of an infant dose); watch the infant for diarrhoea and vomiting"
+ ],
+ "moa": "Binds the 50S ribosomal subunit and blocks formation of the initiation complex, stopping protein synthesis. Bacteriostatic against staphylococci and enterococci; a weak reversible MAO inhibitor.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: diarrhoea, nausea",
+   "Nervous system: headache",
+   "Laboratory: raised liver enzymes"
+  ],
+  "serious": [
+   "Myelosuppression (thrombocytopenia, anaemia), more after 2 weeks",
+   "Peripheral and optic neuropathy, mainly beyond 28 days",
+   "Serotonin syndrome with serotonergic drugs",
+   "Lactic acidosis",
+   "Seizures, hyponatraemia (SIADH) and hypoglycaemia in diabetes"
+  ]
+ },
+ "interactions": [
+  "SSRIs, SNRIs, tricyclics, triptans, pethidine, methylene blue: serotonin syndrome",
+  "Sympathomimetics and vasopressors (pseudoephedrine, dopamine, adrenaline): blood pressure rise; titrate carefully",
+  "Large amounts of tyramine-rich food: pressor response",
+  "Rifampicin: lowers linezolid levels",
+  "Insulin and oral hypoglycaemics: hypoglycaemia"
+ ],
+ "contra": [
+  "Taking an MAO inhibitor or within 2 weeks of one",
+  "Known hypersensitivity"
+ ],
+ "cautions": [
+  "Existing myelosuppression",
+  "Uncontrolled hypertension, phaeochromocytoma, carcinoid, thyrotoxicosis",
+  "Courses over 28 days: check vision"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV over 30 to 120 minutes; no dose change when switching to oral",
+  "Do not add other drugs to the bag; flush shared lines"
+ ],
+ "monitor": [
+  "Full blood count weekly",
+  "Visual acuity and colour vision on courses beyond 28 days",
+  "Sodium, glucose and lactate when indicated",
+  "Signs of serotonin toxicity with serotonergic drugs"
+ ],
+ "refs": [
+  "ab_idsa2017",
+  "ab_linezolid_pi",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Use for MRSA brain abscess rests on general teaching"
+ ]
+}

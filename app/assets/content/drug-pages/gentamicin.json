@@ -1,0 +1,147 @@
+{
+ "summary": "Aminoglycoside antibiotic for serious Gram-negative and staphylococcal infection, and for synergy with beta-lactams. Kidney, ear and neuromuscular toxicity mean levels and kidney function must be watched; avoid in myasthenia gravis.",
+ "adult": [
+  {
+   "for": "Serious systemic infection",
+   "routes": [
+    {
+     "route": "IV or IM, divided doses",
+     "lines": [
+      "3 to 5 mg/kg a day in 3 doses (every 8 hours)",
+      "Reduce to 3 mg/kg a day as soon as the clinical picture allows",
+      "Usual course 7 to 10 days"
+     ]
+    },
+    {
+     "route": "IV, once daily (extended interval)",
+     "lines": [
+      "5 to 7 mg/kg once daily using a local nomogram based on levels"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Gram-negative meningitis or ventriculitis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "5 mg/kg a day in 3 doses (every 8 hours) (IDSA 2017)"
+     ]
+    },
+    {
+     "route": "Intraventricular (specialist)",
+     "lines": [
+      "4 to 8 mg once daily, with IV therapy; clamp the drain 15 to 60 minutes",
+      "Adjust to CSF levels and drain output"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Serious infection",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "1 year and over: 3 to 6 mg/kg a day, preferably as one dose",
+      "Infants over 1 month: 4.5 to 7.5 mg/kg a day, preferably as one dose",
+      "Neonates: 4 to 7 mg/kg once daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Meningitis or ventriculitis, infants and children",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "7.5 mg/kg a day in 3 doses (every 8 hours) (IDSA 2017)"
+     ]
+    },
+    {
+     "route": "Intraventricular (specialist)",
+     "lines": [
+      "1 to 2 mg once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Reduce dose or lengthen interval by creatinine clearance (UK SmPC table), for example 80 mg every 12 hours at 30 to 70 mL/min",
+  "US label shortcut: interval in hours about serum creatinine (mg/dL) x 8",
+  "Haemodialysis: dose after each session, guided by levels"
+ ],
+ "hepatic": [
+  "No dose change needed"
+ ],
+ "pregnancy": [
+  "Crosses the placenta and can damage the fetal ear and kidney",
+  "Use only for life-threatening infection; monitor maternal levels and check the baby's hearing"
+ ],
+ "lactation": [
+  "Passes into milk but infant levels are usually low",
+  "Watch the baby for diarrhoea, thrush and bloody stools"
+ ],
+ "moa": "Binds the 30S ribosomal subunit, causing faulty protein synthesis and rapid, concentration-dependent killing of Gram-negative bacilli. It has a post-antibiotic effect, which supports once-daily dosing.",
+ "adverse": {
+  "common": [
+   "Kidney: rising creatinine",
+   "Ear: tinnitus, dizziness, vertigo",
+   "Neurological: numbness, tingling, muscle twitching"
+  ],
+  "serious": [
+   "Irreversible hearing loss or vestibular failure, worse with the m.1555A>G variant",
+   "Acute kidney injury",
+   "Neuromuscular block and respiratory paralysis; worsening of myasthenia gravis",
+   "Seizures (rare)",
+   "Clostridioides difficile colitis; Stevens-Johnson syndrome (rare)"
+  ]
+ },
+ "interactions": [
+  "Loop diuretics (furosemide, etacrynic acid): more ototoxicity",
+  "Amphotericin B, cisplatin, ciclosporin, vancomycin, cephalosporins: more nephrotoxicity",
+  "Neuromuscular blockers and botulinum toxin: deeper and longer block",
+  "Neostigmine and pyridostigmine: their effect is opposed",
+  "Indometacin in neonates: raises gentamicin levels",
+  "Do not mix with beta-lactams or heparin in the same syringe or bag"
+ ],
+ "contra": [
+  "Hypersensitivity to gentamicin",
+  "Myasthenia gravis (UK SmPC; the US label lists it as a caution)"
+ ],
+ "cautions": [
+  "Parkinsonism and other causes of muscle weakness",
+  "Older age, dehydration, obesity (dose on adjusted weight and check levels)",
+  "Known m.1555A>G variant or family history of aminoglycoside deafness"
+ ],
+ "boxed": [
+  "US label: nephrotoxicity, irreversible ototoxicity and other neurotoxicity; monitor levels and avoid potent diuretics and other nephrotoxic drugs"
+ ],
+ "admin": [
+  "IV injection over at least 3 minutes, or infusion in up to 100 mL saline or 5% glucose",
+  "IM and IV doses are the same",
+  "Intraventricular: preservative-free product only"
+ ],
+ "monitor": [
+  "Peak 1 hour after dose: below 10 mg/L (UK SmPC)",
+  "Trough: below 2 mg/L with divided dosing, below 1 mg/L with once-daily dosing",
+  "Creatinine and urine output",
+  "Hearing and balance before, during and after treatment"
+ ],
+ "refs": [
+  "r3a_gentamicin",
+  "d07_gentamicin_uk",
+  "ab_idsa2017",
+  "pi"
+ ],
+ "check": [
+  "Once-daily 5 to 7 mg/kg dosing follows local nomograms rather than the cited labels",
+  "Intraventricular doses (4 to 8 mg adults, 1 to 2 mg children) are as usually quoted from the IDSA table; confirm against the full guideline"
+ ]
+}

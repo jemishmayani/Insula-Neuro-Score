@@ -1,0 +1,127 @@
+{
+ "summary": "Angiotensin II receptor blocker for hypertension and heart failure, also used off-label for migraine prophylaxis, especially when beta-blockers are unsuitable. Contraindicated in pregnancy.",
+ "adult": [
+  {
+   "for": "Migraine prophylaxis (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Target 16 mg once daily (SIGN 155)",
+      "Often started at 8 mg for 1 week to limit dizziness"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hypertension",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "8 to 16 mg once daily to start",
+      "Range 8 to 32 mg/day in one or two doses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Heart failure with reduced ejection fraction",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "4 mg once daily, doubled about every 2 weeks",
+      "Target 32 mg once daily as tolerated"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Hypertension, 1 to 17 years (US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "1 to under 6 years: 0.20 mg/kg once daily (suspension); range 0.05 to 0.4 mg/kg/day",
+      "6 to 17 years, under 50 kg: 4 to 8 mg; range 2 to 16 mg/day",
+      "6 to 17 years, 50 kg or more: 8 to 16 mg; range 4 to 32 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not for children under 1 year: kidney development may be harmed.",
+ "renal": [
+  "Start low (4 mg in the UK) in moderate to severe impairment or dialysis",
+  "Check creatinine and potassium after starting"
+ ],
+ "hepatic": [
+  "Moderate impairment: start 8 mg (US); UK starts 4 mg in mild to moderate",
+  "Severe impairment or cholestasis: avoid"
+ ],
+ "pregnancy": [
+  "Contraindicated in the second and third trimesters, avoid in the first",
+  "Stop as soon as pregnancy is detected"
+ ],
+ "lactation": [
+  "Not recommended; no human data"
+ ],
+ "moa": "Blocks the AT1 receptor so angiotensin II cannot constrict vessels or release aldosterone. The migraine benefit mechanism is unclear.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: dizziness, hypotension, especially at the start",
+   "Metabolic: hyperkalaemia",
+   "Kidney: rise in creatinine",
+   "Respiratory: upper respiratory infection"
+  ],
+  "serious": [
+   "Acute kidney injury, especially with volume depletion, NSAIDs or renal artery stenosis",
+   "Severe hyperkalaemia",
+   "Angioedema (rare)",
+   "Fetal injury and death in pregnancy"
+  ]
+ },
+ "interactions": [
+  "Aliskiren, ACE inhibitors: hypotension, hyperkalaemia and kidney injury",
+  "Potassium supplements, potassium-sparing diuretics, trimethoprim: hyperkalaemia",
+  "Lithium: raised levels",
+  "NSAIDs: reduced effect and kidney injury",
+  "Diuretics: first-dose hypotension"
+ ],
+ "contra": [
+  "Pregnancy",
+  "Aliskiren in diabetes or eGFR under 60 mL/min",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Volume or salt depletion: correct first",
+  "Renal artery stenosis",
+  "Aortic or mitral stenosis, hypertrophic cardiomyopathy",
+  "Normotensive migraine patients: dizziness"
+ ],
+ "boxed": [
+  "Fetal toxicity: stop as soon as pregnancy is detected (US label)"
+ ],
+ "admin": [
+  "Once daily with or without food",
+  "Discuss contraception before starting in women who could become pregnant"
+ ],
+ "monitor": [
+  "Blood pressure",
+  "Potassium and creatinine at baseline, 1 to 2 weeks after starting or a dose rise, then periodically",
+  "Pregnancy status",
+  "Headache diary for migraine response"
+ ],
+ "refs": [
+  "mi_candesartan",
+  "mi_sign155",
+  "pi"
+ ],
+ "check": [
+  "8 mg starting step for migraine reflects trial practice, not SIGN text",
+  "UK 4 mg renal and hepatic starting doses taken from general SmPC teaching; confirm in a UK candesartan SmPC"
+ ]
+}

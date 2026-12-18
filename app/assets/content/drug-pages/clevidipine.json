@@ -1,0 +1,95 @@
+{
+ "summary": "Ultra-short-acting IV dihydropyridine in a lipid emulsion. It lowers blood pressure within minutes and wears off in 5 to 15 minutes, so it is easy to titrate in stroke and ICH.",
+ "adult": [
+  {
+   "for": "Acute stroke and ICH blood pressure control",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Start 1 to 2 mg/h",
+      "Double every 2 to 5 minutes until target; maximum 21 mg/h"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hypertension when oral therapy is not possible (label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Start 1 to 2 mg/h; double every 90 seconds initially",
+      "Near target, smaller steps every 5 to 10 minutes",
+      "Usual 4 to 6 mg/h; most need 16 mg/h or less; up to 32 mg/h briefly",
+      "No more than 1,000 mL (about 21 mg/h average) per 24 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy under 18 years are not established.",
+ "renal": [
+  "No adjustment; cleared by blood esterases",
+  "Start at 1 to 2 mg/h"
+ ],
+ "hepatic": [
+  "No adjustment; cleared by blood esterases",
+  "Start at 1 to 2 mg/h"
+ ],
+ "pregnancy": [
+  "Animal studies show fetal harm and prolonged labour",
+  "Use only if benefit justifies the risk"
+ ],
+ "lactation": [
+  "Unknown whether it enters milk; very short half-life"
+ ],
+ "moa": "Blocks L-type calcium channels in arterial smooth muscle, lowering resistance without reducing venous return. Blood and tissue esterases hydrolyse it, giving a terminal half-life of about 15 minutes.",
+ "adverse": {
+  "common": [
+   "Headache, nausea, vomiting",
+   "Cardiovascular: reflex tachycardia, atrial fibrillation (perioperative)"
+  ],
+  "serious": [
+   "Excessive hypotension",
+   "Worsening heart failure from negative inotropy",
+   "Acute kidney injury (perioperative trials)",
+   "Hypertriglyceridaemia and pancreatitis from the lipid load"
+  ]
+ },
+ "interactions": [
+  "Other antihypertensives: additive hypotension",
+  "Propofol and parenteral nutrition lipid: count total lipid",
+  "Beta blockers: not a substitute when stopping them"
+ ],
+ "contra": [
+  "Soy or egg allergy",
+  "Defective lipid metabolism, such as pathological hyperlipidaemia or acute pancreatitis with hyperlipidaemia",
+  "Severe aortic stenosis"
+ ],
+ "cautions": [
+  "Heart failure",
+  "Treat reflex tachycardia by lowering the dose, not with a beta blocker",
+  "Watch for rebound hypertension after long infusions"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give undiluted through a dedicated peripheral or central line",
+  "Use strict asepsis; discard an opened vial after 12 hours",
+  "Invert gently before use; do not use if separated"
+ ],
+ "monitor": [
+  "Blood pressure every 5 to 15 minutes while titrating",
+  "Heart rate",
+  "Triglycerides with infusions over 24 hours"
+ ],
+ "refs": [
+  "r3a_cleviprex",
+  "aha_ais2019",
+  "aha_ich"
+ ],
+ "check": [
+  "Clevidipine is not marketed in India; confirm availability"
+ ]
+}

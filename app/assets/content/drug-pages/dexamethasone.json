@@ -1,0 +1,171 @@
+{
+ "summary": "Potent long-acting glucocorticoid with almost no salt-retaining effect. In neuro practice it shrinks vasogenic oedema around tumours, is given with antibiotics in bacterial and tuberculous meningitis, and prevents postoperative nausea.",
+ "adult": [
+  {
+   "for": "Vasogenic oedema from brain tumours or metastases",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "Mild symptoms: 4 to 8 mg/day",
+      "Severe symptoms or raised ICP: 16 mg/day or more, in 2 to 4 divided doses",
+      "Label schedule: 10 mg IV, then 4 mg every 6 hours; reduce after 2 to 4 days",
+      "Taper to the lowest dose that controls symptoms"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Bacterial meningitis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "10 mg every 6 hours for 4 days",
+      "First dose 10 to 20 minutes before, or with, the first antibiotic dose",
+      "Stop if the cause proves not to be pneumococcus or H. influenzae, per local policy"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Tuberculous meningitis",
+   "routes": [
+    {
+     "route": "IV, then oral",
+     "lines": [
+      "Grade 2 or 3: 0.4 mg/kg/day in week 1, then 0.3, 0.2 and 0.1 mg/kg/day in weeks 2 to 4",
+      "Then oral 4 mg/day, reducing by 1 mg each week (about 8 weeks in all)",
+      "Grade 1 uses a shorter course starting at 0.3 mg/kg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Postoperative nausea and vomiting prophylaxis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "4 to 8 mg at induction"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Bacterial meningitis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.15 mg/kg (maximum 10 mg) every 6 hours for 2 to 4 days",
+      "Start with or before the first antibiotic dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Croup",
+   "routes": [
+    {
+     "route": "Oral or IM",
+     "lines": [
+      "0.15 to 0.6 mg/kg as a single dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Postoperative nausea and vomiting prophylaxis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.15 mg/kg at induction (maximum about 5 mg)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change needed"
+ ],
+ "hepatic": [
+  "No set dose change; clearance may fall in severe disease, so watch for stronger effects"
+ ],
+ "pregnancy": [
+  "Crosses the placenta well; this is why it is used for fetal lung maturation",
+  "For maternal disease use the lowest effective dose; watch the newborn for adrenal suppression after high doses"
+ ],
+ "lactation": [
+  "Passes into breast milk; short courses are unlikely to harm the infant, but the label advises against nursing during high pharmacological doses"
+ ],
+ "moa": "Binds the glucocorticoid receptor and changes gene transcription, suppressing inflammatory mediators and leucocyte migration. Around tumours it tightens leaky capillaries, which reduces vasogenic oedema; it does not help cytotoxic oedema from stroke or trauma.",
+ "adverse": {
+  "common": [
+   "Metabolic: hyperglycaemia, fluid retention, weight gain",
+   "Neuropsychiatric: insomnia, agitation, mood change",
+   "Gastrointestinal: dyspepsia",
+   "Perineal burning or itching with rapid IV injection"
+  ],
+  "serious": [
+   "Infection, including Pneumocystis pneumonia with prolonged courses",
+   "Neuropsychiatric: steroid psychosis",
+   "Musculoskeletal: proximal myopathy, osteoporosis, avascular necrosis",
+   "Gastrointestinal: peptic ulcer and bleeding, especially with NSAIDs",
+   "Endocrine: adrenal suppression after more than about 3 weeks"
+  ]
+ },
+ "interactions": [
+  "Phenytoin, carbamazepine, phenobarbital and rifampicin speed its breakdown: higher doses may be needed",
+  "Dexamethasone can raise or lower phenytoin levels: monitor",
+  "CYP3A4 inhibitors (azoles, clarithromycin, ritonavir) raise levels",
+  "Insulin and oral hypoglycaemics: higher requirements",
+  "NSAIDs and anticoagulants: more GI bleeding",
+  "Live vaccines: avoid during immunosuppressive doses"
+ ],
+ "contra": [
+  "Systemic fungal infection",
+  "Hypersensitivity to the product, including sulphites in some injections",
+  "Not for traumatic brain injury, chronic subdural haematoma, or cytotoxic oedema from stroke or haemorrhage"
+ ],
+ "cautions": [
+  "Diabetes",
+  "Active or latent tuberculosis, hepatitis B or strongyloidiasis",
+  "Suspected CNS lymphoma: steroids before biopsy can make the lesion vanish and hide the diagnosis",
+  "Peptic ulcer disease"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV as a slow bolus, or diluted in sodium chloride 0.9% or glucose 5%; also IM or oral at the same dose",
+  "Give the last dose by mid-afternoon to limit insomnia",
+  "Not approved for epidural injection: serious neurological events reported"
+ ],
+ "monitor": [
+  "Capillary glucose, at least daily on high doses",
+  "Blood pressure and fluid balance",
+  "Mood, sleep and behaviour",
+  "Signs of infection",
+  "Muscle strength and bone health on long courses"
+ ],
+ "refs": [
+  "d01_dexa_dm",
+  "cns_mets",
+  "degans",
+  "ab_idsa2017",
+  "d01_thwaites2004",
+  "r3n_icmr_tbm",
+  "d01_gan2020",
+  "dexcsdh",
+  "btf4",
+  "liu2013"
+ ],
+ "check": [
+  "Tuberculous meningitis taper is from the Thwaites trial; confirm the current ICMR workflow regimen",
+  "Paediatric PONV dose and maximum rest on the consensus guideline tables",
+  "Croup dose range rests on paediatric practice"
+ ]
+}

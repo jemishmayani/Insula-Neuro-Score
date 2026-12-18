@@ -1,0 +1,145 @@
+{
+ "summary": "Potent long-acting benzodiazepine used for myoclonic and other seizures, panic disorder and REM sleep behaviour disorder, and IV in status epilepticus where the injection is available.",
+ "adult": [
+  {
+   "for": "Seizures (oral)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start no more than 1.5 mg/day in 3 doses (0.5 mg at night in many patients)",
+      "Increase by 0.5 to 1 mg every 3 days; usual 4 to 8 mg/day; maximum 20 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Status epilepticus (where the injection is available)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 mg by slow injection, no faster than 0.25 to 0.5 mg/min; repeat as needed",
+      "1 to 4 mg is usually enough; maximum 10 mg in total"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Panic disorder",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "0.25 mg twice daily, raised to 1 mg/day after 3 days; maximum 4 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "REM sleep behaviour disorder (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "0.25 to 1 mg at bedtime"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Seizures, up to 10 years or 30 kg",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 0.01 to 0.03 mg/kg/day (not above 0.05 mg/kg/day) in 2 or 3 doses",
+      "Increase by 0.25 to 0.5 mg every 3 days to 0.1 to 0.2 mg/kg/day in 3 doses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Status epilepticus (where the injection is available)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.5 mg by slow injection, repeated if needed"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No set dose change; metabolites accumulate, so use with care"
+ ],
+ "hepatic": [
+  "Contraindicated in significant liver disease"
+ ],
+ "pregnancy": [
+  "Late pregnancy use can cause floppy infant syndrome and neonatal withdrawal",
+  "Use the lowest effective dose; do not stop abruptly"
+ ],
+ "lactation": [
+  "Passes into milk; watch the infant for sedation, poor feeding and apnoea"
+ ],
+ "moa": "Positive allosteric modulator of GABA-A receptors, increasing the frequency of chloride channel opening. Long half-life (30 to 40 hours) allows once or twice daily dosing.",
+ "adverse": {
+  "common": [
+   "Neurological: drowsiness, ataxia, dizziness, poor concentration",
+   "Behaviour: irritability and hyperactivity, especially in children",
+   "Respiratory: hypersalivation and bronchial secretions"
+  ],
+  "serious": [
+   "Respiratory depression and hypotension with IV use or with opioids",
+   "Dependence, tolerance and withdrawal seizures",
+   "Can increase tonic-clonic seizures in mixed epilepsy",
+   "Depression and suicidal thoughts"
+  ]
+ },
+ "interactions": [
+  "Opioids: profound sedation, respiratory depression, coma and death",
+  "Alcohol and other CNS depressants: additive sedation",
+  "Carbamazepine, phenytoin and phenobarbital lower clonazepam levels",
+  "CYP3A4 inhibitors may raise levels"
+ ],
+ "contra": [
+  "Significant liver disease",
+  "Acute narrow-angle glaucoma",
+  "Hypersensitivity to benzodiazepines"
+ ],
+ "cautions": [
+  "Respiratory failure, sleep apnoea, myasthenia gravis",
+  "Elderly: falls and confusion",
+  "Substance misuse"
+ ],
+ "boxed": [
+  "With opioids: profound sedation, respiratory depression, coma and death",
+  "Abuse, misuse and addiction; dependence and withdrawal reactions if stopped suddenly"
+ ],
+ "admin": [
+  "IV: mix each 1 mg ampoule with the 1 mL diluent supplied before injection",
+  "For infusion use at least 85 mL per 1 mg, not sodium bicarbonate; avoid PVC sets where possible",
+  "Where the injection is unavailable, use lorazepam, diazepam or midazolam",
+  "Taper slowly with a written plan when stopping"
+ ],
+ "monitor": [
+  "Breathing, oxygen saturation and blood pressure during IV use",
+  "Sedation, mood and behaviour",
+  "Signs of misuse or dependence"
+ ],
+ "refs": [
+  "sa_klonopin_pi",
+  "sa_rivotril_nz",
+  "d01_lactmed",
+  "ismp_lasa"
+ ],
+ "check": [
+  "REM sleep behaviour disorder dose rests on general teaching",
+  "Paediatric IV 0.5 mg dose is from the Rivotril data sheet as previously summarised"
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "summary": "Non-selective beta-blocker used first line for migraine prevention and for essential tremor. In neuro-ICU it is used off-label for paroxysmal sympathetic hyperactivity after brain injury.",
+ "adult": [
+  {
+   "for": "Migraine prophylaxis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "40 mg two or three times daily, increased weekly",
+      "Usual 80 to 160 mg/day; long-acting once-daily forms suit adherence",
+      "Allow at least 8 weeks at a target dose before judging"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Essential tremor",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "40 mg two or three times daily, increased weekly",
+      "Usual 80 to 160 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Paroxysmal sympathetic hyperactivity after brain injury (off-label)",
+   "routes": [
+    {
+     "route": "Oral or nasogastric",
+     "lines": [
+      "Reported doses: 20 to 60 mg every 4 to 6 hours",
+      "Titrate to heart rate and blood pressure"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Other indications",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Hypertension: 80 mg twice daily, usual 160 to 320 mg/day",
+      "Angina: 40 mg two or three times daily, usual 120 to 240 mg/day",
+      "Arrhythmia, thyrotoxicosis, anxiety: 10 to 40 mg three or four times daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Migraine prophylaxis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Under 12 years: 20 mg two or three times daily",
+      "12 years and over: adult dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Arrhythmia, phaeochromocytoma, thyrotoxicosis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "0.25 to 0.5 mg/kg three or four times daily, adjusted to response"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Half-life may lengthen; start low and titrate carefully"
+ ],
+ "hepatic": [
+  "Half-life lengthens; start low",
+  "Decompensated cirrhosis or portal hypertension: caution, may precipitate encephalopathy"
+ ],
+ "pregnancy": [
+  "Only if essential; no teratogenicity but can reduce placental perfusion and fetal growth",
+  "Watch the newborn for bradycardia and hypoglycaemia"
+ ],
+ "lactation": [
+  "Passes into milk; UK SmPC does not recommend breastfeeding, though infant doses are low"
+ ],
+ "moa": "Blocks beta-1 and beta-2 adrenoceptors, slowing heart rate and reducing sympathetic drive. Lipophilic, so it enters the brain; migraine benefit may come from effects on cortical excitability and thalamic signalling.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: bradycardia, cold hands, postural dizziness",
+   "Nervous system: fatigue, sleep disturbance, vivid dreams",
+   "Gut: nausea, diarrhoea"
+  ],
+  "serious": [
+   "Bronchospasm in asthma or COPD",
+   "Heart block and worsening heart failure",
+   "Masked hypoglycaemia, especially in diabetes and fasting children",
+   "Rebound angina or arrhythmia on abrupt withdrawal",
+   "Depression"
+  ]
+ },
+ "interactions": [
+  "Verapamil and diltiazem: severe bradycardia, hypotension and heart failure",
+  "Rizatriptan: levels rise about 70%; use rizatriptan 5 mg",
+  "Amiodarone and class I antiarrhythmics: additive conduction block",
+  "Clonidine: rebound hypertension if clonidine is stopped first",
+  "Insulin and sulfonylureas: masked hypoglycaemia",
+  "NSAIDs: blunted blood pressure effect",
+  "Lidocaine: levels rise"
+ ],
+ "contra": [
+  "Asthma or history of bronchospasm",
+  "Bradycardia, hypotension, cardiogenic shock or metabolic acidosis",
+  "Second- or third-degree heart block or sick sinus syndrome",
+  "Uncontrolled heart failure or Prinzmetal's angina",
+  "Untreated phaeochromocytoma",
+  "Severe peripheral arterial disease",
+  "Prolonged fasting"
+ ],
+ "cautions": [
+  "Diabetes",
+  "First-degree heart block",
+  "History of anaphylaxis: may respond poorly to adrenaline",
+  "Myasthenia gravis",
+  "Psoriasis may worsen"
+ ],
+ "boxed": [],
+ "admin": [
+  "Taper over 7 to 14 days when stopping",
+  "If stopping before surgery, stop at least 24 hours before",
+  "India: 10, 20 and 40 mg tablets and long-acting 40 and 80 mg capsules are common"
+ ],
+ "monitor": [
+  "Heart rate and blood pressure during titration",
+  "Headache diary",
+  "Glucose awareness in diabetes",
+  "Hourly heart rate and blood pressure when used for sympathetic storms"
+ ],
+ "refs": [
+  "mi_propranolol_uk",
+  "mi_nice_cg150",
+  "mi_sign155",
+  "d08_meyfroidt2017"
+ ],
+ "check": [
+  "Paroxysmal sympathetic hyperactivity doses come from a review of published practice, not a trial or licence"
+ ]
+}

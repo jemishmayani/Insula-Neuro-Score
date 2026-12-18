@@ -1,0 +1,116 @@
+{
+ "summary": "Third-generation anti-pseudomonal cephalosporin. Used with vancomycin for postneurosurgical meningitis and ventriculitis, and for Pseudomonas meningitis.",
+ "adult": [
+  {
+   "for": "Healthcare-associated ventriculitis or meningitis, Pseudomonas meningitis (CNS dose)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g IV every 8 hours (6 g a day)",
+      "Combine with vancomycin for empirical cover (weak Gram-positive activity)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Other serious infection (pneumonia, neutropenic fever, intra-abdominal)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Usual 1 g every 8 to 12 hours",
+      "Severe or life-threatening: 2 g every 8 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Meningitis or ventriculitis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Neonates 0 to 7 days: 100 to 150 mg/kg a day every 8 to 12 hours",
+      "Neonates 8 to 28 days: 150 mg/kg a day every 8 hours",
+      "Infants and children: 150 to 200 mg/kg a day every 8 hours; maximum 6 g a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Other infection",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Neonates: 30 mg/kg every 12 hours",
+      "1 month to 12 years: 30 to 50 mg/kg every 8 hours; maximum 6 g a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Consider a 1 g loading dose",
+  "CrCl 31 to 50 mL/min: 1 g every 12 hours",
+  "CrCl 16 to 30 mL/min: 1 g every 24 hours",
+  "CrCl 6 to 15 mL/min: 500 mg every 24 hours; under 5 mL/min every 48 hours",
+  "Haemodialysis: 1 g after each session"
+ ],
+ "hepatic": [
+  "No dose change needed"
+ ],
+ "pregnancy": [
+  "No harm in animal studies; use when clearly needed"
+ ],
+ "lactation": [
+  "Low levels in milk; compatible with breastfeeding"
+ ],
+ "moa": "Cell-wall synthesis inhibitor with strong activity against Pseudomonas and Enterobacterales. Weak against Gram-positives; no activity against MRSA, enterococci, Listeria or anaerobes.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: diarrhoea",
+   "Skin: rash",
+   "Laboratory: eosinophilia, positive Coombs test",
+   "Local: phlebitis"
+  ],
+  "serious": [
+   "Seizures, encephalopathy, myoclonus and non-convulsive status when levels are high in kidney impairment",
+   "Anaphylaxis",
+   "Clostridioides difficile infection"
+  ]
+ },
+ "interactions": [
+  "Aminoglycosides and loop diuretics: additive kidney toxicity",
+  "Chloramphenicol: possible antagonism",
+  "Do not mix with aminoglycosides or vancomycin in the same bag; flush between"
+ ],
+ "contra": [
+  "Anaphylaxis to cephalosporins"
+ ],
+ "cautions": [
+  "Kidney impairment: reduce dose to avoid neurotoxicity",
+  "Many ESBL organisms are resistant: check susceptibility"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV injection over 3 to 5 minutes or infusion over 15 to 30 minutes",
+  "Reconstitution releases gas; vent the vial as directed"
+ ],
+ "monitor": [
+  "Kidney function for dosing",
+  "Mental state in kidney impairment",
+  "CSF cultures in ventriculitis"
+ ],
+ "refs": [
+  "ab_idsa2017",
+  "tunkel",
+  "ab_ceftazidime_pi",
+  "ismp_lasa"
+ ],
+ "check": []
+}

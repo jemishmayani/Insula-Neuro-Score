@@ -1,0 +1,112 @@
+{
+ "summary": "Injectable artemisinin and first-line treatment for severe and cerebral malaria in adults, children and pregnancy. Follow with a full course of oral artemisinin combination therapy.",
+ "adult": [
+  {
+   "for": "Severe or cerebral malaria",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "2.4 mg/kg at 0, 12 and 24 hours, then once daily until oral treatment is possible",
+      "Give at least 24 hours (3 doses) of parenteral treatment",
+      "Then a full 3-day oral ACT: AS+SP in most of India; artemether-lumefantrine in north-eastern states (NVBDCP)"
+     ]
+    },
+    {
+     "route": "If artesunate is unavailable (NVBDCP)",
+     "lines": [
+      "Artemether 3.2 mg/kg IM, then 1.6 mg/kg daily",
+      "Or quinine 20 mg/kg salt loading dose, then 10 mg/kg every 8 hours; not faster than 5 mg/kg an hour"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Uncomplicated falciparum malaria (India)",
+   "routes": [
+    {
+     "route": "Oral (AS+SP)",
+     "lines": [
+      "Artesunate 4 mg/kg daily for 3 days, with sulfadoxine 25 mg/kg and pyrimethamine 1.25 mg/kg on day 1",
+      "Primaquine 0.75 mg/kg on day 2 (not in pregnancy or infancy)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Severe or cerebral malaria",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "Under 20 kg: 3 mg/kg a dose (WHO 2023)",
+      "20 kg and over: 2.4 mg/kg a dose",
+      "Same timing as adults, then a full oral ACT"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change needed"
+ ],
+ "hepatic": [
+  "No dose change needed"
+ ],
+ "pregnancy": [
+  "Use for severe malaria in any trimester; do not delay treatment",
+  "Uncomplicated malaria in the first trimester: NVBDCP 2013 advises oral quinine for 7 days"
+ ],
+ "lactation": [
+  "Compatible with breastfeeding"
+ ],
+ "moa": "Converted quickly to dihydroartemisinin. Its endoperoxide bridge reacts with haem iron to form free radicals that kill blood-stage parasites, including young ring forms, faster than quinine.",
+ "adverse": {
+  "common": [
+   "Blood: fall in haemoglobin, low reticulocyte count early",
+   "Gut: nausea, vomiting",
+   "Dizziness, rash"
+  ],
+  "serious": [
+   "Delayed post-artesunate haemolysis, 7 or more days after starting",
+   "Hypersensitivity, including anaphylaxis",
+   "Acute kidney injury, haemoglobinuria and jaundice (in severe malaria trials)"
+  ]
+ },
+ "interactions": [
+  "Strong UGT inducers, ritonavir and nevirapine: may lower dihydroartemisinin levels",
+  "Strong UGT inhibitors: may raise dihydroartemisinin exposure"
+ ],
+ "contra": [
+  "Known serious hypersensitivity to artesunate"
+ ],
+ "cautions": [
+  "Check G6PD before primaquine",
+  "Hypoglycaemia is common in cerebral malaria (and with quinine); check glucose often"
+ ],
+ "boxed": [],
+ "admin": [
+  "US product: reconstitute 110 mg vial to 10 mg/mL; slow IV bolus over 1 to 2 minutes; use within 1.5 hours",
+  "60 mg vial (WHO and Indian products): dissolve in 1 mL 5% sodium bicarbonate, then dilute with saline or 5% glucose",
+  "Not as a continuous infusion"
+ ],
+ "monitor": [
+  "Haemoglobin weekly for 4 weeks after treatment (CDC)",
+  "Parasite count every 12 to 24 hours",
+  "Glucose, kidney function and conscious level in cerebral malaria"
+ ],
+ "refs": [
+  "r3n_artesunate",
+  "r3n_who_malaria",
+  "r3n_cdc_malaria",
+  "d07_nvbdcp2013",
+  "pi"
+ ],
+ "check": [
+  "60 mg vial reconstitution steps follow the WHO-prequalified product insert as usually described; check the insert of the product in use",
+  "WHO now also allows artemether-lumefantrine in the first trimester; NVBDCP 2013 has not been checked for an update"
+ ]
+}

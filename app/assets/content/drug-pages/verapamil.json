@@ -1,0 +1,116 @@
+{
+ "summary": "Calcium-channel blocker that slows AV conduction. In neurology it is the main preventive for cluster headache (off-label) and is given intra-arterially for cerebral vasospasm; otherwise used for hypertension, angina and arrhythmias.",
+ "adult": [
+  {
+   "for": "Cluster headache prevention (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Usual start 80 mg three times daily (or 240 mg/day)",
+      "Increase by 80 mg every 1 to 2 weeks, with an ECG before each rise",
+      "Doses up to 960 mg/day are used under specialist care",
+      "Stop rising if PR interval lengthens or heart rate falls below 50/min"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Cerebral vasospasm after subarachnoid haemorrhage (off-label)",
+   "routes": [
+    {
+     "route": "Intra-arterial, neurointerventional",
+     "lines": [
+      "Given by slow infusion into the affected vessel per local protocol",
+      "Watch blood pressure and ICP during infusion"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hypertension and angina (licensed)",
+   "routes": [
+    {
+     "route": "Oral modified-release",
+     "lines": [
+      "Hypertension: 240 mg once daily; up to 480 mg/day in 2 doses",
+      "Angina: 240 mg twice daily (UK SmPC)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "No paediatric headache dose; use in children (mainly for arrhythmia) is specialist only.",
+ "renal": [
+  "No routine dose change; use with care",
+  "Not removed by haemodialysis"
+ ],
+ "hepatic": [
+  "Clearance falls and half-life lengthens",
+  "Start at the lowest dose and increase slowly"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; use only if the benefit is clear, avoiding the first trimester where possible"
+ ],
+ "lactation": [
+  "Passes into breast milk; use only if essential"
+ ],
+ "moa": "Blocks L-type calcium channels in the heart and arterial smooth muscle, slowing the sinus and AV nodes and dilating arteries. How it prevents cluster attacks is unclear; a hypothalamic or circadian effect is proposed.",
+ "adverse": {
+  "common": [
+   "Gut: constipation (very common)",
+   "Cardiovascular: bradycardia, hypotension, ankle oedema",
+   "Nervous system: dizziness, headache, flushing",
+   "Mouth: gingival hyperplasia with long use"
+  ],
+  "serious": [
+   "AV block of any degree, sometimes appearing months into high-dose treatment",
+   "Heart failure worsening",
+   "Severe hypotension, especially with IV or intra-arterial use",
+   "Raised liver enzymes, rarely hepatitis"
+  ]
+ },
+ "interactions": [
+  "Beta-blockers: AV block and bradycardia; never give IV beta-blockers with verapamil",
+  "Carbamazepine: levels rise, causing ataxia and diplopia",
+  "Simvastatin, atorvastatin, lovastatin: higher statin levels, myopathy",
+  "Digoxin, ciclosporin, tacrolimus, colchicine: levels rise",
+  "Dabigatran and other DOACs: more bleeding",
+  "Rifampicin, phenytoin: lower verapamil levels",
+  "Lithium: neurotoxicity",
+  "Grapefruit juice: raises levels"
+ ],
+ "contra": [
+  "Cardiogenic shock, or acute MI with hypotension, bradycardia or heart failure",
+  "Second or third degree AV block or sick sinus syndrome without a pacemaker",
+  "Uncompensated heart failure",
+  "Heart rate under 50/min or systolic BP under 90 mmHg",
+  "AF or flutter with an accessory pathway (WPW)",
+  "With ivabradine"
+ ],
+ "cautions": [
+  "First degree AV block",
+  "Neuromuscular disease (myasthenia, Duchenne): may worsen weakness",
+  "Long-term high doses: AV block can appear late, so keep checking ECGs"
+ ],
+ "boxed": [],
+ "admin": [
+  "Swallow modified-release tablets whole",
+  "For cluster headache, immediate-release tablets in 3 doses are often used for titration",
+  "Avoid grapefruit juice"
+ ],
+ "monitor": [
+  "ECG at baseline, before each dose rise and periodically on maintenance (PR interval)",
+  "Heart rate and blood pressure",
+  "Carbamazepine level if taken together"
+ ],
+ "refs": [
+  "r3n_securon",
+  "r3n_nice_cg150"
+ ],
+ "check": [
+  "Cluster headache titration (80 mg steps, up to 960 mg/day) is specialist practice, not a labelled dose",
+  "Intra-arterial vasospasm dosing varies by centre; follow the local neurointerventional protocol"
+ ]
+}

@@ -1,0 +1,122 @@
+{
+ "summary": "Oral vitamin K antagonist dosed to an INR target. Used for AF with mechanical valves or moderate to severe mitral stenosis, VTE, and cerebral venous thrombosis after heparin. Needs urgent reversal with vitamin K and PCC in intracranial haemorrhage.",
+ "adult": [
+  {
+   "for": "AF, VTE and cerebral venous thrombosis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 2 to 5 mg once daily; no loading doses",
+      "Usual maintenance 2 to 10 mg daily, guided by INR",
+      "Target INR 2 to 3; overlap with heparin until the INR is in range for at least 24 hours",
+      "Lower starting doses in older, frail or Asian patients"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Mechanical heart valves",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Target INR 2.5 to 3.5 for mitral or high-risk valves; 2 to 3 for bileaflet aortic without risk factors"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Intracranial haemorrhage on warfarin (INR 1.4 or more)",
+   "routes": [
+    {
+     "route": "Reversal",
+     "lines": [
+      "Stop warfarin",
+      "Vitamin K 10 mg IV",
+      "4-factor PCC by INR and weight (or 3-factor PCC), preferred over fresh frozen plasma (NCS 2016)",
+      "Recheck INR within 30 minutes to 1 hour"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Children need specialist dosing; infants need higher mg/kg doses and frequent INR checks. Doses follow paediatric haematology protocols.",
+ "renal": [
+  "No dose change, but INR is less stable in kidney disease: check more often",
+  "Excess anticoagulation can cause acute kidney injury"
+ ],
+ "hepatic": [
+  "Liver disease raises sensitivity: start low and check INR often"
+ ],
+ "pregnancy": [
+  "Contraindicated except in women with mechanical heart valves at high thrombotic risk (embryopathy, fetal bleeding)",
+  "Switch to LMWH where possible"
+ ],
+ "lactation": [
+  "Not found in breast milk in useful amounts; compatible with breastfeeding, watch the infant for bruising"
+ ],
+ "moa": "Blocks vitamin K epoxide reductase, so the liver makes inactive factors II, VII, IX and X and proteins C and S. Full effect takes several days as existing factors clear.",
+ "adverse": {
+  "common": [
+   "Haematology: minor bleeding, bruising, nosebleeds",
+   "Gastrointestinal: nausea, taste change",
+   "Skin: hair loss, rash"
+  ],
+  "serious": [
+   "Major or fatal bleeding, including intracranial (boxed)",
+   "Skin and fat necrosis in the first days, linked to protein C deficiency",
+   "Calciphylaxis",
+   "Purple toe syndrome and cholesterol emboli",
+   "Anticoagulant-related acute kidney injury"
+  ]
+ },
+ "interactions": [
+  "Raise INR: amiodarone, fluconazole and other azoles, metronidazole, cotrimoxazole, macrolides, quinolones",
+  "Lower INR: carbamazepine, phenytoin, phenobarbital, rifampicin",
+  "Phenytoin can first raise then lower the INR; valproate displaces warfarin",
+  "Antiplatelets, NSAIDs, SSRIs: more bleeding without INR change",
+  "Diet changes in vitamin K and herbal products (ginkgo, garlic, St John's wort)"
+ ],
+ "contra": [
+  "Pregnancy, except mechanical valves",
+  "Active bleeding or bleeding tendency",
+  "Recent or planned brain, spine or eye surgery",
+  "Cerebral aneurysm, aortic dissection",
+  "Malignant hypertension",
+  "Spinal puncture or major regional block",
+  "Unsupervised patients unable to adhere"
+ ],
+ "cautions": [
+  "Older age, falls, prior GI bleeding",
+  "Thyroid disease, fever and heart failure change INR",
+  "Protein C or S deficiency: overlap with heparin to avoid skin necrosis"
+ ],
+ "boxed": [
+  "Can cause major or fatal bleeding; regular INR monitoring is needed"
+ ],
+ "admin": [
+  "Same time each day; keep a consistent diet",
+  "Elective neurosurgery: usually stopped about 5 days before with an INR check; bridging per local protocol",
+  "Restart after ICH is a specialist decision, usually after several weeks"
+ ],
+ "monitor": [
+  "INR daily during initiation until stable, then every 1 to 4 weeks",
+  "INR on the day of any procedure",
+  "INR more often when antiseizure drugs or antibiotics start or stop",
+  "New headache or neurological change"
+ ],
+ "refs": [
+  "r3a_warfarin",
+  "frontera2016",
+  "r3a_nice_ng24",
+  "p3_ferro2017",
+  "ismp_high",
+  "pi"
+ ],
+ "check": [
+  "Stopping 5 days before surgery and restart timing after ICH are general teaching, not label instructions",
+  "INR targets for mechanical valves follow valve guidelines, not the warfarin label"
+ ]
+}

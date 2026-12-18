@@ -1,0 +1,120 @@
+{
+ "summary": "P2Y12 antagonist antiplatelet. Used with aspirin for 21 days after minor stroke or high-risk TIA, alone for secondary stroke prevention, and around carotid or intracranial stenting and flow diversion.",
+ "adult": [
+  {
+   "for": "Minor stroke (NIHSS 3 or less) or high-risk TIA (ABCD2 4 or more), within 24 hours",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "300 mg loading dose, then 75 mg once daily with aspirin (CHANCE)",
+      "Stop aspirin at 21 days; continue clopidogrel alone",
+      "POINT used 600 mg load and 90 days, with more major bleeding"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Secondary prevention after ischaemic stroke or peripheral arterial disease",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "75 mg once daily, no loading dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute coronary syndrome and coronary stenting",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "300 mg loading dose, then 75 mg once daily with aspirin"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Neurovascular stenting and flow diversion",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Loading and duration follow the neurointerventional protocol; platelet function testing is used in some centres"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children have not been established; specialist use only.",
+ "renal": [
+  "No dose change; limited experience in severe impairment, so watch for bleeding"
+ ],
+ "hepatic": [
+  "Moderate impairment: use with caution (bleeding tendency)",
+  "Severe impairment: contraindicated in the UK and EU SmPC"
+ ],
+ "pregnancy": [
+  "Limited human data; avoid unless clearly needed"
+ ],
+ "lactation": [
+  "Unknown in humans; UK SmPC advises stopping breastfeeding"
+ ],
+ "moa": "A prodrug activated mainly by CYP2C19 in the liver. The active metabolite irreversibly blocks the platelet P2Y12 ADP receptor for the life of the platelet, about 7 to 10 days.",
+ "adverse": {
+  "common": [
+   "Bleeding: bruising, nosebleeds, GI bleeding",
+   "Gut: diarrhoea, dyspepsia, abdominal pain",
+   "Skin: rash, itching"
+  ],
+  "serious": [
+   "Major bleeding, including intracranial haemorrhage",
+   "Thrombotic thrombocytopenic purpura, rarely fatal",
+   "Severe neutropenia or agranulocytosis (rare)",
+   "Hypersensitivity cross-reacting with other thienopyridines"
+  ]
+ },
+ "interactions": [
+  "Omeprazole and esomeprazole (CYP2C19 inhibitors): weaker effect; use pantoprazole instead",
+  "Opioids (morphine): delayed and reduced absorption",
+  "Repaglinide: levels rise several-fold; avoid",
+  "Aspirin, NSAIDs, anticoagulants, SSRIs and SNRIs: bleeding",
+  "Fluconazole, fluvoxamine, moclobemide: less activation"
+ ],
+ "contra": [
+  "Active pathological bleeding, such as peptic ulcer or intracranial haemorrhage",
+  "Severe liver impairment (UK SmPC)",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Not for routine use when anticoagulation is needed",
+  "Premature stopping after a stent raises stent thrombosis and stroke risk: discuss with the interventionist",
+  "Elective surgery: stop 5 days before when antiplatelet effect is not wanted"
+ ],
+ "boxed": [
+  "Weaker effect in CYP2C19 poor metabolisers (two loss-of-function alleles); consider another P2Y12 inhibitor when known"
+ ],
+ "admin": [
+  "Take with or without food",
+  "Tablets can be crushed for nasogastric use",
+  "Indian aspirin plus clopidogrel combination tablets: confirm both doses and the plan to stop aspirin at 21 days"
+ ],
+ "monitor": [
+  "Signs of bleeding and haemoglobin",
+  "Platelet count if TTP suspected",
+  "Adherence after stenting"
+ ],
+ "refs": [
+  "opd_plavix",
+  "opd_eso_dapt",
+  "opd_chance",
+  "opd_point",
+  "pi"
+ ],
+ "check": [
+  "Severe hepatic impairment contraindication is from the EU and UK SmPC, not the US label cited"
+ ]
+}

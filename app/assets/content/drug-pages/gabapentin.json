@@ -1,0 +1,111 @@
+{
+ "summary": "Gabapentinoid used for neuropathic pain (post-herpetic neuralgia and other peripheral neuropathic pain) and as add-on treatment for focal seizures. Absorption is saturable, and the dose follows kidney function.",
+ "adult": [
+  {
+   "for": "Post-herpetic neuralgia and peripheral neuropathic pain",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Day 1: 300 mg; day 2: 300 mg twice daily; day 3: 300 mg three times daily",
+      "Then increase by 300 mg/day every 2 to 3 days",
+      "US label maximum 1800 mg/day for PHN; UK allows up to 3600 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Focal seizures (12 years and older)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 300 mg three times daily",
+      "Usual maintenance 300 to 600 mg three times daily",
+      "Keep no more than 12 hours between doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Focal seizures, add-on (3 to 11 years, US label)",
+   "routes": [
+    {
+     "route": "Oral solution, capsules or tablets",
+     "lines": [
+      "Start 10 to 15 mg/kg/day in 3 doses, titrated over about 3 days",
+      "Age 3 to 4: 40 mg/kg/day in 3 doses",
+      "Age 5 to 11: 25 to 35 mg/kg/day in 3 doses",
+      "Up to 50 mg/kg/day was tolerated in a long-term study"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "The UK licence for add-on epilepsy starts at 6 years. Not licensed for pain in children.",
+ "renal": [
+  "CrCl 30 to 59 mL/min: 400 to 1400 mg/day in 2 doses",
+  "CrCl 15 to 29: 200 to 700 mg once daily",
+  "CrCl 15 or below: 100 to 300 mg once daily, less if lower",
+  "Haemodialysis: supplementary 125 to 350 mg after each 4 hours of dialysis"
+ ],
+ "hepatic": [
+  "No dose change; not metabolised"
+ ],
+ "pregnancy": [
+  "Cohort data do not show a clear rise in major malformations",
+  "Neonatal withdrawal reported when combined with opioids near delivery"
+ ],
+ "lactation": [
+  "Passes into breast milk; effects on the infant unknown, so watch for sedation"
+ ],
+ "moa": "Binds the alpha-2-delta subunit of voltage-gated calcium channels and reduces release of excitatory neurotransmitters. Despite its name, it has no direct action at GABA receptors.",
+ "adverse": {
+  "common": [
+   "Nervous system: dizziness, somnolence, ataxia, fatigue",
+   "Peripheral oedema and weight gain",
+   "Vision: blurring, diplopia",
+   "Children 3 to 12: emotional lability, hostility, hyperkinesia"
+  ],
+  "serious": [
+   "Respiratory depression with opioids or lung disease",
+   "DRESS and multiorgan hypersensitivity",
+   "Anaphylaxis and angioedema",
+   "Misuse and dependence; seizures on abrupt stopping",
+   "Suicidal thoughts (class warning)"
+  ]
+ },
+ "interactions": [
+  "Opioids and other CNS depressants: sedation and respiratory depression; morphine raises gabapentin levels",
+  "Aluminium or magnesium antacids: lower absorption; give gabapentin at least 2 hours after",
+  "No cytochrome P450 interactions"
+ ],
+ "contra": [
+  "Hypersensitivity to gabapentin"
+ ],
+ "cautions": [
+  "Older people and those on opioids: start low",
+  "History of substance misuse",
+  "Taper over at least 1 week when stopping"
+ ],
+ "boxed": [],
+ "admin": [
+  "Three doses a day are needed because of the short half-life",
+  "Can be taken with or without food",
+  "Higher single doses are absorbed less well, so split large doses"
+ ],
+ "monitor": [
+  "Kidney function",
+  "Sedation and breathing with opioids",
+  "Mood and behaviour, especially in children"
+ ],
+ "refs": [
+  "opd_neurontin",
+  "opd_neurontin_uk",
+  "opd_nice_np",
+  "opd_nice_ng59"
+ ],
+ "check": []
+}

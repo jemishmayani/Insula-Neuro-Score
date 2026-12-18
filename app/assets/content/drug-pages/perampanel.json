@@ -1,0 +1,105 @@
+{
+ "summary": "Non-competitive AMPA glutamate receptor antagonist taken once daily at bedtime, used as add-on for focal and generalised tonic-clonic seizures. Dose-related aggression and hostility carry a boxed warning in the US.",
+ "adult": [
+  {
+   "for": "Focal seizures (4 years and over in US) and generalised tonic-clonic seizures (12 years and over)",
+   "routes": [
+    {
+     "route": "Oral (tablets or suspension 0.5 mg/mL)",
+     "lines": [
+      "Start 2 mg at bedtime; increase by 2 mg no more often than every week (UK: every 2 weeks without inducers)",
+      "Maintenance 4 to 8 mg/day; maximum 12 mg/day"
+     ]
+    },
+    {
+     "route": "With enzyme inducers",
+     "lines": [
+      "Start 4 mg at bedtime (US) and titrate weekly; carbamazepine lowers levels about 3-fold"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Focal seizures, 4 to 11 years (US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 2 mg at bedtime; increase by 2 mg weekly to 8 to 12 mg/day",
+      "UK label uses lower weight-based doses under 30 kg; follow the local label"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Mild: no change",
+  "Moderate: monitor closely and titrate slowly",
+  "Severe or haemodialysis: not recommended"
+ ],
+ "hepatic": [
+  "Mild: maximum 6 mg/day (US) or 8 mg/day (UK); moderate: maximum 4 mg/day (US) or 8 mg/day (UK)",
+  "Titrate no faster than every 2 weeks; severe: not recommended"
+ ],
+ "pregnancy": [
+  "Human data are too limited to judge risk",
+  "Can lower levonorgestrel levels: use a non-hormonal method too"
+ ],
+ "lactation": [
+  "No human data; present in animal milk. Weigh benefits and watch the infant for sedation"
+ ],
+ "moa": "Blocks AMPA-type glutamate receptors non-competitively, reducing fast excitatory transmission. Very long half-life (about 105 hours) shortened by enzyme inducers.",
+ "adverse": {
+  "common": [
+   "Neurological: dizziness, somnolence, ataxia, gait disturbance, fatigue",
+   "Psychiatric: irritability",
+   "Metabolic: weight gain",
+   "Falls"
+  ],
+  "serious": [
+   "Psychiatric: aggression, hostility, anger and homicidal ideation (dose-related)",
+   "Suicidal thoughts",
+   "Falls with injury, especially in the elderly",
+   "Skin: DRESS and SJS",
+   "Abuse potential (controlled drug in the US)"
+  ]
+ },
+ "interactions": [
+  "Carbamazepine (about 3-fold), phenytoin and oxcarbazepine (about 2-fold) lower levels",
+  "Rifampicin and St John's wort lower levels",
+  "Levonorgestrel contraceptives: about 40% lower at 12 mg/day; add a barrier method during use and for 1 month after",
+  "Alcohol: worse mood, anger and impairment"
+ ],
+ "contra": [
+  "Known hypersensitivity"
+ ],
+ "cautions": [
+  "Psychiatric history or aggression",
+  "Elderly: falls",
+  "Substance misuse"
+ ],
+ "boxed": [
+  "US: serious psychiatric and behavioural reactions, including aggression, hostility and homicidal ideation; reduce or stop if they occur"
+ ],
+ "admin": [
+  "Give once daily at bedtime",
+  "Shake the suspension; use the oral syringe supplied",
+  "Warn patient and family about mood and behaviour changes before starting"
+ ],
+ "monitor": [
+  "Mood and behaviour, asking carers too, especially during titration",
+  "Falls risk",
+  "Weight"
+ ],
+ "refs": [
+  "d01_fycompa_pi",
+  "r3n_perampanel",
+  "d01_lactmed"
+ ],
+ "check": [
+  "UK weight-based paediatric doses under 30 kg were not re-checked for this page"
+ ]
+}

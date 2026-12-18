@@ -1,0 +1,119 @@
+{
+ "summary": "Dihydropyridine calcium channel blocker given as an IV infusion for smooth, titratable blood pressure control. Widely used after ICH, around thrombolysis and after aneurysm securing.",
+ "adult": [
+  {
+   "for": "Acute stroke, ICH and SAH blood pressure control",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Start 5 mg/h",
+      "Increase by 2.5 mg/h every 5 to 15 minutes, maximum 15 mg/h",
+      "Reduce to 3 mg/h once at target"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Short-term treatment of hypertension (label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Start 5 mg/h; raise by 2.5 mg/h every 15 minutes (or every 5 minutes for faster control)",
+      "Maximum 15 mg/h",
+      "For hypotension or tachycardia stop, then restart at 3 to 5 mg/h"
+     ]
+    },
+    {
+     "route": "Switch to oral",
+     "lines": [
+      "Oral 20, 30 or 40 mg every 8 hours equals about 0.5, 1.2 or 2.2 mg/h",
+      "Give the first capsule 1 hour before stopping the infusion"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Severe hypertension with symptoms (specialist)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Optional bolus 30 micrograms/kg, maximum 2 mg",
+      "Start 0.5 to 1 micrograms/kg/min; titrate to a maximum of 4 micrograms/kg/min"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not licensed under 18 years; doses are from the AAP 2017 guideline.",
+ "renal": [
+  "Exposure rises in moderate impairment; titrate carefully"
+ ],
+ "hepatic": [
+  "Extensively metabolised by the liver; consider lower doses",
+  "Caution in portal hypertension"
+ ],
+ "pregnancy": [
+  "Animal data show embryolethality; limited human data",
+  "Used in some units for severe pre-eclampsia; use only if benefit outweighs risk"
+ ],
+ "lactation": [
+  "Minimal transfer to milk; the US label advises against breastfeeding during treatment"
+ ],
+ "moa": "Blocks L-type calcium channels, more in vascular than cardiac muscle. Systemic vascular resistance falls, lowering blood pressure with little negative inotropy.",
+ "adverse": {
+  "common": [
+   "Headache (about 13%)",
+   "Cardiovascular: hypotension, reflex tachycardia",
+   "Nausea and vomiting",
+   "Phlebitis at peripheral sites"
+  ],
+  "serious": [
+   "Excessive hypotension in acute stroke or ICH",
+   "Angina or worsening heart failure",
+   "AV block (rare)",
+   "Thrombocytopenia (rare)"
+  ]
+ },
+ "interactions": [
+  "CYP3A4 inhibitors and cimetidine: higher levels",
+  "Ciclosporin and tacrolimus: levels rise; monitor",
+  "Other antihypertensives and sedatives: additive hypotension",
+  "Beta blockers: generally fine but watch in heart failure"
+ ],
+ "contra": [
+  "Advanced aortic stenosis",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Heart failure",
+  "Abrupt beta-blocker withdrawal is not covered",
+  "Large fluid volume with dilute solutions"
+ ],
+ "boxed": [],
+ "admin": [
+  "Dilute 25 mg vials in 240 mL to 0.1 mg/mL, or use premixed bags",
+  "Central line or large peripheral vein; change a peripheral site every 12 hours",
+  "Infusion pump only"
+ ],
+ "monitor": [
+  "Blood pressure every 5 to 15 minutes while titrating",
+  "Heart rate",
+  "Infusion site",
+  "Fluid balance"
+ ],
+ "refs": [
+  "d04_nicardipine_iv",
+  "aha_ich",
+  "aha_ais2019",
+  "d04_aap_htn"
+ ],
+ "check": [
+  "Availability of IV nicardipine in India is limited; confirm local stock",
+  "Paediatric doses confirmed from a secondary summary of the AAP 2017 table"
+ ]
+}

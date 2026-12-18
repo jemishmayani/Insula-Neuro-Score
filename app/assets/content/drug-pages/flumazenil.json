@@ -1,0 +1,120 @@
+{
+ "summary": "Competitive benzodiazepine antagonist used to reverse benzodiazepine sedation after procedures. Avoid in patients on benzodiazepines for seizures or raised ICP and in mixed overdoses, as it can trigger seizures.",
+ "adult": [
+  {
+   "for": "Reversal of procedural or anaesthetic sedation",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.2 mg over 15 seconds",
+      "After 45 seconds, 0.2 mg every 60 seconds as needed",
+      "Maximum 1 mg total (usual 0.6 to 1 mg)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Known pure benzodiazepine overdose (selected cases only)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.2 mg over 30 seconds, then 0.3 mg, then 0.5 mg every minute",
+      "Maximum 3 mg (rarely 5 mg); no response by 5 mg suggests another cause"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Resedation",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Repeat at 20-minute intervals, no more than 1 mg at once and no more than 3 mg per hour"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Reversal of procedural sedation, age 1 to 17",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.01 mg/kg (maximum 0.2 mg) over 15 seconds",
+      "Repeat every 60 seconds up to 4 more times",
+      "Total maximum 0.05 mg/kg or 1 mg, whichever is lower"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established under 1 year, for overdose or for neonatal resuscitation.",
+ "renal": [
+  "No dose change; kinetics unaffected even on haemodialysis"
+ ],
+ "hepatic": [
+  "Usual first dose",
+  "Reduce the size or frequency of repeat doses; clearance falls to a quarter in severe disease"
+ ],
+ "pregnancy": [
+  "Human data lacking; use only if benefit justifies risk",
+  "Not recommended during labour and delivery"
+ ],
+ "lactation": [
+  "Unknown whether it enters milk; use with caution"
+ ],
+ "moa": "Competes with benzodiazepines at the GABA-A receptor benzodiazepine site and reverses sedation and amnesia. Its short half-life (about 1 hour) means resedation can follow with long-acting benzodiazepines. It does not reliably reverse respiratory depression.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea and vomiting",
+   "CNS: dizziness, agitation, anxiety, headache",
+   "Sweating, flushing, pain at the injection site"
+  ],
+  "serious": [
+   "Seizures, especially with long-term benzodiazepine use, epilepsy or mixed overdose",
+   "Acute benzodiazepine withdrawal",
+   "Arrhythmias in tricyclic overdose",
+   "Resedation and hypoventilation after the effect wears off"
+  ]
+ },
+ "interactions": [
+  "Tricyclics and other proconvulsant drugs in mixed overdose: seizures and arrhythmias",
+  "Non-benzodiazepine hypnotics (zolpidem, zopiclone): also reversed",
+  "Does not reverse opioids, alcohol, barbiturates or general anaesthetics"
+ ],
+ "contra": [
+  "Benzodiazepine given for a life-threatening condition, such as status epilepticus or raised ICP",
+  "Signs of serious tricyclic antidepressant overdose",
+  "Hypersensitivity to flumazenil or benzodiazepines"
+ ],
+ "cautions": [
+  "Head injury: may provoke seizures or alter cerebral blood flow",
+  "Long-term benzodiazepine use, epilepsy, panic disorder",
+  "Ensure the airway and breathing are supported before relying on reversal"
+ ],
+ "boxed": [
+  "Seizures have been reported, most often in long-term benzodiazepine users and in overdoses with tricyclics. Be ready to manage seizures and titrate to the lowest effective dose."
+ ],
+ "admin": [
+  "Give through a free-running IV line into a large vein to reduce pain",
+  "Small repeated doses, not a single bolus",
+  "Compatible with saline, glucose 5% and Hartmann's; discard after 24 hours"
+ ],
+ "monitor": [
+  "Conscious level, breathing and oxygen saturation for at least 2 hours",
+  "Seizure activity",
+  "ECG in overdose"
+ ],
+ "refs": [
+  "r3a_flumazenil",
+  "ncs_se"
+ ],
+ "check": [
+  "Advice against routine use in undifferentiated overdose comes from toxicology teaching rather than the label"
+ ]
+}

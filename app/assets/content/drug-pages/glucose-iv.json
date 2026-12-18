@@ -1,0 +1,120 @@
+{
+ "summary": "Concentrated IV glucose to treat hypoglycaemia and to accompany insulin for hyperkalaemia. In brain injury, use isotonic maintenance fluids and give concentrated glucose only to treat proven low glucose, after thiamine in at-risk patients.",
+ "adult": [
+  {
+   "for": "Hypoglycaemia (glucose below 70 mg/dL, 3.9 mmol/L)",
+   "routes": [
+    {
+     "route": "IV (50%, 25% or 10%)",
+     "lines": [
+      "10 to 25 g IV: 20 to 50 mL of 50%, or 100 to 250 mL of 10%",
+      "Recheck in 15 minutes and repeat if still low",
+      "Follow with 5 to 10% glucose infusion if the cause persists"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "With insulin for hyperkalaemia",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "25 g glucose with 10 units soluble insulin",
+      "10% glucose 50 mL/h for 5 hours if baseline glucose is below 126 mg/dL (7 mmol/L)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "DKA once glucose falls below 250 mg/dL",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Add 5 to 10% glucose alongside saline while insulin continues"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Hypoglycaemia",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "10% glucose 2 mL/kg (0.2 g/kg) as a bolus, then infusion",
+      "50% is not for children under 2 years; dilute or use 10%"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; watch fluid and sodium"
+ ],
+ "hepatic": [
+  "Liver failure causes hypoglycaemia; may need continuous glucose"
+ ],
+ "pregnancy": [
+  "Safe when needed; maternal hyperglycaemia at delivery causes neonatal hypoglycaemia"
+ ],
+ "lactation": [
+  "Compatible"
+ ],
+ "moa": "Supplies glucose directly, the main fuel for the brain, restoring blood glucose within minutes. With insulin it drives potassium into cells while preventing hypoglycaemia.",
+ "adverse": {
+  "common": [
+   "Metabolic: hyperglycaemia, glycosuria",
+   "Local: phlebitis and pain with 50%",
+   "Electrolytes: hypokalaemia, hypophosphataemia"
+  ],
+  "serious": [
+   "Hyponatraemia and cerebral oedema from glucose-containing hypotonic fluids",
+   "Extravasation injury with concentrated solutions",
+   "Wernicke encephalopathy if given before thiamine in deficient patients",
+   "Hyperosmolar state and refeeding syndrome"
+  ]
+ },
+ "interactions": [
+  "Insulin and sulfonylureas: treated hypoglycaemia may recur",
+  "Corticosteroids: worsen hyperglycaemia",
+  "Blood products: do not give through the same line (haemolysis, clumping)"
+ ],
+ "contra": [
+  "Intracranial or intraspinal haemorrhage (50% label), unless treating hypoglycaemia",
+  "Severe dehydration",
+  "Alcohol withdrawal without thiamine first"
+ ],
+ "cautions": [
+  "Raised ICP and cerebral oedema: avoid as maintenance fluid",
+  "Diabetes and stress hyperglycaemia",
+  "Refeeding risk: start slowly with thiamine"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give 50% into a large or central vein; maximum 0.5 g/kg/h",
+  "Thiamine 100 mg IV before glucose in malnourished or alcohol-dependent patients",
+  "Check the strength before giving (10%, 25%, 50%)"
+ ],
+ "monitor": [
+  "Capillary glucose 15 minutes after treatment, then hourly until stable",
+  "Sodium, potassium and phosphate on infusions",
+  "Infusion site"
+ ],
+ "refs": [
+  "el_d50",
+  "el_ada_hosp",
+  "el_ukka_k",
+  "d05_hhs2024",
+  "ismp_high",
+  "pi"
+ ],
+ "check": [
+  "Paediatric 2 mL/kg of 10% glucose is standard resuscitation teaching, not a label dose",
+  "Thiamine 100 mg before glucose is general teaching; dosing differs by protocol"
+ ]
+}

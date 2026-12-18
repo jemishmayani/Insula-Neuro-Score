@@ -1,0 +1,131 @@
+{
+ "summary": "Keto analogue of carbamazepine used for focal epilepsy and off-label for trigeminal neuralgia. Fewer interactions and less marrow toxicity than carbamazepine, but more hyponatraemia.",
+ "adult": [
+  {
+   "for": "Focal epilepsy, add-on",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 300 mg twice daily; increase by up to 600 mg/day each week",
+      "Recommended 1200 mg/day; 2400 mg/day is effective but poorly tolerated"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Focal epilepsy, monotherapy",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 300 mg twice daily; increase by 300 mg/day every third day to 1200 mg/day",
+      "When converting from another drug, up to 2400 mg/day while withdrawing it over 3 to 6 weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Trigeminal neuralgia (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "300 to 1800 mg/day in 2 or 3 doses, increased gradually by response"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Focal epilepsy, 4 to 16 years",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 8 to 10 mg/kg/day in 2 doses (not above 600 mg/day)",
+      "Add-on target over 2 weeks: 900 mg/day at 20 to 29 kg, 1200 mg/day at 29 to 39 kg, 1800 mg/day above 39 kg",
+      "Monotherapy: increase by 5 mg/kg/day every third day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Focal epilepsy, 2 to under 4 years (add-on)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 8 to 10 mg/kg/day (16 to 20 mg/kg/day if under 20 kg) in 2 doses; maximum 60 mg/kg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "CrCl below 30 mL/min: start at half the usual dose (300 mg/day) and increase slowly"
+ ],
+ "hepatic": [
+  "Mild to moderate: no change",
+  "Severe: not studied; use with caution"
+ ],
+ "pregnancy": [
+  "Data suggest a lower malformation risk than carbamazepine, but fewer exposures are recorded",
+  "Levels of the active metabolite fall in pregnancy: monitor"
+ ],
+ "lactation": [
+  "Passes into milk; watch the infant for drowsiness and poor feeding"
+ ],
+ "moa": "Prodrug rapidly reduced to its active metabolite (MHD), which blocks voltage-gated sodium channels. It avoids the epoxide pathway and is a weaker enzyme inducer than carbamazepine.",
+ "adverse": {
+  "common": [
+   "Neurological: dizziness, somnolence, diplopia, ataxia, headache",
+   "Gastrointestinal: nausea and vomiting",
+   "Fatigue"
+  ],
+  "serious": [
+   "Electrolytes: hyponatraemia (below 125 mmol/L in about 2.5%), more than with carbamazepine",
+   "Skin: SJS and TEN, higher with HLA-B*1502",
+   "DRESS and multi-organ hypersensitivity",
+   "Blood: rare agranulocytosis or pancytopenia",
+   "Anaphylaxis and angioedema"
+  ]
+ },
+ "interactions": [
+  "Hormonal contraceptives become less effective: add or switch to a non-hormonal method",
+  "Carbamazepine, phenytoin and phenobarbital lower MHD levels",
+  "Above 1200 mg/day can raise phenytoin levels by up to about 40%",
+  "Diuretics, desmopressin and SSRIs: more hyponatraemia"
+ ],
+ "contra": [
+  "Hypersensitivity to oxcarbazepine or eslicarbazepine"
+ ],
+ "cautions": [
+  "Previous carbamazepine hypersensitivity: about a quarter to a third cross-react",
+  "Asian ancestry, including Indian: consider HLA-B*1502 testing",
+  "Elderly and patients on sodium-lowering drugs"
+ ],
+ "boxed": [],
+ "admin": [
+  "Oral twice daily, with or without food",
+  "Tablets and suspension are interchangeable at the same dose",
+  "Withdraw gradually"
+ ],
+ "monitor": [
+  "Sodium during maintenance, closely in the elderly and with other sodium-lowering drugs",
+  "Rash in the first months",
+  "Kidney function for dosing"
+ ],
+ "refs": [
+  "sa_trileptal_pi",
+  "sa_ean_tn",
+  "d01_mhra_asm2021",
+  "d01_lactmed",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Paediatric doses are from the Trileptal label as previously summarised; label not re-fetched for this page"
+ ]
+}

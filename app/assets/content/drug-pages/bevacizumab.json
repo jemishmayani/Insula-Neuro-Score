@@ -1,0 +1,83 @@
+{
+ "summary": "Anti-VEGF monoclonal antibody given intravenously. In neuro practice it is used for recurrent glioblastoma and, off-label, for symptomatic radiation necrosis.",
+ "adult": [
+  {
+   "for": "Recurrent glioblastoma",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "10 mg/kg every 2 weeks",
+      "First infusion over 90 minutes, then 60 and 30 minutes if tolerated"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Symptomatic radiation necrosis (off-label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "7.5 mg/kg every 3 weeks for 4 doses (Levin 2011 trial regimen)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not licensed for children; safety not established.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Can cause fetal harm; avoid. Use contraception during treatment and for 6 months after"
+ ],
+ "lactation": [
+  "Advise against breastfeeding during treatment and for 6 months after the last dose"
+ ],
+ "moa": "Binds VEGF-A so it cannot activate its receptors. New vessel growth and leakiness fall, which reduces contrast enhancement and oedema around tumours and necrosis.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: hypertension",
+   "Kidney: proteinuria",
+   "General: fatigue, headache, epistaxis"
+  ],
+  "serious": [
+   "Gastrointestinal perforation",
+   "Poor wound healing",
+   "Haemorrhage, including intracranial",
+   "Arterial thromboembolism",
+   "Posterior reversible encephalopathy syndrome"
+  ]
+ },
+ "interactions": [
+  "Anticoagulants and antiplatelets: more bleeding",
+  "Chemotherapy combinations: more neutropenia"
+ ],
+ "contra": [
+  "Hypersensitivity to bevacizumab"
+ ],
+ "cautions": [
+  "Recent surgery or unhealed wounds",
+  "Uncontrolled hypertension",
+  "Recent arterial thrombosis or bleeding"
+ ],
+ "boxed": [],
+ "admin": [
+  "Dilute in 0.9% sodium chloride; do not mix with glucose solutions",
+  "Stop 28 days before elective surgery and wait 28 days after surgery"
+ ],
+ "monitor": [
+  "Blood pressure before each infusion",
+  "Urine protein",
+  "Neurological signs of bleeding or PRES"
+ ],
+ "refs": [
+  "r4_avastin",
+  "r4_levin2011"
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "summary": "Macrolide (azalide) antibiotic with a very long tissue half-life. It treats community-acquired pneumonia and is the choice for scrub typhus in pregnancy and young children. It can worsen myasthenia gravis and prolong the QT interval.",
+ "adult": [
+  {
+   "for": "Scrub typhus or other rickettsial disease",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "500 mg once daily for 5 days (DHR-ICMR)"
+     ]
+    },
+    {
+     "route": "IV, severe disease",
+     "lines": [
+      "500 mg in 250 mL saline over 1 hour once daily for 1 to 2 days, then oral to complete 5 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Community-acquired pneumonia",
+   "routes": [
+    {
+     "route": "IV, then oral",
+     "lines": [
+      "500 mg IV once daily for at least 2 days, then 500 mg orally daily to complete 7 to 10 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Rickettsial disease",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 mg/kg once daily for 5 days (DHR-ICMR); maximum 500 mg a dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; use with care if GFR is below 10 mL/min"
+ ],
+ "hepatic": [
+  "Avoid in severe liver disease; stop if hepatitis develops"
+ ],
+ "pregnancy": [
+  "Preferred drug for rickettsial disease in pregnancy (DHR-ICMR)",
+  "Widely used in pregnancy without a clear signal of harm"
+ ],
+ "lactation": [
+  "Small amounts in milk; watch the infant for diarrhoea, thrush and vomiting"
+ ],
+ "moa": "Binds the 50S ribosomal subunit and blocks translocation, stopping bacterial protein synthesis. It concentrates in cells and tissues and is released slowly, which allows short courses.",
+ "adverse": {
+  "common": [
+   "Gut: nausea, diarrhoea, abdominal pain",
+   "IV site: pain and inflammation",
+   "Headache, dizziness"
+  ],
+  "serious": [
+   "QT prolongation and torsades de pointes",
+   "Hepatitis and cholestatic jaundice",
+   "Severe skin reactions (Stevens-Johnson syndrome, TEN, DRESS)",
+   "Worsening or unmasking of myasthenia gravis",
+   "Clostridioides difficile diarrhoea; pyloric stenosis in young infants"
+  ]
+ },
+ "interactions": [
+  "QT-prolonging drugs (haloperidol, ondansetron, quinolones, amiodarone): additive risk",
+  "Warfarin: INR may rise",
+  "Digoxin and colchicine: levels may rise",
+  "Aluminium or magnesium antacids: take oral azithromycin apart from them"
+ ],
+ "contra": [
+  "Hypersensitivity to azithromycin, erythromycin or any macrolide",
+  "Past cholestatic jaundice or liver dysfunction with azithromycin"
+ ],
+ "cautions": [
+  "Myasthenia gravis: avoid in crisis where an alternative exists",
+  "Long QT, low potassium or magnesium, bradycardia",
+  "Liver disease"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV: dilute to 1 mg/mL over 3 hours or 2 mg/mL over 1 hour",
+  "Never give as an IV bolus or IM",
+  "Oral: with or without food"
+ ],
+ "monitor": [
+  "ECG when QT risk factors are present",
+  "Muscle and bulbar strength in myasthenia gravis",
+  "Liver tests if symptoms develop"
+ ],
+ "refs": [
+  "r3a_icmr_rick",
+  "r3a_azithro_iv",
+  "pi"
+ ],
+ "check": [
+  "Breastfeeding advice rests on general teaching"
+ ]
+}

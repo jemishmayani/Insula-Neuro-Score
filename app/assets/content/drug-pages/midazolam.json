@@ -1,0 +1,212 @@
+{
+ "summary": "Short-acting, water-soluble benzodiazepine. Given IM, buccal or intranasal it stops seizures without IV access, and by infusion it treats refractory status epilepticus and provides ICU and procedural sedation.",
+ "adult": [
+  {
+   "for": "Status epilepticus, no IV access",
+   "routes": [
+    {
+     "route": "IM",
+     "lines": [
+      "10 mg once if over 40 kg; 5 mg if 13 to 40 kg (RAMPART dosing)"
+     ]
+    },
+    {
+     "route": "Buccal or intranasal",
+     "lines": [
+      "10 mg once"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Refractory status epilepticus",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Load 0.2 mg/kg, repeat 0.2 to 0.4 mg/kg boluses every 5 minutes as needed, to a maximum of 2 mg/kg",
+      "Then 0.05 to 2 mg/kg/h, titrated to seizure control or burst suppression on EEG"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Sedation of ventilated ICU patients",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Load 0.01 to 0.05 mg/kg slowly, repeat every 10 to 15 minutes if needed",
+      "Maintain 0.02 to 0.1 mg/kg/h (about 1 to 7 mg/h)",
+      "Reduce the rate by 10 to 25% every few hours to find the lowest effective rate"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Procedural sedation and premedication",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Under 60 years: 1 to 2.5 mg over 2 minutes, wait 2 minutes, then titrate; total above 5 mg rarely needed",
+      "60 years or over, frail or with opioids: no more than 1.5 mg, then 1 mg steps; total above 3.5 mg rarely needed"
+     ]
+    },
+    {
+     "route": "IM",
+     "lines": [
+      "0.07 to 0.08 mg/kg (about 5 mg) up to 1 hour before surgery; 2 to 3 mg in older patients"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Status epilepticus, no IV access",
+   "routes": [
+    {
+     "route": "Buccal (Buccolam)",
+     "lines": [
+      "3 months to under 1 year: 2.5 mg (under 6 months in hospital only)",
+      "1 to under 5 years: 5 mg; 5 to under 10 years: 7.5 mg; 10 years and over: 10 mg",
+      "Seek help if the seizure has not stopped 10 minutes after the dose"
+     ]
+    },
+    {
+     "route": "IM",
+     "lines": [
+      "13 to 40 kg: 5 mg; over 40 kg: 10 mg, single dose"
+     ]
+    },
+    {
+     "route": "Intranasal",
+     "lines": [
+      "0.2 mg/kg, maximum 10 mg (AES 2016)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Refractory status epilepticus",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Load 0.2 mg/kg, then 0.05 to 2 mg/kg/h titrated to EEG, as in adults"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Procedural sedation",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "6 months to 5 years: 0.05 to 0.1 mg/kg, total up to 0.6 mg/kg, usually no more than 6 mg",
+      "6 to 12 years: 0.025 to 0.05 mg/kg, total up to 0.4 mg/kg, usually no more than 10 mg",
+      "12 to 16 years: adult dosing, usually no more than 10 mg"
+     ]
+    },
+    {
+     "route": "IM",
+     "lines": [
+      "0.1 to 0.15 mg/kg; total usually no more than 10 mg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Sedation of ventilated children",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Load 0.05 to 0.2 mg/kg over at least 2 to 3 minutes",
+      "Maintain about 0.06 to 0.12 mg/kg/h, titrated to sedation score",
+      "Neonates: no bolus; start a low-rate infusion only"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Use ideal body weight in obese children.",
+ "renal": [
+  "Active metabolite (alpha-hydroxymidazolam glucuronide) accumulates in kidney failure",
+  "Use lower infusion rates and review sedation daily"
+ ],
+ "hepatic": [
+  "CYP3A4 clearance falls in cirrhosis: half-life about 2.5-fold longer",
+  "Use lower doses; Buccolam is contraindicated in severe hepatic impairment"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; not recommended for obstetric sedation",
+  "Late-pregnancy exposure can cause neonatal sedation and withdrawal",
+  "Treat status epilepticus in pregnancy without delay"
+ ],
+ "lactation": [
+  "Passes into milk in small amounts",
+  "After a single dose, breastfeeding can usually resume once the mother is alert; caution with repeated doses"
+ ],
+ "moa": "Positive allosteric modulator of GABA-A receptors. Water-soluble at the acidic pH of the vial and lipid-soluble at body pH, so it is well absorbed through muscle and mucosa and enters the brain quickly.",
+ "adverse": {
+  "common": [
+   "Neurological: sedation, amnesia, paradoxical agitation",
+   "Cardiovascular: mild fall in blood pressure",
+   "Respiratory: reduced respiratory rate and depth"
+  ],
+  "serious": [
+   "Respiratory depression and apnoea, especially with opioids or in older adults",
+   "Hypotension, severe in neonates after rapid injection",
+   "Prolonged sedation after long infusions, obscuring neurological examination",
+   "Tolerance, delirium and withdrawal after prolonged infusion"
+  ]
+ },
+ "interactions": [
+  "Strong CYP3A4 inhibitors (azoles, clarithromycin, erythromycin, ritonavir, diltiazem, verapamil): much higher levels and long sedation",
+  "CYP3A4 inducers (rifampicin, phenytoin, carbamazepine): lower levels",
+  "Opioids, propofol and other sedatives: additive respiratory depression and hypotension",
+  "Alcohol: additive CNS depression"
+ ],
+ "contra": [
+  "Hypersensitivity to midazolam or benzodiazepines",
+  "Acute narrow-angle glaucoma",
+  "Intrathecal or epidural use (some vials contain benzyl alcohol)",
+  "Buccal product: myasthenia gravis, severe respiratory insufficiency, sleep apnoea, severe hepatic impairment"
+ ],
+ "cautions": [
+  "Vials come as 1 mg/mL and 5 mg/mL: confirm the strength before drawing up",
+  "Older adults, COPD, heart failure: lower and slower doses",
+  "Have flumazenil and airway equipment ready"
+ ],
+ "boxed": [
+  "US label: give only where breathing and circulation are continuously monitored and resuscitation is possible",
+  "US class warning: with opioids, profound sedation, respiratory depression, coma and death",
+  "Neonates: avoid rapid IV injection, which can cause severe hypotension and seizures"
+ ],
+ "admin": [
+  "IV boluses slowly; allow 2 to 3 minutes for peak effect before repeating",
+  "Infusions: dilute in sodium chloride 0.9% or glucose 5%, for example to 1 mg/mL",
+  "Buccal: give into the space between gum and cheek; one dose only by carers",
+  "Wean infusions gradually after several days"
+ ],
+ "monitor": [
+  "Respiratory rate, oxygen saturation, end-tidal CO2 if available",
+  "Blood pressure",
+  "Sedation score; daily sedation interruption where appropriate",
+  "Continuous EEG during refractory status infusions"
+ ],
+ "refs": [
+  "d02_midazolam_us",
+  "d02_buccolam",
+  "rampart",
+  "aes2016",
+  "ncs_se"
+ ],
+ "check": [
+  "Paediatric ICU maintenance rate 0.06 to 0.12 mg/kg/h and neonatal rates: confirm in the full US label section",
+  "Breastfeeding after a single dose rests on general teaching"
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "summary": "Dissociative anaesthetic and NMDA antagonist that keeps blood pressure, airway reflexes and breathing relatively preserved. Popular for intubating shocked or head-injured patients, procedural sedation and as an analgesic adjunct.",
+ "adult": [
+  {
+   "for": "Induction of anaesthesia or RSI",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 to 4.5 mg/kg over about 60 seconds; 2 mg/kg gives 5 to 10 minutes of anaesthesia",
+      "RSI in shock: 1 to 2 mg/kg is commonly used; lower in severe shock"
+     ]
+    },
+    {
+     "route": "IM",
+     "lines": [
+      "6.5 to 13 mg/kg; 9 to 13 mg/kg gives surgical anaesthesia in 3 to 4 minutes for 12 to 25 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance of anaesthesia",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Increments of half to the full induction dose, or 0.1 to 0.5 mg/min by infusion"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Procedural sedation",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "About 1 mg/kg over 30 to 60 seconds, then 0.5 to 1 mg/kg as needed"
+     ]
+    },
+    {
+     "route": "IM",
+     "lines": [
+      "4 to 5 mg/kg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Refractory status epilepticus (off-label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Bolus about 0.5 to 4.5 mg/kg, then infusion up to about 5 mg/kg/h with EEG guidance"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Procedural sedation (ACEP)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1.5 to 2 mg/kg over 30 to 60 seconds; repeat 0.5 to 1 mg/kg if needed"
+     ]
+    },
+    {
+     "route": "IM",
+     "lines": [
+      "4 to 5 mg/kg; repeat 2 to 4 mg/kg after 10 minutes if needed"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "US label: safety under 16 years not established. ACEP advises against dissociative sedation under 3 months.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Hepatic metabolism (CYP2B6, CYP3A4): use caution and titrate",
+  "Repeated or long-term use can cause cholestatic liver injury"
+ ],
+ "pregnancy": [
+  "Limited human data",
+  "Repeated or prolonged anaesthetic exposure in the third trimester may affect fetal brain development (FDA class warning)"
+ ],
+ "lactation": [
+  "No adequate data; breastfeeding can usually resume once the mother has recovered from anaesthesia"
+ ],
+ "moa": "Non-competitive NMDA receptor antagonist, giving dissociative anaesthesia and strong analgesia. Indirect sympathomimetic effects raise heart rate and blood pressure; direct myocardial depression shows when catecholamines are depleted.",
+ "adverse": {
+  "common": [
+   "Psychiatric: emergence reactions, vivid dreams, confusion, agitation",
+   "Cardiovascular: hypertension and tachycardia",
+   "Hypersalivation, nausea and vomiting",
+   "Nystagmus, diplopia, raised muscle tone"
+  ],
+  "serious": [
+   "Laryngospasm",
+   "Respiratory depression with rapid injection or overdose",
+   "Hypotension or cardiac decompensation in catecholamine-depleted patients",
+   "Cystitis and biliary injury with recurrent misuse"
+  ]
+ },
+ "interactions": [
+  "Benzodiazepines, opioids, alcohol and other CNS depressants: profound sedation and respiratory depression",
+  "Theophylline and aminophylline: lower seizure threshold",
+  "Sympathomimetics and thyroid hormones: greater hypertension and tachycardia",
+  "CYP3A4 or CYP2B6 inhibitors and inducers alter levels"
+ ],
+ "contra": [
+  "Patients in whom a significant rise in blood pressure would be dangerous",
+  "Hypersensitivity to ketamine or an excipient"
+ ],
+ "cautions": [
+  "Raised ICP: label advises monitoring; evidence suggests no harm to CPP when ventilation is controlled",
+  "Psychosis or schizophrenia",
+  "Uncontrolled hypertension, ischaemic heart disease, aortic dissection",
+  "Controlled drug: secure storage and records"
+ ],
+ "boxed": [],
+ "admin": [
+  "Available as 10, 50 and 100 mg/mL: dilute 100 mg/mL before IV use",
+  "Give IV induction doses over about 60 seconds",
+  "A small dose of midazolam can reduce emergence reactions in adults",
+  "Keep the room quiet during recovery"
+ ],
+ "monitor": [
+  "Blood pressure, heart rate and ECG",
+  "Airway, oxygen saturation and end-tidal CO2",
+  "Neurological checks when ICP is raised"
+ ],
+ "refs": [
+  "ga_ketalar",
+  "ga_cohen2015",
+  "d02_green2011",
+  "ncs_se"
+ ],
+ "check": [
+  "Refractory status ketamine dosing is from guideline tables and case series, not the label",
+  "Adult procedural sedation 1 mg/kg rests on ACEP and general teaching"
+ ]
+}

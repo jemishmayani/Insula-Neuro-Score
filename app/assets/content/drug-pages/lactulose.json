@@ -1,0 +1,124 @@
+{
+ "summary": "Non-absorbed sugar that acts as an osmotic laxative and lowers blood ammonia. Used for constipation in immobile and ICU patients and for treating and preventing hepatic encephalopathy.",
+ "adult": [
+  {
+   "for": "Constipation, including opioid-related and after spinal cord injury",
+   "routes": [
+    {
+     "route": "Oral solution (about 3.3 g per 5 mL)",
+     "lines": [
+      "Start 15 to 45 mL daily, once or in 2 doses",
+      "Maintenance 15 to 30 mL daily",
+      "Effect may take 2 to 3 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hepatic encephalopathy",
+   "routes": [
+    {
+     "route": "Oral or nasogastric",
+     "lines": [
+      "30 to 45 mL three or four times daily",
+      "Adjust to 2 to 3 soft stools a day",
+      "Hourly 30 to 45 mL doses can be used at first to start a bowel response quickly (US label)"
+     ]
+    },
+    {
+     "route": "Rectal retention enema (US label)",
+     "lines": [
+      "300 mL in 700 mL water or saline, held for 30 to 60 minutes",
+      "Repeat every 4 to 6 hours if needed; switch to oral once the patient can swallow"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Constipation (UK licence)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Under 1 year: up to 5 mL daily",
+      "1 to 6 years: 5 to 10 mL daily",
+      "7 to 14 years: start 15 mL daily, maintenance 10 to 15 mL daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hepatic encephalopathy (US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Infants: 2.5 to 10 mL daily in divided doses",
+      "Older children and adolescents: 40 to 90 mL daily in divided doses, aiming for 2 to 3 soft stools"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; almost none is absorbed"
+ ],
+ "hepatic": [
+  "No dose change; this is a main indication"
+ ],
+ "pregnancy": [
+  "Can be used; systemic exposure is negligible"
+ ],
+ "lactation": [
+  "Can be used; no effect on the breastfed infant is expected"
+ ],
+ "moa": "Passes to the colon unchanged, where bacteria ferment it to short-chain acids. These draw water into the bowel and soften stool. The acid environment traps ammonia as ammonium and favours non-urease bacteria, so less ammonia is absorbed.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: flatulence and bloating in the first days, abdominal cramps",
+   "Nausea, especially with the sweet taste",
+   "Diarrhoea with high doses"
+  ],
+  "serious": [
+   "Dehydration, hypernatraemia and hypokalaemia from profuse diarrhoea at hepatic encephalopathy doses",
+   "Hydrogen build-up with risk of explosion during electrocautery in the bowel"
+  ]
+ },
+ "interactions": [
+  "Antacids and oral antibiotics may blunt colonic acidification",
+  "Other laxatives: loose stools may hide an inadequate lactulose response in encephalopathy",
+  "Diuretics and steroids: add to potassium loss with high doses"
+ ],
+ "contra": [
+  "Galactosaemia",
+  "Bowel obstruction, perforation or risk of perforation",
+  "Hypersensitivity to lactulose"
+ ],
+ "cautions": [
+  "Lactose intolerance and rare sugar malabsorption disorders (product contains some lactose, galactose and fructose)",
+  "Diabetes at hepatic encephalopathy doses",
+  "Unexplained abdominal pain: exclude obstruction first",
+  "Neurocritical care: watch sodium, as diarrhoea-related hypernatraemia confuses osmotherapy targets"
+ ],
+ "boxed": [],
+ "admin": [
+  "Can be diluted in water or juice to mask the taste",
+  "Give through a nasogastric tube when needed",
+  "For bowel procedures with electrocautery, prepare the bowel with a non-fermentable solution"
+ ],
+ "monitor": [
+  "Stool frequency and consistency",
+  "Sodium, potassium and fluid balance at high doses",
+  "Mental state and ammonia trend in hepatic encephalopathy"
+ ],
+ "refs": [
+  "icu_duphalac",
+  "icu_lactulose_us"
+ ],
+ "check": [
+  "Paediatric hepatic encephalopathy doses and the hourly loading approach are from the US lactulose label; confirm against the product used locally"
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "summary": "Synthetic vasopressin V2 agonist. Used for central diabetes insipidus after pituitary surgery or brain injury, and to boost factor VIII and von Willebrand factor in bleeding.",
+ "adult": [
+  {
+   "for": "Central diabetes insipidus",
+   "routes": [
+    {
+     "route": "IV, SC or IM",
+     "lines": [
+      "US: 2 to 4 micrograms daily in 1 or 2 doses",
+      "UK: 1 to 4 micrograms once daily",
+      "Titrate to urine output and sodium; give the next dose when polyuria returns"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Antiplatelet-associated ICH",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.4 micrograms/kg once"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Haemophilia A or type 1 von Willebrand disease",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.3 to 0.4 micrograms/kg over 15 to 30 minutes; US maximum 20 micrograms",
+      "Give 30 minutes before surgery; may repeat every 12 hours",
+      "Response falls with repeated doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Central diabetes insipidus",
+   "routes": [
+    {
+     "route": "IV, SC or IM (UK)",
+     "lines": [
+      "Start 0.4 micrograms once daily in children and infants",
+      "Strict fluid restriction and sodium checks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Haemophilia A or type 1 von Willebrand disease (from 3 months)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.3 micrograms/kg in 10 mL saline (10 kg or less) or 50 mL (over 10 kg)",
+      "Give over 15 to 30 minutes"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "US: contraindicated if CrCl below 50 mL/min",
+  "UK: use with caution; antidiuretic effect is prolonged"
+ ],
+ "hepatic": [
+  "No adjustment"
+ ],
+ "pregnancy": [
+  "Long experience without clear harm",
+  "Monitor blood pressure; pre-eclampsia risk noted"
+ ],
+ "lactation": [
+  "Negligible transfer to milk; compatible with breastfeeding"
+ ],
+ "moa": "Stimulates V2 receptors in the collecting duct, increasing water reabsorption. It also releases factor VIII and von Willebrand factor from endothelium, which improves platelet adhesion. It has little vasopressor effect.",
+ "adverse": {
+  "common": [
+   "Headache, facial flushing, abdominal cramps, nausea",
+   "Fluid retention"
+  ],
+  "serious": [
+   "Hyponatraemia with seizures, coma or death",
+   "Thrombosis with haemostatic use",
+   "Hypotension with reflex tachycardia, or hypertension",
+   "Anaphylaxis (rare, IV)"
+  ]
+ },
+ "interactions": [
+  "SSRIs, tricyclics, carbamazepine, oxcarbazepine, lamotrigine, opioids, thiazides, NSAIDs: more hyponatraemia",
+  "Loop diuretics and glucocorticoids: contraindicated in the US label",
+  "Other vasoconstrictors: may need a lower dose"
+ ],
+ "contra": [
+  "Hyponatraemia now or in the past, or SIADH",
+  "Habitual or psychogenic polydipsia",
+  "Heart failure or conditions needing diuretics",
+  "Type 2B von Willebrand disease (haemostatic use)",
+  "CrCl below 50 mL/min (US)"
+ ],
+ "cautions": [
+  "Raised intracranial pressure: fluid retention may worsen it",
+  "Infants and older adults: higher hyponatraemia risk",
+  "Coronary or hypertensive heart disease"
+ ],
+ "boxed": [
+  "Can cause severe hyponatraemia; confirm normal sodium before starting and check it within 7 days and periodically"
+ ],
+ "admin": [
+  "For DI give undiluted IV or SC",
+  "For haemostasis dilute in 50 mL saline and infuse over 15 to 30 minutes",
+  "Restrict fluids from 1 hour before to 8 hours after a dose"
+ ],
+ "monitor": [
+  "Serum sodium every 6 to 12 hours in acute DI",
+  "Urine output, urine osmolality and fluid balance",
+  "Blood pressure during infusion",
+  "Factor VIII and VWF levels with repeated haemostatic doses"
+ ],
+ "refs": [
+  "d04_ddavp_us",
+  "d04_ddavp_uk",
+  "frontera2016"
+ ],
+ "check": [
+  "Benefit of desmopressin in antiplatelet ICH is uncertain; guideline support is weak"
+ ]
+}

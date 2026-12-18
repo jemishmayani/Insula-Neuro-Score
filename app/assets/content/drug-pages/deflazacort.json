@@ -1,0 +1,86 @@
+{
+ "summary": "Oral glucocorticoid licensed in the US for Duchenne muscular dystrophy from age 2. It slows loss of muscle strength.",
+ "adult": [
+  {
+   "for": "Duchenne muscular dystrophy (older patients continuing treatment)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "0.9 mg/kg once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Duchenne muscular dystrophy, age 2 and over",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "0.9 mg/kg once daily",
+      "Start before motor decline begins (care consensus)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "No change in mild to moderate impairment; not studied in severe impairment"
+ ],
+ "pregnancy": [
+  "Corticosteroids may affect the fetus; use only if needed"
+ ],
+ "lactation": [
+  "Corticosteroids pass into milk; use the lowest dose"
+ ],
+ "moa": "Prodrug of an active glucocorticoid that binds the glucocorticoid receptor and dampens inflammation and muscle fibre damage in dystrophic muscle. About 6 mg is equivalent to 5 mg prednisolone.",
+ "adverse": {
+  "common": [
+   "Cushingoid appearance and weight gain",
+   "Irritability and behaviour change",
+   "Hirsutism, erythema",
+   "Frequent urination"
+  ],
+  "serious": [
+   "Adrenal suppression",
+   "Cataract",
+   "Osteoporosis and vertebral fractures",
+   "Growth suppression",
+   "Serious skin reactions (rare)"
+  ]
+ },
+ "interactions": [
+  "Strong or moderate CYP3A4 inhibitors: give one third of the dose",
+  "Strong or moderate inducers: avoid",
+  "Live vaccines"
+ ],
+ "contra": [
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Infections",
+  "Diabetes",
+  "Behaviour problems"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give once daily with or without food; tablets can be crushed into applesauce"
+ ],
+ "monitor": [
+  "Height, weight and blood pressure",
+  "Glucose",
+  "Eye checks for cataract",
+  "Bone health"
+ ],
+ "refs": [
+  "r4_emflaza",
+  "r4_birnkrant2018"
+ ]
+}

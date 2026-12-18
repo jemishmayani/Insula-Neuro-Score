@@ -1,0 +1,129 @@
+{
+ "summary": "Weak NMDA antagonist with dopaminergic action, used in Parkinson's disease and levodopa-induced dyskinesia. Also used off-label to speed recovery in disorders of consciousness after traumatic brain injury.",
+ "adult": [
+  {
+   "for": "Parkinson's disease and dyskinesia",
+   "routes": [
+    {
+     "route": "Oral capsule or tablet",
+     "lines": [
+      "100 mg once daily for 1 week, then 100 mg twice daily",
+      "Increase at intervals of at least 1 week; maximum 400 mg/day",
+      "Over 65 years: lowest effective dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Disorders of consciousness after severe TBI (off-label)",
+   "routes": [
+    {
+     "route": "Oral or nasogastric",
+     "lines": [
+      "Trial regimen: 100 mg twice daily for 2 weeks",
+      "If no improvement: 150 mg twice daily in week 3, 200 mg twice daily in week 4"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Influenza A and herpes zoster (UK licence)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Influenza: 100 mg daily for 4 to 5 days; prophylaxis 100 mg daily, usually up to 6 weeks",
+      "Herpes zoster: 100 mg twice daily for 14 days, a further 14 days if pain persists"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Influenza A, over 10 years (UK)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "100 mg daily for the same duration as adults",
+      "Under 10 years: dose not established"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "CrCl above 35 mL/min: usual dose",
+  "CrCl 15 to 35 mL/min: 100 mg every 2 to 3 days",
+  "CrCl under 15 mL/min: contraindicated; not removed by dialysis"
+ ],
+ "hepatic": [
+  "No specific dose change; use with caution"
+ ],
+ "pregnancy": [
+  "Contraindicated in the UK SmPC, including women trying to conceive"
+ ],
+ "lactation": [
+  "Passes into milk with reported infant effects; do not breastfeed"
+ ],
+ "moa": "Increases dopamine release and blocks its reuptake, and blocks NMDA glutamate receptors, which explains its benefit in levodopa-induced dyskinesia. It also blocks the influenza A M2 ion channel.",
+ "adverse": {
+  "common": [
+   "Skin: livedo reticularis",
+   "Cardiovascular: ankle oedema, postural hypotension",
+   "Nervous system: dizziness, insomnia, nightmares",
+   "Anticholinergic-like: dry mouth, constipation"
+  ],
+  "serious": [
+   "Hallucinations, confusion and psychosis, especially in older people and kidney impairment",
+   "Seizures",
+   "Corneal oedema and blurred vision",
+   "Impulse control disorders",
+   "Suicidal ideation",
+   "Neuroleptic malignant-like syndrome on abrupt withdrawal"
+  ]
+ },
+ "interactions": [
+  "Anticholinergics and levodopa: more confusion and hallucinations",
+  "Memantine and other NMDA antagonists: CNS toxicity",
+  "Antipsychotics: may worsen psychosis",
+  "Hydrochlorothiazide with triamterene or amiloride: raised amantadine levels",
+  "Alcohol and CNS depressants: additive effects"
+ ],
+ "contra": [
+  "Epilepsy or history of convulsions",
+  "History of gastric ulcer",
+  "Severe kidney disease (CrCl under 15 mL/min)",
+  "Pregnancy",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Older adults and kidney impairment: accumulation",
+  "Untreated angle-closure glaucoma",
+  "Heart failure or peripheral oedema",
+  "Psychiatric history"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give the last dose by mid-afternoon to limit insomnia",
+  "Withdraw gradually, for example halving the dose weekly",
+  "Effect in Parkinson's may wane after months"
+ ],
+ "monitor": [
+  "Creatinine clearance for dosing",
+  "Confusion and hallucinations",
+  "Oedema and skin",
+  "Level of consciousness scores when used after TBI"
+ ],
+ "refs": [
+  "r3n_amantadine",
+  "nm_nice_ng71",
+  "d08_giacino2012"
+ ],
+ "check": [
+  "TBI regimen is from a single trial and AAN 2018 guidance; not licensed",
+  "Adamantane-resistant influenza is now common; check current national advice before antiviral use"
+ ]
+}

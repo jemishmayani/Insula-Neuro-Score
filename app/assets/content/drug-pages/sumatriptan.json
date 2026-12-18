@@ -1,0 +1,134 @@
+{
+ "summary": "Serotonin 5-HT1B/1D agonist for acute migraine and, by injection or nasal spray, acute cluster headache. Subcutaneous sumatriptan is one of the standard parenteral migraine treatments in the emergency department.",
+ "adult": [
+  {
+   "for": "Acute migraine",
+   "routes": [
+    {
+     "route": "Oral tablet",
+     "lines": [
+      "50 to 100 mg; 25 mg in the US label",
+      "Repeat after at least 2 hours only if the headache returns after a response",
+      "Maximum 200 mg in 24 hours (US) or 300 mg (UK)"
+     ]
+    },
+    {
+     "route": "Subcutaneous injection",
+     "lines": [
+      "6 mg; a second dose after at least 1 hour only if the first helped",
+      "Maximum 12 mg in 24 hours"
+     ]
+    },
+    {
+     "route": "Nasal spray",
+     "lines": [
+      "5, 10 or 20 mg into one nostril; repeat after at least 2 hours",
+      "Maximum 40 mg in 24 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute cluster headache",
+   "routes": [
+    {
+     "route": "Subcutaneous injection",
+     "lines": [
+      "6 mg at attack onset; repeat after 1 hour if needed; maximum 12 mg in 24 hours",
+      "NICE also lists nasal triptans and high-flow oxygen"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Acute migraine, 12 to 17 years",
+   "routes": [
+    {
+     "route": "Nasal spray",
+     "lines": [
+      "10 mg into one nostril",
+      "NICE prefers a nasal triptan to an oral one at this age"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Oral tablets are not recommended under 18 in the UK. Not established under 12.",
+ "renal": [
+  "Use with caution; no set dose change"
+ ],
+ "hepatic": [
+  "Mild to moderate: maximum single oral dose 50 mg",
+  "Severe: contraindicated"
+ ],
+ "pregnancy": [
+  "Registry data from many first-trimester exposures show no clear rise in malformations",
+  "Use if the benefit outweighs the risk"
+ ],
+ "lactation": [
+  "Passes into milk in small amounts; UK advises avoiding breastfeeding for 12 hours after a dose and discarding milk"
+ ],
+ "moa": "Agonist at 5-HT1B receptors on cranial blood vessels, causing vasoconstriction, and at 5-HT1D receptors on trigeminal nerve endings, blocking release of CGRP and other inflammatory neuropeptides.",
+ "adverse": {
+  "common": [
+   "Sensory: tingling, warmth, flushing",
+   "Chest, throat, neck or jaw tightness, usually not cardiac",
+   "Nervous system: dizziness, drowsiness",
+   "Local: injection-site pain; bad taste with nasal spray"
+  ],
+  "serious": [
+   "Myocardial ischaemia, infarction and arrhythmias, rarely without known heart disease",
+   "Stroke and cerebral haemorrhage",
+   "Serotonin syndrome",
+   "Seizures",
+   "Medication-overuse headache with use on 10 or more days a month"
+  ]
+ },
+ "interactions": [
+  "MAO-A inhibitors: contraindicated; sumatriptan levels rise sharply",
+  "Ergotamine, dihydroergotamine or another triptan within 24 hours: additive vasospasm",
+  "SSRIs, SNRIs, tricyclics, tramadol, linezolid: serotonin syndrome",
+  "Lithium: possible serotonin toxicity"
+ ],
+ "contra": [
+  "Ischaemic heart disease or coronary vasospasm",
+  "Previous stroke or TIA",
+  "Peripheral vascular disease or ischaemic bowel",
+  "Uncontrolled hypertension",
+  "Hemiplegic migraine or migraine with brainstem aura",
+  "Wolff-Parkinson-White or other accessory pathway arrhythmia",
+  "MAO-A inhibitor within 2 weeks; ergot or another triptan within 24 hours",
+  "Severe hepatic impairment"
+ ],
+ "cautions": [
+  "Cardiovascular risk factors: assess before first dose",
+  "Epilepsy",
+  "Sulfonamide allergy",
+  "Over 65 years: not recommended in the UK"
+ ],
+ "boxed": [],
+ "admin": [
+  "Take at the start of the headache phase, not during the aura",
+  "Injection: thigh or upper arm",
+  "Combine an oral triptan with an NSAID or paracetamol, and add an antiemetic (NICE)",
+  "Exclude secondary headache before treating a new or changed headache as migraine"
+ ],
+ "monitor": [
+  "Cardiovascular risk before first dose",
+  "Days of acute medicine use each month",
+  "Blood pressure in hypertension"
+ ],
+ "refs": [
+  "d08_imigran_uk",
+  "mi_imitrex_tab",
+  "mi_imitrex_inj",
+  "mi_imitrex_ns",
+  "mi_nice_cg150",
+  "mi_orr2016"
+ ],
+ "check": [
+  "Adolescent 10 mg nasal dose rests on NICE CG150 and UK nasal spray licensing; confirm product licence locally"
+ ]
+}

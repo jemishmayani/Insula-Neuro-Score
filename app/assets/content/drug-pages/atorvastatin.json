@@ -1,0 +1,130 @@
+{
+ "summary": "High-intensity statin used for secondary prevention after ischaemic stroke or TIA and for cardiovascular prevention and hyperlipidaemia. Taken once daily at any time.",
+ "adult": [
+  {
+   "for": "After ischaemic stroke or TIA of atherosclerotic origin",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "80 mg once daily, as used in SPARCL",
+      "Aim for LDL cholesterol below 70 mg/dL; add ezetimibe if the target is not reached (AHA 2021)",
+      "Recheck lipids 4 to 12 weeks after starting or changing the dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hyperlipidaemia and cardiovascular prevention",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 10 to 20 mg once daily; 40 mg if LDL needs to fall by more than 45%",
+      "Range 10 to 80 mg once daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Dose ceilings with interacting drugs (label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Clarithromycin, itraconazole, letermovir, several boosted HIV protease inhibitors: maximum 20 mg daily",
+      "Nelfinavir: maximum 40 mg daily",
+      "Ciclosporin, gemfibrozil, tipranavir with ritonavir: avoid the combination"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Heterozygous familial hypercholesterolaemia, age 10 and over",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 10 mg once daily",
+      "Maximum 20 mg once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; levels are not affected by kidney function",
+  "Not removed by haemodialysis",
+  "Watch for myopathy, which is commoner in kidney impairment"
+ ],
+ "hepatic": [
+  "Contraindicated in acute liver failure and decompensated cirrhosis",
+  "Exposure rises sharply in chronic alcoholic liver disease; use with care",
+  "Stop if serious liver injury develops"
+ ],
+ "pregnancy": [
+  "Stop once pregnancy is recognised, unless the patient's cardiovascular risk clearly needs continued treatment",
+  "Cohort data have not shown a clear rise in malformations, but data are limited"
+ ],
+ "lactation": [
+  "Breastfeeding is not recommended during treatment (label)"
+ ],
+ "moa": "Blocks HMG-CoA reductase, the rate-limiting step in liver cholesterol synthesis. Liver cells respond by making more LDL receptors, so more LDL is cleared from blood. Plaque stabilising effects add to the benefit after stroke.",
+ "adverse": {
+  "common": [
+   "Musculoskeletal: myalgia, arthralgia, pain in the limbs",
+   "Gastrointestinal: diarrhoea, dyspepsia",
+   "Infection: nasopharyngitis and urinary infection reported more than placebo",
+   "Metabolic: small rise in HbA1c and fasting glucose"
+  ],
+  "serious": [
+   "Myopathy and rhabdomyolysis, more likely over 65, with hypothyroidism, kidney impairment or interacting drugs",
+   "Immune-mediated necrotising myopathy, which persists after stopping",
+   "Hepatic failure (rare)",
+   "More haemorrhagic strokes with 80 mg in SPARCL, especially after a previous haemorrhage"
+  ]
+ },
+ "interactions": [
+  "Strong CYP3A4 inhibitors (clarithromycin, itraconazole, ritonavir): higher levels and myopathy; cap the dose",
+  "Ciclosporin and gemfibrozil: avoid",
+  "Fusidic acid (systemic): rhabdomyolysis reported; pause the statin",
+  "Colchicine and fibrates: added myopathy risk",
+  "Rifampicin: give at the same time as atorvastatin, because a delayed dose loses effect",
+  "Large amounts of grapefruit juice: higher levels"
+ ],
+ "contra": [
+  "Acute liver failure or decompensated cirrhosis",
+  "Hypersensitivity to atorvastatin"
+ ],
+ "cautions": [
+  "Previous haemorrhagic stroke or lacunar infarct: weigh the 80 mg dose",
+  "Untreated hypothyroidism, heavy alcohol use, older age",
+  "Aneurysmal SAH: do not start a statin just to prevent vasospasm (AHA 2023); continue one already prescribed"
+ ],
+ "boxed": [],
+ "admin": [
+  "Once daily at any time, with or without food",
+  "Missed dose: skip it and take the next at the usual time",
+  "NICE advises continuing an existing statin in acute stroke and starting a new one after about 48 hours"
+ ],
+ "monitor": [
+  "Lipid profile 4 to 12 weeks after starting, then yearly",
+  "Liver enzymes at baseline and when clinically indicated",
+  "CK only if muscle symptoms appear",
+  "HbA1c in people at risk of diabetes"
+ ],
+ "refs": [
+  "opd_lipitor",
+  "opd_sparcl",
+  "opd_aha_sp2021",
+  "aha_sah",
+  "opd_nice_stroke"
+ ],
+ "check": [
+  "The 48-hour timing for starting a statin after acute stroke comes from older NICE wording carried into NG128; confirm against the current guideline",
+  "Fusidic acid and rifampicin timing points rest on general teaching and the UK SmPC rather than the cited US label"
+ ]
+}

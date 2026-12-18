@@ -12,7 +12,11 @@ PAGES = [("calculate", "#/calculate"), ("calc-group", "#/calculate/c/stroke"), (
          ("tool-steroid", "#/drugs/c/steroid"), ("consent", "#/consent"), ("consent-group", "#/consent/c/trauma"), ("consent-evd", "#/consent/p/evd"),
          ("settings", "#/settings"), ("settings-about", "#/settings/about"), ("recents", "#/recents"), ("notes", "#/notes"), ("home", "#/home"),
          ("exam", "#/exam"), ("exam-neurosurgery", "#/exam/s/neurosurgery"), ("exam-topic", "#/exam/t/nc-monro-kellie-icp-waveform"), ("drugs-protocols-new", "#/drugs/t/icp-tiers"),
-         ("calc-apfel", "#/calculate/s/apfel"), ("calc-anaesthesia", "#/calculate/c/anaesthesia")]
+         ("calc-apfel", "#/calculate/s/apfel"), ("calc-anaesthesia", "#/calculate/c/anaesthesia"),
+         ("drug-diclofenac", "#/drugs/d/diclofenac"), ("drug-levetiracetam", "#/drugs/d/levetiracetam"), ("drug-temozolomide", "#/drugs/d/temozolomide"),
+         ("protocol-sah", "#/drugs/t/sah-management"), ("protocol-craniotomy", "#/drugs/t/craniotomy-anaes"), ("exam-neurology", "#/exam/s/neurology"), ("exam-neurocritical", "#/exam/s/neurocritical")]
+# pages also shot with every folding section open (Expand all)
+EXPANDED = [("drug-diclofenac", "#/drugs/d/diclofenac"), ("drug-levetiracetam", "#/drugs/d/levetiracetam"), ("protocol-sah", "#/drugs/t/sah-management")]
 SEARCHES = [("search-mannitol", "#/home", "mannitol"), ("search-evd", "#/home", "evd"), ("search-gcs", "#/home", "gcs"), ("search-tb", "#/home", "tb meningitis")]
 
 async def main():
@@ -32,6 +36,13 @@ async def main():
                     await pg.screenshot(path=os.path.join(OUT, f"{theme}-{name}-top.png"))
                     if theme == "light": await pg.screenshot(path=os.path.join(OUT, f"{theme}-{name}-full.png"), full_page=True)
                     print("shot", theme, name)
+                if theme == "light":
+                    for name, h in EXPANDED:
+                        await pg.goto(U + "#/home"); await pg.wait_for_timeout(300); await pg.goto(U + h); await pg.wait_for_timeout(1200)
+                        if await pg.locator("[data-act=acc-all]").count():
+                            await pg.click("[data-act=acc-all]"); await pg.wait_for_timeout(300)
+                        await pg.screenshot(path=os.path.join(OUT, f"{theme}-{name}-expanded.png"), full_page=True)
+                        print("shot expanded", name)
                 for name, h, q in SEARCHES:
                     await pg.goto(U + h); await pg.wait_for_timeout(700)
                     await pg.fill("#search", q); await pg.wait_for_timeout(1200)

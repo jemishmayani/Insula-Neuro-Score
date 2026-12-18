@@ -1,0 +1,147 @@
+{
+ "summary": "Direct oral factor Xa inhibitor taken once daily for most indications. The 15 and 20 mg tablets must be taken with food. Licensed for AF, VTE treatment and prevention, vascular disease with aspirin, and VTE in children.",
+ "adult": [
+  {
+   "for": "Stroke prevention in non-valvular AF",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "20 mg once daily with the evening meal",
+      "15 mg once daily if CrCl is 50 mL/min or less"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Treatment of DVT or PE",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "15 mg twice daily with food for 21 days, then 20 mg once daily",
+      "Extended prevention after 6 months: 10 mg once daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "VTE prophylaxis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 mg once daily, starting 6 to 10 hours after hip or knee surgery (35 or 12 days)",
+      "Acutely ill medical patients at low bleeding risk: 10 mg once daily for 31 to 39 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Coronary or peripheral artery disease",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "2.5 mg twice daily with aspirin 75 to 100 mg daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Treatment of VTE (birth to under 18 years)",
+   "routes": [
+    {
+     "route": "Oral, by weight, with food",
+     "lines": [
+      "2.6 to under 12 kg: suspension three times daily, 0.8 to 3 mg per dose by weight band",
+      "12 to under 30 kg: 5 mg twice daily (suspension)",
+      "30 to under 50 kg: 15 mg once daily",
+      "50 kg and over: 20 mg once daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Thromboprophylaxis after Fontan (2 years and over)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Weight-banded suspension doses; 50 kg and over 10 mg once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "AF: 15 mg once daily at CrCl 50 mL/min or less",
+  "VTE treatment and prophylaxis: avoid at CrCl below 15 mL/min; caution at 15 to 29",
+  "Children 1 year and over: avoid if eGFR is below 50 mL/min/1.73 m2"
+ ],
+ "hepatic": [
+  "Avoid in Child-Pugh B or C or any liver disease with coagulopathy"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; avoid and use LMWH"
+ ],
+ "lactation": [
+  "Present in breast milk; generally avoided"
+ ],
+ "moa": "Directly blocks free and clot-bound factor Xa, reducing thrombin generation.",
+ "adverse": {
+  "common": [
+   "Bleeding: nose, gums, bruising, heavy periods",
+   "Back or abdominal pain, dizziness",
+   "Children: cough, vomiting, gastroenteritis"
+  ],
+  "serious": [
+   "Major bleeding, including intracranial",
+   "Spinal or epidural haematoma with neuraxial procedures (boxed)",
+   "Thrombosis after early stopping (boxed)",
+   "Liver injury (rare)"
+  ]
+ },
+ "interactions": [
+  "Combined strong CYP3A4 and P-gp inhibitors (ketoconazole, ritonavir): avoid",
+  "Combined inducers (rifampicin, carbamazepine, phenytoin, phenobarbital): avoid",
+  "Antiplatelets, NSAIDs, SSRIs: more bleeding",
+  "Not removed by dialysis"
+ ],
+ "contra": [
+  "Active pathological bleeding",
+  "Severe hypersensitivity to rivaroxaban"
+ ],
+ "cautions": [
+  "Mechanical valves: not recommended",
+  "Triple-positive antiphospholipid syndrome: avoid",
+  "Neuraxial catheters: remove at least 2 half-lives after the last dose; next dose 6 hours after removal"
+ ],
+ "boxed": [
+  "Stopping early raises the risk of thrombotic events",
+  "Spinal or epidural haematoma with neuraxial anaesthesia or spinal puncture"
+ ],
+ "admin": [
+  "15 and 20 mg with food; 2.5 and 10 mg with or without food",
+  "Tablets may be crushed into water or applesauce, or given via nasogastric tube followed by feed",
+  "Before surgery: stop at least 24 hours before; neurosurgery usually needs longer",
+  "Reversal: andexanet alfa where available, or 4-factor PCC 50 units/kg (NCS 2016)"
+ ],
+ "monitor": [
+  "Creatinine clearance at start and periodically",
+  "Liver function if symptoms",
+  "Rivaroxaban-calibrated anti-Xa if urgent surgery or thrombolysis is considered"
+ ],
+ "refs": [
+  "r3a_xarelto",
+  "frontera2016",
+  "ismp_high",
+  "pi"
+ ],
+ "check": [
+  "Neurosurgical stop intervals longer than 24 hours follow local protocol, not the label"
+ ]
+}

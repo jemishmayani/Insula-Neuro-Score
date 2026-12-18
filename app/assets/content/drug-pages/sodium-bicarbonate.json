@@ -1,0 +1,136 @@
+{
+ "summary": "Hypertonic alkalinising agent used for sodium channel blocker (tricyclic) poisoning with wide QRS, urinary alkalinisation in salicylate poisoning, and selected severe metabolic acidosis or hyperkalaemic cardiac arrest. Not routine for hyperkalaemia or DKA.",
+ "adult": [
+  {
+   "for": "Tricyclic or other sodium channel blocker poisoning with QRS above 120 ms, seizures or arrhythmia",
+   "routes": [
+    {
+     "route": "IV bolus (8.4%)",
+     "lines": [
+      "1 to 2 mmol/kg, repeated every 5 minutes to narrow the QRS",
+      "Aim for arterial pH 7.45 to 7.55; maximum about 6 mmol/kg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Salicylate poisoning",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 mmol/kg bolus, then 25 to 50 mmol/h",
+      "Target urine pH above 7.5 and keep potassium above 3.0 mmol/L"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Severe metabolic acidosis",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "2 to 5 mmol/kg over 4 to 8 hours, stepwise",
+      "Aim for total CO2 about 20 mmol/L at 24 hours; do not fully correct",
+      "DKA: consider only if pH is below 7.0"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Cardiac arrest with hyperkalaemia or known severe acidosis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 to 100 mmol (50 to 100 mL of 8.4%), guided by blood gases"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Poisoning or severe acidosis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Same mmol/kg doses as adults",
+      "Under 2 years: use 4.2% and give slowly",
+      "Usual limit 8 mmol/kg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Large sodium load: use with care in kidney failure and fluid overload"
+ ],
+ "hepatic": [
+  "No dose change; watch sodium and fluid in cirrhosis with ascites"
+ ],
+ "pregnancy": [
+  "Use only when clearly needed"
+ ],
+ "lactation": [
+  "No data; unlikely to affect the infant"
+ ],
+ "moa": "Supplies bicarbonate, which buffers hydrogen ions and raises pH. The sodium load and alkalosis reverse sodium channel blockade in tricyclic poisoning, and urine alkalinisation traps salicylate for excretion.",
+ "adverse": {
+  "common": [
+   "Electrolytes: hypokalaemia, hypernatraemia",
+   "Metabolic alkalosis: twitching, tetany",
+   "Local: phlebitis"
+  ],
+  "serious": [
+   "Fluid overload and pulmonary oedema",
+   "Hypocalcaemia and tetany",
+   "Extravasation: tissue necrosis",
+   "Paradoxical CSF acidosis and fall in ionised calcium; rapid hypertonic doses in neonates linked to intracranial bleeding"
+  ]
+ },
+ "interactions": [
+  "Calcium salts: precipitate in the same line",
+  "Catecholamines (adrenaline, noradrenaline, dobutamine): inactivated in the same line",
+  "Alkaline urine increases excretion of salicylate, phenobarbital and lithium",
+  "Alkaline urine slows excretion of amphetamines and quinidine"
+ ],
+ "contra": [
+  "Chloride loss from vomiting or gastric suction",
+  "Diuretic-induced hypochloraemic alkalosis"
+ ],
+ "cautions": [
+  "Existing metabolic or respiratory alkalosis",
+  "Hypocalcaemia: alkalosis can trigger tetany; correct calcium",
+  "Heart failure, oedema, hypernatraemia",
+  "Ventilation must clear the extra CO2",
+  "Raised ICP: the sodium load may help but rapid alkalosis can worsen cerebral vasoconstriction"
+ ],
+ "boxed": [],
+ "admin": [
+  "8.4% holds 1 mmol/mL; Indian 7.5% ampoules hold about 0.9 mmol/mL: check the strength",
+  "Large vein or central line; flush before and after other drugs",
+  "Not with calcium or catecholamines in the same line"
+ ],
+ "monitor": [
+  "Arterial or venous gas every 1 to 2 hours during boluses",
+  "Sodium, potassium and ionised calcium",
+  "ECG (QRS width) in poisoning",
+  "Urine pH in salicylate poisoning"
+ ],
+ "refs": [
+  "el_bicarb",
+  "el_qpic_bicarb",
+  "el_ukka_k",
+  "d05_hhs2024",
+  "pi"
+ ],
+ "check": [
+  "Paediatric poisoning doses matching adult mmol/kg are from poisons-centre teaching",
+  "The pH target of 7.45 to 7.55 in tricyclic poisoning is toxicology teaching",
+  "The comment on raised ICP is general teaching, not from a label or guideline"
+ ]
+}

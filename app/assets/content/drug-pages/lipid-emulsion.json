@@ -1,0 +1,104 @@
+{
+ "summary": "Intravenous 20% fat emulsion used as the antidote for local anaesthetic systemic toxicity (LAST), relevant to scalp blocks and pin-site infiltration in neurosurgery, and as an energy source in parenteral nutrition.",
+ "adult": [
+  {
+   "for": "Local anaesthetic systemic toxicity with arrest or instability",
+   "routes": [
+    {
+     "route": "IV, 20% emulsion",
+     "lines": [
+      "Bolus 1.5 mL/kg over 2 to 3 minutes (about 100 mL for 70 kg)",
+      "Then infuse 15 mL/kg/hour",
+      "Still unstable at 5 minutes: repeat the bolus at 5 and 10 minutes (3 boluses at most) and double the infusion to 30 mL/kg/hour",
+      "Maximum cumulative dose 12 mL/kg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Parenteral nutrition",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Usually up to 1 g/kg/day of fat, maximum 2.5 g/kg/day",
+      "Infuse slowly at first and watch for reactions"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Local anaesthetic systemic toxicity",
+   "routes": [
+    {
+     "route": "IV, 20% emulsion",
+     "lines": [
+      "Same mL/kg doses as adults: 1.5 mL/kg bolus, then 15 mL/kg/hour, maximum 12 mL/kg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Neonatal and paediatric nutrition dosing is specialist and product specific.",
+ "renal": [
+  "No dose change for LAST"
+ ],
+ "hepatic": [
+  "No change for LAST; in nutrition use, long courses can contribute to liver dysfunction"
+ ],
+ "pregnancy": [
+  "Use in LAST is life saving and should not be withheld"
+ ],
+ "lactation": [
+  "No specific concern after a single antidote course"
+ ],
+ "moa": "Creates a lipid compartment in plasma that soaks up fat-soluble local anaesthetic and speeds its redistribution away from heart and brain. It may also supply fatty acids to the poisoned myocardium.",
+ "adverse": {
+  "common": [
+   "Hypertriglyceridaemia",
+   "Interference with blood tests (lipaemic samples)",
+   "Nausea and fever in nutrition use"
+  ],
+  "serious": [
+   "Pancreatitis",
+   "Fat overload syndrome with high doses",
+   "Hypersensitivity, including in egg or soy allergy",
+   "Acute lung injury or fat embolism with very large doses"
+  ]
+ },
+ "interactions": [
+  "Propofol is not a substitute: too little lipid and too much cardiovascular depression",
+  "Warfarin: vitamin K in soybean oil can lower the INR response",
+  "Lipid soaks up other lipophilic drugs given at the same time, which may reduce their effect"
+ ],
+ "contra": [
+  "Egg, soy or peanut protein allergy and severe disorders of fat metabolism (label), but in LAST the benefit usually outweighs these"
+ ],
+ "cautions": [
+  "Exceeding 12 mL/kg",
+  "Pancreatitis or severe hypertriglyceridaemia"
+ ],
+ "boxed": [],
+ "admin": [
+  "Stop injecting the local anaesthetic; call for help; give 100% oxygen",
+  "Treat seizures with a small dose of benzodiazepine",
+  "In arrest, use adrenaline in doses of 1 microgram/kg or less and avoid vasopressin; CPR may be needed for over an hour",
+  "Keep lipid emulsion where scalp blocks or large-volume infiltration are done"
+ ],
+ "monitor": [
+  "Continuous ECG and blood pressure",
+  "Amylase or lipase daily for 2 days after LAST",
+  "Triglycerides in nutrition use"
+ ],
+ "refs": [
+  "ga_aoa_last",
+  "ga_asra_last",
+  "r3a_intralipid"
+ ],
+ "check": [
+  "Paediatric LAST dosing on a mL/kg basis follows the adult guideline arithmetic; confirm in a paediatric resource",
+  "The point that lipid may bind other lipophilic drugs, and the lung injury or fat embolism risk, rest on general teaching"
+ ]
+}

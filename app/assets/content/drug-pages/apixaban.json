@@ -1,0 +1,129 @@
+{
+ "summary": "Direct oral factor Xa inhibitor taken twice daily, with less dependence on the kidneys than other DOACs. Used for stroke prevention in AF, treatment and prevention of VTE, and increasingly for cerebral venous thrombosis after initial heparin.",
+ "adult": [
+  {
+   "for": "Stroke prevention in non-valvular AF",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "5 mg twice daily",
+      "2.5 mg twice daily if two of: age 80 or over, weight 60 kg or less, creatinine 1.5 mg/dL (133 micromol/L) or more",
+      "After ischaemic stroke: ELAN supports an early start, within 48 hours for minor or moderate and day 6 to 7 for major stroke"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Treatment of DVT or PE (and CVT after heparin, off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 mg twice daily for 7 days, then 5 mg twice daily",
+      "Extended prevention after 6 months: 2.5 mg twice daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "VTE prophylaxis after hip or knee replacement",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "2.5 mg twice daily from 12 to 24 hours after surgery",
+      "35 days for hip, 12 days for knee"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Treatment of VTE after at least 5 days of parenteral anticoagulation",
+   "routes": [
+    {
+     "route": "Oral, weight-banded (twice daily)",
+     "lines": [
+      "35 kg and over: 10 mg twice daily for 7 days, then 5 mg twice daily",
+      "Under 35 kg: smaller weight-band doses using 0.15 mg capsules or 0.5 mg tablets for suspension",
+      "Not for children under 2.6 kg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No change by CrCl alone outside the AF criteria",
+  "Dialysis in AF: label dose, but trial evidence is lacking",
+  "Children 2 years and over: avoid if eGFR below 30 mL/min/1.73 m2"
+ ],
+ "hepatic": [
+  "Child-Pugh A: no change",
+  "Child-Pugh B: no dosing advice",
+  "Child-Pugh C: not recommended"
+ ],
+ "pregnancy": [
+  "Not recommended; switch to LMWH"
+ ],
+ "lactation": [
+  "Breastfeeding not recommended (no human data)"
+ ],
+ "moa": "Directly and reversibly blocks free and clot-bound factor Xa, lowering thrombin generation without needing antithrombin.",
+ "adverse": {
+  "common": [
+   "Bleeding: gums, nose, bruising, haematuria, heavy periods",
+   "Children: headache, vomiting"
+  ],
+  "serious": [
+   "Major bleeding, including intracranial",
+   "Spinal or epidural haematoma with neuraxial procedures (boxed)",
+   "Stroke or thrombosis after early stopping (boxed)",
+   "Hypersensitivity"
+  ]
+ },
+ "interactions": [
+  "Strong combined CYP3A4 and P-gp inhibitors (ketoconazole, itraconazole, ritonavir): halve the dose or avoid",
+  "Strong combined inducers (rifampicin, carbamazepine, phenytoin, St John's wort): avoid",
+  "Enzyme-inducing antiseizure drugs make levels unreliable after stroke: choose another drug pairing",
+  "Antiplatelets, NSAIDs, SSRIs: more bleeding"
+ ],
+ "contra": [
+  "Active pathological bleeding",
+  "Severe hypersensitivity to apixaban"
+ ],
+ "cautions": [
+  "Mechanical valves and moderate to severe mitral stenosis: not studied, use warfarin",
+  "Antiphospholipid syndrome (triple positive): avoid DOACs",
+  "Neuraxial catheters: remove 24 hours after the last dose; next dose 5 hours after removal"
+ ],
+ "boxed": [
+  "Stopping early raises the risk of thrombotic events",
+  "Spinal or epidural haematoma with neuraxial anaesthesia or spinal puncture"
+ ],
+ "admin": [
+  "With or without food",
+  "Tablets may be crushed and given in water or via nasogastric tube",
+  "Before surgery: stop 48 hours before moderate or high bleeding-risk procedures, 24 hours before low-risk",
+  "Reversal: andexanet alfa where available, or 4-factor PCC 50 units/kg (NCS 2016); charcoal if taken within 2 hours"
+ ],
+ "monitor": [
+  "Creatinine, age and weight at start and periodically",
+  "Bleeding signs",
+  "Apixaban-calibrated anti-Xa if urgent surgery or thrombolysis is considered"
+ ],
+ "refs": [
+  "r3a_eliquis",
+  "frontera2016",
+  "d05_elan",
+  "p3_saposnik2024",
+  "ismp_high",
+  "pi"
+ ],
+ "check": [
+  "Apixaban for CVT is off-label; AHA 2024 statement supports DOACs but evidence is mainly for dabigatran",
+  "Neurosurgical procedures often need a longer stop than 48 hours by local protocol"
+ ]
+}

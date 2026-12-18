@@ -1,0 +1,93 @@
+{
+ "summary": "Central alpha-2 agonist that lowers sympathetic outflow. The injection is licensed in the UK for hypertensive crisis; in ICU it is also used off-label for sedation and withdrawal.",
+ "adult": [
+  {
+   "for": "Hypertensive crisis (UK licence)",
+   "routes": [
+    {
+     "route": "Slow IV injection",
+     "lines": [
+      "150 to 300 micrograms over 10 to 15 minutes",
+      "May repeat up to 750 micrograms in 24 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Adjunct sedation or alcohol or opioid withdrawal (off-label)",
+   "routes": [
+    {
+     "route": "IV or enteral",
+     "lines": [
+      "No licensed dose; follow local ICU protocol"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "The injection is contraindicated in children in the UK SmPC.",
+ "renal": [
+  "Half-life up to 41 hours in severe impairment; adjust to response",
+  "Little removed by dialysis; no supplementary dose"
+ ],
+ "hepatic": [
+  "No specific advice; abnormal liver tests and hepatitis are rare"
+ ],
+ "pregnancy": [
+  "Limited data; may slow fetal heart rate",
+  "Use only if essential, with monitoring of mother and baby"
+ ],
+ "lactation": [
+  "Passes into milk; not recommended while breastfeeding"
+ ],
+ "moa": "Stimulates alpha-2 receptors in the brainstem, cutting sympathetic outflow, heart rate and blood pressure. Rapid IV injection can briefly raise pressure through peripheral alpha stimulation.",
+ "adverse": {
+  "common": [
+   "Nervous system: sedation, dizziness, headache",
+   "Cardiovascular: orthostatic hypotension",
+   "Dry mouth, constipation, nausea"
+  ],
+  "serious": [
+   "Bradycardia and AV block",
+   "Rebound hypertension if stopped suddenly after regular use",
+   "Depression, hallucinations (rare)"
+  ]
+ },
+ "interactions": [
+  "Beta blockers and digoxin: bradycardia and heart block",
+  "Beta blocker co-therapy: stop the beta blocker days before tapering clonidine",
+  "Tricyclics and alpha-blocking antipsychotics: weaker effect, orthostatic hypotension",
+  "Mirtazapine may abolish its effect",
+  "Alcohol and CNS depressants: more sedation"
+ ],
+ "contra": [
+  "Severe bradyarrhythmia from sick sinus syndrome or second or third degree AV block",
+  "Children (injection)",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Cerebrovascular or coronary insufficiency: avoid sudden large falls",
+  "Depression, polyneuropathy, Raynaud's",
+  "Sedation and bradycardia can cloud neurological assessment"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give slowly over 10 to 15 minutes",
+  "Compatible with 0.9% saline and 5% glucose",
+  "Taper rather than stop abruptly after prolonged use"
+ ],
+ "monitor": [
+  "Blood pressure and heart rate",
+  "Sedation score and neurological examination",
+  "Blood pressure for 24 to 48 hours after stopping"
+ ],
+ "refs": [
+  "r3a_clonidine_uk",
+  "r3a_metoprolol_iv"
+ ],
+ "check": [
+  "No primary source gives ICU sedation or withdrawal doses; local protocol only",
+  "Indian injection availability varies; confirm local product"
+ ]
+}

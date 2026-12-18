@@ -1,0 +1,76 @@
+{
+ "summary": "Humanised antibody fragment that binds dabigatran and reverses its effect within minutes. Used for dabigatran-associated ICH or before urgent surgery.",
+ "adult": [
+  {
+   "for": "Dabigatran reversal for life-threatening bleeding or urgent surgery",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "5 g as two 2.5 g vials, given back to back",
+      "Each vial over 5 to 10 minutes as an infusion, or as a bolus",
+      "A second 5 g may be considered if bleeding recurs with prolonged clotting times"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy under 18 years are not established in the UK SmPC.",
+ "renal": [
+  "No dose change",
+  "Kidney impairment raises dabigatran levels, so rebound is more likely; recheck clotting"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "No data; may be used if the expected benefit outweighs risk"
+ ],
+ "lactation": [
+  "Unknown whether it enters milk"
+ ],
+ "moa": "Binds dabigatran and its active metabolites about 300 times more tightly than dabigatran binds thrombin, neutralising it at once. It has no effect on other anticoagulants.",
+ "adverse": {
+  "common": [
+   "No adverse reactions identified in trials",
+   "Transient proteinuria (not kidney damage)"
+  ],
+  "serious": [
+   "Thrombosis from the underlying condition once anticoagulation is reversed",
+   "Hypersensitivity (rare)"
+  ]
+ },
+ "interactions": [
+  "Does not reverse heparins, factor Xa inhibitors or warfarin",
+  "Do not mix with other drugs in the line"
+ ],
+ "contra": [
+  "None"
+ ],
+ "cautions": [
+  "Hereditary fructose intolerance: dose contains 4 g sorbitol",
+  "Contains 50 mg sodium per dose"
+ ],
+ "boxed": [],
+ "admin": [
+  "Flush the line with 0.9% saline before and after",
+  "No other infusion through the same line during dosing",
+  "Dabigatran may restart 24 hours later if stable; other anticoagulants any time"
+ ],
+ "monitor": [
+  "aPTT, dilute thrombin time or ecarin clotting time before and after",
+  "Repeat clotting tests if bleeding continues",
+  "Haematoma on repeat imaging"
+ ],
+ "refs": [
+  "d04_praxbind_uk",
+  "reverse_ad",
+  "frontera2016",
+  "aha_ich",
+  "r3a_pradaxa"
+ ],
+ "check": [
+  "Confirm local stock in India; available through the dabigatran manufacturer"
+ ]
+}

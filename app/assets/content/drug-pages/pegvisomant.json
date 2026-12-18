@@ -1,0 +1,82 @@
+{
+ "summary": "Growth hormone receptor antagonist given by daily subcutaneous injection for acromegaly. Used after non-curative pituitary surgery or when a somatostatin analogue does not control IGF-1.",
+ "adult": [
+  {
+   "for": "Acromegaly",
+   "routes": [
+    {
+     "route": "SC injection",
+     "lines": [
+      "Loading dose 40 mg SC, given under supervision",
+      "Then 10 mg SC once daily from the next day",
+      "Adjust by 5 mg every 4 to 6 weeks to keep IGF-1 in the normal range",
+      "Usual range 10 to 30 mg daily; maximum 30 mg daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children are not established; specialist use only.",
+ "renal": [
+  "Not studied in kidney impairment; no dose guidance in the label"
+ ],
+ "hepatic": [
+  "Not studied; check liver tests before starting",
+  "Baseline ALT or AST above 3 times normal: find the cause before starting",
+  "On treatment, 3 to under 5 times normal: may continue with weekly tests; 5 times or more, or 3 times with raised bilirubin: stop"
+ ],
+ "pregnancy": [
+  "Human data are too few to judge risk; fetotoxic in rabbits at high doses",
+  "Fertility may return as IGF-1 falls: advise contraception"
+ ],
+ "lactation": [
+  "Not detected in milk in one case report; infant effects unknown"
+ ],
+ "moa": "Modified GH molecule that binds the GH receptor but blocks the receptor dimerisation needed for signalling, so IGF-1 falls. It does not act on the tumour, and measured GH rises.",
+ "adverse": {
+  "common": [
+   "Local: injection-site reactions and lipohypertrophy",
+   "Gastrointestinal: nausea, diarrhoea",
+   "General: flu-like symptoms, infection, pain",
+   "Liver: raised transaminases"
+  ],
+  "serious": [
+   "Liver injury, rarely with transaminases above 20 times normal and jaundice",
+   "Hypoglycaemia in treated diabetes as glucose tolerance improves",
+   "Growth of the GH-secreting adenoma (uncommon)",
+   "Systemic hypersensitivity reactions"
+  ]
+ },
+ "interactions": [
+  "Insulin and oral hypoglycaemics: may need dose reduction",
+  "Opioids: patients often need higher pegvisomant doses",
+  "GH assays: pegvisomant cross-reacts, so GH reads falsely high; dose by IGF-1 only"
+ ],
+ "contra": [
+  "Hypersensitivity to pegvisomant or excipients"
+ ],
+ "cautions": [
+  "Existing liver disease",
+  "Diabetes on insulin or sulfonylureas",
+  "Large tumours near the optic chiasm: watch tumour size",
+  "Expensive and not always stocked in India: secure supply before starting"
+ ],
+ "boxed": [],
+ "admin": [
+  "Reconstitute only with the supplied diluent; swirl gently, do not shake",
+  "Inject SC at once into upper arm, thigh, abdomen or buttock",
+  "Rotate sites every day to prevent lipohypertrophy"
+ ],
+ "monitor": [
+  "IGF-1 every 4 to 6 weeks while titrating",
+  "Liver tests monthly for 6 months, quarterly for the next 6 months, then twice yearly",
+  "Pituitary MRI at intervals",
+  "Glucose in diabetes"
+ ],
+ "refs": [
+  "ne_somavert_pi",
+  "ne_katznelson2014"
+ ],
+ "check": []
+}

@@ -1,0 +1,121 @@
+{
+ "summary": "First-line TB drug that kills semi-dormant bacilli in acidic sites, allowing shorter regimens. Used in the intensive phase of every TB meningitis regimen; Indian guidance differs on whether to continue it beyond 2 months.",
+ "adult": [
+  {
+   "for": "Tuberculosis, intensive phase",
+   "routes": [
+    {
+     "route": "Oral, daily",
+     "lines": [
+      "25 mg/kg (range 20 to 30) once daily for 2 months; maximum 2 g (WHO, NTEP)",
+      "India: given within the HRZE FDC (Z 400 mg per tablet) by weight band",
+      "ATS by weight: 40 to 55 kg 1000 mg; 56 to 75 kg 1500 mg; 76 to 90 kg 2000 mg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Tuberculous meningitis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "WHO, ATS and NTEP STW: first 2 months only",
+      "ICMR adult TBM workflow 2022: continue with HR for at least 10 more months"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Tuberculosis, including the 12-month TBM regimen",
+   "routes": [
+    {
+     "route": "Oral, daily",
+     "lines": [
+      "35 mg/kg (range 30 to 40) once daily; maximum 2 g (WHO, NTEP)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Tuberculous meningitis, short intensive regimen (WHO 2022)",
+   "routes": [
+    {
+     "route": "Oral, daily for 6 months",
+     "lines": [
+      "40 mg/kg; maximum 2 g"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Creatinine clearance below 30 mL/min or haemodialysis: 25 to 35 mg/kg three times a week, after dialysis (ATS)"
+ ],
+ "hepatic": [
+  "Contraindicated in severe liver impairment or recent hepatitis",
+  "Often left out of regimens in chronic liver disease"
+ ],
+ "pregnancy": [
+  "Used in pregnancy in WHO and NTEP regimens; US guidance is more cautious because data are limited"
+ ],
+ "lactation": [
+  "The UK SmPC lists breastfeeding as a contraindication; WHO regards first-line TB drugs as compatible with breastfeeding"
+ ],
+ "moa": "A prodrug converted inside the bacillus to pyrazinoic acid, which disrupts membrane energy and other targets in an acidic environment. It sterilises semi-dormant organisms that other drugs miss.",
+ "adverse": {
+  "common": [
+   "Joints: arthralgia",
+   "Metabolic: raised uric acid",
+   "Gut: nausea, anorexia",
+   "Skin: rash, photosensitivity"
+  ],
+  "serious": [
+   "Hepatotoxicity, the main dose-related risk",
+   "Acute gout",
+   "Severe hypersensitivity (rare)"
+  ]
+ },
+ "interactions": [
+  "Isoniazid and rifampicin: additive liver injury",
+  "Probenecid and sulfinpyrazone: uricosuric effect opposed",
+  "Antidiabetic drugs: check glucose more often",
+  "Alcohol: avoid"
+ ],
+ "contra": [
+  "Severe liver impairment, acute liver disease, or hepatitis within the past 6 months",
+  "Acute porphyria",
+  "Acute gout or marked hyperuricaemia",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Diabetes",
+  "History of gout",
+  "Kidney impairment"
+ ],
+ "boxed": [],
+ "admin": [
+  "Once daily, with or without food",
+  "Part of the intensive-phase FDC in India"
+ ],
+ "monitor": [
+  "Liver tests at baseline and with symptoms; every 2 to 4 weeks in high-risk patients",
+  "Uric acid if joint pain develops",
+  "Glucose in diabetes"
+ ],
+ "refs": [
+  "r3n_pyrazinamide",
+  "r3n_ats_tb2016",
+  "d07_who_tb5",
+  "d07_ntep_stw",
+  "d07_ntep_paed",
+  "r3n_icmr_tbm",
+  "pi"
+ ],
+ "check": [
+  "WHO view on breastfeeding is general teaching; not from a cited document"
+ ]
+}

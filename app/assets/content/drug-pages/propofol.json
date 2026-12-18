@@ -1,0 +1,165 @@
+{
+ "summary": "Short-acting IV anaesthetic used for induction and maintenance of anaesthesia, procedural and ICU sedation, and refractory status epilepticus. It lowers cerebral metabolism, blood flow and ICP, but drops blood pressure.",
+ "adult": [
+  {
+   "for": "Induction of anaesthesia",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "Healthy adults under 65: 2 to 2.5 mg/kg titrated to effect",
+      "Older, frail or ASA III to IV: 1 to 1.5 mg/kg, avoid rapid boluses",
+      "Neurosurgery: 1 to 2 mg/kg given more slowly to protect CPP"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance of anaesthesia (TIVA)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "100 to 200 micrograms/kg/min, then 50 to 100 micrograms/kg/min",
+      "Older or ASA III to IV: 50 to 100 micrograms/kg/min"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Sedation of ventilated ICU patients",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Start 5 micrograms/kg/min (0.3 mg/kg/h)",
+      "Increase by 5 to 10 micrograms/kg/min at least 5 minutes apart",
+      "Usual range 5 to 50 micrograms/kg/min; avoid more than 4 mg/kg/h"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Refractory status epilepticus",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Load 1 to 2 mg/kg, repeat 1 to 2 mg/kg every 3 to 5 minutes as needed",
+      "Then 30 to 200 micrograms/kg/min, titrated to EEG",
+      "Use caution with high doses for over 48 hours (PRIS)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Procedural sedation",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Start 100 to 150 micrograms/kg/min for 3 to 5 minutes, or about 0.5 mg/kg slowly",
+      "Maintain 25 to 75 micrograms/kg/min; about 80% of this in older patients"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Induction of anaesthesia",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "3 to 16 years: 2.5 to 3.5 mg/kg; younger children may need more",
+      "Lower doses in ASA III to IV"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance of anaesthesia",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "From 2 months: 200 to 300 micrograms/kg/min, then usually 125 to 150 micrograms/kg/min after 30 minutes"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not licensed for prolonged ICU sedation in children: higher mortality and PRIS were reported. Fentanyl with propofol can cause marked bradycardia in children.",
+ "renal": [
+  "No dose change",
+  "Check urine in patients at risk of kidney injury; EDTA at high doses is rarely toxic to tubules"
+ ],
+ "hepatic": [
+  "No dose change; titrate to effect",
+  "Long-term use in liver failure has not been studied"
+ ],
+ "pregnancy": [
+  "Crosses the placenta and can cause neonatal depression",
+  "No signal of birth defects in human data; safe for indicated anaesthesia"
+ ],
+ "lactation": [
+  "Small amounts pass into milk with no reported harm",
+  "Breastfeeding can resume once the mother is awake"
+ ],
+ "moa": "Potentiates GABA-A receptor chloride currents. It lowers cerebral metabolic rate with coupled falls in cerebral blood flow and ICP, and stops seizures at anaesthetic doses.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: dose-related hypotension and bradycardia",
+   "Respiratory: apnoea after induction doses",
+   "Local: pain on injection",
+   "Excitatory movements or myoclonus at induction"
+  ],
+  "serious": [
+   "Propofol infusion syndrome: metabolic acidosis, hyperkalaemia, rhabdomyolysis, Brugada-like ECG, kidney and heart failure",
+   "Hypertriglyceridaemia and pancreatitis with prolonged infusion",
+   "Fall in CPP from hypotension in brain injury",
+   "Sepsis from contaminated emulsion",
+   "Anaphylaxis (rare)"
+  ]
+ },
+ "interactions": [
+  "Opioids, benzodiazepines and volatile agents: additive sedation, apnoea and hypotension",
+  "Antihypertensives and beta blockers: greater hypotension",
+  "Fentanyl in children: serious bradycardia",
+  "Valproate: may lower propofol requirement"
+ ],
+ "contra": [
+  "Hypersensitivity to propofol or a component",
+  "US label: history of anaphylaxis to eggs, egg products, soybeans or soy products",
+  "Prolonged ICU sedation in children (UK)"
+ ],
+ "cautions": [
+  "Hypovolaemia, shock or poor cardiac reserve",
+  "Disorders of fat metabolism",
+  "Count the calories: 1% emulsion gives about 1.1 kcal/mL"
+ ],
+ "boxed": [],
+ "admin": [
+  "Shake before use; strict asepsis: draw up immediately after opening",
+  "Discard syringes, tubing and unused drug within 12 hours",
+  "Give undiluted, or dilute only with glucose 5% to no less than 2 mg/mL",
+  "Formulations with EDTA: give a drug holiday or zinc after 5 days of infusion",
+  "A large vein or prior lidocaine lessens injection pain"
+ ],
+ "monitor": [
+  "Blood pressure, MAP and CPP; ECG",
+  "Triglycerides, lactate, pH, potassium and creatine kinase with infusions over 48 hours",
+  "Sedation score and daily review",
+  "Continuous EEG in refractory status"
+ ],
+ "refs": [
+  "d02_diprivan",
+  "ncs_se",
+  "ga_padis2025"
+ ],
+ "check": [
+  "PRIS threshold: US label cites over 5 mg/kg/h for over 48 hours; many protocols use 4 mg/kg/h",
+  "Valproate interaction and lidocaine for injection pain rest on general teaching"
+ ]
+}

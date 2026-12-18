@@ -1,0 +1,116 @@
+{
+ "summary": "Recombinant tissue plasminogen activator that dissolves the clot in acute ischaemic stroke when given early to eligible patients. Also used for massive pulmonary embolism, STEMI when PCI is not available, and blocked catheters at a much lower dose.",
+ "adult": [
+  {
+   "for": "Acute ischaemic stroke",
+   "routes": [
+    {
+     "route": "IV (1 mg/mL)",
+     "lines": [
+      "0.9 mg/kg using measured weight, maximum 90 mg",
+      "Give 10% as a bolus over 1 minute, the rest over 60 minutes",
+      "Start within 4.5 hours of last known well; beyond that only with imaging selection per guideline",
+      "Blood pressure must be below 185/110 mmHg before starting and below 180/105 mmHg for 24 hours after"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Massive pulmonary embolism",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "100 mg over 2 hours",
+      "Start heparin near the end of the infusion once aPTT or thrombin time is under twice normal"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "STEMI when PCI is not available (accelerated regimen)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "15 mg bolus, then 0.75 mg/kg (up to 50 mg) over 30 minutes, then 0.5 mg/kg (up to 35 mg) over 60 minutes",
+      "Total no more than 100 mg; give with aspirin and heparin"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children are not established. Paediatric stroke thrombolysis is a specialist decision.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "No dose change; severe liver disease raises bleeding risk"
+ ],
+ "pregnancy": [
+  "Human data are limited; pregnancy is not an absolute bar in stroke, weigh benefit against bleeding risk with obstetrics"
+ ],
+ "lactation": [
+  "No data; very short half-life makes transfer unlikely"
+ ],
+ "moa": "Binds fibrin in the clot and converts trapped plasminogen to plasmin, which breaks down fibrin and reopens the artery. Its half-life is about 5 minutes, hence the bolus and infusion.",
+ "adverse": {
+  "common": [
+   "Bleeding: gums, puncture sites, bruising, haematuria",
+   "Nausea and vomiting",
+   "Hypotension"
+  ],
+  "serious": [
+   "Symptomatic intracranial haemorrhage",
+   "Major systemic bleeding (gastrointestinal, retroperitoneal)",
+   "Orolingual angioedema, especially with ACE inhibitors or insular infarcts",
+   "Anaphylaxis",
+   "Cholesterol embolism; re-embolism of left heart thrombus"
+  ]
+ },
+ "interactions": [
+  "Anticoagulants and antiplatelets before, during or within 24 hours after: more bleeding",
+  "ACE inhibitors: higher risk of angioedema",
+  "Glycoprotein IIb/IIIa inhibitors: more intracranial bleeding"
+ ],
+ "contra": [
+  "Intracranial or subarachnoid haemorrhage",
+  "Active internal bleeding",
+  "Intracranial or spinal surgery or serious head injury within 3 months",
+  "Intracranial neoplasm, AVM or aneurysm with bleeding risk",
+  "Bleeding diathesis",
+  "Severe uncontrolled hypertension",
+  "Use the full guideline checklist for stroke"
+ ],
+ "cautions": [
+  "Recent major surgery or puncture of a non-compressible vessel",
+  "Age over 80, large infarct or very high NIHSS: higher haemorrhage risk",
+  "Avoid IM injections, arterial punctures and catheters early after the infusion"
+ ],
+ "boxed": [],
+ "admin": [
+  "Reconstitute 50 mg vial with 50 mL sterile water to 1 mg/mL; swirl, do not shake",
+  "Draw up the exact dose and discard the excess before starting",
+  "Dedicated line; no other drugs in the same line",
+  "Flush the line with sodium chloride 0.9% at the end to give the remaining drug",
+  "In India Actilyse is the usual brand; confirm the vial size before calculating volume"
+ ],
+ "monitor": [
+  "Neuro checks and blood pressure every 15 minutes for 2 hours, every 30 minutes for 6 hours, then hourly to 24 hours",
+  "New headache, vomiting or worsening deficit: stop the infusion and get urgent CT",
+  "Tongue and lip swelling during and after the infusion",
+  "CT or MRI at 24 hours before starting antithrombotics"
+ ],
+ "refs": [
+  "d05_activase",
+  "aha_ais",
+  "p3_berge2021",
+  "ismp_high",
+  "pi"
+ ],
+ "check": [
+  "Imaging-selected late or unknown-onset thrombolysis rests on the 2026 AHA and 2021 ESO guidelines, not the US label",
+  "Local protocol for symptomatic ICH after lysis (cryoprecipitate, tranexamic acid) is not in the label"
+ ]
+}

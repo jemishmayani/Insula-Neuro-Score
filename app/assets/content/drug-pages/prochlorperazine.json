@@ -1,0 +1,147 @@
+{
+ "summary": "Phenothiazine D2 antagonist used for severe nausea, vertigo and, IV or IM, acute migraine in the emergency department. Can cause dystonia, akathisia and, with long courses, parkinsonism.",
+ "adult": [
+  {
+   "for": "Acute migraine in the emergency department",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "10 mg by slow injection, no faster than 5 mg/min",
+      "Keep the patient lying down and watch for hypotension and akathisia"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Severe nausea and vomiting",
+   "routes": [
+    {
+     "route": "IM",
+     "lines": [
+      "5 to 10 mg deep IM every 3 to 4 hours if needed; maximum 40 mg/day"
+     ]
+    },
+    {
+     "route": "IV",
+     "lines": [
+      "2.5 to 10 mg slowly, no faster than 5 mg/min; maximum 10 mg per dose, 40 mg/day"
+     ]
+    },
+    {
+     "route": "Oral",
+     "lines": [
+      "Treatment: 20 mg, then 10 mg 2 hours later if needed",
+      "Prevention: 5 to 10 mg two or three times daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Vertigo and Meniere's disease",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "5 mg three times daily, up to 30 mg/day",
+      "After several weeks, reduce gradually to 5 to 10 mg daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Nausea and vomiting, only if unavoidable",
+   "routes": [
+    {
+     "route": "Oral (UK)",
+     "lines": [
+      "0.25 mg/kg two or three times daily",
+      "Not for children under 1 year or under 10 kg"
+     ]
+    },
+    {
+     "route": "IM (US label)",
+     "lines": [
+      "2 years and over, 9 kg or more: 0.132 mg/kg deep IM",
+      "IV not recommended in children"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Avoid in renal dysfunction (UK SmPC); if needed, use low doses"
+ ],
+ "hepatic": [
+  "Avoid in liver dysfunction (UK SmPC); can cause cholestatic jaundice"
+ ],
+ "pregnancy": [
+  "Avoid unless benefit outweighs risk; no malformation signal",
+  "Third-trimester exposure: neonatal extrapyramidal and withdrawal signs; monitor the newborn"
+ ],
+ "lactation": [
+  "Phenothiazines pass into milk; suspend breastfeeding"
+ ],
+ "moa": "Blocks D2 receptors in the chemoreceptor trigger zone and vomiting centre, with antihistamine, antimuscarinic and alpha-blocking effects. The mechanism in migraine is thought to be central dopamine blockade.",
+ "adverse": {
+  "common": [
+   "Extrapyramidal: akathisia, acute dystonia",
+   "Nervous system: drowsiness",
+   "Cardiovascular: hypotension after injection",
+   "Antimuscarinic: dry mouth, blurred vision"
+  ],
+  "serious": [
+   "Drug-induced parkinsonism with prolonged use, especially in older people",
+   "Tardive dyskinesia",
+   "Neuroleptic malignant syndrome",
+   "QT prolongation and torsade de pointes",
+   "Agranulocytosis and cholestatic jaundice (rare)",
+   "Higher mortality in older people with dementia"
+  ]
+ },
+ "interactions": [
+  "Alcohol, opioids and other CNS depressants: additive sedation",
+  "Metoclopramide and other antipsychotics: additive extrapyramidal effects",
+  "Levodopa and dopamine agonists: mutual antagonism",
+  "QT-prolonging drugs, hypokalaemia: torsade de pointes",
+  "Antihypertensives: additive hypotension"
+ ],
+ "contra": [
+  "Hypersensitivity to phenothiazines",
+  "Coma or marked CNS depression",
+  "Children under 2 years (parenteral, US)"
+ ],
+ "cautions": [
+  "Parkinson's disease: avoid",
+  "Epilepsy",
+  "Older adults: use lower doses and short courses",
+  "Dementia: not for behavioural symptoms",
+  "Cardiovascular disease or QT risk"
+ ],
+ "boxed": [
+  "Increased mortality in older patients with dementia-related psychosis (US label)"
+ ],
+ "admin": [
+  "Keep the patient supine for at least 30 minutes after injection",
+  "India: Stemetil 5 mg tablets and an injection are common; check the injection strength on the ampoule",
+  "Buccal 3 mg tablets exist in some countries for vomiting"
+ ],
+ "monitor": [
+  "Blood pressure after injection",
+  "Extrapyramidal signs",
+  "Temperature and rigidity if NMS suspected"
+ ],
+ "refs": [
+  "mi_stemetil",
+  "mi_pcz_inj",
+  "mi_orr2016",
+  "mi_nice_cg150",
+  "mi_sign155"
+ ],
+ "check": [
+  "Indian Stemetil injection is commonly 12.5 mg/mL, unlike the 5 mg/mL US product; confirm on the pack before dosing"
+ ]
+}

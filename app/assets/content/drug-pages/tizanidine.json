@@ -1,0 +1,80 @@
+{
+ "summary": "Central alpha-2 agonist muscle relaxant for spasticity in multiple sclerosis, spinal cord injury and after stroke. Short acting, so it is dosed around the activities where tone matters most.",
+ "adult": [
+  {
+   "for": "Spasticity",
+   "routes": [
+    {
+     "route": "Oral tablets or capsules",
+     "lines": [
+      "Start 2 mg, up to every 6 to 8 hours, no more than 3 doses in 24 hours",
+      "Increase by 2 to 4 mg per dose every 1 to 4 days",
+      "Usual single dose up to 8 mg; maximum 36 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children have not been established.",
+ "renal": [
+  "CrCl below 25 mL/min: clearance falls by about half; use lower single doses during titration",
+  "Raise the dose before raising the frequency"
+ ],
+ "hepatic": [
+  "Extensively metabolised by the liver: avoid in impairment, or use the lowest dose with liver test checks"
+ ],
+ "pregnancy": [
+  "Limited human data; use only if benefit justifies risk"
+ ],
+ "lactation": [
+  "Unknown whether it enters milk; lipid soluble, so likely; avoid or monitor the infant"
+ ],
+ "moa": "Stimulates presynaptic alpha-2 receptors in the spinal cord, reducing release of excitatory amino acids from interneurones and so damping polysynaptic reflexes and spasticity.",
+ "adverse": {
+  "common": [
+   "Nervous system: sedation, dizziness, weakness",
+   "Mouth: dry mouth",
+   "Cardiovascular: hypotension, bradycardia"
+  ],
+  "serious": [
+   "Severe hypotension and sedation with CYP1A2 inhibitors",
+   "Liver injury: raised enzymes, rarely hepatitis or liver failure",
+   "Hallucinations and psychosis",
+   "Withdrawal on abrupt stopping: rebound hypertension, tachycardia, hypertonia"
+  ]
+ },
+ "interactions": [
+  "Fluvoxamine and ciprofloxacin: levels rise many-fold; contraindicated",
+  "Other CYP1A2 inhibitors (other fluoroquinolones, amiodarone, cimetidine, combined oral contraceptives): avoid or lower dose",
+  "Antihypertensives and clonidine: hypotension and bradycardia",
+  "Alcohol and CNS depressants: additive sedation",
+  "Smoking lowers levels"
+ ],
+ "contra": [
+  "Fluvoxamine or ciprofloxacin",
+  "Hypersensitivity to tizanidine"
+ ],
+ "cautions": [
+  "Spinal cord injury patients often get ciprofloxacin for urinary infection: check before every new antibiotic",
+  "Older people and kidney impairment",
+  "QT prolongation history"
+ ],
+ "boxed": [],
+ "admin": [
+  "Food changes absorption differently for tablets and capsules: take consistently and do not switch casually",
+  "Reduce by 2 to 4 mg/day when stopping"
+ ],
+ "monitor": [
+  "Blood pressure and heart rate",
+  "Liver tests at baseline, then at 1, 3 and 6 months",
+  "Sedation"
+ ],
+ "refs": [
+  "opd_zanaflex",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Liver test schedule (1, 3 and 6 months) is from US labelling; Indian leaflets vary"
+ ]
+}

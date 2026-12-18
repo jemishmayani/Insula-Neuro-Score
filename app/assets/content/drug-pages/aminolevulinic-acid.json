@@ -1,0 +1,70 @@
+{
+ "summary": "Oral drink taken before surgery for suspected high-grade glioma. Tumour cells turn it into a fluorescent pigment that glows under blue light, helping the surgeon remove more tumour.",
+ "adult": [
+  {
+   "for": "Fluorescence-guided resection of suspected high-grade glioma",
+   "routes": [
+    {
+     "route": "Oral solution",
+     "lines": [
+      "20 mg/kg dissolved in 50 mL of water",
+      "Take 3 hours (range 2 to 4 hours) before induction of anaesthesia"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not studied in children; not licensed below 18 years.",
+ "renal": [
+  "Not studied; use with caution"
+ ],
+ "hepatic": [
+  "Not studied; transient rise in liver enzymes is common, so use with caution in liver disease"
+ ],
+ "pregnancy": [
+  "No adequate human data; use only if clearly needed"
+ ],
+ "lactation": [
+  "Stop breastfeeding for 24 hours after the dose"
+ ],
+ "moa": "Taken up by cells and converted to protoporphyrin IX, which builds up in malignant glioma cells. Under blue-violet light the pigment fluoresces red, showing tumour against normal brain.",
+ "adverse": {
+  "common": [
+   "Gut: nausea, vomiting",
+   "Liver: raised enzymes",
+   "Skin: sensitivity to light"
+  ],
+  "serious": [
+   "Phototoxic burns with strong light",
+   "Hypotension",
+   "New neurological deficit after resection near eloquent areas"
+  ]
+ },
+ "interactions": [
+  "Photosensitising drugs (tetracyclines, sulfonamides, fluoroquinolones, St John's wort): avoid for 24 hours",
+  "Hepatotoxic drugs: avoid for 24 hours"
+ ],
+ "contra": [
+  "Hypersensitivity to aminolevulinic acid or porphyrins",
+  "Acute or chronic porphyria"
+ ],
+ "cautions": [
+  "Pre-existing heart disease or hypotension"
+ ],
+ "boxed": [],
+ "admin": [
+  "Prepare the solution just before use",
+  "Avoid strong light, including direct sunlight and bright room light, for 24 hours"
+ ],
+ "monitor": [
+  "Blood pressure in theatre",
+  "Liver function after surgery",
+  "Skin exposure in the first 24 hours"
+ ],
+ "refs": [
+  "r4_gleolan",
+  "p4_stummer2006",
+  "d11_lactmed"
+ ]
+}

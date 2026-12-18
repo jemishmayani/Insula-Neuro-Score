@@ -1,0 +1,117 @@
+{
+ "summary": "Antifolate used at high doses intravenously for primary CNS lymphoma, intrathecally for leptomeningeal disease, and once weekly as an immunosuppressant. Daily dosing in error has been fatal.",
+ "adult": [
+  {
+   "for": "Primary CNS lymphoma (specialist protocols)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "3 to 8 g/m2 over 2 to 4 hours every 2 to 3 weeks, usually with other drugs",
+      "Hydrate and alkalinise urine (pH above 7) before and after",
+      "Leucovorin rescue starting about 24 hours after the start, guided by levels"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Immunosuppression (steroid-sparing)",
+   "routes": [
+    {
+     "route": "Oral or SC",
+     "lines": [
+      "7.5 to 25 mg ONCE A WEEK on the same day",
+      "Folic acid 5 mg on another day of the week"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Leptomeningeal disease",
+   "routes": [
+    {
+     "route": "Intrathecal (preservative-free)",
+     "lines": [
+      "12 mg per dose on a specialist schedule"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Leukaemia, lymphoma and juvenile arthritis",
+   "routes": [
+    {
+     "route": "Oral, SC, IV or intrathecal",
+     "lines": [
+      "Dose set by protocol and body surface area; intrathecal dose by age"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Cleared by the kidneys: reduce or avoid in impairment; high-dose therapy needs normal kidney function",
+  "Toxic levels with kidney failure: glucarpidase"
+ ],
+ "hepatic": [
+  "Avoid in significant liver disease for non-cancer uses"
+ ],
+ "pregnancy": [
+  "Contraindicated for non-cancer uses: causes fetal death and malformations. Effective contraception for women and men"
+ ],
+ "lactation": [
+  "Contraindicated during breastfeeding"
+ ],
+ "moa": "Inhibits dihydrofolate reductase, so cells cannot make thymidine and purines and stop dividing. Leucovorin (folinic acid) bypasses the block and rescues normal cells after high doses.",
+ "adverse": {
+  "common": [
+   "Gut: nausea, mouth ulcers",
+   "Liver: raised transaminases",
+   "General: fatigue"
+  ],
+  "serious": [
+   "Bone marrow suppression",
+   "Acute kidney injury with high doses",
+   "Pneumonitis",
+   "Hepatic fibrosis",
+   "Leukoencephalopathy and acute neurotoxicity; arachnoiditis after intrathecal use",
+   "Severe skin reactions"
+  ]
+ },
+ "interactions": [
+  "NSAIDs, proton pump inhibitors, penicillins and probenecid slow clearance",
+  "Co-trimoxazole and trimethoprim: marrow suppression",
+  "Alcohol and other hepatotoxic drugs"
+ ],
+ "contra": [
+  "Pregnancy and breastfeeding for non-cancer uses",
+  "Alcoholism, chronic liver disease, immunodeficiency or blood dyscrasias (non-cancer uses)",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Pleural effusion or ascites delay clearance",
+  "Dehydration and acidic urine raise toxicity with high doses"
+ ],
+ "boxed": [
+  "Serious and sometimes fatal toxicity to marrow, liver, lungs, kidneys, skin and gut",
+  "Embryo-fetal toxicity",
+  "Use only preservative-free products for intrathecal and high-dose use"
+ ],
+ "admin": [
+  "Write the weekday on weekly prescriptions",
+  "High dose: give through a protocol with urine pH checks and timed levels"
+ ],
+ "monitor": [
+  "Blood count, creatinine and liver function",
+  "Methotrexate levels at 24, 48 and 72 hours after high doses"
+ ],
+ "refs": [
+  "r4_mtx",
+  "p4_eano_pcnsl",
+  "ismp_high",
+  "d11_lactmed"
+ ]
+}

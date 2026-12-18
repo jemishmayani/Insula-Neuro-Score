@@ -1,0 +1,91 @@
+{
+ "summary": "Centrally acting muscle relaxant. Since 2013 the EU licence covers only post-stroke spasticity in adults; in India it is widely used for muscle spasm with back pain, which is outside that licence.",
+ "adult": [
+  {
+   "for": "Post-stroke spasticity (EU indication)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "150 to 450 mg/day in 3 divided doses",
+      "Take after meals with a glass of water",
+      "Titrate to response and tolerance"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Muscle spasm with low back pain (Indian use)",
+   "routes": [
+    {
+     "route": "Oral, immediate or modified release",
+     "lines": [
+      "Indian products use the same daily range; modified-release forms are given once or twice daily",
+      "Follow the specific product leaflet; benefit is not established in EU review"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not recommended in children since the 2013 EU review; older paediatric doses are no longer licensed.",
+ "renal": [
+  "Moderate impairment: titrate individually with close monitoring of the patient and kidney function",
+  "Severe impairment: not recommended"
+ ],
+ "hepatic": [
+  "Moderate impairment: titrate individually with close monitoring",
+  "Severe impairment: not recommended"
+ ],
+ "pregnancy": [
+  "Insufficient data; avoid, especially in the first trimester, unless clearly needed"
+ ],
+ "lactation": [
+  "Contraindicated while breastfeeding"
+ ],
+ "moa": "Blocks voltage-gated sodium and calcium channels in the brainstem and spinal cord, damping mono- and polysynaptic reflexes. It has a lidocaine-like membrane-stabilising action and causes little sedation.",
+ "adverse": {
+  "common": [
+   "Nervous system: dizziness, sleepiness, headache (uncommon)",
+   "Gut: dyspepsia, nausea",
+   "Weakness and fatigue"
+  ],
+  "serious": [
+   "Hypersensitivity, about half of all reports: rash, flushing, angioedema, dyspnoea, hypotension",
+   "Anaphylaxis (rare)"
+  ]
+ },
+ "interactions": [
+  "CYP2D6 substrates (metoprolol, nebivolol, venlafaxine, dextromethorphan, some TCAs and antipsychotics): levels may rise",
+  "Other centrally acting muscle relaxants: consider a lower dose",
+  "NSAIDs: effect potentiated",
+  "Food: absorption falls if taken fasting"
+ ],
+ "contra": [
+  "Hypersensitivity to tolperisone or eperisone",
+  "Myasthenia gravis",
+  "Breastfeeding"
+ ],
+ "cautions": [
+  "Lidocaine allergy: possible cross-reaction",
+  "Stop at the first sign of hypersensitivity and never restart",
+  "Low back pain use is off-licence in the EU"
+ ],
+ "boxed": [],
+ "admin": [
+  "Take after meals, consistently",
+  "Warn about allergic symptoms before the first dose"
+ ],
+ "monitor": [
+  "Skin, breathing and blood pressure for hypersensitivity, especially early",
+  "Kidney and liver function in impairment"
+ ],
+ "refs": [
+  "pn_ema_tolperisone",
+  "pn_tolperisone_hu"
+ ],
+ "check": [
+  "Indian modified-release schedules (for example 450 mg once daily) were not confirmed from a CDSCO label",
+  "Evidence for back pain is thin; EMA found benefit not shown outside post-stroke spasticity"
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "summary": "Catecholamine with alpha and beta effects: the first drug in anaphylaxis (IM) and in cardiac arrest (IV), and an infusion for refractory septic shock or low output. Strength is now labelled in mg/mL, not as a ratio.",
+ "adult": [
+  {
+   "for": "Anaphylaxis",
+   "routes": [
+    {
+     "route": "IM, 1 mg/mL, anterolateral thigh",
+     "lines": [
+      "0.5 mg (0.5 mL); repeat after 5 minutes if airway, breathing or circulation problems persist (RCUK 2021)",
+      "US label: 0.3 to 0.5 mg, maximum 0.5 mg per injection, every 5 to 10 minutes"
+     ]
+    },
+    {
+     "route": "IV infusion (refractory, specialist only)",
+     "lines": [
+      "RCUK peripheral protocol: 1 mg in 100 mL 0.9% sodium chloride, start 0.5 to 1 mL/kg/hour, titrate",
+      "No IV boluses unless in cardiac arrest"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Cardiac arrest",
+   "routes": [
+    {
+     "route": "IV or IO",
+     "lines": [
+      "1 mg every 3 to 5 minutes",
+      "Non-shockable rhythm: as soon as possible; shockable: after initial shocks fail (AHA 2025)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Septic shock hypotension and low cardiac output",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.05 to 2 micrograms/kg/minute, titrated every 10 to 15 minutes in steps of 0.05 to 0.2",
+      "SSC 2021: add when MAP stays low despite noradrenaline and vasopressin; wean over 12 to 24 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Bradycardia with compromise after atropine fails",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "May be considered (AHA 2025); titrate to heart rate and perfusion"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Anaphylaxis",
+   "routes": [
+    {
+     "route": "IM, 1 mg/mL, anterolateral thigh (RCUK 2021)",
+     "lines": [
+      "Under 6 months: 100 to 150 micrograms (0.1 to 0.15 mL)",
+      "6 months to 6 years: 150 micrograms (0.15 mL)",
+      "6 to 12 years: 300 micrograms (0.3 mL)",
+      "Over 12 years: 500 micrograms (300 micrograms if small or prepubertal); repeat after 5 minutes if needed"
+     ]
+    },
+    {
+     "route": "IM or SC (US label)",
+     "lines": [
+      "Under 30 kg: 0.01 mg/kg, maximum 0.3 mg, every 5 to 10 minutes as needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Cardiac arrest",
+   "routes": [
+    {
+     "route": "IV or IO",
+     "lines": [
+      "0.01 mg/kg (0.1 mL/kg of 0.1 mg/mL), maximum 1 mg, every 3 to 5 minutes (PALS 2025)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Septic shock infusion dosing in children is not established in the label; follow PICU protocols.",
+ "renal": [
+  "IV infusion can briefly constrict renal vessels and reduce urine output; no dose change"
+ ],
+ "hepatic": [
+  "No label guidance; cleared mainly by the liver and other tissues"
+ ],
+ "pregnancy": [
+  "Use as usual for anaphylaxis and septic shock; do not withhold",
+  "Avoid in the second stage of labour and in obstetrics when blood pressure is above 130/80 mmHg"
+ ],
+ "lactation": [
+  "Very low infant exposure expected (poor oral absorption, short half-life); use normally"
+ ],
+ "moa": "Stimulates beta-1 (more contractility and rate), beta-2 (bronchodilation, mast cell stabilisation) and alpha-1 receptors (vasoconstriction). Low doses favour beta effects; higher doses add strong alpha constriction.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: tachycardia, palpitations",
+   "Nervous system: anxiety, tremor, headache",
+   "Metabolic: hyperglycaemia, hypokalaemia, raised lactate"
+  ],
+  "serious": [
+   "Cardiac: arrhythmia, myocardial ischaemia, stress cardiomyopathy",
+   "Cardiovascular: severe hypertension and cerebral haemorrhage after IV use or overdose",
+   "Respiratory: pulmonary oedema",
+   "Local: necrosis after extravasation or injection into digits, hands or feet",
+   "Infection: serious injection-site infections reported"
+  ]
+ },
+ "interactions": [
+  "Beta blockers: unopposed alpha effect with hypertension and bradycardia, and weaker anaphylaxis response",
+  "Tricyclic antidepressants, MAO inhibitors, COMT inhibitors and other sympathomimetics: stronger pressor effect",
+  "Halogenated anaesthetics, digoxin and quinidine: arrhythmia risk",
+  "Alpha blockers, nitrates and other antihypertensives: weaker pressor effect",
+  "Corticosteroids, diuretics and theophylline: additive hypokalaemia"
+ ],
+ "contra": [
+  "None in life-threatening emergencies (US label)"
+ ],
+ "cautions": [
+  "Coronary or other heart disease",
+  "Hyperthyroidism, diabetes, Parkinson disease",
+  "Sulfite content should not stop its use in anaphylaxis"
+ ],
+ "boxed": [],
+ "admin": [
+  "Anaphylaxis: IM into the thigh, not the buttock, digits, hands or feet",
+  "Infusion: dilute in glucose-containing fluid (US: 1 mg in 1000 mL gives 1 microgram/mL); use a large vein and a pump",
+  "Old ratios: 1:1000 is 1 mg/mL, 1:10,000 is 0.1 mg/mL; check the strength before every dose",
+  "Indian ampoules are usually 1 mg/mL: never give undiluted IV outside cardiac arrest"
+ ],
+ "monitor": [
+  "Continuous ECG and blood pressure (arterial line for infusions)",
+  "Glucose, potassium and lactate",
+  "Infusion site",
+  "Response and recurrence of anaphylaxis"
+ ],
+ "refs": [
+  "va_epi_us",
+  "va_rcuk_ana",
+  "va_aha_als2025",
+  "d03_aha_pals2025",
+  "va_ssc2021",
+  "va_apsf2016",
+  "ismp_high",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Stress cardiomyopathy and cerebral haemorrhage after IV overdose rest on general teaching, not the current label warnings"
+ ]
+}

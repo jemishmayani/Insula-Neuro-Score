@@ -1,0 +1,132 @@
+{
+ "summary": "Plasma-derived colloid (4 to 5% and 20 to 25%) used for hypovolaemia in selected patients, large-volume paracentesis and hypoalbuminaemia with oedema. Avoid for resuscitation in traumatic brain injury (higher mortality in SAFE-TBI).",
+ "adult": [
+  {
+   "for": "Hypovolaemia (not TBI)",
+   "routes": [
+    {
+     "route": "IV, 20 to 25%",
+     "lines": [
+      "100 to 200 mL (25 to 50 g), repeated after 15 to 30 minutes if needed"
+     ]
+    },
+    {
+     "route": "IV, 4 to 5%",
+     "lines": [
+      "500 mL (25 g), repeated if needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Large-volume paracentesis",
+   "routes": [
+    {
+     "route": "IV, 20 to 25%",
+     "lines": [
+      "6 to 8 g for each litre of ascites removed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hypoalbuminaemia with oedema",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Dose by deficit; do not exceed 2 g/kg/day",
+      "Often with a loop diuretic"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Hypovolaemic shock",
+   "routes": [
+    {
+     "route": "IV, 25%",
+     "lines": [
+      "Infants and young children: 2.5 to 5 mL/kg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Haemolytic disease of the newborn",
+   "routes": [
+    {
+     "route": "IV, 25%",
+     "lines": [
+      "1 g/kg before or during exchange transfusion"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; watch for fluid overload"
+ ],
+ "hepatic": [
+  "No dose change; main uses in cirrhosis follow hepatology guidance"
+ ],
+ "pregnancy": [
+  "No data; use when clearly needed"
+ ],
+ "lactation": [
+  "No data; a normal plasma protein"
+ ],
+ "moa": "Raises plasma oncotic pressure and holds fluid in the circulation. The 20 to 25% solution draws in about 3 to 4 times its own volume from tissue fluid.",
+ "adverse": {
+  "common": [
+   "Fever, chills, flushing",
+   "Nausea",
+   "Urticaria"
+  ],
+  "serious": [
+   "Fluid overload and pulmonary oedema",
+   "Anaphylaxis",
+   "Haemolysis if diluted with sterile water",
+   "Higher mortality when used for resuscitation in TBI"
+  ]
+ },
+ "interactions": [
+  "Few drug interactions",
+  "Highly protein-bound drugs: free fraction may fall when albumin rises"
+ ],
+ "contra": [
+  "Hypersensitivity to albumin or its stabilisers",
+  "Severe anaemia or heart failure with normal or high blood volume"
+ ],
+ "cautions": [
+  "Traumatic brain injury: avoid for resuscitation",
+  "Aneurysmal SAH: AHA 2023 notes dose-related cardiac complications",
+  "Heart failure, pulmonary oedema",
+  "Plasma-derived product"
+ ],
+ "boxed": [],
+ "admin": [
+  "Never dilute 20 to 25% with sterile water (fatal haemolysis); use sodium chloride 0.9% or glucose 5%",
+  "20 to 25% no faster than 1 mL/min in normovolaemic patients",
+  "Use within 4 hours of opening",
+  "India mainly stocks 20% (100 mL = 20 g) and 5%; costly, so reserve for evidence-based uses"
+ ],
+ "monitor": [
+  "Blood pressure, heart rate and signs of fluid overload",
+  "Haemoglobin (dilution)",
+  "Serum albumin when used for hypoalbuminaemia"
+ ],
+ "refs": [
+  "el_flexbumin",
+  "el_alb5",
+  "el_safe_tbi",
+  "aha_sah",
+  "pi"
+ ],
+ "check": [
+  "The 6 to 8 g per litre paracentesis range is from hepatology practice; the 5% label gives 8 g per litre"
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "summary": "First-generation cephalosporin and the standard prophylactic antibiotic for craniotomy, shunt and spinal surgery. Also treats MSSA and streptococcal infection, but does not reach the CSF well enough for meningitis.",
+ "adult": [
+  {
+   "for": "Neurosurgical prophylaxis (craniotomy, shunt, spine)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g IV within 60 minutes before incision; 3 g if 120 kg or more",
+      "Redose every 4 hours during surgery and after major blood loss",
+      "Stop within 24 hours; a single dose is often enough"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "MSSA and streptococcal infection (skin, bone, joint, bacteraemia)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Moderate to severe: 500 mg to 1 g every 6 to 8 hours",
+      "Severe or life-threatening: 1 to 1.5 g every 6 hours (label); 2 g every 8 hours widely used",
+      "Maximum 12 g a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Surgical prophylaxis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "30 mg/kg IV (maximum adult dose) within 60 minutes before incision",
+      "Redose every 4 hours during long surgery"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Infection (over 1 month)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "25 to 50 mg/kg a day in 3 to 4 divided doses",
+      "Severe infection: up to 100 mg/kg a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not recommended in premature infants or neonates by the label.",
+ "renal": [
+  "Give a normal first dose, then:",
+  "CrCl 35 to 54 mL/min: full dose, at least 8-hourly",
+  "CrCl 11 to 34 mL/min: half dose every 12 hours",
+  "CrCl 10 mL/min or less: half dose every 18 to 24 hours",
+  "Prophylaxis: single dose unchanged; lengthen the redosing interval"
+ ],
+ "hepatic": [
+  "No dose change needed"
+ ],
+ "pregnancy": [
+  "Widely used, including at caesarean section; no fetal harm shown"
+ ],
+ "lactation": [
+  "Very low levels in milk; compatible with breastfeeding"
+ ],
+ "moa": "Binds penicillin-binding proteins and blocks cell-wall synthesis, killing the bacteria. Covers MSSA and streptococci; not MRSA, enterococci or most Gram-negative hospital organisms.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: diarrhoea, nausea",
+   "Skin: rash, itch",
+   "Local: phlebitis, pain at injection site"
+  ],
+  "serious": [
+   "Anaphylaxis",
+   "Clostridioides difficile infection",
+   "Seizures with high doses not reduced for kidney failure",
+   "Neutropenia or positive Coombs test with long courses"
+  ]
+ },
+ "interactions": [
+  "Probenecid: raises levels",
+  "Warfarin: INR may rise"
+ ],
+ "contra": [
+  "Anaphylaxis to cephalosporins"
+ ],
+ "cautions": [
+  "Severe immediate penicillin allergy: cross-reaction is low (distinct side chain) but take a careful history",
+  "Kidney impairment: reduce treatment doses",
+  "Not for meningitis or ventriculitis"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV injection over 3 to 5 minutes or infusion in 50 to 100 mL",
+  "Time the prophylactic dose so infusion ends before incision",
+  "Where cefazolin is unavailable, Indian units often use cefuroxime by local policy"
+ ],
+ "monitor": [
+  "Allergy history before the first dose",
+  "Kidney function on treatment courses",
+  "Blood count on long courses"
+ ],
+ "refs": [
+  "d06_cefazolin_pi",
+  "bratzler"
+ ],
+ "check": [
+  "2 g every 8 hours for MSSA bacteraemia rests on clinical practice, not the label"
+ ]
+}

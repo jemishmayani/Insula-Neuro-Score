@@ -1,0 +1,98 @@
+{
+ "summary": "Centrally acting antimuscarinic for tremor-predominant parkinsonism, dystonia and drug-induced extrapyramidal symptoms. Avoid in older people because of confusion.",
+ "adult": [
+  {
+   "for": "Parkinsonism",
+   "routes": [
+    {
+     "route": "Oral tablet or syrup",
+     "lines": [
+      "Start 1 to 2 mg daily; increase by 2 mg every 3 to 5 days",
+      "Usual 6 to 10 mg/day in 3 divided doses with meals (US label)",
+      "Maximum 20 mg/day (UK)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Drug-induced extrapyramidal symptoms",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 1 mg; usual 5 to 15 mg/day in divided doses (US label)",
+      "Review the need after the causative drug is reduced"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not recommended in children (UK SmPC). Specialists use it for dystonia, including cerebral palsy, under close supervision.",
+ "renal": [
+  "No dose guidance; follow closely"
+ ],
+ "hepatic": [
+  "No dose guidance; follow closely"
+ ],
+ "pregnancy": [
+  "Avoid unless clearly needed; inadequate human data"
+ ],
+ "lactation": [
+  "Do not use: infants are sensitive to antimuscarinics"
+ ],
+ "moa": "Blocks central muscarinic receptors, restoring the balance between striatal acetylcholine and dopamine. Most effective for tremor and dystonia; little effect on bradykinesia.",
+ "adverse": {
+  "common": [
+   "Antimuscarinic: dry mouth, constipation, blurred vision",
+   "Urinary: hesitancy",
+   "Cardiac: tachycardia",
+   "Nervous system: dizziness, nervousness"
+  ],
+  "serious": [
+   "Confusion, hallucinations and memory loss, especially in older people",
+   "Urinary retention",
+   "Acute angle-closure glaucoma",
+   "Heat stroke from reduced sweating",
+   "Misuse for euphoria",
+   "Worsening tardive dyskinesia"
+  ]
+ },
+ "interactions": [
+  "Other antimuscarinics (phenothiazines, tricyclics, antihistamines, clozapine, amantadine): additive effects",
+  "Metoclopramide and domperidone: gut effects opposed",
+  "Levodopa: absorption may be reduced",
+  "Cholinesterase inhibitors: opposing effects",
+  "MAO inhibitors: use with caution"
+ ],
+ "contra": [
+  "Hypersensitivity",
+  "Untreated narrow-angle glaucoma (general teaching)"
+ ],
+ "cautions": [
+  "Older adults: confusion risk usually outweighs benefit",
+  "Glaucoma, prostatic enlargement, gut obstruction",
+  "Myasthenia gravis: avoid",
+  "Heart, liver or kidney disease",
+  "Tardive dyskinesia: not recommended"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give with meals in divided doses",
+  "Avoid stopping abruptly",
+  "India: 2 mg tablets widely used"
+ ],
+ "monitor": [
+  "Cognition and confusion",
+  "Bladder and bowel function",
+  "Eye pain or blurred vision"
+ ],
+ "refs": [
+  "r3n_trihexyphenidyl",
+  "pi"
+ ],
+ "check": [
+  "Titration steps and usual ranges are from the US label; the UK SmPC gives only a 2 mg start and 20 mg maximum",
+  "Narrow-angle glaucoma as a contraindication is general teaching; the UK SmPC lists caution only"
+ ]
+}

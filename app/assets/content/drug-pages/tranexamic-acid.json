@@ -1,0 +1,141 @@
+{
+ "summary": "Lysine analogue antifibrinolytic. Given within 3 hours of traumatic brain injury and other trauma, for postpartum haemorrhage, and in surgery to reduce bleeding. Not for aneurysmal SAH.",
+ "adult": [
+  {
+   "for": "Traumatic brain injury within 3 hours (CRASH-3)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 g over 10 minutes",
+      "Then 1 g infused over 8 hours",
+      "Earlier is better; no benefit shown after 3 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Postpartum haemorrhage (WHO)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 g over 10 minutes, within 3 hours of birth",
+      "Second 1 g if bleeding continues after 30 minutes or restarts within 24 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Local or general fibrinolysis, surgical bleeding (UK licence)",
+   "routes": [
+    {
+     "route": "Slow IV",
+     "lines": [
+      "Local: 0.5 to 1 g two or three times daily",
+      "General: 1 g (about 15 mg/kg) every 6 to 8 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Thrombolysis-related ICH when cryoprecipitate is unavailable",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "10 to 15 mg/kg over 20 minutes"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Bleeding in licensed indications (from 1 year, UK)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "About 20 mg/kg per day in divided doses",
+      "Cardiac surgery: 10 mg/kg after induction, then 10 mg/kg/h (literature)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "CRASH-3 enrolled adults only; paediatric trauma dosing follows local protocol.",
+ "renal": [
+  "Creatinine 120 to 249 micromol/L: 10 mg/kg every 12 hours",
+  "250 to 500: 10 mg/kg every 24 hours",
+  "Above 500: 5 mg/kg every 24 hours"
+ ],
+ "hepatic": [
+  "No adjustment"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; cord levels match maternal",
+  "Standard treatment for postpartum haemorrhage"
+ ],
+ "lactation": [
+  "Present in milk at low levels; short courses compatible with breastfeeding"
+ ],
+ "moa": "Blocks lysine binding sites on plasminogen, so plasmin cannot bind and break down fibrin. Clots are stabilised. More than 95% is excreted unchanged in urine; half-life about 2 hours.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea, vomiting, diarrhoea",
+   "Hypotension with rapid injection",
+   "Dizziness"
+  ],
+  "serious": [
+   "Seizures, especially with high doses or kidney failure",
+   "Arterial and venous thrombosis",
+   "Fatal seizures and arrhythmias if given intrathecally by mistake",
+   "Visual disturbance, colour vision change",
+   "Anaphylaxis (rare)"
+  ]
+ },
+ "interactions": [
+  "PCC, factor IX complex and anti-inhibitor concentrates: higher thrombosis risk",
+  "Combined hormonal contraceptives: higher thrombosis risk",
+  "Do not mix with blood products or penicillins in the line"
+ ],
+ "contra": [
+  "Intrathecal, epidural, intraventricular or intracerebral use",
+  "Subarachnoid haemorrhage (cerebral oedema and infarction reported)",
+  "Active arterial or venous thrombosis",
+  "History of seizures (UK)",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "DIC: only with predominant fibrinolysis and severe bleeding",
+  "Upper urinary tract bleeding: clot obstruction",
+  "Reduce dose in kidney impairment"
+ ],
+ "boxed": [
+  "IV use only; inadvertent neuraxial injection has caused seizures, arrhythmias and death"
+ ],
+ "admin": [
+  "Give no faster than 1 mL/min (100 mg/min)",
+  "Dilute infusions in 0.9% saline or 5% glucose",
+  "Label syringes IV only; store away from spinal anaesthetic drugs"
+ ],
+ "monitor": [
+  "Seizure activity, especially in kidney impairment",
+  "Signs of thrombosis",
+  "Creatinine before repeat doses"
+ ],
+ "refs": [
+  "crash3",
+  "d04_cyklo_us",
+  "d04_cyklo_uk",
+  "d04_who_pph",
+  "ultra",
+  "frontera2016",
+  "ismp_txa"
+ ],
+ "check": [
+  "WHO PPH dose and second-dose rule recalled from the guideline; full text not opened",
+  "TXA dose for thrombolysis-related ICH is from the NCS 2016 guideline as summarised elsewhere"
+ ]
+}

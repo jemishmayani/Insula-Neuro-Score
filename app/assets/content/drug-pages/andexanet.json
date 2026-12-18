@@ -1,0 +1,90 @@
+{
+ "summary": "Recombinant factor Xa decoy that binds apixaban and rivaroxaban. It improved haemostasis in factor Xa inhibitor ICH but raised thrombosis; it was withdrawn from the US in December 2025.",
+ "adult": [
+  {
+   "for": "Life-threatening bleeding on apixaban or rivaroxaban (UK licence)",
+   "routes": [
+    {
+     "route": "Low dose",
+     "lines": [
+      "400 mg IV bolus at about 30 mg/min",
+      "Then 4 mg/min for 120 minutes (480 mg)",
+      "For apixaban 5 mg or less, or rivaroxaban 10 mg or less"
+     ]
+    },
+    {
+     "route": "High dose",
+     "lines": [
+      "800 mg IV bolus at about 30 mg/min",
+      "Then 8 mg/min for 120 minutes (960 mg)",
+      "For higher doses of apixaban or rivaroxaban"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not studied in children.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "No data; not recommended"
+ ],
+ "lactation": [
+  "Unknown; stop breastfeeding during treatment"
+ ],
+ "moa": "A modified, inactive factor Xa that soaks up factor Xa inhibitors. It also binds tissue factor pathway inhibitor, which adds an independent procoagulant effect.",
+ "adverse": {
+  "common": [
+   "Fever",
+   "Infusion reactions (mild)",
+   "Urinary tract infection and pneumonia (bleeding trials)"
+  ],
+  "serious": [
+   "Thrombosis: ischaemic stroke, MI, DVT, PE (about 10 to 15%)",
+   "Cardiac arrest and sudden death",
+   "Heparin unresponsiveness"
+  ]
+ },
+ "interactions": [
+  "Unfractionated heparin given afterwards may not work; avoid before heparinisation",
+  "PCC, factor VIIa and plasma: avoid unless essential",
+  "Not for edoxaban, enoxaparin or other heparins"
+ ],
+ "contra": [
+  "Hypersensitivity, including to hamster proteins"
+ ],
+ "cautions": [
+  "Not for pre-treatment before urgent surgery",
+  "Unknown dose or timing: no dose recommendation in the UK SmPC",
+  "Anti-Xa assays underestimate reversal"
+ ],
+ "boxed": [
+  "Thromboembolism, ischaemic events, cardiac arrest and sudden death; restart anticoagulation as soon as safe"
+ ],
+ "admin": [
+  "Reconstitute each 200 mg vial with 20 mL water; give undiluted",
+  "Use a 0.2 or 0.22 micron in-line filter",
+  "Start the infusion within 2 minutes of the bolus"
+ ],
+ "monitor": [
+  "Clinical haemostasis and haematoma growth",
+  "Signs of thrombosis for weeks",
+  "Restart anticoagulation when safe; effect lasts about 2 hours"
+ ],
+ "refs": [
+  "d04_ondexxya_uk",
+  "d04_andexxa_us",
+  "d04_fda_andexxa",
+  "annexa_i",
+  "aha_ich"
+ ],
+ "check": [
+  "Not approved in India; PCC 50 units/kg is the usual alternative",
+  "Check whether it is still marketed in your country after the 2025 US withdrawal"
+ ]
+}

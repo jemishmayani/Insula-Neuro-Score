@@ -1,0 +1,140 @@
+{
+ "summary": "Non-depolarising aminosteroid neuromuscular blocker with the fastest onset of its class. At 1.2 mg/kg it is the usual alternative to suxamethonium for rapid sequence intubation, and sugammadex reverses it at any depth.",
+ "adult": [
+  {
+   "for": "Rapid sequence intubation",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "0.6 to 1.2 mg/kg; 1.2 mg/kg gives intubating conditions in about 1 minute but lasts about 67 minutes",
+      "Have sugammadex 16 mg/kg calculated and at hand"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Routine intubation and maintenance in theatre",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "Intubation 0.6 mg/kg",
+      "Maintenance 0.1 to 0.2 mg/kg at 25% recovery of the first twitch"
+     ]
+    },
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Start 10 to 12 micrograms/kg/minute only after early recovery from the intubating dose",
+      "Titrate to train-of-four response"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Obese patients",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Base the intubating dose on actual body weight (label)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Intubation and maintenance (birth to 17 years)",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "Intubation 0.6 mg/kg; 0.45 mg/kg may be used depending on technique and age",
+      "Maintenance 0.15 mg/kg at reappearance of the third twitch"
+     ]
+    },
+    {
+     "route": "IV infusion",
+     "lines": [
+      "7 to 10 micrograms/kg/minute from reappearance of the second twitch; lowest need in neonates",
+      "Rapid sequence intubation is not recommended in children by the label"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Usual dose; the kidney has a limited role",
+  "Duration is more variable in renal failure (22 to 90 minutes)"
+ ],
+ "hepatic": [
+  "Mainly cleared by the liver: duration can be about 1.5 times normal",
+  "Ascites may need a larger initial dose for rapid sequence intubation"
+ ],
+ "pregnancy": [
+  "Use only if clearly needed",
+  "The label does not recommend it for rapid sequence induction at caesarean section"
+ ],
+ "lactation": [
+  "No human data; a quaternary drug, so oral absorption by the infant should be negligible"
+ ],
+ "moa": "Competes with acetylcholine at nicotinic receptors on the motor end plate, causing flaccid paralysis with no sedation or analgesia. Sugammadex encapsulates it; neostigmine reverses it once recovery has begun.",
+ "adverse": {
+  "common": [
+   "Local: pain or withdrawal on injection before loss of consciousness",
+   "Cardiovascular: small transient changes in heart rate and blood pressure"
+  ],
+  "serious": [
+   "Immune: anaphylaxis, with cross-reactivity between neuromuscular blockers",
+   "Residual paralysis after extubation, more in older patients",
+   "Awareness if sedation is inadequate",
+   "Long ICU use: myopathy and prolonged weakness, especially with corticosteroids",
+   "Cardiac: QT prolongation reported"
+  ]
+ },
+ "interactions": [
+  "Chronic phenytoin or carbamazepine: shorter block and higher dose needs, common in neurosurgical patients",
+  "Aminoglycosides, vancomycin, polymyxins and tetracyclines: prolonged block",
+  "Magnesium sulfate: enhanced block",
+  "Volatile anaesthetics: enhanced block",
+  "After suxamethonium: give rocuronium only once suxamethonium recovery has started"
+ ],
+ "contra": [
+  "Hypersensitivity to rocuronium or other neuromuscular blockers",
+  "No means to ventilate and secure the airway"
+ ],
+ "cautions": [
+  "Myasthenia gravis or Lambert-Eaton syndrome: profound sensitivity, use small doses",
+  "Burns, disuse atrophy and denervation: resistance",
+  "Prolonged circulation time (low cardiac output, old age): slower onset; do not repeat too early",
+  "Paralysis abolishes the neurological examination and hides seizures"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV only; give after loss of consciousness",
+  "Compatible with 0.9% sodium chloride, 5% glucose and Hartmann's up to 5 mg/mL for 24 hours",
+  "Do not mix with alkaline solutions (thiopental); flush lines shared with dexamethasone, furosemide or vancomycin",
+  "Store at 2 to 8 C; once at room temperature, use within 60 days",
+  "Store segregated with a paralysing agent warning label"
+ ],
+ "monitor": [
+  "Train-of-four (quantitative where available)",
+  "Depth of sedation during paralysis",
+  "Record GCS and pupils before intubation",
+  "Full recovery (train-of-four ratio 0.9 or more) before extubation"
+ ],
+ "refs": [
+  "nmb_roc",
+  "nmb_sug",
+  "nmb_sccm",
+  "nmb_ismp_tmsbp",
+  "ismp_high",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Negligible infant exposure through breast milk is inferred from its quaternary structure; no lactation data in the label"
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "summary": "Strongly basic protein that binds and neutralises heparin. Used to reverse unfractionated heparin and, partly, enoxaparin in bleeding or after bypass.",
+ "adult": [
+  {
+   "for": "Unfractionated heparin reversal",
+   "routes": [
+    {
+     "route": "Slow IV injection",
+     "lines": [
+      "1 mg per 100 units of heparin given in the previous 2 to 3 hours",
+      "Maximum single dose 50 mg",
+      "If 30 minutes have passed since heparin, half the dose may be enough"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Enoxaparin reversal (partial)",
+   "routes": [
+    {
+     "route": "Slow IV injection",
+     "lines": [
+      "Within 8 hours: 1 mg per 1 mg enoxaparin",
+      "After 8 hours or for a second dose: 0.5 mg per 1 mg",
+      "Neutralises about 60% of anti-Xa activity"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety in children is not established in the label; in practice the same heparin-based calculation is used under specialist advice.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "No animal studies; use only if clearly needed"
+ ],
+ "lactation": [
+  "Unknown whether it enters milk; caution"
+ ],
+ "moa": "Positively charged protamine binds negatively charged heparin, forming an inactive salt. Onset is within 5 minutes. Excess protamine has a weak anticoagulant effect of its own.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: sudden hypotension, bradycardia",
+   "Flushing, warmth, dyspnoea",
+   "Nausea, vomiting"
+  ],
+  "serious": [
+   "Anaphylaxis and circulatory collapse",
+   "Catastrophic pulmonary vasoconstriction and pulmonary hypertension",
+   "Non-cardiogenic pulmonary oedema",
+   "Heparin rebound bleeding 30 minutes to 18 hours later"
+  ]
+ },
+ "interactions": [
+  "NPH or protamine zinc insulin users: higher allergy risk",
+  "Incompatible with several penicillins and cephalosporins in the line",
+  "Does not reverse fondaparinux or direct oral anticoagulants"
+ ],
+ "contra": [
+  "Previous intolerance to protamine",
+  "Bleeding without prior heparin"
+ ],
+ "cautions": [
+  "Fish allergy, vasectomy or infertile men, prior protamine exposure",
+  "Severe left ventricular dysfunction or pulmonary hypertension",
+  "Doses above 50 mg in a short time"
+ ],
+ "boxed": [
+  "Can cause severe hypotension, collapse, pulmonary oedema and pulmonary hypertension; have vasopressors and resuscitation ready"
+ ],
+ "admin": [
+  "Give very slowly over about 10 minutes (no faster than 5 mg/min)",
+  "May be diluted in saline or 5% glucose; do not store",
+  "Guide further doses by aPTT or ACT"
+ ],
+ "monitor": [
+  "Blood pressure, heart rate and oxygen saturation during injection",
+  "aPTT or ACT 5 to 15 minutes after the dose",
+  "Watch for rebound bleeding for 18 hours"
+ ],
+ "refs": [
+  "d04_protamine",
+  "icu_lovenox",
+  "frontera2016"
+ ],
+ "check": []
+}

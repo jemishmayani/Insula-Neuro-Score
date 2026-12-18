@@ -1,0 +1,77 @@
+{
+ "summary": "Near-infrared fluorescent dye injected intravenously. In neurosurgery it shows flow in vessels during aneurysm and AVM surgery (ICG videoangiography).",
+ "adult": [
+  {
+   "for": "Videoangiography in aneurysm or AVM surgery",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "0.2 to 0.5 mg/kg, often 25 mg, through a central or large peripheral line",
+      "Can be repeated after a few minutes",
+      "Keep the total below about 2 mg/kg per day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Ophthalmic angiography (label)",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "Up to 40 mg in 2 mL of the supplied diluent"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Used in children in some procedures, but no labelled neurosurgical dose.",
+ "renal": [
+  "No dose change: excreted in bile"
+ ],
+ "hepatic": [
+  "Clearance is slower in liver disease; images may persist longer"
+ ],
+ "pregnancy": [
+  "No adequate data; use only if needed"
+ ],
+ "lactation": [
+  "Unlikely to reach the infant in meaningful amounts; short use is generally acceptable"
+ ],
+ "moa": "Binds plasma proteins and stays in the vessels. Under near-infrared light it emits fluorescence that a microscope camera records, showing whether vessels and branches fill and whether the aneurysm sac is excluded.",
+ "adverse": {
+  "common": [
+   "Transient fall in pulse oximetry reading"
+  ],
+  "serious": [
+   "Anaphylaxis (rare)"
+  ]
+ },
+ "interactions": [
+  "Radioactive iodine uptake studies: wait at least a week",
+  "Some heparin products with sodium bisulfite alter its absorption peak"
+ ],
+ "contra": [
+  "Allergy to indocyanine green or iodide"
+ ],
+ "cautions": [
+  "Previous reaction to iodinated contrast"
+ ],
+ "boxed": [],
+ "admin": [
+  "Reconstitute with the supplied sterile water just before use",
+  "Warn the anaesthetist before injection"
+ ],
+ "monitor": [
+  "Blood pressure and oxygen saturation after injection"
+ ],
+ "refs": [
+  "r4_icg",
+  "r4_raabe2003"
+ ],
+ "check": [
+  "The neurosurgical dose range comes from published series (Raabe 2003 and later), not the label"
+ ]
+}

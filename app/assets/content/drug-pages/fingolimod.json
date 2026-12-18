@@ -1,0 +1,112 @@
+{
+ "summary": "Oral sphingosine 1-phosphate receptor modulator that keeps lymphocytes in lymph nodes. Used for highly active relapsing-remitting multiple sclerosis; the first dose needs cardiac monitoring.",
+ "adult": [
+  {
+   "for": "Highly active relapsing-remitting multiple sclerosis",
+   "routes": [
+    {
+     "route": "Oral capsule",
+     "lines": [
+      "0.5 mg once daily, with or without food",
+      "ECG and blood pressure before the first dose; hourly pulse and blood pressure for 6 hours, ideally continuous ECG",
+      "Monitor overnight if at 6 hours the heart rate is under 45/min, there is new second-degree or higher AV block, or QTc is 500 ms or more"
+     ]
+    },
+    {
+     "route": "Restarting after a gap",
+     "lines": [
+      "Repeat first-dose monitoring after a gap of 1 day or more in weeks 1 to 2, more than 7 days in weeks 3 to 4, or more than 2 weeks after month 1"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Relapsing-remitting multiple sclerosis, 10 years and over",
+   "routes": [
+    {
+     "route": "Oral capsule",
+     "lines": [
+      "40 kg or less: 0.25 mg once daily",
+      "Over 40 kg: 0.5 mg once daily",
+      "Repeat first-dose monitoring when switching from 0.25 mg to 0.5 mg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change expected from mild to severe impairment, based on pharmacology studies"
+ ],
+ "hepatic": [
+  "Severe impairment (Child-Pugh C): contraindicated",
+  "Mild or moderate: no dose change, but start with caution"
+ ],
+ "pregnancy": [
+  "Contraindicated: about a two-fold rise in major malformations (heart, kidney, skeletal) in postmarketing data",
+  "Stop 2 months before a planned pregnancy; effective contraception during and for 2 months after treatment"
+ ],
+ "lactation": [
+  "Do not breastfeed; passes into milk in animals"
+ ],
+ "moa": "Phosphorylated to fingolimod phosphate, which down-regulates S1P1 receptors on lymphocytes so they stay in lymph nodes and fewer enter the CNS. S1P receptors on atrial cells explain the first-dose slowing of heart rate and AV conduction.",
+ "adverse": {
+  "common": [
+   "Cardiac: transient bradycardia after the first dose",
+   "Liver: raised transaminases",
+   "Infection: respiratory infections, influenza, herpes",
+   "Other: headache, diarrhoea, back pain, cough"
+  ],
+  "serious": [
+   "Second- or third-degree AV block after the first dose",
+   "Macular oedema, mostly in the first 3 to 4 months; higher risk with diabetes or uveitis",
+   "Opportunistic infection: cryptococcal meningitis, PML, disseminated zoster",
+   "Skin cancers, especially basal cell carcinoma",
+   "Posterior reversible encephalopathy syndrome",
+   "Severe MS rebound after stopping"
+  ]
+ },
+ "interactions": [
+  "Class Ia and III antiarrhythmics: contraindicated",
+  "Beta-blockers, verapamil, diltiazem, ivabradine, digoxin, cholinesterase inhibitors: additive bradycardia; seek cardiology advice",
+  "QT-prolonging drugs: avoid at initiation",
+  "Ketoconazole: fingolimod exposure about 1.7-fold higher",
+  "Carbamazepine and other strong inducers: exposure lower",
+  "Live vaccines: avoid during and for 2 months after treatment",
+  "Other immunosuppressants and antineoplastics: additive immune suppression"
+ ],
+ "contra": [
+  "MI, unstable angina, stroke, TIA or decompensated heart failure in the last 6 months; NYHA III or IV heart failure",
+  "Mobitz II or third-degree AV block or sick sinus syndrome without a pacemaker; QTc 500 ms or more",
+  "Immunodeficiency, severe active or chronic infection, or suspected PML",
+  "Active malignancy",
+  "Severe liver impairment",
+  "Pregnancy, or no effective contraception"
+ ],
+ "cautions": [
+  "Diabetes or uveitis: higher risk of macular oedema",
+  "Severe respiratory disease: FEV1 may fall",
+  "Older adults over 65: little data",
+  "Varicella antibody negative: vaccinate and wait 1 month before starting"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give the first dose in a setting with ECG monitoring",
+  "Swallow the capsule whole; do not open",
+  "Treat symptomatic bradycardia after the first dose as needed, for example with atropine"
+ ],
+ "monitor": [
+  "ECG, pulse and blood pressure for at least 6 hours after the first dose",
+  "Eye examination 3 to 4 months after starting",
+  "Liver tests at months 1, 3, 6, 9 and 12, then periodically",
+  "Full blood count; interrupt if lymphocytes are confirmed below 0.2 x 10^9/L",
+  "Skin check every 6 to 12 months"
+ ],
+ "refs": [
+  "r3n_gilenya",
+  "nice_ms"
+ ],
+ "check": []
+}

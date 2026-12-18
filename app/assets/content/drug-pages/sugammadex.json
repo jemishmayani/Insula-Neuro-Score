@@ -1,0 +1,116 @@
+{
+ "summary": "Modified gamma-cyclodextrin that binds rocuronium and vecuronium in plasma, reversing block of any depth within minutes. It does not reverse benzylisoquinoliniums or suxamethonium, and it lowers hormonal contraceptive levels.",
+ "adult": [
+  {
+   "for": "Routine reversal of rocuronium or vecuronium",
+   "routes": [
+    {
+     "route": "IV bolus over 10 seconds",
+     "lines": [
+      "Moderate block (second twitch has reappeared): 2 mg/kg",
+      "Deep block (1 to 2 post-tetanic counts, no twitches): 4 mg/kg",
+      "Use actual body weight"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Immediate reversal after rocuronium 1.2 mg/kg (cannot intubate, cannot ventilate)",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "16 mg/kg about 3 minutes after rocuronium; rocuronium only"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Re-paralysis after sugammadex up to 4 mg/kg",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Wait 5 minutes before rocuronium 1.2 mg/kg",
+      "Wait 4 hours before rocuronium 0.6 mg/kg or vecuronium 0.1 mg/kg (24 hours in mild to moderate kidney impairment)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Reversal of rocuronium or vecuronium, birth and older",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "Moderate block 2 mg/kg; deep block 4 mg/kg (actual body weight)",
+      "For small doses, dilute the 200 mg vial in 18 mL 0.9% sodium chloride to 10 mg/mL",
+      "16 mg/kg immediate reversal has not been studied in children"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Mild or moderate impairment (CrCl 30 to 80 mL/min): no change",
+  "CrCl under 30 mL/min, including dialysis: not recommended",
+  "High-flux haemodialysis removes about 70%"
+ ],
+ "hepatic": [
+  "Not metabolised by the liver; use caution with coagulopathy or severe oedema"
+ ],
+ "pregnancy": [
+  "No human trial data; animal studies show no malformations at clinical doses"
+ ],
+ "lactation": [
+  "No human data; poor oral absorption is expected; weigh benefit"
+ ],
+ "moa": "Its cyclodextrin ring encapsulates rocuronium or vecuronium in plasma in a tight 1:1 complex. Free drug moves away from the end plate into plasma, and the complex is excreted by the kidney.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea and vomiting",
+   "Nervous system: headache",
+   "Cardiovascular: hypotension",
+   "General: procedural pain"
+  ],
+  "serious": [
+   "Immune: anaphylaxis and hypersensitivity, more at 16 mg/kg",
+   "Cardiac: marked bradycardia, sometimes cardiac arrest, within minutes of dosing",
+   "Recurrence of block with low doses or displacing drugs",
+   "Blood: transient rise in aPTT and PT/INR (up to 25% for 1 hour)",
+   "Respiratory: bronchospasm and airway complications"
+  ]
+ },
+ "interactions": [
+  "Hormonal contraceptives (oral and non-oral): lower exposure; add a non-hormonal method for 7 days",
+  "Toremifene: displaces rocuronium or vecuronium and delays recovery",
+  "Anticoagulants and thromboprophylaxis: watch coagulation, especially at 16 mg/kg"
+ ],
+ "contra": [
+  "Hypersensitivity to sugammadex"
+ ],
+ "cautions": [
+  "Severe kidney impairment",
+  "Coagulopathy or full anticoagulation",
+  "Light anaesthesia at reversal can cause movement, coughing or grimacing",
+  "Have atropine ready for bradycardia"
+ ],
+ "boxed": [],
+ "admin": [
+  "Single IV bolus over 10 seconds into a running line",
+  "Flush with 0.9% sodium chloride before and after other drugs",
+  "Incompatible with verapamil, ondansetron and ranitidine",
+  "Have the 16 mg/kg dose calculated before rocuronium RSI in a predicted difficult airway"
+ ],
+ "monitor": [
+  "Heart rate and ECG during and after dosing",
+  "Quantitative or train-of-four monitoring to confirm recovery",
+  "Breathing after extubation for recurrence"
+ ],
+ "refs": [
+  "nmb_sug"
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "summary": "Pooled human IgG used for Guillain-Barré syndrome, myasthenic crisis, CIDP, multifocal motor neuropathy and autoimmune encephalitis. Main risks are thrombosis, kidney injury, aseptic meningitis and haemolysis.",
+ "adult": [
+  {
+   "for": "Guillain-Barré syndrome",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.4 g/kg a day for 5 days (2 g/kg total)",
+      "For patients unable to walk unaided, within 2 weeks of onset (EAN/PNS 2023)",
+      "A second course is not recommended for poor response"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Myasthenic crisis or severe exacerbation",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "2 g/kg total over 2 to 5 days",
+      "Also used to optimise strength before thymectomy"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "CIDP and multifocal motor neuropathy",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Loading: 2 g/kg over 2 to 5 days",
+      "CIDP maintenance: 1 g/kg every 3 weeks over 1 to 2 days",
+      "MMN maintenance: 1 g/kg every 2 to 4 weeks or 2 g/kg every 4 to 8 weeks",
+      "Review response each cycle; stop if no benefit"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Autoimmune encephalitis",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "2 g/kg over 5 days as first-line therapy, often with high-dose steroids (Abboud 2021)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Neurological indications (GBS, myasthenia, CIDP)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Same weight-based doses as adults (2 g/kg over 2 to 5 days)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Kawasaki disease",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "2 g/kg as a single dose with aspirin"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Use a sucrose-free product at the slowest practical rate",
+  "Ensure good hydration; avoid loop diuretics",
+  "Check creatinine before and after each course"
+ ],
+ "hepatic": [
+  "No dose change needed"
+ ],
+ "pregnancy": [
+  "Widely used; IgG crosses the placenta mainly in the third trimester",
+  "No harmful effects are expected from clinical experience"
+ ],
+ "lactation": [
+  "Compatible; immunoglobulin in milk may protect the infant"
+ ],
+ "moa": "Saturates the neonatal Fc receptor so pathogenic IgG is broken down faster. It also blocks Fc receptors on immune cells, neutralises autoantibodies through anti-idiotypes and inhibits complement.",
+ "adverse": {
+  "common": [
+   "Infusion: headache, fever, chills, flushing, myalgia, nausea",
+   "Blood pressure changes during infusion",
+   "Fatigue and headache for 1 to 2 days after; eczematous rash"
+  ],
+  "serious": [
+   "Thrombosis: stroke, myocardial infarction, deep vein thrombosis, pulmonary embolism",
+   "Acute kidney injury, mainly with sucrose-containing products",
+   "Aseptic meningitis within hours to 2 days, more with 2 g/kg and fast rates",
+   "Haemolysis, more in blood groups A, B and AB",
+   "Fluid overload and transfusion-related acute lung injury",
+   "Anaphylaxis, especially with IgA deficiency and anti-IgA antibodies"
+  ]
+ },
+ "interactions": [
+  "Live vaccines (measles, mumps, rubella, varicella): delay for 3 months; measles response may be blunted up to a year",
+  "Loop diuretics: avoid during infusion",
+  "Serology: passively transferred antibodies can give false positives (including Coombs test)",
+  "Efgartigimod: each lowers the other's effect; plan the timing"
+ ],
+ "contra": [
+  "Previous anaphylaxis to human immunoglobulin",
+  "IgA deficiency with anti-IgA antibodies",
+  "Hyperprolinaemia (proline-stabilised products such as Privigen)"
+ ],
+ "cautions": [
+  "Thrombotic risk: older age, obesity, immobility, past thrombosis, hyperviscosity, oestrogens",
+  "Kidney disease, diabetes, dehydration",
+  "Heart failure: volume load"
+ ],
+ "boxed": [
+  "US labels: thrombosis may occur; kidney dysfunction and failure, mainly with sucrose-containing products; use the minimum dose and rate in at-risk patients"
+ ],
+ "admin": [
+  "Follow the product's rates: for 10% Privigen, 0.3 mL/kg/h for 30 minutes, then up to 4.8 mL/kg/h if tolerated",
+  "Indian products include 5% and 10% strengths; rates differ by brand",
+  "Hydrate before infusion; premedicate with paracetamol and an antihistamine after previous reactions",
+  "Dose on adjusted body weight in obesity"
+ ],
+ "monitor": [
+  "Pulse, blood pressure and temperature during infusion",
+  "Creatinine before and within a few days of each course",
+  "Haemoglobin at 2 to 4 days after high doses",
+  "In GBS and myasthenia: vital capacity and bulbar function"
+ ],
+ "refs": [
+  "ean_gbs",
+  "mg_consensus",
+  "sa_ean_cidp",
+  "p3_abboud2021",
+  "d07_privigen_ema",
+  "pi"
+ ],
+ "check": [
+  "Adjusted body weight dosing in obesity and premedication practice rest on general teaching",
+  "Haemoglobin timing after high doses is general teaching"
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "summary": "Folate antagonist given with sulfadiazine (or clindamycin) and folinic acid for cerebral toxoplasmosis, mostly in people with HIV. Folinic acid, not folic acid, protects the marrow.",
+ "adult": [
+  {
+   "for": "Toxoplasma encephalitis, acute",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "200 mg once, then 50 mg daily (60 kg or less) or 75 mg daily (over 60 kg)",
+      "Give with sulfadiazine 1 g (60 kg or less) or 1.5 g (over 60 kg) every 6 hours",
+      "Add leucovorin 10 to 25 mg daily; treat for at least 6 weeks"
+     ]
+    },
+    {
+     "route": "Sulfonamide allergy",
+     "lines": [
+      "Pyrimethamine and leucovorin with clindamycin 600 mg IV or orally every 6 hours; add separate PCP prophylaxis"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance after toxoplasma encephalitis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "25 to 50 mg daily with sulfadiazine 2 to 4 g a day and leucovorin 10 to 25 mg daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Toxoplasma encephalitis in children with HIV",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "2 mg/kg (maximum 50 mg) daily for 2 to 3 days, then 1 mg/kg (maximum 25 mg) daily",
+      "With sulfadiazine and leucovorin, for at least 6 weeks"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Congenital toxoplasmosis is treated by paediatric infectious disease specialists.",
+ "renal": [
+  "No specific dose change; sulfadiazine needs dose adjustment and good hydration"
+ ],
+ "hepatic": [
+  "Use with care in liver impairment"
+ ],
+ "pregnancy": [
+  "Teratogenic in animals; avoid in the first trimester where possible",
+  "Toxoplasmosis in pregnancy needs specialist care; always give leucovorin"
+ ],
+ "lactation": [
+  "Enters breast milk; weigh benefit, and watch the infant for marrow effects"
+ ],
+ "moa": "Inhibits protozoal dihydrofolate reductase. With a sulfonamide it blocks two steps of folate synthesis, killing Toxoplasma tachyzoites. At treatment doses it also blocks human folate use.",
+ "adverse": {
+  "common": [
+   "Blood: macrocytic anaemia, low white cells and platelets",
+   "Gut: nausea, anorexia, glossitis",
+   "Skin: rash"
+  ],
+  "serious": [
+   "Severe bone marrow suppression",
+   "Severe skin reactions, mostly from the sulfonamide partner",
+   "Seizures, especially in overdose or epilepsy"
+  ]
+ },
+ "interactions": [
+  "Sulfonamides, co-trimoxazole, zidovudine, methotrexate, proguanil: more marrow suppression",
+  "Lorazepam: mild hepatotoxicity reported",
+  "Folic acid: can reduce efficacy; use folinic acid"
+ ],
+ "contra": [
+  "Megaloblastic anaemia from folate deficiency",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Seizure disorders: start with a smaller dose",
+  "Possible folate deficiency, kidney or liver impairment",
+  "G6PD deficiency (with sulfadiazine)"
+ ],
+ "boxed": [],
+ "admin": [
+  "Take with food to reduce nausea",
+  "Drink plenty of fluid with sulfadiazine to prevent crystalluria",
+  "Single-agent pyrimethamine is hard to obtain in India; co-trimoxazole is often used instead"
+ ],
+ "monitor": [
+  "Full blood count twice weekly at high doses",
+  "Creatinine and urine (sulfadiazine)",
+  "Clinical and imaging response at 2 to 3 weeks"
+ ],
+ "refs": [
+  "r3n_pyrimethamine",
+  "r3n_nih_toxo",
+  "pi"
+ ],
+ "check": [
+  "Paediatric doses are from the NIH paediatric opportunistic infection guideline, not a cited source",
+  "Availability of single-agent pyrimethamine in India is from practice reports"
+ ]
+}

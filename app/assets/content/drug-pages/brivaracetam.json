@@ -1,0 +1,108 @@
+{
+ "summary": "SV2A ligand related to levetiracetam, with higher binding affinity and faster brain entry. Used for focal seizures orally or IV at the same dose, and sometimes when levetiracetam causes behavioural side effects.",
+ "adult": [
+  {
+   "for": "Focal seizures (monotherapy or add-on)",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "Start 50 mg twice daily (no titration needed)",
+      "Adjust between 25 mg and 100 mg twice daily by response and tolerance"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Status epilepticus (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "No licensed dose; observational series used 50 to 300 mg (median 100 mg) as a load"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Focal seizures, 1 month and older (US label)",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "Under 11 kg: start 0.75 to 1.5 mg/kg twice daily; maintenance 0.75 to 3 mg/kg twice daily",
+      "11 to under 20 kg: start 0.5 to 1.25 mg/kg twice daily; maintenance 0.5 to 2.5 mg/kg twice daily",
+      "20 to under 50 kg: start 0.5 to 1 mg/kg twice daily; maintenance 0.5 to 2 mg/kg twice daily",
+      "50 kg and over: adult doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No change for any stage short of dialysis",
+  "End-stage kidney disease on dialysis: not recommended (no data)"
+ ],
+ "hepatic": [
+  "Any stage of liver impairment: start 25 mg twice daily; maximum 75 mg twice daily",
+  "Children: lower weight-based starting and maximum doses per label"
+ ],
+ "pregnancy": [
+  "Human data are too limited to judge risk; animal studies showed harm only above clinical exposure"
+ ],
+ "lactation": [
+  "Present in breast milk; effects on the infant unknown, so watch for drowsiness"
+ ],
+ "moa": "Binds synaptic vesicle protein 2A (SV2A) with about 15 to 30 times the affinity of levetiracetam, reducing abnormal neurotransmitter release. Enters the brain within minutes.",
+ "adverse": {
+  "common": [
+   "Neurological: somnolence, sedation, dizziness, fatigue",
+   "Gastrointestinal: nausea and vomiting",
+   "Psychiatric: irritability and anxiety (less often than with levetiracetam)"
+  ],
+  "serious": [
+   "Psychiatric: psychosis, aggression, depression and suicidal thoughts",
+   "Allergy: bronchospasm and angioedema",
+   "Skin: serious dermatological reactions (SJS, TEN)",
+   "Withdrawal seizures if stopped suddenly"
+  ]
+ },
+ "interactions": [
+  "Rifampicin lowers levels: double the brivaracetam dose",
+  "Raises carbamazepine-epoxide: reduce carbamazepine if poorly tolerated",
+  "Can raise phenytoin levels: monitor",
+  "No added benefit when given with levetiracetam",
+  "Alcohol and CNS depressants: additive drowsiness"
+ ],
+ "contra": [
+  "Hypersensitivity to brivaracetam (bronchospasm and angioedema reported)"
+ ],
+ "cautions": [
+  "History of psychiatric illness",
+  "Driving and machinery until effects are known",
+  "Withdraw gradually"
+ ],
+ "boxed": [],
+ "admin": [
+  "Oral and IV doses are the same; IV over 2 to 15 minutes",
+  "IV can be given undiluted or in sodium chloride 0.9%, glucose 5% or Ringer's lactate",
+  "Can be switched directly from levetiracetam in most patients"
+ ],
+ "monitor": [
+  "Mood and behaviour",
+  "Sedation",
+  "Phenytoin levels when combined"
+ ],
+ "refs": [
+  "sa_briviact_pi",
+  "sa_orlandi_brv",
+  "d01_lactmed",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Direct switch from levetiracetam rests on trial and practice reports, not the label dose section"
+ ]
+}

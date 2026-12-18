@@ -1,0 +1,113 @@
+{
+ "summary": "GABA-B agonist muscle relaxant for spasticity of spinal or cerebral origin, given orally or by intrathecal pump. Never stop it suddenly.",
+ "adult": [
+  {
+   "for": "Spasticity (multiple sclerosis, spinal cord injury, cerebral origin)",
+   "routes": [
+    {
+     "route": "Oral tablets or liquid",
+     "lines": [
+      "5 mg three times daily for 3 days",
+      "Then 10 mg, 15 mg and 20 mg three times daily, each for 3 days",
+      "Usual control at 60 mg/day or less; maximum 80 mg/day (UK allows up to 100 mg/day in hospital)"
+     ]
+    },
+    {
+     "route": "Intrathecal pump (specialist)",
+     "lines": [
+      "Screening bolus and pump doses are set by the specialist team only",
+      "Check concentration and programme with a second person"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Spasticity (UK SmPC)",
+   "routes": [
+    {
+     "route": "Oral (liquid below 33 kg)",
+     "lines": [
+      "Start about 0.3 mg/kg/day in 2 to 4 doses (preferably 4)",
+      "Increase at about 1-week intervals",
+      "Usual maintenance 0.75 to 2 mg/kg/day",
+      "Maximum 40 mg/day under 8 years, 60 mg/day over 8 years"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Data under 1 year are very limited. Intrathecal use in children is specialist only.",
+ "renal": [
+  "Mostly excreted unchanged: impairment or haemodialysis, start about 5 mg/day",
+  "End-stage kidney disease: only if benefit clearly outweighs risk; toxicity seen even at 5 mg/day",
+  "Haemodialysis can be used to treat severe toxicity"
+ ],
+ "hepatic": [
+  "No dose change expected; liver plays little role",
+  "Can raise liver enzymes, so use with caution"
+ ],
+ "pregnancy": [
+  "Use only if vital, especially in the first trimester",
+  "Neonatal withdrawal, including seizures, after use through pregnancy"
+ ],
+ "lactation": [
+  "Passes into milk in very small amounts; no infant effects expected"
+ ],
+ "moa": "Activates GABA-B receptors in the spinal cord, reducing calcium entry and release of excitatory transmitters, which inhibits mono- and polysynaptic reflexes and lowers tone.",
+ "adverse": {
+  "common": [
+   "Nervous system: drowsiness, dizziness, confusion, headache",
+   "Musculoskeletal: hypotonia and weakness that can impair walking",
+   "Gut: nausea, constipation",
+   "Urinary frequency or retention"
+  ],
+  "serious": [
+   "Withdrawal on abrupt stopping or pump failure: hallucinations, seizures, high fever, rebound spasticity, rhabdomyolysis, multiorgan failure, death",
+   "Overdose or renal accumulation: encephalopathy, coma, respiratory depression",
+   "Lowered seizure threshold",
+   "Hallucinations and psychosis, more in older people"
+  ]
+ },
+ "interactions": [
+  "Alcohol, opioids, benzodiazepines, gabapentinoids: additive sedation and respiratory depression",
+  "Antihypertensives: additive hypotension",
+  "Tricyclic antidepressants: more hypotonia",
+  "Nephrotoxic drugs or falling kidney function: accumulation"
+ ],
+ "contra": [
+  "Hypersensitivity to baclofen",
+  "Intrathecal: active infection or IV administration"
+ ],
+ "cautions": [
+  "Kidney impairment",
+  "Epilepsy",
+  "Psychosis or confusion",
+  "Respiratory disease",
+  "Spasticity that helps posture or transfers: excessive relaxation can reduce function"
+ ],
+ "boxed": [
+  "Intrathecal baclofen: abrupt withdrawal from any cause can progress to rhabdomyolysis, multiorgan failure and death"
+ ],
+ "admin": [
+  "Give with food or milk to reduce nausea",
+  "On admission or when nil by mouth, keep doses going by tube where possible",
+  "Stop by tapering over 1 to 2 weeks"
+ ],
+ "monitor": [
+  "Tone, function and falls",
+  "Kidney function",
+  "Sedation and confusion",
+  "Pump patients: refill dates, reservoir volume and early withdrawal signs"
+ ],
+ "refs": [
+  "d09_lioresal_uk",
+  "opd_baclofen_oral",
+  "opd_baclofen_it",
+  "ismp_high"
+ ],
+ "check": [
+  "The UK hospital-only ceiling of 100 mg/day was not re-read in the current SmPC; confirm before use"
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "summary": "Humanised monoclonal antibody that binds the CGRP ligand. Given by monthly subcutaneous injection to prevent migraine and, at a higher dose, to cut attack frequency in episodic cluster headache.",
+ "adult": [
+  {
+   "for": "Migraine prevention",
+   "routes": [
+    {
+     "route": "SC injection (120 mg pen)",
+     "lines": [
+      "Loading dose 240 mg (two 120 mg injections) on day 1",
+      "Then 120 mg once a month",
+      "Review benefit after about 3 months"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Episodic cluster headache",
+   "routes": [
+    {
+     "route": "SC injection (100 mg syringes)",
+     "lines": [
+      "300 mg (three 100 mg injections) at the start of the cluster period",
+      "Repeat 300 mg monthly until the cluster period ends"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children have not been established.",
+ "renal": [
+  "No dose change in mild or moderate impairment",
+  "Not studied when CrCl is below 30 mL/min"
+ ],
+ "hepatic": [
+  "No dose change expected; not formally studied"
+ ],
+ "pregnancy": [
+  "No adequate human data; animal studies showed no harm",
+  "SIGN 155 advises avoiding in pregnancy and stopping 6 months before conception"
+ ],
+ "lactation": [
+  "No data on transfer into milk; SIGN 155 advises avoiding while breastfeeding"
+ ],
+ "moa": "Binds circulating CGRP and stops it reaching its receptor, reducing trigeminovascular activation. Unlike erenumab, it targets the ligand, not the receptor.",
+ "adverse": {
+  "common": [
+   "Local: injection-site pain and redness (most common)",
+   "Skin: itching at the site",
+   "Dizziness and constipation, less often"
+  ],
+  "serious": [
+   "Hypersensitivity: urticaria, dyspnoea, anaphylaxis, sometimes days later",
+   "Constipation with serious complications",
+   "New or worse hypertension",
+   "Raynaud's phenomenon; stop if it appears"
+  ]
+ },
+ "interactions": [
+  "Cleared like endogenous IgG, so cytochrome P450 interactions are not expected",
+  "Drugs that raise blood pressure: watch for hypertension",
+  "Opioids and anticholinergics: watch for constipation"
+ ],
+ "contra": [
+  "Serious hypersensitivity to galcanezumab or an excipient"
+ ],
+ "cautions": [
+  "Check the indication and pen strength: migraine and cluster doses differ",
+  "Raynaud's phenomenon or vasospastic disease",
+  "Uncontrolled hypertension"
+ ],
+ "boxed": [],
+ "admin": [
+  "Leave at room temperature for 30 minutes before injecting; do not warm or shake",
+  "Sites: abdomen, thigh, back of upper arm or buttock",
+  "Missed dose: give as soon as possible, then monthly from that date"
+ ],
+ "monitor": [
+  "Blood pressure",
+  "Symptoms of Raynaud's phenomenon and constipation",
+  "Headache or cluster attack diary"
+ ],
+ "refs": [
+  "mi_emgality",
+  "mi_ahs2021",
+  "mi_sign155"
+ ],
+ "check": []
+}

@@ -1,0 +1,156 @@
+{
+ "summary": "Intermediate-acting glucocorticoid used as high-dose IV pulses for relapses of multiple sclerosis, optic neuritis, NMOSD and other autoimmune CNS disease. Its role in acute spinal cord injury is limited and contested.",
+ "adult": [
+  {
+   "for": "Multiple sclerosis relapse",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "500 mg once daily for 5 days"
+     ]
+    },
+    {
+     "route": "IV",
+     "lines": [
+      "1 g once daily for 3 to 5 days when oral treatment is unsuitable or has failed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute optic neuritis, NMOSD attack, ADEM or autoimmune encephalitis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 g once daily for 3 to 5 days",
+      "Optic neuritis trial regimen: 250 mg every 6 hours for 3 days, then oral prednisolone 1 mg/kg/day for 11 days",
+      "Do not use low-dose oral steroids alone for optic neuritis"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute spinal cord injury (selected patients)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Within 8 hours only: 30 mg/kg over 15 minutes, pause 45 minutes, then 5.4 mg/kg/h for 23 hours",
+      "Not recommended after 8 hours or for longer infusions"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Label high-dose regimen",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "30 mg/kg over at least 30 minutes, which may be repeated every 4 to 6 hours for up to 48 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "General anti-inflammatory use (label)",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "0.11 to 1.6 mg/kg/day in 3 or 4 divided doses; not less than 0.5 mg/kg per 24 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "ADEM, MS relapse or other autoimmune CNS disease",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "20 to 30 mg/kg once daily (maximum 1 g) for 3 to 5 days, often followed by an oral taper"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change needed"
+ ],
+ "hepatic": [
+  "No set dose change; effects may be stronger in severe liver disease"
+ ],
+ "pregnancy": [
+  "Largely broken down by the placenta before reaching the fetus; short pulses are acceptable when needed",
+  "Watch for maternal hyperglycaemia and hypertension"
+ ],
+ "lactation": [
+  "Small amounts in milk; after a pulse of 1 g, some advise waiting a few hours before feeding"
+ ],
+ "moa": "Glucocorticoid that suppresses inflammatory gene transcription, cytokine release and leucocyte entry into the CNS. High doses also stabilise cell membranes, the basis of the old spinal cord injury regimen.",
+ "adverse": {
+  "common": [
+   "Metabolic: hyperglycaemia, fluid retention",
+   "Neuropsychiatric: insomnia, euphoria, irritability",
+   "Metallic taste, flushing and dyspepsia during pulses"
+  ],
+  "serious": [
+   "Cardiac: arrhythmia or cardiac arrest with rapid infusion (more than 500 mg in under 10 minutes)",
+   "Neuropsychiatric: psychosis",
+   "Infection: wound and respiratory infection, seen more often in spinal cord injury trials",
+   "Gastrointestinal bleeding",
+   "Musculoskeletal: avascular necrosis, myopathy and osteoporosis with repeated courses",
+   "Hepatic: liver injury after repeated pulses"
+  ]
+ },
+ "interactions": [
+  "CYP3A4 inhibitors (clarithromycin, azoles, ritonavir) raise levels; inducers (phenytoin, carbamazepine, rifampicin) lower them",
+  "Ciclosporin: each can raise the other's levels; seizures reported",
+  "Insulin and oral hypoglycaemics: higher requirements",
+  "Potassium-wasting diuretics and amphotericin: hypokalaemia",
+  "NSAIDs: more GI bleeding",
+  "Live vaccines: avoid during immunosuppressive doses"
+ ],
+ "contra": [
+  "Systemic fungal infection",
+  "Known hypersensitivity",
+  "Intrathecal or epidural use"
+ ],
+ "cautions": [
+  "Diabetes and hypertension",
+  "Latent tuberculosis or hepatitis B: screen before repeated pulses",
+  "Heart disease: infuse slowly with ECG monitoring",
+  "Some vials contain benzyl alcohol: avoid in neonates"
+ ],
+ "boxed": [],
+ "admin": [
+  "Reconstitute and dilute in glucose 5% or sodium chloride 0.9%",
+  "Give 1 g pulses over at least 30 minutes, often over 1 to 2 hours",
+  "Do not mix with other drugs",
+  "Pulses of 3 to 5 days need no taper"
+ ],
+ "monitor": [
+  "Capillary glucose during and after each pulse",
+  "Blood pressure, pulse and ECG in cardiac disease",
+  "Potassium",
+  "Mood and sleep",
+  "Signs of infection"
+ ],
+ "refs": [
+  "d01_solumedrol_pi",
+  "nice_ms",
+  "d01_ontt",
+  "aospine",
+  "liu2013"
+ ],
+ "check": [
+  "Paediatric 20 to 30 mg/kg pulse dose rests on paediatric neurology practice, not the label",
+  "NMOSD, ADEM and autoimmune encephalitis regimens rest on consensus practice"
+ ]
+}

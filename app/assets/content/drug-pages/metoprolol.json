@@ -1,0 +1,101 @@
+{
+ "summary": "Cardioselective beta-1 blocker given IV in small boluses for acute myocardial infarction and, off-label, for rate control of atrial fibrillation. Needs a stable blood pressure.",
+ "adult": [
+  {
+   "for": "Acute myocardial infarction (label)",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "5 mg, repeated twice at about 2 minute intervals (15 mg total)",
+      "Monitor blood pressure, heart rate and ECG between doses"
+     ]
+    },
+    {
+     "route": "Switch to oral",
+     "lines": [
+      "If tolerated, 50 mg orally every 6 hours for 48 hours, starting 15 minutes after the last IV dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Rate control of atrial fibrillation or flutter (off-label)",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "2.5 to 5 mg over 2 minutes, repeated up to 3 doses",
+      "Avoid in hypotension or decompensated heart failure"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and effectiveness of IV metoprolol in children are not established.",
+ "renal": [
+  "No adjustment needed"
+ ],
+ "hepatic": [
+  "Mainly metabolised by the liver (CYP2D6); start at lower doses in impairment"
+ ],
+ "pregnancy": [
+  "No clear link with malformations; growth restriction data are mixed",
+  "Neonates may have bradycardia, hypotension and hypoglycaemia"
+ ],
+ "lactation": [
+  "Small amounts in milk; compatible, but watch the infant for bradycardia"
+ ],
+ "moa": "Blocks beta-1 receptors, slowing sinus rate and AV conduction and reducing contractility and oxygen demand. Selectivity is lost at high concentrations.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: hypotension, bradycardia, first degree heart block",
+   "Tiredness, dizziness"
+  ],
+  "serious": [
+   "Second or third degree heart block",
+   "Worsening heart failure",
+   "Bronchospasm",
+   "Masked hypoglycaemia",
+   "Rebound angina if stopped suddenly in coronary disease"
+  ]
+ },
+ "interactions": [
+  "CYP2D6 inhibitors (fluoxetine, paroxetine, quinidine): levels roughly double",
+  "Verapamil, diltiazem, digoxin, amiodarone: bradycardia and block",
+  "Clonidine: stop metoprolol days before tapering clonidine",
+  "Reserpine and MAO inhibitors: additive hypotension",
+  "Adrenaline: weaker response in anaphylaxis"
+ ],
+ "contra": [
+  "Heart rate below 45/min",
+  "Second or third degree block, or PR 0.24 s or more, unless paced",
+  "Systolic pressure below 100 mmHg",
+  "Decompensated heart failure",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Phaeochromocytoma: give an alpha blocker first",
+  "Bronchospastic disease: cautious use with a bronchodilator ready",
+  "Stunned myocardium after SAH: check cardiac function first"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give undiluted by slow IV injection over 1 to 2 minutes",
+  "Check blood pressure and heart rate before each dose"
+ ],
+ "monitor": [
+  "Blood pressure, heart rate and ECG",
+  "Signs of heart failure",
+  "Glucose in diabetic patients"
+ ],
+ "refs": [
+  "r3a_metoprolol_iv",
+  "ismp_high"
+ ],
+ "check": [
+  "Oral follow-on regimen is from the oral metoprolol label, not read for this page",
+  "AF rate-control bolus dose is general teaching from AF guidelines, not the IV label"
+ ]
+}

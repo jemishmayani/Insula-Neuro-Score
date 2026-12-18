@@ -1,0 +1,128 @@
+{
+ "summary": "Selective COX-2 inhibitor used as the NSAID part of multimodal analgesia after spine surgery and craniotomy, and for arthritis and acute pain. It does not affect platelets but carries the NSAID cardiovascular and GI boxed warnings.",
+ "adult": [
+  {
+   "for": "Acute pain, including after spine surgery or craniotomy",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "400 mg once, then a further 200 mg on the first day if needed",
+      "Then 200 mg twice daily as needed",
+      "PROSPECT lists a COX-2 inhibitor as an option with paracetamol after spine surgery and craniotomy"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Osteoarthritis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "200 mg once daily or 100 mg twice daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Rheumatoid arthritis and ankylosing spondylitis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Rheumatoid arthritis: 100 to 200 mg twice daily",
+      "Ankylosing spondylitis: 200 mg/day; 400 mg/day may be tried after 6 weeks"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Juvenile rheumatoid arthritis, 2 years and older",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 to 25 kg: 50 mg twice daily",
+      "Over 25 kg: 100 mg twice daily",
+      "Capsule contents may be sprinkled on a teaspoon of apple sauce"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Avoid in advanced renal disease unless the benefit outweighs the risk",
+  "Correct dehydration first; monitor creatinine"
+ ],
+ "hepatic": [
+  "Moderate impairment (Child-Pugh B): halve the daily dose",
+  "Severe impairment: not recommended"
+ ],
+ "pregnancy": [
+  "20 to 30 weeks: only if needed, lowest dose, shortest time",
+  "Avoid from about 30 weeks"
+ ],
+ "lactation": [
+  "Small amounts pass into milk; limited data show no infant harm"
+ ],
+ "moa": "Selectively inhibits COX-2, reducing inflammatory prostaglandins with less gastric injury and no platelet effect at usual doses. It is metabolised mainly by CYP2C9.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: dyspepsia, abdominal pain, diarrhoea",
+   "Cardiovascular: hypertension, peripheral oedema",
+   "Nervous system: headache, dizziness",
+   "Skin: rash"
+  ],
+  "serious": [
+   "Cardiovascular: myocardial infarction and stroke",
+   "Gastrointestinal: ulceration and bleeding",
+   "Renal: acute kidney injury",
+   "Skin: Stevens-Johnson syndrome, DRESS",
+   "Blood: disseminated intravascular coagulation in systemic-onset juvenile arthritis"
+  ]
+ },
+ "interactions": [
+  "Warfarin, antiplatelets, SSRIs and SNRIs: higher bleeding risk",
+  "Fluconazole (CYP2C9 inhibitor): doubles levels; start at the lowest dose",
+  "ACE inhibitors, ARBs, beta blockers and diuretics: weaker effect and renal risk",
+  "Lithium: raised levels",
+  "Methotrexate and ciclosporin: more toxicity",
+  "Raises levels of CYP2D6 substrates (some antidepressants, metoprolol)"
+ ],
+ "contra": [
+  "Hypersensitivity to celecoxib",
+  "Allergic reactions to sulfonamides",
+  "Asthma, urticaria or allergic reactions after aspirin or another NSAID",
+  "Pain around CABG surgery"
+ ],
+ "cautions": [
+  "CYP2C9 poor metabolisers: start at half the lowest dose",
+  "Cardiovascular disease or risk factors",
+  "Previous GI bleeding"
+ ],
+ "boxed": [
+  "US class boxed warning: higher risk of serious cardiovascular thrombotic events (heart attack, stroke) and of serious GI bleeding, ulceration and perforation; contraindicated for pain around CABG surgery"
+ ],
+ "admin": [
+  "Take with or without food",
+  "Use the lowest effective dose for the shortest time"
+ ],
+ "monitor": [
+  "Blood pressure",
+  "Creatinine",
+  "Signs of GI bleeding"
+ ],
+ "refs": [
+  "an_celecoxib",
+  "an_prospect_spine",
+  "an_prospect_cranio",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Lactation line rests on the label summary and LactMed, which were not re-read in full for this page"
+ ]
+}

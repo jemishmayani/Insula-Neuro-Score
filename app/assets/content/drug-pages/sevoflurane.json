@@ -1,0 +1,125 @@
+{
+ "summary": "Sweet-smelling, non-irritant volatile anaesthetic, the agent of choice for gas induction in children and widely used for maintenance. Below 1 MAC it causes the least cerebral vasodilation of the volatiles.",
+ "adult": [
+  {
+   "for": "Induction of anaesthesia",
+   "routes": [
+    {
+     "route": "Inhaled",
+     "lines": [
+      "Up to 8% inspired, stepwise or as a single breath technique",
+      "Surgical anaesthesia usually within 2 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance of anaesthesia",
+   "routes": [
+    {
+     "route": "Inhaled",
+     "lines": [
+      "0.5 to 3% end-tidal, with or without nitrous oxide",
+      "MAC in oxygen about 2.1% at 40 years, lower with age and opioids",
+      "Neurosurgery: keep at or below about 1 MAC and add measures to lower ICP"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Fresh gas flow (compound A)",
+   "routes": [
+    {
+     "route": "Circle system",
+     "lines": [
+      "At 1 to 2 L/min, limit exposure to 2 MAC-hours (US label)",
+      "Flows under 1 L/min are not recommended in the US label"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Induction and maintenance",
+   "routes": [
+    {
+     "route": "Inhaled",
+     "lines": [
+      "Induction up to 8% inspired",
+      "MAC is highest in infants (about 3%) and about 2.5% in young children",
+      "Emergence agitation is common in preschool children"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Use with caution in kidney impairment (compound A and fluoride exposure)",
+  "Avoid low fresh gas flows in kidney disease"
+ ],
+ "hepatic": [
+  "No dose change; rare postoperative hepatitis reported with halogenated agents"
+ ],
+ "pregnancy": [
+  "Relaxes the uterus; can increase bleeding at caesarean section at high concentrations",
+  "Repeated or long third-trimester exposure: FDA class warning on fetal brain development"
+ ],
+ "lactation": [
+  "Very little reaches the infant; breastfeeding can resume once the mother is awake"
+ ],
+ "moa": "Enhances GABA-A and glycine receptors and inhibits NMDA and some potassium channels. Lowers cerebral metabolic rate; at or below 1 MAC autoregulation and CO2 reactivity are largely preserved.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: dose-related hypotension, bradycardia",
+   "Postoperative nausea, vomiting and shivering",
+   "Emergence agitation, especially in children",
+   "Cough"
+  ],
+  "serious": [
+   "Malignant hyperthermia in susceptible patients",
+   "Hyperkalaemia and arrhythmia in children with neuromuscular disease",
+   "QT prolongation and torsades (rare)",
+   "Epileptiform EEG and seizure-like movements at high concentrations",
+   "Raised ICP at high concentrations"
+  ]
+ },
+ "interactions": [
+  "Opioids, benzodiazepines and nitrous oxide: lower MAC",
+  "Non-depolarising neuromuscular blockers: potentiated",
+  "Adrenaline: arrhythmias, less than with halothane",
+  "QT-prolonging drugs: additive risk",
+  "Desiccated CO2 absorbents: heat and compound A formation"
+ ],
+ "contra": [
+  "Known or suspected susceptibility to malignant hyperthermia",
+  "Hypersensitivity to sevoflurane or halogenated agents"
+ ],
+ "cautions": [
+  "Raised ICP: give with hyperventilation and ICP-lowering measures",
+  "Long QT syndrome",
+  "Epilepsy: avoid high concentrations with hyperventilation",
+  "Dantrolene must be available"
+ ],
+ "boxed": [],
+ "admin": [
+  "Use an agent-specific calibrated vaporiser",
+  "Replace dried CO2 absorbent",
+  "Scavenge waste gas"
+ ],
+ "monitor": [
+  "End-tidal agent concentration and MAC",
+  "Blood pressure, ECG, end-tidal CO2 and temperature",
+  "Watch for malignant hyperthermia: rising end-tidal CO2, tachycardia, rigidity"
+ ],
+ "refs": [
+  "ga_ultane",
+  "ga_sevo_uk",
+  "ga_matta1999",
+  "p3_hopkins2021"
+ ],
+ "check": [
+  "Age-specific MAC values quoted from the label table: verify the current version"
+ ]
+}

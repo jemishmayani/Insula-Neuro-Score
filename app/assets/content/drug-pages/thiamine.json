@@ -1,0 +1,130 @@
+{
+ "summary": "Vitamin B1, given urgently and in high doses for suspected Wernicke encephalopathy and before glucose in at-risk patients. Also used for refeeding risk, beriberi and malnutrition.",
+ "adult": [
+  {
+   "for": "Suspected or confirmed Wernicke encephalopathy",
+   "routes": [
+    {
+     "route": "IV (thiamine 100 mg/mL ampoules, common in India)",
+     "lines": [
+      "EFNS: 200 mg three times daily, diluted and infused, before any carbohydrate",
+      "Many units give 500 mg three times daily for 2 to 3 days, then 250 mg daily for 3 to 5 days",
+      "Continue until there is no further clinical improvement"
+     ]
+    },
+    {
+     "route": "IV Pabrinex high potency (UK)",
+     "lines": [
+      "2 to 3 pairs of ampoules (each pair has 250 mg thiamine) every 8 hours",
+      "Dilute in 50 to 100 mL saline or glucose 5% and infuse over 30 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Prevention in alcohol misuse, malnutrition, hyperemesis or refeeding risk",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "Give before glucose or feeding in anyone at risk, for example 1 Pabrinex pair or 250 mg daily for 3 to 5 days"
+     ]
+    },
+    {
+     "route": "Oral",
+     "lines": [
+      "Refeeding risk: 200 to 300 mg daily from before feeding and for the first 10 days (NICE)",
+      "Mild chronic deficiency: 50 to 100 mg daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Wet beriberi or deficiency neuropathy",
+   "routes": [
+    {
+     "route": "IV then oral",
+     "lines": [
+      "IV doses as above until improving, then oral 100 mg three times daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Thiamine depletion (Pabrinex SmPC)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Under 6 years: a quarter of the adult dose",
+      "6 to 10 years: a third",
+      "10 to 14 years: half to two-thirds",
+      "14 years and over: adult dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change; excess is excreted in urine",
+  "Haemodialysis removes thiamine: Pabrinex gives 1 pair every 2 weeks after dialysis"
+ ],
+ "hepatic": [
+  "No dose change; patients with alcohol-related liver disease are a key at-risk group"
+ ],
+ "pregnancy": [
+  "No harm reported at treatment doses; do not withhold in hyperemesis gravidarum, a known cause of Wernicke encephalopathy"
+ ],
+ "lactation": [
+  "Passes into breast milk; treatment doses are considered compatible"
+ ],
+ "moa": "Converted to thiamine diphosphate, a coenzyme for pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase and transketolase. Without it neurons cannot use glucose, and the thalami, mamillary bodies and periaqueductal grey are damaged first.",
+ "adverse": {
+  "common": [
+   "Local: pain or swelling at the injection site",
+   "Paraesthesia during infusion"
+  ],
+  "serious": [
+   "Anaphylaxis with IV preparations (rare; less with slow infusion)",
+   "Hypotension"
+  ]
+ },
+ "interactions": [
+  "Fluorouracil: inhibits thiamine activation",
+  "Loop diuretics with long-term use: increase urinary thiamine loss",
+  "Combined B vitamin injections contain pyridoxine, which can blunt plain levodopa"
+ ],
+ "contra": [
+  "Hypersensitivity to thiamine or any component"
+ ],
+ "cautions": [
+  "Have resuscitation equipment ready when giving IV",
+  "Never delay glucose in hypoglycaemia while waiting for thiamine; give both"
+ ],
+ "boxed": [],
+ "admin": [
+  "Dilute IV doses in 50 to 100 mL saline or glucose 5% and infuse over 30 minutes",
+  "Pabrinex is IV only and must not be given by any other route",
+  "Oral absorption is limited at high doses, so use IV in suspected Wernicke encephalopathy",
+  "Treat on suspicion: the classic triad is present in only a minority"
+ ],
+ "monitor": [
+  "Confusion, eye movements, nystagmus and gait daily",
+  "Signs of anaphylaxis during and after infusion",
+  "Magnesium, as low magnesium blunts the response to thiamine"
+ ],
+ "refs": [
+  "r3n_efns_wernicke",
+  "p3_thomson2002",
+  "r3n_pabrinex",
+  "r3n_thiamine_tab",
+  "el_nice_refeed"
+ ],
+ "check": [
+  "The 500 mg three times daily regimen is the RCP 2002 Pabrinex regimen expressed as thiamine; trial evidence for the ideal dose is lacking",
+  "The magnesium point and loop diuretic interaction rest on general teaching"
+ ]
+}

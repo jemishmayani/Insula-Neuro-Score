@@ -1,0 +1,125 @@
+{
+ "summary": "Sulfonamide antiseizure medicine with sodium and T-type calcium channel actions and a long half-life (about 60 hours), allowing once-daily dosing. Used for focal seizures alone or as add-on.",
+ "adult": [
+  {
+   "for": "Focal seizures, monotherapy (newly diagnosed)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "100 mg/day for 2 weeks, 200 mg/day for 2 weeks, then 300 mg/day",
+      "Increase by 100 mg every 2 weeks if needed; maximum 500 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Focal seizures, add-on with CYP3A4 inducers",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "50 mg/day in 2 doses for 1 week, then 100 mg/day, then weekly 100 mg rises to 300 to 500 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Focal seizures, add-on without inducers, or with kidney or liver impairment",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "50 mg/day for 2 weeks, 100 mg/day for 2 weeks, then 2-weekly 100 mg rises to 300 to 500 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Focal seizures, add-on, 6 years and over (EU label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 1 mg/kg/day; increase by 1 mg/kg/day weekly with inducers or every 2 weeks without",
+      "Maintenance 6 to 8 mg/kg/day (20 to 55 kg) or 300 to 500 mg/day (over 55 kg); maximum 500 mg/day",
+      "Use caution under 20 kg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Titrate more slowly and use with caution",
+  "Stop in acute kidney failure or a sustained rise in creatinine",
+  "US label advises against use when GFR is below 50 mL/min"
+ ],
+ "hepatic": [
+  "Mild to moderate: titrate more slowly",
+  "Severe: not recommended"
+ ],
+ "pregnancy": [
+  "Registry data show more low birth weight, preterm and small-for-age babies",
+  "Effective contraception during treatment and for 1 month after stopping"
+ ],
+ "lactation": [
+  "Passes into milk at levels near maternal; the EU label advises no breastfeeding until 1 month after stopping"
+ ],
+ "moa": "Blocks voltage-gated sodium channels and T-type calcium channels, and weakly inhibits carbonic anhydrase. Metabolised by CYP3A4, so inducers shorten its half-life.",
+ "adverse": {
+  "common": [
+   "Neurological: somnolence, dizziness, poor concentration, ataxia",
+   "Metabolic: anorexia and weight loss",
+   "Psychiatric: irritability and low mood",
+   "Gastrointestinal: nausea"
+  ],
+  "serious": [
+   "Kidney stones",
+   "Metabolic acidosis",
+   "Reduced sweating and heat stroke, mainly in children",
+   "Skin: SJS and TEN; DRESS",
+   "Blood dyscrasias",
+   "Eye: acute myopia and angle-closure glaucoma",
+   "Pancreatitis and rhabdomyolysis; suicidal thoughts"
+  ]
+ },
+ "interactions": [
+  "Phenytoin, carbamazepine, phenobarbital and rifampicin roughly halve zonisamide exposure",
+  "Topiramate and acetazolamide: more acidosis and stones",
+  "Anticholinergic drugs: more heat stroke risk",
+  "Other drugs that promote stones: avoid"
+ ],
+ "contra": [
+  "Hypersensitivity to zonisamide or sulfonamides",
+  "Peanut or soya allergy (capsules contain soya oil)"
+ ],
+ "cautions": [
+  "History of kidney stones or acidosis",
+  "Underweight children: weight loss",
+  "Hot weather and exercise in children"
+ ],
+ "boxed": [],
+ "admin": [
+  "Oral once or twice daily, with or without food",
+  "Encourage fluids to reduce stone risk",
+  "Reduce by about 100 mg each week when stopping"
+ ],
+ "monitor": [
+  "Bicarbonate, especially in children",
+  "Weight and growth",
+  "Kidney function",
+  "Rash and mood"
+ ],
+ "refs": [
+  "r3n_zonegran",
+  "d01_zonegran_epar",
+  "d01_lactmed"
+ ],
+ "check": [
+  "Paediatric schedule table in the EU label was hard to read; confirm against the current SmPC",
+  "US kidney threshold (GFR below 50) is from general labelling knowledge, not fetched"
+ ]
+}

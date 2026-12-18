@@ -1,0 +1,113 @@
+{
+ "summary": "Once-daily oral disease-modifying therapy for relapsing multiple sclerosis, widely used in India. It is teratogenic and stays in the body for up to 2 years unless washed out.",
+ "adult": [
+  {
+   "for": "Relapsing MS",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "14 mg once daily, with or without food"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Accelerated elimination (pregnancy, toxicity, switching)",
+   "routes": [
+    {
+     "route": "Oral, for 11 days",
+     "lines": [
+      "Colestyramine 8 g three times daily (4 g if not tolerated)",
+      "Or activated charcoal 50 g every 12 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Relapsing MS, 10 years and over",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Over 40 kg: 14 mg once daily",
+      "40 kg or less: 7 mg once daily; move to 14 mg once weight is stable above 40 kg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No change if not on dialysis",
+  "Contraindicated in severe kidney impairment on dialysis"
+ ],
+ "hepatic": [
+  "No change in mild or moderate impairment",
+  "Contraindicated in severe impairment (Child-Pugh C)"
+ ],
+ "pregnancy": [
+  "Contraindicated; exclude pregnancy before starting and use reliable contraception",
+  "Before conception, confirm plasma level below 0.02 mg/L on 2 tests 14 days apart, or do accelerated elimination"
+ ],
+ "lactation": [
+  "Contraindicated"
+ ],
+ "moa": "The active metabolite of leflunomide. It inhibits dihydroorotate dehydrogenase, blocking de novo pyrimidine synthesis, so rapidly dividing activated T and B cells proliferate less.",
+ "adverse": {
+  "common": [
+   "Liver: raised ALT",
+   "Hair thinning, mostly in the first 6 months",
+   "Gut: diarrhoea, nausea",
+   "Blood pressure rise; paraesthesia"
+  ],
+  "serious": [
+   "Drug-induced liver injury",
+   "Peripheral neuropathy",
+   "Interstitial lung disease",
+   "Severe skin reactions (Stevens-Johnson syndrome, TEN, DRESS)",
+   "Serious infections, including TB reactivation"
+  ]
+ },
+ "interactions": [
+  "Rifampicin and other strong inducers: exposure about 40% lower",
+  "Warfarin: INR falls; monitor",
+  "Rosuvastatin: halve the dose",
+  "Oral contraceptives: hormone levels rise",
+  "Leflunomide: do not combine",
+  "Colestyramine or charcoal: lower levels (unless washout is intended)"
+ ],
+ "contra": [
+  "Pregnancy, and women not using reliable contraception",
+  "Breastfeeding",
+  "Severe liver impairment",
+  "Severe immunodeficiency, marked cytopenias or severe active infection",
+  "Severe kidney impairment on dialysis; severe hypoproteinaemia"
+ ],
+ "cautions": [
+  "Latent TB: screen and treat first",
+  "Hypertension",
+  "Diabetes or other risk of neuropathy"
+ ],
+ "boxed": [
+  "US label: hepatotoxicity and embryofetal toxicity"
+ ],
+ "admin": [
+  "Once daily at the same time",
+  "Wait about 3.5 months after stopping before another DMT, unless accelerated elimination is used"
+ ],
+ "monitor": [
+  "ALT every 4 weeks for the first 6 months, then regularly",
+  "Blood pressure",
+  "Full blood count before starting and as indicated",
+  "Latent TB screening before starting"
+ ],
+ "refs": [
+  "r3n_teriflunomide",
+  "d07_aubagio_ema",
+  "nice_ms",
+  "pi"
+ ]
+}

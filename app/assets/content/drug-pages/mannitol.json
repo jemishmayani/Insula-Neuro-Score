@@ -1,0 +1,122 @@
+{
+ "summary": "Osmotic diuretic given intravenously to lower raised intracranial pressure and to relax the brain during neurosurgery. It is also used for raised intraocular pressure.",
+ "adult": [
+  {
+   "for": "Raised intracranial pressure or signs of herniation",
+   "routes": [
+    {
+     "route": "IV infusion (20%)",
+     "lines": [
+      "0.25 to 1 g/kg over 15 to 30 minutes (20% solution: 1.25 to 5 mL/kg)",
+      "Repeat every 4 to 6 hours only if needed, guided by serum osmolality and the osmolar gap",
+      "Hold further doses if serum osmolality is above 320 mOsm/kg or the osmolar gap is above 20"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Brain relaxation during craniotomy",
+   "routes": [
+    {
+     "route": "IV infusion (20%)",
+     "lines": [
+      "0.5 to 1 g/kg over 15 to 30 minutes, usually at skin incision or before dural opening"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Raised intraocular pressure",
+   "routes": [
+    {
+     "route": "IV infusion (20%)",
+     "lines": [
+      "1 to 2 g/kg over 30 to 60 minutes, before eye surgery or in acute glaucoma"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Raised intracranial pressure",
+   "routes": [
+    {
+     "route": "IV infusion (20%)",
+     "lines": [
+      "0.25 to 1 g/kg over 20 to 30 minutes",
+      "The 2019 paediatric severe TBI guideline found too little evidence to recommend for or against mannitol; hypertonic saline is preferred there"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Contraindicated in anuria",
+  "With poor urine output, give a test dose first; stop if output does not rise",
+  "Accumulates in kidney failure and can itself cause acute kidney injury; check the osmolar gap before each dose"
+ ],
+ "hepatic": [
+  "No dose change needed"
+ ],
+ "pregnancy": [
+  "Use only if clearly needed; human data are limited"
+ ],
+ "lactation": [
+  "Unknown whether it passes into breast milk; short courses are unlikely to harm a breastfed infant"
+ ],
+ "moa": "Raises plasma osmolality so water moves out of brain tissue where the blood-brain barrier is intact. It also lowers blood viscosity at once, improving flow, which lowers ICP before the diuresis begins.",
+ "adverse": {
+  "common": [
+   "Fluid and electrolytes: hyponatraemia early, then hypernatraemia and dehydration with diuresis; hypokalaemia",
+   "Cardiovascular: hypotension after brisk diuresis, which lowers cerebral perfusion pressure",
+   "Local: phlebitis"
+  ],
+  "serious": [
+   "Kidney: acute kidney injury, especially with a high osmolar gap or repeated doses",
+   "Cardiorespiratory: pulmonary oedema or heart failure from the early volume load",
+   "Neurological: rebound rise in ICP when the barrier is disrupted",
+   "Local: tissue injury after extravasation"
+  ]
+ },
+ "interactions": [
+  "Other nephrotoxic drugs (aminoglycosides, contrast, ciclosporin): higher risk of kidney injury",
+  "Lithium: more lithium excreted, so levels fall",
+  "Loop diuretics: additive fluid and electrolyte loss"
+ ],
+ "contra": [
+  "Anuria",
+  "Severe dehydration or hypovolaemia",
+  "Pulmonary oedema or severe heart failure",
+  "Active intracranial bleeding, except during craniotomy"
+ ],
+ "cautions": [
+  "Heart failure",
+  "Existing kidney impairment",
+  "Hypotension: replace volume first, because a low CPP harms the injured brain"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV only, through an in-line filter (5 micron or finer)",
+  "Inspect for crystals; warm the bag to dissolve them and cool to body temperature before use",
+  "Do not give with blood in the same line",
+  "Catheterise and replace urine losses to keep the patient euvolaemic"
+ ],
+ "monitor": [
+  "Serum sodium, osmolality and osmolar gap before each dose",
+  "Urine output and fluid balance",
+  "Creatinine and potassium daily",
+  "ICP and CPP where monitored"
+ ],
+ "refs": [
+  "d01_mannitol_dm",
+  "btf4",
+  "cook2020",
+  "kochanek"
+ ],
+ "check": [
+  "The 320 mOsm/kg ceiling and osmolar gap of 20 are traditional thresholds, not trial-derived",
+  "Intraocular pressure dose rests on general teaching"
+ ]
+}

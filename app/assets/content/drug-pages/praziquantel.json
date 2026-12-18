@@ -1,0 +1,114 @@
+{
+ "summary": "Anthelmintic for schistosomiasis and liver flukes, used off-label with albendazole in neurocysticercosis with more than 2 viable cysts. Rifampicin and enzyme-inducing drugs can make it ineffective.",
+ "adult": [
+  {
+   "for": "Neurocysticercosis, more than 2 viable parenchymal cysts",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "50 mg/kg a day in 3 doses with albendazole 15 mg/kg a day, for 10 to 14 days (IDSA/ASTMH 2017)",
+      "Give corticosteroids from before the first dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Schistosomiasis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "20 mg/kg three times in one day, 4 to 6 hours apart"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Clonorchiasis and opisthorchiasis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "25 mg/kg three times in one day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Neurocysticercosis and schistosomiasis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Same mg/kg doses as adults"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change needed"
+ ],
+ "hepatic": [
+  "Moderate or severe impairment (Child-Pugh B or C): higher, longer exposure; use with care"
+ ],
+ "pregnancy": [
+  "Limited human data; WHO supports treating schistosomiasis in pregnancy",
+  "Neurocysticercosis treatment is usually deferred until after delivery"
+ ],
+ "lactation": [
+  "Enters milk; older labels advise not breastfeeding on the day of treatment and for 72 hours after"
+ ],
+ "moa": "Increases calcium entry into parasite cells, causing spastic paralysis and damage to the outer tegument, which exposes the parasite to host immunity.",
+ "adverse": {
+  "common": [
+   "Neurological: headache, dizziness, drowsiness",
+   "Gut: abdominal pain, nausea",
+   "General: malaise, fever, urticaria"
+  ],
+  "serious": [
+   "Worsening of neurological symptoms in cysticercosis (seizures, raised pressure)",
+   "Arrhythmias such as bradycardia and heart block",
+   "Hypersensitivity reactions"
+  ]
+ },
+ "interactions": [
+  "Rifampicin: contraindicated; levels may become undetectable",
+  "Phenytoin, carbamazepine, phenobarbital, efavirenz: lower levels; avoid or expect reduced effect",
+  "Dexamethasone: may lower levels",
+  "Cimetidine, ketoconazole, itraconazole, erythromycin, grapefruit juice: raise levels"
+ ],
+ "contra": [
+  "Ocular cysticercosis (risk of permanent eye damage)",
+  "Taking strong CYP3A inducers such as rifampicin",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Liver impairment",
+  "Arrhythmia",
+  "Epilepsy and cerebral cysticercosis: treat in hospital"
+ ],
+ "boxed": [],
+ "admin": [
+  "Swallow whole with water during a meal; the tablets taste bitter",
+  "Space doses 4 to 6 hours apart",
+  "No driving or machinery on the day of treatment and the next day"
+ ],
+ "monitor": [
+  "Neurological status in hospital during neurocysticercosis treatment",
+  "Heart rhythm in patients with heart disease"
+ ],
+ "refs": [
+  "r3n_biltricide",
+  "r3n_idsa_ncc",
+  "pi"
+ ],
+ "check": [
+  "The lower age limit for paediatric use differs between labels; check the product",
+  "Dexamethasone lowering praziquantel levels rests on pharmacokinetic studies, not the cited label"
+ ]
+}

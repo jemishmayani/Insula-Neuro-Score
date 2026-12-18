@@ -1,0 +1,93 @@
+{
+ "summary": "Tricyclic-like centrally acting muscle relaxant for short-term relief of muscle spasm with acute painful musculoskeletal conditions such as acute low back pain. Not a treatment for spasticity.",
+ "adult": [
+  {
+   "for": "Acute muscle spasm, including acute low back pain",
+   "routes": [
+    {
+     "route": "Oral tablets",
+     "lines": [
+      "5 mg three times daily",
+      "May increase to 10 mg three times daily",
+      "Use for no more than 2 to 3 weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Older adults or mild hepatic impairment",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 5 mg and titrate slowly"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not established under 15 years.",
+ "renal": [
+  "Not studied; use with care"
+ ],
+ "hepatic": [
+  "Mild impairment: start 5 mg, increase slowly",
+  "Moderate to severe impairment: not recommended"
+ ],
+ "pregnancy": [
+  "Animal studies show no harm; human data are limited, so use only if needed"
+ ],
+ "lactation": [
+  "Unknown; closely related amitriptyline enters milk, so use with caution"
+ ],
+ "moa": "Acts in the brainstem to reduce tonic somatic motor activity, mainly through serotonergic and noradrenergic pathways. Structurally it is almost identical to amitriptyline.",
+ "adverse": {
+  "common": [
+   "Nervous system: drowsiness, dizziness, fatigue, poor concentration",
+   "Anticholinergic: dry mouth, constipation, blurred vision",
+   "Gut: nausea"
+  ],
+  "serious": [
+   "Arrhythmia, conduction delay and tachycardia",
+   "Serotonin syndrome with serotonergic drugs",
+   "Seizures",
+   "Urinary retention and angle-closure glaucoma"
+  ]
+ },
+ "interactions": [
+  "MAO inhibitors: contraindicated",
+  "SSRIs, SNRIs, TCAs, tramadol, triptans: serotonin syndrome",
+  "Alcohol, opioids, benzodiazepines: additive sedation",
+  "Anticholinergic drugs: additive effects",
+  "Tramadol and bupropion: seizures"
+ ],
+ "contra": [
+  "MAO inhibitor now or within 14 days",
+  "Recovery phase of myocardial infarction",
+  "Arrhythmia, heart block or conduction disturbance",
+  "Heart failure",
+  "Hyperthyroidism"
+ ],
+ "cautions": [
+  "Older adults: falls and confusion; avoid where possible",
+  "Angle-closure glaucoma, urinary retention",
+  "Not for spasticity: use baclofen or tizanidine"
+ ],
+ "boxed": [],
+ "admin": [
+  "Short courses only",
+  "Taking most of the day's dose at night reduces daytime sedation"
+ ],
+ "monitor": [
+  "Sedation and confusion",
+  "Heart rate in cardiac disease"
+ ],
+ "refs": [
+  "pn_cyclobenzaprine_us",
+  "an_acp_lbp"
+ ],
+ "check": [
+  "Not widely marketed in India; availability varies"
+ ]
+}

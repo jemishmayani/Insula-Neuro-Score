@@ -1,0 +1,142 @@
+{
+ "summary": "Vitamin B6, used to prevent and treat isoniazid neuropathy, as the antidote for isoniazid-induced seizures, and lifelong in pyridoxine-dependent epilepsy. Large long-term doses cause a sensory neuropathy.",
+ "adult": [
+  {
+   "for": "Isoniazid poisoning with seizures or coma",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Give 1 mg for each mg of isoniazid taken, up to 5 g",
+      "Amount unknown: 5 g",
+      "Give at about 500 mg per minute in glucose 5%; repeat after 30 minutes if seizures continue"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Isoniazid neuropathy, treatment",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "50 mg three times daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Prevention of isoniazid neuropathy",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 to 25 mg daily in at-risk groups, as in national TB programmes",
+      "At risk: diabetes, alcohol misuse, malnutrition, HIV, kidney failure, pregnancy and breastfeeding"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Pyridoxine-dependent epilepsy in adults",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "200 to 500 mg daily, usually with dietary lysine restriction under a specialist"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Suspected pyridoxine-dependent epilepsy in a neonate or infant",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Trial: 100 mg, repeated up to a total of 500 mg, ideally with EEG and respiratory support ready"
+     ]
+    },
+    {
+     "route": "Oral maintenance",
+     "lines": [
+      "Neonates: 100 mg daily",
+      "Infants: 30 mg/kg/day, maximum 300 mg/day",
+      "Children: about 20 mg/kg/day (5 to 30), maximum 500 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Isoniazid poisoning",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 mg per mg of isoniazid; if unknown, 70 mg/kg (maximum 5 g)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change for usual doses; kidney failure is a risk factor for isoniazid neuropathy"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "No harm at usual doses; recommended with isoniazid in pregnancy",
+  "Antidote doses should not be withheld"
+ ],
+ "lactation": [
+  "Passes into milk; usual doses are compatible"
+ ],
+ "moa": "Converted to pyridoxal 5-phosphate, a cofactor for glutamic acid decarboxylase and many amino acid enzymes. Isoniazid depletes it, so GABA synthesis falls and seizures follow; replacing it restores GABA.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea",
+   "Paraesthesia with high doses"
+  ],
+  "serious": [
+   "Sensory neuropathy and ataxia with long-term large doses (risk rises above 500 mg/day)",
+   "Apnoea and hypotonia after the first IV dose in pyridoxine-dependent infants"
+  ]
+ },
+ "interactions": [
+  "Levodopa without carbidopa or benserazide: effect reduced",
+  "Phenytoin and phenobarbital: high pyridoxine doses can lower their levels",
+  "Isoniazid, cycloserine, penicillamine, hydralazine and oral contraceptives: raise pyridoxine needs"
+ ],
+ "contra": [
+  "Hypersensitivity to pyridoxine"
+ ],
+ "cautions": [
+  "Do not exceed the intended dose long term",
+  "Give large IV doses with seizure and airway support ready"
+ ],
+ "boxed": [],
+ "admin": [
+  "IV antidote: give with a benzodiazepine; seizures from isoniazid respond poorly to other antiseizure drugs",
+  "If seizures stop early, give the rest of the antidote dose over 1 to 2 hours",
+  "Stock enough IV pyridoxine where isoniazid overdose is likely; oral tablets crushed via nasogastric tube are a fallback (general teaching)"
+ ],
+ "monitor": [
+  "Seizures, conscious level and acid-base status in poisoning",
+  "Tendon reflexes and sensation on long-term high doses",
+  "EEG and breathing during an infant trial"
+ ],
+ "refs": [
+  "d10_qpic_pyridoxine",
+  "d10_coughlin2021",
+  "r3n_pyridoxine",
+  "r3n_isoniazid"
+ ],
+ "check": [
+  "The 10 to 25 mg prophylactic dose follows common TB programme practice; confirm the current NTEP India dose",
+  "Interaction with phenytoin and phenobarbital and the crushed-tablet fallback rest on general teaching"
+ ]
+}

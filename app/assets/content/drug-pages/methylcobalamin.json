@@ -1,0 +1,102 @@
+{
+ "summary": "Coenzyme form of vitamin B12 (mecobalamin), licensed in Japan and widely used in India for peripheral neuropathy. Evidence for pain relief is weak; it treats B12 deficiency like other B12 forms.",
+ "adult": [
+  {
+   "for": "Peripheral neuropathy (Japanese label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "1500 micrograms/day in 3 divided doses",
+      "Stop if there is no benefit after several months"
+     ]
+    },
+    {
+     "route": "IM or IV injection",
+     "lines": [
+      "500 micrograms 3 times a week",
+      "Stop if no effect after about 1 month"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Megaloblastic anaemia from B12 deficiency",
+   "routes": [
+    {
+     "route": "IM or IV injection",
+     "lines": [
+      "500 micrograms 3 times a week for about 2 months",
+      "Then 500 micrograms every 1 to 3 months for maintenance"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "ALS (Japan only, since 2024)",
+   "routes": [
+    {
+     "route": "IM (Rozebalamin 25 mg vials)",
+     "lines": [
+      "Ultra-high dose 50 mg twice weekly; not licensed or marketed in India"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "No established paediatric dose for neuropathy. For B12 deficiency in children, follow standard paediatric B12 replacement.",
+ "renal": [
+  "No dose change for usual doses"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "No harm reported at approved doses"
+ ],
+ "lactation": [
+  "Vitamin B12 passes into milk normally; usual doses are compatible"
+ ],
+ "moa": "Acts as a cofactor for methionine synthase, supporting methylation, myelin and nerve repair. Animal work suggests it helps axonal regeneration; human benefit for neuropathic pain is unproven.",
+ "adverse": {
+  "common": [
+   "Gut: anorexia, nausea, diarrhoea (uncommon)",
+   "Skin: rash",
+   "Injection: pain or hardness at the site, headache, sweating, hot feeling"
+  ],
+  "serious": [
+   "Anaphylactoid reactions after injection: fall in blood pressure, breathlessness"
+  ]
+ },
+ "interactions": [
+  "No important interactions listed in the labels"
+ ],
+ "contra": [
+  "Hypersensitivity to any vitamin B12 product (injection also to mannitol)"
+ ],
+ "cautions": [
+  "Do not let it replace an evidence-based neuropathic drug or a search for the cause",
+  "Confirmed B12 deficiency needs a cause (pernicious anaemia, metformin, diet) and standard replacement",
+  "Indian fixed-dose combinations with pregabalin: check each component"
+ ],
+ "boxed": [],
+ "admin": [
+  "Injection breaks down in light: use promptly after opening and protect from light",
+  "IM: rotate sites and avoid nerve-rich areas"
+ ],
+ "monitor": [
+  "Symptom response; stop if no benefit",
+  "Serum B12, blood count and MMA or homocysteine when treating deficiency"
+ ],
+ "refs": [
+  "pn_mecobal_jp",
+  "d09_methycobal_inj",
+  "d09_rozebalamin_pmda",
+  "pn_julian2020"
+ ],
+ "check": [
+  "No Indian national guideline or CDSCO label was found; doses follow Japanese labels",
+  "Evidence for neuropathic pain is weak (Julian 2020 review)"
+ ]
+}

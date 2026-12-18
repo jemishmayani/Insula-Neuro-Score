@@ -1,0 +1,96 @@
+{
+ "summary": "Topical TRPV1 agonist for localised peripheral neuropathic pain. The 8% patch is a second-line clinic treatment; the 0.075% cream is applied by the patient several times a day.",
+ "adult": [
+  {
+   "for": "Peripheral neuropathic pain, including post-herpetic neuralgia",
+   "routes": [
+    {
+     "route": "8% patch (Qutenza), applied in clinic",
+     "lines": [
+      "Up to 4 patches at one session",
+      "Leave 60 minutes (30 minutes on the feet)",
+      "Repeat no sooner than every 90 days (EU) or 3 months (US)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Painful diabetic neuropathy",
+   "routes": [
+    {
+     "route": "8% patch to the feet",
+     "lines": [
+      "30-minute application of up to 4 patches"
+     ]
+    },
+    {
+     "route": "0.075% cream (UK SmPC)",
+     "lines": [
+      "Pea-sized amount 3 to 4 times daily, no more often than every 4 hours",
+      "Under hospital specialist supervision; review after 8 weeks"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not established in children; both products are for adults.",
+ "renal": [
+  "No dose change; very little reaches the blood"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Minimal systemic exposure; no known harm, but data are limited"
+ ],
+ "lactation": [
+  "After the patch, some advise stopping breastfeeding on the day of treatment; cream unlikely to matter if not on the breast"
+ ],
+ "moa": "Activates TRPV1 channels on nociceptive C fibres, causing an initial burn then defunctionalisation and retraction of epidermal nerve endings, which reduces pain for weeks to months.",
+ "adverse": {
+  "common": [
+   "Skin: burning, redness, pain and itching at the site, worst during and soon after application",
+   "Short-lived rise in blood pressure from treatment pain",
+   "Cough or sneezing if inhaled"
+  ],
+  "serious": [
+   "Burns if left on too long or applied to the wrong area",
+   "Eye and mucosal irritation on contact",
+   "Reduced sensation at the site, usually temporary"
+  ]
+ },
+ "interactions": [
+  "No significant systemic interactions"
+ ],
+ "contra": [
+  "Hypersensitivity to capsaicin",
+  "Broken or inflamed skin",
+  "Patch: face, scalp above the hairline or near mucous membranes"
+ ],
+ "cautions": [
+  "Uncontrolled hypertension or recent cardiovascular event: pain can raise blood pressure",
+  "Reduced sensation in the feet: check the skin carefully",
+  "Cream: wash hands after use and avoid hot showers soon after"
+ ],
+ "boxed": [],
+ "admin": [
+  "Patch: wear nitrile gloves, use a ventilated room, mark the painful area and cut patch to size",
+  "Topical anaesthetic or oral analgesia beforehand is optional",
+  "Remove with the cleansing gel, then wash the skin",
+  "Cool packs and oral analgesia for post-treatment pain"
+ ],
+ "monitor": [
+  "Blood pressure during the patch session",
+  "Pain scores at 2 to 12 weeks to decide on repeat"
+ ],
+ "refs": [
+  "pn_qutenza_eu",
+  "pn_qutenza_us",
+  "pn_axsain_uk",
+  "pn_neupsig"
+ ],
+ "check": [
+  "Breastfeeding advice after the patch is not clearly stated in the labels read; confirm with the current SmPC"
+ ]
+}

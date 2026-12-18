@@ -1,0 +1,124 @@
+{
+ "summary": "First-line vasopressor for septic and vasodilatory shock, and the drug most often used to reach CPP targets in severe TBI and MAP targets after acute spinal cord injury. It is a potent alpha agonist with some beta-1 activity.",
+ "adult": [
+  {
+   "for": "Septic and vasodilatory shock",
+   "routes": [
+    {
+     "route": "IV infusion (dose as base)",
+     "lines": [
+      "Start 0.1 to 0.2 micrograms/kg/minute (UK) or 8 to 12 micrograms/minute (US); titrate to MAP 65 mmHg",
+      "Usual maintenance 2 to 4 micrograms/minute; no fixed maximum, titrate to effect",
+      "Add vasopressin rather than escalating when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (SSC 2021)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Severe traumatic brain injury",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Titrate to CPP 60 to 70 mmHg",
+      "Systolic at least 100 mmHg at 50 to 69 years, or 110 mmHg at 15 to 49 or over 70 years (BTF)",
+      "Avoid pushing CPP above 70 mmHg with fluids and pressors (lung injury risk)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute spinal cord injury",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "MAP 85 to 90 mmHg for 7 days (AANS/CNS 2013)",
+      "AO Spine 2024: MAP at least 75 to 80 and not above 90 to 95 mmHg for 3 to 7 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Delayed cerebral ischaemia after SAH (off-label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Raising blood pressure in symptomatic DCI can help; no target is set (AHA 2023)",
+      "Do not use prophylactic haemodynamic augmentation or hypervolaemia"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Labels do not establish paediatric dosing. Weight-based infusions in paediatric shock follow PICU protocols and specialist advice.",
+ "renal": [
+  "No label adjustment; titrate to effect"
+ ],
+ "hepatic": [
+  "No label adjustment; titrate to effect"
+ ],
+ "pregnancy": [
+  "Limited data show no rise in birth defects or adverse outcomes",
+  "Do not withhold it in life-threatening hypotension because of fetal concerns"
+ ],
+ "lactation": [
+  "No data; short half-life and poor oral absorption mean infant exposure is not expected"
+ ],
+ "moa": "Stimulates alpha-1 receptors, causing strong arterial and venous constriction that raises MAP, with moderate beta-1 stimulation that supports contractility. Reflex vagal slowing usually offsets any rise in heart rate.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: hypertension, reflex bradycardia",
+   "Nervous system: anxiety, headache",
+   "Respiratory: breathlessness"
+  ],
+  "serious": [
+   "Ischaemia: digital, peripheral, mesenteric and renal ischaemia",
+   "Local: extravasation necrosis",
+   "Cardiac: arrhythmia, myocardial ischaemia",
+   "Immune: allergic reactions in sulfite-sensitive patients (metabisulfite content)"
+  ]
+ },
+ "interactions": [
+  "MAO inhibitors, including linezolid, and tricyclic antidepressants: severe prolonged hypertension",
+  "Halogenated anaesthetics: ventricular arrhythmia risk",
+  "Antidiabetic drugs: noradrenaline raises glucose; adjust insulin"
+ ],
+ "contra": [
+  "No absolute contraindications in the US label",
+  "Avoid in mesenteric or peripheral vascular thrombosis",
+  "Correct hypovolaemia first"
+ ],
+ "cautions": [
+  "Hypovolaemia: correct before or while starting",
+  "Older patients and occlusive vascular disease: avoid leg veins",
+  "MAO inhibitor use",
+  "Do not stop abruptly; wean gradually"
+ ],
+ "boxed": [],
+ "admin": [
+  "Dilute in 5% glucose or glucose-saline (US: 4 mg in 1000 mL gives 4 micrograms/mL); saline alone is not recommended in the US label",
+  "Central line preferred; SSC 2021 allows short-term peripheral start in a large vein at or above the antecubital fossa",
+  "Doses are written as base: 1 mg base equals about 2 mg tartrate; check which the local chart and ampoule use",
+  "Extravasation: stop and infiltrate phentolamine 5 to 10 mg in 10 to 15 mL 0.9% sodium chloride"
+ ],
+ "monitor": [
+  "Arterial line; blood pressure every 2 minutes during titration, then every 5 minutes",
+  "ICP and CPP where monitored",
+  "ECG and heart rate",
+  "Infusion site, limb and gut perfusion",
+  "Lactate, urine output and glucose"
+ ],
+ "refs": [
+  "va_levophed",
+  "va_norad_uk",
+  "va_ssc2021",
+  "btf4",
+  "va_ryken2013",
+  "va_kwon2024",
+  "aha_sah",
+  "ismp_high"
+ ]
+}

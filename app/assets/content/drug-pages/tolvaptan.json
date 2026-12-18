@@ -1,0 +1,93 @@
+{
+ "summary": "Oral vasopressin V2 receptor antagonist that causes free water loss and raises serum sodium. Used for euvolaemic or hypervolaemic hyponatraemia such as SIADH, started in hospital. Not for cerebral salt wasting, hypovolaemia or severe symptomatic hyponatraemia.",
+ "adult": [
+  {
+   "for": "Euvolaemic or hypervolaemic hyponatraemia (SIADH, heart failure)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "15 mg once daily, started in hospital",
+      "After at least 24 hours increase to 30 mg, then up to 60 mg once daily by sodium response",
+      "Do not fluid restrict in the first 24 hours; let the patient drink to thirst",
+      "Maximum 30 days of treatment"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children are not established.",
+ "renal": [
+  "Contraindicated in anuria",
+  "Little effect at CrCl below 10 mL/min (not studied)"
+ ],
+ "hepatic": [
+  "Avoid in underlying liver disease, including cirrhosis (liver injury risk)"
+ ],
+ "pregnancy": [
+  "Human data lacking; avoid"
+ ],
+ "lactation": [
+  "Not recommended"
+ ],
+ "moa": "Blocks vasopressin at V2 receptors in the collecting duct so aquaporin channels are not inserted. Free water is lost (aquaresis) without much sodium loss.",
+ "adverse": {
+  "common": [
+   "Thirst and dry mouth",
+   "Polyuria and frequent urination",
+   "Weakness, constipation",
+   "Hyperglycaemia"
+  ],
+  "serious": [
+   "Osmotic demyelination from too-rapid sodium correction (boxed)",
+   "Liver injury, including failure, with longer use",
+   "Dehydration and hypovolaemia",
+   "Hyperkalaemia"
+  ]
+ },
+ "interactions": [
+  "Strong CYP3A inhibitors (ketoconazole, clarithromycin, ritonavir): contraindicated",
+  "Moderate CYP3A inhibitors and grapefruit juice: avoid",
+  "CYP3A inducers (rifampicin, phenytoin, carbamazepine): reduce effect",
+  "P-gp substrates (digoxin): levels rise",
+  "Hypertonic saline: avoid together; risk of overcorrection"
+ ],
+ "contra": [
+  "Urgent need to raise sodium for serious neurological symptoms",
+  "Hypovolaemic hyponatraemia, including cerebral salt wasting",
+  "Unable to sense or respond to thirst",
+  "Anuria",
+  "Strong CYP3A inhibitors"
+ ],
+ "cautions": [
+  "After SAH or neurosurgery, exclude hypovolaemia and salt wasting first; AHA aSAH guideline targets euvolaemia",
+  "Malnutrition, alcohol use and liver disease: correct more slowly",
+  "Patients who cannot drink freely"
+ ],
+ "boxed": [
+  "Start or restart only in hospital with close sodium monitoring; too-rapid correction can cause osmotic demyelination",
+  "Not for autosomal dominant polycystic kidney disease outside its own programme (US Samsca label)"
+ ],
+ "admin": [
+  "Same time each day, with or without food",
+  "Keep water at the bedside",
+  "Correction limits: no more than 10 mmol/L in the first 24 hours and 8 mmol/L in each following 24 hours",
+  "Available in India as 15 mg and 30 mg tablets"
+ ],
+ "monitor": [
+  "Serum sodium at 6 and 12 hours, then daily, more often early",
+  "Volume status and fluid balance",
+  "Liver tests before and during treatment; stop if they rise"
+ ],
+ "refs": [
+  "el_samsca",
+  "hypona",
+  "aha_sah",
+  "pi"
+ ],
+ "check": [
+  "Sodium check times at 6 and 12 hours are general teaching; the label says frequent monitoring",
+  "Indian tablet strengths should be confirmed locally"
+ ]
+}

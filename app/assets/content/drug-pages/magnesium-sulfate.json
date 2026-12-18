@@ -1,0 +1,122 @@
+{
+ "summary": "First-line drug to prevent and treat eclamptic seizures, ahead of antiseizure medicines. Also replaces low magnesium and treats torsades de pointes. Routine IV magnesium to prevent delayed ischaemia after aneurysmal SAH is not recommended.",
+ "adult": [
+  {
+   "for": "Severe pre-eclampsia and eclampsia",
+   "routes": [
+    {
+     "route": "IV and IM (Pritchard regimen, used widely in India)",
+     "lines": [
+      "Loading: 4 g IV over 5 to 20 minutes plus 5 g deep IM into each buttock (10 g)",
+      "Maintenance: 5 g IM into alternate buttocks every 4 hours for 24 hours after delivery or the last fit"
+     ]
+    },
+    {
+     "route": "IV only (Zuspan regimen)",
+     "lines": [
+      "4 g IV over 5 to 20 minutes, then 1 g/h by infusion for 24 hours",
+      "Recurrent fit: further 2 g IV over 5 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hypomagnesaemia",
+   "routes": [
+    {
+     "route": "IM or IV",
+     "lines": [
+      "Mild: 1 g (4 mmol) IM every 6 hours for 4 doses",
+      "Severe: 5 g (about 20 mmol) in 1 L of fluid over 3 hours",
+      "Up to 40 g over 5 days by slow infusion for large deficits"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Torsades de pointes",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g over 1 to 2 minutes, repeated after 5 to 10 minutes if needed"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "The cited labels give no paediatric doses. Resuscitation guidelines use 25 to 50 mg/kg IV (maximum 2 g) for torsades and severe asthma; follow the local paediatric protocol.",
+ "renal": [
+  "Reduce dose and monitor levels in any kidney impairment",
+  "Eclampsia with severe kidney impairment: maximum 20 g per 48 hours",
+  "Contraindicated in severe kidney failure for replacement"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Used in eclampsia because benefit is clear",
+  "Continuous use beyond 5 to 7 days linked to fetal hypocalcaemia and bone demineralisation"
+ ],
+ "lactation": [
+  "Milk magnesium rises only briefly after intrapartum use; compatible"
+ ],
+ "moa": "Blocks calcium entry at NMDA receptors and calcium channels, raising the seizure threshold and relaxing smooth muscle. It stabilises cardiac membranes, which suppresses torsades.",
+ "adverse": {
+  "common": [
+   "Vascular: flushing, warmth, sweating",
+   "Cardiovascular: mild hypotension",
+   "Local: pain at IM site and burning at the IV site",
+   "Nausea, drowsiness"
+  ],
+  "serious": [
+   "Magnesium toxicity: loss of tendon reflexes, then respiratory depression, heart block and cardiac arrest",
+   "Hypocalcaemia",
+   "Neonatal hypotonia and respiratory depression after maternal use near delivery"
+  ]
+ },
+ "interactions": [
+  "Non-depolarising neuromuscular blockers: prolonged block",
+  "Nifedipine and other calcium channel blockers: hypotension and muscle weakness",
+  "Aminoglycosides: added neuromuscular block",
+  "Opioids, barbiturates, sedatives: respiratory depression"
+ ],
+ "contra": [
+  "Heart block or myocardial damage",
+  "Severe kidney failure (replacement use)",
+  "Myasthenia gravis (can precipitate crisis)"
+ ],
+ "cautions": [
+  "Kidney impairment",
+  "Neuromuscular disease",
+  "Avoid giving within 2 hours of delivery where possible; monitor fetal heart rate"
+ ],
+ "boxed": [],
+ "admin": [
+  "Dilute 50% to 20% or less for IV use",
+  "IV rate usually no faster than 150 mg/min except in eclampsia",
+  "IM 50% may be given undiluted in adults (deep gluteal, often with lidocaine); dilute to 20% for children",
+  "Keep calcium gluconate 10% at the bedside"
+ ],
+ "monitor": [
+  "Before each dose in eclampsia: patellar reflex present, respiratory rate at least 16 per minute, urine output at least 30 mL/h over 4 hours (WHO)",
+  "Serum magnesium in kidney impairment or long infusions",
+  "Fetal heart rate",
+  "Toxicity: stop and give calcium gluconate 1 g IV"
+ ],
+ "refs": [
+  "el_mgso4",
+  "d05_mgso4_uk",
+  "d05_who_pe2011",
+  "el_merck_tdp",
+  "aha_sah",
+  "ismp_high",
+  "pi"
+ ],
+ "check": [
+  "Paediatric 25 to 50 mg/kg dosing is from resuscitation teaching, not the cited labels",
+  "Myasthenia gravis as a contraindication is general teaching; it is not listed in the cited labels",
+  "Monitoring thresholds (reflexes, respiratory rate, urine output) should be matched to the national obstetric protocol in use"
+ ]
+}

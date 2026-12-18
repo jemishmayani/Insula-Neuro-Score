@@ -1,0 +1,81 @@
+{
+ "summary": "Oral zinc that blocks copper absorption from the gut. It is used to maintain treatment in Wilson disease and for presymptomatic relatives.",
+ "adult": [
+  {
+   "for": "Wilson disease, maintenance or presymptomatic",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "50 mg elemental zinc three times daily",
+      "Take on an empty stomach, at least 1 hour away from food and chelators"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Wilson disease",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Age 10 and over: 50 mg elemental zinc three times daily",
+      "Age 6 to 16 and under 57 kg: 25 mg three times daily (US label)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Considered safe; continue in Wilson disease"
+ ],
+ "lactation": [
+  "Compatible with breastfeeding"
+ ],
+ "moa": "Induces metallothionein in gut lining cells; it binds copper from food and secretions, and the copper is lost in faeces when the cells are shed.",
+ "adverse": {
+  "common": [
+   "Gastric irritation and nausea"
+  ],
+  "serious": [
+   "Raised amylase and lipase (usually without pancreatitis)",
+   "Copper deficiency with over-treatment (anaemia, myelopathy)"
+  ]
+ },
+ "interactions": [
+  "Chelators: separate by at least 1 hour",
+  "Reduces absorption of tetracyclines, quinolones and iron"
+ ],
+ "contra": [
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Not for initial treatment of severe symptomatic liver disease alone"
+ ],
+ "boxed": [],
+ "admin": [
+  "Zinc sulfate, the form in India, is dosed by elemental zinc",
+  "A small protein snack can ease nausea"
+ ],
+ "monitor": [
+  "24-hour urinary copper (below about 75 µg/day on stable treatment)",
+  "Non-caeruloplasmin copper, liver function, blood count"
+ ],
+ "refs": [
+  "r4_galzin",
+  "p4_aasld_wilson",
+  "p4_easl_wilson"
+ ],
+ "check": [
+  "Copper deficiency myelopathy from over-treatment is reported in case series"
+ ]
+}

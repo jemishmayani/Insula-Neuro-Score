@@ -6,7 +6,7 @@ Offline-first clinical calculation and reference app for Neurology, Neurosurgery
 
 ## Status: v0.28.0. **Not clinically ready**
 
-104 scores and grades are implemented, with a consent guide for 124 procedures, a **Drugs** section in two parts: **Clinical protocols & calculators** (41 protocols, 3 calculators) and **Drug monographs** (233 drugs, some with a weight-based calculator that stores nothing), and **Exam & viva** (147 topics across neurology, neurosurgery, neuro anaesthesia and neurocritical care, each with key points, viva questions with answers and sources). One search on Home and Guide finds scores, drugs, protocols, consent procedures and exam topics. Drug content is built from `content_src/drugs/` by `build_drugs.py` and exam topics from `content_src/exam/` by `build_exam.py`; every drug page is **pending pharmacist review** and every exam topic **pending clinician review**. Each score was checked against its cited sources before implementation and is pending independent clinician review. Unresolved issues are listed in the [medical content audit](docs/MEDICAL-CONTENT-AUDIT.md).
+104 scores and grades are implemented, with a consent guide for 124 procedures, a **Drugs** section in two parts: **Clinical protocols & calculators** (70 protocols, 3 calculators) and **Drug monographs** (252 drugs, each with a full page in folding sections: adult and children's dosing by indication and route, kidney and liver, pregnancy and breastfeeding, how it works, side effects, interactions, contraindications and warnings, how to give it, monitoring and sources; some with a weight-based calculator that stores nothing), and **Exam & viva** (for each of neurology, neurosurgery, neuro anaesthesia and neurocritical care, ranked lists of the protocols, medicines and scores most asked in vivas, plus 147 revision notes with key points and sources). One search on Home and Guide finds scores, drugs, protocols, consent procedures and exam topics. Drug content is built from `content_src/drugs/` by `build_drugs.py` and exam topics from `content_src/exam/` by `build_exam.py`; every drug page is **pending pharmacist review** and every exam topic **pending clinician review**. Each score was checked against its cited sources before implementation and is pending independent clinician review. Unresolved issues are listed in the [medical content audit](docs/MEDICAL-CONTENT-AUDIT.md).
 
 - **What changed:** [CHANGELOG.md](CHANGELOG.md)
 - **Latest release notes:** [docs/releases/v0.26.0.md](docs/releases/v0.26.0.md)
@@ -91,7 +91,7 @@ apt-get install android-sdk-platform-23 aapt apksigner zipalign dalvik-exchange 
 pip install playwright && playwright install chromium
 
 python3 content_src/build_scores.py      # score JSON from source
-python3 content_src/exam/build_exam.py   # exam & viva topics
+python3 content_src/exam/build_exam.py   # exam revision notes and most-asked viva lists (content_src/exam/viva_lists.py)
 python3 content_src/consent/build_consent.py  # consent guide JSON (fails on missing language strings or names from the drafts)
 python3 tools/consistency_check.py       # catalogue, JSON, links, fixtures and audit evidence agree
 node --test tests/engine/*.test.js      # engine unit + fixture tests (and settings storage)

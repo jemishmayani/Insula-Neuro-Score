@@ -1,6 +1,7 @@
-"""v0.30 Exam & viva: Home tile and Guide link, specialty cards with topic counts, a specialty's topics grouped by area
-with a search scoped to that specialty, topic pages (key points, viva answers hidden until tapped, Show all answers,
-pitfalls, Verify notes, links to scores, drugs, protocols and consent, sources), Back, and the empty state.
+"""Exam & viva (v0.30): Home tile, specialty cards with note counts, a specialty page with the protocols, medicines and
+scores most asked in vivas (ranked lists that open the app's own pages) and revision notes folded by area, a search scoped
+to that specialty, note pages in folding sections (key points, pitfalls, related links, Verify notes, sources) with no
+viva question and answer, Back, and the empty state.
 exam.json is stubbed so the test does not depend on its content. Run: python3 tests/exam.test.py"""
 import asyncio, json, os, subprocess, sys, time
 from playwright.async_api import async_playwright
@@ -9,27 +10,23 @@ os.makedirs(SHOTS, exist_ok=True); PORT = 8796; U = f"http://localhost:{PORT}/in
 def check(n, c, info=""): results.append((n, bool(c))); print(("PASS " if c else "FAIL ") + n + (f"  [{info}]" if info and not c else ""))
 
 P = lambda t, s="s1": {"text": t, "src": [s]}
-EXAM = {"version": "test", "disclaimer": "Revision notes for testing only.",
+EXAM = {"version": "test", "disclaimer": "Revision notes for testing only.", "essentials_note": "Most asked first, for testing.",
         "sources": {"s1": "Test source one, a textbook chapter.", "s2": "Test source two, a guideline."},
-        "specialties": [{"id": "neurocritical", "name": "Neuro critical care", "blurb": "ICU topics.", "areas": ["Raised ICP", "Seizures"]},
+        "specialties": [{"id": "neurocritical", "name": "Neuro critical care", "blurb": "ICU topics.", "areas": ["Raised ICP", "Seizures"],
+                         "essentials": {"protocols": ["osmotherapy", "status"], "drugs": ["mannitol", "levetiracetam", "nimodipine"], "scores": ["gcs"]}},
                         {"id": "neurology", "name": "Neurology", "blurb": "Ward and clinic topics.", "areas": ["Neuromuscular"]}],
         "topics": [
             {"id": "raised-icp", "specialty": "neurocritical", "area": "Raised ICP", "title": "Raised intracranial pressure",
              "summary": "Recognise and treat raised ICP step by step.", "keywords": ["icp", "cpp"],
              "points": [P("Cerebral perfusion pressure is mean arterial pressure minus ICP."), P("Treatment is given in tiers.", "s2"), P("Head up 30 degrees helps venous drainage.")],
-             "viva": [{"q": "What is the normal ICP?", "a": "About 5 to 15 mmHg in adults.", "src": ["s1"]},
-                      {"q": "Name two osmotic agents.", "a": "Mannitol and hypertonic saline.", "src": ["s2"]},
-                      {"q": "What does the Monro-Kellie doctrine say?", "a": "The skull holds a fixed volume.", "src": ["s1"]}],
              "pitfalls": ["Treating a number without looking at the patient."], "verify": ["Local tier thresholds."],
              "related": {"scores": ["gcs"], "drugs": ["mannitol"], "protocols": ["osmotherapy"], "consent": ["evd"]}, "src": ["s1", "s2"]},
             {"id": "status-epilepticus", "specialty": "neurocritical", "area": "Seizures", "title": "Status epilepticus",
              "summary": "Time-critical treatment of continuous seizures.", "keywords": ["se", "seizure"],
-             "points": [P("Benzodiazepine first."), P("Second-line drug by 20 minutes."), P("Refractory status needs anaesthesia.")],
-             "viva": [{"q": "First-line drug?", "a": "A benzodiazepine.", "src": ["s1"]}, {"q": "When is it refractory?", "a": "After two drugs fail.", "src": ["s1"]}], "src": ["s1"]},
+             "points": [P("Benzodiazepine first."), P("Second-line drug by 20 minutes."), P("Refractory status needs anaesthesia.")], "src": ["s1"]},
             {"id": "myasthenia", "specialty": "neurology", "area": "Neuromuscular", "title": "Myasthenic crisis",
              "summary": "Respiratory failure from myasthenia gravis.", "keywords": ["mg", "seizure-free"],
-             "points": [P("Watch vital capacity."), P("Avoid drugs that worsen weakness."), P("Treat with IVIG or plasma exchange.")],
-             "viva": [{"q": "Which bedside test matters most?", "a": "Forced vital capacity.", "src": ["s1"]}, {"q": "Treatment?", "a": "IVIG or plasma exchange.", "src": ["s1"]}], "src": ["s1"]}]}
+             "points": [P("Watch vital capacity."), P("Avoid drugs that worsen weakness."), P("Treat with IVIG or plasma exchange.")], "src": ["s1"]}]}
 EMPTY = dict(EXAM, specialties=[], topics=[])
 
 async def main():
@@ -65,10 +62,21 @@ async def main():
             check("clearing the search brings the cards back", await pg.locator("#page-body").is_visible())
 
             # ---- a specialty ----
-            await pg.click('#exam-specs a[href="#/exam/s/neurocritical"]'); await pg.wait_for_selector(".exam-list")
-            heads = [h.strip() for h in await pg.locator(".group-h").all_inner_texts()]
-            check("topics are grouped by area, in the specialty's order", heads == ["Raised ICP", "Seizures"], str(heads))
-            check("the specialty lists only its own topics", await pg.locator('main a[href^="#/exam/t/"]').count() == 2)
+            await pg.click('#exam-specs a[href="#/exam/s/neurocritical"]'); await pg.wait_for_selector(".exam-spec")
+            await pg.wait_for_timeout(400)   # drug and protocol names load, then the page redraws
+            check("the specialty opens on the protocols asked most", await pg.locator(".exam-spec details.acc[open]").evaluate_all("es => es.map(e => e.id)") == ["acc-viva-protocols"])
+            prot = await pg.locator("#acc-viva-protocols .rank-row").evaluate_all("as => as.map(a => [a.getAttribute('href'), a.querySelector('.rank-n').textContent, a.querySelector('.rank-t').textContent])")
+            check("protocols are ranked and link to the protocol pages", [h for h, _, _ in prot] == ["#/drugs/t/osmotherapy", "#/drugs/t/status"] and [n for _, n, _ in prot] == ["1", "2"], str(prot))
+            check("ranked items show names, not ids", prot[0][2] != "osmotherapy" and prot[1][2] != "status", str(prot))
+            med = await pg.locator("#acc-viva-drugs .rank-row").evaluate_all("as => as.map(a => a.getAttribute('href'))")
+            check("medicines asked most link to the drug pages", med == ["#/drugs/d/mannitol", "#/drugs/d/levetiracetam", "#/drugs/d/nimodipine"], str(med))
+            check("scores asked most link to the score guides", await pg.locator('#acc-viva-scores a[href="#/guide/s/gcs"]').count() == 1)
+            check("the order note shows", "for testing" in await pg.locator("main").inner_text())
+            areas = [h.strip() for h in await pg.locator(".exam-spec details.acc[id^=acc-area] .acc-t").all_inner_texts()]
+            check("revision notes are folded by area, in the specialty's order", areas == ["Raised ICP", "Seizures"], str(areas))
+            check("the specialty lists only its own notes", await pg.locator('main a[href^="#/exam/t/"]').count() == 2)
+            check("there is no viva question and answer anywhere", await pg.locator(".viva-q, [data-act=viva-all]").count() == 0)
+            await pg.screenshot(path=f"{SHOTS}/v30_exam_specialty.png", full_page=True)
             await pg.fill("#exam-search", "seizure"); await pg.wait_for_timeout(80)
             hits = await pg.locator('#exam-hits a[href^="#/exam/t/"]').evaluate_all("as => as.map(a => a.getAttribute('href'))")
             check("search inside a specialty stays in that specialty", hits == ["#/exam/t/status-epilepticus"], str(hits))
@@ -77,41 +85,32 @@ async def main():
             await pg.click("[data-act=clear-search]")
 
             # ---- a topic ----
-            await pg.click('a[href="#/exam/t/raised-icp"]'); await pg.wait_for_selector(".exam-topic")
+            await pg.click('#acc-area-0 > summary'); await pg.click('a[href="#/exam/t/raised-icp"]'); await pg.wait_for_selector(".exam-topic")
             await pg.wait_for_timeout(400)   # names of linked drugs and consent load, then the page redraws
             head = (await pg.locator(".mono-hero").inner_text()).lower()
             check("the topic head shows title, specialty and review status", "raised intracranial pressure" in head and "neuro critical care" in head and "pending clinical review" in head, head)
-            check("Key points list every point", await pg.locator('[data-ppanel=points] .drug-points li').count() == 3)
-            check("points carry numbered citations", await pg.locator('[data-ppanel=points] .drug-points .drug-ref').count() == 3)
-            check("pitfalls show", "without looking" in await pg.locator('[data-ppanel=points]').inner_text())
-            check("Verify notes show", await pg.locator('[data-ppanel=points] .exam-verify .drug-check').count() == 1)
-            rel = await pg.locator('[data-ppanel=points] .exam-rel a').evaluate_all("as => as.map(a => [a.getAttribute('href'), a.textContent.trim()])")
+            check("the note has no tabs and no viva questions", await pg.locator(".exam-topic [data-ptab]").count() == 0 and await pg.locator(".viva-q").count() == 0)
+            check("key points start open and list every point", await pg.locator("#acc-points[open] .acc-list li").count() == 3)
+            check("points carry numbered citations", await pg.locator('#acc-points .drug-ref').count() == 3)
+            check("pitfalls show", "without looking" in await pg.locator('#acc-pitfalls').inner_text())
+            check("Verify notes show", await pg.locator('#acc-verify .drug-check').count() == 1)
+            rel = await pg.locator('#acc-related .exam-rel a').evaluate_all("as => as.map(a => [a.getAttribute('href'), a.textContent.trim()])")
             hrefs = [h for h, _ in rel]
             check("related links go to the guide, drug, protocol and consent pages",
                   hrefs == ["#/guide/s/gcs", "#/drugs/d/mannitol", "#/drugs/t/osmotherapy", "#/consent/p/evd"], str(rel))
             check("related links show names, not ids", dict(rel).get("#/drugs/d/mannitol", "").lower() == "mannitol" and dict(rel).get("#/guide/s/gcs") == "GCS", str(rel))
-            await pg.click('[data-ptabs=exam] [data-ptab=viva]'); await pg.wait_for_timeout(50)
-            check("the Viva tab lists every question", await pg.locator('[data-ppanel=viva] .viva-q').count() == 3)
-            check("answers are hidden at first", await pg.locator(".viva-q[open]").count() == 0 and not await pg.locator(".viva-a").first.is_visible())
-            await pg.locator(".viva-q summary").first.click()
-            check("tapping a question shows its answer", await pg.locator(".viva-a").first.is_visible() and await pg.locator(".viva-q[open]").count() == 1)
-            await pg.click("[data-act=viva-all]")
-            check("Show all answers opens every answer", await pg.locator(".viva-q[open]").count() == 3)
-            check("the button then offers to hide them", "Hide all answers" in await pg.locator("[data-act=viva-all]").inner_text() and await pg.get_attribute("[data-act=viva-all]", "aria-pressed") == "true")
-            await pg.screenshot(path=f"{SHOTS}/v30_exam_viva.png", full_page=True)
-            await pg.click("[data-act=viva-all]")
-            check("pressed again it hides every answer", await pg.locator(".viva-q[open]").count() == 0)
-            await pg.click('[data-ptabs=exam] [data-ptab=sources]'); await pg.wait_for_timeout(50)
-            check("Sources lists each cited source once", await pg.locator('[data-ppanel=sources] .drug-sources li').count() == 2)
-            await pg.click('[data-ptabs=exam] [data-ptab=points]'); await pg.wait_for_timeout(50)
-            await pg.click('[data-ppanel=points] a[href="#/drugs/d/mannitol"]'); await pg.wait_for_selector(".mono-hero")
-            check("a related drug link opens the monograph", await hashof() == "#/drugs/d/mannitol")
+            check("Sources lists each cited source once", await pg.locator('#acc-sources .drug-sources li').count() == 2)
+            await pg.click("[data-act=acc-all]")
+            check("Expand all opens every section of the note", await pg.locator(".exam-topic details.acc:not([open])").count() == 0)
+            await pg.screenshot(path=f"{SHOTS}/v30_exam_topic.png", full_page=True)
+            await pg.click('#acc-related a[href="#/drugs/d/mannitol"]'); await pg.wait_for_selector(".mono-hero")
+            check("a related drug link opens the drug page", await hashof() == "#/drugs/d/mannitol")
 
             # ---- Back ----
             # a fresh load, so Back follows the page structure and not the links clicked above
             await pg.goto(U + "#/exam/t/raised-icp"); await pg.reload(); await pg.wait_for_selector(".exam-topic")
             check("Back from a topic goes to its specialty", await pg.evaluate("window.handleBack()") and await hashof() == "#/exam/s/neurocritical")
-            await pg.wait_for_selector(".exam-list")
+            await pg.wait_for_selector(".exam-spec")
             check("Back from a specialty goes to Exam & viva", await pg.evaluate("window.handleBack()") and await hashof() == "#/exam")
             await pg.wait_for_selector("#exam-specs")
             check("Back from Exam & viva goes to the Guide", await pg.evaluate("window.handleBack()") and await hashof() == "#/guide")

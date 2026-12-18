@@ -1,0 +1,100 @@
+{
+ "summary": "Human antitoxin given IM for tetanus-prone wounds in incompletely immunised people and as part of treatment of established tetanus. It neutralises circulating toxin only, not toxin already bound to nerves.",
+ "adult": [
+  {
+   "for": "Prophylaxis of tetanus-prone wounds",
+   "routes": [
+    {
+     "route": "Deep IM",
+     "lines": [
+      "250 units once, with tetanus toxoid (Td) at the same time in a different limb",
+      "Complete a primary Td series if the vaccination history is uncertain"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Established tetanus",
+   "routes": [
+    {
+     "route": "Deep IM",
+     "lines": [
+      "500 units as a single dose (CDC); seems as effective as 3000 to 6000 units with less pain",
+      "If TIG is unavailable: IV immunoglobulin 200 to 400 mg/kg (CDC, not FDA-approved for this)",
+      "Plus wound debridement, metronidazole, spasm control and airway support"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Prophylaxis",
+   "routes": [
+    {
+     "route": "Deep IM",
+     "lines": [
+      "Under 7 years: 4 units/kg, though the full 250-unit dose is suggested regardless of size",
+      "7 years and over: 250 units",
+      "Give DT or DPT in a different limb"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change needed"
+ ],
+ "hepatic": [
+  "No dose change needed"
+ ],
+ "pregnancy": [
+  "Give if clearly needed; no animal studies, but human immunoglobulins have long use in pregnancy"
+ ],
+ "lactation": [
+  "No known risk to the breastfed infant"
+ ],
+ "moa": "Supplies preformed human IgG antibodies that bind and neutralise circulating tetanospasmin before it enters nerve terminals. It gives passive immunity for about 3 to 4 weeks.",
+ "adverse": {
+  "common": [
+   "Injection site: pain, tenderness, stiffness",
+   "Low-grade fever"
+  ],
+  "serious": [
+   "Anaphylaxis (rare)",
+   "Severe hypotension and anaphylaxis-like reaction if given IV by mistake"
+  ]
+ },
+ "interactions": [
+  "Live viral vaccines (measles, mumps, rubella): defer for about 3 months",
+  "Tetanus toxoid: can be given at the same visit at a different site"
+ ],
+ "contra": [
+  "None known (label)"
+ ],
+ "cautions": [
+  "Severe thrombocytopenia or coagulation disorder: use only if benefit outweighs risk",
+  "Previous systemic reaction to human immunoglobulin"
+ ],
+ "boxed": [],
+ "admin": [
+  "IM only, into the deltoid or lateral thigh; avoid the buttock (sciatic nerve)",
+  "Aspirate first to avoid a vessel",
+  "Use a separate syringe and limb from the toxoid",
+  "Where human TIG is unavailable, some Indian centres still use equine antitetanus serum after a sensitivity test"
+ ],
+ "monitor": [
+  "In tetanus: spasms, airway, autonomic instability",
+  "Injection site"
+ ],
+ "refs": [
+  "r3a_hypertet",
+  "r3a_cdc_tetanus",
+  "pi"
+ ],
+ "check": [
+  "Intrathecal TIG has been studied in India and elsewhere but is not standard; not covered here",
+  "Equine antitetanus serum use and dosing in India rests on practice, not a cited source"
+ ]
+}

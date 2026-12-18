@@ -1,0 +1,111 @@
+{
+ "summary": "Secondary-amine tricyclic, the active metabolite of amitriptyline, used off-label for neuropathic pain and headache prevention. Causes less sedation and fewer anticholinergic effects than amitriptyline.",
+ "adult": [
+  {
+   "for": "Neuropathic pain or headache prevention (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 to 25 mg at night",
+      "Increase by 10 to 25 mg every 1 to 2 weeks",
+      "Usual 25 to 75 mg/day; tricyclic range up to 150 mg/day (NeuPSIG)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Depression (licensed)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start low; usual 75 to 100 mg/day, once at night or divided",
+      "Above 150 mg/day not recommended",
+      "Above 100 mg/day: check plasma level (target 50 to 150 ng/mL)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Older adults and adolescents",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "30 to 50 mg/day, once daily or divided"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not recommended in children under 12; adolescent dosing is in the adult section.",
+ "renal": [
+  "No set adjustment; start low"
+ ],
+ "hepatic": [
+  "Avoid in severe liver disease (UK SmPC)",
+  "Otherwise use lower doses and titrate slowly"
+ ],
+ "pregnancy": [
+  "Use only if needed; neonatal withdrawal after late exposure"
+ ],
+ "lactation": [
+  "Small amounts in milk; UK SmPC advises against breastfeeding"
+ ],
+ "moa": "Mainly blocks noradrenaline reuptake, with weaker serotonin reuptake inhibition, enhancing descending pain inhibition. Its receptor blockade (muscarinic, H1, alpha-1) is weaker than amitriptyline's.",
+ "adverse": {
+  "common": [
+   "Anticholinergic: dry mouth, constipation, blurred vision, urinary hesitancy",
+   "Nervous system: drowsiness, tremor",
+   "Cardiovascular: postural hypotension, tachycardia"
+  ],
+  "serious": [
+   "Conduction delay, QT prolongation and arrhythmia; very toxic in overdose",
+   "Seizures",
+   "Serotonin syndrome with serotonergic drugs",
+   "Hyponatraemia",
+   "Mania in bipolar disorder"
+  ]
+ },
+ "interactions": [
+  "MAO inhibitors, linezolid, IV methylene blue: contraindicated",
+  "Fluoxetine, paroxetine, bupropion, cimetidine: higher levels",
+  "Tramadol and other serotonergic drugs: serotonin syndrome",
+  "QT-prolonging drugs: arrhythmia",
+  "Alcohol, opioids, sedatives: additive sedation"
+ ],
+ "contra": [
+  "Recent myocardial infarction, heart block or arrhythmia",
+  "With or within 14 days of an MAO inhibitor",
+  "Severe liver disease and mania (UK SmPC)",
+  "Breastfeeding (UK SmPC)"
+ ],
+ "cautions": [
+  "Angle-closure glaucoma and prostatic enlargement",
+  "Epilepsy",
+  "Prescribe small quantities to people at risk of self-harm",
+  "Indian fixed-dose combinations with pregabalin: check each component"
+ ],
+ "boxed": [
+  "Antidepressants raise the risk of suicidal thoughts and behaviour in children, adolescents and young adults; watch all patients for worsening mood"
+ ],
+ "admin": [
+  "Usually once at night",
+  "Taper when stopping"
+ ],
+ "monitor": [
+  "ECG in heart disease, older people or higher doses",
+  "Mood and suicidal thoughts",
+  "Plasma level above 100 mg/day"
+ ],
+ "refs": [
+  "pn_nortrip_us",
+  "pn_nortrip_uk",
+  "pn_neupsig"
+ ],
+ "check": [
+  "Low-dose titration for pain (10 to 25 mg steps) is general practice; NeuPSIG gives only the class range"
+ ]
+}

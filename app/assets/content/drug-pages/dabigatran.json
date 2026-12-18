@@ -1,0 +1,136 @@
+{
+ "summary": "Oral direct thrombin inhibitor taken twice daily, mostly cleared by the kidneys and dialysable. It has a specific reversal agent, idarucizumab, and the best trial data among DOACs for cerebral venous thrombosis (RE-SPECT CVT).",
+ "adult": [
+  {
+   "for": "Stroke prevention in non-valvular AF",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "150 mg twice daily if CrCl above 30 mL/min",
+      "75 mg twice daily if CrCl 15 to 30 mL/min (US label)",
+      "UK and India also use 110 mg twice daily for age 80 or over or high bleeding risk"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Treatment of DVT, PE or cerebral venous thrombosis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "150 mg twice daily after 5 to 10 days of parenteral anticoagulation",
+      "No dose advice if CrCl is 30 mL/min or less"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "VTE prophylaxis after hip replacement",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "110 mg 1 to 4 hours after surgery, then 220 mg once daily for 28 to 35 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Treatment of VTE after parenteral anticoagulation",
+   "routes": [
+    {
+     "route": "Oral capsules (8 to under 18 years), twice daily by weight",
+     "lines": [
+      "11 to under 16 kg: 75 mg",
+      "16 to under 26 kg: 110 mg",
+      "26 to under 41 kg: 150 mg",
+      "41 to under 61 kg: 185 mg",
+      "61 to under 81 kg: 220 mg",
+      "81 kg and over: 260 mg"
+     ]
+    },
+    {
+     "route": "Oral pellets (3 months to under 12 years)",
+     "lines": [
+      "Age and weight-banded doses from the pellet label"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "AF: CrCl 15 to 30 mL/min 75 mg twice daily; below 15 or dialysis: no advice",
+  "VTE: no advice at CrCl 30 or less",
+  "With P-gp inhibitors: avoid at CrCl below 30 (AF) or below 50 (VTE)",
+  "Children: avoid if eGFR below 50 mL/min/1.73 m2"
+ ],
+ "hepatic": [
+  "No label dose rule; avoid in severe liver disease with coagulopathy"
+ ],
+ "pregnancy": [
+  "Not recommended; use LMWH"
+ ],
+ "lactation": [
+  "Breastfeeding not recommended"
+ ],
+ "moa": "A prodrug converted to dabigatran, which binds the active site of free and clot-bound thrombin and blocks fibrin formation and thrombin-induced platelet activation.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: dyspepsia, gastritis-like pain, nausea (about a third of patients)",
+   "Bleeding: nose, gums, bruising"
+  ],
+  "serious": [
+   "Major bleeding, more gastrointestinal bleeding than warfarin",
+   "Intracranial haemorrhage (less than warfarin)",
+   "Spinal or epidural haematoma (boxed)",
+   "Thrombosis after early stopping (boxed)"
+  ]
+ },
+ "interactions": [
+  "P-gp inducers (rifampicin, carbamazepine, phenytoin, St John's wort): avoid",
+  "P-gp inhibitors (dronedarone, ketoconazole, verapamil): raise levels; dose by kidney function",
+  "Antiplatelets, NSAIDs, SSRIs: more bleeding",
+  "Raises aPTT and thrombin time; a normal thrombin time excludes significant drug"
+ ],
+ "contra": [
+  "Active pathological bleeding",
+  "Mechanical heart valve",
+  "Serious hypersensitivity to dabigatran"
+ ],
+ "cautions": [
+  "Age over 75 and kidney impairment: more bleeding",
+  "Dyspepsia or prior GI bleeding",
+  "Interval before neuraxial procedures is not established in the label"
+ ],
+ "boxed": [
+  "Stopping early raises the risk of thrombotic events",
+  "Spinal or epidural haematoma with neuraxial anaesthesia or spinal puncture"
+ ],
+ "admin": [
+  "Swallow capsules whole with water; never open, chew or crush (raises exposure)",
+  "Keep in the original pack to protect from moisture",
+  "Before surgery: stop 1 to 2 days before at CrCl 50 or more, 3 to 5 days before if lower; longer for neurosurgery",
+  "Reversal: idarucizumab 5 g IV; haemodialysis removes about half in 4 hours"
+ ],
+ "monitor": [
+  "Creatinine clearance before starting and at least yearly, more often in older patients",
+  "Thrombin time or dilute thrombin time before urgent surgery or thrombolysis",
+  "GI symptoms and bleeding"
+ ],
+ "refs": [
+  "r3a_pradaxa",
+  "frontera2016",
+  "reverse_ad",
+  "p3_saposnik2024",
+  "ismp_high",
+  "pi"
+ ],
+ "check": [
+  "The 110 mg twice-daily AF dose is from the UK SmPC and Indian labelling, not the US label"
+ ]
+}

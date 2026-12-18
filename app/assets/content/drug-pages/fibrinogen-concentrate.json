@@ -1,0 +1,118 @@
+{
+ "summary": "Purified human fibrinogen (factor I) that restores clotting substrate in a small volume with a known dose. Used for bleeding with low fibrinogen after trauma, surgery or obstetric haemorrhage, and for congenital fibrinogen deficiency.",
+ "adult": [
+  {
+   "for": "Bleeding with acquired fibrinogen deficiency (trauma, surgery, massive transfusion)",
+   "routes": [
+    {
+     "route": "IV (Fibryga)",
+     "lines": [
+      "4 g IV",
+      "Give more when Clauss fibrinogen is 2 g/L (200 mg/dL) or less, or FIBTEM A10 is 10 mm or less",
+      "Canadian guidance: consider replacement when fibrinogen is below 1.0 g/L with significant bleeding, higher in obstetric haemorrhage"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Congenital fibrinogen deficiency with bleeding",
+   "routes": [
+    {
+     "route": "IV (Fibryga)",
+     "lines": [
+      "Dose (mg/kg) = (target minus measured level in mg/dL) divided by 1.8",
+      "Target 100 mg/dL for minor bleeding, 150 mg/dL for major bleeding",
+      "70 mg/kg if the baseline level is unknown"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Acquired fibrinogen deficiency with bleeding",
+   "routes": [
+    {
+     "route": "IV (Fibryga)",
+     "lines": [
+      "12 years and over: 50 mg/kg",
+      "Under 12 years: 70 mg/kg",
+      "Repeat by fibrinogen level or viscoelastic testing"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Congenital fibrinogen deficiency",
+   "routes": [
+    {
+     "route": "IV (Fibryga)",
+     "lines": [
+      "Under 12 years: dose (mg/kg) = (target minus measured in mg/dL) divided by 1.4",
+      "12 years and over: divide by 1.8, as for adults",
+      "Younger children clear it faster and may need more"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "No dose change; liver disease often lowers fibrinogen, so dose to measured levels"
+ ],
+ "pregnancy": [
+  "No human data; used in major obstetric haemorrhage when benefit is clear"
+ ],
+ "lactation": [
+  "No data; a plasma protein unlikely to harm a breastfed infant"
+ ],
+ "moa": "Supplies fibrinogen, which thrombin converts to fibrin to form a stable clot with platelets and factor XIII. It raises plasma fibrinogen predictably without the volume of plasma or cryoprecipitate.",
+ "adverse": {
+  "common": [
+   "Allergic: fever, chills, urticaria",
+   "Gastrointestinal: nausea, vomiting (congenital deficiency studies)",
+   "Haematological: thrombocytosis"
+  ],
+  "serious": [
+   "Arterial and venous thrombosis (MI, PE, DVT), more likely at higher targets",
+   "Anaphylaxis",
+   "Possible transmission of infectious agents (plasma-derived product)"
+  ]
+ },
+ "interactions": [
+  "Tranexamic acid and prothrombin complex concentrate: added thrombotic risk when combined; use by measured need",
+  "No known pharmacokinetic interactions"
+ ],
+ "contra": [
+  "Severe immediate hypersensitivity to the product or its components"
+ ],
+ "cautions": [
+  "History of thrombosis or high thrombotic risk",
+  "Products differ in licensed uses and dosing: check the product in hand",
+  "Treat the cause of bleeding and replace other components as needed"
+ ],
+ "boxed": [],
+ "admin": [
+  "Reconstitute with the supplied diluent; swirl gently, do not shake",
+  "Acquired deficiency: up to 20 mL/min; congenital: up to 5 mL/min",
+  "Use a separate line; do not mix with other drugs",
+  "In many Indian hospitals cryoprecipitate is the usual source of fibrinogen; check local availability"
+ ],
+ "monitor": [
+  "Clauss fibrinogen or FIBTEM before and after each dose",
+  "Signs of thrombosis",
+  "Allergic reactions during infusion"
+ ],
+ "refs": [
+  "r3a_fibryga",
+  "r3a_cbs_guide",
+  "pi"
+ ],
+ "check": [
+  "The obstetric threshold above 1.0 g/L comes from the Canadian Blood Services guide, not the label",
+  "Fibrinogen concentrate availability and cost in India vary; confirm the local product and its leaflet"
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "summary": "Bactericidal rifamycin, core to all first-line TB regimens including tuberculous meningitis. A strong enzyme inducer: check every co-prescribed drug, including antiseizure medicines, steroids, nimodipine and anticoagulants.",
+ "adult": [
+  {
+   "for": "Tuberculosis, including tuberculous meningitis",
+   "routes": [
+    {
+     "route": "Oral, daily",
+     "lines": [
+      "10 mg/kg (range 8 to 12) once daily; maximum 600 mg (WHO, NTEP)",
+      "Label: 450 mg if under 50 kg; 600 mg if 50 kg or more",
+      "India: given within HRZE and HRE FDCs by weight band",
+      "TBM regimens and durations: see isoniazid"
+     ]
+    },
+    {
+     "route": "High-dose rifampicin in TBM",
+     "lines": [
+      "Not recommended routinely: HARVEST (2025) found no survival benefit with 35 mg/kg and more liver injury"
+     ]
+    },
+    {
+     "route": "IV (where available)",
+     "lines": [
+      "Same dose as oral, as an infusion over 2 to 3 hours, for patients who cannot take oral drugs"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Meningococcal prophylaxis in contacts",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "600 mg every 12 hours for 2 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Serious staphylococcal infection",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "600 to 1200 mg a day in 2 to 4 doses, always with another active antibiotic"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Tuberculosis, including the 12-month TBM regimen",
+   "routes": [
+    {
+     "route": "Oral, daily",
+     "lines": [
+      "15 mg/kg (range 10 to 20) once daily; maximum 600 mg (WHO, NTEP)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Tuberculous meningitis, short intensive regimen (WHO 2022)",
+   "routes": [
+    {
+     "route": "Oral, daily for 6 months",
+     "lines": [
+      "About 20 mg/kg (22.5 to 30 mg/kg when using HR 50/75 mg tablets); maximum 600 mg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Meningococcal prophylaxis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Under 1 month: 5 mg/kg every 12 hours for 2 days",
+      "1 month and over: 10 mg/kg (maximum 600 mg) every 12 hours for 2 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Contraindicated in jaundice",
+  "In other liver impairment do not exceed 8 mg/kg a day and check liver tests often"
+ ],
+ "pregnancy": [
+  "Use as part of standard TB treatment",
+  "If given in the last weeks, give vitamin K to mother and newborn to prevent bleeding"
+ ],
+ "lactation": [
+  "Small amounts enter milk; compatible with breastfeeding"
+ ],
+ "moa": "Blocks the beta subunit of bacterial DNA-dependent RNA polymerase, stopping transcription. It kills both active and semi-dormant bacilli. It strongly induces CYP3A4, other CYP enzymes, UGT and P-glycoprotein.",
+ "adverse": {
+  "common": [
+   "Orange-red urine, sweat, tears and sputum; stains soft contact lenses",
+   "Gut: nausea, anorexia, abdominal pain",
+   "Skin: flushing, itch, rash",
+   "Liver: transient rise in bilirubin or enzymes"
+  ],
+  "serious": [
+   "Hepatitis, including fatal cases",
+   "Thrombocytopenia and purpura, mainly with intermittent dosing",
+   "Flu-like syndrome, haemolysis, kidney injury or anaphylaxis with intermittent dosing",
+   "Severe skin reactions (DRESS, Stevens-Johnson syndrome, TEN)",
+   "Thrombotic microangiopathy; vitamin K-dependent bleeding"
+  ]
+ },
+ "interactions": [
+  "Phenytoin, carbamazepine, lamotrigine, valproate: levels fall",
+  "Dexamethasone and prednisolone: levels fall; consider higher steroid doses in TBM",
+  "Nimodipine: levels fall sharply; avoid together",
+  "Warfarin and direct oral anticoagulants: effect lost; avoid DOACs",
+  "Hormonal contraceptives: failure; use non-hormonal methods",
+  "Ciclosporin, tacrolimus, azoles, methadone: levels fall",
+  "Many antiretrovirals: reduced or contraindicated",
+  "Isoniazid and pyrazinamide: more liver injury"
+ ],
+ "contra": [
+  "Jaundice",
+  "Hypersensitivity to rifamycins",
+  "Saquinavir with ritonavir, and several antivirals listed in the SmPC"
+ ],
+ "cautions": [
+  "Liver disease, alcohol misuse, older age",
+  "Paradoxical worsening of TBM (new tuberculomas, hydrocephalus) early on is not drug failure",
+  "Enzyme induction lasts about 2 weeks after stopping"
+ ],
+ "boxed": [],
+ "admin": [
+  "Empty stomach, at least 30 minutes before or 2 hours after food",
+  "Give antacids at least 1 hour after the dose",
+  "Warn about orange body fluids"
+ ],
+ "monitor": [
+  "Liver tests at baseline and with symptoms",
+  "Full blood count",
+  "Review all medicines for interactions at every new prescription",
+  "Antiseizure medicine levels"
+ ],
+ "refs": [
+  "r3n_rifadin",
+  "r3n_ats_tb2016",
+  "r3n_who_tb4",
+  "d07_who_tb5",
+  "d07_ntep_stw",
+  "d07_ntep_paed",
+  "d07_harvest",
+  "ismp_lasa",
+  "pi"
+ ],
+ "check": [
+  "IV rifampicin is not widely stocked in India; confirm local availability",
+  "The nimodipine and DOAC interactions are from those drugs' labels, not the rifampicin label cited",
+  "Steroid dose increase with rifampicin is general teaching; no fixed adjustment is given"
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "summary": "Intermediate-acting aminosteroid neuromuscular blocker with almost no histamine release or cardiovascular effect. It is supplied as a powder, and its active metabolite can accumulate during long ICU infusions.",
+ "adult": [
+  {
+   "for": "Intubation",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "0.08 to 0.1 mg/kg; intubating conditions in about 2.5 to 3 minutes",
+      "After suxamethonium: 0.04 to 0.06 mg/kg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "0.01 to 0.015 mg/kg, usually every 12 to 15 minutes under balanced anaesthesia"
+     ]
+    },
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Start 1 microgram/kg/minute; usual range 0.8 to 1.2 micrograms/kg/minute, guided by train-of-four"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Intubation and maintenance",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "10 to 16 years: adult mg/kg doses",
+      "1 to 10 years: may need a slightly higher first dose and more frequent top-ups",
+      "7 weeks to 1 year: more sensitive, with about 1.5 times longer recovery; use lower doses",
+      "No infusion dosing in children; not established under 7 weeks"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Well tolerated in patients prepared by dialysis",
+  "Anephric patients in emergencies: consider a lower first dose",
+  "The active metabolite accumulates with long ICU infusions in kidney failure"
+ ],
+ "hepatic": [
+  "Cirrhosis or cholestasis prolongs recovery, which may double; no specific dose guidance"
+ ],
+ "pregnancy": [
+  "Use only if clearly needed",
+  "At caesarean after suxamethonium, 0.04 to 0.08 mg/kg was used with good Apgar scores",
+  "Magnesium for eclampsia enhances the block"
+ ],
+ "lactation": [
+  "Unknown whether it enters milk; use with caution"
+ ],
+ "moa": "Competitive nicotinic antagonist at the motor end plate, with intermediate duration and minimal histamine release. Its 3-desacetyl metabolite is about half as potent and is renally excreted.",
+ "adverse": {
+  "common": [
+   "Usually haemodynamically neutral",
+   "Residual weakness after surgery if not fully reversed"
+  ],
+  "serious": [
+   "Long ICU use: prolonged paralysis, muscle weakness and atrophy",
+   "Immune: anaphylaxis",
+   "Residual paralysis and respiratory compromise",
+   "Awareness if sedation is inadequate"
+  ]
+ },
+ "interactions": [
+  "Aminoglycosides, tetracyclines, polymyxins and colistin: prolonged block",
+  "Magnesium salts: enhanced block",
+  "Volatile anaesthetics: enhanced block",
+  "Chronic phenytoin or carbamazepine: likely shorter block; monitor with a nerve stimulator",
+  "Do not mix with alkaline solutions such as thiopental"
+ ],
+ "contra": [
+  "Hypersensitivity to vecuronium or bromide",
+  "No means to ventilate and secure the airway"
+ ],
+ "cautions": [
+  "Myasthenia gravis and Lambert-Eaton syndrome: profound effect from small doses",
+  "Liver disease",
+  "Severe obesity: airway and ventilation difficulty",
+  "Stop before clinical brain death testing (SCCM)"
+ ],
+ "boxed": [],
+ "admin": [
+  "Reconstitute the powder to 1 mg/mL with sterile water; use within 24 hours (refrigerated)",
+  "Vials reconstituted with bacteriostatic water contain benzyl alcohol and are not for newborns",
+  "Do not give in the same line as alkaline drugs",
+  "Store segregated with a paralysing agent warning label"
+ ],
+ "monitor": [
+  "Train-of-four",
+  "Depth of sedation",
+  "Kidney and liver function with long infusions"
+ ],
+ "refs": [
+  "nmb_vec",
+  "nmb_roc",
+  "nmb_cis",
+  "nmb_sccm",
+  "nmb_ismp_tmsbp",
+  "ismp_high"
+ ]
+}

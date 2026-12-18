@@ -1,0 +1,97 @@
+{
+ "summary": "Long-acting somatostatin analogue given by deep SC injection every 4 weeks for acromegaly, gastroenteropancreatic neuroendocrine tumours and carcinoid syndrome. Its effects and cautions mirror octreotide.",
+ "adult": [
+  {
+   "for": "Acromegaly",
+   "routes": [
+    {
+     "route": "Deep SC (depot)",
+     "lines": [
+      "90 mg every 4 weeks for 3 months",
+      "Then 60, 90 or 120 mg every 4 weeks by GH and IGF-1",
+      "Well controlled on 60 or 90 mg: 120 mg every 6 or 8 weeks may be used",
+      "Moderate or severe kidney or liver impairment: start 60 mg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "GEP neuroendocrine tumour or carcinoid syndrome",
+   "routes": [
+    {
+     "route": "Deep SC (depot)",
+     "lines": [
+      "120 mg every 4 weeks",
+      "Do not add a second dose for carcinoid syndrome if already treated for the tumour"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children are not established.",
+ "renal": [
+  "Acromegaly: CrCl below 60 mL/min, start at 60 mg every 4 weeks",
+  "Tumour indications: no change"
+ ],
+ "hepatic": [
+  "Acromegaly: Child-Pugh B or C, start at 60 mg every 4 weeks"
+ ],
+ "pregnancy": [
+  "Limited data; use only if clearly needed"
+ ],
+ "lactation": [
+  "Unknown; avoid breastfeeding"
+ ],
+ "moa": "Binds somatostatin receptors SSTR2 and SSTR5, suppressing GH, IGF-1 and gut hormone release, and slowing growth of neuroendocrine tumours.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: diarrhoea, abdominal pain, nausea, flatulence",
+   "Injection-site pain and nodules",
+   "Metabolic: hyper- or hypoglycaemia",
+   "Headache"
+  ],
+  "serious": [
+   "Gallstones and biliary complications",
+   "Bradycardia",
+   "Hypothyroidism",
+   "Pancreatitis"
+  ]
+ },
+ "interactions": [
+  "Ciclosporin: lower levels",
+  "Insulin and oral hypoglycaemics: adjust doses",
+  "Beta blockers and other bradycardic drugs: added bradycardia",
+  "Bromocriptine: levels rise"
+ ],
+ "contra": [
+  "Hypersensitivity to lanreotide or excipients"
+ ],
+ "cautions": [
+  "Gallbladder disease",
+  "Diabetes",
+  "Bradycardia or heart disease"
+ ],
+ "boxed": [],
+ "admin": [
+  "Deep SC into the upper outer buttock, alternating sides",
+  "Let the prefilled syringe reach room temperature for 30 minutes",
+  "Do not reconstitute or dilute",
+  "Availability in India is limited; check the local supplier"
+ ],
+ "monitor": [
+  "GH and IGF-1 after 3 months and after dose changes",
+  "Glucose and thyroid function",
+  "Heart rate",
+  "Gallbladder ultrasound if symptoms"
+ ],
+ "refs": [
+  "ne_somatuline_pi",
+  "ne_lanreotide_cipla_pi",
+  "ne_katznelson2014",
+  "pi"
+ ],
+ "check": [
+  "Indian availability of lanreotide should be confirmed locally"
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "summary": "Oral opioid with added noradrenaline reuptake inhibition, used for moderate to severe acute pain and, as a prolonged-release form, for chronic and neuropathic pain. Less nausea and constipation than equianalgesic oxycodone.",
+ "adult": [
+  {
+   "for": "Moderate to severe acute pain",
+   "routes": [
+    {
+     "route": "Oral immediate release",
+     "lines": [
+      "50 to 100 mg every 4 to 6 hours as needed",
+      "On day 1 a second dose may follow 1 hour after the first",
+      "Maximum 700 mg on day 1, then 600 mg daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Chronic pain including diabetic neuropathic pain",
+   "routes": [
+    {
+     "route": "Oral prolonged release",
+     "lines": [
+      "Start 50 mg twice daily, titrate in steps of 50 mg twice daily every 3 days",
+      "Maximum 500 mg daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not recommended in children in the cited label; specialist only.",
+ "renal": [
+  "Mild or moderate impairment: no change",
+  "Severe impairment: not recommended"
+ ],
+ "hepatic": [
+  "Moderate impairment: start 50 mg no more than every 8 hours, maximum 3 doses daily",
+  "Severe impairment: not recommended"
+ ],
+ "pregnancy": [
+  "Prolonged use causes neonatal opioid withdrawal; avoid unless clearly needed"
+ ],
+ "lactation": [
+  "Not recommended during breastfeeding"
+ ],
+ "moa": "Single molecule that is a mu-opioid agonist and a noradrenaline reuptake inhibitor, adding descending spinal inhibition. No active metabolites; mainly glucuronidated.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea, vomiting, constipation",
+   "Neurological: dizziness, somnolence, headache",
+   "Itch, dry mouth"
+  ],
+  "serious": [
+   "Respiratory depression",
+   "Seizures in predisposed patients",
+   "Serotonin syndrome with serotonergic drugs",
+   "Dependence, misuse and withdrawal"
+  ]
+ },
+ "interactions": [
+  "MAOIs: contraindicated",
+  "SSRIs, SNRIs, tricyclics, triptans: serotonin syndrome",
+  "Benzodiazepines, gabapentinoids, alcohol: respiratory depression and death",
+  "Alcohol with prolonged-release tablets: risk of faster release"
+ ],
+ "contra": [
+  "Significant respiratory depression",
+  "Acute or severe asthma in an unmonitored setting",
+  "Paralytic ileus or GI obstruction",
+  "MAOI use now or within 14 days",
+  "Hypersensitivity to tapentadol"
+ ],
+ "cautions": [
+  "Seizure disorders, head injury or raised ICP",
+  "Older adults",
+  "Misuse potential"
+ ],
+ "boxed": [
+  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
+  "US class warning: accidental ingestion, neonatal withdrawal and risk with benzodiazepines"
+ ],
+ "admin": [
+  "Take with or without food",
+  "Swallow prolonged-release tablets whole",
+  "Taper gradually after regular use"
+ ],
+ "monitor": [
+  "Pain score, sedation and breathing",
+  "Bowel function",
+  "Signs of misuse"
+ ],
+ "refs": [
+  "op_tapentadol"
+ ],
+ "check": [
+  "Prolonged-release dosing and 500 mg ceiling: confirm in a current Nucynta ER or Palexia SR label",
+  "Paediatric approval status in the US was not confirmed"
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "summary": "Oral synthetic mineralocorticoid. It replaces aldosterone in adrenal failure and salt-losing CAH, and is used off-label for cerebral salt wasting and natriuresis after aneurysmal SAH, and for neurogenic orthostatic hypotension.",
+ "adult": [
+  {
+   "for": "Primary adrenal insufficiency",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "50 to 100 micrograms once daily with hydrocortisone, without salt restriction",
+      "Label range 0.1 mg three times a week to 0.2 mg daily; reduce to 0.05 mg daily if hypertension develops"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Natriuresis, hyponatraemia or cerebral salt wasting after aneurysmal SAH (off-label)",
+   "routes": [
+    {
+     "route": "Oral or nasogastric",
+     "lines": [
+      "Reasonable to use (AHA/ASA 2023); the guideline gives no dose",
+      "Units commonly use 0.1 to 0.2 mg once or twice daily; follow the unit protocol"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Neurogenic orthostatic hypotension (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "0.1 to 0.2 mg once daily; little extra benefit above 0.3 mg/day",
+      "Watch closely for supine hypertension"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Salt-losing CAH or primary adrenal insufficiency",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "0.05 to 0.2 mg once daily, adjusted by blood pressure, electrolytes and renin",
+      "Infants usually also need sodium chloride supplements, 1 to 2 g/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No set dose change; fluid retention and hypertension are more likely, so monitor closely"
+ ],
+ "hepatic": [
+  "No set dose change; watch for fluid retention in cirrhosis"
+ ],
+ "pregnancy": [
+  "Continue replacement in adrenal insufficiency; dose may need adjusting by blood pressure and potassium",
+  "Limited data for off-label uses"
+ ],
+ "lactation": [
+  "Replacement doses are compatible"
+ ],
+ "moa": "Strong agonist at renal mineralocorticoid receptors in the distal tubule. It increases sodium reabsorption and potassium excretion, expanding plasma volume. Glucocorticoid activity is trivial at usual doses.",
+ "adverse": {
+  "common": [
+   "Electrolytes: hypokalaemia",
+   "Cardiovascular: hypertension, including supine hypertension",
+   "Fluid: oedema and weight gain",
+   "Headache"
+  ],
+  "serious": [
+   "Cardiac: heart failure in susceptible patients",
+   "Arrhythmia from severe hypokalaemia",
+   "Pulmonary oedema with high doses in SAH"
+  ]
+ },
+ "interactions": [
+  "Diuretics, amphotericin and other potassium-wasting drugs: more hypokalaemia",
+  "Digoxin: toxicity if potassium falls",
+  "Enzyme inducers (phenytoin, rifampicin, carbamazepine) raise dose needs",
+  "Antihypertensives: opposing effect"
+ ],
+ "contra": [
+  "Systemic fungal infection",
+  "Known hypersensitivity"
+ ],
+ "cautions": [
+  "Heart failure and hypertension",
+  "Hypokalaemia: correct first",
+  "Separate cerebral salt wasting from SIADH by volume status before treating"
+ ],
+ "boxed": [],
+ "admin": [
+  "Oral once daily, in the morning",
+  "Can be crushed and given by nasogastric tube in the ICU",
+  "Supplement potassium as needed"
+ ],
+ "monitor": [
+  "Blood pressure lying and standing",
+  "Sodium and potassium",
+  "Weight and oedema",
+  "Plasma renin in adrenal insufficiency (aim for the upper normal range)"
+ ],
+ "refs": [
+  "sa_florinef_pi",
+  "bornstein",
+  "d01_cah2018",
+  "aha_sah",
+  "sa_gibbons_noh"
+ ],
+ "check": [
+  "SAH dose of 0.1 to 0.2 mg once or twice daily is unit practice; the AHA/ASA guideline gives no dose"
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "summary": "Non-ergot dopamine agonist for Parkinson's disease, alone or with levodopa, and for restless legs syndrome at much lower doses. Excreted unchanged by the kidney.",
+ "adult": [
+  {
+   "for": "Parkinson's disease",
+   "routes": [
+    {
+     "route": "Immediate-release tablet (doses as base)",
+     "lines": [
+      "Start 0.088 mg three times daily",
+      "Week 2: 0.18 mg three times daily; week 3: 0.35 mg three times daily",
+      "Then raise by 0.54 mg/day weekly; maximum 3.3 mg/day"
+     ]
+    },
+    {
+     "route": "Prolonged-release tablet (doses as base)",
+     "lines": [
+      "0.26 mg once daily, doubled every 5 to 7 days as needed",
+      "Maximum 3.15 mg once daily",
+      "Switch from immediate release overnight at the same total daily dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Restless legs syndrome",
+   "routes": [
+    {
+     "route": "Immediate-release tablet (doses as base)",
+     "lines": [
+      "0.088 mg once daily 2 to 3 hours before bed",
+      "Raise every 4 to 7 days if needed; maximum 0.54 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Not recommended under 18 years.",
+ "renal": [
+  "Parkinson's, CrCl 20 to 50 mL/min: 0.088 mg twice daily to start, maximum 1.57 mg/day",
+  "CrCl under 20 mL/min: once daily, maximum 1.1 mg/day",
+  "Reduce further if kidney function falls during treatment"
+ ],
+ "hepatic": [
+  "No dose change expected; little hepatic metabolism"
+ ],
+ "pregnancy": [
+  "Not unless clearly needed; no adequate human data"
+ ],
+ "lactation": [
+  "Suppresses prolactin and may stop lactation; avoid"
+ ],
+ "moa": "Full agonist at D2-family dopamine receptors with highest affinity for D3, stimulating striatal receptors directly without needing conversion by degenerating neurones.",
+ "adverse": {
+  "common": [
+   "Gut: nausea, constipation",
+   "Sleep: somnolence, insomnia",
+   "Cardiovascular: postural hypotension, peripheral oedema",
+   "Motor: dyskinesia with levodopa"
+  ],
+  "serious": [
+   "Sudden onset of sleep",
+   "Impulse control disorders: gambling, shopping, eating, hypersexuality",
+   "Hallucinations and psychosis",
+   "Augmentation in restless legs syndrome",
+   "Dopamine agonist withdrawal syndrome and neuroleptic malignant-like syndrome on abrupt stopping"
+  ]
+ },
+ "interactions": [
+  "Antipsychotics and metoclopramide: oppose effect",
+  "Cimetidine, amantadine and other drugs secreted by renal tubules: higher pramipexole levels",
+  "Levodopa: reduce levodopa when adding pramipexole",
+  "Sedatives and alcohol: additive sleepiness"
+ ],
+ "contra": [
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Psychosis or history of impulse control problems",
+  "Severe cardiovascular disease: postural hypotension",
+  "Driving or hazardous work"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give with or without food; food may reduce nausea",
+  "Swallow prolonged-release tablets whole",
+  "State on each prescription whether the dose is base or salt: 0.088 mg base equals 0.125 mg salt",
+  "Taper when stopping: by 0.54 mg/day to 0.54 mg/day, then by 0.264 mg/day"
+ ],
+ "monitor": [
+  "Sleepiness and driving",
+  "Impulse control, asking patient and carers at each review",
+  "Lying and standing blood pressure",
+  "Kidney function"
+ ],
+ "refs": [
+  "r3n_mirapexin",
+  "nm_nice_ng71"
+ ],
+ "check": []
+}

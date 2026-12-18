@@ -1,0 +1,140 @@
+{
+ "summary": "Potent, short-acting synthetic opioid for anaesthesia, procedural analgesia and ICU analgosedation. No active metabolites, so it suits kidney failure. Doses are in micrograms.",
+ "adult": [
+  {
+   "for": "Analgesia with spontaneous breathing",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 to 200 micrograms initially, supplements of 50 micrograms",
+      "Doses above 200 micrograms only where ventilation can be supported"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Adjunct to general anaesthesia",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Minor procedures: about 2 micrograms/kg",
+      "Major surgery: 2 to 20 micrograms/kg total",
+      "Ventilated patients (UK): 300 to 3500 micrograms, supplements 100 to 200 micrograms"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "ICU analgosedation",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.7 to 10 micrograms/kg/h (PADIS), titrated to pain and sedation scores",
+      "Bolus 0.35 to 0.5 micrograms/kg as needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Premedication or with regional anaesthesia",
+   "routes": [
+    {
+     "route": "IM or slow IV",
+     "lines": [
+      "50 to 100 micrograms, 30 to 60 minutes before surgery (IM)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Anaesthesia and analgesia (2 to 11 years)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Spontaneous breathing: 1 to 3 micrograms/kg, supplements 1 microgram/kg (UK)",
+      "Ventilated: 1 to 3 micrograms/kg, supplements 1 to 1.25 micrograms/kg",
+      "US label: 2 to 3 micrograms/kg for induction and maintenance"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Neonatal and infant dosing is specialist; fentanyl with propofol can cause severe bradycardia in children.",
+ "renal": [
+  "No active metabolites; preferred opioid in kidney failure",
+  "Reduce and titrate doses; monitor for accumulation with infusions"
+ ],
+ "hepatic": [
+  "Clearance falls in severe liver disease; titrate carefully"
+ ],
+ "pregnancy": [
+  "Crosses the placenta; can cause neonatal respiratory depression if given near delivery",
+  "Prolonged use: neonatal opioid withdrawal syndrome"
+ ],
+ "lactation": [
+  "Passes into milk in small amounts; anaesthetic doses are compatible",
+  "Watch the infant after repeated doses"
+ ],
+ "moa": "Highly lipid-soluble phenylpiperidine mu-opioid agonist, about 100 times as potent as morphine. Fast onset; short effect after single doses by redistribution, but accumulates with prolonged infusion.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: nausea, vomiting, constipation",
+   "Neurological: sedation, dizziness",
+   "Cardiovascular: bradycardia, mild hypotension"
+  ],
+  "serious": [
+   "Respiratory depression and apnoea, sometimes delayed",
+   "Chest wall rigidity with rapid or large IV doses, impairing ventilation",
+   "Serotonin syndrome with serotonergic drugs",
+   "Tolerance and withdrawal after prolonged infusion"
+  ]
+ },
+ "interactions": [
+  "CYP3A4 inhibitors (clarithromycin, azoles, ritonavir, diltiazem): higher levels and fatal respiratory depression",
+  "CYP3A4 inducers (rifampicin, carbamazepine, phenytoin): loss of effect; stopping them raises levels",
+  "Benzodiazepines, propofol and other CNS depressants: profound sedation and hypotension",
+  "Serotonergic drugs (SSRIs, SNRIs, linezolid): serotonin syndrome",
+  "MAOIs: avoid"
+ ],
+ "contra": [
+  "Hypersensitivity to fentanyl",
+  "Respiratory-depressant doses where ventilation cannot be supported"
+ ],
+ "cautions": [
+  "Brain injury without ventilation: hypercapnia raises ICP",
+  "Bradyarrhythmias",
+  "Obesity: dose on ideal body weight",
+  "Older adults: lower doses"
+ ],
+ "boxed": [
+  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
+  "US class warning: risk with benzodiazepines or other CNS depressants",
+  "US class warning: CYP3A4 inhibitors can cause fatal overdose"
+ ],
+ "admin": [
+  "50 micrograms/mL; inject IV over 1 to 2 minutes to reduce rigidity",
+  "Infusions commonly 10 or 50 micrograms/mL",
+  "Rigidity: give a neuromuscular blocker and ventilate",
+  "Keep naloxone at the bedside"
+ ],
+ "monitor": [
+  "Respiratory rate, end-tidal CO2 and oxygen saturation",
+  "Heart rate and blood pressure",
+  "Pain and sedation scores",
+  "Withdrawal signs when weaning infusions"
+ ],
+ "refs": [
+  "op_fentanyl_us",
+  "op_fentanyl_uk",
+  "op_padis"
+ ],
+ "check": [
+  "PADIS bolus of 0.35 to 0.5 micrograms/kg: confirm in the 2018 guideline table"
+ ]
+}

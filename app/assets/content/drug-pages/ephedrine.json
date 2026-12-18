@@ -1,0 +1,80 @@
+{
+ "summary": "Mixed direct and indirect sympathomimetic given as IV boluses to treat hypotension during anaesthesia. It raises heart rate as well as blood pressure, so it suits hypotension with a slow pulse.",
+ "adult": [
+  {
+   "for": "Hypotension during general or neuraxial anaesthesia",
+   "routes": [
+    {
+     "route": "IV bolus (5 mg/mL)",
+     "lines": [
+      "5 to 10 mg by slow injection",
+      "Repeat as needed to a total of 50 mg",
+      "Switch to another pressor if the response fades"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and efficacy in children are not established in the US labels; paediatric dosing is specialist practice.",
+ "renal": [
+  "No set adjustment",
+  "Elimination slows in kidney impairment; watch for a longer effect after the first bolus"
+ ],
+ "hepatic": [
+  "No dosing advice in the label"
+ ],
+ "pregnancy": [
+  "Widely used for spinal hypotension at caesarean section",
+  "Crosses the placenta; neonatal acidosis has been reported, so check cord gases if large doses were needed"
+ ],
+ "lactation": [
+  "Found in breast milk in a single report; a few anaesthetic doses are unlikely to harm the infant"
+ ],
+ "moa": "Stimulates alpha and beta receptors directly and releases noradrenaline from nerve endings. Blood pressure rises through higher cardiac output and vascular tone. Repeated doses deplete noradrenaline stores, causing tachyphylaxis.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: tachycardia, palpitations, reactive hypertension",
+   "Gastrointestinal: nausea and vomiting",
+   "Dizziness and restlessness"
+  ],
+  "serious": [
+   "Ventricular ectopy and arrhythmias",
+   "Severe postpartum hypertension or stroke with ergot oxytocics",
+   "Tachyphylaxis leaving hypotension untreated"
+  ]
+ },
+ "interactions": [
+  "Oxytocin, ergometrine, MAO inhibitors, clonidine, propofol, atropine: stronger pressor effect",
+  "Alpha and beta blockers, reserpine: weaker effect",
+  "Digoxin: more arrhythmias",
+  "Theophylline: more nausea and nervousness",
+  "Rocuronium: faster onset of block when given at induction"
+ ],
+ "contra": [
+  "None listed in the US labels",
+  "Avoid where tachycardia would be harmful, such as severe coronary disease (general teaching)"
+ ],
+ "cautions": [
+  "Two strengths exist; 50 mg/mL must be diluted to 5 mg/mL",
+  "Confusion with epinephrine (adrenaline) has caused errors",
+  "Prophylactic use causes more hypertension than treating as needed"
+ ],
+ "boxed": [],
+ "admin": [
+  "Use 5 mg/mL ready-to-use syringes undiluted",
+  "Dilute 50 mg/mL vials: 1 mL plus 9 mL saline or 5% glucose gives 5 mg/mL",
+  "Give by slow IV injection"
+ ],
+ "monitor": [
+  "Blood pressure and heart rate after every bolus",
+  "ECG in patients with heart disease"
+ ],
+ "refs": [
+  "va_ephedrine",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Indian vials are often 30 mg/mL or 50 mg/mL; confirm strength and dilution locally"
+ ]
+}

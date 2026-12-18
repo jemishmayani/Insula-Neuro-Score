@@ -1,0 +1,116 @@
+{
+ "summary": "Oral full mu-opioid agonist available as immediate-release and prolonged-release tablets, about 1.5 to 2 times as potent as oral morphine. Used for severe acute and cancer pain.",
+ "adult": [
+  {
+   "for": "Severe pain, immediate release",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Opioid-naive: 5 mg every 4 to 6 hours",
+      "Titrate carefully, as often as daily if needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Persistent severe pain, prolonged release",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Opioid-naive: 10 mg every 12 hours (5 mg in some)",
+      "Increase in 25 to 50% steps; not for as-needed use",
+      "Swallow whole; never crush or chew"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Switching from morphine",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Oral oxycodone 10 mg is about equal to oral morphine 20 mg; a guide only"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "UK products are not recommended under 12 years; US prolonged-release use from 11 years is only in opioid-tolerant patients under specialists.",
+ "renal": [
+  "Reduce the starting dose by 50% and titrate (UK)",
+  "Metabolites accumulate; monitor sedation"
+ ],
+ "hepatic": [
+  "Mild impairment: start at 50% of the usual dose",
+  "UK SmPC contraindicates moderate to severe impairment"
+ ],
+ "pregnancy": [
+  "Avoid where possible; prolonged use causes neonatal withdrawal",
+  "Use near delivery can depress neonatal breathing"
+ ],
+ "lactation": [
+  "Passes into milk; UK advises against breastfeeding",
+  "If used, give the lowest dose briefly and watch the infant for sedation"
+ ],
+ "moa": "Full mu-opioid agonist with some kappa activity, metabolised by CYP3A4 to noroxycodone and by CYP2D6 to oxymorphone. High oral bioavailability (60 to 87%).",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: constipation, nausea, vomiting",
+   "Neurological: sedation, dizziness, confusion in older people",
+   "Itch, sweating"
+  ],
+  "serious": [
+   "Respiratory depression",
+   "Fatal overdose if prolonged-release tablets are crushed or chewed",
+   "Dependence, addiction and misuse",
+   "Hypotension"
+  ]
+ },
+ "interactions": [
+  "CYP3A4 inhibitors (clarithromycin, azoles, ritonavir): higher levels and fatal respiratory depression",
+  "CYP3A4 inducers (rifampicin, carbamazepine, phenytoin): loss of analgesia; stopping them raises levels",
+  "Benzodiazepines, gabapentinoids, alcohol: profound sedation and death",
+  "Serotonergic drugs: serotonin syndrome reported",
+  "MAOIs: avoid"
+ ],
+ "contra": [
+  "Severe respiratory depression or hypercapnia",
+  "Paralytic ileus, acute abdomen, delayed gastric emptying",
+  "Severe COPD, cor pulmonale, severe asthma",
+  "Moderate to severe hepatic impairment (UK)",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Head injury or raised ICP",
+  "Older and frail patients",
+  "History of substance misuse"
+ ],
+ "boxed": [
+  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
+  "US class warning: accidental ingestion, neonatal withdrawal, CYP3A4 interactions and benzodiazepines",
+  "Swallow prolonged-release tablets whole: crushing can release a fatal dose"
+ ],
+ "admin": [
+  "Prescribe by brand and release form",
+  "Give a laxative regularly",
+  "Taper gradually after regular use"
+ ],
+ "monitor": [
+  "Pain, sedation and respiratory rate",
+  "Bowel function",
+  "Signs of misuse or diversion"
+ ],
+ "refs": [
+  "pn_oxynorm_uk",
+  "pn_oxycontin_uk",
+  "pn_oxycontin_us",
+  "pn_cdc2022"
+ ],
+ "check": [
+  "Breastfeeding advice in the UK SmPC: confirm wording"
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "summary": "Phosphodiesterase-3 inhibitor that raises cardiac output and dilates vessels (an inodilator). Used short term for low output heart failure and after cardiac surgery; it often lowers blood pressure.",
+ "adult": [
+  {
+   "for": "Acute decompensated heart failure or low cardiac output",
+   "routes": [
+    {
+     "route": "IV loading dose",
+     "lines": [
+      "50 micrograms/kg over 10 minutes",
+      "Many omit or halve the load when blood pressure is low"
+     ]
+    },
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.375 to 0.75 micrograms/kg/min; standard 0.5 micrograms/kg/min",
+      "Maximum 1.13 mg/kg per day",
+      "Titrate to response; slow or stop if blood pressure falls too far"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Low output in the neuro ICU (for example stunned myocardium after SAH)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Same doses as above, without a load if blood pressure or CPP is borderline",
+      "Have a vasopressor running or ready to protect perfusion pressure"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Low cardiac output, including after congenital heart surgery (UK licence)",
+   "routes": [
+    {
+     "route": "IV loading dose",
+     "lines": [
+      "50 to 75 micrograms/kg over 30 to 60 minutes"
+     ]
+    },
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.25 to 0.75 micrograms/kg/min for up to 35 hours",
+      "Not recommended in children with kidney impairment (no data)",
+      "Preterm infants clear it slowly; use lower doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not licensed for children in the US.",
+ "renal": [
+  "Load unchanged; cut the infusion by creatinine clearance",
+  "CrCl 50: 0.43; 40: 0.38; 30: 0.33; 20: 0.28; 10: 0.23; 5: 0.20 micrograms/kg/min",
+  "Effects last many hours after stopping in kidney failure"
+ ],
+ "hepatic": [
+  "No adjustment given in the labels; mostly cleared unchanged by the kidney"
+ ],
+ "pregnancy": [
+  "Animal data show no malformations; human data lacking",
+  "Use only if the benefit clearly outweighs the risk"
+ ],
+ "lactation": [
+  "Unknown whether it enters breast milk; weigh the need for treatment against breastfeeding"
+ ],
+ "moa": "Blocks phosphodiesterase type III in heart and vascular muscle, so cAMP rises. In the heart this increases contractility and relaxation; in vessels it causes dilatation. It works without beta receptors.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: ventricular ectopy and non-sustained VT (about 12% overall), hypotension",
+   "Supraventricular arrhythmias",
+   "Headache",
+   "Hypokalaemia"
+  ],
+  "serious": [
+   "Sustained VT, VF and rarely torsades de pointes",
+   "Profound hypotension lowering cerebral perfusion pressure",
+   "Thrombocytopenia, more often in children and with longer infusions",
+   "Bronchospasm and anaphylaxis (rare)"
+  ]
+ },
+ "interactions": [
+  "Furosemide: precipitates when injected into a milrinone line",
+  "Other vasodilators and sedatives: additive hypotension",
+  "Catecholamines: additive inotropy and arrhythmia risk"
+ ],
+ "contra": [
+  "Hypersensitivity to milrinone",
+  "Severe hypovolaemia (UK)",
+  "Severe obstructive aortic or pulmonary valve disease instead of surgery"
+ ],
+ "cautions": [
+  "Atrial flutter or fibrillation: ventricular rate may rise",
+  "Raised ICP: falls in blood pressure can drop CPP",
+  "Long-term oral use increased death in heart failure; keep infusions short"
+ ],
+ "boxed": [],
+ "admin": [
+  "Dilute in 0.45% or 0.9% saline or 5% glucose, commonly to 200 micrograms/mL",
+  "Give the infusion by pump; correct potassium first",
+  "Do not give furosemide through the same line"
+ ],
+ "monitor": [
+  "Continuous ECG",
+  "Blood pressure, ideally arterial line",
+  "Potassium, magnesium and kidney function",
+  "Platelets during longer infusions"
+ ],
+ "refs": [
+  "va_milrinone",
+  "d04_primacor_uk",
+  "ismp_high"
+ ],
+ "check": [
+  "Use for cerebral vasospasm after SAH is off-label and has no agreed dose",
+  "Omitting the load in low blood pressure is common practice, not a label instruction"
+ ]
+}

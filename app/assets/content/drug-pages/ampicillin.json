@@ -1,0 +1,140 @@
+{
+ "summary": "Aminopenicillin added to empirical meningitis treatment to cover Listeria in neonates, adults over 50 and the immunocompromised. Also first line for Listeria and enterococcal infection.",
+ "adult": [
+  {
+   "for": "Bacterial meningitis including Listeria (CNS dose)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g IV every 4 hours (12 g a day)",
+      "Label weight-based: 150 to 200 mg/kg a day divided every 3 to 4 hours",
+      "Listeria: at least 21 days; consider adding gentamicin"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Surgical prophylaxis (selected procedures)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g IV before incision; redose every 2 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Other infection (respiratory, urinary, soft tissue)",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "40 kg or more: 250 to 500 mg every 6 hours; higher for severe infection"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Meningitis and sepsis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Neonates 0 to 7 days: 150 mg/kg a day every 8 hours",
+      "Neonates 8 to 28 days: 200 mg/kg a day every 6 to 8 hours",
+      "Infants and children: 300 to 400 mg/kg a day every 6 hours; maximum 12 g a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Surgical prophylaxis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 mg/kg (maximum 2 g)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Other infection (under 40 kg)",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "25 to 50 mg/kg a day in divided doses every 6 to 8 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "The US label gives no kidney table; reduce in severe impairment with pharmacy advice",
+  "Removed by haemodialysis: give after the session"
+ ],
+ "hepatic": [
+  "No dose change needed"
+ ],
+ "pregnancy": [
+  "Widely used; no fetal harm shown; first choice for Listeria in pregnancy"
+ ],
+ "lactation": [
+  "Trace amounts in milk; compatible with breastfeeding"
+ ],
+ "moa": "Binds penicillin-binding proteins and blocks cell-wall synthesis. Covers Listeria, enterococci, streptococci and some Gram-negatives; destroyed by beta-lactamases.",
+ "adverse": {
+  "common": [
+   "Gastrointestinal: diarrhoea, nausea",
+   "Skin: maculopapular rash, very common in infectious mononucleosis",
+   "Laboratory: eosinophilia"
+  ],
+  "serious": [
+   "Anaphylaxis",
+   "Clostridioides difficile infection",
+   "Seizures with rapid injection or very high doses in kidney failure",
+   "Interstitial nephritis (rare)"
+  ]
+ },
+ "interactions": [
+  "Allopurinol: more rashes",
+  "Probenecid: delays excretion",
+  "Aminoglycosides: often combined but never mixed in the same bag or line",
+  "Methotrexate: reduced clearance"
+ ],
+ "contra": [
+  "Hypersensitivity to any penicillin"
+ ],
+ "cautions": [
+  "Penicillin allergy: co-trimoxazole is the usual Listeria alternative; seek infection advice",
+  "Keep strictly to the 4-hourly schedule in meningitis",
+  "Amoxicillin IV is used interchangeably in UK practice"
+ ],
+ "boxed": [],
+ "admin": [
+  "1 to 2 g doses: IV injection over at least 10 to 15 minutes; rapid injection can cause seizures",
+  "Or dilute and infuse; use within 1 hour of preparation in most fluids",
+  "Stability is poor in glucose; prefer sodium chloride 0.9%"
+ ],
+ "monitor": [
+  "Allergy history",
+  "Kidney function on high-dose courses",
+  "Blood count on long courses"
+ ],
+ "refs": [
+  "tunkel",
+  "ab_idsa2017",
+  "ab_nice_men",
+  "ab_ampicillin_pi",
+  "bratzler"
+ ],
+ "check": [
+  "Adding gentamicin for Listeria meningitis is guideline-optional; local practice varies"
+ ]
+}

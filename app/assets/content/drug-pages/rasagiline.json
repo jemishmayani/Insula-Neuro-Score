@@ -1,0 +1,85 @@
+{
+ "summary": "Irreversible selective MAO-B inhibitor for Parkinson's disease, alone in early disease or with levodopa for end-of-dose fluctuations. Check every new drug for serotonergic and sympathomimetic interactions.",
+ "adult": [
+  {
+   "for": "Parkinson's disease",
+   "routes": [
+    {
+     "route": "Oral tablet",
+     "lines": [
+      "1 mg once daily, alone or with levodopa",
+      "US label: adjunct may start at 0.5 mg once daily",
+      "With ciprofloxacin or other strong CYP1A2 inhibitors: 0.5 mg daily (US)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "No paediatric indication.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Mild: caution; 0.5 mg daily in the US label; stop if it progresses to moderate",
+  "Moderate or severe: avoid (exposure up to several-fold higher)"
+ ],
+ "pregnancy": [
+  "Avoid as a precaution; no adequate human data"
+ ],
+ "lactation": [
+  "May suppress prolactin and lactation; use with caution"
+ ],
+ "moa": "Irreversibly inhibits monoamine oxidase B in the brain, slowing dopamine breakdown and prolonging the effect of endogenous and levodopa-derived dopamine. Selectivity for MAO-B is lost at high doses.",
+ "adverse": {
+  "common": [
+   "Nervous system: headache, dizziness",
+   "Musculoskeletal: arthralgia, neck pain",
+   "With levodopa: dyskinesia, postural hypotension, falls",
+   "Gut: dyspepsia, nausea"
+  ],
+  "serious": [
+   "Serotonin syndrome with interacting drugs",
+   "Hypertensive reaction with sympathomimetics or very high tyramine intake",
+   "Impulse control disorders",
+   "Sudden onset of sleep",
+   "Hallucinations",
+   "Possible melanoma risk"
+  ]
+ },
+ "interactions": [
+  "Other MAO inhibitors and pethidine: contraindicated; allow 14 days after rasagiline",
+  "Fluoxetine and fluvoxamine: avoid; wait 5 weeks after stopping fluoxetine",
+  "SSRIs, SNRIs, tricyclics: use lowest doses with caution",
+  "Tramadol, methadone, dextromethorphan: serotonin toxicity",
+  "Ephedrine, pseudoephedrine and other sympathomimetics: not recommended",
+  "Ciprofloxacin: rasagiline AUC up 83%",
+  "Levodopa: may need lower levodopa dose"
+ ],
+ "contra": [
+  "Other MAO inhibitors, including St John's wort, or pethidine",
+  "Moderate or severe hepatic impairment",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Very high tyramine foods (aged cheese, cured meats, soy sauce) in large amounts",
+  "History of melanoma or suspicious skin lesions",
+  "Psychosis"
+ ],
+ "boxed": [],
+ "admin": [
+  "Give once daily with or without food",
+  "Flag on the chart and anaesthetic record: avoid pethidine and use caution with tramadol"
+ ],
+ "monitor": [
+  "Skin lesions",
+  "Blood pressure",
+  "Impulse control behaviours"
+ ],
+ "refs": [
+  "r3n_azilect",
+  "nm_nice_ng71",
+  "pi"
+ ],
+ "check": []
+}

@@ -1,0 +1,125 @@
+{
+ "summary": "Water-soluble prodrug of phenytoin, converted within about 15 minutes. It can be given faster and causes less vein injury than phenytoin. Doses are always written in phenytoin sodium equivalents (mg PE).",
+ "adult": [
+  {
+   "for": "Established status epilepticus",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "20 mg PE/kg (label 15 to 20 mg PE/kg; maximum 1500 mg PE in ESETT)",
+      "Infuse at 100 to 150 mg PE/min, never faster than 150 mg PE/min"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Non-urgent loading and maintenance",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "Load 10 to 20 mg PE/kg",
+      "Maintenance 4 to 6 mg PE/kg/day in divided doses, guided by phenytoin levels"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Established status epilepticus",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "15 to 20 mg PE/kg at 2 mg PE/kg/min or 150 mg PE/min, whichever is slower"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Non-urgent loading and maintenance",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Load 10 to 15 mg PE/kg at 1 to 2 mg PE/kg/min (maximum 150 mg PE/min)",
+      "First maintenance 2 to 4 mg PE/kg 12 hours later, then 4 to 8 mg PE/kg/day in 2 doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "No set dose change, but conversion is faster and the free phenytoin fraction rises: follow free levels",
+  "Each mg PE carries phosphate (about 0.0037 mmol): consider the load in kidney failure"
+ ],
+ "hepatic": [
+  "No set dose change; free fraction rises, so follow free phenytoin levels"
+ ],
+ "pregnancy": [
+  "As phenytoin: higher risk of malformations; levels fall in pregnancy",
+  "Give vitamin K to the mother before delivery and to the newborn"
+ ],
+ "lactation": [
+  "Phenytoin passes into milk in low amounts; generally compatible"
+ ],
+ "moa": "Phosphatases split it to phenytoin (conversion half-life about 15 minutes), which blocks voltage-gated sodium channels. Its neutral pH and water solubility explain the faster safe rate and fewer local injuries.",
+ "adverse": {
+  "common": [
+   "Sensory: burning, itching or tingling, often in the groin, during infusion (slow the rate)",
+   "Neurological: nystagmus, dizziness, ataxia, drowsiness",
+   "Nausea"
+  ],
+  "serious": [
+   "Cardiovascular: hypotension and arrhythmia with fast infusion, sometimes even at the right rate",
+   "Skin: SJS, TEN and DRESS",
+   "Liver injury and blood dyscrasias",
+   "Purple glove syndrome (less often than with phenytoin)"
+  ]
+ },
+ "interactions": [
+  "As phenytoin: strong enzyme inducer lowering many drugs (dexamethasone, nimodipine, DOACs, contraceptives)",
+  "Valproate displaces phenytoin from albumin",
+  "Amiodarone, fluconazole and isoniazid raise phenytoin levels",
+  "Delavirdine: contraindicated"
+ ],
+ "contra": [
+  "Sinus bradycardia, SA block, second- or third-degree AV block, Adams-Stokes syndrome",
+  "Hypersensitivity to hydantoins",
+  "Previous phenytoin or fosphenytoin liver injury",
+  "Use with delavirdine"
+ ],
+ "cautions": [
+  "Heart disease and the elderly: slower rate with ECG monitoring",
+  "HLA-B*1502 or CYP2C9*3 carriers: consider avoiding",
+  "Phosphate restriction"
+ ],
+ "boxed": [
+  "Hypotension and arrhythmia with fast infusion: adults no faster than 150 mg PE/min",
+  "Children no faster than 2 mg PE/kg/min or 150 mg PE/min, whichever is slower; monitor the heart"
+ ],
+ "admin": [
+  "Prescribe and give only in mg PE; 50 mg PE/mL is the strength, not the vial content, and mix-ups have caused fatal overdoses",
+  "Dilute in glucose 5% or sodium chloride 0.9% to 1.5 to 25 mg PE/mL",
+  "IM is possible for non-urgent use, but not for status epilepticus",
+  "Check phenytoin levels no sooner than 2 hours after IV, or 4 hours after IM, dosing"
+ ],
+ "monitor": [
+  "ECG, blood pressure and breathing during and after infusion",
+  "Total and free phenytoin levels",
+  "Rash, liver tests and blood count"
+ ],
+ "refs": [
+  "d01_cerebyx_pi",
+  "esett",
+  "aes2016",
+  "ismp_lasa",
+  "d01_lactmed"
+ ],
+ "check": [
+  "Availability and brands of fosphenytoin in Indian hospitals vary; confirm local supply"
+ ]
+}

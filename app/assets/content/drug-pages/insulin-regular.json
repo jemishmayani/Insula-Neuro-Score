@@ -1,0 +1,139 @@
+{
+ "summary": "Short-acting human insulin given IV by infusion in ICU hyperglycaemia and DKA, SC before meals, and IV with glucose for hyperkalaemia. In the neuro ICU, aim for 140 to 180 mg/dL and avoid hypoglycaemia.",
+ "adult": [
+  {
+   "for": "ICU hyperglycaemia (including stroke, TBI, SAH)",
+   "routes": [
+    {
+     "route": "IV infusion (1 unit/mL in sodium chloride 0.9%)",
+     "lines": [
+      "Start for persistent glucose of 180 mg/dL (10 mmol/L) or more",
+      "Target 140 to 180 mg/dL (7.8 to 10 mmol/L) using a validated protocol",
+      "Avoid targets below 110 mg/dL (NICE-SUGAR harm)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Diabetic ketoacidosis",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Fixed rate 0.1 units/kg/h after fluids are started",
+      "Hold insulin until potassium is above 3.5 mmol/L",
+      "When glucose falls below 250 mg/dL (13.9 mmol/L), add 5 to 10% glucose and reduce to 0.05 units/kg/h",
+      "Overlap SC basal insulin by 1 to 2 hours before stopping the infusion"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hyperkalaemia (potassium 6.5 mmol/L or more, or ECG changes)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "10 units with 25 g glucose over 15 minutes",
+      "If baseline glucose is below 126 mg/dL (7 mmol/L), follow with 10% glucose 50 mL/h for 5 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Calcium channel or beta blocker poisoning (expert consensus)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 unit/kg bolus, then 1 unit/kg/h, titrated upwards, with glucose and potassium support"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Diabetic ketoacidosis",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.05 to 0.1 units/kg/h, started at least 1 hour after IV fluids begin",
+      "No insulin bolus",
+      "Add glucose when blood glucose falls to about 250 to 300 mg/dL"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "Less insulin is cleared; lower doses and closer glucose checks"
+ ],
+ "hepatic": [
+  "Less gluconeogenesis and insulin clearance; higher hypoglycaemia risk"
+ ],
+ "pregnancy": [
+  "Insulin is the preferred glucose-lowering treatment in pregnancy"
+ ],
+ "lactation": [
+  "Compatible; needs often fall after delivery"
+ ],
+ "moa": "Binds insulin receptors to move glucose and potassium into cells, stop hepatic glucose output and suppress lipolysis and ketone formation.",
+ "adverse": {
+  "common": [
+   "Metabolic: hypoglycaemia, hypokalaemia",
+   "Local: lipodystrophy and site reactions with SC use",
+   "Weight gain, oedema"
+  ],
+  "serious": [
+   "Severe hypoglycaemia with seizures, coma or brain injury",
+   "Severe hypokalaemia with arrhythmia during IV therapy",
+   "Anaphylaxis (rare)",
+   "Cerebral oedema in children with DKA (linked to fluids and treatment)"
+  ]
+ },
+ "interactions": [
+  "Corticosteroids, adrenaline, thiazides: raise glucose",
+  "Beta blockers: mask hypoglycaemia",
+  "Sulfonylureas, alcohol, quinolones: more hypoglycaemia",
+  "Dextrose-containing feeds: stopping feeds on an infusion causes hypoglycaemia"
+ ],
+ "contra": [
+  "Hypoglycaemia",
+  "Hypersensitivity to the product"
+ ],
+ "cautions": [
+  "Kidney or liver impairment",
+  "Enteral or parenteral feeds interrupted",
+  "Brain-injured patients tolerate hypoglycaemia poorly"
+ ],
+ "boxed": [],
+ "admin": [
+  "Prescribe in units, never mL; write units in full",
+  "India sells U-40 and U-100 vials: match the syringe to the strength",
+  "Prime IV tubing with the infusion to saturate binding",
+  "SC 30 minutes before meals"
+ ],
+ "monitor": [
+  "Capillary glucose hourly on IV infusion, every 2 hours when stable",
+  "Potassium every 2 to 4 hours in DKA and on infusion",
+  "Ketones and venous gas in DKA",
+  "Feeds and steroid timing"
+ ],
+ "refs": [
+  "el_humulin",
+  "el_ada_hosp",
+  "el_nicesugar",
+  "d05_hhs2024",
+  "d05_ispad2022",
+  "el_ukka_k",
+  "el_stonge_ccb",
+  "ismp_high",
+  "pi"
+ ],
+ "check": [
+  "Hourly then 2-hourly glucose checks are protocol practice, not label text"
+ ]
+}

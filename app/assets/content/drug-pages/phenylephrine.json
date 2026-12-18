@@ -1,0 +1,97 @@
+{
+ "summary": "Pure alpha-1 agonist given as small IV boluses or an infusion for hypotension under anaesthesia, including spinal hypotension at caesarean section. It raises blood pressure but slows the heart reflexly and can lower cardiac output.",
+ "adult": [
+  {
+   "for": "Hypotension during anaesthesia, including neuraxial block at caesarean",
+   "routes": [
+    {
+     "route": "IV bolus (100 micrograms/mL)",
+     "lines": [
+      "50 to 250 micrograms, usually 50 or 100 micrograms first, titrated to blood pressure"
+     ]
+    },
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.5 to 1.4 micrograms/kg/minute, titrated to the blood pressure goal (10 mg in 500 mL gives 20 micrograms/mL)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Septic or vasodilatory shock",
+   "routes": [
+    {
+     "route": "IV infusion (no bolus)",
+     "lines": [
+      "0.5 to 6 micrograms/kg/minute; above 6 adds little further rise in pressure"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "The label says safety and effectiveness in children are not established. Paediatric use follows specialist anaesthesia protocols.",
+ "renal": [
+  "End-stage kidney disease on haemodialysis: more responsive, consider lower doses",
+  "May increase the need for renal replacement therapy in septic shock"
+ ],
+ "hepatic": [
+  "Cirrhosis: less responsive, larger doses may be needed"
+ ],
+ "pregnancy": [
+  "Well established for hypotension with neuraxial anaesthesia at caesarean",
+  "Otherwise use only if clearly needed"
+ ],
+ "lactation": [
+  "No data; short action and single-dose use make infant exposure unlikely"
+ ],
+ "moa": "Directly stimulates alpha-1 receptors, constricting arterioles and veins and raising systemic vascular resistance. It has almost no beta activity, so the rise in pressure triggers a reflex fall in heart rate.",
+ "adverse": {
+  "common": [
+   "Cardiovascular: reflex bradycardia, hypertension",
+   "Gastrointestinal: nausea, vomiting",
+   "Nervous system: headache, nervousness"
+  ],
+  "serious": [
+   "Cardiac: atrioventricular block; reduced cardiac output, angina or worse heart failure",
+   "Respiratory: raised pulmonary arterial pressure",
+   "Ischaemia: peripheral and visceral ischaemia",
+   "Local: extravasation necrosis",
+   "Immune: allergic reactions (sulfite in the 10 mg/mL product)"
+  ]
+ },
+ "interactions": [
+  "MAO inhibitors, tricyclic antidepressants, beta blockers, alpha-2 agonists, ergot alkaloids, steroids and atropine: stronger pressor effect",
+  "Oxytocic drugs: stronger pressor effect, with reports of haemorrhagic stroke",
+  "Alpha blockers, phenothiazines and amiodarone: weaker effect"
+ ],
+ "contra": [
+  "Hypersensitivity to the product or its components"
+ ],
+ "cautions": [
+  "Severe bradycardia or heart block: in neurogenic shock with bradycardia after cervical injury, an agent with beta activity is usually preferred",
+  "Heart failure, angina, pulmonary hypertension",
+  "Autonomic dysfunction (including spinal cord injury): exaggerated response"
+ ],
+ "boxed": [],
+ "admin": [
+  "The 10 mg/mL vial must be diluted: 10 mg in 100 mL gives 100 micrograms/mL for boluses",
+  "An undiluted bolus from the 10 mg/mL vial is a 100-fold overdose",
+  "Ready-to-use 100 micrograms/mL products are not diluted",
+  "Check whether the chart uses micrograms/minute or micrograms/kg/minute"
+ ],
+ "monitor": [
+  "Blood pressure every few minutes during boluses and infusion",
+  "Heart rate and rhythm",
+  "Infusion site",
+  "Kidney function in septic shock"
+ ],
+ "refs": [
+  "va_phenyl",
+  "va_taman2025",
+  "va_kwon2024",
+  "ismp_high",
+  "ismp_lasa"
+ ]
+}

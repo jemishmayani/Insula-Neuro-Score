@@ -1,0 +1,141 @@
+{
+ "summary": "Proton pump inhibitor used for stress ulcer prophylaxis in ventilated neurocritical care patients, gastroprotection with antiplatelets or steroids, reflux and peptic ulcer. The preferred PPI with clopidogrel.",
+ "adult": [
+  {
+   "for": "Stress ulcer prophylaxis in ventilated adults",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "40 mg once daily (REVISE trial)",
+      "Stop when the risk has passed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Gastroprotection, reflux or erosive oesophagitis",
+   "routes": [
+    {
+     "route": "Oral gastro-resistant tablet",
+     "lines": [
+      "40 mg once daily before breakfast",
+      "Up to 8 weeks for erosive oesophagitis, then lowest effective dose"
+     ]
+    },
+    {
+     "route": "IV, when oral is not possible",
+     "lines": [
+      "40 mg once daily over at least 2 minutes or as a 15-minute infusion"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Upper GI bleeding after endoscopy (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "80 mg bolus, then 8 mg/hour for 72 hours, or intermittent 40 mg twice daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Zollinger-Ellison syndrome",
+   "routes": [
+    {
+     "route": "IV or oral",
+     "lines": [
+      "80 mg IV every 12 hours, or 40 mg orally twice daily, adjusted to acid output"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Erosive oesophagitis with reflux (5 years and older, US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "15 to under 40 kg: 20 mg once daily",
+      "40 kg or more: 40 mg once daily",
+      "Up to 8 weeks"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "IV pantoprazole is not established in children in the US label.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Severe impairment: UK SmPC limits to 20 mg/day and advises liver test checks",
+  "US label: no change"
+ ],
+ "pregnancy": [
+  "Large data sets show no clear rise in malformations; use if needed"
+ ],
+ "lactation": [
+  "Small amounts in milk; generally considered acceptable"
+ ],
+ "moa": "Irreversibly blocks the H+/K+ ATPase proton pump in gastric parietal cells, suppressing acid for over 24 hours. It is activated in acid, so works best taken before a meal.",
+ "adverse": {
+  "common": [
+   "Gut: diarrhoea, abdominal pain, nausea, flatulence",
+   "Nervous system: headache, dizziness",
+   "Local: thrombophlebitis at IV site"
+  ],
+  "serious": [
+   "Clostridioides difficile diarrhoea",
+   "Hypomagnesaemia with long use, causing arrhythmia or seizures",
+   "Acute tubulointerstitial nephritis",
+   "Fractures with long-term high doses",
+   "Cutaneous or systemic lupus",
+   "Hospital pneumonia risk debated in ICU"
+  ]
+ },
+ "interactions": [
+  "Clopidogrel: no meaningful interaction; preferred PPI",
+  "Methotrexate (high dose): levels rise",
+  "Mycophenolate: lower exposure",
+  "Ketoconazole, itraconazole, iron, some kinase inhibitors: less absorption",
+  "Rilpivirine: contraindicated",
+  "Warfarin: watch INR"
+ ],
+ "contra": [
+  "Hypersensitivity to pantoprazole or other benzimidazole PPIs",
+  "With rilpivirine"
+ ],
+ "cautions": [
+  "Long-term use: review need, check magnesium",
+  "Steroids alone are not a clear indication; add a PPI when other GI risks exist",
+  "LASA: Protonix has been confused with protamine in theatres and ICU"
+ ],
+ "boxed": [],
+ "admin": [
+  "Swallow tablets whole, 1 hour before a meal",
+  "IV: reconstitute 40 mg vial with 10 mL 0.9% sodium chloride",
+  "Indian FDCs with domperidone or levosulpiride add other drug risks"
+ ],
+ "monitor": [
+  "Ongoing need, especially at ICU discharge",
+  "Magnesium with long use or with diuretics or digoxin",
+  "Diarrhoea"
+ ],
+ "refs": [
+  "opd_revise",
+  "opd_protonix_iv",
+  "opd_protonix_oral",
+  "ismp_lasa",
+  "pi"
+ ],
+ "check": [
+  "High-dose regimen for GI bleeding is from international consensus, not the label",
+  "UK hepatic cap of 20 mg/day recalled from the SmPC; confirm on emc"
+ ]
+}

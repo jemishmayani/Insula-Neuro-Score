@@ -1,0 +1,146 @@
+{
+ "summary": "Broad-spectrum antiseizure medicine with very few drug interactions, given orally or IV at the same dose. It is a standard second-line drug for status epilepticus and widely used for seizure prophylaxis in neurosurgery and ICU.",
+ "adult": [
+  {
+   "for": "Established status epilepticus (after a benzodiazepine)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "60 mg/kg (maximum 4500 mg) over about 10 to 15 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Focal and generalised epilepsy; neurosurgical seizure prophylaxis",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "Start 500 mg twice daily",
+      "Increase by 500 mg twice daily every 2 weeks as needed, to a maximum of 1500 mg twice daily",
+      "Juvenile myoclonic epilepsy and generalised tonic-clonic seizures: target 1500 mg twice daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Established status epilepticus",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "60 mg/kg (maximum 4500 mg) over about 10 to 15 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epilepsy, 1 month to under 6 months",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 7 mg/kg twice daily; increase by 7 mg/kg twice daily every 2 weeks to 21 mg/kg twice daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epilepsy, 6 months to under 4 years",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 10 mg/kg twice daily; increase every 2 weeks to 25 mg/kg twice daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epilepsy, 4 to under 16 years",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "Start 10 mg/kg twice daily; increase every 2 weeks to 30 mg/kg twice daily, not above adult doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "",
+ "renal": [
+  "CrCl above 80 mL/min: 500 to 1500 mg every 12 hours",
+  "CrCl 50 to 80: 500 to 1000 mg every 12 hours",
+  "CrCl 30 to 50: 250 to 750 mg every 12 hours",
+  "CrCl below 30: 250 to 500 mg every 12 hours",
+  "Haemodialysis: 500 to 1000 mg every 24 hours, plus 250 to 500 mg after each session"
+ ],
+ "hepatic": [
+  "No change in mild to moderate impairment",
+  "Severe impairment: clearance falls through the kidney effect, so dose by creatinine clearance"
+ ],
+ "pregnancy": [
+  "Among the lower-risk antiseizure medicines for major malformations (UK review 2021)",
+  "Levels fall in pregnancy, most in the third trimester: monitor and adjust, then reduce after delivery"
+ ],
+ "lactation": [
+  "Passes into milk, but infant levels are low; generally compatible",
+  "Watch the infant for drowsiness and poor feeding"
+ ],
+ "moa": "Binds synaptic vesicle protein 2A (SV2A), which reduces abnormal neurotransmitter release during high-frequency firing. Mostly excreted unchanged in urine, so it has almost no drug interactions.",
+ "adverse": {
+  "common": [
+   "Neurological: somnolence, dizziness, fatigue, asthenia",
+   "Psychiatric: irritability, aggression, low mood",
+   "Headache",
+   "Infection-like symptoms such as nasopharyngitis"
+  ],
+  "serious": [
+   "Psychiatric: psychosis, suicidal thoughts and behaviour",
+   "Skin: SJS, TEN and DRESS (rare)",
+   "Allergy: anaphylaxis and angioedema",
+   "Blood: pancytopenia, neutropenia or thrombocytopenia (rare)",
+   "Raised diastolic blood pressure in children under 4 years"
+  ]
+ },
+ "interactions": [
+  "No enzyme induction or inhibition, so interactions are few",
+  "Other CNS depressants and alcohol: additive drowsiness",
+  "Methotrexate: reduced clearance reported; monitor levels"
+ ],
+ "contra": [
+  "Known hypersensitivity to levetiracetam"
+ ],
+ "cautions": [
+  "History of depression, psychosis or aggression",
+  "Kidney impairment, especially in the elderly",
+  "Stop gradually to avoid withdrawal seizures"
+ ],
+ "boxed": [],
+ "admin": [
+  "Oral and IV doses are the same; switch directly",
+  "For IV use dilute in about 100 mL sodium chloride 0.9%, Ringer's lactate or glucose 5%",
+  "Routine infusion over 15 minutes; loading dose over 10 to 15 minutes",
+  "Routine level checks are not needed"
+ ],
+ "monitor": [
+  "Mood and behaviour, asking family too",
+  "Kidney function for dosing",
+  "Seizure control, with EEG where needed"
+ ],
+ "refs": [
+  "d01_keppra_pi",
+  "esett",
+  "aes2016",
+  "d01_mhra_asm2021",
+  "d01_lactmed"
+ ],
+ "check": [
+  "Neurosurgical prophylaxis use is widespread practice but off-label; duration (often 7 days) follows unit policy"
+ ]
+}

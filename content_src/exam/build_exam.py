@@ -10,7 +10,7 @@ Topic schema:
    "summary": "one sentence: what the examiner wants you to know",
    "keywords": ["search words, abbreviations, synonyms"],
    "points": [{"text": "one key fact, a full sentence", "src": ["source ids"]}],      # 4-10
-   "viva": [{"q": "question as an examiner asks it", "a": "model answer, 1-4 sentences", "src": [ids]}],  # 3-8
+   "viva": [...],   # old self-test questions; still validated if present but no longer written to exam.json
    "pitfalls": ["common mistakes in exams or on the ward"],     # optional
    "verify": ["points that rest on general teaching, to check"],  # optional
    "related": {"scores": [...], "drugs": [...], "protocols": [...], "consent": [...]}}   # optional, ids in the app
@@ -73,12 +73,13 @@ def build(only=None):
             need(set(t) <= {"id", "area", "title", "summary", "keywords", "points", "viva", "pitfalls", "verify", "related"}, f"{w}: unknown keys {set(t) - {'id','area','title','summary','keywords','points','viva','pitfalls','verify','related'}}")
             need(isinstance(t.get("keywords"), list), f"{w}: keywords list")
             pts, vv = t.get("points", []), t.get("viva", [])
-            need(3 <= len(pts) <= 12, f"{w}: needs 3-12 points"); need(2 <= len(vv) <= 10, f"{w}: needs 2-10 viva questions")
+            need(3 <= len(pts) <= 12, f"{w}: needs 3-12 points"); need(len(vv) <= 10, f"{w}: at most 10 viva questions")
             used = set()
             for i, p in enumerate(pts):
                 text_ok(p.get("text"), f"{w}.points[{i}]"); need(p.get("src"), f"{w}.points[{i}]: no source"); used |= set(p.get("src", []))
             for i, v in enumerate(vv):
-                text_ok(v.get("q"), f"{w}.viva[{i}].q"); text_ok(v.get("a"), f"{w}.viva[{i}].a"); need(v.get("src"), f"{w}.viva[{i}]: no source"); used |= set(v.get("src", []))
+                text_ok(v.get("q"), f"{w}.viva[{i}].q"); text_ok(v.get("a"), f"{w}.viva[{i}].a"); need(v.get("src"), f"{w}.viva[{i}]: no source")
+                for s_ in v.get("src", []): need(s_ in sources, f"{w}.viva[{i}]: unknown source {s_}")
             for i, x in enumerate(t.get("pitfalls", []) + t.get("verify", [])): text_ok(x, f"{w} pitfall/verify {i}")
             for s in used: need(s in sources, f"{w}: unknown source {s}")
             low = [p["text"].lower() for p in pts]
@@ -87,10 +88,32 @@ def build(only=None):
                 need(kind in K, f"{w}: related kind {kind}")
                 for x in ids:
                     need(not K.get(kind) or x in K[kind], f"{w}: related {kind} id '{x}' is not in the app")
-            t = dict(t); t["specialty"] = sp["id"]; t["src"] = sorted(used); topics.append(t)
+            t = dict(t); t.pop("viva", None); t["specialty"] = sp["id"]; t["src"] = sorted(used); topics.append(t)
             if t["area"] not in areas: areas.append(t["area"])
-        specs.append({"id": sp["id"], "name": sp["name"], "blurb": sp.get("blurb", ""), "areas": areas})
-    return {"version": VERSION, "disclaimer": DISCLAIMER, "specialties": specs, "sources": sources, "topics": topics}
+        specs.append({"id": sp["id"], "name": sp["name"], "blurb": sp.get("blurb", ""), "areas": areas, "essentials": essentials(sp["id"], K)})
+    used_src = set()
+    for t in topics: used_src |= set(t["src"])
+    sources = {k: v for k, v in sources.items() if k in used_src}
+    return {"version": VERSION, "disclaimer": DISCLAIMER, "essentials_note": ESSENTIALS_NOTE, "specialties": specs, "sources": sources, "topics": topics}
+
+
+ESSENTIALS_NOTE = ("Most asked first. The order is an editorial reading of the NMC and NBE curricula, question banks and standard textbooks "
+                   "for each course, not a count from a survey of examiners. Pending review by the specialty editors.")
+
+
+def essentials(spec, K):
+    """the protocols, medicines and scores most asked in vivas for one specialty (viva_lists.py)"""
+    import viva_lists
+    lists = viva_lists.VIVA.get(spec)
+    need(lists is not None, f"viva_lists: no lists for {spec}")
+    out = {}
+    for kind in ("protocols", "drugs", "scores"):
+        ids = (lists or {}).get(kind, [])
+        need(len(ids) >= 5, f"viva_lists/{spec}: needs at least 5 {kind}")
+        need(len(set(ids)) == len(ids), f"viva_lists/{spec}: repeated {kind} id")
+        for x in ids: need(not K.get(kind) or x in K[kind], f"viva_lists/{spec}: {kind} id '{x}' is not in the app")
+        out[kind] = ids
+    return out
 
 
 if __name__ == "__main__":

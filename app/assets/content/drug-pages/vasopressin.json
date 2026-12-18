@@ -1,0 +1,107 @@
+{
+ "summary": "Non-catecholamine vasopressor added to noradrenaline in septic shock to raise MAP and spare catecholamines. It is dosed in units per minute, and it shifts sodium during and after infusion, which matters in brain-injured patients.",
+ "adult": [
+  {
+   "for": "Septic shock",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.01 units/minute; increase by 0.005 units/minute every 10 to 15 minutes to target pressure",
+      "Limited data above 0.07 units/minute; many units use a fixed 0.03 units/minute",
+      "Add when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (SSC 2021)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Post-cardiotomy shock",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.03 units/minute; titrate as above; limited data above 0.1 units/minute"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Weaning",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "After 8 hours at target without catecholamines, reduce by 0.005 units/minute every hour as tolerated"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [],
+ "paeds_note": "Safety and effectiveness in children with vasodilatory shock are not established in the label.",
+ "renal": [
+  "No label adjustment"
+ ],
+ "hepatic": [
+  "No label adjustment"
+ ],
+ "pregnancy": [
+  "Higher doses may be needed in the second and third trimesters (placental vasopressinase)",
+  "Can cause tonic uterine contractions"
+ ],
+ "lactation": [
+  "No data; a peptide destroyed in the infant's gut, so exposure is unlikely"
+ ],
+ "moa": "Stimulates V1 receptors on vascular smooth muscle, causing vasoconstriction independent of adrenergic receptors. V2 stimulation in the kidney retains water.",
+ "adverse": {
+  "common": [
+   "Metabolic: hyponatraemia",
+   "Cardiovascular: bradycardia, fall in cardiac output",
+   "Skin: pallor, mottling"
+  ],
+  "serious": [
+   "Ischaemia: myocardial, mesenteric, digital and skin ischaemia",
+   "Cardiac: arrhythmia including atrial fibrillation",
+   "Diabetes insipidus after stopping: polyuria and hypernatraemia",
+   "Blood: low platelets"
+  ]
+ },
+ "interactions": [
+  "Catecholamines: additive pressor effect",
+  "Indometacin and ganglionic blockers: stronger effect",
+  "Drugs that cause SIADH (SSRIs, tricyclic antidepressants, chlorpropamide): stronger pressor and antidiuretic effect",
+  "Drugs that cause diabetes insipidus (lithium, demeclocycline, foscarnet, clozapine): weaker effect"
+ ],
+ "contra": [
+  "Hypersensitivity to vasopressin or to chlorobutanol in products that contain it"
+ ],
+ "cautions": [
+  "Coronary artery disease or low cardiac output",
+  "Brain injury: hyponatraemia during infusion and polyuric hypernatraemia after it stops",
+  "Not interchangeable with desmopressin"
+ ],
+ "boxed": [],
+ "admin": [
+  "Vials (20 units/mL) must be diluted, usually to 0.1 to 1 unit/mL in 0.9% sodium chloride or 5% glucose; ready-mixed bags exist",
+  "Use a dedicated line and infusion pump",
+  "Dose is in units per minute, not per kg"
+ ],
+ "monitor": [
+  "Arterial blood pressure",
+  "Serum sodium, urine output and osmolality during and after infusion",
+  "Peripheral perfusion and signs of gut ischaemia",
+  "Cardiac output where measured"
+ ],
+ "refs": [
+  "va_vasostrict",
+  "va_vaso_baxter",
+  "va_ssc2021",
+  "va_aha_als2025",
+  "ismp_high",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Usual dilution of 0.1 to 1 unit/mL and the fixed 0.03 units/minute practice were not re-read in the current label",
+  "Hepatic and renal 'no adjustment' rests on absence of guidance in the label"
+ ]
+}
