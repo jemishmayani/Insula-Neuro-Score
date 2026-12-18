@@ -149,9 +149,10 @@
       else if (e.kw.indexOf(q) >= 0) { r = 4; why = "keyword"; } else if (e.al.indexOf(q) >= 0) { r = 4; why = "keyword"; }
       else if (e.c.indexOf(q) >= 0) { r = 5; why = "category"; } else if (e.kw.some(function (k) { return k.indexOf(q) >= 0; })) { r = 6; why = "keyword"; }
       else if (e.sp.indexOf(q) >= 0) { r = 7; why = "specialty"; } else if (e.m.indexOf(q) >= 0) { r = 8; why = "description"; }
-      if (r < 99) out.push({ s: e.s, r: r + (hidden[e.s.category] ? 10 : 0), why: why });
+      if (r < 99) out.push({ s: e.s, r: r + (hidden[e.s.category] ? 10 : 0), why: why, i: i });
     }
-    out.sort(function (x, y) { return x.r - y.r || (x.s.abbreviation < y.s.abbreviation ? -1 : 1); });
+    // Ties keep catalogue order, which lists each group's core scales first (Hunt & Hess before VASOGRADE).
+    out.sort(function (x, y) { return x.r - y.r || x.i - y.i; });
     LAST_WHY = {}; out.slice(0, limit || 50).forEach(function (x) { LAST_WHY[x.s.id] = x.why; });
     return out.slice(0, limit || 50);
   }

@@ -62,7 +62,7 @@ async def main():
             check("startup default = Home", await hashof(pg) == "#/home")
             await pg.screenshot(path=f"{SHOTS}/01_home_light.png")
             check("Home: tiles, then priority groups and priority scores (favourites and recents have their own tiles)",
-                  await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e=>e.id)") == ["home-priorityGroups", "home-priorityScores"] and await pg.locator(".home-tile").count() == 8)
+                  await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e=>e.id)") == ["home-priorityGroups", "home-priorityScores"] and await pg.locator(".home-tile").count() == 9)
             await pg.goto(U + "#/favorites"); await pg.wait_for_selector("#home-favorites")
             check("Favourites screen: favourite scores and guides", await pg.locator("#home-favoriteGuides").count() == 1)
             check("empty favourites shows EmptyState", await pg.locator("#home-favorites .empty-state").count() == 1)
@@ -81,10 +81,10 @@ async def main():
 
             # ---- navigation & back stack ----
             await pg.click(".bottomnav >> text=Calculate"); await pg.wait_for_selector(".category-grid")
-            check("Calculate shows category cards", await pg.locator(".category-card").count() == 14)   # v0.12: 3 quick groups + 11 groups
+            check("Calculate shows category cards", await pg.locator(".category-card").count() == 15)   # v0.29: 3 quick groups + 12 groups (Neuro anaesthesia added)
             await pg.screenshot(path=f"{SHOTS}/02_calculate.png")
             await pg.click(".category-card:has-text('Subarachnoid')"); await pg.wait_for_selector(".score-card")
-            check("category → score list", await hashof(pg) == "#/calculate/c/sah" and await pg.locator(".score-card").count() == 4)
+            check("category → score list", await hashof(pg) == "#/calculate/c/sah" and await pg.locator(".score-card").count() == 7)   # v0.29: Ottawa SAH Rule, VASOGRADE, PHASES added
             await pg.click(".score-card a:has-text('WFNS')"); await pg.wait_for_selector(".ptabs")
             check("score detail (calculate tab)", await hashof(pg) == "#/calculate/s/wfns")
             await pg.wait_for_selector(".field")

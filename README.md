@@ -6,7 +6,7 @@ Offline-first clinical calculation and reference app for Neurology, Neurosurgery
 
 ## Status: v0.28.0. **Not clinically ready**
 
-91 scores and grades are implemented, with a consent guide for 124 procedures and a **Drugs** section in two parts: **Clinical protocols & calculators** (24 protocols, 3 calculators) and **Drug monographs** (153 drugs; 15 with full pages and a weight-based calculator that stores nothing). Drug content is built from `content_src/drugs/` by `build_drugs.py` and every page is **pending pharmacist review**. Each score was checked against its cited sources before implementation and is pending independent clinician review. Unresolved issues are listed in the [medical content audit](docs/MEDICAL-CONTENT-AUDIT.md).
+104 scores and grades are implemented, with a consent guide for 124 procedures, a **Drugs** section in two parts: **Clinical protocols & calculators** (41 protocols, 3 calculators) and **Drug monographs** (233 drugs, some with a weight-based calculator that stores nothing), and **Exam & viva** (147 topics across neurology, neurosurgery, neuro anaesthesia and neurocritical care, each with key points, viva questions with answers and sources). One search on Home and Guide finds scores, drugs, protocols, consent procedures and exam topics. Drug content is built from `content_src/drugs/` by `build_drugs.py` and exam topics from `content_src/exam/` by `build_exam.py`; every drug page is **pending pharmacist review** and every exam topic **pending clinician review**. Each score was checked against its cited sources before implementation and is pending independent clinician review. Unresolved issues are listed in the [medical content audit](docs/MEDICAL-CONTENT-AUDIT.md).
 
 - **What changed:** [CHANGELOG.md](CHANGELOG.md)
 - **Latest release notes:** [docs/releases/v0.26.0.md](docs/releases/v0.26.0.md)
@@ -91,6 +91,7 @@ apt-get install android-sdk-platform-23 aapt apksigner zipalign dalvik-exchange 
 pip install playwright && playwright install chromium
 
 python3 content_src/build_scores.py      # score JSON from source
+python3 content_src/exam/build_exam.py   # exam & viva topics
 python3 content_src/consent/build_consent.py  # consent guide JSON (fails on missing language strings or names from the drafts)
 python3 tools/consistency_check.py       # catalogue, JSON, links, fixtures and audit evidence agree
 node --test tests/engine/*.test.js      # engine unit + fixture tests (and settings storage)

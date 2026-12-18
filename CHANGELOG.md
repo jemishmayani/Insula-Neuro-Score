@@ -4,6 +4,20 @@ All notable changes to Insula Neuro Score. Versions follow the Android `versionN
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
 ## [Unreleased]
+### Added
+- **One search for everything:** the search on Home and Guide now finds drugs, protocols and calculators, consent procedures and exam topics as well as scores. Results are grouped by kind, the group with the best match comes first, each group shows five rows with Show all, and filter chips narrow to one kind. The Calculate tab still searches scores only.
+- **Exam & viva** (new Home tile and Guide row): 147 commonly asked topics for neurology (38), neurosurgery (43), neuro anaesthesia (30) and neurocritical care (36). Each topic has key points, viva questions with tap-to-reveal answers, links to related scores, drugs and consent, and cited sources. Pending clinician review.
+- **13 new scores and grades (104 in all):** SEDAN and DRAGON (stroke thrombolysis), Ottawa SAH Rule, VASOGRADE, PHASES, Boston criteria v2.0 for CAA, EGRIS (GBS ventilation), Simplified Apfel (PONV), RCRI, Modified Mallampati, Cormack-Lehane, and PECARN head injury rules for children under 2 and 2 years and over. A new **Neuro anaesthesia and perioperative** group holds the anaesthesia items.
+- **80 new drug monographs (233 in all)** in new families: multiple sclerosis disease-modifying therapies, motor neurone disease, vitamins in neurology, antituberculosis, antiparasitic and antimalarial medicines, and antidotes, antivenom and toxicology, each citing a label or guideline and marked pending pharmacist review.
+- **17 new protocols (41 in all):** acute ischaemic stroke reperfusion, cerebral venous thrombosis, TB meningitis, neurocysticercosis, encephalitis, Wernicke encephalopathy, MS and NMOSD relapse, tiered ICP management, acute spinal cord injury, neurotoxic snakebite and organophosphate poisoning, NMS and serotonin syndrome, perioperative antithrombotics, Parkinson's disease when nil by mouth, and a new **Neuro anaesthesia** group: malignant hyperthermia, awake craniotomy, PONV after craniotomy and venous air embolism. Points resting on general teaching carry a Verify note.
+
+### Changed
+- **Calmer Home:** a shorter header line and smaller tiles, three across on a phone, so all nine tiles fit on one screen. List rows show at most two lines of description.
+- Search ties now keep each group's core scales first (for example Hunt & Hess before VASOGRADE).
+
+### Fixed
+- Text typed in the Home search box was white on white.
+- A protocol with its own calculator (for example osmotherapy) showed the calculator twice in search results.
 
 ## [0.28.0] - 2026-12-17
 ### Added

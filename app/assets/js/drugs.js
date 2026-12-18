@@ -166,11 +166,11 @@
     Object.keys(TOOLS).forEach(function (id) {
       var t = TOOLS[id], r = nameRank(t.title.toLowerCase(), q);
       if (r === 99 && !short && t.sub.toLowerCase().indexOf(q) >= 0) r = 7;
-      if (r < 99 && !(short && SHORT_DROP[r])) out.push({ item: { tool: id, title: t.title }, r: r });
+      if (r < 99 && !(short && SHORT_DROP[r])) out.push({ item: { toolId: id, title: t.title }, r: r });
     });
     return out.sort(function (a, b) { return a.r - b.r || a.item.title.localeCompare(b.item.title); });
   }
-  function rowFor(x) { return x.tool ? toolCard(x.tool) : card(x); }
+  function rowFor(x) { return x.toolId ? toolCard(x.toolId) : card(x); }   // a protocol topic has its own "tool" field, so calculators use toolId
   function renderSearch(q) {
     var res = document.getElementById("drug-results"), body = document.getElementById("page-body"), clear = document.querySelector(".searchbar .clear");
     if (clear) clear.hidden = !q;

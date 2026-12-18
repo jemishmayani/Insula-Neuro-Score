@@ -115,7 +115,7 @@ async def main():
                 more = pg.locator('#results [data-act="search-more"]')
                 if await more.count(): await more.click(); await pg.wait_for_timeout(30)
                 return [t.split("\n")[0].replace("Calculator", "").strip() for t in await pg.locator("#results .score-card .title").all_inner_texts()]
-            r = await gsearch("SAH"); check("'SAH' surfaces Hunt & Hess, WFNS, Fisher, Modified Fisher first", sorted(r[:4]) == sorted(["Hunt & Hess", "WFNS", "Fisher", "mFisher"]), str(r))
+            r = await gsearch("SAH"); check("'SAH' surfaces the Ottawa SAH Rule (name match), then Hunt & Hess, WFNS, Fisher, Modified Fisher", r[0] == "Ottawa SAH Rule" and sorted(r[1:5]) == sorted(["Hunt & Hess", "WFNS", "Fisher", "mFisher"]), str(r))
             await pg.screenshot(path=f"{SHOTS}/p7_search_sah.png")
             check("search shows why a result matched", await pg.locator("#results .sub:has-text('matched')").count() >= 1)
             r = await gsearch("gcs"); check("abbreviation search (GCS first)", r[0] == "GCS", str(r))
