@@ -552,11 +552,11 @@
     var implemented = s.status === "implemented";
     var badge = badgeFor(s);
     var routeTabs = { key: "view", label: "Score view", active: tab, items: [{ id: "calculate", label: "Calculate", href: "#/calculate/s/" + id }, { id: "guide", label: "Guide", href: "#/guide/s/" + id }] };
-    var guideTabs = tab === "guide" && implemented ? { key: "guide", label: "Guide sections", items: window.Calculator.guideTabs } : null;
-    var guideNav = guideTabs ? '<div class="phead-act guide-nav top" data-block="guide-nav-top">' + UI.PrimaryButton({ label: "Calculate", icon: "calculate", href: "#/calculate/s/" + id, replace: true }) +
+    var isGuide = tab === "guide" && implemented;
+    var guideNav = isGuide ? '<div class="phead-act guide-nav top" data-block="guide-nav-top">' + UI.PrimaryButton({ label: "Calculate", icon: "calculate", href: "#/calculate/s/" + id, replace: true }) +
       '<a class="g-jump" href="#" data-jump="g-related">Related scores</a></div>' : "";
     var head = UI.PageHead({ cls: "detail-head", kicker: c.name, title: s.abbreviation, titleCls: "abbr", sub: s.name !== s.abbreviation ? s.name : "",
-      meta: badge + '<span id="version-label"></span>', extra: guideNav, tabs: guideTabs || routeTabs });
+      meta: badge + '<span id="version-label"></span>', extra: guideNav, tabs: routeTabs });
     var toggle = "";
     var prioBtn = UI.SecondaryButton({ label: prio ? "On Home (priority)" : "Add to Home priority", icon: "pin", act: "toggle-priority", data: { id: id } });
     var inner = implemented ? '<div id="score-host">' + UI.LoadingState({ message: "Loading " + s.abbreviation + "…", rows: 3 }).replace("loading-state", "loading-state delayed") + "</div>" : (tab === "calculate" ? calcShell(s) : guideShell(s));
@@ -588,7 +588,7 @@
       } else {
         // Score content is immutable for the session, so the generated Guide is cached per score.
         host.innerHTML = GUIDE_CACHE[id] || (GUIDE_CACHE[id] = window.Calculator.guideHTML(sc, scoreLinks("guide"), "#/calculate/s/" + id, { clusters: RELATED, entry: score }));
-        UI.syncTabs("guide");
+        UI.syncAcc(host);
       }
       if (restoreY) window.scrollTo(0, restoreY);
     }).catch(function (e) {
@@ -1004,7 +1004,7 @@
     var a = ev.target.closest("a");
     if (a && a.hasAttribute("data-jump")) {
       ev.preventDefault(); var t = document.getElementById(a.getAttribute("data-jump"));
-      if (t) { UI.reveal(t); t.scrollIntoView({ block: "start" }); var h = t.querySelector("h3"); h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); }
+      if (t) { UI.reveal(t); t.scrollIntoView({ block: "start" }); var h = t.querySelector("summary") || t.querySelector("h3"); if (h) { if (h.tagName !== "SUMMARY") h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); } }
       return;
     }
     if (a && a.hasAttribute("data-replace")) { ev.preventDefault(); replaceTo(a.getAttribute("href")); return; }

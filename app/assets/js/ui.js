@@ -420,11 +420,16 @@
   }
   /** If el sits in a hidden tab panel, show that tab first (jump links, search hits, tests). */
   function reveal(el) {
+    for (var d = el && el.closest && el.closest("details"); d; d = d.parentElement && d.parentElement.closest("details")) d.open = true;
     var p = el && el.closest && el.closest("[data-ptabs-for]");
     if (p && p.hidden) showTab(p.getAttribute("data-ptabs-for"), p.getAttribute("data-ppanel"));
     return el;
   }
   if (typeof document !== "undefined") {
+    // remember which folding sections are open, per page, so Back and a redraw keep them (the toggle event does not bubble)
+    document.addEventListener("toggle", function (e) {
+      var d = e.target; if (d && d.classList && d.classList.contains("acc") && d.id) tabMemo[mk("acc:" + d.id)] = d.open;
+    }, true);
     document.addEventListener("click", function (e) {
       var b = e.target.closest && e.target.closest("button[data-ptab]"); if (!b) return;
       var bar = b.closest("[data-ptabs]"); if (bar) { e.preventDefault(); showTab(bar.getAttribute("data-ptabs"), b.getAttribute("data-ptab")); }
@@ -517,11 +522,19 @@
   }
   /* Folding sections (v0.30): a white sheet of <details> rows, one open by default, and an Expand all button.
      The click handler for [data-act=acc-all] lives in drugs.js and works inside .drug-page or .acc-page. */
-  function Acc(id, title, body, open, count) {
+  function Acc(id, title, body, open, count, domId) {
     if (!body) return "";
-    return '<details class="acc" id="acc-' + id + '"' + (open ? " open" : "") + '><summary><span class="acc-t">' + esc(title) + "</span>" +
+    var el = domId || "acc-" + id, m = tabMemo[mk("acc:" + el)], def = !!open;
+    if (typeof m === "boolean") open = m;   // going back keeps the sections that were open; a fresh visit forgets them
+    return '<details class="acc" id="' + esc(el) + '"' + (def ? ' data-default-open=""' : "") + (open ? " open" : "") + '><summary><span class="acc-t">' + esc(title) + "</span>" +
       (count != null ? '<span class="acc-n">' + esc(String(count)) + "</span>" : "") + '<span class="acc-chev" aria-hidden="true">' + icon("down") + "</span></summary>" +
       '<div class="acc-body">' + body + "</div></details>";
+  }
+  /** After cached HTML is put back: open the sections remembered for this page, else the ones open by default. */
+  function syncAcc(root) {
+    (root || document).querySelectorAll("details.acc[id]").forEach(function (d) {
+      var m = tabMemo[mk("acc:" + d.id)]; d.open = typeof m === "boolean" ? m : d.hasAttribute("data-default-open");
+    });
   }
   function AccGroup(secs, tools) {
     return (tools === false ? "" : '<div class="acc-tools"><button type="button" class="acc-all" data-act="acc-all" aria-pressed="false">Expand all</button></div>') +
@@ -532,5 +545,5 @@
     ScoreCard: ScoreCard, CardList: CardList, ScaleMeter: ScaleMeter, Collapsible: Collapsible, InsightCard: InsightCard, InsightSection: InsightSection, StateCard: StateCard, INSIGHT_TYPES: INSIGHT_TYPES, CategoryCard: CategoryCard, ResultCard: ResultCard, SectionCard: SectionCard,
     PrimaryButton: PrimaryButton, SecondaryButton: SecondaryButton, Toggle: Toggle, Segmented: Segmented,
     PageHead: PageHead, TabBar: TabBar, TabPanels: TabPanels, showTab: showTab, reveal: reveal, forgetTabs: forgetTabs, syncTabs: syncTabs,
-    EmptyState: EmptyState, InfoBanner: InfoBanner, WarningBanner: WarningBanner, AlertChip: AlertChip, Notice: Notice, closeAlert: closeAlert, ErrorState: ErrorState, LoadingState: LoadingState, Section: Section, Acc: Acc, AccGroup: AccGroup };
+    EmptyState: EmptyState, InfoBanner: InfoBanner, WarningBanner: WarningBanner, AlertChip: AlertChip, Notice: Notice, closeAlert: closeAlert, ErrorState: ErrorState, LoadingState: LoadingState, Section: Section, Acc: Acc, AccGroup: AccGroup, syncAcc: syncAcc };
 })(window);

@@ -90,8 +90,8 @@ async def main():
             await pg.wait_for_selector(".field")
             check("WFNS detail is now a live calculator (Phase 6)", await pg.locator(".field").count() == 2 and await pg.locator(".result-card.tone-incomplete").count() == 1)
             await pg.screenshot(path=f"{SHOTS}/03_detail_calc.png")
-            await pg.click('.ptabs a:has-text("Guide")'); await pg.wait_for_selector(".section-card")
-            check("Calculate→Guide toggle", await hashof(pg) == "#/guide/s/wfns" and await pg.locator(".section-card").count() == 14)
+            await pg.click('.ptabs a:has-text("Guide")'); await pg.wait_for_selector("#g-sources", state="attached")
+            check("Calculate→Guide toggle", await hashof(pg) == "#/guide/s/wfns" and await pg.locator(".guide-body details.acc").count() == 14)
             check("guide has top 'Calculate' and bottom 'Calculate this score'", await pg.locator("[data-block=guide-nav-top] .btn-primary").count() == 1 and await pg.locator("[data-block=guide-nav-bottom] >> text=Calculate this score").count() == 1)
             await pg.screenshot(path=f"{SHOTS}/04_detail_guide.png")
             await pg.click("a.btn-primary >> nth=0"); await pg.wait_for_selector(".result-card")
@@ -105,7 +105,7 @@ async def main():
             r = await back(pg)
             check("back at startup root exits app (returns false)", r is False)
             # deep link back: open detail directly, back goes to parent
-            await pg.goto(U + "#/guide/s/gcs"); await pg.wait_for_selector(".section-card")
+            await pg.goto(U + "#/guide/s/gcs"); await pg.wait_for_selector("#g-sources", state="attached")
             await back(pg); await pg.wait_for_timeout(150)
             check("deep-linked detail back → its category", await hashof(pg) == "#/guide/c/consciousness")
             # app bar back button

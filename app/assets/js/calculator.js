@@ -565,14 +565,11 @@
       calculation: calculation, interpretation: interp, context: context, limitations: cards("limitation"), confounders: cards("confounder"),
       mistakes: '<ul class="insight-list">' + score.commonErrors.map(function (t) { return UI.InsightCard({ type: "warning", item: { text: t } }); }).join("") + "</ul>",
       boundaries: cards("boundary"), related: related || '<p class="lede">None listed.</p>', version: version, sources: sources };
-    // One part at a time (v0.28): the 14 sections, in their usual order, under four tabs.
-    var card = function (x) { var i = GUIDE.map(function (y) { return y[0]; }).indexOf(x); return UI.SectionCard({ id: "g-" + x, number: i + 1, title: GUIDE[i][1], body: body[x] }); };
-    return '<div class="guide-body">' + UI.TabPanels({ key: "guide", items: GUIDE_TABS.map(function (t) { return { id: t.id, body: t.sections.map(card).join("") }; }) }) + "</div>" +
+    // v0.31: the 14 sections, in their usual order, as folding sections on one sheet; Overview starts open.
+    var card = function (x) { var i = GUIDE.map(function (y) { return y[0]; }).indexOf(x); return UI.Acc(x, GUIDE[i][1], body[x], x === "overview", null, "g-" + x); };
+    return '<div class="guide-body acc-page">' + UI.AccGroup(GUIDE.map(function (y) { return card(y[0]); }).join("")) + "</div>" +
       '<div class="section guide-nav bottom" data-block="guide-nav-bottom">' + UI.PrimaryButton({ label: "Calculate this score", icon: "calculate", href: calcHref, replace: true, block: true }) + "</div>";
   }
   guideHTML.SECTIONS = GUIDE;
-  var GUIDE_TABS = [{ id: "overview", label: "Overview", sections: ["overview", "purpose", "population", "when"] }, { id: "scoring", label: "Scoring", sections: ["calculation"] },
-    { id: "results", label: "Results", sections: ["interpretation", "context", "limitations", "confounders", "mistakes", "boundaries"] }, { id: "more", label: "More", sections: ["related", "version", "sources"] }];
-
-  global.Calculator = { mount: mount, guideHTML: guideHTML, guideTabs: GUIDE_TABS.map(function (t) { return { id: t.id, label: t.label }; }) };
+  global.Calculator = { mount: mount, guideHTML: guideHTML };
 })(window);

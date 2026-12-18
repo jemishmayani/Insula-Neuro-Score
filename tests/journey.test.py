@@ -50,7 +50,7 @@ async def journey(b, name, vp, storage_dir):
     check(f"{name}: Guide opens from the result", await h(pg) == "#/guide/s/gcs")
     await shot("04_guide")
     # 8 Open related score
-    await pg.click('[data-ptabs="guide"] [data-ptab="more"]'); await pg.click('#g-related li[data-related="gcsp"] a.open'); await pg.wait_for_selector("#g-sources", state="attached")
+    await pg.evaluate("document.querySelector('#g-related').open = true"); await pg.click('#g-related li[data-related="gcsp"] a.open'); await pg.wait_for_selector("#g-sources", state="attached")
     check(f"{name}: related score opens (GCS → GCS-P guide)", await h(pg) == "#/guide/s/gcsp")
     await pg.evaluate("window.handleBack()"); await pg.wait_for_timeout(250)
     check(f"{name}: Back returns to the GCS guide", await h(pg) == "#/guide/s/gcs")
@@ -109,7 +109,7 @@ async def nav_matrix(b):
     check("nav: Guide → Calculate (bottom button)", await h(pg) == "#/calculate/s/sins")
     await pg.click('.ptabs a:has-text("Guide")'); await pg.wait_for_selector("#g-sources", state="attached")
     check("nav: Calculate → Guide (toggle)", await h(pg) == "#/guide/s/sins")
-    await pg.click('[data-ptabs="guide"] [data-ptab="more"]'); await pg.click('#g-related li[data-related="rtokuhashi"] a.alt-view'); await pg.wait_for_selector(".field")
+    await pg.evaluate("document.querySelector('#g-related').open = true"); await pg.click('#g-related li[data-related="rtokuhashi"] a.alt-view'); await pg.wait_for_selector(".field")
     check("nav: Related score → its calculator", await h(pg) == "#/calculate/s/rtokuhashi")
     await pg.evaluate("window.handleBack()"); await pg.wait_for_timeout(250); x1 = await h(pg)
     await pg.evaluate("window.handleBack()"); await pg.wait_for_timeout(250); x2 = await h(pg)

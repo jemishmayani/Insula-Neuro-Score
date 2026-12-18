@@ -77,7 +77,7 @@ async def main():
             x1 = await pg.evaluate("getComputedStyle(document.querySelector('.bottomnav')).getPropertyValue('--seg-x')")
             check("bottom navigation: the gold pill slides to the tapped tab (animation keeps running, not cut short)", sliding and mid >= 1 and x0 != x1 and await pg.locator(".bottomnav.has-thumb").count() == 1, f"{x0} → {x1}")
             await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks", state="attached")
-            await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); 
+            await pg.evaluate("document.querySelector('#acc-cs-onpaper').open = true"); 
             if await pg.locator('.cs-paper-sec .cl-btn').get_attribute("aria-expanded") == "false": await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
             w = await pg.evaluate("document.querySelector('#csf-patient').getBoundingClientRect().width")
             check("patient's name box is visible beside the title", w > 120, str(w))
@@ -134,7 +134,7 @@ async def main():
             await rm.close()
             # ---- v0.20.1: nested panel closes, refusal witness option, case-note sites ----
             await pg.goto(U + "#/consent/p/vertebroplasty"); await pg.wait_for_selector(".cs-refusal-sec", state="attached")
-            await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); await pg.click('.cs-refusal-sec > .cl-h .cl-btn'); await pg.wait_for_timeout(350)
+            await pg.evaluate("document.querySelector('#acc-cs-onpaper').open = true"); await pg.click('.cs-refusal-sec > .cl-h .cl-btn'); await pg.wait_for_timeout(350)
             await pg.click('.rf-more > .cl-h .cl-btn'); await pg.wait_for_timeout(350)
             await pg.click('.rf-more > .cl-h .cl-btn'); await pg.wait_for_timeout(400)
             check("More risks panel closes inside the open refusal section", await pg.evaluate("document.querySelector('.rf-more > .cl-body').getBoundingClientRect().height") < 2)
@@ -184,7 +184,7 @@ async def main():
             check("Evans 40/125 = 0.32, ventriculomegaly", "0.32" in await pg.inner_text("#result") and "Ventriculomegaly" in await pg.inner_text("#result"))
             # ---- v0.23.2: previews update lazily but correctly ----
             await pg.goto(U + "#/consent/p/acdf"); await pg.wait_for_selector(".cs-paper-sec", state="attached")
-            await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); 
+            await pg.evaluate("document.querySelector('#acc-cs-onpaper').open = true"); 
             if not await pg.locator(".cs-paper-sec.is-open").count(): await pg.click(".cs-paper-sec > .cl-h .cl-btn")
             if await pg.locator(".cs-refusal-sec.is-open").count(): await pg.click(".cs-refusal-sec > .cl-h .cl-btn")
             await pg.wait_for_timeout(300)

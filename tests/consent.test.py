@@ -51,7 +51,7 @@ async def main():
             bad = []
             for proc in D["procedures"]:
                 await pg.goto(U + f"#/consent/p/{proc['id']}"); await pg.wait_for_selector(".cs-risks", state="attached")
-                await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); 
+                await pg.evaluate("document.querySelector('#acc-cs-onpaper').open = true"); 
                 if not await pg.locator(".cs-paper-sec.is-open").count(): await pg.click(".cs-paper-sec > .cl-h .cl-btn")   # built on first open (v0.23.2)
                 for lc in LANGS:
                     await pg.click(f'[data-act="consent-lang"][data-value="{lc}"]'); await pg.wait_for_selector(f'[data-act="consent-lang"][data-value="{lc}"][aria-pressed="true"]')
@@ -70,14 +70,15 @@ async def main():
             check("no sources shown in the consent section", not re.search(r"Sources?:|department's consent drafts|reference hospital|hospital form", txt, re.I))
             await pg.goto(U + "#/consent/p/lumbar-fusion"); await pg.wait_for_selector(".cs-risks", state="attached")
             await pg.click('[data-act="consent-lang"][data-value="en"]')
-            en = await pg.locator(".cs-risks").first.inner_text() + await pg.locator(".cs-risks").last.inner_text()
+            en = await pg.locator(".cs-risks").first.text_content() + await pg.locator(".cs-risks").last.text_content()
             check("clinical terms in brackets (re-surgery, wound dehiscence, DVT / PE, pneumonia / atelectasis)", all(k in en for k in ["(re-surgery)", "(wound dehiscence)", "(deep vein thrombosis, DVT)", "(pulmonary embolism, PE)", "(pneumonia)", "(atelectasis)"]), en[:200])
             # ---- paper pattern ----
             await pg.goto(U + "#/consent/p/pf-tumour"); await pg.wait_for_selector(".cs-risks", state="attached")
             await pg.click('[data-act="consent-lang"][data-value="mr"]')
-            check("procedure page opens on Explain, with Risks, Checklist and On paper as tabs", await pg.locator('[data-ptabs="consent"] [data-ptab]').count() == 4
+            check("procedure page folds into Explain, Risks, Checklist and On paper, with only Explain open", await pg.locator(".cs-page details.acc").evaluate_all("es => es.map(e => e.id)") == ["acc-cs-explain", "acc-cs-risks", "acc-cs-checklist", "acc-cs-onpaper"]
+                  and await pg.locator(".cs-page details.acc[open]").evaluate_all("es => es.map(e => e.id)") == ["acc-cs-explain"] and await pg.locator('[data-ptabs="consent"]').count() == 0
                   and await pg.locator(".cs-explain-sec").is_visible() and not await pg.locator(".cs-risks-sec").is_visible())
-            await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); 
+            await pg.evaluate("document.querySelector('#acc-cs-onpaper').open = true"); 
             sec = pg.locator(".cs-paper-sec .cl-btn")
             check("'How to put this on paper' then 'Refusal / LAMA' end the page, both start closed", await sec.get_attribute("aria-expanded") == "false" and
                   await pg.evaluate("(() => { const s = [...document.querySelectorAll('.cs-stack .collapsible')]; return s[s.length-2].classList.contains('cs-paper-sec') && s[s.length-1].classList.contains('cs-refusal-sec') && !s[s.length-1].classList.contains('is-open'); })()"))
@@ -114,7 +115,7 @@ async def main():
             stored = await pg.evaluate("localStorage.getItem('ins.store.v3') || ''")
             check("typed names are never written to device storage", "Sample Patient" not in stored and "Test Doctor" not in stored)
             await pg.goto(U + "#/consent/p/vp-shunt"); await pg.wait_for_selector(".cs-risks", state="attached")
-            await pg.click('[data-act="consent-lang"][data-value="hi"]'); await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
+            await pg.click('[data-act="consent-lang"][data-value="hi"]'); await pg.evaluate("document.querySelector('#acc-cs-onpaper').open = true"); await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
             hdx = await pg.input_value("#csf-dx")
             check("Hindi diagnosis written in everyday Hindi (दिमाग), not a word-for-word translation", "दिमाग में पानी" in hdx and "मस्तिष्क" not in hdx, hdx)
             await pg.click('[data-act="consent-lang"][data-value="mr"]')
@@ -158,10 +159,10 @@ async def main():
             dots = await pg.locator(".cs-risk .cs-dot").count()
             check("every complication has a coloured dot on its left", dots == await pg.locator(".cs-risk").count() and dots > 0)
             check("dots carry their meaning in words for screen readers", await pg.locator('.cs-risk .cs-dot[aria-label]').count() == dots)
-            key = await pg.locator(".cs-key").inner_text()
+            key = await pg.locator(".cs-key").text_content()
             check("key to the dots at the end of the list (common, uncommon, rare, not stated)", all(k in key for k in ["Common", "Uncommon", "Rare", "not stated"]) and await pg.locator(".cs-tag.band-c").count() == 0)
             # ---- v0.17: relatives count ----
-            await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
+            await pg.evaluate("document.querySelector('#acc-cs-onpaper').open = true"); await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
             await pg.click('[data-act="consent-signer"][data-value="both"]')
             check("relatives stepper shown with 2 by default", await pg.locator(".cs-paper-sec .cs-nrel-n").inner_text() == "2" and await pg.locator(".cs-sign-row").count() == 5)
             await pg.click('.cs-paper-sec [data-cs-step="1"]'); await pg.click('.cs-paper-sec [data-cs-step="1"]')
@@ -203,7 +204,7 @@ async def main():
             # ---- v0.17: refusal of treatment / LAMA ----
             await pg.goto(U + "#/consent/p/craniotomy-haematoma"); await pg.wait_for_selector(".cs-risks", state="attached")
             await pg.click('[data-act="consent-lang"][data-value="en"]')
-            await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); await pg.click('.cs-refusal-sec > .cl-h .cl-btn'); await pg.wait_for_timeout(350)
+            await pg.evaluate("document.querySelector('#acc-cs-onpaper').open = true"); await pg.click('.cs-refusal-sec > .cl-h .cl-btn'); await pg.wait_for_timeout(350)
             await pg.fill("#csf-doctor-rf", "Ref Doctor"); await pg.fill("#csf-patient-rf", "Ref Patient")
             rf = await pg.locator("#rf-preview").inner_text()
             check("an empty 'alternatives' field is left out of the preview", "alternatives discussed" not in rf and "Other options, and their limits" not in rf)
@@ -256,7 +257,7 @@ async def main():
             await pg.click('[data-act="names-default"][data-name="Saved Two"]')
             check("another name can be made the default", (await pg.evaluate("JSON.parse(localStorage.getItem('ins.store.v3')).defaultDoctor")) == "Saved Two")
             await pg.reload(); await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks", state="attached")
-            await pg.click('[data-act="consent-lang"][data-value="en"]'); await pg.click('[data-ptabs="consent"] [data-ptab="paper"]'); await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
+            await pg.click('[data-act="consent-lang"][data-value="en"]'); await pg.evaluate("document.querySelector('#acc-cs-onpaper').open = true"); await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
             check("doctor and hospital prefilled from the defaults, picked from a dropdown", await pg.input_value("#csf-doctor") == "Saved Two" and await pg.evaluate("document.querySelector('#csf-doctor').tagName") == "SELECT"
                   and await pg.input_value("#csf-hospital") == "Insula Test Hospital")
             await pg.click('.cs-paper-sec [data-act="cs-namemode"][data-field="docMode"][data-value="type"]')
@@ -283,7 +284,7 @@ async def main():
             hdr = await pg.evaluate("JSON.parse(localStorage.getItem('ins.store.v3')).hospitalHeaders['Insula Test Hospital'] || ''")
             check("Settings: a header image can be uploaded for a hospital (kept as an image, shown as a preview)", hdr.startswith("data:image/jpeg;base64,"))
             await pg.goto(U + "#/consent/p/evd"); await pg.wait_for_selector(".cs-risks", state="attached")
-            await pg.click('[data-ptabs="consent"] [data-ptab="paper"]')
+            await pg.evaluate("document.querySelector('#acc-cs-onpaper').open = true")
             if await pg.locator('.cs-paper-sec .cl-btn').get_attribute("aria-expanded") == "false": await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
             await pg.evaluate("window.print = () => { window.__sheet = document.getElementById('print-root').innerHTML; }; 0")
             await pg.click('.cs-paper-sec [data-act="consent-print"]'); await pg.wait_for_timeout(100)

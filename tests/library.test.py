@@ -47,8 +47,8 @@ async def main():
                 if sid in SHOT_IDS:
                     await pg.click("#result >> text=Breakdown"); await pg.screenshot(path=f"{SHOTS}/p6_{sid}.png")
                 await pg.click('.ptabs a:has-text("Guide")'); await pg.wait_for_selector("#g-sources", state="attached")
-                n = await pg.locator(".section-card").count(); srcs = await pg.locator("#g-sources li").count()
-                ver = await pg.locator("#g-version").inner_text()
+                n = await pg.locator(".guide-body details.acc").count(); srcs = await pg.locator("#g-sources li").count()
+                ver = await pg.locator("#g-version").text_content()
                 check(f"{sid}: guide has 14 sections, version shown, {srcs} source(s)", n == 14 and srcs >= 1 and score["version"]["label"] in ver)
             # ---------- v0.10: no under-review cards anywhere; withheld scores unreachable ----------
             seen_review = []

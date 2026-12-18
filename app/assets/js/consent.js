@@ -486,22 +486,21 @@
       "</div>";
     return form_ + '<h3 class="sub-h">Preview</h3><div class="rf-paper" id="rf-preview">' + previewHTML(p, lc, "refusal") + "</div>" + outputButtons(p, "refusal");
   }
-  function blk(title, body, cls) { return '<section class="blk' + (cls ? " " + cls : "") + '">' + (title ? '<h3 class="blk-h">' + esc(title) + "</h3>" : "") + body + "</section>"; }
   function procedureBody(p, store) {
     var lc = currentLang(store), spec = DATA.specById[p.specialty];
-    var tabs = [
-      { id: "explain", label: "Explain", body: blk(null, explainHTML(p, lc), "cs-explain-sec") + (p.notes.length ? blk("Points for this procedure", bulletList(p.notes), "cs-notes-sec") : "") + (relatedHTML(p) ? blk(null, relatedHTML(p), "cs-related-sec") : "") },
-      { id: "risks", label: "Risks", count: p.risks.length, body: blk(null, risksHTML(p, lc), "cs-risks-sec") },
-      { id: "checklist", label: "Checklist", body: blk(null, DATA.checklist.map(function (c) { return '<h3 class="sub-h">' + esc(c.title) + "</h3>" + bulletList(c.items.map(function (i) { return i.text; })); }).join(""), "cs-dontforget-sec") },
-      { id: "paper", label: "On paper", body:
-          UI.Collapsible({ key: "cs-paper", title: "How to put this on paper", icon: "guide", open: false, cls: "cs-paper-sec", lazy: function () { return paperHTML(p, lc); } }) +
-          (DATA.refusal ? UI.Collapsible({ key: "cs-refusal", title: "Refusal of treatment / LAMA", icon: "warning", open: false, cls: "cs-refusal-sec", lazy: function () { return refusalHTML(p, lc); } }) : "") }
-    ];
+    // v0.31: folding sections on one sheet, Explain open first, in place of tabs
+    var secs = UI.Acc("cs-explain", "Explain to the patient", '<div class="cs-explain-sec">' + explainHTML(p, lc) + "</div>" +
+        (p.notes.length ? '<div class="cs-notes-sec"><h3 class="sub-h">Points for this procedure</h3>' + bulletList(p.notes) + "</div>" : "") +
+        (relatedHTML(p) ? '<div class="cs-related-sec">' + relatedHTML(p) + "</div>" : ""), true) +
+      UI.Acc("cs-risks", "Risks", '<div class="cs-risks-sec">' + risksHTML(p, lc) + "</div>", false, p.risks.length) +
+      UI.Acc("cs-checklist", "Before you take consent", '<div class="cs-dontforget-sec">' + DATA.checklist.map(function (c) { return '<h3 class="sub-h">' + esc(c.title) + "</h3>" + bulletList(c.items.map(function (i) { return i.text; })); }).join("") + "</div>") +
+      UI.Acc("cs-onpaper", "On paper", UI.Collapsible({ key: "cs-paper", title: "How to put this on paper", icon: "guide", open: false, cls: "cs-paper-sec", lazy: function () { return paperHTML(p, lc); } }) +
+        (DATA.refusal ? UI.Collapsible({ key: "cs-refusal", title: "Refusal of treatment / LAMA", icon: "warning", open: false, cls: "cs-refusal-sec", lazy: function () { return refusalHTML(p, lc); } }) : ""));
     var head = UI.PageHead({ cls: "detail-head cs-phead", kicker: "Consent", title: p.name, titleCls: "cs-head",
       meta: '<a href="#/consent/c/' + esc(spec.id) + '" data-nav>' + esc(spec.name) + "</a>",
-      extra: langPicker(lc, store), tabs: { key: "consent", label: "Consent sections", items: tabs } });
-    return head + '<div class="cs-stack" data-proc="' + esc(p.id) + '">' + UI.TabPanels({ key: "consent", items: tabs }) + "</div>" +
-      '<p class="fineprint">A teaching aid. Use your hospital\'s approved consent form.</p>';
+      extra: langPicker(lc, store) });
+    return '<div class="acc-page cs-page">' + head + '<div class="cs-stack" data-proc="' + esc(p.id) + '">' + UI.AccGroup(secs) + "</div>" +
+      '<p class="fineprint">A teaching aid. Use your hospital\'s approved consent form.</p></div>';
   }
 
   /* ---- form events (self-contained; only the procedure page has these controls) ---- */

@@ -46,10 +46,10 @@ async def main():
             # answers survive Calculate → Guide → Calculate
             await pick(pg, "e", "3")
             await pg.click('.ptabs a:has-text("Guide")'); await pg.wait_for_selector("#g-sources", state="attached")
-            titles = await pg.locator(".section-card > h3").evaluate_all("hs => hs.map(h => [...h.childNodes].filter(n => !(n.classList && n.classList.contains('num'))).map(n => n.textContent).join('').trim())")
+            titles = await pg.locator(".guide-body details.acc > summary .acc-t").evaluate_all("es => es.map(e => e.textContent.trim())")
             check("GCS guide: 14 sections in Phase 7 order", [t.split("\n")[-1].strip() for t in titles] == ["Overview", "Purpose", "Intended population", "When to use", "Calculation", "Interpretation", "Clinical context", "Limitations", "Confounders", "Common mistakes", "What it does not tell you", "Related scores", "Version", "Sources"], str(titles[:6]))
             check("guide interpretation lists all states as state cards", await pg.locator("#g-interpretation .state-card").count() == 4)
-            check("guide shows version + review status", "Pending" in await pg.locator("#g-version").inner_text() or "pending" in await pg.locator("#g-version").inner_text())
+            check("guide shows version + review status", "Pending" in await pg.locator("#g-version").text_content() or "pending" in await pg.locator("#g-version").text_content())
             await pg.screenshot(path=f"{SHOTS}/p3_gcs_guide.png")
             await pg.click(".btn-primary >> nth=0"); await pg.wait_for_selector(".field")
             check("answers kept in session", await pg.locator('.field[data-field="e"] .choice.is-on').count() == 1)
@@ -143,7 +143,7 @@ async def main():
             for sid in ["gcs", "nihss", "mrs", "sins"]:
                 await pg.goto(U + f"#/calculate/s/{sid}"); await pg.wait_for_selector(".field")
                 await pg.click('.ptabs a:has-text("Guide")'); await pg.wait_for_selector("#g-sources", state="attached")
-                ok1 = await pg.evaluate("location.hash") == f"#/guide/s/{sid}" and await pg.locator(".section-card").count() == 14
+                ok1 = await pg.evaluate("location.hash") == f"#/guide/s/{sid}" and await pg.locator(".guide-body details.acc").count() == 14
                 await pg.click(".btn-primary:has-text('Calculate this score') >> nth=0"); await pg.wait_for_selector(".field")
                 ok2 = await pg.evaluate("location.hash") == f"#/calculate/s/{sid}"
                 await pg.goto(U + f"#/guide/s/{sid}"); await pg.wait_for_selector("#g-sources", state="attached")

@@ -14,9 +14,10 @@ PAGES = [("calculate", "#/calculate"), ("calc-group", "#/calculate/c/stroke"), (
          ("exam", "#/exam"), ("exam-neurosurgery", "#/exam/s/neurosurgery"), ("exam-topic", "#/exam/t/nc-monro-kellie-icp-waveform"), ("drugs-protocols-new", "#/drugs/t/icp-tiers"),
          ("calc-apfel", "#/calculate/s/apfel"), ("calc-anaesthesia", "#/calculate/c/anaesthesia"),
          ("drug-diclofenac", "#/drugs/d/diclofenac"), ("drug-levetiracetam", "#/drugs/d/levetiracetam"), ("drug-temozolomide", "#/drugs/d/temozolomide"),
-         ("protocol-sah", "#/drugs/t/sah-management"), ("protocol-craniotomy", "#/drugs/t/craniotomy-anaes"), ("exam-neurology", "#/exam/s/neurology"), ("exam-neurocritical", "#/exam/s/neurocritical")]
+         ("protocol-sah", "#/drugs/t/sah-management"), ("protocol-craniotomy", "#/drugs/t/craniotomy-anaes"), ("exam-neurology", "#/exam/s/neurology"), ("exam-neurocritical", "#/exam/s/neurocritical"), ("consent-pf-tumour", "#/consent/p/pf-tumour"), ("guide-nihss", "#/guide/s/nihss")]
 # pages also shot with every folding section open (Expand all)
-EXPANDED = [("drug-diclofenac", "#/drugs/d/diclofenac"), ("drug-levetiracetam", "#/drugs/d/levetiracetam"), ("protocol-sah", "#/drugs/t/sah-management")]
+EXPANDED = [("drug-diclofenac", "#/drugs/d/diclofenac"), ("drug-levetiracetam", "#/drugs/d/levetiracetam"), ("protocol-sah", "#/drugs/t/sah-management"),
+            ("guide-gcs", "#/guide/s/gcs"), ("guide-hunthess", "#/guide/s/hunthess"), ("consent-evd", "#/consent/p/evd"), ("consent-pf-tumour", "#/consent/p/pf-tumour")]
 SEARCHES = [("search-mannitol", "#/home", "mannitol"), ("search-evd", "#/home", "evd"), ("search-gcs", "#/home", "gcs"), ("search-tb", "#/home", "tb meningitis")]
 
 async def main():

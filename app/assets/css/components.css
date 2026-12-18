@@ -1333,3 +1333,11 @@ details.acc > summary .acc-n { min-width: 26px; padding: 1px 8px; border-radius:
 .exam-spec .group-h { margin-top: var(--space-5, 1.5rem); }
 .exam-spec .acc-group + .drug-note { margin-top: var(--space-2); }
 .exam-topic .exam-rel + .exam-rel { margin-top: var(--space-3); }
+
+/* v0.31 score guides and consent pages fold too */
+details.acc { scroll-margin-top: calc(var(--appbar-height) + var(--space-4)); }
+.guide-body .acc-body p { margin: var(--space-1) 0 0; }
+.guide-body .acc-body > :first-child, .cs-page .acc-body > :first-child { margin-top: 0; }
+.cs-page .acc-body .collapsible + .collapsible { margin-top: var(--space-3); }
+.cs-page .acc-body .sub-h:first-child { margin-top: 0; }
+.cs-page .cs-stack { display: block; }
