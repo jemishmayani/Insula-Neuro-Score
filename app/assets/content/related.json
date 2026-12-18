@@ -328,9 +328,11 @@
    "members": [
     "cchr",
     "nexus",
-    "ccsr"
+    "ccsr",
+    "pecarnu2",
+    "pecarn2"
    ],
-   "description": "Validated rules for CT head and cervical spine imaging after trauma."
+   "description": "Validated rules for CT head and cervical spine imaging after trauma, in adults and children."
   },
   {
    "id": "spine-trauma",
@@ -386,9 +388,10 @@
    "members": [
     "gbsds",
     "egos",
+    "egris",
     "mrcss"
    ],
-   "description": "Disability, strength and prognosis in GBS."
+   "description": "Disability, strength, prognosis and early respiratory failure risk in GBS."
   },
   {
    "id": "nerve-injury",
@@ -402,6 +405,99 @@
     "mrc"
    ],
    "description": "Classifications of nerve injury with muscle power grading."
+  },
+  {
+   "id": "thrombolysis",
+   "title": "Thrombolysis risk",
+   "keywords": [
+    "thrombolysis",
+    "alteplase",
+    "tpa",
+    "ivt"
+   ],
+   "members": [
+    "sedan",
+    "dragon",
+    "nihss"
+   ],
+   "description": "Bleeding risk and functional outcome estimates for intravenous thrombolysis, with the NIHSS they use."
+  },
+  {
+   "id": "aneurysm-risk",
+   "title": "Aneurysms and SAH risk",
+   "keywords": [
+    "aneurysm",
+    "vasospasm",
+    "dci"
+   ],
+   "members": [
+    "phases",
+    "vasograde",
+    "ottawasah",
+    "raymondroy"
+   ],
+   "description": "Rupture risk of unruptured aneurysms, delayed cerebral ischaemia risk after SAH, and the headache rule for suspected SAH."
+  },
+  {
+   "id": "airway",
+   "title": "Airway assessment",
+   "keywords": [
+    "airway",
+    "intubation",
+    "anaesthesia",
+    "anesthesia"
+   ],
+   "members": [
+    "mallampati",
+    "cormack"
+   ],
+   "description": "Bedside oropharyngeal class and the laryngoscopic view, recorded together for airway planning."
+  },
+  {
+   "id": "periop",
+   "title": "Perioperative risk",
+   "keywords": [
+    "perioperative",
+    "preoperative",
+    "anaesthesia",
+    "anesthesia"
+   ],
+   "members": [
+    "rcri",
+    "apfel"
+   ],
+   "description": "Pre-operative cardiac risk and postoperative nausea and vomiting risk."
+  },
+  {
+   "id": "paeds-head",
+   "title": "Paediatric head injury",
+   "keywords": [
+    "paediatric",
+    "pediatric",
+    "child",
+    "head injury"
+   ],
+   "members": [
+    "pecarnu2",
+    "pecarn2",
+    "gcs"
+   ],
+   "description": "PECARN rules for children under 2 and aged 2 or over, with the GCS they use."
+  },
+  {
+   "id": "caa",
+   "title": "Cerebral amyloid angiopathy",
+   "keywords": [
+    "caa",
+    "amyloid",
+    "microbleeds"
+   ],
+   "members": [
+    "boston2",
+    "fazekas",
+    "ich"
+   ],
+   "description": "Boston v2.0 criteria with white matter grading and ICH severity."
   }
  ]
 }

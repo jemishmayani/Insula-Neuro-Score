@@ -1,0 +1,339 @@
+{
+ "contentVersion": "6.0.0",
+ "lastReviewed": "2026-12-18",
+ "reviewStatus": "Drafted from verified sources; pending independent clinician review before clinical release.",
+ "aliases": [
+  "pecarn",
+  "paediatric head injury",
+  "pediatric head injury",
+  "child head injury",
+  "head ct child",
+  "citbi",
+  "pecarn under 2",
+  "infant head injury",
+  "toddler head injury"
+ ],
+ "scoringRules": [],
+ "consistencyRules": [],
+ "commonErrors": [
+  "Using the wrong age-group rule.",
+  "Applying the rule when the GCS is below 14.",
+  "Ignoring the severe mechanism definition."
+ ],
+ "relatedScores": [
+  {
+   "id": "pecarn2",
+   "relation": "Rule for 2 years and older"
+  },
+  {
+   "id": "gcs",
+   "relation": "Consciousness"
+  },
+  {
+   "id": "cchr",
+   "relation": "Adult head CT rule"
+  }
+ ],
+ "id": "pecarnu2",
+ "name": "PECARN Head Injury Rule (under 2 years)",
+ "abbreviation": "PECARN <2 y",
+ "category": "tbi",
+ "subcategory": "Imaging decision rule",
+ "specialties": [
+  "Emergency Medicine",
+  "Paediatrics",
+  "Paediatric Neurosurgery",
+  "Trauma"
+ ],
+ "version": {
+  "label": "PECARN head trauma rule (Kuppermann et al. 2009): under 2 years",
+  "detail": "Higher-risk: GCS 14 or other signs of altered mental status, or palpable skull fracture (CT recommended). Intermediate-risk: occipital, parietal or temporal scalp haematoma, loss of consciousness for 5 seconds or more, severe mechanism, or not acting normally according to the parent (observation or CT). None: very low risk."
+ },
+ "purpose": "Identifies children with minor blunt head trauma at very low risk of clinically important traumatic brain injury, in whom CT can usually be avoided.",
+ "intendedPopulation": "Children under 2 years with blunt head trauma, GCS 14–15, presenting within 24 hours.",
+ "resultPresentation": {
+  "type": "decision-rule",
+  "typeLabel": "Decision rule result",
+  "meter": false
+ },
+ "calculatorNotice": {
+  "tone": "warning",
+  "title": "Check age group and applicability",
+  "message": "Use the rule for the child's age group. Not for penetrating trauma, known brain tumour or pre-existing neurological disorders that complicate assessment."
+ },
+ "inputDefinitions": [
+  {
+   "id": "applies",
+   "type": "single",
+   "label": "Does the rule apply?",
+   "short": "Applies",
+   "options": [
+    {
+     "value": "yes",
+     "label": "Yes: under 2 years, blunt head trauma, GCS 14–15, within 24 hours",
+     "points": 1,
+     "code": "yes"
+    },
+    {
+     "value": "no",
+     "label": "No: outside the rule",
+     "points": 0,
+     "code": "no",
+     "detail": "e.g. penetrating trauma, known brain tumour, pre-existing neurological disorder that complicates assessment, or neuroimaging already done elsewhere."
+    }
+   ]
+  },
+  {
+   "id": "ams",
+   "type": "single",
+   "label": "GCS 14 or other signs of altered mental status",
+   "short": "Altered mental status",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ],
+   "help": "GCS 14, or agitation, somnolence, repetitive questioning or slow response to verbal communication."
+  },
+  {
+   "id": "skull",
+   "type": "single",
+   "label": "Palpable skull fracture",
+   "short": "Palpable fracture",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "haem",
+   "type": "single",
+   "label": "Occipital, parietal or temporal scalp haematoma",
+   "short": "Non-frontal haematoma",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "loc",
+   "type": "single",
+   "label": "Loss of consciousness for 5 seconds or more",
+   "short": "LOC ≥5 s",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "mech",
+   "type": "single",
+   "label": "Severe mechanism of injury",
+   "short": "Severe mechanism",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ],
+   "help": "Vehicle crash with ejection, death of another passenger or rollover; pedestrian or unhelmeted cyclist struck by a motor vehicle; fall over 0.9 m (3 feet); head struck by a high-impact object."
+  },
+  {
+   "id": "beh",
+   "type": "single",
+   "label": "Not acting normally according to the parent",
+   "short": "Not acting normally",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  }
+ ],
+ "components": [
+  {
+   "id": "c_app",
+   "label": "Applicability",
+   "inputs": [
+    "applies"
+   ]
+  },
+  {
+   "id": "high",
+   "label": "Higher-risk findings",
+   "inputs": [
+    "ams",
+    "skull"
+   ]
+  },
+  {
+   "id": "mid",
+   "label": "Intermediate-risk findings",
+   "inputs": [
+    "haem",
+    "loc",
+    "mech",
+    "beh"
+   ]
+  }
+ ],
+ "calculationMethod": {
+  "type": "expression",
+  "expression": "applies == 0 ? 0 : (high > 0 ? 3 : (mid > 0 ? 2 : 1))",
+  "range": {
+   "min": 0,
+   "max": 3
+  },
+  "display": "{total == 0 ? 'Not applicable' : total == 3 ? 'CT recommended' : total == 2 ? 'Observation or CT' : 'Very low risk'}",
+  "share": "PECARN <2 y: {total == 0 ? 'rule not applicable' : total == 3 ? 'higher-risk finding, CT recommended by the rule' : total == 2 ? 'intermediate-risk finding, observation or CT' : 'very low risk, CT not recommended by the rule'}"
+ },
+ "interpretationRules": [
+  {
+   "when": "total == 0",
+   "state": "na"
+  },
+  {
+   "when": "total == 3",
+   "state": "high"
+  },
+  {
+   "when": "total == 2",
+   "state": "mid"
+  },
+  {
+   "state": "low"
+  }
+ ],
+ "resultStates": [
+  {
+   "id": "na",
+   "tone": "informational",
+   "label": "Rule not applicable",
+   "summary": "The child is outside the population in which the rule was derived.",
+   "detail": "Use clinical judgement and local protocol."
+  },
+  {
+   "id": "high",
+   "tone": "high",
+   "label": "CT recommended by the rule",
+   "summary": "A higher-risk finding is present. In the derivation study the risk of clinically important brain injury in this group was about 4.4%.",
+   "detail": "Assess according to the clinical situation and local protocol."
+  },
+  {
+   "id": "mid",
+   "tone": "moderate",
+   "label": "Observation or CT",
+   "summary": "An intermediate-risk finding without a higher-risk finding. The rule suggests observation or CT, guided by clinical factors.",
+   "detail": "Factors favouring CT include multiple findings, worsening symptoms or signs during observation, clinician experience and parental preference, and age under 3 months."
+  },
+  {
+   "id": "low",
+   "tone": "low",
+   "label": "Very low risk",
+   "summary": "None of the rule's findings: very low risk of clinically important brain injury; the rule does not recommend CT.",
+   "detail": "Clinical judgement, safety-netting and observation still apply."
+  }
+ ],
+ "clinicalContext": [
+  {
+   "text": "Derived and validated in over 42,000 children at 25 North American emergency departments; clinically important brain injury meant death, neurosurgery, intubation for more than 24 hours or admission for 2 or more nights for the injury.",
+   "importance": "major"
+  },
+  {
+   "text": "Separate rules for children under 2 and aged 2 or over."
+  }
+ ],
+ "clinicalInsights": [
+  {
+   "when": "total == 1",
+   "text": "No finding present: in validation the rule's negative predictive value was close to 100%."
+  },
+  {
+   "text": "Severe mechanism: vehicle crash with ejection, death of another passenger or rollover; pedestrian or unhelmeted cyclist struck by a motor vehicle; fall over 0.9 m (3 feet); or head struck by a high-impact object."
+  }
+ ],
+ "limitations": [
+  {
+   "text": "Applies only to blunt trauma with GCS 14–15 within 24 hours; not to penetrating trauma or children with conditions that complicate assessment.",
+   "importance": "major"
+  },
+  "The intermediate group needs judgement; the rule does not decide for it.",
+  "Validated in North American emergency departments; local guidance (for example NICE) uses different criteria."
+ ],
+ "confounders": [
+  {
+   "factor": "Non-accidental injury",
+   "effect": "Histories may be unreliable; follow safeguarding pathways."
+  },
+  {
+   "factor": "Intoxication or post-ictal state",
+   "effect": "Makes mental status hard to judge."
+  }
+ ],
+ "whatItDoesNotTellYou": [
+  "Need for admission.",
+  "C-spine status.",
+  "Safeguarding concerns."
+ ],
+ "guideSections": {
+  "what": "A decision rule sorting children with minor blunt head trauma into CT recommended, observation or CT, and very low risk groups.",
+  "whenToUse": "Children under 2 years with blunt head trauma, GCS 14–15, within 24 hours.",
+  "howToPerform": "Confirm the rule applies. Check the higher-risk findings first, then the intermediate-risk findings.",
+  "clinicalContext": "Supports, and does not replace, clinical judgement, observation and local protocol."
+ },
+ "sources": [
+  {
+   "citation": "Kuppermann N, Holmes JF, Dayan PS, et al. Identification of children at very low risk of clinically-important brain injuries after head trauma: a prospective cohort study. Lancet. 2009;374(9696):1160-1170.",
+   "doi": "10.1016/S0140-6736(09)61558-0"
+  }
+ ],
+ "licensing": {
+  "status": "Published decision rule with attribution",
+  "note": "No reproduction restrictions identified."
+ },
+ "itemType": "rule"
+}

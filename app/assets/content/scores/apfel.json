@@ -1,0 +1,293 @@
+{
+ "contentVersion": "6.0.0",
+ "lastReviewed": "2026-12-18",
+ "reviewStatus": "Drafted from verified sources; pending independent clinician review before clinical release.",
+ "aliases": [
+  "apfel",
+  "ponv",
+  "postoperative nausea",
+  "post operative nausea and vomiting",
+  "nausea vomiting risk",
+  "antiemetic"
+ ],
+ "scoringRules": [],
+ "consistencyRules": [],
+ "commonErrors": [
+  "Counting a former smoker as a smoker (the factor is current non-smoking).",
+  "Forgetting that opioids refers to the expected postoperative use."
+ ],
+ "relatedScores": [
+  {
+   "id": "rcri",
+   "relation": "Perioperative cardiac risk"
+  },
+  {
+   "id": "mallampati",
+   "relation": "Airway assessment before anaesthesia"
+  }
+ ],
+ "id": "apfel",
+ "name": "Simplified Apfel Score for Postoperative Nausea and Vomiting",
+ "abbreviation": "Apfel",
+ "category": "anaesthesia",
+ "subcategory": "PONV risk",
+ "specialties": [
+  "Neuro Anaesthesia",
+  "Anaesthesia",
+  "Neurosurgery"
+ ],
+ "version": {
+  "label": "Simplified risk score (Apfel et al. 1999)",
+  "detail": "One point each for female sex, non-smoker, history of postoperative nausea and vomiting or motion sickness, and postoperative opioids. Incidence of PONV within 24 hours with 0, 1, 2, 3 and 4 factors: about 10%, 21%, 39%, 61% and 79%."
+ },
+ "purpose": "Estimates the risk of postoperative nausea and vomiting in adults having general anaesthesia.",
+ "intendedPopulation": "Adults having inhalational general anaesthesia.",
+ "resultPresentation": {
+  "type": "prognostic-category",
+  "typeLabel": "PONV risk group",
+  "meter": true
+ },
+ "inputDefinitions": [
+  {
+   "id": "fem",
+   "type": "single",
+   "label": "Female sex",
+   "short": "Female",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "ns",
+   "type": "single",
+   "label": "Non-smoker",
+   "short": "Non-smoker",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "hx",
+   "type": "single",
+   "label": "History of postoperative nausea and vomiting or motion sickness",
+   "short": "PONV/motion sickness",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "op",
+   "type": "single",
+   "label": "Postoperative opioids expected",
+   "short": "Postoperative opioids",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  }
+ ],
+ "calculationMethod": {
+  "type": "sum",
+  "range": {
+   "min": 0,
+   "max": 4
+  },
+  "display": "{total}/4",
+  "share": "Apfel {total}/4"
+ },
+ "interpretationRules": [
+  {
+   "when": "total <= 0",
+   "state": "t0"
+  },
+  {
+   "when": "total <= 1",
+   "state": "t1"
+  },
+  {
+   "when": "total <= 2",
+   "state": "t2"
+  },
+  {
+   "when": "total <= 3",
+   "state": "t3"
+  },
+  {
+   "state": "t4"
+  }
+ ],
+ "resultStates": [
+  {
+   "id": "t0",
+   "tone": "low",
+   "label": "{total} of 4 risk factors",
+   "summary": "Incidence of nausea or vomiting within 24 hours in the original cohorts: about 10%.",
+   "range": "0",
+   "detail": "Observed in adults having inhalational general anaesthesia without antiemetic prophylaxis. Plan prophylaxis according to local guidance.",
+   "min": 0,
+   "max": 0
+  },
+  {
+   "id": "t1",
+   "tone": "low",
+   "label": "{total} of 4 risk factors",
+   "summary": "Incidence of nausea or vomiting within 24 hours in the original cohorts: about 21%.",
+   "range": "1",
+   "detail": "Observed in adults having inhalational general anaesthesia without antiemetic prophylaxis. Plan prophylaxis according to local guidance.",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "id": "t2",
+   "tone": "mild",
+   "label": "{total} of 4 risk factors",
+   "summary": "Incidence of nausea or vomiting within 24 hours in the original cohorts: about 39%.",
+   "range": "2",
+   "detail": "Observed in adults having inhalational general anaesthesia without antiemetic prophylaxis. Plan prophylaxis according to local guidance.",
+   "min": 2,
+   "max": 2
+  },
+  {
+   "id": "t3",
+   "tone": "moderate",
+   "label": "{total} of 4 risk factors",
+   "summary": "Incidence of nausea or vomiting within 24 hours in the original cohorts: about 61%.",
+   "range": "3",
+   "detail": "Observed in adults having inhalational general anaesthesia without antiemetic prophylaxis. Plan prophylaxis according to local guidance.",
+   "min": 3,
+   "max": 3
+  },
+  {
+   "id": "t4",
+   "tone": "high",
+   "label": "{total} of 4 risk factors",
+   "summary": "Incidence of nausea or vomiting within 24 hours in the original cohorts: about 79%.",
+   "range": "4",
+   "detail": "Observed in adults having inhalational general anaesthesia without antiemetic prophylaxis. Plan prophylaxis according to local guidance.",
+   "min": 4,
+   "max": 4
+  }
+ ],
+ "clinicalContext": [
+  {
+   "text": "Four easily obtained factors; risk rises with each factor present.",
+   "importance": "major"
+  },
+  {
+   "text": "Developed and cross-validated in two centres (Finland and Germany)."
+  }
+ ],
+ "clinicalInsights": [
+  {
+   "when": "total >= 3",
+   "text": "High risk group: plan prophylaxis according to local PONV guidance."
+  },
+  {
+   "text": "Vomiting and retching after craniotomy can raise intracranial and blood pressure; record the risk at the pre-operative visit."
+  }
+ ],
+ "limitations": [
+  {
+   "text": "Derived in adults having volatile anaesthesia without prophylaxis; not validated for children.",
+   "importance": "major"
+  },
+  "Moderate discrimination; many high-risk patients do not vomit.",
+  "Type and duration of surgery are not included."
+ ],
+ "confounders": [
+  {
+   "factor": "Anaesthetic technique",
+   "effect": "Total intravenous anaesthesia lowers baseline risk."
+  },
+  {
+   "factor": "Prophylaxis given",
+   "effect": "The original incidences are without antiemetics."
+  }
+ ],
+ "whatItDoesNotTellYou": [
+  "Which antiemetic to use.",
+  "Risk after discharge.",
+  "Risk in children."
+ ],
+ "guideSections": {
+  "what": "A count of four risk factors (female, non-smoker, previous PONV or motion sickness, postoperative opioids) for postoperative nausea and vomiting.",
+  "whenToUse": "Pre-operative assessment before general anaesthesia.",
+  "howToPerform": "Ask about each factor and count those present (0–4).",
+  "clinicalContext": "Used to plan antiemetic prophylaxis according to local guidance."
+ },
+ "sources": [
+  {
+   "citation": "Apfel CC, Läärä E, Koivuranta M, Greim CA, Roewer N. A simplified risk score for predicting postoperative nausea and vomiting: conclusions from cross-validations between two centers. Anesthesiology. 1999;91(3):693-700."
+  }
+ ],
+ "licensing": {
+  "status": "Published score with attribution",
+  "note": "No reproduction restrictions identified."
+ },
+ "components": [
+  {
+   "id": "c_fem",
+   "label": "Female sex",
+   "inputs": [
+    "fem"
+   ]
+  },
+  {
+   "id": "c_ns",
+   "label": "Non-smoker",
+   "inputs": [
+    "ns"
+   ]
+  },
+  {
+   "id": "c_hx",
+   "label": "History of postoperative nausea and vomiting or motion sickness",
+   "inputs": [
+    "hx"
+   ]
+  },
+  {
+   "id": "c_op",
+   "label": "Postoperative opioids expected",
+   "inputs": [
+    "op"
+   ]
+  }
+ ],
+ "itemType": "score"
+}

@@ -1,0 +1,128 @@
+{
+ "scoreId": "ottawasah",
+ "cases": [
+  {
+   "name": "not applicable",
+   "answers": {
+    "applies": "no",
+    "c1": "yes",
+    "c2": "no",
+    "c3": "no",
+    "c4": "no",
+    "c5": "no",
+    "c6": "no"
+   },
+   "expect": {
+    "total": 0,
+    "state": "na",
+    "display": "Not applicable"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "applies = no → 0 regardless of criteria",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "rule negative",
+   "answers": {
+    "applies": "yes",
+    "c1": "no",
+    "c2": "no",
+    "c3": "no",
+    "c4": "no",
+    "c5": "no",
+    "c6": "no"
+   },
+   "expect": {
+    "total": 1,
+    "state": "neg",
+    "tone": "low"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "applies, 0 criteria → 1",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "age 40 only",
+   "answers": {
+    "applies": "yes",
+    "c1": "yes",
+    "c2": "no",
+    "c3": "no",
+    "c4": "no",
+    "c5": "no",
+    "c6": "no"
+   },
+   "expect": {
+    "total": 2,
+    "state": "pos"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1 criterion → 2",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "limited neck flexion only",
+   "answers": {
+    "applies": "yes",
+    "c1": "no",
+    "c2": "no",
+    "c3": "no",
+    "c4": "no",
+    "c5": "no",
+    "c6": "yes"
+   },
+   "expect": {
+    "total": 2,
+    "state": "pos"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1 criterion → 2",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "all six",
+   "answers": {
+    "applies": "yes",
+    "c1": "yes",
+    "c2": "yes",
+    "c3": "yes",
+    "c4": "yes",
+    "c5": "yes",
+    "c6": "yes"
+   },
+   "expect": {
+    "total": 2,
+    "state": "pos",
+    "display": "Investigate"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "6 criteria → 2",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "missing",
+   "answers": {
+    "applies": "yes"
+   },
+   "expect": {
+    "status": "incomplete",
+    "missing": 6
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "6 missing",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  }
+ ]
+}

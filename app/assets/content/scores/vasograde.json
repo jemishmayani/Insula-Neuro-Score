@@ -1,0 +1,272 @@
+{
+ "contentVersion": "6.0.0",
+ "lastReviewed": "2026-12-18",
+ "reviewStatus": "Drafted from verified sources; pending independent clinician review before clinical release.",
+ "aliases": [
+  "vasograde",
+  "dci",
+  "delayed cerebral ischaemia",
+  "delayed cerebral ischemia",
+  "vasospasm risk",
+  "sah vasospasm"
+ ],
+ "scoringRules": [],
+ "consistencyRules": [],
+ "commonErrors": [
+  "Forcing an unassigned combination into a colour.",
+  "Using a delayed CT for the modified Fisher grade."
+ ],
+ "relatedScores": [
+  {
+   "id": "wfns",
+   "relation": "Clinical grade used"
+  },
+  {
+   "id": "mfisher",
+   "relation": "CT grade used"
+  },
+  {
+   "id": "hunthess",
+   "relation": "Alternative clinical grade"
+  }
+ ],
+ "id": "vasograde",
+ "name": "VASOGRADE",
+ "abbreviation": "VASOGRADE",
+ "category": "sah",
+ "subcategory": "Delayed cerebral ischaemia risk",
+ "specialties": [
+  "Neurocritical Care",
+  "Neurosurgery",
+  "Neurology"
+ ],
+ "version": {
+  "label": "VASOGRADE (de Oliveira Manoel et al. 2015)",
+  "detail": "Green: WFNS I–II with modified Fisher 1–2. Yellow: WFNS I–III with modified Fisher 3–4. Red: WFNS IV–V, whatever the modified Fisher grade. Combinations outside these definitions (for example WFNS III with modified Fisher 1–2) are not assigned a colour in the original paper."
+ },
+ "purpose": "Groups patients with aneurysmal subarachnoid haemorrhage by risk of delayed cerebral ischaemia, from the WFNS grade and the modified Fisher grade.",
+ "intendedPopulation": "Adults with aneurysmal subarachnoid haemorrhage at presentation.",
+ "resultPresentation": {
+  "type": "prognostic-category",
+  "typeLabel": "Delayed cerebral ischaemia risk group",
+  "meter": false
+ },
+ "calculatorNotice": {
+  "tone": "info",
+  "title": "Two grades combined",
+  "message": "Enter the WFNS clinical grade and the modified Fisher CT grade at presentation."
+ },
+ "inputDefinitions": [
+  {
+   "id": "wfns",
+   "type": "single",
+   "label": "WFNS grade",
+   "short": "WFNS",
+   "options": [
+    {
+     "value": "1",
+     "label": "WFNS I",
+     "points": 1,
+     "code": "I"
+    },
+    {
+     "value": "2",
+     "label": "WFNS II",
+     "points": 2,
+     "code": "II"
+    },
+    {
+     "value": "3",
+     "label": "WFNS III",
+     "points": 3,
+     "code": "III"
+    },
+    {
+     "value": "4",
+     "label": "WFNS IV",
+     "points": 4,
+     "code": "IV"
+    },
+    {
+     "value": "5",
+     "label": "WFNS V",
+     "points": 5,
+     "code": "V"
+    }
+   ]
+  },
+  {
+   "id": "mf",
+   "type": "single",
+   "label": "Modified Fisher grade",
+   "short": "mFisher",
+   "options": [
+    {
+     "value": "0",
+     "label": "Modified Fisher 0",
+     "points": 0,
+     "code": "0",
+     "detail": "No SAH or IVH"
+    },
+    {
+     "value": "1",
+     "label": "Modified Fisher 1",
+     "points": 1,
+     "code": "1",
+     "detail": "Thin SAH, no IVH"
+    },
+    {
+     "value": "2",
+     "label": "Modified Fisher 2",
+     "points": 2,
+     "code": "2",
+     "detail": "Thin SAH with IVH"
+    },
+    {
+     "value": "3",
+     "label": "Modified Fisher 3",
+     "points": 3,
+     "code": "3",
+     "detail": "Thick SAH, no IVH"
+    },
+    {
+     "value": "4",
+     "label": "Modified Fisher 4",
+     "points": 4,
+     "code": "4",
+     "detail": "Thick SAH with IVH"
+    }
+   ]
+  }
+ ],
+ "calculationMethod": {
+  "type": "expression",
+  "expression": "wfns >= 4 ? 3 : (mf >= 3 && wfns <= 3 ? 2 : (mf >= 1 && mf <= 2 && wfns <= 2 ? 1 : 0))",
+  "range": {
+   "min": 0,
+   "max": 3
+  },
+  "formula": "WFNS {wfns_code} + modified Fisher {mf_code}",
+  "display": "{total == 1 ? 'Green' : total == 2 ? 'Yellow' : total == 3 ? 'Red' : 'Not assigned'}",
+  "share": "VASOGRADE {total == 1 ? 'green' : total == 2 ? 'yellow' : total == 3 ? 'red' : 'not assigned'} (WFNS {wfns_code}, modified Fisher {mf_code})"
+ },
+ "interpretationRules": [
+  {
+   "when": "total == 1",
+   "state": "green"
+  },
+  {
+   "when": "total == 2",
+   "state": "yellow"
+  },
+  {
+   "when": "total == 3",
+   "state": "red"
+  },
+  {
+   "state": "none"
+  }
+ ],
+ "resultStates": [
+  {
+   "id": "green",
+   "tone": "low",
+   "label": "Green",
+   "summary": "WFNS I–II with modified Fisher 1–2: the reference (lowest) risk group for delayed cerebral ischaemia."
+  },
+  {
+   "id": "yellow",
+   "tone": "moderate",
+   "label": "Yellow",
+   "summary": "WFNS I–III with modified Fisher 3–4. In the validation study the odds of delayed cerebral ischaemia were not significantly higher than green (OR 1.31, 95% CI 0.77–2.23)."
+  },
+  {
+   "id": "red",
+   "tone": "high",
+   "label": "Red",
+   "summary": "WFNS IV–V. In the validation study the odds of delayed cerebral ischaemia were about three times those of green (OR 3.19, 95% CI 2.07–4.50).",
+   "detail": "A group-level association; monitor every patient with SAH for delayed cerebral ischaemia according to local protocol."
+  },
+  {
+   "id": "none",
+   "tone": "informational",
+   "label": "Not assigned",
+   "summary": "This combination of WFNS and modified Fisher grades is not assigned a VASOGRADE colour in the original paper.",
+   "detail": "Report the two grades separately."
+  }
+ ],
+ "clinicalContext": [
+  {
+   "text": "A simple traffic-light summary of the two grades already recorded at presentation; validated in 746 patients from three trials and one hospital series.",
+   "importance": "major"
+  },
+  {
+   "text": "Discrimination was modest (AUC 0.63)."
+  }
+ ],
+ "clinicalInsights": [
+  {
+   "when": "total == 0",
+   "text": "Unassigned combinations include WFNS III with modified Fisher 1–2 and modified Fisher 0 with WFNS I–III."
+  },
+  {
+   "text": "Delayed cerebral ischaemia can occur in any group; the grade does not replace clinical and imaging monitoring."
+  }
+ ],
+ "limitations": [
+  {
+   "text": "Modest discrimination: many patients in the red group do not develop delayed cerebral ischaemia, and some in the green group do.",
+   "importance": "major"
+  },
+  "Some WFNS and modified Fisher combinations have no colour.",
+  "The definition of delayed cerebral ischaemia varied between the source studies."
+ ],
+ "confounders": [
+  {
+   "factor": "Timing of grading",
+   "effect": "WFNS after resuscitation can differ from the grade on arrival."
+  },
+  {
+   "factor": "CT timing",
+   "effect": "Blood clears over days; late CT underestimates the modified Fisher grade."
+  }
+ ],
+ "whatItDoesNotTellYou": [
+  "Which patient will develop delayed cerebral ischaemia.",
+  "Functional outcome.",
+  "Treatment choices."
+ ],
+ "guideSections": {
+  "what": "Three risk groups (green, yellow, red) for delayed cerebral ischaemia, combining the WFNS and modified Fisher grades.",
+  "whenToUse": "At presentation with aneurysmal SAH, to summarise delayed cerebral ischaemia risk.",
+  "howToPerform": "Record the WFNS grade and the modified Fisher grade on the presentation CT. WFNS IV–V is red; WFNS I–III with modified Fisher 3–4 is yellow; WFNS I–II with modified Fisher 1–2 is green.",
+  "clinicalContext": "A risk communication aid for monitoring and research."
+ },
+ "sources": [
+  {
+   "citation": "de Oliveira Manoel AL, Jaja BN, Germans MR, et al. The VASOGRADE: a simple grading scale for prediction of delayed cerebral ischemia after subarachnoid hemorrhage. Stroke. 2015;46(7):1826-1831.",
+   "doi": "10.1161/STROKEAHA.115.008728"
+  }
+ ],
+ "licensing": {
+  "status": "Published grading with attribution",
+  "note": "No reproduction restrictions identified."
+ },
+ "components": [
+  {
+   "id": "c_wfns",
+   "label": "WFNS grade",
+   "inputs": [
+    "wfns"
+   ]
+  },
+  {
+   "id": "c_mf",
+   "label": "Modified Fisher grade",
+   "inputs": [
+    "mf"
+   ]
+  }
+ ],
+ "itemType": "classification"
+}

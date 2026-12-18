@@ -25,6 +25,10 @@
   {
    "id": "hunthess",
    "relation": "Clinical grade"
+  },
+  {
+   "id": "vasograde",
+   "relation": "Combined with WFNS for DCI risk"
   }
  ],
  "id": "mfisher",

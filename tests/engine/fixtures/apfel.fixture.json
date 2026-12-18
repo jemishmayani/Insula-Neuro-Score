@@ -1,0 +1,113 @@
+{
+ "scoreId": "apfel",
+ "cases": [
+  {
+   "name": "none",
+   "answers": {
+    "fem": "no",
+    "ns": "no",
+    "hx": "no",
+    "op": "no"
+   },
+   "expect": {
+    "total": 0,
+    "state": "t0",
+    "display": "0/4"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "0 factors",
+    "source": "Apfel 1999 simplified score"
+   }
+  },
+  {
+   "name": "one",
+   "answers": {
+    "fem": "yes",
+    "ns": "no",
+    "hx": "no",
+    "op": "no"
+   },
+   "expect": {
+    "total": 1,
+    "state": "t1"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1 factor",
+    "source": "Apfel 1999 simplified score"
+   }
+  },
+  {
+   "name": "two",
+   "answers": {
+    "fem": "yes",
+    "ns": "yes",
+    "hx": "no",
+    "op": "no"
+   },
+   "expect": {
+    "total": 2,
+    "state": "t2",
+    "tone": "mild"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "2 factors",
+    "source": "Apfel 1999 simplified score"
+   }
+  },
+  {
+   "name": "three",
+   "answers": {
+    "fem": "yes",
+    "ns": "yes",
+    "hx": "no",
+    "op": "yes"
+   },
+   "expect": {
+    "total": 3,
+    "state": "t3"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "3 factors",
+    "source": "Apfel 1999 simplified score"
+   }
+  },
+  {
+   "name": "four",
+   "answers": {
+    "fem": "yes",
+    "ns": "yes",
+    "hx": "yes",
+    "op": "yes"
+   },
+   "expect": {
+    "total": 4,
+    "state": "t4",
+    "tone": "high"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "4 factors",
+    "source": "Apfel 1999 simplified score"
+   }
+  },
+  {
+   "name": "missing",
+   "answers": {
+    "fem": "yes"
+   },
+   "expect": {
+    "status": "incomplete",
+    "missing": 3
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "3 missing",
+    "source": "Apfel 1999 simplified score"
+   }
+  }
+ ]
+}

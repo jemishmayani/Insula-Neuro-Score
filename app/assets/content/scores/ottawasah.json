@@ -1,0 +1,320 @@
+{
+ "contentVersion": "6.0.0",
+ "lastReviewed": "2026-12-18",
+ "reviewStatus": "Drafted from verified sources; pending independent clinician review before clinical release.",
+ "aliases": [
+  "ottawa sah",
+  "ottawa subarachnoid",
+  "sah rule",
+  "headache rule",
+  "thunderclap",
+  "acute headache",
+  "ottawa"
+ ],
+ "scoringRules": [],
+ "consistencyRules": [],
+ "commonErrors": [
+  "Applying the rule to patients with a neurological deficit or a known aneurysm.",
+  "Applying it when the headache took more than 1 hour to peak.",
+  "Treating a negative rule as permission to ignore red flags outside the rule."
+ ],
+ "relatedScores": [
+  {
+   "id": "hunthess",
+   "relation": "SAH clinical grade"
+  },
+  {
+   "id": "wfns",
+   "relation": "SAH clinical grade"
+  },
+  {
+   "id": "mfisher",
+   "relation": "SAH CT grade"
+  }
+ ],
+ "id": "ottawasah",
+ "name": "Ottawa Subarachnoid Haemorrhage Rule",
+ "abbreviation": "Ottawa SAH Rule",
+ "category": "sah",
+ "subcategory": "Headache decision rule",
+ "specialties": [
+  "Emergency Medicine",
+  "Neurology",
+  "Neurosurgery"
+ ],
+ "version": {
+  "label": "Ottawa SAH Rule (Perry et al. 2013)",
+  "detail": "For alert patients aged 15 or older with a new severe non-traumatic headache reaching maximum intensity within 1 hour. Investigate for SAH if any of six criteria is present: age 40 or older, neck pain or stiffness, witnessed loss of consciousness, onset during exertion, thunderclap headache, limited neck flexion on examination."
+ },
+ "purpose": "Identifies which patients with acute headache meet the rule's criteria for investigation for subarachnoid haemorrhage.",
+ "intendedPopulation": "Alert patients aged 15 or older with a new, severe, atraumatic headache that peaked within 1 hour.",
+ "resultPresentation": {
+  "type": "decision-rule",
+  "typeLabel": "Decision rule result",
+  "meter": false
+ },
+ "calculatorNotice": {
+  "tone": "warning",
+  "title": "Check that the rule applies",
+  "message": "Not for patients with new neurological deficits, previous aneurysm or SAH, known brain tumour or a pattern of similar recurrent headaches."
+ },
+ "inputDefinitions": [
+  {
+   "id": "applies",
+   "type": "single",
+   "label": "Does the rule apply?",
+   "short": "Applies",
+   "options": [
+    {
+     "value": "yes",
+     "label": "Yes: alert, 15 or older, new severe non-traumatic headache peaking within 1 hour",
+     "points": 1,
+     "code": "yes"
+    },
+    {
+     "value": "no",
+     "label": "No: outside the rule",
+     "points": 0,
+     "code": "no",
+     "detail": "e.g. new neurological deficit, previous aneurysm or SAH, known brain tumour, or recurrent similar headaches (3 or more episodes over more than 6 months)."
+    }
+   ]
+  },
+  {
+   "id": "c1",
+   "type": "single",
+   "label": "Age 40 years or older",
+   "short": "Age ≥40",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "c2",
+   "type": "single",
+   "label": "Neck pain or stiffness",
+   "short": "Neck pain/stiffness",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "c3",
+   "type": "single",
+   "label": "Witnessed loss of consciousness",
+   "short": "Witnessed LOC",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "c4",
+   "type": "single",
+   "label": "Onset during exertion",
+   "short": "Onset with exertion",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "c5",
+   "type": "single",
+   "label": "Thunderclap headache (pain peaking instantly)",
+   "short": "Thunderclap",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "c6",
+   "type": "single",
+   "label": "Limited neck flexion on examination",
+   "short": "Limited neck flexion",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  }
+ ],
+ "components": [
+  {
+   "id": "c_app",
+   "label": "Applicability",
+   "inputs": [
+    "applies"
+   ]
+  },
+  {
+   "id": "crit",
+   "label": "Criteria",
+   "inputs": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6"
+   ]
+  }
+ ],
+ "calculationMethod": {
+  "type": "expression",
+  "expression": "applies == 0 ? 0 : (crit > 0 ? 2 : 1)",
+  "range": {
+   "min": 0,
+   "max": 2
+  },
+  "display": "{total == 0 ? 'Not applicable' : total == 2 ? 'Investigate' : 'Rule negative'}",
+  "share": "Ottawa SAH Rule: {total == 0 ? 'rule not applicable' : total == 2 ? 'criterion present, investigation indicated by the rule' : 'no criteria present'}"
+ },
+ "interpretationRules": [
+  {
+   "when": "total == 0",
+   "state": "na"
+  },
+  {
+   "when": "total == 2",
+   "state": "pos"
+  },
+  {
+   "state": "neg"
+  }
+ ],
+ "resultStates": [
+  {
+   "id": "na",
+   "tone": "informational",
+   "label": "Rule not applicable",
+   "summary": "The patient is outside the population in which the rule was derived.",
+   "detail": "Use clinical judgement and local protocol."
+  },
+  {
+   "id": "pos",
+   "tone": "high",
+   "label": "Criterion present",
+   "summary": "At least one criterion is present: the rule's criteria for investigating SAH are met.",
+   "detail": "Investigate according to local protocol."
+  },
+  {
+   "id": "neg",
+   "tone": "low",
+   "label": "No criterion present",
+   "summary": "None of the six criteria is present: by the rule, SAH can be ruled out without further investigation.",
+   "detail": "Clinical judgement still applies; reassess if the history or examination changes."
+  }
+ ],
+ "clinicalContext": [
+  {
+   "text": "Very high sensitivity (100% in the 2013 cohort) with low specificity (about 15%): designed to rule SAH out, not in.",
+   "importance": "major"
+  },
+  {
+   "text": "Prospectively validated in a later multicentre study (CMAJ 2017)."
+  }
+ ],
+ "clinicalInsights": [
+  {
+   "when": "crit >= 1",
+   "text": "Most patients who meet the criteria do not have SAH; the rule selects patients for investigation."
+  },
+  {
+   "text": "Applicability matters most: patients with neurological deficits or known aneurysm are outside the rule and need assessment anyway."
+  }
+ ],
+ "limitations": [
+  {
+   "text": "Applies only to alert patients with a new severe headache peaking within an hour; not to those with deficits, previous SAH or aneurysm, or recurrent headaches.",
+   "importance": "major"
+  },
+  "Low specificity: many patients will be investigated.",
+  "Depends on an accurate history of onset and on examination of neck flexion."
+ ],
+ "confounders": [
+  {
+   "factor": "Uncertain onset timing",
+   "effect": "Makes it unclear whether the headache peaked within 1 hour."
+  },
+  {
+   "factor": "Neck pain from other causes",
+   "effect": "Counts as a criterion even when musculoskeletal."
+  }
+ ],
+ "whatItDoesNotTellYou": [
+  "Which investigation to use.",
+  "The cause of the headache.",
+  "The SAH grade (see WFNS, Hunt and Hess)."
+ ],
+ "guideSections": {
+  "what": "A six-criterion rule for alert patients with acute severe headache: any criterion present means investigate for SAH.",
+  "whenToUse": "New severe non-traumatic headache peaking within 1 hour in an alert patient aged 15 or older.",
+  "howToPerform": "Confirm the rule applies. Ask about age, neck pain or stiffness, witnessed collapse, exertion at onset and instant peak; examine neck flexion. Any one present meets the rule.",
+  "clinicalContext": "Supports, and does not replace, clinical judgement and local SAH pathways."
+ },
+ "sources": [
+  {
+   "citation": "Perry JJ, Stiell IG, Sivilotti ML, et al. Clinical decision rules to rule out subarachnoid hemorrhage for acute headache. JAMA. 2013;310(12):1248-1255.",
+   "doi": "10.1001/jama.2013.278018"
+  },
+  {
+   "citation": "Perry JJ, Sivilotti MLA, Sutherland J, et al. Validation of the Ottawa Subarachnoid Hemorrhage Rule in patients with acute headache. CMAJ. 2017;189(45):E1379-E1385."
+  }
+ ],
+ "licensing": {
+  "status": "Published decision rule with attribution",
+  "note": "No reproduction restrictions identified."
+ },
+ "itemType": "rule"
+}

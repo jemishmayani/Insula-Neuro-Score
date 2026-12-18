@@ -1,0 +1,148 @@
+{
+ "scoreId": "pecarnu2",
+ "cases": [
+  {
+   "name": "not applicable",
+   "answers": {
+    "applies": "no",
+    "ams": "yes",
+    "skull": "no",
+    "haem": "no",
+    "loc": "no",
+    "mech": "no",
+    "beh": "no"
+   },
+   "expect": {
+    "total": 0,
+    "state": "na"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "applies = no → 0",
+    "source": "Kuppermann 2009 rule structure"
+   }
+  },
+  {
+   "name": "very low risk",
+   "answers": {
+    "applies": "yes",
+    "ams": "no",
+    "skull": "no",
+    "haem": "no",
+    "loc": "no",
+    "mech": "no",
+    "beh": "no"
+   },
+   "expect": {
+    "total": 1,
+    "state": "low",
+    "display": "Very low risk"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "no findings → 1",
+    "source": "Kuppermann 2009 rule structure"
+   }
+  },
+  {
+   "name": "intermediate: scalp haematoma",
+   "answers": {
+    "applies": "yes",
+    "ams": "no",
+    "skull": "no",
+    "haem": "yes",
+    "loc": "no",
+    "mech": "no",
+    "beh": "no"
+   },
+   "expect": {
+    "total": 2,
+    "state": "mid"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "intermediate finding only → 2",
+    "source": "Kuppermann 2009 rule structure"
+   }
+  },
+  {
+   "name": "intermediate: not acting normally",
+   "answers": {
+    "applies": "yes",
+    "ams": "no",
+    "skull": "no",
+    "haem": "no",
+    "loc": "no",
+    "mech": "no",
+    "beh": "yes"
+   },
+   "expect": {
+    "total": 2,
+    "state": "mid"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "→ 2",
+    "source": "Kuppermann 2009 rule structure"
+   }
+  },
+  {
+   "name": "high: palpable fracture",
+   "answers": {
+    "applies": "yes",
+    "ams": "no",
+    "skull": "yes",
+    "haem": "no",
+    "loc": "no",
+    "mech": "no",
+    "beh": "no"
+   },
+   "expect": {
+    "total": 3,
+    "state": "high",
+    "display": "CT recommended"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "high-risk finding → 3",
+    "source": "Kuppermann 2009 rule structure"
+   }
+  },
+  {
+   "name": "high wins over intermediate",
+   "answers": {
+    "applies": "yes",
+    "ams": "yes",
+    "skull": "no",
+    "haem": "no",
+    "loc": "yes",
+    "mech": "yes",
+    "beh": "no"
+   },
+   "expect": {
+    "total": 3,
+    "state": "high"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "high present → 3",
+    "source": "Kuppermann 2009 rule structure"
+   }
+  },
+  {
+   "name": "missing",
+   "answers": {
+    "applies": "yes"
+   },
+   "expect": {
+    "status": "incomplete",
+    "missing": 6
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "6 missing",
+    "source": "Kuppermann 2009 rule structure"
+   }
+  }
+ ]
+}

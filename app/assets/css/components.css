@@ -1250,3 +1250,29 @@ a.xref { color: var(--color-primary-text); font-weight: var(--weight-semibold); 
 .calm .choice-pts { font-weight: var(--weight-regular); }
 .calm .segmented { border-color: var(--color-rule); }
 .blk.cs-related-sec .cs-related { margin-top: 0; }
+
+/* app-wide search (v0.29): filter chips, grouped results, "Show all" */
+.search-filter { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 0 var(--space-2); padding: 2px 0 var(--space-1); }
+.search-filter::-webkit-scrollbar { display: none; }
+.search-filter .chip { flex: none; white-space: nowrap; min-height: 40px; border-width: var(--border-width); border-color: var(--color-rule); }
+.search-filter .chip[aria-pressed="true"] { background: var(--color-primary-container); border-color: var(--color-primary-text); color: var(--color-primary-text); }
+.search-filter .chip[aria-pressed="true"] .n { color: inherit; }
+#search-results .section + .section { margin-top: var(--space-4); }
+.result-n { font-size: var(--text-sm); color: var(--color-text-muted); }
+.search-more { width: 100%; justify-content: center; margin-top: var(--space-1); background: none; border: 0; border-top: var(--border-width) solid var(--color-rule);
+  color: var(--color-primary-text); font: inherit; font-size: var(--text-sm); font-weight: var(--weight-bold); cursor: pointer; }
+
+/* exam & viva */
+.viva-tools { display: flex; justify-content: flex-end; margin-bottom: var(--space-2); }
+.viva-list { list-style: none; margin: 0; padding: 0; }
+.viva-list > li + li { border-top: var(--border-width) solid var(--color-rule); }
+.viva-q > summary { list-style: none; display: grid; grid-template-columns: auto 1fr auto; gap: var(--space-2); align-items: baseline; padding: var(--space-3) 0; cursor: pointer; min-height: var(--touch-target); }
+.viva-q > summary::-webkit-details-marker { display: none; }
+.viva-n { font-size: var(--text-sm); font-weight: var(--weight-bold); color: var(--color-primary-text); }
+.viva-t { font-weight: 600; line-height: 1.4; min-width: 0; overflow-wrap: anywhere; }
+.viva-hint { font-size: var(--text-xs, 0.75rem); color: var(--color-text-muted); }
+.viva-q[open] .viva-hint { visibility: hidden; }
+.viva-a { margin: 0 0 var(--space-3); padding: var(--space-2) var(--space-3); border-left: 3px solid var(--color-primary-text); background: var(--color-bg); line-height: 1.5; overflow-wrap: anywhere; }
+.exam-verify { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-1); }
+.exam-rel + .exam-rel { margin-top: var(--space-2); }
+.exam-rel-k { display: block; font-size: var(--text-sm); color: var(--color-text-muted); margin-bottom: var(--space-1); }

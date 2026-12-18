@@ -21,6 +21,10 @@
   {
    "id": "wfns",
    "relation": "SAH grade"
+  },
+  {
+   "id": "phases",
+   "relation": "Rupture risk of unruptured aneurysms"
   }
  ],
  "id": "raymondroy",

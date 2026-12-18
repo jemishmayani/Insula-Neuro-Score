@@ -1,0 +1,398 @@
+{
+ "contentVersion": "6.0.0",
+ "lastReviewed": "2026-12-18",
+ "reviewStatus": "Drafted from verified sources; pending independent clinician review before clinical release.",
+ "aliases": [
+  "dragon",
+  "post tpa outcome",
+  "thrombolysis outcome",
+  "alteplase outcome",
+  "stroke prognosis",
+  "ivt outcome"
+ ],
+ "scoringRules": [],
+ "consistencyRules": [],
+ "commonErrors": [
+  "Scoring the hyperdense sign and early infarct signs as two separate one-point items instead of one 0–2 item.",
+  "Using post-treatment NIHSS.",
+  "Confusing DRAGON with MRI-DRAGON."
+ ],
+ "relatedScores": [
+  {
+   "id": "sedan",
+   "relation": "Symptomatic haemorrhage risk"
+  },
+  {
+   "id": "nihss",
+   "relation": "Input: baseline NIHSS"
+  },
+  {
+   "id": "mrs",
+   "relation": "Outcome scale used"
+  }
+ ],
+ "id": "dragon",
+ "name": "DRAGON Score",
+ "abbreviation": "DRAGON",
+ "category": "stroke",
+ "subcategory": "Thrombolysis risk",
+ "specialties": [
+  "Stroke",
+  "Neurology",
+  "Emergency Medicine"
+ ],
+ "version": {
+  "label": "DRAGON (Strbian et al. 2012)",
+  "detail": "(Hyper)Dense artery sign or early infarct signs on admission CT (either 1, both 2), pre-stroke mRS over 1 (1), Age (65–79 = 1, 80 or over = 2), Glucose over 8 mmol/L (1), Onset-to-treatment over 90 minutes (1), NIHSS (5–9 = 1, 10–15 = 2, over 15 = 3). Total 0–10. Outcome at 3 months: good = mRS 0–2, miserable = mRS 5–6. Derived in 1319 patients (Helsinki), validated in 330 (Basel). The MRI-DRAGON variant is a different score."
+ },
+ "purpose": "Estimates 3-month functional outcome in ischaemic stroke treated with intravenous thrombolysis, from pre-treatment information.",
+ "intendedPopulation": "Adults with ischaemic stroke treated with intravenous alteplase (not studied in basilar artery occlusion).",
+ "resultPresentation": {
+  "type": "prognostic-category",
+  "typeLabel": "Outcome risk group",
+  "meter": true
+ },
+ "calculatorNotice": {
+  "tone": "info",
+  "title": "Pre-treatment information only",
+  "message": "Score the admission CT, pre-stroke mRS, age, glucose, onset-to-treatment time and baseline NIHSS."
+ },
+ "inputDefinitions": [
+  {
+   "id": "ct",
+   "type": "single",
+   "label": "Admission CT: hyperdense cerebral artery sign and early infarct signs",
+   "short": "CT signs",
+   "options": [
+    {
+     "value": "none",
+     "label": "Neither",
+     "points": 0,
+     "code": "neither"
+    },
+    {
+     "value": "one",
+     "label": "One of the two",
+     "points": 1,
+     "code": "one"
+    },
+    {
+     "value": "both",
+     "label": "Both",
+     "points": 2,
+     "code": "both"
+    }
+   ]
+  },
+  {
+   "id": "prem",
+   "type": "single",
+   "label": "Pre-stroke modified Rankin Scale over 1",
+   "short": "Pre-stroke mRS >1",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "type": "single",
+   "label": "Age",
+   "short": "Age",
+   "options": [
+    {
+     "value": "lt65",
+     "label": "Under 65 years",
+     "points": 0,
+     "code": "<65"
+    },
+    {
+     "value": "65",
+     "label": "65–79 years",
+     "points": 1,
+     "code": "65–79"
+    },
+    {
+     "value": "80",
+     "label": "80 years or over",
+     "points": 2,
+     "code": "≥80"
+    }
+   ]
+  },
+  {
+   "id": "glu",
+   "type": "single",
+   "label": "Baseline glucose over 8 mmol/L (over 144 mg/dL)",
+   "short": "Glucose >8",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "ott",
+   "type": "single",
+   "label": "Onset-to-treatment time over 90 minutes",
+   "short": "OTT >90 min",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "nih",
+   "type": "single",
+   "label": "Baseline NIHSS",
+   "short": "NIHSS",
+   "options": [
+    {
+     "value": "0",
+     "label": "0–4",
+     "points": 0,
+     "code": "0–4"
+    },
+    {
+     "value": "5",
+     "label": "5–9",
+     "points": 1,
+     "code": "5–9"
+    },
+    {
+     "value": "10",
+     "label": "10–15",
+     "points": 2,
+     "code": "10–15"
+    },
+    {
+     "value": "16",
+     "label": "Over 15",
+     "points": 3,
+     "code": ">15"
+    }
+   ]
+  }
+ ],
+ "calculationMethod": {
+  "type": "sum",
+  "range": {
+   "min": 0,
+   "max": 10
+  },
+  "display": "{total}",
+  "share": "DRAGON {total}"
+ },
+ "interpretationRules": [
+  {
+   "when": "total <= 1",
+   "state": "t0"
+  },
+  {
+   "when": "total <= 2",
+   "state": "t1"
+  },
+  {
+   "when": "total <= 3",
+   "state": "t2"
+  },
+  {
+   "when": "total <= 7",
+   "state": "t3"
+  },
+  {
+   "when": "total <= 8",
+   "state": "t4"
+  },
+  {
+   "state": "t5"
+  }
+ ],
+ "resultStates": [
+  {
+   "id": "t0",
+   "tone": "low",
+   "label": "DRAGON {total}",
+   "summary": "At 3 months in the original publication: good outcome (mRS 0–2) 96%, miserable outcome (mRS 5–6) 0%.",
+   "range": "0–1",
+   "detail": "A group-level association with 3-month outcome after intravenous alteplase, not an individual prediction. Integrate with the full clinical picture.",
+   "min": 0,
+   "max": 1
+  },
+  {
+   "id": "t1",
+   "tone": "low",
+   "label": "DRAGON {total}",
+   "summary": "At 3 months in the original publication: good outcome 88%, miserable outcome 2%.",
+   "range": "2",
+   "detail": "A group-level association with 3-month outcome after intravenous alteplase, not an individual prediction. Integrate with the full clinical picture.",
+   "min": 2,
+   "max": 2
+  },
+  {
+   "id": "t2",
+   "tone": "mild",
+   "label": "DRAGON {total}",
+   "summary": "At 3 months in the original publication: good outcome 74%, miserable outcome 5%.",
+   "range": "3",
+   "detail": "A group-level association with 3-month outcome after intravenous alteplase, not an individual prediction. Integrate with the full clinical picture.",
+   "min": 3,
+   "max": 3
+  },
+  {
+   "id": "t3",
+   "tone": "moderate",
+   "label": "DRAGON {total}",
+   "summary": "Intermediate scores. The original abstract does not report outcome proportions for 4–7 points; outcome worsens as the score rises.",
+   "range": "4–7",
+   "detail": "A group-level association with 3-month outcome after intravenous alteplase, not an individual prediction. Integrate with the full clinical picture.",
+   "min": 4,
+   "max": 7
+  },
+  {
+   "id": "t4",
+   "tone": "high",
+   "label": "DRAGON {total}",
+   "summary": "At 3 months in the original publication: good outcome 0%, miserable outcome 70%.",
+   "range": "8",
+   "detail": "A group-level association with 3-month outcome after intravenous alteplase, not an individual prediction. Integrate with the full clinical picture.",
+   "min": 8,
+   "max": 8
+  },
+  {
+   "id": "t5",
+   "tone": "critical",
+   "label": "DRAGON {total}",
+   "summary": "At 3 months in the original publication: good outcome 0%, miserable outcome 100%.",
+   "range": "9–10",
+   "detail": "A group-level association with 3-month outcome after intravenous alteplase, not an individual prediction. Integrate with the full clinical picture.",
+   "min": 9,
+   "max": 10
+  }
+ ],
+ "clinicalContext": [
+  {
+   "text": "Good discrimination for 3-month outcome in the derivation (AUC 0.84) and external validation (AUC 0.80) cohorts.",
+   "importance": "major"
+  },
+  {
+   "text": "The authors suggested it may help when invasive add-on treatment is being considered."
+  }
+ ],
+ "clinicalInsights": [
+  {
+   "when": "total >= 8",
+   "importance": "major",
+   "text": "High score: in the original publication no patient scoring 8–10 had a good outcome. Discuss expectations with the family alongside the full clinical picture."
+  },
+  {
+   "text": "Bleeding risk after thrombolysis is estimated by a different score (SEDAN)."
+  }
+ ],
+ "limitations": [
+  {
+   "text": "Derived in alteplase-treated patients before routine thrombectomy; outcomes with modern reperfusion may differ.",
+   "importance": "major"
+  },
+  "Not studied in basilar artery occlusion.",
+  "A group-level estimate; not for withholding treatment in an individual."
+ ],
+ "confounders": [
+  {
+   "factor": "Pre-stroke disability",
+   "effect": "A high pre-stroke mRS lowers the chance of a good outcome independent of the stroke."
+  },
+  {
+   "factor": "Time recording",
+   "effect": "Uncertain onset time changes the onset-to-treatment item."
+  }
+ ],
+ "whatItDoesNotTellYou": [
+  "Symptomatic haemorrhage risk (see SEDAN).",
+  "Outcome after thrombectomy.",
+  "Whether to treat."
+ ],
+ "guideSections": {
+  "what": "A 0–10 score of pre-treatment CT signs, pre-stroke disability, age, glucose, onset-to-treatment time and NIHSS.",
+  "whenToUse": "Ischaemic stroke treated with intravenous thrombolysis, to estimate 3-month outcome for counselling.",
+  "howToPerform": "Score each item from the pre-treatment information and sum.",
+  "clinicalContext": "A prognostic aid for counselling and research; individual decisions need the full clinical picture."
+ },
+ "sources": [
+  {
+   "citation": "Strbian D, Meretoja A, Ahlhelm FJ, et al. Predicting outcome of IV thrombolysis-treated ischemic stroke patients: the DRAGON score. Neurology. 2012;78(6):427-432."
+  }
+ ],
+ "licensing": {
+  "status": "Published score with attribution",
+  "note": "No reproduction restrictions identified."
+ },
+ "components": [
+  {
+   "id": "c_ct",
+   "label": "Admission CT: hyperdense cerebral artery sign and early infarct signs",
+   "inputs": [
+    "ct"
+   ]
+  },
+  {
+   "id": "c_prem",
+   "label": "Pre-stroke modified Rankin Scale over 1",
+   "inputs": [
+    "prem"
+   ]
+  },
+  {
+   "id": "c_age",
+   "label": "Age",
+   "inputs": [
+    "age"
+   ]
+  },
+  {
+   "id": "c_glu",
+   "label": "Baseline glucose over 8 mmol/L (over 144 mg/dL)",
+   "inputs": [
+    "glu"
+   ]
+  },
+  {
+   "id": "c_ott",
+   "label": "Onset-to-treatment time over 90 minutes",
+   "inputs": [
+    "ott"
+   ]
+  },
+  {
+   "id": "c_nih",
+   "label": "Baseline NIHSS",
+   "inputs": [
+    "nih"
+   ]
+  }
+ ],
+ "itemType": "score"
+}

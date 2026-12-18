@@ -1,0 +1,220 @@
+{
+ "contentVersion": "6.0.0",
+ "lastReviewed": "2026-12-18",
+ "reviewStatus": "Drafted from verified sources; pending independent clinician review before clinical release.",
+ "aliases": [
+  "cormack",
+  "cormack lehane",
+  "laryngoscopy grade",
+  "laryngoscopic view",
+  "intubation grade",
+  "difficult intubation",
+  "cl grade"
+ ],
+ "scoringRules": [],
+ "consistencyRules": [],
+ "commonErrors": [
+  "Reporting the grade without the device or adjuncts used.",
+  "Calling a view of the arytenoids grade 3 (it is grade 2)."
+ ],
+ "relatedScores": [
+  {
+   "id": "mallampati",
+   "relation": "Bedside airway class"
+  }
+ ],
+ "id": "cormack",
+ "name": "Cormack-Lehane Grade of Laryngoscopic View",
+ "abbreviation": "Cormack-Lehane",
+ "category": "anaesthesia",
+ "subcategory": "Airway assessment",
+ "specialties": [
+  "Neuro Anaesthesia",
+  "Anaesthesia",
+  "Neurocritical Care",
+  "Emergency Medicine"
+ ],
+ "version": {
+  "label": "Cormack and Lehane (1984), grades 1–4",
+  "detail": "Grades the best view of the larynx at direct laryngoscopy. Yentis and Lee (1998) split grade 2 into 2a (part of the glottis) and 2b (only the posterior glottis or arytenoids); that modification is noted but not combined."
+ },
+ "purpose": "Records the laryngoscopic view of the larynx during direct laryngoscopy.",
+ "intendedPopulation": "Patients having direct laryngoscopy for intubation.",
+ "resultPresentation": {
+  "type": "examination-grade",
+  "typeLabel": "Laryngoscopic grade",
+  "meter": false
+ },
+ "calculatorNotice": {
+  "tone": "info",
+  "title": "Record the best view and what helped",
+  "message": "Note the device, blade and whether external laryngeal manipulation was used, since they change the view."
+ },
+ "inputDefinitions": [
+  {
+   "id": "g",
+   "type": "single",
+   "label": "Best laryngoscopic view",
+   "short": "Grade",
+   "options": [
+    {
+     "value": "1",
+     "label": "Grade 1: Most or all of the glottis visible",
+     "points": 1,
+     "code": "1"
+    },
+    {
+     "value": "2",
+     "label": "Grade 2: Only part of the glottis visible (posterior glottis or arytenoids)",
+     "points": 2,
+     "code": "2"
+    },
+    {
+     "value": "3",
+     "label": "Grade 3: Only the epiglottis visible; no part of the glottis",
+     "points": 3,
+     "code": "3"
+    },
+    {
+     "value": "4",
+     "label": "Grade 4: Neither the glottis nor the epiglottis visible",
+     "points": 4,
+     "code": "4"
+    }
+   ]
+  }
+ ],
+ "calculationMethod": {
+  "type": "select",
+  "input": "g",
+  "range": {
+   "min": 1,
+   "max": 4
+  },
+  "display": "Grade {g_code}",
+  "share": "Cormack-Lehane grade {g_code}"
+ },
+ "interpretationRules": [
+  {
+   "when": "total == 1",
+   "state": "g1"
+  },
+  {
+   "when": "total == 2",
+   "state": "g2"
+  },
+  {
+   "when": "total == 3",
+   "state": "g3"
+  },
+  {
+   "when": "total == 4",
+   "state": "g4"
+  }
+ ],
+ "resultStates": [
+  {
+   "id": "g1",
+   "tone": "favorable",
+   "label": "Grade 1",
+   "summary": "Grade 1 at this assessment: most or all of the glottis visible.",
+   "range": "1",
+   "detail": "The view can differ at the next laryngoscopy, with another operator, device or position."
+  },
+  {
+   "id": "g2",
+   "tone": "low",
+   "label": "Grade 2",
+   "summary": "Only part of the glottis visible (posterior glottis or arytenoids).",
+   "range": "2",
+   "detail": "Document the grade with the device and adjuncts, and manage the airway according to local difficult airway guidance."
+  },
+  {
+   "id": "g3",
+   "tone": "moderate",
+   "label": "Grade 3",
+   "summary": "Only the epiglottis visible; no part of the glottis. Grades 3 and 4 indicate a difficult laryngoscopic view.",
+   "range": "3",
+   "detail": "Document the grade with the device and adjuncts, and manage the airway according to local difficult airway guidance."
+  },
+  {
+   "id": "g4",
+   "tone": "high",
+   "label": "Grade 4",
+   "summary": "Neither the glottis nor the epiglottis visible. Grades 3 and 4 indicate a difficult laryngoscopic view.",
+   "range": "4",
+   "detail": "Document the grade with the device and adjuncts, and manage the airway according to local difficult airway guidance."
+  }
+ ],
+ "clinicalContext": [
+  {
+   "text": "Documents the view so that the next anaesthetist can plan; grade 3 and 4 views make intubation difficult.",
+   "importance": "major"
+  },
+  {
+   "text": "Grade 2 covers a wide range of difficulty; the 2a/2b split addresses this."
+  }
+ ],
+ "clinicalInsights": [
+  {
+   "when": "g >= 3",
+   "importance": "major",
+   "text": "Record the grade, device and adjuncts in the notes and in the patient's airway alert, according to local practice."
+  },
+  {
+   "text": "Video laryngoscopes give a different view; state the device when reporting the grade."
+  }
+ ],
+ "limitations": [
+  {
+   "text": "Moderate inter-observer agreement; familiarity with the exact definitions is often poor.",
+   "importance": "major"
+  },
+  "Describes direct laryngoscopy; video laryngoscopy views are not directly comparable.",
+  "The view changes with blade, position and external laryngeal manipulation."
+ ],
+ "confounders": [
+  {
+   "factor": "External laryngeal manipulation",
+   "effect": "Can improve the grade."
+  },
+  {
+   "factor": "Device and blade",
+   "effect": "A video laryngoscope often improves the view."
+  }
+ ],
+ "whatItDoesNotTellYou": [
+  "Whether the tube passed easily.",
+  "Mask ventilation difficulty.",
+  "The bedside prediction (see modified Mallampati)."
+ ],
+ "guideSections": {
+  "what": "Four grades of laryngoscopic view, from full glottic view (1) to no view of the epiglottis (4).",
+  "whenToUse": "Every direct laryngoscopy, to document the airway.",
+  "howToPerform": "At laryngoscopy, record the best view obtained and which structures were seen, with the device and any manipulation.",
+  "clinicalContext": "Airway documentation and planning for future anaesthetics."
+ },
+ "sources": [
+  {
+   "citation": "Cormack RS, Lehane J. Difficult tracheal intubation in obstetrics. Anaesthesia. 1984;39(11):1105-1111.",
+   "doi": "10.1111/j.1365-2044.1984.tb08932.x"
+  },
+  {
+   "citation": "Yentis SM, Lee DJH. Evaluation of an improved scoring system for the grading of direct laryngoscopy. Anaesthesia. 1998;53(11):1041-1044."
+  }
+ ],
+ "licensing": {
+  "status": "Published classification with attribution",
+  "note": "No reproduction restrictions identified."
+ },
+ "components": [
+  {
+   "id": "c_g",
+   "label": "Best laryngoscopic view",
+   "inputs": [
+    "g"
+   ]
+  }
+ ],
+ "itemType": "grade"
+}

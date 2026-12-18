@@ -66,6 +66,7 @@
     { id: "recents", label: "Recents", icon: "clock", href: "#/recents" },
     { id: "favorites", label: "Favourites", icon: "star", href: "#/favorites" },
     { id: "drugs", label: "Drugs", icon: "pill", href: "#/drugs" },
+    { id: "exam", label: "Exam & viva", icon: "viva", href: "#/exam" },
     { id: "notes", label: "Case notes", icon: "notes", href: "#/notes" }
   ];
 
@@ -134,6 +135,10 @@
   }
   function scoresIn(catId) { return IDX.byCat[catId] || []; }
   function search(q, limit) {
+    return searchRanked(q, limit).map(function (x) { return x.s; });
+  }
+  /** Scores matching q, best first: [{s, r, why}] (r: 0 exact abbreviation … 8 description; +10 in a hidden group). */
+  function searchRanked(q, limit) {
     q = q.trim().toLowerCase(); if (!q) return [];
     var hidden = {}; Store.get().hiddenGroups.forEach(function (h) { hidden[h] = 1; });
     var out = [];
@@ -148,7 +153,7 @@
     }
     out.sort(function (x, y) { return x.r - y.r || (x.s.abbreviation < y.s.abbreviation ? -1 : 1); });
     LAST_WHY = {}; out.slice(0, limit || 50).forEach(function (x) { LAST_WHY[x.s.id] = x.why; });
-    return out.slice(0, limit || 50).map(function (x) { return x.s; });
+    return out.slice(0, limit || 50);
   }
   function relTime(at) {
     if (!at) return "";
@@ -201,6 +206,10 @@
       var cd = window.Consent.data(), cp = r.kind === "p" && cd && cd.byId[r.id];
       return cp ? "#/consent/c/" + cp.specialty : "#/consent";
     }
+    if (r.tab === "exam") {
+      var ed = window.Exam && window.Exam.data(), et = r.kind === "t" && ed && ed.byId[r.id];
+      return !r.kind ? "#/guide" : et ? "#/exam/s/" + et.specialty : "#/exam";
+    }
     if (r.tab === "drugs") return !r.kind ? "#/guide" : (r.kind === "t" || r.kind === "c") ? "#/drugs/protocols" : r.kind === "f" ? "#/drugs/monographs" : r.kind === "d" ? drugParent(r.id) : "#/drugs";
     var top = r.tab === "settings" ? null : "#/" + r.tab;
     if (r.tab === "notes" || r.tab === "favorites" || r.tab === "recents") return "#/home";
@@ -214,7 +223,7 @@
     var p = parentOf(route); if (p) { goingBack = true; replaceTo(p); return true; }
     return false;
   };
-  function hasInAppBack(r) { return depth > 0 || (!!r.kind) || r.tab === "settings" || r.tab === "drugs" || r.tab === "notes" || r.tab === "favorites" || r.tab === "recents"; }
+  function hasInAppBack(r) { return depth > 0 || (!!r.kind) || r.tab === "settings" || r.tab === "drugs" || r.tab === "exam" || r.tab === "notes" || r.tab === "favorites" || r.tab === "recents"; }
 
   window.addEventListener("hashchange", render);
 
@@ -287,6 +296,7 @@
     if (r.tab === "settings" && r.kind === "gallery") return galleryScreen();
     if (r.tab === "consent") return consentScreen(r);
     if (r.tab === "drugs") return drugsScreen(r);
+    if (r.tab === "exam") return examScreen(r);
     if (r.tab === "notes" && !r.kind) return notesScreen();
     if (r.tab === "favorites" && !r.kind) return favoritesScreen();
     if (r.tab === "recents" && !r.kind) return recentsScreen();
@@ -326,25 +336,69 @@
   function searchBlock(id, placeholder) {
     return UI.SearchBar({ id: id, placeholder: placeholder, label: placeholder }) + '<div id="search-results" aria-live="polite"></div>';
   }
+  /* ---------------- app-wide search ----------------
+     Home and Guide search every kind: scores, drugs, protocols and calculators, consent procedures and exam topics.
+     Each kind ranks its own matches on one shared scale (0 exact name or abbreviation … 8 anywhere in the text), and the
+     group holding the best match comes first. Groups show 5 rows until "Show all" or a filter chip is pressed.
+     Drugs, consent and exam data load on the first search that needs them. The Calculate tab searches scores only. */
+  var SEARCH_KINDS = [{ id: "scores", label: "Scores", chip: "Scores", sec: "results" }, { id: "drugs", label: "Drugs", chip: "Drugs", sec: "results-meds" },
+    { id: "protocols", label: "Protocols & calculators", chip: "Protocols", sec: "results-protocols" }, { id: "consent", label: "Consent", chip: "Consent", sec: "results-consent" },
+    { id: "exam", label: "Exam & viva", chip: "Exam", sec: "results-exam" }];
+  var SEARCH_UI = { filter: "all", more: {}, q: "" }, SEARCH_FAILED = {}, SEARCH_CAP = 5;
+  function resetSearchUI() { SEARCH_UI = { filter: "all", more: {}, q: "" }; }
+  function searchSource(mod, key, q) {
+    var M = window[mod];
+    if (!M || SEARCH_FAILED[key]) return null;
+    if (M.data()) return M;
+    M.load(loadJSON).then(function () { var inp = document.getElementById("search"); if (inp && inp.value === q) renderSearch(q); })
+      .catch(function () { SEARCH_FAILED[key] = true; });
+    return null;
+  }
   function renderSearch(q) {
     var res = document.getElementById("search-results"), body = document.getElementById("page-body"), clear = document.querySelector(".searchbar .clear");
     if (clear) clear.hidden = !q;
     if (!res) return;
     if (!q.trim()) { res.innerHTML = ""; if (body) body.hidden = false; return; }
-    var tab = route.tab === "guide" ? "guide" : "calculate", hits = search(q);
     if (body) body.hidden = true;
-    var rows = route.tab === "home" ? hits.map(function (s) { return homeRow(s, "score"); }) : hits.map(function (s) { return scoreCard(s, tab, { withCategory: true, why: LAST_WHY[s.id] }); });
-    // Medicines too (Home and Guide): the reference loads on the first search that needs it.
-    var D = window.Drugs, meds = [], medDrugs = [];
-    if (D && route.tab !== "calculate" && q.trim().length >= 3) {
-      if (D.data()) { meds = D.match(q); medDrugs = D.matchDrugs(q); }
-      else D.load(loadJSON).then(function () { var inp = document.getElementById("search"); if (inp && inp.value === q) renderSearch(q); }).catch(function () {});
+    var tab = route.tab === "guide" ? "guide" : "calculate";
+    if (route.tab === "calculate") {   // scores only
+      var only = search(q);
+      res.innerHTML = UI.Section({ id: "results", title: only.length + " result" + (only.length === 1 ? "" : "s"),
+        body: only.length ? UI.CardList(only.map(function (s) { return scoreCard(s, tab, { withCategory: true, why: LAST_WHY[s.id] }); }), "Search results")
+          : UI.EmptyState({ icon: "search", title: "No matching scores", message: "Try an abbreviation such as GCS or WFNS, or a topic such as sedation or spine." }) });
+      announce(only.length + " results"); return;
     }
-    res.innerHTML = UI.Section({ id: "results", title: hits.length + " result" + (hits.length === 1 ? "" : "s"),
-      body: hits.length ? UI.CardList(rows, "Search results")
-        : UI.EmptyState({ icon: "search", title: "No matching scores", message: meds.length ? "See the medication reference below." : "Try an abbreviation such as GCS or WFNS, or a topic such as sedation or spine." }) }) +
-      (meds.length || medDrugs.length ? UI.Section({ id: "results-meds", title: "Drugs", body: '<ul class="card-list">' + medDrugs.map(D.drugCard).join("") + meds.map(D.card).join("") + "</ul>" }) : "");
-    announce(hits.length + " results" + (meds.length ? ", " + meds.length + " medication topics" : ""));
+    if (q !== SEARCH_UI.q) { SEARCH_UI.more = {}; SEARCH_UI.q = q; }
+    var qt = q.trim(), G = { scores: [], drugs: [], protocols: [], consent: [], exam: [] }, waiting = false;
+    G.scores = searchRanked(qt).map(function (x) { return { r: x.r, html: route.tab === "home" ? homeRow(x.s, "score") : scoreCard(x.s, tab, { withCategory: true, why: x.why }) }; });
+    if (qt.length >= 2) {
+      var D = searchSource("Drugs", "drugs", q), C = searchSource("Consent", "consent", q), E = searchSource("Exam", "exam", q);
+      waiting = !D && !SEARCH_FAILED.drugs || !C && !SEARCH_FAILED.consent || !E && !SEARCH_FAILED.exam;
+      if (D) { G.drugs = D.rankDrugs(qt).map(function (h) { return { r: h.r, html: D.drugCard(h.item) }; });
+               G.protocols = D.rankTopics(qt).map(function (h) { return { r: h.r, html: D.rowFor(h.item) }; }); }
+      if (C) G.consent = C.rank(qt).map(function (h) { return { r: h.r, html: C.procRow(h.item, true) }; });
+      if (E) G.exam = E.rank(qt).map(function (h) { return { r: h.r, html: E.row(h.item, true) }; });
+    }
+    var best = function (k) { return G[k.id].length ? G[k.id][0].r : 999; };
+    var order = SEARCH_KINDS.filter(function (k) { return G[k.id].length; }).sort(function (a, b) { return best(a) - best(b) || SEARCH_KINDS.indexOf(a) - SEARCH_KINDS.indexOf(b); });
+    var total = order.reduce(function (n, k) { return n + G[k.id].length; }, 0), f = SEARCH_UI.filter;
+    if (!total) {
+      res.innerHTML = '<section class="section" id="results">' + UI.EmptyState({ icon: "search", title: waiting ? "Searching…" : "Nothing found",
+        message: "Try an abbreviation (GCS, EVD), a drug (mannitol, Keppra), a procedure (burr hole) or a topic (vasospasm)." }) + "</section>";
+      announce(waiting ? "Searching" : "No results"); return;
+    }
+    var chips = '<div class="chip-row search-filter" role="group" aria-label="Show results from">' +
+      [{ id: "all", chip: "All", n: total }].concat(SEARCH_KINDS.map(function (k) { return { id: k.id, chip: k.chip, n: G[k.id].length }; })).filter(function (c) { return c.n || c.id === f; }).map(function (c) {
+        return '<button type="button" class="chip" data-act="search-filter" data-value="' + c.id + '" aria-pressed="' + (c.id === f) + '">' + esc(c.chip) + ' <span class="n">' + c.n + "</span></button>"; }).join("") + "</div>";
+    var shown = f === "all" ? order : SEARCH_KINDS.filter(function (k) { return k.id === f; });
+    res.innerHTML = chips + shown.map(function (k) {
+      var list = G[k.id], all = f === k.id || SEARCH_UI.more[k.id], rows = all ? list : list.slice(0, SEARCH_CAP);
+      var more = !all && list.length > SEARCH_CAP ? '<button type="button" class="see-all search-more" data-act="search-more" data-kind="' + k.id + '">Show all ' + list.length + " " + esc(k.label.toLowerCase()) + "</button>" : "";
+      return UI.Section({ id: k.sec, title: k.label, action: '<span class="result-n">' + list.length + "</span>",
+        body: list.length ? '<ul class="card-list" aria-label="' + esc(k.label) + ' found">' + rows.map(function (x) { return x.html; }).join("") + "</ul>" + more
+          : UI.EmptyState({ compact: true, icon: "search", title: "No " + k.label.toLowerCase() + " match", message: "Choose All to see the other results." }) });
+    }).join("");
+    announce(total + " results: " + order.map(function (k) { return G[k.id].length + " " + k.label.toLowerCase(); }).join(", "));
   }
 
   /* ---------------- HOME ---------------- */
@@ -355,13 +409,14 @@
     '<path d="M214 64C276 52 336 90 330 134C324 178 264 196 212 184C164 172 150 126 172 96C184 80 198 68 214 64Z"/>' +
     '<path d="M226 96C262 90 296 110 292 134C288 158 256 166 228 160C202 154 194 130 206 114C212 104 218 98 226 96Z"/></g></svg>';
   function homeScreen() {
+    resetSearchUI();
     var st = Store.get(), sections = st.homeSections.filter(function (h) { return h.visible; });
     var hero = '<header class="appbar hero">' + CONTOURS +
       '<div class="hero-top"><img class="hero-mark" src="img/mark.svg" alt=""><h1 class="wordmark"><span class="vh">Insula Neuro Score</span>' +
       '<span class="wm-a" aria-hidden="true">INSULA</span><span class="wm-b" aria-hidden="true">NEURO SCORE</span></h1>' +
       UI.IconButton({ icon: "settings", label: "Settings", href: "#/settings" }) + "</div>" +
       '<p class="hero-line">Your pocket <span class="hl">neuro</span> companion.</p>' +
-      UI.SearchBar({ id: "search", placeholder: "Search scores and guides", label: "Search scores and guides" }) + "</header>";
+      UI.SearchBar({ id: "search", placeholder: "Search scores, drugs, consent, exam topics", label: "Search scores, drugs, protocols, consent and exam topics" }) + "</header>";
     var tiles = '<nav class="home-tiles" aria-label="Sections">' + TILES.map(function (t) {
       return '<a class="home-tile' + (t.wide ? " is-wide" : "") + '" href="' + t.href + '" data-nav data-zoom data-tile="' + t.id + '"><span class="tile-icon" aria-hidden="true">' + UI.icon(t.icon) + '</span><span class="tile-label">' + esc(t.label) + "</span>" +
         (t.id === "notes" && CASE.length ? '<span class="tile-count" aria-label="' + CASE.length + ' in this session">' + CASE.length + "</span>" : "") + "</a>"; }).join("") + "</nav>";
@@ -450,9 +505,12 @@
     var all = orderedCategories(false), hiddenN = Store.get().hiddenGroups.length;
     var quick = all.filter(function (c) { return c.collection; }), cats = all.filter(function (c) { return !c.collection; });
     var card = function (c) { return UI.CategoryCard({ category: c, href: "#/" + tab + "/c/" + c.id, count: scoresIn(c.id).length }); };
-    var body = searchBlock("search", tab === "calculate" ? "Search scores and grades" : "Search guides") + '<div id="page-body">' +
+    resetSearchUI();
+    var body = searchBlock("search", tab === "calculate" ? "Search scores and grades" : "Search guides, drugs, consent, exam topics") + '<div id="page-body">' +
       (tab === "guide" ? UI.Section({ id: "reference", title: "Reference", body: '<ul class="card-list"><li class="score-card"><a class="open" href="#/drugs" data-nav><span class="row-icon" aria-hidden="true">' + UI.icon("pill") +
-        '</span><span class="text"><span class="title">Drugs</span><span class="sub">Clinical protocols &amp; calculators · Drug monographs</span></span>' + UI.icon("chevron", "chev") + "</a></li></ul>" }) : "") +
+        '</span><span class="text"><span class="title">Drugs</span><span class="sub">Clinical protocols &amp; calculators · Drug monographs</span></span>' + UI.icon("chevron", "chev") + "</a></li>" +
+        '<li class="score-card"><a class="open" href="#/exam" data-nav><span class="row-icon" aria-hidden="true">' + UI.icon("viva") +
+        '</span><span class="text"><span class="title">Exam &amp; viva</span><span class="sub">Neurology · Neurosurgery · Neuro anaesthesia · Neuro critical care</span></span>' + UI.icon("chevron", "chev") + "</a></li></ul>" }) : "") +
       (quick.length ? UI.Section({ id: "quick", title: "Quick groups", body: '<div class="category-grid">' + quick.map(card).join("") + "</div>" }) : "") +
       UI.Section({ id: "cats", title: "Scores & Grades", body: cats.length ? '<div class="category-grid">' + cats.map(card).join("") + "</div>"
         : UI.EmptyState({ title: "All groups are hidden", message: "Show groups again in Settings.", action: UI.SecondaryButton({ label: "Manage groups", href: "#/settings/groups", icon: "settings" }) }) }) +
@@ -620,6 +678,41 @@
       if (CATALOG) { var nm = {}; CATALOG.scores.forEach(function (x) { nm[x.id] = x.abbreviation; }); D.setNames("score", nm); }
       if (window.Consent && window.Consent.data()) { var cn = {}; window.Consent.data().procedures.forEach(function (x) { cn[x.id] = x.name; }); D.setNames("consent", cn); }
       return paint(frame({ title: "Drug monographs", tab: "guide", back: true, body: D.drugBody(m) }), { title: m.name });
+    }
+    notFound("This page does not exist.");
+  }
+
+  /* ---------------- EXAM & VIVA (opened from Home and Guide; the Guide tab stays highlighted) ---------------- */
+  function examNames(E) {
+    if (CATALOG) { var nm = {}; CATALOG.scores.forEach(function (x) { nm[x.id] = x.abbreviation; }); E.setNames("scores", nm); }
+    var dd = window.Drugs && window.Drugs.data(), cd = window.Consent && window.Consent.data();
+    if (dd) { var dn = {}, tn = {}; dd.drugs.forEach(function (m) { dn[m.id] = m.name; }); dd.topics.forEach(function (t) { tn[t.id] = t.title.split(":")[0]; }); E.setNames("drugs", dn); E.setNames("protocols", tn); }
+    if (cd) { var cn = {}; cd.procedures.forEach(function (p) { cn[p.id] = p.name; }); E.setNames("consent", cn); }
+  }
+  function examScreen(r) {
+    var E = window.Exam, data = E.data(), at = location.hash;
+    if (!data) {
+      paint(frame({ title: "Exam & viva", tab: "guide", back: true, body: UI.LoadingState({ message: "Loading exam topics…", rows: 3 }) }), { title: "Exam & viva" });
+      E.load(loadJSON).then(function () { if (location.hash === at) examScreen(parse()); }).catch(function (e) {
+        if (location.hash !== at) return;
+        paint(frame({ title: "Exam & viva", tab: "guide", back: true, body: UI.ErrorState({ title: "Exam topics could not be loaded", message: e.message, action: UI.PrimaryButton({ label: "Try again", icon: "reset", href: "#/exam" }) }) }), { title: "Exam & viva" });
+      });
+      return;
+    }
+    if (!r.kind) return paint(frame({ title: "Exam & viva", tab: "guide", back: true, body: E.rootBody(), wide: true, search: "exam-search" }), { title: "Exam & viva" });
+    if (r.kind === "s") {
+      var sp = data.specById[r.id]; if (!sp) return notFound("This specialty is not in Exam & viva.");
+      return paint(frame({ title: sp.name, tab: "guide", back: true, body: E.specialtyBody(sp), wide: true, search: "exam-search" }), { title: sp.name });
+    }
+    if (r.kind === "t") {
+      var t = data.byId[r.id]; if (!t) return notFound("This topic is not in Exam & viva.");
+      examNames(E);
+      // names of linked drugs, protocols and consent procedures come from their own data: load it once, then redraw
+      var rel = t.related || {}, need = [];
+      if (((rel.drugs || []).length || (rel.protocols || []).length) && !window.Drugs.data()) need.push(window.Drugs.load(loadJSON));
+      if ((rel.consent || []).length && !window.Consent.data()) need.push(window.Consent.load(loadJSON));
+      if (need.length) Promise.all(need).then(function () { if (location.hash === at) { examNames(E); var y = window.scrollY; examScreen(parse()); window.scrollTo(0, y); } }).catch(function () {});
+      return paint(frame({ title: "Exam & viva", tab: "guide", back: true, body: E.topicBody(t) }), { title: t.title });
     }
     notFound("This page does not exist.");
   }
@@ -920,7 +1013,19 @@
         window.scrollTo({ top: 0, behavior: smooth ? "smooth" : "auto" });
         setTimeout(function () { sInp.focus({ preventScroll: true }); }, smooth ? 380 : 0); break;
       }
-      case "clear-search": var inp = document.getElementById(d.for); inp.value = ""; if (d.for === "consent-search") window.Consent.renderSearch(""); else if (d.for === "drug-search") window.Drugs.renderSearch(""); else renderSearch(""); inp.focus(); break;
+      case "clear-search": var inp = document.getElementById(d.for); inp.value = ""; if (d.for === "consent-search") window.Consent.renderSearch(""); else if (d.for === "drug-search") window.Drugs.renderSearch(""); else if (d.for === "exam-search") window.Exam.renderSearch("", route.kind === "s" ? route.id : null); else renderSearch(""); inp.focus(); break;
+      case "search-filter": {
+        SEARCH_UI.filter = d.value; var sq = document.getElementById("search"); renderSearch(sq ? sq.value : "");
+        var fc = document.querySelector('[data-act="search-filter"][data-value="' + d.value + '"]'); if (fc) fc.focus({ preventScroll: true });
+        break;
+      }
+      case "search-more": {
+        SEARCH_UI.more[d.kind] = true; var mq2 = document.getElementById("search"); renderSearch(mq2 ? mq2.value : "");
+        var sec = SEARCH_KINDS.filter(function (k) { return k.id === d.kind; })[0], nxt = sec && document.querySelectorAll("#" + sec.sec + " .card-list > li a.open")[SEARCH_CAP];
+        if (nxt) nxt.focus({ preventScroll: true });
+        break;
+      }
+      case "viva-all": window.Exam.toggleAll(b); break;
       case "toggle-favorite": {
         var key = d.key || "favorites", on = Store.get()[key].indexOf(d.id) < 0, noun = key === "favoriteGuides" ? "favorite guides" : "favorite scores";
         Store.toggleIn(key, d.id);
@@ -1120,6 +1225,7 @@
     if (ev.target.id === "search") renderSearch(ev.target.value);
     else if (ev.target.id === "consent-search") window.Consent.renderSearch(ev.target.value);
     else if (ev.target.id === "drug-search") window.Drugs.renderSearch(ev.target.value);
+    else if (ev.target.id === "exam-search") window.Exam.renderSearch(ev.target.value, route.kind === "s" ? route.id : null);
     else if (ev.target.id === "case-free") { CASE_FREE = ev.target.value; var ctx2 = document.getElementById("case-text"); if (ctx2) ctx2.textContent = caseText(); }
   });
   window.addEventListener("ins-config", function () { /* system font scale or orientation changed natively; layout is fluid */ });

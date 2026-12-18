@@ -1,0 +1,357 @@
+{
+ "contentVersion": "6.0.0",
+ "lastReviewed": "2026-12-18",
+ "reviewStatus": "Drafted from verified sources; pending independent clinician review before clinical release.",
+ "aliases": [
+  "boston",
+  "boston criteria",
+  "caa",
+  "cerebral amyloid angiopathy",
+  "amyloid angiopathy",
+  "lobar haemorrhage",
+  "lobar hemorrhage",
+  "microbleeds",
+  "superficial siderosis"
+ ],
+ "scoringRules": [
+  {
+   "id": "wmf",
+   "expr": "cso + wmh"
+  }
+ ],
+ "consistencyRules": [],
+ "commonErrors": [
+  "Counting cerebellar microbleeds as lobar.",
+  "Applying the categories when a deep microbleed is present.",
+  "Counting siderosis next to a lobar haematoma as a separate lesion."
+ ],
+ "relatedScores": [
+  {
+   "id": "ich",
+   "relation": "ICH severity grade"
+  },
+  {
+   "id": "ichvolume",
+   "relation": "Haematoma volume"
+  },
+  {
+   "id": "fazekas",
+   "relation": "White matter hyperintensity grade"
+  }
+ ],
+ "id": "boston2",
+ "name": "Boston Criteria v2.0 for Cerebral Amyloid Angiopathy",
+ "abbreviation": "Boston v2.0",
+ "category": "ich",
+ "subcategory": "Cerebral amyloid angiopathy",
+ "specialties": [
+  "Stroke",
+  "Neurology",
+  "Neuroradiology"
+ ],
+ "version": {
+  "label": "Boston criteria v2.0 (Charidimou et al. 2022): MRI-based categories",
+  "detail": "Probable CAA: age 50 or over, presentation with spontaneous ICH, transient focal neurological episodes or cognitive impairment, and either 2 or more strictly lobar haemorrhagic lesions on T2*-weighted MRI (ICH, microbleeds, cortical superficial siderosis or convexity SAH foci, in any combination) or 1 such lesion plus 1 white matter feature; no deep haemorrhagic lesion and no other cause. Possible CAA: the same but with 1 lobar lesion or 1 white matter feature. Definite CAA and probable CAA with supporting pathology need tissue and are not covered here."
+ },
+ "purpose": "Assigns the MRI-based Boston v2.0 category (probable or possible cerebral amyloid angiopathy) from clinical and MRI features.",
+ "intendedPopulation": "Adults aged 50 or over with spontaneous ICH, transient focal neurological episodes or cognitive impairment, who have had MRI with blood-sensitive sequences.",
+ "resultPresentation": {
+  "type": "classification",
+  "typeLabel": "Diagnostic category",
+  "meter": false
+ },
+ "calculatorNotice": {
+  "tone": "info",
+  "title": "Needs T2*-weighted MRI",
+  "message": "Count haemorrhagic lesions on susceptibility or gradient-echo sequences. Cerebellar lesions count as neither lobar nor deep. Tissue diagnosis categories are not covered."
+ },
+ "inputDefinitions": [
+  {
+   "id": "age",
+   "type": "single",
+   "label": "Age 50 or over",
+   "short": "Age ≥50",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "pres",
+   "type": "single",
+   "label": "Presentation with spontaneous ICH, transient focal neurological episodes, or cognitive impairment or dementia",
+   "short": "Presentation",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "lobar",
+   "type": "single",
+   "label": "Strictly lobar haemorrhagic lesions on T2*-weighted MRI",
+   "short": "Lobar lesions",
+   "options": [
+    {
+     "value": "0",
+     "label": "None",
+     "points": 0,
+     "code": "0"
+    },
+    {
+     "value": "1",
+     "label": "One",
+     "points": 1,
+     "code": "1"
+    },
+    {
+     "value": "2",
+     "label": "Two or more",
+     "points": 2,
+     "code": "≥2"
+    }
+   ],
+   "help": "Count ICH, cerebral microbleeds and foci of cortical superficial siderosis or convexity SAH. A single siderosis focus counts once; multifocal siderosis counts as more than one."
+  },
+  {
+   "id": "cso",
+   "type": "single",
+   "label": "Severe visible perivascular spaces in the centrum semiovale",
+   "short": "Severe CSO-PVS",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ],
+   "help": "More than 20 in one hemisphere."
+  },
+  {
+   "id": "wmh",
+   "type": "single",
+   "label": "White matter hyperintensities in a multispot pattern",
+   "short": "WMH multispot",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ],
+   "help": "More than 10 small round or oval subcortical T2/FLAIR hyperintensities across both hemispheres."
+  },
+  {
+   "id": "deep",
+   "type": "single",
+   "label": "Any deep haemorrhagic lesion (ICH or microbleed)",
+   "short": "Deep lesion",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "other",
+   "type": "single",
+   "label": "Another cause of the haemorrhagic lesions",
+   "short": "Other cause",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ],
+   "help": "For example trauma, vascular malformation, tumour or haemorrhagic transformation of an infarct."
+  }
+ ],
+ "components": [
+  {
+   "id": "clin",
+   "label": "Clinical",
+   "inputs": [
+    "age",
+    "pres"
+   ]
+  },
+  {
+   "id": "mri",
+   "label": "MRI features",
+   "inputs": [
+    "lobar",
+    "cso",
+    "wmh"
+   ]
+  },
+  {
+   "id": "excl",
+   "label": "Exclusions",
+   "inputs": [
+    "deep",
+    "other"
+   ]
+  }
+ ],
+ "calculationMethod": {
+  "type": "expression",
+  "expression": "(age == 0 || pres == 0 || deep == 1 || other == 1) ? 0 : ((lobar >= 2 || (lobar == 1 && wmf >= 1)) ? 3 : ((lobar == 1 || wmf >= 1) ? 2 : 1))",
+  "range": {
+   "min": 0,
+   "max": 3
+  },
+  "display": "{total == 3 ? 'Probable CAA' : total == 2 ? 'Possible CAA' : total == 1 ? 'Criteria not met' : 'Outside criteria'}",
+  "share": "Boston criteria v2.0: {total == 3 ? 'probable CAA' : total == 2 ? 'possible CAA' : total == 1 ? 'no qualifying MRI feature' : 'outside the criteria (age, presentation, deep lesion or other cause)'}"
+ },
+ "interpretationRules": [
+  {
+   "when": "total == 3",
+   "state": "prob"
+  },
+  {
+   "when": "total == 2",
+   "state": "poss"
+  },
+  {
+   "when": "total == 1",
+   "state": "nil"
+  },
+  {
+   "state": "out"
+  }
+ ],
+ "resultStates": [
+  {
+   "id": "prob",
+   "tone": "high",
+   "label": "Probable CAA",
+   "summary": "Meets the MRI-based Boston v2.0 criteria for probable cerebral amyloid angiopathy.",
+   "detail": "A diagnostic category, not a tissue diagnosis. Integrate with the clinical picture."
+  },
+  {
+   "id": "poss",
+   "tone": "moderate",
+   "label": "Possible CAA",
+   "summary": "Meets the MRI-based Boston v2.0 criteria for possible cerebral amyloid angiopathy.",
+   "detail": "Lower specificity than probable CAA."
+  },
+  {
+   "id": "nil",
+   "tone": "informational",
+   "label": "Criteria not met",
+   "summary": "No strictly lobar haemorrhagic lesion and no white matter feature: the MRI criteria for possible or probable CAA are not met."
+  },
+  {
+   "id": "out",
+   "tone": "informational",
+   "label": "Outside the criteria",
+   "summary": "Age under 50, a different presentation, a deep haemorrhagic lesion or another cause: the MRI-based categories do not apply.",
+   "detail": "Mixed lobar and deep lesions suggest other small vessel disease, which the criteria exclude."
+  }
+ ],
+ "clinicalContext": [
+  {
+   "text": "Version 2.0 adds white matter features (severe centrum semiovale perivascular spaces, multispot white matter hyperintensities) and transient focal neurological episodes and cognitive presentations to the earlier Boston criteria.",
+   "importance": "major"
+  },
+  {
+   "text": "In the validation cohorts, probable CAA had a sensitivity of about 80–93% and a specificity of about 82–90% against neuropathology."
+  }
+ ],
+ "clinicalInsights": [
+  {
+   "when": "total >= 2",
+   "text": "Cortical superficial siderosis and convexity SAH foci count as lobar haemorrhagic lesions; record them as well as microbleeds."
+  },
+  {
+   "when": "deep == 1",
+   "text": "A deep haemorrhagic lesion excludes the MRI-based categories; mixed patterns are common with hypertensive small vessel disease."
+  },
+  {
+   "text": "Cerebellar haemorrhagic lesions count as neither lobar nor deep."
+  }
+ ],
+ "limitations": [
+  {
+   "text": "Validated against neuropathology in selected cohorts, mostly from memory and stroke centres; accuracy differs in general populations.",
+   "importance": "major"
+  },
+  "Lesion counts depend on MRI field strength and sequence; susceptibility-weighted imaging shows more microbleeds than gradient echo.",
+  "Not validated for people under 50."
+ ],
+ "confounders": [
+  {
+   "factor": "MRI sequence",
+   "effect": "SWI detects more microbleeds than gradient-echo T2*."
+  },
+  {
+   "factor": "Haemorrhagic transformation or trauma",
+   "effect": "Lobar blood from another cause must be excluded."
+  },
+  {
+   "factor": "Calcification or vessel flow voids",
+   "effect": "Can mimic microbleeds."
+  }
+ ],
+ "whatItDoesNotTellYou": [
+  "Definite CAA, which needs tissue.",
+  "Recurrence risk for an individual.",
+  "Antithrombotic decisions."
+ ],
+ "guideSections": {
+  "what": "MRI-based criteria assigning probable or possible cerebral amyloid angiopathy from lobar haemorrhagic lesions, white matter features and exclusions.",
+  "whenToUse": "Spontaneous lobar ICH, transient focal neurological episodes or cognitive impairment in people aged 50 or over with blood-sensitive MRI.",
+  "howToPerform": "Confirm age and presentation. Count strictly lobar haemorrhagic lesions on T2*-weighted MRI and look for severe centrum semiovale perivascular spaces and multispot white matter hyperintensities. Exclude deep haemorrhagic lesions and other causes.",
+  "clinicalContext": "A diagnostic framework for clinical practice and research; it supports, not replaces, specialist interpretation."
+ },
+ "sources": [
+  {
+   "citation": "Charidimou A, Boulouis G, Frosch MP, et al. The Boston criteria version 2.0 for cerebral amyloid angiopathy: a multicentre MRI-neuropathology diagnostic accuracy study. Lancet Neurol. 2022;21(8):714-725.",
+   "doi": "10.1016/S1474-4422(22)00208-3"
+  }
+ ],
+ "licensing": {
+  "status": "Published criteria with attribution",
+  "note": "No reproduction restrictions identified."
+ },
+ "itemType": "classification"
+}

@@ -1,0 +1,83 @@
+{
+ "scoreId": "cormack",
+ "cases": [
+  {
+   "name": "grade 1",
+   "answers": {
+    "g": "1"
+   },
+   "expect": {
+    "total": 1,
+    "state": "g1",
+    "display": "Grade 1"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "select grade 1",
+    "source": "Cormack and Lehane 1984 grades"
+   }
+  },
+  {
+   "name": "grade 2",
+   "answers": {
+    "g": "2"
+   },
+   "expect": {
+    "total": 2,
+    "state": "g2",
+    "display": "Grade 2"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "select grade 2",
+    "source": "Cormack and Lehane 1984 grades"
+   }
+  },
+  {
+   "name": "grade 3",
+   "answers": {
+    "g": "3"
+   },
+   "expect": {
+    "total": 3,
+    "state": "g3",
+    "display": "Grade 3",
+    "insightsContains": "airway alert"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "select grade 3",
+    "source": "Cormack and Lehane 1984 grades"
+   }
+  },
+  {
+   "name": "grade 4",
+   "answers": {
+    "g": "4"
+   },
+   "expect": {
+    "total": 4,
+    "state": "g4",
+    "display": "Grade 4"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "select grade 4",
+    "source": "Cormack and Lehane 1984 grades"
+   }
+  },
+  {
+   "name": "missing",
+   "answers": {},
+   "expect": {
+    "status": "incomplete",
+    "missing": 1
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1 missing",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  }
+ ]
+}

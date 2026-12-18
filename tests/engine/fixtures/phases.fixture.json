@@ -1,0 +1,181 @@
+{
+ "scoreId": "phases",
+ "cases": [
+  {
+   "name": "minimum",
+   "answers": {
+    "pop": "na",
+    "htn": "no",
+    "age": "no",
+    "size": "lt7",
+    "sah": "no",
+    "site": "ica"
+   },
+   "expect": {
+    "total": 0,
+    "state": "t0"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "0",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "boundary 2",
+   "answers": {
+    "pop": "na",
+    "htn": "no",
+    "age": "no",
+    "size": "lt7",
+    "sah": "no",
+    "site": "mca"
+   },
+   "expect": {
+    "total": 2,
+    "state": "t0"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "MCA 2 = 2",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "boundary 3",
+   "answers": {
+    "pop": "na",
+    "htn": "no",
+    "age": "no",
+    "size": "7",
+    "sah": "no",
+    "site": "ica"
+   },
+   "expect": {
+    "total": 3,
+    "state": "t1"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "7-9.9 mm 3 = 3",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "five",
+   "answers": {
+    "pop": "fi",
+    "htn": "no",
+    "age": "no",
+    "size": "lt7",
+    "sah": "no",
+    "site": "ica"
+   },
+   "expect": {
+    "total": 5,
+    "state": "t3"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "Finnish 5 = 5",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "seven",
+   "answers": {
+    "pop": "na",
+    "htn": "yes",
+    "age": "no",
+    "size": "10",
+    "sah": "no",
+    "site": "ica"
+   },
+   "expect": {
+    "total": 7,
+    "state": "t5"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1 + 6 = 7",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "eleven",
+   "answers": {
+    "pop": "na",
+    "htn": "yes",
+    "age": "no",
+    "size": "10",
+    "sah": "no",
+    "site": "other"
+   },
+   "expect": {
+    "total": 11,
+    "state": "t9"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1+6+4 = 11",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "boundary 12",
+   "answers": {
+    "pop": "na",
+    "htn": "no",
+    "age": "yes",
+    "size": "10",
+    "sah": "yes",
+    "site": "other"
+   },
+   "expect": {
+    "total": 12,
+    "state": "t10",
+    "tone": "high"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "6+4+1+1 = 12",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "maximum",
+   "answers": {
+    "pop": "fi",
+    "htn": "yes",
+    "age": "yes",
+    "size": "20",
+    "sah": "yes",
+    "site": "other"
+   },
+   "expect": {
+    "total": 22,
+    "state": "t10"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "5+1+1+10+1+4 = 22",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "missing",
+   "answers": {
+    "pop": "na"
+   },
+   "expect": {
+    "status": "incomplete",
+    "missing": 5
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "5 missing",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  }
+ ]
+}

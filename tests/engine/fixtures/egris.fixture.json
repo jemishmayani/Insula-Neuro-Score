@@ -1,0 +1,106 @@
+{
+ "scoreId": "egris",
+ "cases": [
+  {
+   "name": "minimum",
+   "answers": {
+    "days": "gt7",
+    "fb": "no",
+    "mrc": "51"
+   },
+   "expect": {
+    "total": 0,
+    "state": "val"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "0",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "days 4-7 only",
+   "answers": {
+    "days": "4",
+    "fb": "no",
+    "mrc": "51"
+   },
+   "expect": {
+    "total": 1,
+    "state": "val"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "boundary 5 insight",
+   "answers": {
+    "days": "le3",
+    "fb": "yes",
+    "mrc": "31"
+   },
+   "expect": {
+    "total": 5,
+    "state": "val",
+    "insightsContains": "High end"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "2+1+2 = 5",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "four",
+   "answers": {
+    "days": "gt7",
+    "fb": "no",
+    "mrc": "0"
+   },
+   "expect": {
+    "total": 4,
+    "state": "val"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "MRC ≤20 4 = 4",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "maximum",
+   "answers": {
+    "days": "le3",
+    "fb": "yes",
+    "mrc": "0"
+   },
+   "expect": {
+    "total": 7,
+    "state": "val"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "2+1+4 = 7",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "missing",
+   "answers": {
+    "days": "le3"
+   },
+   "expect": {
+    "status": "incomplete",
+    "missing": 2
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "2 missing",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  }
+ ]
+}

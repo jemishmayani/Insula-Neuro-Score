@@ -1,0 +1,340 @@
+{
+ "contentVersion": "6.0.0",
+ "lastReviewed": "2026-12-18",
+ "reviewStatus": "Drafted from verified sources; pending independent clinician review before clinical release.",
+ "aliases": [
+  "rcri",
+  "lee index",
+  "lee score",
+  "cardiac risk",
+  "perioperative cardiac risk",
+  "preoperative assessment",
+  "goldman"
+ ],
+ "scoringRules": [],
+ "consistencyRules": [],
+ "commonErrors": [
+  "Scoring craniotomy or spine surgery as high-risk surgery.",
+  "Counting diabetes treated with tablets (only insulin counts).",
+  "Using creatinine in µmol/L against the mg/dL cut-off."
+ ],
+ "relatedScores": [
+  {
+   "id": "apfel",
+   "relation": "PONV risk"
+  },
+  {
+   "id": "mallampati",
+   "relation": "Airway assessment before anaesthesia"
+  }
+ ],
+ "id": "rcri",
+ "name": "Revised Cardiac Risk Index",
+ "abbreviation": "RCRI",
+ "category": "anaesthesia",
+ "subcategory": "Perioperative cardiac risk",
+ "specialties": [
+  "Neuro Anaesthesia",
+  "Anaesthesia",
+  "Neurosurgery",
+  "Perioperative Medicine"
+ ],
+ "version": {
+  "label": "Revised Cardiac Risk Index (Lee et al. 1999)",
+  "detail": "One point each: high-risk surgery (intraperitoneal, intrathoracic or suprainguinal vascular), ischaemic heart disease, congestive heart failure, cerebrovascular disease, insulin-treated diabetes, pre-operative creatinine over 2.0 mg/dL (about 177 µmol/L). Classes I (0), II (1), III (2), IV (3 or more). Derived in 2893 and validated in 1422 patients aged 50 or over having elective major non-cardiac surgery."
+ },
+ "purpose": "Estimates the risk of major cardiac complications after major non-cardiac surgery.",
+ "intendedPopulation": "Adults aged 50 or over having elective major non-cardiac surgery.",
+ "resultPresentation": {
+  "type": "prognostic-category",
+  "typeLabel": "Cardiac risk class",
+  "meter": true
+ },
+ "calculatorNotice": {
+  "tone": "info",
+  "title": "Neurosurgery is not 'high-risk surgery' here",
+  "message": "The surgery item counts only intraperitoneal, intrathoracic and suprainguinal vascular procedures. Craniotomy and spine surgery do not score it."
+ },
+ "inputDefinitions": [
+  {
+   "id": "surg",
+   "type": "single",
+   "label": "High-risk surgery: intraperitoneal, intrathoracic or suprainguinal vascular",
+   "short": "High-risk surgery",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "ihd",
+   "type": "single",
+   "label": "Ischaemic heart disease",
+   "short": "Ischaemic heart disease",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ],
+   "help": "Previous myocardial infarction, positive exercise test, current ischaemic chest pain, nitrate use or pathological Q waves."
+  },
+  {
+   "id": "chf",
+   "type": "single",
+   "label": "Congestive heart failure",
+   "short": "Heart failure",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ],
+   "help": "History of heart failure, pulmonary oedema or paroxysmal nocturnal dyspnoea; bilateral crackles or S3; or vascular redistribution on chest X-ray."
+  },
+  {
+   "id": "cvd",
+   "type": "single",
+   "label": "Cerebrovascular disease (stroke or TIA)",
+   "short": "Stroke or TIA",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "ins",
+   "type": "single",
+   "label": "Diabetes treated with insulin",
+   "short": "Insulin",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "cr",
+   "type": "single",
+   "label": "Pre-operative creatinine over 2.0 mg/dL (about 177 µmol/L)",
+   "short": "Creatinine >2.0",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  }
+ ],
+ "calculationMethod": {
+  "type": "sum",
+  "range": {
+   "min": 0,
+   "max": 6
+  },
+  "display": "{total}",
+  "share": "RCRI {total}"
+ },
+ "interpretationRules": [
+  {
+   "when": "total <= 0",
+   "state": "cI"
+  },
+  {
+   "when": "total <= 1",
+   "state": "cII"
+  },
+  {
+   "when": "total <= 2",
+   "state": "cIII"
+  },
+  {
+   "state": "cIV"
+  }
+ ],
+ "resultStates": [
+  {
+   "id": "cI",
+   "tone": "low",
+   "label": "Class I",
+   "summary": "Rate of major cardiac complications in the original cohorts: 0.5% (derivation) and 0.4% (validation).",
+   "range": "0",
+   "detail": "Major cardiac complications were myocardial infarction, pulmonary oedema, ventricular fibrillation or cardiac arrest, and complete heart block. Assess according to local perioperative guidance.",
+   "min": 0,
+   "max": 0
+  },
+  {
+   "id": "cII",
+   "tone": "low",
+   "label": "Class II",
+   "summary": "Rate of major cardiac complications in the original cohorts: 1.3% and 0.9%.",
+   "range": "1",
+   "detail": "Major cardiac complications were myocardial infarction, pulmonary oedema, ventricular fibrillation or cardiac arrest, and complete heart block. Assess according to local perioperative guidance.",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "id": "cIII",
+   "tone": "moderate",
+   "label": "Class III",
+   "summary": "Rate of major cardiac complications in the original cohorts: 3.6% and 6.6%.",
+   "range": "2",
+   "detail": "Major cardiac complications were myocardial infarction, pulmonary oedema, ventricular fibrillation or cardiac arrest, and complete heart block. Assess according to local perioperative guidance.",
+   "min": 2,
+   "max": 2
+  },
+  {
+   "id": "cIV",
+   "tone": "high",
+   "label": "Class IV",
+   "summary": "Rate of major cardiac complications in the original cohorts: 9.1% and 11.0%.",
+   "range": "3–6",
+   "detail": "Major cardiac complications were myocardial infarction, pulmonary oedema, ventricular fibrillation or cardiac arrest, and complete heart block. Assess according to local perioperative guidance.",
+   "min": 3,
+   "max": 6
+  }
+ ],
+ "clinicalContext": [
+  {
+   "text": "Six simple factors; widely used in pre-operative cardiac risk assessment guidelines.",
+   "importance": "major"
+  },
+  {
+   "text": "Many neurosurgical patients score the cerebrovascular disease item because of previous stroke or TIA."
+  }
+ ],
+ "clinicalInsights": [
+  {
+   "when": "cvd == 1",
+   "text": "Cerebrovascular disease counts whatever the planned operation; an aneurysm or tumour without stroke or TIA does not."
+  },
+  {
+   "text": "Functional capacity and the urgency of surgery are not in the index but are part of the assessment."
+  }
+ ],
+ "limitations": [
+  {
+   "text": "Derived at one centre in elective surgery; later cohorts using broader outcomes and routine troponin report higher event rates.",
+   "importance": "major"
+  },
+  "Does not include age, functional capacity or emergency surgery.",
+  "Neurosurgical procedures were not studied separately."
+ ],
+ "confounders": [
+  {
+   "factor": "Emergency surgery",
+   "effect": "Outside the derivation population."
+  },
+  {
+   "factor": "Creatinine units",
+   "effect": "2.0 mg/dL is about 177 µmol/L."
+  }
+ ],
+ "whatItDoesNotTellYou": [
+  "Non-cardiac complications.",
+  "Whether to delay surgery or test further.",
+  "Stroke risk after surgery."
+ ],
+ "guideSections": {
+  "what": "A count of six risk factors for major cardiac complications after non-cardiac surgery, grouped into classes I–IV.",
+  "whenToUse": "Pre-operative assessment of adults before major non-cardiac surgery.",
+  "howToPerform": "Check each of the six factors from the history, examination and creatinine; count those present.",
+  "clinicalContext": "Part of perioperative risk assessment with functional capacity and local guidance."
+ },
+ "sources": [
+  {
+   "citation": "Lee TH, Marcantonio ER, Mangione CM, et al. Derivation and prospective validation of a simple index for prediction of cardiac risk of major noncardiac surgery. Circulation. 1999;100(10):1043-1049.",
+   "doi": "10.1161/01.cir.100.10.1043"
+  }
+ ],
+ "licensing": {
+  "status": "Published index with attribution",
+  "note": "No reproduction restrictions identified."
+ },
+ "components": [
+  {
+   "id": "c_surg",
+   "label": "High-risk surgery: intraperitoneal, intrathoracic or suprainguinal vascular",
+   "inputs": [
+    "surg"
+   ]
+  },
+  {
+   "id": "c_ihd",
+   "label": "Ischaemic heart disease",
+   "inputs": [
+    "ihd"
+   ]
+  },
+  {
+   "id": "c_chf",
+   "label": "Congestive heart failure",
+   "inputs": [
+    "chf"
+   ]
+  },
+  {
+   "id": "c_cvd",
+   "label": "Cerebrovascular disease (stroke or TIA)",
+   "inputs": [
+    "cvd"
+   ]
+  },
+  {
+   "id": "c_ins",
+   "label": "Diabetes treated with insulin",
+   "inputs": [
+    "ins"
+   ]
+  },
+  {
+   "id": "c_cr",
+   "label": "Pre-operative creatinine over 2.0 mg/dL (about 177 µmol/L)",
+   "inputs": [
+    "cr"
+   ]
+  }
+ ],
+ "itemType": "score"
+}

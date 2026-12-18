@@ -1,0 +1,122 @@
+{
+ "scoreId": "rcri",
+ "cases": [
+  {
+   "name": "class I",
+   "answers": {
+    "surg": "no",
+    "ihd": "no",
+    "chf": "no",
+    "cvd": "no",
+    "ins": "no",
+    "cr": "no"
+   },
+   "expect": {
+    "total": 0,
+    "state": "cI"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "0 → class I",
+    "source": "Lee 1999 index and classes"
+   }
+  },
+  {
+   "name": "class II",
+   "answers": {
+    "surg": "no",
+    "ihd": "no",
+    "chf": "no",
+    "cvd": "yes",
+    "ins": "no",
+    "cr": "no"
+   },
+   "expect": {
+    "total": 1,
+    "state": "cII",
+    "insightsContains": "Cerebrovascular"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1 → class II",
+    "source": "Lee 1999 index and classes"
+   }
+  },
+  {
+   "name": "class III",
+   "answers": {
+    "surg": "no",
+    "ihd": "yes",
+    "chf": "no",
+    "cvd": "no",
+    "ins": "yes",
+    "cr": "no"
+   },
+   "expect": {
+    "total": 2,
+    "state": "cIII",
+    "tone": "moderate"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "2 → class III",
+    "source": "Lee 1999 index and classes"
+   }
+  },
+  {
+   "name": "class IV boundary 3",
+   "answers": {
+    "surg": "yes",
+    "ihd": "no",
+    "chf": "yes",
+    "cvd": "no",
+    "ins": "no",
+    "cr": "yes"
+   },
+   "expect": {
+    "total": 3,
+    "state": "cIV"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "3 → class IV",
+    "source": "Lee 1999 index and classes"
+   }
+  },
+  {
+   "name": "maximum",
+   "answers": {
+    "surg": "yes",
+    "ihd": "yes",
+    "chf": "yes",
+    "cvd": "yes",
+    "ins": "yes",
+    "cr": "yes"
+   },
+   "expect": {
+    "total": 6,
+    "state": "cIV"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "6 → class IV",
+    "source": "Lee 1999 index and classes"
+   }
+  },
+  {
+   "name": "missing",
+   "answers": {
+    "surg": "no"
+   },
+   "expect": {
+    "status": "incomplete",
+    "missing": 5
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "5 missing",
+    "source": "Lee 1999 index and classes"
+   }
+  }
+ ]
+}

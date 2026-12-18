@@ -1,0 +1,96 @@
+{
+ "scoreId": "mallampati",
+ "cases": [
+  {
+   "name": "class I",
+   "answers": {
+    "cls": "1"
+   },
+   "expect": {
+    "total": 1,
+    "state": "m1",
+    "display": "Class I"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "select class I",
+    "source": "Samsoon and Young 1987 classes"
+   }
+  },
+  {
+   "name": "class II",
+   "answers": {
+    "cls": "2"
+   },
+   "expect": {
+    "total": 2,
+    "state": "m2",
+    "display": "Class II"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "select class II",
+    "source": "Samsoon and Young 1987 classes"
+   }
+  },
+  {
+   "name": "class III",
+   "answers": {
+    "cls": "3"
+   },
+   "expect": {
+    "total": 3,
+    "state": "m3",
+    "display": "Class III"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "select class III",
+    "source": "Samsoon and Young 1987 classes"
+   }
+  },
+  {
+   "name": "class IV",
+   "answers": {
+    "cls": "4"
+   },
+   "expect": {
+    "total": 4,
+    "state": "m4",
+    "display": "Class IV"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "select class IV",
+    "source": "Samsoon and Young 1987 classes"
+   }
+  },
+  {
+   "name": "missing",
+   "answers": {},
+   "expect": {
+    "status": "incomplete",
+    "missing": 1
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1 missing",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "invalid",
+   "answers": {
+    "cls": "5"
+   },
+   "expect": {
+    "status": "invalid"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "class 5 does not exist",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  }
+ ]
+}

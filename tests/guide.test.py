@@ -110,11 +110,14 @@ async def main():
 
             # ---------- 5. Guide search ----------
             async def gsearch(q):
+                # v0.30: Guide search lists every kind; scores sit in #results, 5 shown until "Show all"
                 await pg.goto(U + "#/guide"); await pg.wait_for_selector("#search"); await pg.fill("#search", q); await pg.wait_for_timeout(60)
-                return [t.split("\n")[0].replace("Calculator", "").strip() for t in await pg.locator("#search-results .score-card .title").all_inner_texts()]
+                more = pg.locator('#results [data-act="search-more"]')
+                if await more.count(): await more.click(); await pg.wait_for_timeout(30)
+                return [t.split("\n")[0].replace("Calculator", "").strip() for t in await pg.locator("#results .score-card .title").all_inner_texts()]
             r = await gsearch("SAH"); check("'SAH' surfaces Hunt & Hess, WFNS, Fisher, Modified Fisher first", sorted(r[:4]) == sorted(["Hunt & Hess", "WFNS", "Fisher", "mFisher"]), str(r))
             await pg.screenshot(path=f"{SHOTS}/p7_search_sah.png")
-            check("search shows why a result matched", await pg.locator("#search-results .sub:has-text('matched')").count() >= 1)
+            check("search shows why a result matched", await pg.locator("#results .sub:has-text('matched')").count() >= 1)
             r = await gsearch("gcs"); check("abbreviation search (GCS first)", r[0] == "GCS", str(r))
             r = await gsearch("Rankin"); check("name search (Rankin → mRS)", r[:1] == ["mRS"], str(r))
             r = await gsearch("subarachnoid"); check("category search (subarachnoid)", set(["Hunt & Hess", "WFNS", "Fisher", "mFisher"]) <= set(r), str(r))
@@ -123,7 +126,7 @@ async def main():
             r = await gsearch("spinal metastasis"); check("keyword search (spinal metastasis → SINS, Tokuhashi, Tomita)", {"SINS", "Revised Tokuhashi", "Tomita"} <= set(r), str(r))
             r = await gsearch("hemorrhage"); r2 = await gsearch("haemorrhage"); check("spelling variants (hemorrhage / haemorrhage) both find ICH", "ICH Score" in r and "ICH Score" in r2)
             r = await gsearch("tia"); check("keyword search (TIA → ABCD²)", "ABCD²" in r, str(r))
-            await pg.locator("#search-results .score-card a.open").first.click(); await pg.wait_for_selector("#g-sources", state="attached")
+            await pg.locator("#results .score-card a.open").first.click(); await pg.wait_for_selector("#g-sources", state="attached")
             check("search result opens the guide", (await hashof()).startswith("#/guide/s/"))
 
             # ---------- 6. layouts ----------

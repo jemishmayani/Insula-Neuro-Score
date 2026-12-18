@@ -8,9 +8,11 @@ sys.path.insert(0, HERE)
 import topics as T, monographs as MO, neuro as N, indications as IN, alerts as AL, families as FA, schema
 import protocols2 as PR2   # v0.28 protocol pages: adds to T.TOPICS on import; LINKS ties them to drugs
 import importlib
+# Protocol modules after topics.py: each adds to T.TOPICS on import and has SOURCES and LINKS (protocol id -> drug ids).
+PROTOCOL_MODS = [PR2] + [importlib.import_module(m) for m in ("protocols3",) if os.path.exists(os.path.join(HERE, m + ".py"))]
 # Further monograph batches (v0.27+): each module has SOURCES, DRUGS, IND, ALERTS, TERMS and FAMILIES
 # (family id, title or None to join an existing family, [drug ids]).
-BATCHES = [importlib.import_module(m) for m in ("more_antimicrobials", "more_steroids_asm", "more_opd", "more_analgesics", "more_opioids", "more_anaesthesia", "more_nmb", "more_electrolytes", "more_neuroendo", "more_vasoactive", "more_migraine", "more_pain", "more_icu", "more_neuro_misc") if os.path.exists(os.path.join(HERE, m + ".py"))]
+BATCHES = [importlib.import_module(m) for m in ("more_antimicrobials", "more_steroids_asm", "more_opd", "more_analgesics", "more_opioids", "more_anaesthesia", "more_nmb", "more_electrolytes", "more_neuroendo", "more_vasoactive", "more_migraine", "more_pain", "more_icu", "more_neuro_misc", "more_r3_neurology", "more_r3_neuroinfect", "more_r3_anaes", "more_r3_critical") if os.path.exists(os.path.join(HERE, m + ".py"))]
 
 
 def tup(o):   # tuples → lists, as in JSON
@@ -44,15 +46,16 @@ def assemble():
         dup = set(B.SOURCES) & set(sources)
         if dup: raise SystemExit(f"{B.__name__}: source ids already defined elsewhere: {sorted(dup)}")
         sources.update(B.SOURCES); core += [dict(d) for d in B.DRUGS]
-    dup = set(PR2.SOURCES) & set(sources)
-    if dup: raise SystemExit(f"protocols2: source ids already defined elsewhere: {sorted(dup)}")
-    sources.update(PR2.SOURCES)
+    for PM in PROTOCOL_MODS:
+        dup = set(PM.SOURCES) & set(sources)
+        if dup: raise SystemExit(f"{PM.__name__}: source ids already defined elsewhere: {sorted(dup)}")
+        sources.update(PM.SOURCES)
     by = {d["id"]: d for d in core}
     for i, extra in N.FULL.items():
         if i in by: by[i].update(extra)
-    for tid, ids in PR2.LINKS.items():   # link the v0.28 protocols from their drugs
+    for tid, ids in [x for PM in PROTOCOL_MODS for x in PM.LINKS.items()]:   # link the protocol pages from their drugs
         bad = [i for i in ids if i not in by]
-        if bad: raise SystemExit(f"protocols2: {tid} links unknown drugs {bad}")
+        if bad: raise SystemExit(f"protocols: {tid} links unknown drugs {bad}")
         for i in ids:
             by[i]["topics"] = list(by[i].get("topics", [])) + ([tid] if tid not in by[i].get("topics", []) else [])
     for i, d in by.items():   # indications across all specialties, and safety alerts as tappable indicators

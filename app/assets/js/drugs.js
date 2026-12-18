@@ -129,6 +129,48 @@
     return name.concat(other);
   }
   function matchTools(q) { q = String(q || "").trim().toLowerCase(); return q ? Object.keys(TOOLS).filter(function (id) { return (TOOLS[id].title + " " + TOOLS[id].sub).toLowerCase().indexOf(q) >= 0; }) : []; }
+  /* Ranked matches for the app-wide search (shared scale with scores: 0 exact name, 1 name starts with, 2 a word starts with,
+     3 name contains, 4 synonym or keyword, 5 class or group, 6 tag, 7 summary, 8 anywhere in the text).
+     Two-letter queries match names, synonyms and keywords only, so "na" does not list every page that mentions sodium. */
+  var SHORT_DROP = { 3: 1, 5: 1, 6: 1, 7: 1, 8: 1 };   // two-letter queries keep exact, starts-with and keyword matches only
+  function wordStart(s, q) { return s.indexOf(" " + q) >= 0 || s.indexOf("-" + q) >= 0 || s.indexOf("(" + q) >= 0; }
+  function nameRank(s, q) { return s === q ? 0 : s.indexOf(q) === 0 ? 1 : wordStart(s, q) ? 2 : s.indexOf(q) >= 0 ? 3 : 99; }
+  function listRank(list, q) {
+    var r = 99; (list || []).forEach(function (x) { x = String(x).toLowerCase(); r = Math.min(r, x === q ? 0 : x.indexOf(q) === 0 ? 4 : x.indexOf(q) >= 0 ? 6 : 99); });
+    return r;
+  }
+  function rankDrugs(q) {
+    q = String(q || "").trim().toLowerCase(); if (!q || !DATA) return [];
+    var short = q.length < 3, out = [];
+    DATA.drugs.forEach(function (m) {
+      var r = nameRank(m.name.toLowerCase(), q), sy = listRank(m.synonyms, q);
+      if (sy === 0) r = Math.min(r, 0); else if (sy === 4) r = Math.min(r, 1); else if (sy === 6) r = Math.min(r, 6);
+      if (r === 99 && String(m["class"] || "").toLowerCase().indexOf(q) >= 0) r = 5;
+      if (r === 99 && listRank(m.tags, q) < 99) r = 6;
+      if (r === 99 && !short && drugHay(m).indexOf(q) >= 0) r = 8;
+      if (r < 99 && !(short && SHORT_DROP[r])) out.push({ item: m, r: r });
+    });
+    return out.sort(function (a, b) { return a.r - b.r || a.item.name.localeCompare(b.item.name); });
+  }
+  function rankTopics(q) {
+    q = String(q || "").trim().toLowerCase(); if (!q || !DATA) return [];
+    var short = q.length < 3, out = [];
+    DATA.topics.forEach(function (t) {
+      var r = nameRank(t.title.toLowerCase(), q), kw = listRank(t.keywords, q);
+      if (kw < 99) r = Math.min(r, kw === 6 ? 6 : 4);
+      if (r === 99 && String(t.group || "").toLowerCase().indexOf(q) >= 0) r = 5;
+      if (r === 99 && !short && String(t.summary || "").toLowerCase().indexOf(q) >= 0) r = 7;
+      if (r === 99 && !short && hay(t).indexOf(q) >= 0) r = 8;
+      if (r < 99 && !(short && SHORT_DROP[r])) out.push({ item: t, r: r });
+    });
+    Object.keys(TOOLS).forEach(function (id) {
+      var t = TOOLS[id], r = nameRank(t.title.toLowerCase(), q);
+      if (r === 99 && !short && t.sub.toLowerCase().indexOf(q) >= 0) r = 7;
+      if (r < 99 && !(short && SHORT_DROP[r])) out.push({ item: { tool: id, title: t.title }, r: r });
+    });
+    return out.sort(function (a, b) { return a.r - b.r || a.item.title.localeCompare(b.item.title); });
+  }
+  function rowFor(x) { return x.tool ? toolCard(x.tool) : card(x); }
   function renderSearch(q) {
     var res = document.getElementById("drug-results"), body = document.getElementById("page-body"), clear = document.querySelector(".searchbar .clear");
     if (clear) clear.hidden = !q;
@@ -341,7 +383,7 @@
   function consentName(id) { return NAMES.consent[id] || id.replace(/-/g, " "); }
   function setNames(kind, map) { NAMES[kind] = map || {}; }
 
-  global.Drugs = { setNames: setNames, drugBody: drugBody, matchDrugs: matchDrugs, drugCard: drugCard, load: load, match: match, card: card,
+  global.Drugs = { rankDrugs: rankDrugs, rankTopics: rankTopics, rowFor: rowFor, toolCard: toolCard, setNames: setNames, drugBody: drugBody, matchDrugs: matchDrugs, drugCard: drugCard, load: load, match: match, card: card,
     data: function () { return DATA; }, rootBody: rootBody, protocolsBody: protocolsBody, monographsBody: monographsBody, toolPage: toolPage,
     topicBody: topicBody, familyBody: familyBody, renderSearch: renderSearch, toolCount: function () { return Object.keys(TOOLS).length; }, titles: { protocols: PROTOCOLS, monographs: MONOGRAPHS }, _lk: lk };
 })(window);

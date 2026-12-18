@@ -136,11 +136,15 @@ def build():
         resultStates=[st("low", "low", "EGOS {total}", "Lower scores: lower probability of being unable to walk at 6 months.", "1–3", None, 1, 3),
                       st("mid", "moderate", "EGOS {total}", "Intermediate probability of being unable to walk independently at 6 months.", "3.5–5", None, 3.5, 5),
                       st("high", "high", "EGOS {total}", "Higher scores: higher probability of being unable to walk independently at 6 months.", "5.5–7", "A group-level estimate; recovery continues beyond 6 months in many patients. Integrate with the clinical course.", 5.5, 7)],
-        clinicalContext=[C("Helps counsel patients and families and stratify patients for trials.", True)], clinicalInsights=[],
+        clinicalContext=[C("Helps counsel patients and families and stratify patients for trials.", True)],
+        clinicalInsights=[{"text": "EGOS needs the disability grade at 2 weeks after admission. For an earlier estimate, the modified EGOS (Walgaard 2011) uses the MRC sum score at admission or at day 7 and predicts walking at 4 weeks, 3 months and 6 months."},
+                          {"text": "The risk of needing ventilation in the first week is estimated separately, at admission, by EGRIS."},
+                          {"when": "total >= 5.5", "text": "A high score is a group-level estimate of poor walking outcome at 6 months; some patients regain walking later, so it should not be used on its own to limit treatment or rehabilitation."}],
         limitations=[C("Derived in Dutch cohorts; calibration varies between populations.", True), "Group-level prediction; not for individual treatment decisions."], confounders=conf(("Timing", "Scoring before 2 weeks uses the wrong disability grade."),),
         whatItDoesNotTellYou=["Need for ventilation (see EGRIS).", "Outcome beyond 6 months."], commonErrors=["Confusing EGOS with mEGOS."],
         guideSections={"what": "A 1–7 score from age, preceding diarrhoea and disability at 2 weeks.", "whenToUse": "Two weeks after hospital admission, when the disability grade at that point is known.", "howToPerform": "Score age band, diarrhoea history and the GBS disability grade; sum.", "clinicalContext": "A prognostic aid for counselling."},
-        sources=[{"citation": "van Koningsveld R, Steyerberg EW, Hughes RAC, Swan AV, van Doorn PA, Jacobs BC. A clinical prognostic scoring system for Guillain-Barré syndrome. Lancet Neurol. 2007;6(7):589-594."}],
+        sources=[{"citation": "van Koningsveld R, Steyerberg EW, Hughes RAC, Swan AV, van Doorn PA, Jacobs BC. A clinical prognostic scoring system for Guillain-Barré syndrome. Lancet Neurol. 2007;6(7):589-594."},
+                 {"citation": "Walgaard C, Lingsma HF, Ruts L, van Doorn PA, Steyerberg EW, Jacobs BC. Early recognition of poor prognosis in Guillain-Barré syndrome. Neurology. 2011;76(11):968-975.", "doi": "10.1212/WNL.0b013e3182104407"}],
         licensing={"status": "Published score with attribution", "note": "No reproduction restrictions identified."}))
 
     # ---------------------------------------------------------------- MGFA

@@ -19,6 +19,10 @@
    "relation": "Disability grade used"
   },
   {
+   "id": "egris",
+   "relation": "Ventilation risk in the first week"
+  },
+  {
    "id": "mrcss",
    "relation": "Global strength"
   }
@@ -179,7 +183,18 @@
    "importance": "major"
   }
  ],
- "clinicalInsights": [],
+ "clinicalInsights": [
+  {
+   "text": "EGOS needs the disability grade at 2 weeks after admission. For an earlier estimate, the modified EGOS (Walgaard 2011) uses the MRC sum score at admission or at day 7 and predicts walking at 4 weeks, 3 months and 6 months."
+  },
+  {
+   "text": "The risk of needing ventilation in the first week is estimated separately, at admission, by EGRIS."
+  },
+  {
+   "when": "total >= 5.5",
+   "text": "A high score is a group-level estimate of poor walking outcome at 6 months; some patients regain walking later, so it should not be used on its own to limit treatment or rehabilitation."
+  }
+ ],
  "limitations": [
   {
    "text": "Derived in Dutch cohorts; calibration varies between populations.",
@@ -206,6 +221,10 @@
  "sources": [
   {
    "citation": "van Koningsveld R, Steyerberg EW, Hughes RAC, Swan AV, van Doorn PA, Jacobs BC. A clinical prognostic scoring system for Guillain-Barré syndrome. Lancet Neurol. 2007;6(7):589-594."
+  },
+  {
+   "citation": "Walgaard C, Lingsma HF, Ruts L, van Doorn PA, Steyerberg EW, Jacobs BC. Early recognition of poor prognosis in Guillain-Barré syndrome. Neurology. 2011;76(11):968-975.",
+   "doi": "10.1212/WNL.0b013e3182104407"
   }
  ],
  "licensing": {

@@ -10,7 +10,10 @@ PAGES = [("calculate", "#/calculate"), ("calc-group", "#/calculate/c/stroke"), (
          ("drugs", "#/drugs"), ("drugs-protocols", "#/drugs/protocols"), ("drugs-monographs", "#/drugs/monographs"),
          ("drug-mannitol", "#/drugs/d/mannitol"), ("drug-ceftriaxone", "#/drugs/d/ceftriaxone"), ("protocol-status", "#/drugs/t/status"), ("protocol-bp", "#/drugs/t/bp-targets"), ("protocol-disiadh", "#/drugs/t/di-siadh"), ("family-opioid", "#/drugs/f/opioid"),
          ("tool-steroid", "#/drugs/c/steroid"), ("consent", "#/consent"), ("consent-group", "#/consent/c/trauma"), ("consent-evd", "#/consent/p/evd"),
-         ("settings", "#/settings"), ("settings-about", "#/settings/about"), ("recents", "#/recents"), ("notes", "#/notes"), ("home", "#/home")]
+         ("settings", "#/settings"), ("settings-about", "#/settings/about"), ("recents", "#/recents"), ("notes", "#/notes"), ("home", "#/home"),
+         ("exam", "#/exam"), ("exam-neurosurgery", "#/exam/s/neurosurgery"), ("exam-topic", "#/exam/t/nc-monro-kellie"), ("drugs-protocols-new", "#/drugs/t/icp-tiers"),
+         ("calc-apfel", "#/calculate/s/apfel"), ("calc-anaesthesia", "#/calculate/c/anaesthesia")]
+SEARCHES = [("search-mannitol", "#/home", "mannitol"), ("search-evd", "#/home", "evd"), ("search-gcs", "#/home", "gcs"), ("search-tb", "#/home", "tb meningitis")]
 
 async def main():
     os.makedirs(OUT, exist_ok=True)
@@ -29,6 +32,12 @@ async def main():
                     await pg.screenshot(path=os.path.join(OUT, f"{theme}-{name}-top.png"))
                     if theme == "light": await pg.screenshot(path=os.path.join(OUT, f"{theme}-{name}-full.png"), full_page=True)
                     print("shot", theme, name)
+                for name, h, q in SEARCHES:
+                    await pg.goto(U + h); await pg.wait_for_timeout(700)
+                    await pg.fill("#search", q); await pg.wait_for_timeout(1200)
+                    await pg.evaluate(f"document.documentElement.setAttribute('data-theme', '{theme}')"); await pg.wait_for_timeout(150)
+                    await pg.screenshot(path=os.path.join(OUT, f"{theme}-{name}-top.png"))
+                    if theme == "light": await pg.screenshot(path=os.path.join(OUT, f"{theme}-{name}-full.png"), full_page=True)
                 await ctx.close()
             await b.close()
     finally:

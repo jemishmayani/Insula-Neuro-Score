@@ -1,0 +1,210 @@
+{
+ "scoreId": "boston2",
+ "cases": [
+  {
+   "name": "probable: two lobar lesions",
+   "answers": {
+    "age": "yes",
+    "pres": "yes",
+    "lobar": "2",
+    "cso": "no",
+    "wmh": "no",
+    "deep": "no",
+    "other": "no"
+   },
+   "expect": {
+    "total": 3,
+    "state": "prob",
+    "display": "Probable CAA"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "≥2 lobar, no deep, no other cause → probable",
+    "source": "Charidimou 2022 Table 2 criteria"
+   }
+  },
+  {
+   "name": "probable: one lobar + CSO-PVS",
+   "answers": {
+    "age": "yes",
+    "pres": "yes",
+    "lobar": "1",
+    "cso": "yes",
+    "wmh": "no",
+    "deep": "no",
+    "other": "no"
+   },
+   "expect": {
+    "total": 3,
+    "state": "prob"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1 lobar + 1 WM feature → probable",
+    "source": "Charidimou 2022 Table 2 criteria"
+   }
+  },
+  {
+   "name": "possible: one lobar",
+   "answers": {
+    "age": "yes",
+    "pres": "yes",
+    "lobar": "1",
+    "cso": "no",
+    "wmh": "no",
+    "deep": "no",
+    "other": "no"
+   },
+   "expect": {
+    "total": 2,
+    "state": "poss"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1 lobar only → possible",
+    "source": "Charidimou 2022 Table 2 criteria"
+   }
+  },
+  {
+   "name": "possible: WMH multispot only",
+   "answers": {
+    "age": "yes",
+    "pres": "yes",
+    "lobar": "0",
+    "cso": "no",
+    "wmh": "yes",
+    "deep": "no",
+    "other": "no"
+   },
+   "expect": {
+    "total": 2,
+    "state": "poss"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1 WM feature only → possible",
+    "source": "Charidimou 2022 Table 2 criteria"
+   }
+  },
+  {
+   "name": "possible: two WM features, no lobar",
+   "answers": {
+    "age": "yes",
+    "pres": "yes",
+    "lobar": "0",
+    "cso": "yes",
+    "wmh": "yes",
+    "deep": "no",
+    "other": "no"
+   },
+   "expect": {
+    "total": 2,
+    "state": "poss"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "WM features without a lobar lesion → possible",
+    "source": "Charidimou 2022 Table 2 criteria"
+   }
+  },
+  {
+   "name": "criteria not met",
+   "answers": {
+    "age": "yes",
+    "pres": "yes",
+    "lobar": "0",
+    "cso": "no",
+    "wmh": "no",
+    "deep": "no",
+    "other": "no"
+   },
+   "expect": {
+    "total": 1,
+    "state": "nil"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "no lobar lesion, no WM feature → not met",
+    "source": "Charidimou 2022 Table 2 criteria"
+   }
+  },
+  {
+   "name": "excluded by deep lesion",
+   "answers": {
+    "age": "yes",
+    "pres": "yes",
+    "lobar": "2",
+    "cso": "no",
+    "wmh": "no",
+    "deep": "yes",
+    "other": "no"
+   },
+   "expect": {
+    "total": 0,
+    "state": "out"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "deep haemorrhagic lesion → outside",
+    "source": "Charidimou 2022 Table 2 criteria"
+   }
+  },
+  {
+   "name": "excluded by age",
+   "answers": {
+    "age": "no",
+    "pres": "yes",
+    "lobar": "2",
+    "cso": "no",
+    "wmh": "no",
+    "deep": "no",
+    "other": "no"
+   },
+   "expect": {
+    "total": 0,
+    "state": "out"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "age <50 → outside",
+    "source": "Charidimou 2022 Table 2 criteria"
+   }
+  },
+  {
+   "name": "excluded by other cause",
+   "answers": {
+    "age": "yes",
+    "pres": "yes",
+    "lobar": "1",
+    "cso": "no",
+    "wmh": "no",
+    "deep": "no",
+    "other": "yes"
+   },
+   "expect": {
+    "total": 0,
+    "state": "out"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "other cause → outside",
+    "source": "Charidimou 2022 Table 2 criteria"
+   }
+  },
+  {
+   "name": "missing",
+   "answers": {
+    "age": "yes"
+   },
+   "expect": {
+    "status": "incomplete",
+    "missing": 6
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "6 missing",
+    "source": "Charidimou 2022 Table 2 criteria"
+   }
+  }
+ ]
+}

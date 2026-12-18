@@ -31,6 +31,10 @@
   {
    "id": "evans",
    "relation": "Frontal horns only"
+  },
+  {
+   "id": "chiari",
+   "relation": "Hindbrain malformation with hydrocephalus"
   }
  ],
  "id": "fohr",

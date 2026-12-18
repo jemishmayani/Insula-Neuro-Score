@@ -4,7 +4,7 @@
 # Not included: perf.test.py (timing budgets vary on shared runners) and audit.py (long layout audit); run those by hand.
 set -u
 cd "$(dirname "$0")/.."
-suites="shell calculator home library guide journey consent redesign drugs"
+suites="shell calculator home library guide journey consent redesign drugs search exam"
 failed=""
 for s in $suites; do
   echo "::group::tests/$s.test.py"

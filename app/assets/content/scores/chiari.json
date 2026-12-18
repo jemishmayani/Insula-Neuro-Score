@@ -13,7 +13,16 @@
  "commonErrors": [
   "Calling acquired tonsillar descent from low CSF pressure a Chiari I malformation."
  ],
- "relatedScores": [],
+ "relatedScores": [
+  {
+   "id": "evans",
+   "relation": "Ventricular size: hydrocephalus often accompanies type II"
+  },
+  {
+   "id": "fohr",
+   "relation": "Ventricular size in children"
+  }
+ ],
  "id": "chiari",
  "name": "Chiari Malformation Classification",
  "abbreviation": "Chiari",

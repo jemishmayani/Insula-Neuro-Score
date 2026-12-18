@@ -6,9 +6,11 @@ Derived automatically from the shipped score files through the production engine
 |---|---|---|---|---|---|---|---|---|
 | ABCD² | sum | 0–7 | 0–7 | 72 (all) | 3/3 | Yes | n/a | None |
 | Anderson-D'Alonzo | select | 1–3 | 1–3 | 3 (all) | 3/3 | Yes | n/a | None |
+| Apfel | sum | 0–4 | 0–4 | 16 (all) | 5/5 | Yes | n/a | None |
 | ASPECTS | expression | 0–10 | 0–10 | 1,024 (all) | 2/2 | Yes | n/a | None |
 | BAT score | sum | 0–5 | 0–5 | 8 (all) | 2/2 | Yes | n/a | None |
 | Borden | select | 1–3 | 1–3 | 9 (all) | 3/3 | Yes | n/a | None |
+| Boston v2.0 | expression | 0–3 | 0–3 | 192 (all) | 4/4 | Yes | n/a | None |
 | Canadian CT Head | expression | 0–3 | 0–3 | 256 (all) | 4/4 | Yes | n/a | None |
 | Canadian C-spine | expression | 0–5 | 0–5 | 1,536 (all) | 6/6 | Yes | n/a | None |
 | CHA₂DS₂-VA | sum | 0–8 | 0–8 | 96 (all) | 3/3 | Yes | n/a | None |
@@ -17,10 +19,13 @@ Derived automatically from the shipped score files through the production engine
 | Clonus | select | 0–2 | 0–2 | 135 (all) | 3/3 | Yes | n/a | None |
 | Cognard | select | 1–7 | 1–7 | 7 (all) | 7/7 | Yes | n/a | None |
 | ASITN/SIR collaterals | select | 1–5 | 1–5 | 5 (all) | 5/5 | Yes | n/a | None |
+| Cormack-Lehane | select | 1–4 | 1–4 | 4 (all) | 4/4 | Yes | n/a | None |
 | CPP | expression | -80–210 | -80–210 | 4 (all) | 1/1 | Yes | n/a | None |
+| DRAGON | sum | 0–10 | 0–10 | 288 (all) | 6/6 | Yes | n/a | None |
 | Reflex grade | select | 0–4 | 0–4 | 105 (all) | 4/4 | Yes | n/a | None |
 | ECOG | select | 0–5 | 0–5 | 6 (all) | 6/6 | Yes | n/a | None |
 | EGOS | sum | 1–7 | 1–7 | 30 (all) | 3/3 | Yes | n/a | None |
+| EGRIS | sum | 0–7 | 0–7 | 30 (all) | 1/1 | Yes | n/a | None |
 | Engel | select | 1–13 | 1–13 | 39 (all) | 4/4 | Yes | n/a | None |
 | Evans index | expression | 0–1 | 0.004–0.8756 | 81 (all) | 3/3 | Yes | n/a | None |
 | FAST-ED | sum | 0–9 | 0–9 | 162 (all) | 2/2 | Yes | n/a | None |
@@ -53,6 +58,7 @@ Derived automatically from the shipped score files through the production engine
 | Lansky | select | 0–100 | 0–100 | 11 (all) | 3/3 | Yes | n/a | None |
 | Lawton-Young | expression | 1–5 | 1–5 | 72 (all) | 2/2 | Yes | n/a | None |
 | Levine-Edwards | select | 1–4 | 1–4 | 4 (all) | 4/4 | Yes | n/a | None |
+| Mallampati | select | 1–4 | 1–4 | 4 (all) | 4/4 | Yes | n/a | None |
 | Markwalder | select | 0–4 | 0–4 | 5 (all) | 5/5 | Yes | n/a | None |
 | Marshall | expression | 1–6 | 1–6 | 32 (all) | 6/6 | Yes | n/a | None |
 | MAS | select | 0–5 | 0–5 | 126 (all) | 5/5 | Yes | n/a | None |
@@ -71,16 +77,22 @@ Derived automatically from the shipped score files through the production engine
 | Nurick | select | 0–5 | 0–5 | 6 (all) | 6/6 | Yes | n/a | None |
 | Oxfordshire (OCSP) | select | 1–4 | 1–4 | 4 (all) | 4/4 | Yes | n/a | None |
 | Osmolality | expression | 200–650 | 200–650 | 54 (all) | 2/2 | Yes | n/a | None |
+| Ottawa SAH Rule | expression | 0–2 | 0–2 | 128 (all) | 3/3 | Yes | n/a | None |
 | pc-ASPECTS | expression | 0–10 | 0–10 | 256 (all) | 2/2 | Yes | n/a | None |
+| PECARN ≥2 y | expression | 0–3 | 0–3 | 128 (all) | 4/4 | Yes | n/a | None |
+| PECARN <2 y | expression | 0–3 | 0–3 | 128 (all) | 4/4 | Yes | n/a | None |
 | Pfirrmann | select | 1–5 | 1–5 | 5 (all) | 5/5 | Yes | n/a | None |
+| PHASES | sum | 0–22 | 0–22 | 288 (all) | 11/11 | Yes | n/a | None |
 | Plantar | select | 1–4 | 1–4 | 12 (all) | 4/4 | Yes | n/a | None |
 | Pupils | expression | 0–2 | 0–2 | 729 (all) | 3/3 | Yes | block | None |
 | RACE | sum | 0–9 | 0–9 | 162 (all) | 2/2 | Yes | n/a | None |
 | Raymond-Roy | select | 1–3 | 1–3 | 3 (all) | 3/3 | Yes | n/a | None |
+| RCRI | sum | 0–6 | 0–6 | 64 (all) | 4/4 | Yes | n/a | None |
 | Rotterdam | expression | 1–6 | 1–6 | 24 (all) | 6/6 | Yes | n/a | None |
 | Revised Tokuhashi | sum | 0–15 | 0–15 | 1,458 (all) | 3/3 | Yes | n/a | None |
 | RTS | expression | 0–7.8408 | 0–7.8408 | 3,328 (all) | 3/3 | Yes | n/a | None |
 | Schizas | select | 1–7 | 1–7 | 7 (all) | 7/7 | Yes | n/a | None |
+| SEDAN | sum | 0–6 | 0–6 | 48 (all) | 7/7 | Yes | n/a | None |
 | Seddon | select | 1–3 | 1–3 | 3 (all) | 3/3 | Yes | n/a | None |
 | Simpson grade | select | 1–5 | 1–5 | 5 (all) | 5/5 | Yes | n/a | None |
 | SINS | sum | 0–18 | 0–18 | 1,296 (all) | 3/3 | Yes | n/a | None |
@@ -94,6 +106,7 @@ Derived automatically from the shipped score files through the production engine
 | TOAST | select | 1–5 | 1–5 | 15 (all) | 5/5 | Yes | n/a | None |
 | Tomita | sum | 2–10 | 2–10 | 18 (all) | 1/1 | Yes | n/a | None |
 | TRISS | expression | 0–100 | 0.121427–44.650844 | 300,007 (sample) | 1/1 | Yes | n/a | None |
+| VASOGRADE | expression | 0–3 | 0–3 | 25 (all) | 4/4 | Yes | n/a | None |
 | WFNS | expression | 0–5 | 0–5 | 26 (all) | 6/6 | Yes | n/a | None |
 
 ## Per-score detail
@@ -133,6 +146,27 @@ Version: Anderson and D'Alonzo (1974), types I–III. Method: `select`.
 | Type III: body of c2 | informational | III | 3 |
 
 Boundaries: 1→2: s1 → s2; 2→3: s2 → s3
+
+### Apfel
+
+Version: Simplified risk score (Apfel et al. 1999). Method: `sum`.
+
+| Component | Points |
+|---|---|
+| Female sex | no=0, yes=1 |
+| Non-smoker | no=0, yes=1 |
+| History of postoperative nausea and vomiting or motion sickness | no=0, yes=1 |
+| Postoperative opioids expected | no=0, yes=1 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| {total} of 4 risk factors | low | 0 | 0 |
+| {total} of 4 risk factors | low | 1 | 1 |
+| {total} of 4 risk factors | mild | 2 | 2 |
+| {total} of 4 risk factors | moderate | 3 | 3 |
+| {total} of 4 risk factors | high | 4 | 4 |
+
+Boundaries: 0→1: t0 → t1; 1→2: t1 → t2; 2→3: t2 → t3; 3→4: t3 → t4
 
 ### ASPECTS
 
@@ -182,6 +216,29 @@ Version: Borden classification (Borden, Wu & Shucart 1995), types I–III with s
 | Type III: direct cortical venous drainage | high | III | 3 |
 
 Boundaries: 1→2: t1 → t2; 2→3: t2 → t3
+
+### Boston v2.0
+
+Version: Boston criteria v2.0 (Charidimou et al. 2022): MRI-based categories. Method: `expression: (age == 0 || pres == 0 || deep == 1 || other == 1) ? 0 : ((lobar >= 2 || (lobar == 1 && wmf >= 1)) ? 3 : ((lobar == 1 || wmf >= 1) ? 2 : 1))`.
+
+| Component | Points |
+|---|---|
+| Age 50 or over | no=0, yes=1 |
+| Presentation with spontaneous ICH, transient focal neurological episodes, or cognitive impairment or dementia | no=0, yes=1 |
+| Strictly lobar haemorrhagic lesions on T2*-weighted MRI | 0=0, 1=1, ≥2=2 |
+| Severe visible perivascular spaces in the centrum semiovale | no=0, yes=1 |
+| White matter hyperintensities in a multispot pattern | no=0, yes=1 |
+| Any deep haemorrhagic lesion (ICH or microbleed) | no=0, yes=1 |
+| Another cause of the haemorrhagic lesions | no=0, yes=1 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| Probable CAA | high |  | 3 |
+| Possible CAA | moderate |  | 2 |
+| Criteria not met | informational |  | 1 |
+| Outside the criteria | informational |  | 0 |
+
+Boundaries: 0→1: out → nil; 1→2: nil → poss; 2→3: poss → prob
 
 ### Canadian CT Head
 
@@ -353,6 +410,23 @@ Version: ASITN/SIR collateral flow grading (Higashida et al. 2003). Method: `sel
 
 Boundaries: 1→2: s1 → s2; 2→3: s2 → s3; 3→4: s3 → s4; 4→5: s4 → s5
 
+### Cormack-Lehane
+
+Version: Cormack and Lehane (1984), grades 1–4. Method: `select`.
+
+| Component | Points |
+|---|---|
+| Best laryngoscopic view | 1=1, 2=2, 3=3, 4=4 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| Grade 1 | favorable | 1 | 1 |
+| Grade 2 | low | 2 | 2 |
+| Grade 3 | moderate | 3 | 3 |
+| Grade 4 | high | 4 | 4 |
+
+Boundaries: 1→2: g1 → g2; 2→3: g2 → g3; 3→4: g3 → g4
+
 ### CPP
 
 Version: CPP = MAP − ICP. Method: `expression: map - icp`.
@@ -367,6 +441,30 @@ Version: CPP = MAP − ICP. Method: `expression: map - icp`.
 | CPP {total} mmHg | informational |  | -80–210 |
 
 Boundaries: none (single state)
+
+### DRAGON
+
+Version: DRAGON (Strbian et al. 2012). Method: `sum`.
+
+| Component | Points |
+|---|---|
+| Admission CT: hyperdense cerebral artery sign and early infarct signs | neither=0, one=1, both=2 |
+| Pre-stroke modified Rankin Scale over 1 | no=0, yes=1 |
+| Age | <65=0, 65–79=1, ≥80=2 |
+| Baseline glucose over 8 mmol/L (over 144 mg/dL) | no=0, yes=1 |
+| Onset-to-treatment time over 90 minutes | no=0, yes=1 |
+| Baseline NIHSS | 0–4=0, 5–9=1, 10–15=2, >15=3 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| DRAGON {total} | low | 0–1 | 0–1 |
+| DRAGON {total} | low | 2 | 2 |
+| DRAGON {total} | mild | 3 | 3 |
+| DRAGON {total} | moderate | 4–7 | 4–7 |
+| DRAGON {total} | high | 8 | 8 |
+| DRAGON {total} | critical | 9–10 | 9–10 |
+
+Boundaries: 1→2: t0 → t1; 2→3: t1 → t2; 3→4: t2 → t3; 7→8: t3 → t4; 8→9: t4 → t5
 
 ### Reflex grade
 
@@ -423,6 +521,22 @@ Version: EGOS (van Koningsveld et al. 2007). Method: `sum`.
 | EGOS {total} | high | 5.5–7 | 5.5–7 |
 
 Boundaries: 3→3.5: low → mid; 5→5.5: mid → high
+
+### EGRIS
+
+Version: EGRIS (Walgaard et al. 2010). Method: `sum`.
+
+| Component | Points |
+|---|---|
+| Days from onset of weakness to hospital admission | >7 d=0, 4–7 d=1, ≤3 d=2 |
+| Facial and/or bulbar weakness at admission | no=0, yes=1 |
+| MRC sum score at admission | 51–60=0, 41–50=1, 31–40=2, 21–30=3, ≤20=4 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| EGRIS {total} | informational | 0–7 | 0–7 |
+
+Boundaries: none (single state)
 
 ### Engel
 
@@ -1027,6 +1141,23 @@ Version: Levine and Edwards (1985), types I, II, IIa, III. Method: `select`.
 
 Boundaries: 1→2: s1 → s2; 2→3: s2 → s3; 3→4: s3 → s4
 
+### Mallampati
+
+Version: Modified Mallampati (Samsoon and Young 1987), classes I–IV. Method: `select`.
+
+| Component | Points |
+|---|---|
+| Structures visible | I=1, II=2, III=3, IV=4 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| Class I | favorable | I | 1 |
+| Class II | low | II | 2 |
+| Class III | moderate | III | 3 |
+| Class IV | high | IV | 4 |
+
+Boundaries: 1→2: m1 → m2; 2→3: m2 → m3; 3→4: m3 → m4
+
 ### Markwalder
 
 Version: Markwalder grading scale (1981), grades 0–4. Method: `select`.
@@ -1393,6 +1524,28 @@ Version: Calculated osmolality = 2 × Na + glucose + urea (mmol/L). Method: `exp
 
 Boundaries: 200→200: val → gap; 200→250: gap → val; 250→250: val → gap; 250→275: gap → val; 275→275: val → gap; 275→300: gap → val; 300→300: val → gap; 300→325: gap → val; 325→325: val → gap; 325→350: gap → val; 350→350: val → gap; 350→375: gap → val; 375→375: val → gap; 375→400: gap → val; 400→400: val → gap; 400→450: gap → val; 450→450: val → gap; 450→475: gap → val; 475→475: val → gap; 475→500: gap → val
 
+### Ottawa SAH Rule
+
+Version: Ottawa SAH Rule (Perry et al. 2013). Method: `expression: applies == 0 ? 0 : (crit > 0 ? 2 : 1)`.
+
+| Component | Points |
+|---|---|
+| Does the rule apply? | yes=1, no=0 |
+| Age 40 years or older | no=0, yes=1 |
+| Neck pain or stiffness | no=0, yes=1 |
+| Witnessed loss of consciousness | no=0, yes=1 |
+| Onset during exertion | no=0, yes=1 |
+| Thunderclap headache (pain peaking instantly) | no=0, yes=1 |
+| Limited neck flexion on examination | no=0, yes=1 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| Rule not applicable | informational |  | 0 |
+| Criterion present | high |  | 2 |
+| No criterion present | low |  | 1 |
+
+Boundaries: 0→1: na → neg; 1→2: neg → pos
+
 ### pc-ASPECTS
 
 Version: pc-ASPECTS (Puetz et al. 2008). Method: `expression: 10 - regions`.
@@ -1407,6 +1560,52 @@ Version: pc-ASPECTS (Puetz et al. 2008). Method: `expression: 10 - regions`.
 | pc-ASPECTS {total} | informational | 0–9 | 0–9 |
 
 Boundaries: 9→10: scored → ten
+
+### PECARN ≥2 y
+
+Version: PECARN head trauma rule (Kuppermann et al. 2009): aged 2 to 17 years. Method: `expression: applies == 0 ? 0 : (high > 0 ? 3 : (mid > 0 ? 2 : 1))`.
+
+| Component | Points |
+|---|---|
+| Does the rule apply? | yes=1, no=0 |
+| GCS 14 or other signs of altered mental status | no=0, yes=1 |
+| Signs of basal skull fracture | no=0, yes=1 |
+| Any loss of consciousness | no=0, yes=1 |
+| Vomiting | no=0, yes=1 |
+| Severe mechanism of injury | no=0, yes=1 |
+| Severe headache | no=0, yes=1 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| Rule not applicable | informational |  | 0 |
+| CT recommended by the rule | high |  | 3 |
+| Observation or CT | moderate |  | 2 |
+| Very low risk | low |  | 1 |
+
+Boundaries: 0→1: na → low; 1→2: low → mid; 2→3: mid → high
+
+### PECARN <2 y
+
+Version: PECARN head trauma rule (Kuppermann et al. 2009): under 2 years. Method: `expression: applies == 0 ? 0 : (high > 0 ? 3 : (mid > 0 ? 2 : 1))`.
+
+| Component | Points |
+|---|---|
+| Does the rule apply? | yes=1, no=0 |
+| GCS 14 or other signs of altered mental status | no=0, yes=1 |
+| Palpable skull fracture | no=0, yes=1 |
+| Occipital, parietal or temporal scalp haematoma | no=0, yes=1 |
+| Loss of consciousness for 5 seconds or more | no=0, yes=1 |
+| Severe mechanism of injury | no=0, yes=1 |
+| Not acting normally according to the parent | no=0, yes=1 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| Rule not applicable | informational |  | 0 |
+| CT recommended by the rule | high |  | 3 |
+| Observation or CT | moderate |  | 2 |
+| Very low risk | low |  | 1 |
+
+Boundaries: 0→1: na → low; 1→2: low → mid; 2→3: mid → high
 
 ### Pfirrmann
 
@@ -1425,6 +1624,35 @@ Version: Pfirrmann et al. (2001), grades I–V. Method: `select`.
 | Grade V | informational | V | 5 |
 
 Boundaries: 1→2: s1 → s2; 2→3: s2 → s3; 3→4: s3 → s4; 4→5: s4 → s5
+
+### PHASES
+
+Version: PHASES (Greving et al. 2014). Method: `sum`.
+
+| Component | Points |
+|---|---|
+| Population | NA/EU=0, Japanese=3, Finnish=5 |
+| Hypertension | no=0, yes=1 |
+| Age 70 or over | no=0, yes=1 |
+| Aneurysm size (largest diameter) | <7=0, 7–9.9=3, 10–19.9=6, ≥20=10 |
+| Earlier subarachnoid haemorrhage from another aneurysm | no=0, yes=1 |
+| Aneurysm site | ICA=0, MCA=2, ACA/PComm/posterior=4 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| PHASES {total} | low | 0–2 | 0–2 |
+| PHASES {total} | low | 3 | 3 |
+| PHASES {total} | low | 4 | 4 |
+| PHASES {total} | mild | 5 | 5 |
+| PHASES {total} | mild | 6 | 6 |
+| PHASES {total} | mild | 7 | 7 |
+| PHASES {total} | moderate | 8 | 8 |
+| PHASES {total} | moderate | 9 | 9 |
+| PHASES {total} | moderate | 10 | 10 |
+| PHASES {total} | high | 11 | 11 |
+| PHASES {total} | high | 12–22 | 12–22 |
+
+Boundaries: 2→3: t0 → t1; 3→4: t1 → t2; 4→5: t2 → t3; 5→6: t3 → t4; 6→7: t4 → t5; 7→8: t5 → t6; 8→9: t6 → t7; 9→10: t7 → t8; 10→11: t8 → t9; 11→12: t9 → t10
 
 ### Plantar
 
@@ -1499,6 +1727,28 @@ Version: Raymond-Roy occlusion classification (Raymond et al. 2003). Method: `se
 | Residual aneurysm | moderate | III | 3 |
 
 Boundaries: 1→2: s1 → s2; 2→3: s2 → s3
+
+### RCRI
+
+Version: Revised Cardiac Risk Index (Lee et al. 1999). Method: `sum`.
+
+| Component | Points |
+|---|---|
+| High-risk surgery: intraperitoneal, intrathoracic or suprainguinal vascular | no=0, yes=1 |
+| Ischaemic heart disease | no=0, yes=1 |
+| Congestive heart failure | no=0, yes=1 |
+| Cerebrovascular disease (stroke or TIA) | no=0, yes=1 |
+| Diabetes treated with insulin | no=0, yes=1 |
+| Pre-operative creatinine over 2.0 mg/dL (about 177 µmol/L) | no=0, yes=1 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| Class I | low | 0 | 0 |
+| Class II | low | 1 | 1 |
+| Class III | moderate | 2 | 2 |
+| Class IV | high | 3–6 | 3–6 |
+
+Boundaries: 0→1: cI → cII; 1→2: cII → cIII; 2→3: cIII → cIV
 
 ### Rotterdam
 
@@ -1580,6 +1830,30 @@ Version: Schizas et al. (2010), grades A1–A4, B, C, D. Method: `select`.
 | Grade D: extreme stenosis | high | D | 7 |
 
 Boundaries: 1→2: s1 → s2; 2→3: s2 → s3; 3→4: s3 → s4; 4→5: s4 → s5; 5→6: s5 → s6; 6→7: s6 → s7
+
+### SEDAN
+
+Version: SEDAN (Strbian et al. 2012). Method: `sum`.
+
+| Component | Points |
+|---|---|
+| Blood glucose on admission | ≤8.0=0, 8.1–12.0=1, >12.0=2 |
+| Early infarct signs on admission CT | no=0, yes=1 |
+| Hyperdense cerebral artery sign on admission CT | no=0, yes=1 |
+| Age over 75 years | no=0, yes=1 |
+| NIHSS 10 or more on admission | no=0, yes=1 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| SEDAN 0 | low | 0 | 0 |
+| SEDAN 1 | low | 1 | 1 |
+| SEDAN 2 | moderate | 2 | 2 |
+| SEDAN 3 | moderate | 3 | 3 |
+| SEDAN 4 | high | 4 | 4 |
+| SEDAN 5 | high | 5 | 5 |
+| SEDAN 6 | high | 6 | 6 |
+
+Boundaries: 0→1: t0 → t1; 1→2: t1 → t2; 2→3: t2 → t3; 3→4: t3 → t4; 4→5: t4 → t5; 5→6: t5 → t6
 
 ### Seddon
 
@@ -1824,6 +2098,24 @@ Version: TRISS with 1995 MTOS coefficients (Champion et al.). Method: `expressio
 | Ps {fixed(total, 1)}% | informational | 0–100% | 0.121427–44.650844 |
 
 Boundaries: none (single state)
+
+### VASOGRADE
+
+Version: VASOGRADE (de Oliveira Manoel et al. 2015). Method: `expression: wfns >= 4 ? 3 : (mf >= 3 && wfns <= 3 ? 2 : (mf >= 1 && mf <= 2 && wfns <= 2 ? 1 : 0))`.
+
+| Component | Points |
+|---|---|
+| WFNS grade | I=1, II=2, III=3, IV=4, V=5 |
+| Modified Fisher grade | 0=0, 1=1, 2=2, 3=3, 4=4 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| Green | low |  | 1 |
+| Yellow | moderate |  | 2 |
+| Red | high |  | 3 |
+| Not assigned | informational |  | 0 |
+
+Boundaries: 0→1: none → green; 1→2: green → yellow; 2→3: yellow → red
 
 ### WFNS
 

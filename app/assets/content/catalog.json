@@ -98,6 +98,13 @@
       "chadsva",
       "hasbled"
      ]
+    },
+    {
+     "title": "Thrombolysis outcome and bleeding risk",
+     "members": [
+      "sedan",
+      "dragon"
+     ]
     }
    ]
   },
@@ -111,7 +118,31 @@
    "id": "sah",
    "name": "Subarachnoid haemorrhage",
    "glyph": "sah",
-   "description": "Clinical and radiological grading"
+   "description": "Clinical and radiological grading",
+   "groups": [
+    {
+     "title": "Clinical and CT grades",
+     "members": [
+      "hunthess",
+      "wfns",
+      "fisher",
+      "mfisher"
+     ]
+    },
+    {
+     "title": "Delayed cerebral ischaemia",
+     "members": [
+      "vasograde"
+     ]
+    },
+    {
+     "title": "Headache and unruptured aneurysm",
+     "members": [
+      "ottawasah",
+      "phases"
+     ]
+    }
+   ]
   },
   {
    "id": "tbi",
@@ -229,6 +260,28 @@
    "name": "General neurology",
    "glyph": "neurology",
    "description": "Movement disorders and neuromuscular disease"
+  },
+  {
+   "id": "anaesthesia",
+   "name": "Neuro anaesthesia and perioperative",
+   "glyph": "consciousness",
+   "description": "Airway grades, perioperative cardiac risk and PONV risk",
+   "groups": [
+    {
+     "title": "Airway",
+     "members": [
+      "mallampati",
+      "cormack"
+     ]
+    },
+    {
+     "title": "Perioperative risk",
+     "members": [
+      "rcri",
+      "apfel"
+     ]
+    }
+   ]
   },
   {
    "id": "exam",
@@ -350,6 +403,7 @@
    "keywords": [
     "bleed",
     "brain injury",
+    "child",
     "coma",
     "consciousness",
     "critical care",
@@ -364,6 +418,9 @@
     "loc",
     "neurocritical care",
     "outcome",
+    "paediatric",
+    "paediatric head injury",
+    "pediatric",
     "score",
     "tbi",
     "trauma",
@@ -487,11 +544,13 @@
    ],
    "keywords": [
     "acute stroke assessment",
+    "alteplase",
     "cerebrovascular",
     "cva",
     "ems",
     "ischaemic",
     "ischemic",
+    "ivt",
     "large vessel occlusion",
     "lvo",
     "prehospital",
@@ -500,7 +559,10 @@
     "stroke",
     "stroke deficit quantification",
     "thrombectomy",
+    "thrombolysis",
+    "thrombolysis risk",
     "tia",
+    "tpa",
     "transient ischaemic attack",
     "transient ischemic attack"
    ],
@@ -592,7 +654,10 @@
     "Neurosurgery"
    ],
    "keywords": [
+    "amyloid",
     "bleed",
+    "caa",
+    "cerebral amyloid angiopathy",
     "expansion",
     "haematoma",
     "haemorrhage",
@@ -603,6 +668,7 @@
     "intracerebral",
     "intracerebral haemorrhage",
     "intracerebral hemorrhage",
+    "microbleeds",
     "score",
     "severity at presentation"
    ],
@@ -2350,11 +2416,15 @@
     "Stroke"
    ],
    "keywords": [
+    "amyloid",
+    "caa",
+    "cerebral amyloid angiopathy",
     "cerebrovascular",
     "grade",
     "ischaemic",
     "ischemic",
     "lvo",
+    "microbleeds",
     "mri",
     "small vessel disease imaging",
     "stroke",
@@ -2489,8 +2559,10 @@
    ],
    "keywords": [
     "aneurysm",
+    "aneurysms and sah risk",
     "classification",
     "coiling",
+    "dci",
     "exam",
     "examination",
     "grade",
@@ -2499,7 +2571,8 @@
     "neurosurgery",
     "neurosurgical",
     "neurosurgical examination & grades",
-    "vascular neurosurgery"
+    "vascular neurosurgery",
+    "vasospasm"
    ],
    "status": "implemented"
   },
@@ -3539,6 +3612,526 @@
     "tia"
    ],
    "status": "implemented"
+  },
+  {
+   "id": "sedan",
+   "abbreviation": "SEDAN",
+   "name": "SEDAN Score",
+   "category": "stroke",
+   "summary": "Estimates the risk of symptomatic intracranial haemorrhage in patients with ischaemic stroke treated with intravenous thrombolysis.",
+   "aliases": [
+    "sedan",
+    "sich",
+    "symptomatic ich",
+    "post tpa haemorrhage",
+    "post-tpa hemorrhage",
+    "thrombolysis bleeding",
+    "alteplase bleeding",
+    "haemorrhagic transformation",
+    "hemorrhagic transformation"
+   ],
+   "version": "SEDAN (Strbian et al. 2012)",
+   "itemType": "score",
+   "specialties": [
+    "Stroke",
+    "Neurology",
+    "Emergency Medicine",
+    "Neurocritical Care"
+   ],
+   "keywords": [
+    "alteplase",
+    "cerebrovascular",
+    "ischaemic",
+    "ischemic",
+    "ivt",
+    "lvo",
+    "score",
+    "sich",
+    "stroke",
+    "thrombectomy",
+    "thrombolysis",
+    "thrombolysis risk",
+    "tia",
+    "tpa"
+   ],
+   "status": "implemented"
+  },
+  {
+   "id": "dragon",
+   "abbreviation": "DRAGON",
+   "name": "DRAGON Score",
+   "category": "stroke",
+   "summary": "Estimates 3-month functional outcome in ischaemic stroke treated with intravenous thrombolysis, from pre-treatment information.",
+   "aliases": [
+    "dragon",
+    "post tpa outcome",
+    "thrombolysis outcome",
+    "alteplase outcome",
+    "stroke prognosis",
+    "ivt outcome"
+   ],
+   "version": "DRAGON (Strbian et al. 2012)",
+   "itemType": "score",
+   "specialties": [
+    "Stroke",
+    "Neurology",
+    "Emergency Medicine"
+   ],
+   "keywords": [
+    "alteplase",
+    "cerebrovascular",
+    "ischaemic",
+    "ischemic",
+    "ivt",
+    "lvo",
+    "prognosis",
+    "score",
+    "stroke",
+    "thrombectomy",
+    "thrombolysis",
+    "thrombolysis risk",
+    "tia",
+    "tpa"
+   ],
+   "status": "implemented"
+  },
+  {
+   "id": "ottawasah",
+   "abbreviation": "Ottawa SAH Rule",
+   "name": "Ottawa Subarachnoid Haemorrhage Rule",
+   "category": "sah",
+   "summary": "Identifies which patients with acute headache meet the rule's criteria for investigation for subarachnoid haemorrhage.",
+   "aliases": [
+    "ottawa sah",
+    "ottawa subarachnoid",
+    "sah rule",
+    "headache rule",
+    "thunderclap",
+    "acute headache",
+    "ottawa"
+   ],
+   "version": "Ottawa SAH Rule (Perry et al. 2013)",
+   "itemType": "rule",
+   "specialties": [
+    "Emergency Medicine",
+    "Neurology",
+    "Neurosurgery"
+   ],
+   "keywords": [
+    "aneurysm",
+    "aneurysmal",
+    "aneurysms and sah risk",
+    "dci",
+    "decision rule",
+    "headache",
+    "headache decision rule",
+    "sah",
+    "subarachnoid",
+    "subarachnoid haemorrhage",
+    "thunderclap",
+    "vasospasm"
+   ],
+   "status": "implemented"
+  },
+  {
+   "id": "vasograde",
+   "abbreviation": "VASOGRADE",
+   "name": "VASOGRADE",
+   "category": "sah",
+   "summary": "Groups patients with aneurysmal subarachnoid haemorrhage by risk of delayed cerebral ischaemia, from the WFNS grade and the modified Fisher grade.",
+   "aliases": [
+    "vasograde",
+    "dci",
+    "delayed cerebral ischaemia",
+    "delayed cerebral ischemia",
+    "vasospasm risk",
+    "sah vasospasm"
+   ],
+   "version": "VASOGRADE (de Oliveira Manoel et al. 2015)",
+   "itemType": "classification",
+   "specialties": [
+    "Neurocritical Care",
+    "Neurosurgery",
+    "Neurology"
+   ],
+   "keywords": [
+    "aneurysm",
+    "aneurysmal",
+    "aneurysms and sah risk",
+    "classification",
+    "dci",
+    "delayed cerebral ischaemia risk",
+    "sah",
+    "subarachnoid",
+    "subarachnoid haemorrhage",
+    "vasospasm"
+   ],
+   "status": "implemented"
+  },
+  {
+   "id": "phases",
+   "abbreviation": "PHASES",
+   "name": "PHASES Score",
+   "category": "sah",
+   "summary": "Estimates the 5-year risk of rupture of an unruptured intracranial aneurysm.",
+   "aliases": [
+    "phases",
+    "unruptured aneurysm",
+    "aneurysm rupture risk",
+    "uia",
+    "rupture risk"
+   ],
+   "version": "PHASES (Greving et al. 2014)",
+   "itemType": "score",
+   "specialties": [
+    "Neurosurgery",
+    "Neurology",
+    "Neuroradiology",
+    "Interventional Neuroradiology"
+   ],
+   "keywords": [
+    "aneurysm",
+    "aneurysmal",
+    "aneurysms and sah risk",
+    "dci",
+    "rupture",
+    "sah",
+    "score",
+    "subarachnoid",
+    "subarachnoid haemorrhage",
+    "unruptured aneurysm",
+    "vasospasm"
+   ],
+   "status": "implemented"
+  },
+  {
+   "id": "boston2",
+   "abbreviation": "Boston v2.0",
+   "name": "Boston Criteria v2.0 for Cerebral Amyloid Angiopathy",
+   "category": "ich",
+   "summary": "Assigns the MRI-based Boston v2.0 category (probable or possible cerebral amyloid angiopathy) from clinical and MRI features.",
+   "aliases": [
+    "boston",
+    "boston criteria",
+    "caa",
+    "cerebral amyloid angiopathy",
+    "amyloid angiopathy",
+    "lobar haemorrhage",
+    "lobar hemorrhage",
+    "microbleeds",
+    "superficial siderosis"
+   ],
+   "version": "Boston criteria v2.0 (Charidimou et al. 2022): MRI-based categories",
+   "itemType": "classification",
+   "specialties": [
+    "Stroke",
+    "Neurology",
+    "Neuroradiology"
+   ],
+   "keywords": [
+    "amyloid",
+    "bleed",
+    "caa",
+    "cerebral amyloid angiopathy",
+    "classification",
+    "haemorrhage",
+    "hemorrhage",
+    "ich",
+    "intracerebral",
+    "intracerebral haemorrhage",
+    "lobar haemorrhage",
+    "lobar hemorrhage",
+    "microbleeds"
+   ],
+   "status": "implemented"
+  },
+  {
+   "id": "egris",
+   "abbreviation": "EGRIS",
+   "name": "Erasmus GBS Respiratory Insufficiency Score",
+   "category": "neurology",
+   "summary": "Estimates the risk that a patient with Guillain-Barré syndrome will need mechanical ventilation within the first week of admission.",
+   "aliases": [
+    "egris",
+    "gbs ventilation",
+    "gbs respiratory failure",
+    "guillain-barre ventilation",
+    "guillain barre",
+    "gbs intubation",
+    "erasmus"
+   ],
+   "version": "EGRIS (Walgaard et al. 2010)",
+   "itemType": "score",
+   "specialties": [
+    "Neurology",
+    "Neurocritical Care"
+   ],
+   "keywords": [
+    "gbs",
+    "general neurology",
+    "guillain-barre",
+    "guillain-barré syndrome",
+    "myasthenia",
+    "neurology",
+    "neuromuscular",
+    "parkinson",
+    "respiratory failure",
+    "score",
+    "ventilation"
+   ],
+   "status": "implemented"
+  },
+  {
+   "id": "apfel",
+   "abbreviation": "Apfel",
+   "name": "Simplified Apfel Score for Postoperative Nausea and Vomiting",
+   "category": "anaesthesia",
+   "summary": "Estimates the risk of postoperative nausea and vomiting in adults having general anaesthesia.",
+   "aliases": [
+    "apfel",
+    "ponv",
+    "postoperative nausea",
+    "post operative nausea and vomiting",
+    "nausea vomiting risk",
+    "antiemetic"
+   ],
+   "version": "Simplified risk score (Apfel et al. 1999)",
+   "itemType": "score",
+   "specialties": [
+    "Neuro Anaesthesia",
+    "Anaesthesia",
+    "Neurosurgery"
+   ],
+   "keywords": [
+    "airway",
+    "anaesthesia",
+    "anesthesia",
+    "nausea",
+    "neuro anaesthesia",
+    "neuro anaesthesia and perioperative",
+    "neuroanaesthesia",
+    "neuroanesthesia",
+    "perioperative",
+    "perioperative risk",
+    "ponv",
+    "ponv risk",
+    "pre-op",
+    "preoperative",
+    "score",
+    "vomiting"
+   ],
+   "status": "implemented"
+  },
+  {
+   "id": "rcri",
+   "abbreviation": "RCRI",
+   "name": "Revised Cardiac Risk Index",
+   "category": "anaesthesia",
+   "summary": "Estimates the risk of major cardiac complications after major non-cardiac surgery.",
+   "aliases": [
+    "rcri",
+    "lee index",
+    "lee score",
+    "cardiac risk",
+    "perioperative cardiac risk",
+    "preoperative assessment",
+    "goldman"
+   ],
+   "version": "Revised Cardiac Risk Index (Lee et al. 1999)",
+   "itemType": "score",
+   "specialties": [
+    "Neuro Anaesthesia",
+    "Anaesthesia",
+    "Neurosurgery",
+    "Perioperative Medicine"
+   ],
+   "keywords": [
+    "airway",
+    "anaesthesia",
+    "anesthesia",
+    "cardiac risk",
+    "lee",
+    "neuro anaesthesia",
+    "neuro anaesthesia and perioperative",
+    "neuroanaesthesia",
+    "neuroanesthesia",
+    "perioperative",
+    "perioperative cardiac risk",
+    "perioperative risk",
+    "pre-op",
+    "preoperative",
+    "score"
+   ],
+   "status": "implemented"
+  },
+  {
+   "id": "mallampati",
+   "abbreviation": "Mallampati",
+   "name": "Modified Mallampati Classification",
+   "category": "anaesthesia",
+   "summary": "Grades the oropharyngeal view at the bedside as one part of airway assessment.",
+   "aliases": [
+    "mallampati",
+    "modified mallampati",
+    "samsoon",
+    "airway assessment",
+    "difficult airway",
+    "difficult intubation",
+    "oropharyngeal view"
+   ],
+   "version": "Modified Mallampati (Samsoon and Young 1987), classes I–IV",
+   "itemType": "grade",
+   "specialties": [
+    "Neuro Anaesthesia",
+    "Anaesthesia",
+    "Neurocritical Care",
+    "Emergency Medicine"
+   ],
+   "keywords": [
+    "airway",
+    "airway assessment",
+    "anaesthesia",
+    "anesthesia",
+    "grade",
+    "intubation",
+    "neuro anaesthesia",
+    "neuro anaesthesia and perioperative",
+    "neuroanaesthesia",
+    "neuroanesthesia",
+    "perioperative",
+    "pre-op",
+    "preoperative"
+   ],
+   "status": "implemented"
+  },
+  {
+   "id": "cormack",
+   "abbreviation": "Cormack-Lehane",
+   "name": "Cormack-Lehane Grade of Laryngoscopic View",
+   "category": "anaesthesia",
+   "summary": "Records the laryngoscopic view of the larynx during direct laryngoscopy.",
+   "aliases": [
+    "cormack",
+    "cormack lehane",
+    "laryngoscopy grade",
+    "laryngoscopic view",
+    "intubation grade",
+    "difficult intubation",
+    "cl grade"
+   ],
+   "version": "Cormack and Lehane (1984), grades 1–4",
+   "itemType": "grade",
+   "specialties": [
+    "Neuro Anaesthesia",
+    "Anaesthesia",
+    "Neurocritical Care",
+    "Emergency Medicine"
+   ],
+   "keywords": [
+    "airway",
+    "airway assessment",
+    "anaesthesia",
+    "anesthesia",
+    "grade",
+    "intubation",
+    "laryngoscopy",
+    "neuro anaesthesia",
+    "neuro anaesthesia and perioperative",
+    "neuroanaesthesia",
+    "neuroanesthesia",
+    "perioperative",
+    "pre-op",
+    "preoperative"
+   ],
+   "status": "implemented"
+  },
+  {
+   "id": "pecarnu2",
+   "abbreviation": "PECARN <2 y",
+   "name": "PECARN Head Injury Rule (under 2 years)",
+   "category": "tbi",
+   "summary": "Identifies children with minor blunt head trauma at very low risk of clinically important traumatic brain injury, in whom CT can usually be avoided.",
+   "aliases": [
+    "pecarn",
+    "paediatric head injury",
+    "pediatric head injury",
+    "child head injury",
+    "head ct child",
+    "citbi",
+    "pecarn under 2",
+    "infant head injury",
+    "toddler head injury"
+   ],
+   "version": "PECARN head trauma rule (Kuppermann et al. 2009): under 2 years",
+   "itemType": "rule",
+   "specialties": [
+    "Emergency Medicine",
+    "Paediatrics",
+    "Paediatric Neurosurgery",
+    "Trauma"
+   ],
+   "keywords": [
+    "c-spine",
+    "child",
+    "ct head",
+    "decision rule",
+    "head injury",
+    "imaging",
+    "imaging decision rule",
+    "imaging decision rules",
+    "paediatric",
+    "paediatric head injury",
+    "pediatric",
+    "polytrauma",
+    "tbi",
+    "trauma",
+    "traumatic brain injury"
+   ],
+   "status": "implemented"
+  },
+  {
+   "id": "pecarn2",
+   "abbreviation": "PECARN ≥2 y",
+   "name": "PECARN Head Injury Rule (2 years and older)",
+   "category": "tbi",
+   "summary": "Identifies children with minor blunt head trauma at very low risk of clinically important traumatic brain injury, in whom CT can usually be avoided.",
+   "aliases": [
+    "pecarn",
+    "paediatric head injury",
+    "pediatric head injury",
+    "child head injury",
+    "head ct child",
+    "citbi",
+    "pecarn 2 and over",
+    "pecarn over 2",
+    "child minor head injury"
+   ],
+   "version": "PECARN head trauma rule (Kuppermann et al. 2009): aged 2 to 17 years",
+   "itemType": "rule",
+   "specialties": [
+    "Emergency Medicine",
+    "Paediatrics",
+    "Paediatric Neurosurgery",
+    "Trauma"
+   ],
+   "keywords": [
+    "c-spine",
+    "child",
+    "ct head",
+    "decision rule",
+    "head injury",
+    "imaging",
+    "imaging decision rule",
+    "imaging decision rules",
+    "paediatric",
+    "paediatric head injury",
+    "pediatric",
+    "polytrauma",
+    "tbi",
+    "trauma",
+    "traumatic brain injury"
+   ],
+   "status": "implemented"
   }
  ],
  "withheld": [
@@ -3701,6 +4294,78 @@
    "category": "neurocritical",
    "withheldCategory": "Scope",
    "withheldReason": "Criteria and procedures are defined by national and institutional protocols; a single checklist would not be correct everywhere."
+  },
+  {
+   "id": "asaps",
+   "abbreviation": "ASA PS",
+   "name": "ASA Physical Status Classification",
+   "category": "anaesthesia",
+   "withheldCategory": "Licensing",
+   "withheldReason": "The American Society of Anesthesiologists publishes the classification and its examples table, and other bodies reproduce it with ASA permission. Not implemented until reproduction terms are confirmed."
+  },
+  {
+   "id": "aldrete",
+   "abbreviation": "Modified Aldrete",
+   "name": "Modified Aldrete recovery score",
+   "category": "anaesthesia",
+   "withheldCategory": "Verification",
+   "withheldReason": "The circulation item is reproduced in different forms (blood pressure within 20 mmHg, within 20% or heart rate bands) and the discharge threshold is given as 8 or 9 in different sources; the 1995 paper was not seen in full."
+  },
+  {
+   "id": "hat",
+   "abbreviation": "HAT score",
+   "name": "Hemorrhage After Thrombolysis score",
+   "category": "stroke",
+   "withheldCategory": "Verification",
+   "withheldReason": "Point values are only in an image table in the primary paper, and reproductions give the middle NIHSS band as 15–19 or 15–20, so the band boundary could not be confirmed."
+  },
+  {
+   "id": "elapss",
+   "abbreviation": "ELAPSS",
+   "name": "ELAPSS score for growth of unruptured intracranial aneurysms",
+   "category": "sah",
+   "withheldCategory": "Verification",
+   "withheldReason": "The points for earlier subarachnoid haemorrhage and the age term, and the growth risk table, could not be confirmed against the primary paper."
+  },
+  {
+   "id": "megos",
+   "abbreviation": "mEGOS",
+   "name": "Modified Erasmus GBS Outcome Score",
+   "category": "neurology",
+   "withheldCategory": "Verification",
+   "withheldReason": "Category cut-offs and points are only in an image table in the primary paper, and the probabilities are only plotted; not implemented until both can be confirmed."
+  },
+  {
+   "id": "cpot",
+   "abbreviation": "CPOT",
+   "name": "Critical-care Pain Observation Tool",
+   "category": "neurocritical",
+   "withheldCategory": "Licensing",
+   "withheldReason": "Reproduction terms of the tool were not confirmed."
+  },
+  {
+   "id": "bps",
+   "abbreviation": "BPS",
+   "name": "Behavioural Pain Scale",
+   "category": "neurocritical",
+   "withheldCategory": "Licensing",
+   "withheldReason": "Reproduction terms of the scale were not confirmed."
+  },
+  {
+   "id": "mgadl",
+   "abbreviation": "MG-ADL",
+   "name": "Myasthenia Gravis Activities of Daily Living profile",
+   "category": "neurology",
+   "withheldCategory": "Licensing",
+   "withheldReason": "Reproduction terms of the instrument were not confirmed."
+  },
+  {
+   "id": "stopbang",
+   "abbreviation": "STOP-Bang",
+   "name": "STOP-Bang questionnaire",
+   "category": "anaesthesia",
+   "withheldCategory": "Licensing",
+   "withheldReason": "The questionnaire is copyrighted with terms of use set by its owner; not implemented until permission is confirmed."
   }
  ],
  "planned": [

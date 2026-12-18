@@ -14,6 +14,7 @@ jobs:
           python3 content_src/build_scores.py
           python3 content_src/consent/build_consent.py
           python3 content_src/drugs/build_drugs.py
+          python3 content_src/exam/build_exam.py
           git diff --exit-code app/assets/content/
       - name: Catalogue, JSON, related links, fixtures and audit evidence agree
         run: python3 tools/consistency_check.py

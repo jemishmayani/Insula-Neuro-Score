@@ -17,6 +17,10 @@
   {
    "id": "mrcss",
    "relation": "Global strength"
+  },
+  {
+   "id": "egris",
+   "relation": "Respiratory failure risk in GBS"
   }
  ],
  "id": "mgfa",

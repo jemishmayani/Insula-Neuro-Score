@@ -1,0 +1,255 @@
+{
+ "contentVersion": "6.0.0",
+ "lastReviewed": "2026-12-18",
+ "reviewStatus": "Drafted from verified sources; pending independent clinician review before clinical release.",
+ "aliases": [
+  "egris",
+  "gbs ventilation",
+  "gbs respiratory failure",
+  "guillain-barre ventilation",
+  "guillain barre",
+  "gbs intubation",
+  "erasmus"
+ ],
+ "scoringRules": [],
+ "consistencyRules": [],
+ "commonErrors": [
+  "Scoring later in the admission instead of at admission.",
+  "Counting days from symptom onset of sensory symptoms rather than onset of weakness."
+ ],
+ "relatedScores": [
+  {
+   "id": "egos",
+   "relation": "Walking outcome at 6 months"
+  },
+  {
+   "id": "mrcss",
+   "relation": "Input: MRC sum score"
+  },
+  {
+   "id": "gbsds",
+   "relation": "Disability grade"
+  }
+ ],
+ "id": "egris",
+ "name": "Erasmus GBS Respiratory Insufficiency Score",
+ "abbreviation": "EGRIS",
+ "category": "neurology",
+ "subcategory": "Neuromuscular",
+ "specialties": [
+  "Neurology",
+  "Neurocritical Care"
+ ],
+ "version": {
+  "label": "EGRIS (Walgaard et al. 2010)",
+  "detail": "Days from onset of weakness to admission (more than 7 = 0, 4–7 = 1, 3 or fewer = 2), facial and/or bulbar weakness at admission (1), MRC sum score at admission (51–60 = 0, 41–50 = 1, 31–40 = 2, 21–30 = 3, 20 or less = 4). Total 0–7. Outcome: mechanical ventilation within the first week of admission."
+ },
+ "purpose": "Estimates the risk that a patient with Guillain-Barré syndrome will need mechanical ventilation within the first week of admission.",
+ "intendedPopulation": "Patients with Guillain-Barré syndrome at hospital admission.",
+ "resultPresentation": {
+  "type": "prognostic-category",
+  "typeLabel": "Respiratory failure risk",
+  "meter": false
+ },
+ "calculatorNotice": {
+  "tone": "info",
+  "title": "Findings at admission",
+  "message": "Score the interval from onset of weakness to admission, facial or bulbar weakness and the MRC sum score at admission."
+ },
+ "inputDefinitions": [
+  {
+   "id": "days",
+   "type": "single",
+   "label": "Days from onset of weakness to hospital admission",
+   "short": "Days to admission",
+   "options": [
+    {
+     "value": "gt7",
+     "label": "More than 7 days",
+     "points": 0,
+     "code": ">7 d"
+    },
+    {
+     "value": "4",
+     "label": "4–7 days",
+     "points": 1,
+     "code": "4–7 d"
+    },
+    {
+     "value": "le3",
+     "label": "3 days or fewer",
+     "points": 2,
+     "code": "≤3 d"
+    }
+   ]
+  },
+  {
+   "id": "fb",
+   "type": "single",
+   "label": "Facial and/or bulbar weakness at admission",
+   "short": "Facial/bulbar",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "mrc",
+   "type": "single",
+   "label": "MRC sum score at admission",
+   "short": "MRC sum",
+   "options": [
+    {
+     "value": "51",
+     "label": "51–60",
+     "points": 0,
+     "code": "51–60"
+    },
+    {
+     "value": "41",
+     "label": "41–50",
+     "points": 1,
+     "code": "41–50"
+    },
+    {
+     "value": "31",
+     "label": "31–40",
+     "points": 2,
+     "code": "31–40"
+    },
+    {
+     "value": "21",
+     "label": "21–30",
+     "points": 3,
+     "code": "21–30"
+    },
+    {
+     "value": "0",
+     "label": "20 or less",
+     "points": 4,
+     "code": "≤20"
+    }
+   ]
+  }
+ ],
+ "calculationMethod": {
+  "type": "sum",
+  "range": {
+   "min": 0,
+   "max": 7
+  },
+  "display": "{total}",
+  "share": "EGRIS {total}"
+ },
+ "interpretationRules": [
+  {
+   "state": "val"
+  }
+ ],
+ "resultStates": [
+  {
+   "id": "val",
+   "tone": "informational",
+   "label": "EGRIS {total}",
+   "summary": "Higher scores mean a higher predicted risk of needing ventilation within the first week. In the original model the risk rose from about 1% at 0 to about 90% at 7.",
+   "range": "0–7",
+   "detail": "A group-level estimate. Monitor respiratory and bulbar function in every patient with GBS.",
+   "min": 0,
+   "max": 7
+  }
+ ],
+ "clinicalContext": [
+  {
+   "text": "Rapid onset, facial or bulbar weakness and severe limb weakness at admission predict early respiratory failure.",
+   "importance": "major"
+  },
+  {
+   "text": "Derived in 397 Dutch patients (AUC 0.84) and validated in 191 (AUC 0.82); internationally validated in 2022, with a recalibrated version for Europe and North America."
+  }
+ ],
+ "clinicalInsights": [
+  {
+   "when": "total >= 5",
+   "importance": "major",
+   "text": "High end of the score: consider where the patient should be monitored, in line with local protocol."
+  },
+  {
+   "text": "The score uses admission findings; serial vital capacity and bulbar assessment still guide day-to-day decisions."
+  }
+ ],
+ "limitations": [
+  {
+   "text": "Uses admission findings only; patients can deteriorate later.",
+   "importance": "major"
+  },
+  "Calibration differs between regions; the 2022 international study recalibrated it for Europe and North America.",
+  "Predicts ventilation within the first week only."
+ ],
+ "confounders": [
+  {
+   "factor": "Uncertain onset date",
+   "effect": "Changes the days-to-admission item."
+  },
+  {
+   "factor": "MRC sum score reliability",
+   "effect": "Pain and fatigue can lower the score."
+  }
+ ],
+ "whatItDoesNotTellYou": [
+  "Walking ability at 6 months (see EGOS).",
+  "The timing of intubation.",
+  "Autonomic instability."
+ ],
+ "guideSections": {
+  "what": "A 0–7 score from days to admission, facial or bulbar weakness and MRC sum score, predicting ventilation in the first week.",
+  "whenToUse": "At admission with Guillain-Barré syndrome.",
+  "howToPerform": "Count days from onset of weakness to admission, check facial and bulbar muscles, calculate the MRC sum score, and sum the points.",
+  "clinicalContext": "Helps decide the level of monitoring; it does not replace serial respiratory assessment."
+ },
+ "sources": [
+  {
+   "citation": "Walgaard C, Lingsma HF, Ruts L, et al. Prediction of respiratory insufficiency in Guillain-Barré syndrome. Ann Neurol. 2010;67(6):781-787.",
+   "doi": "10.1002/ana.21976"
+  },
+  {
+   "citation": "Doets AY, Walgaard C, Lingsma HF, et al. International validation of the Erasmus Guillain-Barré Syndrome Respiratory Insufficiency Score. Ann Neurol. 2022;91(4):521-531.",
+   "doi": "10.1002/ana.26312"
+  }
+ ],
+ "licensing": {
+  "status": "Published score with attribution",
+  "note": "No reproduction restrictions identified."
+ },
+ "components": [
+  {
+   "id": "c_days",
+   "label": "Days from onset of weakness to hospital admission",
+   "inputs": [
+    "days"
+   ]
+  },
+  {
+   "id": "c_fb",
+   "label": "Facial and/or bulbar weakness at admission",
+   "inputs": [
+    "fb"
+   ]
+  },
+  {
+   "id": "c_mrc",
+   "label": "MRC sum score at admission",
+   "inputs": [
+    "mrc"
+   ]
+  }
+ ],
+ "itemType": "score"
+}

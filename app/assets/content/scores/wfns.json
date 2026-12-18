@@ -29,6 +29,10 @@
   {
    "id": "gcs",
    "relation": "Input"
+  },
+  {
+   "id": "vasograde",
+   "relation": "Combined with modified Fisher for DCI risk"
   }
  ],
  "id": "wfns",

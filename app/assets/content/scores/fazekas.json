@@ -24,6 +24,10 @@
   {
    "id": "toast",
    "relation": "Small-vessel occlusion subtype"
+  },
+  {
+   "id": "boston2",
+   "relation": "Cerebral amyloid angiopathy criteria"
   }
  ],
  "id": "fazekas",

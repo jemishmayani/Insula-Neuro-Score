@@ -223,7 +223,9 @@ async def main():
                 return out; }""")
             check(f"search across {len(big['scores'])} scores per keystroke ≤ 50 ms (max {max(times):.1f} ms)", max(times) <= 50, str([round(t, 1) for t in times]))
             await pp.evaluate("document.querySelector('#search').value='synthetic'; document.querySelector('#search').dispatchEvent(new Event('input',{bubbles:true}))")
-            check("broad search renders at most 50 rows", await pp.locator("#search-results .home-row").count() == 50)
+            check("broad search shows 5 score rows until Show all", await pp.locator("#search-results .home-row").count() == 5)
+            await pp.locator('#results [data-act="search-more"]').click()
+            check("Show all renders at most 50 rows", await pp.locator("#search-results .home-row").count() == 50)
             for k in range(20):
                 await pp.goto(U + f"#/calculate/s/syn-{k}"); await pp.wait_for_selector(".field")
             cache = await pp.evaluate("window.__insDebug.cacheSize()")

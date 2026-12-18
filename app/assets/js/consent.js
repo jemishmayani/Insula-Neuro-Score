@@ -60,6 +60,19 @@
       return { p: p, r: r };
     }).filter(function (x) { return x.r < 99; }).sort(function (a, b) { return a.r - b.r || (a.p.name < b.p.name ? -1 : 1); }).map(function (x) { return x.p; });
   }
+  /* Ranked matches for the app-wide search (same scale as scores and drugs: 0 exact name or abbreviation, 1 starts with,
+     2 a word starts with, 3 name contains, 5 sub-specialty, 6 alias contains). Two-letter queries keep 0-2 only. */
+  function rank(q) {
+    q = String(q || "").trim().toLowerCase(); if (!q || !DATA) return [];
+    var out = [];
+    DATA.procedures.forEach(function (p) {
+      var n = p.name.toLowerCase(), r = n === q ? 0 : n.indexOf(q) === 0 ? 1 : (n.indexOf(" " + q) >= 0 || n.indexOf("(" + q) >= 0) ? 2 : n.indexOf(q) >= 0 ? 3 : 99;
+      p.aliases.forEach(function (a) { a = a.toLowerCase(); r = Math.min(r, a === q ? 0 : a.indexOf(q) === 0 ? 1 : a.indexOf(q) >= 0 ? 6 : 99); });
+      if (r === 99 && q.length >= 3 && DATA.specById[p.specialty].name.toLowerCase().indexOf(q) >= 0) r = 5;
+      if (r < 99 && !(q.length < 3 && r !== 0 && r !== 1 && r !== 2 && r !== 4)) out.push({ item: p, r: r });
+    });
+    return out.sort(function (a, b) { return a.r - b.r || a.item.name.localeCompare(b.item.name); });
+  }
   function procRow(p, withSpec) {
     var n = p.risks.length;
     return '<li class="score-card cs-row"><a class="open" href="#/consent/p/' + esc(p.id) + '" data-nav><span class="text"><span class="title cs-title">' + esc(p.name) + "</span>" +
@@ -570,6 +583,6 @@
   });
 
   global.Consent = { load: load, rootBody: rootBody, specialtyBody: specialtyBody, procedureBody: procedureBody, checklistBody: checklistBody,
-    renderSearch: renderSearch, paperText: paperText, printHTML: printHTML, enabledLangs: enabledLangs, currentLang: currentLang,
+    renderSearch: renderSearch, rank: rank, procRow: procRow, paperText: paperText, printHTML: printHTML, enabledLangs: enabledLangs, currentLang: currentLang,
     data: function () { return DATA; }, langOf: function (c) { return langOf(c); } };
 })(window);

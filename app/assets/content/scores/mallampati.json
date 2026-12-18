@@ -1,0 +1,222 @@
+{
+ "contentVersion": "6.0.0",
+ "lastReviewed": "2026-12-18",
+ "reviewStatus": "Drafted from verified sources; pending independent clinician review before clinical release.",
+ "aliases": [
+  "mallampati",
+  "modified mallampati",
+  "samsoon",
+  "airway assessment",
+  "difficult airway",
+  "difficult intubation",
+  "oropharyngeal view"
+ ],
+ "scoringRules": [],
+ "consistencyRules": [],
+ "commonErrors": [
+  "Assessing with the patient lying flat or saying 'aah'.",
+  "Confusing the Mallampati class (bedside view) with the Cormack-Lehane grade (laryngoscopic view)."
+ ],
+ "relatedScores": [
+  {
+   "id": "cormack",
+   "relation": "Laryngoscopic view"
+  }
+ ],
+ "id": "mallampati",
+ "name": "Modified Mallampati Classification",
+ "abbreviation": "Mallampati",
+ "category": "anaesthesia",
+ "subcategory": "Airway assessment",
+ "specialties": [
+  "Neuro Anaesthesia",
+  "Anaesthesia",
+  "Neurocritical Care",
+  "Emergency Medicine"
+ ],
+ "version": {
+  "label": "Modified Mallampati (Samsoon and Young 1987), classes I–IV",
+  "detail": "Mallampati (1985) described three classes; Samsoon and Young added class IV (soft palate not visible). The patient sits, opens the mouth as wide as possible and protrudes the tongue fully, without phonation. Wording of classes II and III differs slightly between reproductions."
+ },
+ "purpose": "Grades the oropharyngeal view at the bedside as one part of airway assessment.",
+ "intendedPopulation": "Adults having airway assessment before anaesthesia or airway management.",
+ "resultPresentation": {
+  "type": "examination-grade",
+  "typeLabel": "Oropharyngeal class",
+  "meter": false
+ },
+ "calculatorNotice": {
+  "tone": "info",
+  "title": "Sitting, tongue out, no 'aah'",
+  "message": "Look from eye level with the mouth fully open and the tongue fully protruded. Phonation can improve the view and change the class."
+ },
+ "inputDefinitions": [
+  {
+   "id": "cls",
+   "type": "single",
+   "label": "Structures visible",
+   "short": "Class",
+   "options": [
+    {
+     "value": "1",
+     "label": "Class I: Soft palate, fauces, uvula and faucial pillars visible",
+     "points": 1,
+     "code": "I"
+    },
+    {
+     "value": "2",
+     "label": "Class II: Soft palate, fauces and uvula visible",
+     "points": 2,
+     "code": "II"
+    },
+    {
+     "value": "3",
+     "label": "Class III: Soft palate and base of the uvula visible",
+     "points": 3,
+     "code": "III"
+    },
+    {
+     "value": "4",
+     "label": "Class IV: Soft palate not visible",
+     "points": 4,
+     "code": "IV"
+    }
+   ]
+  }
+ ],
+ "calculationMethod": {
+  "type": "select",
+  "input": "cls",
+  "range": {
+   "min": 1,
+   "max": 4
+  },
+  "display": "Class {cls_code}",
+  "share": "Modified Mallampati class {cls_code}"
+ },
+ "interpretationRules": [
+  {
+   "when": "total == 1",
+   "state": "m1"
+  },
+  {
+   "when": "total == 2",
+   "state": "m2"
+  },
+  {
+   "when": "total == 3",
+   "state": "m3"
+  },
+  {
+   "when": "total == 4",
+   "state": "m4"
+  }
+ ],
+ "resultStates": [
+  {
+   "id": "m1",
+   "tone": "favorable",
+   "label": "Class I",
+   "summary": "Class I at this assessment: soft palate, fauces, uvula and faucial pillars visible.",
+   "range": "I",
+   "detail": "A favourable class does not exclude a difficult airway; assess the other airway predictors."
+  },
+  {
+   "id": "m2",
+   "tone": "low",
+   "label": "Class II",
+   "summary": "Soft palate, fauces and uvula visible.",
+   "range": "II",
+   "detail": "Plan the airway according to the full assessment and local difficult airway guidance."
+  },
+  {
+   "id": "m3",
+   "tone": "moderate",
+   "label": "Class III",
+   "summary": "Soft palate and base of the uvula visible. Classes III and IV were associated with difficult laryngoscopy in the original studies.",
+   "range": "III",
+   "detail": "Plan the airway according to the full assessment and local difficult airway guidance."
+  },
+  {
+   "id": "m4",
+   "tone": "high",
+   "label": "Class IV",
+   "summary": "Soft palate not visible. Classes III and IV were associated with difficult laryngoscopy in the original studies.",
+   "range": "IV",
+   "detail": "Plan the airway according to the full assessment and local difficult airway guidance."
+  }
+ ],
+ "clinicalContext": [
+  {
+   "text": "A quick bedside test; classes III and IV are associated with difficult laryngoscopy and intubation.",
+   "importance": "major"
+  },
+  {
+   "text": "Best used with other airway predictors rather than alone."
+  }
+ ],
+ "clinicalInsights": [
+  {
+   "when": "cls >= 3",
+   "text": "Combine with other predictors (mouth opening, thyromental distance, neck movement) and plan the airway accordingly."
+  },
+  {
+   "text": "Cervical spine immobilisation or limited neck movement can make intubation difficult whatever the class."
+  }
+ ],
+ "limitations": [
+  {
+   "text": "Poor to moderate accuracy alone: many patients in class III–IV have an easy laryngoscopy and some in class I–II have a difficult one.",
+   "importance": "major"
+  },
+  "Inter-observer variation is substantial; posture and phonation change the class.",
+  "Cannot be done in uncooperative or unconscious patients."
+ ],
+ "confounders": [
+  {
+   "factor": "Phonation",
+   "effect": "Saying 'aah' lifts the soft palate and improves the class."
+  },
+  {
+   "factor": "Posture",
+   "effect": "Supine assessment can worsen the class."
+  },
+  {
+   "factor": "Poor cooperation",
+   "effect": "Incomplete mouth opening or tongue protrusion."
+  }
+ ],
+ "whatItDoesNotTellYou": [
+  "The laryngoscopic view (see Cormack-Lehane).",
+  "Difficulty of mask ventilation.",
+  "Front-of-neck access difficulty."
+ ],
+ "guideSections": {
+  "what": "Four classes of oropharyngeal view, from all structures visible (I) to soft palate not visible (IV).",
+  "whenToUse": "Pre-operative and pre-intubation airway assessment.",
+  "howToPerform": "Sit the patient upright, ask them to open the mouth fully and protrude the tongue without phonation, look from eye level and record which structures are seen.",
+  "clinicalContext": "One component of airway assessment; record it with the other predictors and the airway plan."
+ },
+ "sources": [
+  {
+   "citation": "Samsoon GL, Young JR. Difficult tracheal intubation: a retrospective study. Anaesthesia. 1987;42(5):487-490."
+  },
+  {
+   "citation": "Mallampati SR, Gatt SP, Gugino LD, et al. A clinical sign to predict difficult tracheal intubation: a prospective study. Can Anaesth Soc J. 1985;32(4):429-434."
+  }
+ ],
+ "licensing": {
+  "status": "Published classification with attribution",
+  "note": "No reproduction restrictions identified."
+ },
+ "components": [
+  {
+   "id": "c_cls",
+   "label": "Structures visible",
+   "inputs": [
+    "cls"
+   ]
+  }
+ ],
+ "itemType": "grade"
+}

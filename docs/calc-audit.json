@@ -140,6 +140,99 @@
   "issues": []
  },
  {
+  "id": "apfel",
+  "abbreviation": "Apfel",
+  "version": "Simplified risk score (Apfel et al. 1999)",
+  "method": "sum",
+  "declared": {
+   "min": 0,
+   "max": 4
+  },
+  "reachMin": 0,
+  "reachMax": 4,
+  "space": 16,
+  "evaluated": 16,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 16
+  },
+  "components": [
+   {
+    "id": "fem",
+    "label": "Female sex",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "ns",
+    "label": "Non-smoker",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "hx",
+    "label": "History of postoperative nausea and vomiting or motion sickness",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "op",
+    "label": "Postoperative opioids expected",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "t0",
+    "label": "{total} of 4 risk factors",
+    "tone": "low",
+    "declared": "0",
+    "reached": "0"
+   },
+   {
+    "id": "t1",
+    "label": "{total} of 4 risk factors",
+    "tone": "low",
+    "declared": "1",
+    "reached": "1"
+   },
+   {
+    "id": "t2",
+    "label": "{total} of 4 risk factors",
+    "tone": "mild",
+    "declared": "2",
+    "reached": "2"
+   },
+   {
+    "id": "t3",
+    "label": "{total} of 4 risk factors",
+    "tone": "moderate",
+    "declared": "3",
+    "reached": "3"
+   },
+   {
+    "id": "t4",
+    "label": "{total} of 4 risk factors",
+    "tone": "high",
+    "declared": "4",
+    "reached": "4"
+   }
+  ],
+  "boundaries": [
+   "0→1: t0 → t1",
+   "1→2: t1 → t2",
+   "2→3: t2 → t3",
+   "3→4: t3 → t4"
+  ],
+  "nt": [],
+  "issues": []
+ },
+ {
   "id": "aspects",
   "abbreviation": "ASPECTS",
   "version": "ASPECTS (Barber et al. 2000), non-contrast CT",
@@ -308,6 +401,112 @@
   "boundaries": [
    "1→2: t1 → t2",
    "2→3: t2 → t3"
+  ],
+  "nt": [],
+  "issues": []
+ },
+ {
+  "id": "boston2",
+  "abbreviation": "Boston v2.0",
+  "version": "Boston criteria v2.0 (Charidimou et al. 2022): MRI-based categories",
+  "method": "expression: (age == 0 || pres == 0 || deep == 1 || other == 1) ? 0 : ((lobar >= 2 || (lobar == 1 && wmf >= 1)) ? 3 : ((lobar == 1 || wmf >= 1) ? 2 : 1))",
+  "declared": {
+   "min": 0,
+   "max": 3
+  },
+  "reachMin": 0,
+  "reachMax": 3,
+  "space": 192,
+  "evaluated": 192,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 192
+  },
+  "components": [
+   {
+    "id": "age",
+    "label": "Age 50 or over",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "pres",
+    "label": "Presentation with spontaneous ICH, transient focal neurological episodes, or cognitive impairment or dementia",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "lobar",
+    "label": "Strictly lobar haemorrhagic lesions on T2*-weighted MRI",
+    "type": "single",
+    "points": "0=0, 1=1, ≥2=2",
+    "nt": ""
+   },
+   {
+    "id": "cso",
+    "label": "Severe visible perivascular spaces in the centrum semiovale",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "wmh",
+    "label": "White matter hyperintensities in a multispot pattern",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "deep",
+    "label": "Any deep haemorrhagic lesion (ICH or microbleed)",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "other",
+    "label": "Another cause of the haemorrhagic lesions",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "prob",
+    "label": "Probable CAA",
+    "tone": "high",
+    "declared": "",
+    "reached": "3"
+   },
+   {
+    "id": "poss",
+    "label": "Possible CAA",
+    "tone": "moderate",
+    "declared": "",
+    "reached": "2"
+   },
+   {
+    "id": "nil",
+    "label": "Criteria not met",
+    "tone": "informational",
+    "declared": "",
+    "reached": "1"
+   },
+   {
+    "id": "out",
+    "label": "Outside the criteria",
+    "tone": "informational",
+    "declared": "",
+    "reached": "0"
+   }
+  ],
+  "boundaries": [
+   "0→1: out → nil",
+   "1→2: nil → poss",
+   "2→3: poss → prob"
   ],
   "nt": [],
   "issues": []
@@ -1067,6 +1266,70 @@
   "issues": []
  },
  {
+  "id": "cormack",
+  "abbreviation": "Cormack-Lehane",
+  "version": "Cormack and Lehane (1984), grades 1–4",
+  "method": "select",
+  "declared": {
+   "min": 1,
+   "max": 4
+  },
+  "reachMin": 1,
+  "reachMax": 4,
+  "space": 4,
+  "evaluated": 4,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 4
+  },
+  "components": [
+   {
+    "id": "g",
+    "label": "Best laryngoscopic view",
+    "type": "single",
+    "points": "1=1, 2=2, 3=3, 4=4",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "g1",
+    "label": "Grade 1",
+    "tone": "favorable",
+    "declared": "1",
+    "reached": "1"
+   },
+   {
+    "id": "g2",
+    "label": "Grade 2",
+    "tone": "low",
+    "declared": "2",
+    "reached": "2"
+   },
+   {
+    "id": "g3",
+    "label": "Grade 3",
+    "tone": "moderate",
+    "declared": "3",
+    "reached": "3"
+   },
+   {
+    "id": "g4",
+    "label": "Grade 4",
+    "tone": "high",
+    "declared": "4",
+    "reached": "4"
+   }
+  ],
+  "boundaries": [
+   "1→2: g1 → g2",
+   "2→3: g2 → g3",
+   "3→4: g3 → g4"
+  ],
+  "nt": [],
+  "issues": []
+ },
+ {
   "id": "cpp",
   "abbreviation": "CPP",
   "version": "CPP = MAP − ICP",
@@ -1109,6 +1372,121 @@
    }
   ],
   "boundaries": [],
+  "nt": [],
+  "issues": []
+ },
+ {
+  "id": "dragon",
+  "abbreviation": "DRAGON",
+  "version": "DRAGON (Strbian et al. 2012)",
+  "method": "sum",
+  "declared": {
+   "min": 0,
+   "max": 10
+  },
+  "reachMin": 0,
+  "reachMax": 10,
+  "space": 288,
+  "evaluated": 288,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 288
+  },
+  "components": [
+   {
+    "id": "ct",
+    "label": "Admission CT: hyperdense cerebral artery sign and early infarct signs",
+    "type": "single",
+    "points": "neither=0, one=1, both=2",
+    "nt": ""
+   },
+   {
+    "id": "prem",
+    "label": "Pre-stroke modified Rankin Scale over 1",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "age",
+    "label": "Age",
+    "type": "single",
+    "points": "<65=0, 65–79=1, ≥80=2",
+    "nt": ""
+   },
+   {
+    "id": "glu",
+    "label": "Baseline glucose over 8 mmol/L (over 144 mg/dL)",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "ott",
+    "label": "Onset-to-treatment time over 90 minutes",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "nih",
+    "label": "Baseline NIHSS",
+    "type": "single",
+    "points": "0–4=0, 5–9=1, 10–15=2, >15=3",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "t0",
+    "label": "DRAGON {total}",
+    "tone": "low",
+    "declared": "0–1",
+    "reached": "0–1"
+   },
+   {
+    "id": "t1",
+    "label": "DRAGON {total}",
+    "tone": "low",
+    "declared": "2",
+    "reached": "2"
+   },
+   {
+    "id": "t2",
+    "label": "DRAGON {total}",
+    "tone": "mild",
+    "declared": "3",
+    "reached": "3"
+   },
+   {
+    "id": "t3",
+    "label": "DRAGON {total}",
+    "tone": "moderate",
+    "declared": "4–7",
+    "reached": "4–7"
+   },
+   {
+    "id": "t4",
+    "label": "DRAGON {total}",
+    "tone": "high",
+    "declared": "8",
+    "reached": "8"
+   },
+   {
+    "id": "t5",
+    "label": "DRAGON {total}",
+    "tone": "critical",
+    "declared": "9–10",
+    "reached": "9–10"
+   }
+  ],
+  "boundaries": [
+   "1→2: t0 → t1",
+   "2→3: t1 → t2",
+   "3→4: t2 → t3",
+   "7→8: t3 → t4",
+   "8→9: t4 → t5"
+  ],
   "nt": [],
   "issues": []
  },
@@ -1337,6 +1715,59 @@
    "3→3.5: low → mid",
    "5→5.5: mid → high"
   ],
+  "nt": [],
+  "issues": []
+ },
+ {
+  "id": "egris",
+  "abbreviation": "EGRIS",
+  "version": "EGRIS (Walgaard et al. 2010)",
+  "method": "sum",
+  "declared": {
+   "min": 0,
+   "max": 7
+  },
+  "reachMin": 0,
+  "reachMax": 7,
+  "space": 30,
+  "evaluated": 30,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 30
+  },
+  "components": [
+   {
+    "id": "days",
+    "label": "Days from onset of weakness to hospital admission",
+    "type": "single",
+    "points": ">7 d=0, 4–7 d=1, ≤3 d=2",
+    "nt": ""
+   },
+   {
+    "id": "fb",
+    "label": "Facial and/or bulbar weakness at admission",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "mrc",
+    "label": "MRC sum score at admission",
+    "type": "single",
+    "points": "51–60=0, 41–50=1, 31–40=2, 21–30=3, ≤20=4",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "val",
+    "label": "EGRIS {total}",
+    "tone": "informational",
+    "declared": "0–7",
+    "reached": "0–7"
+   }
+  ],
+  "boundaries": [],
   "nt": [],
   "issues": []
  },
@@ -3835,6 +4266,70 @@
   "issues": []
  },
  {
+  "id": "mallampati",
+  "abbreviation": "Mallampati",
+  "version": "Modified Mallampati (Samsoon and Young 1987), classes I–IV",
+  "method": "select",
+  "declared": {
+   "min": 1,
+   "max": 4
+  },
+  "reachMin": 1,
+  "reachMax": 4,
+  "space": 4,
+  "evaluated": 4,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 4
+  },
+  "components": [
+   {
+    "id": "cls",
+    "label": "Structures visible",
+    "type": "single",
+    "points": "I=1, II=2, III=3, IV=4",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "m1",
+    "label": "Class I",
+    "tone": "favorable",
+    "declared": "I",
+    "reached": "1"
+   },
+   {
+    "id": "m2",
+    "label": "Class II",
+    "tone": "low",
+    "declared": "II",
+    "reached": "2"
+   },
+   {
+    "id": "m3",
+    "label": "Class III",
+    "tone": "moderate",
+    "declared": "III",
+    "reached": "3"
+   },
+   {
+    "id": "m4",
+    "label": "Class IV",
+    "tone": "high",
+    "declared": "IV",
+    "reached": "4"
+   }
+  ],
+  "boundaries": [
+   "1→2: m1 → m2",
+   "2→3: m2 → m3",
+   "3→4: m3 → m4"
+  ],
+  "nt": [],
+  "issues": []
+ },
+ {
   "id": "markwalder",
   "abbreviation": "Markwalder",
   "version": "Markwalder grading scale (1981), grades 0–4",
@@ -5536,6 +6031,104 @@
   "issues": []
  },
  {
+  "id": "ottawasah",
+  "abbreviation": "Ottawa SAH Rule",
+  "version": "Ottawa SAH Rule (Perry et al. 2013)",
+  "method": "expression: applies == 0 ? 0 : (crit > 0 ? 2 : 1)",
+  "declared": {
+   "min": 0,
+   "max": 2
+  },
+  "reachMin": 0,
+  "reachMax": 2,
+  "space": 128,
+  "evaluated": 128,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 128
+  },
+  "components": [
+   {
+    "id": "applies",
+    "label": "Does the rule apply?",
+    "type": "single",
+    "points": "yes=1, no=0",
+    "nt": ""
+   },
+   {
+    "id": "c1",
+    "label": "Age 40 years or older",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "c2",
+    "label": "Neck pain or stiffness",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "c3",
+    "label": "Witnessed loss of consciousness",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "c4",
+    "label": "Onset during exertion",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "c5",
+    "label": "Thunderclap headache (pain peaking instantly)",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "c6",
+    "label": "Limited neck flexion on examination",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "na",
+    "label": "Rule not applicable",
+    "tone": "informational",
+    "declared": "",
+    "reached": "0"
+   },
+   {
+    "id": "pos",
+    "label": "Criterion present",
+    "tone": "high",
+    "declared": "",
+    "reached": "2"
+   },
+   {
+    "id": "neg",
+    "label": "No criterion present",
+    "tone": "low",
+    "declared": "",
+    "reached": "1"
+   }
+  ],
+  "boundaries": [
+   "0→1: na → neg",
+   "1→2: neg → pos"
+  ],
+  "nt": [],
+  "issues": []
+ },
+ {
   "id": "pcaspects",
   "abbreviation": "pc-ASPECTS",
   "version": "pc-ASPECTS (Puetz et al. 2008)",
@@ -5579,6 +6172,218 @@
   ],
   "boundaries": [
    "9→10: scored → ten"
+  ],
+  "nt": [],
+  "issues": []
+ },
+ {
+  "id": "pecarn2",
+  "abbreviation": "PECARN ≥2 y",
+  "version": "PECARN head trauma rule (Kuppermann et al. 2009): aged 2 to 17 years",
+  "method": "expression: applies == 0 ? 0 : (high > 0 ? 3 : (mid > 0 ? 2 : 1))",
+  "declared": {
+   "min": 0,
+   "max": 3
+  },
+  "reachMin": 0,
+  "reachMax": 3,
+  "space": 128,
+  "evaluated": 128,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 128
+  },
+  "components": [
+   {
+    "id": "applies",
+    "label": "Does the rule apply?",
+    "type": "single",
+    "points": "yes=1, no=0",
+    "nt": ""
+   },
+   {
+    "id": "ams",
+    "label": "GCS 14 or other signs of altered mental status",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "bsf",
+    "label": "Signs of basal skull fracture",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "loc",
+    "label": "Any loss of consciousness",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "vom",
+    "label": "Vomiting",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "mech",
+    "label": "Severe mechanism of injury",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "head",
+    "label": "Severe headache",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "na",
+    "label": "Rule not applicable",
+    "tone": "informational",
+    "declared": "",
+    "reached": "0"
+   },
+   {
+    "id": "high",
+    "label": "CT recommended by the rule",
+    "tone": "high",
+    "declared": "",
+    "reached": "3"
+   },
+   {
+    "id": "mid",
+    "label": "Observation or CT",
+    "tone": "moderate",
+    "declared": "",
+    "reached": "2"
+   },
+   {
+    "id": "low",
+    "label": "Very low risk",
+    "tone": "low",
+    "declared": "",
+    "reached": "1"
+   }
+  ],
+  "boundaries": [
+   "0→1: na → low",
+   "1→2: low → mid",
+   "2→3: mid → high"
+  ],
+  "nt": [],
+  "issues": []
+ },
+ {
+  "id": "pecarnu2",
+  "abbreviation": "PECARN <2 y",
+  "version": "PECARN head trauma rule (Kuppermann et al. 2009): under 2 years",
+  "method": "expression: applies == 0 ? 0 : (high > 0 ? 3 : (mid > 0 ? 2 : 1))",
+  "declared": {
+   "min": 0,
+   "max": 3
+  },
+  "reachMin": 0,
+  "reachMax": 3,
+  "space": 128,
+  "evaluated": 128,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 128
+  },
+  "components": [
+   {
+    "id": "applies",
+    "label": "Does the rule apply?",
+    "type": "single",
+    "points": "yes=1, no=0",
+    "nt": ""
+   },
+   {
+    "id": "ams",
+    "label": "GCS 14 or other signs of altered mental status",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "skull",
+    "label": "Palpable skull fracture",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "haem",
+    "label": "Occipital, parietal or temporal scalp haematoma",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "loc",
+    "label": "Loss of consciousness for 5 seconds or more",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "mech",
+    "label": "Severe mechanism of injury",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "beh",
+    "label": "Not acting normally according to the parent",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "na",
+    "label": "Rule not applicable",
+    "tone": "informational",
+    "declared": "",
+    "reached": "0"
+   },
+   {
+    "id": "high",
+    "label": "CT recommended by the rule",
+    "tone": "high",
+    "declared": "",
+    "reached": "3"
+   },
+   {
+    "id": "mid",
+    "label": "Observation or CT",
+    "tone": "moderate",
+    "declared": "",
+    "reached": "2"
+   },
+   {
+    "id": "low",
+    "label": "Very low risk",
+    "tone": "low",
+    "declared": "",
+    "reached": "1"
+   }
+  ],
+  "boundaries": [
+   "0→1: na → low",
+   "1→2: low → mid",
+   "2→3: mid → high"
   ],
   "nt": [],
   "issues": []
@@ -5651,6 +6456,161 @@
    "2→3: s2 → s3",
    "3→4: s3 → s4",
    "4→5: s4 → s5"
+  ],
+  "nt": [],
+  "issues": []
+ },
+ {
+  "id": "phases",
+  "abbreviation": "PHASES",
+  "version": "PHASES (Greving et al. 2014)",
+  "method": "sum",
+  "declared": {
+   "min": 0,
+   "max": 22
+  },
+  "reachMin": 0,
+  "reachMax": 22,
+  "space": 288,
+  "evaluated": 288,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 288
+  },
+  "components": [
+   {
+    "id": "pop",
+    "label": "Population",
+    "type": "single",
+    "points": "NA/EU=0, Japanese=3, Finnish=5",
+    "nt": ""
+   },
+   {
+    "id": "htn",
+    "label": "Hypertension",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "age",
+    "label": "Age 70 or over",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "size",
+    "label": "Aneurysm size (largest diameter)",
+    "type": "single",
+    "points": "<7=0, 7–9.9=3, 10–19.9=6, ≥20=10",
+    "nt": ""
+   },
+   {
+    "id": "sah",
+    "label": "Earlier subarachnoid haemorrhage from another aneurysm",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "site",
+    "label": "Aneurysm site",
+    "type": "single",
+    "points": "ICA=0, MCA=2, ACA/PComm/posterior=4",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "t0",
+    "label": "PHASES {total}",
+    "tone": "low",
+    "declared": "0–2",
+    "reached": "0–2"
+   },
+   {
+    "id": "t1",
+    "label": "PHASES {total}",
+    "tone": "low",
+    "declared": "3",
+    "reached": "3"
+   },
+   {
+    "id": "t2",
+    "label": "PHASES {total}",
+    "tone": "low",
+    "declared": "4",
+    "reached": "4"
+   },
+   {
+    "id": "t3",
+    "label": "PHASES {total}",
+    "tone": "mild",
+    "declared": "5",
+    "reached": "5"
+   },
+   {
+    "id": "t4",
+    "label": "PHASES {total}",
+    "tone": "mild",
+    "declared": "6",
+    "reached": "6"
+   },
+   {
+    "id": "t5",
+    "label": "PHASES {total}",
+    "tone": "mild",
+    "declared": "7",
+    "reached": "7"
+   },
+   {
+    "id": "t6",
+    "label": "PHASES {total}",
+    "tone": "moderate",
+    "declared": "8",
+    "reached": "8"
+   },
+   {
+    "id": "t7",
+    "label": "PHASES {total}",
+    "tone": "moderate",
+    "declared": "9",
+    "reached": "9"
+   },
+   {
+    "id": "t8",
+    "label": "PHASES {total}",
+    "tone": "moderate",
+    "declared": "10",
+    "reached": "10"
+   },
+   {
+    "id": "t9",
+    "label": "PHASES {total}",
+    "tone": "high",
+    "declared": "11",
+    "reached": "11"
+   },
+   {
+    "id": "t10",
+    "label": "PHASES {total}",
+    "tone": "high",
+    "declared": "12–22",
+    "reached": "12–22"
+   }
+  ],
+  "boundaries": [
+   "2→3: t0 → t1",
+   "3→4: t1 → t2",
+   "4→5: t2 → t3",
+   "5→6: t3 → t4",
+   "6→7: t4 → t5",
+   "7→8: t5 → t6",
+   "8→9: t6 → t7",
+   "9→10: t7 → t8",
+   "10→11: t8 → t9",
+   "11→12: t9 → t10"
   ],
   "nt": [],
   "issues": []
@@ -5946,6 +6906,105 @@
   "boundaries": [
    "1→2: s1 → s2",
    "2→3: s2 → s3"
+  ],
+  "nt": [],
+  "issues": []
+ },
+ {
+  "id": "rcri",
+  "abbreviation": "RCRI",
+  "version": "Revised Cardiac Risk Index (Lee et al. 1999)",
+  "method": "sum",
+  "declared": {
+   "min": 0,
+   "max": 6
+  },
+  "reachMin": 0,
+  "reachMax": 6,
+  "space": 64,
+  "evaluated": 64,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 64
+  },
+  "components": [
+   {
+    "id": "surg",
+    "label": "High-risk surgery: intraperitoneal, intrathoracic or suprainguinal vascular",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "ihd",
+    "label": "Ischaemic heart disease",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "chf",
+    "label": "Congestive heart failure",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "cvd",
+    "label": "Cerebrovascular disease (stroke or TIA)",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "ins",
+    "label": "Diabetes treated with insulin",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "cr",
+    "label": "Pre-operative creatinine over 2.0 mg/dL (about 177 µmol/L)",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "cI",
+    "label": "Class I",
+    "tone": "low",
+    "declared": "0",
+    "reached": "0"
+   },
+   {
+    "id": "cII",
+    "label": "Class II",
+    "tone": "low",
+    "declared": "1",
+    "reached": "1"
+   },
+   {
+    "id": "cIII",
+    "label": "Class III",
+    "tone": "moderate",
+    "declared": "2",
+    "reached": "2"
+   },
+   {
+    "id": "cIV",
+    "label": "Class IV",
+    "tone": "high",
+    "declared": "3–6",
+    "reached": "3–6"
+   }
+  ],
+  "boundaries": [
+   "0→1: cI → cII",
+   "1→2: cII → cIII",
+   "2→3: cIII → cIV"
   ],
   "nt": [],
   "issues": []
@@ -6296,6 +7355,122 @@
    "4→5: s4 → s5",
    "5→6: s5 → s6",
    "6→7: s6 → s7"
+  ],
+  "nt": [],
+  "issues": []
+ },
+ {
+  "id": "sedan",
+  "abbreviation": "SEDAN",
+  "version": "SEDAN (Strbian et al. 2012)",
+  "method": "sum",
+  "declared": {
+   "min": 0,
+   "max": 6
+  },
+  "reachMin": 0,
+  "reachMax": 6,
+  "space": 48,
+  "evaluated": 48,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 48
+  },
+  "components": [
+   {
+    "id": "glu",
+    "label": "Blood glucose on admission",
+    "type": "single",
+    "points": "≤8.0=0, 8.1–12.0=1, >12.0=2",
+    "nt": ""
+   },
+   {
+    "id": "eis",
+    "label": "Early infarct signs on admission CT",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "dense",
+    "label": "Hyperdense cerebral artery sign on admission CT",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "age",
+    "label": "Age over 75 years",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   },
+   {
+    "id": "nih",
+    "label": "NIHSS 10 or more on admission",
+    "type": "single",
+    "points": "no=0, yes=1",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "t0",
+    "label": "SEDAN 0",
+    "tone": "low",
+    "declared": "0",
+    "reached": "0"
+   },
+   {
+    "id": "t1",
+    "label": "SEDAN 1",
+    "tone": "low",
+    "declared": "1",
+    "reached": "1"
+   },
+   {
+    "id": "t2",
+    "label": "SEDAN 2",
+    "tone": "moderate",
+    "declared": "2",
+    "reached": "2"
+   },
+   {
+    "id": "t3",
+    "label": "SEDAN 3",
+    "tone": "moderate",
+    "declared": "3",
+    "reached": "3"
+   },
+   {
+    "id": "t4",
+    "label": "SEDAN 4",
+    "tone": "high",
+    "declared": "4",
+    "reached": "4"
+   },
+   {
+    "id": "t5",
+    "label": "SEDAN 5",
+    "tone": "high",
+    "declared": "5",
+    "reached": "5"
+   },
+   {
+    "id": "t6",
+    "label": "SEDAN 6",
+    "tone": "high",
+    "declared": "6",
+    "reached": "6"
+   }
+  ],
+  "boundaries": [
+   "0→1: t0 → t1",
+   "1→2: t1 → t2",
+   "2→3: t2 → t3",
+   "3→4: t3 → t4",
+   "4→5: t4 → t5",
+   "5→6: t5 → t6"
   ],
   "nt": [],
   "issues": []
@@ -7278,6 +8453,77 @@
    }
   ],
   "boundaries": [],
+  "nt": [],
+  "issues": []
+ },
+ {
+  "id": "vasograde",
+  "abbreviation": "VASOGRADE",
+  "version": "VASOGRADE (de Oliveira Manoel et al. 2015)",
+  "method": "expression: wfns >= 4 ? 3 : (mf >= 3 && wfns <= 3 ? 2 : (mf >= 1 && mf <= 2 && wfns <= 2 ? 1 : 0))",
+  "declared": {
+   "min": 0,
+   "max": 3
+  },
+  "reachMin": 0,
+  "reachMax": 3,
+  "space": 25,
+  "evaluated": 25,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 25
+  },
+  "components": [
+   {
+    "id": "wfns",
+    "label": "WFNS grade",
+    "type": "single",
+    "points": "I=1, II=2, III=3, IV=4, V=5",
+    "nt": ""
+   },
+   {
+    "id": "mf",
+    "label": "Modified Fisher grade",
+    "type": "single",
+    "points": "0=0, 1=1, 2=2, 3=3, 4=4",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "green",
+    "label": "Green",
+    "tone": "low",
+    "declared": "",
+    "reached": "1"
+   },
+   {
+    "id": "yellow",
+    "label": "Yellow",
+    "tone": "moderate",
+    "declared": "",
+    "reached": "2"
+   },
+   {
+    "id": "red",
+    "label": "Red",
+    "tone": "high",
+    "declared": "",
+    "reached": "3"
+   },
+   {
+    "id": "none",
+    "label": "Not assigned",
+    "tone": "informational",
+    "declared": "",
+    "reached": "0"
+   }
+  ],
+  "boundaries": [
+   "0→1: none → green",
+   "1→2: green → yellow",
+   "2→3: yellow → red"
+  ],
   "nt": [],
   "issues": []
  },

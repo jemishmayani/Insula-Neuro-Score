@@ -20,6 +20,10 @@
    "relation": "Prognosis"
   },
   {
+   "id": "egris",
+   "relation": "Early respiratory failure risk"
+  },
+  {
    "id": "mrcss",
    "relation": "Global strength"
   }

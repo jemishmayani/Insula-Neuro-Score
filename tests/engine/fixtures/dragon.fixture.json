@@ -1,0 +1,203 @@
+{
+ "scoreId": "dragon",
+ "cases": [
+  {
+   "name": "minimum",
+   "answers": {
+    "ct": "none",
+    "prem": "no",
+    "age": "lt65",
+    "glu": "no",
+    "ott": "no",
+    "nih": "0"
+   },
+   "expect": {
+    "total": 0,
+    "state": "t0"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "0",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "one (0-1 band)",
+   "answers": {
+    "ct": "one",
+    "prem": "no",
+    "age": "lt65",
+    "glu": "no",
+    "ott": "no",
+    "nih": "0"
+   },
+   "expect": {
+    "total": 1,
+    "state": "t0"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "CT 1 = 1",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "two",
+   "answers": {
+    "ct": "none",
+    "prem": "no",
+    "age": "80",
+    "glu": "no",
+    "ott": "no",
+    "nih": "0"
+   },
+   "expect": {
+    "total": 2,
+    "state": "t1"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "age ≥80 2 = 2",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "three",
+   "answers": {
+    "ct": "none",
+    "prem": "no",
+    "age": "65",
+    "glu": "no",
+    "ott": "no",
+    "nih": "10"
+   },
+   "expect": {
+    "total": 3,
+    "state": "t2"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "age 1 + NIHSS 10-15 2 = 3",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "boundary 4",
+   "answers": {
+    "ct": "one",
+    "prem": "no",
+    "age": "lt65",
+    "glu": "no",
+    "ott": "no",
+    "nih": "16"
+   },
+   "expect": {
+    "total": 4,
+    "state": "t3",
+    "tone": "moderate"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "CT 1 + NIHSS >15 3 = 4",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "seven",
+   "answers": {
+    "ct": "both",
+    "prem": "yes",
+    "age": "80",
+    "glu": "yes",
+    "ott": "yes",
+    "nih": "0"
+   },
+   "expect": {
+    "total": 7,
+    "state": "t3"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "2+1+2+1+1+0 = 7",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "boundary 8",
+   "answers": {
+    "ct": "both",
+    "prem": "yes",
+    "age": "80",
+    "glu": "yes",
+    "ott": "yes",
+    "nih": "5"
+   },
+   "expect": {
+    "total": 8,
+    "state": "t4",
+    "insightsContains": "8–10"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "2+1+2+1+1+1 = 8",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "nine",
+   "answers": {
+    "ct": "both",
+    "prem": "yes",
+    "age": "80",
+    "glu": "yes",
+    "ott": "yes",
+    "nih": "10"
+   },
+   "expect": {
+    "total": 9,
+    "state": "t5",
+    "tone": "critical"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "2+1+2+1+1+2 = 9",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "maximum",
+   "answers": {
+    "ct": "both",
+    "prem": "yes",
+    "age": "80",
+    "glu": "yes",
+    "ott": "yes",
+    "nih": "16"
+   },
+   "expect": {
+    "total": 10,
+    "state": "t5"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "2+1+2+1+1+3 = 10",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "missing",
+   "answers": {
+    "ct": "one"
+   },
+   "expect": {
+    "status": "incomplete",
+    "missing": 5
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "5 missing",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  }
+ ]
+}

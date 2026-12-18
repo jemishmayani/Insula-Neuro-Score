@@ -1,0 +1,174 @@
+{
+ "scoreId": "sedan",
+ "cases": [
+  {
+   "name": "minimum",
+   "answers": {
+    "glu": "lo",
+    "eis": "no",
+    "dense": "no",
+    "age": "no",
+    "nih": "no"
+   },
+   "expect": {
+    "total": 0,
+    "state": "t0"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "0+0+0+0+0 = 0",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "glucose band 8.1-12.0 only",
+   "answers": {
+    "glu": "mid",
+    "eis": "no",
+    "dense": "no",
+    "age": "no",
+    "nih": "no"
+   },
+   "expect": {
+    "total": 1,
+    "state": "t1"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "glucose 1 = 1",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "glucose >12 only",
+   "answers": {
+    "glu": "hi",
+    "eis": "no",
+    "dense": "no",
+    "age": "no",
+    "nih": "no"
+   },
+   "expect": {
+    "total": 2,
+    "state": "t2",
+    "tone": "moderate"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "glucose 2 = 2",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "three",
+   "answers": {
+    "glu": "lo",
+    "eis": "yes",
+    "dense": "yes",
+    "age": "yes",
+    "nih": "no"
+   },
+   "expect": {
+    "total": 3,
+    "state": "t3"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1+1+1 = 3",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "boundary 4 (high)",
+   "answers": {
+    "glu": "hi",
+    "eis": "yes",
+    "dense": "no",
+    "age": "no",
+    "nih": "yes"
+   },
+   "expect": {
+    "total": 4,
+    "state": "t4",
+    "tone": "high",
+    "insightsContains": "High end"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "2+1+1 = 4",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "five",
+   "answers": {
+    "glu": "mid",
+    "eis": "yes",
+    "dense": "yes",
+    "age": "yes",
+    "nih": "yes"
+   },
+   "expect": {
+    "total": 5,
+    "state": "t5"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1+1+1+1+1 = 5",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "maximum",
+   "answers": {
+    "glu": "hi",
+    "eis": "yes",
+    "dense": "yes",
+    "age": "yes",
+    "nih": "yes"
+   },
+   "expect": {
+    "total": 6,
+    "state": "t6"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "2+1+1+1+1 = 6",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "missing",
+   "answers": {
+    "glu": "lo"
+   },
+   "expect": {
+    "status": "incomplete",
+    "missing": 4
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "4 missing",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "invalid option",
+   "answers": {
+    "glu": "x",
+    "eis": "no",
+    "dense": "no",
+    "age": "no",
+    "nih": "no"
+   },
+   "expect": {
+    "status": "invalid"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "glucose value not an option",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  }
+ ]
+}

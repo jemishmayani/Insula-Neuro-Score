@@ -10,10 +10,11 @@ Grades and classifications are examination findings or categories, not prognosti
 """
 ITEM_TYPES = {
     "score": ["gcs", "gcsp", "nihss", "aspects", "pcaspects", "abcd2", "race", "lams", "fasted", "ich", "func", "graeb",
-              "rotterdam", "rts", "iss", "triss", "sins", "mjoa", "rtokuhashi", "tomita", "gpa", "kps", "sofa", "mrcss", "chadsvasc", "chadsva", "hasbled", "slic", "tlics", "bat", "stess", "egos", "lansky", "pupils"],
-    "grade": ["mrc", "dtr", "mas", "hb", "hunthess", "wfns", "spetzler", "lawtonyoung", "markwalder", "frankel", "nurick", "ecog", "mrs", "mtici", "collaterals", "fazekas", "suzuki", "pfirrmann", "meyerding", "schizas", "koos", "simpson", "knosp", "hardy", "hoehnyahr", "gbsds", "sunderland"],
-    "classification": ["fisher", "mfisher", "marshall", "gos", "gose", "borden", "cognard", "engel", "ilae", "gr", "clonus", "plantar", "toast", "ocsp", "raymondroy", "andersondalonzo", "levineedwards", "modic", "mgfa", "chiari", "seddon"],
-    "rule": ["cchr", "nexus", "ccsr"],
+              "rotterdam", "rts", "iss", "triss", "sins", "mjoa", "rtokuhashi", "tomita", "gpa", "kps", "sofa", "mrcss", "chadsvasc", "chadsva", "hasbled", "slic", "tlics", "bat", "stess", "egos", "lansky", "pupils",
+              "sedan", "dragon", "phases", "egris", "apfel", "rcri"],
+    "grade": ["mrc", "dtr", "mas", "hb", "hunthess", "wfns", "spetzler", "lawtonyoung", "markwalder", "frankel", "nurick", "ecog", "mrs", "mtici", "collaterals", "fazekas", "suzuki", "pfirrmann", "meyerding", "schizas", "koos", "simpson", "knosp", "hardy", "hoehnyahr", "gbsds", "sunderland", "mallampati", "cormack"],
+    "classification": ["fisher", "mfisher", "marshall", "gos", "gose", "borden", "cognard", "engel", "ilae", "gr", "clonus", "plantar", "toast", "ocsp", "raymondroy", "andersondalonzo", "levineedwards", "modic", "mgfa", "chiari", "seddon", "vasograde", "boston2"],
+    "rule": ["cchr", "nexus", "ccsr", "ottawasah", "pecarnu2", "pecarn2"],
     "measurement": ["mts", "ichvolume", "cpp", "osmolality", "evans", "fohr"],
 }
 TYPE_LABEL = {"score": "Score", "grade": "Grade", "classification": "Classification", "measurement": "Measurement", "rule": "Decision rule"}
@@ -34,13 +35,20 @@ COLLECTIONS = [
 DEFAULT_PRIORITY_GROUPS = [c["id"] for c in COLLECTIONS]
 
 # v0.12 grouping: category sub-sections and cross-listing (a score keeps its own category; "include" lists it in another group too)
-NEW_CATEGORIES = [{"id": "neurology", "name": "General neurology", "glyph": "neurology", "description": "Movement disorders and neuromuscular disease"}]
+NEW_CATEGORIES = [{"id": "neurology", "name": "General neurology", "glyph": "neurology", "description": "Movement disorders and neuromuscular disease"},
+                  {"id": "anaesthesia", "name": "Neuro anaesthesia and perioperative", "glyph": "consciousness", "description": "Airway grades, perioperative cardiac risk and PONV risk"}]   # v0.29
 CATEGORY_GROUPS = {
     "stroke": [{"title": "Severity and prehospital triage", "members": ["nihss", "race", "lams", "fasted"]},
                {"title": "Mechanism and syndrome", "members": ["toast", "ocsp"]},
                {"title": "Imaging", "members": ["aspects", "pcaspects", "fazekas"]},
                {"title": "Thrombectomy", "members": ["mtici", "collaterals"]},
-               {"title": "Risk", "members": ["abcd2", "chadsvasc", "chadsva", "hasbled"]}],
+               {"title": "Risk", "members": ["abcd2", "chadsvasc", "chadsva", "hasbled"]},
+               {"title": "Thrombolysis outcome and bleeding risk", "members": ["sedan", "dragon"]}],
+    "sah": [{"title": "Clinical and CT grades", "members": ["hunthess", "wfns", "fisher", "mfisher"]},
+            {"title": "Delayed cerebral ischaemia", "members": ["vasograde"]},
+            {"title": "Headache and unruptured aneurysm", "members": ["ottawasah", "phases"]}],
+    "anaesthesia": [{"title": "Airway", "members": ["mallampati", "cormack"]},
+                    {"title": "Perioperative risk", "members": ["rcri", "apfel"]}],
     "spine": [{"title": "Spine trauma", "members": ["nexus", "ccsr", "slic", "tlics", "andersondalonzo", "levineedwards"]},
               {"title": "Spinal cord injury and myelopathy", "members": ["frankel", "nurick", "mjoa"]},
               {"title": "Degenerative spine", "members": ["pfirrmann", "modic", "meyerding", "schizas"]},

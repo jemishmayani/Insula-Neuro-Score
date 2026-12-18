@@ -1,0 +1,376 @@
+{
+ "contentVersion": "6.0.0",
+ "lastReviewed": "2026-12-18",
+ "reviewStatus": "Drafted from verified sources; pending independent clinician review before clinical release.",
+ "aliases": [
+  "sedan",
+  "sich",
+  "symptomatic ich",
+  "post tpa haemorrhage",
+  "post-tpa hemorrhage",
+  "thrombolysis bleeding",
+  "alteplase bleeding",
+  "haemorrhagic transformation",
+  "hemorrhagic transformation"
+ ],
+ "scoringRules": [],
+ "consistencyRules": [],
+ "commonErrors": [
+  "Counting a hyperdense artery sign as an early infarct sign (they are separate items).",
+  "Using a glucose value taken after treatment started.",
+  "Mixing mg/dL and mmol/L bands."
+ ],
+ "relatedScores": [
+  {
+   "id": "dragon",
+   "relation": "Outcome after thrombolysis"
+  },
+  {
+   "id": "nihss",
+   "relation": "Input: NIHSS ≥10"
+  },
+  {
+   "id": "aspects",
+   "relation": "Early ischaemic change on CT"
+  }
+ ],
+ "id": "sedan",
+ "name": "SEDAN Score",
+ "abbreviation": "SEDAN",
+ "category": "stroke",
+ "subcategory": "Thrombolysis risk",
+ "specialties": [
+  "Stroke",
+  "Neurology",
+  "Emergency Medicine",
+  "Neurocritical Care"
+ ],
+ "version": {
+  "label": "SEDAN (Strbian et al. 2012)",
+  "detail": "Blood Sugar on admission (8.1–12.0 mmol/L = 1, over 12.0 mmol/L = 2), Early infarct signs on admission CT (1), hyperDense cerebral artery sign (1), Age over 75 years (1) and NIHSS 10 or more on admission (1). Total 0–6. Derived in 974 patients at one Finnish centre and validated in 828 patients from three Swiss centres."
+ },
+ "purpose": "Estimates the risk of symptomatic intracranial haemorrhage in patients with ischaemic stroke treated with intravenous thrombolysis.",
+ "intendedPopulation": "Adults with anterior or posterior circulation ischaemic stroke treated with intravenous thrombolysis.",
+ "resultPresentation": {
+  "type": "prognostic-category",
+  "typeLabel": "Bleeding risk group",
+  "meter": true
+ },
+ "calculatorNotice": {
+  "tone": "info",
+  "title": "Admission values, plain CT",
+  "message": "Use the glucose, CT findings and NIHSS from admission, before treatment. The hyperdense artery sign and early infarct signs are scored separately."
+ },
+ "inputDefinitions": [
+  {
+   "id": "glu",
+   "type": "single",
+   "label": "Blood glucose on admission",
+   "short": "Glucose",
+   "options": [
+    {
+     "value": "lo",
+     "label": "8.0 mmol/L or less (144 mg/dL or less)",
+     "points": 0,
+     "code": "≤8.0"
+    },
+    {
+     "value": "mid",
+     "label": "8.1–12.0 mmol/L (145–216 mg/dL)",
+     "points": 1,
+     "code": "8.1–12.0"
+    },
+    {
+     "value": "hi",
+     "label": "Over 12.0 mmol/L (over 216 mg/dL)",
+     "points": 2,
+     "code": ">12.0"
+    }
+   ]
+  },
+  {
+   "id": "eis",
+   "type": "single",
+   "label": "Early infarct signs on admission CT",
+   "short": "Early infarct signs",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ],
+   "help": "Early hypoattenuation, loss of grey-white differentiation or swelling in the affected territory."
+  },
+  {
+   "id": "dense",
+   "type": "single",
+   "label": "Hyperdense cerebral artery sign on admission CT",
+   "short": "Hyperdense artery",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ],
+   "help": "For example a hyperdense middle cerebral artery."
+  },
+  {
+   "id": "age",
+   "type": "single",
+   "label": "Age over 75 years",
+   "short": "Age >75",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  },
+  {
+   "id": "nih",
+   "type": "single",
+   "label": "NIHSS 10 or more on admission",
+   "short": "NIHSS ≥10",
+   "options": [
+    {
+     "value": "no",
+     "label": "No",
+     "points": 0
+    },
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 1
+    }
+   ]
+  }
+ ],
+ "calculationMethod": {
+  "type": "sum",
+  "range": {
+   "min": 0,
+   "max": 6
+  },
+  "display": "{total}",
+  "share": "SEDAN {total}"
+ },
+ "interpretationRules": [
+  {
+   "when": "total <= 0",
+   "state": "t0"
+  },
+  {
+   "when": "total <= 1",
+   "state": "t1"
+  },
+  {
+   "when": "total <= 2",
+   "state": "t2"
+  },
+  {
+   "when": "total <= 3",
+   "state": "t3"
+  },
+  {
+   "when": "total <= 4",
+   "state": "t4"
+  },
+  {
+   "when": "total <= 5",
+   "state": "t5"
+  },
+  {
+   "state": "t6"
+  }
+ ],
+ "resultStates": [
+  {
+   "id": "t0",
+   "tone": "low",
+   "label": "SEDAN 0",
+   "summary": "Symptomatic intracranial haemorrhage after thrombolysis in the original cohorts: 1.4% (derivation) and 1.0% (validation).",
+   "range": "0",
+   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Integrate with the clinical picture and local protocol.",
+   "min": 0,
+   "max": 0
+  },
+  {
+   "id": "t1",
+   "tone": "low",
+   "label": "SEDAN 1",
+   "summary": "Symptomatic intracranial haemorrhage after thrombolysis in the original cohorts: 2.9% and 3.5%.",
+   "range": "1",
+   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Integrate with the clinical picture and local protocol.",
+   "min": 1,
+   "max": 1
+  },
+  {
+   "id": "t2",
+   "tone": "moderate",
+   "label": "SEDAN 2",
+   "summary": "Symptomatic intracranial haemorrhage after thrombolysis in the original cohorts: 8.5% and 5.1%.",
+   "range": "2",
+   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Integrate with the clinical picture and local protocol.",
+   "min": 2,
+   "max": 2
+  },
+  {
+   "id": "t3",
+   "tone": "moderate",
+   "label": "SEDAN 3",
+   "summary": "Symptomatic intracranial haemorrhage after thrombolysis in the original cohorts: 12.2% and 9.2%.",
+   "range": "3",
+   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Integrate with the clinical picture and local protocol.",
+   "min": 3,
+   "max": 3
+  },
+  {
+   "id": "t4",
+   "tone": "high",
+   "label": "SEDAN 4",
+   "summary": "Symptomatic intracranial haemorrhage after thrombolysis in the original cohorts: 21.7% and 16.9%.",
+   "range": "4",
+   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Integrate with the clinical picture and local protocol.",
+   "min": 4,
+   "max": 4
+  },
+  {
+   "id": "t5",
+   "tone": "high",
+   "label": "SEDAN 5",
+   "summary": "Symptomatic intracranial haemorrhage after thrombolysis in the original cohorts: 33.3% and 27.8%.",
+   "range": "5",
+   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Integrate with the clinical picture and local protocol.",
+   "min": 5,
+   "max": 5
+  },
+  {
+   "id": "t6",
+   "tone": "high",
+   "label": "SEDAN 6",
+   "summary": "Highest score. The original publication does not report a rate for a score of 6; at 5 it was 33.3% (derivation) and 27.8% (validation).",
+   "range": "6",
+   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Integrate with the clinical picture and local protocol.",
+   "min": 6,
+   "max": 6
+  }
+ ],
+ "clinicalContext": [
+  {
+   "text": "Each point roughly corresponds to a stepwise rise in symptomatic haemorrhage risk; the score was externally validated in the original publication.",
+   "importance": "major"
+  },
+  {
+   "text": "Uses only information available before treatment, so it can be calculated at the bedside before or soon after thrombolysis."
+  }
+ ],
+ "clinicalInsights": [
+  {
+   "when": "total >= 4",
+   "importance": "major",
+   "text": "High end of the score. Watch closely for neurological worsening after treatment, and re-image urgently if it occurs."
+  },
+  {
+   "text": "Glucose counts twice the weight of the other items above 12.0 mmol/L; check the unit of the laboratory value."
+  }
+ ],
+ "limitations": [
+  {
+   "text": "Derived and validated in alteplase-treated cohorts; not designed for thrombectomy or tenecteplase decisions.",
+   "importance": "major"
+  },
+  "A group-level estimate. It was not validated as a reason to withhold thrombolysis.",
+  "Early infarct signs and hyperdense artery signs on CT vary between readers."
+ ],
+ "confounders": [
+  {
+   "factor": "Stress hyperglycaemia",
+   "effect": "Raises the glucose item without known diabetes."
+  },
+  {
+   "factor": "CT reading",
+   "effect": "Subtle early infarct signs are missed or over-called."
+  },
+  {
+   "factor": "Unit mix-up",
+   "effect": "mg/dL and mmol/L bands differ by a factor of 18."
+  }
+ ],
+ "whatItDoesNotTellYou": [
+  "Functional outcome (see DRAGON).",
+  "Whether an individual patient will bleed.",
+  "Whether to give or withhold thrombolysis."
+ ],
+ "guideSections": {
+  "what": "A 0–6 score from admission glucose, early infarct signs, hyperdense artery sign, age over 75 and NIHSS 10 or more.",
+  "whenToUse": "Ischaemic stroke treated, or being considered for treatment, with intravenous thrombolysis, to estimate symptomatic haemorrhage risk.",
+  "howToPerform": "Take the admission glucose and NIHSS and the admission plain CT. Score glucose 0, 1 or 2 and one point for each other item present. Sum.",
+  "clinicalContext": "A risk communication and monitoring aid; it does not replace the treatment decision or local protocol."
+ },
+ "sources": [
+  {
+   "citation": "Strbian D, Engelter S, Michel P, et al. Symptomatic intracranial hemorrhage after stroke thrombolysis: the SEDAN score. Ann Neurol. 2012;71(5):634-641.",
+   "doi": "10.1002/ana.23546"
+  }
+ ],
+ "licensing": {
+  "status": "Published score with attribution",
+  "note": "No reproduction restrictions identified."
+ },
+ "components": [
+  {
+   "id": "c_glu",
+   "label": "Blood glucose on admission",
+   "inputs": [
+    "glu"
+   ]
+  },
+  {
+   "id": "c_eis",
+   "label": "Early infarct signs on admission CT",
+   "inputs": [
+    "eis"
+   ]
+  },
+  {
+   "id": "c_dense",
+   "label": "Hyperdense cerebral artery sign on admission CT",
+   "inputs": [
+    "dense"
+   ]
+  },
+  {
+   "id": "c_age",
+   "label": "Age over 75 years",
+   "inputs": [
+    "age"
+   ]
+  },
+  {
+   "id": "c_nih",
+   "label": "NIHSS 10 or more on admission",
+   "inputs": [
+    "nih"
+   ]
+  }
+ ],
+ "itemType": "score"
+}
