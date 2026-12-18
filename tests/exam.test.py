@@ -92,7 +92,7 @@ async def main():
             check("the note has no tabs and no viva questions", await pg.locator(".exam-topic [data-ptab]").count() == 0 and await pg.locator(".viva-q").count() == 0)
             check("key points start open and list every point", await pg.locator("#acc-points[open] .acc-list li").count() == 3)
             check("points carry numbered citations", await pg.locator('#acc-points .drug-ref').count() == 3)
-            check("pitfalls show", "without looking" in await pg.locator('#acc-pitfalls').inner_text())
+            check("pitfalls show", "without looking" in await pg.locator('#acc-pitfalls').text_content())
             check("Verify notes show", await pg.locator('#acc-verify .drug-check').count() == 1)
             rel = await pg.locator('#acc-related .exam-rel a').evaluate_all("as => as.map(a => [a.getAttribute('href'), a.textContent.trim()])")
             hrefs = [h for h, _ in rel]

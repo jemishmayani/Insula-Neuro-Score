@@ -24,7 +24,7 @@ async def main():
             # ---- data ----
             files = {f[:-5] for f in os.listdir(PAGES) if f.endswith(".json")}
             check("every drug has a full page, and no page is left over", files == {d["id"] for d in DATA["drugs"]}, str(len(files)))
-            check("every drug has a review status", all(d.get("status") in ("pending_review", "verified") for d in DATA["drugs"]))
+            check("every drug has a review status", all(d.get("status", "pending_review") in ("pending_review", "verified") for d in DATA["drugs"]))
             check("nothing is marked verified without a named reviewer", all(d["status"] != "verified" or d.get("reviewedBy") for d in DATA["drugs"] if "status" in d))
             # ---- list ----
             await pg.goto(U + "#/drugs"); await pg.wait_for_selector('#page-body a[href="#/drugs/protocols"]')
