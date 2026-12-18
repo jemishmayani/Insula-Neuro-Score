@@ -4,6 +4,8 @@ All notable changes to Insula Neuro Score. Versions follow the Android `versionN
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
 ## [Unreleased]
+
+## [0.31.0] - 2026-12-18
 ### Changed
 - **Score guides and consent pages fold too:** each score guide is one page of 14 folding sections with Overview open, and each consent procedure has four (Explain to the patient, Risks, Before you take consent, On paper) with Explain open. Expand all opens the rest. The sections you opened stay open when you go back, and a fresh visit starts closed again.
 
