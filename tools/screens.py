@@ -11,7 +11,7 @@ PAGES = [("calculate", "#/calculate"), ("calc-group", "#/calculate/c/stroke"), (
          ("drug-mannitol", "#/drugs/d/mannitol"), ("drug-ceftriaxone", "#/drugs/d/ceftriaxone"), ("protocol-status", "#/drugs/t/status"), ("protocol-bp", "#/drugs/t/bp-targets"), ("protocol-disiadh", "#/drugs/t/di-siadh"), ("family-opioid", "#/drugs/f/opioid"),
          ("tool-steroid", "#/drugs/c/steroid"), ("consent", "#/consent"), ("consent-group", "#/consent/c/trauma"), ("consent-evd", "#/consent/p/evd"),
          ("settings", "#/settings"), ("settings-about", "#/settings/about"), ("recents", "#/recents"), ("notes", "#/notes"), ("home", "#/home"),
-         ("exam", "#/exam"), ("exam-neurosurgery", "#/exam/s/neurosurgery"), ("exam-topic", "#/exam/t/nc-monro-kellie"), ("drugs-protocols-new", "#/drugs/t/icp-tiers"),
+         ("exam", "#/exam"), ("exam-neurosurgery", "#/exam/s/neurosurgery"), ("exam-topic", "#/exam/t/nc-monro-kellie-icp-waveform"), ("drugs-protocols-new", "#/drugs/t/icp-tiers"),
          ("calc-apfel", "#/calculate/s/apfel"), ("calc-anaesthesia", "#/calculate/c/anaesthesia")]
 SEARCHES = [("search-mannitol", "#/home", "mannitol"), ("search-evd", "#/home", "evd"), ("search-gcs", "#/home", "gcs"), ("search-tb", "#/home", "tb meningitis")]
 
