@@ -4,6 +4,8 @@ All notable changes to Insula Neuro Score. Versions follow the Android `versionN
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
 ## [Unreleased]
+
+## [0.29.0] - 2026-12-18
 ### Added
 - **One search for everything:** the search on Home and Guide now finds drugs, protocols and calculators, consent procedures and exam topics as well as scores. Results are grouped by kind, the group with the best match comes first, each group shows five rows with Show all, and filter chips narrow to one kind. The Calculate tab still searches scores only.
 - **Exam & viva** (new Home tile and Guide row): 147 commonly asked topics for neurology (38), neurosurgery (43), neuro anaesthesia (30) and neurocritical care (36). Each topic has key points, viva questions with tap-to-reveal answers, links to related scores, drugs and consent, and cited sources. Pending clinician review.
