@@ -101,10 +101,10 @@ FULL = {
 "phenytoin": dict(
     synonyms=["Dilantin", "Eptoin", "PHT"], tags=["Epilepsy", "Neurotrauma", "Neurocritical care"], status="pending_review",
     moa="Blocks voltage-gated sodium channels in a use-dependent way, stopping rapid repetitive firing. Has non-linear kinetics, so small dose changes can cause large level changes.",
-    adult=[("Status epilepticus, loading", "20 mg/kg IV", "No faster than 50 mg/min (25 mg/min in elderly or cardiac disease)"),
+    adult=[("Status epilepticus, loading", "20 mg/kg IV, maximum 1800 mg", "No faster than 50 mg/min (25 mg/min in elderly or cardiac disease)"),
            ("Maintenance", "About 300 mg/day (4–7 mg/kg/day) in divided doses", "Guided by levels"), ("Early post-traumatic seizure prophylaxis", "Load, then maintenance for 7 days", "Severe TBI")],
     paeds=[("Status epilepticus, loading", "20 mg/kg IV", "No faster than 1 mg/kg/min, and not above 50 mg/min")],
-    calc=[R("Loading: 20 mg/kg", "dose", "both", perKg=20, unit="mg", max=None, conc=50, concLabel="50 mg/mL")],
+    calc=[R("Loading: 20 mg/kg (max 1800 mg)", "dose", "both", perKg=20, unit="mg", max=1800, conc=50, concLabel="50 mg/mL")],
     admin=[("Routes", "IV or oral; never IM"), ("Line", "Large peripheral or central vein; check the site often"), ("Diluent", "Sodium chloride 0.9% only (precipitates in glucose)"),
            ("Filter", "In-line filter (0.22–0.55 micron) for diluted infusions"), ("Rate", "Adults ≤50 mg/min; children ≤1 mg/kg/min"), ("Compatibility", "Flush with saline before and after; use diluted solution promptly"),
            ("Onset", "Within the infusion"), ("Half-life", "About 22 h (longer at high levels)")],

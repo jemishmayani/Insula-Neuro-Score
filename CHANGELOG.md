@@ -11,6 +11,7 @@ The app is **not clinically ready** in any version listed here; see [docs/MEDICA
 
 ### Fixed
 - **Children's dose helpers no longer give a dose for adult weights:** children's rules without a maximum (suxamethonium, rocuronium, ketamine, fentanyl, 3% saline) now stop at 50 kg and say to use the adult dose, the weight at which product information such as lacosamide's and paracetamol's switches to adult dosing. Suxamethonium is shown as the label gives it: 2 mg/kg for infants and small children, 1 mg/kg for older children. The drug build now refuses a children's rule with neither a maximum nor a weight limit.
+- **Phenytoin loading is capped at 1800 mg** in the weight calculator and on its page, the maximum an NHS Scotland status epilepticus guideline uses. Before, 20 mg/kg had no cap, so 100 kg gave 2000 mg.
 
 ### Changed
 - **The speed test runs on GitHub on every push** (tests.yml, perf job), with three new measures: first opening of a drug list, opening a drug page, and search once all content is loaded. The timings show on the run page.

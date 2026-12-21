@@ -373,7 +373,7 @@ DETAIL = {
         "summary": "Older sodium-channel blocking antiseizure medicine, still widely used in India for status epilepticus and early post-traumatic seizure prophylaxis. Non-linear kinetics, many interactions and IV toxicity need careful dosing and level checks.",
         "adult": [
             {"for": "Established status epilepticus", "routes": [
-                {"route": "IV", "lines": ["20 mg/kg (guideline dose; label 10 to 15 mg/kg)", "No faster than 50 mg/min; 25 mg/min in the elderly or with heart disease", "Extra 5 to 10 mg/kg may be given if seizures continue, guided by a level"]},
+                {"route": "IV", "lines": ["20 mg/kg (guideline dose; label 10 to 15 mg/kg), maximum 1800 mg (the cap an NHS Scotland status epilepticus guideline uses)", "No faster than 50 mg/min; 25 mg/min in the elderly or with heart disease", "Extra 5 to 10 mg/kg may be given if seizures continue, guided by a level"]},
             ]},
             {"for": "Early post-traumatic seizure prophylaxis (severe TBI)", "routes": [
                 {"route": "IV, then oral", "lines": ["Load as above, then maintenance for 7 days; does not prevent late seizures"]},

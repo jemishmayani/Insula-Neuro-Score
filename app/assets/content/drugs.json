@@ -32959,7 +32959,7 @@
    "adult": [
     [
      "Status epilepticus, loading",
-     "20 mg/kg IV",
+     "20 mg/kg IV, maximum 1800 mg",
      "No faster than 50 mg/min (25 mg/min in elderly or cardiac disease)"
     ],
     [
@@ -32982,12 +32982,12 @@
    ],
    "calc": [
     {
-     "label": "Loading: 20 mg/kg",
+     "label": "Loading: 20 mg/kg (max 1800 mg)",
      "kind": "dose",
      "group": "both",
      "perKg": 20,
      "unit": "mg",
-     "max": null,
+     "max": 1800,
      "conc": 50,
      "concLabel": "50 mg/mL"
     }

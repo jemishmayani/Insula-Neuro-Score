@@ -60,6 +60,10 @@ test("children's rules without a maximum stop at 50 kg and point to the adult do
   for (const d of drugs) for (const c of d.calc || [])   // every children's dose rule has a maximum or a weight limit
     if (c.group === "paediatric" && c.kind !== "rate") assert.ok(c.max != null || c.maxKg != null, d.id + ": " + c.label);
 });
+test("phenytoin loading 20 mg/kg, capped at 1800 mg", () => {
+  assert.equal(D.compute(rule("phenytoin"), 70).low, 1400);
+  const r = D.compute(rule("phenytoin"), 100); assert.equal(r.low, 1800); assert.equal(r.capped, true); assert.equal(r.volLow, 36);
+});
 test("mannitol 0.25–1 g/kg at 20%: 70 kg → 17.5–70 g, 87.5–350 mL", () => {
   const r = D.compute(rule("mannitol"), 70);
   assert.equal(r.low, 17.5); assert.equal(r.high, 70); assert.equal(r.volLow, 87.5); assert.equal(r.volHigh, 350);
