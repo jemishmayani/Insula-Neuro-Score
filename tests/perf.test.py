@@ -23,6 +23,8 @@ async def main():
                 cdp = await ctx.new_cdp_session(pg); await cdp.send("Emulation.setCPUThrottlingRate", {"rate": 4})
                 await pg.goto(U); await pg.wait_for_selector(".home-tiles")
                 m["cold start (Home ready)"].append(await pg.evaluate("performance.now()"))
+                m["Drugs list open (first)"].append(await pg.evaluate(TO, ["#/drugs/f/sedation", "#mono-list"]))   # before any search loads drugs.json
+                await pg.evaluate(TO, ["#/home", ".home-tiles"])
                 m["tab navigation"].append(await pg.evaluate(TO, ["#/calculate", ".category-card"]))
                 m["Home render"].append(await pg.evaluate(TO, ["#/home", ".home-tiles"]))
                 m["search keystroke"].append(max(await pg.evaluate("""() => { const el = document.querySelector('#search'), out = [];
@@ -36,7 +38,6 @@ async def main():
                     for (const f of [...document.querySelectorAll('.field[data-field^=item_]')].slice(0, 8)) {
                       const inp = f.querySelector('input[type=radio]:not([value=__nt])'); const t0 = performance.now(); inp.click(); out.push(performance.now() - t0); }
                     return out; }""")))
-                m["Drugs list open (first)"].append(await pg.evaluate(TO, ["#/drugs/f/sedation", "#mono-list"]))
                 m["drug page open"].append(await pg.evaluate(TO, ["#/drugs/d/rocuronium", ".drug-summary"]))
                 await pg.evaluate(TO, ["#/home", ".home-tiles"])
                 await pg.fill("#search", "a"); await pg.wait_for_timeout(2000)   # the first search loads drugs, consent and exam content
