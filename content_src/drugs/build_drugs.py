@@ -6,6 +6,7 @@ import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..", ".."); A = os.path.join(ROOT, "app", "assets", "content")
 sys.path.insert(0, HERE)
 import topics as T, monographs as MO, neuro as N, indications as IN, alerts as AL, families as FA, schema
+import calc_extra as CX
 import protocols2 as PR2   # v0.28 protocol pages: adds to T.TOPICS on import; LINKS ties them to drugs
 import importlib
 # Protocol modules after topics.py: each adds to T.TOPICS on import and has SOURCES and LINKS (protocol id -> drug ids).
@@ -73,6 +74,10 @@ def assemble():
     by = {d["id"]: d for d in core}
     for i, extra in N.FULL.items():
         if i in by: by[i].update(extra)
+    for i, rules in CX.CALC.items():   # weight-based helpers for monograph-batch drugs (v0.32)
+        if i not in by: raise SystemExit(f"calc_extra: unknown drug {i}")
+        if by[i].get("calc"): raise SystemExit(f"calc_extra: {i} already has a calculator")
+        by[i]["calc"] = rules
     for tid, ids in [x for PM in PROTOCOL_MODS for x in PM.LINKS.items()]:   # link the protocol pages from their drugs
         bad = [i for i in ids if i not in by]
         if bad: raise SystemExit(f"protocols: {tid} links unknown drugs {bad}")

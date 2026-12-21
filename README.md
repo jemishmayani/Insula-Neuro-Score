@@ -4,12 +4,12 @@ Offline-first clinical calculation and reference app for Neurology, Neurosurgery
 
 > Not a diagnostic or treatment tool. The app calculates validated scores, explains them, and shows their limitations.
 
-## Status: v0.28.0. **Not clinically ready**
+## Status: v0.31.0. **Not clinically ready**
 
 104 scores and grades are implemented, with a consent guide for 124 procedures, a **Drugs** section in two parts: **Clinical protocols & calculators** (70 protocols, 3 calculators) and **Drug monographs** (252 drugs, each with a full page in folding sections: adult and children's dosing by indication and route, kidney and liver, pregnancy and breastfeeding, how it works, side effects, interactions, contraindications and warnings, how to give it, monitoring and sources; some with a weight-based calculator that stores nothing), and **Exam & viva** (for each of neurology, neurosurgery, neuro anaesthesia and neurocritical care, ranked lists of the protocols, medicines and scores most asked in vivas, plus 147 revision notes with key points and sources). One search on Home and Guide finds scores, drugs, protocols, consent procedures and exam topics. Drug content is built from `content_src/drugs/` by `build_drugs.py` and exam topics from `content_src/exam/` by `build_exam.py`; every drug page is **pending pharmacist review** and every exam topic **pending clinician review**. Each score was checked against its cited sources before implementation and is pending independent clinician review. Unresolved issues are listed in the [medical content audit](docs/MEDICAL-CONTENT-AUDIT.md).
 
 - **What changed:** [CHANGELOG.md](CHANGELOG.md)
-- **Latest release notes:** [docs/releases/v0.26.0.md](docs/releases/v0.26.0.md)
+- **Latest release notes:** [docs/releases/v0.31.0.md](docs/releases/v0.31.0.md)
 - **Download:** the APK is attached to each GitHub release. Releases from v0.10.0 onwards install as updates; uninstall versions before 0.10.0 first (new signing key from 0.10.0).
 
 ## Scores & Grades
@@ -58,7 +58,7 @@ A **Consent** tab (v0.13) for residents taking consent for neurosurgical procedu
 ```
 app/
   AndroidManifest.xml
-  src/com/insula/neuroscore/MainActivity.java  native shell (local origin, offline-only, theme-aware system bars)
+  src/com/insula/neuroscore/MainActivity.java  native shell (local origin; network only for Check for updates; theme-aware system bars)
   res/                                         launcher + adaptive icons
   assets/
     index.html
@@ -68,16 +68,27 @@ app/
     js/store.js           versioned local persistence (+ migration from v0.1.0)
     js/engine/            score engine (expr.js, inputs.js, insights.js, engine.js); pure, also runs in Node
     js/calculator.js      renders inputs from definitions and the engine's result model
-    js/app.js             router and screens
+    js/app.js             router and screens (Home, search, Settings, About and the update check)
+    js/consent.js         consent guide and printable forms
+    js/drugs.js           Drugs: protocols, calculators and monographs
+    js/exam.js            Exam & viva lists and revision notes
+    js/diagrams.js        score diagrams
     content/scores/       implemented scores (generated from content_src/)
     content/dev/          non-clinical input-types demo
     content/catalog.json  catalogue: implemented scores (shown), withheld and planned entries (not shown), group sub-sections
+    content/consent.json  consent guide (generated from content_src/consent/)
+    content/drugs.json    drug index, protocols and calculators; content/drug-pages/ one full page per drug (from content_src/drugs/)
+    content/exam.json     Exam & viva (generated from content_src/exam/)
   build.sh                Gradle-free APK build
 tests/engine/             engine unit tests + per-score fixtures (node --test)
 tests/calculator.test.py  calculator UI tests (Playwright)
 tests/home.test.py        personalization + performance tests (Playwright)
-tests/shell.test.py       shell regression tests (Playwright)
-content_src/              score content source (library.py … library6.py; itemtypes.py types + quick groups; related.py; withheld.py never built)
+tests/shell.test.py       shell regression tests (Playwright); tests/run_ui.sh runs every screen suite
+tests/perf.test.py        speed test with budgets (Playwright, 4x CPU throttle); writes docs/PERFORMANCE.md
+content_src/              score content source (library.py … library8.py; itemtypes.py types + quick groups; related.py; withheld.py never built)
+content_src/consent/      consent guide source (build_consent.py)
+content_src/drugs/        drugs source (build_drugs.py; calc_extra.py weight-based helpers; detail/ full pages)
+content_src/exam/         Exam & viva source (build_exam.py)
 tools/                    calculation, content and medical audits; evidence ledger
 brand/                    app icon sources (SVG). Current logo: Insula_Neuro_Score_Full_Better.svg
 docs/                     architecture and phase reports
@@ -103,7 +114,7 @@ python3 tests/library.test.py           # every calculator and guide in the UI
 python3 tests/guide.test.py             # guide structure, navigation, all related links, search
 python3 tests/journey.test.py           # full user journey (phone + tablet), errors, reduced motion
 python3 tests/consent.test.py           # consent guide: every procedure in every language, paper pattern, search
-python3 tests/perf.test.py              # performance under 4x CPU throttle
+python3 tests/perf.test.py              # performance under 4x CPU throttle (also runs on GitHub on every push)
 python3 tests/audit.py                  # 585-render responsiveness/accessibility/contrast audit
 node tools/calc_audit.js                # calculation audit (all combinations)
 python3 tools/medical_audit.py          # regenerate docs/MEDICAL-CONTENT-AUDIT.md
@@ -116,7 +127,7 @@ cd app && KEYSTORE=/path/to/release.keystore KS_PASS=... ./build.sh
 `.github/workflows/release.yml` builds, tests, signs and publishes the APK as a GitHub release. To release:
 
 1. Bump `versionCode` and `versionName` in `app/AndroidManifest.xml`.
-2. Add `docs/releases/vX.Y.Z.md` and a CHANGELOG entry.
+2. Add `docs/releases/vX.Y.Z.md`, a CHANGELOG entry, and set `APP_VERSION` in `app/assets/js/app.js` and the README's Status and release-notes lines to the new version (`tools/consistency_check.py` fails until they match).
 3. Push to `main`.
 
 When no release exists yet for that version, the workflow creates the tag and the release with the APK attached. Pushes that don't change the version are skipped. Pushing a `v*` tag, or Actions → release → Run workflow, also works. Signing uses three repository secrets: `ANDROID_KEYSTORE_B64` (base64 of the keystore), `ANDROID_KS_PASS` and `ANDROID_KEY_ALIAS`.

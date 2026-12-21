@@ -1,0 +1,37 @@
+# -*- coding: utf-8 -*-
+"""Weight-based dose helpers for drugs whose pages come from the monograph batches (v0.32).
+Doses are the ones on each drug's own page and its cited product information; the helper only multiplies by weight.
+Strengths vary between makers for some drugs, so every rule names the strength it uses and the page tells the user
+to check their vial. build_drugs.py merges CALC into the drugs and schema.py checks every rule."""
+
+
+def R(label, kind, group, **k):
+    d = {"label": label, "kind": kind, "group": group}; d.update(k); return d
+
+
+CALC = {
+    "rocuronium": [
+        R("Intubation 0.6 mg/kg; rapid sequence intubation 1.2 mg/kg", "dose", "adult", perKg=[0.6, 1.2], unit="mg", conc=10, concLabel="10 mg/mL"),
+        R("Children: intubation 0.6 mg/kg (rapid sequence not recommended by the label)", "dose", "paediatric", perKg=0.6, unit="mg", conc=10, concLabel="10 mg/mL"),
+    ],
+    "suxamethonium": [
+        R("Rapid sequence intubation: 1 mg/kg IV", "dose", "adult", perKg=1, unit="mg", conc=50, concLabel="50 mg/mL (100 mg in 2 mL; some vials are 20 mg/mL)"),
+        R("Infants and small children: 2 mg/kg IV (older children 1 mg/kg)", "dose", "paediatric", perKg=2, unit="mg", conc=50, concLabel="50 mg/mL (100 mg in 2 mL; some vials are 20 mg/mL)"),
+    ],
+    "ketamine": [
+        R("Induction or rapid sequence intubation: 1–2 mg/kg IV (lower in severe shock; label range 1–4.5 mg/kg)", "dose", "adult", perKg=[1, 2], unit="mg", conc=50, concLabel="50 mg/mL (vials also come as 10 mg/mL)"),
+        R("Children, procedural sedation: 1.5–2 mg/kg IV over 30–60 seconds (ACEP)", "dose", "paediatric", perKg=[1.5, 2], unit="mg", conc=50, concLabel="50 mg/mL (vials also come as 10 mg/mL)"),
+    ],
+    "etomidate": [
+        R("Induction or rapid sequence intubation: usually 0.3 mg/kg IV (range 0.2–0.6; adults and children over 10)", "dose", "both", perKg=0.3, unit="mg", conc=2, concLabel="2 mg/mL"),
+    ],
+    "fentanyl": [
+        R("At induction for minor procedures: about 2 micrograms/kg IV", "dose", "adult", perKg=2, unit="micrograms", conc=50, concLabel="50 micrograms/mL"),
+        R("Children 2 to 11 years, anaesthesia: 1–3 micrograms/kg IV", "dose", "paediatric", perKg=[1, 3], unit="micrograms", conc=50, concLabel="50 micrograms/mL"),
+    ],
+    "sugammadex": [
+        R("Moderate block (second twitch back): 2 mg/kg, actual body weight", "dose", "both", perKg=2, unit="mg", conc=100, concLabel="100 mg/mL"),
+        R("Deep block (1–2 post-tetanic counts): 4 mg/kg, actual body weight", "dose", "both", perKg=4, unit="mg", conc=100, concLabel="100 mg/mL"),
+        R("Immediate reversal about 3 minutes after rocuronium 1.2 mg/kg: 16 mg/kg (adults only)", "dose", "adult", perKg=16, unit="mg", conc=100, concLabel="100 mg/mL"),
+    ],
+}

@@ -37,6 +37,19 @@ def validate(drugs, topics, sources, score_ids, consent_ids, full_ids, alert_typ
             if a.get("type") not in alert_types or not a.get("text"): P.append(f"{i}: alert needs a known type and text: {a}")
         for r in d.get("refs", []):
             if r not in sources: P.append(f"{i}: unknown reference '{r}'")
+        # weight-based helpers: checked on every drug that has one
+        for c in d.get("calc", []):
+            if c.get("kind") not in CALC_KINDS: P.append(f"{i}: calc kind '{c.get('kind')}'")
+            if c.get("group") not in GROUPS: P.append(f"{i}: calc group '{c.get('group')}'")
+            if c["kind"] == "rate":
+                if not (isinstance(c.get("perKgMin"), list) and c.get("conc", 0) > 0): P.append(f"{i}: rate rule needs perKgMin [lo, hi] and conc")
+            else:
+                pk = c.get("perKg"); vals = pk if isinstance(pk, list) else [pk]
+                if not vals or any(not isinstance(v, (int, float)) or v <= 0 for v in vals): P.append(f"{i}: calc perKg must be positive")
+                if isinstance(pk, list) and (len(pk) != 2 or pk[0] >= pk[1]): P.append(f"{i}: calc range must be [low, high]")
+                if c["kind"] in ("dose", "hourly") and not (c.get("conc") or 0) > 0: P.append(f"{i}: dose rule needs a concentration")
+                if c.get("max") is not None and c["max"] <= 0: P.append(f"{i}: calc max must be positive")
+            if c.get("split") and abs(sum(s["frac"] for s in c["split"]) - 1) > 1e-9: P.append(f"{i}: split fractions must add up to 1")
         if not isinstance(d.get("topics"), list): P.append(f"{i}: topics must be a list (empty when the drug has no protocol page)")
         for t in d.get("topics", []):
             if t not in tids: P.append(f"{i}: unknown topic '{t}'")
@@ -53,18 +66,6 @@ def validate(drugs, topics, sources, score_ids, consent_ids, full_ids, alert_typ
                 if len(row) != 3 or not all(row): P.append(f"{i}: dosing rows need condition, dose and limit/notes: {row}")
             for row in d.get("admin", []) + d.get("renal", []) + d.get("hepatic", []):
                 if len(row) != 2 or not all(row): P.append(f"{i}: table rows need a label and a value: {row}")
-            for c in d.get("calc", []):
-                if c.get("kind") not in CALC_KINDS: P.append(f"{i}: calc kind '{c.get('kind')}'")
-                if c.get("group") not in GROUPS: P.append(f"{i}: calc group '{c.get('group')}'")
-                if c["kind"] == "rate":
-                    if not (isinstance(c.get("perKgMin"), list) and c.get("conc", 0) > 0): P.append(f"{i}: rate rule needs perKgMin [lo, hi] and conc")
-                else:
-                    pk = c.get("perKg"); vals = pk if isinstance(pk, list) else [pk]
-                    if not vals or any(not isinstance(v, (int, float)) or v <= 0 for v in vals): P.append(f"{i}: calc perKg must be positive")
-                    if isinstance(pk, list) and (len(pk) != 2 or pk[0] >= pk[1]): P.append(f"{i}: calc range must be [low, high]")
-                    if c["kind"] in ("dose", "hourly") and not (c.get("conc") or 0) > 0: P.append(f"{i}: dose rule needs a concentration")
-                    if c.get("max") is not None and c["max"] <= 0: P.append(f"{i}: calc max must be positive")
-                if c.get("split") and abs(sum(s["frac"] for s in c["split"]) - 1) > 1e-9: P.append(f"{i}: split fractions must add up to 1")
             links = d.get("links") or {}
             for s in links.get("scores", []):
                 if s not in score_ids: P.append(f"{i}: links to unknown score '{s}'")

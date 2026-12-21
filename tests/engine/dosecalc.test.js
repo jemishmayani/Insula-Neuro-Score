@@ -31,6 +31,24 @@ test("lacosamide child start 1 mg/kg, 50 mg twice daily from 50 kg (product info
   const r = D.compute(rule("lacosamide"), 80);
   assert.equal(r.low, 50); assert.equal(r.capped, true); assert.equal(r.volLow, 5);
 });
+test("intubation drugs: rocuronium 0.6–1.2 mg/kg at 10 mg/mL, suxamethonium 1 mg/kg, etomidate 0.3 mg/kg", () => {
+  const r = D.compute(rule("rocuronium"), 70);
+  assert.equal(r.lines[0].value, "42–84"); assert.equal(r.lines[1].value, "4.2–8.4");
+  assert.equal(D.compute(rule("rocuronium", 1), 20).low, 12);
+  assert.equal(D.compute(rule("suxamethonium"), 70).low, 70);
+  assert.equal(D.compute(rule("suxamethonium", 1), 8).low, 16);
+  const e = D.compute(rule("etomidate"), 70); assert.equal(e.low, 21); assert.equal(e.volLow, 10.5);
+});
+test("ketamine 1–2 mg/kg at 50 mg/mL; fentanyl 2 micrograms/kg at 50 micrograms/mL", () => {
+  const k = D.compute(rule("ketamine"), 80); assert.equal(k.low, 80); assert.equal(k.high, 160); assert.equal(k.volHigh, 3.2);
+  const f = D.compute(rule("fentanyl"), 75); assert.equal(f.low, 150); assert.equal(f.unit, "micrograms"); assert.equal(f.volLow, 3);
+  assert.equal(D.compute(rule("fentanyl", 1), 20).lines[0].value, "20–60");
+});
+test("sugammadex 2, 4 and 16 mg/kg at 100 mg/mL", () => {
+  assert.equal(D.compute(rule("sugammadex", 0), 70).low, 140);
+  assert.equal(D.compute(rule("sugammadex", 1), 70).low, 280);
+  const im = D.compute(rule("sugammadex", 2), 70); assert.equal(im.low, 1120); assert.equal(im.volLow, 11.2);
+});
 test("mannitol 0.25–1 g/kg at 20%: 70 kg → 17.5–70 g, 87.5–350 mL", () => {
   const r = D.compute(rule("mannitol"), 70);
   assert.equal(r.low, 17.5); assert.equal(r.high, 70); assert.equal(r.volLow, 87.5); assert.equal(r.volHigh, 350);

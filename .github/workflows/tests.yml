@@ -39,6 +39,23 @@ jobs:
         if: failure()
         uses: actions/upload-artifact@v4
         with: { name: ui-screenshots, path: tests/shots, if-no-files-found: ignore }
+  perf:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Install Playwright (Chromium)
+        run: pip install playwright && python3 -m playwright install --with-deps chromium
+      - name: Speed test (4x CPU throttle, budgets in tests/perf.test.py)
+        run: python3 tests/perf.test.py
+      - name: Show the timings on the run page
+        if: always()
+        run: cat docs/PERFORMANCE.md >> "$GITHUB_STEP_SUMMARY" || true
+      - name: Keep the timings
+        if: always()
+        uses: actions/upload-artifact@v4
+        with: { name: performance, path: docs/PERFORMANCE.md, if-no-files-found: ignore }
   apk:
     runs-on: ubuntu-24.04
     steps:

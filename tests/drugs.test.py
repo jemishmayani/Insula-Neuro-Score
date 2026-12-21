@@ -116,6 +116,9 @@ async def main():
             await pg.goto(U + "#/drugs/d/alteplase"); await pg.wait_for_selector("#dose-kg", state="attached"); await pg.click(OPEN("calc")); await pg.fill("#dose-kg", "80"); await pg.wait_for_timeout(100)
             ap = await pg.locator('.dose-rule[data-rule="0"] .dose-res').inner_text()
             check("helper: alteplase 80 kg → 72 mg, bolus 7.2 mg, infusion 64.8 mg", all(x in ap for x in ["72 mg", "7.2 mg", "64.8 mg"]), ap)
+            await pg.goto(U + "#/drugs/d/rocuronium"); await pg.wait_for_selector("#dose-kg", state="attached"); await pg.click(OPEN("calc")); await pg.fill("#dose-kg", "70"); await pg.wait_for_timeout(100)
+            rc = await pg.locator('.dose-rule[data-rule="0"] .dose-res').inner_text()
+            check("helper: rocuronium 70 kg → 42–84 mg, 4.2–8.4 mL at 10 mg/mL", all(x in rc for x in ["42–84 mg", "4.2–8.4 mL"]), rc)
             # ---- kidney dosing, sources, uses ----
             await pg.goto(U + "#/drugs/d/levetiracetam"); await pg.wait_for_selector(".drug-summary")
             await pg.click(OPEN("organ")); await pg.wait_for_timeout(50)

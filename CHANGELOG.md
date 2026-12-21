@@ -4,6 +4,13 @@ All notable changes to Insula Neuro Score. Versions follow the Android `versionN
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
 ## [Unreleased]
+### Added
+- **Weight-based dose helpers for intubation drugs:** rocuronium (0.6–1.2 mg/kg; children 0.6 mg/kg), suxamethonium (1 mg/kg; infants and small children 2 mg/kg), ketamine (1–2 mg/kg; children's sedation 1.5–2 mg/kg), etomidate (0.3 mg/kg), fentanyl (2 micrograms/kg; children 1–3 micrograms/kg) and sugammadex (2, 4 or 16 mg/kg). Each shows the dose and the volume at the strength it names, with a reminder to check the vial; suxamethonium and ketamine name their other common strengths. Every helper's rule is now checked by the drug build, not only the original 14.
+
+### Changed
+- **The speed test runs on GitHub on every push** (tests.yml, perf job), with three new measures: first opening of a drug list, opening a drug page, and search once all content is loaded. The timings show on the run page.
+- **README** brought up to date (status, latest release notes, file layout); the consistency check now fails if the README's version or release-notes link differs from the app version.
+
 
 ## [0.31.0] - 2026-12-18
 ### Changed

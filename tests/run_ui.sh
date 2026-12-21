@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Runs every screen (Playwright) test suite in turn and reports all failures together, so one broken suite
 # does not hide the others. Used by CI (tests.yml) and before each release (release.yml).
-# Not included: perf.test.py (timing budgets vary on shared runners) and audit.py (long layout audit); run those by hand.
+# Not included: perf.test.py (runs in its own CI job, tests.yml perf) and audit.py (long layout audit, run by hand).
 set -u
 cd "$(dirname "$0")/.."
 suites="shell calculator home library guide journey consent redesign drugs search exam"
