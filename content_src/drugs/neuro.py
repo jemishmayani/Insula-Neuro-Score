@@ -67,7 +67,7 @@ FULL = {
            ("Severe symptomatic hyponatraemia", "150 mL 3% over 20 min, repeat up to twice", "Aim for about +5 mmol/L; no more than 10 mmol/L in 24 h")],
     paeds=[("Severe TBI, raised ICP", "3% bolus 2–5 mL/kg over 10–20 min", "Continuous 3% infusion 0.1–1 mL/kg/h is also described in the paediatric guideline")],
     calc=[R("Raised ICP: 3% at 3 mL/kg (adult practice example)", "volume", "adult", perKg=3, unit="mL", max=None),
-          R("Paediatric TBI: 3% at 2–5 mL/kg", "volume", "paediatric", perKg=[2, 5], unit="mL", max=None)],
+          R("Paediatric TBI (under 50 kg): 3% at 2–5 mL/kg", "volume", "paediatric", perKg=[2, 5], unit="mL", max=None, maxKg=50)],
     admin=[("Routes", "IV only"), ("Line", "3% through a good peripheral vein is used in many units; above 3% needs a central line"), ("Diluent", "Ready-made; do not mix with other drugs"),
            ("Filter", "Not required"), ("Onset", "Minutes"), ("Duration", "Variable; follow serum sodium")],
     renal=[("Kidney impairment", "No set adjustment; sodium and fluid accumulate: smaller boluses and closer sodium checks")],

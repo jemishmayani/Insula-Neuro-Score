@@ -5,7 +5,12 @@ The app is **not clinically ready** in any version listed here; see [docs/MEDICA
 
 ## [Unreleased]
 ### Added
+- **Back up or move settings:** Settings, History and data has Export settings and Import settings. The file holds your preferences, saved hospitals and doctors with their letterheads, favourites and recent items, never patient details, so a new phone or a reinstall can get them back (Android backups do not include the app). On Android the file is saved where you choose with the system Save to picker. An import asks first, checks every value, refuses files that are not a backup or come from a newer app, and keeps your settings if the new ones do not fit.
+- **The app is tested on Android emulators:** every push runs the APK on Android 8.0 (API 26) and Android 16 (API 36), and every release runs the signed APK on Android 15 before it is published: start, landscape, dark mode, Back from Home, restart and no crash, with screenshots kept on the run. A five-minute real-phone checklist is in docs/RELEASE-CHECKLIST.md.
 - **Weight-based dose helpers for intubation drugs:** rocuronium (0.6–1.2 mg/kg; children 0.6 mg/kg), suxamethonium (1 mg/kg; infants and small children 2 mg/kg), ketamine (1–2 mg/kg; children's sedation 1.5–2 mg/kg), etomidate (0.3 mg/kg), fentanyl (2 micrograms/kg; children 1–3 micrograms/kg) and sugammadex (2, 4 or 16 mg/kg). Each shows the dose and the volume at the strength it names, with a reminder to check the vial; suxamethonium and ketamine name their other common strengths. Every helper's rule is now checked by the drug build, not only the original 14.
+
+### Fixed
+- **Children's dose helpers no longer give a dose for adult weights:** children's rules without a maximum (suxamethonium, rocuronium, ketamine, fentanyl, 3% saline) now stop at 50 kg and say to use the adult dose, the weight at which product information such as lacosamide's and paracetamol's switches to adult dosing. Suxamethonium is shown as the label gives it: 2 mg/kg for infants and small children, 1 mg/kg for older children. The drug build now refuses a children's rule with neither a maximum nor a weight limit.
 
 ### Changed
 - **The speed test runs on GitHub on every push** (tests.yml, perf job), with three new measures: first opening of a drug list, opening a drug page, and search once all content is loaded. The timings show on the run page.

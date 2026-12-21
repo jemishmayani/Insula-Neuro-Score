@@ -35,6 +35,7 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.InputStream;
 import java.io.InputStreamReader;
+import java.io.OutputStream;
 import java.io.Reader;
 import java.net.HttpURLConnection;
 import java.net.URL;
@@ -62,7 +63,8 @@ public class MainActivity extends Activity {
     private FrameLayout frame;
     private View statusBg;
     private ValueCallback<Uri[]> fileCallback;   // pending image choice (hospital letterhead in Settings)
-    private static final int PICK_IMAGE = 7;
+    private static final int PICK_IMAGE = 7, SAVE_FILE = 8;
+    private String pendingSave;                  // settings backup text waiting for the user to pick where to save it
     private boolean restoreBarsOnResume = false, lastDark = false;
 
     public class Bridge {
@@ -127,6 +129,19 @@ public class MainActivity extends Activity {
                 final String js = "window.__insUpdate && window.__insUpdate(" + JSONObject.quote(body) + "," + code + ")";
                 runOnUiThread(new Runnable() { public void run() { if (web != null) web.evaluateJavascript(js, null); }});
             }}).start();
+        }
+        /** Settings backup: asks the user where to save the file (system "Save to" picker), then writes the text there
+            and calls window.__insSaved(true or false). The app keeps no copy and needs no storage permission. */
+        @JavascriptInterface public void saveFile(final String name, final String text) {
+            runOnUiThread(new Runnable() { public void run() {
+                pendingSave = text;
+                Intent i = new Intent(Intent.ACTION_CREATE_DOCUMENT);
+                i.addCategory(Intent.CATEGORY_OPENABLE);
+                i.setType("application/json");
+                i.putExtra(Intent.EXTRA_TITLE, name == null || name.isEmpty() ? "insula-neuro-score-settings.json" : name);
+                try { startActivityForResult(i, SAVE_FILE); }
+                catch (Exception e) { pendingSave = null; savedResult(false); }
+            }});
         }
         @JavascriptInterface public void setSystemBars(final boolean dark) {
             runOnUiThread(new Runnable() { public void run() { applyBars(dark); }});
@@ -284,8 +299,14 @@ public class MainActivity extends Activity {
                 fileCallback = callback;
                 Intent pick = new Intent(Intent.ACTION_GET_CONTENT);
                 pick.addCategory(Intent.CATEGORY_OPENABLE);
-                pick.setType("image/*");
-                try { startActivityForResult(Intent.createChooser(pick, "Choose the hospital header"), PICK_IMAGE); }
+                boolean json = false;
+                String[] accept = params == null ? null : params.getAcceptTypes();
+                if (accept != null) for (String a : accept) if (a != null && a.contains("json")) json = true;
+                if (json) {   // settings backup file (Settings, History and data); some pickers do not know the JSON type, so allow text too
+                    pick.setType("*/*");
+                    pick.putExtra(Intent.EXTRA_MIME_TYPES, new String[] { "application/json", "text/plain", "application/octet-stream" });
+                } else pick.setType("image/*");
+                try { startActivityForResult(Intent.createChooser(pick, json ? "Choose the settings file" : "Choose the hospital header"), PICK_IMAGE); }
                 catch (Exception e) { fileCallback = null; callback.onReceiveValue(null); return false; }
                 return true;
             }
@@ -302,8 +323,26 @@ public class MainActivity extends Activity {
         else web.loadUrl(ORIGIN + "index.html");
     }
 
+    private void savedResult(final boolean ok) {
+        runOnUiThread(new Runnable() { public void run() { if (web != null) web.evaluateJavascript("window.__insSaved && window.__insSaved(" + ok + ")", null); }});
+    }
+
     @Override protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
+        if (requestCode == SAVE_FILE) {
+            final String text = pendingSave; pendingSave = null;
+            final Uri uri = resultCode == RESULT_OK && data != null ? data.getData() : null;
+            if (text == null || uri == null) { savedResult(false); return; }
+            new Thread(new Runnable() { public void run() {
+                boolean ok = false;
+                try {
+                    OutputStream out = getContentResolver().openOutputStream(uri, "wt");
+                    if (out != null) { out.write(text.getBytes("UTF-8")); out.close(); ok = true; }
+                } catch (Exception e) { ok = false; }
+                savedResult(ok);
+            }}).start();
+            return;
+        }
         if (requestCode != PICK_IMAGE || fileCallback == null) return;
         fileCallback.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(resultCode, data));
         fileCallback = null;

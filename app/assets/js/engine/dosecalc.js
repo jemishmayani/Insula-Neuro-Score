@@ -2,6 +2,7 @@
    Insula Neuro Score — weight-based reference helper for the Drugs module.
    Pure arithmetic on a rule from drugs.json and a weight typed on the page:
    dose = per-kg × weight (capped at the rule's maximum), volume = dose ÷ concentration.
+   A children's rule with maxKg gives no dose at or above that weight and points to the adult dose instead.
    Nothing is stored: the caller keeps the weight in the input field only.
    Works in the browser (window.DoseCalc) and in Node tests (module.exports).
    ========================================================================= */
@@ -28,6 +29,7 @@
     var kg = parseKg(weight);
     if (!isFinite(kg)) return { ok: false, error: "Enter weight in kg (numbers only)" };
     if (kg < MIN_KG || kg > MAX_KG) return { ok: false, error: "Weight must be between " + MIN_KG + " and " + MAX_KG + " kg" };
+    if (rule.maxKg != null && kg >= rule.maxKg) return { ok: false, error: "From " + rule.maxKg + " kg use the adult dose", overKg: true };
     var out = { ok: true, kg: kg, lines: [], capped: false };
     if (rule.kind === "rate") {
       var r = pair(rule.perKgMin), mgh = [r[0] * kg * 60 / 1000, r[1] * kg * 60 / 1000];

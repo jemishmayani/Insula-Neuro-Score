@@ -295,7 +295,7 @@
       var el = box.querySelector('[data-rule="' + i + '"] .dose-res'); if (!el) return;
       if (!input.value.trim()) { el.textContent = "Enter a weight"; el.className = "dose-res"; return; }
       var r = global.DoseCalc.compute(c, input.value);
-      if (!r.ok) { el.textContent = r.error; el.className = "dose-res is-error"; return; }
+      if (!r.ok) { el.textContent = r.error; el.className = r.overKg ? "dose-res" : "dose-res is-error"; return; }   // a children's rule above its weight limit points to the adult dose
       el.className = "dose-res";
       el.innerHTML = r.lines.map(function (l) { return "<div><span>" + esc(l.label) + "</span><b>" + esc(l.value) + " " + esc(l.unit) + "</b></div>"; }).join("") +
         (r.capped ? '<div class="dose-cap">Maximum applied (' + esc(String(c.max)) + " " + esc(c.unit) + ")</div>" : "");

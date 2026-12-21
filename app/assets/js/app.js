@@ -750,9 +750,32 @@
     { id: "favourites", title: "Favourites", icon: "star", sub: "Favourite scores and guides", sections: ["s-favorites", "s-favguides"] },
     { id: "groups", title: "Score groups", icon: "list", sub: "Order and show or hide groups in Calculate and Guide", sections: ["s-groups"] },
     { id: "consent", title: "Consent forms", icon: "consent", sub: "Languages, hospitals with their headers, doctors", sections: ["s-consent-langs", "s-consent-names"] },
-    { id: "data", title: "History and data", icon: "clock", sub: "Recent items, reset settings", sections: ["s-history", "s-data"] },
+    { id: "data", title: "History and data", icon: "clock", sub: "Recent items, back up or move settings, reset", sections: ["s-history", "s-backup", "s-data"] },
     { id: "about", title: "About", icon: "info", sub: "Version, updates, what is inside, privacy", sections: ["s-about", "s-updates", "s-contents", "s-privacy", "s-more"] }
   ];
+  /* Settings backup: Android saves the file through the system "Save to" picker (Android.saveFile); a browser downloads it. */
+  function backupName() { var d = new Date(); return "insula-neuro-score-settings-" + d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2) + ".json"; }
+  function exportSettings() {
+    var text = Store.exportJSON(), name = backupName();
+    try { if (window.Android && window.Android.saveFile) { window.__insSaved = function (ok) { window.__insSaved = null; toast(ok ? "Settings saved to the file you chose" : "Settings were not saved"); }; window.Android.saveFile(name, text); return; } } catch (e) {}
+    var a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([text], { type: "application/json" })); a.download = name;
+    document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+    toast("Settings exported");
+  }
+  function importSettingsFile(file) {
+    if (!file) return;
+    if (file.size > 30000000) { toast("This file is too large to be a settings backup"); return; }
+    var rd = new FileReader();
+    rd.onload = function () {
+      if (!window.confirm("Replace all your current settings, saved names and letterheads with the ones in this file?")) return;
+      var r = Store.importJSON(String(rd.result || ""));
+      if (!r.ok) { toast(r.error); return; }
+      applyTheme(); settingsScreen(); toast("Settings imported");
+    };
+    rd.onerror = function () { toast("The file could not be read"); };
+    rd.readAsText(file);
+  }
+  document.addEventListener("change", function (ev) { if (ev.target && ev.target.id === "import-file") importSettingsFile(ev.target.files && ev.target.files[0]); });
   function settingsScreen() {
     var st = Store.get();
     var appearance = UI.Segmented({ label: "Appearance", act: "set-pref", key: "theme", value: st.theme, options: [{ value: "system", label: "System" }, { value: "light", label: "Light" }, { value: "dark", label: "Dark" }] }) +
@@ -795,6 +818,10 @@
         '<li class="reorder-row"><span class="text"><span class="label">Recently opened consents</span><span class="desc">' + st.recentConsent.length + " item" + (st.recentConsent.length === 1 ? "" : "s") + "</span></span>" +
           UI.SecondaryButton({ label: "Clear", act: "clear-recent", data: { key: "recentConsent" }, disabled: !st.recentConsent.length }) + "</li></ul>" +
         '<div style="margin-top:var(--space-3)">' + UI.SecondaryButton({ label: "Clear all history", icon: "clock", act: "clear-recent", data: { key: "all" }, block: true, disabled: !st.recentCalc.length && !st.recentGuide.length && !st.recentConsent.length }) + "</div>" }) +
+      UI.Section({ id: "s-backup", title: "Back up or move settings", body: '<p class="lede">Save your settings to a file, then import it on a new phone or after reinstalling. The file holds your preferences, saved hospitals and doctors with their letterheads, favourites and recent items. It holds no patient details. Android backups do not include this app, so keep the file somewhere safe.</p>' +
+        '<div class="btn-stack">' + UI.SecondaryButton({ label: "Export settings", icon: "down", act: "export-settings", block: true }) +
+        UI.SecondaryButton({ label: "Import settings", icon: "reset", act: "import-settings", block: true }) + "</div>" +
+        '<input type="file" id="import-file" accept="application/json,.json" hidden>' }) +
       UI.Section({ id: "s-data", title: "Data on this device", body: '<div class="btn-row">' +
         UI.SecondaryButton({ label: "Reset all settings", icon: "reset", act: "reset-all" }) + "</div>" +
         (Store.storageAvailable() ? "" : '<div style="margin-top:var(--space-3)">' + UI.WarningBanner({ title: "Settings cannot be saved", message: "Device storage is unavailable. Changes will last only until the app closes." }) + "</div>") }) +
@@ -1130,6 +1157,8 @@
         refocusAfterRender(settingsScreen, "#s-consent-names-h"); toast("Removed"); break;
       case "names-default": Store.update(function (x) { x[d.def] = d.name; return x; });
         refocusAfterRender(settingsScreen, '[data-act="names-default"][data-name="' + d.name.replace(/"/g, '\\"') + '"]'); announce(d.name + " is the default"); break;
+      case "export-settings": exportSettings(); break;
+      case "import-settings": { var fi = document.getElementById("import-file"); if (fi) { fi.value = ""; fi.click(); } break; }
       case "reset-all":
         if (window.confirm("Reset appearance, startup screen, favourites, priority items, groups and Home layout to defaults?")) { Store.reset(); applyTheme(); settingsScreen(); toast("Settings reset"); }
         break;

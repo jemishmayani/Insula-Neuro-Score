@@ -49,6 +49,17 @@ test("sugammadex 2, 4 and 16 mg/kg at 100 mg/mL", () => {
   assert.equal(D.compute(rule("sugammadex", 1), 70).low, 280);
   const im = D.compute(rule("sugammadex", 2), 70); assert.equal(im.low, 1120); assert.equal(im.volLow, 11.2);
 });
+test("children's rules without a maximum stop at 50 kg and point to the adult dose", () => {
+  const sux = D.compute(rule("suxamethonium", 1), 40); assert.equal(sux.low, 80);   // infants and small children 2 mg/kg
+  const older = D.compute(rule("suxamethonium", 2), 40); assert.equal(older.low, 40); // older children 1 mg/kg
+  for (const [id, i] of [["suxamethonium", 1], ["suxamethonium", 2], ["rocuronium", 1], ["ketamine", 1], ["fentanyl", 1], ["hypertonic-saline", 1]]) {
+    const r = D.compute(rule(id, i), 50);
+    assert.equal(r.ok, false, id + " " + i); assert.equal(r.overKg, true); assert.match(r.error, /From 50 kg use the adult dose/);
+    assert.equal(D.compute(rule(id, i), 49.9).ok, true, id + " just under 50 kg");
+  }
+  for (const d of drugs) for (const c of d.calc || [])   // every children's dose rule has a maximum or a weight limit
+    if (c.group === "paediatric" && c.kind !== "rate") assert.ok(c.max != null || c.maxKg != null, d.id + ": " + c.label);
+});
 test("mannitol 0.25–1 g/kg at 20%: 70 kg → 17.5–70 g, 87.5–350 mL", () => {
   const r = D.compute(rule("mannitol"), 70);
   assert.equal(r.low, 17.5); assert.equal(r.high, 70); assert.equal(r.volLow, 87.5); assert.equal(r.volHigh, 350);
@@ -83,6 +94,7 @@ test("bad weights are refused, not guessed", () => {
 test("every shipped rule computes a finite result across weights", () => {
   for (const d of drugs) for (const c of d.calc || []) for (const kg of [0.5, 3, 10, 25, 50, 70, 100, 150, 250]) {
     const r = D.compute(c, kg);
+    if (c.maxKg != null && kg >= c.maxKg) { assert.equal(r.ok, false, d.id); assert.equal(r.overKg, true); continue; }   // children's rule: adult dose from maxKg
     assert.equal(r.ok, true, d.id); assert.ok(isFinite(r.low) && isFinite(r.high) && r.low <= r.high, d.id + " " + c.label);
     if (c.max != null && c.kind !== "rate") assert.ok(r.high <= c.max + 1e-9, d.id + " exceeds cap");
     r.lines.forEach((l) => assert.ok(!/NaN|Infinity|undefined/.test(l.value), d.id));

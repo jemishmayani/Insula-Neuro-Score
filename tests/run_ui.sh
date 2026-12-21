@@ -4,7 +4,7 @@
 # Not included: perf.test.py (runs in its own CI job, tests.yml perf) and audit.py (long layout audit, run by hand).
 set -u
 cd "$(dirname "$0")/.."
-suites="shell calculator home library guide journey consent redesign drugs search exam"
+suites="shell calculator home library guide journey consent redesign drugs search exam backup"
 failed=""
 for s in $suites; do
   echo "::group::tests/$s.test.py"

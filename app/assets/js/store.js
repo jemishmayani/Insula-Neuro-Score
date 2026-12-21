@@ -138,6 +138,26 @@
       listeners.forEach(function (l) { l(state); });
       return false;
     },
+    /* Settings backup (v0.32): the whole settings record as a JSON file the user keeps, so a new phone or a
+       reinstall can get it back (Android backups are off). It holds preferences, saved hospital and doctor names,
+       letterheads, favourites and recents: never patient details, which the app does not store. */
+    exportJSON: function (now) {
+      return JSON.stringify({ app: "Insula Neuro Score", kind: "settings", version: VERSION, exported: new Date(now || Date.now()).toISOString(), settings: state });
+    },
+    /* Replaces the settings with a backup file's. Returns {ok:true} or {ok:false, error}. Every value is checked as on
+       start-up (sanitize), so a damaged or edited file cannot store anything the app would not. If the new settings
+       do not fit in device storage, the old ones stay. */
+    importJSON: function (text) {
+      var raw; try { raw = JSON.parse(text); } catch (e) { return { ok: false, error: "This file is not an Insula Neuro Score settings backup." }; }
+      if (!raw || raw.app !== "Insula Neuro Score" || raw.kind !== "settings" || !raw.settings || typeof raw.settings !== "object")
+        return { ok: false, error: "This file is not an Insula Neuro Score settings backup." };
+      if (typeof raw.version === "number" && raw.version > VERSION) return { ok: false, error: "This backup is from a newer version of the app. Update the app, then import it." };
+      var before = state, wasOk = storageOk;
+      state = sanitize(raw.settings); persist(state);
+      if (!storageOk && wasOk) { state = before; persist(state); return { ok: false, error: "Not enough space on this device for these settings. Remove a letterhead and try again." }; }
+      listeners.forEach(function (l) { l(state); });
+      return { ok: true };
+    },
     subscribe: function (fn) { listeners.push(fn); },
     reset: function () { state = defaults(); persist(state); listeners.forEach(function (l) { l(state); }); },
     storageAvailable: function () { return storageOk; },

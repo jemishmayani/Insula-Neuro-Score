@@ -50,6 +50,8 @@ def validate(drugs, topics, sources, score_ids, consent_ids, full_ids, alert_typ
                 if c["kind"] in ("dose", "hourly") and not (c.get("conc") or 0) > 0: P.append(f"{i}: dose rule needs a concentration")
                 if c.get("max") is not None and c["max"] <= 0: P.append(f"{i}: calc max must be positive")
             if c.get("split") and abs(sum(s["frac"] for s in c["split"]) - 1) > 1e-9: P.append(f"{i}: split fractions must add up to 1")
+            if c.get("maxKg") is not None and not (isinstance(c["maxKg"], (int, float)) and 0 < c["maxKg"] <= 150): P.append(f"{i}: calc maxKg must be a weight in kg")
+            if c.get("group") == "paediatric" and c.get("kind") != "rate" and c.get("max") is None and c.get("maxKg") is None: P.append(f"{i}: a children's rule needs a maximum dose or a maxKg weight limit: {c.get('label')}")
         if not isinstance(d.get("topics"), list): P.append(f"{i}: topics must be a list (empty when the drug has no protocol page)")
         for t in d.get("topics", []):
             if t not in tids: P.append(f"{i}: unknown topic '{t}'")

@@ -85,6 +85,7 @@ tests/calculator.test.py  calculator UI tests (Playwright)
 tests/home.test.py        personalization + performance tests (Playwright)
 tests/shell.test.py       shell regression tests (Playwright); tests/run_ui.sh runs every screen suite
 tests/perf.test.py        speed test with budgets (Playwright, 4x CPU throttle); writes docs/PERFORMANCE.md
+tests/device/smoke.sh     runs the APK on an Android emulator or phone (adb); CI runs it on API 26 and 36 for every push
 content_src/              score content source (library.py … library8.py; itemtypes.py types + quick groups; related.py; withheld.py never built)
 content_src/consent/      consent guide source (build_consent.py)
 content_src/drugs/        drugs source (build_drugs.py; calc_extra.py weight-based helpers; detail/ full pages)
@@ -129,8 +130,9 @@ cd app && KEYSTORE=/path/to/release.keystore KS_PASS=... ./build.sh
 1. Bump `versionCode` and `versionName` in `app/AndroidManifest.xml`.
 2. Add `docs/releases/vX.Y.Z.md`, a CHANGELOG entry, and set `APP_VERSION` in `app/assets/js/app.js` and the README's Status and release-notes lines to the new version (`tools/consistency_check.py` fails until they match).
 3. Push to `main`.
+4. When the release is up, do the five-minute phone check in [docs/RELEASE-CHECKLIST.md](docs/RELEASE-CHECKLIST.md).
 
-When no release exists yet for that version, the workflow creates the tag and the release with the APK attached. Pushes that don't change the version are skipped. Pushing a `v*` tag, or Actions → release → Run workflow, also works. Signing uses three repository secrets: `ANDROID_KEYSTORE_B64` (base64 of the keystore), `ANDROID_KS_PASS` and `ANDROID_KEY_ALIAS`.
+When no release exists yet for that version, the workflow runs every test, builds and signs the APK, runs it on an Android 15 emulator (tests/device/smoke.sh: start, rotate, dark mode, Back, restart, no crash), then creates the tag and the release with the APK attached. Pushes that don't change the version are skipped. Pushing a `v*` tag, or Actions → release → Run workflow, also works. Signing uses three repository secrets: `ANDROID_KEYSTORE_B64` (base64 of the keystore), `ANDROID_KS_PASS` and `ANDROID_KEY_ALIAS`.
 
 Without `KEYSTORE`, `build.sh` generates `keystore/local.keystore`. **Never commit keystores.** Updates must be signed with the same key.
 

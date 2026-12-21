@@ -89,6 +89,26 @@ jobs:
           rm -f "$RUNNER_TEMP/release.keystore"
           apksigner verify --print-certs "InsulaNeuroScore-$TAG.apk" | grep -i "SHA-256"
 
+      - name: Allow the emulator to use hardware acceleration
+        if: steps.ver.outputs.skip != 'true'
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Device test of the signed APK on Android 15 (API 35) before publishing
+        if: steps.ver.outputs.skip != 'true'
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          target: google_apis
+          arch: x86_64
+          disable-animations: true
+          script: bash tests/device/smoke.sh InsulaNeuroScore-${{ env.TAG }}.apk device-shots
+      - name: Keep the device screenshots
+        if: always() && steps.ver.outputs.skip != 'true'
+        uses: actions/upload-artifact@v4
+        with: { name: device-release, path: device-shots, if-no-files-found: ignore, retention-days: 30 }
+
       - name: Publish the GitHub release
         if: steps.ver.outputs.skip != 'true'
         env:

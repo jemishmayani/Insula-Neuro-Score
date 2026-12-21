@@ -119,6 +119,9 @@ async def main():
             await pg.goto(U + "#/drugs/d/rocuronium"); await pg.wait_for_selector("#dose-kg", state="attached"); await pg.click(OPEN("calc")); await pg.fill("#dose-kg", "70"); await pg.wait_for_timeout(100)
             rc = await pg.locator('.dose-rule[data-rule="0"] .dose-res').inner_text()
             check("helper: rocuronium 70 kg → 42–84 mg, 4.2–8.4 mL at 10 mg/mL", all(x in rc for x in ["42–84 mg", "4.2–8.4 mL"]), rc)
+            await pg.goto(U + "#/drugs/d/suxamethonium"); await pg.wait_for_selector("#dose-kg", state="attached"); await pg.click(OPEN("calc")); await pg.fill("#dose-kg", "60"); await pg.wait_for_timeout(100)
+            sx = await pg.locator('.dose-rule[data-rule="1"] .dose-res').inner_text()
+            check("helper: a children's rule at 60 kg points to the adult dose instead of giving 120 mg", "From 50 kg use the adult dose" in sx and "120" not in sx, sx)
             # ---- kidney dosing, sources, uses ----
             await pg.goto(U + "#/drugs/d/levetiracetam"); await pg.wait_for_selector(".drug-summary")
             await pg.click(OPEN("organ")); await pg.wait_for_timeout(50)
