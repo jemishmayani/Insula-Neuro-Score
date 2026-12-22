@@ -3,7 +3,7 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
-## [Unreleased]
+## [0.32.0] - 2026-12-22
 ### Added
 - **Back up or move settings:** Settings, History and data has Export settings and Import settings. The file holds your preferences, saved hospitals and doctors with their letterheads, favourites and recent items, never patient details, so a new phone or a reinstall can get them back (Android backups do not include the app). On Android the file is saved where you choose with the system Save to picker. An import asks first, checks every value, refuses files that are not a backup or come from a newer app, and keeps your settings if the new ones do not fit.
 - **The app is tested on Android emulators:** every push runs the APK on Android 8.0 (API 26) and Android 16 (API 36), and every release runs the signed APK on Android 15 before it is published: start, landscape, dark mode, Back from Home, restart and no crash, with screenshots kept on the run. A five-minute real-phone checklist is in docs/RELEASE-CHECKLIST.md.
