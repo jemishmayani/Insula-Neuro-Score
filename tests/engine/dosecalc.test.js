@@ -95,6 +95,10 @@ test("argatroban 2 micrograms/kg/min at 1 mg/mL: 70 kg gives 8.4 mL/h (label tab
   assert.equal(D.round(D.compute(rule("argatroban"), 70).volLow), 8.4);
   assert.equal(D.round(D.compute(rule("argatroban", 1), 70).volLow), 2.1);
 });
+test("diltiazem boluses at 5 mg/mL: 80 kg gives 20 mg (the label's average dose), then 28 mg; methylene blue 1 mg/kg", () => {
+  const a = D.compute(rule("diltiazem"), 80), b = D.compute(rule("diltiazem", 1), 80), m = D.compute(rule("methylene-blue"), 60);
+  assert.equal(a.low, 20); assert.equal(a.volLow, 4); assert.equal(D.round(b.low), 28); assert.equal(m.low, 60); assert.equal(m.volLow, 12);
+});
 test("alfentanil 20-50 micrograms/kg at 500 micrograms/mL: 70 kg gives 1400-3500 micrograms, 2.8-7 mL", () => {
   const r = D.compute(rule("alfentanil"), 70);
   assert.equal(r.low, 1400); assert.equal(r.high, 3500); assert.equal(D.round(r.volLow), 2.8); assert.equal(D.round(r.volHigh), 7);

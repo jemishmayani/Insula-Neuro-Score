@@ -1,0 +1,97 @@
+{
+ "summary": "Long-acting tablets treat hypertension and angina. Short-acting capsules drop blood pressure too fast for routine use; their remaining neurological role is autonomic dysreflexia after spinal cord injury.",
+ "adult": [
+  {
+   "for": "Hypertension or angina",
+   "routes": [
+    {
+     "route": "Oral, extended release",
+     "lines": [
+      "30 to 60 mg once daily; increase over 7 to 14 days",
+      "Usual maximum 90 mg/day for hypertension"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Autonomic dysreflexia (off-label)",
+   "routes": [
+    {
+     "route": "Oral, immediate release",
+     "lines": [
+      "10 mg, bitten and swallowed, when removing the trigger is not enough; may repeat after 20 to 30 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Raynaud's phenomenon (off-label)",
+   "routes": [
+    {
+     "route": "Oral, extended release",
+     "lines": [
+      "30 to 60 mg once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children by the label; specialist use only.",
+ "renal": [
+  "No set change"
+ ],
+ "hepatic": [
+  "Start low: levels rise in cirrhosis"
+ ],
+ "pregnancy": [
+  "Extended release is a usual choice for hypertension in pregnancy",
+  "Also used to delay preterm labour"
+ ],
+ "lactation": [
+  "Compatible with breastfeeding"
+ ],
+ "moa": "Blocks L-type calcium channels in artery walls, widening arteries with little effect on heart conduction.",
+ "adverse": {
+  "common": [
+   "Headache, flushing",
+   "Ankle swelling",
+   "Dizziness"
+  ],
+  "serious": [
+   "Severe hypotension, stroke or myocardial infarction with short-acting capsules",
+   "Worsening angina",
+   "Gum overgrowth with long use"
+  ]
+ },
+ "interactions": [
+  "Phenytoin, carbamazepine, phenobarbital and rifampicin: marked loss of effect; avoid",
+  "Azoles, macrolides and grapefruit raise the level",
+  "IV magnesium: deeper hypotension",
+  "Sildenafil within 24 hours: severe hypotension, so ask before treating dysreflexia"
+ ],
+ "contra": [
+  "Hypersensitivity",
+  "Cardiogenic shock",
+  "Short-acting capsules for hypertensive emergencies or stroke"
+ ],
+ "cautions": [
+  "Severe aortic stenosis",
+  "Bowel narrowing with the extended-release tablet"
+ ],
+ "admin": [
+  "Swallow extended-release tablets whole; never crush them for a feeding tube"
+ ],
+ "monitor": [
+  "Blood pressure and pulse",
+  "Every 2 to 5 minutes during dysreflexia"
+ ],
+ "refs": [
+  "r6_nifedipine",
+  "p3_krassioukov2021"
+ ],
+ "check": [
+  "The dysreflexia dose follows spinal injury practice, not the label"
+ ],
+ "paeds": [],
+ "boxed": []
+}

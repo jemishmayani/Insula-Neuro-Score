@@ -1,0 +1,100 @@
+{
+ "summary": "The antipsychotic with the best evidence for psychosis in Parkinson's disease because it hardly worsens movement. It is also the drug for treatment-resistant schizophrenia. Regular white-cell checks are essential.",
+ "adult": [
+  {
+   "for": "Psychosis in Parkinson's disease, after other treatment has failed (UK label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start no higher than 12.5 mg at night",
+      "Increase by 12.5 mg, at most twice a week, up to 50 mg",
+      "Usual dose 25 to 37.5 mg; up to 100 mg/day only in exceptional cases"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Treatment-resistant schizophrenia",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "12.5 mg once or twice on day 1",
+      "Increase by 25 to 50 mg/day to 300 to 450 mg/day by 2 weeks",
+      "Maximum 900 mg/day, in divided doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children; UK label from age 16 for schizophrenia.",
+ "renal": [
+  "Lower doses; UK label: avoid in severe disease"
+ ],
+ "hepatic": [
+  "Lower doses with liver tests; avoid in active liver disease or liver failure"
+ ],
+ "pregnancy": [
+  "Use only if clearly needed; newborns may have withdrawal or movement signs"
+ ],
+ "lactation": [
+  "Do not breastfeed"
+ ],
+ "moa": "Blocks many receptors, with weak D2 and strong serotonin 5-HT2A blockade. The loose D2 binding explains why parkinsonism is rare.",
+ "adverse": {
+  "common": [
+   "Sleepiness, drooling",
+   "Dizziness, fast pulse",
+   "Constipation, weight gain"
+  ],
+  "serious": [
+   "Severe neutropenia and infection",
+   "Seizures, dose-related",
+   "Myocarditis and cardiomyopathy, mostly in the first weeks",
+   "Severe constipation with bowel obstruction",
+   "Collapse from low blood pressure",
+   "Diabetes"
+  ]
+ },
+ "interactions": [
+  "Carbamazepine: avoid (marrow suppression, lower level)",
+  "Ciprofloxacin and fluvoxamine: large rise in level",
+  "Stopping smoking raises the level by up to half",
+  "Benzodiazepines: collapse or respiratory arrest reported",
+  "Other marrow-suppressing drugs: avoid"
+ ],
+ "contra": [
+  "Low white-cell count or previous clozapine-induced neutropenia",
+  "Uncontrolled epilepsy (UK label)",
+  "Paralytic ileus",
+  "Severe heart, kidney or liver disease (UK label)"
+ ],
+ "cautions": [
+  "Dementia",
+  "Prostate enlargement or narrow-angle glaucoma",
+  "Infection or fever: check the neutrophil count the same day"
+ ],
+ "boxed": [
+  "Severe neutropenia, which can be fatal",
+  "Orthostatic hypotension, bradycardia and syncope",
+  "Seizures",
+  "Myocarditis and cardiomyopathy",
+  "Increased deaths in older people with dementia-related psychosis"
+ ],
+ "admin": [
+  "Register with the national or company blood-monitoring scheme where one exists",
+  "If more than 2 days are missed, restart at 12.5 mg"
+ ],
+ "monitor": [
+  "Neutrophils before starting, weekly at first, then as the scheme sets",
+  "Troponin, CRP and ECG in the first month",
+  "Bowel habit, glucose, lipids, weight",
+  "Lying and standing blood pressure"
+ ],
+ "refs": [
+  "r6_clozapine_uk",
+  "r6_clozapine_us"
+ ],
+ "paeds": []
+}

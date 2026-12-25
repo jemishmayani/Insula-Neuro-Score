@@ -1,0 +1,112 @@
+{
+ "summary": "Old antihistamine that also blocks serotonin. It is the usual oral antidote for moderate serotonin syndrome, and an option for preventing migraine in children.",
+ "adult": [
+  {
+   "for": "Serotonin syndrome (off-label)",
+   "routes": [
+    {
+     "route": "Oral or feeding tube",
+     "lines": [
+      "12 mg once, then 2 mg every 2 hours until better",
+      "Then 8 mg every 6 hours",
+      "Up to 32 mg in 24 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Allergy, urticaria",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "4 mg three times daily; usual 12 to 16 mg/day",
+      "Maximum 0.5 mg/kg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Allergy",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "2 to 6 years: 2 mg two or three times daily; maximum 12 mg/day",
+      "7 to 14 years: 4 mg two or three times daily; maximum 16 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Migraine prevention (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Low dose at night under a specialist"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "Use with care: clearance falls"
+ ],
+ "hepatic": [
+  "Lower doses"
+ ],
+ "pregnancy": [
+  "Limited data; use only if needed"
+ ],
+ "lactation": [
+  "Avoid: sedates the infant and may lower milk supply"
+ ],
+ "moa": "Blocks serotonin 5-HT1A and 5-HT2A receptors and histamine H1 receptors, with mild anticholinergic action.",
+ "adverse": {
+  "common": [
+   "Sleepiness",
+   "Dry mouth",
+   "Increased appetite and weight gain"
+  ],
+  "serious": [
+   "Delirium, urinary retention",
+   "Paradoxical excitement in children",
+   "Seizures in overdose"
+  ]
+ },
+ "interactions": [
+  "MAO inhibitors: contraindicated by the label (stronger anticholinergic effects)",
+  "Alcohol and sedatives: additive",
+  "Makes SSRIs less effective"
+ ],
+ "contra": [
+  "Newborns and premature infants, and breastfeeding",
+  "Narrow-angle glaucoma",
+  "Urinary retention or bowel obstruction",
+  "Use with an MAO inhibitor (label)"
+ ],
+ "cautions": [
+  "Older people: falls and confusion",
+  "Its anticholinergic action can hide or worsen fever from anticholinergic poisoning, which looks similar"
+ ],
+ "admin": [
+  "Crush tablets for a feeding tube",
+  "Stop the serotonergic drug first and give benzodiazepines: this is an add-on"
+ ],
+ "monitor": [
+  "Temperature, clonus, tone and heart rate",
+  "Sedation and urine output"
+ ],
+ "refs": [
+  "r6_cypro",
+  "p3_boyer2005"
+ ],
+ "check": [
+  "The serotonin syndrome dose is from a review article, not the label; no trial supports it"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

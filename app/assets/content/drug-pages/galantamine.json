@@ -1,0 +1,82 @@
+{
+ "summary": "Treats symptoms of mild to moderate Alzheimer's disease, like donepezil and rivastigmine. It does not slow the disease, and it is not for mild cognitive impairment.",
+ "adult": [
+  {
+   "for": "Mild to moderate Alzheimer's disease",
+   "routes": [
+    {
+     "route": "Oral, immediate release",
+     "lines": [
+      "4 mg twice daily for at least 4 weeks",
+      "Then 8 mg twice daily; after 4 more weeks, 12 mg twice daily if tolerated"
+     ]
+    },
+    {
+     "route": "Oral, extended release",
+     "lines": [
+      "8 mg each morning for at least 4 weeks",
+      "Then 16 mg; after 4 more weeks, 24 mg if tolerated"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not for use in children.",
+ "renal": [
+  "CrCl 9 to 59 mL/min: maximum 16 mg/day",
+  "CrCl under 9 mL/min: do not use"
+ ],
+ "hepatic": [
+  "Moderate impairment: maximum 16 mg/day",
+  "Severe impairment: do not use"
+ ],
+ "pregnancy": [
+  "Animal data suggest possible harm"
+ ],
+ "lactation": [
+  "No data; not recommended"
+ ],
+ "moa": "Reversibly blocks acetylcholinesterase and boosts nicotinic receptors, strengthening cholinergic signalling.",
+ "adverse": {
+  "common": [
+   "Nausea, vomiting",
+   "Loss of appetite and weight",
+   "Dizziness"
+  ],
+  "serious": [
+   "Bradycardia, heart block, syncope",
+   "Gastrointestinal bleeding",
+   "Seizures",
+   "Severe skin reactions",
+   "More deaths in mild cognitive impairment trials"
+  ]
+ },
+ "interactions": [
+  "Beta blockers, digoxin and diltiazem: bradycardia",
+  "Suxamethonium: longer paralysis; tell the anaesthetist",
+  "Anticholinergics: oppose each other",
+  "Paroxetine, fluoxetine and ketoconazole raise the level"
+ ],
+ "contra": [
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Sick sinus syndrome or conduction disease",
+  "Asthma or COPD",
+  "Peptic ulcer, urinary obstruction, epilepsy"
+ ],
+ "admin": [
+  "Take with food and enough fluid",
+  "If stopped for more than 3 days, restart at the lowest dose"
+ ],
+ "monitor": [
+  "Pulse, fainting and falls",
+  "Weight",
+  "Benefit after 3 to 6 months; stop if there is none"
+ ],
+ "refs": [
+  "r6_galantamine"
+ ],
+ "paeds": [],
+ "boxed": []
+}

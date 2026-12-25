@@ -3,6 +3,23 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.34.0] - 2026-12-25
+### Added
+- **20 more drugs (292 in all)**, the ones the app's own pages mentioned most often without a page:
+  - **Heart rate and blood pressure:** digoxin, diltiazem and nifedipine.
+  - **Mood and psychosis (new family):** lithium, clozapine and fluoxetine.
+  - **Infection:** ciprofloxacin, levofloxacin, cefotaxime, clindamycin, foscarnet and valaciclovir.
+  - **Antidotes and rescue:** cyproheptadine, methylene blue and leucovorin.
+  - **Opioids:** methadone and pethidine.
+  - **Antiemetic, antiplatelet and dementia:** palonosetron, dipyridamole and galantamine.
+  - The main adult dose of each was checked against its US label or UK product summary on 25 December 2026. Dose points not re-read that day are listed under Points to verify.
+- **Links from existing pages:** wherever interaction, protocol or dosing text already named one of these drugs, the name now opens its page.
+- **Weight-based helpers** for diltiazem boluses and methylene blue.
+- **New protocol points:** cefotaxime as an alternative in meningitis, leucovorin rescue after high-dose methotrexate, and easily missed triggers of serotonin syndrome.
+
+### Review status
+- All drug content, including these 20 pages, is **pending pharmacist and clinician review**.
+
 ## [0.33.0] - 2026-12-25
 ### Added
 - **20 more drugs (272 in all)**, chosen from medicines the app's own protocols and exam notes name without a page, or that daily practice uses:

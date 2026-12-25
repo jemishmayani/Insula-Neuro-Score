@@ -1,0 +1,104 @@
+{
+ "summary": "Long-acting opioid for opioid dependence and severe pain, sometimes chosen for nerve pain. It builds up over days, so late breathing depression is the main danger.",
+ "adult": [
+  {
+   "for": "Severe pain, not on opioids",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "2.5 mg every 8 to 12 hours",
+      "Increase no more often than every 3 to 5 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Opioid dependence, starting",
+   "routes": [
+    {
+     "route": "Oral, supervised",
+     "lines": [
+      "Single first dose 20 to 30 mg, not above 30 mg",
+      "Not more than 40 mg in total on day 1",
+      "Stable maintenance is often 80 to 120 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Changing from another opioid",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Use specialist conversion: the ratio changes with the previous dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children; specialist use only.",
+ "renal": [
+  "Start lower with longer intervals"
+ ],
+ "hepatic": [
+  "Start lower and raise slowly; avoid in severe disease"
+ ],
+ "pregnancy": [
+  "Used for opioid dependence in pregnancy; the newborn needs monitoring for withdrawal"
+ ],
+ "lactation": [
+  "Usually compatible at stable doses; watch the infant for sleepiness"
+ ],
+ "moa": "Mu-opioid agonist that also blocks NMDA receptors and slows serotonin and noradrenaline reuptake.",
+ "adverse": {
+  "common": [
+   "Constipation, sweating",
+   "Sleepiness, nausea"
+  ],
+  "serious": [
+   "Late respiratory depression, peaking after the pain relief",
+   "QT prolongation and torsades de pointes",
+   "Low blood glucose with fast dose rises",
+   "Serotonin syndrome, dependence"
+  ]
+ },
+ "interactions": [
+  "Carbamazepine, phenytoin, phenobarbital and rifampicin: withdrawal within days",
+  "Azoles, macrolides and fluvoxamine raise the level; it rises when an inducer is stopped",
+  "Benzodiazepines, gabapentinoids and other sedatives: respiratory depression",
+  "QT-prolonging drugs such as haloperidol and ondansetron"
+ ],
+ "contra": [
+  "Significant respiratory depression",
+  "Severe asthma without monitoring",
+  "Bowel obstruction or ileus"
+ ],
+ "cautions": [
+  "QTc above 450 ms: weigh the risk; above 500 ms: reduce or change",
+  "Raised ICP or head injury",
+  "Sleep apnoea"
+ ],
+ "boxed": [
+  "Life-threatening respiratory depression",
+  "QT prolongation",
+  "Addiction, abuse and misuse",
+  "Deaths with benzodiazepines or other sedatives",
+  "Newborn withdrawal syndrome",
+  "Accidental ingestion by children"
+ ],
+ "admin": [
+  "Not for as-needed pain relief",
+  "Check liquid strengths: 1 mg/mL and 10 mg/mL both exist",
+  "Consider take-home naloxone; naloxone may need an infusion because methadone outlasts it"
+ ],
+ "monitor": [
+  "ECG before starting, after 30 days and yearly",
+  "Breathing and sedation, especially in the first 3 to 5 days"
+ ],
+ "refs": [
+  "r6_methadone"
+ ],
+ "paeds": []
+}

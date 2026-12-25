@@ -44,4 +44,11 @@ CALC = {
         R("HIT, normal liver function: 2 micrograms/kg/min", "rate", "adult", perKgMin=[2, 2], conc=1, concLabel="1 mg/mL"),
         R("HIT, moderate or severe liver impairment: 0.5 micrograms/kg/min", "rate", "adult", perKgMin=[0.5, 0.5], conc=1, concLabel="1 mg/mL"),
     ],
+    "diltiazem": [
+        R("First bolus: 0.25 mg/kg over 2 minutes (actual body weight)", "dose", "adult", perKg=0.25, unit="mg", conc=5, concLabel="5 mg/mL"),
+        R("Second bolus after 15 minutes if needed: 0.35 mg/kg over 2 minutes", "dose", "adult", perKg=0.35, unit="mg", conc=5, concLabel="5 mg/mL"),
+    ],
+    "methylene-blue": [
+        R("Methaemoglobinaemia: 1 mg/kg IV over 5 to 30 minutes", "dose", "both", perKg=1, unit="mg", conc=5, concLabel="5 mg/mL (0.5%; 1% ampoules are 10 mg/mL)"),
+    ],
 }

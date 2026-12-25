@@ -1,0 +1,113 @@
+{
+ "summary": "Slows the ventricular rate in atrial fibrillation and modestly strengthens the heartbeat. The gap between a helpful and a toxic level is small, and many drugs used in neurology change it.",
+ "adult": [
+  {
+   "for": "Atrial fibrillation, rapid control",
+   "routes": [
+    {
+     "route": "IV loading",
+     "lines": [
+      "Total 8 to 12 micrograms/kg (lean weight): half first, then a quarter after 6 to 8 hours, twice",
+      "Give each part slowly; avoid a fast bolus"
+     ]
+    },
+    {
+     "route": "Oral loading",
+     "lines": [
+      "Total 10 to 15 micrograms/kg in the same three parts"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Atrial fibrillation or heart failure, maintenance",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "3.4 to 5.1 micrograms/kg once daily with normal kidneys; usually 62.5 to 250 micrograms/day",
+      "Older people: not above 125 micrograms/day"
+     ]
+    },
+    {
+     "route": "IV",
+     "lines": [
+      "2.4 to 3.6 micrograms/kg once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Heart failure or arrhythmia",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "Over 10 years: per kg as for adults",
+      "Younger children: specialist dosing by age"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "Reduce the maintenance dose and give it less often, guided by CrCl and levels",
+  "Not removed by dialysis"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Used in pregnancy when needed; levels fall, so monitor"
+ ],
+ "lactation": [
+  "Compatible with breastfeeding"
+ ],
+ "moa": "Blocks the sodium-potassium pump in heart muscle, raising calcium inside the cell, and increases vagal tone, which slows the AV node.",
+ "adverse": {
+  "common": [
+   "Loss of appetite, nausea",
+   "Dizziness, fatigue"
+  ],
+  "serious": [
+   "Any arrhythmia, typically atrial tachycardia with block or ventricular ectopics",
+   "Heart block",
+   "Confusion, yellow-green or blurred vision (toxicity)",
+   "Hyperkalaemia in acute overdose"
+  ]
+ },
+ "interactions": [
+  "Amiodarone, verapamil, quinidine, macrolides and ciclosporin raise the level: cut the dose, often by half",
+  "Phenytoin and rifampicin can lower the level",
+  "Diuretics, steroids, amphotericin and mannitol: low potassium or magnesium brings on toxicity",
+  "IV calcium and suxamethonium: arrhythmia reports, so take care"
+ ],
+ "contra": [
+  "Ventricular fibrillation",
+  "Hypersensitivity to digoxin"
+ ],
+ "cautions": [
+  "Accessory pathway with atrial fibrillation (Wolff-Parkinson-White)",
+  "AV block without a pacemaker",
+  "Low potassium or magnesium"
+ ],
+ "admin": [
+  "Write doses in micrograms",
+  "Antidote: digoxin-specific antibody fragments"
+ ],
+ "monitor": [
+  "Level at least 6 hours after a dose: 0.5 to 0.9 ng/mL in heart failure",
+  "Potassium, magnesium, creatinine",
+  "Pulse and ECG"
+ ],
+ "refs": [
+  "r6_digoxin"
+ ],
+ "check": [
+  "The usual daily range of 62.5 to 250 micrograms and the target level are common practice; check your local protocol"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

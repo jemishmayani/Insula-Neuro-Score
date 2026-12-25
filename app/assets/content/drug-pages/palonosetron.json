@@ -1,0 +1,88 @@
+{
+ "summary": "Long-acting relative of ondansetron. One IV dose before induction helps prevent nausea and vomiting for about a day, with little effect on the QT interval.",
+ "adult": [
+  {
+   "for": "Prevention of postoperative nausea and vomiting",
+   "routes": [
+    {
+     "route": "IV over 10 seconds",
+     "lines": [
+      "0.075 mg just before induction"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Prevention of chemotherapy-induced nausea and vomiting",
+   "routes": [
+    {
+     "route": "IV over 30 seconds",
+     "lines": [
+      "0.25 mg about 30 minutes before chemotherapy"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Chemotherapy-induced nausea and vomiting, 1 month to under 17 years",
+   "routes": [
+    {
+     "route": "IV over 15 minutes",
+     "lines": [
+      "20 micrograms/kg, maximum 1.5 mg, about 30 minutes before chemotherapy"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established for postoperative use in children in the US.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Too little data; use only if needed"
+ ],
+ "lactation": [
+  "No data; weigh benefit against risk"
+ ],
+ "moa": "Blocks 5-HT3 receptors on vagal nerves and in the brain's vomiting centre, binding more tightly and for longer than ondansetron.",
+ "adverse": {
+  "common": [
+   "Headache",
+   "Constipation"
+  ],
+  "serious": [
+   "Hypersensitivity",
+   "Serotonin syndrome with other serotonergic drugs"
+  ]
+ },
+ "interactions": [
+  "Apomorphine: avoid with any 5-HT3 antagonist (severe hypotension)",
+  "SSRIs, SNRIs, fentanyl, tramadol: serotonin syndrome, rare"
+ ],
+ "contra": [
+  "Hypersensitivity to palonosetron"
+ ],
+ "cautions": [
+  "Can hide bowel obstruction after surgery",
+  "Do not repeat, or add another 5-HT3 antagonist, on the same day"
+ ],
+ "admin": [
+  "Doses differ more than threefold between surgery and chemotherapy: check the indication",
+  "Flush the line before and after"
+ ],
+ "monitor": [
+  "Nausea and need for rescue",
+  "Bowel function"
+ ],
+ "refs": [
+  "r6_palo",
+  "p3_gan2020"
+ ],
+ "boxed": []
+}

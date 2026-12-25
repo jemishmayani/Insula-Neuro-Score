@@ -1,0 +1,114 @@
+{
+ "summary": "Mood stabiliser for bipolar disorder, also used to prevent cluster headache. Toxicity is mainly neurological and occurs close to treatment levels, so blood tests guide every dose.",
+ "adult": [
+  {
+   "for": "Bipolar disorder, acute mania",
+   "routes": [
+    {
+     "route": "Oral, immediate release",
+     "lines": [
+      "Start 300 mg three times daily",
+      "Aim for a 12-hour level of 0.8 to 1.2 mmol/L (US label)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Bipolar disorder, maintenance",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Adjust to 0.8 to 1.0 mmol/L (US label); lower targets are common elsewhere"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Cluster headache prevention (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Adjust by blood level under a specialist, when verapamil is unsuitable or fails"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Bipolar I disorder, from age 7 (US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "20 to 30 kg: start 300 mg twice daily",
+      "Over 30 kg: start 300 mg three times daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "CrCl 30 to 89 mL/min: start lower and raise slowly",
+  "CrCl under 30 mL/min: avoid"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Small rise in heart malformations with first-trimester use; plan with a specialist",
+  "Levels fall in pregnancy and rise after delivery"
+ ],
+ "lactation": [
+  "Usually avoided; the infant needs monitoring if used"
+ ],
+ "moa": "Acts on second-messenger systems, including inositol phosphate and GSK-3 signalling. How this steadies mood is not fully known.",
+ "adverse": {
+  "common": [
+   "Fine tremor",
+   "Thirst, passing more urine",
+   "Nausea, weight gain"
+  ],
+  "serious": [
+   "Toxicity: coarse tremor, ataxia, slurred speech, confusion, seizures",
+   "Lasting cerebellar damage after severe toxicity",
+   "Nephrogenic diabetes insipidus with hypernatraemia",
+   "Kidney impairment, hypothyroidism, hypercalcaemia",
+   "Bradycardia"
+  ]
+ },
+ "interactions": [
+  "NSAIDs, ACE inhibitors, ARBs and thiazides raise the level",
+  "Mannitol, acetazolamide and high sodium intake lower it",
+  "Antipsychotics, carbamazepine and phenytoin: neurotoxicity even at normal levels",
+  "Serotonergic drugs: serotonin syndrome",
+  "Neuromuscular blockers: longer paralysis"
+ ],
+ "contra": [
+  "Hypersensitivity",
+  "Severe kidney impairment, dehydration or sodium depletion",
+  "Brugada syndrome"
+ ],
+ "cautions": [
+  "Vomiting, diarrhoea, fever or fasting for surgery: the level can climb quickly"
+ ],
+ "boxed": [
+  "Toxicity is closely tied to blood level and can occur near treatment levels: levels must be readily available"
+ ],
+ "admin": [
+  "Keep salt and fluid intake steady",
+  "Before major surgery: many units stop it 24 to 72 hours before; check with psychiatry"
+ ],
+ "monitor": [
+  "12-hour level after 3 days (US label), then regularly until stable; 1.5 mmol/L or more is toxic",
+  "Creatinine, sodium, calcium and thyroid function every 6 months",
+  "Tremor, gait and speech"
+ ],
+ "refs": [
+  "r6_lithium",
+  "p4_ean_cluster"
+ ],
+ "paeds_note": ""
+}

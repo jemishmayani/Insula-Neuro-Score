@@ -1,0 +1,133 @@
+{
+ "summary": "Short-acting opioid that is no longer a first choice for pain because its metabolite causes seizures. Small doses still treat shivering, including during temperature control.",
+ "adult": [
+  {
+   "for": "Acute pain",
+   "routes": [
+    {
+     "route": "SC or IM",
+     "lines": [
+      "25 to 100 mg, not more often than every 4 hours"
+     ]
+    },
+    {
+     "route": "Slow IV",
+     "lines": [
+      "25 to 50 mg, not more often than every 4 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Labour pain",
+   "routes": [
+    {
+     "route": "SC or IM",
+     "lines": [
+      "50 to 100 mg, repeated after 1 to 3 hours; maximum 400 mg in 24 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Older or frail people",
+   "routes": [
+    {
+     "route": "Any route",
+     "lines": [
+      "First dose no more than 25 mg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Shivering (off-label)",
+   "routes": [
+    {
+     "route": "Slow IV",
+     "lines": [
+      "12.5 to 25 mg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Acute pain",
+   "routes": [
+    {
+     "route": "IM",
+     "lines": [
+      "0.5 to 2 mg/kg per dose (UK label)"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "Avoid: norpethidine builds up and causes seizures"
+ ],
+ "hepatic": [
+  "Lower doses and longer intervals"
+ ],
+ "pregnancy": [
+  "Used in labour; the newborn may breathe slowly"
+ ],
+ "lactation": [
+  "Avoid repeated doses: sedates the infant"
+ ],
+ "moa": "Mu- and kappa-opioid agonist with anticholinergic action and weak serotonin reuptake block. Its kappa and alpha-2 effects may explain why it stops shivering.",
+ "adverse": {
+  "common": [
+   "Nausea, sleepiness",
+   "Dry mouth, fast pulse",
+   "Dizziness"
+  ],
+  "serious": [
+   "Norpethidine toxicity: tremor, myoclonus, agitation, seizures",
+   "Respiratory depression",
+   "Serotonin syndrome",
+   "Hypotension"
+  ]
+ },
+ "interactions": [
+  "MAO inhibitors, including selegiline and rasagiline, within 14 days: contraindicated, deaths reported",
+  "SSRIs, SNRIs, linezolid and methylene blue: serotonin syndrome",
+  "Benzodiazepines and other sedatives: respiratory depression",
+  "Phenytoin and phenobarbital: more norpethidine"
+ ],
+ "contra": [
+  "MAO inhibitor now or in the last 14 days",
+  "Significant respiratory depression",
+  "Severe kidney impairment (UK label)",
+  "Raised ICP or head injury (UK label)"
+ ],
+ "cautions": [
+  "Epilepsy",
+  "Sickle cell disease: more seizures",
+  "Not for long-term or patient-controlled use"
+ ],
+ "boxed": [
+  "Respiratory depression",
+  "Addiction, abuse and misuse",
+  "Dangerous interaction with MAO inhibitors",
+  "Deaths with benzodiazepines or other sedatives"
+ ],
+ "admin": [
+  "Inject IV slowly, diluted",
+  "Naloxone reverses breathing depression but not norpethidine seizures: use a benzodiazepine for those"
+ ],
+ "monitor": [
+  "Breathing, sedation and oxygen saturation",
+  "Tremor, twitching or agitation: stop"
+ ],
+ "refs": [
+  "r6_pethidine_uk",
+  "r6_demerol"
+ ],
+ "check": [
+  "The shivering dose is from anaesthetic practice, not the label"
+ ],
+ "paeds_note": ""
+}

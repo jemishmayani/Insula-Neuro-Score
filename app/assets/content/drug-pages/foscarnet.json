@@ -1,0 +1,108 @@
+{
+ "summary": "Reserve IV antiviral for herpes simplex resistant to aciclovir and for cytomegalovirus, including CNS disease. Kidney damage and seizures from low calcium and magnesium limit its use.",
+ "adult": [
+  {
+   "for": "Cytomegalovirus retinitis, induction",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "90 mg/kg over 1.5 to 2 hours every 12 hours, or 60 mg/kg over at least 1 hour every 8 hours, for 2 to 3 weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Cytomegalovirus, maintenance",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "90 to 120 mg/kg over 2 hours once daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Aciclovir-resistant herpes simplex",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "40 mg/kg over at least 1 hour every 8 or 12 hours for 2 to 3 weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Cytomegalovirus encephalitis (off-label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Induction doses, often with ganciclovir; specialist advice"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children; it builds up in teeth and bone. Specialist use only.",
+ "renal": [
+  "Recalculate every dose from CrCl per kg using the label table",
+  "Not recommended when CrCl is under 0.4 mL/min/kg"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Too little data; use only if clearly needed"
+ ],
+ "lactation": [
+  "Not recommended"
+ ],
+ "moa": "Blocks the pyrophosphate site of viral DNA polymerase directly. It needs no viral thymidine kinase, so it works when aciclovir fails.",
+ "adverse": {
+  "common": [
+   "Nausea, fever",
+   "Anaemia",
+   "Genital ulcers from drug in urine"
+  ],
+  "serious": [
+   "Kidney injury, often in week 2",
+   "Seizures",
+   "Low calcium, magnesium and potassium; phosphate high or low",
+   "QT prolongation"
+  ]
+ },
+ "interactions": [
+  "IV pentamidine: severe low calcium",
+  "Aminoglycosides, amphotericin and other nephrotoxic drugs: more kidney injury",
+  "QT-prolonging drugs"
+ ],
+ "contra": [
+  "Hypersensitivity to foscarnet"
+ ],
+ "cautions": [
+  "Epilepsy",
+  "Electrolyte disturbance: correct it first"
+ ],
+ "boxed": [
+  "Kidney impairment is the major toxicity: check creatinine often, adjust each dose and hydrate",
+  "Seizures related to mineral and electrolyte changes"
+ ],
+ "admin": [
+  "Give 750 to 1000 mL fluid before the first dose, then 500 to 1000 mL with each dose",
+  "Never faster than 1 mg/kg/min; use a pump",
+  "24 mg/mL through a central line; dilute to 12 mg/mL for a peripheral vein"
+ ],
+ "monitor": [
+  "Creatinine 2 to 3 times a week in induction, then at least every 1 to 2 weeks",
+  "Calcium (ionised if possible), magnesium, potassium and phosphate at the same times",
+  "Tingling around the mouth: slow or stop and check calcium"
+ ],
+ "refs": [
+  "r6_foscavir",
+  "d06_nih_cmv"
+ ],
+ "paeds": []
+}

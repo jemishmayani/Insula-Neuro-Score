@@ -1,0 +1,126 @@
+{
+ "summary": "Oral prodrug that gives higher aciclovir levels than aciclovir tablets. It is for shingles, including the face and ear, and for herpes; herpes encephalitis needs IV aciclovir.",
+ "adult": [
+  {
+   "for": "Shingles, including Ramsay Hunt syndrome",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "1 g three times daily for 7 days, ideally within 72 hours of the rash"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Bell's palsy, optional with a steroid (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "1 g three times daily for 7 days in severe palsy; the added benefit is small and uncertain"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Genital herpes",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "First episode: 1 g twice daily for 10 days",
+      "Recurrence: 500 mg twice daily for 3 days",
+      "Suppression: 500 mg to 1 g once daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Cold sores",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "2 g every 12 hours for 1 day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Chickenpox, age 2 to under 18",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "20 mg/kg three times daily for 5 days; maximum 1 g per dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Cold sores, age 12 and over",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "2 g every 12 hours for 1 day"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "Shingles dose: CrCl 30 to 49 mL/min, 1 g every 12 hours; 10 to 29, 1 g every 24 hours; under 10, 500 mg every 24 hours"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Data are reassuring; use when needed"
+ ],
+ "lactation": [
+  "Compatible with breastfeeding"
+ ],
+ "moa": "Turned into aciclovir, which viral thymidine kinase activates. The active form blocks viral DNA polymerase.",
+ "adverse": {
+  "common": [
+   "Headache",
+   "Nausea, abdominal pain"
+  ],
+  "serious": [
+   "Confusion, hallucinations, myoclonus and coma, mostly with kidney impairment or age",
+   "Kidney injury",
+   "TTP/HUS in severe immunosuppression at high dose"
+  ]
+ },
+ "interactions": [
+  "Other nephrotoxic drugs",
+  "Probenecid and cimetidine raise the level slightly",
+  "Mycophenolate: both levels rise in kidney impairment"
+ ],
+ "contra": [
+  "Hypersensitivity to valaciclovir or aciclovir"
+ ],
+ "cautions": [
+  "Older people and kidney impairment: new confusion may be the drug, not encephalitis"
+ ],
+ "admin": [
+  "With or without food; keep well hydrated"
+ ],
+ "monitor": [
+  "Kidney function before and during treatment",
+  "Mental state in older people"
+ ],
+ "refs": [
+  "r6_valtrex",
+  "sa_aaohns_bell"
+ ],
+ "check": [
+  "Kidney dose steps are from the label table and were not re-read for this page"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

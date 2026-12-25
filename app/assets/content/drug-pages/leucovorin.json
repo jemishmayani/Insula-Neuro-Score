@@ -1,0 +1,108 @@
+{
+ "summary": "Active folate that rescues normal cells after high-dose methotrexate, as used for primary CNS lymphoma. It also protects the marrow during pyrimethamine treatment. It must never be given intrathecally.",
+ "adult": [
+  {
+   "for": "Rescue after high-dose methotrexate",
+   "routes": [
+    {
+     "route": "IV, IM or oral",
+     "lines": [
+      "15 mg (about 10 mg/m²) every 6 hours, starting 24 hours after the methotrexate infusion begins",
+      "Continue until methotrexate is below 0.05 micromol/L",
+      "Raise the dose for delayed clearance or a rising creatinine: follow the protocol table"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "With pyrimethamine for toxoplasmosis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 to 25 mg once daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Megaloblastic anaemia from folate deficiency",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "Up to 1 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Rescue after high-dose methotrexate",
+   "routes": [
+    {
+     "route": "IV, IM or oral",
+     "lines": [
+      "As for adults, by protocol"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No change; delayed methotrexate clearance needs more leucovorin, not less"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Use when needed"
+ ],
+ "lactation": [
+  "Compatible for the drug itself; not with methotrexate"
+ ],
+ "moa": "Enters cells as an active folate, bypassing the enzyme that methotrexate and pyrimethamine block, so DNA building can restart.",
+ "adverse": {
+  "common": [
+   "Few at rescue doses",
+   "Nausea"
+  ],
+  "serious": [
+   "Allergic reactions, including anaphylaxis",
+   "Seizures, mostly in people with epilepsy or brain metastases",
+   "Death or severe neurotoxicity if given intrathecally"
+  ]
+ },
+ "interactions": [
+  "Phenytoin, phenobarbital and primidone: levels can fall and seizures return",
+  "Fluorouracil: stronger effect and toxicity",
+  "Co-trimoxazole for Pneumocystis: treatment failure"
+ ],
+ "contra": [
+  "Pernicious anaemia or B12 deficiency alone: blood improves while nerve damage progresses",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Levoleucovorin is given at half the dose"
+ ],
+ "boxed": [],
+ "admin": [
+  "Never intrathecally",
+  "No faster than 160 mg/min IV, because of its calcium",
+  "Above 25 mg, give IV rather than by mouth"
+ ],
+ "monitor": [
+  "Methotrexate level at 24, 48 and 72 hours and until cleared",
+  "Creatinine, urine pH and output",
+  "Blood count and mucositis"
+ ],
+ "refs": [
+  "r6_leucovorin",
+  "r3n_nih_toxo"
+ ],
+ "check": [
+  "Rescue timing and dose vary between CNS lymphoma protocols: follow yours"
+ ],
+ "paeds_note": ""
+}

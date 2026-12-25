@@ -1,0 +1,93 @@
+{
+ "summary": "Slows the ventricular rate in atrial fibrillation or flutter and lowers blood pressure. Useful when a beta blocker is unsuitable, but not in heart failure with a weak left ventricle.",
+ "adult": [
+  {
+   "for": "Fast atrial fibrillation or flutter, or supraventricular tachycardia",
+   "routes": [
+    {
+     "route": "IV bolus",
+     "lines": [
+      "0.25 mg/kg over 2 minutes (about 20 mg)",
+      "If needed after 15 minutes: 0.35 mg/kg over 2 minutes (about 25 mg)"
+     ]
+    },
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Start 5 to 10 mg/h after the bolus; raise by 5 mg/h up to 15 mg/h",
+      "Usually for no more than 24 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hypertension or angina",
+   "routes": [
+    {
+     "route": "Oral, extended release",
+     "lines": [
+      "120 to 240 mg once daily, up to 360 mg or more by product"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Injection not established in children.",
+ "renal": [
+  "No set change; use with care"
+ ],
+ "hepatic": [
+  "Lower doses: clearance falls in cirrhosis"
+ ],
+ "pregnancy": [
+  "Little human data; use only if needed"
+ ],
+ "lactation": [
+  "Passes into milk in small amounts; usually acceptable"
+ ],
+ "moa": "Blocks L-type calcium channels in the AV node and arteries, slowing conduction and relaxing vessels.",
+ "adverse": {
+  "common": [
+   "Hypotension",
+   "Ankle swelling, headache",
+   "Constipation, flushing"
+  ],
+  "serious": [
+   "Severe bradycardia or heart block",
+   "Worsening heart failure",
+   "Severe rash (rare)"
+  ]
+ },
+ "interactions": [
+  "IV beta blockers: do not give within a few hours",
+  "Raises carbamazepine (toxicity), midazolam, statins, ciclosporin and digoxin",
+  "Phenytoin, phenobarbital and rifampicin lower its level"
+ ],
+ "contra": [
+  "Sick sinus syndrome or second- or third-degree AV block without a pacemaker",
+  "Severe hypotension or cardiogenic shock",
+  "Atrial fibrillation or flutter with an accessory pathway",
+  "Ventricular tachycardia"
+ ],
+ "cautions": [
+  "Reduced ejection fraction",
+  "Raised ICP or stroke: avoid a sharp fall in blood pressure"
+ ],
+ "admin": [
+  "Have ECG monitoring and a defibrillator ready",
+  "Injection is 5 mg/mL; some vials need refrigeration"
+ ],
+ "monitor": [
+  "Continuous ECG and frequent blood pressure during IV use",
+  "Heart rate and signs of heart failure"
+ ],
+ "refs": [
+  "r6_diltiazem"
+ ],
+ "check": [
+  "Labels differ on the first infusion rate: 5 mg/h in newer ready-mixed bags, 10 mg/h in older vials",
+  "Oral doses are from general product ranges and were not re-read for this page"
+ ],
+ "paeds": [],
+ "boxed": []
+}

@@ -1,0 +1,109 @@
+{
+ "summary": "Antidote for methaemoglobinaemia, for example after benzocaine, prilocaine or nitrates. It also blocks MAO-A, so it can cause serotonin syndrome in people on antidepressants.",
+ "adult": [
+  {
+   "for": "Methaemoglobinaemia",
+   "routes": [
+    {
+     "route": "IV over 5 to 30 minutes",
+     "lines": [
+      "1 mg/kg",
+      "Repeat 1 mg/kg once after 1 hour if the level stays above 30% or symptoms persist"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Refractory vasoplegic shock (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 to 2 mg/kg once has been used; specialist decision"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Ifosfamide encephalopathy (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 mg every 4 to 8 hours has been used; evidence is weak"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Methaemoglobinaemia",
+   "routes": [
+    {
+     "route": "IV over 5 to 30 minutes",
+     "lines": [
+      "1 mg/kg, as for adults"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "Moderate or severe impairment (eGFR 15 to 59): a single 1 mg/kg dose only"
+ ],
+ "hepatic": [
+  "Monitor for longer: the liver clears it"
+ ],
+ "pregnancy": [
+  "Can harm the fetus; use only for life-threatening need"
+ ],
+ "lactation": [
+  "Stop breastfeeding during treatment and for 8 days after (US label)"
+ ],
+ "moa": "Changed to leucomethylene blue by NADPH, which turns methaemoglobin back to haemoglobin. This needs G6PD, so it fails and causes haemolysis when G6PD is deficient.",
+ "adverse": {
+  "common": [
+   "Blue-green urine and skin",
+   "Limb pain, sweating",
+   "Dizziness, headache, nausea"
+  ],
+  "serious": [
+   "Serotonin syndrome",
+   "Haemolysis",
+   "Anaphylaxis",
+   "Methaemoglobinaemia from too high a dose"
+  ]
+ },
+ "interactions": [
+  "SSRIs, SNRIs, MAO inhibitors, tricyclics and serotonergic opioids: serotonin syndrome, sometimes fatal",
+  "Fluoxetine: the risk lasts for weeks after stopping"
+ ],
+ "contra": [
+  "G6PD deficiency",
+  "Severe hypersensitivity"
+ ],
+ "cautions": [
+  "Exchange transfusion or hyperbaric oxygen are alternatives in G6PD deficiency"
+ ],
+ "boxed": [
+  "Serious or fatal serotonin syndrome with serotonergic drugs and opioids: avoid the combination"
+ ],
+ "admin": [
+  "Dilute in glucose 5%, not saline (it can precipitate)",
+  "Never inject under the skin or into the spine: tissue and cord damage"
+ ],
+ "monitor": [
+  "Methaemoglobin by co-oximetry: pulse oximetry reads falsely low",
+  "ECG and blood pressure",
+  "Clonus, agitation and temperature for at least 4 hours",
+  "Haemoglobin"
+ ],
+ "refs": [
+  "r6_provayblue"
+ ],
+ "check": [
+  "Vasoplegia and ifosfamide doses come from small studies and case series"
+ ],
+ "paeds_note": ""
+}

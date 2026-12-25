@@ -1,0 +1,136 @@
+{
+ "summary": "Long-acting antidepressant, also used for obsessive-compulsive disorder, bulimia and panic. Large trials found that routine use after stroke does not improve disability.",
+ "adult": [
+  {
+   "for": "Depression",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "20 mg each morning; review after several weeks",
+      "Maximum 80 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Obsessive-compulsive disorder",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 20 mg/day; usual 20 to 60 mg/day; maximum 80 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Bulimia nervosa",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "60 mg each morning, built up over days if needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Panic disorder",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 10 mg/day, then 20 mg/day after a week; up to 60 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Depression, from age 8 (US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 to 20 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Obsessive-compulsive disorder, from age 7 (US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 10 mg/day; usual 10 to 60 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No routine change"
+ ],
+ "hepatic": [
+  "Lower or less frequent doses"
+ ],
+ "pregnancy": [
+  "Weigh risk and benefit; late use is linked to newborn adaptation problems and rare pulmonary hypertension"
+ ],
+ "lactation": [
+  "Highest milk transfer of the SSRIs; another is usually preferred"
+ ],
+ "moa": "Blocks the serotonin transporter, raising serotonin at the synapse.",
+ "adverse": {
+  "common": [
+   "Nausea, diarrhoea",
+   "Insomnia, anxiety",
+   "Headache, sexual dysfunction"
+  ],
+  "serious": [
+   "Suicidal thoughts in young people",
+   "Serotonin syndrome",
+   "Hyponatraemia, mostly in older people",
+   "Bleeding, including gastrointestinal",
+   "Seizures, mania, QT prolongation",
+   "Fractures (more in stroke trials)"
+  ]
+ },
+ "interactions": [
+  "MAO inhibitors, linezolid and methylene blue: serotonin syndrome. Wait 5 weeks after stopping fluoxetine before an MAO inhibitor",
+  "Raises phenytoin, carbamazepine and tricyclic levels",
+  "Triptans, tramadol, pethidine, fentanyl, lithium: serotonin syndrome risk",
+  "Antiplatelets, NSAIDs and anticoagulants: bleeding",
+  "Pimozide and thioridazine: contraindicated"
+ ],
+ "contra": [
+  "Use with an MAO inhibitor, or within 14 days of stopping one",
+  "Use with pimozide or thioridazine",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Epilepsy",
+  "Recent intracranial bleeding",
+  "Bipolar disorder"
+ ],
+ "boxed": [
+  "Suicidal thoughts and behaviour rise in children, adolescents and young adults: monitor closely"
+ ],
+ "admin": [
+  "Give in the morning",
+  "Effects last for weeks after stopping: remember this before surgery or a new serotonergic drug"
+ ],
+ "monitor": [
+  "Mood and suicidal thoughts, especially in the first weeks",
+  "Sodium in older people",
+  "Seizure control"
+ ],
+ "refs": [
+  "r6_fluoxetine",
+  "r6_focus"
+ ],
+ "paeds_note": ""
+}

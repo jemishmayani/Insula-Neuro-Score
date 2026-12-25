@@ -1,0 +1,110 @@
+{
+ "summary": "Once-daily fluoroquinolone with good lung and CSF levels. It is important in drug-resistant tuberculosis, including tuberculous meningitis, and shares the class risks of seizures and worse myasthenia.",
+ "adult": [
+  {
+   "for": "Pneumonia and other serious infection",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "750 mg every 24 hours; 500 mg every 24 hours for some infections",
+      "IV: 500 mg over 60 minutes, 750 mg over 90 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Drug-resistant or drug-intolerant tuberculosis (off-label in the US)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Weight-banded, often 750 to 1000 mg once daily: follow the national TB programme"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Inhalational anthrax or plague, from 6 months (US label)",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "Under 50 kg: 8 mg/kg every 12 hours, maximum 250 mg per dose",
+      "Over 50 kg: 500 mg every 24 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "For the 750 mg regimen: CrCl 20 to 49 mL/min, 750 mg every 48 hours",
+  "CrCl 10 to 19 mL/min or dialysis: 750 mg once, then 500 mg every 48 hours"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Avoid when there is an alternative"
+ ],
+ "lactation": [
+  "Short courses acceptable with monitoring"
+ ],
+ "moa": "Blocks bacterial DNA gyrase and topoisomerase IV, stopping DNA copying.",
+ "adverse": {
+  "common": [
+   "Nausea, diarrhoea",
+   "Headache, insomnia"
+  ],
+  "serious": [
+   "Seizures, delirium",
+   "Tendon rupture",
+   "Peripheral neuropathy",
+   "Myasthenic crisis",
+   "QT prolongation",
+   "High or low blood glucose",
+   "Aortic aneurysm rupture, C. difficile colitis"
+  ]
+ },
+ "interactions": [
+  "NSAIDs: more seizures",
+  "Warfarin: INR may rise",
+  "Antidiabetic drugs: glucose swings",
+  "Other QT-prolonging drugs",
+  "Antacids, iron and zinc: separate oral doses by at least 2 hours"
+ ],
+ "contra": [
+  "Hypersensitivity to a quinolone"
+ ],
+ "cautions": [
+  "Myasthenia gravis: avoid",
+  "Epilepsy",
+  "Known aortic aneurysm",
+  "A course given for presumed pneumonia can hide tuberculosis"
+ ],
+ "boxed": [
+  "Tendinitis and tendon rupture",
+  "Peripheral neuropathy",
+  "Central nervous system effects",
+  "Worsening of myasthenia gravis: avoid if there is a history"
+ ],
+ "admin": [
+  "Oral and IV doses are the same",
+  "Name confusion with levetiracetam: check the indication"
+ ],
+ "monitor": [
+  "Mental state and seizures",
+  "Tendon pain or tingling: stop",
+  "ECG, glucose, kidney function"
+ ],
+ "refs": [
+  "r6_levoflox",
+  "ismp_lasa"
+ ],
+ "check": [
+  "Tuberculosis doses follow national programme weight bands and were not re-read for this page"
+ ],
+ "paeds_note": ""
+}

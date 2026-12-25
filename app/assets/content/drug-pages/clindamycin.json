@@ -1,0 +1,118 @@
+{
+ "summary": "Covers Gram-positive cocci and anaerobes and is an option for surgical prophylaxis in serious beta-lactam allergy. It does not treat meningitis, although it does work against brain toxoplasmosis.",
+ "adult": [
+  {
+   "for": "Serious infection",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "600 to 1200 mg/day in 2 to 4 doses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "More severe infection",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1200 to 2700 mg/day in 2 to 4 doses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Surgical prophylaxis with beta-lactam allergy",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "900 mg within 60 minutes before the incision; repeat after 6 hours in long operations"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Cerebral toxoplasmosis, when sulfonamides cannot be used",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "600 mg every 6 hours with pyrimethamine and leucovorin"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Serious infection, 1 month to 16 years",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "20 to 40 mg/kg/day in 3 or 4 doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Severe impairment: longer intervals and liver tests"
+ ],
+ "pregnancy": [
+  "Considered safe when needed"
+ ],
+ "lactation": [
+  "Acceptable; watch the infant for diarrhoea"
+ ],
+ "moa": "Binds the 50S ribosome and stops bacterial protein building, including toxins.",
+ "adverse": {
+  "common": [
+   "Diarrhoea, nausea",
+   "Rash",
+   "Metallic taste with fast infusion"
+  ],
+  "serious": [
+   "C. difficile colitis",
+   "Severe skin reactions",
+   "Hypotension or cardiac arrest if infused too fast"
+  ]
+ },
+ "interactions": [
+  "Neuromuscular blockers: longer paralysis",
+  "Erythromycin: blocks its effect",
+  "Rifampicin lowers its level"
+ ],
+ "contra": [
+  "Hypersensitivity to clindamycin or lincomycin"
+ ],
+ "cautions": [
+  "Previous colitis",
+  "Myasthenia gravis: may add to weakness"
+ ],
+ "boxed": [
+  "C. difficile colitis, which can be fatal: keep for serious infection when safer antibiotics are unsuitable"
+ ],
+ "admin": [
+  "Dilute and infuse at no more than 30 mg/min, over at least 10 minutes",
+  "Never give undiluted as a bolus",
+  "No more than 600 mg in one IM site"
+ ],
+ "monitor": [
+  "Stool frequency, during and for weeks after treatment",
+  "Liver and kidney tests in long courses",
+  "Local resistance (D-test)"
+ ],
+ "refs": [
+  "r6_clinda",
+  "bratzler",
+  "r3n_nih_toxo"
+ ],
+ "paeds_note": ""
+}

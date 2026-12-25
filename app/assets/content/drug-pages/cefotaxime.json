@@ -1,0 +1,121 @@
+{
+ "summary": "Alternative to ceftriaxone for bacterial meningitis. It is preferred in newborns, because it does not displace bilirubin and can be given alongside calcium.",
+ "adult": [
+  {
+   "for": "Bacterial meningitis and other life-threatening infection",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g every 4 to 6 hours",
+      "Maximum 12 g/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Moderate to severe infection",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "1 to 2 g every 8 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Septicaemia",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g every 6 to 8 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Severe infection including meningitis, 1 month to 12 years, under 50 kg",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 to 180 mg/kg/day in 4 to 6 doses (US label); use the top of the range for meningitis",
+      "Guidelines go to 225 to 300 mg/kg/day for meningitis; maximum 12 g/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Newborns",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Up to 1 week: 50 mg/kg every 12 hours",
+      "1 to 4 weeks: 50 mg/kg every 8 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "CrCl under 20 mL/min: halve the dose"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Considered safe"
+ ],
+ "lactation": [
+  "Compatible with breastfeeding"
+ ],
+ "moa": "Binds penicillin-binding proteins and stops bacterial cell-wall building. It resists many beta-lactamases, but not ESBLs.",
+ "adverse": {
+  "common": [
+   "Diarrhoea",
+   "Rash",
+   "Vein irritation"
+  ],
+  "serious": [
+   "Anaphylaxis",
+   "Encephalopathy and seizures, mostly in kidney failure",
+   "Neutropenia with long courses",
+   "C. difficile colitis",
+   "Arrhythmia after a rapid central-line bolus"
+  ]
+ },
+ "interactions": [
+  "Probenecid raises the level",
+  "Aminoglycosides: more kidney injury; do not mix in one syringe"
+ ],
+ "contra": [
+  "Hypersensitivity to a cephalosporin",
+  "Severe immediate reaction to a penicillin: seek advice"
+ ],
+ "cautions": [
+  "Does not cover Listeria: add ampicillin when at risk",
+  "Does not reliably cover Pseudomonas"
+ ],
+ "admin": [
+  "IV bolus over 3 to 5 minutes, never faster, or a short infusion"
+ ],
+ "monitor": [
+  "Clinical response and repeat CSF if not improving",
+  "Blood count if longer than 10 days",
+  "Creatinine"
+ ],
+ "refs": [
+  "r6_cefotaxime",
+  "tunkel"
+ ],
+ "check": [
+  "Newborn and upper meningitis doses are from the label and guideline tables and were not re-read for this page"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

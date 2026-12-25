@@ -455,6 +455,29 @@
   "r5_aprepitant": "Aprepitant capsules (Emend and generic products), US prescribing information (DailyMed).",
   "r5_levobupi": "Levobupivacaine 5 mg/mL solution for injection or infusion, UK summary of product characteristics (emc).",
   "r5_savaysa": "Savaysa (edoxaban) tablets, US prescribing information, Daiichi Sankyo (DailyMed).",
+  "r6_digoxin": "Digoxin injection and tablets (Lanoxin and generic products), US prescribing information (DailyMed).",
+  "r6_lithium": "Lithium carbonate tablets and capsules, US prescribing information (Drugs@FDA and DailyMed generic labels).",
+  "r6_cipro": "Ciprofloxacin injection and tablets (Cipro and generic products), US prescribing information (Drugs@FDA and DailyMed).",
+  "r6_levoflox": "Levofloxacin tablets, oral solution and injection (Levaquin and generic products), US prescribing information (DailyMed).",
+  "r6_cefotaxime": "Cefotaxime for injection USP (Claforan and generic products), US prescribing information (Drugs@FDA and DailyMed).",
+  "r6_clozapine_uk": "Clozapine tablets (Zaponex and Clozapine Viatris), UK summaries of product characteristics (emc).",
+  "r6_clozapine_us": "Clozapine tablets, US prescribing information (DailyMed generic labels).",
+  "r6_cypro": "Cyproheptadine hydrochloride tablets and oral solution USP, US prescribing information (DailyMed generic labels).",
+  "r6_diltiazem": "Diltiazem hydrochloride injection, US prescribing information (Drugs@FDA, 2025, and DailyMed generic labels).",
+  "r6_nifedipine": "Nifedipine extended-release tablets USP, US prescribing information (DailyMed generic labels).",
+  "r6_fluoxetine": "Fluoxetine capsules, tablets and oral solution, US prescribing information (DailyMed generic labels).",
+  "r6_focus": "FOCUS Trial Collaboration. Effects of fluoxetine on functional outcomes after acute stroke (FOCUS): a pragmatic, double-blind, randomised, controlled trial. Lancet. 2019;393(10168):265-274.",
+  "r6_leucovorin": "Leucovorin calcium injection (generic products and Vykoura), US prescribing information (DailyMed and Drugs@FDA, 2026).",
+  "r6_provayblue": "Provayblue (methylene blue) injection, US prescribing information, American Regent (DailyMed).",
+  "r6_methadone": "Methadone hydrochloride tablets, oral solution and concentrate, US prescribing information (DailyMed generic labels).",
+  "r6_pethidine_uk": "Pethidine injection 50 mg/mL, UK summaries of product characteristics (emc).",
+  "r6_demerol": "Demerol (meperidine hydrochloride) injection, US prescribing information (Drugs@FDA, 2025).",
+  "r6_foscavir": "Foscarnet sodium injection (Foscavir and generic products), US prescribing information (Drugs@FDA and DailyMed).",
+  "r6_clinda": "Clindamycin injection (Cleocin Phosphate and generic products), US prescribing information (Drugs@FDA, 2026, and DailyMed).",
+  "r6_palo": "Palonosetron hydrochloride injection, US prescribing information (DailyMed generic labels).",
+  "r6_valtrex": "Valtrex (valaciclovir) tablets, US prescribing information (Drugs@FDA, 2025, and DailyMed generic labels).",
+  "r6_aggrenox": "Aggrenox (aspirin 25 mg and extended-release dipyridamole 200 mg) capsules, US prescribing information (Drugs@FDA, 2021, and DailyMed generic labels).",
+  "r6_galantamine": "Galantamine tablets, oral solution and extended-release capsules, US prescribing information (DailyMed generic labels).",
   "p2_woodcock2020": "Woodcock T, Barker P, Daniel S, et al. Guidelines for the management of glucocorticoids during the peri-operative period for patients with adrenal insufficiency: guidelines from the Association of Anaesthetists, the Royal College of Physicians and the Society for Endocrinology UK. Anaesthesia. 2020;75(5):654-663.",
   "p3_berge2021": "Berge E, Whiteley W, Audebert H, et al. European Stroke Organisation (ESO) guidelines on intravenous thrombolysis for acute ischaemic stroke. Eur Stroke J. 2021;6(1):I-LXII.",
   "p3_ferro2017": "Ferro JM, Bousser MG, Canhão P, et al. European Stroke Organization guideline for the diagnosis and treatment of cerebral venous thrombosis, endorsed by the European Academy of Neurology. Eur J Neurol. 2017;24(10):1203-1213.",
@@ -764,7 +787,10 @@
     "metoprolol",
     "adenosine",
     "papaverine",
-    "phentolamine"
+    "phentolamine",
+    "digoxin",
+    "diltiazem",
+    "nifedipine"
    ]
   },
   {
@@ -804,7 +830,13 @@
     "azithromycin",
     "polymyxin-b",
     "flucytosine",
-    "benzylpenicillin"
+    "benzylpenicillin",
+    "ciprofloxacin",
+    "levofloxacin",
+    "cefotaxime",
+    "clindamycin",
+    "foscarnet",
+    "valaciclovir"
    ]
   },
   {
@@ -843,7 +875,9 @@
     "cilostazol",
     "famotidine",
     "tirofiban",
-    "aprepitant"
+    "aprepitant",
+    "palonosetron",
+    "dipyridamole"
    ]
   },
   {
@@ -874,7 +908,9 @@
     "buprenorphine",
     "codeine",
     "sufentanil",
-    "alfentanil"
+    "alfentanil",
+    "methadone",
+    "pethidine"
    ]
   },
   {
@@ -1007,7 +1043,8 @@
     "rivastigmine",
     "apomorphine",
     "rotigotine",
-    "selegiline"
+    "selegiline",
+    "galantamine"
    ]
   },
   {
@@ -1087,7 +1124,10 @@
     "lipid-emulsion",
     "pralidoxime",
     "anti-snake-venom",
-    "flumazenil"
+    "flumazenil",
+    "cyproheptadine",
+    "methylene-blue",
+    "leucovorin"
    ]
   },
   {
@@ -1117,6 +1157,15 @@
    "title": "Sleep and wakefulness",
    "drugs": [
     "modafinil"
+   ]
+  },
+  {
+   "id": "mood",
+   "title": "Mood and psychosis medicines",
+   "drugs": [
+    "lithium",
+    "clozapine",
+    "fluoxetine"
    ]
   }
  ],
@@ -2123,6 +2172,7 @@
    "drugs": [
     "cefazolin",
     "cefuroxime",
+    "clindamycin",
     "vancomycin"
    ]
   },
@@ -3282,6 +3332,13 @@
       "r5_peng",
       "tunkel"
      ]
+    },
+    {
+     "text": "Cefotaxime 2 g IV every 4 to 6 hours (maximum 12 g/day) is an alternative to ceftriaxone, and is preferred in newborns.",
+     "src": [
+      "r6_cefotaxime",
+      "tunkel"
+     ]
     }
    ],
    "tables": [
@@ -3365,6 +3422,7 @@
     "ampicillin",
     "benzylpenicillin",
     "cefepime",
+    "cefotaxime",
     "ceftazidime",
     "ceftriaxone",
     "dexamethasone",
@@ -5009,6 +5067,7 @@
     "hydralazine",
     "lidocaine",
     "methylprednisolone",
+    "nifedipine",
     "noradrenaline"
    ]
   },
@@ -5201,6 +5260,14 @@
      "src": [
       "nm_pduk_emerg"
      ]
+    },
+    {
+     "text": "Triggers that are easy to miss: methylene blue, linezolid and pethidine, and fluoxetine, whose effect lasts about 5 weeks after the last dose.",
+     "src": [
+      "r6_provayblue",
+      "r6_fluoxetine",
+      "r6_demerol"
+     ]
     }
    ],
    "tables": [
@@ -5298,10 +5365,13 @@
    ],
    "drugs": [
     "bromocriptine",
+    "cyproheptadine",
     "dantrolene",
     "diazepam",
+    "fluoxetine",
     "haloperidol",
-    "lorazepam"
+    "lorazepam",
+    "methylene-blue"
    ]
   },
   {
@@ -5941,7 +6011,8 @@
     "droperidol",
     "granisetron",
     "haloperidol",
-    "ondansetron"
+    "ondansetron",
+    "palonosetron"
    ]
   },
   {
@@ -6332,6 +6403,7 @@
     "cilostazol",
     "clopidogrel",
     "dabigatran",
+    "dipyridamole",
     "edoxaban",
     "rivaroxaban",
     "ticagrelor",
@@ -7011,6 +7083,7 @@
    "drugs": [
     "amantadine",
     "apomorphine",
+    "clozapine",
     "entacapone",
     "levodopa-carbidopa",
     "pramipexole",
@@ -7164,6 +7237,7 @@
     "erenumab",
     "flunarizine",
     "galcanezumab",
+    "lithium",
     "onabotulinumtoxina",
     "prednisolone",
     "propranolol",
@@ -8400,6 +8474,12 @@
       "r5_indigo",
       "r5_voranigo"
      ]
+    },
+    {
+     "text": "High-dose methotrexate needs leucovorin rescue: 15 mg every 6 hours from 24 hours after the infusion starts, until methotrexate is below 0.05 micromol/L or as your protocol says. Never give leucovorin intrathecally.",
+     "src": [
+      "r6_leucovorin"
+     ]
     }
    ],
    "tables": [
@@ -8463,6 +8543,7 @@
     "bevacizumab",
     "co-trimoxazole",
     "dexamethasone",
+    "leucovorin",
     "lomustine",
     "methotrexate",
     "temozolomide",
@@ -14545,6 +14626,118 @@
    ]
   },
   {
+   "id": "cefotaxime",
+   "name": "Cefotaxime",
+   "class": "Third-generation cephalosporin",
+   "topics": [
+    "meningitis"
+   ],
+   "pd": [
+    "Binds penicillin-binding proteins and stops bacterial cell-wall building. It resists many beta-lactamases, but not ESBLs."
+   ],
+   "pk": [
+    [
+     "Protein binding",
+     "About 30 to 50%"
+    ],
+    [
+     "CSF penetration",
+     "Good with inflamed meninges"
+    ],
+    [
+     "Excretion",
+     "Kidney, with an active metabolite"
+    ],
+    [
+     "Half-life",
+     "About 1 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Bacterial meningitis",
+       "note": "alternative to ceftriaxone"
+      }
+     ]
+    },
+    {
+     "area": "Paediatrics and neonatology",
+     "items": [
+      {
+       "text": "Newborn sepsis and meningitis",
+       "note": "with ampicillin"
+      }
+     ]
+    },
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Septicaemia, pneumonia, abdominal, bone and urinary infection",
+       "note": null
+      },
+      {
+       "text": "Spontaneous bacterial peritonitis",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Bacterial meningitis and other life-threatening infection",
+     "2 g every 4 to 6 hours; Maximum 12 g/day"
+    ],
+    [
+     "Moderate to severe infection",
+     "1 to 2 g every 8 hours"
+    ],
+    [
+     "Septicaemia",
+     "2 g every 6 to 8 hours"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity to a cephalosporin",
+    "Severe immediate reaction to a penicillin: seek advice"
+   ],
+   "interactions": [
+    "Probenecid raises the level",
+    "Aminoglycosides: more kidney injury; do not mix in one syringe"
+   ],
+   "adverse": [
+    "Diarrhoea",
+    "Rash",
+    "Vein irritation",
+    "Anaphylaxis",
+    "Encephalopathy and seizures, mostly in kidney failure",
+    "Neutropenia with long courses",
+    "C. difficile colitis",
+    "Arrhythmia after a rapid central-line bolus"
+   ],
+   "monitor": [
+    "Clinical response and repeat CSF if not improving",
+    "Blood count if longer than 10 days",
+    "Creatinine"
+   ],
+   "special": [
+    "Does not cover Listeria: add ampicillin when at risk",
+    "Does not reliably cover Pseudomonas"
+   ],
+   "refs": [
+    "r6_cefotaxime",
+    "tunkel"
+   ],
+   "alerts": [],
+   "family": "antimicrobial",
+   "terms": [
+    "cefotaxime"
+   ]
+  },
+  {
    "id": "ceftazidime",
    "name": "Ceftazidime",
    "class": "Third-generation cephalosporin (anti-pseudomonal)",
@@ -15296,6 +15489,139 @@
    ]
   },
   {
+   "id": "ciprofloxacin",
+   "name": "Ciprofloxacin",
+   "class": "Fluoroquinolone antibiotic",
+   "topics": [],
+   "pd": [
+    "Blocks bacterial DNA gyrase and topoisomerase IV, stopping DNA copying."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 70 to 80%"
+    ],
+    [
+     "CSF penetration",
+     "Moderate, better with inflamed meninges"
+    ],
+    [
+     "Excretion",
+     "Kidney and gut"
+    ],
+    [
+     "Half-life",
+     "About 4 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Hospital pneumonia, bone, abdominal and complicated urinary infection",
+       "note": null
+      },
+      {
+       "text": "Pseudomonas infection",
+       "note": "by susceptibility"
+      },
+      {
+       "text": "Anthrax and plague",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurocritical care",
+     "items": [
+      {
+       "text": "Gram-negative meningitis or ventriculitis when beta-lactams cannot be used",
+       "note": "off-label"
+      }
+     ]
+    },
+    {
+     "area": "Public health",
+     "items": [
+      {
+       "text": "Prophylaxis for contacts of meningococcal disease",
+       "note": "single dose"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Serious infection, including hospital pneumonia (IV over 60 minutes)",
+     "400 mg every 8 to 12 hours; every 8 hours for hospital pneumonia"
+    ],
+    [
+     "Serious infection, including hospital pneumonia (Oral)",
+     "500 to 750 mg every 12 hours; 750 mg by mouth is about equal to 400 mg IV every 8 hours"
+    ],
+    [
+     "Urinary infection",
+     "250 to 500 mg every 12 hours"
+    ],
+    [
+     "Gram-negative meningitis, when beta-lactams cannot be used (off-label)",
+     "400 mg every 8 to 12 hours, with microbiology advice"
+    ],
+    [
+     "Meningococcal contact prophylaxis",
+     "500 mg once, where strains are susceptible"
+    ]
+   ],
+   "contra": [
+    "Use with tizanidine",
+    "Hypersensitivity to a quinolone"
+   ],
+   "interactions": [
+    "Tizanidine: contraindicated (severe hypotension)",
+    "Raises theophylline, clozapine and warfarin effect",
+    "Phenytoin: level can rise or fall, so check",
+    "NSAIDs: more seizures",
+    "Calcium, iron, magnesium, zinc and tube feeds block oral absorption: give 2 hours before or 6 hours after"
+   ],
+   "adverse": [
+    "Nausea, diarrhoea",
+    "Headache, dizziness",
+    "Seizures, confusion, psychosis",
+    "Tendon rupture",
+    "Peripheral neuropathy, which may be permanent",
+    "Myasthenic crisis",
+    "QT prolongation, low blood glucose",
+    "Aortic aneurysm rupture, C. difficile colitis"
+   ],
+   "monitor": [
+    "Mental state and seizures",
+    "Tendon pain or tingling: stop",
+    "ECG with other QT-prolonging drugs",
+    "Kidney function, glucose"
+   ],
+   "special": [
+    "Myasthenia gravis: avoid",
+    "Epilepsy or a low seizure threshold",
+    "Known aortic aneurysm",
+    "Steroid use or age over 60: tendon rupture"
+   ],
+   "refs": [
+    "r6_cipro",
+    "ab_idsa2017"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Tendon rupture, peripheral neuropathy, seizures and other CNS effects, and worsening of myasthenia gravis."
+    }
+   ],
+   "family": "antimicrobial",
+   "terms": [
+    "ciprofloxacin"
+   ]
+  },
+  {
    "id": "cisatracurium",
    "name": "Cisatracurium",
    "class": "Non-depolarising neuromuscular blocker (benzylisoquinolinium)",
@@ -15665,6 +15991,126 @@
    "terms": [
     "clevidipine",
     "Cleviprex"
+   ]
+  },
+  {
+   "id": "clindamycin",
+   "name": "Clindamycin",
+   "class": "Lincosamide antibiotic",
+   "topics": [
+    "prophylaxis"
+   ],
+   "pd": [
+    "Binds the 50S ribosome and stops bacterial protein building, including toxins."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 90%"
+    ],
+    [
+     "CSF penetration",
+     "Not significant, even with inflamed meninges"
+    ],
+    [
+     "Metabolism",
+     "Liver, CYP3A4"
+    ],
+    [
+     "Half-life",
+     "About 2 to 3 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Skin, bone, lung and pelvic infection with Gram-positive cocci or anaerobes",
+       "note": null
+      },
+      {
+       "text": "Necrotising soft-tissue infection",
+       "note": "to block toxins, with other antibiotics"
+      }
+     ]
+    },
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Surgical prophylaxis with serious beta-lactam allergy",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Cerebral toxoplasmosis when sulfonamides cannot be used",
+       "note": "with pyrimethamine; off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Serious infection",
+     "600 to 1200 mg/day in 2 to 4 doses"
+    ],
+    [
+     "More severe infection",
+     "1200 to 2700 mg/day in 2 to 4 doses"
+    ],
+    [
+     "Surgical prophylaxis with beta-lactam allergy",
+     "900 mg within 60 minutes before the incision; repeat after 6 hours in long operations"
+    ],
+    [
+     "Cerebral toxoplasmosis, when sulfonamides cannot be used",
+     "600 mg every 6 hours with pyrimethamine and leucovorin"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity to clindamycin or lincomycin"
+   ],
+   "interactions": [
+    "Neuromuscular blockers: longer paralysis",
+    "Erythromycin: blocks its effect",
+    "Rifampicin lowers its level"
+   ],
+   "adverse": [
+    "Diarrhoea, nausea",
+    "Rash",
+    "Metallic taste with fast infusion",
+    "C. difficile colitis",
+    "Severe skin reactions",
+    "Hypotension or cardiac arrest if infused too fast"
+   ],
+   "monitor": [
+    "Stool frequency, during and for weeks after treatment",
+    "Liver and kidney tests in long courses",
+    "Local resistance (D-test)"
+   ],
+   "special": [
+    "Previous colitis",
+    "Myasthenia gravis: may add to weakness"
+   ],
+   "refs": [
+    "r6_clinda",
+    "bratzler",
+    "r3n_nih_toxo"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "C. difficile colitis, which can be fatal."
+    }
+   ],
+   "family": "antimicrobial",
+   "terms": [
+    "clindamycin"
    ]
   },
   {
@@ -16182,6 +16628,122 @@
    "family": "supportive",
    "terms": [
     "clopidogrel"
+   ]
+  },
+  {
+   "id": "clozapine",
+   "name": "Clozapine",
+   "class": "Atypical antipsychotic (reserve)",
+   "topics": [
+    "pd-treatment"
+   ],
+   "pd": [
+    "Blocks many receptors, with weak D2 and strong serotonin 5-HT2A blockade. The loose D2 binding explains why parkinsonism is rare."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 50 to 60%"
+    ],
+    [
+     "Protein binding",
+     "About 97%"
+    ],
+    [
+     "Metabolism",
+     "Liver, mainly CYP1A2"
+    ],
+    [
+     "Half-life",
+     "About 12 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Psychosis in Parkinson's disease",
+       "note": "after other treatment has failed; UK licence"
+      }
+     ]
+    },
+    {
+     "area": "Psychiatry",
+     "items": [
+      {
+       "text": "Treatment-resistant schizophrenia",
+       "note": null
+      },
+      {
+       "text": "Reducing suicidal behaviour in schizophrenia or schizoaffective disorder",
+       "note": "US licence"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Psychosis in Parkinson's disease, after other treatment has failed (UK label)",
+     "Start no higher than 12.5 mg at night; Increase by 12.5 mg, at most twice a week, up to 50 mg; Usual dose 25 to 37.5 mg; up to 100 mg/day only in exceptional cases"
+    ],
+    [
+     "Treatment-resistant schizophrenia",
+     "12.5 mg once or twice on day 1; Increase by 25 to 50 mg/day to 300 to 450 mg/day by 2 weeks; Maximum 900 mg/day, in divided doses"
+    ]
+   ],
+   "contra": [
+    "Low white-cell count or previous clozapine-induced neutropenia",
+    "Uncontrolled epilepsy (UK label)",
+    "Paralytic ileus",
+    "Severe heart, kidney or liver disease (UK label)"
+   ],
+   "interactions": [
+    "Carbamazepine: avoid (marrow suppression, lower level)",
+    "Ciprofloxacin and fluvoxamine: large rise in level",
+    "Stopping smoking raises the level by up to half",
+    "Benzodiazepines: collapse or respiratory arrest reported",
+    "Other marrow-suppressing drugs: avoid"
+   ],
+   "adverse": [
+    "Sleepiness, drooling",
+    "Dizziness, fast pulse",
+    "Constipation, weight gain",
+    "Severe neutropenia and infection",
+    "Seizures, dose-related",
+    "Myocarditis and cardiomyopathy, mostly in the first weeks",
+    "Severe constipation with bowel obstruction",
+    "Collapse from low blood pressure",
+    "Diabetes"
+   ],
+   "monitor": [
+    "Neutrophils before starting, weekly at first, then as the scheme sets",
+    "Troponin, CRP and ECG in the first month",
+    "Bowel habit, glucose, lipids, weight",
+    "Lying and standing blood pressure"
+   ],
+   "special": [
+    "Dementia",
+    "Prostate enlargement or narrow-angle glaucoma",
+    "Infection or fever: check the neutrophil count the same day"
+   ],
+   "refs": [
+    "r6_clozapine_uk",
+    "r6_clozapine_us"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Severe neutropenia, seizures, myocarditis, and collapse from low blood pressure. Blood counts are required before and during treatment."
+    },
+    {
+     "type": "lasa",
+     "text": "cloZAPine can be confused with clonazePAM and cloNIDine (ISMP)."
+    }
+   ],
+   "family": "mood",
+   "terms": [
+    "clozapine"
    ]
   },
   {
@@ -17048,6 +17610,115 @@
    "terms": [
     "cyclophosphamide",
     "Endoxan"
+   ]
+  },
+  {
+   "id": "cyproheptadine",
+   "name": "Cyproheptadine",
+   "class": "Antihistamine and serotonin antagonist",
+   "topics": [
+    "nms-serotonin"
+   ],
+   "pd": [
+    "Blocks serotonin 5-HT1A and 5-HT2A receptors and histamine H1 receptors, with mild anticholinergic action."
+   ],
+   "pk": [
+    [
+     "Absorption",
+     "Good by mouth; no injection exists"
+    ],
+    [
+     "Metabolism",
+     "Liver"
+    ],
+    [
+     "Half-life",
+     "About 8 to 16 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Toxicology",
+     "items": [
+      {
+       "text": "Moderate serotonin syndrome",
+       "note": "off-label; add-on to supportive care"
+      }
+     ]
+    },
+    {
+     "area": "Allergy and anaphylaxis",
+     "items": [
+      {
+       "text": "Allergic rhinitis, urticaria and itch",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Migraine prevention in children",
+       "note": "off-label"
+      }
+     ]
+    },
+    {
+     "area": "Nutrition",
+     "items": [
+      {
+       "text": "Poor appetite",
+       "note": "off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Serotonin syndrome (off-label)",
+     "12 mg once, then 2 mg every 2 hours until better; Then 8 mg every 6 hours; Up to 32 mg in 24 hours"
+    ],
+    [
+     "Allergy, urticaria",
+     "4 mg three times daily; usual 12 to 16 mg/day; Maximum 0.5 mg/kg/day"
+    ]
+   ],
+   "contra": [
+    "Newborns and premature infants, and breastfeeding",
+    "Narrow-angle glaucoma",
+    "Urinary retention or bowel obstruction",
+    "Use with an MAO inhibitor (label)"
+   ],
+   "interactions": [
+    "MAO inhibitors: contraindicated by the label (stronger anticholinergic effects)",
+    "Alcohol and sedatives: additive",
+    "Makes SSRIs less effective"
+   ],
+   "adverse": [
+    "Sleepiness",
+    "Dry mouth",
+    "Increased appetite and weight gain",
+    "Delirium, urinary retention",
+    "Paradoxical excitement in children",
+    "Seizures in overdose"
+   ],
+   "monitor": [
+    "Temperature, clonus, tone and heart rate",
+    "Sedation and urine output"
+   ],
+   "special": [
+    "Older people: falls and confusion",
+    "Its anticholinergic action can hide or worsen fever from anticholinergic poisoning, which looks similar"
+   ],
+   "refs": [
+    "r6_cypro",
+    "p3_boyer2005"
+   ],
+   "alerts": [],
+   "family": "antidote",
+   "terms": [
+    "cyproheptadine"
    ]
   },
   {
@@ -18536,6 +19207,120 @@
    ]
   },
   {
+   "id": "digoxin",
+   "name": "Digoxin",
+   "class": "Cardiac glycoside",
+   "topics": [],
+   "pd": [
+    "Blocks the sodium-potassium pump in heart muscle, raising calcium inside the cell, and increases vagal tone, which slows the AV node."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "60 to 80% (tablets)"
+    ],
+    [
+     "Onset",
+     "IV 5 to 30 min; full effect in hours"
+    ],
+    [
+     "Excretion",
+     "Mostly kidney, unchanged"
+    ],
+    [
+     "Half-life",
+     "36 to 48 h; several days in kidney failure"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Rate control in atrial fibrillation or flutter",
+       "note": "often with heart failure or low blood pressure"
+      },
+      {
+       "text": "Heart failure with reduced ejection fraction",
+       "note": "add-on; fewer admissions, no survival gain"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Rate control in cardioembolic stroke with atrial fibrillation",
+       "note": "when beta blockers are unsuitable"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Atrial fibrillation, rapid control (IV loading)",
+     "Total 8 to 12 micrograms/kg (lean weight): half first, then a quarter after 6 to 8 hours, twice; Give each part slowly; avoid a fast bolus"
+    ],
+    [
+     "Atrial fibrillation, rapid control (Oral loading)",
+     "Total 10 to 15 micrograms/kg in the same three parts"
+    ],
+    [
+     "Atrial fibrillation or heart failure, maintenance (Oral)",
+     "3.4 to 5.1 micrograms/kg once daily with normal kidneys; usually 62.5 to 250 micrograms/day; Older people: not above 125 micrograms/day"
+    ],
+    [
+     "Atrial fibrillation or heart failure, maintenance (IV)",
+     "2.4 to 3.6 micrograms/kg once daily"
+    ]
+   ],
+   "contra": [
+    "Ventricular fibrillation",
+    "Hypersensitivity to digoxin"
+   ],
+   "interactions": [
+    "Amiodarone, verapamil, quinidine, macrolides and ciclosporin raise the level: cut the dose, often by half",
+    "Phenytoin and rifampicin can lower the level",
+    "Diuretics, steroids, amphotericin and mannitol: low potassium or magnesium brings on toxicity",
+    "IV calcium and suxamethonium: arrhythmia reports, so take care"
+   ],
+   "adverse": [
+    "Loss of appetite, nausea",
+    "Dizziness, fatigue",
+    "Any arrhythmia, typically atrial tachycardia with block or ventricular ectopics",
+    "Heart block",
+    "Confusion, yellow-green or blurred vision (toxicity)",
+    "Hyperkalaemia in acute overdose"
+   ],
+   "monitor": [
+    "Level at least 6 hours after a dose: 0.5 to 0.9 ng/mL in heart failure",
+    "Potassium, magnesium, creatinine",
+    "Pulse and ECG"
+   ],
+   "special": [
+    "Accessory pathway with atrial fibrillation (Wolff-Parkinson-White)",
+    "AV block without a pacemaker",
+    "Low potassium or magnesium"
+   ],
+   "refs": [
+    "r6_digoxin"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "IV inotropes such as digoxin are ISMP high-alert medicines. Small level changes cause toxicity: check potassium, kidney function and interactions."
+    },
+    {
+     "type": "dose_unit",
+     "text": "Dosed in micrograms. A tenfold error (0.125 mg written as 1.25 mg) can kill."
+    }
+   ],
+   "family": "vascular",
+   "terms": [
+    "digoxin"
+   ]
+  },
+  {
    "id": "dihydroergotamine",
    "name": "Dihydroergotamine",
    "class": "Ergot alkaloid (5-HT1B/1D agonist)",
@@ -18638,6 +19423,121 @@
    "family": "migraine",
    "terms": [
     "dihydroergotamine"
+   ]
+  },
+  {
+   "id": "diltiazem",
+   "name": "Diltiazem",
+   "class": "Calcium-channel blocker (rate-limiting)",
+   "topics": [],
+   "pd": [
+    "Blocks L-type calcium channels in the AV node and arteries, slowing conduction and relaxing vessels."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "IV about 3 min"
+    ],
+    [
+     "Bioavailability",
+     "About 40%"
+    ],
+    [
+     "Metabolism",
+     "Liver, CYP3A4"
+    ],
+    [
+     "Half-life",
+     "About 3 to 5 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Rate control in atrial fibrillation or flutter",
+       "note": "IV or oral"
+      },
+      {
+       "text": "Paroxysmal supraventricular tachycardia",
+       "note": "IV"
+      },
+      {
+       "text": "Hypertension and angina",
+       "note": "oral"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Fast atrial fibrillation or flutter, or supraventricular tachycardia (IV bolus)",
+     "0.25 mg/kg over 2 minutes (about 20 mg); If needed after 15 minutes: 0.35 mg/kg over 2 minutes (about 25 mg)"
+    ],
+    [
+     "Fast atrial fibrillation or flutter, or supraventricular tachycardia (IV infusion)",
+     "Start 5 to 10 mg/h after the bolus; raise by 5 mg/h up to 15 mg/h; Usually for no more than 24 hours"
+    ],
+    [
+     "Hypertension or angina",
+     "120 to 240 mg once daily, up to 360 mg or more by product"
+    ]
+   ],
+   "contra": [
+    "Sick sinus syndrome or second- or third-degree AV block without a pacemaker",
+    "Severe hypotension or cardiogenic shock",
+    "Atrial fibrillation or flutter with an accessory pathway",
+    "Ventricular tachycardia"
+   ],
+   "interactions": [
+    "IV beta blockers: do not give within a few hours",
+    "Raises carbamazepine (toxicity), midazolam, statins, ciclosporin and digoxin",
+    "Phenytoin, phenobarbital and rifampicin lower its level"
+   ],
+   "adverse": [
+    "Hypotension",
+    "Ankle swelling, headache",
+    "Constipation, flushing",
+    "Severe bradycardia or heart block",
+    "Worsening heart failure",
+    "Severe rash (rare)"
+   ],
+   "monitor": [
+    "Continuous ECG and frequent blood pressure during IV use",
+    "Heart rate and signs of heart failure"
+   ],
+   "special": [
+    "Reduced ejection fraction",
+    "Raised ICP or stroke: avoid a sharp fall in blood pressure"
+   ],
+   "refs": [
+    "r6_diltiazem"
+   ],
+   "calc": [
+    {
+     "label": "First bolus: 0.25 mg/kg over 2 minutes (actual body weight)",
+     "kind": "dose",
+     "group": "adult",
+     "perKg": 0.25,
+     "unit": "mg",
+     "conc": 5,
+     "concLabel": "5 mg/mL"
+    },
+    {
+     "label": "Second bolus after 15 minutes if needed: 0.35 mg/kg over 2 minutes",
+     "kind": "dose",
+     "group": "adult",
+     "perKg": 0.35,
+     "unit": "mg",
+     "conc": 5,
+     "concLabel": "5 mg/mL"
+    }
+   ],
+   "alerts": [],
+   "family": "vascular",
+   "terms": [
+    "diltiazem"
    ]
   },
   {
@@ -18747,6 +19647,109 @@
     "dimethyl fumarate",
     "Tecfidera",
     "DMF"
+   ]
+  },
+  {
+   "id": "dipyridamole",
+   "name": "Dipyridamole",
+   "class": "Antiplatelet and vasodilator",
+   "topics": [
+    "stroke-secondary"
+   ],
+   "pd": [
+    "Blocks phosphodiesterase and adenosine uptake, raising cyclic AMP in platelets and widening vessels."
+   ],
+   "pk": [
+    [
+     "Protein binding",
+     "About 99%"
+    ],
+    [
+     "Metabolism",
+     "Liver, excreted in bile"
+    ],
+    [
+     "Half-life",
+     "About 10 to 13 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Secondary prevention after non-cardioembolic stroke or TIA",
+       "note": "with aspirin"
+      }
+     ]
+    },
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Prevention of clots after mechanical valve replacement",
+       "note": "with warfarin"
+      },
+      {
+       "text": "Heart perfusion stress imaging",
+       "note": "IV"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Prevention after ischaemic stroke or TIA (Oral, extended release with aspirin)",
+     "Dipyridamole 200 mg with aspirin 25 mg, twice daily; Bad headache at the start: one capsule at night with low-dose aspirin in the morning, back to twice daily within a week"
+    ],
+    [
+     "Prevention after ischaemic stroke or TIA (Oral, extended release alone (UK))",
+     "200 mg twice daily when aspirin is not tolerated"
+    ],
+    [
+     "With warfarin after mechanical valve surgery",
+     "75 to 100 mg four times daily"
+    ],
+    [
+     "Heart stress imaging",
+     "Specialist test protocol"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity",
+    "Combination product: aspirin allergy, or asthma with nasal polyps"
+   ],
+   "interactions": [
+    "Adenosine: much stronger effect; avoid or cut the adenosine dose sharply",
+    "Cholinesterase inhibitors such as pyridostigmine: may be opposed, so myasthenia can worsen",
+    "Anticoagulants and other antiplatelets: bleeding"
+   ],
+   "adverse": [
+    "Headache",
+    "Dizziness, flushing",
+    "Diarrhoea, nausea",
+    "Bleeding with aspirin",
+    "Worse angina or fast heart rate",
+    "Hypotension",
+    "Worse myasthenia gravis"
+   ],
+   "monitor": [
+    "Headache in the first month",
+    "Bleeding",
+    "Blood pressure and angina"
+   ],
+   "special": [
+    "Unstable angina, recent infarction or aortic outflow obstruction",
+    "Stop 24 to 48 hours before a dipyridamole or adenosine stress test"
+   ],
+   "refs": [
+    "r6_aggrenox",
+    "opd_aha_sp2021"
+   ],
+   "alerts": [],
+   "family": "supportive",
+   "terms": [
+    "dipyridamole"
    ]
   },
   {
@@ -22304,6 +23307,136 @@
    ]
   },
   {
+   "id": "fluoxetine",
+   "name": "Fluoxetine",
+   "class": "Selective serotonin reuptake inhibitor (SSRI)",
+   "topics": [
+    "nms-serotonin"
+   ],
+   "pd": [
+    "Blocks the serotonin transporter, raising serotonin at the synapse."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 70 to 90%"
+    ],
+    [
+     "Protein binding",
+     "About 95%"
+    ],
+    [
+     "Metabolism",
+     "Liver, CYP2D6, to active norfluoxetine"
+    ],
+    [
+     "Half-life",
+     "4 to 6 days; norfluoxetine 4 to 16 days"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Psychiatry",
+     "items": [
+      {
+       "text": "Depression",
+       "note": null
+      },
+      {
+       "text": "Obsessive-compulsive disorder",
+       "note": null
+      },
+      {
+       "text": "Bulimia nervosa",
+       "note": null
+      },
+      {
+       "text": "Panic disorder",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Depression after stroke",
+       "note": "treats mood; does not improve disability when given routinely"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Depression",
+     "20 mg each morning; review after several weeks; Maximum 80 mg/day"
+    ],
+    [
+     "Obsessive-compulsive disorder",
+     "Start 20 mg/day; usual 20 to 60 mg/day; maximum 80 mg/day"
+    ],
+    [
+     "Bulimia nervosa",
+     "60 mg each morning, built up over days if needed"
+    ],
+    [
+     "Panic disorder",
+     "Start 10 mg/day, then 20 mg/day after a week; up to 60 mg/day"
+    ]
+   ],
+   "contra": [
+    "Use with an MAO inhibitor, or within 14 days of stopping one",
+    "Use with pimozide or thioridazine",
+    "Hypersensitivity"
+   ],
+   "interactions": [
+    "MAO inhibitors, linezolid and methylene blue: serotonin syndrome. Wait 5 weeks after stopping fluoxetine before an MAO inhibitor",
+    "Raises phenytoin, carbamazepine and tricyclic levels",
+    "Triptans, tramadol, pethidine, fentanyl, lithium: serotonin syndrome risk",
+    "Antiplatelets, NSAIDs and anticoagulants: bleeding",
+    "Pimozide and thioridazine: contraindicated"
+   ],
+   "adverse": [
+    "Nausea, diarrhoea",
+    "Insomnia, anxiety",
+    "Headache, sexual dysfunction",
+    "Suicidal thoughts in young people",
+    "Serotonin syndrome",
+    "Hyponatraemia, mostly in older people",
+    "Bleeding, including gastrointestinal",
+    "Seizures, mania, QT prolongation",
+    "Fractures (more in stroke trials)"
+   ],
+   "monitor": [
+    "Mood and suicidal thoughts, especially in the first weeks",
+    "Sodium in older people",
+    "Seizure control"
+   ],
+   "special": [
+    "Epilepsy",
+    "Recent intracranial bleeding",
+    "Bipolar disorder"
+   ],
+   "refs": [
+    "r6_fluoxetine",
+    "r6_focus"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Suicidal thoughts and behaviour rise in children, adolescents and young adults."
+    },
+    {
+     "type": "lasa",
+     "text": "FLUoxetine can be confused with DULoxetine and PARoxetine (ISMP)."
+    }
+   ],
+   "family": "mood",
+   "terms": [
+    "fluoxetine"
+   ]
+  },
+  {
    "id": "folic-acid",
    "name": "Folic acid",
    "class": "Water-soluble vitamin (folate)",
@@ -22418,6 +23551,120 @@
    "terms": [
     "folic acid",
     "folate"
+   ]
+  },
+  {
+   "id": "foscarnet",
+   "name": "Foscarnet",
+   "class": "Antiviral (pyrophosphate analogue)",
+   "topics": [],
+   "pd": [
+    "Blocks the pyrophosphate site of viral DNA polymerase directly. It needs no viral thymidine kinase, so it works when aciclovir fails."
+   ],
+   "pk": [
+    [
+     "CSF penetration",
+     "Variable; roughly a quarter to two thirds of blood level"
+    ],
+    [
+     "Excretion",
+     "Kidney, unchanged"
+    ],
+    [
+     "Half-life",
+     "About 3 to 6 h; far longer in kidney impairment"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Aciclovir-resistant herpes simplex",
+       "note": "in immunosuppression"
+      },
+      {
+       "text": "Ganciclovir-resistant cytomegalovirus",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Ophthalmology",
+     "items": [
+      {
+       "text": "Cytomegalovirus retinitis",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Cytomegalovirus encephalitis or polyradiculitis",
+       "note": "off-label; specialist"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Cytomegalovirus retinitis, induction",
+     "90 mg/kg over 1.5 to 2 hours every 12 hours, or 60 mg/kg over at least 1 hour every 8 hours, for 2 to 3 weeks"
+    ],
+    [
+     "Cytomegalovirus, maintenance",
+     "90 to 120 mg/kg over 2 hours once daily"
+    ],
+    [
+     "Aciclovir-resistant herpes simplex",
+     "40 mg/kg over at least 1 hour every 8 or 12 hours for 2 to 3 weeks"
+    ],
+    [
+     "Cytomegalovirus encephalitis (off-label)",
+     "Induction doses, often with ganciclovir; specialist advice"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity to foscarnet"
+   ],
+   "interactions": [
+    "IV pentamidine: severe low calcium",
+    "Aminoglycosides, amphotericin and other nephrotoxic drugs: more kidney injury",
+    "QT-prolonging drugs"
+   ],
+   "adverse": [
+    "Nausea, fever",
+    "Anaemia",
+    "Genital ulcers from drug in urine",
+    "Kidney injury, often in week 2",
+    "Seizures",
+    "Low calcium, magnesium and potassium; phosphate high or low",
+    "QT prolongation"
+   ],
+   "monitor": [
+    "Creatinine 2 to 3 times a week in induction, then at least every 1 to 2 weeks",
+    "Calcium (ionised if possible), magnesium, potassium and phosphate at the same times",
+    "Tingling around the mouth: slow or stop and check calcium"
+   ],
+   "special": [
+    "Epilepsy",
+    "Electrolyte disturbance: correct it first"
+   ],
+   "refs": [
+    "r6_foscavir",
+    "d06_nih_cmv"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Kidney injury, and seizures from low calcium, magnesium or potassium. Hydrate and adjust every dose."
+    }
+   ],
+   "family": "antimicrobial",
+   "terms": [
+    "foscarnet"
    ]
   },
   {
@@ -23017,6 +24264,95 @@
    "family": "neuropathic",
    "terms": [
     "gabapentin"
+   ]
+  },
+  {
+   "id": "galantamine",
+   "name": "Galantamine",
+   "class": "Cholinesterase inhibitor",
+   "topics": [],
+   "pd": [
+    "Reversibly blocks acetylcholinesterase and boosts nicotinic receptors, strengthening cholinergic signalling."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 90%"
+    ],
+    [
+     "Protein binding",
+     "About 18%"
+    ],
+    [
+     "Metabolism",
+     "Liver, CYP2D6 and CYP3A4"
+    ],
+    [
+     "Half-life",
+     "About 7 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Mild to moderate Alzheimer's disease",
+       "note": null
+      },
+      {
+       "text": "Mixed Alzheimer's and vascular dementia",
+       "note": "off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Mild to moderate Alzheimer's disease (Oral, immediate release)",
+     "4 mg twice daily for at least 4 weeks; Then 8 mg twice daily; after 4 more weeks, 12 mg twice daily if tolerated"
+    ],
+    [
+     "Mild to moderate Alzheimer's disease (Oral, extended release)",
+     "8 mg each morning for at least 4 weeks; Then 16 mg; after 4 more weeks, 24 mg if tolerated"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity"
+   ],
+   "interactions": [
+    "Beta blockers, digoxin and diltiazem: bradycardia",
+    "Suxamethonium: longer paralysis; tell the anaesthetist",
+    "Anticholinergics: oppose each other",
+    "Paroxetine, fluoxetine and ketoconazole raise the level"
+   ],
+   "adverse": [
+    "Nausea, vomiting",
+    "Loss of appetite and weight",
+    "Dizziness",
+    "Bradycardia, heart block, syncope",
+    "Gastrointestinal bleeding",
+    "Seizures",
+    "Severe skin reactions",
+    "More deaths in mild cognitive impairment trials"
+   ],
+   "monitor": [
+    "Pulse, fainting and falls",
+    "Weight",
+    "Benefit after 3 to 6 months; stop if there is none"
+   ],
+   "special": [
+    "Sick sinus syndrome or conduction disease",
+    "Asthma or COPD",
+    "Peptic ulcer, urinary obstruction, epilepsy"
+   ],
+   "refs": [
+    "r6_galantamine"
+   ],
+   "alerts": [],
+   "family": "neurodegen",
+   "terms": [
+    "galantamine"
    ]
   },
   {
@@ -27279,6 +28615,139 @@
    ]
   },
   {
+   "id": "leucovorin",
+   "name": "Leucovorin (folinic acid)",
+   "class": "Reduced folate; methotrexate rescue",
+   "topics": [
+    "neuro-oncology"
+   ],
+   "pd": [
+    "Enters cells as an active folate, bypassing the enzyme that methotrexate and pyrimethamine block, so DNA building can restart."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "Complete at 25 mg, falling at higher oral doses"
+    ],
+    [
+     "CNS penetration",
+     "Small, as methylfolate"
+    ],
+    [
+     "Half-life",
+     "About 4 to 6 h (total reduced folates)"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Rescue after high-dose methotrexate",
+       "note": "including primary CNS lymphoma"
+      },
+      {
+       "text": "Colorectal cancer, with fluorouracil",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Toxicology",
+     "items": [
+      {
+       "text": "Overdose of methotrexate or other folate antagonists",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Marrow protection during pyrimethamine for toxoplasmosis",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Megaloblastic anaemia from folate deficiency",
+       "note": "when oral treatment is not possible"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Cerebral folate deficiency and folinic acid-responsive seizures",
+       "note": "specialist use"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Rescue after high-dose methotrexate",
+     "15 mg (about 10 mg/m²) every 6 hours, starting 24 hours after the methotrexate infusion begins; Continue until methotrexate is below 0.05 micromol/L; Raise the dose for delayed clearance or a rising creatinine: follow the protocol table"
+    ],
+    [
+     "With pyrimethamine for toxoplasmosis",
+     "10 to 25 mg once daily"
+    ],
+    [
+     "Megaloblastic anaemia from folate deficiency",
+     "Up to 1 mg/day"
+    ]
+   ],
+   "contra": [
+    "Pernicious anaemia or B12 deficiency alone: blood improves while nerve damage progresses",
+    "Hypersensitivity"
+   ],
+   "interactions": [
+    "Phenytoin, phenobarbital and primidone: levels can fall and seizures return",
+    "Fluorouracil: stronger effect and toxicity",
+    "Co-trimoxazole for Pneumocystis: treatment failure"
+   ],
+   "adverse": [
+    "Few at rescue doses",
+    "Nausea",
+    "Allergic reactions, including anaphylaxis",
+    "Seizures, mostly in people with epilepsy or brain metastases",
+    "Death or severe neurotoxicity if given intrathecally"
+   ],
+   "monitor": [
+    "Methotrexate level at 24, 48 and 72 hours and until cleared",
+    "Creatinine, urine pH and output",
+    "Blood count and mucositis"
+   ],
+   "special": [
+    "Levoleucovorin is given at half the dose"
+   ],
+   "refs": [
+    "r6_leucovorin",
+    "r3n_nih_toxo"
+   ],
+   "alerts": [
+    {
+     "type": "route",
+     "text": "Never give intrathecally: it may be fatal. Keep it away from intrathecal methotrexate trays."
+    },
+    {
+     "type": "lasa",
+     "text": "Leucovorin can be confused with levoleucovorin, which is given at half the dose, and with Leukeran."
+    }
+   ],
+   "family": "antidote",
+   "terms": [
+    "leucovorin",
+    "folinic acid"
+   ]
+  },
+  {
    "id": "levetiracetam",
    "name": "Levetiracetam",
    "class": "Antiseizure medicine (SV2A ligand)",
@@ -27834,6 +29303,121 @@
     "levodopa-carbidopa",
     "co-careldopa",
     "Sinemet"
+   ]
+  },
+  {
+   "id": "levofloxacin",
+   "name": "Levofloxacin",
+   "class": "Fluoroquinolone antibiotic",
+   "topics": [],
+   "pd": [
+    "Blocks bacterial DNA gyrase and topoisomerase IV, stopping DNA copying."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 99%"
+    ],
+    [
+     "CSF penetration",
+     "Good for a quinolone"
+    ],
+    [
+     "Excretion",
+     "Kidney, mostly unchanged"
+    ],
+    [
+     "Half-life",
+     "6 to 8 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Pneumonia, skin, urinary and prostate infection",
+       "note": null
+      },
+      {
+       "text": "Drug-resistant tuberculosis",
+       "note": "core drug in WHO regimens"
+      },
+      {
+       "text": "Anthrax and plague",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Tuberculous meningitis with resistance or drug intolerance",
+       "note": "off-label; specialist"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Pneumonia and other serious infection",
+     "750 mg every 24 hours; 500 mg every 24 hours for some infections; IV: 500 mg over 60 minutes, 750 mg over 90 minutes"
+    ],
+    [
+     "Drug-resistant or drug-intolerant tuberculosis (off-label in the US)",
+     "Weight-banded, often 750 to 1000 mg once daily: follow the national TB programme"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity to a quinolone"
+   ],
+   "interactions": [
+    "NSAIDs: more seizures",
+    "Warfarin: INR may rise",
+    "Antidiabetic drugs: glucose swings",
+    "Other QT-prolonging drugs",
+    "Antacids, iron and zinc: separate oral doses by at least 2 hours"
+   ],
+   "adverse": [
+    "Nausea, diarrhoea",
+    "Headache, insomnia",
+    "Seizures, delirium",
+    "Tendon rupture",
+    "Peripheral neuropathy",
+    "Myasthenic crisis",
+    "QT prolongation",
+    "High or low blood glucose",
+    "Aortic aneurysm rupture, C. difficile colitis"
+   ],
+   "monitor": [
+    "Mental state and seizures",
+    "Tendon pain or tingling: stop",
+    "ECG, glucose, kidney function"
+   ],
+   "special": [
+    "Myasthenia gravis: avoid",
+    "Epilepsy",
+    "Known aortic aneurysm",
+    "A course given for presumed pneumonia can hide tuberculosis"
+   ],
+   "refs": [
+    "r6_levoflox",
+    "ismp_lasa"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Tendon rupture, peripheral neuropathy, seizures and other CNS effects, and worsening of myasthenia gravis."
+    },
+    {
+     "type": "lasa",
+     "text": "levoFLOXacin can be confused with levETIRAcetam (ISMP). Check the indication."
+    }
+   ],
+   "family": "antimicrobial",
+   "terms": [
+    "levofloxacin"
    ]
   },
   {
@@ -28448,6 +30032,121 @@
     "lipid emulsion",
     "Intralipid",
     "lipid rescue"
+   ]
+  },
+  {
+   "id": "lithium",
+   "name": "Lithium carbonate",
+   "class": "Mood stabiliser",
+   "topics": [
+    "headache-prevention"
+   ],
+   "pd": [
+    "Acts on second-messenger systems, including inositol phosphate and GSK-3 signalling. How this steadies mood is not fully known."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "Near complete"
+    ],
+    [
+     "Protein binding",
+     "None"
+    ],
+    [
+     "Excretion",
+     "Kidney, unchanged; follows sodium"
+    ],
+    [
+     "Half-life",
+     "18 to 36 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Psychiatry",
+     "items": [
+      {
+       "text": "Bipolar disorder: acute mania and maintenance",
+       "note": null
+      },
+      {
+       "text": "Add-on in resistant depression",
+       "note": "off-label"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Prevention of cluster headache",
+       "note": "off-label; second line"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Bipolar disorder, acute mania",
+     "Start 300 mg three times daily; Aim for a 12-hour level of 0.8 to 1.2 mmol/L (US label)"
+    ],
+    [
+     "Bipolar disorder, maintenance",
+     "Adjust to 0.8 to 1.0 mmol/L (US label); lower targets are common elsewhere"
+    ],
+    [
+     "Cluster headache prevention (off-label)",
+     "Adjust by blood level under a specialist, when verapamil is unsuitable or fails"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity",
+    "Severe kidney impairment, dehydration or sodium depletion",
+    "Brugada syndrome"
+   ],
+   "interactions": [
+    "NSAIDs, ACE inhibitors, ARBs and thiazides raise the level",
+    "Mannitol, acetazolamide and high sodium intake lower it",
+    "Antipsychotics, carbamazepine and phenytoin: neurotoxicity even at normal levels",
+    "Serotonergic drugs: serotonin syndrome",
+    "Neuromuscular blockers: longer paralysis"
+   ],
+   "adverse": [
+    "Fine tremor",
+    "Thirst, passing more urine",
+    "Nausea, weight gain",
+    "Toxicity: coarse tremor, ataxia, slurred speech, confusion, seizures",
+    "Lasting cerebellar damage after severe toxicity",
+    "Nephrogenic diabetes insipidus with hypernatraemia",
+    "Kidney impairment, hypothyroidism, hypercalcaemia",
+    "Bradycardia"
+   ],
+   "monitor": [
+    "12-hour level after 3 days (US label), then regularly until stable; 1.5 mmol/L or more is toxic",
+    "Creatinine, sodium, calcium and thyroid function every 6 months",
+    "Tremor, gait and speech"
+   ],
+   "special": [
+    "Vomiting, diarrhoea, fever or fasting for surgery: the level can climb quickly"
+   ],
+   "refs": [
+    "r6_lithium",
+    "p4_ean_cluster"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Toxicity can occur close to treatment levels. Levels must be available before starting."
+    },
+    {
+     "type": "pregnancy",
+     "text": "Linked to fetal heart malformations, mostly with first-trimester use."
+    }
+   ],
+   "family": "mood",
+   "terms": [
+    "lithium"
    ]
   },
   {
@@ -29466,6 +31165,116 @@
    ]
   },
   {
+   "id": "methadone",
+   "name": "Methadone",
+   "class": "Long-acting opioid and NMDA antagonist",
+   "topics": [],
+   "pd": [
+    "Mu-opioid agonist that also blocks NMDA receptors and slows serotonin and noradrenaline reuptake."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 70 to 80%, but variable"
+    ],
+    [
+     "Protein binding",
+     "About 85 to 90%"
+    ],
+    [
+     "Metabolism",
+     "Liver, CYP2B6 and CYP3A4"
+    ],
+    [
+     "Half-life",
+     "8 to 59 h: far longer than its pain relief"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Psychiatry",
+     "items": [
+      {
+       "text": "Opioid dependence: withdrawal and maintenance",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Pain",
+     "items": [
+      {
+       "text": "Severe persistent pain needing an opioid",
+       "note": null
+      },
+      {
+       "text": "Neuropathic or cancer pain not controlled by other opioids",
+       "note": "specialist use"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Severe pain, not on opioids",
+     "2.5 mg every 8 to 12 hours; Increase no more often than every 3 to 5 days"
+    ],
+    [
+     "Opioid dependence, starting",
+     "Single first dose 20 to 30 mg, not above 30 mg; Not more than 40 mg in total on day 1; Stable maintenance is often 80 to 120 mg/day"
+    ],
+    [
+     "Changing from another opioid",
+     "Use specialist conversion: the ratio changes with the previous dose"
+    ]
+   ],
+   "contra": [
+    "Significant respiratory depression",
+    "Severe asthma without monitoring",
+    "Bowel obstruction or ileus"
+   ],
+   "interactions": [
+    "Carbamazepine, phenytoin, phenobarbital and rifampicin: withdrawal within days",
+    "Azoles, macrolides and fluvoxamine raise the level; it rises when an inducer is stopped",
+    "Benzodiazepines, gabapentinoids and other sedatives: respiratory depression",
+    "QT-prolonging drugs such as haloperidol and ondansetron"
+   ],
+   "adverse": [
+    "Constipation, sweating",
+    "Sleepiness, nausea",
+    "Late respiratory depression, peaking after the pain relief",
+    "QT prolongation and torsades de pointes",
+    "Low blood glucose with fast dose rises",
+    "Serotonin syndrome, dependence"
+   ],
+   "monitor": [
+    "ECG before starting, after 30 days and yearly",
+    "Breathing and sedation, especially in the first 3 to 5 days"
+   ],
+   "special": [
+    "QTc above 450 ms: weigh the risk; above 500 ms: reduce or change",
+    "Raised ICP or head injury",
+    "Sleep apnoea"
+   ],
+   "refs": [
+    "r6_methadone"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Opioids are ISMP high-alert medicines, and methadone needs special care: it builds up for days."
+    },
+    {
+     "type": "boxed",
+     "text": "Respiratory depression, QT prolongation, addiction, and deaths with other sedatives."
+    }
+   ],
+   "family": "opioid",
+   "terms": [
+    "methadone"
+   ]
+  },
+  {
    "id": "methotrexate",
    "name": "Methotrexate",
    "class": "Antifolate (dihydrofolate reductase inhibitor); antimetabolite and immunosuppressant",
@@ -29670,6 +31479,142 @@
    "terms": [
     "methylcobalamin",
     "mecobalamin"
+   ]
+  },
+  {
+   "id": "methylene-blue",
+   "name": "Methylene blue (methylthioninium chloride)",
+   "class": "Antidote (redox dye); also an MAO-A inhibitor",
+   "topics": [
+    "nms-serotonin"
+   ],
+   "pd": [
+    "Changed to leucomethylene blue by NADPH, which turns methaemoglobin back to haemoglobin. This needs G6PD, so it fails and causes haemolysis when G6PD is deficient."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "Methaemoglobin falls within 30 to 60 min"
+    ],
+    [
+     "Excretion",
+     "Urine, turning it blue-green"
+    ],
+    [
+     "Half-life",
+     "About 24 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Toxicology",
+     "items": [
+      {
+       "text": "Acquired methaemoglobinaemia",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Critical care and anaesthesia",
+     "items": [
+      {
+       "text": "Vasoplegic shock not responding to vasopressors",
+       "note": "off-label"
+      }
+     ]
+    },
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Ifosfamide encephalopathy",
+       "note": "off-label; weak evidence"
+      }
+     ]
+    },
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Marking tissue during surgery",
+       "note": "dye"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Methaemoglobinaemia",
+     "1 mg/kg; Repeat 1 mg/kg once after 1 hour if the level stays above 30% or symptoms persist"
+    ],
+    [
+     "Refractory vasoplegic shock (off-label)",
+     "1 to 2 mg/kg once has been used; specialist decision"
+    ],
+    [
+     "Ifosfamide encephalopathy (off-label)",
+     "50 mg every 4 to 8 hours has been used; evidence is weak"
+    ]
+   ],
+   "contra": [
+    "G6PD deficiency",
+    "Severe hypersensitivity"
+   ],
+   "interactions": [
+    "SSRIs, SNRIs, MAO inhibitors, tricyclics and serotonergic opioids: serotonin syndrome, sometimes fatal",
+    "Fluoxetine: the risk lasts for weeks after stopping"
+   ],
+   "adverse": [
+    "Blue-green urine and skin",
+    "Limb pain, sweating",
+    "Dizziness, headache, nausea",
+    "Serotonin syndrome",
+    "Haemolysis",
+    "Anaphylaxis",
+    "Methaemoglobinaemia from too high a dose"
+   ],
+   "monitor": [
+    "Methaemoglobin by co-oximetry: pulse oximetry reads falsely low",
+    "ECG and blood pressure",
+    "Clonus, agitation and temperature for at least 4 hours",
+    "Haemoglobin"
+   ],
+   "special": [
+    "Exchange transfusion or hyperbaric oxygen are alternatives in G6PD deficiency"
+   ],
+   "refs": [
+    "r6_provayblue"
+   ],
+   "calc": [
+    {
+     "label": "Methaemoglobinaemia: 1 mg/kg IV over 5 to 30 minutes",
+     "kind": "dose",
+     "group": "both",
+     "perKg": 1,
+     "unit": "mg",
+     "conc": 5,
+     "concLabel": "5 mg/mL (0.5%; 1% ampoules are 10 mg/mL)"
+    }
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Serious or fatal serotonin syndrome with SSRIs, SNRIs, MAO inhibitors and opioids."
+    },
+    {
+     "type": "route",
+     "text": "IV only. Intrathecal injection damages the spinal cord."
+    },
+    {
+     "type": "pregnancy",
+     "text": "Can harm the fetus."
+    }
+   ],
+   "family": "antidote",
+   "terms": [
+    "methylene blue",
+    "methylthioninium"
    ]
   },
   {
@@ -31782,6 +33727,131 @@
    ]
   },
   {
+   "id": "nifedipine",
+   "name": "Nifedipine",
+   "class": "Calcium-channel blocker (dihydropyridine)",
+   "topics": [
+    "sci-acute"
+   ],
+   "pd": [
+    "Blocks L-type calcium channels in artery walls, widening arteries with little effect on heart conduction."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 45 to 85% by product"
+    ],
+    [
+     "Protein binding",
+     "92 to 98%"
+    ],
+    [
+     "Metabolism",
+     "Liver, CYP3A4"
+    ],
+    [
+     "Half-life",
+     "About 2 h (extended release about 7 h)"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Hypertension",
+       "note": "extended release"
+      },
+      {
+       "text": "Angina, including vasospastic angina",
+       "note": null
+      },
+      {
+       "text": "Raynaud's phenomenon",
+       "note": "off-label"
+      }
+     ]
+    },
+    {
+     "area": "Obstetrics and gynaecology",
+     "items": [
+      {
+       "text": "Hypertension in pregnancy",
+       "note": "extended release"
+      },
+      {
+       "text": "Delaying preterm labour",
+       "note": "off-label"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Autonomic dysreflexia after spinal cord injury",
+       "note": "immediate release; off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Hypertension or angina",
+     "30 to 60 mg once daily; increase over 7 to 14 days; Usual maximum 90 mg/day for hypertension"
+    ],
+    [
+     "Autonomic dysreflexia (off-label)",
+     "10 mg, bitten and swallowed, when removing the trigger is not enough; may repeat after 20 to 30 minutes"
+    ],
+    [
+     "Raynaud's phenomenon (off-label)",
+     "30 to 60 mg once daily"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity",
+    "Cardiogenic shock",
+    "Short-acting capsules for hypertensive emergencies or stroke"
+   ],
+   "interactions": [
+    "Phenytoin, carbamazepine, phenobarbital and rifampicin: marked loss of effect; avoid",
+    "Azoles, macrolides and grapefruit raise the level",
+    "IV magnesium: deeper hypotension",
+    "Sildenafil within 24 hours: severe hypotension, so ask before treating dysreflexia"
+   ],
+   "adverse": [
+    "Headache, flushing",
+    "Ankle swelling",
+    "Dizziness",
+    "Severe hypotension, stroke or myocardial infarction with short-acting capsules",
+    "Worsening angina",
+    "Gum overgrowth with long use"
+   ],
+   "monitor": [
+    "Blood pressure and pulse",
+    "Every 2 to 5 minutes during dysreflexia"
+   ],
+   "special": [
+    "Severe aortic stenosis",
+    "Bowel narrowing with the extended-release tablet"
+   ],
+   "refs": [
+    "r6_nifedipine",
+    "p3_krassioukov2021"
+   ],
+   "alerts": [
+    {
+     "type": "lasa",
+     "text": "NIFEdipine can be confused with niMODipine and niCARdipine (ISMP)."
+    }
+   ],
+   "family": "vascular",
+   "terms": [
+    "nifedipine"
+   ]
+  },
+  {
    "id": "nimodipine",
    "name": "Nimodipine",
    "class": "Dihydropyridine calcium-channel blocker",
@@ -33307,6 +35377,96 @@
    ]
   },
   {
+   "id": "palonosetron",
+   "name": "Palonosetron",
+   "class": "5-HT3 receptor antagonist (long-acting)",
+   "topics": [
+    "ponv-craniotomy"
+   ],
+   "pd": [
+    "Blocks 5-HT3 receptors on vagal nerves and in the brain's vomiting centre, binding more tightly and for longer than ondansetron."
+   ],
+   "pk": [
+    [
+     "Protein binding",
+     "About 62%"
+    ],
+    [
+     "Metabolism",
+     "Liver, mainly CYP2D6"
+    ],
+    [
+     "Half-life",
+     "About 40 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Prevention of postoperative nausea and vomiting",
+       "note": "single dose, up to 24 hours"
+      }
+     ]
+    },
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Prevention of chemotherapy-induced nausea and vomiting",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Prevention of postoperative nausea and vomiting",
+     "0.075 mg just before induction"
+    ],
+    [
+     "Prevention of chemotherapy-induced nausea and vomiting",
+     "0.25 mg about 30 minutes before chemotherapy"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity to palonosetron"
+   ],
+   "interactions": [
+    "Apomorphine: avoid with any 5-HT3 antagonist (severe hypotension)",
+    "SSRIs, SNRIs, fentanyl, tramadol: serotonin syndrome, rare"
+   ],
+   "adverse": [
+    "Headache",
+    "Constipation",
+    "Hypersensitivity",
+    "Serotonin syndrome with other serotonergic drugs"
+   ],
+   "monitor": [
+    "Nausea and need for rescue",
+    "Bowel function"
+   ],
+   "special": [
+    "Can hide bowel obstruction after surgery",
+    "Do not repeat, or add another 5-HT3 antagonist, on the same day"
+   ],
+   "refs": [
+    "r6_palo",
+    "p3_gan2020"
+   ],
+   "alerts": [
+    {
+     "type": "dose_unit",
+     "text": "0.075 mg for surgery but 0.25 mg for chemotherapy; children's doses are in micrograms/kg."
+    }
+   ],
+   "family": "supportive",
+   "terms": [
+    "palonosetron"
+   ]
+  },
+  {
    "id": "pantoprazole",
    "name": "Pantoprazole",
    "class": "Proton pump inhibitor",
@@ -34119,6 +36279,129 @@
    "terms": [
     "perampanel",
     "Fycompa"
+   ]
+  },
+  {
+   "id": "pethidine",
+   "name": "Pethidine (meperidine)",
+   "class": "Opioid (short-acting)",
+   "topics": [],
+   "pd": [
+    "Mu- and kappa-opioid agonist with anticholinergic action and weak serotonin reuptake block. Its kappa and alpha-2 effects may explain why it stops shivering."
+   ],
+   "pk": [
+    [
+     "Protein binding",
+     "About 65 to 75%"
+    ],
+    [
+     "Metabolism",
+     "Liver, to active norpethidine"
+    ],
+    [
+     "Half-life",
+     "About 3 to 6 h; norpethidine 15 to 30 h, longer in kidney disease"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Pain",
+     "items": [
+      {
+       "text": "Short-term moderate to severe pain",
+       "note": "not first choice"
+      }
+     ]
+    },
+    {
+     "area": "Obstetrics and gynaecology",
+     "items": [
+      {
+       "text": "Labour pain",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Critical care and anaesthesia",
+     "items": [
+      {
+       "text": "Shivering after anaesthesia or during temperature control",
+       "note": "off-label; small doses"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Acute pain (SC or IM)",
+     "25 to 100 mg, not more often than every 4 hours"
+    ],
+    [
+     "Acute pain (Slow IV)",
+     "25 to 50 mg, not more often than every 4 hours"
+    ],
+    [
+     "Labour pain",
+     "50 to 100 mg, repeated after 1 to 3 hours; maximum 400 mg in 24 hours"
+    ],
+    [
+     "Older or frail people",
+     "First dose no more than 25 mg"
+    ],
+    [
+     "Shivering (off-label)",
+     "12.5 to 25 mg"
+    ]
+   ],
+   "contra": [
+    "MAO inhibitor now or in the last 14 days",
+    "Significant respiratory depression",
+    "Severe kidney impairment (UK label)",
+    "Raised ICP or head injury (UK label)"
+   ],
+   "interactions": [
+    "MAO inhibitors, including selegiline and rasagiline, within 14 days: contraindicated, deaths reported",
+    "SSRIs, SNRIs, linezolid and methylene blue: serotonin syndrome",
+    "Benzodiazepines and other sedatives: respiratory depression",
+    "Phenytoin and phenobarbital: more norpethidine"
+   ],
+   "adverse": [
+    "Nausea, sleepiness",
+    "Dry mouth, fast pulse",
+    "Dizziness",
+    "Norpethidine toxicity: tremor, myoclonus, agitation, seizures",
+    "Respiratory depression",
+    "Serotonin syndrome",
+    "Hypotension"
+   ],
+   "monitor": [
+    "Breathing, sedation and oxygen saturation",
+    "Tremor, twitching or agitation: stop"
+   ],
+   "special": [
+    "Epilepsy",
+    "Sickle cell disease: more seizures",
+    "Not for long-term or patient-controlled use"
+   ],
+   "refs": [
+    "r6_pethidine_uk",
+    "r6_demerol"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Opioids are ISMP high-alert medicines."
+    },
+    {
+     "type": "boxed",
+     "text": "Contraindicated with MAO inhibitors, including selegiline and rasagiline, now or in the last 14 days. Seizures from norpethidine, especially with kidney impairment."
+    }
+   ],
+   "family": "opioid",
+   "terms": [
+    "pethidine",
+    "meperidine"
    ]
   },
   {
@@ -43351,6 +45634,115 @@
    "terms": [
     "trihexyphenidyl",
     "benzhexol"
+   ]
+  },
+  {
+   "id": "valaciclovir",
+   "name": "Valaciclovir",
+   "class": "Antiviral (oral prodrug of aciclovir)",
+   "topics": [],
+   "pd": [
+    "Turned into aciclovir, which viral thymidine kinase activates. The active form blocks viral DNA polymerase."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 55% as aciclovir"
+    ],
+    [
+     "CSF penetration",
+     "Too low by mouth for encephalitis"
+    ],
+    [
+     "Excretion",
+     "Kidney"
+    ],
+    [
+     "Half-life",
+     "About 3 h; about 14 h in end-stage kidney disease"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Shingles",
+       "note": "within 72 hours of the rash"
+      },
+      {
+       "text": "Genital herpes and cold sores",
+       "note": null
+      },
+      {
+       "text": "Chickenpox in children",
+       "note": "US licence"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Ramsay Hunt syndrome",
+       "note": "with a steroid"
+      },
+      {
+       "text": "Severe Bell's palsy",
+       "note": "optional, with a steroid; off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Shingles, including Ramsay Hunt syndrome",
+     "1 g three times daily for 7 days, ideally within 72 hours of the rash"
+    ],
+    [
+     "Bell's palsy, optional with a steroid (off-label)",
+     "1 g three times daily for 7 days in severe palsy; the added benefit is small and uncertain"
+    ],
+    [
+     "Genital herpes",
+     "First episode: 1 g twice daily for 10 days; Recurrence: 500 mg twice daily for 3 days; Suppression: 500 mg to 1 g once daily"
+    ],
+    [
+     "Cold sores",
+     "2 g every 12 hours for 1 day"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity to valaciclovir or aciclovir"
+   ],
+   "interactions": [
+    "Other nephrotoxic drugs",
+    "Probenecid and cimetidine raise the level slightly",
+    "Mycophenolate: both levels rise in kidney impairment"
+   ],
+   "adverse": [
+    "Headache",
+    "Nausea, abdominal pain",
+    "Confusion, hallucinations, myoclonus and coma, mostly with kidney impairment or age",
+    "Kidney injury",
+    "TTP/HUS in severe immunosuppression at high dose"
+   ],
+   "monitor": [
+    "Kidney function before and during treatment",
+    "Mental state in older people"
+   ],
+   "special": [
+    "Older people and kidney impairment: new confusion may be the drug, not encephalitis"
+   ],
+   "refs": [
+    "r6_valtrex",
+    "sa_aaohns_bell"
+   ],
+   "alerts": [],
+   "family": "antimicrobial",
+   "terms": [
+    "valaciclovir",
+    "valacyclovir"
    ]
   },
   {

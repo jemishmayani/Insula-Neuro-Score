@@ -1,0 +1,136 @@
+{
+ "summary": "Broad Gram-negative antibiotic that covers Pseudomonas. It can cause seizures and confusion and can worsen myasthenia gravis, so it is a second choice in many neurological patients.",
+ "adult": [
+  {
+   "for": "Serious infection, including hospital pneumonia",
+   "routes": [
+    {
+     "route": "IV over 60 minutes",
+     "lines": [
+      "400 mg every 8 to 12 hours; every 8 hours for hospital pneumonia"
+     ]
+    },
+    {
+     "route": "Oral",
+     "lines": [
+      "500 to 750 mg every 12 hours; 750 mg by mouth is about equal to 400 mg IV every 8 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Urinary infection",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "250 to 500 mg every 12 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Gram-negative meningitis, when beta-lactams cannot be used (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "400 mg every 8 to 12 hours, with microbiology advice"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Meningococcal contact prophylaxis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "500 mg once, where strains are susceptible"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Complicated urinary infection, age 1 to 17 (US label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "6 to 10 mg/kg every 8 hours; maximum 400 mg per dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "CrCl 5 to 29 mL/min: 250 to 500 mg orally every 18 hours, or 200 to 400 mg IV every 18 to 24 hours"
+ ],
+ "hepatic": [
+  "No change in stable cirrhosis"
+ ],
+ "pregnancy": [
+  "Avoid when there is an alternative"
+ ],
+ "lactation": [
+  "Short courses acceptable; watch the infant for diarrhoea"
+ ],
+ "moa": "Blocks bacterial DNA gyrase and topoisomerase IV, stopping DNA copying.",
+ "adverse": {
+  "common": [
+   "Nausea, diarrhoea",
+   "Headache, dizziness"
+  ],
+  "serious": [
+   "Seizures, confusion, psychosis",
+   "Tendon rupture",
+   "Peripheral neuropathy, which may be permanent",
+   "Myasthenic crisis",
+   "QT prolongation, low blood glucose",
+   "Aortic aneurysm rupture, C. difficile colitis"
+  ]
+ },
+ "interactions": [
+  "Tizanidine: contraindicated (severe hypotension)",
+  "Raises theophylline, clozapine and warfarin effect",
+  "Phenytoin: level can rise or fall, so check",
+  "NSAIDs: more seizures",
+  "Calcium, iron, magnesium, zinc and tube feeds block oral absorption: give 2 hours before or 6 hours after"
+ ],
+ "contra": [
+  "Use with tizanidine",
+  "Hypersensitivity to a quinolone"
+ ],
+ "cautions": [
+  "Myasthenia gravis: avoid",
+  "Epilepsy or a low seizure threshold",
+  "Known aortic aneurysm",
+  "Steroid use or age over 60: tendon rupture"
+ ],
+ "boxed": [
+  "Tendinitis and tendon rupture",
+  "Peripheral neuropathy",
+  "Central nervous system effects",
+  "Worsening of myasthenia gravis: avoid if there is a history"
+ ],
+ "admin": [
+  "Infuse over 60 minutes into a large vein",
+  "Stop tube feeds around enteral doses"
+ ],
+ "monitor": [
+  "Mental state and seizures",
+  "Tendon pain or tingling: stop",
+  "ECG with other QT-prolonging drugs",
+  "Kidney function, glucose"
+ ],
+ "refs": [
+  "r6_cipro",
+  "ab_idsa2017"
+ ],
+ "check": [
+  "The CNS and prophylaxis doses are from guideline practice and were not re-read for this page"
+ ],
+ "paeds_note": ""
+}

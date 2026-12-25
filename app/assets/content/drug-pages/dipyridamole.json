@@ -1,0 +1,103 @@
+{
+ "summary": "Used with low-dose aspirin to prevent another stroke after a non-cardioembolic stroke or TIA. Headache in the first weeks is the main reason people stop it.",
+ "adult": [
+  {
+   "for": "Prevention after ischaemic stroke or TIA",
+   "routes": [
+    {
+     "route": "Oral, extended release with aspirin",
+     "lines": [
+      "Dipyridamole 200 mg with aspirin 25 mg, twice daily",
+      "Bad headache at the start: one capsule at night with low-dose aspirin in the morning, back to twice daily within a week"
+     ]
+    },
+    {
+     "route": "Oral, extended release alone (UK)",
+     "lines": [
+      "200 mg twice daily when aspirin is not tolerated"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "With warfarin after mechanical valve surgery",
+   "routes": [
+    {
+     "route": "Oral, immediate release",
+     "lines": [
+      "75 to 100 mg four times daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Heart stress imaging",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Specialist test protocol"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children for stroke prevention.",
+ "renal": [
+  "Combination with aspirin: avoid when CrCl is under 10 mL/min"
+ ],
+ "hepatic": [
+  "Combination with aspirin: avoid in severe impairment"
+ ],
+ "pregnancy": [
+  "Little data; avoid the aspirin combination in the third trimester"
+ ],
+ "lactation": [
+  "Small amounts in milk; weigh benefit against risk"
+ ],
+ "moa": "Blocks phosphodiesterase and adenosine uptake, raising cyclic AMP in platelets and widening vessels.",
+ "adverse": {
+  "common": [
+   "Headache",
+   "Dizziness, flushing",
+   "Diarrhoea, nausea"
+  ],
+  "serious": [
+   "Bleeding with aspirin",
+   "Worse angina or fast heart rate",
+   "Hypotension",
+   "Worse myasthenia gravis"
+  ]
+ },
+ "interactions": [
+  "Adenosine: much stronger effect; avoid or cut the adenosine dose sharply",
+  "Cholinesterase inhibitors such as pyridostigmine: may be opposed, so myasthenia can worsen",
+  "Anticoagulants and other antiplatelets: bleeding"
+ ],
+ "contra": [
+  "Hypersensitivity",
+  "Combination product: aspirin allergy, or asthma with nasal polyps"
+ ],
+ "cautions": [
+  "Unstable angina, recent infarction or aortic outflow obstruction",
+  "Stop 24 to 48 hours before a dipyridamole or adenosine stress test"
+ ],
+ "admin": [
+  "Swallow extended-release capsules whole",
+  "The combination capsule cannot be replaced by separate standard tablets"
+ ],
+ "monitor": [
+  "Headache in the first month",
+  "Bleeding",
+  "Blood pressure and angina"
+ ],
+ "refs": [
+  "r6_aggrenox",
+  "opd_aha_sp2021"
+ ],
+ "check": [
+  "The UK single-drug, valve and stress-test details were not re-read for this page"
+ ],
+ "paeds": [],
+ "boxed": []
+}
