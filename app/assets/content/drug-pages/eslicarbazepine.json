@@ -1,0 +1,91 @@
+{
+ "summary": "Once-daily relative of carbamazepine and oxcarbazepine for focal seizures, alone or added to other medicines.",
+ "adult": [
+  {
+   "for": "Focal-onset seizures, alone or as add-on",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 400 mg once daily (800 mg if faster control is worth more side effects)",
+      "Increase each week by 400 to 600 mg",
+      "Maintenance 800 to 1600 mg once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Focal-onset seizures, age 4 to 17 (US label)",
+   "routes": [
+    {
+     "route": "Oral, once daily",
+     "lines": [
+      "11 to 21 kg: start 200 mg; maintenance 400 to 600 mg",
+      "22 to 31 kg: start 300 mg; maintenance 500 to 800 mg",
+      "32 to 38 kg: start 300 mg; maintenance 600 to 900 mg",
+      "Over 38 kg: start 400 mg; maintenance 800 to 1200 mg"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "CrCl under 50 mL/min: reduce the starting, step and maintenance doses by about half"
+ ],
+ "hepatic": [
+  "No change in mild or moderate impairment; not recommended in severe impairment"
+ ],
+ "pregnancy": [
+  "Limited data; plan with a specialist and continue only if needed",
+  "Take folic acid before conception"
+ ],
+ "lactation": [
+  "Passes into milk; monitor the infant for sleepiness and poor feeding"
+ ],
+ "moa": "Binds the inactivated state of voltage-gated sodium channels, limiting repetitive firing of overactive neurons.",
+ "adverse": {
+  "common": [
+   "Dizziness, sleepiness, unsteadiness",
+   "Nausea, vomiting",
+   "Double or blurred vision",
+   "Headache, tremor"
+  ],
+  "serious": [
+   "Hyponatraemia",
+   "Stevens-Johnson syndrome, DRESS",
+   "PR prolongation and AV block",
+   "Suicidal thoughts",
+   "Liver injury"
+  ]
+ },
+ "interactions": [
+  "Oral contraceptives: levels fall, so use another or an additional method",
+  "Carbamazepine, phenytoin and phenobarbital lower its level; it can raise phenytoin",
+  "Oxcarbazepine: do not combine",
+  "Diuretics and desmopressin: more hyponatraemia"
+ ],
+ "contra": [
+  "Hypersensitivity to eslicarbazepine or oxcarbazepine",
+  "Second- or third-degree AV block (European label)"
+ ],
+ "cautions": [
+  "HLA-B*1502 (more common in parts of Asia) and previous carbamazepine rash",
+  "Can worsen absence and myoclonic seizures"
+ ],
+ "admin": [
+  "With or without food; tablets may be crushed",
+  "Withdraw gradually"
+ ],
+ "monitor": [
+  "Sodium at baseline, after dose rises and if drowsy or confused",
+  "Rash, especially in the first weeks",
+  "Mood"
+ ],
+ "refs": [
+  "r5_aptiom"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

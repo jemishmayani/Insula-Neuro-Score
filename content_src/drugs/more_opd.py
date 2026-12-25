@@ -333,7 +333,9 @@ M("atorvastatin", "Atorvastatin", "HMG-CoA reductase inhibitor (statin)", ["cere
 IND = {
 "pregabalin": [
     (NEURO, [("Painful diabetic peripheral neuropathy", "first-line option (NICE CG173)"), ("Post-herpetic neuralgia", None), ("Neuropathic pain after spinal cord injury", None),
-             ("Add-on treatment of focal seizures", "children too: weight-based dosing (US label)"), ("Radicular pain and sciatica", "off-label; NICE advises against gabapentinoids for sciatica")]),
+             ("Add-on treatment of focal seizures", "children too: weight-based dosing (US label)"), ("Radicular pain and sciatica", "off-label; NICE advises against gabapentinoids for sciatica"), ("Restless legs syndrome", "off-label")]),
+    (RENAL, [("Itch in chronic kidney disease", "off-label; much lower doses after dialysis")]),
+    (OBS, [("Hot flushes when hormone therapy is unsuitable", "off-label")]),
     (IMM, [("Fibromyalgia", "US label")]),
     (PSY, [("Generalised anxiety disorder", "UK and EU label")]),
 ],

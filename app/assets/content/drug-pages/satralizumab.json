@@ -1,0 +1,84 @@
+{
+ "summary": "Monthly self-injected antibody that prevents attacks of neuromyelitis optica spectrum disorder in people with aquaporin-4 antibodies. It does not treat an acute attack.",
+ "adult": [
+  {
+   "for": "NMOSD, aquaporin-4 antibody positive",
+   "routes": [
+    {
+     "route": "SC",
+     "lines": [
+      "120 mg at weeks 0, 2 and 4",
+      "Then 120 mg every 4 weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Thyroid eye disease (newer US licence)",
+   "routes": [
+    {
+     "route": "SC",
+     "lines": [
+      "Dose is based on body weight: follow the current label"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children in the US; some countries license it from age 12.",
+ "renal": [
+  "Not studied; no change expected in mild impairment"
+ ],
+ "hepatic": [
+  "Not studied; see the label for raised liver enzymes during treatment"
+ ],
+ "pregnancy": [
+  "No adequate human data; antibodies cross the placenta, mostly in the third trimester"
+ ],
+ "lactation": [
+  "No data; weigh benefit against risk"
+ ],
+ "moa": "Blocks soluble and membrane-bound interleukin-6 receptors, lowering plasmablast survival and aquaporin-4 antibody production. It is recycled, which gives a long effect.",
+ "adverse": {
+  "common": [
+   "Colds and headache",
+   "Joint or limb pain",
+   "Rash",
+   "Nausea, fatigue"
+  ],
+  "serious": [
+   "Serious infections, including hepatitis B and tuberculosis reactivation",
+   "Raised liver enzymes",
+   "Neutropenia",
+   "Hypersensitivity"
+  ]
+ },
+ "interactions": [
+  "Live vaccines: avoid during treatment; give at least 4 weeks before starting",
+  "Non-live vaccines: give at least 2 weeks before starting where possible",
+  "Other immunosuppressants: more infection risk"
+ ],
+ "contra": [
+  "Active hepatitis B",
+  "Active or untreated latent tuberculosis",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Any active infection: delay the dose",
+  "C-reactive protein can stay normal during infection"
+ ],
+ "admin": [
+  "Screen for hepatitis B, tuberculosis and liver enzymes before the first dose",
+  "Inject into abdomen or thigh; rotate sites"
+ ],
+ "monitor": [
+  "Liver enzymes every 4 weeks for 3 months, then every 3 months for a year",
+  "Neutrophils 4 to 8 weeks after starting, then regularly",
+  "Signs of infection"
+ ],
+ "refs": [
+  "r5_enspryng"
+ ],
+ "paeds": [],
+ "boxed": []
+}

@@ -769,6 +769,8 @@ IND = {
 "pyridostigmine": [
     (NEURO, [("Myasthenia gravis", "symptomatic; part of initial treatment for most patients")]),
     (NCC, [("Myasthenic weakness in the neuro-ICU", "often withheld while ventilated; distinguish cholinergic crisis")]),
+    (CV, [("Neurogenic orthostatic hypotension and postural tachycardia", "off-label")]),
+    ("Toxicology", [("Pretreatment before soman nerve agent exposure", "US military use only")]),
 ],
 "azathioprine": [
     (NEURO, [("Myasthenia gravis", "steroid-sparing; off-label in the UK"), ("Dermatomyositis and polymyositis", "licensed")]),
@@ -786,7 +788,8 @@ IND = {
     (ONC, [("B-cell non-Hodgkin lymphoma and chronic lymphocytic leukaemia", None)]),
 ],
 "efgartigimod": [
-    (NEURO, [("Generalised myasthenia gravis with acetylcholine receptor antibodies", "add-on; cycles of 4 weekly infusions")]),
+    (NEURO, [("Generalised myasthenia gravis with acetylcholine receptor antibodies", "add-on; cycles of 4 weekly infusions"), ("Chronic inflammatory demyelinating polyneuropathy", "subcutaneous form")]),
+    (HAEM, [("Primary immune thrombocytopenia", "licensed in Japan")]),
 ],
 "cyclophosphamide": [
     (NEURO, [("Severe refractory autoimmune neurological disease, such as CNS vasculitis", "off-label; specialist use")]),
@@ -801,6 +804,7 @@ IND = {
 ],
 "dimethyl-fumarate": [
     (NEURO, [("Relapsing-remitting multiple sclerosis", "oral; monitor lymphocytes")]),
+    ("Dermatology", [("Moderate to severe plaque psoriasis", "a separate European product")]),
 ],
 "teriflunomide": [
     (NEURO, [("Relapsing-remitting multiple sclerosis", "oral; teratogenic, accelerated elimination available")]),
@@ -810,12 +814,14 @@ IND = {
 ],
 "natalizumab": [
     (NEURO, [("Highly active or rapidly evolving severe relapsing-remitting MS", "PML risk stratification")]),
+    ("Gastroenterology", [("Moderate to severe Crohn's disease", "US licence; after other treatments fail, never with immunosuppressants")]),
 ],
 "ocrelizumab": [
     (NEURO, [("Relapsing multiple sclerosis with active disease", None), ("Early primary progressive multiple sclerosis", None)]),
 ],
 "cladribine": [
     (NEURO, [("Highly active relapsing multiple sclerosis", "two short treatment years")]),
+    (HAEM, [("Hairy cell leukaemia", "separate injectable product and dose")]),
 ],
 "pramipexole": [
     (NEURO, [("Parkinson's disease", "monotherapy or with levodopa"), ("Restless legs syndrome", "low doses at night")]),
@@ -917,7 +923,7 @@ TERMS = {
     "azathioprine": ["azathioprine", "Imuran"],
     "mycophenolate-mofetil": ["mycophenolate", "mycophenolate mofetil", "MMF", "CellCept"],
     "rituximab": ["rituximab", "MabThera", "Rituxan"],
-    "efgartigimod": ["efgartigimod", "efgartigimod alfa", "Vyvgart", "FcRn"],
+    "efgartigimod": ["efgartigimod", "efgartigimod alfa", "Vyvgart"],
     "cyclophosphamide": ["cyclophosphamide", "Endoxan"],
     "interferon-beta-1a": ["interferon beta", "interferon beta-1a", "Rebif", "Avonex"],
     "glatiramer": ["glatiramer", "glatiramer acetate", "Copaxone"],

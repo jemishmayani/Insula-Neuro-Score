@@ -37,4 +37,11 @@ CALC = {
         R("Deep block (1–2 post-tetanic counts): 4 mg/kg, actual body weight", "dose", "both", perKg=4, unit="mg", conc=100, concLabel="100 mg/mL"),
         R("Immediate reversal about 3 minutes after rocuronium 1.2 mg/kg: 16 mg/kg (adults only)", "dose", "adult", perKg=16, unit="mg", conc=100, concLabel="100 mg/mL"),
     ],
+    "alfentanil": [
+        R("Blunting the response to intubation, ventilated: 20–50 micrograms/kg IV", "dose", "adult", perKg=[20, 50], unit="micrograms", conc=500, concLabel="500 micrograms/mL"),
+    ],
+    "argatroban": [
+        R("HIT, normal liver function: 2 micrograms/kg/min", "rate", "adult", perKgMin=[2, 2], conc=1, concLabel="1 mg/mL"),
+        R("HIT, moderate or severe liver impairment: 0.5 micrograms/kg/min", "rate", "adult", perKgMin=[0.5, 0.5], conc=1, concLabel="1 mg/mL"),
+    ],
 }

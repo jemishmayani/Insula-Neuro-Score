@@ -91,6 +91,14 @@ test("midazolam paediatric intranasal 0.3 mg/kg capped at 10 mg", () => {
   assert.equal(D.compute(rule("midazolam"), 20).low, 6);
   assert.equal(D.compute(rule("midazolam"), 50).low, 10);
 });
+test("argatroban 2 micrograms/kg/min at 1 mg/mL: 70 kg gives 8.4 mL/h (label table rounds to 8); liver impairment 0.5 gives 2.1", () => {
+  assert.equal(D.round(D.compute(rule("argatroban"), 70).volLow), 8.4);
+  assert.equal(D.round(D.compute(rule("argatroban", 1), 70).volLow), 2.1);
+});
+test("alfentanil 20-50 micrograms/kg at 500 micrograms/mL: 70 kg gives 1400-3500 micrograms, 2.8-7 mL", () => {
+  const r = D.compute(rule("alfentanil"), 70);
+  assert.equal(r.low, 1400); assert.equal(r.high, 3500); assert.equal(D.round(r.volLow), 2.8); assert.equal(D.round(r.volHigh), 7);
+});
 test("bad weights are refused, not guessed", () => {
   for (const w of ["", "abc", "-5", "0", "0.1", "301", "70kg", null, undefined]) assert.equal(D.compute(rule("levetiracetam"), w).ok, false, String(w));
   assert.equal(D.compute(rule("levetiracetam"), "70,5").kg, 70.5);

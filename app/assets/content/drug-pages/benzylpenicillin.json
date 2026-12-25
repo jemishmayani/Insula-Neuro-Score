@@ -1,0 +1,123 @@
+{
+ "summary": "Narrow-spectrum penicillin for proven penicillin-susceptible meningococcal or pneumococcal meningitis and for neurosyphilis. It is not an empirical choice for meningitis because of resistance.",
+ "adult": [
+  {
+   "for": "Meningococcal or susceptible pneumococcal meningitis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "24 million units/day: 2 million units every 2 hours, or 4 million units every 4 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Neurosyphilis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "18 to 24 million units/day: 3 to 4 million units every 4 hours, or by continuous infusion, for 10 to 14 days (CDC)",
+      "The US label range is 12 to 24 million units/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Other serious susceptible infection",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "5 to 24 million units/day in divided doses every 4 to 6 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Suspected meningococcal disease before hospital (UK practice)",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "1.2 g (2 million units) once, without delaying transfer"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Meningitis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "250,000 units/kg/day in equal doses every 4 hours (US label)",
+      "Up to 300,000 to 400,000 units/kg/day in guidelines; maximum 24 million units/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "CrCl under 10 mL/min: full loading dose, then half that dose every 8 to 10 hours",
+  "Uraemic with CrCl above 10 mL/min: full loading dose, then half that dose every 4 to 5 hours"
+ ],
+ "hepatic": [
+  "No change unless kidney function is also poor"
+ ],
+ "pregnancy": [
+  "Safe; the treatment of choice for syphilis in pregnancy"
+ ],
+ "lactation": [
+  "Compatible with breastfeeding"
+ ],
+ "moa": "Binds penicillin-binding proteins and stops cell-wall cross-linking, so growing bacteria burst.",
+ "adverse": {
+  "common": [
+   "Diarrhoea",
+   "Vein irritation",
+   "Rash"
+  ],
+  "serious": [
+   "Anaphylaxis",
+   "Seizures at high dose, mainly in kidney failure",
+   "Hyperkalaemia from the potassium salt",
+   "Jarisch-Herxheimer reaction when treating syphilis",
+   "Haemolytic anaemia, interstitial nephritis"
+  ]
+ },
+ "interactions": [
+  "Probenecid raises levels",
+  "Methotrexate: reduced clearance",
+  "Aminoglycosides: do not mix in the same line"
+ ],
+ "contra": [
+  "Previous anaphylaxis or severe skin reaction to a penicillin"
+ ],
+ "cautions": [
+  "Kidney impairment and epilepsy: seizure risk"
+ ],
+ "admin": [
+  "Potassium salt holds about 1.7 mmol potassium per million units: 24 million units gives about 40 mmol a day",
+  "Infuse large doses slowly",
+  "Never give benzathine penicillin intravenously"
+ ],
+ "monitor": [
+  "Potassium and creatinine",
+  "Seizures and level of consciousness",
+  "CSF follow-up in neurosyphilis as advised"
+ ],
+ "refs": [
+  "r5_peng",
+  "r5_cdc_sti",
+  "tunkel"
+ ],
+ "check": [
+  "The pre-hospital UK dose is from national guidance and was not re-read for this page"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

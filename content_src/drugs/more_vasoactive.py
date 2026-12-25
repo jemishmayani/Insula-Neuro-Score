@@ -294,7 +294,7 @@ TERMS = {
     "adrenaline": ["adrenaline", "epinephrine", "Adrenalin"],
     "phenylephrine": ["phenylephrine"],
     "vasopressin": ["vasopressin", "arginine vasopressin", "Vasostrict"],
-    "dopamine": ["dopamine"],
+    "dopamine": ["dopamine infusion"],
     "dobutamine": ["dobutamine"],
     "milrinone": ["milrinone"],
     "ephedrine": ["ephedrine"],

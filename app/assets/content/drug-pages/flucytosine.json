@@ -1,0 +1,101 @@
+{
+ "summary": "Oral antifungal that enters CSF well. It is always combined, usually with amphotericin B, for cryptococcal meningitis.",
+ "adult": [
+  {
+   "for": "Cryptococcal meningitis, induction",
+   "routes": [
+    {
+     "route": "Oral, with amphotericin B or fluconazole",
+     "lines": [
+      "25 mg/kg every 6 hours (100 mg/kg/day)",
+      "Length depends on the regimen, usually 1 to 2 weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Serious Candida infection",
+   "routes": [
+    {
+     "route": "Oral, in combination",
+     "lines": [
+      "50 to 150 mg/kg/day in 4 divided doses (label range)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Cryptococcal meningitis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "100 mg/kg/day in 4 divided doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "Reduce in all kidney impairment and measure levels",
+  "A common scheme keeps 25 mg/kg per dose: every 12 hours at CrCl 20 to 40 mL/min, every 24 hours at 10 to 20 mL/min"
+ ],
+ "hepatic": [
+  "No set change; monitor liver tests"
+ ],
+ "pregnancy": [
+  "Avoid in the first trimester; specialist advice"
+ ],
+ "lactation": [
+  "Not recommended"
+ ],
+ "moa": "Taken up by fungal cells and turned into 5-fluorouracil, which blocks RNA and DNA synthesis. Resistance appears quickly if it is used alone.",
+ "adverse": {
+  "common": [
+   "Nausea, vomiting, diarrhoea",
+   "Rash",
+   "Raised liver enzymes"
+  ],
+  "serious": [
+   "Marrow suppression",
+   "Colitis",
+   "Liver injury"
+  ]
+ },
+ "interactions": [
+  "Amphotericin B: slows its clearance through kidney injury, so toxicity rises",
+  "Cytarabine: blocks its effect",
+  "Zidovudine, linezolid, ganciclovir: more marrow suppression"
+ ],
+ "contra": [
+  "Known complete DPD (dihydropyrimidine dehydrogenase) deficiency",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Low marrow reserve",
+  "Partial DPD deficiency"
+ ],
+ "boxed": [
+  "Use with extreme caution in kidney impairment, with close monitoring of blood count, kidney and liver"
+ ],
+ "admin": [
+  "Take a few capsules at a time over 15 minutes to reduce nausea",
+  "Some suppliers offer an IV form"
+ ],
+ "monitor": [
+  "Level 2 hours after a dose, 3 to 5 days in: about 30 to 80 mg/L; above 100 mg/L is toxic",
+  "Blood count and creatinine at least twice weekly",
+  "Liver tests"
+ ],
+ "refs": [
+  "r5_flucytosine",
+  "nm_who_crypto",
+  "nm_hiv_oi"
+ ],
+ "check": [
+  "Kidney dose intervals and target levels come from guideline practice and were not re-read for this page"
+ ],
+ "paeds_note": ""
+}

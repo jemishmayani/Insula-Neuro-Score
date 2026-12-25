@@ -1,0 +1,97 @@
+{
+ "summary": "Wake-promoting medicine for narcolepsy, and in some countries for residual sleepiness in sleep apnoea and for shift-work disorder. It is sometimes tried off-label for fatigue after brain injury or in multiple sclerosis, with weak evidence.",
+ "adult": [
+  {
+   "for": "Narcolepsy, or sleepiness despite treatment of sleep apnoea",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "200 mg once daily in the morning",
+      "400 mg/day has been tolerated but gave no consistent extra benefit"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Shift-work disorder (US)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "200 mg about 1 hour before the shift"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Fatigue or sleepiness after brain injury, or in multiple sclerosis (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "100 to 200 mg in the morning; stop if there is no clear benefit"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not approved in children: serious skin reactions were seen in trials.",
+ "renal": [
+  "No clear guidance in severe impairment; use the lowest effective dose"
+ ],
+ "hepatic": [
+  "Severe impairment: halve the dose (100 mg once daily)"
+ ],
+ "pregnancy": [
+  "Avoid: linked to birth defects in registry data"
+ ],
+ "lactation": [
+  "Not recommended"
+ ],
+ "moa": "Blocks dopamine reuptake and indirectly raises noradrenaline, histamine and orexin signalling in wake-promoting areas.",
+ "adverse": {
+  "common": [
+   "Headache",
+   "Nausea",
+   "Anxiety, insomnia",
+   "Dizziness"
+  ],
+  "serious": [
+   "Stevens-Johnson syndrome and DRESS",
+   "Psychosis, mania, suicidal thoughts",
+   "Raised blood pressure, palpitations",
+   "Angioedema, anaphylaxis"
+  ]
+ },
+ "interactions": [
+  "Hormonal contraceptives: reduced effect during and for 1 month after treatment; use another method",
+  "Raises phenytoin, diazepam and warfarin effect (CYP2C19 and 2C9)",
+  "Lowers ciclosporin and other CYP3A4 substrates"
+ ],
+ "contra": [
+  "Hypersensitivity to modafinil or armodafinil",
+  "Uncontrolled hypertension or arrhythmia (European label)"
+ ],
+ "cautions": [
+  "Left ventricular hypertrophy or mitral prolapse with previous stimulant symptoms",
+  "History of psychosis or drug misuse",
+  "Older people: consider a lower dose"
+ ],
+ "admin": [
+  "Take in the morning to protect sleep"
+ ],
+ "monitor": [
+  "Rash, especially in the first 6 weeks: stop at once",
+  "Blood pressure and pulse",
+  "Mood and sleep"
+ ],
+ "refs": [
+  "r5_provigil"
+ ],
+ "check": [
+  "Off-label use after brain injury or in multiple sclerosis rests on small, conflicting trials"
+ ],
+ "paeds": [],
+ "boxed": []
+}

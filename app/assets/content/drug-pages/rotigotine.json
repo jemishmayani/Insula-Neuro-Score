@@ -1,0 +1,113 @@
+{
+ "summary": "Once-daily dopamine agonist patch for Parkinson's disease and restless legs syndrome. Because it needs no swallowing, it is also used when a patient with Parkinson's disease is nil by mouth.",
+ "adult": [
+  {
+   "for": "Parkinson's disease, early stage",
+   "routes": [
+    {
+     "route": "Transdermal patch",
+     "lines": [
+      "Start 2 mg/24 h once daily",
+      "Increase by 2 mg/24 h each week if needed",
+      "Maximum 6 mg/24 h (US label); 8 mg/24 h (UK label)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Parkinson's disease, advanced stage",
+   "routes": [
+    {
+     "route": "Transdermal patch",
+     "lines": [
+      "Start 4 mg/24 h once daily",
+      "Increase by 2 mg/24 h each week; maximum 8 mg/24 h (US label), or 16 mg/24 h with levodopa (UK practice)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Restless legs syndrome, moderate to severe",
+   "routes": [
+    {
+     "route": "Transdermal patch",
+     "lines": [
+      "Start 1 mg/24 h",
+      "Increase by 1 mg/24 h each week; maximum 3 mg/24 h"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Stopping",
+   "routes": [
+    {
+     "route": "Transdermal patch",
+     "lines": [
+      "Parkinson's disease: reduce by no more than 2 mg/24 h, preferably every other day, until stopped"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "No dose change in mild or moderate impairment; not studied in severe impairment"
+ ],
+ "pregnancy": [
+  "Too little human data; use only if the benefit outweighs the risk"
+ ],
+ "lactation": [
+  "May suppress lactation; not advised"
+ ],
+ "moa": "Stimulates D3, D2 and D1 dopamine receptors, replacing some of the lost dopamine signal in the striatum. The patch gives a steady level over 24 hours.",
+ "adverse": {
+  "common": [
+   "Application-site reactions",
+   "Nausea and vomiting",
+   "Sleepiness, dizziness",
+   "Ankle oedema"
+  ],
+  "serious": [
+   "Sudden sleep onset",
+   "Hallucinations and psychosis",
+   "Impulse control disorders",
+   "Postural hypotension",
+   "Withdrawal syndrome if stopped abruptly"
+  ]
+ },
+ "interactions": [
+  "Antipsychotics and metoclopramide: oppose its effect",
+  "Alcohol and sedatives: additive sleepiness",
+  "Levodopa: more dyskinesia; the levodopa dose may need reducing"
+ ],
+ "contra": [
+  "Hypersensitivity to rotigotine or the patch components"
+ ],
+ "cautions": [
+  "Contains sodium metabisulfite: allergic reactions in sulfite-sensitive people",
+  "Delirium or psychosis: worsens confusion"
+ ],
+ "admin": [
+  "Apply to clean, dry, intact skin and press for 30 seconds; rotate sites and do not reuse a site for 14 days",
+  "Remove before MRI or cardioversion: the backing contains aluminium and can burn",
+  "Do not cut the patch; keep heat sources away from it"
+ ],
+ "monitor": [
+  "Lying and standing blood pressure",
+  "Sleepiness, hallucinations and compulsive behaviour",
+  "Skin at the patch site"
+ ],
+ "refs": [
+  "r5_neupro",
+  "r5_rotigotine_uk"
+ ],
+ "check": [
+  "Conversion from levodopa to a patch when nil by mouth uses published calculators, not the label: follow your local Parkinson's protocol"
+ ],
+ "paeds": [],
+ "boxed": []
+}

@@ -1,0 +1,128 @@
+{
+ "summary": "Short-acting alpha blocker. Injected around a leaking noradrenaline line it prevents skin loss; IV it treats catecholamine surges in phaeochromocytoma and, off-label, autonomic dysreflexia.",
+ "adult": [
+  {
+   "for": "Extravasation of noradrenaline or another vasoconstrictor",
+   "routes": [
+    {
+     "route": "Local infiltration",
+     "lines": [
+      "5 to 10 mg in 10 mL sodium chloride 0.9%, injected into the area with a fine needle",
+      "As soon as possible, within 12 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Prevention of skin necrosis",
+   "routes": [
+    {
+     "route": "Added to the infusion",
+     "lines": [
+      "10 mg in each litre of noradrenaline solution; the pressor effect is unchanged"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hypertension in phaeochromocytoma surgery",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "5 mg 1 to 2 hours before surgery, repeated if needed",
+      "5 mg IV during surgery as needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Severe autonomic dysreflexia (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Specialist use after the trigger has been sought and simpler drugs have failed"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Phaeochromocytoma surgery",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "1 mg, repeated if needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Extravasation of a vasoconstrictor",
+   "routes": [
+    {
+     "route": "Local infiltration",
+     "lines": [
+      "0.1 to 0.2 mg/kg, maximum 10 mg"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Use only if clearly needed"
+ ],
+ "lactation": [
+  "No data; weigh benefit against risk"
+ ],
+ "moa": "Blocks alpha-1 and alpha-2 receptors, reversing vasoconstriction. Local infiltration restores skin blood flow within minutes.",
+ "adverse": {
+  "common": [
+   "Hypotension",
+   "Tachycardia, flushing",
+   "Nasal stuffiness, nausea"
+  ],
+  "serious": [
+   "Myocardial infarction",
+   "Stroke or cerebral vasospasm, usually with marked hypotension",
+   "Arrhythmia"
+  ]
+ },
+ "interactions": [
+  "Antihypertensives and PDE5 inhibitors: deeper hypotension",
+  "Adrenaline: blood pressure can fall further; use noradrenaline if a pressor is needed"
+ ],
+ "contra": [
+  "Myocardial infarction (past or present), angina or coronary artery disease",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Brain injury and vasospasm: a fall in blood pressure lowers cerebral perfusion"
+ ],
+ "admin": [
+  "Reconstitute 5 mg with 1 mL water for injection and use at once",
+  "Stop the vasopressor at that site, leave the cannula, aspirate, then infiltrate"
+ ],
+ "monitor": [
+  "Blood pressure and heart rate every few minutes",
+  "Skin colour and perfusion; blanching should clear at once"
+ ],
+ "refs": [
+  "r5_phentolamine",
+  "va_levophed"
+ ],
+ "check": [
+  "The children's extravasation dose is from vasopressor labels and was not re-read for this page"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

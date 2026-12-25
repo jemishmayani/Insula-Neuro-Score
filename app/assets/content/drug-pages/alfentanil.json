@@ -1,0 +1,107 @@
+{
+ "summary": "Very fast, short-acting opioid for brief intense stimuli such as laryngoscopy, skull-pin placement and short procedures.",
+ "adult": [
+  {
+   "for": "Short procedures, breathing spontaneously",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "8 to 20 micrograms/kg, then 3 to 5 micrograms/kg every 5 to 20 minutes, or 0.5 to 1 microgram/kg/min"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Blunting the response to intubation, ventilated",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "20 to 50 micrograms/kg, then 5 to 15 micrograms/kg every 5 to 20 minutes",
+      "Total up to 75 micrograms/kg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Continuous infusion during surgery, ventilated",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 to 75 micrograms/kg, then 0.5 to 3 micrograms/kg/min (average 1 to 1.5)",
+      "Stop 10 to 15 minutes before the end of surgery"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Monitored anaesthesia care",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "3 to 8 micrograms/kg, then 3 to 5 micrograms/kg every 5 to 20 minutes, or 0.25 to 1 microgram/kg/min"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "US label: not recommended under 12 years. Used in children in the UK by anaesthetists.",
+ "renal": [
+  "No change; more free drug in kidney failure, so titrate"
+ ],
+ "hepatic": [
+  "Longer effect: smaller doses and slower repeats"
+ ],
+ "pregnancy": [
+  "Use only if needed; newborn breathing may be depressed after delivery"
+ ],
+ "lactation": [
+  "A single dose passes into milk in tiny amounts; usual to resume when awake"
+ ],
+ "moa": "Mu-opioid agonist. Most of the drug is un-ionised at body pH, so it crosses into the brain faster than fentanyl and wears off sooner.",
+ "adverse": {
+  "common": [
+   "Slow breathing",
+   "Hypotension, bradycardia",
+   "Nausea and vomiting, itching"
+  ],
+  "serious": [
+   "Apnoea",
+   "Chest wall rigidity with fast or large doses",
+   "Serotonin syndrome with interacting drugs"
+  ]
+ },
+ "interactions": [
+  "CYP3A4 inhibitors (erythromycin, clarithromycin, azoles): prolonged breathing depression",
+  "Benzodiazepines, propofol and other sedatives: additive hypotension and breathing depression",
+  "MAO inhibitors: avoid within 14 days"
+ ],
+ "contra": [
+  "Hypersensitivity to alfentanil or other opioids"
+ ],
+ "cautions": [
+  "Raised ICP without controlled ventilation: carbon dioxide rises and so does ICP",
+  "Older or frail patients: reduce the dose"
+ ],
+ "boxed": [
+  "Give only where staff can manage the airway and breathing",
+  "Profound sedation and death with benzodiazepines or other depressants",
+  "CYP3A4 inhibitors can raise levels"
+ ],
+ "admin": [
+  "Give induction doses slowly, over about 3 minutes",
+  "Use lean body weight when more than 20% above ideal weight",
+  "Label syringes: micrograms/mL strengths vary"
+ ],
+ "monitor": [
+  "Oxygen saturation, capnography, blood pressure",
+  "Breathing for some time after the last dose"
+ ],
+ "refs": [
+  "r5_alfentanil"
+ ],
+ "paeds": []
+}

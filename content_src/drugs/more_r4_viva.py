@@ -351,6 +351,7 @@ IND = {
 ],
 "aminolevulinic-acid": [
     (NEURO, [("Fluorescence-guided resection of suspected high-grade glioma", "20 mg/kg orally 2–4 h before induction")]),
+    ("Dermatology", [("Actinic keratosis, with photodynamic therapy", "separate topical products")]),
 ],
 "indocyanine-green": [
     (NEURO, [("Videoangiography in aneurysm and AVM surgery", "off-label in some countries")]),
@@ -409,6 +410,8 @@ IND = {
 ],
 "zinc-acetate": [
     (NEURO, [("Wilson disease, maintenance or presymptomatic", "50 mg elemental zinc three times daily")]),
+    ("Nutrition", [("Zinc deficiency, including acrodermatitis enteropathica", None)]),
+    (PAED, [("Acute diarrhoea in children", "zinc sulfate for 10 to 14 days with oral rehydration (WHO)")]),
 ],
 }
 
@@ -443,7 +446,7 @@ TERMS = {
 "tacrolimus": ["tacrolimus", "Prograf"],
 "amifampridine": ["amifampridine", "3,4-diaminopyridine", "3,4-DAP", "Firdapse"],
 "deflazacort": ["deflazacort", "Emflaza"],
-"corticotropin": ["corticotropin", "ACTH", "tetracosactide", "Acthar"],
+"corticotropin": ["corticotropin", "tetracosactide", "Acthar"],
 "apomorphine": ["apomorphine"],
 "primidone": ["primidone", "Mysoline"],
 "penicillamine": ["penicillamine", "D-penicillamine"],

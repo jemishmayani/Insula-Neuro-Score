@@ -306,7 +306,7 @@ IND = {
     (PAED, [("Migraine prophylaxis in children under 12", "UK SmPC dose")]),
 ],
 "flunarizine": [
-    (NEURO, [("Migraine prophylaxis in frequent and severe attacks", "not FDA approved or UK licensed; licensed in Ireland, Canada and elsewhere")]),
+    (NEURO, [("Migraine prophylaxis in frequent and severe attacks", "not FDA approved or UK licensed; licensed in Ireland, Canada and elsewhere"), ("Vertigo of vestibular origin", "licensed in some countries")]),
 ],
 "candesartan": [
     (NEURO, [("Migraine prophylaxis", "off-label; SIGN 155 target 16 mg daily")]),

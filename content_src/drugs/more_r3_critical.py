@@ -599,7 +599,7 @@ TERMS = {
 "cilostazol": ["cilostazol"],
 "fresh-frozen-plasma": ["fresh frozen plasma", "FFP", "plasma transfusion"],
 "cryoprecipitate": ["cryoprecipitate", "cryo"],
-"platelet-transfusion": ["platelet transfusion", "platelets"],
+"platelet-transfusion": ["platelet transfusion"],
 "fibrinogen-concentrate": ["fibrinogen concentrate"],
 "pralidoxime": ["pralidoxime", "PAM", "2-PAM"],
 "anti-snake-venom": ["anti-snake venom", "antivenom", "ASV"],

@@ -9,7 +9,7 @@ os.makedirs(SHOTS, exist_ok=True); PORT = 8793; U = f"http://localhost:{PORT}/in
 def check(n, c, info=""): results.append((n, bool(c))); print(("PASS " if c else "FAIL ") + n + (f"  [{info}]" if info and not c else ""))
 DATA = json.load(open(os.path.join(ROOT, "content", "drugs.json"), encoding="utf-8"))
 PAGES = os.path.join(ROOT, "content", "drug-pages")
-ORDER = ["adult", "paeds", "calc", "organ", "preg", "moa", "ae", "inter", "warn", "admin", "monitor", "uses", "related", "verify", "sources"]
+ORDER = ["uses", "adult", "paeds", "calc", "organ", "preg", "moa", "ae", "inter", "warn", "admin", "monitor", "related", "verify", "sources"]
 MUST = ["adult", "organ", "preg", "moa", "ae", "inter", "warn", "admin", "monitor", "uses", "sources"]
 OPEN = lambda k: f"#acc-{k} > summary"
 
@@ -59,8 +59,8 @@ async def main():
                 ok = all(k in secs for k in MUST) and secs == [k for k in ORDER if k in secs]
                 ok &= ("calc" in secs) == bool(d.get("calc"))
                 ok &= (await pg.locator(".mono-hero .status-pill").count()) == 1 and (await pg.locator(".mono-hero [data-ptab]").count()) == 0
-                ok &= await pg.locator(".drug-page details.acc[open]").evaluate_all("es => es.map(e => e.id)") == ["acc-adult"]
-                ok &= (await pg.locator(".mono-hero .alert-chip").count()) == len(d["alerts"])
+                ok &= await pg.locator(".drug-page details.acc[open]").evaluate_all("es => es.map(e => e.id)") == ["acc-uses", "acc-adult"]
+                ok &= (await pg.locator(".mono-hero .alert-chip").count()) == (1 if d["alerts"] else 0)
                 ok &= (await pg.locator(".mono .banner").count()) == 0
                 ok &= (await pg.locator("#acc-adult .dz").count()) >= 1
                 ok &= (await pg.locator(".ind-group").count()) == len(d["indications"]) >= 1
@@ -69,7 +69,7 @@ async def main():
                 links = d.get("links", {}).get("scores", []) + d.get("links", {}).get("consent", [])
                 ok &= (await pg.locator('.mono a[href^="#/calculate/s/"], .mono a[href^="#/consent/p/"]').count()) == len(links)
                 ok &= (await pg.locator('.mono a[href^="#/drugs/t/"]').count()) >= len(d["topics"])
-                check(f"{d['id']}: hero, folding sections in order, adult dosing open, alerts, uses, links, sources, no overflow", ok, str(secs))
+                check(f"{d['id']}: hero, folding sections in order, indications and adult dosing open, one alert indicator, uses, links, sources, no overflow", ok, str(secs))
             # ---- Expand all ----
             await pg.goto(U + "#/drugs/d/mannitol"); await pg.wait_for_selector(".drug-summary")
             await pg.click("[data-act=acc-all]")
@@ -89,9 +89,16 @@ async def main():
             await pg.click(".mono-hero .alert-chip"); await pg.wait_for_timeout(100)
             check("Android back closes the alert first", await pg.evaluate("window.handleBack()") and not await pg.evaluate("document.getElementById('alert-dialog').open") and "hypertonic-saline" in await pg.evaluate("location.hash"))
             await pg.goto(U + "#/drugs/d/nimodipine"); await pg.wait_for_selector(".drug-summary")
-            await pg.click(".mono-hero .alert-chip >> text=Wrong-route"); await pg.wait_for_timeout(200)
+            await pg.click(".mono-hero .alert-chip"); await pg.wait_for_timeout(200)
+            check("several alerts share one indicator, each named in the detail", "2 safety alerts" in await pg.locator(".mono-hero .alert-chip").inner_text() and await pg.locator("#alert-dialog .alert-item b").count() == 2)
             check("nimodipine wrong-route alert explains the IV danger", "intravenously" in await pg.locator("#alert-dialog").inner_text())
             await pg.click("#alert-dialog [data-alert-close]")
+            await pg.goto(U + "#/drugs/d/lomustine"); await pg.wait_for_selector(".drug-summary"); await pg.click(OPEN("warn"))
+            check("boxed warning is plain text, not a coloured panel", "Boxed warning" in await pg.locator("#acc-warn .acc-label").all_inner_texts() or "BOXED WARNING" in await pg.locator("#acc-warn .acc-label").all_inner_texts())
+            check("everyday words are not linked as drugs (platelets, dopamine agonist)", await pg.locator('a.xref[href="#/drugs/d/platelet-transfusion"]').count() == 0)
+            await pg.goto(U + "#/drugs/t/neuro-oncology"); await pg.wait_for_selector(".drug-topic")
+            check("protocol text links the new drugs", await pg.locator('a.xref[href="#/drugs/d/vorasidenib"]').count() == 1 and await pg.locator('a.xref[href="#/drugs/d/lomustine"]').count() == 1)
+            await pg.goto(U + "#/drugs/d/nimodipine"); await pg.wait_for_selector(".drug-summary")
             check("nimodipine shows that no weight-based dose applies", await pg.locator("#dose-kg").count() == 0)
             # ---- weight helper ----
             await pg.goto(U + "#/drugs/d/levetiracetam"); await pg.wait_for_selector("#dose-kg", state="attached"); await pg.click(OPEN("calc"))

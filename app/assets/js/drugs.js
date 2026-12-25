@@ -48,6 +48,7 @@
       if (TERM[word.toUpperCase()] && word !== word.toUpperCase() && !TERM[word.toLowerCase()]) id = null;   // abbreviations match exactly
       var at = m.index + m[1].length;
       if (!id || id === self || LINKED[id]) continue;
+      if (/^[\s-]*(V2|receptor|agonist|antagonist)/i.test(text.slice(at + word.length))) continue;   // the body's own hormone, not the medicine
       LINKED[id] = true;
       out += esc(text.slice(last, at)) + '<a class="xref" href="#/drugs/d/' + esc(id) + '" data-nav>' + esc(word) + "</a>";
       last = at + word.length;
@@ -60,9 +61,10 @@
   var ALERT_LABEL = { high_alert: "High-alert medicine", lasa: "Look-alike name", route: "Wrong-route danger", boxed: "Boxed warning", pregnancy: "Pregnancy risk", dose_unit: "Dose-unit confusion" };
   function alertChips(m) {
     if (!m.alerts || !m.alerts.length) return "";
-    return '<div class="alert-chips" aria-label="Safety alerts">' + m.alerts.map(function (a) {
-      return UI.AlertChip({ label: ALERT_LABEL[a.type] || "Alert", title: (ALERT_LABEL[a.type] || "Alert") + ": " + m.name, items: [{ text: a.text }] });
-    }).join("") + "</div>";
+    // one quiet indicator per drug, whatever the number of alerts; the full text of each opens on tap
+    var one = m.alerts.length === 1, first = ALERT_LABEL[m.alerts[0].type] || "Alert";
+    return '<div class="alert-chips">' + UI.AlertChip({ label: one ? first : m.alerts.length + " safety alerts", title: m.name + ": " + (one ? first.toLowerCase() : "safety alerts"),
+      items: m.alerts.map(function (a) { return { label: one ? "" : ALERT_LABEL[a.type] || "Alert", text: a.text }; }) }) + "</div>";
   }
   function alertMark(m) {
     return m.alerts && m.alerts.length ? '<span class="alert-mark" title="Has safety alerts" aria-label="Has safety alerts">' + UI.icon("warning") + "</span>" : "";
@@ -328,10 +330,10 @@
     return h;
   }
   /* ---------------- full drug page (v0.30) ----------------
-     One tinted summary, then folding sections in a fixed order, like a printed drug reference: adult dosing by indication
-     and route, children, kidney and liver, pregnancy and breastfeeding, how it works, side effects, interactions,
-     contraindications and warnings, how to give it, monitoring, all uses, related pages and sources.
-     The page text loads from content/drug-pages/<id>.json when the drug is opened. Adult dosing starts open. */
+     One tinted summary, then folding sections in a fixed order, like a printed drug reference: indications across all
+     specialties, adult dosing by indication and route, children, kidney and liver, pregnancy and breastfeeding, how it works, side effects, interactions,
+     contraindications and warnings, how to give it, monitoring, related pages and sources.
+     The page text loads from content/drug-pages/<id>.json when the drug is opened. Indications and adult dosing start open. */
   var PAGES = {};
   function loadPage(id, loadJSON) {
     if (PAGES[id]) return Promise.resolve(PAGES[id]);
@@ -358,6 +360,7 @@
     var refs = pg.refs.concat(m.refs || []).filter(function (x, i, a) { return a.indexOf(x) === i && DATA.sources[x]; });
     var proto = topicChips(m);
     var secs = [
+      acc("uses", "Indications", indications(m), true),
       acc("adult", "Adult dosage", (proto ? '<p class="acc-see">See also ' + m.topics.map(function (id) { var t = DATA.byId[id]; return t ? '<a class="xref" href="#/drugs/t/' + esc(id) + '" data-nav>' + esc(topicShort(t)) + "</a>" : ""; }).join(", ") + "</p>" : "") + doseTree(pg.adult, self), true),
       acc("paeds", "Children's dosage", (pg.paeds_note ? '<p class="acc-note">' + esc(pg.paeds_note) + "</p>" : "") + doseTree(pg.paeds || [], self)),
       m.calc && m.calc.length ? acc("calc", "Weight-based dose", '<div class="mono-sec">' + helperBody(m) + "</div>") : "",
@@ -366,11 +369,10 @@
       acc("moa", "How it works", '<p class="acc-p">' + lk(pg.moa, self) + "</p>" + (m.pk && m.pk.length ? labelled("Pharmacokinetics", pairs(m.pk, "", self)) : "")),
       acc("ae", "Side effects", labelled("Common", bullets(pg.adverse.common, self)) + labelled("Serious", bullets(pg.adverse.serious, self, "is-serious"))),
       acc("inter", "Interactions", bullets(pg.interactions, self)),
-      acc("warn", "Contraindications and warnings", (pg.boxed && pg.boxed.length ? '<div class="boxed"><p class="boxed-h">' + UI.icon("warning") + " Boxed warning</p>" + bullets(pg.boxed, self) + "</div>" : "") +
+      acc("warn", "Contraindications and warnings", labelled("Boxed warning", bullets(pg.boxed, self)) +
         labelled("Do not use", bullets(pg.contra, self)) + labelled("Use with care", bullets(pg.cautions, self))),
       acc("admin", "How to give it", bullets(pg.admin, self)),
       acc("monitor", "Monitoring", bullets(pg.monitor, self)),
-      acc("uses", "All uses", indications(m)),
       acc("related", "Related", related(m)),
       acc("verify", "Points to verify", bullets(pg.check, self)),
       acc("sources", "Sources", '<ol class="drug-sources">' + refs.map(function (s) { return "<li>" + esc(DATA.sources[s]) + "</li>"; }).join("") + "</ol>" +

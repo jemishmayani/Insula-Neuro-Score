@@ -1,0 +1,119 @@
+{
+ "summary": "Injected vitamin B12 for deficiency, including subacute combined degeneration of the cord and neuropathy. In gram doses it is the antidote to cyanide.",
+ "adult": [
+  {
+   "for": "B12 deficiency with neurological involvement",
+   "routes": [
+    {
+     "route": "IM",
+     "lines": [
+      "1 mg on alternate days for as long as improvement continues",
+      "Then 1 mg every 2 months"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "B12 deficiency without neurological involvement",
+   "routes": [
+    {
+     "route": "IM",
+     "lines": [
+      "250 micrograms to 1 mg on alternate days for 1 to 2 weeks",
+      "Then 250 micrograms weekly until the blood count is normal",
+      "Maintenance 1 mg every 2 to 3 months"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Cyanide poisoning",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "5 g over 15 minutes; a second 5 g may be given (total 10 g)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "B12 deficiency",
+   "routes": [
+    {
+     "route": "IM",
+     "lines": [
+      "Same schedule as adults (UK label)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Cyanide poisoning",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "70 mg/kg, maximum 5 g"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No dose change for deficiency"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Safe for proven deficiency"
+ ],
+ "lactation": [
+  "Compatible with breastfeeding"
+ ],
+ "moa": "Restores the cofactor for methionine synthase and methylmalonyl-CoA mutase, needed for myelin and DNA. In poisoning it binds cyanide to form cyanocobalamin, which is passed in urine.",
+ "adverse": {
+  "common": [
+   "Injection-site pain",
+   "Itching, rash",
+   "Red skin and urine for days after cyanide doses"
+  ],
+  "serious": [
+   "Anaphylaxis",
+   "Hypokalaemia early in treatment of severe anaemia",
+   "Raised blood pressure and kidney injury with gram doses"
+  ]
+ },
+ "interactions": [
+  "Nitrous oxide inactivates vitamin B12: avoid it in deficiency",
+  "Metformin and long-term acid suppression cause deficiency",
+  "Red colour after gram doses interferes with colorimetric laboratory tests and with haemodialysis sensors"
+ ],
+ "contra": [
+  "Hypersensitivity to cobalamins or cobalt"
+ ],
+ "cautions": [
+  "Do not give folic acid alone when B12 deficiency is possible: neurological damage can progress"
+ ],
+ "admin": [
+  "Do not wait for results if cord or optic nerve signs are present: take blood, then treat"
+ ],
+ "monitor": [
+  "Neurological examination",
+  "Blood count and reticulocytes at 7 to 10 days",
+  "Potassium in severe anaemia"
+ ],
+ "refs": [
+  "r5_cobalin",
+  "r5_cyanokit"
+ ],
+ "check": [
+  "Cyanide doses come from the Cyanokit label and were not re-read for this page",
+  "Indian practice often uses methylcobalamin or cyanocobalamin with different schedules"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

@@ -1,0 +1,112 @@
+{
+ "summary": "Oral nitrosourea for primary brain tumours, given as a single dose every 6 weeks. It is a standard option for recurrent glioblastoma and part of the PCV regimen for oligodendroglioma.",
+ "adult": [
+  {
+   "for": "Brain tumours, single agent",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "130 mg/m² as ONE dose every 6 weeks",
+      "Lower doses when marrow reserve is poor or with other marrow-suppressing drugs",
+      "Repeat only when platelets and white cells have recovered"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "PCV regimen with procarbazine and vincristine",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Commonly 110 mg/m² on day 1 of each 6-week cycle"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hodgkin lymphoma, after progression",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "130 mg/m² every 6 weeks, in combination"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Brain tumours (US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "130 mg/m² as one dose every 6 weeks; specialist use only"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "Reduce or avoid in significant impairment: active metabolites are passed by the kidney"
+ ],
+ "hepatic": [
+  "No set adjustment; monitor liver tests"
+ ],
+ "pregnancy": [
+  "Can harm the fetus: avoid, and use effective contraception"
+ ],
+ "lactation": [
+  "Do not breastfeed"
+ ],
+ "moa": "Adds alkyl groups to DNA and RNA and forms cross-links between strands, stopping cell division. Tumours with a methylated MGMT promoter respond better.",
+ "adverse": {
+  "common": [
+   "Nausea and vomiting 3 to 6 hours after the dose",
+   "Fatigue",
+   "Low platelets, then low white cells"
+  ],
+  "serious": [
+   "Delayed marrow suppression at 4 to 6 weeks, lasting 1 to 2 weeks and cumulative",
+   "Lung fibrosis, mostly above a total of 1100 mg/m²",
+   "Second cancers (leukaemia)",
+   "Kidney and liver injury"
+  ]
+ },
+ "interactions": [
+  "Other marrow-suppressing drugs: deeper, longer cytopenias",
+  "Live vaccines: avoid"
+ ],
+ "contra": [
+  "Hypersensitivity to nitrosoureas"
+ ],
+ "cautions": [
+  "Low blood counts",
+  "Existing lung disease or low lung function"
+ ],
+ "boxed": [
+  "Delayed, dose-related and cumulative marrow suppression, which can be fatal",
+  "Fatal overdose has happened when doses were repeated early: prescribe and dispense only one dose at a time"
+ ],
+ "admin": [
+  "Take on an empty stomach at bedtime, with an antiemetic first",
+  "A single dose may combine capsules of different strengths: explain that they are all taken once",
+  "Cytotoxic: do not open capsules"
+ ],
+ "monitor": [
+  "Full blood count weekly for at least 6 weeks after each dose",
+  "Lung function at baseline and during treatment",
+  "Liver and kidney tests; total lifetime dose"
+ ],
+ "refs": [
+  "r5_gleostine",
+  "p4_eano_glioma"
+ ],
+ "check": [
+  "The PCV dose is the one used in the oligodendroglioma trials; confirm it against your oncology protocol"
+ ],
+ "paeds_note": ""
+}

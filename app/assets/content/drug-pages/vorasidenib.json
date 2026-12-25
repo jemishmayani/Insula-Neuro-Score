@@ -1,0 +1,81 @@
+{
+ "summary": "Brain-penetrant oral targeted treatment for grade 2 astrocytoma or oligodendroglioma with an IDH1 or IDH2 mutation after surgery. It can delay the need for radiotherapy and chemotherapy.",
+ "adult": [
+  {
+   "for": "Grade 2 IDH-mutant astrocytoma or oligodendroglioma, after surgery",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "40 mg once daily until progression or unacceptable toxicity",
+      "Dose steps for toxicity: 20 mg, then 10 mg once daily; stop if 10 mg is not tolerated"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Same indication, age 12 and over",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "40 kg or more: 40 mg once daily",
+      "Under 40 kg: 20 mg once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No change down to CrCl about 40 mL/min; not studied below that"
+ ],
+ "hepatic": [
+  "No change in mild or moderate impairment; not studied in severe impairment"
+ ],
+ "pregnancy": [
+  "Can harm the fetus: avoid"
+ ],
+ "lactation": [
+  "Do not breastfeed during treatment and for 2 months after"
+ ],
+ "moa": "Blocks mutant IDH1 and IDH2 enzymes, lowering 2-hydroxyglutarate, the abnormal metabolite that keeps tumour cells immature and dividing.",
+ "adverse": {
+  "common": [
+   "Fatigue, headache",
+   "Musculoskeletal pain",
+   "Diarrhoea, nausea"
+  ],
+  "serious": [
+   "Liver injury with raised transaminases",
+   "Seizures (also part of the disease)"
+  ]
+ },
+ "interactions": [
+  "CYP1A2 inhibitors (fluvoxamine, ciprofloxacin): avoid, raised level",
+  "CYP1A2 inducers and tobacco smoking: avoid, lower level",
+  "Hormonal contraceptives may fail: use a non-hormonal method",
+  "May lower levels of CYP3A4 substrates"
+ ],
+ "contra": [
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Existing liver disease"
+ ],
+ "admin": [
+  "Confirm an IDH1 or IDH2 mutation before starting",
+  "With or without food; swallow whole with water"
+ ],
+ "monitor": [
+  "Liver tests before starting, every 2 weeks for 2 months, monthly for 2 years, then as needed",
+  "MRI and seizure control"
+ ],
+ "refs": [
+  "r5_voranigo",
+  "r5_indigo"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

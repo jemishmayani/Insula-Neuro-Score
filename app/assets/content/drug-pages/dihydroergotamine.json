@@ -1,0 +1,94 @@
+{
+ "summary": "Injected or nasal ergot for severe or prolonged migraine and for cluster headache. It constricts blood vessels, so vascular disease must be excluded first.",
+ "adult": [
+  {
+   "for": "Acute migraine or cluster headache",
+   "routes": [
+    {
+     "route": "IM or SC",
+     "lines": [
+      "1 mg; repeat every hour if needed",
+      "Maximum 3 mg in 24 hours and 6 mg in a week"
+     ]
+    },
+    {
+     "route": "IV",
+     "lines": [
+      "1 mg; repeat every hour if needed",
+      "Maximum 2 mg in 24 hours and 6 mg in a week"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Status migrainosus",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Repeated 8-hourly courses are used in some inpatient headache units, with an antiemetic first: follow the unit protocol and the weekly limit"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children.",
+ "renal": [
+  "Contraindicated in severe impairment"
+ ],
+ "hepatic": [
+  "Contraindicated in severe impairment"
+ ],
+ "pregnancy": [
+  "Contraindicated: uterine contraction and reduced placental flow"
+ ],
+ "lactation": [
+  "Contraindicated"
+ ],
+ "moa": "Activates 5-HT1B and 5-HT1D receptors, narrowing dilated meningeal vessels and reducing release of inflammatory peptides from trigeminal nerve endings.",
+ "adverse": {
+  "common": [
+   "Nausea and vomiting",
+   "Tingling, flushing, dizziness",
+   "Injection-site reaction"
+  ],
+  "serious": [
+   "Coronary spasm and myocardial infarction",
+   "Limb or cerebral ischaemia",
+   "Stroke",
+   "Pleural, retroperitoneal or valve fibrosis with long use"
+  ]
+ },
+ "interactions": [
+  "Strong CYP3A4 inhibitors (macrolides, azoles, protease inhibitors): contraindicated",
+  "Triptans and other ergots: not within 24 hours",
+  "Vasoconstrictors and beta blockers: more vasoconstriction"
+ ],
+ "contra": [
+  "Ischaemic heart disease, coronary spasm, peripheral arterial disease",
+  "Uncontrolled hypertension",
+  "Hemiplegic migraine or migraine with brainstem aura",
+  "Sepsis, recent vascular surgery",
+  "Severe kidney or liver disease",
+  "Pregnancy and breastfeeding"
+ ],
+ "cautions": [
+  "Cardiac risk factors: give the first dose under supervision"
+ ],
+ "boxed": [
+  "Serious or life-threatening limb and cerebral ischaemia when given with strong CYP3A4 inhibitors"
+ ],
+ "admin": [
+  "Give an antiemetic before IV doses",
+  "Start early in the attack"
+ ],
+ "monitor": [
+  "Blood pressure, chest pain and limb perfusion",
+  "ECG after the first dose if there are risk factors",
+  "Total dose per day and per week"
+ ],
+ "refs": [
+  "r5_dhe"
+ ],
+ "paeds": []
+}

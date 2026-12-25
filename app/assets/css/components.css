@@ -450,7 +450,7 @@ ol.sources { margin: 0; padding-left: var(--space-5); font-size: var(--text-sm);
 /* ================= Phase 7: Guide experience ================= */
 .guide-nav.top { display: flex; align-items: center; justify-content: space-between; gap: var(--space-3); margin-top: var(--space-4); }
 .guide-nav.top .btn { flex: 0 1 auto; }
-.g-jump { font-size: var(--text-sm); font-weight: var(--weight-bold); text-decoration: none; min-height: 40px; display: inline-flex; align-items: center; }
+.g-jump { font-size: var(--text-sm); font-weight: var(--weight-bold); text-decoration: none; min-height: 44px; min-width: 44px; display: inline-flex; align-items: center; }
 .g-box { border: var(--border-width) solid var(--tone); border-left: 4px solid var(--tone); background: var(--tone-container); border-radius: var(--radius-md); padding: var(--space-3) var(--space-4); margin: var(--space-2) 0; }
 .g-box p { margin: var(--space-1) 0 0; } .g-box p:first-child { margin-top: 0; }
 .g-box-title { display: block; font-size: var(--text-sm); color: var(--tone); margin-bottom: var(--space-1); }
@@ -1254,7 +1254,7 @@ a.xref { color: var(--color-primary-text); font-weight: var(--weight-semibold); 
 /* app-wide search (v0.29): filter chips, grouped results, "Show all" */
 .search-filter { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 0 var(--space-2); padding: 2px 0 var(--space-1); }
 .search-filter::-webkit-scrollbar { display: none; }
-.search-filter .chip { flex: none; white-space: nowrap; min-height: 40px; border-width: var(--border-width); border-color: var(--color-rule); }
+.search-filter .chip { flex: none; white-space: nowrap; min-height: var(--touch-target); border-width: var(--border-width); border-color: var(--color-rule); }
 .search-filter .chip[aria-pressed="true"] { background: var(--color-primary-container); border-color: var(--color-primary-text); color: var(--color-primary-text); }
 .search-filter .chip[aria-pressed="true"] .n { color: inherit; }
 #search-results .section + .section { margin-top: var(--space-4); }
@@ -1284,7 +1284,7 @@ a.xref { color: var(--color-primary-text); font-weight: var(--weight-semibold); 
 .drug-summary { margin: var(--space-3) 0 var(--space-2); padding: var(--space-4); border-radius: var(--radius-lg); background: var(--color-accent-container);
   color: var(--color-text); font-size: var(--text-md); line-height: 1.55; }
 .acc-tools { display: flex; justify-content: flex-end; margin: var(--space-2) 0; }
-.acc-all { border: 0; background: none; color: var(--color-accent-text); font: inherit; font-size: var(--text-sm); font-weight: var(--weight-semibold); padding: var(--space-2) var(--space-1); cursor: pointer; min-height: 40px; }
+.acc-all { border: 0; background: none; color: var(--color-accent-text); font: inherit; font-size: var(--text-sm); font-weight: var(--weight-semibold); padding: var(--space-2) var(--space-1); cursor: pointer; min-height: var(--touch-target); }
 .acc-group { background: var(--color-surface); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden; }
 details.acc { border-top: var(--border-width) solid var(--color-rule, var(--color-border)); }
 details.acc:first-child { border-top: 0; }
@@ -1310,9 +1310,6 @@ details.acc[open] > summary { color: var(--color-accent-text); }
 .dz-for { margin: 0 0 var(--space-2); font-size: 1rem; font-weight: var(--weight-semibold); color: var(--color-text); }
 .dz-route { margin: 0 0 var(--space-3) var(--space-1); }
 .dz-route:last-child { margin-bottom: 0; }
-.boxed { margin: 0 0 var(--space-4); padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); background: var(--color-error-container); }
-.boxed-h { margin: 0 0 var(--space-1); display: flex; align-items: center; gap: var(--space-2); font-weight: var(--weight-bold); color: var(--color-error); }
-.boxed-h svg { width: 18px; height: 18px; }
 .acc-body .drug-pairs { margin: 0; }
 .acc-body .ind-groups { margin: 0; }
 .acc-body .mono-sec { border: 0; padding: 0; margin: 0; background: none; }

@@ -3,6 +3,30 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.33.0] - 2026-12-25
+### Added
+- **20 more drugs (272 in all)**, chosen from medicines the app's own protocols and exam notes name without a page, or that daily practice uses:
+  - **Neurology:** rotigotine, selegiline, eslicarbazepine, rimegepant, dihydroergotamine, satralizumab, hydroxocobalamin (vitamin B12) and modafinil.
+  - **Neurosurgery and neuro-oncology:** lomustine and vorasidenib.
+  - **Neurocritical care, infection and stroke:** argatroban, polymyxin B, flucytosine, benzylpenicillin and edoxaban.
+  - **Neurotrauma and vasopressor safety:** phentolamine, including the antidote dose for leaking noradrenaline.
+  - **Neuro anaesthesia:** alfentanil, remimazolam, levobupivacaine and aprepitant.
+  - The main adult dose of each was checked against its US label or UK product summary on 25 December 2026. Points not re-read that day are listed under Points to verify where they affect a dose.
+- **Weight-based helpers** for argatroban (mL/h, with the lower rate for liver impairment) and alfentanil.
+- **New points in 10 protocols** that name and link these drugs, for example lomustine and vorasidenib in the glioma page and polymyxin B in the drain infection page.
+
+### Changed
+- **Indications come first and start open** on every drug page, grouped by specialty. They were near the bottom under "All uses".
+- **One quiet alert indicator per drug:** a drug with several alerts shows, for example, "3 safety alerts"; tap it to read each one. The red boxed-warning panel is now plain text under Contraindications and warnings.
+- **More non-neurological indications** for drugs that listed only neurological ones: cladribine, natalizumab, dimethyl fumarate, efgartigimod, pyridostigmine, gabapentin, flunarizine, aminolevulinic acid and zinc.
+
+### Fixed
+- Everyday words no longer link to drug pages: "platelets" opened platelet transfusion, and "dopamine agonist" opened the dopamine infusion page.
+- The Expand all button and the search filter chips are taller, so they are easier to tap.
+
+### Review status
+- All drug content, including these 20 pages, is **pending pharmacist and clinician review**.
+
 ## [0.32.0] - 2026-12-22
 ### Added
 - **Back up or move settings:** Settings, History and data has Export settings and Import settings. The file holds your preferences, saved hospitals and doctors with their letterheads, favourites and recent items, never patient details, so a new phone or a reinstall can get them back (Android backups do not include the app). On Android the file is saved where you choose with the system Save to picker. An import asks first, checks every value, refuses files that are not a backup or come from a newer app, and keeps your settings if the new ones do not fit.

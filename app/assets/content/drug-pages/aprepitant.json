@@ -1,0 +1,92 @@
+{
+ "summary": "Long-acting antiemetic that blocks substance P. A single tablet before anaesthesia prevents nausea and vomiting after surgery without sedation or QT prolongation, which suits craniotomy.",
+ "adult": [
+  {
+   "for": "Prevention of postoperative nausea and vomiting",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "40 mg within 3 hours before induction"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Prevention of chemotherapy-induced nausea and vomiting",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "125 mg on day 1, one hour before chemotherapy, then 80 mg on days 2 and 3",
+      "With dexamethasone and a 5-HT3 antagonist"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Chemotherapy-induced nausea and vomiting, age 12 and over",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "As adults: 125 mg on day 1, then 80 mg on days 2 and 3"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established for postoperative nausea and vomiting in children.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "No change in mild or moderate impairment; little data in severe impairment"
+ ],
+ "pregnancy": [
+  "Too little data; avoid unless needed"
+ ],
+ "lactation": [
+  "No data; weigh benefit against risk"
+ ],
+ "moa": "Blocks neurokinin-1 receptors for substance P in the vomiting centre and the nucleus of the solitary tract.",
+ "adverse": {
+  "common": [
+   "Fatigue",
+   "Constipation or diarrhoea",
+   "Hiccups, headache"
+  ],
+  "serious": [
+   "Hypersensitivity, including anaphylaxis",
+   "Stevens-Johnson syndrome (rare)"
+  ]
+ },
+ "interactions": [
+  "Dexamethasone and methylprednisolone levels rise with the chemotherapy regimen: reduce the steroid dose used as an antiemetic",
+  "Hormonal contraceptives: reduced effect for 28 days; use a back-up method",
+  "Warfarin: check the INR 7 to 10 days later",
+  "Pimozide: contraindicated",
+  "Phenytoin, carbamazepine and rifampicin lower its level"
+ ],
+ "contra": [
+  "Use with pimozide",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Not studied for vomiting that has already started"
+ ],
+ "admin": [
+  "With or without food; swallow whole"
+ ],
+ "monitor": [
+  "Nausea scores and rescue antiemetic use",
+  "INR in patients on warfarin"
+ ],
+ "refs": [
+  "r5_aprepitant",
+  "p3_gan2020"
+ ],
+ "boxed": []
+}

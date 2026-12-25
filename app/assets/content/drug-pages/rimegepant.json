@@ -1,0 +1,78 @@
+{
+ "summary": "Orally dissolving CGRP blocker that both treats a migraine attack and, taken every other day, prevents episodic migraine. It does not constrict blood vessels.",
+ "adult": [
+  {
+   "for": "Acute migraine, with or without aura",
+   "routes": [
+    {
+     "route": "Orally disintegrating tablet",
+     "lines": [
+      "75 mg as needed",
+      "Maximum 75 mg in 24 hours",
+      "Safety of more than 18 doses in 30 days is not established"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Prevention of episodic migraine",
+   "routes": [
+    {
+     "route": "Orally disintegrating tablet",
+     "lines": [
+      "75 mg every other day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children.",
+ "renal": [
+  "No change in mild to severe impairment; avoid in end-stage disease (CrCl under 15 mL/min)"
+ ],
+ "hepatic": [
+  "No change in mild or moderate impairment; avoid in severe impairment (Child-Pugh C)"
+ ],
+ "pregnancy": [
+  "Too little human data; avoid unless clearly needed"
+ ],
+ "lactation": [
+  "Relative infant dose under 1%; weigh benefit and risk"
+ ],
+ "moa": "Blocks the receptor for calcitonin gene-related peptide, a peptide released from trigeminal nerve endings during migraine.",
+ "adverse": {
+  "common": [
+   "Nausea",
+   "Abdominal pain and indigestion"
+  ],
+  "serious": [
+   "Hypersensitivity, including breathlessness and severe rash, sometimes days after the dose",
+   "New or worse hypertension",
+   "Raynaud's phenomenon"
+  ]
+ },
+ "interactions": [
+  "Strong CYP3A4 inhibitors (clarithromycin, itraconazole): avoid",
+  "Moderate CYP3A4 or strong P-gp inhibitors: no second dose within 48 hours",
+  "CYP3A4 inducers (carbamazepine, phenytoin, rifampicin): avoid, loss of effect"
+ ],
+ "contra": [
+  "Hypersensitivity to rimegepant"
+ ],
+ "cautions": [
+  "Recent major cardiovascular events: little trial experience"
+ ],
+ "admin": [
+  "Open the blister with dry hands; place on or under the tongue; no water needed",
+  "With or without food"
+ ],
+ "monitor": [
+  "Headache days per month and days of acute medicine use",
+  "Blood pressure"
+ ],
+ "refs": [
+  "r5_nurtec"
+ ],
+ "paeds": [],
+ "boxed": []
+}

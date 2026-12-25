@@ -1,0 +1,107 @@
+{
+ "summary": "The S-form of bupivacaine, with a similar block and somewhat less heart toxicity. It is used for scalp blocks, nerve blocks, epidurals and wound infiltration.",
+ "adult": [
+  {
+   "for": "Nerve block, infiltration or epidural",
+   "routes": [
+    {
+     "route": "By the block being done",
+     "lines": [
+      "Maximum single dose 150 mg",
+      "Maximum 400 mg in 24 hours",
+      "Reduce in older, frail or small patients"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Scalp block for craniotomy",
+   "routes": [
+    {
+     "route": "Infiltration around scalp nerves",
+     "lines": [
+      "2.5 to 5 mg/mL, within the total limit; count any local anaesthetic the surgeon adds"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Epidural pain relief",
+   "routes": [
+    {
+     "route": "Epidural infusion",
+     "lines": [
+      "0.625 to 1.25 mg/mL solutions, by unit protocol, within 400 mg in 24 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Ilioinguinal or iliohypogastric block, from 6 months (UK label)",
+   "routes": [
+    {
+     "route": "Infiltration",
+     "lines": [
+      "Up to 1.25 mg/kg on each side"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Reduce repeat doses in liver disease"
+ ],
+ "pregnancy": [
+  "The 7.5 mg/mL strength must not be used in obstetrics",
+  "Not for paracervical block"
+ ],
+ "lactation": [
+  "Compatible in usual doses"
+ ],
+ "moa": "Blocks voltage-gated sodium channels in nerve membranes, stopping impulses. Pain fibres are blocked before motor fibres at low strength.",
+ "adverse": {
+  "common": [
+   "Hypotension and nausea with central blocks",
+   "Dizziness"
+  ],
+  "serious": [
+   "Local anaesthetic systemic toxicity: tingling, seizures, arrhythmia, cardiac arrest",
+   "Nerve injury, total spinal"
+  ]
+ },
+ "interactions": [
+  "Other local anaesthetics and class I antiarrhythmics: additive toxicity",
+  "Strong CYP3A4 or CYP1A2 inhibitors may raise levels"
+ ],
+ "contra": [
+  "IV regional anaesthesia (Bier block)",
+  "Paracervical block in obstetrics",
+  "Hypersensitivity to amide local anaesthetics",
+  "Severe hypotension, for epidural use"
+ ],
+ "cautions": [
+  "Heart block, liver disease, epilepsy"
+ ],
+ "admin": [
+  "Aspirate before and during injection; inject slowly in small steps",
+  "Have 20% lipid emulsion available"
+ ],
+ "monitor": [
+  "ECG, blood pressure and speech during and after injection",
+  "At least 30 minutes of observation after large blocks"
+ ],
+ "refs": [
+  "r5_levobupi",
+  "ga_aoa_last"
+ ],
+ "check": [
+  "The children's and epidural infusion figures were not re-read for this page"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

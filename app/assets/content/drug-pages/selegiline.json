@@ -1,0 +1,92 @@
+{
+ "summary": "MAO-B inhibitor used with levodopa in Parkinson's disease when the response is wearing off. A higher-dose skin patch is licensed for depression in the US.",
+ "adult": [
+  {
+   "for": "Parkinson's disease, with levodopa",
+   "routes": [
+    {
+     "route": "Oral capsule or tablet",
+     "lines": [
+      "5 mg at breakfast and 5 mg at lunch",
+      "Maximum 10 mg/day: above this it also blocks MAO-A"
+     ]
+    },
+    {
+     "route": "Orally disintegrating tablet",
+     "lines": [
+      "1.25 mg once daily before breakfast for at least 6 weeks",
+      "Then 2.5 mg once daily if needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Major depressive disorder (US)",
+   "routes": [
+    {
+     "route": "Transdermal patch",
+     "lines": [
+      "Start 6 mg/24 h; maximum 12 mg/24 h"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not for children under 12; not established in Parkinson's disease in children.",
+ "renal": [
+  "Disintegrating tablet: no change in mild or moderate impairment; avoid in severe impairment"
+ ],
+ "hepatic": [
+  "Disintegrating tablet: 1.25 mg/day in mild or moderate impairment; avoid in severe impairment"
+ ],
+ "pregnancy": [
+  "Too little human data; avoid unless clearly needed"
+ ],
+ "lactation": [
+  "Not recommended"
+ ],
+ "moa": "Irreversibly blocks monoamine oxidase B, slowing the breakdown of dopamine in the brain.",
+ "adverse": {
+  "common": [
+   "Nausea, dry mouth",
+   "Insomnia (hence no evening dose)",
+   "Dizziness, postural hypotension",
+   "More dyskinesia with levodopa"
+  ],
+  "serious": [
+   "Serotonin syndrome with interacting drugs",
+   "Hypertensive crisis above the recommended dose or, rarely, with tyramine-rich food",
+   "Hallucinations, impulse control disorders"
+  ]
+ },
+ "interactions": [
+  "Pethidine: contraindicated (rigidity, agitation, hyperthermia, death); also avoid tramadol, methadone and dextromethorphan",
+  "SSRIs, SNRIs and tricyclics: serotonin syndrome",
+  "Ephedrine and other indirect sympathomimetics: severe hypertension; use small doses of direct agents such as phenylephrine instead"
+ ],
+ "contra": [
+  "Use with pethidine, and by extension other serotonergic opioids",
+  "Hypersensitivity",
+  "Phaeochromocytoma (patch and some labels)"
+ ],
+ "cautions": [
+  "Tell the anaesthetist before any surgery",
+  "Psychosis or dementia"
+ ],
+ "admin": [
+  "Give the second dose no later than lunch",
+  "Levodopa may need reducing by 10 to 30% after 2 to 3 days"
+ ],
+ "monitor": [
+  "Blood pressure, lying and standing",
+  "Dyskinesia, hallucinations, sleep"
+ ],
+ "refs": [
+  "r5_selegiline"
+ ],
+ "check": [
+  "Patch doses for depression come from the Emsam label and were not re-read for this page"
+ ],
+ "paeds": [],
+ "boxed": []
+}

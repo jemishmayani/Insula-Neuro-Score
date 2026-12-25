@@ -10,10 +10,10 @@ import calc_extra as CX
 import protocols2 as PR2   # v0.28 protocol pages: adds to T.TOPICS on import; LINKS ties them to drugs
 import importlib
 # Protocol modules after topics.py: each adds to T.TOPICS on import and has SOURCES and LINKS (protocol id -> drug ids).
-PROTOCOL_MODS = [PR2] + [importlib.import_module(m) for m in ("protocols3", "protocols4") if os.path.exists(os.path.join(HERE, m + ".py"))]
+PROTOCOL_MODS = [PR2] + [importlib.import_module(m) for m in ("protocols3", "protocols4", "protocols5") if os.path.exists(os.path.join(HERE, m + ".py"))]
 # Further monograph batches (v0.27+): each module has SOURCES, DRUGS, IND, ALERTS, TERMS and FAMILIES
 # (family id, title or None to join an existing family, [drug ids]).
-BATCHES = [importlib.import_module(m) for m in ("more_antimicrobials", "more_steroids_asm", "more_opd", "more_analgesics", "more_opioids", "more_anaesthesia", "more_nmb", "more_electrolytes", "more_neuroendo", "more_vasoactive", "more_migraine", "more_pain", "more_icu", "more_neuro_misc", "more_r3_neurology", "more_r3_neuroinfect", "more_r3_anaes", "more_r3_critical", "more_r4_viva") if os.path.exists(os.path.join(HERE, m + ".py"))]
+BATCHES = [importlib.import_module(m) for m in ("more_antimicrobials", "more_steroids_asm", "more_opd", "more_analgesics", "more_opioids", "more_anaesthesia", "more_nmb", "more_electrolytes", "more_neuroendo", "more_vasoactive", "more_migraine", "more_pain", "more_icu", "more_neuro_misc", "more_r3_neurology", "more_r3_neuroinfect", "more_r3_anaes", "more_r3_critical", "more_r4_viva", "more_r5_gaps") if os.path.exists(os.path.join(HERE, m + ".py"))]
 
 
 # Full drug pages (v0.30): detail/d01.py ... each has SOURCES and DETAIL {drug id: page}. Every drug must have one.

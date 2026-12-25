@@ -1,0 +1,97 @@
+{
+ "summary": "Short-acting IV anticoagulant used instead of heparin in heparin-induced thrombocytopenia (HIT). It is cleared by the liver, so it suits kidney failure.",
+ "adult": [
+  {
+   "for": "HIT, treatment or prevention of thrombosis",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Stop all heparin and take a baseline aPTT",
+      "2 micrograms/kg/min",
+      "Adjust to an aPTT of 1.5 to 3 times baseline, not above 100 seconds; maximum 10 micrograms/kg/min",
+      "Critically ill, heart failure or multi-organ failure: many units start at 0.5 to 1.2 micrograms/kg/min"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "PCI in patients with or at risk of HIT",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "350 micrograms/kg over 3 to 5 minutes, with 25 micrograms/kg/min, guided by the activated clotting time"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "HIT in seriously ill children (US label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Normal liver function: start 0.75 micrograms/kg/min",
+      "Liver impairment: start 0.2 micrograms/kg/min"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Moderate or severe impairment: start 0.5 micrograms/kg/min and adjust slowly",
+  "Reversal after stopping takes longer than 4 hours"
+ ],
+ "pregnancy": [
+  "Limited data; use only if clearly needed"
+ ],
+ "lactation": [
+  "No data; weigh benefit against risk"
+ ],
+ "moa": "Binds directly and reversibly to the active site of thrombin, free and clot-bound, without needing antithrombin.",
+ "adverse": {
+  "common": [
+   "Minor bleeding",
+   "Hypotension, fever, diarrhoea"
+  ],
+  "serious": [
+   "Major bleeding, including intracranial haemorrhage",
+   "Hypersensitivity"
+  ]
+ },
+ "interactions": [
+  "Warfarin: the INR reads falsely high on both drugs; overlap for at least 5 days and recheck the INR 4 to 6 hours after stopping argatroban",
+  "Thrombolytics and antiplatelets: more bleeding, including intracranial"
+ ],
+ "contra": [
+  "Major active bleeding",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Recent brain or spine surgery, lumbar puncture, severe hypertension",
+  "No antidote: stop the infusion"
+ ],
+ "admin": [
+  "Dilute concentrate to 1 mg/mL before use; some bags are ready mixed",
+  "Give by pump on its own line"
+ ],
+ "monitor": [
+  "aPTT 2 hours after starting and after each change",
+  "Platelets, haemoglobin and neurological checks",
+  "Liver function"
+ ],
+ "refs": [
+  "r5_argatroban"
+ ],
+ "check": [
+  "The lower starting range in critical illness comes from guideline and unit practice, not the label"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

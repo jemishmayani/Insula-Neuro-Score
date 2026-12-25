@@ -1,0 +1,123 @@
+{
+ "summary": "Reserve antibiotic for carbapenem-resistant Gram-negative infection. It barely enters CSF, so meningitis and ventriculitis need a dose into the CSF as well as IV treatment.",
+ "adult": [
+  {
+   "for": "Severe resistant Gram-negative infection",
+   "routes": [
+    {
+     "route": "IV infusion, US label",
+     "lines": [
+      "15,000 to 25,000 units/kg/day, split 12-hourly",
+      "Maximum 25,000 units/kg/day"
+     ]
+    },
+    {
+     "route": "IV infusion, 2019 international consensus",
+     "lines": [
+      "Load 20,000 to 25,000 units/kg over 1 hour",
+      "Then 12,500 to 15,000 units/kg every 12 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Gram-negative meningitis or ventriculitis",
+   "routes": [
+    {
+     "route": "Intrathecal or intraventricular",
+     "lines": [
+      "50,000 units (5 mg) once daily for 3 to 4 days",
+      "Then every other day for at least 2 weeks after CSF cultures are clear and glucose is normal (US label)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Severe infection",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Children: 15,000 to 25,000 units/kg/day, split 12-hourly",
+      "Infants with normal kidneys: up to 40,000 units/kg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Meningitis",
+   "routes": [
+    {
+     "route": "Intrathecal",
+     "lines": [
+      "Over 2 years: as adults",
+      "Under 2 years: 20,000 units once daily for 3 to 4 days, or 25,000 units every other day"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "US label: reduce the dose",
+  "2019 consensus: do not reduce for kidney function, because clearance is mainly non-renal"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Safety not established; use only for life-threatening infection"
+ ],
+ "lactation": [
+  "Little data; weigh benefit against risk"
+ ],
+ "moa": "Binds lipopolysaccharide in the outer membrane of Gram-negative bacteria and breaks up the membrane, so the cell leaks and dies.",
+ "adverse": {
+  "common": [
+   "Pain at IM sites (avoid IM)",
+   "Numbness around the mouth or limbs",
+   "Darkening of the skin"
+  ],
+  "serious": [
+   "Kidney injury",
+   "Neuromuscular block and respiratory paralysis",
+   "Seizures or meningeal irritation after intrathecal doses"
+  ]
+ },
+ "interactions": [
+  "Neuromuscular blockers: prolonged paralysis",
+  "Aminoglycosides, vancomycin, amphotericin and other nephrotoxic drugs: more kidney injury"
+ ],
+ "contra": [
+  "Hypersensitivity to polymyxins"
+ ],
+ "cautions": [
+  "Myasthenia gravis",
+  "Not interchangeable with colistin: the units differ"
+ ],
+ "boxed": [
+  "Kidney toxicity and neurotoxicity, including respiratory paralysis: give in hospital with close monitoring",
+  "Avoid other nephrotoxic or neurotoxic drugs",
+  "Safety in pregnancy is not established"
+ ],
+ "admin": [
+  "10,000 units is about 1 mg: write the dose in units and check it twice",
+  "For CSF use, dissolve 500,000 units in 10 mL preservative-free saline (50,000 units/mL)",
+  "Clamp the drain after an intraventricular dose, as unit protocol says"
+ ],
+ "monitor": [
+  "Creatinine and urine output daily",
+  "Breathing and limb strength",
+  "CSF cell count, glucose and culture"
+ ],
+ "refs": [
+  "r5_polymyxin",
+  "nm_tsuji",
+  "ab_idsa2017"
+ ],
+ "check": [
+  "The label and the 2019 consensus disagree on kidney dosing: agree one approach with microbiology"
+ ],
+ "paeds_note": ""
+}

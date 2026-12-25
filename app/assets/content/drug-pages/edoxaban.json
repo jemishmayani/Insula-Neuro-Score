@@ -1,0 +1,94 @@
+{
+ "summary": "Once-daily oral anticoagulant for stroke prevention in non-valvular atrial fibrillation and for treating DVT and pulmonary embolism. Unusually, very good kidney function makes it less effective.",
+ "adult": [
+  {
+   "for": "Stroke prevention in non-valvular atrial fibrillation",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "CrCl above 50 up to 95 mL/min: 60 mg once daily",
+      "CrCl 15 to 50 mL/min: 30 mg once daily",
+      "CrCl above 95 mL/min: do not use (US label)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "DVT and pulmonary embolism, after 5 to 10 days of parenteral anticoagulant",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "60 mg once daily",
+      "30 mg once daily if CrCl 15 to 50 mL/min, weight 60 kg or less, or with certain P-gp inhibitors"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children in the US.",
+ "renal": [
+  "CrCl 15 to 50 mL/min: 30 mg once daily",
+  "CrCl under 15 mL/min: not recommended",
+  "Atrial fibrillation with CrCl above 95 mL/min: avoid"
+ ],
+ "hepatic": [
+  "No change in mild impairment; not recommended in moderate or severe impairment"
+ ],
+ "pregnancy": [
+  "Avoid; use low-molecular-weight heparin"
+ ],
+ "lactation": [
+  "Not recommended"
+ ],
+ "moa": "Blocks factor Xa directly, reducing the thrombin burst and clot formation.",
+ "adverse": {
+  "common": [
+   "Bleeding, bruising",
+   "Anaemia",
+   "Rash, abnormal liver tests"
+  ],
+  "serious": [
+   "Intracranial haemorrhage (less often than with warfarin)",
+   "Gastrointestinal bleeding",
+   "Spinal or epidural haematoma after neuraxial procedures"
+  ]
+ },
+ "interactions": [
+  "Antiplatelets, NSAIDs, SSRIs: more bleeding",
+  "Rifampicin: avoid, lower level",
+  "Verapamil, quinidine, dronedarone, macrolides, azoles: higher level; see the label for dose rules",
+  "Phenytoin, carbamazepine, phenobarbital: may lower the level"
+ ],
+ "contra": [
+  "Active pathological bleeding",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Mechanical heart valve or moderate to severe mitral stenosis: not recommended",
+  "Antiphospholipid syndrome"
+ ],
+ "boxed": [
+  "Less effective in atrial fibrillation when CrCl is above 95 mL/min",
+  "Stopping early raises the risk of ischaemic events",
+  "Epidural or spinal haematoma with neuraxial anaesthesia or puncture"
+ ],
+ "admin": [
+  "With or without food",
+  "Stop at least 24 hours before low-risk procedures; longer before brain or spine surgery and with poor kidney function"
+ ],
+ "monitor": [
+  "Creatinine clearance (Cockcroft-Gault) and weight before starting, then at least yearly",
+  "Haemoglobin; signs of bleeding",
+  "Anti-Xa level calibrated for edoxaban in emergencies"
+ ],
+ "refs": [
+  "r5_savaysa",
+  "p3_douketis2022"
+ ],
+ "check": [
+  "No licensed specific antidote for edoxaban: prothrombin complex concentrate is used off-label"
+ ],
+ "paeds": []
+}

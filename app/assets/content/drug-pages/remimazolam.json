@@ -1,0 +1,83 @@
+{
+ "summary": "Esterase-metabolised benzodiazepine for procedural sedation, with fast recovery and less hypotension than propofol. Flumazenil reverses it.",
+ "adult": [
+  {
+   "for": "Procedural sedation, 30 minutes or less",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "5 mg over 1 minute; ASA III to IV: 2.5 to 5 mg over 1 minute",
+      "Top-ups: 2.5 mg over 15 seconds (ASA III to IV: 1.25 to 2.5 mg)",
+      "Wait at least 2 minutes before each top-up"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "General anaesthesia (licensed in Europe and parts of Asia, not the US)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Follow the local product information; doses differ between countries"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Severe impairment: titrate carefully, fewer top-ups"
+ ],
+ "pregnancy": [
+  "Use only if needed; benzodiazepines near delivery can sedate the newborn"
+ ],
+ "lactation": [
+  "Consider expressing and discarding milk for 5 hours after a dose (US label)"
+ ],
+ "moa": "Enhances GABA-A receptor activity. An ester side chain lets tissue enzymes switch it off quickly, so recovery does not lengthen much with longer infusions.",
+ "adverse": {
+  "common": [
+   "High or low blood pressure",
+   "Low oxygen saturation",
+   "Bradycardia or tachycardia",
+   "Nausea"
+  ],
+  "serious": [
+   "Respiratory depression",
+   "Anaphylaxis",
+   "Re-sedation after flumazenil"
+  ]
+ },
+ "interactions": [
+  "Opioids: profound sedation and breathing depression; reduce both",
+  "Propofol, midazolam, alcohol: additive"
+ ],
+ "contra": [
+  "Severe hypersensitivity to dextran 40, which the powder contains"
+ ],
+ "cautions": [
+  "Older or frail patients",
+  "Difficult airway"
+ ],
+ "boxed": [
+  "Only trained staff who are not doing the procedure should give it, with continuous monitoring and airway support",
+  "Profound sedation, respiratory depression and death with opioids or other depressants"
+ ],
+ "admin": [
+  "Reconstitute a 20 mg vial with 8.2 mL sodium chloride 0.9% to 2.5 mg/mL",
+  "Do not mix with Ringer's lactate or acetate: it precipitates"
+ ],
+ "monitor": [
+  "Oxygen saturation, capnography, blood pressure, sedation depth",
+  "Recovery until fully alert"
+ ],
+ "refs": [
+  "r5_byfavo"
+ ],
+ "paeds": []
+}
