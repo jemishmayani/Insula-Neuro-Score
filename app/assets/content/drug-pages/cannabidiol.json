@@ -1,0 +1,102 @@
+{
+ "summary": "Pharmaceutical-grade cannabidiol for Lennox-Gastaut syndrome, Dravet syndrome and tuberous sclerosis. It is not a substitute for shop-bought CBD oil, whose content varies. Liver tests and clobazam levels need watching.",
+ "adult": [
+  {
+   "for": "Lennox-Gastaut or Dravet syndrome",
+   "routes": [
+    {
+     "route": "Oral solution",
+     "lines": [
+      "Start 2.5 mg/kg twice daily",
+      "After 1 week: 5 mg/kg twice daily",
+      "If needed and tolerated: up to 10 mg/kg twice daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Tuberous sclerosis complex",
+   "routes": [
+    {
+     "route": "Oral solution",
+     "lines": [
+      "Start 2.5 mg/kg twice daily",
+      "Increase each week by 2.5 mg/kg twice daily",
+      "Target 12.5 mg/kg twice daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Same syndromes, from age 1 (US) or 2 (UK)",
+   "routes": [
+    {
+     "route": "Oral solution",
+     "lines": [
+      "Same mg/kg doses as adults"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Moderate impairment: start 1.25 mg/kg twice daily; about half the usual doses",
+  "Severe impairment: start 0.5 mg/kg twice daily; about one fifth of the usual doses"
+ ],
+ "pregnancy": [
+  "Little human data; plan with a specialist"
+ ],
+ "lactation": [
+  "Not known; weigh benefit and risk"
+ ],
+ "moa": "Reduces neuronal excitability through several targets, including GPR55 and TRPV1. It does not act on CB1 receptors to cause a high.",
+ "adverse": {
+  "common": [
+   "Sleepiness",
+   "Poor appetite, diarrhoea, weight loss",
+   "Rash, fatigue"
+  ],
+  "serious": [
+   "Raised liver enzymes, mostly with valproate or high doses",
+   "Heavy sedation with clobazam",
+   "Pneumonia",
+   "Suicidal thoughts (all antiseizure medicines)"
+  ]
+ },
+ "interactions": [
+  "Clobazam: its active metabolite rises about threefold; lower clobazam if drowsy",
+  "Valproate: more liver enzyme rises",
+  "Raises everolimus, sirolimus, tacrolimus, phenytoin and diazepam",
+  "Rifampicin and other strong inducers lower its level"
+ ],
+ "contra": [
+  "Hypersensitivity to cannabidiol or sesame oil"
+ ],
+ "cautions": [
+  "Raised liver enzymes at baseline",
+  "Alcohol and other sedatives"
+ ],
+ "admin": [
+  "Solution is 100 mg/mL: use the oral syringe supplied",
+  "Take the same way with food every time",
+  "Withdraw gradually"
+ ],
+ "monitor": [
+  "ALT, AST and bilirubin before starting, then at 1, 3 and 6 months",
+  "Repeat within a month of any change in dose or in valproate",
+  "Weight and sedation"
+ ],
+ "refs": [
+  "r7_epidiolex"
+ ],
+ "check": [
+  "Liver-impairment doses follow the US label table but were not re-read on 25 December 2026"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

@@ -961,6 +961,6 @@ FAMILIES = [
     ("neurodegen", None, ["pramipexole", "ropinirole", "rasagiline", "amantadine", "entacapone", "trihexyphenidyl", "tetrabenazine", "rivastigmine"]),
     ("antiseizure", None, ["ethosuximide", "zonisamide", "perampanel", "vigabatrin", "cenobamate"]),
     ("migraine", None, ["verapamil", "indometacin"]),
-    ("mnd", "Motor neurone disease", ["riluzole", "edaravone"]),
+    ("mnd", "Motor neurone disease and SMA", ["riluzole", "edaravone"]),
     ("vitamins", "Vitamins in neurology", ["thiamine", "pyridoxine", "folic-acid"]),
 ]

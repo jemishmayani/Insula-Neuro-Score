@@ -1,0 +1,75 @@
+{
+ "summary": "Improves walking speed in some people with multiple sclerosis. It does not alter the disease. Seizure risk rises steeply with dose or poor kidney function, so 10 mg twice daily is the ceiling.",
+ "adult": [
+  {
+   "for": "Walking difficulty in multiple sclerosis",
+   "routes": [
+    {
+     "route": "Oral, prolonged release",
+     "lines": [
+      "10 mg twice daily, 12 hours apart",
+      "Do not exceed; higher doses add seizures, not benefit",
+      "Stop if walking has not improved after 2 to 4 weeks (UK practice)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children.",
+ "renal": [
+  "CrCl 50 mL/min or less: contraindicated",
+  "CrCl 51 to 80 mL/min: seizure risk may be higher; weigh carefully"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Harmful in animals; avoid"
+ ],
+ "lactation": [
+  "Not recommended"
+ ],
+ "moa": "Blocks potassium channels exposed on demyelinated axons, so the action potential lasts longer and conducts further.",
+ "adverse": {
+  "common": [
+   "Urinary tract infection",
+   "Insomnia, dizziness, headache",
+   "Unsteadiness, back pain"
+  ],
+  "serious": [
+   "Seizures",
+   "Anaphylaxis",
+   "Trigeminal neuralgia (reported)"
+  ]
+ },
+ "interactions": [
+  "Other forms of 4-aminopyridine, and amifampridine: do not combine",
+  "Cimetidine and other OCT2 blockers raise the level (contraindicated in the UK)"
+ ],
+ "contra": [
+  "Any past seizure",
+  "CrCl 50 mL/min or less",
+  "Hypersensitivity to 4-aminopyridine"
+ ],
+ "cautions": [
+  "Drugs that lower the seizure threshold",
+  "Older age: kidney function is often lower than creatinine suggests"
+ ],
+ "admin": [
+  "Swallow whole: never crush, split or chew",
+  "Do not double up after a missed dose"
+ ],
+ "monitor": [
+  "CrCl before starting and at least yearly",
+  "Timed 25-foot walk before and after",
+  "Stop for good if a seizure occurs"
+ ],
+ "refs": [
+  "r7_ampyra"
+ ],
+ "check": [
+  "The 2 to 4 week stopping rule is from the European label and was not re-read on 25 December 2026"
+ ],
+ "paeds": [],
+ "boxed": []
+}

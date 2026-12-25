@@ -1,0 +1,99 @@
+{
+ "summary": "Long-acting muscle relaxant that raises heart rate and blood pressure. Mostly replaced by rocuronium and cisatracurium in neurosurgery, but still in use and often asked about in exams.",
+ "adult": [
+  {
+   "for": "Muscle relaxation during anaesthesia",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Start 0.04 to 0.1 mg/kg",
+      "Top up with 0.01 mg/kg, guided by train-of-four"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Tracheal intubation",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.06 to 0.1 mg/kg; ready in 2 to 3 minutes",
+      "Too slow for rapid sequence intubation"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Muscle relaxation, over 1 month",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Same mg/kg doses as adults",
+      "Newborns: give a 0.02 mg/kg test dose first"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "Lasts much longer; avoid or use smaller doses"
+ ],
+ "hepatic": [
+  "May need a larger first dose, with a slower recovery"
+ ],
+ "pregnancy": [
+  "Crosses the placenta a little; magnesium prolongs the block"
+ ],
+ "lactation": [
+  "Unlikely to matter after a single dose"
+ ],
+ "moa": "Competes with acetylcholine at the muscle endplate. It also blocks cardiac muscarinic receptors, which causes the fast pulse.",
+ "adverse": {
+  "common": [
+   "Fast pulse, raised blood pressure",
+   "Salivation"
+  ],
+  "serious": [
+   "Residual paralysis and breathing failure",
+   "Lasting weakness after long ICU use, more so with steroids",
+   "Anaphylaxis"
+  ]
+ },
+ "interactions": [
+  "Volatile anaesthetics, aminoglycosides, magnesium and lithium: longer block",
+  "Long-term phenytoin or carbamazepine: shorter block, larger doses",
+  "Tricyclics with halothane: arrhythmias"
+ ],
+ "contra": [
+  "Hypersensitivity to pancuronium or bromide"
+ ],
+ "cautions": [
+  "Myasthenia gravis or Lambert-Eaton: extreme sensitivity",
+  "Coronary disease, or an aneurysm not yet secured: the pulse and pressure rise is unwelcome",
+  "Will hide seizures: use EEG"
+ ],
+ "boxed": [
+  "To be given only by experienced clinicians, with intubation, ventilation, oxygen and reversal at hand"
+ ],
+ "admin": [
+  "Ampoules are 1 mg/mL or 2 mg/mL: check",
+  "Reverse with neostigmine and glycopyrrolate; sugammadex is not licensed for it",
+  "Always with sedation or anaesthesia"
+ ],
+ "monitor": [
+  "Train-of-four; ratio 0.9 or more before extubation",
+  "Heart rate, blood pressure, temperature"
+ ],
+ "refs": [
+  "r7_pancuronium"
+ ],
+ "check": [
+  "The kidney, liver and newborn advice was not re-read on 25 December 2026"
+ ],
+ "paeds_note": ""
+}

@@ -3,6 +3,21 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.35.0] - 2026-12-25
+### Added
+- **20 more drugs (312 in all)** across the five specialties:
+  - **Neurology:** nusinersen, risdiplam, ofatumumab, fampridine, lecanemab, safinamide, cannabidiol, zolmitriptan, betahistine and oxybutynin (neurogenic bladder).
+  - **Neurosurgery and neuro-oncology:** vincristine, everolimus and zoledronic acid.
+  - **Neurocritical care and neurointervention:** eptifibatide, bivalirudin, tocilizumab and olanzapine.
+  - **Infection:** teicoplanin and flucloxacillin.
+  - **Neuro anaesthesia:** pancuronium.
+  - The main labelled dose of each was checked against its US label or UK product summary on 25 December 2026. Dose points not re-read that day are listed under Points to verify.
+- **Weight-based helpers** for risdiplam (by age band), cannabidiol, eptifibatide (coronary doses), bivalirudin, tocilizumab and pancuronium.
+- **New protocol points:** anti-amyloid antibodies before stroke thrombolysis, vincristine for IV use only, cannabidiol and everolimus in rare epilepsies, olanzapine in delirium, zoledronic acid for spinal metastases, IIb/IIIa rescue in neurointervention, and nasal zolmitriptan when a migraine causes vomiting.
+
+### Review status
+- All drug content, including these 20 pages, is **pending pharmacist and clinician review**.
+
 ## [0.34.0] - 2026-12-25
 ### Added
 - **20 more drugs (292 in all)**, the ones the app's own pages mentioned most often without a page:

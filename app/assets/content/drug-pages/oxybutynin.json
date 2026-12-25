@@ -1,0 +1,99 @@
+{
+ "summary": "Calms an overactive bladder, including neurogenic detrusor overactivity after spinal cord injury, multiple sclerosis or spina bifida. It crosses into the brain and can worsen memory, so older people need care.",
+ "adult": [
+  {
+   "for": "Overactive or neurogenic bladder",
+   "routes": [
+    {
+     "route": "Oral, immediate release",
+     "lines": [
+      "5 mg two or three times daily; maximum 5 mg four times daily",
+      "Frail or older people: start 2.5 mg twice daily"
+     ]
+    },
+    {
+     "route": "Oral, extended release",
+     "lines": [
+      "5 to 10 mg once daily; adjust weekly by 5 mg",
+      "Maximum 30 mg/day (US label)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Neurogenic detrusor overactivity (for example spina bifida)",
+   "routes": [
+    {
+     "route": "Oral, immediate release, over 5 years",
+     "lines": [
+      "5 mg twice daily; maximum 5 mg three times daily"
+     ]
+    },
+    {
+     "route": "Oral, extended release, 6 years and over",
+     "lines": [
+      "5 mg once daily; maximum 20 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No set change; use with care"
+ ],
+ "hepatic": [
+  "No set change; use with care"
+ ],
+ "pregnancy": [
+  "Little data; avoid unless needed"
+ ],
+ "lactation": [
+  "Not known; may reduce milk supply"
+ ],
+ "moa": "Blocks M3 muscarinic receptors on the bladder muscle and relaxes it directly, so it fills to a larger volume at lower pressure.",
+ "adverse": {
+  "common": [
+   "Dry mouth, constipation",
+   "Blurred vision",
+   "Dizziness, sleepiness"
+  ],
+  "serious": [
+   "Urinary retention",
+   "Confusion, hallucinations, memory loss",
+   "Heat stroke from reduced sweating",
+   "Acute angle-closure glaucoma",
+   "Angioedema"
+  ]
+ },
+ "interactions": [
+  "Other anticholinergics (amitriptyline, trihexyphenidyl): additive",
+  "Cholinesterase inhibitors for dementia: oppose each other",
+  "Azoles and macrolides raise the level"
+ ],
+ "contra": [
+  "Urinary retention that is not managed by catheter",
+  "Gastric retention or bowel obstruction",
+  "Uncontrolled angle-closure glaucoma",
+  "Myasthenia gravis (UK label)"
+ ],
+ "cautions": [
+  "Dementia or Parkinson's disease",
+  "Spinal injury at T6 or above: a full bladder can trigger dysreflexia, so confirm emptying"
+ ],
+ "admin": [
+  "Swallow extended-release tablets whole",
+  "Often paired with clean intermittent catheterisation"
+ ],
+ "monitor": [
+  "Residual volume, before and after starting",
+  "Bowels and cognition",
+  "Urodynamics and kidney ultrasound in neurogenic bladder"
+ ],
+ "refs": [
+  "r7_oxybutynin"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

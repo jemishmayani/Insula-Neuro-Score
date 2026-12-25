@@ -1,0 +1,75 @@
+{
+ "summary": "Add-on to levodopa for Parkinson's disease with wearing-off. Unlike selegiline and rasagiline its MAO-B block is reversible, and it also dampens glutamate release.",
+ "adult": [
+  {
+   "for": "Parkinson's disease with off periods, with levodopa",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "50 mg once daily at the same time each day",
+      "After 2 weeks: 100 mg once daily if needed (maximum)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not for children.",
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Moderate impairment: maximum 50 mg/day",
+  "Severe impairment: contraindicated"
+ ],
+ "pregnancy": [
+  "Harmful in animals; avoid"
+ ],
+ "lactation": [
+  "Do not breastfeed"
+ ],
+ "moa": "Reversibly blocks MAO-B, prolonging the action of dopamine, and blocks sodium channels, which reduces glutamate release.",
+ "adverse": {
+  "common": [
+   "Dyskinesia",
+   "Falls, nausea",
+   "Insomnia or sleepiness"
+  ],
+  "serious": [
+   "Serotonin syndrome",
+   "Hypertension",
+   "Hallucinations, impulse control disorders",
+   "Sudden sleep onset",
+   "Retinal damage (seen in animals)"
+  ]
+ },
+ "interactions": [
+  "Pethidine, tramadol and methadone: contraindicated",
+  "SNRIs, tricyclics, St John's wort and dextromethorphan: contraindicated",
+  "SSRIs: lowest effective dose, watch closely",
+  "Linezolid and other MAO inhibitors: contraindicated"
+ ],
+ "contra": [
+  "Severe liver impairment",
+  "The drugs listed under interactions; wait 14 days after stopping before pethidine or another MAO inhibitor",
+  "Albinism, retinal degeneration, uveitis or severe diabetic retinopathy (UK label)"
+ ],
+ "cautions": [
+  "Tell the anaesthetist before surgery",
+  "Psychosis"
+ ],
+ "admin": [
+  "With or without food",
+  "Reduce to 50 mg for 1 week before stopping"
+ ],
+ "monitor": [
+  "Blood pressure",
+  "Dyskinesia: the levodopa dose may need lowering",
+  "Eyes, if there is retinal disease"
+ ],
+ "refs": [
+  "r7_xadago"
+ ],
+ "paeds": [],
+ "boxed": []
+}

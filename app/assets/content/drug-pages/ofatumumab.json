@@ -1,0 +1,72 @@
+{
+ "summary": "Monthly self-injected B-cell treatment for relapsing multiple sclerosis. It works like ocrelizumab but needs no infusion centre. An older IV product for leukaemia uses far higher doses.",
+ "adult": [
+  {
+   "for": "Relapsing multiple sclerosis",
+   "routes": [
+    {
+     "route": "SC",
+     "lines": [
+      "20 mg at weeks 0, 1 and 2 (no dose at week 3)",
+      "From week 4: 20 mg once a month",
+      "Missed dose: give as soon as possible"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children.",
+ "renal": [
+  "No change expected"
+ ],
+ "hepatic": [
+  "No change expected"
+ ],
+ "pregnancy": [
+  "Can deplete the baby's B cells: contraception during and for 6 months after"
+ ],
+ "lactation": [
+  "Not known; weigh benefit and risk"
+ ],
+ "moa": "Binds CD20 on B cells and destroys them, lowering relapses and new MRI lesions.",
+ "adverse": {
+  "common": [
+   "Upper respiratory infection",
+   "Injection reactions: fever, headache, aches",
+   "Local redness"
+  ],
+  "serious": [
+   "Serious infection",
+   "Hepatitis B reactivation",
+   "PML (reported with this class)",
+   "Low immunoglobulins",
+   "Liver injury"
+  ]
+ },
+ "interactions": [
+  "Other immunosuppressants, including steroids: more infection",
+  "Live vaccines: finish at least 4 weeks before; inactivated at least 2 weeks before"
+ ],
+ "contra": [
+  "Active hepatitis B",
+  "Previous life-threatening reaction to ofatumumab"
+ ],
+ "cautions": [
+  "Active infection: delay",
+  "Severe immunosuppression (UK label: contraindicated)"
+ ],
+ "admin": [
+  "Give the first dose under supervision",
+  "Abdomen, thigh or outer upper arm; warm for 15 to 30 minutes first"
+ ],
+ "monitor": [
+  "Before starting: hepatitis B, immunoglobulins, liver tests",
+  "Immunoglobulins during treatment and after stopping",
+  "New neurological signs: MRI for PML"
+ ],
+ "refs": [
+  "r7_kesimpta"
+ ],
+ "paeds": [],
+ "boxed": []
+}

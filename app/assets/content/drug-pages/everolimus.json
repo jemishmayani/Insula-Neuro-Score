@@ -1,0 +1,114 @@
+{
+ "summary": "Shrinks subependymal giant cell astrocytoma and reduces focal seizures in tuberous sclerosis, guided by blood level. It slows wound healing, so stop it around surgery. Antiseizure enzyme inducers cut its level sharply.",
+ "adult": [
+  {
+   "for": "SEGA in tuberous sclerosis, not suitable for curative resection",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 4.5 mg/m² once daily",
+      "Adjust to a trough of 5 to 15 ng/mL"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Focal seizures in tuberous sclerosis, add-on",
+   "routes": [
+    {
+     "route": "Oral, tablets for suspension",
+     "lines": [
+      "Start 5 mg/m² once daily",
+      "Adjust to a trough of 5 to 15 ng/mL"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Kidney angiomyolipoma, and some breast, kidney and neuroendocrine cancers",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 mg once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Tuberous sclerosis: SEGA from age 1, seizures from age 2",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Same mg/m² doses and trough as adults"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "SEGA or seizures, severe impairment: start 2.5 mg/m²",
+  "Cancer or angiomyolipoma: lower dose by severity"
+ ],
+ "pregnancy": [
+  "Can harm the fetus: contraception during and for 8 weeks after"
+ ],
+ "lactation": [
+  "Do not breastfeed until 2 weeks after stopping"
+ ],
+ "moa": "Blocks mTORC1, which is overactive when TSC1 or TSC2 is lost, and so slows cell growth and abnormal excitability.",
+ "adverse": {
+  "common": [
+   "Mouth ulcers",
+   "Infections, fever",
+   "Diarrhoea, rash, tiredness"
+  ],
+  "serious": [
+   "Non-infectious pneumonitis",
+   "Serious infection",
+   "Kidney failure, proteinuria",
+   "Poor wound healing",
+   "High glucose and lipids",
+   "Low blood counts",
+   "Angioedema, more so with ACE inhibitors"
+  ]
+ },
+ "interactions": [
+  "Phenytoin, carbamazepine, phenobarbital and rifampicin: may need double the dose; recheck the trough",
+  "Azoles, macrolides and verapamil raise the level; cannabidiol does too",
+  "Live vaccines: avoid"
+ ],
+ "contra": [
+  "Hypersensitivity to everolimus, sirolimus or temsirolimus"
+ ],
+ "cautions": [
+  "Active infection, including hepatitis B",
+  "Before surgery: see how to give"
+ ],
+ "admin": [
+  "Same time daily, always with or always without food",
+  "Never mix the two tablet forms to make up a dose",
+  "Stop at least 1 week before planned surgery; wait at least 2 weeks after major surgery and until healed"
+ ],
+ "monitor": [
+  "Trough 1 to 2 weeks after starting or any change in dose, form or interacting drug",
+  "Blood count, creatinine, urine protein, glucose, lipids",
+  "New cough or breathlessness",
+  "MRI for SEGA size"
+ ],
+ "refs": [
+  "r7_afinitor"
+ ],
+ "check": [
+  "Severe liver impairment dose and the surgery intervals were not re-read on 25 December 2026"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

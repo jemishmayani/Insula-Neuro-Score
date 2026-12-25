@@ -1,0 +1,82 @@
+{
+ "summary": "Once-daily oral treatment for spinal muscular atrophy at any age, avoiding repeated lumbar punctures. The dose goes by age first and then by weight.",
+ "adult": [
+  {
+   "for": "Spinal muscular atrophy, 20 kg or more",
+   "routes": [
+    {
+     "route": "Oral solution or tablet",
+     "lines": [
+      "5 mg once daily, with or without food"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Spinal muscular atrophy",
+   "routes": [
+    {
+     "route": "Oral, once daily",
+     "lines": [
+      "Under 2 months: 0.15 mg/kg",
+      "2 months to under 2 years: 0.2 mg/kg",
+      "2 years and over, under 20 kg: 0.25 mg/kg",
+      "2 years and over, 20 kg or more: 5 mg"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No change expected"
+ ],
+ "hepatic": [
+  "No change in mild or moderate impairment; not studied in severe impairment"
+ ],
+ "pregnancy": [
+  "Harmful in animals: test before starting and use contraception during and for 1 month after"
+ ],
+ "lactation": [
+  "Not recommended"
+ ],
+ "moa": "Small molecule that corrects SMN2 splicing in the nervous system and other tissues, raising survival motor neuron protein.",
+ "adverse": {
+  "common": [
+   "Fever, rash",
+   "Diarrhoea, vomiting",
+   "Chest infection, constipation in infants"
+  ],
+  "serious": [
+   "Skin vasculitis (rare)",
+   "Possible reduced male fertility"
+  ]
+ },
+ "interactions": [
+  "May raise metformin and other MATE-transported drugs"
+ ],
+ "contra": [
+  "Hypersensitivity (UK label)"
+ ],
+ "cautions": [
+  "Men planning a family: discuss sperm storage first"
+ ],
+ "admin": [
+  "Solution is 0.75 mg/mL once made up by the pharmacy: give within 5 minutes with the oral syringe supplied",
+  "Do not mix into milk or formula",
+  "The 5 mg tablet can be swallowed or dispersed in water, not given down a tube"
+ ],
+ "monitor": [
+  "Weight and age at every review, as the dose changes",
+  "Motor, swallowing and breathing function"
+ ],
+ "refs": [
+  "r7_evrysdi"
+ ],
+ "check": [
+  "Liver, pregnancy and tablet-handling advice was not re-read on 25 December 2026"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

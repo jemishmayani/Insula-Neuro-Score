@@ -1,0 +1,132 @@
+{
+ "summary": "First choice for infection with penicillinase-producing but methicillin-sensitive Staphylococcus aureus (MSSA), including spinal infection. Cloxacillin is the usual equivalent in India. It has no action against MRSA.",
+ "adult": [
+  {
+   "for": "Usual infections",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "250 to 500 mg four times daily on an empty stomach"
+     ]
+    },
+    {
+     "route": "IV",
+     "lines": [
+      "250 mg to 1 g every 6 hours; double in severe infection"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Osteomyelitis (including vertebral) or endocarditis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Up to 8 g/day in 3 or 4 divided doses",
+      "Endocarditis above 85 kg: 12 g/day in 6 doses (some labels)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Surgical prophylaxis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 to 2 g at induction, then 500 mg every 6 hours for up to 72 hours (label; most guidelines advise 24 hours or less)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "MSSA brain abscess, meningitis or subdural empyema (off-label dosing)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g every 4 hours is used in some units: ask microbiology"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Usual infections, under 12 years",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "25 to 50 mg/kg/day in 3 or 4 doses",
+      "Severe infection: higher doses with specialist advice"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "CrCl under 10 mL/min: lower the dose or give every 8 to 12 hours"
+ ],
+ "hepatic": [
+  "No set change; avoid if it has ever caused jaundice"
+ ],
+ "pregnancy": [
+  "Used in pregnancy when needed"
+ ],
+ "lactation": [
+  "Compatible with breastfeeding"
+ ],
+ "moa": "Blocks bacterial cell-wall cross-linking and resists staphylococcal penicillinase.",
+ "adverse": {
+  "common": [
+   "Nausea, diarrhoea",
+   "Rash",
+   "Vein irritation"
+  ],
+  "serious": [
+   "Cholestatic jaundice, up to 2 months after stopping",
+   "Anaphylaxis",
+   "Kidney inflammation",
+   "High anion gap acidosis with paracetamol",
+   "Seizures at very high doses",
+   "Low potassium"
+  ]
+ },
+ "interactions": [
+  "Regular paracetamol, especially with sepsis, malnutrition or kidney disease: pyroglutamic acidosis",
+  "Methotrexate: cleared more slowly",
+  "Probenecid raises its level",
+  "Warfarin: INR may fall",
+  "Voriconazole: level may fall"
+ ],
+ "contra": [
+  "Penicillin allergy",
+  "Past jaundice or liver injury with flucloxacillin"
+ ],
+ "cautions": [
+  "Over 55 years or more than 14 days: more jaundice",
+  "Each gram carries about 2.3 mmol of sodium"
+ ],
+ "admin": [
+  "Oral: 1 hour before or 2 hours after food",
+  "IV injection over 3 to 4 minutes, or infusion",
+  "Do not mix with aminoglycosides"
+ ],
+ "monitor": [
+  "Liver tests in courses over 2 weeks",
+  "Creatinine and potassium",
+  "Unexplained acidosis: stop paracetamol and check"
+ ],
+ "refs": [
+  "r7_fluclox"
+ ],
+ "check": [
+  "The 2 g every 4 hours dose for brain infection is specialist practice, not a label dose",
+  "The kidney dose was not re-read on 25 December 2026"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

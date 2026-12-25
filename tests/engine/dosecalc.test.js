@@ -116,3 +116,9 @@ test("every shipped rule computes a finite result across weights", () => {
     r.lines.forEach((l) => assert.ok(!/NaN|Infinity|undefined/.test(l.value), d.id));
   }
 });
+
+test("round 7 helpers: risdiplam 0.25 mg/kg capped at 5 mg, tocilizumab capped at 800 mg, eptifibatide bolus and rate, bivalirudin rate", () => {
+  const r = D.compute(rule("risdiplam", 2), 16), rc = D.compute(rule("risdiplam", 2), 40), t = D.compute(rule("tocilizumab"), 120), e = D.compute(rule("eptifibatide"), 70), er = D.compute(rule("eptifibatide", 1), 75), b = D.compute(rule("bivalirudin", 1), 80);
+  assert.equal(r.low, 4); assert.equal(D.round(r.volLow), 5.33); assert.equal(rc.low, 5); assert.ok(rc.capped); assert.equal(t.low, 800); assert.ok(t.capped);
+  assert.equal(D.round(e.low), 12.6); assert.equal(D.round(e.volLow), 6.3); assert.equal(D.round(er.low), 9); assert.equal(D.round(er.volLow), 12); assert.equal(D.compute(rule("eptifibatide", 1), 150).low, 15); assert.equal(D.compute(rule("tocilizumab", 1), 30).overKg, true); assert.equal(b.low, 140);
+});

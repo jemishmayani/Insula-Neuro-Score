@@ -1,0 +1,66 @@
+{
+ "summary": "Widely prescribed for vertigo in India and Europe, licensed only for Meniere's syndrome. The largest trial found no difference from placebo in the number of attacks.",
+ "adult": [
+  {
+   "for": "Meniere's syndrome: vertigo, tinnitus, hearing loss",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 16 mg three times daily with food",
+      "Maintenance 24 to 48 mg/day in divided doses; maximum 48 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not recommended under 18.",
+ "renal": [
+  "No set change"
+ ],
+ "hepatic": [
+  "No set change"
+ ],
+ "pregnancy": [
+  "Avoid unless clearly needed; little data"
+ ],
+ "lactation": [
+  "Not known; weigh benefit and risk"
+ ],
+ "moa": "Weak H1 agonist and stronger H3 antagonist, thought to raise inner-ear blood flow and help vestibular compensation.",
+ "adverse": {
+  "common": [
+   "Nausea, indigestion",
+   "Headache"
+  ],
+  "serious": [
+   "Hypersensitivity, including anaphylaxis",
+   "Bronchospasm in asthma"
+  ]
+ },
+ "interactions": [
+  "Antihistamines: may cancel each other out",
+  "MAO inhibitors, including selegiline: raise its level"
+ ],
+ "contra": [
+  "Phaeochromocytoma",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Asthma",
+  "Peptic ulcer, now or in the past",
+  "Vertigo with new headache, unsteady gait or focal signs: exclude posterior fossa stroke first"
+ ],
+ "admin": [
+  "Take with or after food"
+ ],
+ "monitor": [
+  "Review after a few months; stop if there is no benefit"
+ ],
+ "refs": [
+  "r7_betahistine",
+  "r7_bemed"
+ ],
+ "paeds": [],
+ "boxed": []
+}

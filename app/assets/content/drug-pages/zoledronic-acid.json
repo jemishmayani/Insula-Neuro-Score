@@ -1,0 +1,100 @@
+{
+ "summary": "Reduces fractures and bone pain from spinal metastases and myeloma, and treats cancer-related high calcium and osteoporosis. Check the kidneys, calcium and teeth first.",
+ "adult": [
+  {
+   "for": "Bone metastases or myeloma",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "4 mg over at least 15 minutes, every 3 to 4 weeks",
+      "Add calcium 500 mg and vitamin D 400 units daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "High calcium in cancer (corrected 12 mg/dL or more)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Rehydrate first, then 4 mg once over at least 15 minutes",
+      "Repeat after at least 7 days if needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Osteoporosis (separate 5 mg product)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "5 mg once a year over at least 15 minutes"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children; specialist use only.",
+ "renal": [
+  "Metastases or myeloma: CrCl 50 to 60 mL/min 3.5 mg; 40 to 49 mL/min 3.3 mg; 30 to 39 mL/min 3 mg",
+  "CrCl under 30 mL/min: not recommended",
+  "Osteoporosis product: contraindicated if CrCl is under 35 mL/min"
+ ],
+ "hepatic": [
+  "No set change"
+ ],
+ "pregnancy": [
+  "Can harm the fetus; stays in bone for years"
+ ],
+ "lactation": [
+  "Not recommended"
+ ],
+ "moa": "Sticks to bone and blocks farnesyl pyrophosphate synthase in osteoclasts, stopping bone breakdown.",
+ "adverse": {
+  "common": [
+   "Fever, aches and flu-like illness for up to 3 days, mostly after the first dose",
+   "Bone pain, nausea",
+   "Low phosphate or calcium"
+  ],
+  "serious": [
+   "Kidney injury, more so if infused too fast",
+   "Osteonecrosis of the jaw",
+   "Severe low calcium with seizures or arrhythmia",
+   "Atypical thigh fractures"
+  ]
+ },
+ "interactions": [
+  "Aminoglycosides and loop diuretics: low calcium",
+  "NSAIDs, contrast and other kidney-toxic drugs: more kidney injury"
+ ],
+ "contra": [
+  "Hypersensitivity to any bisphosphonate",
+  "Low calcium that is not corrected (osteoporosis product)"
+ ],
+ "cautions": [
+  "Dental surgery during treatment: avoid",
+  "Dehydration",
+  "Aspirin-sensitive asthma"
+ ],
+ "admin": [
+  "Never faster than 15 minutes",
+  "Do not mix with calcium-containing fluids such as Ringer's lactate",
+  "Paracetamol helps the flu-like reaction"
+ ],
+ "monitor": [
+  "Creatinine before every dose",
+  "Calcium, phosphate, magnesium",
+  "Dental check before starting"
+ ],
+ "refs": [
+  "r7_zoledronic"
+ ],
+ "check": [
+  "The kidney dose table and the 5 mg osteoporosis dose were not re-read on 25 December 2026"
+ ],
+ "paeds": [],
+ "boxed": []
+}

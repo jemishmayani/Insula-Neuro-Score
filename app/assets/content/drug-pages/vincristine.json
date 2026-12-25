@@ -1,0 +1,101 @@
+{
+ "summary": "Part of PCV chemotherapy for oligodendroglioma and of children's brain tumour regimens. Neuropathy limits the dose. Given into the CSF by mistake, it is almost always fatal.",
+ "adult": [
+  {
+   "for": "Cancer regimens, general (label)",
+   "routes": [
+    {
+     "route": "IV only",
+     "lines": [
+      "1.4 mg/m² once a week; usually capped at 2 mg per dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "PCV for oligodendroglioma, with radiotherapy",
+   "routes": [
+    {
+     "route": "IV only",
+     "lines": [
+      "1.4 mg/m² (maximum 2 mg) on days 8 and 29 of a 6-week cycle, as the protocol sets"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Cancer regimens, general (label)",
+   "routes": [
+    {
+     "route": "IV only",
+     "lines": [
+      "Over 10 kg: 1.5 to 2 mg/m² once a week, usually capped at 2 mg",
+      "10 kg or less: 0.05 mg/kg once a week"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Direct bilirubin above 3 mg/dL (51 micromol/L): halve the dose"
+ ],
+ "pregnancy": [
+  "Can harm the fetus; use effective contraception"
+ ],
+ "lactation": [
+  "Do not breastfeed"
+ ],
+ "moa": "Binds tubulin and stops microtubules forming, halting cell division. The same effect on axons causes neuropathy.",
+ "adverse": {
+  "common": [
+   "Peripheral neuropathy: tingling, lost ankle jerks, foot drop",
+   "Constipation, jaw pain",
+   "Hair loss"
+  ],
+  "serious": [
+   "Paralytic ileus",
+   "Cranial nerve palsy, vocal cord paralysis",
+   "SIADH and hyponatraemia with seizures",
+   "Tissue death if it leaks",
+   "Liver veno-occlusive disease in children"
+  ]
+ },
+ "interactions": [
+  "Itraconazole, voriconazole and posaconazole: severe neurotoxicity; avoid",
+  "Phenytoin and carbamazepine lower its level, and it can lower phenytoin"
+ ],
+ "contra": [
+  "Intrathecal or any route other than IV",
+  "Demyelinating Charcot-Marie-Tooth disease"
+ ],
+ "cautions": [
+  "Existing neuropathy or other neurotoxic drugs",
+  "Radiation field that includes the liver"
+ ],
+ "boxed": [
+  "For IV use only: fatal by any other route",
+  "Leakage causes severe tissue damage: confirm the cannula is in the vein"
+ ],
+ "admin": [
+  "Dilute in a small infusion bag, never a syringe, to prevent intrathecal error",
+  "Keep apart in time and place from intrathecal drugs",
+  "If it leaks: stop, aspirate, warm compress, hyaluronidase"
+ ],
+ "monitor": [
+  "Neuropathy and bowels before each dose",
+  "Sodium, blood count, bilirubin"
+ ],
+ "refs": [
+  "r7_vincristine",
+  "p4_eano_glioma"
+ ],
+ "check": [
+  "The PCV timing and the 2 mg cap come from trial protocols: use your oncology unit's schedule"
+ ],
+ "paeds_note": ""
+}

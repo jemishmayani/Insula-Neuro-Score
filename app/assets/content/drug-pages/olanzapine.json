@@ -1,0 +1,128 @@
+{
+ "summary": "Antipsychotic for schizophrenia, mania and acute agitation, and an effective add-on against chemotherapy sickness. Off-label in delirium, at low doses for a short time. Avoid in Parkinson's disease.",
+ "adult": [
+  {
+   "for": "Schizophrenia",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "5 to 10 mg once daily; target 10 mg/day within days",
+      "Maximum 20 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Mania in bipolar I disorder",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 to 15 mg once daily (10 mg with lithium or valproate); maximum 20 mg/day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute agitation in schizophrenia or mania",
+   "routes": [
+    {
+     "route": "IM",
+     "lines": [
+      "10 mg (5 to 7.5 mg if frail); up to 3 doses, 2 to 4 hours apart",
+      "Check for low blood pressure before each repeat"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Distressing agitation in delirium (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "2.5 to 5 mg once daily, for days, not weeks"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Schizophrenia or mania, age 13 to 17 (US label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 2.5 to 5 mg once daily; target 10 mg/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No dose change"
+ ],
+ "hepatic": [
+  "Start 5 mg; increase with care"
+ ],
+ "pregnancy": [
+  "Used when needed; watch for diabetes, and for withdrawal or movement signs in the newborn"
+ ],
+ "lactation": [
+  "Low levels in milk; monitor the infant"
+ ],
+ "moa": "Blocks dopamine D2, serotonin 5-HT2A and 5-HT3, histamine and muscarinic receptors.",
+ "adverse": {
+  "common": [
+   "Weight gain",
+   "Sleepiness",
+   "Dry mouth, constipation",
+   "Dizziness"
+  ],
+  "serious": [
+   "Diabetes and ketoacidosis",
+   "Neuroleptic malignant syndrome",
+   "Stroke in older people with dementia",
+   "Tardive dyskinesia",
+   "DRESS",
+   "Seizures"
+  ]
+ },
+ "interactions": [
+  "IM olanzapine with an injected benzodiazepine: heart and breathing arrest reported; do not give together",
+  "Carbamazepine lowers its level, as does smoking",
+  "Fluvoxamine raises its level",
+  "Levodopa and dopamine agonists: opposes them"
+ ],
+ "contra": [
+  "Hypersensitivity",
+  "Risk of narrow-angle glaucoma (UK label)"
+ ],
+ "cautions": [
+  "Parkinson's disease or Lewy body dementia: worsens movement and hallucinations",
+  "Seizures or low seizure threshold",
+  "Diabetes"
+ ],
+ "boxed": [
+  "Increased deaths in older people with dementia-related psychosis"
+ ],
+ "admin": [
+  "Disintegrating tablets help when swallowing or compliance is a problem",
+  "The long-acting injection is a separate product with its own sedation risk"
+ ],
+ "monitor": [
+  "Weight, glucose, lipids",
+  "Blood pressure after IM doses",
+  "Movement, temperature and rigidity"
+ ],
+ "refs": [
+  "r7_zyprexa",
+  "op_padis"
+ ],
+ "check": [
+  "The delirium dose is common practice, not a label dose"
+ ],
+ "paeds_note": ""
+}

@@ -478,6 +478,27 @@
   "r6_valtrex": "Valtrex (valaciclovir) tablets, US prescribing information (Drugs@FDA, 2025, and DailyMed generic labels).",
   "r6_aggrenox": "Aggrenox (aspirin 25 mg and extended-release dipyridamole 200 mg) capsules, US prescribing information (Drugs@FDA, 2021, and DailyMed generic labels).",
   "r6_galantamine": "Galantamine tablets, oral solution and extended-release capsules, US prescribing information (DailyMed generic labels).",
+  "r7_spinraza": "Spinraza (nusinersen) injection, US prescribing information, Biogen (Drugs@FDA, 2026) and UK summary of product characteristics for the 28 mg strength (emc).",
+  "r7_evrysdi": "Evrysdi (risdiplam) for oral solution and tablets, US prescribing information, Genentech (Drugs@FDA, 2026).",
+  "r7_kesimpta": "Kesimpta (ofatumumab) injection, US prescribing information, Novartis (Drugs@FDA, 2026) and UK summary of product characteristics (emc).",
+  "r7_leqembi": "Leqembi and Leqembi Iqlik (lecanemab) injection, US prescribing information, Eisai (Drugs@FDA and DailyMed, 2026).",
+  "r7_xadago": "Xadago (safinamide) tablets, US prescribing information (Drugs@FDA, 2021, and DailyMed) and UK summary of product characteristics (emc).",
+  "r7_epidiolex": "Epidiolex (cannabidiol) oral solution, US prescribing information, Jazz Pharmaceuticals (Drugs@FDA, 2026) and Epidyolex, UK summary of product characteristics (emc).",
+  "r7_ampyra": "Ampyra and generic dalfampridine extended-release tablets, US prescribing information (DailyMed).",
+  "r7_zomig": "Zomig and generic zolmitriptan tablets and nasal spray, US prescribing information (Drugs@FDA and DailyMed).",
+  "r7_betahistine": "Betahistine dihydrochloride tablets (Serc and generic products), UK summaries of product characteristics (emc).",
+  "r7_bemed": "Adrion C, Fischer CS, Wagner J, et al. Efficacy and safety of betahistine treatment in patients with Meniere's disease: primary results of a long term, multicentre, double blind, randomised, placebo controlled, dose defining trial (BEMED trial). BMJ. 2016;352:h6816.",
+  "r7_oxybutynin": "Oxybutynin chloride tablets, syrup and extended-release tablets, US prescribing information (DailyMed), and oxybutynin 5 mg tablets, UK summary of product characteristics (emc).",
+  "r7_vincristine": "Vincristine sulfate injection, US prescribing information, Hospira (DailyMed), and UK summary of product characteristics (emc).",
+  "r7_afinitor": "Afinitor and Afinitor Disperz (everolimus), US prescribing information, Novartis (Drugs@FDA, 2026).",
+  "r7_zoledronic": "Zoledronic acid 4 mg injection (Zometa and generic products), US prescribing information (Drugs@FDA and DailyMed).",
+  "r7_eptifibatide": "Eptifibatide injection (Integrilin and generic products), US prescribing information (Drugs@FDA, 2021, and DailyMed).",
+  "r7_bivalirudin": "Bivalirudin injection, US prescribing information (Drugs@FDA, 2021, and DailyMed generic labels).",
+  "r7_teicoplanin": "Teicoplanin 200 mg and 400 mg powder for injection (Targocid and generic products), UK summaries of product characteristics (emc).",
+  "r7_fluclox": "Flucloxacillin powder for injection and capsules, UK summaries of product characteristics (emc).",
+  "r7_zyprexa": "Zyprexa (olanzapine) tablets and intramuscular injection, US prescribing information (Drugs@FDA, 2026, and DailyMed generic labels).",
+  "r7_actemra": "Actemra (tocilizumab) injection, US prescribing information, Genentech (Drugs@FDA, 2025).",
+  "r7_pancuronium": "Pancuronium bromide injection, US prescribing information (Pavulon, Drugs@FDA, 2010, and current generic labels).",
   "p2_woodcock2020": "Woodcock T, Barker P, Daniel S, et al. Guidelines for the management of glucocorticoids during the peri-operative period for patients with adrenal insufficiency: guidelines from the Association of Anaesthetists, the Royal College of Physicians and the Society for Endocrinology UK. Anaesthesia. 2020;75(5):654-663.",
   "p3_berge2021": "Berge E, Whiteley W, Audebert H, et al. European Stroke Organisation (ESO) guidelines on intravenous thrombolysis for acute ischaemic stroke. Eur Stroke J. 2021;6(1):I-LXII.",
   "p3_ferro2017": "Ferro JM, Bousser MG, Canhão P, et al. European Stroke Organization guideline for the diagnosis and treatment of cerebral venous thrombosis, endorsed by the European Academy of Neurology. Eur J Neurol. 2017;24(10):1203-1213.",
@@ -701,7 +722,8 @@
     "vigabatrin",
     "cenobamate",
     "primidone",
-    "eslicarbazepine"
+    "eslicarbazepine",
+    "cannabidiol"
    ]
   },
   {
@@ -836,7 +858,9 @@
     "cefotaxime",
     "clindamycin",
     "foscarnet",
-    "valaciclovir"
+    "valaciclovir",
+    "teicoplanin",
+    "flucloxacillin"
    ]
   },
   {
@@ -877,7 +901,11 @@
     "tirofiban",
     "aprepitant",
     "palonosetron",
-    "dipyridamole"
+    "dipyridamole",
+    "betahistine",
+    "oxybutynin",
+    "zoledronic-acid",
+    "eptifibatide"
    ]
   },
   {
@@ -934,7 +962,8 @@
     "cisatracurium",
     "sugammadex",
     "neostigmine",
-    "glycopyrrolate"
+    "glycopyrrolate",
+    "pancuronium"
    ]
   },
   {
@@ -1001,7 +1030,8 @@
     "verapamil",
     "indometacin",
     "rimegepant",
-    "dihydroergotamine"
+    "dihydroergotamine",
+    "zolmitriptan"
    ]
   },
   {
@@ -1015,7 +1045,8 @@
     "rivaroxaban",
     "dabigatran",
     "argatroban",
-    "edoxaban"
+    "edoxaban",
+    "bivalirudin"
    ]
   },
   {
@@ -1044,7 +1075,9 @@
     "apomorphine",
     "rotigotine",
     "selegiline",
-    "galantamine"
+    "galantamine",
+    "lecanemab",
+    "safinamide"
    ]
   },
   {
@@ -1060,7 +1093,8 @@
     "eculizumab",
     "tacrolimus",
     "amifampridine",
-    "satralizumab"
+    "satralizumab",
+    "tocilizumab"
    ]
   },
   {
@@ -1074,15 +1108,19 @@
     "fingolimod",
     "natalizumab",
     "ocrelizumab",
-    "cladribine"
+    "cladribine",
+    "ofatumumab",
+    "fampridine"
    ]
   },
   {
    "id": "mnd",
-   "title": "Motor neurone disease",
+   "title": "Motor neurone disease and SMA",
    "drugs": [
     "riluzole",
-    "edaravone"
+    "edaravone",
+    "nusinersen",
+    "risdiplam"
    ]
   },
   {
@@ -1140,7 +1178,9 @@
     "aminolevulinic-acid",
     "indocyanine-green",
     "lomustine",
-    "vorasidenib"
+    "vorasidenib",
+    "vincristine",
+    "everolimus"
    ]
   },
   {
@@ -1165,7 +1205,8 @@
    "drugs": [
     "lithium",
     "clozapine",
-    "fluoxetine"
+    "fluoxetine",
+    "olanzapine"
    ]
   }
  ],
@@ -3475,6 +3516,12 @@
       "r5_nurtec",
       "r5_dhe"
      ]
+    },
+    {
+     "text": "Vomiting: zolmitriptan nasal spray 2.5 mg (maximum 5 mg per dose, 10 mg in 24 hours) avoids the stomach.",
+     "src": [
+      "r7_zomig"
+     ]
     }
    ],
    "tables": [
@@ -3558,7 +3605,8 @@
     "prochlorperazine",
     "rimegepant",
     "rizatriptan",
-    "sumatriptan"
+    "sumatriptan",
+    "zolmitriptan"
    ]
   },
   {
@@ -3725,6 +3773,12 @@
      "src": [
       "icu_devlin2010"
      ]
+    },
+    {
+     "text": "Olanzapine is an off-label alternative to quetiapine or haloperidol when an antipsychotic is needed. Never give it by IM injection together with an injected benzodiazepine.",
+     "src": [
+      "r7_zyprexa"
+     ]
     }
    ],
    "tables": [
@@ -3785,6 +3839,7 @@
    "drugs": [
     "dexmedetomidine",
     "haloperidol",
+    "olanzapine",
     "quetiapine"
    ]
   },
@@ -3934,6 +3989,12 @@
      "src": [
       "aha_ais"
      ]
+    },
+    {
+     "text": "Ask about lecanemab or another anti-amyloid antibody. ARIA can mimic a stroke, and fatal haemorrhage has followed thrombolysis in people taking one: get MRI and senior advice before giving a thrombolytic.",
+     "src": [
+      "r7_leqembi"
+     ]
     }
    ],
    "tables": [
@@ -4046,6 +4107,7 @@
     "aspirin",
     "clopidogrel",
     "labetalol",
+    "lecanemab",
     "nicardipine",
     "tenecteplase"
    ]
@@ -6755,6 +6817,13 @@
      "src": [
       "r5_aptiom"
      ]
+    },
+    {
+     "text": "Lennox-Gastaut syndrome, Dravet syndrome and tuberous sclerosis: purified cannabidiol is an add-on, starting at 2.5 mg/kg twice daily. Check liver tests, especially with valproate, and watch for sedation with clobazam. Everolimus is a further option for focal seizures in tuberous sclerosis.",
+     "src": [
+      "r7_epidiolex",
+      "r7_afinitor"
+     ]
     }
    ],
    "tables": [
@@ -6833,10 +6902,12 @@
     "refractory epilepsy"
    ],
    "drugs": [
+    "cannabidiol",
     "carbamazepine",
     "corticotropin",
     "eslicarbazepine",
     "ethosuximide",
+    "everolimus",
     "folic-acid",
     "lamotrigine",
     "levetiracetam",
@@ -6959,6 +7030,7 @@
     "perampanel",
     "propofol",
     "pyridoxine",
+    "tocilizumab",
     "topiramate"
    ]
   },
@@ -7091,6 +7163,7 @@
     "rasagiline",
     "ropinirole",
     "rotigotine",
+    "safinamide",
     "selegiline",
     "trihexyphenidyl"
    ]
@@ -7244,7 +7317,8 @@
     "rimegepant",
     "sumatriptan",
     "topiramate",
-    "verapamil"
+    "verapamil",
+    "zolmitriptan"
    ]
   },
   {
@@ -8327,6 +8401,12 @@
      "src": [
       "p4_girft_ces"
      ]
+    },
+    {
+     "text": "After the emergency, zoledronic acid 4 mg IV every 3 to 4 weeks reduces skeletal events from bone metastases. Check creatinine, calcium and teeth first; lower the dose when CrCl is 60 mL/min or less.",
+     "src": [
+      "r7_zoledronic"
+     ]
     }
    ],
    "tables": [],
@@ -8355,7 +8435,8 @@
    ],
    "drugs": [
     "dexamethasone",
-    "pantoprazole"
+    "pantoprazole",
+    "zoledronic-acid"
    ]
   },
   {
@@ -8480,6 +8561,12 @@
      "src": [
       "r6_leucovorin"
      ]
+    },
+    {
+     "text": "Vincristine, the V of PCV, is for IV use only and is fatal if given intrathecally: supply it in an infusion bag, away from intrathecal drugs. Neuropathy limits the dose.",
+     "src": [
+      "r7_vincristine"
+     ]
     }
    ],
    "tables": [
@@ -8547,6 +8634,7 @@
     "lomustine",
     "methotrexate",
     "temozolomide",
+    "vincristine",
     "vorasidenib"
    ]
   },
@@ -9104,6 +9192,12 @@
       "p4_priebe2007"
      ],
      "check": "Intra-arterial tirofiban use is practice from case series."
+    },
+    {
+     "text": "Clot forming on a stent or coil: a IIb/IIIa blocker such as eptifibatide or tirofiban is a common off-label rescue. The operator decides, after excluding haemorrhage; have the unit's dose and a plan for bleeding ready.",
+     "src": [
+      "r7_eptifibatide"
+     ]
     }
    ],
    "tables": [],
@@ -9137,6 +9231,7 @@
    ],
    "drugs": [
     "dexmedetomidine",
+    "eptifibatide",
     "heparin",
     "nimodipine",
     "propofol",
@@ -13063,6 +13158,86 @@
    ]
   },
   {
+   "id": "betahistine",
+   "name": "Betahistine",
+   "class": "Histamine analogue (vestibular)",
+   "topics": [],
+   "pd": [
+    "Weak H1 agonist and stronger H3 antagonist, thought to raise inner-ear blood flow and help vestibular compensation."
+   ],
+   "pk": [
+    [
+     "Absorption",
+     "Rapid; broken down almost completely to 2-pyridylacetic acid"
+    ],
+    [
+     "Excretion",
+     "Urine, about 85% as the metabolite"
+    ],
+    [
+     "Half-life",
+     "About 3.5 h (metabolite)"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Ear, nose and throat",
+     "items": [
+      {
+       "text": "Meniere's syndrome",
+       "note": "vertigo, tinnitus and hearing loss"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Other causes of peripheral vertigo",
+       "note": "off-label; weak evidence"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Meniere's syndrome: vertigo, tinnitus, hearing loss",
+     "Start 16 mg three times daily with food; Maintenance 24 to 48 mg/day in divided doses; maximum 48 mg/day"
+    ]
+   ],
+   "contra": [
+    "Phaeochromocytoma",
+    "Hypersensitivity"
+   ],
+   "interactions": [
+    "Antihistamines: may cancel each other out",
+    "MAO inhibitors, including selegiline: raise its level"
+   ],
+   "adverse": [
+    "Nausea, indigestion",
+    "Headache",
+    "Hypersensitivity, including anaphylaxis",
+    "Bronchospasm in asthma"
+   ],
+   "monitor": [
+    "Review after a few months; stop if there is no benefit"
+   ],
+   "special": [
+    "Asthma",
+    "Peptic ulcer, now or in the past",
+    "Vertigo with new headache, unsteady gait or focal signs: exclude posterior fossa stroke first"
+   ],
+   "refs": [
+    "r7_betahistine",
+    "r7_bemed"
+   ],
+   "alerts": [],
+   "family": "supportive",
+   "terms": [
+    "betahistine"
+   ]
+  },
+  {
    "id": "bevacizumab",
    "name": "Bevacizumab",
    "class": "Anti-VEGF-A humanised monoclonal antibody",
@@ -13161,6 +13336,125 @@
    "terms": [
     "bevacizumab",
     "Avastin"
+   ]
+  },
+  {
+   "id": "bivalirudin",
+   "name": "Bivalirudin",
+   "class": "Direct thrombin inhibitor (IV)",
+   "topics": [],
+   "pd": [
+    "Binds thrombin directly at two sites, including thrombin already in a clot, without needing antithrombin."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "Immediate"
+    ],
+    [
+     "Metabolism",
+     "Split by thrombin and other enzymes; about 20% by kidney"
+    ],
+    [
+     "Half-life",
+     "25 min; 57 min in severe kidney disease; 3.5 h on dialysis"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Percutaneous coronary intervention",
+       "note": "including patients with HIT"
+      }
+     ]
+    },
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Heparin-induced thrombocytopenia without a procedure",
+       "note": "off-label"
+      }
+     ]
+    },
+    {
+     "area": "Critical care and anaesthesia",
+     "items": [
+      {
+       "text": "Anticoagulation on ECMO",
+       "note": "off-label; specialist"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Coronary intervention, with or without HIT (label)",
+     "0.75 mg/kg bolus, then 1.75 mg/kg/h for the procedure; Check ACT after 5 minutes; extra 0.3 mg/kg if needed"
+    ],
+    [
+     "HIT without a procedure (off-label)",
+     "About 0.15 mg/kg/h with no bolus, adjusted to 1.5 to 2.5 times the baseline aPTT; Lower in kidney impairment; ask haematology"
+    ]
+   ],
+   "contra": [
+    "Active major bleeding",
+    "Hypersensitivity"
+   ],
+   "interactions": [
+    "Heparin, warfarin, thrombolytics and IIb/IIIa blockers: more bleeding",
+    "Raises INR: take care when moving to warfarin"
+   ],
+   "adverse": [
+    "Bleeding",
+    "Headache, back pain",
+    "Hypotension",
+    "Major or intracranial bleeding",
+    "Stent clot soon after stopping",
+    "Hypersensitivity"
+   ],
+   "monitor": [
+    "ACT in procedures; aPTT in HIT",
+    "Haemoglobin, platelets, creatinine"
+   ],
+   "special": [
+    "Recent brain or spinal surgery or haemorrhage",
+    "Stagnant blood in a circuit can clot, because the drug breaks down there"
+   ],
+   "refs": [
+    "r7_bivalirudin"
+   ],
+   "calc": [
+    {
+     "label": "Coronary intervention: bolus 0.75 mg/kg",
+     "kind": "dose",
+     "group": "adult",
+     "perKg": 0.75,
+     "unit": "mg",
+     "conc": 5,
+     "concLabel": "5 mg/mL"
+    },
+    {
+     "label": "Coronary intervention, normal kidneys: 1.75 mg/kg/h",
+     "kind": "hourly",
+     "group": "adult",
+     "perKg": 1.75,
+     "unit": "mg/h",
+     "conc": 5,
+     "concLabel": "5 mg/mL"
+    }
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Injected anticoagulants are ISMP high-alert medicines. There is no antidote; the effect fades within hours."
+    }
+   ],
+   "family": "anticoag",
+   "terms": [
+    "bivalirudin"
    ]
   },
   {
@@ -14131,6 +14425,131 @@
    "family": "migraine",
    "terms": [
     "candesartan"
+   ]
+  },
+  {
+   "id": "cannabidiol",
+   "name": "Cannabidiol (purified, oral)",
+   "class": "Antiseizure medicine (cannabinoid)",
+   "topics": [
+    "epilepsy-asm"
+   ],
+   "pd": [
+    "Reduces neuronal excitability through several targets, including GPR55 and TRPV1. It does not act on CB1 receptors to cause a high."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "Low; 4 to 5 times higher with a fatty meal"
+    ],
+    [
+     "Protein binding",
+     "Over 94%"
+    ],
+    [
+     "Metabolism",
+     "Liver, CYP2C19 and CYP3A4"
+    ],
+    [
+     "Half-life",
+     "56 to 61 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Lennox-Gastaut syndrome",
+       "note": "UK licence: with clobazam"
+      },
+      {
+       "text": "Dravet syndrome",
+       "note": "UK licence: with clobazam"
+      },
+      {
+       "text": "Seizures in tuberous sclerosis complex",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Lennox-Gastaut or Dravet syndrome",
+     "Start 2.5 mg/kg twice daily; After 1 week: 5 mg/kg twice daily; If needed and tolerated: up to 10 mg/kg twice daily"
+    ],
+    [
+     "Tuberous sclerosis complex",
+     "Start 2.5 mg/kg twice daily; Increase each week by 2.5 mg/kg twice daily; Target 12.5 mg/kg twice daily"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity to cannabidiol or sesame oil"
+   ],
+   "interactions": [
+    "Clobazam: its active metabolite rises about threefold; lower clobazam if drowsy",
+    "Valproate: more liver enzyme rises",
+    "Raises everolimus, sirolimus, tacrolimus, phenytoin and diazepam",
+    "Rifampicin and other strong inducers lower its level"
+   ],
+   "adverse": [
+    "Sleepiness",
+    "Poor appetite, diarrhoea, weight loss",
+    "Rash, fatigue",
+    "Raised liver enzymes, mostly with valproate or high doses",
+    "Heavy sedation with clobazam",
+    "Pneumonia",
+    "Suicidal thoughts (all antiseizure medicines)"
+   ],
+   "monitor": [
+    "ALT, AST and bilirubin before starting, then at 1, 3 and 6 months",
+    "Repeat within a month of any change in dose or in valproate",
+    "Weight and sedation"
+   ],
+   "special": [
+    "Raised liver enzymes at baseline",
+    "Alcohol and other sedatives"
+   ],
+   "refs": [
+    "r7_epidiolex"
+   ],
+   "calc": [
+    {
+     "label": "Starting dose, given twice daily: 2.5 mg/kg",
+     "kind": "dose",
+     "group": "both",
+     "perKg": 2.5,
+     "unit": "mg",
+     "conc": 100,
+     "concLabel": "100 mg/mL oral solution"
+    },
+    {
+     "label": "Lennox-Gastaut or Dravet, maintenance, given twice daily: 5–10 mg/kg",
+     "kind": "dose",
+     "group": "both",
+     "perKg": [
+      5,
+      10
+     ],
+     "unit": "mg",
+     "conc": 100,
+     "concLabel": "100 mg/mL oral solution"
+    },
+    {
+     "label": "Tuberous sclerosis, target, given twice daily: 12.5 mg/kg",
+     "kind": "dose",
+     "group": "both",
+     "perKg": 12.5,
+     "unit": "mg",
+     "conc": 100,
+     "concLabel": "100 mg/mL oral solution"
+    }
+   ],
+   "alerts": [],
+   "family": "antiseizure",
+   "terms": [
+    "cannabidiol"
    ]
   },
   {
@@ -21296,6 +21715,145 @@
    ]
   },
   {
+   "id": "eptifibatide",
+   "name": "Eptifibatide",
+   "class": "Glycoprotein IIb/IIIa inhibitor",
+   "topics": [
+    "inr-anaes"
+   ],
+   "pd": [
+    "Reversibly blocks the platelet IIb/IIIa receptor, the final step that links platelets through fibrinogen."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "Within 15 min"
+    ],
+    [
+     "Excretion",
+     "Kidney, mostly"
+    ],
+    [
+     "Half-life",
+     "About 2.5 h"
+    ],
+    [
+     "Offset",
+     "Platelets recover in about 4 to 8 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Acute coronary syndrome",
+       "note": null
+      },
+      {
+       "text": "Percutaneous coronary intervention",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Clot during stenting, coiling or thrombectomy",
+       "note": "off-label; specialist decision"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Coronary intervention (label)",
+     "180 micrograms/kg bolus, then 2 micrograms/kg/min; Second 180 micrograms/kg bolus 10 minutes after the first"
+    ],
+    [
+     "Acute coronary syndrome (label)",
+     "180 micrograms/kg bolus, then 2 micrograms/kg/min for up to 72 hours"
+    ],
+    [
+     "Clot during neurointervention (off-label)",
+     "No agreed dose: follow your unit's protocol, after excluding haemorrhage"
+    ]
+   ],
+   "contra": [
+    "Stroke within 30 days, or any past haemorrhagic stroke",
+    "Active or recent bleeding (30 days)",
+    "Major surgery within 6 weeks",
+    "Blood pressure above 200/110 mmHg despite treatment",
+    "Dialysis"
+   ],
+   "interactions": [
+    "Thrombolytics, heparin and other antiplatelets: more bleeding",
+    "Tirofiban or another IIb/IIIa blocker: contraindicated"
+   ],
+   "adverse": [
+    "Bleeding at the puncture site",
+    "Hypotension",
+    "Intracranial haemorrhage",
+    "Major bleeding",
+    "Sudden severe low platelets",
+    "Anaphylaxis"
+   ],
+   "monitor": [
+    "Platelets at 4 to 6 hours, then daily",
+    "Neurological checks, puncture site, haemoglobin",
+    "Bleeding: stop the infusion; platelets if severe"
+   ],
+   "special": [
+    "Platelets under 100,000/mm³"
+   ],
+   "refs": [
+    "r7_eptifibatide"
+   ],
+   "calc": [
+    {
+     "label": "Coronary use: bolus 180 micrograms/kg (label maximum 22.6 mg)",
+     "kind": "dose",
+     "group": "adult",
+     "perKg": 0.18,
+     "unit": "mg",
+     "conc": 2,
+     "concLabel": "2 mg/mL",
+     "max": 22.6
+    },
+    {
+     "label": "Coronary use: 2 micrograms/kg/min (label maximum 15 mg/h)",
+     "kind": "hourly",
+     "group": "adult",
+     "perKg": 0.12,
+     "unit": "mg/h",
+     "conc": 0.75,
+     "concLabel": "0.75 mg/mL",
+     "max": 15
+    },
+    {
+     "label": "Coronary use, CrCl under 50 mL/min: 1 microgram/kg/min (label maximum 7.5 mg/h)",
+     "kind": "hourly",
+     "group": "adult",
+     "perKg": 0.06,
+     "unit": "mg/h",
+     "conc": 0.75,
+     "concLabel": "0.75 mg/mL",
+     "max": 7.5
+    }
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "IIb/IIIa inhibitors are ISMP high-alert medicines. The label excludes stroke within 30 days."
+    }
+   ],
+   "family": "supportive",
+   "terms": [
+    "eptifibatide"
+   ]
+  },
+  {
    "id": "erenumab",
    "name": "Erenumab",
    "class": "Anti-CGRP receptor monoclonal antibody",
@@ -22206,6 +22764,134 @@
    ]
   },
   {
+   "id": "everolimus",
+   "name": "Everolimus",
+   "class": "mTOR inhibitor",
+   "topics": [
+    "epilepsy-asm"
+   ],
+   "pd": [
+    "Blocks mTORC1, which is overactive when TSC1 or TSC2 is lost, and so slows cell growth and abnormal excitability."
+   ],
+   "pk": [
+    [
+     "Time to peak",
+     "1 to 2 h"
+    ],
+    [
+     "Protein binding",
+     "About 74%"
+    ],
+    [
+     "Metabolism",
+     "Liver, CYP3A4 and P-gp"
+    ],
+    [
+     "Half-life",
+     "About 30 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Subependymal giant cell astrocytoma (SEGA) in tuberous sclerosis",
+       "note": "when it cannot be curatively resected"
+      },
+      {
+       "text": "Focal seizures in tuberous sclerosis",
+       "note": "add-on"
+      }
+     ]
+    },
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Advanced breast, kidney and neuroendocrine cancers",
+       "note": "by label criteria"
+      }
+     ]
+    },
+    {
+     "area": "Renal, fluids and metabolic",
+     "items": [
+      {
+       "text": "Kidney angiomyolipoma in tuberous sclerosis",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Transplant",
+     "items": [
+      {
+       "text": "Prevention of kidney and liver rejection",
+       "note": "separate product and doses"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "SEGA in tuberous sclerosis, not suitable for curative resection",
+     "Start 4.5 mg/m² once daily; Adjust to a trough of 5 to 15 ng/mL"
+    ],
+    [
+     "Focal seizures in tuberous sclerosis, add-on",
+     "Start 5 mg/m² once daily; Adjust to a trough of 5 to 15 ng/mL"
+    ],
+    [
+     "Kidney angiomyolipoma, and some breast, kidney and neuroendocrine cancers",
+     "10 mg once daily"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity to everolimus, sirolimus or temsirolimus"
+   ],
+   "interactions": [
+    "Phenytoin, carbamazepine, phenobarbital and rifampicin: may need double the dose; recheck the trough",
+    "Azoles, macrolides and verapamil raise the level; cannabidiol does too",
+    "Live vaccines: avoid"
+   ],
+   "adverse": [
+    "Mouth ulcers",
+    "Infections, fever",
+    "Diarrhoea, rash, tiredness",
+    "Non-infectious pneumonitis",
+    "Serious infection",
+    "Kidney failure, proteinuria",
+    "Poor wound healing",
+    "High glucose and lipids",
+    "Low blood counts",
+    "Angioedema, more so with ACE inhibitors"
+   ],
+   "monitor": [
+    "Trough 1 to 2 weeks after starting or any change in dose, form or interacting drug",
+    "Blood count, creatinine, urine protein, glucose, lipids",
+    "New cough or breathlessness",
+    "MRI for SEGA size"
+   ],
+   "special": [
+    "Active infection, including hepatitis B",
+    "Before surgery: see how to give"
+   ],
+   "refs": [
+    "r7_afinitor"
+   ],
+   "alerts": [
+    {
+     "type": "pregnancy",
+     "text": "Can harm the fetus."
+    }
+   ],
+   "family": "neuro_onc",
+   "terms": [
+    "everolimus"
+   ]
+  },
+  {
    "id": "famotidine",
    "name": "Famotidine (IV)",
    "class": "Histamine H2 receptor antagonist",
@@ -22280,6 +22966,90 @@
    "family": "supportive",
    "terms": [
     "famotidine"
+   ]
+  },
+  {
+   "id": "fampridine",
+   "name": "Fampridine (dalfampridine)",
+   "class": "Potassium-channel blocker",
+   "topics": [],
+   "pd": [
+    "Blocks potassium channels exposed on demyelinated axons, so the action potential lasts longer and conducts further."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 96%"
+    ],
+    [
+     "Excretion",
+     "Kidney, almost all unchanged"
+    ],
+    [
+     "Half-life",
+     "About 6 h (prolonged release)"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Walking difficulty in multiple sclerosis",
+       "note": null
+      },
+      {
+       "text": "Downbeat nystagmus and episodic ataxia type 2",
+       "note": "off-label; specialist"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Walking difficulty in multiple sclerosis",
+     "10 mg twice daily, 12 hours apart; Do not exceed; higher doses add seizures, not benefit; Stop if walking has not improved after 2 to 4 weeks (UK practice)"
+    ]
+   ],
+   "contra": [
+    "Any past seizure",
+    "CrCl 50 mL/min or less",
+    "Hypersensitivity to 4-aminopyridine"
+   ],
+   "interactions": [
+    "Other forms of 4-aminopyridine, and amifampridine: do not combine",
+    "Cimetidine and other OCT2 blockers raise the level (contraindicated in the UK)"
+   ],
+   "adverse": [
+    "Urinary tract infection",
+    "Insomnia, dizziness, headache",
+    "Unsteadiness, back pain",
+    "Seizures",
+    "Anaphylaxis",
+    "Trigeminal neuralgia (reported)"
+   ],
+   "monitor": [
+    "CrCl before starting and at least yearly",
+    "Timed 25-foot walk before and after",
+    "Stop for good if a seizure occurs"
+   ],
+   "special": [
+    "Drugs that lower the seizure threshold",
+    "Older age: kidney function is often lower than creatinine suggests"
+   ],
+   "refs": [
+    "r7_ampyra"
+   ],
+   "alerts": [
+    {
+     "type": "dose_unit",
+     "text": "More than 10 mg twice daily, or a crushed tablet, can cause seizures."
+    }
+   ],
+   "family": "ms_dmt",
+   "terms": [
+    "fampridine",
+    "dalfampridine"
    ]
   },
   {
@@ -22693,6 +23463,135 @@
    "terms": [
     "fingolimod",
     "Gilenya"
+   ]
+  },
+  {
+   "id": "flucloxacillin",
+   "name": "Flucloxacillin",
+   "class": "Penicillinase-resistant penicillin",
+   "topics": [],
+   "pd": [
+    "Blocks bacterial cell-wall cross-linking and resists staphylococcal penicillinase."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 50 to 80%, less with food"
+    ],
+    [
+     "Protein binding",
+     "About 95%"
+    ],
+    [
+     "Excretion",
+     "Kidney, mostly unchanged"
+    ],
+    [
+     "Half-life",
+     "About 1 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Skin and soft-tissue infection",
+       "note": null
+      },
+      {
+       "text": "Osteomyelitis, including vertebral",
+       "note": null
+      },
+      {
+       "text": "Endocarditis and bacteraemia with MSSA",
+       "note": null
+      },
+      {
+       "text": "Pneumonia",
+       "note": "adjunct when staphylococcal"
+      }
+     ]
+    },
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Surgical prophylaxis",
+       "note": "orthopaedic and cardiac"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "MSSA brain abscess, subdural empyema or meningitis",
+       "note": "specialist dosing"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Usual infections (Oral)",
+     "250 to 500 mg four times daily on an empty stomach"
+    ],
+    [
+     "Usual infections (IV)",
+     "250 mg to 1 g every 6 hours; double in severe infection"
+    ],
+    [
+     "Osteomyelitis (including vertebral) or endocarditis",
+     "Up to 8 g/day in 3 or 4 divided doses; Endocarditis above 85 kg: 12 g/day in 6 doses (some labels)"
+    ],
+    [
+     "Surgical prophylaxis",
+     "1 to 2 g at induction, then 500 mg every 6 hours for up to 72 hours (label; most guidelines advise 24 hours or less)"
+    ],
+    [
+     "MSSA brain abscess, meningitis or subdural empyema (off-label dosing)",
+     "2 g every 4 hours is used in some units: ask microbiology"
+    ]
+   ],
+   "contra": [
+    "Penicillin allergy",
+    "Past jaundice or liver injury with flucloxacillin"
+   ],
+   "interactions": [
+    "Regular paracetamol, especially with sepsis, malnutrition or kidney disease: pyroglutamic acidosis",
+    "Methotrexate: cleared more slowly",
+    "Probenecid raises its level",
+    "Warfarin: INR may fall",
+    "Voriconazole: level may fall"
+   ],
+   "adverse": [
+    "Nausea, diarrhoea",
+    "Rash",
+    "Vein irritation",
+    "Cholestatic jaundice, up to 2 months after stopping",
+    "Anaphylaxis",
+    "Kidney inflammation",
+    "High anion gap acidosis with paracetamol",
+    "Seizures at very high doses",
+    "Low potassium"
+   ],
+   "monitor": [
+    "Liver tests in courses over 2 weeks",
+    "Creatinine and potassium",
+    "Unexplained acidosis: stop paracetamol and check"
+   ],
+   "special": [
+    "Over 55 years or more than 14 days: more jaundice",
+    "Each gram carries about 2.3 mmol of sodium"
+   ],
+   "refs": [
+    "r7_fluclox"
+   ],
+   "alerts": [],
+   "family": "antimicrobial",
+   "terms": [
+    "flucloxacillin"
    ]
   },
   {
@@ -28615,6 +29514,99 @@
    ]
   },
   {
+   "id": "lecanemab",
+   "name": "Lecanemab",
+   "class": "Anti-amyloid monoclonal antibody",
+   "topics": [
+    "ais-reperfusion"
+   ],
+   "pd": [
+    "Binds soluble amyloid-beta protofibrils and plaque, and marks them for clearance by immune cells."
+   ],
+   "pk": [
+    [
+     "Route",
+     "IV infusion or weekly subcutaneous injection"
+    ],
+    [
+     "Metabolism",
+     "Broken down as a protein"
+    ],
+    [
+     "Half-life",
+     "About 5 to 7 days"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Early Alzheimer's disease with confirmed amyloid",
+       "note": "mild cognitive impairment or mild dementia"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Early Alzheimer's disease (mild cognitive impairment or mild dementia), starting (IV)",
+     "10 mg/kg every 2 weeks, over about 1 hour"
+    ],
+    [
+     "Early Alzheimer's disease (mild cognitive impairment or mild dementia), starting (SC autoinjector (US))",
+     "500 mg once a week"
+    ],
+    [
+     "Early Alzheimer's disease, after 18 months (IV)",
+     "Continue every 2 weeks, or change to 10 mg/kg every 4 weeks"
+    ],
+    [
+     "Early Alzheimer's disease, after 18 months (SC autoinjector (US))",
+     "360 mg once a week"
+    ]
+   ],
+   "contra": [
+    "Serious hypersensitivity to lecanemab",
+    "Anticoagulation, or bleeding disorder not controlled (UK label)"
+   ],
+   "interactions": [
+    "Thrombolytics: fatal brain haemorrhage reported",
+    "Anticoagulants: more haemorrhage; the UK label excludes them"
+   ],
+   "adverse": [
+    "Infusion reactions: fever, chills, aches",
+    "Headache",
+    "ARIA, usually without symptoms",
+    "ARIA-E (brain oedema) and ARIA-H (microbleeds, superficial siderosis)",
+    "Intracerebral haemorrhage over 1 cm, sometimes fatal",
+    "Seizures or status from ARIA",
+    "Anaphylaxis"
+   ],
+   "monitor": [
+    "MRI within the year before starting",
+    "MRI at about 1, 2, 3 and 6 months (before the 3rd, 5th, 7th and 14th infusions)",
+    "New headache, confusion, visual change or focal signs: urgent MRI with blood-sensitive sequences"
+   ],
+   "special": [
+    "ApoE e4 homozygotes: much more ARIA (not licensed for them in the UK)",
+    "More than 4 microbleeds, superficial siderosis or a past large haemorrhage on MRI"
+   ],
+   "refs": [
+    "r7_leqembi"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "ARIA: brain oedema and bleeding, most often in ApoE e4 homozygotes. Thrombolysis has been followed by fatal haemorrhage."
+    }
+   ],
+   "family": "neurodegen",
+   "terms": [
+    "lecanemab"
+   ]
+  },
+  {
    "id": "leucovorin",
    "name": "Leucovorin (folinic acid)",
    "class": "Reduced folate; methotrexate rescue",
@@ -34461,6 +35453,90 @@
    ]
   },
   {
+   "id": "nusinersen",
+   "name": "Nusinersen",
+   "class": "Antisense oligonucleotide (SMN2)",
+   "topics": [],
+   "pd": [
+    "Binds SMN2 messenger RNA and changes its splicing so that more full-length survival motor neuron protein is made."
+   ],
+   "pk": [
+    [
+     "Route",
+     "Into the CSF by lumbar puncture"
+    ],
+    [
+     "Metabolism",
+     "Exonucleases, not CYP enzymes"
+    ],
+    [
+     "Half-life",
+     "About 135 to 177 days in CSF"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Spinal muscular atrophy",
+       "note": "children and adults"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Spinal muscular atrophy, low-dose regimen",
+     "Loading: 12 mg on days 0, 14, 28 and about 58 to 63; Maintenance: 12 mg every 4 months"
+    ],
+    [
+     "Spinal muscular atrophy, high-dose regimen",
+     "Loading: 50 mg, then 50 mg again 14 days later; Maintenance: 28 mg every 4 months"
+    ]
+   ],
+   "contra": [
+    "No absolute contraindication in the US label; hypersensitivity (UK label)"
+   ],
+   "interactions": [
+    "Anticoagulants and antiplatelets: manage as for any lumbar puncture"
+   ],
+   "adverse": [
+    "Headache, back pain and vomiting after lumbar puncture",
+    "Respiratory infection",
+    "Constipation, fever",
+    "Low platelets and bleeding",
+    "Kidney toxicity with proteinuria",
+    "Meningitis or hydrocephalus (reported)"
+   ],
+   "monitor": [
+    "Platelets, clotting tests and urine protein before every dose",
+    "Motor function scales"
+   ],
+   "special": [
+    "Infection at the puncture site or raised ICP",
+    "Scoliosis or spinal fusion: may need image guidance",
+    "Ventriculoperitoneal shunt: little evidence"
+   ],
+   "refs": [
+    "r7_spinraza"
+   ],
+   "alerts": [
+    {
+     "type": "route",
+     "text": "Intrathecal only."
+    },
+    {
+     "type": "dose_unit",
+     "text": "Vials of 12, 28 and 50 mg belong to different regimens. Check the regimen before drawing up."
+    }
+   ],
+   "family": "mnd",
+   "terms": [
+    "nusinersen"
+   ]
+  },
+  {
    "id": "ocrelizumab",
    "name": "Ocrelizumab",
    "class": "Anti-CD20 monoclonal antibody (MS disease-modifying therapy)",
@@ -34700,6 +35776,228 @@
     "octreotide",
     "Sandostatin",
     "Sandostatin LAR"
+   ]
+  },
+  {
+   "id": "ofatumumab",
+   "name": "Ofatumumab",
+   "class": "Anti-CD20 monoclonal antibody (subcutaneous)",
+   "topics": [],
+   "pd": [
+    "Binds CD20 on B cells and destroys them, lowering relapses and new MRI lesions."
+   ],
+   "pk": [
+    [
+     "Route",
+     "Subcutaneous"
+    ],
+    [
+     "Metabolism",
+     "Broken down as a protein; no CYP interactions"
+    ],
+    [
+     "Half-life",
+     "About 16 days"
+    ],
+    [
+     "B-cell recovery",
+     "About 6 months after stopping"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Relapsing multiple sclerosis",
+       "note": "including clinically isolated syndrome and active secondary progressive disease"
+      }
+     ]
+    },
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Chronic lymphocytic leukaemia",
+       "note": "separate high-dose IV product; limited availability"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Relapsing multiple sclerosis",
+     "20 mg at weeks 0, 1 and 2 (no dose at week 3); From week 4: 20 mg once a month; Missed dose: give as soon as possible"
+    ]
+   ],
+   "contra": [
+    "Active hepatitis B",
+    "Previous life-threatening reaction to ofatumumab"
+   ],
+   "interactions": [
+    "Other immunosuppressants, including steroids: more infection",
+    "Live vaccines: finish at least 4 weeks before; inactivated at least 2 weeks before"
+   ],
+   "adverse": [
+    "Upper respiratory infection",
+    "Injection reactions: fever, headache, aches",
+    "Local redness",
+    "Serious infection",
+    "Hepatitis B reactivation",
+    "PML (reported with this class)",
+    "Low immunoglobulins",
+    "Liver injury"
+   ],
+   "monitor": [
+    "Before starting: hepatitis B, immunoglobulins, liver tests",
+    "Immunoglobulins during treatment and after stopping",
+    "New neurological signs: MRI for PML"
+   ],
+   "special": [
+    "Active infection: delay",
+    "Severe immunosuppression (UK label: contraindicated)"
+   ],
+   "refs": [
+    "r7_kesimpta"
+   ],
+   "alerts": [],
+   "family": "ms_dmt",
+   "terms": [
+    "ofatumumab"
+   ]
+  },
+  {
+   "id": "olanzapine",
+   "name": "Olanzapine",
+   "class": "Atypical antipsychotic",
+   "topics": [
+    "delirium"
+   ],
+   "pd": [
+    "Blocks dopamine D2, serotonin 5-HT2A and 5-HT3, histamine and muscarinic receptors."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 60%"
+    ],
+    [
+     "Protein binding",
+     "About 93%"
+    ],
+    [
+     "Metabolism",
+     "Liver, CYP1A2 and conjugation"
+    ],
+    [
+     "Half-life",
+     "About 30 h (21 to 54 h)"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Psychiatry",
+     "items": [
+      {
+       "text": "Schizophrenia",
+       "note": null
+      },
+      {
+       "text": "Bipolar mania, and preventing relapse",
+       "note": null
+      },
+      {
+       "text": "Acute agitation",
+       "note": "IM"
+      }
+     ]
+    },
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Prevention of chemotherapy-induced nausea and vomiting",
+       "note": "off-label; add-on"
+      }
+     ]
+    },
+    {
+     "area": "Critical care and anaesthesia",
+     "items": [
+      {
+       "text": "Distressing agitation in delirium",
+       "note": "off-label; short term"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Schizophrenia",
+     "5 to 10 mg once daily; target 10 mg/day within days; Maximum 20 mg/day"
+    ],
+    [
+     "Mania in bipolar I disorder",
+     "10 to 15 mg once daily (10 mg with lithium or valproate); maximum 20 mg/day"
+    ],
+    [
+     "Acute agitation in schizophrenia or mania",
+     "10 mg (5 to 7.5 mg if frail); up to 3 doses, 2 to 4 hours apart; Check for low blood pressure before each repeat"
+    ],
+    [
+     "Distressing agitation in delirium (off-label)",
+     "2.5 to 5 mg once daily, for days, not weeks"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity",
+    "Risk of narrow-angle glaucoma (UK label)"
+   ],
+   "interactions": [
+    "IM olanzapine with an injected benzodiazepine: heart and breathing arrest reported; do not give together",
+    "Carbamazepine lowers its level, as does smoking",
+    "Fluvoxamine raises its level",
+    "Levodopa and dopamine agonists: opposes them"
+   ],
+   "adverse": [
+    "Weight gain",
+    "Sleepiness",
+    "Dry mouth, constipation",
+    "Dizziness",
+    "Diabetes and ketoacidosis",
+    "Neuroleptic malignant syndrome",
+    "Stroke in older people with dementia",
+    "Tardive dyskinesia",
+    "DRESS",
+    "Seizures"
+   ],
+   "monitor": [
+    "Weight, glucose, lipids",
+    "Blood pressure after IM doses",
+    "Movement, temperature and rigidity"
+   ],
+   "special": [
+    "Parkinson's disease or Lewy body dementia: worsens movement and hallucinations",
+    "Seizures or low seizure threshold",
+    "Diabetes"
+   ],
+   "refs": [
+    "r7_zyprexa",
+    "op_padis"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Increased deaths in older people with dementia-related psychosis."
+    },
+    {
+     "type": "lasa",
+     "text": "OLANZapine can be confused with QUEtiapine (ISMP)."
+    }
+   ],
+   "family": "mood",
+   "terms": [
+    "olanzapine"
    ]
   },
   {
@@ -35227,6 +36525,110 @@
    ]
   },
   {
+   "id": "oxybutynin",
+   "name": "Oxybutynin",
+   "class": "Antimuscarinic (bladder)",
+   "topics": [],
+   "pd": [
+    "Blocks M3 muscarinic receptors on the bladder muscle and relaxes it directly, so it fills to a larger volume at lower pressure."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 6% (large first-pass effect)"
+    ],
+    [
+     "Metabolism",
+     "Liver and gut wall, CYP3A4, to an active metabolite"
+    ],
+    [
+     "Half-life",
+     "2 to 3 h; extended release about 13 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Urology",
+     "items": [
+      {
+       "text": "Overactive bladder: urgency, frequency and urge incontinence",
+       "note": null
+      },
+      {
+       "text": "Bedwetting with detrusor overactivity",
+       "note": "children; when other treatment has failed"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Neurogenic detrusor overactivity",
+       "note": "spinal cord injury, multiple sclerosis, spina bifida"
+      }
+     ]
+    },
+    {
+     "area": "Dermatology",
+     "items": [
+      {
+       "text": "Excessive sweating",
+       "note": "off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Overactive or neurogenic bladder (Oral, immediate release)",
+     "5 mg two or three times daily; maximum 5 mg four times daily; Frail or older people: start 2.5 mg twice daily"
+    ],
+    [
+     "Overactive or neurogenic bladder (Oral, extended release)",
+     "5 to 10 mg once daily; adjust weekly by 5 mg; Maximum 30 mg/day (US label)"
+    ]
+   ],
+   "contra": [
+    "Urinary retention that is not managed by catheter",
+    "Gastric retention or bowel obstruction",
+    "Uncontrolled angle-closure glaucoma",
+    "Myasthenia gravis (UK label)"
+   ],
+   "interactions": [
+    "Other anticholinergics (amitriptyline, trihexyphenidyl): additive",
+    "Cholinesterase inhibitors for dementia: oppose each other",
+    "Azoles and macrolides raise the level"
+   ],
+   "adverse": [
+    "Dry mouth, constipation",
+    "Blurred vision",
+    "Dizziness, sleepiness",
+    "Urinary retention",
+    "Confusion, hallucinations, memory loss",
+    "Heat stroke from reduced sweating",
+    "Acute angle-closure glaucoma",
+    "Angioedema"
+   ],
+   "monitor": [
+    "Residual volume, before and after starting",
+    "Bowels and cognition",
+    "Urodynamics and kidney ultrasound in neurogenic bladder"
+   ],
+   "special": [
+    "Dementia or Parkinson's disease",
+    "Spinal injury at T6 or above: a full bladder can trigger dysreflexia, so confirm emptying"
+   ],
+   "refs": [
+    "r7_oxybutynin"
+   ],
+   "alerts": [],
+   "family": "supportive",
+   "terms": [
+    "oxybutynin"
+   ]
+  },
+  {
    "id": "oxycodone",
    "name": "Oxycodone",
    "class": "Opioid agonist (full mu-opioid agonist; immediate-release and prolonged-release oral forms)",
@@ -35464,6 +36866,131 @@
    "family": "supportive",
    "terms": [
     "palonosetron"
+   ]
+  },
+  {
+   "id": "pancuronium",
+   "name": "Pancuronium",
+   "class": "Non-depolarising neuromuscular blocker (long-acting)",
+   "topics": [],
+   "pd": [
+    "Competes with acetylcholine at the muscle endplate. It also blocks cardiac muscarinic receptors, which causes the fast pulse."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "2 to 4 min"
+    ],
+    [
+     "Duration",
+     "About 100 min to 25% recovery after 0.1 mg/kg"
+    ],
+    [
+     "Excretion",
+     "Mostly kidney; some liver"
+    ],
+    [
+     "Half-life",
+     "About 2 h; longer in kidney or liver failure"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Anaesthesia",
+     "items": [
+      {
+       "text": "Long-lasting muscle relaxation for surgery",
+       "note": null
+      },
+      {
+       "text": "Tracheal intubation",
+       "note": "not rapid sequence"
+      }
+     ]
+    },
+    {
+     "area": "Critical care and anaesthesia",
+     "items": [
+      {
+       "text": "Paralysis to help ventilation",
+       "note": "shorter-acting drugs are usually preferred"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Muscle relaxation during anaesthesia",
+     "Start 0.04 to 0.1 mg/kg; Top up with 0.01 mg/kg, guided by train-of-four"
+    ],
+    [
+     "Tracheal intubation",
+     "0.06 to 0.1 mg/kg; ready in 2 to 3 minutes; Too slow for rapid sequence intubation"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity to pancuronium or bromide"
+   ],
+   "interactions": [
+    "Volatile anaesthetics, aminoglycosides, magnesium and lithium: longer block",
+    "Long-term phenytoin or carbamazepine: shorter block, larger doses",
+    "Tricyclics with halothane: arrhythmias"
+   ],
+   "adverse": [
+    "Fast pulse, raised blood pressure",
+    "Salivation",
+    "Residual paralysis and breathing failure",
+    "Lasting weakness after long ICU use, more so with steroids",
+    "Anaphylaxis"
+   ],
+   "monitor": [
+    "Train-of-four; ratio 0.9 or more before extubation",
+    "Heart rate, blood pressure, temperature"
+   ],
+   "special": [
+    "Myasthenia gravis or Lambert-Eaton: extreme sensitivity",
+    "Coronary disease, or an aneurysm not yet secured: the pulse and pressure rise is unwelcome",
+    "Will hide seizures: use EEG"
+   ],
+   "refs": [
+    "r7_pancuronium"
+   ],
+   "calc": [
+    {
+     "label": "Intubation: 0.06–0.1 mg/kg IV",
+     "kind": "dose",
+     "group": "adult",
+     "perKg": [
+      0.06,
+      0.1
+     ],
+     "unit": "mg",
+     "conc": 2,
+     "concLabel": "2 mg/mL (some ampoules are 1 mg/mL)"
+    },
+    {
+     "label": "Top-up: 0.01 mg/kg IV, guided by train-of-four",
+     "kind": "dose",
+     "group": "adult",
+     "perKg": 0.01,
+     "unit": "mg",
+     "conc": 2,
+     "concLabel": "2 mg/mL (some ampoules are 1 mg/mL)"
+    }
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Neuromuscular blockers are ISMP high-alert medicines: the patient stops breathing. Sedate and ventilate."
+    },
+    {
+     "type": "boxed",
+     "text": "To be given only by clinicians experienced with paralysing drugs."
+    }
+   ],
+   "family": "nmb",
+   "terms": [
+    "pancuronium"
    ]
   },
   {
@@ -40622,6 +42149,115 @@
    ]
   },
   {
+   "id": "risdiplam",
+   "name": "Risdiplam",
+   "class": "SMN2 splicing modifier",
+   "topics": [],
+   "pd": [
+    "Small molecule that corrects SMN2 splicing in the nervous system and other tissues, raising survival motor neuron protein."
+   ],
+   "pk": [
+    [
+     "Time to peak",
+     "1 to 4 h"
+    ],
+    [
+     "Protein binding",
+     "About 89%"
+    ],
+    [
+     "Metabolism",
+     "Liver, mainly FMO1 and FMO3"
+    ],
+    [
+     "Half-life",
+     "About 50 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Spinal muscular atrophy",
+       "note": "all ages; oral"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Spinal muscular atrophy, 20 kg or more",
+     "5 mg once daily, with or without food"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity (UK label)"
+   ],
+   "interactions": [
+    "May raise metformin and other MATE-transported drugs"
+   ],
+   "adverse": [
+    "Fever, rash",
+    "Diarrhoea, vomiting",
+    "Chest infection, constipation in infants",
+    "Skin vasculitis (rare)",
+    "Possible reduced male fertility"
+   ],
+   "monitor": [
+    "Weight and age at every review, as the dose changes",
+    "Motor, swallowing and breathing function"
+   ],
+   "special": [
+    "Men planning a family: discuss sperm storage first"
+   ],
+   "refs": [
+    "r7_evrysdi"
+   ],
+   "calc": [
+    {
+     "label": "Under 2 months: 0.15 mg/kg once daily",
+     "kind": "dose",
+     "group": "paediatric",
+     "perKg": 0.15,
+     "unit": "mg",
+     "conc": 0.75,
+     "concLabel": "0.75 mg/mL oral solution",
+     "max": 5
+    },
+    {
+     "label": "2 months to under 2 years: 0.2 mg/kg once daily",
+     "kind": "dose",
+     "group": "paediatric",
+     "perKg": 0.2,
+     "unit": "mg",
+     "conc": 0.75,
+     "concLabel": "0.75 mg/mL oral solution",
+     "max": 5
+    },
+    {
+     "label": "2 years and over, under 20 kg: 0.25 mg/kg once daily (20 kg or more: 5 mg)",
+     "kind": "dose",
+     "group": "paediatric",
+     "perKg": 0.25,
+     "unit": "mg",
+     "conc": 0.75,
+     "concLabel": "0.75 mg/mL oral solution",
+     "max": 5
+    }
+   ],
+   "alerts": [
+    {
+     "type": "pregnancy",
+     "text": "May harm the fetus and reduce male fertility."
+    }
+   ],
+   "family": "mnd",
+   "terms": [
+    "risdiplam"
+   ]
+  },
+  {
    "id": "rituximab",
    "name": "Rituximab",
    "class": "Anti-CD20 monoclonal antibody (B-cell depleting)",
@@ -41678,6 +43314,90 @@
    "terms": [
     "rotigotine",
     "Neupro"
+   ]
+  },
+  {
+   "id": "safinamide",
+   "name": "Safinamide",
+   "class": "Reversible MAO-B inhibitor",
+   "topics": [
+    "pd-treatment"
+   ],
+   "pd": [
+    "Reversibly blocks MAO-B, prolonging the action of dopamine, and blocks sodium channels, which reduces glutamate release."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 95%"
+    ],
+    [
+     "Protein binding",
+     "About 88%"
+    ],
+    [
+     "Metabolism",
+     "Liver amidases, mostly not CYP"
+    ],
+    [
+     "Half-life",
+     "20 to 26 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Parkinson's disease with wearing-off",
+       "note": "add-on to levodopa"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Parkinson's disease with off periods, with levodopa",
+     "50 mg once daily at the same time each day; After 2 weeks: 100 mg once daily if needed (maximum)"
+    ]
+   ],
+   "contra": [
+    "Severe liver impairment",
+    "The drugs listed under interactions; wait 14 days after stopping before pethidine or another MAO inhibitor",
+    "Albinism, retinal degeneration, uveitis or severe diabetic retinopathy (UK label)"
+   ],
+   "interactions": [
+    "Pethidine, tramadol and methadone: contraindicated",
+    "SNRIs, tricyclics, St John's wort and dextromethorphan: contraindicated",
+    "SSRIs: lowest effective dose, watch closely",
+    "Linezolid and other MAO inhibitors: contraindicated"
+   ],
+   "adverse": [
+    "Dyskinesia",
+    "Falls, nausea",
+    "Insomnia or sleepiness",
+    "Serotonin syndrome",
+    "Hypertension",
+    "Hallucinations, impulse control disorders",
+    "Sudden sleep onset",
+    "Retinal damage (seen in animals)"
+   ],
+   "monitor": [
+    "Blood pressure",
+    "Dyskinesia: the levodopa dose may need lowering",
+    "Eyes, if there is retinal disease"
+   ],
+   "special": [
+    "Tell the anaesthetist before surgery",
+    "Psychosis"
+   ],
+   "refs": [
+    "r7_xadago"
+   ],
+   "alerts": [],
+   "family": "neurodegen",
+   "terms": [
+    "safinamide"
    ]
   },
   {
@@ -43439,6 +45159,106 @@
    ]
   },
   {
+   "id": "teicoplanin",
+   "name": "Teicoplanin",
+   "class": "Glycopeptide antibiotic",
+   "topics": [],
+   "pd": [
+    "Binds the D-Ala-D-Ala end of cell-wall building blocks, stopping wall formation in Gram-positive bacteria."
+   ],
+   "pk": [
+    [
+     "CSF entry",
+     "Poor"
+    ],
+    [
+     "Protein binding",
+     "About 90%"
+    ],
+    [
+     "Excretion",
+     "Kidney, unchanged"
+    ],
+    [
+     "Half-life",
+     "About 100 to 170 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Bone and joint infection, including spinal infection",
+       "note": null
+      },
+      {
+       "text": "Endocarditis and bacteraemia",
+       "note": null
+      },
+      {
+       "text": "Skin, chest and complicated urinary infection",
+       "note": null
+      },
+      {
+       "text": "C. difficile infection",
+       "note": "by mouth; UK licence"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Skin, chest or complicated urinary infection",
+     "Loading: 6 mg/kg (about 400 mg) every 12 hours for 3 doses; Then 6 mg/kg once daily"
+    ],
+    [
+     "Bone, joint or spinal infection, endocarditis",
+     "Loading: 12 mg/kg (about 800 mg) every 12 hours for 3 to 5 doses; Then 12 mg/kg once daily"
+    ],
+    [
+     "C. difficile infection (UK label)",
+     "100 to 200 mg twice daily for 7 to 14 days"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity to teicoplanin"
+   ],
+   "interactions": [
+    "Aminoglycosides, amphotericin and loop diuretics: more kidney or ear toxicity"
+   ],
+   "adverse": [
+    "Rash, itch",
+    "Fever, injection-site pain",
+    "Anaphylaxis",
+    "Low platelets, mostly with high doses",
+    "Kidney injury",
+    "Hearing loss",
+    "Severe skin reactions"
+   ],
+   "monitor": [
+    "Trough after loading, by immunoassay: at least 15 mg/L; 20 mg/L or more in bone infection; 30 mg/L or more in endocarditis",
+    "Weekly trough in long courses",
+    "Creatinine, blood count, hearing"
+   ],
+   "special": [
+    "Vancomycin allergy: cross-reaction possible; past flushing alone is not a bar"
+   ],
+   "refs": [
+    "r7_teicoplanin"
+   ],
+   "alerts": [
+    {
+     "type": "route",
+     "text": "Not for intraventricular use: seizures reported."
+    }
+   ],
+   "family": "antimicrobial",
+   "terms": [
+    "teicoplanin"
+   ]
+  },
+  {
    "id": "temozolomide",
    "name": "Temozolomide",
    "class": "Oral alkylating agent (imidazotetrazine)",
@@ -44729,6 +46549,177 @@
    "family": "neuropathic",
    "terms": [
     "tizanidine"
+   ]
+  },
+  {
+   "id": "tocilizumab",
+   "name": "Tocilizumab",
+   "class": "Interleukin-6 receptor antibody",
+   "topics": [
+    "status-refractory"
+   ],
+   "pd": [
+    "Blocks both the soluble and membrane forms of the interleukin-6 receptor, damping inflammation."
+   ],
+   "pk": [
+    [
+     "Route",
+     "IV or subcutaneous"
+    ],
+    [
+     "Metabolism",
+     "Broken down as a protein"
+    ],
+    [
+     "Half-life",
+     "Up to 18 to 19 days at steady state in giant cell arteritis"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Immunology and rheumatology",
+     "items": [
+      {
+       "text": "Giant cell arteritis",
+       "note": null
+      },
+      {
+       "text": "Rheumatoid arthritis and juvenile idiopathic arthritis",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Cytokine release syndrome after CAR-T therapy",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "New-onset refractory status epilepticus (NORSE or FIRES)",
+       "note": "off-label; second line"
+      },
+      {
+       "text": "Neuromyelitis optica spectrum disorder",
+       "note": "off-label"
+      }
+     ]
+    },
+    {
+     "area": "Respiratory",
+     "items": [
+      {
+       "text": "Severe COVID-19",
+       "note": "hospital patients on steroids"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Giant cell arteritis, with a tapering steroid (SC)",
+     "162 mg once a week (every other week for some)"
+    ],
+    [
+     "Giant cell arteritis, with a tapering steroid (IV)",
+     "6 mg/kg every 4 weeks; maximum 600 mg"
+    ],
+    [
+     "Cytokine release syndrome",
+     "30 kg or more: 8 mg/kg over 1 hour; maximum 800 mg; Up to 3 more doses, at least 8 hours apart"
+    ],
+    [
+     "Rheumatoid arthritis (IV)",
+     "4 mg/kg every 4 weeks, then 8 mg/kg if needed; maximum 800 mg"
+    ],
+    [
+     "Rheumatoid arthritis (SC)",
+     "Under 100 kg: 162 mg every other week, then weekly if needed; 100 kg or more: 162 mg weekly"
+    ],
+    [
+     "NORSE or FIRES, or NMOSD (off-label)",
+     "Specialist decision; no agreed dose for NORSE"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity",
+    "Active severe infection (UK label)"
+   ],
+   "interactions": [
+    "As inflammation settles, CYP enzymes recover: warfarin, ciclosporin and similar levels may fall",
+    "Live vaccines: avoid",
+    "Other biologics: avoid"
+   ],
+   "adverse": [
+    "Colds, headache",
+    "Raised blood pressure and cholesterol",
+    "Raised liver enzymes",
+    "Serious infection, including tuberculosis",
+    "Bowel perforation",
+    "Liver injury",
+    "Low neutrophils or platelets",
+    "Anaphylaxis"
+   ],
+   "monitor": [
+    "Neutrophils, platelets, liver tests every 4 to 8 weeks at first",
+    "Lipids",
+    "Infection by examination and cultures: CRP is unreliable"
+   ],
+   "special": [
+    "Diverticulitis or steroid use: perforation",
+    "Do not start with neutrophils under 2000/mm³, platelets under 100,000/mm³ or ALT or AST above 1.5 times normal (not applied to cytokine release)"
+   ],
+   "refs": [
+    "r7_actemra",
+    "p4_norse2022"
+   ],
+   "calc": [
+    {
+     "label": "Cytokine release syndrome, 30 kg or more: 8 mg/kg IV (maximum 800 mg)",
+     "kind": "dose",
+     "group": "adult",
+     "perKg": 8,
+     "unit": "mg",
+     "conc": 20,
+     "concLabel": "20 mg/mL, then diluted",
+     "max": 800
+    },
+    {
+     "label": "Cytokine release syndrome, children under 30 kg: 12 mg/kg IV",
+     "kind": "dose",
+     "group": "paediatric",
+     "perKg": 12,
+     "unit": "mg",
+     "conc": 20,
+     "concLabel": "20 mg/mL, then diluted",
+     "maxKg": 30
+    },
+    {
+     "label": "Giant cell arteritis: 6 mg/kg IV every 4 weeks (maximum 600 mg)",
+     "kind": "dose",
+     "group": "adult",
+     "perKg": 6,
+     "unit": "mg",
+     "conc": 20,
+     "concLabel": "20 mg/mL, then diluted",
+     "max": 600
+    }
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Serious infections, including tuberculosis. CRP and fever may be masked."
+    }
+   ],
+   "family": "neuroimmunology",
+   "terms": [
+    "tocilizumab"
    ]
   },
   {
@@ -46406,6 +48397,129 @@
    ]
   },
   {
+   "id": "vincristine",
+   "name": "Vincristine",
+   "class": "Vinca alkaloid (chemotherapy)",
+   "topics": [
+    "neuro-oncology"
+   ],
+   "pd": [
+    "Binds tubulin and stops microtubules forming, halting cell division. The same effect on axons causes neuropathy."
+   ],
+   "pk": [
+    [
+     "CSF entry",
+     "Poor"
+    ],
+    [
+     "Metabolism",
+     "Liver, CYP3A4 and CYP3A5"
+    ],
+    [
+     "Excretion",
+     "Bile, about 80%"
+    ],
+    [
+     "Half-life",
+     "About 85 h (terminal)"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Acute leukaemia",
+       "note": null
+      },
+      {
+       "text": "Lymphomas",
+       "note": "in combination"
+      },
+      {
+       "text": "Neuroblastoma, rhabdomyosarcoma and Wilms tumour",
+       "note": "in combination"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Oligodendroglioma",
+       "note": "in PCV, with radiotherapy"
+      },
+      {
+       "text": "Medulloblastoma and childhood low-grade glioma",
+       "note": "in combination"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Cancer regimens, general (label)",
+     "1.4 mg/m² once a week; usually capped at 2 mg per dose"
+    ],
+    [
+     "PCV for oligodendroglioma, with radiotherapy",
+     "1.4 mg/m² (maximum 2 mg) on days 8 and 29 of a 6-week cycle, as the protocol sets"
+    ]
+   ],
+   "contra": [
+    "Intrathecal or any route other than IV",
+    "Demyelinating Charcot-Marie-Tooth disease"
+   ],
+   "interactions": [
+    "Itraconazole, voriconazole and posaconazole: severe neurotoxicity; avoid",
+    "Phenytoin and carbamazepine lower its level, and it can lower phenytoin"
+   ],
+   "adverse": [
+    "Peripheral neuropathy: tingling, lost ankle jerks, foot drop",
+    "Constipation, jaw pain",
+    "Hair loss",
+    "Paralytic ileus",
+    "Cranial nerve palsy, vocal cord paralysis",
+    "SIADH and hyponatraemia with seizures",
+    "Tissue death if it leaks",
+    "Liver veno-occlusive disease in children"
+   ],
+   "monitor": [
+    "Neuropathy and bowels before each dose",
+    "Sodium, blood count, bilirubin"
+   ],
+   "special": [
+    "Existing neuropathy or other neurotoxic drugs",
+    "Radiation field that includes the liver"
+   ],
+   "refs": [
+    "r7_vincristine",
+    "p4_eano_glioma"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Chemotherapy is an ISMP high-alert medicine."
+    },
+    {
+     "type": "boxed",
+     "text": "IV only. Fatal if given intrathecally. Dispense in an infusion bag, not a syringe."
+    },
+    {
+     "type": "lasa",
+     "text": "vinCRIStine can be confused with vinBLAStine (ISMP), and with liposomal vincristine, which has a different dose."
+    },
+    {
+     "type": "pregnancy",
+     "text": "Can harm the fetus."
+    }
+   ],
+   "family": "neuro_onc",
+   "terms": [
+    "vincristine"
+   ]
+  },
+  {
    "id": "vitamin-k",
    "name": "Vitamin K1 (phytomenadione)",
    "class": "Vitamin / coagulation cofactor",
@@ -46956,6 +49070,220 @@
     "zinc acetate",
     "zinc sulfate",
     "Galzin"
+   ]
+  },
+  {
+   "id": "zoledronic-acid",
+   "name": "Zoledronic acid",
+   "class": "Bisphosphonate (IV)",
+   "topics": [
+    "spinal-emergencies"
+   ],
+   "pd": [
+    "Sticks to bone and blocks farnesyl pyrophosphate synthase in osteoclasts, stopping bone breakdown."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "Calcium falls within 1 to 2 days, lowest at 4 to 7 days"
+    ],
+    [
+     "Excretion",
+     "Kidney, unchanged"
+    ],
+    [
+     "Half-life",
+     "Leaves blood in hours; stays in bone for years"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Bone metastases from solid tumours",
+       "note": "including spine"
+      },
+      {
+       "text": "Multiple myeloma",
+       "note": null
+      },
+      {
+       "text": "High calcium in cancer",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Endocrine",
+     "items": [
+      {
+       "text": "Osteoporosis",
+       "note": "5 mg product, once a year"
+      },
+      {
+       "text": "Paget's disease of bone",
+       "note": "5 mg product"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Bone metastases or myeloma",
+     "4 mg over at least 15 minutes, every 3 to 4 weeks; Add calcium 500 mg and vitamin D 400 units daily"
+    ],
+    [
+     "High calcium in cancer (corrected 12 mg/dL or more)",
+     "Rehydrate first, then 4 mg once over at least 15 minutes; Repeat after at least 7 days if needed"
+    ],
+    [
+     "Osteoporosis (separate 5 mg product)",
+     "5 mg once a year over at least 15 minutes"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity to any bisphosphonate",
+    "Low calcium that is not corrected (osteoporosis product)"
+   ],
+   "interactions": [
+    "Aminoglycosides and loop diuretics: low calcium",
+    "NSAIDs, contrast and other kidney-toxic drugs: more kidney injury"
+   ],
+   "adverse": [
+    "Fever, aches and flu-like illness for up to 3 days, mostly after the first dose",
+    "Bone pain, nausea",
+    "Low phosphate or calcium",
+    "Kidney injury, more so if infused too fast",
+    "Osteonecrosis of the jaw",
+    "Severe low calcium with seizures or arrhythmia",
+    "Atypical thigh fractures"
+   ],
+   "monitor": [
+    "Creatinine before every dose",
+    "Calcium, phosphate, magnesium",
+    "Dental check before starting"
+   ],
+   "special": [
+    "Dental surgery during treatment: avoid",
+    "Dehydration",
+    "Aspirin-sensitive asthma"
+   ],
+   "refs": [
+    "r7_zoledronic"
+   ],
+   "alerts": [
+    {
+     "type": "dose_unit",
+     "text": "Two products: 4 mg (cancer) and 5 mg (osteoporosis). Never give both to one patient."
+    },
+    {
+     "type": "pregnancy",
+     "text": "Can harm the fetus and stays in bone for years."
+    }
+   ],
+   "family": "supportive",
+   "terms": [
+    "zoledronic acid",
+    "zoledronate"
+   ]
+  },
+  {
+   "id": "zolmitriptan",
+   "name": "Zolmitriptan",
+   "class": "Triptan (5-HT1B/1D agonist)",
+   "topics": [
+    "headache-prevention",
+    "acute-migraine"
+   ],
+   "pd": [
+    "Stimulates 5-HT1B and 5-HT1D receptors, narrowing dilated cranial vessels and blocking release of CGRP from trigeminal nerves."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 40%"
+    ],
+    [
+     "Onset",
+     "Nasal spray about 15 min; tablet about 45 min"
+    ],
+    [
+     "Metabolism",
+     "Liver, CYP1A2 then MAO-A, to an active metabolite"
+    ],
+    [
+     "Half-life",
+     "About 3 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Acute migraine, with or without aura",
+       "note": null
+      },
+      {
+       "text": "Cluster headache attack",
+       "note": "nasal spray; off-label in the US"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Acute migraine (Oral)",
+     "2.5 mg (or 1.25 mg); repeat after 2 hours if needed; Maximum 5 mg per dose and 10 mg in 24 hours"
+    ],
+    [
+     "Acute migraine (Nasal spray)",
+     "2.5 mg in one nostril; repeat after 2 hours if needed; Maximum 5 mg per dose and 10 mg in 24 hours"
+    ],
+    [
+     "Cluster headache attack (off-label in the US)",
+     "5 mg at the start of the attack; stay within 10 mg in 24 hours"
+    ]
+   ],
+   "contra": [
+    "Coronary disease or vasospasm",
+    "Past stroke or TIA; hemiplegic or basilar migraine",
+    "Peripheral vascular or ischaemic bowel disease",
+    "Uncontrolled hypertension",
+    "Accessory-pathway arrhythmia"
+   ],
+   "interactions": [
+    "Another triptan or an ergot within 24 hours: contraindicated",
+    "MAO-A inhibitors within 2 weeks: contraindicated",
+    "Cimetidine: maximum 2.5 mg per dose and 5 mg/day",
+    "SSRIs and SNRIs: watch for serotonin syndrome"
+   ],
+   "adverse": [
+    "Odd taste (spray)",
+    "Tingling, dizziness, sleepiness",
+    "Tightness in the neck, throat or chest",
+    "Coronary spasm, myocardial infarction",
+    "Stroke",
+    "Bowel ischaemia",
+    "Serotonin syndrome",
+    "Medication-overuse headache"
+   ],
+   "monitor": [
+    "Use on fewer than 10 days a month",
+    "Chest symptoms after the first dose"
+   ],
+   "special": [
+    "Several cardiovascular risk factors: assess the heart first"
+   ],
+   "refs": [
+    "r7_zomig",
+    "p4_ean_cluster"
+   ],
+   "alerts": [],
+   "family": "migraine",
+   "terms": [
+    "zolmitriptan"
    ]
   },
   {

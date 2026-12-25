@@ -1,0 +1,137 @@
+{
+ "summary": "Blocks interleukin-6. It spares steroids in giant cell arteritis, treats cytokine release syndrome after CAR-T therapy, and is a second-line option in new-onset refractory status epilepticus. It hides the CRP rise and fever of infection.",
+ "adult": [
+  {
+   "for": "Giant cell arteritis, with a tapering steroid",
+   "routes": [
+    {
+     "route": "SC",
+     "lines": [
+      "162 mg once a week (every other week for some)"
+     ]
+    },
+    {
+     "route": "IV",
+     "lines": [
+      "6 mg/kg every 4 weeks; maximum 600 mg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Cytokine release syndrome",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "30 kg or more: 8 mg/kg over 1 hour; maximum 800 mg",
+      "Up to 3 more doses, at least 8 hours apart"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Rheumatoid arthritis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "4 mg/kg every 4 weeks, then 8 mg/kg if needed; maximum 800 mg"
+     ]
+    },
+    {
+     "route": "SC",
+     "lines": [
+      "Under 100 kg: 162 mg every other week, then weekly if needed",
+      "100 kg or more: 162 mg weekly"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "NORSE or FIRES, or NMOSD (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Specialist decision; no agreed dose for NORSE"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Cytokine release syndrome, age 2 and over",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Under 30 kg: 12 mg/kg",
+      "30 kg or more: 8 mg/kg; maximum 800 mg"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No change in mild or moderate impairment; severe not studied"
+ ],
+ "hepatic": [
+  "Not recommended in active liver disease"
+ ],
+ "pregnancy": [
+  "Limited data; use only if needed"
+ ],
+ "lactation": [
+  "Limited data; weigh benefit and risk"
+ ],
+ "moa": "Blocks both the soluble and membrane forms of the interleukin-6 receptor, damping inflammation.",
+ "adverse": {
+  "common": [
+   "Colds, headache",
+   "Raised blood pressure and cholesterol",
+   "Raised liver enzymes"
+  ],
+  "serious": [
+   "Serious infection, including tuberculosis",
+   "Bowel perforation",
+   "Liver injury",
+   "Low neutrophils or platelets",
+   "Anaphylaxis"
+  ]
+ },
+ "interactions": [
+  "As inflammation settles, CYP enzymes recover: warfarin, ciclosporin and similar levels may fall",
+  "Live vaccines: avoid",
+  "Other biologics: avoid"
+ ],
+ "contra": [
+  "Hypersensitivity",
+  "Active severe infection (UK label)"
+ ],
+ "cautions": [
+  "Diverticulitis or steroid use: perforation",
+  "Do not start with neutrophils under 2000/mm³, platelets under 100,000/mm³ or ALT or AST above 1.5 times normal (not applied to cytokine release)"
+ ],
+ "boxed": [
+  "Serious infections, sometimes fatal, including tuberculosis: test and treat latent TB first"
+ ],
+ "admin": [
+  "Infuse IV over 1 hour, never as a bolus",
+  "Cytokine release syndrome: IV route only"
+ ],
+ "monitor": [
+  "Neutrophils, platelets, liver tests every 4 to 8 weeks at first",
+  "Lipids",
+  "Infection by examination and cultures: CRP is unreliable"
+ ],
+ "refs": [
+  "r7_actemra",
+  "p4_norse2022"
+ ],
+ "check": [
+  "In brain toxicity after CAR-T therapy (ICANS) without cytokine release, steroids are preferred to tocilizumab: follow your haematology protocol"
+ ],
+ "paeds_note": ""
+}

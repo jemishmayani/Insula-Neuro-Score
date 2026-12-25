@@ -1,0 +1,97 @@
+{
+ "summary": "Short-acting IV platelet blocker licensed for coronary disease. Neurointervention teams use it off-label when a clot forms on a stent or coil during a procedure. Its label excludes recent stroke, so this is a specialist decision.",
+ "adult": [
+  {
+   "for": "Coronary intervention (label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "180 micrograms/kg bolus, then 2 micrograms/kg/min",
+      "Second 180 micrograms/kg bolus 10 minutes after the first"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute coronary syndrome (label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "180 micrograms/kg bolus, then 2 micrograms/kg/min for up to 72 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Clot during neurointervention (off-label)",
+   "routes": [
+    {
+     "route": "IV or intra-arterial",
+     "lines": [
+      "No agreed dose: follow your unit's protocol, after excluding haemorrhage"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children.",
+ "renal": [
+  "CrCl under 50 mL/min: same bolus, infusion 1 microgram/kg/min",
+  "Dialysis: contraindicated"
+ ],
+ "hepatic": [
+  "No set change"
+ ],
+ "pregnancy": [
+  "Little data; use only if needed"
+ ],
+ "lactation": [
+  "Not known; use with care"
+ ],
+ "moa": "Reversibly blocks the platelet IIb/IIIa receptor, the final step that links platelets through fibrinogen.",
+ "adverse": {
+  "common": [
+   "Bleeding at the puncture site",
+   "Hypotension"
+  ],
+  "serious": [
+   "Intracranial haemorrhage",
+   "Major bleeding",
+   "Sudden severe low platelets",
+   "Anaphylaxis"
+  ]
+ },
+ "interactions": [
+  "Thrombolytics, heparin and other antiplatelets: more bleeding",
+  "Tirofiban or another IIb/IIIa blocker: contraindicated"
+ ],
+ "contra": [
+  "Stroke within 30 days, or any past haemorrhagic stroke",
+  "Active or recent bleeding (30 days)",
+  "Major surgery within 6 weeks",
+  "Blood pressure above 200/110 mmHg despite treatment",
+  "Dialysis"
+ ],
+ "cautions": [
+  "Platelets under 100,000/mm³"
+ ],
+ "admin": [
+  "Bolus vial is 2 mg/mL; infusion vial is usually 0.75 mg/mL",
+  "Over 121 kg: label maximum 22.6 mg bolus and 15 mg/h"
+ ],
+ "monitor": [
+  "Platelets at 4 to 6 hours, then daily",
+  "Neurological checks, puncture site, haemoglobin",
+  "Bleeding: stop the infusion; platelets if severe"
+ ],
+ "refs": [
+  "r7_eptifibatide"
+ ],
+ "check": [
+  "The maximum doses above 121 kg and the 4 to 6 hour platelet check were not re-read on 25 December 2026"
+ ],
+ "paeds": [],
+ "boxed": []
+}

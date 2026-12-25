@@ -1,0 +1,84 @@
+{
+ "summary": "Very short-acting anticoagulant for coronary intervention, including patients with heparin-induced thrombocytopenia (HIT). Less dependent on the liver than argatroban. There is no antidote.",
+ "adult": [
+  {
+   "for": "Coronary intervention, with or without HIT (label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.75 mg/kg bolus, then 1.75 mg/kg/h for the procedure",
+      "Check ACT after 5 minutes; extra 0.3 mg/kg if needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "HIT without a procedure (off-label)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "About 0.15 mg/kg/h with no bolus, adjusted to 1.5 to 2.5 times the baseline aPTT",
+      "Lower in kidney impairment; ask haematology"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children.",
+ "renal": [
+  "During a procedure, bolus unchanged: CrCl under 30 mL/min 1 mg/kg/h; dialysis 0.25 mg/kg/h",
+  "Check ACT"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Little data; use only if needed"
+ ],
+ "lactation": [
+  "Not known; use with care"
+ ],
+ "moa": "Binds thrombin directly at two sites, including thrombin already in a clot, without needing antithrombin.",
+ "adverse": {
+  "common": [
+   "Bleeding",
+   "Headache, back pain",
+   "Hypotension"
+  ],
+  "serious": [
+   "Major or intracranial bleeding",
+   "Stent clot soon after stopping",
+   "Hypersensitivity"
+  ]
+ },
+ "interactions": [
+  "Heparin, warfarin, thrombolytics and IIb/IIIa blockers: more bleeding",
+  "Raises INR: take care when moving to warfarin"
+ ],
+ "contra": [
+  "Active major bleeding",
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Recent brain or spinal surgery or haemorrhage",
+  "Stagnant blood in a circuit can clot, because the drug breaks down there"
+ ],
+ "admin": [
+  "Usual strength 5 mg/mL after dilution",
+  "Do not mix with other drugs, including alteplase and vancomycin"
+ ],
+ "monitor": [
+  "ACT in procedures; aPTT in HIT",
+  "Haemoglobin, platelets, creatinine"
+ ],
+ "refs": [
+  "r7_bivalirudin"
+ ],
+ "check": [
+  "The dose for HIT without a procedure, and the exact infusion rates in kidney impairment, were not re-read on 25 December 2026; current labels say to reduce the infusion"
+ ],
+ "paeds": [],
+ "boxed": []
+}

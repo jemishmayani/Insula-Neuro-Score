@@ -51,4 +51,32 @@ CALC = {
     "methylene-blue": [
         R("Methaemoglobinaemia: 1 mg/kg IV over 5 to 30 minutes", "dose", "both", perKg=1, unit="mg", conc=5, concLabel="5 mg/mL (0.5%; 1% ampoules are 10 mg/mL)"),
     ],
+    "risdiplam": [
+        R("Under 2 months: 0.15 mg/kg once daily", "dose", "paediatric", perKg=0.15, unit="mg", conc=0.75, concLabel="0.75 mg/mL oral solution", max=5),
+        R("2 months to under 2 years: 0.2 mg/kg once daily", "dose", "paediatric", perKg=0.2, unit="mg", conc=0.75, concLabel="0.75 mg/mL oral solution", max=5),
+        R("2 years and over, under 20 kg: 0.25 mg/kg once daily (20 kg or more: 5 mg)", "dose", "paediatric", perKg=0.25, unit="mg", conc=0.75, concLabel="0.75 mg/mL oral solution", max=5),
+    ],
+    "cannabidiol": [
+        R("Starting dose, given twice daily: 2.5 mg/kg", "dose", "both", perKg=2.5, unit="mg", conc=100, concLabel="100 mg/mL oral solution"),
+        R("Lennox-Gastaut or Dravet, maintenance, given twice daily: 5–10 mg/kg", "dose", "both", perKg=[5, 10], unit="mg", conc=100, concLabel="100 mg/mL oral solution"),
+        R("Tuberous sclerosis, target, given twice daily: 12.5 mg/kg", "dose", "both", perKg=12.5, unit="mg", conc=100, concLabel="100 mg/mL oral solution"),
+    ],
+    "eptifibatide": [
+        R("Coronary use: bolus 180 micrograms/kg (label maximum 22.6 mg)", "dose", "adult", perKg=0.18, unit="mg", conc=2, concLabel="2 mg/mL", max=22.6),
+        R("Coronary use: 2 micrograms/kg/min (label maximum 15 mg/h)", "hourly", "adult", perKg=0.12, unit="mg/h", conc=0.75, concLabel="0.75 mg/mL", max=15),
+        R("Coronary use, CrCl under 50 mL/min: 1 microgram/kg/min (label maximum 7.5 mg/h)", "hourly", "adult", perKg=0.06, unit="mg/h", conc=0.75, concLabel="0.75 mg/mL", max=7.5),
+    ],
+    "bivalirudin": [
+        R("Coronary intervention: bolus 0.75 mg/kg", "dose", "adult", perKg=0.75, unit="mg", conc=5, concLabel="5 mg/mL"),
+        R("Coronary intervention, normal kidneys: 1.75 mg/kg/h", "hourly", "adult", perKg=1.75, unit="mg/h", conc=5, concLabel="5 mg/mL"),
+    ],
+    "tocilizumab": [
+        R("Cytokine release syndrome, 30 kg or more: 8 mg/kg IV (maximum 800 mg)", "dose", "adult", perKg=8, unit="mg", conc=20, concLabel="20 mg/mL, then diluted", max=800),
+        R("Cytokine release syndrome, children under 30 kg: 12 mg/kg IV", "dose", "paediatric", perKg=12, unit="mg", conc=20, concLabel="20 mg/mL, then diluted", maxKg=30),
+        R("Giant cell arteritis: 6 mg/kg IV every 4 weeks (maximum 600 mg)", "dose", "adult", perKg=6, unit="mg", conc=20, concLabel="20 mg/mL, then diluted", max=600),
+    ],
+    "pancuronium": [
+        R("Intubation: 0.06–0.1 mg/kg IV", "dose", "adult", perKg=[0.06, 0.1], unit="mg", conc=2, concLabel="2 mg/mL (some ampoules are 1 mg/mL)"),
+        R("Top-up: 0.01 mg/kg IV, guided by train-of-four", "dose", "adult", perKg=0.01, unit="mg", conc=2, concLabel="2 mg/mL (some ampoules are 1 mg/mL)"),
+    ],
 }

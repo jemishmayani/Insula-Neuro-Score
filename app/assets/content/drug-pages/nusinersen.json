@@ -1,0 +1,95 @@
+{
+ "summary": "Intrathecal treatment for spinal muscular atrophy, given by lumbar puncture for life. There are now two regimens, low dose and high dose, and their vials are not interchangeable.",
+ "adult": [
+  {
+   "for": "Spinal muscular atrophy, low-dose regimen",
+   "routes": [
+    {
+     "route": "Intrathecal",
+     "lines": [
+      "Loading: 12 mg on days 0, 14, 28 and about 58 to 63",
+      "Maintenance: 12 mg every 4 months"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Spinal muscular atrophy, high-dose regimen",
+   "routes": [
+    {
+     "route": "Intrathecal",
+     "lines": [
+      "Loading: 50 mg, then 50 mg again 14 days later",
+      "Maintenance: 28 mg every 4 months"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Spinal muscular atrophy, all ages",
+   "routes": [
+    {
+     "route": "Intrathecal",
+     "lines": [
+      "Same fixed doses as adults; no weight adjustment"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "Not studied; test urine protein before each dose"
+ ],
+ "hepatic": [
+  "Not studied; not metabolised by CYP enzymes"
+ ],
+ "pregnancy": [
+  "No adequate human data; weigh benefit and risk"
+ ],
+ "lactation": [
+  "Not known whether it passes into milk"
+ ],
+ "moa": "Binds SMN2 messenger RNA and changes its splicing so that more full-length survival motor neuron protein is made.",
+ "adverse": {
+  "common": [
+   "Headache, back pain and vomiting after lumbar puncture",
+   "Respiratory infection",
+   "Constipation, fever"
+  ],
+  "serious": [
+   "Low platelets and bleeding",
+   "Kidney toxicity with proteinuria",
+   "Meningitis or hydrocephalus (reported)"
+  ]
+ },
+ "interactions": [
+  "Anticoagulants and antiplatelets: manage as for any lumbar puncture"
+ ],
+ "contra": [
+  "No absolute contraindication in the US label; hypersensitivity (UK label)"
+ ],
+ "cautions": [
+  "Infection at the puncture site or raised ICP",
+  "Scoliosis or spinal fusion: may need image guidance",
+  "Ventriculoperitoneal shunt: little evidence"
+ ],
+ "admin": [
+  "Warm to room temperature; no filter needed",
+  "Remove 5 mL of CSF, then inject over 1 to 3 minutes",
+  "Use within 4 hours of drawing up"
+ ],
+ "monitor": [
+  "Platelets, clotting tests and urine protein before every dose",
+  "Motor function scales"
+ ],
+ "refs": [
+  "r7_spinraza"
+ ],
+ "check": [
+  "Changing from 12 mg to the high-dose regimen has its own schedule: see the label"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

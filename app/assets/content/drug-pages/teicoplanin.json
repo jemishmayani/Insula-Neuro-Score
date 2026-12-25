@@ -1,0 +1,121 @@
+{
+ "summary": "Long-acting alternative to vancomycin for MRSA and other Gram-positive infection, given once daily after loading. Good for spinal and bone infection, but it reaches CSF poorly, so it is not a meningitis drug.",
+ "adult": [
+  {
+   "for": "Skin, chest or complicated urinary infection",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "Loading: 6 mg/kg (about 400 mg) every 12 hours for 3 doses",
+      "Then 6 mg/kg once daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Bone, joint or spinal infection, endocarditis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Loading: 12 mg/kg (about 800 mg) every 12 hours for 3 to 5 doses",
+      "Then 12 mg/kg once daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "C. difficile infection (UK label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "100 to 200 mg twice daily for 7 to 14 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Gram-positive infection, over 2 months to 12 years",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Loading: 10 mg/kg every 12 hours for 3 doses",
+      "Then 6 to 10 mg/kg once daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Gram-positive infection, up to 2 months",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "16 mg/kg once, then 8 mg/kg once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No change until day 4",
+  "Then CrCl 30 to 80 mL/min: half the daily dose, or the full dose every 2 days",
+  "CrCl under 30 mL/min or dialysis: one third, or the full dose every 3 days"
+ ],
+ "hepatic": [
+  "No dose change"
+ ],
+ "pregnancy": [
+  "Only if clearly needed; possible inner-ear or kidney effects"
+ ],
+ "lactation": [
+  "Not known; weigh benefit and risk"
+ ],
+ "moa": "Binds the D-Ala-D-Ala end of cell-wall building blocks, stopping wall formation in Gram-positive bacteria.",
+ "adverse": {
+  "common": [
+   "Rash, itch",
+   "Fever, injection-site pain"
+  ],
+  "serious": [
+   "Anaphylaxis",
+   "Low platelets, mostly with high doses",
+   "Kidney injury",
+   "Hearing loss",
+   "Severe skin reactions"
+  ]
+ },
+ "interactions": [
+  "Aminoglycosides, amphotericin and loop diuretics: more kidney or ear toxicity"
+ ],
+ "contra": [
+  "Hypersensitivity to teicoplanin"
+ ],
+ "cautions": [
+  "Vancomycin allergy: cross-reaction possible; past flushing alone is not a bar"
+ ],
+ "admin": [
+  "Slow IV injection over 3 to 5 minutes, or 30-minute infusion",
+  "Newborns: infusion only",
+  "Not for intraventricular use: seizures reported"
+ ],
+ "monitor": [
+  "Trough after loading, by immunoassay: at least 15 mg/L; 20 mg/L or more in bone infection; 30 mg/L or more in endocarditis",
+  "Weekly trough in long courses",
+  "Creatinine, blood count, hearing"
+ ],
+ "refs": [
+  "r7_teicoplanin"
+ ],
+ "check": [
+  "Target troughs depend on the assay: HPLC targets are lower than immunoassay targets, so ask your laboratory",
+  "The kidney schedule and oral dose were not re-read on 25 December 2026"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

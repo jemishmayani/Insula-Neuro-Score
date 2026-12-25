@@ -1,0 +1,109 @@
+{
+ "summary": "Triptan with a nasal spray, which helps when vomiting makes tablets useless. The nasal route is also used for cluster headache attacks when injected sumatriptan is not possible.",
+ "adult": [
+  {
+   "for": "Acute migraine",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "2.5 mg (or 1.25 mg); repeat after 2 hours if needed",
+      "Maximum 5 mg per dose and 10 mg in 24 hours"
+     ]
+    },
+    {
+     "route": "Nasal spray",
+     "lines": [
+      "2.5 mg in one nostril; repeat after 2 hours if needed",
+      "Maximum 5 mg per dose and 10 mg in 24 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Cluster headache attack (off-label in the US)",
+   "routes": [
+    {
+     "route": "Nasal spray",
+     "lines": [
+      "5 mg at the start of the attack; stay within 10 mg in 24 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Acute migraine, age 12 and over (US label)",
+   "routes": [
+    {
+     "route": "Nasal spray",
+     "lines": [
+      "2.5 mg; maximum 5 mg per dose and 10 mg in 24 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Tablets are not established under 18.",
+ "renal": [
+  "No dose change; care if CrCl is under 15 mL/min"
+ ],
+ "hepatic": [
+  "Moderate or severe impairment: 1.25 mg by mouth, not above 5 mg/day in severe disease",
+  "Nasal spray not recommended"
+ ],
+ "pregnancy": [
+  "Less evidence than sumatriptan, which is preferred"
+ ],
+ "lactation": [
+  "Sumatriptan is preferred"
+ ],
+ "moa": "Stimulates 5-HT1B and 5-HT1D receptors, narrowing dilated cranial vessels and blocking release of CGRP from trigeminal nerves.",
+ "adverse": {
+  "common": [
+   "Odd taste (spray)",
+   "Tingling, dizziness, sleepiness",
+   "Tightness in the neck, throat or chest"
+  ],
+  "serious": [
+   "Coronary spasm, myocardial infarction",
+   "Stroke",
+   "Bowel ischaemia",
+   "Serotonin syndrome",
+   "Medication-overuse headache"
+  ]
+ },
+ "interactions": [
+  "Another triptan or an ergot within 24 hours: contraindicated",
+  "MAO-A inhibitors within 2 weeks: contraindicated",
+  "Cimetidine: maximum 2.5 mg per dose and 5 mg/day",
+  "SSRIs and SNRIs: watch for serotonin syndrome"
+ ],
+ "contra": [
+  "Coronary disease or vasospasm",
+  "Past stroke or TIA; hemiplegic or basilar migraine",
+  "Peripheral vascular or ischaemic bowel disease",
+  "Uncontrolled hypertension",
+  "Accessory-pathway arrhythmia"
+ ],
+ "cautions": [
+  "Several cardiovascular risk factors: assess the heart first"
+ ],
+ "admin": [
+  "Take early in the headache, not during aura alone",
+  "Prime nothing: each nasal device holds one dose"
+ ],
+ "monitor": [
+  "Use on fewer than 10 days a month",
+  "Chest symptoms after the first dose"
+ ],
+ "refs": [
+  "r7_zomig",
+  "p4_ean_cluster"
+ ],
+ "check": [
+  "The nasal dose for cluster headache comes from trials and guideline practice; the US label states it is not established"
+ ],
+ "boxed": []
+}
