@@ -1,0 +1,93 @@
+{
+ "summary": "IV antiplatelet that works at once and wears off within an hour. Licensed for coronary stenting. Neurointervention teams use it off-label for emergency carotid or intracranial stents, when bleeding may force a quick stop.",
+ "adult": [
+  {
+   "for": "Coronary intervention (label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "30 micrograms/kg bolus, then 4 micrograms/kg/min for at least 2 hours or the procedure"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Emergency neurovascular stenting (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Lower doses are often used, guided by platelet tests: follow your unit's protocol"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Changing to an oral drug",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Ticagrelor 180 mg during or after the infusion",
+      "Clopidogrel 600 mg or prasugrel 60 mg only after it stops"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children.",
+ "renal": [
+  "No change"
+ ],
+ "hepatic": [
+  "No change"
+ ],
+ "pregnancy": [
+  "Little data; stop 1 hour before birth or neuraxial block"
+ ],
+ "lactation": [
+  "Not known"
+ ],
+ "moa": "Reversibly blocks the platelet P2Y12 receptor for ADP.",
+ "adverse": {
+  "common": [
+   "Bleeding",
+   "Breathlessness"
+  ],
+  "serious": [
+   "Intracranial or major bleeding",
+   "Anaphylaxis",
+   "Stent clot if the oral drug is late"
+  ]
+ },
+ "interactions": [
+  "Clopidogrel and prasugrel do not work if given during the infusion",
+  "Heparin and other antithrombotics: more bleeding"
+ ],
+ "contra": [
+  "Significant active bleeding",
+  "Hypersensitivity",
+  "Past stroke or TIA (European label)"
+ ],
+ "cautions": [
+  "Recent infarct or haemorrhage"
+ ],
+ "admin": [
+  "Dedicated line",
+  "Usual dilution 200 micrograms/mL"
+ ],
+ "monitor": [
+  "Neurological checks",
+  "Platelet function test if available"
+ ],
+ "refs": [
+  "r8_cangrelor"
+ ],
+ "check": [
+  "The European restriction on past stroke or TIA was not read on 27 December 2026",
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ],
+ "paeds": [],
+ "boxed": []
+}

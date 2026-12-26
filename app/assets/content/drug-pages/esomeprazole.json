@@ -1,0 +1,116 @@
+{
+ "summary": "Acid suppressant for reflux, ulcers and bleeding ulcers, and to prevent stress ulcers in high-risk ICU patients. It weakens clopidogrel, so pantoprazole is the usual choice after stroke or stenting.",
+ "adult": [
+  {
+   "for": "Reflux oesophagitis when tablets are not possible",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "20 or 40 mg once daily, for up to 10 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "After endoscopic treatment of a bleeding ulcer",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "80 mg over 30 minutes, then 8 mg/hour for 71.5 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Reflux or ulcer healing",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "20 to 40 mg once daily, before food"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Stress ulcer prevention in the ICU (off-label)",
+   "routes": [
+    {
+     "route": "IV or oral",
+     "lines": [
+      "40 mg once daily while risk factors last"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Reflux oesophagitis, 1 to 17 years",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Under 55 kg: 10 mg once daily",
+      "55 kg or more: 20 mg once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No change"
+ ],
+ "hepatic": [
+  "Severe impairment: maximum 20 mg/day; bleeding ulcer infusion 4 mg/hour (6 mg/hour if mild or moderate)"
+ ],
+ "pregnancy": [
+  "Used when needed"
+ ],
+ "lactation": [
+  "Low levels in milk"
+ ],
+ "moa": "Permanently blocks the acid pump in stomach parietal cells.",
+ "adverse": {
+  "common": [
+   "Headache, diarrhoea, nausea"
+  ],
+  "serious": [
+   "C. difficile infection",
+   "Low magnesium, with seizures",
+   "Kidney inflammation",
+   "Fractures and low B12 with long use"
+  ]
+ },
+ "interactions": [
+  "Clopidogrel: weaker effect; avoid",
+  "Raises phenytoin, diazepam and citalopram",
+  "Methotrexate: slower clearance",
+  "Rifampicin lowers its level"
+ ],
+ "contra": [
+  "PPI hypersensitivity"
+ ],
+ "cautions": [
+  "Stop when the reason has gone"
+ ],
+ "admin": [
+  "IV over at least 3 minutes, or infusion",
+  "Tablets can be dispersed for a feeding tube"
+ ],
+ "monitor": [
+  "Magnesium in long use",
+  "Need for it at each ward round"
+ ],
+ "refs": [
+  "r8_esomeprazole"
+ ],
+ "check": [
+  "Oral and ICU doses are usual practice and were not read on 27 December 2026",
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

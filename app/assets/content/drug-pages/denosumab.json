@@ -1,0 +1,94 @@
+{
+ "summary": "Injection that prevents fractures from bone metastases and treats osteoporosis. It works in kidney failure, where zoledronic acid cannot, but low calcium is then common. Stopping it suddenly can cause several vertebral fractures.",
+ "adult": [
+  {
+   "for": "Bone metastases or myeloma (120 mg product)",
+   "routes": [
+    {
+     "route": "SC",
+     "lines": [
+      "120 mg every 4 weeks, with calcium and vitamin D"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Giant cell tumour of bone, including spine",
+   "routes": [
+    {
+     "route": "SC",
+     "lines": [
+      "120 mg every 4 weeks, plus 120 mg on days 8 and 15 of the first month"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Osteoporosis (60 mg product)",
+   "routes": [
+    {
+     "route": "SC",
+     "lines": [
+      "60 mg every 6 months, with calcium 1000 mg and vitamin D 400 units daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Only for giant cell tumour in teenagers whose bones have stopped growing.",
+ "renal": [
+  "No dose change; CrCl under 30 mL/min: high risk of severe low calcium"
+ ],
+ "hepatic": [
+  "Not studied"
+ ],
+ "pregnancy": [
+  "Harmful: use contraception during and for 5 months after"
+ ],
+ "lactation": [
+  "Not known"
+ ],
+ "moa": "Binds RANK ligand, so osteoclasts do not form or work.",
+ "adverse": {
+  "common": [
+   "Back, muscle or limb pain",
+   "Tiredness, nausea"
+  ],
+  "serious": [
+   "Severe low calcium with seizures or arrhythmia",
+   "Osteonecrosis of the jaw",
+   "Atypical thigh fractures",
+   "Several vertebral fractures after stopping",
+   "Serious infection"
+  ]
+ },
+ "interactions": [
+  "Other calcium-lowering drugs: more low calcium",
+  "Never both denosumab products together"
+ ],
+ "contra": [
+  "Low calcium until corrected",
+  "Pregnancy (osteoporosis product)"
+ ],
+ "cautions": [
+  "Dental work: finish first"
+ ],
+ "boxed": [
+  "Osteoporosis product: severe low calcium in advanced kidney disease"
+ ],
+ "admin": [
+  "Upper arm, thigh or abdomen",
+  "Do not delay the 6-monthly dose; plan a bisphosphonate when stopping"
+ ],
+ "monitor": [
+  "Calcium before each dose, and within 2 weeks in kidney disease",
+  "Teeth, thigh pain"
+ ],
+ "refs": [
+  "r8_denosumab"
+ ],
+ "paeds": [],
+ "check": [
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ]
+}

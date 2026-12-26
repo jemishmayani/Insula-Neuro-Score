@@ -1,0 +1,80 @@
+{
+ "summary": "Once-daily carbapenem for ESBL-producing gut bacteria, handy for home IV treatment. Unlike meropenem it misses Pseudomonas and Acinetobacter and does not reach CSF. It sharply lowers valproate.",
+ "adult": [
+  {
+   "for": "Abdominal, urinary, pelvic, skin infection or pneumonia",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "1 g once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Same infections, 3 months to 12 years",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "15 mg/kg twice daily, maximum 1 g/day"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "CrCl 30 mL/min or less: 500 mg once daily"
+ ],
+ "hepatic": [
+  "No change"
+ ],
+ "pregnancy": [
+  "Limited data; use if needed"
+ ],
+ "lactation": [
+  "Low levels in milk"
+ ],
+ "moa": "Blocks bacterial cell-wall synthesis and resists most beta-lactamases, including ESBL.",
+ "adverse": {
+  "common": [
+   "Diarrhoea, nausea",
+   "Vein irritation, headache"
+  ],
+  "serious": [
+   "Seizures and encephalopathy, most in kidney impairment",
+   "Anaphylaxis",
+   "C. difficile colitis"
+  ]
+ },
+ "interactions": [
+  "Valproate: level falls within a day or two and seizures return; use another antibiotic",
+  "Probenecid raises its level"
+ ],
+ "contra": [
+  "Severe allergy to any beta-lactam",
+  "IM form: allergy to lidocaine-type anaesthetics"
+ ],
+ "cautions": [
+  "Epilepsy or brain lesion",
+  "Meningitis: do not use"
+ ],
+ "admin": [
+  "Infuse over 30 minutes in sodium chloride 0.9%; not glucose"
+ ],
+ "monitor": [
+  "Kidney function",
+  "New confusion or jerks"
+ ],
+ "refs": [
+  "r8_ertapenem"
+ ],
+ "paeds_note": "",
+ "boxed": [],
+ "check": [
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ]
+}

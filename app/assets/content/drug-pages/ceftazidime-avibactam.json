@@ -1,0 +1,91 @@
+{
+ "summary": "Reserve antibiotic for carbapenem-resistant Klebsiella (KPC and OXA-48 types) and resistant Pseudomonas. It fails against NDM enzymes, common in India, unless aztreonam is added. Use with microbiology advice.",
+ "adult": [
+  {
+   "for": "Abdominal (with metronidazole), urinary or hospital-acquired chest infection",
+   "routes": [
+    {
+     "route": "IV over 2 hours",
+     "lines": [
+      "2.5 g (2 g/0.5 g) every 8 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Resistant ventriculitis or meningitis (off-label)",
+   "routes": [
+    {
+     "route": "IV over 2 hours",
+     "lines": [
+      "2.5 g every 8 hours, usually with a second drug: specialist decision"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Same infections, 2 to 17 years",
+   "routes": [
+    {
+     "route": "IV over 2 hours",
+     "lines": [
+      "62.5 mg/kg every 8 hours, maximum 2.5 g; lower doses in infants"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "CrCl 31 to 50 mL/min: 1.25 g every 8 hours",
+  "CrCl 16 to 30 mL/min: 0.94 g every 12 hours",
+  "CrCl 6 to 15 mL/min: 0.94 g every 24 hours"
+ ],
+ "hepatic": [
+  "No change"
+ ],
+ "pregnancy": [
+  "Limited data; use if needed"
+ ],
+ "lactation": [
+  "Ceftazidime passes in small amounts"
+ ],
+ "moa": "Ceftazidime blocks cell-wall synthesis. Avibactam blocks class A, class C and some class D beta-lactamases, but not metallo-enzymes such as NDM.",
+ "adverse": {
+  "common": [
+   "Diarrhoea, nausea, vomiting",
+   "Positive Coombs test"
+  ],
+  "serious": [
+   "Encephalopathy, jerks and seizures if not reduced in kidney failure",
+   "Anaphylaxis",
+   "C. difficile colitis"
+  ]
+ },
+ "interactions": [
+  "Probenecid: avoid",
+  "Can give false urine glucose readings with copper tests"
+ ],
+ "contra": [
+  "Serious cephalosporin allergy"
+ ],
+ "cautions": [
+  "Changing kidney function: check daily and re-dose"
+ ],
+ "admin": [
+  "Always over 2 hours"
+ ],
+ "monitor": [
+  "Creatinine daily while unstable",
+  "Sensitivity report, including enzyme type"
+ ],
+ "refs": [
+  "r8_avycaz"
+ ],
+ "paeds_note": "",
+ "boxed": [],
+ "check": [
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ]
+}

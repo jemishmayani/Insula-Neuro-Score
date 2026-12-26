@@ -1,0 +1,86 @@
+{
+ "summary": "Ready-made antibody put into and around the wound for category III bites, once, with the first vaccine dose. It protects during the week before the vaccine works. Not needed if the patient was fully vaccinated before.",
+ "adult": [
+  {
+   "for": "Category III exposure, not vaccinated before",
+   "routes": [
+    {
+     "route": "Into and around all wounds, once",
+     "lines": [
+      "Human (HRIG): up to 20 IU/kg",
+      "Equine (ERIG): up to 40 IU/kg",
+      "As soon as possible, and no later than day 7 after the first vaccine dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Category III exposure",
+   "routes": [
+    {
+     "route": "Into and around all wounds, once",
+     "lines": [
+      "Same IU/kg as adults; dilute with saline if the volume is too small for every wound"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No change"
+ ],
+ "hepatic": [
+  "No change"
+ ],
+ "pregnancy": [
+  "Give when needed"
+ ],
+ "lactation": [
+  "Give when needed"
+ ],
+ "moa": "Neutralises rabies virus in the wound before it enters nerve endings.",
+ "adverse": {
+  "common": [
+   "Pain and swelling at the wound",
+   "Mild fever"
+  ],
+  "serious": [
+   "Anaphylaxis (more with equine)",
+   "Serum sickness about a week later (equine)",
+   "Compartment syndrome if too much is forced into a finger or toe"
+  ]
+ },
+ "interactions": [
+  "More than the calculated dose weakens the vaccine response",
+  "Live vaccines (measles, varicella): delay by about 3 to 4 months after HRIG"
+ ],
+ "contra": [
+  "Previous full rabies vaccination",
+  "More than 7 days after the first vaccine dose"
+ ],
+ "cautions": [
+  "Horse allergy or past horse serum: use human product or monoclonal antibody"
+ ],
+ "admin": [
+  "Put as much as possible into the wound; WHO no longer needs the rest given IM at a distance",
+  "Never into a blood vessel, and never in the vaccine's syringe or site",
+  "Have adrenaline ready; WHO does not advise skin testing before ERIG",
+  "If none is available, start the vaccine without delay"
+ ],
+ "monitor": [
+  "Watch for 30 to 60 minutes after ERIG",
+  "Finger and toe circulation"
+ ],
+ "refs": [
+  "r8_who_rabies",
+  "r8_ncdc_rabies"
+ ],
+ "check": [
+  "Rabies monoclonal antibodies are an alternative with their own doses: read the product leaflet",
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

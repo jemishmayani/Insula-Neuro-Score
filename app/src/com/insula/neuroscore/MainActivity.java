@@ -101,6 +101,12 @@ public class MainActivity extends Activity {
             }});
         }
         /** Installed version name (from the manifest), shown in Settings → About and compared with the latest release. */
+        /** A light tick on tab changes and favourites; follows the phone's own touch-vibration setting. */
+        @JavascriptInterface public void haptic() {
+            runOnUiThread(new Runnable() { public void run() {
+                if (web != null) web.performHapticFeedback(android.view.HapticFeedbackConstants.KEYBOARD_TAP);
+            }});
+        }
         @JavascriptInterface public String appVersion() {
             try { return getPackageManager().getPackageInfo(getPackageName(), 0).versionName; } catch (Exception e) { return ""; }
         }

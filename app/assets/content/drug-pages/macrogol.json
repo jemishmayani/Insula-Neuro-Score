@@ -1,0 +1,79 @@
+{
+ "summary": "Laxative of choice for neurogenic bowel, opioid constipation and long ICU stays. Causes less wind than lactulose. Straining raises ICP, so prevent constipation early in brain injury.",
+ "adult": [
+  {
+   "for": "Constipation",
+   "routes": [
+    {
+     "route": "Oral, sachet of about 13.8 g",
+     "lines": [
+      "1 to 3 sachets daily in divided doses, each in 125 mL water",
+      "Long term: 1 to 2 sachets daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Faecal impaction",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "8 sachets in 1 litre of water within 6 hours, daily for up to 3 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Children under 12 need the paediatric half-strength product and its own dose steps.",
+ "renal": [
+  "No change; impaction dose: no data"
+ ],
+ "hepatic": [
+  "No change"
+ ],
+ "pregnancy": [
+  "Can be used"
+ ],
+ "lactation": [
+  "Can be used"
+ ],
+ "moa": "Holds water in the bowel, softening and enlarging the stool.",
+ "adverse": {
+  "common": [
+   "Bloating, cramps, diarrhoea",
+   "Nausea"
+  ],
+  "serious": [
+   "Electrolyte disturbance with impaction doses",
+   "Aspiration if swallowing is unsafe"
+  ]
+ },
+ "interactions": [
+  "Starch-based thickeners turn thin: aspiration risk in dysphagia",
+  "Antiepileptic absorption may fall briefly during impaction doses"
+ ],
+ "contra": [
+  "Bowel obstruction or perforation, ileus",
+  "Severe inflammatory bowel disease, toxic megacolon"
+ ],
+ "cautions": [
+  "Dysphagia or reduced consciousness: give by tube",
+  "Heart failure: not more than 2 sachets in an hour"
+ ],
+ "admin": [
+  "Can go down a feeding tube"
+ ],
+ "monitor": [
+  "Bowel chart",
+  "Electrolytes in impaction treatment"
+ ],
+ "refs": [
+  "r8_macrogol"
+ ],
+ "paeds": [],
+ "boxed": [],
+ "check": [
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ]
+}

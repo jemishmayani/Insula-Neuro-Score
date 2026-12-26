@@ -1,0 +1,84 @@
+{
+ "summary": "Once-daily bladder drug with less dry mouth than oxybutynin. Useful for urgency in multiple sclerosis, Parkinson's disease and after spinal injury, once a residual volume is checked.",
+ "adult": [
+  {
+   "for": "Overactive bladder",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "5 mg once daily; 10 mg if needed and tolerated"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Neurogenic detrusor overactivity (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "5 to 10 mg once daily, often with intermittent catheterisation"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Tablets are not established in children.",
+ "renal": [
+  "CrCl under 30 mL/min: maximum 5 mg"
+ ],
+ "hepatic": [
+  "Moderate impairment: maximum 5 mg",
+  "Severe: not recommended"
+ ],
+ "pregnancy": [
+  "Avoid unless needed"
+ ],
+ "lactation": [
+  "Avoid"
+ ],
+ "moa": "Blocks M3 receptors on bladder muscle, so it contracts less during filling.",
+ "adverse": {
+  "common": [
+   "Dry mouth, constipation",
+   "Blurred vision"
+  ],
+  "serious": [
+   "Urinary retention",
+   "Confusion",
+   "QT prolongation",
+   "Angioedema",
+   "Bowel obstruction"
+  ]
+ },
+ "interactions": [
+  "Strong CYP3A4 blockers (ketoconazole, clarithromycin): maximum 5 mg",
+  "Other anticholinergics: additive",
+  "Cholinesterase inhibitors: oppose each other"
+ ],
+ "contra": [
+  "Urinary or gastric retention",
+  "Uncontrolled narrow-angle glaucoma",
+  "Myasthenia gravis (UK label)"
+ ],
+ "cautions": [
+  "Dementia",
+  "Long QT"
+ ],
+ "admin": [
+  "Swallow whole, with or without food"
+ ],
+ "monitor": [
+  "Residual volume",
+  "Bowels, cognition"
+ ],
+ "refs": [
+  "r8_solifenacin"
+ ],
+ "paeds": [],
+ "boxed": [],
+ "check": [
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ]
+}

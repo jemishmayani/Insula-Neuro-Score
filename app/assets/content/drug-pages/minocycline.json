@@ -1,0 +1,83 @@
+{
+ "summary": "Tetracycline with good tissue spread, for acne, MRSA skin infection and some resistant Acinetobacter. Two neurological effects matter: dizziness, and raised intracranial pressure with papilloedema.",
+ "adult": [
+  {
+   "for": "Usual infections",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "200 mg once, then 100 mg every 12 hours",
+      "IV maximum 400 mg in 24 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Usual infections, over 8 years",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "4 mg/kg once, then 2 mg/kg every 12 hours; not above the adult dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "Maximum 200 mg in 24 hours"
+ ],
+ "hepatic": [
+  "Use with care"
+ ],
+ "pregnancy": [
+  "Avoid: affects teeth and bone"
+ ],
+ "lactation": [
+  "Avoid longer courses"
+ ],
+ "moa": "Binds the bacterial 30S ribosome and stops protein synthesis.",
+ "adverse": {
+  "common": [
+   "Dizziness, vertigo",
+   "Nausea",
+   "Skin or gum darkening with long use"
+  ],
+  "serious": [
+   "Raised ICP with visual loss",
+   "Autoimmune hepatitis or lupus",
+   "DRESS"
+  ]
+ },
+ "interactions": [
+  "Isotretinoin and other retinoids: more raised ICP",
+  "Antacids, iron and calcium block absorption",
+  "Warfarin: INR may rise"
+ ],
+ "contra": [
+  "Tetracycline allergy"
+ ],
+ "cautions": [
+  "Past idiopathic intracranial hypertension",
+  "Children under 8 years"
+ ],
+ "admin": [
+  "Swallow upright with water",
+  "IV over 60 minutes"
+ ],
+ "monitor": [
+  "Headache or blurred vision: check for papilloedema",
+  "Liver tests and ANA in long courses"
+ ],
+ "refs": [
+  "r8_minocin"
+ ],
+ "paeds_note": "",
+ "boxed": [],
+ "check": [
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ]
+}

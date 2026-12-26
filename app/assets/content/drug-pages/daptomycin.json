@@ -1,0 +1,93 @@
+{
+ "summary": "Once-daily IV option for MRSA and enterococcal bacteraemia and spinal infection when vancomycin fails or harms the kidneys. Lung surfactant inactivates it, so never for pneumonia. Watch CK.",
+ "adult": [
+  {
+   "for": "Complicated skin infection",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "4 mg/kg once daily for 7 to 14 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "S. aureus bacteraemia, right-sided endocarditis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "6 mg/kg once daily for 2 to 6 weeks",
+      "8 to 10 mg/kg is often used by specialists (off-label)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Vertebral osteomyelitis or epidural abscess (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "6 to 8 mg/kg once daily: ask microbiology"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Licensed from age 1 with higher mg/kg doses that depend on age: use the label table. Avoid under 1 year.",
+ "renal": [
+  "CrCl under 30 mL/min or dialysis: same dose every 48 hours, after dialysis"
+ ],
+ "hepatic": [
+  "No change in mild or moderate impairment"
+ ],
+ "pregnancy": [
+  "Limited data; use if needed"
+ ],
+ "lactation": [
+  "Low levels in milk"
+ ],
+ "moa": "Inserts into the bacterial membrane with calcium and causes rapid loss of its electrical charge.",
+ "adverse": {
+  "common": [
+   "Diarrhoea, headache",
+   "Raised CK"
+  ],
+  "serious": [
+   "Myopathy and rhabdomyolysis",
+   "Eosinophilic pneumonia",
+   "Peripheral neuropathy",
+   "DRESS"
+  ]
+ },
+ "interactions": [
+  "Statins: consider pausing",
+  "Falsely raises INR with some reagents: sample just before the dose"
+ ],
+ "contra": [
+  "Hypersensitivity"
+ ],
+ "cautions": [
+  "Pneumonia: does not work",
+  "Left-sided endocarditis: not established"
+ ],
+ "admin": [
+  "Injection over 2 minutes or infusion over 30 minutes in adults",
+  "Mix only with sodium chloride 0.9%, not glucose, for most products"
+ ],
+ "monitor": [
+  "CK weekly; stop if over 1000 U/L with symptoms, or over 2000 U/L",
+  "Kidney function",
+  "New cough or fever after 2 weeks"
+ ],
+ "refs": [
+  "r8_daptomycin"
+ ],
+ "paeds": [],
+ "boxed": [],
+ "check": [
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ]
+}

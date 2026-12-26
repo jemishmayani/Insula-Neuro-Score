@@ -13,7 +13,7 @@ import importlib
 PROTOCOL_MODS = [PR2] + [importlib.import_module(m) for m in ("protocols3", "protocols4", "protocols5") if os.path.exists(os.path.join(HERE, m + ".py"))]
 # Further monograph batches (v0.27+): each module has SOURCES, DRUGS, IND, ALERTS, TERMS and FAMILIES
 # (family id, title or None to join an existing family, [drug ids]).
-BATCHES = [importlib.import_module(m) for m in ("more_antimicrobials", "more_steroids_asm", "more_opd", "more_analgesics", "more_opioids", "more_anaesthesia", "more_nmb", "more_electrolytes", "more_neuroendo", "more_vasoactive", "more_migraine", "more_pain", "more_icu", "more_neuro_misc", "more_r3_neurology", "more_r3_neuroinfect", "more_r3_anaes", "more_r3_critical", "more_r4_viva", "more_r5_gaps", "more_r6_named", "more_r7_specialist") if os.path.exists(os.path.join(HERE, m + ".py"))]
+BATCHES = [importlib.import_module(m) for m in ("more_antimicrobials", "more_steroids_asm", "more_opd", "more_analgesics", "more_opioids", "more_anaesthesia", "more_nmb", "more_electrolytes", "more_neuroendo", "more_vasoactive", "more_migraine", "more_pain", "more_icu", "more_neuro_misc", "more_r3_neurology", "more_r3_neuroinfect", "more_r3_anaes", "more_r3_critical", "more_r4_viva", "more_r5_gaps", "more_r6_named", "more_r7_specialist", "more_r8_classes") if os.path.exists(os.path.join(HERE, m + ".py"))]
 
 
 # Full drug pages (v0.30): detail/d01.py ... each has SOURCES and DETAIL {drug id: page}. Every drug must have one.
@@ -36,6 +36,9 @@ def tup(o):   # tuples → lists, as in JSON
     return json.loads(json.dumps(o))
 
 
+REGROUP_P = []   # problems found while regrouping families
+
+
 def merged():
     """Indications, alerts, link terms and families from the original files plus every batch (a batch may add drugs
     to an existing family by giving its id with title None)."""
@@ -50,7 +53,10 @@ def merged():
             if have: have[2] += [i for i in ids if i not in have[2]]
             elif t: fams.append([f, t, list(ids)])
             else: raise SystemExit(f"{B.__name__}: family {f} needs a title")
+    import regroup as RG
+    fams, REGROUP_P[:] = RG.apply(fams)
     return ind, alerts, terms, [tuple(x) for x in fams]
+
 
 
 IND, ALERTS, TERMS, FAMILIES = merged()
@@ -118,7 +124,7 @@ def payload():
     sources, topics, drugs = assemble()
     P = problems(sources, topics, drugs)
     ids = {d["id"] for d in drugs}
-    P += [f"{d['id']}: no family" for d in drugs if not d["family"]]
+    P += REGROUP_P + [f"{d['id']}: no family" for d in drugs if not d["family"]]
     P += [f"indications: unknown drug {k}" for k in IND if k not in ids] + [f"alerts: unknown drug {k}" for k in ALERTS if k not in ids]
     P += [f"families: unknown drug {x}" for _, _, xs in FAMILIES for x in xs if x not in ids]
     P += [f"{d['id']}: no indications" for d in drugs if not d["indications"]]

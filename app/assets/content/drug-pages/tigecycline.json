@@ -1,0 +1,72 @@
+{
+ "summary": "Broad reserve drug for resistant abdominal and skin infection, including Acinetobacter and MRSA. Deaths were slightly higher than with other antibiotics, so use only when better options are gone. Poor for blood, urine and CSF.",
+ "adult": [
+  {
+   "for": "Complicated abdominal or skin infection",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "100 mg once, then 50 mg every 12 hours",
+      "Twice these doses are used by specialists for resistant organisms (off-label)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Avoid under 8 years (teeth and bone). Older children only when nothing else works.",
+ "renal": [
+  "No change"
+ ],
+ "hepatic": [
+  "Child-Pugh C: 100 mg once, then 25 mg every 12 hours"
+ ],
+ "pregnancy": [
+  "Avoid: affects teeth and bone"
+ ],
+ "lactation": [
+  "Avoid longer courses"
+ ],
+ "moa": "Binds the bacterial 30S ribosome and avoids the usual tetracycline resistance pumps.",
+ "adverse": {
+  "common": [
+   "Nausea and vomiting in about a quarter",
+   "Diarrhoea"
+  ],
+  "serious": [
+   "Higher overall mortality",
+   "Low fibrinogen and bleeding",
+   "Pancreatitis",
+   "Liver injury"
+  ]
+ },
+ "interactions": [
+  "Warfarin: check INR",
+  "Ciclosporin and tacrolimus: levels rise"
+ ],
+ "contra": [
+  "Hypersensitivity, including to tetracyclines"
+ ],
+ "cautions": [
+  "Bacteraemia: blood levels are low",
+  "Ventilator pneumonia: worse outcomes"
+ ],
+ "boxed": [
+  "Higher all-cause mortality than comparators: keep for when alternatives are unsuitable"
+ ],
+ "admin": [
+  "Infuse over 30 to 60 minutes",
+  "Solution should be yellow to orange"
+ ],
+ "monitor": [
+  "Fibrinogen and clotting tests before and during treatment",
+  "Liver tests, lipase if abdominal pain"
+ ],
+ "refs": [
+  "r8_tigecycline"
+ ],
+ "paeds": [],
+ "check": [
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ]
+}

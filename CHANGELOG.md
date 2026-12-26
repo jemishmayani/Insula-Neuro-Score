@@ -8,12 +8,22 @@ The app is **not clinically ready** in any version listed here; see [docs/MEDICA
 - **New navigation.** The bottom bar is now Home, Scores, Protocols, Drugs and Consent, docked to the edge so no text shows behind it. Protocols and drugs were three taps deep under Guide. The score guides are a switch inside Scores, instead of a second copy of the same list.
 - **Protocols redesigned.** Eight urgent protocols come first, then all 70 in 12 clinical themes (stroke, head injury, seizures, infection and so on). Each page has a short title, a jump bar that stays in view, and doses and cautions already open. Points open on a bold lead where the text has one.
 - **Protocols link to scores and consent.** For example, subarachnoid haemorrhage links WFNS, Hunt and Hess and modified Fisher, and the clipping, coiling and EVD consents.
-- **Drugs** can be browsed by type, under five heads, or A to Z.
+- **Drugs** can be browsed by class, under six heads, or A to Z.
+- **Antimicrobials are split into 14 classes** (penicillins, cephalosporins, carbapenems, macrolides, antifungals, antivirals and so on).
+- **"Supportive care and secondary prevention" is gone.** Its medicines now sit in their own classes: antiplatelets, statins, diuretics, antiemetics, acid suppressants, laxatives, bladder and bone medicines.
+- **Feels more like an app.** Screens slide in and Back slides them out, presses ripple, tabs and stars give a light tick (following the phone's vibration setting), panels rise from the bottom, and lists are filled shapes with fewer outlines. Motion stops when the phone asks for reduced motion, and high contrast keeps its outlines.
 - **Home** shows urgent protocols, the last three things you opened, and tools the bottom bar does not already have. Empty boxes are gone.
 - **Quieter text.** Medicine links are a soft teal in normal weight, not the gold used for the app itself. Reference numbers are small and grey; tap one to read its source. "See also" on drug pages is grey. "Verify" notes fold to one line. Score guides no longer stamp "Important" on every limitation.
 - **One layout everywhere:** the same heading style, spacing, row height and arrow position on every list, and clearer icons for skull base, children, nerve and anaesthesia.
 
 ### Added
+- **20 more drugs (332 in all):**
+  - Osmotic agents: glycerol.
+  - Immunoglobulins and vaccines: rabies vaccine and rabies immunoglobulin.
+  - Antimicrobials: cloxacillin, co-amoxiclav, ceftazidime-avibactam, ertapenem, daptomycin, minocycline, tigecycline, chloramphenicol, posaconazole, caspofungin.
+  - Others: cangrelor, rosuvastatin, domperidone, esomeprazole, macrogol, solifenacin, denosumab.
+- Weight-based helpers for rabies immunoglobulin, daptomycin, cangrelor and ceftazidime-avibactam.
+- Protocol points for chloramphenicol, rosuvastatin, cangrelor and denosumab.
 - Protocols and drugs can be starred as favourites, and appear in Recents (page name and time only).
 - Start-up screen can be Protocols or Drugs.
 
@@ -21,7 +31,9 @@ The app is **not clinically ready** in any version listed here; see [docs/MEDICA
 - Every medicine named in a dose table now links to its page. Before, a medicine already linked higher up (such as paracetamol and ketorolac on the pain protocol) stayed plain.
 - Search fields no longer touch the text below them, search hints are no longer cut off, and table text no longer sits on its frame.
 
-No score, dose or clinical wording was changed.
+The main dose of each new drug was checked against a label or guideline on 27 December 2026. The rest of each new page was drafted from general references and not checked line by line. No label was found for glycerol's IV or oral dose. All drug pages stay **pending review**.
+
+No score or existing dose was changed.
 
 ## [0.35.0] - 2026-12-25
 ### Added

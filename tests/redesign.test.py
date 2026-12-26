@@ -210,6 +210,16 @@ async def main():
             await pg.select_option("#st-from", "dex"); await pg.fill("#st-dose", "4"); await pg.wait_for_timeout(150)
             check("steroid tool: dexamethasone 4 mg ≈ methylprednisolone 21.3 mg", "21.3 mg" in await pg.inner_text(".drug-tool-out"))
             check("every point and table cites a numbered source", await pg.evaluate("[...document.querySelectorAll('.proto #acc-points .acc-list li, .drug-table figcaption')].every(e => e.querySelector('.drug-ref'))") and await pg.locator(".drug-sources li").count() >= 3)
+            # native feel (v0.36): movement never widens the page or moves the pinned result bar; presses ripple
+            await pg.goto(U + "#/drugs"); await pg.wait_for_selector("#mono-families"); await pg.evaluate("location.hash = '#/drugs/f/penicillins'"); await pg.wait_for_selector("#mono-list")
+            check("a new screen slides in without widening the page", await pg.evaluate("document.getElementById('main').getAnimations().length > 0 && document.documentElement.scrollWidth <= innerWidth"))
+            await pg.wait_for_timeout(300); bx = await pg.locator("#mono-list .open").first.bounding_box()
+            await pg.mouse.move(bx["x"] + 40, bx["y"] + 20); await pg.mouse.down(); await pg.wait_for_timeout(110)
+            check("a pressed row ripples", await pg.locator(".ripple").count() == 1)
+            await pg.mouse.move(2, 2); await pg.mouse.up(); await pg.wait_for_timeout(600)
+            check("the ripple cleans up after itself", await pg.locator(".ripple").count() == 0)
+            await pg.emulate_media(reduced_motion="reduce"); await pg.evaluate("location.hash = '#/drugs/f/lipid'"); await pg.wait_for_timeout(60)
+            check("reduced motion: no slide", await pg.evaluate("document.getElementById('main').getAnimations().filter(a => a.effect.getTiming().duration >= 140).length") == 0)
             check("no JavaScript errors", not errs, str(errs[:3]))
             await b.close()
     finally:

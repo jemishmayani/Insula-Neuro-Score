@@ -1,0 +1,114 @@
+{
+ "summary": "Prevents rabies after an animal bite if started before symptoms, at any interval after the bite. Wash the wound for 15 minutes first. Bites that break the skin and bleed also need rabies immunoglobulin or monoclonal antibody.",
+ "adult": [
+  {
+   "for": "After exposure, not vaccinated before",
+   "routes": [
+    {
+     "route": "Intradermal (India, updated Thai Red Cross)",
+     "lines": [
+      "0.1 mL at 2 sites on days 0, 3, 7 and 28 (2-2-2-0-2)"
+     ]
+    },
+    {
+     "route": "IM (Essen)",
+     "lines": [
+      "1 full vial on days 0, 3, 7, 14 and 28"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "After exposure, fully vaccinated before",
+   "routes": [
+    {
+     "route": "Intradermal or IM",
+     "lines": [
+      "1 dose on day 0 and day 3; no immunoglobulin"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Before exposure (vets, laboratory and animal workers)",
+   "routes": [
+    {
+     "route": "Intradermal or IM",
+     "lines": [
+      "India: 1 dose on days 0, 7 and 21 or 28",
+      "WHO 2018: days 0 and 7"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "After exposure, any age",
+   "routes": [
+    {
+     "route": "Intradermal or IM",
+     "lines": [
+      "Same doses and days as adults"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No change"
+ ],
+ "hepatic": [
+  "No change"
+ ],
+ "pregnancy": [
+  "Give when needed: rabies is almost always fatal"
+ ],
+ "lactation": [
+  "Give when needed"
+ ],
+ "moa": "Killed rabies virus makes the body produce neutralising antibody before the virus travels along nerves to the brain.",
+ "adverse": {
+  "common": [
+   "Pain, redness and itch at the site",
+   "Headache, fever, tiredness"
+  ],
+  "serious": [
+   "Anaphylaxis (rare)",
+   "Guillain-Barré syndrome (very rare reports)"
+  ]
+ },
+ "interactions": [
+  "Immunosuppressants and steroids weaken the response: use the full IM course, add immunoglobulin and check antibody",
+  "Never in the same syringe or site as rabies immunoglobulin"
+ ],
+ "contra": [
+  "None after exposure"
+ ],
+ "cautions": [
+  "Immunosuppressed patients: intramuscular route and expert advice",
+  "Severe allergy to a past dose: give with resuscitation ready, or change brand type"
+ ],
+ "admin": [
+  "Deltoid; in small children the outer thigh. Never the buttock, which gives poor protection",
+  "Reconstitute just before use; intradermal vials: use within 6 to 8 hours",
+  "Category I (touching, licks on intact skin): no vaccine. Category II (nibbles, scratches without bleeding): vaccine. Category III (bites or scratches that bleed, licks on broken skin or mucosa): vaccine and immunoglobulin",
+  "Tetanus cover and wound care; avoid suturing early"
+ ],
+ "monitor": [
+  "That every dose is given on time",
+  "Observe the dog or cat for 10 days; stop if it stays healthy and local policy allows",
+  "Antibody level in immunosuppressed patients"
+ ],
+ "refs": [
+  "r8_ncdc_rabies",
+  "r8_who_rabies"
+ ],
+ "check": [
+  "WHO also accepts a one-week intradermal course (2 sites on days 0, 3 and 7); India keeps the day 28 dose",
+  "Follow the vaccine's own leaflet for its intradermal licence and storage time",
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

@@ -255,9 +255,21 @@
   window.addEventListener("scroll", function () { if (!dockRaf) dockRaf = requestAnimationFrame(dockUpdate); }, { passive: true });
   document.addEventListener("focusin", function () { if (!dockRaf) dockRaf = requestAnimationFrame(dockUpdate); });
   document.addEventListener("focusout", function () { setTimeout(dockUpdate, 0); });
+  /* Screens move like an app's: a new page comes in from the right, Back brings the old one from the left, a tab fades. */
+  var lastPainted = null, tabTap = false;
+  function slideIn(dir) {
+    var m = document.getElementById("main");
+    if (!m || !m.animate || (reduceMotion && reduceMotion.matches)) return;
+    if (/^#\/calculate\/s\//.test(location.hash)) dir = 0;   // calculators: a moving parent would carry the pinned result bar with it: fade instead
+    m.animate(dir ? [{ opacity: 0.2, transform: "translateX(" + dir * 28 + "px)" }, { opacity: 1, transform: "none" }] : [{ opacity: 0.2 }, { opacity: 1 }],
+      { duration: dir ? 200 : 140, easing: "cubic-bezier(.2, 0, 0, 1)" });
+  }
+  function haptic() { try { if (window.Android && window.Android.haptic) window.Android.haptic(); } catch (e) {} }
   function paint(html, opts) {
-    var prevFocusAct = null;
+    var prevFocusAct = null, moved = location.hash !== lastPainted, dir = goingBack ? -1 : tabTap ? 0 : 1;
     root.innerHTML = '<div class="shell">' + html + "</div>";
+    if (moved && lastPainted !== null) slideIn(dir);
+    lastPainted = location.hash; tabTap = false;
     document.title = (opts && opts.title ? opts.title + " · " : "") + "Insula Neuro Score";
     document.body.classList.remove("has-result-bar");
     var y = goingBack && scrollMemory[location.hash] != null ? scrollMemory[location.hash] : 0;
@@ -1045,6 +1057,23 @@
   }
 
   /* ---------------- events ---------------- */
+  /* Touch ripple, drawn over the pressed row or button in its own layer, so the pressed element is never changed.
+     It waits a moment, and a scroll cancels it. */
+  var RIPPLE = ".score-card .open, .category-card, .urgent-card, .home-tile, .btn, .chip, .chip-link, .rank-row, details.acc > summary, .bottomnav a, .icon-button, .segmented > *, label.choice", rippleT = 0;
+  function rippleStop() { clearTimeout(rippleT); }
+  document.addEventListener("pointerdown", function (ev) {
+    var t = ev.target.closest && ev.target.closest(RIPPLE); rippleStop();
+    if (!t || t.disabled || (reduceMotion && reduceMotion.matches)) return;
+    var x = ev.clientX, y = ev.clientY;
+    rippleT = setTimeout(function () {
+      var row = t.classList.contains("open") && t.closest(".score-card") || t, r = row.getBoundingClientRect(), h = document.createElement("div"), d = 2 * Math.hypot(Math.max(x - r.left, r.right - x), Math.max(y - r.top, r.bottom - y));
+      h.className = "ripple"; h.setAttribute("aria-hidden", "true");
+      h.style.cssText = "left:" + r.left + "px;top:" + r.top + "px;width:" + r.width + "px;height:" + r.height + "px;border-radius:" + getComputedStyle(row).borderRadius;
+      var i = document.createElement("i"); i.style.cssText = "width:" + d + "px;height:" + d + "px;left:" + (x - r.left - d / 2) + "px;top:" + (y - r.top - d / 2) + "px"; h.appendChild(i);
+      document.body.appendChild(h); setTimeout(function () { h.remove(); }, 420);
+    }, 50);
+  }, { passive: true });
+  ["pointercancel", "scroll"].forEach(function (n) { window.addEventListener(n, rippleStop, { passive: true, capture: true }); });
   /* Home tiles: the section grows out of the tapped tile (zoom), then the route changes. Reduced motion: no zoom. */
   var reduceMotion = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : null;
   document.addEventListener("click", function (ev) {
@@ -1070,11 +1099,11 @@
       if (t) { UI.reveal(t); t.scrollIntoView({ block: "start" }); var h = t.querySelector("summary") || t.querySelector("h3"); if (h) { if (h.tagName !== "SUMMARY") h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); } }
       return;
     }
-    if (a && a.hasAttribute("data-replace")) { ev.preventDefault(); replaceTo(a.getAttribute("href")); return; }
+    if (a && a.hasAttribute("data-replace")) { tabTap = true; ev.preventDefault(); replaceTo(a.getAttribute("href")); return; }
     if (a && a.hasAttribute("data-nav")) {
       ev.preventDefault();
       var href = a.getAttribute("href");
-      if (a.hasAttribute("data-tab")) { depth = 0; if (href !== location.hash) replaceTo(href); else window.scrollTo(0, 0); return; }
+      if (a.hasAttribute("data-tab")) { haptic(); tabTap = true; depth = 0; if (href !== location.hash) replaceTo(href); else window.scrollTo(0, 0); return; }
       navigate(href); return;
     }
     var b = ev.target.closest("button[data-act]"); if (!b || b.disabled) return;
@@ -1101,7 +1130,7 @@
       }
       case "toggle-favorite": {
         var key = d.key || "favorites", on = Store.get()[key].indexOf(d.id) < 0, noun = key === "favoriteGuides" ? "favourite guides" : key === "favoriteRefs" ? "favourites" : "favourite scores";
-        Store.toggleIn(key, d.id);
+        Store.toggleIn(key, d.id); haptic();
         document.querySelectorAll('[data-act="toggle-favorite"][data-id="' + d.id + '"][data-key="' + key + '"]').forEach(function (el) {
           var sc = score(d.id); el.setAttribute("aria-pressed", String(on));
           el.setAttribute("aria-label", (on ? "Remove " : "Add ") + (el.closest(".appbar") ? "" : sc.abbreviation + " ") + (on ? "from " : "to ") + noun);

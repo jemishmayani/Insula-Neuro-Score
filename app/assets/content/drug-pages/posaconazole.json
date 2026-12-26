@@ -1,0 +1,94 @@
+{
+ "summary": "Broad azole covering moulds, including Mucorales. Used as step-down or salvage after amphotericin in rhino-orbital-cerebral mucormycosis, and for aspergillosis. Never with vincristine if avoidable.",
+ "adult": [
+  {
+   "for": "Invasive aspergillosis",
+   "routes": [
+    {
+     "route": "IV or delayed-release tablet",
+     "lines": [
+      "300 mg twice on day 1, then 300 mg once daily for 6 to 12 weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Mucormycosis, after or with amphotericin (off-label)",
+   "routes": [
+    {
+     "route": "IV or delayed-release tablet",
+     "lines": [
+      "300 mg twice on day 1, then 300 mg once daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Prevention in severe immunosuppression",
+   "routes": [
+    {
+     "route": "IV or delayed-release tablet",
+     "lines": [
+      "300 mg twice on day 1, then 300 mg once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Licensed in children, with doses that differ by product, age and weight: use the label.",
+ "renal": [
+  "Tablets: no change",
+  "IV: avoid if eGFR is under 50 mL/min (carrier builds up)"
+ ],
+ "hepatic": [
+  "No set change; watch liver tests"
+ ],
+ "pregnancy": [
+  "Harmful in animals; avoid"
+ ],
+ "lactation": [
+  "Avoid"
+ ],
+ "moa": "Blocks fungal lanosterol demethylase, stopping ergosterol production.",
+ "adverse": {
+  "common": [
+   "Nausea, diarrhoea",
+   "Low potassium",
+   "Headache"
+  ],
+  "serious": [
+   "Liver injury",
+   "QT prolongation",
+   "High blood pressure with low potassium (pseudoaldosteronism)"
+  ]
+ },
+ "interactions": [
+  "Vincristine: severe neurotoxicity; only if no alternative",
+  "Phenytoin and rifabutin lower its level: avoid",
+  "Statins (simvastatin, atorvastatin), ergots and sirolimus: contraindicated",
+  "Raises midazolam, fentanyl, tacrolimus"
+ ],
+ "contra": [
+  "Azole allergy",
+  "The drugs named above as contraindicated"
+ ],
+ "cautions": [
+  "QT prolongation or low potassium or magnesium"
+ ],
+ "admin": [
+  "Tablets and suspension are not interchangeable",
+  "IV through a central line over 90 minutes with a filter"
+ ],
+ "monitor": [
+  "Trough after 5 to 7 days: above 1 mg/L for treatment",
+  "Potassium, magnesium, ECG, liver tests"
+ ],
+ "refs": [
+  "r8_posaconazole"
+ ],
+ "paeds": [],
+ "boxed": [],
+ "check": [
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ]
+}

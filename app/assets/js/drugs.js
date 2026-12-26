@@ -109,12 +109,13 @@
       note("Drawn from the cited guidelines and product information. Pending pharmacist review. Follow your hospital protocol.") + "</div>";
   }
 
-  /* ---------------- drugs: by type (33 families under five heads) or A to Z ---------------- */
+  /* ---------------- drugs: by class, under six heads or A to Z ---------------- */
   var FAM_GROUPS = [["Brain and nerves", ["antiseizure", "migraine", "neurodegen", "neuropathic", "neuroimmunology", "immuno", "ms_dmt", "mnd", "mood", "delirium", "wakefulness", "wilson", "vitamins"]],
     ["Theatre and critical care", ["sedation", "opioid", "analgesic", "local", "nmb", "osmotic", "fluids", "antidote"]],
-    ["Stroke, circulation and clotting", ["thrombolytic", "anticoag", "haemostasis", "vascular", "vasoactive"]],
-    ["Infection", ["antimicrobial", "antitb", "antiparasitic"]],
-    ["Hormones, tumours and supportive care", ["steroid", "neuroendo", "neuro_onc", "supportive"]]];
+    ["Heart, stroke and clotting", ["antiplatelets", "anticoag", "thrombolytic", "haemostasis", "vascular", "vasoactive", "lipid", "diuretics"]],
+    ["Antimicrobials", ["penicillins", "cephalosporins", "carbapenems", "gram_positive", "aminoglycosides", "polymyxins", "macrolides", "tetracyclines", "quinolones", "other_antibacterials", "antifungals", "antivirals", "antitb", "antiparasitic"]],
+    ["Stomach, bowel, bladder and bone", ["antiemetics", "acid", "laxatives", "bladder", "bone"]],
+    ["Hormones and tumours", ["steroid", "neuroendo", "neuro_onc"]]];
   function famRow(f) { var n = f.drugs.filter(function (id) { return DATA.drugById[id]; }).length;
     return '<li class="score-card is-line"><a class="open" href="#/drugs/f/' + f.id + '" data-nav><span class="text"><span class="title">' + esc(f.title) + '</span></span><span class="line-n">' + n + "</span>" + UI.icon("chevron", "chev") + "</a></li>"; }
   function drugViews(on) {

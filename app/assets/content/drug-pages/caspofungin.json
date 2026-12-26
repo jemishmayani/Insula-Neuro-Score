@@ -1,0 +1,95 @@
+{
+ "summary": "First choice for Candida in the blood of ICU patients. Few interactions and kind to kidneys. It does not reach brain, eye or urine well, so not for fungal meningitis.",
+ "adult": [
+  {
+   "for": "Invasive candidiasis, or fungal cover in neutropenic fever",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "70 mg on day 1, then 50 mg once daily",
+      "Over 80 kg: 70 mg daily (UK label)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Invasive aspergillosis when other drugs fail",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "70 mg on day 1, then 50 mg once daily"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Same infections, 3 months to 17 years",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "70 mg/m² on day 1, then 50 mg/m² once daily; maximum 70 mg"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No change"
+ ],
+ "hepatic": [
+  "Moderate impairment: 70 mg on day 1, then 35 mg once daily",
+  "Severe: no data"
+ ],
+ "pregnancy": [
+  "Harmful in animals; use only if essential"
+ ],
+ "lactation": [
+  "Not known"
+ ],
+ "moa": "Blocks glucan synthase, so the fungal cell wall weakens and bursts.",
+ "adverse": {
+  "common": [
+   "Fever, chills, rash",
+   "Raised liver enzymes",
+   "Low potassium"
+  ],
+  "serious": [
+   "Anaphylaxis",
+   "Hepatitis",
+   "Severe skin reactions"
+  ]
+ },
+ "interactions": [
+  "Phenytoin, carbamazepine and dexamethasone: consider 70 mg daily",
+  "Rifampicin: 70 mg daily",
+  "Ciclosporin: liver enzymes rise",
+  "Tacrolimus: level falls"
+ ],
+ "contra": [
+  "Hypersensitivity to an echinocandin"
+ ],
+ "cautions": [
+  "Brain, eye or urinary Candida: choose another drug"
+ ],
+ "admin": [
+  "Infuse over about 1 hour",
+  "Never dilute in glucose"
+ ],
+ "monitor": [
+  "Liver tests, potassium",
+  "Repeat blood cultures; eye examination in candidaemia"
+ ],
+ "refs": [
+  "r8_caspofungin"
+ ],
+ "paeds_note": "",
+ "boxed": [],
+ "check": [
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ]
+}

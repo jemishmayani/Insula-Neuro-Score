@@ -1,0 +1,86 @@
+{
+ "summary": "Old drug with excellent brain and CSF entry. Now a fallback for bacterial meningitis or brain abscess when severe allergy rules out beta-lactams. Rare, unpredictable aplastic anaemia limits it.",
+ "adult": [
+  {
+   "for": "Meningitis or serious infection when safer drugs cannot be used",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 mg/kg/day in 4 doses (12.5 mg/kg every 6 hours); UK label 1 g every 6 to 8 hours",
+      "Up to 100 mg/kg/day in resistant infection; reduce as soon as possible"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Serious infection",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Children: 50 mg/kg/day in 4 doses",
+      "Newborns: 25 mg/kg/day in 4 doses, with blood levels"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No set change; watch the blood count"
+ ],
+ "hepatic": [
+  "Lower the dose and check levels"
+ ],
+ "pregnancy": [
+  "Avoid near birth (grey baby syndrome)"
+ ],
+ "lactation": [
+  "Avoid"
+ ],
+ "moa": "Binds the bacterial 50S ribosome and stops protein synthesis. It kills the common meningitis bacteria.",
+ "adverse": {
+  "common": [
+   "Nausea, diarrhoea",
+   "Dose-related, reversible marrow suppression"
+  ],
+  "serious": [
+   "Aplastic anaemia, not dose-related, often fatal",
+   "Grey baby syndrome",
+   "Optic and peripheral neuropathy in long courses"
+  ]
+ },
+ "interactions": [
+  "Raises phenytoin and warfarin",
+  "Phenobarbital and rifampicin lower its level",
+  "Other marrow-suppressing drugs: avoid"
+ ],
+ "contra": [
+  "Past reaction to chloramphenicol",
+  "Minor infections or prophylaxis"
+ ],
+ "cautions": [
+  "Newborns",
+  "G6PD deficiency"
+ ],
+ "boxed": [
+  "Serious and fatal blood disorders, including aplastic anaemia, after short or long courses"
+ ],
+ "admin": [
+  "IV injection over at least 1 minute as a 10% solution"
+ ],
+ "monitor": [
+  "Blood count before and every 2 days",
+  "Peak level about 10 to 20 mg/L in newborns and long courses",
+  "Vision in long courses"
+ ],
+ "refs": [
+  "r8_chloramphenicol"
+ ],
+ "paeds_note": "",
+ "check": [
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ]
+}

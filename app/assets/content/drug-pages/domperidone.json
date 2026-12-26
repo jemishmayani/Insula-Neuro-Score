@@ -1,0 +1,70 @@
+{
+ "summary": "Antiemetic of choice in Parkinson's disease, because it hardly enters the brain and does not worsen movement. It can prolong the QT interval, so keep the dose low, the course short and check interactions.",
+ "adult": [
+  {
+   "for": "Nausea and vomiting, including with levodopa or apomorphine",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 mg up to three times daily before meals; maximum 30 mg/day",
+      "Usually no longer than 1 week; longer in Parkinson's disease only with ECG review"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "UK label: not effective under 12 years; same dose from 12 years if 35 kg or more.",
+ "renal": [
+  "Severe impairment: give once or twice daily"
+ ],
+ "hepatic": [
+  "Contraindicated in moderate or severe impairment"
+ ],
+ "pregnancy": [
+  "Little data; avoid unless needed"
+ ],
+ "lactation": [
+  "Low levels in milk; QT concerns"
+ ],
+ "moa": "Blocks D2 receptors in the gut and the vomiting centre, which lies outside the blood-brain barrier.",
+ "adverse": {
+  "common": [
+   "Dry mouth",
+   "Breast tenderness or milk"
+  ],
+  "serious": [
+   "Ventricular arrhythmia, sudden death",
+   "Movement reactions (rare)"
+  ]
+ },
+ "interactions": [
+  "Macrolides, azoles and other CYP3A4 blockers that prolong QT: contraindicated",
+  "Ondansetron, haloperidol, citalopram, amiodarone: more QT risk"
+ ],
+ "contra": [
+  "Prolonged QT, heart failure or conduction disease",
+  "Prolactinoma",
+  "Gut bleeding, blockage or perforation",
+  "Moderate or severe liver disease"
+ ],
+ "cautions": [
+  "Over 60 years",
+  "Low potassium or magnesium"
+ ],
+ "admin": [
+  "15 to 30 minutes before food"
+ ],
+ "monitor": [
+  "ECG before and after starting if risk factors",
+  "Potassium and magnesium"
+ ],
+ "refs": [
+  "r8_domperidone"
+ ],
+ "paeds": [],
+ "boxed": [],
+ "check": [
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ]
+}

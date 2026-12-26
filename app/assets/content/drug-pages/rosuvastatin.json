@@ -1,0 +1,73 @@
+{
+ "summary": "Strong statin for prevention after ischaemic stroke. Blood levels run higher in Asian patients, so start at 5 mg. Fewer CYP3A4 interactions than atorvastatin.",
+ "adult": [
+  {
+   "for": "Raised cholesterol; prevention after stroke or heart disease",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "5 to 40 mg once daily, any time of day",
+      "Asian patients: start 5 mg; weigh risk before going above 20 mg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Licensed for familial hypercholesterolaemia from age 7 or 8; specialist use.",
+ "renal": [
+  "CrCl under 30 mL/min, not on dialysis: start 5 mg, maximum 10 mg"
+ ],
+ "hepatic": [
+  "Contraindicated in acute liver failure or decompensated cirrhosis"
+ ],
+ "pregnancy": [
+  "Stop in pregnancy for most patients"
+ ],
+ "lactation": [
+  "Not recommended"
+ ],
+ "moa": "Blocks cholesterol production in the liver, which then clears more LDL from blood.",
+ "adverse": {
+  "common": [
+   "Muscle aches, headache",
+   "Nausea, constipation"
+  ],
+  "serious": [
+   "Rhabdomyolysis",
+   "Liver injury",
+   "New diabetes",
+   "Protein in urine at 40 mg",
+   "Immune-mediated myopathy; worsening myasthenia (rare)"
+  ]
+ },
+ "interactions": [
+  "Ciclosporin: maximum 5 mg",
+  "Gemfibrozil: avoid; otherwise maximum 10 mg",
+  "Antacids: 2 hours apart",
+  "Warfarin: INR rises"
+ ],
+ "contra": [
+  "Acute liver failure or decompensated cirrhosis"
+ ],
+ "cautions": [
+  "Hypothyroidism, older age, kidney disease",
+  "Recent lobar brain haemorrhage: weigh benefit"
+ ],
+ "admin": [
+  "With or without food"
+ ],
+ "monitor": [
+  "LDL at 4 to 12 weeks",
+  "CK only if muscle symptoms",
+  "Liver tests at baseline"
+ ],
+ "refs": [
+  "r8_rosuvastatin"
+ ],
+ "paeds": [],
+ "boxed": [],
+ "check": [
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ]
+}

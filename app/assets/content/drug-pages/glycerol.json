@@ -1,0 +1,103 @@
+{
+ "summary": "Osmotic agent that can be given by mouth or vein. In stroke trials it lowered early deaths but not later death or disability, so guidelines do not support routine use. Mannitol and hypertonic saline are better studied for raised ICP.",
+ "adult": [
+  {
+   "for": "Cerebral oedema or raised ICP (off-label, unit protocol)",
+   "routes": [
+    {
+     "route": "IV infusion, 10% solution",
+     "lines": [
+      "Trials mostly used 500 mL (50 g) once daily over 4 to 6 hours, for up to 6 to 10 days",
+      "Give slowly: fast or stronger infusions break down red cells"
+     ]
+    },
+    {
+     "route": "Oral or nasogastric",
+     "lines": [
+      "About 30 mL three or four times daily is used in some units; no trial supports a set dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute angle-closure glaucoma, short term",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "1 to 1.5 g/kg once, before surgery or laser"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Constipation",
+   "routes": [
+    {
+     "route": "Rectal",
+     "lines": [
+      "One 4 g suppository when needed"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Oral glycerol has been tried in childhood bacterial meningitis with mixed results; not routine.",
+ "renal": [
+  "Avoid in anuria or severe kidney failure"
+ ],
+ "hepatic": [
+  "Slower metabolism; watch glucose"
+ ],
+ "pregnancy": [
+  "Little data; use only if needed"
+ ],
+ "lactation": [
+  "No data"
+ ],
+ "moa": "Raises blood osmolality and draws water out of brain and eye. Some enters the brain and is used as fuel, which may blunt its effect.",
+ "adverse": {
+  "common": [
+   "Nausea, vomiting, headache (oral)",
+   "High blood glucose"
+  ],
+  "serious": [
+   "Haemolysis with blood in the urine (IV)",
+   "Kidney injury",
+   "Hyperosmolar state",
+   "Fluid overload",
+   "Rebound rise in ICP"
+  ]
+ },
+ "interactions": [
+  "Other osmotic agents and loop diuretics: more dehydration",
+  "Insulin and other diabetes medicines: glucose rises"
+ ],
+ "contra": [
+  "Anuria, severe dehydration or pulmonary oedema",
+  "Active intracranial bleeding outside surgery is a listed bar for osmotic agents on some labels"
+ ],
+ "cautions": [
+  "Diabetes",
+  "Heart or kidney failure"
+ ],
+ "admin": [
+  "Use only a sterile IV product made for infusion, 10% in saline or saline with glucose",
+  "Mix oral glycerol with juice to hide the sweetness"
+ ],
+ "monitor": [
+  "Urine colour, haemoglobin and creatinine",
+  "Glucose, sodium and osmolality",
+  "Fluid balance"
+ ],
+ "refs": [
+  "r8_glycerol"
+ ],
+ "check": [
+  "No US or UK IV label exists: the IV, oral and glaucoma doses are from trials and general references, not a label",
+  "Check that your hospital stocks a product for IV use",
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ],
+ "paeds": [],
+ "boxed": []
+}

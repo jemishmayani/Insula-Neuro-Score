@@ -689,6 +689,26 @@
   "r7_zyprexa": "Zyprexa (olanzapine) tablets and intramuscular injection, US prescribing information (Drugs@FDA, 2026, and DailyMed generic labels).",
   "r7_actemra": "Actemra (tocilizumab) injection, US prescribing information, Genentech (Drugs@FDA, 2025).",
   "r7_pancuronium": "Pancuronium bromide injection, US prescribing information (Pavulon, Drugs@FDA, 2010, and current generic labels).",
+  "r8_glycerol": "Righetti E, Celani MG, Cantisani TA, Sterzi R, Boysen G, Ricci S. Glycerol for acute stroke. Cochrane Database Syst Rev. 2004;(2):CD000096.",
+  "r8_ncdc_rabies": "National Rabies Control Programme. National Guidelines on Rabies Prophylaxis. National Centre for Disease Control, Government of India; 2015, 2019 review minutes and current programme training material.",
+  "r8_who_rabies": "World Health Organization. Rabies vaccines: WHO position paper, April 2018. Wkly Epidemiol Rec. 2018;93(16):201-219.",
+  "r8_cloxacillin": "Cloxacillin for injection, product monographs (Health Canada), and cloxacillin injectable, Medecins Sans Frontieres Essential Drugs guide.",
+  "r8_daptomycin": "Daptomycin for injection (Cubicin and generic products), US prescribing information (Drugs@FDA and DailyMed, 2025).",
+  "r8_coamoxiclav": "Co-amoxiclav 1000 mg/200 mg powder for solution for injection or infusion, UK summaries of product characteristics (emc).",
+  "r8_ertapenem": "Ertapenem for injection (Invanz and generic products), US prescribing information (DailyMed).",
+  "r8_avycaz": "Avycaz (ceftazidime and avibactam) for injection, US prescribing information (Drugs@FDA, 2015 and 2025).",
+  "r8_tigecycline": "Tygacil and generic tigecycline for injection, US prescribing information (Drugs@FDA, 2025, and DailyMed).",
+  "r8_minocin": "Minocin (minocycline) for injection, capsules and oral suspension, US prescribing information (Drugs@FDA, 2015 to 2025, and DailyMed).",
+  "r8_caspofungin": "Caspofungin for injection, US prescribing information (Drugs@FDA and DailyMed), and UK summary of product characteristics (emc).",
+  "r8_posaconazole": "Posaconazole injection and delayed-release tablets, US prescribing information (DailyMed).",
+  "r8_chloramphenicol": "Chloramphenicol sodium succinate for injection, US prescribing information (DailyMed) and UK summaries of product characteristics (emc).",
+  "r8_cangrelor": "Kengreal and generic cangrelor for injection, US prescribing information (Drugs@FDA, 2023, and DailyMed).",
+  "r8_rosuvastatin": "Rosuvastatin calcium tablets, US prescribing information (DailyMed).",
+  "r8_esomeprazole": "Nexium I.V. and generic esomeprazole sodium for injection, US prescribing information (Drugs@FDA and DailyMed).",
+  "r8_domperidone": "Domperidone 10 mg tablets and 1 mg/mL oral suspension, UK summaries of product characteristics (emc).",
+  "r8_solifenacin": "Solifenacin succinate tablets, US prescribing information (DailyMed) and UK summary of product characteristics (emc).",
+  "r8_macrogol": "Macrogol 3350 with electrolytes (Movicol, Laxido, CosmoCol), UK summaries of product characteristics (emc).",
+  "r8_denosumab": "Denosumab products (Xgeva 120 mg, Prolia 60 mg and biosimilars), US prescribing information (Drugs@FDA, 2025, and DailyMed).",
   "p2_woodcock2020": "Woodcock T, Barker P, Daniel S, et al. Guidelines for the management of glucocorticoids during the peri-operative period for patients with adrenal insufficiency: guidelines from the Association of Anaesthetists, the Royal College of Physicians and the Society for Endocrinology UK. Anaesthesia. 2020;75(5):654-663.",
   "p3_berge2021": "Berge E, Whiteley W, Audebert H, et al. European Stroke Organisation (ESO) guidelines on intravenous thrombolysis for acute ischaemic stroke. Eur Stroke J. 2021;6(1):I-LXII.",
   "p3_ferro2017": "Ferro JM, Bousser MG, Canhão P, et al. European Stroke Organization guideline for the diagnosis and treatment of cerebral venous thrombosis, endorsed by the European Academy of Neurology. Eur J Neurol. 2017;24(10):1203-1213.",
@@ -941,7 +961,8 @@
    "title": "Osmotic agents",
    "drugs": [
     "mannitol",
-    "hypertonic-saline"
+    "hypertonic-saline",
+    "glycerol"
    ]
   },
   {
@@ -1007,50 +1028,12 @@
   },
   {
    "id": "immuno",
-   "title": "Immunotherapy",
+   "title": "Immunoglobulins and vaccines",
    "drugs": [
     "ivig",
-    "tetanus-immunoglobulin"
-   ]
-  },
-  {
-   "id": "antimicrobial",
-   "title": "Antimicrobials",
-   "drugs": [
-    "cefazolin",
-    "ceftriaxone",
-    "cefuroxime",
-    "cefepime",
-    "ceftazidime",
-    "meropenem",
-    "piperacillin-tazobactam",
-    "vancomycin",
-    "linezolid",
-    "metronidazole",
-    "ampicillin",
-    "aciclovir",
-    "colistin",
-    "amphotericin-b-liposomal",
-    "fluconazole",
-    "co-trimoxazole",
-    "ganciclovir",
-    "voriconazole",
-    "erythromycin",
-    "amikacin",
-    "gentamicin",
-    "doxycycline",
-    "azithromycin",
-    "polymyxin-b",
-    "flucytosine",
-    "benzylpenicillin",
-    "ciprofloxacin",
-    "levofloxacin",
-    "cefotaxime",
-    "clindamycin",
-    "foscarnet",
-    "valaciclovir",
-    "teicoplanin",
-    "flucloxacillin"
+    "tetanus-immunoglobulin",
+    "rabies-vaccine",
+    "rabies-immunoglobulin"
    ]
   },
   {
@@ -1069,33 +1052,6 @@
     "tolperisone",
     "thiocolchicoside",
     "cyclobenzaprine"
-   ]
-  },
-  {
-   "id": "supportive",
-   "title": "Supportive care and secondary prevention",
-   "drugs": [
-    "acetazolamide",
-    "pantoprazole",
-    "ondansetron",
-    "aspirin",
-    "clopidogrel",
-    "atorvastatin",
-    "lactulose",
-    "droperidol",
-    "granisetron",
-    "ticagrelor",
-    "prasugrel",
-    "cilostazol",
-    "famotidine",
-    "tirofiban",
-    "aprepitant",
-    "palonosetron",
-    "dipyridamole",
-    "betahistine",
-    "oxybutynin",
-    "zoledronic-acid",
-    "eptifibatide"
    ]
   },
   {
@@ -1167,7 +1123,6 @@
     "sodium-bicarbonate",
     "tolvaptan",
     "sodium-chloride-oral",
-    "furosemide",
     "insulin-regular",
     "glucose-iv",
     "albumin"
@@ -1209,8 +1164,6 @@
    "drugs": [
     "sumatriptan",
     "rizatriptan",
-    "metoclopramide",
-    "prochlorperazine",
     "propranolol",
     "flunarizine",
     "candesartan",
@@ -1397,6 +1350,201 @@
     "clozapine",
     "fluoxetine",
     "olanzapine"
+   ]
+  },
+  {
+   "id": "penicillins",
+   "title": "Penicillins",
+   "drugs": [
+    "benzylpenicillin",
+    "ampicillin",
+    "cloxacillin",
+    "flucloxacillin",
+    "co-amoxiclav",
+    "piperacillin-tazobactam"
+   ]
+  },
+  {
+   "id": "cephalosporins",
+   "title": "Cephalosporins",
+   "drugs": [
+    "cefazolin",
+    "cefuroxime",
+    "ceftriaxone",
+    "cefotaxime",
+    "ceftazidime",
+    "ceftazidime-avibactam",
+    "cefepime"
+   ]
+  },
+  {
+   "id": "carbapenems",
+   "title": "Carbapenems",
+   "drugs": [
+    "meropenem",
+    "ertapenem"
+   ]
+  },
+  {
+   "id": "gram_positive",
+   "title": "Glycopeptides, oxazolidinones and lipopeptides",
+   "drugs": [
+    "vancomycin",
+    "teicoplanin",
+    "linezolid",
+    "daptomycin"
+   ]
+  },
+  {
+   "id": "aminoglycosides",
+   "title": "Aminoglycosides",
+   "drugs": [
+    "amikacin",
+    "gentamicin"
+   ]
+  },
+  {
+   "id": "polymyxins",
+   "title": "Polymyxins",
+   "drugs": [
+    "colistin",
+    "polymyxin-b"
+   ]
+  },
+  {
+   "id": "macrolides",
+   "title": "Macrolides and lincosamides",
+   "drugs": [
+    "azithromycin",
+    "erythromycin",
+    "clindamycin"
+   ]
+  },
+  {
+   "id": "tetracyclines",
+   "title": "Tetracyclines and glycylcyclines",
+   "drugs": [
+    "doxycycline",
+    "minocycline",
+    "tigecycline"
+   ]
+  },
+  {
+   "id": "quinolones",
+   "title": "Fluoroquinolones",
+   "drugs": [
+    "ciprofloxacin",
+    "levofloxacin"
+   ]
+  },
+  {
+   "id": "other_antibacterials",
+   "title": "Nitroimidazoles, sulfonamides and amphenicols",
+   "drugs": [
+    "metronidazole",
+    "co-trimoxazole",
+    "chloramphenicol"
+   ]
+  },
+  {
+   "id": "antifungals",
+   "title": "Antifungals",
+   "drugs": [
+    "amphotericin-b-liposomal",
+    "flucytosine",
+    "fluconazole",
+    "voriconazole",
+    "posaconazole",
+    "caspofungin"
+   ]
+  },
+  {
+   "id": "antivirals",
+   "title": "Antivirals",
+   "drugs": [
+    "aciclovir",
+    "valaciclovir",
+    "ganciclovir",
+    "foscarnet"
+   ]
+  },
+  {
+   "id": "antiplatelets",
+   "title": "Antiplatelets",
+   "drugs": [
+    "aspirin",
+    "clopidogrel",
+    "prasugrel",
+    "ticagrelor",
+    "cangrelor",
+    "cilostazol",
+    "dipyridamole",
+    "tirofiban",
+    "eptifibatide"
+   ]
+  },
+  {
+   "id": "lipid",
+   "title": "Lipid-lowering medicines (statins)",
+   "drugs": [
+    "atorvastatin",
+    "rosuvastatin"
+   ]
+  },
+  {
+   "id": "diuretics",
+   "title": "Diuretics",
+   "drugs": [
+    "acetazolamide",
+    "furosemide"
+   ]
+  },
+  {
+   "id": "antiemetics",
+   "title": "Antiemetics and vertigo medicines",
+   "drugs": [
+    "ondansetron",
+    "granisetron",
+    "palonosetron",
+    "aprepitant",
+    "metoclopramide",
+    "domperidone",
+    "prochlorperazine",
+    "droperidol",
+    "betahistine"
+   ]
+  },
+  {
+   "id": "acid",
+   "title": "Acid suppressants",
+   "drugs": [
+    "pantoprazole",
+    "esomeprazole",
+    "famotidine"
+   ]
+  },
+  {
+   "id": "laxatives",
+   "title": "Laxatives",
+   "drugs": [
+    "lactulose",
+    "macrogol"
+   ]
+  },
+  {
+   "id": "bladder",
+   "title": "Bladder medicines (antimuscarinics)",
+   "drugs": [
+    "oxybutynin",
+    "solifenacin"
+   ]
+  },
+  {
+   "id": "bone",
+   "title": "Bone medicines",
+   "drugs": [
+    "zoledronic-acid",
+    "denosumab"
    ]
   }
  ],
@@ -3612,6 +3760,12 @@
      ]
     },
     {
+     "text": "Chloramphenicol enters CSF well and is a fallback when a severe allergy rules out penicillins, cephalosporins and meropenem. It can cause fatal aplastic anaemia: microbiology advice and regular blood counts.",
+     "src": [
+      "r8_chloramphenicol"
+     ]
+    },
+    {
      "text": "Once the organism is proven penicillin-susceptible (meningococcus or pneumococcus), benzylpenicillin 24 million units/day IV in divided doses is an option. Do not use it empirically.",
      "src": [
       "r5_peng",
@@ -3710,6 +3864,7 @@
     "cefotaxime",
     "ceftazidime",
     "ceftriaxone",
+    "chloramphenicol",
     "dexamethasone",
     "linezolid",
     "meropenem",
@@ -6717,6 +6872,12 @@
      "check": "Age range and wording summarised from the 2021 guideline."
     },
     {
+     "text": "Rosuvastatin is an alternative high-intensity statin. Levels run higher in Asian patients: start at 5 mg.",
+     "src": [
+      "r8_rosuvastatin"
+     ]
+    },
+    {
      "text": "Edoxaban, for atrial fibrillation: 60 mg once daily, or 30 mg when CrCl is 15 to 50 mL/min. The US label says not to use it when CrCl is above 95 mL/min, because more ischaemic strokes occurred than with warfarin.",
      "src": [
       "r5_savaysa"
@@ -6801,6 +6962,7 @@
     "dipyridamole",
     "edoxaban",
     "rivaroxaban",
+    "rosuvastatin",
     "ticagrelor",
     "warfarin"
    ],
@@ -7517,6 +7679,7 @@
     "amantadine",
     "apomorphine",
     "clozapine",
+    "domperidone",
     "entacapone",
     "levodopa-carbidopa",
     "pramipexole",
@@ -8824,9 +8987,10 @@
      ]
     },
     {
-     "text": "After the emergency, zoledronic acid 4 mg IV every 3 to 4 weeks reduces skeletal events from bone metastases. Check creatinine, calcium and teeth first; lower the dose when CrCl is 60 mL/min or less.",
+     "text": "After the emergency, zoledronic acid 4 mg IV every 3 to 4 weeks reduces skeletal events from bone metastases. Check creatinine, calcium and teeth first; lower the dose when CrCl is 60 mL/min or less. In severe kidney disease denosumab 120 mg every 4 weeks is an alternative, but severe low calcium is then common.",
      "src": [
-      "r7_zoledronic"
+      "r7_zoledronic",
+      "r8_denosumab"
      ]
     }
    ],
@@ -8855,6 +9019,7 @@
     "urinary retention"
    ],
    "drugs": [
+    "denosumab",
     "dexamethasone",
     "pantoprazole",
     "zoledronic-acid"
@@ -9653,9 +9818,10 @@
      "check": "Intra-arterial tirofiban use is practice from case series."
     },
     {
-     "text": "Clot forming on a stent or coil: a IIb/IIIa blocker such as eptifibatide or tirofiban is a common off-label rescue. The operator decides, after excluding haemorrhage; have the unit's dose and a plan for bleeding ready.",
+     "text": "Clot forming on a stent or coil: a IIb/IIIa blocker such as eptifibatide or tirofiban is a common off-label rescue. For an emergency stent, IV cangrelor is an off-label alternative that wears off within an hour. The operator decides, after excluding haemorrhage; have the unit's dose and a plan for bleeding ready.",
      "src": [
-      "r7_eptifibatide"
+      "r7_eptifibatide",
+      "r8_cangrelor"
      ]
     }
    ],
@@ -9689,6 +9855,7 @@
     "neuroanaesthesia"
    ],
    "drugs": [
+    "cangrelor",
     "dexmedetomidine",
     "eptifibatide",
     "heparin",
@@ -9972,7 +10139,7 @@
      "text": "acetaZOLAMIDE can be confused with acetaminophen (paracetamol) and acetoHEXAMIDE, and Diamox with Diabinese (ISMP)."
     }
    ],
-   "family": "supportive",
+   "family": "diuretics",
    "terms": [
     "acetazolamide",
     "Diamox"
@@ -10122,7 +10289,7 @@
      "text": "Zovirax (aciclovir) has been confused with Zyvox (linezolid) (ISMP). Use the generic name."
     }
    ],
-   "family": "antimicrobial",
+   "family": "antivirals",
    "terms": [
     "acyclovir",
     "aciclovir"
@@ -11121,7 +11288,7 @@
      "text": "Ototoxicity, nephrotoxicity and neuromuscular blockade with respiratory paralysis. Avoid other neurotoxic or nephrotoxic drugs and potent diuretics; monitor levels."
     }
    ],
-   "family": "antimicrobial",
+   "family": "aminoglycosides",
    "terms": [
     "amikacin"
    ]
@@ -11642,7 +11809,7 @@
      "text": "Amphotericin B has been confused with liposomal amphotericin B (AmBisome) and amphotericin B lipid complex (Abelcet) (ISMP). Prescribe and label the formulation by name."
     }
    ],
-   "family": "antimicrobial",
+   "family": "antifungals",
    "terms": [
     "liposomal amphotericin",
     "liposomal amphotericin B",
@@ -11780,7 +11947,7 @@
     "pi"
    ],
    "alerts": [],
-   "family": "antimicrobial",
+   "family": "penicillins",
    "terms": [
     "ampicillin"
    ]
@@ -12317,7 +12484,7 @@
     "p3_gan2020"
    ],
    "alerts": [],
-   "family": "supportive",
+   "family": "antiemetics",
    "terms": [
     "aprepitant"
    ]
@@ -12699,7 +12866,7 @@
     "pi"
    ],
    "alerts": [],
-   "family": "supportive",
+   "family": "antiplatelets",
    "terms": [
     "aspirin",
     "acetylsalicylic acid"
@@ -12838,7 +13005,7 @@
      "text": "Atorvastatin has been confused with atomoxetine, and Lipitor with Loniten (minoxidil) and ZyrTEC (ISMP)."
     }
    ],
-   "family": "supportive",
+   "family": "lipid",
    "terms": [
     "atorvastatin"
    ]
@@ -13341,7 +13508,7 @@
      "text": "Do not give as an IV bolus or IM injection; infuse at no more than 2 mg/mL."
     }
    ],
-   "family": "antimicrobial",
+   "family": "macrolides",
    "terms": [
     "azithromycin"
    ]
@@ -13614,7 +13781,7 @@
      "text": "Written in million units in some places and grams in others: 1.2 g is 2 million units."
     }
    ],
-   "family": "antimicrobial",
+   "family": "penicillins",
    "terms": [
     "benzylpenicillin",
     "penicillin G"
@@ -13695,7 +13862,7 @@
     "r7_bemed"
    ],
    "alerts": [],
-   "family": "supportive",
+   "family": "antiemetics",
    "terms": [
     "betahistine"
    ]
@@ -14891,6 +15058,129 @@
    ]
   },
   {
+   "id": "cangrelor",
+   "name": "Cangrelor",
+   "class": "P2Y12 receptor antagonist (IV)",
+   "topics": [
+    "inr-anaes"
+   ],
+   "pd": [
+    "Reversibly blocks the platelet P2Y12 receptor for ADP."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "Within 2 min"
+    ],
+    [
+     "Metabolism",
+     "Broken down in blood; not by liver or kidney"
+    ],
+    [
+     "Half-life",
+     "3 to 6 min"
+    ],
+    [
+     "Offset",
+     "Platelets normal within 1 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Percutaneous coronary intervention",
+       "note": null
+      },
+      {
+       "text": "Bridge to surgery after recent stenting",
+       "note": "off-label"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Emergency carotid or intracranial stenting",
+       "note": "off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Coronary intervention (label)",
+     "30 micrograms/kg bolus, then 4 micrograms/kg/min for at least 2 hours or the procedure"
+    ],
+    [
+     "Emergency neurovascular stenting (off-label)",
+     "Lower doses are often used, guided by platelet tests: follow your unit's protocol"
+    ],
+    [
+     "Changing to an oral drug",
+     "Ticagrelor 180 mg during or after the infusion; Clopidogrel 600 mg or prasugrel 60 mg only after it stops"
+    ]
+   ],
+   "contra": [
+    "Significant active bleeding",
+    "Hypersensitivity",
+    "Past stroke or TIA (European label)"
+   ],
+   "interactions": [
+    "Clopidogrel and prasugrel do not work if given during the infusion",
+    "Heparin and other antithrombotics: more bleeding"
+   ],
+   "adverse": [
+    "Bleeding",
+    "Breathlessness",
+    "Intracranial or major bleeding",
+    "Anaphylaxis",
+    "Stent clot if the oral drug is late"
+   ],
+   "monitor": [
+    "Neurological checks",
+    "Platelet function test if available"
+   ],
+   "special": [
+    "Recent infarct or haemorrhage"
+   ],
+   "refs": [
+    "r8_cangrelor"
+   ],
+   "calc": [
+    {
+     "label": "Coronary intervention: bolus 30 micrograms/kg",
+     "kind": "dose",
+     "group": "adult",
+     "perKg": 0.03,
+     "unit": "mg",
+     "conc": 0.2,
+     "concLabel": "0.2 mg/mL (50 mg in 250 mL)"
+    },
+    {
+     "label": "Coronary intervention: 4 micrograms/kg/min",
+     "kind": "hourly",
+     "group": "adult",
+     "perKg": 0.24,
+     "unit": "mg/h",
+     "conc": 0.2,
+     "concLabel": "0.2 mg/mL (50 mg in 250 mL)"
+    }
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "IV antiplatelets raise bleeding risk; have a stop plan ready."
+    }
+   ],
+   "family": "antiplatelets",
+   "terms": [
+    "cangrelor"
+   ]
+  },
+  {
    "id": "cannabidiol",
    "name": "Cannabidiol (purified, oral)",
    "class": "Antiseizure medicine (cannabinoid)",
@@ -15284,6 +15574,103 @@
    ]
   },
   {
+   "id": "caspofungin",
+   "name": "Caspofungin",
+   "class": "Echinocandin antifungal",
+   "topics": [],
+   "pd": [
+    "Blocks glucan synthase, so the fungal cell wall weakens and bursts."
+   ],
+   "pk": [
+    [
+     "CSF entry",
+     "Poor"
+    ],
+    [
+     "Protein binding",
+     "About 97%"
+    ],
+    [
+     "Metabolism",
+     "Liver, slow breakdown; not CYP"
+    ],
+    [
+     "Half-life",
+     "9 to 11 h, then a longer phase"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Candidaemia and invasive candidiasis",
+       "note": null
+      },
+      {
+       "text": "Oesophageal candidiasis",
+       "note": null
+      },
+      {
+       "text": "Invasive aspergillosis",
+       "note": "when other drugs fail"
+      }
+     ]
+    },
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Fever in neutropenia",
+       "note": "presumed fungal infection"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Invasive candidiasis, or fungal cover in neutropenic fever",
+     "70 mg on day 1, then 50 mg once daily; Over 80 kg: 70 mg daily (UK label)"
+    ],
+    [
+     "Invasive aspergillosis when other drugs fail",
+     "70 mg on day 1, then 50 mg once daily"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity to an echinocandin"
+   ],
+   "interactions": [
+    "Phenytoin, carbamazepine and dexamethasone: consider 70 mg daily",
+    "Rifampicin: 70 mg daily",
+    "Ciclosporin: liver enzymes rise",
+    "Tacrolimus: level falls"
+   ],
+   "adverse": [
+    "Fever, chills, rash",
+    "Raised liver enzymes",
+    "Low potassium",
+    "Anaphylaxis",
+    "Hepatitis",
+    "Severe skin reactions"
+   ],
+   "monitor": [
+    "Liver tests, potassium",
+    "Repeat blood cultures; eye examination in candidaemia"
+   ],
+   "special": [
+    "Brain, eye or urinary Candida: choose another drug"
+   ],
+   "refs": [
+    "r8_caspofungin"
+   ],
+   "alerts": [],
+   "family": "antifungals",
+   "terms": [
+    "caspofungin"
+   ]
+  },
+  {
    "id": "cefazolin",
    "name": "Cefazolin",
    "class": "First-generation cephalosporin",
@@ -15383,7 +15770,7 @@
     "pi"
    ],
    "alerts": [],
-   "family": "antimicrobial",
+   "family": "cephalosporins",
    "terms": [
     "cefazolin"
    ]
@@ -15502,7 +15889,7 @@
     "pi"
    ],
    "alerts": [],
-   "family": "antimicrobial",
+   "family": "cephalosporins",
    "terms": [
     "cefepime"
    ]
@@ -15614,7 +16001,7 @@
     "tunkel"
    ],
    "alerts": [],
-   "family": "antimicrobial",
+   "family": "cephalosporins",
    "terms": [
     "cefotaxime"
    ]
@@ -15745,9 +16132,98 @@
      "text": "cefTAZidime can be confused with cefTRIAXone, ceFAZolin, cefOXitin and cefoTEtan (ISMP). Use Tall Man lettering."
     }
    ],
-   "family": "antimicrobial",
+   "family": "cephalosporins",
    "terms": [
     "ceftazidime"
+   ]
+  },
+  {
+   "id": "ceftazidime-avibactam",
+   "name": "Ceftazidime-avibactam",
+   "class": "Cephalosporin with beta-lactamase inhibitor (reserve)",
+   "topics": [],
+   "pd": [
+    "Ceftazidime blocks cell-wall synthesis. Avibactam blocks class A, class C and some class D beta-lactamases, but not metallo-enzymes such as NDM."
+   ],
+   "pk": [
+    [
+     "Excretion",
+     "Kidney, unchanged"
+    ],
+    [
+     "Half-life",
+     "About 2.7 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Complicated urinary and abdominal infection",
+       "note": null
+      },
+      {
+       "text": "Hospital-acquired and ventilator pneumonia",
+       "note": null
+      },
+      {
+       "text": "Carbapenem-resistant Gram-negative infection",
+       "note": "KPC and OXA-48 types"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Abdominal (with metronidazole), urinary or hospital-acquired chest infection",
+     "2.5 g (2 g/0.5 g) every 8 hours"
+    ],
+    [
+     "Resistant ventriculitis or meningitis (off-label)",
+     "2.5 g every 8 hours, usually with a second drug: specialist decision"
+    ]
+   ],
+   "contra": [
+    "Serious cephalosporin allergy"
+   ],
+   "interactions": [
+    "Probenecid: avoid",
+    "Can give false urine glucose readings with copper tests"
+   ],
+   "adverse": [
+    "Diarrhoea, nausea, vomiting",
+    "Positive Coombs test",
+    "Encephalopathy, jerks and seizures if not reduced in kidney failure",
+    "Anaphylaxis",
+    "C. difficile colitis"
+   ],
+   "monitor": [
+    "Creatinine daily while unstable",
+    "Sensitivity report, including enzyme type"
+   ],
+   "special": [
+    "Changing kidney function: check daily and re-dose"
+   ],
+   "refs": [
+    "r8_avycaz"
+   ],
+   "calc": [
+    {
+     "label": "2 to 17 years, normal kidneys: 62.5 mg/kg every 8 hours (maximum 2.5 g)",
+     "kind": "dose",
+     "group": "paediatric",
+     "perKg": 62.5,
+     "unit": "mg",
+     "conc": 209.1,
+     "concLabel": "209 mg/mL of both drugs together (167.3 + 41.8), then diluted",
+     "max": 2500
+    }
+   ],
+   "alerts": [],
+   "family": "cephalosporins",
+   "terms": [
+    "ceftazidime-avibactam"
    ]
   },
   {
@@ -15898,7 +16374,7 @@
      "text": "cefTRIAXone can be confused with ceFAZolin, cefTAZidime, cefOXitin and cefoTEtan (ISMP). Use Tall Man lettering and check the dose for meningitis."
     }
    ],
-   "family": "antimicrobial",
+   "family": "cephalosporins",
    "terms": [
     "ceftriaxone"
    ]
@@ -16024,7 +16500,7 @@
      "text": "Cefuroxime has been confused with sulfaSALAzine (ISMP)."
     }
    ],
-   "family": "antimicrobial",
+   "family": "cephalosporins",
    "terms": [
     "cefuroxime"
    ]
@@ -16279,6 +16755,99 @@
    ]
   },
   {
+   "id": "chloramphenicol",
+   "name": "Chloramphenicol",
+   "class": "Amphenicol antibiotic",
+   "topics": [
+    "meningitis"
+   ],
+   "pd": [
+    "Binds the bacterial 50S ribosome and stops protein synthesis. It kills the common meningitis bacteria."
+   ],
+   "pk": [
+    [
+     "CSF entry",
+     "Excellent"
+    ],
+    [
+     "Metabolism",
+     "Liver, by glucuronidation"
+    ],
+    [
+     "Half-life",
+     "About 4 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Bacterial meningitis with severe beta-lactam allergy",
+       "note": null
+      },
+      {
+       "text": "Brain abscess",
+       "note": "alternative"
+      }
+     ]
+    },
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Typhoid fever and rickettsial infection",
+       "note": "when safer drugs cannot be used"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Meningitis or serious infection when safer drugs cannot be used",
+     "50 mg/kg/day in 4 doses (12.5 mg/kg every 6 hours); UK label 1 g every 6 to 8 hours; Up to 100 mg/kg/day in resistant infection; reduce as soon as possible"
+    ]
+   ],
+   "contra": [
+    "Past reaction to chloramphenicol",
+    "Minor infections or prophylaxis"
+   ],
+   "interactions": [
+    "Raises phenytoin and warfarin",
+    "Phenobarbital and rifampicin lower its level",
+    "Other marrow-suppressing drugs: avoid"
+   ],
+   "adverse": [
+    "Nausea, diarrhoea",
+    "Dose-related, reversible marrow suppression",
+    "Aplastic anaemia, not dose-related, often fatal",
+    "Grey baby syndrome",
+    "Optic and peripheral neuropathy in long courses"
+   ],
+   "monitor": [
+    "Blood count before and every 2 days",
+    "Peak level about 10 to 20 mg/L in newborns and long courses",
+    "Vision in long courses"
+   ],
+   "special": [
+    "Newborns",
+    "G6PD deficiency"
+   ],
+   "refs": [
+    "r8_chloramphenicol"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Fatal aplastic anaemia can follow even short courses."
+    }
+   ],
+   "family": "other_antibacterials",
+   "terms": [
+    "chloramphenicol"
+   ]
+  },
+  {
    "id": "cilostazol",
    "name": "Cilostazol",
    "class": "Phosphodiesterase III inhibitor (antiplatelet and vasodilator)",
@@ -16365,7 +16934,7 @@
      "text": "Contraindicated in heart failure of any severity."
     }
    ],
-   "family": "supportive",
+   "family": "antiplatelets",
    "terms": [
     "cilostazol"
    ]
@@ -16498,7 +17067,7 @@
      "text": "Tendon rupture, peripheral neuropathy, seizures and other CNS effects, and worsening of myasthenia gravis."
     }
    ],
-   "family": "antimicrobial",
+   "family": "quinolones",
    "terms": [
     "ciprofloxacin"
    ]
@@ -16990,7 +17559,7 @@
      "text": "C. difficile colitis, which can be fatal."
     }
    ],
-   "family": "antimicrobial",
+   "family": "macrolides",
    "terms": [
     "clindamycin"
    ]
@@ -17507,9 +18076,108 @@
      "text": "Plavix (clopidogrel) has been confused with Pradaxa (dabigatran) and Paxil (paroxetine) (ISMP)."
     }
    ],
-   "family": "supportive",
+   "family": "antiplatelets",
    "terms": [
     "clopidogrel"
+   ]
+  },
+  {
+   "id": "cloxacillin",
+   "name": "Cloxacillin",
+   "class": "Penicillinase-resistant penicillin",
+   "topics": [],
+   "pd": [
+    "Blocks bacterial cell-wall cross-linking and resists staphylococcal penicillinase."
+   ],
+   "pk": [
+    [
+     "Protein binding",
+     "About 94%"
+    ],
+    [
+     "Excretion",
+     "Kidney and bile"
+    ],
+    [
+     "Half-life",
+     "30 to 60 min"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Skin and soft-tissue infection",
+       "note": null
+      },
+      {
+       "text": "Osteomyelitis, including vertebral, and septic arthritis",
+       "note": null
+      },
+      {
+       "text": "Endocarditis and bacteraemia with MSSA",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "MSSA brain abscess or epidural abscess",
+       "note": "specialist dosing"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Usual infections (Oral)",
+     "250 to 500 mg every 6 hours on an empty stomach"
+    ],
+    [
+     "Usual infections (IV or IM)",
+     "250 to 500 mg every 6 hours"
+    ],
+    [
+     "Severe infection: bone, spine, endocarditis, bacteraemia",
+     "2 g every 6 hours (MSF guide); Up to 2 g every 4 hours is used for endocarditis or brain infection: ask microbiology"
+    ]
+   ],
+   "contra": [
+    "Penicillin allergy"
+   ],
+   "interactions": [
+    "Probenecid raises its level",
+    "Warfarin: INR may fall",
+    "Methotrexate: cleared more slowly"
+   ],
+   "adverse": [
+    "Nausea, diarrhoea",
+    "Rash",
+    "Vein irritation",
+    "Anaphylaxis",
+    "Hepatitis or cholestatic jaundice",
+    "Kidney inflammation",
+    "Low neutrophils in long courses",
+    "Seizures at very high doses"
+   ],
+   "monitor": [
+    "Blood count and liver tests weekly in long courses",
+    "Repeat blood cultures in bacteraemia"
+   ],
+   "special": [
+    "Past jaundice with a penicillin",
+    "Newborns: may displace bilirubin"
+   ],
+   "refs": [
+    "r8_cloxacillin"
+   ],
+   "alerts": [],
+   "family": "penicillins",
+   "terms": [
+    "cloxacillin"
    ]
   },
   {
@@ -17626,6 +18294,109 @@
    "family": "mood",
    "terms": [
     "clozapine"
+   ]
+  },
+  {
+   "id": "co-amoxiclav",
+   "name": "Co-amoxiclav (amoxicillin-clavulanate)",
+   "class": "Penicillin with beta-lactamase inhibitor",
+   "topics": [],
+   "pd": [
+    "Amoxicillin blocks cell-wall synthesis. Clavulanate blocks many beta-lactamases that would destroy it."
+   ],
+   "pk": [
+    [
+     "CSF entry",
+     "Poor"
+    ],
+    [
+     "Excretion",
+     "Kidney (amoxicillin); kidney and liver (clavulanate)"
+    ],
+    [
+     "Half-life",
+     "About 1 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Animal and human bites",
+       "note": null
+      },
+      {
+       "text": "Sinus, ear and dental infection",
+       "note": null
+      },
+      {
+       "text": "Community and aspiration pneumonia",
+       "note": null
+      },
+      {
+       "text": "Urinary, skin and bone infection",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Surgical prophylaxis",
+       "note": "gut, pelvic, biliary, head and neck"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Treatment, 40 kg or more (IV)",
+     "1000 mg/200 mg every 8 hours"
+    ],
+    [
+     "Treatment, 40 kg or more (Oral)",
+     "500 mg/125 mg three times daily, or 875 mg/125 mg twice daily"
+    ],
+    [
+     "Surgical prophylaxis",
+     "1000 mg/200 mg to 2000 mg/200 mg at induction; repeat in long operations"
+    ]
+   ],
+   "contra": [
+    "Penicillin allergy",
+    "Past jaundice with co-amoxiclav"
+   ],
+   "interactions": [
+    "Warfarin: INR may rise",
+    "Methotrexate: cleared more slowly",
+    "Allopurinol: more rashes"
+   ],
+   "adverse": [
+    "Diarrhoea, nausea",
+    "Thrush, rash",
+    "Cholestatic hepatitis, often after stopping",
+    "Anaphylaxis",
+    "C. difficile colitis",
+    "Severe skin reactions"
+   ],
+   "monitor": [
+    "Liver tests in long courses",
+    "Kidney function"
+   ],
+   "special": [
+    "Glandular fever: rash",
+    "Over 65 or courses beyond 14 days: more liver injury"
+   ],
+   "refs": [
+    "r8_coamoxiclav"
+   ],
+   "alerts": [],
+   "family": "penicillins",
+   "terms": [
+    "co-amoxiclav",
+    "amoxicillin-clavulanate"
    ]
   },
   {
@@ -17751,7 +18522,7 @@
     "pi"
    ],
    "alerts": [],
-   "family": "antimicrobial",
+   "family": "other_antibacterials",
    "terms": [
     "co-trimoxazole",
     "cotrimoxazole",
@@ -18029,7 +18800,7 @@
      "text": "Colistimethate doses are written in million IU in the UK, EU and India and in mg colistin base activity (CBA) in the US; 1 million IU is about 33 mg CBA and about 80 mg colistimethate sodium. Write the unit in full and never prescribe in mg of colistimethate sodium."
     }
    ],
-   "family": "antimicrobial",
+   "family": "polymyxins",
    "terms": [
     "colistin",
     "colistimethate",
@@ -18969,6 +19740,118 @@
    ]
   },
   {
+   "id": "daptomycin",
+   "name": "Daptomycin",
+   "class": "Lipopeptide antibiotic",
+   "topics": [],
+   "pd": [
+    "Inserts into the bacterial membrane with calcium and causes rapid loss of its electrical charge."
+   ],
+   "pk": [
+    [
+     "CSF entry",
+     "Poor"
+    ],
+    [
+     "Protein binding",
+     "About 90%"
+    ],
+    [
+     "Excretion",
+     "Kidney, mostly unchanged"
+    ],
+    [
+     "Half-life",
+     "About 8 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Complicated skin infection",
+       "note": null
+      },
+      {
+       "text": "S. aureus bacteraemia and right-sided endocarditis",
+       "note": null
+      },
+      {
+       "text": "Bone and spinal infection with MRSA",
+       "note": "off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Complicated skin infection",
+     "4 mg/kg once daily for 7 to 14 days"
+    ],
+    [
+     "S. aureus bacteraemia, right-sided endocarditis",
+     "6 mg/kg once daily for 2 to 6 weeks; 8 to 10 mg/kg is often used by specialists (off-label)"
+    ],
+    [
+     "Vertebral osteomyelitis or epidural abscess (off-label)",
+     "6 to 8 mg/kg once daily: ask microbiology"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity"
+   ],
+   "interactions": [
+    "Statins: consider pausing",
+    "Falsely raises INR with some reagents: sample just before the dose"
+   ],
+   "adverse": [
+    "Diarrhoea, headache",
+    "Raised CK",
+    "Myopathy and rhabdomyolysis",
+    "Eosinophilic pneumonia",
+    "Peripheral neuropathy",
+    "DRESS"
+   ],
+   "monitor": [
+    "CK weekly; stop if over 1000 U/L with symptoms, or over 2000 U/L",
+    "Kidney function",
+    "New cough or fever after 2 weeks"
+   ],
+   "special": [
+    "Pneumonia: does not work",
+    "Left-sided endocarditis: not established"
+   ],
+   "refs": [
+    "r8_daptomycin"
+   ],
+   "calc": [
+    {
+     "label": "Skin infection: 4 mg/kg once daily",
+     "kind": "dose",
+     "group": "adult",
+     "perKg": 4,
+     "unit": "mg",
+     "conc": 50,
+     "concLabel": "50 mg/mL"
+    },
+    {
+     "label": "S. aureus bacteraemia: 6 mg/kg once daily",
+     "kind": "dose",
+     "group": "adult",
+     "perKg": 6,
+     "unit": "mg",
+     "conc": 50,
+     "concLabel": "50 mg/mL"
+    }
+   ],
+   "alerts": [],
+   "family": "gram_positive",
+   "terms": [
+    "daptomycin"
+   ]
+  },
+  {
    "id": "deflazacort",
    "name": "Deflazacort",
    "class": "Glucocorticoid (oxazoline derivative of prednisolone)",
@@ -19047,6 +19930,122 @@
    "terms": [
     "deflazacort",
     "Emflaza"
+   ]
+  },
+  {
+   "id": "denosumab",
+   "name": "Denosumab",
+   "class": "RANK ligand antibody (bone)",
+   "topics": [
+    "spinal-emergencies"
+   ],
+   "pd": [
+    "Binds RANK ligand, so osteoclasts do not form or work."
+   ],
+   "pk": [
+    [
+     "Route",
+     "Subcutaneous"
+    ],
+    [
+     "Metabolism",
+     "Broken down as a protein; no kidney clearance"
+    ],
+    [
+     "Half-life",
+     "About 25 to 28 days"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Bone metastases from solid tumours",
+       "note": "including spine"
+      },
+      {
+       "text": "Multiple myeloma",
+       "note": null
+      },
+      {
+       "text": "Giant cell tumour of bone",
+       "note": null
+      },
+      {
+       "text": "High calcium in cancer",
+       "note": "after bisphosphonates fail"
+      }
+     ]
+    },
+    {
+     "area": "Endocrine",
+     "items": [
+      {
+       "text": "Osteoporosis",
+       "note": "60 mg product"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Bone metastases or myeloma (120 mg product)",
+     "120 mg every 4 weeks, with calcium and vitamin D"
+    ],
+    [
+     "Giant cell tumour of bone, including spine",
+     "120 mg every 4 weeks, plus 120 mg on days 8 and 15 of the first month"
+    ],
+    [
+     "Osteoporosis (60 mg product)",
+     "60 mg every 6 months, with calcium 1000 mg and vitamin D 400 units daily"
+    ]
+   ],
+   "contra": [
+    "Low calcium until corrected",
+    "Pregnancy (osteoporosis product)"
+   ],
+   "interactions": [
+    "Other calcium-lowering drugs: more low calcium",
+    "Never both denosumab products together"
+   ],
+   "adverse": [
+    "Back, muscle or limb pain",
+    "Tiredness, nausea",
+    "Severe low calcium with seizures or arrhythmia",
+    "Osteonecrosis of the jaw",
+    "Atypical thigh fractures",
+    "Several vertebral fractures after stopping",
+    "Serious infection"
+   ],
+   "monitor": [
+    "Calcium before each dose, and within 2 weeks in kidney disease",
+    "Teeth, thigh pain"
+   ],
+   "special": [
+    "Dental work: finish first"
+   ],
+   "refs": [
+    "r8_denosumab"
+   ],
+   "alerts": [
+    {
+     "type": "dose_unit",
+     "text": "Two products: 120 mg (cancer, every 4 weeks) and 60 mg (osteoporosis, every 6 months)."
+    },
+    {
+     "type": "boxed",
+     "text": "Severe low calcium in advanced kidney disease (osteoporosis product)."
+    },
+    {
+     "type": "pregnancy",
+     "text": "Can harm the fetus."
+    }
+   ],
+   "family": "bone",
+   "terms": [
+    "denosumab"
    ]
   },
   {
@@ -20629,7 +21628,7 @@
     "opd_aha_sp2021"
    ],
    "alerts": [],
-   "family": "supportive",
+   "family": "antiplatelets",
    "terms": [
     "dipyridamole"
    ]
@@ -20756,6 +21755,97 @@
    "family": "vasoactive",
    "terms": [
     "dobutamine"
+   ]
+  },
+  {
+   "id": "domperidone",
+   "name": "Domperidone",
+   "class": "Dopamine D2 antagonist (outside the brain)",
+   "topics": [
+    "pd-treatment"
+   ],
+   "pd": [
+    "Blocks D2 receptors in the gut and the vomiting centre, which lies outside the blood-brain barrier."
+   ],
+   "pk": [
+    [
+     "Brain entry",
+     "Very little"
+    ],
+    [
+     "Metabolism",
+     "Liver, CYP3A4"
+    ],
+    [
+     "Half-life",
+     "7 to 9 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Gastroenterology",
+     "items": [
+      {
+       "text": "Nausea and vomiting",
+       "note": null
+      },
+      {
+       "text": "Gastroparesis",
+       "note": "off-label"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Nausea from levodopa or apomorphine",
+       "note": null
+      },
+      {
+       "text": "Nausea in migraine",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Nausea and vomiting, including with levodopa or apomorphine",
+     "10 mg up to three times daily before meals; maximum 30 mg/day; Usually no longer than 1 week; longer in Parkinson's disease only with ECG review"
+    ]
+   ],
+   "contra": [
+    "Prolonged QT, heart failure or conduction disease",
+    "Prolactinoma",
+    "Gut bleeding, blockage or perforation",
+    "Moderate or severe liver disease"
+   ],
+   "interactions": [
+    "Macrolides, azoles and other CYP3A4 blockers that prolong QT: contraindicated",
+    "Ondansetron, haloperidol, citalopram, amiodarone: more QT risk"
+   ],
+   "adverse": [
+    "Dry mouth",
+    "Breast tenderness or milk",
+    "Ventricular arrhythmia, sudden death",
+    "Movement reactions (rare)"
+   ],
+   "monitor": [
+    "ECG before and after starting if risk factors",
+    "Potassium and magnesium"
+   ],
+   "special": [
+    "Over 60 years",
+    "Low potassium or magnesium"
+   ],
+   "refs": [
+    "r8_domperidone"
+   ],
+   "alerts": [],
+   "family": "antiemetics",
+   "terms": [
+    "domperidone"
    ]
   },
   {
@@ -21104,7 +22194,7 @@
     "pi"
    ],
    "alerts": [],
-   "family": "antimicrobial",
+   "family": "tetracyclines",
    "terms": [
     "doxycycline"
    ]
@@ -21209,7 +22299,7 @@
      "text": "QT prolongation and torsades de pointes, some fatal, at or below recommended doses. ECG before every use; do not give if QTc is above 440 ms (men) or 450 ms (women); monitor for 2–3 h after."
     }
    ],
-   "family": "supportive",
+   "family": "antiemetics",
    "terms": [
     "droperidol"
    ]
@@ -22311,7 +23401,7 @@
      "text": "IIb/IIIa inhibitors are ISMP high-alert medicines. The label excludes stroke within 30 days."
     }
    ],
-   "family": "supportive",
+   "family": "antiplatelets",
    "terms": [
     "eptifibatide"
    ]
@@ -22410,6 +23500,98 @@
    ]
   },
   {
+   "id": "ertapenem",
+   "name": "Ertapenem",
+   "class": "Carbapenem (no Pseudomonas cover)",
+   "topics": [],
+   "pd": [
+    "Blocks bacterial cell-wall synthesis and resists most beta-lactamases, including ESBL."
+   ],
+   "pk": [
+    [
+     "CSF entry",
+     "Poor"
+    ],
+    [
+     "Protein binding",
+     "About 95%"
+    ],
+    [
+     "Excretion",
+     "Kidney"
+    ],
+    [
+     "Half-life",
+     "About 4 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Complicated abdominal and pelvic infection",
+       "note": null
+      },
+      {
+       "text": "Complicated urinary infection",
+       "note": "including ESBL organisms"
+      },
+      {
+       "text": "Community pneumonia and diabetic foot infection",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Prophylaxis in colorectal surgery",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Abdominal, urinary, pelvic, skin infection or pneumonia",
+     "1 g once daily"
+    ]
+   ],
+   "contra": [
+    "Severe allergy to any beta-lactam",
+    "IM form: allergy to lidocaine-type anaesthetics"
+   ],
+   "interactions": [
+    "Valproate: level falls within a day or two and seizures return; use another antibiotic",
+    "Probenecid raises its level"
+   ],
+   "adverse": [
+    "Diarrhoea, nausea",
+    "Vein irritation, headache",
+    "Seizures and encephalopathy, most in kidney impairment",
+    "Anaphylaxis",
+    "C. difficile colitis"
+   ],
+   "monitor": [
+    "Kidney function",
+    "New confusion or jerks"
+   ],
+   "special": [
+    "Epilepsy or brain lesion",
+    "Meningitis: do not use"
+   ],
+   "refs": [
+    "r8_ertapenem"
+   ],
+   "alerts": [],
+   "family": "carbapenems",
+   "terms": [
+    "ertapenem"
+   ]
+  },
+  {
    "id": "erythromycin",
    "name": "Erythromycin (IV, prokinetic and antibiotic)",
    "class": "Macrolide antibiotic; motilin receptor agonist",
@@ -22505,7 +23687,7 @@
      "text": "Never give IV erythromycin as a push injection; give it by infusion."
     }
    ],
-   "family": "antimicrobial",
+   "family": "macrolides",
    "terms": [
     "erythromycin"
    ]
@@ -22755,6 +23937,102 @@
    "family": "vascular",
    "terms": [
     "esmolol"
+   ]
+  },
+  {
+   "id": "esomeprazole",
+   "name": "Esomeprazole",
+   "class": "Proton pump inhibitor",
+   "topics": [],
+   "pd": [
+    "Permanently blocks the acid pump in stomach parietal cells."
+   ],
+   "pk": [
+    [
+     "Metabolism",
+     "Liver, CYP2C19 and CYP3A4"
+    ],
+    [
+     "Half-life",
+     "About 1 to 1.5 h; effect lasts over 24 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Gastroenterology",
+     "items": [
+      {
+       "text": "Reflux oesophagitis",
+       "note": null
+      },
+      {
+       "text": "Peptic ulcer, H. pylori and NSAID ulcers",
+       "note": null
+      },
+      {
+       "text": "Bleeding ulcer after endoscopy",
+       "note": "IV"
+      }
+     ]
+    },
+    {
+     "area": "Critical care and anaesthesia",
+     "items": [
+      {
+       "text": "Stress ulcer prevention",
+       "note": "high-risk patients"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Reflux oesophagitis when tablets are not possible",
+     "20 or 40 mg once daily, for up to 10 days"
+    ],
+    [
+     "After endoscopic treatment of a bleeding ulcer",
+     "80 mg over 30 minutes, then 8 mg/hour for 71.5 hours"
+    ],
+    [
+     "Reflux or ulcer healing",
+     "20 to 40 mg once daily, before food"
+    ],
+    [
+     "Stress ulcer prevention in the ICU (off-label)",
+     "40 mg once daily while risk factors last"
+    ]
+   ],
+   "contra": [
+    "PPI hypersensitivity"
+   ],
+   "interactions": [
+    "Clopidogrel: weaker effect; avoid",
+    "Raises phenytoin, diazepam and citalopram",
+    "Methotrexate: slower clearance",
+    "Rifampicin lowers its level"
+   ],
+   "adverse": [
+    "Headache, diarrhoea, nausea",
+    "C. difficile infection",
+    "Low magnesium, with seizures",
+    "Kidney inflammation",
+    "Fractures and low B12 with long use"
+   ],
+   "monitor": [
+    "Magnesium in long use",
+    "Need for it at each ward round"
+   ],
+   "special": [
+    "Stop when the reason has gone"
+   ],
+   "refs": [
+    "r8_esomeprazole"
+   ],
+   "alerts": [],
+   "family": "acid",
+   "terms": [
+    "esomeprazole"
    ]
   },
   {
@@ -23426,7 +24704,7 @@
     "pi"
    ],
    "alerts": [],
-   "family": "supportive",
+   "family": "acid",
    "terms": [
     "famotidine"
    ]
@@ -24052,7 +25330,7 @@
     "r7_fluclox"
    ],
    "alerts": [],
-   "family": "antimicrobial",
+   "family": "penicillins",
    "terms": [
     "flucloxacillin"
    ]
@@ -24218,7 +25496,7 @@
      "text": "Diflucan (fluconazole) has been confused with Diprivan (propofol) (ISMP)."
     }
    ],
-   "family": "antimicrobial",
+   "family": "antifungals",
    "terms": [
     "fluconazole"
    ]
@@ -24311,7 +25589,7 @@
      "text": "Extreme caution in kidney impairment: the drug builds up and suppresses the marrow. Measure levels."
     }
    ],
-   "family": "antimicrobial",
+   "family": "antifungals",
    "terms": [
     "flucytosine",
     "5-FC"
@@ -25024,7 +26302,7 @@
      "text": "Kidney injury, and seizures from low calcium, magnesium or potassium. Hydrate and adjust every dose."
     }
    ],
-   "family": "antimicrobial",
+   "family": "antivirals",
    "terms": [
     "foscarnet"
    ]
@@ -25492,7 +26770,7 @@
      "text": "The brand Lasix has been confused with Luvox (fluvoxamine) and Wakix (pitolisant) (ISMP)."
     }
    ],
-   "family": "fluids",
+   "family": "diuretics",
    "terms": [
     "furosemide",
     "frusemide",
@@ -25920,7 +27198,7 @@
      "text": "Haematological toxicity, and potential carcinogenicity and teratogenicity. Do not start with very low neutrophils, platelets or haemoglobin; contraception for 30 days (women) and 90 days (men) after."
     }
    ],
-   "family": "antimicrobial",
+   "family": "antivirals",
    "terms": [
     "ganciclovir",
     "Cymevene"
@@ -26020,7 +27298,7 @@
      "text": "Nephrotoxicity and irreversible ototoxicity, with other neurotoxicity. Monitor levels, kidney function and hearing; avoid other nephrotoxic drugs and potent diuretics."
     }
    ],
-   "family": "antimicrobial",
+   "family": "aminoglycosides",
    "terms": [
     "gentamicin"
    ]
@@ -26219,6 +27497,115 @@
     "25% dextrose",
     "IV glucose",
     "D50"
+   ]
+  },
+  {
+   "id": "glycerol",
+   "name": "Glycerol (glycerin)",
+   "class": "Osmotic agent (trihydric alcohol)",
+   "topics": [],
+   "pd": [
+    "Raises blood osmolality and draws water out of brain and eye. Some enters the brain and is used as fuel, which may blunt its effect."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "IV within minutes; oral 10 to 30 min"
+    ],
+    [
+     "Metabolism",
+     "Liver, mostly to glucose"
+    ],
+    [
+     "Half-life",
+     "About 30 to 45 min"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurocritical care",
+     "items": [
+      {
+       "text": "Cerebral oedema and raised ICP",
+       "note": "off-label; limited evidence"
+      }
+     ]
+    },
+    {
+     "area": "Ophthalmology",
+     "items": [
+      {
+       "text": "Acute angle-closure glaucoma",
+       "note": "short term, by mouth"
+      }
+     ]
+    },
+    {
+     "area": "Gastroenterology",
+     "items": [
+      {
+       "text": "Constipation",
+       "note": "suppository"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Cerebral oedema or raised ICP (off-label, unit protocol) (IV infusion, 10% solution)",
+     "Trials mostly used 500 mL (50 g) once daily over 4 to 6 hours, for up to 6 to 10 days; Give slowly: fast or stronger infusions break down red cells"
+    ],
+    [
+     "Cerebral oedema or raised ICP (off-label, unit protocol) (Oral or nasogastric)",
+     "About 30 mL three or four times daily is used in some units; no trial supports a set dose"
+    ],
+    [
+     "Acute angle-closure glaucoma, short term",
+     "1 to 1.5 g/kg once, before surgery or laser"
+    ],
+    [
+     "Constipation",
+     "One 4 g suppository when needed"
+    ]
+   ],
+   "contra": [
+    "Anuria, severe dehydration or pulmonary oedema",
+    "Active intracranial bleeding outside surgery is a listed bar for osmotic agents on some labels"
+   ],
+   "interactions": [
+    "Other osmotic agents and loop diuretics: more dehydration",
+    "Insulin and other diabetes medicines: glucose rises"
+   ],
+   "adverse": [
+    "Nausea, vomiting, headache (oral)",
+    "High blood glucose",
+    "Haemolysis with blood in the urine (IV)",
+    "Kidney injury",
+    "Hyperosmolar state",
+    "Fluid overload",
+    "Rebound rise in ICP"
+   ],
+   "monitor": [
+    "Urine colour, haemoglobin and creatinine",
+    "Glucose, sodium and osmolality",
+    "Fluid balance"
+   ],
+   "special": [
+    "Diabetes",
+    "Heart or kidney failure"
+   ],
+   "refs": [
+    "r8_glycerol"
+   ],
+   "alerts": [
+    {
+     "type": "route",
+     "text": "IV use needs a sterile product made for infusion. Fast or concentrated infusion causes haemolysis."
+    }
+   ],
+   "family": "osmotic",
+   "terms": [
+    "glycerol"
    ]
   },
   {
@@ -26557,7 +27944,7 @@
     "pi"
    ],
    "alerts": [],
-   "family": "supportive",
+   "family": "antiemetics",
    "terms": [
     "granisetron"
    ]
@@ -29721,7 +31108,7 @@
     "pi"
    ],
    "alerts": [],
-   "family": "supportive",
+   "family": "laxatives",
    "terms": [
     "lactulose"
    ]
@@ -30870,7 +32257,7 @@
      "text": "levoFLOXacin can be confused with levETIRAcetam (ISMP). Check the indication."
     }
    ],
-   "family": "antimicrobial",
+   "family": "quinolones",
    "terms": [
     "levofloxacin"
    ]
@@ -31371,7 +32758,7 @@
      "text": "Zyvox (linezolid) has been confused with Zovirax (aciclovir) (ISMP). Use the generic name."
     }
    ],
-   "family": "antimicrobial",
+   "family": "gram_positive",
    "terms": [
     "linezolid"
    ]
@@ -31957,6 +33344,89 @@
    "family": "sedation",
    "terms": [
     "lorazepam"
+   ]
+  },
+  {
+   "id": "macrogol",
+   "name": "Macrogol 3350 (polyethylene glycol)",
+   "class": "Osmotic laxative",
+   "topics": [],
+   "pd": [
+    "Holds water in the bowel, softening and enlarging the stool."
+   ],
+   "pk": [
+    [
+     "Absorption",
+     "Almost none"
+    ],
+    [
+     "Onset",
+     "1 to 3 days"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Gastroenterology",
+     "items": [
+      {
+       "text": "Chronic constipation",
+       "note": null
+      },
+      {
+       "text": "Faecal impaction",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Neurogenic bowel and opioid constipation",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Constipation",
+     "1 to 3 sachets daily in divided doses, each in 125 mL water; Long term: 1 to 2 sachets daily"
+    ],
+    [
+     "Faecal impaction",
+     "8 sachets in 1 litre of water within 6 hours, daily for up to 3 days"
+    ]
+   ],
+   "contra": [
+    "Bowel obstruction or perforation, ileus",
+    "Severe inflammatory bowel disease, toxic megacolon"
+   ],
+   "interactions": [
+    "Starch-based thickeners turn thin: aspiration risk in dysphagia",
+    "Antiepileptic absorption may fall briefly during impaction doses"
+   ],
+   "adverse": [
+    "Bloating, cramps, diarrhoea",
+    "Nausea",
+    "Electrolyte disturbance with impaction doses",
+    "Aspiration if swallowing is unsafe"
+   ],
+   "monitor": [
+    "Bowel chart",
+    "Electrolytes in impaction treatment"
+   ],
+   "special": [
+    "Dysphagia or reduced consciousness: give by tube",
+    "Heart failure: not more than 2 sachets in an hour"
+   ],
+   "refs": [
+    "r8_macrogol"
+   ],
+   "alerts": [],
+   "family": "laxatives",
+   "terms": [
+    "macrogol"
    ]
   },
   {
@@ -32614,7 +34084,7 @@
     "pi"
    ],
    "alerts": [],
-   "family": "antimicrobial",
+   "family": "carbapenems",
    "terms": [
     "meropenem"
    ]
@@ -33377,7 +34847,7 @@
      "text": "Tardive dyskinesia, which may be irreversible. Avoid more than 12 weeks of treatment (US); the UK and EU limit use to 5 days and 30 mg a day."
     }
    ],
-   "family": "migraine",
+   "family": "antiemetics",
    "terms": [
     "metoclopramide"
    ]
@@ -33627,7 +35097,7 @@
      "text": "Metronidazole is carcinogenic in mice and rats. Avoid unnecessary use and keep to the indicated conditions."
     }
    ],
-   "family": "antimicrobial",
+   "family": "other_antibacterials",
    "terms": [
     "metronidazole"
    ]
@@ -34138,6 +35608,100 @@
    "family": "vasoactive",
    "terms": [
     "milrinone"
+   ]
+  },
+  {
+   "id": "minocycline",
+   "name": "Minocycline",
+   "class": "Tetracycline antibiotic",
+   "topics": [],
+   "pd": [
+    "Binds the bacterial 30S ribosome and stops protein synthesis."
+   ],
+   "pk": [
+    [
+     "CSF entry",
+     "Better than other tetracyclines"
+    ],
+    [
+     "Metabolism",
+     "Liver"
+    ],
+    [
+     "Half-life",
+     "11 to 23 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Skin and soft-tissue infection",
+       "note": null
+      },
+      {
+       "text": "Atypical and rickettsial infection",
+       "note": null
+      },
+      {
+       "text": "Acinetobacter infection",
+       "note": "IV; by sensitivity"
+      }
+     ]
+    },
+    {
+     "area": "Dermatology",
+     "items": [
+      {
+       "text": "Acne",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Usual infections",
+     "200 mg once, then 100 mg every 12 hours; IV maximum 400 mg in 24 hours"
+    ]
+   ],
+   "contra": [
+    "Tetracycline allergy"
+   ],
+   "interactions": [
+    "Isotretinoin and other retinoids: more raised ICP",
+    "Antacids, iron and calcium block absorption",
+    "Warfarin: INR may rise"
+   ],
+   "adverse": [
+    "Dizziness, vertigo",
+    "Nausea",
+    "Skin or gum darkening with long use",
+    "Raised ICP with visual loss",
+    "Autoimmune hepatitis or lupus",
+    "DRESS"
+   ],
+   "monitor": [
+    "Headache or blurred vision: check for papilloedema",
+    "Liver tests and ANA in long courses"
+   ],
+   "special": [
+    "Past idiopathic intracranial hypertension",
+    "Children under 8 years"
+   ],
+   "refs": [
+    "r8_minocin"
+   ],
+   "alerts": [
+    {
+     "type": "pregnancy",
+     "text": "Affects fetal teeth and bone."
+    }
+   ],
+   "family": "tetracyclines",
+   "terms": [
+    "minocycline"
    ]
   },
   {
@@ -36749,7 +38313,7 @@
     "pi"
    ],
    "alerts": [],
-   "family": "supportive",
+   "family": "antiemetics",
    "terms": [
     "ondansetron"
    ]
@@ -37086,7 +38650,7 @@
     "r7_oxybutynin"
    ],
    "alerts": [],
-   "family": "supportive",
+   "family": "bladder",
    "terms": [
     "oxybutynin"
    ]
@@ -37326,7 +38890,7 @@
      "text": "0.075 mg for surgery but 0.25 mg for chemotherapy; children's doses are in micrograms/kg."
     }
    ],
-   "family": "supportive",
+   "family": "antiemetics",
    "terms": [
     "palonosetron"
    ]
@@ -37603,7 +39167,7 @@
      "text": "Protonix (pantoprazole) has been confused with protamine (ISMP), a real risk in neurosurgical theatres and ICUs. Also confused with Lotronex."
     }
    ],
-   "family": "supportive",
+   "family": "acid",
    "terms": [
     "pantoprazole"
    ]
@@ -39282,7 +40846,7 @@
     "pi"
    ],
    "alerts": [],
-   "family": "antimicrobial",
+   "family": "penicillins",
    "terms": [
     "piperacillin-tazobactam",
     "piperacillin/tazobactam",
@@ -39531,9 +41095,108 @@
      "text": "Dosed in units: 10,000 units is about 1 mg. Not interchangeable with colistin, whose units differ."
     }
    ],
-   "family": "antimicrobial",
+   "family": "polymyxins",
    "terms": [
     "polymyxin B"
+   ]
+  },
+  {
+   "id": "posaconazole",
+   "name": "Posaconazole",
+   "class": "Triazole antifungal (broad spectrum)",
+   "topics": [],
+   "pd": [
+    "Blocks fungal lanosterol demethylase, stopping ergosterol production."
+   ],
+   "pk": [
+    [
+     "CSF entry",
+     "Low but useful in case reports"
+    ],
+    [
+     "Metabolism",
+     "Liver, UGT; strong CYP3A4 blocker"
+    ],
+    [
+     "Half-life",
+     "About 26 to 31 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Invasive aspergillosis",
+       "note": null
+      },
+      {
+       "text": "Mucormycosis",
+       "note": "off-label; step-down or salvage"
+      }
+     ]
+    },
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Prevention in severe neutropenia or graft-versus-host disease",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Invasive aspergillosis",
+     "300 mg twice on day 1, then 300 mg once daily for 6 to 12 weeks"
+    ],
+    [
+     "Mucormycosis, after or with amphotericin (off-label)",
+     "300 mg twice on day 1, then 300 mg once daily"
+    ],
+    [
+     "Prevention in severe immunosuppression",
+     "300 mg twice on day 1, then 300 mg once daily"
+    ]
+   ],
+   "contra": [
+    "Azole allergy",
+    "The drugs named above as contraindicated"
+   ],
+   "interactions": [
+    "Vincristine: severe neurotoxicity; only if no alternative",
+    "Phenytoin and rifabutin lower its level: avoid",
+    "Statins (simvastatin, atorvastatin), ergots and sirolimus: contraindicated",
+    "Raises midazolam, fentanyl, tacrolimus"
+   ],
+   "adverse": [
+    "Nausea, diarrhoea",
+    "Low potassium",
+    "Headache",
+    "Liver injury",
+    "QT prolongation",
+    "High blood pressure with low potassium (pseudoaldosteronism)"
+   ],
+   "monitor": [
+    "Trough after 5 to 7 days: above 1 mg/L for treatment",
+    "Potassium, magnesium, ECG, liver tests"
+   ],
+   "special": [
+    "QT prolongation or low potassium or magnesium"
+   ],
+   "refs": [
+    "r8_posaconazole"
+   ],
+   "alerts": [
+    {
+     "type": "dose_unit",
+     "text": "Tablets and suspension are not interchangeable."
+    }
+   ],
+   "family": "antifungals",
+   "terms": [
+    "posaconazole"
    ]
   },
   {
@@ -40004,7 +41667,7 @@
      "text": "Significant, sometimes fatal, bleeding. Contraindicated after TIA or stroke; generally not recommended at 75 years or over; stop at least 7 days before surgery where possible."
     }
    ],
-   "family": "supportive",
+   "family": "antiplatelets",
    "terms": [
     "prasugrel",
     "Effient"
@@ -40732,7 +42395,7 @@
      "text": "Older patients with dementia-related psychosis treated with antipsychotics, including prochlorperazine, have a higher risk of death. Not approved for dementia-related psychosis."
     }
    ],
-   "family": "migraine",
+   "family": "antiemetics",
    "terms": [
     "prochlorperazine"
    ]
@@ -41965,6 +43628,187 @@
    "family": "delirium",
    "terms": [
     "quetiapine"
+   ]
+  },
+  {
+   "id": "rabies-immunoglobulin",
+   "name": "Rabies immunoglobulin",
+   "class": "Specific immunoglobulin (passive immunisation)",
+   "topics": [],
+   "pd": [
+    "Neutralises rabies virus in the wound before it enters nerve endings."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "Immediate, at the wound"
+    ],
+    [
+     "Half-life",
+     "Human about 21 days; equine about 14 days"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Category III rabies exposure",
+       "note": "with the first vaccine dose, if not vaccinated before"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Category III exposure, not vaccinated before",
+     "Human (HRIG): up to 20 IU/kg; Equine (ERIG): up to 40 IU/kg; As soon as possible, and no later than day 7 after the first vaccine dose"
+    ]
+   ],
+   "contra": [
+    "Previous full rabies vaccination",
+    "More than 7 days after the first vaccine dose"
+   ],
+   "interactions": [
+    "More than the calculated dose weakens the vaccine response",
+    "Live vaccines (measles, varicella): delay by about 3 to 4 months after HRIG"
+   ],
+   "adverse": [
+    "Pain and swelling at the wound",
+    "Mild fever",
+    "Anaphylaxis (more with equine)",
+    "Serum sickness about a week later (equine)",
+    "Compartment syndrome if too much is forced into a finger or toe"
+   ],
+   "monitor": [
+    "Watch for 30 to 60 minutes after ERIG",
+    "Finger and toe circulation"
+   ],
+   "special": [
+    "Horse allergy or past horse serum: use human product or monoclonal antibody"
+   ],
+   "refs": [
+    "r8_who_rabies",
+    "r8_ncdc_rabies"
+   ],
+   "calc": [
+    {
+     "label": "Human product (HRIG): up to 20 IU/kg, once",
+     "kind": "dose",
+     "group": "both",
+     "perKg": 20,
+     "unit": "IU",
+     "conc": 150,
+     "concLabel": "150 IU/mL (some vials are 300 IU/mL)"
+    },
+    {
+     "label": "Equine product (ERIG): up to 40 IU/kg, once",
+     "kind": "dose",
+     "group": "both",
+     "perKg": 40,
+     "unit": "IU",
+     "conc": 300,
+     "concLabel": "300 IU/mL (some vials are 200 IU/mL)"
+    }
+   ],
+   "alerts": [
+    {
+     "type": "dose_unit",
+     "text": "Human 20 IU/kg, equine 40 IU/kg. Mixing them up halves or doubles the dose."
+    }
+   ],
+   "family": "immuno",
+   "terms": [
+    "rabies immunoglobulin"
+   ]
+  },
+  {
+   "id": "rabies-vaccine",
+   "name": "Rabies vaccine (anti-rabies vaccine)",
+   "class": "Inactivated viral vaccine (cell culture)",
+   "topics": [],
+   "pd": [
+    "Killed rabies virus makes the body produce neutralising antibody before the virus travels along nerves to the brain."
+   ],
+   "pk": [
+    [
+     "Antibody appears",
+     "About 7 to 14 days after the first dose"
+    ],
+    [
+     "Why immunoglobulin is added",
+     "It covers that first gap"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Prevention of rabies after an animal bite or scratch",
+       "note": "categories II and III"
+      },
+      {
+       "text": "Prevention before exposure",
+       "note": "vets, laboratory staff, animal handlers, some travellers"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "After exposure, not vaccinated before (Intradermal (India, updated Thai Red Cross))",
+     "0.1 mL at 2 sites on days 0, 3, 7 and 28 (2-2-2-0-2)"
+    ],
+    [
+     "After exposure, not vaccinated before (IM (Essen))",
+     "1 full vial on days 0, 3, 7, 14 and 28"
+    ],
+    [
+     "After exposure, fully vaccinated before",
+     "1 dose on day 0 and day 3; no immunoglobulin"
+    ],
+    [
+     "Before exposure (vets, laboratory and animal workers)",
+     "India: 1 dose on days 0, 7 and 21 or 28; WHO 2018: days 0 and 7"
+    ]
+   ],
+   "contra": [
+    "None after exposure"
+   ],
+   "interactions": [
+    "Immunosuppressants and steroids weaken the response: use the full IM course, add immunoglobulin and check antibody",
+    "Never in the same syringe or site as rabies immunoglobulin"
+   ],
+   "adverse": [
+    "Pain, redness and itch at the site",
+    "Headache, fever, tiredness",
+    "Anaphylaxis (rare)",
+    "Guillain-Barré syndrome (very rare reports)"
+   ],
+   "monitor": [
+    "That every dose is given on time",
+    "Observe the dog or cat for 10 days; stop if it stays healthy and local policy allows",
+    "Antibody level in immunosuppressed patients"
+   ],
+   "special": [
+    "Immunosuppressed patients: intramuscular route and expert advice",
+    "Severe allergy to a past dose: give with resuscitation ready, or change brand type"
+   ],
+   "refs": [
+    "r8_ncdc_rabies",
+    "r8_who_rabies"
+   ],
+   "alerts": [
+    {
+     "type": "route",
+     "text": "Deltoid or outer thigh, never the buttock."
+    }
+   ],
+   "family": "immuno",
+   "terms": [
+    "rabies vaccine",
+    "anti-rabies vaccine"
    ]
   },
   {
@@ -43675,6 +45519,101 @@
    ]
   },
   {
+   "id": "rosuvastatin",
+   "name": "Rosuvastatin",
+   "class": "HMG-CoA reductase inhibitor (statin)",
+   "topics": [
+    "stroke-secondary"
+   ],
+   "pd": [
+    "Blocks cholesterol production in the liver, which then clears more LDL from blood."
+   ],
+   "pk": [
+    [
+     "Metabolism",
+     "Little, CYP2C9"
+    ],
+    [
+     "Excretion",
+     "Mostly faeces"
+    ],
+    [
+     "Half-life",
+     "About 19 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Raised LDL cholesterol",
+       "note": null
+      },
+      {
+       "text": "Prevention of heart attack and stroke",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Prevention after ischaemic stroke or TIA",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Raised cholesterol; prevention after stroke or heart disease",
+     "5 to 40 mg once daily, any time of day; Asian patients: start 5 mg; weigh risk before going above 20 mg"
+    ]
+   ],
+   "contra": [
+    "Acute liver failure or decompensated cirrhosis"
+   ],
+   "interactions": [
+    "Ciclosporin: maximum 5 mg",
+    "Gemfibrozil: avoid; otherwise maximum 10 mg",
+    "Antacids: 2 hours apart",
+    "Warfarin: INR rises"
+   ],
+   "adverse": [
+    "Muscle aches, headache",
+    "Nausea, constipation",
+    "Rhabdomyolysis",
+    "Liver injury",
+    "New diabetes",
+    "Protein in urine at 40 mg",
+    "Immune-mediated myopathy; worsening myasthenia (rare)"
+   ],
+   "monitor": [
+    "LDL at 4 to 12 weeks",
+    "CK only if muscle symptoms",
+    "Liver tests at baseline"
+   ],
+   "special": [
+    "Hypothyroidism, older age, kidney disease",
+    "Recent lobar brain haemorrhage: weigh benefit"
+   ],
+   "refs": [
+    "r8_rosuvastatin"
+   ],
+   "alerts": [
+    {
+     "type": "pregnancy",
+     "text": "Stop in pregnancy for most patients."
+    }
+   ],
+   "family": "lipid",
+   "terms": [
+    "rosuvastatin"
+   ]
+  },
+  {
    "id": "rotigotine",
    "name": "Rotigotine",
    "class": "Dopamine agonist (transdermal patch)",
@@ -44770,6 +46709,94 @@
    ]
   },
   {
+   "id": "solifenacin",
+   "name": "Solifenacin",
+   "class": "Antimuscarinic (bladder, M3-selective)",
+   "topics": [],
+   "pd": [
+    "Blocks M3 receptors on bladder muscle, so it contracts less during filling."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 90%"
+    ],
+    [
+     "Metabolism",
+     "Liver, CYP3A4"
+    ],
+    [
+     "Half-life",
+     "45 to 68 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Urology",
+     "items": [
+      {
+       "text": "Overactive bladder",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Neurogenic detrusor overactivity",
+       "note": "off-label in adults"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Overactive bladder",
+     "5 mg once daily; 10 mg if needed and tolerated"
+    ],
+    [
+     "Neurogenic detrusor overactivity (off-label)",
+     "5 to 10 mg once daily, often with intermittent catheterisation"
+    ]
+   ],
+   "contra": [
+    "Urinary or gastric retention",
+    "Uncontrolled narrow-angle glaucoma",
+    "Myasthenia gravis (UK label)"
+   ],
+   "interactions": [
+    "Strong CYP3A4 blockers (ketoconazole, clarithromycin): maximum 5 mg",
+    "Other anticholinergics: additive",
+    "Cholinesterase inhibitors: oppose each other"
+   ],
+   "adverse": [
+    "Dry mouth, constipation",
+    "Blurred vision",
+    "Urinary retention",
+    "Confusion",
+    "QT prolongation",
+    "Angioedema",
+    "Bowel obstruction"
+   ],
+   "monitor": [
+    "Residual volume",
+    "Bowels, cognition"
+   ],
+   "special": [
+    "Dementia",
+    "Long QT"
+   ],
+   "refs": [
+    "r8_solifenacin"
+   ],
+   "alerts": [],
+   "family": "bladder",
+   "terms": [
+    "solifenacin"
+   ]
+  },
+  {
    "id": "sufentanil",
    "name": "Sufentanil",
    "class": "Potent synthetic mu-opioid agonist (phenylpiperidine)",
@@ -45716,7 +47743,7 @@
      "text": "Not for intraventricular use: seizures reported."
     }
    ],
-   "family": "antimicrobial",
+   "family": "gram_positive",
    "terms": [
     "teicoplanin"
    ]
@@ -46794,10 +48821,102 @@
      "text": "Brilinta (ticagrelor) was confused with Brintellix (vortioxetine), which led to that antidepressant being renamed Trintellix."
     }
    ],
-   "family": "supportive",
+   "family": "antiplatelets",
    "terms": [
     "ticagrelor",
     "Brilinta"
+   ]
+  },
+  {
+   "id": "tigecycline",
+   "name": "Tigecycline",
+   "class": "Glycylcycline antibiotic (reserve)",
+   "topics": [],
+   "pd": [
+    "Binds the bacterial 30S ribosome and avoids the usual tetracycline resistance pumps."
+   ],
+   "pk": [
+    [
+     "CSF entry",
+     "Poor"
+    ],
+    [
+     "Tissue spread",
+     "Very wide; low blood level"
+    ],
+    [
+     "Excretion",
+     "Bile"
+    ],
+    [
+     "Half-life",
+     "About 42 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Complicated abdominal infection",
+       "note": null
+      },
+      {
+       "text": "Complicated skin infection",
+       "note": null
+      },
+      {
+       "text": "Community-acquired pneumonia",
+       "note": "when nothing else is suitable"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Complicated abdominal or skin infection",
+     "100 mg once, then 50 mg every 12 hours; Twice these doses are used by specialists for resistant organisms (off-label)"
+    ]
+   ],
+   "contra": [
+    "Hypersensitivity, including to tetracyclines"
+   ],
+   "interactions": [
+    "Warfarin: check INR",
+    "Ciclosporin and tacrolimus: levels rise"
+   ],
+   "adverse": [
+    "Nausea and vomiting in about a quarter",
+    "Diarrhoea",
+    "Higher overall mortality",
+    "Low fibrinogen and bleeding",
+    "Pancreatitis",
+    "Liver injury"
+   ],
+   "monitor": [
+    "Fibrinogen and clotting tests before and during treatment",
+    "Liver tests, lipase if abdominal pain"
+   ],
+   "special": [
+    "Bacteraemia: blood levels are low",
+    "Ventilator pneumonia: worse outcomes"
+   ],
+   "refs": [
+    "r8_tigecycline"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Higher all-cause mortality than other antibiotics."
+    },
+    {
+     "type": "pregnancy",
+     "text": "Affects fetal teeth and bone."
+    }
+   ],
+   "family": "tetracyclines",
+   "terms": [
+    "tigecycline"
    ]
   },
   {
@@ -46890,7 +49009,7 @@
      "text": "IV antiplatelet (glycoprotein IIb/IIIa) agents are ISMP high-alert medicines."
     }
    ],
-   "family": "supportive",
+   "family": "antiplatelets",
    "terms": [
     "tirofiban",
     "Aggrastat"
@@ -48193,7 +50312,7 @@
     "sa_aaohns_bell"
    ],
    "alerts": [],
-   "family": "antimicrobial",
+   "family": "antivirals",
    "terms": [
     "valaciclovir",
     "valacyclovir"
@@ -48340,7 +50459,7 @@
     "pi"
    ],
    "alerts": [],
-   "family": "antimicrobial",
+   "family": "gram_positive",
    "terms": [
     "vancomycin"
    ]
@@ -49292,7 +51411,7 @@
     "pi"
    ],
    "alerts": [],
-   "family": "antimicrobial",
+   "family": "antifungals",
    "terms": [
     "voriconazole",
     "VFEND"
@@ -49645,7 +51764,7 @@
      "text": "Can harm the fetus and stays in bone for years."
     }
    ],
-   "family": "supportive",
+   "family": "bone",
    "terms": [
     "zoledronic acid",
     "zoledronate"

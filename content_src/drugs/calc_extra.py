@@ -79,4 +79,19 @@ CALC = {
         R("Intubation: 0.06–0.1 mg/kg IV", "dose", "adult", perKg=[0.06, 0.1], unit="mg", conc=2, concLabel="2 mg/mL (some ampoules are 1 mg/mL)"),
         R("Top-up: 0.01 mg/kg IV, guided by train-of-four", "dose", "adult", perKg=0.01, unit="mg", conc=2, concLabel="2 mg/mL (some ampoules are 1 mg/mL)"),
     ],
+    "rabies-immunoglobulin": [
+        R("Human product (HRIG): up to 20 IU/kg, once", "dose", "both", perKg=20, unit="IU", conc=150, concLabel="150 IU/mL (some vials are 300 IU/mL)"),
+        R("Equine product (ERIG): up to 40 IU/kg, once", "dose", "both", perKg=40, unit="IU", conc=300, concLabel="300 IU/mL (some vials are 200 IU/mL)"),
+    ],
+    "daptomycin": [
+        R("Skin infection: 4 mg/kg once daily", "dose", "adult", perKg=4, unit="mg", conc=50, concLabel="50 mg/mL"),
+        R("S. aureus bacteraemia: 6 mg/kg once daily", "dose", "adult", perKg=6, unit="mg", conc=50, concLabel="50 mg/mL"),
+    ],
+    "cangrelor": [
+        R("Coronary intervention: bolus 30 micrograms/kg", "dose", "adult", perKg=0.03, unit="mg", conc=0.2, concLabel="0.2 mg/mL (50 mg in 250 mL)"),
+        R("Coronary intervention: 4 micrograms/kg/min", "hourly", "adult", perKg=0.24, unit="mg/h", conc=0.2, concLabel="0.2 mg/mL (50 mg in 250 mL)"),
+    ],
+    "ceftazidime-avibactam": [
+        R("2 to 17 years, normal kidneys: 62.5 mg/kg every 8 hours (maximum 2.5 g)", "dose", "paediatric", perKg=62.5, unit="mg", conc=209.1, concLabel="209 mg/mL of both drugs together (167.3 + 41.8), then diluted", max=2500),
+    ],
 }

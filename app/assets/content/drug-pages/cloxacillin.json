@@ -1,0 +1,114 @@
+{
+ "summary": "India's usual first choice for methicillin-sensitive Staphylococcus aureus (MSSA): skin, bone, spine and bloodstream infection. Equivalent to flucloxacillin. No action against MRSA.",
+ "adult": [
+  {
+   "for": "Usual infections",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "250 to 500 mg every 6 hours on an empty stomach"
+     ]
+    },
+    {
+     "route": "IV or IM",
+     "lines": [
+      "250 to 500 mg every 6 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Severe infection: bone, spine, endocarditis, bacteraemia",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g every 6 hours (MSF guide)",
+      "Up to 2 g every 4 hours is used for endocarditis or brain infection: ask microbiology"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Usual infections, up to 20 kg",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "25 to 50 mg/kg/day in 4 doses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Severe infection, over 1 month",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "25 to 50 mg/kg every 6 hours, maximum 2 g per dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No change usually needed"
+ ],
+ "hepatic": [
+  "Lower the dose in combined severe liver and kidney disease"
+ ],
+ "pregnancy": [
+  "Used when needed"
+ ],
+ "lactation": [
+  "Compatible"
+ ],
+ "moa": "Blocks bacterial cell-wall cross-linking and resists staphylococcal penicillinase.",
+ "adverse": {
+  "common": [
+   "Nausea, diarrhoea",
+   "Rash",
+   "Vein irritation"
+  ],
+  "serious": [
+   "Anaphylaxis",
+   "Hepatitis or cholestatic jaundice",
+   "Kidney inflammation",
+   "Low neutrophils in long courses",
+   "Seizures at very high doses"
+  ]
+ },
+ "interactions": [
+  "Probenecid raises its level",
+  "Warfarin: INR may fall",
+  "Methotrexate: cleared more slowly"
+ ],
+ "contra": [
+  "Penicillin allergy"
+ ],
+ "cautions": [
+  "Past jaundice with a penicillin",
+  "Newborns: may displace bilirubin"
+ ],
+ "admin": [
+  "Oral: 1 hour before or 2 hours after food",
+  "IV over 30 to 60 minutes"
+ ],
+ "monitor": [
+  "Blood count and liver tests weekly in long courses",
+  "Repeat blood cultures in bacteraemia"
+ ],
+ "refs": [
+  "r8_cloxacillin"
+ ],
+ "check": [
+  "The Canadian label caps adults at 6 g/day; the 8 to 12 g/day used in severe infection is guideline and specialist practice",
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}

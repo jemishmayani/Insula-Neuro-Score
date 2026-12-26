@@ -14,7 +14,7 @@ async def main():
     srv = subprocess.Popen([sys.executable, "-m", "http.server", str(PORT), "-d", ROOT], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL); time.sleep(1)
     try:
         async with async_playwright() as p:
-            b = await p.chromium.launch(); pg = await (await b.new_context(viewport={"width": 412, "height": 915}, device_scale_factor=2)).new_page()
+            b = await p.chromium.launch(); pg = await (await b.new_context(reduced_motion="reduce", viewport={"width": 412, "height": 915}, device_scale_factor=2)).new_page()
             errs = []; pg.on("pageerror", lambda e: errs.append(str(e)))
             await pg.goto(U); await pg.wait_for_selector(".bottomnav")
             hashof = lambda: pg.evaluate("location.hash")

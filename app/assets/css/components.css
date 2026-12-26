@@ -1452,3 +1452,77 @@ details.drug-check > summary { min-height: 44px; margin: -6px 0; }
   .drug-table:not(.is-stack) tr + tr { border-top: var(--border-width) solid var(--color-rule); }
 }
 .phead .phead-m a { display: inline-flex; align-items: center; min-height: 44px; margin: -12px 0; }
+
+/* ================= v0.36 native feel =================
+   Fewer outlines, more surface: groups are filled shapes, dividers start where the text starts, presses ripple,
+   sheets rise from the bottom, and controls cannot be selected as text. */
+html { scrollbar-width: none; }
+html::-webkit-scrollbar { display: none; }
+body { -webkit-tap-highlight-color: transparent; overscroll-behavior-y: contain; }
+a, button, summary, label, .bottomnav, .appbar, .section-title, .group-h, .jumpbar { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+.acc-body a.xref { -webkit-user-select: auto; user-select: auto; }
+
+.appbar { border-bottom: 0; }
+.appbar:not(.hero):not(.has-back) { min-height: calc(64px + env(safe-area-inset-top, 0px)); }
+.appbar:not(.hero):not(.has-back) .appbar-title { font-size: 1.5rem; letter-spacing: -0.01em; }
+.appbar:not(.hero):not(.has-back) ~ main .jumpbar { top: calc(64px + env(safe-area-inset-top, 0px)); }
+.hero .icon-button { border: 0; background: none; }
+.bottomnav { border-top: 0; box-shadow: 0 -1px 0 var(--color-rule); }
+
+.card-list, .calm .card-list, .acc-group, .calm .category-grid, .urgent-card, .home-tile, .calm .choice-list, .calm .collapsible, .calm .chip-link, .calm .alert-chip, .input-shell, .settings-list, .chip, .calm .chip { border-color: transparent; }
+.card-list, .acc-group, .calm .category-grid { border-radius: var(--radius-lg); }
+.card-list > li + li, .calm .card-list > li + li { border-top: 0; }
+.card-list > li { position: relative; }
+.card-list > li + li::before { content: ""; position: absolute; top: 0; left: var(--space-4); right: 0; height: 1px; background: var(--color-rule); }
+.calm .category-grid > * { position: relative; }
+.calm .category-grid > * + * { border-top: 0; }
+.calm .category-grid > * + *::before { content: ""; position: absolute; top: 0; left: calc(var(--space-4) + 28px + var(--space-3)); right: 0; height: 1px; background: var(--color-rule); }
+.home .home-row + .home-row::before { left: calc(var(--space-4) + 28px + var(--space-3)); }
+@media (min-width: 840px) { .calm .category-grid > * + *::before { display: none; } }
+.acc-body > .card-list { border-top: 0; background: none; }
+.score-card .open:active, .category-card:active { transform: none; }
+.urgent-card, .home-tile { border-radius: 18px; }
+.urgent-card { min-height: 60px; }
+.calm .chip-link, .calm .alert-chip, .home .chip { background: var(--color-surface-sunken); }
+.home .chip { background: var(--color-surface); }
+
+.searchbar input { height: 54px; border-color: transparent; border-radius: var(--radius-pill); padding-left: calc(var(--space-5) + 1.75rem); }
+.searchbar .search-icon { left: var(--space-5); }
+.hero .searchbar input { border-radius: var(--radius-pill); }
+.segmented { border-color: transparent; }
+
+.calm .drug-table .table-scroll { border-color: transparent; background: var(--color-bg); border-radius: var(--radius-md); }
+.calm .drug-table.is-stack .table-scroll { background: none; }
+.calm .acc-body .acc-see .xref { text-decoration: none; color: var(--color-text); }
+.phead { border-bottom-color: transparent !important; }
+.jumpbar { border-bottom-color: transparent; }
+
+.alert-dialog { border-radius: 28px 28px 0 0; padding-bottom: env(safe-area-inset-bottom, 0px); }
+.alert-dialog-in::before { content: ""; justify-self: center; width: 36px; height: 4px; border-radius: 2px; background: var(--color-border-strong); }
+@media (max-width: 639px) and (prefers-reduced-motion: no-preference) {
+  .alert-dialog[open] { animation: sheet-up 240ms var(--motion-ease) both; }
+  .alert-dialog[open]::backdrop { animation: scrim-in 200ms linear both; }
+}
+@keyframes sheet-up { from { transform: translateY(60%); } to { transform: none; } }
+@keyframes scrim-in { from { opacity: 0; } to { opacity: 1; } }
+@media (min-width: 640px) { .alert-dialog { border-radius: 28px; } .alert-dialog-in::before { display: none; } }
+.toast { left: var(--space-3); right: var(--space-3); transform: none; max-width: 30rem; margin: 0 auto; justify-content: space-between; border-radius: var(--radius-md); animation-name: snack-in; bottom: calc(var(--bottomnav-height) + env(safe-area-inset-bottom, 0px) + var(--space-3)); }
+.toast-action { text-decoration: none; }
+@keyframes snack-in { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+
+.ripple { position: fixed; z-index: 60; overflow: hidden; pointer-events: none; }
+.ripple i { position: absolute; border-radius: 50%; background: var(--color-text); opacity: 0; transform: scale(0.15); animation: ripple 400ms var(--motion-ease) both; }
+@keyframes ripple { from { opacity: 0.12; transform: scale(0.15); } to { opacity: 0; transform: scale(1); } }
+
+/* High contrast keeps its outlines */
+:root[data-contrast="high"] :is(.card-list, .acc-group, .category-grid, .urgent-card, .home-tile, .choice-list, .collapsible, .chip, .chip-link, .alert-chip, .settings-list, .segmented) { border-color: var(--color-border-strong) !important; }
+:root[data-contrast="high"] .searchbar input { border-color: var(--color-border-strong); }
+
+/* Class lists: two-line names keep air above and below; related buttons keep their shape */
+.rank-row { min-height: 52px; padding-top: 12px; padding-bottom: 12px; line-height: 1.3; }
+.cs-related .chip, .cs-related .chip-link, .calm .cs-related a { background: var(--color-surface-sunken); }
+/* The slide between screens never makes the page wider */
+.shell { overflow-x: clip; }
+.jumpbar.is-az a, .jumpbar.is-az button { min-width: 48px; }
+.score-card.is-line .open { padding-top: 12px; padding-bottom: 12px; }
+.score-card.is-line .title { line-height: 1.3; }

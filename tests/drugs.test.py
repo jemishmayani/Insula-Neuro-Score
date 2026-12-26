@@ -45,8 +45,12 @@ async def main():
             check("family pages list every drug once", n == len(DATA["drugs"]), f"{n} vs {len(DATA['drugs'])}")
             await pg.goto(U + "#/drugs/f/sedation"); await pg.wait_for_selector("#mono-list")
             check("alerts show as a small mark in the list, not a coloured tag", await pg.locator('a[href="#/drugs/d/midazolam"] .alert-mark').count() == 1 and await pg.locator(".tag.is-alert").count() == 0)
+            fams = {f["id"]: f["drugs"] for f in DATA["families"]}
+            check("antimicrobials and supportive care are split into real classes", "antimicrobial" not in fams and "supportive" not in fams and "co-amoxiclav" in fams["penicillins"] and "cangrelor" in fams["antiplatelets"] and "rabies-vaccine" in fams["immuno"])
+            await pg.goto(U + "#/drugs/monographs"); await pg.wait_for_selector("#mono-families")
+            check("no drug class falls into a leftover Other group", await pg.locator("#page-body h2:text-is('Other')").count() == 0)
             await pg.goto(U + "#/drugs/f/osmotic"); await pg.wait_for_selector("#mono-list")
-            check("a family page lists only its own drugs", await pg.locator('#mono-list a[href^="#/drugs/d/"]').count() == 2)
+            check("a family page lists only its own drugs", await pg.locator('#mono-list a[href^="#/drugs/d/"]').count() == 3)
             await pg.goto(U + "#/drugs/d/mannitol"); await pg.wait_for_selector(".drug-summary")
             check("back from a drug goes to its family", await pg.evaluate("window.handleBack()") and await pg.evaluate("location.hash") == "#/drugs/f/osmotic")
             await pg.goto(U + "#/drugs/protocols"); await pg.wait_for_selector('#themes a[href^="#/drugs/t/"]', state="attached")

@@ -1,0 +1,103 @@
+{
+ "summary": "Broad oral and IV penicillin for bites, sinus and ear infection, aspiration and mixed skin infection. Good before planned contaminated head and neck surgery. It reaches CSF poorly, so it is not for meningitis.",
+ "adult": [
+  {
+   "for": "Treatment, 40 kg or more",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1000 mg/200 mg every 8 hours"
+     ]
+    },
+    {
+     "route": "Oral",
+     "lines": [
+      "500 mg/125 mg three times daily, or 875 mg/125 mg twice daily"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Surgical prophylaxis",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1000 mg/200 mg to 2000 mg/200 mg at induction; repeat in long operations"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Treatment, under 40 kg",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "3 months and over: 25 mg/5 mg per kg every 8 hours",
+      "Under 3 months or under 4 kg: 25 mg/5 mg per kg every 12 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "CrCl 10 to 30 mL/min: 1000/200 mg once, then 500/100 mg twice daily",
+  "CrCl under 10 mL/min: 1000/200 mg once, then 500/100 mg once daily"
+ ],
+ "hepatic": [
+  "Use with care; check liver tests"
+ ],
+ "pregnancy": [
+  "Used when needed; avoid in preterm waters-broken labour (newborn bowel disease)"
+ ],
+ "lactation": [
+  "Compatible; baby may get loose stools"
+ ],
+ "moa": "Amoxicillin blocks cell-wall synthesis. Clavulanate blocks many beta-lactamases that would destroy it.",
+ "adverse": {
+  "common": [
+   "Diarrhoea, nausea",
+   "Thrush, rash"
+  ],
+  "serious": [
+   "Cholestatic hepatitis, often after stopping",
+   "Anaphylaxis",
+   "C. difficile colitis",
+   "Severe skin reactions"
+  ]
+ },
+ "interactions": [
+  "Warfarin: INR may rise",
+  "Methotrexate: cleared more slowly",
+  "Allopurinol: more rashes"
+ ],
+ "contra": [
+  "Penicillin allergy",
+  "Past jaundice with co-amoxiclav"
+ ],
+ "cautions": [
+  "Glandular fever: rash",
+  "Over 65 or courses beyond 14 days: more liver injury"
+ ],
+ "admin": [
+  "IV injection over 3 to 4 minutes or infusion over 30 to 40 minutes",
+  "Oral with the start of a meal"
+ ],
+ "monitor": [
+  "Liver tests in long courses",
+  "Kidney function"
+ ],
+ "refs": [
+  "r8_coamoxiclav"
+ ],
+ "check": [
+  "Oral doses and the adult kidney table were not read on 27 December 2026",
+  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+ ],
+ "paeds_note": "",
+ "boxed": []
+}
