@@ -34,8 +34,8 @@ async def main():
                 return await pg.evaluate("[...document.querySelectorAll('#search-results > .section')].map(s => s.id)")
 
             await pg.goto(U + "#/home"); await pg.wait_for_selector("#search")
-            ph = await pg.get_attribute("#search", "placeholder")
-            check("Home placeholder names drugs and consent", "drugs" in ph and "consent" in ph, ph)
+            ph = await pg.inner_text("label[for=search]")
+            check("Home search label names drugs and consent (the visible hint is short, so it is never cut off)", "drugs" in ph and "consent" in ph, ph)
 
             # ---- each kind is found from Home, the exact match leading ----
             order = await home_search("mannitol")
@@ -91,8 +91,8 @@ async def main():
 
             # ---- Guide searches every kind; Calculate scores only ----
             await pg.goto(U + "#/guide"); await pg.wait_for_selector("#search")
-            check("Guide placeholder names drugs and consent", "drugs" in (await pg.get_attribute("#search", "placeholder")))
-            check("Guide lists Exam & viva under Reference", await pg.locator('#reference a[href="#/exam"]').count() == 1)
+            check("Score guides also search everything", "everything" in (await pg.get_attribute("#search", "placeholder")))
+            check("Score guides switch back to the calculators", await pg.locator('.view-switch a[href="#/calculate"]').count() == 1)
             await home_search("evd", "guide")
             check("Guide search finds consent", await pg.locator('#results-consent a[href="#/consent/p/evd"]').count() == 1)
             await home_search("mannitol", "calculate")

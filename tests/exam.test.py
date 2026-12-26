@@ -45,7 +45,7 @@ async def main():
             check("Home has an Exam & viva tile", await pg.locator('.home-tile[data-tile=exam][href="#/exam"]').count() == 1)
             await pg.click(".home-tile[data-tile=exam]"); await pg.wait_for_selector("#exam-specs")
             check("the tile opens Exam & viva", await hashof() == "#/exam")
-            check("the Guide tab stays highlighted", await pg.locator('.bottomnav a[data-tab=guide][aria-current=page]').count() == 1)
+            check("the Home tab stays highlighted", await pg.locator('.bottomnav a[data-tab=home][aria-current=page]').count() == 1)
 
             # ---- specialty cards ----
             cards = pg.locator('#exam-specs a[href^="#/exam/s/"]')
@@ -113,7 +113,7 @@ async def main():
             await pg.wait_for_selector(".exam-spec")
             check("Back from a specialty goes to Exam & viva", await pg.evaluate("window.handleBack()") and await hashof() == "#/exam")
             await pg.wait_for_selector("#exam-specs")
-            check("Back from Exam & viva goes to the Guide", await pg.evaluate("window.handleBack()") and await hashof() == "#/guide")
+            check("Back from Exam & viva goes Home", await pg.evaluate("window.handleBack()") and await hashof() == "#/home")
             await pg.goto(U + "#/exam/t/nope"); await pg.wait_for_selector("main")
             check("an unknown topic shows not found", await pg.locator(".error-state").count() == 1)
             await pg.goto(U + "#/exam/s/nope"); await pg.wait_for_selector("main")

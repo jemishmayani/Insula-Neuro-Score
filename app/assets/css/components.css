@@ -56,25 +56,22 @@ svg.icon { width: 1.25em; height: 1.25em; flex: none; vertical-align: -0.25em; }
 .icon-button[aria-pressed="true"] { color: var(--color-primary-text); }
 .icon-button[aria-pressed="true"] svg { fill: currentColor; }
 
-/* ---------------- BottomNavigation: floating capsule (rail on wide screens) ---------------- */
-.bottomnav { position: fixed; z-index: 30; display: flex; gap: 4px;
-  left: 50%; transform: translateX(-50%); bottom: calc(var(--space-3) + env(safe-area-inset-bottom, 0px));
-  width: min(calc(100vw - 2 * var(--space-4)), 26rem); height: var(--capsule-height); padding: 5px;
-  background: var(--color-surface); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-pill);
-  box-shadow: 0 10px 28px var(--color-shadow); }
-.bottomnav a { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px;
-  min-width: 0; text-decoration: none; color: var(--color-text-muted); font-size: var(--text-xs); font-weight: var(--weight-bold);
-  border-radius: var(--radius-pill); transition: color 200ms var(--motion-ease); }
-.bottomnav .indicator { display: grid; place-items: center; width: 44px; height: 26px; border-radius: var(--radius-pill); }
+/* ---------------- BottomNavigation: a docked bar with a pill behind the active icon (rail on wide screens) ---------------- */
+.bottomnav { position: fixed; z-index: 30; left: 0; right: 0; bottom: 0; display: flex; justify-content: center;
+  padding: 0 var(--space-1) env(safe-area-inset-bottom, 0px); background: var(--color-surface); border-top: var(--border-width) solid var(--color-border); }
+.bottomnav a { flex: 1 1 0; min-width: 0; max-width: 8.5rem; height: var(--bottomnav-height); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+  text-decoration: none; color: var(--color-text-muted); font-size: 0.75rem; font-weight: var(--weight-semibold); line-height: 1.2; }
+.bottomnav .nav-label { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bottomnav .indicator { display: grid; place-items: center; width: 52px; height: 28px; border-radius: var(--radius-pill); transition: background var(--motion-fast) var(--motion-ease); }
 .bottomnav svg { width: 22px; height: 22px; }
-.bottomnav a[aria-current="page"] { background: var(--color-accent); color: var(--color-on-accent); }
-.bottomnav a:active { transform: none; }
+.bottomnav a[aria-current="page"] { color: var(--color-text); font-weight: var(--weight-bold); }
+.bottomnav a[aria-current="page"] .indicator { background: var(--color-accent); color: var(--color-on-accent); }
 @media (min-width: 840px), (orientation: landscape) and (min-width: 560px) and (max-height: 560px) {
-  .bottomnav { top: 0; bottom: 0; left: 0; transform: none; width: calc(var(--rail-width) + env(safe-area-inset-left, 0px)); height: auto; flex-direction: column;
-    justify-content: flex-start; gap: var(--space-3); padding: calc(var(--appbar-height) + var(--space-6)) var(--space-2) 0 calc(var(--space-2) + env(safe-area-inset-left, 0px));
-    border: 0; border-right: var(--border-width) solid var(--color-border); border-radius: 0; box-shadow: none; }
-  .bottomnav a { flex: none; height: 64px; border-radius: var(--radius-lg); }
+  .bottomnav { top: 0; right: auto; width: calc(var(--rail-width) + env(safe-area-inset-left, 0px)); flex-direction: column; justify-content: flex-start; align-items: stretch;
+    gap: var(--space-2); padding: calc(var(--appbar-height) + var(--space-4)) var(--space-1) 0 calc(var(--space-1) + env(safe-area-inset-left, 0px)); border-top: 0; border-right: var(--border-width) solid var(--color-border); overflow-y: auto; }
+  .bottomnav a { flex: none; max-width: none; }
 }
+@media (orientation: landscape) and (min-width: 560px) and (max-height: 560px) { .bottomnav { gap: 0; padding-top: var(--space-2); } .bottomnav a { height: 58px; } }
 
 /* ---------------- Section headings ---------------- */
 .section { margin-top: var(--space-6); }
@@ -794,14 +791,6 @@ ol.cs-risks { list-style: none; padding-left: 0; }
 .cs-legend .cs-ph { background: var(--paper-mark); color: var(--paper-ink); }
 @media print { :root, :root[data-theme="dark"] { color-scheme: light !important; background: var(--print-paper) !important; color: var(--print-ink) !important; }
   body { background: var(--print-paper) !important; color: var(--print-ink) !important; } }
-/* Bottom navigation: the gold pill slides between tabs */
-.bottomnav { isolation: isolate; }
-.bottomnav::before { content: ""; position: absolute; z-index: -1; left: 0; top: 0; width: var(--seg-w, 0); height: var(--seg-h, 0); border-radius: var(--radius-pill);
-  background: var(--color-accent); transform: translate(var(--seg-x, 0), var(--seg-y, 0)); opacity: 0; }
-.bottomnav.has-thumb::before { opacity: 1; }
-.bottomnav.is-sliding a[aria-current="page"] { background: transparent; }
-@media (min-width: 840px), (orientation: landscape) and (min-width: 560px) and (max-height: 560px) { .bottomnav::before { border-radius: var(--radius-lg); } }
-
 /* Header image cropper */
 .crop-modal { position: fixed; inset: 0; z-index: 80; display: grid; place-items: center; padding: var(--space-4); background: var(--color-scrim); }
 .crop-card { width: min(100%, 40rem); max-height: 100%; overflow: auto; display: grid; gap: var(--space-3); padding: var(--space-4); border-radius: var(--radius-xl); background: var(--color-surface); border: var(--border-width) solid var(--color-border); box-shadow: 0 20px 50px var(--color-shadow); }
@@ -856,8 +845,8 @@ main .searchbar { will-change: clip-path, opacity; }
 .mini-mark { width: 30px; height: 30px; border-radius: 9px; }
 .mini-wm { flex: 1; font-family: var(--font-wordmark); font-size: 1.5rem; letter-spacing: 0.05em; }
 @media (min-width: 840px), (orientation: landscape) and (min-width: 560px) and (max-height: 560px) { .mini-bar { left: calc(var(--rail-width) + env(safe-area-inset-left, 0px)); } }
-/* Result bar: a floating card above the navigation capsule (matches the capsule's shape) */
-.result-bar { left: var(--space-3); right: var(--space-3); bottom: calc(var(--bottomnav-height) + env(safe-area-inset-bottom, 0px) - var(--space-1)); height: 54px;
+/* Result bar: a card just above the bottom bar */
+.result-bar { left: var(--space-3); right: var(--space-3); bottom: calc(var(--bottomnav-height) + env(safe-area-inset-bottom, 0px) + var(--space-2)); height: 54px;
   border: var(--border-width) solid var(--tone); border-radius: var(--radius-lg); box-shadow: 0 8px 22px var(--color-shadow); }
 @media (min-width: 840px) { .result-bar { left: calc(var(--rail-width) + var(--space-4)); right: var(--space-4); bottom: var(--space-4); } }
 .has-result-bar .content { padding-bottom: calc(54px + var(--space-10)); }
@@ -991,8 +980,6 @@ main .searchbar { will-change: clip-path, opacity; }
   .drug-table.is-stack td::before { content: attr(data-label); color: var(--color-text-muted); font-weight: 600; }
 }
 .drug-tool select { text-overflow: ellipsis; }
-.drug-table:not(.is-stack) table { table-layout: fixed; }
-.drug-table:not(.is-stack) thead th:first-child { width: 40%; }
 
 /* ---------------- Drug pages (v0.24) ---------------- */
 .drug-chips { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; }
@@ -1267,24 +1254,15 @@ a.xref { color: var(--color-primary-text); font-weight: var(--weight-semibold); 
 .exam-rel + .exam-rel { margin-top: var(--space-2); }
 .exam-rel-k { display: block; font-size: var(--text-sm); color: var(--color-text-muted); margin-bottom: var(--space-1); }
 
-/* ---------------- v0.29 calmer layout ----------------
-   Home fits on one screen: a shorter hero line and compact tiles, three across on a phone.
-   List rows show at most two lines of description, so long lists scan quickly; the full text is on the page. */
-.hero-line { font-size: 1.35rem; max-width: 22ch; }
-.home-tiles { grid-template-columns: repeat(auto-fill, minmax(min(100%, 6.5rem), 1fr)); grid-auto-rows: 1fr; gap: var(--space-2); }
-.home-tile { min-height: 84px; padding: var(--space-3); gap: var(--space-2); border-radius: var(--radius-lg); justify-content: flex-start; }
-.home-tile .tile-icon { width: 34px; height: 34px; border-radius: 10px; }
-.home-tile .tile-label { font-size: 0.95rem; line-height: 1.15; }
-.home-tile .tile-count { top: var(--space-2); right: var(--space-2); min-width: 22px; height: 22px; }
+/* List rows show at most two lines of description, so long lists scan quickly; the full text is on the page. */
 .score-card .sub, .category-card .count { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
 
 /* ---------------- v0.30 full drug page and folding sections ----------------
    One tinted summary, then plain folding sections on one white sheet, separated by thin rules.
    Inside a section: an indication in bold, its routes as small labels, then short bullet lines. */
-.drug-summary { margin: var(--space-3) 0 var(--space-2); padding: var(--space-4); border-radius: var(--radius-lg); background: var(--color-accent-container);
+.drug-summary { margin: 0 calc(-1 * var(--calm-bleed)); padding: var(--space-4) var(--space-5); background: var(--color-surface); border-bottom: var(--border-width) solid var(--color-rule);
   color: var(--color-text); font-size: var(--text-md); line-height: 1.55; }
-.acc-tools { display: flex; justify-content: flex-end; margin: var(--space-2) 0; }
-.acc-all { border: 0; background: none; color: var(--color-accent-text); font: inherit; font-size: var(--text-sm); font-weight: var(--weight-semibold); padding: var(--space-2) var(--space-1); cursor: pointer; min-height: var(--touch-target); }
+.acc-all { flex: none; border: 0; background: none; color: var(--color-text); font: inherit; font-size: var(--text-sm); font-weight: var(--weight-semibold); padding: 0 0 0 var(--space-3); cursor: pointer; min-height: var(--touch-target); }
 .acc-group { background: var(--color-surface); border: var(--border-width) solid var(--color-border); border-radius: var(--radius-lg); overflow: hidden; }
 details.acc { border-top: var(--border-width) solid var(--color-rule, var(--color-border)); }
 details.acc:first-child { border-top: 0; }
@@ -1295,7 +1273,6 @@ details.acc > summary .acc-t { flex: 1; }
 details.acc > summary .acc-chev { display: grid; place-items: center; color: var(--color-text-muted); transition: transform var(--motion-fast) var(--motion-ease); }
 details.acc > summary .acc-chev svg { width: 20px; height: 20px; }
 details.acc[open] > summary .acc-chev { transform: rotate(180deg); }
-details.acc[open] > summary { color: var(--color-accent-text); }
 .acc-body { padding: 0 var(--space-4) var(--space-4); font-size: var(--text-md); line-height: 1.5; }
 .acc-body > :first-child { margin-top: 0; }
 .acc-list { margin: var(--space-1) 0 0; padding: 0; list-style: none; }
@@ -1340,3 +1317,138 @@ details.acc { scroll-margin-top: calc(var(--appbar-height) + var(--space-4)); }
 .cs-page .cs-stack { display: block; }
 .guide-body table.g-facts th { width: auto; white-space: nowrap; }
 .cs-page .cs-notes-sec, .cs-page .cs-related-sec { margin-top: var(--space-5); }
+
+/* ================= v0.36 redesign =================
+   One rhythm for every page: search, then 24px between sections, headings in one style, lists on one card.
+   Gold marks where you are (active tab); teal marks a link inside text; references are plain grey numbers. */
+
+/* spacing and headings */
+.content .searchbar { margin-bottom: var(--space-4); }
+.section { margin-top: var(--space-6); }
+#page-body > .section:first-child, #page-body > .lede:first-child, #page-body > .group-h:first-child, #search-results > .section:first-child { margin-top: 0; }
+#page-body > .lede:first-child { margin-bottom: 0; }
+.section-head { align-items: center; min-height: 28px; margin-bottom: var(--space-2); }
+.section-title, .group-h, .sub-h.group-h { font-family: var(--font-family); font-size: var(--text-md); font-weight: var(--weight-bold); line-height: 1.35; color: var(--color-text); }
+.sub-h.group-h, .group-h { margin: var(--space-6) 0 var(--space-2); }
+.section-head + .group-h, .group-h:first-child { margin-top: 0; }
+.section-head .section-action { min-height: var(--touch-target); margin: -10px 0; padding: 0 0 0 var(--space-3); background: none; border: 0; color: var(--color-primary-text); cursor: pointer; }
+.drug-note { margin: var(--space-4) 0 0; font-size: 0.8125rem; }
+.acc-body .drug-note { margin-top: var(--space-3); }
+
+/* lists: one row height, one chevron edge, one title style */
+.category-card .name { font-family: var(--font-family); font-weight: var(--weight-semibold); }
+.score-card .title, .rank-t { font-weight: var(--weight-semibold); }
+.score-card { min-height: 60px; }
+.score-card .chev, .category-card .chev, .rank-row .chev { flex: none; width: 18px; height: 18px; color: var(--color-border-strong); }
+.score-card > .open:last-child { padding-right: var(--space-3); }
+.category-card { padding-right: var(--space-4); }
+.score-card .icon-button { color: var(--color-text-muted); }
+.score-card .icon-button[aria-pressed="true"] { color: var(--color-accent-text); }
+.score-card .status-badge { min-height: 0; padding: 0; border: 0; background: none; font-size: var(--text-xs); font-weight: 400; color: var(--color-text-muted); }
+.score-card.is-line { min-height: 52px; padding-top: 2px; padding-bottom: 2px; }
+.line-n { flex: none; color: var(--color-text-muted); font-size: var(--text-sm); }
+.home .home-row .row-icon { flex: none; display: grid; place-items: center; width: 28px; color: var(--color-text-muted); }
+
+/* a switch between two views of one list */
+.view-switch { margin-bottom: var(--space-5); }
+.view-switch a { font-size: var(--text-sm); }
+
+/* links in text and reference numbers */
+.xref, .acc-body .xref, .calm .xref { color: var(--color-link); font-weight: inherit; text-decoration: underline; text-decoration-color: var(--color-link-line); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.xref:active { text-decoration-color: currentColor; }
+.drug-ref { font-size: 0.6875rem; line-height: 0; margin-left: 3px; white-space: nowrap; color: var(--color-text-muted); }
+.drug-ref .cite { position: relative; font: inherit; font-weight: 400; color: inherit; padding: 0; line-height: 1; }
+.drug-ref .cite::after { content: ""; position: absolute; inset: -14px -8px; }
+.chip-link { font-weight: var(--weight-regular); }
+
+/* a quiet "Point to verify" that opens in place */
+details.drug-check { margin: 2px 0 var(--space-1); font-size: 0.8125rem; font-style: normal; color: var(--color-text-muted); }
+details.drug-check > summary { display: inline-flex; align-items: center; min-height: 32px; cursor: pointer; list-style: none; }
+details.drug-check > summary::-webkit-details-marker { display: none; }
+details.drug-check > summary::before { content: "+"; width: 1em; font-weight: var(--weight-semibold); }
+details.drug-check[open] > summary::before { content: "–"; }
+details.drug-check > p { margin: 0 0 var(--space-2) 1em; }
+
+/* jump bar */
+.jumpbar { position: sticky; top: calc(var(--appbar-height) + env(safe-area-inset-top, 0px)); z-index: 12; display: flex; align-items: center; min-height: var(--jumpbar-height);
+  margin: 0 calc(-1 * var(--calm-bleed, 0px)) var(--space-3); padding: 0 var(--space-4); background: var(--color-bg); border-bottom: var(--border-width) solid var(--color-rule); }
+.jumps { flex: 1; min-width: 0; display: flex; gap: var(--space-4); overflow-x: auto; scrollbar-width: none; -webkit-mask-image: linear-gradient(to right, var(--print-ink) calc(100% - 24px), transparent); mask-image: linear-gradient(to right, var(--print-ink) calc(100% - 24px), transparent); padding-right: 24px; }
+.jumps::-webkit-scrollbar { display: none; }
+.jump { flex: none; display: inline-flex; align-items: center; min-height: var(--touch-target); color: var(--color-text-muted); font-size: var(--text-sm); font-weight: var(--weight-semibold); text-decoration: none; white-space: nowrap; }
+.jump:active { color: var(--color-text); }
+.is-az .jumps { gap: 0; } .is-az .jump { min-width: 36px; justify-content: center; }
+details.acc, .az { scroll-margin-top: calc(var(--appbar-height) + var(--jumpbar-height) + var(--space-2)); }
+.acc-i { flex: none; display: grid; place-items: center; width: 24px; color: var(--color-text-muted); }
+.acc-i svg { width: 22px; height: 22px; }
+
+/* protocol page */
+.phead .phead-lede { margin: var(--space-3) 0 0; font-size: var(--text-md); line-height: 1.5; color: var(--color-text); }
+.is-points > li { padding: var(--space-2) 0 var(--space-2) 18px; }
+.is-points > li::before { top: calc(var(--space-2) + 0.55em); }
+.is-points > li + li { border-top: var(--border-width) solid var(--color-rule); }
+.is-points .lead { font-weight: var(--weight-semibold); }
+.is-points .lead::after { content: "."; }
+.acc-list.is-serious li::before { background: var(--color-warning); }
+
+/* drug page: indications as plain rows, not boxes inside a box */
+.ind-list { border: 0; border-radius: 0; background: none; padding: 0; }
+.ind-list > li { padding: var(--space-1) 0; border: 0; }
+.dz + .dz { border-top-style: solid; border-top-color: var(--color-rule); }
+
+/* Home: what is urgent, what you were doing, the tools */
+.hero { gap: var(--space-3); }
+.hero-line { font-size: 1.2rem; max-width: none; }
+.urgent-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.6rem), 1fr)); gap: var(--space-2); }
+.urgent-card { display: flex; align-items: center; gap: var(--space-3); min-height: 56px; padding: var(--space-2) var(--space-3); background: var(--color-surface); border: var(--border-width) solid var(--color-rule); border-radius: var(--radius-md);
+  color: var(--color-text); font-size: var(--text-sm); font-weight: var(--weight-semibold); line-height: 1.25; text-decoration: none; overflow-wrap: anywhere; }
+.urgent-card > span:last-child { min-width: 0; }
+.urgent-card:active { background: var(--color-surface-sunken); }
+.urgent-i { flex: none; display: grid; place-items: center; color: var(--color-accent-text); }
+.urgent-i svg { width: 22px; height: 22px; }
+.home-tiles { grid-template-columns: repeat(auto-fill, minmax(min(100%, 6.5rem), 1fr)); gap: var(--space-2); margin-top: 0; }
+.home-tile { min-height: 76px; padding: var(--space-3) var(--space-2); gap: var(--space-2); border-radius: var(--radius-md); align-items: center; justify-content: center; text-align: center; border-color: var(--color-rule); }
+.home-tile .tile-icon { width: auto; height: auto; border-radius: 0; background: none; color: var(--color-primary-text); }
+.home-tile .tile-icon svg { width: 24px; height: 24px; }
+.home-tile .tile-label { font-family: var(--font-family); font-size: var(--text-sm); font-weight: var(--weight-semibold); line-height: 1.2; }
+.home-tile .tile-count { top: var(--space-1); right: var(--space-1); min-width: 22px; height: 22px; }
+
+/* "Used in" on a drug page: grey like the note it is */
+.acc-see, .acc-body .acc-see .xref { color: var(--color-text-muted); }
+.acc-body .acc-see .xref { text-decoration-color: var(--color-border-strong); }
+.acc-see { font-size: 0.8125rem; line-height: 1.9; }
+
+/* dose tables: cell text clear of the frame, drug names in the first column */
+.calm .drug-table th, .calm .drug-table td { padding: var(--space-3) var(--space-2); }
+.calm .drug-table tr > :first-child { padding-left: var(--space-3); }
+.calm .drug-table tr > :last-child { padding-right: var(--space-3); }
+.calm .drug-table tbody tr:last-child > * { border-bottom: 0; }
+.drug-table tbody th { font-weight: var(--weight-semibold); }
+.drug-table + .drug-table { margin-top: var(--space-5); }
+
+.nb { white-space: nowrap; }
+.settings-seg .segmented button, .segmented[aria-label="Startup screen"] button { font-size: 0.8125rem; padding: 0 2px; min-width: 0; }
+#scores > .section-head .section-title { font-size: var(--text-sm); font-weight: var(--weight-regular); color: var(--color-text-muted); }
+/* the box already says these are warnings; no stamp on each one */
+.guide-warnings .ins-tag { display: none; }
+.guide-warnings .insight-card.is-major { border-left: 0; padding-left: 0; }
+.searchbar input::placeholder { color: var(--color-text-muted); opacity: 1; }
+.home .home-row .row-icon { background: none; }
+/* comfortable tap sizes for short labels */
+.jumps { gap: var(--space-3); }
+.jump { min-width: 48px; justify-content: center; }
+.jump:first-child { justify-content: flex-start; }
+.is-az .jump, .is-az .jump:first-child { min-width: 44px; justify-content: center; }
+.ptab { min-width: 48px; justify-content: center; }
+details.drug-check > summary { min-height: 44px; margin: -6px 0; }
+/* dose tables: columns fit their words; when the text is very large for the screen, each row becomes a small card */
+.drug-table { container-type: inline-size; }
+.drug-table:not(.is-stack) table { table-layout: auto; }
+@container (max-width: 17rem) {
+  .drug-table:not(.is-stack) table, .drug-table:not(.is-stack) tbody, .drug-table:not(.is-stack) tr, .drug-table:not(.is-stack) tbody th { display: block; }
+  .drug-table:not(.is-stack) thead { display: none; }
+  .calm .drug-table:not(.is-stack) tbody th { border-bottom: 0; padding-bottom: 0; }
+  .calm .drug-table:not(.is-stack) td { display: block; padding: var(--space-2) var(--space-3); border-bottom: 0; }
+  .drug-table:not(.is-stack) td::before { content: attr(data-label); display: block; color: var(--color-text-muted); font-size: 0.85em; }
+  .drug-table:not(.is-stack) tr + tr { border-top: var(--border-width) solid var(--color-rule); }
+}
+.phead .phead-m a { display: inline-flex; align-items: center; min-height: 44px; margin: -12px 0; }

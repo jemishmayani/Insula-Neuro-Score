@@ -27,9 +27,15 @@ async def main():
             check("every drug has a review status", all(d.get("status", "pending_review") in ("pending_review", "verified") for d in DATA["drugs"]))
             check("nothing is marked verified without a named reviewer", all(d["status"] != "verified" or d.get("reviewedBy") for d in DATA["drugs"] if "status" in d))
             # ---- list ----
-            await pg.goto(U + "#/drugs"); await pg.wait_for_selector('#page-body a[href="#/drugs/protocols"]')
-            check("hub offers the two sections", await pg.locator('#page-body a[href="#/drugs/protocols"]').count() == 1 and await pg.locator('#page-body a[href="#/drugs/monographs"]').count() == 1)
-            check("app bar says Drugs", "Drugs" in await pg.locator(".appbar, header").first.inner_text())
+            await pg.goto(U + "#/home"); await pg.wait_for_selector(".urgent-grid")
+            urgent = await pg.locator(".urgent-card").evaluate_all("es => es.map(e => [e.getAttribute('href').split('/').pop(), e.textContent.trim()])")
+            check("urgent protocols on Home match clusters.py, and each exists", urgent == [[u["id"], u["label"]] for u in DATA["urgent"]] and all(u[0] in {t["id"] for t in DATA["topics"]} for u in urgent), str(urgent))
+            await pg.click('.bottomnav a[data-tab=protocols]'); await pg.wait_for_selector("#themes")
+            check("Protocols and Drugs each have their own tab", await pg.locator('.bottomnav a[data-tab=protocols][aria-current=page]').count() == 1)
+            await pg.click('.bottomnav a[data-tab=drugs]'); await pg.wait_for_selector("#mono-families")
+            check("the Drugs tab opens the drug families", await pg.locator('.bottomnav a[data-tab=drugs][aria-current=page]').count() == 1)
+            await pg.click('.view-switch a[href="#/drugs/az"]'); await pg.wait_for_selector(".az")
+            check("A to Z lists every drug once", await pg.locator('.az a[href^="#/drugs/d/"]').count() == len(DATA["drugs"]))
             await pg.goto(U + "#/drugs/monographs"); await pg.wait_for_selector('#mono-families a[href^="#/drugs/f/"]')
             check("monographs open as a short index of families", await pg.locator('#mono-families a[href^="#/drugs/f/"]').count() == len(DATA["families"]) and await pg.locator('#page-body a[href^="#/drugs/d/"]').count() == 0)
             n = 0
@@ -43,9 +49,8 @@ async def main():
             check("a family page lists only its own drugs", await pg.locator('#mono-list a[href^="#/drugs/d/"]').count() == 2)
             await pg.goto(U + "#/drugs/d/mannitol"); await pg.wait_for_selector(".drug-summary")
             check("back from a drug goes to its family", await pg.evaluate("window.handleBack()") and await pg.evaluate("location.hash") == "#/drugs/f/osmotic")
-            await pg.goto(U + "#/drugs/protocols"); await pg.wait_for_selector('#page-body a[href^="#/drugs/t/"]')
-            check("protocols list links protocols and calculators", await pg.locator('#page-body a[href^="#/drugs/t/"]').count() == len(DATA["topics"]) and await pg.locator('#page-body a[href^="#/drugs/c/"]').count() == 3)
-            check("protocols list links across to monographs", await pg.locator('#page-body a[href="#/drugs/monographs"]').count() == 1)
+            await pg.goto(U + "#/drugs/protocols"); await pg.wait_for_selector('#themes a[href^="#/drugs/t/"]', state="attached")
+            check("protocols list links every protocol once by theme, and the calculators", await pg.locator('#themes a[href^="#/drugs/t/"]').count() == len(DATA["topics"]) and await pg.locator('#page-body a[href^="#/drugs/c/"]').count() == 3)
             # ---- search: by name, brand synonym and indication ----
             for q, want in [("mannitol", "mannitol"), ("keppra", "levetiracetam"), ("cerebyx", "fosphenytoin"), ("vasospasm", "nimodipine")]:
                 await pg.goto(U + "#/drugs"); await pg.fill("#drug-search", q); await pg.wait_for_timeout(250)
@@ -150,7 +155,7 @@ async def main():
             check("monograph text links other drugs (valproate → phenytoin etc.)", await pg.locator('.mono a.xref[href^="#/drugs/d/"]').count() >= 1)
             check("a monograph never links to itself", await pg.locator('.mono a.xref[href="#/drugs/d/valproate"]').count() == 0)
             await pg.goto(U + "#/drugs/t/status"); await pg.wait_for_selector(".proto")
-            check("a protocol opens on its key points, the rest folded", await pg.locator(".proto details.acc[open]").evaluate_all("es => es.map(e => e.id)") == ["acc-points"] and await pg.locator(".proto [data-ptab]").count() == 0)
+            check("a protocol opens on its key points, doses and cautions, the rest folded", await pg.locator(".proto details.acc[open]").evaluate_all("es => es.map(e => e.id)") == ["acc-points", "acc-doses", "acc-cautions"] and await pg.locator(".proto [data-ptab]").count() == 0)
             check("protocol tables link drug names to monographs", await pg.locator('.drug-table a.xref[href="#/drugs/d/lorazepam"]').count() == 1)
             await pg.goto(U + "#/drugs/c/steroid"); await pg.wait_for_selector(".drug-tool")
             await pg.select_option("#st-from", "dex"); await pg.fill("#st-dose", "4"); await pg.wait_for_timeout(100)
@@ -159,11 +164,11 @@ async def main():
             await pg.click(OPEN("related")); await pg.click('#acc-related a[href="#/calculate/s/hunthess"]'); await pg.wait_for_timeout(600)
             check("cross-link opens the linked score", await pg.evaluate("location.hash") == "#/calculate/s/hunthess")
             # ---- phone tables (the reported breakage) ----
-            await pg.goto(U + "#/drugs/t/steroids"); await pg.wait_for_selector(".proto"); await pg.click(OPEN("doses")); await pg.wait_for_selector(".drug-table")
+            await pg.goto(U + "#/drugs/t/steroids"); await pg.wait_for_selector(".proto"); await pg.wait_for_selector(".drug-table")
             st = await pg.evaluate("""() => { const t = document.querySelector('.drug-table.is-stack'); const td = t && t.querySelector('td');
                 return [!!t, td ? getComputedStyle(td).display : '', document.documentElement.scrollWidth > innerWidth + 1] }""")
             check("4+ column tables become cards on phones (no squeezed headers)", st[0] and st[1] == "grid" and not st[2], str(st))
-            await pg.goto(U + "#/drugs/t/reversal"); await pg.wait_for_selector(".proto"); await pg.click(OPEN("doses")); await pg.wait_for_selector(".drug-table")
+            await pg.goto(U + "#/drugs/t/reversal"); await pg.wait_for_selector(".proto"); await pg.wait_for_selector(".drug-table")
             sc = await pg.evaluate("[...document.querySelectorAll('.drug-table .table-scroll, .drug-table')].map(e => e.scrollWidth > e.clientWidth + 1)")
             check("2-column tables fit without sideways scrolling", not any(sc), str(sc))
             broken = await pg.evaluate("""() => [...document.querySelectorAll('.drug-table th, .drug-table td')].filter(c => getComputedStyle(c).overflowWrap === 'anywhere' || getComputedStyle(c).wordBreak === 'break-all').length""")

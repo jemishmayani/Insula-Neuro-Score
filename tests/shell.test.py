@@ -61,8 +61,8 @@ async def main():
             pg = await newpage(412, 915, storage={})
             check("startup default = Home", await hashof(pg) == "#/home")
             await pg.screenshot(path=f"{SHOTS}/01_home_light.png")
-            check("Home: tiles, then priority groups and priority scores (favourites and recents have their own tiles)",
-                  await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e=>e.id)") == ["home-priorityGroups", "home-priorityScores"] and await pg.locator(".home-tile").count() == 9)
+            check("Home: urgent protocols, tools, then priority groups (an empty section stays hidden; favourites and recents have their own tiles)",
+                  await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e=>e.id)") == ["home-urgent", "home-tools", "home-priorityGroups"] and await pg.locator(".home-tile").count() == 6)
             await pg.goto(U + "#/favorites"); await pg.wait_for_selector("#home-favorites")
             check("Favourites screen: favourite scores and guides", await pg.locator("#home-favoriteGuides").count() == 1)
             check("empty favourites shows EmptyState", await pg.locator("#home-favorites .empty-state").count() == 1)
@@ -70,7 +70,7 @@ async def main():
             check("Recents screen: calculators, guides and consents", await pg.locator("#home-recentGuide").count() == 1 and await pg.locator("#home-recentConsent").count() == 1)
             await pg.goto(U + "#/home"); await pg.wait_for_selector(".home-tiles")
             check("settings in top-right app bar", await pg.locator(".appbar a[aria-label=Settings]").count() == 1)
-            check("bottom nav has Home|Calculate|Guide|Consent", [t.strip() for t in await pg.locator(".bottomnav a").all_inner_texts()] == ["Home", "Calculate", "Guide", "Consent"])
+            check("bottom nav has Home|Scores|Protocols|Drugs|Consent", [t.strip() for t in await pg.locator(".bottomnav a").all_inner_texts()] == ["Home", "Scores", "Protocols", "Drugs", "Consent"])
 
             # search
             await pg.fill("#search", "spastic"); await pg.wait_for_timeout(50)
@@ -80,7 +80,7 @@ async def main():
             await pg.click("[data-act=clear-search]"); check("clear search restores page", await pg.locator("#page-body").is_visible())
 
             # ---- navigation & back stack ----
-            await pg.click(".bottomnav >> text=Calculate"); await pg.wait_for_selector(".category-grid")
+            await pg.click(".bottomnav >> text=Scores"); await pg.wait_for_selector(".category-grid")
             check("Calculate shows category cards", await pg.locator(".category-card").count() == 15)   # v0.29: 3 quick groups + 12 groups (Neuro anaesthesia added)
             await pg.screenshot(path=f"{SHOTS}/02_calculate.png")
             await pg.click(".category-card:has-text('Subarachnoid')"); await pg.wait_for_selector(".score-card")
@@ -92,7 +92,7 @@ async def main():
             await pg.screenshot(path=f"{SHOTS}/03_detail_calc.png")
             await pg.click('.ptabs a:has-text("Guide")'); await pg.wait_for_selector("#g-sources", state="attached")
             check("Calculate→Guide toggle", await hashof(pg) == "#/guide/s/wfns" and await pg.locator(".guide-body details.acc").count() == 14)
-            check("guide has top 'Calculate' and bottom 'Calculate this score'", await pg.locator("[data-block=guide-nav-top] .btn-primary").count() == 1 and await pg.locator("[data-block=guide-nav-bottom] >> text=Calculate this score").count() == 1)
+            check("guide has the Calculate tab on top and 'Calculate this score' at the bottom", await pg.locator('.ptabs a:has-text("Calculate")').count() == 1 and await pg.locator("[data-block=guide-nav-bottom] >> text=Calculate this score").count() == 1)
             await pg.screenshot(path=f"{SHOTS}/04_detail_guide.png")
             await pg.click("a.btn-primary >> nth=0"); await pg.wait_for_selector(".result-card")
             check("Guide→Calculate navigation", await hashof(pg) == "#/calculate/s/wfns")
@@ -152,11 +152,11 @@ async def main():
             await pg.goto(U + "#/settings/home"); await pg.wait_for_selector("#s-home")
             await pg.click("#s-home [data-act=move][data-index='0'][data-delta='1']")
             await pg.goto(U + "#/home"); await pg.wait_for_selector(".section")
-            ids = await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e=>e.id)")
+            ids = await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-priority]')].map(e=>e.id)")
             ok_order = ids == ["home-priorityScores", "home-priorityGroups"]
             await pg.goto(U + "#/settings/home"); await pg.wait_for_selector("#s-home"); await pg.click("#s-home input[data-id=priorityGroups]")
             await pg.goto(U + "#/home"); await pg.wait_for_selector(".home-tiles")
-            ids = await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e=>e.id)")
+            ids = await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-priority]')].map(e=>e.id)")
             check("Home section order + visibility applied", ok_order and ids == ["home-priorityScores"], str(ids))
             await pg.goto(U + "#/settings/home"); await pg.wait_for_selector("#s-home"); await pg.click("#s-home input[data-id=priorityGroups]")
             # group order & hide
@@ -224,13 +224,13 @@ async def main():
             await pg.evaluate("delete window.Android; 0")
             # ---- startup preference ----
             await pg.goto(U + "#/settings/home"); await pg.wait_for_selector(".segmented")
-            await pg.click("[data-act=set-pref][data-key=startup][data-value=guide]")
+            await pg.click("[data-act=set-pref][data-key=startup][data-value=protocols]")
             await pg.goto(U); await pg.wait_for_timeout(400)
-            check("startup preference = Guide", await hashof(pg) == "#/guide")
+            check("startup preference = Protocols", await hashof(pg) == "#/drugs/protocols")
             check("back from startup root exits", await back(pg) is False)
             await pg.click(".bottomnav >> text=Home"); await pg.wait_for_timeout(100)
             await back(pg); await pg.wait_for_timeout(150)
-            check("back from Home → startup tab (Guide)", await hashof(pg) == "#/guide")
+            check("back from Home → startup tab (Protocols)", await hashof(pg) == "#/drugs/protocols")
             check("no network beyond app files", all(u.startswith(f"http://localhost:{PORT}/") for u in pg.reqs), [u for u in pg.reqs if "localhost" not in u][:3])
             check("no JS errors (phone)", not pg.errs, pg.errs[:3])
 

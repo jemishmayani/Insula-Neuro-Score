@@ -44,8 +44,8 @@
   /* ---- Sizing ---- */
   --touch-target: 48px;
   --appbar-height: 56px;
-  --bottomnav-height: 84px;          /* space kept clear under content for the floating capsule */
-  --capsule-height: 62px;
+  --jumpbar-height: 52px;
+  --bottomnav-height: 64px;          /* the docked bottom bar */
   --rail-width: 88px;
   --content-max: 46rem;
   --content-wide-max: 76rem;
@@ -91,6 +91,10 @@
   --color-on-accent: #123C69;
   --color-accent-text: var(--brand-gold-text);
   --color-accent-container: #FFF6DE;
+
+  /* Links inside text (medicines, related pages): their own quiet teal, so they never look like headings, buttons or the active tab */
+  --color-link: #0B6470;
+  --color-link-line: rgba(11, 100, 112, 0.35);
 
   /* Navy header band (same family in both themes) */
   --color-hdr: #123C69;
@@ -143,6 +147,9 @@
   --color-on-accent: #123C69;
   --color-accent-text: #F6CF6E;
   --color-accent-container: #2E4568;
+
+  --color-link: #93D2D6;
+  --color-link-line: rgba(147, 210, 214, 0.35);
 
   --color-hdr: #1E4A7C;
   --color-on-hdr: #FFFFFF;

@@ -61,15 +61,15 @@ async def main():
             top_bad, bottom_bad = [], []
             for sid in IMPL + REVIEW:
                 await open_guide(sid)
-                await pg.click("[data-block=guide-nav-top] .btn-primary"); await pg.wait_for_timeout(60)
+                await pg.click('.ptabs a:has-text("Calculate")'); await pg.wait_for_timeout(60)
                 if await hashof() != f"#/calculate/s/{sid}": top_bad.append(sid)
                 await open_guide(sid)
                 await pg.click("[data-block=guide-nav-bottom] .btn-primary"); await pg.wait_for_timeout(60)
                 if await hashof() != f"#/calculate/s/{sid}": bottom_bad.append(sid)
             check(f"top 'Calculate' works on all {len(IMPL) + len(REVIEW)} guides", not top_bad, str(top_bad))
             check(f"bottom 'Calculate this score' works on all {len(IMPL) + len(REVIEW)} guides", not bottom_bad, str(bottom_bad))
-            await open_guide("nihss"); await pg.click("[data-block=guide-nav-top] .g-jump"); await pg.wait_for_timeout(200)
-            check("top 'Related scores →' jumps to Related", await pg.evaluate("document.querySelector('#g-related').getBoundingClientRect().top < innerHeight / 2"))
+            await open_guide("nihss"); await pg.click('.jumpbar .jump[data-jump="g-related"]'); await pg.wait_for_timeout(200)
+            check("'Related scores' in the jump bar opens and jumps to Related", await pg.evaluate("document.querySelector('#g-related').getBoundingClientRect().top < innerHeight / 2"))
 
             # ---------- 3. spec examples ----------
             async def related_ids(sid):

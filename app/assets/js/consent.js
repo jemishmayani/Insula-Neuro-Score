@@ -93,10 +93,10 @@
   function rootBody(store) {
     var lc = currentLang(store);
     var cards = DATA.specialties.map(function (s) {
-      return UI.CategoryCard({ category: { name: s.name, glyph: s.glyph, description: s.description }, href: "#/consent/c/" + s.id, count: procsIn(s.id).length, noun: "procedure" });
+      return UI.CategoryCard({ category: { id: s.id, name: s.name, glyph: s.glyph, description: s.description }, href: "#/consent/c/" + s.id, count: procsIn(s.id).length, noun: "procedure" });
     }).join("");
     return UI.SearchBar({ id: "consent-search", placeholder: "Search procedures", label: "Search procedures" }) + '<div id="search-results" aria-live="polite"></div><div id="page-body">' +
-      '<p class="lede">What to explain, which complications to mention and how to write the consent, for each procedure. A teaching aid: always use your hospital\'s approved consent form.</p>' +
+      '<p class="lede">What to explain, which risks to mention and how to write it. A teaching aid: use your hospital\'s approved form.</p>' +
       '<a class="cs-check-link" href="#/consent/checklist" data-nav><span class="row-icon" aria-hidden="true">' + UI.icon("consent") + '</span><span class="text"><span class="title">Before you take consent</span><span class="sub">Who consents, what to explain, what to record, what not to write</span></span>' + UI.icon("chevron", "chev") + "</a>" +
       UI.Section({ id: "specialties", title: "Sub-specialties", body: '<div class="category-grid">' + cards + "</div>" }) + "</div>";
   }

@@ -3,6 +3,26 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.36.0] - 2026-12-27
+### Changed
+- **New navigation.** The bottom bar is now Home, Scores, Protocols, Drugs and Consent, docked to the edge so no text shows behind it. Protocols and drugs were three taps deep under Guide. The score guides are a switch inside Scores, instead of a second copy of the same list.
+- **Protocols redesigned.** Eight urgent protocols come first, then all 70 in 12 clinical themes (stroke, head injury, seizures, infection and so on). Each page has a short title, a jump bar that stays in view, and doses and cautions already open. Points open on a bold lead where the text has one.
+- **Protocols link to scores and consent.** For example, subarachnoid haemorrhage links WFNS, Hunt and Hess and modified Fisher, and the clipping, coiling and EVD consents.
+- **Drugs** can be browsed by type, under five heads, or A to Z.
+- **Home** shows urgent protocols, the last three things you opened, and tools the bottom bar does not already have. Empty boxes are gone.
+- **Quieter text.** Medicine links are a soft teal in normal weight, not the gold used for the app itself. Reference numbers are small and grey; tap one to read its source. "See also" on drug pages is grey. "Verify" notes fold to one line. Score guides no longer stamp "Important" on every limitation.
+- **One layout everywhere:** the same heading style, spacing, row height and arrow position on every list, and clearer icons for skull base, children, nerve and anaesthesia.
+
+### Added
+- Protocols and drugs can be starred as favourites, and appear in Recents (page name and time only).
+- Start-up screen can be Protocols or Drugs.
+
+### Fixed
+- Every medicine named in a dose table now links to its page. Before, a medicine already linked higher up (such as paracetamol and ketorolac on the pain protocol) stayed plain.
+- Search fields no longer touch the text below them, search hints are no longer cut off, and table text no longer sits on its frame.
+
+No score, dose or clinical wording was changed.
+
 ## [0.35.0] - 2026-12-25
 ### Added
 - **20 more drugs (312 in all)** across the five specialties:

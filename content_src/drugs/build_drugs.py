@@ -123,7 +123,15 @@ def payload():
     P += [f"families: unknown drug {x}" for _, _, xs in FAMILIES for x in xs if x not in ids]
     P += [f"{d['id']}: no indications" for d in drugs if not d["indications"]]
     fams = [{"id": f, "title": t, "drugs": xs} for f, t, xs in FAMILIES]
-    return {"version": T.REVIEWED, "disclaimer": T.DISCLAIMER, "sources": sources, "families": fams, "topics": topics, "drugs": drugs}, P
+    import clusters as C
+    base = os.path.join(HERE, "..", "..", "app", "assets", "content")
+    P += C.check([t["id"] for t in topics], {s["id"] for s in json.load(open(os.path.join(base, "catalog.json"), encoding="utf-8"))["scores"]},
+                 {p["id"] for p in json.load(open(os.path.join(base, "consent.json"), encoding="utf-8"))["procedures"]})
+    for t in topics:
+        t["scores"], t["consent"] = C.SCORES.get(t["id"], []), C.CONSENT.get(t["id"], [])
+    clusters = [{"id": i, "title": n, "glyph": g, "topics": ts} for i, n, g, ts in C.CLUSTERS]
+    urgent = [{"id": i, "label": l} for i, l in C.URGENT]
+    return {"version": T.REVIEWED, "clusters": clusters, "urgent": urgent, "disclaimer": T.DISCLAIMER, "sources": sources, "families": fams, "topics": topics, "drugs": drugs}, P
 
 
 if __name__ == "__main__":

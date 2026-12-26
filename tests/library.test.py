@@ -64,7 +64,7 @@ async def main():
                 check(f"withheld {w['abbreviation']}: not in search results", w["abbreviation"] not in [t.replace("Calculator", "").strip() for t in titles], str(titles))
             # ---------- v0.10: Neurosurgical Examination & Grades ----------
             await pg.goto(U + "#/home"); await pg.wait_for_selector("#search"); await pg.goto(U + "#/calculate"); await pg.wait_for_selector(".category-card")
-            check("root list section is titled 'Scores & Grades'", "Scores & Grades" in await pg.locator("#cats").inner_text())
+            check("root list section is titled 'All groups'", "All groups" in await pg.locator("#cats").inner_text())
             check("'Neurosurgical Examination & Grades' group listed", await pg.locator('.category-card:has-text("Neurosurgical Examination & Grades")').count() == 1)
             await pg.goto(U + "#/calculate/c/exam"); await pg.wait_for_selector(".score-card")
             heads = [h.strip() for h in await pg.locator(".group-h").all_inner_texts()]

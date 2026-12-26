@@ -8,7 +8,7 @@ def check(n, c, info=""): results.append((n, bool(c))); print(("PASS " if c else
 KEY = "ins.store.v3"
 
 async def store(pg): return await pg.evaluate(f"JSON.parse(localStorage.getItem('{KEY}') || 'null')")
-async def home_ids(pg): return await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e => e.id)")
+async def home_ids(pg): return await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-priority]')].map(e => e.id)")
 async def titles(pg, sec): return [t.split("\n")[0].replace("Placeholder", "").strip() for t in await pg.locator(f"#home-{sec} .home-row .title").all_inner_texts()]
 async def go(pg, h, sel=".bottomnav"): await pg.goto(U + h); await pg.wait_for_selector(sel, state="attached")
 async def pick(pg, inp, val): await pg.click(f'.field[data-field="{inp}"] input[value="{val}"] >> xpath=..')
@@ -28,15 +28,15 @@ async def main():
             await go(pg, "#/home")
 
             # ---------- 1. order + empty states ----------
-            check("Home order: Search (in the header), tiles, Priority groups (default quick groups), Priority scores",
-                  await pg.evaluate("!!document.querySelector('.appbar.hero .searchbar #search') && document.querySelector('#page-body').firstElementChild.classList.contains('home-tiles')") and
-                  await home_ids(pg) == ["home-priorityGroups", "home-priorityScores"])
+            check("Home order: Search (in the header), urgent protocols, tools, Priority groups (default quick groups); no empty boxes",
+                  await pg.evaluate("!!document.querySelector('.appbar.hero .searchbar #search') && document.querySelector('#page-body').firstElementChild.id === 'home-urgent' && !document.querySelector('#page-body .empty-state')") and
+                  await home_ids(pg) == ["home-priorityGroups"])
             dchips = [c.split("\n")[0].strip() for c in await pg.locator("#home-priorityGroups .chip").all_inner_texts()]
             check("default priority groups on a fresh install: Quick Clinical Examination, Neurotrauma, Vascular", dchips == ["Quick Clinical Examination", "Neurotrauma", "Vascular"], str(dchips))
             await go(pg, "#/favorites", "#home-favorites")
             empty = await pg.locator("#home-favorites .empty-state").inner_text()
-            check("empty state copy: 'No favorite scores yet.' / 'Add a score to Favorites for one-tap access.'", "No favorite scores yet." in empty and "Add a score to Favorites for one-tap access." in empty)
-            for sec, scr in [("favoriteGuides", "#/favorites"), ("recentCalc", "#/recents"), ("recentGuide", "#/recents"), ("recentConsent", "#/recents"), ("priorityScores", "#/home")]:
+            check("empty state copy: 'No favourite scores yet.' / 'Add a score to Favourites for one-tap access.'", "No favourite scores yet." in empty and "Add a score to Favourites for one-tap access." in empty)
+            for sec, scr in [("favoriteGuides", "#/favorites"), ("recentCalc", "#/recents"), ("recentGuide", "#/recents"), ("recentConsent", "#/recents"), ("recentRefs", "#/recents"), ("favoriteRefs", "#/favorites")]:
                 await go(pg, scr, f"#home-{sec}")
                 check(f"empty state for {sec} has title + guidance", await pg.locator(f"#home-{sec} .empty-state h3").count() == 1 and await pg.locator(f"#home-{sec} .empty-state p").count() == 1)
             await go(pg, "#/recents", "#home-recentCalc")
@@ -50,18 +50,18 @@ async def main():
             await go(pg, "#/calculate/s/gcs", ".field")
             await pg.click(".appbar [data-act=toggle-favorite]")
             st = await store(pg)
-            check("star on calculator → favorite scores only", st["favorites"] == ["gcs"] and st["favoriteGuides"] == [])
+            check("star on calculator → favourite scores only", st["favorites"] == ["gcs"] and st["favoriteGuides"] == [])
             await go(pg, "#/guide/s/nihss", "#g-sources")
             star = pg.locator(".appbar [data-act=toggle-favorite]")
-            check("guide star is a separate favorite (unpressed)", await star.get_attribute("aria-pressed") == "false" and "favorite guides" in await star.get_attribute("aria-label"))
+            check("guide star is a separate favorite (unpressed)", await star.get_attribute("aria-pressed") == "false" and "favourite guides" in await star.get_attribute("aria-label"))
             await star.click(); st = await store(pg)
-            check("star on guide → favorite guides only", st["favoriteGuides"] == ["nihss"] and st["favorites"] == ["gcs"])
+            check("star on guide → favourite guides only", st["favoriteGuides"] == ["nihss"] and st["favorites"] == ["gcs"])
             await go(pg, "#/guide/c/spine", ".score-card")
             await pg.click(".score-card:has-text('SINS') [data-act=toggle-favorite]")
-            check("star in Guide list adds to favorite guides", (await store(pg))["favoriteGuides"] == ["nihss", "sins"])
+            check("star in Guide list adds to favourite guides", (await store(pg))["favoriteGuides"] == ["nihss", "sins"])
             await go(pg, "#/favorites", "#home-favorites")
-            check("Favorite scores section shows GCS", await titles(pg, "favorites") == ["GCS"])
-            check("Favorite guides section shows NIHSS, SINS", await titles(pg, "favoriteGuides") == ["NIHSS", "SINS"])
+            check("Favourite scores section shows GCS", await titles(pg, "favorites") == ["GCS"])
+            check("Favourite guides section shows NIHSS, SINS", await titles(pg, "favoriteGuides") == ["NIHSS", "SINS"])
             await pg.click("#home-favorites .home-row a.open"); await pg.wait_for_selector(".field")
             ok1 = await pg.evaluate("location.hash") == "#/calculate/s/gcs"
             await go(pg, "#/favorites", "#home-favorites"); await pg.click("#home-favorites .home-row a.alt-view"); await pg.wait_for_selector("#g-sources", state="attached")
@@ -164,7 +164,7 @@ async def main():
             check("reorder categories in Settings changes Calculate list", names[0] == "Stroke", str(names[:4]))
 
             # ---------- 6. startup screen remembered ----------
-            for choice, h in [("calculate", "#/calculate"), ("guide", "#/guide"), ("home", "#/home")]:
+            for choice, h in [("calculate", "#/calculate"), ("protocols", "#/drugs/protocols"), ("drugs", "#/drugs"), ("home", "#/home")]:
                 await go(pg, "#/settings/home", "#s-startup"); await pg.click(f"[data-act=set-pref][data-key=startup][data-value={choice}]")
                 await pg.goto(U); await pg.reload(); await pg.wait_for_selector(".bottomnav"); await pg.wait_for_timeout(150)
                 check(f"startup = {choice} remembered across restart", await pg.evaluate("location.hash") == h)

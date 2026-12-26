@@ -1,5 +1,195 @@
 {
  "version": "2026-12-14",
+ "clusters": [
+  {
+   "id": "stroke",
+   "title": "Stroke and vascular",
+   "glyph": "stroke",
+   "topics": [
+    "ais-reperfusion",
+    "ich-management",
+    "sah-management",
+    "cvt",
+    "cerebrovascular",
+    "bp-targets",
+    "stroke-secondary"
+   ]
+  },
+  {
+   "id": "trauma",
+   "title": "Head injury and raised ICP",
+   "glyph": "tbi",
+   "topics": [
+    "tbi-initial",
+    "icp-tiers",
+    "osmotherapy",
+    "csdh",
+    "psh"
+   ]
+  },
+  {
+   "id": "spine",
+   "title": "Spine emergencies",
+   "glyph": "spine",
+   "topics": [
+    "sci-acute",
+    "spinal-emergencies"
+   ]
+  },
+  {
+   "id": "seizures",
+   "title": "Seizures and epilepsy",
+   "glyph": "seizure",
+   "topics": [
+    "status",
+    "status-refractory",
+    "epilepsy-asm",
+    "asm-prophylaxis",
+    "phenytoin-levels"
+   ]
+  },
+  {
+   "id": "infection",
+   "title": "Infection",
+   "glyph": "infection",
+   "topics": [
+    "meningitis",
+    "encephalitis",
+    "tb-meningitis",
+    "neurocysticercosis",
+    "tetanus",
+    "prophylaxis"
+   ]
+  },
+  {
+   "id": "clotting",
+   "title": "Bleeding and clotting",
+   "glyph": "ich",
+   "topics": [
+    "reversal",
+    "periop-antithrombotic",
+    "vte-neuro"
+   ]
+  },
+  {
+   "id": "sodium",
+   "title": "Sodium, electrolytes and steroids",
+   "glyph": "flask",
+   "topics": [
+    "sodium",
+    "di-siadh",
+    "electrolytes",
+    "steroids",
+    "steroid-cover",
+    "pituitary-apoplexy"
+   ]
+  },
+  {
+   "id": "icu",
+   "title": "Neurocritical care",
+   "glyph": "icu",
+   "topics": [
+    "icu-sedation",
+    "delirium",
+    "nms-serotonin",
+    "opioid-reversal",
+    "neurotoxic-poisoning",
+    "post-arrest",
+    "brain-death"
+   ]
+  },
+  {
+   "id": "neuromuscular",
+   "title": "Neuromuscular and immune",
+   "glyph": "nerve",
+   "topics": [
+    "neuromuscular",
+    "gbs-acute",
+    "mg-management",
+    "ms-nmosd-relapse"
+   ]
+  },
+  {
+   "id": "neurology",
+   "title": "Headache, movement and general neurology",
+   "glyph": "neurology",
+   "topics": [
+    "acute-migraine",
+    "headache-prevention",
+    "iih",
+    "pd-treatment",
+    "pd-nbm",
+    "neuropathic-spasticity",
+    "wernicke",
+    "wilson"
+   ]
+  },
+  {
+   "id": "surgery",
+   "title": "Neurosurgery: around the operation",
+   "glyph": "skull",
+   "topics": [
+    "evd-shunt",
+    "neuro-oncology",
+    "pain-neurosurgery",
+    "local-anaesthetic",
+    "ponv-craniotomy"
+   ]
+  },
+  {
+   "id": "anaesthesia",
+   "title": "Neuro anaesthesia",
+   "glyph": "anaes",
+   "topics": [
+    "rsi-brain",
+    "craniotomy-anaes",
+    "awake-craniotomy",
+    "aneurysm-anaes",
+    "posterior-fossa-anaes",
+    "pituitary-anaes",
+    "spine-anaes",
+    "inr-anaes",
+    "neuromonitoring-anaes",
+    "anaes-brain-physiology",
+    "vae",
+    "malignant-hyperthermia"
+   ]
+  }
+ ],
+ "urgent": [
+  {
+   "id": "status",
+   "label": "Status epilepticus"
+  },
+  {
+   "id": "icp-tiers",
+   "label": "Raised ICP"
+  },
+  {
+   "id": "ais-reperfusion",
+   "label": "Ischaemic stroke"
+  },
+  {
+   "id": "ich-management",
+   "label": "Brain haemorrhage"
+  },
+  {
+   "id": "sah-management",
+   "label": "Subarachnoid haemorrhage"
+  },
+  {
+   "id": "tbi-initial",
+   "label": "Head injury"
+  },
+  {
+   "id": "sci-acute",
+   "label": "Spinal cord injury"
+  },
+  {
+   "id": "reversal",
+   "label": "Reverse anticoagulants"
+  }
+ ],
  "disclaimer": "Educational ranges from the cited sources; follow your hospital protocol and the product information.",
  "sources": {
   "btf4": "Carney N, Totten AM, O'Reilly C, et al. Guidelines for the Management of Severe Traumatic Brain Injury, Fourth Edition. Neurosurgery. 2017;80(1):6-15 (Brain Trauma Foundation, 2016).",
@@ -1316,7 +1506,9 @@
     "hydrocortisone",
     "methylprednisolone",
     "prednisolone"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "status",
@@ -1498,7 +1690,11 @@
     "propofol",
     "valproate",
     "thiopental"
-   ]
+   ],
+   "scores": [
+    "stess"
+   ],
+   "consent": []
   },
   {
    "id": "asm-prophylaxis",
@@ -1554,7 +1750,9 @@
    "drugs": [
     "levetiracetam",
     "phenytoin"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "phenytoin-levels",
@@ -1641,7 +1839,9 @@
    ],
    "drugs": [
     "phenytoin"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "osmotherapy",
@@ -1773,7 +1973,11 @@
    "drugs": [
     "hypertonic-saline",
     "mannitol"
-   ]
+   ],
+   "scores": [
+    "osmolality"
+   ],
+   "consent": []
   },
   {
    "id": "reversal",
@@ -1899,7 +2103,9 @@
     "tranexamic-acid",
     "vitamin-k",
     "warfarin"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "cerebrovascular",
@@ -1992,7 +2198,11 @@
     "nicardipine",
     "nimodipine",
     "tenecteplase"
-   ]
+   ],
+   "scores": [
+    "nihss"
+   ],
+   "consent": []
   },
   {
    "id": "neuromuscular",
@@ -2069,7 +2279,13 @@
     "ivig",
     "prednisolone",
     "pyridostigmine"
-   ]
+   ],
+   "scores": [
+    "gbsds",
+    "egris",
+    "mgfa"
+   ],
+   "consent": []
   },
   {
    "id": "sodium",
@@ -2140,7 +2356,9 @@
     "hypertonic-saline",
     "sodium-chloride-oral",
     "tolvaptan"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "prophylaxis",
@@ -2215,7 +2433,9 @@
     "cefuroxime",
     "clindamycin",
     "vancomycin"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "pain-neurosurgery",
@@ -2354,7 +2574,9 @@
     "ropivacaine",
     "tapentadol",
     "tramadol"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "icu-sedation",
@@ -2485,7 +2707,9 @@
     "pentobarbital",
     "propofol",
     "remifentanil"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "rsi-brain",
@@ -2662,7 +2886,13 @@
     "sugammadex",
     "suxamethonium",
     "thiopental"
-   ]
+   ],
+   "scores": [
+    "mallampati",
+    "cormack",
+    "gcs"
+   ],
+   "consent": []
   },
   {
    "id": "local-anaesthetic",
@@ -2776,7 +3006,9 @@
     "lidocaine",
     "lipid-emulsion",
     "ropivacaine"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "opioid-reversal",
@@ -2867,7 +3099,9 @@
     "naloxone",
     "oxycodone",
     "tramadol"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "bp-targets",
@@ -2991,7 +3225,11 @@
     "phentolamine",
     "phenylephrine",
     "vasopressin"
-   ]
+   ],
+   "scores": [
+    "cpp"
+   ],
+   "consent": []
   },
   {
    "id": "electrolytes",
@@ -3115,7 +3353,9 @@
     "magnesium-sulfate",
     "phosphate",
     "potassium-chloride"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "di-siadh",
@@ -3231,7 +3471,9 @@
     "hypertonic-saline",
     "sodium-chloride-oral",
     "tolvaptan"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "steroid-cover",
@@ -3327,7 +3569,9 @@
     "hydrocortisone",
     "levothyroxine",
     "prednisolone"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "meningitis",
@@ -3470,6 +3714,10 @@
     "linezolid",
     "meropenem",
     "vancomycin"
+   ],
+   "scores": [],
+   "consent": [
+    "lumbar-puncture"
    ]
   },
   {
@@ -3607,7 +3855,9 @@
     "rizatriptan",
     "sumatriptan",
     "zolmitriptan"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "neuropathic-spasticity",
@@ -3735,7 +3985,12 @@
     "nortriptyline",
     "pregabalin",
     "tizanidine"
-   ]
+   ],
+   "scores": [
+    "mas",
+    "mts"
+   ],
+   "consent": []
   },
   {
    "id": "delirium",
@@ -3841,7 +4096,9 @@
     "haloperidol",
     "olanzapine",
     "quetiapine"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "vte-neuro",
@@ -3937,7 +4194,9 @@
    "drugs": [
     "enoxaparin",
     "heparin"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "ais-reperfusion",
@@ -4110,6 +4369,17 @@
     "lecanemab",
     "nicardipine",
     "tenecteplase"
+   ],
+   "scores": [
+    "nihss",
+    "aspects",
+    "pcaspects",
+    "mrs",
+    "mtici"
+   ],
+   "consent": [
+    "thrombectomy",
+    "dc-stroke"
    ]
   },
   {
@@ -4235,7 +4505,9 @@
     "enoxaparin",
     "heparin",
     "warfarin"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "tb-meningitis",
@@ -4420,7 +4692,9 @@
     "pyrazinamide",
     "pyridoxine",
     "rifampicin"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "neurocysticercosis",
@@ -4536,7 +4810,9 @@
     "dexamethasone",
     "praziquantel",
     "prednisolone"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "encephalitis",
@@ -4647,7 +4923,9 @@
     "ivig",
     "methylprednisolone",
     "rituximab"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "wernicke",
@@ -4749,7 +5027,9 @@
     "glucose-iv",
     "magnesium-sulfate",
     "thiamine"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "ms-nmosd-relapse",
@@ -4868,7 +5148,9 @@
     "methylprednisolone",
     "prednisolone",
     "satralizumab"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "icp-tiers",
@@ -4977,6 +5259,15 @@
     "pentobarbital",
     "propofol",
     "rocuronium"
+   ],
+   "scores": [
+    "cpp",
+    "gcs",
+    "marshall"
+   ],
+   "consent": [
+    "icp-monitor",
+    "evd"
    ]
   },
   {
@@ -5131,6 +5422,15 @@
     "methylprednisolone",
     "nifedipine",
     "noradrenaline"
+   ],
+   "scores": [
+    "frankel",
+    "slic",
+    "tlics",
+    "mrc"
+   ],
+   "consent": [
+    "spine-fracture-fixation"
    ]
   },
   {
@@ -5284,7 +5584,9 @@
     "midazolam",
     "neostigmine",
     "pralidoxime"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "nms-serotonin",
@@ -5434,7 +5736,9 @@
     "haloperidol",
     "lorazepam",
     "methylene-blue"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "periop-antithrombotic",
@@ -5590,7 +5894,12 @@
     "ticagrelor",
     "vitamin-k",
     "warfarin"
-   ]
+   ],
+   "scores": [
+    "chadsvasc",
+    "hasbled"
+   ],
+   "consent": []
   },
   {
    "id": "pd-nbm",
@@ -5703,7 +6012,9 @@
     "ondansetron",
     "prochlorperazine",
     "rotigotine"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "malignant-hyperthermia",
@@ -5810,7 +6121,9 @@
     "sevoflurane",
     "sodium-bicarbonate",
     "suxamethonium"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "awake-craniotomy",
@@ -5930,6 +6243,10 @@
     "propofol",
     "remifentanil",
     "ropivacaine"
+   ],
+   "scores": [],
+   "consent": [
+    "awake-craniotomy"
    ]
   },
   {
@@ -6075,7 +6392,11 @@
     "haloperidol",
     "ondansetron",
     "palonosetron"
-   ]
+   ],
+   "scores": [
+    "apfel"
+   ],
+   "consent": []
   },
   {
    "id": "vae",
@@ -6192,7 +6513,9 @@
     "nitrous-oxide",
     "noradrenaline",
     "phenylephrine"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "ich-management",
@@ -6320,6 +6643,16 @@
     "paracetamol",
     "pcc",
     "vitamin-k"
+   ],
+   "scores": [
+    "ich",
+    "ichvolume",
+    "func",
+    "gcs"
+   ],
+   "consent": [
+    "craniotomy-haematoma",
+    "evd"
    ]
   },
   {
@@ -6470,7 +6803,14 @@
     "rivaroxaban",
     "ticagrelor",
     "warfarin"
-   ]
+   ],
+   "scores": [
+    "abcd2",
+    "chadsvasc",
+    "hasbled",
+    "toast"
+   ],
+   "consent": []
   },
   {
    "id": "mg-management",
@@ -6636,6 +6976,12 @@
     "rituximab",
     "sugammadex",
     "tacrolimus"
+   ],
+   "scores": [
+    "mgfa"
+   ],
+   "consent": [
+    "plasma-exchange"
    ]
   },
   {
@@ -6758,6 +7104,15 @@
     "gabapentin",
     "heparin",
     "ivig"
+   ],
+   "scores": [
+    "gbsds",
+    "egos",
+    "egris"
+   ],
+   "consent": [
+    "plasma-exchange",
+    "lumbar-puncture"
    ]
   },
   {
@@ -6916,7 +7271,9 @@
     "valproate",
     "vigabatrin",
     "zonisamide"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "status-refractory",
@@ -7032,7 +7389,11 @@
     "pyridoxine",
     "tocilizumab",
     "topiramate"
-   ]
+   ],
+   "scores": [
+    "stess"
+   ],
+   "consent": []
   },
   {
    "id": "pd-treatment",
@@ -7166,7 +7527,11 @@
     "safinamide",
     "selegiline",
     "trihexyphenidyl"
-   ]
+   ],
+   "scores": [
+    "hoehnyahr"
+   ],
+   "consent": []
   },
   {
    "id": "headache-prevention",
@@ -7319,7 +7684,9 @@
     "topiramate",
     "verapamil",
     "zolmitriptan"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "iih",
@@ -7412,6 +7779,12 @@
    "drugs": [
     "acetazolamide",
     "topiramate"
+   ],
+   "scores": [],
+   "consent": [
+    "lumbar-puncture",
+    "vp-shunt",
+    "onsf"
    ]
   },
   {
@@ -7522,7 +7895,9 @@
     "pyridoxine",
     "trientine",
     "zinc-acetate"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "sah-management",
@@ -7660,6 +8035,17 @@
     "noradrenaline",
     "papaverine",
     "verapamil"
+   ],
+   "scores": [
+    "wfns",
+    "hunthess",
+    "mfisher",
+    "vasograde"
+   ],
+   "consent": [
+    "aneurysm-clipping",
+    "coiling",
+    "evd"
    ]
   },
   {
@@ -7793,6 +8179,18 @@
     "mannitol",
     "phenytoin",
     "tranexamic-acid"
+   ],
+   "scores": [
+    "gcs",
+    "gcsp",
+    "pupils",
+    "marshall",
+    "rotterdam",
+    "cchr"
+   ],
+   "consent": [
+    "dc-evacuation",
+    "icp-monitor"
    ]
   },
   {
@@ -7921,7 +8319,9 @@
     "methylprednisolone",
     "noradrenaline",
     "vasopressin"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "post-arrest",
@@ -8029,7 +8429,11 @@
     "noradrenaline",
     "propofol",
     "valproate"
-   ]
+   ],
+   "scores": [
+    "gcs"
+   ],
+   "consent": []
   },
   {
    "id": "tetanus",
@@ -8135,7 +8539,9 @@
     "midazolam",
     "morphine",
     "tetanus-immunoglobulin"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "psh",
@@ -8198,7 +8604,9 @@
     "gabapentin",
     "morphine",
     "propranolol"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "pituitary-apoplexy",
@@ -8260,6 +8668,10 @@
    "drugs": [
     "desmopressin",
     "hydrocortisone"
+   ],
+   "scores": [],
+   "consent": [
+    "transsphenoidal"
    ]
   },
   {
@@ -8363,6 +8775,15 @@
     "meropenem",
     "polymyxin-b",
     "vancomycin"
+   ],
+   "scores": [
+    "evans",
+    "fohr"
+   ],
+   "consent": [
+    "evd",
+    "vp-shunt",
+    "etv"
    ]
   },
   {
@@ -8437,7 +8858,14 @@
     "dexamethasone",
     "pantoprazole",
     "zoledronic-acid"
-   ]
+   ],
+   "scores": [
+    "sins",
+    "tomita",
+    "rtokuhashi",
+    "mrc"
+   ],
+   "consent": []
   },
   {
    "id": "csdh",
@@ -8497,6 +8925,14 @@
    "drugs": [
     "atorvastatin",
     "dexamethasone"
+   ],
+   "scores": [
+    "markwalder",
+    "gcs"
+   ],
+   "consent": [
+    "burr-hole-sdh",
+    "mma-embolisation"
    ]
   },
   {
@@ -8636,6 +9072,15 @@
     "temozolomide",
     "vincristine",
     "vorasidenib"
+   ],
+   "scores": [
+    "kps",
+    "ecog",
+    "gpa"
+   ],
+   "consent": [
+    "craniotomy-tumour",
+    "brain-biopsy"
    ]
   },
   {
@@ -8790,7 +9235,9 @@
     "propofol",
     "sevoflurane",
     "thiopental"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "craniotomy-anaes",
@@ -8869,7 +9316,9 @@
     "propofol",
     "remifentanil",
     "sufentanil"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "aneurysm-anaes",
@@ -8946,7 +9395,9 @@
     "nimodipine",
     "propofol",
     "thiopental"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "posterior-fossa-anaes",
@@ -9014,7 +9465,9 @@
     "glycopyrrolate",
     "propofol",
     "remifentanil"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "pituitary-anaes",
@@ -9080,7 +9533,9 @@
     "desmopressin",
     "dexamethasone",
     "hydrocortisone"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "spine-anaes",
@@ -9151,7 +9606,11 @@
     "sugammadex",
     "suxamethonium",
     "tranexamic-acid"
-   ]
+   ],
+   "scores": [
+    "mallampati"
+   ],
+   "consent": []
   },
   {
    "id": "inr-anaes",
@@ -9238,7 +9697,9 @@
     "protamine",
     "tirofiban",
     "verapamil"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   },
   {
    "id": "neuromonitoring-anaes",
@@ -9363,7 +9824,9 @@
     "remifentanil",
     "sevoflurane",
     "sufentanil"
-   ]
+   ],
+   "scores": [],
+   "consent": []
   }
  ],
  "drugs": [

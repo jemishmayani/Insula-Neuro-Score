@@ -1,0 +1,57 @@
+# -*- coding: utf-8 -*-
+"""How the protocols are browsed (v0.36): clinical themes, the time-critical set shown first, and the scores and consent
+procedures each protocol opens. Navigation only: no clinical wording lives here. build_drugs.py fails if a protocol is in no
+theme or in two, or if a linked score or consent procedure does not exist."""
+
+# (id, title, icon, protocols in reading order)
+CLUSTERS = [
+    ("stroke", "Stroke and vascular", "stroke", ["ais-reperfusion", "ich-management", "sah-management", "cvt", "cerebrovascular", "bp-targets", "stroke-secondary"]),
+    ("trauma", "Head injury and raised ICP", "tbi", ["tbi-initial", "icp-tiers", "osmotherapy", "csdh", "psh"]),
+    ("spine", "Spine emergencies", "spine", ["sci-acute", "spinal-emergencies"]),
+    ("seizures", "Seizures and epilepsy", "seizure", ["status", "status-refractory", "epilepsy-asm", "asm-prophylaxis", "phenytoin-levels"]),
+    ("infection", "Infection", "infection", ["meningitis", "encephalitis", "tb-meningitis", "neurocysticercosis", "tetanus", "prophylaxis"]),
+    ("clotting", "Bleeding and clotting", "ich", ["reversal", "periop-antithrombotic", "vte-neuro"]),
+    ("sodium", "Sodium, electrolytes and steroids", "flask", ["sodium", "di-siadh", "electrolytes", "steroids", "steroid-cover", "pituitary-apoplexy"]),
+    ("icu", "Neurocritical care", "icu", ["icu-sedation", "delirium", "nms-serotonin", "opioid-reversal", "neurotoxic-poisoning", "post-arrest", "brain-death"]),
+    ("neuromuscular", "Neuromuscular and immune", "nerve", ["neuromuscular", "gbs-acute", "mg-management", "ms-nmosd-relapse"]),
+    ("neurology", "Headache, movement and general neurology", "neurology", ["acute-migraine", "headache-prevention", "iih", "pd-treatment", "pd-nbm", "neuropathic-spasticity", "wernicke", "wilson"]),
+    ("surgery", "Neurosurgery: around the operation", "skull", ["evd-shunt", "neuro-oncology", "pain-neurosurgery", "local-anaesthetic", "ponv-craniotomy"]),
+    ("anaesthesia", "Neuro anaesthesia", "anaes", ["rsi-brain", "craniotomy-anaes", "awake-craniotomy", "aneurysm-anaes", "posterior-fossa-anaes", "pituitary-anaes", "spine-anaes", "inr-anaes",
+                                                "neuromonitoring-anaes", "anaes-brain-physiology", "vae", "malignant-hyperthermia"]),
+]
+
+# time-critical protocols, shown first on the Protocols page and on Home: (protocol, short label)
+URGENT = [("status", "Status epilepticus"), ("icp-tiers", "Raised ICP"), ("ais-reperfusion", "Ischaemic stroke"), ("ich-management", "Brain haemorrhage"),
+          ("sah-management", "Subarachnoid haemorrhage"), ("tbi-initial", "Head injury"), ("sci-acute", "Spinal cord injury"), ("reversal", "Reverse anticoagulants")]
+
+SCORES = {
+    "ais-reperfusion": ["nihss", "aspects", "pcaspects", "mrs", "mtici"], "ich-management": ["ich", "ichvolume", "func", "gcs"], "sah-management": ["wfns", "hunthess", "mfisher", "vasograde"],
+    "stroke-secondary": ["abcd2", "chadsvasc", "hasbled", "toast"], "cerebrovascular": ["nihss"], "bp-targets": ["cpp"], "tbi-initial": ["gcs", "gcsp", "pupils", "marshall", "rotterdam", "cchr"],
+    "icp-tiers": ["cpp", "gcs", "marshall"], "osmotherapy": ["osmolality"], "csdh": ["markwalder", "gcs"], "sci-acute": ["frankel", "slic", "tlics", "mrc"],
+    "spinal-emergencies": ["sins", "tomita", "rtokuhashi", "mrc"], "status": ["stess"], "status-refractory": ["stess"], "gbs-acute": ["gbsds", "egos", "egris"], "neuromuscular": ["gbsds", "egris", "mgfa"],
+    "mg-management": ["mgfa"], "pd-treatment": ["hoehnyahr"], "neuro-oncology": ["kps", "ecog", "gpa"], "periop-antithrombotic": ["chadsvasc", "hasbled"], "ponv-craniotomy": ["apfel"],
+    "rsi-brain": ["mallampati", "cormack", "gcs"], "neuropathic-spasticity": ["mas", "mts"], "post-arrest": ["gcs"], "evd-shunt": ["evans", "fohr"], "spine-anaes": ["mallampati"],
+}
+CONSENT = {
+    "evd-shunt": ["evd", "vp-shunt", "etv"], "csdh": ["burr-hole-sdh", "mma-embolisation"], "sah-management": ["aneurysm-clipping", "coiling", "evd"], "ich-management": ["craniotomy-haematoma", "evd"],
+    "ais-reperfusion": ["thrombectomy", "dc-stroke"], "tbi-initial": ["dc-evacuation", "icp-monitor"], "icp-tiers": ["icp-monitor", "evd"], "awake-craniotomy": ["awake-craniotomy"],
+    "meningitis": ["lumbar-puncture"], "gbs-acute": ["plasma-exchange", "lumbar-puncture"], "mg-management": ["plasma-exchange"], "pituitary-apoplexy": ["transsphenoidal"], "iih": ["lumbar-puncture", "vp-shunt", "onsf"],
+    "neuro-oncology": ["craniotomy-tumour", "brain-biopsy"], "sci-acute": ["spine-fracture-fixation"],
+}
+
+
+def check(topic_ids, score_ids, consent_ids):
+    """Returns a list of problems (empty when the map is complete)."""
+    P, seen = [], {}
+    for cid, title, icon, tops in CLUSTERS:
+        for t in tops:
+            if t not in topic_ids: P.append(f"clusters: unknown protocol {t!r} in {cid}")
+            if t in seen: P.append(f"clusters: {t} is in both {seen[t]} and {cid}")
+            seen[t] = cid
+    P += [f"clusters: protocol {t} is in no theme" for t in topic_ids if t not in seen]
+    P += [f"clusters: unknown urgent protocol {t}" for t, _ in URGENT if t not in topic_ids]
+    for name, table, known in (("score", SCORES, score_ids), ("consent procedure", CONSENT, consent_ids)):
+        for t, ids in table.items():
+            if t not in topic_ids: P.append(f"clusters: unknown protocol {t!r} with linked {name}s")
+            P += [f"clusters: {t} links unknown {name} {i}" for i in ids if i not in known]
+    return P

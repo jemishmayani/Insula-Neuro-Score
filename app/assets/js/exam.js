@@ -41,11 +41,10 @@
   function rootBody() {
     var cards = DATA.specialties.map(function (s) {
       var e = s.essentials || {}, n = (e.protocols || []).length + (e.drugs || []).length;
-      return UI.CategoryCard({ category: { name: s.name, glyph: s.glyph || GLYPH[s.id] || "guide", description: n ? "Most-asked protocols, medicines and scores, and revision notes" : s.blurb },
+      return UI.CategoryCard({ category: { id: s.id, name: s.name, glyph: s.glyph || GLYPH[s.id] || "guide", description: n ? "Most-asked protocols, medicines and scores, and revision notes" : s.blurb },
         href: "#/exam/s/" + s.id, count: topicsIn(s.id).length, noun: "note" });
     }).join("");
-    return UI.PageHead({ kicker: "Revision", title: "Exam & viva", sub: "For each specialty: the protocols, medicines and scores examiners ask about most, and short revision notes." }) +
-      searchBlock() + '<div id="page-body">' +
+    return searchBlock() + '<div id="page-body"><p class="lede">The protocols, medicines and scores examiners ask about most, and short revision notes.</p>' +
       (DATA.specialties.length ? UI.Section({ id: "exam-specs", title: "Specialties", body: '<div class="category-grid">' + cards + "</div>" })
         : '<div class="section">' + UI.EmptyState({ icon: "viva", title: "No topics yet", message: "Exam topics will appear here." }) + "</div>") +
       note(DATA.disclaimer) + "</div>";
@@ -81,7 +80,7 @@
     t.points.forEach(function (p) { add(p.src); }); add(t.src);
     return o;
   }
-  function cite(list, o) { return list && list.length ? '<sup class="drug-ref">' + list.map(function (s) { return "[" + (o.indexOf(s) + 1) + "]"; }).join("") + "</sup>" : ""; }
+  function cite(list, o) { return UI.Cite(list, o, DATA.sources); }
   var REL = [["scores", "Scores", function (id) { return "#/guide/s/" + id; }], ["drugs", "Drugs", function (id) { return "#/drugs/d/" + id; }],
              ["protocols", "Protocols", function (id) { return "#/drugs/t/" + id; }], ["consent", "Consent", function (id) { return "#/consent/p/" + id; }]];
   function related(t) {
@@ -93,7 +92,7 @@
   }
   function topicBody(t) {
     var o = order(t), sp = DATA.specById[t.specialty] || { name: "" };
-    var secs = UI.Acc("points", "Key points", '<ul class="acc-list">' + t.points.map(function (p) { return "<li>" + esc(p.text) + cite(p.src, o) + "</li>"; }).join("") + "</ul>", true, t.points.length) +
+    var secs = UI.Acc("points", "Key points", '<ul class="acc-list">' + t.points.map(function (p) { return "<li>" + UI.Glue(esc(p.text), cite(p.src, o)) + "</li>"; }).join("") + "</ul>", true, t.points.length) +
       ((t.pitfalls || []).length ? UI.Acc("pitfalls", "Pitfalls", '<ul class="acc-list is-serious">' + t.pitfalls.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>") : "") +
       UI.Acc("related", "Related in the app", related(t)) +
       ((t.verify || []).length ? UI.Acc("verify", "Points to verify", '<ul class="acc-list exam-verify">' + t.verify.map(function (x) { return '<li><span class="drug-check">Verify: ' + esc(x) + "</span></li>"; }).join("") + "</ul>") : "") +

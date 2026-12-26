@@ -66,6 +66,13 @@
     oncology: '<circle cx="12" cy="12" r="4"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l3 3M16 16l3 3M5 19l3-3M16 8l3-3"/>',
     functional: '<circle cx="12" cy="5" r="2"/><path d="M12 7v6l-3 8M12 13l3 8M7 10h10"/>',
     icu: '<path d="M3 12h4l2-5 4 10 2-5h6"/>',
+    anaes: '<path d="M18 2l4 4M20 4l-3.5 3.5"/><path d="M14 5l5 5-8.5 8.5H5.500V13.500z"/><path d="M5.500 18.500L2.500 21.500M10 9l2.500 2.500M7.500 11.500l2.500 2.500"/>',
+    skull: '<path d="M12 3a8 8 0 0 0-8 8c0 3 1.500 4.500 3 5.500V20h10v-3.500c1.500-1 3-2.500 3-5.500a8 8 0 0 0-8-8z"/><circle cx="9" cy="11.500" r="1.600"/><circle cx="15" cy="11.500" r="1.600"/><path d="M10.500 20v-2.500M13.500 20v-2.500"/>',
+    child: '<circle cx="12" cy="12" r="9"/><path d="M9 14.500s1 1.500 3 1.500 3-1.500 3-1.500"/><path d="M9 10v.5M15 10v.5"/><path d="M12 3c1.500 1 1.500 3 0 3.500"/>',
+    nerve: '<circle cx="6" cy="6" r="2.500"/><path d="M7.800 7.800L16 16"/><path d="M16 16l4.500-1.500M16 16l-1.500 4.500M16 16l4 4M6 3.500V1.500M3.500 6h-2"/>',
+    infection: '<circle cx="12" cy="12" r="5"/><path d="M12 7V3M12 21v-4M7 12H3M21 12h-4M8.500 8.500L5.700 5.700M18.300 18.300l-2.800-2.800M15.500 8.500l2.800-2.800M5.700 18.300l2.800-2.800"/>',
+    flask: '<path d="M9 3h6M10 3v6L4.500 18.500A1.700 1.700 0 0 0 6 21h12a1.700 1.700 0 0 0 1.500-2.500L14 9V3"/><path d="M7.500 15h9"/>',
+    seizure: '<path d="M2 12h3l1.500-4 2.500 9 2.500-13 2.500 13 2-7 1.500 2H22"/>',
     neurology: '<circle cx="12" cy="8" r="3"/><path d="M12 11v4M12 15l-4.5 5M12 15l4.5 5M9.5 6.5L6 4M14.5 6.5L18 4M9 9.5L5 11M15 9.5l4 1.5"/>',
     exam: '<path d="M14.5 3.5l6 6-2.5 2.5-6-6z"/><path d="M13.25 7.25L4 16.5 7.5 20l9.25-9.25"/>',
     viva: '<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/><path d="M10 8.2a2 2 0 1 1 2.6 1.9c-.4.2-.6.5-.6.9v.4"/><path d="M12 13.4v.1"/>'
@@ -139,7 +146,7 @@
   /** ScoreCard({score, href, sub, badge, favorite, trailing}) — list row (render inside CardList) */
   function ScoreCard(o) {
     var s = o.score;
-    var noun = o.favKey === "favoriteGuides" ? "favorite guides" : "favorite scores";
+    var noun = o.favKey === "favoriteGuides" ? "favourite guides" : "favourite scores";
     var fav = o.favorite == null ? "" : IconButton({ icon: "star", label: (o.favorite ? "Remove " : "Add ") + s.abbreviation + (o.favorite ? " from " : " to ") + noun, act: "toggle-favorite", pressed: o.favorite, data: { id: s.id, key: o.favKey || "favorites" } });
     return '<li class="score-card"><a class="open" href="' + esc(o.href) + '" data-nav><span class="text"><span class="title">' + esc(s.abbreviation) +
       (o.badge ? " " + o.badge : "") + '</span><span class="sub">' + esc(o.sub != null ? o.sub : s.name) + "</span></span>" + icon("chevron", "chev") + "</a>" + fav + (o.trailing || "") + "</li>";
@@ -148,8 +155,9 @@
 
   /** CategoryCard({category, href, count}) */
   function CategoryCard(o) {
-    var c = o.category;
-    return '<a class="category-card" href="' + esc(o.href) + '" data-nav><span class="glyph">' + icon(c.glyph) + '</span><span class="text"><span class="name">' + esc(c.name) +
+    var c = o.category;   // clearer glyphs for groups whose content still names a shared one
+    var glyph = { anaesthesia: "anaes", skullbase: "skull", paediatric: "child", peripheral: "nerve" }[c.id] || c.glyph;
+    return '<a class="category-card" href="' + esc(o.href) + '" data-nav><span class="glyph">' + icon(glyph) + '</span><span class="text"><span class="name">' + esc(c.name) +
       '</span><span class="count">' + o.count + " " + (o.noun || "item") + (o.count === 1 ? "" : "s") + (c.description ? " · " + esc(c.description) : "") + "</span></span>" + icon("chevron", "chev") + "</a>";
   }
 
@@ -450,7 +458,7 @@
   if (typeof document !== "undefined") document.addEventListener("pointerdown", function (e) { if (e.target.closest && e.target.closest(".segmented, .bottomnav")) segClickAt = Date.now(); }, true);
   function segKey(g) { return g.getAttribute("aria-label") || g.getAttribute("aria-labelledby") || ""; }
   function segTarget(g) { return g.querySelector(':scope > [aria-pressed="true"], :scope > [aria-current="page"], :scope > .is-on'); }
-  function segGroups() { return document.querySelectorAll(".segmented, .bottomnav"); }
+  function segGroups() { return document.querySelectorAll(".segmented"); }
   function placeSeg(g, animate) {
     var t = segTarget(g); if (!t) { if (g.classList.contains("has-thumb")) g.classList.remove("has-thumb"); return; }
     var x = t.offsetLeft, w = t.offsetWidth, y = t.offsetTop, h = t.offsetHeight;
@@ -522,11 +530,11 @@
   }
   /* Folding sections (v0.30): a white sheet of <details> rows, one open by default, and an Expand all button.
      The click handler for [data-act=acc-all] lives in drugs.js and works inside .drug-page or .acc-page. */
-  function Acc(id, title, body, open, count, domId) {
+  function Acc(id, title, body, open, count, domId, glyph) {
     if (!body) return "";
     var el = domId || "acc-" + id, m = tabMemo[mk("acc:" + el)], def = !!open;
     if (typeof m === "boolean") open = m;   // going back keeps the sections that were open; a fresh visit forgets them
-    return '<details class="acc" id="' + esc(el) + '"' + (def ? ' data-default-open=""' : "") + (open ? " open" : "") + '><summary><span class="acc-t">' + esc(title) + "</span>" +
+    return '<details class="acc" id="' + esc(el) + '"' + (def ? ' data-default-open=""' : "") + (open ? " open" : "") + '><summary>' + (glyph ? '<span class="acc-i" aria-hidden="true">' + icon(glyph) + "</span>" : "") + '<span class="acc-t">' + esc(title) + "</span>" +
       (count != null ? '<span class="acc-n">' + esc(String(count)) + "</span>" : "") + '<span class="acc-chev" aria-hidden="true">' + icon("down") + "</span></summary>" +
       '<div class="acc-body">' + body + "</div></details>";
   }
@@ -536,14 +544,33 @@
       var m = tabMemo[mk("acc:" + d.id)]; d.open = typeof m === "boolean" ? m : d.hasAttribute("data-default-open");
     });
   }
+  /* Jump bar (v0.36): sticks under the app bar and jumps to a section, opening it. Built from the sections themselves,
+     so it can never list one that is missing. */
+  var JUMP_SHORT = { "acc-adult": "Adult dose", "acc-paeds": "Children", "acc-calc": "Calculator", "acc-organ": "Kidney and liver", "acc-preg": "Pregnancy", "acc-inter": "Interactions", "acc-warn": "Warnings",
+    "acc-admin": "How to give", "acc-verify": "To verify", "acc-doses": "Doses", "acc-drugs": "Drugs", "acc-related": "Related" };
+  function JumpBar(items, tools) {
+    return '<div class="jumpbar"><nav class="jumps" aria-label="On this page">' + items.map(function (x) { return '<a class="jump" href="#" data-jump="' + esc(x.id) + '">' + x.html + "</a>"; }).join("") + "</nav>" +
+      (tools === false ? "" : '<button type="button" class="acc-all" data-act="acc-all" aria-pressed="false">Expand all</button>') + "</div>";
+  }
   function AccGroup(secs, tools) {
-    return (tools === false ? "" : '<div class="acc-tools"><button type="button" class="acc-all" data-act="acc-all" aria-pressed="false">Expand all</button></div>') +
-      '<div class="acc-group">' + secs + "</div>";
+    var items = [], re = /<details class="acc" id="([^"]+)"[^>]*><summary><span class="acc-t">([^<]*)</g, m;
+    while ((m = re.exec(secs))) items.push({ id: m[1], html: JUMP_SHORT[m[1]] || m[2] });
+    return (tools === false ? "" : JumpBar(items)) + '<div class="acc-group">' + secs + "</div>";
+  }
+  /** Keeps a reference number on the same line as the last word before it. */
+  function Glue(html, sup) { return sup ? html.replace(/([^\s<>]*)$/, function (w) { return '<span class="nb">' + w + sup + "</span>"; }) : html; }
+  /** Cite(ids, order, sources) — the numbers after a statement; a tap shows the full references. */
+  function Cite(ids, order, sources) {
+    if (!ids || !ids.length) return "";
+    ids = ids.slice().sort(function (a, b) { return order.indexOf(a) - order.indexOf(b); });
+    var ns = ids.map(function (s) { return order.indexOf(s) + 1; });
+    var payload = JSON.stringify({ title: ns.length > 1 ? "Sources" : "Source", tone: "info", items: ids.map(function (s, i) { return { label: String(ns[i]), text: sources[s] || s }; }) });
+    return '<sup class="drug-ref"><button type="button" class="cite" data-alert="' + esc(payload) + '" aria-haspopup="dialog" aria-label="Source ' + ns.join(", ") + '">' + ns.join(", ") + "</button></sup>";
   }
   global.UI = { esc: esc, refreshSegs: refreshSegs, copyText: copyText, shareText: shareText, icon: icon, stateIcon: stateIcon, TONE_LABEL: TONE_LABEL,
     AppBar: AppBar, IconButton: IconButton, BottomNavigation: BottomNavigation, SearchBar: SearchBar, StatusBadge: StatusBadge,
     ScoreCard: ScoreCard, CardList: CardList, ScaleMeter: ScaleMeter, Collapsible: Collapsible, InsightCard: InsightCard, InsightSection: InsightSection, StateCard: StateCard, INSIGHT_TYPES: INSIGHT_TYPES, CategoryCard: CategoryCard, ResultCard: ResultCard, SectionCard: SectionCard,
     PrimaryButton: PrimaryButton, SecondaryButton: SecondaryButton, Toggle: Toggle, Segmented: Segmented,
     PageHead: PageHead, TabBar: TabBar, TabPanels: TabPanels, showTab: showTab, reveal: reveal, forgetTabs: forgetTabs, syncTabs: syncTabs,
-    EmptyState: EmptyState, InfoBanner: InfoBanner, WarningBanner: WarningBanner, AlertChip: AlertChip, Notice: Notice, closeAlert: closeAlert, ErrorState: ErrorState, LoadingState: LoadingState, Section: Section, Acc: Acc, AccGroup: AccGroup, syncAcc: syncAcc };
+    EmptyState: EmptyState, InfoBanner: InfoBanner, WarningBanner: WarningBanner, AlertChip: AlertChip, Notice: Notice, closeAlert: closeAlert, ErrorState: ErrorState, LoadingState: LoadingState, Section: Section, Acc: Acc, AccGroup: AccGroup, JumpBar: JumpBar, Cite: Cite, Glue: Glue, syncAcc: syncAcc };
 })(window);

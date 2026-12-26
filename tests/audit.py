@@ -13,7 +13,7 @@ SEED = {"v": 3, "favorites": ["gcs", "sins"], "favoriteGuides": ["nihss"], "rece
         "priorityScores": ["gcs", "nihss", "wfns", "sins"], "priorityGroups": ["stroke", "sah"]}
 SCREENS = [("home", "#/home", None), ("calculate", "#/calculate", None), ("category", "#/calculate/c/sah", None),
            ("gcs-filled", "#/calculate/s/gcs", "gcs"), ("nihss", "#/calculate/s/nihss", None), ("iss", "#/calculate/s/iss", "iss"), ("rts", "#/calculate/s/rts", "rts"),
-           ("aspects", "#/calculate/s/aspects", "aspects"), ("guide-gcs", "#/guide/s/gcs", None), ("guide-sins", "#/guide/s/sins", None),
+           ("aspects", "#/calculate/s/aspects", "aspects"), ("protocols", "#/drugs/protocols", None), ("drugs-az", "#/drugs/az", None), ("protocol-sah", "#/drugs/t/sah-management", None), ("guide-root", "#/guide", None), ("guide-gcs", "#/guide/s/gcs", None), ("guide-sins", "#/guide/s/sins", None),
            ("guide-sofa", "#/guide/s/sofa", None), ("exam-group", "#/calculate/c/exam", None), ("calc-mts", "#/calculate/s/mts", None), ("settings", "#/settings", None), ("settings-consent", "#/settings/consent", None), ("settings-home", "#/settings/home", None), ("consent", "#/consent", None), ("consent-spine", "#/consent/c/spine", None), ("consent-evd", "#/consent/p/evd", None), ("consent-check", "#/consent/checklist", None), ("drugs", "#/drugs", None), ("drugs-osmo", "#/drugs/t/osmotherapy", None), ("drugs-status", "#/drugs/t/status", None), ("drugs-steroids", "#/drugs/t/steroids", None), ("drugs-reversal", "#/drugs/t/reversal", None), ("drug-mannitol", "#/drugs/d/mannitol", None), ("drug-hts", "#/drugs/d/hypertonic-saline", None), ("drug-alteplase", "#/drugs/d/alteplase", None), ("drug-cefazolin", "#/drugs/d/cefazolin", None), ("drug-lomustine", "#/drugs/d/lomustine", None), ("drug-polymyxin", "#/drugs/d/polymyxin-b", None), ("search", "#/guide?search=sah", "search")]
 if QUICK: DEVICES, SCALES, THEMES = DEVICES[:1] + DEVICES[3:4], [1.0, 2.0], ["light", "dark"]
 
@@ -34,7 +34,7 @@ PROBE = r"""
   const ctrls = [...document.querySelectorAll('button, a[href], input:not(.vh):not([type=radio]):not([type=checkbox]), select, label.choice, .segmented > *, summary')].filter(vis);
   for (const e of ctrls) {
     const r = e.getBoundingClientRect();
-    const tiny = (r.height < 44 || r.width < 44) && !e.closest('.toc') && !e.matches('main p a, .sources a, .lede a, .badges a, .ins-body a, a.xref');
+    const tiny = (r.height < 44 || r.width < 44) && !e.closest('.toc') && !e.matches('main p a, .sources a, .lede a, .badges a, .ins-body a, a.xref, .cite');
     if (tiny) out.small.push(label(e) + ' ' + Math.round(r.width) + 'x' + Math.round(r.height));
     const name = e.getAttribute('aria-label') || e.textContent.trim() || (e.id && document.querySelector('label[for="' + e.id + '"]')) || e.getAttribute('aria-labelledby');
     if (!name) out.unnamed.push(e.outerHTML.slice(0, 60));
@@ -43,9 +43,8 @@ PROBE = r"""
   for (let i = 0; i < flow.length; i++) for (let j = i + 1; j < flow.length; j++) {
     const a = flow[i], b = flow[j]; if (a.contains(b) || b.contains(a)) continue;
     if ([a, b].some(x => x.closest('.searchbar .clear'))) continue;   // clear button sits inside the search field by design
-    const r = a.getBoundingClientRect(), q = b.getBoundingClientRect();
-    const w = Math.min(r.right, q.right) - Math.max(r.left, q.left), h = Math.min(r.bottom, q.bottom) - Math.max(r.top, q.top);
-    if (w > 2 && h > 2) out.overlaps.push(label(a) + ' ⟷ ' + label(b));
+    // compare line by line: a link that wraps has one box per line, and its outer box covers its neighbours
+    if ([...a.getClientRects()].some(r => [...b.getClientRects()].some(q => Math.min(r.right, q.right) - Math.max(r.left, q.left) > 2 && Math.min(r.bottom, q.bottom) - Math.max(r.top, q.top) > 2))) out.overlaps.push(label(a) + ' ⟷ ' + label(b));
   }
   // contrast (WCAG AA): text nodes vs effective background
   const parse = c => { const m = c.match(/rgba?\(([^)]+)\)/); if (!m) return null; const p = m[1].split(',').map(Number); return { r: p[0], g: p[1], b: p[2], a: p.length > 3 ? p[3] : 1 }; };

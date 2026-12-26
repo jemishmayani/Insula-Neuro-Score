@@ -21,6 +21,8 @@
       favoriteGuides: [],       // favourite guides
       recentCalc: [],           // [{id, at}] completed calculations, newest first
       recentGuide: [],          // [{id, at}] opened guides, newest first
+      favoriteRefs: [],         // favourite protocols and drugs ("t:status", "d:mannitol")
+      recentRefs: [],           // [{id, at, n}] opened protocols and drugs, newest first; n is the page's name
       recentConsent: [],        // [{id, at}] opened consent procedures (procedure ids only), newest first
       priorityScores: [],       // user-selected scores promoted to Home
       priorityGroups: ["quick-exam", "neurotrauma", "vascular"],   // groups promoted to Home; defaults = catalog.defaultPriorityGroups
@@ -41,7 +43,8 @@
     var seen = {}, out = [];
     a.forEach(function (r) {
       var e = typeof r === "string" ? { id: r, at: 0 } : r;
-      if (e && typeof e.id === "string" && !seen[e.id]) { seen[e.id] = 1; out.push({ id: e.id, at: typeof e.at === "number" && isFinite(e.at) ? e.at : 0 }); }
+      if (e && typeof e.id === "string" && !seen[e.id]) { seen[e.id] = 1; out.push({ id: e.id, at: typeof e.at === "number" && isFinite(e.at) ? e.at : 0 });
+        if (typeof e.n === "string" && e.n) out[out.length - 1].n = e.n.slice(0, 120); }
     });
     return out.slice(0, RECENT_MAX);
   }
@@ -52,7 +55,7 @@
     if (!raw || typeof raw !== "object") return s;
     if (["system", "light", "dark"].indexOf(raw.theme) >= 0) s.theme = raw.theme;
     s.highContrast = raw.highContrast === true;
-    if (["home", "calculate", "guide", "consent"].indexOf(raw.startup) >= 0) s.startup = raw.startup;
+    if (["home", "calculate", "guide", "protocols", "drugs", "consent"].indexOf(raw.startup) >= 0) s.startup = raw.startup;
     if (typeof raw.consentLang === "string" && /^[a-z]{2,3}$/.test(raw.consentLang)) s.consentLang = raw.consentLang;
     var names = function (a) { return isStrArr(a) ? uniq(a.map(function (x) { return x.trim().slice(0, 120); }).filter(Boolean)).slice(0, 30) : []; };
     s.savedDoctors = names(raw.savedDoctors); s.savedHospitals = names(raw.savedHospitals);
@@ -63,8 +66,8 @@
     });
     s.defaultHospital = typeof raw.defaultHospital === "string" && s.savedHospitals.indexOf(raw.defaultHospital) >= 0 ? raw.defaultHospital : "";
     if (isStrArr(raw.consentLangsOff)) s.consentLangsOff = uniq(raw.consentLangsOff.filter(function (c) { return /^[a-z]{2,3}$/.test(c); }));
-    ["favorites", "favoriteGuides", "priorityScores", "priorityGroups", "hiddenGroups", "groupOrder"].forEach(function (k) { if (isStrArr(raw[k])) s[k] = uniq(raw[k]); });
-    s.recentCalc = recents(raw.recentCalc); s.recentGuide = recents(raw.recentGuide); s.recentConsent = recents(raw.recentConsent);
+    ["favorites", "favoriteGuides", "favoriteRefs", "priorityScores", "priorityGroups", "hiddenGroups", "groupOrder"].forEach(function (k) { if (isStrArr(raw[k])) s[k] = uniq(raw[k]); });
+    s.recentCalc = recents(raw.recentCalc); s.recentGuide = recents(raw.recentGuide); s.recentConsent = recents(raw.recentConsent); s.recentRefs = recents(raw.recentRefs);
     if (Array.isArray(raw.homeSections)) {
       var seen = {}, out = [];
       raw.homeSections.forEach(function (h) { if (h && HOME_SECTIONS.indexOf(h.id) >= 0 && !seen[h.id]) { seen[h.id] = 1; out.push({ id: h.id, visible: h.visible !== false }); } });
@@ -173,8 +176,8 @@
     has: function (key, id) { return state[key].indexOf(id) >= 0; },
     toggleIn: function (key, id) { return Store.update(function (d) { var i = d[key].indexOf(id); if (i >= 0) d[key].splice(i, 1); else d[key].push(id); return d; }); },
     removeFrom: function (key, id) { return Store.update(function (d) { d[key] = d[key].filter(function (x) { return (typeof x === "string" ? x : x.id) !== id; }); return d; }); },
-    pushRecent: function (key, id, now) {
-      return Store.update(function (d) { d[key] = [{ id: id, at: now || Date.now() }].concat(d[key].filter(function (x) { return x.id !== id; })).slice(0, RECENT_MAX); return d; });
+    pushRecent: function (key, id, now, name) {
+      return Store.update(function (d) { var e = { id: id, at: now || Date.now() }; if (name) e.n = String(name); d[key] = [e].concat(d[key].filter(function (x) { return x.id !== id; })).slice(0, RECENT_MAX); return d; });
     },
     move: function (key, index, delta) {
       return Store.update(function (d) {
