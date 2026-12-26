@@ -711,7 +711,7 @@
     if (r.kind === "az") return paint(frame({ title: "Drugs", tab: dtab, body: D.azBody(), wide: true, search: "drug-search" }), { title: "Drugs A to Z" });
     if (r.kind === "f") {
       var f = data.familyById[r.id]; if (!f) return notFound("This drug family does not exist.");
-      return paint(frame({ title: f.title, tab: dtab, back: true, body: D.familyBody(f), wide: true, search: "drug-search" }), { title: f.title });
+      return paint(frame({ title: "Drugs", tab: dtab, back: true, body: D.familyBody(f), wide: true, search: "drug-search" }), { title: f.title });
     }
     if (r.kind === "t") {
       var t = data.byId[r.id]; if (!t) return notFound("This protocol does not exist.");

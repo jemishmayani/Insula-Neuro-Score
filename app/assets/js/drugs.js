@@ -137,7 +137,7 @@
   }
   function familyBody(f) {
     var ds = f.drugs.map(function (id) { return DATA.drugById[id]; }).filter(Boolean).sort(function (a, b) { return a.name.localeCompare(b.name); });
-    return searchBlock("drugs") + '<div id="page-body"><h3 class="sub-h group-h">' + ds.length + " drug" + (ds.length === 1 ? "" : "s") + '</h3><ul class="card-list" id="mono-list">' + ds.map(drugCard).join("") + "</ul></div>";
+    return searchBlock("drugs") + '<div id="page-body"><div class="section-head"><h2 class="section-title">' + esc(f.title) + '</h2><span class="line-n">' + ds.length + '</span></div><ul class="card-list" id="mono-list">' + ds.map(drugCard).join("") + "</ul></div>";
   }
 
   /* ---------------- search ---------------- */
