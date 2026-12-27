@@ -27,7 +27,8 @@
   }
  ],
  "renal": [
-  "CrCl 30 mL/min or less: 500 mg once daily"
+  "CrCl 30 mL/min or less: 500 mg once daily",
+  "Haemodialysis within 6 hours of the dose: give 150 mg more afterwards"
  ],
  "hepatic": [
   "No change"

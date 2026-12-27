@@ -162,7 +162,7 @@ DETAIL = {
         "summary": "Combined alpha-1 and beta blocker given by IV bolus or infusion for severe hypertension. It is a first-line agent for blood pressure control in stroke, ICH and pre-eclampsia, and does not raise ICP.",
         "adult": [
             {"for": "Acute stroke and ICH (blood pressure lowering)", "routes": [
-                {"route": "IV bolus", "lines": ["10 to 20 mg over 1 to 2 minutes; may repeat once", "Before thrombolysis aim for below 185/110 mmHg; after, keep below 180/105 mmHg", "ICH: aim for systolic about 140 mmHg, avoiding below 130, with smooth control"]},
+                {"route": "IV bolus", "lines": ["10 to 20 mg over 1 to 2 minutes; may repeat once", "Before thrombolysis aim for below 185/110 mmHg; after, keep below 180/105 mmHg", "ICH: aim for systolic 130 to 140 mmHg within 30 to 60 minutes, avoiding below 130, with smooth control"]},
                 {"route": "IV infusion", "lines": ["2 to 8 mg/min after a bolus, titrated to target"]},
             ]},
             {"for": "Severe hypertension (label)", "routes": [

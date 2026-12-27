@@ -128,7 +128,7 @@ topic("bp-targets", "Neurocritical care", "Blood pressure targets and vasopresso
       "Pressure goals in TBI, spinal cord injury, ICH and SAH, and the drugs used to reach them.",
       [P("Severe TBI: keep CPP 60–70 mmHg and systolic pressure at least 100 mmHg (age 50–69) or 110 mmHg (age 15–49 or over 70). Avoid pushing CPP above 70 mmHg with fluids and pressors.", ["btf4"]),
        P("Acute spinal cord injury: MAP 85–90 mmHg for the first 7 days (AANS/CNS 2013); the 2024 AO Spine guideline suggests at least 75–80 mmHg and not above 90–95 mmHg for 3–7 days.", ["va_ryken2013", "va_kwon2024"]),
-       P("Spontaneous ICH: aim for systolic about 140 mmHg, avoiding below 130 mmHg, with smooth control.", ["aha_ich"]),
+       P("Spontaneous ICH: aim for systolic 130 to 140 mmHg within 30 to 60 minutes of starting treatment, smoothly, avoiding below 130 mmHg (AHA 2026).", ["aha_ich26", "aha_ich"]),
        P("Aneurysmal SAH with delayed cerebral ischaemia: raising blood pressure can help (no target set); prophylactic haemodynamic augmentation and hypervolaemia should not be used.", ["aha_sah"]),
        P("Noradrenaline is the usual first vasopressor; phenylephrine is a pure alpha agonist that can cause reflex bradycardia.", ["va_ssc2021", "va_phenyl"], check="Choice of vasopressor in neurocritical care is mostly extrapolated from septic shock guidance.")],
       [T("Drugs (adults)", ["Drug", "Dose"],
@@ -140,7 +140,7 @@ topic("bp-targets", "Neurocritical care", "Blood pressure targets and vasopresso
          ["va_norad_uk", "va_phenyl", "va_vasostrict", "aha_ich", "aha_ais2019"], note=PEND)],
       ["Correct hypovolaemia before or alongside a vasopressor.",
        "Noradrenaline extravasation: stop the infusion and infiltrate phentolamine 5–10 mg in 10–15 mL of 0.9% saline."],
-      ["btf4", "va_ryken2013", "va_kwon2024", "aha_ich", "aha_sah", "va_ssc2021", "va_norad_uk", "va_phenyl", "va_vasostrict", "aha_ais2019", "va_levophed"],
+      ["btf4", "va_ryken2013", "va_kwon2024", "aha_ich26", "aha_ich", "aha_sah", "va_ssc2021", "va_norad_uk", "va_phenyl", "va_vasostrict", "aha_ais2019", "va_levophed"],
       keywords=["blood pressure", "map", "cpp", "vasopressor", "noradrenaline", "norepinephrine", "phenylephrine", "vasopressin", "labetalol", "nicardipine", "spinal cord injury", "tbi", "ich", "sah"])
 
 # ---------------------------------------------------------------------------------------------- electrolytes

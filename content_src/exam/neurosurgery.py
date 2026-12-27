@@ -39,6 +39,8 @@ SOURCES = {
     "ns_destiny2": "Juttler E, Unterberg A, Woitzik J, et al. Hemicraniectomy in older patients with extensive middle-cerebral-artery stroke. N Engl J Med. 2014;370(12):1091-1100.",
     "ns_dexcsdh": "Hutchinson PJ, Edlmann E, Bulters D, et al. Trial of dexamethasone for chronic subdural hematoma. N Engl J Med. 2020;383(27):2616-2627.",
     "ns_santarius": "Santarius T, Kirkpatrick PJ, Ganesan D, et al. Use of drains versus no drains after burr-hole evacuation of chronic subdural haematoma: a randomised controlled trial. Lancet. 2009;374(9695):1067-1073.",
+    "ns_snis_mma": "Society of NeuroInterventional Surgery Standards and Guidelines Committee. Current state of the field and recommendations for middle meningeal artery embolization in chronic subdural hematoma (endorsed by ANZSNR and ESMINT).",
+    "ns_btf_pbi2": "Brain Trauma Foundation guidelines for the management of penetrating traumatic brain injury, second edition. Neurosurgery. 2026.",
     "ns_embolise": "Davies JM, Knopman J, Mokin M, et al. Adjunctive middle meningeal artery embolization for subdural hematoma. N Engl J Med. 2024;391(20):1890-1900.",
     "ns_markwalder": "Markwalder TM. Chronic subdural hematomas: a review. J Neurosurg. 1981;54(5):637-645.",
     "ns_pbi2001": "Guidelines for the management of penetrating brain injury. J Trauma. 2001;51(2 Suppl):S1-S86.",
@@ -271,7 +273,7 @@ TOPICS += [
          P("Symptomatic collections are usually drained through one or two burr holes.", "ns_greenberg", "ns_santarius"),
          P("Leaving a subdural drain after burr-hole evacuation reduced recurrence from 24% to 9.3% and reduced 6-month mortality in the Santarius trial.", "ns_santarius"),
          P("In Dex-CSDH, a two-week tapering course of dexamethasone led to fewer favourable outcomes at 6 months than placebo (about 84% versus 90%) and more adverse events, despite fewer repeat operations (1.7% versus 7.1%).", "ns_dexcsdh"),
-         P("In EMBOLISE (400 patients), adding middle meningeal artery embolisation to surgery reduced recurrence or progression needing repeat surgery to about 4% from about 11%.", "ns_embolise"),
+         P("In EMBOLISE (400 patients), adding middle meningeal artery embolisation to surgery reduced recurrence or progression needing repeat surgery to about 4% from about 11%. The neurointerventional societies now recommend it as an add-on to surgery (class I), and consider it reasonable alone when surgery is high risk (class IIa).", "ns_embolise", "ns_snis_mma"),
      ],
      "viva": [
          V("What did the Dex-CSDH trial show?", "In about 750 adults with symptomatic chronic SDH, dexamethasone gave worse 6-month functional outcome and more side effects than placebo, though fewer repeat operations. Routine steroids are therefore not advised.", "ns_dexcsdh"),
@@ -292,6 +294,7 @@ TOPICS += [
          P("Haematomas causing mass effect should be removed, with debridement of necrotic brain and safely reachable bone fragments.", "ns_pbi2001"),
          P("Routine removal of fragments lodged away from the entry site, or reoperation only to remove retained fragments, is not recommended.", "ns_pbi2001"),
          P("Prophylactic broad-spectrum antibiotics are recommended, and seizure prophylaxis is reasonable for the first week only.", "ns_pbi2001"),
+         P("The Brain Trauma Foundation's second edition (2026) advises ICP monitoring in severe penetrating injury, keeping ICP below 22 mmHg and cerebral perfusion pressure 60 to 70 mmHg, on low-level evidence.", "ns_btf_pbi2"),
          P("An impaled object should be left in place until it can be removed in theatre with control of nearby vessels.", "ns_greenberg"),
      ],
      "viva": [
@@ -370,7 +373,7 @@ TOPICS += [
          V("When should the aneurysm be secured?", "As early as feasible, to reduce rebleeding, which is most likely in the first 24 hours.", "ns_aha_sah2023"),
      ],
      "pitfalls": ["Recommending triple-H therapy: prophylactic hypervolaemia and haemodilution are no longer advised.", "Confusing WFNS (GCS based) with Hunt and Hess (clinical description)."],
-     "verify": ["Timing of vasospasm and the split-dose nimodipine practice are from general teaching (Greenberg); check the exact AHA 2023 wording on 'within 24 hours'."],
+     "verify": ["Timing of vasospasm and the split-dose nimodipine practice are from general teaching (Greenberg)."],
      "related": {"scores": ["hunthess", "wfns", "fisher", "mfisher", "gcs", "mrs"], "drugs": ["nimodipine", "fludrocortisone", "hypertonic-saline", "levetiracetam", "noradrenaline"], "protocols": ["cerebrovascular", "sodium", "bp-targets"], "consent": ["aneurysm-clipping", "coiling", "evd", "dsa"]}},
 
     {"id": "ns-brain-avm", "area": "Vascular", "title": "Brain AVM: Spetzler-Martin and ARUBA",
@@ -751,7 +754,7 @@ TOPICS += [
          V("How long do you treat pyogenic vertebral osteomyelitis?", "Usually 6 weeks of pathogen-directed therapy, longer for undrained abscesses or implants; Bernard 2015 showed 6 weeks was as good as 12.", "ns_bernard2015", "ns_idsa_vo"),
      ],
      "pitfalls": ["Starting antibiotics in a stable patient before cultures and biopsy."],
-     "verify": ["Duration of antituberculous treatment for spinal TB varies between guidelines (often 9-12 months in Indian practice); check current national guidance.", "Biopsy advice for TB is from general teaching."],
+     "verify": ["Duration of antituberculous treatment for spinal TB varies between guidelines (often 9-12 months in Indian practice). The figure in the national guideline could not be read: confirm with your NTEP centre.", "Biopsy advice for TB is from general teaching."],
      "related": {"scores": ["frankel", "mrc"], "drugs": ["vancomycin", "ceftriaxone", "cefazolin", "linezolid"], "consent": ["thoracic-corpectomy", "spine-fracture-fixation", "general-spine"]}},
 
     {"id": "ns-mscc", "area": "Spine", "title": "Metastatic spinal cord compression",
@@ -769,9 +772,9 @@ TOPICS += [
          V("What did Patchell 2005 show?", "In selected patients with MSCC, direct decompressive surgery followed by radiotherapy produced better ambulation, continence and survival than radiotherapy alone, and the trial stopped early.", "ns_patchell2005"),
          V("What is SINS?", "The Spinal Instability Neoplastic Score: location, pain, lesion type, alignment, collapse and posterior element involvement add to 0-18; 7 or more warrants surgical opinion.", "ns_sins"),
          V("What is separation surgery?", "A limited posterolateral decompression that creates a margin between tumour and cord, plus stabilisation, so that stereotactic body radiotherapy can then be given safely to the remaining tumour.", "ns_noms"),
-         V("What is the immediate management of suspected MSCC?", "Urgent whole-spine MRI, dexamethasone, analgesia, and same-day discussion with the spinal and oncology teams.", "ns_nice_ng234", "ns_greenberg"),
+         V("What is the immediate management of suspected MSCC?", "MRI as soon as possible and always within 24 hours, dexamethasone 16 mg at once then 16 mg daily until surgery or radiotherapy, analgesia, and same-day discussion with the spinal and oncology teams.", "ns_nice_ng234", "ns_greenberg"),
      ],
-     "verify": ["Exact NICE NG234 time targets for MRI and dexamethasone dosing should be checked against the guideline."],
+     "verify": ["Dexamethasone taper details were not read in the full guideline."],
      "related": {"scores": ["sins", "tomita", "rtokuhashi", "kps", "frankel"], "drugs": ["dexamethasone"], "protocols": ["steroids"], "consent": ["dorsal-tumour-fixation", "dorsal-tumour-excision", "thoracic-corpectomy", "vertebroplasty"]}},
 ]
 

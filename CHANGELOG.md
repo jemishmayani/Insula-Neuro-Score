@@ -31,9 +31,18 @@ The app is **not clinically ready** in any version listed here; see [docs/MEDICA
 - Every medicine named in a dose table now links to its page. Before, a medicine already linked higher up (such as paracetamol and ketorolac on the pain protocol) stayed plain.
 - Search fields no longer touch the text below them, search hints are no longer cut off, and table text no longer sits on its frame.
 
+### Checked against current guidelines (27 December 2026)
+- **Brain haemorrhage:** blood pressure target now 130 to 140 mmHg within 30 to 60 minutes (AHA/ASA 2026, published this month). No platelet transfusion for patients on antiplatelets who are not having emergency surgery. Andexanet is marked as no longer available in the US.
+- **Thrombectomy within 6 hours:** ASPECTS 3 to 10 (was 6 or more, from 2019), with wording for larger cores (AHA/ASA 2026).
+- **SAH before the aneurysm is secured:** no fixed target in AHA 2023. The 160 mmHg figure is now labelled as custom.
+- **Neurocysticercosis:** albendazole maximum for a single enhancing lesion is 800 mg/day. The guideline's two different praziquantel doses are flagged.
+- **Chronic subdural:** middle meningeal artery embolisation now carries a society recommendation as an add-on to surgery.
+- **Metastatic cord compression:** dexamethasone 16 mg at once, then 16 mg daily until surgery or radiotherapy (NICE).
+- **Exam notes:** tetanus immunoglobulin dose, UK valproate and topiramate rules, penetrating brain injury (2026), snakebite infusion time.
+
 The main dose of each new drug was checked against a label or guideline on 27 December 2026. The rest of each new page was drafted from general references and not checked line by line. No label was found for glycerol's IV or oral dose. All drug pages stay **pending review**.
 
-No score or existing dose was changed.
+No score was changed.
 
 ## [0.35.0] - 2026-12-25
 ### Added

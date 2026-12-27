@@ -365,7 +365,7 @@ M("labetalol", "Labetalol", "Combined alpha-1 and non-selective beta blocker", [
   [("Onset (IV)", "2–5 min"), ("Peak", "5–15 min"), ("Duration", "2–4 h (sometimes longer)"), ("Metabolism", "Hepatic glucuronidation")],
   ["Acute blood pressure lowering in intracerebral haemorrhage and before or after thrombolysis"],
   [("Acute stroke blood pressure (example regimen)", "10–20 mg IV over 1–2 min, may repeat; or infusion 2–8 mg/min (per guideline table)"),
-   ("Spontaneous ICH target", "Systolic about 140 mmHg, avoiding below 130 mmHg, with smooth control")],
+   ("Spontaneous ICH target", "Systolic 130 to 140 mmHg within 30 to 60 minutes, avoiding below 130 mmHg, with smooth control")],
   ["Asthma or bronchospasm", "Sinus bradycardia, second- or third-degree heart block", "Decompensated heart failure, cardiogenic shock"],
   ["Other negative chronotropes (verapamil, diltiazem, amiodarone): bradycardia and block", "Insulin: masks hypoglycaemia"],
   ["Hypotension, postural hypotension", "Bradycardia", "Bronchospasm", "Hepatotoxicity (rare)"],

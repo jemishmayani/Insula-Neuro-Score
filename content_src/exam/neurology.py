@@ -274,7 +274,7 @@ TOPICS = [
      "keywords": ["thrombectomy", "evt", "lvo", "hermes", "dawn", "defuse 3", "select2", "angel-aspect", "attention", "baoche", "large core", "basilar", "mtici"],
      "points": [
          P("The HERMES pooled analysis of five trials showed thrombectomy for anterior circulation large vessel occlusion within 6 hours reduced disability, with a number needed to treat of 2.6 for one point of improvement on the mRS.", "nl_hermes"),
-         P("AHA criteria for thrombectomy within 6 hours include pre-stroke mRS 0-1, ICA or M1 occlusion, age 18 or over, NIHSS 6 or more and ASPECTS 6 or more.", "nl_aha2019"),
+         P("AHA/ASA 2026 strongly recommends thrombectomy within 6 hours for pre-stroke mRS 0-1, NIHSS 6 or more and ASPECTS 3 to 10; the 2019 edition stopped at ASPECTS 6. ASPECTS 0 to 2 is reasonable under age 80 without major mass effect.", "nl_aha2026", "nl_aha2019"),
          P("DAWN (6 to 24 hours) selected patients with a clinical deficit out of proportion to infarct core and showed functional independence at 90 days in 49% with thrombectomy versus 13% with medical care.", "nl_dawn"),
          P("DEFUSE 3 (6 to 16 hours) used perfusion imaging with core below 70 mL, mismatch ratio 1.8 or more and mismatch volume 15 mL or more, and showed mRS 0-2 in 45% versus 17%.", "nl_defuse3"),
          P("SELECT2 and ANGEL-ASPECT showed better functional outcomes with thrombectomy in patients with large infarct cores, though with more haemorrhage, and current guidance extends treatment to selected large cores.", "nl_select2", "nl_angel", "nl_aha2026"),
@@ -392,6 +392,7 @@ TOPICS = [
      "points": [
          P("In SANAD II, lamotrigine was more effective than levetiracetam and zonisamide for newly diagnosed focal epilepsy.", "nl_sanad2f"),
          P("In SANAD II, levetiracetam was not non-inferior to valproate for generalised and unclassifiable epilepsy, confirming valproate as the most effective drug for that group.", "nl_sanad2g"),
+         P("UK rules now go further: nobody under 55, man or woman, starts valproate unless two specialists agree nothing else works, and topiramate also needs a pregnancy prevention programme in women who can become pregnant.", "nl_mhra_vpa", "nl_nice_epi"),
          P("NICE advises lamotrigine or levetiracetam first line for focal seizures; for generalised tonic-clonic seizures, valproate for boys and men and for women unable to become pregnant, and lamotrigine or levetiracetam for women and girls who can.", "nl_nice_epi"),
          P("In the EURAP registry, the major malformation rate was about 10% with valproate, compared with about 3% with lamotrigine or levetiracetam, and valproate exposure also impairs later cognition and neurodevelopment.", "nl_eurap", "nl_mhra_vpa"),
          P("Valproate should not be used in women or girls who can become pregnant unless the conditions of a pregnancy prevention programme are met.", "nl_mhra_vpa"),
@@ -836,7 +837,7 @@ TOPICS = [
          P("Parenchymal cysts pass through vesicular (cyst with scolex), colloidal, granular nodular and calcified stages, and the single small enhancing lesion is the commonest form seen in India.", "nl_idsa_ncc", "nl_bradley"),
          P("Rajshekhar's criteria for a solitary cysticercus granuloma are seizures as the presentation, no persistent raised pressure, progressive deficit or active systemic disease, and on CT a single enhancing lesion of 20 mm or less without midline shift.", "nl_rajshekhar"),
          P("Revised Del Brutto criteria use absolute criteria such as histology, a subretinal cyst or a scolex within a cyst on imaging.", "nl_delbrutto"),
-         P("IDSA recommends albendazole 15 mg/kg/day for 10 to 14 days with corticosteroids for viable parenchymal cysts, adding praziquantel when there are more than two cysts.", "nl_idsa_ncc"),
+         P("IDSA recommends albendazole 15 mg/kg/day for 10 to 14 days with corticosteroids for viable parenchymal cysts, adding praziquantel when there are more than two cysts. For a single enhancing lesion the course is 1 to 2 weeks and the albendazole maximum is 800 mg/day.", "nl_idsa_ncc"),
          P("Calcified lesions alone need no antiparasitic drugs, and antiparasitic drugs are withheld in cysticercal encephalitis or untreated raised intracranial pressure.", "nl_idsa_ncc"),
          P("Fundoscopy is advised before antiparasitic treatment to exclude ocular cysticercosis.", "nl_idsa_ncc"),
      ],

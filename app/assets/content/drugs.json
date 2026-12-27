@@ -206,6 +206,9 @@
   "frontera2016": "Frontera JA, Lewin JJ 3rd, Rabinstein AA, et al. Guideline for reversal of antithrombotics in intracranial hemorrhage: a statement for healthcare professionals from the Neurocritical Care Society and Society of Critical Care Medicine. Neurocrit Care. 2016;24(1):6-46.",
   "crash3": "CRASH-3 trial collaborators. Effects of tranexamic acid on death, disability, vascular occlusive events and other morbidities in patients with acute traumatic brain injury (CRASH-3). Lancet. 2019;394(10210):1713-1723.",
   "aha_sah": "Hoh BL, Ko NU, Amin-Hanjani S, et al. 2023 Guideline for the management of patients with aneurysmal subarachnoid hemorrhage. Stroke. 2023;54(7):e314-e370.",
+  "aha_ich26": "American Heart Association/American Stroke Association. 2026 Guideline for the management of spontaneous intracerebral hemorrhage. Stroke. 2026. doi:10.1161/STR.0000000000000541.",
+  "v_snis_mma": "Society of NeuroInterventional Surgery Standards and Guidelines Committee. Current state of the field and recommendations for middle meningeal artery embolization in chronic subdural hematoma (endorsed by ANZSNR and ESMINT).",
+  "v_napse": "Ministry of Health and Family Welfare, Government of India. National Action Plan for Prevention and Control of Snakebite Envenoming (NAPSE). National Centre for Disease Control.",
   "aha_ich": "Greenberg SM, Ziai WC, Cordonnier C, et al. 2022 Guideline for the management of patients with spontaneous intracerebral hemorrhage. Stroke. 2022;53(7):e282-e361.",
   "aha_ais": "Prabhakaran S, Gonzalez NR, Zachrison KS, et al. 2026 Guideline for the early management of patients with acute ischemic stroke. Stroke. 2026 (published 26 January 2026).",
   "ean_gbs": "van Doorn PA, Van den Bergh PYK, Hadden RDM, et al. European Academy of Neurology/Peripheral Nerve Society guideline on diagnosis and treatment of Guillain-Barré syndrome. Eur J Neurol. 2023;30(12):3646-3674.",
@@ -2268,11 +2271,11 @@
      ]
     },
     {
-     "text": "Spontaneous ICH: for most patients with mild to moderate ICH and raised blood pressure, lowering systolic pressure to about 140 mmHg is reasonable, with smooth, sustained control; avoid lowering below 130 mmHg.",
+     "text": "Spontaneous ICH: with a starting systolic pressure of 140 to 220 mmHg, bring it to 130 to 140 mmHg within 30 to 60 minutes of starting treatment, smoothly (AHA 2026). Avoid large drops and avoid going below 130 mmHg.",
      "src": [
+      "aha_ich26",
       "aha_ich"
-     ],
-     "check": "Target wording summarised; confirm the exact recommendation classes in the 2022 guideline."
+     ]
     },
     {
      "text": "Acute ischaemic stroke within 4.5 hours: tenecteplase 0.25 mg/kg (maximum 25 mg) as a single IV bolus, or alteplase 0.9 mg/kg (maximum 90 mg), 10% as a bolus and the rest over 60 minutes.",
@@ -3271,8 +3274,9 @@
      ]
     },
     {
-     "text": "Spontaneous ICH: aim for systolic about 140 mmHg, avoiding below 130 mmHg, with smooth control.",
+     "text": "Spontaneous ICH: aim for systolic 130 to 140 mmHg within 30 to 60 minutes of starting treatment, smoothly, avoiding below 130 mmHg (AHA 2026).",
      "src": [
+      "aha_ich26",
       "aha_ich"
      ]
     },
@@ -3338,6 +3342,7 @@
     "btf4",
     "va_ryken2013",
     "va_kwon2024",
+    "aha_ich26",
     "aha_ich",
     "aha_sah",
     "va_ssc2021",
@@ -4385,18 +4390,18 @@
      ]
     },
     {
-     "text": "Thrombectomy for anterior circulation large vessel occlusion within 6 hours: pre-stroke mRS 0–1, ICA or M1 occlusion, age 18 or over, NIHSS 6 or more, ASPECTS 6 or more. Give IV thrombolysis to eligible patients first, but do not wait to see whether it works.",
+     "text": "Thrombectomy for ICA or M1 occlusion within 6 hours: pre-stroke mRS 0–1, NIHSS 6 or more and ASPECTS 3 to 10 (AHA 2026, strong recommendation; the 2019 limit was ASPECTS 6). For ASPECTS 0 to 2 it is reasonable under age 80 without major mass effect. Give IV thrombolysis to eligible patients first, but do not wait to see whether it works.",
      "src": [
-      "aha_ais2019"
+      "aha_ais"
      ]
     },
     {
-     "text": "Thrombectomy 6–24 hours: selected patients who meet DAWN or DEFUSE 3 imaging criteria (strongest evidence 6–16 h). Basilar artery occlusion with NIHSS 10 or more: thrombectomy within 24 hours is strongly recommended. Some patients with a large ischaemic core may also benefit.",
+     "text": "Thrombectomy 6–24 hours: selected patients who meet DAWN or DEFUSE 3 imaging criteria (strongest evidence 6–16 h). Basilar artery occlusion with NIHSS 10 or more: thrombectomy within 24 hours is strongly recommended. ASPECTS 3 to 5 at 6–24 hours: also recommended under age 80 without major mass effect (AHA 2026).",
      "src": [
       "aha_ais2019",
       "aha_ais"
      ],
-     "check": "Large-core selection (for example ASPECTS 3–5) and the exact extended-window criteria: confirm in the 2026 guideline text."
+     "check": "The basilar and late-window imaging details come from a guideline summary; confirm in the full text."
     },
     {
      "text": "After thrombectomy, do not lower systolic pressure intensively to below 140 mmHg, even with full reperfusion: it did not help and may harm.",
@@ -4446,7 +4451,7 @@
      "note": "Not a complete list: use the full guideline or your stroke protocol. Pending pharmacist review."
     },
     {
-     "title": "Thrombectomy within 6 hours (AHA 2019 Class I criteria)",
+     "title": "Thrombectomy within 6 hours (AHA 2026)",
      "cols": [
       "Criterion",
       "Threshold"
@@ -4470,7 +4475,7 @@
       ],
       [
        "Core",
-       "ASPECTS 6 or more"
+       "ASPECTS 3–10 (0–2: reasonable if under 80 without major mass effect)"
       ],
       [
        "Timing",
@@ -4478,7 +4483,7 @@
       ]
      ],
      "src": [
-      "aha_ais2019"
+      "aha_ais"
      ]
     }
    ],
@@ -4713,7 +4718,8 @@
      "text": "India (ICMR standard treatment workflow, 2022): 2 months of RHZE, then rifampicin, isoniazid and pyrazinamide for at least 10 months (ethambutol is left out of the continuation phase because of eye toxicity), with dexamethasone 0.4 mg/kg/day IV in 3–4 divided doses in hospital (or prednisolone 1 mg/kg/day orally), tapered over 8–12 weeks in total.",
      "src": [
       "r3n_icmr_tbm"
-     ]
+     ],
+     "check": "ICMR sheets differ: its March 2022 drug-sensitive TB sheet lists rifampicin, isoniazid and ethambutol for the continuation phase. Confirm with your NTEP centre."
     },
     {
      "text": "A negative Xpert or Truenat result does not rule out TB meningitis; also exclude cryptococcal meningitis, a close mimic. CT before lumbar puncture when there is papilloedema or a focal deficit.",
@@ -4873,7 +4879,8 @@
      "text": "More than two viable cysts: albendazole 15 mg/kg/day plus praziquantel 50 mg/kg/day for 10–14 days.",
      "src": [
       "r3n_idsa_ncc"
-     ]
+     ],
+     "check": "The guideline contradicts itself: its text says praziquantel 50 mg/kg/day, one of its tables says 15 mg/kg/day in 3 doses. CDC quotes 50 mg/kg/day."
     },
     {
      "text": "Start corticosteroids before the antiparasitic drug to limit the inflammatory reaction. Screen for latent TB and Strongyloides when long steroid courses are likely.",
@@ -4882,7 +4889,7 @@
      ]
     },
     {
-     "text": "Single enhancing lesion: antiseizure medication for seizures plus albendazole for 7–14 days, with steroids started first; repeat MRI about every 6 months until it resolves.",
+     "text": "Single enhancing lesion: antiseizure medication for seizures plus albendazole for 7–14 days (maximum 800 mg/day here, not 1200), with steroids started first; repeat MRI about every 6 months until it resolves.",
      "src": [
       "r3n_idsa_ncc"
      ]
@@ -4918,7 +4925,7 @@
       ],
       [
        "Single enhancing lesion",
-       "Albendazole 7–14 days + steroids; antiseizure medication"
+       "Albendazole 7–14 days (maximum 800 mg/day) + steroids; antiseizure medication"
       ],
       [
        "Calcified lesions",
@@ -5601,9 +5608,10 @@
      ]
     },
     {
-     "text": "Neurotoxic envenoming: ASV 10 vials IV over 30 minutes; if there is no improvement within 1 hour, give another 10 vials. A further dose may be needed if signs come back after 2–3 hours; maximum 20 vials.",
+     "text": "Neurotoxic envenoming: ASV 10 vials IV over 30 minutes (the national action plan allows 30 to 90); if there is no improvement within 1 hour, give another 10 vials. A further dose may be needed if signs come back after 2–3 hours; maximum 20 vials.",
      "src": [
-      "r3a_stg_snake"
+      "r3a_stg_snake",
+      "v_napse"
      ]
     },
     {
@@ -6679,16 +6687,31 @@
    "summary": "A care bundle for the first hours (blood pressure, glucose, temperature, reversal), then who needs surgery or a drain.",
    "points": [
     {
-     "text": "Start an early care bundle: lower systolic pressure towards 140 mmHg within about an hour, treat hyperglycaemia, keep temperature at or below 37.5 °C and reverse warfarin quickly. In INTERACT3 the bundle improved functional outcome.",
+     "text": "Start an early care bundle at once: lower blood pressure (target below), treat hyperglycaemia, keep temperature at or below 37.5 °C and reverse warfarin quickly. In INTERACT3 the bundle improved functional outcome.",
      "src": [
       "p4_interact3"
      ]
     },
     {
-     "text": "Spontaneous ICH: lowering systolic pressure to about 140 mmHg is reasonable, with smooth, sustained control; avoid lowering below 130 mmHg.",
+     "text": "Blood pressure: with a starting systolic pressure of 140 to 220 mmHg, bring it to 130 to 140 mmHg within 30 to 60 minutes of starting treatment (AHA 2026, strongest evidence in mild to moderate ICH within 6 hours). Keep it smooth and avoid going below 130 mmHg.",
      "src": [
+      "aha_ich26",
       "aha_ich"
      ]
+    },
+    {
+     "text": "On an antiplatelet drug and not going for emergency surgery: do not transfuse platelets, which caused harm.",
+     "src": [
+      "aha_ich26"
+     ],
+     "check": "Read in a summary of the 2026 guideline, not its full text."
+    },
+    {
+     "text": "Long term, aim for below 130/80 mmHg to prevent another bleed.",
+     "src": [
+      "aha_ich26"
+     ],
+     "check": "Read in a summary of the 2026 guideline, not its full text."
     },
     {
      "text": "Cerebellar ICH with neurological deterioration, brainstem compression, hydrocephalus or a volume of 15 mL or more: immediate surgical evacuation, with or without a ventricular drain, is recommended to reduce mortality.",
@@ -6704,10 +6727,11 @@
      ]
     },
     {
-     "text": "Supratentorial ICH: routine open craniotomy has not been shown to help. Early minimally invasive evacuation of lobar haematomas of 30–80 mL within 24 hours improved function at 180 days in ENRICH; MISTIE III did not improve function overall.",
+     "text": "Supratentorial ICH: routine open craniotomy has not been shown to help. Early minimally invasive evacuation of lobar haematomas of 30–80 mL within 24 hours improved function at 180 days in ENRICH, and the 2026 AHA guideline now sets out who is eligible; MISTIE III did not improve function overall.",
      "src": [
       "p4_enrich",
       "p4_mistie3",
+      "aha_ich26",
       "aha_ich"
      ]
     },
@@ -6767,6 +6791,7 @@
     "Look for an underlying cause (vascular malformation, aneurysm, tumour, venous thrombosis) with CT angiography, especially in lobar or young patients."
    ],
    "src": [
+    "aha_ich26",
     "aha_ich",
     "p4_interact3",
     "p4_enrich",
@@ -8076,11 +8101,10 @@
      ]
     },
     {
-     "text": "Before the aneurysm is secured, control blood pressure to reduce rebleeding while avoiding hypotension; the best target is not established.",
+     "text": "Before the aneurysm is secured, monitor blood pressure often and use short-acting drugs, avoiding hypotension, severe hypertension and swings. AHA 2023 sets no target: it suggests a gradual reduction when systolic pressure is above 180 to 200 mmHg, keeping MAP at 65 mmHg or more. Many units use systolic below 160 mmHg by custom.",
      "src": [
       "aha_sah"
-     ],
-     "check": "Many units use systolic below 160 mmHg before securing; this is practice, not a firm guideline threshold."
+     ]
     },
     {
      "text": "Antifibrinolytic drugs (tranexamic acid) did not improve outcome in ULTRA and are not recommended for that purpose.",
@@ -8962,11 +8986,11 @@
      ]
     },
     {
-     "text": "Give dexamethasone 16 mg orally or IV as soon as possible to patients with neurological symptoms or signs, unless lymphoma is suspected, then continue with a short taper under specialist advice.",
+     "text": "Give dexamethasone 16 mg orally or IV as soon as possible to patients with neurological symptoms or signs, unless lymphoma is suspected, then 16 mg daily until surgery or radiotherapy, and taper after that under specialist advice.",
      "src": [
       "p4_nice_ng234"
      ],
-     "check": "Maintenance and taper details vary; confirm in NG234."
+     "check": "The first dose and daily dose were read in NICE's summary; it was not read for the taper."
     },
     {
      "text": "In Patchell 2005, direct decompressive surgery plus radiotherapy kept more patients walking, for longer, than radiotherapy alone in selected patients with a single area of compression.",
@@ -9051,10 +9075,12 @@
      ]
     },
     {
-     "text": "Adding middle meningeal artery embolisation to standard management reduced recurrence or progression needing further surgery (EMBOLISE).",
+     "text": "Middle meningeal artery embolisation added to surgical drainage cuts recurrence needing another operation (EMBOLISE), and the neurointerventional societies now recommend it (class I). On its own it is reasonable when surgery is high risk, for example with a bleeding disorder. Look for dangerous collaterals first.",
      "src": [
-      "p4_embolise"
-     ]
+      "p4_embolise",
+      "v_snis_mma"
+     ],
+     "check": "NICE published draft guidance in July 2026; its final version was not read."
     },
     {
      "text": "Restart antithrombotics after weighing thrombosis against recurrence; there is no fixed interval.",
@@ -30733,7 +30759,7 @@
     ],
     [
      "Spontaneous ICH target",
-     "Systolic about 140 mmHg, avoiding below 130 mmHg, with smooth control"
+     "Systolic 130 to 140 mmHg within 30 to 60 minutes, avoiding below 130 mmHg, with smooth control"
     ]
    ],
    "contra": [

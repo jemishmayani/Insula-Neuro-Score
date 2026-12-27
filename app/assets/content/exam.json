@@ -556,6 +556,8 @@
   "ns_destiny2": "Juttler E, Unterberg A, Woitzik J, et al. Hemicraniectomy in older patients with extensive middle-cerebral-artery stroke. N Engl J Med. 2014;370(12):1091-1100.",
   "ns_dexcsdh": "Hutchinson PJ, Edlmann E, Bulters D, et al. Trial of dexamethasone for chronic subdural hematoma. N Engl J Med. 2020;383(27):2616-2627.",
   "ns_santarius": "Santarius T, Kirkpatrick PJ, Ganesan D, et al. Use of drains versus no drains after burr-hole evacuation of chronic subdural haematoma: a randomised controlled trial. Lancet. 2009;374(9695):1067-1073.",
+  "ns_snis_mma": "Society of NeuroInterventional Surgery Standards and Guidelines Committee. Current state of the field and recommendations for middle meningeal artery embolization in chronic subdural hematoma (endorsed by ANZSNR and ESMINT).",
+  "ns_btf_pbi2": "Brain Trauma Foundation guidelines for the management of penetrating traumatic brain injury, second edition. Neurosurgery. 2026.",
   "ns_embolise": "Davies JM, Knopman J, Mokin M, et al. Adjunctive middle meningeal artery embolization for subdural hematoma. N Engl J Med. 2024;391(20):1890-1900.",
   "ns_markwalder": "Markwalder TM. Chronic subdural hematomas: a review. J Neurosurg. 1981;54(5):637-645.",
   "ns_pbi2001": "Guidelines for the management of penetrating brain injury. J Trauma. 2001;51(2 Suppl):S1-S86.",
@@ -771,6 +773,9 @@
   "nc_pickard": "Pickard JD, Murray GD, Illingworth R, et al. Effect of oral nimodipine on cerebral infarction and outcome after subarachnoid haemorrhage: British aneurysm nimodipine trial. BMJ. 1989;298(6674):636-642.",
   "nc_vergouwen": "Vergouwen MD, Vermeulen M, van Gijn J, et al. Definition of delayed cerebral ischemia after aneurysmal subarachnoid hemorrhage as an outcome event in clinical trials and observational studies: proposal of a multidisciplinary research group. Stroke. 2010;41(10):2391-2395.",
   "nc_ultra": "Post R, Germans MR, Tjerkstra MA, et al. Ultra-early tranexamic acid after subarachnoid haemorrhage (ULTRA): a randomised controlled trial. Lancet. 2021;397(10269):112-118.",
+  "nc_ahaich26": "American Heart Association/American Stroke Association. 2026 Guideline for the management of spontaneous intracerebral hemorrhage. Stroke. 2026. doi:10.1161/STR.0000000000000541.",
+  "nc_napse": "Ministry of Health and Family Welfare, Government of India. National Action Plan for Prevention and Control of Snakebite Envenoming (NAPSE). National Centre for Disease Control.",
+  "nc_cdctet": "Centers for Disease Control and Prevention. Clinical care of tetanus.",
   "nc_ahaich22": "Greenberg SM, Ziai WC, Cordonnier C, et al. 2022 Guideline for the management of patients with spontaneous intracerebral hemorrhage: a guideline from the American Heart Association/American Stroke Association. Stroke. 2022;53(7):e282-e361.",
   "nc_interact2": "Anderson CS, Heeley E, Huang Y, et al. Rapid blood-pressure lowering in patients with acute intracerebral hemorrhage. N Engl J Med. 2013;368(25):2355-2365.",
   "nc_atach2": "Qureshi AI, Palesch YY, Barsan WG, et al. Intensive blood-pressure lowering in patients with acute cerebral hemorrhage. N Engl J Med. 2016;375(11):1033-1043.",
@@ -1241,8 +1246,9 @@
      ]
     },
     {
-     "text": "AHA criteria for thrombectomy within 6 hours include pre-stroke mRS 0-1, ICA or M1 occlusion, age 18 or over, NIHSS 6 or more and ASPECTS 6 or more.",
+     "text": "AHA/ASA 2026 strongly recommends thrombectomy within 6 hours for pre-stroke mRS 0-1, NIHSS 6 or more and ASPECTS 3 to 10; the 2019 edition stopped at ASPECTS 6. ASPECTS 0 to 2 is reasonable under age 80 without major mass effect.",
      "src": [
+      "nl_aha2026",
       "nl_aha2019"
      ]
     },
@@ -1725,6 +1731,13 @@
      "text": "In SANAD II, levetiracetam was not non-inferior to valproate for generalised and unclassifiable epilepsy, confirming valproate as the most effective drug for that group.",
      "src": [
       "nl_sanad2g"
+     ]
+    },
+    {
+     "text": "UK rules now go further: nobody under 55, man or woman, starts valproate unless two specialists agree nothing else works, and topiramate also needs a pregnancy prevention programme in women who can become pregnant.",
+     "src": [
+      "nl_mhra_vpa",
+      "nl_nice_epi"
      ]
     },
     {
@@ -3493,7 +3506,7 @@
      ]
     },
     {
-     "text": "IDSA recommends albendazole 15 mg/kg/day for 10 to 14 days with corticosteroids for viable parenchymal cysts, adding praziquantel when there are more than two cysts.",
+     "text": "IDSA recommends albendazole 15 mg/kg/day for 10 to 14 days with corticosteroids for viable parenchymal cysts, adding praziquantel when there are more than two cysts. For a single enhancing lesion the course is 1 to 2 weeks and the albendazole maximum is 800 mg/day.",
      "src": [
       "nl_idsa_ncc"
      ]
@@ -4708,9 +4721,10 @@
      ]
     },
     {
-     "text": "In EMBOLISE (400 patients), adding middle meningeal artery embolisation to surgery reduced recurrence or progression needing repeat surgery to about 4% from about 11%.",
+     "text": "In EMBOLISE (400 patients), adding middle meningeal artery embolisation to surgery reduced recurrence or progression needing repeat surgery to about 4% from about 11%. The neurointerventional societies now recommend it as an add-on to surgery (class I), and consider it reasonable alone when surgery is high risk (class IIa).",
      "src": [
-      "ns_embolise"
+      "ns_embolise",
+      "ns_snis_mma"
      ]
     }
    ],
@@ -4748,7 +4762,8 @@
     "ns_embolise",
     "ns_greenberg",
     "ns_markwalder",
-    "ns_santarius"
+    "ns_santarius",
+    "ns_snis_mma"
    ]
   },
   {
@@ -4797,6 +4812,12 @@
      ]
     },
     {
+     "text": "The Brain Trauma Foundation's second edition (2026) advises ICP monitoring in severe penetrating injury, keeping ICP below 22 mmHg and cerebral perfusion pressure 60 to 70 mmHg, on low-level evidence.",
+     "src": [
+      "ns_btf_pbi2"
+     ]
+    },
+    {
      "text": "An impaled object should be left in place until it can be removed in theatre with control of nearby vessels.",
      "src": [
       "ns_greenberg"
@@ -4828,6 +4849,7 @@
    },
    "specialty": "neurosurgery",
    "src": [
+    "ns_btf_pbi2",
     "ns_greenberg",
     "ns_pbi2001"
    ]
@@ -5085,7 +5107,7 @@
     "Confusing WFNS (GCS based) with Hunt and Hess (clinical description)."
    ],
    "verify": [
-    "Timing of vasospasm and the split-dose nimodipine practice are from general teaching (Greenberg); check the exact AHA 2023 wording on 'within 24 hours'."
+    "Timing of vasospasm and the split-dose nimodipine practice are from general teaching (Greenberg)."
    ],
    "related": {
     "scores": [
@@ -6679,7 +6701,7 @@
     "Starting antibiotics in a stable patient before cultures and biopsy."
    ],
    "verify": [
-    "Duration of antituberculous treatment for spinal TB varies between guidelines (often 9-12 months in Indian practice); check current national guidance.",
+    "Duration of antituberculous treatment for spinal TB varies between guidelines (often 9-12 months in Indian practice). The figure in the national guideline could not be read: confirm with your NTEP centre.",
     "Biopsy advice for TB is from general teaching."
    ],
    "related": {
@@ -6763,7 +6785,7 @@
     }
    ],
    "verify": [
-    "Exact NICE NG234 time targets for MRI and dexamethasone dosing should be checked against the guideline."
+    "Dexamethasone taper details were not read in the full guideline."
    ],
    "related": {
     "scores": [
@@ -11272,7 +11294,7 @@
    ],
    "verify": [
     "Normal PbtO2 and SjvO2 ranges and catheter tip position are from textbook teaching.",
-    "Results of the BOOST-3 trial were not confirmed at the time of writing."
+    "No published BOOST-3 result was found when searched in December 2026."
    ],
    "related": {
     "scores": [
@@ -11758,7 +11780,7 @@
      ]
     },
     {
-     "text": "Before the aneurysm is secured, AHA 2023 advises avoiding both severe hypertension and hypotension; a systolic target of 160 mmHg or less is widely used.",
+     "text": "Before the aneurysm is secured, AHA 2023 gives no target: it advises frequent monitoring and short-acting drugs, a gradual reduction when systolic BP is above 180 to 200 mmHg, and a MAP of at least 65 mmHg. Systolic 160 mmHg or less is widely used by custom.",
      "src": [
       "nc_ahasah23"
      ]
@@ -11802,7 +11824,6 @@
     "Over-draining an EVD before the aneurysm is secured, which may raise the transmural pressure and provoke rebleeding."
    ],
    "verify": [
-    "The exact AHA 2023 wording and class for pre-securing BP (systolic 160 mmHg or less) should be checked.",
     "The risk of rebleeding with EVD over-drainage is from textbook teaching."
    ],
    "related": {
@@ -12046,7 +12067,13 @@
      ]
     },
     {
-     "text": "AHA 2022 states that in mild to moderate ICH with systolic BP 150 to 220 mmHg, lowering to a target of 140 mmHg while keeping it in the range of 130 to 150 mmHg is safe and may improve function, and that lowering below 130 mmHg is potentially harmful.",
+     "text": "AHA/ASA 2026 recommends a systolic target of 130 to 140 mmHg within 30 to 60 minutes of starting treatment when systolic BP is 140 to 220 mmHg on arrival. This is tighter and faster than the 2022 advice.",
+     "src": [
+      "nc_ahaich26"
+     ]
+    },
+    {
+     "text": "For comparison, AHA 2022 stated that in mild to moderate ICH with systolic BP 150 to 220 mmHg, lowering to a target of 140 mmHg while keeping it in the range of 130 to 150 mmHg is safe and may improve function, and that lowering below 130 mmHg is potentially harmful.",
      "src": [
       "nc_ahaich22"
      ]
@@ -12069,7 +12096,8 @@
     "Using sublingual nifedipine, which causes unpredictable falls."
    ],
    "verify": [
-    "Avoidance of sublingual nifedipine is from general teaching."
+    "Avoidance of sublingual nifedipine is from general teaching.",
+    "The 2026 guideline was read from its abstract and summaries, not the full text."
    ],
    "related": {
     "scores": [
@@ -12097,6 +12125,7 @@
    "specialty": "neurocritical",
    "src": [
     "nc_ahaich22",
+    "nc_ahaich26",
     "nc_atach2",
     "nc_interact2",
     "nc_interact3"
@@ -12136,10 +12165,11 @@
      ]
     },
     {
-     "text": "For factor Xa inhibitor bleeding the 2016 NCS/SCCM guideline suggested 4-factor PCC (or activated PCC) 50 units/kg; andexanet alfa, licensed later, is listed by AHA 2022 as a reasonable option, with PCC as an alternative.",
+     "text": "For factor Xa inhibitor bleeding the 2016 NCS/SCCM guideline suggested 4-factor PCC (or activated PCC) 50 units/kg; andexanet alfa, licensed later, was a reasonable option in AHA 2022. The 2026 guideline leaves it out because it is no longer available in the US, so PCC is the practical choice.",
      "src": [
       "nc_ncsreversal",
-      "nc_ahaich22"
+      "nc_ahaich22",
+      "nc_ahaich26"
      ]
     },
     {
@@ -12155,10 +12185,11 @@
      ]
     },
     {
-     "text": "The PATCH trial found platelet transfusion was harmful in antiplatelet-associated spontaneous ICH in patients not having surgery, so it is not recommended in that setting.",
+     "text": "The PATCH trial found platelet transfusion was harmful in antiplatelet-associated spontaneous ICH in patients not having surgery, so it is not recommended in that setting (class 3, harm, in AHA/ASA 2026).",
      "src": [
       "nc_patch",
-      "nc_ahaich22"
+      "nc_ahaich22",
+      "nc_ahaich26"
      ]
     },
     {
@@ -12200,6 +12231,7 @@
    "specialty": "neurocritical",
    "src": [
     "nc_ahaich22",
+    "nc_ahaich26",
     "nc_annexai",
     "nc_ncsreversal",
     "nc_patch"
@@ -12241,7 +12273,7 @@
      ]
     },
     {
-     "text": "The 2026 AHA/ASA guideline states that intensive systolic lowering below 140 mmHg after thrombectomy is not recommended, even with complete reperfusion, because recent trials suggested harm.",
+     "text": "The 2026 AHA/ASA guideline states that a systolic target below 140 mmHg for the first 72 hours after successful thrombectomy is harmful, and that the same target after thrombolysis alone gives no benefit.",
      "src": [
       "nc_ahaais26"
      ]
@@ -12272,7 +12304,7 @@
    ],
    "verify": [
     "Monitoring intervals and sICH and angioedema management are from the 2019 AHA guideline; check that the 2026 edition keeps them unchanged.",
-    "Named post-thrombectomy BP trials are cited from the 2026 guideline summary; confirm details."
+    "Named post-thrombectomy BP trials are cited from the 2026 guideline summary."
    ],
    "related": {
     "scores": [
@@ -13422,9 +13454,10 @@
      ]
     },
     {
-     "text": "The 2017 Indian standard treatment guideline gives 10 vials of polyvalent ASV intravenously for neurotoxic envenomation, repeated once after 1 hour if there is no improvement, with a maximum of 20 vials.",
+     "text": "The 2017 Indian standard treatment guideline gives 10 vials of polyvalent ASV intravenously for neurotoxic envenomation, repeated once after 1 hour if there is no improvement, with a maximum of 20 vials. The national action plan repeats these doses and allows 30 to 90 minutes for each infusion.",
      "src": [
-      "nc_stgsnake"
+      "nc_stgsnake",
+      "nc_napse"
      ]
     },
     {
@@ -13451,7 +13484,7 @@
     "Assuming a bite without local swelling is harmless when it may be a krait."
    ],
    "verify": [
-    "ASV dosing practice varies; check current national and institutional protocols, including the 2024 national action plan materials."
+    "ASV dosing practice varies between hospitals."
    ],
    "related": {
     "drugs": [
@@ -13470,6 +13503,7 @@
    },
    "specialty": "neurocritical",
    "src": [
+    "nc_napse",
     "nc_stgsnake",
     "nc_whosnake"
    ]
@@ -13596,9 +13630,10 @@
      ]
     },
     {
-     "text": "Treatment includes wound debridement, human tetanus immunoglobulin to neutralise unbound toxin, metronidazole to eradicate the organism, and active immunisation because the disease does not confer immunity.",
+     "text": "Treatment includes wound debridement, human tetanus immunoglobulin to neutralise unbound toxin (CDC: one 500 IU dose, which seems as effective as 3,000 to 6,000 IU), metronidazole to eradicate the organism, and active immunisation because the disease does not confer immunity.",
      "src": [
-      "nc_tetanusrev"
+      "nc_tetanusrev",
+      "nc_cdctet"
      ]
     },
     {
@@ -13619,7 +13654,6 @@
     "Treating autonomic storms with beta-blockers alone, which has been associated with sudden cardiac death."
    ],
    "verify": [
-    "Human tetanus immunoglobulin doses vary widely between guidelines (from about 500 IU to several thousand IU IM), so no dose is given here.",
     "The warning on beta-blockers alone is from textbook teaching."
    ],
    "related": {
@@ -13639,6 +13673,7 @@
    },
    "specialty": "neurocritical",
    "src": [
+    "nc_cdctet",
     "nc_tetanusrev",
     "nc_thwaites06"
    ]
