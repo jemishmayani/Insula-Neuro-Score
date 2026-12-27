@@ -535,7 +535,8 @@
   "nl_hunt_b12": "Hunt A, Harrington D, Robinson S. Vitamin B12 deficiency. BMJ. 2014;349:g5226.",
   "nl_efns_we": "Galvin R, Brathen G, Ivashynka A, Hillbom M, Tanasescu R, Leone MA. EFNS guidelines for diagnosis, therapy and prevention of Wernicke encephalopathy. Eur J Neurol. 2010;17(12):1408-1418.",
   "nl_caine": "Caine D, Halliday GM, Kril JJ, Harper CG. Operational criteria for the classification of chronic alcoholics: identification of Wernicke's encephalopathy. J Neurol Neurosurg Psychiatry. 1997;62(1):51-60.",
-  "ns_greenberg": "Greenberg MS. Handbook of Neurosurgery. 10th ed. New York: Thieme; 2023.",
+  "ns_garcia2014": "Garcia HH, Gonzales I, Lescano AG, et al. Efficacy of combined antiparasitic therapy with praziquantel and albendazole for neurocysticercosis: a double-blind, randomised controlled trial. Lancet Infect Dis. 2014;14(8):687-695.",
+  "ns_greenberg": "Greenberg MS, Agarwal N, editors. Greenberg's Handbook of Neurosurgery. 11th ed. New York: Thieme; 2027.",
   "ns_youmans": "Winn HR, editor. Youmans and Winn Neurological Surgery. 8th ed. Philadelphia: Elsevier; 2023.",
   "ns_gcs": "Teasdale G, Jennett B. Assessment of coma and impaired consciousness. A practical scale. Lancet. 1974;2(7872):81-84.",
   "ns_btf4": "Carney N, Totten AM, O'Reilly C, et al. Guidelines for the management of severe traumatic brain injury, fourth edition. Neurosurgery. 2017;80(1):6-15.",
@@ -773,6 +774,9 @@
   "nc_pickard": "Pickard JD, Murray GD, Illingworth R, et al. Effect of oral nimodipine on cerebral infarction and outcome after subarachnoid haemorrhage: British aneurysm nimodipine trial. BMJ. 1989;298(6674):636-642.",
   "nc_vergouwen": "Vergouwen MD, Vermeulen M, van Gijn J, et al. Definition of delayed cerebral ischemia after aneurysmal subarachnoid hemorrhage as an outcome event in clinical trials and observational studies: proposal of a multidisciplinary research group. Stroke. 2010;41(10):2391-2395.",
   "nc_ultra": "Post R, Germans MR, Tjerkstra MA, et al. Ultra-early tranexamic acid after subarachnoid haemorrhage (ULTRA): a randomised controlled trial. Lancet. 2021;397(10269):112-118.",
+  "nc_who_men25": "World Health Organization. WHO guidelines on meningitis diagnosis, treatment and care. Geneva: WHO; 2025.",
+  "nc_ucd_ivt": "UC Davis Health adult meningitis guideline (intraventricular dosing, after IDSA 2017).",
+  "nc_greenberg": "Greenberg MS, Agarwal N, editors. Greenberg's Handbook of Neurosurgery. 11th ed. New York: Thieme; 2027.",
   "nc_ahaich26": "American Heart Association/American Stroke Association. 2026 Guideline for the management of spontaneous intracerebral hemorrhage. Stroke. 2026. doi:10.1161/STR.0000000000000541.",
   "nc_napse": "Ministry of Health and Family Welfare, Government of India. National Action Plan for Prevention and Control of Snakebite Envenoming (NAPSE). National Centre for Disease Control.",
   "nc_cdctet": "Centers for Disease Control and Prevention. Clinical care of tetanus.",
@@ -4368,7 +4372,7 @@
    ],
    "points": [
     {
-     "text": "By post-resuscitation GCS, head injury is mild at 13-15, moderate at 9-12 and severe at 3-8; the motor score carries the most prognostic weight.",
+     "text": "By post-resuscitation GCS, head injury is mild at 13-15, moderate at 9-12 and severe at 3-8; the motor score carries the most prognostic weight. Some authors, including Greenberg, count GCS 13 as moderate because more of these patients have dangerous CT findings.",
      "src": [
       "ns_gcs",
       "ns_greenberg"
@@ -4422,9 +4426,7 @@
     "Quoting the old ICP threshold of 20 mmHg as the BTF 4th edition figure; the 4th edition uses 22 mmHg.",
     "Grading severity on a GCS taken before resuscitation or while sedated."
    ],
-   "verify": [
-    "The ICP monitoring criteria from the 3rd edition are quoted from general teaching (Greenberg)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "gcs",
@@ -4529,9 +4531,7 @@
     "Relying on the lucid interval: it is present in only a minority of EDH cases.",
     "Forgetting that a swirl sign within an EDH suggests active bleeding."
    ],
-   "verify": [
-    "Sources of EDH and SDH and the ABC/2 method are from general teaching (Greenberg)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "gcs",
@@ -4635,9 +4635,7 @@
     "Saying DECRA proved craniectomy harmful in all TBI: it tested early, bifrontal surgery at a lower ICP threshold.",
     "Reporting RESCUEicp as a success without mentioning the rise in vegetative state and severe disability."
    ],
-   "verify": [
-    "The complications list is from general teaching (Greenberg)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "gose",
@@ -4733,7 +4731,7 @@
     "Forgetting to check and correct clotting and platelet drugs before burr holes."
    ],
    "verify": [
-    "Risk factors and anticoagulant reversal points are from general teaching (Greenberg); follow the local reversal protocol."
+    "Follow your local protocol for anticoagulant reversal."
    ],
    "related": {
     "scores": [
@@ -4824,9 +4822,7 @@
      ]
     }
    ],
-   "verify": [
-    "Prognostic features and impaled-object handling are from general teaching (Greenberg)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "gcs",
@@ -4912,7 +4908,7 @@
     "Relying on glucose testing of nasal fluid to diagnose CSF."
    ],
    "verify": [
-    "The timing of repair for persistent leaks (about 7-10 days) and sinus fracture advice are from general teaching (Greenberg, Youmans)."
+    "No source gives a fixed day for repairing a persistent leak; Greenberg reports most ear leaks stop in 5-10 days."
    ],
    "related": {
     "scores": [
@@ -4998,9 +4994,7 @@
    "pitfalls": [
     "Applying ISUIA small-aneurysm rates to Pcom aneurysms, which ISUIA grouped with the posterior circulation."
    ],
-   "verify": [
-    "Third nerve palsy point is from general teaching (Greenberg)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "raymondroy"
@@ -5107,7 +5101,7 @@
     "Confusing WFNS (GCS based) with Hunt and Hess (clinical description)."
    ],
    "verify": [
-    "Timing of vasospasm and the split-dose nimodipine practice are from general teaching (Greenberg)."
+    "Greenberg (11th ed.) still suggests systolic below 160 mmHg before securing and allows up to 72 hours of tranexamic acid. AHA 2023 sets no BP target and advises against routine antifibrinolytics; this note follows AHA 2023."
    ],
    "related": {
     "scores": [
@@ -5201,15 +5195,13 @@
      ]
     },
     {
-     "text": "Radiosurgery obliterates small AVMs over about 2-3 years, and bleeding risk persists until obliteration.",
+     "text": "Radiosurgery obliterates about 70-80% of AVMs up to 3 cm over 1-3 years, and bleeding risk persists until then.",
      "src": [
       "ns_greenberg"
      ]
     }
    ],
-   "verify": [
-    "NPPB mechanism and risk features are from general teaching (Greenberg, Youmans)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "spetzler",
@@ -5295,9 +5287,7 @@
      ]
     }
    ],
-   "verify": [
-    "Safe entry zone wording is from general teaching (Greenberg)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "ilae",
@@ -5378,7 +5368,7 @@
     "Comparing ECST and NASCET percentages directly: an ECST 70% stenosis is roughly NASCET 50%."
    ],
    "verify": [
-    "Cranial nerve list and hyperperfusion description are from general teaching (Greenberg); the ECST-NASCET equivalence is an approximation."
+    "The ECST-NASCET equivalence is an approximation."
    ],
    "related": {
     "scores": [
@@ -5467,7 +5457,6 @@
     }
    ],
    "verify": [
-    "Wording of each Suzuki stage is paraphrased; check exact stage descriptions.",
     "Anaesthetic points are from general teaching."
    ],
    "related": {
@@ -5626,9 +5615,7 @@
    "pitfalls": [
     "Starting steroids before biopsy when lymphoma is in the differential."
    ],
-   "verify": [
-    "Timing window for pseudoprogression is from general teaching."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "kps",
@@ -5715,7 +5702,7 @@
     }
    ],
    "verify": [
-    "Foster Kennedy description and sinus management are from general teaching (Greenberg, Youmans)."
+    "The link with long-term high-dose progestogens was not found in Greenberg's 11th edition and needs its own source."
    ],
    "related": {
     "scores": [
@@ -5787,7 +5774,7 @@
      ]
     },
     {
-     "text": "Diabetes insipidus after surgery usually starts in the first days; delayed hyponatraemia from SIADH typically appears around day 5-10, and a triphasic pattern can occur.",
+     "text": "Diabetes insipidus after surgery usually starts in the first days; delayed hyponatraemia from SIADH typically appears around day 5-10, so sodium is checked again on days 7-8; a triphasic pattern can occur.",
      "src": [
       "ns_greenberg"
      ]
@@ -5809,9 +5796,7 @@
     "Sending a patient with a large prolactinoma straight to surgery without checking prolactin.",
     "Missing the hook effect in a giant adenoma."
    ],
-   "verify": [
-    "Timing of DI and SIADH after surgery, the investigation list and field defect points are from general teaching (Greenberg)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "hardy",
@@ -5903,9 +5888,7 @@
      ]
     }
    ],
-   "verify": [
-    "Facial nerve position and complication list are from general teaching (Greenberg, Rhoton)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "koos",
@@ -5988,9 +5971,7 @@
      ]
     }
    ],
-   "verify": [
-    "Common primaries and haemorrhagic types are from general teaching (Greenberg)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "gpa",
@@ -6082,9 +6063,7 @@
      ]
     }
    ],
-   "verify": [
-    "Imaging differences and hydrocephalus management are from general teaching (Greenberg)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "lansky",
@@ -6168,7 +6147,7 @@
     }
    ],
    "verify": [
-    "Clinical signs list and C5 palsy are from general teaching (Greenberg)."
+    "The K-line rule was not found in Greenberg's 11th edition and needs its own source."
    ],
    "related": {
     "scores": [
@@ -6261,7 +6240,7 @@
     "Recording 'saddle sensation normal' without testing perianal pinprick."
    ],
    "verify": [
-    "Documentation list and operative note are from general teaching (Greenberg)."
+    "Greenberg notes no proof that waiting up to 48 hours is worse than 24, though 24 is preferred. This note follows the stricter UK pathway."
    ],
    "related": {
     "scores": [
@@ -6342,9 +6321,7 @@
      ]
     }
    ],
-   "verify": [
-    "Root anatomy and complications are from general teaching (Greenberg); the 6-12 week figure is a conventional range."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "modic",
@@ -6425,6 +6402,12 @@
      ]
     },
     {
+     "text": "For a hangman's fracture (C2), most heal in a collar or halo in 8-14 weeks. Avoid traction in Levine type IIA, where it widens the disc space, and in type III with locked facets.",
+     "src": [
+      "ns_greenberg"
+     ]
+    },
+    {
      "text": "NEXUS and the Canadian C-spine rule identify alert, stable patients who do not need cervical imaging.",
      "src": [
       "ns_nexus",
@@ -6432,9 +6415,7 @@
      ]
     }
    ],
-   "verify": [
-    "PLC assessment details and hangman's fracture management are from general teaching (Greenberg)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "tlics",
@@ -6457,6 +6438,7 @@
     "ns_aospine_tl",
     "ns_ccr",
     "ns_denis",
+    "ns_greenberg",
     "ns_nexus",
     "ns_slic",
     "ns_tlics"
@@ -6524,7 +6506,7 @@
     "Calling an injury complete during spinal shock, before the bulbocavernosus reflex returns."
    ],
    "verify": [
-    "Shock definitions and central cord description are from general teaching (Greenberg)."
+    "Greenberg places the sympathetic loss of neurogenic shock above T1; most sources say T6 or above."
    ],
    "related": {
     "scores": [
@@ -6613,9 +6595,7 @@
      ]
     }
    ],
-   "verify": [
-    "Wiltse and Meyerding details, typical levels and claudication features are from general teaching (Greenberg)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "meyerding",
@@ -6701,8 +6681,7 @@
     "Starting antibiotics in a stable patient before cultures and biopsy."
    ],
    "verify": [
-    "Duration of antituberculous treatment for spinal TB varies between guidelines (often 9-12 months in Indian practice). The figure in the national guideline could not be read: confirm with your NTEP centre.",
-    "Biopsy advice for TB is from general teaching."
+    "Duration of antituberculous treatment for spinal TB varies between guidelines (often 9-12 months in Indian practice). The figure in the national guideline could not be read: confirm with your NTEP centre."
    ],
    "related": {
     "scores": [
@@ -6877,9 +6856,7 @@
      ]
     }
    ],
-   "verify": [
-    "Clinical features, infection organisms and management are from general teaching (Greenberg, Youmans)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "evans"
@@ -6961,9 +6938,7 @@
      ]
     }
    ],
-   "verify": [
-    "Landmarks, assessment and complications are from general teaching (Greenberg, Youmans)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "evans"
@@ -7040,7 +7015,7 @@
     }
    ],
    "verify": [
-    "Secondary NPH causes are from general teaching (Greenberg)."
+    "The listed causes of secondary NPH (SAH, meningitis, trauma) were not found together in Greenberg's 11th edition and need their own source."
    ],
    "related": {
     "scores": [
@@ -7078,13 +7053,19 @@
    ],
    "points": [
     {
+     "text": "The usual dose is 0.4 mg a day, or 4 mg a day after a previous affected pregnancy.",
+     "src": [
+      "ns_greenberg"
+     ]
+    },
+    {
      "text": "In the MRC Vitamin Study, periconceptional folic acid prevented most recurrences of neural tube defects in women with a previous affected pregnancy.",
      "src": [
       "ns_mrc_vitamin"
      ]
     },
     {
-     "text": "Myelomeningocele is an open defect with exposed neural placode; it is closed early after birth to prevent infection.",
+     "text": "Myelomeningocele is an open defect with exposed neural placode; it is closed within about 24-36 hours of birth to prevent infection; early closure does not restore neurological function.",
      "src": [
       "ns_greenberg"
      ]
@@ -7109,9 +7090,7 @@
      ]
     }
    ],
-   "verify": [
-    "Closure technique, late complications and the standard 400 microgram dose are from general teaching (Greenberg)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "chiari"
@@ -7186,9 +7165,7 @@
      ]
     }
    ],
-   "verify": [
-    "Relative frequencies, timing of surgery and complications are from general teaching (Greenberg, Youmans)."
-   ],
+   "verify": [],
    "related": {
     "drugs": [
      "tranexamic-acid"
@@ -7258,7 +7235,7 @@
     }
    ],
    "verify": [
-    "Imaging thresholds and surgical indications are from general teaching (Greenberg, Youmans)."
+    "The 5 mm cut-off is a convention: Greenberg stresses that it is not essential for the diagnosis."
    ],
    "related": {
     "scores": [
@@ -7338,9 +7315,7 @@
      ]
     }
    ],
-   "verify": [
-    "Selection criteria (30% levodopa response) and complications are from general teaching (Greenberg, Youmans)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "hoehnyahr"
@@ -7428,9 +7403,7 @@
      ]
     }
    ],
-   "verify": [
-    "Work-up sequence, Engel class wording and Meyer's loop are from general teaching (Greenberg, Youmans)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "engel",
@@ -7505,6 +7478,12 @@
      ]
     },
     {
+     "text": "The superior cerebellar artery is the usual offending vessel, pressing on the nerve at its root entry zone.",
+     "src": [
+      "ns_greenberg"
+     ]
+    },
+    {
      "text": "Microvascular decompression gives the most durable relief; in Barker's series about 70% had excellent results at 10 years.",
      "src": [
       "ns_barker1996"
@@ -7517,9 +7496,7 @@
      ]
     }
    ],
-   "verify": [
-    "Offending vessel frequency and complications of destructive procedures are from general teaching (Greenberg)."
-   ],
+   "verify": [],
    "related": {
     "drugs": [
      "carbamazepine",
@@ -7541,6 +7518,7 @@
    "src": [
     "ns_barker1996",
     "ns_ean_tn",
+    "ns_greenberg",
     "ns_ichd3"
    ]
   },
@@ -7594,7 +7572,7 @@
     }
    ],
    "verify": [
-    "Regeneration rate, repair timing and end-plate survival window are from general teaching (Greenberg, Youmans)."
+    "Repair timing for blunt or ragged nerve injuries was not found in Greenberg's 11th edition and needs its own source."
    ],
    "related": {
     "scores": [
@@ -7665,9 +7643,7 @@
      ]
     }
    ],
-   "verify": [
-    "Anatomy and complications are from general teaching (Greenberg)."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "mrc"
@@ -7738,7 +7714,7 @@
     }
    ],
    "verify": [
-    "Timing of surgery, reconstruction priorities and obstetric palsy advice are from general teaching (Youmans, Greenberg)."
+    "Greenberg advises intervening by about 5-6 months if there is no recovery; many centres operate earlier."
    ],
    "related": {
     "scores": [
@@ -7813,9 +7789,7 @@
      ]
     }
    ],
-   "verify": [
-    "Parkinson's triangle, abducens vulnerability and the anterior choroidal syndrome are from general teaching (Greenberg); check exact boundaries against Rhoton."
-   ],
+   "verify": [],
    "related": {
     "scores": [
      "knosp"
@@ -7890,7 +7864,7 @@
     }
    ],
    "verify": [
-    "Incision landmarks, complication lists and risk factors for carotid injury are from general teaching (Greenberg, Youmans)."
+    "The endonasal landmarks were not checked against a source."
    ],
    "related": {
     "consent": [
@@ -7967,9 +7941,7 @@
      ]
     }
    ],
-   "verify": [
-    "MRI distinguishing features and the cyanotic heart disease point are from general teaching (Greenberg)."
-   ],
+   "verify": [],
    "related": {
     "drugs": [
      "ceftriaxone",
@@ -8018,7 +7990,7 @@
      ]
     },
     {
-     "text": "CNS tuberculosis is treated for at least 12 months (2 months of four drugs then 10 months of isoniazid and rifampicin), and tuberculomas may enlarge paradoxically early in treatment.",
+     "text": "CNS tuberculosis is treated for at least 12 months (2 months of four drugs then 10 months of isoniazid and rifampicin), sometimes 18 months or more until a tuberculoma has gone, and tuberculomas may enlarge paradoxically early in treatment.",
      "src": [
       "ns_bis_cnstb"
      ]
@@ -8031,9 +8003,10 @@
      ]
     },
     {
-     "text": "For one or two viable parenchymal cysts, albendazole 15 mg/kg/day for 10-14 days is advised; for more than two, albendazole plus praziquantel 50 mg/kg/day.",
+     "text": "For one or two viable parenchymal cysts, albendazole 15 mg/kg/day for 10-14 days is advised; for more than two, albendazole plus praziquantel 50 mg/kg/day, the dose used in the trial that proved the combination.",
      "src": [
-      "ns_idsa_ncc"
+      "ns_idsa_ncc",
+      "ns_garcia2014"
      ]
     },
     {
@@ -8054,8 +8027,7 @@
     "Calling a paradoxical tuberculoma enlargement a treatment failure."
    ],
    "verify": [
-    "Imaging differences and surgical indications for tuberculoma are from general teaching (Greenberg).",
-    "Praziquantel dose: the guideline text gives 50 mg/kg/day but one of its tables differs; confirm before dosing."
+    "One table in the IDSA guideline, and Greenberg's 11th edition, print praziquantel 15 mg/kg/day. The guideline's text and the original trial used 50 mg/kg/day."
    ],
    "related": {
     "drugs": [
@@ -8079,6 +8051,7 @@
    "src": [
     "ns_bis_cnstb",
     "ns_delbrutto2017",
+    "ns_garcia2014",
     "ns_greenberg",
     "ns_idsa_ncc"
    ]
@@ -11882,9 +11855,10 @@
      ]
     },
     {
-     "text": "Angiographic vasospasm typically begins around day 3, peaks between days 7 and 10 and resolves by about day 14 to 21.",
+     "text": "Vasospasm almost never starts before day 3. Onset is commonest around days 6 to 10, the risk period is days 3 to 14, and the angiographic narrowing clears slowly over about 3 to 4 weeks.",
      "src": [
-      "nc_oxford"
+      "nc_oxford",
+      "nc_greenberg"
      ]
     },
     {
@@ -11953,6 +11927,7 @@
    "src": [
     "nc_acnscceeg",
     "nc_ahasah23",
+    "nc_greenberg",
     "nc_oxford",
     "nc_vergouwen"
    ]
@@ -13734,6 +13709,20 @@
      ]
     },
     {
+     "text": "Usual adult intraventricular doses are vancomycin 5 to 20 mg (by ventricle size), gentamicin 4 to 8 mg, amikacin 30 mg, colistin 10 mg and polymyxin B 5 mg; the drain is then clamped for 15 to 60 minutes.",
+     "src": [
+      "nc_idsa17",
+      "nc_ucd_ivt",
+      "nc_greenberg"
+     ]
+    },
+    {
+     "text": "WHO 2025 advises steroids with the first antibiotic dose for at most 4 days, stopping if the CSF does not suggest bacterial infection, and advises against routine glycerol or fluid restriction.",
+     "src": [
+      "nc_who_men25"
+     ]
+    },
+    {
      "text": "In India, tuberculous meningitis, cryptococcal meningitis, scrub typhus and viral encephalitides such as Japanese encephalitis are important differentials in the ICU.",
      "src": [
       "nc_oxford"
@@ -13773,9 +13762,12 @@
    "src": [
     "nc_degans",
     "nc_escmid16",
+    "nc_greenberg",
     "nc_idsa04",
     "nc_idsa17",
-    "nc_oxford"
+    "nc_oxford",
+    "nc_ucd_ivt",
+    "nc_who_men25"
    ]
   },
   {

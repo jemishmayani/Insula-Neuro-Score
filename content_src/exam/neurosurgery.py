@@ -16,7 +16,8 @@ SPECIALTY = {"id": "neurosurgery", "name": "Neurosurgery",
 
 SOURCES = {
     # Textbooks
-    "ns_greenberg": "Greenberg MS. Handbook of Neurosurgery. 10th ed. New York: Thieme; 2023.",
+    "ns_garcia2014": "Garcia HH, Gonzales I, Lescano AG, et al. Efficacy of combined antiparasitic therapy with praziquantel and albendazole for neurocysticercosis: a double-blind, randomised controlled trial. Lancet Infect Dis. 2014;14(8):687-695.",
+    "ns_greenberg": "Greenberg MS, Agarwal N, editors. Greenberg's Handbook of Neurosurgery. 11th ed. New York: Thieme; 2027.",
     "ns_youmans": "Winn HR, editor. Youmans and Winn Neurological Surgery. 8th ed. Philadelphia: Elsevier; 2023.",
     # Trauma
     "ns_gcs": "Teasdale G, Jennett B. Assessment of coma and impaired consciousness. A practical scale. Lancet. 1974;2(7872):81-84.",
@@ -196,7 +197,7 @@ TOPICS += [
      "summary": "How head injury is graded clinically and on CT, and the numbers the Brain Trauma Foundation guideline asks you to treat to.",
      "keywords": ["tbi", "head injury", "btf", "brain trauma foundation", "gcs", "marshall", "rotterdam", "icp threshold", "cpp target", "crash", "crash-3", "tranexamic acid"],
      "points": [
-         P("By post-resuscitation GCS, head injury is mild at 13-15, moderate at 9-12 and severe at 3-8; the motor score carries the most prognostic weight.", "ns_gcs", "ns_greenberg"),
+         P("By post-resuscitation GCS, head injury is mild at 13-15, moderate at 9-12 and severe at 3-8; the motor score carries the most prognostic weight. Some authors, including Greenberg, count GCS 13 as moderate because more of these patients have dangerous CT findings.", "ns_gcs", "ns_greenberg"),
          P("The Marshall CT classification has four diffuse injury grades (I no visible pathology, II cisterns present with shift 0-5 mm, III cisterns compressed or absent, IV shift over 5 mm) plus evacuated and non-evacuated mass lesions, the latter defined as over 25 mL.", "ns_marshall"),
          P("The Rotterdam CT score adds the state of the basal cisterns, midline shift, epidural mass and intraventricular or traumatic subarachnoid blood, giving a score of 1 to 6 that tracks mortality.", "ns_rotterdam"),
          P("BTF 4th edition advises treating ICP above 22 mmHg and aiming for a CPP of 60-70 mmHg in severe TBI.", "ns_btf4"),
@@ -214,7 +215,7 @@ TOPICS += [
          V("Which adults with head injury need a CT within an hour under NICE guidance?", "GCS below 13 on first assessment in the emergency department, GCS below 15 two hours after injury, suspected open or depressed fracture, signs of basal skull fracture, post-traumatic seizure, focal deficit, or more than one episode of vomiting.", "ns_nice_ng232"),
      ],
      "pitfalls": ["Quoting the old ICP threshold of 20 mmHg as the BTF 4th edition figure; the 4th edition uses 22 mmHg.", "Grading severity on a GCS taken before resuscitation or while sedated."],
-     "verify": ["The ICP monitoring criteria from the 3rd edition are quoted from general teaching (Greenberg)."],
+     "verify": [],
      "related": {"scores": ["gcs", "gcsp", "marshall", "rotterdam", "cchr", "cpp", "gos", "gose", "pupils"], "drugs": ["mannitol", "hypertonic-saline", "tranexamic-acid", "phenytoin", "levetiracetam"], "protocols": ["osmotherapy", "asm-prophylaxis", "bp-targets"], "consent": ["icp-monitor", "evd"]}},
 
     {"id": "ns-traumatic-haematoma-surgery", "area": "Neurotrauma", "title": "EDH, acute SDH and contusions: when to operate",
@@ -237,7 +238,7 @@ TOPICS += [
          V("When should a traumatic posterior fossa lesion be evacuated?", "When CT shows mass effect (fourth ventricle distorted or effaced, basal cisterns compressed, or obstructive hydrocephalus) or the patient has deficits or deteriorates. The posterior fossa tolerates little mass before brainstem compression.", "ns_pf2006"),
      ],
      "pitfalls": ["Relying on the lucid interval: it is present in only a minority of EDH cases.", "Forgetting that a swirl sign within an EDH suggests active bleeding."],
-     "verify": ["Sources of EDH and SDH and the ABC/2 method are from general teaching (Greenberg)."],
+     "verify": [],
      "related": {"scores": ["gcs", "marshall", "rotterdam", "ichvolume", "pupils"], "drugs": ["mannitol", "hypertonic-saline", "tranexamic-acid"], "protocols": ["osmotherapy", "reversal"], "consent": ["craniotomy-haematoma", "dc-evacuation", "exploratory-burr-holes"]}},
 
     {"id": "ns-decompressive-craniectomy", "area": "Neurotrauma", "title": "Decompressive craniectomy: DECRA, RESCUEicp and stroke trials",
@@ -261,7 +262,7 @@ TOPICS += [
          V("What did RESCUE-ASDH show?", "For acute SDH, craniotomy and primary craniectomy gave similar disability outcomes at 12 months. Craniotomy patients more often needed further surgery, while craniectomy patients had more wound problems.", "ns_rescueasdh"),
      ],
      "pitfalls": ["Saying DECRA proved craniectomy harmful in all TBI: it tested early, bifrontal surgery at a lower ICP threshold.", "Reporting RESCUEicp as a success without mentioning the rise in vegetative state and severe disability."],
-     "verify": ["The complications list is from general teaching (Greenberg)."],
+     "verify": [],
      "related": {"scores": ["gose", "gos", "mrs", "gcs"], "drugs": ["mannitol", "hypertonic-saline", "pentobarbital", "thiopental"], "protocols": ["osmotherapy"], "consent": ["dc-evacuation", "dc-stroke", "cranioplasty", "cranioplasty-custom"]}},
 
     {"id": "ns-chronic-subdural", "area": "Neurotrauma", "title": "Chronic subdural haematoma",
@@ -282,7 +283,7 @@ TOPICS += [
          V("How do you manage anticoagulation in a patient with chronic SDH needing surgery?", "Reverse it before surgery (for example vitamin K and prothrombin complex for warfarin, or the specific reversal agent where available) and plan the restart with the team, weighing thrombotic against rebleeding risk.", "ns_greenberg"),
      ],
      "pitfalls": ["Recommending routine dexamethasone for chronic SDH after Dex-CSDH.", "Forgetting to check and correct clotting and platelet drugs before burr holes."],
-     "verify": ["Risk factors and anticoagulant reversal points are from general teaching (Greenberg); follow the local reversal protocol."],
+     "verify": ["Follow your local protocol for anticoagulant reversal."],
      "related": {"scores": ["markwalder", "gcs", "mrs"], "drugs": ["dexamethasone", "vitamin-k", "pcc", "idarucizumab", "andexanet"], "protocols": ["reversal"], "consent": ["burr-hole-sdh", "mma-embolisation"]}},
 
     {"id": "ns-penetrating-brain-injury", "area": "Neurotrauma", "title": "Penetrating brain injury",
@@ -303,7 +304,7 @@ TOPICS += [
          V("When do you request angiography after penetrating injury?", "When the track passes near major vessels (sylvian fissure, supraclinoid carotid, cavernous sinus, venous sinus) or there is delayed or unexplained haemorrhage, because traumatic pseudoaneurysms are common.", "ns_pbi2001"),
          V("What features carry a poor prognosis in gunshot wounds of the head?", "Low GCS after resuscitation, fixed pupils, bihemispheric or transventricular tracks and large haematomas.", "ns_greenberg"),
      ],
-     "verify": ["Prognostic features and impaled-object handling are from general teaching (Greenberg)."],
+     "verify": [],
      "related": {"scores": ["gcs", "pupils"], "drugs": ["ceftriaxone", "metronidazole", "levetiracetam", "phenytoin"], "protocols": ["asm-prophylaxis", "prophylaxis"], "consent": ["craniotomy-haematoma", "depressed-fracture"]}},
 
     {"id": "ns-skull-fracture-csf-leak", "area": "Neurotrauma", "title": "Depressed skull fracture and traumatic CSF leak",
@@ -324,7 +325,7 @@ TOPICS += [
          V("Which venous sinus issue makes you cautious about elevating a fracture?", "A fracture depressed over the superior sagittal or transverse sinus can tear it on elevation, causing major haemorrhage; if closed and not causing venous obstruction it is often left.", "ns_greenberg"),
      ],
      "pitfalls": ["Relying on glucose testing of nasal fluid to diagnose CSF."],
-     "verify": ["The timing of repair for persistent leaks (about 7-10 days) and sinus fracture advice are from general teaching (Greenberg, Youmans)."],
+     "verify": ["No source gives a fixed day for repairing a persistent leak; Greenberg reports most ear leaks stop in 5-10 days."],
      "related": {"scores": ["gcs"], "drugs": ["acetazolamide", "ceftriaxone"], "protocols": ["meningitis"], "consent": ["depressed-fracture", "depressed-fracture-skullbase", "csf-leak-repair", "acf-repair", "lumbar-drain"]}},
 ]
 
@@ -348,7 +349,7 @@ TOPICS += [
          V("What treatment options exist for an unruptured aneurysm?", "Observation with risk-factor control and imaging, microsurgical clipping, endovascular coiling (with balloon or stent assistance) and flow diversion for wide-necked or large ICA aneurysms.", "ns_aha_uia2015"),
      ],
      "pitfalls": ["Applying ISUIA small-aneurysm rates to Pcom aneurysms, which ISUIA grouped with the posterior circulation."],
-     "verify": ["Third nerve palsy point is from general teaching (Greenberg)."],
+     "verify": [],
      "related": {"scores": ["raymondroy"], "drugs": ["aspirin", "clopidogrel"], "protocols": ["cerebrovascular", "bp-targets"], "consent": ["aneurysm-clipping", "coiling", "dsa"]}},
 
     {"id": "ns-aneurysmal-sah", "area": "Vascular", "title": "Aneurysmal SAH: grading, ISAT and vasospasm",
@@ -373,7 +374,7 @@ TOPICS += [
          V("When should the aneurysm be secured?", "As early as feasible, to reduce rebleeding, which is most likely in the first 24 hours.", "ns_aha_sah2023"),
      ],
      "pitfalls": ["Recommending triple-H therapy: prophylactic hypervolaemia and haemodilution are no longer advised.", "Confusing WFNS (GCS based) with Hunt and Hess (clinical description)."],
-     "verify": ["Timing of vasospasm and the split-dose nimodipine practice are from general teaching (Greenberg)."],
+     "verify": ["Greenberg (11th ed.) still suggests systolic below 160 mmHg before securing and allows up to 72 hours of tranexamic acid. AHA 2023 sets no BP target and advises against routine antifibrinolytics; this note follows AHA 2023."],
      "related": {"scores": ["hunthess", "wfns", "fisher", "mfisher", "gcs", "mrs"], "drugs": ["nimodipine", "fludrocortisone", "hypertonic-saline", "levetiracetam", "noradrenaline"], "protocols": ["cerebrovascular", "sodium", "bp-targets"], "consent": ["aneurysm-clipping", "coiling", "evd", "dsa"]}},
 
     {"id": "ns-brain-avm", "area": "Vascular", "title": "Brain AVM: Spetzler-Martin and ARUBA",
@@ -385,7 +386,7 @@ TOPICS += [
          P("The Lawton-Young supplementary scale adds age, prior rupture and diffuse nidus to refine surgical risk.", "ns_lawtonyoung"),
          P("Annual haemorrhage risk is about 2.2% for unruptured AVMs and about 4.5% after a previous bleed.", "ns_grossdu"),
          P("ARUBA was stopped early when death or stroke occurred in 10.1% with medical management versus 30.7% with intervention for unruptured AVMs, over about 33 months.", "ns_aruba"),
-         P("Radiosurgery obliterates small AVMs over about 2-3 years, and bleeding risk persists until obliteration.", "ns_greenberg"),
+         P("Radiosurgery obliterates about 70-80% of AVMs up to 3 cm over 1-3 years, and bleeding risk persists until then.", "ns_greenberg"),
      ],
      "viva": [
          V("Calculate Spetzler-Martin grade.", "Size under 3 cm scores 1, 3-6 cm 2, over 6 cm 3; eloquent location 1; deep venous drainage 1. The total of 1-5 predicts surgical morbidity.", "ns_spetzler1986"),
@@ -393,7 +394,7 @@ TOPICS += [
          V("What is normal perfusion pressure breakthrough?", "Swelling or haemorrhage in brain around a resected high-flow AVM, attributed to loss of autoregulation in chronically under-perfused vessels when flow is suddenly restored. Strict blood pressure control after surgery helps.", "ns_greenberg"),
          V("What features raise the bleeding risk of an AVM?", "Previous haemorrhage, deep location, exclusively deep venous drainage and associated aneurysms.", "ns_greenberg", "ns_youmans"),
      ],
-     "verify": ["NPPB mechanism and risk features are from general teaching (Greenberg, Youmans)."],
+     "verify": [],
      "related": {"scores": ["spetzler", "lawtonyoung", "ich", "mrs"], "drugs": ["labetalol", "nicardipine", "levetiracetam"], "protocols": ["bp-targets", "cerebrovascular"], "consent": ["avm-excision", "srs", "dsa"]}},
 
     {"id": "ns-cavernoma", "area": "Vascular", "title": "Cerebral cavernous malformation",
@@ -413,7 +414,7 @@ TOPICS += [
          V("When would you operate on a brainstem cavernoma?", "Usually after a second symptomatic haemorrhage or with progressive deficit, when the lesion reaches a pial or ependymal surface through a safe entry zone.", "ns_ccm2017", "ns_greenberg"),
          V("Is antithrombotic therapy contraindicated in a patient with a cavernoma?", "No. Consensus guidance does not consider antithrombotic drugs a contraindication when they are needed for another condition.", "ns_ccm2017"),
      ],
-     "verify": ["Safe entry zone wording is from general teaching (Greenberg)."],
+     "verify": [],
      "related": {"scores": ["ilae", "engel"], "drugs": ["levetiracetam", "carbamazepine"], "consent": ["cavernoma"]}},
 
     {"id": "ns-carotid-stenosis", "area": "Vascular", "title": "Carotid endarterectomy: NASCET, ECST and timing",
@@ -434,7 +435,7 @@ TOPICS += [
          V("Which cranial nerves are at risk in endarterectomy?", "Hypoglossal (tongue deviates to the operated side), vagus and recurrent laryngeal (hoarseness), marginal mandibular branch of the facial nerve, and less often the glossopharyngeal and accessory nerves.", "ns_greenberg"),
      ],
      "pitfalls": ["Comparing ECST and NASCET percentages directly: an ECST 70% stenosis is roughly NASCET 50%."],
-     "verify": ["Cranial nerve list and hyperperfusion description are from general teaching (Greenberg); the ECST-NASCET equivalence is an approximation."],
+     "verify": ["The ECST-NASCET equivalence is an approximation."],
      "related": {"scores": ["abcd2", "nihss", "mrs"], "drugs": ["aspirin", "clopidogrel", "atorvastatin", "heparin"], "protocols": ["cerebrovascular", "bp-targets"], "consent": ["cea", "cas", "doppler"]}},
 
     {"id": "ns-moyamoya", "area": "Vascular", "title": "Moyamoya disease",
@@ -454,7 +455,7 @@ TOPICS += [
          V("What anaesthetic points matter in moyamoya surgery?", "Avoid hypotension, hypovolaemia and hypocapnia, which can all cause ischaemia; maintain normocarbia and normal to slightly raised blood pressure.", "ns_scottsmith", "ns_greenberg"),
          V("What evidence supports bypass in haemorrhagic moyamoya?", "The Japan Adult Moyamoya trial randomised adults with bleeding moyamoya to direct bypass or conservative care and showed fewer rebleeds and adverse events with surgery.", "ns_jam"),
      ],
-     "verify": ["Wording of each Suzuki stage is paraphrased; check exact stage descriptions.", "Anaesthetic points are from general teaching."],
+     "verify": ["Anaesthetic points are from general teaching."],
      "related": {"scores": ["suzuki", "mrs"], "drugs": ["aspirin"], "protocols": ["cerebrovascular", "bp-targets"], "consent": ["moyamoya-edas", "ecic-bypass", "dsa"]}},
 ]
 
@@ -499,7 +500,7 @@ TOPICS += [
          V("What did INDIGO show?", "In IDH-mutant grade 2 glioma after surgery only, the IDH inhibitor vorasidenib more than doubled progression-free survival and delayed the next intervention.", "ns_indigo"),
      ],
      "pitfalls": ["Starting steroids before biopsy when lymphoma is in the differential."],
-     "verify": ["Timing window for pseudoprogression is from general teaching."],
+     "verify": [],
      "related": {"scores": ["kps", "ecog"], "drugs": ["dexamethasone", "levetiracetam"], "protocols": ["steroids", "asm-prophylaxis"], "consent": ["craniotomy-tumour", "awake-craniotomy", "brain-biopsy", "litt"]}},
 
     {"id": "ns-meningioma", "area": "Neuro-oncology", "title": "Meningioma: Simpson grades and WHO grading",
@@ -520,7 +521,7 @@ TOPICS += [
          V("What is Foster Kennedy syndrome?", "Optic atrophy in one eye from direct compression with papilloedema in the other from raised pressure, classically from an olfactory groove or medial sphenoid wing meningioma, often with anosmia.", "ns_greenberg"),
          V("How is superior sagittal sinus invasion handled in a parasagittal meningioma?", "If the sinus is patent, leave tumour in its wall and treat residual later; resect a sinus only if completely occluded with good collateral drainage. Sindou's classification describes the degree of invasion.", "ns_greenberg", "ns_youmans"),
      ],
-     "verify": ["Foster Kennedy description and sinus management are from general teaching (Greenberg, Youmans)."],
+     "verify": ["The link with long-term high-dose progestogens was not found in Greenberg's 11th edition and needs its own source."],
      "related": {"scores": ["simpson", "kps"], "drugs": ["dexamethasone", "levetiracetam"], "protocols": ["steroids"], "consent": ["craniotomy-tumour", "skullbase-tumour", "srs"]}},
 
     {"id": "ns-pituitary-adenoma", "area": "Neuro-oncology", "title": "Pituitary adenoma and pituitary apoplexy",
@@ -531,7 +532,7 @@ TOPICS += [
          P("Knosp grades cavernous sinus invasion on coronal MRI by the tumour's relation to lines drawn across the intracavernous carotid: grades 3 and 4 indicate likely and definite invasion.", "ns_knosp"),
          P("Dopamine agonists, preferably cabergoline, are first-line for prolactinomas, including large ones with visual loss, because most shrink quickly.", "ns_es_prl2011"),
          P("Very high prolactin in a macroadenoma can read falsely low because of the hook effect, so ask the laboratory to dilute the sample; modest elevation with a non-secreting tumour suggests stalk compression.", "ns_es_prl2011"),
-         P("Diabetes insipidus after surgery usually starts in the first days; delayed hyponatraemia from SIADH typically appears around day 5-10, and a triphasic pattern can occur.", "ns_greenberg"),
+         P("Diabetes insipidus after surgery usually starts in the first days; delayed hyponatraemia from SIADH typically appears around day 5-10, so sodium is checked again on days 7-8; a triphasic pattern can occur.", "ns_greenberg"),
          P("In apoplexy, give hydrocortisone promptly (100-200 mg IV, then 2-4 mg per hour infusion or 50-100 mg IM 6-hourly) after taking blood for cortisol.", "ns_uk_apoplexy"),
          P("Early surgery in apoplexy is advised for severely reduced visual acuity, persistent or worsening field defects or falling consciousness; isolated ocular palsies usually recover without surgery.", "ns_uk_apoplexy"),
      ],
@@ -543,7 +544,7 @@ TOPICS += [
          V("Which field defect does a pituitary macroadenoma typically cause and why?", "Bitemporal hemianopia, often starting in the superior quadrants, because the tumour compresses the crossing nasal fibres from below.", "ns_greenberg"),
      ],
      "pitfalls": ["Sending a patient with a large prolactinoma straight to surgery without checking prolactin.", "Missing the hook effect in a giant adenoma."],
-     "verify": ["Timing of DI and SIADH after surgery, the investigation list and field defect points are from general teaching (Greenberg)."],
+     "verify": [],
      "related": {"scores": ["hardy", "knosp", "osmolality"], "drugs": ["cabergoline", "bromocriptine", "hydrocortisone", "desmopressin", "octreotide", "pegvisomant", "pasireotide", "metyrapone", "osilodrostat"], "protocols": ["di-siadh", "steroid-cover", "sodium"], "consent": ["transsphenoidal", "skullbase-tumour"]}},
 
     {"id": "ns-vestibular-schwannoma", "area": "Neuro-oncology", "title": "Vestibular schwannoma",
@@ -563,7 +564,7 @@ TOPICS += [
          V("What does Koos grade IV mean?", "A large tumour that displaces the brainstem and cranial nerves; these usually need surgery rather than radiosurgery.", "ns_koos", "ns_eano_vs"),
          V("What are the complications of vestibular schwannoma surgery?", "Facial weakness, hearing loss, CSF leak, lower cranial nerve palsy, cerebellar injury, haematoma and hydrocephalus.", "ns_greenberg"),
      ],
-     "verify": ["Facial nerve position and complication list are from general teaching (Greenberg, Rhoton)."],
+     "verify": [],
      "related": {"scores": ["koos", "hb"], "drugs": ["dexamethasone"], "consent": ["cpa-tumour", "translab", "srs"]}},
 
     {"id": "ns-brain-metastases", "area": "Neuro-oncology", "title": "Brain metastases",
@@ -584,7 +585,7 @@ TOPICS += [
          V("Which primaries most often spread to the brain?", "Lung, breast and melanoma, followed by renal and colorectal cancer; melanoma, renal and choriocarcinoma metastases are prone to bleed.", "ns_greenberg"),
          V("When would you operate on a metastasis?", "A single accessible lesion with mass effect, a large symptomatic lesion, posterior fossa lesions with hydrocephalus, or when tissue is needed, in a patient with reasonable performance status and controlled systemic disease.", "ns_asco_mets2022"),
      ],
-     "verify": ["Common primaries and haemorrhagic types are from general teaching (Greenberg)."],
+     "verify": [],
      "related": {"scores": ["gpa", "kps", "ecog"], "drugs": ["dexamethasone", "levetiracetam"], "protocols": ["steroids"], "consent": ["craniotomy-tumour", "srs", "brain-biopsy"]}},
 
     {"id": "ns-paediatric-posterior-fossa", "area": "Neuro-oncology", "title": "Paediatric posterior fossa tumours",
@@ -605,7 +606,7 @@ TOPICS += [
          V("What is cerebellar mutism syndrome?", "Loss of speech, emotional lability and hypotonia appearing a day or two after posterior fossa surgery, linked to injury of the dentato-thalamo-cortical pathways; speech usually returns slowly.", "ns_robertson_cms", "ns_greenberg"),
          V("How do you manage hydrocephalus with a posterior fossa tumour?", "Steroids and early tumour resection relieve most cases; some need a preoperative EVD or ETV, and a minority need permanent CSF diversion after surgery.", "ns_greenberg"),
      ],
-     "verify": ["Imaging differences and hydrocephalus management are from general teaching (Greenberg)."],
+     "verify": [],
      "related": {"scores": ["lansky", "kps"], "drugs": ["dexamethasone", "ondansetron"], "protocols": ["steroids"], "consent": ["pf-tumour", "evd", "etv"]}},
 ]
 
@@ -629,7 +630,7 @@ TOPICS += [
          V("What is the K-line?", "A line joining the midpoints of the canal at C2 and C7 on lateral imaging. If OPLL crosses it (K-line negative), posterior decompression is unlikely to let the cord drift back, so an anterior approach is preferred.", "ns_kline"),
          V("What is C5 palsy?", "Deltoid and biceps weakness after cervical decompression, more common after posterior surgery, thought to come from root tethering as the cord shifts back; most recover.", "ns_greenberg"),
      ],
-     "verify": ["Clinical signs list and C5 palsy are from general teaching (Greenberg)."],
+     "verify": ["The K-line rule was not found in Greenberg's 11th edition and needs its own source."],
      "related": {"scores": ["mjoa", "nurick", "mrc", "dtr", "plantar", "clonus"], "drugs": ["pregabalin", "gabapentin"], "protocols": ["pain-neurosurgery", "neuropathic-spasticity"], "consent": ["acdf", "accf", "cervical-laminectomy", "cervical-laminoplasty", "posterior-cervical-fusion"]}},
 
     {"id": "ns-cauda-equina", "area": "Spine", "title": "Cauda equina syndrome",
@@ -650,7 +651,7 @@ TOPICS += [
          V("What surgery do you perform?", "Wide decompression, usually laminectomy with discectomy, avoiding traction on the compressed roots.", "ns_greenberg"),
      ],
      "pitfalls": ["Delaying MRI because the patient can still pass urine.", "Recording 'saddle sensation normal' without testing perianal pinprick."],
-     "verify": ["Documentation list and operative note are from general teaching (Greenberg)."],
+     "verify": ["Greenberg notes no proof that waiting up to 48 hours is worse than 24, though 24 is preferred. This note follows the stricter UK pathway."],
      "related": {"scores": ["mrc", "dtr"], "drugs": ["dexamethasone"], "protocols": ["pain-neurosurgery"], "consent": ["lumbar-discectomy", "general-spine"]}},
 
     {"id": "ns-lumbar-disc", "area": "Spine", "title": "Lumbar disc herniation and sciatica",
@@ -670,7 +671,7 @@ TOPICS += [
          V("Which root does an L4-5 posterolateral disc compress, and a far lateral L4-5 disc?", "A posterolateral L4-5 disc compresses the traversing L5 root; a far lateral L4-5 disc compresses the exiting L4 root.", "ns_greenberg"),
          V("What are the complications of microdiscectomy?", "Recurrent herniation, dural tear, root injury, infection or discitis, and rarely injury to vessels in front of the disc space.", "ns_greenberg"),
      ],
-     "verify": ["Root anatomy and complications are from general teaching (Greenberg); the 6-12 week figure is a conventional range."],
+     "verify": [],
      "related": {"scores": ["modic", "pfirrmann", "mrc"], "drugs": ["pregabalin", "gabapentin", "duloxetine", "naproxen", "paracetamol"], "protocols": ["pain-neurosurgery"], "consent": ["lumbar-discectomy", "lumbar-revision", "lumbar-fusion"]}},
 
     {"id": "ns-spinal-trauma-classification", "area": "Spine", "title": "Spinal trauma classification",
@@ -682,6 +683,7 @@ TOPICS += [
          P("SLIC scores subaxial morphology, discoligamentous complex and neurology, with continuous cord compression in the presence of a deficit adding a point; 3 or less is non-operative, 5 or more operative.", "ns_slic"),
          P("The AO Spine thoracolumbar system types injuries as A (compression), B (tension band failure) and C (displacement or translation), with neurological and patient modifiers.", "ns_aospine_tl"),
          P("Anderson and D'Alonzo classify odontoid fractures as type I (tip), II (base of the dens, highest non-union) and III (into the body of C2).", "ns_anderson"),
+         P("For a hangman's fracture (C2), most heal in a collar or halo in 8-14 weeks. Avoid traction in Levine type IIA, where it widens the disc space, and in type III with locked facets.", "ns_greenberg"),
          P("NEXUS and the Canadian C-spine rule identify alert, stable patients who do not need cervical imaging.", "ns_nexus", "ns_ccr"),
      ],
      "viva": [
@@ -691,7 +693,7 @@ TOPICS += [
          V("What are the NEXUS criteria?", "No midline cervical tenderness, no focal deficit, normal alertness, no intoxication and no painful distracting injury; if all are met, imaging is not needed.", "ns_nexus"),
          V("What is a hangman's fracture?", "Bilateral fractures through the pars interarticularis of C2 (traumatic spondylolisthesis of the axis), graded by Levine and Edwards; most are treated in an orthosis, unstable types need fixation.", "ns_greenberg"),
      ],
-     "verify": ["PLC assessment details and hangman's fracture management are from general teaching (Greenberg)."],
+     "verify": [],
      "related": {"scores": ["tlics", "slic", "andersondalonzo", "levineedwards", "nexus", "frankel"], "consent": ["spine-fracture-fixation", "cvj-fixation", "posterior-cervical-fusion", "accf"]}},
 
     {"id": "ns-acute-sci", "area": "Spine", "title": "Acute spinal cord injury management",
@@ -713,7 +715,7 @@ TOPICS += [
          V("Do you give methylprednisolone?", "Practice varies. AO Spine 2017 suggests a 24-hour infusion started within 8 hours may be offered as an option; the AANS/CNS 2013 guideline recommended against it because of complications and weak benefit.", "ns_aospine_mpss", "ns_aans_sci2013"),
      ],
      "pitfalls": ["Calling an injury complete during spinal shock, before the bulbocavernosus reflex returns."],
-     "verify": ["Shock definitions and central cord description are from general teaching (Greenberg)."],
+     "verify": ["Greenberg places the sympathetic loss of neurogenic shock above T1; most sources say T6 or above."],
      "related": {"scores": ["frankel", "mrc"], "drugs": ["methylprednisolone", "noradrenaline", "phenylephrine", "enoxaparin"], "protocols": ["bp-targets", "vte-neuro"], "consent": ["spine-fracture-fixation", "posterior-cervical-fusion", "accf", "cvj-fixation"]}},
 
     {"id": "ns-spondylolisthesis", "area": "Spine", "title": "Spondylolisthesis and lumbar stenosis",
@@ -733,7 +735,7 @@ TOPICS += [
          V("Should degenerative spondylolisthesis be fused?", "The evidence conflicts: SLIP favoured fusion modestly, while the Swedish study showed no added benefit. Fusion is reasonable with dynamic instability, mechanical back pain or when decompression would destabilise.", "ns_slip", "ns_forsth"),
          V("How do you tell neurogenic from vascular claudication?", "Neurogenic: relief with sitting or flexion, uphill walking or cycling easier, pulses present. Vascular: relief with standing still, absent pulses, cycling also painful.", "ns_greenberg"),
      ],
-     "verify": ["Wiltse and Meyerding details, typical levels and claudication features are from general teaching (Greenberg)."],
+     "verify": [],
      "related": {"scores": ["meyerding", "schizas", "pfirrmann"], "drugs": ["pregabalin", "paracetamol"], "protocols": ["pain-neurosurgery"], "consent": ["lumbar-fusion", "alif", "llif", "lumbar-revision"]}},
 
     {"id": "ns-spinal-infection", "area": "Spine", "title": "Spinal infection: Pott's spine and pyogenic spondylodiscitis",
@@ -754,7 +756,7 @@ TOPICS += [
          V("How long do you treat pyogenic vertebral osteomyelitis?", "Usually 6 weeks of pathogen-directed therapy, longer for undrained abscesses or implants; Bernard 2015 showed 6 weeks was as good as 12.", "ns_bernard2015", "ns_idsa_vo"),
      ],
      "pitfalls": ["Starting antibiotics in a stable patient before cultures and biopsy."],
-     "verify": ["Duration of antituberculous treatment for spinal TB varies between guidelines (often 9-12 months in Indian practice). The figure in the national guideline could not be read: confirm with your NTEP centre.", "Biopsy advice for TB is from general teaching."],
+     "verify": ["Duration of antituberculous treatment for spinal TB varies between guidelines (often 9-12 months in Indian practice). The figure in the national guideline could not be read: confirm with your NTEP centre."],
      "related": {"scores": ["frankel", "mrc"], "drugs": ["vancomycin", "ceftriaxone", "cefazolin", "linezolid"], "consent": ["thoracic-corpectomy", "spine-fracture-fixation", "general-spine"]}},
 
     {"id": "ns-mscc", "area": "Spine", "title": "Metastatic spinal cord compression",
@@ -799,7 +801,7 @@ TOPICS += [
          V("What alternatives exist if the peritoneum cannot be used?", "Ventriculoatrial or ventriculopleural shunts, or ETV where the anatomy suits it.", "ns_greenberg"),
          V("What precaution applies to programmable valves?", "MRI magnets can change the setting, so check and reset the valve after any MRI.", "ns_greenberg"),
      ],
-     "verify": ["Clinical features, infection organisms and management are from general teaching (Greenberg, Youmans)."],
+     "verify": [],
      "related": {"scores": ["evans"], "drugs": ["vancomycin", "meropenem", "acetazolamide"], "protocols": ["meningitis"], "consent": ["vp-shunt", "va-vpl-shunt", "evd", "evd-removal", "etv"]}},
 
     {"id": "ns-etv", "area": "Hydrocephalus and CSF", "title": "Endoscopic third ventriculostomy and the ETV success score",
@@ -819,7 +821,7 @@ TOPICS += [
          V("How do you judge whether ETV has worked?", "Mainly clinically; ventricles shrink only slightly. MRI flow-sensitive sequences showing flow through the stoma support patency.", "ns_greenberg"),
          V("What is the most feared intraoperative complication?", "Injury to the basilar artery or its perforators, causing massive haemorrhage; it is managed with irrigation, tamponade and urgent angiography.", "ns_greenberg"),
      ],
-     "verify": ["Landmarks, assessment and complications are from general teaching (Greenberg, Youmans)."],
+     "verify": [],
      "related": {"scores": ["evans"], "consent": ["etv", "etv-cpc", "vp-shunt", "cyst-fenestration"]}},
 
     {"id": "ns-nph", "area": "Hydrocephalus and CSF", "title": "Normal pressure hydrocephalus",
@@ -839,7 +841,7 @@ TOPICS += [
          V("How do you select patients for a shunt?", "Typical clinical picture plus imaging, with improvement after a tap test or extended lumbar drainage, or abnormal outflow resistance on infusion testing, and fitness for surgery.", "ns_relkin2005", "ns_japan_inph"),
          V("What is the differential diagnosis?", "Parkinson's disease and atypical parkinsonism, vascular cognitive impairment, Alzheimer's disease, cervical myelopathy and lumbar stenosis; these can coexist with NPH.", "ns_relkin2005", "ns_greenberg"),
      ],
-     "verify": ["Secondary NPH causes are from general teaching (Greenberg)."],
+     "verify": ["The listed causes of secondary NPH (SAH, meningitis, trauma) were not found together in Greenberg's 11th edition and need their own source."],
      "related": {"scores": ["evans"], "consent": ["vp-shunt", "lumbar-infusion", "lumbar-drain", "lumbar-puncture"]}},
 ]
 
@@ -849,8 +851,9 @@ TOPICS += [
      "summary": "Prevention, closure, associated problems and the MOMS trial.",
      "keywords": ["spina bifida", "myelomeningocele", "mmc", "neural tube defect", "folic acid", "moms", "tethered cord", "chiari ii"],
      "points": [
+         P("The usual dose is 0.4 mg a day, or 4 mg a day after a previous affected pregnancy.", "ns_greenberg"),
          P("In the MRC Vitamin Study, periconceptional folic acid prevented most recurrences of neural tube defects in women with a previous affected pregnancy.", "ns_mrc_vitamin"),
-         P("Myelomeningocele is an open defect with exposed neural placode; it is closed early after birth to prevent infection.", "ns_greenberg"),
+         P("Myelomeningocele is an open defect with exposed neural placode; it is closed within about 24-36 hours of birth to prevent infection; early closure does not restore neurological function.", "ns_greenberg"),
          P("Most children with myelomeningocele have a Chiari II malformation and many need treatment for hydrocephalus.", "ns_greenberg", "ns_moms"),
          P("In MOMS, prenatal repair before 26 weeks halved the need for a shunt by one year (40% versus 82%) and improved motor function, at the cost of more preterm birth and uterine wall thinning or dehiscence.", "ns_moms"),
          P("Later problems include tethered cord, syrinx, neurogenic bladder and bowel, orthopaedic deformity and latex allergy.", "ns_greenberg"),
@@ -861,7 +864,7 @@ TOPICS += [
          V("A child with repaired myelomeningocele develops stridor and apnoea. What do you do first?", "Check the shunt first, because shunt failure often causes symptomatic Chiari II; if the shunt is working, consider posterior fossa decompression.", "ns_greenberg"),
          V("What dose of folic acid is used for prevention?", "400 micrograms daily before conception for all women; a higher dose (4-5 mg) for those with a previous affected pregnancy or other high risk.", "ns_mrc_vitamin", "ns_greenberg"),
      ],
-     "verify": ["Closure technique, late complications and the standard 400 microgram dose are from general teaching (Greenberg)."],
+     "verify": [],
      "related": {"scores": ["chiari"], "consent": ["mmc-repair", "vp-shunt", "untethering", "pf-decompression"]}},
 
     {"id": "ns-craniosynostosis", "area": "Paediatric", "title": "Craniosynostosis",
@@ -881,7 +884,7 @@ TOPICS += [
          V("Name the syndromes and genes.", "Crouzon, Apert and Pfeiffer mainly FGFR2; Muenke FGFR3; Saethre-Chotzen TWIST1. Apert has syndactyly of hands and feet.", "ns_youmans"),
          V("What are the main risks of open vault remodelling?", "Blood loss needing transfusion, venous sinus injury, air embolism, dural tear and infection.", "ns_greenberg", "ns_youmans"),
      ],
-     "verify": ["Relative frequencies, timing of surgery and complications are from general teaching (Greenberg, Youmans)."],
+     "verify": [],
      "related": {"drugs": ["tranexamic-acid"], "protocols": ["vte-neuro"], "consent": ["craniosynostosis", "strip-craniectomy", "transfusion"]}},
 
     {"id": "ns-chiari", "area": "Paediatric", "title": "Chiari malformations and syringomyelia",
@@ -900,7 +903,7 @@ TOPICS += [
          V("What does posterior fossa decompression involve?", "Suboccipital craniectomy and C1 laminectomy, often with dural opening and expansile duraplasty to restore CSF flow at the foramen magnum.", "ns_greenberg"),
          V("Which complications follow Chiari surgery?", "CSF leak and pseudomeningocele, aseptic or bacterial meningitis, cerebellar slump with excessive bone removal, and persistent syrinx.", "ns_greenberg"),
      ],
-     "verify": ["Imaging thresholds and surgical indications are from general teaching (Greenberg, Youmans)."],
+     "verify": ["The 5 mm cut-off is a convention: Greenberg stresses that it is not essential for the diagnosis."],
      "related": {"scores": ["chiari"], "consent": ["pf-decompression", "syrinx-shunt"]}},
 ]
 
@@ -924,7 +927,7 @@ TOPICS += [
          V("Which symptom of Parkinson's responds to DBS even if it does not respond to levodopa?", "Tremor; otherwise, symptoms that do not respond to levodopa rarely respond to DBS.", "ns_greenberg"),
          V("What are the complications of DBS?", "Intracerebral haemorrhage, infection and hardware erosion, lead migration or fracture, and stimulation effects such as dysarthria, paraesthesia, mood change or weight gain.", "ns_greenberg"),
      ],
-     "verify": ["Selection criteria (30% levodopa response) and complications are from general teaching (Greenberg, Youmans)."],
+     "verify": [],
      "related": {"scores": ["hoehnyahr"], "drugs": ["levodopa-carbidopa"], "consent": ["dbs", "lesioning", "itb-pump"]}},
 
     {"id": "ns-epilepsy-surgery", "area": "Functional and epilepsy surgery", "title": "Epilepsy surgery work-up",
@@ -946,7 +949,7 @@ TOPICS += [
          V("What options exist when resection is not possible?", "Vagus nerve stimulation, responsive neurostimulation, anterior thalamic DBS, corpus callosotomy for drop attacks, and laser interstitial thermal therapy for selected lesions.", "ns_sante", "ns_greenberg"),
          V("What visual field defect can follow temporal lobectomy?", "A contralateral superior quadrantanopia from injury to Meyer's loop.", "ns_greenberg"),
      ],
-     "verify": ["Work-up sequence, Engel class wording and Meyer's loop are from general teaching (Greenberg, Youmans)."],
+     "verify": [],
      "related": {"scores": ["engel", "ilae"], "drugs": ["levetiracetam", "lacosamide", "carbamazepine", "lamotrigine", "valproate"], "consent": ["epilepsy-surgery", "temporal-lobectomy", "callosotomy", "hemispherotomy", "vns", "rns", "litt", "eeg"]}},
 
     {"id": "ns-trigeminal-neuralgia", "area": "Functional and epilepsy surgery", "title": "Trigeminal neuralgia",
@@ -957,6 +960,7 @@ TOPICS += [
          P("Attacks are brief electric-shock pains in one or more trigeminal divisions, set off by light touch, eating or talking.", "ns_ichd3"),
          P("Carbamazepine or oxcarbazepine are first-line drugs.", "ns_ean_tn"),
          P("MRI with high-resolution sequences should be done to exclude secondary causes and show neurovascular contact.", "ns_ean_tn"),
+         P("The superior cerebellar artery is the usual offending vessel, pressing on the nerve at its root entry zone.", "ns_greenberg"),
          P("Microvascular decompression gives the most durable relief; in Barker's series about 70% had excellent results at 10 years.", "ns_barker1996"),
          P("Percutaneous procedures through the foramen ovale (radiofrequency thermocoagulation, glycerol, balloon compression) and radiosurgery suit older or less fit patients but cause more numbness and recur sooner.", "ns_ean_tn"),
      ],
@@ -966,7 +970,7 @@ TOPICS += [
          V("How do you choose between MVD and percutaneous treatment?", "MVD for fit patients with neurovascular compression who want durable relief without numbness; percutaneous methods or radiosurgery for elderly or unfit patients, or those with MS.", "ns_ean_tn"),
          V("What is a dreaded complication of destructive procedures?", "Anaesthesia dolorosa, painful numbness in the denervated area, and corneal anaesthesia leading to keratitis with V1 involvement.", "ns_greenberg"),
      ],
-     "verify": ["Offending vessel frequency and complications of destructive procedures are from general teaching (Greenberg)."],
+     "verify": [],
      "related": {"drugs": ["carbamazepine", "oxcarbazepine", "gabapentin", "pregabalin", "baclofen"], "protocols": ["neuropathic-spasticity"], "consent": ["mvd", "percutaneous-tn", "srs"]}},
 ]
 
@@ -988,7 +992,7 @@ TOPICS += [
          V("What happens to the distal nerve after transection?", "Wallerian degeneration: the distal axon and myelin break down over days and Schwann cells form bands of Bungner that guide regenerating axons.", "ns_greenberg"),
          V("Why does timing matter for motor recovery?", "Motor end plates degenerate if not reinnervated within about 12-18 months, so distant injuries may need nerve transfers closer to the muscle.", "ns_greenberg"),
      ],
-     "verify": ["Regeneration rate, repair timing and end-plate survival window are from general teaching (Greenberg, Youmans)."],
+     "verify": ["Repair timing for blunt or ragged nerve injuries was not found in Greenberg's 11th edition and needs its own source."],
      "related": {"scores": ["seddon", "sunderland", "mrc"], "consent": ["brachial-plexus", "emg-ncs", "nerve-biopsy"]}},
 
     {"id": "ns-carpal-tunnel", "area": "Peripheral nerve", "title": "Carpal tunnel syndrome",
@@ -1007,7 +1011,7 @@ TOPICS += [
          V("What are the complications of release?", "Incomplete release with persistent symptoms, injury to the palmar cutaneous or recurrent motor branch, pillar pain, scar tenderness and complex regional pain syndrome.", "ns_greenberg"),
          V("Which muscles does the median nerve supply in the hand?", "The LOAF muscles: lateral two lumbricals, opponens pollicis, abductor pollicis brevis and flexor pollicis brevis (superficial head).", "ns_greenberg"),
      ],
-     "verify": ["Anatomy and complications are from general teaching (Greenberg)."],
+     "verify": [],
      "related": {"scores": ["mrc"], "drugs": ["methylprednisolone", "gabapentin"], "consent": ["carpal-tunnel", "emg-ncs"]}},
 
     {"id": "ns-brachial-plexus", "area": "Peripheral nerve", "title": "Brachial plexus injury",
@@ -1026,7 +1030,7 @@ TOPICS += [
          V("What are the priorities in reconstruction?", "Elbow flexion first, then shoulder stability and abduction, then hand sensation and function.", "ns_youmans"),
          V("When do you operate on an obstetric brachial plexus palsy?", "Commonly when biceps function has not returned by about 3-6 months, assessed with tests such as the Toronto score or cookie test.", "ns_youmans"),
      ],
-     "verify": ["Timing of surgery, reconstruction priorities and obstetric palsy advice are from general teaching (Youmans, Greenberg)."],
+     "verify": ["Greenberg advises intervening by about 5-6 months if there is no recovery; many centres operate earlier."],
      "related": {"scores": ["mrc", "seddon", "sunderland"], "consent": ["brachial-plexus", "drez", "emg-ncs"]}},
 ]
 
@@ -1050,7 +1054,7 @@ TOPICS += [
          V("What is Parkinson's triangle?", "The space in the lateral wall of the cavernous sinus between the trochlear nerve and the ophthalmic division, through which the intracavernous carotid can be reached.", "ns_rhoton_cs", "ns_greenberg"),
          V("What does the anterior choroidal artery supply and what is the syndrome of its occlusion?", "Optic tract, lateral geniculate body, posterior limb of the internal capsule and medial temporal structures; occlusion causes contralateral hemiparesis, hemisensory loss and homonymous hemianopia.", "ns_rhoton_arteries", "ns_greenberg"),
      ],
-     "verify": ["Parkinson's triangle, abducens vulnerability and the anterior choroidal syndrome are from general teaching (Greenberg); check exact boundaries against Rhoton."],
+     "verify": [],
      "related": {"scores": ["knosp"], "consent": ["aneurysm-clipping", "skullbase-tumour", "transsphenoidal"]}},
 
     {"id": "ns-surgical-approaches", "area": "Surgical anatomy", "title": "Pterional, retrosigmoid and transsphenoidal approaches",
@@ -1071,7 +1075,7 @@ TOPICS += [
          V("What makes carotid injury more likely in transsphenoidal surgery?", "Sphenoid septa that insert onto the carotid prominence, a dehiscent bony carotid canal, and medially placed or ectatic carotids; study the CT angiography beforehand.", "ns_greenberg", "ns_youmans"),
          V("How do you reduce CSF leak after retrosigmoid surgery?", "Wax opened mastoid air cells carefully, achieve watertight dural closure and consider a lumbar drain if a leak develops.", "ns_greenberg"),
      ],
-     "verify": ["Incision landmarks, complication lists and risk factors for carotid injury are from general teaching (Greenberg, Youmans)."],
+     "verify": ["The endonasal landmarks were not checked against a source."],
      "related": {"consent": ["aneurysm-clipping", "general-craniotomy", "cpa-tumour", "mvd", "transsphenoidal", "skullbase-tumour", "oz-craniotomy", "far-lateral"]}},
 ]
 
@@ -1095,7 +1099,7 @@ TOPICS += [
          V("Why is intraventricular rupture important?", "It causes ventriculitis and markedly worsens prognosis, so abscesses near the ventricle are aspirated promptly.", "ns_brouwer2014"),
          V("Which children in India commonly present with brain abscess?", "Children with cyanotic congenital heart disease such as tetralogy of Fallot, because right-to-left shunting bypasses lung filtering.", "ns_brouwer2014", "ns_greenberg"),
      ],
-     "verify": ["MRI distinguishing features and the cyanotic heart disease point are from general teaching (Greenberg)."],
+     "verify": [],
      "related": {"drugs": ["ceftriaxone", "metronidazole", "meropenem", "vancomycin", "linezolid", "dexamethasone"], "protocols": ["meningitis"], "consent": ["brain-biopsy", "craniotomy-tumour"]}},
 
     {"id": "ns-tuberculoma-ncc", "area": "Infections", "title": "Tuberculoma and neurocysticercosis",
@@ -1103,9 +1107,9 @@ TOPICS += [
      "keywords": ["tuberculoma", "cns tuberculosis", "neurocysticercosis", "ncc", "ring enhancing lesion", "scolex", "albendazole", "praziquantel", "single cysticercus granuloma"],
      "points": [
          P("Tuberculomas are often multiple, conglomerate ring-enhancing lesions with a T2-dark core when solid and caseating, and MR spectroscopy may show a lipid peak.", "ns_greenberg", "ns_bis_cnstb"),
-         P("CNS tuberculosis is treated for at least 12 months (2 months of four drugs then 10 months of isoniazid and rifampicin), and tuberculomas may enlarge paradoxically early in treatment.", "ns_bis_cnstb"),
+         P("CNS tuberculosis is treated for at least 12 months (2 months of four drugs then 10 months of isoniazid and rifampicin), sometimes 18 months or more until a tuberculoma has gone, and tuberculomas may enlarge paradoxically early in treatment.", "ns_bis_cnstb"),
          P("Neurocysticercosis passes from vesicular through colloidal and granular-nodular stages to calcification; a cyst with a visible scolex is diagnostic.", "ns_delbrutto2017", "ns_idsa_ncc"),
-         P("For one or two viable parenchymal cysts, albendazole 15 mg/kg/day for 10-14 days is advised; for more than two, albendazole plus praziquantel 50 mg/kg/day.", "ns_idsa_ncc"),
+         P("For one or two viable parenchymal cysts, albendazole 15 mg/kg/day for 10-14 days is advised; for more than two, albendazole plus praziquantel 50 mg/kg/day, the dose used in the trial that proved the combination.", "ns_idsa_ncc", "ns_garcia2014"),
          P("Steroids are started before antiparasitic drugs; antiparasitic drugs are avoided in cysticercal encephalitis and when hydrocephalus or diffuse oedema raises intracranial pressure, and calcified lesions get no antiparasitic treatment.", "ns_idsa_ncc"),
          P("Fundoscopy is advised before antiparasitic treatment to exclude intraocular cysts, and intraventricular cysts are removed endoscopically when possible.", "ns_idsa_ncc"),
      ],
@@ -1117,6 +1121,6 @@ TOPICS += [
          V("What screening is advised before prolonged steroids for neurocysticercosis?", "Screen for latent tuberculosis and for Strongyloides (or give empirical ivermectin).", "ns_idsa_ncc"),
      ],
      "pitfalls": ["Starting albendazole without steroids or fundoscopy.", "Calling a paradoxical tuberculoma enlargement a treatment failure."],
-     "verify": ["Imaging differences and surgical indications for tuberculoma are from general teaching (Greenberg).", "Praziquantel dose: the guideline text gives 50 mg/kg/day but one of its tables differs; confirm before dosing."],
+     "verify": ["One table in the IDSA guideline, and Greenberg's 11th edition, print praziquantel 15 mg/kg/day. The guideline's text and the original trial used 50 mg/kg/day."],
      "related": {"drugs": ["dexamethasone", "prednisolone", "levetiracetam", "carbamazepine"], "protocols": ["steroids", "meningitis"], "consent": ["brain-biopsy", "etv", "vp-shunt", "cyst-fenestration"]}},
 ]

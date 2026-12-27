@@ -206,6 +206,10 @@
   "frontera2016": "Frontera JA, Lewin JJ 3rd, Rabinstein AA, et al. Guideline for reversal of antithrombotics in intracranial hemorrhage: a statement for healthcare professionals from the Neurocritical Care Society and Society of Critical Care Medicine. Neurocrit Care. 2016;24(1):6-46.",
   "crash3": "CRASH-3 trial collaborators. Effects of tranexamic acid on death, disability, vascular occlusive events and other morbidities in patients with acute traumatic brain injury (CRASH-3). Lancet. 2019;394(10210):1713-1723.",
   "aha_sah": "Hoh BL, Ko NU, Amin-Hanjani S, et al. 2023 Guideline for the management of patients with aneurysmal subarachnoid hemorrhage. Stroke. 2023;54(7):e314-e370.",
+  "v_greenberg11": "Greenberg MS, Agarwal N, editors. Greenberg's Handbook of Neurosurgery. 11th ed. New York: Thieme; 2027.",
+  "v_who_men25": "World Health Organization. WHO guidelines on meningitis diagnosis, treatment and care. Geneva: WHO; 2025.",
+  "v_ucd_ivt": "UC Davis Health. Adult meningitis guideline: intraventricular dosing table and drain-output schedule, after IDSA 2017.",
+  "v_garcia2014": "Garcia HH, Gonzales I, Lescano AG, et al. Efficacy of combined antiparasitic therapy with praziquantel and albendazole for neurocysticercosis: a double-blind, randomised controlled trial. Lancet Infect Dis. 2014;14(8):687-695.",
   "aha_ich26": "American Heart Association/American Stroke Association. 2026 Guideline for the management of spontaneous intracerebral hemorrhage. Stroke. 2026. doi:10.1161/STR.0000000000000541.",
   "v_snis_mma": "Society of NeuroInterventional Surgery Standards and Guidelines Committee. Current state of the field and recommendations for middle meningeal artery embolization in chronic subdural hematoma (endorsed by ANZSNR and ESMINT).",
   "v_napse": "Ministry of Health and Family Welfare, Government of India. National Action Plan for Prevention and Control of Snakebite Envenoming (NAPSE). National Centre for Disease Control.",
@@ -3740,9 +3744,16 @@
      ]
     },
     {
-     "text": "Dexamethasone 10 mg IV every 6 h for 4 days, starting with or just before the first antibiotic dose.",
+     "text": "Dexamethasone 10 mg IV every 6 h for 4 days, starting with or just before the first antibiotic dose. Stop it if the CSF does not suggest bacterial meningitis (WHO 2025).",
      "src": [
-      "degans"
+      "degans",
+      "v_who_men25"
+     ]
+    },
+    {
+     "text": "Not advised as routine: glycerol, fluid restriction, or a CT before every lumbar puncture. Scan first if GCS is below 10, or with focal signs, papilloedema, a new seizure in an adult or severe immunosuppression.",
+     "src": [
+      "v_who_men25"
      ]
     },
     {
@@ -3752,10 +3763,19 @@
      ]
     },
     {
-     "text": "Remove an infected shunt or drain where possible; intraventricular antibiotics are for infections that respond poorly to IV treatment.",
+     "text": "Remove an infected shunt or drain where possible; intraventricular antibiotics are for infections that respond poorly to IV treatment (doses below). Clamp the drain for 15 to 60 minutes after each dose.",
      "src": [
-      "ab_idsa2017"
+      "ab_idsa2017",
+      "v_ucd_ivt",
+      "v_greenberg11"
      ]
+    },
+    {
+     "text": "Length for drain or shunt infection: about 2 weeks for staphylococci and 3 weeks for Gram-negative bacteria, guided by repeat CSF cultures.",
+     "src": [
+      "v_greenberg11"
+     ],
+     "check": "IDSA 2017 allows 10 to 14 days for some infections. Confirm with microbiology."
     },
     {
      "text": "Suspected encephalitis: start aciclovir 10 mg/kg IV every 8 h at once, pending CSF PCR.",
@@ -3832,6 +3852,53 @@
       "ab_aciclovir_pi"
      ],
      "note": "Adjust beta-lactams, vancomycin and aciclovir in kidney impairment. Pending pharmacist review."
+    },
+    {
+     "title": "Intraventricular doses through a drain (adults, preservative-free, off-label)",
+     "cols": [
+      "Drug",
+      "Dose"
+     ],
+     "rows": [
+      [
+       "Vancomycin",
+       "Slit ventricles 5 mg; normal 10 mg; enlarged 15–20 mg"
+      ],
+      [
+       "Gentamicin",
+       "4–8 mg (2 mg if slit ventricles)"
+      ],
+      [
+       "Amikacin",
+       "Usually 30 mg (range 5–50)"
+      ],
+      [
+       "Tobramycin",
+       "5–20 mg"
+      ],
+      [
+       "Colistin (as colistimethate)",
+       "10 mg"
+      ],
+      [
+       "Polymyxin B",
+       "5 mg"
+      ],
+      [
+       "Daptomycin",
+       "2–5 mg"
+      ],
+      [
+       "How often",
+       "By drain output in 24 h: under 50 mL every 3rd day; 50–100 mL every 2nd day; 100–150 mL daily"
+      ]
+     ],
+     "src": [
+      "ab_idsa2017",
+      "v_ucd_ivt",
+      "v_greenberg11"
+     ],
+     "note": "Infants need much smaller doses. Colistin is labelled in different units by different makers: check with pharmacy. Pending pharmacist review."
     }
    ],
    "cautions": [
@@ -3843,6 +3910,9 @@
     "ab_nice_men",
     "degans",
     "ab_idsa2017",
+    "v_who_men25",
+    "v_ucd_ivt",
+    "v_greenberg11",
     "ab_aciclovir_pi",
     "ab_idsa_enceph"
    ],
@@ -4878,9 +4948,10 @@
     {
      "text": "More than two viable cysts: albendazole 15 mg/kg/day plus praziquantel 50 mg/kg/day for 10–14 days.",
      "src": [
-      "r3n_idsa_ncc"
+      "r3n_idsa_ncc",
+      "v_garcia2014"
      ],
-     "check": "The guideline contradicts itself: its text says praziquantel 50 mg/kg/day, one of its tables says 15 mg/kg/day in 3 doses. CDC quotes 50 mg/kg/day."
+     "check": "One guideline table, and Greenberg's 11th edition, print praziquantel 15 mg/kg/day. The guideline's own text and the original trial used 50 mg/kg/day."
     },
     {
      "text": "Start corticosteroids before the antiparasitic drug to limit the inflammatory reaction. Screen for latent TB and Strongyloides when long steroid courses are likely.",
@@ -8103,7 +8174,8 @@
     {
      "text": "Before the aneurysm is secured, monitor blood pressure often and use short-acting drugs, avoiding hypotension, severe hypertension and swings. AHA 2023 sets no target: it suggests a gradual reduction when systolic pressure is above 180 to 200 mmHg, keeping MAP at 65 mmHg or more. Many units use systolic below 160 mmHg by custom.",
      "src": [
-      "aha_sah"
+      "aha_sah",
+      "v_greenberg11"
      ]
     },
     {
@@ -8111,7 +8183,8 @@
      "src": [
       "aha_sah",
       "ultra"
-     ]
+     ],
+     "check": "Some textbooks, including Greenberg's 11th edition, still allow up to 72 hours before a delayed repair. AHA 2023 rates routine use as no benefit."
     },
     {
      "text": "Acute symptomatic hydrocephalus: CSF diversion with an external ventricular drain or, after securing, a lumbar drain. In EARLYDRAIN, a lumbar drain after securing reduced secondary infarction and improved 6-month outcome.",
@@ -27621,7 +27694,8 @@
     "Heart or kidney failure"
    ],
    "refs": [
-    "r8_glycerol"
+    "r8_glycerol",
+    "v_who_men25"
    ],
    "alerts": [
     {

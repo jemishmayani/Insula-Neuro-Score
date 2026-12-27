@@ -33,6 +33,9 @@ SOURCES = {
     "nc_pickard": "Pickard JD, Murray GD, Illingworth R, et al. Effect of oral nimodipine on cerebral infarction and outcome after subarachnoid haemorrhage: British aneurysm nimodipine trial. BMJ. 1989;298(6674):636-642.",
     "nc_vergouwen": "Vergouwen MD, Vermeulen M, van Gijn J, et al. Definition of delayed cerebral ischemia after aneurysmal subarachnoid hemorrhage as an outcome event in clinical trials and observational studies: proposal of a multidisciplinary research group. Stroke. 2010;41(10):2391-2395.",
     "nc_ultra": "Post R, Germans MR, Tjerkstra MA, et al. Ultra-early tranexamic acid after subarachnoid haemorrhage (ULTRA): a randomised controlled trial. Lancet. 2021;397(10269):112-118.",
+    "nc_who_men25": "World Health Organization. WHO guidelines on meningitis diagnosis, treatment and care. Geneva: WHO; 2025.",
+    "nc_ucd_ivt": "UC Davis Health adult meningitis guideline (intraventricular dosing, after IDSA 2017).",
+    "nc_greenberg": "Greenberg MS, Agarwal N, editors. Greenberg's Handbook of Neurosurgery. 11th ed. New York: Thieme; 2027.",
     "nc_ahaich26": "American Heart Association/American Stroke Association. 2026 Guideline for the management of spontaneous intracerebral hemorrhage. Stroke. 2026. doi:10.1161/STR.0000000000000541.",
     "nc_napse": "Ministry of Health and Family Welfare, Government of India. National Action Plan for Prevention and Control of Snakebite Envenoming (NAPSE). National Centre for Disease Control.",
     "nc_cdctet": "Centers for Disease Control and Prevention. Clinical care of tetanus.",
@@ -410,7 +413,7 @@ TOPICS = [
      "keywords": ["dci", "delayed cerebral ischaemia", "vasospasm", "triple h", "induced hypertension", "angioplasty", "clazosentan", "magnesium", "statin"],
      "points": [
          {"text": "DCI is defined as a new focal deficit or a fall of at least 2 points on the GCS lasting at least 1 hour, not explained by other causes, and not present immediately after aneurysm occlusion.", "src": ["nc_vergouwen"]},
-         {"text": "Angiographic vasospasm typically begins around day 3, peaks between days 7 and 10 and resolves by about day 14 to 21.", "src": ["nc_oxford"]},
+         {"text": "Vasospasm almost never starts before day 3. Onset is commonest around days 6 to 10, the risk period is days 3 to 14, and the angiographic narrowing clears slowly over about 3 to 4 weeks.", "src": ["nc_oxford", "nc_greenberg"]},
          {"text": "DCI is now seen as multifactorial, involving large-vessel spasm, microvascular dysfunction, microthrombosis, cortical spreading depolarisation and inflammation.", "src": ["nc_oxford"]},
          {"text": "Patients should be kept euvolaemic; prophylactic hypervolaemia or haemodynamic augmentation (triple-H therapy) is not recommended because it does not prevent DCI and causes complications.", "src": ["nc_ahasah23"]},
          {"text": "For symptomatic DCI, induced hypertension with vasopressors is commonly used, and intra-arterial vasodilators or balloon angioplasty may be considered for severe vasospasm.", "src": ["nc_ahasah23"]},
@@ -852,6 +855,8 @@ TOPICS = [
          {"text": "Healthcare-associated ventriculitis is diagnosed using CSF cell count, glucose and protein trends with culture, interpreted against the baseline from blood in the ventricles, because blood alone changes CSF values.", "src": ["nc_idsa17"]},
          {"text": "IDSA 2017 recommends empirical vancomycin plus an antipseudomonal beta-lactam such as cefepime, ceftazidime or meropenem for healthcare-associated ventriculitis.", "src": ["nc_idsa17"]},
          {"text": "Infected drains and shunts should be removed where possible, and intraventricular antibiotics are considered when systemic therapy is failing or the organism needs agents with poor CSF penetration.", "src": ["nc_idsa17"]},
+         {"text": "Usual adult intraventricular doses are vancomycin 5 to 20 mg (by ventricle size), gentamicin 4 to 8 mg, amikacin 30 mg, colistin 10 mg and polymyxin B 5 mg; the drain is then clamped for 15 to 60 minutes.", "src": ["nc_idsa17", "nc_ucd_ivt", "nc_greenberg"]},
+         {"text": "WHO 2025 advises steroids with the first antibiotic dose for at most 4 days, stopping if the CSF does not suggest bacterial infection, and advises against routine glycerol or fluid restriction.", "src": ["nc_who_men25"]},
          {"text": "In India, tuberculous meningitis, cryptococcal meningitis, scrub typhus and viral encephalitides such as Japanese encephalitis are important differentials in the ICU.", "src": ["nc_oxford"]},
      ],
      "viva": [

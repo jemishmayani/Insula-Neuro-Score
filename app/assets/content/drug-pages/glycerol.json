@@ -42,7 +42,7 @@
    ]
   }
  ],
- "paeds_note": "Oral glycerol has been tried in childhood bacterial meningitis with mixed results; not routine.",
+ "paeds_note": "WHO 2025 advises against routine glycerol in bacterial meningitis.",
  "renal": [
   "Avoid in anuria or severe kidney failure"
  ],
@@ -91,7 +91,8 @@
   "Fluid balance"
  ],
  "refs": [
-  "r8_glycerol"
+  "r8_glycerol",
+  "v_who_men25"
  ],
  "check": [
   "No US or UK IV label exists: the IV, oral and glaucoma doses are from trials and general references, not a label",
