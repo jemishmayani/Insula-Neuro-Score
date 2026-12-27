@@ -157,7 +157,14 @@ async def main():
             r = await dose("amikacin", 10, 9); check("dose: a slip in weight or age is questioned", "unusual" in r, r[:120])
             for size in ((320, 568), (844, 390)):
                 await pg.set_viewport_size({"width": size[0], "height": size[1]})
-                check(f"dose: the panel fits a {size[0]} px screen", await pg.evaluate("(() => { const d = document.querySelector('#dose-sheet'), b = d.querySelector('.alert-dialog-body'); return d.getBoundingClientRect().right <= innerWidth + 1 && b.scrollWidth <= b.clientWidth + 1 && b.clientHeight > 100; })()"))
+                # the browser can report the old width for a frame after a resize: allow it to settle, but fail if it never fits
+                fits = "(() => { const d = document.querySelector('#dose-sheet'), b = d.querySelector('.alert-dialog-body'); return d.getBoundingClientRect().right <= innerWidth + 1 && b.scrollWidth <= b.clientWidth + 1 && b.clientHeight > 100; })()"
+                ok = False
+                for _ in range(20):
+                    ok = await pg.evaluate(fits)
+                    if ok: break
+                    await pg.wait_for_timeout(100)
+                check(f"dose: the panel fits a {size[0]} px screen", ok)
             await pg.set_viewport_size({"width": 390, "height": 844})
             bad = await pg.evaluate("""async () => { const D = await (await fetch('content/drugs.json')).json(), out = [];
               for (const m of D.drugs) { const pgd = await (await fetch('content/drug-pages/' + m.id + '.json')).json();
