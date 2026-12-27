@@ -6,8 +6,10 @@ The app is **not clinically ready** in any version listed here; see [docs/MEDICA
 ## [0.37.0] - 2026-12-27
 ### Added
 - **A dose calculator on every drug (332).** Tap "Dose calculator" at the top of a drug page. It opens as a panel, so the page is no longer than before.
-  - Enter age and weight. It shows the page's own dosing lines for that patient, with the result under each: a single dose, the 24-hour total and each divided dose, or an infusion rate.
-  - Optional: height (body surface area and ideal weight), sex, creatinine (creatinine clearance, with the matching kidney line picked out) and the strength in hand (volume or pump rate).
+  - Weight is enough. An adult with normal kidneys is assumed, or a child under 40 kg, and the panel says so with a switch to change it. Age is optional. Fixed-dose drugs need nothing typed.
+  - It shows the page's own dosing lines for that patient, with the result under each: a single dose, the 24-hour total and each divided dose, or an infusion rate.
+  - Other boxes appear only on drugs that use them: height (body surface area and ideal weight), sex, creatinine (creatinine clearance, with the matching kidney line picked out) and the strength in hand (volume or pump rate).
+  - Without a height, a body-surface-area dose is an estimate from weight and says so. An ideal-weight dose uses actual weight and says that this is too high if overweight.
   - Lines for other ages and weights are left out. Drugs with a fixed dose say so and show it.
   - Maximums printed on the page are applied, including one printed on another line. A child of 50 kg or more with no stated maximum is sent to the adult dose. A weight that does not suit the age is questioned.
   - Nothing typed is saved. It clears when you leave the page.

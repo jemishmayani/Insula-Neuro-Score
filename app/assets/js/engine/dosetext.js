@@ -78,7 +78,14 @@
     return b;
   }
   function both(x, y) { return { a0: Math.max(x.a0, y.a0), a1: Math.min(x.a1, y.a1), k0: Math.max(x.k0, y.k0), k1: Math.min(x.k1, y.k1), known: x.known || y.known }; }
-  function fits(b, p) { return p.months >= b.a0 - 1e-6 && p.months < b.a1 && p.kg >= b.k0 && p.kg < b.k1; }
+  /** Age unknown (months null): an adult fits any age; a child fits a band if this weight is believable somewhere in it. */
+  function ageFits(b, p) {
+    if (p.months != null) return p.months >= b.a0 - 1e-6 && p.months < b.a1;
+    if (!p.child || p.kg == null) return true;
+    for (var i = 0; i <= 216; i++) { var m = i === 0 ? 0.5 : Math.min(i, 215.9); if (m >= b.a0 && m < b.a1 && !odd(m, p.kg)) return true; }
+    return b.a1 <= 1 && !odd(0.5, p.kg);
+  }
+  function fits(b, p) { return ageFits(b, p) && (p.kg == null || p.kg >= b.k0 && p.kg < b.k1); }
   /* The words in front of an amount that say who it is for: "Under 40 kg: ", "3 to 6 months: " */
   function lead(line, at) {
     var part = line.slice(0, at), k = part.lastIndexOf(";"); if (k >= 0 && part.slice(k).indexOf(":") >= 0) part = part.slice(k + 1);
@@ -129,6 +136,7 @@
 
   /* ---- patient ---- */
   function bsa(cm, kg) { return Math.sqrt(cm * kg / 3600); }                                     // Mosteller
+  function bsaChild(kg) { return (4 * kg + 7) / (kg + 90); }                                      // weight only, children
   function ideal(cm, sex) { return cm >= 152 ? (sex === "f" ? 45.5 : 50) + 2.3 * (cm / 2.54 - 60) : null; }   // Devine
   function crcl(years, kg, sex, mgdl) { return (140 - years) * kg / (72 * mgdl) * (sex === "f" ? 0.85 : 1); }  // Cockcroft-Gault
   function schwartz(cm, mgdl) { return 0.413 * cm / mgdl; }                                       // bedside Schwartz
@@ -142,12 +150,13 @@
   /** work(amount, patient, child, strength) -> {rows:[{label,value}], capped, need, stop} */
   function work(a, p, child, strength, prior) {
     var base = p.kg, r = { rows: [], capped: "", note: "", limit: "" };
-    if (a.of === "m2") { if (!p.cm) return { need: "height" }; base = bsa(p.cm, p.kg); }
+    if (a.of === "m2") { if (p.cm) base = bsa(p.cm, p.kg);
+      else { base = child ? bsaChild(p.kg) : bsa(165, p.kg); r.note = "Estimate from weight" + (child ? "" : " and an assumed height of 165 cm") + " (" + show(base) + " m²). Add height for the exact dose"; } }
     else if (a.ideal && child) r.note = "The page asks for " + a.ideal + " weight; actual weight is used here";
     else if (a.ideal) {
       var iw = p.cm && p.sex ? ideal(p.cm, p.sex) : null;
-      if (iw == null) { if (!p.cm || !p.sex) return { need: "height and sex" }; } else base = Math.min(p.kg, iw);
-      r.note = iw == null ? "Actual weight used (ideal weight is not defined below 152 cm)" : "Ideal weight used: " + show(base) + " kg" + (a.ideal === "lean" ? " (stands in for lean weight)" : "");
+      if (iw != null) base = Math.min(p.kg, iw);
+      r.note = !p.cm || !p.sex ? "The page asks for " + a.ideal + " weight. Actual weight is used here, which is too high if overweight: add height and sex" : iw == null ? "Actual weight used (ideal weight is not defined below 152 cm)" : "Ideal weight used: " + show(base) + " kg" + (a.ideal === "lean" ? " (stands in for lean weight)" : "");
     }
     if (child && a.of === "kg" && p.kg >= 50 && !a.cap && a.band.k0 < 50 && a.band.a0 < 144 && !a.teen && !a.limit) return { stop: "50 kg or more and no maximum on this line: use the adult dose" };
     var lo = a.lo * base, hi = a.hi * base, n = a.n, k = 1;
@@ -198,7 +207,7 @@
     var hit = null;
     if (a.per === "h" || a.per === "min" || a.other || a.limit) return null;
     caps.forEach(function (c) {
-      if (!fits(c.band, p)) return; var v = convert(c.v, c.unit, a.unit); if (v == null) return;
+      if (!fits(c.band, p) || p.months == null && !p.child && c.band.a0 >= 216) return; var v = convert(c.v, c.unit, a.unit); if (v == null) return;
       var x = c.per === "day" ? (a.per === "day" ? r.hi : r.hi * (a.n ? a.n[1] : 1)) : a.per === "day" ? (a.n ? r.hi / a.n[0] : 0) : r.hi;
       if (x > v * 1.001 && (!hit || v < hit.vv)) hit = { vv: v, line: c.line, text: show(c.v) + " " + c.unit + (c.per === "day" ? " a day" : "") };
     });
@@ -226,6 +235,6 @@
     var y = months / 12, e = months < 1 ? 3.3 : months < 12 ? (months + 9) / 2 : y < 6 ? 2 * (y + 4) : 3 * y + 7;
     return kg < e * 0.5 || kg > e * 2.2;
   }
-  var api = { parse: parse, work: work, bandOf: bandOf, both: both, fits: fits, freq: freq, bsa: bsa, ideal: ideal, crcl: crcl, schwartz: schwartz, kidneyBands: kidneyBands, kidneyFit: kidneyFit, odd: odd, show: show, lead: lead, blockCaps: blockCaps, above: above };
+  var api = { parse: parse, work: work, bandOf: bandOf, both: both, fits: fits, freq: freq, bsa: bsa, bsaChild: bsaChild, ideal: ideal, crcl: crcl, schwartz: schwartz, kidneyBands: kidneyBands, kidneyFit: kidneyFit, odd: odd, show: show, lead: lead, blockCaps: blockCaps, above: above };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.DoseText = api;
 })(typeof window !== "undefined" ? window : this);

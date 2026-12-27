@@ -140,7 +140,17 @@ async def main():
             r = await dose("paracetamol", 40, 80); check("dose: an adult is never shown more than the page's 4 g a day", "6,000" not in r and "4,800" not in r, r[:600])
             r = await dose("baclofen", 9, 45); check("dose: a maximum printed on another line is caught", "Above the page maximum of 60 mg a day" in r, r[:400])
             r = await dose("aspirin", 60, 65); check("dose: a fixed-dose drug says so and shows its doses", "fixed, not worked out by weight" in r and "300 mg" in r, r[:200])
-            r = await dose("temozolomide", 50, 70); check("dose: a per-m2 drug asks for height", "Add height" in r, r[:200])
+            r = await dose("temozolomide", 50, 70); check("dose: a per-m2 drug gives an estimate from weight and says so", "Estimate from weight and an assumed height of 165 cm" in r and "134 mg" in r, r[:300])
+            # weight alone is enough
+            r = await dose("vancomycin", "", 70); check("dose: weight alone gives the adult dose, normal kidneys assumed", "Adult with normal kidneys assumed" in r and "1,050 mg" in r and "Neonates" not in r, r[:300])
+            r = await dose("vancomycin", "", 12); check("dose: under 40 kg is taken as a child and says so", "Under 40 kg" in r and "720 mg" in r and "Neonates" not in r, r[:300])
+            await pg.click('[data-ds-who="adult"]'); check("dose: the Adult and Child switch can be changed by hand", await pg.get_attribute('[data-ds-who="adult"]', "aria-pressed") == "true")
+            await pg.goto(U + "#/drugs"); await pg.goto(U + "#/drugs/d/aspirin"); await pg.wait_for_selector(".dose-btn"); await pg.click(".dose-btn")
+            check("dose: a fixed-dose drug shows its doses with nothing typed", "300 mg" in await pg.text_content(".ds-out"))
+            async def boxes(i):
+                await pg.goto(U + "#/drugs"); await pg.goto(U + "#/drugs/d/" + i); await pg.wait_for_selector(".dose-btn"); await pg.click(".dose-btn")
+                return sorted(await pg.eval_on_selector_all("#dose-sheet input", "e => e.map(x => x.dataset.ds)"))
+            check("dose: only the boxes a drug uses are shown", await boxes("noradrenaline") == ["age", "kg", "sA", "sV"] and "cm" in await boxes("temozolomide") and "cr" in await boxes("meropenem") and "cm" not in await boxes("meropenem"))
             r = await dose("temozolomide", 50, 70, cm=170); check("dose: temozolomide 75 mg/m2 at 170 cm, 70 kg is 136 mg", "136 mg" in r and "1.82 m²" in r, r[:300])
             r = await dose("meropenem", 60, 72, sex="m", cr=2); check("dose: creatinine picks the kidney line (CrCl 40)", "CrCl 40 mL/min" in r and await pg.locator(".ds-list.is-hit li").count() == 1 and "26 to 50" in await pg.inner_text(".ds-list.is-hit"), r[-300:])
             r = await dose("noradrenaline", 55, 70, sA=4, sV=50); check("dose: the strength entered gives a pump rate", "5.25–10.5 mL/h" in r, r[:400])
@@ -153,8 +163,8 @@ async def main():
               for (const m of D.drugs) { const pgd = await (await fetch('content/drug-pages/' + m.id + '.json')).json();
                 DoseSheet.forget(); DoseSheet.open(m, pgd, D.drugs.filter(x => x.id !== m.id).map(x => x.name.toLowerCase().split(' (')[0]), null);
                 const set = (k, v) => { const e = document.querySelector('#ds-' + k); if (e) { e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); } };
-                for (const [a, kg, cm] of [[45, 70, 170], [6, 20, 115], [0.5, 7, 66]]) { set('age', a); set('kg', kg); set('cm', cm); set('sex', 'f'); set('cr', a > 18 ? 1.5 : 0.4);
-                  const t = document.querySelector('.ds-out').textContent; if (t.length < 30 || /NaN|undefined|Infinity|null/.test(t) || (a === 45 && /has no dose/.test(t))) out.push(m.id + ' ' + a + ': ' + t.slice(0, 80)); } }
+                for (const [a, kg, cm] of [['', 70, ''], ['', 15, ''], [45, 70, 170], [6, 20, 115], [0.5, 7, 66]]) { set('age', a); set('kg', kg); set('cm', cm); set('sex', 'f'); set('cr', a > 18 ? 1.5 : 0.4);
+                  const t = document.querySelector('.ds-out').textContent; if (t.length < 30 || /NaN|undefined|Infinity|null/.test(t) || ((a === 45 || kg === 70) && /has no dose/.test(t))) out.push(m.id + ' ' + a + ': ' + t.slice(0, 80)); } }
               DoseSheet.forget(); return out; }""")
             check("dose: every one of the drugs opens and answers for an adult, a child and an infant", not bad, str(bad[:8]))
             # ---- kidney dosing, sources, uses ----

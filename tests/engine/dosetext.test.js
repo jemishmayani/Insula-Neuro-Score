@@ -38,6 +38,12 @@ test("age and weight bands", () => {
 test("patient arithmetic", () => {
   assert.equal(D.bsa(170, 70).toFixed(2), "1.82"); assert.equal(D.crcl(60, 72, "m", 2), 40); assert.equal(D.crcl(60, 72, "f", 2), 34); assert.equal(D.ideal(170, "m").toFixed(1), "65.9"); assert.equal(D.schwartz(100, 0.413), 100);
 });
+test("weight alone: unknown age", () => {
+  assert.ok(D.fits(D.bandOf("2 to 12 years"), { kg: 20, months: null, child: true })); assert.ok(!D.fits(D.bandOf("Neonates"), { kg: 20, months: null, child: true })); assert.ok(D.fits(D.bandOf("Neonates"), { kg: 3, months: null, child: true }));
+  assert.ok(D.fits(D.bandOf("65 years and over"), { kg: 70, months: null, child: false }));
+  assert.equal(D.bsaChild(20).toFixed(2), "0.79");
+  const r = D.work(D.parse("75 mg/m2 once daily", [])[0], { kg: 70, months: null }, false); assert.match(r.note, /Estimate/); assert.equal(val(r), "134 mg");
+});
 test("kidney lines match their band", () => {
   assert.equal(D.kidneyFit("CrCl 26 to 50 mL/min: full dose every 12 hours", 40), "match"); assert.equal(D.kidneyFit("CrCl under 10 mL/min: half dose", 40), "no"); assert.equal(D.kidneyFit("CrCl 50 mL/min or less: 50% of the usual dose", 50), "match");
 });

@@ -1571,3 +1571,6 @@ a, button, summary, label, .bottomnav, .appbar, .section-title, .group-h, .jumpb
 .ds-list { margin: 0 0 var(--space-2); padding-left: 1.1rem; font-size: var(--text-sm); display: grid; gap: var(--space-1); }
 .ds-list.is-hit { list-style: none; padding: var(--space-3); border-radius: var(--radius-md); background: var(--color-bg); font-size: var(--text-md); font-weight: var(--weight-semibold); }
 :root[data-contrast="high"] :is(.ds-in, .ds-line, .dose-btn) { border: 1px solid var(--color-border-strong); }
+.ds-who { margin-bottom: 0; }
+.ds-who > button { border: 0; background: none; font: inherit; font-size: var(--text-sm); font-weight: var(--weight-semibold); color: var(--color-text-muted); border-radius: inherit; min-height: 48px; }
+.ds-who > button[disabled] { opacity: 1; }
