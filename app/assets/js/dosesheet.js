@@ -7,7 +7,7 @@
   "use strict";
   var UI = global.UI, D = global.DoseText, esc = UI.esc;
   var cur = null, P = blank(), btn = null;
-  function blank() { return { who: "", age: "", ageU: "y", kg: "", cm: "", sex: "", cr: "", crU: "mg", sA: "", sU: "mg", sV: "" }; }
+  function blank() { return { who: "", age: "", ageU: "y", kg: "", cm: "", sex: "", cr: "", crU: "mg", sA: "", sS: "", sU: "mg", sV: "" }; }
   function n(v) { var s = String(v == null ? "" : v).trim().replace(",", "."); return /^\d+(\.\d+)?$/.test(s) ? parseFloat(s) : null; }
   function el() {
     var d = document.getElementById("dose-sheet"); if (d) return d;
@@ -34,13 +34,17 @@
     cur.byWeight = am.length > 0 || !!(m.calc && m.calc.length);
     cur.kidney = (pg.renal || []).some(function (l) { return D.kidneyBands(l).length; });
     var liquid = !!(m.calc && m.calc.length) || am.some(function (a) { return a.unit !== "mL" && !a.other; });
-    var names2 = [(m2 || ideal) && "height", (ideal || cur.kidney) && "sex", cur.kidney && "creatinine", liquid && "strength"].filter(Boolean), title = names2.join(", ");
-    var more = (m2 || ideal ? field("cm", "Height", "<span>cm</span>") : "") + (ideal || cur.kidney ? sex() : "") + (cur.kidney ? field("cr", "Creatinine", pick("crU", "Creatinine unit", [["mg", "mg/dL"], ["um", "µmol/L"]])) : "") +
-      (liquid ? '<div class="ds-f ds-wide"><label for="ds-sA">Strength in hand, for the volume</label><div class="ds-in"><input id="ds-sA" data-ds="sA" type="text" inputmode="decimal" autocomplete="off" value="' + esc(P.sA) + '">' + pick("sU", "Strength unit", [["mg", "mg"], ["micrograms", "micrograms"], ["g", "g"], ["units", "units"], ["IU", "IU"], ["mmol", "mmol"]]) +
-      '<span>in</span><input id="ds-sV" data-ds="sV" type="text" inputmode="decimal" autocomplete="off" aria-label="Volume in mL" value="' + esc(P.sV) + '"><span>mL</span></div></div>' : "");
+    // Marketed strengths to pick from; "Other" opens the boxes to type one. An empty list means the drug has no liquid form.
+    var S = cur.S = m.strengths || null; if (S && !S.length) liquid = false; if (S && S.length) liquid = true;
+    cur.salt = m.id === "hypertonic-saline";
+    var hand = '<div class="ds-hand"' + (S && P.sS !== "x" ? " hidden" : "") + '><label for="ds-sA">' + (S ? "Type the strength" : "Strength in hand, for the volume") + '</label><div class="ds-in"><input id="ds-sA" data-ds="sA" type="text" inputmode="decimal" autocomplete="off" value="' + esc(P.sA) + '">' + pick("sU", "Strength unit", [["mg", "mg"], ["micrograms", "micrograms"], ["g", "g"], ["units", "units"], ["IU", "IU"], ["mmol", "mmol"]]) +
+      '<span>in</span><input id="ds-sV" data-ds="sV" type="text" inputmode="decimal" autocomplete="off" aria-label="Volume in mL" value="' + esc(P.sV) + '"><span>mL</span></div></div>';
+    var strength = !liquid ? "" : S ? '<div class="ds-f ds-wide"><label for="ds-sS">Strength (optional)</label><div class="ds-in">' + pick("sS", "Strength", [["", cur.salt ? "All strengths" : "Choose, to get the volume"]].concat(S.map(function (x, k) { return [String(k), (x.f === "!" ? "Neat: " : x.f === "o" ? "Oral: " : "") + x.t]; }), cur.salt ? [] : [["x", "Other strength"]])) + "</div>" + (cur.salt ? "" : hand) + "</div>" : "";
+    var names2 = [(m2 || ideal) && "height", (ideal || cur.kidney) && "sex", cur.kidney && "creatinine", liquid && !S && "strength"].filter(Boolean), title = names2.join(", ");
+    var more = (m2 || ideal ? field("cm", "Height", "<span>cm</span>") : "") + (ideal || cur.kidney ? sex() : "") + (cur.kidney ? field("cr", "Creatinine", pick("crU", "Creatinine unit", [["mg", "mg/dL"], ["um", "µmol/L"]])) : "") + (liquid && !S ? '<div class="ds-f ds-wide">' + hand + "</div>" : "");
     var d = el();
     d.innerHTML = '<div class="alert-dialog-in"><div class="alert-dialog-h">' + UI.icon("calculate") + '<h2 id="dose-sheet-h">' + esc(m.name) + '</h2><button type="button" class="icon-btn" data-dose-close aria-label="Close">' + UI.icon("close") + "</button></div>" +
-      '<div class="alert-dialog-body"><div class="ds-grid">' + field("kg", cur.byWeight ? "Weight" : "Weight (optional)", "<span>kg</span>") + field("age", "Age (optional)", pick("ageU", "Age unit", [["y", "years"], ["m", "months"], ["d", "days"]])) + "</div>" +
+      '<div class="alert-dialog-body"><div class="ds-grid">' + field("kg", cur.byWeight ? "Weight" : "Weight (optional)", "<span>kg</span>") + field("age", "Age (optional)", pick("ageU", "Age unit", [["y", "years"], ["m", "months"], ["d", "days"]])) + strength + "</div>" +
       (more ? '<details class="ds-more"><summary><span>Optional: ' + title + '</span></summary><div class="ds-grid">' + more + "</div></details>" : "") +
       '<div class="ds-out" aria-live="polite"></div><p class="ds-foot">Arithmetic on the doses printed on this page. Not a prescription. Nothing you type is saved.</p></div></div>';
     render(); if (d.showModal) { try { d.showModal(); } catch (e) { d.setAttribute("open", ""); } } else d.setAttribute("open", "");
@@ -53,7 +57,7 @@
     if (btn && document.contains(btn)) btn.focus(); return true;
   }
   function forget() { close(); cur = null; P = blank(); var d = document.getElementById("dose-sheet"); if (d) d.innerHTML = ""; }
-  function read(ev) { var k = ev.target.getAttribute && ev.target.getAttribute("data-ds"); if (!k || P[k] === ev.target.value) return; P[k] = ev.target.value; render(); }  // leaving a box fires "change" again: redrawing then would swallow the tap
+  function read(ev) { var k = ev.target.getAttribute && ev.target.getAttribute("data-ds"); if (!k || P[k] === ev.target.value) return; P[k] = ev.target.value; if (k === "sS") { var hb = el().querySelector(".ds-hand"); if (hb) hb.hidden = P.sS !== "x"; } render(); }  // leaving a box fires "change" again: redrawing then would swallow the tap
 
   /* ---- results ---- */
   function msg(t, bad) { return '<p class="ds-msg' + (bad ? " is-error" : "") + '">' + t + "</p>"; }
@@ -67,7 +71,8 @@
     var cm = n(P.cm), cr = n(P.cr); o.sex = P.sex;
     if (P.cm.trim()) { if (cm == null || cm < 30 || cm > 230) o.bad = "Height must be between 30 and 230 cm."; else o.cm = cm; }
     if (P.cr.trim()) { var mg = cr == null ? null : P.crU === "mg" ? cr : cr / 88.4; if (mg == null || mg < 0.1 || mg > 25) o.bad = "Check the creatinine and its unit."; else o.cr = mg; }
-    var sA = n(P.sA), sV = n(P.sV); if (sA > 0 && sV > 0) o.strength = { unit: P.sU, per: sA / sV };
+    var sA = n(P.sA), sV = n(P.sV), pre = cur.S && P.sS !== "" && P.sS !== "x" ? cur.S[+P.sS] : null;
+    if (pre) o.strength = { unit: pre.u, per: pre.a / pre.v, flag: pre.f, name: pre.t }; else if ((!cur.S || P.sS === "x") && sA > 0 && sV > 0) o.strength = { unit: P.sU, per: sA / sV, flag: "", name: "" };
     // age decides; then the person's own choice; then the weight (under 40 kg is taken as a child, and the panel says so)
     o.child = o.months != null ? o.months < 216 : P.who ? P.who === "child" : kg != null && kg < 40; return o.bad ? { bad: o.bad } : (o.ok = true, o);
   }
@@ -81,14 +86,22 @@
       var b = p.child && !adultForChild ? D.both(band, a.band) : adultBand(D.both(band, a.band));
       if (!D.fits(b, p)) return ""; any = true;
       a.teen = band.a0 >= 144 || adultForChild;
-      var r = D.work(a, p, p.child, p.strength, prior); prior = r.ratio == null ? null : r.ratio;
+      var st = usable(p.strength, cur.route, a.per === "h" || a.per === "min"), r = D.work(a, p, p.child, st, prior); prior = r.ratio == null ? null : r.ratio;
       var t = (a.who ? a.who + ": " : "") + (a.about ? a.about + " " : "") + a.text;
       if (r.need) return '<div class="ds-amt"><em>' + esc(t) + "</em>" + msg("Add " + r.need + " to work this out.") + "</div>";
       if (r.stop) return '<div class="ds-amt"><em>' + esc(t) + "</em>" + msg(esc(r.stop.charAt(0).toUpperCase() + r.stop.slice(1)) + ".") + "</div>";
       shown++; var over = D.above(a, r, caps || [], p);
-      return '<div class="ds-amt">' + (am.length > 1 || a.who ? "<em>" + esc(t) + "</em>" : "") + rowsHTML(r.rows) + (r.capped ? '<div class="dose-cap">' + esc(r.capped) + "</div>" : "") + (over ? '<div class="dose-cap">Above the page maximum of ' + esc(over.text) + ": give no more than that</div>" : "") + (r.limit ? '<div class="dose-cap">Page maximum: ' + esc(r.limit) + "</div>" : "") + (r.note ? '<div class="ds-note">' + esc(r.note) + "</div>" : "") + "</div>";
+      return '<div class="ds-amt">' + (am.length > 1 || a.who ? "<em>" + esc(t) + "</em>" : "") + rowsHTML(st && st.flag === "!" ? r.rows.map(function (x) { return x.label === "Volume" ? { label: NEAT, value: x.value } : x; }) : r.rows) + (r.capped ? '<div class="dose-cap">' + esc(r.capped) + "</div>" : "") + (over ? '<div class="dose-cap">Above the page maximum of ' + esc(over.text) + ": give no more than that</div>" : "") + (r.limit ? '<div class="dose-cap">Page maximum: ' + esc(r.limit) + "</div>" : "") + (r.note ? '<div class="ds-note">' + esc(r.note) + "</div>" : "") + "</div>";
     }).join("");
     return any ? '<div class="ds-line' + (shown ? " has-dose" : "") + '"><p>' + esc(line) + "</p>" + h + "</div>" : "";
+  }
+  /** A strength fits a line only by its own route, and a vial that must be diluted never gives a pump rate. */
+  var NEAT = "Draw up, then dilute";
+  function usable(st, route, rate) {
+    if (!st || !st.name) return st || null;
+    var oral = /\boral|by mouth|enteral|tube/i.test(route || ""), inj = /\b(IV|IM|SC|IO)\b|inject|infus|intra|deep|infiltr|rectal/i.test(route || "");
+    if (st.flag === "o" ? !oral : oral && !inj) return null;
+    return rate && (st.flag === "!" || st.flag === "=") ? null : st;
   }
   function adultBand(b) { return { a0: b.a0 >= 216 ? b.a0 : 0, a1: b.a1 > 216 ? b.a1 : Infinity, k0: b.k0, k1: b.k1 }; }   // a children's age in an adult line never hides it
   var SAME = /same .*adults?\b|same IU\/kg|\badult (?:mg|micrograms|mL|mmol)\/kg|per kg as for adults|similar to adults/i, NOT_SAME = /within the adult|often higher/i;
@@ -101,6 +114,7 @@
         if (adultForChild) band = D.bandOf("");
         if (!D.fits(p.child && !adultForChild ? band : adultBand(band), p)) { hid += r.lines.length; return; }
         var caps = D.blockCaps(r.lines.filter(function (l) { return !D.parse(l, cur.names).length; }));
+        cur.route = r.route;
         r.lines.forEach(function (l) {
           var x = lineHTML(l, p, band, adultForChild, caps);
           if (x && p.child && !adultForChild && SAME.test(l) && !NOT_SAME.test(l) && !D.parse(l, cur.names).length) { var a = blocks(cur.pg.adult, p, true); x += a.perKg ? '<div class="ds-same"><p class="ds-note">Adult per-kg doses, which this page also uses for children:</p>' + a.perKg + "</div>" : ""; }
@@ -117,11 +131,31 @@
   function curated(p) {
     var rules = (cur.m.calc || []).filter(function (c) { return c.group === "both" || c.group === (p.child ? "paediatric" : "adult"); }).filter(function (c) { var b = D.bandOf(c.label.split("(")[0]); if (c.maxKg != null) b.k1 = Infinity; return D.fits(p.child ? b : adultBand(b), p); });
     return rules.map(function (c) {
-      var k = c, f = p.strength && ({ mg: { mg: 1, micrograms: 0.001, g: 1000 }, IU: { IU: 1, units: 1 } })[/^mg/.test(c.unit || "mg") ? "mg" : c.unit];
-      if (f && f[p.strength.unit] && c.kind !== "volume") { k = Object.assign({}, c, { conc: p.strength.per * f[p.strength.unit], concLabel: "the strength you entered" }); }
-      var r = global.DoseCalc.compute(k, p.kg);
-      return '<div class="ds-line has-dose"><p>' + esc(c.label) + '</p><div class="ds-amt">' + (r.ok ? rowsHTML(r.lines.map(function (l) { return { label: l.label, value: l.value.replace(/\d+(\.\d+)?/g, function (x) { return D.show(+x); }) + " " + l.unit }; })) + (r.capped ? '<div class="dose-cap">Maximum applied: ' + esc(c.max + " " + c.unit) + "</div>" : "") + (k.concLabel ? '<div class="ds-note">Volume uses ' + esc(k.concLabel) + (k === c ? ". Check your vial or bag." : "") + "</div>" : "") : msg(esc(r.error))) + "</div></div>";
+      var k = c, st = usable(p.strength, /oral/i.test(c.concLabel || c.label) ? "Oral" : "IV", c.kind === "rate" || c.kind === "hourly"), f = st && D.convert(1, st.unit, (c.unit || "mg").replace(" PE", ""));
+      if (f && c.kind !== "volume") k = Object.assign({}, c, { conc: st.per * f, concLabel: st.name || "the strength you entered", neat: st.flag === "!" });
+      var r = global.DoseCalc.compute(k, p.kg), off = p.strength && k === c && c.kind !== "volume";   // the chosen strength does not suit this line: show no volume rather than one from another strength
+      if (off && r.ok) r.lines = r.lines.filter(function (l) { return !/^(Volume|Pump rate)$/.test(l.label); });
+      return '<div class="ds-line has-dose"><p>' + esc(c.label) + '</p><div class="ds-amt">' + (r.ok ? rowsHTML(r.lines.map(function (l) { return { label: k.neat && l.label === "Volume" ? NEAT : l.label, value: l.value.replace(/\d+(\.\d+)?/g, function (x) { return D.show(+x); }) + " " + l.unit }; })) + (r.capped ? '<div class="dose-cap">Maximum applied: ' + esc(c.max + " " + c.unit) + "</div>" : "") + (k.concLabel && !off ? '<div class="ds-note">Volume uses ' + esc(k.concLabel) + (k === c ? ". Check your vial or bag." : "") + "</div>" : "") : msg(esc(r.error))) + "</div></div>";
     }).join("");
+  }
+  /** Hypertonic saline: the doses are volumes, so the strength picks the matching doses. No dose at that strength: the volume with the same salt as 3%. */
+  function saltHTML(p) {
+    var pc = Math.round(p.strength.per * 1000) / 10, name = pc + "%", at = new RegExp("(^|[^\\d.])" + String(pc).replace(".", "\\.") + "% "), h = "";
+    (p.child ? cur.pg.paeds : cur.pg.adult).forEach(function (b) {
+      var x = "";
+      b.routes.forEach(function (r) {
+        r.lines.forEach(function (l) {
+          var parts = /\d%: /.test(l) ? l.split("; ").filter(function (s) { return s.indexOf(name + ":") === 0; }) : at.test(r.route) ? [l] : /3% infusion/.test(r.route) && pc === 3 ? [l] : [];
+          parts.forEach(function (s) { x += lineHTML(s.replace(name + ": ", ""), p, D.bandOf(""), false, []); });
+        });
+      });
+      if (x) h += '<p class="ds-route"><b>' + esc(b["for"]) + "</b></p>" + x;
+    });
+    if (!h) {
+      var lo = p.child ? 2 : 3, hi = p.child ? 5 : 3, f = function (k) { return D.show(Math.round(k * p.kg * 3 / pc)); };
+      h = '<div class="ds-line has-dose"><p>No dose at this strength on this page. For raised ICP, this volume holds the same salt as 3% at ' + (lo === hi ? lo : lo + " to " + hi) + ' mL/kg:</p><div class="ds-amt">' + rowsHTML([{ label: "Volume of " + name, value: (lo === hi ? f(lo) : f(lo) + "–" + f(hi)) + " mL" }]) + '<div class="ds-note">Worked out from the salt content. Not a published dose.</div></div></div>';
+    }
+    return h + '<p class="ds-note">' + name + " holds " + (pc * 10 / 58.44).toFixed(2) + " mmol of sodium in each mL." + (pc > 3 ? " Central line only." : "") + "</p>";
   }
   function kidneyHTML(p) {
     var L = cur.pg.renal || []; if (!L.length) return "";
@@ -153,10 +187,12 @@
     if (p.months != null && p.kg != null && D.odd(p.months, p.kg)) h += msg("Check: this weight is unusual for this age.", true);
     if (p.cm && p.kg != null) h += '<p class="ds-facts">Body surface area ' + D.show(D.bsa(p.cm, p.kg)) + " m²</p>";
     if (p.child && pg.paeds_note && (c || b.n)) h += '<p class="ds-note">' + esc(pg.paeds_note) + "</p>";
-    if (c) h += c + (b.n ? '<details class="ds-ind ds-all"><summary>All doses on this page for this patient</summary>' + b.html + "</details>" : "");
+    if (cur.salt && p.strength) h += saltHTML(p);
+    else if (c) h += c + (b.n ? '<details class="ds-ind ds-all"><summary>All doses on this page for this patient</summary>' + b.html + "</details>" : "");
     else if (b.n) h += (b.dose ? "" : msg("The doses here are fixed, not worked out by weight.")) + b.html;
     else h += msg(p.child ? "This page has no dose for this child." + (pg.paeds_note ? " " + esc(pg.paeds_note) : "") : "This page has no dose for this age and weight.");
     if (p.child && p.months >= 144 && b.n) h += '<p class="ds-note">Some labels use adult doses from 12 years. Check the page.</p>';
+    if (p.strength && !cur.salt && !/>(?:Volume|Pump rate|Draw up, then dilute)</.test(h)) h = h.replace("</div>", '</div><p class="ds-msg">This strength does not fit the doses for this patient. Choose another, or check the route.</p>');
     var keep = {}; out.querySelectorAll("details").forEach(function (d) { keep[d.className + d.querySelector("summary").textContent] = d.open; });
     out.innerHTML = h + kidneyHTML(p);
     out.querySelectorAll("details").forEach(function (d) { var k = d.className + d.querySelector("summary").textContent; if (k in keep && !d.classList.contains("ds-kidney")) d.open = keep[k]; });

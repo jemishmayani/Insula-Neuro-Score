@@ -3,6 +3,16 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.38.0] - 2026-12-28
+
+### Added
+- **Pick the strength from a list in the dose calculator (166 drugs).** Marketed ampoules, vials, bags and syrups, and usual pump dilutions. The volume or pump rate follows. "Other strength" still lets you type one.
+  - Hypertonic saline lists 3%, 5%, 7.5%, 20% and 23.4%. Choosing one shows the doses for that strength. Where the page has none, it gives the volume holding the same salt as 3%, and says it is not a published dose.
+  - A vial that must be diluted shows "Draw up, then dilute" and never a pump rate. Oral liquids are used only for oral doses.
+- The strength box is gone from drugs that come only as tablets or capsules.
+
+The strength list is **pending pharmacist review**. Brands differ, so match it to the label in hand.
+
 ## [0.37.0] - 2026-12-27
 ### Added
 - **A dose calculator on every drug (332).** Tap "Dose calculator" at the top of a drug page. It opens as a panel, so the page is no longer than before.

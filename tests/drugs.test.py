@@ -117,10 +117,11 @@ async def main():
             check("protocol text links the new drugs", await pg.locator('a.xref[href="#/drugs/d/vorasidenib"]').count() == 1 and await pg.locator('a.xref[href="#/drugs/d/lomustine"]').count() == 1)
             await pg.goto(U + "#/drugs/d/nimodipine"); await pg.wait_for_selector(".drug-summary")
             # ---- dose calculator panel ----
-            async def dose(i, age, kg, unit="y", **more):
+            async def dose(i, age, kg, unit="y", **more):  # sA/sV: a typed strength
                 await pg.goto(U + "#/drugs"); await pg.goto(U + "#/drugs/d/" + i); await pg.wait_for_selector(".dose-btn"); await pg.click(".dose-btn")
                 await pg.select_option("#ds-ageU", unit); await pg.fill("#ds-age", str(age)); await pg.fill("#ds-kg", str(kg))
-                await pg.evaluate("document.querySelector('.ds-more').open = true")
+                await pg.evaluate("const m = document.querySelector('.ds-more'); if (m) m.open = true")
+                if "sA" in more and await pg.locator("#ds-sS").count(): await pg.select_option("#ds-sS", "x")
                 for k, v in more.items(): await (pg.select_option if k in ("sex", "crU", "sU") else pg.fill)("#ds-" + k, str(v))
                 return " ".join((await pg.locator(".ds-out").text_content()).split())
             r = await dose("levetiracetam", 45, 50); check("dose: levetiracetam 50 kg gives 3,000 mg, 30 mL", "3,000 mg" in r and "30 mL" in r, r[:200])
@@ -147,6 +148,20 @@ async def main():
             await pg.click('[data-ds-who="adult"]'); check("dose: the Adult and Child switch can be changed by hand", await pg.get_attribute('[data-ds-who="adult"]', "aria-pressed") == "true")
             await pg.goto(U + "#/drugs"); await pg.goto(U + "#/drugs/d/aspirin"); await pg.wait_for_selector(".dose-btn"); await pg.click(".dose-btn")
             check("dose: a fixed-dose drug shows its doses with nothing typed", "300 mg" in await pg.text_content(".ds-out"))
+            # strengths to pick from
+            async def withs(i, kg, label):
+                await pg.goto(U + "#/drugs"); await pg.goto(U + "#/drugs/d/" + i); await pg.wait_for_selector(".dose-btn"); await pg.click(".dose-btn"); await pg.fill("#ds-kg", str(kg))
+                v = await pg.evaluate("l => [...document.querySelectorAll('#ds-sS option')].find(o => o.textContent.includes(l)).value", label)
+                await pg.select_option("#ds-sS", v); return " ".join((await pg.text_content(".ds-out")).split())
+            r = await withs("hypertonic-saline", 42, "3%"); check("strength: 3% saline 42 kg is 126 mL", "126 mL" in r and "0.51 mmol" in r, r[:300])
+            r = await withs("hypertonic-saline", 42, "5%"); check("strength: 5% saline holds the same salt in 76 mL and says so", "76 mL" in r and "Not a published dose" in r and "126 mL" not in r, r[:300])
+            r = await withs("hypertonic-saline", 42, "23.4%"); check("strength: 23.4% shows only its own dose", "30 mL over 10 to 20" in r and "250 mL" not in r and "Central line only" in r, r[:300])
+            r = await withs("noradrenaline", 70, "4 mg base in 50 mL"); check("strength: a usual dilution gives the pump rate", "5.25–10.5 mL/h" in r, r[:300])
+            r = await withs("argatroban", 70, "250 mg/2.5 mL"); check("strength: a vial to be diluted gives no pump rate", "mL/h" not in r.split("Kidney")[0] and "8.4 mg/h" in r, r[:400])
+            r = await withs("fosphenytoin", 70, "50 mg PE"); check("strength: fosphenytoin PE strength is used", "Draw up, then dilute" in r and "28 mL" in r, r[:300])
+            r = await withs("midazolam", 70, "Ampoule 5 mg/mL"); check("strength: a bolus ampoule gives no pump rate", "2.8 mL" in r and "mL/h" not in r.split("Kidney")[0], r[:500])
+            r = await withs("potassium-chloride", 70, "Ampoule 15%"); check("strength: neat potassium says draw up, then dilute", "Draw up, then dilute" in r and "mL/h" not in r, r[:400])
+            r = await withs("paracetamol", 12, "Suspension 120 mg/5 mL"); check("strength: an oral liquid is used only for oral doses", r.count("Volume7.5 mL") == 1 and "18 mL" not in r, r[:500])
             async def boxes(i):
                 await pg.goto(U + "#/drugs"); await pg.goto(U + "#/drugs/d/" + i); await pg.wait_for_selector(".dose-btn"); await pg.click(".dose-btn")
                 return sorted(await pg.eval_on_selector_all("#dose-sheet input", "e => e.map(x => x.dataset.ds)"))

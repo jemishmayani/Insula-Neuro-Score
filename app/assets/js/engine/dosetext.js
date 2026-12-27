@@ -235,6 +235,6 @@
     var y = months / 12, e = months < 1 ? 3.3 : months < 12 ? (months + 9) / 2 : y < 6 ? 2 * (y + 4) : 3 * y + 7;
     return kg < e * 0.5 || kg > e * 2.2;
   }
-  var api = { parse: parse, work: work, bandOf: bandOf, both: both, fits: fits, freq: freq, bsa: bsa, bsaChild: bsaChild, ideal: ideal, crcl: crcl, schwartz: schwartz, kidneyBands: kidneyBands, kidneyFit: kidneyFit, odd: odd, show: show, lead: lead, blockCaps: blockCaps, above: above };
+  var api = { convert: convert, parse: parse, work: work, bandOf: bandOf, both: both, fits: fits, freq: freq, bsa: bsa, bsaChild: bsaChild, ideal: ideal, crcl: crcl, schwartz: schwartz, kidneyBands: kidneyBands, kidneyFit: kidneyFit, odd: odd, show: show, lead: lead, blockCaps: blockCaps, above: above };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.DoseText = api;
 })(typeof window !== "undefined" ? window : this);

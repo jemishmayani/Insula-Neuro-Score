@@ -1574,3 +1574,6 @@ a, button, summary, label, .bottomnav, .appbar, .section-title, .group-h, .jumpb
 .ds-who { margin-bottom: 0; }
 .ds-who > button { border: 0; background: none; font: inherit; font-size: var(--text-sm); font-weight: var(--weight-semibold); color: var(--color-text-muted); border-radius: inherit; min-height: 48px; }
 .ds-who > button[disabled] { opacity: 1; }
+.ds-in select#ds-sS { flex: 1; width: 100%; max-width: none; min-width: 0; color: var(--color-text); font-size: var(--text-md); text-overflow: ellipsis; }
+.ds-hand:not([hidden]) { display: grid; gap: var(--space-1); }
+.ds-f > .ds-hand:not([hidden]) { margin-top: var(--space-2); }

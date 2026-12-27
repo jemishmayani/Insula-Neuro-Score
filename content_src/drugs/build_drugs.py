@@ -7,6 +7,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..
 sys.path.insert(0, HERE)
 import topics as T, monographs as MO, neuro as N, indications as IN, alerts as AL, families as FA, schema
 import calc_extra as CX
+import strengths as ST
 import protocols2 as PR2   # v0.28 protocol pages: adds to T.TOPICS on import; LINKS ties them to drugs
 import importlib
 # Protocol modules after topics.py: each adds to T.TOPICS on import and has SOURCES and LINKS (protocol id -> drug ids).
@@ -84,6 +85,11 @@ def assemble():
         if i not in by: raise SystemExit(f"calc_extra: unknown drug {i}")
         if by[i].get("calc"): raise SystemExit(f"calc_extra: {i} already has a calculator")
         by[i]["calc"] = rules
+    for i, rows in ST.parse().items():   # marketed strengths for the calculator's strength list (v0.38)
+        bad = ([] if i in by else [f"strengths: unknown drug {i}"]) + ST.check(rows, i)
+        if bad: raise SystemExit("; ".join(bad))
+        by[i]["strengths"] = rows
+    for i in ST.NO_LIQUID: by[i]["strengths"] = []
     for tid, ids in [x for PM in PROTOCOL_MODS for x in PM.LINKS.items()]:   # link the protocol pages from their drugs
         bad = [i for i in ids if i not in by]
         if bad: raise SystemExit(f"protocols: {tid} links unknown drugs {bad}")
