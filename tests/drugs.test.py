@@ -9,7 +9,7 @@ os.makedirs(SHOTS, exist_ok=True); PORT = 8793; U = f"http://localhost:{PORT}/in
 def check(n, c, info=""): results.append((n, bool(c))); print(("PASS " if c else "FAIL ") + n + (f"  [{info}]" if info and not c else ""))
 DATA = json.load(open(os.path.join(ROOT, "content", "drugs.json"), encoding="utf-8"))
 PAGES = os.path.join(ROOT, "content", "drug-pages")
-ORDER = ["uses", "adult", "paeds", "calc", "organ", "preg", "moa", "ae", "inter", "warn", "admin", "monitor", "related", "verify", "sources"]
+ORDER = ["uses", "adult", "paeds", "organ", "preg", "moa", "ae", "inter", "warn", "admin", "monitor", "related", "verify", "sources"]
 MUST = ["adult", "organ", "preg", "moa", "ae", "inter", "warn", "admin", "monitor", "uses", "sources"]
 OPEN = lambda k: f"#acc-{k} > summary"
 
@@ -66,7 +66,7 @@ async def main():
                 await pg.goto(U + "#/drugs/d/" + d["id"]); await pg.wait_for_selector(".drug-summary")
                 secs = [x.replace("acc-", "") for x in await pg.locator(".drug-page details.acc").evaluate_all("es => es.map(e => e.id)")]
                 ok = all(k in secs for k in MUST) and secs == [k for k in ORDER if k in secs]
-                ok &= ("calc" in secs) == bool(d.get("calc"))
+                ok &= await pg.locator(".phead .dose-btn").count() == 1
                 ok &= (await pg.locator(".mono-hero .status-pill").count()) == 1 and (await pg.locator(".mono-hero [data-ptab]").count()) == 0
                 ok &= await pg.locator(".drug-page details.acc[open]").evaluate_all("es => es.map(e => e.id)") == ["acc-uses", "acc-adult"]
                 ok &= (await pg.locator(".mono-hero .alert-chip").count()) == (1 if d["alerts"] else 0)
@@ -116,36 +116,47 @@ async def main():
             await pg.goto(U + "#/drugs/t/neuro-oncology"); await pg.wait_for_selector(".drug-topic")
             check("protocol text links the new drugs", await pg.locator('a.xref[href="#/drugs/d/vorasidenib"]').count() == 1 and await pg.locator('a.xref[href="#/drugs/d/lomustine"]').count() == 1)
             await pg.goto(U + "#/drugs/d/nimodipine"); await pg.wait_for_selector(".drug-summary")
-            check("nimodipine shows that no weight-based dose applies", await pg.locator("#dose-kg").count() == 0)
-            # ---- weight helper ----
-            await pg.goto(U + "#/drugs/d/levetiracetam"); await pg.wait_for_selector("#dose-kg", state="attached"); await pg.click(OPEN("calc"))
-            await pg.fill("#dose-kg", "50"); await pg.wait_for_timeout(100)
-            first = await pg.locator('.dose-rule[data-rule="0"] .dose-res').inner_text()
-            check("helper: levetiracetam 50 kg → 3000 mg, 30 mL", "3000 mg" in first and "30 mL" in first, first)
-            await pg.fill("#dose-kg", "90"); await pg.wait_for_timeout(100)
-            capd = await pg.locator('.dose-rule[data-rule="0"] .dose-res').inner_text()
-            check("helper: cap applied and shown (4500 mg)", "4500 mg" in capd and "Maximum applied" in capd, capd)
-            await pg.fill("#dose-kg", "abc"); await pg.wait_for_timeout(100)
-            check("helper: invalid weight shows an error, not a number", "Enter weight" in await pg.locator('.dose-rule[data-rule="0"] .dose-res').inner_text())
-            await pg.fill("#dose-kg", "73.5"); await pg.wait_for_timeout(100)
+            # ---- dose calculator panel ----
+            async def dose(i, age, kg, unit="y", **more):
+                await pg.goto(U + "#/drugs"); await pg.goto(U + "#/drugs/d/" + i); await pg.wait_for_selector(".dose-btn"); await pg.click(".dose-btn")
+                await pg.select_option("#ds-ageU", unit); await pg.fill("#ds-age", str(age)); await pg.fill("#ds-kg", str(kg))
+                await pg.evaluate("document.querySelector('.ds-more').open = true")
+                for k, v in more.items(): await (pg.select_option if k in ("sex", "crU", "sU") else pg.fill)("#ds-" + k, str(v))
+                return " ".join((await pg.locator(".ds-out").text_content()).split())
+            r = await dose("levetiracetam", 45, 50); check("dose: levetiracetam 50 kg gives 3,000 mg, 30 mL", "3,000 mg" in r and "30 mL" in r, r[:200])
+            r = await dose("levetiracetam", 45, 90); check("dose: maximum applied and shown (4,500 mg)", "4,500 mg" in r and "Maximum applied" in r, r[:200])
+            r = await dose("levetiracetam", "abc", 70); check("dose: letters give an error, not a number", r == "Use numbers only.", r)
+            r = await dose("levetiracetam", 45, 73.5)
             stored = await pg.evaluate("JSON.stringify(Object.assign({}, localStorage)) + JSON.stringify(Object.assign({}, sessionStorage))")
-            check("helper: weight is not written to localStorage or sessionStorage", "73.5" not in stored)
-            await pg.goto(U + "#/drugs"); await pg.goto(U + "#/drugs/d/levetiracetam"); await pg.wait_for_selector("#dose-kg", state="attached"); await pg.click(OPEN("calc"))
-            check("helper: weight is cleared after leaving the page", await pg.input_value("#dose-kg") == "")
-            await pg.reload(); await pg.wait_for_selector("#dose-kg", state="attached"); await pg.click(OPEN("calc"))
-            check("helper: weight is gone after reload", await pg.input_value("#dose-kg") == "")
-            await pg.goto(U + "#/drugs/d/propofol"); await pg.wait_for_selector("#dose-kg", state="attached"); await pg.click(OPEN("calc")); await pg.fill("#dose-kg", "70"); await pg.wait_for_timeout(100)
-            rate = await pg.locator('.dose-rule[data-rule="1"] .dose-res').inner_text()
-            check("helper: propofol 30–200 mcg/kg/min at 70 kg → 12.6–84 mL/h", "12.6–84 mL/h" in rate, rate)
-            await pg.goto(U + "#/drugs/d/alteplase"); await pg.wait_for_selector("#dose-kg", state="attached"); await pg.click(OPEN("calc")); await pg.fill("#dose-kg", "80"); await pg.wait_for_timeout(100)
-            ap = await pg.locator('.dose-rule[data-rule="0"] .dose-res').inner_text()
-            check("helper: alteplase 80 kg → 72 mg, bolus 7.2 mg, infusion 64.8 mg", all(x in ap for x in ["72 mg", "7.2 mg", "64.8 mg"]), ap)
-            await pg.goto(U + "#/drugs/d/rocuronium"); await pg.wait_for_selector("#dose-kg", state="attached"); await pg.click(OPEN("calc")); await pg.fill("#dose-kg", "70"); await pg.wait_for_timeout(100)
-            rc = await pg.locator('.dose-rule[data-rule="0"] .dose-res').inner_text()
-            check("helper: rocuronium 70 kg → 42–84 mg, 4.2–8.4 mL at 10 mg/mL", all(x in rc for x in ["42–84 mg", "4.2–8.4 mL"]), rc)
-            await pg.goto(U + "#/drugs/d/suxamethonium"); await pg.wait_for_selector("#dose-kg", state="attached"); await pg.click(OPEN("calc")); await pg.fill("#dose-kg", "60"); await pg.wait_for_timeout(100)
-            sx = await pg.locator('.dose-rule[data-rule="1"] .dose-res').inner_text()
-            check("helper: a children's rule at 60 kg points to the adult dose instead of giving 120 mg", "From 50 kg use the adult dose" in sx and "120" not in sx, sx)
+            check("dose: nothing typed is written to storage", "73.5" not in stored)
+            await pg.click("[data-dose-close]"); await pg.click(".dose-btn"); check("dose: closing and reopening on the same page keeps the entries", await pg.input_value("#ds-kg") == "73.5")
+            check("dose: Android Back closes the panel first", await pg.evaluate("window.handleBack()") is True and await pg.locator("#dose-sheet[open]").count() == 0 and "levetiracetam" in await pg.evaluate("location.hash"))
+            await pg.goto(U + "#/drugs"); await pg.goto(U + "#/drugs/d/levetiracetam"); await pg.wait_for_selector(".dose-btn"); await pg.click(".dose-btn")
+            check("dose: entries are cleared after leaving the page", await pg.input_value("#ds-kg") == "" and await pg.input_value("#ds-age") == "")
+            r = await dose("propofol", 50, 70); check("dose: propofol 30 to 200 micrograms/kg/min at 70 kg is 12.6 to 84 mL/h", "12.6–84 mL/h" in r, r[:300])
+            r = await dose("alteplase", 70, 80); check("dose: alteplase 80 kg is 72 mg, bolus 7.2, infusion 64.8", all(x in r for x in ["72 mg", "7.2 mg", "64.8 mg"]), r[:300])
+            r = await dose("suxamethonium", 14, 60); check("dose: a children's rule at 60 kg points to the adult dose", "From 50 kg use the adult dose" in r and "120 mg" not in r, r[:300])
+            r = await dose("paracetamol", 6, 20); check("dose: paracetamol, 6 years, 20 kg: 300 mg a dose, 1,500 mg a day at most", "300 mg" in r and "1,500 mg" in r and "Neonates" not in r, r[:400])
+            r = await dose("paracetamol", 40, 80); check("dose: an adult is never shown more than the page's 4 g a day", "6,000" not in r and "4,800" not in r, r[:600])
+            r = await dose("baclofen", 9, 45); check("dose: a maximum printed on another line is caught", "Above the page maximum of 60 mg a day" in r, r[:400])
+            r = await dose("aspirin", 60, 65); check("dose: a fixed-dose drug says so and shows its doses", "fixed, not worked out by weight" in r and "300 mg" in r, r[:200])
+            r = await dose("temozolomide", 50, 70); check("dose: a per-m2 drug asks for height", "Add height" in r, r[:200])
+            r = await dose("temozolomide", 50, 70, cm=170); check("dose: temozolomide 75 mg/m2 at 170 cm, 70 kg is 136 mg", "136 mg" in r and "1.82 m²" in r, r[:300])
+            r = await dose("meropenem", 60, 72, sex="m", cr=2); check("dose: creatinine picks the kidney line (CrCl 40)", "CrCl 40 mL/min" in r and await pg.locator(".ds-list.is-hit li").count() == 1 and "26 to 50" in await pg.inner_text(".ds-list.is-hit"), r[-300:])
+            r = await dose("noradrenaline", 55, 70, sA=4, sV=50); check("dose: the strength entered gives a pump rate", "5.25–10.5 mL/h" in r, r[:400])
+            r = await dose("amikacin", 10, 9); check("dose: a slip in weight or age is questioned", "unusual" in r, r[:120])
+            for size in ((320, 568), (844, 390)):
+                await pg.set_viewport_size({"width": size[0], "height": size[1]})
+                check(f"dose: the panel fits a {size[0]} px screen", await pg.evaluate("(() => { const d = document.querySelector('#dose-sheet'), b = d.querySelector('.alert-dialog-body'); return d.getBoundingClientRect().right <= innerWidth + 1 && b.scrollWidth <= b.clientWidth + 1 && b.clientHeight > 100; })()"))
+            await pg.set_viewport_size({"width": 390, "height": 844})
+            bad = await pg.evaluate("""async () => { const D = await (await fetch('content/drugs.json')).json(), out = [];
+              for (const m of D.drugs) { const pgd = await (await fetch('content/drug-pages/' + m.id + '.json')).json();
+                DoseSheet.forget(); DoseSheet.open(m, pgd, D.drugs.filter(x => x.id !== m.id).map(x => x.name.toLowerCase().split(' (')[0]), null);
+                const set = (k, v) => { const e = document.querySelector('#ds-' + k); if (e) { e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); } };
+                for (const [a, kg, cm] of [[45, 70, 170], [6, 20, 115], [0.5, 7, 66]]) { set('age', a); set('kg', kg); set('cm', cm); set('sex', 'f'); set('cr', a > 18 ? 1.5 : 0.4);
+                  const t = document.querySelector('.ds-out').textContent; if (t.length < 30 || /NaN|undefined|Infinity|null/.test(t) || (a === 45 && /has no dose/.test(t))) out.push(m.id + ' ' + a + ': ' + t.slice(0, 80)); } }
+              DoseSheet.forget(); return out; }""")
+            check("dose: every one of the drugs opens and answers for an adult, a child and an infant", not bad, str(bad[:8]))
             # ---- kidney dosing, sources, uses ----
             await pg.goto(U + "#/drugs/d/levetiracetam"); await pg.wait_for_selector(".drug-summary")
             await pg.click(OPEN("organ")); await pg.wait_for_timeout(50)

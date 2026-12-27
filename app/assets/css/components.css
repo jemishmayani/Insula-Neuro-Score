@@ -1526,3 +1526,48 @@ a, button, summary, label, .bottomnav, .appbar, .section-title, .group-h, .jumpb
 .jumpbar.is-az a, .jumpbar.is-az button { min-width: 48px; }
 .score-card.is-line .open { padding-top: 12px; padding-bottom: 12px; }
 .score-card.is-line .title { line-height: 1.3; }
+
+/* Dose calculator: a button on the page's status line, and a panel that rises from the bottom */
+.phead-m { align-items: center; }
+.dose-btn { display: inline-flex; align-items: center; gap: var(--space-2); margin: -10px 0 -4px auto; min-height: 48px; padding: 0 var(--space-4); border: 0; border-radius: var(--radius-pill); background: var(--color-surface-sunken); color: var(--color-text); font: inherit; font-size: var(--text-sm); font-weight: var(--weight-semibold); cursor: pointer; }
+.dose-btn svg { width: 18px; height: 18px; color: var(--color-text-muted); }
+.dose-btn:active { background: var(--color-bg); }
+.dose-sheet { --tone: var(--color-text-muted); max-height: 88vh; height: 88vh; overflow: hidden; }
+@media (min-width: 640px) { .dose-sheet { height: auto; max-height: 86vh; } }
+.dose-sheet .alert-dialog-in { max-height: inherit; height: 100%; box-sizing: border-box; grid-template-rows: auto auto 1fr; }
+.dose-sheet .alert-dialog-body { align-content: start; min-height: 0; overscroll-behavior: contain; }
+.ds-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-3); }
+.ds-f { display: grid; gap: var(--space-1); min-width: 0; }
+.ds-wide { grid-column: 1 / -1; }
+.ds-f label { font-size: var(--text-sm); color: var(--color-text-muted); }
+.ds-in { display: flex; align-items: center; gap: var(--space-2); min-height: 50px; padding: 0 var(--space-3); border-radius: var(--radius-md); background: var(--color-bg); min-width: 0; }
+.ds-in:focus-within { outline: 2px solid var(--color-primary); outline-offset: -2px; }
+.ds-in input { flex: 1 1 3rem; width: 3rem; min-width: 0; min-height: 48px; border: 0; background: none; color: var(--color-text); font: inherit; font-size: var(--text-lg); font-variant-numeric: tabular-nums; outline: 0; }
+.ds-in select { min-height: 48px; border: 0; background: none; color: var(--color-text-muted); font: inherit; font-size: var(--text-sm); max-width: 7.5rem; }
+.ds-in select#ds-sex { flex: 1; max-width: none; color: var(--color-text); font-size: var(--text-md); }
+.ds-in option { background: var(--color-surface); color: var(--color-text); }
+.ds-in span { color: var(--color-text-muted); font-size: var(--text-sm); }
+.ds-more > summary, .ds-ind > summary { display: flex; align-items: center; min-height: 48px; padding: var(--space-2) 0; box-sizing: border-box; line-height: 1.3; cursor: pointer; list-style: none; font-weight: var(--weight-semibold); }
+.ds-more > summary { font-size: var(--text-sm); font-weight: var(--weight-regular, 400); color: var(--color-text-muted); }
+.ds-more > summary b { font-weight: var(--weight-semibold); color: var(--color-text); }
+.ds-more > summary::-webkit-details-marker, .ds-ind > summary::-webkit-details-marker { display: none; }
+.ds-more > summary::after, .ds-ind > summary::after { content: ""; flex: none; width: 8px; height: 8px; margin: 0 4px 0 auto; border: solid var(--color-text-muted); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+.ds-more[open] > summary::after, .ds-ind[open] > summary::after { transform: rotate(-135deg); }
+.ds-out { display: grid; gap: var(--space-2); }
+.ds-ind { border-top: 1px solid var(--color-rule); }
+.ds-ind[open] { padding-bottom: var(--space-3); }
+.ds-route { margin: var(--space-2) 0 var(--space-1); font-size: var(--text-sm); color: var(--color-text-muted); }
+.ds-line { padding: var(--space-3); border-radius: var(--radius-md); background: var(--color-bg); margin-bottom: var(--space-2); }
+.ds-line > p { margin: 0; font-size: var(--text-sm); color: var(--color-text-muted); line-height: 1.45; }
+.ds-line:not(.has-dose) > p { color: var(--color-text); }
+.ds-amt { margin-top: var(--space-2); }
+.ds-amt em { display: block; font-style: normal; font-size: var(--text-sm); color: var(--color-text); }
+.ds-row { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-3); padding: 2px 0; }
+.ds-row span { color: var(--color-text-muted); font-size: var(--text-sm); }
+.ds-row b { font-size: var(--text-lg); font-variant-numeric: tabular-nums; text-align: right; }
+.ds-msg, .ds-note, .ds-foot, .ds-facts { margin: 0; font-size: var(--text-sm); color: var(--color-text-muted); }
+.ds-msg.is-error { color: var(--color-error); }
+.ds-kid { margin: 0 0 var(--space-2); font-weight: var(--weight-semibold); }
+.ds-list { margin: 0 0 var(--space-2); padding-left: 1.1rem; font-size: var(--text-sm); display: grid; gap: var(--space-1); }
+.ds-list.is-hit { list-style: none; padding: var(--space-3); border-radius: var(--radius-md); background: var(--color-bg); font-size: var(--text-md); font-weight: var(--weight-semibold); }
+:root[data-contrast="high"] :is(.ds-in, .ds-line, .dose-btn) { border: 1px solid var(--color-border-strong); }

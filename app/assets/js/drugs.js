@@ -4,7 +4,7 @@
      1. Clinical protocols & calculators  (#/drugs/protocols, #/drugs/t/<id>, #/drugs/c/<tool>)
         guideline-based dosing protocols with their sources, and three unit-arithmetic calculators
      2. Drug monographs                   (#/drugs/monographs, #/drugs/d/<id>)
-        one page per drug: indications (all specialties), dosing, weight-based calculator, pharmacology,
+        one page per drug: indications (all specialties), dosing, a dose calculator panel, pharmacology,
         administration, safety, interactions, monitoring, related pages, references
    Drug names in protocol and monograph text link to the monograph; monographs link back to protocols.
    Safety alerts appear as small indicators that open the full text on tap.
@@ -311,30 +311,12 @@
   document.addEventListener("input", function (ev) { if (ev.target.hasAttribute && ev.target.hasAttribute("data-drug-tool")) runTool(document); });
   document.addEventListener("change", function (ev) { if (ev.target.hasAttribute && ev.target.hasAttribute("data-drug-tool")) runTool(document); });
 
-  var CALC_GROUP = { adult: "Adult", paediatric: "Paediatric", both: "Adult and paediatric" };
-  function helperBody(m) {
-    return (
-      '<div class="cs-field dose-kg"><label for="dose-kg">Weight (kg)</label><input id="dose-kg" type="text" inputmode="decimal" autocomplete="off" spellcheck="false" data-dose-kg="' + esc(m.id) + '" placeholder="e.g. 70"></div>' +
-      '<p class="drug-cross">Reference arithmetic from the doses on this page, with the maximum applied. The weight is not saved anywhere and is cleared when you leave this page.</p>' +
-      '<div class="dose-out" aria-live="polite">' + m.calc.map(function (c, i) {
-        return '<div class="dose-rule" data-rule="' + i + '"><div class="dose-rule-h"><span>' + esc(c.label) + '</span><span class="tag">' + esc(CALC_GROUP[c.group]) + "</span></div>" +
-          '<div class="dose-res">Enter a weight</div>' + (c.concLabel ? '<div class="dose-conc">Concentration used: ' + esc(c.concLabel) + ". Check your vial or bag.</div>" : "") + "</div>";
-      }).join("") + "</div>");
-  }
-  function renderHelper(input) {
-    var m = DATA && DATA.drugById[input.getAttribute("data-dose-kg")]; if (!m || !global.DoseCalc) return;
-    var box = input.closest(".mono-sec"); if (!box) return;
-    m.calc.forEach(function (c, i) {
-      var el = box.querySelector('[data-rule="' + i + '"] .dose-res'); if (!el) return;
-      if (!input.value.trim()) { el.textContent = "Enter a weight"; el.className = "dose-res"; return; }
-      var r = global.DoseCalc.compute(c, input.value);
-      if (!r.ok) { el.textContent = r.error; el.className = r.overKg ? "dose-res" : "dose-res is-error"; return; }   // a children's rule above its weight limit points to the adult dose
-      el.className = "dose-res";
-      el.innerHTML = r.lines.map(function (l) { return "<div><span>" + esc(l.label) + "</span><b>" + esc(l.value) + " " + esc(l.unit) + "</b></div>"; }).join("") +
-        (r.capped ? '<div class="dose-cap">Maximum applied (' + esc(String(c.max)) + " " + esc(c.unit) + ")</div>" : "");
-    });
-  }
-  document.addEventListener("input", function (ev) { if (ev.target.hasAttribute && ev.target.hasAttribute("data-dose-kg")) renderHelper(ev.target); });
+  /* The dose calculator is a panel (dosesheet.js) opened from the page header, so it takes no room on the page. */
+  document.addEventListener("click", function (ev) {
+    var b = ev.target.closest && ev.target.closest("[data-dose-open]"); if (!b || !DATA) return;
+    var m = DATA.drugById[b.getAttribute("data-dose-open")], pg = m && PAGES[m.id]; if (!pg) return;
+    global.DoseSheet.open(m, pg, DATA.drugs.filter(function (x) { return x.id !== m.id; }).map(function (x) { return x.name.toLowerCase().split(" (")[0]; }), b);
+  });
   /* ---------------- monograph pages ---------------- */
   function list(items, self) { return '<ul class="drug-points">' + items.map(function (x) { return "<li>" + lk(x, self) + "</li>"; }).join("") + "</ul>"; }
   function pairs(rows, cls, self) {
@@ -386,7 +368,7 @@
     var pg = PAGES[m.id], fam = DATA.familyById[m.family], self = m.id;
     var status = m.status === "verified" ? '<span class="status-pill is-ok">Verified</span>' : '<span class="status-pill"><span class="rv-dot" aria-hidden="true"></span>Pending review</span>';
     var head = UI.PageHead({ cls: "mono-hero", kicker: "Drug" + (fam ? " · " + fam.title : ""), title: m.name, sub: m["class"] + (m.synonyms && m.synonyms.length ? " · also " + m.synonyms.slice(0, 3).join(", ") : ""),
-      meta: status, extra: alertChips(m) });
+      meta: status + (pg ? '<button type="button" class="dose-btn" data-dose-open="' + esc(m.id) + '">' + UI.icon("calculate") + "Dose calculator</button>" : ""), extra: alertChips(m) });
     if (!pg) return '<div class="drug-topic mono">' + head + UI.LoadingState({ message: "Loading…", rows: 4 }) + "</div>";
     var refs = pg.refs.concat(m.refs || []).filter(function (x, i, a) { return a.indexOf(x) === i && DATA.sources[x]; });
     var proto = topicChips(m);
@@ -394,7 +376,6 @@
       acc("uses", "Indications", indications(m), true),
       acc("adult", "Adult dosage", (proto ? '<p class="acc-see">Used in: ' + m.topics.map(function (id) { var t = DATA.byId[id]; return t ? '<a class="xref" href="#/drugs/t/' + esc(id) + '" data-nav>' + esc(topicShort(t)) + "</a>" : ""; }).join(", ") + "</p>" : "") + doseTree(pg.adult, self), true),
       acc("paeds", "Children's dosage", (pg.paeds_note ? '<p class="acc-note">' + esc(pg.paeds_note) + "</p>" : "") + doseTree(pg.paeds || [], self)),
-      m.calc && m.calc.length ? acc("calc", "Weight-based dose", '<div class="mono-sec">' + helperBody(m) + "</div>") : "",
       acc("organ", "Kidney and liver", labelled("Kidney impairment", bullets(pg.renal, self)) + labelled("Liver impairment", bullets(pg.hepatic, self))),
       acc("preg", "Pregnancy and breastfeeding", labelled("Pregnancy", bullets(pg.pregnancy, self)) + labelled("Breastfeeding", bullets(pg.lactation, self))),
       acc("moa", "How it works", '<p class="acc-p">' + lk(pg.moa, self) + "</p>" + (m.pk && m.pk.length ? labelled("Pharmacokinetics", pairs(m.pk, "", self)) : "")),

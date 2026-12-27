@@ -221,12 +221,14 @@
   /** Called by the native back button. Returns true if handled in-app (false = let Android close). */
   window.handleBack = function () {
     if (UI.closeAlert && UI.closeAlert()) return true;
+    if (window.DoseSheet && window.DoseSheet.close()) return true;
     if (depth > 0) { depth--; goingBack = true; history.back(); return true; }
     var p = parentOf(route); if (p) { goingBack = true; replaceTo(p); return true; }
     return false;
   };
   function hasInAppBack(r) { return depth > 0 || (!!r.kind) || r.tab === "settings" || r.tab === "drugs" || r.tab === "exam" || r.tab === "notes" || r.tab === "favorites" || r.tab === "recents"; }
 
+  window.addEventListener("hashchange", function () { if (window.DoseSheet) window.DoseSheet.forget(); });   // what was typed goes when the page does
   window.addEventListener("hashchange", render);
 
   /* ---------------- frame ---------------- */
@@ -895,7 +897,7 @@
     paint(frame({ title: page.title, tab: "", back: true, noSettings: true, body: body }), { title: page.title, focusMain: false });
   }
   /* ---------------- About: version, update check, contents ---------------- */
-  var APP_VERSION = "0.36.0";   // fallback when the page runs outside the Android app; tools/consistency_check.py keeps it equal to the manifest
+  var APP_VERSION = "0.37.0";   // fallback when the page runs outside the Android app; tools/consistency_check.py keeps it equal to the manifest
   var REPO = "jemishmayani/Insula-Neuro-Score", RELEASES_URL = "https://github.com/" + REPO + "/releases";
   var UPDATE = { state: "idle" };   // idle | checking | latest | available | error (memory only)
   function appVersion() { try { var v = window.Android && window.Android.appVersion && window.Android.appVersion(); if (v) return String(v); } catch (e) {} return APP_VERSION; }

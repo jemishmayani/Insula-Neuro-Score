@@ -358,7 +358,7 @@ DETAIL = {
                 {"route": "Oral", "lines": ["15 mg/kg a day in 2 doses with food, for 10 to 14 days; maximum 1200 mg a day (IDSA/ASTMH 2017)", "US label: 400 mg twice daily (60 kg and over) for 8 to 30 days", "Start corticosteroids before the first dose"]},
             ]},
             {"for": "Neurocysticercosis, more than 2 viable cysts", "routes": [
-                {"route": "Oral", "lines": ["Albendazole 15 mg/kg a day plus praziquantel 50 mg/kg a day for 10 to 14 days"]},
+                {"route": "Oral", "lines": ["Albendazole 15 mg/kg a day (maximum 1200 mg a day) plus praziquantel 50 mg/kg a day for 10 to 14 days"]},
             ]},
             {"for": "Subarachnoid or ventricular neurocysticercosis", "routes": [
                 {"route": "Oral", "lines": ["Specialist only: longer courses, often with neuroendoscopic removal or CSF diversion"]},
