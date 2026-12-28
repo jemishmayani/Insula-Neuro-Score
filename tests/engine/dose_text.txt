@@ -332,6 +332,10 @@ dantrolene a | 1 mg/kg as needed for recrudescence; watch for 24 hours or more i
      1-1 mg/kg/dose
 dantrolene a | 4 to 8 mg/kg/day in 4 divided doses for 1 to 3 days
      4-8 mg/kg/day n4,4
+dantrolene a | 1 to 2.5 mg/kg first dose
+     1-2.5 mg/kg/dose
+dantrolene a | Then 1 mg/kg every 6 hours if fever and rigidity settle quickly; taper or change to oral over the next days
+     1-1 mg/kg/dose n4,4
 daptomycin a | 4 mg/kg once daily for 7 to 14 days
      4-4 mg/kg/dose n1,1
 daptomycin a | 6 mg/kg once daily for 2 to 6 weeks
@@ -344,7 +348,7 @@ deflazacort a | 0.9 mg/kg once daily
      0.9-0.9 mg/kg/dose n1,1
 deflazacort p {a>=24} | 0.9 mg/kg once daily
      0.9-0.9 mg/kg/dose n1,1
-desmopressin a | 0.4 micrograms/kg once
+desmopressin a | 0.4 micrograms/kg once (2016 guideline)
      0.4-0.4 micrograms/kg/dose
 desmopressin a | 0.3 to 0.4 micrograms/kg over 15 to 30 minutes; US maximum 20 micrograms
      0.3-0.4 micrograms/kg/dose cap20micrograms/
@@ -608,8 +612,8 @@ albumin p | Infants and young children: 2.5 to 5 mL/kg
      2.5-5 mL/kg/dose
 albumin p {a<1} | 1 g/kg before or during exchange transfusion
      1-1 g/kg/dose
-hydralazine p | 0.1 to 0.2 mg/kg, up to 0.4 mg/kg per dose, every 4 to 6 hours (AAP)
-     0.1-0.2 mg/kg/dose  ;  LIMIT 0.4-0.4 mg/kg/dose n4,6
+hydralazine p | 0.1 to 0.2 mg/kg, up to 0.4 mg/kg per dose, every 4 hours (AAP 2017)
+     0.1-0.2 mg/kg/dose  ;  LIMIT 0.4-0.4 mg/kg/dose n6,6
 hydralazine p | US label: 1.7 to 3.5 mg/kg per day in 4 to 6 divided doses
      1.7-3.5 mg/kg/day n4,6
 hydrocortisone p | 50 mg/m2 at once (roughly 25 mg in infants, 50 mg in young children, 100 mg in older children)
@@ -780,7 +784,7 @@ linezolid p | Birth to 11 years: 10 mg/kg every 8 hours
      10-10 mg/kg/dose n3,3 {a<144}
 linezolid p | Preterm under 34 weeks, under 7 days old: start 10 mg/kg every 12 hours; all neonates 8-hourly by day 7
      10-10 mg/kg/dose n2,2 {a<0.2}
-lipid-emulsion a | Bolus 1.5 mL/kg over 2 to 3 minutes (about 100 mL for 70 kg)
+lipid-emulsion a | Bolus 1.5 mL/kg over 2 to 3 minutes
      1.5-1.5 mL/kg/dose
 lipid-emulsion a | Then infuse 15 mL/kg/hour
      15-15 mL/kg/h
@@ -1296,6 +1300,12 @@ thiopental a | 1.5 to 3 mg/kg, repeated as needed
      1.5-3 mg/kg/dose
 thiopental a | Local protocols commonly load 3 to 5 mg/kg, then 1 to 5 mg/kg/h titrated to burst suppression
      3-5 mg/kg/dose  ;  1-5 mg/kg/h
+thiopental a | Refractory status (intubated, continuous EEG): load 2 to 7 mg/kg at no more than 50 mg/min
+     2-7 mg/kg/dose
+thiopental a | Then 0.5 to 5 mg/kg/h, titrated to EEG
+     0.5-5 mg/kg/h
+thiopental a | Breakthrough seizures: 1 to 2 mg/kg bolus, then step the infusion up
+     1-2 mg/kg/dose
 thiopental p | Newborns: 3 to 4 mg/kg
      3-4 mg/kg/dose {a<1}
 thiopental p | Infants: 5 to 8 mg/kg; children: 5 to 6 mg/kg
@@ -1344,6 +1354,8 @@ vancomycin a | Loading 20 to 35 mg/kg (actual body weight, maximum 3 g) in the c
      20-35 mg/kg/dose cap3g/
 vancomycin a | Then 15 to 20 mg/kg every 8 to 12 hours, aiming for AUC 400 to 600 mg·h/L
      15-20 mg/kg/dose n2,3
+vancomycin a | Obesity: loading 20 to 25 mg/kg actual weight, maximum 3 g; most need no more than 4.5 g a day
+     20-25 mg/kg/dose cap3g/
 vancomycin p | Neonates 0 to 7 days: 20 to 30 mg/kg a day every 8 to 12 hours
      20-30 mg/kg/day n2,3 {a<0.3}
 vancomycin p | Neonates 8 to 28 days: 30 to 45 mg/kg a day every 6 to 8 hours
@@ -1352,6 +1364,10 @@ vancomycin p | Infants and children: 60 mg/kg a day every 6 hours
      60-60 mg/kg/day n4,4 {a>=1}
 vancomycin p | 15 mg/kg within 120 minutes before incision
      15-15 mg/kg/dose
+vancomycin p | Suspected serious MRSA, 3 months to under 12 years: 60 to 80 mg/kg a day every 6 hours, maximum 3.6 g a day (2020 consensus)
+     60-80 mg/kg/day n4,4 cap3.6g/day {a>=3a<144}
+vancomycin p | Suspected serious MRSA, 12 years and over: 60 to 70 mg/kg a day every 6 to 8 hours, maximum 3.6 g a day
+     60-70 mg/kg/day n3,4 cap3.6g/day {a>=144}
 vancomycin p | 1 month and older: 10 mg/kg every 6 hours (label); adjust by levels
      10-10 mg/kg/dose n4,4 {a>=1}
 vancomycin p | Neonates: 15 mg/kg first dose, then 10 mg/kg every 12 hours in week 1, every 8 hours to 1 month
@@ -1429,4 +1445,4 @@ sodium-bicarbonate | Same mmol/kg doses as adults
 tacrolimus | Weight-based dose by organ, often higher per kg than adults, adjusted to trough level
 vasopressin | Add when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (SSC 2021)
 vecuronium | 10 to 16 years: adult mg/kg doses
-873 amounts
+881 amounts

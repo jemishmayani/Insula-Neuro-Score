@@ -8,7 +8,7 @@
      "route": "IV or IM",
      "lines": [
       "Label: maximum initial dose 2.5 mg; further 1.25 mg doses only with caution",
-      "Consensus PONV guidelines use 0.625 to 1.25 mg IV at the end of surgery",
+      "Prevention (2026 consensus): 0.625 mg IV at the end of surgery",
       "Obtain a 12-lead ECG first; do not give if the QTc is prolonged"
      ]
     }
@@ -99,10 +99,9 @@
  ],
  "refs": [
   "r3a_droperidol",
-  "p3_gan2020"
+  "p3_gan2026"
  ],
  "check": [
-  "The 0.625 to 1.25 mg end-of-surgery dose is from the 2020 consensus PONV guideline, not the US label; check the current fifth consensus (2026)",
   "Availability in India is limited; confirm a local source before relying on it"
  ]
 }

@@ -132,9 +132,10 @@ def build():
                           yn("diar", "Diarrhoea in the 4 weeks before onset", "Diarrhoea"),
                           single("gbs", "GBS disability grade at 2 weeks after admission", "GBS grade", [o("0", "Grade 0–1", 1, "1"), o("2", "Grade 2", 2), o("3", "Grade 3", 3), o("4", "Grade 4", 4), o("5", "Grade 5", 5)])],
         calculationMethod={"type": "sum", "range": {"min": 1, "max": 7}, "display": "{total}", "share": "EGOS {total}"},
-        interpretationRules=[{"when": "total <= 3", "state": "low"}, {"when": "total <= 5", "state": "mid"}, {"state": "high"}],
+        interpretationRules=[{"when": "total <= 3", "state": "low"}, {"when": "total < 5", "state": "mid"}, {"when": "total == 5", "state": "midhigh"}, {"state": "high"}],
         resultStates=[st("low", "low", "EGOS {total}", "Lower scores: lower probability of being unable to walk at 6 months.", "1–3", None, 1, 3),
-                      st("mid", "moderate", "EGOS {total}", "Intermediate probability of being unable to walk independently at 6 months.", "3.5–5", None, 3.5, 5),
+                      st("mid", "moderate", "EGOS {total}", "Fairly low probability of being unable to walk independently at 6 months.", "3.5–4.5", None, 3.5, 4.5),
+                      st("midhigh", "moderate", "EGOS {total}", "Intermediate probability of being unable to walk independently at 6 months.", "5", None, 5, 5),
                       st("high", "high", "EGOS {total}", "Higher scores: higher probability of being unable to walk independently at 6 months.", "5.5–7", "A group-level estimate; recovery continues beyond 6 months in many patients. Integrate with the clinical course.", 5.5, 7)],
         clinicalContext=[C("Helps counsel patients and families and stratify patients for trials.", True)],
         clinicalInsights=[{"text": "EGOS needs the disability grade at 2 weeks after admission. For an earlier estimate, the modified EGOS (Walgaard 2011) uses the MRC sum score at admission or at day 7 and predicts walking at 4 weeks, 3 months and 6 months."},
@@ -184,7 +185,8 @@ def build():
         limitations=[C("Anatomical classification; symptoms correlate poorly with the degree of tonsillar descent.", True), "Types IV and later additions are inconsistently defined between sources."], confounders=conf(("Intracranial hypotension", "Can cause acquired tonsillar descent."),),
         whatItDoesNotTellYou=["Whether symptoms are due to the malformation.", "Need for surgery."], commonErrors=["Calling acquired tonsillar descent from low CSF pressure a Chiari I malformation."],
         guideSections={"what": "Four classical types of hindbrain malformation.", "whenToUse": "Naming the type of malformation when reporting MRI or planning treatment.", "howToPerform": "Identify which structures are displaced and any associated dysraphism or encephalocele.", "clinicalContext": "Correlate with symptoms, syrinx and CSF flow."},
-        sources=[{"citation": "Chiari H. Über Veränderungen des Kleinhirns infolge von Hydrocephalie des Grosshirns. Dtsch Med Wochenschr. 1891;17:1172-1175."}],
+        sources=[{"citation": "Chiari H. Über Veränderungen des Kleinhirns infolge von Hydrocephalie des Grosshirns. Dtsch Med Wochenschr. 1891;17:1172-1175. (Types I to III.)"},
+                 {"citation": "Chiari H. Über Veränderungen des Kleinhirns, des Pons und der Medulla oblongata in Folge von congenitaler Hydrocephalie des Grosshirns. Denkschr Akad Wiss Wien. 1896;63:71-116. (Adds type IV.)"}],
         licensing={"status": "Classical classification", "note": "No reproduction restrictions identified."}))
 
     # ---------------------------------------------------------------- Seddon / Sunderland

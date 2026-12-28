@@ -110,12 +110,10 @@
  ],
  "refs": [
   "icu_brevibloc",
-  "aha_ich",
+  "aha_ich26",
   "d04_aap_htn",
   "ismp_high",
   "ismp_lasa"
  ],
- "check": [
-  "Paediatric dose range confirmed from a secondary summary of the AAP 2017 table"
- ]
+ "check": []
 }

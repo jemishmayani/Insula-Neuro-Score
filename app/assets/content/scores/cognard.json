@@ -267,5 +267,62 @@
    ]
   }
  ],
- "itemType": "classification"
+ "itemType": "classification",
+ "outcomes": {
+  "title": "Findings when first seen",
+  "cols": [
+   "Type",
+   "Finding"
+  ],
+  "rows": [
+   {
+    "cells": [
+     "IIa",
+     "Raised intracranial pressure in about 20%"
+    ],
+    "states": [
+     "t2"
+    ]
+   },
+   {
+    "cells": [
+     "IIb and IIa+b",
+     "Haemorrhage in about 10%"
+    ],
+    "states": [
+     "t3",
+     "t4"
+    ]
+   },
+   {
+    "cells": [
+     "III",
+     "Haemorrhage in 40%"
+    ],
+    "states": [
+     "t5"
+    ]
+   },
+   {
+    "cells": [
+     "IV",
+     "Haemorrhage in about 65%"
+    ],
+    "states": [
+     "t6"
+    ]
+   },
+   {
+    "cells": [
+     "V",
+     "Progressive myelopathy in 50%"
+    ],
+    "states": [
+     "t7"
+    ]
+   }
+  ],
+  "source": "Cognard 1995, 205 patients",
+  "note": "Type I had a benign course in all but one patient."
+ }
 }

@@ -297,5 +297,40 @@
    ]
   }
  ],
- "itemType": "score"
+ "itemType": "score",
+ "outcomes": {
+  "title": "Large vessel occlusion",
+  "cols": [
+   "FAST-ED",
+   "Patients"
+  ],
+  "rows": [
+   {
+    "cells": [
+     "0 to 1",
+     "Under 15%"
+    ],
+    "min": 0,
+    "max": 1
+   },
+   {
+    "cells": [
+     "2 to 3",
+     "About 30%"
+    ],
+    "min": 2,
+    "max": 3
+   },
+   {
+    "cells": [
+     "4 or more",
+     "About 60% or higher"
+    ],
+    "min": 4,
+    "max": 9
+   }
+  ],
+  "source": "Lima 2016",
+  "note": "A score of 4 or more: sensitivity 0.60, specificity 0.89."
+ }
 }

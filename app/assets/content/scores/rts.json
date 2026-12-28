@@ -217,7 +217,7 @@
    "id": "low4",
    "tone": "high",
    "label": "RTS below 4",
-   "summary": "A threshold below 4 has been proposed to identify severe injury.",
+   "summary": "Marked physiological derangement.",
    "range": "< 4",
    "detail": "Correlate with full assessment and the local trauma protocol."
   }
@@ -229,6 +229,15 @@
   }
  ],
  "clinicalInsights": [
+  {
+   "text": "Triage rule in the original paper: a T-RTS of 11 or less, meaning GCS below 13, systolic BP below 90 mmHg, or respiratory rate above 29 or below 10.",
+   "importance": "major"
+  },
+  {
+   "when": "trts <= 11",
+   "importance": "major",
+   "text": "T-RTS is 11 or less: this meets the triage rule in the original paper."
+  },
   {
    "text": "Use the first recorded values."
   }

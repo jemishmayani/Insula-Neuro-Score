@@ -9,7 +9,7 @@
      "lines": [
       "Prevention: 1 mg over 30 seconds before induction or before reversal of anaesthesia",
       "Treatment: 1 mg over 30 seconds",
-      "Consensus guidelines give a range of 0.35 to 3 mg IV at the end of surgery"
+      "The 2026 consensus gives a range of 0.1 to 3 mg IV at the end of surgery"
      ]
     }
    ]
@@ -96,9 +96,9 @@
  ],
  "refs": [
   "r3a_granisetron",
-  "p3_gan2020"
+  "p3_gan2026"
  ],
  "check": [
-  "The oral chemotherapy dose and the 0.35 to 3 mg PONV range are from general teaching and the 2020 consensus guideline rather than the cited injection label"
+  "The oral chemotherapy dose is from general teaching rather than the cited injection label"
  ]
 }

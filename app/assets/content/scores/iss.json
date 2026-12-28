@@ -53,7 +53,7 @@
  ],
  "version": {
   "label": "ISS (Baker et al. 1974)",
-  "detail": "Sum of squares of the highest AIS severity in the three most severely injured of six body regions. Any AIS 6 gives ISS 75. Range 0–75."
+  "detail": "Sum of squares of the highest AIS severity in the three most severely injured of six body regions. Any AIS 6 gives ISS 75 (a later convention, not in the 1974 paper). Range 0–75."
  },
  "purpose": "Anatomical summary of multiple injuries.",
  "intendedPopulation": "Injured patients with AIS-coded injuries.",
@@ -241,6 +241,9 @@
  "sources": [
   {
    "citation": "Baker SP, O'Neill B, Haddon W Jr, Long WB. The Injury Severity Score: a method for describing patients with multiple injuries and evaluating emergency care. J Trauma. 1974;14(3):187-196."
+  },
+  {
+   "citation": "Copes WS, Champion HR, Sacco WJ, Lawnick MM, Keast SL, Bain LW. The Injury Severity Score revisited. J Trauma. 1988;28(1):69-77."
   }
  ],
  "licensing": {

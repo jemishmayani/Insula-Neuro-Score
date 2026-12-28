@@ -196,8 +196,8 @@ DETAIL = {
         "boxed": [],
         "admin": ["Give bolus doses undiluted over 2 minutes", "Infusion: dilute to 1 mg/mL (200 mg in 200 mL) and run by pump", "Check blood pressure at 5 and 10 minutes after each bolus"],
         "monitor": ["Blood pressure every 5 to 15 minutes while titrating", "Heart rate and ECG", "Liver tests if treatment continues"],
-        "refs": ["d04_labetalol_iv", "aha_ich", "aha_ais2019", "d04_acog767", "d04_aap_htn", "ismp_high"],
-        "check": ["Pregnancy dosing read from a protocol reproducing the ACOG algorithm, not the ACOG text itself", "Paediatric doses confirmed from a secondary summary of the AAP 2017 table"],
+        "refs": ["d04_labetalol_iv", "aha_ich26", "aha_ais2019", "d04_acog767", "d04_aap_htn", "ismp_high"],
+        "check": ["Pregnancy dosing read from a protocol reproducing the ACOG algorithm, not the ACOG text itself"],
     },
 
     # ------------------------------------------------------------------ nicardipine
@@ -233,8 +233,8 @@ DETAIL = {
         "boxed": [],
         "admin": ["Dilute 25 mg vials in 240 mL to 0.1 mg/mL, or use premixed bags", "Central line or large peripheral vein; change a peripheral site every 12 hours", "Infusion pump only"],
         "monitor": ["Blood pressure every 5 to 15 minutes while titrating", "Heart rate", "Infusion site", "Fluid balance"],
-        "refs": ["d04_nicardipine_iv", "aha_ich", "aha_ais2019", "d04_aap_htn"],
-        "check": ["Availability of IV nicardipine in India is limited; confirm local stock", "Paediatric doses confirmed from a secondary summary of the AAP 2017 table"],
+        "refs": ["d04_nicardipine_iv", "aha_ich26", "aha_ais2019", "d04_aap_htn"],
+        "check": ["Availability of IV nicardipine in India is limited; confirm local stock"],
     },
 
     # ------------------------------------------------------------------ amiodarone
@@ -310,8 +310,8 @@ DETAIL = {
         "boxed": [],
         "admin": ["Use premixed 10 mg/mL or 20 mg/mL bags where possible", "Avoid small veins and butterfly needles", "Do not mix with bicarbonate or furosemide"],
         "monitor": ["Continuous blood pressure, heart rate and ECG", "Infusion site", "Glucose in fasting or diabetic patients"],
-        "refs": ["icu_brevibloc", "aha_ich", "d04_aap_htn", "ismp_high", "ismp_lasa"],
-        "check": ["Paediatric dose range confirmed from a secondary summary of the AAP 2017 table"],
+        "refs": ["icu_brevibloc", "aha_ich26", "d04_aap_htn", "ismp_high", "ismp_lasa"],
+        "check": [],
     },
 
     # ------------------------------------------------------------------ hydralazine
@@ -329,7 +329,7 @@ DETAIL = {
         ],
         "paeds": [
             {"for": "Severe hypertension (specialist)", "routes": [
-                {"route": "IV bolus", "lines": ["0.1 to 0.2 mg/kg, up to 0.4 mg/kg per dose, every 4 to 6 hours (AAP)", "US label: 1.7 to 3.5 mg/kg per day in 4 to 6 divided doses"]},
+                {"route": "IV bolus", "lines": ["0.1 to 0.2 mg/kg, up to 0.4 mg/kg per dose, every 4 hours (AAP 2017)", "US label: 1.7 to 3.5 mg/kg per day in 4 to 6 divided doses"]},
             ]},
         ],
         "paeds_note": "",
@@ -348,8 +348,8 @@ DETAIL = {
         "boxed": [],
         "admin": ["Use promptly after drawing up", "Discard if discoloured; avoid contact with metal", "Most patients can switch to oral within 24 to 48 hours"],
         "monitor": ["Blood pressure every 5 to 15 minutes after each dose", "Heart rate", "Fetal heart rate in pregnancy", "Full blood count and ANA with prolonged use"],
-        "refs": ["icu_hydralazine_us", "icu_hydralazine_uk", "d04_acog767", "d04_aap_htn", "aha_ich", "ismp_lasa"],
-        "check": ["Pregnancy dosing read from a protocol reproducing the ACOG algorithm", "AAP paediatric dose confirmed from a secondary summary"],
+        "refs": ["icu_hydralazine_us", "icu_hydralazine_uk", "d04_acog767", "d04_aap_htn", "aha_ich26", "ismp_lasa"],
+        "check": ["Pregnancy dosing read from a protocol reproducing the ACOG algorithm"],
     },
 
     # ------------------------------------------------------------------ clonidine
@@ -477,7 +477,7 @@ DETAIL = {
         "boxed": [],
         "admin": ["Give undiluted through a dedicated peripheral or central line", "Use strict asepsis; discard an opened vial after 12 hours", "Invert gently before use; do not use if separated"],
         "monitor": ["Blood pressure every 5 to 15 minutes while titrating", "Heart rate", "Triglycerides with infusions over 24 hours"],
-        "refs": ["r3a_cleviprex", "aha_ais2019", "aha_ich"],
+        "refs": ["r3a_cleviprex", "aha_ais2019", "aha_ich26"],
         "check": ["Clevidipine is not marketed in India; confirm availability"],
     },
 
@@ -552,7 +552,7 @@ DETAIL = {
         "boxed": ["Severe and fatal hypersensitivity reactions have followed IV and IM injection, even when diluted; use SC when feasible"],
         "admin": ["IV: dilute in saline or 5% glucose and give no faster than 1 mg/min", "Use the diluted solution at once", "Oral tablets are an option for non-urgent warfarin overdose without bleeding"],
         "monitor": ["INR or PT at 6 to 8 hours and daily", "Blood pressure and signs of anaphylaxis during IV injection", "Bilirubin in neonates given higher doses"],
-        "refs": ["d04_phytonadione", "frontera2016", "aha_ich", "r3a_warfarin"],
+        "refs": ["d04_phytonadione", "frontera2016", "aha_ich26", "r3a_warfarin"],
         "check": ["Indian newborn dosing by birth weight read from a secondary report of the national guideline", "Oral vitamin K for non-bleeding overanticoagulation is general teaching"],
     },
 
@@ -587,7 +587,7 @@ DETAIL = {
         "boxed": ["Fatal and non-fatal arterial and venous thromboembolic events; weigh reversal benefit against thrombosis risk"],
         "admin": ["Reconstitute and start within 4 hours", "Infuse at 0.12 mL/kg/min (about 3 units/kg/min), maximum 210 units/min", "Dose is in factor IX units; use actual weight up to 100 kg"],
         "monitor": ["INR 15 to 60 minutes after the dose and again at 6 to 8 hours", "Haematoma size on repeat imaging", "Signs of thrombosis"],
-        "refs": ["d04_kcentra", "frontera2016", "aha_ich"],
+        "refs": ["d04_kcentra", "frontera2016", "aha_ich26"],
         "check": ["Several hospitals use fixed doses (for example 1,500 to 2,000 units); follow local protocol", "Confirm which PCC products and strengths are stocked in India"],
     },
 
@@ -616,7 +616,7 @@ DETAIL = {
         "boxed": [],
         "admin": ["Flush the line with 0.9% saline before and after", "No other infusion through the same line during dosing", "Dabigatran may restart 24 hours later if stable; other anticoagulants any time"],
         "monitor": ["aPTT, dilute thrombin time or ecarin clotting time before and after", "Repeat clotting tests if bleeding continues", "Haematoma on repeat imaging"],
-        "refs": ["d04_praxbind_uk", "reverse_ad", "frontera2016", "aha_ich", "r3a_pradaxa"],
+        "refs": ["d04_praxbind_uk", "reverse_ad", "frontera2016", "aha_ich26", "r3a_pradaxa"],
         "check": ["Confirm local stock in India; available through the dabigatran manufacturer"],
     },
 
@@ -646,8 +646,8 @@ DETAIL = {
         "boxed": ["Thromboembolism, ischaemic events, cardiac arrest and sudden death; restart anticoagulation as soon as safe"],
         "admin": ["Reconstitute each 200 mg vial with 20 mL water; give undiluted", "Use a 0.2 or 0.22 micron in-line filter", "Start the infusion within 2 minutes of the bolus"],
         "monitor": ["Clinical haemostasis and haematoma growth", "Signs of thrombosis for weeks", "Restart anticoagulation when safe; effect lasts about 2 hours"],
-        "refs": ["d04_ondexxya_uk", "d04_andexxa_us", "d04_fda_andexxa", "annexa_i", "aha_ich"],
-        "check": ["Not approved in India; PCC 50 units/kg is the usual alternative", "Check whether it is still marketed in your country after the 2025 US withdrawal"],
+        "refs": ["d04_ondexxya_uk", "d04_andexxa_us", "d04_fda_andexxa", "annexa_i", "ncs_rev26", "aha_ich"],
+        "check": ["Not approved in India; the 2026 NCS/SCCM update suggests 4-factor PCC over andexanet", "Check whether it is still marketed in your country after the 2025 US withdrawal"],
     },
 
     # ------------------------------------------------------------------ protamine
@@ -690,7 +690,7 @@ DETAIL = {
                 {"route": "IV, SC or IM", "lines": ["US: 2 to 4 micrograms daily in 1 or 2 doses", "UK: 1 to 4 micrograms once daily", "Titrate to urine output and sodium; give the next dose when polyuria returns"]},
             ]},
             {"for": "Antiplatelet-associated ICH", "routes": [
-                {"route": "IV infusion", "lines": ["0.4 micrograms/kg once"]},
+                {"route": "IV infusion", "lines": ["0.4 micrograms/kg once (2016 guideline)", "Benefit is uncertain: the 2026 NCS/SCCM update makes no recommendation"]},
             ]},
             {"for": "Haemophilia A or type 1 von Willebrand disease", "routes": [
                 {"route": "IV infusion", "lines": ["0.3 to 0.4 micrograms/kg over 15 to 30 minutes; US maximum 20 micrograms", "Give 30 minutes before surgery; may repeat every 12 hours", "Response falls with repeated doses"]},
@@ -720,8 +720,8 @@ DETAIL = {
         "boxed": ["Can cause severe hyponatraemia; confirm normal sodium before starting and check it within 7 days and periodically"],
         "admin": ["For DI give undiluted IV or SC", "For haemostasis dilute in 50 mL saline and infuse over 15 to 30 minutes", "Restrict fluids from 1 hour before to 8 hours after a dose"],
         "monitor": ["Serum sodium every 6 to 12 hours in acute DI", "Urine output, urine osmolality and fluid balance", "Blood pressure during infusion", "Factor VIII and VWF levels with repeated haemostatic doses"],
-        "refs": ["d04_ddavp_us", "d04_ddavp_uk", "frontera2016"],
-        "check": ["Benefit of desmopressin in antiplatelet ICH is uncertain; guideline support is weak"],
+        "refs": ["d04_ddavp_us", "d04_ddavp_uk", "frontera2016", "ncs_rev26", "aha_ich26"],
+        "check": [],
     },
 
     # ------------------------------------------------------------------ tranexamic acid
@@ -763,7 +763,7 @@ DETAIL = {
         "admin": ["Give no faster than 1 mL/min (100 mg/min)", "Dilute infusions in 0.9% saline or 5% glucose", "Label syringes IV only; store away from spinal anaesthetic drugs"],
         "monitor": ["Seizure activity, especially in kidney impairment", "Signs of thrombosis", "Creatinine before repeat doses"],
         "refs": ["crash3", "d04_cyklo_us", "d04_cyklo_uk", "d04_who_pph", "ultra", "frontera2016", "ismp_txa"],
-        "check": ["WHO PPH dose and second-dose rule recalled from the guideline; full text not opened", "TXA dose for thrombolysis-related ICH is from the NCS 2016 guideline as summarised elsewhere"],
+        "check": [],
     },
 
     # ------------------------------------------------------------------ fresh frozen plasma
@@ -849,7 +849,7 @@ DETAIL = {
                 {"route": "IV transfusion", "lines": ["One adult dose (one apheresis or pooled unit), then recheck", "Each dose should raise the count by about 15 to 25 x 10^9/L", "Reversible marrow failure without bleeding: threshold 10 x 10^9/L"]},
             ]},
             {"for": "Antiplatelet-associated ICH", "routes": [
-                {"route": "IV transfusion", "lines": ["Consider only before emergency neurosurgery", "Routine transfusion in non-surgical ICH worsened outcome (PATCH)"]},
+                {"route": "IV transfusion", "lines": ["Suggested only for spontaneous ICH on aspirin going for neurosurgery (NCS/SCCM 2026)", "Traumatic bleeding: no recommendation either way", "Routine transfusion in non-surgical ICH worsened outcome (PATCH)"]},
             ]},
         ],
         "paeds": [

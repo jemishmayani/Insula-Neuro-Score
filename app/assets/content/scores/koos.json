@@ -190,5 +190,27 @@
    ]
   }
  ],
- "itemType": "grade"
+ "itemType": "grade",
+ "outcomes": {
+  "title": "Subgroups of grade 2 in the paper",
+  "cols": [
+   "Subgroup",
+   "Reach into the angle"
+  ],
+  "rows": [
+   {
+    "cells": [
+     "IIA",
+     "Up to 10 mm"
+    ]
+   },
+   {
+    "cells": [
+     "IIB",
+     "11 to 18 mm"
+    ]
+   }
+  ],
+  "source": "Koos 1998"
+ }
 }

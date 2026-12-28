@@ -143,14 +143,13 @@
  ],
  "refs": [
   "d04_labetalol_iv",
-  "aha_ich",
+  "aha_ich26",
   "aha_ais2019",
   "d04_acog767",
   "d04_aap_htn",
   "ismp_high"
  ],
  "check": [
-  "Pregnancy dosing read from a protocol reproducing the ACOG algorithm, not the ACOG text itself",
-  "Paediatric doses confirmed from a secondary summary of the AAP 2017 table"
+  "Pregnancy dosing read from a protocol reproducing the ACOG algorithm, not the ACOG text itself"
  ]
 }

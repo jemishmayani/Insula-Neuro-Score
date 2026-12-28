@@ -37,7 +37,7 @@ M("heparin", "Heparin (unfractionated)", "Indirect thrombin and factor Xa inhibi
   ["VTE prophylaxis after craniotomy, intracerebral haemorrhage, TBI, spinal cord injury and aneurysmal SAH (after the aneurysm is secured)",
    "Treatment of DVT and pulmonary embolism when rapid reversal may be needed", "Cerebral venous thrombosis", "Anticoagulation during endovascular and cardiac procedures and dialysis"],
   [("VTE prophylaxis (label low-dose regimen)", "5,000 units deep SC every 8–12 h; the label surgical regimen gives the first dose 2 h before surgery and continues for 7 days"),
-   ("Neurosurgical and brain haemorrhage timing (NCS 2016, AHA 2022)", "Elective craniotomy: start within 24 h after surgery with compression devices; ICH: 24–48 h from onset once the haematoma is stable and no coagulopathy; aSAH: at least 24 h after the aneurysm is secured"),
+   ("Neurosurgical and brain haemorrhage timing (NCS 2016)", "Elective craniotomy: start within 24 h after surgery with compression devices; ICH: 24–48 h from onset once the haematoma is stable and no coagulopathy; aSAH: at least 24 h after the aneurysm is secured"),
    ("VTE treatment, weight-based IV (CHEST 2012)", "80 units/kg IV bolus, then 18 units/kg/h; adjust to aPTT or anti-Xa by local nomogram"),
    ("Continuous IV infusion (label, 68 kg adult)", "5,000 units IV bolus, then 20,000–40,000 units per 24 h, adjusted to aPTT"),
    ("Weight-adjusted SC treatment (CHEST 2012)", "333 units/kg SC, then 250 units/kg SC twice daily"),
@@ -66,7 +66,7 @@ M("enoxaparin", "Enoxaparin", "Low molecular weight heparin (parenteral anticoag
   ["VTE prophylaxis after craniotomy, brain tumour surgery, TBI, ICH and spinal cord injury", "VTE prophylaxis after spine surgery and in immobile medical patients",
    "Treatment of DVT and pulmonary embolism", "Cerebral venous thrombosis", "Acute coronary syndromes"],
   [("VTE prophylaxis (abdominal surgery, medical patients)", "40 mg SC once daily"),
-   ("Neurosurgical and brain haemorrhage timing (NCS 2016, AHA 2022)", "Elective craniotomy: start within 24 h after surgery with compression devices; ICH: 24–48 h from onset once the haematoma is stable; spinal cord injury: once bleeding is controlled, within 72 h of injury"),
+   ("Neurosurgical and brain haemorrhage timing (NCS 2016)", "Elective craniotomy: start within 24 h after surgery with compression devices; ICH: 24–48 h from onset once the haematoma is stable; spinal cord injury: once bleeding is controlled, within 72 h of injury"),
    ("DVT treatment", "1 mg/kg SC every 12 h; or for inpatients 1.5 mg/kg SC once daily"),
    ("Unstable angina or non-Q-wave MI", "1 mg/kg SC every 12 h with aspirin"),
    ("CrCl below 30 mL/min", "Prophylaxis 30 mg SC once daily; treatment 1 mg/kg SC once daily"),
@@ -188,11 +188,11 @@ M("esmolol", "Esmolol", "Ultra-short-acting beta-1-selective (cardioselective) b
    "Beta agonists counteract its effect"],
   ["Hypotension (dose-related, the most common effect)", "Bradycardia", "Bronchospasm", "Heart failure", "Infusion-site reactions and skin necrosis with extravasation", "Masked hypoglycaemia"],
   ["Blood pressure and heart rate continuously during titration", "Infusion site", "Glucose in fasting or diabetic patients"],
-  ["The AHA 2022 ICH guideline sets a blood pressure target but names no preferred drug; esmolol is an option where a very short-acting agent is wanted",
+  ["The AHA 2026 ICH guideline sets a systolic target of 130–140 mmHg but names no preferred drug; esmolol is an option where a very short-acting agent is wanted",
    "Hypotension usually reverses within 30 min of reducing or stopping the infusion",
    "Avoid small veins and butterfly needles",
    ],
-  ["icu_brevibloc", "aha_ich", "ismp_high", "ismp_lasa", "pi"]),
+  ["icu_brevibloc", "aha_ich26", "ismp_high", "ismp_lasa", "pi"]),
 
 M("hydralazine", "Hydralazine", "Direct arteriolar vasodilator", ["cerebrovascular"],
   ["Relaxes arteriolar smooth muscle directly, lowering peripheral resistance; veins are little affected.",
@@ -243,7 +243,7 @@ M("lactulose", "Lactulose", "Osmotic laxative (non-absorbed synthetic disacchari
 
 IND = {
 "heparin": [
-    (NCC, [("VTE prophylaxis after craniotomy, ICH and TBI", "with compression devices; timing by NCS 2016 and AHA 2022"),
+    (NCC, [("VTE prophylaxis after craniotomy, ICH and TBI", "with compression devices; timing by NCS 2016"),
            ("VTE prophylaxis in aneurysmal SAH", "UFH preferred, at least 24 h after the aneurysm is secured (NCS 2016)"),
            ("VTE prophylaxis after spinal cord injury", "LMWH or adjusted-dose UFH once bleeding is controlled")]),
     (NEURO, [("Cerebral venous thrombosis", "anticoagulation, including with haemorrhagic venous infarction; specialist guidance"),

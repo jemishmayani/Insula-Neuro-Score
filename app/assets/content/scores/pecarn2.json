@@ -336,5 +336,33 @@
   "status": "Published decision rule with attribution",
   "note": "No reproduction restrictions identified."
  },
- "itemType": "rule"
+ "itemType": "rule",
+ "outcomes": {
+  "title": "Risk of a clinically important brain injury",
+  "cols": [
+   "Findings",
+   "Risk"
+  ],
+  "rows": [
+   {
+    "cells": [
+     "Intermediate group",
+     "0.8%"
+    ],
+    "states": [
+     "mid"
+    ]
+   },
+   {
+    "cells": [
+     "No findings",
+     "Below 0.05%"
+    ],
+    "states": [
+     "low"
+    ]
+   }
+  ],
+  "source": "Kuppermann 2009"
+ }
 }

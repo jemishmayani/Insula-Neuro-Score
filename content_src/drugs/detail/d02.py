@@ -414,7 +414,7 @@ DETAIL = {
                 {"route": "IV infusion (barbiturate coma)", "lines": ["Local protocols commonly load 3 to 5 mg/kg, then 1 to 5 mg/kg/h titrated to burst suppression"]},
             ]},
             {"for": "Refractory convulsions", "routes": [
-                {"route": "IV", "lines": ["75 to 125 mg (3 to 5 mL of 2.5%) as soon as possible", "Refractory status needs intubation and an EEG-guided infusion"]},
+                {"route": "IV", "lines": ["75 to 125 mg (3 to 5 mL of 2.5%) as soon as possible", "Refractory status (intubated, continuous EEG): load 2 to 7 mg/kg at no more than 50 mg/min", "Then 0.5 to 5 mg/kg/h, titrated to EEG", "Breakthrough seizures: 1 to 2 mg/kg bolus, then step the infusion up"]},
             ]},
         ],
         "paeds": [
@@ -441,7 +441,7 @@ DETAIL = {
         "boxed": [],
         "admin": ["Reconstitute to 2 to 2.5% for bolus use; do not use below 2% in water (haemolysis)", "Infusions of 0.2 or 0.4% only through a central line", "pH 10 to 11: confirm venous placement; stop if limb pain occurs", "Do not mix with acidic drugs such as suxamethonium", "Use within 24 hours refrigerated or 6 hours at room temperature"],
         "monitor": ["Invasive blood pressure, ICP and CPP", "Continuous EEG during barbiturate coma", "Potassium during and after infusion", "Temperature and infection markers"],
-        "refs": ["ga_thiopental_uk", "btf4"],
+        "refs": ["ncs_se", "ga_thiopental_uk", "btf4"],
         "check": ["Thiopental infusion dosing for barbiturate coma varies by unit; not in the SmPC", "Indian availability of thiopental brands: confirm current supply"],
     },
 

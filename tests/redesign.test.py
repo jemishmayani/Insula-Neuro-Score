@@ -164,6 +164,25 @@ async def main():
             check("Knosp: choosing 3A lights up its zone", await pg.evaluate("document.querySelector('[data-v=\"4\"]').classList.contains('is-hl')"))
             await pg.goto(U + "#/guide/s/meyerding"); await pg.wait_for_selector(".guide-diagram .diagram-svg")
             check("diagram also shown in the guide", True)
+            # ---- v0.39: published figures, gliding tab mark, result bar ----
+            await pg.goto(U + "#/calculate/s/stess"); await pg.wait_for_selector(".field")
+            check("published figures: no row marked before the score is complete", await pg.locator("#result [data-block=outcomes] table.outcomes").count() == 1 and await pg.locator("#result tr.is-this").count() == 0)
+            for f in await pg.evaluate("[...document.querySelectorAll('.field')].map(f => f.dataset.field)"):
+                await pg.evaluate("f => { const i = [...document.querySelectorAll(`.field[data-field=\"${f}\"] input`)]; i[i.length - 1].click(); }", f)
+            await pg.wait_for_timeout(200)
+            check("published figures: only the row for this result is marked, with the paper named", "39%" in await pg.locator("#result tr.is-this").inner_text() and await pg.locator("#result tr.is-this").count() == 1 and "Rossetti" in await pg.locator("#result .outcomes-src").text_content())
+            await pg.goto(U + "#/guide/s/stess"); await pg.wait_for_selector("#g-sources")
+            check("published figures also in the guide, no row marked", await pg.locator("#g-interpretation table.outcomes").count() == 1 and await pg.locator("#g-interpretation tr.is-this").count() == 0)
+            await pg.goto(U + "#/calculate/s/dragon"); await pg.wait_for_selector(".field")
+            check("a score that adds up shows points beside each option", await pg.evaluate("[...document.querySelectorAll('.field[data-field=ct] .choice-pts')].map(e => e.textContent).join()") == "0,1,2")
+            await pg.wait_for_timeout(500)
+            bar = await pg.evaluate("(() => { const b = document.querySelector('.result-bar').getBoundingClientRect(), n = document.querySelector('.bottomnav').getBoundingClientRect(); return Math.abs(b.bottom - n.top); })()")
+            check("result bar rests on the bottom bar, no gap", bar <= 1, str(bar))
+            await pg.click(".bottomnav a[data-tab=drugs]"); await pg.wait_for_selector("#mono-families"); await pg.wait_for_timeout(700)
+            check("tab mark is at rest under the open tab after gliding", await pg.evaluate("(() => { const i = document.querySelector('.bottomnav a[data-tab=drugs] .indicator'); return !i.classList.contains('is-gliding') && getComputedStyle(i).backgroundColor !== 'rgba(0, 0, 0, 0)'; })()"))
+            for tid in ["stroke-early-care", "crypto-meningitis", "prolactinoma", "bells-palsy", "vancomycin-levels"]:
+                await pg.goto(U + "#/drugs/t/" + tid); await pg.wait_for_selector("#acc-points")
+                check(f"{tid}: new protocol opens with key points and sources", await pg.locator("#acc-points li").count() >= 5)
             # ---- v0.22: recording views, new scores ----
             await pg.goto(U + "#/calculate/s/dtr"); await pg.wait_for_selector(".calc-mode")
             check("reflex: side and reflex pickers are not repeated in the form", await pg.locator('[data-field="side"]').count() == 0 and await pg.locator('[data-field="reflex"]').count() == 0)

@@ -307,5 +307,25 @@
    ]
   }
  ],
- "itemType": "score"
+ "itemType": "score",
+ "outcomes": {
+  "title": "Finding a large vessel occlusion",
+  "cols": [
+   "Cut-off",
+   "Sensitivity",
+   "Specificity"
+  ],
+  "rows": [
+   {
+    "cells": [
+     "5 or more",
+     "0.85",
+     "0.68"
+    ],
+    "min": 5,
+    "max": 9
+   }
+  ],
+  "source": "Pérez de la Ossa 2014"
+ }
 }

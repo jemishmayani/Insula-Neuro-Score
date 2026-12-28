@@ -7,7 +7,7 @@ only from secondary material, the item carries "check": the text shown to the us
 
 """
 
-REVIEWED = "2026-12-14"
+REVIEWED = "2026-12-29"
 
 SOURCES = {
     "btf4": "Carney N, Totten AM, O'Reilly C, et al. Guidelines for the Management of Severe Traumatic Brain Injury, Fourth Edition. Neurosurgery. 2017;80(1):6-15 (Brain Trauma Foundation, 2016).",
@@ -28,11 +28,12 @@ SOURCES = {
     "v_who_men25": "World Health Organization. WHO guidelines on meningitis diagnosis, treatment and care. Geneva: WHO; 2025.",
     "v_ucd_ivt": "UC Davis Health. Adult meningitis guideline: intraventricular dosing table and drain-output schedule, after IDSA 2017.",
     "v_garcia2014": "Garcia HH, Gonzales I, Lescano AG, et al. Efficacy of combined antiparasitic therapy with praziquantel and albendazole for neurocysticercosis: a double-blind, randomised controlled trial. Lancet Infect Dis. 2014;14(8):687-695.",
-    "aha_ich26": "American Heart Association/American Stroke Association. 2026 Guideline for the management of spontaneous intracerebral hemorrhage. Stroke. 2026. doi:10.1161/STR.0000000000000541.",
+    "aha_ich26": "Ziai WC, et al. 2026 Guideline for the management of spontaneous intracerebral hemorrhage: a guideline from the American Heart Association/American Stroke Association. Stroke. 2026. doi:10.1161/STR.0000000000000541.",
     "v_snis_mma": "Society of NeuroInterventional Surgery Standards and Guidelines Committee. Current state of the field and recommendations for middle meningeal artery embolization in chronic subdural hematoma (endorsed by ANZSNR and ESMINT).",
     "v_napse": "Ministry of Health and Family Welfare, Government of India. National Action Plan for Prevention and Control of Snakebite Envenoming (NAPSE). National Centre for Disease Control.",
+    "ncs_rev26": "Caylor Vallejo M, Kennedy LS, Dengler B, et al. Treatment of antithrombotic-associated intracranial hemorrhage in adults: a focused guideline update from the Neurocritical Care Society and the Society of Critical Care Medicine. Neurocrit Care. 2026. doi:10.1007/s12028-026-02601-4 (read as the accepted preprint).",
     "aha_ich": "Greenberg SM, Ziai WC, Cordonnier C, et al. 2022 Guideline for the management of patients with spontaneous intracerebral hemorrhage. Stroke. 2022;53(7):e282-e361.",
-    "aha_ais": "Prabhakaran S, Gonzalez NR, Zachrison KS, et al. 2026 Guideline for the early management of patients with acute ischemic stroke. Stroke. 2026 (published 26 January 2026).",
+    "aha_ais": "Prabhakaran S, Gonzalez NR, Zachrison KS, et al. 2026 Guideline for the early management of patients with acute ischemic stroke. Stroke. 2026;57:e316-e436. doi:10.1161/STR.0000000000000513.",
     "ean_gbs": "van Doorn PA, Van den Bergh PYK, Hadden RDM, et al. European Academy of Neurology/Peripheral Nerve Society guideline on diagnosis and treatment of Guillain-Barré syndrome. Eur J Neurol. 2023;30(12):3646-3674.",
     "mg_consensus": "Narayanaswami P, Sanders DB, Wolfe G, et al. International consensus guidance for management of myasthenia gravis: 2020 update. Neurology. 2021;96(3):114-122.",
     "hypona": "Spasovski G, Vanholder R, Allolio B, et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol. 2014;170(3):G1-G47 (also Nephrol Dial Transplant. 2014;29 Suppl 2:i1-i39).",
@@ -151,20 +152,25 @@ topic("osmotherapy", "Neurocritical care", "Osmotherapy: mannitol and hypertonic
 # ---------------------------------------------------------------------------------------------- bleeding / reversal
 topic("reversal", "Neurocritical care", "Antithrombotic reversal and tranexamic acid",
       "Reversal of anticoagulants and antiplatelets in intracranial haemorrhage, and tranexamic acid after head injury.",
-      [P("Vitamin K antagonist with INR 1.4 or more: vitamin K 10 mg IV plus 3- or 4-factor prothrombin complex concentrate (PCC), preferred over fresh frozen plasma.", ["frontera2016"]),
+      [P("Vitamin K antagonist with INR 2.0 or more: 4-factor prothrombin complex concentrate (PCC) is recommended over fresh frozen plasma. With INR 1.3 to 1.9, PCC may be reasonable. Give vitamin K 10 mg IV once, straight after the factor replacement.", ["aha_ich26"]),
+       P("Timing: start reversal within 60 minutes of arrival when it is indicated.", ["aha_ich26"]),
        P("Dabigatran: idarucizumab 5 g IV. If unavailable, or for other direct thrombin inhibitors, activated PCC or 4-factor PCC 50 units/kg.", ["frontera2016"]),
-       P("Factor Xa inhibitors (apixaban, rivaroxaban, edoxaban): a specific reversal agent where available, or 4-factor PCC / activated PCC 50 units/kg.", ["frontera2016"]),
-       P("Antiplatelets: platelet transfusion is not routinely recommended; it may be considered before neurosurgery. Desmopressin 0.4 mcg/kg IV once may be considered.", ["frontera2016"], check="Antiplatelet recommendations summarised from secondary sources; confirm the exact wording in the guideline."),
+       P("Factor Xa inhibitors (apixaban, rivaroxaban, edoxaban): 4-factor PCC is suggested over andexanet in both spontaneous and traumatic bleeding (2026 update). Studies used 25 to 50 units/kg; the 2016 guideline used 50 units/kg.", ["ncs_rev26", "aha_ich26", "frontera2016"]),
+       P("Antiplatelet, no surgery planned: do not transfuse platelets in spontaneous ICH; it caused harm.", ["ncs_rev26", "aha_ich26"]),
+       P("On aspirin and going for neurosurgery for spontaneous ICH: platelet transfusion is suggested. In traumatic bleeding the 2026 update makes no recommendation either way.", ["ncs_rev26", "aha_ich26"]),
+       P("Desmopressin for antiplatelet bleeding: benefit is uncertain, and the 2026 update makes no recommendation. The 2016 guideline used 0.4 mcg/kg IV once.", ["ncs_rev26", "aha_ich26", "frontera2016"]),
+       P("Traumatic intracranial bleeding with a clotting problem: treatment guided by viscoelastic tests (TEG or ROTEM) is suggested where they are available.", ["ncs_rev26"]),
        P("Traumatic brain injury within 3 hours (CRASH-3): tranexamic acid 1 g IV over 10 minutes, then 1 g over 8 hours. Benefit is greatest when given early.", ["crash3"])],
       [T("Quick table", ["Drug", "Reversal (as in the cited guideline)"],
-         [["Warfarin (INR ≥1.4)", "Vitamin K 10 mg IV + PCC (3- or 4-factor)"],
+         [["Warfarin, INR 2.0 or more", "4-factor PCC, then vitamin K 10 mg IV once"],
+          ["Warfarin, INR 1.3–1.9", "PCC may be reasonable, with vitamin K 10 mg IV"],
           ["Dabigatran", "Idarucizumab 5 g IV"],
-          ["Apixaban, rivaroxaban, edoxaban", "Specific reversal agent, or 4F-PCC / aPCC 50 units/kg"],
+          ["Apixaban, rivaroxaban, edoxaban", "4-factor PCC, suggested over andexanet"],
           ["Unfractionated heparin", "Protamine (dose by heparin given in the previous hours)"],
-          ["Aspirin, P2Y12 inhibitors", "Desmopressin 0.4 mcg/kg may be considered; platelets mainly before surgery"],
-          ["TBI ≤3 h from injury", "Tranexamic acid 1 g over 10 min, then 1 g over 8 h"]], ["frontera2016", "crash3"])],
+          ["Aspirin, P2Y12 inhibitors", "No platelets unless on aspirin and going for neurosurgery; desmopressin uncertain"],
+          ["TBI ≤3 h from injury", "Tranexamic acid 1 g over 10 min, then 1 g over 8 h"]], ["aha_ich26", "ncs_rev26", "frontera2016", "crash3"])],
       ["PCC dosing differs by product and INR: follow the product information and local protocol.", "Recheck INR or anti-Xa activity after reversal; thrombotic risk follows reversal."],
-      ["frontera2016", "crash3"], keywords=["reversal", "warfarin", "pcc", "vitamin k", "dabigatran", "idarucizumab", "apixaban", "rivaroxaban", "andexanet", "tranexamic", "txa", "protamine", "desmopressin", "platelet"])
+      ["aha_ich26", "ncs_rev26", "frontera2016", "crash3"], keywords=["reversal", "warfarin", "pcc", "vitamin k", "dabigatran", "idarucizumab", "apixaban", "rivaroxaban", "andexanet", "tranexamic", "txa", "protamine", "desmopressin", "platelet"])
 
 # ---------------------------------------------------------------------------------------------- cerebrovascular
 topic("cerebrovascular", "Neurology & stroke", "Cerebrovascular: nimodipine, blood pressure and thrombolysis",
@@ -199,7 +205,7 @@ topic("sodium", "Neurocritical care", "Severe symptomatic hyponatraemia",
        P("Limit the rise to 10 mmol/L in the first 24 hours and 8 mmol/L in each 24 hours after that, to avoid osmotic demyelination.", ["hypona"]),
        P("After neurosurgery or SAH, distinguish SIADH from cerebral salt wasting by volume status: fluid restriction can harm a patient who is salt-wasting.", ["hypona"], check="The SIADH versus salt-wasting point is general teaching; the 2014 guideline does not address SAH specifically.")],
       [T("Correction limits", ["Period", "Maximum rise in sodium"], [["First 24 h", "10 mmol/L"], ["Each following 24 h", "8 mmol/L"]], ["hypona"])],
-      ["Check sodium at about 6 and 12 hours and daily until stable.", "If correction overshoots, seek senior advice: water or desmopressin may be used to slow it."],
+      ["Check sodium at about 6 and 12 hours and daily until stable.", "If sodium rises by more than 10 mmol/L in the first 24 hours, or 8 mmol/L in any later 24 hours, stop the active treatment and get expert help at once. Options are 10 mL/kg of electrolyte-free water (such as 5% glucose) over 1 hour, and desmopressin 2 micrograms IV, not repeated within 8 hours."],
       ["hypona"], keywords=["hyponatraemia", "hyponatremia", "sodium", "siadh", "cerebral salt wasting", "3% saline"])
 
 # ---------------------------------------------------------------------------------------------- antibiotic prophylaxis

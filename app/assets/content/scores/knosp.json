@@ -228,5 +228,61 @@
    ]
   }
  ],
- "itemType": "grade"
+ "itemType": "grade",
+ "outcomes": {
+  "title": "Complete removal at endoscopic surgery",
+  "cols": [
+   "Grade",
+   "Complete removal"
+  ],
+  "rows": [
+   {
+    "cells": [
+     "1",
+     "83%"
+    ],
+    "states": [
+     "s2"
+    ]
+   },
+   {
+    "cells": [
+     "2",
+     "71%"
+    ],
+    "states": [
+     "s3"
+    ]
+   },
+   {
+    "cells": [
+     "3A",
+     "85%"
+    ],
+    "states": [
+     "s4"
+    ]
+   },
+   {
+    "cells": [
+     "3B",
+     "64%"
+    ],
+    "states": [
+     "s5"
+    ]
+   },
+   {
+    "cells": [
+     "4",
+     "0%"
+    ],
+    "states": [
+     "s6"
+    ]
+   }
+  ],
+  "source": "Micko 2015, 137 patients",
+  "note": "One centre; results depend on the surgeon."
+ }
 }

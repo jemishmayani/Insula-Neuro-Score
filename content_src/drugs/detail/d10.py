@@ -98,7 +98,7 @@ DETAIL = {
         "summary": "Butyrophenone dopamine antagonist used in low doses to prevent and treat postoperative nausea and vomiting. A boxed warning on QT prolongation limits its use; not widely marketed in India.",
         "adult": [
             {"for": "Postoperative nausea and vomiting", "routes": [
-                {"route": "IV or IM", "lines": ["Label: maximum initial dose 2.5 mg; further 1.25 mg doses only with caution", "Consensus PONV guidelines use 0.625 to 1.25 mg IV at the end of surgery", "Obtain a 12-lead ECG first; do not give if the QTc is prolonged"]},
+                {"route": "IV or IM", "lines": ["Label: maximum initial dose 2.5 mg; further 1.25 mg doses only with caution", "Prevention (2026 consensus): 0.625 mg IV at the end of surgery", "Obtain a 12-lead ECG first; do not give if the QTc is prolonged"]},
             ]},
             {"for": "Older or debilitated patients", "routes": [
                 {"route": "IV or IM", "lines": ["Start with a reduced dose; age over 65 adds to QT risk"]},
@@ -125,15 +125,15 @@ DETAIL = {
         "boxed": ["QT prolongation and torsades de pointes, some fatal. ECG before every dose; avoid with prolonged QTc; monitor ECG for 2 to 3 hours after. Reserve for patients who fail other treatments."],
         "admin": ["Give slowly IV or deep IM", "Have fluids and other measures ready for hypotension; avoid adrenaline, which may lower pressure further"],
         "monitor": ["12-lead ECG before, and continuous ECG for 2 to 3 hours after", "Potassium and magnesium", "Blood pressure and level of sedation", "Extrapyramidal signs and temperature"],
-        "refs": ["r3a_droperidol", "p3_gan2020"],
-        "check": ["The 0.625 to 1.25 mg end-of-surgery dose is from the 2020 consensus PONV guideline, not the US label; check the current fifth consensus (2026)", "Availability in India is limited; confirm a local source before relying on it"],
+        "refs": ["r3a_droperidol", "p3_gan2026"],
+        "check": ["Availability in India is limited; confirm a local source before relying on it"],
     },
 
     "granisetron": {
         "summary": "Long-acting 5-HT3 antagonist antiemetic used to prevent and treat postoperative nausea and vomiting, including after craniotomy, and chemotherapy-induced nausea. Available in India as injection and tablets.",
         "adult": [
             {"for": "Postoperative nausea and vomiting", "routes": [
-                {"route": "IV", "lines": ["Prevention: 1 mg over 30 seconds before induction or before reversal of anaesthesia", "Treatment: 1 mg over 30 seconds", "Consensus guidelines give a range of 0.35 to 3 mg IV at the end of surgery"]},
+                {"route": "IV", "lines": ["Prevention: 1 mg over 30 seconds before induction or before reversal of anaesthesia", "Treatment: 1 mg over 30 seconds", "The 2026 consensus gives a range of 0.1 to 3 mg IV at the end of surgery"]},
             ]},
             {"for": "Chemotherapy-induced nausea and vomiting", "routes": [
                 {"route": "IV", "lines": ["10 micrograms/kg over 5 minutes, within 30 minutes before chemotherapy, on chemotherapy days only"]},
@@ -161,8 +161,8 @@ DETAIL = {
         "boxed": [],
         "admin": ["Give undiluted over 30 seconds for PONV", "For chemotherapy, may dilute in 20 to 50 mL saline or glucose 5% and infuse over 5 minutes", "Multi-dose vials contain parabens"],
         "monitor": ["ECG when QT risk factors are present", "Signs of serotonin syndrome with other serotonergic drugs", "Bowel sounds and distension after abdominal surgery"],
-        "refs": ["r3a_granisetron", "p3_gan2020"],
-        "check": ["The oral chemotherapy dose and the 0.35 to 3 mg PONV range are from general teaching and the 2020 consensus guideline rather than the cited injection label"],
+        "refs": ["r3a_granisetron", "p3_gan2026"],
+        "check": ["The oral chemotherapy dose is from general teaching rather than the cited injection label"],
     },
 
     "ticagrelor": {
@@ -475,6 +475,9 @@ DETAIL = {
                 {"route": "IV", "lines": ["1 mg/kg as needed for recrudescence; watch for 24 hours or more in critical care"]},
                 {"route": "Oral (US label)", "lines": ["4 to 8 mg/kg/day in 4 divided doses for 1 to 3 days"]},
             ]},
+            {"for": "Severe neuroleptic malignant syndrome (off-label)", "routes": [
+                {"route": "IV", "lines": ["1 to 2.5 mg/kg first dose", "Then 1 mg/kg every 6 hours if fever and rigidity settle quickly; taper or change to oral over the next days", "Useful only with extreme fever, rigidity and hypermetabolism; stopping too early lets symptoms return"]},
+            ]},
         ],
         "paeds": [
             {"for": "Malignant hyperthermia crisis", "routes": [
@@ -497,7 +500,7 @@ DETAIL = {
         "boxed": [],
         "admin": ["Mix each 20 mg vial with 60 mL water for injection without preservative; shake until clear", "Never mix with saline or glucose 5%", "Assign several people to reconstitute; it is slow and labour intensive", "Give into a large, free-flowing vein; protect from light and use within 6 hours", "Ryanodex 250 mg vials need only 5 mL water"],
         "monitor": ["End-tidal CO2, minute ventilation, heart rate and core temperature", "Arterial gases, potassium, CK (peaks at 12 to 24 hours), urine myoglobin and coagulation", "Urine output above 1 mL/kg/hour", "Liver enzymes after repeated doses"],
-        "refs": ["r3a_dantrolene", "d10_dantrium_uk", "d10_aoa_mh2021", "p3_hopkins2021", "r3a_mhaus"],
+        "refs": ["p3_strawn2007", "r3a_dantrolene", "d10_dantrium_uk", "d10_aoa_mh2021", "p3_hopkins2021", "r3a_mhaus"],
         "check": ["Availability of dantrolene in Indian hospitals is variable; each theatre suite should confirm its stock (MH guidelines suggest about 36 vials of 20 mg)"],
     },
 
@@ -505,7 +508,7 @@ DETAIL = {
         "summary": "Intravenous 20% fat emulsion used as the antidote for local anaesthetic systemic toxicity (LAST), relevant to scalp blocks and pin-site infiltration in neurosurgery, and as an energy source in parenteral nutrition.",
         "adult": [
             {"for": "Local anaesthetic systemic toxicity with arrest or instability", "routes": [
-                {"route": "IV, 20% emulsion", "lines": ["Bolus 1.5 mL/kg over 2 to 3 minutes (about 100 mL for 70 kg)", "Then infuse 15 mL/kg/hour", "Still unstable at 5 minutes: repeat the bolus at 5 and 10 minutes (3 boluses at most) and double the infusion to 30 mL/kg/hour", "Maximum cumulative dose 12 mL/kg"]},
+                {"route": "IV, 20% emulsion", "lines": ["Bolus 1.5 mL/kg over 2 to 3 minutes", "Over 70 kg: about 100 mL bolus, then about 250 mL over 15 to 20 minutes (ASRA 2020)", "Then infuse 15 mL/kg/hour", "Still unstable at 5 minutes: repeat the bolus at 5 and 10 minutes (3 boluses at most) and double the infusion to 30 mL/kg/hour", "Maximum cumulative dose 12 mL/kg"]},
             ]},
             {"for": "Parenteral nutrition", "routes": [
                 {"route": "IV infusion", "lines": ["Usually up to 1 g/kg/day of fat, maximum 2.5 g/kg/day", "Infuse slowly at first and watch for reactions"]},
@@ -570,7 +573,7 @@ DETAIL = {
         "admin": ["Start early, ideally before ageing occurs, after atropine and airway care", "Dilute in saline and infuse; use a slow 5-minute injection of 50 mg/mL only if infusion is not possible", "Continue supportive ventilation; the oxime does not replace it"],
         "monitor": ["Neck flexion power, breathing and need for ventilation", "Heart rate and blood pressure during infusion", "Red cell cholinesterase where available", "Watch for the intermediate syndrome 1 to 4 days after exposure"],
         "refs": ["r3a_protopam", "r3a_eddleston2009", "d10_pawar2006", "r3a_eyer2006", "p3_eddleston2008"],
-        "check": ["Pawar regimen details (2 g load, 1 g/hour for 48 hours, then 4-hourly) are from memory of the trial report; confirm against the paper", "Trials disagree on benefit; follow local poison centre advice"],
+        "check": ["Trials disagree on benefit; follow local poison centre advice"],
     },
 
     "anti-snake-venom": {

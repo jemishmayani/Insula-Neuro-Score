@@ -7,7 +7,8 @@
     {
      "route": "IV, 20% emulsion",
      "lines": [
-      "Bolus 1.5 mL/kg over 2 to 3 minutes (about 100 mL for 70 kg)",
+      "Bolus 1.5 mL/kg over 2 to 3 minutes",
+      "Over 70 kg: about 100 mL bolus, then about 250 mL over 15 to 20 minutes (ASRA 2020)",
       "Then infuse 15 mL/kg/hour",
       "Still unstable at 5 minutes: repeat the bolus at 5 and 10 minutes (3 boluses at most) and double the infusion to 30 mL/kg/hour",
       "Maximum cumulative dose 12 mL/kg"

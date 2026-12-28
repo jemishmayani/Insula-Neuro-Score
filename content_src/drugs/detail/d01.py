@@ -124,6 +124,9 @@ DETAIL = {
             {"for": "Postoperative nausea and vomiting prophylaxis", "routes": [
                 {"route": "IV", "lines": ["4 to 8 mg at induction"]},
             ]},
+            {"for": "Acute migraine in the emergency department, to stop it returning", "routes": [
+                {"route": "IV", "lines": ["Single dose with the acute treatment (AHS 2016, Level B); trials used 8 to 24 mg"]},
+            ]},
         ],
         "paeds": [
             {"for": "Bacterial meningitis", "routes": [
@@ -152,7 +155,7 @@ DETAIL = {
         "boxed": [],
         "admin": ["IV as a slow bolus, or diluted in sodium chloride 0.9% or glucose 5%; also IM or oral at the same dose", "Give the last dose by mid-afternoon to limit insomnia", "Not approved for epidural injection: serious neurological events reported"],
         "monitor": ["Capillary glucose, at least daily on high doses", "Blood pressure and fluid balance", "Mood, sleep and behaviour", "Signs of infection", "Muscle strength and bone health on long courses"],
-        "refs": ["d01_dexa_dm", "cns_mets", "degans", "ab_idsa2017", "d01_thwaites2004", "r3n_icmr_tbm", "d01_gan2020", "dexcsdh", "btf4", "liu2013"],
+        "refs": ["mi_orr2016", "d01_dexa_dm", "cns_mets", "degans", "ab_idsa2017", "d01_thwaites2004", "r3n_icmr_tbm", "d01_gan2020", "dexcsdh", "btf4", "liu2013"],
         "check": ["Tuberculous meningitis taper is from the Thwaites trial; confirm the current ICMR workflow regimen", "Paediatric PONV dose and maximum rest on the consensus guideline tables", "Croup dose range rests on paediatric practice"],
     },
     "methylprednisolone": {

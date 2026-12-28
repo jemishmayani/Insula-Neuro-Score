@@ -134,8 +134,5 @@
   "frontera2016",
   "ismp_txa"
  ],
- "check": [
-  "WHO PPH dose and second-dose rule recalled from the guideline; full text not opened",
-  "TXA dose for thrombolysis-related ICH is from the NCS 2016 guideline as summarised elsewhere"
- ]
+ "check": []
 }

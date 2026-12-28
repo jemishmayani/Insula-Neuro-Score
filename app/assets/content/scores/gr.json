@@ -14,7 +14,7 @@
  "scoringRules": [],
  "consistencyRules": [],
  "commonErrors": [
-  "Silently choosing the better or poorer class when PTA and SDS disagree.",
+  "Taking the better of PTA and SDS when they disagree.",
   "Not stating which frequencies make up the PTA.",
   "Mixing Gardner-Robertson classes with AAO-HNS classes."
  ],
@@ -35,7 +35,7 @@
  ],
  "version": {
   "label": "Gardner-Robertson modified hearing classification (1988)",
-  "detail": "Class from pure-tone average (PTA) and speech discrimination score (SDS). I 0–30 dB / 70–100%; II 31–50 dB / 50–69%; III 51–90 dB / 5–49%; IV 91 dB to maximum / 1–4%; V not testable / 0%. The AAO-HNS (1995) A–D hearing classes are a different system and are not combined."
+  "detail": "Class from pure-tone average (PTA) and speech discrimination score (SDS); if they differ, the class of the poorer one. I 0–30 dB / 70–100%; II 31–50 dB / 50–69%; III 51–90 dB / 5–49%; IV 91 dB to maximum / 1–4%; V not testable / 0%. The AAO-HNS (1995) A–D hearing classes are a different system and are not combined."
  },
  "purpose": "Classifies hearing in the affected ear, mainly in vestibular schwannoma, using audiometry.",
  "intendedPopulation": "Patients with vestibular schwannoma or other cerebellopontine angle lesions, with pure-tone and speech audiometry.",
@@ -45,9 +45,9 @@
   "meter": false
  },
  "calculatorNotice": {
-  "tone": "warning",
+  "tone": "info",
   "title": "When PTA and SDS disagree",
-  "message": "Published descriptions disagree on which class to use when PTA and SDS fall in different classes (some use the better, others the poorer). The app does not choose: it reports both classes."
+  "message": "The class is taken from the poorer of the two, as the original paper says. Some later reviews describe the opposite rule, so state both values in your note."
  },
  "inputDefinitions": [
   {
@@ -130,19 +130,15 @@
  ],
  "calculationMethod": {
   "type": "expression",
-  "expression": "pta == sds ? pta : 0",
+  "expression": "max(pta, sds)",
   "range": {
-   "min": 0,
+   "min": 1,
    "max": 5
   },
-  "display": "{total == 0 ? 'Discordant' : 'Class ' + roman(total)}",
-  "share": "Gardner-Robertson {total == 0 ? 'discordant (PTA class ' + roman(pta) + ', SDS class ' + roman(sds) + ')' : 'class ' + roman(total)}"
+  "display": "Class {roman(total)}",
+  "share": "Gardner-Robertson class {roman(total)} (PTA class {roman(pta)}, SDS class {roman(sds)})"
  },
  "interpretationRules": [
-  {
-   "when": "total == 0",
-   "state": "disc"
-  },
   {
    "when": "total == 1",
    "state": "c1"
@@ -166,13 +162,6 @@
  ],
  "resultStates": [
   {
-   "id": "disc",
-   "tone": "informational",
-   "label": "Discordant: PTA class {roman(pta)}, SDS class {roman(sds)}",
-   "summary": "PTA and SDS fall in different classes.",
-   "detail": "Sources apply different rules in this situation, so no single class is assigned. Report both values, and the rule used if your service has one."
-  },
-  {
    "id": "c1",
    "tone": "favorable",
    "label": "Class I: good to excellent",
@@ -184,7 +173,7 @@
    "id": "c2",
    "tone": "low",
    "label": "Class II: serviceable",
-   "summary": "PTA 31–50 dB and SDS 50–69%.",
+   "summary": "PTA 31–50 dB or SDS 50–69%, whichever is poorer.",
    "range": "II",
    "detail": "Classes I–II are usually described as serviceable hearing."
   },
@@ -192,14 +181,14 @@
    "id": "c3",
    "tone": "moderate",
    "label": "Class III: non-serviceable",
-   "summary": "PTA 51–90 dB and SDS 5–49%.",
+   "summary": "PTA 51–90 dB or SDS 5–49%, whichever is poorer.",
    "range": "III"
   },
   {
    "id": "c4",
    "tone": "high",
    "label": "Class IV: poor",
-   "summary": "PTA 91 dB to maximum and SDS 1–4%.",
+   "summary": "PTA 91 dB to maximum or SDS 1–4%, whichever is poorer.",
    "range": "IV",
    "detail": "Assess with the full audiological picture according to the clinical situation; describes hearing in the tested ear only."
   },
@@ -207,7 +196,7 @@
    "id": "c5",
    "tone": "high",
    "label": "Class V: none",
-   "summary": "PTA not testable and SDS 0%.",
+   "summary": "PTA not testable or SDS 0%.",
    "range": "V",
    "detail": "Assess with the full audiological picture according to the clinical situation; describes hearing in the tested ear only."
   }
@@ -223,9 +212,9 @@
  ],
  "clinicalInsights": [
   {
-   "when": "total == 0",
+   "when": "pta != sds",
    "importance": "major",
-   "text": "Discordant PTA and SDS: report both classes rather than one."
+   "text": "PTA and SDS fall in different classes: the poorer one sets the class. Record both values."
   },
   {
    "text": "State the frequencies used for the PTA; definitions differ between studies."
@@ -234,7 +223,7 @@
  "limitations": [
   {
    "importance": "major",
-   "text": "No agreed rule when PTA and SDS fall in different classes."
+   "text": "Later reviews disagree on the rule when PTA and SDS differ; this app follows the 1988 paper."
   },
   "Does not capture tinnitus, vestibular function or subjective hearing handicap."
  ],
@@ -260,7 +249,7 @@
  "guideSections": {
   "what": "A five-class hearing classification (I–V) from pure-tone average and speech discrimination.",
   "whenToUse": "Reporting hearing before and after treatment of vestibular schwannoma and other cerebellopontine angle lesions.",
-  "howToPerform": "Obtain pure-tone and speech audiometry for the affected ear. Select the PTA band and the SDS band. If both are in the same class, that is the class; if not, report both.",
+  "howToPerform": "Obtain pure-tone and speech audiometry for the affected ear. Select the PTA band and the SDS band. If they fall in different classes, the poorer one sets the class.",
   "clinicalContext": "A reporting classification; treatment decisions consider tumour size, growth, symptoms and patient preference."
  },
  "sources": [

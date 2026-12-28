@@ -244,6 +244,7 @@
   var dockRaf = 0;
   function dockUpdate() {
     dockRaf = 0;
+    document.body.classList.toggle("is-scrolled", window.scrollY > 6);
     var bar = document.querySelector("main .searchbar, .hero .searchbar"), docks = document.querySelectorAll(".search-dock"), mini = document.querySelector(".mini-bar");
     if (!bar) return;
     var top = (document.querySelector(".appbar:not(.hero)") || { getBoundingClientRect: function () { return { bottom: 0 }; } }).getBoundingClientRect().bottom;
@@ -263,14 +264,28 @@
     var m = document.getElementById("main");
     if (!m || !m.animate || (reduceMotion && reduceMotion.matches)) return;
     if (/^#\/calculate\/s\//.test(location.hash)) dir = 0;   // calculators: a moving parent would carry the pinned result bar with it: fade instead
-    m.animate(dir ? [{ opacity: 0.2, transform: "translateX(" + dir * 28 + "px)" }, { opacity: 1, transform: "none" }] : [{ opacity: 0.2 }, { opacity: 1 }],
-      { duration: dir ? 200 : 140, easing: "cubic-bezier(.2, 0, 0, 1)" });
+    m.animate(dir ? [{ opacity: 0, transform: "translateX(" + dir * 32 + "px)" }, { opacity: 1, offset: 0.45 }, { opacity: 1, transform: "none" }] : [{ opacity: 0 }, { opacity: 1 }],
+      { duration: dir ? 280 : 160, easing: "cubic-bezier(.05, .7, .1, 1)" });
+  }
+  /* The gold mark in the bottom bar glides from the tab you left to the tab you opened (side rail: up or down). */
+  var navAt = null;
+  function glideNav() {
+    var el = document.querySelector('.bottomnav a[aria-current="page"] .indicator'), was = navAt; if (!el) { navAt = null; return; }
+    var tab = el.parentNode.getAttribute("data-tab"); if (was && was.tab === tab && was.w === innerWidth) return;   // same tab: nothing to measure
+    var r = el.getBoundingClientRect(); navAt = { tab: tab, x: r.left, y: r.top, w: innerWidth };
+    if (!was || was.w !== innerWidth || !el.animate || (reduceMotion && reduceMotion.matches)) return;
+    el.classList.add("is-gliding");
+    var done = function () { el.classList.remove("is-gliding"); };
+    try { var a = el.animate([{ transform: "translate(" + (was.x - r.left) + "px, " + (was.y - r.top) + "px)" }, { transform: "none" }], { duration: 340, easing: "cubic-bezier(.2, 0, 0, 1)", pseudoElement: "::before" });
+      a.onfinish = a.oncancel = done; } catch (e) { done(); }
+    setTimeout(done, 460);
   }
   function haptic() { try { if (window.Android && window.Android.haptic) window.Android.haptic(); } catch (e) {} }
   function paint(html, opts) {
     var prevFocusAct = null, moved = location.hash !== lastPainted, dir = goingBack ? -1 : tabTap ? 0 : 1;
     root.innerHTML = '<div class="shell">' + html + "</div>";
     if (moved && lastPainted !== null) slideIn(dir);
+    glideNav();
     lastPainted = location.hash; tabTap = false;
     document.title = (opts && opts.title ? opts.title + " · " : "") + "Insula Neuro Score";
     document.body.classList.remove("has-result-bar");
@@ -897,7 +912,7 @@
     paint(frame({ title: page.title, tab: "", back: true, noSettings: true, body: body }), { title: page.title, focusMain: false });
   }
   /* ---------------- About: version, update check, contents ---------------- */
-  var APP_VERSION = "0.38.0";   // fallback when the page runs outside the Android app; tools/consistency_check.py keeps it equal to the manifest
+  var APP_VERSION = "0.39.0";   // fallback when the page runs outside the Android app; tools/consistency_check.py keeps it equal to the manifest
   var REPO = "jemishmayani/Insula-Neuro-Score", RELEASES_URL = "https://github.com/" + REPO + "/releases";
   var UPDATE = { state: "idle" };   // idle | checking | latest | available | error (memory only)
   function appVersion() { try { var v = window.Android && window.Android.appVersion && window.Android.appVersion(); if (v) return String(v); } catch (e) {} return APP_VERSION; }
@@ -1348,6 +1363,9 @@
         Store.prune(c.scores.map(function (s) { return s.id; }), c.categories.map(function (x) { return x.id; }));
         if (!location.hash || location.hash === "#" || location.hash === "#/") location.replace(startHash());
         render();
+        // Once the first screen is up and the phone is idle, read the drugs and protocols so those tabs open at once.
+        var warm = function () { window.Drugs.load(loadJSON).catch(function () {}); };
+        setTimeout(function () { if (window.requestIdleCallback) window.requestIdleCallback(warm, { timeout: 4000 }); else warm(); }, 1500);
       })
       .catch(function (e) {
         root.innerHTML = '<div class="shell">' + UI.AppBar({ title: "Insula Neuro Score", brand: true }) + '<main class="content">' +

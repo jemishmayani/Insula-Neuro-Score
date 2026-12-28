@@ -1,5 +1,5 @@
 {
- "version": "2026-12-14",
+ "version": "2026-12-29",
  "clusters": [
   {
    "id": "stroke",
@@ -7,6 +7,7 @@
    "glyph": "stroke",
    "topics": [
     "ais-reperfusion",
+    "stroke-early-care",
     "ich-management",
     "sah-management",
     "cvt",
@@ -56,8 +57,10 @@
     "meningitis",
     "encephalitis",
     "tb-meningitis",
+    "crypto-meningitis",
     "neurocysticercosis",
     "tetanus",
+    "vancomycin-levels",
     "prophylaxis"
    ]
   },
@@ -73,7 +76,7 @@
   },
   {
    "id": "sodium",
-   "title": "Sodium, electrolytes and steroids",
+   "title": "Sodium, hormones and steroids",
    "glyph": "flask",
    "topics": [
     "sodium",
@@ -81,7 +84,8 @@
     "electrolytes",
     "steroids",
     "steroid-cover",
-    "pituitary-apoplexy"
+    "pituitary-apoplexy",
+    "prolactinoma"
    ]
   },
   {
@@ -120,6 +124,7 @@
     "pd-treatment",
     "pd-nbm",
     "neuropathic-spasticity",
+    "bells-palsy",
     "wernicke",
     "wilson"
    ]
@@ -210,11 +215,12 @@
   "v_who_men25": "World Health Organization. WHO guidelines on meningitis diagnosis, treatment and care. Geneva: WHO; 2025.",
   "v_ucd_ivt": "UC Davis Health. Adult meningitis guideline: intraventricular dosing table and drain-output schedule, after IDSA 2017.",
   "v_garcia2014": "Garcia HH, Gonzales I, Lescano AG, et al. Efficacy of combined antiparasitic therapy with praziquantel and albendazole for neurocysticercosis: a double-blind, randomised controlled trial. Lancet Infect Dis. 2014;14(8):687-695.",
-  "aha_ich26": "American Heart Association/American Stroke Association. 2026 Guideline for the management of spontaneous intracerebral hemorrhage. Stroke. 2026. doi:10.1161/STR.0000000000000541.",
+  "aha_ich26": "Ziai WC, et al. 2026 Guideline for the management of spontaneous intracerebral hemorrhage: a guideline from the American Heart Association/American Stroke Association. Stroke. 2026. doi:10.1161/STR.0000000000000541.",
   "v_snis_mma": "Society of NeuroInterventional Surgery Standards and Guidelines Committee. Current state of the field and recommendations for middle meningeal artery embolization in chronic subdural hematoma (endorsed by ANZSNR and ESMINT).",
   "v_napse": "Ministry of Health and Family Welfare, Government of India. National Action Plan for Prevention and Control of Snakebite Envenoming (NAPSE). National Centre for Disease Control.",
+  "ncs_rev26": "Caylor Vallejo M, Kennedy LS, Dengler B, et al. Treatment of antithrombotic-associated intracranial hemorrhage in adults: a focused guideline update from the Neurocritical Care Society and the Society of Critical Care Medicine. Neurocrit Care. 2026. doi:10.1007/s12028-026-02601-4 (read as the accepted preprint).",
   "aha_ich": "Greenberg SM, Ziai WC, Cordonnier C, et al. 2022 Guideline for the management of patients with spontaneous intracerebral hemorrhage. Stroke. 2022;53(7):e282-e361.",
-  "aha_ais": "Prabhakaran S, Gonzalez NR, Zachrison KS, et al. 2026 Guideline for the early management of patients with acute ischemic stroke. Stroke. 2026 (published 26 January 2026).",
+  "aha_ais": "Prabhakaran S, Gonzalez NR, Zachrison KS, et al. 2026 Guideline for the early management of patients with acute ischemic stroke. Stroke. 2026;57:e316-e436. doi:10.1161/STR.0000000000000513.",
   "ean_gbs": "van Doorn PA, Van den Bergh PYK, Hadden RDM, et al. European Academy of Neurology/Peripheral Nerve Society guideline on diagnosis and treatment of Guillain-Barré syndrome. Eur J Neurol. 2023;30(12):3646-3674.",
   "mg_consensus": "Narayanaswami P, Sanders DB, Wolfe G, et al. International consensus guidance for management of myasthenia gravis: 2020 update. Neurology. 2021;96(3):114-122.",
   "hypona": "Spasovski G, Vanholder R, Allolio B, et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol. 2014;170(3):G1-G47 (also Nephrol Dial Transplant. 2014;29 Suppl 2:i1-i39).",
@@ -807,6 +813,7 @@
   "p4_talke2014": "Talke PO, Sharma D, Heyer EJ, et al. Society for Neuroscience in Anesthesiology and Critical Care expert consensus statement: anesthetic management of endovascular treatment for acute ischemic stroke. J Neurosurg Anesthesiol. 2014;26(2):95-108.",
   "p4_schonenberger2019": "Schönenberger S, Hendén PL, Simonsen CZ, et al. Association of general anesthesia vs procedural sedation with functional outcome among patients with acute ischemic stroke undergoing thrombectomy: a systematic review and meta-analysis (SIESTA, ANSTROKE, GOLIATH). JAMA. 2019;322(13):1283-1293.",
   "p4_macdonald2013": "Macdonald DB, Skinner S, Shils J, Yingling C; American Society of Neurophysiological Monitoring. Intraoperative motor evoked potential monitoring: a position statement by the American Society of Neurophysiological Monitoring. Clin Neurophysiol. 2013;124(12):2291-2316.",
+  "p6_who_crypto": "World Health Organization. Guidelines for diagnosing, preventing and managing cryptococcal disease among adults, adolescents and children living with HIV. Geneva: WHO; 2022.",
   "d01_mannitol_dm": "Mannitol injection (Osmitrol) prescribing information. DailyMed, US National Library of Medicine; label revised 2023.",
   "d01_dexa_dm": "Dexamethasone sodium phosphate injection prescribing information, Fresenius Kabi USA, revised Oct 2024 (DailyMed setid 4fedef4f-ec96-4f36-b2f0-01e243e3b89e).",
   "d01_solumedrol_pi": "Solu-Medrol (methylprednisolone sodium succinate for injection) prescribing information, Pfizer (pfizermedical.com), accessed Dec 2026.",
@@ -2141,9 +2148,15 @@
    "summary": "Reversal of anticoagulants and antiplatelets in intracranial haemorrhage, and tranexamic acid after head injury.",
    "points": [
     {
-     "text": "Vitamin K antagonist with INR 1.4 or more: vitamin K 10 mg IV plus 3- or 4-factor prothrombin complex concentrate (PCC), preferred over fresh frozen plasma.",
+     "text": "Vitamin K antagonist with INR 2.0 or more: 4-factor prothrombin complex concentrate (PCC) is recommended over fresh frozen plasma. With INR 1.3 to 1.9, PCC may be reasonable. Give vitamin K 10 mg IV once, straight after the factor replacement.",
      "src": [
-      "frontera2016"
+      "aha_ich26"
+     ]
+    },
+    {
+     "text": "Timing: start reversal within 60 minutes of arrival when it is indicated.",
+     "src": [
+      "aha_ich26"
      ]
     },
     {
@@ -2153,17 +2166,40 @@
      ]
     },
     {
-     "text": "Factor Xa inhibitors (apixaban, rivaroxaban, edoxaban): a specific reversal agent where available, or 4-factor PCC / activated PCC 50 units/kg.",
+     "text": "Factor Xa inhibitors (apixaban, rivaroxaban, edoxaban): 4-factor PCC is suggested over andexanet in both spontaneous and traumatic bleeding (2026 update). Studies used 25 to 50 units/kg; the 2016 guideline used 50 units/kg.",
      "src": [
+      "ncs_rev26",
+      "aha_ich26",
       "frontera2016"
      ]
     },
     {
-     "text": "Antiplatelets: platelet transfusion is not routinely recommended; it may be considered before neurosurgery. Desmopressin 0.4 mcg/kg IV once may be considered.",
+     "text": "Antiplatelet, no surgery planned: do not transfuse platelets in spontaneous ICH; it caused harm.",
      "src": [
+      "ncs_rev26",
+      "aha_ich26"
+     ]
+    },
+    {
+     "text": "On aspirin and going for neurosurgery for spontaneous ICH: platelet transfusion is suggested. In traumatic bleeding the 2026 update makes no recommendation either way.",
+     "src": [
+      "ncs_rev26",
+      "aha_ich26"
+     ]
+    },
+    {
+     "text": "Desmopressin for antiplatelet bleeding: benefit is uncertain, and the 2026 update makes no recommendation. The 2016 guideline used 0.4 mcg/kg IV once.",
+     "src": [
+      "ncs_rev26",
+      "aha_ich26",
       "frontera2016"
-     ],
-     "check": "Antiplatelet recommendations summarised from secondary sources; confirm the exact wording in the guideline."
+     ]
+    },
+    {
+     "text": "Traumatic intracranial bleeding with a clotting problem: treatment guided by viscoelastic tests (TEG or ROTEM) is suggested where they are available.",
+     "src": [
+      "ncs_rev26"
+     ]
     },
     {
      "text": "Traumatic brain injury within 3 hours (CRASH-3): tranexamic acid 1 g IV over 10 minutes, then 1 g over 8 hours. Benefit is greatest when given early.",
@@ -2181,8 +2217,12 @@
      ],
      "rows": [
       [
-       "Warfarin (INR ≥1.4)",
-       "Vitamin K 10 mg IV + PCC (3- or 4-factor)"
+       "Warfarin, INR 2.0 or more",
+       "4-factor PCC, then vitamin K 10 mg IV once"
+      ],
+      [
+       "Warfarin, INR 1.3–1.9",
+       "PCC may be reasonable, with vitamin K 10 mg IV"
       ],
       [
        "Dabigatran",
@@ -2190,7 +2230,7 @@
       ],
       [
        "Apixaban, rivaroxaban, edoxaban",
-       "Specific reversal agent, or 4F-PCC / aPCC 50 units/kg"
+       "4-factor PCC, suggested over andexanet"
       ],
       [
        "Unfractionated heparin",
@@ -2198,7 +2238,7 @@
       ],
       [
        "Aspirin, P2Y12 inhibitors",
-       "Desmopressin 0.4 mcg/kg may be considered; platelets mainly before surgery"
+       "No platelets unless on aspirin and going for neurosurgery; desmopressin uncertain"
       ],
       [
        "TBI ≤3 h from injury",
@@ -2206,6 +2246,8 @@
       ]
      ],
      "src": [
+      "aha_ich26",
+      "ncs_rev26",
       "frontera2016",
       "crash3"
      ]
@@ -2216,6 +2258,8 @@
     "Recheck INR or anti-Xa activity after reversal; thrombotic risk follows reversal."
    ],
    "src": [
+    "aha_ich26",
+    "ncs_rev26",
     "frontera2016",
     "crash3"
    ],
@@ -2492,7 +2536,7 @@
    ],
    "cautions": [
     "Check sodium at about 6 and 12 hours and daily until stable.",
-    "If correction overshoots, seek senior advice: water or desmopressin may be used to slow it."
+    "If sodium rises by more than 10 mmol/L in the first 24 hours, or 8 mmol/L in any later 24 hours, stop the active treatment and get expert help at once. Options are 10 mL/kg of electrolyte-free water (such as 5% glucose) over 1 hour, and desmopressin 2 micrograms IV, not repeated within 8 hours."
    ],
    "src": [
     "hypona"
@@ -3080,6 +3124,12 @@
      "text": "Lipid emulsion 20%: 1.5 mL/kg IV over 2–3 min, then 15 mL/kg/h; repeat the bolus at 5 and 10 min and double the infusion to 30 mL/kg/h if unstable; maximum cumulative 12 mL/kg.",
      "src": [
       "ga_aoa_last"
+     ]
+    },
+    {
+     "text": "Simple dose over 70 kg (ASRA 2020): about 100 mL over 2–3 min, then about 250 mL over 15–20 min. Continue for at least 15 min after the circulation is stable, then observe: 2 h after a seizure, 4–6 h after cardiovascular instability.",
+     "src": [
+      "ga_asra_last"
      ]
     },
     {
@@ -4226,7 +4276,7 @@
    "id": "delirium",
    "group": "Neurocritical care",
    "title": "Delirium and agitation",
-   "summary": "Look for the cause first; antipsychotics are not routine, and only for distress or danger.",
+   "summary": "Look for the cause first, mobilise and protect sleep; keep antipsychotics for distress or danger.",
    "points": [
     {
      "text": "Screen regularly with a validated tool such as CAM-ICU or ICDSC, and look for causes: pain, hypoxia, infection, drugs, withdrawal, retention and sleep loss.",
@@ -4235,9 +4285,16 @@
      ]
     },
     {
-     "text": "PADIS suggests not routinely using haloperidol or an atypical antipsychotic to treat or prevent delirium in critically ill adults.",
+     "text": "Antipsychotics as treatment: the 2025 guideline update makes no recommendation for or against them. The 2018 version suggested not using them routinely.",
      "src": [
+      "ga_padis2025",
       "op_padis"
+     ]
+    },
+    {
+     "text": "Early, more active mobilisation and rehabilitation is suggested for adults in ICU, and melatonin is suggested for sleep and delirium (2025 update).",
+     "src": [
+      "ga_padis2025"
      ]
     },
     {
@@ -4305,6 +4362,7 @@
     "Benzodiazepines can worsen delirium, except in alcohol or benzodiazepine withdrawal."
    ],
    "src": [
+    "ga_padis2025",
     "op_padis",
     "icu_devlin2010",
     "icu_haloperidol_uk",
@@ -4337,9 +4395,9 @@
    "summary": "When heparin can start after neurosurgery, ICH, SAH and spinal cord injury, and when anticoagulation can resume after ICH.",
    "points": [
     {
-     "text": "Use intermittent pneumatic compression from the day of admission in patients with ICH who cannot walk.",
+     "text": "Use intermittent pneumatic compression from the day of diagnosis in patients with ICH who cannot walk. Compression stockings alone do not help.",
      "src": [
-      "aha_ich"
+      "aha_ich26"
      ]
     },
     {
@@ -4352,7 +4410,7 @@
      "text": "ICH: low-dose heparin or enoxaparin 24–48 h from onset once the haematoma is stable and any coagulopathy is corrected.",
      "src": [
       "icu_ncs_vte",
-      "aha_ich"
+      "aha_ich26"
      ]
     },
     {
@@ -4362,11 +4420,16 @@
      ]
     },
     {
-     "text": "Atrial fibrillation after anticoagulant-associated ICH: restarting anticoagulation at about 7–8 weeks may be reasonable, weighing each patient's risks; left atrial appendage closure is an option when anticoagulation is not.",
+     "text": "Restarting after ICH, atrial fibrillation: a DOAC might be considered to prevent ischaemic events, but the net benefit and the best time are uncertain. How atrial appendage closure compares with a DOAC is not established. Decide with cardiology and stroke teams.",
      "src": [
-      "aha_ich"
-     ],
-     "check": "Summarised from the 2022 guideline; confirm the exact wording and class of recommendation."
+      "aha_ich26"
+     ]
+    },
+    {
+     "text": "Restarting after ICH, mechanical valve or LVAD: early restart at 6 to 14 days is reasonable.",
+     "src": [
+      "aha_ich26"
+     ]
     }
    ],
    "tables": [
@@ -4454,8 +4517,15 @@
      ]
     },
     {
+     "text": "Large vessel occlusion at 4.5–24 hours when thrombectomy is not possible: thrombolysis may be considered if imaging shows salvageable tissue, directed by someone with stroke expertise.",
+     "src": [
+      "aha_ais"
+     ]
+    },
+    {
      "text": "Blood pressure must be below 185/110 mmHg before thrombolysis and kept below 180/105 mmHg for 24 hours after it, usually with IV labetalol or nicardipine (doses on the blood pressure page).",
      "src": [
+      "aha_ais",
       "aha_ais2019"
      ]
     },
@@ -4466,12 +4536,22 @@
      ]
     },
     {
-     "text": "Thrombectomy 6–24 hours: selected patients who meet DAWN or DEFUSE 3 imaging criteria (strongest evidence 6–16 h). Basilar artery occlusion with NIHSS 10 or more: thrombectomy within 24 hours is strongly recommended. ASPECTS 3 to 5 at 6–24 hours: also recommended under age 80 without major mass effect (AHA 2026).",
+     "text": "Thrombectomy at 6–24 hours for ICA or M1 occlusion: recommended with pre-stroke mRS 0–1, NIHSS 6 or more and ASPECTS 6 or more. The 2026 recommendation no longer asks for the DAWN or DEFUSE 3 criteria. ASPECTS 3 to 5: also recommended under age 80 without major mass effect.",
      "src": [
-      "aha_ais2019",
       "aha_ais"
-     ],
-     "check": "The basilar and late-window imaging details come from a guideline summary; confirm in the full text."
+     ]
+    },
+    {
+     "text": "Basilar artery occlusion: thrombectomy within 24 hours is recommended with pre-stroke mRS 0–1, NIHSS 10 or more and pc-ASPECTS 6 or more. With NIHSS 6 to 9 the benefit is not established.",
+     "src": [
+      "aha_ais"
+     ]
+    },
+    {
+     "text": "Other groups within 6 hours, with ASPECTS 6 or more: thrombectomy is reasonable for pre-stroke mRS 2, and for a dominant proximal M2 occlusion, though the M2 benefit is uncertain. It is not recommended for other M2, distal MCA, ACA or PCA occlusions.",
+     "src": [
+      "aha_ais"
+     ]
     },
     {
      "text": "After thrombectomy, do not lower systolic pressure intensively to below 140 mmHg, even with full reperfusion: it did not help and may harm.",
@@ -4480,48 +4560,118 @@
      ]
     },
     {
-     "text": "Ask about lecanemab or another anti-amyloid antibody. ARIA can mimic a stroke, and fatal haemorrhage has followed thrombolysis in people taking one: get MRI and senior advice before giving a thrombolytic.",
+     "text": "Ask about lecanemab or another anti-amyloid antibody. ARIA can mimic a stroke, and fatal haemorrhage has followed thrombolysis in people taking one. AHA 2026 says to avoid thrombolysis in them.",
      "src": [
+      "aha_ais",
       "r7_leqembi"
      ]
     }
    ],
    "tables": [
     {
-     "title": "Thrombolysis: common reasons not to give it",
+     "title": "Thrombolysis: do not give",
      "cols": [
       "Area",
-      "Exclusion (AHA 2019 list)"
+      "AHA 2026"
      ],
      "rows": [
       [
        "Imaging",
-       "Any intracranial haemorrhage; extensive clear hypodensity"
+       "Acute intracranial haemorrhage; extensive clear hypodensity"
       ],
       [
-       "Recent events",
-       "Ischaemic stroke or significant head injury within 3 months; intracranial or spinal surgery within 3 months; GI bleed within 21 days"
+       "Injury or surgery",
+       "Moderate to severe head injury, or intracranial or spinal surgery, within 14 days; acute spinal cord injury within 3 months"
       ],
       [
        "Blood tests",
-       "Platelets under 100,000/mm³, INR over 1.7, aPTT over 40 s or PT over 15 s; glucose under 50 mg/dL (correct, then reassess)"
+       "Platelets under 100,000/mm³, INR over 1.7, aPTT over 40 s or PT over 15 s"
       ],
       [
-       "Anticoagulants",
-       "Treatment-dose LMWH within 24 h; a DOAC within 48 h unless specific tests are normal"
-      ],
-      [
-       "Other",
+       "Disease",
        "Infective endocarditis, aortic arch dissection, intra-axial brain tumour"
+      ],
+      [
+       "Anti-amyloid treatment",
+       "On an anti-amyloid antibody, or known ARIA: avoid"
       ]
      ],
      "src": [
-      "aha_ais2019"
+      "aha_ais"
      ],
-     "note": "Not a complete list: use the full guideline or your stroke protocol. Pending pharmacist review."
+     "note": "No recent warfarin or heparin: you can start before clotting results are back, and stop if they are abnormal. Pending pharmacist review."
     },
     {
-     "title": "Thrombectomy within 6 hours (AHA 2026)",
+     "title": "Thrombolysis: decide case by case",
+     "cols": [
+      "Situation",
+      "What to weigh (AHA 2026)"
+     ],
+     "rows": [
+      [
+       "DOAC within 48 hours",
+       "Safety unknown: last dose, kidney function, severity, whether thrombectomy is available"
+      ],
+      [
+       "Head injury or neurosurgery, 14 days to 3 months ago",
+       "Type and severity; ask the neurosurgical team"
+      ],
+      [
+       "Ischaemic stroke within 3 months",
+       "How recent and how large"
+      ],
+      [
+       "Previous intracerebral haemorrhage",
+       "Higher risk with amyloid angiopathy than with a treated cause"
+      ],
+      [
+       "GI or urinary bleeding within 21 days",
+       "Whether it has been treated; ask that specialty"
+      ],
+      [
+       "Major non-CNS trauma within 14 days, or surgery within 10 days",
+       "Site and surgical advice"
+      ],
+      [
+       "Pregnancy and after delivery",
+       "May be considered in moderate or severe stroke; ask obstetrics"
+      ],
+      [
+       "Lumbar puncture within 7 days",
+       "May be considered"
+      ]
+     ],
+     "src": [
+      "aha_ais"
+     ],
+     "note": "Not a complete list: see Table 8 of the guideline. Pending pharmacist review."
+    },
+    {
+     "title": "Thrombolysis: benefit usually outweighs risk",
+     "cols": [
+      "Situation",
+      "AHA 2026"
+     ],
+     "rows": [
+      [
+       "Neck artery dissection",
+       "Reasonably safe within 4.5 hours"
+      ],
+      [
+       "Unruptured aneurysm, moyamoya, extra-axial tumour",
+       "Should be considered"
+      ],
+      [
+       "Possible stroke mimic",
+       "Harm is low if there is no contraindication"
+      ]
+     ],
+     "src": [
+      "aha_ais"
+     ]
+    },
+    {
+     "title": "Thrombectomy: ICA or M1 occlusion (AHA 2026)",
      "cols": [
       "Criterion",
       "Threshold"
@@ -4544,12 +4694,12 @@
        "NIHSS 6 or more"
       ],
       [
-       "Core",
+       "Within 6 hours",
        "ASPECTS 3–10 (0–2: reasonable if under 80 without major mass effect)"
       ],
       [
-       "Timing",
-       "Groin puncture within 6 h of onset"
+       "6 to 24 hours",
+       "ASPECTS 6–10 (3–5: if under 80 without major mass effect)"
       ]
      ],
      "src": [
@@ -4558,8 +4708,8 @@
     }
    ],
    "cautions": [
-    "Check glucose before thrombolysis: hypoglycaemia mimics stroke.",
-    "Do not give antiplatelets or anticoagulants for 24 hours after thrombolysis; repeat imaging before starting them.",
+    "Check glucose before thrombolysis: hypoglycaemia mimics stroke. Treat a level below 60 mg/dL (3.3 mmol/L).",
+    "Antiplatelets and anticoagulants are usually held for 24 hours after thrombolysis, with repeat imaging before starting them.",
     "Angio-oedema and bleeding after thrombolysis need a local protocol, including cryoprecipitate and tranexamic acid."
    ],
    "src": [
@@ -5847,7 +5997,7 @@
      ]
     },
     {
-     "text": "NMS: stop the antipsychotic, cool and rehydrate, and give benzodiazepines; bromocriptine or dantrolene are used in moderate to severe cases, and ECT when drugs fail.",
+     "text": "NMS: stop the antipsychotic, cool and rehydrate, and give benzodiazepines; bromocriptine or amantadine are used in moderate cases, dantrolene is added in severe cases, and ECT is an option when drugs fail.",
      "src": [
       "p3_strawn2007"
      ],
@@ -5920,11 +6070,15 @@
       ],
       [
        "Bromocriptine (NMS)",
-       "2.5–5 mg orally or by NG tube every 8 h"
+       "2.5–5 mg orally or by NG tube every 8 h; up to 45 mg/day"
       ],
       [
-       "Dantrolene (NMS)",
-       "1–2.5 mg/kg IV every 6 h"
+       "Amantadine (NMS)",
+       "100 mg orally or by NG tube every 8 h"
+      ],
+      [
+       "Dantrolene (severe NMS)",
+       "1–2.5 mg/kg IV, then 1 mg/kg every 6 h if fever and rigidity settle quickly; not with verapamil or diltiazem"
       ]
      ],
      "src": [
@@ -6499,8 +6653,7 @@
      "text": "Adults: two prophylactic agents with 1–2 risk factors; three to four agents with 3 or more, along with reducing baseline risk (for example propofol TIVA and fewer opioids).",
      "src": [
       "p3_gan2026"
-     ],
-     "check": "Fifth consensus recommendations confirmed from secondary summaries; check the paper."
+     ]
     },
     {
      "text": "Vomiting after craniotomy raises intracranial and blood pressure and may risk bleeding; PONV is common, especially after infratentorial surgery, so most patients justify multimodal prophylaxis.",
@@ -6551,9 +6704,9 @@
        "End of surgery (label: before induction)"
       ],
       [
-       "Granisetron (label)",
-       "1 mg IV over 30 s",
-       "Before induction or just before reversal"
+       "Granisetron",
+       "0.1–3 mg IV (label 1 mg)",
+       "End of surgery (label: before induction or reversal)"
       ],
       [
        "Droperidol",
@@ -6562,8 +6715,13 @@
       ],
       [
        "Aprepitant",
-       "40 mg orally",
+       "40–80 mg orally",
        "At induction"
+      ],
+      [
+       "Metoclopramide",
+       "10 mg",
+       "Not fixed"
       ],
       [
        "Palonosetron",
@@ -6587,8 +6745,7 @@
       "opd_zofran_oral",
       "r3a_granisetron"
      ],
-     "note": "Pending pharmacist review.",
-     "check": "Consensus doses confirmed from a secondary summary of the Fifth consensus; check the paper. The granisetron row is from its label."
+     "note": "Pending pharmacist review."
     }
    ],
    "cautions": [
@@ -6764,66 +6921,87 @@
      ]
     },
     {
-     "text": "Blood pressure: with a starting systolic pressure of 140 to 220 mmHg, bring it to 130 to 140 mmHg within 30 to 60 minutes of starting treatment (AHA 2026, strongest evidence in mild to moderate ICH within 6 hours). Keep it smooth and avoid going below 130 mmHg.",
+     "text": "Blood pressure: with a starting systolic pressure of 140 to 220 mmHg, bring it to 130 to 140 mmHg within 30 to 60 minutes of starting treatment (AHA 2026). Keep it smooth and avoid going below 130 mmHg.",
      "src": [
-      "aha_ich26",
-      "aha_ich"
+      "aha_ich26"
+     ]
+    },
+    {
+     "text": "Systolic pressure over 220 mmHg: go more slowly. Aim for 130 to 140 mmHg gradually, or make the first fall less than 30% (to about 160 to 180 mmHg).",
+     "src": [
+      "aha_ich26"
+     ]
+    },
+    {
+     "text": "On an anticoagulant: start reversal within 60 minutes of arrival (agents on the antithrombotic reversal page).",
+     "src": [
+      "aha_ich26"
      ]
     },
     {
      "text": "On an antiplatelet drug and not going for emergency surgery: do not transfuse platelets, which caused harm.",
      "src": [
       "aha_ich26"
-     ],
-     "check": "Read in a summary of the 2026 guideline, not its full text."
+     ]
     },
     {
      "text": "Long term, aim for below 130/80 mmHg to prevent another bleed.",
      "src": [
       "aha_ich26"
-     ],
-     "check": "Read in a summary of the 2026 guideline, not its full text."
+     ]
     },
     {
      "text": "Cerebellar ICH with neurological deterioration, brainstem compression, hydrocephalus or a volume of 15 mL or more: immediate surgical evacuation, with or without a ventricular drain, is recommended to reduce mortality.",
      "src": [
-      "aha_ich"
-     ]
-    },
-    {
-     "text": "Intraventricular haemorrhage with hydrocephalus and reduced consciousness: an external ventricular drain is reasonable. Intraventricular alteplase (CLEAR III) lowered mortality but did not improve good functional outcome.",
-     "src": [
-      "aha_ich",
-      "p4_clear3"
-     ]
-    },
-    {
-     "text": "Supratentorial ICH: routine open craniotomy has not been shown to help. Early minimally invasive evacuation of lobar haematomas of 30–80 mL within 24 hours improved function at 180 days in ENRICH, and the 2026 AHA guideline now sets out who is eligible; MISTIE III did not improve function overall.",
-     "src": [
-      "p4_enrich",
-      "p4_mistie3",
       "aha_ich26",
       "aha_ich"
      ]
     },
     {
-     "text": "Decompressive craniectomy, with or without clot evacuation, may reduce mortality in supratentorial ICH with coma, a large haematoma with midline shift, or ICP refractory to medical treatment.",
+     "text": "Large ventricular haemorrhage with reduced consciousness: an external ventricular drain is recommended. Adding a thrombolytic through the drain within 72 hours is reasonable to reduce deaths when GCS is over 3 and the ICH is under 30 mL. In CLEAR III alteplase lowered mortality but not disability.",
      "src": [
+      "aha_ich26",
+      "p4_clear3"
+     ]
+    },
+    {
+     "text": "Lobar ICH of 30 to 80 mL, GCS 5 to 14, under age 80, no earlier disability (mRS 0 to 1): removing the clot is recommended to improve function. Use minimally invasive surgery within 24 to 48 hours, or stereotactic craniotomy within 24 hours (AHA 2026, mainly from ENRICH).",
+     "src": [
+      "aha_ich26",
+      "p4_enrich"
+     ]
+    },
+    {
+     "text": "Other supratentorial ICH: benefit of surgery is uncertain, including deep bleeds and conventional craniotomy. MISTIE III did not improve function overall.",
+     "src": [
+      "aha_ich26",
+      "p4_mistie3"
+     ]
+    },
+    {
+     "text": "Decompressive craniectomy: whether it improves function is uncertain, including in coma, large haematoma with midline shift, or refractory ICP. The table below gives the group in which it may reduce deaths.",
+     "src": [
+      "aha_ich26"
+     ]
+    },
+    {
+     "text": "Do not give corticosteroids. Start intermittent pneumatic compression on the day of diagnosis.",
+     "src": [
+      "aha_ich26",
       "aha_ich"
      ]
     },
     {
-     "text": "Do not give corticosteroids or prophylactic antiseizure medication. Start intermittent pneumatic compression on the day of admission.",
+     "text": "Seizures: routine preventive antiseizure medication is not recommended. It may be considered when the EEG shows high-risk patterns or a raised 2HELPS2B score.",
      "src": [
-      "aha_ich"
+      "aha_ich26"
      ]
     },
     {
-     "text": "Avoid early do-not-resuscitate orders and early withdrawal of care in the first day: early limitation of care makes the outcome worse and biases prognostic scores.",
+     "text": "Unless the patient already had limits on treatment, give full care and postpone new do-not-resuscitate orders or withdrawal for at least 48 hours: early limits raise mortality.",
      "src": [
-      "aha_ich"
-     ],
-     "check": "Wording summarised; confirm the recommendation class in the 2022 guideline."
+      "aha_ich26"
+     ]
     }
    ],
    "tables": [
@@ -6855,6 +7033,43 @@
       "p4_interact3"
      ],
      "note": "Doses for reversal are on the antithrombotic reversal page. Pending pharmacist review."
+    },
+    {
+     "title": "Surgery: who and when (AHA 2026)",
+     "cols": [
+      "Situation",
+      "Option"
+     ],
+     "rows": [
+      [
+       "Lobar, 30–80 mL, GCS 5–14, under 80, mRS 0–1",
+       "Minimally invasive within 24–48 h, or stereotactic craniotomy within 24 h: recommended"
+      ],
+      [
+       "Lobar under 100 mL, GCS over 7, getting worse within 48 h",
+       "Craniotomy might be considered to save life"
+      ],
+      [
+       "Deep, 30–100 mL, under 75, GCS 8–13, NIHSS 10–30, within 72 h",
+       "Craniectomy without removing the clot might reduce deaths"
+      ],
+      [
+       "Basal ganglia or thalamus: craniotomy",
+       "Usefulness uncertain"
+      ],
+      [
+       "Cerebellar, 15 mL or more, or worsening, brainstem compression or hydrocephalus",
+       "Immediate evacuation: recommended"
+      ],
+      [
+       "Large ventricular bleed with reduced consciousness",
+       "External ventricular drain: recommended"
+      ]
+     ],
+     "src": [
+      "aha_ich26"
+     ],
+     "note": "Volumes by ABC/2 or software on the first CT."
     }
    ],
    "cautions": [
@@ -6919,6 +7134,12 @@
       "opd_chance",
       "opd_point",
       "opd_eso_dapt"
+     ]
+    },
+    {
+     "text": "Seen later, at 24 to 72 hours, or NIHSS 4 to 5 within 24 hours: the same 21-day combination is reasonable when the cause is presumed atherosclerosis and thrombolysis was not given (AHA 2026).",
+     "src": [
+      "aha_ais"
      ]
     },
     {
@@ -7102,6 +7323,12 @@
      "text": "Thymectomy: offer to adults aged 18–50 with generalised, AChR-antibody-positive MG to improve outcome and reduce steroid needs (MGTX). Any thymoma needs removal.",
      "src": [
       "p4_mgtx",
+      "mg_consensus"
+     ]
+    },
+    {
+     "text": "Evidence does not support thymectomy for MuSK, LRP4 or agrin antibody disease. Rituximab in refractory AChR disease has uncertain benefit.",
+     "src": [
       "mg_consensus"
      ]
     },
@@ -7799,10 +8026,11 @@
    "summary": "When and how to prevent migraine, the CGRP drugs and botulinum toxin, and the acute and preventive treatment of cluster headache.",
    "points": [
     {
-     "text": "Offer migraine prevention when attacks are frequent or disabling despite acute treatment: topiramate or propranolol first; amitriptyline is an option.",
+     "text": "Offer migraine prevention when attacks are frequent or disabling despite acute treatment: topiramate or propranolol first; amitriptyline and candesartan are options.",
      "src": [
       "r3n_nice_cg150",
-      "mi_nice_cg150"
+      "mi_nice_cg150",
+      "mi_ahs2021"
      ]
     },
     {
@@ -7812,7 +8040,7 @@
      ]
     },
     {
-     "text": "CGRP monoclonal antibodies (erenumab, galcanezumab and others) are options after several oral preventives have failed; onabotulinumtoxinA is for chronic migraine (15 or more headache days a month) after failed oral preventives.",
+     "text": "CGRP monoclonal antibodies (erenumab, galcanezumab and others) are options once at least two established preventives have failed or were not tolerated (AHS 2021); onabotulinumtoxinA is for chronic migraine (15 or more headache days a month) after failed oral preventives.",
      "src": [
       "mi_ahs2021",
       "mi_botox"
@@ -7896,7 +8124,7 @@
     }
    ],
    "cautions": [
-    "Review preventives after about 3 months at an adequate dose before calling them a failure.",
+    "Give an oral preventive at least 8 weeks at the target dose before calling it a failure, and a monthly CGRP injection at least 3 months.",
     "Exclude secondary headache before labelling a new pattern as primary."
    ],
    "src": [
@@ -8360,7 +8588,7 @@
      ]
     },
     {
-     "text": "Tranexamic acid within 3 hours of injury (CRASH-3); no steroids; phenytoin or levetiracetam for 7 days against early seizures.",
+     "text": "Tranexamic acid within 3 hours of injury (CRASH-3); no steroids; phenytoin for 7 days against early seizures when the benefit outweighs the risk. Levetiracetam is widely used instead, but the 2016 guideline found too little evidence to recommend it over phenytoin.",
      "src": [
       "crash3",
       "btf4"
@@ -10093,6 +10321,655 @@
    ],
    "scores": [],
    "consent": []
+  },
+  {
+   "id": "stroke-early-care",
+   "group": "Neurology & stroke",
+   "title": "Ischaemic stroke: first days and brain swelling",
+   "summary": "Blood pressure, glucose, oxygen, swallowing and clot prevention after a stroke, and when swelling needs surgery.",
+   "points": [
+    {
+     "text": "No thrombolysis or thrombectomy, and pressure below 220/120 mmHg: starting blood pressure treatment in the first 48 to 72 hours does not prevent death or dependency. At 220/120 mmHg or more the benefit is uncertain.",
+     "src": [
+      "aha_ais"
+     ]
+    },
+    {
+     "text": "Treat high pressure early when another condition needs it, such as acute coronary syndrome, heart failure, aortic dissection, pre-eclampsia or bleeding after thrombolysis. Correct low pressure and low volume.",
+     "src": [
+      "aha_ais"
+     ]
+    },
+    {
+     "text": "Glucose: treat below 60 mg/dL (3.3 mmol/L). For lasting high levels aim for 140 to 180 mg/dL (7.8 to 10 mmol/L). A tight target of 80 to 130 mg/dL gave no benefit and more severe hypoglycaemia.",
+     "src": [
+      "aha_ais"
+     ]
+    },
+    {
+     "text": "Oxygen: give it only to keep saturation above 94%. Head position: routinely lying flat has no benefit over 30 degrees.",
+     "src": [
+      "aha_ais"
+     ]
+    },
+    {
+     "text": "Swallow screen before any food, drink or tablets.",
+     "src": [
+      "aha_ais"
+     ]
+    },
+    {
+     "text": "Aspirin within 48 hours of onset. After thrombolysis it is usually held for the first 24 hours.",
+     "src": [
+      "aha_ais"
+     ]
+    },
+    {
+     "text": "Reduced mobility: use intermittent pneumatic compression. Low-dose heparin is reasonable to lower the risk of clots. Do not use elastic stockings: they damage skin.",
+     "src": [
+      "aha_ais"
+     ]
+    },
+    {
+     "text": "Do not give preventive antiseizure medication, and do not give full anticoagulation in the first 48 hours just to stop early worsening.",
+     "src": [
+      "aha_ais"
+     ]
+    },
+    {
+     "text": "Large cerebral or cerebellar infarct: watch closely for swelling in the first days, transfer early to a centre with neurosurgery, and talk with the family early about options and likely outcome.",
+     "src": [
+      "aha_ais"
+     ]
+    },
+    {
+     "text": "Swelling with worsening: osmotic therapy is reasonable as a bridge to surgery. Do not use steroids, barbiturates or hypothermia for it. IV glibenclamide did not help.",
+     "src": [
+      "aha_ais"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "Surgery for swelling (AHA 2026)",
+     "cols": [
+      "Situation",
+      "Advice"
+     ],
+     "rows": [
+      [
+       "Middle cerebral artery infarct, age 60 or under, worsening within 48 h",
+       "Decompressive craniectomy with dural expansion: lowers deaths and improves function"
+      ],
+      [
+       "Middle cerebral artery infarct, over 60, worsening within 48 h",
+       "May be considered to reduce deaths"
+      ],
+      [
+       "When to act",
+       "Falling consciousness from swelling is a reasonable trigger"
+      ],
+      [
+       "Cerebellar infarct with obstructive hydrocephalus",
+       "Ventricular drain: recommended; craniectomy depends on size and brainstem compression"
+      ],
+      [
+       "Cerebellar infarct, worsening from brainstem compression, or 35 mL or more",
+       "Suboccipital craniectomy with dural expansion: recommended"
+      ]
+     ],
+     "src": [
+      "aha_ais"
+     ],
+     "note": "Thrombolysis earlier does not rule out craniectomy. Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Limits after thrombolysis or thrombectomy are different: see the acute ischaemic stroke page.",
+    "New drowsiness, vomiting or a blown pupil in a large infarct needs an urgent CT."
+   ],
+   "src": [
+    "aha_ais"
+   ],
+   "tool": null,
+   "keywords": [
+    "stroke",
+    "stroke unit",
+    "malignant mca",
+    "hemicraniectomy",
+    "decompressive craniectomy",
+    "cerebellar infarct",
+    "brain swelling",
+    "oedema",
+    "dysphagia",
+    "swallow",
+    "glucose",
+    "permissive hypertension",
+    "ipc"
+   ],
+   "drugs": [
+    "aspirin",
+    "enoxaparin",
+    "heparin",
+    "hypertonic-saline",
+    "insulin-regular",
+    "labetalol",
+    "mannitol",
+    "nicardipine"
+   ],
+   "scores": [
+    "nihss",
+    "gcs",
+    "aspects",
+    "mrs"
+   ],
+   "consent": [
+    "dc-stroke"
+   ]
+  },
+  {
+   "id": "crypto-meningitis",
+   "group": "Neurocritical care",
+   "title": "Cryptococcal meningitis: HIV",
+   "summary": "Test CSF for cryptococcal antigen, start the three-drug induction, drain CSF when pressure is high, and delay antiretrovirals.",
+   "points": [
+    {
+     "text": "Suspect it in anyone with HIV and headache, fever or confusion. Do a prompt lumbar puncture with opening pressure and a rapid cryptococcal antigen test on CSF; use India ink if the antigen test is not available.",
+     "src": [
+      "p6_who_crypto"
+     ]
+    },
+    {
+     "text": "Raised pressure by itself is not a reason to avoid lumbar puncture in suspected cryptococcal meningitis. Contraindications are a clotting problem, a suspected mass (focal signs other than a sixth nerve palsy, or repeated seizures; CT if possible) and major spinal deformity.",
+     "src": [
+      "p6_who_crypto"
+     ]
+    },
+    {
+     "text": "Induction, preferred: one dose of liposomal amphotericin B 10 mg/kg, with flucytosine 100 mg/kg a day in 4 doses and fluconazole 1200 mg daily, both for 14 days.",
+     "src": [
+      "p6_who_crypto"
+     ]
+    },
+    {
+     "text": "Opening pressure 25 cm H2O or more counts as raised. Drain CSF to below 20 cm H2O, or to half if it starts very high; 20 to 30 mL is usually enough. Recheck the pressure after every 10 mL.",
+     "src": [
+      "p6_who_crypto"
+     ]
+    },
+    {
+     "text": "Symptoms of raised pressure that persist: repeat the lumbar puncture every day until they settle or pressure is normal for at least 2 days. Do an early repeat puncture in everyone, even without symptoms.",
+     "src": [
+      "p6_who_crypto"
+     ]
+    },
+    {
+     "text": "Do not give steroids routinely during induction.",
+     "src": [
+      "p6_who_crypto"
+     ]
+    },
+    {
+     "text": "Do not start antiretroviral therapy at once: it raises mortality. Wait 4 to 6 weeks from the start of antifungal treatment.",
+     "src": [
+      "p6_who_crypto"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "Treatment phases (adults)",
+     "cols": [
+      "Phase",
+      "Regimen",
+      "Length"
+     ],
+     "rows": [
+      [
+       "Induction, preferred",
+       "Liposomal amphotericin B 10 mg/kg once + flucytosine 25 mg/kg every 6 h + fluconazole 1200 mg daily",
+       "14 days"
+      ],
+      [
+       "Consolidation",
+       "Fluconazole 800 mg daily",
+       "8 weeks"
+      ],
+      [
+       "Maintenance",
+       "Fluconazole 200 mg daily",
+       "Until CD4 is over 200 and viral load is suppressed on treatment"
+      ]
+     ],
+     "src": [
+      "p6_who_crypto"
+     ],
+     "note": "Pending pharmacist review."
+    },
+    {
+     "title": "If a drug is missing (adults, induction)",
+     "cols": [
+      "Not available",
+      "Use instead"
+     ],
+     "rows": [
+      [
+       "Liposomal amphotericin",
+       "Amphotericin B deoxycholate 1 mg/kg daily + flucytosine for 7 days, then fluconazole 1200 mg daily for 7 days"
+      ],
+      [
+       "Any amphotericin",
+       "Fluconazole 1200 mg daily + flucytosine for 14 days"
+      ],
+      [
+       "Flucytosine",
+       "Liposomal amphotericin 3–4 mg/kg daily + fluconazole 1200 mg daily for 14 days"
+      ],
+      [
+       "Both of these",
+       "Amphotericin B deoxycholate 1 mg/kg daily + fluconazole 1200 mg daily for 14 days"
+      ]
+     ],
+     "src": [
+      "p6_who_crypto"
+     ],
+     "note": "Regimens with flucytosine work better: try to get it."
+    },
+    {
+     "title": "Children and adolescents",
+     "cols": [
+      "Drug",
+      "Dose"
+     ],
+     "rows": [
+      [
+       "Amphotericin and flucytosine",
+       "Same mg/kg doses as adults"
+      ],
+      [
+       "Fluconazole, induction",
+       "12 mg/kg daily, maximum 800 mg"
+      ],
+      [
+       "Fluconazole, consolidation",
+       "6–12 mg/kg daily, maximum 800 mg"
+      ],
+      [
+       "Fluconazole, maintenance",
+       "6 mg/kg daily"
+      ]
+     ],
+     "src": [
+      "p6_who_crypto"
+     ],
+     "note": "Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Amphotericin: watch potassium, magnesium, creatinine and haemoglobin, and give fluids first, especially with the deoxycholate form.",
+    "Exclude tuberculous meningitis, a close mimic."
+   ],
+   "src": [
+    "p6_who_crypto"
+   ],
+   "tool": null,
+   "keywords": [
+    "cryptococcal",
+    "cryptococcus",
+    "crypto",
+    "hiv",
+    "aids",
+    "fungal meningitis",
+    "crag",
+    "india ink",
+    "amphotericin",
+    "flucytosine",
+    "fluconazole",
+    "therapeutic lumbar puncture",
+    "opening pressure"
+   ],
+   "drugs": [
+    "amphotericin-b-liposomal",
+    "fluconazole",
+    "flucytosine"
+   ],
+   "scores": [
+    "gcs"
+   ],
+   "consent": [
+    "lumbar-puncture"
+   ]
+  },
+  {
+   "id": "prolactinoma",
+   "group": "Neurosurgery",
+   "title": "High prolactin and prolactinoma",
+   "summary": "Rule out other causes, treat with cabergoline first, and know when surgery and pregnancy change the plan.",
+   "points": [
+    {
+     "text": "One raised prolactin sample, taken without undue stress, confirms the diagnosis. Dynamic tests are not needed.",
+     "src": [
+      "ne_melmed2011"
+     ]
+    },
+    {
+     "text": "Look for other causes first: medicines (antipsychotics, metoclopramide), pregnancy, kidney failure, hypothyroidism, and a parasellar mass pressing on the stalk.",
+     "src": [
+      "ne_melmed2011"
+     ]
+    },
+    {
+     "text": "Very large tumour but only mildly raised prolactin: ask the laboratory to dilute the sample, because the assay can read falsely low (hook effect). No symptoms: check for macroprolactin.",
+     "src": [
+      "ne_melmed2011"
+     ]
+    },
+    {
+     "text": "Symptomatic prolactinoma of any size: a dopamine agonist lowers prolactin, shrinks the tumour and restores gonadal function. Cabergoline is preferred because it works better and shrinks tumours more often.",
+     "src": [
+      "ne_melmed2011"
+     ]
+    },
+    {
+     "text": "A microprolactinoma without symptoms does not need a dopamine agonist.",
+     "src": [
+      "ne_melmed2011"
+     ]
+    },
+    {
+     "text": "Tapering can be tried after at least 2 years, with normal prolactin and no visible tumour on MRI, under close follow-up.",
+     "src": [
+      "ne_melmed2011"
+     ]
+    },
+    {
+     "text": "Poor response: raise cabergoline as far as tolerated before surgery, and change from bromocriptine to cabergoline. Offer transsphenoidal surgery when high doses are not tolerated or do not work.",
+     "src": [
+      "ne_melmed2011"
+     ]
+    },
+    {
+     "text": "Pregnancy: stop the dopamine agonist as soon as pregnancy is known. A woman with a large tumour near the chiasm may need to continue it. New severe headache or visual loss needs visual fields and MRI without gadolinium; bromocriptine is used if the tumour grows.",
+     "src": [
+      "ne_melmed2011"
+     ],
+     "check": "Continuing treatment for selected macroprolactinomas is summarised from the guideline text."
+    }
+   ],
+   "tables": [
+    {
+     "title": "Doses (adults)",
+     "cols": [
+      "Drug",
+      "Start",
+      "Usual"
+     ],
+     "rows": [
+      [
+       "Cabergoline",
+       "0.25–0.5 mg once or twice a week",
+       "1 mg a week, up to 2 mg a week or more in resistant tumours"
+      ],
+      [
+       "Bromocriptine",
+       "1.25–2.5 mg at bedtime with food",
+       "2.5–15 mg daily in divided doses"
+      ]
+     ],
+     "src": [
+      "ne_melmed2011",
+      "ne_parlodel_pi"
+     ],
+     "note": "Full doses are on each medicine's page. Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Very high cabergoline doses for a long time: echocardiography may be needed. At 1–2 mg a week regular screening is unlikely to be needed.",
+    "Sudden headache with visual loss may be pituitary apoplexy: see that page."
+   ],
+   "src": [
+    "ne_melmed2011",
+    "ne_parlodel_pi"
+   ],
+   "tool": null,
+   "keywords": [
+    "prolactinoma",
+    "prolactin",
+    "hyperprolactinaemia",
+    "hyperprolactinemia",
+    "cabergoline",
+    "bromocriptine",
+    "hook effect",
+    "macroprolactin",
+    "galactorrhoea",
+    "pituitary adenoma"
+   ],
+   "drugs": [
+    "bromocriptine",
+    "cabergoline"
+   ],
+   "scores": [
+    "knosp",
+    "hardy"
+   ],
+   "consent": [
+    "transsphenoidal"
+   ]
+  },
+  {
+   "id": "bells-palsy",
+   "group": "Neurology & stroke",
+   "title": "Bell's palsy",
+   "summary": "Exclude other causes, start a steroid within 72 hours, protect the eye, and review at 3 months.",
+   "points": [
+    {
+     "text": "Bell's palsy is sudden weakness of one side of the face, forehead included, reaching its worst within 72 hours and with no cause found. Take a history and examine to exclude other causes, stroke first.",
+     "src": [
+      "sa_aaohns_bell"
+     ],
+     "check": "Forehead sparing in stroke is general teaching."
+    },
+    {
+     "text": "Do not order routine blood tests or imaging for a new typical case.",
+     "src": [
+      "sa_aaohns_bell"
+     ]
+    },
+    {
+     "text": "Age 16 and over: give an oral steroid within 72 hours of onset.",
+     "src": [
+      "sa_aaohns_bell"
+     ]
+    },
+    {
+     "text": "An antiviral may be added to the steroid within 72 hours; any extra benefit is small. Never give an antiviral alone.",
+     "src": [
+      "sa_aaohns_bell"
+     ]
+    },
+    {
+     "text": "Eye that does not close fully: protect it with drops by day, ointment and taping at night.",
+     "src": [
+      "sa_aaohns_bell"
+     ]
+    },
+    {
+     "text": "Nerve conduction tests: not for incomplete paralysis; they may be offered when paralysis is complete.",
+     "src": [
+      "sa_aaohns_bell"
+     ]
+    },
+    {
+     "text": "Refer or reassess for any new or worsening neurological sign, any eye symptom, or incomplete recovery at 3 months.",
+     "src": [
+      "sa_aaohns_bell"
+     ]
+    }
+   ],
+   "tables": [
+    {
+     "title": "Steroid regimens (adults)",
+     "cols": [
+      "Drug",
+      "Dose"
+     ],
+     "rows": [
+      [
+       "Prednisolone",
+       "50 mg once daily for 10 days"
+      ],
+      [
+       "Or prednisolone",
+       "60 mg daily for 5 days, then reduce by 10 mg a day over 5 days"
+      ]
+     ],
+     "src": [
+      "sa_aaohns_bell"
+     ],
+     "note": "Started within 72 hours. Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Red flags: gradual onset over weeks, both sides affected, other cranial nerves, a parotid lump, ear vesicles, or a previous palsy on the same side.",
+    "Record the House-Brackmann grade at the first visit so that recovery can be judged."
+   ],
+   "src": [
+    "sa_aaohns_bell"
+   ],
+   "tool": null,
+   "keywords": [
+    "bell's palsy",
+    "bells palsy",
+    "facial palsy",
+    "facial nerve",
+    "facial weakness",
+    "house-brackmann",
+    "prednisolone",
+    "valaciclovir",
+    "eye care"
+   ],
+   "drugs": [
+    "aciclovir",
+    "prednisolone",
+    "valaciclovir"
+   ],
+   "scores": [
+    "hb"
+   ],
+   "consent": []
+  },
+  {
+   "id": "vancomycin-levels",
+   "group": "Neurocritical care",
+   "title": "Vancomycin: loading, levels and dialysis",
+   "summary": "Dose serious MRSA infection by AUC rather than trough, with loading doses for obesity, dialysis and children.",
+   "points": [
+    {
+     "text": "Serious MRSA infection: aim for an AUC of 400 to 600 mg·h/L (MIC 1 mg/L or less). A trough of 15 to 20 mg/L is no longer advised as the target there, because it causes more kidney injury.",
+     "src": [
+      "ab_vanco2020"
+     ]
+    },
+    {
+     "text": "Meningitis and ventriculitis: evidence for an AUC target is lacking. The 2017 IDSA guideline keeps a trough of 15 to 20 mg/L.",
+     "src": [
+      "ab_vanco2020",
+      "ab_idsa2017"
+     ]
+    },
+    {
+     "text": "Estimate the AUC with Bayesian software from one or two levels, or from two levels taken 1 to 2 hours after the infusion and at the end of the interval.",
+     "src": [
+      "ab_vanco2020"
+     ]
+    },
+    {
+     "text": "Critically ill with suspected serious MRSA: a loading dose of 20 to 35 mg/kg actual weight, maximum 3 g, reaches the target sooner.",
+     "src": [
+      "ab_vanco2020"
+     ]
+    },
+    {
+     "text": "Take levels early, within 24 to 48 hours. In unstable patients repeat them daily; when stable, once a week is enough.",
+     "src": [
+      "ab_vanco2020"
+     ],
+     "check": "Frequency summarised from the guideline text."
+    }
+   ],
+   "tables": [
+    {
+     "title": "Starting doses",
+     "cols": [
+      "Patient",
+      "Loading dose",
+      "Then"
+     ],
+     "rows": [
+      [
+       "Adult, normal kidneys",
+       "20–35 mg/kg if critically ill, maximum 3 g",
+       "15–20 mg/kg every 8–12 h"
+      ],
+      [
+       "Obesity",
+       "20–25 mg/kg, maximum 3 g",
+       "By levels; most need no more than 4.5 g a day"
+      ],
+      [
+       "Continuous infusion",
+       "15–20 mg/kg",
+       "30–40 mg/kg a day, up to 60 mg/kg; steady level 20–25 mg/L"
+      ],
+      [
+       "CRRT, 20–25 mL/kg/h",
+       "20–25 mg/kg",
+       "7.5–10 mg/kg every 12 h, by levels"
+      ],
+      [
+       "Child, 3 months to under 12 years",
+       "By local protocol",
+       "60–80 mg/kg a day in 4 doses"
+      ],
+      [
+       "Child, 12 years and over",
+       "By local protocol",
+       "60–70 mg/kg a day in 3 or 4 doses"
+      ]
+     ],
+     "src": [
+      "ab_vanco2020"
+     ],
+     "note": "Children: usual maximum 3.6 g a day. Haemodialysis: aim for a pre-dialysis level of 15–20 mg/L. Pending pharmacist review."
+    }
+   ],
+   "cautions": [
+    "Infuse at 10 to 15 mg/min or slower: at least 1 hour for each gram.",
+    "Piperacillin-tazobactam with vancomycin raises the risk of kidney injury."
+   ],
+   "src": [
+    "ab_vanco2020",
+    "ab_idsa2017"
+   ],
+   "tool": null,
+   "keywords": [
+    "vancomycin",
+    "auc",
+    "trough",
+    "mrsa",
+    "loading dose",
+    "levels",
+    "therapeutic drug monitoring",
+    "obesity",
+    "dialysis",
+    "crrt",
+    "continuous infusion"
+   ],
+   "drugs": [
+    "vancomycin"
+   ],
+   "scores": [],
+   "consent": []
   }
  ],
  "drugs": [
@@ -10251,7 +11128,8 @@
    "class": "Nucleoside analogue antiviral",
    "topics": [
     "meningitis",
-    "encephalitis"
+    "encephalitis",
+    "bells-palsy"
    ],
    "pd": [
     "Phosphorylated by viral thymidine kinase, then by host kinases, to aciclovir triphosphate, which inhibits viral DNA polymerase and terminates the DNA chain.",
@@ -11909,7 +12787,9 @@
    "id": "amphotericin-b-liposomal",
    "name": "Amphotericin B (liposomal)",
    "class": "Polyene antifungal (lipid formulation)",
-   "topics": [],
+   "topics": [
+    "crypto-meningitis"
+   ],
    "pd": [
     "Binds ergosterol in the fungal cell membrane, forming pores that cause leakage of cell contents and fungal death.",
     "Broad spectrum, including Cryptococcus, Candida, Aspergillus and Mucorales, and Leishmania. The liposomal formulation causes less kidney injury and fewer infusion reactions than conventional amphotericin B."
@@ -13030,7 +13910,8 @@
     "reversal",
     "ais-reperfusion",
     "periop-antithrombotic",
-    "stroke-secondary"
+    "stroke-secondary",
+    "stroke-early-care"
    ],
    "pd": [
     "Irreversibly acetylates platelet cyclo-oxygenase, blocking thromboxane A2 formation; the effect lasts for the life of the platelet.",
@@ -14635,7 +15516,8 @@
    "class": "Ergot-derived dopamine D2 receptor agonist",
    "topics": [
     "nms-serotonin",
-    "psh"
+    "psh",
+    "prolactinoma"
    ],
    "pd": [
     "Dopamine D2 receptor agonist: suppresses prolactin release from lactotrophs and shrinks prolactinomas.",
@@ -15078,7 +15960,9 @@
    "id": "cabergoline",
    "name": "Cabergoline",
    "class": "Ergot-derived dopamine D2 receptor agonist",
-   "topics": [],
+   "topics": [
+    "prolactinoma"
+   ],
    "pd": [
     "Long-acting agonist at dopamine D2 receptors on pituitary lactotrophs: inhibits prolactin secretion and shrinks most prolactinomas.",
     "The guideline-preferred dopamine agonist for prolactinoma because it normalises prolactin more often than bromocriptine and is taken once or twice a week.",
@@ -23727,7 +24611,8 @@
     "cvt",
     "sci-acute",
     "periop-antithrombotic",
-    "gbs-acute"
+    "gbs-acute",
+    "stroke-early-care"
    ],
    "pd": [
     "Low molecular weight heparin that binds antithrombin, with relatively more activity against factor Xa than against thrombin.",
@@ -23837,7 +24722,7 @@
      "40 mg SC once daily"
     ],
     [
-     "Neurosurgical and brain haemorrhage timing (NCS 2016, AHA 2022)",
+     "Neurosurgical and brain haemorrhage timing (NCS 2016)",
      "Elective craniotomy: start within 24 h after surgery with compression devices; ICH: 24–48 h from onset once the haematoma is stable; spinal cord injury: once bleeding is controlled, within 72 h of injury"
     ],
     [
@@ -24800,13 +25685,13 @@
     "Glucose in fasting or diabetic patients"
    ],
    "special": [
-    "The AHA 2022 ICH guideline sets a blood pressure target but names no preferred drug; esmolol is an option where a very short-acting agent is wanted",
+    "The AHA 2026 ICH guideline sets a systolic target of 130–140 mmHg but names no preferred drug; esmolol is an option where a very short-acting agent is wanted",
     "Hypotension usually reverses within 30 min of reducing or stopping the infusion",
     "Avoid small veins and butterfly needles"
    ],
    "refs": [
     "icu_brevibloc",
-    "aha_ich",
+    "aha_ich26",
     "ismp_high",
     "ismp_lasa",
     "pi"
@@ -26309,7 +27194,9 @@
    "id": "fluconazole",
    "name": "Fluconazole",
    "class": "Triazole antifungal",
-   "topics": [],
+   "topics": [
+    "crypto-meningitis"
+   ],
    "pd": [
     "Inhibits fungal CYP450-dependent lanosterol 14-alpha-demethylase, blocking ergosterol synthesis; fungistatic against most yeasts.",
     "Covers Cryptococcus and most Candida species; Candida krusei is intrinsically resistant and Candida glabrata often less susceptible; no useful activity against Aspergillus or Mucorales."
@@ -26491,7 +27378,9 @@
    "id": "flucytosine",
    "name": "Flucytosine (5-FC)",
    "class": "Antifungal (pyrimidine analogue)",
-   "topics": [],
+   "topics": [
+    "crypto-meningitis"
+   ],
    "pd": [
     "Taken up by fungal cells and turned into 5-fluorouracil, which blocks RNA and DNA synthesis. Resistance appears quickly if it is used alone."
    ],
@@ -29256,7 +30145,8 @@
     "periop-antithrombotic",
     "gbs-acute",
     "sah-management",
-    "inr-anaes"
+    "inr-anaes",
+    "stroke-early-care"
    ],
    "pd": [
     "Binds antithrombin and changes its shape, greatly speeding inhibition of activated clotting factors, particularly thrombin (IIa) and factor Xa.",
@@ -29291,7 +30181,7 @@
      "items": [
       {
        "text": "VTE prophylaxis after craniotomy, ICH and TBI",
-       "note": "with compression devices; timing by NCS 2016 and AHA 2022"
+       "note": "with compression devices; timing by NCS 2016"
       },
       {
        "text": "VTE prophylaxis in aneurysmal SAH",
@@ -29367,7 +30257,7 @@
      "5,000 units deep SC every 8–12 h; the label surgical regimen gives the first dose 2 h before surgery and continues for 7 days"
     ],
     [
-     "Neurosurgical and brain haemorrhage timing (NCS 2016, AHA 2022)",
+     "Neurosurgical and brain haemorrhage timing (NCS 2016)",
      "Elective craniotomy: start within 24 h after surgery with compression devices; ICH: 24–48 h from onset once the haematoma is stable and no coagulopathy; aSAH: at least 24 h after the aneurysm is secured"
     ],
     [
@@ -30240,7 +31130,8 @@
     "icp-tiers",
     "sah-management",
     "tbi-initial",
-    "craniotomy-anaes"
+    "craniotomy-anaes",
+    "stroke-early-care"
    ],
    "pd": [
     "Raises serum sodium and osmolality; sodium crosses the intact blood–brain barrier poorly (reflection coefficient close to 1), so water moves out of the brain.",
@@ -31009,7 +31900,8 @@
    "topics": [
     "malignant-hyperthermia",
     "ich-management",
-    "brain-death"
+    "brain-death",
+    "stroke-early-care"
    ],
    "pd": [
     "Stimulates glucose uptake into muscle and fat and suppresses hepatic glucose output; drives potassium into cells.",
@@ -32050,7 +32942,8 @@
     "ais-reperfusion",
     "ich-management",
     "sah-management",
-    "craniotomy-anaes"
+    "craniotomy-anaes",
+    "stroke-early-care"
    ],
    "pd": [
     "Blocks alpha-1 and beta receptors (beta:alpha about 7:1 IV), lowering blood pressure without reflex tachycardia; little effect on intracranial pressure."
@@ -35156,7 +36049,8 @@
     "icp-tiers",
     "tbi-initial",
     "craniotomy-anaes",
-    "aneurysm-anaes"
+    "aneurysm-anaes",
+    "stroke-early-care"
    ],
    "pd": [
     "Raises plasma osmolality, drawing water out of brain tissue where the blood–brain barrier is intact.",
@@ -38427,7 +39321,8 @@
     "bp-targets",
     "ais-reperfusion",
     "ich-management",
-    "sah-management"
+    "sah-management",
+    "stroke-early-care"
    ],
    "pd": [
     "Arterial vasodilator through L-type calcium-channel blockade; titratable infusion for acute blood pressure control."
@@ -43877,7 +44772,8 @@
     "ms-nmosd-relapse",
     "mg-management",
     "epilepsy-asm",
-    "headache-prevention"
+    "headache-prevention",
+    "bells-palsy"
    ],
    "pd": [
     "Glucocorticoid receptor agonist: alters gene transcription, suppressing cytokines, prostaglandins, T-cell activation and antibody production.",
@@ -52650,7 +53546,9 @@
    "id": "valaciclovir",
    "name": "Valaciclovir",
    "class": "Antiviral (oral prodrug of aciclovir)",
-   "topics": [],
+   "topics": [
+    "bells-palsy"
+   ],
    "pd": [
     "Turned into aciclovir, which viral thymidine kinase activates. The active form blocks viral DNA polymerase."
    ],
@@ -52762,7 +53660,8 @@
    "topics": [
     "prophylaxis",
     "meningitis",
-    "evd-shunt"
+    "evd-shunt",
+    "vancomycin-levels"
    ],
    "pd": [
     "Inhibits cell-wall synthesis by binding D-alanyl-D-alanine; bactericidal against most Gram-positive organisms.",
@@ -53994,8 +54893,8 @@
      "Check the INR immediately before any procedure; weigh the risk of stopping against the bleeding risk"
     ],
     [
-     "Intracranial haemorrhage with INR 1.4 or more (NCS 2016)",
-     "Stop warfarin; vitamin K 10 mg IV plus 3- or 4-factor PCC, preferred over fresh frozen plasma"
+     "Intracranial haemorrhage (AHA 2026)",
+     "Stop warfarin. INR 2.0 or more: 4-factor PCC, preferred over fresh frozen plasma, then vitamin K 10 mg IV. INR 1.3–1.9: PCC may be reasonable"
     ]
    ],
    "contra": [

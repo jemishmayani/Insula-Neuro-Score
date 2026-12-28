@@ -243,5 +243,52 @@
    ]
   }
  ],
- "itemType": "classification"
+ "itemType": "classification",
+ "outcomes": {
+  "title": "Symptomatic vasospasm",
+  "cols": [
+   "Grade",
+   "Patients"
+  ],
+  "rows": [
+   {
+    "cells": [
+     "0 to 1",
+     "24%"
+    ],
+    "states": [
+     "g0",
+     "g1"
+    ]
+   },
+   {
+    "cells": [
+     "2",
+     "33%"
+    ],
+    "states": [
+     "g2"
+    ]
+   },
+   {
+    "cells": [
+     "3",
+     "33%"
+    ],
+    "states": [
+     "g3"
+    ]
+   },
+   {
+    "cells": [
+     "4",
+     "40%"
+    ],
+    "states": [
+     "g4"
+    ]
+   }
+  ],
+  "source": "Frontera 2006"
+ }
 }

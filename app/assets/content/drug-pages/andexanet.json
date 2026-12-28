@@ -81,10 +81,11 @@
   "d04_andexxa_us",
   "d04_fda_andexxa",
   "annexa_i",
+  "ncs_rev26",
   "aha_ich"
  ],
  "check": [
-  "Not approved in India; PCC 50 units/kg is the usual alternative",
+  "Not approved in India; the 2026 NCS/SCCM update suggests 4-factor PCC over andexanet",
   "Check whether it is still marketed in your country after the 2025 US withdrawal"
  ]
 }

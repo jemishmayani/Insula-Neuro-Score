@@ -120,7 +120,7 @@ def build():
     tones = {0: "low", 2: "low", 3: "mild", 4: "moderate", 8: "high", 9: "critical"}
     r, s = per_total(dragon_rows, lambda t: tones[t], lambda lo, hi: "DRAGON {total}",
                      lambda lo, hi, f: ("At 3 months in the original publication: %s." % f) if f else
-                     "Intermediate scores. The original abstract does not report outcome proportions for 4–7 points; outcome worsens as the score rises.",
+                     "Intermediate scores: outcome worsens with each point. See the published figures below.",
                      "A group-level association with 3-month outcome after intravenous alteplase, not an individual prediction. Integrate with the full clinical picture.")
     L.append(mk(id="dragon", name="DRAGON Score", abbreviation="DRAGON", aliases=["dragon", "post tpa outcome", "thrombolysis outcome", "alteplase outcome", "stroke prognosis", "ivt outcome"],
         category="stroke", subcategory="Thrombolysis risk", specialties=["Stroke", "Neurology", "Emergency Medicine"],
@@ -137,7 +137,7 @@ def build():
         interpretationRules=r, resultStates=s,
         clinicalContext=[C("Good discrimination for 3-month outcome in the derivation (AUC 0.84) and external validation (AUC 0.80) cohorts.", True),
                          C("The authors suggested it may help when invasive add-on treatment is being considered.")],
-        clinicalInsights=[{"when": "total >= 8", "importance": "major", "text": "High score: in the original publication no patient scoring 8–10 had a good outcome. Discuss expectations with the family alongside the full clinical picture."},
+        clinicalInsights=[{"when": "total >= 8", "importance": "major", "text": "High score: no patient scoring 8–10 had a good outcome in the first (Helsinki) group, and 1 of 14 scoring 8 did in the second (Basel). Discuss expectations with the family alongside the full clinical picture."},
                           {"text": "Bleeding risk after thrombolysis is estimated by a different score (SEDAN)."}],
         limitations=[C("Derived in alteplase-treated patients before routine thrombectomy; outcomes with modern reperfusion may differ.", True), "Not studied in basilar artery occlusion.",
                      "A group-level estimate; not for withholding treatment in an individual."],

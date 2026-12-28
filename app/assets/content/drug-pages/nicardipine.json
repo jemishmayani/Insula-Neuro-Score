@@ -108,12 +108,11 @@
  ],
  "refs": [
   "d04_nicardipine_iv",
-  "aha_ich",
+  "aha_ich26",
   "aha_ais2019",
   "d04_aap_htn"
  ],
  "check": [
-  "Availability of IV nicardipine in India is limited; confirm local stock",
-  "Paediatric doses confirmed from a secondary summary of the AAP 2017 table"
+  "Availability of IV nicardipine in India is limited; confirm local stock"
  ]
 }

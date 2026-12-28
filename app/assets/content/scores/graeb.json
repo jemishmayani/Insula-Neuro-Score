@@ -272,5 +272,39 @@
   "status": "Published classification, original wording",
   "note": "No reproduction restrictions identified."
  },
- "itemType": "score"
+ "itemType": "score",
+ "outcomes": {
+  "title": "Severity groups in the paper",
+  "cols": [
+   "Graeb score",
+   "Group"
+  ],
+  "rows": [
+   {
+    "cells": [
+     "1 to 4",
+     "Mild"
+    ],
+    "min": 1,
+    "max": 4
+   },
+   {
+    "cells": [
+     "5 to 8",
+     "Moderate"
+    ],
+    "min": 5,
+    "max": 8
+   },
+   {
+    "cells": [
+     "9 to 12",
+     "Severe"
+    ],
+    "min": 9,
+    "max": 12
+   }
+  ],
+  "source": "Graeb 1982"
+ }
 }

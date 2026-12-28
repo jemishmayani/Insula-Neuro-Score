@@ -41,7 +41,8 @@
      "route": "IV",
      "lines": [
       "Loading 20 to 35 mg/kg (actual body weight, maximum 3 g) in the critically ill",
-      "Then 15 to 20 mg/kg every 8 to 12 hours, aiming for AUC 400 to 600 mg·h/L"
+      "Then 15 to 20 mg/kg every 8 to 12 hours, aiming for AUC 400 to 600 mg·h/L",
+      "Obesity: loading 20 to 25 mg/kg actual weight, maximum 3 g; most need no more than 4.5 g a day"
      ]
     }
    ]
@@ -78,6 +79,9 @@
     {
      "route": "IV",
      "lines": [
+      "Suspected serious MRSA, 3 months to under 12 years: 60 to 80 mg/kg a day every 6 hours, maximum 3.6 g a day (2020 consensus)",
+      "Suspected serious MRSA, 12 years and over: 60 to 70 mg/kg a day every 6 to 8 hours, maximum 3.6 g a day",
+      "Most children need no more than 3 g a day; check levels early above 2 g",
       "1 month and older: 10 mg/kg every 6 hours (label); adjust by levels",
       "Neonates: 15 mg/kg first dose, then 10 mg/kg every 12 hours in week 1, every 8 hours to 1 month"
      ]

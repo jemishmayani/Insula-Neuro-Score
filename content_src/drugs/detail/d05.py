@@ -78,7 +78,7 @@ DETAIL = {
             "serious": ["Symptomatic intracranial haemorrhage", "Major systemic bleeding (gastrointestinal, retroperitoneal)", "Orolingual angioedema, especially with ACE inhibitors or insular infarcts", "Anaphylaxis", "Cholesterol embolism; re-embolism of left heart thrombus"],
         },
         "interactions": ["Anticoagulants and antiplatelets before, during or within 24 hours after: more bleeding", "ACE inhibitors: higher risk of angioedema", "Glycoprotein IIb/IIIa inhibitors: more intracranial bleeding"],
-        "contra": ["Intracranial or subarachnoid haemorrhage", "Active internal bleeding", "Intracranial or spinal surgery or serious head injury within 3 months", "Intracranial neoplasm, AVM or aneurysm with bleeding risk", "Bleeding diathesis", "Severe uncontrolled hypertension", "Use the full guideline checklist for stroke"],
+        "contra": ["Intracranial or subarachnoid haemorrhage", "Active internal bleeding", "Intracranial or spinal surgery or serious head injury within 3 months (label); AHA 2026 uses 14 days, then case by case up to 3 months", "Intracranial neoplasm, AVM or aneurysm with bleeding risk", "Bleeding diathesis", "Severe uncontrolled hypertension", "Use the full guideline checklist for stroke"],
         "cautions": ["Recent major surgery or puncture of a non-compressible vessel", "Age over 80, large infarct or very high NIHSS: higher haemorrhage risk", "Avoid IM injections, arterial punctures and catheters early after the infusion"],
         "boxed": [],
         "admin": ["Reconstitute 50 mg vial with 50 mL sterile water to 1 mg/mL; swirl, do not shake", "Draw up the exact dose and discard the excess before starting", "Dedicated line; no other drugs in the same line", "Flush the line with sodium chloride 0.9% at the end to give the remaining drug", "In India Actilyse is the usual brand; confirm the vial size before calculating volume"],
@@ -207,8 +207,8 @@ DETAIL = {
             {"for": "Mechanical heart valves", "routes": [
                 {"route": "Oral", "lines": ["Target INR 2.5 to 3.5 for mitral or high-risk valves; 2 to 3 for bileaflet aortic without risk factors"]},
             ]},
-            {"for": "Intracranial haemorrhage on warfarin (INR 1.4 or more)", "routes": [
-                {"route": "Reversal", "lines": ["Stop warfarin", "Vitamin K 10 mg IV", "4-factor PCC by INR and weight (or 3-factor PCC), preferred over fresh frozen plasma (NCS 2016)", "Recheck INR within 30 minutes to 1 hour"]},
+            {"for": "Intracranial haemorrhage on warfarin", "routes": [
+                {"route": "Reversal", "lines": ["Stop warfarin", "INR 2 or more: 4-factor PCC by INR and weight, preferred over fresh frozen plasma (AHA 2026)", "INR 1.3 to 1.9: PCC may be reasonable", "Vitamin K 10 mg IV once, straight after the PCC", "Recheck INR within 30 minutes to 1 hour"]},
             ]},
         ],
         "paeds": [],
@@ -228,7 +228,7 @@ DETAIL = {
         "boxed": ["Can cause major or fatal bleeding; regular INR monitoring is needed"],
         "admin": ["Same time each day; keep a consistent diet", "Elective neurosurgery: usually stopped about 5 days before with an INR check; bridging per local protocol", "Restart after ICH is a specialist decision, usually after several weeks"],
         "monitor": ["INR daily during initiation until stable, then every 1 to 4 weeks", "INR on the day of any procedure", "INR more often when antiseizure drugs or antibiotics start or stop", "New headache or neurological change"],
-        "refs": ["r3a_warfarin", "frontera2016", "r3a_nice_ng24", "p3_ferro2017", "ismp_high", "pi"],
+        "refs": ["aha_ich26", "r3a_warfarin", "frontera2016", "r3a_nice_ng24", "p3_ferro2017", "ismp_high", "pi"],
         "check": ["Stopping 5 days before surgery and restart timing after ICH are general teaching, not label instructions", "INR targets for mechanical valves follow valve guidelines, not the warfarin label"],
     },
 
@@ -813,7 +813,7 @@ DETAIL = {
                 {"route": "Oral", "lines": ["1.25 to 2.5 mg at bedtime for 3 days, then increase every 3 to 7 days", "Usual 20 to 30 mg daily; maximum 100 mg daily"]},
             ]},
             {"for": "Neuroleptic malignant syndrome (off-label)", "routes": [
-                {"route": "Oral or nasogastric", "lines": ["2.5 mg two or three times daily, increasing as needed, with stopping the causal drug and supportive care"]},
+                {"route": "Oral or nasogastric", "lines": ["2.5 mg two or three times daily, increasing as needed; maximum 45 mg/day", "Stop the causal drug and give supportive care; stopping bromocriptine too early can bring symptoms back"]},
             ]},
         ],
         "paeds": [
@@ -837,8 +837,8 @@ DETAIL = {
         "boxed": [],
         "admin": ["Always with food; start at bedtime", "Increase slowly to limit nausea and dizziness", "Patients resistant or intolerant should usually switch to cabergoline"],
         "monitor": ["Prolactin or IGF-1 and GH after dose changes", "Blood pressure, including postural", "Visual fields and MRI in macroadenoma", "Mental state"],
-        "refs": ["ne_parlodel_pi", "ne_melmed2011", "ne_katznelson2014", "pi"],
-        "check": ["NMS dosing is off-label and based on case series and general teaching", "Confirm the 11 to 15 year paediatric range against the current Parlodel label"],
+        "refs": ["p3_strawn2007", "ne_parlodel_pi", "ne_melmed2011", "ne_katznelson2014", "pi"],
+        "check": ["NMS dosing is off-label and based on case series and a published treatment table", "Confirm the 11 to 15 year paediatric range against the current Parlodel label"],
     },
 
     "octreotide": {

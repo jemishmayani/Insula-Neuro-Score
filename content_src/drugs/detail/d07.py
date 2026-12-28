@@ -694,7 +694,7 @@ DETAIL = {
                 {"route": "IV infusion", "lines": ["1000 mg twice, 2 weeks apart, or 375 mg/m2 weekly for 4 weeks", "Repeat about every 6 months, or when B cells repopulate (NEMOS)"]},
             ]},
             {"for": "Myasthenia gravis (MuSK or refractory)", "routes": [
-                {"route": "IV infusion", "lines": ["Same induction regimens as above; early option in MuSK disease (consensus 2020)"]},
+                {"route": "IV infusion", "lines": ["Same induction regimens as above; early option in MuSK disease (consensus 2020)", "Refractory AChR disease: benefit uncertain, an option after other drugs fail"]},
             ]},
             {"for": "Autoimmune encephalitis, second line", "routes": [
                 {"route": "IV infusion", "lines": ["375 mg/m2 weekly for 4 weeks, or 1000 mg twice 2 weeks apart (Abboud 2021)"]},

@@ -226,7 +226,8 @@ def build():
         limitations=[C("Signal change is not specific; discitis and tumour must be considered in the right context.", True), "Changes can convert between types over time."], confounders=conf(("Infection", "Can mimic type 1."),),
         whatItDoesNotTellYou=["The cause of pain."], commonErrors=["Calling discitis a Modic type 1 change without considering the clinical picture."],
         guideSections={"what": "Three types of endplate marrow change by T1/T2 signal.", "whenToUse": "Spine MRI reporting.", "howToPerform": "Compare endplate marrow signal on T1 and T2 with normal marrow; choose the type.", "clinicalContext": "Correlate with symptoms; consider infection when appropriate."},
-        sources=[{"citation": "Modic MT, Steinberg PM, Ross JS, Masaryk TJ, Carter JR. Degenerative disk disease: assessment of changes in vertebral body marrow with MR imaging. Radiology. 1988;166(1):193-199."}],
+        sources=[{"citation": "Modic MT, Steinberg PM, Ross JS, Masaryk TJ, Carter JR. Degenerative disk disease: assessment of changes in vertebral body marrow with MR imaging. Radiology. 1988;166(1):193-199."},
+                 {"citation": "Modic MT, Masaryk TJ, Ross JS, Carter JR. Imaging of degenerative disk disease. Radiology. 1988;168(1):177-186. (Adds type 3.)"}],
         licensing={"status": "Published classification with attribution", "note": "No reproduction restrictions identified."}))
 
     my = [("I", "Up to 25% slip", None), ("II", "26–50% slip", None), ("III", "51–75% slip", None), ("IV", "76–100% slip", None), ("V", "Over 100% (spondyloptosis)", None)]
@@ -286,7 +287,7 @@ def build():
         sources=[{"citation": "Koos WT, Day JD, Matula C, Levy DI. Neurotopographic considerations in the microsurgical treatment of small acoustic neurinomas. J Neurosurg. 1998;88(3):506-512."}],
         licensing={"status": "Published grading with attribution", "note": "No reproduction restrictions identified."}))
 
-    sp = [("I", "Macroscopically complete removal, including the dural attachment and any abnormal bone", "9% symptomatic recurrence at 10 years in Simpson's series."),
+    sp = [("I", "Macroscopically complete removal, including the dural attachment and any abnormal bone", "9% in the original series."),
           ("II", "Macroscopically complete removal with coagulation of the dural attachment", "19% in the original series."),
           ("III", "Macroscopically complete removal without resection or coagulation of the dural attachment or extradural extensions", "29% in the original series."),
           ("IV", "Subtotal removal", "39–44% in the original series."),
@@ -301,7 +302,7 @@ def build():
         interpretationRules=r, resultStates=s,
         clinicalContext=[C("Extent of resection is a key predictor of meningioma recurrence; the 1957 series showed rising recurrence with grade.", True)],
         clinicalInsights=[{"text": "Modern series find smaller differences between grades I–III; WHO grade and location also matter."}],
-        limitations=[C("Surgeon-reported; postoperative MRI may disagree.", True), "Recurrence figures come from a 1957 single-surgeon series."], confounders=conf(("Tumour location", "Limits achievable grade (e.g. skull base)."),),
+        limitations=[C("Surgeon-reported; postoperative MRI may disagree.", True), "Recurrence figures come from one department before modern imaging; recurrences appeared after about 5 years on average."], confounders=conf(("Tumour location", "Limits achievable grade (e.g. skull base)."),),
         whatItDoesNotTellYou=["WHO tumour grade.", "Need for adjuvant treatment on its own."], commonErrors=["Grading from imaging alone without the operative description."],
         guideSections={"what": "Five grades of meningioma resection.", "whenToUse": "Operative notes and follow-up planning after meningioma surgery.", "howToPerform": "From the operative findings, record removal of tumour, dura and bone; choose the grade.", "clinicalContext": "Used with WHO grade, MRI and location."},
         sources=[{"citation": "Simpson D. The recurrence of intracranial meningiomas after surgical treatment. J Neurol Neurosurg Psychiatry. 1957;20(1):22-39."}],
@@ -348,7 +349,8 @@ def build():
         limitations=[C("Developed in the radiograph/CT era; MRI-based Knosp grading is preferred for cavernous sinus invasion.", True), "Extrasellar stage wording differs between sources."],
         confounders=conf(("Empty sella or previous surgery", "Alters sellar contour."),), whatItDoesNotTellYou=["Hormonal activity.", "Visual function."], commonErrors=["Using stage letters without the sellar grade."],
         guideSections={"what": "Sellar grades 0–IV with extrasellar stages A–E.", "whenToUse": "Describing pituitary adenomas.", "howToPerform": "Grade the sellar floor; then assign the extrasellar extension.", "clinicalContext": "Used with Knosp grade, hormones and visual fields."},
-        sources=[{"citation": "Hardy J. Transsphenoidal microsurgery of the normal and pathological pituitary. Clin Neurosurg. 1969;16:185-217."},
+        sources=[{"citation": "Hardy J, Vezina JL. Transsphenoidal neurosurgery of intracranial neoplasm. Adv Neurol. 1976;15:261-273."},
+                 {"citation": "Hardy J. Transsphenoidal microsurgery of the normal and pathological pituitary. Clin Neurosurg. 1969;16:185-217. (Describes microadenoma surgery; the grades came later.)"},
                  {"citation": "Wilson CB. Neurosurgical management of large and invasive pituitary tumors. In: Tindall GT, Collins WF, eds. Clinical Management of Pituitary Disorders. New York: Raven Press; 1979:335-342."}],
         licensing={"status": "Published classification with attribution", "note": "No reproduction restrictions identified."}))
 

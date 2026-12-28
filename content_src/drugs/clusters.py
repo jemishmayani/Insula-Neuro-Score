@@ -5,16 +5,16 @@ theme or in two, or if a linked score or consent procedure does not exist."""
 
 # (id, title, icon, protocols in reading order)
 CLUSTERS = [
-    ("stroke", "Stroke and vascular", "stroke", ["ais-reperfusion", "ich-management", "sah-management", "cvt", "cerebrovascular", "bp-targets", "stroke-secondary"]),
+    ("stroke", "Stroke and vascular", "stroke", ["ais-reperfusion", "stroke-early-care", "ich-management", "sah-management", "cvt", "cerebrovascular", "bp-targets", "stroke-secondary"]),
     ("trauma", "Head injury and raised ICP", "tbi", ["tbi-initial", "icp-tiers", "osmotherapy", "csdh", "psh"]),
     ("spine", "Spine emergencies", "spine", ["sci-acute", "spinal-emergencies"]),
     ("seizures", "Seizures and epilepsy", "seizure", ["status", "status-refractory", "epilepsy-asm", "asm-prophylaxis", "phenytoin-levels"]),
-    ("infection", "Infection", "infection", ["meningitis", "encephalitis", "tb-meningitis", "neurocysticercosis", "tetanus", "prophylaxis"]),
+    ("infection", "Infection", "infection", ["meningitis", "encephalitis", "tb-meningitis", "crypto-meningitis", "neurocysticercosis", "tetanus", "vancomycin-levels", "prophylaxis"]),
     ("clotting", "Bleeding and clotting", "ich", ["reversal", "periop-antithrombotic", "vte-neuro"]),
-    ("sodium", "Sodium, electrolytes and steroids", "flask", ["sodium", "di-siadh", "electrolytes", "steroids", "steroid-cover", "pituitary-apoplexy"]),
+    ("sodium", "Sodium, hormones and steroids", "flask", ["sodium", "di-siadh", "electrolytes", "steroids", "steroid-cover", "pituitary-apoplexy", "prolactinoma"]),
     ("icu", "Neurocritical care", "icu", ["icu-sedation", "delirium", "nms-serotonin", "opioid-reversal", "neurotoxic-poisoning", "post-arrest", "brain-death"]),
     ("neuromuscular", "Neuromuscular and immune", "nerve", ["neuromuscular", "gbs-acute", "mg-management", "ms-nmosd-relapse"]),
-    ("neurology", "Headache, movement and general neurology", "neurology", ["acute-migraine", "headache-prevention", "iih", "pd-treatment", "pd-nbm", "neuropathic-spasticity", "wernicke", "wilson"]),
+    ("neurology", "Headache, movement and general neurology", "neurology", ["acute-migraine", "headache-prevention", "iih", "pd-treatment", "pd-nbm", "neuropathic-spasticity", "bells-palsy", "wernicke", "wilson"]),
     ("surgery", "Neurosurgery: around the operation", "skull", ["evd-shunt", "neuro-oncology", "pain-neurosurgery", "local-anaesthetic", "ponv-craniotomy"]),
     ("anaesthesia", "Neuro anaesthesia", "anaes", ["rsi-brain", "craniotomy-anaes", "awake-craniotomy", "aneurysm-anaes", "posterior-fossa-anaes", "pituitary-anaes", "spine-anaes", "inr-anaes",
                                                 "neuromonitoring-anaes", "anaes-brain-physiology", "vae", "malignant-hyperthermia"]),
@@ -25,6 +25,7 @@ URGENT = [("status", "Status epilepticus"), ("icp-tiers", "Raised ICP"), ("ais-r
           ("sah-management", "Subarachnoid haemorrhage"), ("tbi-initial", "Head injury"), ("sci-acute", "Spinal cord injury"), ("reversal", "Reverse anticoagulants")]
 
 SCORES = {
+    "stroke-early-care": ["nihss", "gcs", "aspects", "mrs"], "bells-palsy": ["hb"], "prolactinoma": ["knosp", "hardy"], "crypto-meningitis": ["gcs"],
     "ais-reperfusion": ["nihss", "aspects", "pcaspects", "mrs", "mtici"], "ich-management": ["ich", "ichvolume", "func", "gcs"], "sah-management": ["wfns", "hunthess", "mfisher", "vasograde"],
     "stroke-secondary": ["abcd2", "chadsvasc", "hasbled", "toast"], "cerebrovascular": ["nihss"], "bp-targets": ["cpp"], "tbi-initial": ["gcs", "gcsp", "pupils", "marshall", "rotterdam", "cchr"],
     "icp-tiers": ["cpp", "gcs", "marshall"], "osmotherapy": ["osmolality"], "csdh": ["markwalder", "gcs"], "sci-acute": ["frankel", "slic", "tlics", "mrc"],
@@ -33,6 +34,7 @@ SCORES = {
     "rsi-brain": ["mallampati", "cormack", "gcs"], "neuropathic-spasticity": ["mas", "mts"], "post-arrest": ["gcs"], "evd-shunt": ["evans", "fohr"], "spine-anaes": ["mallampati"],
 }
 CONSENT = {
+    "stroke-early-care": ["dc-stroke"], "crypto-meningitis": ["lumbar-puncture"], "prolactinoma": ["transsphenoidal"],
     "evd-shunt": ["evd", "vp-shunt", "etv"], "csdh": ["burr-hole-sdh", "mma-embolisation"], "sah-management": ["aneurysm-clipping", "coiling", "evd"], "ich-management": ["craniotomy-haematoma", "evd"],
     "ais-reperfusion": ["thrombectomy", "dc-stroke"], "tbi-initial": ["dc-evacuation", "icp-monitor"], "icp-tiers": ["icp-monitor", "evd"], "awake-craniotomy": ["awake-craniotomy"],
     "meningitis": ["lumbar-puncture"], "gbs-acute": ["plasma-exchange", "lumbar-puncture"], "mg-management": ["plasma-exchange"], "pituitary-apoplexy": ["transsphenoidal"], "iih": ["lumbar-puncture", "vp-shunt", "onsf"],

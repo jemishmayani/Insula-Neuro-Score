@@ -213,5 +213,48 @@
    ]
   }
  ],
- "itemType": "score"
+ "itemType": "score",
+ "outcomes": {
+  "title": "Goal the authors linked to each score",
+  "cols": [
+   "Score",
+   "Goal"
+  ],
+  "rows": [
+   {
+    "cells": [
+     "2 to 3",
+     "Long-term local control"
+    ],
+    "min": 2,
+    "max": 3
+   },
+   {
+    "cells": [
+     "4 to 5",
+     "Middle-term control"
+    ],
+    "min": 4,
+    "max": 5
+   },
+   {
+    "cells": [
+     "6 to 7",
+     "Short-term palliation"
+    ],
+    "min": 6,
+    "max": 7
+   },
+   {
+    "cells": [
+     "8 to 10",
+     "Supportive care"
+    ],
+    "min": 8,
+    "max": 10
+   }
+  ],
+  "source": "Tomita 2001",
+  "note": "Set before targeted drugs and immunotherapy: survival can now be longer for some tumours."
+ }
 }

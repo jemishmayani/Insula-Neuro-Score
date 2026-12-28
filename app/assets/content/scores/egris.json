@@ -251,5 +251,31 @@
    ]
   }
  ],
- "itemType": "score"
+ "itemType": "score",
+ "outcomes": {
+  "title": "Ventilated in the first week",
+  "cols": [
+   "EGRIS",
+   "Patients"
+  ],
+  "rows": [
+   {
+    "cells": [
+     "0 to 2",
+     "4%"
+    ],
+    "min": 0,
+    "max": 2
+   },
+   {
+    "cells": [
+     "5 to 7",
+     "65%"
+    ],
+    "min": 5,
+    "max": 7
+   }
+  ],
+  "source": "Walgaard 2010"
+ }
 }

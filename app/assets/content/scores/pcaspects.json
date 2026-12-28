@@ -181,7 +181,7 @@
    "text": "Early ischaemic changes are subtle; inter-rater agreement is moderate and improves with training and windowing."
   },
   "Sensitive to time from onset and CT technique.",
-  "Equal weighting does not reflect the functional importance of each region."
+  "Regional points only roughly reflect how important each region is for function."
  ],
  "confounders": [
   {
@@ -217,5 +217,32 @@
   "status": "Published scoring method, original wording",
   "note": "No reproduction restrictions identified; template images are not reproduced."
  },
- "itemType": "score"
+ "itemType": "score",
+ "outcomes": {
+  "title": "Basilar occlusion: favourable outcome (mRS 0–3)",
+  "cols": [
+   "pc-ASPECTS on CT angiography source images",
+   "Patients"
+  ],
+  "rows": [
+   {
+    "cells": [
+     "8 to 10",
+     "52%"
+    ],
+    "min": 8,
+    "max": 10
+   },
+   {
+    "cells": [
+     "0 to 7",
+     "4%"
+    ],
+    "min": 0,
+    "max": 7
+   }
+  ],
+  "source": "Puetz 2008, 46 patients",
+  "note": "Small study, before modern thrombectomy."
+ }
 }

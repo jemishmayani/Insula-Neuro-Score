@@ -38,7 +38,9 @@
      "route": "IV",
      "lines": [
       "75 to 125 mg (3 to 5 mL of 2.5%) as soon as possible",
-      "Refractory status needs intubation and an EEG-guided infusion"
+      "Refractory status (intubated, continuous EEG): load 2 to 7 mg/kg at no more than 50 mg/min",
+      "Then 0.5 to 5 mg/kg/h, titrated to EEG",
+      "Breakthrough seizures: 1 to 2 mg/kg bolus, then step the infusion up"
      ]
     }
    ]
@@ -133,6 +135,7 @@
   "Temperature and infection markers"
  ],
  "refs": [
+  "ncs_se",
   "ga_thiopental_uk",
   "btf4"
  ],

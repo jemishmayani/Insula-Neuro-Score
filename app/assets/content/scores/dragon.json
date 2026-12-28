@@ -266,7 +266,7 @@
    "id": "t3",
    "tone": "moderate",
    "label": "DRAGON {total}",
-   "summary": "Intermediate scores. The original abstract does not report outcome proportions for 4–7 points; outcome worsens as the score rises.",
+   "summary": "Intermediate scores: outcome worsens with each point. See the published figures below.",
    "range": "4–7",
    "detail": "A group-level association with 3-month outcome after intravenous alteplase, not an individual prediction. Integrate with the full clinical picture.",
    "min": 4,
@@ -306,7 +306,7 @@
   {
    "when": "total >= 8",
    "importance": "major",
-   "text": "High score: in the original publication no patient scoring 8–10 had a good outcome. Discuss expectations with the family alongside the full clinical picture."
+   "text": "High score: no patient scoring 8–10 had a good outcome in the first (Helsinki) group, and 1 of 14 scoring 8 did in the second (Basel). Discuss expectations with the family alongside the full clinical picture."
   },
   {
    "text": "Bleeding risk after thrombolysis is estimated by a different score (SEDAN)."
@@ -394,5 +394,98 @@
    ]
   }
  ],
- "itemType": "score"
+ "itemType": "score",
+ "outcomes": {
+  "title": "Outcome at 3 months",
+  "cols": [
+   "DRAGON",
+   "Good (mRS 0–2)",
+   "Very poor (mRS 5–6)"
+  ],
+  "rows": [
+   {
+    "cells": [
+     "0 to 1",
+     "96%",
+     "0%"
+    ],
+    "min": 0,
+    "max": 1
+   },
+   {
+    "cells": [
+     "2",
+     "88%",
+     "2%"
+    ],
+    "min": 2,
+    "max": 2
+   },
+   {
+    "cells": [
+     "3",
+     "74%",
+     "5%"
+    ],
+    "min": 3,
+    "max": 3
+   },
+   {
+    "cells": [
+     "4",
+     "About 55%",
+     "About 10%"
+    ],
+    "min": 4,
+    "max": 4
+   },
+   {
+    "cells": [
+     "5",
+     "About 46%",
+     "About 17%"
+    ],
+    "min": 5,
+    "max": 5
+   },
+   {
+    "cells": [
+     "6",
+     "About 26%",
+     "About 32%"
+    ],
+    "min": 6,
+    "max": 6
+   },
+   {
+    "cells": [
+     "7",
+     "About 13%",
+     "About 56%"
+    ],
+    "min": 7,
+    "max": 7
+   },
+   {
+    "cells": [
+     "8",
+     "0%",
+     "70%"
+    ],
+    "min": 8,
+    "max": 8
+   },
+   {
+    "cells": [
+     "9 to 10",
+     "0%",
+     "100%"
+    ],
+    "min": 9,
+    "max": 10
+   }
+  ],
+  "source": "Strbian 2012, Helsinki patients",
+  "note": "Scores 4 to 7 were read from a graph. In the second group of patients (Basel), 1 of 14 who scored 8 had a good outcome."
+ }
 }

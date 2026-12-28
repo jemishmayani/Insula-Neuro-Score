@@ -777,6 +777,8 @@
   "nc_who_men25": "World Health Organization. WHO guidelines on meningitis diagnosis, treatment and care. Geneva: WHO; 2025.",
   "nc_ucd_ivt": "UC Davis Health adult meningitis guideline (intraventricular dosing, after IDSA 2017).",
   "nc_greenberg": "Greenberg MS, Agarwal N, editors. Greenberg's Handbook of Neurosurgery. 11th ed. New York: Thieme; 2027.",
+  "nc_ncsrev26": "Caylor Vallejo M, Kennedy LS, Dengler B, et al. Treatment of antithrombotic-associated intracranial hemorrhage in adults: a focused guideline update from the Neurocritical Care Society and the Society of Critical Care Medicine. Neurocrit Care. 2026. doi:10.1007/s12028-026-02601-4.",
+  "nc_padis25": "Lewis K, Balas MC, Stollings JL, et al. A focused update to the clinical practice guidelines for the prevention and management of pain, anxiety, agitation/sedation, delirium, immobility, and sleep disruption in adult patients in the ICU. Crit Care Med. 2025;53(3):e711-e727.",
   "nc_ahaich26": "American Heart Association/American Stroke Association. 2026 Guideline for the management of spontaneous intracerebral hemorrhage. Stroke. 2026. doi:10.1161/STR.0000000000000541.",
   "nc_napse": "Ministry of Health and Family Welfare, Government of India. National Action Plan for Prevention and Control of Snakebite Envenoming (NAPSE). National Centre for Disease Control.",
   "nc_cdctet": "Centers for Disease Control and Prevention. Clinical care of tetanus.",
@@ -1163,8 +1165,15 @@
      ]
     },
     {
-     "text": "Important contraindications include haemorrhage on CT, extensive clear hypodensity, ischaemic stroke or severe head injury within 3 months, intracranial or spinal surgery within 3 months, prior intracerebral haemorrhage, GI bleeding within 21 days, platelets below 100,000/mm3, INR above 1.7, treatment-dose LMWH within 24 hours, aortic dissection and infective endocarditis.",
+     "text": "Do not thrombolyse (AHA/ASA 2026): haemorrhage or extensive clear hypodensity on CT, moderate to severe head injury or intracranial or spinal surgery within 14 days, spinal cord injury within 3 months, platelets below 100,000/mm3, INR above 1.7, infective endocarditis, aortic arch dissection, intra-axial tumour, and anti-amyloid treatment or ARIA.",
      "src": [
+      "nl_aha2026"
+     ]
+    },
+    {
+     "text": "Relative contraindications in 2026, weighed case by case: DOAC within 48 hours, stroke within 3 months, head injury or neurosurgery 14 days to 3 months ago, previous intracerebral haemorrhage, and GI bleeding within 21 days. The 2019 list treated most of these as reasons to withhold, so say which edition you are quoting.",
+     "src": [
+      "nl_aha2026",
       "nl_aha2019"
      ]
     },
@@ -1277,10 +1286,22 @@
      ]
     },
     {
-     "text": "ATTENTION (within 12 hours) and BAOCHE (6 to 24 hours) showed benefit of thrombectomy for basilar artery occlusion, and the 2026 guideline gives a strong recommendation within 24 hours for NIHSS 10 or more.",
+     "text": "ATTENTION (within 12 hours) and BAOCHE (6 to 24 hours) showed benefit of thrombectomy for basilar artery occlusion. The 2026 guideline recommends it within 24 hours for pre-stroke mRS 0-1, NIHSS 10 or more and pc-ASPECTS 6 or more; with NIHSS 6 to 9 benefit is not established.",
      "src": [
       "nl_attention",
       "nl_baoche",
+      "nl_aha2026"
+     ]
+    },
+    {
+     "text": "At 6 to 24 hours AHA/ASA 2026 recommends thrombectomy for ICA or M1 occlusion with pre-stroke mRS 0-1, NIHSS 6 or more and ASPECTS 6 or more, without asking for DAWN or DEFUSE 3 imaging criteria. ASPECTS 3 to 5 is included under age 80 without major mass effect.",
+     "src": [
+      "nl_aha2026"
+     ]
+    },
+    {
+     "text": "Dominant proximal M2 occlusion within 6 hours is a reasonable target, though benefit is uncertain; non-dominant M2, distal MCA, ACA and PCA occlusions are not recommended for thrombectomy.",
+     "src": [
       "nl_aha2026"
      ]
     },
@@ -11684,7 +11705,7 @@
      ]
     },
     {
-     "text": "For antithrombotic-associated intracranial haemorrhage, guidelines advise vitamin K plus 4-factor PCC for warfarin, idarucizumab for dabigatran, and andexanet or PCC for factor Xa inhibitors.",
+     "text": "For antithrombotic-associated intracranial haemorrhage, guidelines advise vitamin K plus 4-factor PCC for warfarin, idarucizumab for dabigatran, and 4-factor PCC, preferred over andexanet, for factor Xa inhibitors.",
      "src": [
       "nc_ncsreversal",
       "nc_ahaich22"
@@ -12010,7 +12031,7 @@
    "id": "nc-ich-bp-lowering",
    "area": "Intracerebral haemorrhage",
    "title": "Blood pressure lowering in acute ICH: INTERACT2 and ATACH-2",
-   "summary": "What the major BP trials in ICH found, the AHA 2022 target, and the care bundle approach of INTERACT3.",
+   "summary": "What the major BP trials in ICH found, the AHA 2026 target, and the care bundle approach of INTERACT3.",
    "keywords": [
     "ich",
     "intracerebral haemorrhage",
@@ -12048,15 +12069,21 @@
      ]
     },
     {
-     "text": "For comparison, AHA 2022 stated that in mild to moderate ICH with systolic BP 150 to 220 mmHg, lowering to a target of 140 mmHg while keeping it in the range of 130 to 150 mmHg is safe and may improve function, and that lowering below 130 mmHg is potentially harmful.",
+     "text": "With systolic BP over 220 mmHg, AHA/ASA 2026 advises a slower fall: gradually to 130 to 140 mmHg, or a first reduction of less than 30% (to about 160 to 180 mmHg).",
+     "src": [
+      "nc_ahaich26"
+     ]
+    },
+    {
+     "text": "The older 2022 guideline aimed for 140 mmHg (range 130 to 150) when systolic BP was 150 to 220 mmHg; an examiner may still quote it.",
      "src": [
       "nc_ahaich22"
      ]
     },
     {
-     "text": "AHA 2022 advises starting BP treatment early (ideally within 2 hours) and achieving smooth, sustained control while avoiding large peaks and variability.",
+     "text": "Start early and keep control smooth and sustained; large relative drops in pressure are linked to harm, including kidney injury.",
      "src": [
-      "nc_ahaich22"
+      "nc_ahaich26"
      ]
     },
     {
@@ -12067,12 +12094,11 @@
     }
    ],
    "pitfalls": [
-    "Dropping systolic BP below 130 mmHg in the first hours, which AHA 2022 calls potentially harmful.",
+    "Dropping systolic BP below 130 mmHg in the first hours: treat 130 as the point to stop.",
     "Using sublingual nifedipine, which causes unpredictable falls."
    ],
    "verify": [
-    "Avoidance of sublingual nifedipine is from general teaching.",
-    "The 2026 guideline was read from its abstract and summaries, not the full text."
+    "Avoidance of sublingual nifedipine is from general teaching."
    ],
    "related": {
     "scores": [
@@ -12127,10 +12153,10 @@
    ],
    "points": [
     {
-     "text": "For warfarin with intracranial haemorrhage, give 4-factor PCC (preferred over plasma because it is faster and needs less volume) together with intravenous vitamin K 10 mg.",
+     "text": "Warfarin with ICH and INR 2.0 or more: 4-factor PCC is recommended over plasma because it is faster and needs less volume, followed by intravenous vitamin K 10 mg once. At INR 1.3 to 1.9 PCC may be reasonable. Start within 60 minutes of arrival.",
      "src": [
-      "nc_ncsreversal",
-      "nc_ahaich22"
+      "nc_ahaich26",
+      "nc_ncsreversal"
      ]
     },
     {
@@ -12140,10 +12166,10 @@
      ]
     },
     {
-     "text": "For factor Xa inhibitor bleeding the 2016 NCS/SCCM guideline suggested 4-factor PCC (or activated PCC) 50 units/kg; andexanet alfa, licensed later, was a reasonable option in AHA 2022. The 2026 guideline leaves it out because it is no longer available in the US, so PCC is the practical choice.",
+     "text": "Factor Xa inhibitor bleeding: the 2026 NCS/SCCM update suggests 4-factor PCC rather than andexanet alfa, in both spontaneous and traumatic ICH. The 2016 version used PCC or activated PCC 50 units/kg. Andexanet is no longer available in the US.",
      "src": [
+      "nc_ncsrev26",
       "nc_ncsreversal",
-      "nc_ahaich22",
       "nc_ahaich26"
      ]
     },
@@ -12168,8 +12194,17 @@
      ]
     },
     {
-     "text": "Desmopressin 0.4 micrograms/kg may be considered for ICH associated with aspirin or other antiplatelet drugs.",
+     "text": "Platelets before neurosurgery: suggested for spontaneous ICH on aspirin. For traumatic intracranial bleeding on antiplatelets the 2026 update makes no recommendation.",
      "src": [
+      "nc_ncsrev26",
+      "nc_ahaich26"
+     ]
+    },
+    {
+     "text": "Desmopressin for antiplatelet-associated ICH: benefit is uncertain and the 2026 update makes no recommendation. The 2016 dose was 0.4 micrograms/kg once.",
+     "src": [
+      "nc_ncsrev26",
+      "nc_ahaich26",
       "nc_ncsreversal"
      ]
     }
@@ -12208,6 +12243,7 @@
     "nc_ahaich22",
     "nc_ahaich26",
     "nc_annexai",
+    "nc_ncsrev26",
     "nc_ncsreversal",
     "nc_patch"
    ]
@@ -12357,9 +12393,9 @@
      ]
     },
     {
-     "text": "AHA 2019 states that in patients 60 or younger who deteriorate within 48 hours despite medical therapy, decompressive craniectomy with dural expansion is reasonable, and in those over 60 it may be considered after discussing likely disability.",
+     "text": "AHA/ASA 2026: for patients 60 or younger who deteriorate within 48 hours despite medical therapy, decompressive craniectomy with dural expansion is beneficial for survival and function (class 1). Over 60 it may be considered to reduce mortality. Falling consciousness from swelling is a reasonable trigger.",
      "src": [
-      "nc_ahaais19"
+      "nc_ahaais26"
      ]
     },
     {
@@ -12370,9 +12406,9 @@
      ]
     },
     {
-     "text": "Space-occupying cerebellar infarction causing brain-stem compression or hydrocephalus is treated with suboccipital decompressive craniectomy, with or without ventricular drainage.",
+     "text": "Cerebellar infarction: ventricular drainage is recommended for obstructive hydrocephalus, and suboccipital craniectomy with dural expansion for deterioration from brain-stem compression or a volume of 35 mL or more.",
      "src": [
-      "nc_ahaais19"
+      "nc_ahaais26"
      ]
     }
    ],
@@ -12381,8 +12417,7 @@
     "Calling mRS 4 a good outcome without explaining what it means for daily life."
    ],
    "verify": [
-    "The DWI volume threshold of 145 mL comes from observational data and textbook teaching.",
-    "Check the 2026 AHA/ASA guideline wording on hemicraniectomy."
+    "The DWI volume threshold of 145 mL comes from observational data and textbook teaching."
    ],
    "related": {
     "scores": [
@@ -12396,7 +12431,7 @@
      "hypertonic-saline"
     ],
     "protocols": [
-     "cerebrovascular",
+     "stroke-early-care",
      "osmotherapy"
     ],
     "consent": [
@@ -12405,7 +12440,7 @@
    },
    "specialty": "neurocritical",
    "src": [
-    "nc_ahaais19",
+    "nc_ahaais26",
     "nc_destiny2",
     "nc_oxford",
     "nc_vahedi"
@@ -13346,8 +13381,9 @@
      ]
     },
     {
-     "text": "PADIS recommends against routinely using haloperidol or atypical antipsychotics to prevent or treat delirium, and favours non-drug measures such as sleep promotion, early mobilisation and reorientation.",
+     "text": "Antipsychotics for delirium: the 2025 PADIS update makes no recommendation for or against treatment with them (the 2018 guideline suggested against routine use). It suggests enhanced mobilisation and rehabilitation, and melatonin.",
      "src": [
+      "nc_padis25",
       "nc_padis"
      ]
     }
@@ -13380,6 +13416,7 @@
    "src": [
     "nc_oxford",
     "nc_padis",
+    "nc_padis25",
     "nc_rass",
     "nc_sibicc19"
    ]

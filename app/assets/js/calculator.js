@@ -82,8 +82,11 @@
     return cm.range.min + "–" + cm.range.max;
   }
   /** The code/points tag beside an option; empty when it would only repeat the option's label (e.g. "Flexor"). */
+  var sumTags = false;   // in a score that adds up, a worded code ("one", "≥80") gives way to the points it adds
+  function ptsTag(code, points) { return code == null || (sumTags && points != null && !/^[A-Z]{0,2}\d+(\.\d+)?\+?$/.test(String(code))) ? points : code; }
   function optTag(o) {
-    var t = o.code != null ? o.code : o.points;
+    var t = ptsTag(o.code, o.points);
+    if (/^(yes|no)$/.test(String(t))) return "";
     return t != null && String(t).toLowerCase() === String(o.label).toLowerCase() ? "" : t;
   }
   function choiceRow(d, kind, o, checked) {
@@ -171,7 +174,21 @@
     return plan.targets.filter(function (t) { return t.side === answers[plan.sideId] && t.site === (site == null ? null : site); })[0] || null;
   }
 
+  /** Published figures for each result (score.outcomes): what happened to the patients in the paper. The row for this
+      result is marked; in the guide (no result) none is. */
+  function outcomeRowOn(row, r) {
+    if (!r || r.status !== "complete") return false;
+    if (row.states) return row.states.indexOf(r.state.id) >= 0;
+    return typeof r.total === "number" && r.total >= row.min && r.total <= row.max;
+  }
+  function outcomesHTML(o, r) {
+    return '<table class="breakdown outcomes"><thead><tr>' + o.cols.map(function (c) { return '<th scope="col">' + esc(c).replace(/(\d)–(\d)/g, "$1\u2060–\u2060$2") + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      o.rows.map(function (row) { var on = outcomeRowOn(row, r); return "<tr" + (on ? ' class="is-this"' : "") + ">" + row.cells.map(function (c, i) {
+        return i ? "<td>" + esc(c) + "</td>" : '<th scope="row">' + esc(c) + (on ? '<span class="this-tag">This result</span>' : "") + "</th>"; }).join("") + "</tr>"; }).join("") + "</tbody></table>" +
+      '<p class="outcomes-src">' + esc(o.source) + ". " + (o.note ? esc(o.note) + " " : "") + "These describe the patients studied, not this patient.</p>";
+  }
   function resultHTML(score, r, links, guideHref, withCase, caseUI) {
+    sumTags = score.calculationMethod.type === "sum";
     var tone = r.state.tone, pres = r.presentation || {};
     var meter = r.bands ? UI.ScaleMeter({ min: r.range.min, max: r.range.max, value: r.status === "complete" ? r.total : null, bands: r.bands, label: score.abbreviation }) : "";
     var h = UI.ResultCard({ tone: tone, label: stateLabel(r), value: r.display, typeLabel: pres.typeLabel,
@@ -191,7 +208,7 @@
       var shown = c.items.filter(function (it) { var d = score.inputDefinitions.filter(function (x) { return x.id === it.inputId; })[0]; return !(d && d.detail && it.status === "empty"); });
       if (!shown.length) return "";
       var rows = shown.map(function (it) {
-        var tag = it.status === "ok" ? (it.code != null ? it.code : it.points) : it.status === "nt" ? it.code : "–";
+        var tag = it.status === "ok" ? ptsTag(it.code, it.points) : it.status === "nt" ? it.code : "–";
         if (tag != null && String(tag).toLowerCase() === String(it.display).toLowerCase()) tag = "";
         return '<tr class="bd-' + it.status + '"><th scope="row">' + esc(it.short) + "</th><td>" + esc(it.display) + (it.reason ? " (" + esc(it.reason) + ")" : "") +
           '</td><td class="pts">' + esc(tag) + "</td></tr>";
@@ -205,6 +222,7 @@
     if (r.state.detail) interpItems.push({ text: r.state.detail, importance: tone === "high" || tone === "critical" ? "major" : "standard" });
     if (pres.describes) interpItems.push({ title: "Result type: " + pres.typeLabel, text: pres.describes });
     if (interpItems.length) h += '<div class="result-block" data-block="interpretation">' + UI.InsightSection({ section: { type: "interpretation", title: "Interpretation", question: "What does the result represent?", items: interpItems }, collapsible: true }) + "</div>";
+    if (score.outcomes) h += '<div class="result-block" data-block="outcomes">' + UI.Collapsible({ key: "outcomes", title: score.outcomes.title, icon: "chart", body: outcomesHTML(score.outcomes, r) }) + "</div>";
     // Insight sections (same structured content as the guide)
     (r.insightSet ? r.insightSet.sections : []).forEach(function (sec) {
       h += '<div class="result-block" data-block="' + sec.type + '">' + UI.InsightSection({ section: sec, collapsible: true }) + "</div>";
@@ -220,7 +238,7 @@
   }
   function shareText(score, r) {
     var lines = [r.shareText || (score.abbreviation + " " + r.display)];
-    r.breakdown.forEach(function (c) { c.items.forEach(function (it) { if (it.status === "ok" || it.status === "nt") lines.push(it.short + ": " + it.display + (it.reason ? " (" + it.reason + ")" : "") + " [" + (it.status === "nt" ? it.code : (it.code != null ? it.code : it.points)) + "]"); }); });
+    r.breakdown.forEach(function (c) { c.items.forEach(function (it) { if (it.status === "ok" || it.status === "nt") lines.push(it.short + ": " + it.display + (it.reason ? " (" + it.reason + ")" : "") + " [" + (it.status === "nt" ? it.code : ptsTag(it.code, it.points)) + "]"); }); });
     r.warnings.forEach(function (w) { lines.push("Note: " + w.message); });
     lines.push(score.version.label + ". Calculated with Insula Neuro Score; interpret in clinical context.");
     return lines.join("\n");
@@ -231,6 +249,7 @@
   function mount(el, score, answers, opts) {
     opts = opts || {};
     var links = opts.links || function () { return null; };
+    sumTags = score.calculationMethod.type === "sum";
     var plan = opts.onCase ? sitePlan(score) : null, virtualSite = null, diagramKey = null;
     if (plan) plan.scoreId = score.id;
     var details = score.inputDefinitions.filter(function (d) { return d.detail && !(plan && (d.id === plan.sideId || d.id === plan.siteId)); });
@@ -287,7 +306,12 @@
       });
       var total = requiredCount, done = total - r.missing.length;
       var prog = '<span class="bar"><i style="width:' + Math.round(done / total * 100) + '%"></i></span>' + done + " of " + total + " answered";
-      if (prog !== lastProg) { el.querySelector(".calc-progress").innerHTML = prog; lastProg = prog; }
+      if (prog !== lastProg) {
+        var pg = el.querySelector(".calc-progress"), pi = pg.querySelector(".bar i");
+        if (pi) { pi.style.width = Math.round(done / total * 100) + "%"; pg.lastChild.nodeValue = done + " of " + total + " answered"; }   // keep the bar so it glides
+        else pg.innerHTML = prog;
+        lastProg = prog;
+      }
       var bar = el.querySelector(".result-bar");
       var barCls = "result-bar tone-" + r.state.tone + (barHidden ? " is-hidden" : "");
       if (bar && bar.className !== barCls) bar.className = barCls;
@@ -295,6 +319,7 @@
       var compact = r.formula && /^[A-Z]+[A-Z0-9]*( \+ [A-Z]+[A-Z0-9]*)+$/.test(r.formula) ? r.formula.replace(/ \+ /g, " ") : null;
       var barValue = compact ? (r.status === "complete" ? compact + " = " + r.display : compact) : r.display;
       var barHTML = UI.stateIcon(r.state.tone) + '<span class="rb-value' + (compact ? " has-formula" : "") + '">' + esc(barValue) + '</span><span class="rb-label">' + esc(r.status === "incomplete" ? done + " of " + total + " answered" : stateLabel(r)) + "</span>" + UI.icon("down");
+      if (bar) bar.style.setProperty("--done", total ? (done / total).toFixed(3) : "1");
       if (bar && barHTML !== lastBar) { bar.innerHTML = barHTML; lastBar = barHTML; }
       if (opts.onResult) opts.onResult(r);
     }
@@ -468,6 +493,7 @@
 
   /** guideHTML(score, links, calcHref, ctx) — ctx: { clusters: [...], entry: id → catalogue entry } */
   function guideHTML(score, links, calcHref, ctx) {
+    sumTags = score.calculationMethod.type === "sum";
     ctx = ctx || {}; var entry = ctx.entry || function () { return null; };
     var g = score.guideSections || {}, cm = score.calculationMethod, I = global.InsulaEngine.insights;
     var GI = I.forGuide(score), pres = I.presentation(score);
@@ -497,7 +523,7 @@
     var TYPE_COL = { score: "Value", grade: "Grade", classification: "Class", measurement: "Value" };
     var colHead = function (d) {
       if (d.type === "multi" || d.pointBands) return "Points";
-      var asCode = (d.options || []).some(function (o) { return o.code != null && String(o.code) !== String(o.points); });
+      var asCode = !sumTags && (d.options || []).some(function (o) { return o.code != null && String(o.code) !== String(o.points); });
       if (!asCode) return "Points";
       return cm.type === "select" && cm.input === d.id ? (TYPE_COL[score.itemType] || "Value") : "Code";
     };
@@ -531,7 +557,8 @@
     /* 6 Interpretation: result type card + state cards */
     var interp = (pres ? UI.InsightSection({ section: { type: "interpretation", title: "Result type", question: "", items: [{ title: pres.typeLabel, text: pres.describes }] }, hideTitle: true }) : "") +
       '<h4 class="sub-h">Result states</h4><ul class="insight-list">' + score.resultStates.map(function (st) {
-        return UI.StateCard({ tone: st.tone, range: st.range, label: st.label.replace(/\{[^}]+\}/g, "").trim() || UI.TONE_LABEL[st.tone], summary: st.summary, detail: st.detail }); }).join("") + "</ul>";
+        return UI.StateCard({ tone: st.tone, range: st.range, label: st.label.replace(/\{[^}]+\}/g, "").trim() || UI.TONE_LABEL[st.tone], summary: st.summary, detail: st.detail }); }).join("") + "</ul>" +
+      (score.outcomes ? '<h4 class="sub-h">' + esc(score.outcomes.title) + "</h4>" + outcomesHTML(score.outcomes, null) : "");
 
     /* 7 Clinical context */
     var context = (g.clinicalContext ? infoBox(null, "<p>" + esc(g.clinicalContext) + "</p>", "primary") : "") +

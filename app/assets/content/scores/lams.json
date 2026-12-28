@@ -238,5 +238,25 @@
    ]
   }
  ],
- "itemType": "score"
+ "itemType": "score",
+ "outcomes": {
+  "title": "Finding a large vessel occlusion",
+  "cols": [
+   "Cut-off",
+   "Sensitivity",
+   "Specificity"
+  ],
+  "rows": [
+   {
+    "cells": [
+     "4 or more",
+     "0.81",
+     "0.89"
+    ],
+    "min": 4,
+    "max": 5
+   }
+  ],
+  "source": "Nazliel 2008"
+ }
 }

@@ -47,7 +47,7 @@
     {
      "route": "IV bolus",
      "lines": [
-      "0.1 to 0.2 mg/kg, up to 0.4 mg/kg per dose, every 4 to 6 hours (AAP)",
+      "0.1 to 0.2 mg/kg, up to 0.4 mg/kg per dose, every 4 hours (AAP 2017)",
       "US label: 1.7 to 3.5 mg/kg per day in 4 to 6 divided doses"
      ]
     }
@@ -116,11 +116,10 @@
   "icu_hydralazine_uk",
   "d04_acog767",
   "d04_aap_htn",
-  "aha_ich",
+  "aha_ich26",
   "ismp_lasa"
  ],
  "check": [
-  "Pregnancy dosing read from a protocol reproducing the ACOG algorithm",
-  "AAP paediatric dose confirmed from a secondary summary"
+  "Pregnancy dosing read from a protocol reproducing the ACOG algorithm"
  ]
 }

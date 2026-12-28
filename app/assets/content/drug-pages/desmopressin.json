@@ -20,7 +20,8 @@
     {
      "route": "IV infusion",
      "lines": [
-      "0.4 micrograms/kg once"
+      "0.4 micrograms/kg once (2016 guideline)",
+      "Benefit is uncertain: the 2026 NCS/SCCM update makes no recommendation"
      ]
     }
    ]
@@ -127,9 +128,9 @@
  "refs": [
   "d04_ddavp_us",
   "d04_ddavp_uk",
-  "frontera2016"
+  "frontera2016",
+  "ncs_rev26",
+  "aha_ich26"
  ],
- "check": [
-  "Benefit of desmopressin in antiplatelet ICH is uncertain; guideline support is weak"
- ]
+ "check": []
 }

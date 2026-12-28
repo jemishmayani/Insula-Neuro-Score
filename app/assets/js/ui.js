@@ -197,7 +197,7 @@
       (it.conditional ? '<span class="ins-tag">When applicable</span>' : "");
     var body = it.factor ? '<p class="ins-text"><b>' + esc(it.factor) + "</b>" + (it.effect ? " — " + esc(it.effect) : "") + "</p>" : '<p class="ins-text">' + esc(it.text) + "</p>";
     return '<li class="insight-card tone-' + tone + (major ? " is-major" : "") + (it.contextual ? " is-contextual" : "") + '" data-type="' + esc(o.type) + '">' +
-      '<span class="ins-icon" aria-hidden="true">' + icon(t.icon) + '</span><div class="ins-body"><span class="ins-type">' + esc(t.label) + "</span>" +
+      '<span class="ins-icon" aria-hidden="true">' + icon(t.icon) + '</span><div class="ins-body"><span class="ins-type' + (o.quietType ? " vh" : "") + '">' + esc(t.label) + "</span>" +
       (it.title ? '<b class="ins-title">' + esc(it.title) + "</b>" : "") + body + (tags ? '<div class="ins-tags">' + tags + "</div>" : "") + "</div></li>";
   }
   /* ---------------- Collapsible sections ----------------
@@ -234,7 +234,7 @@
   function InsightSection(o) {
     var sec = o.section; if (!sec.items.length) return "";
     var pri = sec.items.filter(function (i) { return i.contextual || i.importance === "major"; });
-    var card = function (i) { return InsightCard({ type: sec.type, item: i }); };
+    var card = function (i) { return InsightCard({ type: sec.type, item: i, quietType: o.collapsible }); };
     var list = '<ul class="insight-list">' + pri.concat(sec.items.filter(function (i) { return pri.indexOf(i) < 0; })).map(card).join("") + "</ul>";
     if (o.collapsible) {
       var open = o.open != null ? o.open : (pri.length > 0 || sec.type === "interpretation" || sec.type === "context");

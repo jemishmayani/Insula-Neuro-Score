@@ -68,6 +68,23 @@
     "calculation": "7",
     "source": "Manual calculation from the published scoring rules"
    }
+  },
+  {
+   "name": "five points",
+   "answers": {
+    "age": "gt60",
+    "diar": "no",
+    "gbs": "4"
+   },
+   "expect": {
+    "total": 5,
+    "state": "midhigh"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1+0+4 = 5",
+    "source": "van Koningsveld 2007, Table 4 (5 is its own group)"
+   }
   }
  ]
 }

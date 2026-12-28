@@ -37,6 +37,18 @@
      ]
     }
    ]
+  },
+  {
+   "for": "Neuroleptic malignant syndrome, moderate or severe (off-label)",
+   "routes": [
+    {
+     "route": "Oral or nasogastric",
+     "lines": [
+      "100 mg every 8 hours",
+      "Alternative to bromocriptine; stop the causal drug and give supportive care"
+     ]
+    }
+   ]
   }
  ],
  "paeds": [
@@ -118,6 +130,7 @@
   "Level of consciousness scores when used after TBI"
  ],
  "refs": [
+  "p3_strawn2007",
   "r3n_amantadine",
   "nm_nice_ng71",
   "d08_giacino2012"

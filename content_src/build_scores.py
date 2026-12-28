@@ -432,7 +432,12 @@ if __name__ == "__main__":
         sc["relatedScores"] = [r for r in sc["relatedScores"] if r["id"] in impl]   # only link to scores shown in the app
     os.makedirs(os.path.join(OUT, "scores"), exist_ok=True); os.makedirs(os.path.join(OUT, "dev"), exist_ok=True)
     for f in os.listdir(os.path.join(OUT, "scores")): os.remove(os.path.join(OUT, "scores", f))
+    from outcomes import OUTCOMES
+    unknown = set(OUTCOMES) - {s["id"] for s in scores}; assert not unknown, "outcomes for unknown scores: %s" % sorted(unknown)
     for s in scores:
+        if s["id"] in OUTCOMES:
+            s["outcomes"] = OUTCOMES[s["id"]]; ids = {r["id"] for r in s["resultStates"]}
+            for r in s["outcomes"]["rows"]: assert set(r.get("states", [])) <= ids and len(r["cells"]) == len(s["outcomes"]["cols"]), (s["id"], r)
         json.dump(s, open(os.path.join(OUT, "scores", s["id"] + ".json"), "w"), ensure_ascii=False, indent=1)
     json.dump(demo, open(os.path.join(OUT, "dev", "demo-inputs.json"), "w"), ensure_ascii=False, indent=1)
     # ---- catalogue (v0.10): `scores` lists implemented scores only (shown in the app).

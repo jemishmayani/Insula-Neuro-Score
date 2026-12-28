@@ -31,6 +31,19 @@
      ]
     }
    ]
+  },
+  {
+   "for": "Severe neuroleptic malignant syndrome (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1 to 2.5 mg/kg first dose",
+      "Then 1 mg/kg every 6 hours if fever and rigidity settle quickly; taper or change to oral over the next days",
+      "Useful only with extreme fever, rigidity and hypermetabolism; stopping too early lets symptoms return"
+     ]
+    }
+   ]
   }
  ],
  "paeds": [
@@ -105,6 +118,7 @@
   "Liver enzymes after repeated doses"
  ],
  "refs": [
+  "p3_strawn2007",
   "r3a_dantrolene",
   "d10_dantrium_uk",
   "d10_aoa_mh2021",

@@ -117,7 +117,7 @@
    "label": "Grade I",
    "summary": "Macroscopically complete removal, including the dural attachment and any abnormal bone.",
    "range": "I",
-   "detail": "Recurrence: 9% symptomatic recurrence at 10 years in Simpson's series."
+   "detail": "Recurrence: 9% in the original series."
   },
   {
    "id": "s2",
@@ -168,7 +168,7 @@
    "text": "Surgeon-reported; postoperative MRI may disagree.",
    "importance": "major"
   },
-  "Recurrence figures come from a 1957 single-surgeon series."
+  "Recurrence figures come from one department before modern imaging; recurrences appeared after about 5 years on average."
  ],
  "confounders": [
   {

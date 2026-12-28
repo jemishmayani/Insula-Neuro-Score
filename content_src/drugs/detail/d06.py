@@ -465,7 +465,7 @@ DETAIL = {
                 {"route": "IV", "lines": ["15 mg/kg IV, starting within 120 minutes before incision", "Infuse over 1 to 2 hours; no intraoperative redose usually needed"]},
             ]},
             {"for": "Serious MRSA infection (bacteraemia, pneumonia, osteomyelitis)", "routes": [
-                {"route": "IV", "lines": ["Loading 20 to 35 mg/kg (actual body weight, maximum 3 g) in the critically ill", "Then 15 to 20 mg/kg every 8 to 12 hours, aiming for AUC 400 to 600 mg·h/L"]},
+                {"route": "IV", "lines": ["Loading 20 to 35 mg/kg (actual body weight, maximum 3 g) in the critically ill", "Then 15 to 20 mg/kg every 8 to 12 hours, aiming for AUC 400 to 600 mg·h/L", "Obesity: loading 20 to 25 mg/kg actual weight, maximum 3 g; most need no more than 4.5 g a day"]},
             ]},
         ],
         "paeds": [
@@ -476,7 +476,7 @@ DETAIL = {
                 {"route": "IV", "lines": ["15 mg/kg within 120 minutes before incision"]},
             ]},
             {"for": "Other serious infection", "routes": [
-                {"route": "IV", "lines": ["1 month and older: 10 mg/kg every 6 hours (label); adjust by levels", "Neonates: 15 mg/kg first dose, then 10 mg/kg every 12 hours in week 1, every 8 hours to 1 month"]},
+                {"route": "IV", "lines": ["Suspected serious MRSA, 3 months to under 12 years: 60 to 80 mg/kg a day every 6 hours, maximum 3.6 g a day (2020 consensus)", "Suspected serious MRSA, 12 years and over: 60 to 70 mg/kg a day every 6 to 8 hours, maximum 3.6 g a day", "Most children need no more than 3 g a day; check levels early above 2 g", "1 month and older: 10 mg/kg every 6 hours (label); adjust by levels", "Neonates: 15 mg/kg first dose, then 10 mg/kg every 12 hours in week 1, every 8 hours to 1 month"]},
             ]},
         ],
         "paeds_note": "",
@@ -731,7 +731,7 @@ DETAIL = {
         "admin": ["Reconstitute with sterile water only; dilute in glucose 5% to 1 to 2 mg/mL (0.2 to 0.5 mg/mL in small children)", "Flush lines with glucose 5%; do not mix with saline", "Infuse over 2 hours, shortening to 1 hour if tolerated; in-line filter at least 1 micron"],
         "monitor": ["Creatinine, potassium and magnesium daily during induction", "Blood count", "Fluid balance", "Infusion reactions with early doses"],
         "refs": ["nm_ambisome", "nm_who_crypto", "nm_hiv_oi", "nm_cornely", "nm_idsa_cand", "ab_idsa2017", "ismp_lasa"],
-        "check": ["That the WHO single 10 mg/kg regimen applies to children rests on the WHO guideline text, not seen in full here"],
+        "check": [],
     },
     "fluconazole": {
         "summary": "Triazole antifungal for cryptococcal meningitis (with amphotericin and flucytosine), consolidation and maintenance, CNS candidiasis step-down and candidaemia. It raises phenytoin and carbamazepine levels.",
@@ -771,7 +771,7 @@ DETAIL = {
         "admin": ["Oral and IV doses are the same (bioavailability over 90%)", "IV infusion no faster than about 10 mL per minute"],
         "monitor": ["Liver tests on long courses", "ECG and potassium with other QT-prolonging drugs", "Phenytoin and carbamazepine levels", "Kidney function for dosing"],
         "refs": ["nm_diflucan", "nm_who_crypto", "nm_hiv_oi", "nm_idsa_cand", "ab_idsa2017", "ismp_lasa"],
-        "check": ["Paediatric WHO cryptococcal dose (12 mg/kg, maximum 800 mg) not confirmed in the full WHO text here", "IV infusion rate of 10 mL per minute is from general teaching"],
+        "check": ["IV infusion rate of 10 mL per minute is from general teaching"],
     },
     "co-trimoxazole": {
         "summary": "Trimethoprim with sulfamethoxazole. Neuro uses include Toxoplasma encephalitis, Listeria meningitis in penicillin allergy and Nocardia brain abscess; it also treats and prevents Pneumocystis pneumonia.",

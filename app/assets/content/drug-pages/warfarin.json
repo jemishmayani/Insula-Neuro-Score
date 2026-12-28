@@ -27,14 +27,15 @@
    ]
   },
   {
-   "for": "Intracranial haemorrhage on warfarin (INR 1.4 or more)",
+   "for": "Intracranial haemorrhage on warfarin",
    "routes": [
     {
      "route": "Reversal",
      "lines": [
       "Stop warfarin",
-      "Vitamin K 10 mg IV",
-      "4-factor PCC by INR and weight (or 3-factor PCC), preferred over fresh frozen plasma (NCS 2016)",
+      "INR 2 or more: 4-factor PCC by INR and weight, preferred over fresh frozen plasma (AHA 2026)",
+      "INR 1.3 to 1.9: PCC may be reasonable",
+      "Vitamin K 10 mg IV once, straight after the PCC",
       "Recheck INR within 30 minutes to 1 hour"
      ]
     }
@@ -108,6 +109,7 @@
   "New headache or neurological change"
  ],
  "refs": [
+  "aha_ich26",
   "r3a_warfarin",
   "frontera2016",
   "r3a_nice_ng24",

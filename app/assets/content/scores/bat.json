@@ -209,5 +209,32 @@
    ]
   }
  ],
- "itemType": "score"
+ "itemType": "score",
+ "outcomes": {
+  "title": "Haematoma growth",
+  "cols": [
+   "BAT",
+   "Patients"
+  ],
+  "rows": [
+   {
+    "cells": [
+     "0 to 2",
+     "11.0%"
+    ],
+    "min": 0,
+    "max": 2
+   },
+   {
+    "cells": [
+     "3 to 5",
+     "50.8%"
+    ],
+    "min": 3,
+    "max": 5
+   }
+  ],
+  "source": "Morotti 2018",
+  "note": "A score of 3 or more: sensitivity 0.50, specificity 0.89."
+ }
 }

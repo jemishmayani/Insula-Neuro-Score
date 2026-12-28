@@ -63,6 +63,7 @@
   --motion-med: 260ms;
   --motion-zoom: 320ms;
   --motion-ease: cubic-bezier(.2, 0, 0, 1);
+  --motion-out: cubic-bezier(.05, .7, .1, 1);   /* things that arrive: quick start, long soft landing */
 }
 
 /* ---- Light theme (default) ---- */
@@ -80,6 +81,9 @@
   --color-rule: #E3E8EF;                   /* hairlines in the calm pages (v0.28) */
   --color-scrim: rgba(10, 22, 38, 0.45);
   --color-shadow: rgba(10, 22, 38, 0.16);
+  --elev-card: 0 1px 1px rgba(10, 22, 38, 0.04), 0 2px 8px rgba(10, 22, 38, 0.05);        /* cards rest on the page (v0.39) */
+  --elev-float: 0 -1px 0 rgba(10, 22, 38, 0.06), 0 -4px 16px rgba(10, 22, 38, 0.06);     /* bars that float above content */
+  --elev-bar: 0 4px 16px rgba(10, 22, 38, 0.18);                                         /* header, once the page has scrolled */
 
   --color-primary: #123C69;                /* UI components (radios, toggles, bars) */
   --color-primary-fill: #123C69;           /* filled buttons carrying text */
@@ -136,6 +140,9 @@
   --color-rule: #2E4462;
   --color-scrim: rgba(5, 12, 22, 0.55);
   --color-shadow: rgba(5, 12, 22, 0.40);
+  --elev-card: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 1px 3px rgba(5, 12, 22, 0.22);
+  --elev-float: 0 -1px 0 rgba(255, 255, 255, 0.07), 0 -8px 24px rgba(5, 12, 22, 0.35);
+  --elev-bar: 0 4px 16px rgba(5, 12, 22, 0.45);
 
   --color-primary: #F2C14E;
   --color-primary-fill: #F2C14E;
@@ -178,6 +185,7 @@
   --color-text-muted: var(--color-text);
   --color-border: var(--color-border-strong);
   --color-rule: var(--color-border-strong);
+  --elev-card: none;
   --border-width: 1.5px;
   --border-width-strong: 2px;
 }

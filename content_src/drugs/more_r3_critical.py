@@ -54,7 +54,7 @@ M("warfarin", "Warfarin", "Vitamin K antagonist (oral anticoagulant)", ["reversa
   [("Starting dose (genotype unknown)", "2–5 mg once daily; usual maintenance 2–10 mg daily; no loading doses; lower doses in older, frail and Asian patients"),
    ("Target INR", "2.0–3.0 for VTE and non-valvular AF; 2.5–3.5 for mechanical mitral valves"),
    ("Before surgery (label)", "Check the INR immediately before any procedure; weigh the risk of stopping against the bleeding risk"),
-   ("Intracranial haemorrhage with INR 1.4 or more (NCS 2016)", "Stop warfarin; vitamin K 10 mg IV plus 3- or 4-factor PCC, preferred over fresh frozen plasma")],
+   ("Intracranial haemorrhage (AHA 2026)", "Stop warfarin. INR 2.0 or more: 4-factor PCC, preferred over fresh frozen plasma, then vitamin K 10 mg IV. INR 1.3–1.9: PCC may be reasonable")],
   ["Pregnancy, except women with mechanical heart valves", "Bleeding tendencies, blood dyscrasias, active bleeding, CNS haemorrhage, cerebral aneurysm, aortic dissection",
    "Recent or planned CNS or eye surgery", "Spinal puncture, major regional or lumbar block anaesthesia", "Malignant hypertension", "Threatened miscarriage, eclampsia, pre-eclampsia",
    "Unsupervised patients at high risk of non-adherence"],

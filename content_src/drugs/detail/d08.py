@@ -384,6 +384,9 @@ DETAIL = {
             {"for": "Influenza A and herpes zoster (UK licence)", "routes": [
                 {"route": "Oral", "lines": ["Influenza: 100 mg daily for 4 to 5 days; prophylaxis 100 mg daily, usually up to 6 weeks", "Herpes zoster: 100 mg twice daily for 14 days, a further 14 days if pain persists"]},
             ]},
+            {"for": "Neuroleptic malignant syndrome, moderate or severe (off-label)", "routes": [
+                {"route": "Oral or nasogastric", "lines": ["100 mg every 8 hours", "Alternative to bromocriptine; stop the causal drug and give supportive care"]},
+            ]},
         ],
         "paeds": [
             {"for": "Influenza A, over 10 years (UK)", "routes": [
@@ -406,7 +409,7 @@ DETAIL = {
         "boxed": [],
         "admin": ["Give the last dose by mid-afternoon to limit insomnia", "Withdraw gradually, for example halving the dose weekly", "Effect in Parkinson's may wane after months"],
         "monitor": ["Creatinine clearance for dosing", "Confusion and hallucinations", "Oedema and skin", "Level of consciousness scores when used after TBI"],
-        "refs": ["r3n_amantadine", "nm_nice_ng71", "d08_giacino2012"],
+        "refs": ["p3_strawn2007", "r3n_amantadine", "nm_nice_ng71", "d08_giacino2012"],
         "check": ["TBI regimen is from a single trial and AAN 2018 guidance; not licensed", "Adamantane-resistant influenza is now common; check current national advice before antiviral use"],
     },
     "entacapone": {

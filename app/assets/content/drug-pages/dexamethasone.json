@@ -51,6 +51,17 @@
      ]
     }
    ]
+  },
+  {
+   "for": "Acute migraine in the emergency department, to stop it returning",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Single dose with the acute treatment (AHS 2016, Level B); trials used 8 to 24 mg"
+     ]
+    }
+   ]
   }
  ],
  "paeds": [
@@ -152,6 +163,7 @@
   "Muscle strength and bone health on long courses"
  ],
  "refs": [
+  "mi_orr2016",
   "d01_dexa_dm",
   "cns_mets",
   "degans",

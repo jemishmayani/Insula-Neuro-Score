@@ -32,7 +32,8 @@
     {
      "route": "Oral or nasogastric",
      "lines": [
-      "2.5 mg two or three times daily, increasing as needed, with stopping the causal drug and supportive care"
+      "2.5 mg two or three times daily, increasing as needed; maximum 45 mg/day",
+      "Stop the causal drug and give supportive care; stopping bromocriptine too early can bring symptoms back"
      ]
     }
    ]
@@ -112,13 +113,14 @@
   "Mental state"
  ],
  "refs": [
+  "p3_strawn2007",
   "ne_parlodel_pi",
   "ne_melmed2011",
   "ne_katznelson2014",
   "pi"
  ],
  "check": [
-  "NMS dosing is off-label and based on case series and general teaching",
+  "NMS dosing is off-label and based on case series and a published treatment table",
   "Confirm the 11 to 15 year paediatric range against the current Parlodel label"
  ]
 }

@@ -33,7 +33,8 @@
     {
      "route": "IV transfusion",
      "lines": [
-      "Consider only before emergency neurosurgery",
+      "Suggested only for spontaneous ICH on aspirin going for neurosurgery (NCS/SCCM 2026)",
+      "Traumatic bleeding: no recommendation either way",
       "Routine transfusion in non-surgical ICH worsened outcome (PATCH)"
      ]
     }

@@ -161,7 +161,7 @@ def build(gcs_inputs):
             clinicalInsights=[{"text": "Thresholds used for treatment selection differ between trials and protocols; this app does not apply them."},
                               {"when": "total <= 9", "text": "Report which regions are affected, not only the total."}],
             limitations=[{"importance": "major", "text": "Early ischaemic changes are subtle; inter-rater agreement is moderate and improves with training and windowing."},
-                         "Sensitive to time from onset and CT technique.", "Equal weighting does not reflect the functional importance of each region."],
+                         "Sensitive to time from onset and CT technique.", "Regional points only roughly reflect how important each region is for function."],
             confounders=conf(("Time from onset", "Very early scans may show little change."), ("Old infarcts or leukoaraiosis", "Can be mistaken for acute change."),
                              ("Motion or beam-hardening artefact", "Reduces reliability, especially in the posterior fossa.")),
             whatItDoesNotTellYou=["Vessel occlusion status or collateral flow.", "Eligibility for a specific treatment.", "Penumbra or tissue viability."],
@@ -541,9 +541,9 @@ def build(gcs_inputs):
         interpretationRules=[{"when": "total >= 7.8408", "state": "full"}, {"when": "total < 4", "state": "low4"}, {"state": "mid"}],
         resultStates=[st("full", "favorable", "All coded values normal", "All three coded values normal at this assessment (maximum RTS).", "7.8408", "Physiology can deteriorate; RTS does not describe anatomical injury."),
                       st("mid", "informational", "RTS {fixed(total, 4)}", "Lower values indicate greater physiological derangement.", "4–7.84"),
-                      st("low4", "high", "RTS below 4", "A threshold below 4 has been proposed to identify severe injury.", "< 4", "Correlate with full assessment and the local trauma protocol.")],
+                      st("low4", "high", "RTS below 4", "Marked physiological derangement.", "< 4", "Correlate with full assessment and the local trauma protocol.")],
         clinicalContext=[{"text": "A physiological score used in triage and in trauma outcome models (e.g. TRISS).", "importance": "major"}],
-        clinicalInsights=[{"text": "Use the first recorded values."}],
+        clinicalInsights=[{"text": "Triage rule in the original paper: a T-RTS of 11 or less, meaning GCS below 13, systolic BP below 90 mmHg, or respiratory rate above 29 or below 10.", "importance": "major"}, {"when": "trts <= 11", "importance": "major", "text": "T-RTS is 11 or less: this meets the triage rule in the original paper."}, {"text": "Use the first recorded values."}],
         limitations=[{"importance": "major", "text": "Unreliable in intubated patients (respiratory rate and verbal response)."}, "Physiology changes rapidly; values are timepoint-specific.", "Does not describe anatomical injury (see ISS)."],
         confounders=conf(("Intubation or sedation", "Affects GCS and respiratory rate."), ("Intoxication", "Lowers GCS."), ("Prehospital interventions", "Change BP and RR before measurement.")),
         whatItDoesNotTellYou=["Anatomical injury severity.", "Which injuries are present.", "Individual survival."],
@@ -558,7 +558,7 @@ def build(gcs_inputs):
     args = ", ".join(r for r, _ in regions)
     L.append(score(id="iss", name="Injury Severity Score", abbreviation="ISS", aliases=["injury severity", "ais", "polytrauma", "major trauma"],
         category="tbi", subcategory="Anatomical trauma score", specialties=["Trauma", "Emergency Medicine", "Neurosurgery"],
-        version={"label": "ISS (Baker et al. 1974)", "detail": "Sum of squares of the highest AIS severity in the three most severely injured of six body regions. Any AIS 6 gives ISS 75. Range 0–75."},
+        version={"label": "ISS (Baker et al. 1974)", "detail": "Sum of squares of the highest AIS severity in the three most severely injured of six body regions. Any AIS 6 gives ISS 75 (a later convention, not in the 1974 paper). Range 0–75."},
         purpose="Anatomical summary of multiple injuries.", intendedPopulation="Injured patients with AIS-coded injuries.",
         resultPresentation={"type": "severity", "typeLabel": "Anatomical injury severity", "meter": False},
         calculatorNotice={"tone": "warning", "title": "Requires AIS severities", "message": "Enter the highest AIS severity (0–6) for each region, from AIS coding. The AIS dictionary is licensed by AAAM and is not reproduced here."},
@@ -581,7 +581,8 @@ def build(gcs_inputs):
         relatedScores=[{"id": "rts", "relation": "Physiological severity"}],
         guideSections={"what": "A 0–75 anatomical score derived from AIS severities in six body regions.", "whenToUse": "Trauma registries, research and retrospective severity description.",
             "howToPerform": "For each region, enter the highest AIS severity. Square the three highest and sum; any AIS 6 gives 75.", "clinicalContext": "An anatomical descriptor, usually finalised after full assessment."},
-        sources=[{"citation": "Baker SP, O'Neill B, Haddon W Jr, Long WB. The Injury Severity Score: a method for describing patients with multiple injuries and evaluating emergency care. J Trauma. 1974;14(3):187-196."}],
+        sources=[{"citation": "Baker SP, O'Neill B, Haddon W Jr, Long WB. The Injury Severity Score: a method for describing patients with multiple injuries and evaluating emergency care. J Trauma. 1974;14(3):187-196."},
+                 {"citation": "Copes WS, Champion HR, Sacco WJ, Lawnick MM, Keast SL, Bain LW. The Injury Severity Score revisited. J Trauma. 1988;28(1):69-77."}],
         licensing={"status": "Published formula; AIS not reproduced", "note": "The Abbreviated Injury Scale dictionary is licensed by AAAM; only severity numbers are entered."}))
 
     # ================================================================ SPINE

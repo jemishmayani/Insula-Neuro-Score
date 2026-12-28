@@ -324,5 +324,34 @@
    ]
   }
  ],
- "itemType": "classification"
+ "itemType": "classification",
+ "outcomes": {
+  "title": "Deaths before discharge",
+  "cols": [
+   "Category",
+   "Deaths"
+  ],
+  "rows": [
+   {
+    "cells": [
+     "Diffuse injury I",
+     "About 10%"
+    ],
+    "states": [
+     "c1"
+    ]
+   },
+   {
+    "cells": [
+     "Diffuse injury IV",
+     "Over 50%"
+    ],
+    "states": [
+     "c4"
+    ]
+   }
+  ],
+  "source": "Marshall 1991, 746 patients with severe head injury",
+  "note": "Care has improved since 1991."
+ }
 }

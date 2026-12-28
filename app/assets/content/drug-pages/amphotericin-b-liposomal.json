@@ -130,7 +130,5 @@
   "ab_idsa2017",
   "ismp_lasa"
  ],
- "check": [
-  "That the WHO single 10 mg/kg regimen applies to children rests on the WHO guideline text, not seen in full here"
- ]
+ "check": []
 }

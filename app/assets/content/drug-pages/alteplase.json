@@ -77,7 +77,7 @@
  "contra": [
   "Intracranial or subarachnoid haemorrhage",
   "Active internal bleeding",
-  "Intracranial or spinal surgery or serious head injury within 3 months",
+  "Intracranial or spinal surgery or serious head injury within 3 months (label); AHA 2026 uses 14 days, then case by case up to 3 months",
   "Intracranial neoplasm, AVM or aneurysm with bleeding risk",
   "Bleeding diathesis",
   "Severe uncontrolled hypertension",

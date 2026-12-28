@@ -50,22 +50,37 @@
    }
   },
   {
-   "name": "discordant",
+   "name": "speech score poorer",
    "answers": {
     "pta": "2",
     "sds": "3"
    },
    "expect": {
-    "total": 0,
-    "display": "Discordant",
-    "state": "disc",
-    "label": "Discordant: PTA class II, SDS class III",
-    "shareText": "Gardner-Robertson discordant (PTA class II, SDS class III) — Discordant: PTA class II, SDS class III"
+    "total": 3,
+    "display": "Class III",
+    "state": "c3"
    },
    "verification": {
     "method": "manual",
-    "calculation": "PTA II ≠ SDS III → both reported",
-    "source": "Manual calculation from the published scoring rules"
+    "calculation": "PTA II, SDS III: poorer is III",
+    "source": "Gardner & Robertson 1988, Table 3 footnote"
+   }
+  },
+  {
+   "name": "hearing level poorer",
+   "answers": {
+    "pta": "4",
+    "sds": "2"
+   },
+   "expect": {
+    "total": 4,
+    "display": "Class IV",
+    "state": "c4"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "PTA IV, SDS II: poorer is IV",
+    "source": "Gardner & Robertson 1988, Table 3 footnote"
    }
   }
  ]
