@@ -439,6 +439,21 @@
     '<path d="M200 30C290 14 382 66 372 134C362 200 272 232 196 214C124 198 104 128 136 84C152 60 174 36 200 30Z"/>' +
     '<path d="M214 64C276 52 336 90 330 134C324 178 264 196 212 184C164 172 150 126 172 96C184 80 198 68 214 64Z"/>' +
     '<path d="M226 96C262 90 296 110 292 134C288 158 256 166 228 160C202 154 194 130 206 114C212 104 218 98 226 96Z"/></g></svg>';
+  /* Today's read: one protocol or exam note a day, the same all day, from content/reads.json. Nothing about it is stored. */
+  var READS = null;
+  function dayNumber(d) { return Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); }
+  function todaysRead() {
+    if (!READS) {
+      loadJSON("content/reads.json").then(function (list) {
+        READS = Array.isArray(list) ? list : [];
+        var el = document.getElementById("home-read"); if (el) el.outerHTML = todaysRead();
+      }).catch(function () { READS = null; var el = document.getElementById("home-read"); if (el) el.remove(); });
+      return '<section class="section" id="home-read" hidden></section>';
+    }
+    var r = READS.length && READS[dayNumber(new Date()) % READS.length]; if (!r) return "";
+    return UI.Section({ id: "home-read", title: "Today's read", body: '<a class="read-card" href="' + esc(r[0]) + '" data-nav><span class="read-k">' + esc(r[1]) + '</span><span class="read-t">' + esc(r[2]) +
+      '</span><span class="read-s">' + esc(r[3]) + '</span><span class="read-m">' + r[4] + " min read</span></a>" });
+  }
   function homeScreen() {
     resetSearchUI();
     var st = Store.get(), sections = st.homeSections.filter(function (h) { return h.visible; });
@@ -454,7 +469,7 @@
     var filled = sections.filter(function (h) { return st[h.id].some(h.id === "priorityGroups" ? function (g) { return category(g) && st.hiddenGroups.indexOf(g) < 0; } : score); });   // an empty section is not shown; Customise Home fills it
     var body = '<div id="search-results" aria-live="polite"></div><div id="page-body">' +
       UI.Section({ id: "home-urgent", title: "Urgent protocols", action: '<a class="section-action" href="#/drugs/protocols" data-nav>All protocols</a>', body: window.Drugs.urgentGrid() }) +
-      continueSection(st) + UI.Section({ id: "home-tools", title: "Tools", body: tiles }) +
+      todaysRead() + continueSection(st) + UI.Section({ id: "home-tools", title: "Tools", body: tiles }) +
       filled.map(function (h) { return homeSection(h.id, st); }).join("") +
       '<div class="section home-foot"><a class="section-action" href="#/settings/home" data-nav>' + UI.icon("settings") + " Customise Home</a></div></div>";
     var mini = '<div class="mini-bar" aria-hidden="true"><img class="mini-mark" src="img/mark.svg" alt=""><span class="mini-wm" aria-hidden="true">INSULA</span>' +
@@ -816,7 +831,7 @@
     { id: "groups", title: "Score groups", icon: "list", sub: "Order and show or hide groups in Scores", sections: ["s-groups"] },
     { id: "consent", title: "Consent forms", icon: "consent", sub: "Languages, hospitals with their headers, doctors", sections: ["s-consent-langs", "s-consent-names"] },
     { id: "data", title: "History and data", icon: "clock", sub: "Recent items, back up or move settings, reset", sections: ["s-history", "s-backup", "s-data"] },
-    { id: "about", title: "About", icon: "info", sub: "Version, updates, what is inside, privacy", sections: ["s-about", "s-updates", "s-contents", "s-privacy", "s-more"] }
+    { id: "about", title: "About", icon: "info", sub: "Version, share, updates, what is inside, privacy", sections: ["s-about", "s-share", "s-updates", "s-contents", "s-privacy", "s-more"] }
   ];
   /* Settings backup: Android saves the file through the system "Save to" picker (Android.saveFile); a browser downloads it. */
   function backupName() { var d = new Date(); return "insula-neuro-score-settings-" + d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2) + ".json"; }
@@ -891,6 +906,9 @@
         UI.SecondaryButton({ label: "Reset all settings", icon: "reset", act: "reset-all" }) + "</div>" +
         (Store.storageAvailable() ? "" : '<div style="margin-top:var(--space-3)">' + UI.WarningBanner({ title: "Settings cannot be saved", message: "Device storage is unavailable. Changes will last only until the app closes." }) + "</div>") }) +
       UI.Section({ id: "s-about", title: "About", body: aboutCard() }) +
+      UI.Section({ id: "s-share", title: "Share", body: '<p class="lede">Send a colleague a short message about the app, with the download link. You can change the words before you send it.</p>' +
+        '<blockquote class="share-msg">' + shareMessage().split("\n\n").map(function (x) { return "<p>" + esc(x) + "</p>"; }).join("") + "</blockquote>" +
+        UI.PrimaryButton({ label: "Share with a colleague", icon: "share", act: "share-app", block: true }) }) +
       UI.Section({ id: "s-updates", title: "Updates", body: updatesBody() }) +
       UI.Section({ id: "s-contents", title: "What is inside", body: contentsBody() }) +
       UI.Section({ id: "s-privacy", title: "Privacy and safety", body: '<div class="about"><p>A clinical calculation tool and reference guide. It does not diagnose and does not make treatment decisions. Check every result against the patient and your hospital protocols.</p>' +
@@ -921,6 +939,10 @@
     var pa = String(a).replace(/^v/i, "").split(/[.+-]/), pb = String(b).replace(/^v/i, "").split(/[.+-]/);
     for (var i = 0; i < 3; i++) { var x = parseInt(pa[i], 10) || 0, y = parseInt(pb[i], 10) || 0; if (x !== y) return x - y; }
     return 0;
+  }
+  function shareMessage() {
+    return "Have a look at Insula Neuro Score. It is an Android app for neurology, neurosurgery, neuroanaesthesia and neurocritical care, with bedside scores, protocols, drug doses, " +
+      "consent forms in English, Hindi, Marathi and Gujarati, and exam notes. It works offline and is free.\n\nDownload: " + RELEASES_URL + "/latest";
   }
   function aboutCard() {
     return '<div class="about-app"><img class="about-mark" src="img/mark.svg" alt="" width="56" height="56"><div class="about-id"><b>Insula Neuro Score</b>' +
@@ -1212,6 +1234,7 @@
       case "check-update": checkUpdate(); break;
       case "open-update": openExternal(d.url); break;
       case "open-releases": openExternal(RELEASES_URL); break;
+      case "share-app": UI.shareText(shareMessage(), function (ok) { toast(ok ? "Message copied" : "Could not share or copy the message"); }); break;
       case "consent-copy": {
         var cp2 = window.Consent.data().byId[d.id], txt = window.Consent.paperText(cp2, window.Consent.currentLang(Store), d.kind || "consent");
         UI.copyText(txt, function (ok) { toast(ok ? (d.kind === "refusal" ? "Refusal text copied" : "Consent text copied") : "Copy failed"); });

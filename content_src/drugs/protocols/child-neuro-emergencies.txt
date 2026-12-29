@@ -1,4 +1,4 @@
-title: Children: head injury, raised pressure and seizures
+title: Emergencies in children: head injury, raised pressure and seizures
 group: Neurocritical care
 summary: Age-based blood pressure and perfusion targets, hypertonic saline and mannitol by weight, and the steps of paediatric status epilepticus.
 keywords: child, children, paediatric, pediatric, infant, neonate, raised icp, head injury, status epilepticus, hypertonic saline, weight based, perfusion pressure, febrile seizure

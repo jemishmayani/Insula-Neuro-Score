@@ -304,8 +304,8 @@
   function sub(t) { return '<p class="mono-label">' + esc(t) + "</p>"; }
   function indications(m) {
     return '<div class="ind-groups">' + (m.indications || []).map(function (g) {
-      return '<div class="ind-group"><p class="mono-label">' + esc(g.area) + '</p><ul class="ind-list">' + g.items.map(function (x) {
-        return "<li><span class=\"ind-text\">" + lk(x.text, m.id) + "</span>" + (x.note ? '<span class="ind-note">' + esc(x.note) + "</span>" : "") + "</li>";
+      return '<div class="ind-group"><p class="mono-label">' + esc(g.area) + '</p><ul class="acc-list ind-list">' + g.items.map(function (x) {
+        return "<li>" + lk(x.text, m.id) + (x.note ? ' <span class="ind-note">(' + esc(x.note) + ")</span>" : "") + "</li>";
       }).join("") + "</ul></div>";
     }).join("") + "</div>";
   }
@@ -321,18 +321,33 @@
     if ((L.consent || []).length) h += sub("Consent procedures") + '<div class="drug-chips">' + L.consent.map(function (id) { return chip("#/consent/p/" + id, consentName(id)); }).join("") + "</div>";
     return h;
   }
-  /* ---------------- full drug page (v0.30) ----------------
-     One tinted summary, then folding sections in a fixed order, like a printed drug reference: indications across all
-     specialties, adult dosing by indication and route, children, kidney and liver, pregnancy and breastfeeding, how it works, side effects, interactions,
-     contraindications and warnings, how to give it, monitoring, related pages and sources.
-     The page text loads from content/drug-pages/<id>.json when the drug is opened. Indications and adult dosing start open. */
+  /* ---------------- full drug page (v0.42) ----------------
+     Set like the protocol pages: a short account of the medicine, a boxed warning when the label has one, then one column of
+     sections on hairlines. Indications and adult doses start open. Lines that begin with a name and a colon ("CrCl 30 to 50: ...")
+     are set with the name as a run-in heading. The page text loads from content/drug-pages/<id>.json when the drug is opened. */
   var PAGES = {};
   function loadPage(id, loadJSON) {
     if (PAGES[id]) return Promise.resolve(PAGES[id]);
     return loadJSON("content/drug-pages/" + encodeURIComponent(id) + ".json").then(function (p) { PAGES[id] = p; return p; });
   }
   function page(id) { return PAGES[id] || null; }
-  function bullets(items, self, cls) { return items && items.length ? '<ul class="acc-list' + (cls ? " " + cls : "") + '">' + items.map(function (x) { return "<li>" + lk(x, self) + "</li>"; }).join("") + "</ul>" : ""; }
+  /** one line of a drug page as a finished sentence: run-in heading, capital letter, full stop */
+  function cap(t) { return /^[a-z]{2,}\b/.test(t) && !/^(mg|mcg|mmol|mm|kg|mL|to)\b/.test(t) ? t.charAt(0).toUpperCase() + t.slice(1) : t; }
+  function stop(t) { return /[.!?:]$/.test(t) ? t : t + "."; }
+  function joinList(t) {   // "a, b, c" reads "a, b and c"
+    if (/[;:(]|\b(and|or)\b|\. /.test(t)) return t;
+    var i = t.lastIndexOf(", "); return i < 0 ? t : t.slice(0, i) + " and " + t.slice(i + 2);
+  }
+  function line(x, self, listy) {
+    x = String(x); var i = x.indexOf(": "), head = i > 0 && i <= 70 && !/[.;(]/.test(x.slice(0, i).replace(/\([^)]*\)/g, "")) ? x.slice(0, i) : "", rest = head ? x.slice(i + 2) : x;
+    if (listy) rest = joinList(rest);
+    return (head ? '<b class="run">' + lk(UI.units(head), self) + ":</b> " : "") + lk(UI.units(stop(head ? rest : cap(rest))), self);
+  }
+  function bullets(items, self, cls, listy) {
+    if (!items || !items.length) return "";
+    if (items.length === 1) return '<p class="acc-p">' + line(items[0], self, listy) + "</p>";
+    return '<ul class="acc-list' + (cls ? " " + cls : "") + '">' + items.map(function (x) { return "<li>" + line(x, self, listy) + "</li>"; }).join("") + "</ul>";
+  }
   function doseTree(blocks, self) {
     return blocks.map(function (b) {
       return '<div class="dz"><h4 class="dz-for">' + lk(b["for"], self) + "</h4>" + b.routes.map(function (r) {
@@ -346,30 +361,28 @@
     resetLinks();
     var pg = PAGES[m.id], fam = DATA.familyById[m.family], self = m.id;
     var status = m.status === "verified" ? '<span class="status-pill is-ok">Verified</span>' : '<span class="status-pill"><span class="rv-dot" aria-hidden="true"></span>Pending review</span>';
-    var head = UI.PageHead({ cls: "mono-hero", kicker: "Drug" + (fam ? " · " + fam.title : ""), title: m.name, sub: m["class"] + (m.synonyms && m.synonyms.length ? " · also " + m.synonyms.slice(0, 3).join(", ") : ""),
+    var head = UI.PageHead({ cls: "mono-hero", kicker: fam ? fam.title : "Medicine", title: m.name, sub: m["class"] + (m.synonyms && m.synonyms.length ? " · also " + m.synonyms.slice(0, 3).join(", ") : ""),
       meta: status + (pg ? '<button type="button" class="dose-btn" data-dose-open="' + esc(m.id) + '">' + UI.icon("calculate") + "Dose calculator</button>" : ""), extra: alertChips(m) });
     if (!pg) return '<div class="drug-topic mono">' + head + UI.LoadingState({ message: "Loading…", rows: 4 }) + "</div>";
     var refs = pg.refs.concat(m.refs || []).filter(function (x, i, a) { return a.indexOf(x) === i && DATA.sources[x]; });
-    var proto = topicChips(m);
     var secs = [
       acc("uses", "Indications", indications(m), true),
-      acc("adult", "Adult dosage", (proto ? '<p class="acc-see">Used in: ' + m.topics.map(function (id) { var t = DATA.byId[id]; return t ? '<a class="xref" href="#/drugs/t/' + esc(id) + '" data-nav>' + esc(topicShort(t)) + "</a>" : ""; }).join(", ") + "</p>" : "") + doseTree(pg.adult, self), true),
-      acc("paeds", "Children's dosage", (pg.paeds_note ? '<p class="acc-note">' + esc(pg.paeds_note) + "</p>" : "") + doseTree(pg.paeds || [], self)),
-      acc("organ", "Kidney and liver", labelled("Kidney impairment", bullets(pg.renal, self)) + labelled("Liver impairment", bullets(pg.hepatic, self))),
+      acc("adult", "Adult dose", doseTree(pg.adult, self) + (m.topics.length ? '<p class="acc-see">Used in ' + m.topics.map(function (id) { var t = DATA.byId[id]; return t ? '<a class="xref" href="#/drugs/t/' + esc(id) + '" data-nav>' + esc(topicShort(t)) + "</a>" : ""; }).filter(Boolean).join(", ") + ".</p>" : ""), true),
+      acc("paeds", "Children's dose", (pg.paeds_note ? '<p class="acc-p">' + lk(UI.units(stop(pg.paeds_note)), self) + "</p>" : "") + doseTree(pg.paeds || [], self)),
+      acc("organ", "Kidney and liver disease", labelled("Kidney", bullets(pg.renal, self)) + labelled("Liver", bullets(pg.hepatic, self))),
       acc("preg", "Pregnancy and breastfeeding", labelled("Pregnancy", bullets(pg.pregnancy, self)) + labelled("Breastfeeding", bullets(pg.lactation, self))),
-      acc("moa", "How it works", '<p class="acc-p">' + lk(pg.moa, self) + "</p>" + (m.pk && m.pk.length ? labelled("Pharmacokinetics", pairs(m.pk, "", self)) : "")),
-      acc("ae", "Side effects", labelled("Common", bullets(pg.adverse.common, self)) + labelled("Serious", bullets(pg.adverse.serious, self, "is-serious"))),
+      acc("warn", "Contraindications and warnings", labelled("Do not use", bullets(pg.contra, self)) + labelled("Use with care", bullets(pg.cautions, self))),
+      acc("ae", "Side effects", labelled("Common", bullets(pg.adverse.common, self, "", true)) + labelled("Serious", bullets(pg.adverse.serious, self, "", true))),
       acc("inter", "Interactions", bullets(pg.interactions, self)),
-      acc("warn", "Contraindications and warnings", labelled("Boxed warning", bullets(pg.boxed, self)) +
-        labelled("Do not use", bullets(pg.contra, self)) + labelled("Use with care", bullets(pg.cautions, self))),
-      acc("admin", "How to give it", bullets(pg.admin, self)),
-      acc("monitor", "Monitoring", bullets(pg.monitor, self)),
-      acc("related", "Related", related(m)),
-      acc("verify", "Points to verify", bullets(pg.check, self)),
-      acc("sources", "Sources", '<ol class="drug-sources">' + refs.map(function (s) { return "<li>" + esc(DATA.sources[s]) + "</li>"; }).join("") + "</ol>" +
+      acc("admin", "Giving and monitoring", labelled("Giving it", bullets(pg.admin, self)) + labelled("Monitoring", bullets(pg.monitor, self))),
+      acc("moa", "How it works", '<p class="acc-p">' + lk(UI.units(pg.moa), self) + "</p>" + (m.pk && m.pk.length ? labelled("Pharmacokinetics", pairs(m.pk, "", self)) : "")),
+      acc("related", "Related pages", related(m)),
+      acc("sources", (pg.check || []).length ? "Points to verify and sources" : "Sources", labelled("Points to verify", bullets(pg.check, self)) +
+        '<ol class="drug-sources">' + refs.map(function (s) { return "<li>" + esc(DATA.sources[s]) + "</li>"; }).join("") + "</ol>" +
         note(DATA.disclaimer + " Not a prescription. " + (m.status === "verified" ? "Reviewed." : "Pending pharmacist and clinician review.")))
     ].join("");
-    return '<div class="drug-topic mono drug-page">' + head + '<div class="drug-summary">' + lk(pg.summary, self) + "</div>" +
+    return '<div class="drug-topic mono drug-page art-page">' + head + '<div class="art drug-lead"><p class="drug-summary">' + lk(UI.units(pg.summary), self) + "</p>" +
+      ((pg.boxed || []).length ? '<div class="art-warn" role="note" aria-label="Boxed warning"><p class="art-warn-t">Boxed warning</p>' + pg.boxed.map(function (x) { return "<p>" + lk(UI.units(stop(x)), self) + "</p>"; }).join("") + "</div>" : "") + "</div>" +
       UI.AccGroup(secs) + "</div>";
   }
   document.addEventListener("click", function (ev) {
