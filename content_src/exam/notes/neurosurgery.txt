@@ -1161,7 +1161,7 @@ summary: Diagnosis, antimicrobial treatment and surgical indications in spinal t
 keywords: pott's spine, spinal tuberculosis, spondylodiscitis, vertebral osteomyelitis, epidural abscess, cold abscess, kyphosis, middle path
 scores: frankel, mrc
 drugs: vancomycin, ceftriaxone, cefazolin, linezolid
-consent: thoracic-corpectomy, spine-fracture-fixation, general-spine
+consent: thoracic-corpectomy, spine-fracture-fixation, general-spine, spinal-infection-surgery
 ---
 Pain at night and at rest, fever or weight loss, and a disc that is destroyed along with both adjacent endplates suggest infection. Tumour usually spares the disc. In India the main question is tuberculosis or a pyogenic organism.
 
@@ -1871,7 +1871,7 @@ summary: Sources, imaging, aspiration and antibiotic treatment.
 keywords: brain abscess, cerebral abscess, cyanotic heart disease, aspiration, dwi, streptococcus anginosus, escmid
 drugs: ceftriaxone, metronidazole, meropenem, vancomycin, linezolid, dexamethasone
 protocols: meningitis
-consent: brain-biopsy, craniotomy-tumour
+consent: brain-biopsy, craniotomy-tumour, abscess-drainage
 ---
 A brain abscess is a surgical and a medical disease at the same time. The surgeon provides the organism and relieves pressure, and weeks of antibiotics complete the cure.
 

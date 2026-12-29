@@ -14334,7 +14334,8 @@
     "consent": [
      "thoracic-corpectomy",
      "spine-fracture-fixation",
-     "general-spine"
+     "general-spine",
+     "spinal-infection-surgery"
     ]
    }
   },
@@ -17903,7 +17904,8 @@
     ],
     "consent": [
      "brain-biopsy",
-     "craniotomy-tumour"
+     "craniotomy-tumour",
+     "abscess-drainage"
     ]
    }
   },

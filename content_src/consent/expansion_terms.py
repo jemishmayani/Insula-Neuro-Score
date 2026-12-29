@@ -163,3 +163,13 @@ t("minimal_risk", "No known harmful effects; only mild pressure from the probe o
   "कोई ज्ञात हानिकारक असर नहीं; केवल प्रोब का हल्का दबाव या ठंडा जेल", "कोणताही ज्ञात अपायकारक परिणाम नाही; फक्त प्रोबचा हलका दाब किंवा थंड जेल", "કોઈ જાણીતી નુકસાનકારક અસર નથી; ફક્ત પ્રોબનું હળવું દબાણ કે ઠંડું જેલ")
 t("poor_window", "A clear picture may not be possible (for example, through a thick skull), needing another test (inadequate acoustic window)",
   "साफ़ तस्वीर न मिल पाए (जैसे मोटी खोपड़ी के कारण), जिसके लिए दूसरी जाँच करनी पड़े", "स्पष्ट प्रतिमा न मिळणे (उदा. जाड कवटीमुळे), त्यासाठी दुसरी चाचणी करावी लागेल", "સ્પષ્ટ ચિત્ર ન મળે (જેમ કે જાડી ખોપરીને કારણે), જેના માટે બીજી તપાસ કરવી પડે")
+
+# ---- infection surgery (v0.42) ----
+t("long_antibiotics", "Antibiotics through a drip for several weeks after the operation, with their own side effects (prolonged intravenous antibiotics)",
+  "ऑपरेशन के बाद कई हफ़्तों तक ड्रिप से एंटीबायोटिक देनी पड़ेगी, जिनके अपने दुष्प्रभाव हो सकते हैं", "शस्त्रक्रियेनंतर अनेक आठवडे सलाईनमधून अँटिबायोटिक्स द्यावी लागतील, ज्यांचे स्वतःचे दुष्परिणाम असू शकतात",
+  "ઓપરેશન પછી ઘણાં અઠવાડિયાં સુધી ડ્રિપથી એન્ટિબાયોટિક આપવી પડશે, જેની પોતાની આડઅસર થઈ શકે")
+t("infection_persists", "The infection may not clear or may come back, needing another operation (persistent or recurrent infection)",
+  "संक्रमण पूरी तरह ठीक न हो या दोबारा हो जाए, जिससे फिर ऑपरेशन करना पड़े", "संसर्ग पूर्ण बरा न होणे किंवा पुन्हा होणे, ज्यामुळे पुन्हा शस्त्रक्रिया करावी लागेल", "ચેપ પૂરો ન મટે કે ફરી થાય, જેથી ફરી ઓપરેશન કરવું પડે")
+t("no_skull_months", "A part of the skull may be left out for some months, with a helmet to protect the head, and a later operation to replace it (delayed cranioplasty)",
+  "खोपड़ी का एक हिस्सा कुछ महीनों तक निकाला हुआ रह सकता है; सिर की सुरक्षा के लिए हेलमेट पहनना होगा और बाद में उसे लगाने का ऑपरेशन करना होगा", "कवटीचा एक भाग काही महिने काढलेला राहू शकतो; डोक्याच्या संरक्षणासाठी हेल्मेट घालावे लागेल व नंतर तो बसवण्याची शस्त्रक्रिया करावी लागेल",
+  "ખોપરીનો એક ભાગ થોડા મહિના સુધી કાઢેલો રહી શકે; માથાના રક્ષણ માટે હેલ્મેટ પહેરવું પડશે અને પછી તે ફરી બેસાડવાનું ઓપરેશન કરવું પડશે")

@@ -606,3 +606,40 @@ add("doppler", "neurology", "Carotid Doppler and transcranial Doppler (TCD) ultr
     ("Narrowing of the neck or brain arteries, or vessel spasm after a brain bleed (carotid stenosis / vasospasm)", "गर्दन या दिमाग की धमनियों का सँकरा होना, या दिमाग में खून बहने के बाद नसों का सिकुड़ना (कैरोटिड स्टेनोसिस / वैसोस्पाज़्म)",
      "मान किंवा मेंदूतील धमन्या अरुंद होणे, किंवा मेंदूत रक्तस्रावानंतर रक्तवाहिन्या आकुंचणे (कॅरोटिड स्टेनोसिस / व्हॅसोस्पॅझम)", "ગરદન કે મગજની ધમનીઓ સાંકડી થવી, કે મગજમાં રક્તસ્રાવ પછી નસો સંકોચાવી (કેરોટિડ સ્ટેનોસિસ / વેસોસ્પાઝમ)"),
     ["diagnosis", "stroke"], None, ["Doppler", "TCD", "carotid ultrasound", "transcranial"])
+
+# ======================= INFECTION (v0.42) =======================
+add("abscess-drainage", "trauma", "Drainage of a brain abscess or subdural empyema (burr hole aspiration or craniotomy)", ["clear_infection", "identify_germ", "lower_icp"],
+    pl("A small hole or a larger opening is made in the skull, and the pus in or over the brain is taken out with a needle or washed out. The pus is sent to the laboratory to find the germ.",
+       "खोपड़ी में छोटा छेद या बड़ा रास्ता बनाकर मस्तिष्क के अंदर या ऊपर जमा मवाद सुई से निकाला जाता है या धोकर साफ़ किया जाता है। कीटाणु की पहचान के लिए मवाद प्रयोगशाला भेजा जाता है।",
+       "कवटीला लहान छिद्र किंवा मोठी जागा उघडून मेंदूच्या आत किंवा वर साचलेला पू सुईने काढला जातो किंवा धुऊन स्वच्छ केला जातो. जंतू ओळखण्यासाठी पू प्रयोगशाळेत पाठवला जातो.",
+       "ખોપરીમાં નાનું કાણું કે મોટો ભાગ ખોલીને મગજની અંદર કે ઉપર જમા થયેલું પરુ સોયથી કાઢવામાં આવે છે કે ધોઈને સાફ કરવામાં આવે છે. જંતુ ઓળખવા પરુ લેબોરેટરીમાં મોકલાય છે."),
+    ["infection_persists", "long_antibiotics", "bleeding", "neurodeficit", "seizures", "meningitis", "hydrocephalus", "stroke", "resurgery", "death"] + G,
+    ("Pus collected in or over the brain (brain abscess / subdural empyema)", "मस्तिष्क के अंदर या ऊपर मवाद जमा होना (ब्रेन एब्सेस / सबड्यूरल एम्पायमा)", "मेंदूच्या आत किंवा वर पू साचणे (ब्रेन ॲब्सेस / सबड्युरल एम्पायमा)",
+     "મગજની અંદર કે ઉપર પરુ જમા થવું (બ્રેઇન એબ્સેસ / સબડ્યુરલ એમ્પાયમા)"),
+    ["worse", "coma", "herniation", "seizures", "disability", "death"],
+    ["Say that more than one aspiration may be needed, and that scans will be repeated for weeks.", "Name the likely source (ear, sinus, teeth, heart) and explain if it also needs treatment."],
+    ["brain abscess", "empyema", "abscess aspiration", "pus"])
+
+add("infected-flap-washout", "trauma", "Washout of an infected head wound, with removal of an infected bone flap", ["clear_infection", "identify_germ"],
+    pl("The old wound is opened again, the pus and dead tissue are removed, and the area is washed. If the bone or a plate is infected, it is taken out and replaced months later, once the infection has cleared.",
+       "पुराना घाव फिर से खोलकर मवाद और मरा हुआ ऊतक निकाला जाता है और जगह को धोया जाता है। अगर हड्डी या प्लेट में संक्रमण है, तो उसे निकाल दिया जाता है और संक्रमण ठीक होने के कुछ महीनों बाद फिर लगाया जाता है।",
+       "जुनी जखम पुन्हा उघडून पू व मृत ऊती काढल्या जातात आणि जागा धुतली जाते. हाड किंवा प्लेटला संसर्ग झाला असेल तर ते काढले जाते व संसर्ग बरा झाल्यावर काही महिन्यांनी पुन्हा बसवले जाते.",
+       "જૂનો ઘા ફરી ખોલીને પરુ અને મૃત પેશી કાઢવામાં આવે છે અને જગ્યા ધોવાય છે. હાડકા કે પ્લેટમાં ચેપ હોય તો તે કાઢી નાખવામાં આવે છે અને ચેપ મટ્યાના થોડા મહિના પછી ફરી બેસાડાય છે."),
+    ["infection_persists", "long_antibiotics", "no_skull_months", "bleeding", "csf_leak", "meningitis", "neurodeficit", "seizures", "wound_dehiscence", "resurgery", "death"] + G,
+    ("Infection of the wound or bone after a head operation (surgical site infection / infected bone flap)", "सिर के ऑपरेशन के बाद घाव या हड्डी में संक्रमण (सर्जिकल साइट इन्फ़ेक्शन / इन्फ़ेक्टेड बोन फ़्लैप)", "डोक्याच्या शस्त्रक्रियेनंतर जखमेत किंवा हाडात संसर्ग (सर्जिकल साइट इन्फेक्शन / इन्फेक्टेड बोन फ्लॅप)",
+     "માથાના ઓપરેશન પછી ઘા કે હાડકામાં ચેપ (સર્જિકલ સાઇટ ઇન્ફેક્શન / ઇન્ફેક્ટેડ બોન ફ્લેપ)"),
+    ["worse", "seizures", "disability", "death"],
+    ["Say plainly that this is an infection after the earlier operation. Tell the family before they ask.", "Record that the bone may be discarded, and that the later skull repair will need a separate consent."],
+    ["bone flap infection", "osteomyelitis", "wound washout", "debridement", "SSI"])
+
+add("spinal-infection-surgery", "spine", "Surgery for spinal infection (drainage, decompression and fixation)", ["clear_infection", "identify_germ", "decompress_neural", "stabilise"],
+    pl("Through a cut in the back, or through the front or side, the pus and infected bone are removed to free the spinal cord and nerves. Screws and rods, or a cage, are placed if the spine is weak.",
+       "पीठ से, या आगे या बगल से चीरा लगाकर मवाद और संक्रमित हड्डी निकाली जाती है ताकि मेरुरज्जु और नसें मुक्त हों। रीढ़ कमज़ोर हो तो स्क्रू और रॉड या केज लगाया जाता है।",
+       "पाठीतून, किंवा पुढून वा बाजूने छेद घेऊन पू व संसर्ग झालेले हाड काढले जाते, जेणेकरून मज्जारज्जू व नसा मोकळ्या होतील. मणका कमकुवत असल्यास स्क्रू व रॉड किंवा केज बसवला जातो.",
+       "પીઠમાંથી, કે આગળથી કે બાજુથી ચીરો મૂકી પરુ અને ચેપ લાગેલું હાડકું કાઢવામાં આવે છે જેથી કરોડરજ્જુ અને ચેતાઓ મુક્ત થાય. કરોડ નબળી હોય તો સ્ક્રૂ અને રોડ કે કેજ મૂકાય છે."),
+    ["infection_persists", "long_antibiotics", "existing_deficit", "paraplegia", "bowel_bladder", "dural_tear", "screw_misplacement", "implant_failure", "hardware_infection", "nonunion", "persistent_pain", "bleeding", "resurgery", "death"] + G,
+    ("Infection of the spine with pus or bone damage pressing on the nerves (spinal tuberculosis / discitis / epidural abscess)", "रीढ़ का संक्रमण, जिसमें मवाद या हड्डी के नुकसान से नसों पर दबाव है (स्पाइनल टीबी / डिस्काइटिस / एपिड्यूरल एब्सेस)",
+     "मणक्याचा संसर्ग, ज्यात पू किंवा हाडाच्या नुकसानीमुळे नसांवर दाब आहे (स्पायनल टीबी / डिस्कायटिस / एपिड्युरल ॲब्सेस)", "કરોડનો ચેપ, જેમાં પરુ કે હાડકાના નુકસાનથી ચેતાઓ પર દબાણ છે (સ્પાઇનલ ટીબી / ડિસ્કાઇટિસ / એપિડ્યુરલ એબ્સેસ)"),
+    ["paralysis", "worse", "pain", "disability", "death"],
+    ["Say how long the medicine will go on: usually 6 weeks for bacterial infection, and about 12 months for tuberculosis.", "Weakness that is already complete may not recover. Record the power in both legs before surgery."],
+    ["Pott's spine", "spinal TB", "epidural abscess", "discitis", "spondylodiscitis"])

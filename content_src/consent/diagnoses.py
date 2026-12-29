@@ -135,7 +135,7 @@ DX = _D
 GROUPS = {
     "trauma": [("Haematoma", ["burr-hole-sdh", "seps", "craniotomy-haematoma", "dc-evacuation", "exploratory-burr-holes"]),
                ("Skull fracture and face", ["depressed-fracture", "depressed-fracture-skullbase", "panfacial"]),
-               ("Skull repair", ["cranioplasty", "cranioplasty-custom"]), ("Vision", ["onsf"]), ("Spinal injury", ["spine-fracture-fixation"])],
+               ("Skull repair", ["cranioplasty", "cranioplasty-custom"]), ("Infection", ["abscess-drainage", "infected-flap-washout"]), ("Vision", ["onsf"]), ("Spinal injury", ["spine-fracture-fixation"])],
     "oncology": [("Tumour removal", ["craniotomy-tumour", "awake-craniotomy", "pf-tumour", "pineal-approach"]), ("Biopsy", ["brain-biopsy"]),
                  ("Without open surgery", ["srs", "litt"]), ("Drug delivery", ["ommaya"])],
     "skullbase": [("Cerebellopontine angle", ["cpa-tumour", "translab"]), ("Pituitary and skull base", ["transsphenoidal", "skullbase-tumour"]),
@@ -152,7 +152,7 @@ GROUPS = {
               ("Thoracic", ["thoracic-corpectomy"]),
               ("Lumbar", ["lumbar-discectomy", "lumbar-fusion", "alif", "llif", "lumbar-revision", "disc-replacement"]),
               ("Spinal tumours", ["dorsal-tumour-fixation", "dorsal-tumour-excision", "intradural-tumour", "sacrectomy"]),
-              ("Spinal cord", ["untethering", "drez"]), ("Osteoporotic fracture", ["vertebroplasty"])],
+              ("Spinal infection", ["spinal-infection-surgery"]), ("Spinal cord", ["untethering", "drez"]), ("Osteoporotic fracture", ["vertebroplasty"])],
     "functional": [("Trigeminal neuralgia", ["mvd", "percutaneous-tn"]), ("Movement disorders", ["dbs", "lesioning"]),
                    ("Epilepsy surgery", ["epilepsy-surgery", "temporal-lobectomy", "callosotomy", "hemispherotomy"]),
                    ("Stimulators and pumps", ["vns", "rns", "scs", "pns", "itb-pump"])],
