@@ -17189,6 +17189,20 @@
      ]
     },
     {
+     "h": "Preventing clots"
+    },
+    {
+     "p": [
+      [
+       "Begin intermittent pneumatic compression on admission unless a leg injury prevents it. Start low-dose heparin 24 to 48 hours after the injury or the craniotomy, once a repeat CT shows that the haematoma is stable. The doses are on the thromboembolism page.",
+       [
+        "icu_ncs_vte",
+        "v42_acs_vte"
+       ]
+      ]
+     ]
+    },
+    {
      "h": "Decompressive craniectomy"
     },
     {
@@ -17212,6 +17226,8 @@
     "ns_rescueasdh",
     "btf3",
     "crash3",
+    "icu_ncs_vte",
+    "v42_acs_vte",
     "p4_rescueicp",
     "p4_decra"
    ],

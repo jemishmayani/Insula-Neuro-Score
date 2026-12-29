@@ -15,7 +15,7 @@ Consent tab → sub-specialty → procedure → procedure page:
 
 ## Sub-specialties and procedures (124)
 
-Re-sorted in v0.20.0 into 12 sub-specialties, each split into groups. The 56 procedures added in v0.20.0 have no frequency bands (common / uncommon / rare), because the reference forms do not cover them.
+Re-sorted in v0.20.0 into 12 sub-specialties, each split into groups. Since v0.42.0 a frequency label (common / uncommon / rare) is shown only when a named study of that operation supports it. These are listed in `content_src/consent/figures.py`. The labels taken from the reference hospital forms were removed.
 
 | Sub-specialty | Procedures |
 |---|---|
@@ -70,7 +70,7 @@ The diagnosis and "operation in simple words" for every procedure are written se
 ## Sources
 
 - **Department consent drafts** (Marathi, Hindi, English): procedure lists, aims, complications and Marathi/Hindi wording.
-- **Reference hospital consent forms** (31 English PDFs): complications and frequency bands. The forms' wording is not reproduced; complications are written in the app's own words. The forms appear to follow a widely used Australian template and carry the hospital's document codes, so they should not be republished as they are.
+- **Reference hospital consent forms** (31 English PDFs): complications (their frequency bands were removed in v0.42.0). The forms' wording is not reproduced; complications are written in the app's own words. The forms appear to follow a widely used Australian template and carry the hospital's document codes, so they should not be republished as they are.
 - **Standard clinical references:** used for the procedures and complications added in v0.14, which are not in the drafts or forms. Examples: the NEJM *Videos in Clinical Medicine* series (lumbar puncture, central venous catheterisation, arterial line placement, male urethral catheterisation, orotracheal intubation), British Thoracic Society pleural procedures guidance, NHS patient-safety guidance on nasogastric tube placement, ASFA guidelines for therapeutic apheresis, and standard neurosurgical texts. These lists have no frequency bands, and they need the same consultant review as the rest.
 - **Samira Kohli v. Dr Prabha Manchanda**, Supreme Court of India, (2008) 2 SCC 1: elements of real and valid consent (nature and purpose, benefits, alternatives, substantial risks, consequences of refusing; consent from the competent patient).
 

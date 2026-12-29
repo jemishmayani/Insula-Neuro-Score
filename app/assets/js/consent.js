@@ -117,7 +117,7 @@
   }
 
   /* ---------------- procedure page ---------------- */
-  var BAND = { c: "Common", u: "Uncommon", r: "Rare", n: "Frequency not stated" };
+  var BAND = { c: "Common", u: "Uncommon", r: "Rare", n: "No figure for this operation" };
   function dot(band) { return '<span class="cs-dot band-' + band + '" role="img" aria-label="' + BAND[band] + '"></span>'; }
   function riskItem(r, lc) {
     var t = DATA.terms[r.term], s = tx(t.t, lc);
@@ -125,10 +125,10 @@
     return '<li class="cs-risk" data-term="' + esc(r.term) + '"><div class="cs-risk-row">' + dot(r.band || "n") + '<span class="cs-risk-main">' + inLang(s.text, s.fallback ? "en" : lc, "cs-native") +
       (lc !== "en" ? '<span class="cs-en">' + esc(t.t.en) + "</span>" : "") + "</span>" + tag + "</div></li>";
   }
-  function dotKey() {
-    return '<div class="cs-key" aria-label="Key to the coloured dots">' + ["c", "u", "r", "n"].map(function (b) {
-      return '<span class="cs-key-i">' + dot(b) + '<span aria-hidden="true">' + { c: "Common (more than 5%)", u: "Uncommon (1–5%)", r: "Rare (less than 1%)", n: "Frequency not stated" }[b] + "</span></span>"; }).join("") +
-      '<span class="cs-key-note">Approximate figures.</span></div>';
+  function dotKey(p) {
+    if (!p.risks.some(function (r) { return r.band; })) return '<p class="cs-key-note">How often each of these happens depends on the patient and on your unit. Give your own unit\'s figures when the family asks.</p>';
+    return '<div class="cs-key" aria-label="Key to the coloured dots">' + ["c", "u", "r", "n"].filter(function (b) { return b === "n" || p.risks.some(function (r) { return r.band === b; }); }).map(function (b) {
+      return '<span class="cs-key-i">' + dot(b) + '<span aria-hidden="true">' + { c: "Common (more than 5%)", u: "Uncommon (1–5%)", r: "Rare (less than 1%)", n: "No figure for this operation" }[b] + "</span></span>"; }).join("") + "</div>";
   }
   /* Most common first (common → uncommon → rare → frequency not stated), keeping the original order within a band. */
   var BAND_RANK = { c: 0, u: 1, r: 2 };
@@ -144,7 +144,7 @@
     var spec = specificRisks(p), gen = generalRisks(p);
     return (spec.length ? '<h3 class="sub-h">Specific to this procedure</h3><ol class="cs-risks">' + spec.map(function (r) { return riskItem(r, lc); }).join("") + "</ol>" : "") +
       (gen.length ? '<h3 class="sub-h">Also discuss (most operations)</h3><ol class="cs-risks" start="' + (spec.length + 1) + '">' + gen.map(function (r) { return riskItem(r, lc); }).join("") + "</ol>" : "") +
-      dotKey();
+      dotKey(p);
   }
   function explainHTML(p, lc) {
     var plain = tx(p.plain.t, lc);
@@ -490,7 +490,9 @@
     var lc = currentLang(store), spec = DATA.specById[p.specialty];
     // v0.31: folding sections on one sheet, Explain open first, in place of tabs
     var secs = UI.Acc("cs-explain", "Explain to the patient", '<div class="cs-explain-sec">' + explainHTML(p, lc) + "</div>" +
-        (p.notes.length ? '<div class="cs-notes-sec"><h3 class="sub-h">Points for this procedure</h3>' + bulletList(p.notes) + "</div>" : "") +
+        (p.notes.length || (p.figures || []).length ? '<div class="cs-notes-sec"><h3 class="sub-h">Points for this procedure</h3><ul class="cs-bullets">' +
+          (p.figures || []).map(function (x) { return "<li>" + esc(x.text) + ' <a href="' + esc(x.url) + '" data-ext>' + esc(x.source) + "</a>.</li>"; }).join("") +
+          p.notes.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul></div>" : "") +
         (relatedHTML(p) ? '<div class="cs-related-sec">' + relatedHTML(p) + "</div>" : ""), true) +
       UI.Acc("cs-risks", "Risks", '<div class="cs-risks-sec">' + risksHTML(p, lc) + "</div>", false, p.risks.length) +
       UI.Acc("cs-checklist", "Before you take consent", '<div class="cs-dontforget-sec">' + DATA.checklist.map(function (c) { return '<h3 class="sub-h">' + esc(c.title) + "</h3>" + bulletList(c.items.map(function (i) { return i.text; })); }).join("") + "</div>") +

@@ -17,6 +17,7 @@ from pattern import LANGUAGES, CODES, PLACEHOLDERS, PATTERN, SIGNATURE, SAY, CHE
 from clinical import EN, NATIVE, PLAIN_TERMS  # noqa: E402
 from diagnoses import DX, GROUPS, EMERGENCY_DEFAULT  # noqa: E402
 import refusal as RF  # noqa: E402
+from figures import FIGURES  # noqa: E402
 import expansion_terms, expansion_aims, expansion_procedures  # noqa: E402,F401  (v0.20 added procedures; extend T, A, P, DX and PROC_RISKS in place)
 from idiomatic import DX as DX_NATIVE, PLAIN as PLAIN_NATIVE, PATIENT_PREFIX, DOCTOR_PREFIX  # noqa: E402
 
@@ -135,9 +136,11 @@ for p in P:
         seen.add(tid); used_terms.add(tid)
         if band not in (None, "c", "u", "r"):
             errors.append(f"{where}: bad band {band}")
-        if p.get("bandNote"):
-            band = None
+        band = FIGURES.get(p["id"], {}).get("bands", {}).get(tid)   # only a study of this operation can label a risk
         risks.append(dict(term=tid, band=band))
+    for k in FIGURES.get(p["id"], {}).get("bands", {}):
+        if k not in seen:
+            errors.append(f"{where}: a figure for {k}, which is not in its risks")
     for kind, x, y in REPEATS:
         have = seen if kind == "risk" else set(p["aims"])
         if x in have and y in have:
@@ -148,7 +151,7 @@ for p in P:
     procedures.append(dict(id=p["id"], specialty=p["specialty"], name=p["name"], aims=p["aims"],
                            plain=dict(t=strings(p["plain"]), src=p["plain"]["src"]), risks=risks,
                            diagnosis=strings(dx) if dx else None, emergency=p["id"] in EMERGENCY_DEFAULT,
-                           notes=p["notes"], aliases=p["aliases"],
+                           notes=p["notes"], figures=[dict(text=t, source=n, url=u) for t, n, u in FIGURES.get(p["id"], {}).get("notes", [])], aliases=p["aliases"],
                            say=[dict(t=strings(s)) for s in say]))
 for k in SAY:
     if k not in [p["id"] for p in P]:

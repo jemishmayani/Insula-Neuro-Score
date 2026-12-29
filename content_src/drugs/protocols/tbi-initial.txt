@@ -47,5 +47,8 @@ The fourth edition (2016) recommends using the information from monitoring to gu
 # Drugs in the first day
 Tranexamic acid is given within 3 hours of injury, as 1 g over 10 minutes and then 1 g over 8 hours. In CRASH-3 it did not significantly lower head injury deaths overall, but it did in patients with a GCS of 9 to 15, and earlier treatment appeared more effective. [crash3] Corticosteroids are contraindicated. Seizure prophylaxis, when it is used, is limited to 7 days, and its evidence is on the seizure prophylaxis page. [btf4]
 
+# Preventing clots
+Begin intermittent pneumatic compression on admission unless a leg injury prevents it. Start low-dose heparin 24 to 48 hours after the injury or the craniotomy, once a repeat CT shows that the haematoma is stable. The doses are on the thromboembolism page. [icu_ncs_vte,v42_acs_vte]
+
 # Decompressive craniectomy
 Secondary craniectomy for refractory intracranial hypertension lowered mortality in RESCUEicp, from 48.9% to 26.9% at 6 months, but more survivors were left with severe disability or in a vegetative state. In DECRA, early bifrontal craniectomy for diffuse injury did not improve outcome. When it is done, a large frontotemporoparietal flap of at least 12 by 15 cm is recommended over a small one. [p4_rescueicp,p4_decra,btf4]
