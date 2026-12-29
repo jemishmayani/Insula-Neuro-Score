@@ -116,6 +116,48 @@ The pooled analysis of DECIMAL, DESTINY and HAMLET showed that surgery within 48
 - Saying DECRA proved craniectomy harmful in all TBI: it tested early, bifrontal surgery at a lower ICP threshold.
 - Reporting RESCUEicp as a success without mentioning the rise in vegetative state and severe disability.
 
+=== ns-cranioplasty
+title: Cranioplasty and syndrome of the trephined
+area: Neurotrauma
+summary: When to replace the bone, what to replace it with, and how to recognise the patient who worsens because it is missing.
+keywords: cranioplasty, syndrome of the trephined, sinking skin flap, bone flap resorption, titanium, peek, pmma, paradoxical herniation, hydrocephalus
+scores: gose, mrs, gcs
+drugs: cefazolin, vancomycin, levetiracetam
+protocols: prophylaxis, craniotomy-anaes
+consent: cranioplasty, cranioplasty-custom
+---
+Cranioplasty protects the brain, restores the shape of the head and, in some patients, restores function. It is often treated as a small operation. It is not: complications are reported in 10 to 40%. [ns_cho2017]
+
+# Syndrome of the trephined
+Some patients stop improving, or get worse, weeks after a large craniectomy. The scalp sinks in, and the weakness, attention or speech deteriorates. Headache and dizziness are typically worse on sitting up. The likely cause is air pressure on the unprotected brain, which disturbs the flow of blood and CSF.
+
+A prospective Swiss study looked for it in 40 patients and found it in 65%, much more often than most doctors expect. It appeared at about 65 days on average, and the affected patients improved within four days of cranioplasty. [ns_sveikata2022] Think of it before you accept a plateau in rehabilitation, and exclude hydrocephalus, seizures, infection and a new stroke first.
+
+! A sunken flap with a falling GCS is paradoxical herniation. Do not give mannitol. Lay the patient flat or head down, give fluids, clamp any ventricular or lumbar drain, and arrange an early cranioplasty. A lumbar puncture can cause it.
+
+# Timing
+Replace the bone once the brain is slack, the wound has healed, and there is no infection. That is usually between 6 weeks and 3 months. In a 2026 meta-analysis of head injury, cranioplasty within 90 days and after 90 days did not differ in infection (5.8% against 6.0%), in overall complications or in functional outcome. [ns_thamilmaran2026] So let the patient's condition decide, not the calendar.
+
+# Choosing the material
+Table: Materials for cranioplasty [ns_cho2017]
+| Material | For | Against |
+| Patient's own bone | Fits, costs nothing extra | Resorption in 3 to 44%, worst in children |
+| Titanium mesh | Strong, available, low infection | Skin can thin over it, artefact on CT |
+| Acrylic (PMMA) | Cheap, shaped in theatre | Heat, breakage, infection |
+| PEEK, custom made | Precise fit, clear scans | Cost, waiting time |
+
+The patient's bone is kept in a freezer or under the skin of the abdomen. Do not reuse a flap that was infected or contaminated.
+
+# Technique
+- Give antibiotic within 60 minutes before the incision.
+- Find the plane between scalp and dura, and do not open the dura.
+- If the brain bulges, drain CSF. If hydrocephalus is the cause, plan the shunt with your team. Placing the shunt in the same sitting carries more complications in many series.
+- Hitch the dura to the plate in the centre and leave a drain, because an extradural collection is common.
+
+# Common mistakes
+- Shunting a patient with a sunken flap before replacing the bone.
+- Calling every drop in GCS after cranioplasty a haematoma. Seizures and, rarely, massive brain swelling also occur. Scan at once.
+
 === ns-chronic-subdural
 title: Chronic subdural haematoma
 area: Neurotrauma
@@ -358,6 +400,54 @@ Several lesions or a family history suggests familial disease from a mutation in
 
 ! Preserve an associated developmental venous anomaly at surgery. It drains normal brain, and dividing it causes venous infarction. [ns_ccm2017,ns_greenberg]
 
+=== ns-dural-fistula-ccf
+title: Dural arteriovenous fistula and carotid-cavernous fistula
+area: Vascular
+summary: Cortical venous drainage decides the risk. Learn the Borden, Cognard and Barrow types and the bedside signs.
+keywords: davf, dural arteriovenous fistula, carotid cavernous fistula, ccf, barrow, borden, cognard, pulsatile tinnitus, proptosis, chemosis, onyx, cortical venous reflux
+scores: borden, cognard, ich
+drugs: levetiracetam, acetazolamide
+protocols: cerebrovascular, ich-management
+consent: davf, dsa, srs
+---
+In a dural fistula, meningeal arteries open directly into a sinus or a cortical vein. It is acquired, often after sinus thrombosis, trauma or surgery, and accounts for about 10% of intracranial vascular malformations. [ns_baharvahdat2020] The question that decides everything is whether blood flows backward into the cortical veins.
+
+# Grading and risk
+Table: Borden and Cognard types [ns_baharvahdat2020]
+| Drainage | Borden | Cognard |
+| Into a sinus, normal direction | I | I |
+| Into a sinus, reversed flow | I | IIa |
+| Into a sinus, with cortical reflux | II | IIb, IIa+b |
+| Straight into a cortical vein | III | III, or IV with a dilated vein |
+| Into the veins of the spinal cord | III | V |
+
+Without cortical reflux the outlook is good, and about 2% a year acquire reflux. With cortical reflux the yearly figures are about 8.1% for haemorrhage, 6.9% for other neurological deficit and 10.4% for death. After a bleed, up to 35% bleed again within 2 weeks. [ns_baharvahdat2020] Treat such a fistula early.
+
+# When to suspect it
+- Pulsatile tinnitus with a bruit behind the ear.
+- A lobar haemorrhage in an unusual place, or with dilated cortical veins.
+- Raised pressure with papilloedema, or a dementia that progresses quickly.
+- A swollen cord with progressive myelopathy, in type V.
+
+CT and MR angiography can both be normal. If you still suspect a fistula, ask for a catheter angiogram of both internal carotids, both external carotids and both vertebral arteries. [ns_baharvahdat2020]
+
+# Treatment
+Embolisation is the first choice. Onyx through the middle meningeal artery is the usual route. The aim is to close the first part of the draining vein, because blocking only the feeding arteries lets the fistula reopen. Surgery suits a fistula of the anterior cranial fossa, where a simple disconnection of the vein cures it and embolisation through the ophthalmic artery risks sight. Radiosurgery takes about 2 years to work and is kept for low-risk or residual lesions. [ns_baharvahdat2020]
+
+# Carotid-cavernous fistula
+Table: Barrow types [ns_barrow1985,ns_eyewiki_ccf]
+| Type | Connection to the cavernous sinus | Usual setting |
+| A | Direct tear of the internal carotid, high flow | Skull base fracture, ruptured cavernous aneurysm |
+| B | Dural branches of the internal carotid | Spontaneous, older women |
+| C | Dural branches of the external carotid | Spontaneous |
+| D | Branches of both | Spontaneous, the commonest indirect type |
+
+A direct fistula appears within days of a head injury with the triad of pulsating proptosis, a bruit and a red, swollen conjunctiva. Eye movements are limited in up to 63%. An indirect fistula comes on slowly and is often treated for weeks as conjunctivitis. Corkscrew vessels that reach the edge of the cornea are the clue. [ns_eyewiki_ccf]
+
+A direct fistula rarely closes by itself. Close it early through the artery or the vein with coils, a balloon or a stent. Angiographic closure is reported in up to 93%. An indirect fistula without visual loss or cortical reflux can be watched, and manual compression of the carotid closes some. When treatment is needed, the usual route is through the veins. [ns_eyewiki_ccf]
+
+! Loss of vision, rising eye pressure, or cortical venous reflux makes any carotid-cavernous fistula urgent.
+
 === ns-carotid-stenosis
 title: Carotid endarterectomy: NASCET, ECST and timing
 area: Vascular
@@ -572,6 +662,54 @@ Diabetes insipidus usually starts in the first days. Hyponatraemia from SIADH ap
 - Sending a patient with a large prolactinoma straight to surgery without checking prolactin.
 - Missing the hook effect in a giant adenoma.
 
+=== ns-craniopharyngioma
+title: Craniopharyngioma
+area: Neuro-oncology
+summary: Two different diseases, the hypothalamus as the limit of surgery, and why every patient needs steroid cover.
+keywords: craniopharyngioma, adamantinomatous, papillary, braf v600e, ctnnb1, suprasellar, diabetes insipidus, hypothalamic obesity, vemurafenib, cobimetinib, proton
+drugs: hydrocortisone, desmopressin, levothyroxine
+protocols: di-siadh, steroid-cover, pituitary-anaes
+consent: transsphenoidal, craniotomy-tumour, skullbase-tumour
+---
+A craniopharyngioma is benign under the microscope and difficult in practice. It grows from remnants of Rathke's pouch beside the optic chiasm, the pituitary stalk and the hypothalamus. The incidence peaks between 5 and 14 years, and again after 50. [ns_javidial2025]
+
+# Two diseases with one name
+Table: The two types [ns_javidial2025]
+| | Adamantinomatous | Papillary |
+| Age | Children and adults | Almost always adults |
+| Share | About 81% | The rest |
+| Look | Cysts, calcium and thick dark fluid | Solid, often in the third ventricle, no calcium |
+| Mutation | CTNNB1 | BRAF V600E in about 90% |
+
+For adamantinomatous tumours, remember the rule of nineties: about nine in ten are cystic, calcified and enhance in the wall. A calcified suprasellar cyst in a child is this tumour until proved otherwise, so ask for a plain CT as well as MRI.
+
+# Presentation
+Vision is affected in 62 to 84%, hormones in 40 to 87%, and headache occurs in about half. [ns_javidial2025] In a child, short stature is often present for years before the diagnosis. Large tumours block the foramen of Monro and cause hydrocephalus.
+
+Before surgery, check cortisol, free thyroxine, sodium, IGF-1, prolactin, visual fields and optic discs.
+
+! Replace cortisol before thyroxine. Thyroxine given first can precipitate an adrenal crisis.
+
+# Treatment
+Complete removal gives good control, but pulling the tumour off the hypothalamus causes severe obesity, sleep disturbance and memory loss. Most units now adapt the operation to the hypothalamus:
+- If the hypothalamus is not involved, aim for complete removal.
+- If it is involved, leave the attached part and give radiotherapy. In a meta-analysis, partial removal with radiotherapy did not differ significantly in recurrence from complete removal (odds ratio 0.63, 95% confidence interval 0.33 to 1.24). [ns_javidial2025]
+- If a single cyst is the problem, drain it through a catheter and reservoir.
+
+The endoscopic nasal route suits midline tumours below and behind the chiasm. Compared with craniotomy, it caused fewer new visual deficits (4.6% against 13.6%), at the price of more CSF leaks. [ns_javidial2025]
+
+For papillary tumours, send tissue for BRAF V600E. In a phase 2 study, vemurafenib with cobimetinib shrank the tumour by a median of 91%, and 87% of patients had no progression at 12 months. [ns_brastianos2023] This may allow a biopsy in place of a major resection.
+
+# After the operation
+Diabetes insipidus follows resection in about 80% of children and 63% of adults. [ns_javidial2025] It can run in three phases: polyuria, then a few days of water retention with falling sodium, then permanent polyuria. Do not write a fixed desmopressin dose in the first week. Give each dose when the urine output and sodium call for it.
+
+# Common mistakes
+- Omitting steroid cover because the morning cortisol was normal.
+- Accepting a thirsty, confused patient with a sodium of 160 as "stable". Loss of thirst with diabetes insipidus is dangerous.
+- Promising a cure. Recurrence can appear many years later, so imaging and hormone follow-up are for life.
+
+verify: BRAF and MEK inhibitors are used outside their licence for this tumour in India. Check availability and cost first.
+
 === ns-vestibular-schwannoma
 title: Vestibular schwannoma
 area: Neuro-oncology
@@ -639,6 +777,132 @@ Dexamethasone relieves symptomatic oedema. Prophylactic antiseizure drugs are no
 
 # Prognosis
 The diagnosis-specific graded prognostic assessment (GPA) uses age, performance status, number of metastases, extracranial disease and features of the tumour. [ns_gpa]
+
+=== ns-pineal-tumours
+title: Pineal region tumours
+area: Neuro-oncology
+summary: Treat the hydrocephalus, send tumour markers, and get tissue unless the markers settle the diagnosis.
+keywords: pineal, germinoma, parinaud, pineoblastoma, pineocytoma, germ cell tumour, alpha fetoprotein, beta hcg, supracerebellar infratentorial, krause, poppen
+scores: gcs, etvss
+drugs: dexamethasone
+protocols: posterior-fossa-anaes, evd-shunt
+consent: pineal-approach, etv, brain-biopsy
+---
+A mass behind the third ventricle presses on two things: the aqueduct and the tectum. The first causes hydrocephalus, which more than half of patients have at diagnosis. [ns_euracan2022] The second causes Parinaud syndrome: loss of upgaze, convergence-retraction nystagmus, pupils that react to near but not to light, and lid retraction.
+
+# What it is likely to be
+Germ cell tumours and pineal parenchymal tumours make up more than 70%. [ns_euracan2022] In a boy or a young man, think of germinoma first. In an adult, think of a parenchymal tumour, a glioma, a metastasis or a meningioma of the tentorial edge. A simple pineal cyst is common, usually causes nothing and needs no treatment.
+
+# The first steps
+1. Treat the hydrocephalus. Endoscopic third ventriculostomy is preferred to a shunt, because the same operation can take a biopsy. [ns_euracan2022]
+2. Send alpha-fetoprotein and beta-hCG from the serum and, when it is safe, from the CSF.
+3. Image the whole spine with contrast.
+4. Take tissue, unless the markers already make the diagnosis.
+
+A clearly raised alpha-fetoprotein or a high beta-hCG means a non-germinomatous germ cell tumour. Treatment then begins without a biopsy. A pure germinoma can raise beta-hCG slightly and does not raise alpha-fetoprotein. Biopsy gives a diagnosis in about 87 to 97%, with mortality of 0 to 2%. [ns_euracan2022]
+
+# Treatment by type
+Table: Treatment and outlook [ns_euracan2022]
+| Tumour | Main treatment | Outlook |
+| Germinoma | Chemotherapy, then whole ventricle radiotherapy 24 Gy with a boost | Over 90% alive at 5 years |
+| Pineocytoma | Complete removal | About 97% free of progression at 5 years |
+| Intermediate parenchymal tumour | Removal, usually with radiotherapy | About 84% alive at 5 years |
+| Pineoblastoma | Removal, craniospinal radiotherapy and chemotherapy | Under 60% alive at 5 years |
+
+Germinoma is very sensitive to radiation, so a large operation is not needed once the diagnosis is made.
+
+# Approaches
+The deep veins decide the route. The supracerebellar infratentorial (Krause) approach goes below the vein of Galen and suits a midline tumour under the veins. The occipital transtentorial (Poppen) approach suits a tumour that extends upward or pushes the veins down, and it risks a visual field defect. Air embolism is the special danger of the sitting position.
+
+# Common mistakes
+- Placing a shunt before thinking of ventriculostomy with biopsy.
+- Giving steroids to a suspected lymphoma before the biopsy.
+- Missing diabetes insipidus, which points to a second germinoma in the suprasellar region.
+
+verify: Marker cut-offs differ between trial groups. Use the values of your oncology protocol.
+
+=== ns-colloid-cyst
+title: Colloid cyst of the third ventricle
+area: Neuro-oncology
+summary: Which cysts can be watched, which can kill, and how they are removed.
+keywords: colloid cyst, third ventricle, foramen of monro, drop attack, colloid cyst risk score, endoscopic, transcallosal, fornix
+scores: gcs, evans
+drugs: mannitol, hypertonic-saline
+protocols: evd-shunt, icp-tiers
+consent: etv, craniotomy-tumour, evd
+---
+A colloid cyst is a benign, mucin-filled cyst in the roof of the third ventricle, just behind the foramen of Monro. It makes up about 0.5 to 1% of brain tumours. [ns_agosti2026] Its position makes it dangerous, because even a small cyst can block both lateral ventricles.
+
+# Presentation
+- Many are found by chance.
+- The commonest symptom is headache, sometimes sudden and relieved by lying down.
+- Drop attacks, poor memory, unsteady gait and incontinence come from the hydrocephalus.
+- Sudden coma and death are rare but well described.
+
+On CT the cyst is round and usually bright. On MRI the T1 and T2 signal varies with the thickness of the contents. It does not enhance, except for a thin rim.
+
+# Who needs surgery
+Operate on any cyst with symptoms or hydrocephalus. For a cyst found by chance, the Colloid Cyst Risk Score helps. It gives one point for each of these: [ns_beaumont2016]
+- Age under 65.
+- Headache.
+- A diameter of 7 mm or more.
+- Bright signal on FLAIR.
+- A position in the risk zone, close to the foramen of Monro.
+
+A score of 4 or 5 means a high risk of obstructive hydrocephalus, so offer surgery. With a low score and no symptoms, repeat the MRI at intervals and tell the patient which symptoms are an emergency.
+
+! A patient with a colloid cyst and a new severe headache or drowsiness needs an immediate CT and, if the ventricles are large, drainage. The foramina can be blocked separately, so one drain may not empty both sides. Do not do a lumbar puncture.
+
+# Choosing the operation
+Table: Endoscopic and open removal [ns_agosti2026]
+| | Endoscopic | Microsurgical |
+| Complete removal | About 68% overall | Often over 90% |
+| Recurrence | 3.7% over about 4 years | Lower |
+| Cost | Remnants of the wall | Longer stay, venous infarction, memory loss |
+
+The endoscope goes in through a frontal burr hole and needs large ventricles. The open route is transcallosal, which works with small ventricles, or transcortical.
+
+The fornix is the structure to protect. Memory was affected in about 3.6% after endoscopic removal. [ns_agosti2026] Do not pull on a wall that is stuck to the fornix or to the thalamostriate vein: coagulate it and leave it.
+
+=== ns-epidermoid-dermoid
+title: Epidermoid and dermoid cysts
+area: Neuro-oncology
+summary: How to tell them apart on MRI, why the last piece of capsule is left behind, and what happens when a dermoid ruptures.
+keywords: epidermoid, dermoid, pearly tumour, cholesteatoma, diffusion restriction, cerebellopontine angle, chemical meningitis, mollaret, dermal sinus
+scores: hb, gr
+drugs: dexamethasone, levetiracetam
+protocols: posterior-fossa-anaes
+consent: cpa-tumour, pf-tumour, craniotomy-tumour
+---
+Both cysts come from skin cells left behind when the neural tube closed. An epidermoid contains only keratin. A dermoid also contains hair, sweat glands and sebum. Neither is a true neoplasm. They grow slowly, by shedding skin into the cyst.
+
+Table: Telling them apart [ns_ahuja2024,ns_greenberg]
+| | Epidermoid | Dermoid |
+| Site | Off the midline, mostly the cerebellopontine angle | Midline: posterior fossa, suprasellar, spine |
+| Age | 20 to 50 years | Children and young adults |
+| CT | Dark, like CSF | Very dark, like fat, sometimes with calcium |
+| T1 | Like CSF | Bright, because of fat |
+| Diffusion | Bright: restricted | Variable |
+| Clue | Creeps around vessels and nerves | Skin pit or sinus track |
+
+An epidermoid can look exactly like an arachnoid cyst on T1 and T2. Diffusion-weighted imaging settles it. The epidermoid is bright and the arachnoid cyst is dark. FLAIR also helps, because an epidermoid does not go fully dark.
+
+# Presentation
+Epidermoids make up about 0.5 to 1.8% of intracranial tumours. [ns_ahuja2024] In the cerebellopontine angle they cause trigeminal neuralgia, hemifacial spasm, hearing loss or unsteadiness. In a young patient with trigeminal neuralgia, look for one on MRI. A dermoid can present as repeated bacterial meningitis through a sinus track.
+
+When a dermoid ruptures, fat droplets float in the ventricles and sulci. They appear dark on CT and bright on T1. The patient has headache, seizures, aseptic meningitis or, occasionally, vasospasm.
+
+# Surgery
+Empty the pearly contents first, then remove the capsule wherever it comes away easily. Leave the parts that are stuck to the brainstem, cranial nerves and perforating arteries, because the deficit from removing them is worse than a slow recurrence. An angled endoscope helps you look around corners.
+
+Keep the keratin away from the CSF. Pack the cisterns, irrigate well and give dexamethasone. Chemical meningitis follows spillage. The CSF has many cells and a low glucose but no organisms. Culture it, and treat as bacterial until the culture is negative. [ns_ahuja2024]
+
+A dermal sinus must be removed with its whole track, up to the cyst.
+
+# Common mistakes
+- Reporting an epidermoid as an arachnoid cyst because no diffusion sequence was done.
+- Probing a dermal sinus or injecting contrast into it.
+- Stopping follow-up. Recurrence can take 10 years or more. Rapid growth with new enhancement suggests the rare change to squamous carcinoma.
 
 === ns-paediatric-posterior-fossa
 title: Paediatric posterior fossa tumours
@@ -963,6 +1227,48 @@ With modern stereotactic radiotherapy, many patients need only enough surgery to
 
 verify: Dexamethasone taper details were not read in the full guideline.
 
+=== ns-spinal-cord-tumours
+title: Spinal cord tumours: intradural and intramedullary
+area: Spine
+summary: Tell the compartment from the MRI, then plan the operation around the plane between tumour and cord.
+keywords: spinal cord tumour, intramedullary, intradural extramedullary, ependymoma, astrocytoma, haemangioblastoma, schwannoma, meningioma, mccormick, myxopapillary, von hippel lindau
+scores: frankel, mrc, nurick
+drugs: dexamethasone
+protocols: spine-anaes, neuromonitoring-anaes
+consent: intradural-tumour, dorsal-tumour-excision
+---
+Decide first which compartment the tumour is in, because the compartment predicts both the pathology and the result. Extradural tumours are mostly metastases. Tumours inside the dura but outside the cord are mostly meningiomas and schwannomas, and these can usually be cured. Tumours inside the cord are mostly ependymomas and astrocytomas.
+
+# Inside the dura, outside the cord
+A spinal meningioma is typically thoracic and lateral to the cord, in a woman over 50. In a Japanese series of 116, 81% were women and 78% were thoracic. Complete removal was possible in 94%, 7% recurred over about 7 years, and 92% were stable or better. [ns_kobayashi2021] It enhances evenly, and about a third have a dural tail.
+
+A schwannoma arises from a sensory root. It causes root pain that is worse at night, enlarges the foramen, and may grow through it as a dumbbell. Several schwannomas suggest neurofibromatosis type 2 or schwannomatosis. The root of origin can usually be divided without a lasting deficit.
+
+# Inside the cord
+Table: Intramedullary tumours in 1,033 Japanese patients [ns_endo2022]
+| Tumour | Share | Removed completely |
+| Ependymoma | 35% | 75% |
+| Haemangioblastoma | 19% | 92% |
+| Astrocytoma | 16% | 11% |
+| Cavernous malformation | 15% | 89% |
+
+- An ependymoma sits in the centre of the cord, enhances, and often has a dark cap of haemosiderin and a cyst at each end. It has a plane, so aim for complete removal.
+- An astrocytoma is off centre, enhances in patches and has no clear plane. It is the usual tumour in children. Biopsy it, decompress what comes easily and stop.
+- A haemangioblastoma is a bright nodule on the back surface with a large cyst or oedema. Look for von Hippel-Lindau disease. Take it out in one piece, dividing the arteries before the vein.
+- A myxopapillary ependymoma arises from the filum. Remove it without breaking the capsule, because spillage seeds the CSF.
+
+# When to operate
+The state of the patient before surgery is the best guide to the state afterwards. Operate when symptoms start to progress, not when the patient can no longer walk. In the Japanese series, 23% were worse at discharge, but only 18% were still worse at 6 months, and 28% had improved. [ns_endo2022] Warn the patient about loss of joint position sense after a midline myelotomy.
+
+Motor evoked potentials and somatosensory potentials are used in every intramedullary operation. [ns_endo2022] When the motor signal falls, stop, irrigate with warm saline and raise the blood pressure.
+
+Radiotherapy is kept for high-grade tumours, for spread through the CSF, and for a growing remnant that cannot be removed.
+
+# Common mistakes
+- Calling an inflammatory lesion a tumour. Myelitis, demyelination and a dural fistula also swell the cord. Look at the brain MRI and the time course before you operate.
+- Imaging only the painful level. Image the whole spine, and the brain too in ependymoma and haemangioblastoma.
+- Using continuous coagulation on the surface of the cord.
+
 === ns-hydrocephalus-shunts
 title: Hydrocephalus and shunt complications
 area: Hydrocephalus and CSF
@@ -1103,6 +1409,49 @@ Follow the child for life for: [ns_greenberg]
 - Orthopaedic deformity.
 - Latex allergy.
 
+=== ns-tethered-cord
+title: Tethered cord and closed spinal dysraphism
+area: Paediatric
+summary: The skin gives the diagnosis away. Know the lesions under it, the normal level of the conus and the reasons to operate.
+keywords: tethered cord, closed spinal dysraphism, spina bifida occulta, lipomyelomeningocele, split cord malformation, diastematomyelia, dermal sinus, fatty filum, sacral dimple, neurogenic bladder
+scores: mrc, dtr
+drugs: oxybutynin, baclofen
+protocols: spine-anaes, neuromonitoring-anaes
+consent: untethering, mmc-repair
+---
+In closed dysraphism the neural tube is abnormal but covered by skin. The cord is held down, so growth and bending stretch it, and the conus suffers first. The damage to the bladder is often silent and may not recover.
+
+# Look at the back
+Examine the midline of the lower back in every child with a foot deformity, wetting that returns after toilet training, or a change in gait. These signs need an MRI:
+- A fatty lump, a tuft of hair, a haemangioma or a tail above the gluteal fold.
+- A dimple that is above the gluteal fold, deep, or more than 2.5 cm from the anus.
+- A pit that discharges, or meningitis without a clear cause. This is a dermal sinus until proved otherwise.
+- A bent gluteal fold, unequal legs or a high-arched foot on one side.
+
+A shallow dimple low in the gluteal cleft, with normal skin around it, is common in newborns and needs no imaging.
+
+# What lies underneath
+- Thick or fatty filum: a filum over 2 mm wide holds the conus down. [ns_strong2015]
+- Lipomyelomeningocele: fat passes through the dura and joins the back of the cord.
+- Split cord malformation: type I has two dural tubes with a bony spur between them, and type II has one tube with a fibrous band.
+- Dermal sinus: a skin-lined track runs to the dura or beyond it and often ends in a dermoid.
+
+# The conus
+The conus reaches the adult level, at the L1 to L2 disc, by about 2 months of age. [ns_filum2021] A tip below the middle of L2 is low. [ns_strong2015] A conus at a normal level does not exclude tethering when the filum is thick and the symptoms fit.
+
+Ultrasound is a good first test up to about 3 months of age, while the posterior arches are still cartilage. After that, use MRI of the whole spine. Do urodynamic studies before surgery, because they show bladder damage before the family notices it.
+
+# When to operate
+Operate when there are symptoms or a clear change in urodynamics. A dermal sinus above the coccyx and a type I split cord are operated on early, even without symptoms. For a lipoma of the conus without symptoms the choice is disputed, because surgery carries its own risk to the bladder and the cord can tether again.
+
+Dividing a thick filum is a small and safe operation. In 248 children there were early complications in 3.6%, none of them permanent. [ns_strong2015] In a Swedish series, bladder function improved in 48% and sensorimotor function in 42% of children with symptoms. [ns_filum2021] Pain improves most reliably, and long-standing bladder loss least. Stimulate every strand before you divide it.
+
+# Common mistakes
+- Treating returning incontinence as a behaviour problem.
+- Probing a dermal sinus in the clinic.
+- Taking out the bony spur of a split cord after the filum. Remove the spur first, or the cord is pulled up against it.
+- Missing late tethering in an adult with back pain, leg pain and urinary urgency.
+
 === ns-craniosynostosis
 title: Craniosynostosis
 area: Paediatric
@@ -1136,6 +1485,45 @@ The reasons to operate are to give the brain room and to correct the shape. Rais
 
 Blood loss is the main risk. A small infant can lose a large part of the blood volume, so have blood in theatre and give tranexamic acid. Air embolism can also occur.
 
+=== ns-growing-skull-fracture
+title: Growing skull fracture
+area: Paediatric
+summary: A dural tear under a wide fracture in an infant. Find it early and repair the dura, not only the bone.
+keywords: growing skull fracture, leptomeningeal cyst, diastatic fracture, cephalhaematoma, duraplasty, split calvarial graft, porencephaly
+scores: pecarnu2, gcs
+drugs: levetiracetam, phenytoin
+protocols: child-neuro-emergencies, open-skull-fracture
+consent: cranioplasty, depressed-fracture
+---
+A growing skull fracture needs three things: an infant or toddler whose brain is still growing, a fracture with a dural tear, and injury to the brain below it. The pulsating brain and arachnoid push through the tear and stop the bone from healing, and the edges are slowly eroded. It follows only about 0.05 to 0.1% of childhood skull fractures. [ns_singhal2021]
+
+# Who gets it
+In 67 children treated in New Delhi, the average age at injury was 14 months, and 88% had fallen from a height. The parietal bone was involved in 79%. [ns_singhal2021] The fracture was on average 4.5 mm wide at the time of injury, so a gap of 4 mm or more on the first scan is a warning.
+
+# How it presents
+Weeks to years after the injury, the parents notice a soft, pulsating swelling or a groove in the skull. In the same series, 42% had seizures and 34% had weakness on the opposite side. [ns_singhal2021] A scalp swelling that has not settled 2 to 3 weeks after a fracture in an infant also needs attention.
+
+CT shows a bone defect with scalloped, everted edges. MRI shows the dural gap, the cyst and the scarred brain, and the ventricle is often pulled toward the defect.
+
+# Preventing it
+Any child under 3 years with a skull fracture wider than 4 mm, or with a contusion under the fracture, should be examined again at 4 to 8 weeks. If the gap has widened, get an MRI. Early repair, before the bone edges erode, is a smaller operation and saves brain.
+
+# Surgery
+1. Turn a wide scalp flap and expose normal bone all round, because the dural defect is larger than the bone defect.
+2. Remove bone until healthy dura is seen on every side.
+3. Remove only the scarred brain and the cyst. Preserve normal cortex.
+4. Close the dura completely, without tension, with pericranium or fascia lata.
+5. Repair the bone, ideally with split skull from the same child. Avoid rigid plates over a growing skull.
+
+If there is hydrocephalus, treat it first or at the same time, or the repair will leak. In the New Delhi series, none recurred, seizures improved in 64%, but weakness changed in few children. [ns_singhal2021] The purpose of surgery is to prevent further damage.
+
+# Common mistakes
+- Repairing the bone and leaving the dural gap. The fracture will grow again.
+- Aspirating the swelling.
+- Forgetting non-accidental injury when the story does not fit the fracture.
+
+verify: The 4 mm threshold comes from small series. Any widening on follow-up matters more than one measurement.
+
 === ns-chiari
 title: Chiari malformations and syringomyelia
 area: Paediatric
@@ -1164,6 +1552,55 @@ Exclude other causes of low tonsils. Raised pressure from a mass or hydrocephalu
 Operate for symptoms or for a syrinx. The operation is suboccipital decompression with removal of the arch of C1, with or without duraplasty. [ns_greenberg,ns_youmans] Opening the dura gives a more reliable result for a syrinx, but causes more CSF leaks and meningitis. The cough headache responds best, and lost sensation often does not return.
 
 verify: The 5 mm cut-off is a convention: Greenberg stresses that it is not essential for the diagnosis.
+
+=== ns-cvj
+title: Craniovertebral junction: atlantoaxial dislocation and basilar invagination
+area: Spine
+summary: How to measure the junction, decide whether a dislocation can be reduced, and choose the operation.
+keywords: cvj, craniovertebral junction, atlantoaxial dislocation, aad, basilar invagination, platybasia, chamberlain line, mcrae line, atlantodental interval, goel, transoral odontoidectomy, down syndrome, rheumatoid, os odontoideum
+scores: nurick, mjoa, andersondalonzo, chiari
+drugs: dexamethasone, methylprednisolone
+protocols: spine-anaes, rsi-brain
+consent: cvj-fixation, pf-decompression, intubation
+---
+The craniovertebral junction carries most of the rotation of the neck and protects the lower medulla and upper cord. In India, congenital anomalies are the usual cause of trouble here: an atlas fused to the occiput, a C2 to C3 fusion, or an os odontoideum. Rheumatoid arthritis, tuberculosis, trauma, and Down and Morquio syndromes are the other causes to name. [ns_yang2014]
+
+# How patients present
+The history is usually slow. Neck pain, a short neck with a low hairline, and a spastic gait are typical, and the weakness may come and go. Look for wasting of the hands, loss of joint position sense, nystagmus and lower cranial nerve palsy. A small fall can cause sudden quadriparesis or respiratory arrest.
+
+# Measuring the junction
+Table: Lines and distances used at the junction [ns_yang2014,ns_li_aad2025,ns_sardhara2021,ns_radiopaedia_bi]
+| Measurement | Abnormal when |
+| Atlantodental interval | Over 3 mm in an adult, over 5 mm in a child |
+| Space behind the dens for the cord | Under 14 mm |
+| Chamberlain line, hard palate to opisthion | Dens more than 3 mm above it (authors use 2 to 6.6 mm) |
+| McRae line, basion to opisthion | Any part of the dens above it |
+| McGregor line, hard palate to lowest occiput | Dens more than 5 mm above it |
+
+Dynamic X-rays or CT in flexion and extension show whether the joint moves. CT with reconstruction shows the facets and any fusion. MRI shows the cord, an associated Chiari malformation and a syrinx. Add CT angiography before surgery, because the vertebral artery often runs in an abnormal place when the atlas is fused. [ns_li_aad2025]
+
+# Can it be reduced?
+The answer decides the operation. Wang's classification puts it into four types. [ns_yang2014]
+1. Type I reduces on flexion and extension films. Fix it from behind.
+2. Type II reduces with traction under anaesthesia. Fix it from behind.
+3. Type III does not reduce with traction. Release it first, then fix it from behind.
+4. Type IV is a bony dislocation, held by fused bone. Remove the odontoid through the mouth or nose.
+
+Traction begins at about 7 to 8% of body weight, up to about 7 kg, with repeated lateral X-rays. [ns_yang2014]
+
+# The operation
+Goel described opening the C1 to C2 facet joints, distracting them and fixing them with plates and screws. [ns_goel1994] Harms later used polyaxial screws and rods in the lateral mass of C1 and the pedicle of C2. Distracting the joint pulls the dens down, so many junctions that would once have needed a transoral operation are now treated from behind alone. In Goel's view, instability of this joint is the primary problem even when the displacement is not obvious on X-ray. Not every surgeon accepts this.
+
+About one patient in five has a C2 pedicle too narrow for a screw. A laminar screw is then an alternative. [ns_yang2014]
+
+! Do not decompress the foramen magnum alone in a patient with an unstable junction. Look for atlantoaxial dislocation in every patient with a Chiari malformation before you plan surgery.
+
+# Common mistakes
+- Extending the neck for intubation. Use fibreoptic or video laryngoscopy with the neck held in line.
+- Reading a normal neutral X-ray as proof of stability.
+- Forgetting the vertebral artery. Injury is reported in up to 8.2% after transarticular screws. [ns_yang2014]
+
+verify: The cut-off for the Chamberlain line differs between authors. State the one that you use.
 
 === ns-dbs
 title: Deep brain stimulation: targets and selection
@@ -1495,3 +1932,48 @@ A tuberculoma may enlarge early in effective treatment. This paradoxical reactio
 - Calling a paradoxical tuberculoma enlargement a treatment failure.
 
 verify: One table in the IDSA guideline, and Greenberg's 11th edition, print praziquantel 15 mg/kg/day. The guideline's text and the original trial used 50 mg/kg/day.
+
+=== ns-fungal-cns
+title: Fungal infection of the brain, including mucormycosis
+area: Infections
+summary: Suspect it from the patient's risk, get tissue fast, cut back dead tissue and choose the antifungal by the organism.
+keywords: mucormycosis, aspergillosis, fungal abscess, rhino-orbito-cerebral, black turbinate, amphotericin, voriconazole, cryptococcus, candida, cladophialophora, diabetes, ketoacidosis
+scores: gcs, nihss
+drugs: amphotericin-b-liposomal, voriconazole, posaconazole, fluconazole, flucytosine
+protocols: crypto-meningitis, brain-abscess
+consent: brain-biopsy, craniotomy-tumour, dsa
+---
+Fungi reach the brain in three ways: directly from the sinuses and orbit, through the blood from the lungs, or through a wound, drain or needle. Moulds such as Mucorales and Aspergillus invade arteries, so they cause infarcts, haemorrhage and aneurysms. Yeasts such as Cryptococcus and Candida cause meningitis and small abscesses.
+
+# Mucormycosis
+India carries a large share of the world's cases, mostly in people with poorly controlled diabetes, and there was a sharp rise during the COVID-19 epidemic with steroid use. About 70% of brain disease spreads directly from the sinuses or orbit. [ns_chikley2019]
+
+Suspect it in a diabetic patient with facial pain or numbness, a swollen eye, double vision, or black crusts in the nose or palate. Numbness of the cheek is an early sign. By the time there is a black eschar or loss of vision, the arteries are already blocked.
+
+MRI shows a turbinate that does not enhance (the black turbinate sign), a blocked cavernous sinus or carotid artery, and infarcts in the lower frontal lobe. Bone destruction is seen in only about 40%, so its absence does not exclude the disease. [ns_chikley2019]
+
+Take a nasal endoscopic biopsy the same day. A potassium hydroxide mount shows broad, ribbon-like hyphae with few septa that branch at wide angles. Aspergillus has narrow, septate hyphae that branch at about 45 degrees.
+
+1. Begin liposomal amphotericin B at once: 5 mg/kg a day, and 10 mg/kg a day when the brain is involved. Do not build the dose up slowly. [ns_ecmm2019]
+2. Debride the dead tissue in the sinuses and orbit early, and look again within days.
+3. Correct ketoacidosis and glucose, and reduce steroids and other immunosuppression.
+4. Watch potassium, magnesium and creatinine every day, and give saline before each dose.
+5. Step down to posaconazole or isavuconazole when the patient is stable. Treatment usually lasts for months.
+
+Neurosurgery is for abscess, raised pressure, hydrocephalus and cord compression. Radical removal of infected brain is not advised. [ns_chikley2019]
+
+! Voriconazole does not work against Mucorales. If you do not yet know which mould it is, give liposomal amphotericin B, which covers both.
+
+# Aspergillosis
+It causes abscesses, infarcts and mycotic aneurysms in patients with neutropenia, transplants or long steroid courses. In India, a slow sino-cranial form is also seen in people with normal immunity, as a firm, dark mass on T2 at the skull base that resembles a meningioma. Voriconazole is the first choice, and lipid amphotericin B is the reserve. [ns_idsa_asp2016] Remove an accessible lesion, because the drug enters it poorly. Phenytoin, carbamazepine and phenobarbital lower voriconazole levels, so use levetiracetam.
+
+# Other fungi to name
+- Cryptococcus: meningitis with very high pressure, or a cryptococcoma. See the cryptococcal meningitis page.
+- Candida: ventriculitis from an infected drain or shunt. Remove the hardware.
+- Cladophialophora bantiana: a black mould that causes brain abscess in people with normal immunity in India. Remove the whole abscess when you can.
+
+# Common mistakes
+- Waiting for the culture. It is often negative, and histology with a fungal stain is faster.
+- Putting pus only in formalin. Send fresh tissue for a wet mount and fungal culture, and tell the laboratory not to grind it.
+- Treating an orbital apex syndrome in a diabetic patient with steroids before excluding fungus.
+- Missing a mycotic aneurysm. Ask for CT angiography before you operate.
