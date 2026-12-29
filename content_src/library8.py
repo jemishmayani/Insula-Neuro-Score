@@ -168,7 +168,7 @@ def build():
                            "share": "Ottawa SAH Rule: {total == 0 ? 'rule not applicable' : total == 2 ? 'criterion present, investigation indicated by the rule' : 'no criteria present'}"},
         interpretationRules=[{"when": "total == 0", "state": "na"}, {"when": "total == 2", "state": "pos"}, {"state": "neg"}],
         resultStates=[st("na", "informational", "Rule not applicable", "The patient is outside the population in which the rule was derived.", None, "Decide on clinical grounds, with a low threshold for imaging."),
-                      st("pos", "high", "Criterion present", "At least one criterion is present: the rule's criteria for investigating SAH are met.", None, "Arrange a CT. If it was done more than 6 hours after onset and is normal, follow it with a lumbar puncture or CT angiography."),
+                      st("pos", "high", "Criterion present", "At least one criterion is present: the rule's criteria for investigating SAH are met.", None, "Arrange a CT. A clear CT done more than 6 hours after onset does not exclude bleeding, so a lumbar puncture or CT angiography follows it."),
                       st("neg", "low", "No criterion present", "None of the six criteria is present: by the rule, SAH can be ruled out without further investigation.", None, "Clinical judgement still applies; reassess if the history or examination changes.")],
         clinicalContext=[C("Very high sensitivity (100% in the 2013 cohort) with low specificity (about 15%): designed to rule SAH out, not in.", True),
                          C("Prospectively validated in a later multicentre study (CMAJ 2017).")],

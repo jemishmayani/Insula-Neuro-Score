@@ -11,7 +11,7 @@ RELATED = {
     "collaterals": [("mtici", "Reperfusion grade"), ("aspects", "Early ischaemic change")],
     "fazekas": [("toast", "Small-vessel occlusion subtype"), ("boston2", "Cerebral amyloid angiopathy criteria")],
     "evans": [("fohr", "Includes occipital horns"), ("chiari", "Hindbrain malformation with hydrocephalus")],
-    "fohr": [("evans", "Frontal horns only"), ("chiari", "Hindbrain malformation with hydrocephalus")],
+    "fohr": [("etvss", "Chance that a ventriculostomy works"), ("evans", "Frontal horns only"), ("chiari", "Hindbrain malformation with hydrocephalus")],
     "pupils": [("gcsp", "Uses the Pupil Reactivity Score"), ("gcs", "Consciousness")],
     "ichvolume": [("ich", "Uses volume ≥30 mL"), ("bat", "Expansion risk"), ("func", "Uses volume")],
     "bat": [("ichvolume", "Haematoma volume"), ("ich", "Severity grade")],
@@ -110,7 +110,9 @@ RELATED = {
     "nurick": [("mjoa", "Myelopathy score"), ("frankel", "Spinal cord injury grade")],
     # Neurocritical care
     "triss": [("rts", "Physiological component"), ("iss", "Anatomical component"), ("gcs", "Input to RTS")],
-    "sofa": [("gcs", "CNS component")],
+    "sofa": [("sofa2", "2025 version"), ("gcs", "CNS component")],
+    "sofa2": [("sofa", "Original 1996 version"), ("gcs", "Brain component")],
+    "etvss": [("fohr", "Ventricular size in children"), ("evans", "Ventricular size in adults"), ("chiari", "Hindbrain malformation with hydrocephalus")],
     "graeb": [("ich", "ICH severity grade"), ("mfisher", "SAH CT grade including IVH")],
     "fasted": [("race", "Prehospital LVO scale"), ("lams", "Prehospital motor scale"), ("nihss", "Full stroke scale")],
     "mjoa": [("nurick", "Myelopathy grade"), ("frankel", "Spinal cord injury grade")],
@@ -304,6 +306,7 @@ CLUSTERS = [
   ],
   "members": [
    "sofa",
+   "sofa2",
    "gcs"
   ],
   "description": "Arousal, coma and organ-dysfunction measures used in the ICU."
@@ -381,7 +384,7 @@ EXTRA_KEYWORDS = {"toast": ["ischaemic stroke", "ischemic stroke"], "ocsp": ["st
                   "mas": ["spasticity", "tone"], "mts": ["spasticity", "tone", "contracture"], "hb": ["facial nerve", "facial palsy", "cn vii"], "gr": ["hearing", "vestibular schwannoma", "cpa"],
                   "spetzler": ["avm"], "lawtonyoung": ["avm"], "borden": ["davf", "fistula"], "cognard": ["davf", "fistula"], "markwalder": ["csdh", "subdural"],
                   "engel": ["epilepsy", "seizure"], "ilae": ["epilepsy", "seizure"],
-                  "sins": ["spinal metastases", "spine metastases"], "rtokuhashi": ["spinal metastases"], "tomita": ["spinal metastases"], "fasted": ["lvo", "prehospital"], "sofa": ["organ failure", "sepsis"], "triss": ["survival", "trauma"], "mjoa": ["myelopathy", "dcm"],
+                  "sins": ["spinal metastases", "spine metastases"], "rtokuhashi": ["spinal metastases"], "tomita": ["spinal metastases"], "fasted": ["lvo", "prehospital"], "sofa": ["organ failure", "sepsis"], "sofa2": ["organ failure", "sepsis"], "etvss": ["etv", "hydrocephalus", "ventriculostomy", "shunt"], "triss": ["survival", "trauma"], "mjoa": ["myelopathy", "dcm"],
                   "graeb": ["ivh", "intraventricular"], "gpa": ["brain metastases"],
                   "sedan": ["thrombolysis", "alteplase", "tpa", "sich"], "dragon": ["thrombolysis", "alteplase", "tpa", "prognosis"], "ottawasah": ["headache", "thunderclap", "sah"],
                   "vasograde": ["vasospasm", "dci"], "phases": ["aneurysm", "unruptured aneurysm", "rupture"], "boston2": ["caa", "amyloid", "microbleeds", "lobar haemorrhage", "lobar hemorrhage"],

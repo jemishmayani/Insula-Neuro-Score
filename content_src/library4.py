@@ -292,7 +292,7 @@ def build():
         calculationMethod={"type": "sum", "range": {"min": 0, "max": 5}, "display": "{total}", "share": "BAT score {total}"},
         interpretationRules=[{"when": "total >= 3", "state": "high"}, {"state": "low"}],
         resultStates=[st("low", "informational", "BAT {total}", "Below the derivation threshold of 3.", "0–2", "Expansion can still occur; repeat imaging depends on the clinical course."),
-                      st("high", "high", "Higher expansion risk (≥3)", "BAT 3 or more: higher risk of haematoma expansion in the derivation and validation cohorts.", "3–5", "Control blood pressure, reverse any anticoagulant, and repeat the CT early.")],
+                      st("high", "high", "Higher expansion risk (≥3)", "BAT 3 or more: higher risk of haematoma expansion in the derivation and validation cohorts.", "3–5", "Check the blood pressure target, whether an anticoagulant needs reversing, and the time of the next CT.")],
         clinicalContext=[C("Combines two non-contrast CT signs with early presentation to identify likely haematoma expansion.", True)],
         clinicalInsights=[{"text": "Expansion is a modifiable determinant of outcome; time from onset matters."}],
         limitations=[C("Moderate discrimination (AUC about 0.65–0.77 across cohorts).", True), "Not derived in coagulopathic patients.", "CT sign interpretation varies between readers."],

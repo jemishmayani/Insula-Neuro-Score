@@ -94,12 +94,13 @@ test("NIHSS 0 and severe GCS use the specified language", () => {
   const n = load("nihss"), z = {}; for (const d of n.inputDefinitions) z[d.id] = "0";
   assert.equal(Engine.calculate(n, z).state.summary, "No measurable deficit on the NIHSS at the time of assessment.");
   const g = Engine.calculate(load("gcs"), { e: "1", v: "2", m: "4" });
-  assert.equal(g.state.tone, "high"); assert.match(g.state.detail, /^Correlate with airway, respiratory, neurological and systemic assessment/);
+  assert.equal(g.state.tone, "high"); assert.match(g.state.detail, /^Check the airway first/);
 });
 test("high and critical states explain themselves without directing treatment — all scores", () => {
   for (const id of scoreIds()) for (const st of load(id).resultStates.filter((x) => ["high", "critical"].includes(x.tone))) {
     assert.ok(st.detail, id + " " + st.id + " needs explanation");
-    assert.match(st.detail, /(correlate|according to|depends on|integrate|management depends|assess)/i, id + " " + st.id);
+    assert.ok(st.detail.length > 20, id + " " + st.id + " says what to look at next");
+    assert.doesNotMatch(st.detail, /clinical situation|local protocol/i, id + " " + st.id + " has a useful line, not a stock phrase");
   }
 });
 

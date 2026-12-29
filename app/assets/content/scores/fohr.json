@@ -29,6 +29,10 @@
  ],
  "relatedScores": [
   {
+   "id": "etvss",
+   "relation": "Chance that a ventriculostomy works"
+  },
+  {
    "id": "evans",
    "relation": "Frontal horns only"
   },

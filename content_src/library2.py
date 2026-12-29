@@ -64,7 +64,7 @@ def build():
     def organ(id_, label, short, opts, help=None): return single(id_, label, short, [o(i, t, i, str(i)) for i, t in enumerate(opts)], help=help)
     L.append(s(id="sofa", name="Sequential Organ Failure Assessment (original SOFA)", abbreviation="SOFA", aliases=["sofa", "organ failure", "sepsis", "organ dysfunction"],
         category="neurocritical", subcategory="Organ dysfunction", specialties=["Critical Care", "Neurocritical Care"],
-        version={"label": "Original SOFA (Vincent et al. 1996), as tabulated in Sepsis-3 (Singer et al. 2016)", "detail": "Six organ systems scored 0–4, total 0–24. SOFA-2 (JAMA 2025) is a different version with new variables and thresholds and is not combined here."},
+        version={"label": "Original SOFA (Vincent et al. 1996), as tabulated in Sepsis-3 (Singer et al. 2016)", "detail": "Six organ systems scored 0–4, total 0–24. SOFA-2 (2025) is a different version with new thresholds. It has its own calculator in the app."},
         purpose="Describes the degree of organ dysfunction in critically ill adults, repeatedly over time.", intendedPopulation="Adults in intensive care.",
         resultPresentation={"type": "severity", "typeLabel": "Organ dysfunction", "meter": False},
         calculatorNotice={"tone": "info", "title": "Original SOFA, not SOFA-2", "message": "Select the band for each organ using the worst value in the assessment period. Catecholamine doses are µg/kg/min given for at least 1 hour."},
@@ -90,7 +90,7 @@ def build():
         confounders=conf(("Sedation", "Lowers GCS independently of brain dysfunction."), ("Chronic organ disease", "Raises the baseline score."), ("Transfusion or dialysis", "Changes platelet and creatinine values."), ("Missing arterial blood gas", "Limits the respiratory component.")),
         whatItDoesNotTellYou=["The cause of organ dysfunction.", "Whether infection is present.", "An individual patient's prognosis."],
         commonErrors=["Mixing original SOFA and SOFA-2 thresholds.", "Using a single time point instead of the worst value in the period.", "Scoring respiration 3–4 without respiratory support."],
-        relatedScores=[{"id": "sofa2", "relation": "Updated version (under review)"}, {"id": "gcs", "relation": "CNS component"}],
+        relatedScores=[{"id": "sofa2", "relation": "2025 version"}, {"id": "gcs", "relation": "CNS component"}],
         guideSections={"what": "A score of dysfunction in six organ systems (respiratory, coagulation, liver, cardiovascular, CNS, renal), each 0–4.",
             "whenToUse": "Serial description of organ dysfunction in the ICU; research and Sepsis-3 criteria.",
             "howToPerform": "For each organ, select the band matching the worst value in the assessment period. The total is the sum of the six organ scores.",
@@ -227,6 +227,5 @@ def build():
     return L
 
 UNDER_REVIEW_NEW = {
-    "sofa2": ("Verification", "SOFA-2 (Ranzani et al., JAMA 2025) has detailed sub-rules (organ-support definitions, vasopressor dose categories, alternatives when no arterial blood gas). Only a simplified adaptation was available for verification; not implemented until the full published table is checked."),
     "dsgpa": ("Version", "Disease-specific GPAs (lung, breast, melanoma, renal, GI and others) are separate instruments that are updated frequently; each needs its own verified version before implementation."),
 }

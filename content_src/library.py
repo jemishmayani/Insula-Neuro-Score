@@ -447,7 +447,7 @@ def build(gcs_inputs):
                       st("g1", "low", "Grade 1", "Thin SAH, no IVH (reference group with grade 0).", "1"),
                       st("g2", "moderate", "Grade 2", "Thin SAH with IVH. Crude odds ratio for symptomatic vasospasm 1.6 versus grades 0–1.", "2"),
                       st("g3", "moderate", "Grade 3", "Thick SAH, no IVH. Crude odds ratio 1.6 versus grades 0–1.", "3"),
-                      st("g4", "high", "Grade 4", "Thick SAH with IVH. Crude odds ratio 2.2 versus grades 0–1.", "4", "A group-level association. Read it with the clinical grade, give nimodipine, and watch for delayed ischaemia from day 3 to day 14.")],
+                      st("g4", "high", "Grade 4", "Thick SAH with IVH. Crude odds ratio 2.2 versus grades 0–1.", "4", "A group-level association. Read it with the clinical grade, check that nimodipine is prescribed, and watch for delayed ischaemia from day 3 to day 14.")],
         clinicalContext=[{"text": "A CT grade with a more consistent relationship to vasospasm than the original Fisher scale.", "importance": "major"}],
         clinicalInsights=[{"text": "Odds ratios come from the derivation cohort (placebo arms of tirilazad trials)."}],
         limitations=[{"importance": "major", "text": "The original study did not define a measurement threshold for thick versus thin blood."}, "IVH is binary regardless of volume."],

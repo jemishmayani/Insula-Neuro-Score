@@ -1,0 +1,282 @@
+{
+ "contentVersion": "6.0.0",
+ "lastReviewed": "2026-12-30",
+ "reviewStatus": "Drafted from verified sources; pending independent clinician review before clinical release.",
+ "aliases": [
+  "etvss",
+  "etv",
+  "endoscopic third ventriculostomy",
+  "hydrocephalus",
+  "kulkarni"
+ ],
+ "scoringRules": [],
+ "consistencyRules": [],
+ "commonErrors": [
+  "Scoring a tectal tumour as another brain tumour.",
+  "Giving 10 points for a previous shunt instead of for no previous shunt."
+ ],
+ "relatedScores": [
+  {
+   "id": "fohr",
+   "relation": "Ventricular size in children"
+  },
+  {
+   "id": "evans",
+   "relation": "Ventricular size in adults"
+  },
+  {
+   "id": "chiari",
+   "relation": "Hindbrain malformation with hydrocephalus"
+  }
+ ],
+ "id": "etvss",
+ "name": "ETV Success Score",
+ "abbreviation": "ETVSS",
+ "category": "exam",
+ "subcategory": "Hydrocephalus",
+ "specialties": [
+  "Neurosurgery",
+  "Paediatric Neurosurgery"
+ ],
+ "version": {
+  "label": "ETV Success Score (Kulkarni et al. 2009)",
+  "detail": "Age (0 to 50), cause of hydrocephalus (0 to 30) and no previous shunt (10). Total 0 to 90."
+ },
+ "purpose": "Estimates the chance that an endoscopic third ventriculostomy will still be working 6 months after surgery in a child.",
+ "intendedPopulation": "Children with hydrocephalus being considered for a first endoscopic third ventriculostomy.",
+ "resultPresentation": {
+  "type": "prognostic-category",
+  "typeLabel": "Chance of success at 6 months",
+  "meter": true
+ },
+ "calculatorNotice": {
+  "tone": "info",
+  "title": "Children only",
+  "message": "Use the age at the time of the operation, corrected for prematurity if your unit does so."
+ },
+ "inputDefinitions": [
+  {
+   "id": "age",
+   "type": "single",
+   "label": "Age at operation",
+   "short": "Age",
+   "options": [
+    {
+     "value": "lt1m",
+     "label": "Under 1 month",
+     "points": 0,
+     "code": "<1 mo"
+    },
+    {
+     "value": "1m",
+     "label": "1 month to under 6 months",
+     "points": 10,
+     "code": "1–<6 mo"
+    },
+    {
+     "value": "6m",
+     "label": "6 months to under 1 year",
+     "points": 30,
+     "code": "6–<12 mo"
+    },
+    {
+     "value": "1y",
+     "label": "1 year to under 10 years",
+     "points": 40,
+     "code": "1–<10 y"
+    },
+    {
+     "value": "10y",
+     "label": "10 years or over",
+     "points": 50,
+     "code": "≥10 y"
+    }
+   ]
+  },
+  {
+   "id": "cause",
+   "type": "single",
+   "label": "Cause of hydrocephalus",
+   "short": "Cause",
+   "options": [
+    {
+     "value": "inf",
+     "label": "After infection",
+     "points": 0,
+     "code": "Infection"
+    },
+    {
+     "value": "mid",
+     "label": "Myelomeningocele, intraventricular haemorrhage, or a brain tumour outside the tectum",
+     "points": 20,
+     "code": "MMC/IVH/tumour"
+    },
+    {
+     "value": "oth",
+     "label": "Aqueduct stenosis, tectal tumour, or another cause",
+     "points": 30,
+     "code": "Aqueduct/tectal/other"
+    }
+   ]
+  },
+  {
+   "id": "shunt",
+   "type": "single",
+   "label": "Previous shunt",
+   "short": "Previous shunt",
+   "options": [
+    {
+     "value": "yes",
+     "label": "Yes",
+     "points": 0,
+     "code": "Yes"
+    },
+    {
+     "value": "no",
+     "label": "No",
+     "points": 10,
+     "code": "No"
+    }
+   ]
+  }
+ ],
+ "calculationMethod": {
+  "type": "sum",
+  "range": {
+   "min": 0,
+   "max": 90
+  },
+  "display": "{total}",
+  "share": "ETV Success Score {total}"
+ },
+ "interpretationRules": [
+  {
+   "when": "total <= 40",
+   "state": "low"
+  },
+  {
+   "when": "total <= 70",
+   "state": "mid"
+  },
+  {
+   "state": "high"
+  }
+ ],
+ "resultStates": [
+  {
+   "id": "low",
+   "tone": "high",
+   "label": "Low chance of success",
+   "summary": "A score of {total} predicts about a {total}% chance that the ventriculostomy is still working at 6 months.",
+   "range": "0–40",
+   "detail": "A shunt is usually the more reliable first operation. In the 2010 comparison the ventriculostomy failed earlier and more often than a shunt in this group.",
+   "min": 0,
+   "max": 40
+  },
+  {
+   "id": "mid",
+   "tone": "moderate",
+   "label": "Moderate chance of success",
+   "summary": "A score of {total} predicts about a {total}% chance that the ventriculostomy is still working at 6 months.",
+   "range": "50–70",
+   "detail": "Either operation is reasonable. Early failure is more common after ventriculostomy, but its later risk is lower than that of a shunt.",
+   "min": 41,
+   "max": 70
+  },
+  {
+   "id": "high",
+   "tone": "favorable",
+   "label": "High chance of success",
+   "summary": "A score of {total} predicts about a {total}% chance that the ventriculostomy is still working 6 months later, from the facts known at this assessment.",
+   "range": "80–90",
+   "detail": "Ventriculostomy is a good first choice when the anatomy of the third ventricle floor is suitable.",
+   "min": 71,
+   "max": 90
+  }
+ ],
+ "clinicalContext": [
+  {
+   "text": "The total is read directly as the approximate percentage chance of success at 6 months.",
+   "importance": "major"
+  },
+  {
+   "text": "It was derived from 618 children in several centres."
+  }
+ ],
+ "clinicalInsights": [
+  {
+   "when": "age_value == 'lt1m' || age_value == '1m'",
+   "importance": "major",
+   "text": "Under 6 months, age alone takes away most of the points. Consider adding choroid plexus cauterisation where the experience exists; this score does not account for it."
+  },
+  {
+   "when": "cause_value == 'inf'",
+   "text": "After tuberculous or bacterial meningitis, look at the cisterns on MRI. Heavy basal exudate or scarring makes failure more likely than the score suggests."
+  }
+ ],
+ "limitations": [
+  {
+   "text": "It predicts the group average, not the result in one child.",
+   "importance": "major"
+  },
+  "It does not include the anatomy on MRI, such as a thick floor, a narrow prepontine space or a scarred cistern.",
+  "It was not derived in adults."
+ ],
+ "confounders": [
+  {
+   "factor": "More than one cause",
+   "effect": "Score the cause that is most likely to be driving the hydrocephalus."
+  },
+  {
+   "factor": "Prematurity",
+   "effect": "Chronological and corrected age can fall in different bands."
+  }
+ ],
+ "whatItDoesNotTellYou": [
+  "Whether the anatomy allows the operation.",
+  "The risk of the operation itself.",
+  "Success beyond 6 months."
+ ],
+ "guideSections": {
+  "what": "Three facts known before surgery, added to give the approximate percentage chance that an endoscopic third ventriculostomy still works at 6 months.",
+  "whenToUse": "When you are choosing between ventriculostomy and a shunt in a child, and when you explain the choice to the parents.",
+  "howToPerform": "Choose the age band at the time of surgery, the cause of the hydrocephalus and whether the child has ever had a shunt. The total is the sum.",
+  "clinicalContext": "Read it together with the MRI. The operation needs a thinned, bowed floor of the third ventricle and a clear prepontine space."
+ },
+ "sources": [
+  {
+   "citation": "Kulkarni AV, Drake JM, Mallucci CL, Sgouros S, Roth J, Constantini S. Endoscopic third ventriculostomy in the treatment of childhood hydrocephalus. J Pediatr. 2009;155(2):254-259."
+  },
+  {
+   "citation": "Kulkarni AV, Drake JM, Kestle JRW, Mallucci CL, Sgouros S, Constantini S. Predicting who will benefit from endoscopic third ventriculostomy compared with shunt insertion in childhood hydrocephalus using the ETV Success Score. J Neurosurg Pediatr. 2010;6(4):310-315."
+  }
+ ],
+ "licensing": {
+  "status": "Published score with attribution",
+  "note": "No reproduction restrictions identified."
+ },
+ "components": [
+  {
+   "id": "c_age",
+   "label": "Age at operation",
+   "inputs": [
+    "age"
+   ]
+  },
+  {
+   "id": "c_cause",
+   "label": "Cause of hydrocephalus",
+   "inputs": [
+    "cause"
+   ]
+  },
+  {
+   "id": "c_shunt",
+   "label": "Previous shunt",
+   "inputs": [
+    "shunt"
+   ]
+  }
+ ],
+ "itemType": "score"
+}

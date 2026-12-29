@@ -1,0 +1,124 @@
+{
+ "scoreId": "etvss",
+ "cases": [
+  {
+   "name": "newborn after infection with a shunt",
+   "answers": {
+    "age": "lt1m",
+    "cause": "inf",
+    "shunt": "yes"
+   },
+   "expect": {
+    "total": 0,
+    "state": "low"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "0+0+0",
+    "source": "Kulkarni 2009 table"
+   }
+  },
+  {
+   "name": "maximum",
+   "answers": {
+    "age": "10y",
+    "cause": "oth",
+    "shunt": "no"
+   },
+   "expect": {
+    "total": 90,
+    "state": "high",
+    "tone": "favorable"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "50+30+10",
+    "source": "Kulkarni 2009 table"
+   }
+  },
+  {
+   "name": "infant 4 months, aqueduct stenosis, no shunt",
+   "answers": {
+    "age": "1m",
+    "cause": "oth",
+    "shunt": "no"
+   },
+   "expect": {
+    "total": 50,
+    "state": "mid"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "10+30+10",
+    "source": "Kulkarni 2009 table"
+   }
+  },
+  {
+   "name": "infant 4 months, haemorrhage, no shunt",
+   "answers": {
+    "age": "1m",
+    "cause": "mid",
+    "shunt": "no"
+   },
+   "expect": {
+    "total": 40,
+    "state": "low"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "10+20+10",
+    "source": "Kulkarni 2009 table"
+   }
+  },
+  {
+   "name": "child 5 years, posterior fossa tumour, no shunt",
+   "answers": {
+    "age": "1y",
+    "cause": "mid",
+    "shunt": "no"
+   },
+   "expect": {
+    "total": 70,
+    "state": "mid"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "40+20+10",
+    "source": "Kulkarni 2009 table"
+   }
+  },
+  {
+   "name": "child 5 years, aqueduct stenosis, no shunt",
+   "answers": {
+    "age": "1y",
+    "cause": "oth",
+    "shunt": "no"
+   },
+   "expect": {
+    "total": 80,
+    "state": "high"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "40+30+10",
+    "source": "Kulkarni 2009 table"
+   }
+  },
+  {
+   "name": "missing cause",
+   "answers": {
+    "age": "1y",
+    "shunt": "no"
+   },
+   "expect": {
+    "status": "incomplete",
+    "missing": 1
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "cause missing",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "scoreId": "sofa2",
+ "cases": [
+  {
+   "name": "all normal",
+   "answers": {
+    "brain": "0",
+    "resp": "0",
+    "cv": "0",
+    "liver": "0",
+    "kidney": "0",
+    "haem": "0"
+   },
+   "expect": {
+    "total": 0,
+    "state": "zero",
+    "tone": "favorable"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "0",
+    "source": "Ranzani 2025 SOFA-2 table"
+   }
+  },
+  {
+   "name": "maximum",
+   "answers": {
+    "brain": "4",
+    "resp": "4",
+    "cv": "4",
+    "liver": "4",
+    "kidney": "4",
+    "haem": "4"
+   },
+   "expect": {
+    "total": 24,
+    "state": "scored"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "6×4=24",
+    "source": "Ranzani 2025 SOFA-2 table"
+   }
+  },
+  {
+   "name": "mixed",
+   "answers": {
+    "brain": "2",
+    "resp": "3",
+    "cv": "2",
+    "liver": "0",
+    "kidney": "1",
+    "haem": "1"
+   },
+   "expect": {
+    "total": 9,
+    "state": "scored"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "2+3+2+0+1+1=9",
+    "source": "Ranzani 2025 SOFA-2 table"
+   }
+  },
+  {
+   "name": "delirium treated, otherwise normal",
+   "answers": {
+    "brain": "1",
+    "resp": "0",
+    "cv": "0",
+    "liver": "0",
+    "kidney": "0",
+    "haem": "0"
+   },
+   "expect": {
+    "total": 1,
+    "state": "scored"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1",
+    "source": "Ranzani 2025 SOFA-2 table"
+   }
+  },
+  {
+   "name": "invalid band",
+   "answers": {
+    "brain": "5",
+    "resp": "0",
+    "cv": "0",
+    "liver": "0",
+    "kidney": "0",
+    "haem": "0"
+   },
+   "expect": {
+    "status": "invalid"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "0–4 only",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  },
+  {
+   "name": "missing organ",
+   "answers": {
+    "brain": "1",
+    "resp": "1",
+    "cv": "1",
+    "liver": "1",
+    "kidney": "1"
+   },
+   "expect": {
+    "status": "incomplete",
+    "missing": 1
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "haemostasis missing",
+    "source": "Manual calculation from the published scoring rules"
+   }
+  }
+ ]
+}

@@ -369,6 +369,12 @@
       "evans",
       "fohr"
      ]
+    },
+    {
+     "title": "Hydrocephalus",
+     "members": [
+      "etvss"
+     ]
     }
    ],
    "include": [
@@ -4132,6 +4138,75 @@
     "traumatic brain injury"
    ],
    "status": "implemented"
+  },
+  {
+   "id": "sofa2",
+   "abbreviation": "SOFA-2",
+   "name": "Sequential Organ Failure Assessment-2 (SOFA-2)",
+   "category": "neurocritical",
+   "aliases": [
+    "sofa2",
+    "sofa-2",
+    "sofa",
+    "organ failure",
+    "sepsis",
+    "organ dysfunction"
+   ],
+   "version": "SOFA-2 (Ranzani et al. 2025)",
+   "itemType": "score",
+   "summary": "Describes the degree of organ dysfunction in critically ill adults, using the 2025 update of SOFA.",
+   "specialties": [
+    "Critical Care",
+    "Neurocritical Care"
+   ],
+   "keywords": [
+    "critical care",
+    "icu",
+    "intensive care",
+    "neurocritical",
+    "neurocritical care",
+    "organ dysfunction",
+    "organ failure",
+    "score",
+    "sepsis"
+   ],
+   "status": "implemented"
+  },
+  {
+   "id": "etvss",
+   "abbreviation": "ETVSS",
+   "name": "ETV Success Score",
+   "category": "exam",
+   "summary": "Estimates the chance that an endoscopic third ventriculostomy will still be working 6 months after surgery in a child.",
+   "aliases": [
+    "etvss",
+    "etv",
+    "endoscopic third ventriculostomy",
+    "hydrocephalus",
+    "kulkarni"
+   ],
+   "version": "ETV Success Score (Kulkarni et al. 2009)",
+   "itemType": "score",
+   "specialties": [
+    "Neurosurgery",
+    "Paediatric Neurosurgery"
+   ],
+   "keywords": [
+    "etv",
+    "exam",
+    "examination",
+    "grade",
+    "grades",
+    "hydrocephalus",
+    "neurological examination",
+    "neurosurgery",
+    "neurosurgical",
+    "neurosurgical examination & grades",
+    "score",
+    "shunt",
+    "ventriculostomy"
+   ],
+   "status": "implemented"
   }
  ],
  "withheld": [
@@ -4190,14 +4265,6 @@
    "category": "spine",
    "withheldCategory": "Version",
    "withheldReason": "Five substantially different versions exist (1975 original, 1994 revised, 1991/1993/1999 modifications). The 1975 item wording (including the chopsticks item) was not available in a verifiable English source. mJOA (Benzel 1991) is implemented separately."
-  },
-  {
-   "id": "sofa2",
-   "abbreviation": "SOFA-2",
-   "name": "Sequential Organ Failure Assessment-2 (2025)",
-   "category": "neurocritical",
-   "withheldCategory": "Verification",
-   "withheldReason": "SOFA-2 (Ranzani et al., JAMA 2025) has detailed sub-rules (organ-support definitions, vasopressor dose categories, alternatives when no arterial blood gas). Only a simplified adaptation was available for verification; not implemented until the full published table is checked."
   },
   {
    "id": "dsgpa",

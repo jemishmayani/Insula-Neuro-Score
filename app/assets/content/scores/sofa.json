@@ -17,6 +17,10 @@
  ],
  "relatedScores": [
   {
+   "id": "sofa2",
+   "relation": "2025 version"
+  },
+  {
    "id": "gcs",
    "relation": "CNS component"
   }
@@ -32,7 +36,7 @@
  ],
  "version": {
   "label": "Original SOFA (Vincent et al. 1996), as tabulated in Sepsis-3 (Singer et al. 2016)",
-  "detail": "Six organ systems scored 0–4, total 0–24. SOFA-2 (JAMA 2025) is a different version with new variables and thresholds and is not combined here."
+  "detail": "Six organ systems scored 0–4, total 0–24. SOFA-2 (2025) is a different version with new thresholds. It has its own calculator in the app."
  },
  "purpose": "Describes the degree of organ dysfunction in critically ill adults, repeatedly over time.",
  "intendedPopulation": "Adults in intensive care.",

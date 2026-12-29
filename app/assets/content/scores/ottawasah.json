@@ -246,7 +246,7 @@
    "tone": "high",
    "label": "Criterion present",
    "summary": "At least one criterion is present: the rule's criteria for investigating SAH are met.",
-   "detail": "Arrange a CT. If it was done more than 6 hours after onset and is normal, follow it with a lumbar puncture or CT angiography."
+   "detail": "Arrange a CT. A clear CT done more than 6 hours after onset does not exclude bleeding, so a lumbar puncture or CT angiography follows it."
   },
   {
    "id": "neg",

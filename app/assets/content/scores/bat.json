@@ -135,7 +135,7 @@
    "label": "Higher expansion risk (≥3)",
    "summary": "BAT 3 or more: higher risk of haematoma expansion in the derivation and validation cohorts.",
    "range": "3–5",
-   "detail": "Control blood pressure, reverse any anticoagulant, and repeat the CT early."
+   "detail": "Check the blood pressure target, whether an anticoagulant needs reversing, and the time of the next CT."
   }
  ],
  "clinicalContext": [

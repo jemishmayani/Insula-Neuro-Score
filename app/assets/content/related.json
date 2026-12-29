@@ -186,6 +186,7 @@
    ],
    "members": [
     "sofa",
+    "sofa2",
     "gcs"
    ],
    "description": "Arousal, coma and organ-dysfunction measures used in the ICU."

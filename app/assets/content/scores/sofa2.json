@@ -1,0 +1,433 @@
+{
+ "contentVersion": "6.0.0",
+ "lastReviewed": "2026-12-30",
+ "reviewStatus": "Drafted from verified sources; pending independent clinician review before clinical release.",
+ "aliases": [
+  "sofa2",
+  "sofa-2",
+  "sofa",
+  "organ failure",
+  "sepsis",
+  "organ dysfunction"
+ ],
+ "scoringRules": [],
+ "consistencyRules": [],
+ "commonErrors": [
+  "Comparing a SOFA-2 total with an original SOFA total.",
+  "Scoring respiration 3 or 4 without advanced ventilatory support.",
+  "Leaving out the point for delirium when the GCS is 15 and the patient is on a drug for it."
+ ],
+ "relatedScores": [
+  {
+   "id": "sofa",
+   "relation": "Original 1996 version"
+  },
+  {
+   "id": "gcs",
+   "relation": "Brain component"
+  }
+ ],
+ "id": "sofa2",
+ "name": "Sequential Organ Failure Assessment-2 (SOFA-2)",
+ "abbreviation": "SOFA-2",
+ "category": "neurocritical",
+ "subcategory": "Organ dysfunction",
+ "specialties": [
+  "Critical Care",
+  "Neurocritical Care"
+ ],
+ "version": {
+  "label": "SOFA-2 (Ranzani et al. 2025)",
+  "detail": "Six organ systems scored 0 to 4, total 0 to 24. Brain, respiratory, cardiovascular and kidney rows differ from the original SOFA (1996), so totals from the two versions cannot be compared."
+ },
+ "purpose": "Describes the degree of organ dysfunction in critically ill adults, using the 2025 update of SOFA.",
+ "intendedPopulation": "Adults in intensive care.",
+ "resultPresentation": {
+  "type": "severity",
+  "typeLabel": "Organ dysfunction",
+  "meter": false
+ },
+ "calculatorNotice": {
+  "tone": "info",
+  "title": "SOFA-2, not the original SOFA",
+  "message": "Use the worst value in each 24 hours. Vasopressor doses are in µg/kg/min, given for at least 1 hour, with noradrenaline as the base."
+ },
+ "inputDefinitions": [
+  {
+   "id": "brain",
+   "type": "single",
+   "label": "Brain: Glasgow Coma Scale",
+   "short": "Brain",
+   "options": [
+    {
+     "value": "0",
+     "label": "15",
+     "points": 0,
+     "code": "0"
+    },
+    {
+     "value": "1",
+     "label": "13–14, or any drug given for delirium",
+     "points": 1,
+     "code": "1"
+    },
+    {
+     "value": "2",
+     "label": "9–12",
+     "points": 2,
+     "code": "2"
+    },
+    {
+     "value": "3",
+     "label": "6–8",
+     "points": 3,
+     "code": "3"
+    },
+    {
+     "value": "4",
+     "label": "3–5",
+     "points": 4,
+     "code": "4"
+    }
+   ],
+   "help": "In a sedated patient use the last GCS before sedation. If it is not known, score 0. If only the motor response can be tested: obeys 0, localises 1, withdraws 2, abnormal flexion 3, extension, no response or generalised myoclonus 4."
+  },
+  {
+   "id": "resp",
+   "type": "single",
+   "label": "Respiratory: PaO₂/FiO₂, mmHg (kPa)",
+   "short": "Respiratory",
+   "options": [
+    {
+     "value": "0",
+     "label": "Above 300 (40)",
+     "points": 0,
+     "code": "0"
+    },
+    {
+     "value": "1",
+     "label": "300 or less (40)",
+     "points": 1,
+     "code": "1"
+    },
+    {
+     "value": "2",
+     "label": "225 or less (30)",
+     "points": 2,
+     "code": "2"
+    },
+    {
+     "value": "3",
+     "label": "150 or less (20) with advanced ventilatory support",
+     "points": 3,
+     "code": "3"
+    },
+    {
+     "value": "4",
+     "label": "75 or less (10) with advanced ventilatory support, or ECMO for respiratory failure",
+     "points": 4,
+     "code": "4"
+    }
+   ],
+   "help": "Advanced support means high-flow nasal oxygen, CPAP, non-invasive or invasive ventilation. Without an arterial gas, and only when SpO₂ is below 98%, use SpO₂/FiO₂: 1 at 300 or less, 2 at 250 or less, 3 at 200 or less and 4 at 120 or less, with support needed for 3 and 4."
+  },
+  {
+   "id": "cv",
+   "type": "single",
+   "label": "Cardiovascular",
+   "short": "Cardiovascular",
+   "options": [
+    {
+     "value": "0",
+     "label": "MAP 70 mmHg or above, no vasopressor or inotrope",
+     "points": 0,
+     "code": "0"
+    },
+    {
+     "value": "1",
+     "label": "MAP below 70 mmHg, no vasopressor or inotrope",
+     "points": 1,
+     "code": "1"
+    },
+    {
+     "value": "2",
+     "label": "Noradrenaline plus adrenaline up to 0.2, or any dose of another vasopressor or inotrope",
+     "points": 2,
+     "code": "2"
+    },
+    {
+     "value": "3",
+     "label": "Noradrenaline plus adrenaline above 0.2 and up to 0.4, or up to 0.2 with another agent",
+     "points": 3,
+     "code": "3"
+    },
+    {
+     "value": "4",
+     "label": "Noradrenaline plus adrenaline above 0.4, or above 0.2 with another agent, or mechanical support",
+     "points": 4,
+     "code": "4"
+    }
+   ],
+   "help": "Add the noradrenaline and adrenaline doses. Dopamine as the only drug scores 2 up to 20, 3 up to 40 and 4 above 40. If vasopressors are not available or not to be given, use MAP alone: 1 at 60 to 69, 2 at 50 to 59, 3 at 40 to 49 and 4 below 40."
+  },
+  {
+   "id": "liver",
+   "type": "single",
+   "label": "Liver: total bilirubin, mg/dL (µmol/L)",
+   "short": "Liver",
+   "options": [
+    {
+     "value": "0",
+     "label": "1.2 or less (20.6)",
+     "points": 0,
+     "code": "0"
+    },
+    {
+     "value": "1",
+     "label": "3.0 or less (51.3)",
+     "points": 1,
+     "code": "1"
+    },
+    {
+     "value": "2",
+     "label": "6.0 or less (102.6)",
+     "points": 2,
+     "code": "2"
+    },
+    {
+     "value": "3",
+     "label": "12.0 or less (205)",
+     "points": 3,
+     "code": "3"
+    },
+    {
+     "value": "4",
+     "label": "Above 12.0 (205)",
+     "points": 4,
+     "code": "4"
+    }
+   ]
+  },
+  {
+   "id": "kidney",
+   "type": "single",
+   "label": "Kidney: creatinine, mg/dL (µmol/L), or urine output",
+   "short": "Kidney",
+   "options": [
+    {
+     "value": "0",
+     "label": "1.2 or less (110)",
+     "points": 0,
+     "code": "0"
+    },
+    {
+     "value": "1",
+     "label": "2.0 or less (170), or urine below 0.5 mL/kg/h for 6 to 12 h",
+     "points": 1,
+     "code": "1"
+    },
+    {
+     "value": "2",
+     "label": "3.5 or less (300), or urine below 0.5 mL/kg/h for 12 h or more",
+     "points": 2,
+     "code": "2"
+    },
+    {
+     "value": "3",
+     "label": "Above 3.5 (300), or urine below 0.3 mL/kg/h for 24 h or more, or no urine for 12 h",
+     "points": 3,
+     "code": "3"
+    },
+    {
+     "value": "4",
+     "label": "On kidney replacement therapy, or meets the criteria for it",
+     "points": 4,
+     "code": "4"
+    }
+   ],
+   "help": "Criteria for replacement therapy: creatinine above 1.2 mg/dL or urine below 0.3 mL/kg/h for over 6 hours, together with potassium 6.0 mmol/L or more, or pH 7.20 or less with bicarbonate 12 mmol/L or less. Dialysis given only to clear a poison does not count."
+  },
+  {
+   "id": "haem",
+   "type": "single",
+   "label": "Haemostasis: platelets, ×10³/µL",
+   "short": "Haemostasis",
+   "options": [
+    {
+     "value": "0",
+     "label": "Above 150",
+     "points": 0,
+     "code": "0"
+    },
+    {
+     "value": "1",
+     "label": "150 or less",
+     "points": 1,
+     "code": "1"
+    },
+    {
+     "value": "2",
+     "label": "100 or less",
+     "points": 2,
+     "code": "2"
+    },
+    {
+     "value": "3",
+     "label": "80 or less",
+     "points": 3,
+     "code": "3"
+    },
+    {
+     "value": "4",
+     "label": "50 or less",
+     "points": 4,
+     "code": "4"
+    }
+   ]
+  }
+ ],
+ "calculationMethod": {
+  "type": "sum",
+  "range": {
+   "min": 0,
+   "max": 24
+  },
+  "display": "{total}",
+  "share": "SOFA-2 {total} (B{brain} R{resp} CV{cv} L{liver} K{kidney} H{haem})"
+ },
+ "interpretationRules": [
+  {
+   "when": "total == 0",
+   "state": "zero"
+  },
+  {
+   "state": "scored"
+  }
+ ],
+ "resultStates": [
+  {
+   "id": "zero",
+   "tone": "favorable",
+   "label": "No organ dysfunction measured",
+   "summary": "No organ dysfunction measured by SOFA-2 at this assessment.",
+   "range": "0",
+   "detail": "SOFA-2 covers six organ systems only. The gut and the immune system are not scored."
+  },
+  {
+   "id": "scored",
+   "tone": "informational",
+   "label": "SOFA-2 {total}",
+   "summary": "A higher total means more organ dysfunction. In the 2025 study the odds of death in intensive care rose by about 38% for each extra point.",
+   "range": "1–24",
+   "detail": "Look at which organ carries the points and at the change from yesterday, more than at the total."
+  }
+ ],
+ "clinicalContext": [
+  {
+   "text": "SOFA-2 was developed and validated in about 3.3 million adult ICU admissions in nine countries.",
+   "importance": "major"
+  },
+  {
+   "text": "The current sepsis definition (Sepsis-3, 2016) was written for the original SOFA. State which version you used."
+  }
+ ],
+ "clinicalInsights": [
+  {
+   "when": "brain >= 1",
+   "importance": "major",
+   "text": "In a neurosurgical patient the brain points may come from the primary disease and not from sepsis or multi-organ failure. Record the baseline."
+  },
+  {
+   "when": "haem >= 3",
+   "text": "Platelets of 80 or less matter before surgery. Most neurosurgical units want at least 100 for a craniotomy."
+  }
+ ],
+ "limitations": [
+  {
+   "text": "It describes organ dysfunction in a group and is not meant to decide treatment limits for one patient.",
+   "importance": "major"
+  },
+  "Missing values are counted as normal on the first day, which lowers the score.",
+  "Different vasopressors in different units change the cardiovascular points."
+ ],
+ "confounders": [
+  {
+   "factor": "Sedation",
+   "effect": "Use the GCS from before sedation."
+  },
+  {
+   "factor": "Chronic organ disease",
+   "effect": "Raises the baseline score, including in a patient on long-term dialysis."
+  },
+  {
+   "factor": "Transfusion",
+   "effect": "Changes the platelet count."
+  }
+ ],
+ "whatItDoesNotTellYou": [
+  "The cause of the organ dysfunction.",
+  "Whether infection is present.",
+  "One patient's prognosis."
+ ],
+ "guideSections": {
+  "what": "The 2025 update of SOFA: dysfunction in six organ systems, each scored 0 to 4.",
+  "whenToUse": "On admission to intensive care and then daily.",
+  "howToPerform": "For each organ choose the row that matches the worst value in the last 24 hours. The total is the sum of the six.",
+  "clinicalContext": "It follows today's practice better than the original: high-flow oxygen counts as support, vasopressor doses are higher and delirium scores a point."
+ },
+ "sources": [
+  {
+   "citation": "Ranzani OT, Singer M, Salluh JIF, et al. Development and validation of the Sequential Organ Failure Assessment (SOFA)-2 score. JAMA. 2025;334(23):2090-2103.",
+   "doi": "10.1001/jama.2025.20516"
+  }
+ ],
+ "licensing": {
+  "status": "Published score, original wording",
+  "note": "No reproduction restrictions identified for a paraphrased calculator."
+ },
+ "components": [
+  {
+   "id": "c_brain",
+   "label": "Brain: Glasgow Coma Scale",
+   "inputs": [
+    "brain"
+   ]
+  },
+  {
+   "id": "c_resp",
+   "label": "Respiratory: PaO₂/FiO₂, mmHg (kPa)",
+   "inputs": [
+    "resp"
+   ]
+  },
+  {
+   "id": "c_cv",
+   "label": "Cardiovascular",
+   "inputs": [
+    "cv"
+   ]
+  },
+  {
+   "id": "c_liver",
+   "label": "Liver: total bilirubin, mg/dL (µmol/L)",
+   "inputs": [
+    "liver"
+   ]
+  },
+  {
+   "id": "c_kidney",
+   "label": "Kidney: creatinine, mg/dL (µmol/L), or urine output",
+   "inputs": [
+    "kidney"
+   ]
+  },
+  {
+   "id": "c_haem",
+   "label": "Haemostasis: platelets, ×10³/µL",
+   "inputs": [
+    "haem"
+   ]
+  }
+ ],
+ "itemType": "score"
+}

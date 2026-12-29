@@ -138,6 +138,10 @@ EVIDENCE = {
                 flags=["Attribution of types to Chiari's 1891 vs 1896 papers was not confirmed; the ≥5 mm threshold is a later radiological convention."]),
  "seddon": dict(calc=V, interp=V, pop=V, lim=ED, src=VS, basis="Seddon 1943 three classes (Wikipedia nerve injury classification with references)."),
  "sunderland": dict(calc=V, interp=V, pop=V, lim=ED, src=VS, basis="Sunderland 1951 five degrees (Wikipedia nerve injury classification with references); Mackinnon sixth degree not included."),
+ # ---- v0.42 additions (verified 2026-12-30)
+ "etvss": dict(calc=V, interp=V, pop=V, lim=ED, src=VS, basis="Kulkarni 2009 points for age, cause and previous shunt, as tabulated in the app's hydrocephalus exam note; low (40 or less), moderate (50 to 70) and high (80 or more) groups per Kulkarni 2010.",
+               flags=["The 2009 and 2010 papers were read as abstracts and reproductions, not in full."]),
+ "sofa2": dict(calc=V, interp=V, pop=V, lim=ED, src=V, basis="Ranzani 2025 JAMA (PMC12573119): SOFA-2 table and its footnotes on delirium drugs, SpO2/FiO2, advanced support, ECMO, dopamine, MAP without vasopressors and replacement therapy criteria; thresholds cross-checked with the MSD Manual table."),
  # ---- v0.29 additions (verified 2026-12-18)
  "sedan": dict(calc=V, interp=V, pop=V, lim=ED, src=V, basis="Strbian 2012 abstract (QxMD/PubMed record 22522478): items and points (glucose 8.1–12.0 = 1, >12.0 mmol/L = 2; early infarct signs, hyperdense artery, age >75, NIHSS ≥10 = 1 each), cohorts 974/828, sICH by score 0–5 in derivation and validation; no rate for 6. Glucose points corroborated by MDCalc.",
                flags=["The abstract reports no rate for a score of 6; the app states this. The sICH definition used by the paper is not restated in the app."]),

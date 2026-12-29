@@ -419,6 +419,8 @@ if __name__ == "__main__":
     scores += library7.build()
     import library8   # v0.29: neuro anaesthesia and perioperative, thrombolysis, SAH/aneurysm, CAA, EGRIS, PECARN
     scores += library8.build()
+    import library9   # v0.42: ETV Success Score, SOFA-2
+    scores += library9.build()
     library.UNDER_REVIEW.update(library2.UNDER_REVIEW_NEW)
     scores = [x for x in scores if x["id"] not in library.UNDER_REVIEW]   # verified but held back (e.g. licensing review)
     impl = {s["id"]: s for s in scores}
@@ -464,8 +466,7 @@ if __name__ == "__main__":
     cat["itemTypes"] = [{"id": k, "label": v} for k, v in itemtypes.TYPE_LABEL.items()]
     entries = cat["scores"] + cat.get("withheld", [])
     by_id = {c["id"]: c for c in entries}
-    for k, (ab, nm, ct) in {"sofa2": ("SOFA-2", "Sequential Organ Failure Assessment-2 (2025)", "neurocritical"),
-                            "dsgpa": ("DS-GPA", "Disease-specific Graded Prognostic Assessments", "oncology")}.items():
+    for k, (ab, nm, ct) in {"dsgpa": ("DS-GPA", "Disease-specific Graded Prognostic Assessments", "oncology")}.items():
         if k not in by_id: e = {"id": k, "abbreviation": ab, "name": nm, "category": ct}; entries.append(e); by_id[k] = e
     for k, (nm, ab, ct, rc, rr) in list(library3.WITHHELD_NEW.items()) + list(library6.WITHHELD_V12.items()) + list(library8.WITHHELD_V29.items()):
         if k not in by_id: e = {"id": k, "abbreviation": ab, "name": nm, "category": ct}; entries.append(e); by_id[k] = e
