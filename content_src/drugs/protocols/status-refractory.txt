@@ -1,0 +1,28 @@
+title: Refractory and super-refractory status epilepticus
+group: Neurocritical care
+summary: Anaesthetic infusions titrated on EEG, and the options when seizures persist or return after 24 hours of anaesthesia.
+keywords: refractory status epilepticus, rse, super refractory, srse, norse, fires, ketamine, burst suppression, ketogenic diet, anakinra, tocilizumab, midazolam infusion, propofol, pentobarbital
+drugs: midazolam, propofol, pentobarbital, ketamine, lacosamide, topiramate, perampanel, brivaracetam, methylprednisolone, ivig, pyridoxine, tocilizumab
+---
+Status is refractory when seizures continue after a benzodiazepine and an adequate dose of a second drug. The patient is intubated, continuous EEG is started, and an infusion of midazolam, propofol, thiopental or pentobarbital is given. [ncs_se] The infusion doses are on the status epilepticus page.
+
+# Anaesthesia and weaning
+Titrate the infusion to stop electrographic seizures or to burst suppression, hold it for 24 to 48 hours, and then wean slowly under EEG. Meanwhile, bring two or more maintenance antiseizure drugs to therapeutic levels, because weaning over inadequate background treatment is the usual reason for relapse. [ncs_se] Blood pressure usually needs vasopressor support. Record the EEG target for each day, and check triglycerides, creatine kinase, lactate and pH regularly in a patient on propofol.
+
+# Super-refractory status
+Status that continues for 24 hours or more after anaesthesia begins, or that returns on weaning, is super-refractory. No controlled trial guides treatment. Options reported in case series include ketamine, further antiseizure drugs, magnesium, the ketogenic diet, hypothermia and, in selected patients, resective surgery. A trial of pyridoxine is given to young children. [p4_shorvon2011] Ketamine is a logical early choice, because it blocks NMDA receptors, which increase in number as status continues, while GABA receptors decrease.
+
+Table: Options beyond first anaesthetic infusion [p4_shorvon2011,p4_norse2022]
+| Option | Notes |
+| Ketamine infusion | NMDA antagonist; useful when GABA drugs fail; often 1–5 mg/kg/h in case series |
+| Further antiseizure drugs | Lacosamide, topiramate, perampanel, brivaracetam by NG or IV |
+| Ketogenic diet | Enteral formula; check ketones; avoid glucose-containing infusions |
+| Immunotherapy | Steroids, IVIg, plasma exchange; then anakinra, tocilizumab or rituximab |
+| Hypothermia | 32–35 °C for 24–48 h in case series; risks outweigh proven benefit |
+
+# Search for the cause
+In a previously well patient with no obvious cause (new-onset refractory status, or FIRES when it follows a fever), infection and autoimmune encephalitis are the main concerns. Send CSF for culture and viral PCR and send CSF and serum for neuronal antibodies, and look for a tumour. Aciclovir and antibacterial treatment continue until infection is excluded. First-line immunotherapy with corticosteroids, immunoglobulin or plasma exchange starts within 72 hours. The ketogenic diet is considered within the first week, and anakinra or tocilizumab if there is no response. [p4_norse2022]
+
+# Prognosis
+The STESS score estimates severity at presentation. A long course does not by itself mean a poor outcome. The cause, age and structural damage on MRI matter more, and patients with a treatable cause have recovered after weeks of anaesthesia.
+verify: The ketamine dose and the details of hypothermia come from reviewed case series. No trial has set a dose.

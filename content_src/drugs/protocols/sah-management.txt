@@ -1,0 +1,31 @@
+title: Aneurysmal subarachnoid haemorrhage: the first two weeks
+group: Neurocritical care
+summary: Securing the aneurysm, preventing rebleeding, treating hydrocephalus, and recognising delayed cerebral ischaemia.
+keywords: sah, subarachnoid haemorrhage, subarachnoid hemorrhage, asah, aneurysm, rebleeding, vasospasm, dci, delayed cerebral ischaemia, nimodipine, triple h, induced hypertension, isat, clipping, coiling, evd, hydrocephalus, earlydrain, wfns, hunt and hess, fisher
+drugs: nimodipine, labetalol, nicardipine, fludrocortisone, hypertonic-saline, milrinone, verapamil, papaverine, noradrenaline, heparin
+---
+Outcome after aneurysmal rupture depends on the first haemorrhage, on rebleeding, which is most likely in the first hours, and on delayed cerebral ischaemia in the second week. On admission, grade the patient with the WFNS and Hunt and Hess scales and the blood on CT with the modified Fisher scale, which together predict outcome and vasospasm. [aha_sah,ns_mfisher] CT within 6 hours of the onset of headache is close to 100% sensitive when an experienced radiologist reads it. Later, a normal CT is followed by a lumbar puncture at least 12 hours after onset to look for xanthochromia. [ns_perry_ct6h,v_greenberg11]
+
+# Before the aneurysm is secured
+The aneurysm is secured as early as feasible, preferably within 24 hours of the bleed. When both treatments are possible, coiling gave better one-year outcomes than clipping in ISAT, and a multidisciplinary team makes the choice. [aha_sah,p4_isat]
+
+Until then, blood pressure is monitored often and treated with short-acting drugs, avoiding hypotension, severe hypertension and swings. AHA 2023 sets no fixed target. It suggests a gradual reduction when systolic pressure is above 180 to 200 mmHg, with a mean pressure of at least 65 mmHg. Many units keep systolic pressure below 160 mmHg by custom. [aha_sah,v_greenberg11] Tranexamic acid did not improve outcome in ULTRA and is not recommended for that purpose. [aha_sah,ultra]
+
+Acute symptomatic hydrocephalus is treated by CSF diversion through an external ventricular drain, or a lumbar drain once the aneurysm is secured. In EARLYDRAIN, a lumbar drain after securing reduced secondary infarction and improved outcome at 6 months. [aha_sah,p4_earlydrain] A drain placed before the aneurysm is secured is set to avoid rapid drainage, because a sudden fall in intracranial pressure raises the transmural pressure across the aneurysm wall. [nc_oxford]
+
+# Preventing and treating delayed cerebral ischaemia
+Enteral nimodipine 60 mg every 4 hours for 21 days is given to every patient. It improves outcome without clearly reducing angiographic vasospasm, which suggests an effect on the microcirculation or on neurones. [aha_sah,nc_oxford] If it causes hypotension, the dose can be divided into 30 mg every 2 hours. [aha_sah]
+
+Vasospasm rarely starts before day 3. The risk period is days 3 to 14, and onset is commonest around days 6 to 10. [nc_oxford,v_greenberg11] Delayed cerebral ischaemia is defined as a new focal deficit, or a fall of at least 2 points on the GCS lasting at least an hour, that has no other explanation. [nc_vergouwen] Hydrocephalus, seizures, rebleeding and hyponatraemia are excluded before it is diagnosed. Frequent neurological examination detects it in awake patients. In poor-grade patients who cannot be examined, transcranial Doppler, CT perfusion and continuous EEG help. [aha_sah]
+
+The patient is kept euvolaemic. Prophylactic hypervolaemia and prophylactic induced hypertension are not recommended. Once ischaemia develops, raising the blood pressure can help, and intra-arterial vasodilators or balloon angioplasty are options for severe vasospasm. Statins and intravenous magnesium do not prevent it. [aha_sah]
+
+Table: Timeline [aha_sah]
+| Phase | Main concern | Action |
+| Day 0–1 | Rebleeding, hydrocephalus | Secure aneurysm; EVD if needed; BP control; nimodipine |
+| Day 3–14 | Vasospasm and delayed cerebral ischaemia | Euvolaemia; monitor; induced hypertension or endovascular rescue |
+| Throughout | Hyponatraemia, fever, glucose, VTE | Treat salt wasting with saline and fludrocortisone, not fluid restriction; heparin 24 h after securing |
+
+# Systemic complications
+Hyponatraemia is common and is treated with saline and fludrocortisone. Fluid restriction is avoided, because hypovolaemia raises the risk of ischaemia. A large bleed can also cause neurogenic stunned myocardium and neurogenic pulmonary oedema. Shock, a raised troponin or new ECG changes call for echocardiography. The wall motion abnormality often recovers within days to weeks. [aha_sah,nc_oxford]
+verify: Some textbooks, including Greenberg's 11th edition, still allow tranexamic acid for up to 72 hours before a delayed repair. The 2023 American Heart Association guideline found no benefit from routine use.

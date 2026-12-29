@@ -1,0 +1,21 @@
+title: Cerebrovascular drugs: nimodipine and thrombolysis
+group: Neurology & stroke
+summary: Doses of nimodipine in subarachnoid haemorrhage and of alteplase and tenecteplase in ischaemic stroke, including the Indian tenecteplase dose.
+keywords: nimodipine, vasospasm, sah, ich, blood pressure, alteplase, tenecteplase, thrombolysis, tpa, tnk, stroke
+drugs: alteplase, aspirin, atorvastatin, clopidogrel, esmolol, hydralazine, labetalol, nicardipine, nimodipine, tenecteplase
+---
+Nimodipine is a dihydropyridine calcium channel blocker given enterally to every patient with aneurysmal subarachnoid haemorrhage. It improves neurological outcome and is started early, at 60 mg every 4 hours for 21 days. [aha_sah] It lowers blood pressure in some patients, and smaller doses given more often, such as 30 mg every 2 hours, are then used so that treatment is not interrupted. [aha_sah]
+
+For ischaemic stroke within 4.5 hours, tenecteplase or alteplase can be used. Tenecteplase is a modified form of alteplase with a longer half-life, so it is given as one bolus and needs no infusion pump, which simplifies transfer for thrombectomy. [aha_ais]
+
+Table: Doses [aha_sah,aha_ais]
+| Drug | Dose | Context |
+| Nimodipine (enteral) | 60 mg every 4 h for 21 days | Aneurysmal subarachnoid haemorrhage |
+| Tenecteplase IV | 0.25 mg/kg, maximum 25 mg, single bolus | Ischaemic stroke within 4.5 h (AHA 2026) |
+| Alteplase IV | 0.9 mg/kg, maximum 90 mg: 10% as a bolus, 90% over 60 min | Ischaemic stroke within 4.5 h |
+
+# Tenecteplase in India
+The dose printed on an Indian vial may differ from the international one. A 2022 review by Indian neurologists reports that the Indian regulator approved 0.2 mg/kg, to a maximum of 20 mg, within 3 hours of onset. International trials and AHA 2026 use 0.25 mg/kg, to a maximum of 25 mg, within 4.5 hours. [v42_tnk_india,aha_ais] The approval may have changed since 2022, so read the current leaflet of the brand your hospital stocks and agree one dose for the unit.
+
+! Nimodipine is given only by mouth or nasogastric tube. Injecting the contents of a capsule has caused cardiovascular collapse and death.
+! Blood pressure limits and the exclusions for thrombolysis are on the acute ischaemic stroke page.

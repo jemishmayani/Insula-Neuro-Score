@@ -1,0 +1,30 @@
+title: Neurocysticercosis
+group: Neurology & stroke
+summary: Treatment by the number, stage and site of the cysts, with raised pressure controlled first and corticosteroids started before antiparasitic drugs.
+keywords: ncc, neurocysticercosis, cysticercosis, taenia solium, albendazole, praziquantel, single enhancing lesion, sel, ring enhancing lesion, calcified granuloma, seizure
+drugs: albendazole, praziquantel, dexamethasone, prednisolone
+---
+Infection of the brain by the larvae of Taenia solium is a leading cause of acquired epilepsy in India, and a single small enhancing lesion is the form seen most often. [r3n_idsa_ncc,nl_bradley] A cyst passes from the vesicular stage, in which the scolex may be visible, through the colloidal and granular nodular stages to calcification. The inflammation around a degenerating cyst, more than the living parasite, causes seizures and oedema.
+
+# Before antiparasitic treatment
+Examine the fundi to exclude cysts in the eye, because inflammation around a dying ocular cyst can destroy vision. Control raised intracranial pressure from hydrocephalus or diffuse oedema first. Antiparasitic drugs are withheld until that is done, because they can worsen the oedema. Start corticosteroids before the first dose. Screen for latent tuberculosis and Strongyloides when a long course of steroids is likely. [r3n_idsa_ncc]
+
+# Treatment by type
+For one or two viable parenchymal cysts, give albendazole 15 mg/kg/day in two doses with food, to a maximum of 1,200 mg a day, for 10 to 14 days. For more than two, add praziquantel 50 mg/kg/day for the same period. [r3n_idsa_ncc,v_garcia2014] For a single enhancing lesion the maximum dose of albendazole is lower, 800 mg a day, for 7 to 14 days. [r3n_idsa_ncc]
+
+Table: Treatment by type (IDSA/ASTMH 2017) [r3n_idsa_ncc]
+| Type | Treatment |
+| 1–2 viable parenchymal cysts | Albendazole 10–14 days + steroids |
+| More than 2 viable cysts | Albendazole + praziquantel 10–14 days + steroids |
+| Single enhancing lesion | Albendazole 7–14 days (maximum 800 mg/day) + steroids; antiseizure medication |
+| Calcified lesions | Antiseizure medication only |
+| Hydrocephalus or cysticercal encephalitis | Treat pressure first (shunt or steroids); no antiparasitic yet |
+| Intraventricular | Endoscopic removal; shunt if adherent |
+
+Remove cysts in the lateral and third ventricles endoscopically where possible, without antiparasitic drugs beforehand, since a dying cyst can become adherent. Subarachnoid disease needs prolonged antiparasitic treatment with high-dose corticosteroids. [r3n_idsa_ncc]
+
+# Seizures and follow-up
+Seizures are treated with a single antiseizure drug. Calcified lesions need nothing else. A solitary enhancing lesion is followed with MRI about every 6 months until it resolves. The antiseizure drug can be tapered in selected patients whose lesion has resolved and who have been free of seizures for about 2 years. [r3n_idsa_ncc]
+
+! Phenytoin and carbamazepine lower albendazole and praziquantel levels. Dexamethasone raises albendazole levels.
+verify: One table in the 2018 guideline of the Infectious Diseases Society of America, and Greenberg's 11th edition, print praziquantel 15 mg/kg/day. The text of the guideline and the original trial used 50 mg/kg/day.

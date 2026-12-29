@@ -1,0 +1,46 @@
+title: Spinal infection: discitis, epidural abscess and tuberculosis
+group: Neurosurgery
+summary: Whole-spine MRI, a biopsy before antibiotics in a stable patient, 6 weeks of treatment for bacterial infection and 12 months for tuberculosis, and when to operate.
+keywords: discitis, spondylodiscitis, vertebral osteomyelitis, epidural abscess, potts spine, pott, spinal tuberculosis, brucella, back pain fever, kyphosis
+drugs: vancomycin, cefepime, ceftriaxone, meropenem, cefazolin, flucloxacillin, rifampicin, isoniazid, pyrazinamide, ethambutol
+---
+Consider spinal infection in anyone with new or worsening back or neck pain and fever, a raised ESR or CRP, bacteraemia or endocarditis. Pain at night and at rest, diabetes, dialysis, intravenous drug use and recent spinal procedures raise the suspicion. Fever is often absent. Spinal cord or cauda equina function can be lost within hours, so examine power, sensation, reflexes and the sphincters on every visit. [ns_idsa_vo]
+
+# Investigation
+MRI of the spine with contrast is the best test. Image the whole spine when an epidural abscess is possible, because skip lesions are common. Take two sets of blood cultures and an ESR and CRP. Add Brucella serology where the disease is endemic, and tests for tuberculosis when the course is subacute. [ns_idsa_vo]
+
+If the blood cultures do not give the organism, obtain a CT-guided or open biopsy for histology, bacterial and fungal culture and a rapid molecular test for tuberculosis. Blood cultures that grow Staphylococcus aureus with a typical MRI make a biopsy unnecessary. [ns_idsa_vo,ns_jain2010]
+
+# When to start antibiotics
+In a patient with normal, stable neurology and stable haemodynamics, withhold antibiotics until the organism is identified, because one dose can make the cultures negative. Start at once, together with a surgical plan, when there is sepsis, haemodynamic instability or severe or progressive neurological deficit. [ns_idsa_vo]
+
+Empirical cover is vancomycin with a cephalosporin active against Gram-negative bacteria, such as ceftriaxone or cefepime, or meropenem where resistance is common. It is narrowed as soon as sensitivities are known. [ns_idsa_vo]
+
+Table: Length of treatment [ns_idsa_vo,ns_bernard2015,v42_icmr_eptb]
+| Infection | Usual course |
+| Bacterial vertebral osteomyelitis or discitis | 6 weeks |
+| Brucella | 3 months |
+| Tuberculosis | 12 months, extended when needed after review with contrast MRI |
+
+Six weeks of antibiotics was as effective as 12 weeks for pyogenic vertebral osteomyelitis. [ns_bernard2015] Follow the pain, the CRP and the ESR. Repeat MRI is not needed in a patient who is improving, because the appearance of the bone lags behind recovery. [ns_idsa_vo]
+
+# Epidural abscess
+Pus in the epidural space damages the cord by compression and by thrombosis of its vessels. Progression runs from back pain to root pain, then weakness and sphincter disturbance, then paralysis. Any neurological deficit calls for emergency decompression and drainage together with intravenous antibiotics. Recovery is unlikely once complete paralysis has lasted more than a day or two. [v_greenberg11]
+
+# Tuberculosis
+Tuberculosis usually affects the thoracolumbar spine beside the disc, destroys adjacent endplates and forms large, thin-walled abscesses that spread under the ligaments. [ns_jain2010] Treatment is medical in most patients. Four drugs are given for 2 months, then continuation treatment to a total of 12 months. The ICMR workflow advises a contrast MRI towards the end to decide whether to stop. [v42_icmr_eptb] Children can develop increasing kyphosis even after cure and are followed until growth ends. [ns_rajasekaran2001]
+
+# When to operate
+In bacterial infection, the indications are: [ns_idsa_vo]
+- Progressive neurological deficit.
+- Progressive deformity.
+- Spinal instability, with or without pain, despite adequate antibiotics.
+- Persistent or recurrent bacteraemia, or worsening pain, without another source.
+
+In tuberculosis, the indications are: [ns_jain2010]
+- Neurological deficit that worsens, or does not improve after a few weeks of treatment.
+- Spinal instability.
+- Severe or progressive kyphosis.
+- A large abscess that causes symptoms.
+- Failure of medical treatment, or doubt about the diagnosis.
+verify: The choice of empirical antibiotics follows the 2015 IDSA guideline. Check local resistance before using ceftriaxone alone for Gram-negative cover.

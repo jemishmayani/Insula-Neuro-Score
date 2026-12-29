@@ -1,0 +1,51 @@
+title: Traumatic brain injury: the first hour and who needs surgery
+group: Neurocritical care
+summary: Preventing hypoxia and hypotension, early CT, the surgical thresholds for each type of haematoma, and when to monitor intracranial pressure.
+keywords: tbi, traumatic brain injury, head injury, edh, extradural, epidural haematoma, asdh, acute subdural, contusion, surgical indications, icp monitoring, decompressive craniectomy, rescueicp, decra, btf, crash-3
+drugs: tranexamic-acid, mannitol, hypertonic-saline, levetiracetam, phenytoin
+---
+The primary injury is complete at impact. What can still be changed is the secondary injury caused by hypotension, hypoxia, raised intracranial pressure and seizures. In the Traumatic Coma Data Bank, a single systolic reading below 90 mmHg was associated with a marked rise in mortality. [nc_chesnut93] The fourth edition of the Brain Trauma Foundation guideline (2016) therefore sets a higher floor: systolic pressure of at least 100 mmHg at age 50 to 69, and at least 110 mmHg at age 15 to 49 or over 70, with hypoxia avoided throughout. [btf4]
+
+Assess the airway, breathing and circulation first, protect the cervical spine and look for other injuries. Record the GCS after resuscitation and before sedation, component by component, together with the pupils. The motor score carries most of the prognostic weight. The Marshall or Rotterdam CT score and the GCS-Pupils score help to describe severity to the team and the family.
+
+# Surgical lesions
+The 2006 surgical guidelines of the Brain Trauma Foundation and Congress of Neurological Surgeons give the thresholds that are still used. They rest on low-level evidence, so the clinical trajectory matters as much as the volume. [p4_bullock2006]
+
+Table: Classic surgical thresholds (2006 guidelines) [p4_bullock2006]
+| Lesion | Operate if |
+| Extradural | Over 30 mL, any GCS |
+| Acute subdural | Over 10 mm thick or shift over 5 mm, any GCS |
+| Contusion or ICH | Over 50 mL; or GCS 6–8 with frontal or temporal lesion over 20 mL and shift 5 mm or more |
+| Posterior fossa | Mass effect or hydrocephalus |
+| Depressed fracture | Open and depressed more than skull thickness |
+Note: Thresholds are based on low-level evidence; clinical judgement and trajectory matter.
+
+An extradural haematoma can be watched with serial CT in a neurosurgical centre only when all of these are present: [p4_bullock2006]
+- The volume is under 30 mL.
+- The thickness is under 15 mm.
+- The midline shift is under 5 mm.
+- The GCS is above 8, with no focal deficit.
+
+A comatose patient with an extradural haematoma and unequal pupils needs evacuation as soon as possible. [p4_bullock2006]
+
+An acute subdural haematoma below the thresholds in the table is still evacuated in a comatose patient (GCS under 9) if any of these is present: [p4_bullock2006]
+- The GCS has fallen by 2 or more points between injury and admission.
+- The pupils are asymmetric, or fixed and dilated.
+- Intracranial pressure is above 20 mmHg.
+
+Contusions and intracerebral haematomas are also operated on when the patient deteriorates progressively from the lesion, when intracranial hypertension does not respond to medical treatment, or when CT shows mass effect. In the posterior fossa, a distorted fourth ventricle, compressed basal cisterns or obstructive hydrocephalus is an indication for suboccipital decompression without delay. [p4_bullock2006]
+
+When an acute subdural haematoma is evacuated, the choice between replacing the bone flap and leaving it out depends on the swelling at the end of the operation. In RESCUE-ASDH, outcomes at 12 months were similar after craniotomy and decompressive craniectomy. Craniotomy needed more further cranial surgery, and craniectomy had more wound complications. [ns_rescueasdh]
+
+# Intracranial pressure monitoring
+The indications come from the third edition of the Brain Trauma Foundation guideline for severe traumatic brain injury (2007). It advised monitoring in a salvageable patient with a GCS of 3 to 8 after resuscitation in either of these situations: [btf3]
+- The CT is abnormal, with a haematoma, contusion, swelling, herniation or compressed basal cisterns.
+- The CT is normal, but two or more of the following are present: age over 40, unilateral or bilateral motor posturing, or systolic pressure below 90 mmHg.
+
+The fourth edition (2016) recommends using the information from monitoring to guide treatment, because this lowers mortality in hospital and at 2 weeks. It did not carry the criteria above forward, since the evidence behind them did not meet its new standard. They remain in wide use. [btf4]
+
+# Drugs in the first day
+Tranexamic acid is given within 3 hours of injury, as 1 g over 10 minutes and then 1 g over 8 hours. In CRASH-3 it did not significantly lower head injury deaths overall, but it did in patients with a GCS of 9 to 15, and earlier treatment appeared more effective. [crash3] Corticosteroids are contraindicated. Seizure prophylaxis, when it is used, is limited to 7 days, and its evidence is on the seizure prophylaxis page. [btf4]
+
+# Decompressive craniectomy
+Secondary craniectomy for refractory intracranial hypertension lowered mortality in RESCUEicp, from 48.9% to 26.9% at 6 months, but more survivors were left with severe disability or in a vegetative state. In DECRA, early bifrontal craniectomy for diffuse injury did not improve outcome. When it is done, a large frontotemporoparietal flap of at least 12 by 15 cm is recommended over a small one. [p4_rescueicp,p4_decra,btf4]

@@ -1,0 +1,57 @@
+title: Tuberculous meningitis
+group: Neurology & stroke
+summary: Four drugs for 2 months, continuation treatment to at least 12 months in total, tapering corticosteroids from the start, and early attention to hydrocephalus.
+keywords: tbm, tb meningitis, tuberculous meningitis, tuberculosis, att, akt, hrze, isoniazid, rifampicin, pyrazinamide, ethambutol, dexamethasone, mrc grade, ntep, tuberculoma
+drugs: isoniazid, rifampicin, pyrazinamide, ethambutol, pyridoxine, dexamethasone, prednisolone
+---
+Tuberculous meningitis is subacute. Most patients have had headache, fever or altered behaviour for more than 5 days. CSF typically shows lymphocytes, a high protein and a CSF to plasma glucose ratio below 0.5. [nl_tbm_def] Imaging may show basal meningeal enhancement, hydrocephalus, tuberculomas and infarcts in the basal ganglia and internal capsule. A negative Xpert or Truenat test does not exclude it, and cryptococcal meningitis is a close mimic. [r3n_icmr_tbm] Death and disability rise with every day of delay, so treatment starts on clinical suspicion.
+
+# Antituberculous treatment
+The intensive phase is the same everywhere: isoniazid with pyridoxine, rifampicin, pyrazinamide and ethambutol for 2 months.
+
+Table: Usual daily adult doses of first-line drugs [p3_who_tb2022,p3_nice_ng33]
+| Drug | Dose (range) |
+| Isoniazid | 5 mg/kg (4 to 6) |
+| Rifampicin | 10 mg/kg (8 to 12) |
+| Pyrazinamide | 25 mg/kg (20 to 30) |
+| Ethambutol | 15 mg/kg (15 to 20) |
+Note: India uses weight-band fixed-dose combinations.
+
+The continuation phase differs between guidelines, so agree one regimen for your unit and write it in the discharge summary.
+
+Table: Continuation phase [p3_who_tb2022,p3_nice_ng33,r3n_icmr_tbm]
+| Source | Drugs after the first 2 months | Length of continuation |
+| WHO 2022 and NICE | Isoniazid and rifampicin | 10 months |
+| ICMR workflow for TB meningitis, 2022 | Rifampicin, isoniazid and pyrazinamide | At least 10 months |
+| National programme, drug-sensitive TB | Isoniazid, rifampicin and ethambutol | By site of disease; confirm for meningitis with the NTEP centre |
+
+ICMR leaves ethambutol out of the continuation phase of meningitis because of optic toxicity in patients whose vision may already be at risk. [r3n_icmr_tbm] For children and adolescents, WHO also allows a 6-month intensive regimen of isoniazid, rifampicin, pyrazinamide and ethionamide at higher doses. [p3_who_tb2022] All regimens are changed once drug susceptibility is known.
+
+# Corticosteroids
+Dexamethasone or prednisolone is started with the first antituberculous dose and tapered over 6 to 8 weeks. [p3_who_tb2022,p3_nice_ng33] In the Vietnamese trial, dexamethasone lowered mortality at 9 months but did not clearly reduce severe disability among survivors. [p3_thwaites2004] In HIV-positive adults, the ACT HIV trial found no improvement in 12-month survival. [p3_donovan2023] The ICMR schedule is dexamethasone 0.4 mg/kg/day IV in 3 or 4 divided doses in hospital, or prednisolone 1 mg/kg/day by mouth, tapered over 8 to 12 weeks in total. [r3n_icmr_tbm]
+
+Table: Example dexamethasone regimen (NICE table 12, from the Thwaites trial) [p3_nice_ng33,p3_thwaites2004]
+| Week | MRC grade 1 | MRC grade 2 or 3 |
+| 1 | 0.3 mg/kg/day IV | 0.4 mg/kg/day IV |
+| 2 | 0.2 mg/kg/day IV | 0.3 mg/kg/day IV |
+| 3 | 0.1 mg/kg/day oral | 0.2 mg/kg/day IV |
+| 4 | 3 mg/day oral | 0.1 mg/kg/day IV |
+| 5 | 2 mg/day oral | 4 mg/day oral |
+| 6 | 1 mg/day oral | 3 mg/day oral |
+| 7 | Stopped | 2 mg/day oral |
+| 8 | Stopped | 1 mg/day oral |
+Note: Grade 1: GCS 15, no focal deficit. Grade 2: GCS 11–14, or 15 with a focal deficit. Grade 3: GCS 10 or less.
+
+# Hydrocephalus and other complications
+Hydrocephalus is common. Arrange CT early, and before a lumbar puncture when there is papilloedema or a focal deficit. [p3_nice_ng33,nl_tbm_review]
+- Communicating hydrocephalus may be managed medically at first, with repeated lumbar puncture, acetazolamide and corticosteroid treatment.
+- Obstructive or worsening hydrocephalus needs a drain, a shunt or endoscopic third ventriculostomy.
+- Coma does not rule out surgery, but the outcome is poorer. A trial of external drainage can show whether the patient will improve.
+
+Hyponatraemia, seizures and stroke from vasculitis are frequent. Tuberculomas may enlarge in the first weeks of effective treatment. This paradoxical reaction is treated with corticosteroids and does not mean that treatment has failed. [ns_bis_cnstb]
+
+! Isoniazid, rifampicin and pyrazinamide are hepatotoxic. Check liver tests at baseline and whenever symptoms suggest hepatitis.
+! Rifampicin induces liver enzymes and lowers the levels of several antiseizure drugs, warfarin, direct oral anticoagulants and corticosteroids.
+verify: The World Health Organization and the Indian Council of Medical Research both list corticosteroids for all patients. In HIV, discuss them with an infectious diseases specialist.
+verify: The Indian sheets differ on ethambutol after the first 2 months. Confirm with your National Tuberculosis Elimination Programme centre.
+verify: The surgical indications are summarised from reviews. Follow local neurosurgical practice.

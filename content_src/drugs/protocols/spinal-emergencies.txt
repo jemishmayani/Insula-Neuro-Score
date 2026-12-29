@@ -1,0 +1,39 @@
+title: Metastatic cord compression and cauda equina syndrome
+group: Perioperative neurosurgery
+summary: Urgent MRI, dexamethasone and early decisions about surgery and radiotherapy in cord compression, and emergency decompression for cauda equina syndrome.
+keywords: mscc, metastatic spinal cord compression, cord compression, spinal metastases, dexamethasone, patchell, sins, cauda equina, ces, saddle anaesthesia, urinary retention
+drugs: dexamethasone, pantoprazole, denosumab, zoledronic-acid
+---
+In both conditions, function lost before treatment is often not recovered, and whether the patient can still walk or pass urine at the time of treatment is the best guide to outcome. Imaging is therefore requested on suspicion.
+
+# Metastatic spinal cord compression
+Suspect it in anyone with cancer, or with a high risk of it, who has any of these: [p4_nice_ng234]
+- New thoracic or cervical spinal pain, or pain that is progressive or severe.
+- Pain that is worse on lying flat, coughing or straining, or that wakes the patient at night.
+- Band-like radicular pain.
+- Limb weakness, difficulty in walking, or sensory loss.
+- Bladder or bowel disturbance, which is a late sign.
+
+Do not wait for weakness. MRI of the whole spine is done urgently, within 24 hours when there are neurological symptoms, because compression at more than one level is common. Immobilise the spine if instability is suspected. [p4_nice_ng234]
+
+Patients with neurological symptoms or signs receive dexamethasone 16 mg by mouth or intravenously as soon as possible, then 16 mg daily until surgery or radiotherapy, with a taper afterwards under specialist advice. It is withheld when lymphoma is suspected, because it can make the diagnosis impossible. [p4_nice_ng234] Check glucose and give gastric protection.
+
+The oncology and spinal teams decide together. The SINS score grades mechanical instability, and prognosis and fitness matter as much as the scan. In Patchell's trial, direct decompressive surgery with radiotherapy kept 84% of selected patients walking, against 57% after radiotherapy alone. The patients had a single area of compression, had been unable to walk for less than 48 hours, were expected to live at least 3 months and did not have a very radiosensitive tumour. [p4_nice_ng234,p4_patchell2005]
+
+After the emergency, zoledronic acid 4 mg IV every 3 to 4 weeks reduces skeletal events from bone metastases. Check creatinine, calcium and the teeth first, and lower the dose when creatinine clearance is 60 mL/min or less. In severe kidney disease, denosumab 120 mg every 4 weeks is an alternative, but severe hypocalcaemia is then common. [r7_zoledronic,r8_denosumab]
+
+# Cauda equina syndrome
+A large central lumbar disc is the usual cause. Ask about and examine each of these: [p4_girft_ces]
+- Sciatica on both sides, or sciatica that moves from one side to the other.
+- Reduced sensation around the anus, genitals or saddle area.
+- Difficulty starting or controlling urine, or loss of the feeling of passing it.
+- Loss of anal tone or control of the bowel.
+- Loss of sexual function.
+- Weakness in both legs.
+
+No single symptom or negative test excludes it, and a bladder scan is not used on its own to decide on imaging. The UK pathway asks for emergency MRI as soon as possible, within 4 hours of the request. [p4_girft_ces]
+
+If compression is confirmed, decompress as soon as possible. An incomplete syndrome, in which the patient still has some control of the bladder, has the better outcome and is the stage at which surgery achieves most. Waiting for painless retention loses that chance. Once retention is established, surgery is done within 24 hours of the MRI. [p4_girft_ces]
+
+! Test perianal sensation with a pinprick and record the finding with the time. An untested saddle area should never be recorded as normal.
+verify: The dexamethasone doses were read in the summary of the 2023 NICE guideline, which was not read for the taper.

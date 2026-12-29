@@ -1,0 +1,37 @@
+title: Anaesthetic drugs, cerebral blood flow and intracranial pressure
+group: Neuro anaesthesia
+summary: The normal values, what controls cerebral blood flow, how each drug changes flow and metabolism, and what is known about brain protection.
+keywords: cbf, cerebral blood flow, cmro2, autoregulation, co2 reactivity, luxury perfusion, inverse steal, cerebral protection, neuroprotection, volatile, propofol, thiopentone, ketamine, nitrous oxide, ihast, neuroanaesthesia
+drugs: propofol, thiopental, etomidate, ketamine, sevoflurane, isoflurane, desflurane, nitrous-oxide, dexmedetomidine
+---
+The skull has a fixed volume, so a rise in brain, blood or CSF must be matched by a fall in another. Of the three, blood volume changes fastest and is the one that anaesthesia controls.
+
+# Normal control of blood flow
+Cerebral blood flow is about 50 mL/100 g/min, and the brain uses oxygen at about 3.5 mL/100 g/min. In a healthy brain, flow is coupled to metabolism: where the brain works harder, flow rises. [p4_slupe2018]
+
+Autoregulation keeps flow nearly constant across a range of blood pressure, taught as 50 to 150 mmHg of mean arterial pressure. The real lower limit varies widely between people and is higher in chronic hypertension. In injured brain autoregulation may be lost, and flow then follows pressure directly. [p4_slupe2018]
+
+Carbon dioxide is the strongest control at the bedside. Between 20 and 80 mmHg, each 1 mmHg change in PaCO2 changes flow by 1 to 2 mL/100 g/min. [p4_slupe2018] Hyperventilation therefore lowers intracranial pressure within minutes, by reducing flow, and can cause ischaemia. The effect fades within about a day as CSF bicarbonate adjusts. Oxygen has little effect until PaO2 falls below about 60 mmHg, when flow rises steeply.
+
+# What the drugs do
+
+Table: Effects of agents [p4_slupe2018]
+| Agent | CBF | CMRO2 | ICP |
+| Propofol | Down | Down | Down |
+| Thiopental | Down | Down | Down |
+| Etomidate | Down | Down | Down |
+| Ketamine | Up (spontaneous breathing) | Up or unchanged | Little change when ventilated |
+| Isoflurane, sevoflurane, desflurane | Up (dose-dependent) | Down | Up at high doses |
+| Nitrous oxide | Up | Up | Up |
+| Opioids | Little change | Little change | Little change if CO2 is controlled |
+| Dexmedetomidine | Down | Little change | Little change |
+
+Intravenous hypnotics reduce metabolism, and flow falls with it. Autoregulation and the response to carbon dioxide are preserved. [p4_slupe2018] Volatile agents also reduce metabolism, but dilate vessels directly. Below about 1 MAC the two effects balance. Above it, flow and pressure rise. Sevoflurane dilates least. [p4_slupe2018,ga_matta1999]
+
+Nitrous oxide raises flow and metabolism and expands trapped air, so it is avoided. Ketamine raises flow in a patient who is breathing spontaneously, but with controlled ventilation and another sedative it does not raise intracranial pressure to a meaningful degree. [p4_slupe2018,ga_cohen2015] Opioids act mainly through carbon dioxide, by depressing breathing.
+
+# Protecting the brain
+No anaesthetic drug has been shown to protect the brain in humans. Burst suppression with propofol or thiopental lowers metabolism by up to about 60%, without a proven improvement in outcome, and mild hypothermia during aneurysm surgery did not help. [p4_ihast,p4_slupe2018] What does help is ordinary and reliable: avoid hypotension, hypoxia, hypercapnia, prolonged hyperventilation, fever, and both high and low glucose.
+
+! Hyperventilation is a bridge to treatment, not a treatment. Use it briefly for herniation or a tight brain, and then return PaCO2 to normal.
+verify: The physiological values are standard textbook figures, and the direction of drug effects can vary with dose and ventilation.

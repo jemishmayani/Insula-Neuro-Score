@@ -1,0 +1,28 @@
+title: Sodium after pituitary surgery: diabetes insipidus and SIADH
+group: Perioperative neurosurgery
+summary: Recognising each disorder, treating it, and the triphasic response that can turn one into the other.
+keywords: diabetes insipidus, di, siadh, pituitary, desmopressin, ddavp, triphasic, hypernatraemia, hyponatraemia, transsphenoidal
+drugs: desmopressin, hypertonic-saline, sodium-chloride-oral, tolvaptan, hydrocortisone
+---
+Surgery near the pituitary stalk disturbs vasopressin in either direction. Temporary stunning of the neurones causes diabetes insipidus in the first days. Uncontrolled release of stored hormone from dying terminals causes SIADH about a week later. Measure sodium at least daily, with an hourly urine record, and check it again about a week after the operation, because the patient has often gone home by then. [ne_fleseriu2016,v_greenberg11]
+
+Table: Telling them apart [ne_fleseriu2016,hypona]
+|  | Diabetes insipidus | SIADH |
+| Sodium | Rising | Falling |
+| Urine | Large volume, dilute | Small volume, concentrated |
+| Treatment | Fluids and desmopressin | Fluid restriction; 3% saline if severe |
+| Avoid | Over-replacing desmopressin | Correcting too fast |
+
+# Diabetes insipidus
+Suspect it when urine output exceeds about 250 to 300 mL/h for 2 hours or more and the urine is dilute. Sodium rises if the patient cannot drink enough. Confirm with paired plasma and urine osmolality. [nc_oxford,ne_fleseriu2016] A high output alone does not prove it. Mannitol, high glucose, and excretion of fluid given during the operation cause the same picture.
+
+A patient who is awake with normal thirst may need only free access to water. Otherwise replace the losses and give desmopressin 1 to 2 micrograms IV or SC, titrated to urine output and sodium, and give the next dose only when polyuria returns. [ne_fleseriu2016,pi] Continued doses after the disorder has resolved cause water retention and dangerous hyponatraemia. Stop desmopressin if sodium falls.
+
+# SIADH
+Delayed hyponatraemia appears around days 5 to 10, with headache, nausea, drowsiness or a seizure. [v_greenberg11] Fluid restriction is first-line for moderate hyponatraemia. Severe symptoms need boluses of 3% saline within the usual correction limits. [hypona] Do not restrict fluid in a patient who is volume depleted from salt wasting. Tolvaptan is contraindicated in hypovolaemic hyponatraemia and is not for severe symptoms, and the European guideline does not recommend this class for SIADH. [el_samsca,hypona]
+
+# The triphasic response
+About a few days of diabetes insipidus may be followed by a phase of SIADH, then by permanent diabetes insipidus once the stored hormone is exhausted. [ne_fleseriu2016] The danger lies in the middle phase, when desmopressin and generous fluids are still being given out of habit. Falling urine output with a falling sodium is the sign to stop both.
+
+! Exclude cortisol deficiency before treating hyponatraemia as SIADH after pituitary surgery, and replace cortisol before starting thyroxine.
+verify: The thresholds for urine output, urine osmolality and the timing of the three phases vary between units. Use your endocrine protocol.

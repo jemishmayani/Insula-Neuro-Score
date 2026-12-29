@@ -1,0 +1,34 @@
+title: Hyponatraemia
+group: Neurocritical care
+summary: Hypertonic saline for severe symptoms, the limits on correction, and how to tell SIADH from cerebral salt wasting.
+keywords: hyponatraemia, hyponatremia, sodium, siadh, cerebral salt wasting, 3% saline
+drugs: fludrocortisone, hypertonic-saline, sodium-chloride-oral, tolvaptan
+---
+Hyponatraemia is the commonest electrolyte disorder in neurosurgical patients. Water moves into brain cells as plasma tonicity falls, and because the injured brain has little spare volume, a fall that another patient would tolerate can cause seizures or herniation. How fast sodium fell and how severe the symptoms are matter more than the number.
+
+# Severe symptoms
+Vomiting, seizures, reduced consciousness or coma need treatment within minutes, before the cause is known. Give 150 mL of 3% saline IV over 20 minutes, check the sodium, and repeat up to twice until sodium has risen by about 5 mmol/L. [hypona] That rise is usually enough to stop seizures and lower intracranial pressure. If symptoms persist after it, look for another cause.
+
+# Safe limits
+Limit the rise to 10 mmol/L in the first 24 hours and 8 mmol/L in each following 24 hours. Check sodium at about 6 and 12 hours and then daily until it is stable. [hypona] Faster correction of chronic hyponatraemia can cause osmotic demyelination, which appears days later as dysarthria, quadriparesis or a locked-in state. The risk is highest with: [nc_verbalis13]
+- A starting sodium of about 105 mmol/L or less.
+- Alcohol dependence.
+- Malnutrition.
+- Advanced liver disease.
+- Hypokalaemia.
+
+Some experts advise a limit of 8 mmol/L in 24 hours for these patients.
+
+If sodium has risen too fast, stop the active treatment and get expert help at once. Options are 10 mL/kg of electrolyte-free water, such as 5% glucose, over 1 hour, and desmopressin 2 micrograms IV, not repeated within 8 hours. [hypona]
+
+# Finding the cause
+Measure plasma osmolality, urine osmolality, urine sodium, cortisol and thyroid function before treatment changes them, and assess the volume status. In both SIADH and cerebral salt wasting the urine is inappropriately concentrated (above 100 mOsm/kg) with a urine sodium above 30 mmol/L. [hypona,nc_oxford] The difference is the extracellular volume. A patient with SIADH is euvolaemic. A patient with salt wasting is losing sodium and water, with a negative balance, tachycardia, a falling pressure or a rising haematocrit.
+
+Table: Telling them apart [hypona,nc_oxford]
+| | SIADH | Cerebral salt wasting |
+| Volume | Normal | Low |
+| Fluid balance | Even or positive | Negative |
+| Treatment | Fluid restriction | Isotonic or hypertonic saline, with fludrocortisone |
+
+! Never restrict fluid in a hyponatraemic patient after subarachnoid haemorrhage. Hypovolaemia raises the risk of delayed cerebral ischaemia. [aha_sah]
+verify: The comparison of SIADH with cerebral salt wasting is standard teaching. The 2014 European hyponatraemia guideline does not discuss subarachnoid haemorrhage.

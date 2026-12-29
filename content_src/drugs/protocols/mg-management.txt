@@ -1,0 +1,48 @@
+title: Myasthenia gravis: crisis and long-term treatment
+group: Neurology & stroke
+summary: Pyridostigmine, corticosteroids and steroid-sparing drugs, who needs thymectomy, treatment of a crisis, and the drugs that make weakness worse.
+keywords: myasthenia, mg, myasthenic crisis, cholinergic crisis, pyridostigmine, thymectomy, mgtx, azathioprine, tacrolimus, eculizumab, efgartigimod, rituximab, musk, achr, ivig, plex
+drugs: pyridostigmine, prednisolone, azathioprine, mycophenolate-mofetil, tacrolimus, rituximab, eculizumab, efgartigimod, ivig, neostigmine, sugammadex
+---
+Antibodies against the acetylcholine receptor, or less often against MuSK or LRP4, reduce transmission at the neuromuscular junction. The result is weakness that worsens with use and improves with rest. It usually begins with ptosis and diplopia and becomes generalised within 2 years in most patients. Reflexes, pupils and sensation are normal. [nl_bradley] Test for antibodies, do repetitive nerve stimulation or single-fibre EMG when they are negative, and obtain a CT of the chest for thymoma in every patient.
+
+# Myasthenic crisis
+A crisis is weakness that needs ventilation or protection of the airway. Infection, surgery, pregnancy, a new drug, or a change in corticosteroid dose is the usual trigger. Admit to intensive care, measure vital capacity repeatedly, and treat the trigger. Give immunoglobulin or plasma exchange. Plasma exchange may act faster and is preferred in MuSK disease, and immunoglobulin is easier in sepsis or an unstable circulation. [mg_consensus,r3n_mg2016] Both act within days and last for weeks, so start or increase longer-acting treatment at the same time.
+
+Table: Acute treatment doses (adults) [mg_consensus]
+| Treatment | Dose |
+| IVIg | 2 g/kg total over 2–5 days |
+| Plasma exchange | 5 exchanges over about 10 days (typical) |
+
+Pyridostigmine is often stopped during ventilation because it increases secretions, and restarted before extubation. Cholinergic crisis, from too much pyridostigmine, is now rare.
+
+Table: Crisis versus cholinergic crisis [r3n_mg2016]
+| Feature | Myasthenic crisis | Cholinergic crisis |
+| Cause | Disease flare, infection, drugs | Excess cholinesterase inhibitor |
+| Pupils | Normal | Small |
+| Muscarinic signs | Absent | Sweating, salivation, diarrhoea, bradycardia |
+| Fasciculations | Absent | Often present |
+
+! High-dose corticosteroids can worsen weakness for one to two weeks. In crisis, start them once the patient is ventilated or protected by immunoglobulin or plasma exchange.
+
+# Long-term treatment
+Pyridostigmine relieves symptoms and is started in most patients, with the dose adjusted to response and side effects. Corticosteroids or an immunosuppressant are added when it is not enough. [mg_consensus,r3n_mg2016] Outside hospital, start prednisolone low and raise it gradually, to avoid early worsening.
+
+Azathioprine is the usual first steroid-sparing drug, but takes 6 to 12 months or more to work. Mycophenolate, methotrexate, ciclosporin and tacrolimus are alternatives. Rituximab is used early in MuSK disease that responds poorly to first treatment, and its benefit in refractory acetylcholine receptor disease is uncertain. Complement inhibitors such as eculizumab, and FcRn blockers such as efgartigimod, are options in refractory generalised disease with acetylcholine receptor antibodies. [mg_consensus,r3n_mg2016,r3n_vyvgart]
+
+# Thymectomy
+Offer it to adults aged 18 to 50 with generalised disease and acetylcholine receptor antibodies. In the MGTX trial it improved symptoms and lowered the corticosteroid dose. [p4_mgtx,mg_consensus] A thymoma is removed whatever the severity of the myasthenia. The evidence does not support thymectomy in MuSK, LRP4 or agrin disease. [mg_consensus] Operate when the disease is stable, never as an emergency.
+
+# Drugs and anaesthesia
+These can worsen weakness: [r3n_mg2016,mg_consensus]
+- Antibiotics: aminoglycosides, fluoroquinolones and macrolides.
+- Heart drugs: beta blockers, quinine and procainamide.
+- Intravenous magnesium.
+- Botulinum toxin.
+- Penicillamine and immune checkpoint inhibitors.
+
+The list is not complete, so check before every new drug and warn the patient to do the same. When no alternative exists, use the drug with monitoring.
+
+Patients are very sensitive to non-depolarising neuromuscular blockers and relatively resistant to suxamethonium. Use a reduced dose of rocuronium with monitoring, and reverse it with sugammadex.
+verify: The advice on pyridostigmine during ventilation, on timing of azathioprine and on anaesthesia follows standard teaching.
+verify: The comparison of the two kinds of crisis is standard teaching, and the plasma exchange schedule is typical practice.

@@ -1,0 +1,34 @@
+title: Anaesthesia for thrombectomy and coiling
+group: Neuro anaesthesia
+summary: Not delaying reperfusion, blood pressure before and after, anticoagulation during coiling, and what to do for rupture or thrombosis.
+keywords: neurointervention, interventional neuroradiology, inr, thrombectomy, evt, mechanical thrombectomy, general anaesthesia, conscious sedation, siesta, coiling, heparin, act, protamine, tirofiban, neuroanaesthesia
+drugs: heparin, protamine, tirofiban, nimodipine, verapamil, dexmedetomidine, propofol, cangrelor, eptifibatide
+---
+Interventional work takes place far from the main theatre, with limited access to the patient and the airway. Check equipment, suction, drugs and help before starting, use long lines and wear lead.
+
+# Thrombectomy
+Time matters more than technique. Do not delay the procedure to place an arterial line or a urinary catheter. General anaesthesia and sedation are both acceptable. In a pooled analysis of three trials, patients who had general anaesthesia had less disability at 3 months. [p4_talke2014,p4_schonenberger2019] General anaesthesia is the better choice with:
+- Vomiting or agitation.
+- Reduced consciousness or loss of airway reflexes.
+- Basilar artery occlusion.
+
+If sedation is used, keep it light, and have everything ready to convert.
+
+Until the vessel is open, perfusion depends on collateral vessels. Keep systolic pressure at 140 mmHg or above, avoid even short falls at induction, and keep it at or below 185 mmHg if alteplase or tenecteplase has been given. Avoid hyperventilation. [p4_talke2014,aha_ais]
+
+After successful reperfusion, do not lower systolic pressure intensively to below 140 mmHg. Trials found worse outcomes with that. Keep it at or below 180 mmHg for 24 hours. [aha_ais] Extubate early if the patient was well enough before the procedure.
+
+# Coiling
+General anaesthesia with full paralysis is usual, because movement can cause perforation. The same limits on transmural pressure apply as for clipping. Heparin is usually given to raise the activated clotting time to 2 to 3 times baseline once the guiding catheter is in place. A stent needs antiplatelet drugs. [p4_priebe2007]
+
+Table: If something goes wrong during coiling [p4_priebe2007,r7_eptifibatide,r8_cangrelor]
+| | Rupture | Clot |
+| Signs | Contrast outside the vessel, sudden hypertension and bradycardia | Loss of a branch on the angiogram |
+| Blood pressure | Lower it to the previous level | Raise it to support collaterals |
+| Drug | Stop heparin; protamine 1 mg per 100 units given | Tirofiban, eptifibatide or cangrelor (off-label), after excluding haemorrhage |
+| Next step | Coils packed quickly, external drain, CT | Mechanical removal if it persists |
+Note: The operator decides on the antiplatelet drug. Agree the unit's dose before the first case.
+
+# After the procedure
+Keep the leg straight and check the groin or wrist, the pulses and the limb. Hypotension with back or flank pain suggests retroperitoneal bleeding. Hydrate, because the contrast load can be large, and check kidney function. A new deficit means CT, then repeat angiography.
+verify: The clotting time target, the criteria for general anaesthesia and blood pressure during complications reflect common practice.

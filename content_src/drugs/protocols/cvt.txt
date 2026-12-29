@@ -1,0 +1,33 @@
+title: Cerebral venous thrombosis
+group: Neurology & stroke
+summary: Anticoagulation with heparin even when there is haemorrhage, then oral treatment for 3 to 12 months, and decompressive surgery for impending herniation.
+keywords: cvt, cerebral venous thrombosis, cvst, sinus thrombosis, venous sinus, dural sinus, anticoagulation, lmwh, enoxaparin, heparin, dabigatran, warfarin, doac, puerperal
+drugs: heparin, enoxaparin, warfarin, dabigatran
+---
+Obstruction of the dural sinuses or cortical veins raises venous and capillary pressure, which causes vasogenic oedema, venous infarction and haemorrhage, and impairs absorption of CSF. Headache is the commonest symptom. Seizures, focal deficits, papilloedema and encephalopathy follow, and some patients present only with isolated intracranial hypertension. [nl_iscvt,nl_aha_cvt] Suspect it in a woman with headache and seizures after delivery.
+
+Non-contrast CT may show a hyperdense sinus or cortical vein, and contrast CT may show an empty delta sign. CT or MR venography confirms the diagnosis. [nl_aha_cvt] Look for the cause in every patient:
+- Pregnancy and the puerperium, combined oral contraceptives, and hormone treatment.
+- Dehydration.
+- Infection of the ear, mastoid, sinuses or face.
+- Inherited thrombophilia and antiphospholipid syndrome.
+- Cancer, myeloproliferative disease, and inflammatory disease such as Behçet disease.
+
+# Anticoagulation
+Therapeutic heparin is started as soon as the diagnosis is made, preferably as low molecular weight heparin, even when the scan shows an intracerebral haemorrhage caused by the thrombosis. [p3_ferro2017,p3_weimar2024] The haemorrhage results from venous congestion, and treating the thrombus treats its cause. Unfractionated heparin is kept for patients who may soon need surgery or an endovascular procedure, or who have severe kidney impairment. [p3_weimar2024]
+
+After the acute phase, treatment continues with a vitamin K antagonist or a direct oral anticoagulant. In RE-SPECT CVT, dabigatran and warfarin had similarly low rates of recurrent thrombosis and major bleeding. [p3_saposnik2024,p3_respect_cvt,p3_weimar2024] The usual duration is 3 to 12 months, and longer with a persistent risk factor such as cancer, severe thrombophilia or active autoimmune disease. Triple-positive antiphospholipid syndrome is treated with a vitamin K antagonist, not a direct oral anticoagulant. [p3_ferro2017,p3_weimar2024]
+
+Table: Anticoagulation (adults) [icu_lovenox,icu_chest_ufh,p3_ferro2017,p3_respect_cvt]
+| Phase | Drug and dose |
+| Acute | Enoxaparin 1 mg/kg SC every 12 h (label DVT treatment dose); CrCl under 30 mL/min: 1 mg/kg once daily |
+| Acute, surgery likely | IV unfractionated heparin 80 units/kg bolus, then 18 units/kg/h, adjusted to aPTT or anti-Xa |
+| Maintenance | Warfarin (INR 2–3) or a DOAC (dabigatran has the trial evidence) |
+| Duration | 3–12 months; longer with a persistent risk factor |
+
+# Surgery and other treatment
+Decompressive surgery is recommended to prevent death when a parenchymal lesion threatens herniation. [p3_ferro2017,p3_weimar2024,p3_saposnik2024] Endovascular thrombectomy is reserved for patients who deteriorate despite adequate anticoagulation, in a specialist centre. The TO-ACT trial found no benefit from it in high-risk patients. [p3_weimar2024]
+
+Corticosteroids are not recommended. An antiseizure drug is advised after a seizure in a patient with a supratentorial lesion, but not as routine prophylaxis. [p3_ferro2017] Visual acuity and fields are checked, because persistent papilloedema can damage sight.
+
+! When platelets are low after a recent adenoviral vector vaccine, think of vaccine-induced thrombotic thrombocytopenia and avoid heparin until it is excluded.

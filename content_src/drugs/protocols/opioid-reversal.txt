@@ -1,0 +1,25 @@
+title: Opioid overdose and naloxone
+group: Neurocritical care
+summary: Ventilation first, then naloxone titrated to breathing, in small doses after surgery and larger doses in overdose.
+keywords: naloxone, narcan, opioid overdose, respiratory depression, reversal, resedation
+drugs: naloxone, morphine, fentanyl, oxycodone, hydromorphone, buprenorphine, tramadol
+---
+Opioids depress the brainstem response to carbon dioxide. The classic signs are a slow respiratory rate, reduced consciousness and pinpoint pupils. In neurosurgical patients the same signs can come from pontine haemorrhage, residual anaesthesia or raised intracranial pressure, and hypercapnia itself raises intracranial pressure further. Hypoxia causes the harm, so support ventilation with a bag and mask while naloxone is drawn up. [op_naloxone]
+
+Table: Naloxone (adults) [op_naloxone]
+| Situation | Dose |
+| Overdose | 0.4–2 mg IV, every 2–3 min |
+| Postoperative depression | 0.1–0.2 mg IV, every 2–3 min, titrated |
+| Infusion | 2 mg in 500 mL (4 mcg/mL), rate titrated to response |
+
+# After surgery
+Titrate 0.1 to 0.2 mg IV every 2 to 3 minutes. The aim is adequate breathing and a patient who can be roused, with pain relief preserved. [op_naloxone] Diluting one 0.4 mg ampoule to 10 mL with saline gives 0.04 mg/mL and makes small steps easier. Full, sudden reversal causes severe pain, a surge in blood pressure, arrhythmia and pulmonary oedema, which is particularly dangerous after a craniotomy or with an unsecured aneurysm. [op_naloxone]
+
+# In overdose
+Give 0.4 to 2 mg IV and repeat every 2 to 3 minutes. If there is no response after 10 mg, question the diagnosis and look for another cause of coma. The IM or SC route is used when there is no venous access. [op_naloxone] An opioid-dependent patient can develop acute withdrawal, so titrate to breathing and not to full wakefulness. Check paracetamol and salicylate levels, since combination tablets are common.
+
+# Afterwards
+Naloxone lasts about 30 to 90 minutes, which is shorter than most opioids. Observe for return of sedation for as long as the opioid acts. After methadone, modified-release tablets or a fentanyl patch, consider an infusion, and remove the patch. [op_naloxone]
+
+! Buprenorphine binds tightly to the receptor. Large doses may be needed, and reversal may be incomplete.
+! In tramadol overdose, naloxone may increase the risk of seizures.

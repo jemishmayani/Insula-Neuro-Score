@@ -1,0 +1,39 @@
+title: Ischaemic stroke: first days and brain swelling
+group: Neurology & stroke
+summary: Blood pressure, glucose, oxygen, swallowing and prevention of clots in the first days after an ischaemic stroke, and when brain swelling needs surgery.
+keywords: stroke, stroke unit, malignant mca, hemicraniectomy, decompressive craniectomy, cerebellar infarct, brain swelling, oedema, dysphagia, swallow, glucose, permissive hypertension, ipc
+drugs: aspirin, mannitol, hypertonic-saline, heparin, enoxaparin, insulin-regular, labetalol, nicardipine
+---
+The days after an ischaemic stroke are spent protecting the ischaemic penumbra, preventing aspiration and venous thrombosis, and watching for swelling. The limits below apply to patients who had no reperfusion treatment. After thrombolysis or thrombectomy the blood pressure limits are different and are given on the acute stroke page.
+
+# Blood pressure, glucose and oxygen
+When pressure is below 220/120 mmHg, starting antihypertensive treatment in the first 48 to 72 hours does not prevent death or dependency. At or above 220/120 mmHg the benefit is uncertain. [aha_ais] Autoregulation is impaired around an infarct, so perfusion there follows the systemic pressure, and an abrupt fall can extend the infarct. Pressure is still treated early when another condition demands it: [aha_ais]
+- Acute coronary syndrome or acute heart failure.
+- Aortic dissection.
+- Pre-eclampsia or eclampsia.
+- Haemorrhage after thrombolysis.
+
+Hypotension and hypovolaemia are corrected.
+
+Glucose below 60 mg/dL (3.3 mmol/L) is treated at once. For persistent hyperglycaemia the aim is 140 to 180 mg/dL (7.8 to 10 mmol/L), because a tight target of 80 to 130 mg/dL gave no benefit and caused more severe hypoglycaemia. Oxygen is given only to keep saturation above 94%. Nursing the patient routinely flat has no advantage over a head elevation of 30 degrees. [aha_ais]
+
+# Swallowing, antithrombotics and venous thrombosis
+No food, drink or tablet is given until the swallow has been screened. Aspirin is started within 48 hours of onset, and after thrombolysis it is usually held for the first 24 hours. Full anticoagulation in the first 48 hours solely to stop early worsening is not recommended, and neither is a preventive antiseizure drug. [aha_ais]
+
+Patients with reduced mobility need intermittent pneumatic compression. Low-dose heparin is reasonable to lower the risk of thrombosis. Elastic compression stockings should not be used, because they damage the skin. [aha_ais]
+
+# Malignant oedema
+Swelling of a large hemispheric infarct usually causes deterioration within 2 to 5 days. [nc_vahedi,nc_oxford] New drowsiness, vomiting or a dilated pupil needs an urgent CT. Patients with a large cerebral or cerebellar infarct are transferred early to a centre with neurosurgery, and the options and likely outcome are discussed with the family before the crisis. [aha_ais]
+
+Osmotic therapy is reasonable as a bridge to surgery in a patient who is deteriorating. Corticosteroids, barbiturates and hypothermia should not be used for ischaemic swelling, and intravenous glibenclamide did not help. [aha_ais]
+
+Table: Surgery for swelling (AHA 2026) [aha_ais]
+| Situation | Advice |
+| Middle cerebral artery infarct, age 60 or under, worsening within 48 h | Decompressive craniectomy with dural expansion: lowers deaths and improves function |
+| Middle cerebral artery infarct, over 60, worsening within 48 h | May be considered to reduce deaths |
+| When to act | Falling consciousness from swelling is a reasonable trigger |
+| Cerebellar infarct with obstructive hydrocephalus | Ventricular drain: recommended; craniectomy depends on size and brainstem compression |
+| Cerebellar infarct, worsening from brainstem compression, or 35 mL or more | Suboccipital craniectomy with dural expansion: recommended |
+Note: Thrombolysis earlier does not rule out craniectomy.
+
+In the pooled analysis of DECIMAL, DESTINY and HAMLET, hemicraniectomy within 48 hours in patients up to 60 years raised survival from 29% to 78%, and survival with a modified Rankin score of 3 or less from 21% to 43%. [nc_vahedi] In DESTINY II, patients over 60 also survived more often, but most survivors needed help with daily activities and none reached a score of 0 to 2. [nc_destiny2] Families need to hear this before they decide.

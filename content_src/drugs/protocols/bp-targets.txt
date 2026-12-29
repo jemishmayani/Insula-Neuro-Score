@@ -1,0 +1,30 @@
+title: Blood pressure targets and vasoactive drugs
+group: Neurocritical care
+summary: Pressure goals in brain injury, spinal cord injury, haemorrhage and subarachnoid haemorrhage, and the drugs used to reach them.
+keywords: blood pressure, map, cpp, vasopressor, noradrenaline, norepinephrine, phenylephrine, vasopressin, labetalol, nicardipine, spinal cord injury, tbi, ich, sah
+drugs: noradrenaline, phenylephrine, vasopressin, labetalol, nicardipine, esmolol, hydralazine, phentolamine
+---
+Cerebral blood flow is normally constant over a range of perfusion pressures. In injured brain this autoregulation is often lost, and flow then follows the arterial pressure, so both hypotension and uncontrolled hypertension do harm. The target depends on the diagnosis.
+
+# Targets by diagnosis
+In severe traumatic brain injury, cerebral perfusion pressure is kept at 60 to 70 mmHg. Systolic pressure is kept at 100 mmHg or more at age 50 to 69, and at 110 mmHg or more at age 15 to 49 or over 70. Driving perfusion pressure above 70 mmHg with fluids and vasopressors is avoided because of the risk of respiratory failure. [btf4]
+
+In acute spinal cord injury, AANS/CNS 2013 advised a mean arterial pressure of 85 to 90 mmHg for the first 7 days. The 2024 AO Spine guideline suggests at least 75 to 80 mmHg and not above 90 to 95 mmHg, for 3 to 7 days. [va_ryken2013,va_kwon2024]
+
+In spontaneous intracerebral haemorrhage the aim is a systolic pressure of 130 to 140 mmHg within 30 to 60 minutes of starting treatment, reached smoothly and without going below 130 mmHg. [aha_ich26,aha_ich]
+
+In aneurysmal subarachnoid haemorrhage with delayed cerebral ischaemia, raising the blood pressure can help, although no target is set. Prophylactic haemodynamic augmentation and hypervolaemia should not be used. [aha_sah]
+
+# Choice of drug
+Hypovolaemia is corrected before or alongside a vasopressor. Noradrenaline is the usual first choice. It raises pressure mainly by alpha-1 vasoconstriction and has enough beta-1 activity to preserve cardiac output. Phenylephrine is a pure alpha agonist and can cause reflex bradycardia, which matters in high cord injury, where sympathetic tone to the heart is already lost. Vasopressin is added to noradrenaline to limit its dose. [va_ssc2021,va_phenyl] To lower pressure, labetalol and nicardipine are preferred, because both can be titrated.
+
+Table: Drugs (adults) [va_norad_uk,va_phenyl,va_vasostrict,aha_ich,aha_ais2019]
+| Drug | Dose |
+| Noradrenaline | 0.1–0.2 mcg/kg/min to start, steps of 0.05–0.1 (UK) |
+| Phenylephrine | 50–250 mcg IV bolus (often 50–100 mcg first); infusion 0.5–1.4 mcg/kg/min |
+| Vasopressin | 0.01–0.03 units/min, added to noradrenaline |
+| Labetalol | 10–20 mg IV over 1–2 min, may repeat; infusion 2–8 mg/min |
+| Nicardipine | 5 mg/h, up 2.5 mg/h every 5–15 min, maximum 15 mg/h |
+
+! If noradrenaline extravasates, stop the infusion and infiltrate the area with phentolamine 5 to 10 mg in 10 to 15 mL of 0.9% saline.
+verify: The choice of vasopressor in neurocritical care is mostly taken from guidance on septic shock.

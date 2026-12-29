@@ -1,0 +1,36 @@
+title: Corticosteroids in neurosurgery
+group: Perioperative neurosurgery
+summary: Equivalent doses, where corticosteroids help, where they do harm, and how to stop them.
+keywords: dexamethasone, methylprednisolone, prednisolone, hydrocortisone, steroid, oedema, edema, decadron
+tool: steroid
+drugs: dexamethasone, hydrocortisone, methylprednisolone, prednisolone
+---
+Dexamethasone is preferred in neurosurgery because it is potent, long-acting and has almost no mineralocorticoid effect, so it causes little sodium retention. It reduces vasogenic oedema, which comes from a leaky blood-brain barrier around a tumour or abscess. It does not reduce cytotoxic oedema, the swelling of cells after trauma or infarction, and that explains most of the differences below.
+
+Table: Approximate equivalent glucocorticoid doses (oral or IV) [liu2013]
+| Drug | Equivalent dose | Glucocorticoid potency | Mineralocorticoid | Duration |
+| Hydrocortisone | 20 mg | 1 | 1 | Short (8–12 h) |
+| Prednisolone / prednisone | 5 mg | 4 | 0.8 | Intermediate (12–36 h) |
+| Methylprednisolone | 4 mg | 5 | Minimal | Intermediate (12–36 h) |
+| Dexamethasone | 0.75 mg | 25–30 | Minimal | Long (36–72 h) |
+Note: Equivalence is for glucocorticoid (anti-inflammatory) effect only. Sources give dexamethasone potency as 25 or 30.
+
+# Where they help
+In symptomatic oedema from brain metastases, dexamethasone 4 to 8 mg a day is suggested for mild symptoms, and 16 mg a day or more may be considered for severe symptoms of raised pressure. [cns_mets] Headache and focal deficits often improve within a day or two. The dose is then lowered to the smallest that controls symptoms.
+
+They are also used in metastatic cord compression, bacterial and tuberculous meningitis, and around antiparasitic treatment for neurocysticercosis. Doses are on those pages.
+
+# Where they do not
+In traumatic brain injury they are not recommended at any dose, either to improve outcome or to lower intracranial pressure. The CRASH trial found higher mortality with methylprednisolone. [btf4,btf3,nc_crash] In chronic subdural haematoma, a two-week course of dexamethasone gave fewer favourable outcomes than placebo. [dexcsdh] They are not used for spontaneous intracerebral haemorrhage or for ischaemic swelling. [aha_ich26,aha_ais]
+
+In acute spinal cord injury, AO Spine 2017 suggests a 24-hour infusion of high-dose methylprednisolone as an option when started within 8 hours, and not later or for 48 hours. Other societies advise against routine use. [aospine]
+
+! Do not give dexamethasone before a biopsy when lymphoma is possible. The lesion can disappear, and the diagnosis with it.
+
+# Adverse effects and stopping
+Check glucose from the first day. Adverse effects are common and depend on dose and duration: [liu2013]
+- In the first days: hyperglycaemia, insomnia, agitation or psychosis, and gastric bleeding.
+- After weeks: infection, proximal myopathy that makes stairs difficult, oral candidiasis and poor wound healing.
+- After months: osteoporosis, cataract and adrenal suppression.
+
+After more than about 3 weeks of treatment the adrenal axis may be suppressed, so taper the dose and never stop it suddenly. A patient who becomes hypotensive, drowsy or hyponatraemic during a taper needs hydrocortisone while the cortisol result is awaited.

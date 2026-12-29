@@ -5,13 +5,11 @@ Run: python3 content_src/drugs/build_drugs.py        (--check: validate and comp
 import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, "..", ".."); A = os.path.join(ROOT, "app", "assets", "content")
 sys.path.insert(0, HERE)
-import topics as T, monographs as MO, neuro as N, indications as IN, alerts as AL, families as FA, schema
+import protocol_pages as PP, monographs as MO, neuro as N, indications as IN, alerts as AL, families as FA, schema
+import article
 import calc_extra as CX
 import strengths as ST
-import protocols2 as PR2   # v0.28 protocol pages: adds to T.TOPICS on import; LINKS ties them to drugs
 import importlib
-# Protocol modules after topics.py: each adds to T.TOPICS on import and has SOURCES and LINKS (protocol id -> drug ids).
-PROTOCOL_MODS = [PR2] + [importlib.import_module(m) for m in ("protocols3", "protocols4", "protocols5", "protocols6") if os.path.exists(os.path.join(HERE, m + ".py"))]
 # Further monograph batches (v0.27+): each module has SOURCES, DRUGS, IND, ALERTS, TERMS and FAMILIES
 # (family id, title or None to join an existing family, [drug ids]).
 BATCHES = [importlib.import_module(m) for m in ("more_antimicrobials", "more_steroids_asm", "more_opd", "more_analgesics", "more_opioids", "more_anaesthesia", "more_nmb", "more_electrolytes", "more_neuroendo", "more_vasoactive", "more_migraine", "more_pain", "more_icu", "more_neuro_misc", "more_r3_neurology", "more_r3_neuroinfect", "more_r3_anaes", "more_r3_critical", "more_r4_viva", "more_r5_gaps", "more_r6_named", "more_r7_specialist", "more_r8_classes") if os.path.exists(os.path.join(HERE, m + ".py"))]
@@ -64,16 +62,12 @@ IND, ALERTS, TERMS, FAMILIES = merged()
 
 
 def assemble():
-    sources = dict(T.SOURCES); sources.update(MO.MORE_SOURCES); sources.update(N.NEW_SOURCES)
+    sources = dict(PP.SOURCES); sources.update(MO.MORE_SOURCES); sources.update(N.NEW_SOURCES)
     core = [dict(d) for d in MO.DRUGS] + [dict(N.LACOSAMIDE_CORE)]
     for B in BATCHES:
         dup = set(B.SOURCES) & set(sources)
         if dup: raise SystemExit(f"{B.__name__}: source ids already defined elsewhere: {sorted(dup)}")
         sources.update(B.SOURCES); core += [dict(d) for d in B.DRUGS]
-    for PM in PROTOCOL_MODS:
-        dup = set(PM.SOURCES) & set(sources)
-        if dup: raise SystemExit(f"{PM.__name__}: source ids already defined elsewhere: {sorted(dup)}")
-        sources.update(PM.SOURCES)
     for DM in DETAIL_MODS:
         dup = set(DM.SOURCES) & set(sources)
         if dup: raise SystemExit(f"{DM.__name__}: source ids already defined elsewhere: {sorted(dup)}")
@@ -90,7 +84,7 @@ def assemble():
         if bad: raise SystemExit("; ".join(bad))
         by[i]["strengths"] = rows
     for i in ST.NO_LIQUID: by[i]["strengths"] = []
-    for tid, ids in [x for PM in PROTOCOL_MODS for x in PM.LINKS.items()]:   # link the protocol pages from their drugs
+    for tid, ids in PP.LINKS.items():   # link the protocol pages from their drugs
         bad = [i for i in ids if i not in by]
         if bad: raise SystemExit(f"protocols: {tid} links unknown drugs {bad}")
         for i in ids:
@@ -101,7 +95,7 @@ def assemble():
         d["family"] = next((f for f, _, ids in FAMILIES if i in ids), None)
         d["terms"] = TERMS.get(i, [d["name"].split(" (")[0].lower()])
     drugs = tup(sorted(by.values(), key=lambda d: d["name"].lower()))
-    topics = tup(T.TOPICS)
+    topics = tup(PP.TOPICS)
     for t in topics: t["drugs"] = [d["id"] for d in drugs if t["id"] in d["topics"]]
     return sources, topics, drugs
 
@@ -109,18 +103,18 @@ def assemble():
 def problems(sources, topics, drugs):
     cat = json.load(open(os.path.join(A, "catalog.json"))); con = json.load(open(os.path.join(A, "consent.json")))
     P = schema.validate(drugs, topics, sources, {s["id"] for s in cat["scores"]}, {p["id"] for p in con["procedures"]}, set(N.FULL), AL.TYPES)
-    used = {s for t in topics for s in (t["src"] + [x for p in t["points"] for x in p["src"]] + [x for tb in t["tables"] for x in tb["src"]])}
+    used = {s for t in topics for s in t["src"]}
     used |= {r for d in drugs for r in d["refs"] + d.get("cites", [])}
     pages = detail_pages()
     used |= {r for pg in pages.values() for r in pg.get("refs", [])}
     P += DCHECK.validate(pages, sources, {d["id"] for d in drugs})
     P += [f"{d['id']}: no full drug page in detail/" for d in drugs if d["id"] not in pages]
     for t in topics:
-        for s in t["src"] + [x for p in t["points"] for x in p["src"]] + [x for tb in t["tables"] for x in tb["src"]]:
-            if s not in sources: P.append(f"topic {t['id']}: unknown source {s}")
-        for tb in t["tables"]:
-            for r in tb["rows"]:
-                if len(r) != len(tb["cols"]): P.append(f"topic {t['id']}: row length in '{tb['title']}'")
+        P += [f"topic {t['id']}: unknown source {s}" for s in t["src"] if s not in sources]
+        if not t["src"]: P.append(f"topic {t['id']}: no source")
+        n = sum(len(x.split()) for x in article.words(t["body"]))
+        if n < 200: P.append(f"topic {t['id']}: only {n} words")
+        if any("\u2014" in x for x in article.words(t["body"]) + t["verify"]): P.append(f"topic {t['id']}: use no em dash")
     unused = set(sources) - used
     if unused: P.append(f"unused sources: {sorted(unused)}")
     return P
@@ -143,7 +137,7 @@ def payload():
         t["scores"], t["consent"] = C.SCORES.get(t["id"], []), C.CONSENT.get(t["id"], [])
     clusters = [{"id": i, "title": n, "glyph": g, "topics": ts} for i, n, g, ts in C.CLUSTERS]
     urgent = [{"id": i, "label": l} for i, l in C.URGENT]
-    return {"version": T.REVIEWED, "clusters": clusters, "urgent": urgent, "disclaimer": T.DISCLAIMER, "sources": sources, "families": fams, "topics": topics, "drugs": drugs}, P
+    return {"version": PP.REVIEWED, "clusters": clusters, "urgent": urgent, "disclaimer": PP.DISCLAIMER, "sources": sources, "families": fams, "topics": topics, "drugs": drugs}, P
 
 
 if __name__ == "__main__":

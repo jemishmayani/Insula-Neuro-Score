@@ -1,0 +1,66 @@
+title: Meningitis and ventriculitis: first antibiotics
+group: Neurocritical care
+summary: Empirical treatment of community-acquired meningitis and of ventriculitis after a shunt, drain or operation, with intravenous and intraventricular doses.
+keywords: meningitis, ventriculitis, evd infection, shunt infection, empirical antibiotics, ceftriaxone, vancomycin, meropenem, cefepime, listeria, aciclovir, encephalitis
+drugs: ceftriaxone, vancomycin, ampicillin, cefepime, ceftazidime, meropenem, linezolid, aciclovir, dexamethasone, benzylpenicillin, cefotaxime, chloramphenicol
+---
+Bacterial meningitis is treated on suspicion. Take blood cultures and give the first antibiotic dose at once. Imaging and lumbar puncture must not delay it. Narrow the treatment when the organism and its sensitivities are known.
+
+# Community-acquired meningitis in adults
+Start ceftriaxone 2 g IV every 12 hours. Add vancomycin where penicillin-resistant pneumococci are a concern, and ampicillin when Listeria is a risk because of older age or immunosuppression. [tunkel,ab_nice_men] Cefotaxime 2 g every 4 to 6 hours (maximum 12 g a day) is an alternative and is preferred in newborns. [r6_cefotaxime,tunkel]
+
+Give dexamethasone 10 mg IV every 6 hours for 4 days, with or just before the first antibiotic dose. It reduced unfavourable outcome and death, especially in pneumococcal meningitis. Stop it if the CSF does not suggest bacterial infection. [degans,v_who_men25] Glycerol and fluid restriction are not advised as routine. [v_who_men25]
+
+Most patients can have a lumbar puncture without a scan. CT comes first in the presence of: [v_who_men25]
+- A GCS below 10.
+- Focal neurological signs or a cranial nerve palsy.
+- Papilloedema.
+- A new seizure in an adult.
+- Severe immunosuppression.
+
+In India, tuberculous and cryptococcal meningitis, scrub typhus and viral encephalitis are part of the differential diagnosis. When encephalitis is possible, start aciclovir 10 mg/kg IV every 8 hours while CSF PCR is awaited. [ab_aciclovir_pi,ab_idsa_enceph]
+
+Once the organism is proven to be a penicillin-susceptible meningococcus or pneumococcus, benzylpenicillin 24 million units a day IV in divided doses is an option. It is not used empirically. [r5_peng,tunkel] Chloramphenicol enters the CSF well and is the fallback when a severe allergy rules out penicillins, cephalosporins and meropenem. It can cause fatal aplastic anaemia, so take microbiology advice and check the blood count regularly. [r8_chloramphenicol]
+
+# Ventriculitis after a drain, shunt or operation
+Suspect it when a patient with a drain, shunt or recent operation has any of these: [ab_idsa2017]
+- New fever without another source.
+- Headache, drowsiness or a fall in the GCS.
+- Neck stiffness.
+- A red, tender or leaking wound or shunt track.
+- A shunt that has stopped working, or abdominal pain with a ventriculoperitoneal shunt.
+
+Blood in the ventricles raises the CSF cell count and protein by itself. The trend therefore matters more than one result, and the culture matters most. [ab_idsa2017]
+
+Give vancomycin with an anti-pseudomonal beta-lactam: cefepime, ceftazidime or meropenem. In a unit with resistant Gram-negative organisms, meropenem is the usual partner. Remove the infected shunt or drain where possible, because antibiotics rarely clear the biofilm on it. [ab_idsa2017] Treatment usually lasts about 2 weeks for staphylococci and 3 weeks for Gram-negative bacteria, guided by repeat CSF cultures. [v_greenberg11]
+
+Table: CNS doses (adults, normal kidney function) [ab_idsa2017,tunkel,ab_aciclovir_pi]
+| Drug | Dose |
+| Ceftriaxone | 2 g IV every 12 h |
+| Vancomycin | 30–60 mg/kg/day in 2–3 doses; trough 15–20 mg/L |
+| Ampicillin | 2 g IV every 4 h |
+| Cefepime | 2 g IV every 8 h |
+| Ceftazidime | 2 g IV every 8 h |
+| Meropenem | 2 g IV every 8 h |
+| Linezolid (off-label) | 600 mg every 12 h |
+| Aciclovir | 10 mg/kg IV every 8 h |
+Note: Adjust beta-lactams, vancomycin and aciclovir in kidney impairment.
+
+# Intraventricular antibiotics
+These are for infection that responds poorly to intravenous treatment, or for organisms that need a drug with poor CSF penetration. Preparations must be free of preservative. Clamp the drain for 15 to 60 minutes after each dose. [ab_idsa2017,v_ucd_ivt,v_greenberg11]
+
+Table: Intraventricular doses through a drain (adults, preservative-free, off-label) [ab_idsa2017,v_ucd_ivt,v_greenberg11,v42_ema_colistin]
+| Drug | Dose |
+| Vancomycin | Slit ventricles 5 mg; normal 10 mg; enlarged 15 to 20 mg |
+| Gentamicin | 4 to 8 mg (2 mg if slit ventricles) |
+| Amikacin | Usually 30 mg (range 5 to 50) |
+| Tobramycin | 5 to 20 mg |
+| Colistin | 125,000 IU once daily |
+| Polymyxin B | 5 mg (50,000 units) |
+| Daptomycin | 2 to 5 mg |
+| How often | By drain output in 24 h: under 50 mL every 3rd day; 50 to 100 mL every 2nd day; 100 to 150 mL daily |
+Note: Infants need much smaller doses.
+
+! Prescribe colistin in international units. 125,000 IU equals 10 mg of colistimethate sodium or about 4 mg of colistin base. Labels differ in the unit they use, and confusing colistimethate with colistin base gives more than twice the intended dose. [v42_ema_colistin,nm_colomycin]
+verify: The 2017 Infectious Diseases Society of America guideline allows 10 to 14 days for some infections. Agree the length with microbiology.
+verify: The colistin dose follows the European Medicines Agency (2014): 125,000 IU once a day in adults. Read the units on the vial before prescribing.

@@ -1,0 +1,38 @@
+title: Guillain-Barré syndrome
+group: Neurology & stroke
+summary: Diagnosis, the risk of ventilation, one course of immunoglobulin or plasma exchange, autonomic care, pain, and how to explain recovery.
+keywords: gbs, guillain barre, aidp, amsan, miller fisher, egris, egos, 20/30/40, vital capacity, ivig, plasma exchange, plex, autonomic, a-cidp, trf
+drugs: ivig, gabapentin, enoxaparin, heparin
+---
+Guillain-Barré syndrome is an acute immune-mediated polyradiculoneuropathy, often within 4 weeks of a respiratory or intestinal infection. Weakness ascends symmetrically, reflexes are lost and the lowest point is reached within 4 weeks. Variants include Miller Fisher syndrome (ophthalmoplegia, ataxia and areflexia) and the axonal forms, which are commoner in Asia. [ean_gbs,nl_bradley]
+
+The diagnosis is mainly clinical. CSF protein is raised with a normal cell count, but both can be normal in the first week, and that must not delay treatment. More than 50 cells/µL suggests another cause such as HIV, Lyme disease or malignancy. Nerve conduction studies separate demyelinating from axonal forms. [ean_gbs]
+
+# Predicting respiratory failure
+About a quarter of patients need ventilation. On admission use EGRIS, which rises with a short time from onset to admission, with facial or bulbar weakness and with a low MRC sum score. [p4_walgaard2010,ean_gbs] Then follow the trend at the bedside.
+
+Table: Warning signs for ICU [p4_lawn2001,ean_gbs]
+| Sign | Threshold |
+| Vital capacity | Below 20 mL/kg |
+| Maximal inspiratory pressure | Weaker than -30 cmH2O |
+| Maximal expiratory pressure | Below 40 cmH2O |
+| Bulbar weakness | Cannot swallow or clear secretions |
+| Autonomic instability | Arrhythmia or labile BP |
+
+# Treatment
+Treat every patient who cannot walk unaided, and consider treatment in those who can walk but are worsening quickly. Give intravenous immunoglobulin 0.4 g/kg daily for 5 days within 2 weeks of onset, or plasma exchange (12 to 15 L in 4 or 5 exchanges over 1 to 2 weeks) within 4 weeks. [ean_gbs] They are equally effective. Immunoglobulin is easier to give, and plasma exchange is often cheaper in India.
+
+Corticosteroids are not recommended. Immunoglobulin after plasma exchange adds no benefit. A second course in patients with a poor prognosis did not improve outcome and caused more serious adverse events, mainly thrombosis. [ean_gbs,p4_sidgbs]
+
+About 1 in 10 patients improves and then worsens again within 8 weeks. This treatment-related fluctuation is usually treated with another course. Three or more fluctuations, or worsening after 8 weeks, suggests chronic inflammatory demyelinating polyneuropathy of acute onset, which does respond to corticosteroids. [ean_gbs]
+
+# General care
+Autonomic failure causes labile blood pressure, arrhythmia, ileus and urinary retention, and is a major cause of death. Monitor the ECG and blood pressure continuously. Use short-acting drugs in small doses, because responses are exaggerated, and be ready for bradycardia during tracheal suction. [ean_gbs]
+
+Give prophylaxis against venous thromboembolism until the patient walks. Test swallowing, protect the eyes when the face is weak, turn the patient and start physiotherapy early. Pain can be severe and can come before weakness. Gabapentin, a tricyclic drug or carbamazepine may help. [ean_gbs] The patient is fully conscious even when completely paralysed, so explain each step and set up a way to communicate.
+
+# Prognosis
+Most patients walk again within 6 months, but fatigue and distal weakness can last for years, and about 1 in 20 dies. Older age, preceding diarrhoea, severe weakness and rapid onset predict a slower recovery. EGOS and the GBS disability scale help in talking to the family. [ean_gbs]
+
+! Avoid suxamethonium during the illness and for months afterwards.
+verify: The drugs for pain come from the good practice points of the 2023 European guideline.

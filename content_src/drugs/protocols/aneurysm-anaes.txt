@@ -1,0 +1,37 @@
+title: Anaesthesia for aneurysm clipping
+group: Neuro anaesthesia
+summary: Controlling transmural pressure before the clip, brain relaxation, temporary clipping, and a rehearsed plan for rupture, including adenosine.
+keywords: aneurysm clipping, aneurysm surgery, temporary clip, intraoperative rupture, adenosine, flow arrest, transmural pressure, ihast, burst suppression, neuroanaesthesia
+drugs: adenosine, propofol, thiopental, mannitol, nimodipine, indocyanine-green, esmolol
+---
+The pressure across the aneurysm wall is mean arterial pressure minus intracranial pressure. A surge in blood pressure or a sudden fall in intracranial pressure can therefore rupture it. After subarachnoid haemorrhage, autoregulation is also impaired, so a fall in blood pressure causes ischaemia. The safe range is narrow until the clip is on.
+
+# Before surgery
+Record the clinical grade, because poor-grade patients have raised pressure and less reserve. Look for the systemic effects of the haemorrhage:
+- Stunned myocardium, ECG changes and pulmonary oedema.
+- Hyponatraemia and hypovolaemia.
+- Vasospasm, when surgery is late.
+
+ECG changes alone rarely justify delay, since early treatment prevents rebleeding. Continue nimodipine. Have crossmatched blood in theatre.
+
+# Before the clip is on
+Place the arterial line before induction when the patient can tolerate it. Prevent hypertension at laryngoscopy, pin insertion, incision and dural opening with extra opioid, propofol or a short-acting beta blocker given beforehand. Avoid hypotension just as carefully. [p4_priebe2007]
+
+Mannitol, CSF drainage and moderate hypocapnia help the surgeon. Do not drain CSF quickly before the dura is open, because it raises transmural pressure. [p4_priebe2007] Keep glucose and temperature normal. Cooling to 33 °C did not improve outcome in the IHAST trial. [p4_ihast]
+
+# Temporary clipping
+Stopping flow in the parent artery makes the aneurysm soft, but creates ischaemia downstream. Raise blood pressure to normal or slightly above to support collateral flow, note the time aloud, and tell the surgeon every few minutes. Many surgeons keep each period under about 10 minutes. Some units use propofol or thiopental to produce burst suppression, without proven benefit. [p4_priebe2007] Motor and somatosensory evoked potentials detect ischaemia early.
+
+# If the aneurysm ruptures
+Say it aloud, because the team must act together. [p4_priebe2007]
+1. Call for help, give 100% oxygen and start volume and blood.
+2. Lower mean arterial pressure briefly to about 50 to 60 mmHg if the surgeon cannot see, or use adenosine.
+3. The surgeon applies suction and a temporary or permanent clip.
+4. As soon as a temporary clip is on, raise blood pressure again to support collateral flow.
+5. Watch for brain swelling, and plan CT and intensive care.
+
+Adenosine 0.3 to 0.4 mg/kg of ideal body weight as a rapid central bolus stops or greatly slows the circulation for just under a minute. In one series a median dose of 0.34 mg/kg gave about 57 seconds of profound hypotension. [p4_guinn2011] Place external pacing and defibrillation pads before the operation. Avoid it in severe asthma, and in significant coronary disease or heart block.
+
+# After the clip
+Restore normal pressure, then allow it to run slightly high if vasospasm is a risk. Wake a good-grade patient in theatre for examination. A new deficit needs immediate CT and angiography, because a clip on a perforator or parent vessel can sometimes be adjusted in time.
+verify: Pressure targets, the limit for temporary clipping and contraindications to adenosine reflect common practice and not trial evidence.

@@ -1,0 +1,35 @@
+title: Glioblastoma, low-grade glioma and CNS lymphoma
+group: Perioperative neurosurgery
+summary: The surgical aim, radiotherapy and temozolomide schedules, treatment in older patients and at recurrence, and why lymphoma is biopsied before corticosteroids.
+keywords: glioblastoma, gbm, glioma, stupp, temozolomide, mgmt, idh, 5-ala, aminolevulinic acid, fluorescence guided surgery, radiotherapy, pcnsl, cns lymphoma, methotrexate, bevacizumab
+drugs: temozolomide, aminolevulinic-acid, bevacizumab, methotrexate, dexamethasone, co-trimoxazole, leucovorin, lomustine, vincristine, vorasidenib
+---
+The surgeon sets up everything that follows. Tissue decides the diagnosis, because the 2021 WHO classification rests on IDH mutation, 1p/19q codeletion and other molecular markers as much as on histology. Send enough tissue, and send part of it fresh or frozen when the laboratory asks. Obtain MRI within 72 hours of surgery to record the residual tumour, before postoperative enhancement confuses the picture.
+
+# Glioblastoma
+Resect as much enhancing tumour as is safe. A new deficit shortens survival, so function comes before the extent of resection. Fluorescence with 5-aminolevulinic acid raised the rate of complete resection of enhancing tumour from 36% to 65%, and improved progression-free survival at 6 months. [p4_stummer2006]
+
+Radiotherapy with temozolomide, followed by six cycles of temozolomide, raised median survival from 12.1 to 14.6 months. [p4_stupp2005,p4_eano_glioma] Patients whose tumour has a methylated MGMT promoter benefit most. [p4_eano_glioma]
+
+Table: Stupp protocol [p4_stupp2005]
+| Phase | Treatment |
+| Concurrent (6 weeks) | Radiotherapy 60 Gy in 30 fractions + temozolomide 75 mg/m2 daily |
+| Break | 4 weeks |
+| Adjuvant (6 cycles) | Temozolomide 150 mg/m2 days 1–5 of each 28-day cycle, rising to 200 mg/m2 from cycle 2 if tolerated |
+Note: Pneumocystis prophylaxis during concurrent treatment; check blood counts before each cycle.
+
+In patients aged 65 and over, a shorter course of 40 Gy in 15 fractions with temozolomide improved survival compared with radiotherapy alone. [p4_perry2017] In frail patients, radiotherapy alone, temozolomide alone when MGMT is methylated, or supportive care may be better. At recurrence, consider a second operation in selected patients. Lomustine 130 mg/m² as a single oral dose every 6 weeks is a standard drug. Its marrow suppression is delayed to 4 to 6 weeks. [r5_gleostine,p4_eano_glioma] Enhancement that increases within about 3 months of radiotherapy may be pseudoprogression, so repeat the MRI before changing treatment.
+
+# Astrocytoma and oligodendroglioma with IDH mutation
+Resect as much as is safe. For grade 2 tumours after surgery alone, vorasidenib 40 mg once daily delayed progression and the next treatment. [r5_indigo,r5_voranigo] Higher-risk tumours receive radiotherapy with chemotherapy. PCV (procarbazine, lomustine and vincristine) with radiotherapy is well established in oligodendroglioma. [p4_eano_glioma]
+
+# Primary CNS lymphoma
+Suspect it with a deep, periventricular, uniformly enhancing lesion that restricts diffusion, especially in an older or immunosuppressed patient. Unless herniation threatens, do not give corticosteroids before the biopsy, because the lesion can disappear and hide the diagnosis. Stereotactic biopsy is the operation. Resection has no established benefit. [p4_eano_pcnsl] Fit patients receive chemotherapy based on high-dose methotrexate, at least 3 g/m², then consolidation. Test for HIV, and examine the eyes for lymphoma. [p4_eano_pcnsl]
+
+Leucovorin rescue is essential after high-dose methotrexate. The US leucovorin label gives 15 mg every 6 hours, starting 24 hours after the infusion begins, until methotrexate is below 0.05 micromol/L. [r6_leucovorin]
+
+! Vincristine and leucovorin must never be given intrathecally. Intrathecal vincristine is almost always fatal, so supply it in an infusion bag and store it away from intrathecal drugs. [r7_vincristine,r6_leucovorin]
+
+# Supportive care
+Use dexamethasone at the lowest dose that controls symptoms, and taper it after surgery. Treat seizures, but do not continue prophylaxis in patients who have never had one. Prevent venous thromboembolism, which is very common in glioma. Discuss goals of care and driving early, while the patient can still take part.
+verify: The timing of postoperative MRI, pseudoprogression and supportive care follow standard neuro-oncology practice.

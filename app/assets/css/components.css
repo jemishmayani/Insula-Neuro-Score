@@ -1692,3 +1692,59 @@ table.breakdown.outcomes { border-collapse: separate; border-spacing: 0; }
 .as-level small { display: block; margin-top: 2px; font-size: var(--text-xs); line-height: 1.3; color: var(--color-text-muted); }
 .as-thumb { flex: none; width: 42px; height: 52px; padding: 3px; background: var(--scan-bg); border-radius: 8px; }
 .as-thumb .as-reg { stroke: none; fill: none; } .as-thumb .as-reg.is-hl { fill: var(--brand-gold); }
+
+/* ================= v0.42 article pages: protocols, drugs and exam notes =================
+   Reading pages are set like a page of a good textbook: one white sheet, running text at a comfortable size, clear
+   headings, tables on hairlines. No boxes, no bullets where a sentence reads better, one amber rule for a caution. */
+.calm .art-page { display: block; margin: calc(-1 * var(--space-4)) calc(-1 * var(--calm-bleed)) 0; padding: 0 var(--space-5) var(--space-6); background: var(--color-surface); }
+.calm .art-page .phead { margin: 0; padding: var(--space-6) 0 var(--space-4); border-bottom: 0; }
+.art-page .phead .phead-k { color: var(--color-link); font-weight: 600; }
+.art-page .phead .phead-t { font-size: 1.625rem; }
+.art-page .phead .phead-s { font-size: var(--text-md); line-height: 1.45; }
+.art-page .jumpbar { margin: 0 calc(-1 * var(--space-5)); padding: 0 var(--space-5); background: var(--color-surface); border-top: var(--border-width) solid var(--color-rule); }
+.art { padding-top: var(--space-4); font-size: var(--text-md); line-height: 1.65; color: var(--color-text); overflow-wrap: break-word; }
+.art > *, .art p { margin: 0; min-width: 0; }
+.art p + p, .art p + .art-table, .art .art-table + p, .art ul + p, .art ol + p, .art .art-warn + p { margin-top: var(--space-4); }
+.art .art-h { margin: var(--space-8) 0 var(--space-2); font-family: var(--font-display); font-weight: 600; font-size: 1.1875rem; line-height: 1.3; color: var(--color-text);
+  scroll-margin-top: calc(var(--appbar-height) + var(--jumpbar-height) + var(--space-3)); }
+.art > .art-h:first-child { margin-top: 0; }
+.art ul, .art ol { margin: var(--space-2) 0 0; padding: 0; list-style: none; display: grid; gap: 0.4rem; }
+.art .art-h + ul, .art .art-h + ol { margin-top: var(--space-3); }
+.art li { position: relative; padding-left: 1.5rem; min-width: 0; }
+.art ul > li::before { content: ""; position: absolute; left: 0.3rem; top: 0.7em; width: 0.375rem; height: 0.375rem; border-radius: 50%; background: var(--color-link); }
+.art ol { counter-reset: step; }
+.art ol > li { counter-increment: step; padding-left: 1.875rem; }
+.art ol > li::before { content: counter(step) "."; position: absolute; left: 0; top: 0; min-width: 1.4rem; font-weight: 600; color: var(--color-link); font-variant-numeric: tabular-nums; }
+.art-warn { margin: var(--space-5) 0 0; padding: 2px 0 2px var(--space-4); border-left: 3px solid var(--brand-gold); }
+.art .art-warn + .art-h { margin-top: var(--space-8); }
+.art .art-warn p + p { margin-top: var(--space-3); }
+/* tables: a title, a firm rule above and below, hairlines between rows */
+.art .art-table { margin: var(--space-5) 0 0; }
+.art-table figcaption { margin-bottom: var(--space-2); font-weight: 600; line-height: 1.4; }
+.art-table .table-scroll { border: 0; border-radius: 0; border-top: 2px solid var(--color-border-strong); border-bottom: 2px solid var(--color-border-strong); }
+.art-table table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; line-height: 1.45; }
+.art-table th, .art-table td { padding: var(--space-2) var(--space-3) var(--space-2) 0; text-align: left; vertical-align: top; border-bottom: var(--border-width) solid var(--color-rule); overflow-wrap: normal; word-break: normal; }
+.art-table th:last-child, .art-table td:last-child { padding-right: 0; }
+.art-table tbody tr:last-child > * { border-bottom: 0; }
+.art-table thead th { font-size: var(--text-sm); font-weight: 600; color: var(--color-text-muted); vertical-align: bottom; }
+.art-table tbody th { font-weight: 600; }
+.art-table .art-note, .art-note { margin: var(--space-2) 0 0; font-size: var(--text-sm); line-height: 1.5; color: var(--color-text-muted); }
+@media (max-width: 640px) {
+  .art-table.is-stack thead { display: none; }
+  .art-table.is-stack table, .art-table.is-stack tbody, .art-table.is-stack tr, .art-table.is-stack tbody th { display: block; }
+  .art-table.is-stack tr { padding: var(--space-3) 0; border-bottom: var(--border-width) solid var(--color-rule); }
+  .art-table.is-stack tr:last-child { border-bottom: 0; }
+  .art-table.is-stack tbody th { padding: 0 0 2px; border: 0; }
+  .art-table.is-stack td { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: var(--space-3); padding: 2px 0; border: 0; }
+  .art-table.is-stack td::before { content: attr(data-label); font-size: var(--text-sm); line-height: 1.6; color: var(--color-text-muted); }
+}
+.art-tool .drug-tool, .calm .art-tool .drug-tool { border: 0; padding: 0; background: none; }
+/* the end of the page: related pages, points to verify and sources, folded */
+.art-end { margin-top: var(--space-8); }
+.art-end .acc-group { background: none; border: 0; border-top: var(--border-width) solid var(--color-rule); border-bottom: var(--border-width) solid var(--color-rule); border-radius: 0; box-shadow: none; }
+.art-end details.acc > summary { padding-left: 0; padding-right: 0; font-weight: 600; }
+.art-end .acc-body { padding-left: 0; padding-right: 0; }
+@media (min-width: 840px), (orientation: landscape) and (min-width: 560px) and (max-height: 560px) {
+  .calm .art-page { margin-top: 0; padding: 0 var(--space-8) var(--space-8); border: var(--border-width) solid var(--color-rule); border-radius: var(--radius-md); }
+  .art-page .jumpbar { margin: 0 calc(-1 * var(--space-8)); padding: 0 var(--space-8); }
+}

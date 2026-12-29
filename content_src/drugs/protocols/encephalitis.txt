@@ -1,0 +1,31 @@
+title: Encephalitis: herpes simplex and autoimmune
+group: Neurology & stroke
+summary: Aciclovir at once for suspected encephalitis, and early immunotherapy for autoimmune encephalitis once infection is excluded.
+keywords: encephalitis, hsv, herpes simplex encephalitis, hsve, aciclovir, acyclovir, autoimmune encephalitis, anti-nmdar, nmda, lgi1, limbic encephalitis, ivmp, ivig, plex, rituximab, norse
+drugs: aciclovir, methylprednisolone, ivig, rituximab, cyclophosphamide
+---
+Encephalitis is suspected when altered consciousness, behaviour or personality lasts more than a day with fever, seizures, focal signs or an abnormal CSF, EEG or MRI. Two treatable causes matter most: herpes simplex virus and autoimmune disease.
+
+# Herpes simplex encephalitis
+Aciclovir 10 mg/kg IV every 8 hours starts as soon as encephalitis is suspected, without waiting for the scan or the lumbar puncture. [ab_idsa_enceph,ab_aciclovir_pi] The virus damages the temporal lobes, insula and orbitofrontal cortex, often on one side more than the other. MRI is the most sensitive imaging, and the EEG may show lateralised periodic discharges. [nl_abn_enc] CSF usually shows lymphocytes, a raised protein and a normal glucose.
+
+Diagnosis rests on HSV PCR in the CSF, which can be negative in the first few days. If suspicion remains high, continue aciclovir and repeat the lumbar puncture. Confirmed disease is treated for 14 to 21 days. [ab_idsa_enceph] In obesity, calculate the dose on ideal body weight. Aciclovir can crystallise in the renal tubules, so keep the patient well hydrated, infuse each dose over at least an hour and adjust for renal function. [ab_aciclovir_pi]
+
+A relapse some weeks after herpes encephalitis is often immune-mediated. About a quarter of patients develop autoimmune encephalitis, mainly with NMDA receptor antibodies, within 3 months. [nl_armangue]
+
+# Autoimmune encephalitis
+The 2016 international criteria of Graus and colleagues allow a diagnosis of possible autoimmune encephalitis before antibody results. They require onset over less than 3 months of memory loss, altered mental state or psychiatric symptoms, at least one of new focal signs, unexplained seizures, CSF pleocytosis or suggestive MRI changes, and reasonable exclusion of other causes. [p3_graus2016] Some patterns are recognisable at the bedside. NMDA receptor encephalitis affects mainly young women and children, with psychosis, orofacial dyskinesia, seizures and autonomic instability. LGI1 encephalitis affects older adults, with brief faciobrachial dystonic seizures and hyponatraemia. [p3_graus2016]
+
+Once infection is excluded and the suspicion is strong, start immunotherapy without waiting for antibodies. [p3_abboud2021]
+
+Table: First-line immunotherapy (adults) [p3_abboud2021]
+| Treatment | Dose |
+| IV methylprednisolone | 1 g/day for 3–7 days |
+| IVIg | 2 g/kg over 2–5 days |
+| Plasma exchange | 5–10 sessions, every other day |
+Note: Combined first-line therapy from the start may be considered in severe cases such as NORSE or severe anti-NMDA receptor encephalitis.
+
+If there is no improvement after the first agent, add immunoglobulin or plasma exchange. If there is still no response 2 to 4 weeks after combined first-line treatment, consider rituximab, or cyclophosphamide when cell-mediated disease is suspected. [p3_abboud2021] Severe disease may justify combined treatment from the start. Look for a tumour in every patient, including an ovarian teratoma by pelvic ultrasound or MRI in NMDA receptor encephalitis, because removing it is part of treatment. [p3_abboud2021,p3_graus2016]
+
+Seizures are treated in the usual way, but antiseizure drugs alone do not control autoimmune encephalitis.
+verify: The time for repeating a negative HSV PCR, often 3 to 7 days, is summarised. Check it in the guideline.

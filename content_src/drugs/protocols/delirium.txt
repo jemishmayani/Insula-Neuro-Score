@@ -1,0 +1,36 @@
+title: Delirium and agitation
+group: Neurocritical care
+summary: Looking for the cause, protecting sleep and movement, and keeping drugs for distress or danger.
+keywords: delirium, agitation, confusion, cam-icu, haloperidol, quetiapine, dexmedetomidine, antipsychotic
+drugs: haloperidol, quetiapine, dexmedetomidine, olanzapine
+---
+Delirium is an acute, fluctuating disturbance of attention and awareness. The quiet, withdrawn form is commoner than the agitated form and is often missed. Screen every shift with CAM-ICU or ICDSC. [op_padis] In a neurosurgical patient, a new focal sign, a change in the pupils or a fall in the GCS is not delirium until the scan and the sodium are known to be unchanged. Aphasia and non-convulsive seizures are the other two common mistakes.
+
+# Causes to check
+Work through these in every patient:
+- Pain, a full bladder or constipation.
+- Hypoxia, hypercapnia or hypotension.
+- Infection.
+- Dehydration, and abnormal sodium, glucose or calcium.
+- Withdrawal of alcohol, benzodiazepines or opioids.
+- Loss of sleep, and missing glasses or hearing aids.
+- Medicines, above all benzodiazepines, anticholinergic drugs, opioids, levetiracetam and dexamethasone.
+
+# Care that helps every patient
+Restore glasses and hearing aids, keep a clear day and night, remove catheters and restraints, and involve the family. Early, more active mobilisation is suggested for adults in intensive care, and melatonin is suggested for sleep and delirium. [ga_padis2025]
+
+# Drugs
+The 2025 Society of Critical Care Medicine guideline makes no recommendation for or against antipsychotics as treatment for delirium. The 2018 version suggested against routine use. [ga_padis2025,op_padis] Short-term use is reasonable when anxiety, hallucinations or agitation distress the patient or put anyone in danger. [op_padis] In a small trial, quetiapine 50 mg every 12 hours with haloperidol as needed shortened the time to first resolution of delirium. [icu_devlin2010] Dexmedetomidine is suggested when agitation prevents weaning or extubation in a ventilated adult. [op_padis]
+
+Table: Doses (adults) [icu_haloperidol_uk,icu_devlin2010,ga_dexmed_uk]
+| Drug | Dose | Limit |
+| Haloperidol (UK licence) | 1–10 mg IM; repeat at 2–4 h intervals | 10 mg/day; 5 mg/day in older adults |
+| Quetiapine (trial regimen) | 50 mg every 12 h, up 50 mg a day | 200 mg every 12 h |
+| Dexmedetomidine | 0.2–1.4 mcg/kg/h (UK SmPC) | No loading dose |
+
+Olanzapine is an off-label alternative. It must never be injected together with a parenteral benzodiazepine, because of the risk of cardiorespiratory depression. [r7_zyprexa] Start older patients at the lowest dose and review the drug every day, so that it is not continued after discharge by accident.
+
+! Antipsychotics prolong the QT interval. Check the ECG, potassium and magnesium. Intravenous haloperidol needs ECG monitoring.
+! Avoid haloperidol in Parkinson's disease and dementia with Lewy bodies.
+! Benzodiazepines worsen delirium, except when the cause is alcohol or benzodiazepine withdrawal, where they are the treatment.
+verify: The wording on antipsychotics is summarised from the guideline.

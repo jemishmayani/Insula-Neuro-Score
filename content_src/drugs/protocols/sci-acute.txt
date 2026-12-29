@@ -1,0 +1,34 @@
+title: Acute spinal cord injury and autonomic dysreflexia
+group: Neurocritical care
+summary: Early decompression, blood pressure targets in the first week, the disagreement about methylprednisolone, and how to stop a dysreflexic crisis.
+keywords: sci, spinal cord injury, spinal injury, asia, map target, nascis, methylprednisolone, decompression, autonomic dysreflexia, ad, neurogenic shock, tetraplegia, quadriplegia, paraplegia
+drugs: methylprednisolone, noradrenaline, hydralazine, lidocaine, enoxaparin, nifedipine
+---
+Immobilise the spine, support ventilation and pressure, and record the neurological level and the ASIA Impairment Scale grade with an examination that includes perianal sensation and voluntary anal contraction. Spinal shock, the temporary loss of all reflexes and tone below the lesion, can make an incomplete injury look complete. The return of the bulbocavernosus reflex marks its end, and prognosis is not given before then. [nc_ditunno,nc_oxford]
+
+# Decompression
+Adults with an acute injury at any level are offered decompressive surgery within 24 hours. In STASCIS, decompression within 24 hours of a cervical injury gave a two-grade improvement at 6 months in 19.8%, against 8.8% after later surgery. There is not enough evidence to set an even earlier target. [p3_fehlings2024,ns_stascis]
+
+# Circulation and breathing
+Injuries above about T6 remove sympathetic outflow and cause neurogenic shock, with hypotension, bradycardia and warm peripheries. Exclude haemorrhage before accepting this explanation. Treat with fluid, then noradrenaline, and atropine for symptomatic bradycardia. [nc_oxford]
+
+AANS/CNS 2013 advised a mean arterial pressure of 85 to 90 mmHg for the first 7 days. The 2024 AO Spine guideline suggests at least 75 to 80 mmHg and not above 90 to 95 mmHg, for 3 to 7 days. [va_ryken2013,va_kwon2024] Injuries at C3 to C5 threaten the diaphragm. Vital capacity is measured repeatedly in every cervical injury, and intubation is planned before the patient tires. [nc_oxford]
+
+Prophylaxis against venous thromboembolism starts once bleeding is controlled, within 72 hours of injury. [icu_ncs_vte]
+
+! Suxamethonium is contraindicated after the first 48 to 72 hours, because denervated muscle can release enough potassium to cause cardiac arrest.
+
+# Methylprednisolone
+Guidelines disagree. AANS/CNS 2013 recommends against it. AO Spine 2017 suggests a 24-hour high-dose infusion as an option when it is started within 8 hours of injury, and advises against starting later or continuing for 48 hours. [p3_hurlbert2013,aospine] If your unit uses it, the NASCIS schedule is a bolus of 30 mg/kg IV over 15 minutes, a pause of 45 minutes, and then 5.4 mg/kg/h for 23 hours. [aospine]
+
+# Autonomic dysreflexia
+Once spinal shock has passed, a patient with an injury at T6 or above can develop sudden severe hypertension in response to a stimulus below the lesion, usually a full bladder or bowel. Systolic pressure rises more than 20 mmHg above the patient's own baseline, with headache, flushing and sweating above the level and often a reflex bradycardia. [p3_krassioukov2021,nc_oxford] Untreated, it can cause intracranial haemorrhage or seizures.
+
+1. Sit the patient up, lower the legs, and loosen clothing and binders.
+2. Measure blood pressure every 1 to 2 minutes until it is stable.
+3. Catheterise the bladder using 2% lidocaine gel, or check an existing catheter for kinks and blockage.
+4. Check for faecal loading after applying anaesthetic gel.
+5. If systolic pressure stays at 150 mmHg or more, give a rapid, short-acting drug such as nitrate paste, nifedipine or hydralazine. Ask about sildenafil or similar drugs before giving a nitrate.
+6. Continue to monitor for at least 2 hours after it settles, and watch for hypotension.
+
+These steps follow the 2021 guideline of the Consortium for Spinal Cord Medicine. [p3_krassioukov2021]

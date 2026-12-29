@@ -57,12 +57,6 @@
     return out + esc(text.slice(last));
   }
   function resetLinks() { LINKED = {}; }
-  /* The words before a leading colon ("Before surgery: …") become a run-in head, so a list of points can be scanned. */
-  function rich(text, self) {
-    var html = lk(text, self), lead = /^[A-Z][^:.;]{2,42}:\s/.test(text), at = lead ? html.indexOf(": ") : -1;
-    return at > 0 ? '<strong class="lead">' + html.slice(0, at) + "</strong> " + html.slice(at + 2).replace(/^[a-z]/, function (c) { return c.toUpperCase(); }) : html;
-  }
-
   /* ---------------- shared pieces ---------------- */
   var ALERT_LABEL = { high_alert: "High-alert medicine", lasa: "Look-alike name", route: "Wrong-route danger", boxed: "Boxed warning", pregnancy: "Pregnancy risk", dose_unit: "Dose-unit confusion" };
   function alertChips(m) {
@@ -142,8 +136,7 @@
 
   /* ---------------- search ---------------- */
   function hay(t) {
-    if (!t._hay) t._hay = [t.title, t.summary, t.group].concat(t.keywords).concat(t.points.map(function (p) { return p.text; }))
-      .concat(t.tables.map(function (tb) { return tb.rows.map(function (r) { return r.join(" "); }).join(" "); })).join(" | ").toLowerCase();
+    if (!t._hay) t._hay = [t.title, t.summary, t.group].concat(t.keywords, UI.articleText(t.body)).join(" | ").toLowerCase();
     return t._hay;
   }
   function match(q) { q = String(q || "").trim().toLowerCase(); return q && DATA ? DATA.topics.filter(function (t) { return hay(t).indexOf(q) >= 0; }) : []; }
@@ -214,39 +207,25 @@
   }
 
   /* ---------------- protocol pages ---------------- */
-  function refs(t) {
-    var order = [];
-    function add(list) { (list || []).forEach(function (s) { if (order.indexOf(s) < 0) order.push(s); }); }
-    t.points.forEach(function (p) { add(p.src); }); t.tables.forEach(function (tb) { add(tb.src); }); add(t.src);
-    return order;
-  }
-  function cite(list, order) { return UI.Cite(list, order, DATA.sources); }
-  function checkNote(txt) { return txt ? '<details class="drug-check"><summary>Point to verify</summary><p>' + esc(txt) + "</p></details>" : ""; }
-  function table(tb, order) {
-    LINKED = {};   // a table is read on its own: every drug it names is a link, even when the text above linked it already
-    return '<figure class="drug-table' + (tb.cols.length >= 4 ? " is-stack" : "") + '"><figcaption>' + UI.Glue(esc(tb.title), cite(tb.src, order)) + '</figcaption><div class="table-scroll"><table><thead><tr>' +
-      tb.cols.map(function (c) { return '<th scope="col">' + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
-      tb.rows.map(function (r) { return "<tr>" + r.map(function (c, i) { return i ? '<td data-label="' + esc(tb.cols[i]) + '">' + lk(c) + "</td>" : '<th scope="row">' + lk(c) + "</th>"; }).join("") + "</tr>"; }).join("") +
-      "</tbody></table></div>" + (tb.note && !/^Pending pharmacist review\.?$/.test(tb.note) ? '<p class="field-help">' + esc(tb.note) + "</p>" : "") + checkNote(tb.check) + "</figure>";
-  }
   function blk(title, body, cls, id) { return '<section class="blk' + (cls ? " " + cls : "") + '"' + (id ? ' id="' + id + '"' : "") + ">" + (title ? '<h3 class="blk-h">' + esc(title) + "</h3>" : "") + body + "</section>"; }
   function pending(txt) { return '<span class="rv"><span class="rv-dot" aria-hidden="true"></span>' + esc(txt) + "</span>"; }
   function topicBody(t) {
     resetLinks();
-    var order = refs(t);
     var drugs = (t.drugs || []).map(function (id) { return DATA.drugById[id]; }).filter(Boolean);
     var cl = DATA.clusterOf[t.id], sibs = cl ? cl.topics.filter(function (id) { return id !== t.id; }) : [];
     var chips = function (ids, href, name) { return ids && ids.length ? '<div class="drug-chips">' + ids.map(function (id) { return chip(href + id, name(id)); }).join("") + "</div>" : ""; };
-    var secs = acc("points", "Key points", '<ul class="acc-list is-points">' + t.points.map(function (p) { return "<li>" + UI.Glue(rich(p.text), cite(p.src, order)) + checkNote(p.check) + "</li>"; }).join("") + "</ul>", true) +
-      (t.tables.length || t.tool ? acc("doses", "Doses and tables", t.tables.map(function (tb) { return table(tb, order); }).join("") +
-        (t.tool ? '<div class="acc-part"><p class="acc-label">' + esc(TOOLS[t.tool].title) + "</p>" + toolHTML(t.tool, true) + '<p class="drug-cross"><a class="xref" href="#/drugs/c/' + esc(t.tool) + '" data-nav>Open the calculator on its own page</a></p></div>' : ""), true) : "") +
-      (t.cautions.length ? acc("cautions", "Cautions", '<ul class="acc-list is-serious">' + t.cautions.map(function (c) { return "<li>" + rich(c) + "</li>"; }).join("") + "</ul>", true) : "") +
-      (drugs.length ? acc("drugs", "Drugs in this protocol", '<div class="drug-chips">' + drugs.map(function (m) { return chip("#/drugs/d/" + m.id, m.name); }).join("") + "</div>", false, drugs.length) : "") +
-      acc("related", "Related pages", labelled("Scores", chips(t.scores, "#/calculate/s/", scoreName)) + labelled("Consent", chips(t.consent, "#/consent/p/", consentName)) +
+    var tool = t.tool ? '<section class="art-tool"><h3 class="art-h">' + esc(TOOLS[t.tool].title) + "</h3>" + toolHTML(t.tool, true) + "</section>" : "";
+    var placed = t.body.some(function (b) { return b.tool; });
+    var art = UI.Article({ body: t.body, order: t.src, sources: DATA.sources, link: function (x) { return lk(x); }, tool: tool,
+      cell: function (x) { return lk(x); } });
+    var secs = acc("related", "Drugs, scores and related pages", labelled("Drugs", chips(drugs.map(function (m) { return m.id; }), "#/drugs/d/", function (id) { return DATA.drugById[id].name; })) +
+        labelled("Scores", chips(t.scores, "#/calculate/s/", scoreName)) + labelled("Consent", chips(t.consent, "#/consent/p/", consentName)) +
         labelled("More in " + (cl ? cl.title.charAt(0).toLowerCase() + cl.title.slice(1) : "this theme"), chips(sibs, "#/drugs/t/", function (id) { return topicShort(DATA.byId[id]); })), false) +
-      acc("sources", "Sources", '<ol class="drug-sources">' + order.map(function (s) { return "<li>" + esc(DATA.sources[s]) + "</li>"; }).join("") + "</ol>" + note(DATA.disclaimer + " Not a prescription."), false, order.length);
-    return '<div class="drug-topic proto acc-page">' + UI.PageHead({ cls: "mono-hero", kicker: "Protocol" + (cl ? " · " + cl.title : ""), title: topicShort(t), sub: topicRest(t), extra: '<p class="phead-lede">' + esc(t.summary) + "</p>",
-        meta: "" }).replace("</header>", '<div class="phead-m">' + pending("Pending pharmacist review") + "<span>" + order.length + " source" + (order.length === 1 ? "" : "s") + "</span></div></header>") + UI.AccGroup(secs) + "</div>";
+      (t.verify.length ? acc("verify", "Points to verify", '<ul class="acc-list">' + t.verify.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>", false, t.verify.length) : "") +
+      acc("sources", "Sources", '<ol class="drug-sources">' + t.src.map(function (s) { return "<li>" + esc(DATA.sources[s]) + "</li>"; }).join("") + "</ol>" + note(DATA.disclaimer + " Not a prescription."), false, t.src.length);
+    return '<div class="drug-topic proto acc-page art-page">' + UI.PageHead({ cls: "mono-hero", kicker: cl ? cl.title : "Protocol", title: topicShort(t), sub: topicRest(t),
+        meta: pending("Pending pharmacist review") + "<span>" + t.src.length + " source" + (t.src.length === 1 ? "" : "s") + "</span>" }) +
+      UI.ArticleJumps(t.body) + art + (tool && !placed ? '<div class="art">' + tool + "</div>" : "") + '<div class="art-end">' + UI.AccGroup(secs, false) + "</div></div>";
   }
   function toolPage(id) {
     var t = TOOLS[id]; if (!t) return null;

@@ -1,0 +1,30 @@
+title: Tetanus in the intensive care unit
+group: Neurocritical care
+summary: Neutralising the toxin, removing its source, controlling spasms, managing autonomic instability, and vaccinating on recovery.
+keywords: tetanus, lockjaw, trismus, risus sardonicus, opisthotonus, tig, tetanus immunoglobulin, metronidazole, magnesium, autonomic dysfunction, ablett
+drugs: tetanus-immunoglobulin, metronidazole, magnesium-sulfate, diazepam, midazolam, morphine
+---
+Tetanospasmin travels along motor nerves to the spinal cord and brainstem, where it blocks the release of GABA and glycine. Loss of this inhibition causes rigidity and spasms, and later uncontrolled sympathetic activity. Trismus is usually the first sign, followed by neck stiffness, dysphagia, risus sardonicus and opisthotonus. [p4_yen2019] The diagnosis is clinical. Consciousness is preserved, so the patient is awake and in pain during spasms.
+
+# First hours
+1. Secure the airway early, because laryngospasm can occur without warning.
+2. Give human tetanus immunoglobulin 500 units IM as a single dose, to neutralise toxin that has not yet entered the nerves. Toxin already inside neurones is not affected, so symptoms may progress for some days.
+3. Control spasms with a benzodiazepine.
+4. Give metronidazole, and debride the wound. [p4_yen2019,r3a_cdc_tetanus]
+Table: Drugs (adults) [r3a_cdc_tetanus,p4_yen2019,p4_thwaites2006]
+| Drug | Dose |
+| Human tetanus immunoglobulin | 500 units IM (CDC); a single dose |
+| Metronidazole | 500 mg IV every 6–8 h for 7–10 days |
+| Magnesium sulphate | Loading 40 mg/kg IV over 30 min, then 2 g/h (Thwaites 2006), adjusted to patellar reflexes and levels |
+| Diazepam or midazolam | Titrated to control spasms |
+
+# Controlling spasms
+Nurse the patient in a quiet, dark room and cluster procedures. Benzodiazepines are the mainstay. Severe spasms need sedation, a neuromuscular blocker and ventilation, often with early tracheostomy. [p4_yen2019] Magnesium sulphate reduced the need for other drugs to control spasms and cardiovascular instability, but not the need for ventilation. [p4_thwaites2006] Check patellar reflexes and serum calcium during the infusion, and stop it if the reflexes disappear.
+
+# Autonomic instability
+Labile blood pressure, tachycardia, fever and sweating usually appear in the second week and are the main cause of death in ventilated patients. Magnesium, deep sedation and morphine help. Beta blockers are not used alone, because sudden cardiac arrest has followed. [p4_yen2019]
+
+# Recovery
+Function returns as new synapses form, so expect 3 to 4 weeks of intensive care, with prophylaxis against venous thromboembolism and a high energy intake. The disease does not give immunity. Start a full course of tetanus toxoid during recovery, in a different limb from the immunoglobulin. [r3a_cdc_tetanus,p4_yen2019]
+verify: The metronidazole regimen and the magnesium infusion are summarised from the review and the trial. Check them with your unit.
+verify: The caution about beta blockers rests on review-level advice.

@@ -1,0 +1,41 @@
+title: Open skull fracture, penetrating injury and CSF leak
+group: Neurocritical care
+summary: Wound care, tetanus, which fractures need surgery, a short antibiotic course for contaminated injuries, and why a closed skull base leak needs none.
+keywords: open fracture, compound depressed fracture, gunshot, missile, penetrating brain injury, csf rhinorrhoea, otorrhoea, skull base fracture, pneumocephalus, antibiotic prophylaxis
+drugs: cefazolin, ceftriaxone, vancomycin, metronidazole, tetanus-immunoglobulin
+---
+These injuries share one risk, which is infection through a breach in the scalp, skull or dura. They differ in who benefits from surgery and antibiotics.
+
+# First steps for every open wound
+Control scalp bleeding, which can be enough to cause shock, especially in a child. Cover the wound with a clean dressing and do not probe it. Leave an impaled object in place until it can be removed in theatre with control of nearby vessels. [v_greenberg11] Give tetanus toxoid, and tetanus immunoglobulin 250 units IM in a different limb when the wound is prone to tetanus and vaccination is incomplete or unknown. [r3a_cdc_tetanus] CT shows the fracture, retained fragments, air and haematoma.
+
+# Open depressed fracture
+An open fracture depressed by more than the thickness of the skull is elevated and debrided early to prevent infection. Non-operative care is reasonable only when none of these is present:
+- Dural penetration.
+- A significant intracranial haematoma.
+- Depression of more than 1 cm.
+- Involvement of the frontal sinus.
+- Gross cosmetic deformity.
+- Wound infection or gross contamination.
+- Pneumocephalus.
+
+The bone can be replaced at the first operation if the wound is not infected. All open depressed fractures receive antibiotics. [ns_depressed2006]
+
+# Penetrating brain injury
+Resuscitate as for any severe head injury. A CT angiogram or DSA is advised when the track passes near the sylvian fissure, supraclinoid carotid, cavernous sinus or a major venous sinus, or when delayed haemorrhage is unexplained, to look for a traumatic aneurysm. [ns_pbi2001] Remove haematomas that cause mass effect, necrotic brain and bone fragments that can be reached safely. Do not chase fragments lodged away from the entry site. A small entry wound without devitalised scalp or a significant intracranial lesion can be cleaned and closed. [ns_pbi2001] Seizure prophylaxis is reasonable for the first week only. The 2026 Brain Trauma Foundation guideline on penetrating injury advises pressure monitoring in severe injury, with intracranial pressure below 22 mmHg and perfusion pressure of 60 to 70 mmHg, on low-level evidence. [ns_btf_pbi2]
+
+# Antibiotics
+The 2024 American Association for the Surgery of Trauma consensus favours a short course of 3 days or less after penetrating brain injury, with cefazolin, and metronidazole added when the wound is grossly contaminated. [v42_aast_abx] Some hospitals use broader cover. The 2022 protocol of a San Francisco trauma centre is given here as an example with doses.
+
+Table: Antibiotics after contaminated skull injury (adults) [v42_aast_abx,v42_zsfg_pbi]
+| Approach | Drugs | Length |
+| AAST 2024 | Cefazolin; add metronidazole if grossly contaminated | 3 days or less |
+| San Francisco protocol 2022 | Ceftriaxone 2 g every 12 h with vancomycin; add metronidazole 500 mg every 8 h if an air sinus is crossed | 24 to 48 h, up to 5 days |
+
+# CSF leak and closed skull base fracture
+Suspect a leak with clear fluid from the nose or ear, a salty taste, or meningitis some time after an injury. Beta-2 transferrin confirms CSF. Glucose testing and the halo sign are unreliable. [v_greenberg11]
+
+Nurse the patient with the head up, and advise against nose blowing, straining and nasal tubes. Most leaks stop within about a week. A leak that persists, recurrent meningitis or a large defect needs repair, which is usually endoscopic in the anterior skull base. [v_greenberg11,ns_youmans]
+
+! Do not give preventive antibiotics for a closed skull base fracture, a CSF leak or pneumocephalus. A Cochrane review found no reduction in meningitis, and the 2024 American Association for the Surgery of Trauma consensus advises against them. Teach the patient and family the symptoms of meningitis and tell them to return at once. [ns_cochrane_bsf,v42_aast_abx]
+verify: The full 2026 penetrating injury guideline was not available. Its targets are taken from the published summary.

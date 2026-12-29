@@ -1,0 +1,25 @@
+title: Anaesthesia for transsphenoidal pituitary surgery
+group: Neuro anaesthesia
+summary: The airway in acromegaly and Cushing's disease, corticosteroid cover, waking without mask pressure, and sodium afterwards.
+keywords: pituitary surgery, transsphenoidal, tss, acromegaly, cushing, difficult airway, nasal packing, diabetes insipidus, steroid cover, neuroanaesthesia
+drugs: hydrocortisone, desmopressin, dexamethasone
+---
+Two things make this operation different. The hormone excess causes systemic disease, and the airway shares its space with the surgeon.
+
+# Before surgery
+Obtain hormone results, and make sure that cortisol and thyroid deficiency have been replaced. Record visual fields and acuity.
+
+In acromegaly, a large tongue, thick soft tissue, a long mandible and narrowing of the larynx make mask ventilation and intubation difficult. Sleep apnoea, hypertension and cardiomyopathy are common. Prepare for a difficult airway, with an awake technique when several features are present, and choose a smaller tube. Check collateral flow to the hand before placing a radial line. Cushing's disease brings hypertension, diabetes, obesity, sleep apnoea, thin skin and osteoporosis, so position the patient with care. [p4_nemergut2005]
+
+# Corticosteroid cover
+Give hydrocortisone when the axis is impaired, or follow the unit's cortisol-guided protocol when it is normal. [p4_nemergut2005,p2_woodcock2020] In Cushing's disease many units withhold it, so that cortisol after surgery shows whether the tumour has been removed. Agree the plan before induction.
+
+# During surgery
+Use a reinforced or preformed oral tube, taped away from the surgeon, and a throat pack that is counted and recorded. Vasoconstrictor on the nasal mucosa can cause severe hypertension and arrhythmia. Deepen anaesthesia or use a vasodilator. Beta blockers can precipitate pulmonary oedema in this setting. [p4_nemergut2005] To bring a suprasellar extension into view, the surgeon may ask for a Valsalva manoeuvre, a brief rise in PaCO2, or saline through a lumbar drain. Venous oozing improves with the head up.
+
+# Waking
+Suction the pharynx and remove the pack. Extubate awake and smoothly, with airway reflexes intact, because the nose is packed. Do not use positive pressure by mask or nasal CPAP, which can force air into the skull. [p4_nemergut2005] Tell a patient with sleep apnoea before surgery that CPAP must wait, and nurse them sitting up with close monitoring.
+
+# Afterwards
+Check visual acuity as soon as the patient wakes, and repeat it. A fall suggests a haematoma and needs urgent imaging and re-exploration. Record urine output hourly and sodium at least daily, for diabetes insipidus and later SIADH. [p4_nemergut2005] Clear fluid from the nose, a salty taste or headache on sitting suggests a CSF leak. Tell the patient not to blow the nose, strain or bend.
+verify: The caution about beta blockers after topical vasoconstrictors and the advice on radial lines in acromegaly follow standard anaesthetic teaching.

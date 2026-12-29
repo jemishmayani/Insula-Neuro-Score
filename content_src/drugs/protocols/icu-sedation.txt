@@ -1,0 +1,31 @@
+title: Sedation and analgesia in the neurological intensive care unit
+group: Neurocritical care
+summary: Treat pain first, sedate as lightly as the brain allows, and sedate deeply only for a stated reason such as raised pressure or status epilepticus.
+keywords: sedation, analgesia, propofol, dexmedetomidine, fentanyl, remifentanil, midazolam, padis, rass, pris, icp
+drugs: propofol, dexmedetomidine, midazolam, ketamine, fentanyl, remifentanil, morphine, pentobarbital
+---
+In a general intensive care unit, light sedation shortens ventilation and lowers delirium. In brain injury there are two competing needs. The neurological examination is the best monitor and requires an awake patient, but deep sedation is itself a treatment for raised intracranial pressure and refractory status epilepticus. Decide each day which applies, and write the target RASS on the chart.
+
+# Order of treatment
+Pain is treated first, with an opioid at the lowest effective dose, and a sedative is added only if it is still needed. The PADIS guideline of the Society of Critical Care Medicine (2018) suggests light sedation in ventilated adults, with propofol or dexmedetomidine rather than a benzodiazepine. The 2025 update of that guideline suggests dexmedetomidine over propofol when light sedation or prevention of delirium is the priority. [op_padis,ga_padis2025]
+
+Short-acting drugs (propofol, remifentanil, dexmedetomidine) are preferred when the examination matters. Pause sedation daily for an examination unless raised pressure or seizures make that unsafe. [op_padis,op_remi_uk] In a patient with intracranial hypertension, an interruption can cause a dangerous rise in pressure and is used selectively. [nc_oxford]
+
+Table: Infusion doses (adults) [d02_diprivan,op_padis,ga_dexmed_uk,op_remi_uk,d02_midazolam_us]
+| Drug | Start | Usual range | Watch |
+| Propofol | 5 mcg/kg/min, up in steps of 5 to 10 | 5 to 50 mcg/kg/min | Hypotension; infusion syndrome above about 4 mg/kg/h for over 48 h |
+| Dexmedetomidine | 0.7 mcg/kg/h, no loading dose (UK SmPC) | 0.2 to 1.4 mcg/kg/h | Bradycardia, hypotension |
+| Fentanyl | Bolus 0.35 to 0.5 mcg/kg | 0.7 to 10 mcg/kg/h | Accumulates in long infusions |
+| Remifentanil | 6 to 9 mcg/kg/h (0.1 to 0.15 mcg/kg/min) | Up to 44 mcg/kg/h (0.74 mcg/kg/min) | No boluses; not beyond 3 days |
+| Midazolam | Load 0.01 to 0.05 mg/kg slowly | 0.02 to 0.1 mg/kg/h | Accumulates; delirium |
+Note: These are sedation doses. The much larger midazolam doses for refractory seizures are on the status epilepticus page.
+
+# Choosing in brain injury
+Propofol is recommended to control intracranial pressure in severe traumatic brain injury, but it has not been shown to improve mortality or 6-month outcome. High-dose barbiturates are kept for pressure that stays high despite maximum medical and surgical treatment. [btf4] Midazolam has less effect on blood pressure but accumulates in fat and in kidney failure, so waking may take days. Ketamine does not raise intracranial pressure in a sedated, ventilated patient with a controlled PaCO2, and it supports the circulation. [ga_cohen2015,nc_oxford]
+
+Every sedative can lower blood pressure and therefore cerebral perfusion pressure. Correct hypovolaemia, have a vasopressor ready, and avoid boluses of propofol in an unstable patient.
+
+! Propofol infusion syndrome presents with unexplained acidosis, a rising lactate and triglycerides, rhabdomyolysis, hyperkalaemia and arrhythmia. Check triglycerides, creatine kinase and lactate during high or prolonged infusions, and stop the drug at the first suspicion.
+! Never give a neuromuscular blocker without adequate sedation and analgesia.
+verify: The use of daily sedation pauses in brain injury is practice guidance. The Society of Critical Care Medicine guideline does not address raised intracranial pressure.
+verify: Check the propofol range against the product you use.

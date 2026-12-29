@@ -1,0 +1,41 @@
+title: Malignant hyperthermia
+group: Neuro anaesthesia
+summary: Recognising it from a rising carbon dioxide, stopping the trigger, dantrolene by the 2024 European schedule, cooling, and follow-up of the family.
+keywords: mh, malignant hyperthermia, malignant hyperpyrexia, dantrolene, ryanodine, ryr1, volatile, suxamethonium, masseter spasm, hypercarbia, etco2, hyperkalaemia, crisis
+drugs: dantrolene, suxamethonium, sevoflurane, insulin-regular, glucose-iv, sodium-bicarbonate, propofol
+---
+Malignant hyperthermia is an inherited disorder of calcium release in skeletal muscle, usually from a variant in the RYR1 gene. Volatile anaesthetics and suxamethonium trigger it. Muscle metabolism rises out of control and causes hypercapnia, acidosis, heat, hyperkalaemia and rhabdomyolysis. A previous uneventful anaesthetic does not exclude it.
+
+# Recognition
+The earliest sign is an unexplained rise in end-tidal carbon dioxide despite increased ventilation, with tachycardia. Rigidity of the masseter or whole body, a rising oxygen requirement and mottled skin follow. High temperature is often late. [p3_hopkins2021,p3_aoa_mh] Light anaesthesia, sepsis, thyroid storm, phaeochromocytoma and serotonin syndrome are the main alternatives. If in doubt, treat, because delay in giving dantrolene costs lives.
+
+# Immediate action
+1. Declare the emergency and call for help. Several people are needed to mix dantrolene.
+2. Stop the volatile agent and suxamethonium. Give 100% oxygen at maximum fresh gas flow, hyperventilate, and insert activated charcoal filters if you have them.
+3. Continue anaesthesia with propofol and a non-depolarising neuromuscular blocker. Finish or abandon the operation. [p3_aoa_mh]
+4. Give dantrolene.
+5. Cool, treat hyperkalaemia, and send blood gas, potassium, creatine kinase and clotting.
+
+# Dantrolene
+The 2024 guideline of the European Malignant Hyperthermia Group gives 2 to 2.5 mg/kg of actual body weight, to a maximum of 300 mg per dose, repeated every 10 minutes until the signs are controlled. There is no fixed maximum. If more than 10 mg/kg is needed, reconsider the diagnosis, but do not withhold it. [na_emhg]
+
+Table: First dose of dantrolene at 2.5 mg/kg [na_emhg,p3_aoa_mh]
+| Weight | Dose | 20 mg vials |
+| 20 kg | 50 mg | 3 |
+| 40 kg | 100 mg | 5 |
+| 60 kg | 150 mg | 8 |
+| 80 kg | 200 mg | 10 |
+| 120 kg or more | 300 mg | 15 |
+Note: Each standard 20 mg vial is mixed with 60 mL of water for injection. Other products differ, so read the label.
+
+The older schedule, still printed in some hospitals, is 2.5 mg/kg and then 1 mg/kg every 10 to 15 minutes to a total of 10 mg/kg. [p3_aoa_mh]
+
+# Supporting treatment
+Cool with ice packs to the groin, axillae and neck, cooling blankets, cold intravenous saline and a cold theatre. Stop at about 38.5 °C to avoid overshoot. Treat hyperkalaemia with calcium, glucose with insulin, and bicarbonate. Keep urine output above 2 mL/kg/h because of myoglobin. [p3_aoa_mh]
+
+! Do not give calcium channel blockers with dantrolene. Together they can cause fatal hyperkalaemia and cardiac arrest. [p3_aoa_mh]
+
+# Afterwards
+Admit to intensive care for at least 24 hours, since signs return in some patients. Watch for compartment syndrome, kidney injury and disseminated intravascular coagulation. Explain the event to the patient and relatives, give written information, and refer them for testing. Until then, treat the whole family as susceptible. [p3_hopkins2021] Safe drugs include propofol, ketamine, opioids, benzodiazepines, nitrous oxide, local anaesthetics and all non-depolarising neuromuscular blockers.
+verify: The follow-up advice is summarised from the 2020 guideline of the Association of Anaesthetists.
+verify: Vial size and dilution depend on the dantrolene product your hospital stocks.

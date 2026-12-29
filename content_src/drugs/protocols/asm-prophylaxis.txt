@@ -1,0 +1,22 @@
+title: Seizure prophylaxis in neurosurgical patients
+group: Perioperative neurosurgery
+summary: Which conditions have guideline support for preventive antiseizure medication, which drug to use, and when to stop.
+keywords: seizure prophylaxis, antiepileptic, anticonvulsant, levetiracetam, phenytoin, post-traumatic seizure
+drugs: levetiracetam, phenytoin
+---
+Prophylaxis means giving an antiseizure drug to a patient who has not had a seizure. An early seizure after a brain injury can raise intracranial pressure and metabolic demand, so a short course is sometimes justified. Long courses expose the patient to sedation, irritability, rash and drug interactions, and have not been shown to prevent later epilepsy. A patient who has had a seizure is receiving treatment, not prophylaxis, and the limits below do not apply.
+
+# Traumatic brain injury
+In Temkin's trial, phenytoin lowered seizures in the first week from 14.2% to 3.6% and had no effect after that. [nc_temkin] On this basis the Brain Trauma Foundation recommends phenytoin for 7 days in severe injury when the benefit is thought to outweigh the risk. In 2016 it found too little evidence to prefer levetiracetam. [btf4]
+
+The 2024 Neurocritical Care Society guideline covers moderate to severe injury. It accepts either giving a drug or giving none. If one is given, it suggests levetiracetam in preference to phenytoin or fosphenytoin, for no longer than 7 days. All of these recommendations are weak. [v42_ncs_sz] In practice many units use levetiracetam 500 mg to 1 g twice daily for 7 days, because it needs no levels and has few interactions.
+
+# Haemorrhage and tumours
+In spontaneous intracerebral haemorrhage, prophylaxis is not recommended for a patient who has had no seizure. [aha_ich] After aneurysmal subarachnoid haemorrhage, a patient who has a new seizure is treated for 7 days. Routine long-term prophylaxis is not recommended. [aha_sah]
+
+In brain metastases, routine prophylaxis is not recommended for a patient who has never had a seizure. [cns_mets] The same principle is applied to glioma. Around a supratentorial craniotomy practice varies, and many units give a drug for about a week after surgery. Agree one policy and write the stop date on the drug chart.
+
+# Practical points
+Levetiracetam can cause irritability, low mood and, rarely, psychosis, which may be mistaken for effects of the brain injury. Phenytoin induces liver enzymes, interacts with many drugs, needs plasma levels and can cause hypotension and arrhythmia when given quickly.
+
+! The commonest error is failing to stop. If no seizure has occurred, the course ends at 7 days, and the discharge summary says so.

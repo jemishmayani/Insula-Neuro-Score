@@ -1,0 +1,53 @@
+title: Spontaneous intracerebral haemorrhage: first hours and surgery
+group: Neurology & stroke
+summary: The bundle of care for the first hours after spontaneous intracerebral haemorrhage, and which patients need surgery or a ventricular drain.
+keywords: ich, intracerebral haemorrhage, intracerebral hemorrhage, hypertensive bleed, interact3, care bundle, cerebellar haematoma, ivh, evd, enrich, mistie, clear iii, craniotomy, ich score
+drugs: labetalol, nicardipine, pcc, vitamin-k, alteplase, insulin-regular, paracetamol
+---
+Haematoma expansion in the first hours is the main treatable cause of early deterioration, so blood pressure control and reversal of anticoagulation start while the scan is being read. In INTERACT3, a bundle that combined early blood pressure lowering, glucose control, treatment of fever and rapid reversal of warfarin improved functional outcome. [p4_interact3] On the first CT, record the volume by the ABC/2 method and the ICH score. Repeat the scan if the patient worsens.
+
+# Blood pressure
+When systolic pressure on arrival is 140 to 220 mmHg, bring it to 130 to 140 mmHg within 30 to 60 minutes of starting treatment. The fall should be smooth and sustained, and pressure should not go below 130 mmHg. [aha_ich26] Above 220 mmHg, go more slowly: either aim gradually for 130 to 140 mmHg, or limit the first fall to less than 30%, to about 160 to 180 mmHg. [aha_ich26] In the long term, a pressure below 130/80 mmHg lowers the risk of another haemorrhage. [aha_ich26]
+
+Table: INTERACT3 bundle targets [p4_interact3]
+| Item | Target |
+| Systolic BP | Below 140 mmHg within 1 h of starting |
+| Glucose | 6.1–7.8 mmol/L without diabetes; 7.8–10.0 mmol/L with diabetes |
+| Temperature | 37.5 °C or lower |
+| Warfarin reversal | INR below 1.5 within 1 h |
+Note: Doses for reversal are on the antithrombotic reversal page.
+
+# Antithrombotic drugs
+A patient taking an anticoagulant should have reversal started within 60 minutes of arrival. The agents and doses are on the reversal page. If the patient takes an antiplatelet drug and is not going for emergency surgery, platelets are not transfused, because transfusion caused harm. [aha_ich26]
+
+# Surgery
+Cerebellar haemorrhage behaves differently from supratentorial haemorrhage, because a small increase in volume can compress the brainstem or obstruct the fourth ventricle. Immediate evacuation, with or without a ventricular drain, is recommended when any of these is present: [aha_ich26,aha_ich]
+- Neurological deterioration.
+- Brainstem compression.
+- Hydrocephalus from obstruction of the ventricles.
+- A volume of 15 mL or more.
+
+For lobar haemorrhage, evidence now supports early removal in a defined group: [aha_ich26,p4_enrich]
+- A volume of 30 to 80 mL.
+- A GCS of 5 to 14.
+- Age under 80.
+- No disability before the haemorrhage.
+
+This rests mainly on the ENRICH trial, which used a minimally invasive approach within 24 hours. For other supratentorial haemorrhage, including deep bleeds and conventional craniotomy, the benefit is uncertain, and MISTIE III did not improve function overall. [aha_ich26,p4_mistie3] Whether decompressive craniectomy improves function is also uncertain. The table gives the group in which it may reduce deaths.
+
+Table: Surgery: who and when (AHA 2026) [aha_ich26]
+| Situation | Option |
+| Lobar, 30–80 mL, GCS 5–14, under 80, mRS 0–1 | Minimally invasive within 24–48 h, or stereotactic craniotomy within 24 h: recommended |
+| Lobar under 100 mL, GCS over 7, getting worse within 48 h | Craniotomy might be considered to save life |
+| Deep, 30–100 mL, under 75, GCS 8–13, NIHSS 10–30, within 72 h | Craniectomy without removing the clot might reduce deaths |
+| Basal ganglia or thalamus: craniotomy | Usefulness uncertain |
+| Cerebellar, 15 mL or more, or worsening, brainstem compression or hydrocephalus | Immediate evacuation: recommended |
+| Large ventricular bleed with reduced consciousness | External ventricular drain: recommended |
+Note: Volumes by ABC/2 or software on the first CT.
+
+An external ventricular drain is recommended for a large ventricular haemorrhage with reduced consciousness. Adding a thrombolytic through the drain within 72 hours is reasonable to reduce deaths when the GCS is above 3 and the parenchymal haemorrhage is under 30 mL. In CLEAR III, alteplase lowered mortality but not disability. [aha_ich26,p4_clear3]
+
+# General care
+Corticosteroids are not given. Intermittent pneumatic compression starts on the day of diagnosis. [aha_ich26,aha_ich] Preventive antiseizure medication is not recommended as a routine, but may be considered when the EEG shows high-risk patterns or the 2HELPS2B score is raised. [aha_ich26] A CT angiogram looks for a vascular malformation, aneurysm, tumour or venous thrombosis, above all in a lobar haemorrhage or a young patient.
+
+! Unless the patient already had limits on treatment, give full care and postpone new do-not-resuscitate orders or withdrawal for at least 48 hours. Early limits raise mortality by themselves. [aha_ich26]

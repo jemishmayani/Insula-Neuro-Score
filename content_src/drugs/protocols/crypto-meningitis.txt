@@ -1,0 +1,35 @@
+title: Cryptococcal meningitis in HIV
+group: Neurocritical care
+summary: CSF cryptococcal antigen for diagnosis, three-drug induction, repeated drainage of CSF for raised pressure, and delayed antiretroviral treatment.
+keywords: cryptococcal, cryptococcus, crypto, hiv, aids, fungal meningitis, crag, india ink, amphotericin, flucytosine, fluconazole, therapeutic lumbar puncture, opening pressure
+drugs: amphotericin-b-liposomal, flucytosine, fluconazole
+---
+Suspect cryptococcal meningitis in anyone with HIV who has headache, fever or confusion. The onset is subacute, and neck stiffness is often absent. Do a prompt lumbar puncture, measure the opening pressure, and send CSF for a rapid cryptococcal antigen test, or India ink if that is not available. [p6_who_crypto]
+
+Raised pressure by itself is not a reason to avoid the lumbar puncture, because drainage is part of the treatment. The contraindications are a clotting disorder, major spinal deformity, and a suspected mass lesion, shown by focal signs other than a sixth nerve palsy or by repeated seizures. Do a CT first when a mass is possible. [p6_who_crypto]
+
+# Antifungal treatment
+
+Table: Treatment phases (adults) [p6_who_crypto]
+| Phase | Regimen | Length |
+| Induction, preferred | Liposomal amphotericin B 10 mg/kg once + flucytosine 25 mg/kg every 6 h + fluconazole 1200 mg daily | 14 days |
+| Consolidation | Fluconazole 800 mg daily | 8 weeks |
+| Maintenance | Fluconazole 200 mg daily | Until CD4 is over 200 and viral load is suppressed on treatment |
+
+Give fluid and check potassium, magnesium, creatinine and haemoglobin during amphotericin treatment, above all with the deoxycholate form. Regimens that contain flucytosine work better, so try to obtain it. When a drug is missing, use the alternatives below. [p6_who_crypto]
+
+Table: If a drug is missing (adults, induction) [p6_who_crypto]
+| Not available | Use instead |
+| Liposomal amphotericin | Amphotericin B deoxycholate 1 mg/kg daily + flucytosine for 7 days, then fluconazole 1200 mg daily for 7 days |
+| Any amphotericin | Fluconazole 1200 mg daily + flucytosine for 14 days |
+| Flucytosine | Liposomal amphotericin 3–4 mg/kg daily + fluconazole 1200 mg daily for 14 days |
+| Both of these | Amphotericin B deoxycholate 1 mg/kg daily + fluconazole 1200 mg daily for 14 days |
+Note: Regimens with flucytosine work better: try to get it.
+
+Children and adolescents receive the same doses of amphotericin and flucytosine per kilogram as adults. Fluconazole is given at 12 mg/kg daily (maximum 800 mg) for induction, 6 to 12 mg/kg daily (maximum 800 mg) for consolidation and 6 mg/kg daily for maintenance. [p6_who_crypto]
+
+# Raised intracranial pressure
+The capsular polysaccharide obstructs CSF absorption, so pressure can be very high with normal ventricles on CT. An opening pressure of 25 cm H2O or more counts as raised. Drain CSF until the pressure is below 20 cm H2O, or has halved if it started very high, and recheck after every 10 mL. Usually 20 to 30 mL is enough. If symptoms persist, repeat the lumbar puncture every day until they settle or the pressure has been normal for at least 2 days. Everyone has an early repeat puncture, even without symptoms. [p6_who_crypto] A patient who needs daily punctures for long should be discussed with neurosurgery for a lumbar drain or shunt.
+
+# Corticosteroids and antiretrovirals
+Corticosteroids are not given as routine during induction. Antiretroviral treatment started at once raises mortality through immune reconstitution, so it is delayed until 4 to 6 weeks after antifungal treatment begins. [p6_who_crypto]

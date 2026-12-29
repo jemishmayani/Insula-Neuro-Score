@@ -1,0 +1,37 @@
+title: Idiopathic intracranial hypertension
+group: Neurology & stroke
+summary: Confirming the diagnosis, protecting sight, weight loss as the main treatment, and the patient whose vision is failing.
+keywords: iih, idiopathic intracranial hypertension, pseudotumor cerebri, benign intracranial hypertension, papilloedema, acetazolamide, iihtt, weight loss, optic nerve sheath fenestration, vp shunt, venous stenting
+drugs: acetazolamide, topiramate
+---
+Idiopathic intracranial hypertension causes headache, transient visual obscurations, pulsatile tinnitus and sometimes diplopia from a sixth nerve palsy, mainly in women with obesity who are of childbearing age. The main danger is permanent visual loss, which can develop without the patient noticing because it begins at the edge of the field. [opd_mollan]
+
+# Diagnosis
+Papilloedema on examination calls for blood pressure measurement and imaging the same day. The diagnosis requires all of these: [opd_mollan]
+- Papilloedema.
+- A normal neurological examination, apart from a sixth nerve palsy.
+- Normal brain imaging, including venography to exclude venous sinus thrombosis.
+- Normal CSF.
+- An opening pressure of 25 cmH2O or more in an adult.
+
+Measure the pressure with the patient lying on the side, relaxed, with the legs extended. An empty sella, flattening of the globes and narrowing of the transverse sinuses support the diagnosis.
+
+Ask about tetracyclines, vitamin A and retinoids, lithium, withdrawal of corticosteroids, anaemia and sleep apnoea. In a man, a child or a patient of normal weight, look harder for a secondary cause.
+
+# Treatment
+Weight loss is the only treatment that alters the disease. Remission usually follows a loss of around 15% of body weight, and in the IIH:WT trial bariatric surgery lowered intracranial pressure more than a community programme. [opd_mollan,p4_iihwt] Raise the subject with care, and offer practical help instead of advice alone.
+
+Acetazolamide with a low-sodium weight-reduction diet improved visual fields modestly in patients with mild visual loss. [opd_iihtt] Many stop because of tingling, fatigue and altered taste, so increase the dose slowly. Topiramate is an alternative when migraine is prominent, with contraception, because it is teratogenic.
+
+Table: Drugs (adults) [opd_iihtt,opd_mollan]
+| Drug | Dose | Notes |
+| Acetazolamide | Start 250–500 mg twice daily; increase as tolerated (IIHTT up to 4 g/day) | Paraesthesia, taste change, kidney stones, acidosis |
+| Topiramate | Titrated from 25 mg daily | Helps weight loss and headache; teratogenic |
+
+Treat headache according to its type, which is usually migraine, and avoid medication overuse. Repeated lumbar punctures are not recommended as treatment, because CSF is replaced within hours and the procedure is unpleasant. [opd_mollan]
+
+# When vision is failing
+Rapid or severe visual loss is an emergency. Refer the same day for CSF diversion, usually a ventriculoperitoneal shunt, or for optic nerve sheath fenestration. A lumbar drain can protect sight for a day or two while surgery is arranged. Venous sinus stenting is an option in selected patients. [opd_mollan]
+
+# Follow-up
+Check visual acuity, colour vision, formal fields and the optic discs at every visit, at intervals set by the degree of papilloedema and field loss. Optical coherence tomography helps to follow the swelling. In pregnancy the same principles apply, but avoid topiramate and weigh acetazolamide with the patient. [opd_mollan]

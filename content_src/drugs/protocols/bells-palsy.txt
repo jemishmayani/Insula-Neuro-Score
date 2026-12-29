@@ -1,0 +1,40 @@
+title: Bell's palsy
+group: Neurology & stroke
+summary: Making sure it is a peripheral palsy, prednisolone within 72 hours, protecting the eye, and who needs imaging or referral.
+keywords: bell's palsy, bells palsy, facial palsy, facial nerve, facial weakness, house-brackmann, prednisolone, valaciclovir, eye care
+drugs: prednisolone, valaciclovir, aciclovir
+---
+Bell's palsy is an acute weakness of one side of the face that reaches its maximum within 72 hours and has no identified cause. [sa_aaohns_bell] Inflammation and swelling of the facial nerve in its narrow bony canal, probably from reactivated herpes simplex, is the usual explanation. Pain behind the ear, altered taste and sensitivity to loud sound are common.
+
+# Is it really peripheral?
+Ask the patient to raise the eyebrows and close the eyes. In a lower motor neurone palsy the forehead is weak. In a stroke it is spared, and the arm or speech is usually affected too. A brainstem lesion can cause a complete facial palsy, so look for diplopia, facial numbness, ataxia and limb weakness.
+
+Look in the ear and mouth for vesicles (Ramsay Hunt syndrome), and feel the parotid. These features mean that it is not Bell's palsy until investigated:
+- Gradual onset over weeks.
+- Weakness of both sides.
+- Other cranial nerve palsies.
+- A lump in the parotid gland, or pain in the face.
+- Trauma, or discharge from the ear.
+- A second palsy on the same side.
+
+In India also consider leprosy, tuberculosis, diabetes and sarcoidosis.
+
+Record the House-Brackmann grade at the first visit. Routine blood tests, imaging and nerve conduction studies are not needed in a new, typical case. Electrodiagnostic tests may be offered when the paralysis is complete. [sa_aaohns_bell]
+
+# Treatment
+Give an oral corticosteroid within 72 hours of onset to patients aged 16 and over. [sa_aaohns_bell] It increases the chance of complete recovery.
+
+Table: Steroid regimens (adults) [sa_aaohns_bell]
+| Drug | Dose |
+| Prednisolone | 50 mg once daily for 10 days |
+| Or prednisolone | 60 mg daily for 5 days, then reduce by 10 mg a day over 5 days |
+Note: Started within 72 hours.
+
+An antiviral may be added within the same 72 hours, but the extra benefit is small. It is never given alone. [sa_aaohns_bell] Ramsay Hunt syndrome is treated with both.
+
+# The eye
+Exposure keratitis is the main avoidable harm. If the eye does not close fully, prescribe lubricating drops by day and ointment at night, and show the patient how to tape the eyelid shut. [sa_aaohns_bell] Pain, redness or blurred vision needs an ophthalmologist the same day.
+
+# Recovery and referral
+About 7 in 10 patients recover completely without treatment and more with it. Improvement usually begins within 3 weeks. Refer for any new or worsening neurological sign, for any eye symptom, and for incomplete recovery at 3 months. [sa_aaohns_bell]
+verify: The figure for natural recovery, the differential diagnosis and the advice on Ramsay Hunt syndrome follow standard teaching.

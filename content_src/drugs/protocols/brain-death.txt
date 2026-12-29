@@ -1,0 +1,65 @@
+title: Brainstem death: certification in India and care of the donor
+group: Neurocritical care
+summary: Preconditions, bedside tests, the apnoea test, the Form 10 board and its interval, and support of a potential organ donor.
+keywords: brain death, brain stem death, bsd, brainstem death, apnoea test, apnea test, form 10, thoa, thota, organ donation, donor management, notto, caloric test, doll's eye
+drugs: vasopressin, desmopressin, methylprednisolone, levothyroxine, insulin-regular, noradrenaline
+---
+Brainstem death is the irreversible loss of consciousness and of the capacity to breathe. The diagnosis is clinical. It is as much about proving that nothing reversible is present as about the tests themselves.
+
+# Preconditions
+There must be a known cause of irreversible brain damage that explains the coma. Then exclude everything that can imitate it: [p4_thota_form10,p4_wbdp]
+- Sedatives, opioids and neuromuscular blocking drugs. Barbiturates and midazolam can persist for days, especially in kidney failure or after cooling.
+- Alcohol and other poisons.
+- Hypothermia.
+- Hypovolaemic shock.
+- Metabolic and endocrine disorders.
+- Severe neurotoxic snakebite, which can look identical and is fully reversible. [r3a_stg_snake]
+
+Core temperature is at least 36 °C and systolic pressure at least 100 mmHg. The guidelines differ on mean arterial pressure. The World Brain Death Project accepts 60 mmHg or more, and the 2023 American consensus guideline (American Academy of Neurology and partners) asks for 75 mmHg or more. Either is defensible, but the higher figure is safer in a patient with chronic hypertension. [p4_wbdp,nc_aan23]
+
+# Bedside tests
+Confirm deep coma, then test each brainstem reflex on both sides. All must be absent: [p4_thota_form10,p4_wbdp]
+1. The pupillary response to light.
+2. The corneal reflex.
+3. The oculocephalic (doll's eye) reflex.
+4. The vestibulo-ocular reflex to ice-cold water.
+5. The gag reflex, and the cough reflex to suction through the tracheal tube.
+6. Any motor response in the distribution of the cranial nerves to central pain.
+
+Look into the ear before caloric testing, and do not test the oculocephalic reflex if the cervical spine may be injured. Reflex movements that arise in the spinal cord can persist and do not exclude the diagnosis. Warn the family about them.
+
+# Apnoea test
+Do this last. Then:
+1. Preoxygenate, and start from a normal PaCO2 with stable blood pressure.
+2. Take a baseline arterial sample.
+3. Disconnect the ventilator, and deliver oxygen through a catheter in the trachea.
+4. Watch the chest and abdomen for any movement for about 8 to 10 minutes.
+5. Take a second sample and reconnect the ventilator.
+
+Apnoea is confirmed if there is no respiratory effort when PaCO2 reaches at least 60 mmHg with a pH of 7.30 or lower. In a chronic retainer of carbon dioxide, a rise of 20 mmHg above baseline is needed. Stop for hypotension, desaturation or arrhythmia. [p4_wbdp,nc_aan23]
+
+When the examination or the apnoea test cannot be completed, four-vessel angiography, nuclear perfusion or transcranial Doppler can support the diagnosis. [p4_wbdp]
+
+# Certification in India
+Under the 2014 Rules a board of four doctors certifies on Form 10:
+- The doctor in charge of the hospital.
+- An independent specialist from the approved panel.
+- A neurologist or neurosurgeon. Where neither is available, a nominated surgeon, physician, anaesthetist or intensivist can take this place.
+- The doctor treating the patient.
+
+The tests are done twice, at least about 6 hours apart in adults. The experts set a longer interval for children. [p4_thota_form10] No member of the transplant team takes part.
+
+# Talking to the family and supporting the donor
+Tell the family honestly and early that the brain has died and that the ventilator is moving the chest. Leave the request for donation to a separate conversation, led by the transplant coordinator.
+
+After brainstem death, sympathetic tone is lost, vasopressin secretion stops and temperature control fails. Support the circulation with fluid and vasopressors. Vasopressin treats diabetes insipidus and reduces the need for catecholamines. Consider corticosteroid, thyroid hormone and insulin, and ventilate with small tidal volumes to protect the lungs. [p4_kotloff2015]
+
+Table: Donor management targets (common practice) [p4_kotloff2015]
+| Item | Target |
+| MAP | 60 mmHg or more |
+| Urine output | 0.5–3 mL/kg/h |
+| Sodium | 135–155 mmol/L |
+| Glucose | Below 10 mmol/L (180 mg/dL) |
+| Ventilation | Tidal volume 6–8 mL/kg predicted body weight, PEEP 8–10 cmH2O |
+
+verify: The donor targets are summarised from the consensus statement. Local organ procurement protocols vary.

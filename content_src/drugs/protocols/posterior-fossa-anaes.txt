@@ -1,0 +1,32 @@
+title: Anaesthesia for posterior fossa surgery
+group: Neuro anaesthesia
+summary: Choosing the position, cardiovascular reflexes from the brainstem, monitoring, and deciding whether it is safe to extubate.
+keywords: posterior fossa, infratentorial, sitting position, park bench, prone, brainstem, macroglossia, cranial nerve monitoring, pneumocephalus, vae, neuroanaesthesia
+drugs: atropine, glycopyrrolate, propofol, remifentanil
+---
+The posterior fossa is small and contains the respiratory and cardiovascular centres, the lower cranial nerves and the outflow of CSF. A small swelling or haematoma can stop breathing, so the threshold for concern is lower than after supratentorial surgery.
+
+# Before surgery
+Look for hydrocephalus, which may need an external drain or a third ventriculostomy first. Ask about swallowing, hoarseness, choking and repeated chest infection, which suggest weakness of the lower cranial nerves and a high risk of aspiration. If the sitting position is planned, look for a patent foramen ovale with bubble echocardiography.
+
+# Position
+Prone, lateral, park bench and sitting positions are all used, each with its own risks. [p4_jagannathan2014] The sitting position gives good access and less bleeding, but carries a risk of venous air embolism, hypotension, pneumocephalus and, rarely, quadriplegia.
+
+Neck flexion is the common hazard. Too much of it obstructs venous and lymphatic drainage and causes macroglossia and airway oedema, stretches the cervical cord, and pushes the tube into the right bronchus. Leave about two fingers' breadth between chin and sternum, avoid a bulky oral airway, and check the tube after final positioning. [p4_jagannathan2014]
+
+# During surgery
+Traction near the brainstem, fifth or tenth nerve can cause sudden bradycardia, asystole, hypertension or ectopic beats. Tell the surgeon at once. The change usually stops when the traction stops. Give atropine or glycopyrronium only if it persists, because treating it early hides a useful warning. [p4_jagannathan2014]
+
+Monitoring of the facial and lower cranial nerves needs little or no neuromuscular block. Propofol infusion is preferred when evoked potentials are recorded. [p4_jagannathan2014,p4_macdonald2013] Avoid nitrous oxide, because of air embolism and pneumocephalus.
+
+# Extubation
+Delay it in any of these situations: [p4_jagannathan2014]
+- A long or difficult operation.
+- Handling of the brainstem or lower cranial nerves.
+- Brain swelling.
+- Swelling of the tongue or airway.
+- Slow waking.
+
+A cuff leak and a deliberate cough and swallow are useful checks. A patient with new bulbar weakness needs a swallowing assessment before any food or drink.
+
+! Drowsiness, hypertension with bradycardia, or irregular breathing in the first hours means a posterior fossa haematoma or acute hydrocephalus. Reintubate, call the surgeon, and do not let CT delay evacuation in a patient who is dying.

@@ -1,0 +1,39 @@
+title: Anaesthesia for supratentorial craniotomy
+group: Neuro anaesthesia
+summary: Assessment, a smooth induction, maintenance that keeps the brain relaxed, a stepwise approach to a tight brain, and early waking.
+keywords: craniotomy, supratentorial tumour, neuroanaesthesia, brain relaxation, tight brain, brain bulge, mannitol, emergence, extubation, pin insertion
+drugs: propofol, remifentanil, sufentanil, mannitol, hypertonic-saline, esmolol, labetalol, lidocaine
+---
+The anaesthetist has three aims: a relaxed brain for the surgeon, a stable perfusion pressure, and a patient who wakes soon enough to be examined. Almost every choice follows from the effect of a drug or manoeuvre on cerebral blood volume.
+
+# Before surgery
+Read the scan for the size and site of the lesion, midline shift, oedema and hydrocephalus. Record the GCS and deficits, so that a new one can be recognised afterwards. Look for raised pressure, seizures, an abnormal sodium, and high glucose from corticosteroids. Continue antiseizure drugs and dexamethasone on the morning of surgery. Avoid sedative premedication when pressure is raised, because hypoventilation raises it further. [p4_dinsmore2007]
+
+# Induction and positioning
+Place an arterial line before or soon after induction, with the transducer level with the tragus. Induce smoothly with propofol, an opioid and a non-depolarising neuromuscular blocker. Prevent the surges at laryngoscopy and pin insertion with an extra bolus of opioid or propofol, or with local anaesthetic at the pin sites. [p4_dinsmore2007]
+
+Raise the head 15 to 30 degrees. Leave at least two fingers' breadth between chin and chest, and keep the jugular veins free. Protect the eyes and pressure areas. [p4_dinsmore2007]
+
+# Maintenance
+Propofol with remifentanil, or a volatile agent below 1 MAC with remifentanil, are both suitable. Propofol is preferred when the brain is swollen or evoked potentials are monitored. Avoid nitrous oxide. Keep PaCO2 at 35 to 40 mmHg, mean arterial pressure near the patient's normal, and temperature and glucose normal. Use isotonic fluid such as 0.9% saline or a balanced crystalloid. Hypotonic and glucose-containing fluids increase oedema.
+
+# When the brain is tight
+Tell the surgeon and work through these steps in order. [p4_dinsmore2007]
+1. Check for a simple cause: neck rotation, a tape around the neck, high airway pressure, a kinked tube, coughing, or light anaesthesia.
+2. Check PaCO2 and oxygenation. Lower PaCO2 to 30 to 34 mmHg (4 to 4.5 kPa) for a short time only.
+3. Change from a volatile agent to propofol, and deepen anaesthesia.
+4. Give mannitol 0.5 to 1 g/kg, or hypertonic saline.
+5. Treat hypertension, and ask the surgeon to drain CSF.
+6. Think of a new haematoma, venous sinus obstruction or a seizure.
+
+# Waking
+Aim for early waking without coughing or hypertension. Hypertension on waking is associated with postoperative haematoma. Labetalol, esmolol, a low-dose remifentanil infusion or lidocaine help. [p4_dinsmore2007] Before extubation the patient should obey commands, protect the airway, and be warm, with full reversal of the neuromuscular block.
+
+Consider delaying extubation after: [p4_dinsmore2007]
+- Long surgery or major blood loss.
+- Brain swelling at closure.
+- Posterior fossa or brainstem surgery.
+- Poor consciousness before the operation.
+
+If a patient does not wake as expected within about 30 minutes, exclude residual drugs, hypercapnia, hypothermia, hypoglycaemia and a seizure, and arrange CT. Give multimodal analgesia with a scalp block, and prophylaxis against vomiting. [an_prospect_cranio,p3_gan2026]
+verify: Ventilation, fluid and monitoring targets, and the order of steps for a tight brain, follow standard neuroanaesthetic practice.

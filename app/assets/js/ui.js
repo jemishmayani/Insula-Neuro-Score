@@ -567,7 +567,49 @@
     var payload = JSON.stringify({ title: ns.length > 1 ? "Sources" : "Source", tone: "info", items: ids.map(function (s, i) { return { label: String(ns[i]), text: sources[s] || s }; }) });
     return '<sup class="drug-ref"><button type="button" class="cite" data-alert="' + esc(payload) + '" aria-haspopup="dialog" aria-label="Source ' + ns.join(", ") + '">' + ns.join(", ") + "</button></sup>";
   }
-  global.UI = { esc: esc, refreshSegs: refreshSegs, copyText: copyText, shareText: shareText, icon: icon, stateIcon: stateIcon, TONE_LABEL: TONE_LABEL,
+  /* Articles (v0.42): the running text of a protocol page or an exam note. Format: content_src/article.py.
+     Article({body, order, sources, link, tool}): link(text) returns escaped HTML with cross-links, tool is the page's calculator. */
+  /** Keeps a figure with its unit ("0.25 mg/kg", "60 mmHg") on one line. */
+  function units(text) {
+    return String(text == null ? "" : text).replace(/(\d) (?=(?:mg|g|kg|mcg|mL|L|mmol|mOsm|mEq|units|unit|mmHg|cmH2O|cm|mm|kPa|ppm|MAC|°C|PE)\b|[µ]g|°C)/g, "$1\u00a0")
+      .replace(/([A-Za-z0-9²])\/(?=(?:kg|min|h|hour|day|dL|mL|L|mm3|m2|m²|g|24)\b)/g, "$1/\u2060");
+  }
+  function artSegs(segs, o) {
+    return segs.map(function (s) { var html = o.link(units(s[0])); return Glue(html, Cite(s[1], o.order, o.sources)); }).join(" ");
+  }
+  function ArtTable(t, o) {
+    // on a phone a wide table becomes one short block per row; two-column and brief three-column tables stay tables
+    var longest = Math.max.apply(null, t.rows.map(function (r) { return r.join("").length; })), stack = t.cols.length >= 4 || (t.cols.length === 3 && longest > 84);
+    return '<figure class="art-table' + (stack ? " is-stack" : "") + '"><figcaption>' + Glue(esc(t.title), Cite(t.src, o.order, o.sources)) + '</figcaption><div class="table-scroll"><table><thead><tr>' +
+      t.cols.map(function (c) { return '<th scope="col">' + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      t.rows.map(function (r) { return "<tr>" + r.map(function (c, i) { return i ? '<td data-label="' + esc(t.cols[i]) + '">' + o.cell(units(c)) + "</td>" : '<th scope="row">' + o.cell(units(c)) + "</th>"; }).join("") + "</tr>"; }).join("") +
+      "</tbody></table></div>" + (t.note ? '<p class="art-note">' + esc(t.note) + "</p>" : "") + "</figure>";
+  }
+  function Article(o) {
+    var n = 0, out = "", warn = false, lead = true;
+    o.link = o.link || esc; o.cell = o.cell || o.link;
+    o.body.forEach(function (b) {
+      if (warn && !b.w) { out += "</div>"; warn = false; }
+      if (b.h) out += '<h3 class="art-h" id="art-' + (++n) + '">' + esc(b.h) + "</h3>";
+      else if (b.p) { out += "<p" + (lead ? ' class="art-lead"' : "") + ">" + artSegs(b.p, o) + "</p>"; lead = false; }
+      else if (b.ul || b.ol) { var k = b.ul ? "ul" : "ol"; out += "<" + k + ">" + b[k].map(function (x) { return "<li>" + artSegs(x, o) + "</li>"; }).join("") + "</" + k + ">"; }
+      else if (b.w) { if (!warn) { out += '<div class="art-warn" role="note" aria-label="Caution">'; warn = true; } out += "<p>" + artSegs(b.w, o) + "</p>"; }
+      else if (b.t) out += ArtTable(b.t, o);
+      else if (b.tool) out += o.tool || "";
+    });
+    return '<div class="art">' + out + (warn ? "</div>" : "") + "</div>";
+  }
+  /** The jump bar of an article: its headings, when there are enough to need one. */
+  function ArticleJumps(body) {
+    var n = 0, items = body.filter(function (b) { return b.h; }).map(function (b) { return { id: "art-" + (++n), html: esc(b.h) }; });
+    return items.length > 2 ? JumpBar(items, false) : "";
+  }
+  /** All the words of an article, for search. */
+  function articleText(body) {
+    var seg = function (x) { return x.map(function (s) { return s[0]; }).join(" "); };
+    return body.map(function (b) { return b.h || (b.p || b.w ? seg(b.p || b.w) : b.ul || b.ol ? (b.ul || b.ol).map(seg).join(" ") : b.t ? b.t.title + " " + b.t.rows.map(function (r) { return r.join(" "); }).join(" ") : ""); }).join(" | ");
+  }
+  global.UI = { Article: Article, ArticleJumps: ArticleJumps, articleText: articleText, units: units, esc: esc, refreshSegs: refreshSegs, copyText: copyText, shareText: shareText, icon: icon, stateIcon: stateIcon, TONE_LABEL: TONE_LABEL,
     AppBar: AppBar, IconButton: IconButton, BottomNavigation: BottomNavigation, SearchBar: SearchBar, StatusBadge: StatusBadge,
     ScoreCard: ScoreCard, CardList: CardList, ScaleMeter: ScaleMeter, Collapsible: Collapsible, InsightCard: InsightCard, InsightSection: InsightSection, StateCard: StateCard, INSIGHT_TYPES: INSIGHT_TYPES, CategoryCard: CategoryCard, ResultCard: ResultCard, SectionCard: SectionCard,
     PrimaryButton: PrimaryButton, SecondaryButton: SecondaryButton, Toggle: Toggle, Segmented: Segmented,

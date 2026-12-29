@@ -1,0 +1,38 @@
+title: Osmotherapy: mannitol and hypertonic saline
+group: Neurocritical care
+summary: How each agent works, its dose and solution strength, how to choose between them, and when to stop repeating doses.
+keywords: mannitol, hypertonic saline, 3% saline, 23.4%, osmotherapy, icp, cerebral oedema, cerebral edema
+tool: osmolar
+drugs: hypertonic-saline, mannitol
+---
+Hyperosmolar solutions raise plasma osmolality and draw water out of brain tissue across an intact blood-brain barrier. Mannitol also lowers blood viscosity, and the reflex vasoconstriction that follows reduces cerebral blood volume within minutes, before the osmotic effect develops. [nc_oxford] Both agents lower intracranial pressure and reduce oedema, but neither has been shown to improve neurological outcome, and the evidence is not strong enough to prefer one. [btf4,cook2020]
+
+# Choosing an agent
+The patient's circulation usually decides. Mannitol is an osmotic diuretic, so it can cause hypovolaemia and hypotension. It suits a well-filled patient with good renal function who has a urinary catheter and whose losses can be replaced. Hypertonic saline expands the intravascular volume and is preferred when the patient is hypotensive or hypovolaemic. [nc_oxford]
+
+Mannitol is given at 0.25 to 1 g/kg. Before intracranial pressure is monitored, it is restricted to signs of herniation or to progressive neurological deterioration that is not explained by a cause outside the skull. [btf3,btf4] Hypertonic saline boluses in use include 3% at 3 mL/kg, 250 mL of 7.5%, or 10 to 20 mL of 20%, each over about 10 minutes. [nsw_tbi] Strong solutions go through a central line, and 23.4% must. [nc_oxford]
+
+Table: Mannitol 20%: volume for common doses [arith,btf4]
+| Dose | Volume of 20% mannitol |
+| 0.25 g/kg | 1.25 mL/kg |
+| 0.5 g/kg | 2.5 mL/kg |
+| 1 g/kg | 5 mL/kg |
+Note: 20% mannitol contains 0.2 g per mL.
+
+Table: Solutions and osmolar content [arith]
+| Solution | Na (mmol/L) | mOsm/L |
+| 0.9% NaCl | 154 | 308 |
+| 3% NaCl | 513 | 1027 |
+| 5% NaCl | 856 | 1711 |
+| 7.5% NaCl | 1283 | 2567 |
+| 23.4% NaCl | 4004 | 8008 |
+| 10% mannitol | None | 549 |
+| 20% mannitol | None | 1098 |
+Note: Calculated from concentration; ideal values that ignore the osmotic coefficient.
+
+# Monitoring and stopping
+Boluses are given for a rise in pressure or a clinical change, not by the clock. In the COBI trial, a continuous infusion of 20% saline did not improve outcome at 6 months in moderate to severe head injury. [nc_cobi] Many protocols hold mannitol when serum osmolality exceeds about 320 mOsm/kg and hold hypertonic saline when sodium exceeds about 155 mmol/L. These limits rest on weak evidence. The osmolar gap tracks accumulation of mannitol better than the osmolality alone. [p3_hawryluk2019,nc_oxford]
+
+Check sodium, potassium, chloride, creatinine and fluid balance before each repeat dose. Hypertonic saline causes hyperchloraemic acidosis and fluid overload. After prolonged treatment, sodium is allowed to fall slowly, because a rapid fall may cause rebound oedema. [nc_oxford]
+
+! In chronic hyponatraemia a rapid rise in sodium can cause osmotic demyelination. The correction limits are on the hyponatraemia page.

@@ -1,0 +1,27 @@
+title: Anaesthesia for spinal surgery
+group: Neuro anaesthesia
+summary: Intubation with an injured cervical spine, safe prone positioning, protecting the eyes and cord, and managing blood loss.
+keywords: spine surgery, prone position, cervical spine injury, airway, manual in line stabilisation, videolaryngoscope, povl, perioperative visual loss, ischaemic optic neuropathy, tranexamic acid, neuroanaesthesia
+drugs: tranexamic-acid, propofol, remifentanil, sugammadex, suxamethonium
+---
+Spinal operations range from a short discectomy to a long deformity correction with major blood loss. Three risks run through them all: injury to the cord at intubation or positioning, pressure injury while prone, and loss of vision.
+
+# The airway when the cervical spine is injured or unstable
+Cord injury during intubation is rare, and hypoxia or hypotension from a failed attempt is a greater danger. The 2024 British multisociety guideline suggests videolaryngoscopy where possible, with a bougie or stylet, and removal of the front of a rigid collar. Manual in-line stabilisation worsens the view, so reduce or remove it early if intubation is difficult. Awake or asleep intubation is decided for each patient. [p4_wiles2024]
+
+! Suxamethonium is contraindicated from about 48 to 72 hours after a spinal cord injury because of hyperkalaemia.
+! In high cord injury, laryngoscopy and suction can cause severe bradycardia. Have atropine drawn up, and expect hypotension when the patient is turned.
+
+# The prone position
+Turn the patient with enough staff, keeping head, neck and trunk in line, and check the tube and blood pressure immediately afterwards. Leave the abdomen free, because pressure on it raises venous pressure and bleeding. Keep the head neutral, at or above heart level, with no pressure on the eyes. Limit abduction of the arms to 90 degrees, and pad elbows, knees and iliac crests. Check eyes, tube and pressure points at regular intervals. [p4_asa_povl]
+
+Plan for a cardiac arrest while prone. Chest compressions can be given over the thoracic spine until the patient is turned, so keep a trolley outside the door.
+
+# Blood loss
+Multilevel fusion and tumour surgery can lose more than the blood volume. Use tranexamic acid when there is no contraindication, cell salvage where it is suitable, warming and an agreed haemoglobin threshold. Embolisation the day before helps in vascular metastases, such as from the kidney or thyroid.
+
+# Protecting vision and the cord
+Perioperative visual loss is mostly from ischaemic optic neuropathy, which is linked to long prone procedures and large blood loss. Discuss it with high-risk patients. Check haemoglobin during surgery, combine colloid with crystalloid when losses are large, and consider staging a very long operation. [p4_asa_povl] Test vision as soon as the patient wakes.
+
+In myelopathy or cord compression, keep mean arterial pressure at the patient's usual level or above, from induction onwards. Use neuromonitoring for deformity and intramedullary surgery. [p4_macdonald2013] After surgery examine limb power early and repeat it, because an epidural haematoma is treatable only if found within hours.
+verify: Blood pressure, positioning and blood conservation advice follows usual practice. Eye and head positioning come from the American Society of Anesthesiologists advisory.

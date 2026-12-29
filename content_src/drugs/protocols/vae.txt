@@ -1,0 +1,32 @@
+title: Venous air embolism
+group: Neuro anaesthesia
+summary: Which operations are at risk, how to detect air early, what to do in the first minute, and paradoxical embolism.
+keywords: vae, venous air embolism, air embolism, vascular air embolism, sitting position, semi-sitting, posterior fossa, precordial doppler, tee, toe, etco2, pfo, paradoxical embolism, durant
+drugs: nitrous-oxide, noradrenaline, phenylephrine, adrenaline
+---
+Air is drawn into an open vein when the wound is above the heart and the vein cannot collapse, as with dural sinuses, emissary veins and the diploe. A large or fast embolus fills the right ventricle, obstructs outflow and causes cardiac arrest. Small emboli are common and usually harmless. In the semi-sitting position reported rates run from 7% to over 80%, depending on how carefully air is looked for. [p3_mirski2007,p3_ammirati2013] It also happens in lateral and prone operations, spinal surgery and craniosynostosis repair in infants.
+
+# Preparation
+Choose another position if it serves the surgeon as well. For the sitting position, look for a patent foramen ovale with bubble echocardiography. A large right-to-left shunt is a contraindication, because air can reach the brain and coronary arteries. [p3_ammirati2013,p3_mirski2007] Keep the patient well filled, avoid nitrous oxide, and place a multi-orifice catheter with its tip at the junction of the superior vena cava and right atrium.
+
+# Detection
+Transoesophageal echocardiography is the most sensitive method, and precordial Doppler is the most sensitive non-invasive one. In most theatres the first sign is a sudden fall in end-tidal carbon dioxide, followed by a falling blood pressure, desaturation and arrhythmia. [p3_mirski2007,p3_ammirati2013] An awake patient may cough or complain of breathlessness.
+
+# Immediate action
+
+Table: Immediate steps [p3_mirski2007,p3_ammirati2013]
+| Step | Action |
+| 1 | Tell the surgeon: flood the field, wax bone, cover with wet gauze |
+| 2 | 100% oxygen; stop nitrous oxide |
+| 3 | Compress the jugular veins; lower the head if possible |
+| 4 | Aspirate from the right atrial catheter |
+| 5 | Fluids and vasopressors; CPR if collapse |
+
+In cardiac arrest, start CPR at once. Compressions also break up the air lock. If the circulation is still present, turning the patient on the left side with the head down may help to move air out of the right ventricular outflow tract, but the evidence is limited, and it is often impossible with the head pinned. [p3_mirski2007]
+
+! PEEP is no longer advised as prevention or treatment. It raises right atrial pressure and can open a patent foramen ovale. [p3_mirski2007]
+
+# Afterwards
+Do not close until the source is found. A slow release of jugular compression with the field flooded shows where bubbles or blood appear. Decide with the surgeon whether to continue, and in which position. After a significant event, ventilate the patient in intensive care, look for pulmonary oedema and right heart strain, and examine for new focal signs. Stroke from paradoxical embolism may benefit from early hyperbaric oxygen where it is available.
+verify: The advice on hyperbaric oxygen and on ending the operation follows standard teaching.
+verify: Turning the patient on the left side with the head down has limited evidence.

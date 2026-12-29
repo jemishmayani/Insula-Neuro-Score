@@ -1,0 +1,57 @@
+title: Children: head injury, raised pressure and seizures
+group: Neurocritical care
+summary: Age-based blood pressure and perfusion targets, hypertonic saline and mannitol by weight, and the steps of paediatric status epilepticus.
+keywords: child, children, paediatric, pediatric, infant, neonate, raised icp, head injury, status epilepticus, hypertonic saline, weight based, perfusion pressure, febrile seizure
+drugs: hypertonic-saline, mannitol, levetiracetam, lorazepam, diazepam, midazolam, phenytoin, valproate, phenobarbital, thiopental
+---
+Children are not small adults. Open sutures let an infant's head enlarge before pressure signs appear, blood volume is small, and hypoglycaemia and hyponatraemia develop quickly. All doses here are by weight, and none should exceed the adult maximum. For a quick estimate at 1 to 10 years, weight in kg is about twice the sum of age and 4, but weigh the child as soon as possible.
+
+# Severe head injury
+Secure the airway at a GCS of 8 or less. Hypotension is a late sign of shock in a child, so treat tachycardia, cold limbs and a slow capillary refill first. Scalp bleeding or a subgaleal haematoma can by itself cause shock in an infant.
+
+Table: Targets in severe paediatric traumatic brain injury [v42_btf_ped,v42_pals]
+| Measure | Target |
+| Lowest acceptable systolic pressure, 1 to 10 years | 70 mmHg plus twice the age in years |
+| Lowest acceptable systolic pressure, over 10 years | 90 mmHg |
+| Intracranial pressure | Below 20 mmHg |
+| Cerebral perfusion pressure | At least 40 mmHg; aim for 40 to 50, lower in infants |
+| PaCO2 | Do not go below 30 mmHg as prophylaxis in the first 48 h |
+| Temperature | Prevent fever; no prophylactic cooling |
+
+The systolic figures are the lower limit of normal. Aim well above them, ideally at the median for age. Think of inflicted injury whenever the history does not fit the injury, the story changes, or there are retinal haemorrhages, subdural collections of different ages or other fractures. Document carefully and involve the child protection team. It is a legal duty in India to report it.
+
+# Raised intracranial pressure
+Keep the head up at 30 degrees and in the midline. Treat pain, seizures and fever, and maintain sodium. Then:
+
+Table: Osmotic treatment in children [v42_btf_ped]
+| Drug | Dose |
+| 3% saline, bolus | 2 to 5 mL/kg over 10 to 20 min |
+| 3% saline, infusion | 0.1 to 1 mL/kg/h, the lowest rate that controls pressure |
+| 23.4% saline, refractory pressure | 0.5 mL/kg, maximum 30 mL, central line |
+| Mannitol | 0.25 to 1 g/kg over 10 to 20 min |
+Note: Mannitol is widely used, but the 2019 paediatric guideline of the Brain Trauma Foundation found no paediatric studies that met its criteria.
+
+Avoid a sodium above 170 mmol/L for more than 72 hours, because it increases clotting abnormalities and thrombocytopenia, and above 160 mmol/L because of deep vein thrombosis. [v42_btf_ped] If pressure stays high, drain CSF, use a neuromuscular blocker, and then consider a barbiturate infusion or decompressive craniectomy. Do not give corticosteroids for traumatic brain injury. Avoid prolonged propofol infusion in children because of infusion syndrome. [v42_btf_ped]
+
+! A blocked shunt or a posterior fossa tumour can kill a child within hours of the first drowsiness. Vomiting in the morning, a new squint, ataxia or a full fontanelle needs CT the same day.
+
+# Seizures and status epilepticus
+Give the first benzodiazepine at 5 minutes, repeat it once after 5 to 10 minutes, and give the second-line drug by 20 minutes. Check glucose at the start and treat a value below 60 mg/dL with 2 mL/kg of 10% glucose. In infants think of low calcium and give pyridoxine when seizures resist treatment. [aes2016]
+
+Table: Status epilepticus in children [aes2016,v42_child_se]
+| Step | Drug | Dose |
+| First, with a line | Lorazepam IV | 0.1 mg/kg, maximum 4 mg |
+| First, with a line | Diazepam IV | 0.2 mg/kg, maximum 10 mg |
+| First, no line | Midazolam IM | 5 mg at 13 to 40 kg; 10 mg above 40 kg |
+| First, no line | Diazepam rectal | 0.5 mg/kg at 2 to 5 years, 0.3 at 6 to 11, 0.2 from 12; maximum 20 mg |
+| Second | Levetiracetam IV | 60 mg/kg, maximum 4,500 mg |
+| Second | Phenytoin or fosphenytoin IV | 20 mg/kg; with ECG and blood pressure |
+| Second | Valproate IV | 40 mg/kg, maximum 3,000 mg |
+| Second, if the others are not available | Phenobarbital IV | 15 to 20 mg/kg, maximum 1,000 mg |
+| Refractory | Midazolam infusion, ventilated | See the refractory status page |
+
+Avoid valproate under 2 years and when a mitochondrial or metabolic disease is possible, because of fatal liver failure. Levetiracetam, fosphenytoin and valproate each stop seizures in about half of patients, so choose the one that can be given fastest. [aes2016,v42_child_se]
+
+After severe head injury, seizure prophylaxis is suggested to reduce early seizures, for up to 7 days. The Brain Trauma Foundation guideline does not prefer levetiracetam over phenytoin. [v42_btf_ped] A simple febrile seizure needs neither treatment nor imaging, but fever with a prolonged seizure, drowsiness or neck stiffness needs a lumbar puncture and antibiotics first.
+verify: The weight formula, glucose and pyridoxine doses, blood pressure limits and duty to report are standard paediatric teaching.
+verify: Phenytoin must be given no faster than 1 mg/kg/min in children, to a maximum of 50 mg/min.

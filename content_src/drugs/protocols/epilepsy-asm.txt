@@ -1,0 +1,35 @@
+title: Epilepsy: choosing an antiseizure drug
+group: Neurology & stroke
+summary: First choices by seizure type, the rules for valproate, infantile spasms, and when epilepsy counts as drug-resistant.
+keywords: epilepsy, antiseizure, antiepileptic, asm, aed, first line, focal, generalised, absence, myoclonic, jme, valproate pregnancy, sanad, infantile spasms, west syndrome, acth, vigabatrin, drug resistant epilepsy, refractory epilepsy
+drugs: lamotrigine, levetiracetam, carbamazepine, oxcarbazepine, zonisamide, valproate, ethosuximide, vigabatrin, prednisolone, corticotropin, folic-acid, cannabidiol, eslicarbazepine, everolimus
+---
+The choice depends on the seizure type, the patient's sex and age, other illnesses and other drugs. Treatment starts with one drug at a low dose, which is increased until seizures stop or side effects appear.
+
+# First choice by seizure type
+
+Table: First-line choices (NICE NG217) [r3n_nice_ng217,p4_iciss]
+| Seizure type | First-line | Avoid |
+| Focal | Lamotrigine or levetiracetam | None specific |
+| Generalised tonic-clonic | Valproate (not in women able to have children); lamotrigine or levetiracetam | Carbamazepine etc. if absence or myoclonus |
+| Absence | Ethosuximide, then valproate | Carbamazepine, oxcarbazepine, phenytoin, gabapentin, vigabatrin |
+| Myoclonic | Valproate; levetiracetam | Carbamazepine, oxcarbazepine, phenytoin, gabapentin, pregabalin |
+| Infantile spasms | Prednisolone or ACTH, or vigabatrin (first in TSC) |  |
+
+For focal seizures, lamotrigine or levetiracetam is first-line, with carbamazepine, oxcarbazepine or zonisamide when these fail or are unsuitable. [r3n_nice_ng217] In SANAD II, lamotrigine was more effective than levetiracetam or zonisamide for newly diagnosed focal epilepsy. [nl_sanad2f] For generalised tonic-clonic seizures valproate is the most effective drug, and levetiracetam did not prove non-inferior to it in SANAD II, but its use is now restricted. [r3n_nice_ng217,p4_sanad2] Eslicarbazepine, 800 to 1,600 mg once daily, is related to oxcarbazepine and is an option in focal epilepsy. It can cause hyponatraemia. [r5_aptiom]
+
+Carbamazepine, oxcarbazepine, phenytoin, gabapentin, pregabalin, tiagabine and vigabatrin can worsen absence and myoclonic seizures. They are avoided in generalised epilepsies with these seizure types. [r3n_nice_ng217]
+
+# Valproate
+Valproate carries a high risk of malformations and of impaired neurodevelopment in a child exposed in the womb. It is not started in a woman or girl who could become pregnant unless other treatment has failed and a pregnancy prevention programme is in place. [valproate_reg,r3n_nice_ng217]
+
+UK rules now cover men as well. Nobody under 55, of either sex, starts valproate unless two specialists agree that no other treatment is effective or tolerated. Men are advised to use effective contraception during treatment and for 3 months after stopping. [v42_mhra_vpa] Indian practice is not bound by these rules, but the risk is the same and the discussion should be recorded.
+
+# Women who could become pregnant
+Enzyme-inducing drugs (carbamazepine, phenytoin, phenobarbital) reduce the effect of hormonal contraception. Oestrogen-containing contraceptives lower lamotrigine levels and can cause breakthrough seizures. [r3n_nice_ng217] Folic acid is started and the regimen reviewed before conception. An effective drug is never stopped abruptly because of a pregnancy.
+
+# Children and rare syndromes
+Infantile spasms are treated with prednisolone or ACTH, or with vigabatrin, which is first choice in tuberous sclerosis. In ICISS, adding vigabatrin to hormonal treatment stopped spasms more often. [p4_iciss,r3n_nice_ng217] In Lennox-Gastaut syndrome, Dravet syndrome and tuberous sclerosis, purified cannabidiol is an add-on drug, starting at 2.5 mg/kg twice daily. Check liver tests, especially with valproate, and watch for sedation with clobazam. Everolimus is a further option for focal seizures in tuberous sclerosis. [r7_epidiolex,r7_afinitor]
+
+# Drug-resistant epilepsy
+Epilepsy is drug-resistant when two tolerated, appropriately chosen and adequately used schedules have failed to give sustained freedom from seizures. The chance that a third drug will succeed is small, so the patient is referred for evaluation for epilepsy surgery. [p4_kwan2010,r3n_nice_ng217]

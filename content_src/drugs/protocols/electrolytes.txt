@@ -1,0 +1,30 @@
+title: Potassium, magnesium and phosphate replacement
+group: Neurocritical care
+summary: Doses, maximum rates and concentrations for the three electrolytes replaced most often in intensive care.
+keywords: potassium, hypokalaemia, hypokalemia, magnesium, hypomagnesaemia, phosphate, hypophosphataemia, electrolyte, replacement, kcl
+drugs: potassium-chloride, magnesium-sulfate, phosphate
+---
+Low potassium and magnesium predispose to arrhythmia, especially with a long QT interval after subarachnoid haemorrhage. Low phosphate weakens the diaphragm and can delay weaning from the ventilator. Osmotic diuretics, insulin, refeeding, barbiturate coma and therapeutic cooling all lower these levels in neurocritical care.
+
+Table: Replacement (adults) [el_kcl_premix,el_kcl_oral,el_mgso4,el_merck_tdp,el_kphos]
+| Electrolyte | Dose | Rate or limit |
+| Potassium chloride IV | Usually 10–20 mmol per bag | 10 mmol/h peripherally; up to 200 mmol/day (US label) |
+| Potassium chloride oral | 40–100 mmol/day in divided doses | No more than 20 mmol per dose |
+| Magnesium sulfate, severe low | 5 g (about 20 mmol) in 1 L over 3 h | No faster than 150 mg/min |
+| Magnesium sulfate, torsades | 2 g IV over 1–2 min | Repeat after 5–10 min if needed |
+| Phosphate, serum below 0.32 mmol/L | 0.44–0.64 mmol/kg IV | Peripheral up to 6.8 mmol/h |
+| Phosphate, serum 0.32–0.55 mmol/L | 0.32–0.43 mmol/kg IV | Maximum single dose 45 mmol |
+
+# Potassium
+For most patients the maximum is 10 mmol/h at a concentration of up to 40 mmol/L. Faster rates are used only with continuous ECG monitoring: up to 20 mmol/h, or 40 mmol/h when potassium is below 2 mmol/L with ECG changes. Concentrated potassium, such as 40 mmol in 100 mL, goes only through a central line. [el_kcl_premix,el_kcl_uk,ismp_high] The oral or enteral route is safer and is preferred whenever the gut works.
+
+Hypokalaemia that does not respond is often caused by low magnesium, which makes the kidney waste potassium. Replace both. [el_mgso4] In barbiturate coma, potassium moves into cells during the infusion and can rise steeply when the infusion stops, so replace cautiously and check often. [nc_oxford]
+
+# Magnesium
+Give 5 g over 3 hours for severe deficiency and 2 g over 1 to 2 minutes for torsades de pointes. Loss of the patellar reflex is the first sign of excess, followed by respiratory depression. Calcium gluconate is the antidote. In aneurysmal subarachnoid haemorrhage, magnesium is not given as routine to prevent delayed ischaemia, but a low level is corrected as usual. [el_mgso4,el_merck_tdp,aha_sah]
+
+# Phosphate and refeeding
+The dose depends on the serum level and the actual body weight. Potassium phosphate is contraindicated when eGFR is below 30, and it also delivers potassium, which must be counted. [el_kphos] A malnourished patient can develop severe hypophosphataemia within days of starting feeds. Check phosphate, potassium and magnesium before and during the first week, start feeds slowly, and give thiamine first. [el_nice_refeed]
+
+! Recheck levels after every replacement, and reduce doses in kidney impairment. Concentrated potassium chloride is never given as a bolus.
+verify: The link between low magnesium and low potassium, and the behaviour of potassium in barbiturate coma, are standard teaching.

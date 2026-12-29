@@ -1,0 +1,53 @@
+title: Intubation after brain injury
+group: Neurocritical care
+summary: Preventing hypoxia and hypotension, induction and paralysis with doses, ventilation immediately afterwards, and reversal of neuromuscular block.
+keywords: rsi, rapid sequence, intubation, induction, ketamine, etomidate, rocuronium, suxamethonium, succinylcholine, sugammadex, neostigmine, reversal, paralysis
+drugs: ketamine, etomidate, thiopental, propofol, fentanyl, rocuronium, suxamethonium, sugammadex, neostigmine, glycopyrrolate, lidocaine
+---
+A single episode of hypoxia or hypotension worsens the outcome of severe brain injury, and intubation can cause both. Laryngoscopy adds a surge in blood pressure and intracranial pressure. The plan therefore protects oxygenation and blood pressure first and blunts the surge second.
+
+# When to intubate
+Intubate for any of these, and before transfer when one is likely on the way:
+- A GCS of 8 or less, or a rapid fall in consciousness.
+- Loss of airway reflexes.
+- Hypoxia or hypercapnia.
+- Repeated seizures.
+- Severe agitation that prevents imaging or safe care.
+
+Record the GCS, pupils and limb movements first, because sedation will hide them for hours.
+
+# Preparation
+Assume a cervical spine injury after trauma. Remove the front of the collar and use manual in-line stabilisation, with a videolaryngoscope and bougie. [p4_wiles2024] Raise the head of the bed, tilting the whole bed if the spine is not cleared, preoxygenate for 3 minutes, and leave nasal oxygen on during laryngoscopy. Give fluid if volume is low, start or prepare noradrenaline, and set the blood pressure cuff to cycle every minute.
+
+In severe traumatic brain injury keep systolic pressure at 100 mmHg or more at 50 to 69 years, and at 110 mmHg or more at 15 to 49 years or over 70. [btf4] After subarachnoid haemorrhage, avoid a surge as well as a fall.
+
+# Induction and paralysis
+Table: Doses for rapid sequence induction (adults) [ga_ketalar,ga_etomidate,ga_thiopental_uk,d02_diprivan,op_fentanyl_us,nmb_roc,nmb_sux_uk]
+| Drug | IV dose | Comment |
+| Fentanyl | 1 to 3 mcg/kg, 3 min before induction | Blunts the surge; use less or omit if hypotensive |
+| Ketamine | 1 to 2 mg/kg (label 1 to 4.5) | Supports blood pressure; first choice in shock |
+| Etomidate | 0.3 mg/kg (0.2 to 0.6) | Little effect on blood pressure; one dose suppresses the adrenals |
+| Propofol | 1 to 2 mg/kg slowly, less in older or unstable patients | Lowers ICP; often causes hypotension |
+| Thiopental | 4 to 6 mg/kg after a test dose | Lowers ICP; causes hypotension |
+| Rocuronium | 1.2 mg/kg | Lasts about an hour |
+| Suxamethonium | 1 mg/kg | Lasts minutes; see the contraindications |
+
+Halve the dose of any induction drug in shock, and keep the full dose of the neuromuscular blocker. Ketamine does not cause a clinically meaningful rise in intracranial pressure in ventilated patients. [ga_cohen2015] Intravenous lidocaine as pretreatment has no good evidence of benefit. [ga_robinson2001]
+
+! Suxamethonium is contraindicated after the acute phase of spinal cord injury, stroke, major burns and prolonged immobility, in Guillain-Barré syndrome, and with a history of malignant hyperthermia. Fatal hyperkalaemia can follow. [nmb_sux_us,nmb_sux_uk]
+
+# After the tube is in
+Confirm the position with capnography. Start sedation and analgesia at once, because the paralysis outlasts the induction drug. Aim for PaCO2 of 35 to 45 mmHg and check an arterial sample early, since end-tidal readings underestimate it in shock and chest injury. Do not hyperventilate as prophylaxis, and avoid PaCO2 of 25 mmHg or less. [btf4] Brief hyperventilation is only for signs of herniation. Fix the tube with tape and not with a tie around the neck, which obstructs venous drainage.
+
+# Reversing the block
+
+Table: Reversing neuromuscular block [nmb_sug,nmb_neo_us,nmb_glyco]
+| Depth of block | Drug and dose |
+| Moderate (second twitch present) | Sugammadex 2 mg/kg, or neostigmine 0.03 mg/kg with glycopyrronium 0.2 mg per 1 mg neostigmine |
+| Deep (1–2 post-tetanic counts) | Sugammadex 4 mg/kg |
+| Immediate, 3 min after rocuronium 1.2 mg/kg | Sugammadex 16 mg/kg |
+| Suxamethonium | Do not give neostigmine (prolongs phase I block) |
+Note: Neostigmine only once the first twitch is at least 10% of baseline; maximum 0.07 mg/kg or 5 mg.
+
+Sugammadex allows an early neurological examination after rocuronium. It is not recommended when creatinine clearance is below 30 mL/min. If the patient must be paralysed again, wait at least 5 minutes for rocuronium 1.2 mg/kg or 4 hours for 0.6 mg/kg. [nmb_sug]
+verify: The fentanyl dose, dose reduction in shock and thresholds for intubation follow standard emergency anaesthetic practice.

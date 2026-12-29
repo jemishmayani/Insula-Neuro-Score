@@ -1,0 +1,43 @@
+title: Parkinson's disease: drug treatment and advanced therapy
+group: Neurology & stroke
+summary: Choosing the first drug, managing fluctuations, dyskinesia and hallucinations, and when to refer for deep brain stimulation or infusion treatment.
+keywords: parkinson, parkinson's disease, pd, levodopa, dopamine agonist, mao-b, comt, dyskinesia, wearing off, on off, apomorphine, dbs, deep brain stimulation, stn, impulse control disorder, earlystim
+drugs: levodopa-carbidopa, pramipexole, ropinirole, rasagiline, entacapone, amantadine, trihexyphenidyl, apomorphine, quetiapine, clozapine, domperidone, rotigotine, safinamide, selegiline
+---
+Drug treatment relieves symptoms and does not slow the disease, so it starts when symptoms interfere with life and not simply on diagnosis. Bradykinesia with rigidity or rest tremor, an asymmetrical onset and a clear response to levodopa support the diagnosis. Early falls, early autonomic failure, a gaze palsy or a poor response to levodopa suggest another parkinsonian syndrome.
+
+# Starting treatment
+When motor symptoms affect quality of life, offer levodopa with a decarboxylase inhibitor. It is the most effective drug and is best tolerated by older patients. When they do not, levodopa, a non-ergot dopamine agonist or an MAO-B inhibitor are all reasonable. [nm_nice_ng71]
+
+Dopamine agonists cause fewer motor complications early on, but more sleepiness, hallucinations, oedema and impulse control disorders. Warn the patient and family about gambling, spending, eating and hypersexuality before starting, and ask at every visit, because patients seldom volunteer it. Ergot-derived agonists are not first-line because of fibrosis. [nm_nice_ng71]
+
+Table: Drug classes [nm_nice_ng71,p4_fox2018]
+| Class | Examples | Watch for |
+| Levodopa with decarboxylase inhibitor | Levodopa-carbidopa, levodopa-benserazide | Dyskinesia, fluctuations, nausea |
+| Dopamine agonist | Pramipexole, ropinirole, rotigotine, apomorphine | Impulse control disorders, sleep attacks, hallucinations, oedema |
+| MAO-B inhibitor | Rasagiline, selegiline, safinamide | Interactions with serotonergic drugs |
+| COMT inhibitor | Entacapone, opicapone | Dyskinesia, urine discolouration (entacapone) |
+| Other | Amantadine (dyskinesia), trihexyphenidyl (tremor, young patients) | Confusion, hallucinations in older patients |
+
+# Fluctuations and dyskinesia
+After some years the effect of each dose shortens (wearing off), and involuntary movements appear at the peak. 1. Adjust the size and timing of levodopa doses, and separate them from high-protein meals.
+2. For wearing off, add a dopamine agonist, an MAO-B inhibitor or a COMT inhibitor.
+3. For dyskinesia, reduce the single dose or add amantadine. [nm_nice_ng71,p4_fox2018]
+
+# Hallucinations and other non-motor problems
+Look for infection and other causes of delirium, then reduce drugs in this order:
+1. Anticholinergics.
+2. Amantadine.
+3. Dopamine agonists.
+4. MAO-B and COMT inhibitors.
+5. Levodopa, last.
+
+If treatment is still needed, use quetiapine or clozapine, with blood count monitoring for clozapine. All other antipsychotics worsen parkinsonism and are avoided. [nm_nice_ng71] Depression, constipation, postural hypotension, sleep disorder and dementia often affect quality of life more than the tremor, so ask about them.
+
+# Advanced therapy
+Consider referral when motor complications persist despite best medical treatment. Options are apomorphine by injection or infusion, intestinal levodopa gel and deep brain stimulation. [nm_nice_ng71,p4_fox2018] In EARLYSTIM, subthalamic stimulation improved quality of life more than medical treatment in patients with early motor complications. [p4_earlystim]
+
+The best candidates for stimulation still respond clearly to levodopa, have no dementia or uncontrolled psychiatric illness, and are fit for surgery. Symptoms that do not improve with levodopa, such as speech, balance and swallowing, will not improve with stimulation either. Tremor is the exception. Explain this before surgery.
+
+! Never stop levodopa suddenly. It can cause a syndrome like neuroleptic malignant syndrome. The nil by mouth page gives the alternatives.
+verify: The order for reducing drugs and the selection of patients for stimulation follow standard teaching.

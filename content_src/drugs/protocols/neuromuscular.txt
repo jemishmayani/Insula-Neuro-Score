@@ -1,0 +1,35 @@
+title: Neuromuscular respiratory failure: first assessment
+group: Neurology & stroke
+summary: Recognising failing breathing in Guillain-Barré syndrome and myasthenic crisis, deciding when to intubate, and the immunotherapy doses for each.
+keywords: ivig, immunoglobulin, plasma exchange, plex, guillain, gbs, myasthenia, crisis
+drugs: efgartigimod, ivig, prednisolone, pyridostigmine
+---
+Neuromuscular weakness causes a quiet form of respiratory failure. The patient does not look breathless in the usual way, because the muscles that would show effort are weak. Oxygen saturation stays normal until late, and a rising PaCO2 often means that arrest is near. The decision to intubate rests on repeated bedside measurements, not on blood gases.
+
+# What to look for
+Ask the patient to count aloud in one breath, to lift the head from the pillow and to cough. A weak cough, a nasal or wet voice, pooled saliva, paradoxical movement of the abdomen and use of the neck muscles are all late signs. Measure forced vital capacity and maximal inspiratory pressure every 2 to 4 hours at first, with a face mask if the lips are too weak to seal a mouthpiece.
+
+In Guillain-Barré syndrome, respiratory failure is likely when vital capacity falls below 20 mL/kg, maximal inspiratory pressure is weaker than -30 cmH2O, maximal expiratory pressure is below 40 cmH2O, or any of them falls by more than 30%. [p4_lawn2001] The same figures are used as a guide in myasthenia, although its fluctuation makes one reading less reliable. Admit to intensive care before the threshold is reached, and intubate electively in daylight if the trend is downwards.
+
+! Avoid suxamethonium in Guillain-Barré syndrome because of fatal hyperkalaemia. In myasthenia its effect is unpredictable, and the dose of non-depolarising blockers must be reduced sharply.
+
+# Telling the common causes apart
+Table: Bedside differences [ean_gbs,mg_consensus,nl_bradley,nc_whosnake]
+| | Guillain-Barré syndrome | Myasthenic crisis | Neurotoxic snakebite |
+| Onset | Days to 4 weeks | Hours to days, in known or new disease | Hours |
+| Pattern | Ascending limb weakness | Ocular, bulbar and proximal, fatigable | Ptosis first, then descending |
+| Reflexes | Reduced or absent | Normal | Usually normal early |
+| Sensation | Tingling, often pain | Normal | Normal |
+
+Consider also acute cord compression, hypokalaemia, organophosphate poisoning, botulism, brainstem stroke and critical illness neuropathy. A sensory level, or early sphincter involvement, means MRI of the spine before anything else.
+
+# Immunotherapy
+
+Table: Doses [ean_gbs,mg_consensus]
+| Condition | Treatment | Dose |
+| GBS | IVIg | 0.4 g/kg/day for 5 days (2 g/kg total) |
+| GBS | Plasma exchange | 12–15 L in 4–5 exchanges over 1–2 weeks |
+| Myasthenic crisis | IVIg | 2 g/kg total over 2–5 days |
+
+Full care for each disease is on its own page, including the choice between immunoglobulin and plasma exchange.
+verify: The intervals for measuring vital capacity follow usual intensive care practice.

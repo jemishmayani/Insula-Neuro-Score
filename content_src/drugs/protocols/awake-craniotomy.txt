@@ -1,0 +1,36 @@
+title: Awake craniotomy and scalp block
+group: Neuro anaesthesia
+summary: Choosing and preparing the patient, the two techniques, the scalp block nerve by nerve, and the management of seizures and airway problems.
+keywords: awake craniotomy, asleep awake asleep, aaa, mac, monitored anaesthesia care, scalp block, dexmedetomidine, remifentanil, propofol, cortical mapping, eloquent, intraoperative seizure
+drugs: dexmedetomidine, propofol, remifentanil, lidocaine, bupivacaine, ropivacaine, lipid-emulsion, levobupivacaine
+---
+Surgery near language or motor cortex is safer when the patient can speak and move while the surgeon stimulates the brain. Success depends more on selection, preparation and a good scalp block than on any one sedative.
+
+# Selection and preparation
+Not everyone can cooperate. The team weighs the airway, obesity, sleep apnoea, anxiety, cognition, dysphasia, existing weakness and brain swelling. [p3_ghazanwy2014] Contraindications include refusal, severe confusion or dysphasia, and an uncontrolled cough. Meet the patient beforehand, describe the sounds, the position and the tests, and rehearse the language tasks in the patient's own language. Continue antiseizure drugs. Give an antiemetic and dexamethasone.
+
+# Technique
+Either sedation with spontaneous breathing or asleep-awake-asleep anaesthesia with a supraglottic airway is used. A meta-analysis found similar failure rates of about 2%. [p3_ghazanwy2014,p3_stevanovic2016] Common drugs are propofol with low-dose remifentanil, or dexmedetomidine, which preserves breathing. Stop propofol about 15 minutes before mapping, and remifentanil shortly before. [p3_ghazanwy2014] Give capnography and nasal oxygen throughout. Avoid benzodiazepines, which impair testing and suppress the ECoG.
+
+Position the patient while awake where possible, on the side, with padding, a warm blanket and a clear view of a familiar face. Keep the drapes off the face and the airway within reach.
+
+# Scalp block
+Six nerves on each side supply the scalp. Block those in the field, and the pin sites. [p3_ghazanwy2014]
+
+Table: Scalp block nerves [p3_ghazanwy2014]
+| Nerve | Usual site of injection |
+| Supraorbital and supratrochlear | Above the eyebrow, at the supraorbital notch and medially |
+| Auriculotemporal | About 1–1.5 cm in front of the tragus, behind the superficial temporal artery |
+| Zygomaticotemporal | From the lateral orbital margin to the end of the eyebrow |
+| Greater and lesser occipital | Along the superior nuchal line, medial and lateral |
+Note: Maximum local anaesthetic doses are on the local anaesthetic page.
+
+Use bupivacaine, levobupivacaine or ropivacaine with adrenaline, 2 to 3 mL at each site. Work out the maximum dose first, count what the surgeon adds, and observe closely for 15 minutes, because the scalp absorbs quickly. [p3_ghazanwy2014,ga_aoa_last] The block can also weaken the facial nerve when the injection in front of the ear is too deep or too low.
+
+# Problems during surgery
+Seizures occur in about 8% during mapping. Most stop when the surgeon irrigates the cortex with ice-cold saline or Ringer's solution. If not, give a small dose of propofol or a benzodiazepine. [p3_stevanovic2016,p3_ghazanwy2014]
+
+For airway obstruction, stop sedation, lift the chin and insert a nasal airway. Nausea, hypertension, shivering, a full bladder and agitation are common and usually have a simple remedy. Venous air embolism and local anaesthetic toxicity are rare. Conversion to general anaesthesia is needed in about 2%. [p3_ghazanwy2014,p3_stevanovic2016]
+
+! Before the drapes go up, agree how the airway will be secured with the head pinned and turned. A supraglottic airway inserted from the front is usually fastest.
+verify: The injection landmarks, volumes and positioning advice are standard teaching. The cited review names the nerves but not the landmarks.

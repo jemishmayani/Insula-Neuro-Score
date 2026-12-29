@@ -1,0 +1,41 @@
+title: Neuropathic pain and spasticity
+group: Neurology & stroke
+summary: First-line drugs for neuropathic pain with doses, the titration of baclofen and tizanidine, and when to refer for injections or an intrathecal pump.
+keywords: neuropathic pain, spasticity, radiculopathy, amitriptyline, duloxetine, gabapentin, pregabalin, baclofen, tizanidine, muscle relaxant
+drugs: amitriptyline, nortriptyline, duloxetine, gabapentin, pregabalin, capsaicin, baclofen, tizanidine
+---
+Pain and spasticity often occur together after spinal cord injury, stroke and multiple sclerosis, but they need separate goals and separate drugs.
+
+# Neuropathic pain
+The pain is burning, shooting or electric, with allodynia or numbness in the distribution of a nerve, root or tract. Drug treatment helps only some patients, and a realistic aim is a reduction of about a third to a half, with better sleep and function.
+
+Offer amitriptyline, duloxetine, gabapentin or pregabalin. If one does not work or is not tolerated, change to another. [opd_nice_np] A large meta-analysis also supports these as first-line drugs, with lidocaine plasters, capsaicin 8% patches and tramadol as second-line. [pn_neupsig] Tramadol is kept for short-term rescue, and capsaicin cream for localised pain in patients who prefer to avoid tablets. [opd_nice_np] Trigeminal neuralgia is different and is treated with carbamazepine or oxcarbazepine.
+
+Give each drug several weeks at an adequate dose, and stop it gradually if it has not helped. Amitriptyline suits patients who sleep badly but causes retention, confusion and arrhythmia in older people. Duloxetine suits those with depression.
+
+Table: Starting and target doses (adults) [opd_amitrip_uk,opd_cymbalta_eu,opd_neurontin_uk,opd_lyrica,opd_baclofen_oral,opd_zanaflex]
+| Drug | Start | Usual or maximum |
+| Amitriptyline | 10–25 mg at night | 25–75 mg at night |
+| Duloxetine | 60 mg once daily | Avoid if GFR under 30 |
+| Gabapentin | 300 mg day 1, up to 300 mg three times daily by day 3 | Maximum 3600 mg/day |
+| Pregabalin | 75 mg twice daily | Up to 300 mg twice daily |
+| Baclofen | 5 mg three times daily | Maximum 80 mg/day |
+| Tizanidine | 2 mg every 6–8 h | Maximum 36 mg/day |
+Note: Reduce gabapentin and pregabalin in kidney impairment.
+
+! Gabapentinoids with opioids increase the risk of respiratory depression, more so in older patients and in lung or kidney disease.
+
+# Spasticity
+Spasticity is not always harmful. Some patients stand and transfer because of it, so agree the goal before treating. A sudden increase usually has a trigger, so look for it before raising the dose:
+- Urinary infection or a blocked catheter.
+- Constipation.
+- A pressure sore or an ingrown toenail.
+- A fracture or deep vein thrombosis.
+- A blocked shunt or an enlarging syrinx.
+
+Physiotherapy, stretching and splints are the basis of treatment. Baclofen or tizanidine is started low and increased every few days to effect. [opd_baclofen_oral,opd_zanaflex] Baclofen causes drowsiness and weakness. Tizanidine causes less weakness but lowers blood pressure and can injure the liver, so check liver tests. It must not be given with fluvoxamine or ciprofloxacin.
+
+Focal spasticity responds to botulinum toxin with physiotherapy. Severe generalised spasticity that resists tablets may be suitable for an intrathecal baclofen pump, after a test dose.
+
+! Never stop baclofen suddenly. Withdrawal causes rebound spasticity, hallucinations, seizures and high fever, and is most dangerous when an intrathecal pump fails. [opd_baclofen_oral] Reduce tizanidine by 2 to 4 mg a day. [opd_zanaflex]
+verify: The advice on triggers, physiotherapy, botulinum toxin and intrathecal baclofen follows standard rehabilitation teaching.

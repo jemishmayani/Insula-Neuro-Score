@@ -1,0 +1,22 @@
+title: Chronic subdural haematoma
+group: Perioperative neurosurgery
+summary: Burr hole drainage with a subdural drain, why dexamethasone is avoided, and the place of middle meningeal artery embolisation.
+keywords: csdh, chronic subdural, chronic subdural haematoma, burr hole, subdural drain, mma embolisation, middle meningeal artery, embolise, dex-csdh, markwalder
+drugs: dexamethasone, atorvastatin
+---
+A chronic subdural haematoma is a slowly enlarging collection of altered blood between the dura and the arachnoid, surrounded by membranes with fragile new vessels that bleed again. It is a disease of older adults, often after a trivial injury, and brain atrophy, alcohol and antithrombotic drugs raise the risk. [v_greenberg11] It presents over weeks with headache, gait disturbance, hemiparesis, confusion or drowsiness, and is easily mistaken for a stroke or dementia. The Markwalder grade, from 0 (no symptoms) to 4 (coma), records severity. [ns_markwalder]
+
+# Before surgery
+Check the platelet count, INR and aPTT, and ask about anticoagulants and antiplatelet drugs. A coagulopathy is corrected before burr holes unless the patient is deteriorating too fast to wait. Reversal doses are on the antithrombotic reversal page.
+
+# Surgery
+A symptomatic haematoma is evacuated through one or two burr holes and washed out. Leaving a subdural drain for about 48 hours lowered recurrence from 24% to 9% and also lowered 6-month mortality. [p4_santarius2009] Mobilise the patient early once the drain is out.
+
+Embolisation of the middle meningeal artery cuts off the blood supply to the membranes. In EMBOLISE, adding it to surgery lowered recurrence or progression that needed another operation from about 11% to 4%. The neurointerventional societies now recommend it alongside surgery. They consider it reasonable on its own when surgery carries a high risk, for example with a bleeding disorder. The operator first looks for dangerous collaterals to the ophthalmic artery and the cranial nerves. [p4_embolise,v_snis_mma]
+
+# Dexamethasone
+Dexamethasone is not recommended as routine treatment. In Dex-CSDH, a two-week tapering course from 8 mg twice daily reduced repeat surgery (1.7% against 7.1%), but fewer patients had a favourable outcome at 6 months and adverse events were more frequent. [dexcsdh]
+
+# Afterwards
+No trial defines when to restart antithrombotic drugs. The decision weighs the risk of thrombosis against recurrence and is shared with the physician who prescribed them. [p4_santarius2009] A patient who fails to improve or gets worse again needs a repeat CT to look for recurrence, acute bleeding, tension pneumocephalus or a contralateral collection. Seizures are the other common cause.
+verify: NICE published draft guidance on embolisation in July 2026. Its final version was not read.

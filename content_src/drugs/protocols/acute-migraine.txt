@@ -1,0 +1,39 @@
+title: Acute migraine and status migrainosus
+group: Neurology & stroke
+summary: Red flags to check first, injections for the emergency department, tablets for home, and the limits on repeat doses.
+keywords: migraine, status migrainosus, headache, emergency department, triptan, sumatriptan, metoclopramide, prochlorperazine, rizatriptan
+drugs: sumatriptan, rizatriptan, metoclopramide, prochlorperazine, ibuprofen, paracetamol, dexamethasone, dihydroergotamine, rimegepant, zolmitriptan
+---
+Most patients who come to the emergency department with migraine have already tried tablets, and vomiting or gastric stasis has often prevented absorption. Parenteral treatment is therefore the rule. An attack that lasts more than 72 hours is status migrainosus.
+
+# First exclude a secondary cause
+Investigate before treating as migraine if there is any of these:
+- A thunderclap onset, with maximum pain within a minute or so.
+- Fever, neck stiffness or drowsiness.
+- A new focal sign, seizure or papilloedema.
+- Pregnancy or the weeks after delivery.
+- Cancer, immunosuppression or anticoagulant treatment.
+- A first severe headache after the age of 50.
+- A clear change in a known pattern.
+
+Relief with a triptan does not prove that the headache is benign.
+
+# In the emergency department
+Offer intravenous metoclopramide, intravenous prochlorperazine or subcutaneous sumatriptan. [mi_orr2016] The two antiemetics treat the pain as well as the nausea. Injected slowly, they are less likely to cause akathisia, and an antihistamine or benzodiazepine relieves it. Correct dehydration, and add an NSAID or paracetamol. Give dexamethasone once to reduce recurrence over the next days. Opioids are not first-line, because they work less well and increase recurrence and return visits. [mi_orr2016]
+
+Table: Doses (adults) [mi_mcp_uk,mi_mhra_mcp,mi_stemetil,mi_imitrex_inj,mi_imitrex_tab,mi_maxalt]
+| Drug | Dose | Limit |
+| Metoclopramide | 10 mg IV over at least 3 min | 30 mg/day, 5 days |
+| Prochlorperazine | 10 mg IV, no faster than 5 mg/min | 40 mg/day |
+| Sumatriptan SC | 6 mg; repeat after at least 1 h | 12 mg in 24 h |
+| Sumatriptan oral | 50–100 mg; repeat after at least 2 h | 200 mg in 24 h |
+| Rizatriptan | 10 mg (5 mg with propranolol) | 30 mg in 24 h |
+
+# At home
+A triptan with an NSAID or paracetamol works better than either alone, with an antiemetic if needed. [mi_nice_cg150] Take it early, while the pain is still mild. If one triptan fails in two or three attacks, try another or a different route. Zolmitriptan nasal spray 2.5 mg (maximum 5 mg per dose and 10 mg in 24 hours) avoids the stomach. [r7_zomig]
+
+Triptans are contraindicated in coronary or cerebrovascular disease, uncontrolled hypertension, and hemiplegic migraine or migraine with brainstem aura. [mi_imitrex_tab,mi_maxalt] Rimegepant 75 mg once in 24 hours does not constrict vessels, although it has been little studied in serious heart disease. Dihydroergotamine 1 mg by injection is an option when there is no vascular disease, but never within 24 hours of a triptan. [r5_nurtec,r5_dhe]
+
+! Limit triptans to fewer than 10 days a month and simple analgesics to fewer than 15. Beyond that, the treatment itself maintains the headache.
+verify: Dexamethasone doses vary between trials, and no single dose is given here for that reason.
+verify: The red flags follow standard teaching.

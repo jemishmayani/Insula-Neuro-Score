@@ -1,0 +1,46 @@
+title: Neuroleptic malignant syndrome and serotonin syndrome
+group: Neurocritical care
+summary: Telling two drug-induced hyperthermic emergencies apart, stopping the cause, cooling, and the specific drugs for each.
+keywords: nms, neuroleptic malignant syndrome, serotonin syndrome, serotonin toxicity, hunter criteria, cyproheptadine, bromocriptine, dantrolene, hyperthermia, rigidity, clonus, ssri, antipsychotic
+drugs: dantrolene, bromocriptine, lorazepam, diazepam, haloperidol, cyproheptadine, fluoxetine, methylene-blue
+---
+Both present with fever, altered consciousness, autonomic instability and muscle overactivity in a patient taking psychotropic drugs. The drug history and the neuromuscular signs separate them. Exclude infection, heat stroke, thyroid storm and malignant hyperthermia as well.
+
+Table: Telling them apart [p3_boyer2005,p3_strawn2007]
+| Feature | Serotonin syndrome | NMS |
+| Onset | Hours | Days |
+| Neuromuscular | Clonus, hyperreflexia (legs more than arms) | Lead-pipe rigidity, slowness |
+| Pupils and gut | Dilated pupils, diarrhoea, increased bowel sounds | Normal pupils, normal or reduced bowel sounds |
+| Cause | Serotonergic drugs | Dopamine antagonists |
+
+# Serotonin syndrome
+It begins within hours of starting, increasing or combining serotonergic drugs. The Hunter criteria require a serotonergic drug and one of these: [p3_dunkley2003]
+- Spontaneous clonus.
+- Inducible clonus with agitation or sweating.
+- Ocular clonus with agitation or sweating.
+- Tremor with hyperreflexia.
+- Hypertonia, with a temperature above 38 °C and ocular or inducible clonus.
+
+Test for clonus at the ankles, where it is most obvious.
+
+Triggers that are easily missed in hospital are linezolid, methylene blue, pethidine and tramadol, and fluoxetine, whose effect lasts about 5 weeks after the last dose. [r6_provayblue,r6_fluoxetine,r6_demerol]
+
+Stop the drugs, give fluids and benzodiazepines, and consider cyproheptadine. A temperature above about 41 °C needs immediate sedation, paralysis with a non-depolarising drug and ventilation, because muscle activity generates the heat. Antipyretics do not help. [p3_boyer2005] Most patients recover within a day or two of stopping the drug.
+
+# Neuroleptic malignant syndrome
+It develops over days after a dopamine antagonist is started or increased, or after a dopaminergic drug is stopped. The signs are lead-pipe rigidity, fever, autonomic instability and altered consciousness, with a high creatine kinase. [p3_strawn2007] Missed levodopa in Parkinson's disease causes the same picture. In that case restart the usual dose at once. [nm_pduk_emerg]
+
+Stop the antipsychotic, cool and rehydrate, and give benzodiazepines. Bromocriptine or amantadine is used in moderate disease, and dantrolene is added in severe disease. Electroconvulsive therapy is an option when drugs fail. [p3_strawn2007] Recovery takes one to two weeks, and longer after a depot injection.
+
+Table: Specific drugs (adults) [p3_boyer2005,p3_strawn2007]
+| Drug | Dose |
+| Cyproheptadine (serotonin syndrome) | 12 mg orally or by NG tube, then 2 mg every 2 h while symptoms continue; maintenance 8 mg every 6 h |
+| Lorazepam (NMS) | 1–2 mg IV or IM every 4–6 h |
+| Bromocriptine (NMS) | 2.5–5 mg orally or by NG tube every 8 h; up to 45 mg/day |
+| Amantadine (NMS) | 100 mg orally or by NG tube every 8 h |
+| Dantrolene (severe NMS) | 1–2.5 mg/kg IV, then 1 mg/kg every 6 h if fever and rigidity settle quickly; not with verapamil or diltiazem |
+Note: Cyproheptadine is only available orally; crush tablets for an NG tube.
+
+# Supportive care
+Check creatine kinase, potassium, creatinine and urine for rhabdomyolysis, and keep a high urine output. Avoid physical restraint, because isometric contraction worsens hyperthermia and acidosis. Avoid suxamethonium, because rhabdomyolysis raises potassium.
+verify: Drug treatment of neuroleptic malignant syndrome rests on case series and expert opinion. The doses come from an algorithm seen in a secondary source, and all are off-label.

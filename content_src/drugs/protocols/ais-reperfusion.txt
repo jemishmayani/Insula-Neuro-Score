@@ -1,0 +1,74 @@
+title: Acute ischaemic stroke: thrombolysis and thrombectomy
+group: Neurology & stroke
+summary: Who should receive intravenous thrombolysis, who should go for mechanical thrombectomy, the time windows for each, and the blood pressure limits around treatment.
+keywords: stroke, acute ischaemic stroke, ais, thrombolysis, ivt, tpa, rtpa, alteplase, tenecteplase, tnk, thrombectomy, evt, mt, lvo, aspects, nihss, dawn, defuse 3, wake-up stroke, basilar, window
+drugs: alteplase, tenecteplase, aspirin, clopidogrel, labetalol, nicardipine, lecanemab
+---
+Reperfusion within the first hours is the only treatment that reverses the deficit of an acute ischaemic stroke, and the benefit falls with every delay. Before a thrombolytic is given, only two investigations are essential in most patients: a non-contrast CT of the head to exclude haemorrhage, and a blood glucose. Hypoglycaemia mimics stroke, so a level below 60 mg/dL (3.3 mmol/L) is corrected first and the patient is examined again. [aha_ais,aha_ais2019]
+
+# Intravenous thrombolysis
+Alteplase or tenecteplase is given within 4.5 hours of the time the patient was last known to be well when the deficit is disabling, whatever the NIHSS score, and advanced imaging should not delay it. [aha_ais] A deficit is disabling when it would prevent the patient from returning to daily activities or work. Non-disabling deficits, such as isolated sensory symptoms, did not benefit from thrombolysis, and short-term dual antiplatelet therapy is preferred for them. [aha_ais] The doses are on the cerebrovascular drugs page.
+
+Selected patients can be treated later. With an unknown time of onset, or 4.5 to 9 hours after onset, thrombolysis can be given when MRI shows a DWI-FLAIR mismatch or when CT or MR perfusion shows salvageable tissue. [aha_ais,p3_berge2021] Between 4.5 and 24 hours after a large vessel occlusion, it may be considered when thrombectomy is not possible and imaging shows salvageable tissue, under the direction of someone with stroke expertise. [aha_ais]
+
+Blood pressure must be below 185/110 mmHg before the drug is given and is kept below 180/105 mmHg for the next 24 hours, usually with intravenous labetalol or nicardipine. [aha_ais,aha_ais2019] Neurological observations and blood pressure are recorded every 15 minutes for 2 hours, every 30 minutes for 6 hours and then hourly to 24 hours. [aha_ais2019]
+
+Table: Thrombolysis: do not give [aha_ais]
+| Area | AHA 2026 |
+| Imaging | Acute intracranial haemorrhage; extensive clear hypodensity |
+| Injury or surgery | Moderate to severe head injury, or intracranial or spinal surgery, within 14 days; acute spinal cord injury within 3 months |
+| Blood tests | Platelets under 100,000/mm³, INR over 1.7, aPTT over 40 s or PT over 15 s |
+| Disease | Infective endocarditis, aortic arch dissection, intra-axial brain tumour |
+| Anti-amyloid treatment | On an anti-amyloid antibody, or known ARIA: avoid |
+Note: No recent warfarin or heparin: you can start before clotting results are back, and stop if they are abnormal.
+
+Table: Thrombolysis: decide case by case [aha_ais]
+| Situation | What to weigh (AHA 2026) |
+| DOAC within 48 hours | Safety unknown: last dose, kidney function, severity, whether thrombectomy is available |
+| Head injury or neurosurgery, 14 days to 3 months ago | Type and severity; ask the neurosurgical team |
+| Ischaemic stroke within 3 months | How recent and how large |
+| Previous intracerebral haemorrhage | Higher risk with amyloid angiopathy than with a treated cause |
+| GI or urinary bleeding within 21 days | Whether it has been treated; ask that specialty |
+| Major non-CNS trauma within 14 days, or surgery within 10 days | Site and surgical advice |
+| Pregnancy and after delivery | May be considered in moderate or severe stroke; ask obstetrics |
+| Lumbar puncture within 7 days | May be considered |
+Note: Not a complete list: see Table 8 of the guideline.
+
+A neck artery dissection does not rule out thrombolysis, which is reasonably safe within 4.5 hours. It should also be considered in patients known to have an unruptured aneurysm, moyamoya disease or an extra-axial tumour. When a stroke mimic is possible but there is no contraindication, the risk of harm from treating is low. [aha_ais]
+
+! Ask about lecanemab or another anti-amyloid antibody. Amyloid-related imaging abnormalities can mimic a stroke, and fatal haemorrhage has followed thrombolysis in people taking one. AHA 2026 advises against thrombolysis in them. [aha_ais,r7_leqembi]
+
+# Mechanical thrombectomy
+Eligible patients receive intravenous thrombolysis first, but the groin puncture is not delayed to see whether it works. [aha_ais] For an occlusion of the internal carotid artery or the M1 segment, AHA 2026 recommends thrombectomy in a patient with a pre-stroke modified Rankin score of 0 to 1 and an NIHSS of 6 or more, using the imaging thresholds below.
+
+Table: Thrombectomy: ICA or M1 occlusion (AHA 2026) [aha_ais]
+| Criterion | Threshold |
+| Pre-stroke function | mRS 0–1 |
+| Occlusion | Internal carotid or M1 segment |
+| Age | 18 years or over |
+| Severity | NIHSS 6 or more |
+| Within 6 hours | ASPECTS 3–10 (0–2: reasonable if under 80 without major mass effect) |
+| 6 to 24 hours | ASPECTS 6–10 (3–5: if under 80 without major mass effect) |
+
+The 2026 American Heart Association stroke guideline widened these criteria. Within 6 hours the lower ASPECTS limit used to be 6, and between 6 and 24 hours the DAWN or DEFUSE 3 criteria used to be required. [aha_ais]
+
+A basilar artery occlusion is treated within 24 hours when the pre-stroke score is 0 to 1, the NIHSS is 10 or more and the posterior circulation ASPECTS is 6 or more. With an NIHSS of 6 to 9 the benefit is not established. [aha_ais] Within 6 hours and with an ASPECTS of 6 or more, thrombectomy is also reasonable for a pre-stroke score of 2 and for an occlusion of a dominant proximal M2 branch, although the benefit in M2 disease is uncertain. It is not recommended for other M2 occlusions or for distal middle, anterior or posterior cerebral artery occlusions. [aha_ais]
+
+After successful reperfusion, systolic pressure should not be lowered intensively to below 140 mmHg. This did not improve outcome and may cause harm. [aha_ais]
+
+# Complications after thrombolysis
+Headache, vomiting, a sharp rise in blood pressure or any neurological decline during the infusion or in the next 24 hours is treated as an intracranial haemorrhage until CT shows otherwise. [aha_ais2019,v42_tpa_sich]
+1. Stop the infusion.
+2. Send a full blood count, PT, aPTT, fibrinogen and a cross-match, and arrange an immediate non-contrast CT.
+3. If haemorrhage is confirmed, give 10 units of cryoprecipitate over 10 to 30 minutes. Give more until fibrinogen is at least 150 mg/dL.
+4. If cryoprecipitate is not available or is contraindicated, give an antifibrinolytic such as tranexamic acid.
+5. Involve neurosurgery and haematology, and control blood pressure and intracranial pressure.
+
+Orolingual angio-oedema occurs in a small proportion of patients, more often in those taking an ACE inhibitor. Stop the infusion, withhold the ACE inhibitor and assess the airway at once, because swelling of the larynx, palate, floor of the mouth or oropharynx that progresses within 30 minutes carries a higher risk of intubation. Treat in this order: [aha_ais2019,v42_acep_angio]
+1. Methylprednisolone 125 mg IV.
+2. Diphenhydramine 50 mg IV.
+3. Famotidine 20 mg IV.
+4. If the swelling increases, adrenaline 0.1%, 0.3 mL subcutaneously or 0.5 mL by nebuliser.
+
+Antiplatelet drugs and anticoagulants are usually withheld for 24 hours after thrombolysis and started once repeat imaging has excluded haemorrhage. [aha_ais,aha_ais2019]
+verify: The bleeding and angio-oedema steps come from the 2019 AHA guideline and published tables based on it. Check that the 2026 edition of the same guideline keeps the same doses.

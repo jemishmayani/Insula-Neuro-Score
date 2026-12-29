@@ -1,0 +1,27 @@
+title: Steroid cover for surgery and adrenal crisis
+group: Perioperative neurosurgery
+summary: Recognising adrenal crisis, hydrocortisone doses for the crisis and for surgery, and who needs cover.
+keywords: steroid cover, stress dose, adrenal crisis, adrenal insufficiency, hydrocortisone, perioperative steroids, hypopituitarism, addison
+drugs: hydrocortisone, dexamethasone, prednisolone, fludrocortisone, levothyroxine
+---
+The normal response to surgery or severe illness is a several-fold rise in cortisol. A patient with adrenal or pituitary failure, or whose adrenal axis is suppressed by long-term corticosteroids, cannot produce it and may develop refractory hypotension. Patients who take prednisolone 5 mg a day or more, or an equivalent dose, for over 4 weeks are considered at risk. [p2_woodcock2020]
+
+Table: Hydrocortisone (adults) [bornstein,p2_woodcock2020]
+| Situation | Dose |
+| Adrenal crisis | 100 mg IV, then 200 mg/24 h |
+| Major surgery | 100 mg IV at induction, then 200 mg/24 h |
+| After major surgery, eating again | Double the usual oral dose for 48 h or more |
+
+# Adrenal crisis
+Suspect it when hypotension does not respond to fluid or vasopressors, with vomiting, abdominal pain, confusion, hypoglycaemia, hyponatraemia or, in primary disease, hyperkalaemia. Take blood for cortisol if that causes no delay, and give hydrocortisone 100 mg IV at once with rapid saline. Do not wait for the result. Continue 200 mg over 24 hours, by infusion or as 50 mg every 6 hours. [bornstein] Correct hypoglycaemia and treat the trigger, which is often an infection or a missed dose.
+
+# Cover for surgery
+For major surgery, give hydrocortisone 100 mg IV at induction, then 200 mg over 24 hours by continuous infusion while the patient is nil by mouth. If an infusion is not possible, 50 mg every 6 hours IM or IV is the alternative. Once the patient is eating, double the usual oral dose for 48 hours, or longer if recovery is slow. [p2_woodcock2020]
+
+Dexamethasone given for oedema covers the glucocorticoid need of a patient with secondary insufficiency. It has no mineralocorticoid effect, so it is not adequate alone in primary adrenal insufficiency. [p2_woodcock2020]
+
+After pituitary surgery, some units give routine cover and others give it according to the morning cortisol. Follow the local endocrine protocol. [ne_fleseriu2016]
+
+! Replace cortisol before thyroxine in hypopituitarism. Thyroxine speeds up cortisol clearance and can precipitate a crisis. [ne_fleseriu2016]
+! Everyone on long-term corticosteroids needs written sick-day rules and a steroid card.
+verify: The surgical regimen is summarised from the 2020 guideline of the Association of Anaesthetists. Check the paper for minor and intermediate surgery.

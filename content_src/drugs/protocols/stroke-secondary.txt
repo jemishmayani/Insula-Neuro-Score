@@ -1,0 +1,32 @@
+title: Secondary prevention after ischaemic stroke and TIA
+group: Neurology & stroke
+summary: Dual antiplatelet therapy after minor stroke, timing of anticoagulation in atrial fibrillation, lipid and blood pressure targets, and carotid surgery.
+keywords: secondary prevention, stroke prevention, tia, dapt, dual antiplatelet, chance, point, elan, atrial fibrillation, doac, statin, ldl, carotid endarterectomy, nascet, pfo, intracranial stenosis, sammpris
+drugs: aspirin, clopidogrel, ticagrelor, atorvastatin, apixaban, rivaroxaban, dabigatran, warfarin, cilostazol, dipyridamole, edoxaban, rosuvastatin
+---
+The risk of another stroke is highest in the first days, so the mechanism is sought at once and treatment starts before the work-up is complete. Prolonged rhythm monitoring looks for atrial fibrillation when no cause is found.
+
+# Antiplatelet treatment
+After a minor ischaemic stroke (NIHSS 3 or less) or a high-risk TIA (ABCD2 score 4 or more), aspirin with clopidogrel is started within 24 hours and continued for 21 days, followed by a single antiplatelet drug. CHANCE and POINT both showed fewer recurrent strokes, and bleeding rose with longer courses. The loading dose of clopidogrel was 300 mg in CHANCE and 600 mg in POINT. [opd_aha_sp2021,opd_chance,opd_point,opd_eso_dapt] The same 21-day combination is reasonable 24 to 72 hours after onset, or with an NIHSS of 4 to 5 within 24 hours, when the cause is presumed to be atherosclerosis and thrombolysis was not given. [aha_ais] Dual therapy is not used after a large stroke or within 24 hours of thrombolysis without specialist advice.
+
+In the long term, a non-cardioembolic stroke is treated with one antiplatelet regimen: aspirin, clopidogrel, or aspirin with dipyridamole. [opd_aha_sp2021]
+
+Table: Antithrombotic choice [opd_aha_sp2021,opd_chance,opd_point,p4_elan]
+| Situation | Usual choice |
+| Minor stroke or high-risk TIA within 24 h | Aspirin + clopidogrel for 21 days, then one antiplatelet |
+| Other non-cardioembolic stroke | One antiplatelet long term |
+| Atrial fibrillation | DOAC; start early (ELAN timing) once haemorrhage is excluded |
+| Intracranial stenosis 70–99% | Aspirin + clopidogrel up to 90 days, intensive risk factor control |
+Note: Loading doses: clopidogrel 300 mg (CHANCE) or 600 mg (POINT) with aspirin.
+
+# Atrial fibrillation
+A direct oral anticoagulant is preferred to warfarin. In ELAN, starting within 48 hours after a minor or moderate stroke, or on day 6 or 7 after a major stroke, was no worse than starting later. [opd_aha_sp2021,p4_elan] Edoxaban is given as 60 mg once daily, or 30 mg when creatinine clearance is 15 to 50 mL/min. The US edoxaban label advises against it when clearance is above 95 mL/min, because ischaemic strokes were more frequent than with warfarin. [r5_savaysa]
+
+# Lipids and blood pressure
+After an atherosclerotic stroke, a statin titrated to an LDL cholesterol below 70 mg/dL (1.8 mmol/L) lowered major vascular events in the Treat Stroke to Target trial, and high-dose atorvastatin reduced recurrent stroke in SPARCL. [p4_tst,opd_sparcl] Rosuvastatin is an alternative high-intensity statin. Plasma levels run higher in Asian patients, who start at 5 mg. [r8_rosuvastatin] Once the patient is stable, a blood pressure below 130/80 mmHg is reasonable for most. [opd_aha_sp2021]
+
+# Arterial stenosis and patent foramen ovale
+Symptomatic carotid stenosis of 70 to 99% is treated by endarterectomy, ideally within 2 weeks, when the surgical team's complication rate is low. In NASCET, surgery lowered the two-year risk of ipsilateral stroke from 26% to 9%. For 50 to 69% stenosis surgery is reasonable depending on the patient, and below 50% it is not indicated. [opd_aha_sp2021,p4_nascet]
+
+Symptomatic intracranial stenosis of 70 to 99% is managed medically, with aspirin and clopidogrel for up to 90 days and intensive control of risk factors. Stenting is not first-line. [opd_aha_sp2021] In a patient aged 18 to 60 with an otherwise unexplained stroke and a patent foramen ovale, closure is reasonable after a discussion with a cardiologist. [opd_aha_sp2021]
+verify: The age range for closure of a patent foramen ovale is summarised from the 2021 American Heart Association guideline.

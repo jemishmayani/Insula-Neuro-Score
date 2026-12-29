@@ -1,0 +1,34 @@
+title: Nausea and vomiting after craniotomy
+group: Neuro anaesthesia
+summary: Estimating the risk, combining drugs from different classes, doses with timing, and rescue treatment.
+keywords: ponv, postoperative nausea, vomiting, antiemetic, apfel, ondansetron, dexamethasone, droperidol, aprepitant, palonosetron, amisulpride, craniotomy
+drugs: ondansetron, granisetron, dexamethasone, droperidol, haloperidol, aprepitant, palonosetron
+---
+Without prophylaxis, about half of patients vomit after a craniotomy, and more after posterior fossa surgery. Vomiting raises venous, arterial and intracranial pressure, and a drowsy patient may aspirate. It can also be the first sign of a haematoma or raised pressure, so prevention makes later vomiting easier to interpret.
+
+# Estimating the risk
+The Apfel score gives one point each for female sex, being a non-smoker, a history of postoperative nausea or motion sickness, and postoperative opioids. Volatile anaesthetics, nitrous oxide and long surgery add to the risk. [p3_gan2020] The score does not count the site of surgery, so treat most neurosurgical patients as higher risk than their score suggests.
+
+# Prophylaxis
+The Fifth Consensus Guidelines on postoperative nausea and vomiting (2026) advise two agents from different classes to an adult with one or two risk factors, and three or four to an adult with three or more. Reduce the baseline risk as well, with propofol infusion in place of volatile agents, fewer opioids and good hydration. [p3_gan2026] Ondansetron with dexamethasone is the usual pair. Dexamethasone already given for tumour oedema counts as one agent. [p3_gan2026,opd_zofran_iv]
+
+Table: Adult prophylaxis doses (Fifth consensus) [p3_gan2026,opd_zofran_iv,opd_zofran_oral,r3a_granisetron]
+| Drug | Dose | Timing |
+| Dexamethasone | 4–8 mg IV | At induction |
+| Ondansetron | 4 mg IV (label also gives 16 mg orally) | End of surgery (label: before induction) |
+| Granisetron | 0.1–3 mg IV (label 1 mg) | End of surgery (label: before induction or reversal) |
+| Droperidol | 0.625 mg IV | End of surgery |
+| Aprepitant | 40–80 mg orally | At induction |
+| Metoclopramide | 10 mg | Not fixed |
+| Palonosetron | 0.075 mg IV | Not fixed |
+| Amisulpride | 5 mg IV | Not fixed |
+| Haloperidol | 0.5–2 mg IV or IM | Not fixed |
+
+Aprepitant acts longest and causes neither sedation nor QT prolongation, which suits a high-risk patient. Droperidol and haloperidol may sedate and prolong the QT interval. Scopolamine patches can cause confusion and dilated pupils, so they are best avoided.
+
+# Rescue treatment
+Examine the patient first: consciousness, pupils, wound and blood pressure. If these are unchanged, use a drug from a class that has not been given. Repeat a 5-HT3 antagonist or butyrophenone only after 6 hours and only if nothing else is available. Do not repeat long-acting drugs such as palonosetron, aprepitant or dexamethasone. [p3_gan2026,p3_gan2020]
+
+! Avoid metoclopramide, droperidol, haloperidol and prochlorperazine in Parkinson's disease. [nm_pduk_emerg]
+! Check glucose after dexamethasone, especially in diabetes.
+verify: The incidence after craniotomy and the comments on individual drugs follow usual neuroanaesthetic teaching.

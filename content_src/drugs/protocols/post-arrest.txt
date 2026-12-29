@@ -1,0 +1,31 @@
+title: After cardiac arrest: temperature and neurological prognosis
+group: Neurocritical care
+summary: Preventing fever, keeping oxygen, carbon dioxide and blood pressure in range, and waiting at least 72 hours before a prognosis from several tests.
+keywords: cardiac arrest, post resuscitation, rosc, hypoxic ischaemic encephalopathy, hie, ttm, targeted temperature management, fever control, prognostication, ssep, n20, nse, myoclonus, erc
+drugs: levetiracetam, valproate, propofol, noradrenaline
+---
+Hypoxic-ischaemic brain injury is the commonest cause of death in patients who reach intensive care after a cardiac arrest. The first task is to find and treat the cause of the arrest, including coronary angiography when it is indicated. The second is to avoid further injury to a brain whose autoregulation is impaired.
+
+# Temperature
+In a patient who stays comatose, actively prevent fever by keeping the temperature at or below 37.5 °C for 36 to 72 hours. Do not actively rewarm a patient who arrives mildly hypothermic. [p4_erc2025] Earlier guidance aimed for 33 °C, but TTM2 found no difference in mortality between 33 °C and normothermia with early treatment of fever. [nc_ttm2]
+
+# Oxygen, carbon dioxide and blood pressure
+Keep SpO2 at 94 to 98% (PaO2 75 to 100 mmHg), PaCO2 at 35 to 45 mmHg and mean arterial pressure above 60 to 65 mmHg. [p4_erc2025] Hyperventilation reduces cerebral blood flow, and high oxygen tension adds oxidative injury.
+
+# Seizures
+Treat clinical seizures. Levetiracetam or valproate is suggested. Prophylaxis is not recommended. [p4_erc2025] Monitor the EEG in a comatose patient, since many seizures after an arrest are non-convulsive. Myoclonus that begins later in a patient who has regained consciousness is Lance-Adams syndrome and does not mean a poor outcome.
+
+# Prognosis
+Wait at least 72 hours after the return of circulation, and longer if sedatives, hypothermia, kidney or liver failure, shock or metabolic disturbance could explain the coma. Assess patients who still do not obey commands. A poor outcome is likely when two or more of the predictors below are present. [p4_erc2025]
+
+Table: Multimodal predictors of poor outcome (2 or more) [p4_erc2025]
+| Test | Timing |
+| Absent pupillary and corneal reflexes | 72 h or later |
+| Bilaterally absent N20 SSEP | 24 h or later |
+| Highly malignant EEG | After 24 h |
+| NSE above 60 µg/L | 48 h and/or 72 h |
+| Status myoclonus | Within 72 h |
+| Diffuse anoxic injury on CT or MRI | CT early; MRI 2–7 days |
+
+If fewer than two are present, the outcome is uncertain. Continue treatment and assess again. No single finding justifies withdrawal, and an early pessimistic opinion can bring about the outcome it predicts. Explain to the family from the start that the first days cannot give an answer.
+verify: The antiseizure drugs suggested were read in a summary of the 2025 European Resuscitation Council guideline.

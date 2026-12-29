@@ -1,0 +1,33 @@
+title: Relapse of multiple sclerosis and attacks of NMOSD
+group: Neurology & stroke
+summary: High-dose methylprednisolone for both, early plasma exchange for neuromyelitis optica spectrum disorder, and how to tell the two apart.
+keywords: ms, multiple sclerosis, relapse, nmosd, neuromyelitis optica, aqp4, mog, mogad, optic neuritis, transverse myelitis, ivmp, methylprednisolone, plex, plasma exchange, immunoadsorption
+drugs: methylprednisolone, prednisolone, satralizumab
+---
+A relapse is a new or worsening neurological deficit that lasts more than 24 hours without fever or infection. The two diseases look alike at first, but the stakes differ. Recovery from a relapse of multiple sclerosis is usually good, while a single attack of neuromyelitis optica spectrum disorder (NMOSD) can leave permanent blindness or paraplegia. NMOSD is relatively common in India.
+
+# Exclude a pseudo-relapse
+Old deficits return with fever, heat, urinary infection or exhaustion. Check the urine, chest and temperature before giving corticosteroids. [nice_ms]
+
+# Which disease is it?
+Suspect NMOSD with bilateral or severe optic neuritis, a cord lesion that extends over three or more vertebral segments, or unexplained hiccups and vomiting from an area postrema lesion. Test serum for AQP4 and MOG antibodies in any severe or atypical first attack, ideally before plasma exchange. [p3_kumpfel2023] The distinction matters for prevention as well, because interferon beta, natalizumab and fingolimod can worsen NMOSD. [p3_kumpfel2023,nl_bradley]
+
+# Treatment of the attack
+
+Table: Attack treatment (adults) [nice_ms,p3_kumpfel2023]
+| Condition | Treatment | Dose |
+| MS relapse | Oral methylprednisolone | 0.5 g daily for 5 days |
+| MS relapse | IV methylprednisolone | 1 g daily for 3–5 days |
+| NMOSD attack | IV methylprednisolone | 1 g/day for 3–5 days, then oral taper |
+| NMOSD attack | Plasma exchange or immunoadsorption | About 5 cycles; start early |
+Note: NEMOS taper: prednisolone from 1 mg/kg/day or 20–30 mg/day, down to 10–15 mg/day within 2–3 weeks, with a proton pump inhibitor and VTE prophylaxis.
+
+In multiple sclerosis, treat relapses that affect daily activities as early as possible and within 14 days. Oral methylprednisolone is the first choice. The intravenous route is for patients who do not tolerate or respond to tablets, or who need admission. Lower doses are not used. [nice_ms] Corticosteroids shorten the relapse and do not change long-term disability.
+
+In NMOSD, start intravenous methylprednisolone at once and plan for plasma exchange on the first day. Begin it early when recovery is poor. Use it first in severe myelitis, or when earlier attacks responded poorly to corticosteroids. The usual course is about 5 cycles, daily or on alternate days, up to 10. [p3_kumpfel2023] Immunoglobulin is not a standard treatment for attacks.
+
+Infuse 1 g of methylprednisolone over at least 30 minutes, and check glucose, blood pressure, mood and sleep. Dizziness and flushing are common. Give a proton pump inhibitor and prophylaxis against venous thromboembolism to patients who cannot walk.
+
+# After the attack
+Every patient with NMOSD needs long-term prevention, because disability accumulates from attacks. Rituximab is widely used. Satralizumab is one approved option in patients with AQP4 antibodies, given as 120 mg subcutaneously at weeks 0, 2 and 4, then every 4 weeks. [r5_enspryng] Do not stop oral prednisolone until the preventive drug has taken effect. In multiple sclerosis, a relapse on treatment is a reason to review the disease-modifying drug with the MS team.
+verify: The list of MS drugs that worsen NMOSD and the use of rituximab are summarised from the NEMOS recommendations and standard texts.

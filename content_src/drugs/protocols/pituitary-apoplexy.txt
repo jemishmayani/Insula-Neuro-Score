@@ -1,0 +1,24 @@
+title: Pituitary apoplexy
+group: Perioperative neurosurgery
+summary: Hydrocortisone first, urgent MRI, and the choice between early surgery and conservative care by vision and consciousness.
+keywords: pituitary apoplexy, apoplexy, pituitary haemorrhage, pituitary infarction, hydrocortisone, transsphenoidal, visual loss, ophthalmoplegia, pas score
+drugs: hydrocortisone, desmopressin
+---
+Pituitary apoplexy is acute haemorrhage or infarction in a pituitary tumour, which in most patients was not known before. The sudden rise in pressure within the sella destroys the normal gland, stretches the optic chiasm and compresses the cavernous sinus. The patient has a sudden severe headache with vomiting, visual loss or a field defect, ophthalmoplegia (most often a third nerve palsy), and sometimes reduced consciousness. [p4_rajasekaran2011] It is mistaken for subarachnoid haemorrhage or meningitis. Anticoagulants, major surgery, pregnancy, dopamine agonists and dynamic pituitary tests are recognised triggers.
+
+# Immediate treatment
+Acute secondary adrenal insufficiency is the main cause of early death. Take blood for cortisol, electrolytes, kidney function, clotting and a full pituitary profile, then give hydrocortisone without waiting for the results if the patient is haemodynamically unstable or has reduced consciousness, visual loss or severe hypopituitarism. The dose is 100 to 200 mg IV as a bolus, then 2 to 4 mg/h by infusion, or 50 to 100 mg IM every 6 hours. [p4_rajasekaran2011] Give fluid, correct sodium and watch the fluid balance.
+
+# Imaging and vision
+MRI is the investigation of choice. CT often misses the lesion but is useful to exclude subarachnoid haemorrhage. Record visual acuity, fields to confrontation, eye movements and pupils at the bedside, and repeat them at least daily, because the plan depends on their direction. Arrange formal perimetry when the patient is well enough. The Pituitary Apoplexy Score records consciousness, acuity, fields and ocular palsy. [p4_rajasekaran2011]
+
+# Surgery or conservative care
+Surgery, usually transsphenoidal and ideally within 7 days, is advised for: [p4_rajasekaran2011]
+- Severely reduced visual acuity.
+- Severe visual field defects that persist or worsen.
+- Deteriorating consciousness.
+
+Patients without these signs, or whose signs are mild, stable or improving, can be managed conservatively by a team that includes an endocrinologist, a neurosurgeon and an ophthalmologist. An isolated ocular palsy often recovers without an operation and is not by itself a reason for urgent surgery. [p4_rajasekaran2011]
+
+# Afterwards
+Watch for diabetes insipidus and delayed hyponatraemia. Most patients need long-term hormone replacement, so reassess the pituitary axis at 4 to 8 weeks and repeat the MRI at about 3 months. Follow-up with endocrinology continues for life. [p4_rajasekaran2011]

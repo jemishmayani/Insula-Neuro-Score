@@ -1,0 +1,54 @@
+title: Raised intracranial pressure: tiered treatment
+group: Neurocritical care
+summary: Basic care for every patient with a monitor, then three tiers of treatment when intracranial pressure stays above 22 mmHg.
+keywords: icp, raised icp, intracranial pressure, intracranial hypertension, sibicc, tbi, head injury, tier, cpp, evd, hyperventilation, barbiturate coma, decompressive craniectomy, mannitol, hypertonic saline
+drugs: mannitol, hypertonic-saline, propofol, pentobarbital, rocuronium, fentanyl, midazolam
+tool: osmolar
+---
+The adult skull is a rigid box. When a haematoma or oedema adds volume, CSF and venous blood are displaced first and the pressure barely changes. Once that reserve is used up, the pressure-volume curve becomes steep and a small further increase in volume causes a large rise in pressure. [nc_oxford] An intracranial pressure waveform in which the second peak (P2) is higher than the first (P1) shows that compliance is already poor, even if the mean is acceptable. [nc_oxford]
+
+Treatment starts when intracranial pressure is above 22 mmHg, and cerebral perfusion pressure is kept at 60 mmHg or more. [p3_hawryluk2019,btf4] Whenever the pressure rises, first look for a cause that can be removed:
+- A new or larger haematoma, or hydrocephalus.
+- A blocked or wrongly levelled drain.
+- A kinked neck, tight tube ties or a tight collar.
+- Coughing or breathing against the ventilator, pain, or light sedation.
+- Fever, seizures, hyponatraemia or a rise in PaCO2.
+
+# Tier 0: every patient with a monitor
+- Give sedation and analgesia for comfort and tolerance of the ventilator.
+- Nurse the patient with the head up 30 to 45 degrees and the neck straight.
+- Treat a temperature above 38 °C.
+- Keep oxygen saturation at 94% or more, with a normal PaCO2.
+- Keep cerebral perfusion pressure at 60 mmHg or more.
+- Correct sodium, coagulopathy and anaemia. [p3_hawryluk2019]
+
+The 2019 SIBICC consensus accepted a haemoglobin above 7 g/dL. Newer trials suggest that many patients with acute brain injury do better with a higher threshold. A 2025 meta-analysis of five trials and 2,364 patients compared transfusion at 9 to 10 g/dL with transfusion at 7 to 8 g/dL. The liberal threshold gave fewer unfavourable neurological outcomes (risk ratio 0.89) and no difference in mortality. [v42_hb_meta] No major guideline has yet set 9 g/dL as a rule, so the decision is individual.
+
+# Moving up the tiers
+Within a tier, treatments can be used in any order and combined. Move up when the pressure stays high after the lower tier has been considered. [p3_hawryluk2019]
+
+Table: SIBICC tiers (adults) [p3_hawryluk2019]
+| Tier | Options |
+| Tier 1 | Deeper sedation and analgesia; CSF drainage by EVD; hypertonic saline or mannitol boluses; consider EEG |
+| Tier 2 | Mild hypocapnia, PaCO2 32–35 mmHg; neuromuscular block (continue only if it helps); MAP challenge to test autoregulation |
+| Tier 3 | High-dose barbiturates titrated with EEG; mild hypothermia 35–36 °C; decompressive craniectomy |
+Note: Consensus-based (low evidence); not a standard of care.
+
+Hypertonic saline and mannitol are equal options in tier 1. Both are given as boluses in response to a rise in pressure, not on a fixed schedule, and mannitol is not run as a continuous infusion. [p3_hawryluk2019] Repeat doses are limited by a sodium of 155 mmol/L or an osmolality of 320 mOsm/kg. [p3_hawryluk2019]
+
+In tier 2, a neuromuscular blocker is continued only if a trial dose lowers the pressure. In the mean arterial pressure challenge, pressure is raised for a short time. If intracranial pressure falls, autoregulation is intact and a higher perfusion pressure may help. If it rises with the blood pressure, autoregulation is lost and the vasopressor is reduced again.
+
+Tier 3 treatments carry serious risks of their own. Barbiturate coma is titrated on EEG and causes hypotension, immunosuppression, ileus and a long loss of the clinical examination, so vasopressors should already be running, and the dose is not pushed beyond burst suppression. Decompressive craniectomy lowers mortality but increases survival with severe disability, and the family should hear this before the operation. [btf4,p4_rescueicp]
+
+# What to avoid
+The SIBICC consensus advises against the following as routine measures: [p3_hawryluk2019]
+- Mannitol by continuous infusion, and osmotic doses given by the clock.
+- Lumbar CSF drainage and furosemide.
+- Corticosteroids.
+- Hypothermia below 35 °C.
+- High-dose propofol to reach burst suppression.
+- PaCO2 below 30 mmHg.
+- Raising perfusion pressure above 90 mmHg.
+
+Hyperventilation lowers intracranial pressure by constricting cerebral vessels, so it also lowers cerebral blood flow. It is used briefly as a bridge when herniation is imminent.
+verify: Only part of tier 0 is listed in the text of the SIBICC paper. The rest comes from its algorithm figure.

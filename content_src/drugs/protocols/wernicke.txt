@@ -1,0 +1,42 @@
+title: Wernicke encephalopathy
+group: Neurology & stroke
+summary: High-dose intravenous thiamine on suspicion, before glucose, in alcohol dependence, malnutrition and prolonged vomiting.
+keywords: wernicke, wernicke encephalopathy, korsakoff, thiamine, vitamin b1, pabrinex, alcohol, ataxia, ophthalmoplegia, hyperemesis, refeeding
+drugs: thiamine, glucose-iv, magnesium-sulfate
+---
+Thiamine is needed for glucose metabolism in the brain, and body stores last only a few weeks. Deficiency damages the mammillary bodies, medial thalami and periaqueductal grey matter. Early treatment reverses it. Untreated, it leads to coma, death or permanent amnesia (Korsakoff syndrome).
+
+# Who is at risk
+Alcohol dependence is the best known cause, but not the only one. Suspect it also in: [r3n_efns_wernicke]
+- Hyperemesis of pregnancy, and any prolonged vomiting.
+- Malnutrition, starvation and refeeding.
+- Bariatric or other gastrointestinal surgery.
+- Cancer and chemotherapy.
+- Parenteral nutrition without vitamins.
+
+In neurosurgical practice, think of the patient with raised intracranial pressure who has vomited and eaten little for weeks.
+
+# Diagnosis
+Fewer than 1 in 5 patients have the full triad of confusion, ophthalmoplegia or nystagmus, and ataxia. In alcohol dependence, two of these four features are enough:
+- Dietary deficiency.
+- Eye signs, such as nystagmus or ophthalmoplegia.
+- Cerebellar signs, usually an unsteady gait.
+- Altered mental state or mild memory impairment.
+
+MRI may show symmetrical signal change around the third ventricle and aqueduct, but a normal scan does not exclude it. Take blood for thiamine if this causes no delay. [r3n_efns_wernicke]
+
+# Treatment
+Give thiamine intravenously on suspicion. Oral absorption is too limited to treat the disease.
+
+Table: Thiamine regimens [r3n_efns_wernicke,p3_thomson2002]
+| Source | Treatment | Afterwards |
+| EFNS 2010 | 200 mg three times daily, preferably IV, before carbohydrate | Until there is no further improvement |
+| RCP 2002 (UK) | Two pairs of Pabrinex IV three times daily for 3 days | One pair daily for 5 days if there is a response |
+Note: RCP: dilute in 100 mL of crystalloid and give over 30 minutes. Anaphylaxis is rare.
+
+Ophthalmoplegia often improves within hours, which confirms the diagnosis. Ataxia and confusion take days to weeks. Give magnesium if it is low, because thiamine cannot act without it. Then continue oral thiamine for as long as the risk remains.
+
+! Give thiamine before or together with glucose, because glucose uses up the last of the thiamine. In a hypoglycaemic patient, never delay glucose to wait for it.
+! Anaphylaxis is rare, but give the infusion where it can be treated.
+verify: Pabrinex is not sold in every country. Confirm which thiamine injection your pharmacy stocks and its strength.
+verify: The proportion with the full triad and the magnesium advice follow standard teaching. The European (EFNS) guideline gives no magnesium regimen.

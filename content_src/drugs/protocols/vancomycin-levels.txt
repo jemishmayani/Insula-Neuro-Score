@@ -1,0 +1,29 @@
+title: Vancomycin: loading, levels and dialysis
+group: Neurocritical care
+summary: Dosing serious MRSA infection by AUC, the trough still used for central nervous system infection, and starting doses in obesity, dialysis and children.
+keywords: vancomycin, auc, trough, mrsa, loading dose, levels, therapeutic drug monitoring, obesity, dialysis, crrt, continuous infusion
+drugs: vancomycin
+---
+Vancomycin kills bacteria in proportion to the total exposure over 24 hours, expressed as the area under the concentration curve (AUC). For serious MRSA infection the target is an AUC of 400 to 600 mg·h/L, assuming an MIC of 1 mg/L or less. A trough of 15 to 20 mg/L was once used in its place, but it exposes many patients to more drug than they need and causes more kidney injury, so it is no longer advised for these infections. [ab_vanco2020]
+
+Infections of the central nervous system are the exception. There is no good evidence for an AUC target in meningitis and ventriculitis, and the 2017 IDSA guideline keeps a trough of 15 to 20 mg/L. [ab_vanco2020,ab_idsa2017]
+
+# Starting treatment
+A critically ill patient with suspected serious MRSA infection receives a loading dose of 20 to 35 mg/kg of actual weight, to a maximum of 3 g, because the usual doses take a day or more to reach the target. The loading dose is not reduced in kidney failure. Only the maintenance dose is. [ab_vanco2020]
+
+Table: Starting doses [ab_vanco2020]
+| Patient | Loading dose | Then |
+| Adult, normal kidneys | 20–35 mg/kg if critically ill, maximum 3 g | 15–20 mg/kg every 8–12 h |
+| Obesity | 20–25 mg/kg, maximum 3 g | By levels; most need no more than 4.5 g a day |
+| Continuous infusion | 15–20 mg/kg | 30–40 mg/kg a day, up to 60 mg/kg; steady level 20–25 mg/L |
+| CRRT, 20–25 mL/kg/h | 20–25 mg/kg | 7.5–10 mg/kg every 12 h, by levels |
+| Child, 3 months to under 12 years | By local protocol | 60–80 mg/kg a day in 4 doses |
+| Child, 12 years and over | By local protocol | 60–70 mg/kg a day in 3 or 4 doses |
+Note: Children: usual maximum 3.6 g a day. Haemodialysis: aim for a pre-dialysis level of 15–20 mg/L.
+
+# Levels
+The AUC is estimated with Bayesian software from one or two levels, or calculated from two levels, one taken 1 to 2 hours after the infusion and one at the end of the interval. Take the first levels within 24 to 48 hours. Repeat them daily while the patient is unstable and about once a week when stable. [ab_vanco2020] If only a trough is available, take it just before a dose at steady state and record the exact times of the dose and the sample.
+
+# Toxicity
+Infuse at 10 to 15 mg/min or slower, which means at least an hour for each gram. Faster infusion causes flushing, pruritus and hypotension, which is not a true allergy. Kidney injury is more likely with high exposure, with other nephrotoxic drugs and with piperacillin-tazobactam. [ab_vanco2020]
+verify: The frequency of sampling is summarised from the 2020 guideline.

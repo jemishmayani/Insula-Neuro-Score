@@ -1,0 +1,29 @@
+title: High prolactin and prolactinoma
+group: Neurosurgery
+summary: Excluding other causes, cabergoline as first treatment, and how surgery and pregnancy change the plan.
+keywords: prolactinoma, prolactin, hyperprolactinaemia, hyperprolactinemia, cabergoline, bromocriptine, hook effect, macroprolactin, galactorrhoea, pituitary adenoma
+drugs: cabergoline, bromocriptine
+---
+Prolactin is under tonic inhibition by dopamine. Anything that blocks dopamine or compresses the pituitary stalk raises it, so a high level does not always mean a prolactinoma. In women it causes amenorrhoea, infertility and galactorrhoea. In men it causes low libido and is often recognised late, when a large tumour already affects vision.
+
+# Diagnosis
+One raised sample, taken without undue stress, confirms hyperprolactinaemia. Dynamic tests are not needed. Exclude medicines such as antipsychotics and metoclopramide, pregnancy, kidney failure, hypothyroidism and a parasellar mass pressing on the stalk. [ne_melmed2011]
+
+Two laboratory traps matter. When a very large tumour comes with only a mildly raised prolactin, the assay may be saturated (the hook effect), and the laboratory should dilute the sample. When the patient has no symptoms, ask for macroprolactin, which is biologically inactive. [ne_melmed2011]
+
+# Treatment
+A dopamine agonist is the first treatment for a symptomatic prolactinoma of any size, including a large one with visual loss, because it lowers prolactin, shrinks the tumour and restores gonadal function. Cabergoline is preferred to bromocriptine, because it works better and is tolerated better. A microprolactinoma that causes no symptoms does not need treatment. [ne_melmed2011]
+
+Table: Doses (adults) [ne_melmed2011,ne_parlodel_pi]
+| Drug | Start | Usual |
+| Cabergoline | 0.25–0.5 mg once or twice a week | 1 mg a week, up to 2 mg a week or more in resistant tumours |
+| Bromocriptine | 1.25–2.5 mg at bedtime with food | 2.5–15 mg daily in divided doses |
+Note: Full doses are on each medicine's page.
+
+If the response is poor, change from bromocriptine to cabergoline, then raise cabergoline as far as it is tolerated. Transsphenoidal surgery is offered when high doses are not tolerated or do not work. [ne_melmed2011] After at least 2 years of treatment, with a normal prolactin and no visible tumour on MRI, the dose can be tapered under close follow-up. [ne_melmed2011] Ask about gambling, compulsive spending and hypersexuality at each visit, because dopamine agonists can cause impulse control disorders. Very high doses for a long time may need echocardiography. At 1 to 2 mg a week, regular screening is unlikely to be needed. [ne_melmed2011]
+
+# Pregnancy
+Stop the dopamine agonist as soon as pregnancy is known. A woman with a large tumour near the chiasm may need to continue it. New severe headache or visual loss calls for visual field testing and MRI without gadolinium, and bromocriptine is given if the tumour has grown. Prolactin rises normally in pregnancy, so measuring it does not help. [ne_melmed2011]
+
+! A sudden headache with visual loss may be pituitary apoplexy.
+verify: The advice on continuing treatment in a large prolactinoma during pregnancy is summarised from the 2011 Endocrine Society guideline.

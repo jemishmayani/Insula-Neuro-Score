@@ -1,0 +1,36 @@
+title: Anaesthesia for neuromonitoring and epilepsy surgery
+group: Neuro anaesthesia
+summary: Which drugs abolish evoked potentials, a TIVA plan that preserves them, what to do when a signal is lost, and drugs around electrocorticography.
+keywords: ionm, neuromonitoring, mep, motor evoked potential, ssep, emg, tiva, propofol, bite block, ecog, electrocorticography, epilepsy surgery, neuroanaesthesia
+drugs: propofol, remifentanil, sufentanil, ketamine, sevoflurane
+---
+Evoked potentials test the pathways that surgery puts at risk. Motor evoked potentials (MEPs) follow the corticospinal tract, somatosensory evoked potentials (SSEPs) follow the dorsal columns, and electromyography (EMG) follows nerve roots and cranial nerves. Anaesthetic drugs, blood pressure and temperature affect the same signals, so they are only useful when these stay constant.
+
+# Choosing the drugs
+MEPs are very sensitive to volatile agents and neuromuscular block. Use propofol and an opioid by infusion, with no relaxant after intubation or very little. [p4_macdonald2013] A short-acting relaxant or sugammadex allows baseline recordings before incision. Ketamine at a low dose supports the signals. SSEPs tolerate up to about half a MAC of a volatile agent.
+
+Table: Effect on monitoring [p4_macdonald2013]
+| Agent | MEP | SSEP | EMG |
+| Volatile agents | Marked depression | Moderate depression | Little |
+| Propofol | Moderate depression | Mild | Little |
+| Opioids | Minimal | Minimal | Minimal |
+| Ketamine | Little or enhances | Enhances | Little |
+| Neuromuscular block | Abolishes | None | Abolishes |
+| Nitrous oxide | Depresses | Depresses | Little |
+
+Transcranial stimulation makes the jaw clench. Place soft bite blocks between the molars on both sides, and check that the tongue is free. [p4_macdonald2013]
+
+# When a signal is lost
+A fall in SSEP amplitude of 50% or more, or a 10% rise in latency, is the usual warning. For MEPs, loss of the response is the clearest sign. [p4_macdonald2013] Tell everyone, stop surgical manipulation, and act together:
+1. Check electrodes, leads and the stimulator, and whether the change is on one side or both.
+2. Check for a recent bolus, a change in depth or a relaxant.
+3. Raise mean arterial pressure to 85 mmHg or above.
+4. Correct low haemoglobin, temperature, oxygen, carbon dioxide and sodium.
+5. The surgeon reverses the last step: releases distraction, removes a screw, or irrigates with warm saline.
+6. If signals do not return, consider a wake-up test, imaging, or stopping the operation.
+
+! Keep the infusion steady during critical steps. A bolus of propofol can look like injury to the cord.
+
+# Epilepsy surgery
+When electrocorticography is recorded, stop benzodiazepines and reduce or stop propofol beforehand, and use an opioid with dexmedetomidine or a low dose of a volatile agent. Low doses of methohexital or alfentanil can activate the focus. [p4_dinsmore2007] Plan how awareness will be avoided. Patients who take enzyme-inducing antiseizure drugs need larger doses of non-depolarising relaxants and opioids. Ask when the last antiseizure doses were taken, and restart them soon after surgery. For a seizure during stimulation, irrigate the cortex with cold saline and give a small dose of propofol.
+verify: Warning criteria for SSEPs, the blood pressure target and drugs around electrocorticography are standard practice, not trial results.

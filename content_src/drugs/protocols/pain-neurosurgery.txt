@@ -1,0 +1,32 @@
+title: Pain after craniotomy and spinal surgery
+group: Perioperative neurosurgery
+summary: Regular paracetamol, an NSAID when the surgeon agrees, local anaesthetic at the wound, and small opioid doses for what remains.
+keywords: postoperative pain, analgesia, craniotomy, spine surgery, prospect, multimodal, paracetamol, nsaid, opioid
+drugs: paracetamol, ibuprofen, diclofenac, ketorolac, celecoxib, etoricoxib, morphine, oxycodone, hydromorphone, tramadol, tapentadol, bupivacaine, ropivacaine
+---
+Craniotomy was once thought to cause little pain. In fact, more than half of patients have moderate or severe pain in the first two days, and it is often undertreated because staff fear masking a neurological change. Uncontrolled pain raises blood pressure and disturbs sleep, and increases the risk of haematoma and chronic headache. Good analgesia with little sedation comes from combining drugs that do not affect consciousness.
+
+# The basis for every patient
+Start paracetamol before or during surgery and continue it at fixed times: 1 g IV or by mouth every 6 hours, to a maximum of 4 g in 24 hours. Give less in adults under 50 kg, and in those with liver disease, malnutrition or alcohol dependence. [an_prospect_cranio,an_prospect_spine,an_apap_iv]
+
+Add an NSAID or COX-2 inhibitor unless there is a contraindication. After craniotomy the surgeon decides when it is safe to start. Ketorolac is contraindicated with suspected or confirmed cerebrovascular bleeding or incomplete haemostasis. [an_prospect_cranio,an_prospect_spine,an_ketorolac] Avoid NSAIDs in kidney impairment, heart failure and recent gastrointestinal bleeding.
+
+Table: Usual adult doses (normal kidney and liver function) [an_apap_iv,an_ibu,an_ibu_iv,an_celecoxib,an_ketorolac,op_morphine_uk,pn_oxynorm_uk]
+| Drug | Dose | Limit |
+| Paracetamol | 1 g IV or oral every 6 h | 4 g in 24 h |
+| Ibuprofen | 400 mg oral every 4–6 h, or 400–800 mg IV every 6 h | 3200 mg/day |
+| Celecoxib | 400 mg once, then 200 mg twice daily as required | Halve in moderate liver impairment |
+| Ketorolac (under 65 years) | 30 mg IV every 6 h | 120 mg/day, 5 days in total |
+| Morphine IV | 2.5–15 mg, titrated, not more often than every 4 h (UK SmPC) | Lower doses in kidney impairment |
+| Oxycodone oral (opioid-naive) | 5 mg every 4–6 h | Halve the starting dose in kidney or liver impairment |
+
+# Local anaesthetic
+For craniotomy, the PROSPECT group (European Society of Regional Anaesthesia) recommends a scalp block or infiltration of the incision, with opioids kept for rescue. [an_prospect_cranio] For complex spinal surgery it adds intravenous dexamethasone and wound infiltration or a fascial plane block to paracetamol and an NSAID. [an_prospect_spine] Record the drug, dose and time, because further doses count towards the same maximum.
+
+# Opioids
+Titrate small intravenous doses to effect, with sedation scores and respiratory rate, and change to the oral route when the patient eats. [op_morphine_uk,pn_dilaudid_us,pn_oxynorm_uk] Sedation comes before respiratory depression, so a rising sedation score is the time to act. Give a laxative and an antiemetic. Patients who take opioids regularly before spinal surgery need their usual dose as well as treatment for the new pain.
+
+! New severe headache, drowsiness or a change in the GCS after a craniotomy is a haematoma until CT shows otherwise. Do not give more opioid before examining the patient.
+! After spinal surgery, increasing pain with new weakness or numbness, or with difficulty passing urine, suggests an epidural haematoma and needs MRI at once.
+! Count paracetamol from every source, including combination tablets.
+verify: The figure for pain after craniotomy and the added elements of the spinal recommendation are summarised. Confirm doses in the PROSPECT papers.

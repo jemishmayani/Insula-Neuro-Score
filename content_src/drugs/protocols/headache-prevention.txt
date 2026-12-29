@@ -1,0 +1,31 @@
+title: Prevention of migraine, and cluster headache
+group: Neurology & stroke
+summary: When to start prevention, how to choose and titrate a drug, the newer CGRP treatments, and the separate treatment of cluster headache.
+keywords: migraine prophylaxis, migraine prevention, topiramate, propranolol, amitriptyline, flunarizine, cgrp, erenumab, galcanezumab, botox, chronic migraine, cluster headache, oxygen, verapamil, tac, medication overuse headache
+drugs: propranolol, topiramate, amitriptyline, flunarizine, erenumab, galcanezumab, onabotulinumtoxina, verapamil, sumatriptan, prednisolone, lithium, rimegepant, zolmitriptan
+---
+Prevention is offered when attacks are frequent, long or disabling despite good acute treatment, or when acute drugs are being overused. The aim is to halve the number of headache days, not to abolish them. Start one drug at a low dose and raise it slowly. Continue for at least 8 weeks at the target dose before judging it a failure, and ask the patient to keep a headache diary.
+
+# Choosing a drug
+Propranolol and topiramate are first choices, and amitriptyline and candesartan are alternatives. [r3n_nice_cg150,mi_nice_cg150,mi_ahs2021] Let other conditions guide the choice. Propranolol suits hypertension or anxiety, amitriptyline suits poor sleep or tension-type headache, and topiramate suits obesity. Flunarizine is widely used in India and Europe. [mi_nice_esuom33]
+
+Table: Preventive drugs (adults) [r3n_nice_cg150,p4_ean_cluster,mi_flunarizine_ie]
+| Drug | Usual dose | Avoid or caution |
+| Propranolol | 80–160 mg daily in divided doses | Asthma, heart block |
+| Topiramate | Start 25 mg, increase to 50–100 mg daily | Pregnancy; kidney stones; glaucoma |
+| Amitriptyline | 10–75 mg at night | Arrhythmia, glaucoma, urinary retention |
+| Flunarizine | 5–10 mg at night | Depression, parkinsonism |
+| Verapamil (cluster) | Start 80 mg three times daily; increase with ECG checks | Heart block, bradycardia |
+
+! Topiramate harms the unborn child. It is not used in women and girls who could become pregnant unless a pregnancy prevention programme is in place. [sa_mhra_topiramate] Valproate has the same restriction and is avoided.
+
+Monoclonal antibodies against CGRP, such as erenumab and galcanezumab, are options after at least two established drugs have failed or were not tolerated. Allow at least 3 months for a monthly injection. Rimegepant 75 mg on alternate days is an oral alternative in episodic migraine. [mi_ahs2021,r5_nurtec] Botulinum toxin type A is for chronic migraine, with 15 or more headache days a month, after oral drugs have failed. [mi_botox]
+
+# Medication-overuse headache
+Triptans, opioids or combination analgesics on 10 or more days a month, or simple analgesics on 15 or more, can turn episodic headache into daily headache. [r3n_ichd3,r3n_nice_cg150] Stop the overused drug, usually at once, and start prevention at the same time. Warn the patient that headache gets worse for one or two weeks first. Opioids and barbiturates are withdrawn gradually.
+
+# Cluster headache
+The pain is strictly one-sided, around the eye, and lasts 15 minutes to 3 hours, with lacrimation, nasal congestion, ptosis or miosis on the same side. Patients are restless, whereas those with migraine lie still. A first attack justifies MRI of the brain and pituitary. [r3n_ichd3,p4_ean_cluster]
+
+For an attack, give 100% oxygen at 12 to 15 L/min through a non-rebreathing mask for 15 minutes, or sumatriptan 6 mg subcutaneously. Zolmitriptan or sumatriptan nasal spray is an alternative. Oral triptans act too slowly. [p4_ean_cluster,r3n_nice_cg150] Verapamil is the first preventive drug, with an ECG before each increase because of heart block. A short course of oral corticosteroid or a greater occipital nerve block covers the first weeks. Lithium and topiramate are alternatives. [p4_ean_cluster]
+verify: The advice on matching a drug to other conditions follows usual practice.

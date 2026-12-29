@@ -1,0 +1,38 @@
+title: External ventricular drains and shunts
+group: Perioperative neurosurgery
+summary: Inserting and running a drain safely, sampling, weaning, and recognising a blocked or infected shunt.
+keywords: evd, external ventricular drain, ventriculostomy, shunt, vp shunt, shunt malfunction, shunt infection, ventriculitis, hydrocephalus, csf drainage, clamp trial
+drugs: cefazolin, vancomycin, cefepime, meropenem, polymyxin-b
+---
+An external ventricular drain measures intracranial pressure and treats it by removing CSF. The two complications that matter are infection, which reaches about 1 in 10 in many series, and haemorrhage along the track. Most infections follow breaks in the closed system, so how the drain is handled matters more than how long it stays.
+
+# Insertion
+Correct coagulopathy and check the platelet count first. The usual entry is Kocher's point on the non-dominant side, with the catheter aimed at the foramen of Monro. Give one dose of prophylactic antibiotic before the incision. Continuing it while the drain is in place is not recommended. Antimicrobial-impregnated catheters are recommended, and the catheter is tunnelled away from the burr hole. [p4_fried2016]
+
+# Running the drain
+
+Table: Drain levelling (common practice) [p4_fried2016]
+| Setting | Typical value |
+| Zero point | Tragus or external auditory meatus (foramen of Monro) |
+| Open drain height | 10–20 cmH2O above zero, per surgeon |
+| Clamp when | Moving or repositioning the patient |
+
+Write the height, whether the drain is open or closed, and the hourly limit in the chart, and check the level after every change of position. Clamp the drain before moving the patient and open it again afterwards. The pressure reading is reliable only with the drain closed for a few minutes. A pulsating column that falls when the chamber is lowered shows that the drain is patent. If it stops, look for a kink, a clamp or a clot, and call the neurosurgeon. Only trained staff flush towards the ventricle.
+
+! Rapid drainage can cause a subdural haematoma, rebleeding from an unsecured aneurysm, or upward herniation from a posterior fossa mass.
+
+# Infection
+Sample CSF when infection is suspected, not every day, and do not change the catheter as routine. [p4_fried2016] Suspect ventriculitis with new fever, drowsiness, a rising cell count or a falling CSF glucose. Send cell count, Gram stain, culture, protein and a paired plasma glucose. Start vancomycin with an anti-pseudomonal beta-lactam. [ab_idsa2017] Resistant Gram-negative organisms may also need intraventricular treatment, with doses on the meningitis page.
+
+# Weaning
+Gradual raising and immediate clamping lead to similar rates of permanent shunting, and immediate clamping shortens the stay. [p4_fried2016] While the drain is clamped, watch for headache, drowsiness, a leak around the catheter and sustained high pressure, and repeat the CT before removal. If clamping fails, the patient needs a permanent shunt or endoscopic third ventriculostomy.
+
+# The patient with a shunt
+Ask what kind of shunt it is, when it was last revised and what the last blockage felt like, because the family often recognises it before the scan does.
+
+Blockage causes headache, vomiting, drowsiness, impaired upgaze or seizures. In infants look for a tense fontanelle and rapid head growth. Compare the ventricles with an earlier CT, taken when the patient was well. A few patients have stiff ventricles that do not enlarge, so a normal scan does not exclude blockage in a drowsy patient. Plain films show a disconnection or fracture. The operation is urgent when consciousness is falling. If theatre is delayed, tapping the reservoir may save life.
+
+Infection usually appears within months of surgery, with fever, wound redness, abdominal pain or signs of blockage. Remove the infected hardware, place an external drain, treat with intravenous antibiotics and insert a new shunt once cultures are sterile. [ab_idsa2017]
+
+Overdrainage causes headache on standing, slit ventricles or subdural collections. Adjusting a programmable valve often corrects it. Check the valve setting after every MRI.
+verify: The insertion site, drain handling and shunt sections follow standard neurosurgical practice.

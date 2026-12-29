@@ -1,0 +1,34 @@
+title: Parkinson's disease medicines when the patient cannot swallow
+group: Perioperative neurosurgery
+summary: Giving every dose on time, the nasogastric and patch routes, antiemetics that are safe, and what to do after missed doses.
+keywords: parkinson, parkinson's disease, pd, nil by mouth, nbm, levodopa, sinemet, madopar, co-beneldopa, co-careldopa, rotigotine, neupro, apomorphine, missed dose, parkinsonism hyperpyrexia
+drugs: levodopa-carbidopa, entacapone, ondansetron, metoclopramide, prochlorperazine, haloperidol, rotigotine
+---
+A patient with Parkinson's disease who misses even a few doses can become rigid, unable to swallow or cough, and at risk of aspiration. The worst result is acute akinesia with fever and raised creatine kinase, which resembles neuroleptic malignant syndrome. [nm_nice_ng71,nm_pduk_emerg] Preventing this is simple but needs planning on the day of admission.
+
+# On admission
+Write down each drug, its formulation and the exact times at which the patient takes it at home. Prescribe those times, not the times of the ward round, and give the doses within 30 minutes of them. [nm_pduk_emerg] Let the patient keep and take their own medicines if they can. Tell the Parkinson's team about the admission.
+
+# Before and during surgery
+Put the patient first on the list. Oral doses can be taken with clear fluid up to 2 hours before elective surgery. [nm_pduk_emerg,nm_sinemet] For a long operation, plan a nasogastric dose in theatre or a patch, and restart the usual tablets as soon as the patient swallows safely.
+
+# When swallowing is not possible
+
+Table: Routes when the patient cannot swallow [nm_pduk_emerg]
+| Situation | Option |
+| Short-term nil by mouth, NG tube possible | Dispersible co-beneldopa by NG tube; flush after |
+| No enteral route | Rotigotine patch from the dose calculator; maximum 16 mg/24 h; do not cut |
+| Levodopa equivalent above 350 mg/day | Rotigotine 16 mg and specialist advice on apomorphine |
+| Apomorphine pump already in use | Continue the usual rate |
+Note: Entacapone can usually be left out for a short time. Remove rotigotine patches before MRI or cardioversion.
+
+Dispersible levodopa through a nasogastric tube is preferred in the short term. Modified-release tablets must not be crushed. Convert them to a dispersible form with help from the pharmacist. When there is no enteral route, use a rotigotine patch with the dose worked out on the Parkinson's UK calculator and rounded to the nearest 2 mg, to a maximum of 16 mg in 24 hours. Rotigotine can worsen delirium, so choose a lower dose or another route in a confused patient. [nm_pduk_emerg]
+
+# Drugs to avoid
+Metoclopramide, prochlorperazine, haloperidol and other antipsychotics block dopamine and can immobilise the patient within hours. Domperidone is safer, with care in heart disease and QT prolongation, and ondansetron or cyclizine can be used after surgery. [nm_pduk_emerg] Ondansetron is never combined with apomorphine, because severe hypotension can follow. Pethidine and tramadol are avoided with MAO-B inhibitors.
+
+# If doses were missed
+Check temperature, breathing, blood pressure, swallowing, cognition and creatine kinase. Restart the usual regimen at once by any available route, and give fluid. [nm_pduk_emerg] A patient with fever and rigidity needs a high-dependency bed.
+
+! With a deep brain stimulator, call the neurosurgical team before diathermy, MRI or cardioversion. A sudden failure of stimulation causes the same akinetic state and needs urgent replacement of the battery.
+verify: The interactions of ondansetron with apomorphine and of pethidine with MAO-B inhibitors are taken from product labelling in general use.

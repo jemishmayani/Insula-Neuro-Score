@@ -1,0 +1,35 @@
+title: Antithrombotic drugs before and after neurosurgery
+group: Perioperative neurosurgery
+summary: When to stop and restart warfarin, direct oral anticoagulants, heparin and antiplatelet drugs around intracranial and spinal surgery.
+keywords: antithrombotic, anticoagulant, antiplatelet, bridging, stop before surgery, warfarin, apixaban, rivaroxaban, dabigatran, doac, noac, clopidogrel, aspirin, ticagrelor, prasugrel, lmwh, perioperative
+drugs: warfarin, apixaban, rivaroxaban, dabigatran, aspirin, clopidogrel, ticagrelor, prasugrel, heparin, enoxaparin, vitamin-k, edoxaban
+---
+Bleeding inside the skull or spinal canal causes injury at a volume that would be harmless elsewhere, so intracranial and spinal surgery and neuraxial procedures all count as high bleeding risk. [p3_douketis2022] For every patient, weigh the risk of thrombosis without the drug against the risk of bleeding with it, and write down who decided and when the drug will restart.
+
+Table: Stopping before high-bleeding-risk surgery (normal kidney function) [p3_douketis2022]
+| Drug | Last dose before surgery | Restart after |
+| Warfarin | At least 5 days | 12–24 h if haemostasis secure (often later after craniotomy) |
+| Apixaban, rivaroxaban, edoxaban | 2 days off (last dose day -3) | 48–72 h |
+| Dabigatran, GFR 50 or more | 2 days off | 48–72 h |
+| Dabigatran, GFR under 50 | 4 days off | 48–72 h |
+| Therapeutic LMWH | 24 h (half daily dose) | 48–72 h |
+| IV unfractionated heparin | 4 h | At least 24 h; 48–72 h after high-risk surgery |
+| Clopidogrel | 5 days | About 24 h if haemostasis secure |
+| Ticagrelor | 3–5 days | About 24 h if haemostasis secure |
+| Prasugrel | 7 days | About 24 h if haemostasis secure |
+Note: Longer gaps with kidney or liver impairment or interacting drugs.
+
+# Anticoagulants
+Warfarin is stopped at least 5 days before surgery, and the INR is checked the day before. Vitamin K can be given if it is still raised. Bridging with heparin is reserved for patients at high thrombotic risk, such as those with a mechanical mitral valve or a recent venous thromboembolism. The last therapeutic dose of low molecular weight heparin is half the daily dose, 24 hours before surgery. Intravenous heparin is stopped at least 4 hours before. [p3_douketis2022]
+
+Direct oral anticoagulants are cleared predictably and need no bridging. Two clear days without the drug are enough when kidney function is normal. Dabigatran depends on the kidney for clearance, so it is stopped 4 days before when GFR is under 50. [p3_douketis2022]
+
+# Antiplatelet drugs
+Clopidogrel, ticagrelor and prasugrel are stopped at the intervals in the table. Aspirin is continued for most kinds of surgery, but neurosurgeons usually stop it about 7 days before intracranial or spinal operations when it is safe to do so. [p3_douketis2022] After a coronary stent within the last 12 weeks, delay elective surgery or decide with the cardiologist. Never stop both antiplatelet drugs without that discussion, because stent thrombosis is often fatal. [p3_douketis2022]
+
+# After surgery
+Start mechanical prophylaxis at once, then low-dose heparin, usually within 24 hours. [icu_ncs_vte] No guideline sets one time for restarting full anticoagulation after a craniotomy, and it is often later than the general times in the table. A CT that shows no significant haematoma, a safe wound and a stable patient are the usual conditions. The surgeon, the physician who prescribed the drug and the patient decide together.
+
+! Emergency surgery in a patient who is taking an anticoagulant is covered on the reversal page.
+verify: Stopping aspirin before neurosurgery is common neurosurgical practice, not a recommendation of the American College of Chest Physicians (CHEST) guideline.
+verify: Restart times after intracranial surgery are often longer than those in the table.

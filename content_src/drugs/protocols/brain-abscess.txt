@@ -1,0 +1,34 @@
+title: Brain abscess and subdural empyema
+group: Neurosurgery
+summary: MRI, early aspiration, when antibiotics can wait for the sample, first antibiotics with doses, and length of treatment.
+keywords: brain abscess, cerebral abscess, subdural empyema, intracranial empyema, pus, sinusitis, otitis, aspiration, ceftriaxone, metronidazole, otogenic
+drugs: ceftriaxone, metronidazole, meropenem, vancomycin, linezolid, dexamethasone, cefotaxime
+---
+A brain abscess begins as cerebritis and develops a capsule over about 2 weeks. It arises by direct spread from the ear, sinuses or teeth, by blood from the lungs, endocarditis or a right-to-left cardiac shunt, or after trauma or surgery. In some patients no source is found. [ns_brouwer2014] Headache is the commonest symptom. Fever, headache and focal deficit occur together in only about a fifth of patients, so the absence of fever does not exclude it. [ns_brouwer2014]
+
+# Diagnosis
+MRI with contrast and diffusion-weighted imaging is recommended. Pus restricts diffusion, which helps to separate an abscess from a necrotic tumour. [ns_escmid_abscess,ns_brouwer2014] Take blood cultures, test for HIV, and look for the source with a dental and ENT examination, a chest film and an echocardiogram when spread by blood is likely. A lumbar puncture seldom gives the organism and can cause herniation.
+
+# Surgery and the timing of antibiotics
+Aspirate or excise the abscess as soon as possible in every patient in whom it is feasible, except when toxoplasmosis is suspected. Aspiration through a burr hole, guided by navigation or ultrasound, gives the diagnosis and relieves pressure with little injury. Excision is considered for a superficial or posterior fossa abscess, for one that contains gas or a foreign body, and when repeated aspiration has failed.
+
+In a patient who is not severely ill, antibiotics may be withheld until the sample is taken, provided surgery can be done within about 24 hours. Treatment starts at once in sepsis, impending herniation or imminent rupture into the ventricle. [ns_escmid_abscess] Send pus for Gram stain, aerobic, anaerobic, fungal and mycobacterial culture, and molecular tests.
+
+Table: First antibiotics (adults, normal kidney function) [ns_escmid_abscess,tunkel,ab_idsa2017,d06_metro_smpc]
+| Situation | Regimen |
+| Community-acquired | Ceftriaxone 2 g IV every 12 h with metronidazole 500 mg IV every 8 h |
+| After neurosurgery | Meropenem 2 g IV every 8 h with vancomycin 30 to 60 mg/kg/day in 2 or 3 doses, or linezolid 600 mg every 12 h |
+| Severe immunosuppression | Add cover for Nocardia and moulds with infectious diseases advice |
+Note: The 2024 ESCMID (European infectious diseases society) guideline names the drugs. The doses are the central nervous system doses on each drug page.
+
+# Length of treatment and other drugs
+Intravenous treatment lasts 6 to 8 weeks, guided by the clinical course and by imaging. A small rim of enhancement can persist for months after cure and is not by itself a reason to continue. [ns_escmid_abscess] Dexamethasone is used for severe oedema or impending herniation and stopped as soon as possible. Primary seizure prophylaxis is not recommended. A seizure is treated. [ns_escmid_abscess]
+
+! Sudden deterioration with headache and neck stiffness suggests rupture into the ventricle. It needs an emergency CT, an external ventricular drain and a change of plan the same hour.
+
+# Subdural empyema
+Pus in the subdural space spreads quickly over the hemisphere and along the falx, usually from frontal sinusitis in an older child or young adult, or from the middle ear or a previous operation. Fever, headache, seizures and hemiparesis progress over hours to days. CT may show only a thin crescent, so ask for MRI when the patient is far sicker than the scan suggests. [v_greenberg11]
+
+It is a neurosurgical emergency. Evacuate the pus by craniotomy, or through burr holes when it is liquid and localised, drain the infected sinus or ear in the same admission, and start the community-acquired regimen above, adding vancomycin when staphylococci are likely. Treat seizures early, and look for thrombosis of the adjacent veins and sinuses. [v_greenberg11]
+verify: The antibiotic choices, 24-hour rule, duration and steroid advice were read in the published summary of the 2024 ESCMID guideline, not the full text.
+verify: The advice on when to excise an abscess and the subdural empyema section follow standard neurosurgical teaching.

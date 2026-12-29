@@ -6,10 +6,10 @@ theme or in two, or if a linked score or consent procedure does not exist."""
 # (id, title, icon, protocols in reading order)
 CLUSTERS = [
     ("stroke", "Stroke and vascular", "stroke", ["ais-reperfusion", "stroke-early-care", "ich-management", "sah-management", "cvt", "cerebrovascular", "bp-targets", "stroke-secondary"]),
-    ("trauma", "Head injury and raised ICP", "tbi", ["tbi-initial", "icp-tiers", "osmotherapy", "csdh", "psh"]),
-    ("spine", "Spine emergencies", "spine", ["sci-acute", "spinal-emergencies"]),
+    ("trauma", "Head injury and raised ICP", "tbi", ["tbi-initial", "icp-tiers", "osmotherapy", "csdh", "open-skull-fracture", "child-neuro-emergencies", "psh"]),
+    ("spine", "Spine emergencies", "spine", ["sci-acute", "spinal-emergencies", "spinal-infection"]),
     ("seizures", "Seizures and epilepsy", "seizure", ["status", "status-refractory", "epilepsy-asm", "asm-prophylaxis", "phenytoin-levels"]),
-    ("infection", "Infection", "infection", ["meningitis", "encephalitis", "tb-meningitis", "crypto-meningitis", "neurocysticercosis", "tetanus", "vancomycin-levels", "prophylaxis"]),
+    ("infection", "Infection", "infection", ["meningitis", "brain-abscess", "encephalitis", "tb-meningitis", "crypto-meningitis", "neurocysticercosis", "tetanus", "vancomycin-levels", "prophylaxis"]),
     ("clotting", "Bleeding and clotting", "ich", ["reversal", "periop-antithrombotic", "vte-neuro"]),
     ("sodium", "Sodium, hormones and steroids", "flask", ["sodium", "di-siadh", "electrolytes", "steroids", "steroid-cover", "pituitary-apoplexy", "prolactinoma"]),
     ("icu", "Neurocritical care", "icu", ["icu-sedation", "delirium", "nms-serotonin", "opioid-reversal", "neurotoxic-poisoning", "post-arrest", "brain-death"]),
@@ -31,7 +31,7 @@ SCORES = {
     "icp-tiers": ["cpp", "gcs", "marshall"], "osmotherapy": ["osmolality"], "csdh": ["markwalder", "gcs"], "sci-acute": ["frankel", "slic", "tlics", "mrc"],
     "spinal-emergencies": ["sins", "tomita", "rtokuhashi", "mrc"], "status": ["stess"], "status-refractory": ["stess"], "gbs-acute": ["gbsds", "egos", "egris"], "neuromuscular": ["gbsds", "egris", "mgfa"],
     "mg-management": ["mgfa"], "pd-treatment": ["hoehnyahr"], "neuro-oncology": ["kps", "ecog", "gpa"], "periop-antithrombotic": ["chadsvasc", "hasbled"], "ponv-craniotomy": ["apfel"],
-    "rsi-brain": ["mallampati", "cormack", "gcs"], "neuropathic-spasticity": ["mas", "mts"], "post-arrest": ["gcs"], "evd-shunt": ["evans", "fohr"], "spine-anaes": ["mallampati"],
+    "rsi-brain": ["mallampati", "cormack", "gcs"], "neuropathic-spasticity": ["mas", "mts"], "post-arrest": ["gcs"], "evd-shunt": ["evans", "fohr"], "brain-abscess": ["gcs"], "spinal-infection": ["frankel", "mrc"], "open-skull-fracture": ["gcs"], "child-neuro-emergencies": ["gcs", "pecarnu2", "pecarn2", "cpp"], "spine-anaes": ["mallampati"],
 }
 CONSENT = {
     "stroke-early-care": ["dc-stroke"], "crypto-meningitis": ["lumbar-puncture"], "prolactinoma": ["transsphenoidal"],

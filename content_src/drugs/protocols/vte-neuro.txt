@@ -1,0 +1,24 @@
+title: Preventing venous thrombosis, and restarting anticoagulation after haemorrhage
+group: Neurocritical care
+summary: When heparin can start after neurosurgery, haemorrhage, head injury and spinal cord injury, and when anticoagulation can resume after intracerebral haemorrhage.
+keywords: vte, dvt, pe, thromboprophylaxis, heparin, enoxaparin, lmwh, restart anticoagulation, atrial fibrillation, ich, sah, craniotomy
+drugs: heparin, enoxaparin
+---
+Paralysis, immobility and release of tissue factor from injured brain make venous thrombosis common in neurosurgical patients, and pulmonary embolism is a preventable cause of late death. Heparin given too early can enlarge a haematoma. Mechanical prophylaxis carries no such risk, so it starts on the first day, and heparin follows once bleeding has stopped.
+
+Intermittent pneumatic compression is used from the day of diagnosis in a patient with intracerebral haemorrhage who cannot walk. Compression stockings alone do not help. [aha_ich26]
+
+Table: When to start low-dose heparin [icu_ncs_vte,aha_ich26,v42_acs_vte]
+| Situation | Start |
+| Elective craniotomy | Within 24 h after surgery |
+| Traumatic brain injury | 24 to 48 h after injury or craniotomy, once CT shows the haematoma is stable |
+| Intracerebral haemorrhage | 24 to 48 h from onset, once the haematoma is stable and coagulopathy is corrected |
+| Aneurysmal subarachnoid haemorrhage | At least 24 h after the aneurysm is secured |
+| Spinal cord injury | Once bleeding is controlled, within 72 h of injury |
+
+The usual dose is enoxaparin 40 mg subcutaneously once daily, reduced to 30 mg when creatinine clearance is under 30 mL/min, or unfractionated heparin 5,000 units subcutaneously every 8 to 12 hours. [icu_lovenox,icu_heparin,icu_chest_ufh] Unfractionated heparin is preferred in severe kidney impairment and when another operation is likely, because it can be reversed completely. With a neuraxial catheter, wait at least 12 hours after a prophylactic dose of enoxaparin before placing or removing it. [icu_lovenox] Watch the platelet count for heparin-induced thrombocytopenia, especially from day 5 to 10.
+
+# Restarting full anticoagulation after haemorrhage
+With a mechanical heart valve or a ventricular assist device, the risk of thrombosis is high, and early restart at 6 to 14 days is reasonable. [aha_ich26]
+
+In atrial fibrillation, a direct oral anticoagulant might be considered to prevent ischaemic events, but both the net benefit and the best time are uncertain. How closure of the left atrial appendage compares with a direct oral anticoagulant is not established either. The stroke physician and cardiologist decide with the patient, taking into account the site of the haemorrhage. A lobar haemorrhage with signs of amyloid angiopathy carries a higher risk of recurrence than a deep one. [aha_ich26]

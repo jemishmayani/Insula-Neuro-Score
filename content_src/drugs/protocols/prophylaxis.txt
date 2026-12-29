@@ -1,0 +1,24 @@
+title: Surgical antibiotic prophylaxis
+group: Perioperative neurosurgery
+summary: Cefazolin for clean neurosurgical procedures, the alternatives in allergy, doses for children, and when to stop.
+keywords: cefazolin, antibiotic, prophylaxis, surgical site infection, vancomycin
+drugs: cefazolin, cefuroxime, clindamycin, vancomycin
+---
+The aim is a bactericidal concentration in the tissues from the incision until the wound is closed. Skin organisms, mainly Staphylococcus aureus and coagulase-negative staphylococci, cause most neurosurgical wound and shunt infections, and cefazolin covers them. [bratzler] Timing matters more than the choice of drug. A dose given after the incision, or more than an hour before it, protects less well.
+
+Table: Doses before clean neurosurgery [bratzler,v42_unmc_sap,v42_stanford_sap]
+| Drug | Adult dose | Child dose | Start before incision | Repeat in theatre |
+| Cefazolin | 2 g; 3 g at 120 kg or more | 30 mg/kg, up to the adult dose | Within 60 min | Every 4 h |
+| Vancomycin | 15 mg/kg | 15 mg/kg | Within 120 min, given over 1 to 2 h | Not usually |
+| Clindamycin | 900 mg | 10 mg/kg, maximum 900 mg | Within 60 min | Every 6 h |
+Note: Intervals assume normal kidney function and count from the time of the first dose, not from the incision.
+
+# Choosing the drug
+Cefazolin is the first choice for craniotomy, spinal surgery and shunts. In a severe beta-lactam allergy, use vancomycin or clindamycin. Vancomycin is preferred where MRSA is common, and is added to cefazolin in a patient known to carry MRSA, because it is less active than cefazolin against sensitive staphylococci. [bratzler] Most patients who report a penicillin allergy have never had anaphylaxis, so ask what happened before giving up cefazolin.
+
+# Repeating and stopping
+Repeat cefazolin every 4 hours during a long operation, and after major blood loss of about 1.5 litres or more. [bratzler,v42_unmc_sap] A single dose is usually enough, and prophylaxis is not continued beyond 24 hours. Continuing it for as long as a wound drain or ventricular drain stays in place does not lower the infection rate and selects resistant organisms. [bratzler]
+
+Antibiotics do not replace good technique. Clip hair, do not shave it, keep the patient warm, control glucose, and limit the number of people in theatre during implant surgery.
+
+! Follow local resistance patterns and hospital policy, above all for shunts and implants. Open fractures and penetrating injuries are contaminated and are covered on their own page.

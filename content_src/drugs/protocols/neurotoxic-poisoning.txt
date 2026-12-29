@@ -1,0 +1,42 @@
+title: Neurotoxic snakebite and organophosphate poisoning
+group: Neurocritical care
+summary: Antivenom and the neostigmine trial for neuroparalytic snakebite in India, and rapid atropinisation in organophosphate poisoning.
+keywords: snakebite, snake bite, envenomation, asv, anti snake venom, krait, cobra, neuroparalytic, neostigmine, 20wbct, organophosphate, op poisoning, opc, atropine, pralidoxime, pam, intermediate syndrome, carbamate, india
+drugs: anti-snake-venom, neostigmine, atropine, calcium-gluconate, adrenaline, pralidoxime, midazolam, diazepam
+---
+Both kill by respiratory failure, and in both the patient usually recovers fully if ventilation is maintained. A fully paralysed patient after a krait or cobra bite can appear brain dead, with fixed pupils and no movement, and still make a complete recovery. [r3a_stg_snake]
+
+# Neurotoxic snakebite
+Cobra and krait venom block the neuromuscular junction. Cobra toxins act mainly after the synapse, and krait toxins mainly before it, which is why krait paralysis lasts longer and responds poorly to neostigmine. [nc_whosnake] Krait bites often happen at night, leave little local mark and cause abdominal pain before paralysis. Ptosis is usually the first sign, followed by ophthalmoplegia, bulbar weakness and respiratory failure.
+
+Give polyvalent anti-snake venom intravenously as soon as signs of envenoming appear, without waiting for laboratory results, and never as an incomplete dose. India's national treatment guideline gives 10 vials over 30 minutes, and the national action plan for snakebite allows 30 to 90 minutes. If there is no improvement within an hour, give another 10 vials, to a maximum of 20. [r3a_stg_snake,v_napse] Do not apply a tourniquet, cut or suck the wound, or inject antivenom locally. Keep adrenaline ready, because reactions are common.
+
+A trial of neostigmine with atropine tests for a bite that acts after the synapse. Recovery of at least half of the ptosis within an hour suggests a cobra and guides further doses. Stop after 3 doses without a response, and do not use it in a confirmed krait bite. [r3a_stg_snake]
+
+Inability to lift the head off the pillow, or a saturation below 90%, means that ventilation is needed. [r3a_stg_snake]
+
+Table: Snakebite (adults, MoHFW 2017) [r3a_stg_snake]
+| Item | Regimen |
+| ASV, neurotoxic | 10 vials IV over 30 min; repeat 10 vials if no improvement at 1 h; maximum 20 vials |
+| Neostigmine trial | Atropine 0.6 mg then neostigmine 1.5 mg IV; then neostigmine 0.5 mg with atropine every 30 min for 5 doses, then taper |
+| Krait (no neostigmine response) | Calcium gluconate 10% 10 mL IV, repeated every 6 h until paralysis recovers |
+| 20-minute whole blood clotting test | Hourly for 3 h, then every 6 h for 24 h (detects a haemotoxic bite) |
+| ASV reaction | Adrenaline 0.5 mg IM (1 mg/mL) |
+Note: Haemotoxic (viper) bites follow a different ASV schedule in the same guideline.
+
+# Organophosphate poisoning
+Inhibition of acetylcholinesterase causes bronchorrhoea, bronchospasm, bradycardia, miosis, vomiting and diarrhoea, with fasciculation, weakness, confusion and seizures. Secure the airway, give oxygen, and remove contaminated clothing and wash the skin, with staff wearing gloves.
+
+Atropine is given quickly. Start with 0.6 to 3 mg IV and double the dose every 5 minutes until the chest is clear, the heart rate is above 80 and systolic pressure is above 80 mmHg. Then infuse 10 to 20% of the total loading dose each hour. [p3_eddleston2016,p3_eddleston2008] A clear chest is the most important target. Pupil size and tachycardia are poor guides. Confusion, fever, absent bowel sounds and urinary retention mean too much atropine: stop the infusion for 30 minutes and restart it 20% lower. [p3_eddleston2016]
+
+Table: Organophosphate poisoning (adults) [p3_eddleston2016,r3a_eddleston2009]
+| Drug | Regimen |
+| Atropine | 0.6–3 mg IV bolus, doubled every 5 min to the targets; then 10–20% of the loading total per hour |
+| Pralidoxime (if used, WHO regimen) | At least 30 mg/kg loading dose (salt) over 30 min, then 8 mg/kg/h |
+Note: Pralidoxime labels give fixed 1–2 g doses instead; see the pralidoxime page.
+
+The benefit of pralidoxime is uncertain. If it is used, give it in a critical care setting with atropine. The intermediate syndrome, with weakness of the neck flexors and proximal muscles and respiratory failure, can appear 1 to 4 days after apparent recovery, so test neck flexion several times a day. [p3_eddleston2016,p3_eddleston2008] A distal polyneuropathy can follow after 2 to 3 weeks. [p3_eddleston2008]
+
+! Suxamethonium lasts for hours when cholinesterase is inhibited. Avoid it.
+! Follow the local rules for notifying snakebite cases and deaths.
+verify: The timing of the intermediate syndrome is standard teaching.

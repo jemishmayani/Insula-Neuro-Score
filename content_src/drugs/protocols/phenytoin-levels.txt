@@ -1,0 +1,35 @@
+title: Phenytoin levels and albumin correction
+group: Neurocritical care
+summary: Why a small dose change can cause toxicity, how to read a level when albumin is low, and when to measure the free level.
+keywords: phenytoin level, albumin, winter tozer, sheiner tozer, dilantin, eptoin
+tool: phenytoin
+drugs: phenytoin
+---
+Phenytoin has two properties that make its levels hard to interpret. Its metabolism saturates within the therapeutic range, so elimination changes from first-order to zero-order kinetics, and a small increase in dose can cause a large and delayed rise in level. It is also about 90% bound to albumin, and only the free fraction is active. [phenytoin_tdm]
+
+# Reading the level
+
+Table: Reference ranges [phenytoin_tdm]
+| Measure | Usual range |
+| Total phenytoin | 10–20 mg/L (40–80 µmol/L) |
+| Free phenytoin | 1–2 mg/L |
+
+When albumin is low, or when kidney failure or another drug displaces phenytoin from albumin, the free fraction rises. The measured total then looks low or normal while the free level is therapeutic or toxic. Raising the dose on the total alone is a common cause of toxicity in neurosurgical and intensive care patients, whose albumin is often below 30 g/L. Measure the free level when the laboratory offers it. [anderson1997,phenytoin_tdm]
+
+If it does not, an equation estimates what the total would be with a normal albumin. The result is compared with the usual range of 10 to 20 mg/L. The equations can over-predict or under-predict, so the clinical state decides. [anderson1997,phenytoin_tdm]
+
+Table: Albumin correction (estimate) [anderson1997]
+| Equation | Formula (albumin in g/dL) | Use |
+| Winter–Tozer (traditional) | Measured ÷ (0.2 × albumin + 0.1) | General adult use |
+| Revised Winter–Tozer | Measured ÷ (0.25 × albumin + 0.1) | Trauma and elderly (Anderson 1997) |
+Note: Albumin 35 g/L = 3.5 g/dL. Severe kidney failure changes binding further: measure free phenytoin.
+
+As an example, a total of 8 mg/L with an albumin of 25 g/L corrects to about 13 mg/L with the traditional equation (8 ÷ 0.6), which is within range. [arith]
+
+# When to sample and how to adjust
+After an intravenous load, take a level 1 to 2 hours after the infusion ends to confirm that it was adequate. During maintenance, take a trough before the next dose. A new steady state takes at least 5 to 7 days, so do not change the dose again after two days. Change the daily dose by 25 to 50 mg at a time, because levels rise steeply. [phenytoin_tdm]
+
+# Toxicity
+Nystagmus appears first, followed by ataxia, slurred speech and drowsiness, and at high levels by confusion and paradoxical seizures. In an intubated patient these signs are hidden, and unexplained deterioration may be the only clue. Valproate displaces phenytoin from albumin and also slows its metabolism, so the free level is needed when the two are combined.
+
+! Severe kidney failure changes protein binding beyond what the equations allow for. Measure the free level.

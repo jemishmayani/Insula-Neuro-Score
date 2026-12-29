@@ -1,0 +1,26 @@
+title: Paroxysmal sympathetic hyperactivity
+group: Neurocritical care
+summary: Recognising episodic sympathetic surges after severe brain injury, excluding conditions that look the same, and treating them.
+keywords: psh, paroxysmal sympathetic hyperactivity, storming, sympathetic storm, dysautonomia, psh-am, propranolol, gabapentin, clonidine, bromocriptine, tbi
+drugs: propranolol, gabapentin, clonidine, dexmedetomidine, morphine, bromocriptine
+---
+Paroxysmal sympathetic hyperactivity, often called storming, follows severe acquired brain injury, most often traumatic. The patient has simultaneous, paroxysmal rises in heart rate, blood pressure, respiratory rate and temperature, with sweating and extensor or dystonic posturing. [p4_baguley2014] The usual explanation is loss of descending inhibition, so that an ordinary stimulus such as suctioning, turning or a full bladder produces an exaggerated sympathetic response. The PSH-Assessment Measure scores the clinical features and the likelihood of the diagnosis, and is useful for following the response to treatment. [p4_baguley2014]
+
+# Exclude other causes first
+Several other conditions look the same, and more than one can be present: [p4_meyfroidt2017]
+- Sepsis.
+- Seizures.
+- Alcohol, opioid or baclofen withdrawal.
+- Pain, a full bladder or an unrecognised fracture.
+- Raised intracranial pressure or hydrocephalus.
+- Pulmonary embolism.
+- Drug reactions, including neuroleptic malignant syndrome.
+
+A first episode needs an examination, cultures, a check of the intracranial pressure or a CT, and an EEG if there is doubt. The pattern supports the diagnosis when episodes are triggered by stimuli, recur several times a day and settle between attacks.
+
+# Treatment
+Begin by removing triggers: treat pain, cluster nursing care, relieve urinary retention and constipation, and premedicate before suctioning or physiotherapy. [p4_meyfroidt2017]
+
+Drugs are used in two ways, and the evidence comes mainly from case series. [p4_meyfroidt2017] To abort an episode, give small intravenous doses of morphine, or a benzodiazepine if posturing is prominent. To prevent episodes, propranolol is the usual first drug, because it crosses the blood-brain barrier. Reported doses are 20 to 60 mg by mouth or nasogastric tube every 4 to 6 hours, adjusted to heart rate and blood pressure. [p4_meyfroidt2017] Gabapentin helps when allodynia is the trigger. Clonidine or dexmedetomidine lowers central sympathetic outflow, and bromocriptine is a further option. Most patients need a combination. Avoid drugs that sedate more than the attacks require, because they hide neurological recovery.
+
+Untreated storming increases energy expenditure and causes weight loss, dehydration, contractures and secondary brain injury. Raise the nutritional target, replace fluid lost in sweat and splint limbs at risk. As the patient recovers, withdraw the drugs one at a time.

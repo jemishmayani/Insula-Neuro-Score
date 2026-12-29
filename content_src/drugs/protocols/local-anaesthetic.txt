@@ -1,0 +1,40 @@
+title: Local anaesthetic doses and toxicity
+group: Perioperative neurosurgery
+summary: Working out the maximum dose before a block, recognising systemic toxicity early, and the lipid emulsion regimen.
+keywords: local anaesthetic, local anesthetic, last, toxicity, lipid emulsion, intralipid, scalp block, lidocaine, bupivacaine, ropivacaine, maximum dose
+drugs: lidocaine, bupivacaine, ropivacaine, levobupivacaine, lipid-emulsion
+---
+Systemic toxicity follows accidental injection into a vessel or absorption of too large a dose. The scalp is very vascular, so levels peak within about 15 minutes, and in an anaesthetised patient the first sign may be an arrhythmia. Prevention depends on a calculation made before the first injection.
+
+# The maximum dose
+
+Table: Maximum single doses (adults) [ga_xylocaine,ga_bupi_uk,ga_marcaine,ga_naropin]
+| Drug | Plain | With adrenaline |
+| Lidocaine | 4.5 mg/kg, not over 300 mg | 7 mg/kg, not over 500 mg |
+| Bupivacaine | 2 mg/kg in any 4 h, single dose up to 150 mg (UK SmPC) | US label: up to 225 mg |
+| Ropivacaine | Infiltration up to 200 mg (label) | Not stated separately |
+Note: A 1% solution has 10 mg/mL, 0.5% has 5 mg/mL and 0.25% has 2.5 mg/mL.
+
+A percentage gives the strength in grams per 100 mL, so a 1% solution contains 10 mg/mL. For example, a 60 kg adult may receive up to 270 mg of plain lidocaine, which is 27 mL of a 1% solution. Add together what the anaesthetist and the surgeon give. When two local anaesthetics are mixed, assume that their toxicity adds up. Levobupivacaine is limited in the UK label to 150 mg as a single dose and 400 mg in 24 hours. [r5_levobupi]
+
+Reduce the dose in frailty, extremes of age, heart failure and liver disease. Aspirate before each injection, inject in small amounts and talk to the awake patient throughout.
+
+# Recognising toxicity
+Tingling around the mouth, a metallic taste, tinnitus and light-headedness come first, then agitation, confusion, twitching and seizures. Arrhythmia, widening of the QRS complex, hypotension and cardiac arrest follow, and with bupivacaine they may come without warning. [ga_asra_last] Onset can be delayed for 30 minutes or more.
+
+# Treatment
+Stop injecting, call for help and ask for the lipid emulsion. Give 100% oxygen and secure the airway, because hypoxia and acidosis make toxicity worse. Treat seizures with a benzodiazepine, and avoid large doses of propofol when the circulation is unstable. [ga_aoa_last,ga_asra_last]
+
+Table: Lipid emulsion 20% [ga_aoa_last,ga_asra_last]
+| Step | Association of Anaesthetists | ASRA 2020, over 70 kg |
+| Bolus | 1.5 mL/kg over 2 to 3 min | About 100 mL over 2 to 3 min |
+| Infusion | 15 mL/kg/h | About 250 mL over 15 to 20 min |
+| If still unstable | Repeat the bolus at 5 and 10 min; double the infusion to 30 mL/kg/h | Repeat the bolus; double the infusion |
+| Maximum | 12 mL/kg in total | 12 mL/kg in total |
+
+Continue for at least 15 minutes after the circulation is stable. Observe for 2 hours after a seizure and 4 to 6 hours after cardiovascular instability. [ga_asra_last]
+
+In cardiac arrest, start CPR at once and expect it to be prolonged. Use adrenaline doses of 1 mcg/kg or less. Avoid vasopressin, calcium channel blockers, beta blockers and lidocaine as an antiarrhythmic. [ga_asra_last]
+
+! Keep 20% lipid emulsion, with the regimen attached, wherever blocks are done. Propofol is not a substitute for it.
+verify: The advice to share one maximum dose between surgeon and anaesthetist is practice guidance. The labels give only the maximum doses.

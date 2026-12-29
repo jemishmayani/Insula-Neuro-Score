@@ -1,0 +1,49 @@
+title: Status epilepticus
+group: Neurocritical care
+summary: An adequate dose of benzodiazepine at 5 minutes, a second drug if seizures continue, and anaesthesia with EEG monitoring for refractory status.
+keywords: status epilepticus, lorazepam, midazolam, diazepam, levetiracetam, keppra, fosphenytoin, phenytoin, valproate, phenobarbital, propofol, pentobarbital, seizure
+drugs: brivaracetam, clonazepam, diazepam, fosphenytoin, lacosamide, levetiracetam, lorazepam, midazolam, pentobarbital, phenobarbital, phenytoin, propofol, valproate, thiopental
+---
+A generalised tonic-clonic seizure that lasts 5 minutes is unlikely to stop by itself and is treated as status epilepticus. After about 30 minutes, long-term neuronal injury becomes likely. [nc_ilaese] The longer a seizure lasts, the less well benzodiazepines work, because GABA receptors are drawn inside the neurone while excitatory receptors increase. This is why the first dose must be prompt and large enough.
+
+# First 5 minutes
+Open the airway, give oxygen, secure intravenous access and check the blood glucose. Give glucose for hypoglycaemia, with thiamine first or at the same time when alcohol use or malnutrition is possible. [ncs_se] Send electrolytes, calcium, magnesium and drug levels.
+
+# Benzodiazepine
+A benzodiazepine is the initial treatment of choice. Underdosing is the commonest error, and one full dose works better than several small ones. [aes2016,ncs_se] Intramuscular midazolam is at least as effective as intravenous lorazepam before arrival in hospital, partly because it can be given sooner. [rampart]
+
+Table: First line (benzodiazepines) [aes2016]
+| Drug | Dose | Maximum | Notes |
+| Lorazepam IV | 0.1 mg/kg | 4 mg per dose | May repeat once |
+| Midazolam IM | 10 mg (>40 kg); 5 mg (13–40 kg) | Single dose | When there is no IV access |
+| Diazepam IV | 0.15–0.2 mg/kg | 10 mg per dose | May repeat once |
+
+# Second drug
+If the seizure continues, load a second drug at once. In ESETT, levetiracetam, valproate and fosphenytoin each stopped seizures in about half of patients, with no difference between them. [esett] The choice therefore depends on the patient. Levetiracetam has the fewest interactions and no effect on the heart. Fosphenytoin and phenytoin need ECG and blood pressure monitoring and are avoided in heart block. Valproate is avoided in liver disease, pregnancy and suspected mitochondrial disease.
+
+Table: Second drug (established status) [esett,aes2016]
+| Drug | Loading dose | Maximum | Rate and precautions |
+| Levetiracetam IV | 60 mg/kg | 4,500 mg | Over 10 to 15 min |
+| Fosphenytoin IV | 20 mg PE/kg | 1,500 mg PE | Up to 150 mg PE/min; monitor ECG and BP |
+| Phenytoin IV | 20 mg/kg | 1,800 mg | Up to 50 mg/min, 25 mg/min in older or cardiac patients; monitor ECG and BP |
+| Valproate IV | 40 mg/kg | 3,000 mg | Over about 10 min |
+| Phenobarbital IV | 15 to 20 mg/kg | By response | Respiratory depression and hypotension |
+Note: Maximum doses are those of ESETT and the AES 2016 algorithm. The phenytoin maximum is the cap used in an NHS Scotland guideline.
+
+# Refractory status
+Seizures that continue after a benzodiazepine and one adequate second drug are refractory. The patient is intubated, continuous EEG is started, and an anaesthetic infusion is titrated to stop electrographic seizures or to burst suppression. [ncs_se] Pentobarbital is often unavailable in India, and thiopental is used in its place.
+
+Table: Refractory status: continuous infusions [ncs_se]
+| Drug | Load | Infusion | Watch for |
+| Midazolam | 0.2 mg/kg at 2 mg/min | 0.05 to 2 mg/kg/h | Tachyphylaxis, hypotension |
+| Propofol | 1 to 2 mg/kg | 30 to 200 mcg/kg/min | Propofol infusion syndrome with high doses or long use |
+| Thiopental | 2 to 7 mg/kg, up to 50 mg/min | 0.5 to 5 mg/kg/h | Hypotension, ileus, long half-life |
+| Pentobarbital | 5 to 15 mg/kg | 0.5 to 5 mg/kg/h | Hypotension, ileus, long half-life |
+
+A patient who has stopped convulsing but does not wake may still be seizing. An EEG is needed when consciousness does not return as expected.
+
+# Find the cause
+Treatment and investigation run together. In India the common causes include neurocysticercosis, tuberculous meningitis, viral encephalitis, stroke, head injury and stopping antiseizure drugs. [nc_oxford] Suspected central nervous system infection is treated empirically before the results are back.
+
+! The trials of second-line drugs used actual body weight for all loading doses. Hospital protocols differ for obesity.
+verify: The infusion ranges come from the 2012 Neurocritical Care Society guideline and were read through secondary summaries. Check them against the guideline or your unit protocol.
