@@ -1,0 +1,960 @@
+=== na-cbf-autoregulation
+title: Cerebral blood flow and autoregulation
+area: Cerebral physiology
+summary: Normal CBF values, how autoregulation keeps flow steady across a pressure range, and what shifts or abolishes it.
+keywords: cbf, autoregulation, cpp, lassen curve, pressure autoregulation, cerebral perfusion pressure
+scores: cpp
+protocols: bp-targets
+---
+The brain has high demands and almost no reserves. It is about 2% of body weight, receives roughly 15% of cardiac output and uses about 20% of the oxygen consumed at rest. [na_miller,na_cottrell] Consciousness is lost within seconds when flow stops, so the first subject of any neuroanaesthesia viva is what keeps that flow steady.
+
+# The numbers
+- Average cerebral blood flow in an adult is about 50 mL/100 g/min, higher in grey matter than in white matter. [na_miller,na_lassen]
+- Cerebral perfusion pressure is mean arterial pressure minus intracranial pressure, or minus central venous pressure if that is higher. [na_miller,na_cottrell] Head-down tilt or a compressed jugular vein can therefore lower it.
+
+# Autoregulation
+Arterioles constrict as pressure rises and dilate as it falls, so flow stays nearly constant. The classic range is a mean arterial pressure of about 50 to 150 mmHg. [na_lassen,na_miller] Later work shows a narrower plateau that varies between people, so these limits are for teaching and are not a safe target for one patient. [na_willie]
+
+The response takes some seconds. A sudden surge at laryngoscopy or pin insertion reaches the cerebral circulation before the vessels adjust. [na_willie,na_miller]
+
+# What changes the curve
+Chronic hypertension shifts it to the right. A pressure that a normotensive patient tolerates may cause ischaemia. [na_miller,na_cottrell]
+
+Autoregulation is impaired by: [na_miller,na_cottrell]
+- Brain injury and ischaemia.
+- The tissue around a tumour.
+- Hypercapnia.
+- High doses of volatile agents.
+
+Flow then follows arterial pressure directly. Hypotension causes ischaemia, and hypertension increases oedema and bleeding.
+
+# Common mistakes
+- Quoting 50 to 150 mmHg as a safe individual target: the lower limit is often higher and varies widely.
+- Forgetting that CPP uses venous pressure when it exceeds ICP, for example with head-down positioning or jugular obstruction.
+
+verify: Grey and white matter flow figures and the 750 mL/min total are standard textbook values.
+
+=== na-co2-o2-reactivity
+title: CO2 and O2 reactivity, steal and Robin Hood effect
+area: Cerebral physiology
+summary: How PaCO2 and PaO2 change cerebral blood flow, why hyperventilation is a double-edged tool, and what steal and inverse steal mean.
+keywords: co2 reactivity, hyperventilation, hypocapnia, cerebral steal, robin hood, inverse steal, pao2
+scores: cpp
+---
+Carbon dioxide is the quickest way to change cerebral blood volume, for good or harm. Oxygen matters mainly when it is very low.
+
+# Carbon dioxide
+Between about 20 and 80 mmHg, flow changes almost linearly with PaCO2, by about 1 to 2 mL/100 g/min for each mmHg. [na_miller,na_willie] Carbon dioxide acts through the pH of the fluid around arterioles. CSF bicarbonate adjusts over hours, and the effect then fades. [na_miller,na_cottrell]
+
+This has two practical results:
+- Hyperventilation lowers intracranial pressure within minutes, but only for some hours.
+- When it stops after prolonged use, flow can overshoot and pressure rise, so return to a normal PaCO2 gradually. [na_miller,na_cottrell]
+
+! Hyperventilation lowers pressure by reducing flow, and can cause ischaemia. The fourth edition of the Brain Trauma Foundation guideline advises against prophylactic hyperventilation to a PaCO2 of 25 mmHg or less. [na_btf4,na_cottrell]
+
+# Oxygen
+Hypoxia has little effect until PaO2 falls below about 50 to 60 mmHg. Below that, flow rises steeply. [na_miller,na_willie]
+
+# Steal and inverse steal
+In a region of ischaemia, vessels are already dilated as far as they can be.
+- Steal: a rise in PaCO2 dilates normal vessels elsewhere and draws blood away from the ischaemic region. [na_cottrell,na_miller]
+- Inverse steal, or the Robin Hood effect: a fall in PaCO2 constricts normal vessels and may send blood towards the ischaemic region. [na_cottrell,na_miller]
+
+The second is easy to explain in an examination, but unreliable in a patient. Do not hyperventilate to treat a stroke.
+
+# Common mistakes
+- Hyperventilating a brain-injured patient for hours without monitoring oxygenation: it can cause ischaemia.
+- Assuming hypocapnia will reliably rescue an ischaemic area through inverse steal.
+
+verify: The 6 to 24 hour adaptation period and the per-mmHg figures are textbook values.
+
+=== na-cmro2-coupling
+title: Cerebral metabolism and flow-metabolism coupling
+area: Cerebral physiology
+summary: Normal CMRO2, how flow follows metabolic demand, the ischaemic thresholds, and the effect of temperature.
+keywords: cmro2, flow metabolism coupling, ischaemic threshold, temperature, burst suppression, glucose
+drugs: propofol, thiopental
+---
+Blood flow follows need. Where neurones work harder, vessels dilate within seconds. Anaesthetic drugs are best understood by asking whether they keep this link or break it.
+
+# Metabolism
+An adult brain uses about 3 to 3.5 mL of oxygen per 100 g each minute (CMRO2). It depends almost entirely on the aerobic use of glucose and stores very little energy. [na_miller,na_cottrell] About 60% of that energy supports electrical activity, and the rest keeps cells alive. [na_miller,na_cottrell]
+
+This division explains the limit of drugs. Propofol and barbiturates reduce metabolism and flow together, but only until the EEG is flat. [na_miller,na_cottrell] More drug then adds hypotension and nothing else.
+
+# Temperature
+Metabolism falls by about 6 to 7% for each degree Celsius. Cooling also reduces the energy used to maintain cells, which drugs cannot do. [na_miller,na_cottrell] Fever does the reverse, and with seizures it raises demand sharply. [na_miller,na_cottrell]
+
+# Coupling
+Nitric oxide, adenosine, potassium and signals from astrocytes link local activity to local flow. [na_willie,na_miller] Functional MRI depends on this link.
+
+# When flow falls
+The order is electrical failure first, and cell death later: [na_miller,na_cottrell]
+- About 50 mL/100 g/min: normal.
+- About 15 to 20: the EEG fails, but cells can still recover. This is the ischaemic penumbra.
+- Below about 10: irreversible injury, sooner or later according to duration.
+
+The figures vary between textbooks, and the principle does not. Tissue that has fallen silent is not yet dead, and restoring flow in time saves it.
+
+verify: Numerical ischaemic thresholds vary between textbooks and studies; check the figures in the current Miller chapter.
+
+=== na-neuroprotection
+title: Intraoperative brain protection
+area: Cerebral physiology
+summary: What can and cannot protect the brain under anaesthesia: physiological targets, burst suppression and hypothermia.
+keywords: neuroprotection, burst suppression, hypothermia, ihast, barbiturates, glucose, temporary clipping
+drugs: thiopental, propofol, pentobarbital
+---
+Candidates tend to begin with thiopental. Begin with blood pressure. No drug has been shown to improve neurological outcome in humans, whereas ordinary physiological care clearly matters.
+
+# What to do in every case
+- Maintain perfusion pressure. [na_cottrell,na_miller]
+- Keep oxygenation and PaCO2 normal. [na_cottrell,na_miller]
+- Keep glucose in a moderate range. A high glucose is associated with worse outcome after ischaemia, and tight control risks hypoglycaemia. [na_cottrell,na_miller]
+- Prevent and treat fever, which worsens ischaemic injury. [na_cottrell,na_miller]
+- Treat seizures. [na_cottrell,na_miller]
+
+# Burst suppression
+Propofol or a barbiturate, titrated to burst suppression on EEG, lowers metabolism and is used during temporary arterial occlusion. Proof that it improves outcome is limited. [na_cottrell,na_miller] It also lowers blood pressure, so have a vasopressor running before the bolus.
+
+# Hypothermia
+The IHAST trial randomised 1,001 patients with a good-grade aneurysmal haemorrhage (WFNS I to III) to 33 °C or 36.5 °C during surgery. Outcome did not improve, and bacteraemia was more frequent in the cooled group. [na_ihast] Quote it as "no benefit" and not as "harm".
+
+# Volatile agents
+Conditioning by volatile agents protects neurones in the laboratory. No clinical trial shows that the choice of anaesthetic changes neurological outcome. [na_cottrell,na_oxford]
+
+# Common mistakes
+- Citing IHAST as showing harm in outcome: it showed no benefit, with more bacteraemia.
+
+verify: The outcome benefit of burst suppression in humans is based on limited evidence; follow local practice.
+
+=== na-volatiles-n2o
+title: Volatile agents and nitrous oxide and the brain
+area: Pharmacology
+summary: Dose-dependent effects of volatile agents on CBF, CMRO2, ICP, autoregulation and CO2 reactivity, and why nitrous oxide is avoided in some cases.
+keywords: sevoflurane, isoflurane, desflurane, mac, uncoupling, nitrous oxide, n2o, pneumocephalus
+drugs: sevoflurane
+---
+Volatile agents do two opposite things. They reduce the metabolism of the brain, which should lower flow, and they dilate cerebral vessels directly, which raises it. The dose decides which effect wins.
+
+# Dose and effect
+Below about 1 MAC the two nearly balance. Above it, flow, blood volume and intracranial pressure tend to rise although metabolism is low. This is called uncoupling. [na_miller,na_cottrell]
+
+Halothane dilates most. Sevoflurane dilates least among the current agents, with isoflurane and desflurane between them. [na_miller]
+
+- The response to carbon dioxide is preserved, so mild hyperventilation can offset some of the rise in pressure. [na_miller,na_cottrell]
+- Autoregulation is impaired as the dose rises. Sevoflurane preserves it better than isoflurane or desflurane at moderate doses. [na_miller,na_cottrell]
+
+# Nitrous oxide
+It raises flow, metabolism and intracranial pressure, most of all when used alone. Intravenous agents reduce the effect. [na_miller,na_cottrell] It also diffuses into air-filled spaces faster than nitrogen leaves them. Avoid it with: [na_miller,na_mirski]
+- Pneumocephalus.
+- A recent craniotomy.
+- Any risk of venous air embolism.
+- Evoked potential monitoring, since it depresses the signals.
+
+# In practice
+For elective craniotomy without raised pressure, sevoflurane at or below 1 MAC with remifentanil and a normal PaCO2 is acceptable. If the brain bulges, or if pressure was high from the start, change to propofol.
+
+verify: The MAC at which burst suppression occurs varies by agent and patient.
+
+=== na-iv-agents-brain
+title: Intravenous agents, opioids and dexmedetomidine and the brain
+area: Pharmacology
+summary: How propofol, thiopental, etomidate, ketamine, benzodiazepines, opioids, dexmedetomidine and lidocaine affect CBF, CMRO2 and ICP.
+keywords: propofol, thiopental, etomidate, ketamine, dexmedetomidine, opioids, remifentanil, lidocaine, midazolam
+drugs: propofol, thiopental, etomidate, ketamine, dexmedetomidine, remifentanil, fentanyl, midazolam, lidocaine
+---
+Most intravenous hypnotics suit the injured brain, because they lower metabolism and flow together and keep the response to carbon dioxide. Their danger lies outside the skull, in the fall in blood pressure.
+
+Table: Effects at a glance [na_miller,na_cottrell,na_zeiler_ketamine,na_drummond_dex]
+| Drug | Flow and metabolism | Pressure | Remember |
+| Propofol, thiopental | Both fall | Falls | Hypotension lowers perfusion pressure |
+| Etomidate | Metabolism falls | Falls | Stable circulation; suppresses the adrenals; can activate a seizure focus |
+| Ketamine | Flow can rise | No rise when ventilated and sedated | Supports blood pressure |
+| Benzodiazepines | Modest fall | Little change | Anticonvulsant |
+| Opioids | Little direct effect | Rises if breathing is depressed | Control ventilation |
+| Dexmedetomidine | Flow and metabolism fall together | Little change | Patient can be roused |
+
+# Ketamine
+It was avoided for decades because pressure rose in patients who were breathing for themselves. In sedated, ventilated patients with controlled carbon dioxide it does not raise pressure. [na_zeiler_ketamine,na_miller] It is therefore a good choice for intubating a hypotensive patient with a head injury.
+
+# Reversal can harm
+! Flumazenil can provoke seizures and a rise in intracranial pressure. [na_miller,na_cottrell] A full dose of naloxone after a craniotomy can cause severe hypertension. Titrate both, or wait.
+
+# Lidocaine
+Intravenous lidocaine before laryngoscopy or suction is used to blunt the cough and the rise in pressure. Evidence that it improves outcome is weak. [na_miller,na_cottrell]
+
+=== na-nmb-neuro-disease
+title: Neuromuscular blockers and suxamethonium in neurological disease
+area: Pharmacology
+summary: When suxamethonium causes dangerous hyperkalaemia, how neurological disease alters sensitivity to blockers, and the effect of anticonvulsants.
+keywords: suxamethonium, succinylcholine, hyperkalaemia, denervation, upregulation, rocuronium, sugammadex, anticonvulsant resistance
+drugs: suxamethonium, rocuronium, vecuronium, atracurium, cisatracurium, sugammadex, neostigmine
+protocols: neuromuscular, rsi-brain
+---
+Suxamethonium is safe for most patients and fatal for a few. The reason lies in the receptor.
+
+# Why potassium rises
+In healthy people a standard dose raises potassium by about 0.5 to 1 mmol/L. [na_hovgaard,na_miller] When muscle loses its nerve supply or lies still, acetylcholine receptors spread over the whole membrane, including immature forms that stay open longer. Suxamethonium then opens them all at once, and enough potassium can escape to cause cardiac arrest. [na_hovgaard,na_miller]
+
+Conditions to ask about: [na_hovgaard,na_miller]
+- Upper or lower motor neurone lesions, including stroke and spinal cord injury.
+- Guillain-Barré syndrome.
+- Prolonged immobility or critical illness.
+- Major burns.
+- Duchenne and other muscular dystrophies.
+
+# When the danger begins and ends
+Receptors increase within days. After a spinal cord injury the drug is commonly avoided from about 48 hours. [na_hovgaard,na_austin_cspine] The end is uncertain. A fatal arrest has been reported more than a month after recovery from Guillain-Barré syndrome. [na_hovgaard]
+
+# Non-depolarising blockers
+These patients are relatively resistant to them, and the weak limb may respond strongly on a nerve stimulator while the rest of the body is paralysed. [na_miller,na_cottrell] Monitor on a normal limb.
+
+Long-term phenytoin or carbamazepine shortens the action of rocuronium and vecuronium. An acute dose may prolong it. [na_miller,na_cottrell]
+
+# Raised intracranial pressure
+Suxamethonium causes a small, brief rise. This is not a reason to withhold it when it is the best way to secure the airway quickly. [na_miller,na_cottrell] Hypoxia does far more harm.
+
+# Common mistakes
+- Giving suxamethonium to a patient with a week-old spinal cord injury or prolonged ICU stay.
+- Monitoring train-of-four on the hemiplegic arm.
+
+=== na-tiva-vs-volatile
+title: TIVA versus volatile anaesthesia for craniotomy
+area: Pharmacology
+summary: What the trials show about propofol-based TIVA and volatile anaesthesia for brain surgery, and how to choose.
+keywords: tiva, propofol, sevoflurane, neuromorfeo, brain relaxation, subdural pressure, emergence
+drugs: propofol, remifentanil, sevoflurane
+---
+Both techniques are safe for elective craniotomy. The question is which patient gains from propofol, and the honest answer starts with the trials.
+
+# What the trials found
+- Petersen and colleagues: in tumour surgery, subdural pressure was lower and the brain less swollen with propofol and fentanyl than with isoflurane or sevoflurane. [na_petersen]
+- Todd and colleagues (121 patients): propofol-fentanyl, isoflurane-nitrous oxide and fentanyl-nitrous oxide gave no difference in neurological outcome, hospital stay or cost. [na_todd1993]
+- NeuroMorfeo (411 elective supratentorial patients): emergence times and surgical fields were similar with sevoflurane and with propofol-remifentanil. [na_neuromorfeo]
+
+So propofol gives better operating conditions, but no trial shows better patients.
+
+# When to choose propofol
+- High intracranial pressure or a tight brain. [na_cottrell,na_levin_ionm]
+- Monitoring of motor evoked potentials. [na_cottrell,na_levin_ionm]
+- A high risk of nausea and vomiting. [na_cottrell,na_levin_ionm]
+- A history of malignant hyperthermia.
+
+A volatile agent at or below 1 MAC is acceptable for most elective craniotomies without raised pressure. [na_cottrell,na_miller]
+
+# Remifentanil
+It allows a fast wake-up, and its analgesia disappears just as fast. NeuroMorfeo found more postoperative pain in the remifentanil groups. [na_neuromorfeo] Give paracetamol, a scalp block and a small dose of a longer-acting opioid before stopping it.
+
+With propofol infusion, use a processed EEG and check the cannula, because awareness from a disconnected line is the hidden risk.
+
+=== na-craniotomy-goals-induction
+title: Craniotomy for tumour: goals, preoperative assessment and induction
+area: Supratentorial craniotomy
+summary: The aims of anaesthesia for supratentorial surgery and how to induce and position without raising ICP.
+keywords: craniotomy, supratentorial tumour, induction, pin insertion, positioning, raised icp, midline shift
+drugs: propofol, fentanyl, remifentanil, lidocaine, esmolol, dexamethasone
+protocols: rsi-brain, steroids
+consent: craniotomy-tumour, general-craniotomy
+---
+State the goals before the drugs. The aims are to keep the brain perfused and oxygenated, avoid rises in intracranial pressure, give the surgeon a relaxed brain, allow monitoring, and wake the patient quickly for examination. [na_cottrell,na_miller]
+
+# Preoperative assessment
+- Level of consciousness and existing deficits. [na_cottrell,na_oxford]
+- Signs of raised pressure: headache, vomiting, papilloedema, drowsiness. [na_cottrell,na_oxford]
+- The scan: size, oedema, midline shift, vascularity and closeness to a venous sinus. [na_cottrell,na_oxford]
+- Antiseizure drugs and corticosteroids, to be continued, and glucose in a patient on dexamethasone. [na_cottrell,na_oxford]
+
+Write down the deficits. They are the baseline for the examination after waking.
+
+# Induction
+Avoid hypertension, hypotension, hypoxia, hypercapnia and coughing. Adequate depth and an opioid before laryngoscopy blunt the pressor response. [na_cottrell,na_miller] Head pins are a strong stimulus. Cover them with more opioid, a bolus of anaesthetic, local infiltration or a scalp block. [na_cottrell,na_miller]
+
+# Position
+Tilt the head up slightly and leave the neck free. Tight tube ties, or extreme rotation or flexion, obstruct the jugular veins and raise pressure. [na_cottrell,na_miller]
+
+# Monitoring and fluids
+Invasive arterial pressure is usual. The transducer is often placed level with the external auditory meatus, so that it reflects cerebral perfusion pressure. [na_cottrell,na_oxford] With the head up, a transducer left at the heart overestimates it.
+
+Use isotonic crystalloid to keep normal volume. Avoid hypotonic and glucose-containing fluids. [na_cottrell,na_miller]
+
+verify: Zeroing level for arterial pressure varies between units; follow local policy.
+
+=== na-brain-relaxation-emergence
+title: Tight brain, brain relaxation and emergence
+area: Supratentorial craniotomy
+summary: A stepwise response to a swollen brain at craniotomy, and how to manage emergence and hypertension safely.
+keywords: tight brain, brain relaxation, mannitol, hypertonic saline, emergence hypertension, extubation, brain bulge
+drugs: mannitol, hypertonic-saline, labetalol, esmolol, propofol
+protocols: osmotherapy, bp-targets
+---
+Two moments decide the quality of the anaesthetic: when the dura is opened and when the patient wakes.
+
+# The tight brain
+Work through it in order. First check the basics: [na_cottrell,na_miller]
+1. Is the patient deep enough?
+2. Is airway pressure high, or the tube kinked?
+3. Are PaCO2 and oxygenation normal?
+4. Is the head turned too far, or a vein compressed?
+5. Is blood pressure too high?
+
+Then treat: [na_cottrell,na_gelb_hv]
+1. Moderate hyperventilation. In a multicentre crossover trial it improved the surgeon's rating of the brain. [na_gelb_hv]
+2. Change from a volatile agent to propofol.
+3. Give mannitol or hypertonic saline. Equal osmotic doses gave similar relaxation, and hypertonic saline caused less diuresis and a higher sodium. [na_rozet]
+4. Drain CSF, and tilt the head up.
+
+If none of this works, suspect a haematoma.
+
+# Waking the patient
+Hypertension around emergence was associated with intracranial haemorrhage in a case-control study, so control it. [na_basali] Coughing and straining are the other dangers. Esmolol, labetalol, a low dose of remifentanil or lidocaine are the usual tools. [na_cottrell,na_miller]
+
+Extubate early whenever possible, because the examination is the best monitor. Consider delay after: [na_cottrell,na_miller]
+- Long surgery or posterior fossa surgery.
+- Marked swelling.
+- Poor consciousness beforehand.
+- Injury to the lower cranial nerves.
+
+=== na-awake-craniotomy
+title: Awake craniotomy: techniques, selection and complications
+area: Awake craniotomy
+summary: Why awake craniotomy is done, the asleep-awake-asleep and monitored care techniques, patient selection and complications.
+keywords: awake craniotomy, asleep awake asleep, sas, mac, monitored anaesthesia care, language mapping, eloquent cortex
+drugs: dexmedetomidine, propofol, remifentanil
+consent: awake-craniotomy
+---
+The patient's own speech and movement are the monitor. Awake surgery allows a lesion in or near eloquent cortex to be removed with less deficit. It is also used for epilepsy surgery and deep brain stimulation. [na_cottrell,na_stevanovic]
+
+# Choosing the patient
+Poor candidates are those who: [na_cottrell]
+- Cannot cooperate, or are very anxious or confused.
+- Have severe dysphasia.
+- Have a difficult airway or severe obstructive sleep apnoea.
+
+Meet the patient beforehand and rehearse the tasks. Explain the noise of the drill, the position and who will be talking to them.
+
+# Two techniques
+Table: Techniques compared [na_cottrell,na_stevanovic]
+| | Asleep-awake-asleep | Monitored anaesthesia care |
+| Opening | General anaesthesia, often with a supraglottic airway | Scalp block with light sedation |
+| Drugs | Propofol and remifentanil | Dexmedetomidine, or low-dose propofol with remifentanil |
+| Airway device | Yes, removed for mapping | None |
+| Main risk | Coughing when the device is removed | Oversedation and airway obstruction |
+
+# During mapping
+Comfort, warmth, a clear view of the face and good communication with the neuropsychology team decide success. [na_cottrell]
+
+A meta-analysis found conversion to general anaesthesia in about 2%, seizures in 8% and failure of the awake procedure in 2%. [na_stevanovic] For a seizure during stimulation, the surgeon irrigates the cortex with cold saline. If that fails, give a small dose of propofol or a benzodiazepine. [na_cottrell,na_stevanovic]
+
+! Decide before the drapes go on how the airway will be secured with the head in pins, and keep the equipment at the patient's face.
+
+# Common mistakes
+- Oversedating during mapping so the patient cannot perform language tasks.
+- Not planning airway rescue with the head in pins.
+
+=== na-scalp-block
+title: Scalp block
+area: Awake craniotomy
+summary: The six nerves blocked in a scalp block, how to find them and what can go wrong.
+keywords: scalp block, supraorbital, supratrochlear, auriculotemporal, zygomaticotemporal, greater occipital, lesser occipital
+drugs: bupivacaine, ropivacaine, lidocaine, adrenaline
+protocols: local-anaesthetic
+---
+Six nerves on each side supply the scalp. They come from all three divisions of the trigeminal nerve in front and from the cervical roots behind.
+
+Table: The six nerves and where to find them [na_sato_scalp,na_cottrell,na_miller]
+| Nerve | Origin | Site |
+| Supraorbital | Ophthalmic (V1) | Supraorbital notch, above the pupil |
+| Supratrochlear | Ophthalmic (V1) | Just medial to the supraorbital |
+| Zygomaticotemporal | Maxillary (V2) | From the lateral orbital margin back along the temple |
+| Auriculotemporal | Mandibular (V3) | 1 to 1.5 cm in front of the ear at the tragus, behind the superficial temporal artery |
+| Greater occipital | C2 | Medial to the occipital artery, halfway from the occipital protuberance to the mastoid |
+| Lesser occipital | C2 to C3 | Further lateral on the same line |
+
+! At the auriculotemporal site, inject superficially. A deep injection can cause a temporary facial palsy, which will confuse the postoperative examination. [na_cottrell,na_miller]
+
+# Drugs and dose
+Bupivacaine or ropivacaine, often with adrenaline, gives long analgesia. The scalp is very vascular and absorption is rapid, so respect the maximum dose, and count what the surgeon adds at the incision. [na_cottrell,na_miller] Watch for toxicity for the first 15 to 30 minutes, and have lipid emulsion available.
+
+# Why do it?
+- It makes awake craniotomy possible. [na_cottrell]
+- It blunts the rise in pressure when the pins go in. [na_prospect,na_cottrell]
+- The PROSPECT group recommends it as one option for pain relief after any craniotomy. [na_prospect]
+
+verify: Surface landmarks for each nerve are taken from textbook descriptions; confirm with an anatomy text.
+
+=== na-sitting-position
+title: Posterior fossa surgery and the sitting position
+area: Posterior fossa and sitting position
+summary: Why the sitting position is used, its contraindications and its complications beyond air embolism.
+keywords: sitting position, semi-sitting, posterior fossa, macroglossia, pneumocephalus, pfo, quadriplegia, brainstem
+consent: pf-tumour, pf-decompression, cpa-tumour
+---
+The sitting position gives the surgeon a clean field, because blood and CSF drain away. It can also lower intracranial and airway pressures. The price is a risk of venous air embolism and an unstable circulation. [na_cottrell,na_fathi]
+
+# Before choosing it
+A patent foramen ovale was found in 27% of 965 hearts at autopsy. [na_hagen] It allows air to cross to the brain and coronary arteries. A systematic review found air embolism in about 39% of posterior fossa and 12% of cervical operations in the sitting position, and recommended screening for a patent foramen ovale beforehand. [na_fathi]
+
+Relative contraindications are a known right-to-left shunt, severe cardiac disease, a ventriculoatrial shunt that is open, and poorly controlled hypertension.
+
+# Complications beyond air
+- Hypotension, as blood pools in the legs. Fill the patient first, wrap the legs and raise the table slowly.
+- Macroglossia and cervical cord ischaemia, from too much neck flexion. Leave at least two finger-breadths between chin and sternum. [na_cottrell,na_miller]
+- Tension pneumocephalus. Air enters as CSF drains and may delay waking. Nitrous oxide makes it worse. [na_cottrell,na_miller]
+- Nerve injury, mainly sciatic and common peroneal.
+
+# Near the brainstem
+Sudden bradycardia, hypertension or arrhythmia means that the brainstem or a cranial nerve is being handled. Tell the surgeon at once and wait before giving drugs. [na_cottrell,na_miller]
+
+# Afterwards
+Expect lower cranial nerve palsy with loss of airway protection, brainstem swelling or obstructive hydrocephalus. [na_cottrell] Extubate only a patient who is awake, swallows and coughs well.
+
+verify: The two finger-breadth rule is general teaching.
+
+=== na-venous-air-embolism
+title: Venous air embolism
+area: Posterior fossa and sitting position
+summary: Pathophysiology, detection in order of sensitivity, prevention and step-by-step management of venous air embolism.
+keywords: vae, venous air embolism, precordial doppler, tee, toe, end-tidal co2, durant, paradoxical embolism
+consent: pf-tumour, central-line
+---
+Air enters an open vein or dural sinus when the wound lies above the heart and the venous pressure there is below atmospheric. [na_mirski,na_cottrell] It is best known in the sitting position, but also occurs in prone, spinal and craniosynostosis surgery.
+
+# What the air does
+The lungs filter small amounts, and dead space and pulmonary artery pressure rise. A large volume locks the right heart and causes collapse and arrest. Air can also cross a patent foramen ovale to the brain. [na_mirski]
+
+# Monitors, most sensitive first
+1. Transoesophageal echocardiography. [na_mirski,na_cottrell]
+2. Precordial Doppler, placed over the right heart, usually to the right of the sternum in the third to sixth space. [na_mirski,na_cottrell]
+3. A rise in end-tidal nitrogen, or a fall in end-tidal carbon dioxide. [na_mirski,na_cottrell]
+4. Falling blood pressure, a mill-wheel murmur and hypoxia, which are late.
+
+# What to do
+1. Tell the surgeon. The field is flooded with saline and bone edges are waxed. [na_mirski,na_cottrell]
+2. Stop nitrous oxide and give 100% oxygen. [na_mirski,na_cottrell]
+3. Compress the jugular veins. This raises venous pressure and shows the site. [na_mirski,na_cottrell]
+4. Lower the head if possible. [na_mirski,na_cottrell]
+5. Aspirate through the right atrial catheter. [na_mirski,na_cottrell]
+6. Give fluid and vasopressors, and start CPR for collapse. [na_mirski,na_cottrell]
+
+A multi-orifice catheter with its tip near the junction of the superior vena cava and right atrium gives the best chance of removing air. [na_mirski,na_cottrell]
+
+The left lateral, head-down (Durant) position is meant to trap air in the right ventricle, but it is often impossible with the head in pins. Chest compressions may break up the air lock. [na_mirski]
+
+# Common mistakes
+- Continuing nitrous oxide after an air embolism is suspected.
+- Forgetting that air embolism can occur in other positions and procedures, such as spine and craniosynostosis surgery.
+
+verify: Optimal catheter tip position varies between sources (at the junction or just inside the atrium).
+
+=== na-aneurysm-clipping
+title: Anaesthesia for aneurysm clipping
+area: Aneurysm surgery
+summary: Transmural pressure, preoperative assessment after subarachnoid haemorrhage, and anaesthetic goals during clipping.
+keywords: aneurysm, clipping, sah, transmural pressure, vasospasm, nimodipine, hunt and hess, wfns
+scores: wfns, hunthess, fisher, mfisher
+drugs: nimodipine, mannitol, propofol, labetalol
+protocols: cerebrovascular, bp-targets, sodium
+consent: aneurysm-clipping
+---
+One idea organises the whole answer. The pressure across the aneurysm wall is mean arterial pressure minus intracranial pressure. A sudden rise in the first, or a sudden fall in the second, can rupture it. [na_cottrell,na_miller]
+
+# Assessment after a haemorrhage
+- Clinical grade (WFNS or Hunt and Hess) and Fisher grade. [na_cottrell,na_aha_sah]
+- Hydrocephalus, or a drain already in place and its setting. [na_cottrell,na_aha_sah]
+- ECG changes, raised troponin and wall motion abnormality from neurogenic myocardial injury. [na_cottrell,na_aha_sah]
+- Sodium and fluid state. [na_cottrell,na_aha_sah]
+
+# Before the clip
+1. Place the arterial line before induction when possible.
+2. Keep pressure steady through laryngoscopy, pins and incision, avoiding hypotension as well as hypertension. [na_cottrell,na_miller]
+3. Do not drain CSF quickly or hyperventilate hard before the dura is open. [na_cottrell,na_miller]
+4. Once it is open, relax the brain with mannitol, moderate ventilation, position and CSF drainage. [na_cottrell]
+5. Keep the temperature normal. IHAST showed no benefit from 33 °C in good-grade patients. [na_ihast]
+
+# After the clip
+The rupture risk has gone, and ischaemia is now the enemy. Allow a higher blood pressure to support perfusion, and continue nimodipine. [na_aha_sah,na_cottrell] Wake a good-grade patient in theatre. If a new deficit appears, think first of a clip that narrows a vessel, and arrange angiography at once.
+
+=== na-intraop-rupture-temp-clip
+title: Intraoperative aneurysm rupture and temporary clipping
+area: Aneurysm surgery
+summary: How to respond to rupture during clipping, and how to support the brain during temporary arterial occlusion.
+keywords: intraoperative rupture, temporary clip, induced hypotension, adenosine, burst suppression, flow arrest
+drugs: thiopental, propofol
+consent: aneurysm-clipping
+---
+Rupture during clipping is a crisis that a team survives by rehearsal. It is most likely during dissection of the neck and at clip application. It can also happen at induction, especially with hypertension. [na_cottrell,na_miller]
+
+# If it ruptures
+1. Say so aloud, and call for help. [na_cottrell,na_miller]
+2. Give 100% oxygen, and restore volume quickly with blood through a large cannula. [na_cottrell,na_miller]
+3. The surgeon places a temporary clip on the parent artery. [na_cottrell,na_miller]
+4. If the surgeon cannot see to place it, lower blood pressure briefly, or stop the heart for some seconds with adenosine where this is practised. [na_cottrell,na_miller]
+5. Raise pressure again as soon as the clip is on.
+
+A rupture at induction shows itself as sudden hypertension with bradycardia, then swelling. Control the airway and pressure, and arrange CT.
+
+# During temporary clipping
+- Keep mean arterial pressure at or above baseline to support collateral flow. [na_cottrell,na_samson]
+- Consider propofol or thiopental towards burst suppression. [na_cottrell,na_samson]
+- Call out the elapsed time. Longer occlusion raises the risk of infarction, and the middle cerebral and basilar territories are most vulnerable. [na_samson,na_cottrell]
+- Watch the evoked potentials. A lost signal is a reason to remove the clip and let the brain recover.
+
+# Adenosine
+A rapid central bolus stops or slows the heart for a short time, which softens a large aneurysm or clears the field. [na_cottrell] Have pacing pads on the patient, and avoid it in severe asthma and heart block.
+
+verify: Adenosine dosing for flow arrest varies; follow institutional protocol.
+
+=== na-pituitary-surgery
+title: Anaesthesia for transsphenoidal pituitary surgery
+area: Pituitary surgery
+summary: Endocrine assessment, the acromegalic and Cushingoid airway, intraoperative needs and postoperative diabetes insipidus.
+keywords: pituitary, transsphenoidal, acromegaly, cushing, diabetes insipidus, triphasic response, steroid cover
+scores: knosp, hardy
+drugs: desmopressin, hydrocortisone
+protocols: di-siadh, steroid-cover, sodium
+consent: transsphenoidal
+---
+Think of three things: what the tumour secretes, what it has destroyed, and what it presses on. Assessment covers visual fields and raised pressure, hormone excess (acromegaly, Cushing's disease) and deficiency (adrenal, thyroid), with a plan for corticosteroid cover. [na_nemergut,na_cottrell]
+
+# The airway in acromegaly
+The tongue and soft tissues are large, the mandible is long and the glottis may be narrow. In one series 26% had a grade III laryngoscopy and 10% a difficult intubation, and the Mallampati score missed some of them. [na_schmitt,na_nemergut] Plan for difficulty even when the mouth looks normal. Hoarseness or stridor suggests laryngeal disease and favours an awake technique.
+
+Acromegaly and Cushing's disease both bring sleep apnoea, hypertension, cardiomyopathy and diabetes. [na_nemergut,na_cottrell] Ask for an echocardiogram when there are symptoms.
+
+# During surgery
+The head is up, the throat is packed, and the nose is prepared with vasoconstrictors, which can cause hypertension. A lumbar drain may bring the tumour into view or manage a CSF leak. [na_nemergut,na_cottrell]
+
+# Waking
+The nose is packed, so the patient breathes through the mouth. Remove the throat pack, wake smoothly without coughing, and keep any mask ventilation gentle. [na_nemergut,na_cottrell] CPAP by nose is not used after an endonasal approach.
+
+# Water balance
+Suspect diabetes insipidus with a high output of dilute urine and a rising sodium. Replace fluid and give desmopressin. [na_nemergut,na_cottrell] It is usually transient, but can be triphasic: early diabetes insipidus, then inappropriate release of ADH with hyponatraemia, then permanent diabetes insipidus. [na_nemergut,na_cottrell]
+
+verify: Specific urine volume and osmolality cut-offs for DI differ between centres; follow the local protocol.
+
+=== na-prone-povl
+title: Prone position and postoperative visual loss
+area: Spine surgery
+summary: Complications of prone positioning and the causes, risk factors and prevention of visual loss after spine surgery.
+keywords: prone position, povl, ischaemic optic neuropathy, ion, crao, wilson frame, pressure injury
+consent: general-spine, lumbar-fusion, spine-fracture-fixation, dorsal-tumour-fixation
+---
+Prone positioning is a procedure with its own complications. Several are permanent, and nearly all are prevented in the first five minutes.
+
+# Complications to list
+- Displacement of the tube or lines while turning. [na_miller,na_cottrell]
+- Swelling of the face and airway. [na_miller,na_cottrell]
+- Pressure injury to skin, eyes, breasts and genitals. [na_miller,na_cottrell]
+- Stretch of the brachial plexus or pressure on the ulnar nerve. [na_miller,na_cottrell]
+- Compression of the abdomen, which raises venous pressure and epidural bleeding. A frame that leaves the abdomen free prevents it. [na_miller,na_cottrell]
+- Loss of vision.
+
+# Visual loss
+Ischaemic optic neuropathy is the commonest cause. It is painless and usually bilateral, and it can occur without any pressure on the eye. Central retinal artery occlusion usually comes from direct pressure and is one-sided. [na_asa_povl,na_miller]
+
+A case-control study of 80 cases found these risk factors for ischaemic optic neuropathy: [na_povl_2012]
+- Male sex.
+- Obesity.
+- Use of the Wilson frame.
+- Longer anaesthesia.
+- Greater blood loss.
+- A lower share of colloid in the fluid given.
+
+# Prevention
+The advisory of the American Society of Anesthesiologists defines high risk as prolonged prone surgery, substantial blood loss, or both. It advises: [na_asa_povl]
+- Tell the patient about the risk beforehand.
+- Monitor blood pressure continuously, and use deliberate hypotension only case by case.
+- Keep the head neutral, level with or above the heart.
+- Keep pressure off the eyes, and check them at intervals.
+- Consider staging a very long operation.
+
+Test vision as soon as the patient wakes, and call an ophthalmologist at once if it is reduced.
+
+=== na-neuromonitoring
+title: Intraoperative neuromonitoring and the wake-up test
+area: Spine surgery
+summary: What SSEPs and MEPs monitor, how anaesthetics affect them, warning criteria, and what to do when signals change.
+keywords: ssep, mep, evoked potentials, neuromonitoring, ionm, wake-up test, stagnara, tiva
+drugs: propofol, remifentanil, ketamine
+consent: general-spine, intradural-tumour, dorsal-tumour-excision
+---
+Know which tract each signal tests, because that tells you what it can miss.
+
+- Somatosensory evoked potentials (SSEPs) test the dorsal columns, supplied mainly by the posterior spinal arteries. [na_cottrell,na_levin_ionm]
+- Motor evoked potentials (MEPs) test the corticospinal tracts, supplied by the anterior spinal artery. [na_cottrell,na_levin_ionm]
+
+A patient can therefore wake paraplegic with normal SSEPs, which is why both are used for major deformity surgery.
+
+# Effect of drugs
+Volatile agents reduce the amplitude and prolong the latency of cortical SSEPs, and depress MEPs as the dose rises. Nitrous oxide adds to this. [na_cottrell,na_levin_ionm] Propofol with an opioid is the usual choice, although propofol in high doses also depresses MEPs. Ketamine tends to increase the signals. [na_levin_ionm,na_cottrell] Neuromuscular block abolishes MEPs and is avoided after the baseline. [na_levin_ionm]
+
+# When to worry
+The usual warning for SSEPs is a 50% fall in amplitude or a 10% rise in latency. Criteria for MEPs vary from a large percentage fall to complete loss. [na_levin_ionm]
+
+# When a signal changes
+1. Tell the surgeon, and stop.
+2. Exclude a technical fault or a recent bolus of drug.
+3. Raise mean arterial pressure.
+4. Correct hypoxia, anaemia, hypocapnia and hypothermia. [na_levin_ionm,na_cottrell]
+5. The surgeon reverses the last manoeuvre.
+6. If nothing works, wake the patient.
+
+# The wake-up test
+Described by Vauzelle and Stagnara in 1973, it lightens anaesthesia until the patient moves the feet on command. [na_vauzelle,na_cottrell] It tests gross motor function at one moment only, and risks extubation, air embolism and dislodged implants. Practise the instructions with the patient beforehand.
+
+# Common mistakes
+- Giving a bolus of anaesthetic or relaxant during a critical surgical step without telling the neurophysiologist.
+
+=== na-cspine-airway
+title: Airway management in cervical spine injury
+area: Neurotrauma
+summary: How to intubate with a suspected or known cervical spine injury, and the cardiovascular effects of high cord lesions.
+keywords: cervical spine, mils, manual in-line stabilisation, video laryngoscopy, awake fibreoptic, neurogenic shock, spinal cord injury
+scores: nexus, cchr, gcs
+drugs: suxamethonium, rocuronium, noradrenaline
+protocols: rsi-brain
+consent: intubation, spine-fracture-fixation
+---
+Assume an unstable neck in every patient with a major injury until it is cleared. Do not let the neck distract you from the airway: hypoxia injures the cord more often than laryngoscopy does.
+
+# Technique
+1. Remove the front of the collar and apply manual in-line stabilisation. It limits movement, but worsens the view. [na_austin_cspine]
+2. Use a videolaryngoscope. It needs less mouth opening and force and may improve the view, although it does not clearly reduce movement of the spine. [na_austin_cspine]
+3. Use a bougie early. [na_austin_cspine]
+4. If the view is poor, release the stabilisation a little. Oxygenation comes first.
+
+Awake fibreoptic intubation suits a cooperative patient in an elective or urgent setting. Neurology can be checked after intubation and again after positioning. [na_austin_cspine,na_das_ati]
+
+# Suxamethonium
+It is safe in the first 48 hours after a spinal cord injury and avoided after that, because of hyperkalaemia. [na_austin_cspine,na_hovgaard] Rocuronium with sugammadex available is the alternative.
+
+# The circulation
+A high cervical lesion removes sympathetic tone and causes neurogenic shock, with hypotension and bradycardia. Laryngoscopy or suction can trigger severe bradycardia or asystole. [na_austin_cspine,na_miller] Have atropine and a vasopressor ready.
+
+Hypotension and hypoxia worsen the injury. A mean arterial pressure of 85 to 90 mmHg for the first week was recommended in 2013. [na_austin_cspine] The 2024 AO Spine guideline accepts 75 to 80 mmHg as the lower limit. [ns_aospine_sci2024]
+
+# Common mistakes
+- Applying strong cricoid pressure or excessive head extension without considering the neck.
+
+=== na-tbi-anaesthesia
+title: Anaesthesia for traumatic brain injury and emergency craniotomy
+area: Neurotrauma
+summary: Preventing secondary insults, targets for blood pressure, oxygen and CO2, and the conduct of emergency evacuation of a haematoma.
+keywords: tbi, secondary insult, hypotension, hypoxia, hyperventilation, edh, sdh, emergency craniotomy, crash-3
+scores: gcs, marshall, rotterdam, cpp, pupils
+drugs: mannitol, hypertonic-saline, tranexamic-acid, ketamine
+protocols: osmotherapy, rsi-brain, bp-targets
+consent: craniotomy-haematoma, dc-evacuation
+---
+The anaesthetist cannot undo the primary injury, but can prevent the second one. Chesnut and colleagues showed that a systolic pressure below 90 mmHg and hypoxia were strongly associated with a worse outcome after severe head injury. [na_chesnut]
+
+# Targets
+These come from the fourth edition of the Brain Trauma Foundation guideline: [na_btf4]
+- Systolic pressure at least 100 mmHg at age 50 to 69, and at least 110 mmHg at 15 to 49 or over 70.
+- Intracranial pressure treated when above 22 mmHg.
+- Cerebral perfusion pressure 60 to 70 mmHg.
+- No prophylactic hyperventilation to a PaCO2 of 25 mmHg or less.
+
+# Emergency evacuation of a haematoma
+1. Do not delay theatre for lines that can be placed after the incision.
+2. Use a rapid sequence induction that protects blood pressure, and protect the neck. [na_cottrell,na_miller]
+3. Prepare for major bleeding and coagulopathy, with blood in theatre. [na_cottrell,na_miller]
+4. If herniation is evident, hyperventilate briefly and give osmotic treatment until the clot is out. [na_btf4,na_cottrell]
+5. Be ready when the dura is opened. The sudden release of pressure removes the drive that was holding blood pressure up, and severe hypotension can follow. [na_cottrell]
+
+# Tranexamic acid
+In CRASH-3, treatment within 3 hours reduced deaths from head injury in mild to moderate injury, but not in severe injury. [na_crash3]
+
+Keep the patient sedated and ventilated afterwards if the GCS was low before surgery or the brain was swollen at closure, and monitor intracranial pressure.
+
+=== na-craniosynostosis
+title: Anaesthesia for craniosynostosis surgery
+area: Paediatric neuroanaesthesia
+summary: Blood loss, transfusion and tranexamic acid, air embolism, the syndromic airway and raised ICP in cranial vault surgery.
+keywords: craniosynostosis, cranial vault, tranexamic acid, blood loss, apert, crouzon, paediatric
+drugs: tranexamic-acid
+protocols: reversal
+consent: craniosynostosis, strip-craniectomy
+---
+A small infant, a large wound and hidden blood loss make this one of the most demanding operations in paediatric neuroanaesthesia.
+
+# Blood loss
+An infant's blood volume is only about 80 mL/kg. In a multicentre study about 95% of children aged 24 months or younger received a transfusion during open vault surgery. [na_stricker] Blood soaks into the drapes and is easily underestimated.
+
+- Place two large cannulas and an arterial line. [na_cottrell,na_stricker]
+- Have crossmatched blood in theatre before the incision, and start it early. [na_cottrell,na_stricker]
+- Check haemoglobin, clotting, potassium and calcium often. [na_cottrell,na_stricker]
+- Give tranexamic acid. It reduced blood loss and transfusion in two randomised trials. [na_goobie,na_dadure]
+
+# Air embolism
+Air enters through open diploic veins and sinuses, especially with the head raised. [na_cottrell,na_mirski] A sudden fall in end-tidal carbon dioxide or blood pressure is not always from bleeding.
+
+# The child with a syndrome
+Apert and Crouzon syndromes bring midface hypoplasia, a difficult airway, obstructive apnoea and raised intracranial pressure. [na_cottrell] Mask ventilation is often harder than intubation. An oral airway or a supraglottic device usually solves it.
+
+# Warmth and outcome
+Infants lose heat quickly, so warm the theatre, the fluids and the child. [na_cottrell] Reported serious complications include cardiac arrest, seizures, unplanned ventilation and very large transfusions. [na_stricker] Plan for a night in intensive care.
+
+verify: Infant blood volume of about 80 mL/kg is a textbook value; term neonates are often quoted higher.
+
+=== na-paediatric-hydrocephalus
+title: Anaesthesia for hydrocephalus and shunt surgery in children
+area: Paediatric neuroanaesthesia
+summary: Raised ICP in the child, induction choices, and specific issues with VP shunt and endoscopic third ventriculostomy.
+keywords: hydrocephalus, vp shunt, etv, endoscopic third ventriculostomy, shunt blockage, paediatric icp
+scores: evans
+consent: vp-shunt, etv, etv-cpc
+---
+A drowsy child with a blocked shunt can herniate during induction. Urgency comes before fasting time.
+
+# Assessment
+Vomiting, drowsiness and bradycardia mean dangerous pressure, and the child is at risk of aspiration. [na_cottrell] An infant with an open fontanelle can compensate for a slow rise by growth of the head, but tolerates an acute rise poorly. [na_cottrell] Ask about earlier shunts, latex allergy and spina bifida.
+
+# Induction
+- With raised pressure and vomiting, use an intravenous rapid sequence induction. [na_cottrell]
+- An inhalational induction is acceptable in a stable child without access, when pressure is not critically high. [na_cottrell] Struggling and crying for a cannula raise pressure too.
+- Avoid hypoventilation, and give no sedative premedication.
+
+A ventricular tap by the surgeon can save a child who is too unstable for induction.
+
+# During a shunt
+Tunnelling from the scalp to the abdomen is the most painful moment, so deepen anaesthesia for it. Local infiltration and paracetamol cover the pain afterwards. [na_cottrell] Expect a fall in blood pressure when the ventricle is opened.
+
+# During endoscopic third ventriculostomy
+Irrigation can raise pressure and cause bradycardia with hypertension. Touching the floor of the third ventricle can cause arrhythmia. Tell the surgeon at once. The remedy is to stop, and open the outflow. [na_cottrell]
+
+Rare but serious problems are injury to the basilar artery with sudden haemorrhage, and hypothermia from cold irrigation. [na_cottrell] Use warmed fluid, and have blood available.
+
+verify: Induction approach in children with raised ICP rests on textbook teaching and local practice.
+
+=== na-thrombectomy-anaesthesia
+title: Anaesthesia for stroke thrombectomy: GA or sedation
+area: Interventional neuroradiology
+summary: What the trials show on general anaesthesia versus sedation for thrombectomy, and the physiological targets during the procedure.
+keywords: thrombectomy, stroke, general anaesthesia, conscious sedation, siesta, anstroke, goliath, ametis, saga
+scores: nihss, aspects, mtici, pcaspects
+drugs: phenylephrine, noradrenaline
+protocols: bp-targets, cerebrovascular
+consent: thrombectomy
+---
+Every minute of delay costs neurones. The best anaesthetic is the one your team can deliver fastest with a stable blood pressure.
+
+# General anaesthesia or sedation?
+Early observational data linked general anaesthesia to worse outcome, but those patients were often sicker and more often hypotensive. [na_snacc_evt,na_saga] The randomised trials changed the picture:
+- SIESTA, ANSTROKE and GOLIATH, each from a single centre, were combined in a meta-analysis of 368 patients. General anaesthesia was associated with less disability at 3 months and more frequent reperfusion. The authors called the result tentative. [na_saga]
+- AMETIS, a multicentre trial of 273 patients, found no significant difference in independence or major complications. Hypotension was much more frequent with general anaesthesia. [na_ametis]
+
+Choose for the patient. Agitation, vomiting, a threatened airway or a posterior circulation stroke favours general anaesthesia. Local expertise counts, and neither choice should delay reperfusion. [na_snacc_evt,na_ametis]
+
+# Before the vessel opens
+The consensus of the Society for Neuroscience in Anesthesiology and Critical Care (SNACC) advises: [na_snacc_evt]
+- Avoid hypotension, and keep systolic pressure around 140 to 180 mmHg.
+- Keep oxygenation and PaCO2 normal.
+
+Start a vasopressor before induction. Do not wait for an arterial line, and measure the cuff pressure every minute or two instead.
+
+# After reperfusion
+Keep systolic pressure at or below 180 mmHg for 24 hours. Do not lower it intensively to below 140 mmHg after a successful procedure, because this did not help and may harm. This is the advice of the 2026 American Heart Association guideline, and replaces the older habit of aiming low. [nl_aha2026]
+
+Wake and extubate the patient at the end if the airway was safe beforehand, and examine at once.
+
+verify: The targets are from the 2014 statement of the Society for Neuroscience in Anesthesiology and Critical Care. Check for a later update.
+
+=== na-coiling-inr
+title: Anaesthesia for aneurysm coiling and neurointervention
+area: Interventional neuroradiology
+summary: Working remotely in the angiography suite, anticoagulation, and managing rupture or occlusion during coiling.
+keywords: coiling, neuroradiology, inr, heparin, protamine, act, remote location, isat
+drugs: heparin, protamine
+protocols: reversal, cerebrovascular
+consent: coiling, dsa, davf
+---
+The angiography suite is remote, dark and crowded. Access to the patient is limited, and there is radiation. Check equipment, drugs and the way to get help before the first patient. [na_lee_young,na_cottrell]
+
+# Why it matters
+ISAT randomised 2,143 patients with ruptured aneurysms suitable for either treatment. Death or dependence at one year was lower with coiling than with clipping. [na_isat] Many aneurysms are therefore now treated outside the theatre.
+
+# Conduct
+General anaesthesia is usual, because the patient must be still and the images clear. The goals are those of clipping: avoid surges in transmural pressure, and avoid hypotension. [na_lee_young,na_cottrell]
+
+Heparin is given during the procedure and guided by the activated clotting time. Stents and flow diverters also need antiplatelet drugs. [na_lee_young,na_cottrell] Ask which have been given, and keep protamine drawn up.
+
+# Two emergencies
+Table: Rupture or occlusion? [na_lee_young,na_cottrell]
+| | Rupture | Occlusion |
+| Signs | Contrast leaks; sudden hypertension and bradycardia | A branch disappears; signals may change |
+| Heparin | Reverse with protamine | Continue |
+| Blood pressure | Bring back to baseline | Raise |
+| Next | Lower intracranial pressure; external drain | Antiplatelet or thrombolytic drug, or mechanical removal |
+
+Talk to the operator before acting, because the same rise in blood pressure is treated in opposite ways.
+
+# Afterwards
+Keep the leg straight, and check the groin and distal pulses. Watch for a falling blood pressure with back pain, which suggests retroperitoneal bleeding, and for contrast nephropathy.
+
+verify: Protamine dosing and activated clotting time targets follow institutional protocols.
+
+=== na-myasthenia-anaesthesia
+title: Anaesthesia and myasthenia gravis
+area: Neuromuscular disease
+summary: Response to relaxants in myasthenia, predicting postoperative ventilation, reversal and the difference between crises.
+keywords: myasthenia gravis, thymectomy, leventhal, suxamethonium resistance, sugammadex, myasthenic crisis, cholinergic crisis, lambert-eaton
+scores: mgfa
+drugs: neostigmine, sugammadex, rocuronium, suxamethonium, glycopyrrolate, ivig
+protocols: neuromuscular
+consent: plasma-exchange
+---
+Fewer working receptors explain everything about the response to muscle relaxants. There are too few for suxamethonium to depolarise easily, and too few to spare when a non-depolarising drug occupies some of them.
+
+# Relaxants
+- Suxamethonium: resistance. Patients need about 2.6 times the usual ED95, so 1.5 to 2 mg/kg is often suggested. [na_eisenkraft,na_miller]
+- Non-depolarising drugs: marked sensitivity. Give small doses with quantitative monitoring, or avoid them. [na_miller,na_cottrell]
+- Reversal: sugammadex reverses rocuronium or vecuronium reliably. Neostigmine is unpredictable in a patient who takes pyridostigmine. [na_miller]
+
+Volatile agents alone often relax these patients enough for surgery. In Lambert-Eaton syndrome there is sensitivity to both kinds of relaxant. [na_miller]
+
+# Before surgery
+Operate when the disease is stable. Continue pyridostigmine, cover long-term corticosteroids, measure vital capacity, and consider immunoglobulin or plasma exchange for bulbar or respiratory weakness.
+
+# Who will need ventilation?
+Leventhal's four predictors after thymectomy are: [na_leventhal]
+- Disease for longer than 6 years.
+- Chronic respiratory disease.
+- Pyridostigmine above 750 mg a day.
+- Vital capacity below 2.9 litres.
+
+They date from another era of care, so quote them, and then rely on the patient's strength at the end of surgery.
+
+# Drugs that worsen weakness
+Aminoglycosides, magnesium, fluoroquinolones, beta blockers and some antiarrhythmics. [na_miller,na_cottrell]
+
+# Two crises
+A myasthenic crisis comes from too little treatment or a trigger. A cholinergic crisis comes from too much anticholinesterase, with small pupils, sweating, salivation and bradycardia. [na_miller,na_cottrell] Treat both first by securing breathing.
+
+verify: Leventhal criteria weighting and thresholds should be checked against the original paper; their predictive value in modern practice is debated.
+verify: Suxamethonium dose of 1.5 to 2 mg/kg in myasthenia rests on the Eisenkraft dose-response study and textbook advice.
+
+=== na-gbs-dystrophy
+title: Guillain-Barre syndrome, muscular dystrophies and myotonia
+area: Neuromuscular disease
+summary: Anaesthetic risks in GBS, Duchenne dystrophy and myotonic dystrophy, focusing on suxamethonium, volatile agents and respiratory reserve.
+keywords: guillain-barre, gbs, duchenne, muscular dystrophy, myotonic dystrophy, rhabdomyolysis, autonomic dysfunction, 20 30 40
+scores: gbsds, mrc
+drugs: suxamethonium, ivig, rocuronium, sugammadex
+protocols: neuromuscular
+consent: plasma-exchange
+---
+These diseases share two rules: avoid suxamethonium, and respect weak respiratory muscles. Each adds one danger of its own.
+
+# Guillain-Barré syndrome
+Suxamethonium can cause fatal hyperkalaemia. The added danger is autonomic instability, with wide swings in blood pressure and heart rate. [na_hovgaard,na_miller] Use small doses of short-acting drugs.
+
+The 20/30/40 rule predicts the need for ventilation: [na_lawn_gbs]
+- Vital capacity below 20 mL/kg.
+- Maximal inspiratory pressure weaker than 30 cmH2O.
+- Maximal expiratory pressure below 40 cmH2O.
+
+# Duchenne muscular dystrophy
+Suxamethonium can cause rhabdomyolysis and hyperkalaemic arrest, and is contraindicated. [na_hayes_dmd,na_hovgaard] Volatile agents can also cause rhabdomyolysis, so many experts recommend a technique without them. This is a separate problem from malignant hyperthermia. [na_hayes_dmd]
+
+The added danger is the heart. Cardiomyopathy and respiratory weakness develop in all, so do an echocardiogram and lung function tests first. [na_hayes_dmd]
+
+! In a small boy who arrests after suxamethonium, assume hyperkalaemia from an undiagnosed dystrophy. Give calcium at once and continue resuscitation for a long time.
+
+# Myotonic dystrophy
+Suxamethonium, cold, shivering and neostigmine can provoke a contracture that relaxants do not relieve. Patients are very sensitive to sedatives and opioids, and may have cardiac conduction defects. [na_miller,na_cottrell] Keep them warm, use the smallest effective doses, have pacing available and monitor for at least a day afterwards.
+
+=== na-malignant-hyperthermia
+title: Malignant hyperthermia
+area: Neuromuscular disease
+summary: Triggers, early signs and the step-by-step management of a malignant hyperthermia crisis.
+keywords: malignant hyperthermia, mh, dantrolene, ryr1, masseter spasm, trigger-free
+drugs: suxamethonium, sevoflurane, sodium-bicarbonate, insulin-regular, calcium-gluconate
+---
+Malignant hyperthermia is an inherited disorder of calcium handling in skeletal muscle, most often from RYR1 variants. Volatile agents and suxamethonium trigger it. [na_emhg,na_miller] It is rare, so survival depends on recognition by someone who has never seen a case.
+
+# Early signs
+- An unexplained rise in end-tidal carbon dioxide. [na_emhg]
+- Tachycardia and arrhythmias. [na_emhg]
+- Masseter spasm or generalised rigidity. [na_emhg]
+
+A high temperature is often late. Do not wait for it. [na_emhg]
+
+# Management
+These steps follow the 2024 guideline of the European Malignant Hyperthermia Group. [na_emhg]
+1. Stop the trigger, declare the emergency and call for help.
+2. Hyperventilate with 100% oxygen at high flow, and change to propofol infusion.
+3. Give dantrolene 2 to 2.5 mg/kg IV. Repeat every 10 minutes until carbon dioxide and temperature are controlled. More than 10 mg/kg may be needed.
+4. Cool actively with chilled intravenous fluid and surface measures. Stop when core temperature falls below about 38.5 °C.
+5. Treat hyperkalaemia, acidosis and arrhythmias. Never combine a calcium channel blocker with dantrolene.
+6. Monitor creatine kinase, myoglobin and kidney function, and observe in intensive care for at least 24 hours, because it can recur.
+
+For a 70 kg adult the first dose is about 9 vials of 20 mg, each mixed with 60 mL of water. Assign two people to nothing else.
+
+# Afterwards
+Refer the patient and family for testing. Future anaesthetics avoid the triggers, with a clean machine. [na_emhg,na_miller] Know where dantrolene is kept in your own hospital, because examiners ask.
+
+# Common mistakes
+- Waiting for a high temperature before treating: rising CO2 and tachycardia come first.
+- Not knowing where dantrolene is kept in your hospital.
+
+=== na-ponv-pain-craniotomy
+title: Nausea, vomiting and pain after craniotomy
+area: Postoperative care
+summary: Why PONV and pain matter after brain surgery, and a recommended multimodal approach.
+keywords: ponv, craniotomy pain, prospect, scalp block, ondansetron, dexamethasone, paracetamol, dexmedetomidine
+drugs: ondansetron, dexamethasone, paracetamol, dexmedetomidine, bupivacaine, metoclopramide
+protocols: pain-neurosurgery
+---
+Vomiting and pain after a craniotomy are not minor complaints. Both raise blood pressure and intracranial pressure, and treating them badly hides the signs of a haematoma.
+
+# Nausea and vomiting
+It is common after craniotomy, above all after infratentorial surgery. A patient with poor airway reflexes may aspirate. [na_cottrell,na_gan_ponv]
+
+The consensus guidelines on postoperative nausea and vomiting advise: [na_gan_ponv]
+1. Assess the risk.
+2. Reduce it, with propofol infusion and no nitrous oxide.
+3. Give drugs from several classes to patients at higher risk.
+
+Dexamethasone given for tumour oedema also prevents vomiting. It raises glucose, so check it. [na_gan_ponv,na_cottrell]
+
+# Pain
+It is more frequent and severe than was once taught, particularly after subtemporal and suboccipital approaches, where muscle is cut. [na_prospect,na_cottrell]
+
+The PROSPECT group recommends: [na_prospect]
+- Paracetamol and an NSAID. After craniotomy the surgeon decides when the NSAID may start.
+- Intravenous dexmedetomidine.
+- Infiltration of the incision, or a scalp block.
+- Opioids only for rescue.
+
+Use opioids in small doses. Sedation and hypercapnia raise intracranial pressure and mask neurological change. [na_cottrell,na_miller]
+
+! New vomiting, worsening headache or drowsiness after a craniotomy is a haematoma until examination and CT show otherwise. Do not treat it with another antiemetic and walk away.
+
+=== na-delayed-emergence-seizures
+title: Delayed emergence and early seizures after neurosurgery
+area: Postoperative care
+summary: A structured approach to a patient who does not wake or who seizes after brain surgery.
+keywords: delayed emergence, delayed awakening, postoperative seizure, non-convulsive status, hyponatraemia, pneumocephalus, haematoma
+drugs: naloxone, sugammadex, levetiracetam, lorazepam, midazolam, glucose-iv
+protocols: status, asm-prophylaxis, opioid-reversal, sodium
+---
+A patient who does not wake after brain surgery has a drug problem, a metabolic problem or a surgical problem. Check the first two in minutes, so that the third is not missed.
+
+# Causes
+- Drugs: residual anaesthetic, opioid or relaxant. [na_cottrell,na_miller]
+- Metabolic: hypoglycaemia, hyponatraemia, hypercapnia, hypothermia. [na_cottrell,na_miller]
+- Neurological: haematoma, oedema, ischaemia, hydrocephalus, pneumocephalus, seizures. [na_cottrell,na_miller]
+
+# What to do
+1. Check airway, breathing and circulation. [na_cottrell,na_miller]
+2. Examine the pupils, the GCS and the movement of each limb. A new focal sign goes straight to CT.
+3. Measure temperature, glucose, sodium and a blood gas. [na_cottrell,na_miller]
+4. Test neuromuscular function with a nerve stimulator, on a normal limb. [na_cottrell,na_miller]
+5. Reverse drugs where it is appropriate, with sugammadex or small doses of naloxone. Sudden reversal causes hypertension. [na_miller,na_cottrell]
+6. If no simple cause is found quickly, arrange an urgent CT. [na_cottrell]
+7. If the CT does not explain it, ask for an EEG. Non-convulsive seizures cause unexplained drowsiness after craniotomy. [na_cottrell,na_oxford]
+
+# Early seizures
+Protect the airway and give a benzodiazepine first, then a second-line drug such as levetiracetam, while you look for a cause. [na_cottrell,na_miller] Check that the morning dose of the antiseizure drug was given. A seizure in the recovery room is itself a reason for a CT.

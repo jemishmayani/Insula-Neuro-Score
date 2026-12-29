@@ -1,7 +1,7 @@
 /* =========================================================================
    Insula Neuro Score — Exam & viva
    Specialties → the protocols, medicines and scores most asked in vivas (ranked lists that open the app's own
-   pages) and revision notes grouped by area → note page: key points, pitfalls, Verify notes, links, sources.
+   pages) and revision notes grouped by area → note page: an article with its own headings, then links, points to verify and sources, folded.
    Content: content/exam.json (built by content_src/exam/build_exam.py). Nothing is stored.
    ========================================================================= */
 (function (global) {
@@ -73,14 +73,7 @@
       "</div></div>";
   }
 
-  /* ---------------- topic page ---------------- */
-  function order(t) {
-    var o = [];
-    function add(list) { (list || []).forEach(function (s) { if (o.indexOf(s) < 0) o.push(s); }); }
-    t.points.forEach(function (p) { add(p.src); }); add(t.src);
-    return o;
-  }
-  function cite(list, o) { return UI.Cite(list, o, DATA.sources); }
+  /* ---------------- note page ---------------- */
   var REL = [["scores", "Scores", function (id) { return "#/guide/s/" + id; }], ["drugs", "Drugs", function (id) { return "#/drugs/d/" + id; }],
              ["protocols", "Protocols", function (id) { return "#/drugs/t/" + id; }], ["consent", "Consent", function (id) { return "#/consent/p/" + id; }]];
   function related(t) {
@@ -91,19 +84,18 @@
     return rows.join("");
   }
   function topicBody(t) {
-    var o = order(t), sp = DATA.specById[t.specialty] || { name: "" };
-    var secs = UI.Acc("points", "Key points", '<ul class="acc-list">' + t.points.map(function (p) { return "<li>" + UI.Glue(esc(p.text), cite(p.src, o)) + "</li>"; }).join("") + "</ul>", true, t.points.length) +
-      ((t.pitfalls || []).length ? UI.Acc("pitfalls", "Pitfalls", '<ul class="acc-list is-serious">' + t.pitfalls.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>") : "") +
-      UI.Acc("related", "Related in the app", related(t)) +
-      ((t.verify || []).length ? UI.Acc("verify", "Points to verify", '<ul class="acc-list exam-verify">' + t.verify.map(function (x) { return '<li><span class="drug-check">Verify: ' + esc(x) + "</span></li>"; }).join("") + "</ul>") : "") +
-      UI.Acc("sources", "Sources", '<ol class="drug-sources">' + o.map(function (s) { return "<li>" + esc(DATA.sources[s] || s) + "</li>"; }).join("") + "</ol>" + note(DATA.disclaimer), false, o.length);
-    return '<div class="drug-topic exam-topic acc-page">' + UI.PageHead({ cls: "mono-hero", kicker: "Exam & viva · " + sp.name + " · " + t.area, title: t.title, sub: t.summary,
-        meta: pending("Pending clinical review") + "<span>" + o.length + " source" + (o.length === 1 ? "" : "s") + "</span>" }) + UI.AccGroup(secs) + "</div>";
+    var sp = DATA.specById[t.specialty] || { name: "" }, ver = t.verify || [];
+    var secs = UI.Acc("related", "Related in the app", related(t)) +
+      (ver.length ? UI.Acc("verify", "Points to verify", '<ul class="acc-list">' + ver.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>", false, ver.length) : "") +
+      UI.Acc("sources", "Sources", '<ol class="drug-sources">' + t.src.map(function (s) { return "<li>" + esc(DATA.sources[s] || s) + "</li>"; }).join("") + "</ol>" + note(DATA.disclaimer), false, t.src.length);
+    return '<div class="drug-topic exam-topic acc-page art-page">' + UI.PageHead({ cls: "mono-hero", kicker: sp.name + " · " + t.area, title: t.title, sub: t.summary,
+        meta: pending("Pending clinical review") + "<span>" + t.src.length + " source" + (t.src.length === 1 ? "" : "s") + "</span>" }) +
+      UI.ArticleJumps(t.body) + UI.Article({ body: t.body, order: t.src, sources: DATA.sources }) + '<div class="art-end">' + UI.AccGroup(secs, false) + "</div></div>";
   }
 
   /* ---------------- search (app-wide and inside this section) ---------------- */
   function hay(t) {
-    if (!t._hay) t._hay = [t.summary].concat(t.points.map(function (p) { return p.text; }), t.pitfalls || []).join(" | ").toLowerCase();
+    if (!t._hay) t._hay = (t.summary + " | " + UI.articleText(t.body)).toLowerCase();
     return t._hay;
   }
   /** Same scale as the other kinds: 0 exact title, 1 starts with, 2 a word starts with, 3 title contains, 4 keyword,

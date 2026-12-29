@@ -1,0 +1,1476 @@
+=== nc-monro-kellie-icp-waveform
+title: Monro-Kellie doctrine, compliance and ICP waveforms
+area: Intracranial pressure
+summary: Why ICP rises steeply once compensation is exhausted, and how to read the ICP pulse waveform and Lundberg waves.
+keywords: monro kellie, icp, compliance, elastance, pressure volume curve, p1 p2 p3, lundberg waves, plateau waves, a waves, b waves
+scores: cpp
+protocols: osmotherapy
+consent: icp-monitor, evd
+---
+The adult skull is a rigid box that holds brain, blood and CSF. If one of them grows, another has to leave, or the pressure rises. [nc_oxford] This is the Monro-Kellie doctrine, and it explains why a patient can look well for hours and then deteriorate in minutes.
+
+# Pressure and volume
+Normal intracranial pressure in a supine adult is roughly 5 to 15 mmHg. In severe head injury, the fourth edition of the Brain Trauma Foundation guideline advises treatment above 22 mmHg. [nc_oxford,nc_btf4]
+
+At first CSF and venous blood move out and the pressure hardly changes. Once they are used up, the curve turns steeply upward, and a few millilitres more cause a large rise. [nc_oxford] The same curve explains the benefit of treatment, because draining a few millilitres of CSF can bring the pressure down sharply.
+
+# The waveform
+Each heartbeat gives three peaks: [nc_oxford]
+1. P1, the percussion wave, from arterial pulsation.
+2. P2, the tidal wave, which reflects the compliance of the brain.
+3. P3, the dicrotic wave, which follows closure of the aortic valve.
+
+Normally they descend like steps. When P2 rises above P1, compliance is poor even if the mean pressure still looks acceptable. [nc_oxford]
+
+# Lundberg waves
+- A waves (plateau waves) are rises to about 50 mmHg or more that last for minutes. They show that compensation is exhausted and that ischaemia is near. [nc_lundberg,nc_oxford]
+- B waves are oscillations at about 0.5 to 2 a minute, linked to changes in cerebral blood volume and often to periodic breathing. [nc_lundberg,nc_oxford]
+- C waves are smaller and faster, and have little clinical importance. [nc_lundberg,nc_oxford]
+
+# Common mistakes
+- Calling P1 the tidal wave: P1 is percussion, P2 tidal, P3 dicrotic.
+- Treating the mean ICP number alone and ignoring a waveform that already shows poor compliance.
+
+verify: Normal ICP range, waveform peaks and Lundberg wave frequencies are from standard textbook teaching.
+
+=== nc-icp-monitoring-indications
+title: ICP monitoring: indications and devices
+area: Intracranial pressure
+summary: When to place an ICP monitor in TBI, which device to choose, and what BEST-TRIP did and did not show.
+keywords: icp monitor, evd, parenchymal probe, camino, codman, best trip, indications, intraventricular catheter
+scores: gcs, marshall, rotterdam, cpp
+consent: icp-monitor, evd, evd-removal
+---
+The indications most often quoted come from the third edition of the Brain Trauma Foundation guideline (2007). The fourth edition (2016) kept the principle but not the detailed list, so say which edition you are quoting.
+
+# Third edition (2007)
+Monitor a patient with a severe injury (GCS 3 to 8 after resuscitation) who can be saved, and who has: [nc_btf3icp]
+- An abnormal CT, or
+- A normal CT with two or more of these: age over 40, motor posturing on one or both sides, systolic pressure below 90 mmHg.
+
+# Fourth edition (2016)
+It suggests managing severe head injury with information from a monitor, to reduce deaths in hospital and within two weeks. [nc_btf4]
+
+# Which device?
+Table: Drain or probe [nc_oxford]
+| | External ventricular drain | Intraparenchymal probe |
+| Measures | Global pressure; the reference standard | Local pressure |
+| Treats | Yes, by draining CSF | No |
+| Zeroing | Can be repeated | Cannot be repeated; may drift over days |
+| Risks | More infection and haemorrhage | Fewer |
+| Insertion | Difficult when ventricles are small | Easier |
+
+Level the transducer of a drain with the tragus or external auditory meatus, which stands for the foramen of Monro. [nc_oxford] Close the drain while you read the pressure, because an open drain shows only the height of the chamber.
+
+# The BEST-TRIP trial
+This 2012 trial from Bolivia and Ecuador compared care guided by a monitor with care guided by imaging and examination. The monitor was not superior. [nc_besttrip] Both groups were treated intensively, so the trial compared two protocols. It does not show that knowing the pressure is useless, and it gives units without monitors a tested way to work.
+
+# Common mistakes
+- Quoting BEST-TRIP as proof that ICP monitoring should be abandoned.
+- Forgetting that a clamped EVD is needed to read a true ICP when it is also draining.
+
+verify: Transducer levelling landmark and device comparison are from textbook teaching.
+
+=== nc-tiered-icp-sibicc
+title: Tiered management of raised ICP (SIBICC)
+area: Intracranial pressure
+summary: The stepwise SIBICC approach to raised ICP in TBI, from basic care to tier 3 rescue therapies, and what not to do.
+keywords: sibicc, tier 0, tier 1, tier 2, tier 3, raised icp, intracranial hypertension, staircase
+scores: cpp, gcs
+drugs: mannitol, hypertonic-saline, thiopental, pentobarbital, propofol, fentanyl
+protocols: osmotherapy, icu-sedation
+consent: icp-monitor, evd, dc-evacuation
+---
+The Seattle International Severe Traumatic Brain Injury Consensus Conference (SIBICC, 2019) arranged treatments by risk. Use the safest first, and move up only when the lower tier has been properly tried. Within a tier there is no fixed order. [nc_sibicc19]
+
+# Tier 0: everyone with a severe injury
+- Admission to ICU, intubation, sedation and analgesia. [nc_sibicc19]
+- Head of the bed at 30 to 45 degrees. [nc_sibicc19]
+- Temperature treated when above 38 °C. [nc_sibicc19]
+- SpO2 at least 94%, and haemoglobin above 7 g/dL. [nc_sibicc19] Later meta-analysis favours a higher haemoglobin threshold of about 9 g/dL in acute brain injury. [v42_hb_meta]
+
+# Tier 1
+- Cerebral perfusion pressure 60 to 70 mmHg. [nc_sibicc19]
+- Deeper sedation and analgesia. [nc_sibicc19]
+- PaCO2 at the low end of normal, 35 to 38 mmHg. [nc_sibicc19]
+- Mannitol 0.25 to 1 g/kg, or hypertonic saline, as a bolus. [nc_sibicc19]
+- CSF drainage through an external ventricular drain. [nc_sibicc19]
+
+# Tier 2
+- Mild hypocapnia, PaCO2 32 to 35 mmHg. [nc_sibicc19]
+- Neuromuscular blockade, if a trial dose helps. [nc_sibicc19]
+- A trial rise in mean arterial pressure to test autoregulation. [nc_sibicc19]
+
+# Tier 3
+- Barbiturate coma, titrated to pressure. [nc_sibicc19]
+- Secondary decompressive craniectomy. [nc_sibicc19]
+- Mild hypothermia, 35 to 36 °C. [nc_sibicc19]
+
+Before each step up, repeat the examination and consider a new CT.
+
+# What the panel advises against
+Mannitol by continuous infusion, osmotic treatment by the clock every 4 to 6 hours, lumbar drainage, furosemide, routine corticosteroids, high-dose propofol for burst suppression, and routine PaCO2 below 30 mmHg. [nc_sibicc19] Stop repeated osmotic doses at a sodium of 155 mmol/L or an osmolality of 320 mOsm/kg. [nc_sibicc19]
+
+A companion algorithm (2020) adds brain tissue oxygen and treats values below 20 mmHg. [nc_sibicc20]
+
+# Common mistakes
+- Jumping straight to hyperventilation or barbiturates without first deepening sedation and checking basics such as tube ties, neck position and fever.
+- Giving mannitol on a fixed 6-hourly schedule regardless of ICP.
+
+=== nc-osmotherapy
+title: Osmotherapy: mannitol versus hypertonic saline
+area: Intracranial pressure
+summary: How mannitol and hypertonic saline lower ICP, how to dose and monitor them, and what the evidence says comparing them.
+keywords: mannitol, hypertonic saline, 3% saline, 23.4%, osmolar gap, osmotherapy, cobi, rebound
+scores: osmolality
+drugs: mannitol, hypertonic-saline
+protocols: osmotherapy, sodium
+---
+Mannitol and hypertonic saline draw water out of the brain across an intact blood-brain barrier. They therefore act mainly on healthy brain, and buy time while the cause is treated. Mannitol also thins the blood, which causes an early reflex vasoconstriction. [nc_oxford]
+
+Table: Choosing between them [nc_sibicc19,nc_oxford]
+| | Mannitol | Hypertonic saline |
+| Dose | 0.25 to 1 g/kg bolus | Bolus; strength 3% to 23.4% |
+| Circulation | Diuresis, can cause hypotension | Expands volume |
+| Better when | Overloaded, stable pressure | Hypotensive or hypovolaemic |
+| Access | Peripheral, with a filter | 23.4% only through a central line |
+| Usual limit | Osmolality 320 mOsm/kg | Sodium 155 mmol/L |
+
+Insert a urinary catheter before mannitol and replace the volume lost. [nc_sibicc19,nc_oxford] The osmolar gap follows accumulation of mannitol better than the absolute osmolality. [nc_sibicc19,nc_oxford]
+
+# What the evidence says
+- A meta-analysis of randomised trials found that hypertonic saline controlled pressure better than an equal osmotic dose of mannitol. No trial has shown a clear difference in long-term outcome. [nc_kamel]
+- The COBI trial tested a continuous infusion of 20% saline in moderate to severe head injury. It did not improve outcome at 6 months. [nc_cobi]
+- The fourth edition of the Brain Trauma Foundation guideline found too little evidence to recommend one agent. [nc_btf4]
+
+So the choice rests on the patient's volume, sodium and kidneys. Give a bolus for a reason, such as herniation or a sustained rise, and measure its effect. After several days of hypertonic saline, let sodium fall slowly, because a fast fall can bring the oedema back.
+
+# Common mistakes
+- Giving mannitol to a hypotensive patient without volume replacement.
+- Rapidly stopping prolonged hypertonic saline, which may cause rebound cerebral oedema as sodium falls.
+
+verify: The osmolar gap threshold used locally varies; check unit policy.
+verify: Rebound oedema after hyperosmolar therapy is from textbook teaching.
+
+=== nc-hyperventilation-barbiturates
+title: Hyperventilation and barbiturate coma
+area: Intracranial pressure
+summary: How lowering PaCO2 and barbiturates reduce ICP, their harms, and where they sit in the tiered approach.
+keywords: hyperventilation, hypocapnia, paco2, barbiturate coma, thiopentone, pentobarbital, burst suppression
+drugs: thiopental, pentobarbital, potassium-chloride
+protocols: osmotherapy, icu-sedation
+consent: eeg
+---
+Both lower pressure by reducing the amount of blood in the brain. Hyperventilation does so by constricting vessels and barbiturates by reducing metabolism. Both can harm.
+
+# Hyperventilation
+Flow changes by roughly 2 to 4% for each 1 mmHg change in PaCO2. [nc_oxford] The effect fades over hours as CSF bicarbonate falls, and a return to normal can then cause rebound vasodilation. [nc_oxford]
+
+The fourth edition of the Brain Trauma Foundation guideline: [nc_btf4]
+- Recommends against prolonged prophylactic hyperventilation to a PaCO2 of 25 mmHg or less.
+- Advises avoiding it in the first 24 hours, when flow is often critically low.
+- Suggests monitoring jugular venous or brain tissue oxygen if it is used.
+
+In a randomised trial from 1991, prophylactic hyperventilation worsened outcome at 3 and 6 months in patients with a motor score of 4 to 5. [nc_muizelaar] Its place is therefore a short bridge during herniation, while theatre is prepared.
+
+# Barbiturate coma
+High-dose barbiturates are for pressure that stays high after maximal standard medical and surgical treatment, and are not given as prophylaxis. [nc_btf4] In Eisenberg's trial (1988), pentobarbital controlled pressure in some patients in whom conventional treatment had failed. [nc_eisenberg] Hypotension is frequent and can cancel the benefit. [nc_eisenberg,nc_btf4]
+
+Expect these problems: [nc_oxford]
+- Hypotension, so start a vasopressor with the infusion.
+- Infection, especially pneumonia.
+- Ileus.
+- Hypokalaemia during the infusion, and rebound hyperkalaemia when it stops. Replace potassium cautiously.
+- Loss of the clinical examination for days.
+
+! Do not test for brain-stem death until barbiturates have cleared.
+
+# Common mistakes
+- Hyperventilating a patient in the first 24 hours after TBI without oxygenation monitoring.
+- Attempting brain-stem death testing while barbiturate levels are still significant.
+
+verify: CBF change per mmHg PaCO2 and barbiturate side effects are from textbook teaching.
+
+=== nc-decompressive-craniectomy-tbi
+title: Decompressive craniectomy in TBI: DECRA and RESCUE-ICP
+area: Intracranial pressure
+summary: What the two landmark trials of decompressive craniectomy for raised ICP showed and how they shape practice.
+keywords: decompressive craniectomy, decra, rescue icp, rescue asdh, refractory icp, hemicraniectomy, bifrontal
+scores: gose, gos, marshall, rotterdam
+consent: dc-evacuation, cranioplasty, cranioplasty-custom
+---
+DECRA and RESCUEicp asked different questions. DECRA tested an early operation for a modest rise in pressure, and RESCUEicp a late one for pressure that nothing else controlled. Confusing them is the usual mistake.
+
+# DECRA (2011)
+It enrolled 155 adults with diffuse injury and a pressure above 20 mmHg for more than 15 minutes in an hour despite first-tier treatment. They had a bifrontotemporoparietal craniectomy or standard care. [nc_decra] Surgery lowered the pressure and shortened the ICU stay, but was associated with more unfavourable outcomes at 6 months. [nc_decra]
+
+# RESCUEicp (2016)
+It enrolled 408 patients with a pressure above 25 mmHg for 1 to 12 hours despite two stages of treatment. They had craniectomy or continued medical care, which could include barbiturates. [nc_rescueicp] Mortality at 6 months fell from 48.9% to 26.9%, while more survivors were in a vegetative state or severely disabled. [nc_rescueicp]
+
+# What follows
+- Do not operate early for a brief rise in diffuse injury. The Brain Trauma Foundation does not recommend bifrontal craniectomy to improve outcome in that situation. [nc_btf4]
+- Consider it late, as a third-tier treatment. [nc_sibicc19,nc_rescueicp]
+- Make the opening large: at least 12 by 15 cm, or 15 cm in diameter. A small flap lets the cortex herniate and strangulate at the bony edge. [nc_btf4]
+
+# Complications
+Expansion of contusions, subdural hygroma, hydrocephalus, infection, the syndrome of the trephined, and those of the later cranioplasty.
+
+# The conversation
+Tell the family in plain words that the operation saves lives, and that some of those lives will be lived with severe disability. Ask what the patient would have accepted. Record the discussion.
+
+# Common mistakes
+- Quoting DECRA as showing craniectomy is harmful in all settings; it tested an early, low-threshold strategy.
+- Using a small flap, which causes cortical herniation through the defect.
+
+verify: Complication list is from textbook teaching.
+
+=== nc-cpp-autoregulation-prx
+title: CPP, autoregulation, PRx and optimal CPP
+area: Neuromonitoring
+summary: How CPP is calculated, the Brain Trauma Foundation target, how pressure autoregulation is assessed at the bedside with PRx, and the idea of CPPopt.
+keywords: cpp, cerebral perfusion pressure, autoregulation, prx, pressure reactivity index, cppopt, lassen curve, cogitate
+scores: cpp
+drugs: noradrenaline, phenylephrine
+protocols: bp-targets
+consent: arterial-line, icp-monitor
+---
+Cerebral perfusion pressure is mean arterial pressure minus intracranial pressure. [nc_oxford] It is the number that keeps the brain alive, and it is often measured wrongly.
+
+# Measure it correctly
+Put both transducers at the same level. If the arterial line is zeroed at the heart and the intracranial pressure at the tragus, the result overestimates the true perfusion pressure when the head is raised. [nc_oxford] At 30 degrees the error is about 10 to 15 mmHg.
+
+# The target
+The fourth edition of the Brain Trauma Foundation guideline recommends 60 to 70 mmHg. It advises against forcing the pressure above 70 mmHg with fluid and vasopressors, because of the risk of respiratory failure (ARDS). [nc_btf4]
+
+# Does the patient autoregulate?
+Healthy vessels keep flow steady over a range usually quoted as 50 to 150 mmHg. In an injured brain the plateau is narrower or lost. [nc_oxford]
+
+PRx, the pressure reactivity index, tests this at the bedside. It is a moving correlation between slow waves of arterial and intracranial pressure: [nc_czosnyka]
+- Negative or near zero: vessels react, and autoregulation is probably intact.
+- Positive: intracranial pressure passively follows arterial pressure.
+
+Values that stay above about 0.2 to 0.3 have been associated with higher mortality after head injury. [nc_czosnyka,nc_oxford]
+
+# Optimal perfusion pressure
+When PRx is plotted against perfusion pressure, the curve is often U-shaped. Its lowest point is the optimal perfusion pressure (CPPopt) for that patient. [nc_steiner] It is an attractive idea, but no large trial has yet shown that following it improves outcome.
+
+Without the software, raise mean arterial pressure by about 10 mmHg for some minutes. If intracranial pressure falls or stays the same, a higher target may help. If it rises with it, return to the lower one.
+
+# Common mistakes
+- Calculating CPP from an arterial line zeroed at the phlebostatic axis while the head is elevated.
+- Treating CPP as a fixed number rather than considering autoregulatory status.
+
+verify: Autoregulatory range and PRx thresholds are from textbook teaching and observational data.
+verify: Transducer referencing practice varies between units.
+
+=== nc-brain-oxygen-sjvo2
+title: Brain tissue oxygen and jugular venous oximetry
+area: Neuromonitoring
+summary: Normal values and treatment thresholds for PbtO2 and SjvO2, how they are placed, and what OXY-TC showed.
+keywords: pbto2, licox, brain tissue oxygen, sjvo2, jugular bulb, avdo2, oxy-tc, boost, microdialysis
+scores: cpp
+consent: pbto2, icp-monitor
+---
+A normal pressure does not prove that the brain has enough oxygen. Two monitors look directly, one at a small region and the other at the whole brain.
+
+# Brain tissue oxygen (PbtO2)
+A probe in the white matter measures the local balance between delivery and use. A value below 20 mmHg is commonly treated as hypoxia. [nc_sibicc20,nc_oxford] Ignore the readings of the first hour, while the probe settles.
+
+When it is low, the 2020 SIBICC algorithm suggests: [nc_sibicc20]
+1. Check the probe, by raising the inspired oxygen for a moment.
+2. Raise cerebral perfusion pressure.
+3. Optimise PaO2, and let PaCO2 rise towards normal.
+4. Transfuse selected patients.
+5. Reduce demand: treat fever, seizures and light sedation.
+
+The OXY-TC trial (2023) added this monitor to pressure monitoring in severe head injury. It did not reduce poor outcome at 6 months. [nc_oxytc] No result of the BOOST-3 trial had been published in December 2026.
+
+# Jugular venous oxygen saturation (SjvO2)
+A catheter is passed upwards into the jugular bulb, usually on the dominant, often right, side. Its tip lies at or above C1 on a lateral neck X-ray, away from extracranial blood. [nc_oxford]
+
+Table: Reading the value [nc_oxford,nc_btf4]
+| SjvO2 | Meaning |
+| 55 to 75% | Normal |
+| Below 50% | Too little flow, or too much demand |
+| High | Hyperaemia, or dead tissue that no longer uses oxygen |
+
+! A high value is not always good news. In a patient who is getting worse it may mean infarction.
+
+The fourth edition of the Brain Trauma Foundation guideline accepts jugular bulb monitoring as a source of information for decisions, on weak evidence. [nc_btf4]
+
+# Common mistakes
+- Interpreting a high SjvO2 as reassuring; it may reflect infarcted tissue not extracting oxygen.
+- Acting on PbtO2 readings in the first hour after insertion before the probe has stabilised.
+
+verify: Normal PbtO2 and SjvO2 ranges and catheter tip position are from textbook teaching.
+verify: No published BOOST-3 result was found when searched in December 2026.
+
+=== nc-transcranial-doppler
+title: Transcranial Doppler and the Lindegaard ratio
+area: Neuromonitoring
+summary: TCD windows, normal values, how to grade vasospasm, the pulsatility index and TCD patterns in brain death.
+keywords: tcd, transcranial doppler, lindegaard ratio, vasospasm, pulsatility index, gosling, mean flow velocity, hyperaemia
+scores: fisher, mfisher, hunthess, wfns
+consent: doppler
+---
+Transcranial Doppler measures velocity, not flow. Blood runs faster through a narrow artery, but also when flow increases, so a high reading has two meanings.
+
+# Windows
+A 2 MHz pulsed probe looks through thin bone or natural openings: [nc_oxford]
+- Transtemporal: middle, anterior and posterior cerebral arteries.
+- Transorbital: ophthalmic artery and carotid siphon.
+- Suboccipital: vertebral and basilar arteries.
+
+About one adult in ten has no usable temporal window.
+
+# Vasospasm or hyperaemia?
+After subarachnoid haemorrhage, a mean velocity in the middle cerebral artery above about 120 cm/s suggests vasospasm, and above 200 cm/s severe vasospasm. [nc_oxford,nc_ahasah23]
+
+The Lindegaard ratio settles the doubt. Divide the velocity in the middle cerebral artery by that in the extracranial internal carotid: [nc_lindegaard]
+- Below 3: hyperaemia, for example from induced hypertension, fever or anaemia.
+- Above 3: vasospasm.
+- Above 6: severe vasospasm.
+
+The trend matters more than one value. A rise of over 50 cm/s in a day is a warning. The American Heart Association guideline of 2023 considers this monitoring reasonable. [nc_ahasah23]
+
+# Pulsatility index
+Gosling's index is the peak systolic minus the end-diastolic velocity, divided by the mean. A high value suggests distal resistance, as in raised intracranial pressure, but the correlation is loose. [nc_oxford] Do not convert it into a pressure.
+
+# Circulatory arrest
+Flow first oscillates to and fro, then shows only small systolic spikes, and then disappears. [nc_oxford,nc_aan23] An absent signal counts only if a signal was recorded earlier in the same patient, because the window may simply be poor.
+
+# Common mistakes
+- Calling vasospasm on high velocity alone without the Lindegaard ratio in a patient on induced hypertension.
+- Taking absent flow as diagnostic of brain death when the window may simply be poor.
+
+verify: Velocity thresholds for vasospasm and the proportion lacking a temporal window are from textbook teaching.
+verify: The class of recommendation for transcranial Doppler in the 2023 American Heart Association guideline was not checked.
+
+=== nc-continuous-eeg
+title: Continuous EEG in the ICU
+area: Neuromonitoring
+summary: Why seizures in the ICU are usually non-convulsive, who needs cEEG, how long to record, and key patterns.
+keywords: ceeg, continuous eeg, nonconvulsive seizures, ncse, periodic discharges, lpds, gpds, burst suppression, acns
+scores: stess
+drugs: levetiracetam, midazolam, propofol
+protocols: status
+consent: eeg
+---
+Most seizures in intensive care are silent. In a large series of critically ill patients, about one in five had seizures on continuous EEG, and over 90% of these were non-convulsive. [nc_claassen] They were found only because someone was recording.
+
+# Who needs it?
+The consensus of the American Clinical Neurophysiology Society includes: [nc_acnscceeg]
+- Altered consciousness that is not explained.
+- Failure to wake after a convulsive seizure or status epilepticus.
+- Titration of anaesthetic drugs in refractory status.
+- Detection of ischaemia after subarachnoid haemorrhage.
+
+# For how long?
+Record for 24 hours in a patient who is not comatose, because most first seizures appear by then. A comatose patient often needs about 48 hours. [nc_claassen] A routine 20-minute recording does not exclude non-convulsive seizures.
+
+# Describing what you see
+The Society's standard terms have two parts: [nc_acnscceeg,nc_oxford]
+- Where: generalised, lateralised, bilateral independent or multifocal.
+- What: periodic discharges, rhythmic delta activity, or spike-and-wave.
+
+Lateralised periodic discharges (LPDs) carry a high risk of seizures. Generalised rhythmic delta alone carries a low one. Not every periodic pattern is a seizure, so consider its frequency, whether it evolves and whether the patient changes with treatment before adding drugs.
+
+# Trends
+Compressed spectral arrays let staff at the bedside screen many hours quickly. Confirm any suspicious event on the raw EEG. [nc_oxford] After subarachnoid haemorrhage, a falling alpha-to-delta ratio or loss of alpha variability can appear before clinical ischaemia. [nc_acnscceeg,nc_oxford]
+
+Where continuous recording is not available, repeat routine EEGs and ask for one whenever recovery is slower than expected.
+
+# Common mistakes
+- Relying on a 20-minute routine EEG to exclude non-convulsive seizures in a comatose patient.
+- Over-treating every periodic pattern as a seizure without clinical correlation.
+
+verify: The alpha-delta ratio use in DCI detection is from consensus and observational data.
+
+=== nc-onsd-pupillometry
+title: Optic nerve sheath diameter and automated pupillometry
+area: Neuromonitoring
+summary: Non-invasive bedside signs of raised ICP and brain-stem dysfunction: ONSD ultrasound and the Neurological Pupil index.
+keywords: onsd, optic nerve sheath diameter, ocular ultrasound, pupillometry, npi, neurological pupil index, orange study, non-invasive icp
+scores: pupils, gcsp
+---
+Neither test replaces a pressure monitor. Both are quick and safe, and useful where a monitor is not available or not yet in place.
+
+# Optic nerve sheath diameter
+The sheath of the optic nerve is continuous with the dura, so raised intracranial pressure stretches it. [nc_dubourg,nc_oxford]
+
+1. Use a high-frequency linear probe at low acoustic power, with plenty of gel on the closed eyelid.
+2. Rest your hand on the face and do not press on the globe.
+3. Measure across the sheath 3 mm behind the globe. [nc_dubourg,nc_oxford]
+4. Take two measurements in each eye and average them.
+
+A meta-analysis found good accuracy for raised pressure, but the cut-off varies between studies, from about 5 to 6 mm in adults. [nc_dubourg] The sheath may stay wide for some time after pressure has fallen. Use the test for screening and trends, and not to titrate osmotic treatment. [nc_dubourg,nc_oxford]
+
+! Do not press a probe on an eye that may be ruptured.
+
+# Automated pupillometry
+An infrared device measures the size of the pupil and the speed of constriction. It gives the Neurological Pupil index (NPi) from 0 to 5, and a value below 3 is abnormal. [nc_orange]
+
+In the ORANGE cohort of patients with acute brain injury, an abnormal index was independently associated with worse outcome at 6 months and with death. [nc_orange] The device removes differences between observers using a pen torch, and can detect a loss of reactivity before it is obvious at the bedside. [nc_orange,nc_oxford]
+
+With a pen torch alone, record size in millimetres, shape and reaction for each eye, every hour, by the same method. A new difference of more than 1 mm is reported at once.
+
+# Common mistakes
+- Pressing hard on the globe with the probe, which distorts the sheath and is unsafe after eye injury.
+- Using ONSD to decide on stopping osmotherapy.
+
+verify: Persistence of ONSD enlargement after ICP falls is from textbook teaching.
+
+=== nc-tbi-secondary-insults-btf
+title: Secondary brain injury and BTF targets in severe TBI
+area: Traumatic brain injury
+summary: The secondary insults that worsen TBI outcome and the physiological targets set by the fourth edition of the Brain Trauma Foundation guideline.
+keywords: secondary brain injury, hypotension, hypoxia, btf, brain trauma foundation, severe tbi, targets, head injury icu
+scores: gcs, gcsp, marshall, rotterdam, cpp, gose
+drugs: noradrenaline
+protocols: bp-targets, steroids
+consent: icp-monitor, tracheostomy
+---
+The primary injury is over before the ambulance arrives. What kills afterwards is often preventable: hypotension, hypoxaemia, a high or low PaCO2, fever, a high or low glucose, seizures and raised intracranial pressure. [nc_oxford]
+
+In the Traumatic Coma Data Bank, a single episode of systolic pressure below 90 mmHg was associated with a marked rise in mortality. [nc_chesnut93]
+
+# Targets
+Table: Fourth edition of the Brain Trauma Foundation guideline [nc_btf4]
+| Variable | Target |
+| Systolic pressure, age 50 to 69 | At least 100 mmHg |
+| Systolic pressure, age 15 to 49 or over 70 | At least 110 mmHg |
+| Intracranial pressure | Treat above 22 mmHg |
+| Cerebral perfusion pressure | 60 to 70 mmHg |
+
+Examiners notice when 90 mmHg is quoted as the target. It was the older threshold.
+
+# What the guideline advises against
+- Corticosteroids to improve outcome or lower pressure. In the CRASH trial methylprednisolone increased mortality. [nc_btf4,nc_crash]
+- Prophylactic hypothermia in diffuse injury. [nc_btf4]
+- Povidone-iodine mouth care to prevent ventilator-associated pneumonia. [nc_btf4]
+
+It supports early tracheostomy when the overall benefit outweighs the risks. [nc_btf4]
+
+# Keep the CRASH trials apart
+1. CRASH: corticosteroids in head injury, with harm.
+2. CRASH-2: tranexamic acid in general trauma, with benefit.
+3. CRASH-3: tranexamic acid in head injury, with benefit in the mild to moderate subgroup.
+
+At each review of the patient, run through the list of insults and ask which of them is present now.
+
+# Common mistakes
+- Using 90 mmHg as the systolic target in adults. The fourth edition of the Brain Trauma Foundation guideline raised it.
+- Forgetting that the CRASH trial was about steroids, CRASH-2 about TXA in general trauma and CRASH-3 about TXA in TBI.
+
+=== nc-tbi-txa-coagulopathy-seizures
+title: TBI: tranexamic acid, coagulopathy and seizure prophylaxis
+area: Traumatic brain injury
+summary: What CRASH-3 found, how to approach trauma-induced coagulopathy and antithrombotic reversal, and which seizures prophylaxis prevents.
+keywords: crash-3, tranexamic acid, txa, coagulopathy, post traumatic seizures, phenytoin, levetiracetam, seizure prophylaxis, temkin
+scores: gcs, marshall
+drugs: tranexamic-acid, phenytoin, fosphenytoin, levetiracetam, pcc, vitamin-k, idarucizumab, andexanet
+protocols: asm-prophylaxis, reversal, phenytoin-levels
+---
+# Tranexamic acid
+CRASH-3 (2019) randomised 12,737 adults with head injury, a GCS of 12 or less or bleeding on CT, and no major bleeding elsewhere. They received 1 g over 10 minutes and then 1 g over 8 hours, or placebo. [nc_crash3]
+
+- In patients treated within 3 hours, death from head injury was 18.5% with the drug and 19.8% with placebo, which was not statistically significant. [nc_crash3]
+- With a GCS of 9 to 15 the drug reduced these deaths. There was no clear benefit in severe injury or with two unreactive pupils. [nc_crash3]
+- Earlier treatment appeared more effective. [nc_crash3]
+- Vascular occlusion and seizures did not increase. [nc_crash3]
+
+The conclusion for practice is to give it early to a patient with a mild to moderate injury and blood on the CT, and not after 3 hours.
+
+# Coagulopathy
+Injured brain releases tissue factor, which consumes clotting factors, activates fibrinolysis and impairs platelets. Contusions then expand in the first day. Check INR, platelets and fibrinogen on arrival, ask about antithrombotic drugs, and repeat the CT if the patient changes.
+
+For intracranial bleeding on treatment: [nc_ncsreversal,nc_ahaich22]
+- Warfarin: vitamin K and four-factor prothrombin complex concentrate (PCC).
+- Dabigatran: idarucizumab.
+- Factor Xa inhibitors: four-factor PCC, preferred over andexanet.
+
+# Seizures
+The fourth edition of the Brain Trauma Foundation guideline recommends phenytoin to reduce seizures within the first 7 days. It does not prevent late seizures. The evidence was insufficient to prefer levetiracetam. [nc_btf4] In Temkin's trial (1990), early seizures fell from 14.2% to 3.6%, with no effect later. [nc_temkin]
+
+Write the stop date on day 1. A patient without seizures does not need the drug after a week.
+
+# Common mistakes
+- Giving TXA more than 3 hours after injury; the CRASH-3 effect fell with delay.
+- Continuing phenytoin indefinitely after a week without seizures.
+
+verify: The pathophysiology of TBI-associated coagulopathy is from textbook teaching.
+
+=== nc-sah-early-icu
+title: Aneurysmal SAH: early ICU care and rebleeding
+area: Subarachnoid haemorrhage
+summary: Preventing rebleeding, early aneurysm securing, blood pressure, hydrocephalus and nimodipine in the first days after aSAH.
+keywords: sah, subarachnoid haemorrhage, rebleeding, aneurysm, nimodipine, hydrocephalus, evd, ultra trial, hunt hess, wfns
+scores: hunthess, wfns, fisher, mfisher, graeb
+drugs: nimodipine, nicardipine, labetalol
+protocols: cerebrovascular, bp-targets
+consent: evd, aneurysm-clipping, coiling, dsa
+---
+The first day is about preventing a second bleed. Rebleeding is most likely in the first hours and is often fatal, so secure the aneurysm as early as feasible, ideally within 24 hours. [nc_ahasah23]
+
+# Blood pressure before the aneurysm is secured
+The American Heart Association guideline of 2023 gives no single target. It advises: [nc_ahasah23]
+- Frequent measurement and short-acting drugs.
+- A gradual reduction when systolic pressure is above 180 to 200 mmHg.
+- A mean arterial pressure of at least 65 mmHg.
+
+A systolic limit of 160 mmHg is widely used by custom. Treat pain first.
+
+# Antifibrinolytic drugs
+The ULTRA trial (2021) found that very early, short-course tranexamic acid did not improve functional outcome. The guideline does not recommend it for that purpose. [nc_ultra,nc_ahasah23]
+
+# Nimodipine
+Give 60 mg by mouth or tube every 4 hours for 21 days to every patient. In the British Aneurysm Nimodipine Trial it reduced infarction and poor outcome. [nc_pickard,nc_ahasah23] It does so without clearly reducing vasospasm on angiography, which suggests an effect on small vessels or neurones. If blood pressure falls, give 30 mg every 2 hours instead. [nc_oxford,nc_ahasah23]
+
+! Never inject the contents of a nimodipine capsule into a vein. It causes cardiovascular collapse.
+
+# Hydrocephalus
+Acute symptomatic hydrocephalus is common. An external ventricular drain can bring a marked improvement, so do not label a patient as poor grade until it has been treated. [nc_ahasah23] Before the aneurysm is secured, drain slowly against a height of about 15 to 20 cm. A sudden fall in intracranial pressure raises the pressure across the aneurysm wall.
+
+# Seizures
+Long-term prophylaxis is not recommended. A short course may be considered in selected patients at high risk. [nc_ahasah23]
+
+# Common mistakes
+- Giving intravenous nimodipine boluses that cause precipitous hypotension.
+- Over-draining an EVD before the aneurysm is secured, which may raise the transmural pressure and provoke rebleeding.
+
+verify: The risk of rebleeding with EVD over-drainage is from textbook teaching.
+
+=== nc-sah-dci-vasospasm
+title: Delayed cerebral ischaemia and vasospasm
+area: Subarachnoid haemorrhage
+summary: Definition, timing, detection and treatment of DCI after aSAH, and which preventive therapies have failed.
+keywords: dci, delayed cerebral ischaemia, vasospasm, triple h, induced hypertension, angioplasty, clazosentan, magnesium, statin
+scores: fisher, mfisher, hunthess, wfns
+drugs: nimodipine, noradrenaline, phenylephrine, milrinone
+protocols: cerebrovascular
+consent: doppler, dsa, eeg
+---
+Vasospasm is what the angiogram shows. Delayed cerebral ischaemia is what happens to the patient. Either can occur without the other.
+
+# Definition
+A new focal deficit, or a fall of at least 2 points on the GCS, that: [nc_vergouwen]
+- Lasts at least 1 hour.
+- Was not present immediately after the aneurysm was treated.
+- Has no other explanation on examination, imaging and blood tests.
+
+# Timing and cause
+Vasospasm almost never begins before day 3. Onset is commonest around days 6 to 10, the risk runs from day 3 to day 14, and the narrowing clears over about 3 to 4 weeks. [nc_oxford,nc_greenberg] Spasm of large vessels is only one mechanism. Microvascular dysfunction, small clots, spreading depolarisation and inflammation also contribute. [nc_oxford]
+
+# Prevention
+- Nimodipine and normal blood volume. [nc_ahasah23]
+- Not prophylactic hypervolaemia or "triple H" therapy. It does not prevent ischaemia and causes complications. [nc_ahasah23]
+- Not statins or intravenous magnesium, which failed in large trials. [nc_ahasah23]
+
+! Do not restrict fluid for hyponatraemia after subarachnoid haemorrhage. It raises the risk of ischaemia.
+
+# When the patient deteriorates
+1. Exclude hydrocephalus, rebleeding, seizures, hyponatraemia, fever and sedation.
+2. Obtain CT, with CT angiography and perfusion.
+3. Raise blood pressure with a vasopressor, in steps, while you watch the deficit. [nc_ahasah23]
+4. Consider intra-arterial vasodilators or balloon angioplasty for severe spasm. [nc_ahasah23]
+
+Poor-grade patients cannot show you a deficit. Transcranial Doppler, CT perfusion and continuous EEG help most in them. [nc_ahasah23,nc_acnscceeg]
+
+# Common mistakes
+- Fluid-restricting a hyponatraemic SAH patient, which raises DCI risk.
+- Attributing every deterioration to vasospasm without excluding hydrocephalus, seizures, rebleeding and hyponatraemia.
+
+verify: Timing of vasospasm and the multifactorial model are from textbook teaching.
+verify: The class of recommendation for induced hypertension in the 2023 American Heart Association guideline was not checked.
+
+=== nc-sah-cardiopulmonary
+title: Neurogenic stunned myocardium and neurogenic pulmonary oedema
+area: Subarachnoid haemorrhage
+summary: Cardiac and pulmonary complications of the catecholamine surge after SAH and other acute brain injury, and how to manage them.
+keywords: neurogenic stunned myocardium, takotsubo, stress cardiomyopathy, neurogenic pulmonary oedema, troponin, ecg changes sah, catecholamine surge
+scores: hunthess, wfns
+drugs: dobutamine, milrinone, noradrenaline
+protocols: cerebrovascular
+---
+A sudden rise in intracranial pressure releases a flood of catecholamines. The heart and lungs may be injured within minutes, in a patient who had neither heart nor lung disease the day before. [nc_oxford,nc_ahasah23]
+
+# Neurogenic stunned myocardium
+Typical findings are: [nc_oxford]
+- A rise in troponin, usually smaller than the wall motion abnormality would suggest.
+- ECG changes, such as T-wave inversion and a long QT interval.
+- Regional wall motion abnormality that does not match one coronary territory.
+- Recovery within days to weeks.
+
+It is associated with delayed ischaemia and worse outcome. The American Heart Association guideline of 2023 supports a baseline cardiac assessment, with echocardiography when there is evidence of injury. [nc_ahasah23]
+
+! An abnormal ECG and troponin after a thunderclap headache can look like a myocardial infarction. Antiplatelet, anticoagulant or thrombolytic treatment before a CT can be fatal.
+
+# Neurogenic pulmonary oedema
+It develops within minutes to hours of a severe insult. The surge raises both the pressure in and the permeability of pulmonary capillaries. It usually resolves in days. [nc_oxford] Aspiration, fluid overload and cardiac failure are the alternatives to exclude.
+
+# Management
+- Oxygen, and lung-protective ventilation with PEEP. [nc_oxford] Keep PaCO2 normal, because permissive hypercapnia raises intracranial pressure.
+- Dobutamine or milrinone for a low cardiac output, and noradrenaline for blood pressure. [nc_oxford]
+- No large fluid boluses.
+- Correct potassium and magnesium, and avoid drugs that prolong the QT interval.
+
+The dysfunction usually recovers, so it is not in itself a reason to delay securing the aneurysm. Plan the timing with the cardiac and anaesthetic teams. If vasospasm develops while the heart is weak, an inotrope may help more than a vasoconstrictor.
+
+# Common mistakes
+- Giving thrombolysis or antiplatelets for presumed myocardial infarction in a patient with an unsecured aneurysm.
+- Treating low cardiac output with large fluid boluses in neurogenic pulmonary oedema.
+
+verify: The pathophysiology and management points are from textbook teaching.
+
+=== nc-ich-bp-lowering
+title: Blood pressure lowering in acute ICH: INTERACT2 and ATACH-2
+area: Intracerebral haemorrhage
+summary: What the major BP trials in ICH found, the 2026 American Heart Association target, and the care bundle approach of INTERACT3.
+keywords: ich, intracerebral haemorrhage, interact2, atach-2, interact3, blood pressure, haematoma expansion, nicardipine, labetalol
+scores: ich, ichvolume, gcs, nihss, mrs
+drugs: nicardipine, labetalol, esmolol, hydralazine
+protocols: bp-targets, cerebrovascular
+consent: craniotomy-haematoma, evd
+---
+Lower the pressure early, smoothly, and not too far. The trials and the guidelines all fit in that sentence.
+
+# The trials
+Table: INTERACT2 and ATACH-2 [nc_interact2,nc_atach2]
+| | INTERACT2 (2013) | ATACH-2 (2016) |
+| Patients | 2,839 | 1,000 |
+| Started within | 6 hours | 4.5 hours |
+| Intensive target | Below 140 mmHg in 1 hour | 110 to 139 mmHg |
+| Control target | Below 180 mmHg | 140 to 179 mmHg |
+
+In INTERACT2, 52.0% of the intensive group and 55.6% of the control group died or had major disability. This just missed significance, but the analysis of the whole disability scale favoured intensive lowering. [nc_interact2] ATACH-2 found no difference in death or disability, and more kidney injury with intensive lowering. [nc_atach2]
+
+The intensive group of ATACH-2 reached lower pressures. The usual reading is that about 140 mmHg is safe and probably helpful, and that much lower values bring harm.
+
+# The 2026 guideline
+The American Heart Association and American Stroke Association advise: [nc_ahaich26]
+- Systolic 140 to 220 mmHg on arrival: reach 130 to 140 mmHg within 30 to 60 minutes of starting treatment.
+- Above 220 mmHg: fall more slowly, either gradually to 130 to 140 mmHg, or with a first reduction of less than 30%, to about 160 to 180 mmHg.
+- Keep control smooth and sustained. Large relative falls are linked to harm, including kidney injury.
+
+The 2022 edition was more relaxed. It aimed for 140 mmHg, with a range of 130 to 150, and an examiner may still quote it. [nc_ahaich22]
+
+# More than blood pressure
+INTERACT3 (2023) tested a bundle of early lowering of blood pressure, glucose control, treatment of fever and rapid reversal of anticoagulation. Functional outcome improved. [nc_interact3]
+
+Use an intravenous drug that can be titrated, such as labetalol or nicardipine. Sublingual nifedipine causes unpredictable falls.
+
+# Common mistakes
+- Dropping systolic BP below 130 mmHg in the first hours: treat 130 as the point to stop.
+- Using sublingual nifedipine, which causes unpredictable falls.
+
+verify: Avoidance of sublingual nifedipine is from general teaching.
+
+=== nc-anticoagulant-reversal
+title: Reversing antithrombotics in intracranial haemorrhage
+area: Intracerebral haemorrhage
+summary: Agent-by-agent reversal of warfarin, heparins, DOACs and antiplatelets in intracranial bleeding.
+keywords: reversal, warfarin, pcc, vitamin k, idarucizumab, andexanet, protamine, doac, antiplatelet, patch trial, annexa-i, desmopressin
+scores: ich, ichvolume, hasbled
+drugs: pcc, vitamin-k, idarucizumab, andexanet, protamine, desmopressin, tranexamic-acid
+protocols: reversal
+consent: transfusion
+---
+Reverse the drug while the CT is still being reported. The haematoma grows most in the first hours, and delay is the commonest error.
+
+Table: What to give [nc_ahaich26,nc_ncsreversal,nc_ncsrev26]
+| Drug | Reversal |
+| Warfarin, INR 2.0 or more | Four-factor PCC, then vitamin K 10 mg IV once |
+| Warfarin, INR 1.3 to 1.9 | PCC may be reasonable |
+| Dabigatran | Idarucizumab 5 g IV; PCC or dialysis if unavailable |
+| Apixaban, rivaroxaban, edoxaban | Four-factor PCC |
+| Unfractionated heparin | Protamine 1 mg per 100 units given in the last 2 to 3 hours, up to 50 mg |
+| Low-molecular-weight heparin | Protamine, which reverses it only in part |
+
+For warfarin, PCC is recommended over plasma because it is faster and needs less volume. Start within 60 minutes of arrival. [nc_ahaich26,nc_ncsreversal] Repeat the INR soon after the dose and aim for below 1.4. Without vitamin K the INR rises again within a day.
+
+# Factor Xa inhibitors
+The 2026 update from the Neurocritical Care Society and the Society of Critical Care Medicine suggests PCC in preference to andexanet alfa, in spontaneous and traumatic bleeding. The 2016 edition used PCC or activated PCC 50 units/kg. [nc_ncsrev26,nc_ncsreversal]
+
+The reason is the ANNEXA-I trial (2024). Andexanet stopped the bleeding better than usual care, which was mostly PCC, but caused more thrombosis, including ischaemic stroke, and function was no better. [nc_annexai] It is no longer available in the United States. [nc_ahaich26]
+
+# Antiplatelet drugs
+- Spontaneous haemorrhage without surgery: do not transfuse platelets. They caused harm in the PATCH trial. [nc_patch,nc_ahaich26]
+- Before neurosurgery for a spontaneous haemorrhage on aspirin: platelets are suggested. [nc_ncsrev26,nc_ahaich26]
+- Traumatic bleeding: the 2026 update makes no recommendation. [nc_ncsrev26]
+- Desmopressin: the benefit is uncertain, and the update makes no recommendation. The dose in the 2016 edition was 0.4 micrograms/kg once. [nc_ncsrev26,nc_ahaich26,nc_ncsreversal]
+
+# Common mistakes
+- Relying on plasma alone and waiting for thawing.
+- Transfusing platelets in non-surgical antiplatelet ICH.
+
+verify: The INR target of below 1.4 is from the 2016 guideline of the Neurocritical Care Society and the Society of Critical Care Medicine. Check your hospital protocol.
+
+=== nc-post-thrombolysis-care
+title: ICU care after thrombolysis and thrombectomy
+area: Acute ischaemic stroke
+summary: Monitoring, BP limits, antithrombotic timing and management of bleeding and angioedema after reperfusion therapy.
+keywords: thrombolysis, alteplase, tenecteplase, thrombectomy, post thrombolysis, sich, angioedema, blood pressure 180/105, reperfusion
+scores: nihss, aspects, mrs, mtici, lams, race
+drugs: alteplase, tenecteplase, labetalol, nicardipine, tranexamic-acid, aspirin
+protocols: cerebrovascular, bp-targets
+consent: thrombectomy, dsa
+---
+The first 24 hours carry the risk of bleeding. Three things need care: blood pressure, antithrombotic drugs, and any change in the patient.
+
+# Blood pressure
+- After thrombolysis, keep it below 180/105 mmHg for at least 24 hours. [nc_ahaais19]
+- After a successful thrombectomy, do not aim for a systolic pressure below 140 mmHg in the first 72 hours. The 2026 guideline of the American Heart Association and American Stroke Association states that this is harmful. After thrombolysis alone, the same target gives no benefit. [nc_ahaais26]
+
+# Observations
+Check neurology and blood pressure: [nc_ahaais19]
+1. Every 15 minutes for 2 hours.
+2. Every 30 minutes for the next 6 hours.
+3. Every hour until 24 hours.
+
+Withhold antiplatelets and anticoagulants for 24 hours, and repeat the CT or MRI before starting them. [nc_ahaais19] Delay catheters, nasogastric tubes and arterial punctures when they can wait.
+
+# If the patient deteriorates
+Headache, vomiting, a sharp rise in blood pressure or a worse deficit suggests haemorrhage. [nc_ahaais19]
+1. Stop the infusion if it is still running.
+2. Obtain an urgent CT, with clotting tests, fibrinogen and a crossmatch.
+3. Give cryoprecipitate if haemorrhage is confirmed. Tranexamic acid is an alternative.
+4. Call neurosurgery and haematology.
+
+# Swelling of the tongue or lips
+Orolingual angioedema follows alteplase in a small proportion of patients, more often in those who take an ACE inhibitor. Stop the infusion, secure the airway early, and give an antihistamine and a corticosteroid. [nc_ahaais19]
+
+# Glucose
+Do not aim for 80 to 130 mg/dL. In the SHINE trial it did not improve outcome and caused hypoglycaemia. [nc_ahaais26,nc_shine]
+
+# Common mistakes
+- Starting aspirin within 24 hours of thrombolysis without repeat imaging.
+- Driving systolic BP down to normal after thrombectomy.
+
+verify: Monitoring intervals and sICH and angioedema management are from the 2019 American Heart Association guideline. Check that the 2026 edition keeps them unchanged.
+verify: Named post-thrombectomy BP trials are cited from the 2026 guideline summary.
+
+=== nc-malignant-mca-infarction
+title: Malignant MCA infarction and decompressive hemicraniectomy
+area: Acute ischaemic stroke
+summary: Recognising malignant MCA infarction, the pooled trials of hemicraniectomy, DESTINY II in older patients, and cerebellar infarction.
+keywords: malignant mca, hemicraniectomy, decompressive craniectomy stroke, destiny, decimal, hamlet, destiny ii, cerebellar infarction, space occupying
+scores: nihss, aspects, mrs, gcs
+drugs: mannitol, hypertonic-saline
+protocols: stroke-early-care, osmotherapy
+consent: dc-stroke
+---
+A large infarct in a young patient is a neurosurgical problem from the first hour. Cytotoxic oedema usually causes deterioration within 2 to 5 days, and mortality is very high with medical treatment alone. [nc_vahedi,nc_oxford]
+
+# Who is at risk
+Suspect it with a high NIHSS score, early drowsiness, forced gaze deviation, or infarction of more than half of the territory. A diffusion lesion over 145 mL on MRI predicts it well. Refer before the pupils change.
+
+# Evidence
+Table: Hemicraniectomy trials [nc_vahedi,nc_destiny2]
+| | Pooled DECIMAL, DESTINY, HAMLET | DESTINY II |
+| Age | 18 to 60 | Over 60 |
+| Survival | 29% to 78% | Improved |
+| Main functional result | mRS 0 to 3: 21% to 43% | mRS 0 to 4: 18% to 38% |
+| Caution | Many survivors are dependent | None reached mRS 0 to 2 |
+
+In the pooled analysis (93 patients, surgery within 48 hours), the number needed to treat was 2 for survival and 4 for survival with an mRS of 3 or less. [nc_vahedi]
+
+# The 2026 guideline
+The American Heart Association and American Stroke Association advise: [nc_ahaais26]
+- Up to 60 years, deteriorating within 48 hours despite medical care: craniectomy with dural expansion is beneficial for survival and function.
+- Over 60: it may be considered to reduce mortality.
+- Falling consciousness from swelling is a reasonable trigger.
+
+The flap is at least 12 cm in diameter, with a duraplasty. [nc_oxford,nc_vahedi]
+
+# Cerebellar infarction
+Drain the ventricle for obstructive hydrocephalus. Perform suboccipital craniectomy with dural expansion for brainstem compression, or for a volume of 35 mL or more. [nc_ahaais26] The outcome is often good, so be more willing to operate here.
+
+# Talking to the family
+An mRS of 4 means that the person cannot walk without help and needs help with personal care. Say this in those words.
+
+# Common mistakes
+- Waiting for a fixed dilated pupil before referring for surgery.
+- Calling mRS 4 a good outcome without explaining what it means for daily life.
+
+verify: The DWI volume threshold of 145 mL comes from observational data and textbook teaching.
+
+=== nc-convulsive-status-epilepticus
+title: Convulsive status epilepticus: definitions and staged treatment
+area: Status epilepticus
+summary: ILAE time points, the benzodiazepine-first staged approach, RAMPART and ESETT.
+keywords: status epilepticus, cse, t1 t2, ilae 2015, lorazepam, midazolam, esett, rampart, levetiracetam, fosphenytoin, valproate
+scores: stess, ilae
+drugs: lorazepam, midazolam, diazepam, levetiracetam, fosphenytoin, phenytoin, valproate, phenobarbital, lacosamide
+protocols: status, phenytoin-levels
+consent: eeg, intubation
+---
+A generalised convulsion that lasts 5 minutes is unlikely to stop by itself, so treat it as status epilepticus. The International League Against Epilepsy (ILAE, 2015) uses two time points. The first, t1, is when treatment should start, and the second, t2, is when lasting damage may begin. [nc_ilaese]
+
+- Tonic-clonic: 5 minutes and 30 minutes. [nc_ilaese]
+- Focal with impaired awareness: 10 minutes and over 60 minutes. [nc_ilaese]
+
+# Step 1: a benzodiazepine, in full dose
+Choose one: [nc_aes16]
+- Midazolam 10 mg IM, if over 40 kg.
+- Lorazepam 0.1 mg/kg IV, maximum 4 mg. May be repeated once.
+- Diazepam 0.15 to 0.2 mg/kg IV, maximum 10 mg. May be repeated once.
+
+RAMPART showed that intramuscular midazolam given by paramedics was at least as effective as intravenous lorazepam, partly because it could be given sooner. [nc_rampart] If there is no line, do not spend time looking for one.
+
+At the same moment check glucose, and give thiamine before glucose when alcohol misuse or malnutrition is possible. [nc_ncsse,nc_oxford]
+
+# Step 2: load an antiseizure drug
+ESETT compared these in status that had not responded to a benzodiazepine: [nc_esett]
+- Levetiracetam 60 mg/kg, maximum 4,500 mg.
+- Fosphenytoin 20 mg PE/kg, maximum 1,500 mg PE.
+- Valproate 40 mg/kg, maximum 3,000 mg.
+
+Each stopped seizures in about half the patients, with no significant difference. [nc_esett] Choose by the patient. Avoid valproate in mitochondrial disease and, where possible, in women who could become pregnant, and fosphenytoin in heart block.
+
+# Common failures
+Benzodiazepine doses that are too small, and a late second step, are associated with progression to refractory status. [nc_aes16,nc_ncsse]
+
+# Find the cause
+In India think of neurocysticercosis, tuberculous meningitis, encephalitis and missed doses of an antiseizure drug. [nc_ncsse,nc_oxford] If the patient does not wake within 30 to 60 minutes, ask for an EEG.
+
+# Common mistakes
+- Giving repeated small benzodiazepine doses instead of one adequate dose.
+- Using valproate in suspected mitochondrial disease or in women of childbearing potential without considering alternatives.
+
+verify: Indian aetiology list is from textbook teaching and local experience.
+
+=== nc-refractory-se-ncse
+title: Refractory, super-refractory and non-convulsive status epilepticus
+area: Status epilepticus
+summary: Defining RSE and SRSE, anaesthetic choices and targets, NORSE, and diagnosing NCSE with the Salzburg criteria.
+keywords: refractory status, super refractory status, rse, srse, norse, fires, ncse, salzburg criteria, midazolam infusion, propofol infusion syndrome, ketamine
+scores: stess
+drugs: midazolam, propofol, thiopental, pentobarbital, ketamine, levetiracetam, valproate, lacosamide, methylprednisolone, ivig
+protocols: status, icu-sedation
+consent: eeg, plasma-exchange
+---
+# Three terms
+- Refractory: status continues despite an adequate benzodiazepine and one adequate second-line drug. [nc_ncsse]
+- Super-refractory: it continues or returns 24 hours or more after the start of anaesthetic treatment, or on weaning. [nc_oxford]
+- NORSE (new-onset refractory status epilepticus): refractory status in a previously well person without an obvious cause. [nc_oxford]
+
+# Anaesthetic treatment
+Infuse midazolam, propofol, or a barbiturate (thiopental or pentobarbital). Titrate on continuous EEG to seizure suppression or burst suppression, and hold for 24 to 48 hours before a gradual wean. [nc_ncsse] Before you wean, make sure that maintenance drugs have reached good levels, because that is when seizures return.
+
+! Prolonged high doses of propofol can cause propofol infusion syndrome: metabolic acidosis, rhabdomyolysis, hyperkalaemia, arrhythmia and cardiac failure. Follow lactate, creatine kinase and triglycerides. [nc_ncsse,nc_oxford]
+
+Ketamine is a useful addition, since it acts on another receptor and supports blood pressure.
+
+# NORSE
+Search early for infectious and autoimmune encephalitis, with MRI, CSF and antibody tests. Immunotherapy is often considered early once infection has been excluded. [nc_oxford]
+
+# Non-convulsive status
+Suspect it in any patient with unexplained or fluctuating consciousness. Only an EEG can make the diagnosis. [nc_claassen,nc_acnscceeg]
+
+By the Salzburg criteria, it is present with epileptiform discharges faster than 2.5 Hz. With discharges at 2.5 Hz or slower, or rhythmic slow activity, one of these is also needed: [nc_salzburg]
+- Typical evolution in space and time.
+- Subtle clinical signs during the pattern, such as twitching of the face or eyes.
+- Clinical and EEG improvement after an intravenous antiseizure drug.
+
+The last calls for a proper trial at the bedside, with the EEG running. If the EEG improves and the patient does not, the diagnosis is possible but not proven.
+
+# Common mistakes
+- Assuming a patient who has stopped convulsing has stopped seizing without an EEG.
+- Weaning anaesthetic infusions before maintenance anti-seizure drugs are at therapeutic levels.
+
+verify: The SRSE definition and NORSE work-up are from textbook teaching and consensus statements not cited individually.
+verify: The propofol dose threshold for infusion syndrome varies between sources.
+
+=== nc-gbs-respiratory-failure
+title: Guillain-Barre syndrome in the ICU
+area: Neuromuscular respiratory failure
+summary: Predicting and timing ventilation in GBS (20/30/40 rule, EGRIS), dysautonomia, and IVIG versus plasma exchange.
+keywords: gbs, guillain barre, 20/30/40 rule, vital capacity, nif, egris, ivig, plasma exchange, dysautonomia, neuromuscular respiratory failure
+scores: egos, gbsds, mrc, mrcss
+drugs: ivig, rocuronium, suxamethonium, enoxaparin
+protocols: neuromuscular
+consent: plasma-exchange, intubation, tracheostomy, central-line
+---
+A patient with Guillain-Barré syndrome can talk to you in the morning and need ventilation by night. About a fifth to a quarter need it, often within the first week. [nc_egris,nc_eangbs] Your task is to intubate calmly and early, not at the moment of arrest.
+
+# Predicting failure
+The 20/30/40 rule: [nc_lawn]
+- Vital capacity below 20 mL/kg.
+- Maximal inspiratory pressure weaker than 30 cmH2O.
+- Maximal expiratory pressure below 40 cmH2O.
+
+EGRIS, the Erasmus GBS Respiratory Insufficiency Score, uses the days from onset of weakness to admission, facial or bulbar weakness, and the MRC sum score. [nc_egris]
+
+Other warning signs are rapid progression, bulbar weakness, weakness of both sides of the face, and dysautonomia. [nc_lawn,nc_eangbs] At the bedside, ask for a count on one breath and test neck flexion.
+
+! Do not wait for an abnormal blood gas. Hypercapnia is a very late sign.
+
+# Intubation
+Avoid suxamethonium, because denervated muscle can release a dangerous amount of potassium. [nc_oxford] Expect large swings in blood pressure.
+
+# Treatment
+- Immunoglobulin 2 g/kg over 5 days, or about five plasma exchanges over 2 weeks. They are equally effective in patients who cannot walk unaided, and combining them adds nothing. [nc_psgbs,nc_eangbs]
+- Corticosteroids do not work. [nc_eangbs]
+- A second course of immunoglobulin is not recommended. It added risk without benefit. [nc_eangbs]
+
+# Dysautonomia
+Blood pressure swings, arrhythmias and ileus occur. Bradycardia and even asystole may follow tracheal suction. Monitor the heart continuously in severe disease. [nc_eangbs,nc_oxford] Use short-acting drugs, and treat only extremes.
+
+Add thromboprophylaxis, treatment for neuropathic pain, eye care and early planning for tracheostomy. Tell the patient, who is awake and frightened, that most people recover.
+
+# Common mistakes
+- Waiting for the arterial blood gas to become abnormal before intubating.
+- Measuring VC with a poorly fitting mouthpiece in bilateral facial weakness, which underestimates function.
+
+verify: The proportion needing ventilation and dysautonomia details are from guideline background and textbook teaching.
+
+=== nc-myasthenic-crisis
+title: Myasthenic crisis
+area: Neuromuscular respiratory failure
+summary: Recognising and managing myasthenic crisis, its triggers, ventilation, and rescue with IVIG or plasma exchange.
+keywords: myasthenic crisis, myasthenia gravis, cholinergic crisis, ivig, plasma exchange, bipap, pyridostigmine, triggers, aminoglycosides
+scores: mgfa
+drugs: ivig, neostigmine, prednisolone, methylprednisolone, rocuronium, sugammadex, glycopyrrolate
+protocols: neuromuscular
+consent: plasma-exchange, intubation, central-line
+---
+Myasthenic crisis is weakness severe enough to need intubation or non-invasive ventilation, from failure of respiratory or bulbar muscles. [nc_mgconsensus,nc_oxford] The patient may look calm, because a weak face cannot show distress.
+
+# Triggers
+Ask about: [nc_oxford]
+- Infection, the commonest.
+- Surgery or pregnancy.
+- A recent start of high-dose corticosteroid.
+- Drugs: aminoglycosides, fluoroquinolones, macrolides, magnesium and beta blockers.
+- Missed doses of treatment.
+
+# Breathing
+Measure vital capacity often. Bilevel non-invasive ventilation early can avoid intubation in patients without severe bulbar weakness or hypercapnia, with close monitoring for failure. [nc_oxford] Intubate if vital capacity falls below about 15 to 20 mL/kg, if the patient tires, or if secretions cannot be cleared. Use a small dose of rocuronium, with sugammadex to reverse it.
+
+# Rapid treatment
+Plasma exchange and immunoglobulin were comparably effective in a randomised trial of worsening myasthenia. [nc_barth,nc_mgconsensus]
+
+Table: Which one? [nc_mgconsensus,nc_oxford]
+| | Plasma exchange | Immunoglobulin |
+| Speed | Perhaps faster; often preferred in severe crisis | A few days |
+| Needs | Large venous access, trained staff | A peripheral line |
+| Avoid with | Sepsis, unstable circulation | Kidney failure, recent thrombosis, IgA deficiency |
+
+# Other drugs
+- Pyridostigmine: many units stop or reduce it during ventilation to limit secretions, and restart it during weaning. [nc_oxford]
+- Corticosteroid: start or increase it together with rapid treatment. A high dose on its own can cause a transient worsening in the first days. [nc_mgconsensus]
+- Treat the infection, but choose an antibiotic that does not weaken the patient further.
+
+Before discharge, give the patient a written list of drugs to avoid.
+
+# Common mistakes
+- Starting high-dose prednisolone alone in a patient on the edge of crisis without rescue therapy.
+- Prescribing an aminoglycoside or fluoroquinolone for the precipitating infection without considering alternatives.
+
+verify: Holding pyridostigmine during ventilation and BiPAP criteria vary by unit and come from textbook teaching.
+
+=== nc-spinal-cord-injury-icu
+title: Acute spinal cord injury in the ICU
+area: Spinal cord injury
+summary: MAP targets, respiratory failure, neurogenic versus spinal shock, steroids, surgical timing and autonomic dysreflexia.
+keywords: spinal cord injury, sci, map target, neurogenic shock, spinal shock, autonomic dysreflexia, methylprednisolone, nascis, stascis, bulbocavernosus
+scores: frankel, nexus, slic, tlics, mrc
+drugs: noradrenaline, methylprednisolone, enoxaparin, suxamethonium
+protocols: steroids, vte-neuro
+consent: spine-fracture-fixation, cvj-fixation, tracheostomy, urinary-catheter
+---
+# Circulation
+Cord perfusion depends on blood pressure. The two guidelines differ:
+- American guideline of 2013 (AANS/CNS): mean arterial pressure 85 to 90 mmHg for the first 7 days. [nc_aanssci13]
+- AO Spine/Praxis guideline of 2024: at least 75 to 80 mmHg, and not above 90 to 95 mmHg, for 3 to 7 days. [nc_aospine24]
+
+Neurogenic shock follows injury above about T6. Loss of sympathetic tone causes hypotension with bradycardia and warm skin. Treat it with fluid, noradrenaline, and atropine for symptomatic bradycardia. [nc_oxford]
+
+! Hypotension after trauma is haemorrhage until proved otherwise, even with a cord injury and a slow pulse.
+
+Spinal shock is a different thing. It is the transient loss of reflexes and tone below the lesion, and its end is marked by return of the bulbocavernosus reflex. [nc_ditunno,nc_oxford]
+
+# Breathing
+C3 to C5 supply the diaphragm, so a high cervical injury often needs early intubation. [nc_oxford] In lower cervical injuries, measure vital capacity several times a day, because the level can ascend and secretions build up. These patients breathe better lying flat than sitting. After 48 to 72 hours, avoid suxamethonium.
+
+# Surgery and corticosteroids
+STASCIS found that decompression within 24 hours was associated with greater odds of a two-grade improvement at 6 months. [nc_stascis]
+
+The 2013 American guideline recommended against methylprednisolone. AO Spine suggests that a 24-hour infusion, started within 8 hours, may be offered. [nc_aanssci13,nc_aospine24]
+
+# Autonomic dysreflexia
+It occurs with lesions at or above T6, usually after spinal shock ends. A stimulus below the lesion causes severe hypertension with bradycardia, and flushing and sweating above it. [nc_oxford]
+1. Sit the patient up and loosen clothing.
+2. Check the catheter for a kink or blockage. A full bladder is the usual cause.
+3. Check for faecal loading and pressure areas.
+4. If systolic pressure stays above 150 mmHg, give a short-acting drug such as a nitrate or captopril.
+
+# Common mistakes
+- Assuming hypotension in a trauma patient with SCI is neurogenic without excluding haemorrhage.
+- Using suxamethonium after the first 48 to 72 hours of SCI, which risks hyperkalaemia.
+
+verify: Neurogenic shock management, autonomic dysreflexia management and suxamethonium timing are from textbook teaching.
+
+=== nc-sodium-siadh-csw-di
+title: SIADH, cerebral salt wasting and diabetes insipidus
+area: Sodium and water
+summary: Telling SIADH from cerebral salt wasting, diagnosing and treating DI, and safe sodium correction in neuro patients.
+keywords: hyponatraemia, siadh, cerebral salt wasting, csw, diabetes insipidus, di, triphasic response, desmopressin, osmotic demyelination, hypernatraemia
+scores: osmolality
+drugs: hypertonic-saline, desmopressin, fludrocortisone, tolvaptan, sodium-chloride-oral, hydrocortisone
+protocols: sodium, di-siadh, electrolytes
+---
+Sodium disorders in neurosurgical patients are disorders of water. Before treating the number, decide whether the patient is dry, normal or overloaded.
+
+# Low sodium: SIADH or salt wasting?
+Table: The key difference is volume [nc_hypona14,nc_oxford]
+| | SIADH | Cerebral salt wasting |
+| Volume | Normal | Low |
+| Urine osmolality | Above 100 mOsm/kg | Above 100 mOsm/kg |
+| Urine sodium | Above 30 mmol/L | Above 30 mmol/L, often much higher |
+| Balance | Neutral or positive | Negative |
+| Treatment | Restrict fluid | Replace salt and water |
+
+SIADH also requires normal thyroid and adrenal function and no diuretic. [nc_hypona14] Whether salt wasting is a separate disease is still debated, but the difference in volume matters every day.
+
+! After subarachnoid haemorrhage, do not restrict fluid, whichever diagnosis you favour. Use hypertonic saline and fludrocortisone. [nc_ahasah23,nc_oxford]
+
+# Correcting it
+For severe symptoms such as seizures or coma, the European guideline (2014) advises 150 mL of 3% saline over 20 minutes, repeated until sodium has risen by about 5 mmol/L. [nc_hypona14]
+
+Then slow down, to avoid osmotic demyelination: no more than 10 mmol/L in the first 24 hours, and 8 mmol/L in each 24 hours after that. American experts advise lower limits in patients at high risk, such as those with alcohol misuse, malnutrition or low potassium. [nc_hypona14,nc_verbalis13]
+
+# High sodium: diabetes insipidus
+It follows pituitary surgery, head injury or brain death. Suspect it with more than 250 to 300 mL of dilute urine an hour for 2 hours or more, and a rising sodium. Replace water and give desmopressin. [nc_oxford] Exclude mannitol, a high glucose and a simple fluid load first.
+
+After pituitary surgery the response may have three phases: diabetes insipidus, then SIADH as stored hormone leaks out, then permanent diabetes insipidus. [nc_oxford] Regular desmopressin during the second phase causes dangerous hyponatraemia, so give each dose only when needed.
+
+# Common mistakes
+- Fluid-restricting a hyponatraemic patient after SAH.
+- Calling polyuria DI while the patient is receiving mannitol.
+
+verify: DI urine output and urine osmolality thresholds vary between units and are from textbook teaching.
+verify: Features distinguishing CSW from SIADH are from textbook teaching; the existence of CSW as a separate entity is debated.
+
+=== nc-brainstem-death-india
+title: Brain-stem death certification in India
+area: Brain-stem death and organ donation
+summary: Preconditions, exclusions, clinical tests, apnoea test and the legal requirements of India's Transplantation of Human Organs and Tissues Rules.
+keywords: brain stem death, brain death, thoa, form 10, apnoea test, board of medical experts, dnc, death by neurologic criteria, ancillary tests
+scores: gcs, pupils
+consent: doppler, eeg, dsa
+---
+In India the diagnosis has both a clinical and a legal form. The Transplantation of Human Organs and Tissues Act and the 2014 Rules set out who may certify and how.
+
+# Who certifies
+Form 10 is signed by a board of four: [nc_thoarules]
+1. The medical administrator in charge of the hospital.
+2. An authorised specialist from the approved panel.
+3. A neurologist or neurosurgeon.
+4. The medical officer treating the patient.
+
+If no neurologist or neurosurgeon is available, a surgeon, physician, anaesthetist or intensivist from the approved panel may take that place. [nc_thoarules] No member of the transplant team may take part.
+
+# Before testing
+There must be an established cause of irreversible brain damage. Exclude: [nc_thoarules]
+- Alcohol, sedatives and other depressant drugs.
+- Neuromuscular blockers.
+- Primary hypothermia.
+- Hypovolaemic shock.
+- Metabolic and endocrine disorders.
+
+The American consensus guideline of 2023 asks for a core temperature of at least 36 °C, a systolic pressure of at least 100 mmHg and a mean arterial pressure of at least 75 mmHg. [nc_aan23] The World Brain Death Project (2020) accepts a mean arterial pressure of 60 mmHg, so say which you are quoting. [p4_wbdp]
+
+# Clinical tests
+Confirm deep coma, no motor response in cranial nerve territory to central pain, and absence of these reflexes: [nc_thoarules,nc_aan23]
+- Pupillary light and corneal.
+- Oculocephalic and caloric.
+- Gag and cough.
+
+# Apnoea test
+1. Give 100% oxygen for at least 10 minutes, and start from a normal PaCO2. [nc_aan23]
+2. Disconnect the ventilator, with oxygen flowing into the trachea.
+3. Watch the chest and abdomen for 8 to 10 minutes and take a blood gas.
+4. Apnoea is confirmed when there is no effort, with a PaCO2 of at least 60 mmHg and at least 20 mmHg above baseline, and a pH below 7.30. [nc_aan23]
+
+Stop for hypotension, saturation below 85% or arrhythmia. [nc_aan23]
+
+# Repeat
+All tests are done twice, at least 6 hours apart in adults. The interval is longer in children, at the experts' discretion. [nc_thoarules] Ancillary tests are not mandatory in India, and help when the examination or the apnoea test cannot be completed. [nc_thoarules,nc_aan23]
+
+# Common mistakes
+- Testing while the patient still has sedatives, barbiturates or neuromuscular blockers on board.
+- Forgetting that a member of the transplant team cannot be on the certifying board.
+
+verify: The rule that transplant team members cannot certify is from the THOA framework; confirm wording.
+verify: The volume of ice-cold water for caloric testing varies between guidelines (often 50 mL).
+
+=== nc-organ-donor-management
+title: Physiology and management of the brain-dead organ donor
+area: Brain-stem death and organ donation
+summary: The physiological changes after brain-stem death and the ICU targets that keep organs viable.
+keywords: organ donor, donor management, brain death physiology, diabetes insipidus, hormone therapy, vasopressin, lung protective donor, autonomic storm
+drugs: vasopressin, desmopressin, noradrenaline, methylprednisolone, levothyroxine, insulin-regular
+protocols: di-siadh
+---
+Good donor care is intensive care for several future patients. The change of aim, from saving the brain to protecting the organs, happens only after certification and consent.
+
+# What happens to the body
+Herniation of the brainstem causes a surge of catecholamines, with hypertension, tachycardia and injury to the heart. Sympathetic tone then disappears, and vasodilation and hypotension follow. [nc_kotloff,nc_oxford]
+
+Expect also: [nc_kotloff]
+- Central diabetes insipidus.
+- Hypothermia, as hypothalamic control is lost.
+- Coagulopathy.
+- Hyperglycaemia.
+- A systemic inflammatory response.
+
+# Goals
+The consensus of the critical care, chest and organ procurement societies in the United States (SCCM/ACCP/AOPO) supports: [nc_kotloff]
+- Careful restoration of volume.
+- A mean arterial pressure of at least 60 to 70 mmHg, with adequate urine output.
+- Vasopressin for vasoplegia. It also treats diabetes insipidus and spares catecholamines.
+- Desmopressin and free water, to keep sodium near normal. A high sodium has been linked to poorer function of the liver graft.
+- A corticosteroid, and thyroid hormone in an unstable donor or one with a poor ejection fraction.
+
+National protocols, including that of the National Organ and Tissue Transplant Organisation (NOTTO), may differ in detail.
+
+# Lungs
+In a randomised trial, tidal volumes of 6 to 8 mL/kg with PEEP and recruitment increased the number of lungs that were eligible and transplanted. [nc_mascia] Repeat recruitment after the apnoea test and after every disconnection.
+
+# Bedside routine
+Keep the temperature above 35 °C, glucose under 180 mg/dL and haemoglobin above 7 g/dL. Send blood group, HLA and virology early, and continue antibiotics and nursing care.
+
+# The family
+Separate the news of death from the request for donation. Use the word "death", explain why the heart still beats, and involve the transplant coordinator.
+
+# Common mistakes
+- Allowing hypernatraemia from untreated DI.
+- Running high catecholamine doses without considering vasopressin and volume status.
+
+verify: Specific MAP and urine output targets differ between consensus statements and national protocols, including NOTTO guidance; check locally.
+verify: Percentages quoted from the Mascia trial should be checked against the paper.
+
+=== nc-post-cardiac-arrest-prognostication
+title: Neuroprognostication after cardiac arrest (ERC-ESICM 2021)
+area: Prognostication
+summary: The multimodal algorithm for predicting poor outcome in comatose survivors of cardiac arrest, and temperature control.
+keywords: cardiac arrest, hypoxic ischaemic brain injury, prognostication, erc esicm 2021, nse, ssep n20, status myoclonus, malignant eeg, ttm2, temperature control
+scores: gcs, pupils, gos
+consent: eeg
+---
+The commonest mistake after cardiac arrest is to decide too early. Sedation, temperature control and shock hide recovery, and a pessimistic forecast fulfils itself once treatment is withdrawn. [nc_erc21]
+
+# When to assess
+The algorithm of the European Resuscitation Council and the European Society of Intensive Care Medicine (ERC-ESICM, 2021) applies at 72 hours or later, to a patient who is still comatose with a motor score of 3 or less. First exclude sedation, hypothermia, shock and metabolic disturbance. [nc_erc21]
+
+# Two or more of six
+Poor outcome is likely when at least two are present: [nc_erc21]
+1. Absent pupillary and corneal reflexes at 72 hours or more.
+2. Absent N20 waves on both sides on somatosensory evoked potentials.
+3. A highly malignant EEG after 24 hours: suppressed background or burst suppression.
+4. Neuron-specific enolase above 60 micrograms/L at 48 or 72 hours.
+5. Status myoclonus within 72 hours.
+6. Diffuse, extensive anoxic injury on CT or MRI.
+
+With fewer than two the outcome is indeterminate. Observe the patient and assess again. [nc_erc21] Never advise withdrawal on one predictor.
+
+# Myoclonus
+Status myoclonus is generalised and continuous for 30 minutes or more. Lance-Adams syndrome is action myoclonus in a patient who is waking up, and is compatible with a good recovery. An EEG separates them.
+
+# Temperature
+The TTM2 trial (2021) found no difference in mortality at 6 months between 33 °C and normothermia with active prevention of fever. [nc_ttm2] The 2021 guideline prevented fever above 37.7 °C for at least 72 hours. [nc_erc21] The 2025 edition lowered the limit to 37.5 °C, for 36 to 72 hours, so quote the newer figure. [p4_erc2025]
+
+# Meanwhile
+Treat seizures, keep PaCO2 normal and mean arterial pressure above 60 to 65 mmHg, and explain to the family from the first day why you are waiting.
+
+# Common mistakes
+- Using a single predictor to recommend withdrawal.
+- Confusing early myoclonus with status myoclonus or with Lance-Adams syndrome.
+
+verify: The six predictors are from the 2021 edition. Check the 2025 edition for changes to them before an exam.
+
+=== nc-sedation-analgesia-delirium
+title: Sedation, analgesia and delirium in neuro ICU
+area: Sedation, analgesia and delirium
+summary: Applying PADIS principles to brain-injured patients: analgesia first, sedation targets, choice of agent and delirium.
+keywords: padis, sedation, analgesia, delirium, rass, cam icu, propofol, dexmedetomidine, ketamine, midazolam, daily sedation interruption
+drugs: propofol, midazolam, dexmedetomidine, fentanyl, remifentanil, ketamine, haloperidol, quetiapine, morphine
+protocols: icu-sedation, delirium
+---
+In a general ICU the aim is an awake patient. In a neurological ICU sedation can be a treatment. Ask each day which of the two applies to this patient.
+
+# General principles
+The PADIS guideline (pain, agitation, delirium, immobility and sleep) of the Society of Critical Care Medicine advises: [nc_padis]
+- Treat pain first, and then sedate if still needed.
+- Aim for light sedation in most ventilated adults.
+- Use validated scales. The Richmond Agitation-Sedation Scale (RASS) runs from -5, unrousable, to +4, combative, with 0 alert and calm. [nc_rass]
+- Prefer propofol or dexmedetomidine to a benzodiazepine, which is linked with longer ventilation and more delirium.
+
+# When deep sedation is right
+Raised intracranial pressure, refractory status epilepticus and temperature control justify it. Move to light sedation only when they are controlled. [nc_sibicc19,nc_oxford]
+
+! Stopping sedation every day can provoke a dangerous surge of pressure in a patient with intracranial hypertension. Use a wake-up test selectively, and stop it if pressure rises. [nc_oxford]
+
+# Choosing the drug
+- Propofol: short-acting and lowers metabolism. Watch blood pressure, triglycerides and creatine kinase.
+- Midazolam: stable circulation, but accumulates and delays the examination.
+- Fentanyl or remifentanil: the basis of treatment for pain and tube intolerance.
+- Dexmedetomidine: useful during weaning. It can cause bradycardia.
+- Ketamine: with controlled ventilation and PaCO2 it has not been shown to raise pressure. [nc_oxford]
+
+# Delirium
+Look for a medical cause first. A new focal deficit, hydrocephalus or a non-convulsive seizure is easily mistaken for delirium.
+
+The 2025 update of PADIS makes no recommendation for or against treatment with antipsychotic drugs. The 2018 edition had suggested against their routine use. The update suggests enhanced mobilisation and rehabilitation, and melatonin. [nc_padis25,nc_padis] Glasses, hearing aids, daylight and familiar faces cost nothing.
+
+# Common mistakes
+- Applying light-sedation targets to a patient whose ICP is not yet controlled.
+- Mistaking new focal deficits or non-convulsive seizures for delirium.
+
+verify: The ketamine and ICP statement and the sedation choices for TBI are from textbook teaching.
+
+=== nc-neurotoxic-snakebite
+title: Neurotoxic snakebite envenomation
+area: Neurotoxic emergencies
+summary: Cobra and krait envenomation in India: clinical features, ASV dosing, the atropine-neostigmine test and ventilation.
+keywords: snakebite, neurotoxic envenomation, krait, cobra, asv, anti snake venom, neostigmine test, ptosis, 20wbct, big four
+drugs: neostigmine, glycopyrrolate, adrenaline, calcium-gluconate
+protocols: neuromuscular
+consent: intubation, tracheostomy
+---
+A young farmer who slept on the floor wakes before dawn with abdominal pain and drooping eyelids. Think of a krait, even if no bite mark can be found.
+
+# The snakes
+In India the spectacled cobra and common krait are mainly neurotoxic. Russell's viper and the saw-scaled viper mainly cause bleeding. [nc_whosnake]
+
+Table: Cobra and krait [nc_whosnake,nc_stgsnake]
+| | Cobra | Krait |
+| Bite | Painful, with local swelling | Often painless, at night |
+| Site of action | After the synapse | Before the synapse |
+| Neostigmine | May help | Usually fails |
+| Paralysis | Hours to days | Often prolonged |
+
+Ptosis is usually the first sign. Ophthalmoplegia, bulbar weakness, weak neck flexion and respiratory paralysis follow. [nc_whosnake,nc_stgsnake]
+
+# Antivenom
+India's standard treatment guideline (2017) gives 10 vials of polyvalent antivenom IV, repeated once after 1 hour if there is no improvement, to a maximum of 20 vials. The national action plan keeps these doses, with each infusion over 30 to 90 minutes. [nc_stgsnake,nc_napse] Have adrenaline ready. Children receive the same dose as adults. Do not wait for laboratory results when envenomation is clear.
+
+# Atropine and neostigmine
+For an adult: [nc_stgsnake]
+1. Atropine 0.6 mg IV, then neostigmine 1.5 mg IV.
+2. Measure the opening of the eyelids for an hour.
+3. If ptosis improves by at least 50%, give neostigmine 0.5 mg with atropine every 30 minutes for 5 doses.
+4. No response after 3 doses suggests a krait. Stop.
+
+# Breathing
+Bulbar or respiratory weakness needs early intubation and ventilation, with as little sedation and relaxant as possible. Wean when the patient can lift the head against gravity. [nc_stgsnake]
+
+! Deep paralysis with fixed pupils can look like brain death and still recover fully. Never diagnose brain death here. [nc_stgsnake] The patient may be awake, so speak to them and treat pain.
+
+# Common mistakes
+- Giving partial ASV doses or waiting for laboratory results before treating a clearly envenomed patient.
+- Assuming a bite without local swelling is harmless when it may be a krait.
+
+verify: ASV dosing practice varies between hospitals.
+
+=== nc-organophosphate-poisoning
+title: Organophosphate poisoning and the intermediate syndrome
+area: Neurotoxic emergencies
+summary: The cholinergic crisis, atropine titration, the role of oximes, and the intermediate syndrome and delayed neuropathy.
+keywords: organophosphate, op poisoning, atropine, pralidoxime, oxime, intermediate syndrome, opidn, cholinergic crisis, pesticide
+drugs: glycopyrrolate, midazolam, diazepam
+protocols: neuromuscular
+consent: intubation, tracheostomy
+---
+Organophosphates block acetylcholinesterase, and acetylcholine accumulates at muscarinic, nicotinic and central synapses. [nc_eddleston08] Patients die early from secretions in the airway and respiratory failure, and later from a weakness that nobody was watching for.
+
+# Clinical picture
+- Muscarinic: bronchorrhoea, bronchospasm, bradycardia, small pupils, salivation, vomiting and diarrhoea. [nc_eddleston08]
+- Nicotinic: fasciculation, weakness and paralysis. [nc_eddleston08]
+- Central: confusion, coma and seizures. [nc_eddleston08]
+
+# Atropine
+Give oxygen, protect yourself, and remove contaminated clothing. Then: [nc_eddleston08]
+1. Give 1.8 to 3 mg IV.
+2. Double the dose every 5 minutes until the patient is atropinised.
+3. Continue with an infusion, and examine every hour.
+
+The targets are: [nc_eddleston08]
+- A clear chest.
+- Heart rate above 80 a minute.
+- Systolic pressure above 80 mmHg.
+- Pupils no longer pinpoint.
+- Dry axillae.
+
+A clear chest matters most. Tachycardia is not a reason to stop, since it may come from hypoxia or hypovolaemia. Fever, confusion and absent bowel sounds mean too much atropine.
+
+# Oximes
+The benefit of pralidoxime is uncertain. A randomised trial in Sri Lanka found no improvement in mortality or in the need for ventilation. [nc_eddleston09] Treat seizures with a benzodiazepine.
+
+# Three phases
+Table: What to expect, and when [nc_senanayake,nc_eddleston08]
+| Phase | Time | Features |
+| Cholinergic crisis | First day | As above |
+| Intermediate syndrome | 24 to 96 hours | Weak neck flexors, proximal limbs, cranial nerves and breathing |
+| Delayed polyneuropathy | 2 to 3 weeks | Distal sensorimotor axonal neuropathy |
+
+Test neck flexion several times a day even when the patient seems better, because respiratory failure in the intermediate syndrome can be sudden.
+
+Avoid suxamethonium. Its action is greatly prolonged. [nc_eddleston08] After an intentional ingestion, arrange psychiatric care before discharge.
+
+# Common mistakes
+- Using heart rate alone as the atropine end point; tachycardia may be from hypoxia or hypovolaemia.
+- Missing the intermediate syndrome after early improvement.
+
+=== nc-tetanus
+title: Tetanus in the ICU
+area: Neurotoxic emergencies
+summary: Pathophysiology, clinical features, immunoglobulin, antibiotics, spasm control with magnesium and benzodiazepines, and autonomic instability.
+keywords: tetanus, tetanospasmin, trismus, risus sardonicus, opisthotonus, magnesium sulphate, tetanus immunoglobulin, metronidazole, autonomic instability, ablett
+drugs: magnesium-sulfate, metronidazole, diazepam, midazolam, vecuronium, atracurium
+consent: tracheostomy, perc-tracheostomy, intubation
+---
+Tetanospasmin travels along nerves to the spinal cord and brainstem, and blocks release of the inhibitory transmitters GABA and glycine. Rigidity and spasms are the result. [nc_tetanusrev] The toxin that is already bound cannot be removed, so the patient has to be supported for weeks until new synapses form.
+
+# Recognition
+The diagnosis is clinical. Trismus is the commonest first feature. Neck stiffness, dysphagia, risus sardonicus, generalised spasms and opisthotonus follow. [nc_tetanusrev] Consciousness is preserved. Touching the back of the throat with a spatula makes the jaw close instead of causing a gag. Exclude strychnine, dystonia from drugs, meningitis and dental infection.
+
+# Treatment
+1. Secure the airway early. Laryngeal spasm and a long illness usually make an early tracheostomy necessary. [nc_tetanusrev]
+2. Give human tetanus immunoglobulin, to neutralise the unbound toxin. The US Centers for Disease Control and Prevention advises one dose of 500 IU, which seems as effective as 3,000 to 6,000 IU. [nc_tetanusrev,nc_cdctet]
+3. Clean the wound, and give metronidazole. [nc_tetanusrev]
+4. Control spasms with benzodiazepines in high dose. Severe disease needs neuromuscular blockade and ventilation. [nc_tetanusrev]
+5. Add intravenous magnesium sulphate. In a randomised trial it reduced the need for other drugs to control spasms and autonomic instability, but not the need for ventilation. [nc_thwaites06]
+6. Vaccinate, at another site. The disease does not give immunity. [nc_tetanusrev]
+
+Nurse the patient in a quiet, dim room, because noise and touch trigger spasms.
+
+# Autonomic storms
+Hypertension with tachycardia alternates with hypotension and bradycardia. In ventilated patients this is a leading cause of death. [nc_tetanusrev] Deepen sedation, and use magnesium, morphine or dexmedetomidine.
+
+! Do not use a beta blocker alone. It has been associated with sudden cardiac death.
+
+# Common mistakes
+- Assuming recovery from tetanus gives immunity.
+- Treating autonomic storms with beta-blockers alone, which has been associated with sudden cardiac death.
+
+verify: The warning on beta-blockers alone is from textbook teaching.
+
+=== nc-meningitis-ventriculitis-icu
+title: Bacterial meningitis and healthcare-associated ventriculitis
+area: Neuro-infection
+summary: Empirical antibiotics, dexamethasone, when to scan before LP, and diagnosing and treating EVD-associated ventriculitis.
+keywords: meningitis, ventriculitis, evd infection, dexamethasone, ceftriaxone, vancomycin, intraventricular antibiotics, ct before lp, listeria
+drugs: ceftriaxone, vancomycin, ampicillin, dexamethasone, meropenem, cefepime, ceftazidime, colistin, aciclovir, linezolid
+protocols: meningitis
+consent: lumbar-puncture, evd, evd-removal
+---
+# Community-acquired bacterial meningitis
+Antibiotics should be running within an hour of arrival. The following is based on the guidelines of the European Society of Clinical Microbiology and Infectious Diseases (ESCMID, 2016) and the World Health Organization (2025).
+
+1. Take blood cultures.
+2. Give dexamethasone 10 mg IV with or just before the first antibiotic, then every 6 hours for 4 days. In adults it reduced unfavourable outcome and death, especially in pneumococcal disease. [nc_degans,nc_escmid16] Stop it if the CSF does not suggest bacterial infection. [nc_who_men25]
+3. Give ceftriaxone. Add vancomycin where penicillin-resistant pneumococcus is a concern, and ampicillin or amoxicillin for Listeria in older or immunocompromised patients. [nc_escmid16]
+4. Do the lumbar puncture.
+
+The WHO advises against routine glycerol and against fluid restriction. [nc_who_men25]
+
+A CT comes before the lumbar puncture in immunocompromise, known disease of the central nervous system, a new seizure, papilloedema, reduced consciousness or a focal deficit. Do not delay antibiotics for it. [nc_idsa04,nc_escmid16]
+
+In India also consider tuberculous and cryptococcal meningitis, scrub typhus, and viral encephalitis such as Japanese encephalitis. [nc_oxford]
+
+# Ventriculitis with a drain
+Diagnosis rests on the trend in CSF cells, glucose and protein, with culture. Blood in the ventricles alone changes these values, so compare with the baseline. [nc_idsa17] Do not sample the drain daily, because each sample can introduce infection.
+
+The 2017 guideline of the Infectious Diseases Society of America (IDSA) recommends: [nc_idsa17]
+- Vancomycin with cefepime, ceftazidime or meropenem.
+- Removal of the infected drain or shunt where possible.
+- Intraventricular antibiotics when systemic treatment fails, or when the organism needs a drug that enters CSF poorly.
+
+Table: Usual adult intraventricular doses [nc_idsa17,nc_ucd_ivt,nc_greenberg,v42_ema_colistin]
+| Drug | Dose, once a day |
+| Vancomycin | 5 to 20 mg, by ventricle size |
+| Gentamicin | 4 to 8 mg |
+| Amikacin | 30 mg |
+| Colistimethate | 125,000 IU |
+| Polymyxin B | 5 mg |
+
+Clamp the drain for 15 to 60 minutes after the dose. [nc_idsa17] Write colistin in international units. Products are labelled in different ways, and an error in milligrams can be tenfold.
+
+# Common mistakes
+- Delaying antibiotics for imaging or lumbar puncture.
+- Sampling an EVD daily, which increases infection risk.
+
+verify: The Indian differential list is from textbook teaching and local epidemiology.
+
+=== nc-temperature-brain-injury
+title: Fever and temperature control after brain injury
+area: General neuro ICU care
+summary: Why fever harms the injured brain and what trials of therapeutic hypothermia showed in TBI.
+keywords: fever, hyperthermia, temperature management, hypothermia, eurotherm, polar, normothermia, shivering, central fever
+drugs: paracetamol, magnesium-sulfate, dexmedetomidine, fentanyl
+protocols: icu-sedation
+---
+Prevent fever, and do not chase hypothermia. Trials of cooling have been disappointing, but nobody doubts that fever is harmful.
+
+# Why fever matters
+It raises the metabolic rate of the brain and intracranial pressure. It is associated with worse outcome after ischaemic stroke, subarachnoid and intracerebral haemorrhage, and head injury. [nc_oxford] Treating a core temperature above 38 °C is part of basic care for severe head injury in the SIBICC consensus. [nc_sibicc19]
+
+# Infection or central fever?
+Look for infection first: chest, urine, lines, wound, CSF, sinuses, and clots in the legs or lungs. [nc_oxford] Central fever is a diagnosis of exclusion. It is more likely early after a haemorrhage, with blood in the ventricles, and with a constant high temperature and negative cultures. Drug fever and transfusion are other causes.
+
+# How to cool
+1. Paracetamol by the clock.
+2. Surface cooling or a feedback device. A bladder or oesophageal probe gives the true core temperature.
+3. Prevent shivering, which raises demand and cancels the benefit. [nc_oxford] Warm the hands and face, then use magnesium, an opioid or dexmedetomidine, propofol, and a relaxant last.
+
+# Trials of hypothermia in head injury
+- Eurotherm3235 (2015): cooling to 32 to 35 °C, early, for a pressure above 20 mmHg, gave a worse functional outcome than standard care. [nc_eurotherm]
+- POLAR (2018): early prophylactic cooling did not improve outcome at 6 months. [nc_polar]
+
+What remains is mild hypothermia, 35 to 36 °C, as a third-tier option for refractory pressure. [nc_sibicc19] Rewarm slowly, by about 0.25 °C an hour or less, because rebound swelling occurs. Watch for infection, coagulopathy, arrhythmia and changes in potassium.
+
+# Common mistakes
+- Labelling fever as central without a full infection screen.
+- Cooling without controlling shivering.
+
+verify: The shivering protocol and fever physiology are from textbook teaching.
+
+=== nc-glucose-nutrition-vte
+title: Glucose control, nutrition and VTE prophylaxis in neuro ICU
+area: General neuro ICU care
+summary: Glucose targets, timing of feeding, and when to start chemical thromboprophylaxis after brain or spinal injury.
+keywords: glucose control, nice sugar, hyperglycaemia, nutrition, enteral feeding, vte prophylaxis, dvt, enoxaparin, heparin, ipc, clots 3
+drugs: insulin-regular, glucose-iv, enoxaparin, heparin
+protocols: vte-neuro, prophylaxis
+---
+Three routine subjects that decide outcome as surely as any procedure. Check all of them on every round.
+
+# Glucose
+Keep it at about 140 to 180 mg/dL. In NICE-SUGAR, intensive control (81 to 108 mg/dL) increased mortality compared with a target of 180 mg/dL or less. [nc_nicesugar] In SHINE, a target of 80 to 130 mg/dL after ischaemic stroke did not improve outcome and caused more severe hypoglycaemia. [nc_shine] The injured brain suffers from low glucose before the blood test looks alarming.
+
+# Feeding
+- Start enteral feeding within 48 hours if the patient cannot eat, and build up gradually. This is the advice of the European Society for Clinical Nutrition and Metabolism (ESPEN). [nc_espen19]
+- After head injury, reach basal caloric needs by day 5, and by day 7 at the latest, according to the fourth edition of the Brain Trauma Foundation guideline. [nc_btf4]
+
+Raise the head of the bed, and place an orogastric tube if the skull base may be fractured.
+
+# Venous thromboembolism
+Start intermittent pneumatic compression on admission. In CLOTS 3 it reduced deep vein thrombosis in immobile patients with stroke, and it is recommended for neurocritical patients, including those with intracerebral haemorrhage. [nc_clots3,nc_ncsvte] Graduated stockings alone do not work.
+
+Table: When to start heparin, from the Neurocritical Care Society guideline [nc_ncsvte]
+| Condition | Start |
+| Head injury | 24 to 48 hours |
+| Intracerebral haemorrhage | Within 48 hours, once stable |
+| Craniotomy | Within 24 hours |
+| Aneurysmal haemorrhage | Within 24 hours of securing the aneurysm |
+| Spinal cord injury | Within 72 hours, if there is no active bleeding |
+
+In every case a stable CT comes first. Low-molecular-weight heparin or unfractionated heparin may be used. Write the planned start time in the notes, because the commonest error is simply to forget.
+
+# Common mistakes
+- Chasing normoglycaemia with insulin infusions that cause hypoglycaemia.
+- Withholding all VTE prophylaxis for days because of a stable haematoma.
+
+verify: The statement that stockings alone do not work rests on the CLOTS 1 trial, which is not cited here.

@@ -1,30 +1,25 @@
 """Insula Neuro Score — Exam & viva topics.
 Writes app/assets/content/exam.json from one module per specialty (neurology.py, neurosurgery.py,
-neuroanaesthesia.py, neurocritical.py). Each module defines SPECIALTY, SOURCES and TOPICS (schema below).
+neuroanaesthesia.py, neurocritical.py), which defines SPECIALTY and SOURCES, and the notes in notes/.
 Run: python3 content_src/exam/build_exam.py   (validates; exits 1 on any problem)
 
-Topic schema:
-  {"id": "kebab-case, unique across all specialties",
-   "area": "sub-heading inside the specialty, e.g. 'Stroke' or 'Spine'",
-   "title": "short title",
-   "summary": "one sentence: what the examiner wants you to know",
-   "keywords": ["search words, abbreviations, synonyms"],
-   "points": [{"text": "one key fact, a full sentence", "src": ["source ids"]}],      # 4-10
-   "viva": [...],   # old self-test questions; still validated if present but no longer written to exam.json
-   "pitfalls": ["common mistakes in exams or on the ward"],     # optional
-   "verify": ["points that rest on general teaching, to check"],  # optional
-   "related": {"scores": [...], "drugs": [...], "protocols": [...], "consent": [...]}}   # optional, ids in the app
+The notes themselves are articles in notes/<specialty>.txt (format: content_src/article.py). Each note starts with a line
+`=== id` (kebab-case, unique across all specialties), then the header:
+  title, area (the sub-heading inside the specialty), summary (one sentence), keywords (comma separated),
+  and optional links to the app's own pages: scores, drugs, protocols, consent (comma separated ids)
+then `---` and the body. Sources come from the SOURCES of the four modules, or from the protocols' own list.
 """
 import importlib, json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, "..", "..")
 OUT = os.path.join(ROOT, "app", "assets", "content", "exam.json")
-sys.path.insert(0, HERE)
+sys.path[:0] = [HERE, os.path.join(HERE, ".."), os.path.join(HERE, "..", "drugs")]
+import article
 MODULES = ["neurology", "neurosurgery", "neuroanaesthesia", "neurocritical"]
-VERSION = "2026-12-18"
+VERSION = "2026-12-30"
 DISCLAIMER = ("Revision notes for exams and vivas, drawn from the cited guidelines, trials and textbooks. "
-              "Not a protocol: follow current guidelines and your hospital's policy. Pending independent clinical review.")
+              "A sentence without a reference number is standard teaching. Not a protocol: follow current guidelines and your hospital's policy. Pending independent clinical review.")
 ID = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 errors = []
 
@@ -54,47 +49,57 @@ def text_ok(s, where, lo=8):
         need("\u2014" not in s, f"{where}: use no em dash")
 
 
+RELATED = ("scores", "drugs", "protocols", "consent")
+MIN_WORDS = 150
+
+
+def notes(mod):
+    """(id, meta, body, verify, used sources) for each note of one specialty, in the order of the file"""
+    raw = open(os.path.join(HERE, "notes", mod + ".txt"), encoding="utf-8").read()
+    parts = re.split(r"^=== (\S+)\n", raw, flags=re.M)
+    need(not parts[0].strip(), f"notes/{mod}.txt: text before the first note")
+    for tid, body in zip(parts[1::2], parts[2::2]):
+        yield (tid,) + article.parse(body, f"{mod}/{tid}")
+
+
 def build(only=None):
-    K = known_ids(); specs, topics, sources, seen = [], [], {}, set()
+    import protocol_pages
+    K = known_ids(); specs, topics, sources, seen, titles = [], [], dict(protocol_pages.SOURCES), set(), set()
     for mod in MODULES:
-        if not os.path.exists(os.path.join(HERE, mod + ".py")): continue
-        if only and mod != only: continue
-        m = importlib.import_module(mod)
-        sp = m.SPECIALTY; need(ID.match(sp["id"]) and sp.get("name"), f"{mod}: SPECIALTY needs id and name")
-        for sid, cit in m.SOURCES.items():
+        for sid, cit in importlib.import_module(mod).SOURCES.items():
             need(ID.match(sid.replace("_", "-")), f"{mod}: bad source id {sid}")
-            need(sid not in sources or sources[sid] == cit, f"{mod}: source id {sid} reused with different text")
+            need(sources.get(sid, cit) == cit, f"{mod}: source id {sid} reused with different text")
             text_ok(cit, f"{mod} source {sid}", 20); sources[sid] = cit
+    for mod in MODULES:
+        if only and mod != only: continue
+        sp = importlib.import_module(mod).SPECIALTY; need(ID.match(sp["id"]) and sp.get("name"), f"{mod}: SPECIALTY needs id and name")
         areas = []
-        for t in m.TOPICS:
-            w = f"{mod}/{t.get('id')}"
-            need(ID.match(t.get("id", "")), f"{w}: bad id"); need(t["id"] not in seen, f"{w}: duplicate id"); seen.add(t["id"])
-            for f in ("area", "title", "summary"): text_ok(t.get(f), f"{w}.{f}", 3)
-            need(set(t) <= {"id", "area", "title", "summary", "keywords", "points", "viva", "pitfalls", "verify", "related"}, f"{w}: unknown keys {set(t) - {'id','area','title','summary','keywords','points','viva','pitfalls','verify','related'}}")
-            need(isinstance(t.get("keywords"), list), f"{w}: keywords list")
-            pts, vv = t.get("points", []), t.get("viva", [])
-            need(3 <= len(pts) <= 12, f"{w}: needs 3-12 points"); need(len(vv) <= 10, f"{w}: at most 10 viva questions")
-            used = set()
-            for i, p in enumerate(pts):
-                text_ok(p.get("text"), f"{w}.points[{i}]"); need(p.get("src"), f"{w}.points[{i}]: no source"); used |= set(p.get("src", []))
-            for i, v in enumerate(vv):
-                text_ok(v.get("q"), f"{w}.viva[{i}].q"); text_ok(v.get("a"), f"{w}.viva[{i}].a"); need(v.get("src"), f"{w}.viva[{i}]: no source")
-                for s_ in v.get("src", []): need(s_ in sources, f"{w}.viva[{i}]: unknown source {s_}")
-            for i, x in enumerate(t.get("pitfalls", []) + t.get("verify", [])): text_ok(x, f"{w} pitfall/verify {i}")
+        for tid, meta, body, verify, used in notes(mod):
+            w = f"{mod}/{tid}"
+            need(ID.match(tid), f"{w}: bad id"); need(tid not in seen, f"{w}: duplicate id"); seen.add(tid)
+            need(set(meta) <= {"title", "area", "summary", "keywords"} | set(RELATED), f"{w}: unknown header {set(meta)}")
+            for f in ("area", "title", "summary"): text_ok(meta.get(f), f"{w}.{f}", 3)
+            need(meta.get("title") not in titles, f"{w}: title already used"); titles.add(meta.get("title"))
+            text = article.words(body)
+            need(sum(len(x.split()) for x in text) >= MIN_WORDS, f"{w}: under {MIN_WORDS} words")
+            need(used, f"{w}: no source")
+            for x in [y.strip(" |").replace(" |  | ", " | | ") for y in text] + verify: text_ok(x, f"{w} '{x[:40]}'", 1)
             for s in used: need(s in sources, f"{w}: unknown source {s}")
-            low = [p["text"].lower() for p in pts]
-            need(len(set(low)) == len(low), f"{w}: repeated point")
-            for kind, ids in (t.get("related") or {}).items():
-                need(kind in K, f"{w}: related kind {kind}")
-                for x in ids:
-                    need(not K.get(kind) or x in K[kind], f"{w}: related {kind} id '{x}' is not in the app")
-            t = dict(t); t.pop("viva", None); t["specialty"] = sp["id"]; t["src"] = sorted(used); topics.append(t)
+            t = {"id": tid, "specialty": sp["id"], "area": meta.get("area"), "title": meta.get("title"), "summary": meta.get("summary"),
+                 "keywords": [k.strip() for k in meta.get("keywords", "").split(",") if k.strip()], "body": body, "src": used}
+            if verify: t["verify"] = verify
+            rel = {}
+            for kind in RELATED:
+                ids = [x.strip() for x in meta.get(kind, "").split(",") if x.strip()]
+                for x in ids: need(not K.get(kind) or x in K[kind], f"{w}: related {kind} id '{x}' is not in the app")
+                if ids: rel[kind] = ids
+            if rel: t["related"] = rel
+            topics.append(t)
             if t["area"] not in areas: areas.append(t["area"])
         specs.append({"id": sp["id"], "name": sp["name"], "blurb": sp.get("blurb", ""), "areas": areas, "essentials": essentials(sp["id"], K)})
-    used_src = set()
-    for t in topics: used_src |= set(t["src"])
-    sources = {k: v for k, v in sources.items() if k in used_src}
-    return {"version": VERSION, "disclaimer": DISCLAIMER, "essentials_note": ESSENTIALS_NOTE, "specialties": specs, "sources": sources, "topics": topics}
+    used_src = {s for t in topics for s in t["src"]}
+    return {"version": VERSION, "disclaimer": DISCLAIMER, "essentials_note": ESSENTIALS_NOTE, "specialties": specs,
+            "sources": {k: v for k, v in sources.items() if k in used_src}, "topics": topics}
 
 
 ESSENTIALS_NOTE = ("Most asked first. The order is an editorial reading of the NMC and NBE curricula, question banks and standard textbooks "

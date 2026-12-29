@@ -1,0 +1,1413 @@
+=== nl-lesion-localisation
+title: Lesion localisation and gait
+area: Localisation and examination
+summary: Decide where the lesion is before what it is, using UMN and LMN signs, sensory patterns, gait and time course.
+keywords: localisation, localization, umn, lmn, upper motor neuron, lower motor neuron, gait, romberg, foot drop, spasticity, rigidity
+scores: mrc, dtr, plantar, clonus, mas
+consent: emg-ncs
+---
+Every neurological diagnosis answers two questions in order: where is the lesion, and what is it? Examiners listen for that order. Name one level first, support it with two or three signs, and only then discuss the cause. The levels run from the cerebral hemisphere through the brainstem, cerebellum and spinal cord to the root, plexus, peripheral nerve, neuromuscular junction and muscle. [nl_bradley,nl_adams]
+
+# Upper or lower motor neurone
+Table: Signs of the two kinds of weakness [nl_bradley]
+| | Upper motor neurone | Lower motor neurone |
+| Pattern | Pyramidal: arm extensors, leg flexors | One root, nerve or segment |
+| Bulk | Preserved | Wasted, with fasciculations |
+| Tone | Increased (spastic) | Reduced |
+| Reflexes | Brisk, with clonus | Reduced or absent |
+| Plantar | Extensor | Flexor or absent |
+
+An acute, severe lesion of the cord or brain breaks this rule at first. The limbs may be flaccid and areflexic from spinal or cerebral shock, and spasticity appears only over days to weeks. [nl_adams]
+
+# Clues to the level
+- A crossed syndrome places the lesion in the brainstem. The cranial nerve deficit is on the side of the lesion and marks its height, and the hemiparesis or sensory loss is on the other side. [nl_bradley]
+- Aphasia, neglect, a visual field defect or cortical sensory loss points to the cerebral hemisphere. [nl_bradley,nl_adams]
+- A sensory level, upper motor neurone signs on both sides and early bladder symptoms point to the spinal cord. [nl_bradley,nl_adams]
+- Fatigable ocular, bulbar and proximal weakness with normal sensation and reflexes suggests the neuromuscular junction. [nl_bradley]
+- Symmetrical proximal weakness with preserved reflexes and no sensory loss suggests a myopathy. [nl_bradley]
+
+# What the gait tells you
+Watch the patient walk before you examine them on the bed. [nl_bradley,nl_adams]
+- Spastic and scissoring: cord disease, or pyramidal disease on both sides.
+- Broad-based: cerebellar disease.
+- Stamping, with a positive Romberg test: sensory ataxia.
+- Shuffling, with reduced arm swing: parkinsonism.
+- Waddling: proximal myopathy.
+- High-stepping: foot drop.
+- Magnetic, with feet that seem stuck to the floor: normal pressure hydrocephalus or frontal lobe disease.
+
+# From site to cause
+The time course suggests the pathology once the site is known. Sudden onset favours a vascular cause, subacute onset an inflammatory or infective one, and slow progression a degenerative disease or a tumour. [nl_adams]
+
+# Common mistakes
+- Calling every foot drop a peroneal palsy without testing foot inversion and hip abduction.
+- Reading flaccid areflexic legs in acute cord compression as a lower motor neuron lesion and delaying spinal imaging.
+
+verify: Gait patterns and time-course reasoning are from general textbook teaching.
+
+=== nl-cranial-nerve-palsies
+title: Cranial nerve palsies: III, IV, VI and VII
+area: Localisation and examination
+summary: Recognise ocular motor palsies, know when a third nerve palsy is an emergency and how to treat Bell's palsy.
+keywords: third nerve palsy, oculomotor, trochlear, abducens, sixth nerve, facial palsy, bell's palsy, ramsay hunt, cavernous sinus, diplopia, false localising
+scores: hb, pupils
+drugs: prednisolone, aciclovir
+---
+Double vision and facial weakness are common short cases. The examiner wants the nerve identified, the dangerous cause named, and a plan that matches the urgency.
+
+# Third nerve
+A complete palsy causes ptosis and an eye that rests down and out. When the parasympathetic fibres are involved, the pupil is dilated and does not react. [nl_liu] These fibres run on the surface of the nerve, so compression reaches them early. Ischaemia, which damages the core of the nerve, usually spares them.
+
+! A painful third nerve palsy with an affected pupil is a posterior communicating artery aneurysm until CT angiography, MR angiography or catheter angiography excludes it. [nl_liu,nl_bradley]
+
+A microvascular palsy, in a patient with diabetes or hypertension, usually spares the pupil and recovers within about three months. Image the patient if it does not recover or if new signs appear. [nl_liu] The rule about the pupil holds only when the palsy is otherwise complete.
+
+# Fourth and sixth nerves
+Fourth nerve palsy causes vertical diplopia, worst on looking down and towards the nose, as in reading or walking downstairs. The head tilts away from the affected side. Head injury is the commonest acquired cause. [nl_liu]
+
+Sixth nerve palsy causes horizontal diplopia that is worse at distance and on looking towards the affected side. The nerve has a long intracranial course, so it can be a false localising sign of raised intracranial pressure. [nl_liu,nl_adams]
+
+# Seventh nerve
+An upper motor neurone lesion spares the forehead, because the upper face receives fibres from both hemispheres. A lower motor neurone lesion weakens the whole half of the face. [nl_bradley] In Bell's palsy, prednisolone started within 72 hours raised complete recovery at nine months from about 82% to 94%. Aciclovir alone did not help. [nl_sullivan]
+
+# Several nerves together
+The combination gives the site. [nl_bradley,nl_liu]
+- Cavernous sinus: III, IV, VI, V1 and V2, with the sympathetic fibres.
+- Superior orbital fissure: III, IV, VI and V1.
+- Jugular foramen: IX, X and XI.
+
+Causes include tumour, tuberculosis and other infection, fungal disease of the sinuses, granulomatous disease and Tolosa-Hunt syndrome.
+
+# Common mistakes
+- Calling a third nerve palsy 'pupil sparing' when the ophthalmoplegia or ptosis is only partial; the pupil rule applies only to a complete palsy.
+- Missing an upper motor neuron facial weakness because the forehead moves.
+
+verify: Ramsay Hunt management and the cranial nerve groupings rest on textbook teaching.
+
+=== nl-brainstem-syndromes
+title: Brainstem syndromes and internuclear ophthalmoplegia
+area: Localisation and examination
+summary: Name the classic crossed syndromes by level, their arteries and the eye-movement signs.
+keywords: wallenberg, lateral medullary, weber, benedikt, millard-gubler, locked-in, parinaud, ino, mlf, one-and-a-half, dejerine
+scores: nihss, pcaspects, gcs
+consent: thrombectomy
+---
+One rule explains nearly all of these syndromes. The cranial nerve nuclei act on the same side, and the long motor and spinothalamic tracts serve the opposite side of the body. A lesion on one side of the brainstem therefore gives crossed signs, and the cranial nerve tells you the level.
+
+Table: The classic syndromes by level [nl_bradley,nl_adams]
+| Syndrome | Site | On the side of the lesion | On the other side |
+| Weber | Ventral midbrain | Third nerve palsy | Hemiparesis |
+| Benedikt | Midbrain, with the red nucleus | Third nerve palsy | Tremor or ataxia |
+| Millard-Gubler | Ventral pons | Sixth and seventh nerve palsy | Hemiplegia |
+| Lateral medullary (Wallenberg) | Vertebral or posterior inferior cerebellar artery | Facial pain and temperature loss, Horner's syndrome, limb ataxia, dysphagia and hoarseness | Loss of pain and temperature in the body |
+| Medial medullary | Anterior spinal or vertebral artery | Tongue palsy | Hemiparesis, loss of joint position and vibration sense |
+
+Vertigo is prominent in the lateral medullary syndrome, and limb weakness is absent. That absence is a favourite question. [nl_adams,nl_bradley]
+
+# Dorsal midbrain (Parinaud) syndrome
+Pressure on the tectum, typically from a pineal tumour or hydrocephalus, gives four signs: [nl_liu]
+- Upgaze palsy.
+- Pupils that react to near but poorly to light.
+- Convergence-retraction nystagmus.
+- Eyelid retraction.
+
+# Locked-in syndrome
+Basilar occlusion can infarct the ventral pons on both sides. The patient is conscious but cannot move or speak, and communicates by vertical eye movements and blinking. [nl_bradley,nl_adams] Ask every unresponsive patient with a suspected basilar occlusion to look up and down.
+
+# Internuclear ophthalmoplegia
+The lesion lies in the medial longitudinal fasciculus. The eye on the side of the lesion fails to adduct, the other eye shows nystagmus as it abducts, and convergence is usually preserved, which shows that the medial rectus itself works. [nl_liu] Think of multiple sclerosis in a young patient and infarction in an older one.
+
+# Common mistakes
+- Expecting limb weakness in Wallenberg syndrome; its absence is characteristic.
+- Declaring a basilar occlusion patient comatose without testing vertical eye movements to commands.
+
+=== nl-thrombolysis
+title: IV thrombolysis: eligibility, dosing and complications
+area: Stroke
+summary: Who gets alteplase or tenecteplase, within what window, at what dose, and how to manage bleeding and angioedema.
+keywords: thrombolysis, alteplase, tenecteplase, rtpa, ivt, ninds, ecass iii, wake-up stroke, dwi-flair mismatch, sich, angioedema
+scores: nihss, aspects, mrs, race, lams, sedan
+drugs: alteplase, tenecteplase, labetalol, nicardipine, tranexamic-acid
+protocols: cerebrovascular, bp-targets
+---
+Intravenous thrombolysis is judged on three things: whether the deficit is disabling, whether the time window is open, and whether bleeding risk forbids it. Know the two drugs, the trials and the list of absolute contraindications.
+
+# Drugs and doses
+- Alteplase 0.9 mg/kg (maximum 90 mg): 10% as a bolus over one minute and the rest over 60 minutes, within 4.5 hours of the time last known well. [nl_aha2019]
+- Tenecteplase 0.25 mg/kg (maximum 25 mg) as a single bolus. It was non-inferior to alteplase in the AcT trial, and the 2026 American Heart Association stroke guideline accepts either drug within 4.5 hours. [nl_act,nl_aha2026]
+
+Only a non-contrast CT and a blood glucose are essential beforehand in most patients. Blood pressure must be below 185/110 mmHg before treatment and below 180/105 mmHg for the next 24 hours. [nl_aha2019]
+
+# The trials
+Alteplase within 3 hours made patients at least 30% more likely to have little or no disability at 3 months in the NINDS trial. Symptomatic haemorrhage rose from 0.6% to 6.4%. [nl_ninds] ECASS III extended the window to 4.5 hours, with a good outcome in 52.4% against 45.2%. [nl_ecass3] In WAKE-UP, patients with an unknown time of onset benefited when MRI showed a DWI-FLAIR mismatch. The 2026 guideline supports treatment at 4.5 to 9 hours, or with unknown onset, when advanced imaging shows salvageable tissue. [nl_wakeup,nl_aha2026] PRISMS found no benefit in minor, non-disabling stroke, for which dual antiplatelet treatment is preferred. [nl_prisms,nl_aha2026]
+
+# When not to give it
+Absolute contraindications in the 2026 American Heart Association guideline: [nl_aha2026]
+- Haemorrhage, or extensive clear hypodensity, on CT.
+- Moderate to severe head injury within 14 days.
+- Intracranial or spinal surgery within 14 days, or spinal cord injury within 3 months.
+- Platelets below 100,000/mm3, or INR above 1.7.
+- Infective endocarditis or aortic arch dissection.
+- An intra-axial brain tumour.
+- Treatment with an anti-amyloid antibody, or amyloid-related imaging abnormalities.
+
+Relative contraindications are weighed case by case: [nl_aha2026,nl_aha2019]
+- A direct oral anticoagulant within 48 hours.
+- Stroke within 3 months.
+- Head injury or neurosurgery 14 days to 3 months ago.
+- Previous intracerebral haemorrhage.
+- Gastrointestinal bleeding within 21 days.
+
+The 2019 edition of the guideline treated most of these as reasons to withhold treatment, so say which edition you are quoting.
+
+# Common mistakes
+- Waiting for platelet count or coagulation results in a patient with no reason to suspect an abnormality.
+- Treating isolated sensory symptoms or other non-disabling deficits with thrombolysis.
+
+verify: The 2026 American Heart Association guideline was read from the association's summary; confirm exact wording and classes of recommendation against the full text.
+
+=== nl-thrombectomy
+title: Mechanical thrombectomy and the landmark trials
+area: Stroke
+summary: HERMES, DAWN, DEFUSE 3, large-core and basilar trials, and the selection criteria each used.
+keywords: thrombectomy, evt, lvo, hermes, dawn, defuse 3, select2, angel-aspect, attention, baoche, large core, basilar, mtici
+scores: aspects, pcaspects, mtici, collaterals, nihss, mrs, lams, race
+drugs: alteplase, tenecteplase
+protocols: cerebrovascular
+consent: thrombectomy, dsa
+---
+Thrombectomy is among the most effective treatments in neurology. For an occlusion of the internal carotid or middle cerebral artery within 6 hours, the HERMES pooled analysis of five trials found that 2.6 patients need treatment for one to improve by at least one point on the modified Rankin Scale. [nl_hermes] Eligible patients still receive intravenous thrombolysis first. [nl_aha2019,nl_aha2026]
+
+Table: Landmark trials to quote [nl_dawn,nl_defuse3,nl_select2,nl_angel,nl_attention,nl_baoche]
+| Trial | Patients | Finding |
+| DAWN | 6 to 24 h, deficit out of proportion to the infarct core | Functional independence at 90 days in 49% against 13% |
+| DEFUSE 3 | 6 to 16 h, core below 70 mL, mismatch ratio 1.8 or more, mismatch volume 15 mL or more | Modified Rankin score 0 to 2 in 45% against 17% |
+| SELECT2 and ANGEL-ASPECT | Large infarct cores | Better function, with more haemorrhage |
+| ATTENTION | Basilar occlusion within 12 h | Better function |
+| BAOCHE | Basilar occlusion at 6 to 24 h | Better function |
+
+# Who is treated now
+The 2026 American Heart Association guideline sets these criteria for the internal carotid artery and the M1 segment, in patients with a pre-stroke modified Rankin score of 0 to 1 and an NIHSS of 6 or more: [nl_aha2026]
+- Within 6 hours: ASPECTS 3 to 10. ASPECTS 0 to 2 is reasonable under the age of 80 without major mass effect.
+- At 6 to 24 hours: ASPECTS 6 or more, without a need for the DAWN or DEFUSE 3 imaging criteria. ASPECTS 3 to 5 is included under the age of 80 without major mass effect.
+
+The 2019 edition stopped at ASPECTS 6. [nl_aha2019]
+
+For the basilar artery, treatment is recommended within 24 hours when the pre-stroke score is 0 to 1, the NIHSS is 10 or more and the posterior circulation ASPECTS is 6 or more. With an NIHSS of 6 to 9 the benefit is not established. [nl_aha2026]
+
+A dominant proximal M2 occlusion within 6 hours is a reasonable target, although the benefit is uncertain. Thrombectomy is not recommended for a non-dominant M2, distal middle cerebral, anterior cerebral or posterior cerebral occlusion. [nl_aha2026]
+
+# Common mistakes
+- Stopping at 6 hours: imaging-selected patients benefit up to 24 hours.
+- Refusing thrombectomy to a large-core patient on ASPECTS alone without considering current evidence.
+
+verify: The note that BEST and BASICS were inconclusive rests on general knowledge, not a cited source in this module.
+
+=== nl-tia-secondary-prevention
+title: TIA and secondary prevention
+area: Stroke
+summary: Definition of TIA, dual antiplatelets, carotid surgery, anticoagulation timing in AF and intracranial stenosis.
+keywords: tia, abcd2, dapt, chance, point, nascet, endarterectomy, elan, sammpris, atrial fibrillation, statin, secondary prevention
+scores: abcd2, chadsvasc, chadsva, hasbled, toast, ocsp
+drugs: aspirin, clopidogrel, atorvastatin, heparin
+consent: cea, cas
+---
+A transient ischaemic attack is now defined by tissue and not by time. It is a transient episode of neurological dysfunction caused by focal ischaemia of the brain, spinal cord or retina, without acute infarction on imaging. [nl_easton] An event with a matching infarct is a stroke, even if it lasted ten minutes. The risk of a disabling stroke is greatest in the following days, so the work-up is an emergency.
+
+# Antiplatelet treatment
+- CHANCE gave clopidogrel with aspirin for 21 days, starting within 24 hours of a minor stroke (NIHSS 3 or less) or high-risk attack (ABCD2 score 4 or more). Stroke at 90 days fell from 11.7% to 8.2%. [nl_chance]
+- POINT gave the same drugs for 90 days, starting within 12 hours. Major ischaemic events fell from 6.5% to 5.0%, but major haemorrhage rose. [nl_point]
+
+A short course of 21 to 90 days is therefore recommended, followed by a single drug. [nl_point,nl_aha2021sp]
+
+# Carotid stenosis
+In NASCET, endarterectomy for symptomatic stenosis of 70 to 99% reduced ipsilateral stroke at two years from 26% to 9%. Operate within two weeks of the event if possible, because the benefit falls quickly with delay. [nl_nascet,nl_aha2021sp]
+
+# Atrial fibrillation
+Oral anticoagulation is indicated. ELAN found that an early start did no more harm than a later one. Early meant within 48 hours for a minor or moderate stroke, and day 6 or 7 for a major stroke. [nl_aha2021sp,nl_elan]
+
+# Intracranial stenosis and lipids
+For symptomatic stenosis of 70 to 99%, SAMMPRIS found intensive medical treatment better than stenting. It consisted of aspirin and clopidogrel for 90 days with strict control of blood pressure and LDL cholesterol. [nl_sammpris] In the Treat Stroke to Target trial, an LDL target below 70 mg/dL gave fewer major vascular events than a target of 90 to 110 mg/dL. [nl_tst]
+
+# Common mistakes
+- Continuing dual antiplatelets indefinitely after a minor stroke; the bleeding risk outweighs benefit beyond the first weeks.
+- Delaying carotid surgery for weeks in a fit patient with symptomatic severe stenosis.
+
+=== nl-cvt
+title: Cerebral venous thrombosis
+area: Stroke
+summary: Presentation, imaging signs, anticoagulation even with haemorrhage, and prognosis.
+keywords: cvt, cerebral venous sinus thrombosis, cvst, empty delta, cord sign, puerperal, iscvt, dabigatran
+drugs: heparin, enoxaparin, levetiracetam, acetazolamide
+protocols: vte-neuro
+---
+Thrombosis of the dural sinuses or cortical veins blocks venous outflow. Capillary pressure rises, and oedema, venous infarction and haemorrhage follow. CSF absorption falls too, so some patients have only the picture of raised intracranial pressure.
+
+# Presentation and causes
+Headache is the commonest symptom. Seizures, focal deficits, papilloedema and encephalopathy follow. [nl_iscvt,nl_aha_cvt] Two features should make you think of it: seizures early in a stroke-like illness, and an infarct that crosses arterial territories or contains blood.
+
+Risk factors to ask about: [nl_aha_cvt,nl_eso_cvt]
+- Pregnancy and the puerperium, and oral contraceptives.
+- Inherited or acquired thrombophilia.
+- Infection of the ear, sinuses, face or meninges.
+- Cancer.
+- Dehydration.
+
+# Imaging
+Plain CT may show a hyperdense sinus or a dense cortical vein (cord sign). CT with contrast may show an empty delta sign, where contrast outlines the clot in the superior sagittal sinus. A normal CT does not exclude the diagnosis. CT venography or MR venography confirms it. [nl_aha_cvt]
+
+# Treatment
+Give heparin, preferably low molecular weight heparin, even when the scan shows a haemorrhagic infarct caused by the thrombosis. [nl_eso_cvt,nl_aha_cvt] This surprises candidates, so be ready with the reason: the blood comes from venous congestion, and the anticoagulant treats its cause.
+
+Oral anticoagulation continues for 3 to 12 months. In RE-SPECT CVT, dabigatran had similar efficacy and safety to warfarin. [nl_respect_cvt,nl_aha_cvt] Decompressive surgery saves life in a patient with a large parenchymal lesion and impending herniation. [nl_eso_cvt]
+
+The outlook is better than for arterial stroke. In the ISCVT cohort about four in five patients had little or no disability at follow-up. [nl_iscvt]
+
+# Common mistakes
+- Withholding heparin because the CT shows blood.
+- Missing CVT in a postpartum woman with headache and seizures.
+
+verify: The ISCVT outcome summary (about four in five with mRS 0-1) should be checked against the paper's figures.
+
+=== nl-young-stroke
+title: Stroke in the young
+area: Stroke
+summary: The wider differential under 50, how to investigate, PFO, dissection and antiphospholipid syndrome.
+keywords: young stroke, pfo, patent foramen ovale, rope score, dissection, cadasil, fabry, antiphospholipid, moyamoya, rheumatic heart disease
+scores: toast
+drugs: aspirin, clopidogrel, heparin
+consent: dsa, moyamoya-edas
+---
+Stroke in the young usually means between 18 and 50 years. The ordinary vascular risk factors still matter, but the differential diagnosis is wider and often includes a cause that can be treated.
+
+# Causes to consider
+- Cervical artery dissection. [nl_bradley]
+- Cardioembolism, including paradoxical embolism through a patent foramen ovale. [nl_bradley]
+- Rheumatic heart disease, which remains important in India. [nl_bradley]
+- Moyamoya disease and vasculitis, including infarcts from tuberculous meningitis. [nl_bradley,nl_tbm_review]
+- Antiphospholipid syndrome and other prothrombotic states. [nl_bradley]
+- Cocaine, amphetamines and other drugs. [nl_bradley]
+- Genetic disorders. [nl_bradley]
+
+Investigate with imaging of the neck and intracranial vessels, echocardiography with a bubble study and prolonged cardiac monitoring. Add selected tests for antiphospholipid antibodies, vasculitis, HIV and syphilis. [nl_bradley]
+
+# Cervical artery dissection
+Neck pain or headache comes first, sometimes days before the stroke. Carotid dissection often causes Horner's syndrome on the same side. The CADISS trial found no difference between antiplatelet and anticoagulant treatment, and recurrent stroke was rare with both. [nl_cadiss]
+
+# Patent foramen ovale
+About a quarter of healthy adults have one, so finding it does not prove that it caused the stroke. The RoPE score estimates how likely that is. Younger age, no vascular risk factors and a cortical infarct give a higher score. [nl_rope] In the CLOSE trial, closure with antiplatelet treatment gave fewer recurrent strokes than antiplatelet drugs alone. The patients were aged 16 to 60 and had an atrial septal aneurysm or a large shunt. [nl_close]
+
+# Antiphospholipid syndrome
+In high-risk, triple-positive disease, rivaroxaban was inferior to warfarin in the TRAPS trial, so warfarin is preferred. [nl_traps]
+
+# Common mistakes
+- Closing every PFO found on echo without considering the RoPE score and the stroke pattern.
+- Using a DOAC in triple-positive antiphospholipid syndrome.
+
+verify: Rheumatic heart disease as a leading cause in India and the age cut-off for young stroke rest on general teaching.
+
+=== nl-epilepsy-classification
+title: Epilepsy definition, ILAE classification and the first seizure
+area: Epilepsy
+summary: The 2014 practical definition of epilepsy, the 2017 and 2025 seizure classifications of the International League Against Epilepsy, and whether to treat after one seizure.
+keywords: epilepsy definition, ilae 2017, ilae 2025, focal aware, focal to bilateral tonic-clonic, first seizure, unprovoked seizure, epilepsy syndrome, aetiology
+drugs: levetiracetam, lamotrigine, valproate
+consent: eeg
+---
+Candidates lose marks here by using old terms. Know the practical definition of epilepsy, the current names for seizures, and the argument for and against treatment after a single seizure.
+
+# When is it epilepsy?
+Epilepsy is diagnosed when any one of these is present: [nl_ilae2014def]
+- Two unprovoked seizures more than 24 hours apart.
+- One unprovoked seizure with a risk of recurrence of at least 60% over ten years.
+- An epilepsy syndrome.
+
+It is considered resolved when an age-dependent syndrome has been outgrown, or after ten years without seizures, the last five without medication. [nl_ilae2014def] A seizure within a week of a stroke or head injury, or during severe hyponatraemia, is an acute symptomatic seizure and not epilepsy.
+
+# Naming the seizure
+The 2017 classification of the International League Against Epilepsy (ILAE) starts with the onset: focal, generalised or unknown. Focal seizures are then described by awareness, and as motor or non-motor at onset. "Secondary generalised" became "focal to bilateral tonic-clonic". [nl_ilae2017sz]
+
+The 2025 ILAE update keeps these classes and adds "unclassified". It describes focal seizures by consciousness, meaning awareness together with responsiveness, instead of awareness alone. [nl_ilae2025]
+
+# Naming the epilepsy
+There are three levels: seizure type, epilepsy type and syndrome. At each level look for the cause in six groups: structural, genetic, infectious, metabolic, immune and unknown. [nl_ilae2017ep]
+
+# After a first unprovoked seizure
+The risk of another seizure is highest in the first two years, at 21 to 45%. Immediate treatment lowers it by about 35% over that time, but does not improve the chance of long-term remission. [nl_aan_first] The decision is therefore shared with the patient. Recurrence is more likely with: [nl_aan_first]
+- A previous brain injury or stroke.
+- Epileptiform discharges on the EEG.
+- A significant abnormality on imaging.
+- A first seizure during sleep.
+
+# Common mistakes
+- Calling a seizure within a week of a stroke, head injury or with severe hyponatraemia 'epilepsy'; acute symptomatic seizures are provoked.
+
+verify: The 2025 ILAE paper was summarised from a practical guide (Beniczky et al. Epileptic Disord 2025); confirm details against the position paper.
+
+=== nl-asm-choice-women
+title: Choosing an antiseizure medicine, including in women who can become pregnant
+area: Epilepsy
+summary: SANAD II, NICE first-line choices, valproate teratogenicity, contraception, folic acid and HLA testing.
+keywords: asm, aed, sanad ii, valproate, pregnancy, teratogenicity, eurap, lamotrigine, levetiracetam, contraception, folic acid, hla-b*1502, jme
+drugs: valproate, lamotrigine, levetiracetam, carbamazepine, oxcarbazepine, topiramate, phenytoin, lacosamide, brivaracetam, clobazam
+protocols: asm-prophylaxis
+---
+The choice of an antiseizure drug depends first on the seizure type and then on the person. In someone who could become pregnant, the second question carries as much weight as the first.
+
+# First choice by seizure type
+- Focal seizures: lamotrigine or levetiracetam. [nl_nice_epi] In SANAD II, lamotrigine was more effective than levetiracetam or zonisamide for newly diagnosed focal epilepsy. [nl_sanad2f]
+- Generalised tonic-clonic seizures: valproate for boys and men and for women who cannot become pregnant, and lamotrigine or levetiracetam for women and girls who can. [nl_nice_epi] SANAD II confirmed valproate as the most effective drug for generalised epilepsy, since levetiracetam failed to show non-inferiority. [nl_sanad2g]
+
+# Valproate
+In the EURAP registry, major malformations occurred in about 10% of pregnancies exposed to valproate, against about 3% with lamotrigine or levetiracetam. Exposure also impairs later cognition and development. [nl_eurap,nl_mhra_vpa] It is not used in women or girls who could become pregnant unless a pregnancy prevention programme is in place. [nl_mhra_vpa]
+
+The UK rules now go further. Nobody under 55, man or woman, starts valproate unless two specialists agree that no other treatment is effective or tolerated. [nl_mhra_vpa] Topiramate also needs a pregnancy prevention programme in women who could become pregnant. [nl_nice_epi]
+
+# Contraception and folic acid
+Carbamazepine, phenytoin and phenobarbital induce liver enzymes and make hormonal contraception less reliable. Oestrogen-containing contraceptives do the opposite to lamotrigine: they lower its level and can cause breakthrough seizures. [nl_nice_epi] Advise folic acid before conception, and never tell a pregnant woman to stop treatment suddenly, because a convulsion is dangerous for her and the baby.
+
+# HLA testing
+Carriers of HLA-B*15:02 should avoid carbamazepine and oxcarbazepine. The allele raises the risk of Stevens-Johnson syndrome and toxic epidermal necrolysis, and it is common in South and East Asia. [nl_cpic]
+
+# Common mistakes
+- Starting valproate in a young woman without discussing pregnancy and contraception.
+- Forgetting that the combined pill can drop lamotrigine levels and trigger breakthrough seizures.
+
+verify: High-dose folic acid (5 mg daily in NICE) and lamotrigine level changes in pregnancy should be checked against the NICE epilepsy guideline (NG217).
+verify: HLA testing practice in India varies with availability.
+
+=== nl-status-epilepticus
+title: Status epilepticus
+area: Epilepsy
+summary: Definitions with t1 and t2, the staged protocol, ESETT and RAMPART, and refractory status.
+keywords: status epilepticus, convulsive status, t1 t2, lorazepam, midazolam, esett, rampart, refractory status, super-refractory, ncse
+scores: stess, gcs
+drugs: lorazepam, midazolam, diazepam, levetiracetam, valproate, fosphenytoin, phenytoin, phenobarbital, lacosamide, propofol, thiopental, pentobarbital
+protocols: status, phenytoin-levels
+consent: eeg, intubation
+---
+Say the definition, then the clock. Marks are given for a timed sequence with correct doses, and lost for hesitation about the first drug.
+
+# Two time points
+The International League Against Epilepsy defines status by two times. After t1 the seizure is unlikely to stop by itself, and treatment starts. After t2 long-term injury may occur. [nl_trinka]
+
+Table: Time points by seizure type [nl_trinka]
+| Type | t1 | t2 |
+| Tonic-clonic | 5 min | 30 min |
+| Focal with impaired awareness | 10 min | More than 60 min |
+| Absence | 10 to 15 min | Unknown |
+
+# Step by step
+1. At 0 to 5 minutes, open the airway, give oxygen, check glucose and gain access. Give thiamine before glucose in alcohol dependence or malnutrition. [nl_aes_se,nl_efns_we]
+2. At 5 minutes, give a full dose of a benzodiazepine: lorazepam 0.1 mg/kg IV (maximum 4 mg, repeated once), midazolam 10 mg IM in a patient over 40 kg, or diazepam IV. [nl_aes_se]
+3. At 20 minutes, load a second drug: levetiracetam 60 mg/kg, fosphenytoin 20 mg PE/kg or valproate 40 mg/kg. [nl_esett]
+4. At 40 minutes, treat as refractory: intubate, monitor the EEG, and infuse midazolam, propofol or a barbiturate. [nl_shorvon,nl_bradley]
+
+Status that continues 24 hours or more after anaesthesia begins is super-refractory. [nl_shorvon]
+
+# The two trials
+In RAMPART, midazolam by autoinjector stopped seizures before arrival at hospital in 73.4%, against 63.4% with intravenous lorazepam. The reason was speed, since no cannula was needed. [nl_rampart] In ESETT, the three second-line drugs each worked in about half of patients, with no significant difference between them. [nl_esett]
+
+# Look for the cause
+Check glucose, sodium, calcium, drug levels and toxins, image the head, and do a lumbar puncture when infection is possible. [nl_aes_se]
+
+# Common mistakes
+- Under-dosing benzodiazepines, which is the commonest error and delays control.
+- Assuming a patient who has stopped jerking has stopped seizing; check EEG if they do not wake.
+
+=== nl-migraine
+title: Migraine: diagnosis, acute treatment and prevention
+area: Headache
+summary: ICHD-3 criteria, chronic migraine and medication overuse, acute and preventive drugs including CGRP antibodies.
+keywords: migraine, aura, ichd-3, chronic migraine, medication overuse headache, moh, triptan, cgrp, erenumab, botox, preempt, flunarizine
+drugs: sumatriptan, rizatriptan, propranolol, topiramate, amitriptyline, flunarizine, candesartan, erenumab, galcanezumab, onabotulinumtoxina, metoclopramide, prochlorperazine, naproxen, ibuprofen, paracetamol
+protocols: acute-migraine
+consent: botox
+---
+Migraine is diagnosed from the history. Learn the criteria well enough to take that history in two minutes, and know the point at which acute treatment becomes the cause of the headache.
+
+# Diagnostic criteria
+The International Classification of Headache Disorders (third edition, ICHD-3) requires at least five attacks lasting 4 to 72 hours. [nl_ichd3] Two of these four must be present:
+- Pain on one side.
+- Pulsating pain.
+- Moderate or severe pain.
+- Pain made worse by routine activity.
+
+With the headache there must also be nausea or vomiting, or both photophobia and phonophobia.
+
+An aura consists of fully reversible visual, sensory or speech symptoms that last 5 to 60 minutes each. They spread gradually over at least 5 minutes or follow one another. [nl_ichd3] That slow march separates it from a transient ischaemic attack, which begins suddenly.
+
+Chronic migraine means headache on 15 or more days a month for over three months, with migraine features on at least eight of those days. [nl_ichd3]
+
+# Medication overuse
+It develops with simple analgesics on 15 or more days a month, or triptans, opioids or combination analgesics on 10 or more. The treatment is to withdraw the drug. [nl_ichd3,nl_nice_headache]
+
+# Treatment
+For an attack, give an NSAID or paracetamol with an antiemetic, or a triptan alone or with an NSAID. Avoid opioids. [nl_nice_headache]
+
+For prevention, propranolol, topiramate, amitriptyline and candesartan are the usual choices, and flunarizine is widely used in India. Antibodies against CGRP are recommended after at least two oral drugs have failed. [nl_nice_headache,nl_ahs2021] In chronic migraine, the pooled PREEMPT trials showed fewer headache days with botulinum toxin type A, given as 155 units at 31 sites every 12 weeks. [nl_preempt]
+
+# Common mistakes
+- Prescribing triptans to a patient with coronary or cerebrovascular disease.
+- Missing medication overuse as the reason a preventive is not working.
+
+verify: Flunarizine use in India reflects local practice; it can cause depression and drug-induced parkinsonism.
+
+=== nl-cluster-tacs
+title: Cluster headache and other trigeminal autonomic cephalalgias
+area: Headache
+summary: Diagnosis of cluster headache, oxygen and triptans, verapamil prevention, and indomethacin-responsive TACs.
+keywords: cluster headache, tac, trigeminal autonomic cephalalgia, paroxysmal hemicrania, sunct, suna, hemicrania continua, indomethacin, oxygen, verapamil
+drugs: sumatriptan, prednisolone, lidocaine, topiramate
+---
+The trigeminal autonomic cephalalgias share two features: strictly one-sided pain around the eye, and autonomic signs on the same side. The length of an attack separates them.
+
+Table: Attack length and treatment [nl_ichd3,nl_cohen_o2,nl_efns_cluster]
+| Type | Each attack | How often | Treatment to name |
+| Cluster headache | 15 to 180 min | Every other day to 8 a day | Oxygen, sumatriptan injection, verapamil |
+| Paroxysmal hemicrania | 2 to 30 min | Many a day | Indometacin |
+| Hemicrania continua | Continuous | Continuous, with worse periods | Indometacin |
+| SUNCT and SUNA | 1 to 600 seconds | Many, often in runs | Lamotrigine |
+
+# Cluster headache
+The pain is severe and orbital, supraorbital or temporal, with lacrimation, nasal congestion, ptosis or miosis on that side. The patient paces or rocks, whereas a patient with migraine lies still. [nl_ichd3] The chronic form has attacks for a year or more without remission, or with remissions shorter than three months. [nl_ichd3]
+
+For an attack: [nl_cohen_o2,nl_efns_cluster]
+1. Give 100% oxygen at 12 L/min through a non-rebreathing mask for 15 minutes. In Cohen's trial 78% were free of pain at 15 minutes, against 20% with air.
+2. Or give sumatriptan 6 mg subcutaneously, the most effective drug. Nasal triptans are alternatives.
+
+For prevention, use verapamil, with an ECG as the dose rises because of heart block. Corticosteroids or an occipital nerve block cover the first weeks until it works. [nl_efns_cluster]
+
+# The indometacin-responsive headaches
+Paroxysmal hemicrania and hemicrania continua respond completely to indometacin. The response is part of their definition, so a trial of the drug is both a test and a treatment. [nl_ichd3]
+
+Image the brain, including the pituitary region, at a first presentation of any of these headaches.
+
+# Common mistakes
+- Giving oral triptans, which act too slowly for most cluster attacks.
+- Forgetting that many patients with cluster headache are women; the male predominance is less marked than once taught.
+
+verify: Routine MRI for TACs and the note on sex ratio rest on textbook teaching.
+
+=== nl-iih
+title: Idiopathic intracranial hypertension
+area: Headache
+summary: The Friedman diagnostic criteria, the Idiopathic Intracranial Hypertension Treatment Trial, protecting vision, and when to operate.
+keywords: iih, pseudotumor cerebri, benign intracranial hypertension, papilloedema, acetazolamide, iihtt, onsf, venous sinus stenting, friedman criteria
+drugs: acetazolamide, topiramate, furosemide
+consent: lumbar-puncture, lumbar-drain, onsf, vp-shunt
+---
+The patient is typically a young woman with obesity, headache, brief visual obscurations and a whooshing sound in the ears. The examiner wants a secure diagnosis and a plan to protect sight.
+
+# Diagnostic criteria
+Definite disease requires all of these (Friedman criteria, 2013): [nl_iih_crit]
+- Papilloedema.
+- A normal neurological examination, apart from cranial nerve abnormalities.
+- Normal brain imaging, without a mass, hydrocephalus or meningeal enhancement. Add venography in atypical patients to exclude venous thrombosis.
+- Normal CSF composition.
+- An opening pressure of 25 cm CSF or more in an adult. In a child the limit is 28 cm, or 25 cm if the child is not sedated and not obese.
+
+Without papilloedema, the diagnosis can be made when there is a sixth nerve palsy, or when three of these four imaging signs are present: [nl_iih_crit]
+- An empty sella.
+- Flattening of the back of the globe.
+- A distended subarachnoid space around the optic nerve.
+- Stenosis of the transverse sinus.
+
+Ask about tetracyclines, vitamin A derivatives and recent withdrawal of corticosteroids. [nl_iih_crit,nl_bradley]
+
+# Management
+The danger is permanent visual loss. Follow visual fields, the fundus and optical coherence tomography, not only the headache. [nl_iih_cons]
+
+Weight loss is the only treatment that modifies the disease. In the IIHTT trial, acetazolamide added to a weight-loss diet gave a modest improvement in the visual field in patients with mild visual loss. [nl_iih_cons,nl_iihtt]
+
+! Rapid visual loss needs surgery within days: CSF shunting, optic nerve sheath fenestration or venous sinus stenting. A lumbar drain protects vision meanwhile. [nl_iih_cons]
+
+# Common mistakes
+- Treating headache alone while visual fields quietly deteriorate.
+- Diagnosing IIH in a thin man or an older patient without venography and a careful search for another cause.
+
+=== nl-headache-red-flags
+title: Headache red flags and thunderclap headache
+area: Headache
+summary: SNNOOP10, the causes and work-up of thunderclap headache, and giant cell arteritis.
+keywords: red flags, snnoop10, thunderclap, subarachnoid haemorrhage, ottawa sah rule, rcvs, giant cell arteritis, gca, spontaneous intracranial hypotension, xanthochromia
+scores: ottawasah, hunthess, wfns, fisher, mfisher
+drugs: prednisolone, methylprednisolone, nimodipine
+consent: lumbar-puncture, temporal-artery-biopsy, dsa
+---
+Most headaches are primary. The skill being tested is to find the few that are not, and to match each warning sign to a disease and a test.
+
+# Warning signs
+The SNNOOP10 list can be learned in groups: [nl_snnoop]
+- From the history: sudden onset, onset after 50, a changed pattern, or cancer.
+- From the setting: fever or other systemic symptoms, immunosuppression, or pregnancy and the puerperium.
+- From the examination: a neurological deficit or papilloedema.
+- From the triggers: posture, sneezing, coughing or exertion.
+
+# Thunderclap headache
+The pain reaches its worst within a minute. Think of: [nl_ichd3,nl_bradley]
+- Subarachnoid haemorrhage.
+- Reversible cerebral vasoconstriction syndrome.
+- Cerebral venous thrombosis.
+- Cervical artery dissection.
+- Pituitary apoplexy.
+- Spontaneous intracranial hypotension.
+
+# Working up a possible subarachnoid haemorrhage
+1. Apply the Ottawa rule in an alert patient whose headache peaked within an hour. It was 100% sensitive, so it can identify who needs no further tests. [nl_perry_rule]
+2. Do a CT. Within six hours of onset, read by an experienced radiologist in a neurologically intact patient, it was 100% sensitive. [nl_perry_ct]
+3. After six hours, a normal CT is not enough. Do a lumbar puncture at least 12 hours after onset and look for xanthochromia. [nl_bradley,nl_nice_headache]
+4. If either test is positive, do CT angiography.
+
+# Giant cell arteritis
+Suspect it in anyone over 50 with a new headache and jaw claudication, scalp tenderness or visual symptoms. Start high-dose corticosteroid at once, because blindness is sudden and irreversible, and confirm afterwards by temporal artery ultrasound or biopsy. [nl_bsr_gca]
+
+# Common mistakes
+- Relying on a CT done more than six hours after onset to exclude subarachnoid haemorrhage.
+- Waiting for a biopsy before giving steroids in suspected giant cell arteritis.
+
+verify: The RCVS summary rests on textbook teaching.
+
+=== nl-gbs-cidp
+title: Guillain-Barre syndrome and CIDP
+area: Neuromuscular
+summary: Diagnosis, variants, IVIg or plasma exchange, predicting ventilation, and telling GBS from acute-onset CIDP.
+keywords: gbs, guillain-barre, aidp, aman, miller fisher, anti-gq1b, cidp, ivig, plasma exchange, 20-30-40 rule, egris, megos, albuminocytological dissociation
+scores: gbsds, egos, egris, mrcss, mrc
+drugs: ivig, enoxaparin, gabapentin
+protocols: neuromuscular
+consent: plasma-exchange, emg-ncs, lumbar-puncture, intubation, tracheostomy
+---
+These two diseases of the peripheral nerve are separated by time. Guillain-Barré syndrome reaches its worst within four weeks. Chronic inflammatory demyelinating polyradiculoneuropathy (CIDP) progresses for more than eight.
+
+# Recognising Guillain-Barré syndrome
+Weakness ascends quickly, is usually symmetrical and comes with reduced or absent reflexes, often after a respiratory or diarrhoeal illness. [nl_gbs10,nl_gbs_ean]
+
+CSF shows a raised protein with a normal cell count, but the protein may be normal in the first week. Nerve conduction studies separate the demyelinating form (AIDP) from the axonal forms (AMAN and AMSAN). [nl_gbs10]
+
+Two antibody links are asked often: [nl_gbs10]
+- Anti-GQ1b with Miller Fisher syndrome, which is ophthalmoplegia, ataxia and areflexia.
+- Anti-GM1 with axonal disease after Campylobacter infection.
+
+# Treatment
+For a patient who cannot walk unaided, the 2023 European guideline recommends either: [nl_gbs_ean]
+- Intravenous immunoglobulin 0.4 g/kg daily for five days, within two weeks of onset.
+- Plasma exchange of 12 to 15 L in four or five exchanges, within four weeks.
+
+Corticosteroids are not recommended. Combining the two treatments adds nothing.
+
+# What kills the patient
+Respiratory failure, autonomic instability and pulmonary embolism are the main threats, and pain is common. [nl_gbs10,nl_gbs_ean] Measure vital capacity regularly. Oxygen saturation stays normal until just before arrest.
+
+# Is it really CIDP?
+Deterioration after eight weeks, or three or more treatment-related fluctuations, suggests CIDP with an acute onset. [nl_gbs_ean,nl_cidp_ean] The distinction matters because CIDP does respond to corticosteroids. First-line treatment is immunoglobulin, corticosteroids or plasma exchange. [nl_cidp_ean]
+
+# Common mistakes
+- Being reassured by normal oxygen saturation while vital capacity falls.
+- Excluding GBS because the CSF protein is normal in the first week.
+
+=== nl-myasthenia
+title: Myasthenia gravis
+area: Neuromuscular
+summary: Antibodies, tests, treatment ladder, thymectomy, crisis, and drugs to avoid.
+keywords: myasthenia gravis, mg, achr, musk, repetitive nerve stimulation, single-fibre emg, thymectomy, mgtx, myasthenic crisis, pyridostigmine, efgartigimod, eculizumab
+scores: mgfa
+drugs: neostigmine, glycopyrrolate, ivig, prednisolone
+protocols: neuromuscular
+consent: plasma-exchange, emg-ncs, intubation
+---
+Myasthenia gravis is an autoimmune disease of the neuromuscular junction. Antibodies act against the acetylcholine receptor, MuSK or LRP4 on the postsynaptic membrane, and the result is weakness of ocular, bulbar, limb and respiratory muscles that increases with use. [nl_bradley]
+
+# At the bedside
+Look for ptosis that worsens during sustained upgaze, diplopia that changes from one minute to the next, a snarling smile, and weak neck flexion. Pupils, reflexes and sensation are normal.
+
+# Tests
+- Acetylcholine receptor antibodies are present in most patients with generalised disease and in about half of those with purely ocular disease. [nl_bradley]
+- MuSK antibodies define a group with prominent bulbar and facial weakness. [nl_bradley]
+- Repetitive nerve stimulation at 2 to 3 Hz shows a decrement of more than 10%. [nl_preston]
+- Single-fibre EMG shows increased jitter and is the most sensitive test. [nl_preston]
+- CT of the chest looks for a thymoma in every patient.
+
+# Treatment ladder
+1. Pyridostigmine for symptoms. [nl_mg2016]
+2. A corticosteroid with a steroid-sparing drug such as azathioprine, when symptoms persist. [nl_mg2016]
+3. Thymectomy for generalised disease with acetylcholine receptor antibodies, at age 18 to 50. In the MGTX trial it improved strength and reduced the corticosteroid dose over three years. [nl_mgtx,nl_mg2021]
+4. An FcRn blocker such as efgartigimod, or a complement inhibitor, for refractory disease with acetylcholine receptor antibodies. [nl_adapt,nl_mg2021]
+
+# Crisis
+A crisis is respiratory failure from weakness. Support ventilation, treat the trigger, and give intravenous immunoglobulin or plasma exchange. [nl_mg2016]
+
+! Avoid aminoglycosides, fluoroquinolones and intravenous magnesium, which can turn mild disease into a crisis.
+
+# Common mistakes
+- Giving a fluoroquinolone or aminoglycoside for infection in a myasthenic patient.
+- Using peak flow or saturation instead of vital capacity to monitor crisis.
+
+verify: Antibody frequencies are from textbook teaching; the upper age limit for thymectomy differs between sources.
+
+=== nl-mnd
+title: Motor neurone disease
+area: Neuromuscular
+summary: Diagnostic criteria, variants and mimics, riluzole and newer drugs, and the survival benefit of NIV.
+keywords: mnd, als, amyotrophic lateral sclerosis, gold coast criteria, el escorial, riluzole, edaravone, tofersen, niv, split hand, c9orf72, hirayama
+scores: mrc
+drugs: baclofen
+consent: emg-ncs, perc-tracheostomy
+---
+Amyotrophic lateral sclerosis (ALS) is the commonest form of motor neurone disease. The finding that gives it away is upper and lower motor neurone signs in the same limb, such as a brisk reflex in a wasted arm, spreading from one region to the next without sensory loss. [nl_bradley]
+
+# Diagnosis
+The Gold Coast criteria are short enough to quote in full: [nl_goldcoast]
+- Progressive motor impairment after a period of normal function.
+- Upper and lower motor neurone signs in at least one body region, or lower motor neurone signs in at least two.
+- Investigations that exclude other diseases.
+
+Variants include progressive muscular atrophy (lower motor neurone only), primary lateral sclerosis (upper motor neurone only) and progressive bulbar palsy. [nl_bradley]
+
+# Mimics that can be treated
+- Cervical spondylotic myelopathy, which gives lower motor neurone signs in the arms and upper motor neurone signs in the legs. Image the neck in every patient. [nl_bradley]
+- Multifocal motor neuropathy with conduction block, which responds to immunoglobulin. This is why nerve conduction studies are needed. [nl_bradley]
+
+# Treatment
+Riluzole prolongs survival modestly and is standard. [nl_riluzole,nl_nice_mnd] Tofersen, for disease caused by SOD1 mutations, lowered SOD1 protein and neurofilament light, but the change in function at 28 weeks was not significant. [nl_tofersen]
+
+Non-invasive ventilation prolongs survival and improves quality of life in patients without severe bulbar weakness. [nl_niv_als] Its effect is larger than that of any drug, so measure vital capacity and ask about morning headache and broken sleep. Discuss gastrostomy and ventilation early, while the patient can still decide.
+
+# Beyond the motor system
+Some patients develop frontotemporal dementia. An expansion in C9orf72 is the commonest genetic cause of both. [nl_bradley]
+
+# Common mistakes
+- Diagnosing ALS without nerve conduction studies to look for conduction block.
+- Delaying discussions about gastrostomy and ventilation until respiratory failure.
+
+verify: Hirayama disease in young Indian men and the prevalence of FTD in ALS rest on general teaching.
+
+=== nl-myopathies
+title: Approach to myopathy
+area: Neuromuscular
+summary: Patterns of weakness, inflammatory myopathies, muscular dystrophies and myotonic dystrophy.
+keywords: myopathy, myositis, dermatomyositis, inclusion body myositis, necrotising myopathy, hmgcr, antisynthetase, duchenne, myotonic dystrophy, ck, gowers sign
+scores: mrc, mrcss
+drugs: prednisolone, methylprednisolone, ivig
+consent: muscle-biopsy, emg-ncs
+---
+A myopathy usually causes symmetrical proximal weakness without sensory loss, and reflexes are preserved until late. [nl_bradley,nl_preston] Patients describe difficulty in rising from the floor, climbing stairs and combing their hair. The task is to tell inherited from acquired disease, because the second can often be treated.
+
+# Investigation
+Start with creatine kinase, thyroid function and a drug history, then use EMG, muscle MRI and biopsy to narrow the cause. [nl_bradley,nl_preston] In a myopathy the motor units on EMG are short, small and polyphasic, and they are recruited early. Fibrillations suggest inflammation or necrosis. [nl_preston]
+
+# Inflammatory myopathies
+The 2017 European and American (EULAR/ACR) criteria classify them by age, pattern of weakness, skin signs, creatine kinase, anti-Jo-1 antibody and biopsy. [nl_iim]
+- Dermatomyositis has a heliotrope rash and Gottron papules. It is associated with cancer in adults, so look for a tumour. [nl_bradley] Immunoglobulin 2 g/kg every four weeks was better than placebo in the ProDERM trial. [nl_proderm]
+- Immune-mediated necrotising myopathy has a very high creatine kinase, with antibodies against SRP or HMGCR, the latter often after a statin. Stopping the statin is not enough, and immunotherapy is needed. [nl_bradley]
+- Inclusion body myositis affects people over about 50. It weakens the finger flexors and quadriceps asymmetrically and responds poorly to immunotherapy. [nl_bradley]
+
+# Inherited disease
+Duchenne and Becker dystrophies are X-linked and affect the heart. Myotonic dystrophy is the exception to the proximal rule: weakness is distal and facial, with grip myotonia, cataract, frontal balding and cardiac conduction disease, so arrange an ECG before any anaesthetic. [nl_bradley]
+
+# Common mistakes
+- Starting high-dose steroids in suspected inclusion body myositis expecting a response.
+- Missing hypothyroidism or drug causes such as statins in a patient with a raised CK.
+
+=== nl-ncs-emg-basics
+title: Nerve conduction and EMG basics
+area: Neuromuscular
+summary: Axonal versus demyelinating patterns, SNAPs in root lesions, EMG patterns and repetitive stimulation.
+keywords: nerve conduction, ncs, emg, cmap, snap, conduction block, temporal dispersion, f wave, fibrillation, repetitive nerve stimulation, lems
+scores: seddon, sunderland
+consent: emg-ncs, nerve-biopsy
+---
+Two questions guide the interpretation of any report. Is the problem in the axon or the myelin? And is the pattern neuropathic, myopathic or junctional?
+
+# Nerve conduction
+Table: Axonal and demyelinating patterns [nl_preston,nl_cidp_ean]
+| Measure | Axonal loss | Demyelination |
+| Amplitude | Reduced | Preserved, or falls with proximal stimulation |
+| Conduction velocity | Normal or slightly slow | Markedly slow |
+| Distal latency | Normal | Prolonged |
+| F waves | Normal or absent | Prolonged or absent |
+| Conduction block or dispersion | Absent | Present: conduction block, temporal dispersion |
+
+Severe axonal loss slows conduction a little, because the fastest fibres are gone. Do not call a neuropathy demyelinating on mild slowing when amplitudes are very low.
+
+# Root, plexus or nerve?
+Sensory action potentials are preserved in a radiculopathy, even in a numb area, because the lesion lies proximal to the dorsal root ganglion. They are reduced in a plexopathy or peripheral neuropathy. [nl_preston] This one finding often settles the question before surgery on the spine.
+
+# Needle EMG
+- Fibrillation potentials and positive sharp waves mean denervation. They appear about two to three weeks after an injury, so an earlier study can be falsely reassuring. [nl_preston]
+- Neurogenic motor units are large, long and polyphasic, with reduced recruitment. [nl_preston]
+- Myopathic motor units are small and short, with early recruitment. [nl_preston]
+
+# Repetitive stimulation
+Stimulation at a low rate gives a decrement in myasthenia gravis. In Lambert-Eaton syndrome the motor response is small at rest and increases by more than 100% after brief exercise or stimulation at a high rate. [nl_preston]
+
+# Common mistakes
+- Calling a neuropathy demyelinating because of mild slowing when amplitudes are very low; severe axon loss slows conduction a little.
+
+=== nl-ms-diagnosis
+title: Multiple sclerosis: McDonald criteria 2017 and 2024
+area: Demyelination
+summary: Dissemination in space and time, what CSF adds, and what the 2024 revision of the McDonald criteria changed.
+keywords: multiple sclerosis, ms, mcdonald criteria, dissemination in space, dissemination in time, oligoclonal bands, central vein sign, kappa free light chain, cis, ppms
+drugs: methylprednisolone, baclofen, tizanidine
+consent: lumbar-puncture, plasma-exchange
+---
+Multiple sclerosis is diagnosed by showing that inflammation has affected different places in the central nervous system at different times, and that nothing else explains it better. MRI and CSF can supply that proof after a single attack.
+
+# The 2017 McDonald criteria
+Dissemination in space needs at least one T2 lesion in two of these four regions: [nl_mcd2017]
+- Periventricular white matter.
+- Cortex or juxtacortical white matter.
+- Infratentorial brain.
+- Spinal cord.
+
+Dissemination in time needs either enhancing and non-enhancing lesions on the same scan, or a new lesion on a later one. Oligoclonal bands that are present only in the CSF can take its place. Symptomatic lesions now count as well as silent ones. [nl_mcd2017]
+
+# What changed in 2024
+- The optic nerve became the fifth region. [nl_mcd2024]
+- The kappa free light chain index is accepted as an alternative to oligoclonal bands. [nl_mcd2024]
+- Dissemination in time is not always required when other evidence is strong. [nl_mcd2024]
+- The central vein sign and paramagnetic rim lesions support the diagnosis. [nl_mcd2024]
+- Some people with typical MRI findings can be diagnosed without a typical attack. [nl_mcd2024]
+
+# No better explanation
+The criteria were made for patients with a typical syndrome. Look for signs that point elsewhere: neuromyelitis optica, MOG antibody disease, vasculitis, sarcoidosis and infection. [nl_mcd2017,nl_mcd2024] Bilateral severe optic neuritis, a long cord lesion, or persistent headache with raised CSF cells are not typical of multiple sclerosis.
+
+# Treating a relapse
+Give high-dose methylprednisolone by mouth or intravenously for three to five days when the relapse is disabling, after excluding infection. [nl_nice_ms] It speeds recovery and does not change long-term disability.
+
+# Common mistakes
+- Diagnosing MS on non-specific white matter spots in a migraineur.
+- Treating presumed MS without testing AQP4 and MOG antibodies when features are atypical.
+
+verify: Relapse steroid regimens vary; check the NICE multiple sclerosis guideline (NG220) and local practice.
+
+=== nl-nmosd
+title: Neuromyelitis optica spectrum disorder
+area: Demyelination
+summary: The 2015 international criteria (Wingerchuk), core syndromes, acute treatment and relapse prevention.
+keywords: nmosd, neuromyelitis optica, aqp4, aquaporin-4, letm, area postrema, eculizumab, inebilizumab, satralizumab, rituximab
+drugs: methylprednisolone, prednisolone, ivig
+consent: plasma-exchange, lumbar-puncture
+---
+Neuromyelitis optica spectrum disorder (NMOSD) is an autoimmune disease of astrocytes, usually caused by antibodies against aquaporin-4. Attacks are severe and often leave lasting blindness or paralysis. [nl_nmosd,nl_bradley] Recovery between attacks is poor, so prevention matters more than in multiple sclerosis.
+
+# The 2015 criteria
+The six core clinical characteristics are: [nl_nmosd]
+- Optic neuritis.
+- Acute myelitis.
+- Area postrema syndrome, which is hiccups, nausea or vomiting without another cause.
+- Acute brainstem syndrome.
+- Symptomatic narcolepsy or a diencephalic syndrome.
+- Symptomatic cerebral syndrome with typical lesions.
+
+With aquaporin-4 antibodies, one characteristic is enough. Without them, two are needed, at least one of which is optic neuritis, area postrema syndrome or myelitis that extends over three or more vertebral segments. MRI requirements also apply. [nl_nmosd]
+
+# How it differs from multiple sclerosis
+Cord lesions are long and central, optic neuritis is often bilateral or extends to the chiasm, CSF rarely has oligoclonal bands, and disability comes from attacks and not from slow progression.
+
+# Treatment
+For an attack, give high-dose intravenous methylprednisolone and move early to plasma exchange if it is severe or not improving. [nl_bradley] For prevention, eculizumab greatly reduced relapses in the PREVENT trial in patients with aquaporin-4 antibodies. Rituximab, azathioprine and mycophenolate are widely used, especially where cost limits access. [nl_prevent,nl_bradley]
+
+! Interferon beta, natalizumab and fingolimod can make NMOSD worse. Wait for the antibody results before starting a drug for multiple sclerosis. [nl_bradley]
+
+# Common mistakes
+- Starting an MS drug before AQP4 and MOG antibodies are back in a patient with severe optic neuritis or long myelitis.
+
+=== nl-mogad
+title: MOG antibody-associated disease
+area: Demyelination
+summary: The 2023 criteria of the International MOGAD Panel, typical syndromes and imaging, and how MOGAD differs from MS and NMOSD.
+keywords: mogad, mog, myelin oligodendrocyte glycoprotein, adem, optic neuritis, conus, cortical encephalitis, cell-based assay
+drugs: methylprednisolone, prednisolone, ivig
+consent: plasma-exchange
+---
+MOG antibody-associated disease is now a separate diagnosis from multiple sclerosis and from NMOSD. It is the commonest cause of ADEM in children, and recovery from attacks is generally better than in NMOSD. [nl_mogad,nl_bradley]
+
+# The 2023 international criteria
+Three conditions must be met: a core demyelinating event, a positive MOG antibody on a cell-based assay, and no better diagnosis. [nl_mogad]
+
+The core events are: [nl_mogad]
+- Optic neuritis.
+- Myelitis.
+- Acute disseminated encephalomyelitis (ADEM).
+- A focal or multifocal cerebral deficit.
+- A brainstem or cerebellar deficit.
+- Cortical encephalitis, often with seizures.
+
+# Reading the antibody result
+A clearly positive titre is enough. A low or unknown titre also needs a negative aquaporin-4 antibody and at least one supporting clinical or MRI feature. [nl_mogad] Low titres occur in other diseases, including multiple sclerosis, so test only patients whose picture fits.
+
+# Features that support it
+Table: Supportive features [nl_mogad]
+| Syndrome | Look for |
+| Optic neuritis | Both eyes, a long lesion of the nerve, enhancement around the nerve, disc swelling |
+| Myelitis | A long lesion, central grey matter involvement, a lesion of the conus |
+
+# Treatment
+Attacks are treated with high-dose methylprednisolone, usually followed by a slower oral taper than in multiple sclerosis because relapse is common on withdrawal. Many patients have a single attack. Long-term treatment is therefore kept for those who relapse, and the choice rests on observational data. [nl_bradley]
+
+# Common mistakes
+- Accepting a low-titre MOG result in a patient with typical MS imaging.
+
+verify: Maintenance treatment choices in MOGAD are based on observational data and textbook teaching.
+
+=== nl-parkinsons
+title: Parkinson's disease
+area: Movement disorders
+summary: The diagnostic criteria of the Movement Disorder Society, red flags, drug treatment and complications, and when to offer DBS.
+keywords: parkinson's disease, pd, bradykinesia, mds criteria, levodopa, dopamine agonist, impulse control, dyskinesia, wearing off, dbs, leap, earlystim
+scores: hoehnyahr
+drugs: levodopa-carbidopa, bromocriptine, quetiapine, ondansetron
+consent: dbs, lesioning
+---
+Diagnosis has two steps. First establish parkinsonism, then decide whether it is Parkinson's disease.
+
+# Is it parkinsonism?
+The criteria of the Movement Disorder Society require bradykinesia with rest tremor, rigidity or both. Bradykinesia means slowness together with a decrement in speed or size as a movement is repeated. [nl_mds_pd] Ask for 10 to 15 finger taps and watch the amplitude shrink.
+
+# Is it Parkinson's disease?
+In favour: [nl_mds_pd]
+- A clear response to dopaminergic treatment.
+- Dyskinesia caused by levodopa.
+- Rest tremor of a limb.
+- Loss of smell, or cardiac sympathetic denervation on scintigraphy.
+
+Against, as absolute exclusions: [nl_mds_pd]
+- Cerebellar signs.
+- Downward vertical supranuclear gaze palsy.
+- Parkinsonism confined to the legs for more than three years.
+- Treatment with a dopamine-blocking drug.
+- No response to high-dose levodopa.
+- Cortical sensory loss or apraxia.
+- Normal imaging of the presynaptic dopamine system.
+
+# Treatment
+Levodopa is the most effective drug. The LEAP delayed-start trial showed that it neither slows nor speeds up the disease, so there is no reason to hold it back "for later". [nl_nice_pd,nl_leap] Dopamine agonists carry a risk of impulse control disorders, sleepiness and hallucinations. Warn the patient and the family. [nl_nice_pd]
+
+For psychosis, use quetiapine or clozapine and avoid typical antipsychotics such as haloperidol. [nl_nice_pd]
+
+In the EARLYSTIM trial, deep brain stimulation improved quality of life more than medical treatment in patients with early motor complications. [nl_earlystim]
+
+# Common mistakes
+- Stopping levodopa when a patient is nil by mouth for surgery.
+- Giving haloperidol or metoclopramide to a patient with Parkinson's disease.
+
+=== nl-atypical-parkinsonism
+title: Atypical parkinsonism
+area: Movement disorders
+summary: PSP, MSA, corticobasal degeneration, dementia with Lewy bodies and drug-induced parkinsonism.
+keywords: atypical parkinsonism, psp, progressive supranuclear palsy, msa, multiple system atrophy, cbd, corticobasal, dlb, hummingbird, hot cross bun, drug-induced parkinsonism
+scores: hoehnyahr
+drugs: levodopa-carbidopa, fludrocortisone, quetiapine, flunarizine, metoclopramide
+---
+Parkinsonism that does not behave like Parkinson's disease is usually one of four degenerative diseases or the effect of a drug. The clue lies in what is added to the parkinsonism.
+
+# Warning signs
+Suspect an atypical form with any of these: [nl_bradley,nl_mds_pd]
+- Falls in the first year or two.
+- Symmetrical onset.
+- A poor response to levodopa.
+- Rapid progression.
+- Early postural hypotension, incontinence or erectile failure.
+- Cerebellar signs, a gaze palsy or apraxia.
+
+# The four diseases
+Table: Added features [nl_psp,nl_msa,nl_bradley,nl_cbd,nl_dlb]
+| Disease | What is added | MRI or other clue |
+| Progressive supranuclear palsy | Vertical gaze palsy or slow vertical saccades; falls within three years of onset | Midbrain atrophy (hummingbird sign) |
+| Multiple system atrophy | Autonomic failure with parkinsonism (MSA-P) or a cerebellar syndrome (MSA-C) | Hot cross bun sign in the pons |
+| Corticobasal syndrome | One-sided rigidity, apraxia, dystonia, myoclonus, cortical sensory loss or an alien limb | Asymmetrical cortical atrophy |
+| Dementia with Lewy bodies | Fluctuating cognition, visual hallucinations and REM sleep behaviour disorder | Severe reaction to antipsychotics |
+
+# Drug-induced parkinsonism
+This is the one that can be reversed, so ask about it first. It is usually symmetrical and follows antipsychotics, metoclopramide, flunarizine or cinnarizine, and it can take months to resolve after the drug is stopped. [nl_bradley] Patients in India often take flunarizine or cinnarizine for migraine or dizziness and do not think of it as a regular medicine.
+
+# Common mistakes
+- Forgetting to ask about flunarizine, cinnarizine or metoclopramide in new parkinsonism, which are commonly prescribed in India.
+
+verify: Flunarizine and cinnarizine as common causes of drug-induced parkinsonism in India rests on general teaching.
+
+=== nl-wilsons-disease
+title: Wilson's disease
+area: Movement disorders
+summary: Neurological and hepatic presentations, diagnostic tests and scores, and treatment.
+keywords: wilson's disease, hepatolenticular degeneration, atp7b, kf ring, kayser-fleischer, ceruloplasmin, leipzig score, penicillamine, trientine, zinc, giant panda
+---
+Wilson's disease is an autosomal recessive disorder of the copper transporter ATP7B, whose gene lies on chromosome 13. Copper cannot be excreted in bile, and it builds up in the liver, brain and other organs. [nl_easl_wd,nl_aasld_wd] It is one of the few treatable causes of a movement disorder, and untreated it is fatal.
+
+# Presentation
+Children more often present with liver disease. Neurological and psychiatric disease appears more often in the second and third decades, with dysarthria, dystonia, tremor, parkinsonism and drooling. [nl_easl_wd,nl_bradley] Test for it in every young person with an unexplained movement disorder, or psychiatric change with abnormal liver tests.
+
+# Tests
+- Slit-lamp examination for Kayser-Fleischer rings, which most patients with neurological disease have. They are easily missed with a torch. [nl_easl_wd]
+- Serum caeruloplasmin, usually low. It can be normal in inflammation and low for other reasons. [nl_easl_wd]
+- Copper in a 24-hour urine collection, which is raised. [nl_easl_wd]
+- Liver copper and genetic testing in doubtful cases. The Leipzig score combines all of these. [nl_easl_wd]
+- MRI, which may show T2 change in the basal ganglia, thalami and brainstem, including the "face of the giant panda" in the midbrain. [nl_bradley]
+
+# Treatment
+Chelation with penicillamine or trientine removes copper, and zinc blocks its absorption from the gut. Treatment is lifelong. [nl_easl_wd,nl_aasld_wd]
+
+! Neurological symptoms can worsen in the first weeks of chelation, particularly with penicillamine. Start low and increase slowly. [nl_easl_wd,nl_aasld_wd]
+
+Screen brothers and sisters, each of whom has a 1 in 4 chance of the disease.
+
+# Common mistakes
+- Missing Wilson's disease in a young patient with a movement disorder or psychiatric change and abnormal liver tests.
+- Relying on ceruloplasmin alone, which can be normal or low for other reasons.
+
+verify: Ceruloplasmin and urinary copper cut-offs differ between EASL and AASLD; check the current guidance.
+verify: The AASLD 2022 guidance citation lacks volume and page details.
+
+=== nl-dementia
+title: Dementia: diagnosis, subtypes and treatment
+area: Dementia
+summary: Defining dementia, reversible causes, Alzheimer's biomarkers, FTD, DLB, CJD and drug treatment.
+keywords: dementia, alzheimer's disease, nia-aa, amyloid, tau, bvftd, frontotemporal, nph, cjd, rt-quic, donepezil, memantine, lecanemab, aria
+scores: fazekas, evans
+drugs: donepezil, memantine, quetiapine, methylcobalamin, levothyroxine
+protocols: delirium
+consent: lumbar-puncture, lumbar-infusion, vp-shunt
+---
+Dementia is a decline from a previous level in two or more cognitive or behavioural domains that interferes with work or daily life. It is not explained by delirium or a psychiatric disorder. [nl_nia2011] The candidate should first exclude what can be reversed, and then name the subtype from the pattern.
+
+# Reversible contributors
+Check for these in every patient: [nl_nice_dem,nl_bradley]
+- Vitamin B12 deficiency and hypothyroidism.
+- Depression.
+- Sedative and anticholinergic drugs.
+- Normal pressure hydrocephalus, subdural haematoma and tumour, by imaging.
+- Syphilis and HIV.
+
+# The subtypes
+- Alzheimer's disease begins with loss of recent memory. The 2024 criteria of the Alzheimer's Association define it biologically, by core amyloid and tau biomarkers on PET, in CSF or in plasma. [nl_aa2024]
+- Behavioural variant frontotemporal dementia is possible when three of six features are present: disinhibition, apathy, loss of empathy, compulsive behaviour, hyperorality, and poor executive function with spared memory and visuospatial skill. [nl_bvftd]
+- Dementia with Lewy bodies adds fluctuation, visual hallucinations and parkinsonism.
+- Creutzfeldt-Jakob disease progresses over weeks to months with myoclonus. CSF RT-QuIC and MRI that shows cortical ribboning or restricted diffusion in the striatum support it. [nl_cjd]
+
+# Treatment
+Acetylcholinesterase inhibitors are used in mild to moderate Alzheimer's disease and in dementia with Lewy bodies, and memantine in moderate to severe disease. [nl_nice_dem] In early Alzheimer's disease, lecanemab slowed decline on the clinical dementia rating scale by 27% over 18 months, with a risk of brain oedema and microbleeds. [nl_clarity]
+
+A sudden change in a patient with dementia is delirium until proved otherwise.
+
+# Common mistakes
+- Labelling an elderly patient with dementia without checking B12, thyroid function and imaging.
+- Missing delirium superimposed on dementia.
+
+verify: Availability of anti-amyloid antibodies in India is limited; check current regulatory status.
+
+=== nl-tb-meningitis
+title: Tuberculous meningitis
+area: Neuro-infections
+summary: CSF and imaging findings, staging, the treatment regimen, steroids and hydrocephalus.
+keywords: tbm, tuberculous meningitis, tb meningitis, mrc grade, dexamethasone, xpert, hydrocephalus, tuberculoma, basal exudates, paradoxical reaction
+scores: gcs
+drugs: dexamethasone, acetazolamide, furosemide
+protocols: meningitis, sodium, di-siadh
+consent: lumbar-puncture, evd, vp-shunt, etv
+---
+Tuberculous meningitis is common in India and lethal when treated late. Start treatment on suspicion, and do not wait for proof.
+
+# Diagnosis
+The illness is subacute, usually with symptoms for more than five days. A uniform case definition grades it as definite, probable or possible from the clinical picture, CSF and imaging. [nl_tbm_def]
+
+CSF typically shows: [nl_tbm_def,nl_tbm_review]
+- Lymphocytes.
+- A high protein.
+- A CSF to plasma glucose ratio below 0.5.
+
+A smear is rarely positive. Send a large volume of CSF for Xpert MTB/RIF Ultra and culture. A negative result does not exclude the disease. [nl_tbm_review,nl_who_tb]
+
+Imaging shows enhancement of the basal meninges, hydrocephalus, tuberculomas, and infarcts in the basal ganglia and internal capsule from vasculitis of the perforating arteries. [nl_tbm_review]
+
+# Drugs
+The World Health Organization recommends isoniazid, rifampicin, pyrazinamide and ethambutol for two months, then isoniazid and rifampicin for ten. A six-month intensive regimen is an option in children. [nl_who_tb]
+
+# Corticosteroids
+In HIV-negative adolescents and adults, dexamethasone reduced death at nine months from 41.1% to 31.8%, but did not reduce severe disability. [nl_thwaites] In HIV-positive adults it did not improve survival in the ACT HIV trial. [nl_acthiv]
+
+# Complications
+Hydrocephalus is common. The communicating form may be managed medically at first, and obstructive or worsening hydrocephalus needs a shunt or endoscopic third ventriculostomy. [nl_tbm_review] Hyponatraemia is also common, from SIADH or cerebral salt wasting, and the two need opposite fluid treatment.
+
+# Common mistakes
+- Waiting for microbiological confirmation before starting treatment in a sick patient with suggestive CSF.
+- Forgetting hyponatraemia, which is common and may be due to SIADH or cerebral salt wasting.
+
+verify: Indian national (NTEP) practice may differ in duration and dosing; check current national guidelines.
+
+=== nl-neurocysticercosis
+title: Neurocysticercosis
+area: Neuro-infections
+summary: Stages, diagnostic criteria including Rajshekhar's, antiparasitic treatment and when to withhold it.
+keywords: neurocysticercosis, ncc, taenia solium, single enhancing lesion, sel, solitary cysticercus granuloma, albendazole, praziquantel, scolex, rajshekhar criteria, tuberculoma
+drugs: dexamethasone, prednisolone, levetiracetam, carbamazepine
+consent: etv, vp-shunt
+---
+Infection of the nervous system by the larvae of Taenia solium is a major cause of acquired epilepsy in India. [nl_idsa_ncc] People acquire it by swallowing eggs shed by a tapeworm carrier, not by eating pork, so vegetarians are affected too.
+
+# Stages in the brain
+1. Vesicular: a living cyst with a visible scolex and little inflammation.
+2. Colloidal: the cyst dies, and inflammation and oedema begin.
+3. Granular nodular: a small enhancing nodule.
+4. Calcified. [nl_idsa_ncc,nl_bradley]
+
+The single small enhancing lesion is the commonest form in India. [nl_idsa_ncc,nl_bradley] Its main differential diagnosis is a tuberculoma.
+
+# Cysticercus or tuberculoma?
+Rajshekhar's criteria identify a solitary cysticercus granuloma, and avoid a biopsy, when all of these hold: [nl_rajshekhar]
+- The presentation is a seizure.
+- There is no persistent raised pressure, progressive deficit or active systemic disease.
+- CT shows a single enhancing lesion of 20 mm or less, without midline shift.
+
+The revised Del Brutto criteria use absolute criteria, such as histology, a cyst beneath the retina, or a scolex within a cyst on imaging. [nl_delbrutto]
+
+# Treatment
+For viable parenchymal cysts, the guideline of the Infectious Diseases Society of America recommends albendazole 15 mg/kg/day for 10 to 14 days with a corticosteroid, and praziquantel as well when there are more than two cysts. For a single enhancing lesion the course is 1 to 2 weeks and the maximum is 800 mg a day. [nl_idsa_ncc]
+
+Calcified lesions need no antiparasitic drug.
+
+! Withhold antiparasitic drugs in cysticercal encephalitis and in untreated raised intracranial pressure. Look at the fundi first to exclude a cyst in the eye. [nl_idsa_ncc]
+
+# Common mistakes
+- Giving albendazole to a patient with many cysts and raised intracranial pressure before controlling the pressure.
+- Forgetting to screen for latent TB and strongyloides when prolonged steroids are planned.
+
+verify: Duration of antiseizure medication after a single enhancing lesion resolves differs between guidance and Indian practice.
+
+=== nl-je-aes
+title: Japanese encephalitis and acute encephalitis syndrome
+area: Neuro-infections
+summary: AES definition, why JE matters in India, its imaging, diagnosis and vaccine, and other AES causes.
+keywords: japanese encephalitis, je, acute encephalitis syndrome, aes, thalamic lesions, culex, je vaccine, uip, scrub typhus, litchi, muzaffarpur
+scores: gcs
+drugs: aciclovir, glucose-iv, mannitol, hypertonic-saline, levetiracetam
+protocols: osmotherapy
+consent: lumbar-puncture, eeg
+---
+Acute encephalitis syndrome is a term for surveillance, not a diagnosis. The World Health Organization defines it as the acute onset of fever with altered mental status or new seizures, other than simple febrile seizures, at any age and any time of year. [nl_who_je] The task is to find the treatable causes behind it.
+
+# Japanese encephalitis
+The virus is carried by Culex mosquitoes that breed in rice fields, with pigs and water birds as hosts. Fewer than 1% of infections cause illness. [nl_who_je] Those that do are severe: up to about 30% of patients die, and 30 to 50% of survivors have lasting neurological or psychiatric problems. [nl_who_je]
+
+Parkinsonism, dystonia and seizures are typical. MRI shows lesions in both thalami, sometimes haemorrhagic, and in the basal ganglia, substantia nigra and brainstem. Confirm it with IgM capture ELISA, preferably on CSF. There is no specific antiviral drug. [nl_je_rev]
+
+India's Universal Immunization Programme gives two doses of vaccine in endemic districts, at 9 to 12 months and at 16 to 24 months. [nl_nis]
+
+# Other causes in India
+- Scrub typhus, which is treated with doxycycline or azithromycin. [nl_bradley]
+- Herpes simplex and other viruses. [nl_bradley]
+- Bacterial and tuberculous meningitis, and cerebral malaria.
+- Hypoglycaemic encephalopathy linked to eating litchi, seen in outbreaks among undernourished children in Muzaffarpur. [nl_litchi]
+
+# First hour
+1. Check capillary glucose and correct it.
+2. Control the airway and seizures.
+3. Start aciclovir and ceftriaxone, with cover for scrub typhus and malaria where they occur.
+4. Do a lumbar puncture as soon as it is safe.
+
+# Common mistakes
+- Not checking capillary glucose at once in a child with AES.
+- Not starting empirical aciclovir while HSV encephalitis remains possible.
+
+verify: Empirical antibiotic cover for scrub typhus in AES follows national guidance; check the current Indian protocol.
+
+=== nl-hsv-encephalitis
+title: Herpes simplex encephalitis
+area: Neuro-infections
+summary: Clinical and investigation findings, early aciclovir, when to stop it, and autoimmune relapse.
+keywords: hsv encephalitis, herpes simplex, hse, aciclovir, temporal lobe, csf pcr, anti-nmdar after hsv, viral encephalitis
+drugs: aciclovir, levetiracetam, dexamethasone
+protocols: meningitis
+consent: lumbar-puncture, eeg
+---
+Herpes simplex virus type 1 is the commonest cause of sporadic severe encephalitis. It has a predilection for the temporal lobes, insula and orbitofrontal cortex, often on one side more than the other. [nl_idsa_enc,nl_abn_enc] Fever, headache, behavioural change, dysphasia and seizures therefore come together.
+
+# Investigation
+- CSF usually shows lymphocytes and a raised protein with normal glucose. HSV PCR is the diagnostic test. [nl_abn_enc]
+- PCR may be negative in the first few days, so repeat it if suspicion remains. [nl_abn_enc]
+- MRI is the most sensitive imaging, and shows swelling and signal change in the temporal lobe. [nl_abn_enc,nl_bradley]
+- EEG may show lateralised periodic discharges. [nl_abn_enc,nl_bradley]
+
+# Treatment
+Give aciclovir 10 mg/kg IV every eight hours as soon as encephalitis is suspected, ideally within six hours of arrival. Do not wait for the scan or the lumbar puncture. [nl_abn_enc,nl_idsa_enc] The delay to the first dose is the one part of the prognosis that the doctor controls.
+
+Adjust the dose for kidney function, keep the patient hydrated, and infuse over an hour. Treat for at least 14 days in an immunocompetent adult, and repeat the CSF PCR before stopping in a confirmed case. [nl_abn_enc]
+
+# Relapse
+About a quarter of patients develop autoimmune encephalitis within three months, mainly with antibodies against the NMDA receptor. [nl_armangue] New movements or psychiatric change after an initial recovery therefore needs CSF for both PCR and antibodies, since the treatments differ.
+
+# Common mistakes
+- Delaying aciclovir until a scan or lumbar puncture is done.
+- Under-dosing aciclovir in obese patients or not adjusting it for renal failure.
+
+verify: The fall in mortality with treatment varies between series; quote ranges cautiously.
+
+=== nl-cerebral-malaria
+title: Cerebral malaria
+area: Neuro-infections
+summary: WHO definition, artesunate and the trials behind it, and what not to give.
+keywords: cerebral malaria, severe malaria, falciparum, vivax, artesunate, seaquamat, aquamat, blantyre coma scale, hypoglycaemia
+scores: gcs
+drugs: glucose-iv, levetiracetam
+consent: lumbar-puncture
+---
+Cerebral malaria is an emergency in any febrile patient with a reduced level of consciousness who lives in, or has visited, an endemic area. Mortality remains substantial even with treatment.
+
+# Definition
+The World Health Organization requires all of these: [nl_who_mal]
+- Impaired consciousness: GCS below 11 in an adult, or a Blantyre score below 3 in a child.
+- Asexual forms of Plasmodium falciparum in the blood.
+- No other explanation, and coma that persists more than an hour after any seizure.
+
+In India, both P. falciparum and P. vivax can cause severe malaria, and both are treated in the same way. [nl_who_mal]
+
+# Treatment
+Give artesunate 2.4 mg/kg IV or IM at 0, 12 and 24 hours, and then once a day. Children under 20 kg receive 3 mg/kg. After at least 24 hours, once the patient can swallow, give a full course of an oral artemisinin combination. [nl_who_mal]
+
+Two large trials established it over quinine:
+- SEAQUAMAT, in Asia, mainly in adults: mortality 15% against 22%, a relative reduction of 34.7%. [nl_seaquamat]
+- AQUAMAT, in African children: mortality 8.5% against 10.9%. [nl_aquamat]
+
+# Care alongside
+Check glucose often. Hypoglycaemia, from the disease or from quinine, is common and can look like cerebral malaria itself. [nl_who_mal] Treat seizures, look for bacterial sepsis, and give fluid cautiously because of pulmonary oedema.
+
+! Corticosteroids prolong coma in cerebral malaria and must not be given. [nl_warrell,nl_who_mal]
+
+Check the blood count in the weeks after artesunate, because delayed haemolysis can occur.
+
+# Common mistakes
+- Forgetting post-artesunate delayed haemolysis, which needs a blood count check in the weeks after treatment.
+
+verify: WHO guideline version cited as 2024; confirm against the current living guideline and India's national malaria guidance.
+
+=== nl-autoimmune-encephalitis
+title: Autoimmune encephalitis
+area: Autoimmune encephalitis
+summary: Graus criteria, anti-NMDAR and LGI1 encephalitis, testing, and first- and second-line immunotherapy.
+keywords: autoimmune encephalitis, anti-nmdar, nmda receptor, lgi1, faciobrachial dystonic seizures, caspr2, paraneoplastic, ovarian teratoma, rituximab, graus criteria
+drugs: methylprednisolone, ivig, prednisolone, levetiracetam
+consent: plasma-exchange, eeg, lumbar-puncture
+---
+Autoimmune encephalitis is treatable, and early treatment gives better recovery. The criteria were written so that treatment can begin before the antibody result.
+
+# Possible autoimmune encephalitis
+Graus and colleagues (2016) require: [nl_graus2016]
+- Onset over less than three months of memory loss, altered mental state or psychiatric symptoms.
+- At least one of new focal signs, unexplained seizures, CSF pleocytosis or suggestive MRI.
+- Reasonable exclusion of other causes.
+
+# Encephalitis with NMDA receptor antibodies
+It mainly affects young women and children. The diagnosis is probable when four of these six groups of symptoms appear rapidly, with an abnormal EEG or CSF. Three are enough with a systemic teratoma. [nl_graus2016]
+- Abnormal behaviour or cognition.
+- Speech disturbance.
+- Seizures.
+- Movement disorder, typically of the face and mouth.
+- Reduced consciousness.
+- Autonomic instability or hypoventilation.
+
+Test CSF as well as serum, because CSF is more sensitive. Look for an ovarian teratoma, which a substantial minority have. [nl_titulaer,nl_graus2016]
+
+# LGI1 encephalitis
+Older adults, often men, have faciobrachial dystonic seizures, memory loss and hyponatraemia. [nl_graus2016,nl_bradley] The seizures are brief, very frequent, and respond better to corticosteroids than to antiseizure drugs.
+
+# Treatment and outcome
+Give corticosteroids, immunoglobulin or plasma exchange first, and remove any tumour. Add rituximab or cyclophosphamide if there is no response. [nl_titulaer,nl_graus2016] In the largest cohort with NMDA receptor antibodies, about half improved within four weeks of first-line treatment, and 81% had a good outcome at 24 months. [nl_titulaer]
+
+Antibodies against intracellular antigens (Hu, Yo, Ma2, CV2, amphiphysin) point to a paraneoplastic syndrome with a poorer response. [nl_graus2021]
+
+# Common mistakes
+- Waiting for antibody results before starting immunotherapy when the clinical picture is typical.
+- Sending serum only for NMDAR antibodies.
+
+verify: Timing of escalation to second-line therapy is based on observational data and expert opinion.
+
+=== nl-pupils-horner
+title: Pupil abnormalities and Horner's syndrome
+area: Neuro-ophthalmology
+summary: RAPD, anisocoria, Horner's localisation and tests, Adie's and Argyll Robertson pupils.
+keywords: pupil, rapd, marcus gunn, anisocoria, horner's syndrome, adie pupil, argyll robertson, light-near dissociation, apraclonidine, pilocarpine
+scores: pupils
+consent: dsa
+---
+Examine the pupils in light, in the dark and to near. Three observations then lead to the answer: which pupil is abnormal, whether the light reaches the brain, and whether the eye movements are normal.
+
+# The pathway
+Light signals travel in the optic nerve to the pretectal nuclei, and from there to the Edinger-Westphal nuclei on both sides. They return with the third nerve through the ciliary ganglion to the iris sphincter. [nl_liu] Because both nuclei receive the signal, an optic nerve lesion does not make the pupils unequal.
+
+# Relative afferent pupillary defect
+Swing a torch from eye to eye. If both pupils dilate when the light reaches one eye, that eye has an optic nerve lesion or extensive retinal disease. A cataract or a refractive error does not cause it. [nl_liu]
+
+# Unequal pupils
+- More unequal in the dark: the small pupil is abnormal and cannot dilate, so the sympathetic supply has failed. [nl_liu]
+- More unequal in bright light: the large pupil is abnormal and cannot constrict, so the parasympathetic supply has failed. [nl_liu]
+
+# Horner's syndrome
+There is mild ptosis, a small pupil that dilates slowly, and sometimes loss of sweating. Apraclonidine reverses the inequality, and cocaine fails to dilate the affected pupil. [nl_liu]
+
+! A painful Horner's syndrome is a carotid dissection until imaging shows otherwise. [nl_liu,nl_bradley]
+
+# Two named pupils
+- Adie's tonic pupil is large, reacts poorly to light, constricts slowly to near and stays constricted. Dilute pilocarpine constricts it, because the denervated sphincter is supersensitive. [nl_liu]
+- Argyll Robertson pupils are small and irregular, and react to near but not to light. They are classic for neurosyphilis. [nl_liu]
+
+# Common mistakes
+- Calling a dilated pupil a third nerve palsy without checking eye movements and ptosis.
+- Missing a carotid dissection in a patient with neck pain and a small pupil.
+
+=== nl-optic-neuritis-papilloedema
+title: Optic neuritis, papilloedema and visual field defects
+area: Neuro-ophthalmology
+summary: Typical and atypical optic neuritis, ONTT, papilloedema versus papillitis, ischaemic optic neuropathy and field defects.
+keywords: optic neuritis, ontt, papilloedema, papillitis, naion, arteritic aion, visual field defect, bitemporal hemianopia, quadrantanopia, foster kennedy
+drugs: methylprednisolone, prednisolone, acetazolamide
+consent: temporal-artery-biopsy, onsf, optic-decompression
+---
+Sudden loss of vision and a swollen disc are often confused. Ask about pain, speed, colour vision and whether one or both eyes are affected.
+
+# Typical optic neuritis
+Vision falls in one eye over days, with pain on eye movement, poor colour vision and a relative afferent pupillary defect. The disc looks normal in about two thirds. [nl_liu,nl_ontt]
+
+The Optic Neuritis Treatment Trial (ONTT) gives three results worth quoting: [nl_ontt,nl_ontt15]
+- Intravenous methylprednisolone followed by oral prednisone speeds recovery but does not change the final vision.
+- Oral prednisone alone at the standard dose led to more recurrences.
+- After 15 years, multiple sclerosis had developed in 25% of those with a normal first MRI and in 72% of those with one or more lesions.
+
+# When it is not typical
+Test for aquaporin-4 and MOG antibodies, and look for other causes, when there is: [nl_liu,nl_mogad,nl_nmosd]
+- Severe loss, or loss in both eyes.
+- No pain.
+- No recovery by three weeks.
+- Marked disc swelling or haemorrhages.
+
+# Papilloedema or papillitis?
+Papilloedema is disc swelling from raised intracranial pressure. It is usually bilateral, and acuity is preserved early while the blind spot enlarges. Papillitis causes early loss of acuity. [nl_liu]
+
+# Ischaemic optic neuropathy
+The non-arteritic form causes sudden painless loss, often on waking, with an altitudinal field defect and a small, crowded disc in the other eye. The arteritic form comes from giant cell arteritis and needs corticosteroids the same hour. [nl_liu,nl_bsr_gca]
+
+# Field defects
+- Bitemporal hemianopia: optic chiasm. [nl_liu]
+- Superior homonymous quadrantanopia: temporal lobe (Meyer's loop). [nl_liu]
+- Congruous homonymous hemianopia with macular sparing: occipital cortex. [nl_liu]
+
+# Common mistakes
+- Treating optic neuritis with oral prednisone alone at standard doses.
+- Missing giant cell arteritis in an older patient with sudden visual loss.
+
+verify: Atypical optic neuritis is relatively more common in Indian patients; this rests on general teaching.
+
+=== nl-spinal-cord-syndromes
+title: Spinal cord syndromes and transverse myelitis
+area: Spinal cord
+summary: Partial cord syndromes, conus versus cauda equina, transverse myelitis criteria and LETM.
+keywords: spinal cord syndromes, brown-sequard, central cord, anterior spinal artery, conus medullaris, cauda equina, transverse myelitis, letm, cord compression
+scores: frankel, mjoa, nurick, sins
+drugs: dexamethasone, methylprednisolone
+consent: general-spine, spine-fracture-fixation, intradural-tumour
+---
+Three tracts explain most cord syndromes. The corticospinal tract and dorsal columns serve the same side of the body below the lesion. The spinothalamic tract crosses within one or two segments, so it serves the opposite side.
+
+# Partial cord syndromes
+Table: What is lost and what is kept [nl_bradley,nl_adams]
+| Syndrome | Findings | Typical cause |
+| Brown-Séquard (half the cord) | Weakness and loss of position and vibration sense on the same side; loss of pain and temperature on the other, starting one or two segments lower | Penetrating injury, tumour |
+| Central cord | Arms weaker than legs | Neck hyperextension in an older patient with spondylosis |
+| Syrinx | Loss of pain and temperature in a cape distribution, with touch kept | Chiari malformation, tumour, old injury |
+| Anterior spinal artery | Paralysis and loss of pain and temperature, with position and vibration kept | Aortic surgery |
+
+# Conus or cauda equina
+A conus lesion causes early sphincter failure and symmetrical saddle anaesthesia, with mixed upper and lower motor neurone signs. A cauda equina lesion causes asymmetrical root pain and lower motor neurone weakness, with later sphincter involvement. [nl_adams]
+
+# Transverse myelitis
+The criteria require: [nl_tmcwg]
+- Sensory, motor or autonomic dysfunction on both sides.
+- A defined sensory level.
+- Progression to its worst between 4 hours and 21 days.
+- Inflammation in the CSF or on MRI.
+- Exclusion of compression.
+
+A lesion over three or more segments suggests NMOSD, MOG antibody disease, infection, sarcoidosis or connective tissue disease more than multiple sclerosis. [nl_nmosd,nl_mogad]
+
+! Exclude compression first with an urgent MRI of the whole spine. In metastatic compression, surgery with radiotherapy kept 84% of patients walking, against 57% with radiotherapy alone. [nl_patchell]
+
+# Common mistakes
+- Doing an MRI of the lumbar spine only in a patient with a thoracic sensory level.
+- Treating presumed transverse myelitis without excluding compression.
+
+verify: The India-relevant causes of paraparesis rest on general teaching.
+
+=== nl-b12-sacd
+title: Vitamin B12 deficiency and subacute combined degeneration
+area: Nutritional
+summary: Causes, neurological syndromes, tests beyond serum B12 and urgent treatment.
+keywords: b12, cobalamin, sacd, subacute combined degeneration, pernicious anaemia, methylmalonic acid, homocysteine, nitrous oxide, hydroxocobalamin, copper deficiency
+drugs: methylcobalamin
+---
+Vitamin B12 deficiency is common in India because many people eat little or no animal food. The damage to the cord can be permanent, so it is treated on suspicion.
+
+# Causes
+- Vegetarian or vegan diet. [nl_hunt_b12,nl_bsh_b12]
+- Pernicious anaemia, gastric surgery and other causes of malabsorption. [nl_hunt_b12,nl_bsh_b12]
+- Metformin and long-term acid suppression. [nl_hunt_b12,nl_bsh_b12]
+- Nitrous oxide, during anaesthesia or used recreationally, which can precipitate sudden deterioration. [nl_hunt_b12,nl_bsh_b12]
+
+# Subacute combined degeneration
+The dorsal columns and lateral corticospinal tracts are affected together, often with a peripheral neuropathy. The patient has sensory ataxia, loss of vibration and position sense, and spastic weakness. [nl_bradley] The classic finding is an extensor plantar response with absent ankle jerks.
+
+MRI may show T2 signal in the dorsal columns of the cervical cord, which looks like an inverted V on axial images. [nl_bradley]
+
+# Tests
+Neurological damage can occur without anaemia or a raised cell volume, especially when folate intake is high. [nl_hunt_b12,nl_bsh_b12] Serum B12 can also mislead. A raised methylmalonic acid or homocysteine supports deficiency, and antibodies to intrinsic factor point to pernicious anaemia. [nl_bsh_b12]
+
+# Treatment
+With neurological involvement, the British Society for Haematology advises hydroxocobalamin 1 mg IM on alternate days until there is no further improvement, and then every two months. [nl_bsh_b12] Take blood first, but do not wait for the result.
+
+! Do not give folic acid alone. It corrects the anaemia while the cord damage continues.
+
+Copper deficiency, for example after bariatric surgery or excess zinc, causes the same picture. [nl_bradley]
+
+# Common mistakes
+- Being reassured by a normal haemoglobin and MCV.
+- Delaying treatment while waiting for confirmatory tests in a patient with myelopathy.
+
+verify: Indian practice often uses methylcobalamin or cyanocobalamin injections in place of hydroxocobalamin; regimens differ.
+
+=== nl-wernicke
+title: Wernicke encephalopathy and Korsakoff syndrome
+area: Nutritional
+summary: Who is at risk, why the triad misleads, the Caine criteria, MRI, and thiamine dosing.
+keywords: wernicke, thiamine, korsakoff, caine criteria, ophthalmoplegia, ataxia, confusion, alcohol, hyperemesis, bariatric, pabrinex
+drugs: glucose-iv, magnesium-sulfate
+protocols: electrolytes
+---
+Wernicke encephalopathy is caused by thiamine deficiency. It is missed because doctors wait for the full triad, and because they think only of alcohol. [nl_efns_we,nl_adams]
+
+# Who is at risk
+- People with alcohol dependence. [nl_efns_we,nl_bradley]
+- Pregnant women with hyperemesis, and anyone with prolonged vomiting. [nl_efns_we,nl_bradley]
+- Patients after bariatric surgery. [nl_efns_we,nl_bradley]
+- Patients with cancer, starvation or refeeding. [nl_efns_we,nl_bradley]
+
+# Diagnosis
+The triad of confusion, eye signs and ataxia is present in only a minority. [nl_efns_we,nl_adams] The Caine criteria are more sensitive and need two of these four: [nl_caine]
+- Dietary deficiency.
+- Eye signs.
+- Cerebellar dysfunction.
+- Altered mental state or mild memory impairment.
+
+MRI may show symmetrical signal change in the medial thalami, mammillary bodies, periaqueductal grey matter and tectal plate. A normal scan does not exclude the diagnosis. [nl_efns_we]
+
+# Treatment
+The European (EFNS) guideline recommends thiamine 200 mg three times a day, preferably intravenously. Give it before any carbohydrate, and continue until there is no further improvement. [nl_efns_we] Eye signs may improve within hours, which supports the diagnosis.
+
+! Glucose given to a thiamine-deficient patient can precipitate the disease. In hypoglycaemia, give both together and do not delay the glucose.
+
+# Korsakoff syndrome
+This is the lasting result of late or missed treatment. The patient cannot form new memories and fills the gaps with invented ones, while attention and other abilities are relatively preserved. [nl_adams]
+
+# Common mistakes
+- Giving IV dextrose to a malnourished or alcohol-dependent patient without thiamine.
+- Waiting for blood thiamine levels or MRI before treating.
+
+verify: Higher-dose UK regimens rest on Royal College of Physicians guidance not cited here.
