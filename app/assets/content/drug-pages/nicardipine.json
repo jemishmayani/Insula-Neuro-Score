@@ -1,5 +1,5 @@
 {
- "summary": "Dihydropyridine calcium channel blocker given as an IV infusion for smooth, titratable blood pressure control. Widely used after ICH, around thrombolysis and after aneurysm securing.",
+ "summary": "Nicardipine is a calcium-channel blocker given by infusion. It lowers blood pressure smoothly, and the rate can be adjusted every few minutes. This suits intracerebral haemorrhage, thrombolysis and the care of a secured aneurysm. The IV form is not available in many Indian hospitals, where labetalol is the usual alternative.",
  "adult": [
   {
    "for": "Acute stroke, ICH and SAH blood pressure control",
@@ -49,7 +49,7 @@
    ]
   }
  ],
- "paeds_note": "Not licensed under 18 years; doses are from the AAP 2017 guideline.",
+ "paeds_note": "Not licensed under 18 years; doses are from the American Academy of Pediatrics 2017 guideline.",
  "renal": [
   "Exposure rises in moderate impairment; titrate carefully"
  ],
@@ -67,44 +67,41 @@
  "moa": "Blocks L-type calcium channels, more in vascular than cardiac muscle. Systemic vascular resistance falls, lowering blood pressure with little negative inotropy.",
  "adverse": {
   "common": [
-   "Headache (about 13%)",
-   "Cardiovascular: hypotension, reflex tachycardia",
-   "Nausea and vomiting",
-   "Phlebitis at peripheral sites"
+   "Headache occurs in about 13%.",
+   "Hypotension and a fast heart rate are common.",
+   "Nausea and vomiting may occur.",
+   "Phlebitis is common at peripheral sites."
   ],
   "serious": [
-   "Excessive hypotension in acute stroke or ICH",
-   "Angina or worsening heart failure",
-   "AV block (rare)",
-   "Thrombocytopenia (rare)"
+   "Too great a fall in blood pressure harms the brain in acute stroke or haemorrhage.",
+   "Angina or heart failure may worsen.",
+   "Heart block and low platelets are rare."
   ]
  },
  "interactions": [
-  "CYP3A4 inhibitors and cimetidine: higher levels",
-  "Ciclosporin and tacrolimus: levels rise; monitor",
-  "Other antihypertensives and sedatives: additive hypotension",
-  "Beta blockers: generally fine but watch in heart failure"
+  "CYP3A4 inhibitors and cimetidine raise its level.",
+  "It raises the levels of ciclosporin and tacrolimus, so monitor them.",
+  "Other antihypertensive drugs and sedatives add to the hypotension.",
+  "It can be combined with a beta blocker, but watch for heart failure."
  ],
  "contra": [
-  "Advanced aortic stenosis",
-  "Hypersensitivity"
+  "Do not give it in advanced aortic stenosis.",
+  "Do not give it to a patient with hypersensitivity."
  ],
  "cautions": [
-  "Heart failure",
-  "Abrupt beta-blocker withdrawal is not covered",
-  "Large fluid volume with dilute solutions"
+  "Heart failure may worsen.",
+  "It does not protect a patient whose beta blocker has been stopped suddenly.",
+  "A dilute solution brings a large volume of fluid."
  ],
  "boxed": [],
  "admin": [
-  "Dilute 25 mg vials in 240 mL to 0.1 mg/mL, or use premixed bags",
-  "Central line or large peripheral vein; change a peripheral site every 12 hours",
-  "Infusion pump only"
+  "Dilute a 25 mg vial in 240 mL to 0.1 mg/mL, or use a premixed bag.",
+  "Use a central line or a large peripheral vein, and change a peripheral site every 12 hours.",
+  "Give it only by infusion pump."
  ],
  "monitor": [
-  "Blood pressure every 5 to 15 minutes while titrating",
-  "Heart rate",
-  "Infusion site",
-  "Fluid balance"
+  "Measure blood pressure every 5 to 15 minutes while you adjust the rate.",
+  "Watch the heart rate, infusion site and fluid balance."
  ],
  "refs": [
   "d04_nicardipine_iv",

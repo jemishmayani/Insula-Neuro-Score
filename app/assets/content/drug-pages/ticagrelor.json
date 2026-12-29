@@ -42,11 +42,11 @@
  "paeds": [],
  "paeds_note": "Not established in children; a trial in sickle cell disease did not show benefit.",
  "renal": [
-  "No dose change",
+  "No dose change is needed",
   "Not studied in dialysis; exposure is higher on haemodialysis and it is not dialysable"
  ],
  "hepatic": [
-  "Avoid in severe impairment",
+  "Avoid it in severe impairment",
   "Moderate impairment: limited data, higher exposure; weigh risk and benefit",
   "Mild: no change"
  ],
@@ -111,6 +111,6 @@
   "frontera2016"
  ],
  "check": [
-  "No approved reversal agent; NCS 2016 suggests platelet transfusion only for antiplatelet-associated ICH needing surgery; confirm current guidance"
+  "No approved reversal agent; Neurocritical Care Society 2016 suggests platelet transfusion only for antiplatelet-associated ICH needing surgery; confirm current guidance"
  ]
 }

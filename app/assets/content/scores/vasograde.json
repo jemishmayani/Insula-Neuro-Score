@@ -185,7 +185,7 @@
    "tone": "high",
    "label": "Red",
    "summary": "WFNS IV–V. In the validation study the odds of delayed cerebral ischaemia were about three times those of green (OR 3.19, 95% CI 2.07–4.50).",
-   "detail": "A group-level association; monitor every patient with SAH for delayed cerebral ischaemia according to local protocol."
+   "detail": "A group-level association. Monitor every patient with SAH for delayed cerebral ischaemia, whatever the colour."
   },
   {
    "id": "none",

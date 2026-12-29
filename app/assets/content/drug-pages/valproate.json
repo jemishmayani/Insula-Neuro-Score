@@ -1,5 +1,5 @@
 {
- "summary": "Broad-spectrum antiseizure medicine, also used for migraine prevention and bipolar disorder. It is an effective second-line drug in status epilepticus, but a major teratogen and a cause of liver failure, pancreatitis and hyperammonaemia.",
+ "summary": "Valproate is a broad-spectrum antiseizure medicine that works in focal, generalised, absence and myoclonic seizures, and is also used to prevent migraine and in bipolar disorder. It is an effective second-line drug in status epilepticus and can be loaded in 10 minutes. It is also a major teratogen, and can cause liver failure, pancreatitis and a high ammonia with a normal liver. Avoid it in women who could become pregnant whenever another drug will do.",
  "adult": [
   {
    "for": "Established status epilepticus",
@@ -71,7 +71,7 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No routine dose change",
+  "No routine dose change is needed",
   "Free fraction rises, so total levels underestimate exposure; judge by clinical effect"
  ],
  "hepatic": [
@@ -90,39 +90,37 @@
  "moa": "Several actions: blocks sodium and T-type calcium channels and raises brain GABA. This explains its broad spectrum across focal, generalised, absence and myoclonic seizures.",
  "adverse": {
   "common": [
-   "Neurological: tremor, drowsiness",
-   "Gastrointestinal: nausea, dyspepsia",
-   "Metabolic: weight gain, polycystic ovaries and menstrual change",
-   "Skin and hair: hair thinning"
+   "Tremor and drowsiness are common and related to the dose.",
+   "Nausea and indigestion improve when it is taken with food.",
+   "Weight gain, polycystic ovaries and menstrual change may occur.",
+   "Hair may become thin."
   ],
   "serious": [
-   "Liver: fatal hepatotoxicity, mostly in the first 6 months, highest under 2 years and with POLG disease",
-   "Pancreas: haemorrhagic pancreatitis",
-   "Brain: hyperammonaemic encephalopathy, even with normal liver tests",
-   "Blood: dose-related thrombocytopenia and platelet dysfunction",
-   "Hypothermia; DRESS",
-   "Fetal harm: malformations and neurodevelopmental disorders"
+   "Fatal liver failure occurs mostly in the first 6 months. The risk is highest under 2 years and with POLG disease.",
+   "Haemorrhagic pancreatitis presents with abdominal pain and vomiting.",
+   "Encephalopathy with a high ammonia can occur even when liver tests are normal.",
+   "Low platelets and impaired platelet function are related to the dose.",
+   "Hypothermia and DRESS have been reported.",
+   "Exposure in pregnancy causes malformations and lasting neurodevelopmental disorders."
   ]
  },
  "interactions": [
-  "Carbapenems (meropenem, imipenem) drop valproate levels sharply within a day: avoid the combination",
-  "Raises lamotrigine levels about 2-fold: use the valproate lamotrigine schedule",
-  "Raises phenobarbital levels; displaces phenytoin and raises its free fraction",
-  "Topiramate: hyperammonaemia and hypothermia",
-  "Aspirin raises free valproate",
-  "Enzyme inducers lower valproate levels"
+  "Carbapenems such as meropenem and imipenem make the valproate level fall sharply within a day. Avoid the combination, because a larger dose does not overcome it.",
+  "Valproate roughly doubles the level of lamotrigine. Follow the lamotrigine schedule for patients on valproate.",
+  "It raises phenobarbital levels, displaces phenytoin from albumin and raises its free fraction.",
+  "With topiramate it can cause a high ammonia and hypothermia.",
+  "Aspirin raises free valproate, and enzyme inducers lower the total level."
  ],
  "contra": [
-  "Liver disease or significant liver dysfunction",
-  "POLG-related mitochondrial disease, and children under 2 suspected of it",
-  "Urea cycle disorders",
-  "Pregnancy, and women who could become pregnant outside a pregnancy prevention programme (UK, EU)",
-  "Known hypersensitivity"
+  "Do not give it in liver disease or significant liver dysfunction.",
+  "Do not give it in mitochondrial disease related to POLG, or to a child under 2 years who may have it.",
+  "Do not give it in urea cycle disorders.",
+  "In the UK and the European Union it is not used in pregnancy, or in women who could become pregnant outside a pregnancy prevention programme."
  ],
  "cautions": [
-  "Before neurosurgery: check platelets and consider platelet function",
-  "Metabolic disorders and unexplained encephalopathy: check ammonia",
-  "Elderly: start low and titrate slowly"
+  "Before neurosurgery, check the platelet count and consider a test of platelet function.",
+  "In a metabolic disorder, or an encephalopathy that is not explained, check ammonia.",
+  "In older patients start with a low dose and increase it slowly."
  ],
  "boxed": [
   "Hepatotoxicity, sometimes fatal, highest in children under 2 and with mitochondrial disease",
@@ -130,17 +128,17 @@
   "Pancreatitis, sometimes haemorrhagic and fatal"
  ],
  "admin": [
-  "IV: dilute in at least 50 mL sodium chloride 0.9%, glucose 5% or Ringer's lactate",
-  "Routine IV doses over 60 minutes; status loading over about 10 minutes",
-  "Do not crush enteric-coated or extended-release tablets",
-  "Start folic acid in women who may become pregnant"
+  "Dilute the IV dose in at least 50 mL of sodium chloride 0.9%, glucose 5% or Ringer's lactate.",
+  "Give a routine IV dose over 60 minutes, and a loading dose for status epilepticus over about 10 minutes.",
+  "Do not crush enteric-coated or extended-release tablets.",
+  "Start folic acid in any woman who may become pregnant."
  ],
  "monitor": [
-  "Liver function before starting and often in the first 6 months",
-  "Platelets",
-  "Ammonia if drowsy, confused or vomiting",
-  "Total level about 50 to 100 mg/L when toxicity or poor control is suspected",
-  "Pregnancy status and contraception"
+  "Check liver function before starting and often during the first 6 months.",
+  "Check the platelet count.",
+  "Measure ammonia in a patient who becomes drowsy or confused, or who vomits.",
+  "Measure the total level when toxicity or poor control is suspected. The usual range is about 50 to 100 mg/L.",
+  "Review pregnancy status and contraception at each visit."
  ],
  "refs": [
   "d01_depakene_pi",

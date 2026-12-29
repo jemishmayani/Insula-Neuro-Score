@@ -54,7 +54,7 @@
  ],
  "paeds_note": "Contraindicated for induction in children.",
  "renal": [
-  "No dose change"
+  "No dose change is needed"
  ],
  "hepatic": [
   "Avoid after unexplained liver dysfunction with a previous halogenated anaesthetic"
@@ -64,7 +64,7 @@
   "FDA class warning on repeated or long third-trimester exposure"
  ],
  "lactation": [
-  "Negligible transfer; breastfeeding can resume once awake"
+  "Very little enters milk, and breastfeeding can resume once the mother is awake"
  ],
  "moa": "Volatile ether acting on GABA-A, glycine and NMDA receptors. Very low blood solubility gives fast onset and offset. Causes dose-related cerebral vasodilation and rise in CSF pressure.",
  "adverse": {

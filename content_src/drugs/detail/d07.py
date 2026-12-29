@@ -29,7 +29,7 @@ DETAIL = {
                 {"route": "IV or IM", "lines": ["15 mg/kg once daily, or 7.5 mg/kg every 12 hours", "Maximum 1.5 g a day; usual course 7 to 10 days", "Use twice-daily dosing in endocarditis and febrile neutropenia"]},
             ]},
             {"for": "Gram-negative meningitis or ventriculitis", "routes": [
-                {"route": "IV", "lines": ["15 mg/kg a day in 3 doses (every 8 hours), with peak and trough levels (IDSA 2017)"]},
+                {"route": "IV", "lines": ["15 mg/kg a day in 3 doses (every 8 hours), with peak and trough levels (Infectious Diseases Society of America 2017)"]},
                 {"route": "Intraventricular (specialist)", "lines": ["Usually 30 mg once daily (range 5 to 50 mg), given with IV therapy", "Clamp the drain for 15 to 60 minutes after each dose", "Adjust dose and interval to CSF levels, ventricle size and drain output"]},
             ]},
             {"for": "Drug-resistant tuberculosis", "routes": [
@@ -44,12 +44,12 @@ DETAIL = {
                 {"route": "IV", "lines": ["Term: 10 mg/kg first dose, then 7.5 mg/kg every 12 hours", "Preterm: 7.5 mg/kg every 12 hours"]},
             ]},
             {"for": "Meningitis or ventriculitis, infants and children", "routes": [
-                {"route": "IV", "lines": ["22.5 mg/kg a day in 3 doses (every 8 hours), with levels (IDSA 2017)"]},
+                {"route": "IV", "lines": ["22.5 mg/kg a day in 3 doses (every 8 hours), with levels (Infectious Diseases Society of America 2017)"]},
             ]},
         ],
         "paeds_note": "",
         "renal": ["Give a normal first dose of 7.5 mg/kg, then cut maintenance doses in line with creatinine clearance", "Lengthen the interval by trough level; avoid once-daily dosing below 20 mL/min", "Haemodialysis: 5 mg/kg after each session is a common regimen"],
-        "hepatic": ["No dose change needed"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["Crosses the placenta; aminoglycosides have caused irreversible congenital deafness", "Use only for serious infection with no safer option, and tell the patient of the risk"],
         "lactation": ["Not known whether it enters breast milk; the label advises stopping either breastfeeding or the drug"],
         "moa": "Binds the bacterial 30S ribosomal subunit and causes misreading of mRNA, killing bacteria in a concentration-dependent way. Its side chain protects it from many enzymes that inactivate gentamicin and tobramycin.",
@@ -75,7 +75,7 @@ DETAIL = {
                 {"route": "IV, once daily (extended interval)", "lines": ["5 to 7 mg/kg once daily using a local nomogram based on levels"]},
             ]},
             {"for": "Gram-negative meningitis or ventriculitis", "routes": [
-                {"route": "IV", "lines": ["5 mg/kg a day in 3 doses (every 8 hours) (IDSA 2017)"]},
+                {"route": "IV", "lines": ["5 mg/kg a day in 3 doses (every 8 hours) (Infectious Diseases Society of America 2017)"]},
                 {"route": "Intraventricular (specialist)", "lines": ["4 to 8 mg once daily, with IV therapy; clamp the drain 15 to 60 minutes", "Adjust to CSF levels and drain output"]},
             ]},
         ],
@@ -84,13 +84,13 @@ DETAIL = {
                 {"route": "IV or IM", "lines": ["1 year and over: 3 to 6 mg/kg a day, preferably as one dose", "Infants over 1 month: 4.5 to 7.5 mg/kg a day, preferably as one dose", "Neonates: 4 to 7 mg/kg once daily"]},
             ]},
             {"for": "Meningitis or ventriculitis, infants and children", "routes": [
-                {"route": "IV", "lines": ["7.5 mg/kg a day in 3 doses (every 8 hours) (IDSA 2017)"]},
+                {"route": "IV", "lines": ["7.5 mg/kg a day in 3 doses (every 8 hours) (Infectious Diseases Society of America 2017)"]},
                 {"route": "Intraventricular (specialist)", "lines": ["1 to 2 mg once daily"]},
             ]},
         ],
         "paeds_note": "",
         "renal": ["Reduce dose or lengthen interval by creatinine clearance (UK SmPC table), for example 80 mg every 12 hours at 30 to 70 mL/min", "US label shortcut: interval in hours about serum creatinine (mg/dL) x 8", "Haemodialysis: dose after each session, guided by levels"],
-        "hepatic": ["No dose change needed"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["Crosses the placenta and can damage the fetal ear and kidney", "Use only for life-threatening infection; monitor maternal levels and check the baby's hearing"],
         "lactation": ["Passes into milk but infant levels are usually low", "Watch the baby for diarrhoea, thrush and bloody stools"],
         "moa": "Binds the 30S ribosomal subunit, causing faulty protein synthesis and rapid, concentration-dependent killing of Gram-negative bacilli. It has a post-antibiotic effect, which supports once-daily dosing.",
@@ -128,7 +128,7 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change needed"],
+        "renal": ["No dose change is needed"],
         "hepatic": ["Use with care in liver disease or with other hepatotoxic drugs"],
         "pregnancy": ["DHR-ICMR lists it as contraindicated; use azithromycin instead", "Tetracyclines given after mid-pregnancy can stain the baby's teeth"],
         "lactation": ["Small amounts enter milk; a short course is unlikely to harm the infant, but avoid long courses"],
@@ -192,8 +192,8 @@ DETAIL = {
             ]},
             {"for": "Tuberculous meningitis", "routes": [
                 {"route": "WHO and ATS/CDC/IDSA", "lines": ["2 months of HRZE, then HR for 10 months (12 months in all); ATS allows 9 to 12 months"]},
-                {"route": "India, NTEP STW 2022", "lines": ["2 months of HRZE, then HRE for at least 10 months, using FDCs by weight band"]},
-                {"route": "India, ICMR adult TBM workflow 2022", "lines": ["2 months of HRZE (or HRZS), then HRZ for at least 10 months; ethambutol is dropped for toxicity"]},
+                {"route": "India, national tuberculosis workflow 2022", "lines": ["2 months of HRZE, then HRE for at least 10 months, using FDCs by weight band"]},
+                {"route": "India, ICMR adult national tuberculous meningitis workflow 2022", "lines": ["2 months of HRZE (or HRZS), then HRZ for at least 10 months; ethambutol is dropped for toxicity"]},
                 {"route": "Corticosteroids", "lines": [_TB_STEROID, "WHO: dexamethasone or prednisolone tapered over 6 to 8 weeks"]},
             ]},
             {"for": "TB preventive treatment", "routes": [
@@ -209,7 +209,7 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change", "On haemodialysis, give after the session", "Give pyridoxine: kidney failure raises the neuropathy risk"],
+        "renal": ["No dose change is needed", "On haemodialysis, give after the session", "Give pyridoxine: kidney failure raises the neuropathy risk"],
         "hepatic": ["Avoid in acute liver disease", "In stable chronic liver disease, use with frequent liver tests or a regimen with fewer hepatotoxic drugs", "Stop if ALT is above 3 times normal with symptoms or jaundice, or above 5 times without symptoms"],
         "pregnancy": ["Safe and recommended; give pyridoxine with it"],
         "lactation": ["Compatible with breastfeeding; give the mother pyridoxine and watch the infant for jaundice"],
@@ -255,7 +255,7 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change"],
+        "renal": ["No dose change is needed"],
         "hepatic": ["Contraindicated in jaundice", "In other liver impairment do not exceed 8 mg/kg a day and check liver tests often"],
         "pregnancy": ["Use as part of standard TB treatment", "If given in the last weeks, give vitamin K to mother and newborn to prevent bleeding"],
         "lactation": ["Small amounts enter milk; compatible with breastfeeding"],
@@ -281,7 +281,7 @@ DETAIL = {
                 {"route": "Oral, daily", "lines": ["25 mg/kg (range 20 to 30) once daily for 2 months; maximum 2 g (WHO, NTEP)", "India: given within the HRZE FDC (Z 400 mg per tablet) by weight band", "ATS by weight: 40 to 55 kg 1000 mg; 56 to 75 kg 1500 mg; 76 to 90 kg 2000 mg"]},
             ]},
             {"for": "Tuberculous meningitis", "routes": [
-                {"route": "Oral", "lines": ["WHO, ATS and NTEP STW: first 2 months only", "ICMR adult TBM workflow 2022: continue with HR for at least 10 more months"]},
+                {"route": "Oral", "lines": ["WHO, ATS and NTEP STW: first 2 months only", "ICMR adult national tuberculous meningitis workflow 2022: continue with HR for at least 10 more months"]},
             ]},
         ],
         "paeds": [
@@ -319,7 +319,7 @@ DETAIL = {
                 {"route": "Oral, daily", "lines": ["15 mg/kg (range 12 to 18) once daily (NTEP); maximum 1.6 g (ATS weight bands)", "India: in HRZE and HRE FDCs (E 275 mg per tablet) by weight band", "ATS by weight: 40 to 55 kg 800 mg; 56 to 75 kg 1200 mg; 76 to 90 kg 1600 mg"]},
             ]},
             {"for": "Tuberculous meningitis", "routes": [
-                {"route": "Oral", "lines": ["WHO and ATS: first 2 months only", "NTEP STW 2022: continued as HRE for at least 10 months", "ICMR adult TBM workflow 2022: dropped after 2 months because of toxicity"]},
+                {"route": "Oral", "lines": ["WHO and ATS: first 2 months only", "national tuberculosis workflow 2022: continued as HRE for at least 10 months", "ICMR adult national tuberculous meningitis workflow 2022: dropped after 2 months because of toxicity"]},
             ]},
         ],
         "paeds": [
@@ -333,8 +333,8 @@ DETAIL = {
         "paeds_note": "",
         "renal": ["Toxicity more likely as it is cleared by the kidney", "Creatinine clearance below 30 mL/min or haemodialysis: 15 to 25 mg/kg three times a week, after dialysis (ATS)"],
         "hepatic": ["No dose change; useful in regimens for patients with liver disease"],
-        "pregnancy": ["Safe in pregnancy"],
-        "lactation": ["Compatible with breastfeeding"],
+        "pregnancy": ["It is safe in pregnancy"],
+        "lactation": ["It is compatible with breastfeeding"],
         "moa": "Inhibits mycobacterial arabinosyl transferases, blocking arabinogalactan synthesis in the cell wall. Mainly bacteriostatic; enters CSF only when the meninges are inflamed.",
         "adverse": {
             "common": ["Gut: nausea, abdominal pain", "Metabolic: raised uric acid", "Headache, dizziness"],
@@ -355,7 +355,7 @@ DETAIL = {
         "summary": "Benzimidazole anthelmintic used for viable parenchymal neurocysticercosis, given with corticosteroids, and for hydatid disease. Never start it before raised intracranial pressure is controlled.",
         "adult": [
             {"for": "Neurocysticercosis, 1 or 2 viable parenchymal cysts", "routes": [
-                {"route": "Oral", "lines": ["15 mg/kg a day in 2 doses with food, for 10 to 14 days; maximum 1200 mg a day (IDSA/ASTMH 2017)", "US label: 400 mg twice daily (60 kg and over) for 8 to 30 days", "Start corticosteroids before the first dose"]},
+                {"route": "Oral", "lines": ["15 mg/kg a day in 2 doses with food, for 10 to 14 days; maximum 1200 mg a day (Infectious Diseases Society of America 2017)", "US label: 400 mg twice daily (60 kg and over) for 8 to 30 days", "Start corticosteroids before the first dose"]},
             ]},
             {"for": "Neurocysticercosis, more than 2 viable cysts", "routes": [
                 {"route": "Oral", "lines": ["Albendazole 15 mg/kg a day (maximum 1200 mg a day) plus praziquantel 50 mg/kg a day for 10 to 14 days"]},
@@ -369,14 +369,14 @@ DETAIL = {
         ],
         "paeds": [
             {"for": "Neurocysticercosis", "routes": [
-                {"route": "Oral", "lines": ["15 mg/kg a day in 2 doses with food for 10 to 14 days; maximum 800 mg a day (label) or 1200 mg (IDSA)", "Give with corticosteroids, as in adults"]},
+                {"route": "Oral", "lines": ["15 mg/kg a day in 2 doses with food for 10 to 14 days; maximum 800 mg a day (label) or 1200 mg (Infectious Diseases Society of America)", "Give with corticosteroids, as in adults"]},
             ]},
             {"for": "Intestinal worms (deworming)", "routes": [
                 {"route": "Oral, single dose", "lines": ["1 to 2 years: 200 mg; 2 years and over: 400 mg (India's National Deworming Day)"]},
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change described"],
+        "renal": ["No dose change is described"],
         "hepatic": ["Higher levels and more hepatotoxicity; check liver tests closely and stop if enzymes rise markedly"],
         "pregnancy": ["Avoid: teratogenic in animals", "Do a pregnancy test before treatment and use effective contraception during and after it"],
         "lactation": ["Small amounts enter milk; single deworming doses are acceptable, and longer courses need specialist judgement"],
@@ -386,7 +386,7 @@ DETAIL = {
             "serious": ["Seizures, raised intracranial pressure or new deficit as cysts die", "Bone marrow suppression (agranulocytosis, pancytopenia), including fatal cases", "Hepatitis", "Retinal damage when retinal cysts are present", "Severe skin reactions (rare)"],
         },
         "interactions": ["Dexamethasone: albendazole sulfoxide levels about 56% higher", "Praziquantel: sulfoxide exposure about 50% higher", "Cimetidine: higher levels in bile and cyst fluid", "Carbamazepine, phenytoin and phenobarbital: may lower levels", "Theophylline: check levels"],
-        "contra": ["Hypersensitivity to benzimidazoles", "Neurocysticercosis with untreated hydrocephalus or diffuse cerebral oedema (IDSA)"],
+        "contra": ["Hypersensitivity to benzimidazoles", "Neurocysticercosis with untreated hydrocephalus or diffuse cerebral oedema (Infectious Diseases Society of America)"],
         "cautions": ["Liver disease", "Low blood counts", "Ocular cysticercosis: examine the fundi first; eye cysts need surgery"],
         "boxed": [],
         "admin": ["Take with a fatty meal to improve absorption", "Tablets may be crushed or chewed for children", "Continue antiseizure medicine throughout"],
@@ -399,7 +399,7 @@ DETAIL = {
         "summary": "Anthelmintic for schistosomiasis and liver flukes, used off-label with albendazole in neurocysticercosis with more than 2 viable cysts. Rifampicin and enzyme-inducing drugs can make it ineffective.",
         "adult": [
             {"for": "Neurocysticercosis, more than 2 viable parenchymal cysts", "routes": [
-                {"route": "Oral", "lines": ["50 mg/kg a day in 3 doses with albendazole 15 mg/kg a day, for 10 to 14 days (IDSA/ASTMH 2017)", "Give corticosteroids from before the first dose"]},
+                {"route": "Oral", "lines": ["50 mg/kg a day in 3 doses with albendazole 15 mg/kg a day, for 10 to 14 days (Infectious Diseases Society of America 2017)", "Give corticosteroids from before the first dose"]},
             ]},
             {"for": "Schistosomiasis", "routes": [
                 {"route": "Oral", "lines": ["20 mg/kg three times in one day, 4 to 6 hours apart"]},
@@ -414,7 +414,7 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change needed"],
+        "renal": ["No dose change is needed"],
         "hepatic": ["Moderate or severe impairment (Child-Pugh B or C): higher, longer exposure; use with care"],
         "pregnancy": ["Limited human data; WHO supports treating schistosomiasis in pregnancy", "Neurocysticercosis treatment is usually deferred until after delivery"],
         "lactation": ["Enters milk; older labels advise not breastfeeding on the day of treatment and for 72 hours after"],
@@ -486,10 +486,10 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change needed"],
-        "hepatic": ["No dose change needed"],
-        "pregnancy": ["Use for severe malaria in any trimester; do not delay treatment", "Uncomplicated malaria in the first trimester: NVBDCP 2013 advises oral quinine for 7 days"],
-        "lactation": ["Compatible with breastfeeding"],
+        "renal": ["No dose change is needed"],
+        "hepatic": ["No dose change is needed"],
+        "pregnancy": ["Use for severe malaria in any trimester; do not delay treatment", "Uncomplicated malaria in the first trimester: national malaria guideline 2013 advises oral quinine for 7 days"],
+        "lactation": ["It is compatible with breastfeeding"],
         "moa": "Converted quickly to dihydroartemisinin. Its endoperoxide bridge reacts with haem iron to form free radicals that kill blood-stage parasites, including young ring forms, faster than quinine.",
         "adverse": {
             "common": ["Blood: fall in haemoglobin, low reticulocyte count early", "Gut: nausea, vomiting", "Dizziness, rash"],
@@ -502,15 +502,15 @@ DETAIL = {
         "admin": ["US product: reconstitute 110 mg vial to 10 mg/mL; slow IV bolus over 1 to 2 minutes; use within 1.5 hours", "60 mg vial (WHO and Indian products): dissolve in 1 mL 5% sodium bicarbonate, then dilute with saline or 5% glucose", "Not as a continuous infusion"],
         "monitor": ["Haemoglobin weekly for 4 weeks after treatment (CDC)", "Parasite count every 12 to 24 hours", "Glucose, kidney function and conscious level in cerebral malaria"],
         "refs": ["r3n_artesunate", "r3n_who_malaria", "r3n_cdc_malaria", "d07_nvbdcp2013", "pi"],
-        "check": ["60 mg vial reconstitution steps follow the WHO-prequalified product insert as usually described; check the insert of the product in use", "WHO now also allows artemether-lumefantrine in the first trimester; NVBDCP 2013 has not been checked for an update"],
+        "check": ["60 mg vial reconstitution steps follow the WHO-prequalified product insert as usually described; check the insert of the product in use", "WHO now also allows artemether-lumefantrine in the first trimester; national malaria guideline 2013 has not been checked for an update"],
     },
 
     # ------------------------------------------------------------------ immunoglobulins
     "ivig": {
-        "summary": "Pooled human IgG used for Guillain-Barré syndrome, myasthenic crisis, CIDP, multifocal motor neuropathy and autoimmune encephalitis. Main risks are thrombosis, kidney injury, aseptic meningitis and haemolysis.",
+        "summary": "Intravenous immunoglobulin is pooled human IgG. It is used for Guillain-Barré syndrome, myasthenic crisis, chronic inflammatory demyelinating polyneuropathy (CIDP), multifocal motor neuropathy and autoimmune encephalitis. In Guillain-Barré syndrome and myasthenic crisis it works as well as plasma exchange and is easier to give. It thickens the blood and brings a large volume, so check kidney function and the risk of thrombosis first, and hydrate the patient.",
         "adult": [
             {"for": "Guillain-Barré syndrome", "routes": [
-                {"route": "IV infusion", "lines": ["0.4 g/kg a day for 5 days (2 g/kg total)", "For patients unable to walk unaided, within 2 weeks of onset (EAN/PNS 2023)", "A second course is not recommended for poor response"]},
+                {"route": "IV infusion", "lines": ["0.4 g/kg a day for 5 days (2 g/kg total)", "For patients unable to walk unaided, within 2 weeks of onset (European Academy of Neurology 2023)", "A second course is not recommended for poor response"]},
             ]},
             {"for": "Myasthenic crisis or severe exacerbation", "routes": [
                 {"route": "IV infusion", "lines": ["2 g/kg total over 2 to 5 days", "Also used to optimise strength before thymectomy"]},
@@ -532,20 +532,54 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["Use a sucrose-free product at the slowest practical rate", "Ensure good hydration; avoid loop diuretics", "Check creatinine before and after each course"],
-        "hepatic": ["No dose change needed"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["Widely used; IgG crosses the placenta mainly in the third trimester", "No harmful effects are expected from clinical experience"],
         "lactation": ["Compatible; immunoglobulin in milk may protect the infant"],
         "moa": "Saturates the neonatal Fc receptor so pathogenic IgG is broken down faster. It also blocks Fc receptors on immune cells, neutralises autoantibodies through anti-idiotypes and inhibits complement.",
         "adverse": {
-            "common": ["Infusion: headache, fever, chills, flushing, myalgia, nausea", "Blood pressure changes during infusion", "Fatigue and headache for 1 to 2 days after; eczematous rash"],
-            "serious": ["Thrombosis: stroke, myocardial infarction, deep vein thrombosis, pulmonary embolism", "Acute kidney injury, mainly with sucrose-containing products", "Aseptic meningitis within hours to 2 days, more with 2 g/kg and fast rates", "Haemolysis, more in blood groups A, B and AB", "Fluid overload and transfusion-related acute lung injury", "Anaphylaxis, especially with IgA deficiency and anti-IgA antibodies"],
+            "common": [
+                "Headache, fever, chills, flushing, muscle pain and nausea are common during the infusion. Slow the rate.",
+                "Blood pressure may change.",
+                "Tiredness and headache may last for a day or two, and an eczema-like rash can appear.",
+            ],
+            "serious": [
+                "Stroke, heart attack, deep vein thrombosis and pulmonary embolism can occur.",
+                "Acute kidney injury occurs mainly with products that contain sucrose.",
+                "Aseptic meningitis causes headache and neck stiffness within 2 days, more often after 2 g/kg and fast rates.",
+                "Haemolysis is more likely in blood groups A, B and AB.",
+                "Fluid overload and lung injury can occur.",
+                "Anaphylaxis can occur, above all in IgA deficiency with antibodies.",
+            ],
         },
-        "interactions": ["Live vaccines (measles, mumps, rubella, varicella): delay for 3 months; measles response may be blunted up to a year", "Loop diuretics: avoid during infusion", "Serology: passively transferred antibodies can give false positives (including Coombs test)", "Efgartigimod: each lowers the other's effect; plan the timing"],
-        "contra": ["Previous anaphylaxis to human immunoglobulin", "IgA deficiency with anti-IgA antibodies", "Hyperprolinaemia (proline-stabilised products such as Privigen)"],
-        "cautions": ["Thrombotic risk: older age, obesity, immobility, past thrombosis, hyperviscosity, oestrogens", "Kidney disease, diabetes, dehydration", "Heart failure: volume load"],
+        "interactions": [
+            "Delay live vaccines (measles, mumps, rubella, varicella) for 3 months. The response to measles vaccine may be weak for up to a year.",
+            "Avoid loop diuretics during the infusion.",
+            "Antibodies in the product can give false positive blood tests, including the Coombs test.",
+            "Efgartigimod and immunoglobulin weaken each other, so plan their timing.",
+        ],
+        "contra": [
+            "Do not give it after anaphylaxis to human immunoglobulin.",
+            "Do not give it to a patient with IgA deficiency who has antibodies to IgA.",
+            "Do not give products stabilised with proline, such as Privigen, in hyperprolinaemia.",
+        ],
+        "cautions": [
+            "Thrombosis is more likely with older age, obesity, immobility, previous thrombosis, thick blood and oestrogens.",
+            "Kidney injury is more likely with kidney disease, diabetes and dehydration.",
+            "The volume can precipitate heart failure.",
+        ],
         "boxed": ["US labels: thrombosis may occur; kidney dysfunction and failure, mainly with sucrose-containing products; use the minimum dose and rate in at-risk patients"],
-        "admin": ["Follow the product's rates: for 10% Privigen, 0.3 mL/kg/h for 30 minutes, then up to 4.8 mL/kg/h if tolerated", "Indian products include 5% and 10% strengths; rates differ by brand", "Hydrate before infusion; premedicate with paracetamol and an antihistamine after previous reactions", "Dose on adjusted body weight in obesity"],
-        "monitor": ["Pulse, blood pressure and temperature during infusion", "Creatinine before and within a few days of each course", "Haemoglobin at 2 to 4 days after high doses", "In GBS and myasthenia: vital capacity and bulbar function"],
+        "admin": [
+            "Follow the rates of the product. For 10% Privigen, start at 0.3 mL/kg/h for 30 minutes, and increase to 4.8 mL/kg/h at most.",
+            "Indian products come as 5% and 10%, and their rates differ.",
+            "Hydrate the patient first. After an earlier reaction, give paracetamol and an antihistamine before the infusion.",
+            "In obesity calculate the dose on adjusted body weight.",
+        ],
+        "monitor": [
+            "Check pulse, blood pressure and temperature during the infusion.",
+            "Check creatinine before each course and within a few days after it.",
+            "After high doses check haemoglobin at 2 to 4 days.",
+            "In Guillain-Barré syndrome and myasthenia follow vital capacity and swallowing.",
+        ],
         "refs": ["ean_gbs", "mg_consensus", "sa_ean_cidp", "p3_abboud2021", "d07_privigen_ema", "pi"],
         "check": ["Adjusted body weight dosing in obesity and premedication practice rest on general teaching", "Haemoglobin timing after high doses is general teaching"],
     },
@@ -566,8 +600,8 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change needed"],
-        "hepatic": ["No dose change needed"],
+        "renal": ["No dose change is needed"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["Give if clearly needed; no animal studies, but human immunoglobulins have long use in pregnancy"],
         "lactation": ["No known risk to the breastfed infant"],
         "moa": "Supplies preformed human IgG antibodies that bind and neutralise circulating tetanospasmin before it enters nerve terminals. It gives passive immunity for about 3 to 4 weeks.",
@@ -587,7 +621,7 @@ DETAIL = {
 
     # ------------------------------------------------------------------ myasthenia and immunotherapy
     "pyridostigmine": {
-        "summary": "Oral acetylcholinesterase inhibitor for symptomatic treatment of myasthenia gravis. Doses are titrated to strength and side effects; excess causes cholinergic crisis.",
+        "summary": "Pyridostigmine slows the breakdown of acetylcholine and relieves the weakness of myasthenia gravis for a few hours. It treats the symptoms and not the disease. The dose is adjusted to strength and side effects. If a patient becomes weaker on a high dose, with sweating, small pupils and diarrhoea, think of cholinergic crisis before you give more.",
         "adult": [
             {"for": "Myasthenia gravis", "routes": [
                 {"route": "Oral", "lines": ["Start 30 to 60 mg 3 to 4 times a day and titrate", "Usual 30 to 120 mg a dose; total commonly 300 to 1200 mg a day (UK SmPC)", "Time doses before meals when bulbar weakness affects eating"]},
@@ -604,20 +638,48 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["Excreted largely unchanged in urine: lower doses may be needed; titrate to effect"],
-        "hepatic": ["No dose change described"],
+        "hepatic": ["No dose change is described"],
         "pregnancy": ["No harm to pregnancy seen in myasthenia; avoid excessive doses", "IV anticholinesterases can trigger uterine contractions late in pregnancy", "Watch the newborn for transient neonatal myasthenia"],
         "lactation": ["Only negligible amounts enter milk; compatible with breastfeeding"],
         "moa": "Reversibly inhibits acetylcholinesterase at the neuromuscular junction, so acetylcholine lasts longer and activates more of the remaining receptors. It is a quaternary amine and does not cross into the brain.",
         "adverse": {
-            "common": ["Muscarinic: diarrhoea, abdominal cramps, nausea, salivation, sweating", "Respiratory: more bronchial secretions", "Nicotinic: muscle cramps and fasciculations"],
-            "serious": ["Cholinergic crisis with overdose: weakness, respiratory failure, bradycardia, miosis", "Bradycardia and heart block", "Bromide rash"],
+            "common": [
+                "Diarrhoea, abdominal cramps, nausea, salivation and sweating are common.",
+                "Bronchial secretions increase.",
+                "Muscles may cramp or twitch.",
+            ],
+            "serious": [
+                "Overdose causes cholinergic crisis, with weakness, respiratory failure, a slow heart and small pupils.",
+                "Bradycardia and heart block can occur.",
+            ],
         },
-        "interactions": ["Non-depolarising neuromuscular blockers: effect opposed; suxamethonium: block prolonged", "Aminoglycosides, magnesium, some anaesthetics: weaken neuromuscular transmission", "Atropine and anticholinergics: oppose muscarinic effects", "Corticosteroids: early worsening of myasthenia may occur when started", "Beta-blockers: more bradycardia", "Methylcellulose: can block absorption"],
-        "contra": ["Mechanical bowel or urinary obstruction", "Hypersensitivity to pyridostigmine or bromides"],
-        "cautions": ["Asthma or COPD", "Bradycardia, heart block, recent coronary occlusion", "Epilepsy, parkinsonism, peptic ulcer, hyperthyroidism, kidney impairment"],
+        "interactions": [
+            "It opposes non-depolarising muscle relaxants and prolongs the effect of suxamethonium.",
+            "Aminoglycosides, magnesium and some anaesthetics weaken neuromuscular transmission.",
+            "Atropine and similar drugs oppose its effects on the gut and glands.",
+            "Myasthenia may worsen for some days when a corticosteroid is started.",
+            "Beta blockers add to the bradycardia.",
+        ],
+        "contra": [
+            "Do not give it with mechanical obstruction of the bowel or urinary tract.",
+            "Do not give it to a patient with hypersensitivity to pyridostigmine or bromides.",
+        ],
+        "cautions": [
+            "It can cause bronchospasm in asthma or chronic lung disease.",
+            "Take care in bradycardia, heart block or a recent heart attack.",
+            "Take care in epilepsy, parkinsonism, peptic ulcer, hyperthyroidism and kidney impairment.",
+        ],
         "boxed": [],
-        "admin": ["Give at the patient's usual times, including in hospital; missed doses cause weakness", "Food may reduce gut side effects", "India: 60 mg tablets are standard"],
-        "monitor": ["Bulbar and limb strength through the day against dose times", "Vital capacity if weakness increases", "Heart rate", "Gut side effects"],
+        "admin": [
+            "Give it at the patient's own times, in hospital too. A missed dose causes weakness.",
+            "Food reduces the effects on the gut.",
+            "The standard tablet in India is 60 mg.",
+        ],
+        "monitor": [
+            "Compare bulbar and limb strength with the times of the doses.",
+            "Measure vital capacity if weakness increases.",
+            "Follow the heart rate and effects on the gut.",
+        ],
         "refs": ["r3n_mestinon", "mg_consensus", "r3n_mg2016", "pi"],
         "check": ["The oral pyridostigmine to neostigmine conversion is general teaching; check against local guidance", "Starting dose of 30 to 60 mg 3 to 4 times daily and holding during ventilation are general teaching"],
     },
@@ -671,7 +733,7 @@ DETAIL = {
         "renal": ["GFR below 25 mL/min/1.73 m2: avoid more than 1 g twice daily"],
         "hepatic": ["No change needed in stable liver disease; monitor"],
         "pregnancy": ["Contraindicated: miscarriage and major malformations (ear, face, heart)", "Two negative pregnancy tests 8 to 10 days apart before starting"],
-        "lactation": ["Contraindicated"],
+        "lactation": ["It is contraindicated"],
         "moa": "Its active form, mycophenolic acid, inhibits inosine monophosphate dehydrogenase. Lymphocytes depend on this pathway for guanine synthesis, so T and B cell proliferation is selectively reduced.",
         "adverse": {
             "common": ["Gut: diarrhoea, nausea, vomiting, abdominal pain", "Blood: leucopenia, anaemia", "Infections: urinary, respiratory, herpes"],
@@ -709,7 +771,7 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Neurological use in children (NMOSD, autoimmune encephalitis) follows specialist protocols.",
-        "renal": ["No dose change needed"],
+        "renal": ["No dose change is needed"],
         "hepatic": ["No data; hepatitis B reactivation can cause fulminant hepatitis"],
         "pregnancy": ["Avoid; effective contraception during and for 12 months after the last dose", "Exposed newborns may have B-cell depletion; delay their live vaccines"],
         "lactation": ["IgG passes into milk in small amounts and is poorly absorbed; data are limited"],
@@ -742,7 +804,7 @@ DETAIL = {
         "paeds": [],
         "paeds_note": "Safety and efficacy in children have not been established.",
         "renal": ["No change in mild impairment; very limited data in moderate or severe impairment"],
-        "hepatic": ["No data"],
+        "hepatic": ["There are no data"],
         "pregnancy": ["No human data; use only if benefit outweighs risk", "Expect lower passive antibody protection in the newborn after third-trimester exposure"],
         "lactation": ["No human data; use only if benefit outweighs risk"],
         "moa": "A modified IgG1 Fc fragment that binds the neonatal Fc receptor and stops it recycling IgG. IgG, including autoantibodies, is then degraded faster; levels fall by about 60 to 70%.",
@@ -778,7 +840,7 @@ DETAIL = {
         "renal": ["GFR below 10 mL/min: reduce dose by half", "Dialysable; give after haemodialysis"],
         "hepatic": ["Bilirubin 3.1 to 5 mg/dL: reduce dose by a quarter", "Severe impairment may reduce activation"],
         "pregnancy": ["Teratogenic and fetotoxic; avoid, especially in the first trimester", "Contraception for 12 months after treatment (women) and 6 months (men)"],
-        "lactation": ["Contraindicated"],
+        "lactation": ["It is contraindicated"],
         "moa": "A prodrug activated in the liver to phosphoramide mustard, which cross-links DNA and kills dividing cells. Lymphocytes, especially B cells, are very sensitive, which gives strong immunosuppression.",
         "adverse": {
             "common": ["Gut: nausea and vomiting", "Hair: alopecia", "Blood: leucopenia, lowest at 1 to 2 weeks", "Amenorrhoea"],
@@ -903,9 +965,9 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No change if not on dialysis", "Contraindicated in severe kidney impairment on dialysis"],
-        "hepatic": ["No change in mild or moderate impairment", "Contraindicated in severe impairment (Child-Pugh C)"],
+        "hepatic": ["No dose change is needed in mild or moderate impairment", "Contraindicated in severe impairment (Child-Pugh C)"],
         "pregnancy": ["Contraindicated; exclude pregnancy before starting and use reliable contraception", "Before conception, confirm plasma level below 0.02 mg/L on 2 tests 14 days apart, or do accelerated elimination"],
-        "lactation": ["Contraindicated"],
+        "lactation": ["It is contraindicated"],
         "moa": "The active metabolite of leflunomide. It inhibits dihydroorotate dehydrogenase, blocking de novo pyrimidine synthesis, so rapidly dividing activated T and B cells proliferate less.",
         "adverse": {
             "common": ["Liver: raised ALT", "Hair thinning, mostly in the first 6 months", "Gut: diarrhoea, nausea", "Blood pressure rise; paraesthesia"],

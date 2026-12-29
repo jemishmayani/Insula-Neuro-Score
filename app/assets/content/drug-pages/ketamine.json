@@ -1,5 +1,5 @@
 {
- "summary": "Dissociative anaesthetic and NMDA antagonist that keeps blood pressure, airway reflexes and breathing relatively preserved. Popular for intubating shocked or head-injured patients, procedural sedation and as an analgesic adjunct.",
+ "summary": "Ketamine is a dissociative anaesthetic that blocks the NMDA receptor. Blood pressure, airway reflexes and breathing are relatively well preserved, which makes it a good choice for intubating a patient in shock or with a head injury. It was once avoided in raised intracranial pressure. In a ventilated patient with a normal carbon dioxide, the evidence does not show a harmful rise. In small doses it also relieves pain.",
  "adult": [
   {
    "for": "Induction of anaesthesia or RSI",
@@ -61,7 +61,7 @@
  ],
  "paeds": [
   {
-   "for": "Procedural sedation (ACEP)",
+   "for": "Procedural sedation (American College of Emergency Physicians)",
    "routes": [
     {
      "route": "IV",
@@ -80,14 +80,14 @@
  ],
  "paeds_note": "US label: safety under 16 years not established. ACEP advises against dissociative sedation under 3 months.",
  "renal": [
-  "No dose change"
+  "No dose change is needed"
  ],
  "hepatic": [
   "Hepatic metabolism (CYP2B6, CYP3A4): use caution and titrate",
   "Repeated or long-term use can cause cholestatic liver injury"
  ],
  "pregnancy": [
-  "Limited human data",
+  "Human data are limited",
   "Repeated or prolonged anaesthetic exposure in the third trimester may affect fetal brain development (FDA class warning)"
  ],
  "lactation": [
@@ -96,45 +96,45 @@
  "moa": "Non-competitive NMDA receptor antagonist, giving dissociative anaesthesia and strong analgesia. Indirect sympathomimetic effects raise heart rate and blood pressure; direct myocardial depression shows when catecholamines are depleted.",
  "adverse": {
   "common": [
-   "Psychiatric: emergence reactions, vivid dreams, confusion, agitation",
-   "Cardiovascular: hypertension and tachycardia",
-   "Hypersalivation, nausea and vomiting",
-   "Nystagmus, diplopia, raised muscle tone"
+   "Vivid dreams, confusion or agitation may occur during waking.",
+   "Blood pressure and heart rate rise.",
+   "Salivation, nausea and vomiting are common.",
+   "Nystagmus, double vision and stiffness may occur."
   ],
   "serious": [
-   "Laryngospasm",
-   "Respiratory depression with rapid injection or overdose",
-   "Hypotension or cardiac decompensation in catecholamine-depleted patients",
-   "Cystitis and biliary injury with recurrent misuse"
+   "Laryngospasm can occur.",
+   "Rapid injection or overdose can depress breathing.",
+   "A patient whose catecholamines are exhausted may become hypotensive.",
+   "Repeated misuse damages the bladder and bile ducts."
   ]
  },
  "interactions": [
-  "Benzodiazepines, opioids, alcohol and other CNS depressants: profound sedation and respiratory depression",
-  "Theophylline and aminophylline: lower seizure threshold",
-  "Sympathomimetics and thyroid hormones: greater hypertension and tachycardia",
-  "CYP3A4 or CYP2B6 inhibitors and inducers alter levels"
+  "Benzodiazepines, opioids, alcohol and other depressants deepen sedation and depress breathing.",
+  "Theophylline and aminophylline with ketamine lower the seizure threshold.",
+  "Sympathomimetics and thyroid hormones increase hypertension and tachycardia.",
+  "Inhibitors and inducers of CYP3A4 or CYP2B6 change its level."
  ],
  "contra": [
-  "Patients in whom a significant rise in blood pressure would be dangerous",
-  "Hypersensitivity to ketamine or an excipient"
+  "Do not give it to a patient in whom a sharp rise in blood pressure would be dangerous.",
+  "Do not give it to a patient with hypersensitivity to ketamine or an excipient."
  ],
  "cautions": [
-  "Raised ICP: label advises monitoring; evidence suggests no harm to CPP when ventilation is controlled",
-  "Psychosis or schizophrenia",
-  "Uncontrolled hypertension, ischaemic heart disease, aortic dissection",
-  "Controlled drug: secure storage and records"
+  "In raised intracranial pressure the label advises monitoring. Control ventilation and carbon dioxide.",
+  "Take care in psychosis or schizophrenia.",
+  "Take care in uncontrolled hypertension, ischaemic heart disease and aortic dissection.",
+  "It is a controlled drug, so keep it locked and record its use."
  ],
  "boxed": [],
  "admin": [
-  "Available as 10, 50 and 100 mg/mL: dilute 100 mg/mL before IV use",
-  "Give IV induction doses over about 60 seconds",
-  "A small dose of midazolam can reduce emergence reactions in adults",
-  "Keep the room quiet during recovery"
+  "It is supplied as 10, 50 and 100 mg/mL. Dilute the 100 mg/mL strength before IV use.",
+  "Give an IV induction dose over about 60 seconds.",
+  "A small dose of midazolam can reduce unpleasant dreams on waking in adults.",
+  "Let the patient recover in a quiet place."
  ],
  "monitor": [
-  "Blood pressure, heart rate and ECG",
-  "Airway, oxygen saturation and end-tidal CO2",
-  "Neurological checks when ICP is raised"
+  "Watch blood pressure, heart rate and ECG.",
+  "Watch the airway, oxygen saturation and end-tidal carbon dioxide.",
+  "Repeat neurological checks when intracranial pressure is raised."
  ],
  "refs": [
   "ga_ketalar",

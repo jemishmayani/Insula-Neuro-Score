@@ -51,17 +51,17 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change needed"
+  "No dose change is needed"
  ],
  "hepatic": [
-  "No dose change needed"
+  "No dose change is needed"
  ],
  "pregnancy": [
   "Use for severe malaria in any trimester; do not delay treatment",
-  "Uncomplicated malaria in the first trimester: NVBDCP 2013 advises oral quinine for 7 days"
+  "Uncomplicated malaria in the first trimester: national malaria guideline 2013 advises oral quinine for 7 days"
  ],
  "lactation": [
-  "Compatible with breastfeeding"
+  "It is compatible with breastfeeding"
  ],
  "moa": "Converted quickly to dihydroartemisinin. Its endoperoxide bridge reacts with haem iron to form free radicals that kill blood-stage parasites, including young ring forms, faster than quinine.",
  "adverse": {
@@ -107,6 +107,6 @@
  ],
  "check": [
   "60 mg vial reconstitution steps follow the WHO-prequalified product insert as usually described; check the insert of the product in use",
-  "WHO now also allows artemether-lumefantrine in the first trimester; NVBDCP 2013 has not been checked for an update"
+  "WHO now also allows artemether-lumefantrine in the first trimester; national malaria guideline 2013 has not been checked for an update"
  ]
 }

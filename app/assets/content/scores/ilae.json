@@ -243,7 +243,7 @@
    "label": "Class 5",
    "summary": "Less than a 50% reduction of baseline seizure days to a 100% increase, with or without auras.",
    "range": "5",
-   "detail": "Assess seizure type, frequency and medication according to the clinical situation; the class depends on the baseline seizure-day frequency."
+   "detail": "Review seizure type, frequency and drug treatment. The class depends on the number of seizure days before surgery."
   },
   {
    "id": "c6",
@@ -251,7 +251,7 @@
    "label": "Class 6",
    "summary": "More than a 100% increase of baseline seizure days, with or without auras.",
    "range": "6",
-   "detail": "Assess seizure type, frequency and medication according to the clinical situation; the class depends on the baseline seizure-day frequency."
+   "detail": "Review seizure type, frequency and drug treatment. The class depends on the number of seizure days before surgery."
   }
  ],
  "clinicalContext": [

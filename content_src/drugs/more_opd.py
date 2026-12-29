@@ -325,7 +325,7 @@ M("atorvastatin", "Atorvastatin", "HMG-CoA reductase inhibitor (statin)", ["cere
    "Haemorrhagic stroke was more frequent with 80 mg than placebo in SPARCL"],
   ["Lipid profile after starting or changing the dose", "Liver enzymes before starting and when clinically indicated", "CK if muscle symptoms"],
   ["Weigh the 80 mg dose in patients with a previous haemorrhagic stroke (label caution from SPARCL)",
-   "Aneurysmal SAH: routine statins to prevent vasospasm or delayed cerebral ischaemia are not recommended (AHA 2023); continue a statin the patient already takes for another reason",
+   "Aneurysmal SAH: routine statins to prevent vasospasm or delayed cerebral ischaemia are not recommended (American Heart Association 2023); continue a statin the patient already takes for another reason",
    "NICE advises against starting a statin immediately in acute stroke but continuing one already prescribed",
    "Check for interacting antibiotics and antifungals during admissions"],
   ["opd_sparcl", "opd_aha_sp2021", "aha_sah", "opd_nice_stroke", "opd_lipitor", "ismp_lasa", "pi"]),
@@ -396,7 +396,7 @@ IND = {
     (CV, [("Acute coronary syndromes and coronary stenting", "with aspirin"), ("Peripheral arterial disease", None)]),
 ],
 "atorvastatin": [
-    (NEURO, [("Secondary prevention after ischaemic stroke or TIA", "80 mg (SPARCL)"), ("Aneurysmal SAH", "routine use to prevent vasospasm not recommended (AHA 2023)")]),
+    (NEURO, [("Secondary prevention after ischaemic stroke or TIA", "80 mg (SPARCL)"), ("Aneurysmal SAH", "routine use to prevent vasospasm not recommended (American Heart Association 2023)")]),
     (CV, [("Primary and secondary prevention of cardiovascular disease", None)]),
     (ENDO, [("Hyperlipidaemia, including familial hypercholesterolaemia", None)]),
 ],

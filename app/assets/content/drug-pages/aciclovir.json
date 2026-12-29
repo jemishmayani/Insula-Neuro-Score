@@ -1,5 +1,5 @@
 {
- "summary": "Antiviral that must be started at once whenever herpes simplex encephalitis is suspected, before imaging or CSF results. Also treats VZV encephalitis and serious zoster.",
+ "summary": "Aciclovir must be started at once whenever herpes simplex encephalitis is suspected, before the scan and the lumbar puncture. Treatment has brought mortality down sharply, and delay leaves survivors with memory loss. It also treats encephalitis from varicella-zoster virus. It can crystallise in the kidneys, so keep the patient well hydrated and infuse each dose over an hour.",
  "adult": [
   {
    "for": "Herpes simplex encephalitis (suspected or proven)",
@@ -8,7 +8,7 @@
      "route": "IV infusion",
      "lines": [
       "10 mg/kg every 8 hours, each over at least 1 hour",
-      "14 to 21 days (IDSA 2008); label gives 10 days",
+      "14 to 21 days (Infectious Diseases Society of America 2008); label gives 10 days",
       "Dose on ideal body weight in obesity",
       "Keep well hydrated"
      ]
@@ -21,7 +21,7 @@
     {
      "route": "IV infusion",
      "lines": [
-      "10 to 15 mg/kg every 8 hours for 10 to 14 days (IDSA 2008)",
+      "10 to 15 mg/kg every 8 hours for 10 to 14 days (Infectious Diseases Society of America 2008)",
       "Immunocompromised zoster (label): 10 mg/kg every 8 hours for 7 days"
      ]
     }
@@ -35,8 +35,9 @@
     {
      "route": "IV infusion",
      "lines": [
-      "20 mg/kg every 8 hours, each over 1 hour",
-      "Label 10 days; many guidelines give 14 to 21 days"
+      "20 mg/kg every 8 hours, each over 1 hour, in the US label. The UK label uses 500 mg/m2 every 8 hours",
+      "Some children's hospitals use 10 to 15 mg/kg every 8 hours, because kidney injury is more frequent at 20 mg/kg. Follow your unit and keep the child well hydrated",
+      "The label gives 10 days, and guidelines give 14 to 21 days"
      ]
     }
    ]
@@ -73,7 +74,7 @@
   "Haemodialysis: give the dose after each session"
  ],
  "hepatic": [
-  "No dose change needed"
+  "No dose change is needed"
  ],
  "pregnancy": [
   "Registry data show no rise in birth defects; give when indicated, as HSE is life-threatening"
@@ -84,42 +85,40 @@
  "moa": "Phosphorylated by viral thymidine kinase, then by host enzymes, to aciclovir triphosphate. This blocks viral DNA polymerase and ends the DNA chain, so it acts mainly in infected cells.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea, vomiting",
-   "Skin: rash",
-   "Local: phlebitis",
-   "Laboratory: rising creatinine"
+   "Nausea, vomiting and rash may occur.",
+   "Phlebitis is common at the infusion site.",
+   "Creatinine often rises a little."
   ],
   "serious": [
-   "Acute kidney injury from crystals, more with bolus doses or dehydration",
-   "Neurotoxicity: confusion, tremor, hallucinations, seizures, more in kidney failure",
-   "Severe tissue injury from extravasation (alkaline, pH about 11)",
-   "Thrombotic microangiopathy in the immunocompromised"
+   "Crystals can cause acute kidney injury, more often after a bolus or with dehydration.",
+   "Confusion, tremor, hallucinations and seizures occur, more often in kidney failure.",
+   "The solution is alkaline, with a pH of about 11, and damages tissue if it leaks.",
+   "Thrombotic microangiopathy has occurred in immunocompromised patients."
   ]
  },
  "interactions": [
-  "Nephrotoxic drugs (aminoglycosides, vancomycin, contrast, NSAIDs, ciclosporin): additive kidney injury",
-  "Probenecid and cimetidine: raise aciclovir levels",
-  "Mycophenolate: both levels rise in kidney impairment"
+  "Aminoglycosides, vancomycin, contrast, NSAIDs and ciclosporin add to the risk of kidney injury.",
+  "Probenecid and cimetidine raise its level.",
+  "With mycophenolate both levels rise in kidney impairment."
  ],
  "contra": [
-  "Hypersensitivity to aciclovir or valaciclovir"
+  "Do not give it to a patient with hypersensitivity to aciclovir or valaciclovir."
  ],
  "cautions": [
-  "Obesity: use ideal body weight",
-  "Dehydration or kidney impairment",
-  "Drug neurotoxicity can mimic worsening encephalitis"
+  "In obesity use ideal body weight.",
+  "Correct dehydration, and adjust the dose in kidney impairment.",
+  "Toxicity causes confusion and can look like worsening encephalitis."
  ],
  "boxed": [],
  "admin": [
-  "Dilute to 7 mg/mL or less and infuse over at least 1 hour",
-  "Never give as a bolus, IM or SC",
-  "Use each diluted dose within 24 hours; do not refrigerate (crystals)"
+  "Dilute it to 7 mg/mL or less and infuse it over at least 1 hour.",
+  "Never give it as a bolus, IM or SC.",
+  "Use each diluted dose within 24 hours. Do not refrigerate it, because crystals form."
  ],
  "monitor": [
-  "Creatinine daily during IV treatment",
-  "Fluid balance and urine output",
-  "Mental state",
-  "Infusion site"
+  "Check creatinine every day during IV treatment.",
+  "Record fluid balance and urine output.",
+  "Watch the mental state and the infusion site."
  ],
  "refs": [
   "ab_idsa_enceph",

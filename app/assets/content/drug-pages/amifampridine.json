@@ -37,10 +37,10 @@
   "Start at the lowest dose and titrate slowly"
  ],
  "pregnancy": [
-  "Limited data; use only if clearly needed"
+  "Data are limited, so use it only if it is clearly needed"
  ],
  "lactation": [
-  "No data; weigh benefit against risk"
+  "There are no data, so weigh the benefit against the risk"
  ],
  "moa": "Blocks presynaptic voltage-gated potassium channels, prolonging the action potential at the nerve terminal so more calcium enters through the remaining channels and more acetylcholine is released.",
  "adverse": {

@@ -47,7 +47,7 @@
  ],
  "version": {
   "label": "CHA₂DS₂-VASc (Lip et al. 2010)",
-  "detail": "Total 0–9. The 2024 ESC guideline's CHA₂DS₂-VA (sex category removed) is a separate calculator."
+  "detail": "Total 0–9. The 2024 European Society of Cardiology guideline's CHA₂DS₂-VA (sex category removed) is a separate calculator."
  },
  "purpose": "Estimates thromboembolic stroke risk in non-valvular atrial fibrillation.",
  "intendedPopulation": "Adults with atrial fibrillation without moderate-severe mitral stenosis or mechanical valves.",

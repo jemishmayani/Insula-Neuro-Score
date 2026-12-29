@@ -223,7 +223,7 @@
    "label": "Severe myelopathy",
    "summary": "mJOA 0–11: severe myelopathy.",
    "range": "0–11",
-   "detail": "Correlate with examination, imaging and progression according to local practice.",
+   "detail": "Read it with the examination, the MRI and the speed of progression.",
    "min": 0,
    "max": 11
   },

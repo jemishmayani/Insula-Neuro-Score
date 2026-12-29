@@ -1,5 +1,5 @@
 {
- "summary": "Carbapenem with broad Gram-negative, Gram-positive and anaerobic cover. Used for postneurosurgical meningitis and ventriculitis, ESBL infection and resistant Gram-negative sepsis; it sharply lowers valproate levels.",
+ "summary": "Meropenem is a carbapenem that covers most Gram-negative, Gram-positive and anaerobic bacteria. It is used for meningitis and ventriculitis after neurosurgery and for organisms that produce ESBL. It makes the valproate level collapse within a day, and seizures may break through. Change the antiseizure medicine, because a higher dose of valproate does not help. Keep the drug for resistant organisms.",
  "adult": [
   {
    "for": "Bacterial meningitis and ventriculitis (CNS dose)",
@@ -73,7 +73,7 @@
   "Dialysis data are limited; give the dose after haemodialysis"
  ],
  "hepatic": [
-  "No dose change needed"
+  "No dose change is needed"
  ],
  "pregnancy": [
   "Human data insufficient; no malformations in animals; use when clearly needed"
@@ -84,40 +84,38 @@
  "moa": "Cell-wall synthesis inhibitor stable to most ESBLs and AmpC enzymes. Covers Pseudomonas, Acinetobacter (variable), Enterobacterales and anaerobes; not MRSA, Enterococcus faecium or carbapenemase producers.",
  "adverse": {
   "common": [
-   "Gastrointestinal: diarrhoea, nausea",
-   "Skin: rash, itch",
-   "Laboratory: raised liver enzymes, thrombocytosis",
-   "Local: injection-site inflammation"
+   "Diarrhoea, nausea, rash and itching may occur.",
+   "Liver enzymes and platelets may rise.",
+   "The injection site may be inflamed."
   ],
   "serious": [
-   "Seizures, mainly with CNS disease, meningitis or kidney impairment",
-   "Breakthrough seizures with valproate",
-   "Anaphylaxis and severe skin reactions",
-   "Clostridioides difficile infection"
+   "Seizures occur mainly in brain disease, meningitis or kidney impairment.",
+   "Seizures may break through in a patient on valproate.",
+   "Anaphylaxis and severe skin reactions can occur.",
+   "Clostridioides difficile infection can follow."
   ]
  },
  "interactions": [
-  "Valproate: levels fall rapidly and seizures may break through; avoid the combination and switch the antiseizure medicine",
-  "Probenecid: raises meropenem levels"
+  "Valproate levels fall rapidly. Avoid the combination and switch the antiseizure medicine.",
+  "Probenecid raises the meropenem level."
  ],
  "contra": [
-  "Anaphylaxis to carbapenems or severe reaction to other beta-lactams"
+  "Do not give it after anaphylaxis to a carbapenem or a severe reaction to another beta-lactam."
  ],
  "cautions": [
-  "Raising the valproate dose does not overcome the interaction",
-  "Reserve for resistant organisms to limit carbapenem resistance, a major problem in Indian ICUs",
-  "Kidney impairment and older age: adjust dose"
+  "Reserve it for resistant organisms. Resistance to carbapenems is a major problem in Indian intensive care units.",
+  "Adjust the dose in kidney impairment and older age."
  ],
  "boxed": [],
  "admin": [
-  "IV infusion over 15 to 30 minutes, or 1 g doses as a 3 to 5 minute bolus",
-  "Infusions in saline are stable only about 1 hour at room temperature",
-  "Do not mix with other drugs"
+  "Infuse it over 15 to 30 minutes. A 1 g dose may be given as a bolus over 3 to 5 minutes.",
+  "An infusion in saline is stable for only about 1 hour at room temperature.",
+  "Do not mix it with other drugs."
  ],
  "monitor": [
-  "Kidney function for dosing",
-  "Seizure activity, especially with CNS disease",
-  "Valproate level and seizure control if exposure was unavoidable"
+  "Check kidney function to choose the dose.",
+  "Watch for seizures, above all in brain disease.",
+  "If valproate could not be avoided, check its level and seizure control."
  ],
  "refs": [
   "ab_idsa2017",

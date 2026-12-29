@@ -371,10 +371,10 @@
       acc("paeds", "Children's dose", (pg.paeds_note ? '<p class="acc-p">' + lk(UI.units(stop(pg.paeds_note)), self) + "</p>" : "") + doseTree(pg.paeds || [], self)),
       acc("organ", "Kidney and liver disease", labelled("Kidney", bullets(pg.renal, self)) + labelled("Liver", bullets(pg.hepatic, self))),
       acc("preg", "Pregnancy and breastfeeding", labelled("Pregnancy", bullets(pg.pregnancy, self)) + labelled("Breastfeeding", bullets(pg.lactation, self))),
-      acc("warn", "Contraindications and warnings", labelled("Do not use", bullets(pg.contra, self)) + labelled("Use with care", bullets(pg.cautions, self))),
+      acc("warn", "Contraindications and warnings", labelled("When not to use it", bullets(pg.contra, self)) + labelled("Take care with", bullets(pg.cautions, self))),
       acc("ae", "Side effects", labelled("Common", bullets(pg.adverse.common, self, "", true)) + labelled("Serious", bullets(pg.adverse.serious, self, "", true))),
       acc("inter", "Interactions", bullets(pg.interactions, self)),
-      acc("admin", "Giving and monitoring", labelled("Giving it", bullets(pg.admin, self)) + labelled("Monitoring", bullets(pg.monitor, self))),
+      acc("admin", "Giving and monitoring", labelled("How to give it", bullets(pg.admin, self)) + labelled("Check during treatment", bullets(pg.monitor, self))),
       acc("moa", "How it works", '<p class="acc-p">' + lk(UI.units(pg.moa), self) + "</p>" + (m.pk && m.pk.length ? labelled("Pharmacokinetics", pairs(m.pk, "", self)) : "")),
       acc("related", "Related pages", related(m)),
       acc("sources", (pg.check || []).length ? "Points to verify and sources" : "Sources", labelled("Points to verify", bullets(pg.check, self)) +

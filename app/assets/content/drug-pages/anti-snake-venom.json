@@ -1,5 +1,5 @@
 {
- "summary": "Indian polyvalent equine antivenom against the big four snakes (cobra, common krait, Russell's viper, saw-scaled viper). Given IV only, when there are signs of systemic envenoming, following the MoHFW 2017 Standard Treatment Guidelines.",
+ "summary": "Indian polyvalent equine antivenom against the big four snakes (cobra, common krait, Russell's viper, saw-scaled viper). Given IV only, when there are signs of systemic envenoming, following the Ministry of Health 2017 Standard Treatment Guidelines.",
  "adult": [
   {
    "for": "When to give (STG)",
@@ -72,7 +72,7 @@
   "In oliguria, restrict fluid and give the full dose by pump over 30 minutes"
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed"
  ],
  "pregnancy": [
   "Same dose as other patients; get obstetric review for fetal assessment"

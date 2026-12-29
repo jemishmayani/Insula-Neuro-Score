@@ -273,14 +273,14 @@
    "tone": "informational",
    "label": "Rule not applicable",
    "summary": "The patient is outside the population in which the rule was derived.",
-   "detail": "Use clinical judgement and local protocol."
+   "detail": "Decide on clinical grounds, with a low threshold for imaging."
   },
   {
    "id": "high",
    "tone": "high",
    "label": "High-risk factor present",
    "summary": "At least one high-risk factor (risk of needing neurosurgical intervention). The rule's criteria for CT are met.",
-   "detail": "Assess according to the clinical situation and local protocol."
+   "detail": "Arrange a CT of the head now, and observe the patient until it is reported."
   },
   {
    "id": "med",
@@ -341,7 +341,7 @@
   "what": "A decision rule with five high-risk and two medium-risk factors for CT after minor head injury.",
   "whenToUse": "Deciding whether CT is needed after a minor head injury.",
   "howToPerform": "Confirm the rule applies. Check each high-risk and medium-risk factor. Any factor present meets the rule's criteria for CT.",
-  "clinicalContext": "Supports, but does not replace, clinical judgement and local protocol."
+  "clinicalContext": "Supports clinical judgement, and does not replace it."
  },
  "sources": [
   {

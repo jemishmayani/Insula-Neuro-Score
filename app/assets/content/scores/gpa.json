@@ -67,7 +67,7 @@
      "value": "50to60",
      "label": "50–60 years",
      "points": 0.5,
-     "detail": "The paper prints 50–59 and over 60, so 60 itself has no group; the app places it here."
+     "detail": "The original paper prints 50 to 59 and over 60, so 60 itself has no group; the app places it here."
     },
     {
      "value": "u50",
@@ -216,7 +216,7 @@
    "text": "Superseded for most primaries by disease-specific GPAs."
   },
   "Derived from patients enrolled in RTOG trials, mainly treated with whole-brain radiotherapy.",
-  "The paper leaves age 60 without a group; the app counts it as 0.5."
+  "The original paper leaves age 60 without a group; the app counts it as 0.5."
  ],
  "confounders": [
   {

@@ -5,9 +5,9 @@
    "for": "CNS infection",
    "routes": [
     {
-     "route": "Not recommended",
+     "route": "It is not recommended",
      "lines": [
-      "Not among IDSA 2017 agents for meningitis or ventriculitis; use cefepime, ceftazidime or meropenem"
+      "Not among Infectious Diseases Society of America 2017 agents for meningitis or ventriculitis; use cefepime, ceftazidime or meropenem"
      ]
     }
    ]
@@ -71,7 +71,7 @@
   "Haemodialysis: 2.25 g every 12 hours (pneumonia every 8 hours) plus 0.75 g after each session"
  ],
  "hepatic": [
-  "No dose change needed"
+  "No dose change is needed"
  ],
  "pregnancy": [
   "Crosses the placenta; human data limited; penicillins are generally used when needed"

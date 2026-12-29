@@ -133,7 +133,7 @@
    "label": "Grade A: complete",
    "summary": "No motor or sensory function below the level.",
    "range": "A",
-   "detail": "Assess for spinal shock; reassess serially according to local protocol."
+   "detail": "Exclude spinal shock before you call an injury complete, and examine again at 24 and 72 hours."
   },
   {
    "id": "g2",
@@ -141,7 +141,7 @@
    "label": "Grade B: sensory only",
    "summary": "Sensory but no motor function below the level.",
    "range": "B",
-   "detail": "Reassess serially according to local protocol."
+   "detail": "Examine again at 24 and 72 hours, and after any change."
   },
   {
    "id": "g3",

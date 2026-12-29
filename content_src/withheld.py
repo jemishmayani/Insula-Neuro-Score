@@ -26,7 +26,7 @@ def build():
         calculationMethod={"type": "select", "input": "level", "range": {"min": -5, "max": 4}, "display": "RASS {signed(total)}", "share": "RASS {signed(total)}"},
         interpretationRules=[{"when": "total >= 3", "state": "severe"}, {"when": "total >= 1", "state": "restless"}, {"when": "total == 0", "state": "calm"},
                              {"when": "total >= -3", "state": "sedated"}, {"state": "deep"}],
-        resultStates=[st("severe", "high", "Severe agitation", "Agitation with risk to patient or staff safety.", "+3 to +4", "Assess for pain, delirium, hypoxia, withdrawal and other causes according to local protocol."),
+        resultStates=[st("severe", "high", "Severe agitation", "Agitation with risk to patient or staff safety.", "+3 to +4", "Assess for pain, delirium, hypoxia, withdrawal and other causes, treat them first, and keep staff safe."),
                       st("restless", "mild", "Restless to agitated", "Increased activity or agitation.", "+1 to +2"),
                       st("calm", "favorable", "Alert and calm", "Alert and calm at this assessment.", "0", "Delirium can be present in an alert, calm patient; screen separately."),
                       st("sedated", "informational", "Drowsy to moderate sedation", "Responds to voice.", "−1 to −3"),

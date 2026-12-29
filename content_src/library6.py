@@ -20,7 +20,7 @@ def build():
         calculationMethod={"type": "sum", "range": {"min": 0, "max": 6}, "display": "{total}", "share": "STESS {total}"},
         interpretationRules=[{"when": "total <= 2", "state": "fav"}, {"state": "unfav"}],
         resultStates=[st("fav", "low", "Favourable range (0–2)", "STESS 0–2: the derivation study's favourable group, with a high negative predictive value for death.", "0–2", "Prognosis also depends on aetiology and response to treatment.", 0, 2),
-                      st("unfav", "high", "Unfavourable range (≥3)", "STESS 3 or more: higher mortality in the derivation and validation cohorts.", "3–6", "Aetiology and treatment response strongly influence outcome; assess according to the clinical situation and local protocol.", 3, 6)],
+                      st("unfav", "high", "Unfavourable range (≥3)", "STESS 3 or more: higher mortality in the derivation and validation cohorts.", "3–6", "The cause and the response to treatment influence outcome more than the score. Do not limit treatment because of it.", 3, 6)],
         clinicalContext=[C("Its main strength is identifying patients likely to survive (high negative predictive value).", True)], clinicalInsights=[{"text": "Aetiology is not in STESS; scores such as EMSE include it."}],
         limitations=[C("Low positive predictive value for death; not for individual treatment limitation.", True), "Seizure type and consciousness can be hard to judge before EEG."],
         confounders=conf(("Sedative drugs before assessment", "Lower consciousness."), ("Unknown seizure history", "Scores 1.")),

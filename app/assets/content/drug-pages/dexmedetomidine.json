@@ -1,5 +1,5 @@
 {
- "summary": "Selective alpha-2 agonist that gives rousable sedation with little respiratory depression. Suits neuro ICU patients who need regular examination, awake craniotomy and awake fibreoptic intubation. Bradycardia and hypotension are expected.",
+ "summary": "Dexmedetomidine is a selective alpha-2 agonist. Its sedation resembles natural sleep, so the patient can be woken, examined and allowed to sleep again, and breathing is hardly depressed. This suits neurological intensive care, awake craniotomy and awake fibreoptic intubation. Expect bradycardia and hypotension. It does not give deep sedation on its own, and must not be the only sedative in a paralysed patient.",
  "adult": [
   {
    "for": "Sedation of ventilated ICU patients",
@@ -79,7 +79,7 @@
  ],
  "pregnancy": [
   "Limited human data; crosses the placenta",
-  "Use only if the benefit justifies the risk"
+  "Use it only if the benefit justifies the risk"
  ],
  "lactation": [
   "Small amounts pass into milk; limited data",
@@ -88,42 +88,42 @@
  "moa": "Activates central alpha-2A receptors in the locus coeruleus, reducing noradrenergic output to give sleep-like, rousable sedation and mild analgesia. Peripheral alpha-2 effects lower heart rate and blood pressure.",
  "adverse": {
   "common": [
-   "Cardiovascular: hypotension, bradycardia",
-   "Transient hypertension during the loading dose",
-   "Dry mouth, nausea"
+   "Hypotension and bradycardia are common.",
+   "Blood pressure may rise briefly during a loading dose.",
+   "Dry mouth and nausea occur."
   ],
   "serious": [
-   "Sinus arrest and heart block, especially with high vagal tone or other negative chronotropes",
-   "Withdrawal (agitation, tachycardia, hypertension) after stopping a long infusion",
-   "Higher mortality in ICU patients aged 65 or under in SPICE III",
-   "Hyperthermia resistant to cooling (rare)"
+   "Sinus arrest and heart block can occur, mostly in patients with high vagal tone or on other drugs that slow the heart.",
+   "Agitation, tachycardia and hypertension can follow the end of a long infusion.",
+   "In the SPICE III trial, mortality was higher in patients aged 65 or under.",
+   "A high temperature that resists cooling is rare."
   ]
  },
  "interactions": [
-  "Anaesthetics, sedatives and opioids: enhanced effect; lower doses of either",
-  "Beta blockers, digoxin, other negative chronotropes: additive bradycardia",
-  "Vasodilators and antihypertensives: additive hypotension"
+  "Anaesthetics, sedatives and opioids act more strongly with it. Use lower doses of both.",
+  "Beta blockers, digoxin and other drugs that slow the heart add to the bradycardia.",
+  "Vasodilators and antihypertensive drugs add to the hypotension."
  ],
  "contra": [
-  "Hypersensitivity",
-  "UK SmPC: second or third degree heart block unless paced, uncontrolled hypotension, acute cerebrovascular conditions"
+  "Do not give it to a patient with hypersensitivity.",
+  "The UK label excludes second-degree or third-degree heart block without a pacemaker, uncontrolled hypotension and acute cerebrovascular conditions."
  ],
  "cautions": [
-  "Not a reliable sole agent for deep sedation or with neuromuscular blockade",
-  "Severe brain injury: may lower cerebral blood flow; protect CPP",
-  "Hypovolaemia, diabetes, older adults"
+  "Do not rely on it alone for deep sedation or with a muscle relaxant.",
+  "In severe brain injury it may lower cerebral blood flow, so protect the perfusion pressure.",
+  "Take care in hypovolaemia, diabetes and older age."
  ],
  "boxed": [],
  "admin": [
-  "Give only by infusion pump",
-  "Premixed bags are 4 micrograms/mL; dilute concentrate (100 micrograms/mL) to 4 or 8 micrograms/mL in sodium chloride 0.9%",
-  "Do not run in the same line as blood or plasma; incompatible with amphotericin B and diazepam",
-  "Taper rather than stop abruptly after long infusions"
+  "Give it only by infusion pump.",
+  "Premixed bags hold 4 micrograms/mL. Dilute the 100 micrograms/mL concentrate to 4 or 8 micrograms/mL in sodium chloride 0.9%.",
+  "Do not run it in the same line as blood or plasma, amphotericin B or diazepam.",
+  "After a long infusion reduce it gradually."
  ],
  "monitor": [
-  "Continuous ECG, blood pressure and oxygen saturation",
-  "Sedation score (RASS); arousable patients can still be adequately sedated",
-  "Withdrawal signs after stopping"
+  "Watch the ECG, blood pressure and oxygen saturation continuously.",
+  "Record a sedation score. A patient who wakes when spoken to may still be sedated well enough.",
+  "Look for withdrawal after you stop it."
  ],
  "refs": [
   "ga_precedex",

@@ -1,5 +1,5 @@
 {
- "summary": "Glycopeptide for MRSA and coagulase-negative staphylococci. A core drug for empirical meningitis cover where pneumococcal resistance is a concern and for postneurosurgical ventriculitis and shunt infection.",
+ "summary": "Vancomycin kills Gram-positive bacteria, including methicillin-resistant Staphylococcus aureus and coagulase-negative staphylococci, which cause most shunt and drain infections. It is added to ceftriaxone in meningitis where resistant pneumococci are a concern. It enters CSF poorly, so ventriculitis may need an intraventricular dose as well. Kidney injury is the main risk, and dosing has to follow levels.",
  "adult": [
   {
    "for": "Meningitis and ventriculitis (CNS dose)",
@@ -8,7 +8,7 @@
      "route": "IV",
      "lines": [
       "30 to 60 mg/kg a day IV in 2 to 3 divided doses (every 8 to 12 hours)",
-      "Keep trough 15 to 20 mg/L (IDSA 2017)",
+      "Keep trough 15 to 20 mg/L (Infectious Diseases Society of America 2017)",
       "Combine with ceftriaxone (community) or cefepime, ceftazidime or meropenem (healthcare-associated)"
      ]
     },
@@ -96,7 +96,7 @@
   "Anuria: about 15 mg/kg, then redose by level"
  ],
  "hepatic": [
-  "No dose change needed"
+  "No dose change is needed"
  ],
  "pregnancy": [
   "No harm seen in second and third trimester data; use when needed and monitor levels"
@@ -107,42 +107,40 @@
  "moa": "Binds the D-alanyl-D-alanine end of cell-wall precursors and blocks cell-wall synthesis. Active only against Gram-positive organisms, including MRSA; penetrates CSF poorly unless meninges are inflamed.",
  "adverse": {
   "common": [
-   "Infusion reaction with rapid infusion: flushing, itch, hypotension",
-   "Local: phlebitis",
-   "Skin: rash"
+   "A fast infusion causes flushing, itching and hypotension.",
+   "Phlebitis and rash may occur."
   ],
   "serious": [
-   "Acute kidney injury, more with high troughs and piperacillin-tazobactam",
-   "Ototoxicity",
-   "Reversible neutropenia and thrombocytopenia",
-   "DRESS and other severe skin reactions",
-   "Clostridioides difficile infection"
+   "Acute kidney injury is more likely with high troughs.",
+   "Hearing may be damaged.",
+   "White cells and platelets may fall, and recover when it stops.",
+   "DRESS and other severe skin reactions can occur.",
+   "Clostridioides difficile infection can follow."
   ]
  },
  "interactions": [
-  "Piperacillin-tazobactam: more kidney injury",
-  "Aminoglycosides, amphotericin B, colistin, contrast: additive kidney and ear toxicity",
-  "IV anaesthetic agents: more flushing and hypotension; finish vancomycin before induction"
+  "Piperacillin-tazobactam with it causes more kidney injury.",
+  "Aminoglycosides, amphotericin B, colistin and contrast add to the damage to kidneys and hearing.",
+  "With anaesthetic drugs there is more flushing and hypotension. Finish the infusion before induction."
  ],
  "contra": [
-  "Known hypersensitivity to vancomycin"
+  "Do not give it to a patient with known hypersensitivity to vancomycin."
  ],
  "cautions": [
-  "Kidney impairment and older age",
-  "Existing hearing loss",
-  "Infusion reaction is not an allergy: slow the rate"
+  "Take care in kidney impairment, older age and existing hearing loss.",
+  "Flushing during the infusion is not an allergy. Slow the rate."
  ],
  "boxed": [],
  "admin": [
-  "Infuse each dose over at least 60 minutes (10 mg/minute or slower)",
-  "Dilute to 5 mg/mL; up to 10 mg/mL if fluid restricted",
-  "Use preservative-free solution for intraventricular doses"
+  "Infuse each dose over at least 60 minutes, at 10 mg/minute or slower.",
+  "Dilute it to 5 mg/mL, or up to 10 mg/mL when fluid is restricted.",
+  "Use a solution without preservative for an intraventricular dose."
  ],
  "monitor": [
-  "CNS infection: trough before the 4th dose, target 15 to 20 mg/L",
-  "Other serious MRSA infection: AUC by Bayesian software or two levels",
-  "Creatinine at least every 2 to 3 days",
-  "Blood count and hearing on long courses"
+  "For infection of the central nervous system, take a trough before the 4th dose and aim for 15 to 20 mg/L.",
+  "For other serious staphylococcal infection, use the AUC, from software or from two levels.",
+  "Check creatinine at least every 2 to 3 days.",
+  "On long courses check blood count and hearing."
  ],
  "refs": [
   "ab_idsa2017",
@@ -152,6 +150,6 @@
   "ab_vancomycin_pi"
  ],
  "check": [
-  "Intraventricular dose range 10 to 20 mg is from the IDSA 2017 table; confirm against the full guideline before use"
+  "Intraventricular dose range 10 to 20 mg is from the Infectious Diseases Society of America 2017 table; confirm against the full guideline before use"
  ]
 }

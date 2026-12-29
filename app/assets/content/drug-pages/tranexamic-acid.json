@@ -1,5 +1,5 @@
 {
- "summary": "Lysine analogue antifibrinolytic. Given within 3 hours of traumatic brain injury and other trauma, for postpartum haemorrhage, and in surgery to reduce bleeding. Not for aneurysmal SAH.",
+ "summary": "Tranexamic acid stops the breakdown of clots. It is given within 3 hours of trauma, including mild to moderate head injury with bleeding on CT, for postpartum haemorrhage and to reduce surgical bleeding. The CRASH-3 trial suggests that earlier is better and that there is no benefit after 3 hours. It is not used for aneurysmal subarachnoid haemorrhage. Never let it near a spinal needle, because an intrathecal dose causes seizures and death.",
  "adult": [
   {
    "for": "Traumatic brain injury within 3 hours (CRASH-3)",
@@ -71,7 +71,7 @@
   "Above 500: 5 mg/kg every 24 hours"
  ],
  "hepatic": [
-  "No adjustment"
+  "No dose change is needed"
  ],
  "pregnancy": [
   "Crosses the placenta; cord levels match maternal",
@@ -83,47 +83,45 @@
  "moa": "Blocks lysine binding sites on plasminogen, so plasmin cannot bind and break down fibrin. Clots are stabilised. More than 95% is excreted unchanged in urine; half-life about 2 hours.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea, vomiting, diarrhoea",
-   "Hypotension with rapid injection",
-   "Dizziness"
+   "Nausea, vomiting and diarrhoea may occur.",
+   "A rapid injection causes hypotension and dizziness."
   ],
   "serious": [
-   "Seizures, especially with high doses or kidney failure",
-   "Arterial and venous thrombosis",
-   "Fatal seizures and arrhythmias if given intrathecally by mistake",
-   "Visual disturbance, colour vision change",
-   "Anaphylaxis (rare)"
+   "Seizures occur with high doses or kidney failure.",
+   "Clots can form in arteries or veins.",
+   "Accidental intrathecal injection causes fatal seizures and arrhythmia.",
+   "Vision or colour vision may change.",
+   "Anaphylaxis is rare."
   ]
  },
  "interactions": [
-  "PCC, factor IX complex and anti-inhibitor concentrates: higher thrombosis risk",
-  "Combined hormonal contraceptives: higher thrombosis risk",
-  "Do not mix with blood products or penicillins in the line"
+  "Prothrombin complex concentrate, factor IX complex and combined hormonal contraceptives add to the risk of thrombosis.",
+  "Do not mix it with blood products or penicillins in the line."
  ],
  "contra": [
-  "Intrathecal, epidural, intraventricular or intracerebral use",
-  "Subarachnoid haemorrhage (cerebral oedema and infarction reported)",
-  "Active arterial or venous thrombosis",
-  "History of seizures (UK)",
-  "Hypersensitivity"
+  "Never give it by the intrathecal, epidural, intraventricular or intracerebral route.",
+  "Do not give it in subarachnoid haemorrhage. Cerebral oedema and infarction have been reported.",
+  "Do not give it with active arterial or venous thrombosis.",
+  "The UK label also excludes a history of seizures.",
+  "Do not give it to a patient with hypersensitivity."
  ],
  "cautions": [
-  "DIC: only with predominant fibrinolysis and severe bleeding",
-  "Upper urinary tract bleeding: clot obstruction",
-  "Reduce dose in kidney impairment"
+  "In disseminated intravascular coagulation use it only when fibrinolysis dominates and bleeding is severe.",
+  "When bleeding comes from the upper urinary tract, clots may obstruct the ureter.",
+  "Reduce the dose in kidney impairment."
  ],
  "boxed": [
   "IV use only; inadvertent neuraxial injection has caused seizures, arrhythmias and death"
  ],
  "admin": [
-  "Give no faster than 1 mL/min (100 mg/min)",
-  "Dilute infusions in 0.9% saline or 5% glucose",
-  "Label syringes IV only; store away from spinal anaesthetic drugs"
+  "Give it no faster than 1 mL/min (100 mg/min).",
+  "Dilute an infusion in sodium chloride 0.9% or glucose 5%.",
+  "Label each syringe \"IV only\" and keep it away from spinal anaesthetic drugs."
  ],
  "monitor": [
-  "Seizure activity, especially in kidney impairment",
-  "Signs of thrombosis",
-  "Creatinine before repeat doses"
+  "Watch for seizures, above all in kidney impairment.",
+  "Look for signs of thrombosis.",
+  "Check creatinine before you repeat it."
  ],
  "refs": [
   "crash3",

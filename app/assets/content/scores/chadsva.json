@@ -43,9 +43,9 @@
  ],
  "version": {
   "label": "CHA₂DS₂-VA (2024 ESC atrial fibrillation guideline)",
-  "detail": "CHA₂DS₂-VASc without the sex category, with the guideline's own item definitions (Table 10). Total 0–8. The original CHA₂DS₂-VASc (0–9) is a separate calculator with the 2010 definitions."
+  "detail": "CHA₂DS₂-VASc without the sex category, with the item definitions of the European Society of Cardiology guideline (Table 10). Total 0–8. The original CHA₂DS₂-VASc (0–9) is a separate calculator with the 2010 definitions."
  },
- "purpose": "Estimates thromboembolic stroke risk in atrial fibrillation, as used by the 2024 ESC guideline to guide oral anticoagulation.",
+ "purpose": "Estimates thromboembolic stroke risk in atrial fibrillation, as used by the 2024 European Society of Cardiology guideline to guide oral anticoagulation.",
  "intendedPopulation": "Adults with atrial fibrillation without a mechanical heart valve or moderate–severe mitral stenosis.",
  "resultPresentation": {
   "type": "prognostic-category",
@@ -198,7 +198,7 @@
    "label": "CHA₂DS₂-VA 0",
    "summary": "No risk factors in the score.",
    "range": "0",
-   "detail": "The 2024 ESC guideline does not advise anticoagulation on the score alone; reassess as risk factors change."
+   "detail": "The 2024 European Society of Cardiology guideline does not advise anticoagulation on the score alone; reassess as risk factors change."
   },
   {
    "id": "one",
@@ -206,7 +206,7 @@
    "label": "CHA₂DS₂-VA 1",
    "summary": "One risk factor.",
    "range": "1",
-   "detail": "The 2024 ESC guideline advises considering oral anticoagulation, weighed with bleeding risk and patient preference."
+   "detail": "The 2024 European Society of Cardiology guideline advises considering oral anticoagulation, weighed with bleeding risk and patient preference."
   },
   {
    "id": "two",
@@ -214,12 +214,12 @@
    "label": "CHA₂DS₂-VA {total}",
    "summary": "Two or more points: clearly raised thromboembolic risk.",
    "range": "2–8",
-   "detail": "The 2024 ESC guideline recommends oral anticoagulation, preferably a DOAC, unless there is a mechanical valve or moderate–severe mitral stenosis."
+   "detail": "The 2024 European Society of Cardiology guideline recommends oral anticoagulation, preferably a DOAC, unless there is a mechanical valve or moderate–severe mitral stenosis."
   }
  ],
  "clinicalContext": [
   {
-   "text": "The 2024 ESC guideline's score for deciding on anticoagulation in atrial fibrillation, used with a bleeding risk assessment.",
+   "text": "The 2024 European Society of Cardiology guideline's score for deciding on anticoagulation in atrial fibrillation, used with a bleeding risk assessment.",
    "importance": "major"
   },
   {
@@ -243,7 +243,7 @@
    "text": "Not for mechanical valves or moderate–severe mitral stenosis.",
    "importance": "major"
   },
-  "The guideline suggests it where no locally validated risk tool is used.",
+  "The 2024 guideline of the European Society of Cardiology suggests it where no locally validated risk tool is used.",
   "Event rates per point vary between cohorts.",
   "Does not include renal function, AF burden or imaging markers."
  ],
@@ -264,7 +264,7 @@
  ],
  "guideSections": {
   "what": "A 0–8 point score of stroke risk factors in atrial fibrillation: CHA₂DS₂-VASc without the sex category.",
-  "whenToUse": "Atrial fibrillation, including after stroke or TIA, where the 2024 ESC guideline is followed.",
+  "whenToUse": "Atrial fibrillation, including after stroke or TIA, where the 2024 European Society of Cardiology guideline is followed.",
   "howToPerform": "Score each factor present: heart failure (any ejection fraction) or LVEF 40% or less 1, hypertension 1, age 75+ 2, diabetes 1, prior stroke/TIA/arterial thromboembolism 2, vascular disease (coronary, peripheral or complex aortic plaque) 1, age 65–74 1.",
   "clinicalContext": "Score 2 or more: anticoagulation recommended. Score 1: anticoagulation considered. Weighed with bleeding risk and patient preference."
  },

@@ -1,5 +1,5 @@
 {
- "summary": "Depolarising neuromuscular blocker with the fastest onset and shortest action, used for emergency rapid sequence intubation. It can cause fatal hyperkalaemia in denervation, prolonged immobility and myopathy, and it triggers malignant hyperthermia.",
+ "summary": "Suxamethonium has the fastest onset and the shortest action of all muscle relaxants, which is why it is still used for emergency intubation. It depolarises the muscle, and potassium escapes as it does so. After a spinal cord injury, stroke with weakness, burns, long immobility or in a muscle disease, the rise can stop the heart. It also triggers malignant hyperthermia. Ask about these every time, and choose rocuronium when in doubt.",
  "adult": [
   {
    "for": "Rapid sequence intubation",
@@ -76,54 +76,52 @@
  "moa": "Acts like acetylcholine at the motor end plate, causing persistent depolarisation: fasciculations, then flaccid paralysis. Plasma cholinesterase breaks it down within minutes; anticholinesterases do not reverse it.",
  "adverse": {
   "common": [
-   "Musculoskeletal: fasciculations and postoperative myalgia",
-   "Eye: rise in intraocular pressure",
-   "Cardiovascular: bradycardia, especially in children and after a second dose",
-   "Metabolic: potassium rises by about 0.5 mmol/L"
+   "Muscle twitching is followed by muscle pain in the next days.",
+   "The pressure within the eye rises.",
+   "Bradycardia may occur, mostly in children and after a second dose.",
+   "Potassium rises by about 0.5 mmol/L in healthy people."
   ],
   "serious": [
-   "Metabolic: life-threatening hyperkalaemia and cardiac arrest after denervation, upper motor neurone injury, burns, trauma or immobility",
-   "Malignant hyperthermia",
-   "Prolonged apnoea with atypical or low plasma cholinesterase",
-   "Immune: anaphylaxis",
-   "Muscle: rhabdomyolysis in undiagnosed myopathy",
-   "Possible transient rise in intracranial pressure"
+   "Life-threatening hyperkalaemia and cardiac arrest can follow in the conditions listed above.",
+   "Malignant hyperthermia can occur.",
+   "Apnoea is prolonged when plasma cholinesterase is low or atypical.",
+   "Anaphylaxis can occur.",
+   "Muscle breaks down in a patient with an undiagnosed myopathy."
   ]
  },
  "interactions": [
-  "Neostigmine and other anticholinesterases: prolong phase I block; never use them to reverse it",
-  "Magnesium, lithium, lidocaine, quinidine, beta blockers, some antibiotics and volatile anaesthetics: enhance the block",
-  "Drugs that lower plasma cholinesterase (oral contraceptives, glucocorticoids, some MAO inhibitors): prolong the effect",
-  "Digoxin: arrhythmia with the potassium rise"
+  "Neostigmine and other anticholinesterases prolong the block. Never use them to reverse it.",
+  "Magnesium, lithium, lidocaine, quinidine, beta blockers, some antibiotics and volatile anaesthetics strengthen the block.",
+  "Oral contraceptives, glucocorticoids and some MAO inhibitors lower plasma cholinesterase and prolong the effect.",
+  "With digoxin, the rise in potassium can cause arrhythmia."
  ],
  "contra": [
-  "Personal or family history of malignant hyperthermia",
-  "After the acute phase of major burns, multiple trauma, extensive denervation or upper motor neurone injury (spinal cord injury, stroke with weakness, Guillain-Barre syndrome, prolonged immobility)",
-  "Skeletal muscle myopathies such as Duchenne muscular dystrophy",
-  "Hyperkalaemia",
-  "Known low or atypical plasma cholinesterase",
-  "Hypersensitivity"
+  "Do not give it to a patient with a personal or family history of malignant hyperthermia.",
+  "Do not give it after the acute phase of major burns, multiple trauma, denervation or upper motor neurone injury. This includes spinal cord injury, stroke with weakness, Guillain-Barré syndrome and prolonged immobility.",
+  "Do not give it in muscle diseases such as Duchenne muscular dystrophy.",
+  "Do not give it when potassium is already high.",
+  "Do not give it to a patient with known low or atypical plasma cholinesterase, or with hypersensitivity."
  ],
  "cautions": [
-  "Hyperkalaemia risk rises over days after injury and peaks about 7 to 10 days later",
-  "Raised ICP: weigh a possible small transient rise against securing the airway quickly",
-  "Myasthenia gravis: resistance, then risk of phase II block",
-  "Open eye injury"
+  "The risk of hyperkalaemia rises over days after the injury and peaks at about 7 to 10 days.",
+  "Intracranial pressure may rise a little for a short time. Weigh this against the need to secure the airway quickly.",
+  "In myasthenia gravis a larger dose is needed, and a phase II block may follow.",
+  "Take care with an open eye injury."
  ],
  "boxed": [
   "Hyperkalaemic rhabdomyolysis, ventricular arrhythmia, cardiac arrest and death in apparently healthy children, often with undiagnosed muscular dystrophy; reserve use in children for emergency airway control"
  ],
  "admin": [
-  "Give as an undiluted IV bolus; dilute only for infusion (1 to 2 mg/mL in 0.9% sodium chloride or 5% glucose)",
-  "Store refrigerated as the product label states",
-  "Dantrolene must be immediately available wherever it is used",
-  "Store segregated with a paralysing agent warning label"
+  "Give it as an undiluted IV bolus. Dilute it only for infusion, to 1 to 2 mg/mL.",
+  "Store it in a refrigerator, as the label states.",
+  "Dantrolene must be at hand wherever it is used.",
+  "Keep it apart from other drugs, with a label that warns of paralysis."
  ],
  "monitor": [
-  "ECG and heart rate",
-  "Potassium before use in at-risk neuro patients",
-  "End-tidal carbon dioxide and temperature for malignant hyperthermia",
-  "Nerve stimulator with repeat doses or infusion"
+  "Watch the ECG and heart rate.",
+  "Check potassium beforehand in a neurological patient at risk.",
+  "Follow end-tidal carbon dioxide and temperature, for malignant hyperthermia.",
+  "Use a nerve stimulator with repeated doses."
  ],
  "refs": [
   "nmb_sux_us",

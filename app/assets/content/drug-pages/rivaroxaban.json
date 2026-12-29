@@ -109,7 +109,7 @@
   "Combined strong CYP3A4 and P-gp inhibitors (ketoconazole, ritonavir): avoid",
   "Combined inducers (rifampicin, carbamazepine, phenytoin, phenobarbital): avoid",
   "Antiplatelets, NSAIDs, SSRIs: more bleeding",
-  "Not removed by dialysis"
+  "Dialysis does not remove it"
  ],
  "contra": [
   "Active pathological bleeding",
@@ -128,7 +128,7 @@
   "15 and 20 mg with food; 2.5 and 10 mg with or without food",
   "Tablets may be crushed into water or applesauce, or given via nasogastric tube followed by feed",
   "Before surgery: stop at least 24 hours before; neurosurgery usually needs longer",
-  "Reversal: andexanet alfa where available, or 4-factor PCC 50 units/kg (NCS 2016)"
+  "Reversal: andexanet alfa where available, or 4-factor PCC 50 units/kg (Neurocritical Care Society 2016)"
  ],
  "monitor": [
   "Creatinine clearance at start and periodically",

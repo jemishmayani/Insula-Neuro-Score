@@ -8,7 +8,7 @@
      "route": "Oral",
      "lines": [
       "80 mg once daily, as used in SPARCL",
-      "Aim for LDL cholesterol below 70 mg/dL; add ezetimibe if the target is not reached (AHA 2021)",
+      "Aim for LDL cholesterol below 70 mg/dL; add ezetimibe if the target is not reached (American Heart Association 2021)",
       "Recheck lipids 4 to 12 weeks after starting or changing the dose"
      ]
     }
@@ -57,7 +57,7 @@
  "paeds_note": "",
  "renal": [
   "No dose change; levels are not affected by kidney function",
-  "Not removed by haemodialysis",
+  "Haemodialysis does not remove it",
   "Watch for myopathy, which is commoner in kidney impairment"
  ],
  "hepatic": [
@@ -102,7 +102,7 @@
  "cautions": [
   "Previous haemorrhagic stroke or lacunar infarct: weigh the 80 mg dose",
   "Untreated hypothyroidism, heavy alcohol use, older age",
-  "Aneurysmal SAH: do not start a statin just to prevent vasospasm (AHA 2023); continue one already prescribed"
+  "Aneurysmal SAH: do not start a statin just to prevent vasospasm (American Heart Association 2023); continue one already prescribed"
  ],
  "boxed": [],
  "admin": [

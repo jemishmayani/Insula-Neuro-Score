@@ -1,5 +1,5 @@
 {
- "summary": "Osmotic diuretic given intravenously to lower raised intracranial pressure and to relax the brain during neurosurgery. It is also used for raised intraocular pressure.",
+ "summary": "Mannitol is an osmotic diuretic that draws water out of the brain across an intact blood-brain barrier. It lowers intracranial pressure within 15 to 30 minutes, and the effect lasts for some hours. It is also used to relax the brain at craniotomy and to lower the pressure in the eye. The diuresis that follows can cause hypotension, which harms an injured brain, so catheterise the patient and replace the volume lost.",
  "adult": [
   {
    "for": "Raised intracranial pressure or signs of herniation",
@@ -53,12 +53,12 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Contraindicated in anuria",
+  "It is contraindicated in anuria",
   "With poor urine output, give a test dose first; stop if output does not rise",
   "Accumulates in kidney failure and can itself cause acute kidney injury; check the osmolar gap before each dose"
  ],
  "hepatic": [
-  "No dose change needed"
+  "No dose change is needed."
  ],
  "pregnancy": [
   "Use only if clearly needed; human data are limited"
@@ -69,45 +69,45 @@
  "moa": "Raises plasma osmolality so water moves out of brain tissue where the blood-brain barrier is intact. It also lowers blood viscosity at once, improving flow, which lowers ICP before the diuresis begins.",
  "adverse": {
   "common": [
-   "Fluid and electrolytes: hyponatraemia early, then hypernatraemia and dehydration with diuresis; hypokalaemia",
-   "Cardiovascular: hypotension after brisk diuresis, which lowers cerebral perfusion pressure",
-   "Local: phlebitis"
+   "Sodium first falls and then rises as the diuresis removes water. Potassium falls.",
+   "Brisk diuresis causes hypotension and lowers cerebral perfusion pressure.",
+   "Phlebitis can occur at the infusion site."
   ],
   "serious": [
-   "Kidney: acute kidney injury, especially with a high osmolar gap or repeated doses",
-   "Cardiorespiratory: pulmonary oedema or heart failure from the early volume load",
-   "Neurological: rebound rise in ICP when the barrier is disrupted",
-   "Local: tissue injury after extravasation"
+   "Acute kidney injury can follow a high osmolar gap or repeated doses.",
+   "The early volume load can cause pulmonary oedema or heart failure.",
+   "Pressure can rebound when the blood-brain barrier is damaged and mannitol leaks into the brain.",
+   "Leakage outside the vein damages tissue."
   ]
  },
  "interactions": [
-  "Other nephrotoxic drugs (aminoglycosides, contrast, ciclosporin): higher risk of kidney injury",
-  "Lithium: more lithium excreted, so levels fall",
-  "Loop diuretics: additive fluid and electrolyte loss"
+  "Aminoglycosides, contrast and ciclosporin add to the risk of kidney injury.",
+  "More lithium is excreted, so its level falls.",
+  "Loop diuretics add to the loss of fluid and electrolytes."
  ],
  "contra": [
-  "Anuria",
-  "Severe dehydration or hypovolaemia",
-  "Pulmonary oedema or severe heart failure",
-  "Active intracranial bleeding, except during craniotomy"
+  "Do not give it in anuria.",
+  "Do not give it in severe dehydration or hypovolaemia.",
+  "Do not give it in pulmonary oedema or severe heart failure.",
+  "Do not give it during active intracranial bleeding, except at craniotomy."
  ],
  "cautions": [
-  "Heart failure",
-  "Existing kidney impairment",
-  "Hypotension: replace volume first, because a low CPP harms the injured brain"
+  "The early rise in blood volume can precipitate heart failure.",
+  "It can worsen existing kidney impairment.",
+  "In hypotension replace volume first, because a low perfusion pressure harms the injured brain."
  ],
  "boxed": [],
  "admin": [
-  "IV only, through an in-line filter (5 micron or finer)",
-  "Inspect for crystals; warm the bag to dissolve them and cool to body temperature before use",
-  "Do not give with blood in the same line",
-  "Catheterise and replace urine losses to keep the patient euvolaemic"
+  "Give it IV only, through an in-line filter of 5 micron or finer.",
+  "Look for crystals. Warm the bag to dissolve them, and cool it to body temperature before use.",
+  "Do not give it with blood in the same line.",
+  "Insert a urinary catheter, and replace urine losses to keep blood volume normal."
  ],
  "monitor": [
-  "Serum sodium, osmolality and osmolar gap before each dose",
-  "Urine output and fluid balance",
-  "Creatinine and potassium daily",
-  "ICP and CPP where monitored"
+  "Check sodium, osmolality and the osmolar gap before each dose.",
+  "Record urine output and fluid balance.",
+  "Check creatinine and potassium every day.",
+  "Follow intracranial pressure and perfusion pressure where they are measured."
  ],
  "refs": [
   "d01_mannitol_dm",

@@ -34,7 +34,7 @@
   "Women of childbearing potential must use effective contraception"
  ],
  "lactation": [
-  "Contraindicated"
+  "It is contraindicated"
  ],
  "moa": "Acts as a GABA-A receptor modulator with a myorelaxant effect; it also antagonises glycine receptors, which explains its proconvulsant risk. Its metabolite 3-demethylthiocolchicine can cause abnormal chromosome numbers in dividing cells.",
  "adverse": {
@@ -66,7 +66,7 @@
   "Indian fixed-dose combinations with aceclofenac or etoricoxib: check the course length"
  ],
  "boxed": [
-  "EMA 2013: restricted to short courses at limited doses because a metabolite causes aneuploidy, a risk for birth defects, miscarriage, reduced male fertility and cancer"
+  "European Medicines Agency 2013: restricted to short courses at limited doses because a metabolite causes aneuploidy, a risk for birth defects, miscarriage, reduced male fertility and cancer"
  ],
  "admin": [
   "Stop if diarrhoea develops",

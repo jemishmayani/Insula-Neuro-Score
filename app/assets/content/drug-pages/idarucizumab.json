@@ -1,5 +1,5 @@
 {
- "summary": "Humanised antibody fragment that binds dabigatran and reverses its effect within minutes. Used for dabigatran-associated ICH or before urgent surgery.",
+ "summary": "Idarucizumab is an antibody fragment that binds dabigatran and reverses its effect within minutes. Use it for intracranial haemorrhage or urgent surgery in a patient on dabigatran. The dose is the same for every adult. It has no effect on heparin, warfarin, apixaban, rivaroxaban or edoxaban.",
  "adult": [
   {
    "for": "Dabigatran reversal for life-threatening bleeding or urgent surgery",
@@ -18,50 +18,49 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy under 18 years are not established in the UK SmPC.",
  "renal": [
-  "No dose change",
+  "No dose change is needed",
   "Kidney impairment raises dabigatran levels, so rebound is more likely; recheck clotting"
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed"
  ],
  "pregnancy": [
   "No data; may be used if the expected benefit outweighs risk"
  ],
  "lactation": [
-  "Unknown whether it enters milk"
+  "It is not known whether it enters milk"
  ],
  "moa": "Binds dabigatran and its active metabolites about 300 times more tightly than dabigatran binds thrombin, neutralising it at once. It has no effect on other anticoagulants.",
  "adverse": {
   "common": [
-   "No adverse reactions identified in trials",
-   "Transient proteinuria (not kidney damage)"
+   "The trials found no side effect that was clearly due to the drug.",
+   "Protein may appear in the urine for a short time and does not mean kidney damage."
   ],
   "serious": [
-   "Thrombosis from the underlying condition once anticoagulation is reversed",
-   "Hypersensitivity (rare)"
+   "Once anticoagulation is reversed, the underlying condition can cause a clot.",
+   "Hypersensitivity is rare."
   ]
  },
  "interactions": [
-  "Does not reverse heparins, factor Xa inhibitors or warfarin",
-  "Do not mix with other drugs in the line"
+  "It does not reverse heparins, factor Xa inhibitors or warfarin.",
+  "Do not mix it with other drugs in the line."
  ],
  "contra": [
-  "None"
+  "There are no contraindications."
  ],
  "cautions": [
-  "Hereditary fructose intolerance: dose contains 4 g sorbitol",
-  "Contains 50 mg sodium per dose"
+  "The dose contains 4 g of sorbitol, which is dangerous in hereditary fructose intolerance.",
+  "It contains 50 mg of sodium."
  ],
  "boxed": [],
  "admin": [
-  "Flush the line with 0.9% saline before and after",
-  "No other infusion through the same line during dosing",
-  "Dabigatran may restart 24 hours later if stable; other anticoagulants any time"
+  "Flush the line with sodium chloride 0.9% before and after, and run nothing else in it during the dose.",
+  "If the patient is stable, dabigatran can restart after 24 hours, and other anticoagulants at any time."
  ],
  "monitor": [
-  "aPTT, dilute thrombin time or ecarin clotting time before and after",
-  "Repeat clotting tests if bleeding continues",
-  "Haematoma on repeat imaging"
+  "Check the aPTT with a dilute thrombin time or ecarin clotting time, before and after the dose.",
+  "Repeat the clotting tests if bleeding continues, because dabigatran may return from the tissues.",
+  "Repeat the CT to follow the haematoma."
  ],
  "refs": [
   "d04_praxbind_uk",

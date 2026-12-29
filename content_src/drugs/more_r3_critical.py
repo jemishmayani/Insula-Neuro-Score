@@ -4,7 +4,7 @@ dabigatran, ticagrelor, prasugrel, cilostazol), blood components and fibrinogen 
 platelets, fibrinogen concentrate), toxicology and India-relevant emergencies (pralidoxime, polyvalent anti-snake venom, tetanus
 immunoglobulin, flumazenil) and ICU medicines (famotidine, erythromycin as a prokinetic, levosimendan, amikacin, gentamicin,
 doxycycline, azithromycin). Adult doses. Drafted from the cited FDA labels, the New Zealand Medsafe data sheet, NICE NG24, the BSH
-platelet guideline summary, the Canadian Blood Services Clinical Guide to Transfusion, the NCS/SCCM 2016 reversal guideline, the
+platelet guideline summary, the Canadian Blood Services Clinical Guide to Transfusion, the Neurocritical Care Society 2016 reversal guideline, the
 Government of India snakebite Standard Treatment Guidelines, CDC, DHR-ICMR and ESPEN. Points that rest on general teaching or
 secondary summaries say so. Pending pharmacist review."""
 from monographs import M
@@ -54,7 +54,7 @@ M("warfarin", "Warfarin", "Vitamin K antagonist (oral anticoagulant)", ["reversa
   [("Starting dose (genotype unknown)", "2–5 mg once daily; usual maintenance 2–10 mg daily; no loading doses; lower doses in older, frail and Asian patients"),
    ("Target INR", "2.0–3.0 for VTE and non-valvular AF; 2.5–3.5 for mechanical mitral valves"),
    ("Before surgery (label)", "Check the INR immediately before any procedure; weigh the risk of stopping against the bleeding risk"),
-   ("Intracranial haemorrhage (AHA 2026)", "Stop warfarin. INR 2.0 or more: 4-factor PCC, preferred over fresh frozen plasma, then vitamin K 10 mg IV. INR 1.3–1.9: PCC may be reasonable")],
+   ("Intracranial haemorrhage (American Heart Association 2026)", "Stop warfarin. INR 2.0 or more: 4-factor PCC, preferred over fresh frozen plasma, then vitamin K 10 mg IV. INR 1.3–1.9: PCC may be reasonable")],
   ["Pregnancy, except women with mechanical heart valves", "Bleeding tendencies, blood dyscrasias, active bleeding, CNS haemorrhage, cerebral aneurysm, aortic dissection",
    "Recent or planned CNS or eye surgery", "Spinal puncture, major regional or lumbar block anaesthesia", "Malignant hypertension", "Threatened miscarriage, eclampsia, pre-eclampsia",
    "Unsupervised patients at high risk of non-adherence"],
@@ -86,7 +86,7 @@ M("apixaban", "Apixaban", "Direct oral factor Xa inhibitor", ["reversal"],
    "Aspirin, other antiplatelets, other anticoagulants, thrombolytics, SSRIs, SNRIs and NSAIDs: more bleeding"],
   ["Bleeding, including intracranial (boxed: spinal or epidural haematoma with neuraxial procedures)", "Thrombotic events after premature stopping (boxed)", "Hypersensitivity"],
   ["Kidney function, age and weight for dose selection", "Signs of bleeding", "Anti-Xa level calibrated for apixaban where available (general teaching; routine clotting tests are unreliable)"],
-  ["Reversal: andexanet alfa is licensed (see its page); PCC may be considered though not studied in trials (label). NCS 2016: activated charcoal if taken within 2 h, then a specific agent or 4-factor or activated PCC 50 units/kg",
+  ["Reversal: andexanet alfa is licensed (see its page); PCC may be considered though not studied in trials (label). Neurocritical Care Society 2016: activated charcoal if taken within 2 h, then a specific agent or 4-factor or activated PCC 50 units/kg",
    "Enzyme-inducing antiseizure drugs (phenytoin, carbamazepine, phenobarbital) make it unreliable: choose another anticoagulant or antiseizure drug (from the label's interaction advice)",
    "Fresh frozen plasma is not recommended for reversal of direct oral anticoagulants (Canadian Blood Services)"],
   ["r3a_eliquis", _NCS, "r3a_cbs_guide", "ismp_high", "pi"]),
@@ -109,7 +109,7 @@ M("rivaroxaban", "Rivaroxaban", "Direct oral factor Xa inhibitor", ["reversal"],
   ["Bleeding, including intracranial (boxed: spinal or epidural haematoma)", "Thrombotic events after premature stopping (boxed)"],
   ["Kidney function", "Signs of bleeding", "Drug-calibrated anti-Xa level where available (general teaching)"],
   ["The 2026 US label states no specific reversal agent is available and protamine and vitamin K are not expected to work; andexanet alfa is licensed for apixaban and rivaroxaban reversal in its own label (see the andexanet page)",
-   "NCS 2016 for intracranial haemorrhage: activated charcoal within 2 h of a dose, then 4-factor or activated PCC 50 units/kg if a specific agent is unavailable",
+   "Neurocritical Care Society 2016 for intracranial haemorrhage: activated charcoal within 2 h of a dose, then 4-factor or activated PCC 50 units/kg if a specific agent is unavailable",
    "Neurosurgical bleeding-risk procedures usually need a longer interval than the label minimum of 24 h (general teaching; follow local protocol)"],
   ["r3a_xarelto", _NCS, "ismp_high", "pi"]),
 
@@ -122,7 +122,7 @@ M("dabigatran", "Dabigatran", "Direct oral thrombin (factor IIa) inhibitor", ["r
   [("Non-valvular AF", "150 mg twice daily if CrCl above 30 mL/min; 75 mg twice daily if 15–30 mL/min"),
    ("DVT or PE", "150 mg twice daily after 5–10 days of parenteral anticoagulation (CrCl above 30 mL/min)"),
    ("Before procedures (label)", "Stop 1–2 days before if CrCl is 50 mL/min or more, 3–5 days before if below 50; longer before major surgery, spinal puncture or catheter placement"),
-   ("Intracranial haemorrhage (NCS 2016)", "Idarucizumab 5 g IV; activated charcoal if taken within 2 h; consider haemodialysis")],
+   ("Intracranial haemorrhage (Neurocritical Care Society 2016)", "Idarucizumab 5 g IV; activated charcoal if taken within 2 h; consider haemodialysis")],
   ["Active pathological bleeding", "Mechanical prosthetic heart valve", "Serious hypersensitivity to dabigatran"],
   ["P-gp inducers (rifampicin): avoid (loss of effect)", "P-gp inhibitors with kidney impairment (dronedarone, systemic ketoconazole): reduce to 75 mg twice daily at CrCl 30–50 in AF",
    "Antiplatelets, NSAIDs and other anticoagulants: more bleeding"],
@@ -151,7 +151,7 @@ M("ticagrelor", "Ticagrelor", "Reversible P2Y12 receptor antagonist (cyclopentyl
   ["Signs of bleeding", "Heart rhythm in patients at risk of bradycardia"],
   ["Do not start in patients likely to need urgent CABG; manage bleeding without stopping it where possible, because stopping raises cardiovascular risk (boxed)",
    "Enzyme-inducing antiseizure drugs make it unreliable (label interaction)",
-   "No reversal agent is approved in the label; NCS 2016 suggests platelet transfusion for antiplatelet-associated ICH needing neurosurgery and desmopressin 0.4 mcg/kg (summarised from secondary sources; confirm the guideline wording)"],
+   "No reversal agent is approved in the label; Neurocritical Care Society 2016 suggests platelet transfusion for antiplatelet-associated ICH needing neurosurgery and desmopressin 0.4 mcg/kg (summarised from secondary sources; confirm the guideline wording)"],
   ["r3a_brilinta", _NCS, "ismp_lasa", "pi"]),
 
 M("prasugrel", "Prasugrel", "Irreversible P2Y12 receptor antagonist (thienopyridine prodrug)", ["reversal"],
@@ -168,7 +168,7 @@ M("prasugrel", "Prasugrel", "Irreversible P2Y12 receptor antagonist (thienopyrid
   ["Signs of bleeding", "Platelet count and film if TTP is suspected"],
   ["Contraindicated after TIA or stroke: in its pivotal trial patients with prior stroke had more intracranial bleeding (boxed warning basis)",
    "Generally not recommended at age 75 or over, except with diabetes or prior MI (boxed)",
-   "No reversal agent; in antiplatelet-associated ICH needing surgery, platelet transfusion may be considered (NCS 2016, summarised from secondary sources)"],
+   "No reversal agent; in antiplatelet-associated ICH needing surgery, platelet transfusion may be considered (Neurocritical Care Society 2016, summarised from secondary sources)"],
   ["r3a_effient", _NCS, "pi"]),
 
 M("cilostazol", "Cilostazol", "Phosphodiesterase III inhibitor (antiplatelet and vasodilator)", [],
@@ -203,7 +203,7 @@ M("fresh-frozen-plasma", "Fresh frozen plasma (FFP)", "Blood component (plasma)"
   ["Transfusion-associated circulatory overload (general teaching)", "Transfusion-related acute lung injury (general teaching)", "Allergic and febrile reactions; anaphylaxis",
    "Transmission of infection (low with screened products)"],
   ["PT, aPTT and fibrinogen after each dose", "Fluid balance and signs of overload", "Observations during transfusion per local policy"],
-  ["Warfarin-associated intracranial haemorrhage: PCC with IV vitamin K is preferred; plasma only when PCC is unavailable or contraindicated (NCS 2016; Canadian Blood Services)",
+  ["Warfarin-associated intracranial haemorrhage: PCC with IV vitamin K is preferred; plasma only when PCC is unavailable or contraindicated (Neurocritical Care Society 2016; Canadian Blood Services)",
    "Thawing takes time: request early when massive transfusion is likely (general teaching)"],
   ["r3a_nice_ng24", "r3a_cbs_guide", _NCS, "pi"]),
 
@@ -213,15 +213,15 @@ M("cryoprecipitate", "Cryoprecipitate", "Blood component (fibrinogen-rich plasma
   [("Fibrinogen content", "About 366 mg per single unit; 10 units provide about 3–4 g (Canadian Blood Services)"),
    ("Expected rise", "A typical adult dose of 2 pools (about 10 single units) raises fibrinogen by about 1 g/L (BSH figure, reported in Nascimento 2014; general teaching)")],
   ["Clinically significant bleeding with fibrinogen below 1.5 g/L (NICE NG24)", "Prophylaxis before invasive procedures with a bleeding risk when fibrinogen is below 1.0 g/L (NICE NG24)",
-   "Bleeding after thrombolysis (NCS 2016)", "Massive haemorrhage with low fibrinogen"],
+   "Bleeding after thrombolysis (Neurocritical Care Society 2016)", "Massive haemorrhage with low fibrinogen"],
   [("Adult dose (NICE NG24)", "2 pools per transfusion; reassess and repeat fibrinogen"), ("Weight-based (Canadian Blood Services)", "About 1 unit per 10 kg as a first dose"),
-   ("Thrombolysis-associated ICH (NCS 2016)", "Cryoprecipitate 10 units, or an antifibrinolytic (summarised from secondary sources)")],
+   ("Thrombolysis-associated ICH (Neurocritical Care Society 2016)", "Cryoprecipitate 10 units, or an antifibrinolytic (summarised from secondary sources)")],
   ["Not for raising fibrinogen in patients who are not bleeding and not having a procedure with bleeding risk (NICE NG24)"],
   ["None pharmacological"],
   ["Allergic and febrile reactions", "Circulatory overload and lung injury (less than with plasma because of the small volume; general teaching)", "Transmission of infection (low with screened products)"],
   ["Fibrinogen (Clauss) or viscoelastic tests before and after", "Bleeding"],
   ["Where available, fibrinogen concentrate is preferred over cryoprecipitate for acquired hypofibrinogenaemia in Canada (Canadian Blood Services)",
-   "Check fibrinogen early after alteplase or tenecteplase if bleeding occurs (general teaching consistent with NCS 2016)"],
+   "Check fibrinogen early after alteplase or tenecteplase if bleeding occurs (general teaching consistent with Neurocritical Care Society 2016)"],
   ["r3a_nice_ng24", "r3a_cbs_guide", _NCS, "pi"]),
 
 M("platelet-transfusion", "Platelet transfusion", "Blood component (pooled or apheresis platelets)", ["reversal"],
@@ -240,7 +240,7 @@ M("platelet-transfusion", "Platelet transfusion", "Blood component (pooled or ap
   ["None pharmacological"],
   ["Febrile and allergic reactions", "Bacterial contamination and sepsis (platelets are stored warm; general teaching)", "Circulatory overload and lung injury", "Alloimmunisation and refractoriness"],
   ["Platelet count after each transfusion", "Temperature and observations during transfusion"],
-  ["Antiplatelet-associated intracranial haemorrhage: NCS 2016 supports platelet transfusion mainly for patients going to neurosurgery (summarised from secondary sources); the PATCH trial (2016) found worse outcomes with routine platelet transfusion in antiplatelet-associated ICH not needing surgery (general teaching; trial not read for this page)",
+  ["Antiplatelet-associated intracranial haemorrhage: Neurocritical Care Society 2016 supports platelet transfusion mainly for patients going to neurosurgery (summarised from secondary sources); the PATCH trial (2016) found worse outcomes with routine platelet transfusion in antiplatelet-associated ICH not needing surgery (general teaching; trial not read for this page)",
    "Platelet transfusion is not expected to reverse ticagrelor (label)"],
   ["r3a_bsh_plt", "r3a_nice_ng24", "r3a_cbs_guide", _NCS, "r3a_brilinta", "pi"]),
 
@@ -361,7 +361,7 @@ M("erythromycin", "Erythromycin (IV, prokinetic and antibiotic)", "Macrolide ant
   ["Macrolide antibiotic that blocks bacterial protein synthesis at the 50S ribosome.", "At low doses it stimulates motilin receptors, speeding gastric emptying: used to help gastric feeding intolerance in ICU (off-label)."],
   [("Elimination", "Mainly hepatic and biliary"), ("Dialysis", "Not removed")],
   ["Gastric feeding intolerance in critically ill adults (prokinetic, off-label)", "Infections needing IV macrolide treatment, including Legionella"],
-  [("Prokinetic (ESPEN 2023)", "100–250 mg IV three times a day for 24–48 h; stop after 3 days because of tachyphylaxis"),
+  [("Prokinetic (European Society for Clinical Nutrition and Metabolism 2023)", "100–250 mg IV three times a day for 24–48 h; stop after 3 days because of tachyphylaxis"),
    ("Severe infection (label)", "15–20 mg/kg/day, up to 4 g/day, by continuous or intermittent infusion (no more often than 6-hourly)"),
    ("Administration", "By IV infusion only; never as an IV push (label)")],
   ["Hypersensitivity", "Terfenadine, astemizole, cisapride, pimozide, ergotamine or dihydroergotamine", "Lovastatin or simvastatin"],
@@ -370,7 +370,7 @@ M("erythromycin", "Erythromycin (IV, prokinetic and antibiotic)", "Macrolide ant
   ["QT prolongation and torsades de pointes", "Venous irritation at the infusion site (general teaching)", "Hepatotoxicity", "Reversible hearing loss at high doses or in kidney or liver impairment",
    "C. difficile diarrhoea", "Allergic reactions"],
   ["ECG (QTc) before and during treatment", "Gastric residual volume and feed tolerance", "Liver function with longer use", "Levels of interacting antiseizure drugs"],
-  ["ESPEN 2023 recommends IV erythromycin as first-line prokinetic (grade B) and IV metoclopramide or the combination as an option; consider post-pyloric feeding if intolerance persists",
+  ["European Society for Clinical Nutrition and Metabolism 2023 recommends IV erythromycin as first-line prokinetic (grade B) and IV metoclopramide or the combination as an option; consider post-pyloric feeding if intolerance persists",
    "Raises carbamazepine and other antiseizure drug levels and midazolam exposure: relevant in neuro ICU",
    "Using an antibiotic as a prokinetic adds to resistance pressure: keep courses short (general teaching)",
    "May worsen myasthenia gravis (label precaution)"],
@@ -467,19 +467,19 @@ IND = {
 "warfarin": [
     (CV, [("Stroke prevention in atrial fibrillation", "INR 2–3"), ("Mechanical heart valves", "INR 2.5–3.5 for mitral")]),
     (HAEM, [("Treatment and prevention of DVT and pulmonary embolism", "INR 2–3")]),
-    (NEURO, [("Cerebral venous thrombosis", "after initial heparin; specialist practice"), ("Intracranial haemorrhage on warfarin", "reverse with vitamin K and PCC (NCS 2016)")]),
+    (NEURO, [("Cerebral venous thrombosis", "after initial heparin; specialist practice"), ("Intracranial haemorrhage on warfarin", "reverse with vitamin K and PCC (Neurocritical Care Society 2016)")]),
 ],
 "apixaban": [
     (CV, [("Stroke prevention in non-valvular atrial fibrillation", None)]),
     (HAEM, [("Treatment and secondary prevention of DVT and PE", None)]),
     (SURG, [("VTE prophylaxis after hip or knee replacement", None), ("Interruption before surgery", "at least 48 h for moderate or high bleeding risk")]),
-    (NEURO, [("Intracranial haemorrhage on apixaban", "andexanet, or PCC (NCS 2016)")]),
+    (NEURO, [("Intracranial haemorrhage on apixaban", "andexanet, or PCC (Neurocritical Care Society 2016)")]),
 ],
 "rivaroxaban": [
     (CV, [("Stroke prevention in non-valvular atrial fibrillation", None), ("Coronary and peripheral artery disease", "2.5 mg twice daily with aspirin")]),
     (HAEM, [("Treatment and secondary prevention of DVT and PE", None)]),
     (SURG, [("VTE prophylaxis after hip or knee replacement", None)]),
-    (NEURO, [("Intracranial haemorrhage on rivaroxaban", "andexanet, or PCC (NCS 2016)")]),
+    (NEURO, [("Intracranial haemorrhage on rivaroxaban", "andexanet, or PCC (Neurocritical Care Society 2016)")]),
 ],
 "dabigatran": [
     (CV, [("Stroke prevention in non-valvular atrial fibrillation", None)]),
@@ -506,12 +506,12 @@ IND = {
 ],
 "cryoprecipitate": [
     (HAEM, [("Bleeding with fibrinogen below 1.5 g/L", "2 pools in adults"), ("Massive haemorrhage with low fibrinogen", None)]),
-    (NEURO, [("Bleeding after thrombolysis", "10 units (NCS 2016)")]),
+    (NEURO, [("Bleeding after thrombolysis", "10 units (Neurocritical Care Society 2016)")]),
     (OBS, [("Obstetric haemorrhage with low fibrinogen", None)]),
 ],
 "platelet-transfusion": [
     (NEURO, [("Before neurosurgery", "keep count above 100 x 10^9/L"), ("Intracerebral haemorrhage with thrombocytopenia", "threshold 100 x 10^9/L"),
-             ("Antiplatelet-associated ICH needing neurosurgery", "may be considered (NCS 2016)")]),
+             ("Antiplatelet-associated ICH needing neurosurgery", "may be considered (Neurocritical Care Society 2016)")]),
     (HAEM, [("Prophylaxis in bone marrow failure", "count below 10 x 10^9/L"), ("Severe bleeding with low platelets", "threshold 50 x 10^9/L")]),
     (SURG, [("Before procedures: lumbar puncture 40, epidural 80, major surgery 50 (x 10^9/L)", "BSH thresholds")]),
 ],
@@ -541,7 +541,7 @@ IND = {
     ("Gastroenterology", [("Peptic ulcer and hypersecretory states when oral treatment is not possible", None)]),
 ],
 "erythromycin": [
-    (ICU, [("Gastric feeding intolerance", "prokinetic, off-label; first-line per ESPEN 2023")]),
+    (ICU, [("Gastric feeding intolerance", "prokinetic, off-label; first-line per European Society for Clinical Nutrition and Metabolism 2023")]),
     (INF, [("Infections needing IV macrolide, including Legionella", None)]),
 ],
 "levosimendan": [

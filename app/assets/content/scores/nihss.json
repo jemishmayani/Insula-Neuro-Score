@@ -833,7 +833,7 @@
   "what": "A 15-item examination that quantifies selected neurological deficits after stroke. Totals range 0–42.",
   "whenToUse": "Initial assessment of suspected stroke, serial monitoring for change, communication between teams, and research outcomes.",
   "howToPerform": "Administer the items in the listed order and record each score immediately. Do not go back and change scores. Score what the patient does, not what you think they can do. Do not coach unless an item allows it. Use UN only where the instrument allows it, and record the reason.",
-  "clinicalContext": "The NIHSS supports, but does not replace, the full neurological examination and imaging. Treatment decisions combine it with timing, imaging, patient factors and local protocol."
+  "clinicalContext": "The NIHSS supports, but does not replace, the full neurological examination and imaging. Treatment decisions combine it with the time of onset, the imaging and the patient's own circumstances."
  },
  "sources": [
   {

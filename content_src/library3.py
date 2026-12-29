@@ -533,7 +533,7 @@ def build():
         clinicalContext=[{"text": "A five-grade clinical description of patients with chronic subdural haematoma.", "importance": "major"},
                          {"text": "Commonly used to report clinical status before and after treatment in studies."}],
         clinicalInsights=[{"text": "Record the GCS alongside the grade; the grade combines consciousness and focal deficit."},
-                          {"when": "total >= 3", "importance": "major", "text": "Depressed consciousness with severe deficit: assess according to the clinical situation and local protocol."}],
+                          {"when": "total >= 3", "importance": "major", "text": "Depressed consciousness with a severe deficit. Protect the airway and discuss urgent drainage."}],
         limitations=[{"importance": "major", "text": "Broad grades combine consciousness and focal deficit, so different presentations can share a grade."},
                      "Not designed as a prognostic score.", "Grade 1 mixes asymptomatic signs with mild symptoms."],
         confounders=conf(("Sedation, intoxication or metabolic disturbance", "Lower consciousness independently of the haematoma."), ("Pre-existing deficit or dementia", "Affects orientation and focal signs.")),
@@ -631,28 +631,28 @@ def build():
 
 # Result-state wording policy (all scores): favourable states are time-bound and cautious; high states explain
 # themselves without directing treatment. Applied here so the grade definitions above stay readable.
-CTX = "Correlate with the history, the rest of the examination and imaging, according to the clinical situation."
+CTX = "Compare it with the other side, and read the pattern of weakness with the reflexes and sensation to find the level."
 STATE_TEXT = {
     ("borden", "t2"): (None, "Cortical venous drainage is associated with a higher risk of haemorrhage and non-haemorrhagic neurological deficit. Management depends on symptoms, location and patient factors."),
     ("borden", "t3"): (None, "Cortical venous drainage is associated with a higher risk of haemorrhage and non-haemorrhagic neurological deficit. Management depends on symptoms, location and patient factors."),
     ("clonus", "absent"): ("No clonus elicited at this assessment.", None),
     ("dtr", "normal"): ("Reflex within the normal range (grades 2 and 3) at this assessment.", None),
     ("engel", "c1"): ("Engel {cls_code}: free of disabling seizures at this assessment.", "Outcome can change with longer follow-up; report the follow-up duration and medication status."),
-    ("engel", "c4"): (None, "Assess seizure type, frequency and medication according to the clinical situation; the class does not by itself direct further treatment."),
+    ("engel", "c4"): (None, "Review seizure type, frequency and drug treatment. The class alone does not decide further treatment."),
     ("gr", "c1"): ("PTA 0–30 dB and SDS 70–100% at this assessment.", "Describes audiometric hearing in the tested ear; it does not predict whether hearing will be preserved."),
-    ("gr", "c4"): (None, "Assess with the full audiological picture according to the clinical situation; describes hearing in the tested ear only."),
-    ("gr", "c5"): (None, "Assess with the full audiological picture according to the clinical situation; describes hearing in the tested ear only."),
+    ("gr", "c4"): (None, "Read it with the full audiogram. It describes hearing in the tested ear only."),
+    ("gr", "c5"): (None, "Read it with the full audiogram. It describes hearing in the tested ear only."),
     ("hb", "g1"): ("Normal facial function in all areas at this assessment.", "Describes facial movement at this timepoint; delayed weakness can occur after surgery."),
-    ("hb", "g5"): (None, "Assess eye closure and corneal protection according to the clinical situation and local protocol."),
-    ("hb", "g6"): (None, "Assess eye closure and corneal protection according to the clinical situation and local protocol."),
+    ("hb", "g5"): (None, "The eye does not close, so the cornea is at risk. Use lubricating drops by day and ointment at night, tape the eye closed for sleep, and refer to ophthalmology if it becomes red or painful."),
+    ("hb", "g6"): (None, "The eye does not close, so the cornea is at risk. Use lubricating drops by day and ointment at night, tape the eye closed for sleep, and refer to ophthalmology if it becomes red or painful."),
     ("ilae", "c1a"): ("Completely seizure free since surgery, with no auras, at this assessment.", "Outcome is classified year by year and can change; report the follow-up year."),
     ("ilae", "c1"): ("Completely seizure free with no auras in this follow-up year, at this assessment.", "Outcome is classified year by year and can change; report the follow-up year."),
     ("ilae", "c2"): ("Only auras, no other seizures, in this follow-up year, at this assessment.", "Auras count only if brief, not observable by others and similar to pre-operative auras."),
-    ("ilae", "c5"): (None, "Assess seizure type, frequency and medication according to the clinical situation; the class depends on the baseline seizure-day frequency."),
-    ("ilae", "c6"): (None, "Assess seizure type, frequency and medication according to the clinical situation; the class depends on the baseline seizure-day frequency."),
+    ("ilae", "c5"): (None, "Review seizure type, frequency and drug treatment. The class depends on the number of seizure days before surgery."),
+    ("ilae", "c6"): (None, "Review seizure type, frequency and drug treatment. The class depends on the number of seizure days before surgery."),
     ("markwalder", "g0"): ("No neurological symptoms or signs at this assessment.", "Describes clinical status only; it does not describe haematoma size or recurrence risk."),
-    ("markwalder", "g3"): (None, "Assess airway, neurological status and reversible causes according to the clinical situation and local protocol."),
-    ("markwalder", "g4"): (None, "Assess airway, neurological status and reversible causes according to the clinical situation and local protocol."),
+    ("markwalder", "g3"): (None, "Protect the airway, look for other reversible causes, and discuss urgent drainage with the neurosurgical team."),
+    ("markwalder", "g4"): (None, "Protect the airway, look for other reversible causes, and discuss urgent drainage with the neurosurgical team."),
     ("mas", "g0"): ("No increase in muscle tone at this joint at this assessment.", "Tone varies with position, time of day and medication; other joints may differ."),
     ("mas", "rigid"): (None, "Assess passive range for fixed contracture; the Modified Tardieu Scale separates contracture from spasticity."),
     ("mrc", "g5"): ("Normal power on this test at this assessment.", None),
@@ -664,7 +664,7 @@ STATE_TEXT = {
 }
 for _sid in ("t3", "t4", "t5", "t6"):
     STATE_TEXT[("cognard", _sid)] = (None, "Cortical venous drainage is associated with a higher risk of haemorrhage and neurological deficit. Management depends on symptoms, location and patient factors.")
-STATE_TEXT[("cognard", "t7")] = (None, "Associated with progressive myelopathy; assess spinal cord function according to the clinical situation.")
+STATE_TEXT[("cognard", "t7")] = (None, "Associated with progressive myelopathy. Examine power, sensation, gait and sphincters, and image the spinal cord.")
 
 def apply_state_text(L):
     for sc in L:

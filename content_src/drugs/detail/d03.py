@@ -306,7 +306,7 @@ DETAIL = {
                 {"route": "Infiltration or block", "lines": ["Dose by age, weight and condition, within the adult mg/kg maximum", "Label example: 75 to 100 mg for a 23 kg 5-year-old", "IV regional anaesthesia: 0.25 to 0.5% solution, total 3 mg/kg or less"]},
             ]},
             {"for": "Shock-refractory VF or pulseless VT", "routes": [
-                {"route": "IV or IO", "lines": ["1 mg/kg as an alternative to amiodarone (PALS 2025)"]},
+                {"route": "IV or IO", "lines": ["1 mg/kg as an alternative to amiodarone (American Heart Association paediatric 2025)"]},
             ]},
         ],
         "paeds_note": "",
@@ -407,7 +407,7 @@ DETAIL = {
 
     # ------------------------------------------------------------------ neuromuscular blockers and reversal
     "rocuronium": {
-        "summary": "Non-depolarising aminosteroid neuromuscular blocker with the fastest onset of its class. At 1.2 mg/kg it is the usual alternative to suxamethonium for rapid sequence intubation, and sugammadex reverses it at any depth.",
+        "summary": "Rocuronium is a non-depolarising muscle relaxant with the fastest onset of its class. At 1.2 mg/kg it is the usual alternative to suxamethonium for rapid sequence intubation, and sugammadex can reverse it at any depth. At that dose it lasts for about an hour or longer. During this time seizures are hidden and the patient cannot be examined, so record the GCS and pupils first and give enough sedation.",
         "adult": [
             {"for": "Rapid sequence intubation", "routes": [
                 {"route": "IV bolus", "lines": ["0.6 to 1.2 mg/kg; 1.2 mg/kg gives intubating conditions in about 1 minute but lasts about 67 minutes", "Have sugammadex 16 mg/kg calculated and at hand"]},
@@ -429,25 +429,56 @@ DETAIL = {
         "paeds_note": "",
         "renal": ["Usual dose; the kidney has a limited role", "Duration is more variable in renal failure (22 to 90 minutes)"],
         "hepatic": ["Mainly cleared by the liver: duration can be about 1.5 times normal", "Ascites may need a larger initial dose for rapid sequence intubation"],
-        "pregnancy": ["Use only if clearly needed", "The label does not recommend it for rapid sequence induction at caesarean section"],
+        "pregnancy": ["Use it only if it is clearly needed", "The label does not recommend it for rapid sequence induction at caesarean section"],
         "lactation": ["No human data; a quaternary drug, so oral absorption by the infant should be negligible"],
         "moa": "Competes with acetylcholine at nicotinic receptors on the motor end plate, causing flaccid paralysis with no sedation or analgesia. Sugammadex encapsulates it; neostigmine reverses it once recovery has begun.",
         "adverse": {
-            "common": ["Local: pain or withdrawal on injection before loss of consciousness", "Cardiovascular: small transient changes in heart rate and blood pressure"],
-            "serious": ["Immune: anaphylaxis, with cross-reactivity between neuromuscular blockers", "Residual paralysis after extubation, more in older patients", "Awareness if sedation is inadequate", "Long ICU use: myopathy and prolonged weakness, especially with corticosteroids", "Cardiac: QT prolongation reported"],
+            "common": [
+                "The injection may hurt, or make the arm withdraw, before consciousness is lost.",
+                "Heart rate and blood pressure may change briefly.",
+            ],
+            "serious": [
+                "Anaphylaxis can occur, and patients may react to several muscle relaxants.",
+                "Weakness may persist after extubation, more often in older patients.",
+                "The patient may be aware if sedation is too light.",
+                "Long use in intensive care can cause myopathy, above all with corticosteroids.",
+                "Prolongation of the QT interval has been reported.",
+            ],
         },
-        "interactions": ["Chronic phenytoin or carbamazepine: shorter block and higher dose needs, common in neurosurgical patients", "Aminoglycosides, vancomycin, polymyxins and tetracyclines: prolonged block", "Magnesium sulfate: enhanced block", "Volatile anaesthetics: enhanced block", "After suxamethonium: give rocuronium only once suxamethonium recovery has started"],
-        "contra": ["Hypersensitivity to rocuronium or other neuromuscular blockers", "No means to ventilate and secure the airway"],
-        "cautions": ["Myasthenia gravis or Lambert-Eaton syndrome: profound sensitivity, use small doses", "Burns, disuse atrophy and denervation: resistance", "Prolonged circulation time (low cardiac output, old age): slower onset; do not repeat too early", "Paralysis abolishes the neurological examination and hides seizures"],
+        "interactions": [
+            "Long-term phenytoin or carbamazepine shortens the block and raises the dose needed. This is common in neurosurgical patients.",
+            "Aminoglycosides, vancomycin, polymyxins, tetracyclines, magnesium and volatile anaesthetics prolong the block.",
+            "After suxamethonium, wait until it has begun to wear off before you give rocuronium.",
+        ],
+        "contra": [
+            "Do not give it to a patient with hypersensitivity to rocuronium or another muscle relaxant.",
+            "Do not give it if you cannot ventilate the patient and secure the airway.",
+        ],
+        "cautions": [
+            "Patients with myasthenia gravis or Lambert-Eaton syndrome are extremely sensitive. Use very small doses.",
+            "Patients with burns, disuse atrophy or denervation are resistant.",
+            "In low cardiac output and old age the onset is slower. Do not repeat the dose too early.",
+            "Paralysis removes the neurological examination and hides seizures.",
+        ],
         "boxed": [],
-        "admin": ["IV only; give after loss of consciousness", "Compatible with 0.9% sodium chloride, 5% glucose and Hartmann's up to 5 mg/mL for 24 hours", "Do not mix with alkaline solutions (thiopental); flush lines shared with dexamethasone, furosemide or vancomycin", "Store at 2 to 8 C; once at room temperature, use within 60 days", "Store segregated with a paralysing agent warning label"],
-        "monitor": ["Train-of-four (quantitative where available)", "Depth of sedation during paralysis", "Record GCS and pupils before intubation", "Full recovery (train-of-four ratio 0.9 or more) before extubation"],
+        "admin": [
+            "Give it IV only, after the patient has lost consciousness.",
+            "It is compatible with sodium chloride 0.9%, glucose 5% and Hartmann's solution, up to 5 mg/mL for 24 hours.",
+            "Do not mix it with alkaline drugs such as thiopental. Flush a line shared with dexamethasone, furosemide or vancomycin.",
+            "Store it at 2 to 8 °C. At room temperature use it within 60 days.",
+            "Keep it apart from other drugs, with a label that warns of paralysis.",
+        ],
+        "monitor": [
+            "Use a train-of-four monitor, quantitative where available.",
+            "Check the depth of sedation as long as the patient is paralysed.",
+            "Confirm full recovery, with a train-of-four ratio of 0.9 or more, before extubation.",
+        ],
         "refs": ["nmb_roc", "nmb_sug", "nmb_sccm", "nmb_ismp_tmsbp", "ismp_high", "ismp_lasa"],
         "check": ["Negligible infant exposure through breast milk is inferred from its quaternary structure; no lactation data in the label"],
     },
 
     "suxamethonium": {
-        "summary": "Depolarising neuromuscular blocker with the fastest onset and shortest action, used for emergency rapid sequence intubation. It can cause fatal hyperkalaemia in denervation, prolonged immobility and myopathy, and it triggers malignant hyperthermia.",
+        "summary": "Suxamethonium has the fastest onset and the shortest action of all muscle relaxants, which is why it is still used for emergency intubation. It depolarises the muscle, and potassium escapes as it does so. After a spinal cord injury, stroke with weakness, burns, long immobility or in a muscle disease, the rise can stop the heart. It also triggers malignant hyperthermia. Ask about these every time, and choose rocuronium when in doubt.",
         "adult": [
             {"for": "Rapid sequence intubation", "routes": [
                 {"route": "IV bolus", "lines": ["1 mg/kg (UK label); 1.5 mg/kg gives no better conditions than 1 mg/kg (meta-analysis)", "US label: average 0.6 mg/kg, range 0.3 to 1.1 mg/kg", "Onset 30 to 60 seconds; recovery in about 4 to 6 minutes"]},
@@ -472,15 +503,52 @@ DETAIL = {
         "lactation": ["No data; it is hydrolysed in seconds, so infant exposure is unlikely"],
         "moa": "Acts like acetylcholine at the motor end plate, causing persistent depolarisation: fasciculations, then flaccid paralysis. Plasma cholinesterase breaks it down within minutes; anticholinesterases do not reverse it.",
         "adverse": {
-            "common": ["Musculoskeletal: fasciculations and postoperative myalgia", "Eye: rise in intraocular pressure", "Cardiovascular: bradycardia, especially in children and after a second dose", "Metabolic: potassium rises by about 0.5 mmol/L"],
-            "serious": ["Metabolic: life-threatening hyperkalaemia and cardiac arrest after denervation, upper motor neurone injury, burns, trauma or immobility", "Malignant hyperthermia", "Prolonged apnoea with atypical or low plasma cholinesterase", "Immune: anaphylaxis", "Muscle: rhabdomyolysis in undiagnosed myopathy", "Possible transient rise in intracranial pressure"],
+            "common": [
+                "Muscle twitching is followed by muscle pain in the next days.",
+                "The pressure within the eye rises.",
+                "Bradycardia may occur, mostly in children and after a second dose.",
+                "Potassium rises by about 0.5 mmol/L in healthy people.",
+            ],
+            "serious": [
+                "Life-threatening hyperkalaemia and cardiac arrest can follow in the conditions listed above.",
+                "Malignant hyperthermia can occur.",
+                "Apnoea is prolonged when plasma cholinesterase is low or atypical.",
+                "Anaphylaxis can occur.",
+                "Muscle breaks down in a patient with an undiagnosed myopathy.",
+            ],
         },
-        "interactions": ["Neostigmine and other anticholinesterases: prolong phase I block; never use them to reverse it", "Magnesium, lithium, lidocaine, quinidine, beta blockers, some antibiotics and volatile anaesthetics: enhance the block", "Drugs that lower plasma cholinesterase (oral contraceptives, glucocorticoids, some MAO inhibitors): prolong the effect", "Digoxin: arrhythmia with the potassium rise"],
-        "contra": ["Personal or family history of malignant hyperthermia", "After the acute phase of major burns, multiple trauma, extensive denervation or upper motor neurone injury (spinal cord injury, stroke with weakness, Guillain-Barre syndrome, prolonged immobility)", "Skeletal muscle myopathies such as Duchenne muscular dystrophy", "Hyperkalaemia", "Known low or atypical plasma cholinesterase", "Hypersensitivity"],
-        "cautions": ["Hyperkalaemia risk rises over days after injury and peaks about 7 to 10 days later", "Raised ICP: weigh a possible small transient rise against securing the airway quickly", "Myasthenia gravis: resistance, then risk of phase II block", "Open eye injury"],
+        "interactions": [
+            "Neostigmine and other anticholinesterases prolong the block. Never use them to reverse it.",
+            "Magnesium, lithium, lidocaine, quinidine, beta blockers, some antibiotics and volatile anaesthetics strengthen the block.",
+            "Oral contraceptives, glucocorticoids and some MAO inhibitors lower plasma cholinesterase and prolong the effect.",
+            "With digoxin, the rise in potassium can cause arrhythmia.",
+        ],
+        "contra": [
+            "Do not give it to a patient with a personal or family history of malignant hyperthermia.",
+            "Do not give it after the acute phase of major burns, multiple trauma, denervation or upper motor neurone injury. This includes spinal cord injury, stroke with weakness, Guillain-Barré syndrome and prolonged immobility.",
+            "Do not give it in muscle diseases such as Duchenne muscular dystrophy.",
+            "Do not give it when potassium is already high.",
+            "Do not give it to a patient with known low or atypical plasma cholinesterase, or with hypersensitivity.",
+        ],
+        "cautions": [
+            "The risk of hyperkalaemia rises over days after the injury and peaks at about 7 to 10 days.",
+            "Intracranial pressure may rise a little for a short time. Weigh this against the need to secure the airway quickly.",
+            "In myasthenia gravis a larger dose is needed, and a phase II block may follow.",
+            "Take care with an open eye injury.",
+        ],
         "boxed": ["Hyperkalaemic rhabdomyolysis, ventricular arrhythmia, cardiac arrest and death in apparently healthy children, often with undiagnosed muscular dystrophy; reserve use in children for emergency airway control"],
-        "admin": ["Give as an undiluted IV bolus; dilute only for infusion (1 to 2 mg/mL in 0.9% sodium chloride or 5% glucose)", "Store refrigerated as the product label states", "Dantrolene must be immediately available wherever it is used", "Store segregated with a paralysing agent warning label"],
-        "monitor": ["ECG and heart rate", "Potassium before use in at-risk neuro patients", "End-tidal carbon dioxide and temperature for malignant hyperthermia", "Nerve stimulator with repeat doses or infusion"],
+        "admin": [
+            "Give it as an undiluted IV bolus. Dilute it only for infusion, to 1 to 2 mg/mL.",
+            "Store it in a refrigerator, as the label states.",
+            "Dantrolene must be at hand wherever it is used.",
+            "Keep it apart from other drugs, with a label that warns of paralysis.",
+        ],
+        "monitor": [
+            "Watch the ECG and heart rate.",
+            "Check potassium beforehand in a neurological patient at risk.",
+            "Follow end-tidal carbon dioxide and temperature, for malignant hyperthermia.",
+            "Use a nerve stimulator with repeated doses.",
+        ],
         "refs": ["nmb_sux_us", "nmb_sux_uk", "nmb_putzu", "nmb_ismp_tmsbp", "ismp_high"],
     },
 
@@ -503,8 +571,8 @@ DETAIL = {
         "paeds_note": "",
         "renal": ["Well tolerated in patients prepared by dialysis", "Anephric patients in emergencies: consider a lower first dose", "The active metabolite accumulates with long ICU infusions in kidney failure"],
         "hepatic": ["Cirrhosis or cholestasis prolongs recovery, which may double; no specific dose guidance"],
-        "pregnancy": ["Use only if clearly needed", "At caesarean after suxamethonium, 0.04 to 0.08 mg/kg was used with good Apgar scores", "Magnesium for eclampsia enhances the block"],
-        "lactation": ["Unknown whether it enters milk; use with caution"],
+        "pregnancy": ["Use it only if it is clearly needed", "At caesarean after suxamethonium, 0.04 to 0.08 mg/kg was used with good Apgar scores", "Magnesium for eclampsia enhances the block"],
+        "lactation": ["It is not known whether it enters milk, so use it with caution"],
         "moa": "Competitive nicotinic antagonist at the motor end plate, with intermediate duration and minimal histamine release. Its 3-desacetyl metabolite is about half as potent and is renally excreted.",
         "adverse": {
             "common": ["Usually haemodynamically neutral", "Residual weakness after surgery if not fully reversed"],
@@ -512,7 +580,7 @@ DETAIL = {
         },
         "interactions": ["Aminoglycosides, tetracyclines, polymyxins and colistin: prolonged block", "Magnesium salts: enhanced block", "Volatile anaesthetics: enhanced block", "Chronic phenytoin or carbamazepine: likely shorter block; monitor with a nerve stimulator", "Do not mix with alkaline solutions such as thiopental"],
         "contra": ["Hypersensitivity to vecuronium or bromide", "No means to ventilate and secure the airway"],
-        "cautions": ["Myasthenia gravis and Lambert-Eaton syndrome: profound effect from small doses", "Liver disease", "Severe obesity: airway and ventilation difficulty", "Stop before clinical brain death testing (SCCM)"],
+        "cautions": ["Myasthenia gravis and Lambert-Eaton syndrome: profound effect from small doses", "Liver disease", "Severe obesity: airway and ventilation difficulty", "Stop before clinical brain death testing (Society of Critical Care Medicine)"],
         "boxed": [],
         "admin": ["Reconstitute the powder to 1 mg/mL with sterile water; use within 24 hours (refrigerated)", "Vials reconstituted with bacteriostatic water contain benzyl alcohol and are not for newborns", "Do not give in the same line as alkaline drugs", "Store segregated with a paralysing agent warning label"],
         "monitor": ["Train-of-four", "Depth of sedation", "Kidney and liver function with long infusions"],
@@ -538,8 +606,8 @@ DETAIL = {
         "paeds_note": "",
         "renal": ["No dose change; duration does not depend on kidney function", "Laudanosine accumulates more with long infusions in kidney failure"],
         "hepatic": ["No dose change; elimination does not rely on the liver", "Laudanosine levels are higher in liver failure with long infusions"],
-        "pregnancy": ["Use only if the benefit justifies the risk", "At caesarean 0.3 mg/kg caused no harm to neonates; small amounts cross the placenta", "Magnesium sulfate may make reversal harder"],
-        "lactation": ["Unknown whether it enters milk; use with caution"],
+        "pregnancy": ["Use it only if the benefit justifies the risk", "At caesarean 0.3 mg/kg caused no harm to neonates; small amounts cross the placenta", "Magnesium sulfate may make reversal harder"],
+        "lactation": ["It is not known whether it enters milk, so use it with caution"],
         "moa": "Competitive nicotinic antagonist at the motor end plate. It breaks down spontaneously at body pH and temperature (Hofmann elimination) and by ester hydrolysis, producing laudanosine.",
         "adverse": {
             "common": ["Histamine release: flushing, mild hypotension and tachycardia", "Skin: erythema or wheals along the vein"],
@@ -562,7 +630,7 @@ DETAIL = {
                 {"route": "IV infusion", "lines": ["3 micrograms/kg/minute initially, then 1 to 2 micrograms/kg/minute"]},
             ]},
             {"for": "Sustained paralysis in ICU", "routes": [
-                {"route": "IV infusion", "lines": ["About 3 micrograms/kg/minute (range 0.5 to 10.2), titrated by train-of-four and clinical review", "Use only with deep sedation and analgesia; review need daily (SCCM)"]},
+                {"route": "IV infusion", "lines": ["About 3 micrograms/kg/minute (range 0.5 to 10.2), titrated by train-of-four and clinical review", "Use only with deep sedation and analgesia; review need daily (Society of Critical Care Medicine)"]},
             ]},
             {"for": "Myasthenia gravis and other neuromuscular disease", "routes": [
                 {"route": "IV bolus", "lines": ["Maximum initial bolus 0.02 mg/kg"]},
@@ -586,15 +654,15 @@ DETAIL = {
         },
         "interactions": ["Chronic phenytoin or carbamazepine: shorter block and higher infusion needs", "Volatile anaesthetics, aminoglycosides, magnesium, lithium, local anaesthetics, procainamide and quinidine: prolonged block", "Suxamethonium given first: faster onset, same duration"],
         "contra": ["Hypersensitivity to cisatracurium", "Multiple-dose vials with benzyl alcohol: neonates and low-birth-weight infants"],
-        "cautions": ["Hemiparesis or paraparesis: resistance in affected limbs; monitor a non-paretic limb (stroke, spinal cord injury)", "Burns: resistance", "Paralysis hides seizures and the neurological examination", "Stop before clinical brain death testing (SCCM)"],
+        "cautions": ["Hemiparesis or paraparesis: resistance in affected limbs; monitor a non-paretic limb (stroke, spinal cord injury)", "Burns: resistance", "Paralysis hides seizures and the neurological examination", "Stop before clinical brain death testing (Society of Critical Care Medicine)"],
         "boxed": [],
         "admin": ["IV only", "Do not dilute in plain Hartmann's; not compatible at the Y-site with propofol or ketorolac or with alkaline drugs", "Store at 2 to 8 C; once at room temperature, use within 21 days", "Multiple-dose vials contain benzyl alcohol", "Store segregated with a paralysing agent warning label"],
-        "monitor": ["Train-of-four with clinical assessment (SCCM)", "Deep sedation and analgesia before and during paralysis", "Eye care: lubrication and lid closure", "Pressure areas and DVT prophylaxis"],
+        "monitor": ["Train-of-four with clinical assessment (Society of Critical Care Medicine)", "Deep sedation and analgesia before and during paralysis", "Eye care: lubrication and lid closure", "Pressure areas and DVT prophylaxis"],
         "refs": ["nmb_cis", "nmb_sccm", "nmb_ismp_tmsbp", "ismp_high"],
     },
 
     "sugammadex": {
-        "summary": "Modified gamma-cyclodextrin that binds rocuronium and vecuronium in plasma, reversing block of any depth within minutes. It does not reverse benzylisoquinoliniums or suxamethonium, and it lowers hormonal contraceptive levels.",
+        "summary": "Sugammadex wraps itself around rocuronium or vecuronium in the blood and removes it from the muscle. It reverses a block of any depth within minutes, which allows an early neurological examination and offers a way out of a failed intubation. It does not reverse atracurium, cisatracurium or suxamethonium. A woman who uses a hormonal contraceptive needs another method for 7 days.",
         "adult": [
             {"for": "Routine reversal of rocuronium or vecuronium", "routes": [
                 {"route": "IV bolus over 10 seconds", "lines": ["Moderate block (second twitch has reappeared): 2 mg/kg", "Deep block (1 to 2 post-tetanic counts, no twitches): 4 mg/kg", "Use actual body weight"]},
@@ -618,15 +686,43 @@ DETAIL = {
         "lactation": ["No human data; poor oral absorption is expected; weigh benefit"],
         "moa": "Its cyclodextrin ring encapsulates rocuronium or vecuronium in plasma in a tight 1:1 complex. Free drug moves away from the end plate into plasma, and the complex is excreted by the kidney.",
         "adverse": {
-            "common": ["Gastrointestinal: nausea and vomiting", "Nervous system: headache", "Cardiovascular: hypotension", "General: procedural pain"],
-            "serious": ["Immune: anaphylaxis and hypersensitivity, more at 16 mg/kg", "Cardiac: marked bradycardia, sometimes cardiac arrest, within minutes of dosing", "Recurrence of block with low doses or displacing drugs", "Blood: transient rise in aPTT and PT/INR (up to 25% for 1 hour)", "Respiratory: bronchospasm and airway complications"],
+            "common": [
+                "Nausea, vomiting and headache are common.",
+                "Hypotension may occur.",
+            ],
+            "serious": [
+                "Anaphylaxis can occur, more often at 16 mg/kg.",
+                "Marked bradycardia, sometimes with cardiac arrest, can occur within minutes.",
+                "The block may return after a dose that was too small.",
+                "The aPTT and INR rise by up to 25% for about an hour.",
+                "Bronchospasm can occur.",
+            ],
         },
-        "interactions": ["Hormonal contraceptives (oral and non-oral): lower exposure; add a non-hormonal method for 7 days", "Toremifene: displaces rocuronium or vecuronium and delays recovery", "Anticoagulants and thromboprophylaxis: watch coagulation, especially at 16 mg/kg"],
-        "contra": ["Hypersensitivity to sugammadex"],
-        "cautions": ["Severe kidney impairment", "Coagulopathy or full anticoagulation", "Light anaesthesia at reversal can cause movement, coughing or grimacing", "Have atropine ready for bradycardia"],
+        "interactions": [
+            "Hormonal contraceptives, oral or not, become less effective. Add a non-hormonal method for 7 days.",
+            "Toremifene displaces rocuronium or vecuronium and delays recovery.",
+            "With anticoagulants, watch for bleeding, above all after 16 mg/kg.",
+        ],
+        "contra": [
+            "Do not give it to a patient with hypersensitivity to sugammadex.",
+        ],
+        "cautions": [
+            "It is not recommended in severe kidney impairment.",
+            "Clotting tests are slightly prolonged for a short time, so take care in coagulopathy or full anticoagulation.",
+            "If anaesthesia is light, the patient may move or cough when the block is reversed.",
+            "Have atropine ready for bradycardia.",
+        ],
         "boxed": [],
-        "admin": ["Single IV bolus over 10 seconds into a running line", "Flush with 0.9% sodium chloride before and after other drugs", "Incompatible with verapamil, ondansetron and ranitidine", "Have the 16 mg/kg dose calculated before rocuronium RSI in a predicted difficult airway"],
-        "monitor": ["Heart rate and ECG during and after dosing", "Quantitative or train-of-four monitoring to confirm recovery", "Breathing after extubation for recurrence"],
+        "admin": [
+            "Give a single IV bolus over 10 seconds into a running line.",
+            "Flush the line with sodium chloride 0.9% before and after other drugs. It is incompatible with verapamil, ondansetron and ranitidine.",
+            "Before a rapid sequence intubation with rocuronium in a difficult airway, calculate the 16 mg/kg dose and have it in the room.",
+        ],
+        "monitor": [
+            "Watch the heart rate and ECG during the injection and for some minutes afterwards.",
+            "Confirm recovery with a train-of-four monitor.",
+            "Watch the breathing after extubation, in case the block returns.",
+        ],
         "refs": ["nmb_sug"],
     },
 
@@ -708,38 +804,70 @@ DETAIL = {
 
     # ------------------------------------------------------------------ vasopressors and inotropes
     "noradrenaline": {
-        "summary": "First-line vasopressor for septic and vasodilatory shock, and the drug most often used to reach CPP targets in severe TBI and MAP targets after acute spinal cord injury. It is a potent alpha agonist with some beta-1 activity.",
+        "summary": "Noradrenaline is the first-line vasopressor in septic and other vasodilatory shock. In neurological patients it is the drug most often used to reach the target for cerebral perfusion pressure after head injury and for mean arterial pressure after spinal cord injury. It constricts arteries and veins with little change in heart rate. Correct low blood volume first, and watch the infusion site, because leakage kills tissue.",
         "adult": [
             {"for": "Septic and vasodilatory shock", "routes": [
-                {"route": "IV infusion (dose as base)", "lines": ["Start 0.1 to 0.2 micrograms/kg/minute (UK) or 8 to 12 micrograms/minute (US); titrate to MAP 65 mmHg", "Usual maintenance 2 to 4 micrograms/minute; no fixed maximum, titrate to effect", "Add vasopressin rather than escalating when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (SSC 2021)"]},
+                {"route": "IV infusion (dose as base)", "lines": ["Start 0.1 to 0.2 micrograms/kg/minute (UK) or 8 to 12 micrograms/minute (US); titrate to MAP 65 mmHg", "Usual maintenance 2 to 4 micrograms/minute; no fixed maximum, titrate to effect", "Add vasopressin rather than escalating when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (Surviving Sepsis Campaign 2021)"]},
             ]},
             {"for": "Severe traumatic brain injury", "routes": [
-                {"route": "IV infusion", "lines": ["Titrate to CPP 60 to 70 mmHg", "Systolic at least 100 mmHg at 50 to 69 years, or 110 mmHg at 15 to 49 or over 70 years (BTF)", "Avoid pushing CPP above 70 mmHg with fluids and pressors (lung injury risk)"]},
+                {"route": "IV infusion", "lines": ["Titrate to CPP 60 to 70 mmHg", "Systolic at least 100 mmHg at 50 to 69 years, or 110 mmHg at 15 to 49 or over 70 years (Brain Trauma Foundation)", "Avoid pushing CPP above 70 mmHg with fluids and pressors (lung injury risk)"]},
             ]},
             {"for": "Acute spinal cord injury", "routes": [
-                {"route": "IV infusion", "lines": ["MAP 85 to 90 mmHg for 7 days (AANS/CNS 2013)", "AO Spine 2024: MAP at least 75 to 80 and not above 90 to 95 mmHg for 3 to 7 days"]},
+                {"route": "IV infusion", "lines": ["MAP 85 to 90 mmHg for 7 days (American neurosurgical societies 2013)", "AO Spine 2024: MAP at least 75 to 80 and not above 90 to 95 mmHg for 3 to 7 days"]},
             ]},
             {"for": "Delayed cerebral ischaemia after SAH (off-label)", "routes": [
-                {"route": "IV infusion", "lines": ["Raising blood pressure in symptomatic DCI can help; no target is set (AHA 2023)", "Do not use prophylactic haemodynamic augmentation or hypervolaemia"]},
+                {"route": "IV infusion", "lines": ["Raising blood pressure in symptomatic DCI can help; no target is set (American Heart Association 2023)", "Do not use prophylactic haemodynamic augmentation or hypervolaemia"]},
             ]},
         ],
         "paeds": [],
         "paeds_note": "Labels do not establish paediatric dosing. Weight-based infusions in paediatric shock follow PICU protocols and specialist advice.",
-        "renal": ["No label adjustment; titrate to effect"],
-        "hepatic": ["No label adjustment; titrate to effect"],
+        "renal": ["The label gives no dose change, so titrate to effect"],
+        "hepatic": ["The label gives no dose change, so titrate to effect"],
         "pregnancy": ["Limited data show no rise in birth defects or adverse outcomes", "Do not withhold it in life-threatening hypotension because of fetal concerns"],
         "lactation": ["No data; short half-life and poor oral absorption mean infant exposure is not expected"],
         "moa": "Stimulates alpha-1 receptors, causing strong arterial and venous constriction that raises MAP, with moderate beta-1 stimulation that supports contractility. Reflex vagal slowing usually offsets any rise in heart rate.",
         "adverse": {
-            "common": ["Cardiovascular: hypertension, reflex bradycardia", "Nervous system: anxiety, headache", "Respiratory: breathlessness"],
-            "serious": ["Ischaemia: digital, peripheral, mesenteric and renal ischaemia", "Local: extravasation necrosis", "Cardiac: arrhythmia, myocardial ischaemia", "Immune: allergic reactions in sulfite-sensitive patients (metabisulfite content)"],
+            "common": [
+                "Hypertension with a reflex slowing of the heart may occur.",
+                "Anxiety, headache and breathlessness are reported.",
+            ],
+            "serious": [
+                "Fingers, toes, bowel and kidneys can become ischaemic.",
+                "Leakage outside the vein causes necrosis.",
+                "Arrhythmia and myocardial ischaemia can occur.",
+                "Some products contain metabisulfite and cause allergic reactions in sensitive patients.",
+            ],
         },
-        "interactions": ["MAO inhibitors, including linezolid, and tricyclic antidepressants: severe prolonged hypertension", "Halogenated anaesthetics: ventricular arrhythmia risk", "Antidiabetic drugs: noradrenaline raises glucose; adjust insulin"],
-        "contra": ["No absolute contraindications in the US label", "Avoid in mesenteric or peripheral vascular thrombosis", "Correct hypovolaemia first"],
-        "cautions": ["Hypovolaemia: correct before or while starting", "Older patients and occlusive vascular disease: avoid leg veins", "MAO inhibitor use", "Do not stop abruptly; wean gradually"],
+        "interactions": [
+            "MAO inhibitors, including linezolid, and tricyclic antidepressants can cause severe, prolonged hypertension.",
+            "Volatile anaesthetics with it can cause ventricular arrhythmia.",
+            "It raises glucose, so adjust insulin.",
+        ],
+        "contra": [
+            "The US label lists no absolute contraindication.",
+            "Avoid it in thrombosis of the mesenteric or peripheral vessels.",
+            "Correct hypovolaemia first.",
+        ],
+        "cautions": [
+            "In hypovolaemia give volume before or with it.",
+            "In older patients and in arterial disease avoid the veins of the leg.",
+            "Take care in patients on MAO inhibitors.",
+            "Do not stop it suddenly. Reduce it step by step.",
+        ],
         "boxed": [],
-        "admin": ["Dilute in 5% glucose or glucose-saline (US: 4 mg in 1000 mL gives 4 micrograms/mL); saline alone is not recommended in the US label", "Central line preferred; SSC 2021 allows short-term peripheral start in a large vein at or above the antecubital fossa", "Doses are written as base: 1 mg base equals about 2 mg tartrate; check which the local chart and ampoule use", "Extravasation: stop and infiltrate phentolamine 5 to 10 mg in 10 to 15 mL 0.9% sodium chloride"],
-        "monitor": ["Arterial line; blood pressure every 2 minutes during titration, then every 5 minutes", "ICP and CPP where monitored", "ECG and heart rate", "Infusion site, limb and gut perfusion", "Lactate, urine output and glucose"],
+        "admin": [
+            "Dilute it in glucose 5% or glucose-saline. The US label, which gives 4 mg in 1000 mL (4 micrograms/mL), does not recommend saline alone.",
+            "A central line is preferred. The 2021 Surviving Sepsis Campaign guideline accepts a short start through a large vein at or above the elbow.",
+            "Doses are written as base, and 1 mg of base equals about 2 mg of tartrate. Check which one your chart and ampoule use.",
+            "If it leaks, stop the infusion and infiltrate the area with phentolamine 5 to 10 mg in 10 to 15 mL of sodium chloride 0.9%.",
+        ],
+        "monitor": [
+            "Use an arterial line. Without one, measure blood pressure every 2 minutes while you adjust the rate, and then every 5 minutes.",
+            "Follow intracranial pressure and perfusion pressure where they are measured.",
+            "Watch the ECG and heart rate.",
+            "Look at the infusion site, limbs and abdomen.",
+            "Follow lactate, urine output and glucose.",
+        ],
         "refs": ["va_levophed", "va_norad_uk", "va_ssc2021", "btf4", "va_ryken2013", "va_kwon2024", "aha_sah", "ismp_high"],
     },
 
@@ -747,26 +875,26 @@ DETAIL = {
         "summary": "Catecholamine with alpha and beta effects: the first drug in anaphylaxis (IM) and in cardiac arrest (IV), and an infusion for refractory septic shock or low output. Strength is now labelled in mg/mL, not as a ratio.",
         "adult": [
             {"for": "Anaphylaxis", "routes": [
-                {"route": "IM, 1 mg/mL, anterolateral thigh", "lines": ["0.5 mg (0.5 mL); repeat after 5 minutes if airway, breathing or circulation problems persist (RCUK 2021)", "US label: 0.3 to 0.5 mg, maximum 0.5 mg per injection, every 5 to 10 minutes"]},
+                {"route": "IM, 1 mg/mL, anterolateral thigh", "lines": ["0.5 mg (0.5 mL); repeat after 5 minutes if airway, breathing or circulation problems persist (Resuscitation Council UK 2021)", "US label: 0.3 to 0.5 mg, maximum 0.5 mg per injection, every 5 to 10 minutes"]},
                 {"route": "IV infusion (refractory, specialist only)", "lines": ["RCUK peripheral protocol: 1 mg in 100 mL 0.9% sodium chloride, start 0.5 to 1 mL/kg/hour, titrate", "No IV boluses unless in cardiac arrest"]},
             ]},
             {"for": "Cardiac arrest", "routes": [
-                {"route": "IV or IO", "lines": ["1 mg every 3 to 5 minutes", "Non-shockable rhythm: as soon as possible; shockable: after initial shocks fail (AHA 2025)"]},
+                {"route": "IV or IO", "lines": ["1 mg every 3 to 5 minutes", "Non-shockable rhythm: as soon as possible; shockable: after initial shocks fail (American Heart Association 2025)"]},
             ]},
             {"for": "Septic shock hypotension and low cardiac output", "routes": [
-                {"route": "IV infusion", "lines": ["0.05 to 2 micrograms/kg/minute, titrated every 10 to 15 minutes in steps of 0.05 to 0.2", "SSC 2021: add when MAP stays low despite noradrenaline and vasopressin; wean over 12 to 24 hours"]},
+                {"route": "IV infusion", "lines": ["0.05 to 2 micrograms/kg/minute, titrated every 10 to 15 minutes in steps of 0.05 to 0.2", "Surviving Sepsis Campaign 2021: add when MAP stays low despite noradrenaline and vasopressin; wean over 12 to 24 hours"]},
             ]},
             {"for": "Bradycardia with compromise after atropine fails", "routes": [
-                {"route": "IV infusion", "lines": ["May be considered (AHA 2025); titrate to heart rate and perfusion"]},
+                {"route": "IV infusion", "lines": ["May be considered (American Heart Association 2025); titrate to heart rate and perfusion"]},
             ]},
         ],
         "paeds": [
             {"for": "Anaphylaxis", "routes": [
-                {"route": "IM, 1 mg/mL, anterolateral thigh (RCUK 2021)", "lines": ["Under 6 months: 100 to 150 micrograms (0.1 to 0.15 mL)", "6 months to 6 years: 150 micrograms (0.15 mL)", "6 to 12 years: 300 micrograms (0.3 mL)", "Over 12 years: 500 micrograms (300 micrograms if small or prepubertal); repeat after 5 minutes if needed"]},
+                {"route": "IM, 1 mg/mL, anterolateral thigh (Resuscitation Council UK 2021)", "lines": ["Under 6 months: 100 to 150 micrograms (0.1 to 0.15 mL)", "6 months to 6 years: 150 micrograms (0.15 mL)", "6 to 12 years: 300 micrograms (0.3 mL)", "Over 12 years: 500 micrograms (300 micrograms if small or prepubertal); repeat after 5 minutes if needed"]},
                 {"route": "IM or SC (US label)", "lines": ["Under 30 kg: 0.01 mg/kg, maximum 0.3 mg, every 5 to 10 minutes as needed"]},
             ]},
             {"for": "Cardiac arrest", "routes": [
-                {"route": "IV or IO", "lines": ["0.01 mg/kg (0.1 mL/kg of 0.1 mg/mL), maximum 1 mg, every 3 to 5 minutes (PALS 2025)"]},
+                {"route": "IV or IO", "lines": ["0.01 mg/kg (0.1 mL/kg of 0.1 mg/mL), maximum 1 mg, every 3 to 5 minutes (American Heart Association paediatric 2025)"]},
             ]},
         ],
         "paeds_note": "Septic shock infusion dosing in children is not established in the label; follow PICU protocols.",
@@ -821,10 +949,10 @@ DETAIL = {
     },
 
     "vasopressin": {
-        "summary": "Non-catecholamine vasopressor added to noradrenaline in septic shock to raise MAP and spare catecholamines. It is dosed in units per minute, and it shifts sodium during and after infusion, which matters in brain-injured patients.",
+        "summary": "Vasopressin raises blood pressure through a different receptor from noradrenaline. It is added in septic shock when the noradrenaline dose is climbing, which spares catecholamines. The dose is a number of units per minute, not per kilogram. In a brain-injured patient follow sodium closely, because it can fall during the infusion and rise when the infusion stops.",
         "adult": [
             {"for": "Septic shock", "routes": [
-                {"route": "IV infusion", "lines": ["0.01 units/minute; increase by 0.005 units/minute every 10 to 15 minutes to target pressure", "Limited data above 0.07 units/minute; many units use a fixed 0.03 units/minute", "Add when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (SSC 2021)"]},
+                {"route": "IV infusion", "lines": ["0.01 units/minute; increase by 0.005 units/minute every 10 to 15 minutes to target pressure", "Limited data above 0.07 units/minute; many units use a fixed 0.03 units/minute", "Add when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (Surviving Sepsis Campaign 2021)"]},
             ]},
             {"for": "Post-cardiotomy shock", "routes": [
                 {"route": "IV infusion", "lines": ["0.03 units/minute; titrate as above; limited data above 0.1 units/minute"]},
@@ -835,21 +963,48 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Safety and effectiveness in children with vasodilatory shock are not established in the label.",
-        "renal": ["No label adjustment"],
-        "hepatic": ["No label adjustment"],
+        "renal": ["The label gives no dose change"],
+        "hepatic": ["The label gives no dose change"],
         "pregnancy": ["Higher doses may be needed in the second and third trimesters (placental vasopressinase)", "Can cause tonic uterine contractions"],
         "lactation": ["No data; a peptide destroyed in the infant's gut, so exposure is unlikely"],
         "moa": "Stimulates V1 receptors on vascular smooth muscle, causing vasoconstriction independent of adrenergic receptors. V2 stimulation in the kidney retains water.",
         "adverse": {
-            "common": ["Metabolic: hyponatraemia", "Cardiovascular: bradycardia, fall in cardiac output", "Skin: pallor, mottling"],
-            "serious": ["Ischaemia: myocardial, mesenteric, digital and skin ischaemia", "Cardiac: arrhythmia including atrial fibrillation", "Diabetes insipidus after stopping: polyuria and hypernatraemia", "Blood: low platelets"],
+            "common": [
+                "Sodium may fall.",
+                "The heart may slow and cardiac output fall.",
+                "The skin becomes pale or mottled.",
+            ],
+            "serious": [
+                "The heart, bowel, fingers and skin can become ischaemic.",
+                "Arrhythmia, including atrial fibrillation, can occur.",
+                "Diabetes insipidus may appear when the infusion stops.",
+                "Platelets may fall.",
+            ],
         },
-        "interactions": ["Catecholamines: additive pressor effect", "Indometacin and ganglionic blockers: stronger effect", "Drugs that cause SIADH (SSRIs, tricyclic antidepressants, chlorpropamide): stronger pressor and antidiuretic effect", "Drugs that cause diabetes insipidus (lithium, demeclocycline, foscarnet, clozapine): weaker effect"],
-        "contra": ["Hypersensitivity to vasopressin or to chlorobutanol in products that contain it"],
-        "cautions": ["Coronary artery disease or low cardiac output", "Brain injury: hyponatraemia during infusion and polyuric hypernatraemia after it stops", "Not interchangeable with desmopressin"],
+        "interactions": [
+            "Catecholamines, indometacin and ganglion blockers strengthen its pressor effect.",
+            "Drugs that cause SIADH, such as SSRIs, tricyclic antidepressants and chlorpropamide, strengthen it.",
+            "Drugs that cause diabetes insipidus, such as lithium, demeclocycline, foscarnet and clozapine, weaken it.",
+        ],
+        "contra": [
+            "Do not give it to a patient with hypersensitivity to vasopressin, or to chlorobutanol in products that contain it.",
+        ],
+        "cautions": [
+            "Take care in coronary artery disease and low cardiac output.",
+            "In brain injury sodium may fall during the infusion, and polyuria with a high sodium may follow.",
+            "It is not interchangeable with desmopressin.",
+        ],
         "boxed": [],
-        "admin": ["Vials (20 units/mL) must be diluted, usually to 0.1 to 1 unit/mL in 0.9% sodium chloride or 5% glucose; ready-mixed bags exist", "Use a dedicated line and infusion pump", "Dose is in units per minute, not per kg"],
-        "monitor": ["Arterial blood pressure", "Serum sodium, urine output and osmolality during and after infusion", "Peripheral perfusion and signs of gut ischaemia", "Cardiac output where measured"],
+        "admin": [
+            "Dilute the 20 units/mL vial, usually to 0.1 to 1 unit/mL, in sodium chloride 0.9% or glucose 5%.",
+            "Use a dedicated line and an infusion pump.",
+        ],
+        "monitor": [
+            "Use an arterial line.",
+            "Follow sodium, urine output and osmolality during the infusion and after it stops.",
+            "Look for cold fingers and toes and signs of gut ischaemia.",
+            "Measure cardiac output where possible.",
+        ],
         "refs": ["va_vasostrict", "va_vaso_baxter", "va_ssc2021", "va_aha_als2025", "ismp_high", "ismp_lasa"],
         "check": ["Usual dilution of 0.1 to 1 unit/mL and the fixed 0.03 units/minute practice were not re-read in the current label", "Hepatic and renal 'no adjustment' rests on absence of guidance in the label"],
     },
@@ -858,10 +1013,10 @@ DETAIL = {
         "summary": "Catecholamine whose effect changes with dose: dopaminergic at low rates, beta-1 at moderate rates and alpha at high rates. It is now a second-line agent, used when noradrenaline is unavailable or for bradycardia with poor perfusion.",
         "adult": [
             {"for": "Shock", "routes": [
-                {"route": "IV infusion", "lines": ["Start 2 to 5 micrograms/kg/minute; titrate in steps of 5 to 10 micrograms/kg/minute", "Maximum 50 micrograms/kg/minute", "SSC 2021: only if noradrenaline is unavailable, watching for arrhythmia"]},
+                {"route": "IV infusion", "lines": ["Start 2 to 5 micrograms/kg/minute; titrate in steps of 5 to 10 micrograms/kg/minute", "Maximum 50 micrograms/kg/minute", "Surviving Sepsis Campaign 2021: only if noradrenaline is unavailable, watching for arrhythmia"]},
             ]},
             {"for": "Bradycardia with compromise after atropine fails", "routes": [
-                {"route": "IV infusion", "lines": ["May be considered (AHA 2025); titrate to heart rate and perfusion"]},
+                {"route": "IV infusion", "lines": ["May be considered (American Heart Association 2025); titrate to heart rate and perfusion"]},
             ]},
             {"for": "Patients on MAO inhibitors", "routes": [
                 {"route": "IV infusion", "lines": ["Start at no more than one-tenth of the usual dose"]},
@@ -873,10 +1028,10 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Low-dose dopamine does not protect the kidney; SSC 2021 recommends against it for that purpose", "In hypovolaemia it can reduce renal perfusion despite normal pressure"],
-        "hepatic": ["No label adjustment"],
+        "renal": ["Low-dose dopamine does not protect the kidney; Surviving Sepsis Campaign 2021 recommends against it for that purpose", "In hypovolaemia it can reduce renal perfusion despite normal pressure"],
+        "hepatic": ["The label gives no dose change"],
         "pregnancy": ["No human data; do not withhold in life-threatening hypotension", "With some oxytocics it can cause severe maternal hypertension"],
-        "lactation": ["No data"],
+        "lactation": ["There are no data"],
         "moa": "Below about 5 micrograms/kg/minute it stimulates dopamine receptors in renal and mesenteric vessels; at 5 to 10 it stimulates beta-1 receptors; above 10 alpha-1 vasoconstriction predominates. It also releases noradrenaline from nerve endings.",
         "adverse": {
             "common": ["Cardiovascular: palpitations, tachycardia, ectopic beats", "Gastrointestinal: nausea, vomiting", "Nervous system: headache, anxiety"],
@@ -899,7 +1054,7 @@ DETAIL = {
                 {"route": "IV infusion", "lines": ["Start 0.5 to 1 microgram/kg/minute; titrate every few minutes", "Usual range 2 to 20 micrograms/kg/minute; up to 40 rarely needed"]},
             ]},
             {"for": "Septic shock with cardiac dysfunction and persisting hypoperfusion", "routes": [
-                {"route": "IV infusion", "lines": ["Add to noradrenaline, or use adrenaline alone (SSC 2021); dose as above"]},
+                {"route": "IV infusion", "lines": ["Add to noradrenaline, or use adrenaline alone (Surviving Sepsis Campaign 2021); dose as above"]},
             ]},
             {"for": "Low output from stress cardiomyopathy after SAH (off-label)", "routes": [
                 {"route": "IV infusion", "lines": ["Dose as above with echocardiographic guidance; specialist decision"]},
@@ -911,8 +1066,8 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No label adjustment"],
-        "hepatic": ["No label adjustment"],
+        "renal": ["The label gives no dose change"],
+        "hepatic": ["The label gives no dose change"],
         "pregnancy": ["No adequate human studies; use only if clearly needed"],
         "lactation": ["Unknown whether it enters milk; the label advises stopping breastfeeding during treatment"],
         "moa": "Mainly stimulates beta-1 receptors, increasing contractility with a modest rise in heart rate. Mild beta-2 and alpha-1 effects roughly balance, so blood pressure changes little.",
@@ -927,6 +1082,6 @@ DETAIL = {
         "admin": ["Dilute the 12.5 mg/mL vial to at least 50 mL in 5% glucose or 0.9% sodium chloride; use within 24 hours", "Do not add to sodium bicarbonate or other alkaline solutions", "Can run peripherally, through a pump"],
         "monitor": ["Continuous ECG and blood pressure", "Cardiac output, echocardiography or filling pressures where available", "Potassium", "Lactate and urine output"],
         "refs": ["va_dobutamine", "va_ssc2021", "aha_sah", "ismp_high", "ismp_lasa"],
-        "check": ["Use after SAH for stress cardiomyopathy is not addressed by the label; confirm against the AHA 2023 SAH guideline text", "Paediatric use of the adult micrograms/kg/minute range is general practice"],
+        "check": ["Use after SAH for stress cardiomyopathy is not addressed by the label; confirm against the American Heart Association 2023 SAH guideline text", "Paediatric use of the adult micrograms/kg/minute range is general practice"],
     },
 }

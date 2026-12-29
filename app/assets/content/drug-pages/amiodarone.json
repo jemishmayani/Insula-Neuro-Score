@@ -65,10 +65,10 @@
  "paeds_note": "Outside arrest, IV use in children is not licensed in the US and is specialist only.",
  "renal": [
   "No adjustment; kidney disease does not change its kinetics",
-  "Not removed by dialysis"
+  "Dialysis does not remove it"
  ],
  "hepatic": [
-  "No set adjustment",
+  "There is no set dose change",
   "Monitor liver enzymes; stop if they rise progressively"
  ],
  "pregnancy": [

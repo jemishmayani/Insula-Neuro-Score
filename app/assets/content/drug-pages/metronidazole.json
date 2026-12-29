@@ -1,5 +1,5 @@
 {
- "summary": "Nitroimidazole for anaerobic infection. A standard partner drug for brain abscess, and used for surgical prophylaxis in contaminated procedures.",
+ "summary": "Metronidazole kills anaerobic bacteria and enters abscesses and CSF well. With a cephalosporin it is standard treatment for a brain abscess. Nearly all of an oral dose is absorbed, so change to tablets when the patient can swallow. On the long courses that an abscess needs, watch for unsteadiness, slurred speech and numbness, which are signs of toxicity.",
  "adult": [
   {
    "for": "Brain abscess and other anaerobic CNS infection",
@@ -84,49 +84,45 @@
  "moa": "Reduced inside anaerobic cells to reactive intermediates that break DNA. Kills anaerobic bacteria and protozoa; no activity against aerobes.",
  "adverse": {
   "common": [
-   "Gastrointestinal: metallic taste, nausea, anorexia",
-   "Urine: dark discolouration",
-   "Nervous system: headache, dizziness"
+   "A metallic taste, nausea and loss of appetite are common.",
+   "The urine may turn dark, which is harmless.",
+   "Headache and dizziness may occur."
   ],
   "serious": [
-   "Encephalopathy, often cerebellar, with dentate nucleus signal change on MRI",
-   "Peripheral and optic neuropathy with long courses",
-   "Seizures and aseptic meningitis",
-   "Severe liver injury in Cockayne syndrome",
-   "Leucopenia on long courses"
+   "Encephalopathy, often cerebellar, shows as a signal change in the dentate nuclei on MRI.",
+   "Long courses can damage peripheral nerves and the optic nerve.",
+   "Seizures and aseptic meningitis are reported.",
+   "Severe liver injury occurs in Cockayne syndrome.",
+   "White cells may fall on long courses."
   ]
  },
  "interactions": [
-  "Alcohol: disulfiram-like reaction; avoid during and for 3 days after",
-  "Disulfiram: psychosis; do not use within 2 weeks",
-  "Warfarin: INR rises",
-  "Lithium: levels may rise",
-  "Phenytoin and phenobarbital: lower metronidazole levels; metronidazole may raise phenytoin",
-  "Busulfan: toxicity rises"
+  "Alcohol causes flushing, vomiting and palpitations. Avoid it during treatment and for 3 days after.",
+  "Disulfiram with it can cause psychosis.",
+  "The INR on warfarin rises.",
+  "Levels of lithium and busulfan may rise.",
+  "Phenytoin and phenobarbital lower its level, and it may raise that of phenytoin."
  ],
  "contra": [
-  "Disulfiram within the previous 2 weeks",
-  "Cockayne syndrome",
-  "Hypersensitivity to nitroimidazoles"
+  "Do not give it within 2 weeks of disulfiram.",
+  "Do not give it in Cockayne syndrome.",
+  "Do not give it to a patient with hypersensitivity to nitroimidazoles."
  ],
  "cautions": [
-  "Courses over 10 days, as in brain abscess: watch for ataxia, neuropathy and confusion",
-  "Active CNS disease or epilepsy",
-  "Severe liver disease"
+  "On courses longer than 10 days, as in brain abscess, watch for unsteadiness, neuropathy and confusion.",
+  "Take care in active disease of the brain, epilepsy and severe liver disease."
  ],
  "boxed": [
   "Carcinogenic in mice and rats: avoid unnecessary use and keep to recognised indications"
  ],
  "admin": [
-  "IV infusion of 500 mg/100 mL over 20 to 60 minutes (about 5 mL per minute)",
-  "No dilution needed; do not add other drugs",
-  "Oral bioavailability is near complete"
+  "Infuse 500 mg in 100 mL over 20 to 60 minutes. No dilution is needed.",
+  "Do not add other drugs to the bag."
  ],
  "monitor": [
-  "Neurological symptoms (ataxia, dysarthria, numbness) on long courses",
-  "Blood count on long courses",
-  "Liver tests in liver disease",
-  "INR on warfarin"
+  "On long courses ask about unsteadiness, slurred speech and numbness, and check the blood count.",
+  "Check liver tests in liver disease.",
+  "Check the INR in a patient on warfarin."
  ],
  "refs": [
   "ab_metronidazole_pi",

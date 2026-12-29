@@ -7,7 +7,7 @@
     {
      "route": "IM, 1 mg/mL, anterolateral thigh",
      "lines": [
-      "0.5 mg (0.5 mL); repeat after 5 minutes if airway, breathing or circulation problems persist (RCUK 2021)",
+      "0.5 mg (0.5 mL); repeat after 5 minutes if airway, breathing or circulation problems persist (Resuscitation Council UK 2021)",
       "US label: 0.3 to 0.5 mg, maximum 0.5 mg per injection, every 5 to 10 minutes"
      ]
     },
@@ -27,7 +27,7 @@
      "route": "IV or IO",
      "lines": [
       "1 mg every 3 to 5 minutes",
-      "Non-shockable rhythm: as soon as possible; shockable: after initial shocks fail (AHA 2025)"
+      "Non-shockable rhythm: as soon as possible; shockable: after initial shocks fail (American Heart Association 2025)"
      ]
     }
    ]
@@ -39,7 +39,7 @@
      "route": "IV infusion",
      "lines": [
       "0.05 to 2 micrograms/kg/minute, titrated every 10 to 15 minutes in steps of 0.05 to 0.2",
-      "SSC 2021: add when MAP stays low despite noradrenaline and vasopressin; wean over 12 to 24 hours"
+      "Surviving Sepsis Campaign 2021: add when MAP stays low despite noradrenaline and vasopressin; wean over 12 to 24 hours"
      ]
     }
    ]
@@ -50,7 +50,7 @@
     {
      "route": "IV infusion",
      "lines": [
-      "May be considered (AHA 2025); titrate to heart rate and perfusion"
+      "May be considered (American Heart Association 2025); titrate to heart rate and perfusion"
      ]
     }
    ]
@@ -61,7 +61,7 @@
    "for": "Anaphylaxis",
    "routes": [
     {
-     "route": "IM, 1 mg/mL, anterolateral thigh (RCUK 2021)",
+     "route": "IM, 1 mg/mL, anterolateral thigh (Resuscitation Council UK 2021)",
      "lines": [
       "Under 6 months: 100 to 150 micrograms (0.1 to 0.15 mL)",
       "6 months to 6 years: 150 micrograms (0.15 mL)",
@@ -83,7 +83,7 @@
     {
      "route": "IV or IO",
      "lines": [
-      "0.01 mg/kg (0.1 mL/kg of 0.1 mg/mL), maximum 1 mg, every 3 to 5 minutes (PALS 2025)"
+      "0.01 mg/kg (0.1 mL/kg of 0.1 mg/mL), maximum 1 mg, every 3 to 5 minutes (American Heart Association paediatric 2025)"
      ]
     }
    ]

@@ -421,7 +421,7 @@ With a pen torch alone, record size in millimetres, shape and reaction for each 
 verify: Persistence of ONSD enlargement after ICP falls is from textbook teaching.
 
 === nc-tbi-secondary-insults-btf
-title: Secondary brain injury and BTF targets in severe TBI
+title: Secondary brain injury and Brain Trauma Foundation targets in severe head injury
 area: Traumatic brain injury
 summary: The secondary insults that worsen TBI outcome and the physiological targets set by the fourth edition of the Brain Trauma Foundation guideline.
 keywords: secondary brain injury, hypotension, hypoxia, btf, brain trauma foundation, severe tbi, targets, head injury icu
@@ -1036,7 +1036,7 @@ SIADH also requires normal thyroid and adrenal function and no diuretic. [nc_hyp
 ! After subarachnoid haemorrhage, do not restrict fluid, whichever diagnosis you favour. Use hypertonic saline and fludrocortisone. [nc_ahasah23,nc_oxford]
 
 # Correcting it
-For severe symptoms such as seizures or coma, the European guideline (2014) advises 150 mL of 3% saline over 20 minutes, repeated until sodium has risen by about 5 mmol/L. [nc_hypona14]
+For severe symptoms such as seizures or coma, the European clinical practice guideline on hyponatraemia (2014) advises 150 mL of 3% saline over 20 minutes, repeated until sodium has risen by about 5 mmol/L. [nc_hypona14]
 
 Then slow down, to avoid osmotic demyelination: no more than 10 mmol/L in the first 24 hours, and 8 mmol/L in each 24 hours after that. American experts advise lower limits in patients at high risk, such as those with alcohol misuse, malnutrition or low potassium. [nc_hypona14,nc_verbalis13]
 
@@ -1079,7 +1079,7 @@ There must be an established cause of irreversible brain damage. Exclude: [nc_th
 - Hypovolaemic shock.
 - Metabolic and endocrine disorders.
 
-The American consensus guideline of 2023 asks for a core temperature of at least 36 °C, a systolic pressure of at least 100 mmHg and a mean arterial pressure of at least 75 mmHg. [nc_aan23] The World Brain Death Project (2020) accepts a mean arterial pressure of 60 mmHg, so say which you are quoting. [p4_wbdp]
+The 2023 consensus guideline of the American Academy of Neurology and partner societies asks for a core temperature of at least 36 °C, a systolic pressure of at least 100 mmHg and a mean arterial pressure of at least 75 mmHg. [nc_aan23] The World Brain Death Project (2020) accepts a mean arterial pressure of 60 mmHg, so say which you are quoting. [p4_wbdp]
 
 # Clinical tests
 Confirm deep coma, no motor response in cranial nerve territory to central pain, and absence of these reflexes: [nc_thoarules,nc_aan23]

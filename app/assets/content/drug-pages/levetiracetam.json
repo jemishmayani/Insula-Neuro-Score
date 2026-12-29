@@ -1,5 +1,5 @@
 {
- "summary": "Broad-spectrum antiseizure medicine with very few drug interactions, given orally or IV at the same dose. It is a standard second-line drug for status epilepticus and widely used for seizure prophylaxis in neurosurgery and ICU.",
+ "summary": "Levetiracetam is a broad-spectrum antiseizure medicine with very few drug interactions. The oral and IV doses are the same, so a patient can change from one to the other on any day. It is a standard second-line drug in status epilepticus and is widely used for seizure prophylaxis in neurosurgery and intensive care. Its main drawback is a change in mood or behaviour, which is easily mistaken for the effect of the brain injury.",
  "adult": [
   {
    "for": "Established status epilepticus (after a benzodiazepine)",
@@ -85,53 +85,51 @@
   "Severe impairment: clearance falls through the kidney effect, so dose by creatinine clearance"
  ],
  "pregnancy": [
-  "Among the lower-risk antiseizure medicines for major malformations (UK review 2021)",
-  "Levels fall in pregnancy, most in the third trimester: monitor and adjust, then reduce after delivery"
+  "It is one of the antiseizure medicines with a lower risk of major malformations, according to the 2021 review by the UK Medicines and Healthcare products Regulatory Agency.",
+  "Levels fall during pregnancy, most in the third trimester. Check them, raise the dose if needed, and reduce it again after delivery."
  ],
  "lactation": [
-  "Passes into milk, but infant levels are low; generally compatible",
-  "Watch the infant for drowsiness and poor feeding"
+  "It passes into milk, but levels in the infant are low and breastfeeding is generally compatible.",
+  "Watch the infant for drowsiness and poor feeding."
  ],
  "moa": "Binds synaptic vesicle protein 2A (SV2A), which reduces abnormal neurotransmitter release during high-frequency firing. Mostly excreted unchanged in urine, so it has almost no drug interactions.",
  "adverse": {
   "common": [
-   "Neurological: somnolence, dizziness, fatigue, asthenia",
-   "Psychiatric: irritability, aggression, low mood",
-   "Headache",
-   "Infection-like symptoms such as nasopharyngitis"
+   "Drowsiness, dizziness, fatigue and weakness are common in the first weeks.",
+   "Irritability, aggression or low mood may appear at any dose.",
+   "Headache and symptoms like a common cold also occur."
   ],
   "serious": [
-   "Psychiatric: psychosis, suicidal thoughts and behaviour",
-   "Skin: SJS, TEN and DRESS (rare)",
-   "Allergy: anaphylaxis and angioedema",
-   "Blood: pancytopenia, neutropenia or thrombocytopenia (rare)",
-   "Raised diastolic blood pressure in children under 4 years"
+   "Psychosis and suicidal thoughts or behaviour can develop. Change the drug if they do.",
+   "Severe skin reactions (Stevens-Johnson syndrome, toxic epidermal necrolysis and DRESS) are rare.",
+   "Anaphylaxis and angioedema have been reported.",
+   "Low blood counts are rare.",
+   "Diastolic blood pressure may rise in children under 4 years."
   ]
  },
  "interactions": [
-  "No enzyme induction or inhibition, so interactions are few",
-  "Other CNS depressants and alcohol: additive drowsiness",
-  "Methotrexate: reduced clearance reported; monitor levels"
+  "It neither induces nor inhibits liver enzymes, so interactions are few.",
+  "Alcohol and other sedatives add to the drowsiness.",
+  "Clearance of methotrexate may fall, so monitor methotrexate levels."
  ],
  "contra": [
-  "Known hypersensitivity to levetiracetam"
+  "Do not give it to a patient with known hypersensitivity to levetiracetam."
  ],
  "cautions": [
-  "History of depression, psychosis or aggression",
-  "Kidney impairment, especially in the elderly",
-  "Stop gradually to avoid withdrawal seizures"
+  "A history of depression, psychosis or aggression makes behavioural side effects more likely.",
+  "Kidney impairment prolongs its effect, so calculate the creatinine clearance, above all in older patients.",
+  "Stop it gradually, because sudden withdrawal can cause seizures."
  ],
  "boxed": [],
  "admin": [
-  "Oral and IV doses are the same; switch directly",
-  "For IV use dilute in about 100 mL sodium chloride 0.9%, Ringer's lactate or glucose 5%",
-  "Routine infusion over 15 minutes; loading dose over 10 to 15 minutes",
-  "Routine level checks are not needed"
+  "Dilute the IV dose in about 100 mL of sodium chloride 0.9%, Ringer's lactate or glucose 5%.",
+  "Give a routine dose over 15 minutes and a loading dose over 10 to 15 minutes.",
+  "Routine measurement of levels is not needed."
  ],
  "monitor": [
-  "Mood and behaviour, asking family too",
-  "Kidney function for dosing",
-  "Seizure control, with EEG where needed"
+  "Ask about mood and behaviour, and ask the family as well.",
+  "Check kidney function to choose the dose.",
+  "Follow seizure control, with an EEG where needed."
  ],
  "refs": [
   "d01_keppra_pi",

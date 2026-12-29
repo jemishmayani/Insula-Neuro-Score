@@ -19,7 +19,7 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy in children are not established.",
  "renal": [
-  "Contraindicated in anuria",
+  "It is contraindicated in anuria",
   "Little effect at CrCl below 10 mL/min (not studied)"
  ],
  "hepatic": [
@@ -29,7 +29,7 @@
   "Human data lacking; avoid"
  ],
  "lactation": [
-  "Not recommended"
+  "It is not recommended"
  ],
  "moa": "Blocks vasopressin at V2 receptors in the collecting duct so aquaporin channels are not inserted. Free water is lost (aquaresis) without much sodium loss.",
  "adverse": {

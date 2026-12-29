@@ -38,10 +38,10 @@
   "Acromegaly: Child-Pugh B or C, start at 60 mg every 4 weeks"
  ],
  "pregnancy": [
-  "Limited data; use only if clearly needed"
+  "Data are limited, so use it only if it is clearly needed"
  ],
  "lactation": [
-  "Unknown; avoid breastfeeding"
+  "This is not known, so avoid breastfeeding"
  ],
  "moa": "Binds somatostatin receptors SSTR2 and SSTR5, suppressing GH, IGF-1 and gut hormone release, and slowing growth of neuroendocrine tumours.",
  "adverse": {

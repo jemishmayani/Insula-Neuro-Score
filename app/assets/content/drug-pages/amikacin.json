@@ -20,7 +20,7 @@
     {
      "route": "IV",
      "lines": [
-      "15 mg/kg a day in 3 doses (every 8 hours), with peak and trough levels (IDSA 2017)"
+      "15 mg/kg a day in 3 doses (every 8 hours), with peak and trough levels (Infectious Diseases Society of America 2017)"
      ]
     },
     {
@@ -76,7 +76,7 @@
     {
      "route": "IV",
      "lines": [
-      "22.5 mg/kg a day in 3 doses (every 8 hours), with levels (IDSA 2017)"
+      "22.5 mg/kg a day in 3 doses (every 8 hours), with levels (Infectious Diseases Society of America 2017)"
      ]
     }
    ]
@@ -89,7 +89,7 @@
   "Haemodialysis: 5 mg/kg after each session is a common regimen"
  ],
  "hepatic": [
-  "No dose change needed"
+  "No dose change is needed"
  ],
  "pregnancy": [
   "Crosses the placenta; aminoglycosides have caused irreversible congenital deafness",

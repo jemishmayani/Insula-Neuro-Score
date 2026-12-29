@@ -8,7 +8,7 @@
      "route": "IV",
      "lines": [
       "2 g IV every 8 hours (6 g a day), with vancomycin",
-      "Not a US-labelled indication; dose from the IDSA 2017 guideline",
+      "Not a US-labelled indication; dose from the Infectious Diseases Society of America 2017 guideline",
       "Remove infected hardware where possible"
      ]
     }
@@ -82,7 +82,7 @@
   "Haemodialysis: 1 g every 24 hours, after dialysis on dialysis days"
  ],
  "hepatic": [
-  "No dose change needed"
+  "No dose change is needed"
  ],
  "pregnancy": [
   "No increased risk seen with cephalosporins; use when needed"

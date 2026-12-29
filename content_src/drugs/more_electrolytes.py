@@ -301,7 +301,7 @@ IND = {
 "magnesium-sulfate": [
     (OBS, [("Prevention and treatment of seizures in severe pre-eclampsia and eclampsia", "first line")]),
     (NEURO, [("Eclamptic seizures", "magnesium, not antiseizure medicines, is first line"),
-             ("Aneurysmal SAH", "routine IV magnesium to prevent DCI not recommended (AHA 2023)")]),
+             ("Aneurysmal SAH", "routine IV magnesium to prevent DCI not recommended (American Heart Association 2023)")]),
     (RENAL, [("Hypomagnesaemia", "reduce dose in kidney impairment"), ("Magnesium in parenteral nutrition", None)]),
     (CV, [("Torsades de pointes", "2 g IV")]),
 ],

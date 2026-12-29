@@ -1,5 +1,5 @@
 {
- "summary": "Long-acting, highly lipid-soluble benzodiazepine. Enters the brain fast but redistributes quickly, so its anticonvulsant effect is short. Used IV or rectally for seizures, and for tetanus, muscle spasm and alcohol withdrawal.",
+ "summary": "Diazepam enters the brain within a minute or so and stops a seizure quickly. It then moves out into fat, so its effect on seizures is short although the drug stays in the body for days. Follow it with a longer-acting antiseizure medicine. It is also used for tetanus, muscle spasm and alcohol withdrawal.",
  "adult": [
   {
    "for": "Convulsive status epilepticus",
@@ -7,7 +7,7 @@
     {
      "route": "IV",
      "lines": [
-      "0.15 to 0.2 mg/kg, maximum 10 mg per dose; may repeat once (AES 2016)",
+      "0.15 to 0.2 mg/kg, maximum 10 mg per dose; may repeat once (American Epilepsy Society 2016)",
       "US label: 5 to 10 mg every 10 to 15 minutes, maximum 30 mg",
       "Follow with a longer-acting antiseizure drug because the effect wears off quickly"
      ]
@@ -64,7 +64,7 @@
     {
      "route": "Rectal",
      "lines": [
-      "0.2 to 0.5 mg/kg, maximum 20 mg, single dose (AES 2016)"
+      "0.2 to 0.5 mg/kg, maximum 20 mg, single dose (American Epilepsy Society 2016)"
      ]
     }
    ]
@@ -121,14 +121,13 @@
   "Alcohol: additive CNS depression"
  ],
  "contra": [
-  "Hypersensitivity to diazepam",
-  "Acute narrow-angle glaucoma",
-  "Shock, coma or acute alcohol intoxication with depressed vital signs (injection)",
-  "Severe respiratory insufficiency, sleep apnoea, severe hepatic impairment, myasthenia gravis (oral products)"
+  "Do not give it to a patient with hypersensitivity to diazepam, or with acute narrow-angle glaucoma.",
+  "Do not inject it in shock, coma, or acute alcohol intoxication with depressed vital signs.",
+  "Do not use oral products in severe respiratory insufficiency, sleep apnoea, severe liver impairment or myasthenia gravis."
  ],
  "cautions": [
-  "Older or debilitated adults: start with 2 to 5 mg",
-  "Reduce concurrent opioid doses by at least one-third"
+  "In older or frail adults start with 2 to 5 mg.",
+  "When an opioid is also given, reduce the opioid by at least one-third."
  ],
  "boxed": [
   "US class warning: with opioids, profound sedation, respiratory depression, coma and death",

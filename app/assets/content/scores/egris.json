@@ -179,7 +179,7 @@
   {
    "when": "total >= 5",
    "importance": "major",
-   "text": "High end of the score: consider where the patient should be monitored, in line with local protocol."
+   "text": "High end of the score. Move the patient to a place where vital capacity can be measured often and intubation is at hand."
   },
   {
    "text": "The score uses admission findings; serial vital capacity and bulbar assessment still guide day-to-day decisions."

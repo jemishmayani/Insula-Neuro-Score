@@ -315,7 +315,7 @@
    "label": "Severe range",
    "summary": "GCS-P 1–8. The original publication defines no severity bands; this grouping mirrors the GCS severe range and is used in secondary sources.",
    "range": "1–8",
-   "detail": "Correlate with airway, respiratory, neurological and systemic assessment, according to the clinical situation and local protocol.",
+   "detail": "Check the airway first. A GCS of 8 or less usually means the patient cannot protect it. Record the pupils and the power of each limb with the score, and arrange urgent imaging if the cause is not known.",
    "min": 1,
    "max": 8
   },

@@ -21,7 +21,7 @@ DETAIL = {
         "summary": "High-intensity statin used for secondary prevention after ischaemic stroke or TIA and for cardiovascular prevention and hyperlipidaemia. Taken once daily at any time.",
         "adult": [
             {"for": "After ischaemic stroke or TIA of atherosclerotic origin", "routes": [
-                {"route": "Oral", "lines": ["80 mg once daily, as used in SPARCL", "Aim for LDL cholesterol below 70 mg/dL; add ezetimibe if the target is not reached (AHA 2021)", "Recheck lipids 4 to 12 weeks after starting or changing the dose"]},
+                {"route": "Oral", "lines": ["80 mg once daily, as used in SPARCL", "Aim for LDL cholesterol below 70 mg/dL; add ezetimibe if the target is not reached (American Heart Association 2021)", "Recheck lipids 4 to 12 weeks after starting or changing the dose"]},
             ]},
             {"for": "Hyperlipidaemia and cardiovascular prevention", "routes": [
                 {"route": "Oral", "lines": ["Start 10 to 20 mg once daily; 40 mg if LDL needs to fall by more than 45%", "Range 10 to 80 mg once daily"]},
@@ -36,7 +36,7 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change; levels are not affected by kidney function", "Not removed by haemodialysis", "Watch for myopathy, which is commoner in kidney impairment"],
+        "renal": ["No dose change; levels are not affected by kidney function", "Haemodialysis does not remove it", "Watch for myopathy, which is commoner in kidney impairment"],
         "hepatic": ["Contraindicated in acute liver failure and decompensated cirrhosis", "Exposure rises sharply in chronic alcoholic liver disease; use with care", "Stop if serious liver injury develops"],
         "pregnancy": ["Stop once pregnancy is recognised, unless the patient's cardiovascular risk clearly needs continued treatment", "Cohort data have not shown a clear rise in malformations, but data are limited"],
         "lactation": ["Breastfeeding is not recommended during treatment (label)"],
@@ -47,7 +47,7 @@ DETAIL = {
         },
         "interactions": ["Strong CYP3A4 inhibitors (clarithromycin, itraconazole, ritonavir): higher levels and myopathy; cap the dose", "Ciclosporin and gemfibrozil: avoid", "Fusidic acid (systemic): rhabdomyolysis reported; pause the statin", "Colchicine and fibrates: added myopathy risk", "Rifampicin: give at the same time as atorvastatin, because a delayed dose loses effect", "Large amounts of grapefruit juice: higher levels"],
         "contra": ["Acute liver failure or decompensated cirrhosis", "Hypersensitivity to atorvastatin"],
-        "cautions": ["Previous haemorrhagic stroke or lacunar infarct: weigh the 80 mg dose", "Untreated hypothyroidism, heavy alcohol use, older age", "Aneurysmal SAH: do not start a statin just to prevent vasospasm (AHA 2023); continue one already prescribed"],
+        "cautions": ["Previous haemorrhagic stroke or lacunar infarct: weigh the 80 mg dose", "Untreated hypothyroidism, heavy alcohol use, older age", "Aneurysmal SAH: do not start a statin just to prevent vasospasm (American Heart Association 2023); continue one already prescribed"],
         "boxed": [],
         "admin": ["Once daily at any time, with or without food", "Missed dose: skip it and take the next at the usual time", "NICE advises continuing an existing statin in acute stroke and starting a new one after about 48 hours"],
         "monitor": ["Lipid profile 4 to 12 weeks after starting, then yearly", "Liver enzymes at baseline and when clinically indicated", "CK only if muscle symptoms appear", "HbA1c in people at risk of diabetes"],
@@ -113,7 +113,7 @@ DETAIL = {
         "renal": ["No set dose change; use with caution as clearance partly depends on the kidney"],
         "hepatic": ["No set dose change; use with caution as it is cleared by the liver"],
         "pregnancy": ["Human data are inadequate; use only if clearly needed", "Not recommended during labour and delivery"],
-        "lactation": ["Unknown whether it enters breast milk; use with caution"],
+        "lactation": ["It is not known whether it enters milk, so use it with caution"],
         "moa": "Blocks dopamine D2 receptors in the chemoreceptor trigger zone. Low doses are antiemetic; higher doses sedate and tranquillise. It also blocks cardiac potassium channels, which prolongs the QT interval.",
         "adverse": {
             "common": ["Cardiovascular: mild hypotension and tachycardia", "CNS: drowsiness, restlessness, anxiety, dysphoria", "Extrapyramidal: akathisia and dystonia"],
@@ -149,7 +149,7 @@ DETAIL = {
         "renal": ["No dose change; clearance unchanged in severe kidney failure"],
         "hepatic": ["No dose change advised, although clearance is roughly halved"],
         "pregnancy": ["Animal studies showed no harm; human data limited; use only if clearly needed"],
-        "lactation": ["Unknown whether it enters breast milk; use with caution"],
+        "lactation": ["It is not known whether it enters milk, so use it with caution"],
         "moa": "Blocks serotonin 5-HT3 receptors on vagal afferents in the gut and in the chemoreceptor trigger zone. It has a longer half-life than ondansetron and does not speed gut transit.",
         "adverse": {
             "common": ["CNS: headache", "Gastrointestinal: constipation, abdominal pain", "General: fever and asthenia; raised liver enzymes after surgery"],
@@ -180,8 +180,8 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Not established in children; a trial in sickle cell disease did not show benefit.",
-        "renal": ["No dose change", "Not studied in dialysis; exposure is higher on haemodialysis and it is not dialysable"],
-        "hepatic": ["Avoid in severe impairment", "Moderate impairment: limited data, higher exposure; weigh risk and benefit", "Mild: no change"],
+        "renal": ["No dose change is needed", "Not studied in dialysis; exposure is higher on haemodialysis and it is not dialysable"],
+        "hepatic": ["Avoid it in severe impairment", "Moderate impairment: limited data, higher exposure; weigh risk and benefit", "Mild: no change"],
         "pregnancy": ["Human data limited to case reports; animal studies showed harm at high doses", "Use only if the benefit is clear"],
         "lactation": ["Breastfeeding is not recommended (label)"],
         "moa": "Binds the platelet P2Y12 ADP receptor reversibly and blocks ADP-driven activation. It acts directly and also through an active metabolite. Platelet function returns as the drug clears, over 3 to 5 days.",
@@ -196,7 +196,7 @@ DETAIL = {
         "admin": ["With or without food", "Tablets can be crushed in water and swallowed or given through a nasogastric tube", "Missed dose: take the next one at the usual time", "Stop 5 days before surgery with major bleeding risk where possible; restart once haemostasis is secure"],
         "monitor": ["Signs of bleeding; haemoglobin if suspected", "Heart rate and rhythm in those at risk of bradycardia", "Breathlessness"],
         "refs": ["r3a_brilinta", "d10_chance2", "frontera2016"],
-        "check": ["No approved reversal agent; NCS 2016 suggests platelet transfusion only for antiplatelet-associated ICH needing surgery; confirm current guidance"],
+        "check": ["No approved reversal agent; Neurocritical Care Society 2016 suggests platelet transfusion only for antiplatelet-associated ICH needing surgery; confirm current guidance"],
     },
 
     "prasugrel": {
@@ -211,8 +211,8 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Not established in children; a trial in sickle cell disease did not meet its goal.",
-        "renal": ["No dose change", "Limited experience in end-stage kidney disease, where bleeding risk is higher"],
-        "hepatic": ["No change in mild or moderate impairment", "Severe impairment not studied; bleeding risk is higher"],
+        "renal": ["No dose change is needed", "Limited experience in end-stage kidney disease, where bleeding risk is higher"],
+        "hepatic": ["No dose change is needed in mild or moderate impairment", "Severe impairment not studied; bleeding risk is higher"],
         "pregnancy": ["No human data; animal studies showed no malformations", "Weigh benefit against possible risk"],
         "lactation": ["No human data; metabolites found in rat milk; weigh infant risk against maternal need"],
         "moa": "A prodrug converted in the gut and liver to an active metabolite that binds the P2Y12 receptor permanently. Platelets stay inhibited for their lifespan, so recovery takes 5 to 9 days.",
@@ -227,7 +227,7 @@ DETAIL = {
         "admin": ["Once daily with or without food", "Do not stop early without cardiology advice: stent thrombosis risk rises"],
         "monitor": ["Signs of bleeding", "Platelet count and blood film if TTP is suspected"],
         "refs": ["r3a_effient", "frontera2016"],
-        "check": ["Reversal in prasugrel-associated ICH (platelet transfusion if surgery is needed) is summarised from NCS 2016; confirm current guidance"],
+        "check": ["Reversal in prasugrel-associated ICH (platelet transfusion if surgery is needed) is summarised from Neurocritical Care Society 2016; confirm current guidance"],
     },
 
     "cilostazol": {
@@ -245,7 +245,7 @@ DETAIL = {
         "renal": ["No change if creatinine clearance is above 25 mL/min", "Contraindicated at 25 mL/min or below (UK)"],
         "hepatic": ["No change in mild impairment", "Contraindicated in moderate or severe impairment (UK)"],
         "pregnancy": ["Contraindicated (UK); animal studies showed reproductive toxicity"],
-        "lactation": ["Not recommended"],
+        "lactation": ["It is not recommended"],
         "moa": "Inhibits phosphodiesterase III, raising cyclic AMP in platelets and vascular smooth muscle. This gives reversible platelet inhibition and arterial vasodilatation. Platelet function recovers within about 4 days of stopping.",
         "adverse": {
             "common": ["CNS: headache (very common), dizziness", "Gastrointestinal: diarrhoea and abnormal stools (very common), nausea, dyspepsia", "Cardiovascular: palpitations, tachycardia, oedema", "Bruising and rash"],
@@ -279,7 +279,7 @@ DETAIL = {
         ],
         "paeds_note": "Not established under 1 year. Multi-dose vials contain benzyl alcohol, which is dangerous in neonates.",
         "renal": ["Creatinine clearance 30 to 60 mL/min: 20 mg once daily", "Below 30 mL/min: 10 mg once daily", "Avoid in hypersecretory states with clearance below 60 mL/min"],
-        "hepatic": ["No dose change needed"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["Decades of H2 antagonist use show no rise in birth defects or miscarriage"],
         "lactation": ["Passes into milk in small amounts with no effect seen on infants; acceptable"],
         "moa": "Competitively blocks histamine H2 receptors on parietal cells, reducing basal, nocturnal and stimulated acid secretion. Unlike cimetidine it does not inhibit liver CYP enzymes.",
@@ -334,7 +334,7 @@ DETAIL = {
         "admin": ["Dilute IV doses in 50 to 100 mL saline or glucose 5% and infuse over 30 minutes", "Pabrinex is IV only and must not be given by any other route", "Oral absorption is limited at high doses, so use IV in suspected Wernicke encephalopathy", "Treat on suspicion: the classic triad is present in only a minority"],
         "monitor": ["Confusion, eye movements, nystagmus and gait daily", "Signs of anaphylaxis during and after infusion", "Magnesium, as low magnesium blunts the response to thiamine"],
         "refs": ["r3n_efns_wernicke", "p3_thomson2002", "r3n_pabrinex", "r3n_thiamine_tab", "el_nice_refeed"],
-        "check": ["The 500 mg three times daily regimen is the RCP 2002 Pabrinex regimen expressed as thiamine; trial evidence for the ideal dose is lacking", "The magnesium point and loop diuretic interaction rest on general teaching"],
+        "check": ["The 500 mg three times daily regimen is the Royal College of Physicians 2002 Pabrinex regimen expressed as thiamine; trial evidence for the ideal dose is lacking", "The magnesium point and loop diuretic interaction rest on general teaching"],
     },
 
     "pyridoxine": {
@@ -364,7 +364,7 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No dose change for usual doses; kidney failure is a risk factor for isoniazid neuropathy"],
-        "hepatic": ["No dose change"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["No harm at usual doses; recommended with isoniazid in pregnancy", "Antidote doses should not be withheld"],
         "lactation": ["Passes into milk; usual doses are compatible"],
         "moa": "Converted to pyridoxal 5-phosphate, a cofactor for glutamic acid decarboxylase and many amino acid enzymes. Isoniazid depletes it, so GABA synthesis falls and seizures follow; replacing it restores GABA.",
@@ -405,7 +405,7 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No dose change; removed by haemodialysis, so dialysis patients often need supplements"],
-        "hepatic": ["No dose change"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["Recommended; deficiency causes neural tube defects and other complications"],
         "lactation": ["Passes into milk; no harm to infants"],
         "moa": "Reduced to tetrahydrofolate, which carries one-carbon units for purine and thymidine synthesis. This supports DNA synthesis in dividing cells, red cell production and neural tube closure.",
@@ -446,7 +446,7 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change; up to half is excreted unchanged", "Not removed by dialysis"],
+        "renal": ["No dose change; up to half is excreted unchanged", "Dialysis does not remove it"],
         "hepatic": ["No dose change; largely broken down in the liver"],
         "pregnancy": ["Crosses the placenta; never withhold in poisoning or symptomatic bradycardia"],
         "lactation": ["Traces enter milk; the label suggests pumping and discarding for 24 hours after a dose if practical"],
@@ -466,10 +466,10 @@ DETAIL = {
     },
 
     "dantrolene": {
-        "summary": "Ryanodine receptor antagonist that stops excess calcium release in skeletal muscle. It is the specific treatment for malignant hyperthermia and is used in some severe hyperthermic drug reactions.",
+        "summary": "Dantrolene stops the release of calcium inside skeletal muscle. It is the only specific treatment for malignant hyperthermia, and it works best when it is given within minutes of the first signs. It is also used in severe neuroleptic malignant syndrome. Mixing the vials is slow, so give two or more people that task alone and start with the first vials that are ready.",
         "adult": [
             {"for": "Malignant hyperthermia crisis", "routes": [
-                {"route": "IV bolus, 20 mg vials", "lines": ["2.5 mg/kg rapidly (about 200 mg in an adult)", "Then 1 mg/kg every 5 minutes until end-tidal CO2 is below 6 kPa and temperature below 38.5 °C", "Keep giving beyond 10 mg/kg if signs persist; up to 40 mg/kg has been used", "If large doses fail, reconsider the diagnosis"]},
+                {"route": "IV bolus, 20 mg vials", "lines": ["2 to 2.5 mg/kg actual body weight as a rapid bolus, maximum 300 mg per dose (European Malignant Hyperthermia Group, 2024)", "Repeat the same dose every 10 minutes until carbon dioxide falls and the temperature is controlled", "More than 10 mg/kg in total may be needed. If that has not worked, reconsider the diagnosis", "Older British guidance (Association of Anaesthetists, 2020) repeated 1 mg/kg every 5 minutes"]},
             ]},
             {"for": "After control of the crisis", "routes": [
                 {"route": "IV", "lines": ["1 mg/kg as needed for recrudescence; watch for 24 hours or more in critical care"]},
@@ -485,22 +485,51 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change", "Each 20 mg vial contains 3 g mannitol, which adds diuresis; count it if mannitol is given for myoglobinuria"],
+        "renal": ["No dose change is needed", "Each 20 mg vial contains 3 g mannitol, which adds diuresis; count it if mannitol is given for myoglobinuria"],
         "hepatic": ["No dose change for crisis use", "Hepatotoxicity is linked to dose and duration; avoid long courses in liver disease"],
         "pregnancy": ["Crosses the placenta; limited data", "Do not withhold in an MH crisis"],
         "lactation": ["Enters milk; stop breastfeeding and restart 60 hours after the last dose (UK SmPC)"],
         "moa": "Binds the ryanodine receptor (RyR1) in skeletal muscle and reduces calcium release from the sarcoplasmic reticulum. This stops the runaway muscle metabolism, heat and CO2 production of MH. It has little effect on the heart.",
         "adverse": {
-            "common": ["Neuromuscular: muscle weakness, loss of grip strength", "CNS: drowsiness, dizziness", "Local: phlebitis from the alkaline solution (pH about 9.5)"],
-            "serious": ["Respiratory weakness after recovery or prophylactic use", "Hepatotoxicity", "Pulmonary oedema, partly from the large fluid and mannitol load", "Hyperkalaemia and cardiovascular collapse with calcium-channel blockers", "Tissue necrosis if extravasated; anaphylaxis (rare)"],
+            "common": [
+                "Muscle weakness and a weak grip last for a day or two.",
+                "Drowsiness and dizziness may occur.",
+                "The alkaline solution causes phlebitis.",
+            ],
+            "serious": [
+                "Weak breathing can follow recovery.",
+                "Liver injury can occur.",
+                "Pulmonary oedema can occur, partly because of the large volume of fluid and mannitol.",
+                "Leakage outside the vein causes necrosis, and anaphylaxis is rare.",
+            ],
         },
-        "interactions": ["Verapamil and diltiazem: hyperkalaemia and cardiovascular collapse; never combine in a crisis", "Non-depolarising relaxants such as vecuronium: block may be prolonged", "CNS depressants: additive drowsiness"],
-        "contra": ["None in an MH crisis", "Hypersensitivity to dantrolene or mannitol (UK)"],
-        "cautions": ["Lung or neuromuscular disease: watch breathing after doses", "Liver disease with prolonged use"],
+        "interactions": [
+            "Verapamil or diltiazem with it can cause hyperkalaemia and cardiovascular collapse. Never combine them in a crisis.",
+            "The block from vecuronium and similar relaxants may last longer.",
+            "Other sedatives add to the drowsiness.",
+        ],
+        "contra": [
+            "There is no contraindication in a malignant hyperthermia crisis.",
+            "The UK label otherwise excludes hypersensitivity to dantrolene or mannitol.",
+        ],
+        "cautions": [
+            "It weakens muscles, so watch the breathing in lung or neuromuscular disease.",
+            "Prolonged use can harm the liver.",
+        ],
         "boxed": [],
-        "admin": ["Mix each 20 mg vial with 60 mL water for injection without preservative; shake until clear", "Never mix with saline or glucose 5%", "Assign several people to reconstitute; it is slow and labour intensive", "Give into a large, free-flowing vein; protect from light and use within 6 hours", "Ryanodex 250 mg vials need only 5 mL water"],
-        "monitor": ["End-tidal CO2, minute ventilation, heart rate and core temperature", "Arterial gases, potassium, CK (peaks at 12 to 24 hours), urine myoglobin and coagulation", "Urine output above 1 mL/kg/hour", "Liver enzymes after repeated doses"],
-        "refs": ["p3_strawn2007", "r3a_dantrolene", "d10_dantrium_uk", "d10_aoa_mh2021", "p3_hopkins2021", "r3a_mhaus"],
+        "admin": [
+            "Mix each 20 mg vial with 60 mL of water for injection without preservative, and shake it until it is clear.",
+            "Never mix it with saline or glucose 5%.",
+            "Give it into a large vein that runs freely. Protect it from light and use it within 6 hours.",
+            "The Ryanodex 250 mg vial needs only 5 mL of water.",
+        ],
+        "monitor": [
+            "Follow end-tidal carbon dioxide, minute ventilation, heart rate and core temperature.",
+            "Check arterial gases, potassium, creatine kinase, urine myoglobin and clotting. Creatine kinase peaks at 12 to 24 hours.",
+            "Keep urine output above 1 mL/kg/hour.",
+            "Check liver enzymes after repeated doses.",
+        ],
+        "refs": ["na_emhg", "p3_strawn2007", "r3a_dantrolene", "d10_dantrium_uk", "d10_aoa_mh2021", "p3_hopkins2021", "r3a_mhaus"],
         "check": ["Availability of dantrolene in Indian hospitals is variable; each theatre suite should confirm its stock (MH guidelines suggest about 36 vials of 20 mg)"],
     },
 
@@ -508,7 +537,7 @@ DETAIL = {
         "summary": "Intravenous 20% fat emulsion used as the antidote for local anaesthetic systemic toxicity (LAST), relevant to scalp blocks and pin-site infiltration in neurosurgery, and as an energy source in parenteral nutrition.",
         "adult": [
             {"for": "Local anaesthetic systemic toxicity with arrest or instability", "routes": [
-                {"route": "IV, 20% emulsion", "lines": ["Bolus 1.5 mL/kg over 2 to 3 minutes", "Over 70 kg: about 100 mL bolus, then about 250 mL over 15 to 20 minutes (ASRA 2020)", "Then infuse 15 mL/kg/hour", "Still unstable at 5 minutes: repeat the bolus at 5 and 10 minutes (3 boluses at most) and double the infusion to 30 mL/kg/hour", "Maximum cumulative dose 12 mL/kg"]},
+                {"route": "IV, 20% emulsion", "lines": ["Bolus 1.5 mL/kg over 2 to 3 minutes", "Over 70 kg: about 100 mL bolus, then about 250 mL over 15 to 20 minutes (American Society of Regional Anesthesia 2020)", "Then infuse 15 mL/kg/hour", "Still unstable at 5 minutes: repeat the bolus at 5 and 10 minutes (3 boluses at most) and double the infusion to 30 mL/kg/hour", "Maximum cumulative dose 12 mL/kg"]},
             ]},
             {"for": "Parenteral nutrition", "routes": [
                 {"route": "IV infusion", "lines": ["Usually up to 1 g/kg/day of fat, maximum 2.5 g/kg/day", "Infuse slowly at first and watch for reactions"]},
@@ -558,7 +587,7 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["Excreted in urine: reduce the dose in kidney impairment"],
-        "hepatic": ["No dose change stated"],
+        "hepatic": ["No dose change is stated"],
         "pregnancy": ["No animal or human data; give if clearly needed, as untreated poisoning is far more dangerous"],
         "lactation": ["Unknown; use with caution"],
         "moa": "Binds the phosphorylated enzyme and pulls off the organophosphate, restoring acetylcholinesterase before the bond 'ages'. It acts mainly at the neuromuscular junction, so it helps weakness that atropine cannot.",
@@ -577,7 +606,7 @@ DETAIL = {
     },
 
     "anti-snake-venom": {
-        "summary": "Indian polyvalent equine antivenom against the big four snakes (cobra, common krait, Russell's viper, saw-scaled viper). Given IV only, when there are signs of systemic envenoming, following the MoHFW 2017 Standard Treatment Guidelines.",
+        "summary": "Indian polyvalent equine antivenom against the big four snakes (cobra, common krait, Russell's viper, saw-scaled viper). Given IV only, when there are signs of systemic envenoming, following the Ministry of Health 2017 Standard Treatment Guidelines.",
         "adult": [
             {"for": "When to give (STG)", "routes": [
                 {"route": "Indications", "lines": ["Give only for systemic envenoming: non-clotting 20WBCT, bleeding, neuroparalysis, shock, AKI or rapidly spreading swelling", "Do not give for a bite with no signs; observe for 24 hours"]},
@@ -599,7 +628,7 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No dose change; Russell's viper bites often cause AKI needing dialysis", "In oliguria, restrict fluid and give the full dose by pump over 30 minutes"],
-        "hepatic": ["No dose change"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["Same dose as other patients; get obstetric review for fetal assessment"],
         "lactation": ["Not a reason to withhold antivenom"],
         "moa": "Purified equine immunoglobulin fragments that bind circulating venom toxins and neutralise them. It cannot reverse damage already done, so early treatment matters. Each vial neutralises about 6 mg of Russell's viper venom.",
@@ -639,7 +668,7 @@ DETAIL = {
         "renal": ["No dose change; kinetics unaffected even on haemodialysis"],
         "hepatic": ["Usual first dose", "Reduce the size or frequency of repeat doses; clearance falls to a quarter in severe disease"],
         "pregnancy": ["Human data lacking; use only if benefit justifies risk", "Not recommended during labour and delivery"],
-        "lactation": ["Unknown whether it enters milk; use with caution"],
+        "lactation": ["It is not known whether it enters milk, so use it with caution"],
         "moa": "Competes with benzodiazepines at the GABA-A receptor benzodiazepine site and reverses sedation and amnesia. Its short half-life (about 1 hour) means resedation can follow with long-acting benzodiazepines. It does not reliably reverse respiratory depression.",
         "adverse": {
             "common": ["Gastrointestinal: nausea and vomiting", "CNS: dizziness, agitation, anxiety, headache", "Sweating, flushing, pain at the injection site"],

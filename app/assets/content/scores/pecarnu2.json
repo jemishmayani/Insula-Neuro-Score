@@ -254,14 +254,14 @@
    "tone": "informational",
    "label": "Rule not applicable",
    "summary": "The child is outside the population in which the rule was derived.",
-   "detail": "Use clinical judgement and local protocol."
+   "detail": "Decide on clinical grounds, with a low threshold for imaging."
   },
   {
    "id": "high",
    "tone": "high",
    "label": "CT recommended by the rule",
    "summary": "A higher-risk finding is present. In the derivation study the risk of clinically important brain injury in this group was about 4.4%.",
-   "detail": "Assess according to the clinical situation and local protocol."
+   "detail": "Arrange a CT of the head now, and observe the child until it is reported."
   },
   {
    "id": "mid",
@@ -323,7 +323,7 @@
   "what": "A decision rule sorting children with minor blunt head trauma into CT recommended, observation or CT, and very low risk groups.",
   "whenToUse": "Children under 2 years with blunt head trauma, GCS 14–15, within 24 hours.",
   "howToPerform": "Confirm the rule applies. Check the higher-risk findings first, then the intermediate-risk findings.",
-  "clinicalContext": "Supports, and does not replace, clinical judgement, observation and local protocol."
+  "clinicalContext": "Supports clinical judgement and observation, and does not replace them."
  },
  "sources": [
   {

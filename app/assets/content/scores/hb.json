@@ -211,7 +211,7 @@
    "label": "Grade V: severe dysfunction",
    "summary": "Only barely perceptible movement. Asymmetry at rest. Forehead: no movement. Eye: incomplete closure. Mouth: slight movement.",
    "range": "V",
-   "detail": "Assess eye closure and corneal protection according to the clinical situation and local protocol."
+   "detail": "The eye does not close, so the cornea is at risk. Use lubricating drops by day and ointment at night, tape the eye closed for sleep, and refer to ophthalmology if it becomes red or painful."
   },
   {
    "id": "g6",
@@ -219,7 +219,7 @@
    "label": "Grade VI: total paralysis",
    "summary": "No movement.",
    "range": "VI",
-   "detail": "Assess eye closure and corneal protection according to the clinical situation and local protocol."
+   "detail": "The eye does not close, so the cornea is at risk. Use lubricating drops by day and ointment at night, tape the eye closed for sleep, and refer to ophthalmology if it becomes red or painful."
   }
  ],
  "clinicalContext": [

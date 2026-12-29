@@ -1,5 +1,5 @@
 {
- "summary": "Combined alpha-1 and beta blocker given by IV bolus or infusion for severe hypertension. It is a first-line agent for blood pressure control in stroke, ICH and pre-eclampsia, and does not raise ICP.",
+ "summary": "Labetalol blocks alpha-1 and beta receptors, so it lowers blood pressure without a fast heart rate and without raising intracranial pressure. It is a first-line IV drug for blood pressure in stroke, intracerebral haemorrhage and pre-eclampsia. Asthma, heart block and heart failure are the reasons to choose another drug.",
  "adult": [
   {
    "for": "Acute stroke and ICH (blood pressure lowering)",
@@ -81,7 +81,7 @@
    ]
   }
  ],
- "paeds_note": "Not licensed for children; doses are from the AAP 2017 guideline.",
+ "paeds_note": "Not licensed for children; doses are from the American Academy of Pediatrics 2017 guideline.",
  "renal": [
   "No dose change; half-life is not altered and dialysis removes under 1%",
   "Transient rises in urea and creatinine can occur"
@@ -100,46 +100,45 @@
  "moa": "Blocks alpha-1 receptors (vasodilatation) and beta-1 and beta-2 receptors (no reflex tachycardia). The beta to alpha ratio is about 7 to 1 IV. Cerebral blood flow and ICP are little affected.",
  "adverse": {
   "common": [
-   "Cardiovascular: postural hypotension (very common after IV doses), dizziness",
-   "Gastrointestinal: nausea, vomiting",
-   "Scalp tingling, sweating, flushing"
+   "Blood pressure falls on standing, very often after an IV dose, and causes dizziness.",
+   "Nausea and vomiting may occur.",
+   "Tingling of the scalp, sweating and flushing are harmless."
   ],
   "serious": [
-   "Bradycardia and heart block",
-   "Bronchospasm in asthma or COPD",
-   "Worsening heart failure",
-   "Severe hepatocellular injury (rare)",
-   "Excessive fall in pressure causing cerebral or optic nerve infarction"
+   "Bradycardia and heart block can occur.",
+   "Bronchospasm can occur in asthma or chronic lung disease.",
+   "Heart failure may worsen.",
+   "Severe liver injury is rare.",
+   "Too great a fall in pressure can cause infarction of the brain or optic nerve."
   ]
  },
  "interactions": [
-  "Verapamil, diltiazem, amiodarone, digoxin: bradycardia and AV block",
-  "Inhalational anaesthetics: synergistic hypotension",
-  "Insulin and sulfonylureas: masks hypoglycaemia",
-  "Beta agonists: effect blunted",
-  "Furosemide and bicarbonate: precipitate in the same line"
+  "Verapamil, diltiazem, amiodarone and digoxin add to bradycardia and heart block.",
+  "Inhaled anaesthetics add to the hypotension.",
+  "It hides the symptoms of hypoglycaemia in patients on insulin or a sulfonylurea.",
+  "Beta agonists work less well.",
+  "It precipitates with furosemide or bicarbonate in the same line."
  ],
  "contra": [
-  "Asthma or bronchospasm",
-  "Overt heart failure or cardiogenic shock",
-  "Heart block greater than first degree, severe bradycardia",
-  "Severe prolonged hypotension"
+  "Do not give it in asthma or bronchospasm.",
+  "Do not give it in overt heart failure or cardiogenic shock.",
+  "Do not give it in heart block of more than first degree, or in severe bradycardia.",
+  "Do not give it in severe, prolonged hypotension."
  ],
  "cautions": [
-  "Phaeochromocytoma: paradoxical hypertension reported",
-  "Diabetes",
-  "Keep patients supine for 3 hours after IV doses"
+  "In phaeochromocytoma, blood pressure may rise instead of falling.",
+  "In diabetes it can hide the warning signs of low glucose.",
+  "Keep the patient lying flat for 3 hours after an IV dose."
  ],
  "boxed": [],
  "admin": [
-  "Give bolus doses undiluted over 2 minutes",
-  "Infusion: dilute to 1 mg/mL (200 mg in 200 mL) and run by pump",
-  "Check blood pressure at 5 and 10 minutes after each bolus"
+  "Give a bolus undiluted over 2 minutes, and check blood pressure 5 and 10 minutes later.",
+  "For an infusion dilute it to 1 mg/mL (200 mg in 200 mL) and use a pump."
  ],
  "monitor": [
-  "Blood pressure every 5 to 15 minutes while titrating",
-  "Heart rate and ECG",
-  "Liver tests if treatment continues"
+  "Measure blood pressure every 5 to 15 minutes while you adjust the dose.",
+  "Watch the heart rate and ECG.",
+  "Check liver tests if treatment continues."
  ],
  "refs": [
   "d04_labetalol_iv",

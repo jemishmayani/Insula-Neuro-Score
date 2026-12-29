@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """Common ICU medicines for neurocritical care and neurosurgical wards: anticoagulants (unfractionated heparin, enoxaparin),
 delirium and agitation (haloperidol, quetiapine), rhythm and blood pressure control (amiodarone, esmolol, hydralazine) and
-supportive care (lactulose). Adult doses. Drafted from the cited FDA labels and UK SmPCs, the ACCP (CHEST 2012) parenteral
-anticoagulant guideline, the Neurocritical Care Society VTE prophylaxis guideline, the AHA 2022 ICH and Brain Trauma Foundation
-guidelines, PADIS 2018 and the named trial; pending pharmacist review."""
+supportive care (lactulose). Adult doses. Drafted from the cited FDA labels and UK SmPCs, the ACCP (American College of Chest Physicians 2012) parenteral
+anticoagulant guideline, the Neurocritical Care Society VTE prophylaxis guideline, the American Heart Association 2022 ICH and Brain Trauma Foundation
+guidelines, PADIS guideline 2018 and the named trial; pending pharmacist review."""
 from monographs import M
 from indications import NEURO, NCC, ICU, CV, HAEM, ENDO, INF, PSY, RESP, IMM, ONC, OBS, SURG, RENAL, EM, PAED
 
@@ -37,10 +37,10 @@ M("heparin", "Heparin (unfractionated)", "Indirect thrombin and factor Xa inhibi
   ["VTE prophylaxis after craniotomy, intracerebral haemorrhage, TBI, spinal cord injury and aneurysmal SAH (after the aneurysm is secured)",
    "Treatment of DVT and pulmonary embolism when rapid reversal may be needed", "Cerebral venous thrombosis", "Anticoagulation during endovascular and cardiac procedures and dialysis"],
   [("VTE prophylaxis (label low-dose regimen)", "5,000 units deep SC every 8–12 h; the label surgical regimen gives the first dose 2 h before surgery and continues for 7 days"),
-   ("Neurosurgical and brain haemorrhage timing (NCS 2016)", "Elective craniotomy: start within 24 h after surgery with compression devices; ICH: 24–48 h from onset once the haematoma is stable and no coagulopathy; aSAH: at least 24 h after the aneurysm is secured"),
-   ("VTE treatment, weight-based IV (CHEST 2012)", "80 units/kg IV bolus, then 18 units/kg/h; adjust to aPTT or anti-Xa by local nomogram"),
+   ("Neurosurgical and brain haemorrhage timing (Neurocritical Care Society 2016)", "Elective craniotomy: start within 24 h after surgery with compression devices; ICH: 24–48 h from onset once the haematoma is stable and no coagulopathy; aSAH: at least 24 h after the aneurysm is secured"),
+   ("VTE treatment, weight-based IV (American College of Chest Physicians 2012)", "80 units/kg IV bolus, then 18 units/kg/h; adjust to aPTT or anti-Xa by local nomogram"),
    ("Continuous IV infusion (label, 68 kg adult)", "5,000 units IV bolus, then 20,000–40,000 units per 24 h, adjusted to aPTT"),
-   ("Weight-adjusted SC treatment (CHEST 2012)", "333 units/kg SC, then 250 units/kg SC twice daily"),
+   ("Weight-adjusted SC treatment (American College of Chest Physicians 2012)", "333 units/kg SC, then 250 units/kg SC twice daily"),
    ("Kidney impairment", "No renal dose adjustment in the label; titrate treatment doses to aPTT or anti-Xa")],
   ["Active uncontrolled bleeding (except from DIC)", "History of heparin-induced thrombocytopenia (HIT) or HIT with thrombosis", "Known hypersensitivity to heparin or pork products",
    "Treatment doses where coagulation tests cannot be done at suitable intervals", "Benzyl alcohol-preserved vials in neonates and infants"],
@@ -50,7 +50,7 @@ M("heparin", "Heparin (unfractionated)", "Indirect thrombin and factor Xa inhibi
    "Injection-site haematoma and irritation", "Hypersensitivity", "Osteoporosis with long-term use"],
   ["aPTT (or anti-Xa where used) about every 4 h early in IV treatment, then at suitable intervals", "Platelet count throughout treatment; stop heparin if platelets fall below 100,000/mm3 or new thrombosis develops",
    "Haemoglobin and signs of bleeding, including neurological checks after cranial surgery", "Potassium in patients at risk of hyperkalaemia"],
-  ["Protamine reverses heparin: about 1 mg per 100 units given in the previous hours (CHEST 2012)",
+  ["Protamine reverses heparin: about 1 mg per 100 units given in the previous hours (American College of Chest Physicians 2012)",
    "Low-dose SC prophylaxis usually needs no aPTT monitoring; the therapeutic aPTT range should be calibrated locally to anti-Xa 0.3–0.7 units/mL",
    "Several vial strengths (1,000, 5,000 and 10,000 units/mL) look alike; fatal errors have occurred, including confusion with catheter lock flush",
    "BTF advises LMWH or low-dose UFH with mechanical prophylaxis after severe TBI once the brain injury is stable, accepting a risk of haemorrhage expansion; it gives no preferred agent, dose or timing",
@@ -66,7 +66,7 @@ M("enoxaparin", "Enoxaparin", "Low molecular weight heparin (parenteral anticoag
   ["VTE prophylaxis after craniotomy, brain tumour surgery, TBI, ICH and spinal cord injury", "VTE prophylaxis after spine surgery and in immobile medical patients",
    "Treatment of DVT and pulmonary embolism", "Cerebral venous thrombosis", "Acute coronary syndromes"],
   [("VTE prophylaxis (abdominal surgery, medical patients)", "40 mg SC once daily"),
-   ("Neurosurgical and brain haemorrhage timing (NCS 2016)", "Elective craniotomy: start within 24 h after surgery with compression devices; ICH: 24–48 h from onset once the haematoma is stable; spinal cord injury: once bleeding is controlled, within 72 h of injury"),
+   ("Neurosurgical and brain haemorrhage timing (Neurocritical Care Society 2016)", "Elective craniotomy: start within 24 h after surgery with compression devices; ICH: 24–48 h from onset once the haematoma is stable; spinal cord injury: once bleeding is controlled, within 72 h of injury"),
    ("DVT treatment", "1 mg/kg SC every 12 h; or for inpatients 1.5 mg/kg SC once daily"),
    ("Unstable angina or non-Q-wave MI", "1 mg/kg SC every 12 h with aspirin"),
    ("CrCl below 30 mL/min", "Prophylaxis 30 mg SC once daily; treatment 1 mg/kg SC once daily"),
@@ -79,7 +79,7 @@ M("enoxaparin", "Enoxaparin", "Low molecular weight heparin (parenteral anticoag
   ["Platelet count and full blood count; stop if platelets fall below 100,000/mm3", "Kidney function (CrCl) at the start and when it changes",
    "Neurological checks for spinal haematoma after neuraxial procedures and spine surgery", "Anti-Xa levels in kidney impairment, extremes of weight, pregnancy or bleeding; aPTT and PT are not useful"],
   [
-   "Protamine reverses enoxaparin only partly (CHEST 2012: 1 mg per 100 anti-Xa units if given within 8 h, maximum single dose 50 mg)",
+   "Protamine reverses enoxaparin only partly (American College of Chest Physicians 2012: 1 mg per 100 anti-Xa units if given within 8 h, maximum single dose 50 mg)",
    "Exposure is higher in women under 45 kg and men under 57 kg on prophylactic doses: watch for bleeding",
    "Older patients bleed more on treatment doses", "Valve thrombosis has been reported in pregnant women with mechanical heart valves",
    "In India, several LMWHs (enoxaparin, dalteparin and others) are available; doses are product-specific"],
@@ -104,7 +104,7 @@ M("haloperidol", "Haloperidol", "Butyrophenone (typical) antipsychotic", [],
    "Sedation, hypotension (less than with other antipsychotics)", "Lowered seizure threshold"],
   ["Baseline ECG and QTc before IM dosing; continuous ECG with repeated doses or any IV use", "Potassium and magnesium", "Rigidity, temperature and CK if neuroleptic malignant syndrome is suspected",
    "Delirium screening (CAM-ICU or ICDSC) to judge whether it is still needed"],
-  ["PADIS 2018 suggests not routinely using haloperidol or an atypical antipsychotic to treat or to prevent delirium in critically ill adults; look first for causes (pain, hypoxia, drugs, withdrawal, sleep loss)",
+  ["PADIS guideline 2018 suggests not routinely using haloperidol or an atypical antipsychotic to treat or to prevent delirium in critically ill adults; look first for causes (pain, hypoxia, drugs, withdrawal, sleep loss)",
    "If used for distressing agitation, use the lowest dose for the shortest time and stop once symptoms settle; do not continue it to the ward or after discharge without a reason",
    "Increased mortality in older people with dementia-related psychosis (boxed warning)",
    "Contraindicated in Parkinson's disease and dementia with Lewy bodies (label)",
@@ -131,7 +131,7 @@ M("quetiapine", "Quetiapine", "Atypical antipsychotic (dibenzothiazepine)", [],
   ["Sedation and somnolence", "Postural hypotension, dizziness, tachycardia and syncope", "QT prolongation", "Anticholinergic effects: constipation, urinary retention, dry mouth",
    "Metabolic effects: hyperglycaemia, weight gain, raised lipids", "Neuroleptic malignant syndrome", "Lowered seizure threshold"],
   ["Sedation level and delirium score daily", "Blood pressure, including lying and standing when mobile", "ECG (QTc) when combined with other QT-prolonging drugs", "Glucose and bowel function"],
-  ["In the Devlin pilot trial, quetiapine with as-needed haloperidol shortened time to first delirium resolution compared with placebo; PADIS 2018 still suggests against routine antipsychotics to treat delirium",
+  ["In the Devlin pilot trial, quetiapine with as-needed haloperidol shortened time to first delirium resolution compared with placebo; PADIS guideline 2018 still suggests against routine antipsychotics to treat delirium",
    "Boxed warning: increased mortality in older people with dementia-related psychosis; also suicidality in young people treated for depression",
    "Review the need daily and stop before ICU discharge when the delirium has resolved, to avoid long-term use",
    "Often chosen over haloperidol in patients with Parkinson's disease or Lewy body dementia, though it still worsens confusion and causes falls"],
@@ -188,7 +188,7 @@ M("esmolol", "Esmolol", "Ultra-short-acting beta-1-selective (cardioselective) b
    "Beta agonists counteract its effect"],
   ["Hypotension (dose-related, the most common effect)", "Bradycardia", "Bronchospasm", "Heart failure", "Infusion-site reactions and skin necrosis with extravasation", "Masked hypoglycaemia"],
   ["Blood pressure and heart rate continuously during titration", "Infusion site", "Glucose in fasting or diabetic patients"],
-  ["The AHA 2026 ICH guideline sets a systolic target of 130–140 mmHg but names no preferred drug; esmolol is an option where a very short-acting agent is wanted",
+  ["The American Heart Association 2026 ICH guideline sets a systolic target of 130–140 mmHg but names no preferred drug; esmolol is an option where a very short-acting agent is wanted",
    "Hypotension usually reverses within 30 min of reducing or stopping the infusion",
    "Avoid small veins and butterfly needles",
    ],
@@ -243,8 +243,8 @@ M("lactulose", "Lactulose", "Osmotic laxative (non-absorbed synthetic disacchari
 
 IND = {
 "heparin": [
-    (NCC, [("VTE prophylaxis after craniotomy, ICH and TBI", "with compression devices; timing by NCS 2016"),
-           ("VTE prophylaxis in aneurysmal SAH", "UFH preferred, at least 24 h after the aneurysm is secured (NCS 2016)"),
+    (NCC, [("VTE prophylaxis after craniotomy, ICH and TBI", "with compression devices; timing by Neurocritical Care Society 2016"),
+           ("VTE prophylaxis in aneurysmal SAH", "UFH preferred, at least 24 h after the aneurysm is secured (Neurocritical Care Society 2016)"),
            ("VTE prophylaxis after spinal cord injury", "LMWH or adjusted-dose UFH once bleeding is controlled")]),
     (NEURO, [("Cerebral venous thrombosis", "anticoagulation, including with haemorrhagic venous infarction; specialist guidance"),
              ("Anticoagulation during neuro-endovascular procedures", "per procedure protocol")]),
@@ -254,7 +254,7 @@ IND = {
     (OBS, [("VTE prophylaxis and treatment in pregnancy", "preservative-free preparations")]),
 ],
 "enoxaparin": [
-    (NCC, [("VTE prophylaxis after craniotomy and brain tumour surgery", "within 24 h after surgery with compression devices (NCS 2016)"),
+    (NCC, [("VTE prophylaxis after craniotomy and brain tumour surgery", "within 24 h after surgery with compression devices (Neurocritical Care Society 2016)"),
            ("VTE prophylaxis after ICH and TBI", "once the haemorrhage is stable"), ("VTE prophylaxis after spinal cord injury", "within 72 h once bleeding is controlled")]),
     (NEURO, [("Cerebral venous thrombosis", "treatment-dose anticoagulation; specialist guidance"), ("Spine surgery", "boxed warning for spinal and epidural haematoma")]),
     (HAEM, [("Treatment of DVT and pulmonary embolism", None), ("Bridging around interruption of warfarin", "per local protocol")]),
@@ -263,14 +263,14 @@ IND = {
     (OBS, [("VTE prophylaxis and treatment in pregnancy", "weight-based; anti-Xa monitoring in some")]),
 ],
 "haloperidol": [
-    (ICU, [("Short-term treatment of distressing agitation in delirium", "not routine (PADIS 2018)")]),
+    (ICU, [("Short-term treatment of distressing agitation in delirium", "not routine (PADIS guideline 2018)")]),
     (NCC, [("Severe agitation after brain injury", "short-term; off-label")]),
     (PSY, [("Schizophrenia and acute psychosis", None), ("Acute agitation", "IM")]),
     (NEURO, [("Tourette syndrome and tics", "licensed in some countries"), ("Huntington's chorea", "off-label in some countries")]),
     (ONC, [("Nausea and vomiting and delirium in palliative care", "off-label in some countries")]),
 ],
 "quetiapine": [
-    (ICU, [("Delirium with agitation in critically ill adults", "off-label; not routine (PADIS 2018)")]),
+    (ICU, [("Delirium with agitation in critically ill adults", "off-label; not routine (PADIS guideline 2018)")]),
     (NEURO, [("Psychosis in Parkinson's disease and Lewy body dementia", "off-label; specialist use")]),
     (PSY, [("Schizophrenia", None), ("Bipolar mania and bipolar depression", None), ("Adjunct in major depressive disorder", "extended-release")]),
 ],

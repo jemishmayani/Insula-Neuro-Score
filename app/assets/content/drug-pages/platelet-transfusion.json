@@ -33,7 +33,7 @@
     {
      "route": "IV transfusion",
      "lines": [
-      "Suggested only for spontaneous ICH on aspirin going for neurosurgery (NCS/SCCM 2026)",
+      "Suggested only for spontaneous ICH on aspirin going for neurosurgery (Neurocritical Care Society 2026)",
       "Traumatic bleeding: no recommendation either way",
       "Routine transfusion in non-surgical ICH worsened outcome (PATCH)"
      ]
@@ -68,7 +68,7 @@
   "Give Rh D negative platelets to Rh D negative women of childbearing age, or give anti-D"
  ],
  "lactation": [
-  "No restriction"
+  "There is no restriction"
  ],
  "moa": "Replaces functional platelets that form the primary haemostatic plug. They circulate for a few days; increments fall with fever, sepsis, DIC, splenomegaly or HLA antibodies.",
  "adverse": {

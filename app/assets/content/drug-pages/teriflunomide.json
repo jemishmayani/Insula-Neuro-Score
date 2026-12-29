@@ -45,7 +45,7 @@
   "Contraindicated in severe kidney impairment on dialysis"
  ],
  "hepatic": [
-  "No change in mild or moderate impairment",
+  "No dose change is needed in mild or moderate impairment",
   "Contraindicated in severe impairment (Child-Pugh C)"
  ],
  "pregnancy": [
@@ -53,7 +53,7 @@
   "Before conception, confirm plasma level below 0.02 mg/L on 2 tests 14 days apart, or do accelerated elimination"
  ],
  "lactation": [
-  "Contraindicated"
+  "It is contraindicated"
  ],
  "moa": "The active metabolite of leflunomide. It inhibits dihydroorotate dehydrogenase, blocking de novo pyrimidine synthesis, so rapidly dividing activated T and B cells proliferate less.",
  "adverse": {

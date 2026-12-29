@@ -7,8 +7,9 @@
     {
      "route": "Intraventricular (specialist)",
      "lines": [
-      "125,000 IU (about 4 mg CBA) once daily (UK SmPC); IDSA 2017 lists about 10 mg CBA daily",
-      "Preservative-free only; clamp the drain 15 to 60 minutes after the dose",
+      "125,000 IU once daily (European Medicines Agency). This equals about 10 mg of colistimethate sodium, or 4 mg of colistin base activity",
+      "The 2017 guideline of the Infectious Diseases Society of America writes the dose as 10 mg of colistin. Prescribe in international units, because the two milligram figures are easily confused",
+      "Use a product without preservative, and clamp the drain for 15 to 60 minutes after the dose",
       "Continue until CSF cultures are negative, with IV colistin"
      ]
     },
@@ -58,7 +59,7 @@
   "Haemodialysis and CRRT: follow the polymyxin consensus doses and give after dialysis"
  ],
  "hepatic": [
-  "No data; use with care"
+  "There are no data, so use it with care"
  ],
  "pregnancy": [
   "Crosses the placenta; possible fetal toxicity; use only for life-threatening infection"
@@ -109,12 +110,13 @@
   "CSF cultures and cell counts during intraventricular therapy"
  ],
  "refs": [
+  "v42_ema_colistin",
   "nm_colomycin",
   "nm_colymycin",
   "nm_tsuji",
   "ab_idsa2017"
  ],
  "check": [
-  "Intraventricular dose: SmPC 125,000 IU differs from the IDSA 2017 table figure (about 10 mg CBA); follow local microbiology protocol"
+  "Intraventricular dose: SmPC 125,000 IU differs from the Infectious Diseases Society of America 2017 table figure (about 10 mg CBA); follow local microbiology protocol"
  ]
 }

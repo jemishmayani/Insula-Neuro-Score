@@ -190,7 +190,7 @@
    "label": "Class IV: poor",
    "summary": "PTA 91 dB to maximum or SDS 1–4%, whichever is poorer.",
    "range": "IV",
-   "detail": "Assess with the full audiological picture according to the clinical situation; describes hearing in the tested ear only."
+   "detail": "Read it with the full audiogram. It describes hearing in the tested ear only."
   },
   {
    "id": "c5",
@@ -198,7 +198,7 @@
    "label": "Class V: none",
    "summary": "PTA not testable or SDS 0%.",
    "range": "V",
-   "detail": "Assess with the full audiological picture according to the clinical situation; describes hearing in the tested ear only."
+   "detail": "Read it with the full audiogram. It describes hearing in the tested ear only."
   }
  ],
  "clinicalContext": [

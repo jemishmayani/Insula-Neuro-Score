@@ -19,7 +19,7 @@
     {
      "route": "IV infusion",
      "lines": [
-      "Add to noradrenaline, or use adrenaline alone (SSC 2021); dose as above"
+      "Add to noradrenaline, or use adrenaline alone (Surviving Sepsis Campaign 2021); dose as above"
      ]
     }
    ]
@@ -53,10 +53,10 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No label adjustment"
+  "The label gives no dose change"
  ],
  "hepatic": [
-  "No label adjustment"
+  "The label gives no dose change"
  ],
  "pregnancy": [
   "No adequate human studies; use only if clearly needed"
@@ -113,7 +113,7 @@
   "ismp_lasa"
  ],
  "check": [
-  "Use after SAH for stress cardiomyopathy is not addressed by the label; confirm against the AHA 2023 SAH guideline text",
+  "Use after SAH for stress cardiomyopathy is not addressed by the label; confirm against the American Heart Association 2023 SAH guideline text",
   "Paediatric use of the adult micrograms/kg/minute range is general practice"
  ]
 }

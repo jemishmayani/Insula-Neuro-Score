@@ -1,5 +1,5 @@
 {
- "summary": "Non-depolarising aminosteroid neuromuscular blocker with the fastest onset of its class. At 1.2 mg/kg it is the usual alternative to suxamethonium for rapid sequence intubation, and sugammadex reverses it at any depth.",
+ "summary": "Rocuronium is a non-depolarising muscle relaxant with the fastest onset of its class. At 1.2 mg/kg it is the usual alternative to suxamethonium for rapid sequence intubation, and sugammadex can reverse it at any depth. At that dose it lasts for about an hour or longer. During this time seizures are hidden and the patient cannot be examined, so record the GCS and pupils first and give enough sedation.",
  "adult": [
   {
    "for": "Rapid sequence intubation",
@@ -75,7 +75,7 @@
   "Ascites may need a larger initial dose for rapid sequence intubation"
  ],
  "pregnancy": [
-  "Use only if clearly needed",
+  "Use it only if it is clearly needed",
   "The label does not recommend it for rapid sequence induction at caesarean section"
  ],
  "lactation": [
@@ -84,47 +84,44 @@
  "moa": "Competes with acetylcholine at nicotinic receptors on the motor end plate, causing flaccid paralysis with no sedation or analgesia. Sugammadex encapsulates it; neostigmine reverses it once recovery has begun.",
  "adverse": {
   "common": [
-   "Local: pain or withdrawal on injection before loss of consciousness",
-   "Cardiovascular: small transient changes in heart rate and blood pressure"
+   "The injection may hurt, or make the arm withdraw, before consciousness is lost.",
+   "Heart rate and blood pressure may change briefly."
   ],
   "serious": [
-   "Immune: anaphylaxis, with cross-reactivity between neuromuscular blockers",
-   "Residual paralysis after extubation, more in older patients",
-   "Awareness if sedation is inadequate",
-   "Long ICU use: myopathy and prolonged weakness, especially with corticosteroids",
-   "Cardiac: QT prolongation reported"
+   "Anaphylaxis can occur, and patients may react to several muscle relaxants.",
+   "Weakness may persist after extubation, more often in older patients.",
+   "The patient may be aware if sedation is too light.",
+   "Long use in intensive care can cause myopathy, above all with corticosteroids.",
+   "Prolongation of the QT interval has been reported."
   ]
  },
  "interactions": [
-  "Chronic phenytoin or carbamazepine: shorter block and higher dose needs, common in neurosurgical patients",
-  "Aminoglycosides, vancomycin, polymyxins and tetracyclines: prolonged block",
-  "Magnesium sulfate: enhanced block",
-  "Volatile anaesthetics: enhanced block",
-  "After suxamethonium: give rocuronium only once suxamethonium recovery has started"
+  "Long-term phenytoin or carbamazepine shortens the block and raises the dose needed. This is common in neurosurgical patients.",
+  "Aminoglycosides, vancomycin, polymyxins, tetracyclines, magnesium and volatile anaesthetics prolong the block.",
+  "After suxamethonium, wait until it has begun to wear off before you give rocuronium."
  ],
  "contra": [
-  "Hypersensitivity to rocuronium or other neuromuscular blockers",
-  "No means to ventilate and secure the airway"
+  "Do not give it to a patient with hypersensitivity to rocuronium or another muscle relaxant.",
+  "Do not give it if you cannot ventilate the patient and secure the airway."
  ],
  "cautions": [
-  "Myasthenia gravis or Lambert-Eaton syndrome: profound sensitivity, use small doses",
-  "Burns, disuse atrophy and denervation: resistance",
-  "Prolonged circulation time (low cardiac output, old age): slower onset; do not repeat too early",
-  "Paralysis abolishes the neurological examination and hides seizures"
+  "Patients with myasthenia gravis or Lambert-Eaton syndrome are extremely sensitive. Use very small doses.",
+  "Patients with burns, disuse atrophy or denervation are resistant.",
+  "In low cardiac output and old age the onset is slower. Do not repeat the dose too early.",
+  "Paralysis removes the neurological examination and hides seizures."
  ],
  "boxed": [],
  "admin": [
-  "IV only; give after loss of consciousness",
-  "Compatible with 0.9% sodium chloride, 5% glucose and Hartmann's up to 5 mg/mL for 24 hours",
-  "Do not mix with alkaline solutions (thiopental); flush lines shared with dexamethasone, furosemide or vancomycin",
-  "Store at 2 to 8 C; once at room temperature, use within 60 days",
-  "Store segregated with a paralysing agent warning label"
+  "Give it IV only, after the patient has lost consciousness.",
+  "It is compatible with sodium chloride 0.9%, glucose 5% and Hartmann's solution, up to 5 mg/mL for 24 hours.",
+  "Do not mix it with alkaline drugs such as thiopental. Flush a line shared with dexamethasone, furosemide or vancomycin.",
+  "Store it at 2 to 8 °C. At room temperature use it within 60 days.",
+  "Keep it apart from other drugs, with a label that warns of paralysis."
  ],
  "monitor": [
-  "Train-of-four (quantitative where available)",
-  "Depth of sedation during paralysis",
-  "Record GCS and pupils before intubation",
-  "Full recovery (train-of-four ratio 0.9 or more) before extubation"
+  "Use a train-of-four monitor, quantitative where available.",
+  "Check the depth of sedation as long as the patient is paralysed.",
+  "Confirm full recovery, with a train-of-four ratio of 0.9 or more, before extubation."
  ],
  "refs": [
   "nmb_roc",

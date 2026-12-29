@@ -1,5 +1,5 @@
 {
- "summary": "Older sodium-channel blocking antiseizure medicine, still widely used in India for status epilepticus and early post-traumatic seizure prophylaxis. Non-linear kinetics, many interactions and IV toxicity need careful dosing and level checks.",
+ "summary": "Phenytoin is an older sodium-channel blocker that remains in wide use in India for status epilepticus and for the prevention of early seizures after head injury. Its metabolism saturates within the usual dose range, so a small increase in dose can cause a large rise in level. It is bound to albumin, and in a patient with low albumin the total level looks lower than the active free level. The IV form can cause hypotension, arrhythmia and tissue damage, so the rate and the vein matter as much as the dose.",
  "adult": [
   {
    "for": "Established status epilepticus",
@@ -70,73 +70,72 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No routine dose change",
-  "Uraemia and low albumin raise the free fraction, so a normal total level may hide toxicity: use free levels"
+  "No routine dose change is needed.",
+  "Uraemia and low albumin raise the free fraction, so a normal total level may hide toxicity. Measure the free level."
  ],
  "hepatic": [
   "Use lower doses and follow free levels",
   "Contraindicated after previous phenytoin liver injury"
  ],
  "pregnancy": [
-  "Higher risk of malformations (fetal hydantoin syndrome, clefts, heart defects) and possible neurodevelopmental effects",
-  "Levels fall: monitor; give vitamin K to the newborn"
+  "The risk of malformations is raised. They include cleft lip, heart defects and the fetal hydantoin syndrome, and development may also be affected.",
+  "Levels fall in pregnancy, so monitor them. Give the newborn vitamin K."
  ],
  "lactation": [
-  "Low amounts in milk; generally compatible",
-  "Watch the infant for drowsiness and poor feeding"
+  "Small amounts enter milk, and breastfeeding is generally compatible.",
+  "Watch the infant for drowsiness and poor feeding."
  ],
  "moa": "Blocks voltage-gated sodium channels in a use-dependent way, stopping rapid repetitive firing. Metabolism saturates in the usual range, so small dose changes can cause large level changes.",
  "adverse": {
   "common": [
-   "Neurological (dose-related): nystagmus, ataxia, dysarthria, sedation",
-   "Gums and skin: gingival overgrowth, hirsutism, coarse facies",
-   "Gastrointestinal: nausea",
-   "Local: pain and phlebitis at the IV site"
+   "Nystagmus, unsteadiness, slurred speech and sedation appear as the level rises.",
+   "Overgrowth of the gums, excess hair and coarse facial features come with long use.",
+   "Nausea is common.",
+   "The infusion can cause pain and phlebitis."
   ],
   "serious": [
-   "Cardiovascular: hypotension, bradycardia and arrhythmia with fast IV infusion",
-   "Local: purple glove syndrome and tissue necrosis after extravasation",
-   "Skin: SJS and TEN (higher risk with HLA-B*1502 and CYP2C9*3), DRESS",
-   "Liver injury and blood dyscrasias",
-   "Bone: osteomalacia; folate deficiency with megaloblastic anaemia",
-   "Toxicity: encephalopathy and paradoxical seizures"
+   "Fast infusion can cause hypotension, bradycardia and arrhythmia.",
+   "Extravasation can cause purple glove syndrome and tissue necrosis.",
+   "Severe skin reactions (Stevens-Johnson syndrome, toxic epidermal necrolysis and DRESS) are more likely with HLA-B*1502 or CYP2C9*3.",
+   "Liver injury and blood disorders can occur.",
+   "Long use can cause osteomalacia, and folate deficiency with megaloblastic anaemia.",
+   "Toxic levels can cause encephalopathy and, paradoxically, seizures."
   ]
  },
  "interactions": [
-  "Strong enzyme inducer: lowers dexamethasone, nimodipine, DOACs, hormonal contraceptives, many chemotherapy and HIV drugs",
-  "Levels raised by amiodarone, fluconazole, isoniazid, omeprazole, cimetidine",
-  "Levels lowered by carbamazepine, rifampicin and chronic alcohol",
-  "Valproate displaces it from albumin: free level rises",
-  "Warfarin: unpredictable INR changes",
-  "Continuous tube feeds reduce absorption of oral suspension: hold feeds around doses"
+  "Phenytoin is a strong enzyme inducer. It lowers levels of dexamethasone, nimodipine, direct oral anticoagulants, hormonal contraceptives, and many chemotherapy and HIV drugs.",
+  "Amiodarone, fluconazole, isoniazid, omeprazole and cimetidine raise its level.",
+  "Carbamazepine, rifampicin and chronic alcohol use lower it.",
+  "Valproate displaces it from albumin, so the free level rises.",
+  "The INR on warfarin changes unpredictably.",
+  "Continuous tube feeding reduces absorption of the suspension. Stop the feed for a time before and after each dose."
  ],
  "contra": [
-  "IV use: sinus bradycardia, SA block, second- or third-degree AV block, Adams-Stokes syndrome",
-  "Hypersensitivity to hydantoins",
-  "Previous phenytoin liver injury",
-  "Use with delavirdine"
+  "Do not give it IV in sinus bradycardia, sinoatrial block, second-degree or third-degree heart block, or Adams-Stokes attacks.",
+  "Do not give it to a patient with hypersensitivity to hydantoins or a previous liver injury from phenytoin.",
+  "Do not combine it with delavirdine."
  ],
  "cautions": [
-  "Heart disease, hypotension and the elderly: infuse slowly",
-  "Asian ancestry, including Indian: consider HLA-B*1502 testing where available",
-  "Porphyria",
-  "Absence seizures: not effective"
+  "In heart disease, hypotension and older age, infuse it slowly.",
+  "People of Asian ancestry, including Indians, may carry HLA-B*1502, which raises the risk of severe skin reactions. Test for it where possible.",
+  "It can precipitate an attack of porphyria.",
+  "It does not work in absence seizures and may make them worse."
  ],
  "boxed": [
   "Hypotension and arrhythmia with fast IV infusion: adults no faster than 50 mg/min",
   "Children no faster than 1 to 3 mg/kg/min or 50 mg/min, whichever is slower; monitor the ECG"
  ],
  "admin": [
-  "Give into a large vein through a large cannula; flush with sodium chloride 0.9% before and after",
-  "Dilute only in sodium chloride 0.9% (precipitates in glucose), at least 5 mg/mL; use an in-line 0.22 to 0.55 micron filter; finish within 1 to 4 hours",
-  "Do not give IM: absorption is erratic and causes necrosis",
-  "Draw a level 1 to 2 hours after a loading dose, and troughs once steady (5 to 7 days)"
+  "Use a large vein and a large cannula, and flush with sodium chloride 0.9% before and after.",
+  "Dilute it only in sodium chloride 0.9%, to at least 5 mg/mL, because it precipitates in glucose. Use an in-line filter of 0.22 to 0.55 micron and finish within 1 to 4 hours.",
+  "Do not give it IM. Absorption is erratic and the muscle may necrose.",
+  "Take a level 1 to 2 hours after a loading dose, and a trough once the level is steady, at 5 to 7 days."
  ],
  "monitor": [
-  "ECG and blood pressure during IV loading",
-  "Total level 10 to 20 mg/L; free level 1 to 2 mg/L when albumin is low, in kidney failure or critical illness",
-  "Infusion site",
-  "Liver function, blood count and rash in the first weeks"
+  "Watch the ECG and blood pressure throughout an IV loading dose.",
+  "Aim for a total level of 10 to 20 mg/L. Aim for a free level of 1 to 2 mg/L when albumin is low, or in kidney failure or critical illness.",
+  "Look at the infusion site often.",
+  "Check liver function, blood count and skin in the first weeks."
  ],
  "refs": [
   "d01_dilantin_inj",

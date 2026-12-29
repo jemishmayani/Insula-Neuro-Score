@@ -1,5 +1,5 @@
 {
- "summary": "Third-generation cephalosporin and the backbone of empirical treatment for community-acquired bacterial meningitis. The meningitic dose is double the usual dose.",
+ "summary": "Ceftriaxone is a third-generation cephalosporin and the basis of treatment for community-acquired bacterial meningitis. The dose for the central nervous system, 2 g every 12 hours, is double the usual one, so write the indication on the prescription. It does not cover Pseudomonas, and is not enough alone for infection after neurosurgery or of a shunt.",
  "adult": [
   {
    "for": "Bacterial meningitis (CNS dose)",
@@ -102,50 +102,48 @@
   "Widely used; no fetal harm shown; avoid near term only if neonatal jaundice is a concern"
  ],
  "lactation": [
-  "Low levels in milk; compatible with breastfeeding"
+  "Levels in milk are low, and it is compatible with breastfeeding"
  ],
  "moa": "Binds penicillin-binding proteins and blocks cell-wall synthesis. Covers pneumococci, meningococci, Haemophilus and many Enterobacterales, and penetrates inflamed meninges. No useful activity against Listeria, Pseudomonas, enterococci or MRSA.",
  "adverse": {
   "common": [
-   "Gastrointestinal: diarrhoea",
-   "Skin: rash",
-   "Laboratory: eosinophilia, raised liver enzymes",
-   "Local: pain at the IM site"
+   "Diarrhoea and rash are common.",
+   "Eosinophils and liver enzymes may rise.",
+   "An IM injection hurts."
   ],
   "serious": [
-   "Anaphylaxis",
-   "Clostridioides difficile infection",
-   "Biliary sludge or pseudolithiasis and rarely renal calcium-ceftriaxone precipitates",
-   "Immune haemolytic anaemia",
-   "Encephalopathy, myoclonus and non-convulsive status epilepticus, mostly in kidney failure"
+   "Anaphylaxis can occur.",
+   "Clostridioides difficile infection can follow.",
+   "Sludge or stones of calcium ceftriaxone may form in the gallbladder and, rarely, in the kidney.",
+   "Immune haemolytic anaemia is rare.",
+   "Encephalopathy, myoclonus and non-convulsive status epilepticus occur, mostly in kidney failure."
   ]
  },
  "interactions": [
-  "Calcium-containing IV fluids: never mix or give at the same time in one line; in adults give sequentially with a flush",
-  "Warfarin: INR may rise"
+  "Never mix it with IV fluids that contain calcium, or run them together in one line. In adults give them one after the other, with a flush between.",
+  "The INR on warfarin may rise."
  ],
  "contra": [
-  "Anaphylaxis to cephalosporins",
-  "Premature neonates up to 41 weeks postmenstrual age",
-  "Jaundiced neonates (bilirubin displacement)",
-  "Neonates 28 days or younger needing IV calcium, including parenteral nutrition"
+  "Do not give it after anaphylaxis to a cephalosporin.",
+  "Do not give it to a premature newborn up to 41 weeks postmenstrual age, or to a newborn with jaundice, because it displaces bilirubin.",
+  "Do not give it to a newborn of 28 days or less who needs IV calcium, including parenteral nutrition."
  ],
  "cautions": [
-  "Severe immediate penicillin allergy",
-  "Not adequate alone for postneurosurgical or shunt infection (no Pseudomonas cover)",
-  "Write the indication on the prescription so the meningitic dose is not halved"
+  "Take care after a severe immediate reaction to penicillin.",
+  "It does not cover Pseudomonas, so do not rely on it alone after neurosurgery or for a shunt.",
+  "Write \"meningitis\" on the prescription, so that nobody halves the dose."
  ],
  "boxed": [],
  "admin": [
-  "IV infusion over 30 minutes; 60 minutes in neonates",
-  "Do not dilute in Ringer's or Hartmann's solution",
-  "IM: may be reconstituted with lidocaine; never give that solution IV"
+  "Infuse it over 30 minutes, and over 60 minutes in newborns.",
+  "Do not dilute it in Ringer's or Hartmann's solution.",
+  "For IM use it may be mixed with lidocaine. Never give that solution IV."
  ],
  "monitor": [
-  "Clinical response, temperature and CSF where indicated",
-  "Blood count and liver tests on long courses",
-  "Mental state in kidney failure",
-  "Abdominal pain on long courses (biliary sludge)"
+  "Follow the clinical response, temperature and, where indicated, the CSF.",
+  "On long courses check blood count and liver tests.",
+  "In kidney failure watch the mental state.",
+  "Abdominal pain on a long course suggests biliary sludge."
  ],
  "refs": [
   "tunkel",

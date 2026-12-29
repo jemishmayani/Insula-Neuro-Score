@@ -70,7 +70,7 @@ M("fludrocortisone", "Fludrocortisone", "Mineralocorticoid (synthetic corticoste
   [("Primary adrenal insufficiency", "0.1 mg orally once daily (label range 0.1 mg three times a week to 0.2 mg daily); guideline starting dose 50–100 micrograms, with no salt restriction"),
    ("If hypertension develops", "Reduce to 0.05 mg daily"),
    ("Salt-losing congenital adrenal hyperplasia", "0.1–0.2 mg daily"),
-   ("Natriuresis and hyponatraemia after aneurysmal SAH", "Mineralocorticoid use is reasonable (AHA/ASA 2023, class 2a); the guideline gives no dose: follow the unit protocol"),
+   ("Natriuresis and hyponatraemia after aneurysmal SAH", "Mineralocorticoid use is reasonable (American Heart Association 2023, class 2a); the guideline gives no dose: follow the unit protocol"),
    ("Neurogenic orthostatic hypotension (off-label)", "0.1–0.2 mg/day; little extra benefit above 0.3 mg/day")],
   ["Systemic fungal infection", "Known hypersensitivity", "Caution: heart failure, hypertension, hypokalaemia"],
   ["Diuretics, amphotericin B and other potassium-wasting drugs: more hypokalaemia", "Digoxin: toxicity if hypokalaemia develops",
@@ -263,7 +263,7 @@ IND = {
 ],
 "fludrocortisone": [
     (ENDO, [("Primary adrenal insufficiency", "with hydrocortisone"), ("Salt-losing congenital adrenal hyperplasia", None)]),
-    (NCC, [("Natriuresis and hyponatraemia after aneurysmal SAH", "AHA/ASA 2023 class 2a; dose by unit protocol"), ("Cerebral salt wasting", "off-label")]),
+    (NCC, [("Natriuresis and hyponatraemia after aneurysmal SAH", "American Heart Association 2023 class 2a; dose by unit protocol"), ("Cerebral salt wasting", "off-label")]),
     (NEURO, [("Neurogenic orthostatic hypotension", "off-label; Parkinson's disease, MSA, autonomic neuropathy")]),
     (CV, [("Recurrent reflex syncope and orthostatic intolerance", "off-label, selected patients")]),
 ],

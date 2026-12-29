@@ -40,16 +40,16 @@
  "paeds": [],
  "paeds_note": "No established paediatric dose.",
  "renal": [
-  "No specific guidance"
+  "There is no specific guidance"
  ],
  "hepatic": [
   "Use with caution; can cause hepatic hypersensitivity"
  ],
  "pregnancy": [
-  "Safety not established"
+  "Safety has not been established"
  ],
  "lactation": [
-  "No data; avoid unless needed"
+  "There are no data, so avoid it unless it is needed"
  ],
  "moa": "Inhibits phosphodiesterase in smooth muscle, raising cyclic AMP and GMP, so arteries dilate directly. The effect lasts only hours.",
  "adverse": {

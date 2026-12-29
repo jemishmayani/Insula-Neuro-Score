@@ -18532,7 +18532,7 @@
     "Infusion site"
    ],
    "special": [
-    "Start aciclovir as soon as encephalitis is suspected; do not wait for imaging or CSF results (IDSA 2008)",
+    "Start aciclovir as soon as encephalitis is suspected; do not wait for imaging or CSF results (Infectious Diseases Society of America 2008)",
     "Never give as a rapid or bolus injection; infuse over at least 1 h with adequate hydration",
     "Weight-based dosing on actual weight in obese patients overdoses and injures the kidneys: use ideal body weight",
     "NICE NG240 advises against routine aciclovir in bacterial meningitis unless herpes simplex encephalitis is strongly suspected"
@@ -18765,14 +18765,14 @@
    "dosing": [
     [
      "Anaphylaxis (adults and children over 12)",
-     "0.5 mg IM (0.5 mL of 1 mg/mL) into the anterolateral mid-thigh; repeat after 5 min if airway, breathing or circulation problems persist (RCUK 2021). US label: 0.3–0.5 mg IM or SC, maximum 0.5 mg per injection, every 5–10 min as needed"
+     "0.5 mg IM (0.5 mL of 1 mg/mL) into the anterolateral mid-thigh; repeat after 5 min if airway, breathing or circulation problems persist (Resuscitation Council UK 2021). US label: 0.3–0.5 mg IM or SC, maximum 0.5 mg per injection, every 5–10 min as needed"
     ],
     [
      "Refractory anaphylaxis",
      "Seek expert help for a low-dose IV infusion (RCUK peripheral protocol: 1 mg in 100 mL 0.9% sodium chloride, start 0.5–1 mL/kg/h and titrate); IV boluses are not recommended unless in cardiac arrest"
     ],
     [
-     "Cardiac arrest (AHA 2025)",
+     "Cardiac arrest (American Heart Association 2025)",
      "1 mg IV every 3–5 min; give as soon as feasible in non-shockable rhythms, and after initial defibrillation attempts have failed in shockable rhythms"
     ],
     [
@@ -18781,7 +18781,7 @@
     ],
     [
      "Bradycardia with haemodynamic compromise after atropine fails",
-     "IV infusion may be considered (AHA 2025, COR 2b); the guideline gives no dose"
+     "IV infusion may be considered (American Heart Association 2025, COR 2b); the guideline gives no dose"
     ]
    ],
    "contra": [
@@ -18809,7 +18809,7 @@
    "special": [
     "Concentration: US and other labels now state strength as mg/mL only; the old ratio 1:1000 equals 1 mg/mL and 1:10,000 equals 0.1 mg/mL. The IM anaphylaxis dose is 0.5 mg of 1 mg/mL; the IV arrest dose is 1 mg",
     "IM injection into the thigh; the US label warns against the buttock and against digits, hands or feet",
-    "IV adrenaline in anaphylaxis should be given only by experienced specialists (RCUK 2021)",
+    "IV adrenaline in anaphylaxis should be given only by experienced specialists (Resuscitation Council UK 2021)",
     "Surviving Sepsis 2021 suggests adrenaline when MAP is inadequate despite noradrenaline and vasopressin, or alone (or dobutamine added to noradrenaline) for septic cardiomyopathy with hypoperfusion",
     "Sulfite content should not stop its use in anaphylaxis or other emergencies (label)"
    ],
@@ -18939,16 +18939,16 @@
      "60 kg or more: 400 mg twice daily; under 60 kg: 15 mg/kg/day in two doses (maximum 800 mg/day); for 8 to 30 days, with meals"
     ],
     [
-     "Neurocysticercosis (IDSA/ASTMH 2017)",
+     "Neurocysticercosis (Infectious Diseases Society of America 2017)",
      "15 mg/kg/day in two doses with food (maximum 1200 mg/day) for 10 to 14 days"
     ],
     [
      "More than 2 viable parenchymal cysts",
-     "Albendazole with praziquantel 50 mg/kg/day for 10 to 14 days (IDSA/ASTMH 2017)"
+     "Albendazole with praziquantel 50 mg/kg/day for 10 to 14 days (Infectious Diseases Society of America 2017)"
     ],
     [
      "Corticosteroids",
-     "Start adjunctive corticosteroids before antiparasitic drugs (IDSA/ASTMH 2017)"
+     "Start adjunctive corticosteroids before antiparasitic drugs (Infectious Diseases Society of America 2017)"
     ]
    ],
    "contra": [
@@ -18972,9 +18972,9 @@
     "Pregnancy test before starting"
    ],
    "special": [
-    "Do not give antiparasitic drugs with untreated hydrocephalus or diffuse cerebral oedema; manage raised pressure first (IDSA/ASTMH 2017)",
-    "Calcified lesions alone need symptomatic treatment, not antiparasitic drugs (IDSA/ASTMH 2017)",
-    "Screen for latent TB and screen or treat for Strongyloides before prolonged steroids (IDSA/ASTMH 2017)",
+    "Do not give antiparasitic drugs with untreated hydrocephalus or diffuse cerebral oedema; manage raised pressure first (Infectious Diseases Society of America 2017)",
+    "Calcified lesions alone need symptomatic treatment, not antiparasitic drugs (Infectious Diseases Society of America 2017)",
+    "Screen for latent TB and screen or treat for Strongyloides before prolonged steroids (Infectious Diseases Society of America 2017)",
     "Intraocular cysts are treated surgically: retinal lesions can be damaged by treatment",
     "Contraception during and for 1 month after treatment"
    ],
@@ -20669,7 +20669,7 @@
      "items": [
       {
        "text": "Intracranial haemorrhage on apixaban",
-       "note": "andexanet, or PCC (NCS 2016)"
+       "note": "andexanet, or PCC (Neurocritical Care Society 2016)"
       }
      ]
     }
@@ -20712,7 +20712,7 @@
     "Anti-Xa level calibrated for apixaban where available (general teaching; routine clotting tests are unreliable)"
    ],
    "special": [
-    "Reversal: andexanet alfa is licensed (see its page); PCC may be considered though not studied in trials (label). NCS 2016: activated charcoal if taken within 2 h, then a specific agent or 4-factor or activated PCC 50 units/kg",
+    "Reversal: andexanet alfa is licensed (see its page); PCC may be considered though not studied in trials (label). Neurocritical Care Society 2016: activated charcoal if taken within 2 h, then a specific agent or 4-factor or activated PCC 50 units/kg",
     "Enzyme-inducing antiseizure drugs (phenytoin, carbamazepine, phenobarbital) make it unreliable: choose another anticoagulant or antiseizure drug (from the label's interaction advice)",
     "Fresh frozen plasma is not recommended for reversal of direct oral anticoagulants (Canadian Blood Services)"
    ],
@@ -20884,7 +20884,7 @@
    "dosing": [
     [
      "Prevention of postoperative nausea and vomiting",
-     "40 mg within 3 hours before induction"
+     "40 mg within 3 hours before induction. The 2020 consensus guideline on postoperative nausea and vomiting also lists 80 mg"
     ],
     [
      "Prevention of chemotherapy-induced nausea and vomiting",
@@ -21391,7 +21391,7 @@
       },
       {
        "text": "Aneurysmal SAH",
-       "note": "routine use to prevent vasospasm not recommended (AHA 2023)"
+       "note": "routine use to prevent vasospasm not recommended (American Heart Association 2023)"
       }
      ]
     },
@@ -21456,7 +21456,7 @@
    ],
    "special": [
     "Weigh the 80 mg dose in patients with a previous haemorrhagic stroke (label caution from SPARCL)",
-    "Aneurysmal SAH: routine statins to prevent vasospasm or delayed cerebral ischaemia are not recommended (AHA 2023); continue a statin the patient already takes for another reason",
+    "Aneurysmal SAH: routine statins to prevent vasospasm or delayed cerebral ischaemia are not recommended (American Heart Association 2023); continue a statin the patient already takes for another reason",
     "NICE advises against starting a statin immediately in acute stroke but continuing one already prescribed",
     "Check for interacting antibiotics and antifungals during admissions"
    ],
@@ -25926,7 +25926,7 @@
     "Bradycardia and hypotension (uncommon)"
    ],
    "monitor": [
-    "Train-of-four as part of a broader clinical assessment (SCCM)",
+    "Train-of-four as part of a broader clinical assessment (Society of Critical Care Medicine)",
     "Deep sedation and analgesia before and during paralysis",
     "Eye care (lubrication and lid closure)"
    ],
@@ -25934,7 +25934,7 @@
     "Hemiparesis or paraparesis: resistance in the affected limbs; monitor a non-paretic limb (important after stroke or spinal cord injury)",
     "Burns: resistance; higher doses may be needed",
     "Laudanosine levels are higher in kidney or liver failure with prolonged use; it caused seizures in animals",
-    "Stop neuromuscular blockers before clinical brain death testing (SCCM)"
+    "Stop neuromuscular blockers before clinical brain death testing (Society of Critical Care Medicine)"
    ],
    "refs": [
     "nmb_cis",
@@ -27586,7 +27586,7 @@
     "The commonest error is confusing million IU, mg CBA and mg colistimethate sodium; the same number means very different doses",
     "Polymyxin B is preferred over colistin for systemic therapy where available, because it needs no prodrug conversion and causes less kidney injury; colistin is preferred for lower urinary tract infection",
     "For invasive carbapenem-resistant Enterobacterales infection, give a polymyxin with at least one other active agent",
-    "Systemic colistin penetrates CSF poorly; the IDSA 2017 guideline recommends IV plus intraventricular colistimethate or polymyxin B for carbapenem-resistant Acinetobacter ventriculitis",
+    "Systemic colistin penetrates CSF poorly; the Infectious Diseases Society of America 2017 guideline recommends IV plus intraventricular colistimethate or polymyxin B for carbapenem-resistant Acinetobacter ventriculitis",
     "Use only preservative-free preparations for intraventricular doses, prepared and given under specialist microbiology advice",
     "Calculate kidney function from adjusted body weight in obesity; the US label doses by ideal body weight"
    ],
@@ -27784,7 +27784,7 @@
      "items": [
       {
        "text": "Bleeding after thrombolysis",
-       "note": "10 units (NCS 2016)"
+       "note": "10 units (Neurocritical Care Society 2016)"
       }
      ]
     },
@@ -27808,7 +27808,7 @@
      "About 1 unit per 10 kg as a first dose"
     ],
     [
-     "Thrombolysis-associated ICH (NCS 2016)",
+     "Thrombolysis-associated ICH (Neurocritical Care Society 2016)",
      "Cryoprecipitate 10 units, or an antifibrinolytic (summarised from secondary sources)"
     ]
    ],
@@ -27829,7 +27829,7 @@
    ],
    "special": [
     "Where available, fibrinogen concentrate is preferred over cryoprecipitate for acquired hypofibrinogenaemia in Canada (Canadian Blood Services)",
-    "Check fibrinogen early after alteplase or tenecteplase if bleeding occurs (general teaching consistent with NCS 2016)"
+    "Check fibrinogen early after alteplase or tenecteplase if bleeding occurs (general teaching consistent with Neurocritical Care Society 2016)"
    ],
    "refs": [
     "r3a_nice_ng24",
@@ -28410,7 +28410,7 @@
      "Stop 1–2 days before if CrCl is 50 mL/min or more, 3–5 days before if below 50; longer before major surgery, spinal puncture or catheter placement"
     ],
     [
-     "Intracranial haemorrhage (NCS 2016)",
+     "Intracranial haemorrhage (Neurocritical Care Society 2016)",
      "Idarucizumab 5 g IV; activated charcoal if taken within 2 h; consider haemodialysis"
     ]
    ],
@@ -31008,7 +31008,7 @@
     ],
     [
      "Bradycardia with haemodynamic compromise after atropine fails",
-     "IV infusion may be considered (AHA 2025, COR 2b); the guideline gives no dose"
+     "IV infusion may be considered (American Heart Association 2025, COR 2b); the guideline gives no dose"
     ],
     [
      "Septic shock",
@@ -31942,7 +31942,7 @@
      "items": [
       {
        "text": "VTE prophylaxis after craniotomy and brain tumour surgery",
-       "note": "within 24 h after surgery with compression devices (NCS 2016)"
+       "note": "within 24 h after surgery with compression devices (Neurocritical Care Society 2016)"
       },
       {
        "text": "VTE prophylaxis after ICH and TBI",
@@ -32014,7 +32014,7 @@
      "40 mg SC once daily"
     ],
     [
-     "Neurosurgical and brain haemorrhage timing (NCS 2016)",
+     "Neurosurgical and brain haemorrhage timing (Neurocritical Care Society 2016)",
      "Elective craniotomy: start within 24 h after surgery with compression devices; ICH: 24–48 h from onset once the haematoma is stable; spinal cord injury: once bleeding is controlled, within 72 h of injury"
     ],
     [
@@ -32058,7 +32058,7 @@
     "Anti-Xa levels in kidney impairment, extremes of weight, pregnancy or bleeding; aPTT and PT are not useful"
    ],
    "special": [
-    "Protamine reverses enoxaparin only partly (CHEST 2012: 1 mg per 100 anti-Xa units if given within 8 h, maximum single dose 50 mg)",
+    "Protamine reverses enoxaparin only partly (American College of Chest Physicians 2012: 1 mg per 100 anti-Xa units if given within 8 h, maximum single dose 50 mg)",
     "Exposure is higher in women under 45 kg and men under 57 kg on prophylactic doses: watch for bleeding",
     "Older patients bleed more on treatment doses",
     "Valve thrombosis has been reported in pregnant women with mechanical heart valves",
@@ -32506,7 +32506,7 @@
      "140 mg SC once monthly"
     ],
     [
-     "When to start (AHS 2021)",
+     "When to start (American Headache Society 2021)",
      "After inability to tolerate, or inadequate response to, at least 8-week trials of 2 or more established oral preventives (topiramate, valproate, a beta-blocker, a tricyclic, an SNRI or other Level A or B treatments)"
     ],
     [
@@ -32675,7 +32675,7 @@
      "items": [
       {
        "text": "Gastric feeding intolerance",
-       "note": "prokinetic, off-label; first-line per ESPEN 2023"
+       "note": "prokinetic, off-label; first-line per European Society for Clinical Nutrition and Metabolism 2023"
       }
      ]
     },
@@ -32691,7 +32691,7 @@
    ],
    "dosing": [
     [
-     "Prokinetic (ESPEN 2023)",
+     "Prokinetic (European Society for Clinical Nutrition and Metabolism 2023)",
      "100–250 mg IV three times a day for 24–48 h; stop after 3 days because of tachyphylaxis"
     ],
     [
@@ -32730,7 +32730,7 @@
     "Levels of interacting antiseizure drugs"
    ],
    "special": [
-    "ESPEN 2023 recommends IV erythromycin as first-line prokinetic (grade B) and IV metoclopramide or the combination as an option; consider post-pyloric feeding if intolerance persists",
+    "European Society for Clinical Nutrition and Metabolism 2023 recommends IV erythromycin as first-line prokinetic (grade B) and IV metoclopramide or the combination as an option; consider post-pyloric feeding if intolerance persists",
     "Raises carbamazepine and other antiseizure drug levels and midazolam exposure: relevant in neuro ICU",
     "Using an antibiotic as a prokinetic adds to resistance pressure: keep courses short (general teaching)",
     "May worsen myasthenia gravis (label precaution)"
@@ -32977,7 +32977,7 @@
     "Glucose in fasting or diabetic patients"
    ],
    "special": [
-    "The AHA 2026 ICH guideline sets a systolic target of 130–140 mmHg but names no preferred drug; esmolol is an option where a very short-acting agent is wanted",
+    "The American Heart Association 2026 ICH guideline sets a systolic target of 130–140 mmHg but names no preferred drug; esmolol is an option where a very short-acting agent is wanted",
     "Hypotension usually reverses within 30 min of reducing or stopping the infusion",
     "Avoid small veins and butterfly needles"
    ],
@@ -33170,7 +33170,7 @@
      "25 mg/kg once daily for 60 days, then 15 mg/kg once daily"
     ],
     [
-     "Daily by weight (ATS/CDC/IDSA 2016)",
+     "Daily by weight (ATS/CDC/Infectious Diseases Society of America 2016)",
      "40 to 55 kg: 800 mg; 56 to 75 kg: 1200 mg; 76 to 90 kg: 1600 mg"
     ],
     [
@@ -34812,7 +34812,7 @@
      "items": [
       {
        "text": "Natriuresis and hyponatraemia after aneurysmal SAH",
-       "note": "AHA/ASA 2023 class 2a; dose by unit protocol"
+       "note": "American Heart Association 2023 class 2a; dose by unit protocol"
       },
       {
        "text": "Cerebral salt wasting",
@@ -34854,7 +34854,7 @@
     ],
     [
      "Natriuresis and hyponatraemia after aneurysmal SAH",
-     "Mineralocorticoid use is reasonable (AHA/ASA 2023, class 2a); the guideline gives no dose: follow the unit protocol"
+     "Mineralocorticoid use is reasonable (American Heart Association 2023, class 2a); the guideline gives no dose: follow the unit protocol"
     ],
     [
      "Neurogenic orthostatic hypotension (off-label)",
@@ -35806,7 +35806,7 @@
     "Observations during transfusion per local policy"
    ],
    "special": [
-    "Warfarin-associated intracranial haemorrhage: PCC with IV vitamin K is preferred; plasma only when PCC is unavailable or contraindicated (NCS 2016; Canadian Blood Services)",
+    "Warfarin-associated intracranial haemorrhage: PCC with IV vitamin K is preferred; plasma only when PCC is unavailable or contraindicated (Neurocritical Care Society 2016; Canadian Blood Services)",
     "Thawing takes time: request early when massive transfusion is likely (general teaching)"
    ],
    "refs": [
@@ -36272,7 +36272,7 @@
      "300 mg SC (three 100 mg injections) at the start of the cluster period, then monthly until the end of the cluster period"
     ],
     [
-     "When to start (AHS 2021)",
+     "When to start (American Headache Society 2021)",
      "Migraine: after inability to tolerate, or inadequate response to, at least 8-week trials of 2 or more established oral preventives"
     ],
     [
@@ -37298,7 +37298,7 @@
      "items": [
       {
        "text": "Short-term treatment of distressing agitation in delirium",
-       "note": "not routine (PADIS 2018)"
+       "note": "not routine (PADIS guideline 2018)"
       }
      ]
     },
@@ -37393,7 +37393,7 @@
     "Delirium screening (CAM-ICU or ICDSC) to judge whether it is still needed"
    ],
    "special": [
-    "PADIS 2018 suggests not routinely using haloperidol or an atypical antipsychotic to treat or to prevent delirium in critically ill adults; look first for causes (pain, hypoxia, drugs, withdrawal, sleep loss)",
+    "PADIS guideline 2018 suggests not routinely using haloperidol or an atypical antipsychotic to treat or to prevent delirium in critically ill adults; look first for causes (pain, hypoxia, drugs, withdrawal, sleep loss)",
     "If used for distressing agitation, use the lowest dose for the shortest time and stop once symptoms settle; do not continue it to the ward or after discharge without a reason",
     "Increased mortality in older people with dementia-related psychosis (boxed warning)",
     "Contraindicated in Parkinson's disease and dementia with Lewy bodies (label)",
@@ -37476,11 +37476,11 @@
      "items": [
       {
        "text": "VTE prophylaxis after craniotomy, ICH and TBI",
-       "note": "with compression devices; timing by NCS 2016"
+       "note": "with compression devices; timing by Neurocritical Care Society 2016"
       },
       {
        "text": "VTE prophylaxis in aneurysmal SAH",
-       "note": "UFH preferred, at least 24 h after the aneurysm is secured (NCS 2016)"
+       "note": "UFH preferred, at least 24 h after the aneurysm is secured (Neurocritical Care Society 2016)"
       },
       {
        "text": "VTE prophylaxis after spinal cord injury",
@@ -37552,11 +37552,11 @@
      "5,000 units deep SC every 8–12 h; the label surgical regimen gives the first dose 2 h before surgery and continues for 7 days"
     ],
     [
-     "Neurosurgical and brain haemorrhage timing (NCS 2016)",
+     "Neurosurgical and brain haemorrhage timing (Neurocritical Care Society 2016)",
      "Elective craniotomy: start within 24 h after surgery with compression devices; ICH: 24–48 h from onset once the haematoma is stable and no coagulopathy; aSAH: at least 24 h after the aneurysm is secured"
     ],
     [
-     "VTE treatment, weight-based IV (CHEST 2012)",
+     "VTE treatment, weight-based IV (American College of Chest Physicians 2012)",
      "80 units/kg IV bolus, then 18 units/kg/h; adjust to aPTT or anti-Xa by local nomogram"
     ],
     [
@@ -37564,7 +37564,7 @@
      "5,000 units IV bolus, then 20,000–40,000 units per 24 h, adjusted to aPTT"
     ],
     [
-     "Weight-adjusted SC treatment (CHEST 2012)",
+     "Weight-adjusted SC treatment (American College of Chest Physicians 2012)",
      "333 units/kg SC, then 250 units/kg SC twice daily"
     ],
     [
@@ -37599,7 +37599,7 @@
     "Potassium in patients at risk of hyperkalaemia"
    ],
    "special": [
-    "Protamine reverses heparin: about 1 mg per 100 units given in the previous hours (CHEST 2012)",
+    "Protamine reverses heparin: about 1 mg per 100 units given in the previous hours (American College of Chest Physicians 2012)",
     "Low-dose SC prophylaxis usually needs no aPTT monitoring; the therapeutic aPTT range should be calibrated locally to anti-Xa 0.3–0.7 units/mL",
     "Several vial strengths (1,000, 5,000 and 10,000 units/mL) look alike; fatal errors have occurred, including confusion with catheter lock flush",
     "BTF advises LMWH or low-dose UFH with mechanical prophylaxis after severe TBI once the brain injury is stable, accepting a risk of haemorrhage expansion; it gives no preferred agent, dose or timing",
@@ -39807,7 +39807,7 @@
     ],
     [
      "Tuberculous meningitis regimen",
-     "2 months of isoniazid, rifampicin, pyrazinamide and ethambutol, then isoniazid and rifampicin for a further 7 to 10 months (ATS/CDC/IDSA 2016); the ICMR workflow advises 2 months of four drugs then 10 months of isoniazid, rifampicin and pyrazinamide"
+     "2 months of isoniazid, rifampicin, pyrazinamide and ethambutol, then isoniazid and rifampicin for a further 7 to 10 months (ATS/CDC/Infectious Diseases Society of America 2016); the ICMR workflow advises 2 months of four drugs then 10 months of isoniazid, rifampicin and pyrazinamide"
     ],
     [
      "Corticosteroids",
@@ -43229,7 +43229,7 @@
       },
       {
        "text": "Aneurysmal SAH",
-       "note": "routine IV magnesium to prevent DCI not recommended (AHA 2023)"
+       "note": "routine IV magnesium to prevent DCI not recommended (American Heart Association 2023)"
       }
      ]
     },
@@ -47229,7 +47229,7 @@
       },
       {
        "text": "Mean arterial pressure augmentation after acute spinal cord injury and neurogenic shock",
-       "note": "MAP 85–90 mmHg for 7 days (AANS/CNS 2013)"
+       "note": "MAP 85–90 mmHg for 7 days (American neurosurgical societies 2013)"
       },
       {
        "text": "Induced hypertension for symptomatic delayed cerebral ischaemia after SAH",
@@ -47279,11 +47279,11 @@
     ],
     [
      "Acute spinal cord injury",
-     "Titrate to MAP 85–90 mmHg for the first 7 days (AANS/CNS 2013, Level III); the 2024 AO Spine guideline suggests at least 75–80 mmHg and not above 90–95 mmHg for 3–7 days"
+     "Titrate to MAP 85–90 mmHg for the first 7 days (American neurosurgical societies 2013, Level III); the 2024 AO Spine guideline suggests at least 75–80 mmHg and not above 90–95 mmHg for 3–7 days"
     ],
     [
      "Symptomatic delayed cerebral ischaemia after SAH (off-label)",
-     "Raising blood pressure can be beneficial (AHA 2023, no target set); prophylactic haemodynamic augmentation and hypervolaemia should not be used"
+     "Raising blood pressure can be beneficial (American Heart Association 2023, no target set); prophylactic haemodynamic augmentation and hypervolaemia should not be used"
     ],
     [
      "Extravasation",
@@ -51077,7 +51077,7 @@
     "Electrolytes (sodium load)"
    ],
    "special": [
-    "Not among the recommended agents for meningitis or ventriculitis in the IDSA 2017 guideline: use cefepime, ceftazidime or meropenem for CNS infection",
+    "Not among the recommended agents for meningitis or ventriculitis in the Infectious Diseases Society of America 2017 guideline: use cefepime, ceftazidime or meropenem for CNS infection",
     "Very widely used in Indian hospitals; choose according to the local antibiogram"
    ],
    "refs": [
@@ -51128,7 +51128,7 @@
       },
       {
        "text": "Antiplatelet-associated ICH needing neurosurgery",
-       "note": "may be considered (NCS 2016)"
+       "note": "may be considered (Neurocritical Care Society 2016)"
       }
      ]
     },
@@ -51204,7 +51204,7 @@
     "Temperature and observations during transfusion"
    ],
    "special": [
-    "Antiplatelet-associated intracranial haemorrhage: NCS 2016 supports platelet transfusion mainly for patients going to neurosurgery (summarised from secondary sources); the PATCH trial (2016) found worse outcomes with routine platelet transfusion in antiplatelet-associated ICH not needing surgery (general teaching; trial not read for this page)",
+    "Antiplatelet-associated intracranial haemorrhage: Neurocritical Care Society 2016 supports platelet transfusion mainly for patients going to neurosurgery (summarised from secondary sources); the PATCH trial (2016) found worse outcomes with routine platelet transfusion in antiplatelet-associated ICH not needing surgery (general teaching; trial not read for this page)",
     "Platelet transfusion is not expected to reverse ticagrelor (label)"
    ],
    "refs": [
@@ -51949,7 +51949,7 @@
    "special": [
     "Contraindicated after TIA or stroke: in its pivotal trial patients with prior stroke had more intracranial bleeding (boxed warning basis)",
     "Generally not recommended at age 75 or over, except with diabetes or prior MI (boxed)",
-    "No reversal agent; in antiplatelet-associated ICH needing surgery, platelet transfusion may be considered (NCS 2016, summarised from secondary sources)"
+    "No reversal agent; in antiplatelet-associated ICH needing surgery, platelet transfusion may be considered (Neurocritical Care Society 2016, summarised from secondary sources)"
    ],
    "refs": [
     "r3a_effient",
@@ -52018,7 +52018,7 @@
    ],
    "dosing": [
     [
-     "Neurocysticercosis (IDSA/ASTMH 2017)",
+     "Neurocysticercosis (Infectious Diseases Society of America 2017)",
      "50 mg/kg/day with albendazole 15 mg/kg/day for 10 to 14 days, for more than 2 viable parenchymal cysts"
     ],
     [
@@ -52522,7 +52522,7 @@
       },
       {
        "text": "Essential tremor",
-       "note": "off-label; Level A evidence (AAN 2011)"
+       "note": "off-label; Level A evidence (American Academy of Neurology 2011)"
       }
      ]
     }
@@ -53482,7 +53482,7 @@
      "Up to 1.5 g/day if under 50 kg; up to 2 g/day if over 50 kg, for the first 2 months"
     ],
     [
-     "Daily by weight (ATS/CDC/IDSA 2016)",
+     "Daily by weight (ATS/CDC/Infectious Diseases Society of America 2016)",
      "40 to 55 kg: 1000 mg; 56 to 75 kg: 1500 mg; 76 to 90 kg: 2000 mg"
     ],
     [
@@ -53908,7 +53908,7 @@
      "items": [
       {
        "text": "Delirium with agitation in critically ill adults",
-       "note": "off-label; not routine (PADIS 2018)"
+       "note": "off-label; not routine (PADIS guideline 2018)"
       }
      ]
     },
@@ -53995,7 +53995,7 @@
     "Glucose and bowel function"
    ],
    "special": [
-    "In the Devlin pilot trial, quetiapine with as-needed haloperidol shortened time to first delirium resolution compared with placebo; PADIS 2018 still suggests against routine antipsychotics to treat delirium",
+    "In the Devlin pilot trial, quetiapine with as-needed haloperidol shortened time to first delirium resolution compared with placebo; PADIS guideline 2018 still suggests against routine antipsychotics to treat delirium",
     "Boxed warning: increased mortality in older people with dementia-related psychosis; also suicidality in young people treated for depression",
     "Review the need daily and stop before ICU discharge when the delirium has resolved, to avoid long-term use",
     "Often chosen over haloperidol in patients with Parkinson's disease or Lewy body dementia, though it still worsens confusion and causes falls"
@@ -55242,7 +55242,7 @@
      "items": [
       {
        "text": "Intracranial haemorrhage on rivaroxaban",
-       "note": "andexanet, or PCC (NCS 2016)"
+       "note": "andexanet, or PCC (Neurocritical Care Society 2016)"
       }
      ]
     }
@@ -55292,7 +55292,7 @@
    ],
    "special": [
     "The 2026 US label states no specific reversal agent is available and protamine and vitamin K are not expected to work; andexanet alfa is licensed for apixaban and rivaroxaban reversal in its own label (see the andexanet page)",
-    "NCS 2016 for intracranial haemorrhage: activated charcoal within 2 h of a dose, then 4-factor or activated PCC 50 units/kg if a specific agent is unavailable",
+    "Neurocritical Care Society 2016 for intracranial haemorrhage: activated charcoal within 2 h of a dose, then 4-factor or activated PCC 50 units/kg if a specific agent is unavailable",
     "Neurosurgical bleeding-risk procedures usually need a longer interval than the label minimum of 24 h (general teaching; follow local protocol)"
    ],
    "refs": [
@@ -59130,11 +59130,11 @@
    ],
    "dosing": [
     [
-     "Oral (EMA 2013)",
+     "Oral (European Medicines Agency 2013)",
      "8 mg every 12 h (maximum 16 mg/day) for no more than 7 consecutive days"
     ],
     [
-     "IM (EMA 2013)",
+     "IM (European Medicines Agency 2013)",
      "4 mg every 12 h (maximum 8 mg/day) for no more than 5 consecutive days"
     ],
     [
@@ -59179,7 +59179,7 @@
    "alerts": [
     {
      "type": "pregnancy",
-     "text": "Contraindicated throughout pregnancy, during breastfeeding and in women of childbearing potential not using contraception, because a metabolite causes aneuploidy (EMA 2013)."
+     "text": "Contraindicated throughout pregnancy, during breastfeeding and in women of childbearing potential not using contraception, because a metabolite causes aneuploidy (European Medicines Agency 2013)."
     }
    ],
    "family": "neuropathic",
@@ -59413,7 +59413,7 @@
    "special": [
     "Do not start in patients likely to need urgent CABG; manage bleeding without stopping it where possible, because stopping raises cardiovascular risk (boxed)",
     "Enzyme-inducing antiseizure drugs make it unreliable (label interaction)",
-    "No reversal agent is approved in the label; NCS 2016 suggests platelet transfusion for antiplatelet-associated ICH needing neurosurgery and desmopressin 0.4 mcg/kg (summarised from secondary sources; confirm the guideline wording)"
+    "No reversal agent is approved in the label; Neurocritical Care Society 2016 suggests platelet transfusion for antiplatelet-associated ICH needing neurosurgery and desmopressin 0.4 mcg/kg (summarised from secondary sources; confirm the guideline wording)"
    ],
    "refs": [
     "r3a_brilinta",
@@ -59984,11 +59984,11 @@
      "150–450 mg/day orally in 3 divided doses, after meals with a glass of water"
     ],
     [
-     "Moderate renal or hepatic impairment (EMA 2012)",
+     "Moderate renal or hepatic impairment (European Medicines Agency 2012)",
      "Individual titration with close monitoring of the patient and kidney function"
     ],
     [
-     "Severe renal or hepatic impairment (EMA 2012)",
+     "Severe renal or hepatic impairment (European Medicines Agency 2012)",
      "Not recommended"
     ]
    ],
@@ -61099,7 +61099,7 @@
    ],
    "special": [
     "Infuse each dose over at least 60 min; slow the rate if flushing occurs (the infusion reaction is not an allergy and is not a boxed warning)",
-    "The 2020 consensus moved serious MRSA infection to AUC-guided dosing but did not set CNS targets; the IDSA 2017 ventriculitis guideline still uses a trough of 15–20 mg/L",
+    "The 2020 consensus moved serious MRSA infection to AUC-guided dosing but did not set CNS targets; the Infectious Diseases Society of America 2017 ventriculitis guideline still uses a trough of 15–20 mg/L",
     "Routine vancomycin prophylaxis is not recommended; reserve it for MRSA carriers or life-threatening beta-lactam allergy",
     "Intraventricular dosing is specialist-only and is not given here"
    ],
@@ -61215,7 +61215,7 @@
     ],
     [
      "Cardiac arrest",
-     "Not recommended as a substitute for adrenaline, alone or combined with it (AHA 2025)"
+     "Not recommended as a substitute for adrenaline, alone or combined with it (American Heart Association 2025)"
     ]
    ],
    "contra": [
@@ -61388,7 +61388,7 @@
     "Myasthenia gravis and Lambert–Eaton syndrome: small doses may have profound effects",
     "Liver disease (cirrhosis, cholestasis) prolongs recovery",
     "In ICU, prefer the shortest course and daily review; organ-independent cisatracurium is often preferred for long infusions",
-    "Stop neuromuscular blockers before clinical brain death testing (SCCM)"
+    "Stop neuromuscular blockers before clinical brain death testing (Society of Critical Care Medicine)"
    ],
    "refs": [
     "nmb_vec",
@@ -62085,10 +62085,10 @@
    "monitor": [
     "Liver tests at baseline, weekly for the first month, then monthly",
     "Potassium, magnesium and calcium; ECG if QT risk",
-    "Trough levels where available (IDSA 2016 suggests therapeutic drug monitoring)"
+    "Trough levels where available (Infectious Diseases Society of America 2016 suggests therapeutic drug monitoring)"
    ],
    "special": [
-    "The IDSA 2016 guideline recommends voriconazole as primary therapy for CNS aspergillosis",
+    "The Infectious Diseases Society of America 2016 guideline recommends voriconazole as primary therapy for CNS aspergillosis",
     "Phenobarbital and carbamazepine, common in neurosurgical and epilepsy patients, are contraindicated with voriconazole; levetiracetam avoids the interaction (general teaching)",
     "Not active against Mucorales: rhino-orbito-cerebral mucormycosis needs liposomal amphotericin B"
    ],
@@ -62191,7 +62191,7 @@
       },
       {
        "text": "Intracranial haemorrhage on warfarin",
-       "note": "reverse with vitamin K and PCC (NCS 2016)"
+       "note": "reverse with vitamin K and PCC (Neurocritical Care Society 2016)"
       }
      ]
     }
@@ -62210,7 +62210,7 @@
      "Check the INR immediately before any procedure; weigh the risk of stopping against the bleeding risk"
     ],
     [
-     "Intracranial haemorrhage (AHA 2026)",
+     "Intracranial haemorrhage (American Heart Association 2026)",
      "Stop warfarin. INR 2.0 or more: 4-factor PCC, preferred over fresh frozen plasma, then vitamin K 10 mg IV. INR 1.3–1.9: PCC may be reasonable"
     ]
    ],

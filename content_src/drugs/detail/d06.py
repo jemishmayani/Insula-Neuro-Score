@@ -51,7 +51,7 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Safety and efficacy in children are not established.",
-        "renal": ["No dose change needed"],
+        "renal": ["No dose change is needed"],
         "hepatic": ["Child-Pugh A: no change", "Child-Pugh B (SC): start 0.3 mg twice daily, maximum 0.6 mg twice daily", "Child-Pugh B (depot): acromegaly 20 mg, maximum 40 mg; Cushing's 10 mg, maximum 20 mg every 4 weeks", "Child-Pugh C: avoid"],
         "pregnancy": ["Human data are insufficient; developmental delay in rabbits", "Fertility may improve with cortisol control: advise contraception"],
         "lactation": ["No human data; passes into rat milk; weigh benefit against risk"],
@@ -112,7 +112,7 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Safety and efficacy in children are not established.",
-        "renal": ["No dose change needed", "Urine free cortisol is harder to interpret in moderate to severe impairment"],
+        "renal": ["No dose change is needed", "Urine free cortisol is harder to interpret in moderate to severe impairment"],
         "hepatic": ["Child-Pugh A: no change", "Child-Pugh B: start 1 mg twice daily", "Child-Pugh C: start 1 mg once daily in the evening", "Monitor cortisol more often"],
         "pregnancy": ["No human data; embryo-fetal harm in animals at high exposure", "Untreated Cushing's syndrome itself carries maternal and fetal risk"],
         "lactation": ["Do not breastfeed during treatment and for 1 week after the last dose"],
@@ -152,7 +152,7 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change needed"],
+        "renal": ["No dose change is needed"],
         "hepatic": ["No dose change needed; titrate by thyroid tests"],
         "pregnancy": ["Continue; requirement usually rises", "Check TSH and free T4 when pregnancy is confirmed and at least each trimester"],
         "lactation": ["Passes into milk in small amounts; no harm reported; continue"],
@@ -191,7 +191,7 @@ DETAIL = {
         ],
         "paeds_note": "Not recommended in premature infants or neonates by the label.",
         "renal": ["Give a normal first dose, then:", "CrCl 35 to 54 mL/min: full dose, at least 8-hourly", "CrCl 11 to 34 mL/min: half dose every 12 hours", "CrCl 10 mL/min or less: half dose every 18 to 24 hours", "Prophylaxis: single dose unchanged; lengthen the redosing interval"],
-        "hepatic": ["No dose change needed"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["Widely used, including at caesarean section; no fetal harm shown"],
         "lactation": ["Very low levels in milk; compatible with breastfeeding"],
         "moa": "Binds penicillin-binding proteins and blocks cell-wall synthesis, killing the bacteria. Covers MSSA and streptococci; not MRSA, enterococci or most Gram-negative hospital organisms.",
@@ -209,7 +209,7 @@ DETAIL = {
         "check": ["2 g every 8 hours for MSSA bacteraemia rests on clinical practice, not the label"],
     },
     "ceftriaxone": {
-        "summary": "Third-generation cephalosporin and the backbone of empirical treatment for community-acquired bacterial meningitis. The meningitic dose is double the usual dose.",
+        "summary": "Ceftriaxone is a third-generation cephalosporin and the basis of treatment for community-acquired bacterial meningitis. The dose for the central nervous system, 2 g every 12 hours, is double the usual one, so write the indication on the prescription. It does not cover Pseudomonas, and is not enough alone for infection after neurosurgery or of a shunt.",
         "adult": [
             {"for": "Bacterial meningitis (CNS dose)", "routes": [
                 {"route": "IV", "lines": ["2 g IV every 12 hours (4 g a day)", "Add vancomycin where penicillin-resistant pneumococci are a concern", "Add ampicillin or amoxicillin if over 50 or immunocompromised (Listeria)", "Usual course 7 to 14 days by organism"]},
@@ -239,18 +239,48 @@ DETAIL = {
         "renal": ["No change in kidney failure alone", "Severe kidney impairment: neurotoxicity reported; consider dose reduction", "Not removed by dialysis; no extra dose needed"],
         "hepatic": ["No change with liver impairment alone", "Combined kidney and liver impairment: maximum 2 g a day"],
         "pregnancy": ["Widely used; no fetal harm shown; avoid near term only if neonatal jaundice is a concern"],
-        "lactation": ["Low levels in milk; compatible with breastfeeding"],
+        "lactation": ["Levels in milk are low, and it is compatible with breastfeeding"],
         "moa": "Binds penicillin-binding proteins and blocks cell-wall synthesis. Covers pneumococci, meningococci, Haemophilus and many Enterobacterales, and penetrates inflamed meninges. No useful activity against Listeria, Pseudomonas, enterococci or MRSA.",
         "adverse": {
-            "common": ["Gastrointestinal: diarrhoea", "Skin: rash", "Laboratory: eosinophilia, raised liver enzymes", "Local: pain at the IM site"],
-            "serious": ["Anaphylaxis", "Clostridioides difficile infection", "Biliary sludge or pseudolithiasis and rarely renal calcium-ceftriaxone precipitates", "Immune haemolytic anaemia", "Encephalopathy, myoclonus and non-convulsive status epilepticus, mostly in kidney failure"],
+            "common": [
+                "Diarrhoea and rash are common.",
+                "Eosinophils and liver enzymes may rise.",
+                "An IM injection hurts.",
+            ],
+            "serious": [
+                "Anaphylaxis can occur.",
+                "Clostridioides difficile infection can follow.",
+                "Sludge or stones of calcium ceftriaxone may form in the gallbladder and, rarely, in the kidney.",
+                "Immune haemolytic anaemia is rare.",
+                "Encephalopathy, myoclonus and non-convulsive status epilepticus occur, mostly in kidney failure.",
+            ],
         },
-        "interactions": ["Calcium-containing IV fluids: never mix or give at the same time in one line; in adults give sequentially with a flush", "Warfarin: INR may rise"],
-        "contra": ["Anaphylaxis to cephalosporins", "Premature neonates up to 41 weeks postmenstrual age", "Jaundiced neonates (bilirubin displacement)", "Neonates 28 days or younger needing IV calcium, including parenteral nutrition"],
-        "cautions": ["Severe immediate penicillin allergy", "Not adequate alone for postneurosurgical or shunt infection (no Pseudomonas cover)", "Write the indication on the prescription so the meningitic dose is not halved"],
+        "interactions": [
+            "Never mix it with IV fluids that contain calcium, or run them together in one line. In adults give them one after the other, with a flush between.",
+            "The INR on warfarin may rise.",
+        ],
+        "contra": [
+            "Do not give it after anaphylaxis to a cephalosporin.",
+            "Do not give it to a premature newborn up to 41 weeks postmenstrual age, or to a newborn with jaundice, because it displaces bilirubin.",
+            "Do not give it to a newborn of 28 days or less who needs IV calcium, including parenteral nutrition.",
+        ],
+        "cautions": [
+            "Take care after a severe immediate reaction to penicillin.",
+            "It does not cover Pseudomonas, so do not rely on it alone after neurosurgery or for a shunt.",
+            "Write \"meningitis\" on the prescription, so that nobody halves the dose.",
+        ],
         "boxed": [],
-        "admin": ["IV infusion over 30 minutes; 60 minutes in neonates", "Do not dilute in Ringer's or Hartmann's solution", "IM: may be reconstituted with lidocaine; never give that solution IV"],
-        "monitor": ["Clinical response, temperature and CSF where indicated", "Blood count and liver tests on long courses", "Mental state in kidney failure", "Abdominal pain on long courses (biliary sludge)"],
+        "admin": [
+            "Infuse it over 30 minutes, and over 60 minutes in newborns.",
+            "Do not dilute it in Ringer's or Hartmann's solution.",
+            "For IM use it may be mixed with lidocaine. Never give that solution IV.",
+        ],
+        "monitor": [
+            "Follow the clinical response, temperature and, where indicated, the CSF.",
+            "On long courses check blood count and liver tests.",
+            "In kidney failure watch the mental state.",
+            "Abdominal pain on a long course suggests biliary sludge.",
+        ],
         "refs": ["tunkel", "ab_nice_men", "ab_ceftriaxone_pi", "ab_ceftriaxone_smpc", "bratzler", "ismp_lasa"],
         "check": ["Brain abscess regimen and duration rest on general teaching, not a primary label"],
     },
@@ -277,7 +307,7 @@ DETAIL = {
         ],
         "paeds_note": "Not established under 3 months of age.",
         "renal": ["CrCl above 20 mL/min: usual dose", "CrCl 10 to 20 mL/min: 750 mg every 12 hours", "CrCl under 10 mL/min: 750 mg every 24 hours", "Haemodialysis: extra dose after each session"],
-        "hepatic": ["No dose change needed"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["No fetal harm in animals or wide clinical use; use when needed"],
         "lactation": ["Passes into milk in small amounts; generally compatible"],
         "moa": "Cell-wall synthesis inhibitor binding penicillin-binding proteins. Covers MSSA, streptococci, Haemophilus and some Enterobacterales; not Pseudomonas, anaerobes, enterococci or MRSA.",
@@ -298,7 +328,7 @@ DETAIL = {
         "summary": "Fourth-generation anti-pseudomonal cephalosporin. Paired with vancomycin for empirical treatment of postneurosurgical meningitis, ventriculitis and drain infections.",
         "adult": [
             {"for": "Healthcare-associated ventriculitis or meningitis, shunt or drain infection (CNS dose)", "routes": [
-                {"route": "IV", "lines": ["2 g IV every 8 hours (6 g a day), with vancomycin", "Not a US-labelled indication; dose from the IDSA 2017 guideline", "Remove infected hardware where possible"]},
+                {"route": "IV", "lines": ["2 g IV every 8 hours (6 g a day), with vancomycin", "Not a US-labelled indication; dose from the Infectious Diseases Society of America 2017 guideline", "Remove infected hardware where possible"]},
             ]},
             {"for": "Febrile neutropenia (empirical)", "routes": [
                 {"route": "IV", "lines": ["2 g every 8 hours"]},
@@ -320,7 +350,7 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["For the 2 g every 8 hours regimen:", "CrCl 30 to 60 mL/min: 2 g every 12 hours", "CrCl 11 to 29 mL/min: 2 g every 24 hours", "CrCl under 11 mL/min: 1 g every 24 hours", "Haemodialysis: 1 g every 24 hours, after dialysis on dialysis days"],
-        "hepatic": ["No dose change needed"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["No increased risk seen with cephalosporins; use when needed"],
         "lactation": ["Very small amounts in milk; compatible with breastfeeding"],
         "moa": "Cell-wall synthesis inhibitor more stable to many beta-lactamases than third-generation agents. Covers Pseudomonas, Enterobacterales and MSSA; not MRSA, enterococci, Listeria or anaerobes.",
@@ -357,9 +387,9 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["Consider a 1 g loading dose", "CrCl 31 to 50 mL/min: 1 g every 12 hours", "CrCl 16 to 30 mL/min: 1 g every 24 hours", "CrCl 6 to 15 mL/min: 500 mg every 24 hours; under 5 mL/min every 48 hours", "Haemodialysis: 1 g after each session"],
-        "hepatic": ["No dose change needed"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["No harm in animal studies; use when clearly needed"],
-        "lactation": ["Low levels in milk; compatible with breastfeeding"],
+        "lactation": ["Levels in milk are low, and it is compatible with breastfeeding"],
         "moa": "Cell-wall synthesis inhibitor with strong activity against Pseudomonas and Enterobacterales. Weak against Gram-positives; no activity against MRSA, enterococci, Listeria or anaerobes.",
         "adverse": {
             "common": ["Gastrointestinal: diarrhoea", "Skin: rash", "Laboratory: eosinophilia, positive Coombs test", "Local: phlebitis"],
@@ -375,7 +405,7 @@ DETAIL = {
         "check": [],
     },
     "meropenem": {
-        "summary": "Carbapenem with broad Gram-negative, Gram-positive and anaerobic cover. Used for postneurosurgical meningitis and ventriculitis, ESBL infection and resistant Gram-negative sepsis; it sharply lowers valproate levels.",
+        "summary": "Meropenem is a carbapenem that covers most Gram-negative, Gram-positive and anaerobic bacteria. It is used for meningitis and ventriculitis after neurosurgery and for organisms that produce ESBL. It makes the valproate level collapse within a day, and seizures may break through. Change the antiseizure medicine, because a higher dose of valproate does not help. Keep the drug for resistant organisms.",
         "adult": [
             {"for": "Bacterial meningitis and ventriculitis (CNS dose)", "routes": [
                 {"route": "IV", "lines": ["2 g IV every 8 hours (6 g a day)", "With vancomycin for empirical healthcare-associated ventriculitis", "Usually infused over 30 minutes; extended infusion by local protocol"]},
@@ -397,20 +427,45 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["CrCl 26 to 50 mL/min: full dose every 12 hours", "CrCl 10 to 25 mL/min: half dose every 12 hours", "CrCl under 10 mL/min: half dose every 24 hours", "Dialysis data are limited; give the dose after haemodialysis"],
-        "hepatic": ["No dose change needed"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["Human data insufficient; no malformations in animals; use when clearly needed"],
         "lactation": ["Passes into milk; weigh benefit; watch the infant for diarrhoea"],
         "moa": "Cell-wall synthesis inhibitor stable to most ESBLs and AmpC enzymes. Covers Pseudomonas, Acinetobacter (variable), Enterobacterales and anaerobes; not MRSA, Enterococcus faecium or carbapenemase producers.",
         "adverse": {
-            "common": ["Gastrointestinal: diarrhoea, nausea", "Skin: rash, itch", "Laboratory: raised liver enzymes, thrombocytosis", "Local: injection-site inflammation"],
-            "serious": ["Seizures, mainly with CNS disease, meningitis or kidney impairment", "Breakthrough seizures with valproate", "Anaphylaxis and severe skin reactions", "Clostridioides difficile infection"],
+            "common": [
+                "Diarrhoea, nausea, rash and itching may occur.",
+                "Liver enzymes and platelets may rise.",
+                "The injection site may be inflamed.",
+            ],
+            "serious": [
+                "Seizures occur mainly in brain disease, meningitis or kidney impairment.",
+                "Seizures may break through in a patient on valproate.",
+                "Anaphylaxis and severe skin reactions can occur.",
+                "Clostridioides difficile infection can follow.",
+            ],
         },
-        "interactions": ["Valproate: levels fall rapidly and seizures may break through; avoid the combination and switch the antiseizure medicine", "Probenecid: raises meropenem levels"],
-        "contra": ["Anaphylaxis to carbapenems or severe reaction to other beta-lactams"],
-        "cautions": ["Raising the valproate dose does not overcome the interaction", "Reserve for resistant organisms to limit carbapenem resistance, a major problem in Indian ICUs", "Kidney impairment and older age: adjust dose"],
+        "interactions": [
+            "Valproate levels fall rapidly. Avoid the combination and switch the antiseizure medicine.",
+            "Probenecid raises the meropenem level.",
+        ],
+        "contra": [
+            "Do not give it after anaphylaxis to a carbapenem or a severe reaction to another beta-lactam.",
+        ],
+        "cautions": [
+            "Reserve it for resistant organisms. Resistance to carbapenems is a major problem in Indian intensive care units.",
+            "Adjust the dose in kidney impairment and older age.",
+        ],
         "boxed": [],
-        "admin": ["IV infusion over 15 to 30 minutes, or 1 g doses as a 3 to 5 minute bolus", "Infusions in saline are stable only about 1 hour at room temperature", "Do not mix with other drugs"],
-        "monitor": ["Kidney function for dosing", "Seizure activity, especially with CNS disease", "Valproate level and seizure control if exposure was unavoidable"],
+        "admin": [
+            "Infuse it over 15 to 30 minutes. A 1 g dose may be given as a bolus over 3 to 5 minutes.",
+            "An infusion in saline is stable for only about 1 hour at room temperature.",
+            "Do not mix it with other drugs.",
+        ],
+        "monitor": [
+            "Check kidney function to choose the dose.",
+            "Watch for seizures, above all in brain disease.",
+            "If valproate could not be avoided, check its level and seizure control.",
+        ],
         "refs": ["ab_idsa2017", "tunkel", "ab_nice_men", "ab_meropenem_pi", "ab_meropenem_smpc"],
         "check": ["Meropenem for post-neurosurgical brain abscess rests on general teaching"],
     },
@@ -418,7 +473,7 @@ DETAIL = {
         "summary": "Anti-pseudomonal penicillin with a beta-lactamase inhibitor for hospital pneumonia, intra-abdominal and soft tissue infection. Not recommended for meningitis or ventriculitis.",
         "adult": [
             {"for": "CNS infection", "routes": [
-                {"route": "Not recommended", "lines": ["Not among IDSA 2017 agents for meningitis or ventriculitis; use cefepime, ceftazidime or meropenem"]},
+                {"route": "It is not recommended", "lines": ["Not among Infectious Diseases Society of America 2017 agents for meningitis or ventriculitis; use cefepime, ceftazidime or meropenem"]},
             ]},
             {"for": "Hospital-acquired pneumonia", "routes": [
                 {"route": "IV", "lines": ["4.5 g every 6 hours, infused over 30 minutes", "Extended 4-hour infusion of 4.5 g every 8 hours is used by many ICUs"]},
@@ -437,7 +492,7 @@ DETAIL = {
         ],
         "paeds_note": "No paediatric kidney dosing has been set.",
         "renal": ["CrCl 20 to 40 mL/min: 2.25 g every 6 hours (pneumonia 3.375 g every 6 hours)", "CrCl under 20 mL/min: 2.25 g every 8 hours (pneumonia 2.25 g every 6 hours)", "Haemodialysis: 2.25 g every 12 hours (pneumonia every 8 hours) plus 0.75 g after each session"],
-        "hepatic": ["No dose change needed"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["Crosses the placenta; human data limited; penicillins are generally used when needed"],
         "lactation": ["Piperacillin passes into milk in small amounts; generally compatible"],
         "moa": "Piperacillin blocks cell-wall synthesis; tazobactam inhibits many beta-lactamases. Covers Pseudomonas, Enterobacterales, anaerobes and enterococci (ampicillin-sensitive); unreliable for ESBL bacteraemia.",
@@ -455,10 +510,10 @@ DETAIL = {
         "check": ["Extended-infusion 4.5 g every 8 hours is practice-based, not in the US label"],
     },
     "vancomycin": {
-        "summary": "Glycopeptide for MRSA and coagulase-negative staphylococci. A core drug for empirical meningitis cover where pneumococcal resistance is a concern and for postneurosurgical ventriculitis and shunt infection.",
+        "summary": "Vancomycin kills Gram-positive bacteria, including methicillin-resistant Staphylococcus aureus and coagulase-negative staphylococci, which cause most shunt and drain infections. It is added to ceftriaxone in meningitis where resistant pneumococci are a concern. It enters CSF poorly, so ventriculitis may need an intraventricular dose as well. Kidney injury is the main risk, and dosing has to follow levels.",
         "adult": [
             {"for": "Meningitis and ventriculitis (CNS dose)", "routes": [
-                {"route": "IV", "lines": ["30 to 60 mg/kg a day IV in 2 to 3 divided doses (every 8 to 12 hours)", "Keep trough 15 to 20 mg/L (IDSA 2017)", "Combine with ceftriaxone (community) or cefepime, ceftazidime or meropenem (healthcare-associated)"]},
+                {"route": "IV", "lines": ["30 to 60 mg/kg a day IV in 2 to 3 divided doses (every 8 to 12 hours)", "Keep trough 15 to 20 mg/L (Infectious Diseases Society of America 2017)", "Combine with ceftriaxone (community) or cefepime, ceftazidime or meropenem (healthcare-associated)"]},
                 {"route": "Intraventricular (specialist)", "lines": ["10 to 20 mg once daily via the drain, with IV therapy, preservative-free", "Clamp the drain 15 to 60 minutes after the dose", "Adjust by CSF levels and drain output"]},
             ]},
             {"for": "Neurosurgical prophylaxis (MRSA carrier or severe beta-lactam allergy)", "routes": [
@@ -481,22 +536,49 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["First dose at least 15 mg/kg whatever the kidney function", "Then adjust dose and interval to levels", "Anuria: about 15 mg/kg, then redose by level"],
-        "hepatic": ["No dose change needed"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["No harm seen in second and third trimester data; use when needed and monitor levels"],
         "lactation": ["Passes into milk but poorly absorbed orally by the infant; generally compatible"],
         "moa": "Binds the D-alanyl-D-alanine end of cell-wall precursors and blocks cell-wall synthesis. Active only against Gram-positive organisms, including MRSA; penetrates CSF poorly unless meninges are inflamed.",
         "adverse": {
-            "common": ["Infusion reaction with rapid infusion: flushing, itch, hypotension", "Local: phlebitis", "Skin: rash"],
-            "serious": ["Acute kidney injury, more with high troughs and piperacillin-tazobactam", "Ototoxicity", "Reversible neutropenia and thrombocytopenia", "DRESS and other severe skin reactions", "Clostridioides difficile infection"],
+            "common": [
+                "A fast infusion causes flushing, itching and hypotension.",
+                "Phlebitis and rash may occur.",
+            ],
+            "serious": [
+                "Acute kidney injury is more likely with high troughs.",
+                "Hearing may be damaged.",
+                "White cells and platelets may fall, and recover when it stops.",
+                "DRESS and other severe skin reactions can occur.",
+                "Clostridioides difficile infection can follow.",
+            ],
         },
-        "interactions": ["Piperacillin-tazobactam: more kidney injury", "Aminoglycosides, amphotericin B, colistin, contrast: additive kidney and ear toxicity", "IV anaesthetic agents: more flushing and hypotension; finish vancomycin before induction"],
-        "contra": ["Known hypersensitivity to vancomycin"],
-        "cautions": ["Kidney impairment and older age", "Existing hearing loss", "Infusion reaction is not an allergy: slow the rate"],
+        "interactions": [
+            "Piperacillin-tazobactam with it causes more kidney injury.",
+            "Aminoglycosides, amphotericin B, colistin and contrast add to the damage to kidneys and hearing.",
+            "With anaesthetic drugs there is more flushing and hypotension. Finish the infusion before induction.",
+        ],
+        "contra": [
+            "Do not give it to a patient with known hypersensitivity to vancomycin.",
+        ],
+        "cautions": [
+            "Take care in kidney impairment, older age and existing hearing loss.",
+            "Flushing during the infusion is not an allergy. Slow the rate.",
+        ],
         "boxed": [],
-        "admin": ["Infuse each dose over at least 60 minutes (10 mg/minute or slower)", "Dilute to 5 mg/mL; up to 10 mg/mL if fluid restricted", "Use preservative-free solution for intraventricular doses"],
-        "monitor": ["CNS infection: trough before the 4th dose, target 15 to 20 mg/L", "Other serious MRSA infection: AUC by Bayesian software or two levels", "Creatinine at least every 2 to 3 days", "Blood count and hearing on long courses"],
+        "admin": [
+            "Infuse each dose over at least 60 minutes, at 10 mg/minute or slower.",
+            "Dilute it to 5 mg/mL, or up to 10 mg/mL when fluid is restricted.",
+            "Use a solution without preservative for an intraventricular dose.",
+        ],
+        "monitor": [
+            "For infection of the central nervous system, take a trough before the 4th dose and aim for 15 to 20 mg/L.",
+            "For other serious staphylococcal infection, use the AUC, from software or from two levels.",
+            "Check creatinine at least every 2 to 3 days.",
+            "On long courses check blood count and hearing.",
+        ],
         "refs": ["ab_idsa2017", "tunkel", "ab_vanco2020", "bratzler", "ab_vancomycin_pi"],
-        "check": ["Intraventricular dose range 10 to 20 mg is from the IDSA 2017 table; confirm against the full guideline before use"],
+        "check": ["Intraventricular dose range 10 to 20 mg is from the Infectious Diseases Society of America 2017 table; confirm against the full guideline before use"],
     },
     "linezolid": {
         "summary": "Oxazolidinone active against MRSA, VRE and other resistant Gram-positives, with good CSF and oral penetration. An alternative to vancomycin for staphylococcal ventriculitis and shunt infection.",
@@ -536,7 +618,7 @@ DETAIL = {
         "check": ["Use for MRSA brain abscess rests on general teaching"],
     },
     "metronidazole": {
-        "summary": "Nitroimidazole for anaerobic infection. A standard partner drug for brain abscess, and used for surgical prophylaxis in contaminated procedures.",
+        "summary": "Metronidazole kills anaerobic bacteria and enters abscesses and CSF well. With a cephalosporin it is standard treatment for a brain abscess. Nearly all of an oral dose is absorbed, so change to tablets when the patient can swallow. On the long courses that an abscess needs, watch for unsteadiness, slurred speech and numbness, which are signs of toxicity.",
         "adult": [
             {"for": "Brain abscess and other anaerobic CNS infection", "routes": [
                 {"route": "IV", "lines": ["Label: 15 mg/kg loading, then 7.5 mg/kg every 6 hours (about 500 mg), each over 1 hour", "UK practice: 500 mg every 8 hours", "Maximum 4 g a day; combine with ceftriaxone or cefotaxime", "Switch to oral (same dose) when absorbing"]},
@@ -563,15 +645,45 @@ DETAIL = {
         "lactation": ["Milk levels similar to plasma; the UK SmPC advises stopping breastfeeding or the drug"],
         "moa": "Reduced inside anaerobic cells to reactive intermediates that break DNA. Kills anaerobic bacteria and protozoa; no activity against aerobes.",
         "adverse": {
-            "common": ["Gastrointestinal: metallic taste, nausea, anorexia", "Urine: dark discolouration", "Nervous system: headache, dizziness"],
-            "serious": ["Encephalopathy, often cerebellar, with dentate nucleus signal change on MRI", "Peripheral and optic neuropathy with long courses", "Seizures and aseptic meningitis", "Severe liver injury in Cockayne syndrome", "Leucopenia on long courses"],
+            "common": [
+                "A metallic taste, nausea and loss of appetite are common.",
+                "The urine may turn dark, which is harmless.",
+                "Headache and dizziness may occur.",
+            ],
+            "serious": [
+                "Encephalopathy, often cerebellar, shows as a signal change in the dentate nuclei on MRI.",
+                "Long courses can damage peripheral nerves and the optic nerve.",
+                "Seizures and aseptic meningitis are reported.",
+                "Severe liver injury occurs in Cockayne syndrome.",
+                "White cells may fall on long courses.",
+            ],
         },
-        "interactions": ["Alcohol: disulfiram-like reaction; avoid during and for 3 days after", "Disulfiram: psychosis; do not use within 2 weeks", "Warfarin: INR rises", "Lithium: levels may rise", "Phenytoin and phenobarbital: lower metronidazole levels; metronidazole may raise phenytoin", "Busulfan: toxicity rises"],
-        "contra": ["Disulfiram within the previous 2 weeks", "Cockayne syndrome", "Hypersensitivity to nitroimidazoles"],
-        "cautions": ["Courses over 10 days, as in brain abscess: watch for ataxia, neuropathy and confusion", "Active CNS disease or epilepsy", "Severe liver disease"],
+        "interactions": [
+            "Alcohol causes flushing, vomiting and palpitations. Avoid it during treatment and for 3 days after.",
+            "Disulfiram with it can cause psychosis.",
+            "The INR on warfarin rises.",
+            "Levels of lithium and busulfan may rise.",
+            "Phenytoin and phenobarbital lower its level, and it may raise that of phenytoin.",
+        ],
+        "contra": [
+            "Do not give it within 2 weeks of disulfiram.",
+            "Do not give it in Cockayne syndrome.",
+            "Do not give it to a patient with hypersensitivity to nitroimidazoles.",
+        ],
+        "cautions": [
+            "On courses longer than 10 days, as in brain abscess, watch for unsteadiness, neuropathy and confusion.",
+            "Take care in active disease of the brain, epilepsy and severe liver disease.",
+        ],
         "boxed": ["Carcinogenic in mice and rats: avoid unnecessary use and keep to recognised indications"],
-        "admin": ["IV infusion of 500 mg/100 mL over 20 to 60 minutes (about 5 mL per minute)", "No dilution needed; do not add other drugs", "Oral bioavailability is near complete"],
-        "monitor": ["Neurological symptoms (ataxia, dysarthria, numbness) on long courses", "Blood count on long courses", "Liver tests in liver disease", "INR on warfarin"],
+        "admin": [
+            "Infuse 500 mg in 100 mL over 20 to 60 minutes. No dilution is needed.",
+            "Do not add other drugs to the bag.",
+        ],
+        "monitor": [
+            "On long courses ask about unsteadiness, slurred speech and numbness, and check the blood count.",
+            "Check liver tests in liver disease.",
+            "Check the INR in a patient on warfarin.",
+        ],
         "refs": ["ab_metronidazole_pi", "d06_metro_smpc", "bratzler", "ismp_lasa"],
         "check": ["Brain abscess duration and combination follow general teaching; no primary label covers it"],
     },
@@ -601,7 +713,7 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["The US label gives no kidney table; reduce in severe impairment with pharmacy advice", "Removed by haemodialysis: give after the session"],
-        "hepatic": ["No dose change needed"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["Widely used; no fetal harm shown; first choice for Listeria in pregnancy"],
         "lactation": ["Trace amounts in milk; compatible with breastfeeding"],
         "moa": "Binds penicillin-binding proteins and blocks cell-wall synthesis. Covers Listeria, enterococci, streptococci and some Gram-negatives; destroyed by beta-lactamases.",
@@ -619,18 +731,18 @@ DETAIL = {
         "check": ["Adding gentamicin for Listeria meningitis is guideline-optional; local practice varies"],
     },
     "aciclovir": {
-        "summary": "Antiviral that must be started at once whenever herpes simplex encephalitis is suspected, before imaging or CSF results. Also treats VZV encephalitis and serious zoster.",
+        "summary": "Aciclovir must be started at once whenever herpes simplex encephalitis is suspected, before the scan and the lumbar puncture. Treatment has brought mortality down sharply, and delay leaves survivors with memory loss. It also treats encephalitis from varicella-zoster virus. It can crystallise in the kidneys, so keep the patient well hydrated and infuse each dose over an hour.",
         "adult": [
             {"for": "Herpes simplex encephalitis (suspected or proven)", "routes": [
-                {"route": "IV infusion", "lines": ["10 mg/kg every 8 hours, each over at least 1 hour", "14 to 21 days (IDSA 2008); label gives 10 days", "Dose on ideal body weight in obesity", "Keep well hydrated"]},
+                {"route": "IV infusion", "lines": ["10 mg/kg every 8 hours, each over at least 1 hour", "14 to 21 days (Infectious Diseases Society of America 2008); label gives 10 days", "Dose on ideal body weight in obesity", "Keep well hydrated"]},
             ]},
             {"for": "Varicella-zoster encephalitis or disseminated zoster", "routes": [
-                {"route": "IV infusion", "lines": ["10 to 15 mg/kg every 8 hours for 10 to 14 days (IDSA 2008)", "Immunocompromised zoster (label): 10 mg/kg every 8 hours for 7 days"]},
+                {"route": "IV infusion", "lines": ["10 to 15 mg/kg every 8 hours for 10 to 14 days (Infectious Diseases Society of America 2008)", "Immunocompromised zoster (label): 10 mg/kg every 8 hours for 7 days"]},
             ]},
         ],
         "paeds": [
             {"for": "Herpes simplex encephalitis (3 months to 12 years)", "routes": [
-                {"route": "IV infusion", "lines": ["20 mg/kg every 8 hours, each over 1 hour", "Label 10 days; many guidelines give 14 to 21 days"]},
+                {"route": "IV infusion", "lines": ["20 mg/kg every 8 hours, each over 1 hour, in the US label. The UK label uses 500 mg/m2 every 8 hours", "Some children's hospitals use 10 to 15 mg/kg every 8 hours, because kidney injury is more frequent at 20 mg/kg. Follow your unit and keep the child well hydrated", "The label gives 10 days, and guidelines give 14 to 21 days"]},
             ]},
             {"for": "Neonatal herpes simplex", "routes": [
                 {"route": "IV infusion", "lines": ["Postmenstrual age 34 weeks or more: 20 mg/kg every 8 hours for 21 days", "Under 34 weeks: 20 mg/kg every 12 hours for 21 days"]},
@@ -641,20 +753,47 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["CrCl 25 to 50 mL/min: full dose every 12 hours", "CrCl 10 to 25 mL/min: full dose every 24 hours", "CrCl under 10 mL/min: half dose every 24 hours", "Haemodialysis: give the dose after each session"],
-        "hepatic": ["No dose change needed"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["Registry data show no rise in birth defects; give when indicated, as HSE is life-threatening"],
         "lactation": ["Passes into milk at low infant doses; generally compatible"],
         "moa": "Phosphorylated by viral thymidine kinase, then by host enzymes, to aciclovir triphosphate. This blocks viral DNA polymerase and ends the DNA chain, so it acts mainly in infected cells.",
         "adverse": {
-            "common": ["Gastrointestinal: nausea, vomiting", "Skin: rash", "Local: phlebitis", "Laboratory: rising creatinine"],
-            "serious": ["Acute kidney injury from crystals, more with bolus doses or dehydration", "Neurotoxicity: confusion, tremor, hallucinations, seizures, more in kidney failure", "Severe tissue injury from extravasation (alkaline, pH about 11)", "Thrombotic microangiopathy in the immunocompromised"],
+            "common": [
+                "Nausea, vomiting and rash may occur.",
+                "Phlebitis is common at the infusion site.",
+                "Creatinine often rises a little.",
+            ],
+            "serious": [
+                "Crystals can cause acute kidney injury, more often after a bolus or with dehydration.",
+                "Confusion, tremor, hallucinations and seizures occur, more often in kidney failure.",
+                "The solution is alkaline, with a pH of about 11, and damages tissue if it leaks.",
+                "Thrombotic microangiopathy has occurred in immunocompromised patients.",
+            ],
         },
-        "interactions": ["Nephrotoxic drugs (aminoglycosides, vancomycin, contrast, NSAIDs, ciclosporin): additive kidney injury", "Probenecid and cimetidine: raise aciclovir levels", "Mycophenolate: both levels rise in kidney impairment"],
-        "contra": ["Hypersensitivity to aciclovir or valaciclovir"],
-        "cautions": ["Obesity: use ideal body weight", "Dehydration or kidney impairment", "Drug neurotoxicity can mimic worsening encephalitis"],
+        "interactions": [
+            "Aminoglycosides, vancomycin, contrast, NSAIDs and ciclosporin add to the risk of kidney injury.",
+            "Probenecid and cimetidine raise its level.",
+            "With mycophenolate both levels rise in kidney impairment.",
+        ],
+        "contra": [
+            "Do not give it to a patient with hypersensitivity to aciclovir or valaciclovir.",
+        ],
+        "cautions": [
+            "In obesity use ideal body weight.",
+            "Correct dehydration, and adjust the dose in kidney impairment.",
+            "Toxicity causes confusion and can look like worsening encephalitis.",
+        ],
         "boxed": [],
-        "admin": ["Dilute to 7 mg/mL or less and infuse over at least 1 hour", "Never give as a bolus, IM or SC", "Use each diluted dose within 24 hours; do not refrigerate (crystals)"],
-        "monitor": ["Creatinine daily during IV treatment", "Fluid balance and urine output", "Mental state", "Infusion site"],
+        "admin": [
+            "Dilute it to 7 mg/mL or less and infuse it over at least 1 hour.",
+            "Never give it as a bolus, IM or SC.",
+            "Use each diluted dose within 24 hours. Do not refrigerate it, because crystals form.",
+        ],
+        "monitor": [
+            "Check creatinine every day during IV treatment.",
+            "Record fluid balance and urine output.",
+            "Watch the mental state and the infusion site.",
+        ],
         "refs": ["ab_idsa_enceph", "ab_nice_men", "ab_aciclovir_pi", "ismp_lasa"],
         "check": [],
     },
@@ -662,7 +801,7 @@ DETAIL = {
         "summary": "Polymyxin (colistimethate) reserved for carbapenem-resistant Gram-negative infection such as Acinetobacter. For ventriculitis it is given intraventricularly as well as IV because CSF penetration is poor.",
         "adult": [
             {"for": "Carbapenem-resistant ventriculitis or meningitis (with IV therapy)", "routes": [
-                {"route": "Intraventricular (specialist)", "lines": ["125,000 IU (about 4 mg CBA) once daily (UK SmPC); IDSA 2017 lists about 10 mg CBA daily", "Preservative-free only; clamp the drain 15 to 60 minutes after the dose", "Continue until CSF cultures are negative, with IV colistin"]},
+                {"route": "Intraventricular (specialist)", "lines": ["125,000 IU once daily (European Medicines Agency). This equals about 10 mg of colistimethate sodium, or 4 mg of colistin base activity", "The 2017 guideline of the Infectious Diseases Society of America writes the dose as 10 mg of colistin. Prescribe in international units, because the two milligram figures are easily confused", "Use a product without preservative, and clamp the drain for 15 to 60 minutes after the dose", "Continue until CSF cultures are negative, with IV colistin"]},
                 {"route": "IV", "lines": ["Give the systemic regimen below with the intraventricular doses"]},
             ]},
             {"for": "Systemic carbapenem-resistant Gram-negative infection", "routes": [
@@ -676,7 +815,7 @@ DETAIL = {
         ],
         "paeds_note": "No paediatric intraventricular dose is given in the SmPC; specialist microbiology advice only.",
         "renal": ["Give the full loading dose whatever the kidney function", "CrCl 30 to 49 mL/min: 5.5 to 7.5 million IU a day", "CrCl 10 to 29 mL/min: 4.5 to 5.5 million IU a day; under 10 mL/min: 3.5 million IU a day", "Haemodialysis and CRRT: follow the polymyxin consensus doses and give after dialysis"],
-        "hepatic": ["No data; use with care"],
+        "hepatic": ["There are no data, so use it with care"],
         "pregnancy": ["Crosses the placenta; possible fetal toxicity; use only for life-threatening infection"],
         "lactation": ["Passes into milk; use only if clearly needed"],
         "moa": "Cationic polypeptide that binds lipopolysaccharide and disrupts the Gram-negative outer and inner membranes. Colistimethate is an inactive prodrug converted slowly to colistin.",
@@ -690,8 +829,8 @@ DETAIL = {
         "boxed": [],
         "admin": ["IV infusion over 30 to 60 minutes in 50 mL sodium chloride 0.9%", "Bolus up to 2 million IU over 5 minutes only through an implanted port", "Intraventricular: preservative-free, small volume, aseptic technique, by trained staff"],
         "monitor": ["Creatinine and urine output daily", "Neurological symptoms, muscle power and breathing effort", "Electrolytes", "CSF cultures and cell counts during intraventricular therapy"],
-        "refs": ["nm_colomycin", "nm_colymycin", "nm_tsuji", "ab_idsa2017"],
-        "check": ["Intraventricular dose: SmPC 125,000 IU differs from the IDSA 2017 table figure (about 10 mg CBA); follow local microbiology protocol"],
+        "refs": ["v42_ema_colistin", "nm_colomycin", "nm_colymycin", "nm_tsuji", "ab_idsa2017"],
+        "check": ["Intraventricular dose: SmPC 125,000 IU differs from the Infectious Diseases Society of America 2017 table figure (about 10 mg CBA); follow local microbiology protocol"],
     },
     "amphotericin-b-liposomal": {
         "summary": "Lipid formulation of amphotericin B for cryptococcal meningitis, mucormycosis including rhino-orbito-cerebral disease, CNS candidiasis and other invasive fungal infection. Not interchangeable mg for mg with conventional amphotericin.",
@@ -711,12 +850,12 @@ DETAIL = {
         ],
         "paeds": [
             {"for": "All indications (1 month and older)", "routes": [
-                {"route": "IV infusion", "lines": ["Same mg/kg doses as adults", "CNS infection: 3 to 5 mg/kg daily (IDSA 2017)", "Cryptococcal meningitis: WHO single 10 mg/kg regimen also covers children"]},
+                {"route": "IV infusion", "lines": ["Same mg/kg doses as adults", "CNS infection: 3 to 5 mg/kg daily (Infectious Diseases Society of America 2017)", "Cryptococcal meningitis: WHO single 10 mg/kg regimen also covers children"]},
             ]},
         ],
         "paeds_note": "Not established under 1 month of age.",
         "renal": ["No set adjustment; used in kidney impairment with close monitoring", "Less nephrotoxic than conventional amphotericin"],
-        "hepatic": ["No set adjustment"],
+        "hepatic": ["There is no set dose change"],
         "pregnancy": ["No adequate human studies; amphotericin is the preferred antifungal for serious infection in pregnancy"],
         "lactation": ["Unknown whether it enters milk; the label advises stopping breastfeeding or the drug"],
         "moa": "Binds ergosterol in the fungal cell membrane, forming pores that leak ions so the cell dies. The liposome carries it to infected tissue with less kidney exposure.",
@@ -748,7 +887,7 @@ DETAIL = {
         ],
         "paeds": [
             {"for": "Cryptococcal meningitis and CNS candidiasis", "routes": [
-                {"route": "Oral or IV", "lines": ["12 mg/kg once daily (IDSA 2017)", "WHO cryptococcal induction: 12 mg/kg daily, maximum 800 mg"]},
+                {"route": "Oral or IV", "lines": ["12 mg/kg once daily (Infectious Diseases Society of America 2017)", "WHO cryptococcal induction: 12 mg/kg daily, maximum 800 mg"]},
             ]},
             {"for": "Systemic candidiasis", "routes": [
                 {"route": "Oral or IV", "lines": ["3 months and older: 25 mg/kg day 1 (maximum 800 mg), then 12 mg/kg daily (maximum 400 mg)", "Under 3 months: 25 mg/kg day 1, then 12 mg/kg daily (9 mg/kg if under 30 weeks gestation)"]},
@@ -889,7 +1028,7 @@ DETAIL = {
         "summary": "Macrolide antibiotic that also stimulates motilin receptors. In neuro ICU it is mainly used as a short-course prokinetic for feed intolerance; it raises carbamazepine and midazolam levels.",
         "adult": [
             {"for": "Prokinetic for gastric feed intolerance (ICU)", "routes": [
-                {"route": "IV infusion", "lines": ["100 to 250 mg three times a day for 24 to 48 hours (ESPEN 2023)", "Stop after about 3 days: tachyphylaxis", "Consider post-pyloric feeding if intolerance persists"]},
+                {"route": "IV infusion", "lines": ["100 to 250 mg three times a day for 24 to 48 hours (European Society for Clinical Nutrition and Metabolism 2023)", "Stop after about 3 days: tachyphylaxis", "Consider post-pyloric feeding if intolerance persists"]},
             ]},
             {"for": "Severe infection (for example Legionella, when IV needed)", "routes": [
                 {"route": "IV infusion", "lines": ["15 to 20 mg/kg a day, up to 4 g a day", "Continuous infusion, or a quarter of the daily dose no more often than 6-hourly", "Switch to oral as soon as possible"]},
@@ -901,7 +1040,7 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Prokinetic use in children is off-label and specialist only. Infantile hypertrophic pyloric stenosis is reported after use in young infants.",
-        "renal": ["No set adjustment; hearing loss is more likely in kidney failure at high doses", "Not removed by dialysis"],
+        "renal": ["No set adjustment; hearing loss is more likely in kidney failure at high doses", "Dialysis does not remove it"],
         "hepatic": ["Use with care; monitor liver tests; hearing loss more likely at high doses"],
         "pregnancy": ["Crosses the placenta at low levels; use when clearly needed"],
         "lactation": ["Passes into milk; generally compatible; watch the infant for diarrhoea"],

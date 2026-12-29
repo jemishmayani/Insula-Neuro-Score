@@ -1,5 +1,5 @@
 {
- "summary": "Synthetic vasopressin V2 agonist. Used for central diabetes insipidus after pituitary surgery or brain injury, and to boost factor VIII and von Willebrand factor in bleeding.",
+ "summary": "Desmopressin acts on the kidney like vasopressin but has almost no effect on blood pressure. It treats central diabetes insipidus after pituitary surgery or brain injury, and it also releases factor VIII and von Willebrand factor. In acute diabetes insipidus give a dose only when polyuria returns, because regular doses can cause a dangerous fall in sodium.",
  "adult": [
   {
    "for": "Central diabetes insipidus",
@@ -72,7 +72,7 @@
   "UK: use with caution; antidiuretic effect is prolonged"
  ],
  "hepatic": [
-  "No adjustment"
+  "No dose change is needed"
  ],
  "pregnancy": [
   "Long experience without clear harm",
@@ -84,46 +84,46 @@
  "moa": "Stimulates V2 receptors in the collecting duct, increasing water reabsorption. It also releases factor VIII and von Willebrand factor from endothelium, which improves platelet adhesion. It has little vasopressor effect.",
  "adverse": {
   "common": [
-   "Headache, facial flushing, abdominal cramps, nausea",
-   "Fluid retention"
+   "Headache, flushing, abdominal cramps and nausea may occur.",
+   "Water is retained."
   ],
   "serious": [
-   "Hyponatraemia with seizures, coma or death",
-   "Thrombosis with haemostatic use",
-   "Hypotension with reflex tachycardia, or hypertension",
-   "Anaphylaxis (rare, IV)"
+   "A low sodium can cause seizures, coma and death.",
+   "Thrombosis can occur when it is used for bleeding.",
+   "Blood pressure may fall with a fast heart rate, or rise.",
+   "Anaphylaxis is rare."
   ]
  },
  "interactions": [
-  "SSRIs, tricyclics, carbamazepine, oxcarbazepine, lamotrigine, opioids, thiazides, NSAIDs: more hyponatraemia",
-  "Loop diuretics and glucocorticoids: contraindicated in the US label",
-  "Other vasoconstrictors: may need a lower dose"
+  "SSRIs, tricyclic antidepressants, carbamazepine, oxcarbazepine, lamotrigine, opioids, thiazides and NSAIDs increase the risk of a low sodium.",
+  "The US label contraindicates it with loop diuretics and glucocorticoids. A patient on hydrocortisone after pituitary surgery needs close checks of sodium.",
+  "Other vasoconstrictors may need a lower dose."
  ],
  "contra": [
-  "Hyponatraemia now or in the past, or SIADH",
-  "Habitual or psychogenic polydipsia",
-  "Heart failure or conditions needing diuretics",
-  "Type 2B von Willebrand disease (haemostatic use)",
-  "CrCl below 50 mL/min (US)"
+  "Do not give it in hyponatraemia, present or past, or in SIADH.",
+  "Do not give it to a patient with habitual or psychogenic polydipsia.",
+  "Do not give it in heart failure or another condition that needs a diuretic.",
+  "Do not use it for bleeding in type 2B von Willebrand disease.",
+  "The US label excludes a creatinine clearance below 50 mL/min."
  ],
  "cautions": [
-  "Raised intracranial pressure: fluid retention may worsen it",
-  "Infants and older adults: higher hyponatraemia risk",
-  "Coronary or hypertensive heart disease"
+  "In raised intracranial pressure, retained water may worsen the swelling.",
+  "Infants and older adults are at higher risk of a low sodium.",
+  "Take care in coronary and hypertensive heart disease."
  ],
  "boxed": [
   "Can cause severe hyponatraemia; confirm normal sodium before starting and check it within 7 days and periodically"
  ],
  "admin": [
-  "For DI give undiluted IV or SC",
-  "For haemostasis dilute in 50 mL saline and infuse over 15 to 30 minutes",
-  "Restrict fluids from 1 hour before to 8 hours after a dose"
+  "For diabetes insipidus give it undiluted, IV or SC.",
+  "For bleeding dilute it in 50 mL of saline and infuse it over 15 to 30 minutes.",
+  "Restrict fluid from 1 hour before to 8 hours after a dose."
  ],
  "monitor": [
-  "Serum sodium every 6 to 12 hours in acute DI",
-  "Urine output, urine osmolality and fluid balance",
-  "Blood pressure during infusion",
-  "Factor VIII and VWF levels with repeated haemostatic doses"
+  "Check sodium every 6 to 12 hours in acute diabetes insipidus.",
+  "Record urine output, urine osmolality and fluid balance.",
+  "Measure blood pressure during an infusion.",
+  "Check factor VIII and von Willebrand factor when doses are repeated for bleeding."
  ],
  "refs": [
   "d04_ddavp_us",

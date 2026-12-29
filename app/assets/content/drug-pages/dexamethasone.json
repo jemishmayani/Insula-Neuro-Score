@@ -1,5 +1,5 @@
 {
- "summary": "Potent long-acting glucocorticoid with almost no salt-retaining effect. In neuro practice it shrinks vasogenic oedema around tumours, is given with antibiotics in bacterial and tuberculous meningitis, and prevents postoperative nausea.",
+ "summary": "Dexamethasone is a potent, long-acting glucocorticoid that hardly retains salt. It shrinks the vasogenic oedema around tumours and abscesses, often within a day. It is given with the first antibiotic in bacterial meningitis, in tuberculous meningitis, and to prevent nausea after surgery. It is harmful in head injury and of no routine benefit in chronic subdural haematoma. If lymphoma is possible, wait for the biopsy, because the tumour may vanish from the scan.",
  "adult": [
   {
    "for": "Vasogenic oedema from brain tumours or metastases",
@@ -58,7 +58,7 @@
     {
      "route": "IV",
      "lines": [
-      "Single dose with the acute treatment (AHS 2016, Level B); trials used 8 to 24 mg"
+      "Single dose with the acute treatment (American Headache Society 2016, Level B); trials used 8 to 24 mg"
      ]
     }
    ]
@@ -102,7 +102,7 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change needed"
+  "No dose change is needed"
  ],
  "hepatic": [
   "No set dose change; clearance may fall in severe disease, so watch for stronger effects"
@@ -117,50 +117,50 @@
  "moa": "Binds the glucocorticoid receptor and changes gene transcription, suppressing inflammatory mediators and leucocyte migration. Around tumours it tightens leaky capillaries, which reduces vasogenic oedema; it does not help cytotoxic oedema from stroke or trauma.",
  "adverse": {
   "common": [
-   "Metabolic: hyperglycaemia, fluid retention, weight gain",
-   "Neuropsychiatric: insomnia, agitation, mood change",
-   "Gastrointestinal: dyspepsia",
-   "Perineal burning or itching with rapid IV injection"
+   "High glucose, fluid retention and weight gain are common.",
+   "Insomnia, agitation and changes in mood often appear within days.",
+   "Indigestion may occur.",
+   "A rapid IV injection causes brief burning or itching in the perineum."
   ],
   "serious": [
-   "Infection, including Pneumocystis pneumonia with prolonged courses",
-   "Neuropsychiatric: steroid psychosis",
-   "Musculoskeletal: proximal myopathy, osteoporosis, avascular necrosis",
-   "Gastrointestinal: peptic ulcer and bleeding, especially with NSAIDs",
-   "Endocrine: adrenal suppression after more than about 3 weeks"
+   "Infection is more likely, including Pneumocystis pneumonia on prolonged courses.",
+   "Psychosis can develop.",
+   "Long courses cause weakness of the thighs and hips, osteoporosis and avascular necrosis.",
+   "Peptic ulcers may bleed, above all with NSAIDs.",
+   "After about 3 weeks the adrenal glands are suppressed, so reduce the dose gradually."
   ]
  },
  "interactions": [
-  "Phenytoin, carbamazepine, phenobarbital and rifampicin speed its breakdown: higher doses may be needed",
-  "Dexamethasone can raise or lower phenytoin levels: monitor",
-  "CYP3A4 inhibitors (azoles, clarithromycin, ritonavir) raise levels",
-  "Insulin and oral hypoglycaemics: higher requirements",
-  "NSAIDs and anticoagulants: more GI bleeding",
-  "Live vaccines: avoid during immunosuppressive doses"
+  "Phenytoin, carbamazepine, phenobarbital and rifampicin speed its breakdown, so a higher dose may be needed.",
+  "It can raise or lower the phenytoin level, so measure it.",
+  "Azoles, clarithromycin and ritonavir raise its level.",
+  "The need for insulin and oral diabetes drugs goes up.",
+  "NSAIDs and anticoagulants with dexamethasone cause more bleeding from the gut.",
+  "Avoid live vaccines during immunosuppressive doses."
  ],
  "contra": [
-  "Systemic fungal infection",
-  "Hypersensitivity to the product, including sulphites in some injections",
-  "Not for traumatic brain injury, chronic subdural haematoma, or cytotoxic oedema from stroke or haemorrhage"
+  "Do not give it in systemic fungal infection.",
+  "Do not give it to a patient with hypersensitivity to the product. Some injections contain sulphites.",
+  "Do not use it for head injury, for routine treatment of chronic subdural haematoma, or for the cytotoxic oedema of stroke or haemorrhage."
  ],
  "cautions": [
-  "Diabetes",
-  "Active or latent tuberculosis, hepatitis B or strongyloidiasis",
-  "Suspected CNS lymphoma: steroids before biopsy can make the lesion vanish and hide the diagnosis",
-  "Peptic ulcer disease"
+  "It raises glucose, most of all in diabetes.",
+  "It can reactivate tuberculosis, hepatitis B or strongyloidiasis.",
+  "When central nervous system lymphoma is possible, a dose before the biopsy can hide the diagnosis.",
+  "Take care in peptic ulcer disease."
  ],
  "boxed": [],
  "admin": [
-  "IV as a slow bolus, or diluted in sodium chloride 0.9% or glucose 5%; also IM or oral at the same dose",
-  "Give the last dose by mid-afternoon to limit insomnia",
-  "Not approved for epidural injection: serious neurological events reported"
+  "Give it as a slow IV bolus, or diluted in sodium chloride 0.9% or glucose 5%. The IM and oral doses are the same.",
+  "Give the last dose of the day by mid-afternoon, so that the patient can sleep.",
+  "It is not approved for epidural injection. Serious neurological events have been reported."
  ],
  "monitor": [
-  "Capillary glucose, at least daily on high doses",
-  "Blood pressure and fluid balance",
-  "Mood, sleep and behaviour",
-  "Signs of infection",
-  "Muscle strength and bone health on long courses"
+  "Check capillary glucose at least once a day on high doses.",
+  "Follow blood pressure and fluid balance.",
+  "Ask about mood, sleep and behaviour.",
+  "Look for infection, whose signs may be hidden.",
+  "On long courses check the strength of the thighs and hips, and protect the bones."
  ],
  "refs": [
   "mi_orr2016",

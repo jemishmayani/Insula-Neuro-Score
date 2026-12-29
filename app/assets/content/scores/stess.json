@@ -154,7 +154,7 @@
    "label": "Unfavourable range (≥3)",
    "summary": "STESS 3 or more: higher mortality in the derivation and validation cohorts.",
    "range": "3–6",
-   "detail": "Aetiology and treatment response strongly influence outcome; assess according to the clinical situation and local protocol.",
+   "detail": "The cause and the response to treatment influence outcome more than the score. Do not limit treatment because of it.",
    "min": 3,
    "max": 6
   }

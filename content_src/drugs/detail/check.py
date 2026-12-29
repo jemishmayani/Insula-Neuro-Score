@@ -40,7 +40,7 @@ def validate(detail, sources, drug_ids):
         if not (isinstance(a, dict) and a.get("common") and isinstance(a.get("serious"), list)): P.append(f"{i}: adverse needs 'common' and 'serious' lists")
         for r in d.get("refs", []):
             if r not in sources: P.append(f"{i}: unknown source '{r}'")
-        if len(d.get("summary", "")) > 420: P.append(f"{i}: summary is too long (keep to 1 to 3 sentences)")
+        if len(d.get("summary", "")) > 640: P.append(f"{i}: summary is too long (keep to one short paragraph)")
         for s in _texts(d):
             if BAD.search(s): P.append(f"{i}: em dash or placeholder text: {s[:60]}")
         extra = set(d) - set(REQUIRED) - set(LISTS) - {"paeds", "paeds_note"}

@@ -26,7 +26,7 @@
      "route": "IV infusion",
      "lines": [
       "About 3 micrograms/kg/minute (range 0.5 to 10.2), titrated by train-of-four and clinical review",
-      "Use only with deep sedation and analgesia; review need daily (SCCM)"
+      "Use only with deep sedation and analgesia; review need daily (Society of Critical Care Medicine)"
      ]
     }
    ]
@@ -107,7 +107,7 @@
   "Hemiparesis or paraparesis: resistance in affected limbs; monitor a non-paretic limb (stroke, spinal cord injury)",
   "Burns: resistance",
   "Paralysis hides seizures and the neurological examination",
-  "Stop before clinical brain death testing (SCCM)"
+  "Stop before clinical brain death testing (Society of Critical Care Medicine)"
  ],
  "boxed": [],
  "admin": [
@@ -118,7 +118,7 @@
   "Store segregated with a paralysing agent warning label"
  ],
  "monitor": [
-  "Train-of-four with clinical assessment (SCCM)",
+  "Train-of-four with clinical assessment (Society of Critical Care Medicine)",
   "Deep sedation and analgesia before and during paralysis",
   "Eye care: lubrication and lid closure",
   "Pressure areas and DVT prophylaxis"

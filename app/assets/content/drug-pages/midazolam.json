@@ -1,5 +1,5 @@
 {
- "summary": "Short-acting, water-soluble benzodiazepine. Given IM, buccal or intranasal it stops seizures without IV access, and by infusion it treats refractory status epilepticus and provides ICU and procedural sedation.",
+ "summary": "Midazolam is a short-acting, water-soluble benzodiazepine. Given IM, buccally or into the nose, it stops seizures without the delay of finding a vein. By infusion it treats refractory status epilepticus and sedates patients in intensive care. After a long infusion it accumulates, so waking may take days and the neurological examination is lost for that time.",
  "adult": [
   {
    "for": "Status epilepticus, no IV access",
@@ -83,7 +83,7 @@
     {
      "route": "Intranasal",
      "lines": [
-      "0.2 mg/kg, maximum 10 mg (AES 2016)"
+      "0.2 mg/kg, maximum 10 mg (American Epilepsy Society 2016)"
      ]
     }
    ]
@@ -134,12 +134,12 @@
  ],
  "paeds_note": "Use ideal body weight in obese children.",
  "renal": [
-  "Active metabolite (alpha-hydroxymidazolam glucuronide) accumulates in kidney failure",
-  "Use lower infusion rates and review sedation daily"
+  "The active metabolite accumulates in kidney failure.",
+  "Use a lower infusion rate and review the sedation every day."
  ],
  "hepatic": [
-  "CYP3A4 clearance falls in cirrhosis: half-life about 2.5-fold longer",
-  "Use lower doses; Buccolam is contraindicated in severe hepatic impairment"
+  "Clearance falls in cirrhosis, and the half-life is about 2.5 times longer.",
+  "Use lower doses. The buccal product Buccolam is contraindicated in severe liver impairment."
  ],
  "pregnancy": [
   "Crosses the placenta; not recommended for obstetric sedation",
@@ -153,33 +153,31 @@
  "moa": "Positive allosteric modulator of GABA-A receptors. Water-soluble at the acidic pH of the vial and lipid-soluble at body pH, so it is well absorbed through muscle and mucosa and enters the brain quickly.",
  "adverse": {
   "common": [
-   "Neurological: sedation, amnesia, paradoxical agitation",
-   "Cardiovascular: mild fall in blood pressure",
-   "Respiratory: reduced respiratory rate and depth"
+   "Sedation and loss of memory for events are expected, and some patients become agitated instead.",
+   "Blood pressure falls slightly.",
+   "Breathing becomes slower and shallower."
   ],
   "serious": [
-   "Respiratory depression and apnoea, especially with opioids or in older adults",
-   "Hypotension, severe in neonates after rapid injection",
-   "Prolonged sedation after long infusions, obscuring neurological examination",
-   "Tolerance, delirium and withdrawal after prolonged infusion"
+   "Respiratory depression and apnoea can occur, above all with opioids and in older adults.",
+   "Rapid injection in a newborn can cause severe hypotension.",
+   "Sedation after a long infusion hides the neurological examination.",
+   "Tolerance, delirium and withdrawal follow prolonged use."
   ]
  },
  "interactions": [
-  "Strong CYP3A4 inhibitors (azoles, clarithromycin, erythromycin, ritonavir, diltiazem, verapamil): much higher levels and long sedation",
-  "CYP3A4 inducers (rifampicin, phenytoin, carbamazepine): lower levels",
-  "Opioids, propofol and other sedatives: additive respiratory depression and hypotension",
-  "Alcohol: additive CNS depression"
+  "Strong CYP3A4 inhibitors raise the level greatly and prolong sedation. They include azoles, clarithromycin, erythromycin, ritonavir, diltiazem and verapamil.",
+  "Rifampicin, phenytoin and carbamazepine lower the level.",
+  "Opioids, propofol, alcohol and other sedatives add to respiratory depression and hypotension."
  ],
  "contra": [
-  "Hypersensitivity to midazolam or benzodiazepines",
-  "Acute narrow-angle glaucoma",
-  "Intrathecal or epidural use (some vials contain benzyl alcohol)",
-  "Buccal product: myasthenia gravis, severe respiratory insufficiency, sleep apnoea, severe hepatic impairment"
+  "Do not give it to a patient with hypersensitivity to benzodiazepines, or with acute narrow-angle glaucoma.",
+  "Never give it intrathecally or epidurally. Some vials contain benzyl alcohol.",
+  "Do not use the buccal product in myasthenia gravis, severe respiratory insufficiency, sleep apnoea or severe liver impairment."
  ],
  "cautions": [
-  "Vials come as 1 mg/mL and 5 mg/mL: confirm the strength before drawing up",
-  "Older adults, COPD, heart failure: lower and slower doses",
-  "Have flumazenil and airway equipment ready"
+  "Vials come as 1 mg/mL and 5 mg/mL. Confirm the strength before you draw it up.",
+  "Use smaller and slower doses in older adults, chronic lung disease and heart failure.",
+  "Keep flumazenil and airway equipment ready."
  ],
  "boxed": [
   "US label: give only where breathing and circulation are continuously monitored and resuscitation is possible",
@@ -187,16 +185,16 @@
   "Neonates: avoid rapid IV injection, which can cause severe hypotension and seizures"
  ],
  "admin": [
-  "IV boluses slowly; allow 2 to 3 minutes for peak effect before repeating",
-  "Infusions: dilute in sodium chloride 0.9% or glucose 5%, for example to 1 mg/mL",
-  "Buccal: give into the space between gum and cheek; one dose only by carers",
-  "Wean infusions gradually after several days"
+  "Give IV boluses slowly, and wait 2 to 3 minutes for the full effect before you repeat one.",
+  "Dilute an infusion in sodium chloride 0.9% or glucose 5%, for example to 1 mg/mL.",
+  "Give a buccal dose into the space between the gum and the cheek. Carers give one dose only.",
+  "After several days of infusion, wean it gradually."
  ],
  "monitor": [
-  "Respiratory rate, oxygen saturation, end-tidal CO2 if available",
-  "Blood pressure",
-  "Sedation score; daily sedation interruption where appropriate",
-  "Continuous EEG during refractory status infusions"
+  "Watch the respiratory rate, oxygen saturation and, if available, end-tidal carbon dioxide.",
+  "Measure blood pressure.",
+  "Use a sedation score, and interrupt the sedation each day where this is safe.",
+  "Use continuous EEG during an infusion for refractory status epilepticus."
  ],
  "refs": [
   "d02_midazolam_us",

@@ -139,7 +139,7 @@ Intravenous thrombolysis is judged on three things: whether the deficit is disab
 Only a non-contrast CT and a blood glucose are essential beforehand in most patients. Blood pressure must be below 185/110 mmHg before treatment and below 180/105 mmHg for the next 24 hours. [nl_aha2019]
 
 # The trials
-Alteplase within 3 hours made patients at least 30% more likely to have little or no disability at 3 months in the NINDS trial. Symptomatic haemorrhage rose from 0.6% to 6.4%. [nl_ninds] ECASS III extended the window to 4.5 hours, with a good outcome in 52.4% against 45.2%. [nl_ecass3] In WAKE-UP, patients with an unknown time of onset benefited when MRI showed a DWI-FLAIR mismatch. The 2026 guideline supports treatment at 4.5 to 9 hours, or with unknown onset, when advanced imaging shows salvageable tissue. [nl_wakeup,nl_aha2026] PRISMS found no benefit in minor, non-disabling stroke, for which dual antiplatelet treatment is preferred. [nl_prisms,nl_aha2026]
+Alteplase within 3 hours made patients at least 30% more likely to have little or no disability at 3 months in the NINDS trial. Symptomatic haemorrhage rose from 0.6% to 6.4%. [nl_ninds] ECASS III extended the window to 4.5 hours, with a good outcome in 52.4% against 45.2%. [nl_ecass3] In WAKE-UP, patients with an unknown time of onset benefited when MRI showed a DWI-FLAIR mismatch. The 2026 American Heart Association guideline supports treatment at 4.5 to 9 hours, or with unknown onset, when advanced imaging shows salvageable tissue. [nl_wakeup,nl_aha2026] PRISMS found no benefit in minor, non-disabling stroke, for which dual antiplatelet treatment is preferred. [nl_prisms,nl_aha2026]
 
 # When not to give it
 Absolute contraindications in the 2026 American Heart Association guideline: [nl_aha2026]
@@ -158,7 +158,7 @@ Relative contraindications are weighed case by case: [nl_aha2026,nl_aha2019]
 - Previous intracerebral haemorrhage.
 - Gastrointestinal bleeding within 21 days.
 
-The 2019 edition of the guideline treated most of these as reasons to withhold treatment, so say which edition you are quoting.
+The 2019 edition of the American Heart Association guideline treated most of these as reasons to withhold treatment, so say which edition you are quoting.
 
 # Common mistakes
 - Waiting for platelet count or coagulation results in a patient with no reason to suspect an abnormality.
@@ -590,7 +590,7 @@ Two antibody links are asked often: [nl_gbs10]
 - Anti-GM1 with axonal disease after Campylobacter infection.
 
 # Treatment
-For a patient who cannot walk unaided, the 2023 European guideline recommends either: [nl_gbs_ean]
+For a patient who cannot walk unaided, the 2023 guideline of the European Academy of Neurology recommends either: [nl_gbs_ean]
 - Intravenous immunoglobulin 0.4 g/kg daily for five days, within two weeks of onset.
 - Plasma exchange of 12 to 15 L in four or five exchanges, within four weeks.
 

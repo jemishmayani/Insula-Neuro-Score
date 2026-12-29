@@ -26,7 +26,7 @@
     {
      "route": "IV",
      "lines": [
-      "5 mg/kg a day in 3 doses (every 8 hours) (IDSA 2017)"
+      "5 mg/kg a day in 3 doses (every 8 hours) (Infectious Diseases Society of America 2017)"
      ]
     },
     {
@@ -59,7 +59,7 @@
     {
      "route": "IV",
      "lines": [
-      "7.5 mg/kg a day in 3 doses (every 8 hours) (IDSA 2017)"
+      "7.5 mg/kg a day in 3 doses (every 8 hours) (Infectious Diseases Society of America 2017)"
      ]
     },
     {
@@ -78,7 +78,7 @@
   "Haemodialysis: dose after each session, guided by levels"
  ],
  "hepatic": [
-  "No dose change needed"
+  "No dose change is needed"
  ],
  "pregnancy": [
   "Crosses the placenta and can damage the fetal ear and kidney",

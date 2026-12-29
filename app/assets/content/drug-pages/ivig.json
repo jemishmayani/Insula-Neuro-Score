@@ -1,5 +1,5 @@
 {
- "summary": "Pooled human IgG used for Guillain-Barré syndrome, myasthenic crisis, CIDP, multifocal motor neuropathy and autoimmune encephalitis. Main risks are thrombosis, kidney injury, aseptic meningitis and haemolysis.",
+ "summary": "Intravenous immunoglobulin is pooled human IgG. It is used for Guillain-Barré syndrome, myasthenic crisis, chronic inflammatory demyelinating polyneuropathy (CIDP), multifocal motor neuropathy and autoimmune encephalitis. In Guillain-Barré syndrome and myasthenic crisis it works as well as plasma exchange and is easier to give. It thickens the blood and brings a large volume, so check kidney function and the risk of thrombosis first, and hydrate the patient.",
  "adult": [
   {
    "for": "Guillain-Barré syndrome",
@@ -8,7 +8,7 @@
      "route": "IV infusion",
      "lines": [
       "0.4 g/kg a day for 5 days (2 g/kg total)",
-      "For patients unable to walk unaided, within 2 weeks of onset (EAN/PNS 2023)",
+      "For patients unable to walk unaided, within 2 weeks of onset (European Academy of Neurology 2023)",
       "A second course is not recommended for poor response"
      ]
     }
@@ -83,7 +83,7 @@
   "Check creatinine before and after each course"
  ],
  "hepatic": [
-  "No dose change needed"
+  "No dose change is needed"
  ],
  "pregnancy": [
   "Widely used; IgG crosses the placenta mainly in the third trimester",
@@ -95,49 +95,49 @@
  "moa": "Saturates the neonatal Fc receptor so pathogenic IgG is broken down faster. It also blocks Fc receptors on immune cells, neutralises autoantibodies through anti-idiotypes and inhibits complement.",
  "adverse": {
   "common": [
-   "Infusion: headache, fever, chills, flushing, myalgia, nausea",
-   "Blood pressure changes during infusion",
-   "Fatigue and headache for 1 to 2 days after; eczematous rash"
+   "Headache, fever, chills, flushing, muscle pain and nausea are common during the infusion. Slow the rate.",
+   "Blood pressure may change.",
+   "Tiredness and headache may last for a day or two, and an eczema-like rash can appear."
   ],
   "serious": [
-   "Thrombosis: stroke, myocardial infarction, deep vein thrombosis, pulmonary embolism",
-   "Acute kidney injury, mainly with sucrose-containing products",
-   "Aseptic meningitis within hours to 2 days, more with 2 g/kg and fast rates",
-   "Haemolysis, more in blood groups A, B and AB",
-   "Fluid overload and transfusion-related acute lung injury",
-   "Anaphylaxis, especially with IgA deficiency and anti-IgA antibodies"
+   "Stroke, heart attack, deep vein thrombosis and pulmonary embolism can occur.",
+   "Acute kidney injury occurs mainly with products that contain sucrose.",
+   "Aseptic meningitis causes headache and neck stiffness within 2 days, more often after 2 g/kg and fast rates.",
+   "Haemolysis is more likely in blood groups A, B and AB.",
+   "Fluid overload and lung injury can occur.",
+   "Anaphylaxis can occur, above all in IgA deficiency with antibodies."
   ]
  },
  "interactions": [
-  "Live vaccines (measles, mumps, rubella, varicella): delay for 3 months; measles response may be blunted up to a year",
-  "Loop diuretics: avoid during infusion",
-  "Serology: passively transferred antibodies can give false positives (including Coombs test)",
-  "Efgartigimod: each lowers the other's effect; plan the timing"
+  "Delay live vaccines (measles, mumps, rubella, varicella) for 3 months. The response to measles vaccine may be weak for up to a year.",
+  "Avoid loop diuretics during the infusion.",
+  "Antibodies in the product can give false positive blood tests, including the Coombs test.",
+  "Efgartigimod and immunoglobulin weaken each other, so plan their timing."
  ],
  "contra": [
-  "Previous anaphylaxis to human immunoglobulin",
-  "IgA deficiency with anti-IgA antibodies",
-  "Hyperprolinaemia (proline-stabilised products such as Privigen)"
+  "Do not give it after anaphylaxis to human immunoglobulin.",
+  "Do not give it to a patient with IgA deficiency who has antibodies to IgA.",
+  "Do not give products stabilised with proline, such as Privigen, in hyperprolinaemia."
  ],
  "cautions": [
-  "Thrombotic risk: older age, obesity, immobility, past thrombosis, hyperviscosity, oestrogens",
-  "Kidney disease, diabetes, dehydration",
-  "Heart failure: volume load"
+  "Thrombosis is more likely with older age, obesity, immobility, previous thrombosis, thick blood and oestrogens.",
+  "Kidney injury is more likely with kidney disease, diabetes and dehydration.",
+  "The volume can precipitate heart failure."
  ],
  "boxed": [
   "US labels: thrombosis may occur; kidney dysfunction and failure, mainly with sucrose-containing products; use the minimum dose and rate in at-risk patients"
  ],
  "admin": [
-  "Follow the product's rates: for 10% Privigen, 0.3 mL/kg/h for 30 minutes, then up to 4.8 mL/kg/h if tolerated",
-  "Indian products include 5% and 10% strengths; rates differ by brand",
-  "Hydrate before infusion; premedicate with paracetamol and an antihistamine after previous reactions",
-  "Dose on adjusted body weight in obesity"
+  "Follow the rates of the product. For 10% Privigen, start at 0.3 mL/kg/h for 30 minutes, and increase to 4.8 mL/kg/h at most.",
+  "Indian products come as 5% and 10%, and their rates differ.",
+  "Hydrate the patient first. After an earlier reaction, give paracetamol and an antihistamine before the infusion.",
+  "In obesity calculate the dose on adjusted body weight."
  ],
  "monitor": [
-  "Pulse, blood pressure and temperature during infusion",
-  "Creatinine before and within a few days of each course",
-  "Haemoglobin at 2 to 4 days after high doses",
-  "In GBS and myasthenia: vital capacity and bulbar function"
+  "Check pulse, blood pressure and temperature during the infusion.",
+  "Check creatinine before each course and within a few days after it.",
+  "After high doses check haemoglobin at 2 to 4 days.",
+  "In Guillain-Barré syndrome and myasthenia follow vital capacity and swallowing."
  ],
  "refs": [
   "ean_gbs",

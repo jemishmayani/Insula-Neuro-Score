@@ -398,7 +398,7 @@ IND = {
     (NEURO, [("Rescue of 'off' periods in Parkinson's disease", "SC pen"), ("Severe motor fluctuations", "continuous SC infusion")]),
 ],
 "primidone": [
-    (NEURO, [("Focal and generalised tonic-clonic seizures", None), ("Essential tremor", "off-label; Level A evidence (AAN 2011)")]),
+    (NEURO, [("Focal and generalised tonic-clonic seizures", None), ("Essential tremor", "off-label; Level A evidence (American Academy of Neurology 2011)")]),
 ],
 "penicillamine": [
     (NEURO, [("Wilson disease", "chelation; risk of early neurological worsening")]),

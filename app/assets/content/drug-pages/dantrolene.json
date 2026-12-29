@@ -1,5 +1,5 @@
 {
- "summary": "Ryanodine receptor antagonist that stops excess calcium release in skeletal muscle. It is the specific treatment for malignant hyperthermia and is used in some severe hyperthermic drug reactions.",
+ "summary": "Dantrolene stops the release of calcium inside skeletal muscle. It is the only specific treatment for malignant hyperthermia, and it works best when it is given within minutes of the first signs. It is also used in severe neuroleptic malignant syndrome. Mixing the vials is slow, so give two or more people that task alone and start with the first vials that are ready.",
  "adult": [
   {
    "for": "Malignant hyperthermia crisis",
@@ -7,10 +7,10 @@
     {
      "route": "IV bolus, 20 mg vials",
      "lines": [
-      "2.5 mg/kg rapidly (about 200 mg in an adult)",
-      "Then 1 mg/kg every 5 minutes until end-tidal CO2 is below 6 kPa and temperature below 38.5 °C",
-      "Keep giving beyond 10 mg/kg if signs persist; up to 40 mg/kg has been used",
-      "If large doses fail, reconsider the diagnosis"
+      "2 to 2.5 mg/kg actual body weight as a rapid bolus, maximum 300 mg per dose (European Malignant Hyperthermia Group, 2024)",
+      "Repeat the same dose every 10 minutes until carbon dioxide falls and the temperature is controlled",
+      "More than 10 mg/kg in total may be needed. If that has not worked, reconsider the diagnosis",
+      "Older British guidance (Association of Anaesthetists, 2020) repeated 1 mg/kg every 5 minutes"
      ]
     }
    ]
@@ -61,7 +61,7 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change",
+  "No dose change is needed",
   "Each 20 mg vial contains 3 g mannitol, which adds diuresis; count it if mannitol is given for myoglobinuria"
  ],
  "hepatic": [
@@ -78,46 +78,45 @@
  "moa": "Binds the ryanodine receptor (RyR1) in skeletal muscle and reduces calcium release from the sarcoplasmic reticulum. This stops the runaway muscle metabolism, heat and CO2 production of MH. It has little effect on the heart.",
  "adverse": {
   "common": [
-   "Neuromuscular: muscle weakness, loss of grip strength",
-   "CNS: drowsiness, dizziness",
-   "Local: phlebitis from the alkaline solution (pH about 9.5)"
+   "Muscle weakness and a weak grip last for a day or two.",
+   "Drowsiness and dizziness may occur.",
+   "The alkaline solution causes phlebitis."
   ],
   "serious": [
-   "Respiratory weakness after recovery or prophylactic use",
-   "Hepatotoxicity",
-   "Pulmonary oedema, partly from the large fluid and mannitol load",
-   "Hyperkalaemia and cardiovascular collapse with calcium-channel blockers",
-   "Tissue necrosis if extravasated; anaphylaxis (rare)"
+   "Weak breathing can follow recovery.",
+   "Liver injury can occur.",
+   "Pulmonary oedema can occur, partly because of the large volume of fluid and mannitol.",
+   "Leakage outside the vein causes necrosis, and anaphylaxis is rare."
   ]
  },
  "interactions": [
-  "Verapamil and diltiazem: hyperkalaemia and cardiovascular collapse; never combine in a crisis",
-  "Non-depolarising relaxants such as vecuronium: block may be prolonged",
-  "CNS depressants: additive drowsiness"
+  "Verapamil or diltiazem with it can cause hyperkalaemia and cardiovascular collapse. Never combine them in a crisis.",
+  "The block from vecuronium and similar relaxants may last longer.",
+  "Other sedatives add to the drowsiness."
  ],
  "contra": [
-  "None in an MH crisis",
-  "Hypersensitivity to dantrolene or mannitol (UK)"
+  "There is no contraindication in a malignant hyperthermia crisis.",
+  "The UK label otherwise excludes hypersensitivity to dantrolene or mannitol."
  ],
  "cautions": [
-  "Lung or neuromuscular disease: watch breathing after doses",
-  "Liver disease with prolonged use"
+  "It weakens muscles, so watch the breathing in lung or neuromuscular disease.",
+  "Prolonged use can harm the liver."
  ],
  "boxed": [],
  "admin": [
-  "Mix each 20 mg vial with 60 mL water for injection without preservative; shake until clear",
-  "Never mix with saline or glucose 5%",
-  "Assign several people to reconstitute; it is slow and labour intensive",
-  "Give into a large, free-flowing vein; protect from light and use within 6 hours",
-  "Ryanodex 250 mg vials need only 5 mL water"
+  "Mix each 20 mg vial with 60 mL of water for injection without preservative, and shake it until it is clear.",
+  "Never mix it with saline or glucose 5%.",
+  "Give it into a large vein that runs freely. Protect it from light and use it within 6 hours.",
+  "The Ryanodex 250 mg vial needs only 5 mL of water."
  ],
  "monitor": [
-  "End-tidal CO2, minute ventilation, heart rate and core temperature",
-  "Arterial gases, potassium, CK (peaks at 12 to 24 hours), urine myoglobin and coagulation",
-  "Urine output above 1 mL/kg/hour",
-  "Liver enzymes after repeated doses"
+  "Follow end-tidal carbon dioxide, minute ventilation, heart rate and core temperature.",
+  "Check arterial gases, potassium, creatine kinase, urine myoglobin and clotting. Creatine kinase peaks at 12 to 24 hours.",
+  "Keep urine output above 1 mL/kg/hour.",
+  "Check liver enzymes after repeated doses."
  ],
  "refs": [
+  "na_emhg",
   "p3_strawn2007",
   "r3a_dantrolene",
   "d10_dantrium_uk",

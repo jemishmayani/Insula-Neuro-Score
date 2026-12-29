@@ -1,5 +1,5 @@
 === ns-tbi-classification-btf4
-title: TBI classification and BTF 4th edition thresholds
+title: Head injury: classification and Brain Trauma Foundation thresholds
 area: Neurotrauma
 summary: How head injury is graded clinically and on CT, and the numbers the Brain Trauma Foundation guideline asks you to treat to.
 keywords: tbi, head injury, btf, brain trauma foundation, gcs, marshall, rotterdam, icp threshold, cpp target, crash, crash-3, tranexamic acid
@@ -174,7 +174,7 @@ CT is the core investigation. Add CT angiography or DSA, to look for a traumatic
 - Leave an impaled object in place until it can be removed in theatre with control of nearby vessels. [ns_greenberg]
 
 # Medical care
-The 2001 guideline recommends prophylactic broad-spectrum antibiotics, and accepts seizure prophylaxis for the first week only. [ns_pbi2001] The 2024 consensus of the American Association for the Surgery of Trauma favours a short course of cefazolin, 3 days or less, with metronidazole when the wound is grossly contaminated. [v42_aast_abx]
+The 2001 American guideline on penetrating brain injury recommends prophylactic broad-spectrum antibiotics, and accepts seizure prophylaxis for the first week only. [ns_pbi2001] The 2024 consensus of the American Association for the Surgery of Trauma favours a short course of cefazolin, 3 days or less, with metronidazole when the wound is grossly contaminated. [v42_aast_abx]
 
 The second edition of the Brain Trauma Foundation guideline on penetrating injury (2026) advises pressure monitoring in severe injury, with intracranial pressure below 22 mmHg and perfusion pressure of 60 to 70 mmHg. The evidence is weak. [ns_btf_pbi2]
 

@@ -20,7 +20,7 @@
     {
      "route": "Guideline criteria",
      "lines": [
-      "AHS 2021: after failure or intolerance of 8-week trials of at least 2 established oral preventives",
+      "American Headache Society 2021: after failure or intolerance of 8-week trials of at least 2 established oral preventives",
       "SIGN 155: chronic migraine, after medication overuse is dealt with and at least 3 oral preventives have failed"
      ]
     }
@@ -30,11 +30,11 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy in children have not been established; specialist use only.",
  "renal": [
-  "No dose change in mild or moderate impairment",
+  "No dose change is needed in mild or moderate impairment",
   "Not studied when eGFR is below 30 mL/min/1.73 m2"
  ],
  "hepatic": [
-  "No dose change expected; not formally studied"
+  "No dose change is expected to be needed, although this has not been formally studied"
  ],
  "pregnancy": [
   "No adequate human data; monkey studies showed no harm",

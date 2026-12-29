@@ -219,7 +219,7 @@
    "label": "Diffuse injury IV (shift)",
    "summary": "Midline shift >5 mm, no lesion >25 mL.",
    "range": "IV",
-   "detail": "Correlate with clinical status according to local protocol."
+   "detail": "Read it with the GCS and pupils, and discuss evacuation or pressure monitoring with the neurosurgical team."
   },
   {
    "id": "c5",
@@ -235,7 +235,7 @@
    "label": "Non-evacuated mass lesion (VI)",
    "summary": "High- or mixed-density lesion >25 mL, not evacuated.",
    "range": "VI",
-   "detail": "Correlate with clinical status according to local protocol."
+   "detail": "Read it with the GCS and pupils, and discuss evacuation or pressure monitoring with the neurosurgical team."
   }
  ],
  "clinicalContext": [

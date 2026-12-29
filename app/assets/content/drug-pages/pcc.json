@@ -1,5 +1,5 @@
 {
- "summary": "Four-factor prothrombin complex concentrate contains factors II, VII, IX and X with proteins C and S. It is the first choice to reverse warfarin in intracranial haemorrhage and an option for factor Xa inhibitors.",
+ "summary": "Four-factor prothrombin complex concentrate contains factors II, VII, IX and X with proteins C and S. It is the first choice for reversing warfarin in intracranial haemorrhage. It is faster than plasma, needs a small volume and does not have to be thawed. It is also the usual choice for haemorrhage on apixaban or rivaroxaban. Give vitamin K with it when you reverse warfarin, because its effect wears off within a day.",
  "adult": [
   {
    "for": "Warfarin or other VKA reversal with major bleeding (Kcentra label)",
@@ -45,7 +45,7 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy in children have not been studied; dosing is specialist only.",
  "renal": [
-  "No dose change"
+  "No dose change is needed"
  ],
  "hepatic": [
   "No dose change; in liver disease the INR may not reflect bleeding risk"
@@ -59,43 +59,42 @@
  "moa": "Directly replaces the vitamin K-dependent clotting factors that warfarin depletes, correcting the INR within minutes. Factor VII lasts about 5 hours, so vitamin K is needed to sustain the effect.",
  "adverse": {
   "common": [
-   "Headache, nausea, vomiting",
-   "Cardiovascular: hypotension, tachycardia",
-   "Hypokalaemia"
+   "Headache, nausea and vomiting may occur.",
+   "Hypotension, a fast heart rate and low potassium are reported."
   ],
   "serious": [
-   "Arterial and venous thrombosis: stroke, MI, PE, DVT",
-   "Hypersensitivity and anaphylaxis",
-   "Heparin-induced thrombocytopenia with heparin-containing products"
+   "Stroke, heart attack, pulmonary embolism and deep vein thrombosis can occur.",
+   "Hypersensitivity and anaphylaxis can occur.",
+   "Products with heparin can cause heparin-induced thrombocytopenia."
   ]
  },
  "interactions": [
-  "Tranexamic acid and other antifibrinolytics: higher thrombosis risk",
-  "Other procoagulants (factor VIIa, andexanet): avoid combining",
-  "Do not mix with other drugs in the line"
+  "Tranexamic acid and other antifibrinolytics add to the risk of thrombosis.",
+  "Do not combine it with factor VIIa or andexanet.",
+  "Do not mix it with other drugs in the line."
  ],
  "contra": [
-  "Disseminated intravascular coagulation",
-  "Known heparin-induced thrombocytopenia (products contain heparin)",
-  "Anaphylaxis to the product or its components"
+  "Do not give it in disseminated intravascular coagulation.",
+  "Do not give a product that contains heparin to a patient with heparin-induced thrombocytopenia.",
+  "Do not give it after anaphylaxis to the product."
  ],
  "cautions": [
-  "Recent thrombosis, MI, stroke or unstable angina within 3 months",
-  "Products differ in factor content (3-factor vs 4-factor); check the vial",
-  "Made from human plasma: small infection risk"
+  "Take care after thrombosis, a heart attack, stroke or unstable angina in the past 3 months.",
+  "Some products contain three factors and others four. Read the vial.",
+  "It is made from human plasma and carries a very small risk of infection."
  ],
  "boxed": [
   "Fatal and non-fatal arterial and venous thromboembolic events; weigh reversal benefit against thrombosis risk"
  ],
  "admin": [
-  "Reconstitute and start within 4 hours",
-  "Infuse at 0.12 mL/kg/min (about 3 units/kg/min), maximum 210 units/min",
-  "Dose is in factor IX units; use actual weight up to 100 kg"
+  "Reconstitute it and start within 4 hours.",
+  "Infuse it at 0.12 mL/kg/min (about 3 units/kg/min), to a maximum of 210 units/min.",
+  "The dose is in units of factor IX. Use the actual weight, up to 100 kg."
  ],
  "monitor": [
-  "INR 15 to 60 minutes after the dose and again at 6 to 8 hours",
-  "Haematoma size on repeat imaging",
-  "Signs of thrombosis"
+  "Check the INR 15 to 60 minutes after the dose, and again at 6 to 8 hours.",
+  "Repeat the CT to see whether the haematoma has grown.",
+  "Look for signs of thrombosis."
  ],
  "refs": [
   "d04_kcentra",

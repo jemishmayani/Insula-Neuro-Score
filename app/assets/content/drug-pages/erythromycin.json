@@ -7,7 +7,7 @@
     {
      "route": "IV infusion",
      "lines": [
-      "100 to 250 mg three times a day for 24 to 48 hours (ESPEN 2023)",
+      "100 to 250 mg three times a day for 24 to 48 hours (European Society for Clinical Nutrition and Metabolism 2023)",
       "Stop after about 3 days: tachyphylaxis",
       "Consider post-pyloric feeding if intolerance persists"
      ]
@@ -44,7 +44,7 @@
  "paeds_note": "Prokinetic use in children is off-label and specialist only. Infantile hypertrophic pyloric stenosis is reported after use in young infants.",
  "renal": [
   "No set adjustment; hearing loss is more likely in kidney failure at high doses",
-  "Not removed by dialysis"
+  "Dialysis does not remove it"
  ],
  "hepatic": [
   "Use with care; monitor liver tests; hearing loss more likely at high doses"

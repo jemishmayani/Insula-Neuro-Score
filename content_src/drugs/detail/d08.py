@@ -180,7 +180,7 @@ DETAIL = {
         "paeds_note": "Safety in children is not established.",
         "renal": ["No dose change for the degrees of impairment studied (US label)"],
         "hepatic": ["No dose change for mild or moderate impairment (US label)"],
-        "pregnancy": ["No adequate human data; developmental toxicity in animals at high doses", "Use only if the benefit clearly outweighs the risk"],
+        "pregnancy": ["No adequate human data; developmental toxicity in animals at high doses", "Use it only if the benefit clearly outweighs the risk"],
         "lactation": ["Unknown in humans; passes into animal milk. Weigh benefit to mother against risk to infant"],
         "moa": "Scavenges hydroxyl and peroxyl radicals and inhibits lipid peroxidation, reducing oxidative stress thought to damage motor neurones and ischaemic brain tissue.",
         "adverse": {
@@ -237,7 +237,7 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "No paediatric indication.",
-        "renal": ["No dose change"],
+        "renal": ["No dose change is needed"],
         "hepatic": ["Mild to moderate: no change, titrate by tolerance; clearance about 20% lower in cirrhosis", "Severe: no data"],
         "pregnancy": ["No adequate human data; not recommended unless clearly needed"],
         "lactation": ["Unknown whether it passes into milk; avoid breastfeeding"],
@@ -354,7 +354,7 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "No paediatric indication.",
-        "renal": ["No dose change"],
+        "renal": ["No dose change is needed"],
         "hepatic": ["Mild: caution; 0.5 mg daily in the US label; stop if it progresses to moderate", "Moderate or severe: avoid (exposure up to several-fold higher)"],
         "pregnancy": ["Avoid as a precaution; no adequate human data"],
         "lactation": ["May suppress prolactin and lactation; use with caution"],
@@ -410,7 +410,7 @@ DETAIL = {
         "admin": ["Give the last dose by mid-afternoon to limit insomnia", "Withdraw gradually, for example halving the dose weekly", "Effect in Parkinson's may wane after months"],
         "monitor": ["Creatinine clearance for dosing", "Confusion and hallucinations", "Oedema and skin", "Level of consciousness scores when used after TBI"],
         "refs": ["p3_strawn2007", "r3n_amantadine", "nm_nice_ng71", "d08_giacino2012"],
-        "check": ["TBI regimen is from a single trial and AAN 2018 guidance; not licensed", "Adamantane-resistant influenza is now common; check current national advice before antiviral use"],
+        "check": ["TBI regimen is from a single trial and American Academy of Neurology 2018 guidance; not licensed", "Adamantane-resistant influenza is now common; check current national advice before antiviral use"],
     },
     "entacapone": {
         "summary": "Peripheral COMT inhibitor taken with every levodopa dose to prolong its effect in Parkinson's disease with end-of-dose wearing off.",
@@ -486,7 +486,7 @@ DETAIL = {
         "renal": ["Not studied; titrate with care"],
         "hepatic": ["Contraindicated in any hepatic impairment: metabolism falls and half-life lengthens"],
         "pregnancy": ["Not recommended; reproductive toxicity in animals", "Women who could become pregnant should use contraception"],
-        "lactation": ["Contraindicated"],
+        "lactation": ["It is contraindicated"],
         "moa": "Reversibly inhibits vesicular monoamine transporter 2, so dopamine, serotonin and noradrenaline are not stored in vesicles and are broken down. Dopamine depletion reduces chorea.",
         "adverse": {
             "common": ["Nervous system: sedation, drowsiness", "Psychiatric: depression, anxiety, insomnia", "Motor: parkinsonism, akathisia", "Gut: nausea"],
@@ -766,7 +766,7 @@ DETAIL = {
         "renal": ["Start low (4 mg in the UK) in moderate to severe impairment or dialysis", "Check creatinine and potassium after starting"],
         "hepatic": ["Moderate impairment: start 8 mg (US); UK starts 4 mg in mild to moderate", "Severe impairment or cholestasis: avoid"],
         "pregnancy": ["Contraindicated in the second and third trimesters, avoid in the first", "Stop as soon as pregnancy is detected"],
-        "lactation": ["Not recommended; no human data"],
+        "lactation": ["It is not recommended, because there are no human data"],
         "moa": "Blocks the AT1 receptor so angiotensin II cannot constrict vessels or release aldosterone. The migraine benefit mechanism is unclear.",
         "adverse": {
             "common": ["Cardiovascular: dizziness, hypotension, especially at the start", "Metabolic: hyperkalaemia", "Kidney: rise in creatinine", "Respiratory: upper respiratory infection"],

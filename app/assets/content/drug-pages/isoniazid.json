@@ -24,13 +24,13 @@
      ]
     },
     {
-     "route": "India, NTEP STW 2022",
+     "route": "India, national tuberculosis workflow 2022",
      "lines": [
       "2 months of HRZE, then HRE for at least 10 months, using FDCs by weight band"
      ]
     },
     {
-     "route": "India, ICMR adult TBM workflow 2022",
+     "route": "India, ICMR adult national tuberculous meningitis workflow 2022",
      "lines": [
       "2 months of HRZE (or HRZS), then HRZ for at least 10 months; ethambutol is dropped for toxicity"
      ]
@@ -85,7 +85,7 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change",
+  "No dose change is needed",
   "On haemodialysis, give after the session",
   "Give pyridoxine: kidney failure raises the neuropathy risk"
  ],

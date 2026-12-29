@@ -69,7 +69,7 @@
   "Not recommended; switch to LMWH"
  ],
  "lactation": [
-  "Breastfeeding not recommended (no human data)"
+  "Breastfeeding is not recommended, because there are no human data"
  ],
  "moa": "Directly and reversibly blocks free and clot-bound factor Xa, lowering thrombin generation without needing antithrombin.",
  "adverse": {
@@ -107,7 +107,7 @@
   "With or without food",
   "Tablets may be crushed and given in water or via nasogastric tube",
   "Before surgery: stop 48 hours before moderate or high bleeding-risk procedures, 24 hours before low-risk",
-  "Reversal: andexanet alfa where available, or 4-factor PCC 50 units/kg (NCS 2016); charcoal if taken within 2 hours"
+  "Reversal: andexanet alfa where available, or 4-factor PCC 50 units/kg (Neurocritical Care Society 2016); charcoal if taken within 2 hours"
  ],
  "monitor": [
   "Creatinine, age and weight at start and periodically",
@@ -123,7 +123,7 @@
   "pi"
  ],
  "check": [
-  "Apixaban for CVT is off-label; AHA 2024 statement supports DOACs but evidence is mainly for dabigatran",
+  "Apixaban for CVT is off-label; American Heart Association 2024 statement supports DOACs but evidence is mainly for dabigatran",
   "Neurosurgical procedures often need a longer stop than 48 hours by local protocol"
  ]
 }

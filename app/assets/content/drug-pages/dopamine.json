@@ -9,7 +9,7 @@
      "lines": [
       "Start 2 to 5 micrograms/kg/minute; titrate in steps of 5 to 10 micrograms/kg/minute",
       "Maximum 50 micrograms/kg/minute",
-      "SSC 2021: only if noradrenaline is unavailable, watching for arrhythmia"
+      "Surviving Sepsis Campaign 2021: only if noradrenaline is unavailable, watching for arrhythmia"
      ]
     }
    ]
@@ -20,7 +20,7 @@
     {
      "route": "IV infusion",
      "lines": [
-      "May be considered (AHA 2025); titrate to heart rate and perfusion"
+      "May be considered (American Heart Association 2025); titrate to heart rate and perfusion"
      ]
     }
    ]
@@ -54,18 +54,18 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Low-dose dopamine does not protect the kidney; SSC 2021 recommends against it for that purpose",
+  "Low-dose dopamine does not protect the kidney; Surviving Sepsis Campaign 2021 recommends against it for that purpose",
   "In hypovolaemia it can reduce renal perfusion despite normal pressure"
  ],
  "hepatic": [
-  "No label adjustment"
+  "The label gives no dose change"
  ],
  "pregnancy": [
   "No human data; do not withhold in life-threatening hypotension",
   "With some oxytocics it can cause severe maternal hypertension"
  ],
  "lactation": [
-  "No data"
+  "There are no data"
  ],
  "moa": "Below about 5 micrograms/kg/minute it stimulates dopamine receptors in renal and mesenteric vessels; at 5 to 10 it stimulates beta-1 receptors; above 10 alpha-1 vasoconstriction predominates. It also releases noradrenaline from nerve endings.",
  "adverse": {

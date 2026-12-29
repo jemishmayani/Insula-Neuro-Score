@@ -21,8 +21,8 @@
      "route": "Oral",
      "lines": [
       "WHO and ATS: first 2 months only",
-      "NTEP STW 2022: continued as HRE for at least 10 months",
-      "ICMR adult TBM workflow 2022: dropped after 2 months because of toxicity"
+      "national tuberculosis workflow 2022: continued as HRE for at least 10 months",
+      "ICMR adult national tuberculous meningitis workflow 2022: dropped after 2 months because of toxicity"
      ]
     }
    ]
@@ -62,10 +62,10 @@
   "No dose change; useful in regimens for patients with liver disease"
  ],
  "pregnancy": [
-  "Safe in pregnancy"
+  "It is safe in pregnancy"
  ],
  "lactation": [
-  "Compatible with breastfeeding"
+  "It is compatible with breastfeeding"
  ],
  "moa": "Inhibits mycobacterial arabinosyl transferases, blocking arabinogalactan synthesis in the cell wall. Mainly bacteriostatic; enters CSF only when the meninges are inflamed.",
  "adverse": {

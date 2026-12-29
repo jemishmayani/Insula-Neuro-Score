@@ -1,5 +1,5 @@
 {
- "summary": "Concentrated sodium chloride (3% to 23.4%) given intravenously to lower raised intracranial pressure, and 3% to treat severe symptomatic hyponatraemia. It is a high-alert medicine because strengths are easily confused.",
+ "summary": "Hypertonic saline is sodium chloride in strengths from 3% to 23.4%. It lowers raised intracranial pressure by drawing water out of the brain and, unlike mannitol, it raises blood volume. This makes it a good choice in a hypotensive patient. The 3% strength also treats severe symptomatic hyponatraemia. The strengths are easily confused, and an error can be fatal, so check the label with a second person.",
  "adult": [
   {
    "for": "Raised intracranial pressure (practice examples)",
@@ -85,49 +85,49 @@
   "No specific risk from the salt itself; manage sodium and fluid as for any adult"
  ],
  "lactation": [
-  "Compatible"
+  "It is compatible with breastfeeding"
  ],
  "moa": "Raises serum sodium and osmolality. Sodium crosses the intact blood-brain barrier poorly, so water leaves the brain. It also expands circulating volume, which helps when blood pressure is low.",
  "adverse": {
   "common": [
-   "Electrolytes: hypernatraemia, hyperchloraemic metabolic acidosis, hypokalaemia",
-   "Local: phlebitis and pain with peripheral 3%",
-   "Fluid: rise in blood volume"
+   "High sodium, high chloride with acidosis, and low potassium are expected.",
+   "A peripheral infusion of 3% may cause pain and phlebitis.",
+   "Blood volume rises."
   ],
   "serious": [
-   "Neurological: osmotic demyelination after too rapid correction of chronic hyponatraemia",
-   "Neurological: rebound oedema if sodium falls quickly after prolonged hypernatraemia",
-   "Cardiorespiratory: pulmonary oedema and heart failure",
-   "Kidney: acute kidney injury with sustained sodium above about 160 mmol/L",
-   "Local: tissue necrosis after extravasation of strong solutions"
+   "Osmotic demyelination follows correction of chronic hyponatraemia that is too fast.",
+   "Brain swelling can return if sodium falls quickly after days of a high level.",
+   "Pulmonary oedema and heart failure can occur.",
+   "A sodium that stays above about 160 mmol/L can injure the kidneys.",
+   "Strong solutions cause necrosis if they leak outside the vein."
   ]
  },
  "interactions": [
-  "Desmopressin and diuretics change the sodium course: recalculate the plan",
-  "Other chloride-rich fluids add to hyperchloraemic acidosis",
-  "Mannitol: additive osmotic and fluid shifts"
+  "Desmopressin and diuretics change the course of sodium, so review the plan when you start or stop them.",
+  "Other fluids rich in chloride add to the acidosis.",
+  "Mannitol adds to the osmotic and fluid shifts."
  ],
  "contra": [
-  "Existing hypernatraemia",
-  "Chronic asymptomatic hyponatraemia (bolus treatment is not indicated)"
+  "Do not give it when sodium is already high.",
+  "Do not give a bolus for chronic hyponatraemia without symptoms."
  ],
  "cautions": [
-  "Heart failure or fluid overload",
-  "Chronic hyponatraemia with alcoholism, malnutrition, hypokalaemia or liver disease: highest risk of osmotic demyelination",
-  "Avoid sustained sodium above 160 mmol/L in children for more than 72 hours"
+  "It can overload a patient with heart failure.",
+  "The risk of osmotic demyelination is highest in chronic hyponatraemia with alcoholism, malnutrition, low potassium or liver disease.",
+  "In children avoid a sodium above 160 mmol/L for more than 72 hours."
  ],
  "boxed": [],
  "admin": [
-  "IV only; label the strength in large letters and double-check before giving",
-  "3% can run through a large peripheral vein in many units; anything stronger needs a central line",
-  "Do not add other drugs to the bag",
-  "Where ready-made 3% is not stocked, prepare it from a written unit recipe and label it clearly"
+  "Give it IV only. Write the strength in large letters and double-check it.",
+  "Many units run 3% through a large peripheral vein. Anything stronger needs a central line.",
+  "Do not add other drugs to the bag.",
+  "Where 3% is not supplied ready made, prepare it from a written recipe and label it clearly."
  ],
  "monitor": [
-  "Serum sodium every 4 to 6 hours, and every 2 to 4 hours during hyponatraemia correction",
-  "Chloride, potassium and acid-base",
-  "Fluid balance and urine output",
-  "ICP and CPP where monitored"
+  "Check sodium every 4 to 6 hours, and every 2 to 4 hours while you correct hyponatraemia.",
+  "Check chloride, potassium and acid-base balance.",
+  "Record fluid balance and urine output.",
+  "Follow intracranial pressure and perfusion pressure where they are measured."
  ],
  "refs": [
   "cook2020",

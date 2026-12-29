@@ -4,7 +4,7 @@ donepezil, memantine), and reserve antimicrobials for resistant Gram-negative an
 sodium, liposomal amphotericin B, fluconazole). Covers perioperative continuation of levodopa and the dopamine-antagonist trap,
 cholinesterase inhibitors and suxamethonium, carbapenem-resistant postneurosurgical meningitis and ventriculitis, cryptococcal
 meningitis, CNS candidiasis and rhino-orbito-cerebral mucormycosis. Adult doses. Drafted from the cited FDA labels and UK SmPCs,
-Parkinson's UK and NICE NG71 guidance, the 2019 international polymyxin consensus, the IDSA 2016 candidiasis and 2017
+Parkinson's UK and NICE NG71 guidance, the 2019 international polymyxin consensus, the Infectious Diseases Society of America 2016 candidiasis and 2017
 ventriculitis guidelines, the NIH adult opportunistic infection guideline, the WHO 2022 cryptococcal guideline and the 2019 global
 mucormycosis guideline; pending pharmacist review."""
 from monographs import M
@@ -132,7 +132,7 @@ M("colistin", "Colistin (colistimethate sodium)", "Polymyxin antibiotic", [],
   ["The commonest error is confusing million IU, mg CBA and mg colistimethate sodium; the same number means very different doses",
    "Polymyxin B is preferred over colistin for systemic therapy where available, because it needs no prodrug conversion and causes less kidney injury; colistin is preferred for lower urinary tract infection",
    "For invasive carbapenem-resistant Enterobacterales infection, give a polymyxin with at least one other active agent",
-   "Systemic colistin penetrates CSF poorly; the IDSA 2017 guideline recommends IV plus intraventricular colistimethate or polymyxin B for carbapenem-resistant Acinetobacter ventriculitis",
+   "Systemic colistin penetrates CSF poorly; the Infectious Diseases Society of America 2017 guideline recommends IV plus intraventricular colistimethate or polymyxin B for carbapenem-resistant Acinetobacter ventriculitis",
    "Use only preservative-free preparations for intraventricular doses, prepared and given under specialist microbiology advice",
    "Calculate kidney function from adjusted body weight in obesity; the US label doses by ideal body weight"],
   ["nm_tsuji", "nm_colomycin", "nm_colymycin", "ab_idsa2017", "pi"]),

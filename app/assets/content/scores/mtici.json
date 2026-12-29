@@ -134,7 +134,7 @@
    "label": "No perfusion",
    "summary": "No antegrade flow beyond the occlusion.",
    "range": "mTICI 0",
-   "detail": "Assess further management according to the clinical situation and local protocol."
+   "detail": "Reperfusion has not been achieved. Consider a further pass, weighing it against the time and the risk of vessel injury."
   },
   {
    "id": "s2",
@@ -142,7 +142,7 @@
    "label": "Minimal perfusion",
    "summary": "Contrast passes the occlusion with limited, slow distal branch filling and little perfusion.",
    "range": "mTICI 1",
-   "detail": "Assess further management according to the clinical situation and local protocol."
+   "detail": "Reperfusion has not been achieved. Consider a further pass, weighing it against the time and the risk of vessel injury."
   },
   {
    "id": "s3",

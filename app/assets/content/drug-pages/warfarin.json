@@ -1,5 +1,5 @@
 {
- "summary": "Oral vitamin K antagonist dosed to an INR target. Used for AF with mechanical valves or moderate to severe mitral stenosis, VTE, and cerebral venous thrombosis after heparin. Needs urgent reversal with vitamin K and PCC in intracranial haemorrhage.",
+ "summary": "Warfarin blocks the vitamin K cycle, and its dose is adjusted to an INR target. It remains the treatment for atrial fibrillation with a mechanical valve or with moderate to severe mitral stenosis, and is an option for venous thrombosis after heparin. Many drugs used in neurology change the INR. When a patient on warfarin bleeds into the brain, reverse it within the hour with prothrombin complex concentrate and vitamin K.",
  "adult": [
   {
    "for": "AF, VTE and cerebral venous thrombosis",
@@ -33,7 +33,7 @@
      "route": "Reversal",
      "lines": [
       "Stop warfarin",
-      "INR 2 or more: 4-factor PCC by INR and weight, preferred over fresh frozen plasma (AHA 2026)",
+      "INR 2 or more: 4-factor PCC by INR and weight, preferred over fresh frozen plasma (American Heart Association 2026)",
       "INR 1.3 to 1.9: PCC may be reasonable",
       "Vitamin K 10 mg IV once, straight after the PCC",
       "Recheck INR within 30 minutes to 1 hour"
@@ -61,52 +61,49 @@
  "moa": "Blocks vitamin K epoxide reductase, so the liver makes inactive factors II, VII, IX and X and proteins C and S. Full effect takes several days as existing factors clear.",
  "adverse": {
   "common": [
-   "Haematology: minor bleeding, bruising, nosebleeds",
-   "Gastrointestinal: nausea, taste change",
-   "Skin: hair loss, rash"
+   "Minor bleeding, bruises and nosebleeds are common.",
+   "Nausea, a change in taste, hair loss and rash occur."
   ],
   "serious": [
-   "Major or fatal bleeding, including intracranial (boxed)",
-   "Skin and fat necrosis in the first days, linked to protein C deficiency",
-   "Calciphylaxis",
-   "Purple toe syndrome and cholesterol emboli",
-   "Anticoagulant-related acute kidney injury"
+   "Major or fatal bleeding can occur, including within the skull.",
+   "Skin and fat may necrose in the first days, which is linked to protein C deficiency.",
+   "Calciphylaxis and purple toe syndrome are rare.",
+   "A very high INR can injure the kidneys."
   ]
  },
  "interactions": [
-  "Raise INR: amiodarone, fluconazole and other azoles, metronidazole, cotrimoxazole, macrolides, quinolones",
-  "Lower INR: carbamazepine, phenytoin, phenobarbital, rifampicin",
-  "Phenytoin can first raise then lower the INR; valproate displaces warfarin",
-  "Antiplatelets, NSAIDs, SSRIs: more bleeding without INR change",
-  "Diet changes in vitamin K and herbal products (ginkgo, garlic, St John's wort)"
+  "Amiodarone, azoles such as fluconazole, metronidazole, co-trimoxazole, macrolides and quinolones raise the INR.",
+  "Carbamazepine, phenobarbital and rifampicin lower it.",
+  "Phenytoin can first raise and later lower it. Valproate displaces warfarin from albumin.",
+  "Antiplatelets, NSAIDs and SSRIs cause bleeding without changing the INR.",
+  "Changes in dietary vitamin K, and herbal products such as ginkgo, garlic and St John's wort, matter too."
  ],
  "contra": [
-  "Pregnancy, except mechanical valves",
-  "Active bleeding or bleeding tendency",
-  "Recent or planned brain, spine or eye surgery",
-  "Cerebral aneurysm, aortic dissection",
-  "Malignant hypertension",
-  "Spinal puncture or major regional block",
-  "Unsupervised patients unable to adhere"
+  "Do not give it in pregnancy, except to a woman with a mechanical valve.",
+  "Do not give it with active bleeding or a tendency to bleed.",
+  "Do not give it around surgery on the brain, spine or eye.",
+  "Do not give it with a cerebral aneurysm, aortic dissection or malignant hypertension.",
+  "Do not give it around a spinal puncture or a major regional block.",
+  "Do not start it in a patient who cannot follow the treatment and has no supervision."
  ],
  "cautions": [
-  "Older age, falls, prior GI bleeding",
-  "Thyroid disease, fever and heart failure change INR",
-  "Protein C or S deficiency: overlap with heparin to avoid skin necrosis"
+  "Take care in older patients, after falls and after bleeding from the gut.",
+  "Thyroid disease, fever and heart failure change the INR.",
+  "In protein C or S deficiency start it with heparin, to avoid necrosis of the skin."
  ],
  "boxed": [
   "Can cause major or fatal bleeding; regular INR monitoring is needed"
  ],
  "admin": [
-  "Same time each day; keep a consistent diet",
-  "Elective neurosurgery: usually stopped about 5 days before with an INR check; bridging per local protocol",
-  "Restart after ICH is a specialist decision, usually after several weeks"
+  "Take it at the same time each day and keep the diet steady.",
+  "Before elective neurosurgery it is usually stopped about 5 days ahead, with an INR check. Bridging follows the local protocol.",
+  "Restarting it after an intracerebral haemorrhage is a specialist decision, usually after several weeks."
  ],
  "monitor": [
-  "INR daily during initiation until stable, then every 1 to 4 weeks",
-  "INR on the day of any procedure",
-  "INR more often when antiseizure drugs or antibiotics start or stop",
-  "New headache or neurological change"
+  "Check the INR every day at the start until it is stable, and then every 1 to 4 weeks.",
+  "Check it on the day of any procedure.",
+  "Check it more often when an antiseizure medicine or antibiotic is started or stopped.",
+  "Take a new headache or neurological change as bleeding until a CT shows otherwise."
  ],
  "refs": [
   "aha_ich26",

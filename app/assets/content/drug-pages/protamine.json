@@ -1,5 +1,5 @@
 {
- "summary": "Strongly basic protein that binds and neutralises heparin. Used to reverse unfractionated heparin and, partly, enoxaparin in bleeding or after bypass.",
+ "summary": "Protamine is a strongly basic protein that binds heparin and neutralises it within minutes. It reverses unfractionated heparin fully and enoxaparin only in part. Give it slowly, because a fast injection can cause severe hypotension and collapse. Too much of it can itself cause bleeding.",
  "adult": [
   {
    "for": "Unfractionated heparin reversal",
@@ -31,57 +31,56 @@
  "paeds": [],
  "paeds_note": "Safety in children is not established in the label; in practice the same heparin-based calculation is used under specialist advice.",
  "renal": [
-  "No dose change"
+  "No dose change is needed"
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed"
  ],
  "pregnancy": [
-  "No animal studies; use only if clearly needed"
+  "There are no animal studies, so use it only if it is clearly needed"
  ],
  "lactation": [
-  "Unknown whether it enters milk; caution"
+  "It is not known whether it enters milk, so use it with caution"
  ],
  "moa": "Positively charged protamine binds negatively charged heparin, forming an inactive salt. Onset is within 5 minutes. Excess protamine has a weak anticoagulant effect of its own.",
  "adverse": {
   "common": [
-   "Cardiovascular: sudden hypotension, bradycardia",
-   "Flushing, warmth, dyspnoea",
-   "Nausea, vomiting"
+   "Blood pressure may fall suddenly, with a slow heart rate.",
+   "Flushing, warmth, breathlessness, nausea and vomiting may occur."
   ],
   "serious": [
-   "Anaphylaxis and circulatory collapse",
-   "Catastrophic pulmonary vasoconstriction and pulmonary hypertension",
-   "Non-cardiogenic pulmonary oedema",
-   "Heparin rebound bleeding 30 minutes to 18 hours later"
+   "Anaphylaxis and circulatory collapse can occur.",
+   "Severe constriction of the pulmonary vessels can cause right heart failure.",
+   "Pulmonary oedema can occur without heart failure.",
+   "The effect of heparin can return 30 minutes to 18 hours later."
   ]
  },
  "interactions": [
-  "NPH or protamine zinc insulin users: higher allergy risk",
-  "Incompatible with several penicillins and cephalosporins in the line",
-  "Does not reverse fondaparinux or direct oral anticoagulants"
+  "Patients who use NPH or protamine zinc insulin are at higher risk of allergy.",
+  "It is incompatible with several penicillins and cephalosporins in the line.",
+  "It does not reverse fondaparinux or direct oral anticoagulants."
  ],
  "contra": [
-  "Previous intolerance to protamine",
-  "Bleeding without prior heparin"
+  "Do not give it after a previous reaction to protamine.",
+  "Do not give it for bleeding when heparin has not been used."
  ],
  "cautions": [
-  "Fish allergy, vasectomy or infertile men, prior protamine exposure",
-  "Severe left ventricular dysfunction or pulmonary hypertension",
-  "Doses above 50 mg in a short time"
+  "Allergy is more likely in people with fish allergy, after vasectomy, in infertile men and after earlier exposure to protamine.",
+  "Take care in severe left ventricular dysfunction or pulmonary hypertension.",
+  "Avoid more than 50 mg in a short time."
  ],
  "boxed": [
   "Can cause severe hypotension, collapse, pulmonary oedema and pulmonary hypertension; have vasopressors and resuscitation ready"
  ],
  "admin": [
-  "Give very slowly over about 10 minutes (no faster than 5 mg/min)",
-  "May be diluted in saline or 5% glucose; do not store",
-  "Guide further doses by aPTT or ACT"
+  "Give it over about 10 minutes, and no faster than 5 mg/min.",
+  "It may be diluted in saline or glucose 5%, but not stored.",
+  "Let the aPTT or activated clotting time guide a further dose."
  ],
  "monitor": [
-  "Blood pressure, heart rate and oxygen saturation during injection",
-  "aPTT or ACT 5 to 15 minutes after the dose",
-  "Watch for rebound bleeding for 18 hours"
+  "Watch blood pressure, heart rate and oxygen saturation during the injection.",
+  "Check the aPTT or activated clotting time 5 to 15 minutes after the dose.",
+  "Watch for a return of bleeding for 18 hours."
  ],
  "refs": [
   "d04_protamine",

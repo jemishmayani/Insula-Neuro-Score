@@ -157,7 +157,7 @@
    "range": "3",
    "min": 3,
    "max": 3,
-   "detail": "Assess airway, neurological status and reversible causes according to the clinical situation and local protocol."
+   "detail": "Protect the airway, look for other reversible causes, and discuss urgent drainage with the neurosurgical team."
   },
   {
    "id": "g4",
@@ -167,7 +167,7 @@
    "range": "4",
    "min": 4,
    "max": 4,
-   "detail": "Assess airway, neurological status and reversible causes according to the clinical situation and local protocol."
+   "detail": "Protect the airway, look for other reversible causes, and discuss urgent drainage with the neurosurgical team."
   }
  ],
  "clinicalContext": [
@@ -186,7 +186,7 @@
   {
    "when": "total >= 3",
    "importance": "major",
-   "text": "Depressed consciousness with severe deficit: assess according to the clinical situation and local protocol."
+   "text": "Depressed consciousness with a severe deficit. Protect the airway and discuss urgent drainage."
   }
  ],
  "limitations": [

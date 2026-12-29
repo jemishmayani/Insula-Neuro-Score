@@ -208,7 +208,7 @@
    "label": "SEDAN 0",
    "summary": "Symptomatic intracranial haemorrhage after thrombolysis in the original cohorts: 1.4% (derivation) and 1.0% (validation).",
    "range": "0",
-   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Integrate with the clinical picture and local protocol.",
+   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Do not withhold thrombolysis because of the score alone.",
    "min": 0,
    "max": 0
   },
@@ -218,7 +218,7 @@
    "label": "SEDAN 1",
    "summary": "Symptomatic intracranial haemorrhage after thrombolysis in the original cohorts: 2.9% and 3.5%.",
    "range": "1",
-   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Integrate with the clinical picture and local protocol.",
+   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Do not withhold thrombolysis because of the score alone.",
    "min": 1,
    "max": 1
   },
@@ -228,7 +228,7 @@
    "label": "SEDAN 2",
    "summary": "Symptomatic intracranial haemorrhage after thrombolysis in the original cohorts: 8.5% and 5.1%.",
    "range": "2",
-   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Integrate with the clinical picture and local protocol.",
+   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Do not withhold thrombolysis because of the score alone.",
    "min": 2,
    "max": 2
   },
@@ -238,7 +238,7 @@
    "label": "SEDAN 3",
    "summary": "Symptomatic intracranial haemorrhage after thrombolysis in the original cohorts: 12.2% and 9.2%.",
    "range": "3",
-   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Integrate with the clinical picture and local protocol.",
+   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Do not withhold thrombolysis because of the score alone.",
    "min": 3,
    "max": 3
   },
@@ -248,7 +248,7 @@
    "label": "SEDAN 4",
    "summary": "Symptomatic intracranial haemorrhage after thrombolysis in the original cohorts: 21.7% and 16.9%.",
    "range": "4",
-   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Integrate with the clinical picture and local protocol.",
+   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Do not withhold thrombolysis because of the score alone.",
    "min": 4,
    "max": 4
   },
@@ -258,7 +258,7 @@
    "label": "SEDAN 5",
    "summary": "Symptomatic intracranial haemorrhage after thrombolysis in the original cohorts: 33.3% and 27.8%.",
    "range": "5",
-   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Integrate with the clinical picture and local protocol.",
+   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Do not withhold thrombolysis because of the score alone.",
    "min": 5,
    "max": 5
   },
@@ -268,7 +268,7 @@
    "label": "SEDAN 6",
    "summary": "Highest score. The original publication does not report a rate for a score of 6; at 5 it was 33.3% (derivation) and 27.8% (validation).",
    "range": "6",
-   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Integrate with the clinical picture and local protocol.",
+   "detail": "A group-level association in the derivation and validation cohorts, not an individual prediction. Do not withhold thrombolysis because of the score alone.",
    "min": 6,
    "max": 6
   }
@@ -323,7 +323,7 @@
   "what": "A 0–6 score from admission glucose, early infarct signs, hyperdense artery sign, age over 75 and NIHSS 10 or more.",
   "whenToUse": "Ischaemic stroke treated, or being considered for treatment, with intravenous thrombolysis, to estimate symptomatic haemorrhage risk.",
   "howToPerform": "Take the admission glucose and NIHSS and the admission plain CT. Score glucose 0, 1 or 2 and one point for each other item present. Sum.",
-  "clinicalContext": "A risk communication and monitoring aid; it does not replace the treatment decision or local protocol."
+  "clinicalContext": "A help in explaining risk and planning monitoring. It does not replace the treatment decision."
  },
  "sources": [
   {

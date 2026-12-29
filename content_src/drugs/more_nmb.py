@@ -105,7 +105,7 @@ M("vecuronium", "Vecuronium", "Non-depolarising neuromuscular blocker (aminoster
   ["Train-of-four monitoring", "Sedation depth", "Kidney and liver function with prolonged infusion"],
   ["Myasthenia gravis and Lambert–Eaton syndrome: small doses may have profound effects", "Liver disease (cirrhosis, cholestasis) prolongs recovery",
    "In ICU, prefer the shortest course and daily review; organ-independent cisatracurium is often preferred for long infusions",
-   "Stop neuromuscular blockers before clinical brain death testing (SCCM)"],
+   "Stop neuromuscular blockers before clinical brain death testing (Society of Critical Care Medicine)"],
   ["nmb_vec", "nmb_roc", "nmb_cis", "nmb_sccm", "ismp_high", "nmb_ismp_tmsbp", "pi"]),
 
 M("atracurium", "Atracurium", "Non-depolarising neuromuscular blocker (benzylisoquinolinium)", [],
@@ -149,11 +149,11 @@ M("cisatracurium", "Cisatracurium", "Non-depolarising neuromuscular blocker (ben
   ["Chronic phenytoin or carbamazepine shortens the block and raises infusion requirements", "Inhaled anaesthetics, aminoglycosides, magnesium, lithium, local anaesthetics, procainamide and quinidine prolong the block",
    "Suxamethonium given first speeds onset without changing duration"],
   ["Prolonged block, muscle weakness and myopathy after long ICU use", "Anaphylaxis", "Bradycardia and hypotension (uncommon)"],
-  ["Train-of-four as part of a broader clinical assessment (SCCM)", "Deep sedation and analgesia before and during paralysis", "Eye care (lubrication and lid closure)"],
+  ["Train-of-four as part of a broader clinical assessment (Society of Critical Care Medicine)", "Deep sedation and analgesia before and during paralysis", "Eye care (lubrication and lid closure)"],
   ["Hemiparesis or paraparesis: resistance in the affected limbs; monitor a non-paretic limb (important after stroke or spinal cord injury)",
    "Burns: resistance; higher doses may be needed",
    "Laudanosine levels are higher in kidney or liver failure with prolonged use; it caused seizures in animals",
-   "Stop neuromuscular blockers before clinical brain death testing (SCCM)"],
+   "Stop neuromuscular blockers before clinical brain death testing (Society of Critical Care Medicine)"],
   ["nmb_cis", "nmb_sccm", "ismp_high", "nmb_ismp_tmsbp", "pi"]),
 
 M("sugammadex", "Sugammadex", "Selective relaxant binding agent (modified gamma-cyclodextrin)", [],

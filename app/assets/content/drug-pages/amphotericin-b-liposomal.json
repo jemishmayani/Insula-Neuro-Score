@@ -59,7 +59,7 @@
      "route": "IV infusion",
      "lines": [
       "Same mg/kg doses as adults",
-      "CNS infection: 3 to 5 mg/kg daily (IDSA 2017)",
+      "CNS infection: 3 to 5 mg/kg daily (Infectious Diseases Society of America 2017)",
       "Cryptococcal meningitis: WHO single 10 mg/kg regimen also covers children"
      ]
     }
@@ -72,7 +72,7 @@
   "Less nephrotoxic than conventional amphotericin"
  ],
  "hepatic": [
-  "No set adjustment"
+  "There is no set dose change"
  ],
  "pregnancy": [
   "No adequate human studies; amphotericin is the preferred antifungal for serious infection in pregnancy"

@@ -51,10 +51,10 @@ DETAIL = {
 
     # ------------------------------------------------------------------ lorazepam
     "lorazepam": {
-        "summary": "Intermediate-acting benzodiazepine and a first-line IV drug for status epilepticus. Its anticonvulsant effect lasts hours, longer than diazepam. Also used for premedication, agitation, catatonia and alcohol withdrawal.",
+        "summary": "Lorazepam is a first-line IV drug for convulsive status epilepticus. Its effect on seizures lasts for hours, longer than that of diazepam, although both act within minutes. It is also used before procedures and in agitation, catatonia and alcohol withdrawal. The commonest error in status epilepticus is to give too little.",
         "adult": [
             {"for": "Convulsive status epilepticus", "routes": [
-                {"route": "IV", "lines": ["0.1 mg/kg, maximum 4 mg per dose (AES 2016)", "US label: 4 mg slowly at 2 mg/min", "Repeat once after 5 to 15 minutes if seizures continue", "Then load a second-line drug; do not give more than two benzodiazepine doses"]},
+                {"route": "IV", "lines": ["0.1 mg/kg, maximum 4 mg per dose (American Epilepsy Society 2016)", "US label: 4 mg slowly at 2 mg/min", "Repeat once after 5 to 15 minutes if seizures continue", "Then load a second-line drug; do not give more than two benzodiazepine doses"]},
             ]},
             {"for": "Premedication and procedural sedation", "routes": [
                 {"route": "IV", "lines": ["About 0.044 mg/kg, maximum 2 mg, 15 to 20 minutes before the procedure"]},
@@ -66,32 +66,63 @@ DETAIL = {
         ],
         "paeds": [
             {"for": "Convulsive status epilepticus", "routes": [
-                {"route": "IV", "lines": ["0.1 mg/kg, maximum 4 mg per dose; may repeat once (AES 2016)", "Paradoxical excitation is more common under 8 years"]},
+                {"route": "IV", "lines": ["0.1 mg/kg, maximum 4 mg per dose; may repeat once (American Epilepsy Society 2016)", "Paradoxical excitation is more common under 8 years"]},
             ]},
         ],
         "paeds_note": "US label: efficacy in paediatric status epilepticus not established; guideline dosing is shown.",
         "renal": ["Single doses: no change", "Label does not recommend it in kidney failure", "Propylene glycol and polyethylene glycol in the vehicle can accumulate with repeated doses or infusions"],
         "hepatic": ["Glucuronidated, no CYP metabolism or active metabolite, so often preferred in liver disease", "Use lower doses in severe impairment; label advises against use in hepatic failure", "Can precipitate hepatic encephalopathy"],
         "pregnancy": ["Late-pregnancy use can cause neonatal sedation, floppiness and withdrawal", "Parenteral use in labour is not recommended; status epilepticus in pregnancy should still be treated"],
-        "lactation": ["Passes into breast milk", "Single doses are compatible; watch the infant for sedation and poor feeding with repeated doses"],
+        "lactation": ["It passes into milk", "Single doses are compatible; watch the infant for sedation and poor feeding with repeated doses"],
         "moa": "Positive allosteric modulator of GABA-A receptors: increases how often the chloride channel opens, hyperpolarising neurons. Lower lipid solubility than diazepam keeps it in the brain longer.",
         "adverse": {
-            "common": ["Neurological: sedation, dizziness, unsteadiness, amnesia", "Paradoxical agitation, especially in children and older adults", "Local: pain at the injection site"],
-            "serious": ["Respiratory depression and apnoea", "Hypotension", "Propylene glycol toxicity with high doses: lactic acidosis, hyperosmolality, kidney injury", "Dependence and withdrawal seizures after prolonged use"],
+            "common": [
+                "Sedation, dizziness, unsteadiness and loss of memory for events are common.",
+                "Some patients become agitated instead, mostly children and older adults.",
+                "The injection may be painful.",
+            ],
+            "serious": [
+                "Respiratory depression, apnoea and hypotension can occur.",
+                "High doses can cause propylene glycol toxicity, with lactic acidosis, high osmolality and kidney injury.",
+                "Dependence develops with prolonged use, and withdrawal can cause seizures.",
+            ],
         },
-        "interactions": ["Opioids, propofol and other sedatives: additive respiratory depression", "Valproate: lorazepam clearance falls; halve the lorazepam dose", "Probenecid: halve the lorazepam dose", "Clozapine: marked sedation and respiratory collapse reported with benzodiazepines", "Alcohol: additive CNS depression"],
-        "contra": ["Hypersensitivity to benzodiazepines or the vehicle (propylene glycol, polyethylene glycol, benzyl alcohol)", "Acute narrow-angle glaucoma", "Sleep apnoea or severe respiratory insufficiency, unless ventilated", "Intra-arterial injection", "Premature infants (benzyl alcohol)"],
-        "cautions": ["Myasthenia gravis", "Older or debilitated patients: lower doses", "Under-dosing in status epilepticus is a common error"],
+        "interactions": [
+            "Opioids, propofol, alcohol and other sedatives add to respiratory depression.",
+            "Valproate and probenecid slow its clearance, so halve the dose of lorazepam.",
+            "With clozapine, marked sedation and respiratory collapse have been reported.",
+        ],
+        "contra": [
+            "Do not give it to a patient with hypersensitivity to benzodiazepines, propylene glycol, polyethylene glycol or benzyl alcohol.",
+            "Do not give it in acute narrow-angle glaucoma.",
+            "Do not give it in sleep apnoea or severe respiratory insufficiency unless the patient is ventilated.",
+            "Never inject it into an artery, and do not give it to a premature infant.",
+        ],
+        "cautions": [
+            "It can worsen weakness in myasthenia gravis.",
+            "Use lower doses in older or frail patients.",
+            "In status epilepticus, give the full dose. Small repeated doses fail.",
+        ],
         "boxed": [BENZO_OPIOID, BENZO_ABUSE],
-        "admin": ["Dilute the IV dose with an equal volume of sodium chloride 0.9% just before use", "Inject no faster than 2 mg/min into a free-flowing vein", "Stop if the patient reports pain: check for intra-arterial injection or extravasation", "IM absorption is slower; IV is preferred in status epilepticus", "Store vials in a refrigerator, protected from light"],
-        "monitor": ["Airway, respiratory rate and oxygen saturation", "Blood pressure", "Seizure cessation within 5 to 10 minutes", "Osmolar gap and lactate with high cumulative doses"],
+        "admin": [
+            "Dilute the IV dose with an equal volume of sodium chloride 0.9% just before use.",
+            "Inject it no faster than 2 mg/min into a vein that runs freely.",
+            "Stop if the patient feels pain, and check that the needle is not in an artery or outside the vein.",
+            "The IM route is slower, so use IV in status epilepticus.",
+            "Store the vials in a refrigerator, away from light.",
+        ],
+        "monitor": [
+            "Watch the airway, respiratory rate, oxygen saturation and blood pressure.",
+            "The seizure should stop within 5 to 10 minutes. If it does not, move to the next drug.",
+            "After high total doses, check the osmolar gap and lactate.",
+        ],
         "refs": ["d02_ativan", "aes2016", "ncs_se"],
         "check": ["Catatonia challenge dosing rests on psychiatric teaching, not the label", "Indian cold-chain practice: confirm local storage requirements for lorazepam vials"],
     },
 
     # ------------------------------------------------------------------ midazolam
     "midazolam": {
-        "summary": "Short-acting, water-soluble benzodiazepine. Given IM, buccal or intranasal it stops seizures without IV access, and by infusion it treats refractory status epilepticus and provides ICU and procedural sedation.",
+        "summary": "Midazolam is a short-acting, water-soluble benzodiazepine. Given IM, buccally or into the nose, it stops seizures without the delay of finding a vein. By infusion it treats refractory status epilepticus and sedates patients in intensive care. After a long infusion it accumulates, so waking may take days and the neurological examination is lost for that time.",
         "adult": [
             {"for": "Status epilepticus, no IV access", "routes": [
                 {"route": "IM", "lines": ["10 mg once if over 40 kg; 5 mg if 13 to 40 kg (RAMPART dosing)"]},
@@ -112,7 +143,7 @@ DETAIL = {
             {"for": "Status epilepticus, no IV access", "routes": [
                 {"route": "Buccal (Buccolam)", "lines": ["3 months to under 1 year: 2.5 mg (under 6 months in hospital only)", "1 to under 5 years: 5 mg; 5 to under 10 years: 7.5 mg; 10 years and over: 10 mg", "Seek help if the seizure has not stopped 10 minutes after the dose"]},
                 {"route": "IM", "lines": ["13 to 40 kg: 5 mg; over 40 kg: 10 mg, single dose"]},
-                {"route": "Intranasal", "lines": ["0.2 mg/kg, maximum 10 mg (AES 2016)"]},
+                {"route": "Intranasal", "lines": ["0.2 mg/kg, maximum 10 mg (American Epilepsy Society 2016)"]},
             ]},
             {"for": "Refractory status epilepticus", "routes": [
                 {"route": "IV infusion", "lines": ["Load 0.2 mg/kg, then 0.05 to 2 mg/kg/h titrated to EEG, as in adults"]},
@@ -126,31 +157,68 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Use ideal body weight in obese children.",
-        "renal": ["Active metabolite (alpha-hydroxymidazolam glucuronide) accumulates in kidney failure", "Use lower infusion rates and review sedation daily"],
-        "hepatic": ["CYP3A4 clearance falls in cirrhosis: half-life about 2.5-fold longer", "Use lower doses; Buccolam is contraindicated in severe hepatic impairment"],
+        "renal": [
+            "The active metabolite accumulates in kidney failure.",
+            "Use a lower infusion rate and review the sedation every day.",
+        ],
+        "hepatic": [
+            "Clearance falls in cirrhosis, and the half-life is about 2.5 times longer.",
+            "Use lower doses. The buccal product Buccolam is contraindicated in severe liver impairment.",
+        ],
         "pregnancy": ["Crosses the placenta; not recommended for obstetric sedation", "Late-pregnancy exposure can cause neonatal sedation and withdrawal", "Treat status epilepticus in pregnancy without delay"],
         "lactation": ["Passes into milk in small amounts", "After a single dose, breastfeeding can usually resume once the mother is alert; caution with repeated doses"],
         "moa": "Positive allosteric modulator of GABA-A receptors. Water-soluble at the acidic pH of the vial and lipid-soluble at body pH, so it is well absorbed through muscle and mucosa and enters the brain quickly.",
         "adverse": {
-            "common": ["Neurological: sedation, amnesia, paradoxical agitation", "Cardiovascular: mild fall in blood pressure", "Respiratory: reduced respiratory rate and depth"],
-            "serious": ["Respiratory depression and apnoea, especially with opioids or in older adults", "Hypotension, severe in neonates after rapid injection", "Prolonged sedation after long infusions, obscuring neurological examination", "Tolerance, delirium and withdrawal after prolonged infusion"],
+            "common": [
+                "Sedation and loss of memory for events are expected, and some patients become agitated instead.",
+                "Blood pressure falls slightly.",
+                "Breathing becomes slower and shallower.",
+            ],
+            "serious": [
+                "Respiratory depression and apnoea can occur, above all with opioids and in older adults.",
+                "Rapid injection in a newborn can cause severe hypotension.",
+                "Sedation after a long infusion hides the neurological examination.",
+                "Tolerance, delirium and withdrawal follow prolonged use.",
+            ],
         },
-        "interactions": ["Strong CYP3A4 inhibitors (azoles, clarithromycin, erythromycin, ritonavir, diltiazem, verapamil): much higher levels and long sedation", "CYP3A4 inducers (rifampicin, phenytoin, carbamazepine): lower levels", "Opioids, propofol and other sedatives: additive respiratory depression and hypotension", "Alcohol: additive CNS depression"],
-        "contra": ["Hypersensitivity to midazolam or benzodiazepines", "Acute narrow-angle glaucoma", "Intrathecal or epidural use (some vials contain benzyl alcohol)", "Buccal product: myasthenia gravis, severe respiratory insufficiency, sleep apnoea, severe hepatic impairment"],
-        "cautions": ["Vials come as 1 mg/mL and 5 mg/mL: confirm the strength before drawing up", "Older adults, COPD, heart failure: lower and slower doses", "Have flumazenil and airway equipment ready"],
+        "interactions": [
+            "Strong CYP3A4 inhibitors raise the level greatly and prolong sedation. They include azoles, clarithromycin, erythromycin, ritonavir, diltiazem and verapamil.",
+            "Rifampicin, phenytoin and carbamazepine lower the level.",
+            "Opioids, propofol, alcohol and other sedatives add to respiratory depression and hypotension.",
+        ],
+        "contra": [
+            "Do not give it to a patient with hypersensitivity to benzodiazepines, or with acute narrow-angle glaucoma.",
+            "Never give it intrathecally or epidurally. Some vials contain benzyl alcohol.",
+            "Do not use the buccal product in myasthenia gravis, severe respiratory insufficiency, sleep apnoea or severe liver impairment.",
+        ],
+        "cautions": [
+            "Vials come as 1 mg/mL and 5 mg/mL. Confirm the strength before you draw it up.",
+            "Use smaller and slower doses in older adults, chronic lung disease and heart failure.",
+            "Keep flumazenil and airway equipment ready.",
+        ],
         "boxed": ["US label: give only where breathing and circulation are continuously monitored and resuscitation is possible", BENZO_OPIOID, "Neonates: avoid rapid IV injection, which can cause severe hypotension and seizures"],
-        "admin": ["IV boluses slowly; allow 2 to 3 minutes for peak effect before repeating", "Infusions: dilute in sodium chloride 0.9% or glucose 5%, for example to 1 mg/mL", "Buccal: give into the space between gum and cheek; one dose only by carers", "Wean infusions gradually after several days"],
-        "monitor": ["Respiratory rate, oxygen saturation, end-tidal CO2 if available", "Blood pressure", "Sedation score; daily sedation interruption where appropriate", "Continuous EEG during refractory status infusions"],
+        "admin": [
+            "Give IV boluses slowly, and wait 2 to 3 minutes for the full effect before you repeat one.",
+            "Dilute an infusion in sodium chloride 0.9% or glucose 5%, for example to 1 mg/mL.",
+            "Give a buccal dose into the space between the gum and the cheek. Carers give one dose only.",
+            "After several days of infusion, wean it gradually.",
+        ],
+        "monitor": [
+            "Watch the respiratory rate, oxygen saturation and, if available, end-tidal carbon dioxide.",
+            "Measure blood pressure.",
+            "Use a sedation score, and interrupt the sedation each day where this is safe.",
+            "Use continuous EEG during an infusion for refractory status epilepticus.",
+        ],
         "refs": ["d02_midazolam_us", "d02_buccolam", "rampart", "aes2016", "ncs_se"],
         "check": ["Paediatric ICU maintenance rate 0.06 to 0.12 mg/kg/h and neonatal rates: confirm in the full US label section", "Breastfeeding after a single dose rests on general teaching"],
     },
 
     # ------------------------------------------------------------------ diazepam
     "diazepam": {
-        "summary": "Long-acting, highly lipid-soluble benzodiazepine. Enters the brain fast but redistributes quickly, so its anticonvulsant effect is short. Used IV or rectally for seizures, and for tetanus, muscle spasm and alcohol withdrawal.",
+        "summary": "Diazepam enters the brain within a minute or so and stops a seizure quickly. It then moves out into fat, so its effect on seizures is short although the drug stays in the body for days. Follow it with a longer-acting antiseizure medicine. It is also used for tetanus, muscle spasm and alcohol withdrawal.",
         "adult": [
             {"for": "Convulsive status epilepticus", "routes": [
-                {"route": "IV", "lines": ["0.15 to 0.2 mg/kg, maximum 10 mg per dose; may repeat once (AES 2016)", "US label: 5 to 10 mg every 10 to 15 minutes, maximum 30 mg", "Follow with a longer-acting antiseizure drug because the effect wears off quickly"]},
+                {"route": "IV", "lines": ["0.15 to 0.2 mg/kg, maximum 10 mg per dose; may repeat once (American Epilepsy Society 2016)", "US label: 5 to 10 mg every 10 to 15 minutes, maximum 30 mg", "Follow with a longer-acting antiseizure drug because the effect wears off quickly"]},
                 {"route": "Rectal", "lines": ["0.2 mg/kg, maximum 20 mg, single dose"]},
             ]},
             {"for": "Tetanus or severe muscle spasm", "routes": [
@@ -164,7 +232,7 @@ DETAIL = {
         "paeds": [
             {"for": "Convulsive status epilepticus", "routes": [
                 {"route": "IV (3 months to 17 years)", "lines": ["0.2 mg/kg (maximum 8 mg) over 1 minute", "If needed, 0.1 mg/kg (maximum 4 mg) 5 minutes later (US label)"]},
-                {"route": "Rectal", "lines": ["0.2 to 0.5 mg/kg, maximum 20 mg, single dose (AES 2016)"]},
+                {"route": "Rectal", "lines": ["0.2 to 0.5 mg/kg, maximum 20 mg, single dose (American Epilepsy Society 2016)"]},
             ]},
             {"for": "Tetanus", "routes": [
                 {"route": "IV or IM", "lines": ["Infants over 30 days: 1 to 2 mg slowly, every 3 to 4 hours as needed", "5 years and over: 5 to 10 mg every 3 to 4 hours as needed"]},
@@ -181,8 +249,15 @@ DETAIL = {
             "serious": ["Respiratory depression and apnoea", "Hypotension", "Prolonged sedation in older adults and liver disease from accumulation of desmethyldiazepam", "Dependence and withdrawal seizures after long use"],
         },
         "interactions": ["Opioids and other sedatives: additive respiratory depression", "CYP2C19 or CYP3A4 inhibitors (omeprazole, fluconazole, fluvoxamine): higher levels", "Enzyme inducers (rifampicin, carbamazepine, phenytoin): lower levels", "Valproate displaces diazepam from protein and raises free levels", "Alcohol: additive CNS depression"],
-        "contra": ["Hypersensitivity to diazepam", "Acute narrow-angle glaucoma", "Shock, coma or acute alcohol intoxication with depressed vital signs (injection)", "Severe respiratory insufficiency, sleep apnoea, severe hepatic impairment, myasthenia gravis (oral products)"],
-        "cautions": ["Older or debilitated adults: start with 2 to 5 mg", "Reduce concurrent opioid doses by at least one-third"],
+        "contra": [
+            "Do not give it to a patient with hypersensitivity to diazepam, or with acute narrow-angle glaucoma.",
+            "Do not inject it in shock, coma, or acute alcohol intoxication with depressed vital signs.",
+            "Do not use oral products in severe respiratory insufficiency, sleep apnoea, severe liver impairment or myasthenia gravis.",
+        ],
+        "cautions": [
+            "In older or frail adults start with 2 to 5 mg.",
+            "When an opioid is also given, reduce the opioid by at least one-third.",
+        ],
         "boxed": [BENZO_OPIOID, BENZO_ABUSE],
         "admin": ["Inject undiluted IV, no faster than 5 mg (1 mL) per minute, into a large vein", "Do not mix or dilute with other drugs or fluids: it precipitates", "Avoid small hand veins and intra-arterial injection", "IM absorption is slow and erratic; prefer IV or rectal", "Adsorbs to PVC tubing; avoid prolonged infusions through PVC"],
         "monitor": ["Airway, breathing and oxygen saturation", "Blood pressure", "Seizure recurrence after 20 to 30 minutes"],
@@ -192,7 +267,7 @@ DETAIL = {
 
     # ------------------------------------------------------------------ propofol
     "propofol": {
-        "summary": "Short-acting IV anaesthetic used for induction and maintenance of anaesthesia, procedural and ICU sedation, and refractory status epilepticus. It lowers cerebral metabolism, blood flow and ICP, but drops blood pressure.",
+        "summary": "Propofol is a short-acting IV anaesthetic used for induction and maintenance, for sedation, and for refractory status epilepticus. It lowers the metabolism of the brain, its blood flow and intracranial pressure, and it wears off quickly, which allows an early neurological examination. It also lowers blood pressure, so perfusion of an injured brain may fall unless a vasopressor is ready. Large doses for more than about two days carry a risk of propofol infusion syndrome.",
         "adult": [
             {"for": "Induction of anaesthesia", "routes": [
                 {"route": "IV bolus", "lines": ["Healthy adults under 65: 2 to 2.5 mg/kg titrated to effect", "Older, frail or ASA III to IV: 1 to 1.5 mg/kg, avoid rapid boluses", "Neurosurgery: 1 to 2 mg/kg given more slowly to protect CPP"]},
@@ -219,21 +294,62 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Not licensed for prolonged ICU sedation in children: higher mortality and PRIS were reported. Fentanyl with propofol can cause marked bradycardia in children.",
-        "renal": ["No dose change", "Check urine in patients at risk of kidney injury; EDTA at high doses is rarely toxic to tubules"],
-        "hepatic": ["No dose change; titrate to effect", "Long-term use in liver failure has not been studied"],
+        "renal": [
+            "No dose change is needed.",
+            "Some products contain EDTA, which at high doses rarely damages the renal tubules. Check the urine in patients at risk.",
+        ],
+        "hepatic": [
+            "No dose change is needed. Titrate to effect.",
+            "Long-term use in liver failure has not been studied.",
+        ],
         "pregnancy": ["Crosses the placenta and can cause neonatal depression", "No signal of birth defects in human data; safe for indicated anaesthesia"],
         "lactation": ["Small amounts pass into milk with no reported harm", "Breastfeeding can resume once the mother is awake"],
         "moa": "Potentiates GABA-A receptor chloride currents. It lowers cerebral metabolic rate with coupled falls in cerebral blood flow and ICP, and stops seizures at anaesthetic doses.",
         "adverse": {
-            "common": ["Cardiovascular: dose-related hypotension and bradycardia", "Respiratory: apnoea after induction doses", "Local: pain on injection", "Excitatory movements or myoclonus at induction"],
-            "serious": ["Propofol infusion syndrome: metabolic acidosis, hyperkalaemia, rhabdomyolysis, Brugada-like ECG, kidney and heart failure", "Hypertriglyceridaemia and pancreatitis with prolonged infusion", "Fall in CPP from hypotension in brain injury", "Sepsis from contaminated emulsion", "Anaphylaxis (rare)"],
+            "common": [
+                "Hypotension and bradycardia are related to the dose.",
+                "Apnoea usually follows an induction dose.",
+                "The injection is painful in many patients.",
+                "Brief twitching at induction is not a seizure.",
+            ],
+            "serious": [
+                "Propofol infusion syndrome causes metabolic acidosis, high potassium, muscle breakdown, an ECG like that of Brugada syndrome, and kidney and heart failure. Stop the drug at once.",
+                "Prolonged infusion can cause high triglycerides and pancreatitis.",
+                "Hypotension lowers cerebral perfusion in brain injury.",
+                "Contaminated emulsion can cause sepsis.",
+                "Anaphylaxis is rare.",
+            ],
         },
-        "interactions": ["Opioids, benzodiazepines and volatile agents: additive sedation, apnoea and hypotension", "Antihypertensives and beta blockers: greater hypotension", "Fentanyl in children: serious bradycardia", "Valproate: may lower propofol requirement"],
-        "contra": ["Hypersensitivity to propofol or a component", "US label: history of anaphylaxis to eggs, egg products, soybeans or soy products", "Prolonged ICU sedation in children (UK)"],
-        "cautions": ["Hypovolaemia, shock or poor cardiac reserve", "Disorders of fat metabolism", "Count the calories: 1% emulsion gives about 1.1 kcal/mL"],
+        "interactions": [
+            "Opioids, benzodiazepines and volatile agents add to the sedation, apnoea and hypotension.",
+            "Antihypertensive drugs and beta blockers make hypotension worse.",
+            "Fentanyl with propofol has caused serious bradycardia in children.",
+            "Valproate may reduce the dose of propofol needed.",
+        ],
+        "contra": [
+            "Do not give it to a patient with hypersensitivity to propofol or any component.",
+            "The US label also excludes patients with a history of anaphylaxis to egg or soya.",
+            "In the UK it is not used for prolonged sedation of children in intensive care.",
+        ],
+        "cautions": [
+            "Hypovolaemia, shock and poor cardiac reserve make hypotension severe. Give volume first and use small doses.",
+            "Take care in disorders of fat metabolism.",
+            "Count its calories in the nutrition plan. The 1% emulsion gives about 1.1 kcal/mL.",
+        ],
         "boxed": [],
-        "admin": ["Shake before use; strict asepsis: draw up immediately after opening", "Discard syringes, tubing and unused drug within 12 hours", "Give undiluted, or dilute only with glucose 5% to no less than 2 mg/mL", "Formulations with EDTA: give a drug holiday or zinc after 5 days of infusion", "A large vein or prior lidocaine lessens injection pain"],
-        "monitor": ["Blood pressure, MAP and CPP; ECG", "Triglycerides, lactate, pH, potassium and creatine kinase with infusions over 48 hours", "Sedation score and daily review", "Continuous EEG in refractory status"],
+        "admin": [
+            "Shake the ampoule and use strict asepsis. Draw it up immediately after opening, because the emulsion supports the growth of bacteria.",
+            "Discard syringes, tubing and unused drug within 12 hours.",
+            "Give it undiluted, or dilute it only with glucose 5% to no less than 2 mg/mL.",
+            "With products that contain EDTA, plan a break or give zinc after 5 days of infusion.",
+            "A large vein, or lidocaine beforehand, makes the injection less painful.",
+        ],
+        "monitor": [
+            "Follow blood pressure and ECG, and cerebral perfusion pressure where it is measured.",
+            "After 48 hours of infusion, check triglycerides, lactate, pH, potassium and creatine kinase each day.",
+            "Use a sedation score and review the need every day.",
+            "Use continuous EEG in refractory status epilepticus.",
+        ],
         "refs": ["d02_diprivan", "ncs_se", "ga_padis2025"],
         "check": ["PRIS threshold: US label cites over 5 mg/kg/h for over 48 hours; many protocols use 4 mg/kg/h", "Valproate interaction and lidocaine for injection pain rest on general teaching"],
     },
@@ -246,7 +362,7 @@ DETAIL = {
                 {"route": "IV infusion", "lines": ["Load 5 to 15 mg/kg at no more than 50 mg/min; extra 5 to 10 mg/kg if needed", "Then 0.5 to 5 mg/kg/h titrated to burst suppression on EEG"]},
             ]},
             {"for": "Refractory raised ICP (barbiturate coma)", "routes": [
-                {"route": "IV infusion", "lines": ["10 mg/kg over 30 minutes, then 5 mg/kg/h for 3 hours", "Then 1 mg/kg/h, titrated to burst suppression or ICP", "Only with haemodynamic stability; prophylactic use is not recommended (BTF)"]},
+                {"route": "IV infusion", "lines": ["10 mg/kg over 30 minutes, then 5 mg/kg/h for 3 hours", "Then 1 mg/kg/h, titrated to burst suppression or ICP", "Only with haemodynamic stability; prophylactic use is not recommended (Brain Trauma Foundation)"]},
             ]},
             {"for": "Sedation (label)", "routes": [
                 {"route": "IV", "lines": ["100 mg in a 70 kg adult, then small increments; total 200 to 500 mg"]},
@@ -283,7 +399,7 @@ DETAIL = {
 
     # ------------------------------------------------------------------ dexmedetomidine
     "dexmedetomidine": {
-        "summary": "Selective alpha-2 agonist that gives rousable sedation with little respiratory depression. Suits neuro ICU patients who need regular examination, awake craniotomy and awake fibreoptic intubation. Bradycardia and hypotension are expected.",
+        "summary": "Dexmedetomidine is a selective alpha-2 agonist. Its sedation resembles natural sleep, so the patient can be woken, examined and allowed to sleep again, and breathing is hardly depressed. This suits neurological intensive care, awake craniotomy and awake fibreoptic intubation. Expect bradycardia and hypotension. It does not give deep sedation on its own, and must not be the only sedative in a paralysed patient.",
         "adult": [
             {"for": "Sedation of ventilated ICU patients", "routes": [
                 {"route": "IV infusion (US label)", "lines": ["Optional load 1 microgram/kg over 10 minutes (often omitted)", "Maintain 0.2 to 0.7 micrograms/kg/h; label limits continuous use to 24 hours"]},
@@ -307,26 +423,55 @@ DETAIL = {
         "paeds_note": "Paediatric ICU sedation is off-label.",
         "renal": ["No dose change; pharmacokinetics are not altered in severe kidney impairment"],
         "hepatic": ["Clearance falls with severity (about half in severe impairment): consider a lower dose"],
-        "pregnancy": ["Limited human data; crosses the placenta", "Use only if the benefit justifies the risk"],
+        "pregnancy": ["Limited human data; crosses the placenta", "Use it only if the benefit justifies the risk"],
         "lactation": ["Small amounts pass into milk; limited data", "Watch the infant if breastfeeding during continued infusion"],
         "moa": "Activates central alpha-2A receptors in the locus coeruleus, reducing noradrenergic output to give sleep-like, rousable sedation and mild analgesia. Peripheral alpha-2 effects lower heart rate and blood pressure.",
         "adverse": {
-            "common": ["Cardiovascular: hypotension, bradycardia", "Transient hypertension during the loading dose", "Dry mouth, nausea"],
-            "serious": ["Sinus arrest and heart block, especially with high vagal tone or other negative chronotropes", "Withdrawal (agitation, tachycardia, hypertension) after stopping a long infusion", "Higher mortality in ICU patients aged 65 or under in SPICE III", "Hyperthermia resistant to cooling (rare)"],
+            "common": [
+                "Hypotension and bradycardia are common.",
+                "Blood pressure may rise briefly during a loading dose.",
+                "Dry mouth and nausea occur.",
+            ],
+            "serious": [
+                "Sinus arrest and heart block can occur, mostly in patients with high vagal tone or on other drugs that slow the heart.",
+                "Agitation, tachycardia and hypertension can follow the end of a long infusion.",
+                "In the SPICE III trial, mortality was higher in patients aged 65 or under.",
+                "A high temperature that resists cooling is rare.",
+            ],
         },
-        "interactions": ["Anaesthetics, sedatives and opioids: enhanced effect; lower doses of either", "Beta blockers, digoxin, other negative chronotropes: additive bradycardia", "Vasodilators and antihypertensives: additive hypotension"],
-        "contra": ["Hypersensitivity", "UK SmPC: second or third degree heart block unless paced, uncontrolled hypotension, acute cerebrovascular conditions"],
-        "cautions": ["Not a reliable sole agent for deep sedation or with neuromuscular blockade", "Severe brain injury: may lower cerebral blood flow; protect CPP", "Hypovolaemia, diabetes, older adults"],
+        "interactions": [
+            "Anaesthetics, sedatives and opioids act more strongly with it. Use lower doses of both.",
+            "Beta blockers, digoxin and other drugs that slow the heart add to the bradycardia.",
+            "Vasodilators and antihypertensive drugs add to the hypotension.",
+        ],
+        "contra": [
+            "Do not give it to a patient with hypersensitivity.",
+            "The UK label excludes second-degree or third-degree heart block without a pacemaker, uncontrolled hypotension and acute cerebrovascular conditions.",
+        ],
+        "cautions": [
+            "Do not rely on it alone for deep sedation or with a muscle relaxant.",
+            "In severe brain injury it may lower cerebral blood flow, so protect the perfusion pressure.",
+            "Take care in hypovolaemia, diabetes and older age.",
+        ],
         "boxed": [],
-        "admin": ["Give only by infusion pump", "Premixed bags are 4 micrograms/mL; dilute concentrate (100 micrograms/mL) to 4 or 8 micrograms/mL in sodium chloride 0.9%", "Do not run in the same line as blood or plasma; incompatible with amphotericin B and diazepam", "Taper rather than stop abruptly after long infusions"],
-        "monitor": ["Continuous ECG, blood pressure and oxygen saturation", "Sedation score (RASS); arousable patients can still be adequately sedated", "Withdrawal signs after stopping"],
+        "admin": [
+            "Give it only by infusion pump.",
+            "Premixed bags hold 4 micrograms/mL. Dilute the 100 micrograms/mL concentrate to 4 or 8 micrograms/mL in sodium chloride 0.9%.",
+            "Do not run it in the same line as blood or plasma, amphotericin B or diazepam.",
+            "After a long infusion reduce it gradually.",
+        ],
+        "monitor": [
+            "Watch the ECG, blood pressure and oxygen saturation continuously.",
+            "Record a sedation score. A patient who wakes when spoken to may still be sedated well enough.",
+            "Look for withdrawal after you stop it.",
+        ],
         "refs": ["ga_precedex", "ga_dexmed_uk", "ga_padis2025"],
         "check": ["Awake craniotomy dosing varies by centre; no labelled regimen"],
     },
 
     # ------------------------------------------------------------------ ketamine
     "ketamine": {
-        "summary": "Dissociative anaesthetic and NMDA antagonist that keeps blood pressure, airway reflexes and breathing relatively preserved. Popular for intubating shocked or head-injured patients, procedural sedation and as an analgesic adjunct.",
+        "summary": "Ketamine is a dissociative anaesthetic that blocks the NMDA receptor. Blood pressure, airway reflexes and breathing are relatively well preserved, which makes it a good choice for intubating a patient in shock or with a head injury. It was once avoided in raised intracranial pressure. In a ventilated patient with a normal carbon dioxide, the evidence does not show a harmful rise. In small doses it also relieves pain.",
         "adult": [
             {"for": "Induction of anaesthesia or RSI", "routes": [
                 {"route": "IV", "lines": ["1 to 4.5 mg/kg over about 60 seconds; 2 mg/kg gives 5 to 10 minutes of anaesthesia", "RSI in shock: 1 to 2 mg/kg is commonly used; lower in severe shock"]},
@@ -344,27 +489,59 @@ DETAIL = {
             ]},
         ],
         "paeds": [
-            {"for": "Procedural sedation (ACEP)", "routes": [
+            {"for": "Procedural sedation (American College of Emergency Physicians)", "routes": [
                 {"route": "IV", "lines": ["1.5 to 2 mg/kg over 30 to 60 seconds; repeat 0.5 to 1 mg/kg if needed"]},
                 {"route": "IM", "lines": ["4 to 5 mg/kg; repeat 2 to 4 mg/kg after 10 minutes if needed"]},
             ]},
         ],
         "paeds_note": "US label: safety under 16 years not established. ACEP advises against dissociative sedation under 3 months.",
-        "renal": ["No dose change"],
+        "renal": ["No dose change is needed"],
         "hepatic": ["Hepatic metabolism (CYP2B6, CYP3A4): use caution and titrate", "Repeated or long-term use can cause cholestatic liver injury"],
-        "pregnancy": ["Limited human data", "Repeated or prolonged anaesthetic exposure in the third trimester may affect fetal brain development (FDA class warning)"],
+        "pregnancy": ["Human data are limited", "Repeated or prolonged anaesthetic exposure in the third trimester may affect fetal brain development (FDA class warning)"],
         "lactation": ["No adequate data; breastfeeding can usually resume once the mother has recovered from anaesthesia"],
         "moa": "Non-competitive NMDA receptor antagonist, giving dissociative anaesthesia and strong analgesia. Indirect sympathomimetic effects raise heart rate and blood pressure; direct myocardial depression shows when catecholamines are depleted.",
         "adverse": {
-            "common": ["Psychiatric: emergence reactions, vivid dreams, confusion, agitation", "Cardiovascular: hypertension and tachycardia", "Hypersalivation, nausea and vomiting", "Nystagmus, diplopia, raised muscle tone"],
-            "serious": ["Laryngospasm", "Respiratory depression with rapid injection or overdose", "Hypotension or cardiac decompensation in catecholamine-depleted patients", "Cystitis and biliary injury with recurrent misuse"],
+            "common": [
+                "Vivid dreams, confusion or agitation may occur during waking.",
+                "Blood pressure and heart rate rise.",
+                "Salivation, nausea and vomiting are common.",
+                "Nystagmus, double vision and stiffness may occur.",
+            ],
+            "serious": [
+                "Laryngospasm can occur.",
+                "Rapid injection or overdose can depress breathing.",
+                "A patient whose catecholamines are exhausted may become hypotensive.",
+                "Repeated misuse damages the bladder and bile ducts.",
+            ],
         },
-        "interactions": ["Benzodiazepines, opioids, alcohol and other CNS depressants: profound sedation and respiratory depression", "Theophylline and aminophylline: lower seizure threshold", "Sympathomimetics and thyroid hormones: greater hypertension and tachycardia", "CYP3A4 or CYP2B6 inhibitors and inducers alter levels"],
-        "contra": ["Patients in whom a significant rise in blood pressure would be dangerous", "Hypersensitivity to ketamine or an excipient"],
-        "cautions": ["Raised ICP: label advises monitoring; evidence suggests no harm to CPP when ventilation is controlled", "Psychosis or schizophrenia", "Uncontrolled hypertension, ischaemic heart disease, aortic dissection", "Controlled drug: secure storage and records"],
+        "interactions": [
+            "Benzodiazepines, opioids, alcohol and other depressants deepen sedation and depress breathing.",
+            "Theophylline and aminophylline with ketamine lower the seizure threshold.",
+            "Sympathomimetics and thyroid hormones increase hypertension and tachycardia.",
+            "Inhibitors and inducers of CYP3A4 or CYP2B6 change its level.",
+        ],
+        "contra": [
+            "Do not give it to a patient in whom a sharp rise in blood pressure would be dangerous.",
+            "Do not give it to a patient with hypersensitivity to ketamine or an excipient.",
+        ],
+        "cautions": [
+            "In raised intracranial pressure the label advises monitoring. Control ventilation and carbon dioxide.",
+            "Take care in psychosis or schizophrenia.",
+            "Take care in uncontrolled hypertension, ischaemic heart disease and aortic dissection.",
+            "It is a controlled drug, so keep it locked and record its use.",
+        ],
         "boxed": [],
-        "admin": ["Available as 10, 50 and 100 mg/mL: dilute 100 mg/mL before IV use", "Give IV induction doses over about 60 seconds", "A small dose of midazolam can reduce emergence reactions in adults", "Keep the room quiet during recovery"],
-        "monitor": ["Blood pressure, heart rate and ECG", "Airway, oxygen saturation and end-tidal CO2", "Neurological checks when ICP is raised"],
+        "admin": [
+            "It is supplied as 10, 50 and 100 mg/mL. Dilute the 100 mg/mL strength before IV use.",
+            "Give an IV induction dose over about 60 seconds.",
+            "A small dose of midazolam can reduce unpleasant dreams on waking in adults.",
+            "Let the patient recover in a quiet place.",
+        ],
+        "monitor": [
+            "Watch blood pressure, heart rate and ECG.",
+            "Watch the airway, oxygen saturation and end-tidal carbon dioxide.",
+            "Repeat neurological checks when intracranial pressure is raised.",
+        ],
         "refs": ["ga_ketalar", "ga_cohen2015", "d02_green2011", "ncs_se"],
         "check": ["Refractory status ketamine dosing is from guideline tables and case series, not the label", "Adult procedural sedation 1 mg/kg rests on ACEP and general teaching"],
     },
@@ -404,7 +581,7 @@ DETAIL = {
 
     # ------------------------------------------------------------------ thiopental
     "thiopental": {
-        "summary": "Ultra-short-acting barbiturate for IV induction and for lowering ICP or stopping seizures in ventilated patients. Still widely used in India, including as barbiturate coma where pentobarbital is unavailable.",
+        "summary": "Thiopental is an ultra-short-acting barbiturate used for IV induction. In a ventilated patient it also lowers intracranial pressure and stops seizures that nothing else has controlled. A single dose wears off quickly because the drug moves into other tissues. An infusion saturates them, and waking may then take days. It is still widely used in India, where pentobarbital is hard to obtain.",
         "adult": [
             {"for": "Induction of anaesthesia", "routes": [
                 {"route": "IV (2 to 2.5% solution)", "lines": ["4 to 6 mg/kg, after a 25 to 75 mg test dose", "Inject slowly, 50 to 75 mg every 20 to 40 seconds to effect", "Lower doses in older patients and after opioid premedication"]},
@@ -429,18 +606,51 @@ DETAIL = {
         "renal": ["Use caution; reduce doses in severe kidney disease"],
         "hepatic": ["Reduce the dose: mainly metabolised by the liver"],
         "pregnancy": ["Has been used in pregnancy without harm; use when the benefit outweighs the risk", "Crosses the placenta; may depress the newborn"],
-        "lactation": ["Passes into milk", "Express milk before, or suspend breastfeeding for at least 12 hours after, induction"],
+        "lactation": ["It passes into milk", "Express milk before, or suspend breastfeeding for at least 12 hours after, induction"],
         "moa": "Barbiturate that prolongs GABA-A channel opening. Highly lipid-soluble, so it reaches the brain in one arm-brain time, then redistributes. Lowers cerebral metabolic rate, blood flow and ICP.",
         "adverse": {
-            "common": ["Cardiovascular: hypotension and myocardial depression", "Respiratory: apnoea, cough, hiccup", "Delayed waking after repeated doses or infusion"],
-            "serious": ["Laryngospasm and bronchospasm", "Severe arterial spasm and gangrene after intra-arterial injection; necrosis after extravasation", "Hypokalaemia during infusion, then rebound hyperkalaemia on stopping", "Immunosuppression and infection during prolonged coma", "Anaphylactoid reactions (rare)"],
+            "common": [
+                "Hypotension and depression of the heart are expected.",
+                "Apnoea, cough and hiccup may occur at induction.",
+                "Waking is delayed after repeated doses or an infusion.",
+            ],
+            "serious": [
+                "Laryngospasm and bronchospasm can occur.",
+                "Injection into an artery causes severe spasm and gangrene, and leakage outside the vein causes necrosis.",
+                "Potassium falls during an infusion, and can rise dangerously when it stops.",
+                "Prolonged coma suppresses immunity and leads to infection.",
+                "Anaphylactoid reactions are rare.",
+            ],
         },
-        "interactions": ["Opioids: more respiratory depression; reduce the dose", "Midazolam and probenecid: potentiate thiopental", "Beta blockers and calcium-channel blockers: larger fall in blood pressure", "Enzyme induction with prolonged infusion lowers levels of other drugs"],
-        "contra": ["Porphyria", "Hypersensitivity to barbiturates", "Respiratory obstruction or acute asthma", "Severe shock", "Dystrophia myotonica"],
-        "cautions": ["Raised ICP or asthma: reduce dose and inject slowly", "Constrictive pericarditis or poor cardiac reserve", "Older adults"],
+        "interactions": [
+            "Opioids add to the respiratory depression, so reduce the dose.",
+            "Midazolam and probenecid increase its effect.",
+            "Beta blockers and calcium-channel blockers cause a larger fall in blood pressure.",
+            "A long infusion induces liver enzymes and lowers the levels of other drugs.",
+        ],
+        "contra": [
+            "Do not give it in porphyria, or to a patient with hypersensitivity to barbiturates.",
+            "Do not give it in respiratory obstruction, acute asthma or severe shock.",
+            "Do not give it in myotonic dystrophy.",
+        ],
+        "cautions": [
+            "In raised intracranial pressure or asthma, use a smaller dose and inject it slowly.",
+            "Take care in constrictive pericarditis, poor cardiac reserve and older age.",
+        ],
         "boxed": [],
-        "admin": ["Reconstitute to 2 to 2.5% for bolus use; do not use below 2% in water (haemolysis)", "Infusions of 0.2 or 0.4% only through a central line", "pH 10 to 11: confirm venous placement; stop if limb pain occurs", "Do not mix with acidic drugs such as suxamethonium", "Use within 24 hours refrigerated or 6 hours at room temperature"],
-        "monitor": ["Invasive blood pressure, ICP and CPP", "Continuous EEG during barbiturate coma", "Potassium during and after infusion", "Temperature and infection markers"],
+        "admin": [
+            "For a bolus, reconstitute it to 2 to 2.5%. A weaker solution in water causes haemolysis.",
+            "Give an infusion of 0.2 or 0.4% only through a central line.",
+            "The pH is 10 to 11. Confirm that the cannula is in a vein, and stop if the patient feels pain in the limb.",
+            "Do not mix it with acidic drugs such as suxamethonium.",
+            "Use it within 6 hours at room temperature, or 24 hours in a refrigerator.",
+        ],
+        "monitor": [
+            "Use invasive blood pressure, intracranial pressure and cerebral perfusion pressure monitoring during an infusion.",
+            "Use continuous EEG during barbiturate coma.",
+            "Check potassium during the infusion and after it stops.",
+            "Look for infection every day, because fever may be absent.",
+        ],
         "refs": ["ncs_se", "ga_thiopental_uk", "btf4"],
         "check": ["Thiopental infusion dosing for barbiturate coma varies by unit; not in the SmPC", "Indian availability of thiopental brands: confirm current supply"],
     },
@@ -504,7 +714,7 @@ DETAIL = {
         "renal": ["No dose change; minimal metabolism to fluoride"],
         "hepatic": ["Contraindicated after unexplained hepatitis with a previous halogenated anaesthetic", "Otherwise no dose change"],
         "pregnancy": ["Relaxes the uterus at higher concentrations", "FDA class warning on repeated or long third-trimester exposure"],
-        "lactation": ["Negligible transfer; breastfeeding can resume once awake"],
+        "lactation": ["Very little enters milk, and breastfeeding can resume once the mother is awake"],
         "moa": "Enhances GABA-A and glycine receptor function and inhibits excitatory channels. Lowers cerebral metabolic rate; cerebral vasodilation increases above about 1 MAC.",
         "adverse": {
             "common": ["Cardiovascular: hypotension from vasodilation, reflex tachycardia", "Respiratory: dose-related depression; airway irritation at induction", "Shivering, nausea and vomiting, emergence delirium"],
@@ -540,10 +750,10 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Contraindicated for induction in children.",
-        "renal": ["No dose change"],
+        "renal": ["No dose change is needed"],
         "hepatic": ["Avoid after unexplained liver dysfunction with a previous halogenated anaesthetic"],
         "pregnancy": ["Uterine relaxation at higher concentrations", "FDA class warning on repeated or long third-trimester exposure"],
-        "lactation": ["Negligible transfer; breastfeeding can resume once awake"],
+        "lactation": ["Very little enters milk, and breastfeeding can resume once the mother is awake"],
         "moa": "Volatile ether acting on GABA-A, glycine and NMDA receptors. Very low blood solubility gives fast onset and offset. Causes dose-related cerebral vasodilation and rise in CSF pressure.",
         "adverse": {
             "common": ["Respiratory: cough, breath holding, laryngospasm with mask use", "Postoperative nausea and vomiting", "Tachycardia and hypertension with rapid concentration rises"],
@@ -580,7 +790,7 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No dose change; eliminated unchanged by the lungs"],
-        "hepatic": ["No dose change"],
+        "hepatic": ["No dose change is needed"],
         "pregnancy": ["Avoid in early pregnancy unless needed; widely used in labour as Entonox", "Inactivates B12 and can impair folate metabolism"],
         "lactation": ["Eliminated within minutes; no interruption of breastfeeding needed"],
         "moa": "Antagonises NMDA receptors and releases endogenous opioids. MAC is about 104%, so it cannot give anaesthesia alone at normal pressure. Oxidises vitamin B12, inhibiting methionine synthase.",
@@ -774,7 +984,7 @@ DETAIL = {
         "renal": ["Mild or moderate impairment: no change", "Severe impairment: not recommended"],
         "hepatic": ["Moderate impairment: start 50 mg no more than every 8 hours, maximum 3 doses daily", "Severe impairment: not recommended"],
         "pregnancy": ["Prolonged use causes neonatal opioid withdrawal; avoid unless clearly needed"],
-        "lactation": ["Not recommended during breastfeeding"],
+        "lactation": ["It is not recommended during breastfeeding"],
         "moa": "Single molecule that is a mu-opioid agonist and a noradrenaline reuptake inhibitor, adding descending spinal inhibition. No active metabolites; mainly glucuronidated.",
         "adverse": {
             "common": ["Gastrointestinal: nausea, vomiting, constipation", "Neurological: dizziness, somnolence, headache", "Itch, dry mouth"],
@@ -818,7 +1028,7 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change; titrate to effect"],
+        "renal": ["No dose change is needed. Titrate to effect"],
         "hepatic": ["No dose change; clearance may be slower in liver disease"],
         "pregnancy": ["Use when needed to save the mother's life", "Can precipitate fetal withdrawal in opioid-dependent mothers; titrate"],
         "lactation": ["Poorly absorbed orally by the infant; compatible with breastfeeding"],
@@ -918,7 +1128,7 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Patches are not recommended under 18 years.",
-        "renal": ["No dose change"],
+        "renal": ["No dose change is needed"],
         "hepatic": ["Mild to moderate impairment: no change; monitor", "Severe impairment: use with caution, if at all", "CYP3A4 metabolism; can raise liver enzymes"],
         "pregnancy": ["Prolonged use causes neonatal withdrawal, often milder than with methadone", "Sublingual buprenorphine is a standard choice for opioid use disorder in pregnancy"],
         "lactation": ["Passes into milk in small amounts with poor oral absorption", "UK patch SmPC advises against breastfeeding; in opioid use disorder breastfeeding is usually encouraged"],

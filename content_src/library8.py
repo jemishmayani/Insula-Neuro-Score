@@ -87,7 +87,7 @@ def build():
     r, s = per_total(sedan_rows, lambda t: "low" if t <= 1 else "moderate" if t <= 3 else "high", lambda lo, hi: "SEDAN %d" % lo,
                      lambda lo, hi, f: ("Symptomatic intracranial haemorrhage after thrombolysis in the original cohorts: %s." % f) if f else
                      "Highest score. The original publication does not report a rate for a score of 6; at 5 it was 33.3% (derivation) and 27.8% (validation).",
-                     "A group-level association in the derivation and validation cohorts, not an individual prediction. Integrate with the clinical picture and local protocol.")
+                     "A group-level association in the derivation and validation cohorts, not an individual prediction. Do not withhold thrombolysis because of the score alone.")
     L.append(mk(id="sedan", name="SEDAN Score", abbreviation="SEDAN", aliases=["sedan", "sich", "symptomatic ich", "post tpa haemorrhage", "post-tpa hemorrhage", "thrombolysis bleeding", "alteplase bleeding", "haemorrhagic transformation", "hemorrhagic transformation"],
         category="stroke", subcategory="Thrombolysis risk", specialties=["Stroke", "Neurology", "Emergency Medicine", "Neurocritical Care"],
         version={"label": "SEDAN (Strbian et al. 2012)", "detail": "Blood Sugar on admission (8.1–12.0 mmol/L = 1, over 12.0 mmol/L = 2), Early infarct signs on admission CT (1), hyperDense cerebral artery sign (1), Age over 75 years (1) and NIHSS 10 or more on admission (1). Total 0–6. Derived in 974 patients at one Finnish centre and validated in 828 patients from three Swiss centres."},
@@ -111,7 +111,7 @@ def build():
         commonErrors=["Counting a hyperdense artery sign as an early infarct sign (they are separate items).", "Using a glucose value taken after treatment started.", "Mixing mg/dL and mmol/L bands."],
         guideSections={"what": "A 0–6 score from admission glucose, early infarct signs, hyperdense artery sign, age over 75 and NIHSS 10 or more.", "whenToUse": "Ischaemic stroke treated, or being considered for treatment, with intravenous thrombolysis, to estimate symptomatic haemorrhage risk.",
                        "howToPerform": "Take the admission glucose and NIHSS and the admission plain CT. Score glucose 0, 1 or 2 and one point for each other item present. Sum.",
-                       "clinicalContext": "A risk communication and monitoring aid; it does not replace the treatment decision or local protocol."},
+                       "clinicalContext": "A help in explaining risk and planning monitoring. It does not replace the treatment decision."},
         sources=[SEDAN_SRC], licensing={"status": "Published score with attribution", "note": "No reproduction restrictions identified."}))
 
     # ---------------------------------------------------------------- DRAGON
@@ -167,8 +167,8 @@ def build():
                            "display": "{total == 0 ? 'Not applicable' : total == 2 ? 'Investigate' : 'Rule negative'}",
                            "share": "Ottawa SAH Rule: {total == 0 ? 'rule not applicable' : total == 2 ? 'criterion present, investigation indicated by the rule' : 'no criteria present'}"},
         interpretationRules=[{"when": "total == 0", "state": "na"}, {"when": "total == 2", "state": "pos"}, {"state": "neg"}],
-        resultStates=[st("na", "informational", "Rule not applicable", "The patient is outside the population in which the rule was derived.", None, "Use clinical judgement and local protocol."),
-                      st("pos", "high", "Criterion present", "At least one criterion is present: the rule's criteria for investigating SAH are met.", None, "Investigate according to local protocol."),
+        resultStates=[st("na", "informational", "Rule not applicable", "The patient is outside the population in which the rule was derived.", None, "Decide on clinical grounds, with a low threshold for imaging."),
+                      st("pos", "high", "Criterion present", "At least one criterion is present: the rule's criteria for investigating SAH are met.", None, "Arrange a CT. If it was done more than 6 hours after onset and is normal, follow it with a lumbar puncture or CT angiography."),
                       st("neg", "low", "No criterion present", "None of the six criteria is present: by the rule, SAH can be ruled out without further investigation.", None, "Clinical judgement still applies; reassess if the history or examination changes.")],
         clinicalContext=[C("Very high sensitivity (100% in the 2013 cohort) with low specificity (about 15%): designed to rule SAH out, not in.", True),
                          C("Prospectively validated in a later multicentre study (CMAJ 2017).")],
@@ -202,7 +202,7 @@ def build():
         resultStates=[st("green", "low", "Green", "WFNS I–II with modified Fisher 1–2: the reference (lowest) risk group for delayed cerebral ischaemia.", None),
                       st("yellow", "moderate", "Yellow", "WFNS I–III with modified Fisher 3–4. In the validation study the odds of delayed cerebral ischaemia were not significantly higher than green (OR 1.31, 95% CI 0.77–2.23).", None),
                       st("red", "high", "Red", "WFNS IV–V. In the validation study the odds of delayed cerebral ischaemia were about three times those of green (OR 3.19, 95% CI 2.07–4.50).", None,
-                         "A group-level association; monitor every patient with SAH for delayed cerebral ischaemia according to local protocol."),
+                         "A group-level association. Monitor every patient with SAH for delayed cerebral ischaemia, whatever the colour."),
                       st("none", "informational", "Not assigned", "This combination of WFNS and modified Fisher grades is not assigned a VASOGRADE colour in the original paper.", None, "Report the two grades separately.")],
         clinicalContext=[C("A simple traffic-light summary of the two grades already recorded at presentation; validated in 746 patients from three trials and one hospital series.", True),
                          C("Discrimination was modest (AUC 0.63).")],
@@ -306,7 +306,7 @@ def build():
                          "A group-level estimate. Monitor respiratory and bulbar function in every patient with GBS.", 0, 7)],
         clinicalContext=[C("Rapid onset, facial or bulbar weakness and severe limb weakness at admission predict early respiratory failure.", True),
                          C("Derived in 397 Dutch patients (AUC 0.84) and validated in 191 (AUC 0.82); internationally validated in 2022, with a recalibrated version for Europe and North America.")],
-        clinicalInsights=[{"when": "total >= 5", "importance": "major", "text": "High end of the score: consider where the patient should be monitored, in line with local protocol."},
+        clinicalInsights=[{"when": "total >= 5", "importance": "major", "text": "High end of the score. Move the patient to a place where vital capacity can be measured often and intubation is at hand."},
                           {"text": "The score uses admission findings; serial vital capacity and bulbar assessment still guide day-to-day decisions."}],
         limitations=[C("Uses admission findings only; patients can deteriorate later.", True), "Calibration differs between regions; the 2022 international study recalibrated it for Europe and North America.",
                      "Predicts ventilation within the first week only."],
@@ -417,7 +417,7 @@ def build():
         resultStates=[st("g%d" % i, tone, "Grade %s" % c, ("Grade 1 at this assessment: " + d[0].lower() + d[1:]) if i == 1 else d + (" Grades 3 and 4 indicate a difficult laryngoscopic view." if i >= 3 else ""), c,
                          "The view can differ at the next laryngoscopy, with another operator, device or position." if i == 1 else "Document the grade with the device and adjuncts, and manage the airway according to local difficult airway guidance.") for i, (c, tone, d) in enumerate(cl, 1)],
         clinicalContext=[C("Documents the view so that the next anaesthetist can plan; grade 3 and 4 views make intubation difficult.", True), C("Grade 2 covers a wide range of difficulty; the 2a/2b split addresses this.")],
-        clinicalInsights=[{"when": "g >= 3", "importance": "major", "text": "Record the grade, device and adjuncts in the notes and in the patient's airway alert, according to local practice."},
+        clinicalInsights=[{"when": "g >= 3", "importance": "major", "text": "Record the grade, the device and the adjuncts in the notes, and give the patient an airway alert if intubation was difficult."},
                           {"text": "Video laryngoscopes give a different view; state the device when reporting the grade."}],
         limitations=[C("Moderate inter-observer agreement; familiarity with the exact definitions is often poor.", True), "Describes direct laryngoscopy; video laryngoscopy views are not directly comparable.",
                      "The view changes with blade, position and external laryngeal manipulation."],
@@ -448,8 +448,8 @@ def build():
                                "display": "{total == 0 ? 'Not applicable' : total == 3 ? 'CT recommended' : total == 2 ? 'Observation or CT' : 'Very low risk'}",
                                "share": abbr + ": {total == 0 ? 'rule not applicable' : total == 3 ? 'higher-risk finding, CT recommended by the rule' : total == 2 ? 'intermediate-risk finding, observation or CT' : 'very low risk, CT not recommended by the rule'}"},
             interpretationRules=[{"when": "total == 0", "state": "na"}, {"when": "total == 3", "state": "high"}, {"when": "total == 2", "state": "mid"}, {"state": "low"}],
-            resultStates=[st("na", "informational", "Rule not applicable", "The child is outside the population in which the rule was derived.", None, "Use clinical judgement and local protocol."),
-                          st("high", "high", "CT recommended by the rule", "A higher-risk finding is present. In the derivation study the risk of clinically important brain injury in this group was about %s." % hi_risk, None, "Assess according to the clinical situation and local protocol."),
+            resultStates=[st("na", "informational", "Rule not applicable", "The child is outside the population in which the rule was derived.", None, "Decide on clinical grounds, with a low threshold for imaging."),
+                          st("high", "high", "CT recommended by the rule", "A higher-risk finding is present. In the derivation study the risk of clinically important brain injury in this group was about %s." % hi_risk, None, "Arrange a CT of the head now, and observe the child until it is reported."),
                           st("mid", "moderate", "Observation or CT", "An intermediate-risk finding without a higher-risk finding. The rule suggests observation or CT, guided by clinical factors.", None,
                              "Factors favouring CT include multiple findings, worsening symptoms or signs during observation, clinician experience and parental preference" + (", and age under 3 months." if pid == "pecarnu2" else ".")),
                           st("low", "low", "Very low risk", "None of the rule's findings: very low risk of clinically important brain injury; the rule does not recommend CT.", None, "Clinical judgement, safety-netting and observation still apply.")],
@@ -465,7 +465,7 @@ def build():
             guideSections={"what": "A decision rule sorting children with minor blunt head trauma into CT recommended, observation or CT, and very low risk groups.",
                            "whenToUse": "Children " + age_label + " with blunt head trauma, GCS 14–15, within 24 hours.",
                            "howToPerform": "Confirm the rule applies. Check the higher-risk findings first, then the intermediate-risk findings.",
-                           "clinicalContext": "Supports, and does not replace, clinical judgement, observation and local protocol."},
+                           "clinicalContext": "Supports clinical judgement and observation, and does not replace them."},
             sources=[PECARN_SRC], licensing={"status": "Published decision rule with attribution", "note": "No reproduction restrictions identified."})
 
     L.append(pecarn("pecarnu2", "PECARN Head Injury Rule (under 2 years)", "PECARN <2 y", "under 2 years",

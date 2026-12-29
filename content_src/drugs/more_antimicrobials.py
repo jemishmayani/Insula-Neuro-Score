@@ -4,7 +4,7 @@ meropenem, piperacillin-tazobactam, vancomycin, linezolid, metronidazole, ampici
 bacterial meningitis, healthcare-associated ventriculitis and meningitis (shunt and external drain infection), brain abscess,
 postoperative wound and spinal infection, Listeria cover, herpes simplex encephalitis and surgical prophylaxis. CNS (meningitic)
 doses are listed separately where they differ from standard doses. Adult doses. Drafted from the cited product labels, the IDSA
-2004 and 2017 meningitis and ventriculitis guidelines, the IDSA 2008 encephalitis guideline, NICE NG240, the 2013 surgical
+2004 and 2017 meningitis and ventriculitis guidelines, the Infectious Diseases Society of America 2008 encephalitis guideline, NICE NG240, the 2013 surgical
 prophylaxis guideline and the 2020 vancomycin monitoring consensus; pending pharmacist review. Intraventricular doses are not given."""
 from monographs import M
 from indications import NEURO, NCC, ICU, CV, HAEM, ENDO, INF, PSY, RESP, IMM, ONC, OBS, SURG, RENAL, EM, PAED
@@ -144,7 +144,7 @@ M("piperacillin-tazobactam", "Piperacillin-tazobactam", "Anti-pseudomonal penici
   ["Allergic reactions, including severe skin reactions", "Clostridioides difficile infection", "Neuromuscular excitability or seizures at high doses or in kidney impairment",
    "Bleeding, leukopenia and neutropenia with prolonged courses", "Kidney injury in critically ill patients", "Haemophagocytic lymphohistiocytosis (rare)"],
   ["Kidney function", "Blood count on courses of 21 days or more", "Electrolytes (sodium load)"],
-  ["Not among the recommended agents for meningitis or ventriculitis in the IDSA 2017 guideline: use cefepime, ceftazidime or meropenem for CNS infection",
+  ["Not among the recommended agents for meningitis or ventriculitis in the Infectious Diseases Society of America 2017 guideline: use cefepime, ceftazidime or meropenem for CNS infection",
    "Very widely used in Indian hospitals; choose according to the local antibiogram"],
   ["ab_idsa2017", "ab_piptaz_pi", "pi"]),
 
@@ -170,7 +170,7 @@ M("vancomycin", "Vancomycin", "Glycopeptide", ["prophylaxis"],
    "Drug reaction with eosinophilia (DRESS) and other severe skin reactions", "Clostridioides difficile infection"],
   ["Trough level (CNS infection) or AUC with Bayesian software or two levels (other serious MRSA infection)", "Creatinine at least every few days", "Blood count on long courses", "Hearing if prolonged"],
   ["Infuse each dose over at least 60 min; slow the rate if flushing occurs (the infusion reaction is not an allergy and is not a boxed warning)",
-   "The 2020 consensus moved serious MRSA infection to AUC-guided dosing but did not set CNS targets; the IDSA 2017 ventriculitis guideline still uses a trough of 15–20 mg/L",
+   "The 2020 consensus moved serious MRSA infection to AUC-guided dosing but did not set CNS targets; the Infectious Diseases Society of America 2017 ventriculitis guideline still uses a trough of 15–20 mg/L",
    "Routine vancomycin prophylaxis is not recommended; reserve it for MRSA carriers or life-threatening beta-lactam allergy",
    "Intraventricular dosing is specialist-only and is not given here"],
   ["ab_idsa2017", "tunkel", "ab_vanco2020", "bratzler", "ab_vancomycin_pi", "pi"]),
@@ -253,7 +253,7 @@ M("aciclovir", "Aciclovir (acyclovir)", "Nucleoside analogue antiviral", [],
   ["Acute kidney injury from crystal deposition, especially with bolus dosing or dehydration", "Neurotoxicity (encephalopathic changes, tremor, confusion), about 1%, more in kidney impairment",
    "Phlebitis and tissue injury from extravasation (alkaline solution)", "Thrombotic microangiopathy (TTP/HUS) in immunocompromised patients", "Nausea, rash"],
   ["Creatinine daily during IV treatment", "Fluid balance and hydration", "Mental state (drug neurotoxicity can mimic worsening encephalitis)", "Infusion site"],
-  ["Start aciclovir as soon as encephalitis is suspected; do not wait for imaging or CSF results (IDSA 2008)",
+  ["Start aciclovir as soon as encephalitis is suspected; do not wait for imaging or CSF results (Infectious Diseases Society of America 2008)",
    "Never give as a rapid or bolus injection; infuse over at least 1 h with adequate hydration",
    "Weight-based dosing on actual weight in obese patients overdoses and injures the kidneys: use ideal body weight",
    "NICE NG240 advises against routine aciclovir in bacterial meningitis unless herpes simplex encephalitis is strongly suspected"],

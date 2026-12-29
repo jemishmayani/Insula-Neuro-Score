@@ -30,11 +30,11 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy in children have not been established.",
  "renal": [
-  "No dose change in mild or moderate impairment",
+  "No dose change is needed in mild or moderate impairment",
   "Not studied when CrCl is below 30 mL/min"
  ],
  "hepatic": [
-  "No dose change expected; not formally studied"
+  "No dose change is expected to be needed, although this has not been formally studied"
  ],
  "pregnancy": [
   "No adequate human data; animal studies showed no harm",

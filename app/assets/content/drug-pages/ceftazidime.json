@@ -62,13 +62,13 @@
   "Haemodialysis: 1 g after each session"
  ],
  "hepatic": [
-  "No dose change needed"
+  "No dose change is needed"
  ],
  "pregnancy": [
   "No harm in animal studies; use when clearly needed"
  ],
  "lactation": [
-  "Low levels in milk; compatible with breastfeeding"
+  "Levels in milk are low, and it is compatible with breastfeeding"
  ],
  "moa": "Cell-wall synthesis inhibitor with strong activity against Pseudomonas and Enterobacterales. Weak against Gram-positives; no activity against MRSA, enterococci, Listeria or anaerobes.",
  "adverse": {

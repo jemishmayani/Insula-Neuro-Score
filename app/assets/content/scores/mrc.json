@@ -221,7 +221,7 @@
    "range": "2",
    "min": 2,
    "max": 2,
-   "detail": "Correlate with the history, the rest of the examination and imaging, according to the clinical situation."
+   "detail": "Compare it with the other side, and read the pattern of weakness with the reflexes and sensation to find the level."
   },
   {
    "id": "g1",
@@ -231,7 +231,7 @@
    "range": "1",
    "min": 1,
    "max": 1,
-   "detail": "Correlate with the history, the rest of the examination and imaging, according to the clinical situation."
+   "detail": "Compare it with the other side, and read the pattern of weakness with the reflexes and sensation to find the level."
   },
   {
    "id": "g0",
@@ -241,7 +241,7 @@
    "range": "0",
    "min": 0,
    "max": 0,
-   "detail": "Correlate with the history, the rest of the examination and imaging, according to the clinical situation."
+   "detail": "Compare it with the other side, and read the pattern of weakness with the reflexes and sensation to find the level."
   }
  ],
  "clinicalContext": [

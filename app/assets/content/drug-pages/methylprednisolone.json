@@ -1,5 +1,5 @@
 {
- "summary": "Intermediate-acting glucocorticoid used as high-dose IV pulses for relapses of multiple sclerosis, optic neuritis, NMOSD and other autoimmune CNS disease. Its role in acute spinal cord injury is limited and contested.",
+ "summary": "Methylprednisolone is a glucocorticoid given in high-dose pulses for relapses of multiple sclerosis, optic neuritis, neuromyelitis optica and other autoimmune diseases of the central nervous system. A pulse of 3 to 5 days needs no taper. Its place in acute spinal cord injury is limited and disputed, because the benefit is small and infection more frequent.",
  "adult": [
   {
    "for": "Multiple sclerosis relapse",
@@ -81,7 +81,7 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change needed"
+  "No dose change is needed"
  ],
  "hepatic": [
   "No set dose change; effects may be stronger in severe liver disease"
@@ -96,51 +96,48 @@
  "moa": "Glucocorticoid that suppresses inflammatory gene transcription, cytokine release and leucocyte entry into the CNS. High doses also stabilise cell membranes, the basis of the old spinal cord injury regimen.",
  "adverse": {
   "common": [
-   "Metabolic: hyperglycaemia, fluid retention",
-   "Neuropsychiatric: insomnia, euphoria, irritability",
-   "Metallic taste, flushing and dyspepsia during pulses"
+   "High glucose and fluid retention are common.",
+   "Insomnia, euphoria or irritability may occur.",
+   "A metallic taste, flushing and indigestion are typical during a pulse."
   ],
   "serious": [
-   "Cardiac: arrhythmia or cardiac arrest with rapid infusion (more than 500 mg in under 10 minutes)",
-   "Neuropsychiatric: psychosis",
-   "Infection: wound and respiratory infection, seen more often in spinal cord injury trials",
-   "Gastrointestinal bleeding",
-   "Musculoskeletal: avascular necrosis, myopathy and osteoporosis with repeated courses",
-   "Hepatic: liver injury after repeated pulses"
+   "More than 500 mg in less than 10 minutes can cause arrhythmia or cardiac arrest.",
+   "Psychosis can develop.",
+   "Wound and chest infections were more frequent in the trials in spinal cord injury.",
+   "Bleeding from the gut can occur.",
+   "Repeated courses can cause avascular necrosis, myopathy and osteoporosis.",
+   "Repeated pulses can injure the liver."
   ]
  },
  "interactions": [
-  "CYP3A4 inhibitors (clarithromycin, azoles, ritonavir) raise levels; inducers (phenytoin, carbamazepine, rifampicin) lower them",
-  "Ciclosporin: each can raise the other's levels; seizures reported",
-  "Insulin and oral hypoglycaemics: higher requirements",
-  "Potassium-wasting diuretics and amphotericin: hypokalaemia",
-  "NSAIDs: more GI bleeding",
-  "Live vaccines: avoid during immunosuppressive doses"
+  "Clarithromycin, azoles and ritonavir raise its level. Phenytoin, carbamazepine and rifampicin lower it.",
+  "It and ciclosporin raise each other's levels, and seizures have been reported.",
+  "The need for insulin and oral diabetes drugs goes up.",
+  "Diuretics and amphotericin add to the loss of potassium.",
+  "NSAIDs with it cause more bleeding from the gut.",
+  "Avoid live vaccines during immunosuppressive doses."
  ],
  "contra": [
-  "Systemic fungal infection",
-  "Known hypersensitivity",
-  "Intrathecal or epidural use"
+  "Do not give it in systemic fungal infection, or to a patient with known hypersensitivity.",
+  "Never give it intrathecally or epidurally."
  ],
  "cautions": [
-  "Diabetes and hypertension",
-  "Latent tuberculosis or hepatitis B: screen before repeated pulses",
-  "Heart disease: infuse slowly with ECG monitoring",
-  "Some vials contain benzyl alcohol: avoid in neonates"
+  "Diabetes and hypertension may get out of control during a pulse.",
+  "Screen for latent tuberculosis and hepatitis B before repeated pulses.",
+  "In heart disease infuse it slowly, with ECG monitoring.",
+  "Some vials contain benzyl alcohol, which is unsafe in newborns."
  ],
  "boxed": [],
  "admin": [
-  "Reconstitute and dilute in glucose 5% or sodium chloride 0.9%",
-  "Give 1 g pulses over at least 30 minutes, often over 1 to 2 hours",
-  "Do not mix with other drugs",
-  "Pulses of 3 to 5 days need no taper"
+  "Reconstitute it and dilute it in glucose 5% or sodium chloride 0.9%.",
+  "Give a 1 g pulse over at least 30 minutes, and often over 1 to 2 hours.",
+  "Do not mix it with other drugs."
  ],
  "monitor": [
-  "Capillary glucose during and after each pulse",
-  "Blood pressure, pulse and ECG in cardiac disease",
-  "Potassium",
-  "Mood and sleep",
-  "Signs of infection"
+  "Check capillary glucose during and after each pulse.",
+  "Follow blood pressure and pulse, with an ECG in heart disease.",
+  "Check potassium.",
+  "Ask about mood and sleep, and look for infection."
  ],
  "refs": [
   "d01_solumedrol_pi",

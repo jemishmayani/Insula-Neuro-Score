@@ -1,5 +1,5 @@
 {
- "summary": "Barbiturate antiseizure medicine. It is the WHO first-line drug for neonatal seizures, a second- or third-line drug in status epilepticus, and a cheap long-term option widely used in India.",
+ "summary": "Phenobarbital is a barbiturate and one of the oldest antiseizure medicines. The World Health Organization recommends it as the first drug for seizures in newborns. In adults it is a second-line or third-line drug in status epilepticus, and a cheap long-term treatment that is still widely used in India. It sedates, depresses breathing and lasts for days, so be ready to ventilate the patient when you load it after a benzodiazepine.",
  "adult": [
   {
    "for": "Established or refractory status epilepticus",
@@ -67,7 +67,7 @@
  "renal": [
   "About a quarter is excreted unchanged: reduce dose and lengthen interval in severe impairment",
   "UK label contraindicates severe kidney impairment",
-  "Removed by haemodialysis"
+  "Haemodialysis removes it"
  ],
  "hepatic": [
   "Reduce dose in liver impairment; avoid in severe disease or hepatic encephalopathy"
@@ -84,51 +84,50 @@
  "moa": "Barbiturate that prolongs GABA-A chloride channel opening and, at high doses, opens it directly; it also reduces glutamate excitation. Very long half-life (about 80 to 120 hours in adults).",
  "adverse": {
   "common": [
-   "Neurological: sedation, ataxia, cognitive slowing",
-   "Behaviour: hyperactivity and irritability in children",
-   "Mood: depression in adults"
+   "Sedation, unsteadiness and slowed thinking are common.",
+   "Children may instead become hyperactive and irritable.",
+   "Adults may become depressed."
   ],
   "serious": [
-   "Respiratory depression and apnoea, especially after benzodiazepines",
-   "Hypotension with IV loading",
-   "Skin: SJS, TEN and DRESS",
-   "Dependence and withdrawal seizures if stopped abruptly",
-   "Bone: osteomalacia with long use",
-   "Fetal harm"
+   "Respiratory depression and apnoea can occur, above all after a benzodiazepine.",
+   "IV loading can cause hypotension.",
+   "Severe skin reactions (Stevens-Johnson syndrome, toxic epidermal necrolysis and DRESS) can occur.",
+   "Sudden withdrawal can cause seizures, because dependence develops.",
+   "Long use can cause osteomalacia.",
+   "It can harm the fetus."
   ]
  },
  "interactions": [
-  "Strong enzyme inducer: lowers warfarin, DOACs, steroids, hormonal contraceptives, many antiseizure and HIV drugs",
-  "Valproate raises phenobarbital levels; watch for ammonia rise too",
-  "Benzodiazepines, opioids and alcohol: additive respiratory depression",
-  "Paracetamol: liver toxicity reported",
-  "Primidone is converted to phenobarbital"
+  "It is a strong enzyme inducer. It lowers levels of warfarin, direct oral anticoagulants, corticosteroids, hormonal contraceptives, and many antiseizure and HIV drugs.",
+  "Valproate raises its level, and the two together can raise ammonia.",
+  "Benzodiazepines, opioids and alcohol add to the respiratory depression.",
+  "Primidone is converted to phenobarbital, so do not combine them without checking levels."
  ],
  "contra": [
-  "Acute intermittent porphyria",
-  "Severe respiratory depression without ventilatory support",
-  "Hypersensitivity to barbiturates",
-  "UK label: severe liver or kidney impairment"
+  "Do not give it in acute intermittent porphyria.",
+  "Do not give it in severe respiratory depression unless the patient is ventilated.",
+  "Do not give it to a patient with hypersensitivity to barbiturates.",
+  "The UK label also contraindicates it in severe liver or kidney impairment."
  ],
  "cautions": [
-  "Elderly: confusion and falls",
-  "Depression and substance misuse",
-  "Opioid co-prescription"
+  "Older patients may become confused and fall.",
+  "Take care in depression and substance misuse.",
+  "Breathing is depressed further when an opioid is also given."
  ],
  "boxed": [
   "US neonatal product: with opioids, profound sedation and respiratory depression; withdrawal reactions after long use; abuse and dependence"
  ],
  "admin": [
-  "IV slowly into a large vein; the solution is strongly alkaline and injures tissue on extravasation",
-  "Dilute concentrated (200 mg/mL) ampoules before IV use, per product",
-  "Do not give intra-arterially",
-  "Taper slowly when stopping"
+  "Give it slowly into a large vein. The solution is strongly alkaline and damages tissue if it leaks.",
+  "Dilute the 200 mg/mL ampoules before IV use, as the product states.",
+  "Never inject it into an artery.",
+  "Reduce it slowly when you stop treatment."
  ],
  "monitor": [
-  "Airway, breathing, oxygen saturation and blood pressure during loading",
-  "Sedation level",
-  "Level about 15 to 40 mg/L when needed",
-  "Liver tests and blood count on long use"
+  "Watch the airway, breathing, oxygen saturation and blood pressure during loading.",
+  "Record the level of sedation.",
+  "Measure a level when needed. The usual range is about 15 to 40 mg/L.",
+  "Check liver tests and blood count during long use."
  ],
  "refs": [
   "d01_sezaby_pi",

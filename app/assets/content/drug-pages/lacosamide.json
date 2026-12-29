@@ -1,5 +1,5 @@
 {
- "summary": "Newer sodium-channel antiseizure medicine with few interactions, given orally or IV at the same dose. Used for focal epilepsy and off-label in status epilepticus; it lengthens the PR interval.",
+ "summary": "Lacosamide is a sodium-channel antiseizure medicine with few interactions, given at the same dose by mouth and IV. It is used for focal epilepsy and, off-label, in status epilepticus that has not responded to the usual second-line drugs. It lengthens the PR interval, so look at an ECG before you load it.",
  "adult": [
   {
    "for": "Status epilepticus (off-label)",
@@ -83,43 +83,39 @@
  "moa": "Enhances slow inactivation of voltage-gated sodium channels, stabilising hyperexcitable membranes without blocking normal firing. Little protein binding and few interactions.",
  "adverse": {
   "common": [
-   "Neurological: dizziness, diplopia, ataxia, headache, somnolence",
-   "Gastrointestinal: nausea, vomiting",
-   "Tremor and blurred vision"
+   "Dizziness, double vision, unsteadiness, headache and drowsiness are common.",
+   "Nausea, vomiting, tremor and blurred vision also occur."
   ],
   "serious": [
-   "Cardiac: PR prolongation, AV block, bradycardia, rare ventricular arrhythmia",
-   "Cardiac: atrial fibrillation or flutter in susceptible patients",
-   "Falls from dizziness, especially in the elderly",
-   "DRESS",
-   "Suicidal thoughts (class warning)"
+   "Heart block, bradycardia and, rarely, ventricular arrhythmia can occur.",
+   "Atrial fibrillation or flutter may develop in susceptible patients.",
+   "DRESS has been reported.",
+   "As with all antiseizure medicines, suicidal thoughts are possible."
   ]
  },
  "interactions": [
-  "Other PR-prolonging drugs (beta blockers, calcium-channel blockers, carbamazepine, lamotrigine, pregabalin): more AV block",
-  "Strong CYP3A4 or CYP2C9 inhibitors raise levels in kidney or liver impairment",
-  "Enzyme inducers lower levels by about 15 to 30%"
+  "Other drugs that prolong the PR interval add to the risk of heart block. They include beta blockers, calcium-channel blockers, carbamazepine, lamotrigine and pregabalin.",
+  "Strong inhibitors of CYP3A4 or CYP2C9 raise its level when the kidneys or liver are impaired.",
+  "Enzyme inducers lower its level by about 15 to 30%."
  ],
  "contra": [
-  "Known hypersensitivity",
-  "Second- or third-degree AV block without a pacemaker (avoid)"
+  "Do not give it to a patient with known hypersensitivity.",
+  "Avoid it in second-degree or third-degree heart block without a pacemaker."
  ],
  "cautions": [
-  "Conduction disease, severe heart disease or sodium channelopathy (such as Brugada)",
-  "Elderly: falls",
-  "Dose caps in kidney and liver impairment"
+  "Take care in conduction disease, severe heart disease and sodium channel disorders such as Brugada syndrome.",
+  "Older patients may fall because of dizziness.",
+  "The maximum dose is lower in kidney and liver impairment."
  ],
  "boxed": [],
  "admin": [
-  "IV and oral doses are the same",
-  "Infuse IV over 30 to 60 minutes (adults over 15 minutes if needed)",
-  "Can be given undiluted or in sodium chloride 0.9%, glucose 5% or Ringer's lactate",
-  "ECG before and after loading in cardiac disease or with other PR-prolonging drugs"
+  "Infuse it over 30 to 60 minutes. An adult may have it over 15 minutes when the need is urgent.",
+  "It may be given undiluted, or in sodium chloride 0.9%, glucose 5% or Ringer's lactate.",
+  "Record an ECG before and after loading in a patient with heart disease, or one who takes other drugs that prolong the PR interval."
  ],
  "monitor": [
-  "ECG (PR interval) when at cardiac risk",
-  "Dizziness and falls",
-  "Mood"
+  "Follow the PR interval in patients at cardiac risk.",
+  "Ask about dizziness, falls and mood."
  ],
  "refs": [
   "d01_vimpat_pi",

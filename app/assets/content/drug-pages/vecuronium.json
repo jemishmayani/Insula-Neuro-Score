@@ -57,12 +57,12 @@
   "Cirrhosis or cholestasis prolongs recovery, which may double; no specific dose guidance"
  ],
  "pregnancy": [
-  "Use only if clearly needed",
+  "Use it only if it is clearly needed",
   "At caesarean after suxamethonium, 0.04 to 0.08 mg/kg was used with good Apgar scores",
   "Magnesium for eclampsia enhances the block"
  ],
  "lactation": [
-  "Unknown whether it enters milk; use with caution"
+  "It is not known whether it enters milk, so use it with caution"
  ],
  "moa": "Competitive nicotinic antagonist at the motor end plate, with intermediate duration and minimal histamine release. Its 3-desacetyl metabolite is about half as potent and is renally excreted.",
  "adverse": {
@@ -92,7 +92,7 @@
   "Myasthenia gravis and Lambert-Eaton syndrome: profound effect from small doses",
   "Liver disease",
   "Severe obesity: airway and ventilation difficulty",
-  "Stop before clinical brain death testing (SCCM)"
+  "Stop before clinical brain death testing (Society of Critical Care Medicine)"
  ],
  "boxed": [],
  "admin": [

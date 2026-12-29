@@ -341,14 +341,14 @@
    "tone": "informational",
    "label": "Rule not applicable",
    "summary": "The patient is outside the population in which the rule was derived.",
-   "detail": "Use clinical judgement and local protocol."
+   "detail": "Decide on clinical grounds, with a low threshold for imaging."
   },
   {
    "id": "high",
    "tone": "high",
    "label": "High-risk factor present",
    "summary": "A high-risk factor is present: the rule's criteria for radiography are met.",
-   "detail": "Assess according to the clinical situation and local protocol."
+   "detail": "Keep the neck immobilised and arrange imaging. CT is preferred to plain X-rays."
   },
   {
    "id": "nolow",

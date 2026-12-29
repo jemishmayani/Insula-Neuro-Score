@@ -52,7 +52,7 @@
   "Key treatment in obstetric haemorrhage; aim fibrinogen above 2 g/L"
  ],
  "lactation": [
-  "No restriction"
+  "There is no restriction"
  ],
  "moa": "Each unit holds about 300 to 370 mg of fibrinogen in about 10 to 15 mL, with factor VIII, von Willebrand factor, factor XIII and fibronectin. Ten units give about 3 to 4 g of fibrinogen.",
  "adverse": {
@@ -95,7 +95,7 @@
   "frontera2016"
  ],
  "check": [
-  "Thrombolysis-related ICH dose is from the NCS 2016 guideline as summarised elsewhere",
+  "Thrombolysis-related ICH dose is from the Neurocritical Care Society 2016 guideline as summarised elsewhere",
   "Paediatric dose uses the generic CBS rule; a paediatric guideline was not read",
   "Indian blood banks may issue single units; confirm local pooling"
  ]

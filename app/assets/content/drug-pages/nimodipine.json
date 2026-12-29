@@ -1,5 +1,5 @@
 {
- "summary": "Calcium channel blocker given for 21 days after aneurysmal subarachnoid haemorrhage to reduce delayed ischaemic deficits and improve outcome. Its main problem is hypotension.",
+ "summary": "Nimodipine is a calcium-channel blocker given for 21 days after aneurysmal subarachnoid haemorrhage. It reduces infarction from delayed cerebral ischaemia and improves outcome, although it does little to the vasospasm seen on an angiogram. Hypotension is its main problem. Giving half the dose twice as often keeps the daily total and is better than missing doses.",
  "adult": [
   {
    "for": "Aneurysmal SAH, prevention of delayed cerebral ischaemia",
@@ -45,47 +45,45 @@
  "moa": "Blocks L-type calcium channels, with a stronger effect on brain arteries because it is lipophilic. It improves outcome after SAH without reliably reversing angiographic vasospasm, so neuroprotection is the likely mechanism.",
  "adverse": {
   "common": [
-   "Cardiovascular: hypotension (about 5%), flushing, headache",
-   "Gastrointestinal: nausea, diarrhoea",
-   "Raised liver enzymes"
+   "Hypotension (about 5%), flushing and headache are the usual effects.",
+   "Nausea, diarrhoea and a rise in liver enzymes may occur."
   ],
   "serious": [
-   "Hypotension worsening cerebral ischaemia",
-   "Cardiac arrest and death after capsule contents were injected IV",
-   "Paralytic ileus (rare)",
-   "Thrombocytopenia (IV form, uncommon)"
+   "Hypotension can itself cause cerebral ischaemia.",
+   "Cardiac arrest and death have followed IV injection of capsule contents.",
+   "Paralytic ileus is rare.",
+   "Low platelets are uncommon and occur with the IV form."
   ]
  },
  "interactions": [
-  "Strong CYP3A4 inducers (phenytoin, carbamazepine, phenobarbital, rifampicin): levels fall sharply, avoid",
-  "Strong CYP3A4 inhibitors (clarithromycin, ketoconazole, ritonavir): avoid, risk of severe hypotension",
-  "Moderate inhibitors (diltiazem, verapamil, fluconazole, erythromycin): watch blood pressure",
-  "Valproate and cimetidine raise levels",
-  "Other antihypertensives: additive hypotension",
-  "Grapefruit juice raises levels"
+  "Phenytoin, carbamazepine, phenobarbital and rifampicin lower its level sharply. Choose another antiseizure medicine, such as levetiracetam.",
+  "Clarithromycin, ketoconazole and ritonavir can cause severe hypotension. Avoid them.",
+  "Diltiazem, verapamil, fluconazole and erythromycin raise its level, so watch blood pressure.",
+  "Valproate, cimetidine and grapefruit juice also raise its level.",
+  "Other antihypertensive drugs add to the hypotension."
  ],
  "contra": [
-  "No contraindications in the US oral label",
-  "Strong CYP3A4 inducers or inhibitors (avoid)",
-  "IV form: within a month of MI or unstable angina",
-  "Never inject capsule or tablet contents IV"
+  "The US label for the oral form lists no contraindication.",
+  "Avoid it with strong inducers or inhibitors of CYP3A4.",
+  "Do not use the IV form within a month of a heart attack or unstable angina.",
+  "Never inject the contents of a capsule or tablet into a vein. Deaths have occurred."
  ],
  "cautions": [
-  "Systolic pressure below 100 mmHg",
-  "Cerebral oedema or very raised ICP",
-  "IV form contains about 24% ethanol and reacts with PVC"
+  "Take care when systolic pressure is below 100 mmHg.",
+  "Take care with cerebral oedema or a very high intracranial pressure.",
+  "The IV form contains about 24% ethanol and reacts with PVC tubing."
  ],
  "boxed": [],
  "admin": [
-  "Use oral (enteral) syringes only for liquid doses",
-  "Via tube: give the dose, then flush with 10 to 20 mL saline",
-  "IV: central line, pump, with a co-infusion of about 40 mL/h; polyethylene tubing only",
-  "India: 30 mg tablets are standard, so 60 mg is two tablets"
+  "Measure liquid doses only in oral (enteral) syringes, so that they cannot be connected to an IV line.",
+  "Through a feeding tube, give the dose and then flush with 10 to 20 mL of saline.",
+  "Give the IV form through a central line by pump, with another infusion at about 40 mL/h, in polyethylene tubing only.",
+  "In India the standard tablet is 30 mg, so a 60 mg dose is two tablets."
  ],
  "monitor": [
-  "Blood pressure before and after each dose",
-  "Neurological checks for delayed ischaemia",
-  "Liver enzymes; platelets with the IV form"
+  "Measure blood pressure before and after each dose.",
+  "Repeat neurological checks for delayed ischaemia.",
+  "Check liver enzymes, and platelets with the IV form."
  ],
  "refs": [
   "d04_nymalize",

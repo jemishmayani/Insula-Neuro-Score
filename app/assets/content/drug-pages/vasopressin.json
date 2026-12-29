@@ -1,5 +1,5 @@
 {
- "summary": "Non-catecholamine vasopressor added to noradrenaline in septic shock to raise MAP and spare catecholamines. It is dosed in units per minute, and it shifts sodium during and after infusion, which matters in brain-injured patients.",
+ "summary": "Vasopressin raises blood pressure through a different receptor from noradrenaline. It is added in septic shock when the noradrenaline dose is climbing, which spares catecholamines. The dose is a number of units per minute, not per kilogram. In a brain-injured patient follow sodium closely, because it can fall during the infusion and rise when the infusion stops.",
  "adult": [
   {
    "for": "Septic shock",
@@ -9,7 +9,7 @@
      "lines": [
       "0.01 units/minute; increase by 0.005 units/minute every 10 to 15 minutes to target pressure",
       "Limited data above 0.07 units/minute; many units use a fixed 0.03 units/minute",
-      "Add when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (SSC 2021)"
+      "Add when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (Surviving Sepsis Campaign 2021)"
      ]
     }
    ]
@@ -40,10 +40,10 @@
  "paeds": [],
  "paeds_note": "Safety and effectiveness in children with vasodilatory shock are not established in the label.",
  "renal": [
-  "No label adjustment"
+  "The label gives no dose change"
  ],
  "hepatic": [
-  "No label adjustment"
+  "The label gives no dose change"
  ],
  "pregnancy": [
   "Higher doses may be needed in the second and third trimesters (placental vasopressinase)",
@@ -55,42 +55,40 @@
  "moa": "Stimulates V1 receptors on vascular smooth muscle, causing vasoconstriction independent of adrenergic receptors. V2 stimulation in the kidney retains water.",
  "adverse": {
   "common": [
-   "Metabolic: hyponatraemia",
-   "Cardiovascular: bradycardia, fall in cardiac output",
-   "Skin: pallor, mottling"
+   "Sodium may fall.",
+   "The heart may slow and cardiac output fall.",
+   "The skin becomes pale or mottled."
   ],
   "serious": [
-   "Ischaemia: myocardial, mesenteric, digital and skin ischaemia",
-   "Cardiac: arrhythmia including atrial fibrillation",
-   "Diabetes insipidus after stopping: polyuria and hypernatraemia",
-   "Blood: low platelets"
+   "The heart, bowel, fingers and skin can become ischaemic.",
+   "Arrhythmia, including atrial fibrillation, can occur.",
+   "Diabetes insipidus may appear when the infusion stops.",
+   "Platelets may fall."
   ]
  },
  "interactions": [
-  "Catecholamines: additive pressor effect",
-  "Indometacin and ganglionic blockers: stronger effect",
-  "Drugs that cause SIADH (SSRIs, tricyclic antidepressants, chlorpropamide): stronger pressor and antidiuretic effect",
-  "Drugs that cause diabetes insipidus (lithium, demeclocycline, foscarnet, clozapine): weaker effect"
+  "Catecholamines, indometacin and ganglion blockers strengthen its pressor effect.",
+  "Drugs that cause SIADH, such as SSRIs, tricyclic antidepressants and chlorpropamide, strengthen it.",
+  "Drugs that cause diabetes insipidus, such as lithium, demeclocycline, foscarnet and clozapine, weaken it."
  ],
  "contra": [
-  "Hypersensitivity to vasopressin or to chlorobutanol in products that contain it"
+  "Do not give it to a patient with hypersensitivity to vasopressin, or to chlorobutanol in products that contain it."
  ],
  "cautions": [
-  "Coronary artery disease or low cardiac output",
-  "Brain injury: hyponatraemia during infusion and polyuric hypernatraemia after it stops",
-  "Not interchangeable with desmopressin"
+  "Take care in coronary artery disease and low cardiac output.",
+  "In brain injury sodium may fall during the infusion, and polyuria with a high sodium may follow.",
+  "It is not interchangeable with desmopressin."
  ],
  "boxed": [],
  "admin": [
-  "Vials (20 units/mL) must be diluted, usually to 0.1 to 1 unit/mL in 0.9% sodium chloride or 5% glucose; ready-mixed bags exist",
-  "Use a dedicated line and infusion pump",
-  "Dose is in units per minute, not per kg"
+  "Dilute the 20 units/mL vial, usually to 0.1 to 1 unit/mL, in sodium chloride 0.9% or glucose 5%.",
+  "Use a dedicated line and an infusion pump."
  ],
  "monitor": [
-  "Arterial blood pressure",
-  "Serum sodium, urine output and osmolality during and after infusion",
-  "Peripheral perfusion and signs of gut ischaemia",
-  "Cardiac output where measured"
+  "Use an arterial line.",
+  "Follow sodium, urine output and osmolality during the infusion and after it stops.",
+  "Look for cold fingers and toes and signs of gut ischaemia.",
+  "Measure cardiac output where possible."
  ],
  "refs": [
   "va_vasostrict",

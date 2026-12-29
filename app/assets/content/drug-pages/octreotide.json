@@ -67,7 +67,7 @@
   "Limited data; stop if pregnancy occurs unless clearly needed"
  ],
  "lactation": [
-  "Unknown; avoid breastfeeding"
+  "This is not known, so avoid breastfeeding"
  ],
  "moa": "Binds somatostatin receptors (mainly SSTR2 and SSTR5) to inhibit growth hormone, TSH, insulin, glucagon and gut hormone secretion. It also reduces splanchnic blood flow and portal pressure.",
  "adverse": {

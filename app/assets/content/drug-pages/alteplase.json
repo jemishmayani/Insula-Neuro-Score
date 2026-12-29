@@ -1,5 +1,5 @@
 {
- "summary": "Recombinant tissue plasminogen activator that dissolves the clot in acute ischaemic stroke when given early to eligible patients. Also used for massive pulmonary embolism, STEMI when PCI is not available, and blocked catheters at a much lower dose.",
+ "summary": "Alteplase is a recombinant tissue plasminogen activator that dissolves clot. In acute ischaemic stroke it improves the chance of recovery when it is given early to the right patient, and each minute of delay reduces the benefit. It is also used in massive pulmonary embolism, in heart attack when angioplasty is not available and, in tiny doses, to clear blocked catheters. Intracranial haemorrhage is the feared complication, so use the full checklist and control blood pressure first.",
  "adult": [
   {
    "for": "Acute ischaemic stroke",
@@ -43,7 +43,7 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy in children are not established. Paediatric stroke thrombolysis is a specialist decision.",
  "renal": [
-  "No dose change"
+  "No dose change is needed"
  ],
  "hepatic": [
   "No dose change; severe liver disease raises bleeding risk"
@@ -57,50 +57,47 @@
  "moa": "Binds fibrin in the clot and converts trapped plasminogen to plasmin, which breaks down fibrin and reopens the artery. Its half-life is about 5 minutes, hence the bolus and infusion.",
  "adverse": {
   "common": [
-   "Bleeding: gums, puncture sites, bruising, haematuria",
-   "Nausea and vomiting",
-   "Hypotension"
+   "Gums and puncture sites bleed, and bruises and blood in the urine may appear.",
+   "Nausea, vomiting and hypotension may occur."
   ],
   "serious": [
-   "Symptomatic intracranial haemorrhage",
-   "Major systemic bleeding (gastrointestinal, retroperitoneal)",
-   "Orolingual angioedema, especially with ACE inhibitors or insular infarcts",
-   "Anaphylaxis",
-   "Cholesterol embolism; re-embolism of left heart thrombus"
+   "Symptomatic intracranial haemorrhage is the main risk.",
+   "Major bleeding may occur in the gut or behind the peritoneum.",
+   "The tongue and lips may swell, more often with ACE inhibitors or an insular infarct.",
+   "Anaphylaxis can occur.",
+   "Cholesterol or a clot from the left side of the heart may embolise."
   ]
  },
  "interactions": [
-  "Anticoagulants and antiplatelets before, during or within 24 hours after: more bleeding",
-  "ACE inhibitors: higher risk of angioedema",
-  "Glycoprotein IIb/IIIa inhibitors: more intracranial bleeding"
+  "Anticoagulants and antiplatelets before, during or within 24 hours cause more bleeding.",
+  "ACE inhibitors raise the risk of angioedema.",
+  "Glycoprotein IIb/IIIa inhibitors cause more intracranial bleeding."
  ],
  "contra": [
-  "Intracranial or subarachnoid haemorrhage",
-  "Active internal bleeding",
-  "Intracranial or spinal surgery or serious head injury within 3 months (label); AHA 2026 uses 14 days, then case by case up to 3 months",
-  "Intracranial neoplasm, AVM or aneurysm with bleeding risk",
-  "Bleeding diathesis",
-  "Severe uncontrolled hypertension",
-  "Use the full guideline checklist for stroke"
+  "Do not give it with intracranial or subarachnoid haemorrhage, or active internal bleeding.",
+  "The label excludes intracranial or spinal surgery or serious head injury within 3 months. The 2026 American Heart Association guideline uses 14 days, and then judges case by case up to 3 months.",
+  "Do not give it with an intracranial tumour, arteriovenous malformation or aneurysm that is likely to bleed.",
+  "Do not give it in a bleeding disorder or severe uncontrolled hypertension.",
+  "For stroke, use the full checklist of the guideline."
  ],
  "cautions": [
-  "Recent major surgery or puncture of a non-compressible vessel",
-  "Age over 80, large infarct or very high NIHSS: higher haemorrhage risk",
-  "Avoid IM injections, arterial punctures and catheters early after the infusion"
+  "Take care after recent major surgery or puncture of a vessel that cannot be compressed.",
+  "Haemorrhage is more likely over 80 years, with a large infarct or with a very high NIHSS score.",
+  "Avoid IM injections, arterial punctures and new catheters in the first hours."
  ],
  "boxed": [],
  "admin": [
-  "Reconstitute 50 mg vial with 50 mL sterile water to 1 mg/mL; swirl, do not shake",
-  "Draw up the exact dose and discard the excess before starting",
-  "Dedicated line; no other drugs in the same line",
-  "Flush the line with sodium chloride 0.9% at the end to give the remaining drug",
-  "In India Actilyse is the usual brand; confirm the vial size before calculating volume"
+  "Reconstitute the 50 mg vial with 50 mL of sterile water to 1 mg/mL. Swirl it and do not shake it.",
+  "Draw up the exact dose and discard the rest before you start.",
+  "Use a dedicated line, with no other drug in it.",
+  "At the end flush the line with sodium chloride 0.9%, so that the last of the dose reaches the patient.",
+  "In India Actilyse is the usual brand. Confirm the vial size before you calculate the volume."
  ],
  "monitor": [
-  "Neuro checks and blood pressure every 15 minutes for 2 hours, every 30 minutes for 6 hours, then hourly to 24 hours",
-  "New headache, vomiting or worsening deficit: stop the infusion and get urgent CT",
-  "Tongue and lip swelling during and after the infusion",
-  "CT or MRI at 24 hours before starting antithrombotics"
+  "Check neurology and blood pressure every 15 minutes for 2 hours, every 30 minutes for 6 hours, and then every hour until 24 hours.",
+  "If there is new headache, vomiting or a worse deficit, stop the infusion and obtain an urgent CT.",
+  "Look at the tongue and lips during and after the infusion.",
+  "Repeat the CT or MRI at 24 hours before any antithrombotic drug."
  ],
  "refs": [
   "d05_activase",

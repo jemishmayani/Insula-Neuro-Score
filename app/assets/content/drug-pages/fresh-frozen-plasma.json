@@ -43,7 +43,7 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change",
+  "No dose change is needed",
   "Watch for volume overload (TACO) in kidney failure"
  ],
  "hepatic": [
@@ -54,7 +54,7 @@
   "Used in obstetric haemorrhage and DIC; no specific restriction"
  ],
  "lactation": [
-  "No restriction"
+  "There is no restriction"
  ],
  "moa": "Replaces all soluble clotting factors, including factors V and VIII, fibrinogen and natural anticoagulants. A dose of 10 to 15 mL/kg aims for at least 30% of normal factor levels.",
  "adverse": {

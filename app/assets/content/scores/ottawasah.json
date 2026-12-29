@@ -239,14 +239,14 @@
    "tone": "informational",
    "label": "Rule not applicable",
    "summary": "The patient is outside the population in which the rule was derived.",
-   "detail": "Use clinical judgement and local protocol."
+   "detail": "Decide on clinical grounds, with a low threshold for imaging."
   },
   {
    "id": "pos",
    "tone": "high",
    "label": "Criterion present",
    "summary": "At least one criterion is present: the rule's criteria for investigating SAH are met.",
-   "detail": "Investigate according to local protocol."
+   "detail": "Arrange a CT. If it was done more than 6 hours after onset and is normal, follow it with a lumbar puncture or CT angiography."
   },
   {
    "id": "neg",

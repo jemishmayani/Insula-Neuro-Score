@@ -7,7 +7,7 @@
     {
      "route": "Oral",
      "lines": [
-      "50 mg/kg a day in 3 doses with albendazole 15 mg/kg a day, for 10 to 14 days (IDSA/ASTMH 2017)",
+      "50 mg/kg a day in 3 doses with albendazole 15 mg/kg a day, for 10 to 14 days (Infectious Diseases Society of America 2017)",
       "Give corticosteroids from before the first dose"
      ]
     }
@@ -51,7 +51,7 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change needed"
+  "No dose change is needed"
  ],
  "hepatic": [
   "Moderate or severe impairment (Child-Pugh B or C): higher, longer exposure; use with care"

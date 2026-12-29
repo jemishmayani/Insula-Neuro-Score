@@ -1,5 +1,5 @@
 {
- "summary": "Short-acting IV anaesthetic used for induction and maintenance of anaesthesia, procedural and ICU sedation, and refractory status epilepticus. It lowers cerebral metabolism, blood flow and ICP, but drops blood pressure.",
+ "summary": "Propofol is a short-acting IV anaesthetic used for induction and maintenance, for sedation, and for refractory status epilepticus. It lowers the metabolism of the brain, its blood flow and intracranial pressure, and it wears off quickly, which allows an early neurological examination. It also lowers blood pressure, so perfusion of an injured brain may fall unless a vasopressor is ready. Large doses for more than about two days carry a risk of propofol infusion syndrome.",
  "adult": [
   {
    "for": "Induction of anaesthesia",
@@ -92,12 +92,12 @@
  ],
  "paeds_note": "Not licensed for prolonged ICU sedation in children: higher mortality and PRIS were reported. Fentanyl with propofol can cause marked bradycardia in children.",
  "renal": [
-  "No dose change",
-  "Check urine in patients at risk of kidney injury; EDTA at high doses is rarely toxic to tubules"
+  "No dose change is needed.",
+  "Some products contain EDTA, which at high doses rarely damages the renal tubules. Check the urine in patients at risk."
  ],
  "hepatic": [
-  "No dose change; titrate to effect",
-  "Long-term use in liver failure has not been studied"
+  "No dose change is needed. Titrate to effect.",
+  "Long-term use in liver failure has not been studied."
  ],
  "pregnancy": [
   "Crosses the placenta and can cause neonatal depression",
@@ -110,48 +110,48 @@
  "moa": "Potentiates GABA-A receptor chloride currents. It lowers cerebral metabolic rate with coupled falls in cerebral blood flow and ICP, and stops seizures at anaesthetic doses.",
  "adverse": {
   "common": [
-   "Cardiovascular: dose-related hypotension and bradycardia",
-   "Respiratory: apnoea after induction doses",
-   "Local: pain on injection",
-   "Excitatory movements or myoclonus at induction"
+   "Hypotension and bradycardia are related to the dose.",
+   "Apnoea usually follows an induction dose.",
+   "The injection is painful in many patients.",
+   "Brief twitching at induction is not a seizure."
   ],
   "serious": [
-   "Propofol infusion syndrome: metabolic acidosis, hyperkalaemia, rhabdomyolysis, Brugada-like ECG, kidney and heart failure",
-   "Hypertriglyceridaemia and pancreatitis with prolonged infusion",
-   "Fall in CPP from hypotension in brain injury",
-   "Sepsis from contaminated emulsion",
-   "Anaphylaxis (rare)"
+   "Propofol infusion syndrome causes metabolic acidosis, high potassium, muscle breakdown, an ECG like that of Brugada syndrome, and kidney and heart failure. Stop the drug at once.",
+   "Prolonged infusion can cause high triglycerides and pancreatitis.",
+   "Hypotension lowers cerebral perfusion in brain injury.",
+   "Contaminated emulsion can cause sepsis.",
+   "Anaphylaxis is rare."
   ]
  },
  "interactions": [
-  "Opioids, benzodiazepines and volatile agents: additive sedation, apnoea and hypotension",
-  "Antihypertensives and beta blockers: greater hypotension",
-  "Fentanyl in children: serious bradycardia",
-  "Valproate: may lower propofol requirement"
+  "Opioids, benzodiazepines and volatile agents add to the sedation, apnoea and hypotension.",
+  "Antihypertensive drugs and beta blockers make hypotension worse.",
+  "Fentanyl with propofol has caused serious bradycardia in children.",
+  "Valproate may reduce the dose of propofol needed."
  ],
  "contra": [
-  "Hypersensitivity to propofol or a component",
-  "US label: history of anaphylaxis to eggs, egg products, soybeans or soy products",
-  "Prolonged ICU sedation in children (UK)"
+  "Do not give it to a patient with hypersensitivity to propofol or any component.",
+  "The US label also excludes patients with a history of anaphylaxis to egg or soya.",
+  "In the UK it is not used for prolonged sedation of children in intensive care."
  ],
  "cautions": [
-  "Hypovolaemia, shock or poor cardiac reserve",
-  "Disorders of fat metabolism",
-  "Count the calories: 1% emulsion gives about 1.1 kcal/mL"
+  "Hypovolaemia, shock and poor cardiac reserve make hypotension severe. Give volume first and use small doses.",
+  "Take care in disorders of fat metabolism.",
+  "Count its calories in the nutrition plan. The 1% emulsion gives about 1.1 kcal/mL."
  ],
  "boxed": [],
  "admin": [
-  "Shake before use; strict asepsis: draw up immediately after opening",
-  "Discard syringes, tubing and unused drug within 12 hours",
-  "Give undiluted, or dilute only with glucose 5% to no less than 2 mg/mL",
-  "Formulations with EDTA: give a drug holiday or zinc after 5 days of infusion",
-  "A large vein or prior lidocaine lessens injection pain"
+  "Shake the ampoule and use strict asepsis. Draw it up immediately after opening, because the emulsion supports the growth of bacteria.",
+  "Discard syringes, tubing and unused drug within 12 hours.",
+  "Give it undiluted, or dilute it only with glucose 5% to no less than 2 mg/mL.",
+  "With products that contain EDTA, plan a break or give zinc after 5 days of infusion.",
+  "A large vein, or lidocaine beforehand, makes the injection less painful."
  ],
  "monitor": [
-  "Blood pressure, MAP and CPP; ECG",
-  "Triglycerides, lactate, pH, potassium and creatine kinase with infusions over 48 hours",
-  "Sedation score and daily review",
-  "Continuous EEG in refractory status"
+  "Follow blood pressure and ECG, and cerebral perfusion pressure where it is measured.",
+  "After 48 hours of infusion, check triglycerides, lactate, pH, potassium and creatine kinase each day.",
+  "Use a sedation score and review the need every day.",
+  "Use continuous EEG in refractory status epilepticus."
  ],
  "refs": [
   "d02_diprivan",

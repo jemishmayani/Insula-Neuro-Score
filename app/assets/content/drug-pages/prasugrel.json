@@ -29,11 +29,11 @@
  "paeds": [],
  "paeds_note": "Not established in children; a trial in sickle cell disease did not meet its goal.",
  "renal": [
-  "No dose change",
+  "No dose change is needed",
   "Limited experience in end-stage kidney disease, where bleeding risk is higher"
  ],
  "hepatic": [
-  "No change in mild or moderate impairment",
+  "No dose change is needed in mild or moderate impairment",
   "Severe impairment not studied; bleeding risk is higher"
  ],
  "pregnancy": [
@@ -89,6 +89,6 @@
   "frontera2016"
  ],
  "check": [
-  "Reversal in prasugrel-associated ICH (platelet transfusion if surgery is needed) is summarised from NCS 2016; confirm current guidance"
+  "Reversal in prasugrel-associated ICH (platelet transfusion if surgery is needed) is summarised from Neurocritical Care Society 2016; confirm current guidance"
  ]
 }

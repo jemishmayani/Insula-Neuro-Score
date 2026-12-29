@@ -217,8 +217,8 @@ M("tolperisone", "Tolperisone", "Centrally acting muscle relaxant (piperidine de
    ("Excretion", "Renal, about 98% within 24 h; less than 0.1% unchanged")],
   ["Post-stroke spasticity in adults (the only EU indication since 2013)", "Widely prescribed in India for painful muscle spasm with low back pain (not supported by the EU review)"],
   [("Post-stroke spasticity in adults", "150–450 mg/day orally in 3 divided doses, after meals with a glass of water"),
-   ("Moderate renal or hepatic impairment (EMA 2012)", "Individual titration with close monitoring of the patient and kidney function"),
-   ("Severe renal or hepatic impairment (EMA 2012)", "Not recommended")],
+   ("Moderate renal or hepatic impairment (European Medicines Agency 2012)", "Individual titration with close monitoring of the patient and kidney function"),
+   ("Severe renal or hepatic impairment (European Medicines Agency 2012)", "Not recommended")],
   ["Hypersensitivity to tolperisone or eperisone", "Myasthenia gravis", "Breastfeeding", "Do not give again after any hypersensitivity reaction to tolperisone"],
   ["CYP2D6 substrates (metoprolol, nebivolol, venlafaxine, atomoxetine, desipramine, dextromethorphan, thioridazine, perphenazine, tolterodine): tolperisone may raise their levels",
    "Other centrally acting muscle relaxants: consider a lower tolperisone dose", "NSAIDs (niflumic acid): effect potentiated; consider a lower NSAID dose",
@@ -241,8 +241,8 @@ M("thiocolchicoside", "Thiocolchicoside", "Muscle relaxant (semi-synthetic colch
    ("Metabolism", "Intestinal conversion to SL59.0955, then glucuronidation to the active SL18.0740"),
    ("Excretion", "Mainly faeces (about 79%), about 20% urine; no unchanged drug excreted")],
   ["Adjuvant treatment of painful muscle contracture in acute spinal pathology (adults and adolescents 16 years and over)"],
-  [("Oral (EMA 2013)", "8 mg every 12 h (maximum 16 mg/day) for no more than 7 consecutive days"),
-   ("IM (EMA 2013)", "4 mg every 12 h (maximum 8 mg/day) for no more than 5 consecutive days"),
+  [("Oral (European Medicines Agency 2013)", "8 mg every 12 h (maximum 16 mg/day) for no more than 7 consecutive days"),
+   ("IM (European Medicines Agency 2013)", "4 mg every 12 h (maximum 8 mg/day) for no more than 5 consecutive days"),
    ("Limit", "Do not exceed these doses or use long term (aneuploidy risk)")],
   ["Pregnancy (entire pregnancy)", "Breastfeeding", "Women of childbearing potential not using contraception", "Children and adolescents under 16",
    "Hypersensitivity to thiocolchicoside"],
@@ -341,7 +341,7 @@ ALERTS = {
             ("boxed", "Ultra-rapid CYP2D6 metabolism has caused fatal respiratory depression in children: contraindicated under 12 and under 18 after tonsillectomy or adenoidectomy. Drugs affecting CYP2D6 and CYP3A4 alter morphine levels. Class opioid warnings also apply."),
             ("lasa", "Codeine can be confused with Lodine (etodolac) (ISMP).")],
 "nortriptyline": [("boxed", "Antidepressants increase suicidal thoughts and behaviour in children, adolescents and young adults. Monitor all patients for worsening mood and suicidality.")],
-"thiocolchicoside": [("pregnancy", "Contraindicated throughout pregnancy, during breastfeeding and in women of childbearing potential not using contraception, because a metabolite causes aneuploidy (EMA 2013).")],
+"thiocolchicoside": [("pregnancy", "Contraindicated throughout pregnancy, during breastfeeding and in women of childbearing potential not using contraception, because a metabolite causes aneuploidy (European Medicines Agency 2013).")],
 }
 
 TERMS = {

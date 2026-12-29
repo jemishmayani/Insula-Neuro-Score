@@ -1,5 +1,5 @@
 {
- "summary": "Oral acetylcholinesterase inhibitor for symptomatic treatment of myasthenia gravis. Doses are titrated to strength and side effects; excess causes cholinergic crisis.",
+ "summary": "Pyridostigmine slows the breakdown of acetylcholine and relieves the weakness of myasthenia gravis for a few hours. It treats the symptoms and not the disease. The dose is adjusted to strength and side effects. If a patient becomes weaker on a high dose, with sweating, small pupils and diarrhoea, think of cholinergic crisis before you give more.",
  "adult": [
   {
    "for": "Myasthenia gravis",
@@ -53,7 +53,7 @@
   "Excreted largely unchanged in urine: lower doses may be needed; titrate to effect"
  ],
  "hepatic": [
-  "No dose change described"
+  "No dose change is described"
  ],
  "pregnancy": [
   "No harm to pregnancy seen in myasthenia; avoid excessive doses",
@@ -66,44 +66,41 @@
  "moa": "Reversibly inhibits acetylcholinesterase at the neuromuscular junction, so acetylcholine lasts longer and activates more of the remaining receptors. It is a quaternary amine and does not cross into the brain.",
  "adverse": {
   "common": [
-   "Muscarinic: diarrhoea, abdominal cramps, nausea, salivation, sweating",
-   "Respiratory: more bronchial secretions",
-   "Nicotinic: muscle cramps and fasciculations"
+   "Diarrhoea, abdominal cramps, nausea, salivation and sweating are common.",
+   "Bronchial secretions increase.",
+   "Muscles may cramp or twitch."
   ],
   "serious": [
-   "Cholinergic crisis with overdose: weakness, respiratory failure, bradycardia, miosis",
-   "Bradycardia and heart block",
-   "Bromide rash"
+   "Overdose causes cholinergic crisis, with weakness, respiratory failure, a slow heart and small pupils.",
+   "Bradycardia and heart block can occur."
   ]
  },
  "interactions": [
-  "Non-depolarising neuromuscular blockers: effect opposed; suxamethonium: block prolonged",
-  "Aminoglycosides, magnesium, some anaesthetics: weaken neuromuscular transmission",
-  "Atropine and anticholinergics: oppose muscarinic effects",
-  "Corticosteroids: early worsening of myasthenia may occur when started",
-  "Beta-blockers: more bradycardia",
-  "Methylcellulose: can block absorption"
+  "It opposes non-depolarising muscle relaxants and prolongs the effect of suxamethonium.",
+  "Aminoglycosides, magnesium and some anaesthetics weaken neuromuscular transmission.",
+  "Atropine and similar drugs oppose its effects on the gut and glands.",
+  "Myasthenia may worsen for some days when a corticosteroid is started.",
+  "Beta blockers add to the bradycardia."
  ],
  "contra": [
-  "Mechanical bowel or urinary obstruction",
-  "Hypersensitivity to pyridostigmine or bromides"
+  "Do not give it with mechanical obstruction of the bowel or urinary tract.",
+  "Do not give it to a patient with hypersensitivity to pyridostigmine or bromides."
  ],
  "cautions": [
-  "Asthma or COPD",
-  "Bradycardia, heart block, recent coronary occlusion",
-  "Epilepsy, parkinsonism, peptic ulcer, hyperthyroidism, kidney impairment"
+  "It can cause bronchospasm in asthma or chronic lung disease.",
+  "Take care in bradycardia, heart block or a recent heart attack.",
+  "Take care in epilepsy, parkinsonism, peptic ulcer, hyperthyroidism and kidney impairment."
  ],
  "boxed": [],
  "admin": [
-  "Give at the patient's usual times, including in hospital; missed doses cause weakness",
-  "Food may reduce gut side effects",
-  "India: 60 mg tablets are standard"
+  "Give it at the patient's own times, in hospital too. A missed dose causes weakness.",
+  "Food reduces the effects on the gut.",
+  "The standard tablet in India is 60 mg."
  ],
  "monitor": [
-  "Bulbar and limb strength through the day against dose times",
-  "Vital capacity if weakness increases",
-  "Heart rate",
-  "Gut side effects"
+  "Compare bulbar and limb strength with the times of the doses.",
+  "Measure vital capacity if weakness increases.",
+  "Follow the heart rate and effects on the gut."
  ],
  "refs": [
   "r3n_mestinon",

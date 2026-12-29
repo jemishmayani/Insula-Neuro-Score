@@ -1,5 +1,5 @@
 {
- "summary": "Vitamin K1 (phytomenadione) restores clotting factors II, VII, IX and X. Given IV with PCC to reverse warfarin in intracranial bleeding, and IM to every newborn to prevent bleeding.",
+ "summary": "Vitamin K1 (phytomenadione) allows the liver to make factors II, VII, IX and X again. It takes hours to work. In intracranial bleeding on warfarin, prothrombin complex concentrate corrects the INR at once and vitamin K keeps it down. It is also given to every newborn to prevent bleeding.",
  "adult": [
   {
    "for": "Warfarin or other VKA-associated intracranial haemorrhage",
@@ -66,7 +66,7 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change",
+  "No dose change is needed",
   "Product contains aluminium; avoid long courses in kidney failure"
  ],
  "hepatic": [
@@ -74,7 +74,7 @@
   "Do not repeat large doses if the first dose fails"
  ],
  "pregnancy": [
-  "No animal studies; use only if clearly needed"
+  "There are no animal studies, so use it only if it is clearly needed"
  ],
  "lactation": [
   "Unknown whether it enters milk; caution, though harm is unlikely"
@@ -82,40 +82,40 @@
  "moa": "Cofactor for the liver enzyme that carboxylates factors II, VII, IX and X and proteins C and S, making them active. Effect starts in 1 to 2 hours; INR may normalise in 12 to 14 hours.",
  "adverse": {
   "common": [
-   "Local: pain and swelling at the injection site",
-   "Flushing, taste change, dizziness"
+   "The injection site may be painful and swollen.",
+   "Flushing, a change in taste and dizziness may occur."
   ],
   "serious": [
-   "Anaphylactoid reactions with shock and cardiac arrest, mostly after IV doses",
-   "Neonatal haemolysis and jaundice with excessive doses",
-   "Overcorrection restoring a clotting risk"
+   "Anaphylactoid reactions with shock and cardiac arrest have occurred, mostly after IV doses.",
+   "Too large a dose causes haemolysis and jaundice in newborns.",
+   "Full correction brings back the risk of a clot."
   ]
  },
  "interactions": [
-  "Warfarin and other VKAs: temporary resistance after large doses",
-  "Heparin: not reversed by vitamin K",
-  "Salicylates and some antibiotics deepen hypoprothrombinaemia; stop them where possible"
+  "After a large dose, warfarin may not work well for some days.",
+  "It does not reverse heparin.",
+  "Salicylates and some antibiotics worsen the deficiency, so stop them where possible."
  ],
  "contra": [
-  "Hypersensitivity to the product"
+  "Do not give it to a patient with hypersensitivity to the product."
  ],
  "cautions": [
-  "IV route only where the benefit justifies the anaphylaxis risk",
-  "Use preservative-free diluents in neonates (benzyl alcohol toxicity)",
-  "Use the lowest effective dose in patients needing ongoing anticoagulation"
+  "Use the IV route only when the benefit justifies the risk of anaphylaxis, as in intracranial haemorrhage.",
+  "Use diluents without preservative in newborns, because benzyl alcohol is toxic to them.",
+  "In a patient who still needs warfarin use the lowest effective dose."
  ],
  "boxed": [
   "Severe and fatal hypersensitivity reactions have followed IV and IM injection, even when diluted; use SC when feasible"
  ],
  "admin": [
-  "IV: dilute in saline or 5% glucose and give no faster than 1 mg/min",
-  "Use the diluted solution at once",
-  "Oral tablets are an option for non-urgent warfarin overdose without bleeding"
+  "For IV use dilute it in saline or glucose 5%, and give it no faster than 1 mg/min.",
+  "Use the diluted solution at once.",
+  "Tablets are an option when the INR is too high but there is no bleeding."
  ],
  "monitor": [
-  "INR or PT at 6 to 8 hours and daily",
-  "Blood pressure and signs of anaphylaxis during IV injection",
-  "Bilirubin in neonates given higher doses"
+  "Check the INR at 6 to 8 hours and then every day.",
+  "Watch blood pressure and breathing during an IV injection.",
+  "Check bilirubin in newborns who receive higher doses."
  ],
  "refs": [
   "d04_phytonadione",

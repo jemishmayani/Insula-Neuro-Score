@@ -1,5 +1,5 @@
 {
- "summary": "Unfractionated heparin, a short-acting parenteral anticoagulant that is fully reversible with protamine. Preferred over LMWH when bleeding risk is high or surgery may follow soon, in severe kidney failure, and for VTE prophylaxis after aneurysmal SAH.",
+ "summary": "Unfractionated heparin acts at once, wears off within hours and is fully reversed by protamine. Choose it over low-molecular-weight heparin when bleeding is likely, when surgery may follow soon, or in severe kidney failure. In neurological patients it prevents thrombosis after craniotomy, haemorrhage and head injury, once imaging is stable, and it treats cerebral venous thrombosis even when the infarct has bled.",
  "adult": [
   {
    "for": "VTE prophylaxis (including after craniotomy, ICH, TBI, aneurysmal SAH)",
@@ -8,7 +8,7 @@
      "route": "SC",
      "lines": [
       "5,000 units every 8 to 12 hours",
-      "Elective craniotomy: start within 24 hours after surgery with compression devices (NCS 2016)",
+      "Elective craniotomy: start within 24 hours after surgery with compression devices (Neurocritical Care Society 2016)",
       "ICH: start 24 to 48 hours from onset once the haematoma is stable",
       "Aneurysmal SAH: start at least 24 hours after the aneurysm is secured"
      ]
@@ -29,7 +29,7 @@
     {
      "route": "SC, weight-adjusted",
      "lines": [
-      "333 units/kg first dose, then 250 units/kg twice daily without monitoring (CHEST 2012)"
+      "333 units/kg first dose, then 250 units/kg twice daily without monitoring (American College of Chest Physicians 2012)"
      ]
     }
    ]
@@ -80,50 +80,49 @@
  "moa": "Binds antithrombin and speeds its inhibition of thrombin and factor Xa many-fold. It stops clot growth but does not dissolve existing clot.",
  "adverse": {
   "common": [
-   "Haematology: minor bleeding, bruising",
-   "Local: injection-site haematoma and irritation",
-   "Liver: raised transaminases",
-   "Metabolic: hyperkalaemia with longer courses"
+   "Minor bleeding and bruising are common.",
+   "The injection site may be sore or bruised.",
+   "Liver enzymes and potassium may rise."
   ],
   "serious": [
-   "Major bleeding, including intracranial and wound haemorrhage",
-   "Heparin-induced thrombocytopenia with arterial or venous thrombosis, typically 5 to 10 days after starting",
-   "Anaphylaxis",
-   "Osteoporosis with long-term use",
-   "Benzyl alcohol toxicity (gasping syndrome) in neonates with preserved vials"
+   "Major bleeding can occur within the skull or in the wound.",
+   "Heparin-induced thrombocytopenia causes clots in arteries and veins, typically 5 to 10 days after the start.",
+   "Anaphylaxis can occur.",
+   "Long use causes osteoporosis.",
+   "Benzyl alcohol in preserved vials is toxic to newborns."
   ]
  },
  "interactions": [
-  "Antiplatelets, NSAIDs and other anticoagulants: more bleeding",
-  "Thrombolytics: bleeding; hold for 24 hours after stroke thrombolysis",
-  "Warfarin: overlap until the INR is in range for 2 days; heparin can raise the PT",
-  "Nitroglycerin infusion may reduce the heparin effect: check aPTT",
-  "Drugs that raise potassium (ACE inhibitors, spironolactone): hyperkalaemia"
+  "Antiplatelets, NSAIDs and other anticoagulants cause more bleeding.",
+  "After thrombolysis for stroke, wait 24 hours.",
+  "When you start warfarin, continue heparin until the INR has been in range for 2 days.",
+  "An infusion of nitroglycerin may weaken it, so check the aPTT.",
+  "ACE inhibitors and spironolactone add to the rise in potassium."
  ],
  "contra": [
-  "History of HIT or HIT with thrombosis",
-  "Uncontrolled active bleeding, except from DIC",
-  "Hypersensitivity to heparin or pork products",
-  "Full doses where coagulation cannot be monitored",
-  "Preserved vials in neonates and infants"
+  "Do not give it to a patient who has had heparin-induced thrombocytopenia.",
+  "Do not give it with uncontrolled active bleeding, except from disseminated intravascular coagulation.",
+  "Do not give it to a patient with hypersensitivity to heparin or pork products.",
+  "Do not give full doses where clotting cannot be monitored.",
+  "Do not use vials with preservative in newborns and infants."
  ],
  "cautions": [
-  "Recent neurosurgery, spinal or eye surgery",
-  "Age over 60, especially women: more bleeding",
-  "Neuraxial anaesthesia: follow timing rules",
-  "Several vial strengths look alike; check before drawing up"
+  "Take care after recent brain, spine or eye surgery.",
+  "Bleeding is more frequent over 60 years, above all in women.",
+  "With an epidural or spinal procedure follow the timing rules.",
+  "Vials of several strengths look alike. Check the label before you draw it up."
  ],
  "boxed": [],
  "admin": [
-  "IV bolus and infusion, or deep SC into the abdomen; never IM",
-  "Use standard concentrations and a weight-based nomogram",
-  "Protamine reverses it: about 1 mg per 100 units given in the past 2 to 3 hours, maximum 50 mg"
+  "Give it as an IV bolus and infusion, or deep SC into the abdomen. Never give it IM.",
+  "Use standard concentrations and a nomogram based on weight.",
+  "Protamine 1 mg reverses about 100 units given in the past 2 to 3 hours. The maximum is 50 mg."
  ],
  "monitor": [
-  "aPTT or anti-Xa about every 4 to 6 hours early in IV treatment and after changes, then daily once stable",
-  "Platelets at baseline and every 2 to 3 days; suspect HIT if they fall by 50% or new thrombosis appears",
-  "Haemoglobin, wound and neuro checks after cranial surgery",
-  "Potassium on longer courses"
+  "Check the aPTT or anti-Xa every 4 to 6 hours at the start of IV treatment and after each change, and then once a day.",
+  "Check platelets at the start and every 2 to 3 days. Suspect heparin-induced thrombocytopenia if they fall by half, or if a new clot appears.",
+  "After cranial surgery follow haemoglobin, the wound and neurology.",
+  "Check potassium on longer courses."
  ],
  "refs": [
   "icu_heparin",

@@ -159,7 +159,7 @@
   {
    "when": "g >= 3",
    "importance": "major",
-   "text": "Record the grade, device and adjuncts in the notes and in the patient's airway alert, according to local practice."
+   "text": "Record the grade, the device and the adjuncts in the notes, and give the patient an airway alert if intubation was difficult."
   },
   {
    "text": "Video laryngoscopes give a different view; state the device when reporting the grade."

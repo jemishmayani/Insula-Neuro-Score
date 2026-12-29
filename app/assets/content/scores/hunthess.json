@@ -175,7 +175,7 @@
    "label": "Grade IV",
    "summary": "Commonly grouped as poor grade (IV–V).",
    "range": "IV",
-   "detail": "Assess for hydrocephalus, seizures and other reversible causes according to local protocol.",
+   "detail": "Look for hydrocephalus, seizures and other reversible causes. Drainage of CSF can improve the grade, so regrade after it.",
    "min": 4,
    "max": 4
   },
@@ -185,7 +185,7 @@
    "label": "Grade V",
    "summary": "Commonly grouped as poor grade (IV–V).",
    "range": "V",
-   "detail": "Assess for hydrocephalus, seizures and other reversible causes according to local protocol.",
+   "detail": "Look for hydrocephalus, seizures and other reversible causes. Drainage of CSF can improve the grade, so regrade after it.",
    "min": 5,
    "max": 5
   }

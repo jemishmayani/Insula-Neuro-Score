@@ -29,10 +29,10 @@
  "paeds_note": "Not established in children.",
  "renal": [
   "Creatinine clearance 60 mL/min or less: keep the bolus, halve the infusion to 0.075 mcg/kg/min",
-  "Removed by haemodialysis"
+  "Haemodialysis removes it"
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed"
  ],
  "pregnancy": [
   "Limited human data; use only if needed"
