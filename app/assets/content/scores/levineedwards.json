@@ -77,7 +77,7 @@
      "label": "With facet dislocation",
      "points": 4,
      "code": "III",
-     "detail": "Type II with bilateral C2–3 facet dislocation."
+     "detail": "Type II with C2–3 facet dislocation on one or both sides."
     }
    ]
   }
@@ -136,7 +136,7 @@
    "id": "s4",
    "tone": "informational",
    "label": "Type III: with facet dislocation",
-   "summary": "Type II with bilateral C2–3 facet dislocation.",
+   "summary": "Type II with C2–3 facet dislocation on one or both sides.",
    "range": "III"
   }
  ],

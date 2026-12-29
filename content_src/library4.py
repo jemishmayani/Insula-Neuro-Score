@@ -121,14 +121,14 @@ def build():
     # ---------------------------------------------------------------- CHA2DS2-VA (ESC 2024)
     L.append(mk(id="chadsva", name="CHA₂DS₂-VA Score", abbreviation="CHA₂DS₂-VA", aliases=["cha2ds2-va", "chadsva", "cha2-va", "esc 2024 af", "atrial fibrillation stroke risk", "anticoagulation"],
         category="stroke", subcategory="Stroke risk in atrial fibrillation", specialties=["Stroke", "Neurology", "Cardiology"],
-        version={"label": "CHA₂DS₂-VA (2024 ESC atrial fibrillation guideline)", "detail": "CHA₂DS₂-VASc without the sex category. Total 0–8. The original CHA₂DS₂-VASc (0–9) is a separate calculator."},
+        version={"label": "CHA₂DS₂-VA (2024 ESC atrial fibrillation guideline)", "detail": "CHA₂DS₂-VASc without the sex category, with the guideline's own item definitions (Table 10). Total 0–8. The original CHA₂DS₂-VASc (0–9) is a separate calculator with the 2010 definitions."},
         purpose="Estimates thromboembolic stroke risk in atrial fibrillation, as used by the 2024 ESC guideline to guide oral anticoagulation.",
         intendedPopulation="Adults with atrial fibrillation without a mechanical heart valve or moderate–severe mitral stenosis.",
         resultPresentation={"type": "prognostic-category", "typeLabel": "Stroke risk score", "meter": False},
-        inputDefinitions=[yn("chf", "Congestive heart failure or LV systolic dysfunction", "C"), yn("htn", "Hypertension", "H"),
+        inputDefinitions=[yn("chf", "Heart failure, or LVEF 40% or less", "C", help="Symptoms and signs of heart failure at any ejection fraction, including preserved (HFpEF), or an ejection fraction of 40% or less without symptoms."), yn("htn", "Hypertension", "H"),
                           single("age", "Age", "Age", [o("lt65", "Under 65", 0), o("65to74", "65–74", 1), o("ge75", "75 or older", 2)]),
                           yn("dm", "Diabetes mellitus", "D"), yn("stroke", "Previous stroke, TIA or arterial thromboembolism", "S₂", points=2),
-                          yn("vasc", "Vascular disease (previous MI, peripheral arterial disease or aortic plaque)", "V")],
+                          yn("vasc", "Vascular disease (coronary, peripheral or aortic)", "V", help="Coronary artery disease: previous MI, angina, a stent or bypass, or significant disease on imaging. Or peripheral vascular disease, including complex aortic plaque.")],
         calculationMethod={"type": "sum", "range": {"min": 0, "max": 8}, "display": "{total}", "share": "CHA₂DS₂-VA {total}"},
         interpretationRules=[{"when": "total == 0", "state": "low"}, {"when": "total == 1", "state": "one"}, {"state": "two"}],
         resultStates=[st("low", "low", "CHA₂DS₂-VA 0", "No risk factors in the score.", "0", "The 2024 ESC guideline does not advise anticoagulation on the score alone; reassess as risk factors change."),
@@ -140,15 +140,15 @@ def build():
                           {"text": "Anticoagulation is recommended in atrial fibrillation with hypertrophic cardiomyopathy or cardiac amyloidosis whatever the score."},
                           {"text": "Assess bleeding risk alongside and address modifiable risk factors."}],
         limitations=[C("Not for mechanical valves or moderate–severe mitral stenosis.", True), "The guideline suggests it where no locally validated risk tool is used.", "Event rates per point vary between cohorts.", "Does not include renal function, AF burden or imaging markers."],
-        confounders=conf(("Undocumented history", "Under-scores vascular disease or prior TIA."), ("Definition differences", "e.g. what counts as vascular disease.")),
+        confounders=conf(("Undocumented history", "Under-scores vascular disease or prior TIA."), ("Definition differences", "The 2024 definitions count angina, stents, bypass and heart failure with preserved ejection fraction, so the two scores can differ by more than the sex point.")),
         whatItDoesNotTellYou=["Bleeding risk.", "Whether a stroke was cardioembolic.", "The choice of anticoagulant."],
-        commonErrors=["Scoring 1 for age 75+ (it scores 2).", "Adding a point for female sex (that is CHA₂DS₂-VASc)."],
+        commonErrors=["Scoring 1 for age 75+ (it scores 2).", "Adding a point for female sex (that is CHA₂DS₂-VASc).", "Scoring 0 for vascular disease because there was no MI: angina, a stent or a bypass also scores 1."],
         guideSections={"what": "A 0–8 point score of stroke risk factors in atrial fibrillation: CHA₂DS₂-VASc without the sex category.", "whenToUse": "Atrial fibrillation, including after stroke or TIA, where the 2024 ESC guideline is followed.",
-            "howToPerform": "Score each factor present: CHF 1, hypertension 1, age 75+ 2, diabetes 1, prior stroke/TIA/arterial thromboembolism 2, vascular disease 1, age 65–74 1.",
+            "howToPerform": "Score each factor present: heart failure (any ejection fraction) or LVEF 40% or less 1, hypertension 1, age 75+ 2, diabetes 1, prior stroke/TIA/arterial thromboembolism 2, vascular disease (coronary, peripheral or complex aortic plaque) 1, age 65–74 1.",
             "clinicalContext": "Score 2 or more: anticoagulation recommended. Score 1: anticoagulation considered. Weighed with bleeding risk and patient preference."},
         sources=[{"citation": "Van Gelder IC, Rienstra M, Bunting KV, et al. 2024 ESC Guidelines for the management of atrial fibrillation developed in collaboration with the European Association for Cardio-Thoracic Surgery (EACTS). Eur Heart J. 2024;45(36):3314-3414."}],
         licensing={"status": "Published score with attribution", "note": "No reproduction restrictions identified."}))
-    L[-1]["lastReviewed"] = "2026-12-16"   # added in v0.26.0
+    L[-1]["lastReviewed"] = "2026-12-29"   # added in v0.26.0; item definitions from guideline Table 10 in v0.40.0
 
     # ---------------------------------------------------------------- HAS-BLED
     L.append(mk(id="hasbled", name="HAS-BLED Bleeding Risk Score", abbreviation="HAS-BLED", aliases=["has bled", "hasbled", "bleeding risk", "anticoagulation bleeding"],

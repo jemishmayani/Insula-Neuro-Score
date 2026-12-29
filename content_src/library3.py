@@ -551,7 +551,7 @@ def build():
     en = [("IA", "Completely seizure free since surgery"), ("IB", "Non-disabling simple partial seizures only since surgery"),
           ("IC", "Some disabling seizures after surgery, but free of disabling seizures for at least 2 years"), ("ID", "Generalised convulsions with antiepileptic drug discontinuation only"),
           ("IIA", "Initially free of disabling seizures, but has rare seizures now"), ("IIB", "Rare disabling seizures since surgery"),
-          ("IIC", "More than rare disabling seizures after surgery, but rare seizures for at least 2 years"), ("IID", "Nocturnal seizures only"),
+          ("IIC", "More than rare disabling seizures since surgery, but rare seizures for the last 2 years"), ("IID", "Nocturnal seizures only"),
           ("IIIA", "Worthwhile seizure reduction"), ("IIIB", "Prolonged seizure-free intervals amounting to more than half of the follow-up period, but not less than 2 years"),
           ("IVA", "Significant seizure reduction"), ("IVB", "No appreciable change"), ("IVC", "Seizures worse")]
     FU = {"id": "fu", "type": "integer", "label": "Follow-up since surgery", "short": "Follow-up", "unit": "years", "min": 1, "max": 50, "required": False, "detail": True}
@@ -560,7 +560,7 @@ def build():
         version={"label": "Engel classification (Engel et al. 1993), classes I–IV with subclasses", "detail": "Class I free of disabling seizures; II rare disabling seizures; III worthwhile improvement; IV no worthwhile improvement. The ILAE outcome classification (2001) is a different system and is not combined."},
         purpose="Classifies seizure outcome after epilepsy surgery.", intendedPopulation="Patients after epilepsy surgery, usually assessed at least 1–2 years after surgery.",
         resultPresentation={"type": "classification", "typeLabel": "Seizure outcome class", "meter": False},
-        calculatorNotice={"tone": "info", "title": "State the follow-up period", "message": "Engel class depends on the period assessed. Report the follow-up duration with the class."},
+        calculatorNotice={"tone": "info", "title": "State the follow-up period", "message": "Engel class depends on the period assessed. Report the follow-up duration with the class. Seizures in the first few weeks after surgery are not counted."},
         inputDefinitions=[single("cls", "Outcome subclass", "Class", [o(i + 1, "%s: %s" % (c, t), i + 1, c) for i, (c, t) in enumerate(en)]), FU],
         components=[{"id": "c_cls", "label": "Outcome", "inputs": ["cls"]}, {"id": "c_fu", "label": "Follow-up", "inputs": ["fu"], "showSubtotal": False}],
         calculationMethod={"type": "select", "input": "cls", "range": {"min": 1, "max": 13}, "display": "Engel {cls_code}",
@@ -571,19 +571,22 @@ def build():
                       st("c3", "moderate", "Class III: worthwhile improvement", "Engel {cls_code}: worthwhile improvement.", "IIIA–IIIB"),
                       st("c4", "high", "Class IV: no worthwhile improvement", "Engel {cls_code}: no worthwhile improvement.", "IVA–IVC")],
         clinicalContext=[{"text": "The most widely reported seizure outcome classification after epilepsy surgery.", "importance": "major"},
-                         {"text": "Terms such as 'disabling', 'rare' and 'worthwhile' are not defined numerically."}],
+                         {"text": "Terms such as 'disabling', 'rare' and 'worthwhile' are not defined numerically."},
+                         {"text": "Judging a worthwhile improvement (class III) also needs the percentage fall in seizures, cognitive function and quality of life."}],
         clinicalInsights=[{"text": "Report the follow-up duration and whether antiseizure medication has changed."},
                           {"text": "The ILAE classification uses seizure days relative to baseline and is assessed yearly; it can be reported alongside Engel."}],
         limitations=[{"importance": "major", "text": "Key terms ('disabling', 'rare', 'worthwhile') are subjective, which lowers agreement between centres."},
                      "Outcome can change with longer follow-up."],
         confounders=conf(("Medication changes", "Withdrawal can provoke seizures; continued medication can mask outcome."), ("Incomplete seizure diaries", "Lead to misclassification.")),
         whatItDoesNotTellYou=["Quality of life or psychosocial outcome.", "Cognitive or neurological side effects of surgery.", "Future seizure outcome."],
-        commonErrors=["Reporting a class without the follow-up duration.", "Mixing Engel and ILAE classes in one outcome measure."],
+        commonErrors=["Counting early postoperative seizures (first few weeks).", "Reporting a class without the follow-up duration.", "Mixing Engel and ILAE classes in one outcome measure."],
         guideSections={"what": "Four outcome classes after epilepsy surgery (I–IV), each with subclasses.",
             "whenToUse": "At follow-up visits after surgery and in outcome reports, often alongside the ILAE classification.",
             "howToPerform": "Review the seizure history since surgery, including seizure type, frequency, the most recent 2 years and medication changes. Choose the subclass that fits and record the follow-up duration.",
             "clinicalContext": "An outcome classification; consider quality of life, cognition and medication alongside it."},
-        sources=[{"citation": "Engel J Jr, Van Ness PC, Rasmussen TB, Ojemann LM. Outcome with respect to epileptic seizures. In: Engel J Jr, ed. Surgical Treatment of the Epilepsies. 2nd ed. New York: Raven Press; 1993:609-621."}],
+        sources=[{"citation": "Engel J Jr, Van Ness PC, Rasmussen TB, Ojemann LM. Outcome with respect to epileptic seizures. In: Engel J Jr, ed. Surgical Treatment of the Epilepsies. 2nd ed. New York: Raven Press; 1993:609-621."},
+                 {"citation": "Wieser HG, Blume WT, Fish D, et al. ILAE Commission Report. Proposal for a new classification of outcome with respect to epileptic seizures following epilepsy surgery. Epilepsia. 2001;42(2):282-286. (Table 2 reprints the Engel classification.)",
+                  "url": "https://www.ilae.org/files/ilaeGuideline/New-Classification-of-OutcomeFollowing-Epilepsy-Surgery-2001.pdf"}],
         licensing={"status": "Published classification with attribution", "note": "Class definitions are paraphrased; the book chapter is not reproduced."}))
 
     # ================================================================ ILAE outcome

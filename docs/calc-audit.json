@@ -787,7 +787,7 @@
   "components": [
    {
     "id": "chf",
-    "label": "Congestive heart failure or LV systolic dysfunction",
+    "label": "Heart failure, or LVEF 40% or less",
     "type": "single",
     "points": "no=0, yes=1",
     "nt": ""
@@ -822,7 +822,7 @@
    },
    {
     "id": "vasc",
-    "label": "Vascular disease (previous MI, peripheral arterial disease or aortic plaque)",
+    "label": "Vascular disease (coronary, peripheral or aortic)",
     "type": "single",
     "points": "no=0, yes=1",
     "nt": ""
@@ -1700,8 +1700,15 @@
     "id": "mid",
     "label": "EGOS {total}",
     "tone": "moderate",
-    "declared": "3.5–5",
-    "reached": "3.5–5"
+    "declared": "3.5–4.5",
+    "reached": "3.5–4.5"
+   },
+   {
+    "id": "midhigh",
+    "label": "EGOS {total}",
+    "tone": "moderate",
+    "declared": "5",
+    "reached": "5"
    },
    {
     "id": "high",
@@ -1713,7 +1720,8 @@
   ],
   "boundaries": [
    "3→3.5: low → mid",
-   "5→5.5: mid → high"
+   "4.5→5: mid → midhigh",
+   "5→5.5: midhigh → high"
   ],
   "nt": [],
   "issues": []
@@ -2862,12 +2870,12 @@
   "id": "gr",
   "abbreviation": "Gardner-Robertson",
   "version": "Gardner-Robertson modified hearing classification (1988)",
-  "method": "expression: pta == sds ? pta : 0",
+  "method": "expression: max(pta, sds)",
   "declared": {
-   "min": 0,
+   "min": 1,
    "max": 5
   },
-  "reachMin": 0,
+  "reachMin": 1,
   "reachMax": 5,
   "space": 25,
   "evaluated": 25,
@@ -2892,13 +2900,6 @@
    }
   ],
   "states": [
-   {
-    "id": "disc",
-    "label": "Discordant: PTA class {roman(pta)}, SDS class {roman(sds)}",
-    "tone": "informational",
-    "declared": "",
-    "reached": "0"
-   },
    {
     "id": "c1",
     "label": "Class I: good to excellent",
@@ -2936,7 +2937,6 @@
    }
   ],
   "boundaries": [
-   "0→1: disc → c1",
    "1→2: c1 → c2",
    "2→3: c2 → c3",
    "3→4: c3 → c4",

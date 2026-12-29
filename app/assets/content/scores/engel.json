@@ -11,6 +11,7 @@
  "scoringRules": [],
  "consistencyRules": [],
  "commonErrors": [
+  "Counting early postoperative seizures (first few weeks).",
   "Reporting a class without the follow-up duration.",
   "Mixing Engel and ILAE classes in one outcome measure."
  ],
@@ -47,7 +48,7 @@
  "calculatorNotice": {
   "tone": "info",
   "title": "State the follow-up period",
-  "message": "Engel class depends on the period assessed. Report the follow-up duration with the class."
+  "message": "Engel class depends on the period assessed. Report the follow-up duration with the class. Seizures in the first few weeks after surgery are not counted."
  },
  "inputDefinitions": [
   {
@@ -94,7 +95,7 @@
     },
     {
      "value": "7",
-     "label": "IIC: More than rare disabling seizures after surgery, but rare seizures for at least 2 years",
+     "label": "IIC: More than rare disabling seizures since surgery, but rare seizures for the last 2 years",
      "points": 7,
      "code": "IIC"
     },
@@ -231,6 +232,9 @@
   },
   {
    "text": "Terms such as 'disabling', 'rare' and 'worthwhile' are not defined numerically."
+  },
+  {
+   "text": "Judging a worthwhile improvement (class III) also needs the percentage fall in seizures, cognitive function and quality of life."
   }
  ],
  "clinicalInsights": [
@@ -272,6 +276,10 @@
  "sources": [
   {
    "citation": "Engel J Jr, Van Ness PC, Rasmussen TB, Ojemann LM. Outcome with respect to epileptic seizures. In: Engel J Jr, ed. Surgical Treatment of the Epilepsies. 2nd ed. New York: Raven Press; 1993:609-621."
+  },
+  {
+   "citation": "Wieser HG, Blume WT, Fish D, et al. ILAE Commission Report. Proposal for a new classification of outcome with respect to epileptic seizures following epilepsy surgery. Epilepsia. 2001;42(2):282-286. (Table 2 reprints the Engel classification.)",
+   "url": "https://www.ilae.org/files/ilaeGuideline/New-Classification-of-OutcomeFollowing-Epilepsy-Surgery-2001.pdf"
   }
  ],
  "licensing": {

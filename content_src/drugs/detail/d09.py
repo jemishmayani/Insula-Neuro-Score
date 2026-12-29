@@ -725,10 +725,10 @@ DETAIL = {
     },
 
     "pantoprazole": {
-        "summary": "Proton pump inhibitor used for stress ulcer prophylaxis in ventilated neurocritical care patients, gastroprotection with antiplatelets or steroids, reflux and peptic ulcer. The preferred PPI with clopidogrel.",
+        "summary": "Proton pump inhibitor used for stress ulcer prophylaxis in at-risk neurocritical care patients, gastroprotection with antiplatelets or steroids, reflux and peptic ulcer. The preferred PPI with clopidogrel.",
         "adult": [
-            {"for": "Stress ulcer prophylaxis in ventilated adults", "routes": [
-                {"route": "IV", "lines": ["40 mg once daily (REVISE trial)", "Stop when the risk has passed"]},
+            {"for": "Stress ulcer prophylaxis in critically ill adults", "routes": [
+                {"route": "IV", "lines": ["40 mg once daily (REVISE trial, ventilated adults)", "Who: a clotting disorder, shock or chronic liver disease; also suggested in neurocritical care (SCCM/ASHP 2024, very low certainty)", "Stop when the risk has passed, and before leaving the ICU"]},
             ]},
             {"for": "Gastroprotection, reflux or erosive oesophagitis", "routes": [
                 {"route": "Oral gastro-resistant tablet", "lines": ["40 mg once daily before breakfast", "Up to 8 weeks for erosive oesophagitis, then lowest effective dose"]},
@@ -754,16 +754,16 @@ DETAIL = {
         "moa": "Irreversibly blocks the H+/K+ ATPase proton pump in gastric parietal cells, suppressing acid for over 24 hours. It is activated in acid, so works best taken before a meal.",
         "adverse": {
             "common": ["Gut: diarrhoea, abdominal pain, nausea, flatulence", "Nervous system: headache, dizziness", "Local: thrombophlebitis at IV site"],
-            "serious": ["Clostridioides difficile diarrhoea", "Hypomagnesaemia with long use, causing arrhythmia or seizures", "Acute tubulointerstitial nephritis", "Fractures with long-term high doses", "Cutaneous or systemic lupus", "Hospital pneumonia risk debated in ICU"],
+            "serious": ["Clostridioides difficile diarrhoea", "Hypomagnesaemia with long use, causing arrhythmia or seizures", "Acute tubulointerstitial nephritis", "Fractures with long-term high doses", "Cutaneous or systemic lupus", "Hospital pneumonia: a concern with acid suppression, but no rise against placebo in ventilated adults in REVISE"],
         },
         "interactions": ["Clopidogrel: no meaningful interaction; preferred PPI", "Methotrexate (high dose): levels rise", "Mycophenolate: lower exposure", "Ketoconazole, itraconazole, iron, some kinase inhibitors: less absorption", "Rilpivirine: contraindicated", "Warfarin: watch INR"],
         "contra": ["Hypersensitivity to pantoprazole or other benzimidazole PPIs", "With rilpivirine"],
-        "cautions": ["Long-term use: review need, check magnesium", "Steroids alone are not a clear indication; add a PPI when other GI risks exist", "LASA: Protonix has been confused with protamine in theatres and ICU"],
+        "cautions": ["Stress ulcers: ventilation alone is not a firmly proven risk factor; not advised in low-risk patients who are fed enterally (SCCM/ASHP 2024)", "Long-term use: review need, check magnesium", "Steroids alone are not a clear indication; add a PPI when other GI risks exist", "LASA: Protonix has been confused with protamine in theatres and ICU"],
         "boxed": [],
         "admin": ["Swallow tablets whole, 1 hour before a meal", "IV: reconstitute 40 mg vial with 10 mL 0.9% sodium chloride", "Indian FDCs with domperidone or levosulpiride add other drug risks"],
         "monitor": ["Ongoing need, especially at ICU discharge", "Magnesium with long use or with diuretics or digoxin", "Diarrhoea"],
-        "refs": ["opd_revise", "opd_protonix_iv", "opd_protonix_oral", "ismp_lasa", "pi"],
-        "check": ["High-dose regimen for GI bleeding is from international consensus, not the label", "UK hepatic cap of 20 mg/day recalled from the SmPC; confirm on emc"],
+        "refs": ["opd_revise", "opd_sccm_sup", "opd_protonix_iv", "opd_protonix_oral", "ismp_lasa", "pi"],
+        "check": ["REVISE figures are from its abstract and a trial summary, and the SCCM/ASHP advice from its abstract and the society's own page; full texts not read", "High-dose regimen for GI bleeding is from international consensus, not the label", "UK hepatic cap of 20 mg/day recalled from the SmPC; confirm on emc"],
     },
 
     "ondansetron": {

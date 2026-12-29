@@ -1,6 +1,6 @@
 {
  "contentVersion": "6.0.0",
- "lastReviewed": "2026-12-16",
+ "lastReviewed": "2026-12-29",
  "reviewStatus": "Drafted from verified sources; pending independent clinician review before clinical release.",
  "aliases": [
   "cha2ds2-va",
@@ -14,7 +14,8 @@
  "consistencyRules": [],
  "commonErrors": [
   "Scoring 1 for age 75+ (it scores 2).",
-  "Adding a point for female sex (that is CHA₂DS₂-VASc)."
+  "Adding a point for female sex (that is CHA₂DS₂-VASc).",
+  "Scoring 0 for vascular disease because there was no MI: angina, a stent or a bypass also scores 1."
  ],
  "relatedScores": [
   {
@@ -42,7 +43,7 @@
  ],
  "version": {
   "label": "CHA₂DS₂-VA (2024 ESC atrial fibrillation guideline)",
-  "detail": "CHA₂DS₂-VASc without the sex category. Total 0–8. The original CHA₂DS₂-VASc (0–9) is a separate calculator."
+  "detail": "CHA₂DS₂-VASc without the sex category, with the guideline's own item definitions (Table 10). Total 0–8. The original CHA₂DS₂-VASc (0–9) is a separate calculator with the 2010 definitions."
  },
  "purpose": "Estimates thromboembolic stroke risk in atrial fibrillation, as used by the 2024 ESC guideline to guide oral anticoagulation.",
  "intendedPopulation": "Adults with atrial fibrillation without a mechanical heart valve or moderate–severe mitral stenosis.",
@@ -55,7 +56,7 @@
   {
    "id": "chf",
    "type": "single",
-   "label": "Congestive heart failure or LV systolic dysfunction",
+   "label": "Heart failure, or LVEF 40% or less",
    "short": "C",
    "options": [
     {
@@ -68,7 +69,8 @@
      "label": "Present",
      "points": 1
     }
-   ]
+   ],
+   "help": "Symptoms and signs of heart failure at any ejection fraction, including preserved (HFpEF), or an ejection fraction of 40% or less without symptoms."
   },
   {
    "id": "htn",
@@ -150,7 +152,7 @@
   {
    "id": "vasc",
    "type": "single",
-   "label": "Vascular disease (previous MI, peripheral arterial disease or aortic plaque)",
+   "label": "Vascular disease (coronary, peripheral or aortic)",
    "short": "V",
    "options": [
     {
@@ -163,7 +165,8 @@
      "label": "Present",
      "points": 1
     }
-   ]
+   ],
+   "help": "Coronary artery disease: previous MI, angina, a stent or bypass, or significant disease on imaging. Or peripheral vascular disease, including complex aortic plaque."
   }
  ],
  "calculationMethod": {
@@ -251,7 +254,7 @@
   },
   {
    "factor": "Definition differences",
-   "effect": "e.g. what counts as vascular disease."
+   "effect": "The 2024 definitions count angina, stents, bypass and heart failure with preserved ejection fraction, so the two scores can differ by more than the sex point."
   }
  ],
  "whatItDoesNotTellYou": [
@@ -262,7 +265,7 @@
  "guideSections": {
   "what": "A 0–8 point score of stroke risk factors in atrial fibrillation: CHA₂DS₂-VASc without the sex category.",
   "whenToUse": "Atrial fibrillation, including after stroke or TIA, where the 2024 ESC guideline is followed.",
-  "howToPerform": "Score each factor present: CHF 1, hypertension 1, age 75+ 2, diabetes 1, prior stroke/TIA/arterial thromboembolism 2, vascular disease 1, age 65–74 1.",
+  "howToPerform": "Score each factor present: heart failure (any ejection fraction) or LVEF 40% or less 1, hypertension 1, age 75+ 2, diabetes 1, prior stroke/TIA/arterial thromboembolism 2, vascular disease (coronary, peripheral or complex aortic plaque) 1, age 65–74 1.",
   "clinicalContext": "Score 2 or more: anticoagulation recommended. Score 1: anticoagulation considered. Weighed with bleeding risk and patient preference."
  },
  "sources": [
@@ -277,7 +280,7 @@
  "components": [
   {
    "id": "c_chf",
-   "label": "Congestive heart failure or LV systolic dysfunction",
+   "label": "Heart failure, or LVEF 40% or less",
    "inputs": [
     "chf"
    ]
@@ -312,7 +315,7 @@
   },
   {
    "id": "c_vasc",
-   "label": "Vascular disease (previous MI, peripheral arterial disease or aortic plaque)",
+   "label": "Vascular disease (coronary, peripheral or aortic)",
    "inputs": [
     "vasc"
    ]

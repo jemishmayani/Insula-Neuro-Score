@@ -102,6 +102,66 @@
    }
   },
   {
+   "name": "coronary stent, no MI",
+   "answers": {
+    "chf": "no",
+    "htn": "no",
+    "age": "lt65",
+    "dm": "no",
+    "stroke": "no",
+    "vasc": "yes"
+   },
+   "expect": {
+    "total": 1,
+    "state": "one"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1 (V: revascularisation counts)",
+    "source": "Manual calculation from the 2024 ESC guideline, Table 10 definitions"
+   }
+  },
+  {
+   "name": "hypertension with angina, no MI",
+   "answers": {
+    "chf": "no",
+    "htn": "yes",
+    "age": "lt65",
+    "dm": "no",
+    "stroke": "no",
+    "vasc": "yes"
+   },
+   "expect": {
+    "total": 2,
+    "state": "two"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1 (H) + 1 (V: angina counts) = 2",
+    "source": "Manual calculation from the 2024 ESC guideline, Table 10 definitions"
+   }
+  },
+  {
+   "name": "heart failure with preserved ejection fraction, age 65–74",
+   "answers": {
+    "chf": "yes",
+    "htn": "no",
+    "age": "65to74",
+    "dm": "no",
+    "stroke": "no",
+    "vasc": "no"
+   },
+   "expect": {
+    "total": 2,
+    "state": "two"
+   },
+   "verification": {
+    "method": "manual",
+    "calculation": "1 (C: any ejection fraction) + 1 (age 65–74) = 2",
+    "source": "Manual calculation from the 2024 ESC guideline, Table 10 definitions"
+   }
+  },
+  {
    "name": "all factors",
    "answers": {
     "chf": "yes",

@@ -24,7 +24,7 @@ Derived automatically from the shipped score files through the production engine
 | DRAGON | sum | 0–10 | 0–10 | 288 (all) | 6/6 | Yes | n/a | None |
 | Reflex grade | select | 0–4 | 0–4 | 105 (all) | 4/4 | Yes | n/a | None |
 | ECOG | select | 0–5 | 0–5 | 6 (all) | 6/6 | Yes | n/a | None |
-| EGOS | sum | 1–7 | 1–7 | 30 (all) | 3/3 | Yes | n/a | None |
+| EGOS | sum | 1–7 | 1–7 | 30 (all) | 4/4 | Yes | n/a | None |
 | EGRIS | sum | 0–7 | 0–7 | 30 (all) | 1/1 | Yes | n/a | None |
 | Engel | select | 1–13 | 1–13 | 39 (all) | 4/4 | Yes | n/a | None |
 | Evans index | expression | 0–1 | 0.004–0.8756 | 81 (all) | 3/3 | Yes | n/a | None |
@@ -40,7 +40,7 @@ Derived automatically from the shipped score files through the production engine
 | GOS | select | 1–5 | 1–5 | 5 (all) | 5/5 | Yes | n/a | None |
 | GOSE | select | 1–8 | 1–8 | 8 (all) | 8/8 | Yes | n/a | None |
 | GPA | sum | 0–4 | 0–4 | 54 (all) | 4/4 | Yes | n/a | None |
-| Gardner-Robertson | expression | 0–5 | 0–5 | 25 (all) | 6/6 | Yes | n/a | None |
+| Gardner-Robertson | expression | 1–5 | 1–5 | 25 (all) | 5/5 | Yes | n/a | None |
 | Graeb | sum | 0–12 | 0–12 | 225 (all) | 2/2 | Yes | n/a | None |
 | Hardy | select | 1–5 | 1–5 | 30 (all) | 2/2 | Yes | n/a | None |
 | HAS-BLED | sum | 0–9 | 0–9 | 512 (all) | 2/2 | Yes | n/a | None |
@@ -298,12 +298,12 @@ Version: CHA₂DS₂-VA (2024 ESC atrial fibrillation guideline). Method: `sum`.
 
 | Component | Points |
 |---|---|
-| Congestive heart failure or LV systolic dysfunction | no=0, yes=1 |
+| Heart failure, or LVEF 40% or less | no=0, yes=1 |
 | Hypertension | no=0, yes=1 |
 | Age | lt65=0, 65to74=1, ge75=2 |
 | Diabetes mellitus | no=0, yes=1 |
 | Previous stroke, TIA or arterial thromboembolism | no=0, yes=2 |
-| Vascular disease (previous MI, peripheral arterial disease or aortic plaque) | no=0, yes=1 |
+| Vascular disease (coronary, peripheral or aortic) | no=0, yes=1 |
 
 | State | Tone | Declared range | Totals that reach it |
 |---|---|---|---|
@@ -517,10 +517,11 @@ Version: EGOS (van Koningsveld et al. 2007). Method: `sum`.
 | State | Tone | Declared range | Totals that reach it |
 |---|---|---|---|
 | EGOS {total} | low | 1–3 | 1–3 |
-| EGOS {total} | moderate | 3.5–5 | 3.5–5 |
+| EGOS {total} | moderate | 3.5–4.5 | 3.5–4.5 |
+| EGOS {total} | moderate | 5 | 5 |
 | EGOS {total} | high | 5.5–7 | 5.5–7 |
 
-Boundaries: 3→3.5: low → mid; 5→5.5: mid → high
+Boundaries: 3→3.5: low → mid; 4.5→5: mid → midhigh; 5→5.5: midhigh → high
 
 ### EGRIS
 
@@ -802,7 +803,7 @@ Boundaries: 1→1.5: g1 → g2; 2.5→3: g2 → g3; 3→3.5: g3 → g4
 
 ### Gardner-Robertson
 
-Version: Gardner-Robertson modified hearing classification (1988). Method: `expression: pta == sds ? pta : 0`.
+Version: Gardner-Robertson modified hearing classification (1988). Method: `expression: max(pta, sds)`.
 
 | Component | Points |
 |---|---|
@@ -811,14 +812,13 @@ Version: Gardner-Robertson modified hearing classification (1988). Method: `expr
 
 | State | Tone | Declared range | Totals that reach it |
 |---|---|---|---|
-| Discordant: PTA class {roman(pta)}, SDS class {roman(sds)} | informational |  | 0 |
 | Class I: good to excellent | favorable | I | 1 |
 | Class II: serviceable | low | II | 2 |
 | Class III: non-serviceable | moderate | III | 3 |
 | Class IV: poor | high | IV | 4 |
 | Class V: none | high | V | 5 |
 
-Boundaries: 0→1: disc → c1; 1→2: c1 → c2; 2→3: c2 → c3; 3→4: c3 → c4; 4→5: c4 → c5
+Boundaries: 1→2: c1 → c2; 2→3: c2 → c3; 3→4: c3 → c4; 4→5: c4 → c5
 
 ### Graeb
 

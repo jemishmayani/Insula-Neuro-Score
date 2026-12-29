@@ -56,7 +56,7 @@ def build():
             "howToPerform": "Enter mechanism and age group. Enter the first recorded GCS, systolic BP and respiratory rate. Enter the highest AIS severity for each body region. The app derives RTS and ISS and applies the 1995 coefficients.",
             "clinicalContext": "A system-level benchmark, used with case review rather than for individual decisions."},
         sources=[{"citation": "Boyd CR, Tolson MA, Copes WS. Evaluating trauma care: the TRISS method. J Trauma. 1987;27(4):370-378."},
-                 {"citation": "Champion HR, et al. Coefficients update (editorial comment). J Trauma. 1995;38:94-95."},
+                 {"citation": "Champion HR, Sacco WJ, Copes WS. Injury severity scoring again. J Trauma. 1995;38(1):94-95.", "doi": "10.1097/00005373-199501000-00024"},
                  {"citation": "Champion HR, Sacco WJ, Copes WS, Gann DS, Gennarelli TA, Flanagan ME. A revision of the Trauma Score. J Trauma. 1989;29(5):623-629.", "doi": "10.1097/00005373-198905000-00017"}],
         licensing={"status": "Published model, original wording", "note": "The AIS dictionary is licensed by AAAM and is not reproduced; only severity numbers are entered."}))
 

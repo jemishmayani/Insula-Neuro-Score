@@ -287,6 +287,7 @@
   "opd_iihtt": "NORDIC Idiopathic Intracranial Hypertension Study Group Writing Committee; Wall M, McDermott MP, Kieburtz KD, et al. Effect of acetazolamide on visual function in patients with idiopathic intracranial hypertension and mild visual loss: the idiopathic intracranial hypertension treatment trial. JAMA. 2014;311(16):1641-1651.",
   "opd_mollan": "Mollan SP, Davies B, Silver NC, et al. Idiopathic intracranial hypertension: consensus guidelines on management. J Neurol Neurosurg Psychiatry. 2018;89(10):1088-1100.",
   "opd_revise": "Cook D, Deane A, Lauzier F, et al. Stress ulcer prophylaxis during invasive mechanical ventilation (REVISE). N Engl J Med. 2024;391(1):9-20.",
+  "opd_sccm_sup": "MacLaren R, Dionne JC, Granholm A, et al. Society of Critical Care Medicine and American Society of Health-System Pharmacists guideline for the prevention of stress-related gastrointestinal bleeding in critically ill adults. Crit Care Med. 2024;52(8):e421-e430.",
   "opd_chance": "Wang Y, Wang Y, Zhao X, et al. Clopidogrel with aspirin in acute minor stroke or transient ischemic attack (CHANCE). N Engl J Med. 2013;369(1):11-19.",
   "opd_point": "Johnston SC, Easton JD, Farrant M, et al. Clopidogrel and aspirin in acute ischemic stroke and high-risk TIA (POINT). N Engl J Med. 2018;379(3):215-225.",
   "opd_eso_dapt": "Dawson J, Merwick Á, Webb A, et al. European Stroke Organisation expedited recommendation for the use of short-term dual antiplatelet therapy early after minor stroke and high-risk TIA. Eur Stroke J. 2021;6(2):CLXXXVII-CXCI.",
@@ -41851,7 +41852,7 @@
      "area": "Neurocritical care",
      "items": [
       {
-       "text": "Stress ulcer prophylaxis in ventilated or high-risk neurocritical care patients",
+       "text": "Stress ulcer prophylaxis in at-risk neurocritical care patients",
        "note": "REVISE trial"
       }
      ]
@@ -41938,13 +41939,14 @@
     "Magnesium with long-term use or with diuretics"
    ],
    "special": [
-    "In REVISE, pantoprazole reduced clinically important upper GI bleeding in ventilated adults without changing 90-day mortality",
+    "In REVISE (ventilated adults), clinically important upper GI bleeding was 1.0% with pantoprazole and 3.5% with placebo; 90-day deaths were similar (29.1% and 30.9%)",
     "Steroids alone are not a clear indication; consider a PPI when other GI risks are present (older age, previous ulcer, NSAIDs, antiplatelets, anticoagulants)",
     "Stop stress ulcer prophylaxis when the risk has passed, rather than continuing it into the ward and after discharge",
     "Swallow tablets whole; do not split, chew or crush"
    ],
    "refs": [
     "opd_revise",
+    "opd_sccm_sup",
     "opd_protonix_iv",
     "opd_protonix_oral",
     "ismp_lasa",

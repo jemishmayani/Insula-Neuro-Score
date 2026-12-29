@@ -177,7 +177,7 @@ def build():
     le = [("I", "Minimal displacement", "Fracture through the pars of C2 with displacement under 3 mm and no angulation; C2–3 disc intact."),
           ("II", "Displaced and angulated", "Displacement over 3 mm with significant angulation; C2–3 disc disrupted."),
           ("IIa", "Angulated without translation", "Significant angulation with minimal translation; more horizontal fracture line (flexion-distraction)."),
-          ("III", "With facet dislocation", "Type II with bilateral C2–3 facet dislocation.")]
+          ("III", "With facet dislocation", "Type II with C2–3 facet dislocation on one or both sides.")]
     r, s = select_states([(c, "informational", "Type %s: %s" % (c, lab.lower()), det, None) for c, lab, det in le])
     L.append(mk(id="levineedwards", name="Levine and Edwards Classification of Hangman's Fractures", abbreviation="Levine-Edwards", aliases=["hangman fracture", "traumatic spondylolisthesis of the axis", "levine edwards", "c2 pars fracture"],
         category="spine", subcategory="Spine trauma", specialties=["Spine Surgery", "Neurosurgery", "Trauma"],
