@@ -1735,8 +1735,8 @@ table.breakdown.outcomes { border-collapse: separate; border-spacing: 0; }
   .art-table.is-stack tr { padding: var(--space-3) 0; border-bottom: var(--border-width) solid var(--color-rule); }
   .art-table.is-stack tr:last-child { border-bottom: 0; }
   .art-table.is-stack tbody th { padding: 0 0 2px; border: 0; }
-  .art-table.is-stack td { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: var(--space-3); padding: 2px 0; border: 0; }
-  .art-table.is-stack td::before { content: attr(data-label); font-size: var(--text-sm); line-height: 1.6; color: var(--color-text-muted); }
+  .art-table.is-stack td { display: grid; grid-template-columns: var(--lab, 6.5rem) minmax(0, 1fr); gap: var(--space-3); padding: 2px 0; border: 0; }
+  .art-table.is-stack td::before { content: attr(data-label); overflow-wrap: break-word; min-width: 0; font-size: var(--text-sm); line-height: 1.6; color: var(--color-text-muted); }
 }
 .art-tool .drug-tool, .calm .art-tool .drug-tool { border: 0; padding: 0; background: none; }
 /* the end of the page: related pages, points to verify and sources, folded */

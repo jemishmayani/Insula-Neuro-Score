@@ -580,7 +580,9 @@
   function ArtTable(t, o) {
     // on a phone a wide table becomes one short block per row; two-column and brief three-column tables stay tables
     var longest = Math.max.apply(null, t.rows.map(function (r) { return r.join("").length; })), stack = t.cols.length >= 4 || (t.cols.length === 3 && longest > 84);
-    return '<figure class="art-table' + (stack ? " is-stack" : "") + '"><figcaption>' + Glue(esc(t.title), Cite(t.src, o.order, o.sources)) + '</figcaption><div class="table-scroll"><table><thead><tr>' +
+    // the label column of a stacked table is as wide as its longest single word, so a label never runs into its value
+    var word = Math.max.apply(null, t.cols.slice(1).join(" ").split(/[\s\/-]+/).map(function (w) { return w.length; })), lab = Math.min(9.5, Math.max(6.5, word * 0.54));
+    return '<figure class="art-table' + (stack ? ' is-stack" style="--lab:' + lab.toFixed(1) + 'rem' : "") + '"><figcaption>' + Glue(esc(t.title), Cite(t.src, o.order, o.sources)) + '</figcaption><div class="table-scroll"><table><thead><tr>' +
       t.cols.map(function (c) { return '<th scope="col">' + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
       t.rows.map(function (r) { return "<tr>" + r.map(function (c, i) { return i ? '<td data-label="' + esc(t.cols[i]) + '">' + o.cell(units(c)) + "</td>" : '<th scope="row">' + o.cell(units(c), true) + "</th>"; }).join("") + "</tr>"; }).join("") +
       "</tbody></table></div>" + (t.note ? '<p class="art-note">' + esc(t.note) + "</p>" : "") + "</figure>";
