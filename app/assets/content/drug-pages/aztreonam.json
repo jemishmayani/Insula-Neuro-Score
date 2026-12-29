@@ -1,0 +1,120 @@
+{
+ "summary": "Active only against aerobic Gram-negative bacteria, including Pseudomonas. It is the usual choice when a patient with a severe penicillin allergy needs Gram-negative cover. With ceftazidime-avibactam it treats infections that make metallo-beta-lactamase (NDM), which are common in India.",
+ "adult": [
+  {
+   "for": "Severe or life-threatening infection, or Pseudomonas",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g every 6 to 8 hours",
+      "Maximum 8 g a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Moderately severe infection",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "1 to 2 g every 8 to 12 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Urinary tract infection",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "500 mg to 1 g every 8 to 12 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Gram-negative meningitis with severe beta-lactam allergy (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "2 g every 6 to 8 hours (Infectious Diseases Society of America 2017)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Moderate to severe infection, 9 months to 16 years",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "30 mg/kg every 6 to 8 hours",
+      "Maximum 120 mg/kg a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "CrCl 10 to 30 mL/min: a normal first dose, then half the dose",
+  "CrCl under 10 mL/min or haemodialysis: a normal first dose, then a quarter of the dose",
+  "In serious infection add one eighth of the first dose after each dialysis"
+ ],
+ "hepatic": [
+  "No routine dose change is needed"
+ ],
+ "pregnancy": [
+  "Crosses the placenta. Use only when clearly needed"
+ ],
+ "lactation": [
+  "Less than 1% of the blood level reaches milk"
+ ],
+ "moa": "Binds penicillin-binding protein 3 of Gram-negative bacteria and stops the cell wall from forming. Metallo-beta-lactamases cannot break it down, but other enzymes can.",
+ "adverse": {
+  "common": [
+   "Phlebitis and pain at the injection site",
+   "Diarrhoea, nausea",
+   "Rash",
+   "Low neutrophils in children under 2 years"
+  ],
+  "serious": [
+   "Anaphylaxis (rare)",
+   "Clostridioides difficile colitis",
+   "Toxic epidermal necrolysis (rare)",
+   "Seizures"
+  ]
+ },
+ "interactions": [
+  "Imipenem and cefoxitin induce enzymes that destroy it. Do not combine them",
+  "Aminoglycosides: watch the kidney function"
+ ],
+ "contra": [
+  "Allergy to aztreonam"
+ ],
+ "cautions": [
+  "Severe allergy to ceftazidime: the two share a side chain, so cross-reaction is possible"
+ ],
+ "admin": [
+  "Inject over 3 to 5 minutes, or infuse over 20 to 60 minutes",
+  "Do not mix with metronidazole"
+ ],
+ "monitor": [
+  "Creatinine",
+  "Liver tests and blood count in long courses"
+ ],
+ "refs": [
+  "r9_aztreonam",
+  "ab_idsa2017"
+ ],
+ "check": [
+  "The dose and timing with ceftazidime-avibactam for NDM infection come from specialist guidance. Ask microbiology"
+ ],
+ "boxed": [],
+ "paeds_note": ""
+}

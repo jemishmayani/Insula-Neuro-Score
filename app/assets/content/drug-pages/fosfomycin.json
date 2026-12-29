@@ -1,0 +1,105 @@
+{
+ "summary": "Reserve antibiotic for multidrug-resistant infection, including meningitis and ventriculitis, because it enters CSF well. Always combine it with another active drug, since resistance appears quickly. Each gram carries a large sodium load.",
+ "adult": [
+  {
+   "for": "Bacterial meningitis or ventriculitis",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "16 to 24 g a day, divided into 3 or 4 doses",
+      "Maximum single dose 8 g"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Other severe resistant infection",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "12 to 24 g a day, divided into 2 or 3 doses",
+      "Safety data are limited above 16 g a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Severe resistant infection",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "1 to under 12 years (10 to 40 kg): 200 to 400 mg/kg a day in 3 to 4 doses",
+      "1 to 12 months: 200 to 300 mg/kg a day in 3 doses",
+      "Term newborn: 200 mg/kg a day in 3 doses",
+      "Preterm newborn: 100 mg/kg a day in 2 doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "CrCl 40 to 80 mL/min: no change, with care at high doses",
+  "CrCl 30 mL/min: 60% of the dose",
+  "CrCl 20 mL/min: 40% of the dose",
+  "CrCl 10 mL/min: 20% of the dose",
+  "Below 40 mL/min, double the first dose, to a maximum of 8 g",
+  "Haemodialysis: 2 g after each session"
+ ],
+ "hepatic": [
+  "No dose change is needed"
+ ],
+ "pregnancy": [
+  "No human data for the IV form. Use only when the benefit outweighs the risk"
+ ],
+ "lactation": [
+  "Low levels reach milk. It is not a first choice"
+ ],
+ "moa": "Blocks the first step of cell wall synthesis (the enzyme MurA), so there is no cross-resistance with beta-lactams.",
+ "adverse": {
+  "common": [
+   "High sodium and low potassium",
+   "Phlebitis",
+   "Rash",
+   "Altered taste"
+  ],
+  "serious": [
+   "Heart failure from the sodium load",
+   "Low neutrophils",
+   "Anaphylaxis (very rare)",
+   "Clostridioides difficile colitis"
+  ]
+ },
+ "interactions": [
+  "Oral anticoagulants: the INR may rise",
+  "Loop diuretics, steroids and amphotericin B: more potassium loss"
+ ],
+ "contra": [
+  "Allergy to fosfomycin"
+ ],
+ "cautions": [
+  "Heart failure, high blood pressure, diabetes insipidus or high sodium"
+ ],
+ "admin": [
+  "Dissolve and dilute in water for injection or 5% glucose, never in saline",
+  "Infuse 2 g over 15 minutes, 4 g over 30 minutes and 8 g over 60 minutes"
+ ],
+ "monitor": [
+  "Sodium and potassium every day",
+  "Fluid balance",
+  "Creatinine and white cell count"
+ ],
+ "refs": [
+  "r9_fomicyt"
+ ],
+ "check": [
+  "Each gram contains about 0.32 g of sodium, so 24 g a day gives about 7.7 g. Count it when you treat hyponatraemia or raised pressure",
+  "Oral fosfomycin trometamol (3 g sachet) treats only simple cystitis"
+ ],
+ "boxed": [],
+ "paeds_note": ""
+}

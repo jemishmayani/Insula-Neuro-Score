@@ -5,16 +5,16 @@ replaced by their real classes. A drug named here leaves the family its batch ga
 CLASSES = [
     # antimicrobials
     ("penicillins", "Penicillins", ["benzylpenicillin", "ampicillin", "cloxacillin", "flucloxacillin", "co-amoxiclav", "piperacillin-tazobactam"]),
-    ("cephalosporins", "Cephalosporins", ["cefazolin", "cefuroxime", "ceftriaxone", "cefotaxime", "ceftazidime", "ceftazidime-avibactam", "cefepime"]),
-    ("carbapenems", "Carbapenems", ["meropenem", "ertapenem"]),
+    ("cephalosporins", "Cephalosporins", ["cefazolin", "cefuroxime", "ceftriaxone", "cefotaxime", "ceftazidime", "ceftazidime-avibactam", "cefoperazone-sulbactam", "cefepime"]),
+    ("carbapenems", "Carbapenems and monobactams", ["meropenem", "imipenem", "ertapenem", "aztreonam"]),
     ("gram_positive", "Glycopeptides, oxazolidinones and lipopeptides", ["vancomycin", "teicoplanin", "linezolid", "daptomycin"]),
     ("aminoglycosides", "Aminoglycosides", ["amikacin", "gentamicin"]),
     ("polymyxins", "Polymyxins", ["colistin", "polymyxin-b"]),
     ("macrolides", "Macrolides and lincosamides", ["azithromycin", "erythromycin", "clindamycin"]),
     ("tetracyclines", "Tetracyclines and glycylcyclines", ["doxycycline", "minocycline", "tigecycline"]),
     ("quinolones", "Fluoroquinolones", ["ciprofloxacin", "levofloxacin"]),
-    ("other_antibacterials", "Nitroimidazoles, sulfonamides and amphenicols", ["metronidazole", "co-trimoxazole", "chloramphenicol"]),
-    ("antifungals", "Antifungals", ["amphotericin-b-liposomal", "flucytosine", "fluconazole", "voriconazole", "posaconazole", "caspofungin"]),
+    ("other_antibacterials", "Other antibacterials", ["metronidazole", "co-trimoxazole", "chloramphenicol", "fosfomycin"]),
+    ("antifungals", "Antifungals", ["amphotericin-b-liposomal", "amphotericin-b", "flucytosine", "fluconazole", "voriconazole", "posaconazole", "caspofungin"]),
     ("antivirals", "Antivirals", ["aciclovir", "valaciclovir", "ganciclovir", "foscarnet"]),
     # what "supportive care" really held
     ("antiplatelets", "Antiplatelets", ["aspirin", "clopidogrel", "prasugrel", "ticagrelor", "cangrelor", "cilostazol", "dipyridamole", "tirofiban", "eptifibatide"]),
@@ -24,6 +24,7 @@ CLASSES = [
     ("acid", "Acid suppressants", ["pantoprazole", "esomeprazole", "famotidine"]),
     ("laxatives", "Laxatives", ["lactulose", "macrogol"]),
     ("bladder", "Bladder medicines (antimuscarinics)", ["oxybutynin", "solifenacin"]),
+    ("neuroprotectants", "Neuroprotectants", ["citicoline"]),
     ("bone", "Bone medicines", ["zoledronic-acid", "denosumab"]),
 ]
 RENAME = {"immuno": "Immunoglobulins and vaccines"}

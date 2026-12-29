@@ -70,6 +70,18 @@ amiodarone p | 5 mg/kg, maximum 300 mg
      5-5 mg/kg/dose cap300mg/
 amiodarone p | Lidocaine 1 mg/kg is the alternative
      [lidocaine] 1-1 mg/kg/dose
+amphotericin-b a | 0.7 to 1 mg/kg once daily with flucytosine or high-dose fluconazole
+     0.7-1 mg/kg/dose n1,1
+amphotericin-b a | 0.5 to 1 mg/kg once daily
+     0.5-1 mg/kg/dose n1,1
+amphotericin-b a | 1 to 1.5 mg/kg once daily, with surgery and strict kidney protection
+     1-1.5 mg/kg/dose n1,1
+amphotericin-b a | Maximum 1.5 mg/kg a day, whatever the infection
+     LIMIT 1.5-1.5 mg/kg/day
+amphotericin-b p | 0.7 to 1 mg/kg once daily
+     0.7-1 mg/kg/dose n1,1
+amphotericin-b p | Maximum 1.5 mg/kg a day, whatever the infection
+     LIMIT 1.5-1.5 mg/kg/day
 amphotericin-b-liposomal a | 10 mg/kg as a single dose on day 1
      10-10 mg/kg/dose
 amphotericin-b-liposomal a | Plus flucytosine 25 mg/kg orally 6-hourly and fluconazole 1200 mg daily for 14 days
@@ -150,6 +162,10 @@ azathioprine a | Target 2 to 3 mg/kg a day; SmPC range for autoimmune disease 1 
      2-3 mg/kg/day  ;  1-3 mg/kg/day
 azithromycin p | 10 mg/kg once daily for 5 days (DHR-ICMR); maximum 500 mg a dose
      10-10 mg/kg/dose n1,1 cap500mg/dose
+aztreonam p {a>=9a<204} | 30 mg/kg every 6 to 8 hours
+     30-30 mg/kg/dose n3,4
+aztreonam p {a>=9a<204} | Maximum 120 mg/kg a day
+     LIMIT 120-120 mg/kg/day
 baclofen p { kg<33} | Start about 0.3 mg/kg/day in 2 to 4 doses (preferably 4)
      0.3-0.3 mg/kg/day n2,4
 baclofen p { kg<33} | Usual maintenance 0.75 to 2 mg/kg/day
@@ -220,6 +236,10 @@ cefepime p {a>=2a<204} | 50 mg/kg every 8 hours; maximum adult dose
      50-50 mg/kg/dose n3,3
 cefepime p | 50 mg/kg every 12 hours
      50-50 mg/kg/dose n2,2
+cefoperazone-sulbactam p | 1:1 product: 40 to 80 mg/kg a day of the combination, in 2 to 4 doses; serious infection up to 160 mg/kg a day
+     40-80 mg/kg/day n2,4  ;  LIMIT 160-160 mg/kg/day
+cefoperazone-sulbactam p | 1:2 product: 60 to 120 mg/kg a day of the combination, in 2 to 4 doses; serious infection up to 240 mg/kg a day
+     60-120 mg/kg/day n2,4  ;  LIMIT 240-240 mg/kg/day
 cefotaxime p {a>=1a<156 kg<50} | 50 to 180 mg/kg/day in 4 to 6 doses (US label); use the top of the range for meningitis
      50-180 mg/kg/day n4,6
 cefotaxime p {a>=1a<156 kg<50} | Guidelines go to 225 to 300 mg/kg/day for meningitis; maximum 12 g/day
@@ -538,6 +558,14 @@ foscarnet a | 90 to 120 mg/kg over 2 hours once daily
      90-120 mg/kg/dose n1,1
 foscarnet a | 40 mg/kg over at least 1 hour every 8 or 12 hours for 2 to 3 weeks
      40-40 mg/kg/dose n2,3
+fosfomycin p | 1 to under 12 years (10 to 40 kg): 200 to 400 mg/kg a day in 3 to 4 doses
+     200-400 mg/kg/day n3,4 {a>=12a<144 kg>=10 kg<40.001}
+fosfomycin p | 1 to 12 months: 200 to 300 mg/kg a day in 3 doses
+     200-300 mg/kg/day n3,3 {a>=1a<13}
+fosfomycin p | Term newborn: 200 mg/kg a day in 3 doses
+     200-200 mg/kg/day n3,3 {a<1}
+fosfomycin p | Preterm newborn: 100 mg/kg a day in 2 doses
+     100-100 mg/kg/day n2,2 {a<1}
 fresh-frozen-plasma a | 10 to 15 mL/kg (about 3 to 4 units in an adult)
      10-15 mL/kg/dose
 fresh-frozen-plasma a | 10 to 15 mL/kg with vitamin K 10 mg IV
@@ -648,6 +676,14 @@ ibuprofen p | 20 to 30 mg/kg/day in divided doses every 6 to 8 hours, at least 4
      20-30 mg/kg/day n3,4
 ibuprofen p | 30 to 40 mg/kg/day in 3 or 4 divided doses
      30-40 mg/kg/day n3,4
+imipenem p | 3 months and over: 15 to 25 mg/kg every 6 hours, maximum 4 g a day
+     15-25 mg/kg/dose n4,4 cap4g/day {a>=3}
+imipenem p | 4 weeks to 3 months: 25 mg/kg every 6 hours
+     25-25 mg/kg/dose n4,4 {a>=0.9a<4}
+imipenem p | 1 to 4 weeks: 25 mg/kg every 8 hours
+     25-25 mg/kg/dose n3,3 {a>=0.2a<1.1}
+imipenem p | Under 1 week: 25 mg/kg every 12 hours
+     25-25 mg/kg/dose n2,2 {a<0.2}
 indocyanine-green a | 0.2 to 0.5 mg/kg, often 25 mg, through a central or large peripheral line
      0.2-0.5 mg/kg/dose
 indocyanine-green a | Keep the total below about 2 mg/kg per day
@@ -1449,4 +1485,4 @@ sodium-bicarbonate | Same mmol/kg doses as adults
 tacrolimus | Weight-based dose by organ, often higher per kg than adults, adjusted to trough level
 vasopressin | Add when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (Surviving Sepsis Campaign 2021)
 vecuronium | 10 to 16 years: adult mg/kg doses
-884 amounts
+904 amounts

@@ -1,0 +1,93 @@
+{
+ "summary": "Carbapenem for severe resistant infection outside the brain. It causes seizures more often than meropenem and is not licensed for meningitis, so meropenem is preferred in neurosurgical patients.",
+ "adult": [
+  {
+   "for": "Severe infection, normal kidney function (dose as imipenem)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Susceptible organism: 500 mg every 6 hours, or 1000 mg every 8 hours",
+      "Intermediate organism: 1000 mg every 6 hours",
+      "Maximum 4 g a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Infection outside the central nervous system",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "3 months and over: 15 to 25 mg/kg every 6 hours, maximum 4 g a day",
+      "4 weeks to 3 months: 25 mg/kg every 6 hours",
+      "1 to 4 weeks: 25 mg/kg every 8 hours",
+      "Under 1 week: 25 mg/kg every 12 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not recommended for infection of the central nervous system, or under 30 kg with kidney impairment.",
+ "renal": [
+  "CrCl 60 to 89 mL/min: 400 or 500 mg every 6 hours",
+  "CrCl 30 to 59 mL/min: 300 mg every 6 hours, or 500 mg every 8 hours",
+  "CrCl 15 to 29 mL/min: 200 mg every 6 hours, or 500 mg every 12 hours",
+  "CrCl under 15 mL/min: do not give unless dialysis begins within 48 hours"
+ ],
+ "hepatic": [
+  "No dose change is needed"
+ ],
+ "pregnancy": [
+  "Human data are limited. Use when the benefit outweighs the risk"
+ ],
+ "lactation": [
+  "Data are too few to judge"
+ ],
+ "moa": "Imipenem blocks cell wall synthesis and resists most beta-lactamases. Cilastatin stops the kidney from breaking it down.",
+ "adverse": {
+  "common": [
+   "Phlebitis",
+   "Nausea, vomiting and diarrhoea",
+   "Rash"
+  ],
+  "serious": [
+   "Seizures",
+   "Anaphylaxis",
+   "Clostridioides difficile colitis",
+   "Hepatitis",
+   "Low blood counts"
+  ]
+ },
+ "interactions": [
+  "Valproate: the level falls within a day or two and seizures can return. Avoid the combination",
+  "Ganciclovir: seizures have been reported",
+  "Probenecid: raises imipenem levels"
+ ],
+ "contra": [
+  "Allergy to imipenem or cilastatin",
+  "Previous anaphylaxis to a beta-lactam"
+ ],
+ "cautions": [
+  "Brain lesion, previous seizures or kidney impairment: the risk of seizures is higher"
+ ],
+ "admin": [
+  "Up to 500 mg: infuse over 20 to 30 minutes",
+  "Over 500 mg: infuse over 40 to 60 minutes",
+  "Slow the infusion if the patient feels sick",
+  "Never inject it directly"
+ ],
+ "monitor": [
+  "Seizures",
+  "Creatinine, with a dose change as soon as it rises",
+  "Liver tests and blood count in long courses"
+ ],
+ "refs": [
+  "r9_imipenem"
+ ],
+ "boxed": [],
+ "check": []
+}

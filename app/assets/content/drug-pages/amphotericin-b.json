@@ -1,0 +1,141 @@
+{
+ "summary": "The older, cheaper amphotericin. It is used when the liposomal form cannot be obtained. It damages the kidney in most patients and must never be given at the liposomal dose.",
+ "adult": [
+  {
+   "for": "Cryptococcal meningitis, when liposomal amphotericin B is not available",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.7 to 1 mg/kg once daily with flucytosine or high-dose fluconazole",
+      "WHO 2022 prefers 1 week of amphotericin B with flucytosine, then fluconazole"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Invasive aspergillosis or candidiasis",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.5 to 1 mg/kg once daily",
+      "Voriconazole or an echinocandin is usually better"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Mucormycosis, when liposomal amphotericin B is not available",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "1 to 1.5 mg/kg once daily, with surgery and strict kidney protection",
+      "Change to the liposomal form as soon as it can be obtained"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Starting",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Test dose 1 mg over 20 to 30 minutes, then watch for 2 to 4 hours",
+      "In severe infection reach the full dose on the first day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Ceiling",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Maximum 1.5 mg/kg a day, whatever the infection"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Cryptococcal meningitis and other invasive fungal infection",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "0.7 to 1 mg/kg once daily",
+      "Maximum 1.5 mg/kg a day, whatever the infection"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "Use with caution. No reduced dose is defined, so protect the kidney with saline and avoid other nephrotoxic drugs",
+  "If creatinine doubles, stop for a day, give more saline, or change to the liposomal form"
+ ],
+ "hepatic": [
+  "No data on dose change"
+ ],
+ "pregnancy": [
+  "The antifungal with most experience in pregnancy"
+ ],
+ "lactation": [
+  "No data. It is poorly absorbed by mouth"
+ ],
+ "moa": "Binds ergosterol in the fungal membrane and makes pores, so the cell leaks and dies.",
+ "adverse": {
+  "common": [
+   "Fever, chills and rigors during the infusion",
+   "Kidney injury",
+   "Low potassium and low magnesium",
+   "Anaemia",
+   "Phlebitis"
+  ],
+  "serious": [
+   "Cardiac arrest after an overdose or a rapid infusion",
+   "Arrhythmia from low potassium",
+   "Anaphylaxis"
+  ]
+ },
+ "interactions": [
+  "Aminoglycosides, vancomycin, colistin, ciclosporin and contrast: more kidney injury",
+  "Steroids and diuretics: lower potassium",
+  "Digoxin: toxicity from low potassium",
+  "Flucytosine: levels rise as the kidney fails"
+ ],
+ "contra": [
+  "Allergy to amphotericin B, unless the infection is life-threatening and nothing else will work"
+ ],
+ "cautions": [
+  "Existing kidney impairment",
+  "Heart disease"
+ ],
+ "boxed": [
+  "Check the product and the dose when it exceeds 1.5 mg/kg a day. An overdose causes fatal cardiac or respiratory arrest"
+ ],
+ "admin": [
+  "Dilute in 5% glucose to 0.1 mg/mL. Saline makes it precipitate",
+  "Infuse over 4 to 6 hours",
+  "Give 500 mL to 1 L of 0.9% saline before each dose, with potassium when needed",
+  "Paracetamol before the dose reduces fever. Hydrocortisone or pethidine helps with rigors"
+ ],
+ "monitor": [
+  "Creatinine, potassium and magnesium every day at first, then at least twice a week",
+  "Haemoglobin weekly",
+  "Temperature, pulse and blood pressure every 30 minutes during the first infusion"
+ ],
+ "refs": [
+  "r9_ampho_b",
+  "r9_ecmm"
+ ],
+ "check": [
+  "The advice on kidney protection is standard practice and is not in the dosing source"
+ ],
+ "paeds_note": ""
+}

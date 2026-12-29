@@ -1,0 +1,79 @@
+{
+ "summary": "Sold widely in India for stroke and head injury. The two largest trials, ICTUS in stroke and COBRIT in head injury, found no benefit. It is safe but adds cost, and no major guideline recommends it. Spend the effort on reperfusion, blood pressure and rehabilitation.",
+ "adult": [
+  {
+   "for": "Acute ischaemic stroke (dose used in ICTUS; no benefit shown)",
+   "routes": [
+    {
+     "route": "IV, then oral",
+     "lines": [
+      "1000 mg IV every 12 hours for 3 days",
+      "Then 1000 mg orally every 12 hours, to complete 6 weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Traumatic brain injury (dose used in COBRIT; no benefit shown)",
+   "routes": [
+    {
+     "route": "Oral or by tube",
+     "lines": [
+      "2000 mg a day for 90 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Not established in children.",
+ "renal": [
+  "No data"
+ ],
+ "hepatic": [
+  "No data"
+ ],
+ "pregnancy": [
+  "No adequate data. Avoid"
+ ],
+ "lactation": [
+  "No data"
+ ],
+ "moa": "Supplies choline and cytidine, which cells use to make phosphatidylcholine for membranes. This protects neurons in animals, but the effect was not reproduced in large human trials.",
+ "adverse": {
+  "common": [
+   "Nausea and diarrhoea",
+   "Headache",
+   "Restlessness and poor sleep"
+  ],
+  "serious": [
+   "Low blood pressure after a fast IV dose"
+  ]
+ },
+ "interactions": [
+  "Levodopa: the effect may increase"
+ ],
+ "contra": [
+  "Allergy to citicoline"
+ ],
+ "cautions": [
+  "Do not stop proven treatment in order to give it"
+ ],
+ "admin": [
+  "Give the IV dose slowly or as an infusion",
+  "Give the last oral dose before the evening to protect sleep"
+ ],
+ "monitor": [
+  "Nothing specific"
+ ],
+ "refs": [
+  "r9_ictus",
+  "r9_cobrit",
+  "r9_citicoline_cochrane",
+  "r9_grieb"
+ ],
+ "check": [
+  "ICTUS had 2,298 patients and COBRIT 1,213. A 2020 Cochrane review of 10 trials found little or no difference in death or disability"
+ ],
+ "paeds": [],
+ "boxed": []
+}

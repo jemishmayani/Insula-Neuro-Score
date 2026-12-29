@@ -1,0 +1,94 @@
+{
+ "summary": "Broad cover for hospital-acquired Gram-negative infection, including many Pseudomonas and Acinetobacter strains. It enters CSF poorly and unpredictably, so it is not a drug for meningitis or brain abscess. Its special risk in neurosurgery is bleeding from vitamin K deficiency.",
+ "adult": [
+  {
+   "for": "Hospital-acquired pneumonia, abdominal, urinary or soft-tissue infection",
+   "routes": [
+    {
+     "route": "IV, 1:1 product",
+     "lines": [
+      "2 to 4 g of the combination a day, divided every 12 hours",
+      "Severe infection: up to 8 g a day, which is 4 g of sulbactam. Do not exceed this"
+     ]
+    },
+    {
+     "route": "IV, 1:2 product",
+     "lines": [
+      "3 to 6 g of the combination a day, divided every 12 hours",
+      "Severe infection: up to 12 g a day, which is 4 g of sulbactam"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Moderate to severe infection",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "1:1 product: 40 to 80 mg/kg a day of the combination, in 2 to 4 doses; serious infection up to 160 mg/kg a day",
+      "1:2 product: 60 to 120 mg/kg a day of the combination, in 2 to 4 doses; serious infection up to 240 mg/kg a day",
+      "First week of life: give every 12 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "CrCl 15 to 30 mL/min: no more than 1 g of sulbactam every 12 hours",
+  "CrCl under 15 mL/min: no more than 500 mg of sulbactam every 12 hours",
+  "Give the dose after haemodialysis"
+ ],
+ "hepatic": [
+  "Severe liver disease with kidney impairment: no more than 2 g of cefoperazone a day unless levels are measured"
+ ],
+ "pregnancy": [
+  "Both drugs cross the placenta. Use only when clearly needed"
+ ],
+ "lactation": [
+  "Small amounts pass into milk. Use with caution"
+ ],
+ "moa": "Cefoperazone blocks bacterial cell wall synthesis. Sulbactam protects it from many beta-lactamases and is itself active against Acinetobacter.",
+ "adverse": {
+  "common": [
+   "Diarrhoea, nausea and vomiting",
+   "Rash and itching",
+   "Phlebitis and fever"
+  ],
+  "serious": [
+   "Bleeding from low vitamin K, sometimes fatal",
+   "Anaphylaxis",
+   "Clostridioides difficile colitis",
+   "Low neutrophils or platelets"
+  ]
+ },
+ "interactions": [
+  "Alcohol: flushing, sweating and a fast pulse, up to 5 days after the last dose",
+  "Warfarin and other anticoagulants: more bleeding"
+ ],
+ "contra": [
+  "Allergy to cefoperazone, sulbactam or any other beta-lactam"
+ ],
+ "cautions": [
+  "Poor nutrition, long courses, liver disease or recent craniotomy: the risk of bleeding is higher"
+ ],
+ "admin": [
+  "Dissolve in sterile water first. Ringer lactate cannot be used for the first step",
+  "Infuse over 15 to 60 minutes, or inject over at least 3 minutes"
+ ],
+ "monitor": [
+  "Prothrombin time (INR) twice a week and before any procedure",
+  "Give vitamin K if the INR rises or the patient is not eating",
+  "Blood count in long courses"
+ ],
+ "refs": [
+  "r9_magnex"
+ ],
+ "check": [
+  "Prescribe the total and the ratio: 3 g of the 1:2 product and 3 g of the 1:1 product hold different amounts of each drug"
+ ],
+ "boxed": [],
+ "paeds_note": ""
+}

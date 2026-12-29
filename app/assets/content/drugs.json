@@ -876,6 +876,18 @@
   "r8_solifenacin": "Solifenacin succinate tablets, US prescribing information (DailyMed) and UK summary of product characteristics (emc).",
   "r8_macrogol": "Macrogol 3350 with electrolytes (Movicol, Laxido, CosmoCol), UK summaries of product characteristics (emc).",
   "r8_denosumab": "Denosumab products (Xgeva 120 mg, Prolia 60 mg and biosimilars), US prescribing information (Drugs@FDA, 2025, and DailyMed).",
+  "r9_magnex": "Magnex and Magnex Forte (sulbactam and cefoperazone) for injection, prescribing information for India, Pfizer, revised June 2023.",
+  "r9_imipenem": "Imipenem and cilastatin for injection, US prescribing information, Fresenius Kabi, revised March 2022 (DailyMed).",
+  "r9_aztreonam": "Aztreonam for injection, US prescribing information, Hospira, revised June 2024; and Azactam label, 2007.",
+  "r9_fomicyt": "Fomicyt (fosfomycin) 40 mg/mL powder for solution for infusion, UK summary of product characteristics, InfectoPharm, revised August 2024 (emc).",
+  "r9_ampho_b": "Amphotericin B for injection (deoxycholate), dosing summary from the US label. Drugs.com, 2026.",
+  "r9_etamsylate": "Hunt R, Hey E. Ethamsylate for the prevention of morbidity and mortality in preterm or very low birth weight infants. Cochrane Database Syst Rev. 2010;(1):CD004343.",
+  "r9_etamsylate_f": "Etamsylate, formulary summary (adult doses, unwanted effects). Medication Desktop, 2020.",
+  "r9_ictus": "Davalos A, Alvarez-Sabin J, Castillo J, et al. Citicoline in the treatment of acute ischaemic stroke: an international, randomised, multicentre, placebo-controlled study (ICTUS trial). Lancet. 2012;380(9839):349-357.",
+  "r9_cobrit": "Zafonte RD, Bagiella E, Ansel BM, et al. Effect of citicoline on functional and cognitive status among patients with traumatic brain injury: Citicoline Brain Injury Treatment Trial (COBRIT). JAMA. 2012;308(19):1993-2000.",
+  "r9_citicoline_cochrane": "Marti-Carvajal AJ, Valli C, Marti-Amarista CE, et al. Citicoline for treating people with acute ischemic stroke. Cochrane Database Syst Rev. 2020;8:CD013066.",
+  "r9_grieb": "Grieb P. Neuroprotective properties of citicoline: facts, doubts and unresolved issues. CNS Drugs. 2014;28(3):185-193.",
+  "r9_ecmm": "Cornely OA, Alastruey-Izquierdo A, Arenz D, et al. Global guideline for the diagnosis and management of mucormycosis: an initiative of the European Confederation of Medical Mycology in cooperation with the Mycoses Study Group Education and Research Consortium. Lancet Infect Dis. 2019;19(12):e405-e421.",
   "d01_mannitol_dm": "Mannitol injection (Osmitrol) prescribing information. DailyMed, US National Library of Medicine; label revised 2023.",
   "d01_dexa_dm": "Dexamethasone sodium phosphate injection prescribing information, Fresenius Kabi USA, revised Oct 2024 (DailyMed setid 4fedef4f-ec96-4f36-b2f0-01e243e3b89e).",
   "d01_solumedrol_pi": "Solu-Medrol (methylprednisolone sodium succinate for injection) prescribing information, Pfizer (pfizermedical.com), accessed Dec 2026.",
@@ -1068,7 +1080,8 @@
     "fresh-frozen-plasma",
     "cryoprecipitate",
     "platelet-transfusion",
-    "fibrinogen-concentrate"
+    "fibrinogen-concentrate",
+    "etamsylate"
    ]
   },
   {
@@ -1450,15 +1463,18 @@
     "cefotaxime",
     "ceftazidime",
     "ceftazidime-avibactam",
+    "cefoperazone-sulbactam",
     "cefepime"
    ]
   },
   {
    "id": "carbapenems",
-   "title": "Carbapenems",
+   "title": "Carbapenems and monobactams",
    "drugs": [
     "meropenem",
-    "ertapenem"
+    "imipenem",
+    "ertapenem",
+    "aztreonam"
    ]
   },
   {
@@ -1515,11 +1531,12 @@
   },
   {
    "id": "other_antibacterials",
-   "title": "Nitroimidazoles, sulfonamides and amphenicols",
+   "title": "Other antibacterials",
    "drugs": [
     "metronidazole",
     "co-trimoxazole",
-    "chloramphenicol"
+    "chloramphenicol",
+    "fosfomycin"
    ]
   },
   {
@@ -1527,6 +1544,7 @@
    "title": "Antifungals",
    "drugs": [
     "amphotericin-b-liposomal",
+    "amphotericin-b",
     "flucytosine",
     "fluconazole",
     "voriconazole",
@@ -1613,6 +1631,13 @@
    "drugs": [
     "oxybutynin",
     "solifenacin"
+   ]
+  },
+  {
+   "id": "neuroprotectants",
+   "title": "Neuroprotectants",
+   "drugs": [
+    "citicoline"
    ]
   },
   {
@@ -4746,6 +4771,7 @@
     "p6_who_crypto"
    ],
    "drugs": [
+    "amphotericin-b",
     "amphotericin-b-liposomal",
     "fluconazole",
     "flucytosine"
@@ -20083,6 +20109,124 @@
    ]
   },
   {
+   "id": "amphotericin-b",
+   "name": "Amphotericin B (conventional)",
+   "class": "Polyene antifungal (deoxycholate formulation)",
+   "topics": [
+    "crypto-meningitis"
+   ],
+   "pd": [
+    "Binds ergosterol in the fungal membrane and makes pores, so the cell leaks and dies."
+   ],
+   "pk": [
+    [
+     "Elimination",
+     "Very slow, over weeks; not removed by dialysis"
+    ],
+    [
+     "CSF",
+     "Low levels, but effective in cryptococcal meningitis"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Cryptococcal meningitis",
+       "note": "when the liposomal form is not available"
+      }
+     ]
+    },
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Mucormycosis and other invasive mould infection",
+       "note": "when the liposomal form is not available"
+      },
+      {
+       "text": "Invasive candidiasis",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Cryptococcal meningitis, when liposomal amphotericin B is not available",
+     "0.7 to 1 mg/kg once daily with flucytosine or high-dose fluconazole; WHO 2022 prefers 1 week of amphotericin B with flucytosine, then fluconazole"
+    ],
+    [
+     "Invasive aspergillosis or candidiasis",
+     "0.5 to 1 mg/kg once daily; Voriconazole or an echinocandin is usually better"
+    ],
+    [
+     "Mucormycosis, when liposomal amphotericin B is not available",
+     "1 to 1.5 mg/kg once daily, with surgery and strict kidney protection; Change to the liposomal form as soon as it can be obtained"
+    ],
+    [
+     "Starting",
+     "Test dose 1 mg over 20 to 30 minutes, then watch for 2 to 4 hours; In severe infection reach the full dose on the first day"
+    ],
+    [
+     "Ceiling",
+     "Maximum 1.5 mg/kg a day, whatever the infection"
+    ]
+   ],
+   "contra": [
+    "Allergy to amphotericin B, unless the infection is life-threatening and nothing else will work"
+   ],
+   "interactions": [
+    "Aminoglycosides, vancomycin, colistin, ciclosporin and contrast: more kidney injury",
+    "Steroids and diuretics: lower potassium",
+    "Digoxin: toxicity from low potassium",
+    "Flucytosine: levels rise as the kidney fails"
+   ],
+   "adverse": [
+    "Fever, chills and rigors during the infusion",
+    "Kidney injury",
+    "Low potassium and low magnesium",
+    "Anaemia",
+    "Phlebitis",
+    "Cardiac arrest after an overdose or a rapid infusion",
+    "Arrhythmia from low potassium",
+    "Anaphylaxis"
+   ],
+   "monitor": [
+    "Creatinine, potassium and magnesium every day at first, then at least twice a week",
+    "Haemoglobin weekly",
+    "Temperature, pulse and blood pressure every 30 minutes during the first infusion"
+   ],
+   "special": [
+    "Existing kidney impairment",
+    "Heart disease"
+   ],
+   "refs": [
+    "r9_ampho_b",
+    "r9_ecmm"
+   ],
+   "alerts": [
+    {
+     "type": "dose_unit",
+     "text": "Never give this product at a liposomal dose. The ceiling is 1.5 mg/kg a day."
+    },
+    {
+     "type": "boxed",
+     "text": "An overdose causes fatal cardiac or respiratory arrest."
+    },
+    {
+     "type": "lasa",
+     "text": "Confused with liposomal amphotericin B (AmBisome). Write the full name of the formulation."
+    }
+   ],
+   "family": "antifungals",
+   "terms": [
+    "conventional amphotericin B",
+    "amphotericin B deoxycholate"
+   ]
+  },
+  {
    "id": "amphotericin-b-liposomal",
    "name": "Amphotericin B (liposomal)",
    "class": "Polyene antifungal (lipid formulation)",
@@ -22046,6 +22190,104 @@
    "family": "macrolides",
    "terms": [
     "azithromycin"
+   ]
+  },
+  {
+   "id": "aztreonam",
+   "name": "Aztreonam",
+   "class": "Monobactam",
+   "topics": [],
+   "pd": [
+    "Binds penicillin-binding protein 3 of Gram-negative bacteria and stops the cell wall from forming. Metallo-beta-lactamases cannot break it down, but other enzymes can."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 1.7 h"
+    ],
+    [
+     "Protein binding",
+     "About 56%"
+    ],
+    [
+     "CSF",
+     "About 3 micrograms/mL after 2 g with inflamed meninges"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Gram-negative infection with severe penicillin allergy",
+       "note": null
+      },
+      {
+       "text": "NDM-producing organisms",
+       "note": "with ceftazidime-avibactam"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Gram-negative meningitis",
+       "note": "alternative in severe allergy"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Severe or life-threatening infection, or Pseudomonas",
+     "2 g every 6 to 8 hours; Maximum 8 g a day"
+    ],
+    [
+     "Moderately severe infection",
+     "1 to 2 g every 8 to 12 hours"
+    ],
+    [
+     "Urinary tract infection",
+     "500 mg to 1 g every 8 to 12 hours"
+    ],
+    [
+     "Gram-negative meningitis with severe beta-lactam allergy (off-label)",
+     "2 g every 6 to 8 hours (Infectious Diseases Society of America 2017)"
+    ]
+   ],
+   "contra": [
+    "Allergy to aztreonam"
+   ],
+   "interactions": [
+    "Imipenem and cefoxitin induce enzymes that destroy it. Do not combine them",
+    "Aminoglycosides: watch the kidney function"
+   ],
+   "adverse": [
+    "Phlebitis and pain at the injection site",
+    "Diarrhoea, nausea",
+    "Rash",
+    "Low neutrophils in children under 2 years",
+    "Anaphylaxis (rare)",
+    "Clostridioides difficile colitis",
+    "Toxic epidermal necrolysis (rare)",
+    "Seizures"
+   ],
+   "monitor": [
+    "Creatinine",
+    "Liver tests and blood count in long courses"
+   ],
+   "special": [
+    "Severe allergy to ceftazidime: the two share a side chain, so cross-reaction is possible"
+   ],
+   "refs": [
+    "r9_aztreonam",
+    "ab_idsa2017"
+   ],
+   "alerts": [],
+   "family": "carbapenems",
+   "terms": [
+    "aztreonam"
    ]
   },
   {
@@ -24582,6 +24824,101 @@
    ]
   },
   {
+   "id": "cefoperazone-sulbactam",
+   "name": "Cefoperazone-sulbactam",
+   "class": "Third-generation cephalosporin with a beta-lactamase inhibitor",
+   "topics": [],
+   "pd": [
+    "Cefoperazone blocks bacterial cell wall synthesis. Sulbactam protects it from many beta-lactamases and is itself active against Acinetobacter."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "Cefoperazone about 1.7 h, sulbactam about 1 h"
+    ],
+    [
+     "Elimination",
+     "Cefoperazone mostly in bile, sulbactam in urine"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Hospital-acquired pneumonia",
+       "note": null
+      },
+      {
+       "text": "Abdominal, urinary and soft-tissue infection",
+       "note": null
+      },
+      {
+       "text": "Acinetobacter infection",
+       "note": "by sensitivity"
+      }
+     ]
+    },
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Wound infection after surgery",
+       "note": "not for meningitis"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Hospital-acquired pneumonia, abdominal, urinary or soft-tissue infection (IV, 1:1 product)",
+     "2 to 4 g of the combination a day, divided every 12 hours; Severe infection: up to 8 g a day, which is 4 g of sulbactam. Do not exceed this"
+    ],
+    [
+     "Hospital-acquired pneumonia, abdominal, urinary or soft-tissue infection (IV, 1:2 product)",
+     "3 to 6 g of the combination a day, divided every 12 hours; Severe infection: up to 12 g a day, which is 4 g of sulbactam"
+    ]
+   ],
+   "contra": [
+    "Allergy to cefoperazone, sulbactam or any other beta-lactam"
+   ],
+   "interactions": [
+    "Alcohol: flushing, sweating and a fast pulse, up to 5 days after the last dose",
+    "Warfarin and other anticoagulants: more bleeding"
+   ],
+   "adverse": [
+    "Diarrhoea, nausea and vomiting",
+    "Rash and itching",
+    "Phlebitis and fever",
+    "Bleeding from low vitamin K, sometimes fatal",
+    "Anaphylaxis",
+    "Clostridioides difficile colitis",
+    "Low neutrophils or platelets"
+   ],
+   "monitor": [
+    "Prothrombin time (INR) twice a week and before any procedure",
+    "Give vitamin K if the INR rises or the patient is not eating",
+    "Blood count in long courses"
+   ],
+   "special": [
+    "Poor nutrition, long courses, liver disease or recent craniotomy: the risk of bleeding is higher"
+   ],
+   "refs": [
+    "r9_magnex"
+   ],
+   "alerts": [
+    {
+     "type": "dose_unit",
+     "text": "Two ratios are sold, 1:1 and 1:2. Write the ratio and the grams of the whole combination."
+    }
+   ],
+   "family": "cephalosporins",
+   "terms": [
+    "cefoperazone-sulbactam",
+    "cefoperazone"
+   ]
+  },
+  {
    "id": "cefotaxime",
    "name": "Cefotaxime",
    "class": "Third-generation cephalosporin",
@@ -25978,6 +26315,75 @@
    "terms": [
     "cisatracurium",
     "Nimbex"
+   ]
+  },
+  {
+   "id": "citicoline",
+   "name": "Citicoline",
+   "class": "Choline precursor (neuroprotectant)",
+   "topics": [],
+   "pd": [
+    "Supplies choline and cytidine, which cells use to make phosphatidylcholine for membranes. This protects neurons in animals, but the effect was not reproduced in large human trials."
+   ],
+   "pk": [
+    [
+     "Metabolism",
+     "Split within minutes into choline and cytidine"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Acute ischaemic stroke",
+       "note": "no benefit in the ICTUS trial"
+      },
+      {
+       "text": "Traumatic brain injury",
+       "note": "no benefit in the COBRIT trial"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Acute ischaemic stroke (dose used in ICTUS; no benefit shown)",
+     "1000 mg IV every 12 hours for 3 days; Then 1000 mg orally every 12 hours, to complete 6 weeks"
+    ],
+    [
+     "Traumatic brain injury (dose used in COBRIT; no benefit shown)",
+     "2000 mg a day for 90 days"
+    ]
+   ],
+   "contra": [
+    "Allergy to citicoline"
+   ],
+   "interactions": [
+    "Levodopa: the effect may increase"
+   ],
+   "adverse": [
+    "Nausea and diarrhoea",
+    "Headache",
+    "Restlessness and poor sleep",
+    "Low blood pressure after a fast IV dose"
+   ],
+   "monitor": [
+    "Nothing specific"
+   ],
+   "special": [
+    "Do not stop proven treatment in order to give it"
+   ],
+   "refs": [
+    "r9_ictus",
+    "r9_cobrit",
+    "r9_citicoline_cochrane",
+    "r9_grieb"
+   ],
+   "alerts": [],
+   "family": "neuroprotectants",
+   "terms": [
+    "citicoline"
    ]
   },
   {
@@ -33136,6 +33542,90 @@
    ]
   },
   {
+   "id": "etamsylate",
+   "name": "Etamsylate (ethamsylate)",
+   "class": "Haemostatic agent",
+   "topics": [],
+   "pd": [
+    "Thought to improve platelet adhesion and strengthen the capillary wall. It does not change the clotting cascade or fibrinolysis."
+   ],
+   "pk": [
+    [
+     "Elimination",
+     "Mostly unchanged in urine"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Surgical bleeding",
+       "note": "weak evidence"
+      }
+     ]
+    },
+    {
+     "area": "Obstetrics and gynaecology",
+     "items": [
+      {
+       "text": "Heavy menstrual bleeding",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurocritical care",
+     "items": [
+      {
+       "text": "Brain haemorrhage",
+       "note": "often prescribed; no evidence of benefit"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Surgical bleeding (weak evidence)",
+     "250 to 500 mg, one hour before surgery or at the time; Then 250 to 500 mg every 4 to 6 hours as needed"
+    ],
+    [
+     "Heavy menstrual bleeding",
+     "500 mg four times a day during the period"
+    ]
+   ],
+   "contra": [
+    "Acute porphyria",
+    "Allergy to etamsylate or sulfites"
+   ],
+   "interactions": [
+    "No important interaction is recorded"
+   ],
+   "adverse": [
+    "Nausea and diarrhoea",
+    "Headache",
+    "Rash",
+    "Low blood pressure after a fast IV dose",
+    "Severe allergy in patients with asthma, because of sulfites"
+   ],
+   "monitor": [
+    "The bleeding itself, and the coagulation tests that show its cause"
+   ],
+   "special": [
+    "Previous thrombosis"
+   ],
+   "refs": [
+    "r9_etamsylate",
+    "r9_etamsylate_f"
+   ],
+   "alerts": [],
+   "family": "haemostasis",
+   "terms": [
+    "etamsylate",
+    "ethamsylate"
+   ]
+  },
+  {
    "id": "ethambutol",
    "name": "Ethambutol",
    "class": "First-line antituberculosis drug (arabinosyl transferase inhibitor)",
@@ -35517,6 +36007,101 @@
    "family": "antivirals",
    "terms": [
     "foscarnet"
+   ]
+  },
+  {
+   "id": "fosfomycin",
+   "name": "Fosfomycin (intravenous)",
+   "class": "Phosphonic acid antibacterial",
+   "topics": [],
+   "pd": [
+    "Blocks the first step of cell wall synthesis (the enzyme MurA), so there is no cross-resistance with beta-lactams."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 2 h; 3.6 to 3.8 h in critically ill or older patients"
+    ],
+    [
+     "Protein binding",
+     "Negligible"
+    ],
+    [
+     "CSF",
+     "About 20 to 50% of the blood level with inflamed meninges"
+    ],
+    [
+     "Elimination",
+     "80 to 90% unchanged in urine"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Meningitis and ventriculitis with resistant organisms",
+       "note": "in combination"
+      }
+     ]
+    },
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Multidrug-resistant bloodstream, bone and urinary infection",
+       "note": "in combination"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Bacterial meningitis or ventriculitis",
+     "16 to 24 g a day, divided into 3 or 4 doses; Maximum single dose 8 g"
+    ],
+    [
+     "Other severe resistant infection",
+     "12 to 24 g a day, divided into 2 or 3 doses; Safety data are limited above 16 g a day"
+    ]
+   ],
+   "contra": [
+    "Allergy to fosfomycin"
+   ],
+   "interactions": [
+    "Oral anticoagulants: the INR may rise",
+    "Loop diuretics, steroids and amphotericin B: more potassium loss"
+   ],
+   "adverse": [
+    "High sodium and low potassium",
+    "Phlebitis",
+    "Rash",
+    "Altered taste",
+    "Heart failure from the sodium load",
+    "Low neutrophils",
+    "Anaphylaxis (very rare)",
+    "Clostridioides difficile colitis"
+   ],
+   "monitor": [
+    "Sodium and potassium every day",
+    "Fluid balance",
+    "Creatinine and white cell count"
+   ],
+   "special": [
+    "Heart failure, high blood pressure, diabetes insipidus or high sodium"
+   ],
+   "refs": [
+    "r9_fomicyt"
+   ],
+   "alerts": [
+    {
+     "type": "route",
+     "text": "Dissolve in water or glucose, never in saline. The oral sachet is a different product."
+    }
+   ],
+   "family": "other_antibacterials",
+   "terms": [
+    "fosfomycin"
    ]
   },
   {
@@ -38986,6 +39571,86 @@
    "family": "haemostasis",
    "terms": [
     "idarucizumab"
+   ]
+  },
+  {
+   "id": "imipenem",
+   "name": "Imipenem-cilastatin",
+   "class": "Carbapenem with a renal enzyme inhibitor",
+   "topics": [],
+   "pd": [
+    "Imipenem blocks cell wall synthesis and resists most beta-lactamases. Cilastatin stops the kidney from breaking it down."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 1 h"
+    ],
+    [
+     "Protein binding",
+     "Imipenem about 20%"
+    ],
+    [
+     "Elimination",
+     "About 70% in urine in 10 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Severe hospital-acquired infection",
+       "note": "outside the brain"
+      },
+      {
+       "text": "Infection with ESBL-producing organisms",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Severe infection, normal kidney function (dose as imipenem)",
+     "Susceptible organism: 500 mg every 6 hours, or 1000 mg every 8 hours; Intermediate organism: 1000 mg every 6 hours; Maximum 4 g a day"
+    ]
+   ],
+   "contra": [
+    "Allergy to imipenem or cilastatin",
+    "Previous anaphylaxis to a beta-lactam"
+   ],
+   "interactions": [
+    "Valproate: the level falls within a day or two and seizures can return. Avoid the combination",
+    "Ganciclovir: seizures have been reported",
+    "Probenecid: raises imipenem levels"
+   ],
+   "adverse": [
+    "Phlebitis",
+    "Nausea, vomiting and diarrhoea",
+    "Rash",
+    "Seizures",
+    "Anaphylaxis",
+    "Clostridioides difficile colitis",
+    "Hepatitis",
+    "Low blood counts"
+   ],
+   "monitor": [
+    "Seizures",
+    "Creatinine, with a dose change as soon as it rises",
+    "Liver tests and blood count in long courses"
+   ],
+   "special": [
+    "Brain lesion, previous seizures or kidney impairment: the risk of seizures is higher"
+   ],
+   "refs": [
+    "r9_imipenem"
+   ],
+   "alerts": [],
+   "family": "carbapenems",
+   "terms": [
+    "imipenem",
+    "imipenem-cilastatin"
    ]
   },
   {
