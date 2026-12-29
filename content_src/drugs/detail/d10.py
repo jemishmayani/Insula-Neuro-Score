@@ -469,7 +469,7 @@ DETAIL = {
         "summary": "Dantrolene stops the release of calcium inside skeletal muscle. It is the only specific treatment for malignant hyperthermia, and it works best when it is given within minutes of the first signs. It is also used in severe neuroleptic malignant syndrome. Mixing the vials is slow, so give two or more people that task alone and start with the first vials that are ready.",
         "adult": [
             {"for": "Malignant hyperthermia crisis", "routes": [
-                {"route": "IV bolus, 20 mg vials", "lines": ["2 to 2.5 mg/kg actual body weight as a rapid bolus, maximum 300 mg per dose (European Malignant Hyperthermia Group, 2024)", "Repeat the same dose every 10 minutes until carbon dioxide falls and the temperature is controlled", "More than 10 mg/kg in total may be needed. If that has not worked, reconsider the diagnosis", "Older British guidance (Association of Anaesthetists, 2020) repeated 1 mg/kg every 5 minutes"]},
+                {"route": "IV bolus, 20 mg vials", "lines": ["2 to 2.5 mg/kg actual body weight as a rapid bolus, maximum 300 mg per dose (European Malignant Hyperthermia Group, 2024)", "Repeat the same dose every 10 minutes until carbon dioxide falls and the temperature is controlled", "If signs persist, reconsider the diagnosis and keep giving it; a total beyond 10 mg/kg has been used", "Older British guidance (Association of Anaesthetists, 2020) repeated 1 mg/kg every 5 minutes"]},
             ]},
             {"for": "After control of the crisis", "routes": [
                 {"route": "IV", "lines": ["1 mg/kg as needed for recrudescence; watch for 24 hours or more in critical care"]},

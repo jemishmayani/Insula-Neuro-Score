@@ -2,12 +2,14 @@ acetazolamide p | 8 to 30 mg/kg/day in divided doses
      8-30 mg/kg/day
 aciclovir a | 10 mg/kg every 8 hours, each over at least 1 hour
      10-10 mg/kg/dose n3,3
-aciclovir a | 10 to 15 mg/kg every 8 hours for 10 to 14 days (IDSA 2008)
+aciclovir a | 10 to 15 mg/kg every 8 hours for 10 to 14 days (Infectious Diseases Society of America 2008)
      10-15 mg/kg/dose n3,3
 aciclovir a | Immunocompromised zoster (label): 10 mg/kg every 8 hours for 7 days
      10-10 mg/kg/dose n3,3
-aciclovir p {a>=3a<156} | 20 mg/kg every 8 hours, each over 1 hour
-     20-20 mg/kg/dose n3,3
+aciclovir p {a>=3a<156} | 20 mg/kg every 8 hours, each over 1 hour, in the US label. The UK label uses 500 mg/m2 every 8 hours
+     20-20 mg/kg/dose n3,3  ;  500-500 mg/m2/dose n3,3
+aciclovir p {a>=3a<156} | Some children's hospitals use 10 to 15 mg/kg every 8 hours, because kidney injury is more frequent at the higher dose. Follow your unit and keep the child well hydrated
+     10-15 mg/kg/dose n3,3
 aciclovir p {a<1} | Postmenstrual age 34 weeks or more: 20 mg/kg every 8 hours for 21 days
      20-20 mg/kg/dose n3,3
 aciclovir p {a<1} | Under 34 weeks: 20 mg/kg every 12 hours for 21 days
@@ -24,15 +26,15 @@ adrenaline a | 0.05 to 2 micrograms/kg/minute, titrated every 10 to 15 minutes i
      0.05-2 micrograms/kg/min
 adrenaline p | Under 30 kg: 0.01 mg/kg, maximum 0.3 mg, every 5 to 10 minutes as needed
      0.01-0.01 mg/kg/dose cap0.3mg/ { kg<30}
-adrenaline p | 0.01 mg/kg (0.1 mL/kg of 0.1 mg/mL), maximum 1 mg, every 3 to 5 minutes (PALS 2025)
+adrenaline p | 0.01 mg/kg (0.1 mL/kg of 0.1 mg/mL), maximum 1 mg, every 3 to 5 minutes (American Heart Association paediatric life support, 2025)
      0.01-0.01 mg/kg/dose cap1mg/  ;  0.1-0.1 mL/kg/dose cap1mg/ same0
-albendazole a | 15 mg/kg a day in 2 doses with food, for 10 to 14 days; maximum 1200 mg a day (IDSA/ASTMH 2017)
+albendazole a | 15 mg/kg a day in 2 doses with food, for 10 to 14 days; maximum 1200 mg a day (Infectious Diseases Society of America 2017)
      15-15 mg/kg/day n2,2 cap1200mg/day
 albendazole a | Albendazole 15 mg/kg a day (maximum 1200 mg a day) plus praziquantel 50 mg/kg a day for 10 to 14 days
      15-15 mg/kg/day cap1200mg/day  ;  [praziquantel] 50-50 mg/kg/day
 albendazole a | 400 mg twice daily (15 mg/kg a day if under 60 kg) for 28 days, then 14 days off; up to 3 cycles
      EQUIV 15-15 mg/kg/day
-albendazole p | 15 mg/kg a day in 2 doses with food for 10 to 14 days; maximum 800 mg a day (label) or 1200 mg (IDSA)
+albendazole p | 15 mg/kg a day in 2 doses with food for 10 to 14 days; maximum 800 mg a day (label) or 1200 mg (Infectious Diseases Society of America)
      15-15 mg/kg/day n2,2 cap800mg/day
 alfentanil a | 8 to 20 micrograms/kg, then 3 to 5 micrograms/kg every 5 to 20 minutes, or 0.5 to 1 microgram/kg/min
      8-20 micrograms/kg/dose  ;  3-5 micrograms/kg/dose  ;  0.5-1 micrograms/kg/min
@@ -50,7 +52,7 @@ alteplase a | 15 mg bolus, then 0.75 mg/kg (up to 50 mg) over 30 minutes, then 0
      0.75-0.75 mg/kg/dose cap50mg/  ;  0.5-0.5 mg/kg/dose cap35mg/
 amikacin a | 15 mg/kg once daily, or 7.5 mg/kg every 12 hours
      15-15 mg/kg/dose n1,1  ;  7.5-7.5 mg/kg/dose n2,2
-amikacin a | 15 mg/kg a day in 3 doses (every 8 hours), with peak and trough levels (IDSA 2017)
+amikacin a | 15 mg/kg a day in 3 doses (every 8 hours), with peak and trough levels (Infectious Diseases Society of America 2017)
      15-15 mg/kg/day n3,3
 amikacin p {a>=0.9a<156} | 15 to 20 mg/kg a day, once daily or as 7.5 mg/kg every 12 hours
      15-20 mg/kg/day n1,1  ;  7.5-7.5 mg/kg/dose n2,2
@@ -58,7 +60,7 @@ amikacin p {a<1} | Term: 10 mg/kg first dose, then 7.5 mg/kg every 12 hours
      10-10 mg/kg/dose {a<1}  ;  7.5-7.5 mg/kg/dose n2,2 {a<1}
 amikacin p {a<1} | Preterm: 7.5 mg/kg every 12 hours
      7.5-7.5 mg/kg/dose n2,2 {a<1}
-amikacin p | 22.5 mg/kg a day in 3 doses (every 8 hours), with levels (IDSA 2017)
+amikacin p | 22.5 mg/kg a day in 3 doses (every 8 hours), with levels (Infectious Diseases Society of America 2017)
      22.5-22.5 mg/kg/day n3,3
 aminolevulinic-acid a | 20 mg/kg dissolved in 50 mL of water
      20-20 mg/kg/dose
@@ -82,7 +84,7 @@ amphotericin-b-liposomal a | Systemic Aspergillus, Candida, Cryptococcus: 3 to 5
      3-5 mg/kg/dose
 amphotericin-b-liposomal a | Empirical in febrile neutropenia: 3 mg/kg daily
      3-3 mg/kg/dose
-amphotericin-b-liposomal p {a>=1} | CNS infection: 3 to 5 mg/kg daily (IDSA 2017)
+amphotericin-b-liposomal p {a>=1} | CNS infection: 3 to 5 mg/kg daily (Infectious Diseases Society of America 2017)
      3-5 mg/kg/dose
 amphotericin-b-liposomal p {a>=1} | Cryptococcal meningitis: WHO single 10 mg/kg regimen also covers children
      10-10 mg/kg/dose
@@ -324,9 +326,9 @@ cyproheptadine a | Maximum 0.5 mg/kg/day
      LIMIT 0.5-0.5 mg/kg/day
 penicillamine p | About 20 mg/kg/day in 2 to 3 doses, rounded to the nearest 250 mg (guideline)
      20-20 mg/kg/day n2,3
-dantrolene a | 2.5 mg/kg rapidly (about 200 mg in an adult)
-     2.5-2.5 mg/kg/dose
-dantrolene a | Then 1 mg/kg every 5 minutes until end-tidal CO2 is below 6 kPa and temperature below 38.5 °C
+dantrolene a | 2 to 2.5 mg/kg actual body weight as a rapid bolus, maximum 300 mg per dose (European Malignant Hyperthermia Group, 2024)
+     2-2.5 mg/kg/dose cap300mg/dose
+dantrolene a | Older British guidance (Association of Anaesthetists, 2020) repeated 1 mg/kg every 5 minutes
      1-1 mg/kg/dose
 dantrolene a | 1 mg/kg as needed for recrudescence; watch for 24 hours or more in critical care
      1-1 mg/kg/dose
@@ -384,7 +386,7 @@ dexmedetomidine p {a>=1a<216} | 2 to under 18 years: load 2 micrograms/kg over 1
      2-2 micrograms/kg/dose {a>=24a<216}
 dexmedetomidine p {a>=1a<216} | Then start 1.5 micrograms/kg/h, titrated within 0.5 to 1.5 micrograms/kg/h
      1.5-1.5 micrograms/kg/h  ;  0.5-1.5 micrograms/kg/h
-diazepam a | 0.15 to 0.2 mg/kg, maximum 10 mg per dose; may repeat once (AES 2016)
+diazepam a | 0.15 to 0.2 mg/kg, maximum 10 mg per dose; may repeat once (American Epilepsy Society 2016)
      0.15-0.2 mg/kg/dose cap10mg/dose
 diazepam a | 0.2 mg/kg, maximum 20 mg, single dose
      0.2-0.2 mg/kg/dose cap20mg/
@@ -392,7 +394,7 @@ diazepam p {a>=3a<216} | 0.2 mg/kg (maximum 8 mg) over 1 minute
      0.2-0.2 mg/kg/dose cap8mg/
 diazepam p {a>=3a<216} | If needed, 0.1 mg/kg (maximum 4 mg) 5 minutes later (US label)
      0.1-0.1 mg/kg/dose cap4mg/
-diazepam p | 0.2 to 0.5 mg/kg, maximum 20 mg, single dose (AES 2016)
+diazepam p | 0.2 to 0.5 mg/kg, maximum 20 mg, single dose (American Epilepsy Society 2016)
      0.2-0.5 mg/kg/dose cap20mg/
 digoxin a | Total 8 to 12 micrograms/kg (lean weight): half first, then a quarter after 6 to 8 hours, twice
      8-12 micrograms/kg/dose
@@ -510,7 +512,7 @@ fluconazole a | 400 to 800 mg (6 to 12 mg/kg) daily
      EQUIV 6-12 mg/kg/dose
 fluconazole a | 800 mg (12 mg/kg) load, then 400 mg (6 mg/kg) daily
      EQUIV 12-12 mg/kg/dose  ;  EQUIV 6-6 mg/kg/dose
-fluconazole p | 12 mg/kg once daily (IDSA 2017)
+fluconazole p | 12 mg/kg once daily (Infectious Diseases Society of America 2017)
      12-12 mg/kg/dose n1,1
 fluconazole p | WHO cryptococcal induction: 12 mg/kg daily, maximum 800 mg
      12-12 mg/kg/dose cap800mg/
@@ -566,7 +568,7 @@ gentamicin a | Reduce to 3 mg/kg a day as soon as the clinical picture allows
      3-3 mg/kg/day
 gentamicin a | 5 to 7 mg/kg once daily using a local nomogram based on levels
      5-7 mg/kg/dose n1,1
-gentamicin a | 5 mg/kg a day in 3 doses (every 8 hours) (IDSA 2017)
+gentamicin a | 5 mg/kg a day in 3 doses (every 8 hours) (Infectious Diseases Society of America 2017)
      5-5 mg/kg/day n3,3
 gentamicin p | 1 year and over: 3 to 6 mg/kg a day, preferably as one dose
      3-6 mg/kg/day {a>=12}
@@ -574,7 +576,7 @@ gentamicin p | Infants over 1 month: 4.5 to 7.5 mg/kg a day, preferably as one d
      4.5-7.5 mg/kg/day {a>=1a<12}
 gentamicin p | Neonates: 4 to 7 mg/kg once daily
      4-7 mg/kg/dose n1,1 {a<1}
-gentamicin p | 7.5 mg/kg a day in 3 doses (every 8 hours) (IDSA 2017)
+gentamicin p | 7.5 mg/kg a day in 3 doses (every 8 hours) (Infectious Diseases Society of America 2017)
      7.5-7.5 mg/kg/day n3,3
 glucose-iv p | 10% glucose 2 mL/kg (0.2 g/kg) as a bolus, then infusion
      2-2 mL/kg/dose  ;  0.2-0.2 g/kg/dose
@@ -598,7 +600,7 @@ haloperidol p {a>=36a<156 kg>=15 kg<40.001} | Tourette or behaviour disorders: 0
      0.05-0.075 mg/kg/day
 heparin a | 80 units/kg bolus, then 18 units/kg/h
      80-80 units/kg/dose  ;  18-18 units/kg/h
-heparin a | 333 units/kg first dose, then 250 units/kg twice daily without monitoring (CHEST 2012)
+heparin a | 333 units/kg first dose, then 250 units/kg twice daily without monitoring (American College of Chest Physicians 2012)
      333-333 units/kg/dose  ;  250-250 units/kg/dose n2,2
 heparin p | Loading 75 to 100 units/kg over 10 minutes
      75-100 units/kg/dose
@@ -612,7 +614,7 @@ albumin p | Infants and young children: 2.5 to 5 mL/kg
      2.5-5 mL/kg/dose
 albumin p {a<1} | 1 g/kg before or during exchange transfusion
      1-1 g/kg/dose
-hydralazine p | 0.1 to 0.2 mg/kg, up to 0.4 mg/kg per dose, every 4 hours (AAP 2017)
+hydralazine p | 0.1 to 0.2 mg/kg, up to 0.4 mg/kg per dose, every 4 hours (American Academy of Pediatrics 2017)
      0.1-0.2 mg/kg/dose  ;  LIMIT 0.4-0.4 mg/kg/dose n6,6
 hydralazine p | US label: 1.7 to 3.5 mg/kg per day in 4 to 6 divided doses
      1.7-3.5 mg/kg/day n4,6
@@ -778,7 +780,7 @@ lidocaine a | 1 to 1.5 mg/kg as an alternative to amiodarone; follow the ALS alg
      1-1.5 mg/kg/dose
 lidocaine p | IV regional anaesthesia: 0.25 to 0.5% solution, total 3 mg/kg or less
      3-3 mg/kg/dose
-lidocaine p | 1 mg/kg as an alternative to amiodarone (PALS 2025)
+lidocaine p | 1 mg/kg as an alternative to amiodarone (American Heart Association paediatric life support, 2025)
      1-1 mg/kg/dose
 linezolid p | Birth to 11 years: 10 mg/kg every 8 hours
      10-10 mg/kg/dose n3,3 {a<144}
@@ -804,13 +806,13 @@ lomustine a | 130 mg/m² every 6 weeks, in combination
      130-130 mg/m2/dose
 lomustine p | 130 mg/m² as one dose every 6 weeks; specialist use only
      130-130 mg/m2/dose
-lorazepam a | 0.1 mg/kg, maximum 4 mg per dose (AES 2016)
+lorazepam a | 0.1 mg/kg, maximum 4 mg per dose (American Epilepsy Society 2016)
      0.1-0.1 mg/kg/dose cap4mg/dose
 lorazepam a | About 0.044 mg/kg, maximum 2 mg, 15 to 20 minutes before the procedure
      0.044-0.044 mg/kg/dose cap2mg/
 lorazepam a | 0.05 mg/kg, maximum 4 mg, at least 2 hours before surgery
      0.05-0.05 mg/kg/dose cap4mg/
-lorazepam p | 0.1 mg/kg, maximum 4 mg per dose; may repeat once (AES 2016)
+lorazepam p | 0.1 mg/kg, maximum 4 mg per dose; may repeat once (American Epilepsy Society 2016)
      0.1-0.1 mg/kg/dose cap4mg/dose
 mannitol a | 0.25 to 1 g/kg over 15 to 30 minutes (20% solution: 1.25 to 5 mL/kg)
      0.25-1 g/kg/dose  ;  1.25-5 mL/kg/dose
@@ -878,7 +880,7 @@ midazolam a | Maintain 0.02 to 0.1 mg/kg/h (about 1 to 7 mg/h)
      0.02-0.1 mg/kg/h
 midazolam a | 0.07 to 0.08 mg/kg (about 5 mg) up to 1 hour before surgery; 2 to 3 mg in older patients
      0.07-0.08 mg/kg/dose
-midazolam p | 0.2 mg/kg, maximum 10 mg (AES 2016)
+midazolam p | 0.2 mg/kg, maximum 10 mg (American Epilepsy Society 2016)
      0.2-0.2 mg/kg/dose cap10mg/
 midazolam p | Load 0.2 mg/kg, then 0.05 to 2 mg/kg/h titrated to EEG, as in adults
      0.2-0.2 mg/kg/dose  ;  0.05-2 mg/kg/h
@@ -1070,7 +1072,7 @@ pralidoxime p {a<204} | Or repeat 20 to 50 mg/kg after 1 hour, then every 10 to 
      20-50 mg/kg/dose n2,2.4
 pralidoxime p {a<204} | Under 40 kg: 15 mg/kg per injection, up to 45 mg/kg per series
      15-15 mg/kg/dose { kg<40}  ;  LIMIT 45-45 mg/kg/dose { kg<40}
-praziquantel a | 50 mg/kg a day in 3 doses with albendazole 15 mg/kg a day, for 10 to 14 days (IDSA/ASTMH 2017)
+praziquantel a | 50 mg/kg a day in 3 doses with albendazole 15 mg/kg a day, for 10 to 14 days (Infectious Diseases Society of America 2017)
      50-50 mg/kg/day n3,3  ;  [albendazole] 15-15 mg/kg/day
 praziquantel a | 20 mg/kg three times in one day, 4 to 6 hours apart
      20-20 mg/kg/dose
@@ -1288,8 +1290,10 @@ temozolomide a | Cycles 2 to 6: 200 mg/m2 if the blood count allowed it
      200-200 mg/m2/dose
 temozolomide a | 150 mg/m2 once daily on days 1 to 5 of a 28-day cycle, adjusted by blood counts
      150-150 mg/m2/dose n1,1
-tenecteplase a | 0.25 mg/kg actual weight, maximum 25 mg (5 mL)
+tenecteplase a | 0.25 mg/kg actual weight, maximum 25 mg (5 mL), within 4.5 hours
      0.25-0.25 mg/kg/dose cap25mg/
+tenecteplase a | Indian products have been licensed at 0.2 mg/kg, maximum 20 mg, within 3 hours. Check the leaflet and your unit protocol
+     0.2-0.2 mg/kg/dose cap20mg/
 tetanus-immunoglobulin a | If TIG is unavailable: IV immunoglobulin 200 to 400 mg/kg (CDC, not FDA-approved for this)
      [immunoglobulin] 200-400 mg/kg/dose
 tetanus-immunoglobulin p | Under 7 years: 4 units/kg, though the full 250-unit dose is suggested regardless of size
@@ -1413,7 +1417,7 @@ NOT READ (35)
 adenosine | A median of 0.34 mg/kg gave about 57 seconds of profound hypotension (Guinn 2011)
 amphotericin-b-liposomal | Same mg/kg doses as adults
 cannabidiol | Same mg/kg doses as adults
-dantrolene | Keep giving beyond 10 mg/kg if signs persist; up to 40 mg/kg has been used
+dantrolene | If signs persist, reconsider the diagnosis and keep giving it; a total beyond 10 mg/kg has been used
 dantrolene | Same mg/kg doses as adults
 digoxin | Over 10 years: per kg as for adults
 dobutamine | Adult micrograms/kg/minute range is used in practice
@@ -1432,7 +1436,7 @@ hydrocortisone | Usually started when noradrenaline is 0.25 micrograms/kg/min or
 lidocaine | Dose by age, weight and condition, within the adult mg/kg maximum
 mannitol | Hold further doses if serum osmolality is above 320 mOsm/kg or the osmolar gap is above 20
 methylene-blue | 1 to 2 mg/kg once has been used; specialist decision
-noradrenaline | Add vasopressin rather than escalating when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (SSC 2021)
+noradrenaline | Add vasopressin rather than escalating when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (Surviving Sepsis Campaign 2021)
 pancuronium | Same mg/kg doses as adults
 pentobarbital | Specialist use; mg/kg dosing similar to adults, titrated to EEG burst suppression
 phosphate | Same mmol/kg bands as adults, maximum 45 mmol
@@ -1443,6 +1447,6 @@ remifentanil | Add a sedative if 0.2 micrograms/kg/min is not enough; no boluses
 rifampicin | Not recommended routinely: HARVEST (2025) found no survival benefit with 35 mg/kg and more liver injury
 sodium-bicarbonate | Same mmol/kg doses as adults
 tacrolimus | Weight-based dose by organ, often higher per kg than adults, adjusted to trough level
-vasopressin | Add when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (SSC 2021)
+vasopressin | Add when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (Surviving Sepsis Campaign 2021)
 vecuronium | 10 to 16 years: adult mg/kg doses
-881 amounts
+884 amounts

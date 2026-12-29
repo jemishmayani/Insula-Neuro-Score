@@ -1851,6 +1851,76 @@
   "issues": []
  },
  {
+  "id": "etvss",
+  "abbreviation": "ETVSS",
+  "version": "ETV Success Score (Kulkarni et al. 2009)",
+  "method": "sum",
+  "declared": {
+   "min": 0,
+   "max": 90
+  },
+  "reachMin": 0,
+  "reachMax": 90,
+  "space": 30,
+  "evaluated": 30,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 30
+  },
+  "components": [
+   {
+    "id": "age",
+    "label": "Age at operation",
+    "type": "single",
+    "points": "<1 mo=0, 1–<6 mo=10, 6–<12 mo=30, 1–<10 y=40, ≥10 y=50",
+    "nt": ""
+   },
+   {
+    "id": "cause",
+    "label": "Cause of hydrocephalus",
+    "type": "single",
+    "points": "Infection=0, MMC/IVH/tumour=20, Aqueduct/tectal/other=30",
+    "nt": ""
+   },
+   {
+    "id": "shunt",
+    "label": "Previous shunt",
+    "type": "single",
+    "points": "Yes=0, No=10",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "low",
+    "label": "Low chance of success",
+    "tone": "high",
+    "declared": "0–40",
+    "reached": "0–40"
+   },
+   {
+    "id": "mid",
+    "label": "Moderate chance of success",
+    "tone": "moderate",
+    "declared": "50–70",
+    "reached": "50–70"
+   },
+   {
+    "id": "high",
+    "label": "High chance of success",
+    "tone": "favorable",
+    "declared": "80–90",
+    "reached": "80–90"
+   }
+  ],
+  "boundaries": [
+   "40→50: low → mid",
+   "70→80: mid → high"
+  ],
+  "nt": [],
+  "issues": []
+ },
+ {
   "id": "evans",
   "abbreviation": "Evans index",
   "version": "Evans (1942): frontal horn width ÷ maximal inner skull diameter",
@@ -7843,6 +7913,89 @@
    {
     "id": "scored",
     "label": "SOFA {total}",
+    "tone": "informational",
+    "declared": "1–24",
+    "reached": "1–24"
+   }
+  ],
+  "boundaries": [
+   "0→1: zero → scored"
+  ],
+  "nt": [],
+  "issues": []
+ },
+ {
+  "id": "sofa2",
+  "abbreviation": "SOFA-2",
+  "version": "SOFA-2 (Ranzani et al. 2025)",
+  "method": "sum",
+  "declared": {
+   "min": 0,
+   "max": 24
+  },
+  "reachMin": 0,
+  "reachMax": 24,
+  "space": 15625,
+  "evaluated": 15625,
+  "exhaustive": true,
+  "statusCount": {
+   "complete": 15625
+  },
+  "components": [
+   {
+    "id": "brain",
+    "label": "Brain: Glasgow Coma Scale",
+    "type": "single",
+    "points": "0=0, 1=1, 2=2, 3=3, 4=4",
+    "nt": ""
+   },
+   {
+    "id": "resp",
+    "label": "Respiratory: PaO₂/FiO₂, mmHg (kPa)",
+    "type": "single",
+    "points": "0=0, 1=1, 2=2, 3=3, 4=4",
+    "nt": ""
+   },
+   {
+    "id": "cv",
+    "label": "Cardiovascular",
+    "type": "single",
+    "points": "0=0, 1=1, 2=2, 3=3, 4=4",
+    "nt": ""
+   },
+   {
+    "id": "liver",
+    "label": "Liver: total bilirubin, mg/dL (µmol/L)",
+    "type": "single",
+    "points": "0=0, 1=1, 2=2, 3=3, 4=4",
+    "nt": ""
+   },
+   {
+    "id": "kidney",
+    "label": "Kidney: creatinine, mg/dL (µmol/L), or urine output",
+    "type": "single",
+    "points": "0=0, 1=1, 2=2, 3=3, 4=4",
+    "nt": ""
+   },
+   {
+    "id": "haem",
+    "label": "Haemostasis: platelets, ×10³/µL",
+    "type": "single",
+    "points": "0=0, 1=1, 2=2, 3=3, 4=4",
+    "nt": ""
+   }
+  ],
+  "states": [
+   {
+    "id": "zero",
+    "label": "No organ dysfunction measured",
+    "tone": "favorable",
+    "declared": "0",
+    "reached": "0"
+   },
+   {
+    "id": "scored",
+    "label": "SOFA-2 {total}",
     "tone": "informational",
     "declared": "1–24",
     "reached": "1–24"

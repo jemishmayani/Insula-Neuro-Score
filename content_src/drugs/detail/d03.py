@@ -306,7 +306,7 @@ DETAIL = {
                 {"route": "Infiltration or block", "lines": ["Dose by age, weight and condition, within the adult mg/kg maximum", "Label example: 75 to 100 mg for a 23 kg 5-year-old", "IV regional anaesthesia: 0.25 to 0.5% solution, total 3 mg/kg or less"]},
             ]},
             {"for": "Shock-refractory VF or pulseless VT", "routes": [
-                {"route": "IV or IO", "lines": ["1 mg/kg as an alternative to amiodarone (American Heart Association paediatric 2025)"]},
+                {"route": "IV or IO", "lines": ["1 mg/kg as an alternative to amiodarone (American Heart Association paediatric life support, 2025)"]},
             ]},
         ],
         "paeds_note": "",
@@ -894,7 +894,7 @@ DETAIL = {
                 {"route": "IM or SC (US label)", "lines": ["Under 30 kg: 0.01 mg/kg, maximum 0.3 mg, every 5 to 10 minutes as needed"]},
             ]},
             {"for": "Cardiac arrest", "routes": [
-                {"route": "IV or IO", "lines": ["0.01 mg/kg (0.1 mL/kg of 0.1 mg/mL), maximum 1 mg, every 3 to 5 minutes (American Heart Association paediatric 2025)"]},
+                {"route": "IV or IO", "lines": ["0.01 mg/kg (0.1 mL/kg of 0.1 mg/mL), maximum 1 mg, every 3 to 5 minutes (American Heart Association paediatric life support, 2025)"]},
             ]},
         ],
         "paeds_note": "Septic shock infusion dosing in children is not established in the label; follow PICU protocols.",

@@ -27,6 +27,7 @@ Derived automatically from the shipped score files through the production engine
 | EGOS | sum | 1–7 | 1–7 | 30 (all) | 4/4 | Yes | n/a | None |
 | EGRIS | sum | 0–7 | 0–7 | 30 (all) | 1/1 | Yes | n/a | None |
 | Engel | select | 1–13 | 1–13 | 39 (all) | 4/4 | Yes | n/a | None |
+| ETVSS | sum | 0–90 | 0–90 | 30 (all) | 3/3 | Yes | n/a | None |
 | Evans index | expression | 0–1 | 0.004–0.8756 | 81 (all) | 3/3 | Yes | n/a | None |
 | FAST-ED | sum | 0–9 | 0–9 | 162 (all) | 2/2 | Yes | n/a | None |
 | Fazekas | expression | 0–3 | 0–3 | 16 (all) | 4/4 | Yes | n/a | None |
@@ -98,6 +99,7 @@ Derived automatically from the shipped score files through the production engine
 | SINS | sum | 0–18 | 0–18 | 1,296 (all) | 3/3 | Yes | n/a | None |
 | SLIC | sum | 0–10 | 0–10 | 120 (all) | 3/3 | Yes | n/a | None |
 | SOFA | sum | 0–24 | 0–24 | 15,625 (all) | 2/2 | Yes | n/a | None |
+| SOFA-2 | sum | 0–24 | 0–24 | 15,625 (all) | 2/2 | Yes | n/a | None |
 | Spetzler-Martin | sum | 1–5 | 1–5 | 12 (all) | 3/3 | Yes | n/a | None |
 | STESS | sum | 0–6 | 0–6 | 24 (all) | 2/2 | Yes | n/a | None |
 | Sunderland | select | 1–5 | 1–5 | 5 (all) | 5/5 | Yes | n/a | None |
@@ -556,6 +558,24 @@ Version: Engel classification (Engel et al. 1993), classes I–IV with subclasse
 | Class IV: no worthwhile improvement | high | IVA–IVC | 11–13 |
 
 Boundaries: 4→5: c1 → c2; 8→9: c2 → c3; 10→11: c3 → c4
+
+### ETVSS
+
+Version: ETV Success Score (Kulkarni et al. 2009). Method: `sum`.
+
+| Component | Points |
+|---|---|
+| Age at operation | <1 mo=0, 1–<6 mo=10, 6–<12 mo=30, 1–<10 y=40, ≥10 y=50 |
+| Cause of hydrocephalus | Infection=0, MMC/IVH/tumour=20, Aqueduct/tectal/other=30 |
+| Previous shunt | Yes=0, No=10 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| Low chance of success | high | 0–40 | 0–40 |
+| Moderate chance of success | moderate | 50–70 | 50–70 |
+| High chance of success | favorable | 80–90 | 80–90 |
+
+Boundaries: 40→50: low → mid; 70→80: mid → high
 
 ### Evans index
 
@@ -1946,6 +1966,26 @@ Version: Original SOFA (Vincent et al. 1996), as tabulated in Sepsis-3 (Singer e
 |---|---|---|---|
 | No organ dysfunction measured | favorable | 0 | 0 |
 | SOFA {total} | informational | 1–24 | 1–24 |
+
+Boundaries: 0→1: zero → scored
+
+### SOFA-2
+
+Version: SOFA-2 (Ranzani et al. 2025). Method: `sum`.
+
+| Component | Points |
+|---|---|
+| Brain: Glasgow Coma Scale | 0=0, 1=1, 2=2, 3=3, 4=4 |
+| Respiratory: PaO₂/FiO₂, mmHg (kPa) | 0=0, 1=1, 2=2, 3=3, 4=4 |
+| Cardiovascular | 0=0, 1=1, 2=2, 3=3, 4=4 |
+| Liver: total bilirubin, mg/dL (µmol/L) | 0=0, 1=1, 2=2, 3=3, 4=4 |
+| Kidney: creatinine, mg/dL (µmol/L), or urine output | 0=0, 1=1, 2=2, 3=3, 4=4 |
+| Haemostasis: platelets, ×10³/µL | 0=0, 1=1, 2=2, 3=3, 4=4 |
+
+| State | Tone | Declared range | Totals that reach it |
+|---|---|---|---|
+| No organ dysfunction measured | favorable | 0 | 0 |
+| SOFA-2 {total} | informational | 1–24 | 1–24 |
 
 Boundaries: 0→1: zero → scored
 

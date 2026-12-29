@@ -80,6 +80,7 @@ Legend: **Verified** = matched a primary or authoritative source; **Verified (se
 | CPP | CPP = MAP − ICP | Verified | Verified | Verified | Editorial | Verified | 3 hand-calculated cases; 4 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-10-13 |
 | Osmolality | Calculated osmolality = 2 × Na + glucose + urea (mmol/L) | Verified | Verified (secondary) | Verified | Editorial | Verified (secondary) | 3 hand-calculated cases; 54 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-10-13 |
 | SOFA | Original SOFA (Vincent et al. 1996), as tabulated in Sepsis-3 (Singer et al. 2016) | Verified | Verified | Verified | Editorial | Verified | 5 hand-calculated cases; 15,625 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-10-03 |
+| SOFA-2 | SOFA-2 (Ranzani et al. 2025) | Verified | Verified | Verified | Editorial | Verified | 6 hand-calculated cases; 15,625 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-12-30 |
 | STESS | STESS (Rossetti et al. 2008) | Verified | Verified | Verified | Editorial | Verified (secondary) | 4 hand-calculated cases; 24 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-10-13 |
 | EGOS | EGOS (van Koningsveld et al. 2007) | Verified | Verified | Verified | Editorial | Verified | 5 hand-calculated cases; 30 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-10-13 |
 | EGRIS | EGRIS (Walgaard et al. 2010) | Verified | Verified | Verified | Editorial | Verified | 6 hand-calculated cases; 30 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-12-18 |
@@ -94,6 +95,7 @@ Legend: **Verified** = matched a primary or authoritative source; **Verified (se
 | Clonus | Descriptive examination record: absent, unsustained or sustained | Verified | Editorial | Verified | Editorial | Verified (secondary) | 4 hand-calculated cases; 135 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-10-08 |
 | Cognard | Cognard revised classification (Cognard et al. 1995): I, IIa, IIb, IIa+b, III, IV, V | Verified | Verified | Verified | Editorial | Verified (secondary) | 5 hand-calculated cases; 7 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-10-08 |
 | Engel | Engel classification (Engel et al. 1993), classes I–IV with subclasses | Verified | Verified | Verified | Editorial | Verified (secondary) | 5 hand-calculated cases; 39 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-10-08 |
+| ETVSS | ETV Success Score (Kulkarni et al. 2009) | Verified | Verified | Verified | Editorial | Verified (secondary) | 7 hand-calculated cases; 30 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-12-30 |
 | Evans index | Evans (1942): frontal horn width ÷ maximal inner skull diameter | Verified | Verified (secondary) | Verified | Editorial | Verified (secondary) | 3 hand-calculated cases; 81 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-12-14 |
 | FOHR | O'Hayon et al. (1998): (frontal + occipital horn width) ÷ (2 × biparietal diameter) | Verified | Verified | Verified | Editorial | Verified | 2 hand-calculated cases; 729 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-12-14 |
 | Gardner-Robertson | Gardner-Robertson modified hearing classification (1988) | Verified | Verified | Verified | Editorial | Verified (secondary) | 5 hand-calculated cases; 25 combinations (all); fuzz | Scripted UI walkthrough (calculator + guide); human clinical testing pending | 2026-10-08 |
@@ -121,7 +123,7 @@ Legend: **Verified** = matched a primary or authoritative source; **Verified (se
 
 ## 2. Calculation audit
 
-All 104 implemented scores were evaluated through the production engine: **1,050,958 input combinations** (exhaustive where the input space allows; otherwise a 300,000 sample plus every extreme and one-step variant).
+All 106 implemented scores were evaluated through the production engine: **1,066,613 input combinations** (exhaustive where the input space allows; otherwise a 300,000 sample plus every extreme and one-step variant).
 
 For every score the audit confirmed: every component's point values; reachable minimum and maximum equal the declared range; every result state is reached, and only within its stated range; every threshold boundary; missing input → incomplete; not-testable input → blocked or excluded-and-flagged as designed. **Internal calculation issues found: 0.** Full per-score tables (components, states, boundaries): [CALCULATION-AUDIT.md](CALCULATION-AUDIT.md).
 
@@ -170,16 +172,17 @@ Internal consistency does not prove source fidelity: the source column above and
 39. **Cormack-Lehane**: Original 1984 paper not seen; grade 2 wording ('posterior glottis or arytenoids') blends the original and the 2b description. Confirm wording.
 40. **Mallampati**: A second reproduction (PMC3800331) words classes II and III differently (uvula masked; soft palate only). The app follows the pillars, uvula and base-of-uvula wording; confirm against Samsoon and Young 1987.
 41. **Clonus**: Descriptive record, not a validated scale; clinician to confirm the wording of 'unsustained'.
-42. **Evans index**: Evans 1942 full text not seen; the 0.25–0.30 'borderline' band is reported in reviews citing the original. Clinician to confirm the three bands.
-43. **Gardner-Robertson**: Discordant PTA/SDS: HNO 2021 review states Gardner-Robertson assigns the better class while Silverstein assigns the poorer, and calls the rule contradictory; other sources assign the poorer class. The app reports both classes and assigns none. Confirm against the 1988 paper.
-44. **Lawton-Young**: No Supp-SM threshold (e.g. ≤6) is shown: not confirmed from an accessible source in this session.
-45. **Markwalder**: Originating paper: cited as Markwalder et al. J Neurosurg 1981;55:390 and Markwalder 1981 review (54:637); confirm which introduced the scale.
-46. **MTS**: StrokEngine states X definitions are identical in Tardieu and MTS, including X5 'joint immovable'; some reproductions of the MTS list X0–X4 only. Confirm against Boyd & Graham 1999.
-47. **MTS**: R2−R1 is reported as an absolute difference because angle conventions differ between joints.
-48. **Reflex grade**: The '+' notation (1+–4+) is display convention; the NINDS paper uses plain numerals. Scales that use 5 for sustained clonus are a different version and are not combined.
-49. **Suzuki stage**: Stage II description was not given by the source consulted; wording follows standard reproductions.
-50. **RASS (withheld)**: Licensing: VCU lists RASS as a licensable technology; confirm terms before reinstating.
-51. **RASS (withheld)**: Terminology: 'Drowsy' sustained awakening is '>10 s' in most sources and '≥10 s' in VCU's description.
+42. **ETVSS**: The 2009 and 2010 papers were read as abstracts and reproductions, not in full.
+43. **Evans index**: Evans 1942 full text not seen; the 0.25–0.30 'borderline' band is reported in reviews citing the original. Clinician to confirm the three bands.
+44. **Gardner-Robertson**: Discordant PTA/SDS: HNO 2021 review states Gardner-Robertson assigns the better class while Silverstein assigns the poorer, and calls the rule contradictory; other sources assign the poorer class. The app reports both classes and assigns none. Confirm against the 1988 paper.
+45. **Lawton-Young**: No Supp-SM threshold (e.g. ≤6) is shown: not confirmed from an accessible source in this session.
+46. **Markwalder**: Originating paper: cited as Markwalder et al. J Neurosurg 1981;55:390 and Markwalder 1981 review (54:637); confirm which introduced the scale.
+47. **MTS**: StrokEngine states X definitions are identical in Tardieu and MTS, including X5 'joint immovable'; some reproductions of the MTS list X0–X4 only. Confirm against Boyd & Graham 1999.
+48. **MTS**: R2−R1 is reported as an absolute difference because angle conventions differ between joints.
+49. **Reflex grade**: The '+' notation (1+–4+) is display convention; the NINDS paper uses plain numerals. Scales that use 5 for sustained clonus are a different version and are not combined.
+50. **Suzuki stage**: Stage II description was not given by the source consulted; wording follows standard reproductions.
+51. **RASS (withheld)**: Licensing: VCU lists RASS as a licensable technology; confirm terms before reinstating.
+52. **RASS (withheld)**: Terminology: 'Drowsy' sustained awakening is '>10 s' in most sources and '≥10 s' in VCU's description.
 
 ### Applies to all scores
 - **Limitations, confounders and clinical-context text** is editorial (source-supported, not scoring rules) and requires clinician review.
@@ -205,6 +208,7 @@ Internal consistency does not prove source fidelity: the source column above and
 - **DRAGON**
 - **EGOS**
 - **EGRIS**
+- **ETVSS**
 - **Evans index**
 - **FAST-ED**
 - **GPA**
@@ -237,9 +241,9 @@ Internal consistency does not prove source fidelity: the source column above and
 - **Tomita**
 - **VASOGRADE**
 
-**Secondary-source verification only (confirm against primary full text):** ASITN/SIR collaterals, ASPECTS, CHA₂DS₂-VA, CHA₂DS₂-VASc, FAST-ED, Fazekas, HAS-BLED, LAMS, mTICI, Oxfordshire (OCSP), pc-ASPECTS, RACE, TOAST, BAT score, Graeb, ICH volume (ABC/2), Fisher, Hunt & Hess, Ottawa SAH Rule, PHASES, Canadian CT Head, ISS, Marshall, PECARN <2 y, PECARN ≥2 y, Pupils, Rotterdam, RTS, TRISS, Canadian C-spine, Chiari, Frankel, Levine-Edwards, Meyerding, mJOA, Modic, Nurick, Pfirrmann, Schizas, SLIC, Hardy, Knosp, Koos, KPS, Lansky, Revised Tokuhashi, Simpson grade, Tomita, Osmolality, STESS, GBS disability, Cormack-Lehane, Mallampati, Borden, Clonus, Cognard, Engel, Evans index, Gardner-Robertson, House-Brackmann, Lawton-Young, Markwalder, MAS, MRC power, MRC-SS, MTS, Plantar, Raymond-Roy, Seddon, Spetzler-Martin, Sunderland, Suzuki stage.
+**Secondary-source verification only (confirm against primary full text):** ASITN/SIR collaterals, ASPECTS, CHA₂DS₂-VA, CHA₂DS₂-VASc, FAST-ED, Fazekas, HAS-BLED, LAMS, mTICI, Oxfordshire (OCSP), pc-ASPECTS, RACE, TOAST, BAT score, Graeb, ICH volume (ABC/2), Fisher, Hunt & Hess, Ottawa SAH Rule, PHASES, Canadian CT Head, ISS, Marshall, PECARN <2 y, PECARN ≥2 y, Pupils, Rotterdam, RTS, TRISS, Canadian C-spine, Chiari, Frankel, Levine-Edwards, Meyerding, mJOA, Modic, Nurick, Pfirrmann, Schizas, SLIC, Hardy, Knosp, Koos, KPS, Lansky, Revised Tokuhashi, Simpson grade, Tomita, Osmolality, STESS, GBS disability, Cormack-Lehane, Mallampati, Borden, Clonus, Cognard, Engel, ETVSS, Evans index, Gardner-Robertson, House-Brackmann, Lawton-Young, Markwalder, MAS, MRC power, MRC-SS, MTS, Plantar, Raymond-Roy, Seddon, Spetzler-Martin, Sunderland, Suzuki stage.
 
-**Withheld (not shown in the app):** FOUR (Licensing); mGraeb (Verification); AIS (Licensing / version); ODI (Licensing); Tokuhashi (1990) (Verification); RASS (Licensing); JOA (Version); SOFA-2 (Verification); DS-GPA (Version); Sunnybrook (Verification / licensing); Paediatric GCS (Version); EMSE (Verification); RANO (Version); McDonald 2017 (Scope); WHO CNS5 (Scope); AO Spine (Licensing); EDSS (Licensing); ALSFRS-R (Licensing); CAM-ICU (Licensing); BD/DNC checklist (Scope); ASA PS (Licensing); Modified Aldrete (Verification); HAT score (Verification); ELAPSS (Verification); mEGOS (Verification); CPOT (Licensing); BPS (Licensing); MG-ADL (Licensing); STOP-Bang (Licensing). Reasons: [CONTENT-AUDIT.md](CONTENT-AUDIT.md).
+**Withheld (not shown in the app):** FOUR (Licensing); mGraeb (Verification); AIS (Licensing / version); ODI (Licensing); Tokuhashi (1990) (Verification); RASS (Licensing); JOA (Version); DS-GPA (Version); Sunnybrook (Verification / licensing); Paediatric GCS (Version); EMSE (Verification); RANO (Version); McDonald 2017 (Scope); WHO CNS5 (Scope); AO Spine (Licensing); EDSS (Licensing); ALSFRS-R (Licensing); CAM-ICU (Licensing); BD/DNC checklist (Scope); ASA PS (Licensing); Modified Aldrete (Verification); HAT score (Verification); ELAPSS (Verification); mEGOS (Verification); CPOT (Licensing); BPS (Licensing); MG-ADL (Licensing); STOP-Bang (Licensing). Reasons: [CONTENT-AUDIT.md](CONTENT-AUDIT.md).
 
 **Planned (future queue, not implemented):** Helsinki CT, Stockholm CT, IMPACT, CRASH, SCIM III, WISCI II, RPA.
 
