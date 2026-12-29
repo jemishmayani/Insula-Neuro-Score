@@ -206,7 +206,7 @@ async def main():
             await pg.goto(U + "#/calculate/s/gcs"); await pg.wait_for_selector(".field")
             for i, v in scenarios["gcs"]: await pick(pg, i, v)
             res = await pg.locator("#result").inner_text()
-            check("GCS severe: high concern, 'Correlate with airway, respiratory, neurological and systemic assessment'", "High concern" in res and "Correlate with airway, respiratory, neurological and systemic assessment" in res)
+            check("GCS severe: high concern, and the next step is to check the airway", "High concern" in res and "Check the airway first" in res)
             import re as _re
             DIRECT = [r"\bintubate\b", r"\badminister\b", r"\bshould be (intubated|treated|ventilated)\b", r"\brecommend(s|ed)? (intubation|surgery)\b", r"\brequires (intubation|surgery)\b"]
             check("GCS severe: no treatment directive", not any(_re.search(p, res, _re.I) for p in DIRECT))

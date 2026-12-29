@@ -582,7 +582,7 @@
     var longest = Math.max.apply(null, t.rows.map(function (r) { return r.join("").length; })), stack = t.cols.length >= 4 || (t.cols.length === 3 && longest > 84);
     return '<figure class="art-table' + (stack ? " is-stack" : "") + '"><figcaption>' + Glue(esc(t.title), Cite(t.src, o.order, o.sources)) + '</figcaption><div class="table-scroll"><table><thead><tr>' +
       t.cols.map(function (c) { return '<th scope="col">' + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
-      t.rows.map(function (r) { return "<tr>" + r.map(function (c, i) { return i ? '<td data-label="' + esc(t.cols[i]) + '">' + o.cell(units(c)) + "</td>" : '<th scope="row">' + o.cell(units(c)) + "</th>"; }).join("") + "</tr>"; }).join("") +
+      t.rows.map(function (r) { return "<tr>" + r.map(function (c, i) { return i ? '<td data-label="' + esc(t.cols[i]) + '">' + o.cell(units(c)) + "</td>" : '<th scope="row">' + o.cell(units(c), true) + "</th>"; }).join("") + "</tr>"; }).join("") +
       "</tbody></table></div>" + (t.note ? '<p class="art-note">' + esc(t.note) + "</p>" : "") + "</figure>";
   }
   function Article(o) {

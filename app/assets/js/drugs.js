@@ -104,7 +104,7 @@
   }
 
   /* ---------------- drugs: by class, under six heads or A to Z ---------------- */
-  var FAM_GROUPS = [["Brain and nerves", ["antiseizure", "migraine", "neurodegen", "neuropathic", "neuroimmunology", "immuno", "ms_dmt", "mnd", "mood", "delirium", "wakefulness", "wilson", "vitamins"]],
+  var FAM_GROUPS = [["Brain and nerves", ["antiseizure", "migraine", "neurodegen", "neuropathic", "neuroimmunology", "immuno", "ms_dmt", "mnd", "neuroprotectants", "mood", "delirium", "wakefulness", "wilson", "vitamins"]],
     ["Theatre and critical care", ["sedation", "opioid", "analgesic", "local", "nmb", "osmotic", "fluids", "antidote"]],
     ["Heart, stroke and clotting", ["antiplatelets", "anticoag", "thrombolytic", "haemostasis", "vascular", "vasoactive", "lipid", "diuretics"]],
     ["Antimicrobials", ["penicillins", "cephalosporins", "carbapenems", "gram_positive", "aminoglycosides", "polymyxins", "macrolides", "tetracyclines", "quinolones", "other_antibacterials", "antifungals", "antivirals", "antitb", "antiparasitic"]],
@@ -217,7 +217,7 @@
     var tool = t.tool ? '<section class="art-tool"><h3 class="art-h">' + esc(TOOLS[t.tool].title) + "</h3>" + toolHTML(t.tool, true) + "</section>" : "";
     var placed = t.body.some(function (b) { return b.tool; });
     var art = UI.Article({ body: t.body, order: t.src, sources: DATA.sources, link: function (x) { return lk(x); }, tool: tool,
-      cell: function (x) { return lk(x); } });
+      cell: function (x, head) { if (!head) return lk(x); var was = LINKED; LINKED = {}; var h = lk(x); for (var k in was) LINKED[k] = true; return h; } });   // a medicine that names a row is always a link
     var secs = acc("related", "Drugs, scores and related pages", labelled("Drugs", chips(drugs.map(function (m) { return m.id; }), "#/drugs/d/", function (id) { return DATA.drugById[id].name; })) +
         labelled("Scores", chips(t.scores, "#/calculate/s/", scoreName)) + labelled("Consent", chips(t.consent, "#/consent/p/", consentName)) +
         labelled("More in " + (cl ? cl.title.charAt(0).toLowerCase() + cl.title.slice(1) : "this theme"), chips(sibs, "#/drugs/t/", function (id) { return topicShort(DATA.byId[id]); })), false) +

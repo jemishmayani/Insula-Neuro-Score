@@ -1,6 +1,6 @@
 """Exam & viva (v0.30): Home tile, specialty cards with note counts, a specialty page with the protocols, medicines and
 scores most asked in vivas (ranked lists that open the app's own pages) and revision notes folded by area, a search scoped
-to that specialty, note pages in folding sections (key points, pitfalls, related links, Verify notes, sources) with no
+to that specialty, note pages written as articles, with related links, Verify notes and sources folded below with no
 viva question and answer, Back, and the empty state.
 exam.json is stubbed so the test does not depend on its content. Run: python3 tests/exam.test.py"""
 import asyncio, json, os, subprocess, sys, time
@@ -9,7 +9,7 @@ ROOT = os.path.join(os.path.dirname(__file__), "..", "app", "assets"); SHOTS = o
 os.makedirs(SHOTS, exist_ok=True); PORT = 8796; U = f"http://localhost:{PORT}/index.html"; results = []
 def check(n, c, info=""): results.append((n, bool(c))); print(("PASS " if c else "FAIL ") + n + (f"  [{info}]" if info and not c else ""))
 
-P = lambda t, s="s1": {"text": t, "src": [s]}
+R = lambda t, *s: [[t, list(s)]] if s else [[t]]   # one run of text with its source ids
 EXAM = {"version": "test", "disclaimer": "Revision notes for testing only.", "essentials_note": "Most asked first, for testing.",
         "sources": {"s1": "Test source one, a textbook chapter.", "s2": "Test source two, a guideline."},
         "specialties": [{"id": "neurocritical", "name": "Neuro critical care", "blurb": "ICU topics.", "areas": ["Raised ICP", "Seizures"],
@@ -18,15 +18,15 @@ EXAM = {"version": "test", "disclaimer": "Revision notes for testing only.", "es
         "topics": [
             {"id": "raised-icp", "specialty": "neurocritical", "area": "Raised ICP", "title": "Raised intracranial pressure",
              "summary": "Recognise and treat raised ICP step by step.", "keywords": ["icp", "cpp"],
-             "points": [P("Cerebral perfusion pressure is mean arterial pressure minus ICP."), P("Treatment is given in tiers.", "s2"), P("Head up 30 degrees helps venous drainage.")],
-             "pitfalls": ["Treating a number without looking at the patient."], "verify": ["Local tier thresholds."],
+             "body": [{"p": R("Cerebral perfusion pressure is mean arterial pressure minus ICP.", "s1")}, {"h": "Treatment"}, {"p": R("Treatment is given in tiers.", "s2")},
+                      {"ol": [R("Raise the head by 30 degrees.", "s1"), R("Drain CSF.")]}, {"h": "Common mistakes"}, {"ul": [R("Treating a number without looking at the patient.")]}], "verify": ["Local tier thresholds."],
              "related": {"scores": ["gcs"], "drugs": ["mannitol"], "protocols": ["osmotherapy"], "consent": ["evd"]}, "src": ["s1", "s2"]},
             {"id": "status-epilepticus", "specialty": "neurocritical", "area": "Seizures", "title": "Status epilepticus",
              "summary": "Time-critical treatment of continuous seizures.", "keywords": ["se", "seizure"],
-             "points": [P("Benzodiazepine first."), P("Second-line drug by 20 minutes."), P("Refractory status needs anaesthesia.")], "src": ["s1"]},
+             "body": [{"p": R("Give a benzodiazepine first, then a second drug by 20 minutes.", "s1")}], "src": ["s1"]},
             {"id": "myasthenia", "specialty": "neurology", "area": "Neuromuscular", "title": "Myasthenic crisis",
              "summary": "Respiratory failure from myasthenia gravis.", "keywords": ["mg", "seizure-free"],
-             "points": [P("Watch vital capacity."), P("Avoid drugs that worsen weakness."), P("Treat with IVIG or plasma exchange.")], "src": ["s1"]}]}
+             "body": [{"p": R("Watch the vital capacity and avoid drugs that worsen weakness.", "s1")}], "src": ["s1"]}]}
 EMPTY = dict(EXAM, specialties=[], topics=[])
 
 async def main():
@@ -90,18 +90,17 @@ async def main():
             head = (await pg.locator(".mono-hero").inner_text()).lower()
             check("the topic head shows title, specialty and review status", "raised intracranial pressure" in head and "neuro critical care" in head and "pending clinical review" in head, head)
             check("the note has no tabs and no viva questions", await pg.locator(".exam-topic [data-ptab]").count() == 0 and await pg.locator(".viva-q").count() == 0)
-            check("key points start open and list every point", await pg.locator("#acc-points[open] .acc-list li").count() == 3)
-            check("points carry numbered citations", await pg.locator('#acc-points .drug-ref').count() == 3)
-            check("pitfalls show", "without looking" in await pg.locator('#acc-pitfalls').text_content())
-            check("Verify notes show", await pg.locator('#acc-verify .drug-check').count() == 1)
+            check("the note reads as an article: paragraphs, headings and numbered steps", await pg.locator(".exam-topic .art > p").count() == 2 and await pg.locator(".exam-topic .art-h").count() == 2 and await pg.locator(".exam-topic .art ol li").count() == 2)
+            check("sentences carry numbered citations", await pg.locator('.exam-topic .art .drug-ref').count() == 3)
+            check("common mistakes have their own heading", "without looking" in await pg.locator('.exam-topic .art').text_content() and "Common mistakes" in await pg.locator('.exam-topic .art').text_content())
+            check("Verify notes show", await pg.locator('#acc-verify .acc-list li').count() == 1)
             rel = await pg.locator('#acc-related .exam-rel a').evaluate_all("as => as.map(a => [a.getAttribute('href'), a.textContent.trim()])")
             hrefs = [h for h, _ in rel]
             check("related links go to the guide, drug, protocol and consent pages",
                   hrefs == ["#/guide/s/gcs", "#/drugs/d/mannitol", "#/drugs/t/osmotherapy", "#/consent/p/evd"], str(rel))
             check("related links show names, not ids", dict(rel).get("#/drugs/d/mannitol", "").lower() == "mannitol" and dict(rel).get("#/guide/s/gcs") == "GCS", str(rel))
             check("Sources lists each cited source once", await pg.locator('#acc-sources .drug-sources li').count() == 2)
-            await pg.click("[data-act=acc-all]")
-            check("Expand all opens every section of the note", await pg.locator(".exam-topic details.acc:not([open])").count() == 0)
+            await pg.click('#acc-related > summary')
             await pg.screenshot(path=f"{SHOTS}/v30_exam_topic.png", full_page=True)
             await pg.click('#acc-related a[href="#/drugs/d/mannitol"]'); await pg.wait_for_selector(".mono-hero")
             check("a related drug link opens the drug page", await hashof() == "#/drugs/d/mannitol")

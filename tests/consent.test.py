@@ -159,8 +159,10 @@ async def main():
             dots = await pg.locator(".cs-risk .cs-dot").count()
             check("every complication has a coloured dot on its left", dots == await pg.locator(".cs-risk").count() and dots > 0)
             check("dots carry their meaning in words for screen readers", await pg.locator('.cs-risk .cs-dot[aria-label]').count() == dots)
-            key = await pg.locator(".cs-key").text_content()
-            check("key to the dots at the end of the list (common, uncommon, rare, not stated)", all(k in key for k in ["Common", "Uncommon", "Rare", "not stated"]) and await pg.locator(".cs-tag.band-c").count() == 0)
+            key = await pg.evaluate("(document.querySelector('.cs-key') || {}).textContent || ''")
+            words = set(await pg.locator(".cs-risk .cs-dot").evaluate_all("es => es.map(e => e.getAttribute('aria-label'))"))
+            check("the key explains every label on the page, and no others", len(words) >= 2 and all(w.split(" ")[0] in key for w in words) and ("Rare" in key) == ("Rare" in words), key) if len(words) > 1 else check("with no study behind any label, a line says to use the unit's own figures", "own figures" in await pg.locator(".cs-key-note").text_content())
+            check("risk labels are never coloured tags", await pg.locator(".cs-tag.band-c").count() == 0)
             # ---- v0.17: relatives count ----
             await pg.evaluate("document.querySelector('#acc-cs-onpaper').open = true"); await pg.click('.cs-paper-sec .cl-btn'); await pg.wait_for_timeout(350)
             await pg.click('[data-act="consent-signer"][data-value="both"]')
@@ -244,10 +246,12 @@ async def main():
             stored = await pg.evaluate("localStorage.getItem('ins.store.v3') || ''")
             check("refusal names never written to device storage", "Ref Patient" not in stored and "Rel Name" not in stored and "Print Patient" not in stored)
             # ---- v0.18: order, saved names, print layout, procedure-specific refusal risks ----
-            await pg.goto(U + "#/consent/p/lumbar-fusion"); await pg.wait_for_selector(".cs-risks", state="attached")
+            await pg.goto(U + "#/consent/p/burr-hole-sdh"); await pg.wait_for_selector(".cs-risks", state="attached")
             shown = await pg.locator(".cs-risks").first.locator(".cs-dot").evaluate_all("els => els.map(e => e.getAttribute('aria-label'))")
-            order_ix = [["Common", "Uncommon", "Rare", "Frequency not stated"].index(x) for x in shown]
+            order_ix = [["Common", "Uncommon", "Rare", "No figure for this operation"].index(x) for x in shown]
             check("complications listed most common first (common → uncommon → rare)", order_ix == sorted(order_ix) and len(set(order_ix)) > 1, str(shown))
+            check("a label rests on a named study, linked under the points for the doctor", await pg.locator('.cs-notes-sec a[data-ext][href^="https://"]').count() == 1)
+            check("only studies of that operation can label a risk", all(p["figures"] for p in D["procedures"] if any(r["band"] for r in p["risks"])) and next(r["band"] for p in D["procedures"] if p["id"] == "craniotomy-haematoma" for r in p["risks"] if r["term"] == "death") == "c")
             await pg.goto(U + "#/settings/consent"); await pg.wait_for_selector("#add-savedHospitals")
             await pg.fill("#add-savedHospitals", "Insula Test Hospital"); await pg.click('[data-act="names-add"][data-key="savedHospitals"]')
             await pg.fill("#add-savedDoctors", "Dr. Saved One"); await pg.click('[data-act="names-add"][data-key="savedDoctors"]')

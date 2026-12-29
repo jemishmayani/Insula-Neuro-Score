@@ -12,7 +12,7 @@ EXAM = {"version": "test", "disclaimer": "Revision notes for testing only.", "so
         "specialties": [{"id": "neurocritical", "name": "Neuro critical care", "blurb": "ICU topics.", "areas": ["Raised ICP"]}],
         "topics": [{"id": "raised-icp", "specialty": "neurocritical", "area": "Raised ICP", "title": "Raised intracranial pressure",
                     "summary": "Recognise and treat raised ICP step by step.", "keywords": ["icp", "mannitol", "hypertonic saline"],
-                    "points": [{"text": "Cerebral perfusion pressure is mean arterial pressure minus ICP.", "src": ["s1"]}] * 3,
+                    "body": [{"p": [["Cerebral perfusion pressure is mean arterial pressure minus ICP.", ["s1"]]]}],
                     "viva": [{"q": "How do you treat raised ICP?", "a": "A tiered approach.", "src": ["s1"]}] * 2, "src": ["s1"]}]}
 
 SEC = {"scores": "#results", "drugs": "#results-meds", "protocols": "#results-protocols", "consent": "#results-consent", "exam": "#results-exam"}

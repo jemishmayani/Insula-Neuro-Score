@@ -31,6 +31,23 @@ async def main():
             check("Home order: Search (in the header), urgent protocols, tools, Priority groups (default quick groups); no empty boxes",
                   await pg.evaluate("!!document.querySelector('.appbar.hero .searchbar #search') && document.querySelector('#page-body').firstElementChild.id === 'home-urgent' && !document.querySelector('#page-body .empty-state')") and
                   await home_ids(pg) == ["home-priorityGroups"])
+            # ---------- today's read ----------
+            await pg.wait_for_selector(".read-card"); reads = json.load(open(os.path.join(ROOT, "content", "reads.json"), encoding="utf-8"))
+            want = await pg.evaluate("n => Math.floor(Date.UTC(new Date().getFullYear(), new Date().getMonth(), new Date().getDate()) / 864e5) % n", len(reads))
+            check("Today's read shows one page, picked by the date", await pg.locator(".read-card").count() == 1 and await pg.get_attribute(".read-card", "href") == reads[want][0], str(reads[want][:1]))
+            check("Today's read says what it is and how long it takes", reads[want][2] in await pg.inner_text(".read-card") and "min read" in await pg.inner_text(".read-card"))
+            await pg.click(".read-card"); await pg.wait_for_selector(".art"); check("the card opens the page", await pg.evaluate("location.hash") == reads[want][0])
+            ids = {"#/drugs/t/" + t["id"] for t in json.load(open(os.path.join(ROOT, "content", "drugs.json"), encoding="utf-8"))["topics"]} | {"#/exam/t/" + t["id"] for t in json.load(open(os.path.join(ROOT, "content", "exam.json"), encoding="utf-8"))["topics"]}
+            check("every protocol and exam note comes up in turn, once each", len(reads) == len(ids) and {r[0] for r in reads} == ids, f"{len(reads)} of {len(ids)}")
+            check("nothing about the read is stored", "read" not in " ".join(await pg.evaluate("Object.keys(JSON.parse(localStorage.getItem(Object.keys(localStorage)[0]) || '{}'))")).lower().replace("already", ""))
+            # ---------- share, in About ----------
+            await go(pg, "#/settings/about", "#s-share"); msg = await pg.locator("#s-share").inner_text()
+            check("About shows the message before it is sent: what the app is, and the download link", "Insula Neuro Score" in msg and "neurosurgery" in msg and "/releases/latest" in msg, msg[:200])
+            await pg.evaluate("window.__shared = null; navigator.share = d => { window.__shared = d; return Promise.resolve(); }")
+            await pg.click("[data-act=share-app]"); await pg.wait_for_timeout(100)
+            sh = await pg.evaluate("window.__shared && window.__shared.text")
+            check("Share hands the same short message to the phone", bool(sh) and "/releases/latest" in sh and len(sh) < 420, str(sh))
+            await pg.evaluate("localStorage.clear()"); await go(pg, "#/home"); await pg.reload(); await pg.wait_for_selector(".home-tiles")
             dchips = [c.split("\n")[0].strip() for c in await pg.locator("#home-priorityGroups .chip").all_inner_texts()]
             check("default priority groups on a fresh install: Quick Clinical Examination, Neurotrauma, Vascular", dchips == ["Quick Clinical Examination", "Neurotrauma", "Vascular"], str(dchips))
             await go(pg, "#/favorites", "#home-favorites")

@@ -9,8 +9,8 @@ os.makedirs(SHOTS, exist_ok=True); PORT = 8793; U = f"http://localhost:{PORT}/in
 def check(n, c, info=""): results.append((n, bool(c))); print(("PASS " if c else "FAIL ") + n + (f"  [{info}]" if info and not c else ""))
 DATA = json.load(open(os.path.join(ROOT, "content", "drugs.json"), encoding="utf-8"))
 PAGES = os.path.join(ROOT, "content", "drug-pages")
-ORDER = ["uses", "adult", "paeds", "organ", "preg", "moa", "ae", "inter", "warn", "admin", "monitor", "related", "verify", "sources"]
-MUST = ["adult", "organ", "preg", "moa", "ae", "inter", "warn", "admin", "monitor", "uses", "sources"]
+ORDER = ["uses", "adult", "paeds", "organ", "preg", "warn", "ae", "inter", "admin", "moa", "related", "sources"]
+MUST = [k for k in ORDER if k not in ("paeds", "related")]
 OPEN = lambda k: f"#acc-{k} > summary"
 
 async def main():
@@ -72,7 +72,7 @@ async def main():
                 ok &= (await pg.locator(".mono-hero .alert-chip").count()) == (1 if d["alerts"] else 0)
                 ok &= (await pg.locator(".mono .banner").count()) == 0
                 ok &= (await pg.locator("#acc-adult .dz").count()) >= 1
-                ok &= (await pg.locator(".ind-group").count()) == len(d["indications"]) >= 1
+                ok &= (await pg.locator("#acc-uses .ind-list, #acc-uses .acc-p").count()) >= len(d["indications"]) >= 1
                 ok &= (await pg.locator("#acc-sources .drug-sources li").count()) >= 1
                 ok &= not await pg.evaluate("document.documentElement.scrollWidth > innerWidth + 1")
                 links = d.get("links", {}).get("scores", []) + d.get("links", {}).get("consent", [])
@@ -102,8 +102,8 @@ async def main():
             check("several alerts share one indicator, each named in the detail", "2 safety alerts" in await pg.locator(".mono-hero .alert-chip").inner_text() and await pg.locator("#alert-dialog .alert-item b").count() == 2)
             check("nimodipine wrong-route alert explains the IV danger", "intravenously" in await pg.locator("#alert-dialog").inner_text())
             await pg.click("#alert-dialog [data-alert-close]")
-            await pg.goto(U + "#/drugs/d/lomustine"); await pg.wait_for_selector(".drug-summary"); await pg.click(OPEN("warn"))
-            check("boxed warning is plain text, not a coloured panel", "Boxed warning" in await pg.locator("#acc-warn .acc-label").all_inner_texts() or "BOXED WARNING" in await pg.locator("#acc-warn .acc-label").all_inner_texts())
+            await pg.goto(U + "#/drugs/d/lomustine"); await pg.wait_for_selector(".drug-summary")
+            check("the boxed warning stands above the sections, in plain words", "Boxed warning" in await pg.locator(".art-warn").first.inner_text() and await pg.locator("#acc-warn .art-warn").count() == 0)
             check("everyday words are not linked as drugs (platelets, dopamine agonist)", await pg.locator('a.xref[href="#/drugs/d/platelet-transfusion"]').count() == 0)
             await pg.goto(U + "#/drugs/d/tizanidine"); await pg.wait_for_selector(".drug-summary")
             check("interaction text links the drugs it names (tizanidine to ciprofloxacin)", await pg.locator('#acc-inter a.xref[href="#/drugs/d/ciprofloxacin"], #acc-warn a.xref[href="#/drugs/d/ciprofloxacin"]').count() >= 1)
@@ -202,8 +202,8 @@ async def main():
             check("monograph text links other drugs (valproate → phenytoin etc.)", await pg.locator('.mono a.xref[href^="#/drugs/d/"]').count() >= 1)
             check("a monograph never links to itself", await pg.locator('.mono a.xref[href="#/drugs/d/valproate"]').count() == 0)
             await pg.goto(U + "#/drugs/t/status"); await pg.wait_for_selector(".proto")
-            check("a protocol opens on its key points, doses and cautions, the rest folded", await pg.locator(".proto details.acc[open]").evaluate_all("es => es.map(e => e.id)") == ["acc-points", "acc-doses", "acc-cautions"] and await pg.locator(".proto [data-ptab]").count() == 0)
-            check("protocol tables link drug names to monographs", await pg.locator('.drug-table a.xref[href="#/drugs/d/lorazepam"]').count() == 1)
+            check("a protocol reads as one page: an opening paragraph, headed parts, then the folded lists", await pg.locator(".proto .art > p").count() >= 2 and await pg.locator(".proto .art-h").count() >= 2 and await pg.locator(".proto details.acc[open]").count() == 0 and await pg.locator("#acc-points, .proto [data-ptab]").count() == 0)
+            check("protocol tables link drug names to monographs", await pg.locator('.art-table a.xref[href="#/drugs/d/lorazepam"]').count() == 1)
             await pg.goto(U + "#/drugs/c/steroid"); await pg.wait_for_selector(".drug-tool")
             await pg.select_option("#st-from", "dex"); await pg.fill("#st-dose", "4"); await pg.wait_for_timeout(100)
             check("calculator page works on its own and links to its protocol", "21.3 mg" in await pg.inner_text(".drug-tool-out") and await pg.locator('a[href="#/drugs/t/steroids"]').count() == 1)
@@ -211,14 +211,14 @@ async def main():
             await pg.click(OPEN("related")); await pg.click('#acc-related a[href="#/calculate/s/hunthess"]'); await pg.wait_for_timeout(600)
             check("cross-link opens the linked score", await pg.evaluate("location.hash") == "#/calculate/s/hunthess")
             # ---- phone tables (the reported breakage) ----
-            await pg.goto(U + "#/drugs/t/steroids"); await pg.wait_for_selector(".proto"); await pg.wait_for_selector(".drug-table")
-            st = await pg.evaluate("""() => { const t = document.querySelector('.drug-table.is-stack'); const td = t && t.querySelector('td');
+            await pg.goto(U + "#/drugs/t/steroids"); await pg.wait_for_selector(".proto"); await pg.wait_for_selector(".art-table")
+            st = await pg.evaluate("""() => { const t = document.querySelector('.art-table.is-stack'); const td = t && t.querySelector('td');
                 return [!!t, td ? getComputedStyle(td).display : '', document.documentElement.scrollWidth > innerWidth + 1] }""")
             check("4+ column tables become cards on phones (no squeezed headers)", st[0] and st[1] == "grid" and not st[2], str(st))
-            await pg.goto(U + "#/drugs/t/reversal"); await pg.wait_for_selector(".proto"); await pg.wait_for_selector(".drug-table")
-            sc = await pg.evaluate("[...document.querySelectorAll('.drug-table .table-scroll, .drug-table')].map(e => e.scrollWidth > e.clientWidth + 1)")
+            await pg.goto(U + "#/drugs/t/reversal"); await pg.wait_for_selector(".proto"); await pg.wait_for_selector(".art-table")
+            sc = await pg.evaluate("[...document.querySelectorAll('.art-table .table-scroll, .art-table')].map(e => e.scrollWidth > e.clientWidth + 1)")
             check("2-column tables fit without sideways scrolling", not any(sc), str(sc))
-            broken = await pg.evaluate("""() => [...document.querySelectorAll('.drug-table th, .drug-table td')].filter(c => getComputedStyle(c).overflowWrap === 'anywhere' || getComputedStyle(c).wordBreak === 'break-all').length""")
+            broken = await pg.evaluate("""() => [...document.querySelectorAll('.art-table th, .art-table td')].filter(c => getComputedStyle(c).overflowWrap === 'anywhere' || getComputedStyle(c).wordBreak === 'break-all').length""")
             check("table cells never split words mid-word", broken == 0, str(broken))
             await pg.screenshot(path=f"{SHOTS}/v24_drugs_reversal.png", full_page=True)
             check("no script errors", not errs, str(errs[:3]))
