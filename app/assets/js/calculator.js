@@ -267,7 +267,7 @@
       '<button type="button" role="tab" data-act="calc-mode" data-value="chart" aria-selected="' + chartOn + '"' + (chartOn ? ' class="is-on"' : "") + ">Both sides chart</button></div>" : "";
     el.innerHTML = modeSeg + (plan ? '<div class="calc-chart"' + (chartOn ? "" : " hidden") + "></div>" : "") + '<div class="detail-grid two calc"' + (chartOn ? " hidden" : "") + '><form class="calc-inputs" novalidate onsubmit="return false" aria-label="' + esc(score.abbreviation) + ' inputs">' +
       (score.calculatorNotice ? '<div class="calc-notice">' + UI.Notice(score.calculatorNotice) + "</div>" : "") +
-      (global.Diagrams && Diagrams.has(score.id) ? '<div class="calc-diagram">' + UI.Collapsible({ key: "diagram", title: Diagrams.title(score.id), icon: "target", open: true, cls: "diagram-sec", body: Diagrams.html(score.id) }) + "</div>" : "") +
+      (global.Diagrams && Diagrams.has(score.id) ? '<div class="calc-diagram">' + UI.Collapsible({ key: "diagram", title: Diagrams.title(score.id), icon: "target", open: true, cls: "diagram-sec", body: Diagrams.html(score.id, true) }) + "</div>" : "") +
       '<div class="calc-progress" aria-live="polite"></div>' + grouped + '</form><div class="aside"><section id="result" aria-label="Result" tabindex="-1"></section></div></div>' +
       '<button type="button" class="result-bar" data-act="calc-jump" aria-label="Jump to result"></button>';
 

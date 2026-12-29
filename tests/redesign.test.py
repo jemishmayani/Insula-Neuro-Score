@@ -164,6 +164,22 @@ async def main():
             check("Knosp: choosing 3A lights up its zone", await pg.evaluate("document.querySelector('[data-v=\"4\"]').classList.contains('is-hl')"))
             await pg.goto(U + "#/guide/s/meyerding"); await pg.wait_for_selector(".guide-diagram .diagram-svg")
             check("diagram also shown in the guide", True)
+            # ---- v0.41: ASPECTS slice viewer ----
+            await pg.goto(U + "#/calculate/s/aspects"); await pg.wait_for_selector(".as-stage .as-slice")
+            MARK = "[...document.querySelectorAll('.field[data-field=regions] input:checked')].map(e => e.value).join()"
+            SEEN = "[...document.querySelectorAll('.as-stage [data-reg]')].map(e => e.dataset.reg)"
+            low = set(await pg.evaluate(SEEN)); await pg.click("[data-as-level=high]"); high = set(await pg.evaluate(SEEN)); await pg.click("[data-as-level=low]")
+            check("ASPECTS: the two slices together show all ten regions once", low == {"c", "l", "ic", "i", "m1", "m2", "m3"} and high == {"m4", "m5", "m6"}, f"{low} {high}")
+            for k in ("c", "l", "ic", "i", "m1", "m2", "m3"): await pg.locator(f".as-stage .as-lab[data-reg={k}]").click()
+            await pg.click("[data-as-level=high]")
+            for k in ("m4", "m5", "m6"): await pg.locator(f".as-stage .as-lab[data-reg={k}]").click()
+            check("ASPECTS: every label on the scan presses its own option", len((await pg.evaluate(MARK)).split(",")) == 10, await pg.evaluate(MARK))
+            await pg.locator('.field[data-field=regions] input[value=m5]').evaluate("e => e.click()")
+            await pg.click("[data-as-side=L]")
+            check("ASPECTS: the scan follows the list, and marks stay when the side changes", await pg.evaluate("!document.querySelector('.as-stage .as-reg[data-reg=m5]').classList.contains('is-hl') && document.querySelectorAll('.as-stage .as-reg.is-hl').length === 2"))
+            check("ASPECTS: a left stroke is outlined on the right of the picture", await pg.evaluate("(() => { const a = document.querySelector('.as-stage .as-reg[data-reg=m5]').getBoundingClientRect(), b = document.querySelector('.as-slice').getBoundingClientRect(); return a.left > b.left + b.width / 2; })()"))
+            await pg.goto(U + "#/guide/s/aspects"); await pg.wait_for_selector(".guide-diagram .as-slice")
+            check("ASPECTS: the guide shows the scan without tap instructions", "Tap" not in await pg.inner_text(".guide-diagram"))
             # ---- v0.39: published figures, gliding tab mark, result bar ----
             await pg.goto(U + "#/calculate/s/stess"); await pg.wait_for_selector(".field")
             check("published figures: no row marked before the score is complete", await pg.locator("#result [data-block=outcomes] table.outcomes").count() == 1 and await pg.locator("#result tr.is-this").count() == 0)

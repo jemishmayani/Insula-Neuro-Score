@@ -3,6 +3,13 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.41.0] - 2026-12-30
+
+### Added
+- **ASPECTS on the scan.** A CT-style slice with the ten regions outlined. Tap a region to mark it, and the score follows. Switch between a right and a left stroke, and between the basal ganglia level and the level above it.
+
+The basal ganglia slice is from the Insula illustration library. The library has no slice at the level above, so that one is traced from the MNI152 reference brain and styled to match. Borders between the M regions are approximate. The pictures show where to look; they are not patient scans. Sources and licences: `content_src/scans/README.md` and Settings, About.
+
 ## [0.40.0] - 2026-12-29
 
 ### Changed: five corrections from a check of the papers still pending

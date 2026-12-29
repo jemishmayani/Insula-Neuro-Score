@@ -138,16 +138,17 @@
     }
   };
 
-  function html(id) {
-    var d = D[id]; if (!d) return "";
+  function html(id, live) {   // live: beside the options, where a tap can answer
+    var d = D[id]; if (!d) return ""; if (d.html) return d.html(id, live);
     return '<figure class="diagram" data-diagram-for="' + id + '">' + d.svg() + '<figcaption class="diagram-cap">' + d.caption + " Schematic, not to scale.</figcaption></figure>";
   }
   function sync(root, id, answers, focusKey) {
     if (!D[id] || !root) return;
     var fig = root.querySelector('[data-diagram-for="' + id + '"]'); if (!fig) return;
+    if (D[id].sync) return D[id].sync(fig, answers);
     var vals = {}; Object.keys(answers || {}).forEach(function (k) { var v = answers[k]; if (v != null && typeof v !== "object") vals[String(v)] = true; });
     [].forEach.call(fig.querySelectorAll("[data-v]"), function (e) { e.classList.toggle("is-hl", !!vals[e.getAttribute("data-v")]); });
     [].forEach.call(fig.querySelectorAll("[data-k]"), function (e) { e.classList.toggle("is-hl", e.getAttribute("data-k") === focusKey); });
   }
-  global.Diagrams = { has: function (id) { return !!D[id]; }, title: function (id) { return D[id] ? D[id].title : ""; }, html: html, sync: sync };
+  global.Diagrams = { has: function (id) { return !!D[id]; }, title: function (id) { return D[id] ? D[id].title : ""; }, html: html, sync: sync, add: function (id, d) { D[id] = d; } };
 })(window);

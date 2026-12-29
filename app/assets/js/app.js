@@ -895,7 +895,7 @@
       UI.Section({ id: "s-contents", title: "What is inside", body: contentsBody() }) +
       UI.Section({ id: "s-privacy", title: "Privacy and safety", body: '<div class="about"><p>A clinical calculation tool and reference guide. It does not diagnose and does not make treatment decisions. Check every result against the patient and your hospital protocols.</p>' +
         "<p>Works offline. Preferences, saved hospital and doctor names, and letterheads are stored only on this device. No patient data is collected or stored.</p>" +
-        "<p>The app goes online only when you tap Check for updates, to read the latest version number from the app's public release page on GitHub. Nothing about you or your patients is sent.</p></div>" }) +
+        "<p>The app goes online only when you tap Check for updates, to read the latest version number from the app's public release page on GitHub. Nothing about you or your patients is sent.</p><p class='field-help'>ASPECTS slices: Insula illustration library, from BodyParts3D, © The Database Center for Life Science, CC BY 4.0. Level above the basal ganglia: MNI ICBM152 template, © 1993-2009 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University, and the arterial atlas of Liu CF et al., Sci Data 2023;10:74, CC BY-SA 4.0.</p></div>" }) +
       UI.Section({ id: "s-more", title: "More", body: '<div class="btn-stack">' + UI.SecondaryButton({ label: "Release notes and source code", icon: "guide", act: "open-releases", block: true }) +
         UI.SecondaryButton({ label: "Design system", icon: "eye", href: "#/settings/gallery", block: true }) + "</div>" });
     // Settings are grouped into pages: the index lists them; each page shows its own sections.
@@ -912,7 +912,7 @@
     paint(frame({ title: page.title, tab: "", back: true, noSettings: true, body: body }), { title: page.title, focusMain: false });
   }
   /* ---------------- About: version, update check, contents ---------------- */
-  var APP_VERSION = "0.40.0";   // fallback when the page runs outside the Android app; tools/consistency_check.py keeps it equal to the manifest
+  var APP_VERSION = "0.41.0";   // fallback when the page runs outside the Android app; tools/consistency_check.py keeps it equal to the manifest
   var REPO = "jemishmayani/Insula-Neuro-Score", RELEASES_URL = "https://github.com/" + REPO + "/releases";
   var UPDATE = { state: "idle" };   // idle | checking | latest | available | error (memory only)
   function appVersion() { try { var v = window.Android && window.Android.appVersion && window.Android.appVersion(); if (v) return String(v); } catch (e) {} return APP_VERSION; }
