@@ -13,6 +13,11 @@ async def main():
             await go("#/home", ".read-card")
             # Home
             check("the header is short", await g.evaluate("document.querySelector('.hero').getBoundingClientRect().height") <= 130)
+            both = []
+            for y in (0, 1, 7, 20, 40, 55, 70, 120, 300, 120, 40, 7, 0):
+                await g.evaluate("y => { window.scrollTo(0, y); window.dispatchEvent(new Event('scroll')); }", y); await g.wait_for_timeout(330)
+                both.append(await g.evaluate("(() => { const m = document.querySelector('.mini-bar'), on = m.classList.contains('is-on'), h = document.querySelector('.hero').getBoundingClientRect().bottom; return [scrollY, on, on && h > m.offsetHeight + 1, !on && h < 0]; })()"))
+            check("the small bar never shows together with the header, and is there once the header has gone", not any(x[2] or x[3] for x in both) and both[8][1] and not both[0][1] and not both[-1][1], str(both))
             check("the search box says Search", await g.get_attribute("#search", "placeholder") == "Search")
             check("today's read is one compact card", await g.evaluate("document.querySelector('.read-card').getBoundingClientRect().height") <= 110)
             await g.click(".read-card .icon-button"); fav = (await store())["favoriteRefs"]; check("today's read can be bookmarked", len(fav) == 1, str(fav))

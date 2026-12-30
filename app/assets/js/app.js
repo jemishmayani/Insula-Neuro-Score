@@ -264,7 +264,8 @@
     var p = typing ? 0 : Math.max(0, Math.min(1, (top + 4 - r.top) / 56));
     if (!bar.closest(".hero")) { bar.style.clipPath = p ? "inset(0 0 0 " + (70 * p).toFixed(1) + "% round 14px)" : ""; bar.style.opacity = p ? (1 - 0.85 * p).toFixed(3) : ""; }
     docks.forEach(function (d) { var on = p >= 0.98; d.classList.toggle("is-on", on); d.tabIndex = on ? 0 : -1; d.setAttribute("aria-hidden", String(!on)); });
-    if (mini) { var shown = r.top < 64 && !typing; mini.classList.toggle("is-on", shown); mini.setAttribute("aria-hidden", String(!shown)); }
+    // the small bar comes in only when it covers what is left of the header, so the two are never seen together
+    if (mini) { var shown = document.querySelector(".hero").getBoundingClientRect().bottom <= mini.offsetHeight && !typing; mini.classList.toggle("is-on", shown); mini.setAttribute("aria-hidden", String(!shown)); }
   }
   window.addEventListener("scroll", function () { if (!dockRaf) dockRaf = requestAnimationFrame(dockUpdate); }, { passive: true });
   document.addEventListener("focusin", function () { if (!dockRaf) dockRaf = requestAnimationFrame(dockUpdate); });
