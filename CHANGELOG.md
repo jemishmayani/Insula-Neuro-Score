@@ -3,6 +3,30 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.46.1] - 2026-12-31
+
+### Added
+- **Dropdown menus** in the app's own design for every list, with a search box and folding groups on long lists.
+- **Documents:** date and time fields have a picker and a Now button. Vitals have number boxes with units already filled in, and an "Add a vital" list. Drains ask for site, amount and fluid once "in place" is chosen, for as many drains as there are. Progress notes ask about the bone defect: soft, full, tense or other.
+- **Consent:** an optional date and time at the top of the sheet. Signature dates stay blank for the signer.
+- **Timers** vibrate at each mark, also with the screen off. This can be switched off on the Timers page.
+- **Examination:** fuller theory on all 26 pages.
+- **Two drug pages:** fidaxomicin and ampicillin-sulbactam.
+- **Medicine links** in the Library and in Exam & viva.
+
+### Changed
+- The bar of section names marks the section being read and slides along with it.
+- Library and Exam sections name themselves once, and a section with one group is a plain list.
+- Patient leaflets show one language at a time, with Share and Print.
+
+### Fixed
+- Part numbers no longer print over the text on instrument and implant drawings.
+- The small bar on Home no longer covers the header.
+- Row labels in the both-sides charts no longer touch the edge.
+
+### Permissions
+- The app now asks Android for vibration and exact alarms. Both are used only by Timers.
+
 ## [0.46.0] - 2026-12-30
 
 ### Added
