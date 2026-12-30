@@ -4,12 +4,12 @@ Offline-first clinical calculation and reference app for Neurology, Neurosurgery
 
 > Not a diagnostic or treatment tool. The app calculates validated scores, explains them, and shows their limitations.
 
-## Status: v0.45.0. **Not clinically ready**
+## Status: v0.46.0. **Not clinically ready**
 
-106 scores and grades are implemented, with a consent guide for 127 procedures, a **Protocols** section (106 protocols in 13 themes, 7 dose calculators), a **Drugs** section (361 drugs, each with a full page in folding sections: adult and children's dosing by indication and route, kidney and liver, pregnancy and breastfeeding, how it works, side effects, interactions, contraindications and warnings, how to give it, monitoring and sources; every drug has a dose calculator panel by age, weight, height and kidney function that stores nothing), and **Exam & viva** (for each of neurology, neurosurgery, neuro anaesthesia and neurocritical care, ranked lists of the protocols, medicines and scores most asked in vivas, plus 158 revision notes with sources). One search on Home and Guide finds scores, drugs, protocols, consent procedures and exam topics. Drug content is built from `content_src/drugs/` by `build_drugs.py` and exam topics from `content_src/exam/` by `build_exam.py`; every drug page is **pending pharmacist review** and every exam topic **pending clinician review**. Each score was checked against its cited sources before implementation and is pending independent clinician review. Unresolved issues are listed in the [medical content audit](docs/MEDICAL-CONTENT-AUDIT.md).
+106 scores and grades are implemented, with a consent guide for 127 procedures, an **Infusions** calculator (36 drugs), a **Library** (81 pages: examination, trials, comparisons, laboratory, instruments, patient leaflets), 25 **document templates**, a **Protocols** section (106 protocols in 13 themes, 7 dose calculators), a **Drugs** section (361 drugs, each with a full page in folding sections: adult and children's dosing by indication and route, kidney and liver, pregnancy and breastfeeding, how it works, side effects, interactions, contraindications and warnings, how to give it, monitoring and sources; every drug has a dose calculator panel by age, weight, height and kidney function that stores nothing), and **Exam & viva** (for each of neurology, neurosurgery, neuro anaesthesia and neurocritical care, ranked lists of the protocols, medicines and scores most asked in vivas, plus 158 revision notes with sources). One search on Home and Guide finds scores, drugs, protocols, consent procedures and exam topics. Drug content is built from `content_src/drugs/` by `build_drugs.py` and exam topics from `content_src/exam/` by `build_exam.py`; every drug page is **pending pharmacist review** and every exam topic **pending clinician review**. Each score was checked against its cited sources before implementation and is pending independent clinician review. Unresolved issues are listed in the [medical content audit](docs/MEDICAL-CONTENT-AUDIT.md).
 
 - **What changed:** [CHANGELOG.md](CHANGELOG.md)
-- **Latest release notes:** [docs/releases/v0.45.0.md](docs/releases/v0.45.0.md)
+- **Latest release notes:** [docs/releases/v0.46.0.md](docs/releases/v0.46.0.md)
 - **Download:** the APK is attached to each GitHub release. Releases from v0.10.0 onwards install as updates; uninstall versions before 0.10.0 first (new signing key from 0.10.0).
 
 ## Scores & Grades
@@ -47,7 +47,7 @@ A **Consent** tab (v0.13) for residents taking consent for neurosurgical procedu
 
 - Calculates, explains and shows limitations. It never turns a threshold into a treatment instruction.
 - Never invents criteria or combines versions. Uncertain items are flagged or withheld.
-- Fully offline. Inputs are never stored; only score IDs and times are kept for recent items. The one network request is the optional **Check for updates** in Settings → About, which reads the latest release number from this repository's public GitHub releases.
+- Fully offline. Patient details and calculator inputs are never stored; only page IDs, names and times are kept for recent items. Personal notes and changed document templates are saved on the phone, and both screens say to keep patient details out. The one network request is the optional **Check for updates** in Settings → About, which reads the latest release number from this repository's public GitHub releases.
 
 ## Documentation
 
@@ -70,6 +70,9 @@ app/
     js/calculator.js      renders inputs from definitions and the engine's result model
     js/app.js             router and screens (Home, search, Settings, About and the update check)
     js/consent.js         consent guide and printable forms
+    js/infusion.js        Infusions (arithmetic in js/engine/infusion.js, limits in content/infusions.json)
+    js/documents.js       document templates; js/timers.js timers; js/exam.js Exam & viva and the Library; js/figures.js drawings
+    js/engine/find.js     search help shared by every section: synonyms, spelling, word order
     js/drugs.js           Drugs: protocols, calculators and monographs
     js/exam.js            Exam & viva lists and revision notes
     js/diagrams.js        score diagrams

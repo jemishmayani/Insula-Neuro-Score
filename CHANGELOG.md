@@ -3,6 +3,28 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.46.0] - 2026-12-30
+
+### Added
+- **Infusions.** Pump rate from a dose, dose from a pump rate, how to make up a syringe, and loading doses, for 36 drugs or any drug you enter. You confirm the units before a result shows. Each result is worked backwards by a separate sum, and a second person can enter their own answer. Ranges and limits come from the app's own drug pages.
+- **Library**, 81 pages in seven sections:
+  - Clinical examination: 26 pages, from higher functions to the comatose patient, many with original drawings.
+  - 22 landmark trials, and guideline maps for the Brain Trauma Foundation, AHA/ASA, Neurocritical Care Society and EANO.
+  - 11 side-by-side comparisons.
+  - Antibiotic cover by organism and by drug, normal laboratory values, a unit converter, and cerebrospinal fluid.
+  - EEG, nerve conduction and EMG, evoked potentials, tumour histology, and molecular markers.
+  - Instruments and implants: 18 drawings with numbered parts, and a button that hides the names so you can test yourself.
+  - Leaflets for patients on five conditions, in English, Hindi, Marathi and Gujarati.
+- **Documents.** 25 templates for admission, progress, operation, counselling, discharge, referral, handover and procedures. Fill in, copy, share or print, or change the template itself. Patient details stay in memory only.
+- **Timers** for emergencies, theatre, ICU and exam practice.
+- **My note** on every protocol, drug, library, exam and score guide page. Notes are saved on the phone and are part of the settings backup.
+- **Icon shortcuts.** Press and hold the app icon to open your four main scores (Android 7.1 or later).
+
+### Changed
+- **Home** has a shorter header and tighter spacing. Urgent protocols can be added, removed and reordered. Today's read is one small card that can be bookmarked. Score guides has moved from the Home tiles to the Scores tab.
+- **Search** corrects spelling, knows synonyms, abbreviations and US spelling, takes words in any order, and can be narrowed to one specialty.
+- Favourites can hold library and exam pages.
+
 ## [0.45.0] - 2026-12-30
 
 ### Added

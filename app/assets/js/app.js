@@ -1036,7 +1036,7 @@
         '<div style="margin-top:var(--space-3)">' + UI.SecondaryButton({ label: "Clear all history", icon: "clock", act: "clear-recent", data: { key: "all" }, block: true, disabled: !st.recentCalc.length && !st.recentGuide.length && !st.recentConsent.length }) + "</div>" }) +
       UI.Section({ id: "s-notes", title: "My notes and templates", body: '<ul class="settings-list"><li class="reorder-row"><span class="text"><span class="label">Notes on pages</span><span class="desc">' + Object.keys(st.pageNotes).length + ' saved. They are listed in Favourites.</span></span></li><li class="reorder-row"><span class="text"><span class="label">Document templates you changed</span><span class="desc">' + Object.keys(st.docTemplates).length + '</span></span></li></ul>' +
         (Object.keys(st.pageNotes).length ? '<div class="btn-row" style="margin-top:var(--space-3)">' + UI.SecondaryButton({ label: "Delete all my notes", icon: "close", act: "clear-notes" }) + "</div>" : "") }) +
-      UI.Section({ id: "s-backup", title: "Back up or move settings", body: '<p class="lede">Save your settings to a file, then import it on a new phone or after reinstalling. The file holds your preferences, saved hospitals and doctors with their letterheads, favourites and recent items. It holds no patient details. Android backups do not include this app, so keep the file somewhere safe.</p>' +
+      UI.Section({ id: "s-backup", title: "Back up or move settings", body: '<p class="lede">Save your settings to a file, then import it on a new phone or after reinstalling. The file holds your preferences, saved hospitals and doctors with their letterheads, favourites, recent items, your notes and your own document templates. The app adds no patient details to it. Android backups do not include this app, so keep the file somewhere safe.</p>' +
         '<div class="btn-stack">' + UI.SecondaryButton({ label: "Export settings", icon: "down", act: "export-settings", block: true }) +
         UI.SecondaryButton({ label: "Import settings", icon: "reset", act: "import-settings", block: true }) + "</div>" +
         '<input type="file" id="import-file" accept="application/json,.json" hidden>' }) +
@@ -1050,7 +1050,7 @@
       UI.Section({ id: "s-updates", title: "Updates", body: updatesBody() }) +
       UI.Section({ id: "s-contents", title: "What is inside", body: contentsBody() }) +
       UI.Section({ id: "s-privacy", title: "Privacy and safety", body: '<div class="about"><p>A clinical calculation tool and reference guide. It does not diagnose and does not make treatment decisions. Check every result against the patient and your hospital protocols.</p>' +
-        "<p>Works offline. Preferences, saved hospital and doctor names, and letterheads are stored only on this device. No patient data is collected or stored.</p>" +
+        "<p>Works offline. Preferences, saved hospital and doctor names, letterheads, your own page notes and changed templates are stored only on this device. Patient details typed into forms, documents and calculators are not saved. Keep them out of your notes and templates.</p>" +
         "<p>The app goes online only when you tap Check for updates, to read the latest version number from the app's public release page on GitHub. Nothing about you or your patients is sent.</p><p class='field-help'>ASPECTS slices: Insula illustration library, from BodyParts3D, © The Database Center for Life Science, CC BY 4.0. Level above the basal ganglia: MNI ICBM152 template, © 1993-2009 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute, McGill University, and the arterial atlas of Liu CF et al., Sci Data 2023;10:74, CC BY-SA 4.0.</p></div>" }) +
       UI.Section({ id: "s-more", title: "More", body: '<div class="btn-stack">' + UI.SecondaryButton({ label: "Release notes and source code", icon: "guide", act: "open-releases", block: true }) +
         UI.SecondaryButton({ label: "Design system", icon: "eye", href: "#/settings/gallery", block: true }) + "</div>" });
@@ -1068,7 +1068,7 @@
     paint(frame({ title: page.title, tab: "", back: true, noSettings: true, body: body }), { title: page.title, focusMain: false });
   }
   /* ---------------- About: version, update check, contents ---------------- */
-  var APP_VERSION = "0.45.0";   // fallback when the page runs outside the Android app; tools/consistency_check.py keeps it equal to the manifest
+  var APP_VERSION = "0.46.0";   // fallback when the page runs outside the Android app; tools/consistency_check.py keeps it equal to the manifest
   var REPO = "jemishmayani/Insula-Neuro-Score", RELEASES_URL = "https://github.com/" + REPO + "/releases";
   var UPDATE = { state: "idle" };   // idle | checking | latest | available | error (memory only)
   function appVersion() { try { var v = window.Android && window.Android.appVersion && window.Android.appVersion(); if (v) return String(v); } catch (e) {} return APP_VERSION; }
@@ -1156,6 +1156,7 @@
       var calcs = window.Drugs.toolCount ? window.Drugs.toolCount() : 0;
       rows.push(["Drug protocols", D.topics.length + " protocols" + (calcs ? " and " + calcs + " calculators" : "")]);
       rows.push(["Drug monographs", D.drugs.length + " drugs in " + D.families.length + " groups"]);
+      rows.push(["Library and tools", "Examination, trials, comparisons, laboratory, instruments and leaflets, with infusions, document templates and timers"]);
     }
     return '<ul class="settings-list about-contents">' + rows.map(function (r) { return '<li class="reorder-row"><span class="text"><span class="label">' + esc(r[0]) + '</span><span class="desc">' + esc(r[1]) + "</span></span></li>"; }).join("") + "</ul>" +
       (C && D ? "" : '<p class="lede">Counting the consent guide and drugs…</p>') +
