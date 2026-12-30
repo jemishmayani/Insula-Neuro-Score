@@ -3,6 +3,15 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.44.0] - 2026-12-30
+
+### Changed
+- **Protocols.** Hyponatraemia, sodium after pituitary surgery, and potassium, magnesium and phosphate replacement now sit together under their own heading, Fluids and electrolytes. The steroid and pituitary protocols that shared the old heading are under Hormones and steroids.
+
+No medical text or dose was changed, and no page was added.
+
+The app is **not clinically ready**. Drug pages are pending pharmacist review, and every other page is pending clinician review.
+
 ## [0.43.0] - 2026-12-30
 
 ### Rewritten

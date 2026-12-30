@@ -79,13 +79,20 @@
    ]
   },
   {
-   "id": "sodium",
-   "title": "Sodium, hormones and steroids",
+   "id": "fluids",
+   "title": "Fluids and electrolytes",
    "glyph": "flask",
    "topics": [
     "sodium",
     "di-siadh",
-    "electrolytes",
+    "electrolytes"
+   ]
+  },
+  {
+   "id": "hormones",
+   "title": "Hormones and steroids",
+   "glyph": "pill",
+   "topics": [
     "steroids",
     "steroid-cover",
     "pituitary-apoplexy",
