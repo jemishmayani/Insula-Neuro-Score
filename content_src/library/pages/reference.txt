@@ -279,7 +279,7 @@ scores: tlics, slic
 library: th-instruments, th-implants-cranial
 specs: ns
 ---
-{figure:implant-sheet}
+{figure:implant-spine}
 
 Metal holds the spine only until bone heals. Without fusion, every construct loosens or breaks in the end. [ns_greenberg]
 
@@ -329,7 +329,7 @@ protocols: evd-shunt, inr-anaes
 library: th-instruments, th-implants-spine
 specs: ns
 ---
-{figure:implant-sheet}
+{figure:implant-cranial}
 
 Table: What it is for, and MRI [ns_greenberg]
 | Implant | Use | MRI |

@@ -1875,3 +1875,21 @@ table.breakdown.outcomes { border-collapse: separate; border-spacing: 0; }
 .note-page { margin-top: var(--space-4); } .calm .note-page.acc-page { padding-top: 0; }
 .dose-btn + .dose-btn { margin-left: 0; } a.dose-btn { text-decoration: none; }
 :root[data-contrast="high"] :is(.inf-result, .inf-gate, .timer, .fg-cell, .doc-f textarea) { border: 1px solid var(--color-border-strong); }
+/* Instrument plates */
+.pl .pl-s1 { stop-color: var(--steel-1); } .pl .pl-s2 { stop-color: var(--steel-2); } .pl .pl-s3 { stop-color: var(--steel-3); } .pl .pl-s4 { stop-color: var(--steel-4); }
+.pl .pl-g1 { stop-color: var(--part-1); } .pl .pl-g2 { stop-color: var(--part-2); } .pl .pl-g3 { stop-color: var(--part-3); } .pl .pl-g4 { stop-color: var(--part-4); }
+.pl .pl-b1 { stop-color: var(--poly-1); } .pl .pl-b2 { stop-color: var(--poly-2); } .pl .pl-b3 { stop-color: var(--poly-3); } .pl .pl-b4 { stop-color: var(--poly-4); }
+.pl .pl-o { stroke: var(--steel-line); stroke-width: 1.1; stroke-linejoin: round; } .pl .pl-d { fill: none; stroke: var(--steel-line); stroke-width: 0.9; stroke-linecap: round; opacity: 0.6; }
+.pl .pl-t0, .pl .pl-t1, .pl .pl-t2 { fill: none; stroke-linecap: round; stroke-linejoin: round; } .pl .pl-t0 { stroke: var(--steel-line); } .pl .pl-t1 { stroke: var(--steel-3); } .pl .pl-t2 { stroke: var(--steel-1); opacity: 0.85; }
+.pl .pl-t1.is-ins { stroke: var(--poly-4); } .pl .pl-t1.is-sil { stroke: var(--poly-2); } .pl .pl-t1.is-bare { stroke: var(--part-3); }
+.pl .pl-h { fill: var(--steel-1); opacity: 0.7; } .pl .pl-hole { fill: var(--color-bg); stroke: var(--steel-line); stroke-width: 1.1; }
+.pl .pl-ring { fill: none; stroke: var(--steel-line); stroke-width: 2.2; } .pl .pl-r0, .pl .pl-r1 { fill: none; } .pl .pl-r0 { stroke: var(--steel-line); stroke-width: 9; } .pl .pl-r1 { stroke: var(--steel-2); stroke-width: 6.6; }
+.pl .pl-w0 { fill: none; stroke: var(--steel-line); stroke-width: 3.6; } .pl .pl-w1 { fill: none; stroke: var(--steel-3); stroke-width: 2; stroke-dasharray: 2.4 2; }
+.pl .pl-z { fill: var(--color-surface); } .pl .pl-zr { fill: none; stroke: var(--color-link); stroke-width: 1.6; } .pl .pl-skin { fill: var(--flesh); stroke: var(--steel-line); } .pl .pl-galea { fill: var(--steel-2); } .pl .pl-head { fill: var(--flesh); fill-opacity: 0.45; stroke: var(--steel-line); stroke-width: 1; stroke-dasharray: 4 3; }
+.pl .pl-graft { fill: var(--part-2); stroke: var(--steel-line); stroke-width: 0.8; } .pl .pl-g { fill: var(--part-4); opacity: 0.5; } .pl .pl-bone { fill: var(--bone-fill); } .pl .pl-cut { fill: none; stroke: var(--steel-line); stroke-width: 2; stroke-dasharray: 5 3; }
+.pl .pl-lead { stroke: var(--color-text); stroke-width: 0.9; fill: none; } .pl .pl-tip { fill: var(--color-text); } .pl .pl-n { fill: var(--color-primary); } .pl .pl-nt { fill: var(--color-on-primary); font-size: 10.5px; font-weight: 700; font-family: var(--font-family); }
+.pl-sheet { margin: var(--space-4) 0; display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); } .pl-bar, .pl-sheet figcaption { grid-column: 1 / -1; } .pl-bar .chip { min-height: 48px; background: var(--color-surface-sunken); } .art .pl-card ol li { margin: 0; padding: 1px 0; font-size: var(--text-sm); line-height: 1.5; }
+.pl-card { border-radius: 18px; background: var(--color-surface-sunken); padding: var(--space-3) var(--space-4) var(--space-4); } .pl-card svg.pl { display: block; width: 100%; max-width: none; height: auto; }
+.pl-card h4 { margin: var(--space-2) 0 var(--space-1); font-family: var(--font-display); font-size: 1.0625rem; font-weight: 600; } .pl-card ol { margin: 0; padding-left: 1.35em; font-size: var(--text-sm); line-height: 1.55; color: var(--color-text-muted); } .pl-card ol li::marker { font-weight: 700; color: var(--color-primary-text); }
+.pl-show { display: none; min-height: 48px; width: 100%; margin-top: var(--space-2); font: inherit; font-weight: 600; color: var(--color-primary-text); background: var(--color-surface); border: 0; border-radius: var(--radius-pill); cursor: pointer; }
+.is-test .pl-card:not(.is-shown) .pl-txt { display: none; } .is-test .pl-card:not(.is-shown) .pl-show { display: block; }

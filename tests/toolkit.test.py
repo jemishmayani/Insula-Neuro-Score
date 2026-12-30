@@ -59,6 +59,9 @@ async def main():
             check(f"all {len(lib['topics'])} library pages open and fit the screen", not bad, str(bad[:6]))
             named = " ".join(x["title"] for x in lib["topics"]); check("every trial asked for is there", all(k in named for k in ["DECRA", "RESCUEicp", "CRASH", "DAWN", "DEFUSE 3", "DESTINY II", "STICH", "STICH II", "MISTIE III", "ENRICH", "Stupp", "EF-14", "Eurotherm3235", "POLAR"]))
             await go("#/library/t/no-fields", ".fg-svg"); check("a drawing is on the page with a description", len(await g.get_attribute(".fg-svg", "aria-label")) > 40)
+            await go("#/library/t/th-instruments", ".pl-card"); check("twelve instrument plates, each with numbered parts", await g.locator(".pl-card").count() == 12 and await g.evaluate("[...document.querySelectorAll('.pl-card')].every(c => { const n = new Set([...c.querySelectorAll('.pl-nt')].map(t => t.textContent)); return n.size === c.querySelectorAll('ol li').length; })"))
+            await g.click("[data-pl=test]"); check("names can be hidden", await g.locator(".pl-txt:visible").count() == 0); await g.locator("[data-pl=show]").first.click(); check("and shown one at a time", await g.locator(".pl-txt:visible").count() == 1)
+            await go("#/library/t/th-implants-cranial", ".pl-card"); check("the clip, shunt and plates are on the cranial page", await g.locator(".pl-card").count() == 3)
             await go("#/library/t/lab-convert", "#cv-a"); await g.fill("#cv-a", "180"); check("180 mg/dL of glucose is 9.99 mmol/L", await g.input_value("#cv-b") == "9.99"); await g.fill("#cv-b", "10"); check("and back", await g.input_value("#cv-a") == "180.2")
             # notes and backup
             await g.locator("[id=acc-mynote] summary").click(); await g.fill("#my-note", "revise this"); await g.wait_for_timeout(600); check("a personal note is kept", (await store())["pageNotes"]["l:lab-convert"]["t"] == "revise this")

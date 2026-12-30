@@ -94,6 +94,8 @@
   --color-on-primary: #FFFFFF;
   --color-primary-text: #123C69;
   --color-primary-container: #E3ECF6;
+  --steel-1: #FBFCFE; --steel-2: #DCE3EC; --steel-3: #A9B6C6; --steel-4: #7C8CA1; --steel-line: #2B3E57; --part-1: #FFFAEC; --part-2: #F6DFA6; --part-3: #E0B95C; --part-4: #B68A2C;
+  --poly-1: #EAF7F8; --poly-2: #B9DDE1; --poly-3: #84BAC1; --poly-4: #4F8E97; --flesh: #F3D9CC; --bone-fill: #F2EBDC;
   --color-focus: #2E6CB0;
   --color-accent: var(--brand-gold);       /* gold fills (active nav, language thumb, tile press edge) */
   --color-on-accent: #123C69;
@@ -153,6 +155,8 @@
   --color-on-primary: #123C69;
   --color-primary-text: #F6CF6E;
   --color-primary-container: #2E4568;
+  --steel-1: #F4F8FD; --steel-2: #C3CFDD; --steel-3: #8898AD; --steel-4: #586A82; --steel-line: #DCE6F2; --part-1: #FFF3D0; --part-2: #F0CE7C; --part-3: #C99A38; --part-4: #8A661C;
+  --poly-1: #DDF3F5; --poly-2: #97CBD1; --poly-3: #5F9DA6; --poly-4: #35707A; --flesh: #8A6455; --bone-fill: #4A5468;
   --color-focus: #F6CF6E;
   --color-accent: #F2C14E;
   --color-on-accent: #123C69;
