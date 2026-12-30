@@ -70,10 +70,11 @@
       var in_ = ts.filter(function (t) { return t.area === a; });
       return in_.length ? UI.Acc("area-" + i, a, '<ul class="card-list exam-list">' + in_.map(function (t) { return row(t); }).join("") + "</ul>", areas.length === 1 || !!sp.open && i === 0, in_.length) : "";
     }).join("");
-    return '<div class="acc-page exam-spec">' + UI.PageHead({ kicker: C.title, title: sp.name, sub: sp.blurb, meta: "<span>" + ts.length + " " + (sp.noun || "revision note") + (ts.length === 1 ? "" : "s") + "</span>" }) +
+    return '<div class="acc-page exam-spec">' + UI.PageHead({ title: sp.name, sub: sp.blurb, meta: "<span>" + ts.length + " " + (sp.noun || "revision note") + (ts.length === 1 ? "" : "s") + "</span>" }) +
       searchBlock() + '<div id="page-body">' +
       (secs ? '<h3 class="sub-h group-h">Most asked in vivas</h3>' + UI.AccGroup(secs, false) + (DATA.essentials_note ? note(DATA.essentials_note) : "") : "") +
-      (ts.length ? (secs ? '<h3 class="sub-h group-h">Revision notes</h3>' : "") + UI.AccGroup(notes) : (secs ? "" : UI.EmptyState({ icon: "viva", title: "No topics yet", message: "Topics for " + sp.name + " will appear here." }))) +
+      (ts.length && !secs && areas.length === 1 ? UI.CardList(ts.map(function (t) { return row(t); }), sp.name) :   // one group: a plain list, no fold to open
+       ts.length ? (secs ? '<h3 class="sub-h group-h">Revision notes</h3>' : "") + UI.AccGroup(notes, !!secs) : (secs ? "" : UI.EmptyState({ icon: "viva", title: "No topics yet", message: "Topics for " + sp.name + " will appear here." }))) +
       "</div></div>";
   }
 
@@ -88,14 +89,50 @@
     });
     return rows.join("");
   }
+  /* ---- a leaflet: one language at a time, to read with the patient, share or print ---- */
+  var LANGS = [["en", "English"], ["hi", "हिन्दी"], ["mr", "मराठी"], ["gu", "ગુજરાતી"]];
+  function leafParts(t) {   // {intro: [blocks], en: {title, body}, …}: each language starts at its heading "हिन्दी | title"
+    var out = { intro: [] }, at = null;
+    t.body.forEach(function (b) {
+      if (b.h) { var p = b.h.split(" | "), l = LANGS.filter(function (x) { return x[1] === p[0]; })[0]; if (l) { at = out[l[0]] = { title: p[1], body: [] }; return; } }
+      (at ? at.body : out.intro).push(b);
+    });
+    return out;
+  }
+  function leafLang() { var c = global.Store.get().consentLang; return LANGS.some(function (l) { return l[0] === c; }) ? c : "en"; }   // the same "language for the patient" as Consent
+  function leafSheet(p, code) { return '<article class="leaf" lang="' + code + '"><h3 class="leaf-t">' + esc(p[code].title) + "</h3>" + UI.Article({ body: p[code].body, order: [], sources: {} }) + "</article>"; }
+  function leaflet(t) {
+    var p = leafParts(t), lc = leafLang();
+    return '<div class="leaflet" data-leaf="' + esc(t.id) + '"><p class="leaf-note">' + esc(UI.articleText(p.intro)) + '</p><div class="segmented leaf-langs" role="group" aria-label="Language for the patient">' + LANGS.map(function (l) {
+      return '<button type="button" lang="' + l[0] + '" data-leaf-lang="' + l[0] + '" aria-pressed="' + (l[0] === lc) + '">' + l[1] + "</button>"; }).join("") + '</div><div class="leaf-host">' + leafSheet(p, lc) + "</div>" +
+      '<div class="btn-row">' + UI.SecondaryButton({ label: "Share", icon: "share", act: "leaf-share" }) + UI.SecondaryButton({ label: "Print / PDF", icon: "print", act: "leaf-print" }) + "</div></div>";
+  }
+  function leafClick(b) {
+    var host = b.closest(".leaflet"), t = DATA && DATA.byId[host.dataset.leaf]; if (!t) return;
+    var p = leafParts(t), code = b.dataset.leafLang, st = global.Store.get();
+    if (code) {
+      global.Store.update(function (x) { x.consentLang = code; return x; });
+      host.querySelector(".leaf-host").innerHTML = leafSheet(p, code);
+      host.querySelectorAll("[data-leaf-lang]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+      return;
+    }
+    code = leafLang(); var L = p[code], line = function (x) { return x.map(function (s) { return s[0]; }).join(" "); };
+    if (b.dataset.act === "leaf-share") UI.shareText(L.title + "\n\n" + L.body.map(function (x) { return x.p ? line(x.p) : (x.ul || []).map(function (i) { return "• " + line(i); }).join("\n"); }).join("\n\n"), function (ok) { b.querySelector("span").textContent = ok ? "Copied" : "Copy failed"; });
+    else {
+      var hosp = st.defaultHospital, letter = hosp && st.hospitalHeaders[hosp];
+      UI.printHTML('<article class="print-sheet leaf-sheet" lang="' + code + '">' + (letter ? '<header class="ps-letter"><img src="' + letter + '" alt=""></header>' : hosp ? '<p class="doc-hosp">' + esc(hosp) + "</p>" : "") + '<h1 class="ps-title">' + esc(L.title) + "</h1>" +
+        L.body.map(function (x) { return x.p ? "<p>" + esc(line(x.p)) + "</p>" : "<ul>" + (x.ul || []).map(function (i) { return "<li>" + esc(line(i)) + "</li>"; }).join("") + "</ul>"; }).join("") + "</article>", t.title);
+    }
+  }
+  if (C.leaflet) document.addEventListener("click", function (ev) { var b = ev.target.closest && ev.target.closest(".leaflet [data-leaf-lang], .leaflet [data-act^='leaf-']"); if (b) leafClick(b); });
   function topicBody(t) {
     var sp = DATA.specById[t.specialty] || { name: "" }, ver = t.verify || [];
     var secs = UI.Acc("related", "Related in the app", related(t)) +
       (ver.length ? UI.Acc("verify", "Points to verify", '<ul class="acc-list">' + ver.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>", false, ver.length) : "") +
       UI.Acc("sources", "Sources", '<ol class="drug-sources">' + t.src.map(function (s) { return "<li>" + esc(DATA.sources[s] || s) + "</li>"; }).join("") + "</ol>" + note(DATA.disclaimer), false, t.src.length);
-    return '<div class="drug-topic exam-topic acc-page art-page">' + UI.PageHead({ cls: "mono-hero", kicker: sp.name + " · " + t.area, title: t.title, sub: t.summary,
+    return '<div class="drug-topic exam-topic acc-page art-page">' + UI.PageHead({ cls: "mono-hero", kicker: sp.name + ((sp.areas || []).length === 1 ? "" : " · " + t.area), title: t.title, sub: t.summary,
         meta: pending("Pending clinical review") + "<span>" + t.src.length + " source" + (t.src.length === 1 ? "" : "s") + "</span>" }) +
-      UI.ArticleJumps(t.body) + UI.Article({ body: t.body, order: t.src, sources: DATA.sources, live: C.live && C.live(t) }) + '<div class="art-end">' + UI.AccGroup(secs, false) + "</div></div>";
+      (C.leaflet && t.specialty === "patients" ? leaflet(t) : UI.ArticleJumps(t.body) + UI.Article({ body: t.body, order: t.src, sources: DATA.sources, live: C.live && C.live(t) })) + '<div class="art-end">' + UI.AccGroup(secs, false) + "</div></div>";
   }
 
   /* ---------------- search (app-wide and inside this section) ---------------- */
@@ -151,7 +188,7 @@
   document.addEventListener("input", function (ev) { var k = ev.target && ev.target.dataset && ev.target.dataset.cv; if (k === "a" || k === "b") convertRun(k); });
   document.addEventListener("change", function (ev) { if (!ev.target || !ev.target.dataset || ev.target.dataset.cv !== "t") return; var c = CONV[Number(ev.target.value)];
     document.querySelector('[data-cvu="a"]').textContent = c[1]; document.querySelector('[data-cvu="b"]').textContent = c[2]; document.getElementById("cv-b").value = ""; if (document.getElementById("cv-a").value) convertRun("a"); });
-  global.Library = make({ live: function (t) { return t.id === "lab-convert" ? { convert: convertHTML() } : null; }, conv: CONV, key: "library", file: "content/library.json", base: "#/library", icon: "library", title: "Library", group: "Sections", search: "library-search", results: "library-results",
+  global.Library = make({ leaflet: true, live: function (t) { return t.id === "lab-convert" ? { convert: convertHTML() } : null; }, conv: CONV, key: "library", file: "content/library.json", base: "#/library", icon: "library", title: "Library", group: "Sections", search: "library-search", results: "library-results",
     searchText: "Search the library", searchLabel: "Search the library", lede: "How to examine, what the trials showed, and the reference tables you look up on a ward round.",
     hint: "Try a sign (Babinski), a nerve (ulnar), a trial (DECRA) or an organism (Pseudomonas)." });
 })(window);

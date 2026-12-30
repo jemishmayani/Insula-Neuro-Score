@@ -1893,3 +1893,17 @@ table.breakdown.outcomes { border-collapse: separate; border-spacing: 0; }
 .pl-card h4 { margin: var(--space-2) 0 var(--space-1); font-family: var(--font-display); font-size: 1.0625rem; font-weight: 600; } .pl-card ol { margin: 0; padding-left: 1.35em; font-size: var(--text-sm); line-height: 1.55; color: var(--color-text-muted); } .pl-card ol li::marker { font-weight: 700; color: var(--color-primary-text); }
 .pl-show { display: none; min-height: 48px; width: 100%; margin-top: var(--space-2); font: inherit; font-weight: 600; color: var(--color-primary-text); background: var(--color-surface); border: 0; border-radius: var(--radius-pill); cursor: pointer; }
 .is-test .pl-card:not(.is-shown) .pl-txt { display: none; } .is-test .pl-card:not(.is-shown) .pl-show { display: block; }
+/* Section pages: air between the heading block and the search box */
+.exam-spec .phead + .searchbar { margin-top: var(--space-4); }
+/* Leaflets: one language, larger text */
+.leaflet { padding: 0 0 var(--space-4); } .leaf-note { margin: 0 0 var(--space-4); color: var(--color-text-muted); font-size: var(--text-sm); }
+.leaf-langs > button { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 var(--space-1); line-height: 1; } .leaf { margin: var(--space-5) 0 var(--space-4); } .leaf-t { margin: 0 0 var(--space-3); font-family: var(--font-display); font-weight: 600; font-size: 1.5rem; line-height: 1.35; }
+.leaf .art { padding: 0; margin: 0; font-size: 1.125rem; line-height: 1.7; } .leaf .art :is(p, li) { font-size: inherit; line-height: inherit; }
+.leaf-sheet { font-size: 14pt; line-height: 1.65; } .leaf-sheet li { margin: 0 0 3mm; } .leaf-sheet p { margin: 0 0 4mm; }
+/* Section bar: the name of the section being read is marked, like a tab; names fade out at whichever side has more */
+.jumps { --fade-l: 0px; --fade-r: 24px; padding-right: 0; -webkit-mask-image: linear-gradient(to right, transparent, var(--print-ink) var(--fade-l), var(--print-ink) calc(100% - var(--fade-r)), transparent); mask-image: linear-gradient(to right, transparent, var(--print-ink) var(--fade-l), var(--print-ink) calc(100% - var(--fade-r)), transparent); }
+.jumps.has-left { --fade-l: 24px; } .jumps.at-end { --fade-r: 0px; }
+.jump { position: relative; transition: color var(--motion-med) var(--motion-ease); }
+.jump::after { content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 3px; border-radius: var(--radius-pill); background: var(--color-accent); transform: scaleX(0); transition: transform var(--motion-med) var(--motion-ease); }
+.jump[aria-current] { color: var(--color-text); } .jump[aria-current]::after { transform: none; }
+.is-az .jump::after { left: 10px; right: 10px; }

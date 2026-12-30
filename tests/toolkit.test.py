@@ -68,8 +68,15 @@ async def main():
             await g.click("[data-pl=test]"); check("names can be hidden", await g.locator(".pl-txt:visible").count() == 0); await g.locator("[data-pl=show]").first.click(); check("and shown one at a time", await g.locator(".pl-txt:visible").count() == 1)
             await go("#/library/t/th-implants-cranial", ".pl-card"); check("the clip, shunt and plates are on the cranial page", await g.locator(".pl-card").count() == 3)
             await go("#/library/t/lab-convert", "#cv-a"); await g.fill("#cv-a", "180"); check("180 mg/dL of glucose is 9.99 mmol/L", await g.input_value("#cv-b") == "9.99"); await g.fill("#cv-b", "10"); check("and back", await g.input_value("#cv-a") == "180.2")
+            # section pages and leaflets
+            await go("#/library/s/patients", ".exam-spec"); check("a section names itself once and has room above the search box", await g.evaluate("[...document.querySelectorAll('.appbar, .phead')].map(e => e.innerText).join(' ').split('For patients and families').length - 1") == 1 and await g.evaluate("document.querySelector('.searchbar').getBoundingClientRect().top - document.querySelector('.phead').getBoundingClientRect().bottom") >= 12)
+            check("one group is a plain list", await g.locator(".exam-spec details").count() == 0 and await g.locator(".exam-spec .score-card").count() == 5)
+            await go("#/library/t/pt-stroke", ".leaflet"); check("a leaflet shows one language", await g.locator(".leaf").count() == 1 and "blood stops" in await txt(".leaf"))
+            await g.click('[data-leaf-lang=gu]'); check("the language can be changed", "મગજ" in await txt(".leaf") and "blood" not in await txt(".leaf") and await g.get_attribute(".leaf", "lang") == "gu")
+            await g.evaluate("void (window.print = () => { window.__p = document.getElementById('print-root').textContent; })"); await g.click("[data-act=leaf-print]"); await g.wait_for_timeout(200); t = await g.evaluate("window.__p"); check("and that language is what prints", "સ્ટ્રોક" in t and "stroke" not in t.lower())
+            await g.click('[data-leaf-lang=en]')
             # notes and backup
-            await g.locator("[id=acc-mynote] summary").click(); await g.fill("#my-note", "revise this"); await g.wait_for_timeout(600); check("a personal note is kept", (await store())["pageNotes"]["l:lab-convert"]["t"] == "revise this")
+            await go("#/library/t/lab-convert", "#cv-a"); await g.locator("[id=acc-mynote] summary").click(); await g.fill("#my-note", "revise this"); await g.wait_for_timeout(600); check("a personal note is kept", (await store())["pageNotes"]["l:lab-convert"]["t"] == "revise this")
             await go("#/favorites", "#home-mynotes .home-row"); check("and listed", "revise this" in await txt("#home-mynotes"))
             ok = await g.evaluate("(() => { const j = Store.exportJSON(); Store.reset(); const e = Object.keys(Store.get().pageNotes).length; const r = Store.importJSON(j); return [e, r.ok, Store.get().pageNotes['l:lab-convert'].t, !!Store.get().docTemplates['proc-evd'], Store.get().favoriteRefs.length]; })()"); check("backup carries notes, templates and favourites", ok == [0, True, "revise this", True, 1], str(ok))
             # timers

@@ -84,6 +84,18 @@ async def main():
             await pg.click("#alert-dialog [data-alert-close]")
             await pg.click('.jump[data-jump="art-2"]'); await pg.wait_for_timeout(700)
             check("the jump bar goes to a heading and shows it below the bar", await pg.evaluate("(() => { const d = document.getElementById('art-2').getBoundingClientRect(), b = document.querySelector('.jumpbar').getBoundingClientRect(); return d.top >= b.bottom - 1 && d.top < innerHeight; })()"))
+            cur = "[...document.querySelectorAll('.jump[aria-current]')].map(a => a.dataset.jump).join()"
+            check("the tapped section is marked in the bar", await pg.evaluate(cur) == "art-2", await pg.evaluate(cur))
+            await pg.goto(U + "#/drugs/t/ais-reperfusion"); await pg.wait_for_selector(".jump"); await pg.wait_for_timeout(500)
+            ids = await pg.evaluate("[...document.querySelectorAll('.jump')].map(a => a.dataset.jump)"); check("no section is marked before the first one", await pg.evaluate(cur) == "")
+            seen = []
+            await pg.mouse.move(180, 500)
+            for _ in range(80):
+                await pg.mouse.wheel(0, 120); await pg.wait_for_timeout(40); c = await pg.evaluate(cur)
+                if c and (not seen or seen[-1] != c): seen.append(c)
+            check("scrolling marks every section in turn, one at a time", seen == ids, str(seen)); await pg.wait_for_timeout(500)
+            check("and the bar slides so the marked name is in view", await pg.evaluate("(() => { const a = document.querySelector('.jump[aria-current]').getBoundingClientRect(), n = document.querySelector('.jumps').getBoundingClientRect(); return a.left >= n.left - 1 && a.right <= n.right + 1; })()"))
+            await pg.goto(U + "#/drugs/t/pain-neurosurgery"); await pg.wait_for_selector(".proto")
             await pg.click(".appbar [data-act=toggle-favorite]"); await pg.goto(U + "#/favorites"); await pg.wait_for_selector("#home-favoriteRefs a.open")
             check("a protocol can be a favourite", await pg.locator('#home-favoriteRefs a[href="#/drugs/t/pain-neurosurgery"]').count() == 1)
             await pg.goto(U + "#/home"); await pg.wait_for_selector("#continue")

@@ -253,8 +253,31 @@
      tapping the magnifier brings the bar back and focuses it. */
   function searchDock(id) { return '<button type="button" class="icon-button search-dock" data-act="search-dock" data-for="' + id + '" aria-label="Search" tabindex="-1">' + UI.icon("search") + "</button>"; }
   var dockRaf = 0;
+  /* The bar of section names marks the section being read, and slides along so that name is always in view.
+     A tapped name stays marked until the page is scrolled by hand. Sections too near the end to reach the bar
+     take their turn over the last part of the page. */
+  var jumpHeld = null;
+  function markSection() {
+    var nav = document.querySelector("main .jumpbar .jumps"); if (!nav) return;
+    var links = [].slice.call(nav.querySelectorAll("[data-jump]")), y = window.scrollY, max = Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+    var line = parseFloat(getComputedStyle(nav.parentNode).top) + nav.parentNode.offsetHeight + 28;
+    var at = links.map(function (a) { var t = document.getElementById(a.dataset.jump); return t ? t.getBoundingClientRect().top + y - line : Infinity; });
+    var far = at.filter(function (p) { return p < max; }).length, k = links.length - far, from = Math.max(far ? at[far - 1] : 0, max - window.innerHeight * 0.4), on = -1;
+    at.forEach(function (p, i) { if (y >= (i < far ? p : from + (max - 1 - from) * (i - far + 1) / k)) on = i; });
+    if (!max || y <= 0) on = far && at[0] <= 0 ? 0 : -1;
+    if (jumpHeld) links.forEach(function (a, i) { if (a.dataset.jump === jumpHeld) on = i; });
+    var cur = links[on] || null;
+    if (cur ? cur.getAttribute("aria-current") : !nav.querySelector("[aria-current]")) return;
+    links.forEach(function (a) { if (a === cur) a.setAttribute("aria-current", "location"); else a.removeAttribute("aria-current"); });
+    var x = cur ? cur.offsetLeft - nav.offsetLeft - (nav.clientWidth - cur.offsetWidth) / 2 : 0;
+    if (nav.scrollTo) nav.scrollTo({ left: Math.max(0, x), behavior: reduceMotion && reduceMotion.matches ? "auto" : "smooth" });
+  }
+  ["pointerdown", "wheel", "keydown"].forEach(function (n) { document.addEventListener(n, function (e) { if (!(e.target.closest && e.target.closest(".jumpbar"))) jumpHeld = null; }, { passive: true, capture: true }); });
+  document.addEventListener("scroll", function (e) { var n = e.target; if (n.classList && n.classList.contains("jumps")) { n.classList.toggle("has-left", n.scrollLeft > 4); n.classList.toggle("at-end", n.scrollLeft + n.clientWidth >= n.scrollWidth - 4); } }, { passive: true, capture: true });
+  document.addEventListener("toggle", function () { if (!dockRaf) dockRaf = requestAnimationFrame(dockUpdate); }, true);
   function dockUpdate() {
     dockRaf = 0;
+    markSection();
     document.body.classList.toggle("is-scrolled", window.scrollY > 6);
     var bar = document.querySelector("main .searchbar, .hero .searchbar"), docks = document.querySelectorAll(".search-dock"), mini = document.querySelector(".mini-bar");
     if (!bar) return;
@@ -319,7 +342,7 @@
     goingBackY = goingBack ? y : 0;
     window.scrollTo(0, y);
     if (!goingBack && opts && opts.focusMain !== false) { var m = document.getElementById("main"); if (m) m.focus({ preventScroll: true }); }
-    goingBack = false;
+    goingBack = false; jumpHeld = null;
     dockUpdate();
     return prevFocusAct;
   }
@@ -882,7 +905,7 @@
       examNames(E);
       // the ranked lists show drug and protocol names: load the drug data once, then redraw
       if (sp.essentials && !window.Drugs.data()) window.Drugs.load(loadJSON).then(redraw).catch(function () {});
-      return show({ title: sp.name, body: E.specialtyBody(sp), wide: true, search: C.search });
+      return show({ title: C.title, body: E.specialtyBody(sp), wide: true, search: C.search }, sp.name);
     }
     if (r.kind === "t") {
       var t = data.byId[r.id]; if (!t) return notFound("This page is not in " + C.title + ".");
@@ -1283,7 +1306,7 @@
     var a = ev.target.closest("a");
     if (a && a.hasAttribute("data-jump")) {
       ev.preventDefault(); var t = document.getElementById(a.getAttribute("data-jump"));
-      if (t) { UI.reveal(t); t.scrollIntoView({ block: "start" }); var h = t.querySelector("summary") || t.querySelector("h3"); if (h) { if (h.tagName !== "SUMMARY") h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); } }
+      if (t) { if (a.closest(".jumpbar")) { jumpHeld = t.id; markSection(); } UI.reveal(t); t.scrollIntoView({ block: "start" }); var h = t.querySelector("summary") || t.querySelector("h3"); if (h) { if (h.tagName !== "SUMMARY") h.setAttribute("tabindex", "-1"); h.focus({ preventScroll: true }); } }
       return;
     }
     if (a && a.hasAttribute("data-replace")) { tabTap = true; ev.preventDefault(); replaceTo(a.getAttribute("href")); return; }

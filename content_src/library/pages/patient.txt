@@ -1,14 +1,14 @@
 === pt-stroke
 title: Stroke
 area: Leaflets
-summary: English, Hindi, Marathi and Gujarati: what a stroke is, and what to do at home.
+summary: What a stroke is, and what to do at home.
 keywords: patient education, stroke, leaflet, hindi, marathi, gujarati, paralysis, lakwa, लकवा, पक्षाघात, પક્ષાઘાત
 protocols: stroke-secondary
 specs: ns nl
 ---
 Read it with the patient, in the language they use at home. [lib_aha_sp]
 
-# English
+# English | Stroke
 A stroke happens when blood stops reaching a part of the brain, or when a blood vessel in the brain bursts. That part stops working. This can cause weakness of the face, arm or leg, or trouble speaking.
 
 - Take the medicines every day. Do not stop them on your own.
@@ -17,7 +17,7 @@ A stroke happens when blood stops reaching a part of the brain, or when a blood 
 - Do the exercises shown by the physiotherapist.
 - If the face droops, an arm is weak or speech is slurred again, go to hospital at once. Do not wait for it to pass.
 
-# हिन्दी
+# हिन्दी | स्ट्रोक (लकवा)
 जब दिमाग़ के किसी हिस्से में खून पहुँचना बंद हो जाता है, या दिमाग़ की कोई नस फट जाती है, तो उसे स्ट्रोक (लकवा) कहते हैं। दिमाग़ का वह हिस्सा काम करना बंद कर देता है। इससे चेहरे, हाथ या पैर में कमज़ोरी आ सकती है, या बोलने में दिक्कत हो सकती है।
 
 - दवाइयाँ रोज़ लें। अपने आप बंद न करें।
@@ -26,7 +26,7 @@ A stroke happens when blood stops reaching a part of the brain, or when a blood 
 - फ़िज़ियोथेरेपिस्ट की बताई कसरत करें।
 - अगर फिर से चेहरा टेढ़ा हो, हाथ कमज़ोर हो या बोली लड़खड़ाए, तो तुरंत अस्पताल जाएँ। इंतज़ार न करें।
 
-# मराठी
+# मराठी | स्ट्रोक (पक्षाघात)
 मेंदूच्या एखाद्या भागाला रक्तपुरवठा थांबतो किंवा मेंदूतील रक्तवाहिनी फुटते, तेव्हा त्याला स्ट्रोक (पक्षाघात) म्हणतात. मेंदूचा तो भाग काम करणे थांबवतो. त्यामुळे चेहरा, हात किंवा पाय कमजोर होऊ शकतो, किंवा बोलायला त्रास होऊ शकतो.
 
 - औषधे रोज घ्या. स्वतःहून बंद करू नका.
@@ -35,7 +35,7 @@ A stroke happens when blood stops reaching a part of the brain, or when a blood 
 - फिजिओथेरपिस्टने सांगितलेले व्यायाम करा.
 - पुन्हा चेहरा वाकडा झाला, हात कमजोर झाला किंवा बोलणे अडखळले, तर लगेच रुग्णालयात जा. वाट पाहू नका.
 
-# ગુજરાતી
+# ગુજરાતી | સ્ટ્રોક (પક્ષાઘાત)
 મગજના કોઈ ભાગમાં લોહી પહોંચતું બંધ થાય, અથવા મગજની કોઈ નસ ફાટી જાય, ત્યારે તેને સ્ટ્રોક (પક્ષાઘાત) કહે છે. મગજનો તે ભાગ કામ કરવાનું બંધ કરે છે. તેથી ચહેરો, હાથ કે પગ નબળા પડી શકે છે, અથવા બોલવામાં તકલીફ થઈ શકે છે.
 
 - દવાઓ રોજ લો. જાતે બંધ ન કરો.
@@ -49,14 +49,14 @@ verify: The Hindi, Marathi and Gujarati text needs a check by a clinician who sp
 === pt-epilepsy
 title: Epilepsy and first aid for a fit
 area: Leaflets
-summary: English, Hindi, Marathi and Gujarati: living with epilepsy, and what to do when someone has a fit.
+summary: Living with epilepsy, and what to do when someone has a fit.
 keywords: patient education, epilepsy, seizure first aid, leaflet, hindi, marathi, gujarati, mirgi, मिर्गी, अपस्मार, વાઈ
 protocols: epilepsy-asm, first-seizure
 specs: ns nl
 ---
 Read it with the patient and with the person who lives with them. [nl_adams]
 
-# English
+# English | Epilepsy
 Epilepsy means that a person tends to have fits. It is a disease of the brain. It is not a curse and it does not spread from one person to another. Most people live a normal life with medicine.
 
 - Take the medicine at the same time each day. Missing doses is the most common cause of a fit.
@@ -66,7 +66,7 @@ Epilepsy means that a person tends to have fits. It is a disease of the brain. I
 - During a fit: turn the person on their side, keep them away from danger, and note the time. Do not put anything in the mouth. Do not hold them down.
 - Call for help if the fit lasts more than 5 minutes, if fits repeat, or if the person is injured or pregnant.
 
-# हिन्दी
+# हिन्दी | मिर्गी
 मिर्गी में इंसान को बार-बार दौरे पड़ सकते हैं। यह दिमाग़ की बीमारी है। यह कोई श्राप नहीं है और छूने से नहीं फैलती। दवा से ज़्यादातर लोग सामान्य जीवन जीते हैं।
 
 - दवा रोज़ एक ही समय पर लें। दवा छूटना दौरे का सबसे आम कारण है।
@@ -76,7 +76,7 @@ Epilepsy means that a person tends to have fits. It is a disease of the brain. I
 - दौरे के समय: मरीज़ को करवट पर लिटाएँ, ख़तरे से दूर रखें और समय देखें। मुँह में कुछ न डालें। ज़बरदस्ती न पकड़ें।
 - दौरा 5 मिनट से ज़्यादा चले, बार-बार आए, चोट लगी हो या मरीज़ गर्भवती हो, तो तुरंत मदद बुलाएँ।
 
-# मराठी
+# मराठी | अपस्मार (फिट्स)
 अपस्मार (फिट्स) म्हणजे व्यक्तीला वारंवार झटके येऊ शकतात. हा मेंदूचा आजार आहे. हा शाप नाही आणि स्पर्शाने पसरत नाही. औषधाने बहुतेक लोक सामान्य जीवन जगतात.
 
 - औषध रोज एकाच वेळी घ्या. औषध चुकणे हे झटक्याचे सर्वात सामान्य कारण आहे.
@@ -86,7 +86,7 @@ Epilepsy means that a person tends to have fits. It is a disease of the brain. I
 - झटका आल्यास: रुग्णाला कुशीवर वळवा, धोक्यापासून दूर ठेवा आणि वेळ पाहा. तोंडात काहीही घालू नका. जबरदस्तीने धरू नका.
 - झटका 5 मिनिटांपेक्षा जास्त चालला, पुन्हा आला, दुखापत झाली किंवा रुग्ण गर्भवती असेल, तर लगेच मदत बोलवा.
 
-# ગુજરાતી
+# ગુજરાતી | વાઈ (એપિલેપ્સી)
 વાઈ (એપિલેપ્સી) માં વ્યક્તિને વારંવાર ખેંચ આવી શકે છે. આ મગજનો રોગ છે. આ શ્રાપ નથી અને અડવાથી ફેલાતો નથી. દવાથી મોટા ભાગના લોકો સામાન્ય જીવન જીવે છે.
 
 - દવા રોજ એક જ સમયે લો. દવા ચૂકી જવી એ ખેંચનું સૌથી સામાન્ય કારણ છે.
@@ -101,14 +101,14 @@ verify: The Hindi, Marathi and Gujarati text needs a check by a clinician who sp
 === pt-headinjury
 title: Head injury: care at home
 area: Leaflets
-summary: English, Hindi, Marathi and Gujarati: the first 24 hours, and when to come back.
+summary: The first 24 hours, and when to come back.
 keywords: patient education, head injury, concussion, leaflet, hindi, marathi, gujarati
 protocols: tbi-initial
 specs: ns nl
 ---
 For a patient who has been examined and is safe to go home. [ns_greenberg]
 
-# English
+# English | Head injury: care at home
 The doctors have examined you and it is safe to go home. Someone should stay with you for 24 hours.
 
 - Rest. Mild headache, tiredness and poor concentration are common for a few days.
@@ -116,7 +116,7 @@ The doctors have examined you and it is safe to go home. Someone should stay wit
 - Do not drive or play contact sport until your doctor agrees.
 - Come back at once for: growing headache, repeated vomiting, a fit, unusual sleepiness, confusion, weakness of an arm or leg, or clear fluid or blood from the nose or ear.
 
-# हिन्दी
+# हिन्दी | सिर की चोट: घर पर देखभाल
 डॉक्टर ने आपकी जाँच कर ली है और आप घर जा सकते हैं। 24 घंटे तक कोई आपके साथ रहे।
 
 - आराम करें। कुछ दिन हल्का सिरदर्द, थकान और ध्यान न लगना आम बात है।
@@ -124,7 +124,7 @@ The doctors have examined you and it is safe to go home. Someone should stay wit
 - डॉक्टर की इजाज़त तक गाड़ी न चलाएँ और चोट लगने वाले खेल न खेलें।
 - तुरंत वापस आएँ अगर: सिरदर्द बढ़ता जाए, बार-बार उल्टी हो, दौरा पड़े, बहुत ज़्यादा नींद आए, उलझन हो, हाथ या पैर कमज़ोर हो, या नाक या कान से साफ़ पानी या खून आए।
 
-# मराठी
+# मराठी | डोक्याची दुखापत: घरी घ्यायची काळजी
 डॉक्टरांनी तुमची तपासणी केली आहे आणि तुम्ही घरी जाऊ शकता. 24 तास कोणीतरी तुमच्यासोबत राहावे.
 
 - विश्रांती घ्या. काही दिवस हलकी डोकेदुखी, थकवा आणि लक्ष न लागणे सामान्य आहे.
@@ -132,7 +132,7 @@ The doctors have examined you and it is safe to go home. Someone should stay wit
 - डॉक्टर सांगेपर्यंत वाहन चालवू नका आणि दुखापत होऊ शकणारे खेळ खेळू नका.
 - लगेच परत या जर: डोकेदुखी वाढत गेली, वारंवार उलटी झाली, झटका आला, खूप जास्त झोप आली, गोंधळ झाला, हात किंवा पाय कमजोर झाला, किंवा नाक वा कानातून स्वच्छ पाणी किंवा रक्त आले.
 
-# ગુજરાતી
+# ગુજરાતી | માથાની ઈજા: ઘરે સંભાળ
 ડૉક્ટરે તમારી તપાસ કરી છે અને તમે ઘરે જઈ શકો છો. 24 કલાક સુધી કોઈ તમારી સાથે રહે.
 
 - આરામ કરો. થોડા દિવસ હળવો માથાનો દુખાવો, થાક અને ધ્યાન ન લાગવું સામાન્ય છે.
@@ -145,7 +145,7 @@ verify: The Hindi, Marathi and Gujarati text needs a check by a clinician who sp
 === pt-disc
 title: Slipped disc and leg pain
 area: Leaflets
-summary: English, Hindi, Marathi and Gujarati: why it hurts, what helps, and the signs that cannot wait.
+summary: Why it hurts, what helps, and the signs that cannot wait.
 keywords: patient education, slipped disc, sciatica, back pain, leaflet, hindi, marathi, gujarati
 protocols: sciatica
 consent: lumbar-discectomy
@@ -153,7 +153,7 @@ specs: ns nl
 ---
 Most people get better without an operation. [ns_greenberg]
 
-# English
+# English | Slipped disc and leg pain
 Between the bones of the back are soft cushions called discs. When one bulges, it can press on a nerve. This gives pain, tingling or numbness down the leg. Most people improve in about 6 weeks without surgery.
 
 - Stay active. Long bed rest makes it worse.
@@ -161,7 +161,7 @@ Between the bones of the back are soft cushions called discs. When one bulges, i
 - Do not lift heavy things or bend forward with straight knees.
 - Come at once if you cannot pass urine, lose control of urine or stool, feel numb between the legs, or if the leg gets weaker.
 
-# हिन्दी
+# हिन्दी | स्लिप डिस्क और पैर का दर्द
 पीठ की हड्डियों के बीच नरम गद्दी होती है, जिसे डिस्क कहते हैं। जब यह बाहर की ओर उभरती है तो नस पर दबाव डाल सकती है। इससे पैर में दर्द, झनझनाहट या सुन्नपन होता है। ज़्यादातर लोग लगभग 6 हफ़्ते में बिना ऑपरेशन के ठीक होने लगते हैं।
 
 - चलते-फिरते रहें। ज़्यादा दिन लेटे रहने से तकलीफ़ बढ़ती है।
@@ -169,7 +169,7 @@ Between the bones of the back are soft cushions called discs. When one bulges, i
 - भारी सामान न उठाएँ और घुटने सीधे रखकर आगे न झुकें।
 - तुरंत आएँ अगर पेशाब न उतरे, पेशाब या शौच पर काबू न रहे, जाँघों के बीच सुन्न हो, या पैर और कमज़ोर हो।
 
-# मराठी
+# मराठी | स्लिप डिस्क आणि पायदुखी
 पाठीच्या हाडांमध्ये मऊ गादी असते, तिला डिस्क म्हणतात. ती बाहेर आली की नसेवर दाब येऊ शकतो. त्यामुळे पायात वेदना, मुंग्या किंवा बधीरपणा येतो. बहुतेक लोक सुमारे 6 आठवड्यांत ऑपरेशनशिवाय बरे होऊ लागतात.
 
 - हालचाल चालू ठेवा. जास्त दिवस झोपून राहिल्याने त्रास वाढतो.
@@ -177,7 +177,7 @@ Between the bones of the back are soft cushions called discs. When one bulges, i
 - जड वस्तू उचलू नका आणि गुडघे सरळ ठेवून पुढे वाकू नका.
 - लघवी होत नसेल, लघवी किंवा शौचावर नियंत्रण राहत नसेल, मांड्यांच्या मध्ये बधीर वाटत असेल किंवा पाय आणखी कमजोर होत असेल, तर लगेच या.
 
-# ગુજરાતી
+# ગુજરાતી | સ્લિપ ડિસ્ક અને પગનો દુખાવો
 પીઠનાં હાડકાં વચ્ચે નરમ ગાદી હોય છે, જેને ડિસ્ક કહે છે. તે બહાર ઊપસે ત્યારે નસ પર દબાણ આવી શકે છે. તેથી પગમાં દુખાવો, ઝણઝણાટી કે બહેરાશ થાય છે. મોટા ભાગના લોકો લગભગ 6 અઠવાડિયામાં ઓપરેશન વગર સારા થવા લાગે છે.
 
 - હલનચલન ચાલુ રાખો. લાંબો સમય સૂઈ રહેવાથી તકલીફ વધે છે.
@@ -190,7 +190,7 @@ verify: The Hindi, Marathi and Gujarati text needs a check by a clinician who sp
 === pt-tumour
 title: Brain tumour: the first talk
 area: Leaflets
-summary: English, Hindi, Marathi and Gujarati: a calm first explanation, before the biopsy result.
+summary: A calm first explanation, before the biopsy result.
 keywords: patient education, brain tumour, leaflet, hindi, marathi, gujarati, गांठ, ગાંઠ
 protocols: neuro-oncology
 consent: craniotomy-tumour, brain-biopsy
@@ -198,7 +198,7 @@ specs: ns nl
 ---
 For the days between the scan and the laboratory result. Do not name a grade or a life expectancy from the scan alone. [ns_greenberg]
 
-# English
+# English | Brain tumour
 The scan shows a lump in the brain. There are many kinds. Some grow slowly and can be cured by surgery. Others need more treatment. We can only be sure after a piece is examined in the laboratory.
 
 - Headache, vomiting, fits or weakness come from the pressure of the lump. Medicine can reduce this.
@@ -206,7 +206,7 @@ The scan shows a lump in the brain. There are many kinds. Some grow slowly and c
 - Bring a family member to each visit. Write down your questions.
 - Come at once for a fit, severe headache, repeated vomiting, sleepiness or new weakness.
 
-# हिन्दी
+# हिन्दी | दिमाग़ की गाँठ
 जाँच में दिमाग़ में एक गाँठ दिखी है। गाँठ कई तरह की होती है। कुछ धीरे बढ़ती हैं और ऑपरेशन से ठीक हो सकती हैं। कुछ में और इलाज लगता है। गाँठ का टुकड़ा लैब में जाँचने के बाद ही पक्का पता चलता है।
 
 - सिरदर्द, उल्टी, दौरे या कमज़ोरी गाँठ के दबाव से होती है। दवा से यह कम हो सकती है।
@@ -214,7 +214,7 @@ The scan shows a lump in the brain. There are many kinds. Some grow slowly and c
 - हर बार परिवार के किसी सदस्य को साथ लाएँ। अपने सवाल लिख लें।
 - दौरा, तेज़ सिरदर्द, बार-बार उल्टी, ज़्यादा नींद या नई कमज़ोरी हो तो तुरंत आएँ।
 
-# मराठी
+# मराठी | मेंदूतील गाठ
 तपासणीत मेंदूत एक गाठ दिसली आहे. गाठी अनेक प्रकारच्या असतात. काही हळू वाढतात आणि ऑपरेशनने बऱ्या होऊ शकतात. काहींना आणखी उपचार लागतात. गाठीचा तुकडा प्रयोगशाळेत तपासल्यावरच नक्की कळते.
 
 - डोकेदुखी, उलटी, झटके किंवा कमजोरी गाठीच्या दाबामुळे होते. औषधाने ती कमी होऊ शकते.
@@ -222,7 +222,7 @@ The scan shows a lump in the brain. There are many kinds. Some grow slowly and c
 - प्रत्येक वेळी घरातील एका व्यक्तीला सोबत आणा. तुमचे प्रश्न लिहून ठेवा.
 - झटका, तीव्र डोकेदुखी, वारंवार उलटी, जास्त झोप किंवा नवीन कमजोरी आल्यास लगेच या.
 
-# ગુજરાતી
+# ગુજરાતી | મગજની ગાંઠ
 તપાસમાં મગજમાં એક ગાંઠ દેખાઈ છે. ગાંઠ ઘણા પ્રકારની હોય છે. કેટલીક ધીમે વધે છે અને ઓપરેશનથી મટી શકે છે. કેટલીકમાં વધુ સારવાર જોઈએ. ગાંઠનો ટુકડો લેબમાં તપાસ્યા પછી જ ચોક્કસ ખબર પડે છે.
 
 - માથાનો દુખાવો, ઊલટી, ખેંચ કે નબળાઈ ગાંઠના દબાણથી થાય છે. દવાથી તે ઓછી થઈ શકે છે.
