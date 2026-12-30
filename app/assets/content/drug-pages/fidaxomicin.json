@@ -1,0 +1,99 @@
+{
+ "summary": "Fidaxomicin treats Clostridioides difficile diarrhoea and nothing else, because almost none of it leaves the gut. It cures as often as oral vancomycin, but the diarrhoea comes back less often. The 2021 IDSA and SHEA update suggests it first, with oral vancomycin as an accepted alternative. Cost and supply usually decide, so check that your hospital can get it.",
+ "adult": [
+  {
+   "for": "Clostridioides difficile infection, first episode or recurrence",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "200 mg twice a day for 10 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Recurrence, extended-pulsed course",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "200 mg twice a day on days 1 to 5",
+      "No dose on day 6",
+      "Then 200 mg once every other day on days 7 to 25"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Clostridioides difficile infection, 6 months and older",
+   "routes": [
+    {
+     "route": "Oral, twice a day for 10 days",
+     "lines": [
+      "4 to under 7 kg: 80 mg a dose",
+      "7 to under 9 kg: 120 mg a dose",
+      "9 to under 12.5 kg: 160 mg a dose",
+      "12.5 kg and over: 200 mg a dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No change is needed."
+ ],
+ "hepatic": [
+  "It has not been studied in liver disease. The US label expects little effect; the EU label advises care in moderate to severe disease."
+ ],
+ "pregnancy": [
+  "There are few data in people. Animal studies showed no harm."
+ ],
+ "lactation": [
+  "It is not known whether it passes into milk. Very little is absorbed."
+ ],
+ "moa": "It binds bacterial RNA polymerase and stops RNA synthesis, which kills C. difficile. The effect lasts 6 to 10 hours after the drug has gone. It has little action on most other gut bacteria.",
+ "adverse": {
+  "common": [
+   "Nausea (11%) and vomiting (7%) may occur.",
+   "Abdominal pain (6%) may occur."
+  ],
+  "serious": [
+   "Gut bleeding was reported in 4%, against 2% with vancomycin.",
+   "Anaemia or neutropenia can occur (about 2% each).",
+   "Allergy with rash, breathlessness or angioedema can occur."
+  ]
+ },
+ "interactions": [
+  "Ciclosporin raises its level about twofold. The US label advises no dose change.",
+  "Digoxin, warfarin, midazolam and omeprazole are not affected."
+ ],
+ "contra": [
+  "Do not give it in allergy to fidaxomicin."
+ ],
+ "cautions": [
+  "Take care in allergy to another macrolide, because some patients reacted to both.",
+  "It does not work for any infection outside the gut."
+ ],
+ "admin": [
+  "Give it with or without food.",
+  "Stop the antibiotic that started the diarrhoea if you can.",
+  "Shake the suspension well. Once made up, keep it in a refrigerator for up to 12 days."
+ ],
+ "monitor": [
+  "Follow stool frequency, fluid balance, white cell count and creatinine."
+ ],
+ "refs": [
+  "r11_dificid",
+  "r11_dificlir",
+  "r11_cdi"
+ ],
+ "check": [
+  "Supply in India could not be confirmed. Ask your pharmacy",
+  "Fulminant disease with ileus or shock was not covered by these trials: guidelines use high-dose oral vancomycin with IV metronidazole"
+ ],
+ "boxed": [],
+ "paeds_note": ""
+}

@@ -41,6 +41,8 @@
     notes: '<path d="M8 4h8v3H8z"/><path d="M7 5.5H5V21h14V5.5h-2"/><path d="M8 11h8M8 15h8M8 19h4"/>',
     grid: '<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>',
     eye: '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+    check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+    calendar: '<rect x="4" y="5.5" width="16" height="15" rx="2.5"/><path d="M4 10.5h16M8.5 3v4M15.5 3v4"/>',
     clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
     info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.6v.2"/>',
     warning: '<path d="M12 3.5l9.5 16.5h-19z"/><path d="M12 10v4.5M12 17.3v.2"/>',
@@ -594,7 +596,7 @@
     var bare = t.cols.every(function (c) { return !c; });
     return '<figure class="art-table' + (bare ? " is-bare" : "") + (stack ? ' is-stack" style="--lab:' + lab.toFixed(1) + 'rem' : "") + '"><figcaption>' + Glue(esc(t.title), Cite(t.src, o.order, o.sources)) + '</figcaption><div class="table-scroll"><table><thead><tr>' +
       t.cols.map(function (c) { return '<th scope="col">' + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
-      t.rows.map(function (r) { return "<tr>" + r.map(function (c, i) { return i ? '<td data-label="' + esc(t.cols[i]) + '">' + o.cell(units(c)) + "</td>" : '<th scope="row">' + o.cell(units(c), true) + "</th>"; }).join("") + "</tr>"; }).join("") +
+      t.rows.map(function (r) { return "<tr>" + r.map(function (c, i) { return i ? '<td data-label="' + esc(t.cols[i]) + '"><span class="td-v">' + o.cell(units(c)) + "</span></td>" : '<th scope="row">' + o.cell(units(c), true) + "</th>"; }).join("") + "</tr>"; }).join("") +
       "</tbody></table></div>" + (t.note ? '<p class="art-note">' + esc(t.note) + "</p>" : "") + "</figure>";
   }
   function Article(o) {
@@ -617,6 +619,32 @@
   function ArticleJumps(body) {
     var n = 0, items = body.filter(function (b) { return b.h; }).map(function (b) { return { id: "art-" + (++n), html: esc(b.h) }; });
     return items.length > 2 ? JumpBar(items, false) : "";
+  }
+  /* A date or time that can be picked or set to now (v0.46.1). The phone's own picker opens when the button is tapped.
+     WhenField({kind: "datetime" | "date" | "time", value, label, attrs}); the value is the input's own ("2026-12-31T00:53"). */
+  var MON = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+  function whenText(v) {
+    var m = /^(?:(\d{4})-(\d\d)-(\d\d))?T?(\d\d:\d\d)?/.exec(v || ""); if (!m) return "";
+    return [m[1] ? +m[3] + " " + MON[m[2] - 1] + " " + m[1] : "", m[4] || ""].filter(Boolean).join(", ");
+  }
+  function whenNow(kind) {
+    var d = new Date(), p = function (n) { return ("0" + n).slice(-2); }, day = d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate()), t = p(d.getHours()) + ":" + p(d.getMinutes());
+    return kind === "date" ? day : kind === "time" ? t : day + "T" + t;
+  }
+  var WHEN = { datetime: ["Pick date and time", "Now", "datetime-local"], date: ["Pick a date", "Today", "date"], time: ["Pick a time", "Now", "time"] };
+  function WhenField(o) {
+    var k = WHEN[o.kind], tx = whenText(o.value);
+    return '<div class="when" data-when="' + o.kind + '"><span class="when-b' + (tx ? " has-v" : "") + '">' + icon(o.kind === "time" ? "clock" : "calendar") + '<span class="when-v">' + esc(tx || (o.empty || k[0])) + '</span><input type="' + k[2] + '" aria-label="' + esc(o.label || k[0]) + '" value="' + esc(o.value || "") + '"' + (o.attrs || "") + '></span><button type="button" class="when-now" data-when-now aria-label="' + esc((o.label ? o.label + ": " : "") + (o.kind === "date" ? "today" : "the time now")) + '">' + k[1] + "</button></div>";
+  }
+  if (typeof document !== "undefined") {
+    document.addEventListener("click", function (ev) {
+      var b = ev.target.closest && ev.target.closest("[data-when-now]"); if (!b) return;
+      var w = b.closest(".when"), i = w.querySelector("input"); i.value = whenNow(w.dataset.when); i.dispatchEvent(new Event("input", { bubbles: true }));
+    });
+    document.addEventListener("input", function (ev) {
+      var w = ev.target.closest && ev.target.closest(".when"); if (!w) return;
+      var tx = whenText(ev.target.value); w.querySelector(".when-v").textContent = tx || WHEN[w.dataset.when][0]; w.querySelector(".when-b").classList.toggle("has-v", !!tx);
+    }, true);
   }
   /** All the words of an article, for search. */
   function articleText(body) {
@@ -645,7 +673,7 @@
     } catch (e) { cleanup(); return false; }
     return true;
   }
-  global.UI = { printHTML: printHTML, Article: Article, ArticleJumps: ArticleJumps, articleText: articleText, units: units, esc: esc, refreshSegs: refreshSegs, copyText: copyText, shareText: shareText, icon: icon, stateIcon: stateIcon, TONE_LABEL: TONE_LABEL,
+  global.UI = { WhenField: WhenField, whenText: whenText, printHTML: printHTML, Article: Article, ArticleJumps: ArticleJumps, articleText: articleText, units: units, esc: esc, refreshSegs: refreshSegs, copyText: copyText, shareText: shareText, icon: icon, stateIcon: stateIcon, TONE_LABEL: TONE_LABEL,
     AppBar: AppBar, IconButton: IconButton, BottomNavigation: BottomNavigation, SearchBar: SearchBar, StatusBadge: StatusBadge,
     ScoreCard: ScoreCard, CardList: CardList, ScaleMeter: ScaleMeter, Collapsible: Collapsible, InsightCard: InsightCard, InsightSection: InsightSection, StateCard: StateCard, INSIGHT_TYPES: INSIGHT_TYPES, CategoryCard: CategoryCard, ResultCard: ResultCard, SectionCard: SectionCard,
     PrimaryButton: PrimaryButton, SecondaryButton: SecondaryButton, Toggle: Toggle, Segmented: Segmented,

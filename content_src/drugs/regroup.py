@@ -4,7 +4,7 @@ replaced by their real classes. A drug named here leaves the family its batch ga
 
 CLASSES = [
     # antimicrobials
-    ("penicillins", "Penicillins", ["benzylpenicillin", "ampicillin", "cloxacillin", "flucloxacillin", "co-amoxiclav", "piperacillin-tazobactam"]),
+    ("penicillins", "Penicillins", ["benzylpenicillin", "ampicillin", "ampicillin-sulbactam", "cloxacillin", "flucloxacillin", "co-amoxiclav", "piperacillin-tazobactam"]),
     ("cephalosporins", "Cephalosporins", ["cefazolin", "cefuroxime", "ceftriaxone", "cefotaxime", "ceftazidime", "ceftazidime-avibactam", "cefoperazone-sulbactam", "cefepime"]),
     ("carbapenems", "Carbapenems and monobactams", ["meropenem", "imipenem", "ertapenem", "aztreonam"]),
     ("gram_positive", "Glycopeptides, oxazolidinones and lipopeptides", ["vancomycin", "teicoplanin", "linezolid", "daptomycin"]),
@@ -13,7 +13,7 @@ CLASSES = [
     ("macrolides", "Macrolides and lincosamides", ["azithromycin", "erythromycin", "clindamycin"]),
     ("tetracyclines", "Tetracyclines and glycylcyclines", ["doxycycline", "minocycline", "tigecycline"]),
     ("quinolones", "Fluoroquinolones", ["ciprofloxacin", "levofloxacin"]),
-    ("other_antibacterials", "Other antibacterials", ["metronidazole", "co-trimoxazole", "chloramphenicol", "fosfomycin", "sulfadiazine", "rifaximin"]),
+    ("other_antibacterials", "Other antibacterials", ["metronidazole", "co-trimoxazole", "chloramphenicol", "fosfomycin", "sulfadiazine", "rifaximin", "fidaxomicin"]),
     ("antifungals", "Antifungals", ["amphotericin-b-liposomal", "amphotericin-b", "flucytosine", "fluconazole", "voriconazole", "posaconazole", "caspofungin"]),
     ("antivirals", "Antivirals", ["aciclovir", "valaciclovir", "ganciclovir", "foscarnet"]),
     # what "supportive care" really held

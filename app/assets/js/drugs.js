@@ -52,6 +52,7 @@
       var at = m.index + m[1].length;
       if (!id || id === self || LINKED[id]) continue;
       if (/^[\s-]*(V2|receptor|agonist|antagonist)/i.test(text.slice(at + word.length))) continue;   // the body's own hormone, not the medicine
+      if (/(\bfree |radiofrequency, |nitric oxide, )$/i.test(text.slice(0, at))) continue;   // a blood test, an injection into a nerve, the body's own mediator
       LINKED[id] = true;
       out += esc(text.slice(last, at)) + '<a class="xref" href="#/drugs/d/' + esc(id) + '" data-nav>' + esc(word) + "</a>";
       last = at + word.length;
@@ -59,6 +60,11 @@
     return out + esc(text.slice(last));
   }
   function resetLinks() { LINKED = {}; }
+  /** For Library and Exam pages: running text links a medicine once; in a table every row links its own. Null until the drug data is loaded. */
+  function linker() {
+    if (!DATA) return null; resetLinks();
+    return { link: function (x) { return lk(x); }, cell: function (x) { var was = LINKED; LINKED = {}; var h = lk(x); for (var k in was) LINKED[k] = true; return h; } };
+  }
   /* ---------------- shared pieces ---------------- */
   var ALERT_LABEL = { high_alert: "High-alert medicine", lasa: "Look-alike name", route: "Wrong-route danger", boxed: "Boxed warning", pregnancy: "Pregnancy risk", dose_unit: "Dose-unit confusion" };
   function alertChips(m) {
@@ -454,7 +460,7 @@
   function consentName(id) { return NAMES.consent[id] || id.replace(/-/g, " "); }
   function setNames(kind, map) { NAMES[kind] = map || {}; }
 
-  global.Drugs = { loadPage: loadPage, page: page, acc: acc, azBody: azBody, urgentGrid: urgentGrid, urgent: URGENT, topicShort: topicShort, rankDrugs: rankDrugs, rankTopics: rankTopics, rowFor: rowFor, toolCard: toolCard, setNames: setNames, drugBody: drugBody, matchDrugs: matchDrugs, drugCard: drugCard, load: load, match: match, card: card,
+  global.Drugs = { linker: linker, loadPage: loadPage, page: page, acc: acc, azBody: azBody, urgentGrid: urgentGrid, urgent: URGENT, topicShort: topicShort, rankDrugs: rankDrugs, rankTopics: rankTopics, rowFor: rowFor, toolCard: toolCard, setNames: setNames, drugBody: drugBody, matchDrugs: matchDrugs, drugCard: drugCard, load: load, match: match, card: card,
     data: function () { return DATA; }, protocolsBody: protocolsBody, monographsBody: monographsBody, toolPage: toolPage,
     topicBody: topicBody, familyBody: familyBody, renderSearch: renderSearch, toolCount: function () { return Object.keys(TOOLS).length; }, titles: { protocols: PROTOCOLS, monographs: MONOGRAPHS }, _lk: lk };
 })(window);

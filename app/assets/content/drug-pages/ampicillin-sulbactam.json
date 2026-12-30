@@ -1,0 +1,110 @@
+{
+ "summary": "Ampicillin-sulbactam covers streptococci, enterococcus, sensitive staphylococci, many gut Gram-negatives and anaerobes. Its special use is Acinetobacter: sulbactam itself kills it, but only at doses well above the label. For a resistant strain it is given with a second active drug. In meningitis the evidence is only case reports, so involve microbiology.",
+ "adult": [
+  {
+   "for": "Skin, abdominal or gynaecological infection",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "1.5 to 3 g of the combination every 6 hours",
+      "No more than 4 g of sulbactam a day, which is 12 g of the combination"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Carbapenem-resistant Acinetobacter (off-label high dose, with a second drug)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "9 g of the combination every 8 hours, each over 4 hours",
+      "Or 27 g over 24 hours as a continuous infusion",
+      "Mild infection with a sensitive strain: 3 g every 4 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Skin infection, 1 year and older",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "300 mg/kg a day of the combination, divided every 6 hours, up to 12 g a day",
+      "40 kg and over: use the adult dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "The label covers skin infection only, for no more than 14 days as a routine. IM use is not established.",
+ "renal": [
+  "These are label doses. There is no agreed adjustment for the high-dose regimen.",
+  "CrCl 30 mL/min or more: 1.5 to 3 g every 6 to 8 hours",
+  "CrCl 15 to 29 mL/min: 1.5 to 3 g every 12 hours",
+  "CrCl 5 to 14 mL/min: 1.5 to 3 g every 24 hours"
+ ],
+ "hepatic": [
+  "Follow liver tests in liver disease.",
+  "Do not use it if it caused jaundice or liver injury before."
+ ],
+ "pregnancy": [
+  "Animal studies showed no harm. Use it when it is clearly needed."
+ ],
+ "lactation": [
+  "Small amounts pass into milk, so use it with caution."
+ ],
+ "moa": "Ampicillin blocks bacterial cell wall synthesis. Sulbactam protects it from many beta-lactamases, and in Acinetobacter it also binds penicillin-binding proteins 1 and 3 and kills the organism itself.",
+ "adverse": {
+  "common": [
+   "The IM injection hurts (16%).",
+   "Diarrhoea (3%) and vein irritation (3%) may occur.",
+   "Rash (under 2%) may occur."
+  ],
+  "serious": [
+   "Anaphylaxis can occur.",
+   "Hepatitis or cholestatic jaundice can occur, rarely fatal.",
+   "Severe skin reactions can occur.",
+   "Clostridioides difficile colitis can follow, up to two months later.",
+   "Seizures can occur when levels are high, mostly in kidney failure."
+  ]
+ },
+ "interactions": [
+  "Probenecid raises its levels.",
+  "Allopurinol makes an ampicillin rash more likely.",
+  "Aminoglycosides are inactivated if mixed in the same bag or line. Give them separately."
+ ],
+ "contra": [
+  "Do not give it after anaphylaxis or Stevens-Johnson syndrome with any beta-lactam.",
+  "Do not give it if it caused jaundice or liver injury before."
+ ],
+ "cautions": [
+  "Avoid it in infectious mononucleosis, because a rash is very likely.",
+  "Each 3 g holds about 230 mg (10 mmol) of sodium, so the high dose gives about 90 mmol a day."
+ ],
+ "admin": [
+  "Inject it slowly over at least 10 to 15 minutes, or infuse it in 50 to 100 mL over 15 to 30 minutes.",
+  "Give each 9 g high dose over 4 hours.",
+  "In 5% glucose it lasts only 2 hours at room temperature, so use saline for long infusions."
+ ],
+ "monitor": [
+  "Follow kidney function, sodium, liver tests and blood count on long or high-dose courses.",
+  "Ask the laboratory for the MIC when treating Acinetobacter."
+ ],
+ "refs": [
+  "r11_unasyn",
+  "r11_idsa_amr",
+  "r11_sulbactam",
+  "r11_crab_csf"
+ ],
+ "check": [
+  "The high dose is above the licensed sulbactam limit of 4 g a day",
+  "Sulbactam-durlobactam is preferred by IDSA for resistant Acinetobacter where it is sold",
+  "Read the high-dose figures again in the current IDSA guidance before use"
+ ],
+ "boxed": []
+}

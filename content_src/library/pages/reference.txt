@@ -4,7 +4,7 @@ area: Antibiotics
 summary: The germ is known or suspected: which drugs usually cover it, and which do not. Culture results always win.
 keywords: antibiotic spectrum, spectrum chart, organism, mrsa, mssa, pseudomonas, acinetobacter, klebsiella, esbl, enterococcus, anaerobes, listeria, coverage
 protocols: meningitis, brain-abscess, spinal-infection, prophylaxis, vancomycin-levels
-drugs: vancomycin, meropenem, ceftriaxone, cloxacillin, linezolid, colistin
+drugs: vancomycin, meropenem, ceftriaxone, cloxacillin, linezolid, colistin, ampicillin-sulbactam, fidaxomicin
 exam: nc-meningitis-ventriculitis-icu, ns-brain-abscess
 library: lab-spectrum-drug, lab-values
 specs: ns nl cc
@@ -16,8 +16,8 @@ Table: Gram-positive [lib_harrison,lib_icmr]
 | MSSA | Cloxacillin, cefazolin | Vancomycin is weaker than these |
 | MRSA | Vancomycin, teicoplanin, linezolid, daptomycin (not for lung) | All ordinary beta-lactams |
 | Coagulase-negative staphylococci | Vancomycin, linezolid | Beta-lactams, unless tested |
-| Pneumococcus | Ceftriaxone; add vancomycin in meningitis until tested | Penicillin, until tested |
-| Streptococci | Penicillin, ampicillin, ceftriaxone | Aminoglycosides alone |
+| Pneumococcus | Ceftriaxone; add vancomycin in meningitis until tested | Benzylpenicillin, until tested |
+| Streptococci | Benzylpenicillin, ampicillin, ceftriaxone | Aminoglycosides alone |
 | Enterococcus faecalis | Ampicillin, vancomycin | All cephalosporins |
 | Enterococcus faecium | Vancomycin; linezolid if resistant | Ampicillin, cephalosporins |
 | Listeria | Ampicillin, co-trimoxazole | All cephalosporins |
@@ -25,14 +25,14 @@ Table: Gram-positive [lib_harrison,lib_icmr]
 
 Table: Gram-negative [lib_harrison,lib_idsa_amr]
 | Organism | Usually active | Do not rely on |
-| Meningococcus | Ceftriaxone, penicillin | |
+| Meningococcus | Ceftriaxone, benzylpenicillin | |
 | Haemophilus influenzae | Ceftriaxone, amoxicillin-clavulanate | Ampicillin, until tested |
 | E. coli, Klebsiella (sensitive) | Ceftriaxone, piperacillin-tazobactam | Ampicillin. Klebsiella is always resistant |
 | ESBL producers | Meropenem | Cephalosporins; piperacillin-tazobactam in serious infection |
 | Enterobacter cloacae | Cefepime, meropenem | Ceftriaxone, which can fail during treatment |
 | Carbapenem-resistant Enterobacterales | Ceftazidime-avibactam, with aztreonam for NDM; colistin when nothing else will do | Meropenem |
 | Pseudomonas | Ceftazidime, cefepime, piperacillin-tazobactam, meropenem, amikacin | Ceftriaxone, ertapenem |
-| Acinetobacter | Sulbactam in high dose, colistin, meropenem if tested sensitive | Ceftriaxone, ertapenem |
+| Acinetobacter | High-dose ampicillin-sulbactam with a second drug, colistin, meropenem if tested sensitive | Ceftriaxone, ertapenem |
 | Stenotrophomonas | Co-trimoxazole, levofloxacin | Meropenem |
 
 Table: Others [lib_harrison]

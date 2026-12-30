@@ -27,7 +27,7 @@ Medicines, with last dose of blood thinner:
 Allergies: [none known]
 Tobacco, alcohol:
 # General examination
-Pulse, BP, SpO2, temperature, respiratory rate:
+Vitals:
 Airway and breathing: [own airway | oxygen | intubated and ventilated]
 Glucose:
 Scalp, spine, other injuries:
@@ -70,10 +70,11 @@ Diagnosis and operation:
 Complaints: [none | headache | vomiting | pain | fever | weakness]
 Overnight events:
 # Objective
-Pulse, BP, SpO2, temperature:
+Vitals:
 Intake and output:
 GCS:
 Pupils: [equal and reacting | unequal | not reacting]
+Defect, if the bone is off: [soft | full | tense | other]
 Power: [unchanged | better | worse]
 New deficit: [none]
 Wound: [clean and dry | soaked | swollen | CSF leak]
@@ -104,10 +105,12 @@ Events in the last 24 hours:
 GCS, and whether sedated:
 Sedation and analgesia, with rates:
 Pupils: [equal and reacting | unequal | not reacting]
+Defect, if the bone is off: [soft | full | tense | other]
 Motor:
 Seizures or EEG:
 ICP and CPP:
-EVD: [none | open | clamped] level, output and colour:
+EVD: [none | open | clamped]
+Drain: [none | in place | removed]
 Last CT:
 # Respiratory
 Airway: [own | endotracheal tube | tracheostomy]
@@ -115,14 +118,18 @@ Mode, FiO2, PEEP, rate:
 Blood gas:
 Chest:
 # Cardiovascular
-Rhythm, BP, MAP target:
+BP and MAP:
+Rhythm:
+MAP target:
 Vasopressor and rate:
 # Fluids, kidneys, metabolic
-Balance and urine output:
+Fluid balance:
+Urine output:
 Sodium, potassium, creatinine:
 Glucose:
 # Infection
-Temperature, WBC, cultures:
+Temperature:
+WBC, cultures:
 Antibiotics and day:
 Lines and days:
 # Gut, blood, skin
@@ -147,11 +154,13 @@ Anaesthesia: [extubated | kept ventilated]
 # On arrival
 GCS now, and before surgery:
 Pupils: [equal and reacting | unequal | not reacting]
+Defect, if the bone is off: [soft | full | tense | other]
 Limb movement: [all four as before | new weakness]
 New deficit: [none]
-Pulse, BP, SpO2, temperature:
+Vitals:
 Pain:
-Wound and drain:
+Wound: [clean and dry | soaked | swollen | CSF leak]
+Drain: [none | in place | removed]
 Urine output:
 # Orders
 Observations every:
@@ -191,7 +200,8 @@ Monitoring: [none | stable | changed]
 Haemostasis:
 Dural closure: [watertight | graft | left open]
 Bone flap: [fixed | left out]
-Drain and closure:
+Closure:
+Drain: [none | in place]
 # End of operation
 Specimens sent:
 Blood loss and transfusion:
@@ -228,7 +238,8 @@ Haemostasis:
 Dura: [closed | duroplasty | hitched]
 Bone flap: [replaced | in abdomen | in bone bank | discarded]
 ICP monitor or EVD:
-Drain and closure:
+Closure:
+Drain: [none | in place]
 # End of operation
 Blood loss and transfusion:
 Complications: [none]
@@ -254,7 +265,7 @@ Dura opened, fluid: [dark, under pressure | mixed | clear]
 Irrigation until clear:
 Membranes:
 Brain expansion: [good | partial | poor]
-Drain: [subdural | subgaleal | none]
+Drain: [none | in place]
 Closure:
 # End of operation
 Specimen: [none | fluid | membrane]
@@ -309,7 +320,8 @@ Cord and roots at the end: [free]
 Implant, type and size:
 Plate and screws:
 Final X-ray: [satisfactory]
-Haemostasis, drain and closure:
+Haemostasis and closure:
+Drain: [none | in place]
 # End of operation
 Monitoring: [none | stable | changed]
 Dural tear: [none | repaired]
@@ -338,7 +350,8 @@ Root found: [compressed | swollen | adherent]
 Disc: [contained | extruded | sequestrated]
 Root at the end: [free and mobile]
 Dural tear: [none | repaired]
-Haemostasis, drain and closure:
+Haemostasis and closure:
+Drain: [none | in place]
 # End of operation
 Blood loss:
 Specimen:
@@ -367,7 +380,8 @@ Reduction and rods:
 Bone graft:
 Interbody device:
 Final X-ray: [satisfactory]
-Haemostasis, drain and closure:
+Haemostasis and closure:
+Drain: [none | in place]
 # End of operation
 Monitoring: [none | stable | changed]
 Dural tear: [none | repaired]
@@ -580,7 +594,8 @@ Patient, age, sex, ward and bed:
 What we would like you to do or answer:
 # Background
 Diagnosis and operation:
-Current state, with GCS and vitals:
+Current state, with GCS:
+Vitals:
 Relevant history and medicines:
 Blood thinner and last dose:
 Relevant results:
@@ -602,13 +617,16 @@ Diagnosis, operation and day:
 # State now
 GCS, pupils, motor:
 Sedation and rates:
-ICP, CPP and EVD level:
+ICP and CPP:
+EVD level:
 Airway and ventilator:
 BP target and vasopressor:
 Sodium and fluid plan:
 Glucose:
-Temperature, cultures, antibiotic day:
-Lines and drains:
+Temperature:
+Cultures, antibiotic day:
+Lines:
+Drain: [none | in place | removed]
 DVT prevention: [mechanical | medicine | on hold]
 Feeding:
 # To do this shift
@@ -635,7 +653,8 @@ Illness severity: [stable | watch closely | unstable]
 Situation, in one line:
 Background, operation and day:
 GCS and deficit now: [unchanged from morning | changed]
-Wound, drain, catheter:
+Wound and catheter:
+Drain: [none | in place | removed]
 Blood thinner and DVT plan:
 To do overnight:
 Results to chase:

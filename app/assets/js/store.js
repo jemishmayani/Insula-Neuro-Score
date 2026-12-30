@@ -37,6 +37,7 @@
       urgent: URGENT.map(function (u) { return { id: u.id, n: u.n, g: u.g }; }),
       pageNotes: {},            // personal notes on reference pages: { "t:status": {t: text, at, n: page name} }
       docTemplates: {},         // document templates the user has changed: { "admission": text }
+      timerBuzz: true,          // vibrate when a timer reaches its next mark
       timers: [],               // running timers: [{id, p: preset id, start, held}] (no typed text)
       consentLang: "en",        // language for consent wording (a code from content/consent.json)
       consentLangsOff: [],      // consent languages switched off in Settings (codes); at least one stays on
@@ -90,6 +91,7 @@
     if (raw.docTemplates && typeof raw.docTemplates === "object") Object.keys(raw.docTemplates).slice(0, 60).forEach(function (k) {
       var v = raw.docTemplates[k]; if (/^[a-z0-9-]{1,40}$/.test(k) && typeof v === "string" && v.trim()) s.docTemplates[k] = v.slice(0, 12000);
     });
+    if (typeof raw.timerBuzz === "boolean") s.timerBuzz = raw.timerBuzz;
     if (Array.isArray(raw.timers)) s.timers = raw.timers.filter(function (t) { return t && typeof t.id === "string" && /^[a-z0-9-]{1,40}$/.test(t.id) && typeof t.p === "string" && /^[a-z0-9-]{1,40}$/.test(t.p) && typeof t.start === "number" && isFinite(t.start); })
       .slice(0, 6).map(function (t) { return { id: t.id, p: t.p, start: t.start, held: typeof t.held === "number" && isFinite(t.held) ? t.held : null }; });
     if (Array.isArray(raw.homeSections)) {

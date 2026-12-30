@@ -34,6 +34,42 @@ Table: Bedside tests [lib_dejong]
 - Ignoring the left side points to the right parietal lobe.
 - Apathy or disinhibition with fair test scores suggests a frontal lesion, such as a meningioma.
 
+# What each test rests on
+The upper pons and midbrain keep the cortex awake through the thalamus. Attention is built on top of that, mainly by the right frontal and parietal lobes. Memory, language and reasoning need both. This is why the order of testing matters: a fault low in the chain makes everything above it look broken. [lib_dejong]
+
+Table: Kinds of memory [lib_dejong,nl_adams]
+| Kind | Example | Depends on |
+| Working | Holding a phone number while dialling | Frontal lobes, attention |
+| Episodic | What you ate this morning | Hippocampus, fornix, mamillary bodies, thalamus |
+| Semantic | What a camel is | Front of the temporal lobes |
+| Procedural | Riding a bicycle | Basal ganglia, cerebellum |
+
+- If a lost word comes back with a hint, it was stored but not found. That is a frontal or deep white matter pattern. If no hint helps, it was never stored, which points to the hippocampus.
+- The left hemisphere carries language in about 95% of right-handed people and in most left-handed people.
+
+# The frontal lobes
+Table: Three frontal syndromes [lib_dejong,nl_adams]
+| Part | Change | What the family says |
+| Outer surface | Poor planning, few words, gets stuck on one answer | "He cannot organise anything" |
+| Under surface | Disinhibited, tactless, poor judgement | "He is a different person" |
+| Inner surface | Apathy, little speech; on both sides, akinetic mutism | "He just sits there" |
+
+# Delirium, dementia or depression
+Table: Three conditions that look alike [lib_harrison]
+| | Delirium | Dementia | Depression |
+| Start | Hours to days | Months to years | Weeks |
+| Course | Up and down in a day | Slowly worse | Steady |
+| Alertness | Changed | Normal until late | Normal |
+| Attention | Poor | Fair at first | Fair, little effort |
+| Typical answer | Rambling | Wrong, or near miss | "I don't know" |
+
+They often exist together. A person with dementia who becomes suddenly worse has delirium until a cause is ruled out.
+
+# Neglect and apraxia
+- Neglect is a loss of attention, not of sight. The patient with a field defect turns the head to make up for it. The patient with neglect does not know anything is missing.
+- The right parietal lobe attends to both sides of space, and the left only to the right side. Neglect is therefore worse and lasts longer after a right-sided lesion.
+- In ideomotor apraxia the patient understands but makes the wrong movement to command, and may do it normally without thinking. In ideational apraxia the order of steps is lost, such as in making tea.
+
 # Common mistakes
 - Calling aphasia confusion. If the words are wrong but behaviour is sensible, test language first.
 - Recording "oriented" after asking only the name.
@@ -78,6 +114,36 @@ Table: Aphasia types [lib_dejong,nl_adams]
 - Quiet, flat and fast: parkinsonism.
 - Useful sounds: "pa" for lips (VII), "ta" for tongue tip (XII), "ka" for palate and tongue base (IX and X).
 
+# The language network
+Language is a network around the left Sylvian fissure, not two spots. An upper route, the arcuate fasciculus, turns sound into speech. A lower route, through the front and depth of the temporal lobe, links words to meaning. Repetition uses the upper route, which is why it is the most useful test for localising. [nl_adams]
+
+- If repetition is lost, the lesion is beside the Sylvian fissure.
+- If repetition is kept, the lesion lies around the edge of the network, often in a border zone between arteries after low blood pressure or carotid disease.
+
+Table: Artery and aphasia [nl_adams]
+| Artery | Usual aphasia | With it |
+| Upper division of the left middle cerebral | Broca | Weak right face and arm |
+| Lower division | Wernicke | Right upper quarter field loss, little weakness |
+| Main stem | Global | Dense right weakness, field loss, gaze to the left |
+| Border zone in front | Transcortical motor | Leg and shoulder weakness |
+| Left posterior cerebral | Reading lost, writing kept | Right field loss |
+
+# Errors of words
+Table: Naming the error [lib_dejong]
+| Error | Example | Suggests |
+| Wrong sound | "Tevilision" for television | Upper route, conduction aphasia |
+| Wrong meaning | "Fork" for spoon | Lower route |
+| Invented word | "Blick" for pen | Wernicke aphasia |
+| Same word again | Answers every question with "pen" | Frontal, or large lesion |
+
+These same errors are listened for in awake surgery. Wrong sounds on stimulation warn of the upper route, and wrong meanings warn of the lower route. Stopping of speech is seen over the lower motor cortex and the premotor area.
+
+# Things that are not aphasia
+- Mutism with normal writing is a loss of articulation from a small lesion of the lower motor cortex. It recovers well.
+- Flat speech without tune or feeling can follow a right hemisphere lesion.
+- A deep left lesion, in the thalamus or basal ganglia, can cause a changing aphasia with good repetition.
+- Most recovery comes in the first three months, and understanding recovers better than fluency.
+
 # Common mistakes
 - Missing Wernicke aphasia because the patient talks freely, and calling it psychosis.
 - Giving commands with a gesture, which tests vision and not language.
@@ -113,6 +179,33 @@ Table: Optic nerve and disc [lib_liu]
 | Pale disc on one side, swollen on the other, with loss of smell | Subfrontal tumour (Foster Kennedy) |
 
 ! In anyone over 50 with new visual loss, ask about jaw pain, scalp tenderness and headache, and check ESR and CRP the same day for giant cell arteritis.
+
+# Smell
+Olfactory fibres pass through the cribriform plate to the bulb, which lies under the frontal lobe. They tear when the brain moves in a head injury, even without a fracture. Smell reaches the cortex without passing through the thalamus first, and both sides receive it, so a lesion within the brain seldom causes complete loss. [lib_dejong]
+
+# The optic nerve is part of the brain
+- It is a tract of about one million fibres with a covering of all three meninges. The fluid space around it opens into the space around the brain. This is how raised pressure reaches the disc.
+- It is about 5 cm long: a short part in the eye, about 3 cm in the orbit with slack for movement, a tight part in the bony canal, and about 1 cm inside the skull.
+- The canal is the weak point. A small swelling, fracture or meningioma there can take the sight while the disc looks normal.
+- Fibres from the macula carry sharp vision and colour, and suffer first in most optic nerve diseases. This is why colour fades before acuity.
+
+# Papilloedema
+High pressure slows the flow of material along the nerve fibres at the disc. The fibres swell, and the vessels leak later. It usually takes days to appear, so a normal disc does not rule out a sudden rise in pressure. A disc that is already pale cannot swell. [lib_liu]
+
+Table: Grade of disc swelling (Frisén) [lib_liu]
+| Grade | What you see |
+| 0 | Normal |
+| 1 | C-shaped grey halo, outer edge still clear |
+| 2 | Halo all the way round |
+| 3 | A main vessel is hidden as it leaves the disc |
+| 4 | A main vessel is hidden on the disc itself |
+| 5 | All vessels on the disc are hidden |
+
+- Vision is lost from the edge inwards, so acuity stays normal until late. Follow fields and not only acuity.
+- Brief greying of vision on standing or bending is typical, and means that the nerve is at risk.
+
+# The relative afferent defect
+Each eye drives both pupils equally. If one optic nerve carries less light, both pupils widen when the torch moves to that eye. The two pupils stay the same size, so unequal pupils are never explained by an optic nerve lesion alone. Cataract does not cause a relative defect.
 
 # Common mistakes
 - Testing both eyes together.
@@ -152,6 +245,44 @@ Table: Ocular motor nerve palsies [lib_liu]
 - Both sixth nerves: raised pressure, or meningeal disease.
 - Any pattern that varies through the day, with normal pupils: myasthenia.
 
+# The six muscles
+Table: Where each muscle is tested [lib_liu]
+| Muscle | Nerve | Ask the eye to look |
+| Lateral rectus | VI | Out |
+| Medial rectus | III | In |
+| Superior rectus | III | Out, then up |
+| Inferior rectus | III | Out, then down |
+| Inferior oblique | III | In, then up |
+| Superior oblique | IV | In, then down |
+
+The third nerve also lifts the lid and narrows the pupil. The sympathetic nerve adds 1 to 2 mm of lid height, so a complete ptosis is never a Horner syndrome.
+
+# The course of each nerve
+- III leaves the front of the midbrain between the posterior cerebral and superior cerebellar arteries. It runs beside the posterior communicating artery and the edge of the tentorium. This explains both the aneurysm and the uncal hernia.
+- Pupil fibres lie on the outside of the third nerve, where pressure reaches them first. Small vessel disease damages the core, so the pupil is often spared.
+- IV is the thinnest nerve, the only one that leaves from the back of the brainstem, and it crosses. It has the longest course inside the skull, so head injury damages it easily, often on both sides.
+- VI climbs the clivus and turns sharply under a ligament at the petrous tip. It is stretched when the brain sinks or the pressure rises. In the cavernous sinus it lies free beside the carotid artery, so it fails first there.
+
+# Finding a fourth nerve palsy
+Table: Three steps [lib_liu]
+| Step | Ask | Fourth nerve palsy |
+| 1 | Which eye sits higher? | The bad eye |
+| 2 | Is it worse on looking left or right? | Worse on looking away from the bad side |
+| 3 | Is it worse on tilting the head left or right? | Worse on tilting to the bad side |
+
+# A third nerve palsy inside the midbrain
+Table: What lies beside the nerve [nl_adams]
+| With the third nerve palsy | Structure | Name |
+| Weak opposite limbs | Cerebral peduncle | Weber |
+| Clumsy opposite limbs | Superior cerebellar peduncle | Claude |
+| Coarse tremor of the opposite limbs | Red nucleus | Benedikt |
+
+# Useful extra rules
+- Double vision that goes when either eye is covered is a problem of alignment. Double vision that stays with one eye covered is in the eye itself.
+- If the lid rises when the eye looks in or down, the nerve has regrown wrongly. This follows pressure or injury, never small vessel disease, so image for a mass.
+- A palsy from small vessel disease usually improves within three months. Look again if it does not.
+- Thyroid eye disease tethers muscles. The eye cannot look up because the muscle below it is tight, and the lid is pulled back, not drooping.
+
 # Common mistakes
 - Trusting the "pupil-sparing" rule when the palsy is partial. Only a complete palsy with a fully normal pupil is likely to be from small vessel disease. [lib_liu]
 - Calling a sixth nerve palsy localising. It can be a false sign of raised pressure.
@@ -190,6 +321,36 @@ Table: Which facial weakness [lib_dejong]
 - Pain or numbness of the face with hearing loss points to the cerebellopontine angle.
 - Facial weakness with a sixth nerve palsy and weakness of the opposite limbs is a pontine lesion.
 - Loss of pain on one side of the face and the other side of the body is a lateral medullary lesion.
+
+# The trigeminal nerve
+Table: Three divisions [lib_dejong]
+| Division | Leaves the skull by | Also carries |
+| V1 | Superior orbital fissure | Cornea, tip of the nose |
+| V2 | Foramen rotundum | Upper teeth, palate |
+| V3 | Foramen ovale | Lower teeth, front of the tongue, chewing muscles |
+
+- Touch ends in the pons. Pain and temperature run down to the upper neck (C2 to C3) before crossing. A lateral medullary lesion therefore takes pain and spares touch.
+- In that lower nucleus the area round the mouth lies highest and the edge of the face lowest. A lesion rising from the neck causes a ring of loss that closes in on the mouth, like the layers of an onion.
+- A corneal reflex that is lost early, with hearing loss, suggests a large tumour in the cerebellopontine angle.
+
+# Why the forehead is spared in a stroke
+The part of the facial nucleus for the forehead receives fibres from both hemispheres. The part for the lower face receives them mainly from the opposite one. A single lesion above the pons leaves the forehead working. A lesion of the nucleus or nerve takes the whole side. [lib_dejong]
+
+# How high is the facial nerve lesion?
+Table: Level by what else is lost [lib_dejong]
+| Level | Tears | Loud sounds hurt | Taste at the front |
+| At or above the geniculate ganglion | Lost | Yes | Lost |
+| Between the ganglion and stapedius | Normal | Yes | Lost |
+| Below stapedius, in the mastoid | Normal | No | Lost |
+| Outside the skull | Normal | No | Normal |
+
+Imaging has replaced this for exact siting, but it still tells you whether the lesion is inside the bone.
+
+# Is it really Bell's palsy?
+- It starts within three days, is one-sided, and has no other cause on examination.
+- Blisters in the ear or on the palate mean zoster (Ramsay Hunt). It recovers less well.
+- Weakness that grows over weeks, twitching, a lump in the parotid, other nerves involved, or no recovery by three months needs an MRI of the whole course of the nerve.
+- Late signs of regrowth are a mouth that pulls when the eye closes, and tears while eating.
 
 # Common mistakes
 - Touching the sclera, or approaching from in front so that the patient blinks at the sight of the cotton.
@@ -231,6 +392,33 @@ Table: Continuous vertigo with nystagmus [p7_grace3]
 
 - Vertigo for under a minute on turning in bed: do the Dix-Hallpike test. After a few seconds, nystagmus that beats up and twists towards the lower ear, and then fades, is benign positional vertigo.
 
+# Why one deaf ear is a problem of the ear or nerve
+After the first relay in the brainstem, sound from each ear travels up both sides. A lesion higher than that does not make one ear deaf. Loss in one ear is therefore in the ear, the nerve or its entry into the brainstem. [lib_dejong]
+
+- Bone conduction tests the cochlea directly. Air conduction needs the drum and the small bones as well. In conductive loss the bone route wins.
+- With a completely deaf ear, bone sound crosses to the good ear and Rinne looks conductive. Weber gives it away, because it goes to the good ear.
+- A tumour of the nerve harms understanding of speech more than the hearing of tones.
+
+# How the balance organ moves the eyes
+- When the head turns, the ear on that side fires more and the other less. The brainstem moves the eyes the opposite way, so the view stays still. This is the vestibulo-ocular reflex.
+- If one ear fails, the brain reads this as a turn to the healthy side. The eyes drift slowly to the bad side and jerk back to the good side. Nystagmus is named after the fast jerk, so it beats away from the bad ear.
+- It is strongest when looking in the direction of the fast jerk, and less when looking at a target.
+- The head impulse test asks one ear to work alone. Turn the head quickly to the bad side, and the eyes lag and then jump.
+- A central lesion often leaves this reflex intact. This is why a normal head impulse in continuous vertigo is the worrying result.
+
+# Ear or brain at a glance
+Table: Peripheral and central vertigo [p7_grace3,nl_adams]
+| | Peripheral | Central |
+| Walking | Leans, but can walk | Often cannot stand |
+| Effect of looking at a target | Nystagmus is less | Little change |
+| Direction | Fixed | Changes, or purely vertical or twisting |
+| Other signs | Hearing loss, tinnitus | Double vision, slurring, numb face, clumsy limb |
+
+The inner ear is usually fed by the anterior inferior cerebellar artery. A stroke there can cause deafness and vertigo together, with an abnormal head impulse, and look exactly like ear disease.
+
+# Positional vertigo
+Loose crystals settle in the posterior canal in most cases. They move only after the head does, which gives the delay. They settle again within a minute, which ends the attack. Repeating the test tires it. A repositioning manoeuvre treats it at the bedside.
+
 # Common mistakes
 - Doing the head impulse test on someone who is not dizzy, when a normal result means nothing.
 - Turning the neck sharply after trauma or with neck disease.
@@ -265,6 +453,44 @@ Table: Bulbar or pseudobulbar [nl_adams]
 - Hoarseness, Horner syndrome and a falling limb on one side with loss of pain on the other: lateral medulla.
 
 ! Weak cough, pooled saliva or a nasal voice that is getting worse is an airway warning. Measure vital capacity and call critical care.
+
+# Who does what
+Table: The last four nerves [lib_dejong]
+| Nerve | Leaves the skull by | Main jobs |
+| IX | Jugular foramen | Feeling in the throat, taste at the back of the tongue |
+| X | Jugular foramen | Palate, throat, voice, cough |
+| XI | Jugular foramen | Sternomastoid and trapezius |
+| XII | Hypoglossal canal | Tongue |
+
+- The left recurrent laryngeal nerve loops under the arch of the aorta, and the right one under the subclavian artery. A hoarse voice can therefore come from the chest.
+- IX carries the feeling and X the movement of the gag. If the patient feels each side but one side does not lift, the vagus is weak.
+
+# Signs of a lesion in the hemisphere
+- The tongue moves towards the weak limbs, because its nucleus is driven mainly from the opposite hemisphere.
+- The sternomastoid is driven mainly from the same hemisphere. In a large stroke the patient has trouble turning the head towards the weak limbs.
+- The palate and throat are driven from both sides. One stroke causes swallowing trouble that often improves. A second stroke on the other side can cause a lasting pseudobulbar palsy.
+
+# Combinations at the skull base
+Table: Named groups [nl_adams]
+| Nerves | Site | Name |
+| IX, X, XI | Inside the jugular foramen | Vernet |
+| IX, X, XI, XII | Just below the skull base | Collet-Sicard |
+| IX to XII with Horner syndrome | Behind the throat | Villaret |
+| X and XII | High neck, often after intubation | Tapia |
+
+Think of a glomus tumour, schwannoma, metastasis, carotid dissection and infection of the skull base.
+
+# The lateral medulla
+Table: Structure and sign [nl_adams]
+| Structure | Sign |
+| Nucleus ambiguus | Hoarse voice, trouble swallowing, palate falls on that side |
+| Spinal nucleus of V | Pain lost on the face, same side |
+| Spinothalamic tract | Pain lost on the body, opposite side |
+| Sympathetic fibres | Horner syndrome, same side |
+| Inferior cerebellar peduncle | Clumsy limbs, same side |
+| Vestibular nuclei | Vertigo, vomiting, nystagmus |
+
+The limbs keep their power, because the pyramid lies at the front. The usual cause is a blocked vertebral artery.
 
 # Common mistakes
 - Judging tongue flicker while it is out. Look with the tongue resting in the mouth.
@@ -309,6 +535,38 @@ Table: Where is the lesion? [lib_dejong,nl_adams]
 | Varies, worse with use | Neuromuscular junction |
 | Wasting and brisk reflexes in the same limb | Motor neurone disease, or cervical cord with root |
 
+# The motor pathway
+The corticospinal tract starts in the motor cortex and the areas around it, runs through the back limb of the internal capsule, the middle of the cerebral peduncle and the pons, and forms the pyramid of the medulla. About nine fibres in ten cross there. The rest stay on the same side and serve mainly the trunk. [lib_dejong]
+
+- A small lesion in the capsule or pons weakens the face, arm and leg equally, because the fibres are packed together. A lesion of the same size in the cortex weakens only one part.
+- One motor nerve cell and all the muscle fibres it feeds are a motor unit. When the cell is sick, the whole unit fires by itself, and you see fasciculation. In healthy people this is common in the calves and eyelids, and is harmless without wasting or weakness.
+
+# Why spasticity is late
+Damage to the descending tracts first silences the cord. Over days to weeks the stretch reflex escapes from control and becomes overactive. Tone and reflexes then rise, and the resistance grows with the speed of stretch. Rigidity is different: both opposing muscles are active all the time, so speed does not matter. [lib_dejong]
+
+- The usual posture is a bent arm and a straight leg, because those are the stronger, antigravity muscles.
+- Resistance that rises the more you ask the patient to relax is paratonia. It suggests frontal or diffuse disease.
+- A floppy limb early after a stroke or cord injury does not mean a nerve lesion.
+
+# The MRC grades
+Table: MRC grade [lib_aids]
+| Grade | Meaning |
+| 0 | No contraction |
+| 1 | Flicker or trace of contraction |
+| 2 | Movement with gravity removed |
+| 3 | Movement against gravity |
+| 4 | Movement against gravity and resistance |
+| 5 | Normal power |
+
+- The steps are not equal. Grade 4 covers most of the range from just better than gravity to nearly normal, so it is often split into 4-, 4 and 4+.
+- To test grade 2, turn the limb so that the movement is sideways.
+- After a nerve is cut the muscle wastes visibly in about two to three weeks. With an upper lesion wasting is mild and comes late.
+
+# Signs of functional weakness
+- Hoover sign: a leg that will not press down on request presses down when the other leg is lifted.
+- Power that gives way suddenly, or changes with distraction.
+- These are positive signs and can be shown to the patient. They do not rule out a disease beside them.
+
 # Common mistakes
 - Grading pain as weakness. Write "limited by pain".
 - Missing foot drop because the patient was examined only in bed.
@@ -344,6 +602,40 @@ Table: Patterns [lib_dejong]
 | Slow to relax | Hypothyroidism |
 | Pendular | Cerebellar disease |
 
+# The arc
+A tap stretches the muscle spindle. A fast sensory fibre carries this to the cord and joins the motor cell directly, which makes the muscle twitch. At the same time the opposing muscle is told to relax. The brain normally holds the arc in check. [lib_dejong]
+
+- Break the arc anywhere (sensory fibre, root, motor cell, nerve, muscle) and the reflex goes.
+- Remove the check from above and the reflex becomes brisk, spreads to nearby muscles, and may repeat as clonus.
+- Clenching the teeth raises the readiness of all motor cells for a few seconds, so tap during the effort and not after it.
+
+Table: Reflex and level [lib_dejong]
+| Reflex | Level |
+| Jaw | V, in the pons |
+| Biceps, brachioradialis | C5, C6 |
+| Triceps | C6, C7, C8 |
+| Finger bend | C8, T1 |
+| Knee, adductor | L2, L3, L4 |
+| Ankle | S1, S2 |
+
+# Skin reflexes
+Table: Superficial reflexes [lib_dejong]
+| Reflex | Level | Use |
+| Abdominal, above the navel | T8, T9 | Lost below a thoracic lesion |
+| Abdominal, below the navel | T10, T11, T12 | Same. Often absent in obesity, age, or after surgery |
+| Cremasteric | L1, L2 | Conus and upper lumbar roots |
+| Anal | S2 to S4 | Conus and cauda equina |
+
+These run up to the brain and back, so an upper motor neurone lesion abolishes them while the tendon reflexes become brisk.
+
+# The upgoing toe
+An upgoing big toe is part of a withdrawal of the whole leg that the brain normally hides. The other toes fan, and the thigh may tighten. It is normal in babies until they walk, at about a year. If the sole is too sensitive, stroke the outer edge of the foot (Chaddock) or press down the shin (Oppenheim). [lib_dejong]
+
+# Grading, and the inverted reflex
+- Grade 0 is absent even with reinforcement, 1 is reduced, 2 is normal, 3 is brisk, and 4 is clonus. A difference between sides or levels matters more than the number.
+- In the inverted reflex a lesion at C5 to C6 breaks the biceps arc and also presses on the cord. The tap finds no biceps, but the released levels below answer, so the fingers bend or the triceps jerks.
+- After a complete cord injury the reflex that returns first is usually the anal squeeze to a tug on the catheter, within a few days. The tendon reflexes return over weeks and then become brisk.
+
 # Common mistakes
 - Calling brisk reflexes abnormal when both sides match and the plantars go down.
 - Stroking too close to the arch, which causes withdrawal.
@@ -376,6 +668,30 @@ Table: What to test and why [lib_dejong]
 6. Cortical: name a coin in the hand, a number drawn on the palm, touch both sides together. This counts only if simple touch is normal.
 7. Romberg: feet together, eyes open and then shut. Falling only with the eyes shut is a loss of position sense, not cerebellar disease.
 
+# Fibres
+Table: Nerve fibre and feeling [lib_dejong]
+| Fibre | Carries | Loss causes |
+| Large, thick myelin | Position, vibration, light touch | Unsteady gait, lost reflexes |
+| Small, thin myelin | Sharp pain, cold | Painless burns, numb to cold |
+| Smallest, no myelin | Burning pain, warmth | Same, often with burning pain and dry skin |
+
+A pure small fibre neuropathy has normal power, normal reflexes and normal nerve conduction. The history and the pin give the diagnosis.
+
+# Three nerve cells to the cortex
+1. The first cell sits in the dorsal root ganglion, outside the cord. A lesion between it and the cord leaves the sensory nerve test normal, although the skin is numb.
+2. The second cell crosses the midline. For pain this is in the cord. For position and vibration it is in the medulla.
+3. The third cell runs from the thalamus to the parietal cortex.
+
+- Pain fibres climb one or two segments before they finish crossing. The level on the skin is therefore slightly below the lesion.
+- In the spinothalamic tract the sacral fibres lie on the outside. A growing lesion in the centre of the cord spares the saddle until late. A lesion pressing from outside affects it early.
+- In the dorsal columns the legs lie near the midline and the arms outside them. [lib_dejong]
+
+# Judging the answers
+- Vibration at the toes fades with age. Loss at the ankles in someone over 70 is common, and loss at the knees is not.
+- A healthy person feels a movement of a degree or two at the big toe. If the patient guesses, chance alone gives half the answers right, so test at least five times.
+- With lost position sense the outstretched fingers wander when the eyes are shut.
+- Tingling and pain are extra activity in the nerve. Numbness is lost activity. Early disease often has only tingling, with a normal examination.
+
 # Common mistakes
 - Testing everything. Test what the story points to.
 - Leading the patient: "Is this sharper?" gives an answer you suggested.
@@ -407,13 +723,43 @@ Table: Pattern and site [lib_dejong,nl_adams]
 
 # Using a level
 - The cord lesion may lie one or more segments above the level you find on the skin. Image above it.
-- A cord segment sits higher than the vertebra of the same number. In the lower thoracic spine the gap is about two levels, and the cord ends near L1 to L2.
+- A cord segment sits higher than the vertebra of the same number. In the thoracic spine the gap is two to three levels, and the cord ends near L1 to L2.
 - Check both sides and the back. A level that stops only at the front is unlikely to be real.
 
 ! A new sensory level with leg weakness or bladder change is an emergency. Get an MRI of the whole spine now.
 
 # When it does not fit
 Loss that stops exactly at the midline, or vibration felt on one half of the skull only, may be functional. Say so carefully, and still look for disease beneath it.
+
+# Why each cord pattern looks as it does
+Table: Cord syndromes [lib_dejong,nl_adams]
+| Syndrome | Damaged | Lost | Kept | Usual cause |
+| Complete | Everything | All below the level | None | Injury, myelitis |
+| Half cord | One side | Power and position, same side; pain, opposite side | Touch, partly | Stab wound, tumour |
+| Central | Crossing pain fibres, then arm motor fibres | Pain in a cape; arms weaker than legs | Position, saddle | Syrinx, neck injury in extension |
+| Anterior | Front two thirds | Power, pain | Position, vibration | Anterior spinal artery |
+| Posterior | Dorsal columns | Position, vibration | Power, pain | B12 lack, tabes |
+
+- At the level of a half-cord lesion there is also a narrow band where all feeling and the reflex are lost, because the roots there are damaged.
+- Pain loss on the opposite side starts one or two segments below that.
+
+# Cord level and vertebra
+Table: The spine you feel at the back, and the cord beneath it [lib_dejong]
+| Spine of | Cord segment |
+| C1 to C7 | One lower: C5 vertebra, C6 cord |
+| T1 to T6 | Two lower |
+| T7 to T9 | Three lower |
+| T10 | L1, L2 |
+| T11 | L3, L4 |
+| T12, L1 | L5 and the sacral segments |
+
+The body of a vertebra lies about one level higher than its spine in the thoracic region. A fracture of T12 or L1 therefore damages the lower lumbar and sacral cord, and not the T12 segment.
+
+# Neuropathy, ganglion or cortex
+- A length-dependent neuropathy reaches the knees before the fingertips tingle. If the hands go numb at the same time as the feet, think of the ganglia, demyelination or a neck lesion.
+- Disease of the ganglia causes patchy loss with severe unsteadiness and no weakness. Causes include Sjögren syndrome, cancer and platinum drugs.
+- A small stroke in the thalamus can cause pure numbness of one side. Burning pain on that side may follow weeks later.
+- The cortex does not feel; it interprets. Simple touch is kept, but the patient cannot tell shape, texture, numbers on the palm or two points.
 
 === ce-coordination
 title: Coordination
@@ -444,6 +790,40 @@ Table: Which part of the cerebellum [lib_dejong]
 | Whole | Everything | Phenytoin, alcohol, degeneration, paraneoplastic |
 
 ! Sudden vertigo, vomiting and inability to sit or walk is a cerebellar stroke or bleed until imaged. Swelling can block the fourth ventricle within hours, so watch the level of consciousness.
+
+# Why the signs are on the same side
+Output from the cerebellum crosses in the midbrain on its way up to the opposite motor cortex. The corticospinal tract from that cortex crosses back in the medulla. Two crossings cancel, so a left cerebellar lesion makes the left limbs clumsy. [lib_dejong]
+
+Table: Three pairs of peduncles [lib_dejong]
+| Peduncle | Mainly | Carries |
+| Superior | Out | Orders from the deep nuclei to the red nucleus and thalamus |
+| Middle | In | Plans from the opposite cortex through the pons |
+| Inferior | In | Position from the cord, balance, the olive |
+
+- Damage to the dentate nucleus or the superior peduncle gives the worst tremor and recovers poorly. Damage to the outer cortex of the cerebellum often recovers well. Surgeons protect the deep nuclei for this reason.
+
+# What the cerebellum does
+It predicts. It compares the plan with the movement and corrects it before the error shows. Without it, each movement is corrected late, so the limb overshoots (dysmetria), breaks the action into separate steps, and shakes more as it nears the target. Power is normal, tone is a little low, and reflexes may swing. [lib_dejong]
+
+# The three arteries
+Table: Cerebellar strokes [nl_adams]
+| Artery | Typical picture |
+| Posterior inferior (PICA) | Vertigo, vomiting, falls to one side; lateral medulla signs may be added |
+| Anterior inferior (AICA) | Vertigo with deafness, facial weakness and numbness |
+| Superior (SCA) | Clumsy arm and slurred speech, less vertigo |
+
+Swelling is greatest over the first few days. Drowsiness, a new sixth nerve palsy or loss of upgaze is a warning of hydrocephalus or brainstem pressure.
+
+# Ataxia that is not cerebellar
+Table: Look-alikes [lib_dejong]
+| Type | Clue |
+| Sensory | Much worse with the eyes shut, position lost, reflexes absent, no nystagmus |
+| Vestibular | Vertigo; limbs normal when lying down |
+| Frontal | Feet stick to the floor; heel to shin normal in bed |
+| Ataxic hemiparesis | Weak and clumsy on the same side: small stroke in the pons or capsule |
+
+# Mood, thought and speech
+Lesions of the back of the cerebellum can slow thinking and flatten mood. In children, silence that begins a day or two after removal of a midline posterior fossa tumour is cerebellar mutism. It lasts weeks to months, and slurred speech often remains.
 
 # Common mistakes
 - Testing in bed only. A midline lesion shows only when the patient sits or walks.
@@ -477,6 +857,38 @@ Table: Gaits and their causes [lib_dejong,nl_adams]
 - Pull test from behind: more than two steps back, or a fall, is abnormal in parkinsonism.
 - Slow, stiff walking with clumsy hands in middle age: examine for cervical myelopathy.
 - Slow, wide, magnetic gait with urgency and slow thinking: think of normal pressure hydrocephalus.
+
+# How walking is built
+Table: Who does what [lib_dejong,nl_adams]
+| Part | Job | Failure looks like |
+| Frontal lobe, basal ganglia | Start, stop, step size | Freezing, short steps |
+| Cerebellum | Placing each step, balance of the trunk | Wide base, uneven steps |
+| Corticospinal tract | Lifting and placing the foot | Stiff leg that swings out |
+| Position sense, vision, inner ear | Knowing where the body is | Unsteady in the dark |
+| Nerve and muscle | Force | Foot drop, waddle |
+
+- In a normal cycle each foot is on the ground for about 60% of the time and in the air for 40%. The time with both feet down grows in every unsteady gait.
+- Balance needs two of three senses: sight, position and the inner ear. Romberg removes sight. A patient who falls has already lost one of the others.
+
+# The waddle and the dropped foot
+- Standing on one leg, the hip abductors of that leg hold the pelvis level. If they are weak, the opposite side drops (Trendelenburg). If both are weak, the patient waddles.
+- With a foot drop the knee is lifted high so that the toes clear the ground. The first sound is the slap of the forefoot. With lost position sense, the heel stamps first.
+
+# Parkinson's disease or hydrocephalus?
+Table: Two gaits compared [nl_adams]
+| | Parkinson's disease | Normal pressure hydrocephalus |
+| Base | Narrow | Wide |
+| Posture | Stooped | Upright |
+| Arm swing | Lost, often on one side first | Kept |
+| Lines on the floor | Help | Help little |
+| Levodopa | Helps | Little or no help |
+| First symptom | Tremor or slowness of one hand | Gait, before memory and bladder |
+
+# Gait in the cord
+Early cervical myelopathy shows as slowness, stiffness and trouble with stairs, before weakness is found. Heel-to-toe walking is the most sensitive simple test. A stiff gait with a full bladder and no arm signs points to the thoracic cord or to a lesion between the two hemispheres.
+
+# Functional gait
+Sudden buckling without falls, dragging the whole foot behind, extreme slowness, or a dramatic near-fall that needs good balance are positive signs. Never decide from a strange gait alone, because dystonia and chorea also look strange.
 
 # Common mistakes
 - Not testing gait at all before discharge after a head injury or dizziness.
@@ -516,6 +928,38 @@ Table: Three pairs that look alike [lib_aids]
 | Wrist drop | C7: elbow extension weak, triceps jerk lost | Radial nerve in the arm: brachioradialis weak, C7 wrist flexion normal |
 | Weak small hand muscles | T1 or C8: includes the thumb muscles and inner forearm | Ulnar: spares the thumb muscles that lift it from the palm |
 
+# From root to muscle
+There are eight cervical roots for seven vertebrae. C1 to C7 leave above the vertebra of the same number, C8 leaves below C7, and every root lower down leaves below its own vertebra. This is why a disc at C5 to C6 presses on C6, and a disc at L4 to L5 usually presses on L5. [lib_dejong]
+
+- Roots mix in the plexus. The brachial plexus takes C5 to T1, the lumbar plexus L1 to L4, and the sacral plexus L4 to S3.
+- A muscle is therefore fed by one nerve but by two or three roots. Cutting one root weakens many muscles a little. Cutting one nerve paralyses a few muscles completely.
+
+# More muscles for each root
+Table: Muscles that help you confirm a root [lib_aids]
+| Root | Muscles |
+| C5 | Deltoid, supraspinatus, infraspinatus, biceps |
+| C6 | Biceps, brachioradialis, wrist extensors on the thumb side |
+| C7 | Triceps, wrist flexors on the thumb side, finger extensors |
+| C8 | Finger flexors, long thumb flexor |
+| T1 | Small muscles of the hand, first the one that lifts the thumb |
+| L2, L3 | Hip flexors, thigh adductors, quadriceps |
+| L4 | Quadriceps, tibialis anterior |
+| L5 | Long big toe extensor, gluteus medius, tibialis posterior |
+| S1 | Calf, gluteus maximus, muscles that turn the foot out |
+
+To prove a root lesion, find two weak muscles that share the root but not the nerve. For L5, that is gluteus medius and the big toe extensor.
+
+# Root torn from the cord
+Table: Before or after the ganglion [lib_aids,ns_greenberg]
+| Clue | Root torn off | Damage further out |
+| Winged shoulder blade, weak rhomboids | Yes | No |
+| Horner syndrome | With a T1 tear | No |
+| Sensory nerve test | Normal, though the skin is numb | Lost |
+| Chance of recovery without surgery | None | Depends on the damage |
+
+# Recovery
+A nerve that has to regrow does so at about 1 mm a day, or an inch a month. Measure the distance to the first muscle and you know when to look for it. Muscle that has been without a nerve for 12 to 18 months seldom recovers, so the time for repair is limited.
+
 # Common mistakes
 - Recording only "legs 4/5". Give a grade for each movement so that a change can be seen.
 - Missing L5 weakness because ankle and not big toe was tested.
@@ -548,6 +992,35 @@ Table: Points on the back and saddle [lib_dejong]
 | S4, S5 | Around the anus |
 
 ! For a spinal cord injury use the full international examination on its own form, including the anal reflex and deep anal pressure. This page does not replace it.
+
+# Why the map is shaped as it is
+Each segment of the embryo forms one strip of skin. The limbs then grow out and carry the middle strips with them. On the trunk the strips stay in order. On the chest C4 meets T2, because C5 to T1 have moved into the arm. On the leg the strips spiral, because the leg turns inwards as it grows. [lib_dejong]
+
+- Published maps differ. Some were drawn from shingles, some from cut roots and some from disc disease. Trust the central points and not the borders.
+- Touch areas overlap more than pain areas. One lost root may cause no loss to touch and a small patch to pin. This is the reason to use a pin.
+
+# Root or nerve on the skin
+Table: Telling them apart [lib_aids]
+| Numb area | Root | Nerve | How to tell |
+| Thumb | C6 | Median or radial | Neck pain, biceps reflex |
+| Little finger | C8 | Ulnar | If only half of the ring finger is numb, it is the nerve |
+| Inner forearm | T1 | Medial cutaneous nerve | Never the ulnar nerve |
+| Inner shin | L4 | Saphenous | Knee reflex, quadriceps |
+| Top of the foot | L5 | Common peroneal | Hip abduction, turning the foot in |
+| Outer foot | S1 | Sural | Ankle reflex, calf |
+
+# Pain felt in the wrong place
+Organs share segments with the skin, so their pain can be felt there.
+
+Table: Referred pain [lib_harrison]
+| Organ | Felt at | Segments |
+| Diaphragm, gallbladder | Tip of the shoulder | C3 to C5 |
+| Heart | Chest, inner left arm | T1 to T4 |
+| Appendix, at first | Around the navel | T10 |
+| Kidney, ureter | Loin to groin | T10 to L1 |
+
+# The saddle
+The sacral areas lie in rings, with S5 in the centre. In a lesion within the cord these rings may be the last to go. In a lesion of the cauda equina they may be the first. Test them on both sides, because one-sided loss is an early sign that is easily missed.
 
 # Common mistakes
 - Writing a level from the front only.
@@ -589,6 +1062,32 @@ Table: Common roots [ns_greenberg]
 | C5-C6 | C6 | Wrist extension, biceps | Thumb | Biceps, brachioradialis |
 | C6-C7 | C7 | Triceps | Middle finger | Triceps |
 | C7-T1 | C8 | Finger flexion | Little finger | Finger jerk |
+
+# Why the neck cord fails
+- Space. The canal below C2 is normally about 17 to 18 mm deep, and the cord needs about 10 mm. A canal under 13 mm is narrow, and under 10 mm presses on the cord. [ns_greenberg]
+- Movement. Bending the head back folds the ligament into the canal and narrows it. Bending forward stretches the cord over bony ridges. The cord is rubbed all day.
+- Blood supply. Lasting pressure closes small vessels in the centre of the cord. This is why the hands suffer early.
+
+At the level of the pressure the arms show lower motor neurone signs. Below it the arms and legs show upper motor neurone signs. The mix of the two is the key to the diagnosis.
+
+# How myelopathy behaves
+Most patients get worse in steps, with quiet periods between them. Some stay stable for years. Damage that shows as a dark cord on the T1 images recovers less well. Surgery is mainly to stop decline, so examine early and write down hand speed and gait each time.
+
+Table: Three pictures that overlap [ns_greenberg]
+| | Root | Cord | Both |
+| Pain | Down one arm | Often none | Arm |
+| Hands | One root's area | Numb, clumsy, slow | Both |
+| Legs | Normal | Stiff | Stiff |
+| Reflexes | One lost | Brisk below | One lost, brisk below |
+
+# How the tests work
+- Spurling closes the exit hole on the painful side and pinches the root.
+- Resting the hand on the head slackens the root, so relief points to a disc.
+- Lhermitte is an electric feeling from stretching damaged fibres in the dorsal columns. Compression, multiple sclerosis, B12 deficiency and radiotherapy can all cause it.
+- No single test rules out myelopathy. Two or more signs together make it likely, and an MRI decides.
+
+# Outlook for a root
+Most arm pain from a disc improves over weeks to a few months without surgery. Weakness that is growing, severe weakness, or signs of cord pressure changes that plan.
 
 # Common mistakes
 - Examining the arm and not the legs. Myelopathy hides there.
@@ -632,6 +1131,34 @@ A disc that comes out far to the side catches the root above: L4 at L4-L5.
 - Test pin around the anus on both sides, and anal squeeze, with consent and a chaperone.
 - Scan the bladder after voiding. A large residual supports cauda equina syndrome, and a small one makes it less likely.
 
+# Which root does a disc catch?
+The strong ligament in the midline pushes a disc to one side as it breaks through. The root that has already left the sac at that level lies above the disc and escapes. The root passing down to the next level is caught. This is why L4 to L5 catches L5. A disc that comes out far to the side, or upwards, catches the root above. [ns_greenberg]
+
+Pain comes from pressure and also from inflammation. This explains why a large disc can be silent, and why pain often settles before the disc shrinks. Most discs that have broken through shrink over months.
+
+# How the leg raise works
+- The sciatic nerve is formed from L4 to S3. Lifting the straight leg pulls L5 and S1 down through their holes, mainly between 30 and 70 degrees.
+- Below 30 degrees the nerve is still slack. Above 70 degrees no extra pull is added, and the hamstrings cause most of the pain.
+
+Table: How good are the tests? [lib_slr]
+| Test | If a disc is there, it is positive in | If no disc, it is negative in |
+| Straight leg raise | About 9 in 10 | About 3 in 10 |
+| Crossed leg raise | About 3 in 10 | About 9 in 10 |
+
+These figures come from patients already chosen for surgery. A normal leg raise makes a low disc unlikely. A positive crossed test makes it likely.
+
+# Canal stenosis
+Standing arches the back, folds the ligament and narrows the canal. Walking adds the need for blood flow. Bending forward opens it again. Patients lean on a trolley, walk uphill better than downhill, and can ride a bicycle. The examination at rest is often normal.
+
+# The cauda equina
+Table: Stages [ns_greenberg]
+| Stage | Bladder | Meaning |
+| Threatened | Normal; both legs painful, or changing saddle feeling | Image now |
+| Incomplete | Weak stream, less feeling of filling, straining | Best chance of saving function |
+| Retention | Painless, full, overflowing | Recovery is less certain |
+
+The bladder and the anal muscle are fed by S2 to S4. Loss of the feeling of filling comes before retention, so ask about it. A normal anal squeeze does not rule the syndrome out.
+
 === pn-median
 title: Median nerve
 area: Peripheral nerves
@@ -661,6 +1188,28 @@ Table: Level of a median lesion [lib_aids]
 - C6 or C7 root: neck pain, weak wrist extension or triceps, a lost reflex.
 - Both hands: ask about pregnancy, diabetes, thyroid disease and rheumatoid arthritis.
 - Wasted thumb muscles and wasted interossei together: C8 or T1, lower plexus, or motor neurone disease.
+
+# The course
+The median nerve comes from C5 to T1. It gives no branch in the upper arm. It passes between the two heads of pronator teres, sends off the anterior interosseous nerve, and enters the hand through the carpal tunnel with nine tendons. [lib_aids]
+
+Table: What it feeds [lib_aids]
+| Part | Muscles |
+| Forearm, main nerve | Pronator teres, wrist flexor on the thumb side, superficial finger flexors |
+| Anterior interosseous | Long thumb flexor, deep flexors of index and middle, pronator quadratus |
+| Hand | Thumb abductor and opponens, part of the short thumb flexor, first two lumbricals |
+
+The skin branch to the palm leaves about 5 cm above the wrist and passes over the tunnel. Numbness of the palm therefore points to a lesion higher up.
+
+# Why the carpal tunnel fails
+- The tunnel is stiff. Bending the wrist either way, or swollen tendons, raises the pressure and stops the blood flow in the nerve. This is why symptoms come at night and with the hand held up, and why shaking helps.
+- First the feeling comes and goes. Then the myelin is damaged and conduction slows. Last, the nerve fibres die and the thumb muscles waste. Constant numbness and wasting mean that recovery may be incomplete.
+- A nerve pinched at the neck may be more easily damaged at the wrist. Test both.
+
+# The pointing hand
+When a patient with a high lesion makes a fist, the index finger stays straight and the middle finger bends partly. With a low lesion the fist is normal. A hand with a straight ring and little finger at rest is an ulnar claw and not this sign.
+
+# Pitfalls of anatomy
+In about one person in six, median fibres cross to the ulnar nerve in the forearm. The hand muscles then do not follow the textbook, and nerve tests look odd. If only the long thumb flexor and index tip are weak, without pain or numbness, think also of a torn tendon, and of nerve inflammation after an illness.
 
 # Common mistakes
 - Asking the patient to press the thumb down or across, which tests the ulnar nerve.
@@ -698,6 +1247,32 @@ Table: Level of an ulnar lesion [lib_aids]
 - With a small pupil and droopy lid on the same side: apex of the lung.
 - Thickened nerve with patches of numb skin: leprosy, which is still seen in India.
 
+# The course
+The ulnar nerve comes from C8 and T1. It runs behind the inner bone of the elbow, under a band between the two heads of the wrist flexor, down the forearm, and into the hand through Guyon canal, outside the carpal tunnel. [lib_aids]
+
+Table: What it feeds [lib_aids]
+| Part | Muscles |
+| Forearm | Wrist flexor on the little finger side, deep flexors of ring and little fingers |
+| Hand | Little finger muscles, all interossei, last two lumbricals, thumb adductor |
+
+The skin branch to the back of the hand leaves 5 to 8 cm above the wrist. Normal feeling there with weak hand muscles places the lesion at the wrist.
+
+# Why the elbow
+Bending the elbow tightens the band, narrows the tunnel and stretches the nerve. Sleeping with bent elbows, leaning on them and long phone calls do the same. An old fracture that has bent the elbow outwards can damage the nerve many years later.
+
+# The claw explained
+- The lumbricals and interossei bend the knuckles and straighten the finger joints. Without them the long extensors pull the knuckles back and the long flexors bend the finger joints.
+- With a high lesion the deep flexors of the ring and little fingers are weak too, so the claw is milder. It gets worse as the nerve recovers from above. This is the ulnar paradox.
+- Froment sign: the thumb adductor is weak, so the median nerve bends the tip to hold the paper.
+- The little finger drifts outwards because its extensor, fed by the radial nerve, is no longer balanced (Wartenberg sign).
+
+# How bad is it?
+Table: Severity at the elbow [lib_aids,ns_greenberg]
+| Stage | Feeling | Power | Meaning |
+| Mild | Comes and goes | Normal, or tires | Change habits, splint at night |
+| Moderate | Reduced | Weak pinch or grip | Nerve tests, talk about surgery |
+| Severe | Constant loss | Wasting | Surgery is to stop decline; power may not return |
+
 # Common mistakes
 - Testing finger spread with the wrist bent.
 - Calling a severe claw a high lesion. A low lesion claws more, because the long flexors still pull.
@@ -731,6 +1306,34 @@ Table: Level of a radial lesion [lib_aids]
 - A small cortical stroke in the hand area: fingers and wrist weak, with brisk reflexes and no numb web.
 - Several nerves in turn: vasculitis, leprosy, lead.
 
+# The course
+The radial nerve comes from C5 to T1 and is the largest branch of the plexus. It winds round the back of the humerus against the bone, passes to the front about 10 cm above the elbow, and splits into a skin branch and a deep motor branch, the posterior interosseous nerve. [lib_aids]
+
+Table: Order of branches, from top to bottom [lib_aids]
+| Place | Muscles |
+| Armpit and upper arm | Triceps |
+| Above the elbow | Brachioradialis, long wrist extensor on the thumb side |
+| Deep branch | Other wrist extensors, finger and thumb extensors, long thumb abductor |
+
+- The first muscle that is spared marks the lower limit of the lesion. The triceps branches leave before the nerve reaches the bone, so a mid-arm lesion spares the triceps.
+- With a lesion of the deep branch the hand still lifts, but drifts to the thumb side, because only the wrist extensor on that side works.
+- The numb area is small, because the median and ulnar nerves overlap it.
+
+# Pressure or cut?
+Table: Types of nerve injury [ns_greenberg]
+| Type | What is damaged | Recovery |
+| Neurapraxia | Myelin only | Full, in weeks up to about 3 months |
+| Axonotmesis | Fibres, sleeve kept | At about 1 mm a day |
+| Neurotmesis | Everything | None without repair |
+
+A sleep palsy is usually the first type. After a closed fracture of the shaft of the humerus most radial palsies recover without surgery. An open wound, or a palsy that appears after the bone has been set, needs a surgeon's opinion early.
+
+# Watching it recover
+Recovery comes in the order of the branches: brachioradialis, then the wrist, the fingers, and last the thumb. If brachioradialis shows nothing by three to four months, repeat the nerve tests and refer. Splint the wrist from the start to prevent a stiff bent hand.
+
+# A trap
+The end joints of the fingers can still be straightened in a complete radial palsy, by the small hand muscles. Test extension at the knuckles. In rheumatoid arthritis, fingers that drop one by one are more often torn tendons.
+
 # Common mistakes
 - Testing finger spread while the wrist hangs down, and finding a false ulnar weakness. Rest the hand flat on a table first.
 - Asking for finger extension at the end joints, which the ulnar and median nerves can do.
@@ -760,6 +1363,37 @@ Table: Four nerves [lib_aids]
 # Two purely sensory traps
 - Numb, burning outer thigh with normal power: lateral cutaneous nerve of the thigh. Ask about belts, weight and pregnancy.
 - Burning sole, worse at night, with Tinel behind the inner ankle: tarsal tunnel.
+
+# The plexus and its branches
+Table: Roots and course [lib_aids]
+| Nerve | Roots | Course and weak points |
+| Femoral | L2 to L4 | Inside the psoas muscle, then under the groin ligament |
+| Obturator | L2 to L4 | Along the pelvic wall; surgery, childbirth |
+| Lateral cutaneous of thigh | L2, L3 | Under the groin ligament by the hip bone |
+| Sciatic | L4 to S3 | Behind the hip joint, down the back of the thigh |
+| Superior gluteal | L4 to S1 | Above piriformis, to gluteus medius |
+
+- The femoral nerve feeds iliacus inside the pelvis and quadriceps below the groin. Weak hip flexion as well as a weak knee places the lesion in the pelvis.
+- Weak hip adductors with a weak knee are not the femoral nerve alone. Think of L3 to L4 or the plexus.
+
+# The sciatic nerve is two nerves
+The common peroneal and tibial parts run in one sleeve but do not mix. The peroneal part lies to the outside, is fixed at the hip and at the knee, and has less padding. A partial sciatic injury therefore often looks like a simple foot drop. The short head of biceps in the thigh is the only muscle above the knee fed by the peroneal part. If a needle test shows damage there, the lesion is above the knee. [lib_aids]
+
+# Below the knee
+Table: Branches [lib_aids]
+| Nerve | Moves | Feels |
+| Deep peroneal | Foot and toes up | Web between the first two toes |
+| Superficial peroneal | Foot out | Top of the foot, outer shin |
+| Tibial | Foot down and in, toes down | Heel and sole |
+| Saphenous (from the femoral) | None | Inner shin |
+| Sural | None | Outer edge of the foot |
+
+# When it is urgent
+- A swollen, tight, very painful leg with a new foot drop or a numb first web space may be a compartment syndrome. Pulses can still be present. It needs a surgeon within hours.
+- Groin or loin pain with a weak knee in a patient on a blood thinner is bleeding into the muscle until a scan shows otherwise.
+
+# Outlook
+A pressure palsy at the fibular neck usually recovers in weeks to three months. Weight loss, crossed legs and squatting are common causes. A lump, a cut, or no recovery by three months needs imaging and nerve tests.
 
 # Common mistakes
 - Injecting the buttock anywhere but the upper outer quarter.
@@ -801,6 +1435,40 @@ Table: Compare light and dark [lib_liu]
 # Reacts to near but not to light
 Midbrain disease, a large Adie pupil, long-standing diabetes, or neurosyphilis (small and irregular).
 
+# The light reflex
+Light signals pass along the optic nerve and tract, and leave for the midbrain before the visual relay. Each side of the midbrain feeds both third nerve nuclei. One light therefore narrows both pupils. [lib_liu]
+
+- Pupils of different size are a problem of the outgoing side: the third nerve, the sympathetic nerve, or the iris.
+- A blind eye from a lesion behind the visual relay has normal pupils.
+- The fibres for near lie deeper in the midbrain than those for light. Pressure from behind stops the light reaction first and spares near.
+
+# The third nerve in herniation
+The pupil fibres run on the upper outer surface of the nerve. The uncus, or an aneurysm, presses them before the fibres to the eye muscles. A large pupil may be the only sign at first. In an awake patient with normal eye movements a large pupil is seldom herniation. Think of drops or an Adie pupil. [lib_liu]
+
+# The sympathetic path
+Table: Three nerve cells in a row [lib_liu]
+| Part | Path | Causes |
+| First | Hypothalamus, brainstem, cord to C8 to T2 | Lateral medullary stroke, syrinx |
+| Second | Out at T1, over the top of the lung, up the neck | Lung apex tumour, neck surgery, plexus injury |
+| Third | From the neck ganglion, along the carotid, to the eye | Carotid dissection, cavernous sinus disease |
+
+- The droop is only 1 to 2 mm, and the lower lid is slightly raised. The small pupil widens slowly in the dark.
+- Fibres for sweating of the face leave with the external carotid. A lesion above that point spares facial sweating.
+
+# Eye drop tests
+Table: Drops used by an eye specialist [lib_liu]
+| Drop | Result | Shows |
+| Apraclonidine | The small pupil becomes larger than the other | Horner syndrome |
+| Weak pilocarpine (about 0.1%) | The large pupil shrinks, the normal one does not | Adie pupil |
+| Pilocarpine 1% | The large pupil does not shrink | A drug has blocked it |
+
+Apraclonidine can be negative in the first days, and is not used in infants. Drops blur later pupil checks, so do not use them in a patient at risk of raised pressure.
+
+# Small pupils in coma
+- Pontine bleeding: pinpoint, and still react if you look with a magnifier.
+- Opioids: pinpoint, with slow breathing, and open after naloxone.
+- Also organophosphates, and pilocarpine drops.
+
 # Common mistakes
 - Checking pupils through a bright ceiling light. Darken the room.
 - Forgetting drops, nebulised ipratropium, a glass eye and cataract surgery.
@@ -839,6 +1507,37 @@ Table: Field loss and site [lib_liu]
 A lesion in front of the chiasm affects one eye. A lesion behind it affects the same side of both.
 
 ! Sudden headache with field loss or an eye movement palsy in someone with a pituitary tumour may be apoplexy. Give hydrocortisone first and image.
+
+# Following the fibres
+Fibres from the inner half of each retina see the outer field. They cross at the chiasm. Fibres from the outer half do not. Behind the chiasm each tract therefore carries the opposite half of the world from both eyes. [lib_liu]
+
+- The image is upside down. Lower fibres see the upper field. A pituitary tumour pushes up from below and takes the upper outer quarters first. A craniopharyngioma presses from above and takes the lower ones.
+- The lower fibres of the radiation sweep forward into the temporal lobe (Meyer loop), to about 4 to 5 cm from the tip. Removing more of the temporal lobe than this risks an upper quarter defect.
+- The upper fibres run through the parietal lobe.
+- In the occipital cortex the centre of vision lies at the very tip and takes up a large area. The middle cerebral artery often helps to feed it. This is one reason why the centre can be spared.
+
+# How alike are the two sides?
+Fibres from matching points of the two eyes lie apart in the tract and come together near the cortex. A defect that differs between the eyes suggests the tract. A defect that is the same in both suggests the occipital lobe.
+
+# The junction and the tract
+Table: Two patterns worth knowing [lib_liu]
+| Site | Finding |
+| Where the optic nerve meets the chiasm | Poor sight in one eye, with a loss in the upper outer field of the other. Always test the good eye |
+| Tract | Half field loss, a mild afferent pupil defect in the eye on the side of the field loss, later pale discs |
+
+# Normal limits
+Table: Size of a normal field [lib_liu]
+| Direction | Degrees from the centre |
+| Outwards | About 90 to 100 |
+| Inwards | About 60 |
+| Up | About 60 |
+| Down | About 75 |
+| Blind spot | About 15, on the outer side |
+
+# What it means for the patient
+- After decompression of the chiasm vision can improve within days, and continues to improve over months. A disc that is already pale recovers less.
+- Loss of half the field is usually a bar to driving. Tell the patient, write it down, and follow the local rules.
+- Teach the patient to turn the head to the blind side.
 
 # Common mistakes
 - Skipping fields because the patient "sees well". Hemianopia is often not noticed.
@@ -880,6 +1579,38 @@ Table: Direction and meaning [lib_liu]
 
 - Internuclear ophthalmoplegia on both sides in a young adult suggests multiple sclerosis. On one side in an older adult it is usually a stroke.
 - Confusion, unsteady gait and any eye sign: give thiamine before glucose.
+
+# How the eyes move together
+1. The frontal lobe orders a quick look to the opposite side.
+2. The order crosses to the pons, to the centre for sideways gaze beside the sixth nerve nucleus.
+3. The sixth nerve turns that eye out. At the same time a fibre crosses and climbs in the medial longitudinal fasciculus to the opposite third nerve nucleus, which turns the other eye in. [lib_liu]
+
+- A frontal lesion therefore lets the eyes drift towards the lesion. A pontine lesion drives them away from it.
+- If the fibre in step 3 is cut, the eye on that side does not turn in. For near the order comes by another route, so it is kept.
+- Up and down gaze is made at the top of the midbrain. Fibres for looking up cross in the posterior commissure, just under the pineal gland. A tumour there takes upgaze first.
+
+Table: Combinations [lib_liu]
+| Name | Lesion | What moves |
+| Internuclear ophthalmoplegia | Medial longitudinal fasciculus | The eye on that side does not turn in |
+| One-and-a-half | That fibre and the gaze centre on the same side | Only the opposite eye, outwards |
+| Skew | Balance pathway in the brainstem | One eye sits higher; the head may tilt |
+
+# Why nystagmus happens
+- To hold the eyes to one side, the brainstem and cerebellum must keep a steady signal. If it leaks, the eyes drift back and jerk out again. This is gaze-evoked nystagmus, seen with cerebellar disease, sedatives and antiseizure medicines.
+- If the two ears do not balance, the eyes drift all the time in one direction.
+- Downbeat nystagmus comes from the lowest part of the cerebellum. It is easiest to see on looking down and to the side.
+
+# Other eye movements
+Table: Restless eyes [lib_liu,lib_posner]
+| Movement | Meaning |
+| Fast down, slow return (bobbing) | Pons, usually a bleed |
+| Wild, fast, in all directions (opsoclonus) | Neuroblastoma in a child; cancer or infection in an adult |
+| Slow side-to-side roving in coma | The brainstem is working |
+| Eyes stuck upwards for minutes | Reaction to an antipsychotic or antiemetic |
+| Small square jerks off target and back | Normal if few; many in cerebellar disease and progressive supranuclear palsy |
+
+# The top of the midbrain
+Loss of upgaze, retraction of the lids, pupils that react to near and not to light, and eyes that jerk inwards on trying to look up make up the dorsal midbrain syndrome. In a patient with a shunt it means a blocked shunt until proved otherwise.
 
 # Common mistakes
 - Holding the target too far to the side, which causes jerks in healthy people.
@@ -924,6 +1655,42 @@ Purposeful movement across the midline is localising. Posture is a sign of depth
 - Locked-in patients are awake. Ask every silent patient to look up and to blink.
 - Subtle twitching of the eyes or fingers: get an EEG for non-convulsive seizures.
 
+# What keeps us awake
+Wakefulness comes from a network in the upper pons and midbrain that drives the thalamus and both hemispheres. Coma needs damage to that network or to both hemispheres. A lesion of one hemisphere does not cause coma unless it swells and presses across or down. So a small stroke on one side in an unconscious patient is not the whole explanation. [lib_posner]
+
+# Names for reduced awareness
+Table: States that are confused with each other [lib_posner]
+| State | Eyes open | Aware | Note |
+| Coma | No | No | Seldom lasts beyond 2 to 4 weeks |
+| Vegetative (unresponsive wakefulness) | Yes, sleep and wake | No | Reflexes only |
+| Minimally conscious | Yes | Partly, comes and goes | Follows with the eyes, or obeys sometimes |
+| Locked-in | Yes | Yes | Moves the eyes up and down only |
+| Akinetic mutism | Yes | Partly | Will not start to speak or move |
+| Brain death | No | No | No brainstem reflexes, no breathing |
+
+# Each reflex tests a level
+Table: Brainstem reflexes from top to bottom [lib_posner]
+| Reflex | In | Out | Level |
+| Light | II | III | Midbrain |
+| Corneal | V | VII | Pons |
+| Head turning, cold water | VIII | III, VI | Pons to midbrain |
+| Gag, cough | IX, X | X | Medulla |
+| Breathing | Carbon dioxide | Phrenic nerve | Medulla |
+
+Loss from the top down suggests herniation. Loss at one level only suggests a lesion there. Loss of all with reacting pupils suggests drugs.
+
+# Cold water explained
+Cold water slows the ear on that side. The brainstem reads this as a turn to the other side, and the eyes drift slowly to the cold ear. In an awake person the cortex jerks them back, so the fast beat is away from the cold ear. In coma with a working brainstem only the slow drift is left. With no movement at all, the brainstem has failed, or drugs or ear disease are the cause.
+
+# Posture
+- Bent arms and straight legs: damage above the red nucleus in the upper midbrain.
+- Straight arms turned inwards and straight legs: damage at the midbrain or upper pons, or severe metabolic disease such as low glucose.
+- Straight arms with floppy or bent legs: the pons. No response at all: the medulla, the cord, or drugs.
+- The two sides can differ, and a patient can change from one to the other within minutes. The motor score is the part of the GCS that says most about outcome. [lib_posner]
+
+# Judging the outlook
+Do not predict from the first examination. Sedation, cooling and low blood pressure mislead. After cardiac arrest, wait at least 72 hours and use several tests together. After head injury and in young people late recovery is more common.
+
 # Common mistakes
 - Giving a total GCS alone. Write E, V and M, and what each limb did.
 - Pressing hard on the breastbone again and again, which bruises. Nail bed and trapezius are enough.
@@ -967,3 +1734,39 @@ Table: Pattern and site [lib_posner]
 | Irregular in rate and depth | Medulla. Arrest is near |
 
 ! Herniation is treated before it is imaged: airway, head up, mannitol or hypertonic saline, then CT and the neurosurgeon.
+
+# Pressure and space
+The skull is a closed box holding brain (about 80%), blood (10%) and fluid (10%). If one grows, another must shrink. Fluid and venous blood move out first, so the pressure stays normal for a while. When that reserve is used up, a small extra volume causes a steep rise. This is why a patient can talk and then collapse. [lib_posner]
+
+Blood flow to the brain depends on the mean blood pressure less the pressure in the skull. As the pressure in the skull rises, the body raises the blood pressure to keep the flow. The pulse then slows by reflex. Do not lower that blood pressure before the pressure in the skull is treated.
+
+# Kinds of herniation
+Table: Where the brain moves [lib_posner]
+| Kind | What moves | What is pressed | Signs |
+| Under the falx | Cingulate gyrus | Anterior cerebral artery | Weak leg, drowsy |
+| Uncal | Inner temporal lobe | Third nerve, midbrain, posterior cerebral artery | Large pupil, weak side, later half field loss |
+| Central | Thalamus and midbrain, downwards | Midbrain, then pons | Small pupils, abnormal flexion |
+| Tonsillar | Cerebellar tonsils | Medulla | Stiff neck, breathing stops |
+| Upward | Cerebellum, through the tentorium | Midbrain | Upgaze lost; may follow draining the ventricles above a posterior fossa mass |
+| Through the skull | Brain through a bone defect | Veins at the edge | Tense, bulging flap |
+
+- Sideways shift of the midline matches the level of consciousness better than downward shift.
+- Small bleeds in the midbrain and pons after herniation come from torn vessels, and carry a poor outlook.
+
+# Why metabolic coma looks different
+Poisons and chemistry affect the whole brain at once, so signs are equal on the two sides, and thinking fails before the brainstem. Pupils resist most toxins. The exceptions are worth learning.
+
+Table: Pupils in poisoning and metabolic coma [lib_posner]
+| Cause | Pupils |
+| Opioids | Pinpoint |
+| Organophosphates | Pinpoint, with sweating and saliva |
+| Atropine, tricyclics | Large, slow or fixed |
+| Severe barbiturate poisoning, deep cooling | May be fixed, and can recover |
+| Lack of oxygen | Large, then fixed if severe |
+
+- A flapping tremor and jerks of many muscles suggest liver or kidney failure, or high carbon dioxide.
+- Low glucose can imitate a stroke. Check it in every patient with a new weakness.
+
+# Structural disease that looks metabolic
+Haematomas on both sides, hydrocephalus, subarachnoid haemorrhage, clotted cerebral veins and early basilar artery blockage may give equal signs. If the cause is not found within minutes, scan, and add vessel imaging if the scan is normal. Seizures without movement need an EEG.
+

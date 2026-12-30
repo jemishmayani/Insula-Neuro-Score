@@ -6,6 +6,10 @@
     <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="36" />
     <!-- Used only when the user taps Check for updates (Settings, About): reads the latest release from GitHub. -->
     <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Timers: vibrate at the next mark, on time, also with the screen off. No notification and no sound. -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" android:maxSdkVersion="32" />
     <application
         android:label="Insula Neuro Score"
         android:icon="@mipmap/ic_launcher"
@@ -22,5 +26,6 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <receiver android:name=".TimerBuzz" android:exported="false" />
     </application>
 </manifest>

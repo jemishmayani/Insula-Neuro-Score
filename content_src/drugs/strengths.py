@@ -26,6 +26,7 @@ S = {
 "amiodarone": "=Ampoule 150 mg/3 mL: 150 mg in 3|~Syringe pump, 300 mg in 50 mL: 300 mg in 50|~Bag, 900 mg in 500 mL: 900 mg in 500",
 "amphotericin-b-liposomal": "!Vial 50 mg made up to 4 mg/mL: 50 mg in 12.5|~Diluted to 2 mg/mL: 100 mg in 50",
 "ampicillin": "Vial 500 mg made up to 5 mL: 500 mg in 5|Vial 1 g made up to 10 mL: 1000 mg in 10",
+"ampicillin-sulbactam": "!Vial 1.5 g made up to 4 mL: 1500 mg in 4|!Vial 3 g made up to 8 mL: 3000 mg in 8",
 "argatroban": "!Vial 250 mg/2.5 mL: 250 mg in 2.5|~Bag, 1 mg/mL: 250 mg in 250",
 "artesunate": "IV, vial 60 mg made up to 6 mL: 60 mg in 6|IM, vial 60 mg made up to 3 mL: 60 mg in 3",
 "atracurium": "=Ampoule 25 mg/2.5 mL: 25 mg in 2.5|~Diluted to 1 mg/mL: 50 mg in 50",

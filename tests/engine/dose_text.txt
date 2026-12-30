@@ -136,6 +136,8 @@ ampicillin p | 50 mg/kg (maximum 2 g)
      50-50 mg/kg/dose cap2g/
 ampicillin p { kg<40} | 25 to 50 mg/kg a day in divided doses every 6 to 8 hours
      25-50 mg/kg/day n3,4
+ampicillin-sulbactam p {a>=12} | 300 mg/kg a day of the combination, divided every 6 hours, up to 12 g a day
+     300-300 mg/kg/day n4,4 cap12g/day
 anti-snake-venom p | Dilute in 5 to 10 mL/kg saline, no more than 200 mL in the bag
      5-10 mL/kg/dose cap200mL/
 argatroban a | 2 micrograms/kg/min
@@ -1581,4 +1583,4 @@ sodium-bicarbonate | Same mmol/kg doses as adults
 tacrolimus | Weight-based dose by organ, often higher per kg than adults, adjusted to trough level
 vasopressin | Add when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (Surviving Sepsis Campaign 2021)
 vecuronium | 10 to 16 years: adult mg/kg doses
-960 amounts
+961 amounts

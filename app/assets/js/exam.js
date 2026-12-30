@@ -132,7 +132,7 @@
       UI.Acc("sources", "Sources", '<ol class="drug-sources">' + t.src.map(function (s) { return "<li>" + esc(DATA.sources[s] || s) + "</li>"; }).join("") + "</ol>" + note(DATA.disclaimer), false, t.src.length);
     return '<div class="drug-topic exam-topic acc-page art-page">' + UI.PageHead({ cls: "mono-hero", kicker: sp.name + ((sp.areas || []).length === 1 ? "" : " · " + t.area), title: t.title, sub: t.summary,
         meta: pending("Pending clinical review") + "<span>" + t.src.length + " source" + (t.src.length === 1 ? "" : "s") + "</span>" }) +
-      (C.leaflet && t.specialty === "patients" ? leaflet(t) : UI.ArticleJumps(t.body) + UI.Article({ body: t.body, order: t.src, sources: DATA.sources, live: C.live && C.live(t) })) + '<div class="art-end">' + UI.AccGroup(secs, false) + "</div></div>";
+      (C.leaflet && t.specialty === "patients" ? leaflet(t) : UI.ArticleJumps(t.body) + UI.Article(Object.assign({ body: t.body, order: t.src, sources: DATA.sources, live: C.live && C.live(t) }, global.Drugs && global.Drugs.linker() || {}))) + '<div class="art-end">' + UI.AccGroup(secs, false) + "</div></div>";
   }
 
   /* ---------------- search (app-wide and inside this section) ---------------- */

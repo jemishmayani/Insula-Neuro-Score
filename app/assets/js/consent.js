@@ -188,7 +188,7 @@
   function form(p) {
     if (FORMS[p.id]) return FORMS[p.id];
     var rf = DATA.refusal || { risks: [], warn: [] }, st = prefs();
-    return (FORMS[p.id] = { doctor: st.defaultDoctor || "", hospital: st.defaultHospital || "", docMode: (st.savedDoctors || []).length ? "list" : "type", hospMode: (st.savedHospitals || []).length ? "list" : "type", patient: "", pprefix: "", opname: "", side: "", signer: "both", nrel: 2, interpreter: false, ilang: "", iname: "", irel: "",
+    return (FORMS[p.id] = { doctor: st.defaultDoctor || "", hospital: st.defaultHospital || "", docMode: (st.savedDoctors || []).length ? "list" : "type", hospMode: (st.savedHospitals || []).length ? "list" : "type", patient: "", cdate: "", pprefix: "", opname: "", side: "", signer: "both", nrel: 2, interpreter: false, ilang: "", iname: "", irel: "",
       witness: true, blood: true, extension: true, emergency: !!p.emergency, dx: {}, plain: {},
       rfMode: "refuse", rfUrgent: true, rfWitness: true, rfDecider: "patient", rfDname: "", rfDrel: "", rfAlt: "", rfOther: "", rfReason: "",
       rfRisks: rfRiskDefaults(p), rfWarn: defaultsFor(rf.warn, p.specialty) });
@@ -334,7 +334,7 @@
     var pname = f.patient.trim() ? (pp ? '<b class="cs-title-b">' + esc(pp) + "</b> " : "") + esc(f.patient.trim()) : "";
     var head = (letter ? '<header class="ps-letter"><img src="' + letter + '" alt=""></header>' : "") +
       '<section class="ps-details">' + line("Hospital name", hosp, "ps-wide") + line("Patient name", "", "ps-wide", pname) +
-      line("UHID / Patient ID", "") + line("Ward / bed no.", "") + line("Date", "") + "</section>";
+      line("UHID / Patient ID", "") + line("Ward / bed no.", "") + line("Date", UI.whenText(f.cdate)) + "</section>";
     var body = m.map(function (b) {
       if (b.kind === "title") return '<h1 class="ps-title" lang="' + lc + '">' + esc(b.text) + "</h1>";
       if (b.kind === "line") return '<p class="ps-line" lang="' + lc + '">' + htmlFill(b.text) + "</p>";
@@ -369,6 +369,8 @@
       (o.hint ? '<span class="cs-field-hint">' + esc(o.hint) + "</span>" : "") +
       (o.reset ? '<button type="button" class="cs-reset" data-cs-reset="' + key + '">' + esc(o.resetLabel || "Use suggested text") + "</button>" : "") + "</div>";
   }
+  /** The date at the top of the sheet. The date beside each signature stays blank: the person who signs writes it. */
+  function dateField(f) { return '<div class="cs-field"><span class="cs-field-l">Date and time on the sheet (optional)</span>' + UI.WhenField({ kind: "datetime", value: f.cdate, label: "Date and time on the sheet", attrs: ' data-cs-field="cdate"' }) + "</div>"; }
   function prefixed(id, key, label, pre, value) {
     return '<div class="cs-field"><label for="csf-' + id + '">' + esc(label) + '</label><div class="cs-prefixed">' + pre +
       '<input type="text" id="csf-' + id + '" data-cs-field="' + key + '" autocomplete="off" value="' + esc(value) + '"></div></div>';
@@ -427,7 +429,7 @@
     var details = '<div class="cs-form">' + MEMO + namesFields(f, "") + opField(p, f, "", "Name of the operation") +
       input("dx", "Diagnosis in simple words (" + langOf(lc).name + ")", fieldVal(f, "dx", lc, dxDefault(p, lc)), { multiline: true, lang: lc, reset: !!p.diagnosis, placeholder: ph.diagnosis[lc] || ph.diagnosis.en }) +
       input("plain", "Operation in simple words (" + langOf(lc).name + ")", fieldVal(f, "plain", lc, plainDefault(p, lc)), { multiline: true, lang: lc, reset: true }) +
-      input("side", "Side / level", f.side, { placeholder: "e.g. left, L4–L5" }) + signerFields(f, "") +
+      input("side", "Side / level", f.side, { placeholder: "e.g. left, L4–L5" }) + dateField(f) + signerFields(f, "") +
       '<div class="cs-checks">' +
         check("emergency", "Emergency, life-saving operation", f.emergency) + interpFields(f, "") +
         check("witness", "Witness present", f.witness) +

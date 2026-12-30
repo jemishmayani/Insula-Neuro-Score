@@ -144,7 +144,7 @@
       return '<tr><th scope="row">' + esc(row.label) + "</th>" + plan.side.options.map(function (sd) {
         var lab = chartLabel(sd, row, plan), sv = savedBy[lab.toLowerCase()]; if (sv) filled++;
         return '<td><div class="select-wrap chart-sel' + (sv ? " is-saved" : "") + '"><select data-chart-cell="' + ri + '" data-side="' + esc(sd.value) + '" aria-label="' + esc(lab) + '"><option value="">–</option>' +
-          plan.main.options.map(function (o) { var c = o.code != null ? o.code : o.value; return '<option value="' + esc(o.value) + '"' + (sv && String(sv.opt) === String(o.value) ? " selected" : "") + ">" + esc(String(c) === o.label ? c : c + " · " + o.label) + "</option>"; }).join("") +
+          plan.main.options.map(function (o) { var c = o.code != null ? o.code : o.value; return '<option value="' + esc(o.value) + '"' + (sv && String(sv.opt) === String(o.value) ? " selected" : "") + ' label="' + esc(c) + '">' + esc(String(c) === o.label ? c : c + " · " + o.label) + "</option>"; }).join("") +
           "</select>" + UI.icon("down", "select-chev") + "</div></td>";
       }).join("") + "</tr>";
     }).join("");

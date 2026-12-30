@@ -1,7 +1,7 @@
 /* =========================================================================
    Insula Neuro Score — Timers for procedures, emergencies and exam practice.
    A timer is a preset and a start time, so it stays right in the background and after the app is closed. No text is typed.
-   Marks are shown and give a short vibration while the app is open; they do not wake a sleeping phone.
+   Each mark is shown and gives a clear vibration; the Android shell also gives it with the screen off (setTimerMarks).
    ========================================================================= */
 (function (global) {
   "use strict";
@@ -36,8 +36,23 @@
       groups.map(function (g) { return UI.Section({ id: "tm-" + g.toLowerCase().replace(/ /g, "-"), title: g, body: UI.CardList(P.filter(function (p) { return p.group === g; }).map(function (p) {
         var sub = p.repeat ? "Repeats until you stop it" : p.marks.length ? p.marks.map(function (m) { return m[0] / 60; }).join(", ") + " min" : "Counts up";
         return '<li class="score-card timer-row"><button type="button" class="open" data-act="timer-start" data-p="' + p.id + '"><span class="text"><span class="title">' + esc(p.name) + '</span><span class="sub">' + esc(sub) + '</span></span><span class="timer-go">Start</span></button>' + (p.href ? '<a class="alt-view" href="' + p.href + '" data-nav aria-label="Open the page on ' + esc(p.name) + '">' + UI.icon("guide") + '<span aria-hidden="true">Page</span></a>' : "") + "</li>"; }), g) }); }).join("") +
-      '<p class="drug-note">Marks show and vibrate only while the app is open. They do not replace a theatre clock or a monitor alarm.</p>';
+      UI.Section({ id: "tm-buzz", title: "Alert", body: UI.Toggle({ id: "timer-buzz", label: "Vibrate at each mark", description: "Three pulses at the next goal, also with the screen off.", checked: global.Store.get().timerBuzz, act: "timer-buzz" }) }) +
+      '<p class="drug-note">A timer here does not replace a theatre clock or a monitor alarm.</p>';
   }
+  function native(name, arg) { try { var A = global.Android; if (A && A[name]) { if (arg === undefined) A[name](); else A[name](arg); return true; } } catch (e) {} return false; }
+  function buzz() { if (!native("buzz") && global.navigator && navigator.vibrate) try { navigator.vibrate([450, 180, 450, 180, 700]); } catch (e) {} }
+  /** Times of the coming marks of every running timer. A repeating timer gives its next 40 rounds. */
+  function coming() {
+    var st = global.Store.get(), now = Date.now(), out = []; if (!st.timerBuzz) return out;
+    st.timers.forEach(function (t) {
+      var p = preset(t.p); if (!p || t.held != null) return;
+      if (p.repeat) { var k = Math.floor((now - t.start) / 1000 / p.repeat); for (var i = 1; i <= 40; i++) out.push(t.start + (k + i) * p.repeat * 1000); }
+      else p.marks.forEach(function (m) { var at = t.start + m[0] * 1000; if (at > now) out.push(at); });
+    });
+    return out.sort(function (a, b) { return a - b; }).slice(0, 120);
+  }
+  function plan() { native("setTimerMarks", coming().join(",")); }
+  function setBuzz(on) { global.Store.update(function (x) { x.timerBuzz = !!on; return x; }); plan(); if (on) buzz(); }
   var iv = 0, last = {}, HOOK = {};
   function tick() {
     var ts = global.Store.get().timers; if (!ts.length) { clearInterval(iv); iv = 0; return; }
@@ -46,12 +61,12 @@
       if (el) { el.querySelector(".timer-c").textContent = clock(s); el.querySelector(".timer-x").textContent = next(p, s); }
       if (was != null && s > was && s - was < 5) {
         var hit = p.repeat ? (Math.floor(s / p.repeat) > Math.floor(was / p.repeat) ? "next round" : null) : (p.marks.filter(function (m) { return m[0] > was && m[0] <= s; })[0] || [])[1];
-        if (hit && HOOK.mark) HOOK.mark(p.name + ": " + hit);
+        if (hit) { if (global.Store.get().timerBuzz) buzz(); if (HOOK.mark) HOOK.mark(p.name + ": " + hit); }
       }
       last[t.id] = s;
     });
   }
-  function start() { if (!iv && global.Store.get().timers.length) iv = setInterval(tick, 500); }
+  function start() { plan(); if (!iv && global.Store.get().timers.length) iv = setInterval(tick, 500); }
   function click(act, d) {
     global.Store.update(function (x) {
       if (act === "timer-start") { if (x.timers.length >= 6) x.timers.shift(); x.timers.unshift({ id: "t" + Date.now().toString(36), p: d.p, start: Date.now(), held: null }); }
@@ -63,5 +78,5 @@
     });
     start();
   }
-  global.Timers = { body: body, click: click, start: start, hook: function (h) { HOOK = h; }, presets: P, clock: clock };
+  global.Timers = { body: body, click: click, start: start, setBuzz: setBuzz, coming: coming, hook: function (h) { HOOK = h; }, presets: P, clock: clock };
 })(window);

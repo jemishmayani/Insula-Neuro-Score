@@ -101,13 +101,17 @@ public class MainActivity extends Activity {
                         .setMinMargins(PrintAttributes.Margins.NO_MARGINS).build());   // the page margins come from the sheet's CSS (@page 14 mm)
             }});
         }
-        /** Installed version name (from the manifest), shown in Settings → About and compared with the latest release. */
+        /** A timer has reached a mark while the app is on screen: a clear triple vibration. */
+        @JavascriptInterface public void buzz() { TimerBuzz.buzz(getApplicationContext()); }
+        /** Times of the coming timer marks (epoch ms, comma separated), so they are felt with the screen off too. */
+        @JavascriptInterface public void setTimerMarks(String times) { TimerBuzz.schedule(getApplicationContext(), times); }
         /** A light tick on tab changes and favourites; follows the phone's own touch-vibration setting. */
         @JavascriptInterface public void haptic() {
             runOnUiThread(new Runnable() { public void run() {
                 if (web != null) web.performHapticFeedback(android.view.HapticFeedbackConstants.KEYBOARD_TAP);
             }});
         }
+        /** Installed version name (from the manifest), shown in Settings → About and compared with the latest release. */
         @JavascriptInterface public String appVersion() {
             try { return getPackageManager().getPackageInfo(getPackageName(), 0).versionName; } catch (Exception e) { return ""; }
         }
@@ -394,6 +398,7 @@ public class MainActivity extends Activity {
 
     @Override protected void onResume() {
         super.onResume();
+        TimerBuzz.onScreen = true;
         if (web != null) web.onResume();
         if (restoreBarsOnResume && web != null) { restoreBarsOnResume = false; applyBars(lastDark); }
     }
@@ -402,6 +407,7 @@ public class MainActivity extends Activity {
     // (the page must keep laying out the sheet that is being printed).
     @Override protected void onPause() {
         super.onPause();
+        TimerBuzz.onScreen = false;
         if (web != null && !restoreBarsOnResume) web.onPause();
     }
 

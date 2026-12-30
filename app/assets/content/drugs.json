@@ -984,6 +984,13 @@
   "r10_lee2009": "Lee WM, Hynan LS, Rossaro L, et al. Intravenous N-acetylcysteine improves transplant-free survival in early stage non-acetaminophen acute liver failure. Gastroenterology. 2009;137(3):856-864.",
   "r10_aldactone": "Aldactone (spironolactone) tablets US prescribing information, Pfizer, revised Nov 2025.",
   "r10_hctz": "Hydrochlorothiazide tablets US prescribing information, updated 20 Nov 2025 (DailyMed); and Drugs.com dosage summary.",
+  "r11_dificid": "Dificid (fidaxomicin) tablets and oral suspension, US prescribing information, Merck, updated October 2024 (DailyMed setid dd966338-c820-4270-b704-09ef75fa3ceb).",
+  "r11_dificlir": "Dificlir (fidaxomicin) 200 mg film-coated tablets, EU summary of product characteristics (European Medicines Agency).",
+  "r11_cdi": "Johnson S, Lavergne V, Skinner AM, et al. Clinical practice guideline by the IDSA and SHEA: 2021 focused update guidelines on management of Clostridioides difficile infection in adults. Clin Infect Dis. 2021;73(5):e1029-e1044.",
+  "r11_unasyn": "Unasyn (ampicillin and sulbactam) for injection, US prescribing information, Pfizer (DailyMed setid 155c7ec0-5862-404f-b1d0-f278f8a8bbda).",
+  "r11_idsa_amr": "Tamma PD, Heil EL, Justo JA, et al. Infectious Diseases Society of America 2024 guidance on the treatment of antimicrobial-resistant Gram-negative infections. Clin Infect Dis. 2024.",
+  "r11_sulbactam": "Sulbactam for carbapenem-resistant Acinetobacter baumannii infections: a literature review. JAC Antimicrob Resist. 2025;7(2):dlaf055.",
+  "r11_crab_csf": "Ampicillin-sulbactam for treatment of carbapenem-resistant Acinetobacter baumannii meningitis. Cureus. 2025. doi:10.7759/cureus.97017 (single case).",
   "d01_mannitol_dm": "Mannitol injection (Osmitrol) prescribing information. DailyMed, US National Library of Medicine; label revised 2023.",
   "d01_dexa_dm": "Dexamethasone sodium phosphate injection prescribing information, Fresenius Kabi USA, revised Oct 2024 (DailyMed setid 4fedef4f-ec96-4f36-b2f0-01e243e3b89e).",
   "d01_solumedrol_pi": "Solu-Medrol (methylprednisolone sodium succinate for injection) prescribing information, Pfizer (pfizermedical.com), accessed Dec 2026.",
@@ -1562,6 +1569,7 @@
    "drugs": [
     "benzylpenicillin",
     "ampicillin",
+    "ampicillin-sulbactam",
     "cloxacillin",
     "flucloxacillin",
     "co-amoxiclav",
@@ -1653,7 +1661,8 @@
     "chloramphenicol",
     "fosfomycin",
     "sulfadiazine",
-    "rifaximin"
+    "rifaximin",
+    "fidaxomicin"
    ]
   },
   {
@@ -26790,6 +26799,126 @@
    ]
   },
   {
+   "id": "ampicillin-sulbactam",
+   "name": "Ampicillin-sulbactam",
+   "class": "Aminopenicillin with a beta-lactamase inhibitor",
+   "topics": [],
+   "pd": [
+    "Ampicillin blocks bacterial cell wall synthesis. Sulbactam protects it from many beta-lactamases, and in Acinetobacter it also binds penicillin-binding proteins 1 and 3 and kills the organism itself."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 1 h each; 5 h at CrCl 15 to 29 mL/min, 9 h at 5 to 14"
+    ],
+    [
+     "Protein binding",
+     "Ampicillin 28%, sulbactam 38%"
+    ],
+    [
+     "CSF",
+     "Both enter when the meninges are inflamed"
+    ],
+    [
+     "Excretion",
+     "75 to 85% unchanged in urine within 8 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Skin, abdominal and gynaecological infection",
+       "note": null
+      },
+      {
+       "text": "Acinetobacter infection",
+       "note": "high dose, off-label, with a second drug"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Acinetobacter meningitis or ventriculitis",
+       "note": "case reports only"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Skin, abdominal or gynaecological infection",
+     "1.5 to 3 g of the combination every 6 hours; No more than 4 g of sulbactam a day, which is 12 g of the combination"
+    ],
+    [
+     "Carbapenem-resistant Acinetobacter (off-label high dose, with a second drug)",
+     "9 g of the combination every 8 hours, each over 4 hours; Or 27 g over 24 hours as a continuous infusion; Mild infection with a sensitive strain: 3 g every 4 hours"
+    ]
+   ],
+   "contra": [
+    "Do not give it after anaphylaxis or Stevens-Johnson syndrome with any beta-lactam.",
+    "Do not give it if it caused jaundice or liver injury before."
+   ],
+   "interactions": [
+    "Probenecid raises its levels.",
+    "Allopurinol makes an ampicillin rash more likely.",
+    "Aminoglycosides are inactivated if mixed in the same bag or line. Give them separately."
+   ],
+   "adverse": [
+    "The IM injection hurts (16%).",
+    "Diarrhoea (3%) and vein irritation (3%) may occur.",
+    "Rash (under 2%) may occur.",
+    "Anaphylaxis can occur.",
+    "Hepatitis or cholestatic jaundice can occur, rarely fatal.",
+    "Severe skin reactions can occur.",
+    "Clostridioides difficile colitis can follow, up to two months later.",
+    "Seizures can occur when levels are high, mostly in kidney failure."
+   ],
+   "monitor": [
+    "Follow kidney function, sodium, liver tests and blood count on long or high-dose courses.",
+    "Ask the laboratory for the MIC when treating Acinetobacter."
+   ],
+   "special": [
+    "Avoid it in infectious mononucleosis, because a rash is very likely.",
+    "Each 3 g holds about 230 mg (10 mmol) of sodium, so the high dose gives about 90 mmol a day."
+   ],
+   "refs": [
+    "r11_unasyn",
+    "r11_idsa_amr",
+    "r11_sulbactam",
+    "r11_crab_csf"
+   ],
+   "strengths": [
+    {
+     "t": "Vial 1.5 g made up to 4 mL",
+     "a": 1500,
+     "u": "mg",
+     "v": 4,
+     "f": "!"
+    },
+    {
+     "t": "Vial 3 g made up to 8 mL",
+     "a": 3000,
+     "u": "mg",
+     "v": 8,
+     "f": "!"
+    }
+   ],
+   "alerts": [
+    {
+     "type": "dose_unit",
+     "text": "3 g means ampicillin 2 g with sulbactam 1 g. Write the total and say it is the combination."
+    }
+   ],
+   "family": "penicillins",
+   "terms": [
+    "ampicillin-sulbactam"
+   ]
+  },
+  {
    "id": "andexanet",
    "name": "Andexanet alfa",
    "class": "Recombinant factor Xa decoy (factor Xa inhibitor reversal)",
@@ -41567,6 +41696,85 @@
    "family": "haemostasis",
    "terms": [
     "fibrinogen concentrate"
+   ]
+  },
+  {
+   "id": "fidaxomicin",
+   "name": "Fidaxomicin",
+   "class": "Macrolide antibacterial (acts only in the gut)",
+   "topics": [],
+   "pd": [
+    "It binds bacterial RNA polymerase and stops RNA synthesis, which kills C. difficile. The effect lasts 6 to 10 hours after the drug has gone. It has little action on most other gut bacteria."
+   ],
+   "pk": [
+    [
+     "Absorption",
+     "Minimal; it stays in the gut"
+    ],
+    [
+     "Half-life",
+     "About 11.7 h; active metabolite 11.2 h"
+    ],
+    [
+     "Metabolism",
+     "Hydrolysed to OP-1118, which is active; not by CYP enzymes"
+    ],
+    [
+     "Excretion",
+     "Over 92% in faeces, under 1% in urine"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Clostridioides difficile infection",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Clostridioides difficile infection, first episode or recurrence",
+     "200 mg twice a day for 10 days"
+    ],
+    [
+     "Recurrence, extended-pulsed course",
+     "200 mg twice a day on days 1 to 5; No dose on day 6; Then 200 mg once every other day on days 7 to 25"
+    ]
+   ],
+   "contra": [
+    "Do not give it in allergy to fidaxomicin."
+   ],
+   "interactions": [
+    "Ciclosporin raises its level about twofold. The US label advises no dose change.",
+    "Digoxin, warfarin, midazolam and omeprazole are not affected."
+   ],
+   "adverse": [
+    "Nausea (11%) and vomiting (7%) may occur.",
+    "Abdominal pain (6%) may occur.",
+    "Gut bleeding was reported in 4%, against 2% with vancomycin.",
+    "Anaemia or neutropenia can occur (about 2% each).",
+    "Allergy with rash, breathlessness or angioedema can occur."
+   ],
+   "monitor": [
+    "Follow stool frequency, fluid balance, white cell count and creatinine."
+   ],
+   "special": [
+    "Take care in allergy to another macrolide, because some patients reacted to both.",
+    "It does not work for any infection outside the gut."
+   ],
+   "refs": [
+    "r11_dificid",
+    "r11_dificlir",
+    "r11_cdi"
+   ],
+   "alerts": [],
+   "family": "other_antibacterials",
+   "terms": [
+    "fidaxomicin"
    ]
   },
   {

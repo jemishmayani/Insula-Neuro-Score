@@ -231,6 +231,7 @@
   }
   /** Called by the native back button. Returns true if handled in-app (false = let Android close). */
   window.handleBack = function () {
+    if (window.Picker && window.Picker.close()) return true;
     if (UI.closeAlert && UI.closeAlert()) return true;
     if (window.DoseSheet && window.DoseSheet.close()) return true;
     if (depth > 0) { depth--; goingBack = true; history.back(); return true; }
@@ -914,7 +915,7 @@
       // names of linked drugs, protocols, consent procedures and notes come from their own data: load it once, then redraw
       var rel = t.related || {}, need = [];
       [["Drugs", ["drugs", "protocols"]], ["Consent", ["consent"]], ["Exam", ["exam"]], ["Library", ["library"]]].forEach(function (m) {
-        if (!window[m[0]].data() && m[1].some(function (k) { return (rel[k] || []).length; })) need.push(window[m[0]].load(loadJSON)); });
+        if (!window[m[0]].data() && m[1].some(function (k) { return (rel[k] || []).length; }) || m[0] === "Drugs" && !window.Drugs.data()) need.push(window[m[0]].load(loadJSON)); });
       if (need.length) Promise.all(need).then(redraw).catch(function () {});
       var ref = (lib ? "l:" : "e:") + t.id;
       return show({ title: C.title, body: E.topicBody(t) + noteBlock(ref, t.title), actions: [refStar(ref)] }, t.title);
@@ -939,7 +940,9 @@
     var b = ev.target.closest && ev.target.closest(".doc [data-doc], .doc [data-act]");
     if (b) window.Documents.click(b, { toast: toast, caseText: caseText, open: function (id, edit) { documentsScreen({ kind: "t", id: id }, edit); } });
   });
-  window.Timers.hook({ mark: function (msg) { haptic(); toast(msg); announce(msg); } }); window.Timers.start();
+  window.Timers.hook({ mark: function (msg) { toast(msg); announce(msg); } }); window.Timers.start();
+
+  document.addEventListener("change", function (ev) { if (ev.target.id === "timer-buzz") window.Timers.setBuzz(ev.target.checked); });
 
   /* ---------------- PERSONAL NOTES on reference pages ----------------
      The user's own study notes, one per page, saved on this phone and included in the settings backup. */
