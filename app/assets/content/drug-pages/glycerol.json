@@ -97,7 +97,7 @@
  "check": [
   "No US or UK IV label exists: the IV, oral and glaucoma doses are from trials and general references, not a label",
   "Check that your hospital stocks a product for IV use",
-  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+  "Only the main dose was checked against its source, on 27 December 2026. The rest of this page still needs checking"
  ],
  "paeds": [],
  "boxed": []

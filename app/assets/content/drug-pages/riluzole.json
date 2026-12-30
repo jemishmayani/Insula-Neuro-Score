@@ -16,7 +16,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "Not recommended in children: no safety or efficacy data.",
+ "paeds_note": "It is not recommended in children: no safety or efficacy data.",
  "renal": [
   "It is not recommended, because repeated doses have not been studied."
  ],
@@ -75,6 +75,6 @@
   "pi"
  ],
  "check": [
-  "Meal timing advice is from the US label; the UK SmPC gives none"
+  "Meal timing advice is from the US label. The UK SmPC gives none"
  ]
 }

@@ -28,7 +28,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "Not recommended in children since the 2013 EU review; older paediatric doses are no longer licensed.",
+ "paeds_note": "It is not recommended in children since the 2013 EU review. Older paediatric doses are no longer licensed.",
  "renal": [
   "In moderate impairment titrate for each patient, and monitor the patient and kidney function closely.",
   "It is not recommended in severe impairment."
@@ -86,6 +86,6 @@
  ],
  "check": [
   "Indian modified-release schedules (for example 450 mg once daily) were not confirmed from a CDSCO label",
-  "Evidence for back pain is thin; EMA found benefit not shown outside post-stroke spasticity"
+  "Evidence for back pain is thin. EMA found benefit not shown outside post-stroke spasticity"
  ]
 }

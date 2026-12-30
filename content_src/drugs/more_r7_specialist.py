@@ -140,7 +140,7 @@ add("ofatumumab", "Ofatumumab", "Anti-CD20 monoclonal antibody (subcutaneous)",
     [],
     summary="Ofatumumab is a B-cell treatment for relapsing multiple sclerosis that patients inject every month. It works like ocrelizumab but needs no infusion centre. An older IV product for leukaemia uses far higher doses.",
     adult=[D("Relapsing multiple sclerosis", ("SC", ["20 mg at weeks 0, 1 and 2 (no dose at week 3)", "From week 4: 20 mg once a month", "Missed dose: give as soon as possible"]))],
-    paeds_note="Not established in children.",
+    paeds_note="It is not established in children.",
     renal=[
             "No change is expected.",
         ], hepatic=[
@@ -190,7 +190,7 @@ add("fampridine", "Fampridine (dalfampridine)", "Potassium-channel blocker",
     [],
     summary="Fampridine improves walking speed in some people with multiple sclerosis. It does not change the disease. Seizures become much more likely with a higher dose or poor kidney function, so 10 mg twice daily is the ceiling.",
     adult=[D("Walking difficulty in multiple sclerosis", ("Oral, prolonged release", ["10 mg twice daily, 12 hours apart", "Do not exceed; higher doses add seizures, not benefit", "Stop if walking has not improved after 2 to 4 weeks (UK practice)"]))],
-    paeds_note="Not established in children.",
+    paeds_note="It is not established in children.",
     renal=[
             "CrCl 50 mL/min or less: contraindicated",
             "CrCl 51 to 80 mL/min: seizure risk may be higher; weigh carefully",
@@ -241,7 +241,7 @@ add("lecanemab", "Lecanemab", "Anti-amyloid monoclonal antibody",
     summary="Lecanemab is an antibody that clears amyloid in early Alzheimer's disease with proven amyloid. It modestly slows decline. It can cause brain swelling and bleeding (ARIA), so MRI is repeated. This also matters if the patient presents with a possible stroke.",
     adult=[D("Early Alzheimer's disease (mild cognitive impairment or mild dementia), starting", ("IV", ["10 mg/kg every 2 weeks, over about 1 hour"]), ("SC autoinjector (US)", ["500 mg once a week"])),
            D("Early Alzheimer's disease, after 18 months", ("IV", ["Continue every 2 weeks, or change to 10 mg/kg every 4 weeks"]), ("SC autoinjector (US)", ["360 mg once a week"]))],
-    paeds_note="Not for children.",
+    paeds_note="It is not for children.",
     renal=[
             "No change is expected.",
         ], hepatic=[
@@ -295,7 +295,7 @@ add("safinamide", "Safinamide", "Reversible MAO-B inhibitor",
     ["pd-treatment"],
     summary="Safinamide is added to levodopa for Parkinson's disease when each dose wears off. Unlike selegiline and rasagiline it blocks MAO-B reversibly, and it also dampens glutamate release.",
     adult=[D("Parkinson's disease with off periods, with levodopa", ("Oral", ["50 mg once daily at the same time each day", "After 2 weeks: 100 mg once daily if needed (maximum)"]))],
-    paeds_note="Not for children.",
+    paeds_note="It is not for children.",
     renal=[
             "No dose change is needed.",
         ], hepatic=[
@@ -449,14 +449,14 @@ add("zolmitriptan", "Zolmitriptan", "Triptan (5-HT1B/1D agonist)",
             "Keep use to fewer than 10 days a month.",
             "Ask about chest symptoms after the first dose.",
         ], refs=["r7_zomig", "p4_ean_cluster"],
-    check=["The nasal dose for cluster headache comes from trials and guideline practice; the US label states it is not established"])
+    check=["The nasal dose for cluster headache comes from trials and guideline practice. The US label states it is not established"])
 
 add("betahistine", "Betahistine", "Histamine analogue (vestibular)",
     [("Absorption", "Rapid; broken down almost completely to 2-pyridylacetic acid"), ("Excretion", "Urine, about 85% as the metabolite"), ("Half-life", "About 3.5 h (metabolite)")],
     [],
     summary="Betahistine is widely prescribed for vertigo in India and Europe, but it is licensed only for Meniere's syndrome. In the largest trial it was no better than placebo for the number of attacks.",
     adult=[D("Meniere's syndrome: vertigo, tinnitus, hearing loss", ("Oral", ["Start 16 mg three times daily with food", "Maintenance 24 to 48 mg/day in divided doses; maximum 48 mg/day"]))],
-    paeds_note="Not recommended under 18.",
+    paeds_note="It is not recommended under 18.",
     renal=[
             "There is no set change.",
         ], hepatic=[
@@ -667,7 +667,7 @@ add("zoledronic-acid", "Zoledronic acid", "Bisphosphonate (IV)",
     adult=[D("Bone metastases or myeloma", ("IV infusion", ["4 mg over at least 15 minutes, every 3 to 4 weeks", "Add calcium 500 mg and vitamin D 400 units daily"])),
            D("High calcium in cancer (corrected 12 mg/dL or more)", ("IV infusion", ["Rehydrate first, then 4 mg once over at least 15 minutes", "Repeat after at least 7 days if needed"])),
            D("Osteoporosis (separate 5 mg product)", ("IV infusion", ["5 mg once a year over at least 15 minutes"]))],
-    paeds_note="Not established in children; specialist use only.",
+    paeds_note="It is not established in children. Only specialists should use it.",
     renal=[
             "For metastases or myeloma give 3.5 mg at CrCl 50 to 60 mL/min, 3.3 mg at 40 to 49 mL/min and 3 mg at 30 to 39 mL/min.",
             "CrCl under 30 mL/min: not recommended",
@@ -723,7 +723,7 @@ add("eptifibatide", "Eptifibatide", "Glycoprotein IIb/IIIa inhibitor",
     adult=[D("Coronary intervention (label)", ("IV", ["180 micrograms/kg bolus, then 2 micrograms/kg/min", "Second 180 micrograms/kg bolus 10 minutes after the first"])),
            D("Acute coronary syndrome (label)", ("IV", ["180 micrograms/kg bolus, then 2 micrograms/kg/min for up to 72 hours"])),
            D("Clot during neurointervention (off-label)", ("IV or intra-arterial", ["No agreed dose: follow your unit's protocol, after excluding haemorrhage"]))],
-    paeds_note="Not established in children.",
+    paeds_note="It is not established in children.",
     renal=[
             "CrCl under 50 mL/min: same bolus, infusion 1 microgram/kg/min",
             "It is contraindicated on dialysis.",
@@ -775,7 +775,7 @@ add("bivalirudin", "Bivalirudin", "Direct thrombin inhibitor (IV)",
     summary="Bivalirudin is a very short-acting anticoagulant for coronary intervention, including in heparin-induced thrombocytopenia (HIT). It depends less on the liver than argatroban. There is no antidote.",
     adult=[D("Coronary intervention, with or without HIT (label)", ("IV", ["0.75 mg/kg bolus, then 1.75 mg/kg/h for the procedure", "Check ACT after 5 minutes; extra 0.3 mg/kg if needed"])),
            D("HIT without a procedure (off-label)", ("IV infusion", ["About 0.15 mg/kg/h with no bolus, adjusted to 1.5 to 2.5 times the baseline aPTT", "Lower in kidney impairment; ask haematology"]))],
-    paeds_note="Not established in children.",
+    paeds_note="It is not established in children.",
     renal=[
             "During a procedure, bolus unchanged: CrCl under 30 mL/min 1 mg/kg/h; dialysis 0.25 mg/kg/h",
             "Check the ACT.",
@@ -816,7 +816,7 @@ add("bivalirudin", "Bivalirudin", "Direct thrombin inhibitor (IV)",
             "Follow the ACT in procedures and the aPTT in HIT.",
             "Check haemoglobin, platelets and creatinine.",
         ], refs=["r7_bivalirudin"],
-    check=["The dose for HIT without a procedure, and the exact infusion rates in kidney impairment, were not re-read on 25 December 2026; current labels say to reduce the infusion"])
+    check=["The dose for HIT without a procedure, and the exact infusion rates in kidney impairment, were not re-read on 25 December 2026. Current labels say to reduce the infusion"])
 
 add("tocilizumab", "Tocilizumab", "Interleukin-6 receptor antibody",
     [("Route", "IV or subcutaneous"), ("Metabolism", "Broken down as a protein"), ("Half-life", "Up to 18 to 19 days at steady state in giant cell arteritis")],

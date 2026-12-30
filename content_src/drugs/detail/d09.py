@@ -27,7 +27,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Safety and efficacy in children have not been established; specialist use only.",
+        "paeds_note": "Safety and efficacy in children have not been established. Only specialists should use it.",
         "renal": [
             "No dose change is needed in mild or moderate impairment.",
             "It has not been studied when eGFR is below 30 mL/min/1.73 m2.",
@@ -173,7 +173,7 @@ DETAIL = {
                 {"route": "Intradetrusor", "lines": ["34 kg or more: 200 units", "Under 34 kg: 6 units/kg"]},
             ]},
         ],
-        "paeds_note": "Blepharospasm is licensed from 12 years; chronic migraine and cervical dystonia are adult indications only.",
+        "paeds_note": "Blepharospasm is licensed from 12 years. Chronic migraine and cervical dystonia are adult indications only.",
         "renal": [
             "No dose change is needed, because very little reaches the blood.",
         ],
@@ -231,7 +231,7 @@ DETAIL = {
             "At review check spasticity scores and function.",
         ],
         "refs": ["mi_botox", "mi_sign155", "mi_nice_cg150"],
-        "check": ["The 24-hour discard time and needle size follow the US label; confirm against the product in use"],
+        "check": ["The 24-hour discard time and needle size follow the US label. Confirm against the product in use"],
     },
 
     "verapamil": {
@@ -248,7 +248,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "No paediatric headache dose; use in children (mainly for arrhythmia) is specialist only.",
+        "paeds_note": "No paediatric headache dose. Use in children (mainly for arrhythmia) is specialist only.",
         "renal": [
             "No routine dose change is needed. Use it with care.",
             "Haemodialysis does not remove it.",
@@ -313,7 +313,7 @@ DETAIL = {
             "With carbamazepine check its level.",
         ],
         "refs": ["r3n_securon", "r3n_nice_cg150"],
-        "check": ["Cluster headache titration (80 mg steps, up to 960 mg/day) is specialist practice, not a labelled dose", "Intra-arterial vasospasm dosing varies by centre; follow the local neurointerventional protocol"],
+        "check": ["Cluster headache titration (80 mg steps, up to 960 mg/day) is specialist practice, not a labelled dose", "Intra-arterial vasospasm dosing varies by centre. Follow the local neurointerventional protocol"],
     },
 
     "indometacin": {
@@ -331,7 +331,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not recommended in children (safety not established in the UK SmPC). IV indometacin for patent ductus arteriosus in preterm neonates is a separate neonatal product.",
+        "paeds_note": "It is not recommended in children (safety not established in the UK SmPC). IV indometacin for patent ductus arteriosus in preterm neonates is a separate neonatal product.",
         "renal": [
             "Avoid it in significant impairment, because it can cause acute kidney injury and hyperkalaemia.",
             "If it cannot be avoided, use the lowest dose and check creatinine.",
@@ -398,7 +398,7 @@ DETAIL = {
             "In long-term use examine the eyes.",
         ],
         "refs": ["r3n_indometacin", "r3n_ichd3", "d09_fda_nsaid20"],
-        "check": ["The US boxed NSAID warning is from the class labelling, not the UK suppository SmPC", "Oral capsule doses for arthritis and gout are from general labelling; confirm with the Indian product leaflet"],
+        "check": ["The US boxed NSAID warning is from the class labelling, not the UK suppository SmPC", "Oral capsule doses for arthritis and gout are from general labelling. Confirm with the Indian product leaflet"],
     },
 
     "pregabalin": {
@@ -422,7 +422,7 @@ DETAIL = {
                 {"route": "Oral solution or capsules", "lines": ["30 kg or more: start 2.5 mg/kg/day, maximum 10 mg/kg/day (not over 600 mg/day), in 2 or 3 doses", "Under 30 kg: start 3.5 mg/kg/day, maximum 14 mg/kg/day, in 3 doses (2 or 3 from age 4)", "Increase about weekly"]},
             ]},
         ],
-        "paeds_note": "Not licensed for pain in children.",
+        "paeds_note": "It is not licensed for pain in children.",
         "renal": [
             "CrCl 30 to 60 mL/min: 75 to 300 mg/day in 2 or 3 doses",
             "CrCl 15 to 30: 25 to 150 mg/day in 1 or 2 doses",
@@ -482,7 +482,7 @@ DETAIL = {
             "Ask about mood and misuse, and check weight.",
         ],
         "refs": ["opd_lyrica", "opd_nice_np", "d09_mhra_pregabalin", "opd_nice_ng59"],
-        "check": ["The 600 mg/day ceiling for peripheral neuropathic pain other than diabetic neuropathy follows the UK and EU label; the US caps diabetic neuropathy at 300 mg/day"],
+        "check": ["The 600 mg/day ceiling for peripheral neuropathic pain other than diabetic neuropathy follows the UK and EU label. The US caps diabetic neuropathy at 300 mg/day"],
     },
 
     "gabapentin": {
@@ -500,7 +500,7 @@ DETAIL = {
                 {"route": "Oral solution, capsules or tablets", "lines": ["Start 10 to 15 mg/kg/day in 3 doses, titrated over about 3 days", "Age 3 to 4: 40 mg/kg/day in 3 doses", "Age 5 to 11: 25 to 35 mg/kg/day in 3 doses", "Up to 50 mg/kg/day was tolerated in a long-term study"]},
             ]},
         ],
-        "paeds_note": "The UK licence for add-on epilepsy starts at 6 years. Not licensed for pain in children.",
+        "paeds_note": "The UK licence for add-on epilepsy starts at 6 years. It is not licensed for pain in children.",
         "renal": [
             "CrCl 30 to 59 mL/min: 400 to 1400 mg/day in 2 doses",
             "CrCl 15 to 29: 200 to 700 mg once daily",
@@ -642,7 +642,7 @@ DETAIL = {
             "Check blood pressure on standing, and ask about falls.",
         ],
         "refs": ["opd_amitrip_uk", "opd_amitrip_us", "opd_nice_np"],
-        "check": ["Enuresis doses by age follow the UK SmPC; confirm on the current leaflet"],
+        "check": ["Enuresis doses by age follow the UK SmPC. Confirm on the current leaflet"],
     },
 
     "duloxetine": {
@@ -666,7 +666,7 @@ DETAIL = {
                 {"route": "Oral", "lines": ["30 mg once daily, may increase to 60 mg once daily"]},
             ]},
         ],
-        "paeds_note": "Not licensed for neuropathic pain in children.",
+        "paeds_note": "It is not licensed for neuropathic pain in children.",
         "renal": [
             "Avoid it when CrCl is below 30 mL/min.",
             "No change is needed in mild to moderate impairment.",
@@ -677,6 +677,7 @@ DETAIL = {
         ],
         "pregnancy": [
             "Late exposure can cause adaptation problems in the newborn and raises the risk of postpartum haemorrhage.",
+            "Use it only if the benefit outweighs the risk.",
         ],
         "lactation": [
             "Low levels pass into milk. The EU label advises against breastfeeding.",
@@ -734,7 +735,7 @@ DETAIL = {
             "Check liver tests if symptoms suggest liver injury.",
         ],
         "refs": ["opd_cymbalta_us", "opd_cymbalta_eu", "opd_nice_np"],
-        "check": ["Paediatric GAD and fibromyalgia doses follow the US Cymbalta label; confirm against the current revision"],
+        "check": ["Paediatric GAD and fibromyalgia doses follow the US Cymbalta label. Confirm against the current revision"],
     },
 
     "baclofen": {
@@ -814,7 +815,7 @@ DETAIL = {
             "In pump patients check refill dates, reservoir volume and early signs of withdrawal.",
         ],
         "refs": ["d09_lioresal_uk", "opd_baclofen_oral", "opd_baclofen_it", "ismp_high"],
-        "check": ["The UK hospital-only ceiling of 100 mg/day was not re-read in the current SmPC; confirm before use"],
+        "check": ["The UK hospital-only ceiling of 100 mg/day was not re-read in the current SmPC. Confirm before use"],
     },
 
     "tizanidine": {
@@ -880,7 +881,7 @@ DETAIL = {
             "Watch for sedation.",
         ],
         "refs": ["opd_zanaflex", "ismp_lasa"],
-        "check": ["Liver test schedule (1, 3 and 6 months) is from US labelling; Indian leaflets vary"],
+        "check": ["Liver test schedule (1, 3 and 6 months) is from US labelling. Indian leaflets vary"],
     },
 
     "nortriptyline": {
@@ -897,7 +898,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not recommended in children under 12; adolescent dosing is in the adult section.",
+        "paeds_note": "It is not recommended in children under 12. Adolescent dosing is in the adult section.",
         "renal": [
             "There is no set adjustment, so start low.",
         ],
@@ -958,7 +959,7 @@ DETAIL = {
             "Above 100 mg/day check the plasma level.",
         ],
         "refs": ["pn_nortrip_us", "pn_nortrip_uk", "pn_neupsig"],
-        "check": ["Low-dose titration for pain (10 to 25 mg steps) is general practice; NeuPSIG gives only the class range"],
+        "check": ["Low-dose titration for pain (10 to 25 mg steps) is general practice. NeuPSIG gives only the class range"],
     },
 
     "capsaicin": {
@@ -973,7 +974,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not established in children; both products are for adults.",
+        "paeds_note": "It is not established in children. Both products are for adults.",
         "renal": [
             "No dose change is needed, because very little reaches the blood.",
         ],
@@ -1022,7 +1023,7 @@ DETAIL = {
             "Score pain at 2 to 12 weeks to decide whether to repeat it.",
         ],
         "refs": ["pn_qutenza_eu", "pn_qutenza_us", "pn_axsain_uk", "pn_neupsig"],
-        "check": ["Breastfeeding advice after the patch is not clearly stated in the labels read; confirm with the current SmPC"],
+        "check": ["Breastfeeding advice after the patch is not clearly stated in the labels read. Confirm with the current SmPC"],
     },
 
     "methylcobalamin": {
@@ -1083,7 +1084,7 @@ DETAIL = {
             "When treating deficiency check serum B12, the blood count and MMA or homocysteine.",
         ],
         "refs": ["pn_mecobal_jp", "d09_methycobal_inj", "d09_rozebalamin_pmda", "pn_julian2020"],
-        "check": ["No Indian national guideline or CDSCO label was found; doses follow Japanese labels", "Evidence for neuropathic pain is weak (Julian 2020 review)"],
+        "check": ["No Indian national guideline or CDSCO label was found. Doses follow Japanese labels", "Evidence for neuropathic pain is weak (Julian 2020 review)"],
     },
 
     "tolperisone": {
@@ -1097,7 +1098,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not recommended in children since the 2013 EU review; older paediatric doses are no longer licensed.",
+        "paeds_note": "It is not recommended in children since the 2013 EU review. Older paediatric doses are no longer licensed.",
         "renal": [
             "In moderate impairment titrate for each patient, and monitor the patient and kidney function closely.",
             "It is not recommended in severe impairment.",
@@ -1150,7 +1151,7 @@ DETAIL = {
             "In impairment check kidney and liver function.",
         ],
         "refs": ["pn_ema_tolperisone", "pn_tolperisone_hu"],
-        "check": ["Indian modified-release schedules (for example 450 mg once daily) were not confirmed from a CDSCO label", "Evidence for back pain is thin; EMA found benefit not shown outside post-stroke spasticity"],
+        "check": ["Indian modified-release schedules (for example 450 mg once daily) were not confirmed from a CDSCO label", "Evidence for back pain is thin. EMA found benefit not shown outside post-stroke spasticity"],
     },
 
     "thiocolchicoside": {
@@ -1232,7 +1233,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not established under 15 years.",
+        "paeds_note": "It is not established under 15 years.",
         "renal": ["It has not been studied, so use it with care"],
         "hepatic": [
             "In mild impairment start with 5 mg and increase it slowly.",
@@ -1287,7 +1288,7 @@ DETAIL = {
             "Check the heart rate in cardiac disease.",
         ],
         "refs": ["pn_cyclobenzaprine_us", "an_acp_lbp"],
-        "check": ["Not widely marketed in India; availability varies"],
+        "check": ["It is not widely marketed in India. Availability varies"],
     },
 
     "haloperidol": {
@@ -1309,7 +1310,7 @@ DETAIL = {
                 {"route": "Oral", "lines": ["Start 0.5 mg/day, increase by 0.5 mg every 5 to 7 days", "Psychosis: 0.05 to 0.15 mg/kg/day in 2 or 3 doses", "Tourette or behaviour disorders: 0.05 to 0.075 mg/kg/day", "Little extra benefit above 6 mg/day"]},
             ]},
         ],
-        "paeds_note": "Not for children under 3. Injection is not approved for children in the US.",
+        "paeds_note": "It is not for children under 3. Injection is not approved for children in the US.",
         "renal": [
             "Adjustment is not usually needed. In severe impairment start low.",
         ],
@@ -1318,6 +1319,7 @@ DETAIL = {
         ],
         "pregnancy": [
             "After exposure in the third trimester the newborn may have extrapyramidal and withdrawal symptoms.",
+            "Use it only if the benefit justifies the risk.",
         ],
         "lactation": [
             "It passes into milk. The US label advises against breastfeeding, and the UK label asks for the benefit to be weighed against the risk.",
@@ -1371,7 +1373,7 @@ DETAIL = {
             "Look for extrapyramidal signs, and check temperature for neuroleptic malignant syndrome.",
         ],
         "refs": ["icu_haloperidol_uk", "icu_haloperidol_us", "d09_haloperidol_tab", "op_padis"],
-        "check": ["UK hepatic advice (halve starting dose) recalled from the SmPC; confirm on the current emc text"],
+        "check": ["UK hepatic advice (halve starting dose) is recalled from the UK label. Confirm it on the current emc text"],
     },
 
     "quetiapine": {
@@ -1405,6 +1407,7 @@ DETAIL = {
         ],
         "pregnancy": [
             "After exposure in the third trimester the newborn may have extrapyramidal and withdrawal symptoms.",
+            "Use it only if the benefit justifies the risk.",
         ],
         "lactation": [
             "Small amounts pass into milk. Weigh the benefit, and watch the infant for sedation.",
@@ -1459,7 +1462,7 @@ DETAIL = {
             "In ICU review the need every day.",
         ],
         "refs": ["icu_seroquel", "icu_devlin2010", "op_padis", "pi"],
-        "check": ["Low starting doses for Parkinson's or Lewy body psychosis are general practice, not a label dose", "Contraindication with strong CYP3A4 inhibitors is UK SmPC wording; the US label reduces the dose instead"],
+        "check": ["Low starting doses for Parkinson's or Lewy body psychosis are general practice, not a label dose", "Contraindication with strong CYP3A4 inhibitors is UK SmPC wording. The US label reduces the dose instead"],
     },
 
     "acetazolamide": {
@@ -1547,7 +1550,7 @@ DETAIL = {
             "Check the blood count during long-term use.",
         ],
         "refs": ["opd_iihtt", "opd_mollan", "opd_diamox_uk", "opd_diamox_us"],
-        "check": ["IV 500 mg dose for acute angle closure is from general practice; IV product not covered by the labels cited", "Renal interval adjustment numbers vary by reference; confirm locally"],
+        "check": ["IV 500 mg dose for acute angle closure is from general practice. IV product not covered by the labels cited", "Renal interval adjustment numbers vary by reference. Confirm locally"],
     },
 
     "pantoprazole": {
@@ -1630,7 +1633,7 @@ DETAIL = {
             "Ask about diarrhoea.",
         ],
         "refs": ["opd_revise", "opd_sccm_sup", "opd_protonix_iv", "opd_protonix_oral", "ismp_lasa", "pi"],
-        "check": ["REVISE figures are from its abstract and a trial summary, and the SCCM/ASHP advice from its abstract and the society's own page; full texts not read", "High-dose regimen for GI bleeding is from international consensus, not the label", "UK hepatic cap of 20 mg/day recalled from the SmPC; confirm on emc"],
+        "check": ["REVISE figures are from its abstract and a trial summary, and the SCCM/ASHP advice from its abstract and the society's own page. The full texts were not read", "High-dose regimen for GI bleeding is from international consensus, not the label", "UK hepatic cap of 20 mg/day is recalled from the UK label. Confirm it on emc"],
     },
 
     "ondansetron": {
@@ -1706,7 +1709,7 @@ DETAIL = {
             "Follow bowel function.",
         ],
         "refs": ["opd_zofran_iv", "opd_zofran_oral", "d09_mhra_ondansetron", "pi"],
-        "check": ["UK limit of 8 mg per IV dose in over-65s or over-75s (chemotherapy dosing) recalled from the SmPC; confirm on emc"],
+        "check": ["UK limit of 8 mg per IV dose in over-65s or over-75s (chemotherapy dosing) is recalled from the UK label. Confirm it on emc"],
     },
 
     "aspirin": {
@@ -1791,7 +1794,7 @@ DETAIL = {
             "Check kidney function when other nephrotoxic drugs are used.",
         ],
         "refs": ["opd_nice_stroke", "opd_eso_dapt", "opd_chance", "opd_cfr_aspirin", "opd_aspirin_uk"],
-        "check": ["Pre-eclampsia dosing (75 to 150 mg) follows obstetric guidance such as NICE NG133, not cited here", "DAPT aspirin dosing follows CHANCE; confirm with the local stroke protocol"],
+        "check": ["Pre-eclampsia dosing (75 to 150 mg) follows obstetric guidance such as NICE NG133, not cited here", "DAPT aspirin dosing follows CHANCE. Confirm with the local stroke protocol"],
     },
 
     "clopidogrel": {
@@ -1811,7 +1814,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Safety and efficacy in children have not been established; specialist use only.",
+        "paeds_note": "Safety and efficacy in children have not been established. Only specialists should use it.",
         "renal": [
             "No dose change is needed. Experience in severe impairment is limited, so watch for bleeding.",
         ],

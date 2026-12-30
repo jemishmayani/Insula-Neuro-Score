@@ -42,7 +42,8 @@
   "No dose change is needed for mild or moderate impairment (US label)."
  ],
  "pregnancy": [
-  "There are no adequate human data. High doses were toxic to development in animals."
+  "There are no adequate human data. High doses were toxic to development in animals.",
+  "Use it only if the benefit clearly outweighs the risk."
  ],
  "lactation": [
   "It passes into animal milk, but this is not known in humans. Weigh the benefit to the mother against the risk to the infant."
@@ -88,7 +89,7 @@
   "pi"
  ],
  "check": [
-  "Stroke use (start within 24 hours, up to 14 days) reflects Japanese practice; not FDA approved for stroke",
+  "Stroke use (start within 24 hours, up to 14 days) reflects Japanese practice. It is not FDA approved for stroke",
   "Kidney and liver injury with stroke use is from Japanese postmarketing reports, not the US label"
  ]
 }

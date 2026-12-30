@@ -51,7 +51,7 @@
    ]
   }
  ],
- "paeds_note": "No paediatric intraventricular dose is given in the SmPC; specialist microbiology advice only.",
+ "paeds_note": "No paediatric intraventricular dose is given in the SmPC. Specialist microbiology advice only.",
  "renal": [
   "Give the full loading dose whatever the kidney function.",
   "CrCl 30 to 49 mL/min: 5.5 to 7.5 million IU a day",
@@ -117,6 +117,6 @@
   "ab_idsa2017"
  ],
  "check": [
-  "Intraventricular dose: SmPC 125,000 IU differs from the Infectious Diseases Society of America 2017 table figure (about 10 mg CBA); follow local microbiology protocol"
+  "Intraventricular dose: SmPC 125,000 IU differs from the Infectious Diseases Society of America 2017 table figure (about 10 mg CBA). Follow local microbiology protocol"
  ]
 }

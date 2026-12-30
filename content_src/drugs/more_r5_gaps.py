@@ -60,7 +60,7 @@ add("rotigotine", "Rotigotine", "Dopamine agonist (transdermal patch)",
            D("Parkinson's disease, advanced stage", ("Transdermal patch", ["Start 4 mg/24 h once daily", "Increase by 2 mg/24 h each week; maximum 8 mg/24 h (US label), or 16 mg/24 h with levodopa (UK practice)"])),
            D("Restless legs syndrome, moderate to severe", ("Transdermal patch", ["Start 1 mg/24 h", "Increase by 1 mg/24 h each week; maximum 3 mg/24 h"])),
            D("Stopping", ("Transdermal patch", ["Parkinson's disease: reduce by no more than 2 mg/24 h, preferably every other day, until stopped"]))],
-    paeds_note="Not established in children.",
+    paeds_note="It is not established in children.",
     renal=[
             "No dose change is needed.",
         ], hepatic=[
@@ -117,7 +117,7 @@ add("selegiline", "Selegiline", "Selective MAO-B inhibitor",
     adult=[D("Parkinson's disease, with levodopa", ("Oral capsule or tablet", ["5 mg at breakfast and 5 mg at lunch", "Maximum 10 mg/day: above this it also blocks MAO-A"]),
              ("Orally disintegrating tablet", ["1.25 mg once daily before breakfast for at least 6 weeks", "Then 2.5 mg once daily if needed"])),
            D("Major depressive disorder (US)", ("Transdermal patch", ["Start 6 mg/24 h; maximum 12 mg/24 h"]))],
-    paeds_note="Not for children under 12; not established in Parkinson's disease in children.",
+    paeds_note="It is not for children under 12. It is not established in Parkinson's disease in children.",
     renal=[
             "For the disintegrating tablet no change is needed in mild or moderate impairment. Avoid it in severe impairment.",
         ], hepatic=[
@@ -225,7 +225,7 @@ add("rimegepant", "Rimegepant", "CGRP receptor antagonist (gepant)",
     summary="Rimegepant is a CGRP blocker that dissolves in the mouth. It treats a migraine attack and, taken every other day, prevents episodic migraine. It does not constrict blood vessels.",
     adult=[D("Acute migraine, with or without aura", ("Orally disintegrating tablet", ["75 mg as needed", "Maximum 75 mg in 24 hours", "Safety of more than 18 doses in 30 days is not established"])),
            D("Prevention of episodic migraine", ("Orally disintegrating tablet", ["75 mg every other day"]))],
-    paeds_note="Not established in children.",
+    paeds_note="It is not established in children.",
     renal=[
             "No change is needed in mild to severe impairment. Avoid it in end-stage disease (CrCl under 15 mL/min).",
         ], hepatic=[
@@ -271,7 +271,7 @@ add("dihydroergotamine", "Dihydroergotamine", "Ergot alkaloid (5-HT1B/1D agonist
     summary="Dihydroergotamine is an ergot given by injection or nasal spray for severe or prolonged migraine and for cluster headache. It constricts blood vessels, so exclude vascular disease first.",
     adult=[D("Acute migraine or cluster headache", ("IM or SC", ["1 mg; repeat every hour if needed", "Maximum 3 mg in 24 hours and 6 mg in a week"]), ("IV", ["1 mg; repeat every hour if needed", "Maximum 2 mg in 24 hours and 6 mg in a week"])),
            D("Status migrainosus", ("IV", ["Repeated 8-hourly courses are used in some inpatient headache units, with an antiemetic first: follow the unit protocol and the weekly limit"]))],
-    paeds_note="Not established in children.",
+    paeds_note="It is not established in children.",
     renal=[
             "It is contraindicated in severe impairment.",
         ], hepatic=[
@@ -329,7 +329,7 @@ add("satralizumab", "Satralizumab", "Monoclonal antibody against the interleukin
     summary="Satralizumab is an antibody that patients inject themselves every month. It prevents attacks of neuromyelitis optica spectrum disorder in people with aquaporin-4 antibodies. It does not treat an acute attack.",
     adult=[D("NMOSD, aquaporin-4 antibody positive", ("SC", ["120 mg at weeks 0, 2 and 4", "Then 120 mg every 4 weeks"])),
            D("Thyroid eye disease (newer US licence)", ("SC", ["Dose is based on body weight: follow the current label"]))],
-    paeds_note="Not established in children in the US; some countries license it from age 12.",
+    paeds_note="It is not established in children in the US. Some countries license it from age 12.",
     renal=[
             "It has not been studied. No change is expected in mild impairment.",
         ], hepatic=[
@@ -430,7 +430,7 @@ add("modafinil", "Modafinil", "Wakefulness-promoting medicine",
     adult=[D("Narcolepsy, or sleepiness despite treatment of sleep apnoea", ("Oral", ["200 mg once daily in the morning", "400 mg/day has been tolerated but gave no consistent extra benefit"])),
            D("Shift-work disorder (US)", ("Oral", ["200 mg about 1 hour before the shift"])),
            D("Fatigue or sleepiness after brain injury, or in multiple sclerosis (off-label)", ("Oral", ["100 to 200 mg in the morning; stop if there is no clear benefit"]))],
-    paeds_note="Not approved in children: serious skin reactions were seen in trials.",
+    paeds_note="It is not approved in children: serious skin reactions were seen in trials.",
     renal=[
             "There is no clear guidance in severe impairment. Use the lowest effective dose.",
         ], hepatic=[
@@ -529,7 +529,7 @@ add("lomustine", "Lomustine (CCNU)", "Alkylating agent (nitrosourea)",
             "Check lung function at baseline and during treatment.",
             "Check liver and kidney tests, and keep a total of the lifetime dose.",
         ],
-    refs=["r5_gleostine", "p4_eano_glioma"], check=["The PCV dose is the one used in the oligodendroglioma trials; confirm it against your oncology protocol"])
+    refs=["r5_gleostine", "p4_eano_glioma"], check=["The PCV dose is the one used in the oligodendroglioma trials. Confirm it against your oncology protocol"])
 
 add("vorasidenib", "Vorasidenib", "IDH1 and IDH2 inhibitor",
     [("Absorption", "Peak about 2 h"), ("Protein binding", "About 97%"), ("Metabolism", "Mainly CYP1A2"), ("Half-life", "About 10 days")],
@@ -844,7 +844,7 @@ add("edoxaban", "Edoxaban", "Direct factor Xa inhibitor (oral)",
     summary="Edoxaban is a once-daily oral anticoagulant. It prevents stroke in non-valvular atrial fibrillation and treats DVT and pulmonary embolism. Unusually, very good kidney function makes it less effective.",
     adult=[D("Stroke prevention in non-valvular atrial fibrillation", ("Oral", ["CrCl above 50 up to 95 mL/min: 60 mg once daily", "CrCl 15 to 50 mL/min: 30 mg once daily", "CrCl above 95 mL/min: do not use (US label)"])),
            D("DVT and pulmonary embolism, after 5 to 10 days of parenteral anticoagulant", ("Oral", ["60 mg once daily", "30 mg once daily if CrCl 15 to 50 mL/min, weight 60 kg or less, or with certain P-gp inhibitors"]))],
-    paeds_note="Not established in children in the US.",
+    paeds_note="It is not established in children in the US.",
     renal=["CrCl 15 to 50 mL/min: 30 mg once daily", "CrCl under 15 mL/min: not recommended", "Atrial fibrillation with CrCl above 95 mL/min: avoid"], hepatic=[
             "No change is needed in mild impairment. It is not recommended in moderate or severe impairment.",
         ],
@@ -955,7 +955,7 @@ add("remimazolam", "Remimazolam", "Ultra-short-acting benzodiazepine (IV)",
     summary="Remimazolam is a benzodiazepine for procedural sedation that tissue esterases break down quickly. Recovery is fast, and hypotension is less than with propofol. Flumazenil reverses it.",
     adult=[D("Procedural sedation, 30 minutes or less", ("IV", ["5 mg over 1 minute; ASA III to IV: 2.5 to 5 mg over 1 minute", "Top-ups: 2.5 mg over 15 seconds (ASA III to IV: 1.25 to 2.5 mg)", "Wait at least 2 minutes before each top-up"])),
            D("General anaesthesia (licensed in Europe and parts of Asia, not the US)", ("IV infusion", ["Follow the local product information; doses differ between countries"]))],
-    paeds_note="Not established in children.",
+    paeds_note="It is not established in children.",
     renal=[
             "No dose change is needed.",
         ], hepatic=[
@@ -1057,7 +1057,7 @@ add("aprepitant", "Aprepitant", "NK1 receptor antagonist antiemetic",
     adult=[D("Prevention of postoperative nausea and vomiting", ("Oral", ["40 mg within 3 hours before induction. The 2020 consensus guideline on postoperative nausea and vomiting also lists 80 mg"])),
            D("Prevention of chemotherapy-induced nausea and vomiting", ("Oral", ["125 mg on day 1, one hour before chemotherapy, then 80 mg on days 2 and 3", "With dexamethasone and a 5-HT3 antagonist"]))],
     paeds=[D("Chemotherapy-induced nausea and vomiting, age 12 and over", ("Oral", ["As adults: 125 mg on day 1, then 80 mg on days 2 and 3"]))],
-    paeds_note="Not established for postoperative nausea and vomiting in children.",
+    paeds_note="It is not established for postoperative nausea and vomiting in children.",
     renal=[
             "No dose change is needed.",
         ], hepatic=[

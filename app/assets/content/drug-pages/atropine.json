@@ -131,8 +131,8 @@
   "r3a_protopam"
  ],
  "check": [
-  "The doubling regimen and its targets are from the Eddleston review, not a label; confirm the exact starting dose",
+  "The doubling regimen and its targets are from the Eddleston review, not a label. Confirm the exact starting dose",
   "Paediatric poisoning dose (0.02 to 0.05 mg/kg) rests on secondary sources",
-  "The 0.3 to 0.6 mg perioperative dose is common practice; the label states 0.5 to 1 mg"
+  "The 0.3 to 0.6 mg perioperative dose is common practice. The label states 0.5 to 1 mg"
  ]
 }

@@ -131,6 +131,6 @@
   "ismp_lasa"
  ],
  "check": [
-  "Paediatric doses are from the Tegretol label as previously summarised in this app; label not re-fetched for this page"
+  "Paediatric doses are from the Tegretol label as previously summarised in this app. The label was not read again for this page"
  ]
 }

@@ -40,7 +40,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "Not recommended in children under 12; adolescent dosing is in the adult section.",
+ "paeds_note": "It is not recommended in children under 12. Adolescent dosing is in the adult section.",
  "renal": [
   "There is no set adjustment, so start low."
  ],
@@ -106,6 +106,6 @@
   "pn_neupsig"
  ],
  "check": [
-  "Low-dose titration for pain (10 to 25 mg steps) is general practice; NeuPSIG gives only the class range"
+  "Low-dose titration for pain (10 to 25 mg steps) is general practice. NeuPSIG gives only the class range"
  ]
 }

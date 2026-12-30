@@ -53,7 +53,7 @@
    ]
   }
  ],
- "paeds_note": "UK SmPCs restrict use in young infants; follow local paediatric anaesthetic guidance.",
+ "paeds_note": "UK SmPCs restrict use in young infants. Follow local paediatric anaesthetic guidance.",
  "renal": [
   "No dose change is needed. Esterases break it down, and its acid metabolite has negligible activity."
  ],
@@ -115,6 +115,6 @@
   "op_padis"
  ],
  "check": [
-  "Paediatric doses from the US label; UK age limits differ by product"
+  "Paediatric doses from the US label. UK age limits differ by product"
  ]
 }

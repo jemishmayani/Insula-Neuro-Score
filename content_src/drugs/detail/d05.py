@@ -82,7 +82,7 @@ DETAIL = {
             "Watch for allergic reactions during the infusion.",
         ],
         "refs": ["r3a_fibryga", "r3a_cbs_guide", "pi"],
-        "check": ["The obstetric threshold above 1.0 g/L comes from the Canadian Blood Services guide, not the label", "Fibrinogen concentrate availability and cost in India vary; confirm the local product and its leaflet"],
+        "check": ["The obstetric threshold above 1.0 g/L comes from the Canadian Blood Services guide, not the label", "Fibrinogen concentrate availability and cost in India vary. Confirm the local product and its leaflet"],
     },
 
     "alteplase": {
@@ -222,7 +222,7 @@ DETAIL = {
             "Repeat the imaging at 24 hours before any antithrombotic drug.",
         ],
         "refs": ["v42_tnk_india", "d05_tnkase", "aha_ais", "p3_berge2021", "ismp_high", "ismp_lasa", "pi"],
-        "check": ["Indian tenecteplase for stroke has been approved since about 2016; confirm whether the local leaflet dose matches 0.25 mg/kg"],
+        "check": ["Indian tenecteplase for stroke has been approved since about 2016. Confirm whether the local leaflet dose matches 0.25 mg/kg"],
     },
 
     "heparin": {
@@ -331,7 +331,7 @@ DETAIL = {
                 {"route": "SC", "lines": ["Under 2 months: 0.75 mg/kg every 12 hours", "2 months and over: 0.5 mg/kg every 12 hours"]},
             ]},
         ],
-        "paeds_note": "Not licensed in children in the US label; doses are from the American College of Chest Physicians 2012 paediatric guideline.",
+        "paeds_note": "It is not licensed in children in the US label. Doses are from the American College of Chest Physicians 2012 paediatric guideline.",
         "renal": [
             "CrCl below 30 mL/min: prophylaxis 30 mg once daily; treatment 1 mg/kg once daily",
             "In severe or unstable kidney function consider anti-Xa monitoring, or change to UFH.",
@@ -394,7 +394,7 @@ DETAIL = {
             "After a spinal procedure or spinal surgery, look for leg weakness and back pain.",
         ],
         "refs": ["icu_lovenox", "icu_ncs_vte", "aha_ich", "p3_ferro2017", "d05_monagle2012", "icu_chest_ufh", "pi"],
-        "check": ["Paediatric doses and anti-Xa targets are from the 2012 CHEST paediatric guideline; confirm against the local paediatric haematology protocol"],
+        "check": ["Paediatric doses and anti-Xa targets are from the 2012 CHEST paediatric guideline. Confirm against the local paediatric haematology protocol"],
     },
 
     "warfarin": {
@@ -411,7 +411,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Children need specialist dosing; infants need higher mg/kg doses and frequent INR checks. Doses follow paediatric haematology protocols.",
+        "paeds_note": "Children need specialist dosing. Infants need higher mg/kg doses and frequent INR checks. Doses follow paediatric haematology protocols.",
         "renal": [
             "No dose change is needed, but the INR is less stable in kidney disease, so check it more often.",
             "Too much anticoagulation can cause acute kidney injury.",
@@ -554,7 +554,7 @@ DETAIL = {
             "Measure anti-Xa calibrated for apixaban if urgent surgery or thrombolysis is considered.",
         ],
         "refs": ["r3a_eliquis", "frontera2016", "d05_elan", "p3_saposnik2024", "ismp_high", "pi"],
-        "check": ["Apixaban for CVT is off-label; American Heart Association 2024 statement supports DOACs but evidence is mainly for dabigatran", "Neurosurgical procedures often need a longer stop than 48 hours by local protocol"],
+        "check": ["Apixaban for CVT is off-label. American Heart Association 2024 statement supports DOACs but evidence is mainly for dabigatran", "Neurosurgical procedures often need a longer stop than 48 hours by local protocol"],
     },
 
     "rivaroxaban": {
@@ -802,7 +802,7 @@ DETAIL = {
             "Look at the infusion site.",
         ],
         "refs": ["el_kcl_premix", "el_kcl_uk", "el_kcl_oral", "d05_hhs2024", "el_nice_refeed", "ismp_high", "pi"],
-        "check": ["Many paediatric units use lower IV rates (around 0.2 to 0.5 mmol/kg/h) than the SmPC maximum; follow the local paediatric protocol", "The 2 to 4 hour recheck interval is general teaching"],
+        "check": ["Many paediatric units use lower IV rates (around 0.2 to 0.5 mmol/kg/h) than the SmPC maximum. Follow the local paediatric protocol", "The 2 to 4 hour recheck interval is general teaching"],
     },
 
     "phosphate": {
@@ -880,7 +880,7 @@ DETAIL = {
             "Check kidney function.",
         ],
         "refs": ["el_kphos", "el_naphos", "el_nice_refeed", "d05_hhs2024", "pi"],
-        "check": ["The 6 to 12 hour recheck and 4 to 6 hour infusion duration are general teaching", "Availability of IV phosphate salts in India varies; confirm the local product"],
+        "check": ["The 6 to 12 hour recheck and 4 to 6 hour infusion duration are general teaching", "Availability of IV phosphate salts in India varies. Confirm the local product"],
     },
 
     "magnesium-sulfate": {
@@ -898,7 +898,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "The cited labels give no paediatric doses. Resuscitation guidelines use 25 to 50 mg/kg IV (maximum 2 g) for torsades and severe asthma; follow the local paediatric protocol.",
+        "paeds_note": "The cited labels give no paediatric doses. Resuscitation guidelines use 25 to 50 mg/kg IV (maximum 2 g) for torsades and severe asthma. Follow the local paediatric protocol.",
         "renal": [
             "Reduce the dose and monitor levels in any kidney impairment.",
             "In eclampsia with severe kidney impairment give no more than 20 g in 48 hours.",
@@ -956,7 +956,7 @@ DETAIL = {
             "If toxicity appears, stop it and give calcium gluconate 1 g IV.",
         ],
         "refs": ["el_mgso4", "d05_mgso4_uk", "d05_who_pe2011", "el_merck_tdp", "aha_sah", "ismp_high", "pi"],
-        "check": ["Paediatric 25 to 50 mg/kg dosing is from resuscitation teaching, not the cited labels", "Myasthenia gravis as a contraindication is general teaching; it is not listed in the cited labels", "Monitoring thresholds (reflexes, respiratory rate, urine output) should be matched to the national obstetric protocol in use"],
+        "check": ["Paediatric 25 to 50 mg/kg dosing is from resuscitation teaching, not the cited labels", "Myasthenia gravis as a contraindication is general teaching. It is not listed in the cited labels", "Monitoring thresholds (reflexes, respiratory rate, urine output) should be matched to the national obstetric protocol in use"],
     },
 
     "calcium-gluconate": {
@@ -1196,7 +1196,7 @@ DETAIL = {
             "Check liver tests before and during treatment, and stop it if they rise.",
         ],
         "refs": ["el_samsca", "hypona", "aha_sah", "pi"],
-        "check": ["Sodium check times at 6 and 12 hours are general teaching; the label says frequent monitoring", "Indian tablet strengths should be confirmed locally"],
+        "check": ["Sodium check times at 6 and 12 hours are general teaching. The label says frequent monitoring", "Indian tablet strengths should be confirmed locally"],
     },
 
     "sodium-chloride-oral": {
@@ -1210,7 +1210,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "No paediatric dose in the cited SmPC; doses are weight-based by specialist and unit protocol.",
+        "paeds_note": "No paediatric dose in the cited SmPC. Doses are weight-based by specialist and unit protocol.",
         "renal": [
             "Use them with care, because kidney failure retains sodium and fluid.",
         ],
@@ -1345,7 +1345,7 @@ DETAIL = {
             "Ask about hearing with high doses.",
         ],
         "refs": ["el_furo_iv", "el_furo_oral", "el_ukka_k", "hypona", "aha_sah", "ismp_lasa", "pi"],
-        "check": ["Use in raised ICP is not supported by the guidelines cited; any such use is local practice"],
+        "check": ["Use in raised ICP is not supported by the guidelines cited. Any such use is local practice"],
     },
 
     "insulin-regular": {
@@ -1498,7 +1498,7 @@ DETAIL = {
             "Look at the infusion site.",
         ],
         "refs": ["el_d50", "el_ada_hosp", "el_ukka_k", "d05_hhs2024", "ismp_high", "pi"],
-        "check": ["Paediatric 2 mL/kg of 10% glucose is standard resuscitation teaching, not a label dose", "Thiamine 100 mg before glucose is general teaching; dosing differs by protocol"],
+        "check": ["Paediatric 2 mL/kg of 10% glucose is standard resuscitation teaching, not a label dose", "Thiamine 100 mg before glucose is general teaching. Dosing differs by protocol"],
     },
 
     "albumin": {
@@ -1577,7 +1577,7 @@ DETAIL = {
             "Check serum albumin when you are treating a low albumin.",
         ],
         "refs": ["el_flexbumin", "el_alb5", "el_safe_tbi", "aha_sah", "pi"],
-        "check": ["The 6 to 8 g per litre paracentesis range is from hepatology practice; the 5% label gives 8 g per litre"],
+        "check": ["The 6 to 8 g per litre paracentesis range is from hepatology practice. The 5% label gives 8 g per litre"],
     },
 
     "cabergoline": {
@@ -1649,7 +1649,7 @@ DETAIL = {
             "Ask about mood and impulse control.",
         ],
         "refs": ["ne_dostinex_pi", "ne_dostinex_smpc", "ne_melmed2011", "ne_hermann2025", "pi"],
-        "check": ["Echocardiography interval varies between guidelines; confirm with local endocrine practice"],
+        "check": ["Echocardiography interval varies between guidelines. Confirm with local endocrine practice"],
     },
 
     "bromocriptine": {
@@ -1805,7 +1805,7 @@ DETAIL = {
             "On long-term use check vitamin B12 periodically.",
         ],
         "refs": ["ne_sandostatin_lar_pi", "ne_sandostatin_lar_smpc", "ne_katznelson2014", "d05_baveno7", "ismp_lasa", "pi"],
-        "check": ["Variceal bleeding dose (50 micrograms bolus then 50 micrograms/h) is standard practice; Baveno VII advises vasoactive drugs for 2 to 5 days without giving the dose", "Sulfonylurea-induced hypoglycaemia use (50 to 100 micrograms SC every 6 to 12 hours) is off-label teaching and is not listed above"],
+        "check": ["Variceal bleeding dose (50 micrograms bolus then 50 micrograms/h) is standard practice. Baveno VII advises vasoactive drugs for 2 to 5 days without giving the dose", "Sulfonylurea-induced hypoglycaemia use (50 to 100 micrograms SC every 6 to 12 hours) is off-label teaching and is not listed above"],
     },
 
     "lanreotide": {

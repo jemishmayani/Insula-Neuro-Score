@@ -110,7 +110,7 @@ DETAIL = {
             "Check CSF levels when it is given into the ventricle.",
         ],
         "refs": ["r3a_amikacin", "d07_amikacin_uk", "ab_idsa2017", "pi"],
-        "check": ["Intraventricular dose (30 mg, range 5 to 50 mg) is from the IDSA dosing table as usually quoted; confirm against the full guideline and local protocol"],
+        "check": ["Intraventricular dose (30 mg, range 5 to 50 mg) is from the IDSA dosing table as usually quoted. Confirm against the full guideline and local protocol"],
     },
 
     "gentamicin": {
@@ -196,7 +196,7 @@ DETAIL = {
             "Check hearing and balance before, during and after treatment.",
         ],
         "refs": ["r3a_gentamicin", "d07_gentamicin_uk", "ab_idsa2017", "pi"],
-        "check": ["Once-daily 5 to 7 mg/kg dosing follows local nomograms rather than the cited labels", "Intraventricular doses (4 to 8 mg adults, 1 to 2 mg children) are as usually quoted from the IDSA table; confirm against the full guideline"],
+        "check": ["Once-daily 5 to 7 mg/kg dosing follows local nomograms rather than the cited labels", "Intraventricular doses (4 to 8 mg adults, 1 to 2 mg children) are as usually quoted from the IDSA table. Confirm against the full guideline"],
     },
 
     # ------------------------------------------------------------------ doxycycline, azithromycin
@@ -273,7 +273,7 @@ DETAIL = {
             "Check liver tests in severe disease.",
         ],
         "refs": ["r3a_icmr_rick", "r3a_doryx", "pi"],
-        "check": ["DHR-ICMR describes IV doxycycline over about 30 minutes; most product labels advise a slower infusion; follow the product in use", "Nasogastric use and short-course safety in young children rest on general teaching"],
+        "check": ["DHR-ICMR describes IV doxycycline over about 30 minutes. Most product labels advise a slower infusion. Follow the product in use", "Nasogastric use and short-course safety in young children rest on general teaching"],
     },
 
     "azithromycin": {
@@ -444,7 +444,7 @@ DETAIL = {
             "Check weight each month to adjust the FDC band.",
         ],
         "refs": ["r3n_isoniazid", "r3n_ats_tb2016", "r3n_who_tb4", "d07_who_tb5", "d07_ntep_stw", "d07_ntep_paed", "d07_icmr_ptbm", "r3n_icmr_tbm", "pi"],
-        "check": ["The WHO module 4 chapter gives no separate adult TBM duration; the 12-month figure follows older WHO advice and ATS", "Nasogastric administration of crushed FDCs is general teaching", "The UK SmPC allows up to 10 mg/kg in early TBM; WHO and NTEP use standard doses in adults"],
+        "check": ["The WHO module 4 chapter gives no separate adult TBM duration. The 12-month figure follows older WHO advice and ATS", "Nasogastric administration of crushed FDCs is general teaching", "The UK SmPC allows up to 10 mg/kg in early TBM. WHO and NTEP use standard doses in adults"],
     },
 
     "rifampicin": {
@@ -535,7 +535,7 @@ DETAIL = {
             "Check antiseizure medicine levels.",
         ],
         "refs": ["r3n_rifadin", "r3n_ats_tb2016", "r3n_who_tb4", "d07_who_tb5", "d07_ntep_stw", "d07_ntep_paed", "d07_harvest", "ismp_lasa", "pi"],
-        "check": ["IV rifampicin is not widely stocked in India; confirm local availability", "The nimodipine and DOAC interactions are from those drugs' labels, not the rifampicin label cited", "Steroid dose increase with rifampicin is general teaching; no fixed adjustment is given"],
+        "check": ["IV rifampicin is not widely stocked in India. Confirm local availability", "The nimodipine and DOAC interactions are from those drugs' labels, not the rifampicin label cited", "Steroid dose increase with rifampicin is general teaching. No fixed adjustment is given"],
     },
 
     "pyrazinamide": {
@@ -610,7 +610,7 @@ DETAIL = {
             "Check glucose in diabetes.",
         ],
         "refs": ["r3n_pyrazinamide", "r3n_ats_tb2016", "d07_who_tb5", "d07_ntep_stw", "d07_ntep_paed", "r3n_icmr_tbm", "pi"],
-        "check": ["WHO view on breastfeeding is general teaching; not from a cited document"],
+        "check": ["WHO view on breastfeeding is general teaching. Not from a cited document"],
     },
 
     "ethambutol": {
@@ -765,7 +765,7 @@ DETAIL = {
             "Repeat the MRI at about 6 months to judge whether the cysts have resolved.",
         ],
         "refs": ["r3n_albenza", "r3n_idsa_ncc", "pi"],
-        "check": ["Deworming doses follow India's National Deworming Day practice, not a cited source", "Contraception duration after the last dose varies between label versions; check the current label", "Repeat MRI at about 6 months is general teaching"],
+        "check": ["Deworming doses follow India's National Deworming Day practice, not a cited source", "Contraception duration after the last dose varies between label versions. Check the current label", "Repeat MRI at about 6 months is general teaching"],
     },
 
     "praziquantel": {
@@ -838,7 +838,7 @@ DETAIL = {
             "Monitor heart rhythm in patients with heart disease.",
         ],
         "refs": ["r3n_biltricide", "r3n_idsa_ncc", "pi"],
-        "check": ["The lower age limit for paediatric use differs between labels; check the product", "Dexamethasone lowering praziquantel levels rests on pharmacokinetic studies, not the cited label"],
+        "check": ["The lower age limit for paediatric use differs between labels. Check the product", "Dexamethasone lowering praziquantel levels rests on pharmacokinetic studies, not the cited label"],
     },
 
     "pyrimethamine": {
@@ -973,7 +973,7 @@ DETAIL = {
             "In cerebral malaria check glucose, kidney function and conscious level.",
         ],
         "refs": ["r3n_artesunate", "r3n_who_malaria", "r3n_cdc_malaria", "d07_nvbdcp2013", "pi"],
-        "check": ["60 mg vial reconstitution steps follow the WHO-prequalified product insert as usually described; check the insert of the product in use", "WHO now also allows artemether-lumefantrine in the first trimester; national malaria guideline 2013 has not been checked for an update"],
+        "check": ["60 mg vial reconstitution steps follow the WHO-prequalified product insert as usually described. Check the insert of the product in use", "WHO now also allows artemether-lumefantrine in the first trimester. National malaria guideline 2013 has not been checked for an update"],
     },
 
     # ------------------------------------------------------------------ immunoglobulins
@@ -1124,7 +1124,7 @@ DETAIL = {
             "Look at the injection site.",
         ],
         "refs": ["r3a_hypertet", "r3a_cdc_tetanus", "pi"],
-        "check": ["Intrathecal TIG has been studied in India and elsewhere but is not standard; not covered here", "Equine antitetanus serum use and dosing in India rests on practice, not a cited source"],
+        "check": ["Intrathecal TIG has been studied in India and elsewhere but is not standard. It is not covered here", "Equine antitetanus serum use and dosing in India rests on practice, not a cited source"],
     },
 
     # ------------------------------------------------------------------ myasthenia and immunotherapy
@@ -1199,7 +1199,7 @@ DETAIL = {
             "Follow the heart rate and effects on the gut.",
         ],
         "refs": ["r3n_mestinon", "mg_consensus", "r3n_mg2016", "pi"],
-        "check": ["The oral pyridostigmine to neostigmine conversion is general teaching; check against local guidance", "Starting dose of 30 to 60 mg 3 to 4 times daily and holding during ventilation are general teaching"],
+        "check": ["The oral pyridostigmine to neostigmine conversion is general teaching. Check against local guidance", "Starting dose of 30 to 60 mg 3 to 4 times daily and holding during ventilation are general teaching"],
     },
 
     "azathioprine": {
@@ -1212,7 +1212,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Used by paediatric specialists at similar mg/kg doses; no neurological licence.",
+        "paeds_note": "Used by paediatric specialists at similar mg/kg doses. No neurological licence.",
         "renal": [
             "Consider a lower dose, and monitor blood counts closely.",
         ],
@@ -1600,7 +1600,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "No dosing recommendation under 18 years; adolescent safety data look similar to adults.",
+        "paeds_note": "No dosing recommendation under 18 years. Adolescent safety data look similar to adults.",
         "renal": [
             "Use it with care in severe kidney impairment, and check kidney function.",
         ],
@@ -1668,7 +1668,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not recommended under 12 years; limited data in adolescents suggest a safety profile similar to adults.",
+        "paeds_note": "It is not recommended under 12 years. Limited data in adolescents suggest a safety profile similar to adults.",
         "renal": [
             "It has not been studied. In impairment monitor kidney function.",
         ],

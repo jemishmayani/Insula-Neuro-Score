@@ -23,7 +23,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not licensed for children in the US; paediatric neuro-oncology protocols set the dose.",
+        "paeds_note": "It is not licensed for children in the US. Paediatric neuro-oncology protocols set the dose.",
         "renal": [
             "No dose change is needed for creatinine clearance above 36 mL/min. It has not been studied in severe impairment or dialysis.",
         ],
@@ -85,7 +85,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not licensed for children; safety not established.",
+        "paeds_note": "It is not licensed for children. Safety not established.",
         "renal": ["No dose change is needed"],
         "hepatic": ["No dose change is needed"],
         "pregnancy": [
@@ -216,7 +216,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not studied in children; not licensed below 18 years.",
+        "paeds_note": "It has not been studied in children. It is not licensed below 18 years.",
         "renal": ["It has not been studied, so use it with caution"],
         "hepatic": [
             "It has not been studied. Liver enzymes often rise for a short time, so use it with caution in liver disease.",
@@ -449,7 +449,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not established in children.",
+        "paeds_note": "It is not established in children.",
         "renal": [
             "Creatinine clearance 60 mL/min or less: keep the bolus, halve the infusion to 0.075 mcg/kg/min",
             "Haemodialysis removes it.",
@@ -496,7 +496,7 @@ DETAIL = {
             "With heparin check the ACT or aPTT.",
         ],
         "refs": ["r4_aggrastat", "ismp_high"],
-        "check": ["Neurointerventional use rests on case series and Asian trials; doses vary"],
+        "check": ["Neurointerventional use rests on case series and Asian trials. Doses vary"],
     },
     "sufentanil": {
         "summary": "Sufentanil is a potent short-acting opioid used IV in balanced and total IV anaesthesia, including neuroanaesthesia, and by the epidural route in labour.",
@@ -987,7 +987,7 @@ DETAIL = {
         "lactation": [
             "It passes into milk. Watch the infant for sedation and poor feeding.",
         ],
-        "moa": "Primidone and its metabolites phenobarbital and phenylethylmalonamide reduce neuronal excitability; phenobarbital prolongs GABA-A channel opening. The mechanism in tremor is unclear.",
+        "moa": "Primidone and its metabolites phenobarbital and phenylethylmalonamide reduce neuronal excitability. Phenobarbital prolongs GABA-A channel opening. The mechanism in tremor is unclear.",
         "adverse": {
             "common": [
                 "Sedation, dizziness and ataxia are common.",

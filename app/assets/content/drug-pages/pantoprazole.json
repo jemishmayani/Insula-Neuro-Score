@@ -138,8 +138,8 @@
   "pi"
  ],
  "check": [
-  "REVISE figures are from its abstract and a trial summary, and the SCCM/ASHP advice from its abstract and the society's own page; full texts not read",
+  "REVISE figures are from its abstract and a trial summary, and the SCCM/ASHP advice from its abstract and the society's own page. The full texts were not read",
   "High-dose regimen for GI bleeding is from international consensus, not the label",
-  "UK hepatic cap of 20 mg/day recalled from the SmPC; confirm on emc"
+  "UK hepatic cap of 20 mg/day is recalled from the UK label. Confirm it on emc"
  ]
 }

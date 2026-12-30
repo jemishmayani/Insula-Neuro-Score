@@ -43,7 +43,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "Children need specialist dosing; infants need higher mg/kg doses and frequent INR checks. Doses follow paediatric haematology protocols.",
+ "paeds_note": "Children need specialist dosing. Infants need higher mg/kg doses and frequent INR checks. Doses follow paediatric haematology protocols.",
  "renal": [
   "No dose change is needed, but the INR is less stable in kidney disease, so check it more often.",
   "Too much anticoagulation can cause acute kidney injury."

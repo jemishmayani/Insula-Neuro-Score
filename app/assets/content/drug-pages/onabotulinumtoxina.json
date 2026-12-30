@@ -78,7 +78,7 @@
    ]
   }
  ],
- "paeds_note": "Blepharospasm is licensed from 12 years; chronic migraine and cervical dystonia are adult indications only.",
+ "paeds_note": "Blepharospasm is licensed from 12 years. Chronic migraine and cervical dystonia are adult indications only.",
  "renal": [
   "No dose change is needed, because very little reaches the blood."
  ],
@@ -141,6 +141,6 @@
   "mi_nice_cg150"
  ],
  "check": [
-  "The 24-hour discard time and needle size follow the US label; confirm against the product in use"
+  "The 24-hour discard time and needle size follow the US label. Confirm against the product in use"
  ]
 }

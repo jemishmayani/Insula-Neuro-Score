@@ -96,7 +96,7 @@
  ],
  "check": [
   "Thrombolysis-related ICH dose is from the Neurocritical Care Society 2016 guideline as summarised elsewhere",
-  "Paediatric dose uses the generic CBS rule; a paediatric guideline was not read",
-  "Indian blood banks may issue single units; confirm local pooling"
+  "Paediatric dose uses the generic CBS rule. A paediatric guideline was not read",
+  "Indian blood banks may issue single units. Confirm local pooling"
  ]
 }

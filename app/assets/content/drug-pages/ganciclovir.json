@@ -28,7 +28,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "The UK SmPC gives no treatment dose under 12 years; prophylaxis uses a BSA and creatinine clearance formula. Congenital CMV and CNS disease need specialist dosing.",
+ "paeds_note": "The UK SmPC gives no treatment dose under 12 years. Prophylaxis uses a BSA and creatinine clearance formula. Congenital CMV and CNS disease need specialist dosing.",
  "renal": [
   "CrCl 50 to 69 mL/min: induction 2.5 mg/kg every 12 hours; maintenance 2.5 mg/kg daily",
   "CrCl 25 to 49 mL/min: induction 2.5 mg/kg daily; maintenance 1.25 mg/kg daily",

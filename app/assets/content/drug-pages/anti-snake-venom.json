@@ -124,8 +124,8 @@
   "r3a_stg_snake"
  ],
  "check": [
-  "The STG gives both 30 minutes and 1 hour for the initial infusion; follow local protocol",
-  "The STG high-risk premedication dose of chlorpheniramine appears misprinted; confirm before use",
+  "The STG gives both 30 minutes and 1 hour for the initial infusion. Follow local protocol",
+  "The STG high-risk premedication dose of chlorpheniramine appears misprinted. Confirm before use",
   "Timing of serum sickness (5 to 24 days) and the single breath count rest on general teaching, not the STG"
  ]
 }

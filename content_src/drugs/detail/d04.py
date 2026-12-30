@@ -45,7 +45,7 @@ DETAIL = {
                 {"route": "IV infusion", "lines": ["0.25 to 0.75 micrograms/kg/min for up to 35 hours", "Not recommended in children with kidney impairment (no data)", "Preterm infants clear it slowly; use lower doses"]},
             ]},
         ],
-        "paeds_note": "Not licensed for children in the US.",
+        "paeds_note": "It is not licensed for children in the US.",
         "renal": [
             "The loading dose is unchanged. Reduce the infusion by creatinine clearance.",
             "CrCl 50: 0.43; 40: 0.38; 30: 0.33; 20: 0.28; 10: 0.23; 5: 0.20 micrograms/kg/min",
@@ -116,7 +116,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Safety and efficacy in children are not established in the US labels; paediatric dosing is specialist practice.",
+        "paeds_note": "Safety and efficacy in children are not established in the US labels. Paediatric dosing is specialist practice.",
         "renal": [
             "There is no set dose change.",
             "Elimination slows in kidney impairment, so watch for a longer effect after the first bolus.",
@@ -171,7 +171,7 @@ DETAIL = {
             "Monitor the ECG in patients with heart disease.",
         ],
         "refs": ["va_ephedrine", "ismp_lasa"],
-        "check": ["Indian vials are often 30 mg/mL or 50 mg/mL; confirm strength and dilution locally"],
+        "check": ["Indian vials are often 30 mg/mL or 50 mg/mL. Confirm strength and dilution locally"],
     },
 
     # ------------------------------------------------------------------ levosimendan
@@ -187,7 +187,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not recommended under 18 years because experience is very limited.",
+        "paeds_note": "It is not recommended under 18 years because experience is very limited.",
         "renal": [
             "Use caution in mild to moderate impairment, and monitor for at least 5 days.",
             "It is contraindicated when CrCl is below 30 mL/min, because metabolites accumulate.",
@@ -246,7 +246,7 @@ DETAIL = {
             "Follow urine output.",
         ],
         "refs": ["r3a_simdax"],
-        "check": ["Use in stunned myocardium after SAH rests on case series, not trials", "Confirm local availability; marketed in India, not in the US"],
+        "check": ["Use in stunned myocardium after SAH rests on case series, not trials", "Confirm local availability. Marketed in India, not in the US"],
     },
 
     # ------------------------------------------------------------------ nimodipine
@@ -346,7 +346,7 @@ DETAIL = {
                 {"route": "IV infusion", "lines": ["0.25 to 3 mg/kg/h", "Lower pressure by no more than 25% of the planned fall in the first 8 hours"]},
             ]},
         ],
-        "paeds_note": "Not licensed for children; doses are from the American Academy of Pediatrics 2017 guideline.",
+        "paeds_note": "It is not licensed for children. Doses are from the American Academy of Pediatrics 2017 guideline.",
         "renal": [
             "No dose change is needed. The half-life does not change, and dialysis removes under 1%.",
             "Urea and creatinine can rise for a short time.",
@@ -426,7 +426,7 @@ DETAIL = {
                 {"route": "IV infusion", "lines": ["Optional bolus 30 micrograms/kg, maximum 2 mg", "Start 0.5 to 1 micrograms/kg/min; titrate to a maximum of 4 micrograms/kg/min"]},
             ]},
         ],
-        "paeds_note": "Not licensed under 18 years; doses are from the American Academy of Pediatrics 2017 guideline.",
+        "paeds_note": "It is not licensed under 18 years. Doses are from the American Academy of Pediatrics 2017 guideline.",
         "renal": [
             "Exposure rises in moderate impairment, so titrate carefully.",
         ],
@@ -481,7 +481,7 @@ DETAIL = {
             "Watch the heart rate, infusion site and fluid balance.",
         ],
         "refs": ["d04_nicardipine_iv", "aha_ich26", "aha_ais2019", "d04_aap_htn"],
-        "check": ["Availability of IV nicardipine in India is limited; confirm local stock"],
+        "check": ["Availability of IV nicardipine in India is limited. Confirm local stock"],
     },
 
     # ------------------------------------------------------------------ amiodarone
@@ -572,7 +572,7 @@ DETAIL = {
             "Check the INR in a patient on warfarin.",
         ],
         "refs": ["icu_amio_us", "icu_amio_uk", "va_aha_als2025", "d04_aha_pals", "ismp_high"],
-        "check": ["Adult arrest timing (after which shock) differs between AHA and ERC algorithms; follow the local algorithm"],
+        "check": ["Adult arrest timing (after which shock) differs between AHA and ERC algorithms. Follow the local algorithm"],
     },
 
     # ------------------------------------------------------------------ esmolol
@@ -592,7 +592,7 @@ DETAIL = {
                 {"route": "IV infusion", "lines": ["100 to 500 micrograms/kg/min", "Lower pressure by no more than 25% of the planned fall in the first 8 hours"]},
             ]},
         ],
-        "paeds_note": "Not licensed for children; doses are from the American Academy of Pediatrics 2017 guideline.",
+        "paeds_note": "It is not licensed for children. Doses are from the American Academy of Pediatrics 2017 guideline.",
         "renal": [
             "No adjustment is needed for short infusions.",
             "Its inactive acid metabolite accumulates in end-stage kidney disease, with a half-life of about 48 hours.",
@@ -803,7 +803,7 @@ DETAIL = {
             "Check blood pressure for 24 to 48 hours after stopping.",
         ],
         "refs": ["r3a_clonidine_uk", "r3a_metoprolol_iv"],
-        "check": ["No primary source gives ICU sedation or withdrawal doses; local protocol only", "Indian injection availability varies; confirm local product"],
+        "check": ["No primary source gives ICU sedation or withdrawal doses. Follow local protocol", "Indian injection availability varies. Confirm local product"],
     },
 
     # ------------------------------------------------------------------ glyceryl trinitrate
@@ -815,7 +815,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Safety not established in children; published studies used 0.5 to 5 micrograms/kg/min (specialist use only).",
+        "paeds_note": "Safety not established in children. Published studies used 0.5 to 5 micrograms/kg/min (specialist use only).",
         "renal": [
             "There is no set adjustment. Watch the total volume of fluid.",
         ],
@@ -1025,7 +1025,7 @@ DETAIL = {
             "Check triglycerides with infusions over 24 hours.",
         ],
         "refs": ["r3a_cleviprex", "aha_ais2019", "aha_ich26"],
-        "check": ["Clevidipine is not marketed in India; confirm availability"],
+        "check": ["Clevidipine is not marketed in India. Confirm availability"],
     },
 
     # ------------------------------------------------------------------ metoprolol
@@ -1192,7 +1192,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Safety and efficacy in children have not been studied; dosing is specialist only.",
+        "paeds_note": "Safety and efficacy in children have not been studied. Dosing is specialist only.",
         "renal": ["No dose change is needed"],
         "hepatic": [
             "No dose change is needed. In liver disease the INR may not reflect the risk of bleeding.",
@@ -1244,7 +1244,7 @@ DETAIL = {
             "Look for signs of thrombosis.",
         ],
         "refs": ["d04_kcentra", "frontera2016", "aha_ich26"],
-        "check": ["Several hospitals use fixed doses (for example 1,500 to 2,000 units); follow local protocol", "Confirm which PCC products and strengths are stocked in India"],
+        "check": ["Several hospitals use fixed doses (for example 1,500 to 2,000 units). Follow local protocol", "Confirm which PCC products and strengths are stocked in India"],
     },
 
     # ------------------------------------------------------------------ idarucizumab
@@ -1299,7 +1299,7 @@ DETAIL = {
             "Repeat the CT to follow the haematoma.",
         ],
         "refs": ["d04_praxbind_uk", "reverse_ad", "frontera2016", "aha_ich26", "r3a_pradaxa"],
-        "check": ["Confirm local stock in India; available through the dabigatran manufacturer"],
+        "check": ["Confirm local stock in India. Available through the dabigatran manufacturer"],
     },
 
     # ------------------------------------------------------------------ andexanet
@@ -1312,7 +1312,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not studied in children.",
+        "paeds_note": "It has not been studied in children.",
         "renal": ["No dose change is needed"],
         "hepatic": ["No dose change is needed"],
         "pregnancy": ["There are no data, and it is not recommended"],
@@ -1359,7 +1359,7 @@ DETAIL = {
             "Restart anticoagulation when it is safe. The effect lasts about 2 hours.",
         ],
         "refs": ["d04_ondexxya_uk", "d04_andexxa_us", "d04_fda_andexxa", "annexa_i", "ncs_rev26", "aha_ich"],
-        "check": ["Not approved in India; the 2026 NCS/SCCM update suggests 4-factor PCC over andexanet", "Check whether it is still marketed in your country after the 2025 US withdrawal"],
+        "check": ["It is not approved in India. The 2026 NCS/SCCM update suggests 4-factor PCC over andexanet", "Check whether it is still marketed in your country after the 2025 US withdrawal"],
     },
 
     # ------------------------------------------------------------------ protamine
@@ -1374,7 +1374,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Safety in children is not established in the label; in practice the same heparin-based calculation is used under specialist advice.",
+        "paeds_note": "Safety in children is not established in the label. In practice the same heparin-based calculation is used under specialist advice.",
         "renal": ["No dose change is needed"],
         "hepatic": ["No dose change is needed"],
         "pregnancy": ["There are no animal studies, so use it only if it is clearly needed"],
@@ -1528,7 +1528,7 @@ DETAIL = {
                 {"route": "IV", "lines": ["About 20 mg/kg per day in divided doses", "Cardiac surgery: 10 mg/kg after induction, then 10 mg/kg/h (literature)"]},
             ]},
         ],
-        "paeds_note": "CRASH-3 enrolled adults only; paediatric trauma dosing follows local protocol.",
+        "paeds_note": "CRASH-3 enrolled adults only. Paediatric trauma dosing follows local protocol.",
         "renal": ["Creatinine 120 to 249 micromol/L: 10 mg/kg every 12 hours", "250 to 500: 10 mg/kg every 24 hours", "Above 500: 5 mg/kg every 24 hours"],
         "hepatic": ["No dose change is needed"],
         "pregnancy": [
@@ -1656,7 +1656,7 @@ DETAIL = {
             "Follow oxygen saturation and fluid balance to detect TACO or TRALI.",
         ],
         "refs": ["r3a_nice_ng24", "r3a_cbs_guide", "d04_cbs_peds", "frontera2016"],
-        "check": ["Indian FFP units are often about 200 to 250 mL; confirm local unit volume", "Infusion rate is general transfusion teaching, not from the cited guidelines"],
+        "check": ["Indian FFP units are often about 200 to 250 mL. Confirm local unit volume", "Infusion rate is general transfusion teaching, not from the cited guidelines"],
     },
 
     # ------------------------------------------------------------------ cryoprecipitate
@@ -1722,7 +1722,7 @@ DETAIL = {
             "Record transfusion observations at the start, at 15 minutes and at the end.",
         ],
         "refs": ["r3a_nice_ng24", "r3a_cbs_guide", "frontera2016"],
-        "check": ["Thrombolysis-related ICH dose is from the Neurocritical Care Society 2016 guideline as summarised elsewhere", "Paediatric dose uses the generic CBS rule; a paediatric guideline was not read", "Indian blood banks may issue single units; confirm local pooling"],
+        "check": ["Thrombolysis-related ICH dose is from the Neurocritical Care Society 2016 guideline as summarised elsewhere", "Paediatric dose uses the generic CBS rule. A paediatric guideline was not read", "Indian blood banks may issue single units. Confirm local pooling"],
     },
 
     # ------------------------------------------------------------------ platelets
@@ -1797,6 +1797,6 @@ DETAIL = {
             "Look for signs of sepsis during the transfusion and soon after.",
         ],
         "refs": ["r3a_bsh_plt", "r3a_nice_ng24", "r3a_cbs_guide", "d04_cbs_peds", "frontera2016", "r3a_brilinta"],
-        "check": ["PATCH trial result is general teaching; the trial was not read for this page", "In India, one random donor unit per 10 kg is common practice; confirm local products", "Rh D advice is general transfusion teaching"],
+        "check": ["PATCH trial result is general teaching. The trial was not read for this page", "In India, one random donor unit per 10 kg is common practice. Confirm local products", "Rh D advice is general transfusion teaching"],
     },
 }

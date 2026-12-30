@@ -145,6 +145,6 @@
   "ismp_lasa"
  ],
  "check": [
-  "Paediatric doses are from the Topamax label as previously summarised; label not re-fetched for this page"
+  "Paediatric doses are from the Topamax label as previously summarised. The label was not read again for this page"
  ]
 }

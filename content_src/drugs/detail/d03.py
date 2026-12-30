@@ -95,7 +95,7 @@ DETAIL = {
             "Follow temperature and pain scores.",
         ],
         "refs": ["an_apap_iv", "an_apap_iv_uk", "an_apap_oral", "d03_apap_susp_uk", "an_mhra_apap", "an_prospect_cranio", "an_prospect_spine", "an_nice_lbp"],
-        "check": ["Oral 15 mg/kg per dose in children is common practice; the UK suspension label doses by age band", "The interaction with enzyme-inducing antiepileptics and isoniazid rests on general teaching"],
+        "check": ["Oral 15 mg/kg per dose in children is common practice. The UK suspension label doses by age band", "The interaction with enzyme-inducing antiepileptics and isoniazid rests on general teaching"],
     },
 
     "ibuprofen": {
@@ -280,7 +280,7 @@ DETAIL = {
             "Look at the IM site.",
         ],
         "refs": ["an_diclo_inj", "an_diclo_sr", "an_nice_lbp", "pi"],
-        "check": ["Breastfeeding advice and the bicarbonate-buffered dilution are from the UK SmPC; confirm against the Indian product insert in use", "US boxed warning statement rests on US diclofenac labels, not fetched for this page"],
+        "check": ["Breastfeeding advice and the bicarbonate-buffered dilution are from the UK SmPC. Confirm against the Indian product insert in use", "US boxed warning statement rests on US diclofenac labels, not fetched for this page"],
     },
 
     "ketorolac": {
@@ -301,7 +301,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "The US label says ketorolac is not indicated in children; safety below 17 years is not established.",
+        "paeds_note": "The US label says ketorolac is not indicated in children. Safety below 17 years is not established.",
         "renal": [
             "It is contraindicated in advanced renal impairment, or when volume depletion puts the kidney at risk of failure.",
             "When creatinine is moderately raised use the reduced dose (15 mg every 6 hours, maximum 60 mg/day).",
@@ -481,7 +481,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not for children or adolescents under 16 years (UK SmPC).",
+        "paeds_note": "It is not for children or adolescents under 16 years (UK SmPC).",
         "renal": [
             "CrCl 30 mL/min or more: no change",
             "CrCl under 30 mL/min: contraindicated",
@@ -740,7 +740,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "The US label does not recommend bupivacaine under 12 years; continuous infusions in children have caused seizures. Paediatric caudal and regional doses are specialist anaesthetic practice.",
+        "paeds_note": "The US label does not recommend bupivacaine under 12 years. Continuous infusions in children have caused seizures. Paediatric caudal and regional doses are specialist anaesthetic practice.",
         "renal": [
             "The kidney excretes it, so toxicity may be more likely. Reduce repeat doses.",
         ],
@@ -800,7 +800,7 @@ DETAIL = {
             "After neuraxial use check block height and motor function.",
         ],
         "refs": ["ga_marcaine", "ga_bupi_uk", "ga_aoa_last", "ga_asra_last", "ismp_high", "ismp_lasa"],
-        "check": ["The spinal dose of 7.5 to 15 mg hyperbaric 0.5% rests on general practice; the hyperbaric product label was not read"],
+        "check": ["The spinal dose of 7.5 to 15 mg hyperbaric 0.5% rests on general practice. The hyperbaric product label was not read"],
     },
 
     "ropivacaine": {
@@ -958,7 +958,7 @@ DETAIL = {
             "Confirm full recovery, with a train-of-four ratio of 0.9 or more, before extubation.",
         ],
         "refs": ["nmb_roc", "nmb_sug", "nmb_sccm", "nmb_ismp_tmsbp", "ismp_high", "ismp_lasa"],
-        "check": ["Negligible infant exposure through breast milk is inferred from its quaternary structure; no lactation data in the label"],
+        "check": ["Negligible infant exposure through breast milk is inferred from its quaternary structure. No lactation data in the label"],
     },
 
     "suxamethonium": {
@@ -1606,7 +1606,7 @@ DETAIL = {
                 {"route": "IV or IO", "lines": ["0.01 mg/kg (0.1 mL/kg of 0.1 mg/mL), maximum 1 mg, every 3 to 5 minutes (American Heart Association paediatric life support, 2025)"]},
             ]},
         ],
-        "paeds_note": "Septic shock infusion dosing in children is not established in the label; follow PICU protocols.",
+        "paeds_note": "Septic shock infusion dosing in children is not established in the label. Follow PICU protocols.",
         "renal": [
             "No dose change is needed. An IV infusion can briefly constrict renal vessels and reduce urine output.",
         ],
@@ -1947,6 +1947,6 @@ DETAIL = {
             "Follow lactate and urine output.",
         ],
         "refs": ["va_dobutamine", "va_ssc2021", "aha_sah", "ismp_high", "ismp_lasa"],
-        "check": ["Use after SAH for stress cardiomyopathy is not addressed by the label; confirm against the American Heart Association 2023 SAH guideline text", "Paediatric use of the adult micrograms/kg/minute range is general practice"],
+        "check": ["Use after SAH for stress cardiomyopathy is not addressed by the label. Confirm against the American Heart Association 2023 SAH guideline text", "Paediatric use of the adult micrograms/kg/minute range is general practice"],
     },
 }

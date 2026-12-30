@@ -49,7 +49,7 @@
    ]
   }
  ],
- "paeds_note": "Not licensed under 18 years; doses are from the American Academy of Pediatrics 2017 guideline.",
+ "paeds_note": "It is not licensed under 18 years. Doses are from the American Academy of Pediatrics 2017 guideline.",
  "renal": [
   "Exposure rises in moderate impairment, so titrate carefully."
  ],
@@ -110,6 +110,6 @@
   "d04_aap_htn"
  ],
  "check": [
-  "Availability of IV nicardipine in India is limited; confirm local stock"
+  "Availability of IV nicardipine in India is limited. Confirm local stock"
  ]
 }

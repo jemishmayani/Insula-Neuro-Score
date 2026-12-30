@@ -28,7 +28,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "Not recommended in children (UK SmPC). Specialists use it for dystonia, including cerebral palsy, under close supervision.",
+ "paeds_note": "It is not recommended in children (UK SmPC). Specialists use it for dystonia, including cerebral palsy, under close supervision.",
  "renal": [
   "There is no dose guidance, so follow the patient closely."
  ],
@@ -92,7 +92,7 @@
   "pi"
  ],
  "check": [
-  "Titration steps and usual ranges are from the US label; the UK SmPC gives only a 2 mg start and 20 mg maximum",
-  "Narrow-angle glaucoma as a contraindication is general teaching; the UK SmPC lists caution only"
+  "Titration steps and usual ranges are from the US label. The UK SmPC gives only a 2 mg start and 20 mg maximum",
+  "Narrow-angle glaucoma as a contraindication is general teaching. The UK SmPC lists caution only"
  ]
 }

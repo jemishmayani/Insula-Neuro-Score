@@ -87,7 +87,7 @@
   "r3a_metoprolol_iv"
  ],
  "check": [
-  "No primary source gives ICU sedation or withdrawal doses; local protocol only",
-  "Indian injection availability varies; confirm local product"
+  "No primary source gives ICU sedation or withdrawal doses. Follow local protocol",
+  "Indian injection availability varies. Confirm local product"
  ]
 }

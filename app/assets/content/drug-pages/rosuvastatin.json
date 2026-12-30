@@ -14,7 +14,7 @@
    ]
   }
  ],
- "paeds_note": "Licensed for familial hypercholesterolaemia from age 7 or 8; specialist use.",
+ "paeds_note": "Licensed for familial hypercholesterolaemia from age 7 or 8. Specialist use.",
  "renal": [
   "CrCl under 30 mL/min, not on dialysis: start 5 mg, maximum 10 mg"
  ],
@@ -68,6 +68,6 @@
  "paeds": [],
  "boxed": [],
  "check": [
-  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+  "Only the main dose was checked against its source, on 27 December 2026. The rest of this page still needs checking"
  ]
 }

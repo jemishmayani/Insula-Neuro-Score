@@ -91,6 +91,6 @@
   "pi"
  ],
  "check": [
-  "Extended interval dosing is not in the licence; check local MS service protocol"
+  "Extended interval dosing is not in the licence. Check local MS service protocol"
  ]
 }

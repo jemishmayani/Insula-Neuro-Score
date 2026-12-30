@@ -27,7 +27,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "No paediatric dose in the cited SmPC; doses are weight-based by specialist and unit protocol.",
+ "paeds_note": "No paediatric dose in the cited SmPC. Doses are weight-based by specialist and unit protocol.",
  "renal": [
   "Use them with care, because kidney failure retains sodium and fluid."
  ],

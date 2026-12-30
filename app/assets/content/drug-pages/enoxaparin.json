@@ -67,7 +67,7 @@
    ]
   }
  ],
- "paeds_note": "Not licensed in children in the US label; doses are from the American College of Chest Physicians 2012 paediatric guideline.",
+ "paeds_note": "It is not licensed in children in the US label. Doses are from the American College of Chest Physicians 2012 paediatric guideline.",
  "renal": [
   "CrCl below 30 mL/min: prophylaxis 30 mg once daily; treatment 1 mg/kg once daily",
   "In severe or unstable kidney function consider anti-Xa monitoring, or change to UFH.",
@@ -139,6 +139,6 @@
   "pi"
  ],
  "check": [
-  "Paediatric doses and anti-Xa targets are from the 2012 CHEST paediatric guideline; confirm against the local paediatric haematology protocol"
+  "Paediatric doses and anti-Xa targets are from the 2012 CHEST paediatric guideline. Confirm against the local paediatric haematology protocol"
  ]
 }

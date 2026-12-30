@@ -19,7 +19,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Safety and efficacy in children are not established; specialist use only.",
+        "paeds_note": "Safety and efficacy in children are not established. Only specialists should use it.",
         "renal": [
             "It has not been studied in kidney impairment, and the label gives no dose guidance.",
         ],
@@ -170,7 +170,7 @@ DETAIL = {
                 {"route": "Oral", "lines": ["Single-dose test: 30 mg/kg, as for adults", "Multiple-dose test: 15 mg/kg (minimum 250 mg) every 4 hours for 6 doses, in hospital"]},
             ]},
         ],
-        "paeds_note": "No fixed dose for paediatric Cushing's syndrome; individualise by cortisol under specialist care.",
+        "paeds_note": "No fixed dose for paediatric Cushing's syndrome. Individualise by cortisol under specialist care.",
         "renal": [
             "The UK label gives no specific guidance. Titrate by cortisol, and watch potassium.",
         ],
@@ -399,7 +399,7 @@ DETAIL = {
                 {"route": "IV", "lines": ["25 to 50 mg/kg a day in 3 to 4 divided doses", "Severe infection: up to 100 mg/kg a day"]},
             ]},
         ],
-        "paeds_note": "Not recommended in premature infants or neonates by the label.",
+        "paeds_note": "It is not recommended in premature infants or neonates by the label.",
         "renal": [
             "Give a normal first dose, then adjust by CrCl.",
             "CrCl 35 to 54 mL/min: full dose, at least 8-hourly",
@@ -560,7 +560,7 @@ DETAIL = {
                 {"route": "IV", "lines": ["50 to 100 mg/kg a day in divided doses every 6 to 8 hours", "Bone and joint: 150 mg/kg a day every 8 hours", "Meningitis (label, not preferred): 200 to 240 mg/kg a day every 6 to 8 hours"]},
             ]},
         ],
-        "paeds_note": "Not established under 3 months of age.",
+        "paeds_note": "It is not established under 3 months of age.",
         "renal": [
             "CrCl above 20 mL/min: usual dose",
             "CrCl 10 to 20 mL/min: 750 mg every 12 hours",
@@ -989,7 +989,7 @@ DETAIL = {
             "On long courses check blood count and hearing.",
         ],
         "refs": ["ab_idsa2017", "tunkel", "ab_vanco2020", "bratzler", "ab_vancomycin_pi"],
-        "check": ["Intraventricular dose range 10 to 20 mg is from the Infectious Diseases Society of America 2017 table; confirm against the full guideline before use"],
+        "check": ["Intraventricular dose range 10 to 20 mg is from the Infectious Diseases Society of America 2017 table. Confirm against the full guideline before use"],
     },
     "linezolid": {
         "summary": "Linezolid is active against MRSA, VRE and other resistant Gram-positive bacteria. It enters CSF well and is well absorbed by mouth. It is an alternative to vancomycin for staphylococcal ventriculitis and shunt infection.",
@@ -1149,7 +1149,7 @@ DETAIL = {
             "Check the INR in a patient on warfarin.",
         ],
         "refs": ["ab_metronidazole_pi", "d06_metro_smpc", "bratzler", "ismp_lasa"],
-        "check": ["Brain abscess duration and combination follow general teaching; no primary label covers it"],
+        "check": ["Brain abscess duration and combination follow general teaching. No primary label covers it"],
     },
     "ampicillin": {
         "summary": "Ampicillin is an aminopenicillin. In empirical treatment of meningitis it covers Listeria in neonates, adults over 50 and the immunocompromised. It is also first line for Listeria and enterococcal infection.",
@@ -1227,7 +1227,7 @@ DETAIL = {
             "Check the blood count on long courses.",
         ],
         "refs": ["tunkel", "ab_idsa2017", "ab_nice_men", "ab_ampicillin_pi", "bratzler"],
-        "check": ["Adding gentamicin for Listeria meningitis is guideline-optional; local practice varies"],
+        "check": ["Adding gentamicin for Listeria meningitis is guideline-optional. Local practice varies"],
     },
     "aciclovir": {
         "summary": "Aciclovir must be started at once whenever herpes simplex encephalitis is suspected, before the scan and the lumbar puncture. Treatment has brought mortality down sharply, and delay leaves survivors with memory loss. It also treats encephalitis from varicella-zoster virus. It can crystallise in the kidneys, so keep the patient well hydrated and infuse each dose over an hour.",
@@ -1316,7 +1316,7 @@ DETAIL = {
                 {"route": "IV", "lines": ["75,000 to 150,000 IU/kg a day in 3 divided doses, by lean body weight", "Over 40 kg: adult dosing", "No data on a loading dose or kidney dosing in children"]},
             ]},
         ],
-        "paeds_note": "No paediatric intraventricular dose is given in the SmPC; specialist microbiology advice only.",
+        "paeds_note": "No paediatric intraventricular dose is given in the SmPC. Specialist microbiology advice only.",
         "renal": [
             "Give the full loading dose whatever the kidney function.",
             "CrCl 30 to 49 mL/min: 5.5 to 7.5 million IU a day",
@@ -1373,7 +1373,7 @@ DETAIL = {
             "During intraventricular treatment follow CSF cultures and cell counts.",
         ],
         "refs": ["v42_ema_colistin", "nm_colomycin", "nm_colymycin", "nm_tsuji", "ab_idsa2017"],
-        "check": ["Intraventricular dose: SmPC 125,000 IU differs from the Infectious Diseases Society of America 2017 table figure (about 10 mg CBA); follow local microbiology protocol"],
+        "check": ["Intraventricular dose: SmPC 125,000 IU differs from the Infectious Diseases Society of America 2017 table figure (about 10 mg CBA). Follow local microbiology protocol"],
     },
     "amphotericin-b-liposomal": {
         "summary": "Liposomal amphotericin B treats cryptococcal meningitis, mucormycosis (including rhino-orbito-cerebral disease), CNS candidiasis and other invasive fungal infection. Its doses in mg are not interchangeable with those of conventional amphotericin.",
@@ -1396,7 +1396,7 @@ DETAIL = {
                 {"route": "IV infusion", "lines": ["Same mg/kg doses as adults", "CNS infection: 3 to 5 mg/kg daily (Infectious Diseases Society of America 2017)", "Cryptococcal meningitis: WHO single 10 mg/kg regimen also covers children"]},
             ]},
         ],
-        "paeds_note": "Not established under 1 month of age.",
+        "paeds_note": "It is not established under 1 month of age.",
         "renal": [
             "There is no set adjustment. It is used in kidney impairment with close monitoring.",
             "It injures the kidney less than conventional amphotericin.",
@@ -1632,7 +1632,7 @@ DETAIL = {
             "Look for a rash, especially in the first weeks.",
         ],
         "refs": ["r3n_cotrimoxazole", "r3n_nih_toxo", "tunkel", "ab_idsa2017"],
-        "check": ["Nocardia brain abscess dosing rests on general teaching; the SmPC states no consensus dose"],
+        "check": ["Nocardia brain abscess dosing rests on general teaching. The SmPC states no consensus dose"],
     },
     "ganciclovir": {
         "summary": "Ganciclovir is an antiviral for CMV disease. In neurology it is used with foscarnet for CMV encephalitis, ventriculitis and polyradiculopathy in immunocompromised patients.",
@@ -1645,7 +1645,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "The UK SmPC gives no treatment dose under 12 years; prophylaxis uses a BSA and creatinine clearance formula. Congenital CMV and CNS disease need specialist dosing.",
+        "paeds_note": "The UK SmPC gives no treatment dose under 12 years. Prophylaxis uses a BSA and creatinine clearance formula. Congenital CMV and CNS disease need specialist dosing.",
         "renal": [
             "CrCl 50 to 69 mL/min: induction 2.5 mg/kg every 12 hours; maintenance 2.5 mg/kg daily",
             "CrCl 25 to 49 mL/min: induction 2.5 mg/kg daily; maintenance 1.25 mg/kg daily",
@@ -1726,7 +1726,7 @@ DETAIL = {
                 {"route": "Oral", "lines": ["9 mg/kg every 12 hours (maximum 350 mg), only after clear improvement on IV"]},
             ]},
         ],
-        "paeds_note": "Not established under 2 years. 12 to 14 years weighing 50 kg or more, and 15 years and older, take adult doses.",
+        "paeds_note": "It is not established under 2 years. 12 to 14 years weighing 50 kg or more, and 15 years and older, take adult doses.",
         "renal": [
             "CrCl under 50 mL/min: IV vehicle (SBECD) accumulates; prefer oral unless IV is justified",
             "Oral dosing needs no adjustment for the kidney. Haemodialysis removes too little of it to change the dose.",

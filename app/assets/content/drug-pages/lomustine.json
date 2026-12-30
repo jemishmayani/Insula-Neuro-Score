@@ -106,7 +106,7 @@
   "p4_eano_glioma"
  ],
  "check": [
-  "The PCV dose is the one used in the oligodendroglioma trials; confirm it against your oncology protocol"
+  "The PCV dose is the one used in the oligodendroglioma trials. Confirm it against your oncology protocol"
  ],
  "paeds_note": ""
 }

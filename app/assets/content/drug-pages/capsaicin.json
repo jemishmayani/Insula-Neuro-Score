@@ -34,7 +34,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "Not established in children; both products are for adults.",
+ "paeds_note": "It is not established in children. Both products are for adults.",
  "renal": [
   "No dose change is needed, because very little reaches the blood."
  ],
@@ -91,6 +91,6 @@
   "pn_neupsig"
  ],
  "check": [
-  "Breastfeeding advice after the patch is not clearly stated in the labels read; confirm with the current SmPC"
+  "Breastfeeding advice after the patch is not clearly stated in the labels read. Confirm with the current SmPC"
  ]
 }

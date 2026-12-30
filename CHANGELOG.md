@@ -3,6 +3,17 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.43.0] - 2026-12-30
+
+### Rewritten
+- **Drug pages.** The other 294 drug pages are now in whole sentences, like the 45 main neuro drugs. This covers what each drug is, how it works, kidney and liver disease, pregnancy and breastfeeding, side effects, interactions, contraindications, warnings, giving and monitoring.
+- **Dose lines.** Every adult and child dose is the same as in 0.42.0. Lines that give a dose for a level of kidney or liver function are also unchanged, and stay short so that they can be compared.
+- **Points to verify** now read as sentences too. Where only the main dose of a page was checked against its source, the page says so plainly.
+
+No medical fact was meant to change in this version.
+
+The app is **not clinically ready**. Drug pages are pending pharmacist review, and every other page is pending clinician review.
+
 ## [0.42.0] - 2026-12-30
 
 ### Rewritten to be read, not decoded

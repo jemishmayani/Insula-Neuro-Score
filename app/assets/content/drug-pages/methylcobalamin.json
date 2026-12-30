@@ -96,7 +96,7 @@
   "pn_julian2020"
  ],
  "check": [
-  "No Indian national guideline or CDSCO label was found; doses follow Japanese labels",
+  "No Indian national guideline or CDSCO label was found. Doses follow Japanese labels",
   "Evidence for neuropathic pain is weak (Julian 2020 review)"
  ]
 }

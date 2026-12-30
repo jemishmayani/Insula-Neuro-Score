@@ -46,7 +46,7 @@
    ]
   }
  ],
- "paeds_note": "Not established under 1 year. Multi-dose vials contain benzyl alcohol, which is dangerous in neonates.",
+ "paeds_note": "It is not established under 1 year. Multi-dose vials contain benzyl alcohol, which is dangerous in neonates.",
  "renal": [
   "Creatinine clearance 30 to 60 mL/min: 20 mg once daily",
   "Below 30 mL/min: 10 mg once daily",
@@ -104,7 +104,7 @@
   "opd_revise"
  ],
  "check": [
-  "Stress ulcer prophylaxis dosing is off-label and rests on general ICU practice; REVISE tested pantoprazole, not famotidine",
+  "Stress ulcer prophylaxis dosing is off-label and rests on general ICU practice. REVISE tested pantoprazole, not famotidine",
   "Oral 20 mg twice daily for prophylaxis is general teaching, not in the injection label"
  ]
 }

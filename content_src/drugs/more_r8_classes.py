@@ -32,7 +32,7 @@ SOURCES = {
     "r8_denosumab": "Denosumab products (Xgeva 120 mg, Prolia 60 mg and biosimilars), US prescribing information (Drugs@FDA, 2025, and DailyMed).",
 }
 META, PAGES = {}, {}
-READ = "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+READ = "Only the main dose was checked against its source, on 27 December 2026. The rest of this page still needs checking"
 
 
 def add(id, name, cls, pk, topics, **page):
@@ -139,7 +139,7 @@ add("rabies-vaccine", "Rabies vaccine (anti-rabies vaccine)", "Inactivated viral
             "Observe the dog or cat for 10 days. If it stays healthy and local policy allows, stop the course.",
             "In immunosuppressed patients check the antibody level.",
         ],
-    refs=["r8_ncdc_rabies", "r8_who_rabies"], check=["WHO also accepts a one-week intradermal course (2 sites on days 0, 3 and 7); India keeps the day 28 dose", "Follow the vaccine's own leaflet for its intradermal licence and storage time"])
+    refs=["r8_ncdc_rabies", "r8_who_rabies"], check=["WHO also accepts a one-week intradermal course (2 sites on days 0, 3 and 7). India keeps the day 28 dose", "Follow the vaccine's own leaflet for its intradermal licence and storage time"])
 
 add("rabies-immunoglobulin", "Rabies immunoglobulin", "Specific immunoglobulin (passive immunisation)",
     [("Onset", "Immediate, at the wound"), ("Half-life", "Human about 21 days; equine about 14 days")], [],
@@ -232,7 +232,7 @@ add("cloxacillin", "Cloxacillin", "Penicillinase-resistant penicillin",
             "Check the blood count and liver tests every week in long courses.",
             "In bacteraemia repeat blood cultures.",
         ],
-    refs=["r8_cloxacillin"], check=["The Canadian label caps adults at 6 g/day; the 8 to 12 g/day used in severe infection is guideline and specialist practice"])
+    refs=["r8_cloxacillin"], check=["The Canadian label caps adults at 6 g/day. The 8 to 12 g/day used in severe infection is guideline and specialist practice"])
 
 add("co-amoxiclav", "Co-amoxiclav (amoxicillin-clavulanate)", "Penicillin with beta-lactamase inhibitor",
     [("CSF entry", "Poor"), ("Excretion", "Kidney (amoxicillin); kidney and liver (clavulanate)"), ("Half-life", "About 1 h")], [],
@@ -629,7 +629,7 @@ add("cangrelor", "Cangrelor", "P2Y12 receptor antagonist (IV)",
     summary="Cangrelor is an IV antiplatelet that works at once and wears off within an hour. It is licensed for coronary stenting. Neurointervention teams use it off-label for emergency carotid or intracranial stents, when bleeding may force a quick stop.",
     adult=[D("Coronary intervention (label)", ("IV", ["30 micrograms/kg bolus, then 4 micrograms/kg/min for at least 2 hours or the procedure"])), D("Emergency neurovascular stenting (off-label)", ("IV", ["Lower doses are often used, guided by platelet tests: follow your unit's protocol"])),
            D("Changing to an oral drug", ("Oral", ["Ticagrelor 180 mg during or after the infusion", "Clopidogrel 600 mg or prasugrel 60 mg only after it stops"]))],
-    paeds_note="Not established in children.", renal=[
+    paeds_note="It is not established in children.", renal=[
             "No change is needed.",
         ], hepatic=[
             "No change is needed.",
@@ -668,7 +668,7 @@ add("rosuvastatin", "Rosuvastatin", "HMG-CoA reductase inhibitor (statin)",
     [("Metabolism", "Little, CYP2C9"), ("Excretion", "Mostly faeces"), ("Half-life", "About 19 h")], ["stroke-secondary"],
     summary="Rosuvastatin is a strong statin for prevention after ischaemic stroke. Blood levels run higher in Asian patients, so start at 5 mg. It has fewer CYP3A4 interactions than atorvastatin.",
     adult=[D("Raised cholesterol; prevention after stroke or heart disease", ("Oral", ["5 to 40 mg once daily, any time of day", "Asian patients: start 5 mg; weigh risk before going above 20 mg"]))],
-    paeds_note="Licensed for familial hypercholesterolaemia from age 7 or 8; specialist use.",
+    paeds_note="Licensed for familial hypercholesterolaemia from age 7 or 8. Specialist use.",
     renal=["CrCl under 30 mL/min, not on dialysis: start 5 mg, maximum 10 mg"], hepatic=[
             "It is contraindicated in acute liver failure or decompensated cirrhosis.",
         ], pregnancy=[
@@ -750,7 +750,7 @@ add("domperidone", "Domperidone", "Dopamine D2 antagonist (outside the brain)",
     [("Brain entry", "Very little"), ("Metabolism", "Liver, CYP3A4"), ("Half-life", "7 to 9 h")], ["pd-treatment"],
     summary="Domperidone is the antiemetic of choice in Parkinson's disease, because it hardly enters the brain and does not worsen movement. It can prolong the QT interval, so keep the dose low and the course short, and check interactions.",
     adult=[D("Nausea and vomiting, including with levodopa or apomorphine", ("Oral", ["10 mg up to three times daily before meals; maximum 30 mg/day", "Usually no longer than 1 week; longer in Parkinson's disease only with ECG review"]))],
-    paeds_note="UK label: not effective under 12 years; same dose from 12 years if 35 kg or more.",
+    paeds_note="UK label: not effective under 12 years. Same dose from 12 years if 35 kg or more.",
     renal=[
             "In severe impairment give it once or twice daily.",
         ], hepatic=[

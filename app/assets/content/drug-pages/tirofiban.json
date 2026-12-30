@@ -26,7 +26,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "Not established in children.",
+ "paeds_note": "It is not established in children.",
  "renal": [
   "Creatinine clearance 60 mL/min or less: keep the bolus, halve the infusion to 0.075 mcg/kg/min",
   "Haemodialysis removes it."
@@ -79,6 +79,6 @@
   "ismp_high"
  ],
  "check": [
-  "Neurointerventional use rests on case series and Asian trials; doses vary"
+  "Neurointerventional use rests on case series and Asian trials. Doses vary"
  ]
 }

@@ -96,7 +96,7 @@ add("digoxin", "Digoxin", "Cardiac glycoside",
             "Check potassium, magnesium and creatinine.",
             "Check the pulse and ECG.",
         ],
-    refs=["r6_digoxin"], check=["The usual daily range of 62.5 to 250 micrograms and the target level are common practice; check your local protocol"])
+    refs=["r6_digoxin"], check=["The usual daily range of 62.5 to 250 micrograms and the target level are common practice. Check your local protocol"])
 
 add("diltiazem", "Diltiazem", "Calcium-channel blocker (rate-limiting)",
     [("Onset", "IV about 3 min"), ("Bioavailability", "About 40%"), ("Metabolism", "Liver, CYP3A4"), ("Half-life", "About 3 to 5 h")],
@@ -156,7 +156,7 @@ add("nifedipine", "Nifedipine", "Calcium-channel blocker (dihydropyridine)",
     adult=[D("Hypertension or angina", ("Oral, extended release", ["30 to 60 mg once daily; increase over 7 to 14 days", "Usual maximum 90 mg/day for hypertension"])),
            D("Autonomic dysreflexia (off-label)", ("Oral, immediate release", ["10 mg, bitten and swallowed, when removing the trigger is not enough; may repeat after 20 to 30 minutes"])),
            D("Raynaud's phenomenon (off-label)", ("Oral, extended release", ["30 to 60 mg once daily"]))],
-    paeds_note="Not established in children by the label; specialist use only.",
+    paeds_note="It is not established in children by the label. Only specialists should use it.",
     renal=[
             "There is no set change.",
         ], hepatic=[
@@ -267,7 +267,7 @@ add("clozapine", "Clozapine", "Atypical antipsychotic (reserve)",
     summary="The antipsychotic with the best evidence for psychosis in Parkinson's disease because it hardly worsens movement. It is also the drug for treatment-resistant schizophrenia. Regular white-cell checks are essential.",
     adult=[D("Psychosis in Parkinson's disease, after other treatment has failed (UK label)", ("Oral", ["Start no higher than 12.5 mg at night", "Increase by 12.5 mg, at most twice a week, up to 50 mg", "Usual dose 25 to 37.5 mg; up to 100 mg/day only in exceptional cases"])),
            D("Treatment-resistant schizophrenia", ("Oral", ["12.5 mg once or twice on day 1", "Increase by 25 to 50 mg/day to 300 to 450 mg/day by 2 weeks", "Maximum 900 mg/day, in divided doses"]))],
-    paeds_note="Not established in children; UK label from age 16 for schizophrenia.",
+    paeds_note="It is not established in children. UK label from age 16 for schizophrenia.",
     renal=[
             "Give lower doses. The UK label says to avoid it in severe disease.",
         ], hepatic=[
@@ -593,7 +593,7 @@ add("clindamycin", "Clindamycin", "Lincosamide antibiotic",
             "It may add to weakness in myasthenia gravis.",
         ],
     boxed=[
-            "C. difficile colitis can be fatal. Keep it for serious infection when safer antibiotics are unsuitable.",
+            "C. difficile colitis can be fatal. Keep clindamycin for serious infection when safer antibiotics are unsuitable.",
         ],
     admin=[
             "Dilute it and infuse it at no more than 30 mg/min, over at least 10 minutes.",
@@ -613,7 +613,7 @@ add("foscarnet", "Foscarnet", "Antiviral (pyrophosphate analogue)",
     adult=[D("Cytomegalovirus retinitis, induction", ("IV infusion", ["90 mg/kg over 1.5 to 2 hours every 12 hours, or 60 mg/kg over at least 1 hour every 8 hours, for 2 to 3 weeks"])), D("Cytomegalovirus, maintenance", ("IV infusion", ["90 to 120 mg/kg over 2 hours once daily"])),
            D("Aciclovir-resistant herpes simplex", ("IV infusion", ["40 mg/kg over at least 1 hour every 8 or 12 hours for 2 to 3 weeks"])),
            D("Cytomegalovirus encephalitis (off-label)", ("IV infusion", ["Induction doses, often with ganciclovir; specialist advice"]))],
-    paeds_note="Not established in children; it builds up in teeth and bone. Specialist use only.",
+    paeds_note="It is not established in children. It builds up in teeth and bone. Only specialists should use it.",
     renal=[
             "Recalculate every dose from the CrCl per kg, using the label table.",
             "It is not recommended when CrCl is under 0.4 mL/min/kg.",
@@ -753,7 +753,7 @@ add("cyproheptadine", "Cyproheptadine", "Antihistamine and serotonin antagonist"
             "Follow temperature, clonus, tone and heart rate.",
             "Watch sedation and urine output.",
         ],
-    refs=["r6_cypro", "p3_boyer2005"], check=["The serotonin syndrome dose is from a review article, not the label; no trial supports it"])
+    refs=["r6_cypro", "p3_boyer2005"], check=["The serotonin syndrome dose is from a review article, not the label. No trial supports it"])
 
 add("methylene-blue", "Methylene blue (methylthioninium chloride)", "Antidote (redox dye); also an MAO-A inhibitor",
     [("Onset", "Methaemoglobin falls within 30 to 60 min"), ("Excretion", "Urine, turning it blue-green"), ("Half-life", "About 24 h")],
@@ -861,7 +861,7 @@ add("methadone", "Methadone", "Long-acting opioid and NMDA antagonist",
     summary="Methadone is a long-acting opioid for opioid dependence and severe pain, and is sometimes chosen for nerve pain. It builds up over days, so late depression of breathing is the main danger.",
     adult=[D("Severe pain, not on opioids", ("Oral", ["2.5 mg every 8 to 12 hours", "Increase no more often than every 3 to 5 days"])), D("Opioid dependence, starting", ("Oral, supervised", ["Single first dose 20 to 30 mg, not above 30 mg", "Not more than 40 mg in total on day 1", "Stable maintenance is often 80 to 120 mg/day"])),
            D("Changing from another opioid", ("Oral", ["Use specialist conversion: the ratio changes with the previous dose"]))],
-    paeds_note="Not established in children; specialist use only.",
+    paeds_note="It is not established in children. Only specialists should use it.",
     renal=[
             "Start lower, with longer intervals.",
         ], hepatic=[
@@ -981,7 +981,7 @@ add("palonosetron", "Palonosetron", "5-HT3 receptor antagonist (long-acting)",
     summary="Palonosetron is a long-acting relative of ondansetron. One IV dose before induction helps prevent nausea and vomiting for about a day, with little effect on the QT interval.",
     adult=[D("Prevention of postoperative nausea and vomiting", ("IV over 10 seconds", ["0.075 mg just before induction"])), D("Prevention of chemotherapy-induced nausea and vomiting", ("IV over 30 seconds", ["0.25 mg about 30 minutes before chemotherapy"]))],
     paeds=[D("Chemotherapy-induced nausea and vomiting, 1 month to under 17 years", ("IV over 15 minutes", ["20 micrograms/kg, maximum 1.5 mg, about 30 minutes before chemotherapy"]))],
-    paeds_note="Not established for postoperative use in children in the US.",
+    paeds_note="It is not established for postoperative use in children in the US.",
     renal=[
             "No dose change is needed.",
         ], hepatic=[
@@ -1025,7 +1025,7 @@ add("dipyridamole", "Dipyridamole", "Antiplatelet and vasodilator",
     summary="Dipyridamole is used with low-dose aspirin to prevent another stroke after a non-cardioembolic stroke or TIA. Headache in the first weeks is the main reason why people stop it.",
     adult=[D("Prevention after ischaemic stroke or TIA", ("Oral, extended release with aspirin", ["Dipyridamole 200 mg with aspirin 25 mg, twice daily", "Bad headache at the start: one capsule at night with low-dose aspirin in the morning, back to twice daily within a week"]), ("Oral, extended release alone (UK)", ["200 mg twice daily when aspirin is not tolerated"])),
            D("With warfarin after mechanical valve surgery", ("Oral, immediate release", ["75 to 100 mg four times daily"])), D("Heart stress imaging", ("IV", ["Specialist test protocol"]))],
-    paeds_note="Not established in children for stroke prevention.",
+    paeds_note="It is not established in children for stroke prevention.",
     renal=[
             "Avoid the combination with aspirin when CrCl is under 10 mL/min.",
         ], hepatic=[

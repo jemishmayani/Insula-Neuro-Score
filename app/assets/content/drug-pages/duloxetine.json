@@ -64,7 +64,7 @@
    ]
   }
  ],
- "paeds_note": "Not licensed for neuropathic pain in children.",
+ "paeds_note": "It is not licensed for neuropathic pain in children.",
  "renal": [
   "Avoid it when CrCl is below 30 mL/min.",
   "No change is needed in mild to moderate impairment."
@@ -74,7 +74,8 @@
   "Avoid it with heavy alcohol use."
  ],
  "pregnancy": [
-  "Late exposure can cause adaptation problems in the newborn and raises the risk of postpartum haemorrhage."
+  "Late exposure can cause adaptation problems in the newborn and raises the risk of postpartum haemorrhage.",
+  "Use it only if the benefit outweighs the risk."
  ],
  "lactation": [
   "Low levels pass into milk. The EU label advises against breastfeeding."
@@ -137,6 +138,6 @@
   "opd_nice_np"
  ],
  "check": [
-  "Paediatric GAD and fibromyalgia doses follow the US Cymbalta label; confirm against the current revision"
+  "Paediatric GAD and fibromyalgia doses follow the US Cymbalta label. Confirm against the current revision"
  ]
 }

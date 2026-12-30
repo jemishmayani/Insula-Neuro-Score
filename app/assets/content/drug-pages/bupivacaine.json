@@ -61,7 +61,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "The US label does not recommend bupivacaine under 12 years; continuous infusions in children have caused seizures. Paediatric caudal and regional doses are specialist anaesthetic practice.",
+ "paeds_note": "The US label does not recommend bupivacaine under 12 years. Continuous infusions in children have caused seizures. Paediatric caudal and regional doses are specialist anaesthetic practice.",
  "renal": [
   "The kidney excretes it, so toxicity may be more likely. Reduce repeat doses."
  ],
@@ -129,6 +129,6 @@
   "ismp_lasa"
  ],
  "check": [
-  "The spinal dose of 7.5 to 15 mg hyperbaric 0.5% rests on general practice; the hyperbaric product label was not read"
+  "The spinal dose of 7.5 to 15 mg hyperbaric 0.5% rests on general practice. The hyperbaric product label was not read"
  ]
 }

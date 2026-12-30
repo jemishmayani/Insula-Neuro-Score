@@ -43,7 +43,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "Safety and efficacy in children have not been studied; dosing is specialist only.",
+ "paeds_note": "Safety and efficacy in children have not been studied. Dosing is specialist only.",
  "renal": [
   "No dose change is needed"
  ],
@@ -102,7 +102,7 @@
   "aha_ich26"
  ],
  "check": [
-  "Several hospitals use fixed doses (for example 1,500 to 2,000 units); follow local protocol",
+  "Several hospitals use fixed doses (for example 1,500 to 2,000 units). Follow local protocol",
   "Confirm which PCC products and strengths are stocked in India"
  ]
 }

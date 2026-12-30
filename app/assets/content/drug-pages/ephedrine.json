@@ -16,7 +16,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "Safety and efficacy in children are not established in the US labels; paediatric dosing is specialist practice.",
+ "paeds_note": "Safety and efficacy in children are not established in the US labels. Paediatric dosing is specialist practice.",
  "renal": [
   "There is no set dose change.",
   "Elimination slows in kidney impairment, so watch for a longer effect after the first bolus."
@@ -75,6 +75,6 @@
   "ismp_lasa"
  ],
  "check": [
-  "Indian vials are often 30 mg/mL or 50 mg/mL; confirm strength and dilution locally"
+  "Indian vials are often 30 mg/mL or 50 mg/mL. Confirm strength and dilution locally"
  ]
 }

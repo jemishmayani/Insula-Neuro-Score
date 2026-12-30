@@ -137,6 +137,6 @@
   "ismp_high"
  ],
  "check": [
-  "Adult arrest timing (after which shock) differs between AHA and ERC algorithms; follow the local algorithm"
+  "Adult arrest timing (after which shock) differs between AHA and ERC algorithms. Follow the local algorithm"
  ]
 }

@@ -45,7 +45,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "Not recommended in children (safety not established in the UK SmPC). IV indometacin for patent ductus arteriosus in preterm neonates is a separate neonatal product.",
+ "paeds_note": "It is not recommended in children (safety not established in the UK SmPC). IV indometacin for patent ductus arteriosus in preterm neonates is a separate neonatal product.",
  "renal": [
   "Avoid it in significant impairment, because it can cause acute kidney injury and hyperkalaemia.",
   "If it cannot be avoided, use the lowest dose and check creatinine."
@@ -118,6 +118,6 @@
  ],
  "check": [
   "The US boxed NSAID warning is from the class labelling, not the UK suppository SmPC",
-  "Oral capsule doses for arthritis and gout are from general labelling; confirm with the Indian product leaflet"
+  "Oral capsule doses for arthritis and gout are from general labelling. Confirm with the Indian product leaflet"
  ]
 }

@@ -98,7 +98,7 @@ DETAIL = {
             "Check HbA1c in people at risk of diabetes.",
         ],
         "refs": ["opd_lipitor", "opd_sparcl", "opd_aha_sp2021", "aha_sah", "opd_nice_stroke"],
-        "check": ["The 48-hour timing for starting a statin after acute stroke comes from older NICE wording carried into NG128; confirm against the current guideline", "Fusidic acid and rifampicin timing points rest on general teaching and the UK SmPC rather than the cited US label"],
+        "check": ["The 48-hour timing for starting a statin after acute stroke comes from older NICE wording carried into NG128. Confirm against the current guideline", "Fusidic acid and rifampicin timing points rest on general teaching and the UK SmPC rather than the cited US label"],
     },
 
     "lactulose": {
@@ -173,7 +173,7 @@ DETAIL = {
             "In hepatic encephalopathy follow mental state and the trend in ammonia.",
         ],
         "refs": ["icu_duphalac", "icu_lactulose_us"],
-        "check": ["Paediatric hepatic encephalopathy doses and the hourly loading approach are from the US lactulose label; confirm against the product used locally"],
+        "check": ["Paediatric hepatic encephalopathy doses and the hourly loading approach are from the US lactulose label. Confirm against the product used locally"],
     },
 
     "droperidol": {
@@ -233,7 +233,7 @@ DETAIL = {
             "Take care in Parkinson's disease and other movement disorders.",
             "After craniotomy sedation and extrapyramidal signs can confuse the neurological assessment.",
         ],
-        "boxed": ["QT prolongation and torsades de pointes, some fatal. ECG before every dose; avoid with prolonged QTc; monitor ECG for 2 to 3 hours after. Reserve for patients who fail other treatments."],
+        "boxed": ["QT prolongation and torsades de pointes, some fatal. ECG before every dose. Avoid with prolonged QTc. Monitor ECG for 2 to 3 hours after. Reserve for patients who fail other treatments."],
         "admin": [
             "Give it slowly IV, or deep IM.",
             "Have fluids and other measures ready for hypotension. Avoid adrenaline, which may lower pressure further.",
@@ -245,7 +245,7 @@ DETAIL = {
             "Watch for extrapyramidal signs, and check temperature.",
         ],
         "refs": ["r3a_droperidol", "p3_gan2026"],
-        "check": ["Availability in India is limited; confirm a local source before relying on it"],
+        "check": ["Availability in India is limited. Confirm a local source before relying on it"],
     },
 
     "granisetron": {
@@ -264,7 +264,7 @@ DETAIL = {
                 {"route": "IV", "lines": ["10 micrograms/kg within 30 minutes before chemotherapy"]},
             ]},
         ],
-        "paeds_note": "Not recommended for postoperative nausea in children: efficacy was not shown and QT prolongation was seen in a paediatric trial.",
+        "paeds_note": "It is not recommended for postoperative nausea in children: efficacy was not shown and QT prolongation was seen in a paediatric trial.",
         "renal": [
             "No dose change is needed. Clearance is unchanged in severe kidney failure.",
         ],
@@ -329,7 +329,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not established in children; a trial in sickle cell disease did not show benefit.",
+        "paeds_note": "It is not established in children. A trial in sickle cell disease did not show benefit.",
         "renal": [
             "No dose change is needed.",
             "It has not been studied in dialysis. Exposure is higher on haemodialysis, which does not remove it.",
@@ -392,7 +392,7 @@ DETAIL = {
             "Ask about breathlessness.",
         ],
         "refs": ["r3a_brilinta", "d10_chance2", "frontera2016"],
-        "check": ["No approved reversal agent; Neurocritical Care Society 2016 suggests platelet transfusion only for antiplatelet-associated ICH needing surgery; confirm current guidance"],
+        "check": ["No approved reversal agent. Neurocritical Care Society 2016 suggests platelet transfusion only for antiplatelet-associated ICH needing surgery. Confirm current guidance"],
     },
 
     "prasugrel": {
@@ -406,7 +406,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not established in children; a trial in sickle cell disease did not meet its goal.",
+        "paeds_note": "It is not established in children. A trial in sickle cell disease did not meet its goal.",
         "renal": [
             "No dose change is needed.",
             "Experience in end-stage kidney disease is limited, and the risk of bleeding is higher.",
@@ -452,7 +452,7 @@ DETAIL = {
             "Take care when weight is under 60 kg.",
             "Stop it at least 7 days before surgery where possible.",
         ],
-        "boxed": ["Significant, sometimes fatal, bleeding. Contraindicated after TIA or stroke. Generally not recommended at 75 or over. Do not start before urgent CABG; stop at least 7 days before surgery where possible."],
+        "boxed": ["Significant, sometimes fatal, bleeding. Contraindicated after TIA or stroke. Generally not recommended at 75 or over. Do not start before urgent CABG. Stop at least 7 days before surgery where possible."],
         "admin": [
             "Take it once daily with or without food.",
             "Do not stop it early without advice from cardiology, because the risk of stent thrombosis rises.",
@@ -462,7 +462,7 @@ DETAIL = {
             "Check the platelet count and blood film if TTP is suspected.",
         ],
         "refs": ["r3a_effient", "frontera2016"],
-        "check": ["Reversal in prasugrel-associated ICH (platelet transfusion if surgery is needed) is summarised from Neurocritical Care Society 2016; confirm current guidance"],
+        "check": ["Reversal in prasugrel-associated ICH (platelet transfusion if surgery is needed) is summarised from Neurocritical Care Society 2016. Confirm current guidance"],
     },
 
     "cilostazol": {
@@ -536,7 +536,7 @@ DETAIL = {
             "Look for bleeding.",
         ],
         "refs": ["d10_cilostazol_uk", "r3a_pletal", "d10_csps2", "d10_cspscom"],
-        "check": ["Stroke prevention doses come from Japanese trials; no Western licence or guideline endorses it as first line"],
+        "check": ["Stroke prevention doses come from Japanese trials. No Western licence or guideline endorses it as first line"],
     },
 
     "famotidine": {
@@ -555,7 +555,7 @@ DETAIL = {
                 {"route": "IV", "lines": ["0.25 mg/kg every 12 hours (maximum 20 mg per dose)", "Can increase to 0.5 mg/kg every 12 hours, still maximum 20 mg per dose"]},
             ]},
         ],
-        "paeds_note": "Not established under 1 year. Multi-dose vials contain benzyl alcohol, which is dangerous in neonates.",
+        "paeds_note": "It is not established under 1 year. Multi-dose vials contain benzyl alcohol, which is dangerous in neonates.",
         "renal": [
             "Creatinine clearance 30 to 60 mL/min: 20 mg once daily",
             "Below 30 mL/min: 10 mg once daily",
@@ -606,7 +606,7 @@ DETAIL = {
             "Review the need for prophylaxis every day.",
         ],
         "refs": ["d10_famotidine_inj", "r3a_famotidine", "opd_revise"],
-        "check": ["Stress ulcer prophylaxis dosing is off-label and rests on general ICU practice; REVISE tested pantoprazole, not famotidine", "Oral 20 mg twice daily for prophylaxis is general teaching, not in the injection label"],
+        "check": ["Stress ulcer prophylaxis dosing is off-label and rests on general ICU practice. REVISE tested pantoprazole, not famotidine", "Oral 20 mg twice daily for prophylaxis is general teaching, not in the injection label"],
     },
 
     "thiamine": {
@@ -679,7 +679,7 @@ DETAIL = {
             "Check magnesium, because low magnesium weakens the response to thiamine.",
         ],
         "refs": ["r3n_efns_wernicke", "p3_thomson2002", "r3n_pabrinex", "r3n_thiamine_tab", "el_nice_refeed"],
-        "check": ["The 500 mg three times daily regimen is the Royal College of Physicians 2002 Pabrinex regimen expressed as thiamine; trial evidence for the ideal dose is lacking", "The magnesium point and loop diuretic interaction rest on general teaching"],
+        "check": ["The 500 mg three times daily regimen is the Royal College of Physicians 2002 Pabrinex regimen expressed as thiamine. Trial evidence for the ideal dose is lacking", "The magnesium point and loop diuretic interaction rest on general teaching"],
     },
 
     "pyridoxine": {
@@ -754,7 +754,7 @@ DETAIL = {
             "During a trial in an infant monitor the EEG and breathing.",
         ],
         "refs": ["d10_qpic_pyridoxine", "d10_coughlin2021", "r3n_pyridoxine", "r3n_isoniazid"],
-        "check": ["The 10 to 25 mg prophylactic dose follows common TB programme practice; confirm the current NTEP India dose", "Interaction with phenytoin and phenobarbital and the crushed-tablet fallback rest on general teaching"],
+        "check": ["The 10 to 25 mg prophylactic dose follows common TB programme practice. Confirm the current NTEP India dose", "Interaction with phenytoin and phenobarbital and the crushed-tablet fallback rest on general teaching"],
     },
 
     "folic-acid": {
@@ -826,7 +826,7 @@ DETAIL = {
             "When starting or stopping it check antiseizure drug levels.",
         ],
         "refs": ["r3n_folic", "d10_who_anc2016", "r3n_nice_ng217"],
-        "check": ["The 5 mg dose for women on antiseizure medicines is common UK practice; NICE NG217 mentions supplementation without stating the dose", "Indian antenatal iron and folic acid content (500 micrograms) follows Anaemia Mukt Bharat; confirm the current MoHFW schedule"],
+        "check": ["The 5 mg dose for women on antiseizure medicines is common UK practice. NICE NG217 mentions supplementation without stating the dose", "Indian antenatal iron and folic acid content (500 micrograms) follows Anaemia Mukt Bharat. Confirm the current MoHFW schedule"],
     },
 
     "atropine": {
@@ -907,7 +907,7 @@ DETAIL = {
             "Test the power of neck flexion for the intermediate syndrome.",
         ],
         "refs": ["r3a_atropine", "p3_eddleston2008", "va_aha_als2025", "r3a_protopam"],
-        "check": ["The doubling regimen and its targets are from the Eddleston review, not a label; confirm the exact starting dose", "Paediatric poisoning dose (0.02 to 0.05 mg/kg) rests on secondary sources", "The 0.3 to 0.6 mg perioperative dose is common practice; the label states 0.5 to 1 mg"],
+        "check": ["The doubling regimen and its targets are from the Eddleston review, not a label. Confirm the exact starting dose", "Paediatric poisoning dose (0.02 to 0.05 mg/kg) rests on secondary sources", "The 0.3 to 0.6 mg perioperative dose is common practice. The label states 0.5 to 1 mg"],
     },
 
     "dantrolene": {
@@ -986,7 +986,7 @@ DETAIL = {
             "Check liver enzymes after repeated doses.",
         ],
         "refs": ["na_emhg", "p3_strawn2007", "r3a_dantrolene", "d10_dantrium_uk", "d10_aoa_mh2021", "p3_hopkins2021", "r3a_mhaus"],
-        "check": ["Availability of dantrolene in Indian hospitals is variable; each theatre suite should confirm its stock (MH guidelines suggest about 36 vials of 20 mg)"],
+        "check": ["Availability of dantrolene in Indian hospitals is variable. Each theatre suite should confirm its stock (MH guidelines suggest about 36 vials of 20 mg)"],
     },
 
     "lipid-emulsion": {
@@ -1056,7 +1056,7 @@ DETAIL = {
             "Check triglycerides when it is used for nutrition.",
         ],
         "refs": ["ga_aoa_last", "ga_asra_last", "r3a_intralipid"],
-        "check": ["Paediatric LAST dosing on a mL/kg basis follows the adult guideline arithmetic; confirm in a paediatric resource", "The point that lipid may bind other lipophilic drugs, and the lung injury or fat embolism risk, rest on general teaching"],
+        "check": ["Paediatric LAST dosing on a mL/kg basis follows the adult guideline arithmetic. Confirm in a paediatric resource", "The point that lipid may bind other lipophilic drugs, and the lung injury or fat embolism risk, rest on general teaching"],
     },
 
     "pralidoxime": {
@@ -1130,7 +1130,7 @@ DETAIL = {
             "Watch for the intermediate syndrome 1 to 4 days after exposure.",
         ],
         "refs": ["r3a_protopam", "r3a_eddleston2009", "d10_pawar2006", "r3a_eyer2006", "p3_eddleston2008"],
-        "check": ["Trials disagree on benefit; follow local poison centre advice"],
+        "check": ["Trials disagree on benefit. Follow local poison centre advice"],
     },
 
     "anti-snake-venom": {
@@ -1207,7 +1207,7 @@ DETAIL = {
             "Check vital signs and skin every 15 minutes during the infusion.",
         ],
         "refs": ["r3a_stg_snake"],
-        "check": ["The STG gives both 30 minutes and 1 hour for the initial infusion; follow local protocol", "The STG high-risk premedication dose of chlorpheniramine appears misprinted; confirm before use", "Timing of serum sickness (5 to 24 days) and the single breath count rest on general teaching, not the STG"],
+        "check": ["The STG gives both 30 minutes and 1 hour for the initial infusion. Follow local protocol", "The STG high-risk premedication dose of chlorpheniramine appears misprinted. Confirm before use", "Timing of serum sickness (5 to 24 days) and the single breath count rest on general teaching, not the STG"],
     },
 
     "flumazenil": {
@@ -1228,7 +1228,7 @@ DETAIL = {
                 {"route": "IV", "lines": ["0.01 mg/kg (maximum 0.2 mg) over 15 seconds", "Repeat every 60 seconds up to 4 more times", "Total maximum 0.05 mg/kg or 1 mg, whichever is lower"]},
             ]},
         ],
-        "paeds_note": "Not established under 1 year, for overdose or for neonatal resuscitation.",
+        "paeds_note": "It is not established under 1 year, for overdose or for neonatal resuscitation.",
         "renal": [
             "No dose change is needed. Its kinetics are unaffected even on haemodialysis.",
         ],

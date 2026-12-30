@@ -85,7 +85,7 @@ add("imipenem", "Imipenem-cilastatin", "Carbapenem with a renal enzyme inhibitor
     summary="Imipenem-cilastatin is a carbapenem for severe resistant infection outside the brain. It causes seizures more often than meropenem and is not licensed for meningitis, so meropenem is preferred in neurosurgical patients.",
     adult=[D("Severe infection, normal kidney function (dose as imipenem)", ("IV infusion", ["Susceptible organism: 500 mg every 6 hours, or 1000 mg every 8 hours", "Intermediate organism: 1000 mg every 6 hours", "Maximum 4 g a day"]))],
     paeds=[D("Infection outside the central nervous system", ("IV infusion", ["3 months and over: 15 to 25 mg/kg every 6 hours, maximum 4 g a day", "4 weeks to 3 months: 25 mg/kg every 6 hours", "1 to 4 weeks: 25 mg/kg every 8 hours", "Under 1 week: 25 mg/kg every 12 hours"]))],
-    paeds_note="Not recommended for infection of the central nervous system, or under 30 kg with kidney impairment.",
+    paeds_note="It is not recommended for infection of the central nervous system, or under 30 kg with kidney impairment.",
     renal=["CrCl 60 to 89 mL/min: 400 or 500 mg every 6 hours", "CrCl 30 to 59 mL/min: 300 mg every 6 hours, or 500 mg every 8 hours", "CrCl 15 to 29 mL/min: 200 mg every 6 hours, or 500 mg every 12 hours", "CrCl under 15 mL/min: do not give unless dialysis begins within 48 hours"],
     hepatic=["No dose change is needed"], pregnancy=[
             "Human data are limited, so use it when the benefit outweighs the risk.",
@@ -328,7 +328,7 @@ add("citicoline", "Citicoline", "Choline precursor (neuroprotectant)",
     [("Metabolism", "Split within minutes into choline and cytidine")], [],
     summary="Citicoline is sold widely in India for stroke and head injury. The two largest trials, ICTUS in stroke and COBRIT in head injury, found no benefit. It is safe but adds cost, and no major guideline recommends it. Reperfusion, blood pressure and rehabilitation deserve the effort instead.",
     adult=[D("Acute ischaemic stroke (dose used in ICTUS; no benefit shown)", ("IV, then oral", ["1000 mg IV every 12 hours for 3 days", "Then 1000 mg orally every 12 hours, to complete 6 weeks"])), D("Traumatic brain injury (dose used in COBRIT; no benefit shown)", ("Oral or by tube", ["2000 mg a day for 90 days"]))],
-    paeds_note="Not established in children.", renal=[
+    paeds_note="It is not established in children.", renal=[
             "There are no data.",
         ], hepatic=[
             "There are no data.",

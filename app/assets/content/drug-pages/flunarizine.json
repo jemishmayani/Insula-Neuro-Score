@@ -23,7 +23,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "Not licensed for children in the cited Irish and Canadian labels. Specialists in India sometimes use 5 mg at night for paediatric migraine.",
+ "paeds_note": "It is not licensed for children in the cited Irish and Canadian labels. Specialists in India sometimes use 5 mg at night for paediatric migraine.",
  "renal": [
   "Under 1% is excreted unchanged in urine, so no dose change is expected."
  ],
@@ -83,7 +83,7 @@
   "mi_sign155"
  ],
  "check": [
-  "Pregnancy, lactation and hepatic advice summarised from general label teaching; confirm in the Irish SmPC",
+  "Pregnancy, lactation and hepatic advice summarised from general label teaching. Confirm in the Irish SmPC",
   "Paediatric 5 mg dose reflects Indian practice, not a label"
  ]
 }

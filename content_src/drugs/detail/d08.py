@@ -171,7 +171,7 @@ DETAIL = {
             "Ask about new neurological, cognitive or visual symptoms.",
         ],
         "refs": ["r3n_tysabri", "nice_ms", "pi"],
-        "check": ["Extended interval dosing is not in the licence; check local MS service protocol"],
+        "check": ["Extended interval dosing is not in the licence. Check local MS service protocol"],
     },
     "ocrelizumab": {
         "summary": "Ocrelizumab is an anti-CD20 antibody that depletes B cells. It is given every 6 months for active relapsing MS and early primary progressive MS.",
@@ -249,7 +249,7 @@ DETAIL = {
             "Follow routine breast cancer screening.",
         ],
         "refs": ["r3n_ocrevus", "nice_ms"],
-        "check": ["Subcutaneous 920 mg product details (premedication, site) not taken from a label here; check before use"],
+        "check": ["Subcutaneous 920 mg product details (premedication, site) not taken from a label here. Check before use"],
     },
     "cladribine": {
         "summary": "Cladribine is an oral purine analogue that lowers B and T lymphocytes for a long time. For highly active relapsing MS it is given as two short courses a year apart, with no treatment in years 3 and 4.",
@@ -261,7 +261,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not established under 18 years.",
+        "paeds_note": "It is not established under 18 years.",
         "renal": [
             "CrCl 60 to 89 mL/min: no dose change",
             "CrCl under 60 mL/min: contraindicated",
@@ -338,7 +338,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not recommended in children: no safety or efficacy data.",
+        "paeds_note": "It is not recommended in children: no safety or efficacy data.",
         "renal": [
             "It is not recommended, because repeated doses have not been studied.",
         ],
@@ -393,7 +393,7 @@ DETAIL = {
             "If respiratory symptoms appear image the chest.",
         ],
         "refs": ["r3n_riluzole", "pi"],
-        "check": ["Meal timing advice is from the US label; the UK SmPC gives none"],
+        "check": ["Meal timing advice is from the US label. The UK SmPC gives none"],
     },
     "edaravone": {
         "summary": "Edaravone removes free radicals. It is given in cycles to slow the loss of function in a selected group with amyotrophic lateral sclerosis. In India and Japan an IV form is also marketed for acute ischaemic stroke.",
@@ -416,6 +416,7 @@ DETAIL = {
         ],
         "pregnancy": [
             "There are no adequate human data. High doses were toxic to development in animals.",
+            "Use it only if the benefit clearly outweighs the risk.",
         ],
         "lactation": [
             "It passes into animal milk, but this is not known in humans. Weigh the benefit to the mother against the risk to the infant.",
@@ -456,7 +457,7 @@ DETAIL = {
             "Follow functional ALS rating scores.",
         ],
         "refs": ["r3n_radicava", "d08_edavon_in", "pi"],
-        "check": ["Stroke use (start within 24 hours, up to 14 days) reflects Japanese practice; not FDA approved for stroke", "Kidney and liver injury with stroke use is from Japanese postmarketing reports, not the US label"],
+        "check": ["Stroke use (start within 24 hours, up to 14 days) reflects Japanese practice. It is not FDA approved for stroke", "Kidney and liver injury with stroke use is from Japanese postmarketing reports, not the US label"],
     },
     # ------------------------------------------------------------------ Parkinson's and movement disorders
     "levodopa-carbidopa": {
@@ -471,7 +472,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not established under 18 years. Low doses are used by specialists for dopa-responsive dystonia.",
+        "paeds_note": "It is not established under 18 years. Low doses are used by specialists for dopa-responsive dystonia.",
         "renal": [
             "There is no specific dose change. Use it with caution in severe impairment.",
         ],
@@ -684,7 +685,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not recommended under 18 years.",
+        "paeds_note": "It is not recommended under 18 years.",
         "renal": [
             "Parkinson's, CrCl 20 to 50 mL/min: 0.088 mg twice daily to start, maximum 1.57 mg/day",
             "CrCl under 20 mL/min: once daily, maximum 1.1 mg/day",
@@ -757,7 +758,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not recommended under 18 years.",
+        "paeds_note": "It is not recommended under 18 years.",
         "renal": [
             "CrCl 30 to 50 mL/min: no change",
             "CrCl under 30 mL/min without dialysis: contraindicated",
@@ -974,7 +975,7 @@ DETAIL = {
             "After brain injury score the level of consciousness.",
         ],
         "refs": ["p3_strawn2007", "r3n_amantadine", "nm_nice_ng71", "d08_giacino2012"],
-        "check": ["TBI regimen is from a single trial and American Academy of Neurology 2018 guidance; not licensed", "Adamantane-resistant influenza is now common; check current national advice before antiviral use"],
+        "check": ["TBI regimen is from a single trial and American Academy of Neurology 2018 guidance. It is not licensed", "Adamantane-resistant influenza is now common. Check current national advice before antiviral use"],
     },
     "entacapone": {
         "summary": "Entacapone is a COMT inhibitor that acts outside the brain. It is taken with every levodopa dose to prolong its effect in Parkinson's disease when each dose wears off too soon.",
@@ -1056,7 +1057,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not recommended in children (UK SmPC). Specialists use it for dystonia, including cerebral palsy, under close supervision.",
+        "paeds_note": "It is not recommended in children (UK SmPC). Specialists use it for dystonia, including cerebral palsy, under close supervision.",
         "renal": [
             "There is no dose guidance, so follow the patient closely.",
         ],
@@ -1116,7 +1117,7 @@ DETAIL = {
             "Ask about eye pain or blurred vision.",
         ],
         "refs": ["r3n_trihexyphenidyl", "pi"],
-        "check": ["Titration steps and usual ranges are from the US label; the UK SmPC gives only a 2 mg start and 20 mg maximum", "Narrow-angle glaucoma as a contraindication is general teaching; the UK SmPC lists caution only"],
+        "check": ["Titration steps and usual ranges are from the US label. The UK SmPC gives only a 2 mg start and 20 mg maximum", "Narrow-angle glaucoma as a contraindication is general teaching. The UK SmPC lists caution only"],
     },
     "tetrabenazine": {
         "summary": "Tetrabenazine is a VMAT2 inhibitor that empties dopamine from nerve endings. It treats Huntington's chorea, other hyperkinetic disorders and tardive dyskinesia. It can cause depression and suicidal thoughts.",
@@ -1290,7 +1291,7 @@ DETAIL = {
                 {"route": "Nasal spray", "lines": ["10 mg into one nostril", "NICE prefers a nasal triptan to an oral one at this age"]},
             ]},
         ],
-        "paeds_note": "Oral tablets are not recommended under 18 in the UK. Not established under 12.",
+        "paeds_note": "Oral tablets are not recommended under 18 in the UK. It is not established under 12.",
         "renal": [
             "Use it with caution. There is no set dose change.",
         ],
@@ -1300,6 +1301,7 @@ DETAIL = {
         ],
         "pregnancy": [
             "Registry data from many first-trimester exposures show no clear rise in malformations.",
+            "Use it if the benefit outweighs the risk.",
         ],
         "lactation": [
             "Small amounts pass into milk. The UK advice is to avoid breastfeeding for 12 hours after a dose and discard the milk.",
@@ -1355,7 +1357,7 @@ DETAIL = {
             "In hypertension check blood pressure.",
         ],
         "refs": ["d08_imigran_uk", "mi_imitrex_tab", "mi_imitrex_inj", "mi_imitrex_ns", "mi_nice_cg150", "mi_orr2016"],
-        "check": ["Adolescent 10 mg nasal dose rests on NICE CG150 and UK nasal spray licensing; confirm product licence locally"],
+        "check": ["Adolescent 10 mg nasal dose rests on NICE CG150 and UK nasal spray licensing. Confirm product licence locally"],
     },
     "rizatriptan": {
         "summary": "Rizatriptan is an oral 5-HT1B/1D agonist for acute migraine, as a tablet or a wafer that dissolves in the mouth. Propranolol raises its level, so the dose is halved.",
@@ -1370,7 +1372,7 @@ DETAIL = {
                 {"route": "Tablet or orally disintegrating tablet", "lines": ["Under 40 kg: 5 mg", "40 kg or more: 10 mg", "Single dose; a second dose in 24 hours was not studied", "On propranolol: 5 mg only if 40 kg or more; avoid if under 40 kg"]},
             ]},
         ],
-        "paeds_note": "Not established under 18 in the UK SmPC.",
+        "paeds_note": "It is not established under 18 in the UK SmPC.",
         "renal": [
             "In mild to moderate impairment give 5 mg (UK).",
             "It is contraindicated in severe impairment (UK).",
@@ -1500,7 +1502,7 @@ DETAIL = {
             "In older adults tardive dyskinesia is a risk.",
             "Reduce the dose in kidney or severe liver impairment.",
         ],
-        "boxed": ["Tardive dyskinesia, which may be irreversible; avoid use beyond 12 weeks (US label)"],
+        "boxed": ["Tardive dyskinesia, which may be irreversible. Avoid use beyond 12 weeks (US label)"],
         "admin": [
             "Give it IV over at least 3 minutes, because a fast injection causes anxiety and restlessness.",
             "Treat acute dystonia with an anticholinergic such as procyclidine or benzatropine, or with diphenhydramine.",
@@ -1599,7 +1601,7 @@ DETAIL = {
             "If neuroleptic malignant syndrome is suspected check temperature and rigidity.",
         ],
         "refs": ["mi_stemetil", "mi_pcz_inj", "mi_orr2016", "mi_nice_cg150", "mi_sign155"],
-        "check": ["Indian Stemetil injection is commonly 12.5 mg/mL, unlike the 5 mg/mL US product; confirm on the pack before dosing"],
+        "check": ["Indian Stemetil injection is commonly 12.5 mg/mL, unlike the 5 mg/mL US product. Confirm on the pack before dosing"],
     },
     "propranolol": {
         "summary": "Propranolol is a non-selective beta-blocker used first line to prevent migraine and to treat essential tremor. In neuro-ICU it is used off-label for paroxysmal sympathetic hyperactivity after brain injury.",
@@ -1704,7 +1706,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not licensed for children in the cited Irish and Canadian labels. Specialists in India sometimes use 5 mg at night for paediatric migraine.",
+        "paeds_note": "It is not licensed for children in the cited Irish and Canadian labels. Specialists in India sometimes use 5 mg at night for paediatric migraine.",
         "renal": [
             "Under 1% is excreted unchanged in urine, so no dose change is expected.",
         ],
@@ -1758,7 +1760,7 @@ DETAIL = {
             "Judge the response at 2 months, and whether it is still needed at 6 months.",
         ],
         "refs": ["mi_flunarizine_ie", "mi_flunarizine_ca", "mi_nice_esuom33", "mi_sign155"],
-        "check": ["Pregnancy, lactation and hepatic advice summarised from general label teaching; confirm in the Irish SmPC", "Paediatric 5 mg dose reflects Indian practice, not a label"],
+        "check": ["Pregnancy, lactation and hepatic advice summarised from general label teaching. Confirm in the Irish SmPC", "Paediatric 5 mg dose reflects Indian practice, not a label"],
     },
     "candesartan": {
         "summary": "Candesartan is an angiotensin II receptor blocker for hypertension and heart failure. It is also used off-label to prevent migraine, especially when beta-blockers are unsuitable. It is contraindicated in pregnancy.",
@@ -1778,7 +1780,7 @@ DETAIL = {
                 {"route": "Oral", "lines": ["1 to under 6 years: 0.20 mg/kg once daily (suspension); range 0.05 to 0.4 mg/kg/day", "6 to 17 years, under 50 kg: 4 to 8 mg; range 2 to 16 mg/day", "6 to 17 years, 50 kg or more: 8 to 16 mg; range 4 to 32 mg/day"]},
             ]},
         ],
-        "paeds_note": "Not for children under 1 year: kidney development may be harmed.",
+        "paeds_note": "It is not for children under 1 year: kidney development may be harmed.",
         "renal": [
             "In moderate to severe impairment or dialysis start low (4 mg in the UK).",
             "After starting check creatinine and potassium.",
@@ -1839,6 +1841,6 @@ DETAIL = {
             "In migraine follow the response with a headache diary.",
         ],
         "refs": ["mi_candesartan", "mi_sign155", "pi"],
-        "check": ["8 mg starting step for migraine reflects trial practice, not SIGN text", "UK 4 mg renal and hepatic starting doses taken from general SmPC teaching; confirm in a UK candesartan SmPC"],
+        "check": ["8 mg starting step for migraine reflects trial practice, not SIGN text", "UK 4 mg renal and hepatic starting doses taken from general SmPC teaching. Confirm in a UK candesartan SmPC"],
     },
 }

@@ -27,7 +27,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "Not established in children; a trial in sickle cell disease did not meet its goal.",
+ "paeds_note": "It is not established in children. A trial in sickle cell disease did not meet its goal.",
  "renal": [
   "No dose change is needed.",
   "Experience in end-stage kidney disease is limited, and the risk of bleeding is higher."
@@ -74,7 +74,7 @@
   "Stop it at least 7 days before surgery where possible."
  ],
  "boxed": [
-  "Significant, sometimes fatal, bleeding. Contraindicated after TIA or stroke. Generally not recommended at 75 or over. Do not start before urgent CABG; stop at least 7 days before surgery where possible."
+  "Significant, sometimes fatal, bleeding. Contraindicated after TIA or stroke. Generally not recommended at 75 or over. Do not start before urgent CABG. Stop at least 7 days before surgery where possible."
  ],
  "admin": [
   "Take it once daily with or without food.",
@@ -89,6 +89,6 @@
   "frontera2016"
  ],
  "check": [
-  "Reversal in prasugrel-associated ICH (platelet transfusion if surgery is needed) is summarised from Neurocritical Care Society 2016; confirm current guidance"
+  "Reversal in prasugrel-associated ICH (platelet transfusion if surgery is needed) is summarised from Neurocritical Care Society 2016. Confirm current guidance"
  ]
 }

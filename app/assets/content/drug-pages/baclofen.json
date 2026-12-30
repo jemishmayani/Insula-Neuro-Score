@@ -108,6 +108,6 @@
   "ismp_high"
  ],
  "check": [
-  "The UK hospital-only ceiling of 100 mg/day was not re-read in the current SmPC; confirm before use"
+  "The UK hospital-only ceiling of 100 mg/day was not re-read in the current SmPC. Confirm before use"
  ]
 }

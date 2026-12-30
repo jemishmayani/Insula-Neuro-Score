@@ -61,7 +61,7 @@
    ]
   }
  ],
- "paeds_note": "Not for children under 3. Injection is not approved for children in the US.",
+ "paeds_note": "It is not for children under 3. Injection is not approved for children in the US.",
  "renal": [
   "Adjustment is not usually needed. In severe impairment start low."
  ],
@@ -69,7 +69,8 @@
   "Halve the starting dose and titrate slowly (UK label)."
  ],
  "pregnancy": [
-  "After exposure in the third trimester the newborn may have extrapyramidal and withdrawal symptoms."
+  "After exposure in the third trimester the newborn may have extrapyramidal and withdrawal symptoms.",
+  "Use it only if the benefit justifies the risk."
  ],
  "lactation": [
   "It passes into milk. The US label advises against breastfeeding, and the UK label asks for the benefit to be weighed against the risk."
@@ -129,6 +130,6 @@
   "op_padis"
  ],
  "check": [
-  "UK hepatic advice (halve starting dose) recalled from the SmPC; confirm on the current emc text"
+  "UK hepatic advice (halve starting dose) is recalled from the UK label. Confirm it on the current emc text"
  ]
 }

@@ -90,7 +90,7 @@
    ]
   }
  ],
- "paeds_note": "Not licensed for prolonged ICU sedation in children: higher mortality and PRIS were reported. Fentanyl with propofol can cause marked bradycardia in children.",
+ "paeds_note": "It is not licensed for prolonged ICU sedation in children: higher mortality and PRIS were reported. Fentanyl with propofol can cause marked bradycardia in children.",
  "renal": [
   "No dose change is needed.",
   "Some products contain EDTA, which at high doses rarely damages the renal tubules. Check the urine in patients at risk."
@@ -159,7 +159,7 @@
   "ga_padis2025"
  ],
  "check": [
-  "PRIS threshold: US label cites over 5 mg/kg/h for over 48 hours; many protocols use 4 mg/kg/h",
+  "PRIS threshold: US label cites over 5 mg/kg/h for over 48 hours. Many protocols use 4 mg/kg/h",
   "Valproate interaction and lidocaine for injection pain rest on general teaching"
  ]
 }

@@ -84,7 +84,8 @@
   "Start with 25 mg/day and increase it by 25 to 50 mg/day."
  ],
  "pregnancy": [
-  "After exposure in the third trimester the newborn may have extrapyramidal and withdrawal symptoms."
+  "After exposure in the third trimester the newborn may have extrapyramidal and withdrawal symptoms.",
+  "Use it only if the benefit justifies the risk."
  ],
  "lactation": [
   "Small amounts pass into milk. Weigh the benefit, and watch the infant for sedation."
@@ -146,6 +147,6 @@
  ],
  "check": [
   "Low starting doses for Parkinson's or Lewy body psychosis are general practice, not a label dose",
-  "Contraindication with strong CYP3A4 inhibitors is UK SmPC wording; the US label reduces the dose instead"
+  "Contraindication with strong CYP3A4 inhibitors is UK SmPC wording. The US label reduces the dose instead"
  ]
 }

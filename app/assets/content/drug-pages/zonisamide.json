@@ -119,7 +119,7 @@
   "d01_lactmed"
  ],
  "check": [
-  "Paediatric schedule table in the EU label was hard to read; confirm against the current SmPC",
+  "Paediatric schedule table in the EU label was hard to read. Confirm against the current SmPC",
   "US kidney threshold (GFR below 50) is from general labelling knowledge, not fetched"
  ]
 }

@@ -53,7 +53,7 @@
    ]
   }
  ],
- "paeds_note": "Not for children under 1 year: kidney development may be harmed.",
+ "paeds_note": "It is not for children under 1 year: kidney development may be harmed.",
  "renal": [
   "In moderate to severe impairment or dialysis start low (4 mg in the UK).",
   "After starting check creatinine and potassium."
@@ -122,6 +122,6 @@
  ],
  "check": [
   "8 mg starting step for migraine reflects trial practice, not SIGN text",
-  "UK 4 mg renal and hepatic starting doses taken from general SmPC teaching; confirm in a UK candesartan SmPC"
+  "UK 4 mg renal and hepatic starting doses taken from general SmPC teaching. Confirm in a UK candesartan SmPC"
  ]
 }

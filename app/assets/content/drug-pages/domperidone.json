@@ -14,7 +14,7 @@
    ]
   }
  ],
- "paeds_note": "UK label: not effective under 12 years; same dose from 12 years if 35 kg or more.",
+ "paeds_note": "UK label: not effective under 12 years. Same dose from 12 years if 35 kg or more.",
  "renal": [
   "In severe impairment give it once or twice daily."
  ],
@@ -65,6 +65,6 @@
  "paeds": [],
  "boxed": [],
  "check": [
-  "Only the main dose was read against its source on 27 December 2026; the rest of this page was not"
+  "Only the main dose was checked against its source, on 27 December 2026. The rest of this page still needs checking"
  ]
 }

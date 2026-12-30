@@ -41,7 +41,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "No paediatric headache dose; use in children (mainly for arrhythmia) is specialist only.",
+ "paeds_note": "No paediatric headache dose. Use in children (mainly for arrhythmia) is specialist only.",
  "renal": [
   "No routine dose change is needed. Use it with care.",
   "Haemodialysis does not remove it."
@@ -111,6 +111,6 @@
  ],
  "check": [
   "Cluster headache titration (80 mg steps, up to 960 mg/day) is specialist practice, not a labelled dose",
-  "Intra-arterial vasospasm dosing varies by centre; follow the local neurointerventional protocol"
+  "Intra-arterial vasospasm dosing varies by centre. Follow the local neurointerventional protocol"
  ]
 }

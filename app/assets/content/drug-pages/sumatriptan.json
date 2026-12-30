@@ -55,7 +55,7 @@
    ]
   }
  ],
- "paeds_note": "Oral tablets are not recommended under 18 in the UK. Not established under 12.",
+ "paeds_note": "Oral tablets are not recommended under 18 in the UK. It is not established under 12.",
  "renal": [
   "Use it with caution. There is no set dose change."
  ],
@@ -64,7 +64,8 @@
   "It is contraindicated in severe impairment."
  ],
  "pregnancy": [
-  "Registry data from many first-trimester exposures show no clear rise in malformations."
+  "Registry data from many first-trimester exposures show no clear rise in malformations.",
+  "Use it if the benefit outweighs the risk."
  ],
  "lactation": [
   "Small amounts pass into milk. The UK advice is to avoid breastfeeding for 12 hours after a dose and discard the milk."
@@ -128,6 +129,6 @@
   "mi_orr2016"
  ],
  "check": [
-  "Adolescent 10 mg nasal dose rests on NICE CG150 and UK nasal spray licensing; confirm product licence locally"
+  "Adolescent 10 mg nasal dose rests on NICE CG150 and UK nasal spray licensing. Confirm product licence locally"
  ]
 }

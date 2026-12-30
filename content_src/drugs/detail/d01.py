@@ -279,7 +279,7 @@ DETAIL = {
             "On long courses check the strength of the thighs and hips, and protect the bones.",
         ],
         "refs": ["mi_orr2016", "d01_dexa_dm", "cns_mets", "degans", "ab_idsa2017", "d01_thwaites2004", "r3n_icmr_tbm", "d01_gan2020", "dexcsdh", "btf4", "liu2013"],
-        "check": ["Tuberculous meningitis taper is from the Thwaites trial; confirm the current ICMR workflow regimen", "Paediatric PONV dose and maximum rest on the consensus guideline tables", "Croup dose range rests on paediatric practice"],
+        "check": ["Tuberculous meningitis taper is from the Thwaites trial. Confirm the current ICMR workflow regimen", "Paediatric PONV dose and maximum rest on the consensus guideline tables", "Croup dose range rests on paediatric practice"],
     },
     "methylprednisolone": {
         "summary": "Methylprednisolone is a glucocorticoid given in high-dose pulses for relapses of multiple sclerosis, optic neuritis, neuromyelitis optica and other autoimmune diseases of the central nervous system. A pulse of 3 to 5 days needs no taper. Its place in acute spinal cord injury is limited and disputed, because the benefit is small and infection more frequent.",
@@ -537,7 +537,7 @@ DETAIL = {
             "Have the eyes checked during long-term use.",
         ],
         "refs": ["sa_pred_smpc", "sa_davenport_bell", "sa_aaohns_bell", "sa_bsr_gca", "mg_consensus", "sa_sanders2016", "sa_ean_cidp", "r3n_nice_ng217", "liu2013"],
-        "check": ["Infantile spasms high-dose regimen follows the UKISS and ICISS trials; confirm the local protocol", "Paediatric general range 1 to 2 mg/kg/day rests on general teaching"],
+        "check": ["Infantile spasms high-dose regimen follows the UKISS and ICISS trials. Confirm the local protocol", "Paediatric general range 1 to 2 mg/kg/day rests on general teaching"],
     },
     "fludrocortisone": {
         "summary": "Fludrocortisone is an oral synthetic mineralocorticoid. It replaces aldosterone in adrenal failure and salt-losing CAH. Off-label, it is used for cerebral salt wasting, for salt loss after aneurysmal SAH and for neurogenic orthostatic hypotension.",
@@ -613,7 +613,7 @@ DETAIL = {
             "In adrenal insufficiency aim for a plasma renin in the upper normal range.",
         ],
         "refs": ["sa_florinef_pi", "bornstein", "d01_cah2018", "aha_sah", "sa_gibbons_noh"],
-        "check": ["SAH dose of 0.1 to 0.2 mg once or twice daily is unit practice; the AHA/ASA guideline gives no dose"],
+        "check": ["SAH dose of 0.1 to 0.2 mg once or twice daily is unit practice. The AHA/ASA guideline gives no dose"],
     },
     # ---------------------------------------------------------------- antiseizure medicines
     "levetiracetam": {
@@ -694,7 +694,7 @@ DETAIL = {
             "Follow seizure control, with an EEG where needed.",
         ],
         "refs": ["d01_keppra_pi", "esett", "aes2016", "d01_mhra_asm2021", "d01_lactmed"],
-        "check": ["Neurosurgical prophylaxis use is widespread practice but off-label; duration (often 7 days) follows unit policy"],
+        "check": ["Neurosurgical prophylaxis use is widespread practice but off-label. Duration (often 7 days) follows unit policy"],
     },
     "phenytoin": {
         "summary": "Phenytoin is an older sodium-channel blocker that remains in wide use in India for status epilepticus and for the prevention of early seizures after head injury. Its metabolism saturates within the usual dose range, so a small increase in dose can cause a large rise in level. It is bound to albumin, and in a patient with low albumin the total level looks lower than the active free level. The IV form can cause hypotension, arrhythmia and tissue damage, so the rate and the vein matter as much as the dose.",
@@ -868,7 +868,7 @@ DETAIL = {
             "Watch for a rash, and check liver tests and blood count.",
         ],
         "refs": ["d01_cerebyx_pi", "esett", "aes2016", "ismp_lasa", "d01_lactmed"],
-        "check": ["Availability and brands of fosphenytoin in Indian hospitals vary; confirm local supply"],
+        "check": ["Availability and brands of fosphenytoin in Indian hospitals vary. Confirm local supply"],
     },
     "valproate": {
         "summary": "Valproate is a broad-spectrum antiseizure medicine that works in focal, generalised, absence and myoclonic seizures, and is also used to prevent migraine and in bipolar disorder. It is an effective second-line drug in status epilepticus and can be loaded in 10 minutes. It is also a major teratogen, and can cause liver failure, pancreatitis and a high ammonia with a normal liver. Avoid it in women who could become pregnant whenever another drug will do.",
@@ -1132,7 +1132,7 @@ DETAIL = {
             "Check liver tests and blood count during long use.",
         ],
         "refs": ["d01_sezaby_pi", "d01_phenobarb_uk", "d01_who_neonatal", "aes2016", "ncs_se", "d01_mhra_asm2021", "d01_lactmed"],
-        "check": ["Adult oral maintenance of 60 to 180 mg/day rests on general teaching; the UK elixir label gives 60 to 200 mg/day", "Paediatric status maximum of 1000 mg and dilution of Indian 200 mg/mL ampoules: confirm with the local product", "Neonatal maintenance practice in India often uses 3 to 5 mg/kg/day, per WHO 2011"],
+        "check": ["Adult oral maintenance of 60 to 180 mg/day rests on general teaching. The UK elixir label gives 60 to 200 mg/day", "Paediatric status maximum of 1000 mg and dilution of Indian 200 mg/mL ampoules: confirm with the local product", "Neonatal maintenance practice in India often uses 3 to 5 mg/kg/day, per WHO 2011"],
     },
     "carbamazepine": {
         "summary": "Carbamazepine is a sodium-channel antiseizure medicine and the first-line drug for trigeminal neuralgia. HLA-B*1502, which is common in parts of India, raises the risk of Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN). It also induces liver enzymes and can lower sodium.",
@@ -1222,7 +1222,7 @@ DETAIL = {
             "Measure the level when you suspect toxicity, poor control or an interaction. The usual range is 4 to 12 mg/L.",
         ],
         "refs": ["sa_tegretol_pi", "sa_ean_tn", "d01_mhra_asm2021", "d01_lactmed", "ismp_lasa"],
-        "check": ["Paediatric doses are from the Tegretol label as previously summarised in this app; label not re-fetched for this page"],
+        "check": ["Paediatric doses are from the Tegretol label as previously summarised in this app. The label was not read again for this page"],
     },
     "oxcarbazepine": {
         "summary": "Oxcarbazepine is a close relative of carbamazepine. It is used for focal epilepsy and, off-label, for trigeminal neuralgia. It has fewer interactions and less effect on the marrow than carbamazepine, but lowers sodium more often.",
@@ -1299,7 +1299,7 @@ DETAIL = {
             "Check kidney function to choose the dose.",
         ],
         "refs": ["sa_trileptal_pi", "sa_ean_tn", "d01_mhra_asm2021", "d01_lactmed", "ismp_lasa"],
-        "check": ["Paediatric doses are from the Trileptal label as previously summarised; label not re-fetched for this page"],
+        "check": ["Paediatric doses are from the Trileptal label as previously summarised. The label was not read again for this page"],
     },
     "lamotrigine": {
         "summary": "Lamotrigine is a broad-spectrum antiseizure medicine and mood stabiliser, and one of the preferred options in pregnancy. It must be started slowly, because a fast rise in dose raises the risk of a serious rash, and so does valproate.",
@@ -1391,7 +1391,7 @@ DETAIL = {
             "Record an ECG in heart disease.",
         ],
         "refs": ["sa_lamictal_pi", "d01_mhra_asm2021", "d01_lactmed", "ismp_lasa"],
-        "check": ["Paediatric schedules are from the Lamictal label as previously summarised; label not re-fetched for this page"],
+        "check": ["Paediatric schedules are from the Lamictal label as previously summarised. The label was not read again for this page"],
     },
     "topiramate": {
         "summary": "Topiramate is a broad-spectrum antiseizure medicine that also prevents migraine and weakly inhibits carbonic anhydrase. Its use is limited by slowed thinking, acidosis, kidney stones, angle-closure glaucoma and harm to the fetus.",
@@ -1481,7 +1481,7 @@ DETAIL = {
             "Check whether the patient could be pregnant.",
         ],
         "refs": ["sa_topamax_pi", "sa_mhra_topiramate", "d01_mhra_asm2021", "d01_lactmed", "ismp_lasa"],
-        "check": ["Paediatric doses are from the Topamax label as previously summarised; label not re-fetched for this page"],
+        "check": ["Paediatric doses are from the Topamax label as previously summarised. The label was not read again for this page"],
     },
     "clobazam": {
         "summary": "Clobazam is a 1,5-benzodiazepine used as add-on treatment for epilepsy, including Lennox-Gastaut syndrome, and in short courses around seizure clusters or menstruation. It is widely used in India. Tolerance and dependence limit its long-term benefit.",
@@ -1805,7 +1805,7 @@ DETAIL = {
             "Ask about mood.",
         ],
         "refs": ["d01_zarontin_pi", "r3n_emeside", "r3n_nice_ng217", "d01_lactmed"],
-        "check": ["Ethosuximide supply in India is limited; confirm local availability"],
+        "check": ["Ethosuximide supply in India is limited. Confirm local availability"],
     },
     "zonisamide": {
         "summary": "Zonisamide is a sulfonamide antiseizure medicine for focal seizures, used alone or as add-on. Its long half-life (about 60 hours) allows once-daily dosing.",
@@ -1888,7 +1888,7 @@ DETAIL = {
             "Look for a rash, and ask about mood.",
         ],
         "refs": ["r3n_zonegran", "d01_zonegran_epar", "d01_lactmed"],
-        "check": ["Paediatric schedule table in the EU label was hard to read; confirm against the current SmPC", "US kidney threshold (GFR below 50) is from general labelling knowledge, not fetched"],
+        "check": ["Paediatric schedule table in the EU label was hard to read. Confirm against the current SmPC", "US kidney threshold (GFR below 50) is from general labelling knowledge, not fetched"],
     },
     "perampanel": {
         "summary": "Perampanel is taken once daily at bedtime as add-on treatment for focal and generalised tonic-clonic seizures. It blocks AMPA glutamate receptors. It can cause aggression and hostility as the dose rises, which carries a boxed warning in the US.",

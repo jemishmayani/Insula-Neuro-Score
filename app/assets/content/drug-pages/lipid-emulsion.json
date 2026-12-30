@@ -99,7 +99,7 @@
   "r3a_intralipid"
  ],
  "check": [
-  "Paediatric LAST dosing on a mL/kg basis follows the adult guideline arithmetic; confirm in a paediatric resource",
+  "Paediatric LAST dosing on a mL/kg basis follows the adult guideline arithmetic. Confirm in a paediatric resource",
   "The point that lipid may bind other lipophilic drugs, and the lung injury or fat embolism risk, rest on general teaching"
  ]
 }

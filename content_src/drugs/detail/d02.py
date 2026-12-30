@@ -29,7 +29,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not licensed under 18 years; safety and efficacy in children are not established.",
+        "paeds_note": "It is not licensed under 18 years. Safety and efficacy in children are not established.",
         "renal": [
             "In mild to severe impairment use it with caution and consider a lower dose.",
             "The UK product information suggests a maximum of 300 mg daily in kidney impairment.",
@@ -115,7 +115,7 @@ DETAIL = {
                 {"route": "IV", "lines": ["0.1 mg/kg, maximum 4 mg per dose; may repeat once (American Epilepsy Society 2016)", "Paradoxical excitation is more common under 8 years"]},
             ]},
         ],
-        "paeds_note": "US label: efficacy in paediatric status epilepticus not established; guideline dosing is shown.",
+        "paeds_note": "US label: efficacy in paediatric status epilepticus not established. Guideline dosing is shown.",
         "renal": [
             "No change is needed for single doses.",
             "The label does not recommend it in kidney failure.",
@@ -401,7 +401,7 @@ DETAIL = {
                 {"route": "IV infusion", "lines": ["From 2 months: 200 to 300 micrograms/kg/min, then usually 125 to 150 micrograms/kg/min after 30 minutes"]},
             ]},
         ],
-        "paeds_note": "Not licensed for prolonged ICU sedation in children: higher mortality and PRIS were reported. Fentanyl with propofol can cause marked bradycardia in children.",
+        "paeds_note": "It is not licensed for prolonged ICU sedation in children: higher mortality and PRIS were reported. Fentanyl with propofol can cause marked bradycardia in children.",
         "renal": [
             "No dose change is needed.",
             "Some products contain EDTA, which at high doses rarely damages the renal tubules. Check the urine in patients at risk.",
@@ -465,7 +465,7 @@ DETAIL = {
             "Use continuous EEG in refractory status epilepticus.",
         ],
         "refs": ["d02_diprivan", "ncs_se", "ga_padis2025"],
-        "check": ["PRIS threshold: US label cites over 5 mg/kg/h for over 48 hours; many protocols use 4 mg/kg/h", "Valproate interaction and lidocaine for injection pain rest on general teaching"],
+        "check": ["PRIS threshold: US label cites over 5 mg/kg/h for over 48 hours. Many protocols use 4 mg/kg/h", "Valproate interaction and lidocaine for injection pain rest on general teaching"],
     },
 
     # ------------------------------------------------------------------ pentobarbital
@@ -632,7 +632,7 @@ DETAIL = {
             "Look for withdrawal after you stop it.",
         ],
         "refs": ["ga_precedex", "ga_dexmed_uk", "ga_padis2025"],
-        "check": ["Awake craniotomy dosing varies by centre; no labelled regimen"],
+        "check": ["Awake craniotomy dosing varies by centre. No labelled regimen"],
     },
 
     # ------------------------------------------------------------------ ketamine
@@ -869,7 +869,7 @@ DETAIL = {
             "Look for infection every day, because fever may be absent.",
         ],
         "refs": ["ncs_se", "ga_thiopental_uk", "btf4"],
-        "check": ["Thiopental infusion dosing for barbiturate coma varies by unit; not in the SmPC", "Indian availability of thiopental brands: confirm current supply"],
+        "check": ["Thiopental infusion dosing for barbiturate coma varies by unit. Not in the SmPC", "Indian availability of thiopental brands: confirm current supply"],
     },
 
     # ------------------------------------------------------------------ sevoflurane
@@ -1099,7 +1099,7 @@ DETAIL = {
             "Monitor end-tidal CO2 and temperature.",
         ],
         "refs": ["r3a_suprane", "p3_hopkins2021"],
-        "check": ["Age-specific MAC values: verify against the current Suprane label", "Environmental phase-out policies differ by country; India has no national restriction confirmed"],
+        "check": ["Age-specific MAC values: verify against the current Suprane label", "Environmental phase-out policies differ by country. India has no national restriction confirmed"],
     },
 
     # ------------------------------------------------------------------ nitrous oxide
@@ -1202,7 +1202,7 @@ DETAIL = {
                 {"route": "SC or IM", "lines": ["10 mg every 4 hours if needed"]},
             ]},
         ],
-        "paeds_note": "Martindale SmPC does not recommend this injection under 1 year; neonatal and infant dosing is specialist only.",
+        "paeds_note": "Martindale SmPC does not recommend this injection under 1 year. Neonatal and infant dosing is specialist only.",
         "renal": [
             "Morphine-6-glucuronide accumulates and prolongs sedation and respiratory depression.",
             "Reduce maintenance doses in moderate to severe impairment.",
@@ -1297,7 +1297,7 @@ DETAIL = {
                 {"route": "IV", "lines": ["Spontaneous breathing: 1 to 3 micrograms/kg, supplements 1 microgram/kg (UK)", "Ventilated: 1 to 3 micrograms/kg, supplements 1 to 1.25 micrograms/kg", "US label: 2 to 3 micrograms/kg for induction and maintenance"]},
             ]},
         ],
-        "paeds_note": "Neonatal and infant dosing is specialist; fentanyl with propofol can cause severe bradycardia in children.",
+        "paeds_note": "Neonatal and infant dosing is specialist. Fentanyl with propofol can cause severe bradycardia in children.",
         "renal": [
             "It has no active metabolites and is the preferred opioid in kidney failure.",
             "Reduce and titrate doses, and watch for accumulation during infusions.",
@@ -1384,7 +1384,7 @@ DETAIL = {
                 {"route": "IV infusion", "lines": ["1 to 12 years: 0.25 micrograms/kg/min, range 0.05 to 1.3 micrograms/kg/min (US label)", "Birth to 2 months: 0.4 micrograms/kg/min with nitrous oxide, range 0.4 to 1 microgram/kg/min (US label)"]},
             ]},
         ],
-        "paeds_note": "UK SmPCs restrict use in young infants; follow local paediatric anaesthetic guidance.",
+        "paeds_note": "UK SmPCs restrict use in young infants. Follow local paediatric anaesthetic guidance.",
         "renal": [
             "No dose change is needed. Esterases break it down, and its acid metabolite has negligible activity.",
         ],
@@ -1441,7 +1441,7 @@ DETAIL = {
             "Look for muscle rigidity after a bolus.",
         ],
         "refs": ["op_remi_us", "op_remi_uk", "op_padis"],
-        "check": ["Paediatric doses from the US label; UK age limits differ by product"],
+        "check": ["Paediatric doses from the US label. UK age limits differ by product"],
     },
 
     # ------------------------------------------------------------------ tramadol
@@ -1544,7 +1544,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "Not recommended in children in the cited label; specialist only.",
+        "paeds_note": "It is not recommended in children in the cited label. Specialist only.",
         "renal": [
             "No change is needed in mild or moderate impairment.",
             "It is not recommended in severe impairment.",
@@ -1702,7 +1702,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "UK products are not recommended under 12 years; US prolonged-release use from 11 years is only in opioid-tolerant patients under specialists.",
+        "paeds_note": "UK products are not recommended under 12 years. US prolonged-release use from 11 years is only in opioid-tolerant patients under specialists.",
         "renal": [
             "The UK label advises reducing the starting dose by 50% and titrating.",
             "Metabolites accumulate, so watch sedation.",
@@ -1784,7 +1784,7 @@ DETAIL = {
             ]},
         ],
         "paeds": [],
-        "paeds_note": "UK capsules are not for children under 12 years; US injection safety in children is not established. Specialist use only.",
+        "paeds_note": "UK capsules are not for children under 12 years. US injection safety in children is not established. Only specialists should use it.",
         "renal": [
             "Start at one-quarter to one-half of the usual dose and titrate.",
             "Its metabolite (H3G) can accumulate and overexcite the nervous system.",

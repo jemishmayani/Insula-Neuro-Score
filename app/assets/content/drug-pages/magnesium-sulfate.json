@@ -46,7 +46,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "The cited labels give no paediatric doses. Resuscitation guidelines use 25 to 50 mg/kg IV (maximum 2 g) for torsades and severe asthma; follow the local paediatric protocol.",
+ "paeds_note": "The cited labels give no paediatric doses. Resuscitation guidelines use 25 to 50 mg/kg IV (maximum 2 g) for torsades and severe asthma. Follow the local paediatric protocol.",
  "renal": [
   "Reduce the dose and monitor levels in any kidney impairment.",
   "In eclampsia with severe kidney impairment give no more than 20 g in 48 hours.",
@@ -116,7 +116,7 @@
  ],
  "check": [
   "Paediatric 25 to 50 mg/kg dosing is from resuscitation teaching, not the cited labels",
-  "Myasthenia gravis as a contraindication is general teaching; it is not listed in the cited labels",
+  "Myasthenia gravis as a contraindication is general teaching. It is not listed in the cited labels",
   "Monitoring thresholds (reflexes, respiratory rate, urine output) should be matched to the national obstetric protocol in use"
  ]
 }

@@ -65,7 +65,7 @@
    ]
   }
  ],
- "paeds_note": "Not licensed for pain in children.",
+ "paeds_note": "It is not licensed for pain in children.",
  "renal": [
   "CrCl 30 to 60 mL/min: 75 to 300 mg/day in 2 or 3 doses",
   "CrCl 15 to 30: 25 to 150 mg/day in 1 or 2 doses",
@@ -131,6 +131,6 @@
   "opd_nice_ng59"
  ],
  "check": [
-  "The 600 mg/day ceiling for peripheral neuropathic pain other than diabetic neuropathy follows the UK and EU label; the US caps diabetic neuropathy at 300 mg/day"
+  "The 600 mg/day ceiling for peripheral neuropathic pain other than diabetic neuropathy follows the UK and EU label. The US caps diabetic neuropathy at 300 mg/day"
  ]
 }

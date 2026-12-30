@@ -36,7 +36,7 @@
   }
  ],
  "paeds": [],
- "paeds_note": "Not recommended under 18 years because experience is very limited.",
+ "paeds_note": "It is not recommended under 18 years because experience is very limited.",
  "renal": [
   "Use caution in mild to moderate impairment, and monitor for at least 5 days.",
   "It is contraindicated when CrCl is below 30 mL/min, because metabolites accumulate."
@@ -99,6 +99,6 @@
  ],
  "check": [
   "Use in stunned myocardium after SAH rests on case series, not trials",
-  "Confirm local availability; marketed in India, not in the US"
+  "Confirm local availability. Marketed in India, not in the US"
  ]
 }

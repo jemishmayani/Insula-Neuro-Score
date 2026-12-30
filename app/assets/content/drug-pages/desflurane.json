@@ -114,6 +114,6 @@
  ],
  "check": [
   "Age-specific MAC values: verify against the current Suprane label",
-  "Environmental phase-out policies differ by country; India has no national restriction confirmed"
+  "Environmental phase-out policies differ by country. India has no national restriction confirmed"
  ]
 }

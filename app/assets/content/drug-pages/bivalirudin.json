@@ -26,7 +26,7 @@
    ]
   }
  ],
- "paeds_note": "Not established in children.",
+ "paeds_note": "It is not established in children.",
  "renal": [
   "During a procedure, bolus unchanged: CrCl under 30 mL/min 1 mg/kg/h; dialysis 0.25 mg/kg/h",
   "Check the ACT."
@@ -77,7 +77,7 @@
   "r7_bivalirudin"
  ],
  "check": [
-  "The dose for HIT without a procedure, and the exact infusion rates in kidney impairment, were not re-read on 25 December 2026; current labels say to reduce the infusion"
+  "The dose for HIT without a procedure, and the exact infusion rates in kidney impairment, were not re-read on 25 December 2026. Current labels say to reduce the infusion"
  ],
  "paeds": [],
  "boxed": []
