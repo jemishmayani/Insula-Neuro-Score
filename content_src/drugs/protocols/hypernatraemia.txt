@@ -2,7 +2,7 @@ title: Hypernatraemia
 group: Neurocritical care
 summary: Working out why water was lost, replacing it at a safe rate, and when a high sodium is deliberate.
 keywords: hypernatraemia, hypernatremia, high sodium, water deficit, free water, dehydration, diabetes insipidus, polyuria
-drugs: desmopressin, glucose-iv, hypertonic-saline, furosemide
+drugs: desmopressin, glucose-iv, hypertonic-saline, furosemide, sodium-chloride-iv
 tool: waterdeficit
 ---
 A sodium above 145 mmol/L means too little water for the sodium in the body. It almost always means that the patient could not drink, or was not given enough water. In neurosurgical patients the usual reasons are diabetes insipidus, osmotic diuretics, hypertonic saline, fever and unreplaced losses. Thirst protects a conscious patient, so a high sodium in an awake patient suggests a hypothalamic lesion or no access to water.

@@ -2,7 +2,7 @@ title: Cerebral malaria
 group: Infection
 summary: Artesunate without delay, glucose checks, careful fluid, no steroids, and a blood count weeks later.
 keywords: malaria, cerebral malaria, falciparum, vivax, artesunate, quinine, fever, coma, parasite
-drugs: artesunate, glucose-iv, levetiracetam, ceftriaxone
+drugs: artesunate, glucose-iv, levetiracetam, ceftriaxone, artemether-lumefantrine, sulfadoxine-pyrimethamine, primaquine, quinine
 ---
 Any patient with fever and a reduced level of consciousness who lives in, or has visited, a malarial area may have cerebral malaria. Test at once and start treatment at once. The World Health Organization definition needs coma that is not explained by anything else, with Plasmodium falciparum in the blood. P. vivax also causes severe disease in India and is treated in the same way. [d07_nvbdcp2013]
 

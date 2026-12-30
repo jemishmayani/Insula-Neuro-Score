@@ -1,0 +1,103 @@
+{
+ "summary": "Primaquine clears the liver stage of vivax malaria and prevents relapse. A single dose also stops falciparum malaria from spreading. It breaks down red cells in G6PD deficiency, so test before a 14-day course.",
+ "adult": [
+  {
+   "for": "Vivax malaria, prevention of relapse, G6PD normal",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "India: 0.25 mg/kg a day (usually 15 mg) for 14 days",
+      "The World Health Organization allows 0.5 mg/kg a day for 7 or 14 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Vivax malaria with G6PD deficiency that is not severe (specialist)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "0.75 mg/kg once a week for 8 weeks, maximum 45 mg a dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Falciparum malaria, single dose to stop spread",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "India: 0.75 mg/kg once on day 2 (usually 45 mg)",
+      "World Health Organization: 0.25 mg/kg once; no G6PD test needed"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Vivax malaria, prevention of relapse, G6PD normal",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "India: 0.25 mg/kg a day for 14 days, maximum 15 mg a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "India's policy does not give it to infants. The World Health Organization now has products for babies of 1 month and over.",
+ "renal": [
+  "No dose change is needed."
+ ],
+ "hepatic": [
+  "Take care in severe liver disease."
+ ],
+ "pregnancy": [
+  "Do not give it. The baby's G6PD status is unknown."
+ ],
+ "lactation": [
+  "Give it only if the baby has been tested and is not G6PD deficient."
+ ],
+ "moa": "Its breakdown products damage the parasite in the liver and in its sexual stage. They also stress red cells.",
+ "adverse": {
+  "common": [
+   "Abdominal pain and nausea are common on an empty stomach."
+  ],
+  "serious": [
+   "Severe haemolysis can occur in G6PD deficiency.",
+   "Methaemoglobinaemia can occur."
+  ]
+ },
+ "interactions": [
+  "Avoid other drugs that cause haemolysis or suppress the marrow."
+ ],
+ "contra": [
+  "Do not give it in severe G6PD deficiency, pregnancy or infancy (India).",
+  "Do not give it in active rheumatoid arthritis or lupus with a low white count."
+ ],
+ "cautions": [
+  "Do not give it during severe malaria. Wait until the patient has recovered and can eat."
+ ],
+ "admin": [
+  "Give it with food.",
+  "Doses are of primaquine base."
+ ],
+ "monitor": [
+  "Tell the patient to stop and return if urine turns dark, or with jaundice or breathlessness.",
+  "Check haemoglobin on days 3 to 7 when G6PD is low or unknown."
+ ],
+ "refs": [
+  "d07_nvbdcp2013",
+  "r10_who_pq_primaquine",
+  "r10_ashley2018"
+ ],
+ "check": [
+  "India's policy (0.75 mg/kg for falciparum) and that of the World Health Organization (0.25 mg/kg) differ. Follow the current national policy"
+ ],
+ "boxed": []
+}

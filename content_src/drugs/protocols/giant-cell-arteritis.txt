@@ -2,7 +2,7 @@ title: Giant cell arteritis
 group: Headache
 summary: New headache over 50: give steroids the same day to save sight, then confirm the diagnosis.
 keywords: giant cell arteritis, gca, temporal arteritis, jaw claudication, visual loss, esr, crp, prednisolone, tocilizumab, biopsy
-drugs: prednisolone, methylprednisolone, tocilizumab, pantoprazole, zoledronic-acid
+drugs: prednisolone, methylprednisolone, tocilizumab, pantoprazole, zoledronic-acid, calcium-oral, cholecalciferol
 ---
 Giant cell arteritis can blind a patient in hours, and the second eye often follows within days. Steroids prevent this, but rarely bring back sight that is lost. So treat on suspicion, the same day. It almost never occurs below the age of 50. It is less often recognised in India than in Europe, but it does occur.
 

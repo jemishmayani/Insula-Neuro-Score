@@ -1,5 +1,29 @@
 acetazolamide p | 8 to 30 mg/kg/day in divided doses
      8-30 mg/kg/day
+acetylcysteine a | First: 150 mg/kg (maximum 15 g) over 1 hour, in 200 mL
+     150-150 mg/kg/dose cap15g/
+acetylcysteine a | Second: 50 mg/kg (maximum 5 g) over 4 hours, in 500 mL
+     50-50 mg/kg/dose cap5g/
+acetylcysteine a | Third: 100 mg/kg (maximum 10 g) over 16 hours, in 1000 mL
+     100-100 mg/kg/dose cap10g/
+acetylcysteine a | First: 150 mg/kg over 1 hour
+     150-150 mg/kg/dose
+acetylcysteine a | Then 12.5 mg/kg an hour for 4 hours
+     12.5-12.5 mg/kg/h
+acetylcysteine a | Then 6.25 mg/kg an hour for 67 hours
+     6.25-6.25 mg/kg/h
+acetylcysteine p { kg>=21 kg<40.001} | First: 150 mg/kg over 1 hour, in 100 mL
+     150-150 mg/kg/dose
+acetylcysteine p { kg>=21 kg<40.001} | Second: 50 mg/kg over 4 hours, in 250 mL
+     50-50 mg/kg/dose
+acetylcysteine p { kg>=21 kg<40.001} | Third: 100 mg/kg over 16 hours, in 500 mL
+     100-100 mg/kg/dose
+acetylcysteine p { kg>=5 kg<20.001} | First: 150 mg/kg over 1 hour, in 3 mL/kg
+     150-150 mg/kg/dose  ;  3-3 mL/kg/dose
+acetylcysteine p { kg>=5 kg<20.001} | Second: 50 mg/kg over 4 hours, in 7 mL/kg
+     50-50 mg/kg/dose  ;  7-7 mL/kg/dose
+acetylcysteine p { kg>=5 kg<20.001} | Third: 100 mg/kg over 16 hours, in 14 mL/kg
+     100-100 mg/kg/dose  ;  14-14 mL/kg/dose
 aciclovir a | 10 mg/kg every 8 hours, each over at least 1 hour
      10-10 mg/kg/dose n3,3
 aciclovir a | 10 to 15 mg/kg every 8 hours for 10 to 14 days (Infectious Diseases Society of America 2008)
@@ -192,6 +216,18 @@ brivaracetam p {a>=1} | 20 to under 50 kg: start 0.5 to 1 mg/kg twice daily; mai
      0.5-1 mg/kg/dose n2,2 { kg>=20 kg<50}  ;  0.5-2 mg/kg/dose n2,2 { kg>=20 kg<50}
 bupivacaine a | UK SmPC: single dose up to 150 mg; no more than 2 mg/kg in any 4 hours
      LIMIT 2-2 mg/kg/dose cap150mg/
+calcitonin a | 4 units/kg every 12 hours
+     4-4 units/kg/dose n2,2
+calcitonin a | Second step, if calcium has not improved: 8 units/kg every 12 hours
+     8-8 units/kg/dose n2,2
+calcitonin a | Third step, if there is still no response: 8 units/kg every 6 hours, the maximum
+     8-8 units/kg/dose n4,4
+calcitriol p | Newborn: 0.05 to 0.1 micrograms/kg a day
+     0.05-0.1 micrograms/kg/day {a<1}
+calcitriol p | Under 20 kg: 0.05 micrograms/kg a day
+     0.05-0.05 micrograms/kg/day { kg<20}
+calcium-chloride p | 2.7 to 5 mg/kg of calcium chloride (0.027 to 0.05 mL/kg of 10%)
+     2.7-5 mg/kg/dose  ;  0.027-0.05 mL/kg/dose same0
 calcium-gluconate a | Then infusion adjusted to serum calcium (US label 5.4 to 21.5 mg/kg/h)
      5.4-21.5 mg/kg/h
 calcium-gluconate a | 3 to 6 g (30 to 60 mL of 10%) every 10 to 20 minutes, or infusion 0.06 to 0.12 g/kg/h (expert consensus)
@@ -202,6 +238,12 @@ calcium-gluconate p | Age-banded initial doses in the UK SmPC, roughly 0.1 to 0.
      0.1-0.9 mL/kg/dose
 calcium-gluconate p | Severe neonatal or infant symptoms may need up to 2 mL/kg
      LIMIT 2-2 mL/kg/dose
+calcium-polystyrene-sulfonate p | 1 g/kg a day in divided doses
+     1-1 g/kg/day
+calcium-polystyrene-sulfonate p | Maintenance: 0.5 g/kg a day in divided doses
+     0.5-0.5 g/kg/day
+calcium-polystyrene-sulfonate p {a<1} | 0.5 to 1 g/kg a day, then wash out the resin
+     0.5-1 g/kg/day
 candesartan p {a>=12a<216} | 1 to under 6 years: 0.20 mg/kg once daily (suspension); range 0.05 to 0.4 mg/kg/day
      0.2-0.2 mg/kg/dose n1,1 {a>=12a<72}  ;  0.05-0.4 mg/kg/day {a>=12a<72}
 cangrelor a | 30 micrograms/kg bolus, then 4 micrograms/kg/min for at least 2 hours or the procedure
@@ -646,6 +688,12 @@ hydralazine p | 0.1 to 0.2 mg/kg, up to 0.4 mg/kg per dose, every 4 hours (Ameri
      0.1-0.2 mg/kg/dose  ;  LIMIT 0.4-0.4 mg/kg/dose n6,6
 hydralazine p | US label: 1.7 to 3.5 mg/kg per day in 4 to 6 divided doses
      1.7-3.5 mg/kg/day n4,6
+hydrochlorothiazide p | Under 6 months: up to 3 mg/kg a day in 2 doses, maximum 37.5 mg a day
+     LIMIT 3-3 mg/kg/day n2,2 cap37.5mg/day {a<6}
+hydrochlorothiazide p | 6 months to under 2 years: 1 to 2 mg/kg a day in 1 or 2 doses, maximum 37.5 mg a day
+     1-2 mg/kg/day n1,2 cap37.5mg/day {a>=6a<24}
+hydrochlorothiazide p | 2 to 12 years: 1 to 2 mg/kg a day in 1 or 2 doses, maximum 100 mg a day
+     1-2 mg/kg/day n1,2 cap100mg/day {a>=24a<156}
 hydrocortisone p | 50 mg/m2 at once (roughly 25 mg in infants, 50 mg in young children, 100 mg in older children)
      50-50 mg/m2/dose
 hydrocortisone p | Then 50 to 100 mg/m2/day in divided doses or by infusion
@@ -1080,6 +1128,8 @@ piperacillin-tazobactam p { kg<40.001} | 2 to 9 months: 90 mg/kg every 6 hours
      90-90 mg/kg/dose n4,4 {a>=2a<10}
 piperacillin-tazobactam p { kg<40.001} | Over 9 months: 112.5 mg/kg every 6 hours
      112.5-112.5 mg/kg/dose n4,4 {a>=9}
+plasma-lyte p | 10 mL/kg in less than 10 minutes, then reassess
+     10-10 mL/kg/dose
 platelet-transfusion p | 5 to 10 mL/kg
      5-10 mL/kg/dose
 polymyxin-b a | 15,000 to 25,000 units/kg/day, split 12-hourly
@@ -1122,6 +1172,18 @@ pregabalin p {a>=1} | 30 kg or more: start 2.5 mg/kg/day, maximum 10 mg/kg/day (
      2.5-2.5 mg/kg/day n2,3 cap600mg/day { kg>=30}  ;  LIMIT 10-10 mg/kg/day n2,3 cap600mg/day { kg>=30}
 pregabalin p {a>=1} | Under 30 kg: start 3.5 mg/kg/day, maximum 14 mg/kg/day, in 3 doses (2 or 3 from age 4)
      3.5-3.5 mg/kg/day n3,3 { kg<30}  ;  LIMIT 14-14 mg/kg/day n3,3 { kg<30}
+primaquine a | India: 0.25 mg/kg a day (usually 15 mg) for 14 days
+     0.25-0.25 mg/kg/day
+primaquine a | The World Health Organization allows 0.5 mg/kg a day for 7 or 14 days
+     0.5-0.5 mg/kg/day
+primaquine a | 0.75 mg/kg once a week for 8 weeks, maximum 45 mg a dose
+     0.75-0.75 mg/kg/dose cap45mg/dose
+primaquine a | India: 0.75 mg/kg once on day 2 (usually 45 mg)
+     0.75-0.75 mg/kg/dose
+primaquine a | World Health Organization: 0.25 mg/kg once; no G6PD test needed
+     0.25-0.25 mg/kg/dose
+primaquine p | India: 0.25 mg/kg a day for 14 days, maximum 15 mg a day
+     0.25-0.25 mg/kg/day cap15mg/day
 primidone p {a<96} | Maintenance 125 to 250 mg three times daily (10 to 25 mg/kg/day)
      EQUIV 10-25 mg/kg/day
 prochlorperazine p | 0.25 mg/kg two or three times daily
@@ -1180,6 +1242,20 @@ pyridoxine p | 1 mg per mg of isoniazid; if unknown, 70 mg/kg (maximum 5 g)
      70-70 mg/kg/dose cap5g/
 pyrimethamine p | 2 mg/kg (maximum 50 mg) daily for 2 to 3 days, then 1 mg/kg (maximum 25 mg) daily
      2-2 mg/kg/dose cap50mg/  ;  1-1 mg/kg/dose cap25mg/
+quinine a | Loading: 20 mg/kg over 4 hours
+     20-20 mg/kg/dose
+quinine a | Then 10 mg/kg over 4 hours, every 8 hours from the start of the loading dose
+     10-10 mg/kg/dose n3,3
+quinine a | Rate no more than 5 mg/kg an hour
+     LIMIT 5-5 mg/kg/h
+quinine a | 10 mg/kg every 8 hours, to complete 7 days
+     10-10 mg/kg/dose n3,3
+quinine p | Loading: 20 mg/kg over 4 hours, diluted in 10 mL/kg
+     20-20 mg/kg/dose  ;  10-10 mL/kg/dose
+quinine p | Then 10 mg/kg over 4 hours, every 8 hours
+     10-10 mg/kg/dose n3,3
+quinine p | Rate no more than 5 mg/kg an hour
+     LIMIT 5-5 mg/kg/h
 rabies-immunoglobulin a | Human (HRIG): up to 20 IU/kg
      LIMIT 20-20 IU/kg/dose
 rabies-immunoglobulin a | Equine (ERIG): up to 40 IU/kg
@@ -1210,6 +1286,8 @@ rifampicin p | Under 1 month: 5 mg/kg every 12 hours for 2 days
      5-5 mg/kg/dose n2,2 {a<1}
 rifampicin p | 1 month and over: 10 mg/kg (maximum 600 mg) every 12 hours for 2 days
      10-10 mg/kg/dose n2,2 cap600mg/ {a>=1}
+ringers-lactate p | 10 mL/kg in less than 10 minutes, then reassess
+     10-10 mL/kg/dose
 risdiplam p | Under 2 months: 0.15 mg/kg
      0.15-0.15 mg/kg/dose {a<2}
 risdiplam p | 2 months to under 2 years: 0.2 mg/kg
@@ -1250,6 +1328,14 @@ sodium-bicarbonate a | 2 to 5 mmol/kg over 4 to 8 hours, stepwise
      2-5 mmol/kg/dose
 sodium-bicarbonate p | Usual limit 8 mmol/kg/day
      LIMIT 8-8 mmol/kg/day
+sodium-chloride-iv a | 25 to 30 mL/kg a day of water in all
+     25-30 mL/kg/day
+sodium-chloride-iv a | 20 to 25 mL/kg a day if older, frail, or with heart or kidney failure
+     20-25 mL/kg/day
+sodium-chloride-iv p | 10 mL/kg in less than 10 minutes, then reassess
+     10-10 mL/kg/dose
+sodium-chloride-iv p | Term newborn: 10 to 20 mL/kg in less than 10 minutes
+     10-20 mL/kg/dose {a<1}
 sodium-nitroprusside a | Start 0.3 micrograms/kg/min
      0.3-0.3 micrograms/kg/min
 sodium-nitroprusside a | Increase every few minutes to effect; average 3 micrograms/kg/min
@@ -1290,6 +1376,14 @@ sugammadex p | Moderate block 2 mg/kg; deep block 4 mg/kg (actual body weight)
      2-2 mg/kg/dose  ;  4-4 mg/kg/dose
 sugammadex p | 16 mg/kg immediate reversal has not been studied in children
      16-16 mg/kg/dose
+sulfadiazine p {a>=2} | Start 75 mg/kg once, then 150 mg/kg a day in 4 to 6 doses, maximum 6 g a day
+     75-75 mg/kg/dose cap6g/day  ;  150-150 mg/kg/day n4,6 cap6g/day
+sulfadiazine p | 50 mg/kg twice a day for 12 months
+     50-50 mg/kg/dose n2,2
+sulfadoxine-pyrimethamine a | Sulfadoxine 25 mg/kg with pyrimethamine 1.25 mg/kg
+     [sulfadoxine] 25-25 mg/kg/dose  ;  [pyrimethamine] 1.25-1.25 mg/kg/dose
+sulfadoxine-pyrimethamine p | Sulfadoxine 25 mg/kg with pyrimethamine 1.25 mg/kg
+     [sulfadoxine] 25-25 mg/kg/dose  ;  [pyrimethamine] 1.25-1.25 mg/kg/dose
 suxamethonium a | 1 mg/kg (UK label); 1.5 mg/kg gives no better conditions than 1 mg/kg (meta-analysis)
      1-1 mg/kg/dose  ;  1.5-1.5 mg/kg/dose  ;  1-1 mg/kg/dose
 suxamethonium a | US label: average 0.6 mg/kg, range 0.3 to 1.1 mg/kg
@@ -1384,6 +1478,8 @@ tranexamic-acid p {a>=12} | About 20 mg/kg per day in divided doses
      20-20 mg/kg/day
 tranexamic-acid p {a>=12} | Cardiac surgery: 10 mg/kg after induction, then 10 mg/kg/h (literature)
      10-10 mg/kg/dose  ;  10-10 mg/kg/h
+urea-oral a | 0.25 to 0.5 g/kg a day, once or in 2 doses
+     0.25-0.5 g/kg/day n2,2
 valaciclovir p | 20 mg/kg three times daily for 5 days; maximum 1 g per dose
      20-20 mg/kg/dose n3,3 cap1g/dose
 vancomycin a | 30 to 60 mg/kg a day IV in 2 to 3 divided doses (every 8 to 12 hours)
@@ -1485,4 +1581,4 @@ sodium-bicarbonate | Same mmol/kg doses as adults
 tacrolimus | Weight-based dose by organ, often higher per kg than adults, adjusted to trough level
 vasopressin | Add when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (Surviving Sepsis Campaign 2021)
 vecuronium | 10 to 16 years: adult mg/kg doses
-904 amounts
+960 amounts

@@ -1,0 +1,94 @@
+{
+ "summary": "Cholecalciferol corrects vitamin D deficiency, a common cause of low calcium, muscle weakness and childhood seizures in India. It works over weeks, so it does not treat acute hypocalcaemia on its own. It needs working kidneys to become active.",
+ "adult": [
+  {
+   "for": "Vitamin D deficiency",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "About 300,000 units in total over 6 to 10 weeks, for example 50,000 units once a week (UK guidance)",
+      "In India: 60,000 units once a week for 6 to 8 weeks",
+      "Then 800 to 2000 units a day, or 60,000 units once a month"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Rickets or vitamin D deficiency (Indian Academy of Pediatrics 2021)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Under 1 year: 2000 units a day for 12 weeks",
+      "1 year and over: 3000 units a day for 12 weeks",
+      "If daily treatment is not possible, intermittent doses only from 6 months of age"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Prevention in infancy",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "400 units a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "In advanced kidney disease use calcitriol or alfacalcidol, because activation fails."
+ ],
+ "hepatic": [
+  "Severe liver disease reduces activation. A higher dose may be needed."
+ ],
+ "pregnancy": [
+  "It is safe at usual daily doses. Avoid very large single doses."
+ ],
+ "lactation": [
+  "It is safe at usual daily doses."
+ ],
+ "moa": "It becomes calcitriol, which raises absorption of calcium and phosphate from the gut.",
+ "adverse": {
+  "common": [
+   "It is usually well tolerated."
+  ],
+  "serious": [
+   "Overdose causes high calcium with confusion, thirst, vomiting and kidney injury. It can last for weeks."
+  ]
+ },
+ "interactions": [
+  "Phenytoin, phenobarbital, carbamazepine, primidone and rifampicin speed its breakdown. Higher doses may be needed.",
+  "Steroids reduce its effect.",
+  "Thiazides add to high calcium."
+ ],
+ "contra": [
+  "Do not give it in hypercalcaemia or vitamin D toxicity."
+ ],
+ "cautions": [
+  "Take care in sarcoidosis, tuberculosis and lymphoma, which make active vitamin D and can cause high calcium.",
+  "Do not repeat 600,000-unit injections. Toxicity from these is well known in India."
+ ],
+ "admin": [
+  "Give it with a meal that contains fat.",
+  "Give enough calcium with it."
+ ],
+ "monitor": [
+  "Check calcium, phosphate and alkaline phosphatase at about 4 weeks in deficiency with low calcium.",
+  "Check 25-hydroxyvitamin D after the course when there is doubt."
+ ],
+ "refs": [
+  "p7_sfe_hypoca",
+  "r10_iap_vitd"
+ ],
+ "check": [
+  "The weekly 60,000-unit course and the maintenance dose in adults are common Indian practice, not from the cited guidelines"
+ ],
+ "boxed": [],
+ "paeds_note": ""
+}

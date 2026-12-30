@@ -1,0 +1,67 @@
+{
+ "summary": "Calcitonin lowers calcium within hours, sooner than any bisphosphonate, but the fall is modest and wears off in about two days. It buys time in severe hypercalcaemia while fluid and a bisphosphonate take effect.",
+ "adult": [
+  {
+   "for": "Hypercalcaemia, early treatment",
+   "routes": [
+    {
+     "route": "SC or IM",
+     "lines": [
+      "4 units/kg every 12 hours",
+      "Second step, if calcium has not improved: 8 units/kg every 12 hours",
+      "Third step, if there is still no response: 8 units/kg every 6 hours, the maximum",
+      "Wait 1 to 2 days before the second step, and 2 more days before the third"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Safety and effect in children have not been established.",
+ "renal": [
+  "No dose change is given in the label."
+ ],
+ "hepatic": [
+  "No dose change is needed."
+ ],
+ "pregnancy": [
+  "Use it only when it is clearly needed."
+ ],
+ "lactation": [
+  "Data are lacking, and it may reduce milk."
+ ],
+ "moa": "It blocks osteoclasts and increases loss of calcium in the urine.",
+ "adverse": {
+  "common": [
+   "Nausea, flushing and soreness at the site are common."
+  ],
+  "serious": [
+   "Anaphylaxis can occur.",
+   "Calcium can fall too low.",
+   "Long use has been linked with a higher rate of cancer."
+  ]
+ },
+ "interactions": [
+  "It can lower the lithium level."
+ ],
+ "contra": [
+  "Do not give it in allergy to salmon calcitonin."
+ ],
+ "cautions": [
+  "Consider a skin test when allergy is suspected.",
+  "The effect is lost with repeated doses."
+ ],
+ "admin": [
+  "Give IM and split the sites if the volume is above 2 mL."
+ ],
+ "monitor": [
+  "Check calcium every 6 to 12 hours at first."
+ ],
+ "refs": [
+  "r10_calcitonin"
+ ],
+ "check": [
+  "The time to onset and loss of effect are standard teaching"
+ ],
+ "paeds": [],
+ "boxed": []
+}

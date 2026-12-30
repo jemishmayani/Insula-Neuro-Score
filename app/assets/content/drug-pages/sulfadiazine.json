@@ -1,0 +1,107 @@
+{
+ "summary": "Sulfadiazine with pyrimethamine and leucovorin is the classic treatment for cerebral toxoplasmosis. It is hard to find in many parts of India, where co-trimoxazole is used instead. Its special risk is crystals in the urine, so the patient must drink well.",
+ "adult": [
+  {
+   "for": "Toxoplasma encephalitis, for at least 6 weeks, with pyrimethamine and leucovorin",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "60 kg or less: 1 g every 6 hours",
+      "Over 60 kg: 1.5 g every 6 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance after toxoplasma encephalitis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "2 to 4 g a day in 2 to 4 doses, with pyrimethamine and leucovorin"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Over 2 months, general label dose",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 75 mg/kg once, then 150 mg/kg a day in 4 to 6 doses, maximum 6 g a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Congenital toxoplasmosis (specialist), with pyrimethamine and leucovorin",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "50 mg/kg twice a day for 12 months"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Do not use it under 2 months of age, except for congenital toxoplasmosis.",
+ "renal": [
+  "Avoid it in severe kidney impairment. Reduce the dose and check for crystals in milder disease."
+ ],
+ "hepatic": [
+  "Avoid it in severe liver disease."
+ ],
+ "pregnancy": [
+  "Avoid it near term, because it can cause kernicterus. For toxoplasmosis in pregnancy take specialist advice."
+ ],
+ "lactation": [
+  "The label says not to breastfeed."
+ ],
+ "moa": "It blocks folate synthesis in the parasite. Pyrimethamine blocks the next step, so the two act together.",
+ "adverse": {
+  "common": [
+   "Rash, fever, nausea and headache are common, more so in HIV."
+  ],
+  "serious": [
+   "Stevens-Johnson syndrome can occur.",
+   "Crystals in the urine can cause kidney injury.",
+   "Neutrophils and platelets can fall.",
+   "Haemolysis can occur in G6PD deficiency.",
+   "Hepatitis can occur."
+  ]
+ },
+ "interactions": [
+  "It raises the effect of warfarin, phenytoin and sulfonylureas.",
+  "It adds to methotrexate toxicity.",
+  "Folic acid can weaken it against Toxoplasma. Use leucovorin."
+ ],
+ "contra": [
+  "Do not give it in sulfonamide allergy.",
+  "Do not give it under 2 months (except congenital toxoplasmosis), at term or in breastfeeding."
+ ],
+ "cautions": [
+  "Test for G6PD deficiency when you can.",
+  "Stop it at the first sign of a rash."
+ ],
+ "admin": [
+  "Give each dose with a full glass of water. Aim for a good urine output.",
+  "Alkaline urine helps to prevent crystals."
+ ],
+ "monitor": [
+  "Check the blood count, creatinine and urine twice in the first week, then weekly.",
+  "Check liver tests."
+ ],
+ "refs": [
+  "r10_sulfadiazine",
+  "r3n_nih_toxo"
+ ],
+ "check": [
+  "The kidney and liver advice is general, not a set of label doses"
+ ],
+ "boxed": []
+}

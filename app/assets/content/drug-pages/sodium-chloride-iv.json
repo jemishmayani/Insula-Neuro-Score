@@ -1,0 +1,116 @@
+{
+ "summary": "Normal saline (0.9%) is the usual resuscitation and maintenance fluid when the brain is injured, because it does not lower plasma tonicity. Large volumes raise chloride and cause a mild acidosis. Half-normal saline (0.45%) is hypotonic. It is for replacing water in hypernatraemia and is avoided in brain swelling.",
+ "adult": [
+  {
+   "for": "Shock or hypovolaemia (0.9%)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "500 mL in less than 15 minutes, then reassess and repeat",
+      "Get senior help once 2 L has been given"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance (0.9%)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "25 to 30 mL/kg a day of water in all",
+      "20 to 25 mL/kg a day if older, frail, or with heart or kidney failure"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hypernatraemia, when water by the gut is not possible (0.45%)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "By the calculated water deficit plus losses; adjust to sodium every 4 to 6 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Shock (0.9%)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "10 mL/kg in less than 10 minutes, then reassess",
+      "Term newborn: 10 to 20 mL/kg in less than 10 minutes"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance (0.9%, usually with 5% glucose)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "In a day: 100 mL for each kg up to 10, then 50 mL for each kg from 11 to 20, then 20 mL for each kg above 20",
+      "Example: a child of 25 kg needs 1600 mL a day. The maintenance calculator on the protocol page works it out",
+      "Give 50 to 80% of this when water retention is likely, as in brain illness"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "Give less when urine output is low."
+ ],
+ "hepatic": [
+  "Avoid large volumes in cirrhosis with ascites."
+ ],
+ "pregnancy": [
+  "It is safe when fluid is needed."
+ ],
+ "lactation": [
+  "It is safe."
+ ],
+ "moa": "Saline stays outside cells and refills the circulation and tissues. Only about a quarter stays in the circulation after an hour.",
+ "adverse": {
+  "common": [
+   "Oedema can occur."
+  ],
+  "serious": [
+   "Fluid overload and pulmonary oedema can occur.",
+   "Hyperchloraemic acidosis follows large volumes.",
+   "0.45% saline can lower sodium and worsen brain swelling."
+  ]
+ },
+ "interactions": [
+  "Conventional and liposomal amphotericin B must not be mixed with saline.",
+  "Extra sodium lowers the lithium level."
+ ],
+ "contra": [
+  "Do not give 0.45% saline to a patient with raised intracranial pressure or hyponatraemia."
+ ],
+ "cautions": [
+  "Take care in heart failure.",
+  "Sodium can rise fast when 0.9% saline restores volume in chronic hyponatraemia."
+ ],
+ "admin": [
+  "Read the label. Bags of 0.9%, 0.45% and 3% look alike."
+ ],
+ "monitor": [
+  "Check fluid balance and electrolytes at least daily."
+ ],
+ "refs": [
+  "p7_nice_cg174",
+  "p7_nice_ng29",
+  "p7_esicm2024",
+  "p7_oddo2018"
+ ],
+ "boxed": [],
+ "check": [],
+ "paeds_note": ""
+}

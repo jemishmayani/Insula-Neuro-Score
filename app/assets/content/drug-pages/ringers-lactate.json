@@ -1,0 +1,91 @@
+{
+ "summary": "Ringer's lactate is a balanced fluid that causes less acidosis than saline. It is good for general surgery, trauma without head injury and gastroenteritis. It is slightly hypotonic, so large volumes are avoided when the brain is swollen.",
+ "adult": [
+  {
+   "for": "Shock or hypovolaemia without brain injury",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "500 mL in less than 15 minutes, then reassess and repeat"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Replacement of losses",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "By the volume and content of the loss"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Shock without brain injury",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "10 mL/kg in less than 10 minutes, then reassess"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "The small amount of potassium is not usually a problem, but follow the label and avoid it in hyperkalaemia."
+ ],
+ "hepatic": [
+  "Lactate may build up in severe liver failure."
+ ],
+ "pregnancy": [
+  "It is safe when fluid is needed."
+ ],
+ "lactation": [
+  "It is safe."
+ ],
+ "moa": "Lactate is turned into bicarbonate by the liver, so the fluid does not add acid.",
+ "adverse": {
+  "common": [
+   "Oedema can occur."
+  ],
+  "serious": [
+   "Fluid overload can occur.",
+   "Sodium can fall, with brain swelling in patients at risk.",
+   "Allergic reactions are rare."
+  ]
+ },
+ "interactions": [
+  "In a newborn aged 28 days or less it must not be given with ceftriaxone, even through another line. Deaths have occurred.",
+  "In older patients flush the line between ceftriaxone and this fluid.",
+  "Do not run it with blood in the same line, because the calcium can cause clotting."
+ ],
+ "contra": [
+  "Do not give it with ceftriaxone in a newborn.",
+  "The label says to avoid it in lactic acidosis or severe metabolic acidosis."
+ ],
+ "cautions": [
+  "Avoid it in hyponatraemia and raised intracranial pressure.",
+  "Traumatic brain injury: the 2024 European guideline prefers 0.9% saline."
+ ],
+ "admin": [
+  "Many medicines are not compatible with it because of the calcium. Check first."
+ ],
+ "monitor": [
+  "Check fluid balance, sodium and potassium at least daily."
+ ],
+ "refs": [
+  "r10_ringer",
+  "p7_nice_cg174",
+  "p7_nice_ng29",
+  "p7_esicm2024"
+ ],
+ "boxed": [],
+ "check": [],
+ "paeds_note": ""
+}

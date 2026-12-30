@@ -1,0 +1,88 @@
+{
+ "summary": "Plasma-Lyte is balanced and nearly isotonic. That makes it an option when saline has caused a high chloride and acidosis in a patient with a brain lesion. In traumatic brain injury, guidelines still prefer 0.9% saline, on weak evidence.",
+ "adult": [
+  {
+   "for": "Shock or hypovolaemia",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "500 mL in less than 15 minutes, then reassess and repeat"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance or replacement",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "By daily need and losses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Shock",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "10 mL/kg in less than 10 minutes, then reassess"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "It contains potassium 5 mmol/L and magnesium. Take care in severe kidney failure."
+ ],
+ "hepatic": [
+  "Acetate does not depend on the liver, so it suits liver disease better than lactate."
+ ],
+ "pregnancy": [
+  "It is safe when fluid is needed."
+ ],
+ "lactation": [
+  "It is safe."
+ ],
+ "moa": "Acetate and gluconate are turned into bicarbonate, and the chloride is close to that of plasma.",
+ "adverse": {
+  "common": [
+   "Oedema can occur."
+  ],
+  "serious": [
+   "Fluid overload can occur.",
+   "Allergic reactions are rare."
+  ]
+ },
+ "interactions": [
+  "It has no calcium, so it can run with blood.",
+  "Its potassium adds to potassium-raising drugs."
+ ],
+ "contra": [
+  "Do not give it in hyperkalaemia or severe metabolic alkalosis."
+ ],
+ "cautions": [
+  "Traumatic brain injury: the 2024 European guideline prefers 0.9% saline."
+ ],
+ "admin": [
+  "Check the compatibility of added medicines."
+ ],
+ "monitor": [
+  "Check fluid balance and electrolytes at least daily."
+ ],
+ "refs": [
+  "p7_esicm2024",
+  "p7_nice_cg174",
+  "p7_nice_ng29"
+ ],
+ "check": [
+  "Osmolarity and the points on liver disease and blood come from general product knowledge"
+ ],
+ "boxed": [],
+ "paeds_note": ""
+}

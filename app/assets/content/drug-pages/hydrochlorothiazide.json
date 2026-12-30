@@ -1,0 +1,119 @@
+{
+ "summary": "Hydrochlorothiazide is a mild diuretic for hypertension and oedema. In neurology it matters for three reasons. It is a common cause of low sodium and potassium, it prevents attacks of hyperkalaemic periodic paralysis, and it reduces urine in nephrogenic diabetes insipidus.",
+ "adult": [
+  {
+   "for": "Hyperkalaemic periodic paralysis, prevention (specialist)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "25 to 75 mg a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Nephrogenic diabetes insipidus (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 50 mg a day; up to 100 mg a day, with a low-salt diet"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hypertension",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "12.5 to 25 mg once a day, up to 50 mg a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Oedema",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "25 to 100 mg a day in 1 or 2 doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Hypertension or oedema",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Under 6 months: up to 3 mg/kg a day in 2 doses, maximum 37.5 mg a day",
+      "6 months to under 2 years: 1 to 2 mg/kg a day in 1 or 2 doses, maximum 37.5 mg a day",
+      "2 to 12 years: 1 to 2 mg/kg a day in 1 or 2 doses, maximum 100 mg a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "It works poorly when eGFR is below 30. Do not give it in anuria."
+ ],
+ "hepatic": [
+  "Take care in severe disease. Electrolyte change can bring on coma."
+ ],
+ "pregnancy": [
+  "Avoid it as routine. It crosses the placenta."
+ ],
+ "lactation": [
+  "Low doses are acceptable. High doses can reduce milk."
+ ],
+ "moa": "It blocks sodium and chloride uptake in the distal tubule. In diabetes insipidus, mild volume loss makes the proximal tubule take up more water.",
+ "adverse": {
+  "common": [
+   "Low potassium, passing more urine, dizziness and high uric acid are common."
+  ],
+  "serious": [
+   "Severe low sodium can occur, mostly in older women in the first weeks.",
+   "High calcium can occur.",
+   "Acute myopia and angle-closure glaucoma can occur.",
+   "Long use raises the risk of skin cancer other than melanoma."
+  ]
+ },
+ "interactions": [
+  "It raises the lithium level and can cause toxicity.",
+  "Carbamazepine, oxcarbazepine and SSRIs add to low sodium.",
+  "Steroids add to low potassium.",
+  "Topiramate levels rise a little.",
+  "NSAIDs weaken it."
+ ],
+ "contra": [
+  "Do not give it in anuria.",
+  "Do not give it in sulfonamide allergy, according to the label."
+ ],
+ "cautions": [
+  "Avoid it in anyone who has had low sodium from a thiazide.",
+  "Stop it in hypercalcaemia.",
+  "Avoid thiazides in Andersen-Tawil syndrome."
+ ],
+ "admin": [
+  "Give it in the morning."
+ ],
+ "monitor": [
+  "Check sodium, potassium and creatinine after 1 to 2 weeks, then every 6 to 12 months."
+ ],
+ "refs": [
+  "r10_hctz",
+  "p7_statland2018"
+ ],
+ "check": [
+  "The starting dose of 12.5 mg in hypertension is common practice"
+ ],
+ "boxed": [],
+ "paeds_note": ""
+}

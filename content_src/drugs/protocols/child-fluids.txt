@@ -2,7 +2,7 @@ title: Fluids and sodium in children
 group: Neurocritical care
 summary: Maintenance by weight, why the fluid must be isotonic, when to restrict, and what to do for a symptomatic low sodium.
 keywords: child, children, paediatric, pediatric, infant, neonate, newborn, maintenance fluid, holliday segar, 4-2-1, hyponatraemia, dehydration, bolus
-drugs: glucose-iv, hypertonic-saline, potassium-chloride
+drugs: glucose-iv, hypertonic-saline, potassium-chloride, sodium-chloride-iv
 tool: maintenance
 ---
 A child in hospital with a head injury, meningitis, a brain tumour or a recent operation releases vasopressin and holds on to water. Hypotonic maintenance fluid in such a child has caused fatal brain swelling. The fluid must therefore be isotonic, and the volume is often less than the textbook figure.
@@ -23,7 +23,7 @@ If water retention from vasopressin is likely, give 50 to 80% of the routine vol
 Check electrolytes and glucose when you start, and at least every 24 hours. Weigh the child daily.
 
 # Shock
-Give 10 mL/kg of glucose-free isotonic crystalloid in less than 10 minutes, and reassess after each bolus. [p7_nice_ng29] Call for help early if 40 mL/kg or more is needed. In head injury, hypotension does more harm than the fluid.
+Give 10 mL/kg of glucose-free isotonic crystalloid in less than 10 minutes, and reassess after each bolus. [p7_nice_ng29] Get expert help if 40 to 60 mL/kg or more is needed. In head injury, hypotension does more harm than the fluid.
 
 # Symptomatic hyponatraemia
 A seizure or drowsiness with a low sodium needs treatment at once: [p7_nice_ng29]
@@ -46,7 +46,7 @@ Table: Starting volumes for a term baby [p7_nice_ng29]
 | 4 | 100 to 120 |
 | 5 to 28 | 120 to 150 |
 
-Use isotonic fluid with 5 to 10% glucose. Preterm babies need a neonatal plan.
+From day 8, use isotonic fluid with 5 to 10% glucose. In the first week the sodium content is a clinical decision, because the kidneys are still adapting. [p7_nice_ng29] A newborn in shock needs 10 to 20 mL/kg. Preterm babies need a neonatal plan.
 
 ! Never use 5% glucose alone, or 0.18% or 0.45% saline, as maintenance for a child with a brain illness.
-verify: The figures are from the National Institute for Health and Care Excellence guideline NG29. Its current text was not re-read for this version, so check it before use.
+verify: The guideline names 2.7% saline. Using 3% instead gives about 10% more sodium.

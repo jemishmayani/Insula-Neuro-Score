@@ -2,7 +2,7 @@ title: Hyponatraemia
 group: Neurocritical care
 summary: Hypertonic saline for severe symptoms, the limits on correction, and how to tell SIADH from cerebral salt wasting.
 keywords: overcorrection, osmotic demyelination, urea, fluid restriction, tolvaptan, hyponatraemia, hyponatremia, sodium, siadh, cerebral salt wasting, 3% saline
-drugs: fludrocortisone, hypertonic-saline, sodium-chloride-oral, tolvaptan
+drugs: fludrocortisone, hypertonic-saline, sodium-chloride-oral, tolvaptan, urea-oral, sodium-chloride-iv
 ---
 Hyponatraemia is the commonest electrolyte disorder in neurosurgical patients. Water moves into brain cells as plasma tonicity falls, and because the injured brain has little spare volume, a fall that another patient would tolerate can cause seizures or herniation. How fast sodium fell and how severe the symptoms are matter more than the number.
 
@@ -33,7 +33,7 @@ Table: Telling them apart [hypona,nc_oxford]
 # Treating SIADH without severe symptoms
 First stop the cause where you can. Carbamazepine, oxcarbazepine, SSRIs, desmopressin and vincristine are common ones, along with pain, nausea, pneumonia and the brain lesion itself. Exclude cortisol and thyroid deficiency. Then: [hypona]
 1. Restrict fluid. This is the first-line treatment.
-2. If that fails, use urea 0.25 to 0.5 g/kg a day, or oral salt with a low-dose loop diuretic.
+2. If that fails, use oral urea 0.25 to 0.5 g/kg a day, or oral salt with a low-dose loop diuretic.
 
 The same guideline recommends against demeclocycline and lithium, and does not recommend tolvaptan. The American expert panel does accept tolvaptan as an option, started in hospital. [nc_verbalis13] Never combine it with fluid restriction in the first 24 hours. [el_samsca] Fluid restriction is likely to fail when urine osmolality is above 500 mOsm/kg.
 

@@ -2,7 +2,7 @@ title: Periodic paralysis and acute hypokalaemic weakness
 group: Neuromuscular
 summary: Sudden limb weakness with an abnormal potassium: safe replacement, rebound, and the search for thyroid and kidney causes.
 keywords: periodic paralysis, hypokalaemic, thyrotoxic, hyperkalaemic, andersen tawil, weakness, quadriparesis, potassium, renal tubular acidosis
-drugs: potassium-chloride, propranolol, acetazolamide
+drugs: potassium-chloride, propranolol, acetazolamide, spironolactone, hydrochlorothiazide, salbutamol
 ---
 A young adult who wakes unable to move the limbs, with normal sensation and a clear mind, may have periodic paralysis. In India, much acute hypokalaemic paralysis has a cause that can be treated, above all thyrotoxicosis, renal tubular acidosis and gastroenteritis. Always look for one before calling it genetic.
 
@@ -39,7 +39,7 @@ Mild exercise and a carbohydrate snack may be enough. Salbutamol by inhaler can 
 Treat the cause. Curing thyrotoxicosis ends thyrotoxic attacks. For the inherited forms: [p7_statland2018]
 - Avoid triggers. In the hypokalaemic form, eat small, low-carbohydrate meals and limit salt.
 - Acetazolamide 125 to 1000 mg a day helps many, but makes some with the hypokalaemic form worse.
-- Potassium supplements or a potassium-sparing diuretic are options in the hypokalaemic form, and a thiazide in the hyperkalaemic form.
+- Potassium supplements or spironolactone 25 to 100 mg a day are options in the hypokalaemic form, and hydrochlorothiazide 25 to 75 mg a day in the hyperkalaemic form.
 
 Send genetic testing. It finds a mutation in 60 to 70%. [p7_statland2018] Warn the anaesthetist before any operation, and avoid suxamethonium.
 verify: The propranolol dose comes from case reports in thyrotoxic paralysis. Do not use it in asthma.

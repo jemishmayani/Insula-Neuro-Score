@@ -964,6 +964,26 @@
   "r9_citicoline_cochrane": "Marti-Carvajal AJ, Valli C, Marti-Amarista CE, et al. Citicoline for treating people with acute ischemic stroke. Cochrane Database Syst Rev. 2020;8:CD013066.",
   "r9_grieb": "Grieb P. Neuroprotective properties of citicoline: facts, doubts and unresolved issues. CNS Drugs. 2014;28(3):185-193.",
   "r9_ecmm": "Cornely OA, Alastruey-Izquierdo A, Arenz D, et al. Global guideline for the diagnosis and management of mucormycosis: an initiative of the European Confederation of Medical Mycology in cooperation with the Mycoses Study Group Education and Research Consortium. Lancet Infect Dis. 2019;19(12):e405-e421.",
+  "r10_salbutamol": "Salbutamol nebuliser solution 2.5 mg/2.5 mL and 5 mg/2.5 mL, UK summary of product characteristics (emc products 10256 and 10257).",
+  "r10_lokelma": "Lokelma (sodium zirconium cyclosilicate) US prescribing information, AstraZeneca, updated 11 Nov 2026 (DailyMed); and EU summary of product characteristics.",
+  "r10_resonium": "Calcium Resonium and calcium polystyrene sulfonate powder for oral or rectal suspension, UK summaries of product characteristics (emc products 1439 and 13346).",
+  "r10_cacl": "Calcium chloride injection 10% US prescribing information, updated 30 Apr 2026 (DailyMed); Hospira label, revised Jan 2026.",
+  "r10_iap_vitd": "Gupta P, Dabas A, Seth A, et al. Indian Academy of Pediatrics revised (2021) guidelines on prevention and treatment of vitamin D deficiency and rickets. Indian Pediatr. 2022;59(2):142-158.",
+  "r10_onealpha": "One-Alpha and alfacalcidol capsules and drops, UK summaries of product characteristics (emc products 12653, 12654 and medicine 3352).",
+  "r10_pamidronate": "Pamidronate disodium injection US prescribing information, revised 2025 (FDA label, NDA 021113); Hospira label (Pfizer labeling, document 4560).",
+  "r10_calcitonin": "Miacalcin and calcitonin salmon injection US prescribing information (DailyMed; Zydus label updated 6 Mar 2026).",
+  "r10_ringer": "Lactated Ringer's Injection US prescribing information, Baxter, revised 2025 (FDA label); B. Braun label (DailyMed).",
+  "r10_sulfadiazine": "Sulfadiazine tablets US prescribing information (Drugs.com copy, updated Jan 2024) and Drugs.com dosage summary.",
+  "r10_coartem": "Coartem (artemether and lumefantrine) US prescribing information, Novartis, updated 26 Mar 2026 (DailyMed); and UK summary of product characteristics (emc product 1628).",
+  "r10_who_pq_primaquine": "World Health Organization prequalification. Primaquine phosphate tablets, WHO-recommended summaries of product characteristics MA196, MA208, MA214 and MA216, 2026.",
+  "r10_ashley2018": "Recht J, Ashley EA, White NJ. Use of primaquine and glucose-6-phosphate dehydrogenase deficiency testing: divergent policies and practices in malaria endemic countries. PLoS Negl Trop Dis. 2018;12(4):e0006230.",
+  "r10_msf_quinine": "Medecins Sans Frontieres. Essential drugs: quinine injectable. Medical Guidelines, accessed Dec 2026.",
+  "r10_who_severe": "World Health Organization. Management of severe malaria: a practical handbook. 3rd ed. Geneva: WHO; 2012.",
+  "r10_xifaxan": "Xifaxan (rifaximin) US prescribing information, revised Oct 2023 (FDA label, NDA 021361); and Targaxan 550 mg UK summary of product characteristics.",
+  "r10_acetadote": "Acetylcysteine injection US prescribing information (DailyMed); Acetadote label, revised 2019 (FDA label, NDA 021539).",
+  "r10_lee2009": "Lee WM, Hynan LS, Rossaro L, et al. Intravenous N-acetylcysteine improves transplant-free survival in early stage non-acetaminophen acute liver failure. Gastroenterology. 2009;137(3):856-864.",
+  "r10_aldactone": "Aldactone (spironolactone) tablets US prescribing information, Pfizer, revised Nov 2025.",
+  "r10_hctz": "Hydrochlorothiazide tablets US prescribing information, updated 20 Nov 2025 (DailyMed); and Drugs.com dosage summary.",
   "d01_mannitol_dm": "Mannitol injection (Osmitrol) prescribing information. DailyMed, US National Library of Medicine; label revised 2023.",
   "d01_dexa_dm": "Dexamethasone sodium phosphate injection prescribing information, Fresenius Kabi USA, revised Oct 2024 (DailyMed setid 4fedef4f-ec96-4f36-b2f0-01e243e3b89e).",
   "d01_solumedrol_pi": "Solu-Medrol (methylprednisolone sodium succinate for injection) prescribing information, Pfizer (pfizermedical.com), accessed Dec 2026.",
@@ -1290,7 +1310,14 @@
     "sodium-chloride-oral",
     "insulin-regular",
     "glucose-iv",
-    "albumin"
+    "albumin",
+    "sodium-zirconium-cyclosilicate",
+    "calcium-polystyrene-sulfonate",
+    "calcium-chloride",
+    "sodium-chloride-iv",
+    "ringers-lactate",
+    "plasma-lyte",
+    "urea-oral"
    ]
   },
   {
@@ -1458,7 +1485,11 @@
     "albendazole",
     "praziquantel",
     "pyrimethamine",
-    "artesunate"
+    "artesunate",
+    "artemether-lumefantrine",
+    "sulfadoxine-pyrimethamine",
+    "primaquine",
+    "quinine"
    ]
   },
   {
@@ -1473,7 +1504,8 @@
     "flumazenil",
     "cyproheptadine",
     "methylene-blue",
-    "leucovorin"
+    "leucovorin",
+    "acetylcysteine"
    ]
   },
   {
@@ -1515,6 +1547,13 @@
     "clozapine",
     "fluoxetine",
     "olanzapine"
+   ]
+  },
+  {
+   "id": "bronchodilator",
+   "title": "Bronchodilators",
+   "drugs": [
+    "salbutamol"
    ]
   },
   {
@@ -1612,7 +1651,9 @@
     "metronidazole",
     "co-trimoxazole",
     "chloramphenicol",
-    "fosfomycin"
+    "fosfomycin",
+    "sulfadiazine",
+    "rifaximin"
    ]
   },
   {
@@ -1666,7 +1707,9 @@
    "title": "Diuretics",
    "drugs": [
     "acetazolamide",
-    "furosemide"
+    "furosemide",
+    "spironolactone",
+    "hydrochlorothiazide"
    ]
   },
   {
@@ -1718,10 +1761,15 @@
   },
   {
    "id": "bone",
-   "title": "Bone medicines",
+   "title": "Bone and calcium medicines",
    "drugs": [
     "zoledronic-acid",
-    "denosumab"
+    "pamidronate",
+    "denosumab",
+    "calcitonin",
+    "calcium-oral",
+    "cholecalciferol",
+    "calcitriol"
    ]
   }
  ],
@@ -1914,9 +1962,11 @@
    ],
    "drugs": [
     "acetazolamide",
+    "plasma-lyte",
     "potassium-chloride",
     "propofol",
     "sodium-bicarbonate",
+    "sodium-chloride-iv",
     "topiramate"
    ],
    "scores": [
@@ -5110,10 +5160,14 @@
     "r3n_cdc_malaria"
    ],
    "drugs": [
+    "artemether-lumefantrine",
     "artesunate",
     "ceftriaxone",
     "glucose-iv",
-    "levetiracetam"
+    "levetiracetam",
+    "primaquine",
+    "quinine",
+    "sulfadoxine-pyrimethamine"
    ],
    "scores": [
     "gcs"
@@ -5584,7 +5638,7 @@
        ]
       ],
       [
-       "Call for help early if 40 mL/kg or more is needed. In head injury, hypotension does more harm than the fluid.",
+       "Get expert help if 40 to 60 mL/kg or more is needed. In head injury, hypotension does more harm than the fluid.",
        []
       ]
      ]
@@ -5697,7 +5751,13 @@
     {
      "p": [
       [
-       "Use isotonic fluid with 5 to 10% glucose. Preterm babies need a neonatal plan.",
+       "From day 8, use isotonic fluid with 5 to 10% glucose. In the first week the sodium content is a clinical decision, because the kidneys are still adapting.",
+       [
+        "p7_nice_ng29"
+       ]
+      ],
+      [
+       "A newborn in shock needs 10 to 20 mL/kg. Preterm babies need a neonatal plan.",
        []
       ]
      ]
@@ -5712,7 +5772,7 @@
     }
    ],
    "verify": [
-    "The figures are from the National Institute for Health and Care Excellence guideline NG29. Its current text was not re-read for this version, so check it before use."
+    "The guideline names 2.7% saline. Using 3% instead gives about 10% more sodium."
    ],
    "src": [
     "p7_nice_ng29",
@@ -5722,7 +5782,8 @@
    "drugs": [
     "glucose-iv",
     "hypertonic-saline",
-    "potassium-chloride"
+    "potassium-chloride",
+    "sodium-chloride-iv"
    ],
    "scores": [],
    "consent": []
@@ -8896,7 +8957,7 @@
     }
    ],
    "verify": [
-    "The daily requirements and bolus advice are from the National Institute for Health and Care Excellence guideline CG174. Its current text was not re-read for this version."
+    "The lower figure of 20 to 25 mL/kg for frail patients is from the same guideline, but was not re-read for this version."
    ],
    "src": [
     "p7_oddo2018",
@@ -8910,7 +8971,10 @@
     "glucose-iv",
     "albumin",
     "hypertonic-saline",
-    "potassium-chloride"
+    "plasma-lyte",
+    "potassium-chloride",
+    "ringers-lactate",
+    "sodium-chloride-iv"
    ],
    "scores": [],
    "consent": []
@@ -9358,6 +9422,8 @@
     "sa_bsr_gca"
    ],
    "drugs": [
+    "calcium-oral",
+    "cholecalciferol",
     "methylprednisolone",
     "pantoprazole",
     "prednisolone",
@@ -10009,10 +10075,12 @@
     "p7_easl_he"
    ],
    "drugs": [
+    "acetylcysteine",
     "glucose-iv",
     "hypertonic-saline",
     "lactulose",
     "mannitol",
+    "rifaximin",
     "thiamine"
    ],
    "scores": [
@@ -10177,9 +10245,12 @@
     "p7_sfe_hyperca"
    ],
    "drugs": [
+    "calcitonin",
     "denosumab",
     "furosemide",
+    "pamidronate",
     "prednisolone",
+    "sodium-chloride-iv",
     "zoledronic-acid"
    ],
    "scores": [],
@@ -10273,7 +10344,7 @@
       ],
       [
        [
-        "Remove potassium. Sodium zirconium cyclosilicate 10 g three times a day for up to 72 hours is an option at 6.0 or more. Restore volume so that the kidney can work. Give furosemide only to a patient who is not dry.",
+        "Remove potassium. Sodium zirconium cyclosilicate 10 g three times a day for up to 72 hours is an option at 6.0 or more. Calcium polystyrene sulfonate is cheaper but works slowly, over hours to days. Restore volume so that the kidney can work. Give furosemide only to a patient who is not dry.",
         []
        ]
       ],
@@ -10392,17 +10463,21 @@
    ],
    "verify": [
     "The repeat interval for calcium, the lower salbutamol dose in heart disease and the time window for suxamethonium are standard teaching, and differ slightly between units.",
-    "Sodium zirconium cyclosilicate supply in India should be checked locally. Calcium polystyrene sulfonate is the older alternative and works slowly."
+    "Sodium zirconium cyclosilicate supply in India should be checked locally."
    ],
    "src": [
     "el_ukka_k"
    ],
    "drugs": [
+    "calcium-chloride",
     "calcium-gluconate",
+    "calcium-polystyrene-sulfonate",
     "furosemide",
     "glucose-iv",
     "insulin-regular",
+    "salbutamol",
     "sodium-bicarbonate",
+    "sodium-zirconium-cyclosilicate",
     "suxamethonium"
    ],
    "scores": [],
@@ -10578,7 +10653,8 @@
     "desmopressin",
     "furosemide",
     "glucose-iv",
-    "hypertonic-saline"
+    "hypertonic-saline",
+    "sodium-chloride-iv"
    ],
    "scores": [
     "osmolality"
@@ -10716,7 +10792,7 @@
     {
      "p": [
       [
-       "Give oral calcium, replace vitamin D when it is deficient, and stop the drug responsible. Recheck within days.",
+       "Give oral calcium, give cholecalciferol when vitamin D is deficient, and stop the drug responsible. Recheck within days.",
        []
       ]
      ]
@@ -10769,7 +10845,10 @@
     "p7_sfe_hypoca"
    ],
    "drugs": [
+    "calcitriol",
     "calcium-gluconate",
+    "calcium-oral",
+    "cholecalciferol",
     "magnesium-sulfate",
     "phenobarbital",
     "phenytoin"
@@ -10980,8 +11059,10 @@
     "el_kcl_premix"
    ],
    "drugs": [
+    "hydrochlorothiazide",
     "magnesium-sulfate",
-    "potassium-chloride"
+    "potassium-chloride",
+    "spironolactone"
    ],
    "scores": [],
    "consent": []
@@ -16800,7 +16881,7 @@
       ],
       [
        [
-        "Potassium supplements or a potassium-sparing diuretic are options in the hypokalaemic form, and a thiazide in the hyperkalaemic form.",
+        "Potassium supplements or spironolactone 25 to 100 mg a day are options in the hypokalaemic form, and hydrochlorothiazide 25 to 75 mg a day in the hyperkalaemic form.",
         []
        ]
       ]
@@ -16830,8 +16911,11 @@
    ],
    "drugs": [
     "acetazolamide",
+    "hydrochlorothiazide",
     "potassium-chloride",
-    "propranolol"
+    "propranolol",
+    "salbutamol",
+    "spironolactone"
    ],
    "scores": [
     "mrc"
@@ -20290,7 +20374,7 @@
       ],
       [
        [
-        "If that fails, use urea 0.25 to 0.5 g/kg a day, or oral salt with a low-dose loop diuretic.",
+        "If that fails, use oral urea 0.25 to 0.5 g/kg a day, or oral salt with a low-dose loop diuretic.",
         []
        ]
       ]
@@ -20369,8 +20453,10 @@
    "drugs": [
     "fludrocortisone",
     "hypertonic-saline",
+    "sodium-chloride-iv",
     "sodium-chloride-oral",
-    "tolvaptan"
+    "tolvaptan",
+    "urea-oral"
    ],
    "scores": [
     "osmolality"
@@ -23275,7 +23361,8 @@
     "dexamethasone",
     "leucovorin",
     "levetiracetam",
-    "pyrimethamine"
+    "pyrimethamine",
+    "sulfadiazine"
    ],
    "scores": [
     "gcs"
@@ -24497,6 +24584,106 @@
    "terms": [
     "acetazolamide",
     "Diamox"
+   ]
+  },
+  {
+   "id": "acetylcysteine",
+   "name": "Acetylcysteine (IV)",
+   "class": "Antidote and glutathione donor",
+   "topics": [
+    "hepatic-encephalopathy"
+   ],
+   "pd": [
+    "It rebuilds glutathione, which makes the toxic product of paracetamol harmless. It may also improve blood flow in the liver."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 5.6 h"
+    ],
+    [
+     "Best effect",
+     "Within 8 to 10 h of a paracetamol overdose"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Emergency medicine",
+     "items": [
+      {
+       "text": "Paracetamol overdose",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurocritical care",
+     "items": [
+      {
+       "text": "Early acute liver failure from other causes",
+       "note": "specialist"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Paracetamol overdose (three-bag regimen, 300 mg/kg over 21 hours)",
+     "First: 150 mg/kg (maximum 15 g) over 1 hour, in 200 mL; Second: 50 mg/kg (maximum 5 g) over 4 hours, in 500 mL; Third: 100 mg/kg (maximum 10 g) over 16 hours, in 1000 mL; These maximums are for a weight of 100 kg or more"
+    ],
+    [
+     "Acute liver failure not due to paracetamol, coma grade 1 or 2 (specialist)",
+     "First: 150 mg/kg over 1 hour; Then 12.5 mg/kg an hour for 4 hours; Then 6.25 mg/kg an hour for 67 hours"
+    ]
+   ],
+   "contra": [
+    "There is no absolute contraindication in paracetamol poisoning. An earlier reaction is not a reason to withhold it."
+   ],
+   "interactions": [
+    "Activated charcoal binds oral acetylcysteine, but not the IV form."
+   ],
+   "adverse": [
+    "Nausea, vomiting, flushing and itching are common, mostly in the first 2 hours.",
+    "Anaphylactoid reactions with wheeze and low pressure can occur.",
+    "In children, too much diluent has caused low sodium and seizures."
+   ],
+   "monitor": [
+    "Check paracetamol level, INR, liver tests, creatinine, glucose and pH before it starts and near the end.",
+    "Go on with the third bag if the INR or liver enzymes are still getting worse.",
+    "Watch sodium in children."
+   ],
+   "special": [
+    "Reactions are more common in asthma. Give the first bag slowly."
+   ],
+   "refs": [
+    "r10_acetadote",
+    "r10_lee2009"
+   ],
+   "strengths": [
+    {
+     "t": "Ampoule 20%, 2 g/10 mL",
+     "a": 2000,
+     "u": "mg",
+     "v": 10,
+     "f": "!"
+    },
+    {
+     "t": "Ampoule 1 g/5 mL",
+     "a": 1000,
+     "u": "mg",
+     "v": 5,
+     "f": "!"
+    }
+   ],
+   "alerts": [
+    {
+     "type": "dose_unit",
+     "text": "Three bags have three different doses and rates. Mistakes are common. Check each bag with a second person."
+    }
+   ],
+   "family": "antidote",
+   "terms": [
+    "acetylcysteine"
    ]
   },
   {
@@ -27282,6 +27469,79 @@
    ]
   },
   {
+   "id": "artemether-lumefantrine",
+   "name": "Artemether-lumefantrine",
+   "class": "Artemisinin combination for malaria",
+   "topics": [
+    "cerebral-malaria"
+   ],
+   "pd": [
+    "Artemether kills parasites quickly. Lumefantrine clears the rest over days."
+   ],
+   "pk": [
+    [
+     "Tablet",
+     "Artemether 20 mg with lumefantrine 120 mg"
+    ],
+    [
+     "Half-life",
+     "Artemether about 2 h, lumefantrine 3 to 6 days"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Uncomplicated falciparum malaria",
+       "note": null
+      },
+      {
+       "text": "After IV artesunate in severe malaria",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Uncomplicated falciparum malaria, or after parenteral artesunate (35 kg and over)",
+     "4 tablets at 0, 8, 24, 36, 48 and 60 hours (6 doses, 24 tablets)"
+    ]
+   ],
+   "contra": [
+    "Do not give it in allergy to either drug.",
+    "Do not give it with strong enzyme inducers such as carbamazepine, phenytoin or rifampicin."
+   ],
+   "interactions": [
+    "Carbamazepine, phenytoin, phenobarbital and rifampicin lower its levels and are contraindicated by the label.",
+    "Avoid other drugs that lengthen the QT interval, and quinine, unless there is no choice.",
+    "It can make hormonal contraception less effective."
+   ],
+   "adverse": [
+    "Headache, dizziness, poor appetite, weakness and joint pain are common.",
+    "The QT interval can lengthen.",
+    "Allergic reactions can occur.",
+    "Haemolysis can appear weeks later."
+   ],
+   "monitor": [
+    "Repeat the blood film if fever goes on beyond 48 to 72 hours.",
+    "Do an ECG when there is a risk of a long QT interval."
+   ],
+   "special": [
+    "Avoid it with a long QT interval, low potassium or low magnesium."
+   ],
+   "refs": [
+    "r10_coartem",
+    "d07_nvbdcp2013"
+   ],
+   "alerts": [],
+   "family": "antiparasitic",
+   "terms": [
+    "artemether-lumefantrine"
+   ]
+  },
+  {
    "id": "artesunate",
    "name": "Artesunate (injection)",
    "class": "Artemisinin derivative antimalarial",
@@ -29703,6 +29963,259 @@
    ]
   },
   {
+   "id": "calcitonin",
+   "name": "Calcitonin (salmon)",
+   "class": "Calcium-lowering hormone",
+   "topics": [
+    "hypercalcaemia"
+   ],
+   "pd": [
+    "It blocks osteoclasts and increases loss of calcium in the urine."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "4 to 6 h"
+    ],
+    [
+     "Duration",
+     "Effect fades after about 48 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Endocrine",
+     "items": [
+      {
+       "text": "Severe hypercalcaemia",
+       "note": "first 48 hours"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Hypercalcaemia, early treatment",
+     "4 units/kg every 12 hours; Second step, if calcium has not improved: 8 units/kg every 12 hours; Third step, if there is still no response: 8 units/kg every 6 hours, the maximum; Wait 1 to 2 days before the second step, and 2 more days before the third"
+    ]
+   ],
+   "contra": [
+    "Do not give it in allergy to salmon calcitonin."
+   ],
+   "interactions": [
+    "It can lower the lithium level."
+   ],
+   "adverse": [
+    "Nausea, flushing and soreness at the site are common.",
+    "Anaphylaxis can occur.",
+    "Calcium can fall too low.",
+    "Long use has been linked with a higher rate of cancer."
+   ],
+   "monitor": [
+    "Check calcium every 6 to 12 hours at first."
+   ],
+   "special": [
+    "Consider a skin test when allergy is suspected.",
+    "The effect is lost with repeated doses."
+   ],
+   "refs": [
+    "r10_calcitonin"
+   ],
+   "alerts": [],
+   "family": "bone",
+   "terms": [
+    "calcitonin"
+   ]
+  },
+  {
+   "id": "calcitriol",
+   "name": "Calcitriol and alfacalcidol",
+   "class": "Active vitamin D",
+   "topics": [
+    "hypocalcaemia"
+   ],
+   "pd": [
+    "Calcitriol acts directly on the gut, bone and kidney to raise calcium. Alfacalcidol is changed into calcitriol by the liver."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "1 to 3 days"
+    ],
+    [
+     "Half-life",
+     "Calcitriol about 5 to 8 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Endocrine",
+     "items": [
+      {
+       "text": "Hypoparathyroidism",
+       "note": null
+      },
+      {
+       "text": "Hypocalcaemia after neck surgery",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Renal, fluids and metabolic",
+     "items": [
+      {
+       "text": "Bone disease of kidney failure",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Hypoparathyroidism or severe hypocalcaemia",
+     "Either drug: start 0.25 to 0.5 micrograms a day and adjust to the calcium level (UK emergency guidance); Calcitriol: usual range 0.5 to 2 micrograms a day; Alfacalcidol (UK label): start 1 microgram a day, or 0.5 micrograms in older people; most respond to 1 to 3 micrograms a day"
+    ]
+   ],
+   "contra": [
+    "Do not give it in hypercalcaemia or vitamin D toxicity."
+   ],
+   "interactions": [
+    "Thiazides and calcium supplements raise the risk of high calcium.",
+    "High calcium makes digoxin toxic.",
+    "Phenytoin, phenobarbital and carbamazepine lower the effect.",
+    "Bile acid binders reduce absorption."
+   ],
+   "adverse": [
+    "Raised calcium, thirst, nausea and constipation may occur.",
+    "Severe hypercalcaemia, kidney stones and kidney injury can occur."
+   ],
+   "monitor": [
+    "Check calcium at least weekly while the dose is changing, then every 2 to 4 weeks, then every few months.",
+    "In hypoparathyroidism aim for a calcium at the lower end of normal, to protect the kidneys."
+   ],
+   "special": [
+    "Some alfacalcidol capsules contain peanut or sesame oil. Ask about allergy."
+   ],
+   "refs": [
+    "p7_sfe_hypoca",
+    "r10_onealpha"
+   ],
+   "alerts": [
+    {
+     "type": "dose_unit",
+     "text": "Doses are in micrograms, not milligrams."
+    }
+   ],
+   "family": "bone",
+   "terms": [
+    "calcitriol",
+    "alfacalcidol"
+   ]
+  },
+  {
+   "id": "calcium-chloride",
+   "name": "Calcium chloride",
+   "class": "Calcium salt for injection",
+   "topics": [
+    "hyperkalaemia"
+   ],
+   "pd": [
+    "Calcium steadies the membrane of heart cells against high potassium, and corrects low ionised calcium. It does not lower potassium."
+   ],
+   "pk": [
+    [
+     "Content",
+     "10 mL of 10% holds 6.8 mmol of calcium"
+    ],
+    [
+     "Onset",
+     "1 to 3 minutes"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Emergency medicine",
+     "items": [
+      {
+       "text": "Cardiac arrest from hyperkalaemia",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Renal, fluids and metabolic",
+     "items": [
+      {
+       "text": "Acute symptomatic hypocalcaemia",
+       "note": "central line"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Hyperkalaemia in or near cardiac arrest",
+     "10 mL of 10% (6.8 mmol) over 5 minutes; In cardiac arrest give it as a rapid bolus"
+    ],
+    [
+     "Acute symptomatic hypocalcaemia",
+     "200 mg to 1 g (2 to 10 mL of 10%); No faster than 1 mL a minute; repeat by the calcium level"
+    ]
+   ],
+   "contra": [
+    "Do not give it for ventricular fibrillation that is not due to high potassium or low calcium.",
+    "Do not give it with ceftriaxone in a newborn.",
+    "Do not give it IM or SC."
+   ],
+   "interactions": [
+    "Never mix it with ceftriaxone, bicarbonate or phosphate, because they precipitate.",
+    "With digoxin it can cause arrhythmia. Give it slowly with ECG monitoring.",
+    "It weakens calcium channel blockers."
+   ],
+   "adverse": [
+    "Flushing, a chalky taste and burning at the site are common.",
+    "Tissue necrosis follows leakage.",
+    "Bradycardia, low pressure and cardiac arrest can follow fast injection.",
+    "Calcium can rise too high."
+   ],
+   "monitor": [
+    "Watch the ECG during the injection.",
+    "Repeat the ECG after 5 to 10 minutes.",
+    "Check ionised calcium."
+   ],
+   "special": [
+    "Take care in digoxin toxicity and high phosphate."
+   ],
+   "refs": [
+    "r10_cacl",
+    "el_ukka_k"
+   ],
+   "strengths": [
+    {
+     "t": "10%, ampoule 1 g/10 mL",
+     "a": 1000,
+     "u": "mg",
+     "v": 10,
+     "f": ""
+    }
+   ],
+   "alerts": [
+    {
+     "type": "lasa",
+     "text": "Calcium chloride and calcium gluconate are confused. The same volume of chloride holds three times as much calcium."
+    },
+    {
+     "type": "route",
+     "text": "IV only, by a central line when possible. Leakage causes tissue necrosis."
+    }
+   ],
+   "family": "fluids",
+   "terms": [
+    "calcium chloride"
+   ]
+  },
+  {
    "id": "calcium-gluconate",
    "name": "Calcium gluconate",
    "class": "Electrolyte replacement (calcium salt)",
@@ -29859,6 +30372,159 @@
    "family": "fluids",
    "terms": [
     "calcium gluconate"
+   ]
+  },
+  {
+   "id": "calcium-polystyrene-sulfonate",
+   "name": "Calcium polystyrene sulfonate",
+   "class": "Potassium-binding resin",
+   "topics": [
+    "hyperkalaemia"
+   ],
+   "pd": [
+    "The resin releases calcium and holds potassium, mainly in the colon."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "Hours to days"
+    ],
+    [
+     "Absorption",
+     "Not absorbed"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Renal, fluids and metabolic",
+     "items": [
+      {
+       "text": "Hyperkalaemia",
+       "note": "slow; not alone in an emergency"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Hyperkalaemia (Oral)",
+     "15 g three or four times a day; Stop when potassium falls to 5 mmol/L"
+    ],
+    [
+     "Hyperkalaemia (Rectal)",
+     "30 g as a retention enema, held for about 9 hours if possible, then wash out the resin"
+    ]
+   ],
+   "contra": [
+    "Do not give it when potassium is below 5 mmol/L.",
+    "Do not give it in high calcium, hyperparathyroidism, myeloma, sarcoidosis or metastatic cancer with high calcium.",
+    "Do not give it in obstructive bowel disease."
+   ],
+   "interactions": [
+    "Do not give it with sorbitol, because of bowel necrosis.",
+    "It binds other medicines. Give them at least 3 hours before or after it, or 6 hours in gastroparesis.",
+    "It lowers the levels of levothyroxine and lithium.",
+    "Low potassium makes digoxin more toxic."
+   ],
+   "adverse": [
+    "Constipation, nausea and poor appetite are common.",
+    "Bowel necrosis, perforation and obstruction can occur, more often with sorbitol.",
+    "Calcium can rise.",
+    "Potassium can fall too low."
+   ],
+   "monitor": [
+    "Check potassium and calcium daily.",
+    "Ask about the bowels, and stop it if there is severe constipation, pain or bleeding."
+   ],
+   "special": [
+    "Avoid it after surgery and with opioids until the bowels work."
+   ],
+   "refs": [
+    "r10_resonium"
+   ],
+   "alerts": [],
+   "family": "fluids",
+   "terms": [
+    "calcium polystyrene sulfonate"
+   ]
+  },
+  {
+   "id": "calcium-oral",
+   "name": "Calcium, oral",
+   "class": "Calcium supplement",
+   "topics": [
+    "giant-cell-arteritis",
+    "hypocalcaemia"
+   ],
+   "pd": [
+    "It raises the calcium available for absorption in the gut, with the help of vitamin D."
+   ],
+   "pk": [
+    [
+     "Content",
+     "Calcium carbonate is 40% calcium, citrate 21%"
+    ],
+    [
+     "Absorption",
+     "Carbonate needs stomach acid; citrate does not"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Endocrine",
+     "items": [
+      {
+       "text": "Mild hypocalcaemia",
+       "note": null
+      },
+      {
+       "text": "Bone protection",
+       "note": "with vitamin D"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Mild hypocalcaemia without symptoms",
+     "UK emergency guidance: about 3.6 to 4 g a day in 2 doses at first; Then the lowest dose that holds the level"
+    ],
+    [
+     "Bone protection with steroids or bisphosphonates",
+     "500 to 1000 mg a day with vitamin D, counting the calcium in food"
+    ]
+   ],
+   "contra": [
+    "Do not give it in hypercalcaemia or with calcium kidney stones."
+   ],
+   "interactions": [
+    "It blocks absorption of levothyroxine, iron, quinolones, tetracyclines and bisphosphonates. Leave a gap of 2 to 4 hours.",
+    "Phenytoin absorption can fall. Keep them apart.",
+    "Thiazides raise calcium."
+   ],
+   "adverse": [
+    "Constipation, bloating and nausea are common.",
+    "High calcium and kidney stones can occur, above all with vitamin D or thiazides."
+   ],
+   "monitor": [
+    "Check calcium within days in hypocalcaemia, and every few months in long treatment."
+   ],
+   "special": [
+    "Give citrate, not carbonate, to a patient on acid suppression."
+   ],
+   "refs": [
+    "p7_sfe_hypoca",
+    "r10_iap_vitd"
+   ],
+   "alerts": [
+    {
+     "type": "dose_unit",
+     "text": "Labels give either the salt or elemental calcium. Prescribe elemental calcium."
+    }
+   ],
+   "family": "bone",
+   "terms": [
+    "oral calcium"
    ]
   },
   {
@@ -31991,6 +32657,93 @@
    "family": "other_antibacterials",
    "terms": [
     "chloramphenicol"
+   ]
+  },
+  {
+   "id": "cholecalciferol",
+   "name": "Cholecalciferol (vitamin D3)",
+   "class": "Vitamin D",
+   "topics": [
+    "giant-cell-arteritis",
+    "hypocalcaemia"
+   ],
+   "pd": [
+    "It becomes calcitriol, which raises absorption of calcium and phosphate from the gut."
+   ],
+   "pk": [
+    [
+     "Activation",
+     "In the liver, then the kidney"
+    ],
+    [
+     "Half-life",
+     "25-hydroxyvitamin D about 2 to 3 weeks"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Endocrine",
+     "items": [
+      {
+       "text": "Vitamin D deficiency",
+       "note": null
+      },
+      {
+       "text": "Bone protection on antiseizure drugs or steroids",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Paediatrics and neonatology",
+     "items": [
+      {
+       "text": "Rickets",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Vitamin D deficiency",
+     "About 300,000 units in total over 6 to 10 weeks, for example 50,000 units once a week (UK guidance); In India: 60,000 units once a week for 6 to 8 weeks; Then 800 to 2000 units a day, or 60,000 units once a month"
+    ]
+   ],
+   "contra": [
+    "Do not give it in hypercalcaemia or vitamin D toxicity."
+   ],
+   "interactions": [
+    "Phenytoin, phenobarbital, carbamazepine, primidone and rifampicin speed its breakdown. Higher doses may be needed.",
+    "Steroids reduce its effect.",
+    "Thiazides add to high calcium."
+   ],
+   "adverse": [
+    "It is usually well tolerated.",
+    "Overdose causes high calcium with confusion, thirst, vomiting and kidney injury. It can last for weeks."
+   ],
+   "monitor": [
+    "Check calcium, phosphate and alkaline phosphatase at about 4 weeks in deficiency with low calcium.",
+    "Check 25-hydroxyvitamin D after the course when there is doubt."
+   ],
+   "special": [
+    "Take care in sarcoidosis, tuberculosis and lymphoma, which make active vitamin D and can cause high calcium.",
+    "Do not repeat 600,000-unit injections. Toxicity from these is well known in India."
+   ],
+   "refs": [
+    "p7_sfe_hypoca",
+    "r10_iap_vitd"
+   ],
+   "alerts": [
+    {
+     "type": "dose_unit",
+     "text": "Weekly 60,000-unit sachets taken every day by mistake have caused severe hypercalcaemia. Write the day of the week."
+    }
+   ],
+   "family": "bone",
+   "terms": [
+    "cholecalciferol",
+    "vitamin d3"
    ]
   },
   {
@@ -44678,6 +45431,115 @@
    ]
   },
   {
+   "id": "hydrochlorothiazide",
+   "name": "Hydrochlorothiazide",
+   "class": "Thiazide diuretic",
+   "topics": [
+    "hypokalaemia",
+    "periodic-paralysis"
+   ],
+   "pd": [
+    "It blocks sodium and chloride uptake in the distal tubule. In diabetes insipidus, mild volume loss makes the proximal tubule take up more water."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "6 to 15 h"
+    ],
+    [
+     "Onset",
+     "2 h, lasts 6 to 12 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Hypertension",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Renal, fluids and metabolic",
+     "items": [
+      {
+       "text": "Oedema",
+       "note": null
+      },
+      {
+       "text": "Nephrogenic diabetes insipidus",
+       "note": "off-label"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Hyperkalaemic periodic paralysis",
+       "note": "prevention"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Hyperkalaemic periodic paralysis, prevention (specialist)",
+     "25 to 75 mg a day"
+    ],
+    [
+     "Nephrogenic diabetes insipidus (off-label)",
+     "Start 50 mg a day; up to 100 mg a day, with a low-salt diet"
+    ],
+    [
+     "Hypertension",
+     "12.5 to 25 mg once a day, up to 50 mg a day"
+    ],
+    [
+     "Oedema",
+     "25 to 100 mg a day in 1 or 2 doses"
+    ]
+   ],
+   "contra": [
+    "Do not give it in anuria.",
+    "Do not give it in sulfonamide allergy, according to the label."
+   ],
+   "interactions": [
+    "It raises the lithium level and can cause toxicity.",
+    "Carbamazepine, oxcarbazepine and SSRIs add to low sodium.",
+    "Steroids add to low potassium.",
+    "Topiramate levels rise a little.",
+    "NSAIDs weaken it."
+   ],
+   "adverse": [
+    "Low potassium, passing more urine, dizziness and high uric acid are common.",
+    "Severe low sodium can occur, mostly in older women in the first weeks.",
+    "High calcium can occur.",
+    "Acute myopia and angle-closure glaucoma can occur.",
+    "Long use raises the risk of skin cancer other than melanoma."
+   ],
+   "monitor": [
+    "Check sodium, potassium and creatinine after 1 to 2 weeks, then every 6 to 12 months."
+   ],
+   "special": [
+    "Avoid it in anyone who has had low sodium from a thiazide.",
+    "Stop it in hypercalcaemia.",
+    "Avoid thiazides in Andersen-Tawil syndrome."
+   ],
+   "refs": [
+    "r10_hctz",
+    "p7_statland2018"
+   ],
+   "strengths": [],
+   "alerts": [],
+   "family": "diuretics",
+   "terms": [
+    "hydrochlorothiazide"
+   ]
+  },
+  {
    "id": "hydrocortisone",
    "name": "Hydrocortisone",
    "class": "Short-acting glucocorticoid with mineralocorticoid activity",
@@ -55794,6 +56656,88 @@
    ]
   },
   {
+   "id": "pamidronate",
+   "name": "Pamidronate",
+   "class": "Bisphosphonate",
+   "topics": [
+    "hypercalcaemia"
+   ],
+   "pd": [
+    "It binds to bone and switches off osteoclasts."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "Calcium falls within 1 to 2 days, lowest at 2 to 7 days"
+    ],
+    [
+     "Elimination",
+     "Unchanged in urine"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Hypercalcaemia of cancer",
+       "note": null
+      },
+      {
+       "text": "Bone metastases and myeloma",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Hypercalcaemia of cancer, corrected calcium 12 to 13.5 mg/dL (3 to 3.4 mmol/L)",
+     "60 to 90 mg once over 2 to 24 hours; Repeat after at least 7 days if needed"
+    ],
+    [
+     "Hypercalcaemia of cancer, corrected calcium above 13.5 mg/dL (3.4 mmol/L)",
+     "90 mg once over 2 to 24 hours"
+    ],
+    [
+     "Bone metastases or myeloma",
+     "90 mg every 3 to 4 weeks: over 2 hours in breast cancer, over 4 hours in myeloma"
+    ]
+   ],
+   "contra": [
+    "Do not give it in allergy to a bisphosphonate."
+   ],
+   "interactions": [
+    "Aminoglycosides add to low calcium.",
+    "NSAIDs and other nephrotoxic drugs add to kidney injury."
+   ],
+   "adverse": [
+    "Fever and aches occur in the first 2 days.",
+    "Redness and pain at the vein may occur.",
+    "Low calcium, phosphate, potassium and magnesium can follow.",
+    "Kidney injury can occur.",
+    "Osteonecrosis of the jaw and atypical thigh fractures can follow long use.",
+    "Eye inflammation can occur."
+   ],
+   "monitor": [
+    "Check creatinine before each dose.",
+    "Check calcium, phosphate, magnesium and potassium for a week."
+   ],
+   "special": [
+    "Correct vitamin D deficiency first.",
+    "Get dental treatment done first when there is time."
+   ],
+   "refs": [
+    "r10_pamidronate",
+    "p7_sfe_hyperca"
+   ],
+   "alerts": [],
+   "family": "bone",
+   "terms": [
+    "pamidronate"
+   ]
+  },
+  {
    "id": "pancuronium",
    "name": "Pancuronium",
    "class": "Non-depolarising neuromuscular blocker (long-acting)",
@@ -57921,6 +58865,86 @@
    ]
   },
   {
+   "id": "plasma-lyte",
+   "name": "Plasma-Lyte 148",
+   "class": "Balanced isotonic crystalloid",
+   "topics": [
+    "acid-base",
+    "fluid-therapy"
+   ],
+   "pd": [
+    "Acetate and gluconate are turned into bicarbonate, and the chloride is close to that of plasma."
+   ],
+   "pk": [
+    [
+     "Per litre",
+     "Sodium 140, potassium 5, magnesium 1.5, chloride 98, acetate 27, gluconate 23 mmol"
+    ],
+    [
+     "Osmolarity",
+     "About 295 mOsm/L"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurocritical care",
+     "items": [
+      {
+       "text": "Fluid when saline has caused high chloride",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Resuscitation and maintenance",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Shock or hypovolaemia",
+     "500 mL in less than 15 minutes, then reassess and repeat"
+    ],
+    [
+     "Maintenance or replacement",
+     "By daily need and losses"
+    ]
+   ],
+   "contra": [
+    "Do not give it in hyperkalaemia or severe metabolic alkalosis."
+   ],
+   "interactions": [
+    "It has no calcium, so it can run with blood.",
+    "Its potassium adds to potassium-raising drugs."
+   ],
+   "adverse": [
+    "Oedema can occur.",
+    "Fluid overload can occur.",
+    "Allergic reactions are rare."
+   ],
+   "monitor": [
+    "Check fluid balance and electrolytes at least daily."
+   ],
+   "special": [
+    "Traumatic brain injury: the 2024 European guideline prefers 0.9% saline."
+   ],
+   "refs": [
+    "p7_esicm2024",
+    "p7_nice_cg174",
+    "p7_nice_ng29"
+   ],
+   "alerts": [],
+   "family": "fluids",
+   "terms": [
+    "plasma-lyte"
+   ]
+  },
+  {
    "id": "platelet-transfusion",
    "name": "Platelet transfusion",
    "class": "Blood component (pooled or apheresis platelets)",
@@ -59329,6 +60353,91 @@
    "family": "neuropathic",
    "terms": [
     "pregabalin"
+   ]
+  },
+  {
+   "id": "primaquine",
+   "name": "Primaquine",
+   "class": "8-aminoquinoline antimalarial",
+   "topics": [
+    "cerebral-malaria"
+   ],
+   "pd": [
+    "Its breakdown products damage the parasite in the liver and in its sexual stage. They also stress red cells."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 6 h"
+    ],
+    [
+     "Activation",
+     "By CYP2D6"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Vivax malaria, prevention of relapse",
+       "note": null
+      },
+      {
+       "text": "Falciparum malaria, to stop spread",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Vivax malaria, prevention of relapse, G6PD normal",
+     "India: 0.25 mg/kg a day (usually 15 mg) for 14 days; The World Health Organization allows 0.5 mg/kg a day for 7 or 14 days"
+    ],
+    [
+     "Vivax malaria with G6PD deficiency that is not severe (specialist)",
+     "0.75 mg/kg once a week for 8 weeks, maximum 45 mg a dose"
+    ],
+    [
+     "Falciparum malaria, single dose to stop spread",
+     "India: 0.75 mg/kg once on day 2 (usually 45 mg); World Health Organization: 0.25 mg/kg once; no G6PD test needed"
+    ]
+   ],
+   "contra": [
+    "Do not give it in severe G6PD deficiency, pregnancy or infancy (India).",
+    "Do not give it in active rheumatoid arthritis or lupus with a low white count."
+   ],
+   "interactions": [
+    "Avoid other drugs that cause haemolysis or suppress the marrow."
+   ],
+   "adverse": [
+    "Abdominal pain and nausea are common on an empty stomach.",
+    "Severe haemolysis can occur in G6PD deficiency.",
+    "Methaemoglobinaemia can occur."
+   ],
+   "monitor": [
+    "Tell the patient to stop and return if urine turns dark, or with jaundice or breathlessness.",
+    "Check haemoglobin on days 3 to 7 when G6PD is low or unknown."
+   ],
+   "special": [
+    "Do not give it during severe malaria. Wait until the patient has recovered and can eat."
+   ],
+   "refs": [
+    "d07_nvbdcp2013",
+    "r10_who_pq_primaquine",
+    "r10_ashley2018"
+   ],
+   "strengths": [],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Test for G6PD deficiency before a 14-day course. It can cause severe haemolysis."
+    }
+   ],
+   "family": "antiparasitic",
+   "terms": [
+    "primaquine"
    ]
   },
   {
@@ -60866,6 +61975,104 @@
    ]
   },
   {
+   "id": "quinine",
+   "name": "Quinine",
+   "class": "Cinchona antimalarial",
+   "topics": [
+    "cerebral-malaria"
+   ],
+   "pd": [
+    "It stops the parasite from detoxifying haem."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 11 h, longer in severe malaria"
+    ],
+    [
+     "Metabolism",
+     "Liver"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Severe malaria",
+       "note": "when artesunate is not available"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Severe malaria when artesunate and artemether are not available (dose as dihydrochloride salt)",
+     "Loading: 20 mg/kg over 4 hours; Then 10 mg/kg over 4 hours, every 8 hours from the start of the loading dose; Rate no more than 5 mg/kg an hour; No loading dose if the patient had quinine or mefloquine in the last 24 hours"
+    ],
+    [
+     "Completing treatment by mouth, with doxycycline or clindamycin",
+     "10 mg/kg every 8 hours, to complete 7 days"
+    ]
+   ],
+   "contra": [
+    "Do not give it in myasthenia gravis, optic neuritis or a long QT interval, unless there is no other choice.",
+    "Do not give it after blackwater fever or haemolysis from quinine."
+   ],
+   "interactions": [
+    "Other QT-lengthening drugs add to the risk of arrhythmia.",
+    "It raises the digoxin level.",
+    "It prolongs neuromuscular block."
+   ],
+   "adverse": [
+    "Ringing in the ears, deafness, headache and nausea (cinchonism) are common.",
+    "Low glucose can cause coma that looks like cerebral malaria.",
+    "Arrhythmia and low pressure can follow fast infusion.",
+    "Blindness can follow overdose.",
+    "Thrombocytopenia and haemolytic uraemic syndrome can occur."
+   ],
+   "monitor": [
+    "Check glucose every 2 hours.",
+    "Watch the ECG during the loading dose.",
+    "Check blood pressure and fluid balance."
+   ],
+   "special": [
+    "Never give it as an IV bolus. It has caused death."
+   ],
+   "refs": [
+    "r10_who_severe",
+    "r10_msf_quinine",
+    "d07_nvbdcp2013"
+   ],
+   "strengths": [
+    {
+     "t": "Ampoule 600 mg/2 mL (salt)",
+     "a": 600,
+     "u": "mg",
+     "v": 2,
+     "f": "!"
+    }
+   ],
+   "alerts": [
+    {
+     "type": "route",
+     "text": "Never give it as an IV bolus."
+    },
+    {
+     "type": "dose_unit",
+     "text": "Say whether the dose is of salt or base."
+    },
+    {
+     "type": "boxed",
+     "text": "It can bring on a myasthenic crisis and severe low glucose."
+    }
+   ],
+   "family": "antiparasitic",
+   "terms": [
+    "quinine"
+   ]
+  },
+  {
    "id": "rabies-immunoglobulin",
    "name": "Rabies immunoglobulin",
    "class": "Specific immunoglobulin (passive immunisation)",
@@ -61562,6 +62769,84 @@
    ]
   },
   {
+   "id": "rifaximin",
+   "name": "Rifaximin",
+   "class": "Gut antibiotic that is barely absorbed",
+   "topics": [
+    "hepatic-encephalopathy"
+   ],
+   "pd": [
+    "It blocks RNA synthesis in gut bacteria, so less ammonia reaches the blood."
+   ],
+   "pk": [
+    [
+     "Absorption",
+     "Under 1%"
+    ],
+    [
+     "Elimination",
+     "Stool, unchanged"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Hepatic encephalopathy, prevention of recurrence",
+       "note": "with lactulose"
+      }
+     ]
+    },
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Travellers' diarrhoea",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Prevention of recurrent hepatic encephalopathy, with lactulose",
+     "550 mg twice a day, long term; In India 400 mg three times a day is also used"
+    ],
+    [
+     "Travellers' diarrhoea from E. coli",
+     "200 mg three times a day for 3 days"
+    ]
+   ],
+   "contra": [
+    "Do not give it in allergy to rifaximin, rifampicin or rifabutin."
+   ],
+   "interactions": [
+    "Ciclosporin and other P-glycoprotein inhibitors raise its level a great deal.",
+    "The INR can change in patients on warfarin."
+   ],
+   "adverse": [
+    "Nausea, dizziness, bloating, ankle swelling and tiredness are common.",
+    "Clostridioides difficile colitis can occur.",
+    "Severe skin reactions are rare."
+   ],
+   "monitor": [
+    "Count stools and look for new encephalopathy."
+   ],
+   "special": [
+    "Trials left out patients with a MELD score of 25 or more."
+   ],
+   "refs": [
+    "r10_xifaxan",
+    "p7_easl_he"
+   ],
+   "alerts": [],
+   "family": "other_antibacterials",
+   "terms": [
+    "rifaximin"
+   ]
+  },
+  {
    "id": "riluzole",
    "name": "Riluzole",
    "class": "Glutamate release inhibitor (anti-excitotoxic)",
@@ -61737,6 +63022,95 @@
    "family": "migraine",
    "terms": [
     "rimegepant"
+   ]
+  },
+  {
+   "id": "ringers-lactate",
+   "name": "Ringer's lactate (Hartmann's)",
+   "class": "Balanced crystalloid",
+   "topics": [
+    "fluid-therapy"
+   ],
+   "pd": [
+    "Lactate is turned into bicarbonate by the liver, so the fluid does not add acid."
+   ],
+   "pk": [
+    [
+     "Per litre",
+     "Sodium 130 to 131, potassium 4 to 5, calcium 1.4 to 2, chloride 109 to 111, lactate 28 to 29 mmol"
+    ],
+    [
+     "Osmolarity",
+     "About 273 mOsm/L, slightly hypotonic"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Fluid for surgery and trauma",
+       "note": "not for large volumes in brain injury"
+      }
+     ]
+    },
+    {
+     "area": "Renal, fluids and metabolic",
+     "items": [
+      {
+       "text": "Hypovolaemia and gastroenteritis",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Shock or hypovolaemia without brain injury",
+     "500 mL in less than 15 minutes, then reassess and repeat"
+    ],
+    [
+     "Replacement of losses",
+     "By the volume and content of the loss"
+    ]
+   ],
+   "contra": [
+    "Do not give it with ceftriaxone in a newborn.",
+    "The label says to avoid it in lactic acidosis or severe metabolic acidosis."
+   ],
+   "interactions": [
+    "In a newborn aged 28 days or less it must not be given with ceftriaxone, even through another line. Deaths have occurred.",
+    "In older patients flush the line between ceftriaxone and this fluid.",
+    "Do not run it with blood in the same line, because the calcium can cause clotting."
+   ],
+   "adverse": [
+    "Oedema can occur.",
+    "Fluid overload can occur.",
+    "Sodium can fall, with brain swelling in patients at risk.",
+    "Allergic reactions are rare."
+   ],
+   "monitor": [
+    "Check fluid balance, sodium and potassium at least daily."
+   ],
+   "special": [
+    "Avoid it in hyponatraemia and raised intracranial pressure.",
+    "Traumatic brain injury: the 2024 European guideline prefers 0.9% saline."
+   ],
+   "refs": [
+    "r10_ringer",
+    "p7_nice_cg174",
+    "p7_nice_ng29",
+    "p7_esicm2024"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Never with ceftriaxone in a newborn. Deaths have occurred."
+    }
+   ],
+   "family": "fluids",
+   "terms": [
+    "ringer's lactate"
    ]
   },
   {
@@ -63122,6 +64496,100 @@
    ]
   },
   {
+   "id": "salbutamol",
+   "name": "Salbutamol",
+   "class": "Short-acting beta-2 agonist",
+   "topics": [
+    "hyperkalaemia",
+    "periodic-paralysis"
+   ],
+   "pd": [
+    "It stimulates beta-2 receptors. This relaxes bronchial muscle and switches on the sodium-potassium pump, which moves potassium into muscle and liver cells."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "Within 5 minutes when nebulised"
+    ],
+    [
+     "Duration",
+     "4 to 6 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Renal, fluids and metabolic",
+     "items": [
+      {
+       "text": "Severe hyperkalaemia",
+       "note": "with insulin and glucose"
+      }
+     ]
+    },
+    {
+     "area": "Respiratory",
+     "items": [
+      {
+       "text": "Asthma and bronchospasm",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Hyperkalaemic periodic paralysis",
+       "note": "inhaler at the start of an attack"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Hyperkalaemia, with insulin and glucose",
+     "10 to 20 mg once; Use 10 mg, or none, in ischaemic heart disease or tachyarrhythmia"
+    ],
+    [
+     "Acute asthma or bronchospasm",
+     "2.5 to 5 mg up to four times a day; Up to 40 mg a day under close supervision in hospital"
+    ]
+   ],
+   "contra": [
+    "Do not give it in allergy to salbutamol."
+   ],
+   "interactions": [
+    "Beta blockers block its effect, and may bring on bronchospasm.",
+    "Diuretics, steroids and theophylline add to hypokalaemia.",
+    "With ipratropium by nebuliser, acute angle-closure glaucoma has been reported. Protect the eyes."
+   ],
+   "adverse": [
+    "Tremor, headache and a fast pulse are common, above all at 10 to 20 mg.",
+    "Arrhythmia and cardiac ischaemia can occur.",
+    "Lactic acidosis can follow high or repeated doses.",
+    "Hypokalaemia can occur when it is used for asthma.",
+    "Bronchospasm can rarely get worse after a dose."
+   ],
+   "monitor": [
+    "Watch the ECG during a high dose.",
+    "Check potassium 1 and 2 hours after treatment for hyperkalaemia.",
+    "Check glucose and lactate after repeated doses."
+   ],
+   "special": [
+    "Take care in ischaemic heart disease, arrhythmia, thyrotoxicosis and a long QT interval.",
+    "Some patients, mainly those on dialysis, do not respond. Always combine it with insulin and glucose."
+   ],
+   "refs": [
+    "r10_salbutamol",
+    "el_ukka_k"
+   ],
+   "alerts": [],
+   "family": "bronchodilator",
+   "terms": [
+    "salbutamol"
+   ]
+  },
+  {
    "id": "satralizumab",
    "name": "Satralizumab",
    "class": "Monoclonal antibody against the interleukin-6 receptor",
@@ -63599,6 +65067,107 @@
    "family": "fluids",
    "terms": [
     "sodium bicarbonate"
+   ]
+  },
+  {
+   "id": "sodium-chloride-iv",
+   "name": "Sodium chloride 0.9% and 0.45% (IV)",
+   "class": "Crystalloid",
+   "topics": [
+    "acid-base",
+    "child-fluids",
+    "fluid-therapy",
+    "hypercalcaemia",
+    "hypernatraemia",
+    "sodium"
+   ],
+   "pd": [
+    "Saline stays outside cells and refills the circulation and tissues. Only about a quarter stays in the circulation after an hour."
+   ],
+   "pk": [
+    [
+     "0.9% per litre",
+     "Sodium 154, chloride 154 mmol; 308 mOsm"
+    ],
+    [
+     "0.45% per litre",
+     "Sodium 77, chloride 77 mmol; 154 mOsm"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurocritical care",
+     "items": [
+      {
+       "text": "Resuscitation and maintenance in brain injury",
+       "note": "0.9%"
+      }
+     ]
+    },
+    {
+     "area": "Renal, fluids and metabolic",
+     "items": [
+      {
+       "text": "Hypovolaemia",
+       "note": "0.9%"
+      },
+      {
+       "text": "Hypernatraemia",
+       "note": "0.45%"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Shock or hypovolaemia (0.9%)",
+     "500 mL in less than 15 minutes, then reassess and repeat; Get senior help once 2 L has been given"
+    ],
+    [
+     "Maintenance (0.9%)",
+     "25 to 30 mL/kg a day of water in all; 20 to 25 mL/kg a day if older, frail, or with heart or kidney failure"
+    ],
+    [
+     "Hypernatraemia, when water by the gut is not possible (0.45%)",
+     "By the calculated water deficit plus losses; adjust to sodium every 4 to 6 hours"
+    ]
+   ],
+   "contra": [
+    "Do not give 0.45% saline to a patient with raised intracranial pressure or hyponatraemia."
+   ],
+   "interactions": [
+    "Conventional and liposomal amphotericin B must not be mixed with saline.",
+    "Extra sodium lowers the lithium level."
+   ],
+   "adverse": [
+    "Oedema can occur.",
+    "Fluid overload and pulmonary oedema can occur.",
+    "Hyperchloraemic acidosis follows large volumes.",
+    "0.45% saline can lower sodium and worsen brain swelling."
+   ],
+   "monitor": [
+    "Check fluid balance and electrolytes at least daily."
+   ],
+   "special": [
+    "Take care in heart failure.",
+    "Sodium can rise fast when 0.9% saline restores volume in chronic hyponatraemia."
+   ],
+   "refs": [
+    "p7_nice_cg174",
+    "p7_nice_ng29",
+    "p7_esicm2024",
+    "p7_oddo2018"
+   ],
+   "alerts": [
+    {
+     "type": "lasa",
+     "text": "Bags of 0.9%, 0.45% and 3% sodium chloride look alike. Read the strength twice."
+    }
+   ],
+   "family": "fluids",
+   "terms": [
+    "0.9% saline",
+    "0.45% saline"
    ]
   },
   {
@@ -64094,6 +65663,80 @@
    ]
   },
   {
+   "id": "sodium-zirconium-cyclosilicate",
+   "name": "Sodium zirconium cyclosilicate",
+   "class": "Potassium binder",
+   "topics": [
+    "hyperkalaemia"
+   ],
+   "pd": [
+    "It is an inorganic crystal that swaps sodium and hydrogen for potassium along the whole gut, so potassium leaves in the stool."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "About 1 h"
+    ],
+    [
+     "Absorption",
+     "Not absorbed"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Renal, fluids and metabolic",
+     "items": [
+      {
+       "text": "Hyperkalaemia",
+       "note": "not alone in an emergency"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Acute hyperkalaemia",
+     "10 g three times a day for up to 48 hours (US label); Up to 72 hours in UK guidance"
+    ],
+    [
+     "Maintenance",
+     "10 g once a day, adjusted weekly in steps of 5 g; Range: 5 g every other day to 15 g once a day (US); no more than 10 g a day (EU)"
+    ],
+    [
+     "Long-term haemodialysis",
+     "5 g once a day on days without dialysis"
+    ]
+   ],
+   "contra": [
+    "Avoid it in severe constipation, bowel obstruction or impaction."
+   ],
+   "interactions": [
+    "It raises the pH of the stomach for a short time. Give other oral medicines 2 hours before or after it."
+   ],
+   "adverse": [
+    "Oedema can occur, more often at 15 g a day.",
+    "Potassium can fall too low.",
+    "Fluid overload can occur in heart failure, because each 10 g holds about 800 mg of sodium."
+   ],
+   "monitor": [
+    "Check potassium daily in acute treatment and a week after each change of dose.",
+    "Watch weight and oedema."
+   ],
+   "special": [
+    "Take care in heart failure and other states with sodium overload.",
+    "It shows on abdominal X-rays."
+   ],
+   "refs": [
+    "r10_lokelma",
+    "el_ukka_k"
+   ],
+   "alerts": [],
+   "family": "fluids",
+   "terms": [
+    "sodium zirconium cyclosilicate"
+   ]
+  },
+  {
    "id": "solifenacin",
    "name": "Solifenacin",
    "class": "Antimuscarinic (bladder, M3-selective)",
@@ -64179,6 +65822,125 @@
    "family": "bladder",
    "terms": [
     "solifenacin"
+   ]
+  },
+  {
+   "id": "spironolactone",
+   "name": "Spironolactone",
+   "class": "Aldosterone antagonist, potassium-sparing diuretic",
+   "topics": [
+    "hypokalaemia",
+    "periodic-paralysis"
+   ],
+   "pd": [
+    "It blocks the aldosterone receptor in the collecting duct."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "Active products about 14 to 17 h"
+    ],
+    [
+     "Onset",
+     "2 to 3 days"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Heart failure",
+       "note": null
+      },
+      {
+       "text": "Hypertension",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Renal, fluids and metabolic",
+     "items": [
+      {
+       "text": "Ascites and oedema in cirrhosis",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Endocrine",
+     "items": [
+      {
+       "text": "Primary hyperaldosteronism",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Hypokalaemic periodic paralysis",
+       "note": "prevention"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Hypokalaemic periodic paralysis, prevention (specialist)",
+     "25 to 100 mg a day"
+    ],
+    [
+     "Oedema and ascites in cirrhosis",
+     "Start 100 mg a day in 1 or 2 doses; range 25 to 200 mg a day; Wait at least 5 days before raising the dose"
+    ],
+    [
+     "Heart failure with reduced ejection fraction",
+     "25 mg once a day, up to 50 mg if tolerated; eGFR 30 to 50: consider 25 mg every other day"
+    ],
+    [
+     "Hypertension",
+     "25 to 100 mg a day"
+    ],
+    [
+     "Primary hyperaldosteronism",
+     "100 to 400 mg a day before surgery; the lowest effective dose long term"
+    ]
+   ],
+   "contra": [
+    "Do not give it in hyperkalaemia, Addison's disease or with eplerenone."
+   ],
+   "interactions": [
+    "ACE inhibitors, ARBs, trimethoprim, NSAIDs, heparin and potassium supplements add to hyperkalaemia.",
+    "It raises lithium and digoxin levels."
+   ],
+   "adverse": [
+    "Breast swelling or pain, irregular periods and dizziness are common.",
+    "Hyperkalaemia can be fatal.",
+    "Low sodium and kidney impairment can occur."
+   ],
+   "monitor": [
+    "Check potassium and creatinine within 1 week, then monthly for 3 months, then every 3 to 6 months.",
+    "Stop it if potassium goes above 5.5 mmol/L."
+   ],
+   "special": [
+    "Do not use it in hyperkalaemic periodic paralysis."
+   ],
+   "refs": [
+    "r10_aldactone",
+    "p7_statland2018"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Hyperkalaemia, above all with ACE inhibitors, ARBs or kidney impairment."
+    }
+   ],
+   "family": "diuretics",
+   "terms": [
+    "spironolactone"
    ]
   },
   {
@@ -64462,6 +66224,152 @@
    "terms": [
     "sugammadex",
     "Bridion"
+   ]
+  },
+  {
+   "id": "sulfadiazine",
+   "name": "Sulfadiazine",
+   "class": "Sulfonamide antibacterial",
+   "topics": [
+    "toxoplasmosis"
+   ],
+   "pd": [
+    "It blocks folate synthesis in the parasite. Pyrimethamine blocks the next step, so the two act together."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 10 h"
+    ],
+    [
+     "CSF",
+     "Enters CSF well"
+    ],
+    [
+     "Elimination",
+     "Urine, poorly soluble when acid"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Toxoplasma encephalitis",
+       "note": "with pyrimethamine and leucovorin"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Toxoplasma encephalitis, for at least 6 weeks, with pyrimethamine and leucovorin",
+     "60 kg or less: 1 g every 6 hours; Over 60 kg: 1.5 g every 6 hours"
+    ],
+    [
+     "Maintenance after toxoplasma encephalitis",
+     "2 to 4 g a day in 2 to 4 doses, with pyrimethamine and leucovorin"
+    ]
+   ],
+   "contra": [
+    "Do not give it in sulfonamide allergy.",
+    "Do not give it under 2 months (except congenital toxoplasmosis), at term or in breastfeeding."
+   ],
+   "interactions": [
+    "It raises the effect of warfarin, phenytoin and sulfonylureas.",
+    "It adds to methotrexate toxicity.",
+    "Folic acid can weaken it against Toxoplasma. Use leucovorin."
+   ],
+   "adverse": [
+    "Rash, fever, nausea and headache are common, more so in HIV.",
+    "Stevens-Johnson syndrome can occur.",
+    "Crystals in the urine can cause kidney injury.",
+    "Neutrophils and platelets can fall.",
+    "Haemolysis can occur in G6PD deficiency.",
+    "Hepatitis can occur."
+   ],
+   "monitor": [
+    "Check the blood count, creatinine and urine twice in the first week, then weekly.",
+    "Check liver tests."
+   ],
+   "special": [
+    "Test for G6PD deficiency when you can.",
+    "Stop it at the first sign of a rash."
+   ],
+   "refs": [
+    "r10_sulfadiazine",
+    "r3n_nih_toxo"
+   ],
+   "strengths": [],
+   "alerts": [],
+   "family": "other_antibacterials",
+   "terms": [
+    "sulfadiazine"
+   ]
+  },
+  {
+   "id": "sulfadoxine-pyrimethamine",
+   "name": "Sulfadoxine-pyrimethamine",
+   "class": "Antifolate antimalarial, partner of artesunate",
+   "topics": [
+    "cerebral-malaria"
+   ],
+   "pd": [
+    "The two drugs block two steps in the folate pathway of the parasite."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "Sulfadoxine about 7 days, pyrimethamine about 4 days"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Falciparum malaria",
+       "note": "with artesunate"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Falciparum malaria, with artesunate 4 mg/kg a day for 3 days",
+     "Sulfadoxine 25 mg/kg with pyrimethamine 1.25 mg/kg; Usual adult dose 1500 mg with 75 mg"
+    ]
+   ],
+   "contra": [
+    "Do not give it in sulfonamide allergy.",
+    "Do not give it in folate-deficient megaloblastic anaemia."
+   ],
+   "interactions": [
+    "Co-trimoxazole adds to toxicity. Do not give both.",
+    "Phenytoin and methotrexate add to folate deficiency.",
+    "Folic acid at high dose can weaken it."
+   ],
+   "adverse": [
+    "Nausea, headache and rash may occur.",
+    "Stevens-Johnson syndrome can occur, and the drug stays in the body for weeks.",
+    "Blood counts can fall.",
+    "Haemolysis can occur in G6PD deficiency."
+   ],
+   "monitor": [
+    "Watch for a rash over the next weeks.",
+    "Repeat the blood film if fever goes on."
+   ],
+   "special": [
+    "Do not use it in areas with known resistance."
+   ],
+   "refs": [
+    "d07_nvbdcp2013"
+   ],
+   "strengths": [],
+   "alerts": [],
+   "family": "antiparasitic",
+   "terms": [
+    "sulfadoxine-pyrimethamine"
    ]
   },
   {
@@ -67708,6 +69616,71 @@
    "terms": [
     "trihexyphenidyl",
     "benzhexol"
+   ]
+  },
+  {
+   "id": "urea-oral",
+   "name": "Urea (oral)",
+   "class": "Osmotic aquaretic",
+   "topics": [
+    "sodium"
+   ],
+   "pd": [
+    "The kidney excretes the urea, and it takes water with it. This raises plasma sodium."
+   ],
+   "pk": [
+    [
+     "Elimination",
+     "Unchanged in urine"
+    ],
+    [
+     "Onset",
+     "Within a day"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "SIADH",
+       "note": "second line"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "SIADH, when fluid restriction is not enough",
+     "0.25 to 0.5 g/kg a day, once or in 2 doses; Often 15 to 30 g a day"
+    ]
+   ],
+   "contra": [
+    "Do not give it in hypovolaemia or salt wasting.",
+    "Do not give it in severe liver or kidney failure."
+   ],
+   "interactions": [
+    "Do not combine it with tolvaptan, because sodium can rise too fast."
+   ],
+   "adverse": [
+    "A bitter taste, nausea and diarrhoea are common.",
+    "Sodium can rise too fast.",
+    "Dehydration can occur if the patient cannot drink."
+   ],
+   "monitor": [
+    "Check sodium after 6 to 12 hours, then daily. Keep the rise within the usual limits.",
+    "A high blood urea is expected and does not mean kidney injury."
+   ],
+   "special": [
+    "Do not use it for severe symptoms. Those need 3% saline."
+   ],
+   "refs": [
+    "hypona"
+   ],
+   "alerts": [],
+   "family": "fluids",
+   "terms": [
+    "oral urea"
    ]
   },
   {

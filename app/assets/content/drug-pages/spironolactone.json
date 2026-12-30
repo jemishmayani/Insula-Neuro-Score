@@ -1,0 +1,111 @@
+{
+ "summary": "Spironolactone blocks aldosterone, so sodium is lost and potassium is kept. It treats ascites, heart failure and hyperaldosteronism, and prevents attacks in some patients with hypokalaemic periodic paralysis. The danger is hyperkalaemia.",
+ "adult": [
+  {
+   "for": "Hypokalaemic periodic paralysis, prevention (specialist)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "25 to 100 mg a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Oedema and ascites in cirrhosis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 100 mg a day in 1 or 2 doses; range 25 to 200 mg a day",
+      "Wait at least 5 days before raising the dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Heart failure with reduced ejection fraction",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "25 mg once a day, up to 50 mg if tolerated",
+      "eGFR 30 to 50: consider 25 mg every other day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hypertension",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "25 to 100 mg a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Primary hyperaldosteronism",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "100 to 400 mg a day before surgery; the lowest effective dose long term"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "The label gives no established dose for children. Paediatric units use 1 to 3 mg a day for each kg.",
+ "renal": [
+  "The risk of hyperkalaemia rises as kidney function falls. Avoid it when eGFR is below 30."
+ ],
+ "hepatic": [
+  "Start in hospital in cirrhosis. A shift in fluid or electrolytes can bring on encephalopathy."
+ ],
+ "pregnancy": [
+  "Avoid it. It may affect sexual development of a male baby."
+ ],
+ "lactation": [
+  "Small amounts pass into milk. It can be used if needed."
+ ],
+ "moa": "It blocks the aldosterone receptor in the collecting duct.",
+ "adverse": {
+  "common": [
+   "Breast swelling or pain, irregular periods and dizziness are common."
+  ],
+  "serious": [
+   "Hyperkalaemia can be fatal.",
+   "Low sodium and kidney impairment can occur."
+  ]
+ },
+ "interactions": [
+  "ACE inhibitors, ARBs, trimethoprim, NSAIDs, heparin and potassium supplements add to hyperkalaemia.",
+  "It raises lithium and digoxin levels."
+ ],
+ "contra": [
+  "Do not give it in hyperkalaemia, Addison's disease or with eplerenone."
+ ],
+ "cautions": [
+  "Do not use it in hyperkalaemic periodic paralysis."
+ ],
+ "admin": [
+  "Give it at the same time each day, always with food or always without."
+ ],
+ "monitor": [
+  "Check potassium and creatinine within 1 week, then monthly for 3 months, then every 3 to 6 months.",
+  "Stop it if potassium goes above 5.5 mmol/L."
+ ],
+ "refs": [
+  "r10_aldactone",
+  "p7_statland2018"
+ ],
+ "check": [
+  "The figure for children and the limit of 5.5 mmol/L are common practice"
+ ],
+ "paeds": [],
+ "boxed": []
+}

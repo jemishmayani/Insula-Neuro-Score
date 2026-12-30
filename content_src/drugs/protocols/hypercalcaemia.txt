@@ -2,7 +2,7 @@ title: Hypercalcaemia
 group: Neurocritical care
 summary: Confusion with a high calcium: rehydrate first, then a bisphosphonate, and look for cancer or hyperparathyroidism.
 keywords: hypercalcaemia, hypercalcemia, high calcium, malignancy, myeloma, hyperparathyroidism, zoledronic acid, pamidronate, confusion
-drugs: zoledronic-acid, denosumab, prednisolone, furosemide
+drugs: zoledronic-acid, denosumab, prednisolone, furosemide, pamidronate, calcitonin, sodium-chloride-iv
 tool: calcium
 ---
 High calcium is an easily missed cause of confusion, drowsiness, constipation and weakness. In a neurosurgical ward, suspect it in a patient with spinal metastases, myeloma or a destructive skull lesion, or who has been paralysed and immobile. High calcium also blocks the action of vasopressin, so the patient passes large volumes of urine and becomes dry, which raises calcium further.

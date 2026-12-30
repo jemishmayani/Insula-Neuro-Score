@@ -1,0 +1,103 @@
+{
+ "summary": "Quinine is the reserve drug for severe malaria when artesunate cannot be had. It lowers glucose, can stop the heart if given fast, and more patients die than with artesunate. It can also bring on a myasthenic crisis.",
+ "adult": [
+  {
+   "for": "Severe malaria when artesunate and artemether are not available (dose as dihydrochloride salt)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Loading: 20 mg/kg over 4 hours",
+      "Then 10 mg/kg over 4 hours, every 8 hours from the start of the loading dose",
+      "Rate no more than 5 mg/kg an hour",
+      "No loading dose if the patient had quinine or mefloquine in the last 24 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Completing treatment by mouth, with doxycycline or clindamycin",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 mg/kg every 8 hours, to complete 7 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Severe malaria when artesunate and artemether are not available",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "Loading: 20 mg/kg over 4 hours, diluted in 10 mL/kg",
+      "Then 10 mg/kg over 4 hours, every 8 hours",
+      "Rate no more than 5 mg/kg an hour"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "In acute kidney failure, or with no improvement, cut the dose by one third after 48 hours, for example 10 mg/kg every 12 hours."
+ ],
+ "hepatic": [
+  "Cut the dose by one third after 48 hours in severe liver disease."
+ ],
+ "pregnancy": [
+  "It can be used, but low glucose is common and severe. Artesunate is now preferred."
+ ],
+ "lactation": [
+  "It can be used."
+ ],
+ "moa": "It stops the parasite from detoxifying haem.",
+ "adverse": {
+  "common": [
+   "Ringing in the ears, deafness, headache and nausea (cinchonism) are common."
+  ],
+  "serious": [
+   "Low glucose can cause coma that looks like cerebral malaria.",
+   "Arrhythmia and low pressure can follow fast infusion.",
+   "Blindness can follow overdose.",
+   "Thrombocytopenia and haemolytic uraemic syndrome can occur."
+  ]
+ },
+ "interactions": [
+  "Other QT-lengthening drugs add to the risk of arrhythmia.",
+  "It raises the digoxin level.",
+  "It prolongs neuromuscular block."
+ ],
+ "contra": [
+  "Do not give it in myasthenia gravis, optic neuritis or a long QT interval, unless there is no other choice.",
+  "Do not give it after blackwater fever or haemolysis from quinine."
+ ],
+ "cautions": [
+  "Never give it as an IV bolus. It has caused death."
+ ],
+ "boxed": [
+  "Quinine for leg cramps has caused fatal blood reactions. Do not use it for cramps."
+ ],
+ "admin": [
+  "Dilute it in 5% glucose, or glucose in saline: 250 to 500 mL in an adult.",
+  "Use a pump or a drip counter.",
+  "It can be given IM in the front of the thigh if a drip is not possible, diluted and split between two sites."
+ ],
+ "monitor": [
+  "Check glucose every 2 hours.",
+  "Watch the ECG during the loading dose.",
+  "Check blood pressure and fluid balance."
+ ],
+ "refs": [
+  "r10_who_severe",
+  "r10_msf_quinine",
+  "d07_nvbdcp2013"
+ ],
+ "check": [
+  "The dose is of the salt. 10 mg of the dihydrochloride is about 8.2 mg of base"
+ ],
+ "paeds_note": ""
+}

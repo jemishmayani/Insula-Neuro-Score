@@ -1,0 +1,97 @@
+{
+ "summary": "Calcium chloride 10% holds about three times as much calcium as the same volume of calcium gluconate. It is preferred in cardiac arrest from hyperkalaemia, and gluconate is preferred for everyone else. It destroys tissue if it leaks, so use a central line whenever possible.",
+ "adult": [
+  {
+   "for": "Hyperkalaemia in or near cardiac arrest",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "10 mL of 10% (6.8 mmol) over 5 minutes",
+      "In cardiac arrest give it as a rapid bolus"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute symptomatic hypocalcaemia",
+   "routes": [
+    {
+     "route": "Slow IV",
+     "lines": [
+      "200 mg to 1 g (2 to 10 mL of 10%)",
+      "No faster than 1 mL a minute; repeat by the calcium level"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Acute symptomatic hypocalcaemia",
+   "routes": [
+    {
+     "route": "Slow IV",
+     "lines": [
+      "2.7 to 5 mg/kg of calcium chloride (0.027 to 0.05 mL/kg of 10%)",
+      "No faster than 1 mL a minute"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Calcium gluconate is usually preferred in children.",
+ "renal": [
+  "Start at the lowest dose: 200 mg in an adult and 2.7 mg/kg in a child."
+ ],
+ "hepatic": [
+  "No dose change is needed."
+ ],
+ "pregnancy": [
+  "Use it when it is clearly needed."
+ ],
+ "lactation": [
+  "It can be used."
+ ],
+ "moa": "Calcium steadies the membrane of heart cells against high potassium, and corrects low ionised calcium. It does not lower potassium.",
+ "adverse": {
+  "common": [
+   "Flushing, a chalky taste and burning at the site are common."
+  ],
+  "serious": [
+   "Tissue necrosis follows leakage.",
+   "Bradycardia, low pressure and cardiac arrest can follow fast injection.",
+   "Calcium can rise too high."
+  ]
+ },
+ "interactions": [
+  "Never mix it with ceftriaxone, bicarbonate or phosphate, because they precipitate.",
+  "With digoxin it can cause arrhythmia. Give it slowly with ECG monitoring.",
+  "It weakens calcium channel blockers."
+ ],
+ "contra": [
+  "Do not give it for ventricular fibrillation that is not due to high potassium or low calcium.",
+  "Do not give it with ceftriaxone in a newborn.",
+  "Do not give it IM or SC."
+ ],
+ "cautions": [
+  "Take care in digoxin toxicity and high phosphate."
+ ],
+ "admin": [
+  "Use a central or large deep vein.",
+  "Check the ampoule. Chloride and gluconate look alike and are not equal."
+ ],
+ "monitor": [
+  "Watch the ECG during the injection.",
+  "Repeat the ECG after 5 to 10 minutes.",
+  "Check ionised calcium."
+ ],
+ "refs": [
+  "r10_cacl",
+  "el_ukka_k"
+ ],
+ "check": [
+  "The bolus in cardiac arrest follows resuscitation practice, not the hypocalcaemia label"
+ ],
+ "boxed": []
+}

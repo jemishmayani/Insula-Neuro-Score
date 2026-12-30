@@ -1,0 +1,81 @@
+{
+ "summary": "A single dose of sulfadoxine-pyrimethamine is the partner drug for three days of artesunate in most of India. It is not used alone, and it is not used in the north-eastern states because of resistance.",
+ "adult": [
+  {
+   "for": "Falciparum malaria, with artesunate 4 mg/kg a day for 3 days",
+   "routes": [
+    {
+     "route": "Oral, once on day 1",
+     "lines": [
+      "Sulfadoxine 25 mg/kg with pyrimethamine 1.25 mg/kg",
+      "Usual adult dose 1500 mg with 75 mg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Falciparum malaria, with artesunate for 3 days",
+   "routes": [
+    {
+     "route": "Oral, once on day 1",
+     "lines": [
+      "Sulfadoxine 25 mg/kg with pyrimethamine 1.25 mg/kg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Avoid it in the first weeks of life, because of kernicterus.",
+ "renal": [
+  "Avoid it in severe kidney impairment."
+ ],
+ "hepatic": [
+  "Avoid it in severe liver disease."
+ ],
+ "pregnancy": [
+  "Avoid it in the first trimester and near term. Follow national malaria advice."
+ ],
+ "lactation": [
+  "Avoid it when the baby is premature, jaundiced or G6PD deficient."
+ ],
+ "moa": "The two drugs block two steps in the folate pathway of the parasite.",
+ "adverse": {
+  "common": [
+   "Nausea, headache and rash may occur."
+  ],
+  "serious": [
+   "Stevens-Johnson syndrome can occur, and the drug stays in the body for weeks.",
+   "Blood counts can fall.",
+   "Haemolysis can occur in G6PD deficiency."
+  ]
+ },
+ "interactions": [
+  "Co-trimoxazole adds to toxicity. Do not give both.",
+  "Phenytoin and methotrexate add to folate deficiency.",
+  "Folic acid at high dose can weaken it."
+ ],
+ "contra": [
+  "Do not give it in sulfonamide allergy.",
+  "Do not give it in folate-deficient megaloblastic anaemia."
+ ],
+ "cautions": [
+  "Do not use it in areas with known resistance."
+ ],
+ "admin": [
+  "Give the whole dose at once, with water."
+ ],
+ "monitor": [
+  "Watch for a rash over the next weeks.",
+  "Repeat the blood film if fever goes on."
+ ],
+ "refs": [
+  "d07_nvbdcp2013"
+ ],
+ "check": [
+  "Dosing follows India's 2013 policy. Check for a newer national policy",
+  "The safety points are standard for this drug and were not read from a label"
+ ],
+ "boxed": []
+}

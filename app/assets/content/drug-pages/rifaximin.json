@@ -1,0 +1,75 @@
+{
+ "summary": "Rifaximin changes the bacteria of the gut that make ammonia. Added to lactulose, it halves the risk of another episode of hepatic encephalopathy. It is for prevention after repeated episodes more than for the acute attack.",
+ "adult": [
+  {
+   "for": "Prevention of recurrent hepatic encephalopathy, with lactulose",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "550 mg twice a day, long term",
+      "In India 400 mg three times a day is also used"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Travellers' diarrhoea from E. coli",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "200 mg three times a day for 3 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Safety and effect for hepatic encephalopathy have not been established under 18 years.",
+ "renal": [
+  "No change is needed. Data are lacking in severe impairment."
+ ],
+ "hepatic": [
+  "No change is needed, but levels in blood rise in severe disease (Child-Pugh C). Take care."
+ ],
+ "pregnancy": [
+  "Data are lacking. Avoid it when possible."
+ ],
+ "lactation": [
+  "Little is absorbed. Weigh the benefit."
+ ],
+ "moa": "It blocks RNA synthesis in gut bacteria, so less ammonia reaches the blood.",
+ "adverse": {
+  "common": [
+   "Nausea, dizziness, bloating, ankle swelling and tiredness are common."
+  ],
+  "serious": [
+   "Clostridioides difficile colitis can occur.",
+   "Severe skin reactions are rare."
+  ]
+ },
+ "interactions": [
+  "Ciclosporin and other P-glycoprotein inhibitors raise its level a great deal.",
+  "The INR can change in patients on warfarin."
+ ],
+ "contra": [
+  "Do not give it in allergy to rifaximin, rifampicin or rifabutin."
+ ],
+ "cautions": [
+  "Trials left out patients with a MELD score of 25 or more."
+ ],
+ "admin": [
+  "Give it with or without food.",
+  "Warn the patient that urine may turn reddish."
+ ],
+ "monitor": [
+  "Count stools and look for new encephalopathy."
+ ],
+ "refs": [
+  "r10_xifaxan",
+  "p7_easl_he"
+ ],
+ "paeds": [],
+ "boxed": [],
+ "check": []
+}

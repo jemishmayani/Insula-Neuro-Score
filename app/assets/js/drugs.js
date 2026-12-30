@@ -105,7 +105,7 @@
 
   /* ---------------- drugs: by class, under six heads or A to Z ---------------- */
   var FAM_GROUPS = [["Brain and nerves", ["antiseizure", "migraine", "neurodegen", "neuropathic", "neuroimmunology", "immuno", "ms_dmt", "mnd", "neuroprotectants", "mood", "delirium", "wakefulness", "wilson", "vitamins"]],
-    ["Theatre and critical care", ["sedation", "opioid", "analgesic", "local", "nmb", "osmotic", "fluids", "antidote"]],
+    ["Theatre and critical care", ["sedation", "opioid", "analgesic", "local", "nmb", "osmotic", "fluids", "bronchodilator", "antidote"]],
     ["Heart, stroke and clotting", ["antiplatelets", "anticoag", "thrombolytic", "haemostasis", "vascular", "vasoactive", "lipid", "diuretics"]],
     ["Antimicrobials", ["penicillins", "cephalosporins", "carbapenems", "gram_positive", "aminoglycosides", "polymyxins", "macrolides", "tetracyclines", "quinolones", "other_antibacterials", "antifungals", "antivirals", "antitb", "antiparasitic"]],
     ["Stomach, bowel, bladder and bone", ["antiemetics", "acid", "laxatives", "bladder", "bone"]],

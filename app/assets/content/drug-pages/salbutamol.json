@@ -1,0 +1,97 @@
+{
+ "summary": "Salbutamol opens the airways within minutes. In high doses by nebuliser it also drives potassium into cells, so it is added to insulin and glucose in severe hyperkalaemia. It must never be the only treatment there.",
+ "adult": [
+  {
+   "for": "Hyperkalaemia, with insulin and glucose",
+   "routes": [
+    {
+     "route": "Nebuliser",
+     "lines": [
+      "10 to 20 mg once",
+      "Use 10 mg, or none, in ischaemic heart disease or tachyarrhythmia"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute asthma or bronchospasm",
+   "routes": [
+    {
+     "route": "Nebuliser",
+     "lines": [
+      "2.5 to 5 mg up to four times a day",
+      "Up to 40 mg a day under close supervision in hospital"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Acute asthma or bronchospasm",
+   "routes": [
+    {
+     "route": "Nebuliser",
+     "lines": [
+      "4 to 11 years: 2.5 to 5 mg up to four times a day",
+      "12 years and over: as for adults"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Children under 4 years usually have other forms. The potassium-lowering dose in children should come from the paediatric intensive care team.",
+ "renal": [
+  "No dose change is needed."
+ ],
+ "hepatic": [
+  "No dose change is needed."
+ ],
+ "pregnancy": [
+  "It can be used for asthma in pregnancy when it is needed."
+ ],
+ "lactation": [
+  "It probably passes into milk in small amounts. Use it when it is needed."
+ ],
+ "moa": "It stimulates beta-2 receptors. This relaxes bronchial muscle and switches on the sodium-potassium pump, which moves potassium into muscle and liver cells.",
+ "adverse": {
+  "common": [
+   "Tremor, headache and a fast pulse are common, above all at 10 to 20 mg."
+  ],
+  "serious": [
+   "Arrhythmia and cardiac ischaemia can occur.",
+   "Lactic acidosis can follow high or repeated doses.",
+   "Hypokalaemia can occur when it is used for asthma.",
+   "Bronchospasm can rarely get worse after a dose."
+  ]
+ },
+ "interactions": [
+  "Beta blockers block its effect, and may bring on bronchospasm.",
+  "Diuretics, steroids and theophylline add to hypokalaemia.",
+  "With ipratropium by nebuliser, acute angle-closure glaucoma has been reported. Protect the eyes."
+ ],
+ "contra": [
+  "Do not give it in allergy to salbutamol."
+ ],
+ "cautions": [
+  "Take care in ischaemic heart disease, arrhythmia, thyrotoxicosis and a long QT interval.",
+  "Some patients, mainly those on dialysis, do not respond. Always combine it with insulin and glucose."
+ ],
+ "admin": [
+  "Give it by nebuliser with a mask or mouthpiece. Drive it with oxygen in asthma.",
+  "Four nebules of 5 mg give 20 mg."
+ ],
+ "monitor": [
+  "Watch the ECG during a high dose.",
+  "Check potassium 1 and 2 hours after treatment for hyperkalaemia.",
+  "Check glucose and lactate after repeated doses."
+ ],
+ "refs": [
+  "r10_salbutamol",
+  "el_ukka_k"
+ ],
+ "check": [
+  "The lower dose in heart disease is common UK hospital practice"
+ ],
+ "boxed": []
+}

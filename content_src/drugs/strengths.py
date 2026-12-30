@@ -38,6 +38,9 @@ S = {
 "brivaracetam": "Vial 50 mg/5 mL: 50 mg in 5|oLiquid 10 mg/mL: 10 mg in 1",
 "bupivacaine": "0.25% (2.5 mg/mL): 2.5 mg in 1|0.5% (5 mg/mL): 5 mg in 1|0.75% (7.5 mg/mL): 7.5 mg in 1",
 "calcium-gluconate": "10%, ampoule 1 g/10 mL: 1 g in 10",
+"calcium-chloride": "10%, ampoule 1 g/10 mL: 1000 mg in 10",
+"acetylcysteine": "!Ampoule 20%, 2 g/10 mL: 2000 mg in 10|!Ampoule 1 g/5 mL: 1000 mg in 5",
+"quinine": "!Ampoule 600 mg/2 mL (salt): 600 mg in 2",
 "cangrelor": "Bag, 50 mg in 250 mL: 50 mg in 250",
 "cannabidiol": "oLiquid 100 mg/mL: 100 mg in 1",
 "carbamazepine": "oSuspension 100 mg/5 mL: 100 mg in 5",
@@ -184,7 +187,7 @@ S = {
 }
 # Tablets, capsules or blood components: a strength per mL has no use, so the box is not shown.
 NO_LIQUID = """candesartan cladribine ethambutol everolimus lomustine metyrapone penicillamine primidone pyrazinamide temozolomide praziquantel
-pyrimethamine azathioprine tacrolimus levothyroxine acetazolamide flucytosine lamotrigine topiramate minocycline""".split()
+pyrimethamine azathioprine tacrolimus levothyroxine acetazolamide flucytosine lamotrigine topiramate minocycline primaquine sulfadiazine hydrochlorothiazide sulfadoxine-pyrimethamine""".split()
 
 
 def parse():

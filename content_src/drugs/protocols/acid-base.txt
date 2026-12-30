@@ -2,7 +2,7 @@ title: Acid-base disorders in neurocritical care
 group: Neurocritical care
 summary: A short method for reading the gas, the anion gap, and the causes that belong to neurology and neurosurgery.
 keywords: acid base, acidosis, alkalosis, anion gap, abg, blood gas, bicarbonate, lactate, hyperchloraemic, topiramate, winters formula, ketoacidosis
-drugs: sodium-bicarbonate, acetazolamide, topiramate, propofol, potassium-chloride
+drugs: sodium-bicarbonate, acetazolamide, topiramate, propofol, potassium-chloride, sodium-chloride-iv, plasma-lyte
 tool: aniongap
 ---
 Carbon dioxide controls the calibre of cerebral vessels, so a disturbance that changes PaCO2 changes intracranial pressure. A patient with metabolic acidosis breathes fast to lower PaCO2. If that patient is intubated and ventilated at ordinary settings, PaCO2 rises, pH falls and brain swelling can worsen within minutes.

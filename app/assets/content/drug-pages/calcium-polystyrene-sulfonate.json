@@ -1,0 +1,102 @@
+{
+ "summary": "This resin exchanges calcium for potassium in the bowel. It is cheap and widely stocked in India, but it works slowly and can damage the bowel. It has no place as emergency treatment on its own.",
+ "adult": [
+  {
+   "for": "Hyperkalaemia",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "15 g three or four times a day",
+      "Stop when potassium falls to 5 mmol/L"
+     ]
+    },
+    {
+     "route": "Rectal",
+     "lines": [
+      "30 g as a retention enema, held for about 9 hours if possible, then wash out the resin"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Hyperkalaemia",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "1 g/kg a day in divided doses",
+      "Maintenance: 0.5 g/kg a day in divided doses"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hyperkalaemia in the newborn",
+   "routes": [
+    {
+     "route": "Rectal only",
+     "lines": [
+      "0.5 to 1 g/kg a day, then wash out the resin"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Never give it by mouth to a newborn.",
+ "renal": [
+  "No dose change is needed."
+ ],
+ "hepatic": [
+  "No dose change is needed."
+ ],
+ "pregnancy": [
+  "It is not absorbed. Use it when it is needed."
+ ],
+ "lactation": [
+  "It is not absorbed. Use it when it is needed."
+ ],
+ "moa": "The resin releases calcium and holds potassium, mainly in the colon.",
+ "adverse": {
+  "common": [
+   "Constipation, nausea and poor appetite are common."
+  ],
+  "serious": [
+   "Bowel necrosis, perforation and obstruction can occur, more often with sorbitol.",
+   "Calcium can rise.",
+   "Potassium can fall too low."
+  ]
+ },
+ "interactions": [
+  "Do not give it with sorbitol, because of bowel necrosis.",
+  "It binds other medicines. Give them at least 3 hours before or after it, or 6 hours in gastroparesis.",
+  "It lowers the levels of levothyroxine and lithium.",
+  "Low potassium makes digoxin more toxic."
+ ],
+ "contra": [
+  "Do not give it when potassium is below 5 mmol/L.",
+  "Do not give it in high calcium, hyperparathyroidism, myeloma, sarcoidosis or metastatic cancer with high calcium.",
+  "Do not give it in obstructive bowel disease."
+ ],
+ "cautions": [
+  "Avoid it after surgery and with opioids until the bowels work."
+ ],
+ "admin": [
+  "Mix each gram with 3 to 4 mL of water or syrup. Do not use fruit juice, which contains potassium.",
+  "Sit the patient up, because the powder can be inhaled.",
+  "Give a laxative such as lactulose, not sorbitol."
+ ],
+ "monitor": [
+  "Check potassium and calcium daily.",
+  "Ask about the bowels, and stop it if there is severe constipation, pain or bleeding."
+ ],
+ "refs": [
+  "r10_resonium"
+ ],
+ "check": [
+  "The 9-hour retention time is from general UK product information"
+ ],
+ "boxed": []
+}

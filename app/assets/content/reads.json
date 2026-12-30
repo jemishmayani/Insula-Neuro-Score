@@ -219,7 +219,7 @@
 ["#/exam/t/ns-carotid-stenosis", "Neurosurgery", "Carotid endarterectomy: NASCET, ECST and timing", "Who benefits from endarterectomy, how stenosis is measured and how soon to operate.", 1],
 ["#/drugs/t/wernicke", "Headache, movement and general neurology", "Wernicke encephalopathy", "High-dose intravenous thiamine on suspicion, before glucose, in alcohol dependence, malnutrition and prolonged vomiting.", 2],
 ["#/exam/t/nl-hsv-encephalitis", "Neurology", "Herpes simplex encephalitis", "Clinical and investigation findings, early aciclovir, when to stop it, and autoimmune relapse.", 1],
-["#/drugs/t/hyperkalaemia", "Fluids and electrolytes", "Hyperkalaemia", "Protect the heart, move potassium into cells, then remove it, with the 2026 UK doses and the neurosurgical causes to look for.", 2],
+["#/drugs/t/hyperkalaemia", "Fluids and electrolytes", "Hyperkalaemia", "Protect the heart, move potassium into cells, then remove it, with the 2026 UK doses and the neurosurgical causes to look for.", 3],
 ["#/exam/t/ns-colloid-cyst", "Neurosurgery", "Colloid cyst of the third ventricle", "Which cysts can be watched, which can kill, and how they are removed.", 2],
 ["#/drugs/t/neurotoxic-poisoning", "Neurocritical care", "Neurotoxic snakebite and organophosphate poisoning", "Antivenom and the neostigmine trial for neuroparalytic snakebite in India, and rapid atropinisation in organophosphate poisoning.", 3],
 ["#/exam/t/nc-sah-early-icu", "Neuro critical care", "Aneurysmal SAH: early ICU care and rebleeding", "Preventing rebleeding, early aneurysm securing, blood pressure, hydrocephalus and nimodipine in the first days after aSAH.", 1],

@@ -2,7 +2,7 @@ title: Hypokalaemia: finding the cause and treating it
 group: Neurocritical care
 summary: Severity, ECG changes, the causes that matter in neurology and neurosurgery, and how to replace potassium.
 keywords: hypokalaemia, hypokalemia, low potassium, kcl, potassium, u wave, weakness, paralysis, renal tubular acidosis
-drugs: potassium-chloride, magnesium-sulfate
+drugs: potassium-chloride, magnesium-sulfate, spironolactone, hydrochlorothiazide
 ---
 A potassium below 3.5 mmol/L is common in neurocritical care, and mild falls cause no symptoms. Below about 2.5 mmol/L there is a risk of paralysis, rhabdomyolysis, ileus and ventricular arrhythmia. The danger comes earlier in patients with heart disease, a long QT interval, subarachnoid haemorrhage or digoxin treatment.
 

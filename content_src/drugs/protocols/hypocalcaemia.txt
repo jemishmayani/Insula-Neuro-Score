@@ -2,7 +2,7 @@ title: Hypocalcaemia
 group: Neurocritical care
 summary: A treatable cause of seizures and tetany, with the doses of IV calcium and what to check first.
 keywords: hypocalcaemia, hypocalcemia, low calcium, tetany, trousseau, chvostek, calcium gluconate, vitamin d, parathyroid, seizure
-drugs: calcium-gluconate, magnesium-sulfate, phenytoin, phenobarbital
+drugs: calcium-gluconate, magnesium-sulfate, phenytoin, phenobarbital, calcium-oral, cholecalciferol, calcitriol
 tool: calcium
 ---
 Low calcium makes nerves and muscles excitable. It causes tingling around the mouth and in the fingers, cramps, carpopedal spasm, laryngospasm and seizures, and it lengthens the QT interval. In India severe vitamin D deficiency is a common cause, and children can present with seizures. Seizures from low calcium do not stop with antiseizure drugs until calcium is given.
@@ -27,7 +27,7 @@ Table: Reading the results
 4. Start calcitriol or alfacalcidol early in hypoparathyroidism.
 
 # Mild and without symptoms
-Give oral calcium, replace vitamin D when it is deficient, and stop the drug responsible. Recheck within days.
+Give oral calcium, give cholecalciferol when vitamin D is deficient, and stop the drug responsible. Recheck within days.
 
 # Neurological points
 - Phenytoin, phenobarbital, carbamazepine and primidone speed the breakdown of vitamin D. Check bone health in long-term users.

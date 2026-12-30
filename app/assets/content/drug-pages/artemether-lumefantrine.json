@@ -1,0 +1,85 @@
+{
+ "summary": "Artemether-lumefantrine is an oral course for uncomplicated falciparum malaria, and completes treatment after IV artesunate. India's malaria policy uses it in the north-eastern states. It is not for severe malaria on its own, and must be taken with fatty food.",
+ "adult": [
+  {
+   "for": "Uncomplicated falciparum malaria, or after parenteral artesunate (35 kg and over)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "4 tablets at 0, 8, 24, 36, 48 and 60 hours (6 doses, 24 tablets)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Uncomplicated falciparum malaria, or after parenteral artesunate",
+   "routes": [
+    {
+     "route": "Oral, tablets for each of 6 doses at 0, 8, 24, 36, 48 and 60 hours",
+     "lines": [
+      "5 to under 15 kg: 1 tablet",
+      "15 to under 25 kg: 2 tablets",
+      "25 to under 35 kg: 3 tablets",
+      "35 kg and over: 4 tablets"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No change is needed in mild to moderate impairment. Take care in severe impairment."
+ ],
+ "hepatic": [
+  "No change is needed in mild to moderate impairment. Take care in severe impairment."
+ ],
+ "pregnancy": [
+  "The World Health Organization accepts it in all trimesters. India's 2013 policy advised quinine in the first trimester, so follow the current national advice."
+ ],
+ "lactation": [
+  "It can be used."
+ ],
+ "moa": "Artemether kills parasites quickly. Lumefantrine clears the rest over days.",
+ "adverse": {
+  "common": [
+   "Headache, dizziness, poor appetite, weakness and joint pain are common."
+  ],
+  "serious": [
+   "The QT interval can lengthen.",
+   "Allergic reactions can occur.",
+   "Haemolysis can appear weeks later."
+  ]
+ },
+ "interactions": [
+  "Carbamazepine, phenytoin, phenobarbital and rifampicin lower its levels and are contraindicated by the label.",
+  "Avoid other drugs that lengthen the QT interval, and quinine, unless there is no choice.",
+  "It can make hormonal contraception less effective."
+ ],
+ "contra": [
+  "Do not give it in allergy to either drug.",
+  "Do not give it with strong enzyme inducers such as carbamazepine, phenytoin or rifampicin."
+ ],
+ "cautions": [
+  "Avoid it with a long QT interval, low potassium or low magnesium."
+ ],
+ "admin": [
+  "Give it with milk or food that contains fat.",
+  "Repeat the dose if the patient vomits within 1 hour.",
+  "Tablets can be crushed in water."
+ ],
+ "monitor": [
+  "Repeat the blood film if fever goes on beyond 48 to 72 hours.",
+  "Do an ECG when there is a risk of a long QT interval."
+ ],
+ "refs": [
+  "r10_coartem",
+  "d07_nvbdcp2013"
+ ],
+ "check": [
+  "The advice for pregnancy has changed since 2013. Check the current Indian policy"
+ ],
+ "boxed": [],
+ "paeds_note": ""
+}

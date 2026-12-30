@@ -1,0 +1,67 @@
+{
+ "summary": "Oral urea makes the kidney excrete water, so it raises sodium in SIADH without strict fluid restriction. The European guideline lists it as second-line. It tastes bitter, and it is a powder that must be weighed or come in sachets.",
+ "adult": [
+  {
+   "for": "SIADH, when fluid restriction is not enough",
+   "routes": [
+    {
+     "route": "Oral or feeding tube",
+     "lines": [
+      "0.25 to 0.5 g/kg a day, once or in 2 doses",
+      "Often 15 to 30 g a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Use in children is for specialists only. No dose is given here.",
+ "renal": [
+  "It raises blood urea without harming the kidney. Avoid it in advanced kidney disease."
+ ],
+ "hepatic": [
+  "Avoid it in cirrhosis or hepatic encephalopathy, because it can raise ammonia."
+ ],
+ "pregnancy": [
+  "Data are lacking. Avoid it."
+ ],
+ "lactation": [
+  "Data are lacking."
+ ],
+ "moa": "The kidney excretes the urea, and it takes water with it. This raises plasma sodium.",
+ "adverse": {
+  "common": [
+   "A bitter taste, nausea and diarrhoea are common."
+  ],
+  "serious": [
+   "Sodium can rise too fast.",
+   "Dehydration can occur if the patient cannot drink."
+  ]
+ },
+ "interactions": [
+  "Do not combine it with tolvaptan, because sodium can rise too fast."
+ ],
+ "contra": [
+  "Do not give it in hypovolaemia or salt wasting.",
+  "Do not give it in severe liver or kidney failure."
+ ],
+ "cautions": [
+  "Do not use it for severe symptoms. Those need 3% saline."
+ ],
+ "admin": [
+  "Mix it in water or sweet juice, after a meal.",
+  "Use only a product made for people to swallow, not laboratory or fertiliser urea."
+ ],
+ "monitor": [
+  "Check sodium after 6 to 12 hours, then daily. Keep the rise within the usual limits.",
+  "A high blood urea is expected and does not mean kidney injury."
+ ],
+ "refs": [
+  "hypona"
+ ],
+ "check": [
+  "The 15 to 30 g range, the timing and the cautions are common practice",
+  "Pharmacy supply in India needs a local check"
+ ],
+ "paeds": [],
+ "boxed": []
+}

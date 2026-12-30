@@ -1,0 +1,94 @@
+{
+ "summary": "Pamidronate lowers calcium in cancer by stopping bone breakdown. Zoledronic acid works better and is given faster, but pamidronate is cheaper and can be given slowly. Rehydrate the patient first.",
+ "adult": [
+  {
+   "for": "Hypercalcaemia of cancer, corrected calcium 12 to 13.5 mg/dL (3 to 3.4 mmol/L)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "60 to 90 mg once over 2 to 24 hours",
+      "Repeat after at least 7 days if needed"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hypercalcaemia of cancer, corrected calcium above 13.5 mg/dL (3.4 mmol/L)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "90 mg once over 2 to 24 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Bone metastases or myeloma",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "90 mg every 3 to 4 weeks: over 2 hours in breast cancer, over 4 hours in myeloma"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "The label gives no dose for children. It is used by specialists in osteogenesis imperfecta.",
+ "renal": [
+  "It can damage the kidneys. Infuse over more than 2 hours in kidney impairment, and never give more than 90 mg at once.",
+  "Avoid it for bone metastases when kidney impairment is severe."
+ ],
+ "hepatic": [
+  "No change is needed in mild to moderate disease."
+ ],
+ "pregnancy": [
+  "It may harm the baby. Avoid it."
+ ],
+ "lactation": [
+  "Avoid it, because data are lacking."
+ ],
+ "moa": "It binds to bone and switches off osteoclasts.",
+ "adverse": {
+  "common": [
+   "Fever and aches occur in the first 2 days.",
+   "Redness and pain at the vein may occur."
+  ],
+  "serious": [
+   "Low calcium, phosphate, potassium and magnesium can follow.",
+   "Kidney injury can occur.",
+   "Osteonecrosis of the jaw and atypical thigh fractures can follow long use.",
+   "Eye inflammation can occur."
+  ]
+ },
+ "interactions": [
+  "Aminoglycosides add to low calcium.",
+  "NSAIDs and other nephrotoxic drugs add to kidney injury."
+ ],
+ "contra": [
+  "Do not give it in allergy to a bisphosphonate."
+ ],
+ "cautions": [
+  "Correct vitamin D deficiency first.",
+  "Get dental treatment done first when there is time."
+ ],
+ "admin": [
+  "For hypercalcaemia, dilute it in 1 L of 0.9% or 0.45% saline or 5% glucose.",
+  "Do not mix it with calcium-containing fluid such as Ringer's lactate."
+ ],
+ "monitor": [
+  "Check creatinine before each dose.",
+  "Check calcium, phosphate, magnesium and potassium for a week."
+ ],
+ "refs": [
+  "r10_pamidronate",
+  "p7_sfe_hyperca"
+ ],
+ "check": [
+  "UK guidance allows 30 to 90 mg at 20 mg an hour"
+ ],
+ "paeds": [],
+ "boxed": []
+}

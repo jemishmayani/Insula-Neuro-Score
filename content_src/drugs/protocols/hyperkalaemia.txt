@@ -2,7 +2,7 @@ title: Hyperkalaemia
 group: Neurocritical care
 summary: Protect the heart, move potassium into cells, then remove it, with the 2026 UK doses and the neurosurgical causes to look for.
 keywords: hyperkalaemia, hyperkalemia, high potassium, calcium gluconate, insulin dextrose, salbutamol, tented t wave, suxamethonium, dialysis
-drugs: calcium-gluconate, insulin-regular, glucose-iv, sodium-bicarbonate, suxamethonium, furosemide
+drugs: calcium-gluconate, insulin-regular, glucose-iv, sodium-bicarbonate, suxamethonium, furosemide, salbutamol, sodium-zirconium-cyclosilicate, calcium-polystyrene-sulfonate, calcium-chloride
 ---
 Hyperkalaemia kills through the heart, and the ECG can go from normal to arrest without warning. Severity is graded as mild (5.5 to 5.9 mmol/L), moderate (6.0 to 6.4) and severe (6.5 or more). [el_ukka_k] Do an ECG and repeat the sample on a blood gas analyser at once, but do not wait for the repeat when the ECG is abnormal. A haemolysed sample, a tight tourniquet, or a very high platelet or white cell count gives a false result.
 
@@ -14,7 +14,7 @@ Peaked T waves come first, followed by flat P waves, a long PR interval, a broad
 2. Protect the heart if the ECG is abnormal. Give 30 mL of 10% calcium gluconate IV over 10 minutes. In or near cardiac arrest, give 10 mL of 10% calcium chloride over 5 minutes. [el_ukka_k] Repeat the ECG, and repeat the dose after 5 to 10 minutes if changes persist. Calcium does not lower potassium, and its effect lasts under an hour.
 3. Move potassium into cells at 6.5 mmol/L or more. Give 10 units of soluble insulin with 25 g of glucose IV. Consider the same at 6.0 to 6.4. If glucose was below 7 mmol/L (126 mg/dL) before treatment, follow with 10% glucose at 50 mL/h for 5 hours. [el_ukka_k]
 4. Add nebulised salbutamol 10 to 20 mg. Never use it as the only treatment for severe hyperkalaemia. [el_ukka_k] Use the lower dose, or none, in ischaemic heart disease or tachyarrhythmia.
-5. Remove potassium. Sodium zirconium cyclosilicate 10 g three times a day for up to 72 hours is an option at 6.0 or more. Restore volume so that the kidney can work. Give furosemide only to a patient who is not dry.
+5. Remove potassium. Sodium zirconium cyclosilicate 10 g three times a day for up to 72 hours is an option at 6.0 or more. Calcium polystyrene sulfonate is cheaper but works slowly, over hours to days. Restore volume so that the kidney can work. Give furosemide only to a patient who is not dry.
 6. Call for dialysis early in kidney failure, or when potassium stays at 6.5 or more despite treatment.
 
 Sodium bicarbonate is not advised as routine treatment. [el_ukka_k] Consider it when there is also severe acidosis.
@@ -38,4 +38,4 @@ Hypoglycaemia is the commonest harm of treatment and can come hours later. It is
 
 ! Give calcium through a large, secure vein. Leakage causes tissue necrosis. Never mix it with bicarbonate or ceftriaxone in the same line.
 verify: The repeat interval for calcium, the lower salbutamol dose in heart disease and the time window for suxamethonium are standard teaching, and differ slightly between units.
-verify: Sodium zirconium cyclosilicate supply in India should be checked locally. Calcium polystyrene sulfonate is the older alternative and works slowly.
+verify: Sodium zirconium cyclosilicate supply in India should be checked locally.

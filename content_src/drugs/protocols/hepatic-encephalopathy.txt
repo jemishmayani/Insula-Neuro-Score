@@ -2,7 +2,7 @@ title: Hepatic encephalopathy
 group: Neurology
 summary: Grading it, finding the trigger, lactulose to two or three stools a day, and when to worry about brain swelling.
 keywords: hepatic encephalopathy, liver failure, cirrhosis, ammonia, asterixis, flap, lactulose, rifaximin, confusion
-drugs: lactulose, thiamine, glucose-iv, mannitol, hypertonic-saline
+drugs: lactulose, thiamine, glucose-iv, mannitol, hypertonic-saline, rifaximin, acetylcysteine
 ---
 Hepatic encephalopathy is brain dysfunction from liver failure or from blood bypassing the liver. In cirrhosis it is usually set off by something that can be corrected. In acute liver failure it is a different and more dangerous illness, because the brain swells.
 

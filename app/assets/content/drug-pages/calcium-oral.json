@@ -1,0 +1,77 @@
+{
+ "summary": "Oral calcium treats mild hypocalcaemia and protects bone during long steroid, antiseizure or bisphosphonate treatment. Labels show either the salt or the elemental calcium. Prescribe elemental calcium.",
+ "adult": [
+  {
+   "for": "Mild hypocalcaemia without symptoms",
+   "routes": [
+    {
+     "route": "Oral, as elemental calcium",
+     "lines": [
+      "UK emergency guidance: about 3.6 to 4 g a day in 2 doses at first",
+      "Then the lowest dose that holds the level"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Bone protection with steroids or bisphosphonates",
+   "routes": [
+    {
+     "route": "Oral, as elemental calcium",
+     "lines": [
+      "500 to 1000 mg a day with vitamin D, counting the calcium in food"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Dose by age and diet with vitamin D. The Indian Academy of Pediatrics gives intakes of 250 to 500 mg a day in infants and 600 to 800 mg a day from 1 to 18 years.",
+ "renal": [
+  "Use specialist advice in advanced kidney disease, because calcium and phosphate can deposit in vessels."
+ ],
+ "hepatic": [
+  "No dose change is needed."
+ ],
+ "pregnancy": [
+  "It is safe at usual doses, and is advised when the diet is low in calcium."
+ ],
+ "lactation": [
+  "It is safe at usual doses."
+ ],
+ "moa": "It raises the calcium available for absorption in the gut, with the help of vitamin D.",
+ "adverse": {
+  "common": [
+   "Constipation, bloating and nausea are common."
+  ],
+  "serious": [
+   "High calcium and kidney stones can occur, above all with vitamin D or thiazides."
+  ]
+ },
+ "interactions": [
+  "It blocks absorption of levothyroxine, iron, quinolones, tetracyclines and bisphosphonates. Leave a gap of 2 to 4 hours.",
+  "Phenytoin absorption can fall. Keep them apart.",
+  "Thiazides raise calcium."
+ ],
+ "contra": [
+  "Do not give it in hypercalcaemia or with calcium kidney stones."
+ ],
+ "cautions": [
+  "Give citrate, not carbonate, to a patient on acid suppression."
+ ],
+ "admin": [
+  "Give carbonate with food, in doses of 500 to 600 mg when possible."
+ ],
+ "monitor": [
+  "Check calcium within days in hypocalcaemia, and every few months in long treatment."
+ ],
+ "refs": [
+  "p7_sfe_hypoca",
+  "r10_iap_vitd"
+ ],
+ "check": [
+  "The bone protection dose is common practice",
+  "The Academy's intake figures come from its 2017 guideline"
+ ],
+ "paeds": [],
+ "boxed": []
+}

@@ -1,0 +1,83 @@
+{
+ "summary": "Calcitriol and alfacalcidol are vitamin D that does not need the kidney. They act within days, so they are used in hypoparathyroidism, after neck surgery and in kidney failure. Their main danger is high calcium.",
+ "adult": [
+  {
+   "for": "Hypoparathyroidism or severe hypocalcaemia",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Either drug: start 0.25 to 0.5 micrograms a day and adjust to the calcium level (UK emergency guidance)",
+      "Calcitriol: usual range 0.5 to 2 micrograms a day",
+      "Alfacalcidol (UK label): start 1 microgram a day, or 0.5 micrograms in older people; most respond to 1 to 3 micrograms a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Hypocalcaemia or rickets that needs active vitamin D (alfacalcidol, UK label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Newborn: 0.05 to 0.1 micrograms/kg a day",
+      "Under 20 kg: 0.05 micrograms/kg a day",
+      "20 kg and over: 1 microgram a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "Both work in kidney failure. Control phosphate first, and check calcium often."
+ ],
+ "hepatic": [
+  "Prefer calcitriol in severe liver disease, because alfacalcidol is activated in the liver."
+ ],
+ "pregnancy": [
+  "Use it only when it is needed, with close checks of calcium."
+ ],
+ "lactation": [
+  "It passes into milk. Check the baby's calcium."
+ ],
+ "moa": "Calcitriol acts directly on the gut, bone and kidney to raise calcium. Alfacalcidol is changed into calcitriol by the liver.",
+ "adverse": {
+  "common": [
+   "Raised calcium, thirst, nausea and constipation may occur."
+  ],
+  "serious": [
+   "Severe hypercalcaemia, kidney stones and kidney injury can occur."
+  ]
+ },
+ "interactions": [
+  "Thiazides and calcium supplements raise the risk of high calcium.",
+  "High calcium makes digoxin toxic.",
+  "Phenytoin, phenobarbital and carbamazepine lower the effect.",
+  "Bile acid binders reduce absorption."
+ ],
+ "contra": [
+  "Do not give it in hypercalcaemia or vitamin D toxicity."
+ ],
+ "cautions": [
+  "Some alfacalcidol capsules contain peanut or sesame oil. Ask about allergy."
+ ],
+ "admin": [
+  "Give it at the same time each day.",
+  "If calcium rises too high, stop it for about a week and restart at half the dose."
+ ],
+ "monitor": [
+  "Check calcium at least weekly while the dose is changing, then every 2 to 4 weeks, then every few months.",
+  "In hypoparathyroidism aim for a calcium at the lower end of normal, to protect the kidneys."
+ ],
+ "refs": [
+  "p7_sfe_hypoca",
+  "r10_onealpha"
+ ],
+ "check": [
+  "The calcitriol range of 0.5 to 2 micrograms is the standard US range and was not re-read for this version"
+ ],
+ "boxed": [],
+ "paeds_note": ""
+}

@@ -2,7 +2,7 @@ title: Intravenous fluids in brain and spine patients
 group: Neurocritical care
 summary: Which fluid to give, how much, and which fluids to avoid when the brain is injured, with the contents of the common bags.
 keywords: fluid, fluids, iv fluids, intravenous, crystalloid, colloid, normal saline, ringer lactate, balanced, plasmalyte, maintenance, resuscitation, dns, albumin, starch, hypotonic
-drugs: glucose-iv, albumin, hypertonic-saline, potassium-chloride
+drugs: glucose-iv, albumin, hypertonic-saline, potassium-chloride, sodium-chloride-iv, ringers-lactate, plasma-lyte
 tool: maintenance
 ---
 Water crosses the blood-brain barrier freely and sodium does not. The brain therefore swells when plasma tonicity falls, whatever the volume given. Two rules follow. Keep the patient normovolaemic, and do not give a hypotonic fluid to an injured brain. Running a patient dry does not treat brain swelling, and it lowers perfusion pressure.
@@ -43,4 +43,4 @@ Give 20 to 25 mL/kg a day to patients who are older or frail, who have kidney or
 Check the fluid balance and weight daily, and sodium, potassium, chloride, creatinine and glucose at least daily while fluids run. Check sodium every 4 to 6 hours when it is moving. No single number shows volume status. Use the trend in pulse, pressure, urine output and lactate, with bedside echocardiography or the response to a leg raise when in doubt.
 
 ! Do not add potassium to a bag that is being run fast for shock.
-verify: The daily requirements and bolus advice are from the National Institute for Health and Care Excellence guideline CG174. Its current text was not re-read for this version.
+verify: The lower figure of 20 to 25 mL/kg for frail patients is from the same guideline, but was not re-read for this version.

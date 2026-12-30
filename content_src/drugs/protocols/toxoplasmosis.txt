@@ -2,7 +2,7 @@ title: Cerebral toxoplasmosis in HIV
 group: Infection
 summary: Ring-enhancing lesions with a low CD4 count: treat first, rescan at two weeks, and biopsy if there is no response.
 keywords: toxoplasmosis, toxoplasma, hiv, aids, ring enhancing, cotrimoxazole, pyrimethamine, sulfadiazine, lymphoma, cd4
-drugs: co-trimoxazole, pyrimethamine, leucovorin, clindamycin, levetiracetam, dexamethasone
+drugs: co-trimoxazole, pyrimethamine, leucovorin, clindamycin, levetiracetam, dexamethasone, sulfadiazine
 ---
 Toxoplasma encephalitis is reactivation of an old infection when the CD4 count is low, usually below 100 and most often below 50 cells/mm3. It presents over days to weeks with headache, confusion, fever, a focal deficit or seizures. It is one of the few causes of multiple brain lesions that can be diagnosed by the response to treatment.
 

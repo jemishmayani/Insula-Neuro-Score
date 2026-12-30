@@ -9,6 +9,11 @@ The app is **not clinically ready** in any version listed here; see [docs/MEDICA
 - **Fluids and electrolytes: 10 new protocols.** Choosing IV fluids for brain and spine patients, fluids and sodium in children, high sodium, low potassium, high potassium, low calcium, high calcium, refeeding, acid-base disorders, and blood glucose in the injured brain.
 - **Hyponatraemia** now also covers treating SIADH without severe symptoms, treating salt wasting, and spotting overcorrection.
 - **Four calculators:** maintenance fluid by weight, free water deficit, albumin-adjusted calcium, and anion gap with expected PaCO2. What you type is not stored.
+- **22 drug pages**, for the medicines and fluids these protocols name, each with doses, cautions, monitoring and the dose calculator:
+  - Potassium: salbutamol, sodium zirconium cyclosilicate, calcium polystyrene sulfonate, calcium chloride, spironolactone, hydrochlorothiazide.
+  - Calcium: oral calcium, cholecalciferol, calcitriol and alfacalcidol, pamidronate, calcitonin.
+  - Fluids: sodium chloride 0.9% and 0.45%, Ringer's lactate, Plasma-Lyte 148. Low sodium: oral urea.
+  - Infection and liver: sulfadiazine, artemether-lumefantrine, sulfadoxine-pyrimethamine, primaquine, quinine, rifaximin, acetylcysteine.
 - **17 new condition protocols:**
   - Stroke: PRES and reversible cerebral vasoconstriction.
   - Seizures: first seizure in an adult, and eclampsia.

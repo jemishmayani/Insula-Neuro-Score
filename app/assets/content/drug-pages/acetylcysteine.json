@@ -1,0 +1,110 @@
+{
+ "summary": "Acetylcysteine prevents liver failure after paracetamol overdose, and still helps when given late. It also raised survival without transplant in early acute liver failure from other causes. The commonest problem is a flushing, wheezing reaction during the first bag.",
+ "adult": [
+  {
+   "for": "Paracetamol overdose (three-bag regimen, 300 mg/kg over 21 hours)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "First: 150 mg/kg (maximum 15 g) over 1 hour, in 200 mL",
+      "Second: 50 mg/kg (maximum 5 g) over 4 hours, in 500 mL",
+      "Third: 100 mg/kg (maximum 10 g) over 16 hours, in 1000 mL",
+      "These maximums are for a weight of 100 kg or more"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Acute liver failure not due to paracetamol, coma grade 1 or 2 (specialist)",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "First: 150 mg/kg over 1 hour",
+      "Then 12.5 mg/kg an hour for 4 hours",
+      "Then 6.25 mg/kg an hour for 67 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Paracetamol overdose, 21 to 40 kg",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "First: 150 mg/kg over 1 hour, in 100 mL",
+      "Second: 50 mg/kg over 4 hours, in 250 mL",
+      "Third: 100 mg/kg over 16 hours, in 500 mL"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Paracetamol overdose, 5 to 20 kg",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "First: 150 mg/kg over 1 hour, in 3 mL/kg",
+      "Second: 50 mg/kg over 4 hours, in 7 mL/kg",
+      "Third: 100 mg/kg over 16 hours, in 14 mL/kg"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No dose change is needed."
+ ],
+ "hepatic": [
+  "No change is needed."
+ ],
+ "pregnancy": [
+  "Give it without delay. Paracetamol overdose is the greater danger to mother and baby."
+ ],
+ "lactation": [
+  "It can be used."
+ ],
+ "moa": "It rebuilds glutathione, which makes the toxic product of paracetamol harmless. It may also improve blood flow in the liver.",
+ "adverse": {
+  "common": [
+   "Nausea, vomiting, flushing and itching are common, mostly in the first 2 hours."
+  ],
+  "serious": [
+   "Anaphylactoid reactions with wheeze and low pressure can occur.",
+   "In children, too much diluent has caused low sodium and seizures."
+  ]
+ },
+ "interactions": [
+  "Activated charcoal binds oral acetylcysteine, but not the IV form."
+ ],
+ "contra": [
+  "There is no absolute contraindication in paracetamol poisoning. An earlier reaction is not a reason to withhold it."
+ ],
+ "cautions": [
+  "Reactions are more common in asthma. Give the first bag slowly."
+ ],
+ "admin": [
+  "Dilute it in 5% glucose, 0.45% saline or water for injection. In a patient with brain swelling, discuss the choice and volume with intensive care.",
+  "If a reaction occurs, stop the infusion, treat it, and restart at half the rate."
+ ],
+ "monitor": [
+  "Check paracetamol level, INR, liver tests, creatinine, glucose and pH before it starts and near the end.",
+  "Go on with the third bag if the INR or liver enzymes are still getting worse.",
+  "Watch sodium in children."
+ ],
+ "refs": [
+  "r10_acetadote",
+  "r10_lee2009"
+ ],
+ "check": [
+  "Two-bag and shorter regimens are used in some countries. Follow your poisons centre",
+  "The regimen for other causes of liver failure is from the 2009 trial"
+ ],
+ "boxed": [],
+ "paeds_note": ""
+}

@@ -1,0 +1,89 @@
+{
+ "summary": "Sodium zirconium cyclosilicate traps potassium in the gut in exchange for sodium. It starts to work within about an hour, faster than the older resins. It adds to emergency treatment for hyperkalaemia, but it does not replace calcium, insulin or dialysis.",
+ "adult": [
+  {
+   "for": "Acute hyperkalaemia",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 g three times a day for up to 48 hours (US label)",
+      "Up to 72 hours in UK guidance"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Maintenance",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 g once a day, adjusted weekly in steps of 5 g",
+      "Range: 5 g every other day to 15 g once a day (US); no more than 10 g a day (EU)"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Long-term haemodialysis",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "5 g once a day on days without dialysis"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Safety and effect in children have not been established.",
+ "renal": [
+  "No dose change is needed. It is given to dialysis patients on days without dialysis."
+ ],
+ "hepatic": [
+  "No dose change is needed."
+ ],
+ "pregnancy": [
+  "It is not absorbed, so no effect on the baby is expected."
+ ],
+ "lactation": [
+  "It is not absorbed, so it can be used."
+ ],
+ "moa": "It is an inorganic crystal that swaps sodium and hydrogen for potassium along the whole gut, so potassium leaves in the stool.",
+ "adverse": {
+  "common": [
+   "Oedema can occur, more often at 15 g a day."
+  ],
+  "serious": [
+   "Potassium can fall too low.",
+   "Fluid overload can occur in heart failure, because each 10 g holds about 800 mg of sodium."
+  ]
+ },
+ "interactions": [
+  "It raises the pH of the stomach for a short time. Give other oral medicines 2 hours before or after it."
+ ],
+ "contra": [
+  "Avoid it in severe constipation, bowel obstruction or impaction."
+ ],
+ "cautions": [
+  "Take care in heart failure and other states with sodium overload.",
+  "It shows on abdominal X-rays."
+ ],
+ "admin": [
+  "Stir the sachet into about 45 mL of water and drink it at once. It does not dissolve."
+ ],
+ "monitor": [
+  "Check potassium daily in acute treatment and a week after each change of dose.",
+  "Watch weight and oedema."
+ ],
+ "refs": [
+  "r10_lokelma",
+  "el_ukka_k"
+ ],
+ "check": [
+  "Supply and price in India need a local check"
+ ],
+ "paeds": [],
+ "boxed": []
+}
