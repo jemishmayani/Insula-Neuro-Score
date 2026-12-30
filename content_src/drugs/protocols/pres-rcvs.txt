@@ -1,0 +1,38 @@
+title: PRES and reversible cerebral vasoconstriction
+group: Stroke
+summary: Two related and mostly reversible syndromes: seizures and visual loss with high pressure, and repeated thunderclap headache.
+keywords: pres, rcvs, posterior reversible encephalopathy, reversible cerebral vasoconstriction, thunderclap, hypertensive encephalopathy, tacrolimus, cortical blindness
+drugs: labetalol, nicardipine, nimodipine, levetiracetam, magnesium-sulfate, tacrolimus
+---
+Posterior reversible encephalopathy syndrome (PRES) is brain oedema from leaking vessels. Reversible cerebral vasoconstriction syndrome (RCVS) is widespread, temporary narrowing of the cerebral arteries. They share triggers and can occur together, especially after childbirth. Most patients recover, but both can cause haemorrhage and infarction, and both are missed when the first scan is normal.
+
+Table: Telling them apart [p7_fugate2015,p7_ducros2012]
+| | PRES | RCVS |
+| Onset | Hours to days | Seconds; repeated over 1 to 2 weeks |
+| Headache | Dull, or none | Thunderclap |
+| Seizures | Common, often the first sign | Uncommon |
+| Vision | Blurring, field loss, cortical blindness | Usually normal |
+| Imaging | Oedema, mainly parietal and occipital, on MRI FLAIR | Beaded arteries on angiography |
+| Triggers | Severe hypertension, eclampsia, kidney failure, tacrolimus, ciclosporin, chemotherapy, sepsis | Childbirth, nasal decongestants, triptans, SSRIs, cannabis, sex, exertion |
+
+# First steps
+1. A first thunderclap headache is a subarachnoid haemorrhage until excluded. Do a CT and CT angiography, then a lumbar puncture where it is indicated.
+2. Do MRI with FLAIR, diffusion, susceptibility and venography. Venous thrombosis is a close mimic of both, and is common after childbirth.
+3. Check blood pressure, kidney function, magnesium, pregnancy status and drug levels.
+
+# Treating PRES
+Remove the cause. This matters more than any drug.
+- Lower severe hypertension smoothly with an IV infusion, such as labetalol or nicardipine. Aim for a fall of up to about 25% in the first hours. Avoid sudden drops, because the brain has lost its autoregulation. [p7_fugate2015]
+- Stop or change the immunosuppressant or chemotherapy, with the team that prescribed it.
+- Treat seizures, and correct low magnesium. Long-term antiseizure treatment is not usually needed once the oedema has gone.
+- In pregnancy, or up to 6 weeks after delivery, treat as eclampsia with magnesium sulfate.
+- Watch the posterior fossa. Severe swelling there can cause hydrocephalus and may need surgery.
+
+# Treating RCVS
+Stop the vasoactive drug, and advise rest from exertion, straining and sex for some weeks. Give analgesia without triptans or ergots. Nimodipine may reduce the headaches, but it has not been shown to prevent stroke. [p7_ducros2012] Avoid lowering the blood pressure too far.
+
+! Do not give steroids for presumed vasculitis in a patient with thunderclap headache. In RCVS, steroids are linked with a worse outcome. [p7_singhal2016]
+
+# Is it vasculitis?
+Primary angiitis of the brain has a slow, dull headache, abnormal CSF and infarcts of different ages. In RCVS the CSF is normal or nearly so, and the arteries return to normal within about 12 weeks. Repeat the angiogram at that time to prove it.
+verify: The blood pressure figure for PRES comes from expert practice. No trial has tested a target.

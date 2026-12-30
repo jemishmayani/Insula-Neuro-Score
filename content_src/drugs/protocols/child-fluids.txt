@@ -1,0 +1,52 @@
+title: Fluids and sodium in children
+group: Neurocritical care
+summary: Maintenance by weight, why the fluid must be isotonic, when to restrict, and what to do for a symptomatic low sodium.
+keywords: child, children, paediatric, pediatric, infant, neonate, newborn, maintenance fluid, holliday segar, 4-2-1, hyponatraemia, dehydration, bolus
+drugs: glucose-iv, hypertonic-saline, potassium-chloride
+tool: maintenance
+---
+A child in hospital with a head injury, meningitis, a brain tumour or a recent operation releases vasopressin and holds on to water. Hypotonic maintenance fluid in such a child has caused fatal brain swelling. The fluid must therefore be isotonic, and the volume is often less than the textbook figure.
+
+# Routine maintenance after the newborn period
+Table: Holliday-Segar volumes [p7_nice_ng29]
+| Weight | Per day | Per hour |
+| First 10 kg | 100 mL/kg | 4 mL/kg |
+| Next 10 kg | 50 mL/kg | 2 mL/kg |
+| Each kg above 20 | 20 mL/kg | 1 mL/kg |
+Note: Example: 25 kg needs 1000 + 500 + 100 = 1600 mL a day, about 65 mL an hour. Teenagers rarely need more than 2000 mL (girls) or 2500 mL (boys).
+
+Use an isotonic crystalloid with sodium of 131 to 154 mmol/L. [p7_nice_ng29] The American Academy of Pediatrics also advises isotonic fluid from 28 days to 18 years, with suitable potassium and glucose. [p7_aap2018] In practice this is often 5% glucose in 0.9% saline, with 20 mmol/L of potassium once the child passes urine.
+
+# When to restrict
+If water retention from vasopressin is likely, give 50 to 80% of the routine volume. [p7_nice_ng29] That includes meningitis, encephalitis, head injury, neurosurgery and pneumonia. Do not restrict a child who is hypovolaemic or who has salt wasting. Treat low volume first.
+
+Check electrolytes and glucose when you start, and at least every 24 hours. Weigh the child daily.
+
+# Shock
+Give 10 mL/kg of glucose-free isotonic crystalloid in less than 10 minutes, and reassess after each bolus. [p7_nice_ng29] Call for help early if 40 mL/kg or more is needed. In head injury, hypotension does more harm than the fluid.
+
+# Symptomatic hyponatraemia
+A seizure or drowsiness with a low sodium needs treatment at once: [p7_nice_ng29]
+1. Give 2 mL/kg, up to 100 mL, of 2.7% or 3% saline over 10 to 15 minutes.
+2. Repeat up to twice more if symptoms continue, checking sodium each time.
+3. Stop hypotonic fluid, and measure sodium at least hourly until the child improves.
+4. After that, do not let sodium rise by more than 12 mmol/L in 24 hours.
+
+A dose of 2 mL/kg raises sodium by roughly 1.5 to 2 mmol/L.
+
+# Hypernatraemia
+Replace the fluid deficit over 48 hours, with isotonic fluid at first, and keep the fall below 12 mmol/L in 24 hours. [p7_nice_ng29] Children are the group in whom rapid correction has caused seizures. [p7_seay2020]
+
+# Term newborns
+Table: Starting volumes for a term baby [p7_nice_ng29]
+| Day of life | mL/kg a day |
+| 1 | 50 to 60 |
+| 2 | 70 to 80 |
+| 3 | 80 to 100 |
+| 4 | 100 to 120 |
+| 5 to 28 | 120 to 150 |
+
+Use isotonic fluid with 5 to 10% glucose. Preterm babies need a neonatal plan.
+
+! Never use 5% glucose alone, or 0.18% or 0.45% saline, as maintenance for a child with a brain illness.
+verify: The figures are from the National Institute for Health and Care Excellence guideline NG29. Its current text was not re-read for this version, so check it before use.

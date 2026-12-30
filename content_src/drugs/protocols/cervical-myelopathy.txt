@@ -1,0 +1,43 @@
+title: Degenerative cervical myelopathy
+group: Spine
+summary: Recognising early cord compression, who needs surgery, and what to tell a patient who is waiting.
+keywords: myelopathy, cervical, spondylosis, cord compression, opll, clumsy hands, hoffmann, acdf, laminoplasty, neck
+drugs: pregabalin, baclofen
+---
+Degenerative cervical myelopathy is the commonest cause of cord dysfunction in adults. Discs, bony spurs and ossified ligament narrow the canal slowly. The diagnosis is often made years late, after treatment for carpal tunnel syndrome or old age. Function already lost may not come back, so early recognition is the treatment that matters most.
+
+# Suspect it
+Ask about clumsy hands with buttons, keys, writing or a phone, unsteady walking, numb hands, and urgency. Neck pain is often absent. Look for:
+- Brisk reflexes below the level, with a reduced reflex at the level.
+- Hoffmann sign, inverted supinator jerk, clonus and an extensor plantar response.
+- Difficulty with tandem walking, and a slow grip and release (normally at least 20 in 10 seconds).
+- Wasting of the small hand muscles.
+
+A normal examination does not exclude it. Lhermitte sign may be present.
+
+# Tests
+MRI of the cervical spine is the test. Add flexion and extension X-rays when instability is possible, and CT when ossification of the posterior longitudinal ligament is suspected, as is common in Asian patients. Look at the whole spine, because lumbar stenosis often coexists. Consider vitamin B12 deficiency, copper deficiency, multiple sclerosis and motor neurone disease when the picture does not fit.
+
+# Treatment
+Score every patient with the modified Japanese Orthopaedic Association (mJOA) scale. The result sets the plan.
+
+Table: AO Spine guideline, 2017 [p7_aospine_dcm]
+| Severity | mJOA | Advice |
+| Severe | 0 to 11 | Surgery |
+| Moderate | 12 to 14 | Surgery |
+| Mild | 15 to 17 | Surgery, or supervised rehabilitation with surgery if it gets worse |
+| Compression without symptoms | 18 | No surgery; explain and follow up |
+Note: With compression and a radiculopathy but no myelopathy, the risk of myelopathy is higher. Offer surgery or close follow-up.
+
+Refer all patients with signs of myelopathy to a spinal surgeon promptly. Refer urgently if walking, hand function or bladder control is getting worse over days to weeks.
+
+Surgery stops progression in most patients, and many improve, mainly in the first 6 to 12 months. The approach depends on the number of levels, the alignment and the site of compression. C5 weakness and swallowing difficulty are the complications to mention.
+
+# While waiting
+- No neck manipulation or traction.
+- Avoid contact sport and falls. A minor fall can cause central cord syndrome.
+- Warn the anaesthetist before any operation. Keep the neck neutral at intubation and support the blood pressure.
+- Treat neuropathic pain and spasticity, and start physiotherapy for balance.
+
+! A patient with cervical stenosis who falls and has new arm weakness has a spinal cord injury, even if the X-ray shows no fracture.
+verify: The grip and release figure and the advice for patients who are waiting are standard teaching.

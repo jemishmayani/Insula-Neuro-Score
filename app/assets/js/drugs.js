@@ -267,6 +267,59 @@
         return h + '<p class="field-help">Ideal values from concentration; not a dose recommendation.</p>';
       }
     },
+    maintenance: {
+      title: "Maintenance fluid by weight", sub: "Daily and hourly volume for a child (Holliday-Segar, 4-2-1) or an adult, with the restricted range.", drugs: ["glucose-iv"],
+      html: function () { return '<div class="drug-tool-grid">' + sel("mf-who", [{ id: "child", label: "Child, over 28 days" }, { id: "adult", label: "Adult" }], "Patient") + inp("mf-wt", "Weight", "kg", "e.g. 25") + "</div>"; },
+      run: function () {
+        var w = num("mf-wt"), child = (document.getElementById("mf-who") || {}).value !== "adult", R = Math.round;
+        if (!(w > 0) || w > 300) return "";
+        if (!child) return "<ul><li><b>Usual (25 to 30 mL/kg):</b> " + R(25 * w) + " to " + R(30 * w) + " mL a day, about " + R(25 * w / 24) + " to " + R(30 * w / 24) + " mL/h</li><li><b>Older, frail, heart or kidney failure (20 to 25 mL/kg):</b> " + R(20 * w) + " to " + R(25 * w) + " mL a day</li></ul>" +
+          '<p class="field-help">Use an isotonic fluid when the brain is injured. In obesity use ideal weight. Count drug diluents and feeds.</p>';
+        var d = Math.min(w, 10) * 100 + Math.max(0, Math.min(w, 20) - 10) * 50 + Math.max(0, w - 20) * 20;
+        return "<ul><li><b>Routine:</b> " + R(d) + " mL a day, about " + R(d / 24) + " mL/h</li><li><b>Restricted to 50 to 80%:</b> " + R(d * 0.5) + " to " + R(d * 0.8) + " mL a day, about " + R(d * 0.5 / 24) + " to " + R(d * 0.8 / 24) + " mL/h</li></ul>" +
+          '<p class="field-help">' + (d > 2000 ? "Rarely more than 2000 mL (girls) or 2500 mL (boys) a day. " : "") + "Isotonic fluid. Not for newborns.</p>";
+      }
+    },
+    waterdeficit: {
+      title: "Free water deficit", sub: "Water needed to bring a high sodium to 140 mmol/L, and what 1 L of fluid is expected to do.", drugs: ["desmopressin", "glucose-iv"],
+      html: function () { return '<div class="drug-tool-grid">' + sel("wd-who", [{ id: "0.6", label: "Man, or child" }, { id: "0.5", label: "Woman, or older man" }, { id: "0.45", label: "Older woman" }], "Patient") + inp("wd-wt", "Weight", "kg", "e.g. 60") + inp("wd-na", "Sodium", "mmol/L", "e.g. 160") + "</div>"; },
+      run: function () {
+        var w = num("wd-wt"), na = num("wd-na"), f = parseFloat((document.getElementById("wd-who") || {}).value);
+        if (!(w > 0) || !(na > 0) || !f) return "";
+        if (na <= 145) return '<p class="field-help">For a sodium above 145 mmol/L.</p>';
+        if (na > 220) return '<p class="field-help">Check the sodium value.</p>';
+        var tbw = f * w, need = tbw * (na / 140 - 1), days = Math.max(1, Math.ceil((na - 140) / 10));
+        return "<ul><li><b>Water deficit:</b> " + need.toFixed(1) + " L</li><li><b>1 L of 5% glucose or water</b> lowers sodium by about " + (na / (tbw + 1)).toFixed(1) + " mmol/L</li><li><b>1 L of 0.45% saline</b> lowers it by about " + ((na - 77) / (tbw + 1)).toFixed(1) + " mmol/L</li>" +
+          "<li><b>At 10 mmol/L a day:</b> at least " + days + (days === 1 ? " day" : " days") + "</li></ul>" +
+          '<p class="field-help">An estimate that leaves out continuing losses: add them. Measure sodium every 4 to 6 hours and recalculate. Not for a sodium held high on purpose.</p>';
+      }
+    },
+    calcium: {
+      title: "Albumin-adjusted calcium", sub: "Adjust total calcium for a low or high albumin, in mg/dL or mmol/L.", drugs: ["calcium-gluconate"],
+      html: function () { return '<div class="drug-tool-grid">' + sel("ca-unit", [{ id: "mg", label: "mg/dL" }, { id: "mmol", label: "mmol/L" }], "Calcium unit") + inp("ca-tot", "Total calcium", "", "e.g. 7.2") + inp("ca-alb", "Albumin", "g/L", "e.g. 28") + "</div>"; },
+      run: function () {
+        var c = num("ca-tot"), al = num("ca-alb"), mg = (document.getElementById("ca-unit") || {}).value !== "mmol";
+        if (!(c > 0) || !(al > 0)) return "";
+        if (mg ? c > 25 || c < 3 : c > 6 || c < 0.7) return '<p class="field-help">Check the unit: ' + fmt(c) + (mg ? " mg/dL" : " mmol/L") + " is outside the possible range.</p>";
+        if (al <= 7) al *= 10;   // typed in g/dL
+        var mm = (mg ? c / 4.008 : c) + 0.02 * (40 - al);
+        return "<ul><li><b>Adjusted calcium:</b> " + mm.toFixed(2) + " mmol/L (" + (mm * 4.008).toFixed(1) + " mg/dL)</li></ul>" +
+          '<p class="field-help">Adds 0.02 mmol/L (0.8 mg/dL for each 1 g/dL) for each g/L that albumin is below 40. Unreliable in critical illness: measure ionised calcium.</p>';
+      }
+    },
+    aniongap: {
+      title: "Anion gap and expected PaCO2", sub: "Anion gap adjusted for albumin, and whether breathing matches a metabolic acidosis.", drugs: ["sodium-bicarbonate"],
+      html: function () { return '<div class="drug-tool-grid">' + inp("ag-na", "Sodium", "mmol/L", "e.g. 140") + inp("ag-cl", "Chloride", "mmol/L", "e.g. 104") + inp("ag-bi", "Bicarbonate", "mmol/L", "e.g. 12") + inp("ag-alb", "Albumin, optional", "g/L", "e.g. 28") + "</div>"; },
+      run: function () {
+        var na = num("ag-na"), cl = num("ag-cl"), b = num("ag-bi"), al = num("ag-alb");
+        if (!(na > 0) || !(cl > 0) || !(b > 0)) return "";
+        if (al > 0 && al <= 7) al *= 10;   // typed in g/dL
+        var g = na - cl - b, e = 1.5 * b + 8;
+        return "<ul><li><b>Anion gap:</b> " + (Math.round(g * 10) / 10) + " mmol/L</li>" + (al > 0 ? "<li><b>Adjusted for albumin:</b> " + (Math.round((g + 0.25 * (40 - al)) * 10) / 10) + " mmol/L</li>" : "") +
+          (b < 22 ? "<li><b>Expected PaCO2 in metabolic acidosis:</b> " + Math.round(e - 2) + " to " + Math.round(e + 2) + " mmHg</li>" : "") + "</ul>" +
+          '<p class="field-help">Without potassium. About 8 to 12 mmol/L is normal in most laboratories. A PaCO2 above the expected range means ventilation is failing too.</p>';
+      }
+    },
     phenytoin: {
       title: "Albumin-corrected phenytoin (estimate)", sub: "Estimate the total phenytoin level at normal albumin (Winter–Tozer and revised).", drugs: ["phenytoin", "fosphenytoin"],
       html: function () { return '<div class="drug-tool-grid">' + inp("ph-level", "Measured total phenytoin", "mg/L", "e.g. 8") + inp("ph-alb", "Albumin", "g/L", "e.g. 25") + "</div>"; },

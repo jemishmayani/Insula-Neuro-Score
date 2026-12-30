@@ -1,0 +1,41 @@
+title: Hypokalaemia: finding the cause and treating it
+group: Neurocritical care
+summary: Severity, ECG changes, the causes that matter in neurology and neurosurgery, and how to replace potassium.
+keywords: hypokalaemia, hypokalemia, low potassium, kcl, potassium, u wave, weakness, paralysis, renal tubular acidosis
+drugs: potassium-chloride, magnesium-sulfate
+---
+A potassium below 3.5 mmol/L is common in neurocritical care, and mild falls cause no symptoms. Below about 2.5 mmol/L there is a risk of paralysis, rhabdomyolysis, ileus and ventricular arrhythmia. The danger comes earlier in patients with heart disease, a long QT interval, subarachnoid haemorrhage or digoxin treatment.
+
+Table: Severity [p7_gennari1998,el_kcl_uk]
+| Potassium (mmol/L) | Usual findings | Route |
+| 3.0 to 3.4 | Often none | Oral |
+| 2.5 to 2.9 | Weakness, cramps, constipation | Oral; IV if symptoms, ECG changes or no enteral route |
+| Below 2.5 | Paralysis, arrhythmia, rhabdomyolysis | IV with ECG monitoring, plus oral |
+
+# ECG
+Look for flat T waves, ST depression, prominent U waves and a QT interval that seems long because T and U merge. Changes correlate poorly with the level. Their absence does not make a very low level safe.
+
+# Causes
+- Shift into cells: insulin, salbutamol, adrenaline, noradrenaline, alkalosis, barbiturate coma, cooling, and the surge of catecholamines after head injury. Total body potassium is normal, so replacement can overshoot when the shift ends.
+- Loss from the gut: diarrhoea, and vomiting or gastric drainage, which waste potassium in the urine through alkalosis.
+- Loss from the kidney: mannitol, furosemide, thiazides, high-dose steroids, amphotericin, low magnesium, renal tubular acidosis and hyperaldosteronism.
+- Poor intake and refeeding.
+
+A spot urine potassium separates these. Below about 1.5 mmol per mmol of creatinine, the kidney is holding on to potassium. A higher value means that it is losing it. Check bicarbonate as well. A low bicarbonate with a high urine potassium suggests renal tubular acidosis, which often presents in India as sudden paralysis.
+
+# The weak patient with a low potassium
+Acute flaccid weakness with a low potassium can look like Guillain-Barré syndrome. Reflexes are reduced in both, but sensation, sphincters and the face are usually spared in hypokalaemic paralysis. Measure potassium, thyroid function, bicarbonate and creatine kinase before planning immunoglobulin.
+
+# Replacing it
+A fall of 0.3 mmol/L is a deficit of about 100 mmol, when it is caused by loss and not by a shift. [p7_gennari1998] The deficit is therefore large and takes days to replace.
+
+1. Oral potassium chloride 40 to 100 mmol a day, no more than 20 mmol a dose. [el_kcl_oral]
+2. IV potassium chloride at up to 10 mmol/h, at no more than 40 mmol/L in a peripheral vein. [el_kcl_premix,el_kcl_uk]
+3. Up to 20 mmol/h only with continuous ECG monitoring. Faster rates are for a level below 2 mmol/L with ECG changes. [el_kcl_premix,el_kcl_uk]
+4. Mix it in saline. Glucose releases insulin and can lower potassium further.
+5. Correct magnesium at the same time. Potassium will not stay up while magnesium is low.
+6. Recheck 1 to 2 hours after an IV course, and at least daily.
+
+! Never give potassium chloride as a bolus or from an undiluted ampoule. In kidney failure, halve the dose and recheck early.
+verify: Halving the dose in kidney failure is common practice, not a figure from a cited guideline.
+verify: The urine potassium cut-off is a guide and is unreliable in advanced kidney disease.

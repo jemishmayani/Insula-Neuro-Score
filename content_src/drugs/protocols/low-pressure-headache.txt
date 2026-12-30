@@ -1,0 +1,41 @@
+title: Low-pressure headache: spontaneous leak and after lumbar puncture
+group: Headache
+summary: Headache on standing: when to scan, when to patch, and why the subdural collections should not be drained first.
+keywords: intracranial hypotension, sih, csf leak, orthostatic headache, post dural puncture headache, pdph, blood patch, caffeine, brain sag, lumbar puncture
+drugs: paracetamol
+---
+A headache that starts within minutes of standing and eases on lying down is caused by low CSF volume. The leak may follow a lumbar puncture, epidural or spinal surgery, or may be spontaneous, from a tear in the spinal dura or a fistula between CSF and a vein. The postural pattern fades with time, so ask what the headache was like in the first week.
+
+# Spontaneous intracranial hypotension
+Think of it with an orthostatic headache, a headache that builds through the day, or a thunderclap headache that then becomes orthostatic. Neck pain, muffled hearing, tinnitus, dizziness and nausea are common. [p7_cheema2023]
+
+MRI of the brain with contrast is the first test, with MRI of the whole spine if possible. [p7_cheema2023] Look for:
+- Smooth, diffuse enhancement of the dura.
+- Subdural collections on both sides.
+- Engorged venous sinuses and an enlarged pituitary.
+- Sagging of the brainstem, which can be mistaken for a Chiari malformation.
+
+A normal scan does not exclude it. Do not do a lumbar puncture simply to prove low pressure. The pressure is often normal, and the puncture adds another leak. [p7_cheema2023]
+
+Table: Steps in treatment [p7_cheema2023]
+| Step | What to do |
+| First 2 weeks at most | Rest, 2 to 2.5 L of fluid a day, abdominal binder, simple analgesia |
+| Then | Epidural blood patch without locating the leak; as much blood as tolerated, ideally 20 mL or more, up to 40 mL |
+| No lasting benefit | A second patch after 2 to 4 weeks, or myelography |
+| Leak found | Targeted patch, surgery, or embolisation of a CSF-venous fistula |
+
+After a patch, the patient should lie flat as much as possible for 1 to 3 days, and avoid bending, straining and heavy lifting for 4 to 6 weeks. [p7_cheema2023]
+
+# Complications
+- Subdural haematoma: treat the leak first if the collection is small. Drainage without closing the leak often fails, and can make the patient worse. A large collection with mass effect may need both. [p7_cheema2023]
+- Cerebral venous thrombosis: suspect it when the headache loses its postural pattern or changes suddenly.
+- Rebound high pressure after a patch: the headache is now worse lying down. It is usually mild and settles.
+- Coma from brain sag: lie the patient flat or head down, and arrange an urgent patch.
+
+# After a lumbar puncture
+Headache starts within 5 days, and most settle within 1 to 2 weeks. To prevent it, use a thin atraumatic (pencil-point) needle. Bed rest after the puncture does not prevent it.
+
+Treat with simple analgesia, fluids by mouth and caffeine. Offer an epidural blood patch when the headache is severe or stops normal activity. Before a patch, exclude fever, a clotting disorder and anticoagulants. [p7_pdph2024] Get a scan if the headache is no longer postural, or if there is a focal deficit, seizure, fever or drowsiness.
+
+! In a patient under 60 with subdural collections on both sides and no injury, think of a CSF leak before drilling burr holes.
+verify: The advice after lumbar puncture summarises standard practice and a 2024 international guideline whose full text was not re-read for this version.

@@ -1,0 +1,41 @@
+title: Normal pressure hydrocephalus
+group: Neurosurgery
+summary: Gait first, then memory and bladder: how to select patients for a shunt, and what the first large placebo-controlled trial showed.
+keywords: nph, inph, normal pressure hydrocephalus, shunt, tap test, gait, dementia, incontinence, evans index, desh, magnetic gait
+drugs: donepezil
+---
+Idiopathic normal pressure hydrocephalus is a treatable cause of falls and slow thinking in older people. The patient has large ventricles, a normal CSF pressure at lumbar puncture, and trouble with walking, thinking and the bladder. Not every patient has all three. Walking is affected first, and responds best to a shunt.
+
+# Recognising it
+The gait is slow, short-stepped and wide-based, with feet that seem stuck to the floor and several steps needed to turn. Arm swing is kept. Thinking is slow, with poor attention and planning. Urgency comes before incontinence. Onset is gradual, after the age of 40, over at least 3 to 6 months. [p7_relkin2005]
+
+Doubt the diagnosis if memory loss comes first with normal walking, or if there is a rest tremor, aphasia or a rapid course. Alzheimer's disease, small vessel disease, Parkinson's disease, cervical myelopathy and lumbar stenosis are common at this age, and may be present as well.
+
+# Imaging
+Table: What to look for on MRI or CT [p7_relkin2005,p7_japan_inph]
+| Sign | Meaning |
+| Evans index above 0.3 | Ventricles are enlarged; needed, but not specific |
+| Tight sulci at the vertex with wide Sylvian fissures (DESH) | Supports the diagnosis |
+| Callosal angle below 90 degrees | Supports the diagnosis |
+| Wide sulci everywhere | Suggests atrophy |
+| Aqueduct stenosis or a mass | Another type of hydrocephalus; consider endoscopic treatment |
+
+# Predicting the response
+1. Tap test: time a 10-metre walk and a stand-up-and-go test, and do a short cognitive test. Remove 30 to 50 mL of CSF. Repeat the tests over the next 1 to 24 hours. Film the walk before and after.
+2. Measure the opening pressure. If it is above about 25 cm of water, look for another cause.
+3. If the tap test is negative but suspicion is high, use external lumbar drainage for about 3 days, or an infusion test. A negative tap test does not exclude benefit. [p7_japan_inph]
+
+# What a shunt achieves
+The PENS trial was the first large placebo-controlled trial. It took 99 patients whose gait had improved after CSF drainage, gave all of them an adjustable shunt, and set half of the valves so high that they did not drain. At 3 months, walking speed rose by 0.23 m/s with an open valve, against 0.03 m/s with the placebo setting. Balance also improved. [p7_pens2025] Thinking and bladder control improve less reliably. The result applies to patients who respond to drainage.
+
+The usual operation is a ventriculoperitoneal shunt with a programmable valve. A lumboperitoneal shunt is an alternative. Start with a high setting and lower it in steps, guided by gait and scans.
+
+# After surgery
+- Headache on standing, or a subdural collection on the scan, means overdrainage. Raise the valve setting.
+- Loss of benefit after a good start suggests a blocked shunt or another disease.
+- Check the valve setting after an MRI, unless the valve is resistant to magnets.
+- Review anticoagulants and antiplatelets carefully. They raise the risk of a subdural haematoma.
+- Continue physiotherapy and prevention of falls.
+
+! Do not leave a patient with a clear gait disorder and large ventricles labelled as having dementia without a tap test.
+verify: The opening pressure limit and the timing of tests after the tap differ slightly between guidelines.

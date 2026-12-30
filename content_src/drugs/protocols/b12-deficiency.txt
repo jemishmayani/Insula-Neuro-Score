@@ -1,0 +1,43 @@
+title: Vitamin B12 deficiency with neurological involvement
+group: Neurology
+summary: Treat on suspicion with injections, do not wait for tests, and never give folic acid alone.
+keywords: b12, cobalamin, vitamin b12, subacute combined degeneration, neuropathy, vegetarian, nitrous oxide, metformin, myelopathy, dementia, methylcobalamin
+drugs: hydroxocobalamin, methylcobalamin, folic-acid, nitrous-oxide
+---
+Vitamin B12 deficiency is very common in India, because many people eat little or no animal food. It can damage the spinal cord, nerves, optic nerves and brain. Recovery depends on how early treatment starts, so treat a likely case at once.
+
+# When to suspect it
+- Tingling feet and hands, unsteady walking and loss of vibration sense.
+- Stiff legs with absent ankle jerks and extensor plantar responses.
+- Memory loss, low mood, psychosis or visual loss.
+- A baby of a vegetarian mother with regression, tremor or poor feeding.
+
+Look for the cause: diet, pernicious anaemia, stomach or bowel surgery, metformin, long-term acid suppression, and nitrous oxide. A single anaesthetic with nitrous oxide can precipitate cord damage in a person who was already deficient.
+
+# Tests
+Table: What the results mean [p7_bsh_b12]
+| Test | Point |
+| Serum B12 | Low supports the diagnosis; a normal result does not exclude it |
+| Methylmalonic acid, homocysteine | Raised in tissue deficiency; both also rise in kidney failure |
+| Blood count | Anaemia and large cells may be absent |
+| Intrinsic factor antibody | Positive means pernicious anaemia |
+| MRI cervical spine | Bright dorsal columns; may be normal |
+
+Take blood before the first injection, because one dose makes the tests useless. If the patient is already taking tablets, rely on the history and on methylmalonic acid. Check folate, copper, HIV and syphilis serology when the picture is a myelopathy.
+
+# Treatment
+With any neurological sign, the British guideline is hydroxocobalamin 1 mg IM on alternate days until there is no further improvement, then 1 mg every 2 months. [p7_bsh_b12]
+
+In India the usual product is methylcobalamin. Its Japanese label for nerve disease is 500 micrograms IM or IV three times a week. [d09_methycobal_inj] Many units give 1000 micrograms daily or on alternate days for 1 to 2 weeks, then weekly, then monthly. Whichever product is used, start with injections when there are neurological signs, and do not change to tablets early.
+
+- Continue for life in pernicious anaemia and after gastric surgery.
+- With a dietary cause, change to daily oral supplements when recovery has levelled off.
+- Watch potassium in the first days in severe anaemia, because it can fall as blood cells form.
+- Replace folate and iron only after B12 has been started.
+
+# Recovery
+Tingling can get worse for a few days. The blood count recovers in weeks. The nerves and cord recover over 6 to 12 months, and the longer the delay, the less complete it is. If there is no improvement in 3 months, look again for copper deficiency, cervical myelopathy, multiple sclerosis or HIV.
+
+! Never give folic acid alone to a patient who may lack B12. The anaemia improves while the cord damage goes on.
+! Avoid nitrous oxide in a patient with known or likely B12 deficiency.
+verify: The schedules used in India vary and are practice, not a national guideline.

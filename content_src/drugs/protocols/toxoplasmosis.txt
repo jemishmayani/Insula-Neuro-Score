@@ -1,0 +1,42 @@
+title: Cerebral toxoplasmosis in HIV
+group: Infection
+summary: Ring-enhancing lesions with a low CD4 count: treat first, rescan at two weeks, and biopsy if there is no response.
+keywords: toxoplasmosis, toxoplasma, hiv, aids, ring enhancing, cotrimoxazole, pyrimethamine, sulfadiazine, lymphoma, cd4
+drugs: co-trimoxazole, pyrimethamine, leucovorin, clindamycin, levetiracetam, dexamethasone
+---
+Toxoplasma encephalitis is reactivation of an old infection when the CD4 count is low, usually below 100 and most often below 50 cells/mm3. It presents over days to weeks with headache, confusion, fever, a focal deficit or seizures. It is one of the few causes of multiple brain lesions that can be diagnosed by the response to treatment.
+
+# Making the diagnosis
+MRI typically shows several ring-enhancing lesions, in the basal ganglia and at the junction of grey and white matter, with oedema. Send Toxoplasma IgG, a CD4 count and an HIV test if the status is unknown. Almost all patients are IgG positive, so a negative result makes the diagnosis unlikely.
+
+Table: What else it could be
+| Diagnosis | Clue |
+| Tuberculoma or tuberculous abscess | Common in India; dark centre on T2, lung or CSF disease |
+| Primary CNS lymphoma | Single lesion over 4 cm, next to a ventricle or crossing the corpus callosum; EBV in CSF |
+| Cryptococcoma | Cryptococcal antigen positive |
+| Progressive multifocal leukoencephalopathy | White matter, no enhancement and no mass effect |
+| Bacterial or fungal abscess | Bright centre on diffusion imaging |
+
+# Treatment
+Start on suspicion in a patient with a compatible scan and a positive IgG, or a low CD4 count without prophylaxis.
+
+Table: First treatment, for at least 6 weeks [r3n_nih_toxo]
+| Regimen | Dose |
+| Co-trimoxazole | Trimethoprim 5 mg/kg with sulfamethoxazole 25 mg/kg, twice a day, oral or IV |
+| Pyrimethamine and sulfadiazine, 60 kg or less | Pyrimethamine 200 mg once, then 50 mg a day, with sulfadiazine 1 g every 6 hours |
+| Pyrimethamine and sulfadiazine, over 60 kg | Pyrimethamine 200 mg once, then 75 mg a day, with sulfadiazine 1.5 g every 6 hours |
+| If sulfonamides are not tolerated | Pyrimethamine as above, with clindamycin 600 mg every 6 hours |
+Note: Every pyrimethamine regimen needs leucovorin (folinic acid) 10 to 25 mg a day. Folic acid is not a substitute.
+
+The US guideline lists co-trimoxazole for use when pyrimethamine is unavailable or delayed. [r3n_nih_toxo] In much of India that makes it the practical first choice.
+
+Give antiseizure drugs only to patients who have had a seizure. Give dexamethasone only for dangerous mass effect, and stop it early. [r3n_nih_toxo] Steroids also shrink lymphoma, which confuses the assessment of response.
+
+# Checking the response
+Most patients improve within 1 to 2 weeks. Repeat the scan at about 2 weeks. Consider a stereotactic biopsy if the patient gets worse in the first week, or has not improved by 10 to 14 days. [r3n_nih_toxo] Biopsy earlier if there is a single lesion with a negative IgG, or a mass that threatens life.
+
+# Afterwards
+Start antiretroviral treatment, usually within 2 to 3 weeks. Exclude tuberculous and cryptococcal meningitis first, because those need a longer delay. Continue maintenance treatment after the first 6 weeks. Stop it when the patient has finished treatment, has no symptoms, and has had a CD4 count above 200 for more than 6 months. [r3n_nih_toxo]
+
+! With co-trimoxazole at this dose, check potassium, creatinine and the blood count twice in the first week. It can raise potassium.
+verify: The table of alternatives is standard teaching. The frequency of blood tests is common practice.

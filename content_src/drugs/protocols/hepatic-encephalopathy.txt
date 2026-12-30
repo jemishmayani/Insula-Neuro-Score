@@ -1,0 +1,48 @@
+title: Hepatic encephalopathy
+group: Neurology
+summary: Grading it, finding the trigger, lactulose to two or three stools a day, and when to worry about brain swelling.
+keywords: hepatic encephalopathy, liver failure, cirrhosis, ammonia, asterixis, flap, lactulose, rifaximin, confusion
+drugs: lactulose, thiamine, glucose-iv, mannitol, hypertonic-saline
+---
+Hepatic encephalopathy is brain dysfunction from liver failure or from blood bypassing the liver. In cirrhosis it is usually set off by something that can be corrected. In acute liver failure it is a different and more dangerous illness, because the brain swells.
+
+Table: West Haven grades [p7_aasld_he]
+| Grade | Features |
+| 1 | Short attention, altered sleep, mild confusion |
+| 2 | Lethargy, disorientated for time, clear asterixis |
+| 3 | Very drowsy but rousable, confused, disorientated for place |
+| 4 | Coma |
+
+# Do not assume
+A confused patient with cirrhosis may have something else. Check for:
+- Low glucose.
+- Subdural haematoma. Coagulopathy and falls make it common, so scan for a first episode, a focal sign, a seizure, or no improvement.
+- Infection, including spontaneous bacterial peritonitis. Tap the ascites.
+- Low sodium.
+- Alcohol withdrawal and Wernicke encephalopathy.
+- Sedatives and opioids.
+
+A normal ammonia should make you doubt the diagnosis. A high ammonia does not prove it, and following the level is not needed. [p7_easl_he]
+
+# Find the trigger
+Look for infection, gastrointestinal bleeding, constipation, dehydration, diuretics, low potassium, alkalosis, sedatives, kidney injury, and a recent shunt (TIPS). Treating the trigger alone clears many episodes.
+
+# Treatment in cirrhosis
+1. Protect the airway in grade 3 and 4. Nurse with the head up.
+2. Give lactulose 30 to 45 mL by mouth or nasogastric tube, every 1 to 2 hours until the bowels open. Then adjust to 2 to 3 soft stools a day. Too much causes dehydration and low or high sodium, which makes the encephalopathy worse.
+3. If the patient cannot swallow, give an enema of 300 mL of lactulose in 700 mL of water, held for 30 to 60 minutes.
+4. Add rifaximin 550 mg twice a day after a second episode, to prevent more. [p7_easl_he] In India 400 mg three times a day is also used.
+5. Give thiamine if alcohol or malnutrition is involved.
+6. Correct potassium. Do not restrict protein. Aim for 1.2 to 1.5 g/kg a day, with a late evening snack. [p7_easl_he]
+
+Avoid benzodiazepines. For a patient with severe agitation, use a small dose of haloperidol and check the QT interval.
+
+# Acute liver failure
+New confusion with jaundice and a high INR, in a patient without known liver disease, is acute liver failure. Viral hepatitis and antitubercular drugs are common causes in India, and rodenticide (yellow phosphorus) is seen in some regions. Contact a transplant centre early, before the patient is in coma.
+- Give acetylcysteine for paracetamol poisoning, and discuss it for other causes.
+- Check glucose every hour or two.
+- In grade 3 and 4 intubate, keep sodium at 145 to 150 mmol/L, and treat signs of raised pressure with hypertonic saline or mannitol.
+- Do not correct the INR as routine unless there is bleeding or a procedure. The INR guides the prognosis.
+
+! A patient with cirrhosis and a falling GCS needs a CT scan before you settle on hepatic encephalopathy.
+verify: The sodium target in acute liver failure and the dose of rifaximin used in India are expert practice.

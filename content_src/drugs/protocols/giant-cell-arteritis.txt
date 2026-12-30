@@ -1,0 +1,47 @@
+title: Giant cell arteritis
+group: Headache
+summary: New headache over 50: give steroids the same day to save sight, then confirm the diagnosis.
+keywords: giant cell arteritis, gca, temporal arteritis, jaw claudication, visual loss, esr, crp, prednisolone, tocilizumab, biopsy
+drugs: prednisolone, methylprednisolone, tocilizumab, pantoprazole, zoledronic-acid
+---
+Giant cell arteritis can blind a patient in hours, and the second eye often follows within days. Steroids prevent this, but rarely bring back sight that is lost. So treat on suspicion, the same day. It almost never occurs below the age of 50. It is less often recognised in India than in Europe, but it does occur.
+
+# Suspect it
+Age over 50 with a new headache, and any of these:
+- Pain in the jaw on chewing that eases with rest.
+- Tender scalp, or a thick, tender temporal artery with no pulse.
+- Transient loss of vision, double vision or permanent visual loss.
+- Stiff, painful shoulders and hips.
+- Fever, weight loss or tiredness.
+
+ESR and CRP are raised in most patients. Send both, with a full blood count, because platelets are often high. Both can be normal, so do not dismiss a strong story.
+
+# Treatment on the day
+Table: Starting dose [sa_bsr_gca]
+| Situation | Treatment |
+| No visual symptoms or jaw claudication | Prednisolone 40 to 60 mg by mouth once a day |
+| Jaw claudication, or recent or threatened visual loss | Prednisolone 60 mg a day |
+| Visual loss that is new or evolving | IV methylprednisolone 500 mg to 1 g a day for up to 3 days, then prednisolone 60 mg |
+Note: If IV treatment cannot be given at once, give prednisolone 60 mg by mouth and do not wait.
+
+Expect the headache to improve within a few days. If it does not, question the diagnosis.
+
+Take the blood tests first, but do not wait for the results, for a scan or for a biopsy.
+
+# Confirming it
+Every suspected patient needs a confirmatory test: ultrasound of the temporal and axillary arteries, or a temporal artery biopsy at least 1 cm long. [sa_bsr_gca] Do an ultrasound within a few days, because steroids make the signs fade. A biopsy stays useful for 2 weeks or more. A negative biopsy does not exclude the disease, because it is patchy. Ask for urgent ophthalmology review when there is any visual symptom.
+
+# The months after
+Keep the starting dose until symptoms and blood tests settle, usually 3 to 4 weeks. Then reduce in steps, aiming for 20 mg by about 8 weeks and zero over 12 to 18 months. [sa_bsr_gca] Relapse is common. Tocilizumab can be added for patients who relapse or who are at high risk of steroid harm. [sa_bsr_gca] Screen for tuberculosis and hepatitis B before it, and remember that it keeps CRP normal even when the disease is active.
+
+With steroids for this long:
+- Give calcium and vitamin D, and a bisphosphonate by risk.
+- Check glucose and blood pressure.
+- Consider stomach protection.
+- Give a steroid card, and explain never to stop suddenly.
+- Check for active or latent tuberculosis.
+
+Late complications include aortic aneurysm. Stroke, mainly in the vertebrobasilar territory, occurs early.
+
+! A normal ESR, a normal scan or a delay in biopsy is never a reason to withhold the first dose.
+verify: The taper is a guide. The rheumatology team should set the pace for each patient.

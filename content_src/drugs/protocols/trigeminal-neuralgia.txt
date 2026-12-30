@@ -1,0 +1,40 @@
+title: Trigeminal neuralgia
+group: Headache
+summary: Confirming it, starting carbamazepine or oxcarbazepine safely, treating a severe flare, and when to refer for surgery.
+keywords: trigeminal neuralgia, tic douloureux, facial pain, carbamazepine, oxcarbazepine, microvascular decompression, gasserian, balloon
+drugs: carbamazepine, oxcarbazepine, lamotrigine, gabapentin, baclofen, phenytoin, fosphenytoin, lidocaine
+---
+The story makes the diagnosis: brief electric shocks on one side of the face, in one or more divisions of the nerve, set off by touch, chewing, talking, shaving or a breeze. Attacks last from a fraction of a second to 2 minutes. Many patients have teeth removed before anyone thinks of the nerve.
+
+# Check that it fits
+Ask about a dull ache between attacks, numbness, hearing loss, optic neuritis and a rash. Test sensation in all three divisions, the corneal reflex and the masseter.
+
+Suspect a secondary cause such as multiple sclerosis or a cerebellopontine angle tumour if the patient is under 40, has pain on both sides, or has numbness. All patients should have an MRI. The European guideline advises a protocol with three high-resolution sequences to show contact between vessel and nerve. [sa_ean_tn]
+
+Table: Common mimics
+| Condition | Difference |
+| Dental pain | Constant or with hot and cold; a tender tooth |
+| Post-herpetic neuralgia | Constant burning, previous rash, scarring |
+| SUNCT and SUNA | Around the eye, with tearing and redness |
+| Cluster headache | Lasts 15 minutes or more; restless |
+| Temporomandibular disorder | Aching, worse with jaw movement; tender joint |
+
+# First-line drugs
+Carbamazepine or oxcarbazepine is first-line for long-term treatment. [sa_ean_tn]
+- Carbamazepine: start 100 mg twice a day and raise by 100 to 200 mg a day as needed. Usual total 400 to 800 mg a day, maximum 1200 mg. [sa_tegretol_pi]
+- Oxcarbazepine: 300 to 1800 mg a day in divided doses, off label. It has fewer interactions but more hyponatraemia.
+
+Before starting, check sodium, blood count and liver function. Test for HLA-B*15:02 in people of Asian ancestry where the test is available, and explain that a rash means stopping the drug at once. Check sodium again after 2 to 4 weeks. When pain has been controlled for some months, reduce slowly, because remissions occur.
+
+If these are not tolerated or are not enough, lamotrigine, gabapentin, baclofen or botulinum toxin may be added. [sa_ean_tn] Opioids do not help.
+
+# A severe flare
+A patient who cannot eat or drink needs admission, IV fluid and quick pain relief. An infusion of fosphenytoin or phenytoin, or of lidocaine, can be used with cardiac monitoring. [sa_ean_tn] A local anaesthetic block of the trigger area may break the cycle. Then raise the oral drug, and ask for a surgical opinion at the same admission.
+
+# When to refer for surgery
+Offer surgery when pain is not controlled or the drugs are not tolerated. [sa_ean_tn] Tell patients about it early. It is not a last resort.
+- Microvascular decompression is preferred when there is a vascular contact and the patient is fit. It gives the longest relief and spares sensation. Risks include hearing loss, CSF leak and, rarely, stroke.
+- Balloon compression, glycerol, radiofrequency lesioning and radiosurgery suit older or less fit patients, multiple sclerosis, and those without vascular contact. Numbness and recurrence are more common.
+
+! Before a percutaneous procedure, explain the risk of permanent facial numbness, including a numb cornea.
+verify: Doses for IV phenytoin or lidocaine in a flare vary. Use the unit protocol.

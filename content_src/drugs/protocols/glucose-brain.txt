@@ -1,0 +1,36 @@
+title: Blood glucose in the injured brain
+group: Neurocritical care
+summary: The target range, how to treat low glucose at once, and what to do about steroids and feeds.
+keywords: glucose, sugar, hyperglycaemia, hypoglycaemia, hypoglycemia, insulin, diabetes, steroid diabetes, sliding scale, dka
+drugs: insulin-regular, glucose-iv, thiamine, dexamethasone
+---
+The brain depends on glucose and stores almost none. Low glucose causes confusion, seizures, coma and focal signs that look like a stroke. High glucose goes with worse outcomes after stroke, haemorrhage and head injury, but driving it down to normal has not helped, and causes hypoglycaemia. The aim is a moderate range with few swings.
+
+! Check a finger-prick glucose in every patient with a seizure, coma or new focal deficit, before the scan.
+
+# Low glucose
+Table: Treatment below 70 mg/dL (3.9 mmol/L) [el_d50]
+| Patient | Treatment |
+| Awake and swallowing | 15 to 20 g of glucose by mouth, repeated after 15 minutes |
+| Drowsy, fitting or nil by mouth | 10 to 25 g IV: 100 to 250 mL of 10%, or 20 to 50 mL of 50% |
+| Child | 2 mL/kg of 10% glucose IV |
+
+Recheck after 15 minutes and repeat if needed. Then look for the cause and give a background infusion if it will last, as after a sulfonylurea or in liver failure. Use 10% glucose in a small vein, because 50% damages it. Give thiamine as well when malnutrition or alcohol dependence is possible, but do not delay the glucose.
+
+A capillary reading is less reliable in shock and with a low haematocrit. Confirm on a blood gas or laboratory sample.
+
+# High glucose
+Start insulin when glucose stays at or above 180 mg/dL (10 mmol/L). Aim for 140 to 180 mg/dL (7.8 to 10 mmol/L). [el_ada_hosp] Do not aim for 80 to 110 mg/dL. In the NICE-SUGAR trial that target raised mortality in intensive care. [el_nicesugar] In acute ischaemic stroke, the SHINE trial compared a target of 80 to 130 mg/dL with a conventional one. Recovery was no better, and severe hypoglycaemia occurred only with the tight target. [p7_shine]
+
+In an unstable patient use an IV infusion with hourly readings. In a stable patient who is eating or fed, use basal insulin with a mealtime or feed dose and corrections. A sliding scale alone causes swings.
+
+# Steroids
+Dexamethasone raises glucose within a day, mostly in the afternoon and evening. Check at least four times a day in every patient on high doses, whether diabetic or not. [liu2013] Cut insulin as the steroid is tapered. If this is forgotten, hypoglycaemia follows.
+
+# Practical points
+- If the feed stops, reduce or stop the insulin and give glucose.
+- Do not use plain 5% glucose to prevent hypoglycaemia in a swollen brain. Use glucose in 0.9% saline.
+- High glucose lowers the measured sodium by about 1.6 to 2.4 mmol/L for each 100 mg/dL (5.6 mmol/L) above normal. Correct the sodium before treating it.
+- Suspect ketoacidosis with a high anion gap, even at a near-normal glucose in a patient who takes an SGLT2 inhibitor.
+- Hyperosmolar hyperglycaemia can cause focal seizures or chorea that settle with treatment.
+verify: The correction of sodium for glucose and the practical points are standard teaching.

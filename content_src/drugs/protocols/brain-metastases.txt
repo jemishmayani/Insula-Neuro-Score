@@ -1,0 +1,48 @@
+title: Brain metastases
+group: Neuro-oncology
+summary: Steroids for symptoms only, tissue when in doubt, focal treatment first, and which drugs not to give as routine.
+keywords: brain metastases, secondaries, metastasis, radiosurgery, srs, whole brain radiotherapy, wbrt, dexamethasone, craniotomy, lung cancer, hippocampal avoidance
+drugs: dexamethasone, levetiracetam, memantine, pantoprazole
+---
+Metastases are the commonest brain tumours in adults. Lung, breast, melanoma, kidney and bowel are the usual sources. Treatment has moved towards focal therapy that spares cognition, and drugs that enter the brain. The plan should come from a joint meeting of neurosurgery, radiation oncology and medical oncology.
+
+# First steps
+1. Do MRI with contrast. It shows more lesions than CT, and the number and size decide the treatment.
+2. Judge the danger: mass effect, posterior fossa lesion, hydrocephalus and haemorrhage.
+3. If cancer is not already known, do CT of the chest, abdomen and pelvis, and examine the skin and breasts.
+4. Do not assume. In India, a single or a ring-enhancing lesion may be a tuberculoma, an abscess or a cysticercus. Even in a patient with cancer, up to about 1 in 10 single lesions is something else. [p7_patchell1990]
+
+# Medical treatment
+Table: Drugs [cns_mets,p7_asco_mets]
+| Problem | Advice |
+| Mild symptoms from oedema | Dexamethasone 4 to 8 mg a day |
+| Moderate to severe symptoms | Dexamethasone 16 mg a day |
+| No symptoms | No steroid |
+| Has had a seizure | Antiseizure drug, usually levetiracetam |
+| Never had a seizure | No prophylaxis beyond the time around surgery |
+
+Taper dexamethasone as soon as definitive treatment starts to work. If primary CNS lymphoma is possible and the patient is stable, take tissue first. High steroid doses may also weaken immunotherapy.
+
+# Local treatment
+Table: Which treatment? [p7_asco_mets]
+| Situation | Usual choice |
+| One large lesion, mass effect, or diagnosis in doubt | Surgery, then radiosurgery to the cavity |
+| 1 to 4 lesions, not needing surgery | Radiosurgery alone |
+| More lesions, good performance status | Radiosurgery, or whole-brain radiotherapy |
+| Many lesions | Whole-brain radiotherapy with memantine, sparing the hippocampus when possible |
+| No symptoms, with a drug that works in the brain | Drug first may be reasonable, by joint decision |
+| Poor performance status and no systemic options | Supportive care; radiotherapy may not help |
+
+Surgery with radiotherapy lengthened survival for a single metastasis, from 15 to 40 weeks, compared with radiotherapy alone. [p7_patchell1990] For 1 to 3 lesions, adding whole-brain radiotherapy to radiosurgery caused more cognitive decline and did not lengthen survival. [p7_brown2016]
+
+Send tissue for molecular tests. EGFR and ALK in lung cancer, HER2 in breast cancer and BRAF in melanoma open up drugs that work in the brain.
+
+# Follow-up
+Scan every 2 to 3 months in the first year. A lesion that enlarges months after radiosurgery may be radiation necrosis and not tumour. Perfusion imaging helps, and biopsy may be needed. Steroids or bevacizumab can treat necrosis.
+
+Clots are common in these patients. A metastasis is not by itself a reason to withhold anticoagulation, but take advice for melanoma and kidney cancer, which bleed more.
+
+Estimate survival with the graded prognostic assessment (GPA), and talk early about what matters to the patient.
+
+! A posterior fossa metastasis with vomiting or drowsiness is a neurosurgical emergency. Give dexamethasone, and call the neurosurgeon before the next dose is due.
+verify: The scan interval and the advice on anticoagulation are common practice. Check the latest oncology guideline for the drug options.

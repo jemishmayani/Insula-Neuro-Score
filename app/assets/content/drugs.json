@@ -11,6 +11,7 @@
     "ich-management",
     "sah-management",
     "cvt",
+    "pres-rcvs",
     "cerebrovascular",
     "bp-targets",
     "stroke-secondary"
@@ -32,12 +33,14 @@
   },
   {
    "id": "spine",
-   "title": "Spine emergencies",
+   "title": "Spine",
    "glyph": "spine",
    "topics": [
     "sci-acute",
     "spinal-emergencies",
-    "spinal-infection"
+    "spinal-infection",
+    "cervical-myelopathy",
+    "sciatica"
    ]
   },
   {
@@ -47,8 +50,10 @@
    "topics": [
     "status",
     "status-refractory",
+    "first-seizure",
     "epilepsy-asm",
     "asm-prophylaxis",
+    "eclampsia",
     "phenytoin-levels"
    ]
   },
@@ -63,6 +68,8 @@
     "tb-meningitis",
     "crypto-meningitis",
     "neurocysticercosis",
+    "cerebral-malaria",
+    "toxoplasmosis",
     "tetanus",
     "vancomycin-levels",
     "prophylaxis"
@@ -83,9 +90,19 @@
    "title": "Fluids and electrolytes",
    "glyph": "flask",
    "topics": [
+    "fluid-therapy",
+    "child-fluids",
     "sodium",
+    "hypernatraemia",
     "di-siadh",
-    "electrolytes"
+    "hypokalaemia",
+    "hyperkalaemia",
+    "electrolytes",
+    "hypocalcaemia",
+    "hypercalcaemia",
+    "refeeding",
+    "acid-base",
+    "glucose-brain"
    ]
   },
   {
@@ -121,6 +138,8 @@
     "neuromuscular",
     "gbs-acute",
     "mg-management",
+    "cidp",
+    "periodic-paralysis",
     "ms-nmosd-relapse"
    ]
   },
@@ -131,12 +150,18 @@
    "topics": [
     "acute-migraine",
     "headache-prevention",
+    "trigeminal-neuralgia",
+    "giant-cell-arteritis",
+    "low-pressure-headache",
     "iih",
+    "acute-vertigo",
     "pd-treatment",
     "pd-nbm",
     "neuropathic-spasticity",
     "bells-palsy",
     "wernicke",
+    "b12-deficiency",
+    "hepatic-encephalopathy",
     "wilson"
    ]
   },
@@ -146,7 +171,9 @@
    "glyph": "skull",
    "topics": [
     "evd-shunt",
+    "nph",
     "neuro-oncology",
+    "brain-metastases",
     "pain-neurosurgery",
     "local-anaesthetic",
     "ponv-craniotomy"
@@ -208,6 +235,48 @@
  ],
  "disclaimer": "Educational ranges from the cited sources; follow your hospital protocol and the product information.",
  "sources": {
+  "p7_oddo2018": "Oddo M, Poole D, Helbok R, et al. Fluid therapy in neurointensive care patients: ESICM consensus and clinical practice recommendations. Intensive Care Med. 2018;44(4):449-463.",
+  "p7_esicm2024": "Arabi YM, Belley-Cote E, Carsetti A, et al. European Society of Intensive Care Medicine clinical practice guideline on fluid therapy in adult critically ill patients. Part 1: the choice of resuscitation fluids. Intensive Care Med. 2024;50(6):813-831.",
+  "p7_nice_cg174": "National Institute for Health and Care Excellence. Intravenous fluid therapy in adults in hospital (CG174). London: NICE; 2013, updated 2017.",
+  "p7_nice_ng29": "National Institute for Health and Care Excellence. Intravenous fluid therapy in children and young people in hospital (NG29). London: NICE; 2015, updated 2020.",
+  "p7_aap2018": "Feld LG, Neuspiel DR, Foster BA, et al. Clinical practice guideline: maintenance intravenous fluids in children. Pediatrics. 2018;142(6):e20183083.",
+  "p7_seay2020": "Seay NW, Lehrich RW, Greenberg A. Diagnosis and management of disorders of body tonicity: hyponatremia and hypernatremia. Core Curriculum 2020. Am J Kidney Dis. 2020;75(2):272-286.",
+  "p7_chauhan2019": "Chauhan K, Pattharanitima P, Patel N, et al. Rate of correction of hypernatremia and health outcomes in critically ill patients. Clin J Am Soc Nephrol. 2019;14(5):656-663.",
+  "p7_hnmeta2025": "Systematic review and meta-analysis of the treatment of hypernatremia in adult hospitalized patients: impact on mortality, morbidity, and treatment-related side effects. 2025 (PubMed 39765195; read as the abstract).",
+  "p7_gennari1998": "Gennari FJ. Hypokalemia. N Engl J Med. 1998;339(7):451-458.",
+  "p7_sfe_hypoca": "Turner J, Gittoes N, Selby P; Society for Endocrinology Clinical Committee. Emergency management of acute hypocalcaemia in adult patients. Endocr Connect. 2016;5(5):G7-G8, with the 2019 addendum on calcium salts.",
+  "p7_sfe_hyperca": "Walsh J, Gittoes N, Selby P; Society for Endocrinology Clinical Committee. Emergency management of acute hypercalcaemia in adult patients. Endocr Connect. 2016;5(5):G9-G11.",
+  "p7_aspen2020": "da Silva JSV, Seres DS, Sabino K, et al. ASPEN consensus recommendations for refeeding syndrome. Nutr Clin Pract. 2020;35(2):178-195.",
+  "p7_berend2014": "Berend K, de Vries APJ, Gans ROB. Physiological approach to assessment of acid-base disturbances. N Engl J Med. 2014;371(15):1434-1445.",
+  "p7_bicaricu2": "Jung B, Jabaudon M, De Jong A, et al. Sodium bicarbonate for severe metabolic acidemia and acute kidney injury: the BICARICU-2 randomized clinical trial. JAMA. 2025;334(22):2000-2010.",
+  "p7_shine": "Johnston KC, Bruno A, Pauls Q, et al. Intensive vs standard treatment of hyperglycemia and functional outcome in patients with acute ischemic stroke: the SHINE randomized clinical trial. JAMA. 2019;322(4):326-335.",
+  "p7_fugate2015": "Fugate JE, Rabinstein AA. Posterior reversible encephalopathy syndrome: clinical and radiological manifestations, pathophysiology, and outstanding questions. Lancet Neurol. 2015;14(9):914-925.",
+  "p7_ducros2012": "Ducros A. Reversible cerebral vasoconstriction syndrome. Lancet Neurol. 2012;11(10):906-917.",
+  "p7_singhal2016": "Singhal AB, Topcuoglu MA. Glucocorticoid-associated worsening in reversible cerebral vasoconstriction syndrome. Neurology. 2017;88(3):228-236.",
+  "p7_nice_epi": "National Institute for Health and Care Excellence. Epilepsies in children, young people and adults (NG217). London: NICE; 2022.",
+  "p7_aan2015": "Krumholz A, Wiebe S, Gronseth GS, et al. Evidence-based guideline: management of an unprovoked first seizure in adults. Neurology. 2015;84(16):1705-1713.",
+  "p7_ilae2014": "Fisher RS, Acevedo C, Arzimanoglou A, et al. ILAE official report: a practical clinical definition of epilepsy. Epilepsia. 2014;55(4):475-482.",
+  "p7_eclampsia1995": "Eclampsia Trial Collaborative Group. Which anticonvulsant for women with eclampsia? Evidence from the Collaborative Eclampsia Trial. Lancet. 1995;345(8963):1455-1463.",
+  "p7_seaquamat": "Dondorp A, Nosten F, Stepniewska K, Day N, White N; SEAQUAMAT group. Artesunate versus quinine for treatment of severe falciparum malaria: a randomised trial. Lancet. 2005;366(9487):717-725.",
+  "p7_warrell1982": "Warrell DA, Looareesuwan S, Warrell MJ, et al. Dexamethasone proves deleterious in cerebral malaria: a double-blind trial in 100 comatose patients. N Engl J Med. 1982;306(6):313-319.",
+  "p7_aospine_dcm": "Fehlings MG, Tetreault LA, Riew KD, et al. A clinical practice guideline for the management of patients with degenerative cervical myelopathy. Global Spine J. 2017;7(3 Suppl):70S-83S.",
+  "p7_peul2007": "Peul WC, van Houwelingen HC, van den Hout WB, et al. Surgery versus prolonged conservative treatment for sciatica. N Engl J Med. 2007;356(22):2245-2256.",
+  "p7_bailey2020": "Bailey CS, Rasoulinejad P, Taylor D, et al. Surgery versus conservative care for persistent sciatica lasting 4 to 12 months. N Engl J Med. 2020;382(12):1093-1102.",
+  "p7_statland2018": "Statland JM, Fontaine B, Hanna MG, et al. Review of the diagnosis and treatment of periodic paralysis. Muscle Nerve. 2018;57(4):522-530.",
+  "p7_cheema2023": "Cheema S, Anderson J, Angus-Leppan H, et al. Multidisciplinary consensus guideline for the diagnosis and management of spontaneous intracranial hypotension. J Neurol Neurosurg Psychiatry. 2023;94(10):835-843.",
+  "p7_pdph2024": "Uppal V, Russell R, Sondekoppam RV, et al. Evidence-based clinical practice guidelines on postdural puncture headache: a consensus report from a multisociety international working group. Reg Anesth Pain Med. 2024;49(7):471-501.",
+  "p7_grace3": "Edlow JA, Carpenter C, Akhter M, et al. Guidelines for reasonable and appropriate care in the emergency department 3 (GRACE-3): acute dizziness and vertigo in the emergency department. Acad Emerg Med. 2023;30(5):442-486.",
+  "p7_bppv2017": "Bhattacharyya N, Gubbels SP, Schwartz SR, et al. Clinical practice guideline: benign paroxysmal positional vertigo (update). Otolaryngol Head Neck Surg. 2017;156(3 Suppl):S1-S47.",
+  "p7_kattah2009": "Kattah JC, Talkad AV, Wang DZ, Hsieh YH, Newman-Toker DE. HINTS to diagnose stroke in the acute vestibular syndrome: three-step bedside oculomotor examination more sensitive than early MRI diffusion-weighted imaging. Stroke. 2009;40(11):3504-3510.",
+  "p7_aasld_he": "Vilstrup H, Amodio P, Bajaj J, et al. Hepatic encephalopathy in chronic liver disease: 2014 practice guideline by AASLD and EASL. Hepatology. 2014;60(2):715-735.",
+  "p7_easl_he": "European Association for the Study of the Liver. EASL Clinical Practice Guidelines on the management of hepatic encephalopathy. J Hepatol. 2022;77(3):807-824.",
+  "p7_bsh_b12": "Devalia V, Hamilton MS, Molloy AM; British Committee for Standards in Haematology. Guidelines for the diagnosis and treatment of cobalamin and folate disorders. Br J Haematol. 2014;166(4):496-513.",
+  "p7_relkin2005": "Relkin N, Marmarou A, Klinge P, Bergsneider M, Black PM. Diagnosing idiopathic normal-pressure hydrocephalus. Neurosurgery. 2005;57(3 Suppl):S4-S16.",
+  "p7_japan_inph": "Nakajima M, Yamada S, Miyajima M, et al. Guidelines for management of idiopathic normal pressure hydrocephalus (third edition). Neurol Med Chir (Tokyo). 2021;61(2):63-97.",
+  "p7_pens2025": "Luciano MG, et al. Placebo-Controlled Effectiveness in iNPH Shunting (PENS) trial. N Engl J Med. 2025, published 16 September 2025 (NCT05081128; read as published summaries).",
+  "p7_patchell1990": "Patchell RA, Tibbs PA, Walsh JW, et al. A randomized trial of surgery in the treatment of single metastases to the brain. N Engl J Med. 1990;322(8):494-500.",
+  "p7_asco_mets": "Vogelbaum MA, Brown PD, Messersmith H, et al. Treatment for brain metastases: ASCO-SNO-ASTRO guideline. J Clin Oncol. 2022;40(5):492-516.",
+  "p7_brown2016": "Brown PD, Jaeckle K, Ballman KV, et al. Effect of radiosurgery alone vs radiosurgery with whole brain radiation therapy on cognitive function in patients with 1 to 3 brain metastases. JAMA. 2016;316(4):401-409.",
   "aes2016": "Glauser T, Shinnar S, Gloss D, et al. Evidence-based guideline: treatment of convulsive status epilepticus in children and adults. Report of the Guideline Committee of the American Epilepsy Society. Epilepsy Curr. 2016;16(1):48-61.",
   "aha_ais": "Prabhakaran S, Gonzalez NR, Zachrison KS, et al. 2026 Guideline for the early management of patients with acute ischemic stroke. Stroke. 2026;57:e316-e436. doi:10.1161/STR.0000000000000513.",
   "aha_ich": "Greenberg SM, Ziai WC, Cordonnier C, et al. 2022 Guideline for the management of patients with spontaneous intracerebral hemorrhage. Stroke. 2022;53(7):e282-e361.",
@@ -1658,6 +1727,204 @@
  ],
  "topics": [
   {
+   "id": "acid-base",
+   "group": "Neurocritical care",
+   "title": "Acid-base disorders in neurocritical care",
+   "summary": "A short method for reading the gas, the anion gap, and the causes that belong to neurology and neurosurgery.",
+   "keywords": [
+    "acid base",
+    "acidosis",
+    "alkalosis",
+    "anion gap",
+    "abg",
+    "blood gas",
+    "bicarbonate",
+    "lactate",
+    "hyperchloraemic",
+    "topiramate",
+    "winters formula",
+    "ketoacidosis"
+   ],
+   "tool": "aniongap",
+   "body": [
+    {
+     "p": [
+      [
+       "Carbon dioxide controls the calibre of cerebral vessels, so a disturbance that changes PaCO2 changes intracranial pressure. A patient with metabolic acidosis breathes fast to lower PaCO2. If that patient is intubated and ventilated at ordinary settings, PaCO2 rises, pH falls and brain swelling can worsen within minutes.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Reading a gas in five steps"
+    },
+    {
+     "p": [
+      [
+       "Work in the same order every time.",
+       [
+        "p7_berend2014"
+       ]
+      ]
+     ]
+    },
+    {
+     "ol": [
+      [
+       [
+        "pH: below 7.35 is acidaemia and above 7.45 is alkalaemia.",
+        []
+       ]
+      ],
+      [
+       [
+        "Which is primary? A PaCO2 that moves in the direction that explains the pH means a respiratory cause. A bicarbonate that explains it means a metabolic cause.",
+        []
+       ]
+      ],
+      [
+       [
+        "Is compensation right? In metabolic acidosis, the expected PaCO2 in mmHg is 1.5 times bicarbonate plus 8, give or take 2. A higher value means that ventilation is also failing.",
+        []
+       ]
+      ],
+      [
+       [
+        "Work out the anion gap: sodium minus chloride minus bicarbonate. About 8 to 12 mmol/L is normal in most laboratories. Add 2.5 for each 10 g/L that albumin is below 40.",
+        []
+       ]
+      ],
+      [
+       [
+        "Look for the cause.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Metabolic acidosis: causes to think of",
+      "cols": [
+       "High anion gap",
+       "Normal anion gap"
+      ],
+      "rows": [
+       [
+        "Lactate: shock, seizure, metformin, propofol infusion syndrome, linezolid",
+        "Large volumes of 0.9% saline"
+       ],
+       [
+        "Ketones: diabetes, starvation, alcohol, SGLT2 inhibitors",
+        "Topiramate, zonisamide, acetazolamide"
+       ],
+       [
+        "Kidney failure",
+        "Diarrhoea or fistula loss"
+       ],
+       [
+        "Methanol, ethylene glycol, salicylate",
+        "Renal tubular acidosis"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "h": "Points for neurology and neurosurgery"
+    },
+    {
+     "ul": [
+      [
+       [
+        "After a generalised seizure, lactate is high and usually clears within 1 to 2 hours. If it does not, look for continuing seizures, shock or another cause.",
+        []
+       ]
+      ],
+      [
+       [
+        "Rising lactate with a high triglyceride, creatine kinase or new arrhythmia during propofol means propofol infusion syndrome until proved otherwise. Stop propofol.",
+        []
+       ]
+      ],
+      [
+       [
+        "Hyperchloraemic acidosis after saline is usually mild. Do not treat it with bicarbonate. Change to a balanced isotonic fluid when chloride keeps rising, and weigh that against the preference for saline in head injury.",
+        []
+       ]
+      ],
+      [
+       [
+        "SGLT2 inhibitors and the ketogenic diet can cause ketoacidosis with a near-normal glucose. Measure ketones.",
+        []
+       ]
+      ],
+      [
+       [
+        "In methanol poisoning, blurred vision and putaminal necrosis go with a high gap acidosis.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Bicarbonate"
+    },
+    {
+     "p": [
+      [
+       "Treat the cause first. In the BICARICU-2 trial of 627 adults with pH 7.20 or less and acute kidney injury, bicarbonate did not change mortality at 90 days (62.1% against 61.7%). Fewer patients needed kidney replacement therapy (35% against 50%).",
+       [
+        "p7_bicaricu2"
+       ]
+      ],
+      [
+       "It produces carbon dioxide, so give it slowly and only when ventilation can clear the extra. It also lowers potassium and ionised calcium, and brings a sodium load.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Metabolic alkalosis"
+    },
+    {
+     "p": [
+      [
+       "The usual causes are vomiting, gastric drainage and diuretics. It depresses breathing and can delay weaning. Replace chloride with saline and potassium chloride. Acetazolamide is an option once volume and potassium are corrected.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Before you intubate a patient with severe metabolic acidosis, note the respiratory rate and PaCO2, and set the ventilator to match them.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The normal anion gap depends on the laboratory. Ask yours for its range.",
+    "The causes and the neurological points are standard teaching."
+   ],
+   "src": [
+    "p7_berend2014",
+    "p7_bicaricu2"
+   ],
+   "drugs": [
+    "acetazolamide",
+    "potassium-chloride",
+    "propofol",
+    "sodium-bicarbonate",
+    "topiramate"
+   ],
+   "scores": [
+    "osmolality"
+   ],
+   "consent": []
+  },
+  {
    "id": "acute-migraine",
    "group": "Neurology & stroke",
    "title": "Acute migraine and status migrainosus",
@@ -1888,6 +2155,240 @@
     "zolmitriptan"
    ],
    "scores": [],
+   "consent": []
+  },
+  {
+   "id": "acute-vertigo",
+   "group": "Neurology",
+   "title": "Acute vertigo: ear or stroke?",
+   "summary": "Sorting vertigo by timing and trigger, using HINTS correctly, and treating BPPV at the bedside.",
+   "keywords": [
+    "vertigo",
+    "dizziness",
+    "giddiness",
+    "bppv",
+    "vestibular neuritis",
+    "hints",
+    "epley",
+    "dix hallpike",
+    "cerebellar stroke",
+    "nystagmus",
+    "meniere",
+    "vestibular migraine"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Do not ask what the dizziness feels like. Ask how long it lasts and what sets it off. That sorts patients far better. About 1 in 20 patients with acute dizziness in an emergency department has a stroke, and a CT scan misses most of them.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Timing and trigger",
+      "cols": [
+       "Pattern",
+       "Likely cause",
+       "Test"
+      ],
+      "rows": [
+       [
+        "Seconds, on rolling over or looking up",
+        "BPPV",
+        "Dix-Hallpike and supine roll"
+       ],
+       [
+        "Continuous for more than a day, with nystagmus",
+        "Vestibular neuritis, or stroke",
+        "HINTS"
+       ],
+       [
+        "Minutes to hours, no trigger",
+        "Vestibular migraine, TIA, Ménière disease",
+        "History, hearing test, vascular risk"
+       ],
+       [
+        "On standing",
+        "Low blood pressure",
+        "Lying and standing pressure"
+       ]
+      ],
+      "src": [
+       "p7_grace3",
+       "p7_bppv2017"
+      ]
+     }
+    },
+    {
+     "h": "Continuous vertigo: HINTS"
+    },
+    {
+     "p": [
+      [
+       "Use HINTS only when the patient has vertigo now and has nystagmus. In a patient with no nystagmus or with brief attacks, it misleads.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Reading HINTS",
+      "cols": [
+       "Sign",
+       "Ear",
+       "Brain"
+      ],
+      "rows": [
+       [
+        "Head impulse",
+        "Corrective jerk on the affected side",
+        "Normal"
+       ],
+       [
+        "Nystagmus",
+        "One direction, horizontal",
+        "Changes direction with gaze, vertical or torsional"
+       ],
+       [
+        "Skew (cover test)",
+        "None",
+        "Vertical correction"
+       ]
+      ],
+      "src": [
+       "p7_kattah2009"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "One brain sign is enough to suspect a stroke. New hearing loss also points to a stroke, in the territory of the anterior inferior cerebellar artery. The first study was done by neuro-ophthalmologists, who found it more sensitive than early MRI diffusion imaging.",
+       [
+        "p7_kattah2009"
+       ]
+      ],
+      [
+       "In untrained hands it is much less accurate.",
+       [
+        "p7_grace3"
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Watch the patient walk. A person who cannot stand or sit without support has a central cause until proved otherwise.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Suspected stroke"
+    },
+    {
+     "p": [
+      [
+       "Treat it as a stroke, within the usual time windows. Get MRI with diffusion imaging and vessel imaging. Diffusion imaging can be normal in the first 48 hours of a small posterior stroke, so repeat it if suspicion remains. Admit a cerebellar stroke and watch it for swelling and hydrocephalus over the first 3 to 5 days.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "BPPV"
+    },
+    {
+     "p": [
+      [
+       "Diagnose it at the bedside. Do not scan and do not give long-term vestibular sedatives.",
+       [
+        "p7_bppv2017"
+       ]
+      ]
+     ]
+    },
+    {
+     "ol": [
+      [
+       [
+        "Do the Dix-Hallpike test. A brief burst of upbeating, torsional nystagmus after a short delay is typical of the posterior canal.",
+        []
+       ]
+      ],
+      [
+       [
+        "Treat at once with a repositioning manoeuvre, such as Epley.",
+        [
+         "p7_bppv2017"
+        ]
+       ]
+      ],
+      [
+       [
+        "If Dix-Hallpike is negative, do the supine roll test for the horizontal canal.",
+        []
+       ]
+      ],
+      [
+       [
+        "Review within a month. It often recurs.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Downbeat nystagmus that does not tire, or that comes without vertigo, needs an MRI.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Vestibular neuritis"
+    },
+    {
+     "p": [
+      [
+       "Give an antiemetic or a vestibular sedative for no more than about 3 days, because longer use slows recovery. Get the patient moving early and start vestibular exercises. Steroids within the first 3 days may be considered. The evidence for them is weak.",
+       [
+        "p7_grace3"
+       ]
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "A normal CT does not exclude a posterior fossa stroke.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The proportion with stroke and the limit on sedatives are widely quoted figures, not from the cited guidelines alone."
+   ],
+   "src": [
+    "p7_grace3",
+    "p7_bppv2017",
+    "p7_kattah2009"
+   ],
+   "drugs": [
+    "betahistine",
+    "ondansetron",
+    "prednisolone",
+    "prochlorperazine"
+   ],
+   "scores": [
+    "nihss",
+    "abcd2"
+   ],
    "consent": []
   },
   {
@@ -3059,6 +3560,217 @@
    ]
   },
   {
+   "id": "b12-deficiency",
+   "group": "Neurology",
+   "title": "Vitamin B12 deficiency with neurological involvement",
+   "summary": "Treat on suspicion with injections, do not wait for tests, and never give folic acid alone.",
+   "keywords": [
+    "b12",
+    "cobalamin",
+    "vitamin b12",
+    "subacute combined degeneration",
+    "neuropathy",
+    "vegetarian",
+    "nitrous oxide",
+    "metformin",
+    "myelopathy",
+    "dementia",
+    "methylcobalamin"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Vitamin B12 deficiency is very common in India, because many people eat little or no animal food. It can damage the spinal cord, nerves, optic nerves and brain. Recovery depends on how early treatment starts, so treat a likely case at once.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "When to suspect it"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Tingling feet and hands, unsteady walking and loss of vibration sense.",
+        []
+       ]
+      ],
+      [
+       [
+        "Stiff legs with absent ankle jerks and extensor plantar responses.",
+        []
+       ]
+      ],
+      [
+       [
+        "Memory loss, low mood, psychosis or visual loss.",
+        []
+       ]
+      ],
+      [
+       [
+        "A baby of a vegetarian mother with regression, tremor or poor feeding.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Look for the cause: diet, pernicious anaemia, stomach or bowel surgery, metformin, long-term acid suppression, and nitrous oxide. A single anaesthetic with nitrous oxide can precipitate cord damage in a person who was already deficient.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Tests"
+    },
+    {
+     "t": {
+      "title": "What the results mean",
+      "cols": [
+       "Test",
+       "Point"
+      ],
+      "rows": [
+       [
+        "Serum B12",
+        "Low supports the diagnosis; a normal result does not exclude it"
+       ],
+       [
+        "Methylmalonic acid, homocysteine",
+        "Raised in tissue deficiency; both also rise in kidney failure"
+       ],
+       [
+        "Blood count",
+        "Anaemia and large cells may be absent"
+       ],
+       [
+        "Intrinsic factor antibody",
+        "Positive means pernicious anaemia"
+       ],
+       [
+        "MRI cervical spine",
+        "Bright dorsal columns; may be normal"
+       ]
+      ],
+      "src": [
+       "p7_bsh_b12"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "Take blood before the first injection, because one dose makes the tests useless. If the patient is already taking tablets, rely on the history and on methylmalonic acid. Check folate, copper, HIV and syphilis serology when the picture is a myelopathy.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Treatment"
+    },
+    {
+     "p": [
+      [
+       "With any neurological sign, the British guideline is hydroxocobalamin 1 mg IM on alternate days until there is no further improvement, then 1 mg every 2 months.",
+       [
+        "p7_bsh_b12"
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "In India the usual product is methylcobalamin. Its Japanese label for nerve disease is 500 micrograms IM or IV three times a week.",
+       [
+        "d09_methycobal_inj"
+       ]
+      ],
+      [
+       "Many units give 1000 micrograms daily or on alternate days for 1 to 2 weeks, then weekly, then monthly. Whichever product is used, start with injections when there are neurological signs, and do not change to tablets early.",
+       []
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "Continue for life in pernicious anaemia and after gastric surgery.",
+        []
+       ]
+      ],
+      [
+       [
+        "With a dietary cause, change to daily oral supplements when recovery has levelled off.",
+        []
+       ]
+      ],
+      [
+       [
+        "Watch potassium in the first days in severe anaemia, because it can fall as blood cells form.",
+        []
+       ]
+      ],
+      [
+       [
+        "Replace folate and iron only after B12 has been started.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Recovery"
+    },
+    {
+     "p": [
+      [
+       "Tingling can get worse for a few days. The blood count recovers in weeks. The nerves and cord recover over 6 to 12 months, and the longer the delay, the less complete it is. If there is no improvement in 3 months, look again for copper deficiency, cervical myelopathy, multiple sclerosis or HIV.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Never give folic acid alone to a patient who may lack B12. The anaemia improves while the cord damage goes on.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Avoid nitrous oxide in a patient with known or likely B12 deficiency.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The schedules used in India vary and are practice, not a national guideline."
+   ],
+   "src": [
+    "p7_bsh_b12",
+    "d09_methycobal_inj"
+   ],
+   "drugs": [
+    "folic-acid",
+    "hydroxocobalamin",
+    "methylcobalamin",
+    "nitrous-oxide"
+   ],
+   "scores": [],
+   "consent": []
+  },
+  {
    "id": "bells-palsy",
    "group": "Neurology & stroke",
    "title": "Bell's palsy",
@@ -3983,6 +4695,432 @@
    "consent": []
   },
   {
+   "id": "brain-metastases",
+   "group": "Neuro-oncology",
+   "title": "Brain metastases",
+   "summary": "Steroids for symptoms only, tissue when in doubt, focal treatment first, and which drugs not to give as routine.",
+   "keywords": [
+    "brain metastases",
+    "secondaries",
+    "metastasis",
+    "radiosurgery",
+    "srs",
+    "whole brain radiotherapy",
+    "wbrt",
+    "dexamethasone",
+    "craniotomy",
+    "lung cancer",
+    "hippocampal avoidance"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Metastases are the commonest brain tumours in adults. Lung, breast, melanoma, kidney and bowel are the usual sources. Treatment has moved towards focal therapy that spares cognition, and drugs that enter the brain. The plan should come from a joint meeting of neurosurgery, radiation oncology and medical oncology.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "First steps"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Do MRI with contrast. It shows more lesions than CT, and the number and size decide the treatment.",
+        []
+       ]
+      ],
+      [
+       [
+        "Judge the danger: mass effect, posterior fossa lesion, hydrocephalus and haemorrhage.",
+        []
+       ]
+      ],
+      [
+       [
+        "If cancer is not already known, do CT of the chest, abdomen and pelvis, and examine the skin and breasts.",
+        []
+       ]
+      ],
+      [
+       [
+        "Do not assume. In India, a single or a ring-enhancing lesion may be a tuberculoma, an abscess or a cysticercus. Even in a patient with cancer, up to about 1 in 10 single lesions is something else.",
+        [
+         "p7_patchell1990"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Medical treatment"
+    },
+    {
+     "t": {
+      "title": "Drugs",
+      "cols": [
+       "Problem",
+       "Advice"
+      ],
+      "rows": [
+       [
+        "Mild symptoms from oedema",
+        "Dexamethasone 4 to 8 mg a day"
+       ],
+       [
+        "Moderate to severe symptoms",
+        "Dexamethasone 16 mg a day"
+       ],
+       [
+        "No symptoms",
+        "No steroid"
+       ],
+       [
+        "Has had a seizure",
+        "Antiseizure drug, usually levetiracetam"
+       ],
+       [
+        "Never had a seizure",
+        "No prophylaxis beyond the time around surgery"
+       ]
+      ],
+      "src": [
+       "cns_mets",
+       "p7_asco_mets"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "Taper dexamethasone as soon as definitive treatment starts to work. If primary CNS lymphoma is possible and the patient is stable, take tissue first. High steroid doses may also weaken immunotherapy.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Local treatment"
+    },
+    {
+     "t": {
+      "title": "Which treatment?",
+      "cols": [
+       "Situation",
+       "Usual choice"
+      ],
+      "rows": [
+       [
+        "One large lesion, mass effect, or diagnosis in doubt",
+        "Surgery, then radiosurgery to the cavity"
+       ],
+       [
+        "1 to 4 lesions, not needing surgery",
+        "Radiosurgery alone"
+       ],
+       [
+        "More lesions, good performance status",
+        "Radiosurgery, or whole-brain radiotherapy"
+       ],
+       [
+        "Many lesions",
+        "Whole-brain radiotherapy with memantine, sparing the hippocampus when possible"
+       ],
+       [
+        "No symptoms, with a drug that works in the brain",
+        "Drug first may be reasonable, by joint decision"
+       ],
+       [
+        "Poor performance status and no systemic options",
+        "Supportive care; radiotherapy may not help"
+       ]
+      ],
+      "src": [
+       "p7_asco_mets"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "Surgery with radiotherapy lengthened survival for a single metastasis, from 15 to 40 weeks, compared with radiotherapy alone.",
+       [
+        "p7_patchell1990"
+       ]
+      ],
+      [
+       "For 1 to 3 lesions, adding whole-brain radiotherapy to radiosurgery caused more cognitive decline and did not lengthen survival.",
+       [
+        "p7_brown2016"
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Send tissue for molecular tests. EGFR and ALK in lung cancer, HER2 in breast cancer and BRAF in melanoma open up drugs that work in the brain.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Follow-up"
+    },
+    {
+     "p": [
+      [
+       "Scan every 2 to 3 months in the first year. A lesion that enlarges months after radiosurgery may be radiation necrosis and not tumour. Perfusion imaging helps, and biopsy may be needed. Steroids or bevacizumab can treat necrosis.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Clots are common in these patients. A metastasis is not by itself a reason to withhold anticoagulation, but take advice for melanoma and kidney cancer, which bleed more.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Estimate survival with the graded prognostic assessment (GPA), and talk early about what matters to the patient.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "A posterior fossa metastasis with vomiting or drowsiness is a neurosurgical emergency. Give dexamethasone, and call the neurosurgeon before the next dose is due.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The scan interval and the advice on anticoagulation are common practice. Check the latest oncology guideline for the drug options."
+   ],
+   "src": [
+    "p7_patchell1990",
+    "cns_mets",
+    "p7_asco_mets",
+    "p7_brown2016"
+   ],
+   "drugs": [
+    "dexamethasone",
+    "levetiracetam",
+    "memantine",
+    "pantoprazole"
+   ],
+   "scores": [
+    "gpa",
+    "kps",
+    "ecog"
+   ],
+   "consent": [
+    "craniotomy-tumour",
+    "srs",
+    "brain-biopsy"
+   ]
+  },
+  {
+   "id": "cerebral-malaria",
+   "group": "Infection",
+   "title": "Cerebral malaria",
+   "summary": "Artesunate without delay, glucose checks, careful fluid, no steroids, and a blood count weeks later.",
+   "keywords": [
+    "malaria",
+    "cerebral malaria",
+    "falciparum",
+    "vivax",
+    "artesunate",
+    "quinine",
+    "fever",
+    "coma",
+    "parasite"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Any patient with fever and a reduced level of consciousness who lives in, or has visited, a malarial area may have cerebral malaria. Test at once and start treatment at once. The World Health Organization definition needs coma that is not explained by anything else, with Plasmodium falciparum in the blood. P. vivax also causes severe disease in India and is treated in the same way.",
+       [
+        "d07_nvbdcp2013"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Diagnosis"
+    },
+    {
+     "p": [
+      [
+       "Send thick and thin films and a rapid antigen test. One negative test does not exclude malaria. Repeat every 12 to 24 hours, three times. In a child from an endemic area, parasites may be a chance finding, so keep looking for meningitis.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Do a lumbar puncture if it is safe. If it must wait, cover bacterial meningitis. Viral and Japanese encephalitis, scrub typhus, dengue and leptospirosis look similar, and are common in the same season. Add doxycycline if scrub typhus is possible.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Specific treatment"
+    },
+    {
+     "t": {
+      "title": "Parenteral artesunate",
+      "cols": [
+       "Patient",
+       "Dose",
+       "Timing"
+      ],
+      "rows": [
+       [
+        "20 kg or more",
+        "2.4 mg/kg IV or IM",
+        "0, 12 and 24 hours, then once a day"
+       ],
+       [
+        "Below 20 kg",
+        "3 mg/kg IV or IM",
+        "The same"
+       ]
+      ],
+      "src": [
+       "r3n_who_malaria",
+       "d07_nvbdcp2013"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "Give at least 24 hours (3 doses) of parenteral treatment, even if the patient improves sooner. Then give a full course of an oral artemisinin combination: artesunate with sulfadoxine-pyrimethamine in most of India, and artemether-lumefantrine in the north-eastern states.",
+       [
+        "d07_nvbdcp2013"
+       ]
+      ],
+      [
+       "Artesunate is the first choice at any stage of pregnancy. In adults it lowered deaths from 22% with quinine to 15%.",
+       [
+        "p7_seaquamat"
+       ]
+      ],
+      [
+       "Avoid combinations that contain mefloquine after cerebral malaria, because of the risk of neuropsychiatric effects.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Supportive care"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Check glucose every hour while the patient is unconscious. Low glucose is common, above all in children, in pregnancy and with quinine.",
+        []
+       ]
+      ],
+      [
+       [
+        "Treat seizures. In children they can be subtle, such as a twitching eyelid or irregular breathing. Do not give prophylactic phenobarbital.",
+        []
+       ]
+      ],
+      [
+       [
+        "Give fluid cautiously. Too much causes pulmonary oedema and too little causes kidney injury. Avoid rapid boluses unless there is shock.",
+        []
+       ]
+      ],
+      [
+       [
+        "Look for bacterial sepsis, and give antibiotics if there is shock or a raised white count.",
+        []
+       ]
+      ],
+      [
+       [
+        "Dialyse early in kidney failure. Transfuse for severe anaemia.",
+        []
+       ]
+      ],
+      [
+       [
+        "Nurse with the head up, turn often, and protect the airway.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Do not give corticosteroids. In a controlled trial dexamethasone prolonged coma and did not lower deaths.",
+       [
+        "p7_warrell1982"
+       ]
+      ],
+      [
+       "Mannitol is not recommended as routine treatment either.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Afterwards"
+    },
+    {
+     "p": [
+      [
+       "Count parasites every day. If the count has not fallen by 48 to 72 hours, think about resistance or a dosing error. Check the blood count weekly for about 4 weeks, because haemolysis can appear 1 to 3 weeks after artesunate.",
+       [
+        "r3n_cdc_malaria"
+       ]
+      ],
+      [
+       "Give primaquine as national guidance advises, after testing for G6PD deficiency. Look for ataxia, visual loss, epilepsy and learning difficulty at follow-up, mainly in children.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The interval between glucose checks and the advice on repeat films are standard practice."
+   ],
+   "src": [
+    "d07_nvbdcp2013",
+    "r3n_who_malaria",
+    "p7_seaquamat",
+    "p7_warrell1982",
+    "r3n_cdc_malaria"
+   ],
+   "drugs": [
+    "artesunate",
+    "ceftriaxone",
+    "glucose-iv",
+    "levetiracetam"
+   ],
+   "scores": [
+    "gcs"
+   ],
+   "consent": []
+  },
+  {
    "id": "cerebrovascular",
    "group": "Neurology & stroke",
    "title": "Cerebrovascular drugs: nimodipine and thrombolysis",
@@ -4115,6 +5253,478 @@
    "scores": [
     "nihss"
    ],
+   "consent": []
+  },
+  {
+   "id": "cervical-myelopathy",
+   "group": "Spine",
+   "title": "Degenerative cervical myelopathy",
+   "summary": "Recognising early cord compression, who needs surgery, and what to tell a patient who is waiting.",
+   "keywords": [
+    "myelopathy",
+    "cervical",
+    "spondylosis",
+    "cord compression",
+    "opll",
+    "clumsy hands",
+    "hoffmann",
+    "acdf",
+    "laminoplasty",
+    "neck"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Degenerative cervical myelopathy is the commonest cause of cord dysfunction in adults. Discs, bony spurs and ossified ligament narrow the canal slowly. The diagnosis is often made years late, after treatment for carpal tunnel syndrome or old age. Function already lost may not come back, so early recognition is the treatment that matters most.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Suspect it"
+    },
+    {
+     "p": [
+      [
+       "Ask about clumsy hands with buttons, keys, writing or a phone, unsteady walking, numb hands, and urgency. Neck pain is often absent. Look for:",
+       []
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "Brisk reflexes below the level, with a reduced reflex at the level.",
+        []
+       ]
+      ],
+      [
+       [
+        "Hoffmann sign, inverted supinator jerk, clonus and an extensor plantar response.",
+        []
+       ]
+      ],
+      [
+       [
+        "Difficulty with tandem walking, and a slow grip and release (normally at least 20 in 10 seconds).",
+        []
+       ]
+      ],
+      [
+       [
+        "Wasting of the small hand muscles.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "A normal examination does not exclude it. Lhermitte sign may be present.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Tests"
+    },
+    {
+     "p": [
+      [
+       "MRI of the cervical spine is the test. Add flexion and extension X-rays when instability is possible, and CT when ossification of the posterior longitudinal ligament is suspected, as is common in Asian patients. Look at the whole spine, because lumbar stenosis often coexists. Consider vitamin B12 deficiency, copper deficiency, multiple sclerosis and motor neurone disease when the picture does not fit.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Treatment"
+    },
+    {
+     "p": [
+      [
+       "Score every patient with the modified Japanese Orthopaedic Association (mJOA) scale. The result sets the plan.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "AO Spine guideline, 2017",
+      "cols": [
+       "Severity",
+       "mJOA",
+       "Advice"
+      ],
+      "rows": [
+       [
+        "Severe",
+        "0 to 11",
+        "Surgery"
+       ],
+       [
+        "Moderate",
+        "12 to 14",
+        "Surgery"
+       ],
+       [
+        "Mild",
+        "15 to 17",
+        "Surgery, or supervised rehabilitation with surgery if it gets worse"
+       ],
+       [
+        "Compression without symptoms",
+        "18",
+        "No surgery; explain and follow up"
+       ]
+      ],
+      "src": [
+       "p7_aospine_dcm"
+      ],
+      "note": "With compression and a radiculopathy but no myelopathy, the risk of myelopathy is higher. Offer surgery or close follow-up."
+     }
+    },
+    {
+     "p": [
+      [
+       "Refer all patients with signs of myelopathy to a spinal surgeon promptly. Refer urgently if walking, hand function or bladder control is getting worse over days to weeks.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Surgery stops progression in most patients, and many improve, mainly in the first 6 to 12 months. The approach depends on the number of levels, the alignment and the site of compression. C5 weakness and swallowing difficulty are the complications to mention.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "While waiting"
+    },
+    {
+     "ul": [
+      [
+       [
+        "No neck manipulation or traction.",
+        []
+       ]
+      ],
+      [
+       [
+        "Avoid contact sport and falls. A minor fall can cause central cord syndrome.",
+        []
+       ]
+      ],
+      [
+       [
+        "Warn the anaesthetist before any operation. Keep the neck neutral at intubation and support the blood pressure.",
+        []
+       ]
+      ],
+      [
+       [
+        "Treat neuropathic pain and spasticity, and start physiotherapy for balance.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "A patient with cervical stenosis who falls and has new arm weakness has a spinal cord injury, even if the X-ray shows no fracture.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The grip and release figure and the advice for patients who are waiting are standard teaching."
+   ],
+   "src": [
+    "p7_aospine_dcm"
+   ],
+   "drugs": [
+    "baclofen",
+    "pregabalin"
+   ],
+   "scores": [
+    "mjoa",
+    "nurick"
+   ],
+   "consent": [
+    "acdf",
+    "cervical-laminectomy",
+    "cervical-laminoplasty"
+   ]
+  },
+  {
+   "id": "child-fluids",
+   "group": "Neurocritical care",
+   "title": "Fluids and sodium in children",
+   "summary": "Maintenance by weight, why the fluid must be isotonic, when to restrict, and what to do for a symptomatic low sodium.",
+   "keywords": [
+    "child",
+    "children",
+    "paediatric",
+    "pediatric",
+    "infant",
+    "neonate",
+    "newborn",
+    "maintenance fluid",
+    "holliday segar",
+    "4-2-1",
+    "hyponatraemia",
+    "dehydration",
+    "bolus"
+   ],
+   "tool": "maintenance",
+   "body": [
+    {
+     "p": [
+      [
+       "A child in hospital with a head injury, meningitis, a brain tumour or a recent operation releases vasopressin and holds on to water. Hypotonic maintenance fluid in such a child has caused fatal brain swelling. The fluid must therefore be isotonic, and the volume is often less than the textbook figure.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Routine maintenance after the newborn period"
+    },
+    {
+     "t": {
+      "title": "Holliday-Segar volumes",
+      "cols": [
+       "Weight",
+       "Per day",
+       "Per hour"
+      ],
+      "rows": [
+       [
+        "First 10 kg",
+        "100 mL/kg",
+        "4 mL/kg"
+       ],
+       [
+        "Next 10 kg",
+        "50 mL/kg",
+        "2 mL/kg"
+       ],
+       [
+        "Each kg above 20",
+        "20 mL/kg",
+        "1 mL/kg"
+       ]
+      ],
+      "src": [
+       "p7_nice_ng29"
+      ],
+      "note": "Example: 25 kg needs 1000 + 500 + 100 = 1600 mL a day, about 65 mL an hour. Teenagers rarely need more than 2000 mL (girls) or 2500 mL (boys)."
+     }
+    },
+    {
+     "p": [
+      [
+       "Use an isotonic crystalloid with sodium of 131 to 154 mmol/L.",
+       [
+        "p7_nice_ng29"
+       ]
+      ],
+      [
+       "The American Academy of Pediatrics also advises isotonic fluid from 28 days to 18 years, with suitable potassium and glucose.",
+       [
+        "p7_aap2018"
+       ]
+      ],
+      [
+       "In practice this is often 5% glucose in 0.9% saline, with 20 mmol/L of potassium once the child passes urine.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "When to restrict"
+    },
+    {
+     "p": [
+      [
+       "If water retention from vasopressin is likely, give 50 to 80% of the routine volume.",
+       [
+        "p7_nice_ng29"
+       ]
+      ],
+      [
+       "That includes meningitis, encephalitis, head injury, neurosurgery and pneumonia. Do not restrict a child who is hypovolaemic or who has salt wasting. Treat low volume first.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Check electrolytes and glucose when you start, and at least every 24 hours. Weigh the child daily.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Shock"
+    },
+    {
+     "p": [
+      [
+       "Give 10 mL/kg of glucose-free isotonic crystalloid in less than 10 minutes, and reassess after each bolus.",
+       [
+        "p7_nice_ng29"
+       ]
+      ],
+      [
+       "Call for help early if 40 mL/kg or more is needed. In head injury, hypotension does more harm than the fluid.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Symptomatic hyponatraemia"
+    },
+    {
+     "p": [
+      [
+       "A seizure or drowsiness with a low sodium needs treatment at once:",
+       [
+        "p7_nice_ng29"
+       ]
+      ]
+     ]
+    },
+    {
+     "ol": [
+      [
+       [
+        "Give 2 mL/kg, up to 100 mL, of 2.7% or 3% saline over 10 to 15 minutes.",
+        []
+       ]
+      ],
+      [
+       [
+        "Repeat up to twice more if symptoms continue, checking sodium each time.",
+        []
+       ]
+      ],
+      [
+       [
+        "Stop hypotonic fluid, and measure sodium at least hourly until the child improves.",
+        []
+       ]
+      ],
+      [
+       [
+        "After that, do not let sodium rise by more than 12 mmol/L in 24 hours.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "A dose of 2 mL/kg raises sodium by roughly 1.5 to 2 mmol/L.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Hypernatraemia"
+    },
+    {
+     "p": [
+      [
+       "Replace the fluid deficit over 48 hours, with isotonic fluid at first, and keep the fall below 12 mmol/L in 24 hours.",
+       [
+        "p7_nice_ng29"
+       ]
+      ],
+      [
+       "Children are the group in whom rapid correction has caused seizures.",
+       [
+        "p7_seay2020"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Term newborns"
+    },
+    {
+     "t": {
+      "title": "Starting volumes for a term baby",
+      "cols": [
+       "Day of life",
+       "mL/kg a day"
+      ],
+      "rows": [
+       [
+        "1",
+        "50 to 60"
+       ],
+       [
+        "2",
+        "70 to 80"
+       ],
+       [
+        "3",
+        "80 to 100"
+       ],
+       [
+        "4",
+        "100 to 120"
+       ],
+       [
+        "5 to 28",
+        "120 to 150"
+       ]
+      ],
+      "src": [
+       "p7_nice_ng29"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "Use isotonic fluid with 5 to 10% glucose. Preterm babies need a neonatal plan.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Never use 5% glucose alone, or 0.18% or 0.45% saline, as maintenance for a child with a brain illness.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The figures are from the National Institute for Health and Care Excellence guideline NG29. Its current text was not re-read for this version, so check it before use."
+   ],
+   "src": [
+    "p7_nice_ng29",
+    "p7_aap2018",
+    "p7_seay2020"
+   ],
+   "drugs": [
+    "glucose-iv",
+    "hypertonic-saline",
+    "potassium-chloride"
+   ],
+   "scores": [],
    "consent": []
   },
   {
@@ -4400,6 +6010,229 @@
     "cpp"
    ],
    "consent": []
+  },
+  {
+   "id": "cidp",
+   "group": "Neuromuscular",
+   "title": "Chronic inflammatory demyelinating polyneuropathy (CIDP)",
+   "summary": "A treatable neuropathy: when to suspect it, how to confirm it, and first-line treatment.",
+   "keywords": [
+    "cidp",
+    "chronic inflammatory demyelinating",
+    "neuropathy",
+    "ivig",
+    "plasma exchange",
+    "demyelinating",
+    "weakness",
+    "areflexia"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "CIDP is an immune attack on the myelin of peripheral nerves. It is worth finding because most patients improve with treatment, while axons that are lost stay lost. Suspect it when weakness in all four limbs progresses, or relapses, for more than 8 weeks.",
+       [
+        "sa_ean_cidp"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Typical picture"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Weakness of both proximal and distal muscles, in arms and legs, nearly symmetrical.",
+        []
+       ]
+      ],
+      [
+       [
+        "Sensory loss in at least two limbs, mainly vibration and position.",
+        []
+       ]
+      ],
+      [
+       [
+        "Reduced or absent reflexes in all limbs.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Proximal weakness is the clue. Diabetic and most other neuropathies weaken the feet first. Variants include distal, multifocal, focal, pure motor and pure sensory forms.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "About 1 in 20 patients first thought to have Guillain-Barré syndrome turn out to have CIDP. Think of it when weakness is still increasing after 8 weeks, or when there are three or more relapses.",
+       [
+        "sa_ean_cidp"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Confirming it"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Nerve conduction studies are essential. Look for slow conduction, conduction block, long distal latencies and absent or late F waves in at least two nerves.",
+        []
+       ]
+      ],
+      [
+       [
+        "CSF protein is often raised, with fewer than 10 cells/mm3. It is supportive only, and rises with age and diabetes.",
+        []
+       ]
+      ],
+      [
+       [
+        "Check glucose, HbA1c, vitamin B12, thyroid function, HIV, and hepatitis B and C.",
+        []
+       ]
+      ],
+      [
+       [
+        "Do serum immunofixation and free light chains in every patient. A lambda light chain with weight loss, organomegaly or skin change suggests POEMS syndrome, which needs a different treatment.",
+        []
+       ]
+      ],
+      [
+       [
+        "Ultrasound or MRI may show thick nerves or plexus.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Test for nodal and paranodal antibodies when disease is severe from the start, with tremor or ataxia, or does not respond to immunoglobulin. These patients often respond to rituximab.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Treatment"
+    },
+    {
+     "p": [
+      [
+       "Start when symptoms are disabling. Immunoglobulin and corticosteroids are both first-line.",
+       [
+        "sa_ean_cidp"
+       ]
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "First treatment",
+      "cols": [
+       "Option",
+       "Usual dose",
+       "For and against"
+      ],
+      "rows": [
+       [
+        "Immunoglobulin",
+        "2 g/kg over 2 to 5 days, then 1 g/kg every 3 weeks",
+        "Works within weeks; costly; clot risk. First choice in the motor form"
+       ],
+       [
+        "Prednisolone",
+        "60 mg a day, tapered over 6 to 8 months",
+        "Cheap; more often gives lasting remission; steroid side effects"
+       ],
+       [
+        "Pulsed dexamethasone",
+        "40 mg a day for 4 days, each month for 6 months",
+        "Fewer long-term side effects"
+       ],
+       [
+        "Plasma exchange",
+        "About 5 exchanges over 2 weeks",
+        "When the others fail; effect lasts only weeks"
+       ]
+      ],
+      "src": [
+       "sa_ean_cidp"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "Do not give steroids for the pure motor form, because it can get worse. If the first choice fails, change to the other before adding drugs. Subcutaneous immunoglobulin suits maintenance. Efgartigimod is a newer option where it is available.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Judging the response"
+    },
+    {
+     "p": [
+      [
+       "Record grip strength and a disability score before and after treatment. Without numbers, patients stay on immunoglobulin that does nothing. After 6 months of stability, reduce the dose or lengthen the interval to see whether treatment is still needed, and repeat this every year or so.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "If there is no response, question the diagnosis. Hereditary neuropathy, amyloidosis, POEMS and vasculitis are the usual mistakes. In India, leprosy also causes thick nerves, with patchy loss of pain and temperature sense and preserved reflexes.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Give immunoglobulin with good hydration. Check kidney function and clot risk first.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The timing of dose reduction, the dexamethasone schedule and the number of exchanges should be checked with your neuromuscular team."
+   ],
+   "src": [
+    "sa_ean_cidp"
+   ],
+   "drugs": [
+    "azathioprine",
+    "dexamethasone",
+    "efgartigimod",
+    "ivig",
+    "methylprednisolone",
+    "prednisolone",
+    "rituximab"
+   ],
+   "scores": [
+    "mrcss"
+   ],
+   "consent": [
+    "plasma-exchange",
+    "emg-ncs",
+    "nerve-biopsy"
+   ]
   },
   {
    "id": "craniotomy-anaes",
@@ -5538,6 +7371,245 @@
    "consent": []
   },
   {
+   "id": "eclampsia",
+   "group": "Epilepsy",
+   "title": "Eclampsia: seizures in pregnancy and after delivery",
+   "summary": "Magnesium first, then blood pressure, then delivery, with the signs of magnesium toxicity.",
+   "keywords": [
+    "eclampsia",
+    "pre-eclampsia",
+    "pregnancy",
+    "postpartum",
+    "magnesium",
+    "pritchard",
+    "zuspan",
+    "seizure",
+    "hellp",
+    "obstetric"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "A generalised seizure after 20 weeks of pregnancy, or in the 6 weeks after delivery, is eclampsia until another cause is proved. Blood pressure may be only a little raised, and protein in the urine may be absent. Many cases happen after delivery, sometimes days after the mother has gone home.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Immediate treatment"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Call for obstetric, anaesthetic and neonatal help. Turn the mother on her left side, clear the airway and give oxygen.",
+        []
+       ]
+      ],
+      [
+       [
+        "Give magnesium sulfate. It stops the seizure and prevents the next, and does so better than diazepam or phenytoin.",
+        [
+         "p7_eclampsia1995"
+        ]
+       ]
+      ],
+      [
+       [
+        "Check glucose.",
+        []
+       ]
+      ],
+      [
+       [
+        "Lower severe blood pressure.",
+        []
+       ]
+      ],
+      [
+       [
+        "Plan delivery once she is stable. Delivery is the cure, but it does not come before stabilisation.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Magnesium sulfate regimens",
+      "cols": [
+       "Regimen",
+       "Loading",
+       "Maintenance for 24 hours after delivery or the last seizure"
+      ],
+      "rows": [
+       [
+        "IV and IM (Pritchard)",
+        "4 g IV over 5 to 20 min, plus 5 g IM in each buttock",
+        "5 g IM every 4 hours, alternate buttocks"
+       ],
+       [
+        "IV only (Zuspan)",
+        "4 g IV over 5 to 20 min",
+        "1 g per hour IV"
+       ]
+      ],
+      "src": [
+       "d05_who_pe2011"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "If a seizure recurs, give a further 2 g IV over 5 minutes.",
+       [
+        "d05_who_pe2011"
+       ]
+      ],
+      [
+       "If seizures still continue, treat as status epilepticus, secure the airway and get a scan.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Magnesium safety"
+    },
+    {
+     "p": [
+      [
+       "Before each IM dose, or every hour on an infusion, check that:",
+       [
+        "d05_who_pe2011"
+       ]
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "The knee jerk is present.",
+        []
+       ]
+      ],
+      [
+       [
+        "The respiratory rate is at least 16 a minute.",
+        []
+       ]
+      ],
+      [
+       [
+        "Urine output has been at least 100 mL over 4 hours.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Loss of the knee jerk is the first sign of excess. Stop magnesium, and give calcium gluconate 1 g (10 mL of 10%) IV slowly if breathing is affected. In kidney impairment give the loading dose, then reduce or withhold maintenance and measure levels. Magnesium prolongs neuromuscular block, and it can precipitate crisis in myasthenia gravis.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Blood pressure"
+    },
+    {
+     "p": [
+      [
+       "Treat a systolic pressure of 160 mmHg or more, or a diastolic of 110 mmHg or more, that persists for 15 minutes, within 30 to 60 minutes. Options are IV labetalol, IV hydralazine or oral immediate-release nifedipine.",
+       [
+        "d04_acog767"
+       ]
+      ],
+      [
+       "Aim for about 140 to 150 over 90 to 100 mmHg. Avoid sudden falls, which reduce blood flow to the placenta. Restrict total fluid to about 80 mL/h, because pulmonary oedema is a common cause of death.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "When to scan"
+    },
+    {
+     "p": [
+      [
+       "Get imaging, with venography, if there is:",
+       []
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "A focal deficit, or a coma that does not lift.",
+        []
+       ]
+      ],
+      [
+       [
+        "A seizure that recurs on magnesium.",
+        []
+       ]
+      ],
+      [
+       [
+        "Thunderclap headache or neck stiffness.",
+        []
+       ]
+      ],
+      [
+       [
+        "Onset before 20 weeks, or more than 48 hours after delivery.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "The usual finding is PRES. The diagnoses not to miss are cerebral venous thrombosis, haemorrhage, reversible vasoconstriction and thrombotic thrombocytopenic purpura.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Do not give methylergometrine for bleeding in a hypertensive patient.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The fluid limit and the blood pressure range to aim for are common obstetric practice. Follow the obstetric team's protocol."
+   ],
+   "src": [
+    "p7_eclampsia1995",
+    "d05_who_pe2011",
+    "d04_acog767"
+   ],
+   "drugs": [
+    "calcium-gluconate",
+    "hydralazine",
+    "labetalol",
+    "magnesium-sulfate",
+    "nifedipine"
+   ],
+   "scores": [],
+   "consent": []
+  },
+  {
    "id": "electrolytes",
    "group": "Neurocritical care",
    "title": "Potassium, magnesium and phosphate replacement",
@@ -6321,6 +8393,529 @@
    ]
   },
   {
+   "id": "first-seizure",
+   "group": "Epilepsy",
+   "title": "First seizure in an adult",
+   "summary": "Was it a seizure, was it provoked, which tests to do, and when to start treatment.",
+   "keywords": [
+    "first seizure",
+    "first fit",
+    "new onset seizure",
+    "unprovoked",
+    "syncope",
+    "driving",
+    "eeg",
+    "epilepsy"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Three questions decide everything after a first seizure. Was it a seizure? Was it provoked? What is the risk of another? The account of a witness, or a phone video, is worth more than any test.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Was it a seizure?"
+    },
+    {
+     "t": {
+      "title": "Seizure or syncope?",
+      "cols": [
+       "",
+       "Seizure",
+       "Syncope"
+      ],
+      "rows": [
+       [
+        "Before",
+        "Aura, or nothing",
+        "Light-headed, sweating, vision fades"
+       ],
+       [
+        "Trigger",
+        "Usually none; sleep loss, alcohol withdrawal",
+        "Standing, pain, heat, passing urine"
+       ],
+       [
+        "Colour",
+        "Normal or blue",
+        "Pale"
+       ],
+       [
+        "Movements",
+        "Stiffening, then rhythmic jerks for 1 to 2 minutes",
+        "Brief irregular jerks, under 15 seconds"
+       ],
+       [
+        "Tongue",
+        "Bitten at the side",
+        "Bitten at the tip, or not at all"
+       ],
+       [
+        "Afterwards",
+        "Confused for many minutes",
+        "Clear within a minute"
+       ]
+      ],
+      "src": [
+       "p7_nice_epi",
+       "nl_bradley"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "Do an ECG in everyone. Collapse during exercise, a family history of sudden death or a long QT interval needs a cardiologist. Non-epileptic attacks tend to be long, with eyes shut and movements that wax and wane.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Was it provoked?"
+    },
+    {
+     "p": [
+      [
+       "Look for low glucose, low sodium, low calcium or magnesium, alcohol withdrawal, drugs such as tramadol, and fever. In India, neurocysticercosis and tuberculoma are leading causes of a first seizure in adults. A seizure within a week of a stroke, head injury or brain infection is an acute symptomatic seizure and not epilepsy. Treat the cause.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Tests"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Glucose at once, then sodium, calcium, magnesium, kidney function, blood count, and a pregnancy test where relevant.",
+        []
+       ]
+      ],
+      [
+       [
+        "CT straight away if there is a focal deficit, persistent drowsiness, fever, head injury, a known cancer, HIV, or use of an anticoagulant.",
+        []
+       ]
+      ],
+      [
+       [
+        "MRI for all others, unless the seizure was clearly provoked. Use contrast where infection is likely.",
+        []
+       ]
+      ],
+      [
+       [
+        "EEG, ideally within days. A normal EEG does not exclude epilepsy.",
+        []
+       ]
+      ],
+      [
+       [
+        "Lumbar puncture if infection or encephalitis is possible.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Should treatment start?"
+    },
+    {
+     "p": [
+      [
+       "The risk of another seizure is 21 to 45% over the first 2 years, highest in the first year.",
+       [
+        "p7_aan2015"
+       ]
+      ],
+      [
+       "It is higher with:",
+       [
+        "p7_aan2015"
+       ]
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "An earlier brain injury or lesion.",
+        []
+       ]
+      ],
+      [
+       [
+        "Epileptiform discharges on the EEG.",
+        []
+       ]
+      ],
+      [
+       [
+        "An abnormal scan.",
+        []
+       ]
+      ],
+      [
+       [
+        "A seizure during sleep.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Starting a drug at once lowers the risk of recurrence by about 35 percentage points over 2 years. It does not improve quality of life or the chance of long-term remission.",
+       [
+        "p7_aan2015"
+       ]
+      ],
+      [
+       "So treatment is a choice, made with the patient. When the 10-year risk of recurrence is at least 60%, as with a cysticercal granuloma or an old stroke and one late seizure, the patient already meets the definition of epilepsy.",
+       [
+        "p7_ilae2014"
+       ]
+      ],
+      [
+       "Treatment is then usually started. The page on epilepsy covers choice of drug.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Before the patient goes home"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Refer to a neurologist, to be seen within about 2 weeks.",
+        [
+         "p7_nice_epi"
+        ]
+       ]
+      ],
+      [
+       [
+        "Show the family what to do in a seizure, and when to call for help: over 5 minutes, or a second seizure.",
+        []
+       ]
+      ],
+      [
+       [
+        "Advise against driving, swimming alone, open fires, heights and unguarded machinery until reviewed.",
+        []
+       ]
+      ],
+      [
+       [
+        "Discuss contraception and pregnancy plans before choosing a drug.",
+        []
+       ]
+      ],
+      [
+       [
+        "Write all this in the notes.",
+        []
+       ]
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "Driving rules differ. Check the current licensing rule for epilepsy in India, or in your own country, before you advise.",
+    "The features that separate a seizure from syncope are typical, not absolute."
+   ],
+   "src": [
+    "p7_nice_epi",
+    "nl_bradley",
+    "p7_aan2015",
+    "p7_ilae2014"
+   ],
+   "drugs": [
+    "carbamazepine",
+    "lamotrigine",
+    "levetiracetam",
+    "lorazepam",
+    "valproate"
+   ],
+   "scores": [],
+   "consent": [
+    "eeg"
+   ]
+  },
+  {
+   "id": "fluid-therapy",
+   "group": "Neurocritical care",
+   "title": "Intravenous fluids in brain and spine patients",
+   "summary": "Which fluid to give, how much, and which fluids to avoid when the brain is injured, with the contents of the common bags.",
+   "keywords": [
+    "fluid",
+    "fluids",
+    "iv fluids",
+    "intravenous",
+    "crystalloid",
+    "colloid",
+    "normal saline",
+    "ringer lactate",
+    "balanced",
+    "plasmalyte",
+    "maintenance",
+    "resuscitation",
+    "dns",
+    "albumin",
+    "starch",
+    "hypotonic"
+   ],
+   "tool": "maintenance",
+   "body": [
+    {
+     "p": [
+      [
+       "Water crosses the blood-brain barrier freely and sodium does not. The brain therefore swells when plasma tonicity falls, whatever the volume given. Two rules follow. Keep the patient normovolaemic, and do not give a hypotonic fluid to an injured brain. Running a patient dry does not treat brain swelling, and it lowers perfusion pressure.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Choosing the fluid"
+    },
+    {
+     "p": [
+      [
+       "Use an isotonic crystalloid for resuscitation and for maintenance. The European consensus for neurointensive care advises against hypotonic fluids, glucose-containing hypotonic solutions, albumin and synthetic colloids.",
+       [
+        "p7_oddo2018"
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "In traumatic brain injury, the 2024 European guideline conditionally prefers 0.9% saline to balanced crystalloids and to albumin, on evidence of very low certainty.",
+       [
+        "p7_esicm2024"
+       ]
+      ],
+      [
+       "The concern about albumin comes from the SAFE trial, in which patients with traumatic brain injury given 4% albumin had a higher mortality than those given saline.",
+       [
+        "el_safe_tbi"
+       ]
+      ],
+      [
+       "For most other critically ill patients the same guideline prefers a balanced fluid. Large volumes of saline cause a hyperchloraemic acidosis, so follow the chloride and the bicarbonate.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "What is in the bag (approximate, per litre)",
+      "cols": [
+       "Fluid",
+       "Sodium",
+       "Potassium",
+       "Chloride",
+       "For an injured brain"
+      ],
+      "rows": [
+       [
+        "0.9% saline",
+        "154",
+        "0",
+        "154",
+        "Isotonic; usual choice"
+       ],
+       [
+        "Ringer's lactate",
+        "131",
+        "5",
+        "111",
+        "Slightly hypotonic; avoid large volumes"
+       ],
+       [
+        "Plasma-Lyte 148",
+        "140",
+        "5",
+        "98",
+        "Isotonic, balanced"
+       ],
+       [
+        "5% glucose in 0.9% saline (DNS)",
+        "154",
+        "0",
+        "154",
+        "Isotonic once the glucose is used; 50 g glucose"
+       ],
+       [
+        "0.45% saline",
+        "77",
+        "0",
+        "77",
+        "Hypotonic; avoid"
+       ],
+       [
+        "5% glucose",
+        "0",
+        "0",
+        "0",
+        "Free water once the glucose is used; avoid"
+       ],
+       [
+        "3% saline",
+        "513",
+        "0",
+        "513",
+        "Hypertonic; for raised pressure or severe hyponatraemia"
+       ]
+      ],
+      "src": [
+       "p7_nice_cg174",
+       "arith"
+      ],
+      "note": "Sodium, potassium and chloride in mmol. Ringer's lactate also contains lactate 29 and calcium 2 mmol. Check the label, because makers differ slightly."
+     }
+    },
+    {
+     "h": "How much"
+    },
+    {
+     "p": [
+      [
+       "For shock, give 500 mL of crystalloid in less than 15 minutes, then reassess and repeat as needed. Seek senior help once 2 L has been given.",
+       [
+        "p7_nice_cg174"
+       ]
+      ],
+      [
+       "Look for bleeding, sepsis and neurogenic shock at the same time. Neurogenic shock needs a vasopressor early.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "For an adult who cannot eat or drink, daily needs are:",
+       [
+        "p7_nice_cg174"
+       ]
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "Water 25 to 30 mL/kg.",
+        []
+       ]
+      ],
+      [
+       [
+        "Sodium, potassium and chloride about 1 mmol/kg of each.",
+        []
+       ]
+      ],
+      [
+       [
+        "Glucose 50 to 100 g, to limit starvation ketosis.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Give 20 to 25 mL/kg a day to patients who are older or frail, who have kidney or heart failure, or who are at risk of refeeding. Those figures are for general wards. In an injured brain the sodium intake will be higher, because the fluid is isotonic. Add drug diluents, flushes and feeds to the total. Move to the enteral route as soon as the gut works.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "By condition"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Subarachnoid haemorrhage: aim for normal volume. Prophylactic hypervolaemia does not help, and hypovolaemia raises the risk of delayed ischaemia.",
+        [
+         "aha_sah"
+        ]
+       ]
+      ],
+      [
+       [
+        "After mannitol: replace the urine lost, because an osmotic diuresis leaves the patient dry.",
+        []
+       ]
+      ],
+      [
+       [
+        "After pituitary surgery: match the losses of diabetes insipidus, and stop when polyuria stops.",
+        []
+       ]
+      ],
+      [
+       [
+        "Liver failure and other special groups: follow the relevant team.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Monitoring"
+    },
+    {
+     "p": [
+      [
+       "Check the fluid balance and weight daily, and sodium, potassium, chloride, creatinine and glucose at least daily while fluids run. Check sodium every 4 to 6 hours when it is moving. No single number shows volume status. Use the trend in pulse, pressure, urine output and lactate, with bedside echocardiography or the response to a leg raise when in doubt.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Do not add potassium to a bag that is being run fast for shock.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The daily requirements and bolus advice are from the National Institute for Health and Care Excellence guideline CG174. Its current text was not re-read for this version."
+   ],
+   "src": [
+    "p7_oddo2018",
+    "p7_esicm2024",
+    "el_safe_tbi",
+    "p7_nice_cg174",
+    "arith",
+    "aha_sah"
+   ],
+   "drugs": [
+    "glucose-iv",
+    "albumin",
+    "hypertonic-saline",
+    "potassium-chloride"
+   ],
+   "scores": [],
+   "consent": []
+  },
+  {
    "id": "gbs-acute",
    "group": "Neurology & stroke",
    "title": "Guillain-Barré syndrome",
@@ -6532,6 +9127,436 @@
    ]
   },
   {
+   "id": "giant-cell-arteritis",
+   "group": "Headache",
+   "title": "Giant cell arteritis",
+   "summary": "New headache over 50: give steroids the same day to save sight, then confirm the diagnosis.",
+   "keywords": [
+    "giant cell arteritis",
+    "gca",
+    "temporal arteritis",
+    "jaw claudication",
+    "visual loss",
+    "esr",
+    "crp",
+    "prednisolone",
+    "tocilizumab",
+    "biopsy"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Giant cell arteritis can blind a patient in hours, and the second eye often follows within days. Steroids prevent this, but rarely bring back sight that is lost. So treat on suspicion, the same day. It almost never occurs below the age of 50. It is less often recognised in India than in Europe, but it does occur.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Suspect it"
+    },
+    {
+     "p": [
+      [
+       "Age over 50 with a new headache, and any of these:",
+       []
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "Pain in the jaw on chewing that eases with rest.",
+        []
+       ]
+      ],
+      [
+       [
+        "Tender scalp, or a thick, tender temporal artery with no pulse.",
+        []
+       ]
+      ],
+      [
+       [
+        "Transient loss of vision, double vision or permanent visual loss.",
+        []
+       ]
+      ],
+      [
+       [
+        "Stiff, painful shoulders and hips.",
+        []
+       ]
+      ],
+      [
+       [
+        "Fever, weight loss or tiredness.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "ESR and CRP are raised in most patients. Send both, with a full blood count, because platelets are often high. Both can be normal, so do not dismiss a strong story.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Treatment on the day"
+    },
+    {
+     "t": {
+      "title": "Starting dose",
+      "cols": [
+       "Situation",
+       "Treatment"
+      ],
+      "rows": [
+       [
+        "No visual symptoms or jaw claudication",
+        "Prednisolone 40 to 60 mg by mouth once a day"
+       ],
+       [
+        "Jaw claudication, or recent or threatened visual loss",
+        "Prednisolone 60 mg a day"
+       ],
+       [
+        "Visual loss that is new or evolving",
+        "IV methylprednisolone 500 mg to 1 g a day for up to 3 days, then prednisolone 60 mg"
+       ]
+      ],
+      "src": [
+       "sa_bsr_gca"
+      ],
+      "note": "If IV treatment cannot be given at once, give prednisolone 60 mg by mouth and do not wait."
+     }
+    },
+    {
+     "p": [
+      [
+       "Expect the headache to improve within a few days. If it does not, question the diagnosis.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Take the blood tests first, but do not wait for the results, for a scan or for a biopsy.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Confirming it"
+    },
+    {
+     "p": [
+      [
+       "Every suspected patient needs a confirmatory test: ultrasound of the temporal and axillary arteries, or a temporal artery biopsy at least 1 cm long.",
+       [
+        "sa_bsr_gca"
+       ]
+      ],
+      [
+       "Do an ultrasound within a few days, because steroids make the signs fade. A biopsy stays useful for 2 weeks or more. A negative biopsy does not exclude the disease, because it is patchy. Ask for urgent ophthalmology review when there is any visual symptom.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "The months after"
+    },
+    {
+     "p": [
+      [
+       "Keep the starting dose until symptoms and blood tests settle, usually 3 to 4 weeks. Then reduce in steps, aiming for 20 mg by about 8 weeks and zero over 12 to 18 months.",
+       [
+        "sa_bsr_gca"
+       ]
+      ],
+      [
+       "Relapse is common. Tocilizumab can be added for patients who relapse or who are at high risk of steroid harm.",
+       [
+        "sa_bsr_gca"
+       ]
+      ],
+      [
+       "Screen for tuberculosis and hepatitis B before it, and remember that it keeps CRP normal even when the disease is active.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "With steroids for this long:",
+       []
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "Give calcium and vitamin D, and a bisphosphonate by risk.",
+        []
+       ]
+      ],
+      [
+       [
+        "Check glucose and blood pressure.",
+        []
+       ]
+      ],
+      [
+       [
+        "Consider stomach protection.",
+        []
+       ]
+      ],
+      [
+       [
+        "Give a steroid card, and explain never to stop suddenly.",
+        []
+       ]
+      ],
+      [
+       [
+        "Check for active or latent tuberculosis.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Late complications include aortic aneurysm. Stroke, mainly in the vertebrobasilar territory, occurs early.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "A normal ESR, a normal scan or a delay in biopsy is never a reason to withhold the first dose.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The taper is a guide. The rheumatology team should set the pace for each patient."
+   ],
+   "src": [
+    "sa_bsr_gca"
+   ],
+   "drugs": [
+    "methylprednisolone",
+    "pantoprazole",
+    "prednisolone",
+    "tocilizumab",
+    "zoledronic-acid"
+   ],
+   "scores": [],
+   "consent": [
+    "temporal-artery-biopsy"
+   ]
+  },
+  {
+   "id": "glucose-brain",
+   "group": "Neurocritical care",
+   "title": "Blood glucose in the injured brain",
+   "summary": "The target range, how to treat low glucose at once, and what to do about steroids and feeds.",
+   "keywords": [
+    "glucose",
+    "sugar",
+    "hyperglycaemia",
+    "hypoglycaemia",
+    "hypoglycemia",
+    "insulin",
+    "diabetes",
+    "steroid diabetes",
+    "sliding scale",
+    "dka"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "The brain depends on glucose and stores almost none. Low glucose causes confusion, seizures, coma and focal signs that look like a stroke. High glucose goes with worse outcomes after stroke, haemorrhage and head injury, but driving it down to normal has not helped, and causes hypoglycaemia. The aim is a moderate range with few swings.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Check a finger-prick glucose in every patient with a seizure, coma or new focal deficit, before the scan.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Low glucose"
+    },
+    {
+     "t": {
+      "title": "Treatment below 70 mg/dL (3.9 mmol/L)",
+      "cols": [
+       "Patient",
+       "Treatment"
+      ],
+      "rows": [
+       [
+        "Awake and swallowing",
+        "15 to 20 g of glucose by mouth, repeated after 15 minutes"
+       ],
+       [
+        "Drowsy, fitting or nil by mouth",
+        "10 to 25 g IV: 100 to 250 mL of 10%, or 20 to 50 mL of 50%"
+       ],
+       [
+        "Child",
+        "2 mL/kg of 10% glucose IV"
+       ]
+      ],
+      "src": [
+       "el_d50"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "Recheck after 15 minutes and repeat if needed. Then look for the cause and give a background infusion if it will last, as after a sulfonylurea or in liver failure. Use 10% glucose in a small vein, because 50% damages it. Give thiamine as well when malnutrition or alcohol dependence is possible, but do not delay the glucose.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "A capillary reading is less reliable in shock and with a low haematocrit. Confirm on a blood gas or laboratory sample.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "High glucose"
+    },
+    {
+     "p": [
+      [
+       "Start insulin when glucose stays at or above 180 mg/dL (10 mmol/L). Aim for 140 to 180 mg/dL (7.8 to 10 mmol/L).",
+       [
+        "el_ada_hosp"
+       ]
+      ],
+      [
+       "Do not aim for 80 to 110 mg/dL. In the NICE-SUGAR trial that target raised mortality in intensive care.",
+       [
+        "el_nicesugar"
+       ]
+      ],
+      [
+       "In acute ischaemic stroke, the SHINE trial compared a target of 80 to 130 mg/dL with a conventional one. Recovery was no better, and severe hypoglycaemia occurred only with the tight target.",
+       [
+        "p7_shine"
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "In an unstable patient use an IV infusion with hourly readings. In a stable patient who is eating or fed, use basal insulin with a mealtime or feed dose and corrections. A sliding scale alone causes swings.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Steroids"
+    },
+    {
+     "p": [
+      [
+       "Dexamethasone raises glucose within a day, mostly in the afternoon and evening. Check at least four times a day in every patient on high doses, whether diabetic or not.",
+       [
+        "liu2013"
+       ]
+      ],
+      [
+       "Cut insulin as the steroid is tapered. If this is forgotten, hypoglycaemia follows.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Practical points"
+    },
+    {
+     "ul": [
+      [
+       [
+        "If the feed stops, reduce or stop the insulin and give glucose.",
+        []
+       ]
+      ],
+      [
+       [
+        "Do not use plain 5% glucose to prevent hypoglycaemia in a swollen brain. Use glucose in 0.9% saline.",
+        []
+       ]
+      ],
+      [
+       [
+        "High glucose lowers the measured sodium by about 1.6 to 2.4 mmol/L for each 100 mg/dL (5.6 mmol/L) above normal. Correct the sodium before treating it.",
+        []
+       ]
+      ],
+      [
+       [
+        "Suspect ketoacidosis with a high anion gap, even at a near-normal glucose in a patient who takes an SGLT2 inhibitor.",
+        []
+       ]
+      ],
+      [
+       [
+        "Hyperosmolar hyperglycaemia can cause focal seizures or chorea that settle with treatment.",
+        []
+       ]
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The correction of sodium for glucose and the practical points are standard teaching."
+   ],
+   "src": [
+    "el_d50",
+    "el_ada_hosp",
+    "el_nicesugar",
+    "p7_shine",
+    "liu2013"
+   ],
+   "drugs": [
+    "dexamethasone",
+    "glucose-iv",
+    "insulin-regular",
+    "thiamine"
+   ],
+   "scores": [],
+   "consent": []
+  },
+  {
    "id": "headache-prevention",
    "group": "Neurology & stroke",
    "title": "Prevention of migraine, and cluster headache",
@@ -6737,6 +9762,1226 @@
     "topiramate",
     "verapamil",
     "zolmitriptan"
+   ],
+   "scores": [],
+   "consent": []
+  },
+  {
+   "id": "hepatic-encephalopathy",
+   "group": "Neurology",
+   "title": "Hepatic encephalopathy",
+   "summary": "Grading it, finding the trigger, lactulose to two or three stools a day, and when to worry about brain swelling.",
+   "keywords": [
+    "hepatic encephalopathy",
+    "liver failure",
+    "cirrhosis",
+    "ammonia",
+    "asterixis",
+    "flap",
+    "lactulose",
+    "rifaximin",
+    "confusion"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Hepatic encephalopathy is brain dysfunction from liver failure or from blood bypassing the liver. In cirrhosis it is usually set off by something that can be corrected. In acute liver failure it is a different and more dangerous illness, because the brain swells.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "West Haven grades",
+      "cols": [
+       "Grade",
+       "Features"
+      ],
+      "rows": [
+       [
+        "1",
+        "Short attention, altered sleep, mild confusion"
+       ],
+       [
+        "2",
+        "Lethargy, disorientated for time, clear asterixis"
+       ],
+       [
+        "3",
+        "Very drowsy but rousable, confused, disorientated for place"
+       ],
+       [
+        "4",
+        "Coma"
+       ]
+      ],
+      "src": [
+       "p7_aasld_he"
+      ]
+     }
+    },
+    {
+     "h": "Do not assume"
+    },
+    {
+     "p": [
+      [
+       "A confused patient with cirrhosis may have something else. Check for:",
+       []
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "Low glucose.",
+        []
+       ]
+      ],
+      [
+       [
+        "Subdural haematoma. Coagulopathy and falls make it common, so scan for a first episode, a focal sign, a seizure, or no improvement.",
+        []
+       ]
+      ],
+      [
+       [
+        "Infection, including spontaneous bacterial peritonitis. Tap the ascites.",
+        []
+       ]
+      ],
+      [
+       [
+        "Low sodium.",
+        []
+       ]
+      ],
+      [
+       [
+        "Alcohol withdrawal and Wernicke encephalopathy.",
+        []
+       ]
+      ],
+      [
+       [
+        "Sedatives and opioids.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "A normal ammonia should make you doubt the diagnosis. A high ammonia does not prove it, and following the level is not needed.",
+       [
+        "p7_easl_he"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Find the trigger"
+    },
+    {
+     "p": [
+      [
+       "Look for infection, gastrointestinal bleeding, constipation, dehydration, diuretics, low potassium, alkalosis, sedatives, kidney injury, and a recent shunt (TIPS). Treating the trigger alone clears many episodes.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Treatment in cirrhosis"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Protect the airway in grade 3 and 4. Nurse with the head up.",
+        []
+       ]
+      ],
+      [
+       [
+        "Give lactulose 30 to 45 mL by mouth or nasogastric tube, every 1 to 2 hours until the bowels open. Then adjust to 2 to 3 soft stools a day. Too much causes dehydration and low or high sodium, which makes the encephalopathy worse.",
+        []
+       ]
+      ],
+      [
+       [
+        "If the patient cannot swallow, give an enema of 300 mL of lactulose in 700 mL of water, held for 30 to 60 minutes.",
+        []
+       ]
+      ],
+      [
+       [
+        "Add rifaximin 550 mg twice a day after a second episode, to prevent more.",
+        [
+         "p7_easl_he"
+        ]
+       ],
+       [
+        "In India 400 mg three times a day is also used.",
+        []
+       ]
+      ],
+      [
+       [
+        "Give thiamine if alcohol or malnutrition is involved.",
+        []
+       ]
+      ],
+      [
+       [
+        "Correct potassium. Do not restrict protein. Aim for 1.2 to 1.5 g/kg a day, with a late evening snack.",
+        [
+         "p7_easl_he"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Avoid benzodiazepines. For a patient with severe agitation, use a small dose of haloperidol and check the QT interval.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Acute liver failure"
+    },
+    {
+     "p": [
+      [
+       "New confusion with jaundice and a high INR, in a patient without known liver disease, is acute liver failure. Viral hepatitis and antitubercular drugs are common causes in India, and rodenticide (yellow phosphorus) is seen in some regions. Contact a transplant centre early, before the patient is in coma.",
+       []
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "Give acetylcysteine for paracetamol poisoning, and discuss it for other causes.",
+        []
+       ]
+      ],
+      [
+       [
+        "Check glucose every hour or two.",
+        []
+       ]
+      ],
+      [
+       [
+        "In grade 3 and 4 intubate, keep sodium at 145 to 150 mmol/L, and treat signs of raised pressure with hypertonic saline or mannitol.",
+        []
+       ]
+      ],
+      [
+       [
+        "Do not correct the INR as routine unless there is bleeding or a procedure. The INR guides the prognosis.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "A patient with cirrhosis and a falling GCS needs a CT scan before you settle on hepatic encephalopathy.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The sodium target in acute liver failure and the dose of rifaximin used in India are expert practice."
+   ],
+   "src": [
+    "p7_aasld_he",
+    "p7_easl_he"
+   ],
+   "drugs": [
+    "glucose-iv",
+    "hypertonic-saline",
+    "lactulose",
+    "mannitol",
+    "thiamine"
+   ],
+   "scores": [
+    "gcs"
+   ],
+   "consent": []
+  },
+  {
+   "id": "hypercalcaemia",
+   "group": "Neurocritical care",
+   "title": "Hypercalcaemia",
+   "summary": "Confusion with a high calcium: rehydrate first, then a bisphosphonate, and look for cancer or hyperparathyroidism.",
+   "keywords": [
+    "hypercalcaemia",
+    "hypercalcemia",
+    "high calcium",
+    "malignancy",
+    "myeloma",
+    "hyperparathyroidism",
+    "zoledronic acid",
+    "pamidronate",
+    "confusion"
+   ],
+   "tool": "calcium",
+   "body": [
+    {
+     "p": [
+      [
+       "High calcium is an easily missed cause of confusion, drowsiness, constipation and weakness. In a neurosurgical ward, suspect it in a patient with spinal metastases, myeloma or a destructive skull lesion, or who has been paralysed and immobile. High calcium also blocks the action of vasopressin, so the patient passes large volumes of urine and becomes dry, which raises calcium further.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Hyperparathyroidism and cancer explain about 90% of cases.",
+       [
+        "p7_sfe_hyperca"
+       ]
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "How urgent is it?",
+      "cols": [
+       "Adjusted calcium",
+       "Action"
+      ],
+      "rows": [
+       [
+        "Below 3.0 mmol/L (12 mg/dL)",
+        "Often no symptoms; urgent treatment is rarely needed"
+       ],
+       [
+        "3.0 to 3.5 mmol/L (12 to 14 mg/dL)",
+        "Treat promptly, especially with symptoms"
+       ],
+       [
+        "Above 3.5 mmol/L (14 mg/dL)",
+        "Emergency: risk of arrhythmia and coma"
+       ]
+      ],
+      "src": [
+       "p7_sfe_hyperca"
+      ]
+     }
+    },
+    {
+     "h": "First hour"
+    },
+    {
+     "p": [
+      [
+       "Do an ECG, which may show a short QT interval. Send phosphate, creatinine, magnesium and parathyroid hormone. A high or normal PTH points to hyperparathyroidism. A low PTH points to cancer, granulomatous disease such as tuberculosis or sarcoidosis, or vitamin D excess. Stop thiazides, calcium, vitamin D and lithium where that is safe.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Treatment"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Rehydrate with 0.9% saline. UK guidance is 4 to 6 L in 24 hours for an adult.",
+        [
+         "p7_sfe_hyperca"
+        ]
+       ],
+       [
+        "Give much less, with close monitoring, in older patients and in heart or kidney failure.",
+        []
+       ]
+      ],
+      [
+       [
+        "If calcium stays high after fluid, give zoledronic acid 4 mg IV over at least 15 minutes, or pamidronate 30 to 90 mg by severity.",
+        [
+         "p7_sfe_hyperca"
+        ]
+       ],
+       [
+        "Calcium reaches its lowest level in 2 to 4 days. Reduce the dose or avoid it in kidney impairment.",
+        []
+       ]
+      ],
+      [
+       [
+        "Use furosemide only for fluid overload. It does not treat the calcium.",
+        [
+         "p7_sfe_hyperca"
+        ]
+       ]
+      ],
+      [
+       [
+        "Give prednisolone 40 mg a day when the cause is lymphoma, granulomatous disease or vitamin D excess.",
+        [
+         "p7_sfe_hyperca"
+        ]
+       ],
+       [
+        "If lymphoma is possible, ask whether tissue should be taken before steroids.",
+        []
+       ]
+      ],
+      [
+       [
+        "Dialysis is for severe hypercalcaemia with kidney failure. Calcitonin acts within hours but wears off in about 2 days. Denosumab is an option when bisphosphonates fail or the kidneys do.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Afterwards"
+    },
+    {
+     "p": [
+      [
+       "Treat the cause. In a patient with cancer, high calcium usually means advanced disease, so discuss the goals of care early. Check for cord compression when there is back pain or leg weakness.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Vitamin D deficiency should be looked for before a bisphosphonate or denosumab, because the calcium can fall too far.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The effect time of calcitonin and the use of denosumab are standard teaching and need specialist supervision."
+   ],
+   "src": [
+    "p7_sfe_hyperca"
+   ],
+   "drugs": [
+    "denosumab",
+    "furosemide",
+    "prednisolone",
+    "zoledronic-acid"
+   ],
+   "scores": [],
+   "consent": []
+  },
+  {
+   "id": "hyperkalaemia",
+   "group": "Neurocritical care",
+   "title": "Hyperkalaemia",
+   "summary": "Protect the heart, move potassium into cells, then remove it, with the 2026 UK doses and the neurosurgical causes to look for.",
+   "keywords": [
+    "hyperkalaemia",
+    "hyperkalemia",
+    "high potassium",
+    "calcium gluconate",
+    "insulin dextrose",
+    "salbutamol",
+    "tented t wave",
+    "suxamethonium",
+    "dialysis"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Hyperkalaemia kills through the heart, and the ECG can go from normal to arrest without warning. Severity is graded as mild (5.5 to 5.9 mmol/L), moderate (6.0 to 6.4) and severe (6.5 or more).",
+       [
+        "el_ukka_k"
+       ]
+      ],
+      [
+       "Do an ECG and repeat the sample on a blood gas analyser at once, but do not wait for the repeat when the ECG is abnormal. A haemolysed sample, a tight tourniquet, or a very high platelet or white cell count gives a false result.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "ECG"
+    },
+    {
+     "p": [
+      [
+       "Peaked T waves come first, followed by flat P waves, a long PR interval, a broad QRS, bradycardia and a sine wave.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Treatment"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Stop the source: potassium in fluids and feeds, and drugs that raise potassium.",
+        []
+       ]
+      ],
+      [
+       [
+        "Protect the heart if the ECG is abnormal. Give 30 mL of 10% calcium gluconate IV over 10 minutes. In or near cardiac arrest, give 10 mL of 10% calcium chloride over 5 minutes.",
+        [
+         "el_ukka_k"
+        ]
+       ],
+       [
+        "Repeat the ECG, and repeat the dose after 5 to 10 minutes if changes persist. Calcium does not lower potassium, and its effect lasts under an hour.",
+        []
+       ]
+      ],
+      [
+       [
+        "Move potassium into cells at 6.5 mmol/L or more. Give 10 units of soluble insulin with 25 g of glucose IV. Consider the same at 6.0 to 6.4. If glucose was below 7 mmol/L (126 mg/dL) before treatment, follow with 10% glucose at 50 mL/h for 5 hours.",
+        [
+         "el_ukka_k"
+        ]
+       ]
+      ],
+      [
+       [
+        "Add nebulised salbutamol 10 to 20 mg. Never use it as the only treatment for severe hyperkalaemia.",
+        [
+         "el_ukka_k"
+        ]
+       ],
+       [
+        "Use the lower dose, or none, in ischaemic heart disease or tachyarrhythmia.",
+        []
+       ]
+      ],
+      [
+       [
+        "Remove potassium. Sodium zirconium cyclosilicate 10 g three times a day for up to 72 hours is an option at 6.0 or more. Restore volume so that the kidney can work. Give furosemide only to a patient who is not dry.",
+        []
+       ]
+      ],
+      [
+       [
+        "Call for dialysis early in kidney failure, or when potassium stays at 6.5 or more despite treatment.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Sodium bicarbonate is not advised as routine treatment.",
+       [
+        "el_ukka_k"
+       ]
+      ],
+      [
+       "Consider it when there is also severe acidosis.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Monitoring"
+    },
+    {
+     "t": {
+      "title": "After insulin and glucose",
+      "cols": [
+       "Test",
+       "When"
+      ],
+      "rows": [
+       [
+        "Glucose",
+        "0, 30, 60, 90 and 120 minutes, then hourly to 6 hours"
+       ],
+       [
+        "Potassium",
+        "1, 2, 4, 6 and 24 hours"
+       ]
+      ],
+      "src": [
+       "el_ukka_k"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "Hypoglycaemia is the commonest harm of treatment and can come hours later. It is easily missed in a sedated or drowsy patient.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Causes to look for in neurosurgical patients"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Suxamethonium given more than about 2 to 3 days after spinal cord injury, stroke with paralysis, burns or prolonged immobility. It can cause cardiac arrest. Use rocuronium.",
+        []
+       ]
+      ],
+      [
+       [
+        "Stopping a barbiturate infusion, when potassium leaves the cells again.",
+        []
+       ]
+      ],
+      [
+       [
+        "Rhabdomyolysis after prolonged seizures, a long prone operation or propofol infusion syndrome.",
+        []
+       ]
+      ],
+      [
+       [
+        "Massive transfusion.",
+        []
+       ]
+      ],
+      [
+       [
+        "Acute kidney injury after mannitol or contrast.",
+        []
+       ]
+      ],
+      [
+       [
+        "Adrenal insufficiency, including after pituitary surgery, though potassium is usually normal in pituitary disease.",
+        []
+       ]
+      ],
+      [
+       [
+        "Drugs: ACE inhibitors, spironolactone, trimethoprim, heparin, NSAIDs and tacrolimus.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Give calcium through a large, secure vein. Leakage causes tissue necrosis. Never mix it with bicarbonate or ceftriaxone in the same line.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The repeat interval for calcium, the lower salbutamol dose in heart disease and the time window for suxamethonium are standard teaching, and differ slightly between units.",
+    "Sodium zirconium cyclosilicate supply in India should be checked locally. Calcium polystyrene sulfonate is the older alternative and works slowly."
+   ],
+   "src": [
+    "el_ukka_k"
+   ],
+   "drugs": [
+    "calcium-gluconate",
+    "furosemide",
+    "glucose-iv",
+    "insulin-regular",
+    "sodium-bicarbonate",
+    "suxamethonium"
+   ],
+   "scores": [],
+   "consent": []
+  },
+  {
+   "id": "hypernatraemia",
+   "group": "Neurocritical care",
+   "title": "Hypernatraemia",
+   "summary": "Working out why water was lost, replacing it at a safe rate, and when a high sodium is deliberate.",
+   "keywords": [
+    "hypernatraemia",
+    "hypernatremia",
+    "high sodium",
+    "water deficit",
+    "free water",
+    "dehydration",
+    "diabetes insipidus",
+    "polyuria"
+   ],
+   "tool": "waterdeficit",
+   "body": [
+    {
+     "p": [
+      [
+       "A sodium above 145 mmol/L means too little water for the sodium in the body. It almost always means that the patient could not drink, or was not given enough water. In neurosurgical patients the usual reasons are diabetes insipidus, osmotic diuretics, hypertonic saline, fever and unreplaced losses. Thirst protects a conscious patient, so a high sodium in an awake patient suggests a hypothalamic lesion or no access to water.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "First questions"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Is it deliberate? Sodium of 145 to 155 mmol/L may be the target during hypertonic saline for raised intracranial pressure. Do not correct it without asking the team.",
+        []
+       ]
+      ],
+      [
+       [
+        "How long has it been there? Under 48 hours is acute. Treat an unknown duration as chronic.",
+        []
+       ]
+      ],
+      [
+       [
+        "What is the volume status? Shock is treated first, with isotonic crystalloid, whatever the sodium.",
+        []
+       ]
+      ],
+      [
+       [
+        "How much urine, and how concentrated?",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Urine points to the cause",
+      "cols": [
+       "Urine",
+       "Likely cause"
+      ],
+      "rows": [
+       [
+        "Large volume, osmolality below 300 mOsm/kg",
+        "Diabetes insipidus, central or nephrogenic (lithium, high calcium, low potassium)"
+       ],
+       [
+        "Large volume, osmolality above 300 mOsm/kg",
+        "Osmotic diuresis: mannitol, glucose, urea"
+       ],
+       [
+        "Small volume, osmolality above 600 mOsm/kg",
+        "Lost or missing water: fever, sweating, diarrhoea, poor intake"
+       ],
+       [
+        "High urine sodium with fluid overload",
+        "Salt gain: hypertonic saline, sodium bicarbonate"
+       ]
+      ],
+      "src": [
+       "p7_seay2020",
+       "nc_oxford"
+      ]
+     }
+    },
+    {
+     "h": "Replacing the water"
+    },
+    {
+     "p": [
+      [
+       "The deficit in litres is about total body water multiplied by (sodium divided by 140, minus 1). Total body water is roughly 60% of weight in men and 50% in women and older people. The formula leaves out continuing losses, which must be added. A patient with diabetes insipidus who passes 5 L a day will never catch up on the deficit alone.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Give the water by mouth or by feeding tube when the gut works. If not, use 5% glucose or 0.45% saline, and watch the glucose. Treat the cause as well: desmopressin for central diabetes insipidus, stopping mannitol, or a loop diuretic with water when sodium has been gained.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "How fast"
+    },
+    {
+     "p": [
+      [
+       "The usual advice is a fall of no more than 0.5 mmol/L per hour, or about 10 mmol/L in 24 hours, when hypernatraemia is chronic. Acute hypernatraemia can be corrected faster, at up to 1 mmol/L per hour.",
+       [
+        "p7_seay2020"
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "This limit comes mostly from infants. In a study of critically ill adults, faster correction was not linked to more deaths, seizures or cerebral oedema.",
+       [
+        "p7_chauhan2019"
+       ]
+      ],
+      [
+       "A review of adult studies in 2025 found no major neurological harm below 1 mmol/L per hour.",
+       [
+        "p7_hnmeta2025"
+       ]
+      ],
+      [
+       "Slow, incomplete correction may itself be harmful. In a patient with brain swelling, however, a fall in sodium draws water into the brain, so the cautious limit still makes sense there.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Check sodium every 4 to 6 hours at first, and recalculate. Stop and rethink if the patient becomes drowsy or has a seizure during correction.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "In a patient with raised intracranial pressure, never let a sodium that has been held high fall quickly. Bring it down slowly, with pressure monitoring where it is available.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The urine osmolality bands are teaching values and overlap in partial diabetes insipidus.",
+    "The safe correction rate in adults with acute brain injury has not been tested in a trial."
+   ],
+   "src": [
+    "p7_seay2020",
+    "nc_oxford",
+    "p7_chauhan2019",
+    "p7_hnmeta2025"
+   ],
+   "drugs": [
+    "desmopressin",
+    "furosemide",
+    "glucose-iv",
+    "hypertonic-saline"
+   ],
+   "scores": [
+    "osmolality"
+   ],
+   "consent": []
+  },
+  {
+   "id": "hypocalcaemia",
+   "group": "Neurocritical care",
+   "title": "Hypocalcaemia",
+   "summary": "A treatable cause of seizures and tetany, with the doses of IV calcium and what to check first.",
+   "keywords": [
+    "hypocalcaemia",
+    "hypocalcemia",
+    "low calcium",
+    "tetany",
+    "trousseau",
+    "chvostek",
+    "calcium gluconate",
+    "vitamin d",
+    "parathyroid",
+    "seizure"
+   ],
+   "tool": "calcium",
+   "body": [
+    {
+     "p": [
+      [
+       "Low calcium makes nerves and muscles excitable. It causes tingling around the mouth and in the fingers, cramps, carpopedal spasm, laryngospasm and seizures, and it lengthens the QT interval. In India severe vitamin D deficiency is a common cause, and children can present with seizures. Seizures from low calcium do not stop with antiseizure drugs until calcium is given.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Confirm it"
+    },
+    {
+     "p": [
+      [
+       "Use ionised calcium when it is available. Otherwise correct the total for albumin, because a low albumin lowers total calcium without affecting the ionised part. The correction is unreliable in critical illness. Symptoms usually start below an adjusted calcium of about 1.9 mmol/L (7.6 mg/dL), and depend on how fast it fell.",
+       [
+        "p7_sfe_hypoca"
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Send phosphate, magnesium, creatinine, alkaline phosphatase, 25-hydroxyvitamin D and parathyroid hormone before treatment, and do an ECG.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Reading the results",
+      "cols": [
+       "Pattern",
+       "Think of"
+      ],
+      "rows": [
+       [
+        "Low PTH, high phosphate",
+        "Hypoparathyroidism: neck surgery, autoimmune, genetic"
+       ],
+       [
+        "High PTH, low phosphate",
+        "Vitamin D deficiency"
+       ],
+       [
+        "High PTH, high phosphate",
+        "Kidney failure, or pseudohypoparathyroidism"
+       ],
+       [
+        "Low magnesium",
+        "Magnesium deficiency, which blocks PTH"
+       ],
+       [
+        "Sudden fall in a sick patient",
+        "Massive transfusion with citrate, pancreatitis, rhabdomyolysis, sepsis"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "h": "Severe: symptoms, or below 1.9 mmol/L"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Give 10 to 20 mL of 10% calcium gluconate in 50 to 100 mL of 5% glucose IV over 10 minutes, with ECG monitoring. Repeat until symptoms settle.",
+        [
+         "p7_sfe_hypoca"
+        ]
+       ]
+      ],
+      [
+       [
+        "Follow with an infusion: 100 mL of 10% calcium gluconate in 1 L of 0.9% saline or 5% glucose, at 50 to 100 mL/h, adjusted to the level.",
+        [
+         "p7_sfe_hypoca"
+        ]
+       ],
+       [
+        "Use saline when the brain is injured.",
+        []
+       ]
+      ],
+      [
+       [
+        "Correct low magnesium, with magnesium sulfate 6 g (24 mmol) over 24 hours.",
+        [
+         "p7_sfe_hypoca"
+        ]
+       ],
+       [
+        "Calcium will not rise until magnesium does.",
+        []
+       ]
+      ],
+      [
+       [
+        "Start calcitriol or alfacalcidol early in hypoparathyroidism.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Mild and without symptoms"
+    },
+    {
+     "p": [
+      [
+       "Give oral calcium, replace vitamin D when it is deficient, and stop the drug responsible. Recheck within days.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Neurological points"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Phenytoin, phenobarbital, carbamazepine and primidone speed the breakdown of vitamin D. Check bone health in long-term users.",
+        []
+       ]
+      ],
+      [
+       [
+        "Basal ganglia calcification on CT with seizures or parkinsonism suggests hypoparathyroidism. Check calcium, phosphate and PTH.",
+        []
+       ]
+      ],
+      [
+       [
+        "Raised intracranial pressure with papilloedema can occur in chronic hypocalcaemia.",
+        []
+       ]
+      ],
+      [
+       [
+        "Bisphosphonates and denosumab can cause severe hypocalcaemia when vitamin D is deficient. Check it before the first dose.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "In a patient taking digoxin, give calcium slowly and with continuous ECG monitoring. Do not run calcium and phosphate or bicarbonate through the same line.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The table of patterns and the neurological points are standard teaching.",
+    "The dose for children is by weight and is on the calcium gluconate page."
+   ],
+   "src": [
+    "p7_sfe_hypoca"
+   ],
+   "drugs": [
+    "calcium-gluconate",
+    "magnesium-sulfate",
+    "phenobarbital",
+    "phenytoin"
+   ],
+   "scores": [],
+   "consent": []
+  },
+  {
+   "id": "hypokalaemia",
+   "group": "Neurocritical care",
+   "title": "Hypokalaemia: finding the cause and treating it",
+   "summary": "Severity, ECG changes, the causes that matter in neurology and neurosurgery, and how to replace potassium.",
+   "keywords": [
+    "hypokalaemia",
+    "hypokalemia",
+    "low potassium",
+    "kcl",
+    "potassium",
+    "u wave",
+    "weakness",
+    "paralysis",
+    "renal tubular acidosis"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "A potassium below 3.5 mmol/L is common in neurocritical care, and mild falls cause no symptoms. Below about 2.5 mmol/L there is a risk of paralysis, rhabdomyolysis, ileus and ventricular arrhythmia. The danger comes earlier in patients with heart disease, a long QT interval, subarachnoid haemorrhage or digoxin treatment.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Severity",
+      "cols": [
+       "Potassium (mmol/L)",
+       "Usual findings",
+       "Route"
+      ],
+      "rows": [
+       [
+        "3.0 to 3.4",
+        "Often none",
+        "Oral"
+       ],
+       [
+        "2.5 to 2.9",
+        "Weakness, cramps, constipation",
+        "Oral; IV if symptoms, ECG changes or no enteral route"
+       ],
+       [
+        "Below 2.5",
+        "Paralysis, arrhythmia, rhabdomyolysis",
+        "IV with ECG monitoring, plus oral"
+       ]
+      ],
+      "src": [
+       "p7_gennari1998",
+       "el_kcl_uk"
+      ]
+     }
+    },
+    {
+     "h": "ECG"
+    },
+    {
+     "p": [
+      [
+       "Look for flat T waves, ST depression, prominent U waves and a QT interval that seems long because T and U merge. Changes correlate poorly with the level. Their absence does not make a very low level safe.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Causes"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Shift into cells: insulin, salbutamol, adrenaline, noradrenaline, alkalosis, barbiturate coma, cooling, and the surge of catecholamines after head injury. Total body potassium is normal, so replacement can overshoot when the shift ends.",
+        []
+       ]
+      ],
+      [
+       [
+        "Loss from the gut: diarrhoea, and vomiting or gastric drainage, which waste potassium in the urine through alkalosis.",
+        []
+       ]
+      ],
+      [
+       [
+        "Loss from the kidney: mannitol, furosemide, thiazides, high-dose steroids, amphotericin, low magnesium, renal tubular acidosis and hyperaldosteronism.",
+        []
+       ]
+      ],
+      [
+       [
+        "Poor intake and refeeding.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "A spot urine potassium separates these. Below about 1.5 mmol per mmol of creatinine, the kidney is holding on to potassium. A higher value means that it is losing it. Check bicarbonate as well. A low bicarbonate with a high urine potassium suggests renal tubular acidosis, which often presents in India as sudden paralysis.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "The weak patient with a low potassium"
+    },
+    {
+     "p": [
+      [
+       "Acute flaccid weakness with a low potassium can look like Guillain-Barré syndrome. Reflexes are reduced in both, but sensation, sphincters and the face are usually spared in hypokalaemic paralysis. Measure potassium, thyroid function, bicarbonate and creatine kinase before planning immunoglobulin.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Replacing it"
+    },
+    {
+     "p": [
+      [
+       "A fall of 0.3 mmol/L is a deficit of about 100 mmol, when it is caused by loss and not by a shift.",
+       [
+        "p7_gennari1998"
+       ]
+      ],
+      [
+       "The deficit is therefore large and takes days to replace.",
+       []
+      ]
+     ]
+    },
+    {
+     "ol": [
+      [
+       [
+        "Oral potassium chloride 40 to 100 mmol a day, no more than 20 mmol a dose.",
+        [
+         "el_kcl_oral"
+        ]
+       ]
+      ],
+      [
+       [
+        "IV potassium chloride at up to 10 mmol/h, at no more than 40 mmol/L in a peripheral vein.",
+        [
+         "el_kcl_premix",
+         "el_kcl_uk"
+        ]
+       ]
+      ],
+      [
+       [
+        "Up to 20 mmol/h only with continuous ECG monitoring. Faster rates are for a level below 2 mmol/L with ECG changes.",
+        [
+         "el_kcl_premix",
+         "el_kcl_uk"
+        ]
+       ]
+      ],
+      [
+       [
+        "Mix it in saline. Glucose releases insulin and can lower potassium further.",
+        []
+       ]
+      ],
+      [
+       [
+        "Correct magnesium at the same time. Potassium will not stay up while magnesium is low.",
+        []
+       ]
+      ],
+      [
+       [
+        "Recheck 1 to 2 hours after an IV course, and at least daily.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Never give potassium chloride as a bolus or from an undiluted ampoule. In kidney failure, halve the dose and recheck early.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "Halving the dose in kidney failure is common practice, not a figure from a cited guideline.",
+    "The urine potassium cut-off is a guide and is unreliable in advanced kidney disease."
+   ],
+   "src": [
+    "p7_gennari1998",
+    "el_kcl_uk",
+    "el_kcl_oral",
+    "el_kcl_premix"
+   ],
+   "drugs": [
+    "magnesium-sulfate",
+    "potassium-chloride"
    ],
    "scores": [],
    "consent": []
@@ -8155,6 +12400,218 @@
     "lidocaine",
     "lipid-emulsion",
     "ropivacaine"
+   ],
+   "scores": [],
+   "consent": []
+  },
+  {
+   "id": "low-pressure-headache",
+   "group": "Headache",
+   "title": "Low-pressure headache: spontaneous leak and after lumbar puncture",
+   "summary": "Headache on standing: when to scan, when to patch, and why the subdural collections should not be drained first.",
+   "keywords": [
+    "intracranial hypotension",
+    "sih",
+    "csf leak",
+    "orthostatic headache",
+    "post dural puncture headache",
+    "pdph",
+    "blood patch",
+    "caffeine",
+    "brain sag",
+    "lumbar puncture"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "A headache that starts within minutes of standing and eases on lying down is caused by low CSF volume. The leak may follow a lumbar puncture, epidural or spinal surgery, or may be spontaneous, from a tear in the spinal dura or a fistula between CSF and a vein. The postural pattern fades with time, so ask what the headache was like in the first week.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Spontaneous intracranial hypotension"
+    },
+    {
+     "p": [
+      [
+       "Think of it with an orthostatic headache, a headache that builds through the day, or a thunderclap headache that then becomes orthostatic. Neck pain, muffled hearing, tinnitus, dizziness and nausea are common.",
+       [
+        "p7_cheema2023"
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "MRI of the brain with contrast is the first test, with MRI of the whole spine if possible.",
+       [
+        "p7_cheema2023"
+       ]
+      ],
+      [
+       "Look for:",
+       []
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "Smooth, diffuse enhancement of the dura.",
+        []
+       ]
+      ],
+      [
+       [
+        "Subdural collections on both sides.",
+        []
+       ]
+      ],
+      [
+       [
+        "Engorged venous sinuses and an enlarged pituitary.",
+        []
+       ]
+      ],
+      [
+       [
+        "Sagging of the brainstem, which can be mistaken for a Chiari malformation.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "A normal scan does not exclude it. Do not do a lumbar puncture simply to prove low pressure. The pressure is often normal, and the puncture adds another leak.",
+       [
+        "p7_cheema2023"
+       ]
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Steps in treatment",
+      "cols": [
+       "Step",
+       "What to do"
+      ],
+      "rows": [
+       [
+        "First 2 weeks at most",
+        "Rest, 2 to 2.5 L of fluid a day, abdominal binder, simple analgesia"
+       ],
+       [
+        "Then",
+        "Epidural blood patch without locating the leak; as much blood as tolerated, ideally 20 mL or more, up to 40 mL"
+       ],
+       [
+        "No lasting benefit",
+        "A second patch after 2 to 4 weeks, or myelography"
+       ],
+       [
+        "Leak found",
+        "Targeted patch, surgery, or embolisation of a CSF-venous fistula"
+       ]
+      ],
+      "src": [
+       "p7_cheema2023"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "After a patch, the patient should lie flat as much as possible for 1 to 3 days, and avoid bending, straining and heavy lifting for 4 to 6 weeks.",
+       [
+        "p7_cheema2023"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Complications"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Subdural haematoma: treat the leak first if the collection is small. Drainage without closing the leak often fails, and can make the patient worse. A large collection with mass effect may need both.",
+        [
+         "p7_cheema2023"
+        ]
+       ]
+      ],
+      [
+       [
+        "Cerebral venous thrombosis: suspect it when the headache loses its postural pattern or changes suddenly.",
+        []
+       ]
+      ],
+      [
+       [
+        "Rebound high pressure after a patch: the headache is now worse lying down. It is usually mild and settles.",
+        []
+       ]
+      ],
+      [
+       [
+        "Coma from brain sag: lie the patient flat or head down, and arrange an urgent patch.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "After a lumbar puncture"
+    },
+    {
+     "p": [
+      [
+       "Headache starts within 5 days, and most settle within 1 to 2 weeks. To prevent it, use a thin atraumatic (pencil-point) needle. Bed rest after the puncture does not prevent it.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Treat with simple analgesia, fluids by mouth and caffeine. Offer an epidural blood patch when the headache is severe or stops normal activity. Before a patch, exclude fever, a clotting disorder and anticoagulants.",
+       [
+        "p7_pdph2024"
+       ]
+      ],
+      [
+       "Get a scan if the headache is no longer postural, or if there is a focal deficit, seizure, fever or drowsiness.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "In a patient under 60 with subdural collections on both sides and no injury, think of a CSF leak before drilling burr holes.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The advice after lumbar puncture summarises standard practice and a 2024 international guideline whose full text was not re-read for this version."
+   ],
+   "src": [
+    "p7_cheema2023",
+    "p7_pdph2024"
+   ],
+   "drugs": [
+    "paracetamol"
    ],
    "scores": [],
    "consent": []
@@ -10701,6 +15158,211 @@
    "consent": []
   },
   {
+   "id": "nph",
+   "group": "Neurosurgery",
+   "title": "Normal pressure hydrocephalus",
+   "summary": "Gait first, then memory and bladder: how to select patients for a shunt, and what the first large placebo-controlled trial showed.",
+   "keywords": [
+    "nph",
+    "inph",
+    "normal pressure hydrocephalus",
+    "shunt",
+    "tap test",
+    "gait",
+    "dementia",
+    "incontinence",
+    "evans index",
+    "desh",
+    "magnetic gait"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Idiopathic normal pressure hydrocephalus is a treatable cause of falls and slow thinking in older people. The patient has large ventricles, a normal CSF pressure at lumbar puncture, and trouble with walking, thinking and the bladder. Not every patient has all three. Walking is affected first, and responds best to a shunt.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Recognising it"
+    },
+    {
+     "p": [
+      [
+       "The gait is slow, short-stepped and wide-based, with feet that seem stuck to the floor and several steps needed to turn. Arm swing is kept. Thinking is slow, with poor attention and planning. Urgency comes before incontinence. Onset is gradual, after the age of 40, over at least 3 to 6 months.",
+       [
+        "p7_relkin2005"
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Doubt the diagnosis if memory loss comes first with normal walking, or if there is a rest tremor, aphasia or a rapid course. Alzheimer's disease, small vessel disease, Parkinson's disease, cervical myelopathy and lumbar stenosis are common at this age, and may be present as well.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Imaging"
+    },
+    {
+     "t": {
+      "title": "What to look for on MRI or CT",
+      "cols": [
+       "Sign",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "Evans index above 0.3",
+        "Ventricles are enlarged; needed, but not specific"
+       ],
+       [
+        "Tight sulci at the vertex with wide Sylvian fissures (DESH)",
+        "Supports the diagnosis"
+       ],
+       [
+        "Callosal angle below 90 degrees",
+        "Supports the diagnosis"
+       ],
+       [
+        "Wide sulci everywhere",
+        "Suggests atrophy"
+       ],
+       [
+        "Aqueduct stenosis or a mass",
+        "Another type of hydrocephalus; consider endoscopic treatment"
+       ]
+      ],
+      "src": [
+       "p7_relkin2005",
+       "p7_japan_inph"
+      ]
+     }
+    },
+    {
+     "h": "Predicting the response"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Tap test: time a 10-metre walk and a stand-up-and-go test, and do a short cognitive test. Remove 30 to 50 mL of CSF. Repeat the tests over the next 1 to 24 hours. Film the walk before and after.",
+        []
+       ]
+      ],
+      [
+       [
+        "Measure the opening pressure. If it is above about 25 cm of water, look for another cause.",
+        []
+       ]
+      ],
+      [
+       [
+        "If the tap test is negative but suspicion is high, use external lumbar drainage for about 3 days, or an infusion test. A negative tap test does not exclude benefit.",
+        [
+         "p7_japan_inph"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "What a shunt achieves"
+    },
+    {
+     "p": [
+      [
+       "The PENS trial was the first large placebo-controlled trial. It took 99 patients whose gait had improved after CSF drainage, gave all of them an adjustable shunt, and set half of the valves so high that they did not drain. At 3 months, walking speed rose by 0.23 m/s with an open valve, against 0.03 m/s with the placebo setting. Balance also improved.",
+       [
+        "p7_pens2025"
+       ]
+      ],
+      [
+       "Thinking and bladder control improve less reliably. The result applies to patients who respond to drainage.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "The usual operation is a ventriculoperitoneal shunt with a programmable valve. A lumboperitoneal shunt is an alternative. Start with a high setting and lower it in steps, guided by gait and scans.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "After surgery"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Headache on standing, or a subdural collection on the scan, means overdrainage. Raise the valve setting.",
+        []
+       ]
+      ],
+      [
+       [
+        "Loss of benefit after a good start suggests a blocked shunt or another disease.",
+        []
+       ]
+      ],
+      [
+       [
+        "Check the valve setting after an MRI, unless the valve is resistant to magnets.",
+        []
+       ]
+      ],
+      [
+       [
+        "Review anticoagulants and antiplatelets carefully. They raise the risk of a subdural haematoma.",
+        []
+       ]
+      ],
+      [
+       [
+        "Continue physiotherapy and prevention of falls.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Do not leave a patient with a clear gait disorder and large ventricles labelled as having dementia without a tap test.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The opening pressure limit and the timing of tests after the tap differ slightly between guidelines."
+   ],
+   "src": [
+    "p7_relkin2005",
+    "p7_japan_inph",
+    "p7_pens2025"
+   ],
+   "drugs": [
+    "donepezil"
+   ],
+   "scores": [
+    "evans"
+   ],
+   "consent": [
+    "vp-shunt",
+    "lumbar-drain",
+    "va-vpl-shunt"
+   ]
+  },
+  {
    "id": "open-skull-fracture",
    "group": "Neurocritical care",
    "title": "Open skull fracture, penetrating injury and CSF leak",
@@ -11930,6 +16592,253 @@
    "consent": []
   },
   {
+   "id": "periodic-paralysis",
+   "group": "Neuromuscular",
+   "title": "Periodic paralysis and acute hypokalaemic weakness",
+   "summary": "Sudden limb weakness with an abnormal potassium: safe replacement, rebound, and the search for thyroid and kidney causes.",
+   "keywords": [
+    "periodic paralysis",
+    "hypokalaemic",
+    "thyrotoxic",
+    "hyperkalaemic",
+    "andersen tawil",
+    "weakness",
+    "quadriparesis",
+    "potassium",
+    "renal tubular acidosis"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "A young adult who wakes unable to move the limbs, with normal sensation and a clear mind, may have periodic paralysis. In India, much acute hypokalaemic paralysis has a cause that can be treated, above all thyrotoxicosis, renal tubular acidosis and gastroenteritis. Always look for one before calling it genetic.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Recognising it"
+    },
+    {
+     "t": {
+      "title": "The main forms",
+      "cols": [
+       "",
+       "Hypokalaemic",
+       "Hyperkalaemic"
+      ],
+      "rows": [
+       [
+        "Potassium in the attack",
+        "Below 3.5 mmol/L",
+        "Above 4.5 mmol/L, or normal"
+       ],
+       [
+        "Length",
+        "Hours to days",
+        "Usually under 2 hours"
+       ],
+       [
+        "Triggers",
+        "Rest after exercise, a large carbohydrate meal",
+        "Rest after exercise, fasting, potassium, cold"
+       ],
+       [
+        "Myotonia",
+        "No",
+        "Often"
+       ]
+      ],
+      "src": [
+       "p7_statland2018"
+      ],
+      "note": "Andersen-Tawil syndrome adds ventricular arrhythmia, a long QT interval and unusual facial features. Potassium may be low, normal or high."
+     }
+    },
+    {
+     "p": [
+      [
+       "Breathing, swallowing and eye movements are usually spared, and reflexes are reduced. Weakness of the face, sensory loss or bladder symptoms should make you think of Guillain-Barré syndrome or a cord lesion.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Immediate tests"
+    },
+    {
+     "p": [
+      [
+       "Potassium, magnesium, phosphate, bicarbonate, creatinine, creatine kinase, thyroid function, urine potassium and creatinine, and an ECG with continuous monitoring.",
+       []
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "High thyroxine: thyrotoxic periodic paralysis, most common in Asian men. Signs of thyrotoxicosis may be slight.",
+        []
+       ]
+      ],
+      [
+       [
+        "Low bicarbonate with urine pH above 5.5: distal renal tubular acidosis. Look for Sjögren syndrome.",
+        []
+       ]
+      ],
+      [
+       [
+        "High bicarbonate: vomiting, diuretics, Gitelman syndrome or hyperaldosteronism.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Treating an attack with low potassium"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Give potassium chloride by mouth if the patient can swallow: 0.2 to 0.4 mmol/kg every 30 minutes, with a maximum of 200 to 250 mmol a day.",
+        [
+         "p7_statland2018"
+        ]
+       ],
+       [
+        "Do not use slow-release tablets.",
+        []
+       ]
+      ],
+      [
+       [
+        "If IV potassium is needed, the review advises 40 mmol/L in 5% mannitol, at no more than 20 mmol/h with ECG monitoring.",
+        [
+         "p7_statland2018"
+        ]
+       ],
+       [
+        "Glucose lowers potassium further, and saline may also worsen weakness.",
+        []
+       ]
+      ],
+      [
+       [
+        "Recheck potassium every 1 to 2 hours. Gentle movement can shorten an attack.",
+        []
+       ]
+      ],
+      [
+       [
+        "In thyrotoxic paralysis use less potassium, because little has been lost and rebound is common. Propranolol 3 mg/kg by mouth has been reported to end attacks.",
+        []
+       ]
+      ],
+      [
+       [
+        "In renal tubular acidosis, correct potassium before bicarbonate. Alkali lowers potassium further.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Rebound hyperkalaemia is a real danger. When the attack ends, potassium leaves the cells. Slow the replacement as soon as power begins to return.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Treating an attack with high potassium"
+    },
+    {
+     "p": [
+      [
+       "Mild exercise and a carbohydrate snack may be enough. Salbutamol by inhaler can help.",
+       [
+        "p7_statland2018"
+       ]
+      ],
+      [
+       "Treat severe hyperkalaemia in the usual way.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Prevention"
+    },
+    {
+     "p": [
+      [
+       "Treat the cause. Curing thyrotoxicosis ends thyrotoxic attacks. For the inherited forms:",
+       [
+        "p7_statland2018"
+       ]
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "Avoid triggers. In the hypokalaemic form, eat small, low-carbohydrate meals and limit salt.",
+        []
+       ]
+      ],
+      [
+       [
+        "Acetazolamide 125 to 1000 mg a day helps many, but makes some with the hypokalaemic form worse.",
+        []
+       ]
+      ],
+      [
+       [
+        "Potassium supplements or a potassium-sparing diuretic are options in the hypokalaemic form, and a thiazide in the hyperkalaemic form.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Send genetic testing. It finds a mutation in 60 to 70%.",
+       [
+        "p7_statland2018"
+       ]
+      ],
+      [
+       "Warn the anaesthetist before any operation, and avoid suxamethonium.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The propranolol dose comes from case reports in thyrotoxic paralysis. Do not use it in asthma.",
+    "Oral doses this high need ECG monitoring and frequent levels. They are far above the usual replacement dose."
+   ],
+   "src": [
+    "p7_statland2018"
+   ],
+   "drugs": [
+    "acetazolamide",
+    "potassium-chloride",
+    "propranolol"
+   ],
+   "scores": [
+    "mrc"
+   ],
+   "consent": []
+  },
+  {
    "id": "periop-antithrombotic",
    "group": "Perioperative neurosurgery",
    "title": "Antithrombotic drugs before and after neurosurgery",
@@ -13076,6 +17985,209 @@
    "consent": []
   },
   {
+   "id": "pres-rcvs",
+   "group": "Stroke",
+   "title": "PRES and reversible cerebral vasoconstriction",
+   "summary": "Two related and mostly reversible syndromes: seizures and visual loss with high pressure, and repeated thunderclap headache.",
+   "keywords": [
+    "pres",
+    "rcvs",
+    "posterior reversible encephalopathy",
+    "reversible cerebral vasoconstriction",
+    "thunderclap",
+    "hypertensive encephalopathy",
+    "tacrolimus",
+    "cortical blindness"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Posterior reversible encephalopathy syndrome (PRES) is brain oedema from leaking vessels. Reversible cerebral vasoconstriction syndrome (RCVS) is widespread, temporary narrowing of the cerebral arteries. They share triggers and can occur together, especially after childbirth. Most patients recover, but both can cause haemorrhage and infarction, and both are missed when the first scan is normal.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Telling them apart",
+      "cols": [
+       "",
+       "PRES",
+       "RCVS"
+      ],
+      "rows": [
+       [
+        "Onset",
+        "Hours to days",
+        "Seconds; repeated over 1 to 2 weeks"
+       ],
+       [
+        "Headache",
+        "Dull, or none",
+        "Thunderclap"
+       ],
+       [
+        "Seizures",
+        "Common, often the first sign",
+        "Uncommon"
+       ],
+       [
+        "Vision",
+        "Blurring, field loss, cortical blindness",
+        "Usually normal"
+       ],
+       [
+        "Imaging",
+        "Oedema, mainly parietal and occipital, on MRI FLAIR",
+        "Beaded arteries on angiography"
+       ],
+       [
+        "Triggers",
+        "Severe hypertension, eclampsia, kidney failure, tacrolimus, ciclosporin, chemotherapy, sepsis",
+        "Childbirth, nasal decongestants, triptans, SSRIs, cannabis, sex, exertion"
+       ]
+      ],
+      "src": [
+       "p7_fugate2015",
+       "p7_ducros2012"
+      ]
+     }
+    },
+    {
+     "h": "First steps"
+    },
+    {
+     "ol": [
+      [
+       [
+        "A first thunderclap headache is a subarachnoid haemorrhage until excluded. Do a CT and CT angiography, then a lumbar puncture where it is indicated.",
+        []
+       ]
+      ],
+      [
+       [
+        "Do MRI with FLAIR, diffusion, susceptibility and venography. Venous thrombosis is a close mimic of both, and is common after childbirth.",
+        []
+       ]
+      ],
+      [
+       [
+        "Check blood pressure, kidney function, magnesium, pregnancy status and drug levels.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Treating PRES"
+    },
+    {
+     "p": [
+      [
+       "Remove the cause. This matters more than any drug.",
+       []
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "Lower severe hypertension smoothly with an IV infusion, such as labetalol or nicardipine. Aim for a fall of up to about 25% in the first hours. Avoid sudden drops, because the brain has lost its autoregulation.",
+        [
+         "p7_fugate2015"
+        ]
+       ]
+      ],
+      [
+       [
+        "Stop or change the immunosuppressant or chemotherapy, with the team that prescribed it.",
+        []
+       ]
+      ],
+      [
+       [
+        "Treat seizures, and correct low magnesium. Long-term antiseizure treatment is not usually needed once the oedema has gone.",
+        []
+       ]
+      ],
+      [
+       [
+        "In pregnancy, or up to 6 weeks after delivery, treat as eclampsia with magnesium sulfate.",
+        []
+       ]
+      ],
+      [
+       [
+        "Watch the posterior fossa. Severe swelling there can cause hydrocephalus and may need surgery.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Treating RCVS"
+    },
+    {
+     "p": [
+      [
+       "Stop the vasoactive drug, and advise rest from exertion, straining and sex for some weeks. Give analgesia without triptans or ergots. Nimodipine may reduce the headaches, but it has not been shown to prevent stroke.",
+       [
+        "p7_ducros2012"
+       ]
+      ],
+      [
+       "Avoid lowering the blood pressure too far.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Do not give steroids for presumed vasculitis in a patient with thunderclap headache. In RCVS, steroids are linked with a worse outcome.",
+       [
+        "p7_singhal2016"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Is it vasculitis?"
+    },
+    {
+     "p": [
+      [
+       "Primary angiitis of the brain has a slow, dull headache, abnormal CSF and infarcts of different ages. In RCVS the CSF is normal or nearly so, and the arteries return to normal within about 12 weeks. Repeat the angiogram at that time to prove it.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The blood pressure figure for PRES comes from expert practice. No trial has tested a target."
+   ],
+   "src": [
+    "p7_fugate2015",
+    "p7_ducros2012",
+    "p7_singhal2016"
+   ],
+   "drugs": [
+    "labetalol",
+    "levetiracetam",
+    "magnesium-sulfate",
+    "nicardipine",
+    "nimodipine",
+    "tacrolimus"
+   ],
+   "scores": [
+    "ottawasah"
+   ],
+   "consent": []
+  },
+  {
    "id": "prolactinoma",
    "group": "Neurosurgery",
    "title": "High prolactin and prolactinoma",
@@ -13523,6 +18635,182 @@
     "gabapentin",
     "morphine",
     "propranolol"
+   ],
+   "scores": [],
+   "consent": []
+  },
+  {
+   "id": "refeeding",
+   "group": "Neurocritical care",
+   "title": "Refeeding syndrome",
+   "summary": "Who is at risk, how to start feeding, and how to replace phosphate, potassium, magnesium and thiamine.",
+   "keywords": [
+    "refeeding",
+    "phosphate",
+    "hypophosphataemia",
+    "malnutrition",
+    "starvation",
+    "feeding",
+    "enteral",
+    "ryles tube",
+    "thiamine",
+    "nutrition"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "When a starved patient is fed, insulin rises and drives phosphate, potassium and magnesium into cells. The levels in blood fall steeply, most often in the first 72 hours. The result can be arrhythmia, heart failure, respiratory muscle weakness, seizures or delirium. Thiamine is used up at the same time, and Wernicke encephalopathy can follow.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Think of it in a patient with a long history of swallowing difficulty, a brain or skull base tumour with weight loss, alcohol dependence, tuberculosis or neglect after a stroke, and in any patient kept nil by mouth for more than 5 days. Glucose in IV fluid counts as feeding.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Who is at high risk"
+    },
+    {
+     "t": {
+      "title": "National Institute for Health and Care Excellence criteria",
+      "cols": [
+       "Any one of these",
+       "Or any two of these"
+      ],
+      "rows": [
+       [
+        "BMI below 16",
+        "BMI below 18.5"
+       ],
+       [
+        "Weight loss above 15% in 3 to 6 months",
+        "Weight loss above 10% in 3 to 6 months"
+       ],
+       [
+        "Little or no food for more than 10 days",
+        "Little or no food for more than 5 days"
+       ],
+       [
+        "Low potassium, phosphate or magnesium before feeding",
+        "Alcohol misuse, or insulin, chemotherapy, antacids or diuretics"
+       ]
+      ],
+      "src": [
+       "el_nice_refeed"
+      ]
+     }
+    },
+    {
+     "h": "Before the first feed"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Give thiamine. The American Society for Parenteral and Enteral Nutrition (ASPEN) advises at least 100 mg before feeding or IV glucose, then 100 mg a day for 5 to 7 days or longer.",
+        [
+         "p7_aspen2020"
+        ]
+       ],
+       [
+        "Give full treatment doses if Wernicke encephalopathy is possible.",
+        []
+       ]
+      ],
+      [
+       [
+        "Check phosphate, potassium, magnesium, calcium and glucose, and start replacing what is low. Feeding need not wait for perfect values.",
+        []
+       ]
+      ],
+      [
+       [
+        "Do an ECG.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Starting"
+    },
+    {
+     "p": [
+      [
+       "Start at 10 to 20 kcal/kg for the first 24 hours, then raise by about a third of the target every 1 to 2 days.",
+       [
+        "p7_aspen2020"
+       ]
+      ],
+      [
+       "The UK guideline is more cautious, with a maximum of 10 kcal/kg a day at first, and 5 kcal/kg a day in extreme cases with cardiac monitoring.",
+       [
+        "el_nice_refeed"
+       ]
+      ],
+      [
+       "Count the calories in propofol and in glucose infusions.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Check electrolytes every 12 hours for the first 3 days in high-risk patients.",
+       [
+        "p7_aspen2020"
+       ]
+      ],
+      [
+       "Weigh the patient daily and watch for fluid overload.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "When levels fall"
+    },
+    {
+     "p": [
+      [
+       "A fall in phosphate, potassium or magnesium of 10 to 20% within 5 days of starting feeds is mild refeeding syndrome, 20 to 30% is moderate, and more than 30% or any organ failure is severe.",
+       [
+        "p7_aspen2020"
+       ]
+      ],
+      [
+       "Replace what is low. If levels are difficult to correct or drop sharply, halve the calories and build up again more slowly. Doses are on the page on potassium, magnesium and phosphate replacement.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Give thiamine before glucose in any malnourished or alcohol-dependent patient, but never delay glucose for proven hypoglycaemia.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [],
+   "src": [
+    "el_nice_refeed",
+    "p7_aspen2020"
+   ],
+   "drugs": [
+    "magnesium-sulfate",
+    "phosphate",
+    "potassium-chloride",
+    "thiamine"
    ],
    "scores": [],
    "consent": []
@@ -14560,11 +19848,271 @@
    ]
   },
   {
+   "id": "sciatica",
+   "group": "Spine",
+   "title": "Sciatica and lumbar disc herniation",
+   "summary": "Finding the emergency, treating the rest without surgery first, and when an operation helps.",
+   "keywords": [
+    "sciatica",
+    "disc",
+    "lumbar",
+    "slipped disc",
+    "back pain",
+    "radiculopathy",
+    "leg pain",
+    "discectomy",
+    "pivd",
+    "epidural steroid"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Most sciatica from a disc herniation improves within 6 to 12 weeks, and the disc fragment often shrinks. The work is to find the few patients who cannot wait, to control pain in the rest, and to offer surgery at the right time to those who do not recover.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Emergencies first"
+    },
+    {
+     "p": [
+      [
+       "Get an MRI and call the spinal team the same day for:",
+       []
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "New bladder, bowel or sexual disturbance, numbness in the saddle area, or sciatica on both sides: possible cauda equina syndrome.",
+        []
+       ]
+      ],
+      [
+       [
+        "Severe or progressive weakness, such as a foot drop.",
+        []
+       ]
+      ],
+      [
+       [
+        "Fever, drug injection, immune suppression or known tuberculosis: possible spinal infection.",
+        []
+       ]
+      ],
+      [
+       [
+        "Known cancer, weight loss, or pain that is worse at night and lying down: possible metastasis.",
+        []
+       ]
+      ],
+      [
+       [
+        "Major injury, or a minor one with osteoporosis or steroid use: possible fracture.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Which root?"
+    },
+    {
+     "t": {
+      "title": "Signs by root",
+      "cols": [
+       "Root",
+       "Usual disc",
+       "Weakness",
+       "Numbness",
+       "Reflex"
+      ],
+      "rows": [
+       [
+        "L4",
+        "L3-4",
+        "Knee extension",
+        "Inner shin",
+        "Knee"
+       ],
+       [
+        "L5",
+        "L4-5",
+        "Great toe and ankle extension",
+        "Dorsum of foot",
+        "None reliable"
+       ],
+       [
+        "S1",
+        "L5-S1",
+        "Plantar flexion",
+        "Outer foot, sole",
+        "Ankle"
+       ]
+      ],
+      "src": [],
+      "note": "A far lateral disc affects the root of the level above, for example L4 at L4-5."
+     }
+    },
+    {
+     "p": [
+      [
+       "Pain on straight leg raising is sensitive. Pain in the bad leg when the good leg is raised is specific. In L5 weakness, test hip abduction. It is weak in an L5 root lesion and normal in a common peroneal nerve palsy.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Without red flags"
+    },
+    {
+     "p": [
+      [
+       "No scan is needed at first. A disc bulge is common in people with no pain. Scan when the result would change the plan, usually when surgery or an injection is being considered.",
+       []
+      ]
+     ]
+    },
+    {
+     "ol": [
+      [
+       [
+        "Explain the good outlook, and advise staying active.",
+        []
+       ]
+      ],
+      [
+       [
+        "Give an NSAID at the lowest effective dose, if there is no reason against it.",
+        []
+       ]
+      ],
+      [
+       [
+        "Offer exercise, with manual therapy only as part of a package.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "National Institute for Health and Care Excellence guidance is against several drugs that are widely used. It says not to offer gabapentinoids, other antiseizure drugs, oral steroids or benzodiazepines for sciatica, and not to use opioids for chronic sciatica.",
+       [
+        "opd_nice_ng59"
+       ]
+      ],
+      [
+       "It also advises against belts, corsets and traction.",
+       [
+        "opd_nice_ng59"
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "An epidural injection of local anaesthetic and steroid is an option for acute, severe sciatica.",
+       [
+        "opd_nice_ng59"
+       ]
+      ],
+      [
+       "The effect is modest and short.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Surgery"
+    },
+    {
+     "p": [
+      [
+       "Consider decompression when non-surgical treatment has not improved pain or function and the scan matches the symptoms.",
+       [
+        "opd_nice_ng59"
+       ]
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "Early surgery relieves leg pain faster than waiting, but the results at one year are similar.",
+        [
+         "p7_peul2007"
+        ]
+       ]
+      ],
+      [
+       [
+        "In sciatica that has lasted 4 to 12 months, microdiscectomy gave less leg pain at 6 months than continued conservative care.",
+        [
+         "p7_bailey2020"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Surgery treats leg pain, not back pain. About 5 to 10% of patients have another herniation at the same level.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Record sensation around the anus, bladder function and power in the feet at every visit. Tell the patient, in writing if possible, which symptoms mean coming back at once.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The table of roots, the recovery times and the recurrence figure are standard teaching."
+   ],
+   "src": [
+    "opd_nice_ng59",
+    "p7_peul2007",
+    "p7_bailey2020"
+   ],
+   "drugs": [
+    "amitriptyline",
+    "ibuprofen",
+    "naproxen",
+    "paracetamol"
+   ],
+   "scores": [
+    "pfirrmann",
+    "mrc"
+   ],
+   "consent": [
+    "lumbar-discectomy"
+   ]
+  },
+  {
    "id": "sodium",
    "group": "Neurocritical care",
    "title": "Hyponatraemia",
    "summary": "Hypertonic saline for severe symptoms, the limits on correction, and how to tell SIADH from cerebral salt wasting.",
    "keywords": [
+    "overcorrection",
+    "osmotic demyelination",
+    "urea",
+    "fluid restriction",
+    "tolvaptan",
     "hyponatraemia",
     "hyponatremia",
     "sodium",
@@ -14720,6 +20268,83 @@
      }
     },
     {
+     "h": "Treating SIADH without severe symptoms"
+    },
+    {
+     "p": [
+      [
+       "First stop the cause where you can. Carbamazepine, oxcarbazepine, SSRIs, desmopressin and vincristine are common ones, along with pain, nausea, pneumonia and the brain lesion itself. Exclude cortisol and thyroid deficiency. Then:",
+       [
+        "hypona"
+       ]
+      ]
+     ]
+    },
+    {
+     "ol": [
+      [
+       [
+        "Restrict fluid. This is the first-line treatment.",
+        []
+       ]
+      ],
+      [
+       [
+        "If that fails, use urea 0.25 to 0.5 g/kg a day, or oral salt with a low-dose loop diuretic.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "The same guideline recommends against demeclocycline and lithium, and does not recommend tolvaptan. The American expert panel does accept tolvaptan as an option, started in hospital.",
+       [
+        "nc_verbalis13"
+       ]
+      ],
+      [
+       "Never combine it with fluid restriction in the first 24 hours.",
+       [
+        "el_samsca"
+       ]
+      ],
+      [
+       "Fluid restriction is likely to fail when urine osmolality is above 500 mOsm/kg.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Treating salt wasting"
+    },
+    {
+     "p": [
+      [
+       "Replace volume with 0.9% saline, and match the urine losses. Use 3% saline when sodium is falling or symptoms are present, within the same limits. Oral salt tablets help once the patient can swallow. After aneurysmal subarachnoid haemorrhage, fludrocortisone is reasonable to limit natriuresis.",
+       [
+        "aha_sah"
+       ]
+      ],
+      [
+       "The guideline gives no dose. Units commonly use 0.1 to 0.2 mg once or twice a day. Watch for low potassium and high blood pressure.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Watch for overcorrection"
+    },
+    {
+     "p": [
+      [
+       "Sodium can rise suddenly when the stimulus for vasopressin goes: after volume is restored, a cortisol deficit is replaced, or the offending drug is stopped. A urine output above 100 mL/h is the early warning. Check sodium at once.",
+       []
+      ]
+     ]
+    },
+    {
      "w": [
       [
        "Never restrict fluid in a hyponatraemic patient after subarachnoid haemorrhage. Hypovolaemia raises the risk of delayed cerebral ischaemia.",
@@ -14731,12 +20356,14 @@
     }
    ],
    "verify": [
-    "The comparison of SIADH with cerebral salt wasting is standard teaching. The 2014 European hyponatraemia guideline does not discuss subarachnoid haemorrhage."
+    "The comparison of SIADH with cerebral salt wasting is standard teaching. The 2014 European hyponatraemia guideline does not discuss subarachnoid haemorrhage.",
+    "The urine osmolality that predicts failure of fluid restriction, and the urine output that warns of overcorrection, are expert advice."
    ],
    "src": [
     "hypona",
     "nc_verbalis13",
     "nc_oxford",
+    "el_samsca",
     "aha_sah"
    ],
    "drugs": [
@@ -14745,7 +20372,9 @@
     "sodium-chloride-oral",
     "tolvaptan"
    ],
-   "scores": [],
+   "scores": [
+    "osmolality"
+   ],
    "consent": []
   },
   {
@@ -17456,6 +23085,420 @@
    "consent": []
   },
   {
+   "id": "toxoplasmosis",
+   "group": "Infection",
+   "title": "Cerebral toxoplasmosis in HIV",
+   "summary": "Ring-enhancing lesions with a low CD4 count: treat first, rescan at two weeks, and biopsy if there is no response.",
+   "keywords": [
+    "toxoplasmosis",
+    "toxoplasma",
+    "hiv",
+    "aids",
+    "ring enhancing",
+    "cotrimoxazole",
+    "pyrimethamine",
+    "sulfadiazine",
+    "lymphoma",
+    "cd4"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Toxoplasma encephalitis is reactivation of an old infection when the CD4 count is low, usually below 100 and most often below 50 cells/mm3. It presents over days to weeks with headache, confusion, fever, a focal deficit or seizures. It is one of the few causes of multiple brain lesions that can be diagnosed by the response to treatment.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Making the diagnosis"
+    },
+    {
+     "p": [
+      [
+       "MRI typically shows several ring-enhancing lesions, in the basal ganglia and at the junction of grey and white matter, with oedema. Send Toxoplasma IgG, a CD4 count and an HIV test if the status is unknown. Almost all patients are IgG positive, so a negative result makes the diagnosis unlikely.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "What else it could be",
+      "cols": [
+       "Diagnosis",
+       "Clue"
+      ],
+      "rows": [
+       [
+        "Tuberculoma or tuberculous abscess",
+        "Common in India; dark centre on T2, lung or CSF disease"
+       ],
+       [
+        "Primary CNS lymphoma",
+        "Single lesion over 4 cm, next to a ventricle or crossing the corpus callosum; EBV in CSF"
+       ],
+       [
+        "Cryptococcoma",
+        "Cryptococcal antigen positive"
+       ],
+       [
+        "Progressive multifocal leukoencephalopathy",
+        "White matter, no enhancement and no mass effect"
+       ],
+       [
+        "Bacterial or fungal abscess",
+        "Bright centre on diffusion imaging"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "h": "Treatment"
+    },
+    {
+     "p": [
+      [
+       "Start on suspicion in a patient with a compatible scan and a positive IgG, or a low CD4 count without prophylaxis.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "First treatment, for at least 6 weeks",
+      "cols": [
+       "Regimen",
+       "Dose"
+      ],
+      "rows": [
+       [
+        "Co-trimoxazole",
+        "Trimethoprim 5 mg/kg with sulfamethoxazole 25 mg/kg, twice a day, oral or IV"
+       ],
+       [
+        "Pyrimethamine and sulfadiazine, 60 kg or less",
+        "Pyrimethamine 200 mg once, then 50 mg a day, with sulfadiazine 1 g every 6 hours"
+       ],
+       [
+        "Pyrimethamine and sulfadiazine, over 60 kg",
+        "Pyrimethamine 200 mg once, then 75 mg a day, with sulfadiazine 1.5 g every 6 hours"
+       ],
+       [
+        "If sulfonamides are not tolerated",
+        "Pyrimethamine as above, with clindamycin 600 mg every 6 hours"
+       ]
+      ],
+      "src": [
+       "r3n_nih_toxo"
+      ],
+      "note": "Every pyrimethamine regimen needs leucovorin (folinic acid) 10 to 25 mg a day. Folic acid is not a substitute."
+     }
+    },
+    {
+     "p": [
+      [
+       "The US guideline lists co-trimoxazole for use when pyrimethamine is unavailable or delayed.",
+       [
+        "r3n_nih_toxo"
+       ]
+      ],
+      [
+       "In much of India that makes it the practical first choice.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Give antiseizure drugs only to patients who have had a seizure. Give dexamethasone only for dangerous mass effect, and stop it early.",
+       [
+        "r3n_nih_toxo"
+       ]
+      ],
+      [
+       "Steroids also shrink lymphoma, which confuses the assessment of response.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Checking the response"
+    },
+    {
+     "p": [
+      [
+       "Most patients improve within 1 to 2 weeks. Repeat the scan at about 2 weeks. Consider a stereotactic biopsy if the patient gets worse in the first week, or has not improved by 10 to 14 days.",
+       [
+        "r3n_nih_toxo"
+       ]
+      ],
+      [
+       "Biopsy earlier if there is a single lesion with a negative IgG, or a mass that threatens life.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Afterwards"
+    },
+    {
+     "p": [
+      [
+       "Start antiretroviral treatment, usually within 2 to 3 weeks. Exclude tuberculous and cryptococcal meningitis first, because those need a longer delay. Continue maintenance treatment after the first 6 weeks. Stop it when the patient has finished treatment, has no symptoms, and has had a CD4 count above 200 for more than 6 months.",
+       [
+        "r3n_nih_toxo"
+       ]
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "With co-trimoxazole at this dose, check potassium, creatinine and the blood count twice in the first week. It can raise potassium.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The table of alternatives is standard teaching. The frequency of blood tests is common practice."
+   ],
+   "src": [
+    "r3n_nih_toxo"
+   ],
+   "drugs": [
+    "clindamycin",
+    "co-trimoxazole",
+    "dexamethasone",
+    "leucovorin",
+    "levetiracetam",
+    "pyrimethamine"
+   ],
+   "scores": [
+    "gcs"
+   ],
+   "consent": [
+    "brain-biopsy"
+   ]
+  },
+  {
+   "id": "trigeminal-neuralgia",
+   "group": "Headache",
+   "title": "Trigeminal neuralgia",
+   "summary": "Confirming it, starting carbamazepine or oxcarbazepine safely, treating a severe flare, and when to refer for surgery.",
+   "keywords": [
+    "trigeminal neuralgia",
+    "tic douloureux",
+    "facial pain",
+    "carbamazepine",
+    "oxcarbazepine",
+    "microvascular decompression",
+    "gasserian",
+    "balloon"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "The story makes the diagnosis: brief electric shocks on one side of the face, in one or more divisions of the nerve, set off by touch, chewing, talking, shaving or a breeze. Attacks last from a fraction of a second to 2 minutes. Many patients have teeth removed before anyone thinks of the nerve.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Check that it fits"
+    },
+    {
+     "p": [
+      [
+       "Ask about a dull ache between attacks, numbness, hearing loss, optic neuritis and a rash. Test sensation in all three divisions, the corneal reflex and the masseter.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Suspect a secondary cause such as multiple sclerosis or a cerebellopontine angle tumour if the patient is under 40, has pain on both sides, or has numbness. All patients should have an MRI. The European guideline advises a protocol with three high-resolution sequences to show contact between vessel and nerve.",
+       [
+        "sa_ean_tn"
+       ]
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Common mimics",
+      "cols": [
+       "Condition",
+       "Difference"
+      ],
+      "rows": [
+       [
+        "Dental pain",
+        "Constant or with hot and cold; a tender tooth"
+       ],
+       [
+        "Post-herpetic neuralgia",
+        "Constant burning, previous rash, scarring"
+       ],
+       [
+        "SUNCT and SUNA",
+        "Around the eye, with tearing and redness"
+       ],
+       [
+        "Cluster headache",
+        "Lasts 15 minutes or more; restless"
+       ],
+       [
+        "Temporomandibular disorder",
+        "Aching, worse with jaw movement; tender joint"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "h": "First-line drugs"
+    },
+    {
+     "p": [
+      [
+       "Carbamazepine or oxcarbazepine is first-line for long-term treatment.",
+       [
+        "sa_ean_tn"
+       ]
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "Carbamazepine: start 100 mg twice a day and raise by 100 to 200 mg a day as needed. Usual total 400 to 800 mg a day, maximum 1200 mg.",
+        [
+         "sa_tegretol_pi"
+        ]
+       ]
+      ],
+      [
+       [
+        "Oxcarbazepine: 300 to 1800 mg a day in divided doses, off label. It has fewer interactions but more hyponatraemia.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Before starting, check sodium, blood count and liver function. Test for HLA-B*15:02 in people of Asian ancestry where the test is available, and explain that a rash means stopping the drug at once. Check sodium again after 2 to 4 weeks. When pain has been controlled for some months, reduce slowly, because remissions occur.",
+       []
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "If these are not tolerated or are not enough, lamotrigine, gabapentin, baclofen or botulinum toxin may be added.",
+       [
+        "sa_ean_tn"
+       ]
+      ],
+      [
+       "Opioids do not help.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "A severe flare"
+    },
+    {
+     "p": [
+      [
+       "A patient who cannot eat or drink needs admission, IV fluid and quick pain relief. An infusion of fosphenytoin or phenytoin, or of lidocaine, can be used with cardiac monitoring.",
+       [
+        "sa_ean_tn"
+       ]
+      ],
+      [
+       "A local anaesthetic block of the trigger area may break the cycle. Then raise the oral drug, and ask for a surgical opinion at the same admission.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "When to refer for surgery"
+    },
+    {
+     "p": [
+      [
+       "Offer surgery when pain is not controlled or the drugs are not tolerated.",
+       [
+        "sa_ean_tn"
+       ]
+      ],
+      [
+       "Tell patients about it early. It is not a last resort.",
+       []
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "Microvascular decompression is preferred when there is a vascular contact and the patient is fit. It gives the longest relief and spares sensation. Risks include hearing loss, CSF leak and, rarely, stroke.",
+        []
+       ]
+      ],
+      [
+       [
+        "Balloon compression, glycerol, radiofrequency lesioning and radiosurgery suit older or less fit patients, multiple sclerosis, and those without vascular contact. Numbness and recurrence are more common.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Before a percutaneous procedure, explain the risk of permanent facial numbness, including a numb cornea.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "Doses for IV phenytoin or lidocaine in a flare vary. Use the unit protocol."
+   ],
+   "src": [
+    "sa_ean_tn",
+    "sa_tegretol_pi"
+   ],
+   "drugs": [
+    "baclofen",
+    "carbamazepine",
+    "fosphenytoin",
+    "gabapentin",
+    "lamotrigine",
+    "lidocaine",
+    "oxcarbazepine",
+    "phenytoin"
+   ],
+   "scores": [],
+   "consent": [
+    "mvd",
+    "percutaneous-tn",
+    "srs"
+   ]
+  },
+  {
    "id": "vae",
    "group": "Neuro anaesthesia",
    "title": "Venous air embolism",
@@ -18310,7 +24353,9 @@
    "name": "Acetazolamide",
    "class": "Carbonic anhydrase inhibitor (sulfonamide)",
    "topics": [
-    "iih"
+    "acid-base",
+    "iih",
+    "periodic-paralysis"
    ],
    "pd": [
     "Inhibits carbonic anhydrase, reducing formation of cerebrospinal fluid by the choroid plexus and of aqueous humour, and causing urinary bicarbonate loss.",
@@ -19984,7 +26029,8 @@
    "class": "Tricyclic antidepressant",
    "topics": [
     "headache-prevention",
-    "neuropathic-spasticity"
+    "neuropathic-spasticity",
+    "sciatica"
    ],
    "pd": [
     "Inhibits reuptake of noradrenaline and serotonin; at low doses the analgesic effect in neuropathic pain and headache prophylaxis is separate from its antidepressant effect.",
@@ -21239,7 +27285,9 @@
    "id": "artesunate",
    "name": "Artesunate (injection)",
    "class": "Artemisinin derivative antimalarial",
-   "topics": [],
+   "topics": [
+    "cerebral-malaria"
+   ],
    "pd": [
     "Rapidly converted to dihydroartemisinin, whose endoperoxide bridge generates free radicals that kill blood-stage malaria parasites, including young ring forms.",
     "Clears parasites faster than quinine and is the treatment of choice for severe malaria, including cerebral malaria."
@@ -21950,6 +27998,7 @@
    "name": "Azathioprine",
    "class": "Purine antimetabolite immunosuppressant (prodrug of 6-mercaptopurine)",
    "topics": [
+    "cidp",
     "mg-management"
    ],
    "pd": [
@@ -22302,7 +28351,9 @@
    "name": "Baclofen",
    "class": "Centrally acting muscle relaxant (GABA-B agonist)",
    "topics": [
-    "neuropathic-spasticity"
+    "cervical-myelopathy",
+    "neuropathic-spasticity",
+    "trigeminal-neuralgia"
    ],
    "pd": [
     "Agonist at GABA-B receptors in the spinal cord, reducing release of excitatory neurotransmitters and inhibiting mono- and polysynaptic reflexes.",
@@ -22600,7 +28651,9 @@
    "id": "betahistine",
    "name": "Betahistine",
    "class": "Histamine analogue (vestibular)",
-   "topics": [],
+   "topics": [
+    "acute-vertigo"
+   ],
    "pd": [
     "It is a weak H1 agonist and a stronger H3 antagonist. It is thought to raise blood flow in the inner ear and help vestibular compensation."
    ],
@@ -23654,6 +29707,9 @@
    "name": "Calcium gluconate",
    "class": "Electrolyte replacement (calcium salt)",
    "topics": [
+    "eclampsia",
+    "hyperkalaemia",
+    "hypocalcaemia",
     "neurotoxic-poisoning"
    ],
    "pd": [
@@ -24312,7 +30368,9 @@
    "name": "Carbamazepine",
    "class": "Antiseizure medicine (sodium-channel blocker)",
    "topics": [
-    "epilepsy-asm"
+    "epilepsy-asm",
+    "first-seizure",
+    "trigeminal-neuralgia"
    ],
    "pd": [
     "Blocks voltage-gated sodium channels in a use-dependent way, limiting repetitive neuronal firing.",
@@ -25282,6 +31340,7 @@
    "class": "Third-generation cephalosporin",
    "topics": [
     "brain-abscess",
+    "cerebral-malaria",
     "meningitis",
     "open-skull-fracture",
     "spinal-infection"
@@ -26624,7 +32683,8 @@
    "name": "Clindamycin",
    "class": "Lincosamide antibiotic",
    "topics": [
-    "prophylaxis"
+    "prophylaxis",
+    "toxoplasmosis"
    ],
    "pd": [
     "It binds the 50S ribosome and stops bacteria making proteins, including toxins."
@@ -27636,7 +33696,8 @@
    "name": "Co-trimoxazole (trimethoprim with sulfamethoxazole)",
    "class": "Folate antagonist antibacterial combination",
    "topics": [
-    "neuro-oncology"
+    "neuro-oncology",
+    "toxoplasmosis"
    ],
    "pd": [
     "Sequential blockade of bacterial folate synthesis: sulfamethoxazole inhibits dihydropteroate synthase and trimethoprim inhibits dihydrofolate reductase.",
@@ -29240,7 +35301,8 @@
    "name": "Denosumab",
    "class": "RANK ligand antibody (bone)",
    "topics": [
-    "spinal-emergencies"
+    "spinal-emergencies",
+    "hypercalcaemia"
    ],
    "pd": [
     "It binds RANK ligand, so osteoclasts do not form or work."
@@ -29484,6 +35546,7 @@
     "reversal",
     "brain-death",
     "di-siadh",
+    "hypernatraemia",
     "pituitary-anaes",
     "pituitary-apoplexy"
    ],
@@ -29625,7 +35688,10 @@
     "steroids",
     "acute-migraine",
     "brain-abscess",
+    "brain-metastases",
+    "cidp",
     "csdh",
+    "glucose-brain",
     "meningitis",
     "neuro-oncology",
     "neurocysticercosis",
@@ -29633,7 +35699,8 @@
     "ponv-craniotomy",
     "spinal-emergencies",
     "steroid-cover",
-    "tb-meningitis"
+    "tb-meningitis",
+    "toxoplasmosis"
    ],
    "pd": [
     "Binds the cytoplasmic glucocorticoid receptor; the complex alters gene transcription, suppressing inflammatory mediators (prostaglandins, cytokines) and leukocyte migration.",
@@ -31255,7 +37322,9 @@
    "id": "donepezil",
    "name": "Donepezil",
    "class": "Acetylcholinesterase inhibitor",
-   "topics": [],
+   "topics": [
+    "nph"
+   ],
    "pd": [
     "Reversibly inhibits acetylcholinesterase, raising acetylcholine at cholinergic synapses in the brain.",
     "Gives modest symptomatic benefit in Alzheimer's dementia; does not change the underlying disease. Its vagotonic effect can slow the heart."
@@ -32216,6 +38285,7 @@
    "class": "Neonatal Fc receptor (FcRn) blocker",
    "topics": [
     "neuromuscular",
+    "cidp",
     "mg-management"
    ],
    "pd": [
@@ -35774,6 +41844,7 @@
    "name": "Folic acid",
    "class": "Water-soluble vitamin (folate)",
    "topics": [
+    "b12-deficiency",
     "epilepsy-asm"
    ],
    "pd": [
@@ -36116,7 +42187,8 @@
    "name": "Fosphenytoin",
    "class": "Phenytoin prodrug",
    "topics": [
-    "status"
+    "status",
+    "trigeminal-neuralgia"
    ],
    "pd": [
     "Water-soluble prodrug converted to phenytoin by phosphatases (conversion half-life about 15 min).",
@@ -36435,7 +42507,11 @@
    "id": "furosemide",
    "name": "Furosemide (frusemide)",
    "class": "Loop diuretic",
-   "topics": [],
+   "topics": [
+    "hypercalcaemia",
+    "hyperkalaemia",
+    "hypernatraemia"
+   ],
    "pd": [
     "Inhibits the Na+/K+/2Cl- co-transporter in the thick ascending limb of the loop of Henle, causing a large natriuresis and diuresis.",
     "Increases potassium, magnesium and calcium excretion; free-water loss tends to raise serum sodium when urine is replaced with isotonic fluid."
@@ -36607,7 +42683,8 @@
    "topics": [
     "gbs-acute",
     "neuropathic-spasticity",
-    "psh"
+    "psh",
+    "trigeminal-neuralgia"
    ],
    "pd": [
     "Binds the alpha-2-delta subunit of voltage-gated calcium channels, reducing excitatory neurotransmitter release.",
@@ -37246,6 +43323,13 @@
    "name": "Glucose (dextrose), IV",
    "class": "Carbohydrate; antidote for hypoglycaemia",
    "topics": [
+    "cerebral-malaria",
+    "child-fluids",
+    "fluid-therapy",
+    "glucose-brain",
+    "hepatic-encephalopathy",
+    "hyperkalaemia",
+    "hypernatraemia",
     "malignant-hyperthermia",
     "wernicke"
    ],
@@ -38287,7 +44371,9 @@
    "id": "albumin",
    "name": "Human albumin (4–5% and 20–25%)",
    "class": "Plasma-derived colloid",
-   "topics": [],
+   "topics": [
+    "fluid-therapy"
+   ],
    "pd": [
     "Maintains plasma oncotic pressure; 20–25% solutions are hyperoncotic and draw interstitial fluid into the circulation, while 4–5% solutions are iso-oncotic.",
     "Also binds and transports drugs (such as phenytoin), bilirubin and hormones."
@@ -38447,6 +44533,7 @@
    "topics": [
     "cerebrovascular",
     "bp-targets",
+    "eclampsia",
     "sci-acute"
    ],
    "pd": [
@@ -38904,7 +44991,9 @@
    "id": "hydroxocobalamin",
    "name": "Hydroxocobalamin (vitamin B12)",
    "class": "Vitamin B12 (long-acting injection); cyanide antidote",
-   "topics": [],
+   "topics": [
+    "b12-deficiency"
+   ],
    "pd": [
     "It restores the cofactor for methionine synthase and methylmalonyl-CoA mutase, which myelin and DNA need. In poisoning it binds cyanide to form cyanocobalamin, which passes in urine."
    ],
@@ -39029,9 +45118,13 @@
    "topics": [
     "osmotherapy",
     "sodium",
+    "child-fluids",
     "child-neuro-emergencies",
     "craniotomy-anaes",
     "di-siadh",
+    "fluid-therapy",
+    "hepatic-encephalopathy",
+    "hypernatraemia",
     "icp-tiers",
     "sah-management",
     "stroke-early-care",
@@ -39311,7 +45404,8 @@
    "class": "Non-selective NSAID (propionic acid derivative)",
    "topics": [
     "acute-migraine",
-    "pain-neurosurgery"
+    "pain-neurosurgery",
+    "sciatica"
    ],
    "pd": [
     "Reversibly inhibits cyclo-oxygenase 1 and 2, reducing prostaglandin synthesis: analgesic, anti-inflammatory and antipyretic.",
@@ -39883,6 +45977,8 @@
    "class": "Short-acting insulin",
    "topics": [
     "brain-death",
+    "glucose-brain",
+    "hyperkalaemia",
     "ich-management",
     "malignant-hyperthermia",
     "stroke-early-care"
@@ -40164,6 +46260,7 @@
    "class": "Pooled human immunoglobulin G",
    "topics": [
     "neuromuscular",
+    "cidp",
     "encephalitis",
     "gbs-acute",
     "mg-management",
@@ -40926,7 +47023,9 @@
     "ais-reperfusion",
     "bp-targets",
     "craniotomy-anaes",
+    "eclampsia",
     "ich-management",
+    "pres-rcvs",
     "sah-management",
     "stroke-early-care"
    ],
@@ -41297,7 +47396,9 @@
    "id": "lactulose",
    "name": "Lactulose",
    "class": "Osmotic laxative (non-absorbed synthetic disaccharide)",
-   "topics": [],
+   "topics": [
+    "hepatic-encephalopathy"
+   ],
    "pd": [
     "Reaches the colon unchanged, where bacteria break it down to low molecular weight organic acids; these draw water into the bowel and soften the stool.",
     "The acid colonic contents trap ammonia as ammonium, lowering blood ammonia in hepatic encephalopathy."
@@ -41412,7 +47513,9 @@
    "name": "Lamotrigine",
    "class": "Antiseizure medicine (sodium-channel blocker; broad spectrum)",
    "topics": [
-    "epilepsy-asm"
+    "epilepsy-asm",
+    "first-seizure",
+    "trigeminal-neuralgia"
    ],
    "pd": [
     "Blocks voltage-gated sodium channels and reduces glutamate release.",
@@ -41765,7 +47868,8 @@
    "name": "Leucovorin (folinic acid)",
    "class": "Reduced folate; methotrexate rescue",
    "topics": [
-    "neuro-oncology"
+    "neuro-oncology",
+    "toxoplasmosis"
    ],
    "pd": [
     "It enters cells as an active folate and bypasses the enzyme that methotrexate and pyrimethamine block, so cells can make DNA again."
@@ -41900,10 +48004,15 @@
    "topics": [
     "status",
     "asm-prophylaxis",
+    "brain-metastases",
+    "cerebral-malaria",
     "child-neuro-emergencies",
     "epilepsy-asm",
+    "first-seizure",
     "post-arrest",
-    "tbi-initial"
+    "pres-rcvs",
+    "tbi-initial",
+    "toxoplasmosis"
    ],
    "pd": [
     "Binds synaptic vesicle protein 2A (SV2A) and modulates neurotransmitter release; also inhibits N-type calcium channels.",
@@ -42864,7 +48973,8 @@
     "craniotomy-anaes",
     "local-anaesthetic",
     "rsi-brain",
-    "sci-acute"
+    "sci-acute",
+    "trigeminal-neuralgia"
    ],
    "pd": [
     "Blocks voltage-gated sodium channels in nerve membranes, stopping impulse initiation and conduction.",
@@ -43534,6 +49644,7 @@
    "topics": [
     "status",
     "child-neuro-emergencies",
+    "first-seizure",
     "nms-serotonin"
    ],
    "pd": [
@@ -43871,7 +49982,12 @@
    "name": "Magnesium sulfate",
    "class": "Electrolyte replacement and anticonvulsant in eclampsia",
    "topics": [
+    "eclampsia",
     "electrolytes",
+    "hypocalcaemia",
+    "hypokalaemia",
+    "pres-rcvs",
+    "refeeding",
     "tetanus",
     "wernicke"
    ],
@@ -44037,6 +50153,7 @@
     "aneurysm-anaes",
     "child-neuro-emergencies",
     "craniotomy-anaes",
+    "hepatic-encephalopathy",
     "icp-tiers",
     "stroke-early-care",
     "tbi-initial"
@@ -44312,7 +50429,9 @@
    "id": "memantine",
    "name": "Memantine",
    "class": "NMDA receptor antagonist",
-   "topics": [],
+   "topics": [
+    "brain-metastases"
+   ],
    "pd": [
     "Low-to-moderate affinity, uncompetitive antagonist at NMDA glutamate receptors, thought to reduce excitotoxic glutamate activity.",
     "Gives modest symptomatic benefit in moderate to severe Alzheimer's dementia; often combined with a cholinesterase inhibitor."
@@ -44825,7 +50944,9 @@
    "id": "methylcobalamin",
    "name": "Methylcobalamin (mecobalamin)",
    "class": "Vitamin B12 (coenzyme form)",
-   "topics": [],
+   "topics": [
+    "b12-deficiency"
+   ],
    "pd": [
     "One of the coenzyme forms of vitamin B12: a cofactor for methionine synthase, which converts homocysteine to methionine and supports methyl-group transfer.",
     "Proposed to support nerve repair in peripheral neuropathy; clinical evidence for pain relief is limited and of low quality."
@@ -45061,7 +51182,9 @@
    "topics": [
     "steroids",
     "brain-death",
+    "cidp",
     "encephalitis",
+    "giant-cell-arteritis",
     "ms-nmosd-relapse",
     "sci-acute",
     "status-refractory"
@@ -46924,7 +53047,9 @@
    "id": "naproxen",
    "name": "Naproxen",
    "class": "Non-selective NSAID (propionic acid derivative)",
-   "topics": [],
+   "topics": [
+    "sciatica"
+   ],
    "pd": [
     "Reversible COX-1 and COX-2 inhibition: analgesic, anti-inflammatory and antipyretic.",
     "Long half-life allows twice-daily dosing; shares the class cardiovascular, GI and renal risks."
@@ -47315,6 +53440,7 @@
     "ais-reperfusion",
     "bp-targets",
     "ich-management",
+    "pres-rcvs",
     "sah-management",
     "stroke-early-care"
    ],
@@ -47437,7 +53563,8 @@
    "name": "Nifedipine",
    "class": "Calcium-channel blocker (dihydropyridine)",
    "topics": [
-    "sci-acute"
+    "sci-acute",
+    "eclampsia"
    ],
    "pd": [
     "It blocks L-type calcium channels in artery walls, which widens arteries with little effect on conduction in the heart."
@@ -47565,6 +53692,7 @@
     "cerebrovascular",
     "aneurysm-anaes",
     "inr-anaes",
+    "pres-rcvs",
     "sah-management"
    ],
    "pd": [
@@ -47752,6 +53880,7 @@
    "class": "Inhaled anaesthetic gas and analgesic",
    "topics": [
     "anaes-brain-physiology",
+    "b12-deficiency",
     "vae"
    ],
    "pd": [
@@ -48923,6 +55052,7 @@
    "name": "Ondansetron",
    "class": "Serotonin 5-HT3 receptor antagonist (antiemetic)",
    "topics": [
+    "acute-vertigo",
     "pd-nbm",
     "ponv-craniotomy"
    ],
@@ -49176,7 +55306,8 @@
    "name": "Oxcarbazepine",
    "class": "Antiseizure medicine (sodium-channel blocker; carbamazepine analogue)",
    "topics": [
-    "epilepsy-asm"
+    "epilepsy-asm",
+    "trigeminal-neuralgia"
    ],
    "pd": [
     "Prodrug: most of its action is from the 10-monohydroxy metabolite (MHD), which blocks voltage-gated sodium channels.",
@@ -49808,6 +55939,8 @@
    "name": "Pantoprazole",
    "class": "Proton pump inhibitor",
    "topics": [
+    "brain-metastases",
+    "giant-cell-arteritis",
     "spinal-emergencies"
    ],
    "pd": [
@@ -50047,7 +56180,9 @@
    "topics": [
     "acute-migraine",
     "ich-management",
-    "pain-neurosurgery"
+    "low-pressure-headache",
+    "pain-neurosurgery",
+    "sciatica"
    ],
    "pd": [
     "Central analgesic and antipyretic action; the exact mechanism is not fully established (central COX inhibition and descending serotonergic pathways are proposed).",
@@ -50796,7 +56931,8 @@
    "class": "Barbiturate antiseizure medicine",
    "topics": [
     "status",
-    "child-neuro-emergencies"
+    "child-neuro-emergencies",
+    "hypocalcaemia"
    ],
    "pd": [
     "Prolongs GABA-A chloride-channel opening; at high concentrations activates the channel directly and reduces glutamate effects."
@@ -51208,7 +57344,9 @@
     "asm-prophylaxis",
     "phenytoin-levels",
     "child-neuro-emergencies",
-    "tbi-initial"
+    "hypocalcaemia",
+    "tbi-initial",
+    "trigeminal-neuralgia"
    ],
    "pd": [
     "Blocks voltage-gated sodium channels in a use-dependent way, limiting high-frequency repetitive firing.",
@@ -51503,7 +57641,8 @@
    "name": "Phosphate (potassium or sodium phosphate)",
    "class": "Electrolyte replacement (phosphate salt)",
    "topics": [
-    "electrolytes"
+    "electrolytes",
+    "refeeding"
    ],
    "pd": [
     "Replaces phosphate needed for ATP, 2,3-DPG and cell membranes; severe hypophosphataemia causes muscle weakness (including respiratory muscle failure), confusion, seizures and haemolysis.",
@@ -52148,7 +58287,13 @@
    "name": "Potassium chloride",
    "class": "Electrolyte replacement (potassium salt)",
    "topics": [
-    "electrolytes"
+    "acid-base",
+    "child-fluids",
+    "electrolytes",
+    "fluid-therapy",
+    "hypokalaemia",
+    "periodic-paralysis",
+    "refeeding"
    ],
    "pd": [
     "Replaces intracellular potassium, the main determinant of the resting membrane potential of nerve, cardiac and skeletal muscle cells.",
@@ -52763,9 +58908,13 @@
    "topics": [
     "steroids",
     "neuromuscular",
+    "acute-vertigo",
     "bells-palsy",
+    "cidp",
     "epilepsy-asm",
+    "giant-cell-arteritis",
     "headache-prevention",
+    "hypercalcaemia",
     "mg-management",
     "ms-nmosd-relapse",
     "neurocysticercosis",
@@ -53001,6 +59150,7 @@
    "name": "Pregabalin",
    "class": "Gabapentinoid (alpha-2-delta calcium-channel ligand)",
    "topics": [
+    "cervical-myelopathy",
     "neuropathic-spasticity"
    ],
    "pd": [
@@ -53269,6 +59419,7 @@
    "class": "Phenothiazine dopamine D2 receptor antagonist (antiemetic)",
    "topics": [
     "acute-migraine",
+    "acute-vertigo",
     "pd-nbm"
    ],
    "pd": [
@@ -53440,6 +59591,7 @@
    "class": "IV anaesthetic (GABA-A potentiator)",
    "topics": [
     "status",
+    "acid-base",
     "anaes-brain-physiology",
     "aneurysm-anaes",
     "awake-craniotomy",
@@ -53702,6 +59854,7 @@
    "class": "Non-selective beta-adrenoceptor blocker",
    "topics": [
     "headache-prevention",
+    "periodic-paralysis",
     "psh"
    ],
    "pd": [
@@ -54462,7 +60615,9 @@
    "id": "pyrimethamine",
    "name": "Pyrimethamine",
    "class": "Dihydrofolate reductase inhibitor (antiprotozoal)",
-   "topics": [],
+   "topics": [
+    "toxoplasmosis"
+   ],
    "pd": [
     "Inhibits protozoal dihydrofolate reductase; synergistic with sulfonamides (sequential blockade of folate synthesis) against Toxoplasma gondii.",
     "Also inhibits human folate metabolism at treatment doses, so folinic acid (leucovorin) is given with it."
@@ -55707,6 +61862,7 @@
    "name": "Rituximab",
    "class": "Anti-CD20 monoclonal antibody (B-cell depleting)",
    "topics": [
+    "cidp",
     "encephalitis",
     "mg-management"
    ],
@@ -57297,6 +63453,8 @@
    "name": "Sodium bicarbonate",
    "class": "Alkalinising agent",
    "topics": [
+    "acid-base",
+    "hyperkalaemia",
     "malignant-hyperthermia"
    ],
    "pd": [
@@ -57683,6 +63841,7 @@
     "status",
     "child-neuro-emergencies",
     "epilepsy-asm",
+    "first-seizure",
     "post-arrest"
    ],
    "pd": [
@@ -58471,6 +64630,7 @@
    "name": "Suxamethonium (succinylcholine)",
    "class": "Depolarising neuromuscular blocker",
    "topics": [
+    "hyperkalaemia",
     "malignant-hyperthermia",
     "rsi-brain",
     "spine-anaes"
@@ -58690,7 +64850,8 @@
    "name": "Tacrolimus",
    "class": "Calcineurin inhibitor (macrolide immunosuppressant)",
    "topics": [
-    "mg-management"
+    "mg-management",
+    "pres-rcvs"
    ],
    "pd": [
     "Binds FKBP-12; the complex inhibits calcineurin, so T cells do not make interleukin-2 and do not proliferate.",
@@ -59651,6 +65812,9 @@
    "name": "Thiamine (vitamin B1)",
    "class": "Water-soluble vitamin",
    "topics": [
+    "glucose-brain",
+    "hepatic-encephalopathy",
+    "refeeding",
     "wernicke"
    ],
    "pd": [
@@ -60445,7 +66609,8 @@
    "name": "Tocilizumab",
    "class": "Interleukin-6 receptor antibody",
    "topics": [
-    "status-refractory"
+    "status-refractory",
+    "giant-cell-arteritis"
    ],
    "pd": [
     "It blocks both the soluble and membrane forms of the interleukin-6 receptor, which damps inflammation."
@@ -60847,6 +67012,7 @@
    "name": "Topiramate",
    "class": "Antiseizure medicine (broad spectrum; carbonic anhydrase inhibitor)",
    "topics": [
+    "acid-base",
     "headache-prevention",
     "iih",
     "status-refractory"
@@ -63057,7 +69223,9 @@
    "name": "Zoledronic acid",
    "class": "Bisphosphonate (IV)",
    "topics": [
-    "spinal-emergencies"
+    "spinal-emergencies",
+    "giant-cell-arteritis",
+    "hypercalcaemia"
    ],
    "pd": [
     "It sticks to bone and blocks farnesyl pyrophosphate synthase in osteoclasts, which stops them breaking down bone."

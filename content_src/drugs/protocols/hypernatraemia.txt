@@ -1,0 +1,37 @@
+title: Hypernatraemia
+group: Neurocritical care
+summary: Working out why water was lost, replacing it at a safe rate, and when a high sodium is deliberate.
+keywords: hypernatraemia, hypernatremia, high sodium, water deficit, free water, dehydration, diabetes insipidus, polyuria
+drugs: desmopressin, glucose-iv, hypertonic-saline, furosemide
+tool: waterdeficit
+---
+A sodium above 145 mmol/L means too little water for the sodium in the body. It almost always means that the patient could not drink, or was not given enough water. In neurosurgical patients the usual reasons are diabetes insipidus, osmotic diuretics, hypertonic saline, fever and unreplaced losses. Thirst protects a conscious patient, so a high sodium in an awake patient suggests a hypothalamic lesion or no access to water.
+
+# First questions
+1. Is it deliberate? Sodium of 145 to 155 mmol/L may be the target during hypertonic saline for raised intracranial pressure. Do not correct it without asking the team.
+2. How long has it been there? Under 48 hours is acute. Treat an unknown duration as chronic.
+3. What is the volume status? Shock is treated first, with isotonic crystalloid, whatever the sodium.
+4. How much urine, and how concentrated?
+
+Table: Urine points to the cause [p7_seay2020,nc_oxford]
+| Urine | Likely cause |
+| Large volume, osmolality below 300 mOsm/kg | Diabetes insipidus, central or nephrogenic (lithium, high calcium, low potassium) |
+| Large volume, osmolality above 300 mOsm/kg | Osmotic diuresis: mannitol, glucose, urea |
+| Small volume, osmolality above 600 mOsm/kg | Lost or missing water: fever, sweating, diarrhoea, poor intake |
+| High urine sodium with fluid overload | Salt gain: hypertonic saline, sodium bicarbonate |
+
+# Replacing the water
+The deficit in litres is about total body water multiplied by (sodium divided by 140, minus 1). Total body water is roughly 60% of weight in men and 50% in women and older people. The formula leaves out continuing losses, which must be added. A patient with diabetes insipidus who passes 5 L a day will never catch up on the deficit alone.
+
+Give the water by mouth or by feeding tube when the gut works. If not, use 5% glucose or 0.45% saline, and watch the glucose. Treat the cause as well: desmopressin for central diabetes insipidus, stopping mannitol, or a loop diuretic with water when sodium has been gained.
+
+# How fast
+The usual advice is a fall of no more than 0.5 mmol/L per hour, or about 10 mmol/L in 24 hours, when hypernatraemia is chronic. Acute hypernatraemia can be corrected faster, at up to 1 mmol/L per hour. [p7_seay2020]
+
+This limit comes mostly from infants. In a study of critically ill adults, faster correction was not linked to more deaths, seizures or cerebral oedema. [p7_chauhan2019] A review of adult studies in 2025 found no major neurological harm below 1 mmol/L per hour. [p7_hnmeta2025] Slow, incomplete correction may itself be harmful. In a patient with brain swelling, however, a fall in sodium draws water into the brain, so the cautious limit still makes sense there.
+
+Check sodium every 4 to 6 hours at first, and recalculate. Stop and rethink if the patient becomes drowsy or has a seizure during correction.
+
+! In a patient with raised intracranial pressure, never let a sodium that has been held high fall quickly. Bring it down slowly, with pressure monitoring where it is available.
+verify: The urine osmolality bands are teaching values and overlap in partial diabetes insipidus.
+verify: The safe correction rate in adults with acute brain injury has not been tested in a trial.

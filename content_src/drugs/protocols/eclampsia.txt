@@ -1,0 +1,44 @@
+title: Eclampsia: seizures in pregnancy and after delivery
+group: Epilepsy
+summary: Magnesium first, then blood pressure, then delivery, with the signs of magnesium toxicity.
+keywords: eclampsia, pre-eclampsia, pregnancy, postpartum, magnesium, pritchard, zuspan, seizure, hellp, obstetric
+drugs: magnesium-sulfate, labetalol, hydralazine, nifedipine, calcium-gluconate
+---
+A generalised seizure after 20 weeks of pregnancy, or in the 6 weeks after delivery, is eclampsia until another cause is proved. Blood pressure may be only a little raised, and protein in the urine may be absent. Many cases happen after delivery, sometimes days after the mother has gone home.
+
+# Immediate treatment
+1. Call for obstetric, anaesthetic and neonatal help. Turn the mother on her left side, clear the airway and give oxygen.
+2. Give magnesium sulfate. It stops the seizure and prevents the next, and does so better than diazepam or phenytoin. [p7_eclampsia1995]
+3. Check glucose.
+4. Lower severe blood pressure.
+5. Plan delivery once she is stable. Delivery is the cure, but it does not come before stabilisation.
+
+Table: Magnesium sulfate regimens [d05_who_pe2011]
+| Regimen | Loading | Maintenance for 24 hours after delivery or the last seizure |
+| IV and IM (Pritchard) | 4 g IV over 5 to 20 min, plus 5 g IM in each buttock | 5 g IM every 4 hours, alternate buttocks |
+| IV only (Zuspan) | 4 g IV over 5 to 20 min | 1 g per hour IV |
+
+If a seizure recurs, give a further 2 g IV over 5 minutes. [d05_who_pe2011] If seizures still continue, treat as status epilepticus, secure the airway and get a scan.
+
+# Magnesium safety
+Before each IM dose, or every hour on an infusion, check that: [d05_who_pe2011]
+- The knee jerk is present.
+- The respiratory rate is at least 16 a minute.
+- Urine output has been at least 100 mL over 4 hours.
+
+Loss of the knee jerk is the first sign of excess. Stop magnesium, and give calcium gluconate 1 g (10 mL of 10%) IV slowly if breathing is affected. In kidney impairment give the loading dose, then reduce or withhold maintenance and measure levels. Magnesium prolongs neuromuscular block, and it can precipitate crisis in myasthenia gravis.
+
+# Blood pressure
+Treat a systolic pressure of 160 mmHg or more, or a diastolic of 110 mmHg or more, that persists for 15 minutes, within 30 to 60 minutes. Options are IV labetalol, IV hydralazine or oral immediate-release nifedipine. [d04_acog767] Aim for about 140 to 150 over 90 to 100 mmHg. Avoid sudden falls, which reduce blood flow to the placenta. Restrict total fluid to about 80 mL/h, because pulmonary oedema is a common cause of death.
+
+# When to scan
+Get imaging, with venography, if there is:
+- A focal deficit, or a coma that does not lift.
+- A seizure that recurs on magnesium.
+- Thunderclap headache or neck stiffness.
+- Onset before 20 weeks, or more than 48 hours after delivery.
+
+The usual finding is PRES. The diagnoses not to miss are cerebral venous thrombosis, haemorrhage, reversible vasoconstriction and thrombotic thrombocytopenic purpura.
+
+! Do not give methylergometrine for bleeding in a hypertensive patient.
+verify: The fluid limit and the blood pressure range to aim for are common obstetric practice. Follow the obstetric team's protocol.

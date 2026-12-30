@@ -1,0 +1,46 @@
+title: Periodic paralysis and acute hypokalaemic weakness
+group: Neuromuscular
+summary: Sudden limb weakness with an abnormal potassium: safe replacement, rebound, and the search for thyroid and kidney causes.
+keywords: periodic paralysis, hypokalaemic, thyrotoxic, hyperkalaemic, andersen tawil, weakness, quadriparesis, potassium, renal tubular acidosis
+drugs: potassium-chloride, propranolol, acetazolamide
+---
+A young adult who wakes unable to move the limbs, with normal sensation and a clear mind, may have periodic paralysis. In India, much acute hypokalaemic paralysis has a cause that can be treated, above all thyrotoxicosis, renal tubular acidosis and gastroenteritis. Always look for one before calling it genetic.
+
+# Recognising it
+Table: The main forms [p7_statland2018]
+| | Hypokalaemic | Hyperkalaemic |
+| Potassium in the attack | Below 3.5 mmol/L | Above 4.5 mmol/L, or normal |
+| Length | Hours to days | Usually under 2 hours |
+| Triggers | Rest after exercise, a large carbohydrate meal | Rest after exercise, fasting, potassium, cold |
+| Myotonia | No | Often |
+Note: Andersen-Tawil syndrome adds ventricular arrhythmia, a long QT interval and unusual facial features. Potassium may be low, normal or high.
+
+Breathing, swallowing and eye movements are usually spared, and reflexes are reduced. Weakness of the face, sensory loss or bladder symptoms should make you think of Guillain-Barré syndrome or a cord lesion.
+
+# Immediate tests
+Potassium, magnesium, phosphate, bicarbonate, creatinine, creatine kinase, thyroid function, urine potassium and creatinine, and an ECG with continuous monitoring.
+- High thyroxine: thyrotoxic periodic paralysis, most common in Asian men. Signs of thyrotoxicosis may be slight.
+- Low bicarbonate with urine pH above 5.5: distal renal tubular acidosis. Look for Sjögren syndrome.
+- High bicarbonate: vomiting, diuretics, Gitelman syndrome or hyperaldosteronism.
+
+# Treating an attack with low potassium
+1. Give potassium chloride by mouth if the patient can swallow: 0.2 to 0.4 mmol/kg every 30 minutes, with a maximum of 200 to 250 mmol a day. [p7_statland2018] Do not use slow-release tablets.
+2. If IV potassium is needed, the review advises 40 mmol/L in 5% mannitol, at no more than 20 mmol/h with ECG monitoring. [p7_statland2018] Glucose lowers potassium further, and saline may also worsen weakness.
+3. Recheck potassium every 1 to 2 hours. Gentle movement can shorten an attack.
+4. In thyrotoxic paralysis use less potassium, because little has been lost and rebound is common. Propranolol 3 mg/kg by mouth has been reported to end attacks.
+5. In renal tubular acidosis, correct potassium before bicarbonate. Alkali lowers potassium further.
+
+! Rebound hyperkalaemia is a real danger. When the attack ends, potassium leaves the cells. Slow the replacement as soon as power begins to return.
+
+# Treating an attack with high potassium
+Mild exercise and a carbohydrate snack may be enough. Salbutamol by inhaler can help. [p7_statland2018] Treat severe hyperkalaemia in the usual way.
+
+# Prevention
+Treat the cause. Curing thyrotoxicosis ends thyrotoxic attacks. For the inherited forms: [p7_statland2018]
+- Avoid triggers. In the hypokalaemic form, eat small, low-carbohydrate meals and limit salt.
+- Acetazolamide 125 to 1000 mg a day helps many, but makes some with the hypokalaemic form worse.
+- Potassium supplements or a potassium-sparing diuretic are options in the hypokalaemic form, and a thiazide in the hyperkalaemic form.
+
+Send genetic testing. It finds a mutation in 60 to 70%. [p7_statland2018] Warn the anaesthetist before any operation, and avoid suxamethonium.
+verify: The propranolol dose comes from case reports in thyrotoxic paralysis. Do not use it in asthma.
+verify: Oral doses this high need ECG monitoring and frequent levels. They are far above the usual replacement dose.

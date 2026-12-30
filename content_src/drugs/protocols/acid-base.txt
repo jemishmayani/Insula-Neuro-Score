@@ -1,0 +1,40 @@
+title: Acid-base disorders in neurocritical care
+group: Neurocritical care
+summary: A short method for reading the gas, the anion gap, and the causes that belong to neurology and neurosurgery.
+keywords: acid base, acidosis, alkalosis, anion gap, abg, blood gas, bicarbonate, lactate, hyperchloraemic, topiramate, winters formula, ketoacidosis
+drugs: sodium-bicarbonate, acetazolamide, topiramate, propofol, potassium-chloride
+tool: aniongap
+---
+Carbon dioxide controls the calibre of cerebral vessels, so a disturbance that changes PaCO2 changes intracranial pressure. A patient with metabolic acidosis breathes fast to lower PaCO2. If that patient is intubated and ventilated at ordinary settings, PaCO2 rises, pH falls and brain swelling can worsen within minutes.
+
+# Reading a gas in five steps
+Work in the same order every time. [p7_berend2014]
+1. pH: below 7.35 is acidaemia and above 7.45 is alkalaemia.
+2. Which is primary? A PaCO2 that moves in the direction that explains the pH means a respiratory cause. A bicarbonate that explains it means a metabolic cause.
+3. Is compensation right? In metabolic acidosis, the expected PaCO2 in mmHg is 1.5 times bicarbonate plus 8, give or take 2. A higher value means that ventilation is also failing.
+4. Work out the anion gap: sodium minus chloride minus bicarbonate. About 8 to 12 mmol/L is normal in most laboratories. Add 2.5 for each 10 g/L that albumin is below 40.
+5. Look for the cause.
+
+Table: Metabolic acidosis: causes to think of
+| High anion gap | Normal anion gap |
+| Lactate: shock, seizure, metformin, propofol infusion syndrome, linezolid | Large volumes of 0.9% saline |
+| Ketones: diabetes, starvation, alcohol, SGLT2 inhibitors | Topiramate, zonisamide, acetazolamide |
+| Kidney failure | Diarrhoea or fistula loss |
+| Methanol, ethylene glycol, salicylate | Renal tubular acidosis |
+
+# Points for neurology and neurosurgery
+- After a generalised seizure, lactate is high and usually clears within 1 to 2 hours. If it does not, look for continuing seizures, shock or another cause.
+- Rising lactate with a high triglyceride, creatine kinase or new arrhythmia during propofol means propofol infusion syndrome until proved otherwise. Stop propofol.
+- Hyperchloraemic acidosis after saline is usually mild. Do not treat it with bicarbonate. Change to a balanced isotonic fluid when chloride keeps rising, and weigh that against the preference for saline in head injury.
+- SGLT2 inhibitors and the ketogenic diet can cause ketoacidosis with a near-normal glucose. Measure ketones.
+- In methanol poisoning, blurred vision and putaminal necrosis go with a high gap acidosis.
+
+# Bicarbonate
+Treat the cause first. In the BICARICU-2 trial of 627 adults with pH 7.20 or less and acute kidney injury, bicarbonate did not change mortality at 90 days (62.1% against 61.7%). Fewer patients needed kidney replacement therapy (35% against 50%). [p7_bicaricu2] It produces carbon dioxide, so give it slowly and only when ventilation can clear the extra. It also lowers potassium and ionised calcium, and brings a sodium load.
+
+# Metabolic alkalosis
+The usual causes are vomiting, gastric drainage and diuretics. It depresses breathing and can delay weaning. Replace chloride with saline and potassium chloride. Acetazolamide is an option once volume and potassium are corrected.
+
+! Before you intubate a patient with severe metabolic acidosis, note the respiratory rate and PaCO2, and set the ventilator to match them.
+verify: The normal anion gap depends on the laboratory. Ask yours for its range.
+verify: The causes and the neurological points are standard teaching.

@@ -1,0 +1,46 @@
+title: Intravenous fluids in brain and spine patients
+group: Neurocritical care
+summary: Which fluid to give, how much, and which fluids to avoid when the brain is injured, with the contents of the common bags.
+keywords: fluid, fluids, iv fluids, intravenous, crystalloid, colloid, normal saline, ringer lactate, balanced, plasmalyte, maintenance, resuscitation, dns, albumin, starch, hypotonic
+drugs: glucose-iv, albumin, hypertonic-saline, potassium-chloride
+tool: maintenance
+---
+Water crosses the blood-brain barrier freely and sodium does not. The brain therefore swells when plasma tonicity falls, whatever the volume given. Two rules follow. Keep the patient normovolaemic, and do not give a hypotonic fluid to an injured brain. Running a patient dry does not treat brain swelling, and it lowers perfusion pressure.
+
+# Choosing the fluid
+Use an isotonic crystalloid for resuscitation and for maintenance. The European consensus for neurointensive care advises against hypotonic fluids, glucose-containing hypotonic solutions, albumin and synthetic colloids. [p7_oddo2018]
+
+In traumatic brain injury, the 2024 European guideline conditionally prefers 0.9% saline to balanced crystalloids and to albumin, on evidence of very low certainty. [p7_esicm2024] The concern about albumin comes from the SAFE trial, in which patients with traumatic brain injury given 4% albumin had a higher mortality than those given saline. [el_safe_tbi] For most other critically ill patients the same guideline prefers a balanced fluid. Large volumes of saline cause a hyperchloraemic acidosis, so follow the chloride and the bicarbonate.
+
+Table: What is in the bag (approximate, per litre) [p7_nice_cg174,arith]
+| Fluid | Sodium | Potassium | Chloride | For an injured brain |
+| 0.9% saline | 154 | 0 | 154 | Isotonic; usual choice |
+| Ringer's lactate | 131 | 5 | 111 | Slightly hypotonic; avoid large volumes |
+| Plasma-Lyte 148 | 140 | 5 | 98 | Isotonic, balanced |
+| 5% glucose in 0.9% saline (DNS) | 154 | 0 | 154 | Isotonic once the glucose is used; 50 g glucose |
+| 0.45% saline | 77 | 0 | 77 | Hypotonic; avoid |
+| 5% glucose | 0 | 0 | 0 | Free water once the glucose is used; avoid |
+| 3% saline | 513 | 0 | 513 | Hypertonic; for raised pressure or severe hyponatraemia |
+Note: Sodium, potassium and chloride in mmol. Ringer's lactate also contains lactate 29 and calcium 2 mmol. Check the label, because makers differ slightly.
+
+# How much
+For shock, give 500 mL of crystalloid in less than 15 minutes, then reassess and repeat as needed. Seek senior help once 2 L has been given. [p7_nice_cg174] Look for bleeding, sepsis and neurogenic shock at the same time. Neurogenic shock needs a vasopressor early.
+
+For an adult who cannot eat or drink, daily needs are: [p7_nice_cg174]
+- Water 25 to 30 mL/kg.
+- Sodium, potassium and chloride about 1 mmol/kg of each.
+- Glucose 50 to 100 g, to limit starvation ketosis.
+
+Give 20 to 25 mL/kg a day to patients who are older or frail, who have kidney or heart failure, or who are at risk of refeeding. Those figures are for general wards. In an injured brain the sodium intake will be higher, because the fluid is isotonic. Add drug diluents, flushes and feeds to the total. Move to the enteral route as soon as the gut works.
+
+# By condition
+- Subarachnoid haemorrhage: aim for normal volume. Prophylactic hypervolaemia does not help, and hypovolaemia raises the risk of delayed ischaemia. [aha_sah]
+- After mannitol: replace the urine lost, because an osmotic diuresis leaves the patient dry.
+- After pituitary surgery: match the losses of diabetes insipidus, and stop when polyuria stops.
+- Liver failure and other special groups: follow the relevant team.
+
+# Monitoring
+Check the fluid balance and weight daily, and sodium, potassium, chloride, creatinine and glucose at least daily while fluids run. Check sodium every 4 to 6 hours when it is moving. No single number shows volume status. Use the trend in pulse, pressure, urine output and lactate, with bedside echocardiography or the response to a leg raise when in doubt.
+
+! Do not add potassium to a bag that is being run fast for shock.
+verify: The daily requirements and bolus advice are from the National Institute for Health and Care Excellence guideline CG174. Its current text was not re-read for this version.

@@ -54,7 +54,7 @@ async def main():
             await pg.goto(U + "#/drugs/d/mannitol"); await pg.wait_for_selector(".drug-summary")
             check("back from a drug goes to its family", await pg.evaluate("window.handleBack()") and await pg.evaluate("location.hash") == "#/drugs/f/osmotic")
             await pg.goto(U + "#/drugs/protocols"); await pg.wait_for_selector('#themes a[href^="#/drugs/t/"]', state="attached")
-            check("protocols list links every protocol once by theme, and the calculators", await pg.locator('#themes a[href^="#/drugs/t/"]').count() == len(DATA["topics"]) and await pg.locator('#page-body a[href^="#/drugs/c/"]').count() == 3)
+            check("protocols list links every protocol once by theme, and the calculators", await pg.locator('#themes a[href^="#/drugs/t/"]').count() == len(DATA["topics"]) and await pg.locator('#page-body a[href^="#/drugs/c/"]').count() == 7)
             # ---- search: by name, brand synonym and indication ----
             for q, want in [("mannitol", "mannitol"), ("keppra", "levetiracetam"), ("cerebyx", "fosphenytoin"), ("vasospasm", "nimodipine")]:
                 await pg.goto(U + "#/drugs"); await pg.fill("#drug-search", q); await pg.wait_for_timeout(250)

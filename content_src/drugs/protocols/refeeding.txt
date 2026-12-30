@@ -1,0 +1,32 @@
+title: Refeeding syndrome
+group: Neurocritical care
+summary: Who is at risk, how to start feeding, and how to replace phosphate, potassium, magnesium and thiamine.
+keywords: refeeding, phosphate, hypophosphataemia, malnutrition, starvation, feeding, enteral, ryles tube, thiamine, nutrition
+drugs: phosphate, potassium-chloride, magnesium-sulfate, thiamine
+---
+When a starved patient is fed, insulin rises and drives phosphate, potassium and magnesium into cells. The levels in blood fall steeply, most often in the first 72 hours. The result can be arrhythmia, heart failure, respiratory muscle weakness, seizures or delirium. Thiamine is used up at the same time, and Wernicke encephalopathy can follow.
+
+Think of it in a patient with a long history of swallowing difficulty, a brain or skull base tumour with weight loss, alcohol dependence, tuberculosis or neglect after a stroke, and in any patient kept nil by mouth for more than 5 days. Glucose in IV fluid counts as feeding.
+
+# Who is at high risk
+Table: National Institute for Health and Care Excellence criteria [el_nice_refeed]
+| Any one of these | Or any two of these |
+| BMI below 16 | BMI below 18.5 |
+| Weight loss above 15% in 3 to 6 months | Weight loss above 10% in 3 to 6 months |
+| Little or no food for more than 10 days | Little or no food for more than 5 days |
+| Low potassium, phosphate or magnesium before feeding | Alcohol misuse, or insulin, chemotherapy, antacids or diuretics |
+
+# Before the first feed
+1. Give thiamine. The American Society for Parenteral and Enteral Nutrition (ASPEN) advises at least 100 mg before feeding or IV glucose, then 100 mg a day for 5 to 7 days or longer. [p7_aspen2020] Give full treatment doses if Wernicke encephalopathy is possible.
+2. Check phosphate, potassium, magnesium, calcium and glucose, and start replacing what is low. Feeding need not wait for perfect values.
+3. Do an ECG.
+
+# Starting
+Start at 10 to 20 kcal/kg for the first 24 hours, then raise by about a third of the target every 1 to 2 days. [p7_aspen2020] The UK guideline is more cautious, with a maximum of 10 kcal/kg a day at first, and 5 kcal/kg a day in extreme cases with cardiac monitoring. [el_nice_refeed] Count the calories in propofol and in glucose infusions.
+
+Check electrolytes every 12 hours for the first 3 days in high-risk patients. [p7_aspen2020] Weigh the patient daily and watch for fluid overload.
+
+# When levels fall
+A fall in phosphate, potassium or magnesium of 10 to 20% within 5 days of starting feeds is mild refeeding syndrome, 20 to 30% is moderate, and more than 30% or any organ failure is severe. [p7_aspen2020] Replace what is low. If levels are difficult to correct or drop sharply, halve the calories and build up again more slowly. Doses are on the page on potassium, magnesium and phosphate replacement.
+
+! Give thiamine before glucose in any malnourished or alcohol-dependent patient, but never delay glucose for proven hypoglycaemia.

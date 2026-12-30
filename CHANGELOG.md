@@ -3,6 +3,28 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.45.0] - 2026-12-30
+
+### Added
+- **Fluids and electrolytes: 10 new protocols.** Choosing IV fluids for brain and spine patients, fluids and sodium in children, high sodium, low potassium, high potassium, low calcium, high calcium, refeeding, acid-base disorders, and blood glucose in the injured brain.
+- **Hyponatraemia** now also covers treating SIADH without severe symptoms, treating salt wasting, and spotting overcorrection.
+- **Four calculators:** maintenance fluid by weight, free water deficit, albumin-adjusted calcium, and anion gap with expected PaCO2. What you type is not stored.
+- **17 new condition protocols:**
+  - Stroke: PRES and reversible cerebral vasoconstriction.
+  - Seizures: first seizure in an adult, and eclampsia.
+  - Infection: cerebral malaria, and cerebral toxoplasmosis in HIV.
+  - Spine: degenerative cervical myelopathy, and sciatica.
+  - Neuromuscular: CIDP, and periodic paralysis.
+  - Headache and neurology: trigeminal neuralgia, giant cell arteritis, low-pressure headache, acute vertigo, hepatic encephalopathy, and vitamin B12 deficiency.
+  - Neurosurgery: normal pressure hydrocephalus, and brain metastases.
+
+### Changed
+- **Protocols.** The heading Spine emergencies is now Spine.
+
+Some sources were not re-read for this version. Those pages say so under Points to verify.
+
+The app is **not clinically ready**. Drug pages are pending pharmacist review, and every other page is pending clinician review.
+
 ## [0.44.0] - 2026-12-30
 
 ### Changed

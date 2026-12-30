@@ -1,0 +1,47 @@
+title: First seizure in an adult
+group: Epilepsy
+summary: Was it a seizure, was it provoked, which tests to do, and when to start treatment.
+keywords: first seizure, first fit, new onset seizure, unprovoked, syncope, driving, eeg, epilepsy
+drugs: levetiracetam, lamotrigine, valproate, carbamazepine, lorazepam
+---
+Three questions decide everything after a first seizure. Was it a seizure? Was it provoked? What is the risk of another? The account of a witness, or a phone video, is worth more than any test.
+
+# Was it a seizure?
+Table: Seizure or syncope? [p7_nice_epi,nl_bradley]
+| | Seizure | Syncope |
+| Before | Aura, or nothing | Light-headed, sweating, vision fades |
+| Trigger | Usually none; sleep loss, alcohol withdrawal | Standing, pain, heat, passing urine |
+| Colour | Normal or blue | Pale |
+| Movements | Stiffening, then rhythmic jerks for 1 to 2 minutes | Brief irregular jerks, under 15 seconds |
+| Tongue | Bitten at the side | Bitten at the tip, or not at all |
+| Afterwards | Confused for many minutes | Clear within a minute |
+
+Do an ECG in everyone. Collapse during exercise, a family history of sudden death or a long QT interval needs a cardiologist. Non-epileptic attacks tend to be long, with eyes shut and movements that wax and wane.
+
+# Was it provoked?
+Look for low glucose, low sodium, low calcium or magnesium, alcohol withdrawal, drugs such as tramadol, and fever. In India, neurocysticercosis and tuberculoma are leading causes of a first seizure in adults. A seizure within a week of a stroke, head injury or brain infection is an acute symptomatic seizure and not epilepsy. Treat the cause.
+
+# Tests
+1. Glucose at once, then sodium, calcium, magnesium, kidney function, blood count, and a pregnancy test where relevant.
+2. CT straight away if there is a focal deficit, persistent drowsiness, fever, head injury, a known cancer, HIV, or use of an anticoagulant.
+3. MRI for all others, unless the seizure was clearly provoked. Use contrast where infection is likely.
+4. EEG, ideally within days. A normal EEG does not exclude epilepsy.
+5. Lumbar puncture if infection or encephalitis is possible.
+
+# Should treatment start?
+The risk of another seizure is 21 to 45% over the first 2 years, highest in the first year. [p7_aan2015] It is higher with: [p7_aan2015]
+- An earlier brain injury or lesion.
+- Epileptiform discharges on the EEG.
+- An abnormal scan.
+- A seizure during sleep.
+
+Starting a drug at once lowers the risk of recurrence by about 35 percentage points over 2 years. It does not improve quality of life or the chance of long-term remission. [p7_aan2015] So treatment is a choice, made with the patient. When the 10-year risk of recurrence is at least 60%, as with a cysticercal granuloma or an old stroke and one late seizure, the patient already meets the definition of epilepsy. [p7_ilae2014] Treatment is then usually started. The page on epilepsy covers choice of drug.
+
+# Before the patient goes home
+- Refer to a neurologist, to be seen within about 2 weeks. [p7_nice_epi]
+- Show the family what to do in a seizure, and when to call for help: over 5 minutes, or a second seizure.
+- Advise against driving, swimming alone, open fires, heights and unguarded machinery until reviewed.
+- Discuss contraception and pregnancy plans before choosing a drug.
+- Write all this in the notes.
+verify: Driving rules differ. Check the current licensing rule for epilepsy in India, or in your own country, before you advise.
+verify: The features that separate a seizure from syncope are typical, not absolute.

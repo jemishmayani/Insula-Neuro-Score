@@ -1,0 +1,45 @@
+title: Chronic inflammatory demyelinating polyneuropathy (CIDP)
+group: Neuromuscular
+summary: A treatable neuropathy: when to suspect it, how to confirm it, and first-line treatment.
+keywords: cidp, chronic inflammatory demyelinating, neuropathy, ivig, plasma exchange, demyelinating, weakness, areflexia
+drugs: ivig, prednisolone, dexamethasone, methylprednisolone, efgartigimod, rituximab, azathioprine
+---
+CIDP is an immune attack on the myelin of peripheral nerves. It is worth finding because most patients improve with treatment, while axons that are lost stay lost. Suspect it when weakness in all four limbs progresses, or relapses, for more than 8 weeks. [sa_ean_cidp]
+
+# Typical picture
+- Weakness of both proximal and distal muscles, in arms and legs, nearly symmetrical.
+- Sensory loss in at least two limbs, mainly vibration and position.
+- Reduced or absent reflexes in all limbs.
+
+Proximal weakness is the clue. Diabetic and most other neuropathies weaken the feet first. Variants include distal, multifocal, focal, pure motor and pure sensory forms.
+
+About 1 in 20 patients first thought to have Guillain-Barré syndrome turn out to have CIDP. Think of it when weakness is still increasing after 8 weeks, or when there are three or more relapses. [sa_ean_cidp]
+
+# Confirming it
+1. Nerve conduction studies are essential. Look for slow conduction, conduction block, long distal latencies and absent or late F waves in at least two nerves.
+2. CSF protein is often raised, with fewer than 10 cells/mm3. It is supportive only, and rises with age and diabetes.
+3. Check glucose, HbA1c, vitamin B12, thyroid function, HIV, and hepatitis B and C.
+4. Do serum immunofixation and free light chains in every patient. A lambda light chain with weight loss, organomegaly or skin change suggests POEMS syndrome, which needs a different treatment.
+5. Ultrasound or MRI may show thick nerves or plexus.
+
+Test for nodal and paranodal antibodies when disease is severe from the start, with tremor or ataxia, or does not respond to immunoglobulin. These patients often respond to rituximab.
+
+# Treatment
+Start when symptoms are disabling. Immunoglobulin and corticosteroids are both first-line. [sa_ean_cidp]
+
+Table: First treatment [sa_ean_cidp]
+| Option | Usual dose | For and against |
+| Immunoglobulin | 2 g/kg over 2 to 5 days, then 1 g/kg every 3 weeks | Works within weeks; costly; clot risk. First choice in the motor form |
+| Prednisolone | 60 mg a day, tapered over 6 to 8 months | Cheap; more often gives lasting remission; steroid side effects |
+| Pulsed dexamethasone | 40 mg a day for 4 days, each month for 6 months | Fewer long-term side effects |
+| Plasma exchange | About 5 exchanges over 2 weeks | When the others fail; effect lasts only weeks |
+
+Do not give steroids for the pure motor form, because it can get worse. If the first choice fails, change to the other before adding drugs. Subcutaneous immunoglobulin suits maintenance. Efgartigimod is a newer option where it is available.
+
+# Judging the response
+Record grip strength and a disability score before and after treatment. Without numbers, patients stay on immunoglobulin that does nothing. After 6 months of stability, reduce the dose or lengthen the interval to see whether treatment is still needed, and repeat this every year or so.
+
+If there is no response, question the diagnosis. Hereditary neuropathy, amyloidosis, POEMS and vasculitis are the usual mistakes. In India, leprosy also causes thick nerves, with patchy loss of pain and temperature sense and preserved reflexes.
+
+! Give immunoglobulin with good hydration. Check kidney function and clot risk first.
+verify: The timing of dose reduction, the dexamethasone schedule and the number of exchanges should be checked with your neuromuscular team.

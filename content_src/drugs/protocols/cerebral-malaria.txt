@@ -1,0 +1,34 @@
+title: Cerebral malaria
+group: Infection
+summary: Artesunate without delay, glucose checks, careful fluid, no steroids, and a blood count weeks later.
+keywords: malaria, cerebral malaria, falciparum, vivax, artesunate, quinine, fever, coma, parasite
+drugs: artesunate, glucose-iv, levetiracetam, ceftriaxone
+---
+Any patient with fever and a reduced level of consciousness who lives in, or has visited, a malarial area may have cerebral malaria. Test at once and start treatment at once. The World Health Organization definition needs coma that is not explained by anything else, with Plasmodium falciparum in the blood. P. vivax also causes severe disease in India and is treated in the same way. [d07_nvbdcp2013]
+
+# Diagnosis
+Send thick and thin films and a rapid antigen test. One negative test does not exclude malaria. Repeat every 12 to 24 hours, three times. In a child from an endemic area, parasites may be a chance finding, so keep looking for meningitis.
+
+Do a lumbar puncture if it is safe. If it must wait, cover bacterial meningitis. Viral and Japanese encephalitis, scrub typhus, dengue and leptospirosis look similar, and are common in the same season. Add doxycycline if scrub typhus is possible.
+
+# Specific treatment
+Table: Parenteral artesunate [r3n_who_malaria,d07_nvbdcp2013]
+| Patient | Dose | Timing |
+| 20 kg or more | 2.4 mg/kg IV or IM | 0, 12 and 24 hours, then once a day |
+| Below 20 kg | 3 mg/kg IV or IM | The same |
+
+Give at least 24 hours (3 doses) of parenteral treatment, even if the patient improves sooner. Then give a full course of an oral artemisinin combination: artesunate with sulfadoxine-pyrimethamine in most of India, and artemether-lumefantrine in the north-eastern states. [d07_nvbdcp2013] Artesunate is the first choice at any stage of pregnancy. In adults it lowered deaths from 22% with quinine to 15%. [p7_seaquamat] Avoid combinations that contain mefloquine after cerebral malaria, because of the risk of neuropsychiatric effects.
+
+# Supportive care
+1. Check glucose every hour while the patient is unconscious. Low glucose is common, above all in children, in pregnancy and with quinine.
+2. Treat seizures. In children they can be subtle, such as a twitching eyelid or irregular breathing. Do not give prophylactic phenobarbital.
+3. Give fluid cautiously. Too much causes pulmonary oedema and too little causes kidney injury. Avoid rapid boluses unless there is shock.
+4. Look for bacterial sepsis, and give antibiotics if there is shock or a raised white count.
+5. Dialyse early in kidney failure. Transfuse for severe anaemia.
+6. Nurse with the head up, turn often, and protect the airway.
+
+! Do not give corticosteroids. In a controlled trial dexamethasone prolonged coma and did not lower deaths. [p7_warrell1982] Mannitol is not recommended as routine treatment either.
+
+# Afterwards
+Count parasites every day. If the count has not fallen by 48 to 72 hours, think about resistance or a dosing error. Check the blood count weekly for about 4 weeks, because haemolysis can appear 1 to 3 weeks after artesunate. [r3n_cdc_malaria] Give primaquine as national guidance advises, after testing for G6PD deficiency. Look for ataxia, visual loss, epilepsy and learning difficulty at follow-up, mainly in children.
+verify: The interval between glucose checks and the advice on repeat films are standard practice.

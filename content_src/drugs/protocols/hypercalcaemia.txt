@@ -1,0 +1,32 @@
+title: Hypercalcaemia
+group: Neurocritical care
+summary: Confusion with a high calcium: rehydrate first, then a bisphosphonate, and look for cancer or hyperparathyroidism.
+keywords: hypercalcaemia, hypercalcemia, high calcium, malignancy, myeloma, hyperparathyroidism, zoledronic acid, pamidronate, confusion
+drugs: zoledronic-acid, denosumab, prednisolone, furosemide
+tool: calcium
+---
+High calcium is an easily missed cause of confusion, drowsiness, constipation and weakness. In a neurosurgical ward, suspect it in a patient with spinal metastases, myeloma or a destructive skull lesion, or who has been paralysed and immobile. High calcium also blocks the action of vasopressin, so the patient passes large volumes of urine and becomes dry, which raises calcium further.
+
+Hyperparathyroidism and cancer explain about 90% of cases. [p7_sfe_hyperca]
+
+Table: How urgent is it? [p7_sfe_hyperca]
+| Adjusted calcium | Action |
+| Below 3.0 mmol/L (12 mg/dL) | Often no symptoms; urgent treatment is rarely needed |
+| 3.0 to 3.5 mmol/L (12 to 14 mg/dL) | Treat promptly, especially with symptoms |
+| Above 3.5 mmol/L (14 mg/dL) | Emergency: risk of arrhythmia and coma |
+
+# First hour
+Do an ECG, which may show a short QT interval. Send phosphate, creatinine, magnesium and parathyroid hormone. A high or normal PTH points to hyperparathyroidism. A low PTH points to cancer, granulomatous disease such as tuberculosis or sarcoidosis, or vitamin D excess. Stop thiazides, calcium, vitamin D and lithium where that is safe.
+
+# Treatment
+1. Rehydrate with 0.9% saline. UK guidance is 4 to 6 L in 24 hours for an adult. [p7_sfe_hyperca] Give much less, with close monitoring, in older patients and in heart or kidney failure.
+2. If calcium stays high after fluid, give zoledronic acid 4 mg IV over at least 15 minutes, or pamidronate 30 to 90 mg by severity. [p7_sfe_hyperca] Calcium reaches its lowest level in 2 to 4 days. Reduce the dose or avoid it in kidney impairment.
+3. Use furosemide only for fluid overload. It does not treat the calcium. [p7_sfe_hyperca]
+4. Give prednisolone 40 mg a day when the cause is lymphoma, granulomatous disease or vitamin D excess. [p7_sfe_hyperca] If lymphoma is possible, ask whether tissue should be taken before steroids.
+5. Dialysis is for severe hypercalcaemia with kidney failure. Calcitonin acts within hours but wears off in about 2 days. Denosumab is an option when bisphosphonates fail or the kidneys do.
+
+# Afterwards
+Treat the cause. In a patient with cancer, high calcium usually means advanced disease, so discuss the goals of care early. Check for cord compression when there is back pain or leg weakness.
+
+! Vitamin D deficiency should be looked for before a bisphosphonate or denosumab, because the calcium can fall too far.
+verify: The effect time of calcitonin and the use of denosumab are standard teaching and need specialist supervision.

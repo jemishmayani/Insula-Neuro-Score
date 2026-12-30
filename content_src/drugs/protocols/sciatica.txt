@@ -1,0 +1,46 @@
+title: Sciatica and lumbar disc herniation
+group: Spine
+summary: Finding the emergency, treating the rest without surgery first, and when an operation helps.
+keywords: sciatica, disc, lumbar, slipped disc, back pain, radiculopathy, leg pain, discectomy, pivd, epidural steroid
+drugs: ibuprofen, naproxen, paracetamol, amitriptyline
+---
+Most sciatica from a disc herniation improves within 6 to 12 weeks, and the disc fragment often shrinks. The work is to find the few patients who cannot wait, to control pain in the rest, and to offer surgery at the right time to those who do not recover.
+
+# Emergencies first
+Get an MRI and call the spinal team the same day for:
+- New bladder, bowel or sexual disturbance, numbness in the saddle area, or sciatica on both sides: possible cauda equina syndrome.
+- Severe or progressive weakness, such as a foot drop.
+- Fever, drug injection, immune suppression or known tuberculosis: possible spinal infection.
+- Known cancer, weight loss, or pain that is worse at night and lying down: possible metastasis.
+- Major injury, or a minor one with osteoporosis or steroid use: possible fracture.
+
+# Which root?
+Table: Signs by root
+| Root | Usual disc | Weakness | Numbness | Reflex |
+| L4 | L3-4 | Knee extension | Inner shin | Knee |
+| L5 | L4-5 | Great toe and ankle extension | Dorsum of foot | None reliable |
+| S1 | L5-S1 | Plantar flexion | Outer foot, sole | Ankle |
+Note: A far lateral disc affects the root of the level above, for example L4 at L4-5.
+
+Pain on straight leg raising is sensitive. Pain in the bad leg when the good leg is raised is specific. In L5 weakness, test hip abduction. It is weak in an L5 root lesion and normal in a common peroneal nerve palsy.
+
+# Without red flags
+No scan is needed at first. A disc bulge is common in people with no pain. Scan when the result would change the plan, usually when surgery or an injection is being considered.
+
+1. Explain the good outlook, and advise staying active.
+2. Give an NSAID at the lowest effective dose, if there is no reason against it.
+3. Offer exercise, with manual therapy only as part of a package.
+
+National Institute for Health and Care Excellence guidance is against several drugs that are widely used. It says not to offer gabapentinoids, other antiseizure drugs, oral steroids or benzodiazepines for sciatica, and not to use opioids for chronic sciatica. [opd_nice_ng59] It also advises against belts, corsets and traction. [opd_nice_ng59]
+
+An epidural injection of local anaesthetic and steroid is an option for acute, severe sciatica. [opd_nice_ng59] The effect is modest and short.
+
+# Surgery
+Consider decompression when non-surgical treatment has not improved pain or function and the scan matches the symptoms. [opd_nice_ng59]
+- Early surgery relieves leg pain faster than waiting, but the results at one year are similar. [p7_peul2007]
+- In sciatica that has lasted 4 to 12 months, microdiscectomy gave less leg pain at 6 months than continued conservative care. [p7_bailey2020]
+
+Surgery treats leg pain, not back pain. About 5 to 10% of patients have another herniation at the same level.
+
+! Record sensation around the anus, bladder function and power in the feet at every visit. Tell the patient, in writing if possible, which symptoms mean coming back at once.
+verify: The table of roots, the recovery times and the recurrence figure are standard teaching.

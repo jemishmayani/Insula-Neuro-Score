@@ -1,0 +1,45 @@
+title: Acute vertigo: ear or stroke?
+group: Neurology
+summary: Sorting vertigo by timing and trigger, using HINTS correctly, and treating BPPV at the bedside.
+keywords: vertigo, dizziness, giddiness, bppv, vestibular neuritis, hints, epley, dix hallpike, cerebellar stroke, nystagmus, meniere, vestibular migraine
+drugs: betahistine, prochlorperazine, ondansetron, prednisolone
+---
+Do not ask what the dizziness feels like. Ask how long it lasts and what sets it off. That sorts patients far better. About 1 in 20 patients with acute dizziness in an emergency department has a stroke, and a CT scan misses most of them.
+
+Table: Timing and trigger [p7_grace3,p7_bppv2017]
+| Pattern | Likely cause | Test |
+| Seconds, on rolling over or looking up | BPPV | Dix-Hallpike and supine roll |
+| Continuous for more than a day, with nystagmus | Vestibular neuritis, or stroke | HINTS |
+| Minutes to hours, no trigger | Vestibular migraine, TIA, Ménière disease | History, hearing test, vascular risk |
+| On standing | Low blood pressure | Lying and standing pressure |
+
+# Continuous vertigo: HINTS
+Use HINTS only when the patient has vertigo now and has nystagmus. In a patient with no nystagmus or with brief attacks, it misleads.
+
+Table: Reading HINTS [p7_kattah2009]
+| Sign | Ear | Brain |
+| Head impulse | Corrective jerk on the affected side | Normal |
+| Nystagmus | One direction, horizontal | Changes direction with gaze, vertical or torsional |
+| Skew (cover test) | None | Vertical correction |
+
+One brain sign is enough to suspect a stroke. New hearing loss also points to a stroke, in the territory of the anterior inferior cerebellar artery. The first study was done by neuro-ophthalmologists, who found it more sensitive than early MRI diffusion imaging. [p7_kattah2009] In untrained hands it is much less accurate. [p7_grace3]
+
+Watch the patient walk. A person who cannot stand or sit without support has a central cause until proved otherwise.
+
+# Suspected stroke
+Treat it as a stroke, within the usual time windows. Get MRI with diffusion imaging and vessel imaging. Diffusion imaging can be normal in the first 48 hours of a small posterior stroke, so repeat it if suspicion remains. Admit a cerebellar stroke and watch it for swelling and hydrocephalus over the first 3 to 5 days.
+
+# BPPV
+Diagnose it at the bedside. Do not scan and do not give long-term vestibular sedatives. [p7_bppv2017]
+1. Do the Dix-Hallpike test. A brief burst of upbeating, torsional nystagmus after a short delay is typical of the posterior canal.
+2. Treat at once with a repositioning manoeuvre, such as Epley. [p7_bppv2017]
+3. If Dix-Hallpike is negative, do the supine roll test for the horizontal canal.
+4. Review within a month. It often recurs.
+
+Downbeat nystagmus that does not tire, or that comes without vertigo, needs an MRI.
+
+# Vestibular neuritis
+Give an antiemetic or a vestibular sedative for no more than about 3 days, because longer use slows recovery. Get the patient moving early and start vestibular exercises. Steroids within the first 3 days may be considered. The evidence for them is weak. [p7_grace3]
+
+! A normal CT does not exclude a posterior fossa stroke.
+verify: The proportion with stroke and the limit on sedatives are widely quoted figures, not from the cited guidelines alone.
