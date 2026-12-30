@@ -252,7 +252,7 @@ Table: Dura, brain and spine [lib_connolly]
 | Instrument | Use | Remember |
 | Kerrison punch | Bite bone and ligament from below | Named by angle and by width in mm. Free the dura before each bite |
 | Disc (pituitary) rongeur | Take disc or tumour | Know the depth. The great vessels lie in front of a lumbar disc |
-| Penfield dissectors, 1 to 5 | Separate dura, root and tumour | Number 4 is the usual one for spine |
+| Penfield dissectors, 1 to 5 | Separate dura, root and tumour | Number 4, drawn above, has one blade. The others mostly have two ends |
 | Bipolar forceps | Seal small vessels | Irrigate, keep the tips clean and slightly apart |
 | Frazier suction tube | Suction, gentle retraction | The thumb hole sets the force |
 | Brain retractor | Hold a corridor open | Least force, shortest time |
