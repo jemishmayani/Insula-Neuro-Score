@@ -1,5 +1,5 @@
 {
- "summary": "Calcium-entry blocker with antihistamine action, widely used in India for migraine prophylaxis. Not licensed in the UK or US; can cause weight gain, depression and parkinsonism.",
+ "summary": "Flunarizine is a calcium-entry blocker with antihistamine action, widely used in India to prevent migraine. It is not licensed in the UK or US. It can cause weight gain, depression and parkinsonism.",
  "adult": [
   {
    "for": "Migraine prophylaxis",
@@ -25,56 +25,56 @@
  "paeds": [],
  "paeds_note": "Not licensed for children in the cited Irish and Canadian labels. Specialists in India sometimes use 5 mg at night for paediatric migraine.",
  "renal": [
-  "Under 1% excreted unchanged in urine; no dose change expected"
+  "Under 1% is excreted unchanged in urine, so no dose change is expected."
  ],
  "hepatic": [
-  "Hepatic metabolism (CYP2D6); use with caution and consider a lower dose"
+  "The liver metabolises it (CYP2D6). Use it with caution and consider a lower dose."
  ],
  "pregnancy": [
-  "No adequate human data; avoid unless clearly needed"
+  "There are no adequate human data, so avoid it unless it is clearly needed."
  ],
  "lactation": [
-  "Passes into animal milk; avoid breastfeeding"
+  "It passes into animal milk, so avoid breastfeeding."
  ],
- "moa": "Blocks calcium entry into cells, protecting against cellular calcium overload, and has antihistamine and weak dopamine-blocking action, which explains the sedation and extrapyramidal effects.",
+ "moa": "It blocks calcium entry into cells and so protects them from calcium overload. It also blocks histamine and, weakly, dopamine, which explains the sedation and extrapyramidal effects.",
  "adverse": {
   "common": [
-   "Metabolic: weight gain and increased appetite",
-   "Nervous system: drowsiness, fatigue",
-   "Gut: nausea, heartburn",
-   "Sleep: insomnia"
+   "Weight gain and increased appetite are common.",
+   "Drowsiness and tiredness are common.",
+   "Nausea and heartburn may occur.",
+   "Sleep may be poor."
   ],
   "serious": [
-   "Depression, especially in women with a history of depression",
-   "Extrapyramidal symptoms and parkinsonism, mainly in older people",
-   "Galactorrhoea (rare)"
+   "Depression can occur, especially in women who have had it before.",
+   "Extrapyramidal symptoms and parkinsonism can occur, mainly in older people.",
+   "Milk discharge from the breast is rare."
   ]
  },
  "interactions": [
-  "Alcohol, hypnotics and sedatives: additive drowsiness",
-  "Antipsychotics and metoclopramide: additive extrapyramidal effects",
-  "Enzyme inducers (carbamazepine, phenytoin): lower flunarizine levels"
+  "Alcohol, hypnotics and sedatives add to drowsiness.",
+  "Antipsychotics and metoclopramide add to extrapyramidal effects.",
+  "Carbamazepine and phenytoin induce enzymes and lower its level."
  ],
  "contra": [
-  "Current depression or history of recurrent depression",
-  "Pre-existing parkinsonism or other extrapyramidal disorder",
-  "Hypersensitivity"
+  "Do not give it in current depression or after recurrent depression.",
+  "Do not give it in parkinsonism or another extrapyramidal disorder.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Older adults: start at 5 mg and watch for parkinsonism",
-  "Long half-life with repeated dosing: do not exceed the recommended dose",
-  "Driving: sedation"
+  "In older adults start at 5 mg and watch for parkinsonism.",
+  "With repeated doses it has a long half-life, so do not exceed the recommended dose.",
+  "It sedates, so take care with driving."
  ],
  "boxed": [],
  "admin": [
-  "Give at night to use the sedation",
-  "India: 5 and 10 mg tablets widely available"
+  "Give it at night, so that sedation helps sleep.",
+  "In India 5 and 10 mg tablets are widely available."
  ],
  "monitor": [
-  "Mood at each review",
-  "Tremor, rigidity and slowness, especially over 65",
-  "Weight",
-  "Response at 2 months and need to continue at 6 months"
+  "Ask about mood at each review.",
+  "Watch for tremor, rigidity and slowness, especially over 65.",
+  "Check weight.",
+  "Judge the response at 2 months, and whether it is still needed at 6 months."
  ],
  "refs": [
   "mi_flunarizine_ie",

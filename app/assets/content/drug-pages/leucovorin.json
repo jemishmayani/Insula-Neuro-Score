@@ -1,5 +1,5 @@
 {
- "summary": "Active folate that rescues normal cells after high-dose methotrexate, as used for primary CNS lymphoma. It also protects the marrow during pyrimethamine treatment. It must never be given intrathecally.",
+ "summary": "Leucovorin is an active folate that rescues normal cells after high-dose methotrexate, as used for primary CNS lymphoma. It also protects the marrow during pyrimethamine treatment. It must never be given intrathecally.",
  "adult": [
   {
    "for": "Rescue after high-dose methotrexate",
@@ -51,51 +51,51 @@
   }
  ],
  "renal": [
-  "No change; delayed methotrexate clearance needs more leucovorin, not less"
+  "No change is needed. When methotrexate clears slowly, give more leucovorin, not less."
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "pregnancy": [
-  "Use when needed"
+  "Use it when it is needed."
  ],
  "lactation": [
-  "Compatible for the drug itself; not with methotrexate"
+  "The drug itself is compatible with breastfeeding, but methotrexate is not."
  ],
- "moa": "Enters cells as an active folate, bypassing the enzyme that methotrexate and pyrimethamine block, so DNA building can restart.",
+ "moa": "It enters cells as an active folate and bypasses the enzyme that methotrexate and pyrimethamine block, so cells can make DNA again.",
  "adverse": {
   "common": [
-   "Few at rescue doses",
-   "Nausea"
+   "Side effects are few at rescue doses.",
+   "Nausea may occur."
   ],
   "serious": [
-   "Allergic reactions, including anaphylaxis",
-   "Seizures, mostly in people with epilepsy or brain metastases",
-   "Death or severe neurotoxicity if given intrathecally"
+   "Allergic reactions, including anaphylaxis, can occur.",
+   "Seizures occur mostly in people with epilepsy or brain metastases.",
+   "Given intrathecally, it causes death or severe neurotoxicity."
   ]
  },
  "interactions": [
-  "Phenytoin, phenobarbital and primidone: levels can fall and seizures return",
-  "Fluorouracil: stronger effect and toxicity",
-  "Co-trimoxazole for Pneumocystis: treatment failure"
+  "Phenytoin, phenobarbital and primidone levels can fall, and seizures can return.",
+  "It strengthens the effect and toxicity of fluorouracil.",
+  "With co-trimoxazole for Pneumocystis, treatment can fail."
  ],
  "contra": [
-  "Pernicious anaemia or B12 deficiency alone: blood improves while nerve damage progresses",
-  "Hypersensitivity"
+  "Do not use it alone in pernicious anaemia or B12 deficiency. The blood improves while nerve damage progresses.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Levoleucovorin is given at half the dose"
+  "Levoleucovorin is given at half the dose."
  ],
  "boxed": [],
  "admin": [
-  "Never intrathecally",
-  "No faster than 160 mg/min IV, because of its calcium",
-  "Above 25 mg, give IV rather than by mouth"
+  "Never give it intrathecally.",
+  "Give it IV no faster than 160 mg/min, because of its calcium.",
+  "Above 25 mg give it IV rather than by mouth."
  ],
  "monitor": [
-  "Methotrexate level at 24, 48 and 72 hours and until cleared",
-  "Creatinine, urine pH and output",
-  "Blood count and mucositis"
+  "Check the methotrexate level at 24, 48 and 72 hours, and until it has cleared.",
+  "Check creatinine, urine pH and urine output.",
+  "Check the blood count, and look for mucositis."
  ],
  "refs": [
   "r6_leucovorin",

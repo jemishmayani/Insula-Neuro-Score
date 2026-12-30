@@ -1,5 +1,5 @@
 {
- "summary": "Anti-CD20 antibody that depletes B cells. Used every 6 months for active relapsing MS and early primary progressive MS.",
+ "summary": "Ocrelizumab is an anti-CD20 antibody that depletes B cells. It is given every 6 months for active relapsing MS and early primary progressive MS.",
  "adult": [
   {
    "for": "Relapsing MS or early primary progressive MS",
@@ -52,63 +52,63 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Not formally studied; no dose change expected, as it is cleared by catabolism"
+  "It has not been formally studied. The body breaks it down like a protein, so no dose change is expected."
  ],
  "hepatic": [
-  "Not formally studied; no dose change expected"
+  "It has not been formally studied, and no dose change is expected."
  ],
  "pregnancy": [
-  "Avoid unless the benefit outweighs the risk; crosses the placenta and can deplete B cells in the infant",
-  "Contraception during treatment and for 4 months after the last dose (UK); the US label says 6 months",
-  "Delay live vaccines for exposed infants until B cells recover"
+  "Avoid it unless the benefit outweighs the risk. It crosses the placenta and can deplete B cells in the infant.",
+  "Use contraception during treatment and for 4 months after the last dose (UK). The US label says 6 months.",
+  "In exposed infants delay live vaccines until B cells recover."
  ],
  "lactation": [
-  "UK SmPC: can be used from a few days after birth; milk transfer is minimal"
+  "The UK label allows it from a few days after birth, because very little enters milk."
  ],
- "moa": "Binds CD20 on pre-B and mature B cells and removes them by antibody-dependent cytotoxicity and complement. Stem cells and plasma cells lack CD20, so immunoglobulin production is partly preserved.",
+ "moa": "It binds CD20 on pre-B and mature B cells and removes them by antibody-dependent cytotoxicity and complement. Stem cells and plasma cells lack CD20, so some immunoglobulin is still made.",
  "adverse": {
   "common": [
-   "Infusion reactions, up to 24 hours after: itch, rash, throat irritation, flushing",
-   "Infection: upper respiratory infection, herpes",
-   "Laboratory: falling IgM and IgG over time"
+   "Infusion reactions with itch, rash, throat irritation and flushing may occur up to 24 hours after.",
+   "Upper respiratory infection and herpes may occur.",
+   "IgM and IgG may fall over time."
   ],
   "serious": [
-   "Severe infusion reaction or anaphylaxis",
-   "Hepatitis B reactivation",
-   "Serious infection with low immunoglobulins",
-   "Late-onset neutropenia",
-   "PML (rare)",
-   "Malignancy, including breast cancer"
+   "Severe infusion reaction or anaphylaxis can occur.",
+   "Hepatitis B can reactivate.",
+   "Serious infection can occur when immunoglobulins are low.",
+   "Neutrophils can fall late.",
+   "PML is rare.",
+   "Malignancy can occur, including breast cancer."
   ]
  },
  "interactions": [
-  "Live vaccines: not during treatment or until B cells recover; give non-live vaccines at least 6 weeks before starting",
-  "Antihypertensives: consider holding for 12 hours before and during infusions",
-  "Other immunosuppressants: additive infection risk"
+  "Do not give live vaccines during treatment or until B cells recover. Give non-live vaccines at least 6 weeks before starting.",
+  "Consider holding antihypertensives for 12 hours before and during infusions.",
+  "Other immunosuppressants add to infection."
  ],
  "contra": [
-  "Active infection",
-  "Active hepatitis B",
-  "Severe immunocompromise",
-  "Known active malignancy",
-  "Hypersensitivity"
+  "Do not give it in active infection.",
+  "Do not give it in active hepatitis B.",
+  "Do not give it in severe immunocompromise.",
+  "Do not give it in known active malignancy.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Low immunoglobulins with recurrent infections",
-  "Previous immunosuppressive therapy: allow its effect to wane first"
+  "Take care when immunoglobulins are low and infections recur.",
+  "After other immunosuppressive treatment let its effect fade first."
  ],
  "boxed": [],
  "admin": [
-  "Dilute in sodium chloride 0.9% and give through a dedicated line with a 0.2 or 0.22 micron in-line filter",
-  "Never give as a push or bolus",
-  "Mild reaction: halve the rate; severe: stop, restart at half rate once settled; life-threatening: stop permanently",
-  "Observe for at least 1 hour after each infusion"
+  "Dilute it in sodium chloride 0.9%, and give it through its own line with a 0.2 or 0.22 micron in-line filter.",
+  "Never give it as a push or bolus.",
+  "In a mild reaction halve the rate. In a severe one stop, and restart at half the rate once it settles. In a life-threatening one stop for good.",
+  "Observe for at least 1 hour after each infusion."
  ],
  "monitor": [
-  "Hepatitis B serology before starting",
-  "Immunoglobulins at baseline and if infections recur",
-  "Neutrophils if infection occurs",
-  "Routine breast cancer screening"
+  "Check hepatitis B serology before starting.",
+  "Check immunoglobulins at baseline and if infections recur.",
+  "If infection occurs check neutrophils.",
+  "Follow routine breast cancer screening."
  ],
  "refs": [
   "r3n_ocrevus",

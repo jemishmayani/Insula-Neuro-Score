@@ -1,5 +1,5 @@
 {
- "summary": "Direct oral factor Xa inhibitor taken twice daily, with less dependence on the kidneys than other DOACs. Used for stroke prevention in AF, treatment and prevention of VTE, and increasingly for cerebral venous thrombosis after initial heparin.",
+ "summary": "Apixaban is a direct oral factor Xa inhibitor taken twice daily. It depends less on the kidneys than other DOACs. It prevents stroke in AF and prevents and treats VTE. It is increasingly used for cerebral venous thrombosis after initial heparin.",
  "adult": [
   {
    "for": "Stroke prevention in non-valvular AF",
@@ -56,8 +56,8 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No change by CrCl alone outside the AF criteria",
-  "Dialysis in AF: label dose, but trial evidence is lacking",
+  "CrCl alone needs no change outside the AF criteria.",
+  "In AF on dialysis there is a label dose, but trial evidence is lacking.",
   "Children 2 years and over: avoid if eGFR below 30 mL/min/1.73 m2"
  ],
  "hepatic": [
@@ -66,53 +66,53 @@
   "Child-Pugh C: not recommended"
  ],
  "pregnancy": [
-  "Not recommended; switch to LMWH"
+  "It is not recommended. Change to LMWH."
  ],
  "lactation": [
   "Breastfeeding is not recommended, because there are no human data"
  ],
- "moa": "Directly and reversibly blocks free and clot-bound factor Xa, lowering thrombin generation without needing antithrombin.",
+ "moa": "It directly and reversibly blocks free and clot-bound factor Xa, which lowers thrombin generation without needing antithrombin.",
  "adverse": {
   "common": [
-   "Bleeding: gums, nose, bruising, haematuria, heavy periods",
-   "Children: headache, vomiting"
+   "Gums and nose may bleed, bruises appear, and haematuria or heavy periods can occur.",
+   "Children may have headache and vomiting."
   ],
   "serious": [
-   "Major bleeding, including intracranial",
-   "Spinal or epidural haematoma with neuraxial procedures (boxed)",
-   "Stroke or thrombosis after early stopping (boxed)",
-   "Hypersensitivity"
+   "Major bleeding can occur, including inside the skull.",
+   "Neuraxial procedures can cause a spinal or epidural haematoma.",
+   "Stopping early can lead to stroke or thrombosis.",
+   "Hypersensitivity can occur."
   ]
  },
  "interactions": [
-  "Strong combined CYP3A4 and P-gp inhibitors (ketoconazole, itraconazole, ritonavir): halve the dose or avoid",
-  "Strong combined inducers (rifampicin, carbamazepine, phenytoin, St John's wort): avoid",
-  "Enzyme-inducing antiseizure drugs make levels unreliable after stroke: choose another drug pairing",
-  "Antiplatelets, NSAIDs, SSRIs: more bleeding"
+  "Strong combined CYP3A4 and P-gp inhibitors (ketoconazole, itraconazole and ritonavir) raise its level, so halve the dose or avoid it.",
+  "Avoid strong combined inducers (rifampicin, carbamazepine, phenytoin and St John's wort).",
+  "Enzyme-inducing antiseizure drugs make its level unreliable after stroke, so choose another pairing.",
+  "Antiplatelets, NSAIDs and SSRIs add to bleeding."
  ],
  "contra": [
-  "Active pathological bleeding",
-  "Severe hypersensitivity to apixaban"
+  "Do not give it during active pathological bleeding.",
+  "Do not give it after severe hypersensitivity to apixaban."
  ],
  "cautions": [
-  "Mechanical valves and moderate to severe mitral stenosis: not studied, use warfarin",
-  "Antiphospholipid syndrome (triple positive): avoid DOACs",
-  "Neuraxial catheters: remove 24 hours after the last dose; next dose 5 hours after removal"
+  "It has not been studied with mechanical valves or moderate to severe mitral stenosis, so use warfarin.",
+  "Avoid DOACs in triple-positive antiphospholipid syndrome.",
+  "Remove a neuraxial catheter 24 hours after the last dose, and give the next dose 5 hours after removal."
  ],
  "boxed": [
-  "Stopping early raises the risk of thrombotic events",
-  "Spinal or epidural haematoma with neuraxial anaesthesia or spinal puncture"
+  "Stopping it early raises the risk of thrombotic events.",
+  "A spinal or epidural haematoma can follow neuraxial anaesthesia or spinal puncture."
  ],
  "admin": [
-  "With or without food",
-  "Tablets may be crushed and given in water or via nasogastric tube",
-  "Before surgery: stop 48 hours before moderate or high bleeding-risk procedures, 24 hours before low-risk",
-  "Reversal: andexanet alfa where available, or 4-factor PCC 50 units/kg (Neurocritical Care Society 2016); charcoal if taken within 2 hours"
+  "Give it with or without food.",
+  "Tablets may be crushed and given in water or by nasogastric tube.",
+  "Stop it 48 hours before a procedure with a moderate or high risk of bleeding, and 24 hours before a low-risk one.",
+  "Reverse it with andexanet alfa where available, or 4-factor PCC 50 units/kg (Neurocritical Care Society 2016). Give charcoal if it was taken within 2 hours."
  ],
  "monitor": [
-  "Creatinine, age and weight at start and periodically",
-  "Bleeding signs",
-  "Apixaban-calibrated anti-Xa if urgent surgery or thrombolysis is considered"
+  "Check creatinine, age and weight at the start and from time to time.",
+  "Look for signs of bleeding.",
+  "Measure anti-Xa calibrated for apixaban if urgent surgery or thrombolysis is considered."
  ],
  "refs": [
   "r3a_eliquis",

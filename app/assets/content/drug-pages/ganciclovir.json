@@ -1,5 +1,5 @@
 {
- "summary": "Guanosine analogue antiviral for CMV disease. In neurology it is used with foscarnet for CMV encephalitis, ventriculitis and polyradiculopathy in immunocompromised patients.",
+ "summary": "Ganciclovir is an antiviral for CMV disease. In neurology it is used with foscarnet for CMV encephalitis, ventriculitis and polyradiculopathy in immunocompromised patients.",
  "adult": [
   {
    "for": "CMV encephalitis, ventriculitis or polyradiculopathy",
@@ -36,58 +36,58 @@
   "Under 10 mL/min: 1.25 mg/kg (induction) or 0.625 mg/kg three times a week after dialysis"
  ],
  "hepatic": [
-  "Not studied; no set adjustment"
+  "It has not been studied, so there is no set adjustment."
  ],
  "pregnancy": [
-  "Teratogenic in animals; avoid unless the mother's need outweighs fetal risk",
-  "Women: contraception for 30 days after; men: barrier contraception for 90 days after"
+  "It causes malformations in animals. Avoid it unless the mother's need outweighs the risk to the fetus.",
+  "Women need contraception for 30 days after treatment, and men barrier contraception for 90 days after."
  ],
  "lactation": [
-  "Contraindicated; stop breastfeeding during treatment"
+  "It is contraindicated. Stop breastfeeding during treatment."
  ],
- "moa": "Phosphorylated first by a CMV kinase (UL97) and then by host enzymes to ganciclovir triphosphate, which inhibits viral DNA polymerase. It also affects dividing human cells, hence marrow toxicity.",
+ "moa": "A CMV kinase (UL97) and then host enzymes phosphorylate it to ganciclovir triphosphate, which inhibits viral DNA polymerase. It also affects dividing human cells, which explains its marrow toxicity.",
  "adverse": {
   "common": [
-   "Blood: neutropenia, anaemia, thrombocytopenia",
-   "General: fever",
-   "Gastrointestinal: diarrhoea, nausea",
-   "Local: phlebitis"
+   "Neutrophils, haemoglobin and platelets often fall.",
+   "Fever may occur.",
+   "Diarrhoea and nausea may occur.",
+   "Phlebitis may occur."
   ],
   "serious": [
-   "Severe neutropenia and thrombocytopenia",
-   "Kidney impairment",
-   "Seizures, confusion and other CNS effects",
-   "Infertility, fetal toxicity and potential carcinogenicity"
+   "Severe neutropenia and thrombocytopenia can occur.",
+   "Kidney function can worsen.",
+   "Seizures, confusion and other CNS effects can occur.",
+   "It can impair fertility, harm the fetus and may cause cancer."
   ]
  },
  "interactions": [
-  "Imipenem-cilastatin: seizures; avoid",
-  "Mycophenolate, zidovudine, co-trimoxazole and other myelosuppressants: additive marrow toxicity",
-  "Ciclosporin, tacrolimus, amphotericin B, foscarnet: more kidney injury",
-  "Probenecid: raises ganciclovir levels"
+  "Avoid imipenem-cilastatin, which can cause seizures with it.",
+  "Mycophenolate, zidovudine, co-trimoxazole and other marrow-suppressing drugs add to its toxicity.",
+  "Ciclosporin, tacrolimus, amphotericin B and foscarnet add to kidney injury.",
+  "Probenecid raises its level."
  ],
  "contra": [
-  "Hypersensitivity to ganciclovir or valganciclovir",
-  "Breastfeeding"
+  "Do not give it after hypersensitivity to ganciclovir or valganciclovir.",
+  "Do not give it during breastfeeding."
  ],
  "cautions": [
-  "Do not start if neutrophils under 500 per microlitre, platelets under 25,000 per microlitre or haemoglobin under 8 g/dL",
-  "Kidney impairment: adjust dose",
-  "Handle as a cytotoxic: avoid skin contact with powder or solution"
+  "Do not start it if neutrophils are under 500 per microlitre, platelets under 25,000 per microlitre or haemoglobin under 8 g/dL.",
+  "Adjust the dose in kidney impairment.",
+  "Handle it as a cytotoxic drug, and keep the powder and solution off the skin."
  ],
  "boxed": [
-  "Haematological toxicity, impaired fertility, fetal toxicity, mutagenesis and carcinogenesis (US label)"
+  "The US label warns of blood toxicity, impaired fertility, harm to the fetus, mutations and cancer."
  ],
  "admin": [
-  "IV infusion over 1 hour at no more than 10 mg/mL, in at least 100 mL",
-  "Never as a rapid bolus, IM or SC (pH about 11)",
-  "Use a large vein with good flow"
+  "Infuse it IV over 1 hour at no more than 10 mg/mL, in at least 100 mL.",
+  "Never give it as a rapid bolus, IM or SC, because its pH is about 11.",
+  "Use a large vein with good flow."
  ],
  "monitor": [
-  "White cell count every 2 days for the first 14 days, daily if low or kidney impairment",
-  "Full blood count including platelets throughout",
-  "Creatinine to adjust dose",
-  "CSF CMV PCR to guide CNS treatment"
+  "Check the white cell count every 2 days for the first 14 days, and every day if it is low or the kidney is impaired.",
+  "Check the full blood count, including platelets, throughout.",
+  "Check creatinine to adjust the dose.",
+  "CSF CMV PCR guides treatment of CNS disease."
  ],
  "refs": [
   "r3n_cymevene",

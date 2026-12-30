@@ -1,5 +1,5 @@
 {
- "summary": "Long-acting antiemetic that blocks substance P. A single tablet before anaesthesia prevents nausea and vomiting after surgery without sedation or QT prolongation, which suits craniotomy.",
+ "summary": "Aprepitant is a long-acting antiemetic that blocks substance P. A single tablet before anaesthesia prevents nausea and vomiting after surgery. It does not sedate or prolong the QT interval, which suits craniotomy.",
  "adult": [
   {
    "for": "Prevention of postoperative nausea and vomiting",
@@ -40,49 +40,49 @@
  ],
  "paeds_note": "Not established for postoperative nausea and vomiting in children.",
  "renal": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "hepatic": [
-  "No change in mild or moderate impairment; little data in severe impairment"
+  "No change is needed in mild or moderate impairment. There are few data in severe impairment."
  ],
  "pregnancy": [
-  "Too little data; avoid unless needed"
+  "There are too few data, so avoid it unless it is needed."
  ],
  "lactation": [
-  "No data; weigh benefit against risk"
+  "There are no data. Weigh the benefit against the risk."
  ],
- "moa": "Blocks neurokinin-1 receptors for substance P in the vomiting centre and the nucleus of the solitary tract.",
+ "moa": "It blocks neurokinin-1 receptors for substance P in the vomiting centre and the nucleus of the solitary tract.",
  "adverse": {
   "common": [
-   "Fatigue",
-   "Constipation or diarrhoea",
-   "Hiccups, headache"
+   "Tiredness may occur.",
+   "Constipation or diarrhoea may occur.",
+   "Hiccups and headache may occur."
   ],
   "serious": [
-   "Hypersensitivity, including anaphylaxis",
-   "Stevens-Johnson syndrome (rare)"
+   "Hypersensitivity can occur, including anaphylaxis.",
+   "Stevens-Johnson syndrome is rare."
   ]
  },
  "interactions": [
-  "Dexamethasone and methylprednisolone levels rise with the chemotherapy regimen: reduce the steroid dose used as an antiemetic",
-  "Hormonal contraceptives: reduced effect for 28 days; use a back-up method",
-  "Warfarin: check the INR 7 to 10 days later",
-  "Pimozide: contraindicated",
-  "Phenytoin, carbamazepine and rifampicin lower its level"
+  "With the chemotherapy regimen dexamethasone and methylprednisolone levels rise. Reduce the steroid dose if it is used as an antiemetic.",
+  "Hormonal contraceptives work less well for 28 days, so use a back-up method.",
+  "With warfarin check the INR 7 to 10 days later.",
+  "Pimozide is contraindicated.",
+  "Phenytoin, carbamazepine and rifampicin lower its level."
  ],
  "contra": [
-  "Use with pimozide",
-  "Hypersensitivity"
+  "Do not give it with pimozide.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Not studied for vomiting that has already started"
+  "It has not been studied for vomiting that has already started."
  ],
  "admin": [
-  "With or without food; swallow whole"
+  "Give it with or without food, and swallow it whole."
  ],
  "monitor": [
-  "Nausea scores and rescue antiemetic use",
-  "INR in patients on warfarin"
+  "Record nausea scores and use of rescue antiemetics.",
+  "Check the INR in patients on warfarin."
  ],
  "refs": [
   "r5_aprepitant",

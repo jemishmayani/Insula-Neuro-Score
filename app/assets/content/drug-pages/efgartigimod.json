@@ -1,5 +1,5 @@
 {
- "summary": "Neonatal Fc receptor blocker that lowers IgG, including pathogenic autoantibodies. Licensed for AChR antibody positive generalised myasthenia gravis and, as a subcutaneous product, for CIDP.",
+ "summary": "Efgartigimod blocks the neonatal Fc receptor and so lowers IgG, including harmful autoantibodies. It is licensed for AChR antibody positive generalised myasthenia gravis and, as a subcutaneous product, for CIDP.",
  "adult": [
   {
    "for": "Generalised myasthenia gravis (AChR antibody positive)",
@@ -36,54 +36,54 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy in children have not been established.",
  "renal": [
-  "No change in mild impairment; very limited data in moderate or severe impairment"
+  "No change is needed in mild impairment. Data are very limited in moderate or severe impairment."
  ],
  "hepatic": [
   "There are no data"
  ],
  "pregnancy": [
-  "No human data; use only if benefit outweighs risk",
-  "Expect lower passive antibody protection in the newborn after third-trimester exposure"
+  "There are no human data. Use it only if the benefit outweighs the risk.",
+  "After exposure in the third trimester expect the newborn to have less antibody protection from the mother."
  ],
  "lactation": [
-  "No human data; use only if benefit outweighs risk"
+  "There are no human data. Use it only if the benefit outweighs the risk."
  ],
- "moa": "A modified IgG1 Fc fragment that binds the neonatal Fc receptor and stops it recycling IgG. IgG, including autoantibodies, is then degraded faster; levels fall by about 60 to 70%.",
+ "moa": "It is a modified IgG1 Fc fragment that binds the neonatal Fc receptor and stops it recycling IgG. IgG, including autoantibodies, is then broken down faster, and levels fall by about 60 to 70%.",
  "adverse": {
   "common": [
-   "Injection site reactions (subcutaneous)",
-   "Infections: upper respiratory, urinary, bronchitis",
-   "Headache, nausea, myalgia"
+   "The subcutaneous injection site may react.",
+   "Upper respiratory infection, urinary infection and bronchitis may occur.",
+   "Headache, nausea and muscle pain may occur."
   ],
   "serious": [
-   "Hypersensitivity, including anaphylaxis",
-   "Serious infection"
+   "Hypersensitivity can occur, including anaphylaxis.",
+   "Serious infection can occur."
   ]
  },
  "interactions": [
-  "IVIg and IgG monoclonal antibodies: their levels fall; start them at least 2 weeks after the last dose",
-  "Plasma exchange and immunoadsorption: remove efgartigimod",
-  "Live vaccines: not recommended; give at least 4 weeks before or 2 weeks after treatment"
+  "It lowers the levels of IVIg and IgG monoclonal antibodies. Start them at least 2 weeks after its last dose.",
+  "Plasma exchange and immunoadsorption remove it.",
+  "Live vaccines are not recommended. Give them at least 4 weeks before or 2 weeks after treatment."
  ],
  "contra": [
-  "Hypersensitivity to efgartigimod or excipients"
+  "Do not give it after hypersensitivity to efgartigimod or its excipients."
  ],
  "cautions": [
-  "Active serious infection: consider delaying",
-  "Myasthenic crisis (MGFA class V): not studied",
-  "Reducing other myasthenia treatments: monitor closely"
+  "In active serious infection consider delaying it.",
+  "It has not been studied in myasthenic crisis (MGFA class V).",
+  "When you reduce other myasthenia treatment, monitor closely."
  ],
  "boxed": [],
  "admin": [
-  "IV: dilute in saline and infuse over 1 hour through a 0.2 micron filter",
-  "Subcutaneous: inject over 20 to 30 seconds into the abdomen; never IV",
-  "Observe for 30 to 60 minutes after early doses",
-  "Check current availability and approval in India"
+  "For IV use dilute it in saline and infuse it over 1 hour through a 0.2 micron filter.",
+  "For subcutaneous use inject it over 20 to 30 seconds into the abdomen, and never IV.",
+  "After early doses observe for 30 to 60 minutes.",
+  "Check whether it is available and approved in India."
  ],
  "monitor": [
-  "Signs of infection",
-  "Hypersensitivity during and after dosing",
-  "Myasthenia or INCAT scores to time further cycles"
+  "Look for signs of infection.",
+  "Watch for hypersensitivity during and after each dose.",
+  "Use myasthenia or INCAT scores to time further cycles."
  ],
  "refs": [
   "r3n_vyvgart",

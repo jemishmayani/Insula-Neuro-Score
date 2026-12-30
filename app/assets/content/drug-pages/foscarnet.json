@@ -1,5 +1,5 @@
 {
- "summary": "Reserve IV antiviral for herpes simplex resistant to aciclovir and for cytomegalovirus, including CNS disease. Kidney damage and seizures from low calcium and magnesium limit its use.",
+ "summary": "Foscarnet is a reserve IV antiviral for herpes simplex resistant to aciclovir and for cytomegalovirus, including CNS disease. Its use is limited by kidney damage, and by seizures from low calcium and magnesium.",
  "adult": [
   {
    "for": "Cytomegalovirus retinitis, induction",
@@ -48,57 +48,57 @@
  ],
  "paeds_note": "Not established in children; it builds up in teeth and bone. Specialist use only.",
  "renal": [
-  "Recalculate every dose from CrCl per kg using the label table",
-  "Not recommended when CrCl is under 0.4 mL/min/kg"
+  "Recalculate every dose from the CrCl per kg, using the label table.",
+  "It is not recommended when CrCl is under 0.4 mL/min/kg."
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "pregnancy": [
-  "Too little data; use only if clearly needed"
+  "There are too few data, so use it only if it is clearly needed."
  ],
  "lactation": [
-  "Not recommended"
+  "It is not recommended."
  ],
- "moa": "Blocks the pyrophosphate site of viral DNA polymerase directly. It needs no viral thymidine kinase, so it works when aciclovir fails.",
+ "moa": "It directly blocks the pyrophosphate site of viral DNA polymerase. It does not need viral thymidine kinase, so it works when aciclovir fails.",
  "adverse": {
   "common": [
-   "Nausea, fever",
-   "Anaemia",
-   "Genital ulcers from drug in urine"
+   "Nausea and fever are common.",
+   "Anaemia may develop.",
+   "Drug in the urine can cause genital ulcers."
   ],
   "serious": [
-   "Kidney injury, often in week 2",
-   "Seizures",
-   "Low calcium, magnesium and potassium; phosphate high or low",
-   "QT prolongation"
+   "The kidney can be injured, often in week 2.",
+   "Seizures can occur.",
+   "Calcium, magnesium and potassium fall. Phosphate can be high or low.",
+   "The QT interval can lengthen."
   ]
  },
  "interactions": [
-  "IV pentamidine: severe low calcium",
-  "Aminoglycosides, amphotericin and other nephrotoxic drugs: more kidney injury",
-  "QT-prolonging drugs"
+  "IV pentamidine can cause severe hypocalcaemia with it.",
+  "Aminoglycosides, amphotericin and other nephrotoxic drugs add to kidney injury.",
+  "Drugs that prolong the QT interval add to the risk."
  ],
  "contra": [
-  "Hypersensitivity to foscarnet"
+  "Do not give it after hypersensitivity to foscarnet."
  ],
  "cautions": [
-  "Epilepsy",
-  "Electrolyte disturbance: correct it first"
+  "Take care in epilepsy.",
+  "Correct any electrolyte disturbance first."
  ],
  "boxed": [
-  "Kidney impairment is the major toxicity: check creatinine often, adjust each dose and hydrate",
-  "Seizures related to mineral and electrolyte changes"
+  "Kidney impairment is the major toxicity. Check creatinine often, adjust each dose and hydrate the patient.",
+  "Changes in minerals and electrolytes can cause seizures."
  ],
  "admin": [
-  "Give 750 to 1000 mL fluid before the first dose, then 500 to 1000 mL with each dose",
-  "Never faster than 1 mg/kg/min; use a pump",
-  "24 mg/mL through a central line; dilute to 12 mg/mL for a peripheral vein"
+  "Give 750 to 1000 mL of fluid before the first dose, then 500 to 1000 mL with each dose.",
+  "Never give it faster than 1 mg/kg/min, and use a pump.",
+  "Give 24 mg/mL through a central line. Dilute it to 12 mg/mL for a peripheral vein."
  ],
  "monitor": [
-  "Creatinine 2 to 3 times a week in induction, then at least every 1 to 2 weeks",
-  "Calcium (ionised if possible), magnesium, potassium and phosphate at the same times",
-  "Tingling around the mouth: slow or stop and check calcium"
+  "Check creatinine 2 to 3 times a week in induction, then at least every 1 to 2 weeks.",
+  "At the same times check calcium (ionised if possible), magnesium, potassium and phosphate.",
+  "If the skin tingles around the mouth, slow or stop it and check calcium."
  ],
  "refs": [
   "r6_foscavir",

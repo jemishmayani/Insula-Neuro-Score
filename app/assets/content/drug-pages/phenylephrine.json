@@ -1,5 +1,5 @@
 {
- "summary": "Pure alpha-1 agonist given as small IV boluses or an infusion for hypotension under anaesthesia, including spinal hypotension at caesarean section. It raises blood pressure but slows the heart reflexly and can lower cardiac output.",
+ "summary": "Phenylephrine is a pure alpha-1 agonist. It is given as small IV boluses or an infusion for hypotension under anaesthesia, including after spinal anaesthesia at caesarean section. It raises blood pressure, but slows the heart by reflex and can lower cardiac output.",
  "adult": [
   {
    "for": "Hypotension during anaesthesia, including neuraxial block at caesarean",
@@ -33,59 +33,59 @@
  "paeds": [],
  "paeds_note": "The label says safety and effectiveness in children are not established. Paediatric use follows specialist anaesthesia protocols.",
  "renal": [
-  "End-stage kidney disease on haemodialysis: more responsive, consider lower doses",
-  "May increase the need for renal replacement therapy in septic shock"
+  "Patients on haemodialysis for end-stage kidney disease respond more, so consider lower doses.",
+  "In septic shock it may increase the need for renal replacement therapy."
  ],
  "hepatic": [
-  "Cirrhosis: less responsive, larger doses may be needed"
+  "Patients with cirrhosis respond less, so larger doses may be needed."
  ],
  "pregnancy": [
-  "Well established for hypotension with neuraxial anaesthesia at caesarean",
-  "Otherwise use only if clearly needed"
+  "It is well established for hypotension with neuraxial anaesthesia at caesarean section.",
+  "Otherwise use it only if it is clearly needed."
  ],
  "lactation": [
-  "No data; short action and single-dose use make infant exposure unlikely"
+  "There are no data. Its action is short and it is given as single doses, so the infant is unlikely to be exposed."
  ],
- "moa": "Directly stimulates alpha-1 receptors, constricting arterioles and veins and raising systemic vascular resistance. It has almost no beta activity, so the rise in pressure triggers a reflex fall in heart rate.",
+ "moa": "It directly stimulates alpha-1 receptors, which constricts arterioles and veins and raises systemic vascular resistance. It has almost no beta activity, so the rise in pressure triggers a reflex fall in heart rate.",
  "adverse": {
   "common": [
-   "Cardiovascular: reflex bradycardia, hypertension",
-   "Gastrointestinal: nausea, vomiting",
-   "Nervous system: headache, nervousness"
+   "Reflex bradycardia and hypertension are common.",
+   "Nausea and vomiting may occur.",
+   "Headache and nervousness may occur."
   ],
   "serious": [
-   "Cardiac: atrioventricular block; reduced cardiac output, angina or worse heart failure",
-   "Respiratory: raised pulmonary arterial pressure",
-   "Ischaemia: peripheral and visceral ischaemia",
-   "Local: extravasation necrosis",
-   "Immune: allergic reactions (sulfite in the 10 mg/mL product)"
+   "AV block, reduced cardiac output, angina or worse heart failure can occur.",
+   "Pulmonary arterial pressure can rise.",
+   "Peripheral and visceral ischaemia can occur.",
+   "Leakage outside the vein can cause necrosis.",
+   "The 10 mg/mL product contains sulfite, which can cause allergic reactions."
   ]
  },
  "interactions": [
-  "MAO inhibitors, tricyclic antidepressants, beta blockers, alpha-2 agonists, ergot alkaloids, steroids and atropine: stronger pressor effect",
-  "Oxytocic drugs: stronger pressor effect, with reports of haemorrhagic stroke",
-  "Alpha blockers, phenothiazines and amiodarone: weaker effect"
+  "MAO inhibitors, tricyclic antidepressants, beta blockers, alpha-2 agonists, ergot alkaloids, steroids and atropine strengthen its pressor effect.",
+  "Oxytocic drugs also strengthen it, and haemorrhagic stroke has been reported.",
+  "Alpha blockers, phenothiazines and amiodarone weaken its effect."
  ],
  "contra": [
-  "Hypersensitivity to the product or its components"
+  "Do not give it after hypersensitivity to the product or its components."
  ],
  "cautions": [
-  "Severe bradycardia or heart block: in neurogenic shock with bradycardia after cervical injury, an agent with beta activity is usually preferred",
-  "Heart failure, angina, pulmonary hypertension",
-  "Autonomic dysfunction (including spinal cord injury): exaggerated response"
+  "Take care in severe bradycardia or heart block. In neurogenic shock with bradycardia after cervical injury, a drug with beta activity is usually preferred.",
+  "Take care in heart failure, angina and pulmonary hypertension.",
+  "The response is exaggerated in autonomic dysfunction, including after spinal cord injury."
  ],
  "boxed": [],
  "admin": [
-  "The 10 mg/mL vial must be diluted: 10 mg in 100 mL gives 100 micrograms/mL for boluses",
-  "An undiluted bolus from the 10 mg/mL vial is a 100-fold overdose",
-  "Ready-to-use 100 micrograms/mL products are not diluted",
-  "Check whether the chart uses micrograms/minute or micrograms/kg/minute"
+  "Dilute the 10 mg/mL vial. For boluses, 10 mg in 100 mL gives 100 micrograms/mL.",
+  "An undiluted bolus from the 10 mg/mL vial is a 100-fold overdose.",
+  "Do not dilute ready-to-use 100 micrograms/mL products.",
+  "Check whether the chart uses micrograms/minute or micrograms/kg/minute."
  ],
  "monitor": [
-  "Blood pressure every few minutes during boluses and infusion",
-  "Heart rate and rhythm",
-  "Infusion site",
-  "Kidney function in septic shock"
+  "Check blood pressure every few minutes during boluses and infusion.",
+  "Check heart rate and rhythm.",
+  "Look at the infusion site.",
+  "Check kidney function in septic shock."
  ],
  "refs": [
   "va_phenyl",

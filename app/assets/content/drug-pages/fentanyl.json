@@ -1,5 +1,5 @@
 {
- "summary": "Potent, short-acting synthetic opioid for anaesthesia, procedural analgesia and ICU analgosedation. No active metabolites, so it suits kidney failure. Doses are in micrograms.",
+ "summary": "Fentanyl is a potent, short-acting synthetic opioid for anaesthesia, procedural analgesia and sedation based on analgesia in intensive care. It has no active metabolites, so it suits kidney failure. Doses are in micrograms.",
  "adult": [
   {
    "for": "Analgesia with spontaneous breathing",
@@ -67,67 +67,67 @@
  ],
  "paeds_note": "Neonatal and infant dosing is specialist; fentanyl with propofol can cause severe bradycardia in children.",
  "renal": [
-  "No active metabolites; preferred opioid in kidney failure",
-  "Reduce and titrate doses; monitor for accumulation with infusions"
+  "It has no active metabolites and is the preferred opioid in kidney failure.",
+  "Reduce and titrate doses, and watch for accumulation during infusions."
  ],
  "hepatic": [
-  "Clearance falls in severe liver disease; titrate carefully"
+  "Clearance falls in severe liver disease, so titrate carefully."
  ],
  "pregnancy": [
-  "Crosses the placenta; can cause neonatal respiratory depression if given near delivery",
-  "Prolonged use: neonatal opioid withdrawal syndrome"
+  "It crosses the placenta, and near delivery it can depress the newborn's breathing.",
+  "Prolonged use causes neonatal opioid withdrawal syndrome."
  ],
  "lactation": [
-  "Passes into milk in small amounts; anaesthetic doses are compatible",
-  "Watch the infant after repeated doses"
+  "It passes into milk in small amounts, and anaesthetic doses are compatible with breastfeeding.",
+  "Watch the infant after repeated doses."
  ],
- "moa": "Highly lipid-soluble phenylpiperidine mu-opioid agonist, about 100 times as potent as morphine. Fast onset; short effect after single doses by redistribution, but accumulates with prolonged infusion.",
+ "moa": "It is a very fat-soluble mu-opioid agonist, about 100 times as potent as morphine. It acts fast. A single dose wears off quickly as the drug redistributes, but it accumulates during a prolonged infusion.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea, vomiting, constipation",
-   "Neurological: sedation, dizziness",
-   "Cardiovascular: bradycardia, mild hypotension"
+   "Nausea, vomiting and constipation are common.",
+   "Sedation and dizziness may occur.",
+   "Bradycardia and mild hypotension may occur."
   ],
   "serious": [
-   "Respiratory depression and apnoea, sometimes delayed",
-   "Chest wall rigidity with rapid or large IV doses, impairing ventilation",
-   "Serotonin syndrome with serotonergic drugs",
-   "Tolerance and withdrawal after prolonged infusion"
+   "Respiratory depression and apnoea can occur, and are sometimes delayed.",
+   "Rapid or large IV doses can make the chest wall rigid, which impairs ventilation.",
+   "Serotonin syndrome can occur with serotonergic drugs.",
+   "Tolerance and withdrawal follow a prolonged infusion."
   ]
  },
  "interactions": [
-  "CYP3A4 inhibitors (clarithromycin, azoles, ritonavir, diltiazem): higher levels and fatal respiratory depression",
-  "CYP3A4 inducers (rifampicin, carbamazepine, phenytoin): loss of effect; stopping them raises levels",
-  "Benzodiazepines, propofol and other CNS depressants: profound sedation and hypotension",
-  "Serotonergic drugs (SSRIs, SNRIs, linezolid): serotonin syndrome",
-  "MAOIs: avoid"
+  "CYP3A4 inhibitors such as clarithromycin, azoles, ritonavir and diltiazem raise its level and can cause fatal respiratory depression.",
+  "CYP3A4 inducers such as rifampicin, carbamazepine and phenytoin reduce its effect. Stopping them raises its level.",
+  "Benzodiazepines, propofol and other CNS depressants can cause profound sedation and hypotension with it.",
+  "Serotonergic drugs such as SSRIs, SNRIs and linezolid can cause serotonin syndrome with it.",
+  "Avoid it with MAO inhibitors."
  ],
  "contra": [
-  "Hypersensitivity to fentanyl",
-  "Respiratory-depressant doses where ventilation cannot be supported"
+  "Do not give it after hypersensitivity to fentanyl.",
+  "Do not give doses that depress breathing where ventilation cannot be supported."
  ],
  "cautions": [
-  "Brain injury without ventilation: hypercapnia raises ICP",
-  "Bradyarrhythmias",
-  "Obesity: dose on ideal body weight",
-  "Older adults: lower doses"
+  "In an unventilated patient with brain injury, a rising CO2 raises ICP.",
+  "Take care in bradyarrhythmias.",
+  "In obesity calculate the dose on ideal body weight.",
+  "Use lower doses in older adults."
  ],
  "boxed": [
-  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
-  "US class warning: risk with benzodiazepines or other CNS depressants",
-  "US class warning: CYP3A4 inhibitors can cause fatal overdose"
+  "The US label of every opioid warns of addiction, abuse and misuse, and of life-threatening respiratory depression.",
+  "Benzodiazepines and other CNS depressants add to the danger (US class warning).",
+  "CYP3A4 inhibitors can cause a fatal overdose (US class warning)."
  ],
  "admin": [
-  "50 micrograms/mL; inject IV over 1 to 2 minutes to reduce rigidity",
-  "Infusions commonly 10 or 50 micrograms/mL",
-  "Rigidity: give a neuromuscular blocker and ventilate",
-  "Keep naloxone at the bedside"
+  "The ampoule contains 50 micrograms/mL. Inject it IV over 1 to 2 minutes to reduce rigidity.",
+  "Infusions are commonly 10 or 50 micrograms/mL.",
+  "If rigidity occurs, give a neuromuscular blocker and ventilate.",
+  "Keep naloxone at the bedside."
  ],
  "monitor": [
-  "Respiratory rate, end-tidal CO2 and oxygen saturation",
-  "Heart rate and blood pressure",
-  "Pain and sedation scores",
-  "Withdrawal signs when weaning infusions"
+  "Monitor respiratory rate, end-tidal CO2 and oxygen saturation.",
+  "Check heart rate and blood pressure.",
+  "Record pain and sedation scores.",
+  "Look for signs of withdrawal when weaning an infusion."
  ],
  "refs": [
   "op_fentanyl_us",

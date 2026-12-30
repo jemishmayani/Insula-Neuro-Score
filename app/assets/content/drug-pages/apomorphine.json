@@ -1,5 +1,5 @@
 {
- "summary": "Injectable dopamine agonist that rescues 'off' periods in advanced Parkinson's disease within minutes; also given as a continuous subcutaneous infusion.",
+ "summary": "Apomorphine is an injected dopamine agonist that rescues 'off' periods in advanced Parkinson's disease within minutes. It is also given as a continuous subcutaneous infusion.",
  "adult": [
   {
    "for": "'Off' episodes in Parkinson's disease",
@@ -29,56 +29,56 @@
  "paeds": [],
  "paeds_note": "Not used in children.",
  "renal": [
-  "Mild to moderate impairment: start with 1 mg test dose (US label)"
+  "In mild to moderate impairment start with a 1 mg test dose (US label)."
  ],
  "hepatic": [
-  "Mild to moderate impairment: use with caution; higher exposure"
+  "In mild to moderate impairment exposure is higher, so use it with caution."
  ],
  "pregnancy": [
-  "Data are limited, so avoid it unless it is needed"
+  "Data are limited, so avoid it unless it is needed."
  ],
  "lactation": [
-  "Unknown; may suppress prolactin and milk supply"
+  "It is not known whether it enters milk. It may suppress prolactin and the milk supply."
  ],
- "moa": "Stimulates D1 and D2 receptors directly, bypassing the failing nigrostriatal neurones. Given subcutaneously it acts in about 10 minutes and lasts about an hour.",
+ "moa": "It stimulates D1 and D2 receptors directly and so bypasses the failing nigrostriatal neurones. Given subcutaneously it acts in about 10 minutes and lasts about an hour.",
  "adverse": {
   "common": [
-   "Nausea and vomiting",
-   "Yawning, somnolence",
-   "Dizziness and orthostatic hypotension",
-   "Injection-site nodules",
-   "Dyskinesia"
+   "Nausea and vomiting are common.",
+   "Yawning and sleepiness may occur.",
+   "Dizziness and a fall in blood pressure on standing may occur.",
+   "Nodules may form at the injection site.",
+   "Dyskinesia may occur."
   ],
   "serious": [
-   "Profound hypotension with 5-HT3 antagonists",
-   "Sudden sleep attacks",
-   "Hallucinations and impulse control disorders",
-   "QT prolongation",
-   "Haemolytic anaemia with infusion"
+   "Blood pressure can fall profoundly with 5-HT3 antagonists.",
+   "Sudden sleep attacks can occur.",
+   "Hallucinations and impulse control disorders can occur.",
+   "The QT interval can lengthen.",
+   "Haemolytic anaemia can occur with infusion."
   ]
  },
  "interactions": [
-  "5-HT3 antagonists (ondansetron and others): contraindicated",
-  "Antihypertensives and nitrates",
-  "Dopamine antagonists reduce its effect"
+  "Ondansetron and other 5-HT3 antagonists are contraindicated.",
+  "Antihypertensives and nitrates add to the fall in blood pressure.",
+  "Dopamine antagonists reduce its effect."
  ],
  "contra": [
-  "Concomitant 5-HT3 antagonists",
-  "Hypersensitivity, including to sulfite"
+  "Do not give it with a 5-HT3 antagonist.",
+  "Do not give it to a patient with hypersensitivity to it or to sulfite."
  ],
  "cautions": [
-  "Heart disease and long QT",
-  "Psychosis or dementia"
+  "Take care in heart disease and long QT.",
+  "Take care in psychosis or dementia."
  ],
  "boxed": [],
  "admin": [
-  "Rotate injection sites",
-  "Start an antiemetic that is not a dopamine antagonist before the first doses"
+  "Rotate the injection sites.",
+  "Before the first doses start an antiemetic that is not a dopamine antagonist."
  ],
  "monitor": [
-  "Lying and standing blood pressure",
-  "ECG",
-  "Blood count and Coombs test on long-term infusion"
+  "Check blood pressure lying and standing.",
+  "Check the ECG.",
+  "On a long-term infusion check the blood count and Coombs test."
  ],
  "refs": [
   "r4_apokyn",

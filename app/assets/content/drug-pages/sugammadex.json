@@ -57,18 +57,18 @@
  "renal": [
   "Mild or moderate impairment (CrCl 30 to 80 mL/min): no change",
   "CrCl under 30 mL/min, including dialysis: not recommended",
-  "High-flux haemodialysis removes about 70%"
+  "High-flux haemodialysis removes about 70% of it."
  ],
  "hepatic": [
-  "Not metabolised by the liver; use caution with coagulopathy or severe oedema"
+  "The liver does not metabolise it. Use caution in coagulopathy or severe oedema."
  ],
  "pregnancy": [
-  "No human trial data; animal studies show no malformations at clinical doses"
+  "There are no human trial data. Animal studies show no malformations at clinical doses."
  ],
  "lactation": [
-  "No human data; poor oral absorption is expected; weigh benefit"
+  "There are no human data. The infant should absorb little by mouth, so weigh the benefit."
  ],
- "moa": "Its cyclodextrin ring encapsulates rocuronium or vecuronium in plasma in a tight 1:1 complex. Free drug moves away from the end plate into plasma, and the complex is excreted by the kidney.",
+ "moa": "Its cyclodextrin ring encapsulates rocuronium or vecuronium in plasma in a tight 1:1 complex. Free drug then moves away from the end plate into plasma, and the kidney excretes the complex.",
  "adverse": {
   "common": [
    "Nausea, vomiting and headache are common.",

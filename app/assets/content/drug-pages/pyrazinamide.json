@@ -1,5 +1,5 @@
 {
- "summary": "First-line TB drug that kills semi-dormant bacilli in acidic sites, allowing shorter regimens. Used in the intensive phase of every TB meningitis regimen; Indian guidance differs on whether to continue it beyond 2 months.",
+ "summary": "Pyrazinamide is a first-line TB drug that kills semi-dormant bacilli in acidic sites, which allows shorter regimens. Every TB meningitis regimen uses it in the intensive phase. Indian guidance differs on whether to continue it beyond 2 months.",
  "adult": [
   {
    "for": "Tuberculosis, intensive phase",
@@ -56,55 +56,55 @@
   "Creatinine clearance below 30 mL/min or haemodialysis: 25 to 35 mg/kg three times a week, after dialysis (ATS)"
  ],
  "hepatic": [
-  "Contraindicated in severe liver impairment or recent hepatitis",
-  "Often left out of regimens in chronic liver disease"
+  "It is contraindicated in severe liver impairment or recent hepatitis.",
+  "It is often left out of regimens in chronic liver disease."
  ],
  "pregnancy": [
-  "Used in pregnancy in WHO and NTEP regimens; US guidance is more cautious because data are limited"
+  "WHO and NTEP regimens use it in pregnancy. US guidance is more cautious, because data are limited."
  ],
  "lactation": [
-  "The UK SmPC lists breastfeeding as a contraindication; WHO regards first-line TB drugs as compatible with breastfeeding"
+  "The UK label lists breastfeeding as a contraindication. WHO regards first-line TB drugs as compatible with breastfeeding."
  ],
- "moa": "A prodrug converted inside the bacillus to pyrazinoic acid, which disrupts membrane energy and other targets in an acidic environment. It sterilises semi-dormant organisms that other drugs miss.",
+ "moa": "It is a prodrug that the bacillus converts to pyrazinoic acid. In an acidic environment this disrupts membrane energy and other targets. It kills semi-dormant organisms that other drugs miss.",
  "adverse": {
   "common": [
-   "Joints: arthralgia",
-   "Metabolic: raised uric acid",
-   "Gut: nausea, anorexia",
-   "Skin: rash, photosensitivity"
+   "Joints may hurt.",
+   "Uric acid rises.",
+   "Nausea and poor appetite may occur.",
+   "A rash and sensitivity to sunlight may occur."
   ],
   "serious": [
-   "Hepatotoxicity, the main dose-related risk",
-   "Acute gout",
-   "Severe hypersensitivity (rare)"
+   "Liver toxicity is the main risk and depends on the dose.",
+   "Acute gout can occur.",
+   "Severe hypersensitivity is rare."
   ]
  },
  "interactions": [
-  "Isoniazid and rifampicin: additive liver injury",
-  "Probenecid and sulfinpyrazone: uricosuric effect opposed",
-  "Antidiabetic drugs: check glucose more often",
-  "Alcohol: avoid"
+  "Isoniazid and rifampicin add to liver injury.",
+  "It opposes the uric acid lowering effect of probenecid and sulfinpyrazone.",
+  "With antidiabetic drugs check glucose more often.",
+  "Avoid alcohol."
  ],
  "contra": [
-  "Severe liver impairment, acute liver disease, or hepatitis within the past 6 months",
-  "Acute porphyria",
-  "Acute gout or marked hyperuricaemia",
-  "Hypersensitivity"
+  "Do not give it in severe liver impairment or acute liver disease, or within 6 months of hepatitis.",
+  "Do not give it in acute porphyria.",
+  "Do not give it in acute gout or marked hyperuricaemia.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Diabetes",
-  "History of gout",
-  "Kidney impairment"
+  "Take care in diabetes.",
+  "Take care in a patient with a history of gout.",
+  "Take care in kidney impairment."
  ],
  "boxed": [],
  "admin": [
-  "Once daily, with or without food",
-  "Part of the intensive-phase FDC in India"
+  "Give it once daily, with or without food.",
+  "In India it is part of the fixed-dose combination of the intensive phase."
  ],
  "monitor": [
-  "Liver tests at baseline and with symptoms; every 2 to 4 weeks in high-risk patients",
-  "Uric acid if joint pain develops",
-  "Glucose in diabetes"
+  "Check liver tests at baseline and when symptoms appear, and every 2 to 4 weeks in high-risk patients.",
+  "Check uric acid if joint pain develops.",
+  "Check glucose in diabetes."
  ],
  "refs": [
   "r3n_pyrazinamide",

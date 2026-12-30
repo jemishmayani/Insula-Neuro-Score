@@ -1,5 +1,5 @@
 {
- "summary": "Slows the ventricular rate in atrial fibrillation and modestly strengthens the heartbeat. The gap between a helpful and a toxic level is small, and many drugs used in neurology change it.",
+ "summary": "Digoxin slows the ventricular rate in atrial fibrillation and modestly strengthens the heartbeat. The gap between a helpful level and a toxic one is small, and many drugs used in neurology change it.",
  "adult": [
   {
    "for": "Atrial fibrillation, rapid control",
@@ -53,54 +53,54 @@
   }
  ],
  "renal": [
-  "Reduce the maintenance dose and give it less often, guided by CrCl and levels",
-  "Not removed by dialysis"
+  "Reduce the maintenance dose and give it less often, guided by CrCl and levels.",
+  "Dialysis does not remove it."
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "pregnancy": [
-  "Used in pregnancy when needed; levels fall, so monitor"
+  "It is used in pregnancy when needed. Levels fall, so monitor them."
  ],
  "lactation": [
-  "Compatible with breastfeeding"
+  "It is compatible with breastfeeding."
  ],
- "moa": "Blocks the sodium-potassium pump in heart muscle, raising calcium inside the cell, and increases vagal tone, which slows the AV node.",
+ "moa": "It blocks the sodium-potassium pump in heart muscle, which raises calcium inside the cell. It also increases vagal tone, which slows the AV node.",
  "adverse": {
   "common": [
-   "Loss of appetite, nausea",
-   "Dizziness, fatigue"
+   "Appetite may fall, and nausea may occur.",
+   "Dizziness and fatigue may occur."
   ],
   "serious": [
-   "Any arrhythmia, typically atrial tachycardia with block or ventricular ectopics",
-   "Heart block",
-   "Confusion, yellow-green or blurred vision (toxicity)",
-   "Hyperkalaemia in acute overdose"
+   "It can cause any arrhythmia. The typical ones are atrial tachycardia with block and ventricular ectopics.",
+   "Heart block can occur.",
+   "Toxicity causes confusion and yellow-green or blurred vision.",
+   "An acute overdose raises potassium."
   ]
  },
  "interactions": [
-  "Amiodarone, verapamil, quinidine, macrolides and ciclosporin raise the level: cut the dose, often by half",
-  "Phenytoin and rifampicin can lower the level",
-  "Diuretics, steroids, amphotericin and mannitol: low potassium or magnesium brings on toxicity",
-  "IV calcium and suxamethonium: arrhythmia reports, so take care"
+  "Amiodarone, verapamil, quinidine, macrolides and ciclosporin raise its level, so cut the dose, often by half.",
+  "Phenytoin and rifampicin can lower its level.",
+  "Diuretics, steroids, amphotericin and mannitol lower potassium or magnesium, which brings on toxicity.",
+  "Arrhythmias have been reported with IV calcium and suxamethonium, so take care."
  ],
  "contra": [
-  "Ventricular fibrillation",
-  "Hypersensitivity to digoxin"
+  "Do not give it in ventricular fibrillation.",
+  "Do not give it after hypersensitivity to digoxin."
  ],
  "cautions": [
-  "Accessory pathway with atrial fibrillation (Wolff-Parkinson-White)",
-  "AV block without a pacemaker",
-  "Low potassium or magnesium"
+  "Take care in atrial fibrillation with an accessory pathway (Wolff-Parkinson-White).",
+  "Take care in AV block without a pacemaker.",
+  "Take care when potassium or magnesium is low."
  ],
  "admin": [
-  "Write doses in micrograms",
-  "Antidote: digoxin-specific antibody fragments"
+  "Write doses in micrograms.",
+  "The antidote is digoxin-specific antibody fragments."
  ],
  "monitor": [
-  "Level at least 6 hours after a dose: 0.5 to 0.9 ng/mL in heart failure",
-  "Potassium, magnesium, creatinine",
-  "Pulse and ECG"
+  "Check the level at least 6 hours after a dose. In heart failure aim for 0.5 to 0.9 ng/mL.",
+  "Check potassium, magnesium and creatinine.",
+  "Check the pulse and ECG."
  ],
  "refs": [
   "r6_digoxin"

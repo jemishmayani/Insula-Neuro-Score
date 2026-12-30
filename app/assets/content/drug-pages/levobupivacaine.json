@@ -51,49 +51,49 @@
   }
  ],
  "renal": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "hepatic": [
-  "Reduce repeat doses in liver disease"
+  "Reduce repeat doses in liver disease."
  ],
  "pregnancy": [
-  "The 7.5 mg/mL strength must not be used in obstetrics",
-  "Not for paracervical block"
+  "The 7.5 mg/mL strength must not be used in obstetrics.",
+  "Do not use it for paracervical block."
  ],
  "lactation": [
-  "Compatible in usual doses"
+  "It is compatible with breastfeeding at usual doses."
  ],
- "moa": "Blocks voltage-gated sodium channels in nerve membranes, stopping impulses. Pain fibres are blocked before motor fibres at low strength.",
+ "moa": "It blocks voltage-gated sodium channels in nerve membranes, which stops impulses. At low strength it blocks pain fibres before motor fibres.",
  "adverse": {
   "common": [
-   "Hypotension and nausea with central blocks",
-   "Dizziness"
+   "With central blocks blood pressure may fall and nausea may occur.",
+   "Dizziness may occur."
   ],
   "serious": [
-   "Local anaesthetic systemic toxicity: tingling, seizures, arrhythmia, cardiac arrest",
-   "Nerve injury, total spinal"
+   "Local anaesthetic systemic toxicity causes tingling, seizures, arrhythmia and cardiac arrest.",
+   "A nerve can be injured, or a spinal block can become total."
   ]
  },
  "interactions": [
-  "Other local anaesthetics and class I antiarrhythmics: additive toxicity",
-  "Strong CYP3A4 or CYP1A2 inhibitors may raise levels"
+  "Other local anaesthetics and class I antiarrhythmics add to its toxicity.",
+  "Strong CYP3A4 or CYP1A2 inhibitors may raise its level."
  ],
  "contra": [
-  "IV regional anaesthesia (Bier block)",
-  "Paracervical block in obstetrics",
-  "Hypersensitivity to amide local anaesthetics",
-  "Severe hypotension, for epidural use"
+  "Do not give it for IV regional anaesthesia (Bier block).",
+  "Do not give it for paracervical block in obstetrics.",
+  "Do not give it after hypersensitivity to amide local anaesthetics.",
+  "Do not give it by epidural in severe hypotension."
  ],
  "cautions": [
-  "Heart block, liver disease, epilepsy"
+  "Take care in heart block, liver disease and epilepsy."
  ],
  "admin": [
-  "Aspirate before and during injection; inject slowly in small steps",
-  "Have 20% lipid emulsion available"
+  "Aspirate before and during the injection, and inject slowly in small steps.",
+  "Have 20% lipid emulsion available."
  ],
  "monitor": [
-  "ECG, blood pressure and speech during and after injection",
-  "At least 30 minutes of observation after large blocks"
+  "During and after the injection check the ECG, blood pressure and speech.",
+  "After large blocks observe for at least 30 minutes."
  ],
  "refs": [
   "r5_levobupi",

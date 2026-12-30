@@ -1,5 +1,5 @@
 {
- "summary": "Vitamin B6, used to prevent and treat isoniazid neuropathy, as the antidote for isoniazid-induced seizures, and lifelong in pyridoxine-dependent epilepsy. Large long-term doses cause a sensory neuropathy.",
+ "summary": "Pyridoxine is vitamin B6. It prevents and treats neuropathy from isoniazid, and is the antidote for isoniazid-induced seizures. In pyridoxine-dependent epilepsy it is given for life. Large long-term doses cause a sensory neuropathy.",
  "adult": [
   {
    "for": "Isoniazid poisoning with seizures or coma",
@@ -83,51 +83,51 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change for usual doses; kidney failure is a risk factor for isoniazid neuropathy"
+  "No dose change is needed at usual doses. Kidney failure is a risk factor for isoniazid neuropathy."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "No harm at usual doses; recommended with isoniazid in pregnancy",
-  "Antidote doses should not be withheld"
+  "Usual doses cause no harm. It is recommended with isoniazid in pregnancy.",
+  "Do not withhold antidote doses."
  ],
  "lactation": [
-  "Passes into milk; usual doses are compatible"
+  "It passes into milk, and usual doses are compatible."
  ],
- "moa": "Converted to pyridoxal 5-phosphate, a cofactor for glutamic acid decarboxylase and many amino acid enzymes. Isoniazid depletes it, so GABA synthesis falls and seizures follow; replacing it restores GABA.",
+ "moa": "It is converted to pyridoxal 5-phosphate, a cofactor for glutamic acid decarboxylase and many amino acid enzymes. Isoniazid depletes it, so GABA synthesis falls and seizures follow. Replacing it restores GABA.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea",
-   "Paraesthesia with high doses"
+   "Nausea may occur.",
+   "High doses may cause tingling."
   ],
   "serious": [
-   "Sensory neuropathy and ataxia with long-term large doses (risk rises above 500 mg/day)",
-   "Apnoea and hypotonia after the first IV dose in pyridoxine-dependent infants"
+   "Large long-term doses can cause sensory neuropathy and ataxia. The risk rises above 500 mg/day.",
+   "In pyridoxine-dependent infants the first IV dose can cause apnoea and low tone."
   ]
  },
  "interactions": [
-  "Levodopa without carbidopa or benserazide: effect reduced",
-  "Phenytoin and phenobarbital: high pyridoxine doses can lower their levels",
-  "Isoniazid, cycloserine, penicillamine, hydralazine and oral contraceptives: raise pyridoxine needs"
+  "It reduces the effect of levodopa given without carbidopa or benserazide.",
+  "High doses can lower phenytoin and phenobarbital levels.",
+  "Isoniazid, cycloserine, penicillamine, hydralazine and oral contraceptives raise the need for pyridoxine."
  ],
  "contra": [
-  "Hypersensitivity to pyridoxine"
+  "Do not give it after hypersensitivity to pyridoxine."
  ],
  "cautions": [
-  "Do not exceed the intended dose long term",
-  "Give large IV doses with seizure and airway support ready"
+  "In long-term use do not exceed the intended dose.",
+  "For large IV doses have seizure and airway support ready."
  ],
  "boxed": [],
  "admin": [
-  "IV antidote: give with a benzodiazepine; seizures from isoniazid respond poorly to other antiseizure drugs",
-  "If seizures stop early, give the rest of the antidote dose over 1 to 2 hours",
-  "Stock enough IV pyridoxine where isoniazid overdose is likely; oral tablets crushed via nasogastric tube are a fallback (general teaching)"
+  "As an IV antidote give it with a benzodiazepine. Seizures from isoniazid respond poorly to other antiseizure drugs.",
+  "If seizures stop early, give the rest of the antidote dose over 1 to 2 hours.",
+  "Where isoniazid overdose is likely, stock enough IV pyridoxine. Tablets crushed and given by nasogastric tube are a fallback (general teaching)."
  ],
  "monitor": [
-  "Seizures, conscious level and acid-base status in poisoning",
-  "Tendon reflexes and sensation on long-term high doses",
-  "EEG and breathing during an infant trial"
+  "In poisoning follow seizures, conscious level and acid-base status.",
+  "On long-term high doses check tendon reflexes and sensation.",
+  "During a trial in an infant monitor the EEG and breathing."
  ],
  "refs": [
   "d10_qpic_pyridoxine",

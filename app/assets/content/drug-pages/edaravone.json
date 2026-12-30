@@ -1,5 +1,5 @@
 {
- "summary": "Free radical scavenger given in cycles to slow functional decline in a selected group with amyotrophic lateral sclerosis. In India and Japan an IV form is also marketed for acute ischaemic stroke.",
+ "summary": "Edaravone removes free radicals. It is given in cycles to slow the loss of function in a selected group with amyotrophic lateral sclerosis. In India and Japan an IV form is also marketed for acute ischaemic stroke.",
  "adult": [
   {
    "for": "Amyotrophic lateral sclerosis (US label)",
@@ -36,52 +36,51 @@
  "paeds": [],
  "paeds_note": "Safety in children is not established.",
  "renal": [
-  "No dose change for the degrees of impairment studied (US label)"
+  "No dose change is needed for the degrees of impairment studied (US label)."
  ],
  "hepatic": [
-  "No dose change for mild or moderate impairment (US label)"
+  "No dose change is needed for mild or moderate impairment (US label)."
  ],
  "pregnancy": [
-  "No adequate human data; developmental toxicity in animals at high doses",
-  "Use it only if the benefit clearly outweighs the risk"
+  "There are no adequate human data. High doses were toxic to development in animals."
  ],
  "lactation": [
-  "Unknown in humans; passes into animal milk. Weigh benefit to mother against risk to infant"
+  "It passes into animal milk, but this is not known in humans. Weigh the benefit to the mother against the risk to the infant."
  ],
- "moa": "Scavenges hydroxyl and peroxyl radicals and inhibits lipid peroxidation, reducing oxidative stress thought to damage motor neurones and ischaemic brain tissue.",
+ "moa": "It removes hydroxyl and peroxyl radicals and inhibits lipid peroxidation. This reduces the oxidative stress thought to damage motor neurones and ischaemic brain tissue.",
  "adverse": {
   "common": [
-   "Skin: contusion",
-   "Nervous system: gait disturbance, headache",
-   "Skin: eczema, contact dermatitis"
+   "The skin may bruise.",
+   "Difficulty walking and headache may occur.",
+   "Eczema and contact dermatitis may occur."
   ],
   "serious": [
-   "Hypersensitivity reactions and anaphylaxis",
-   "Sulfite allergy reactions (IV product contains sodium bisulfite), more often in asthma",
-   "Acute kidney injury and liver dysfunction reported with the stroke regimen"
+   "Hypersensitivity and anaphylaxis can occur.",
+   "The IV product contains sodium bisulfite. Sulfite allergy can occur, more often in asthma.",
+   "With the stroke regimen acute kidney injury and liver dysfunction have been reported."
   ]
  },
  "interactions": [
-  "No clinically important interactions in the US label",
-  "Nephrotoxic drugs: caution with the stroke regimen"
+  "The US label lists no clinically important interactions.",
+  "With the stroke regimen take care with nephrotoxic drugs."
  ],
  "contra": [
-  "Hypersensitivity to edaravone or excipients"
+  "Do not give it after hypersensitivity to edaravone or its excipients."
  ],
  "cautions": [
-  "Asthma or sulfite sensitivity",
-  "Kidney impairment when used for stroke"
+  "Take care in asthma or sulfite sensitivity.",
+  "When it is used for stroke take care in kidney impairment."
  ],
  "boxed": [],
  "admin": [
-  "ALS: give the two 30 mg bags consecutively over a total of 60 minutes",
-  "Stop the infusion at once if hypersensitivity appears",
-  "Oral suspension: shake well; may be given through a nasogastric or PEG tube"
+  "For ALS give the two 30 mg bags one after the other over a total of 60 minutes.",
+  "If hypersensitivity appears stop the infusion at once.",
+  "Shake the oral suspension well. It may be given through a nasogastric or PEG tube."
  ],
  "monitor": [
-  "Hypersensitivity during and after infusion",
-  "Kidney and liver function with the stroke regimen",
-  "Functional ALS rating scores"
+  "Watch for hypersensitivity during and after the infusion.",
+  "With the stroke regimen check kidney and liver function.",
+  "Follow functional ALS rating scores."
  ],
  "refs": [
   "r3n_radicava",

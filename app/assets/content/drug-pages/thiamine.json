@@ -1,5 +1,5 @@
 {
- "summary": "Vitamin B1, given urgently and in high doses for suspected Wernicke encephalopathy and before glucose in at-risk patients. Also used for refeeding risk, beriberi and malnutrition.",
+ "summary": "Thiamine is vitamin B1. In suspected Wernicke encephalopathy it is given urgently in high doses, and patients at risk get it before glucose. It also treats refeeding risk, beriberi and malnutrition.",
  "adult": [
   {
    "for": "Suspected or confirmed Wernicke encephalopathy",
@@ -69,52 +69,52 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change; excess is excreted in urine",
-  "Haemodialysis removes thiamine: Pabrinex gives 1 pair every 2 weeks after dialysis"
+  "No dose change is needed, because excess is excreted in urine.",
+  "Haemodialysis removes thiamine. Pabrinex gives 1 pair every 2 weeks after dialysis."
  ],
  "hepatic": [
-  "No dose change; patients with alcohol-related liver disease are a key at-risk group"
+  "No dose change is needed. Patients with alcohol-related liver disease are a key group at risk."
  ],
  "pregnancy": [
-  "No harm reported at treatment doses; do not withhold in hyperemesis gravidarum, a known cause of Wernicke encephalopathy"
+  "No harm has been reported at treatment doses. Hyperemesis gravidarum is a known cause of Wernicke encephalopathy, so do not withhold it."
  ],
  "lactation": [
-  "Passes into breast milk; treatment doses are considered compatible"
+  "It passes into breast milk, and treatment doses are considered compatible."
  ],
- "moa": "Converted to thiamine diphosphate, a coenzyme for pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase and transketolase. Without it neurons cannot use glucose, and the thalami, mamillary bodies and periaqueductal grey are damaged first.",
+ "moa": "It is converted to thiamine diphosphate, a coenzyme for pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase and transketolase. Without it neurones cannot use glucose. The thalami, mamillary bodies and periaqueductal grey are damaged first.",
  "adverse": {
   "common": [
-   "Local: pain or swelling at the injection site",
-   "Paraesthesia during infusion"
+   "The injection site may hurt or swell.",
+   "Tingling may occur during the infusion."
   ],
   "serious": [
-   "Anaphylaxis with IV preparations (rare; less with slow infusion)",
-   "Hypotension"
+   "Anaphylaxis is rare with IV preparations, and less likely with a slow infusion.",
+   "Blood pressure can fall."
   ]
  },
  "interactions": [
-  "Fluorouracil: inhibits thiamine activation",
-  "Loop diuretics with long-term use: increase urinary thiamine loss",
-  "Combined B vitamin injections contain pyridoxine, which can blunt plain levodopa"
+  "Fluorouracil stops thiamine being activated.",
+  "Long-term loop diuretics increase its loss in urine.",
+  "Combined B vitamin injections contain pyridoxine, which can weaken plain levodopa."
  ],
  "contra": [
-  "Hypersensitivity to thiamine or any component"
+  "Do not give it after hypersensitivity to thiamine or any component."
  ],
  "cautions": [
-  "Have resuscitation equipment ready when giving IV",
-  "Never delay glucose in hypoglycaemia while waiting for thiamine; give both"
+  "When giving it IV have resuscitation equipment ready.",
+  "In hypoglycaemia never delay glucose while waiting for thiamine. Give both."
  ],
  "boxed": [],
  "admin": [
-  "Dilute IV doses in 50 to 100 mL saline or glucose 5% and infuse over 30 minutes",
-  "Pabrinex is IV only and must not be given by any other route",
-  "Oral absorption is limited at high doses, so use IV in suspected Wernicke encephalopathy",
-  "Treat on suspicion: the classic triad is present in only a minority"
+  "Dilute IV doses in 50 to 100 mL saline or glucose 5%, and infuse them over 30 minutes.",
+  "Pabrinex is IV only and must not be given by any other route.",
+  "At high doses little is absorbed by mouth, so use IV in suspected Wernicke encephalopathy.",
+  "Treat on suspicion, because only a minority have the classic triad."
  ],
  "monitor": [
-  "Confusion, eye movements, nystagmus and gait daily",
-  "Signs of anaphylaxis during and after infusion",
-  "Magnesium, as low magnesium blunts the response to thiamine"
+  "Check confusion, eye movements, nystagmus and gait every day.",
+  "Watch for anaphylaxis during and after the infusion.",
+  "Check magnesium, because low magnesium weakens the response to thiamine."
  ],
  "refs": [
   "r3n_efns_wernicke",

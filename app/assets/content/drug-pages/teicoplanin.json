@@ -1,5 +1,5 @@
 {
- "summary": "Long-acting alternative to vancomycin for MRSA and other Gram-positive infection, given once daily after loading. Good for spinal and bone infection, but it reaches CSF poorly, so it is not a meningitis drug.",
+ "summary": "Teicoplanin is a long-acting alternative to vancomycin for MRSA and other Gram-positive infection, given once daily after loading. It is good for spinal and bone infection. It reaches CSF poorly, so it is not a meningitis drug.",
  "adult": [
   {
    "for": "Skin, chest or complicated urinary infection",
@@ -63,51 +63,51 @@
   }
  ],
  "renal": [
-  "No change until day 4",
+  "No change is needed until day 4.",
   "Then CrCl 30 to 80 mL/min: half the daily dose, or the full dose every 2 days",
   "CrCl under 30 mL/min or dialysis: one third, or the full dose every 3 days"
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "pregnancy": [
-  "Only if clearly needed; possible inner-ear or kidney effects"
+  "Use it only if it is clearly needed. It may affect the inner ear or kidney of the fetus."
  ],
  "lactation": [
-  "Not known; weigh benefit and risk"
+  "It is not known whether it enters milk. Weigh the benefit against the risk."
  ],
- "moa": "Binds the D-Ala-D-Ala end of cell-wall building blocks, stopping wall formation in Gram-positive bacteria.",
+ "moa": "It binds the D-Ala-D-Ala end of the building blocks of the cell wall, which stops Gram-positive bacteria forming a wall.",
  "adverse": {
   "common": [
-   "Rash, itch",
-   "Fever, injection-site pain"
+   "Rash and itching may occur.",
+   "Fever and pain at the injection site may occur."
   ],
   "serious": [
-   "Anaphylaxis",
-   "Low platelets, mostly with high doses",
-   "Kidney injury",
-   "Hearing loss",
-   "Severe skin reactions"
+   "Anaphylaxis can occur.",
+   "Platelets can fall, mostly with high doses.",
+   "The kidney can be injured.",
+   "Hearing can be lost.",
+   "Severe skin reactions can occur."
   ]
  },
  "interactions": [
-  "Aminoglycosides, amphotericin and loop diuretics: more kidney or ear toxicity"
+  "Aminoglycosides, amphotericin and loop diuretics add to damage to the kidney or ear."
  ],
  "contra": [
-  "Hypersensitivity to teicoplanin"
+  "Do not give it after hypersensitivity to teicoplanin."
  ],
  "cautions": [
-  "Vancomycin allergy: cross-reaction possible; past flushing alone is not a bar"
+  "A patient with vancomycin allergy may react to it. Past flushing alone is not a bar."
  ],
  "admin": [
-  "Slow IV injection over 3 to 5 minutes, or 30-minute infusion",
-  "Newborns: infusion only",
-  "Not for intraventricular use: seizures reported"
+  "Give a slow IV injection over 3 to 5 minutes, or a 30-minute infusion.",
+  "In newborns only infuse it.",
+  "Do not give it into the ventricle, because seizures have been reported."
  ],
  "monitor": [
-  "Trough after loading, by immunoassay: at least 15 mg/L; 20 mg/L or more in bone infection; 30 mg/L or more in endocarditis",
-  "Weekly trough in long courses",
-  "Creatinine, blood count, hearing"
+  "After loading check the trough by immunoassay. Aim for at least 15 mg/L, for 20 mg/L or more in bone infection, and for 30 mg/L or more in endocarditis.",
+  "In long courses check the trough every week.",
+  "Check creatinine, the blood count and hearing."
  ],
  "refs": [
   "r7_teicoplanin"

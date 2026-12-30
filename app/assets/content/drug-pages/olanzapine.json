@@ -1,5 +1,5 @@
 {
- "summary": "Antipsychotic for schizophrenia, mania and acute agitation, and an effective add-on against chemotherapy sickness. Off-label in delirium, at low doses for a short time. Avoid in Parkinson's disease.",
+ "summary": "Olanzapine is an antipsychotic for schizophrenia, mania and acute agitation, and an effective add-on against sickness from chemotherapy. In delirium it is used off-label at low doses for a short time. Avoid it in Parkinson's disease.",
  "adult": [
   {
    "for": "Schizophrenia",
@@ -62,60 +62,60 @@
   }
  ],
  "renal": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "hepatic": [
-  "Start 5 mg; increase with care"
+  "Start with 5 mg, and increase it with care."
  ],
  "pregnancy": [
-  "Used when needed; watch for diabetes, and for withdrawal or movement signs in the newborn"
+  "It is used when needed. Watch for diabetes, and for withdrawal or movement signs in the newborn."
  ],
  "lactation": [
-  "Low levels in milk; monitor the infant"
+  "Low levels enter milk. Monitor the infant."
  ],
- "moa": "Blocks dopamine D2, serotonin 5-HT2A and 5-HT3, histamine and muscarinic receptors.",
+ "moa": "It blocks dopamine D2, serotonin 5-HT2A and 5-HT3, histamine and muscarinic receptors.",
  "adverse": {
   "common": [
-   "Weight gain",
-   "Sleepiness",
-   "Dry mouth, constipation",
-   "Dizziness"
+   "Weight gain is common.",
+   "Sleepiness is common.",
+   "Dry mouth and constipation may occur.",
+   "Dizziness may occur."
   ],
   "serious": [
-   "Diabetes and ketoacidosis",
-   "Neuroleptic malignant syndrome",
-   "Stroke in older people with dementia",
-   "Tardive dyskinesia",
-   "DRESS",
-   "Seizures"
+   "Diabetes and ketoacidosis can occur.",
+   "Neuroleptic malignant syndrome can occur.",
+   "Older people with dementia can have a stroke.",
+   "Tardive dyskinesia can occur.",
+   "DRESS can occur.",
+   "Seizures can occur."
   ]
  },
  "interactions": [
-  "IM olanzapine with an injected benzodiazepine: heart and breathing arrest reported; do not give together",
-  "Carbamazepine lowers its level, as does smoking",
-  "Fluvoxamine raises its level",
-  "Levodopa and dopamine agonists: opposes them"
+  "Do not give the IM form with an injected benzodiazepine. The heart and breathing have stopped with this combination.",
+  "Carbamazepine and smoking lower its level.",
+  "Fluvoxamine raises its level.",
+  "It opposes levodopa and dopamine agonists."
  ],
  "contra": [
-  "Hypersensitivity",
-  "Risk of narrow-angle glaucoma (UK label)"
+  "Do not give it to a patient with hypersensitivity to it.",
+  "Do not give it when there is a risk of narrow-angle glaucoma (UK label)."
  ],
  "cautions": [
-  "Parkinson's disease or Lewy body dementia: worsens movement and hallucinations",
-  "Seizures or low seizure threshold",
-  "Diabetes"
+  "In Parkinson's disease or Lewy body dementia it worsens movement and hallucinations.",
+  "Take care after seizures or when the threshold is low.",
+  "Take care in diabetes."
  ],
  "boxed": [
-  "Increased deaths in older people with dementia-related psychosis"
+  "Deaths are more frequent in older people with dementia-related psychosis."
  ],
  "admin": [
-  "Disintegrating tablets help when swallowing or compliance is a problem",
-  "The long-acting injection is a separate product with its own sedation risk"
+  "Disintegrating tablets help when the patient cannot swallow or may not take tablets.",
+  "The long-acting injection is a separate product with its own risk of sedation."
  ],
  "monitor": [
-  "Weight, glucose, lipids",
-  "Blood pressure after IM doses",
-  "Movement, temperature and rigidity"
+  "Check weight, glucose and lipids.",
+  "After IM doses check blood pressure.",
+  "Watch movement, temperature and rigidity."
  ],
  "refs": [
   "r7_zyprexa",

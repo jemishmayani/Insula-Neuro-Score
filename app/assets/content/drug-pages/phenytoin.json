@@ -74,8 +74,8 @@
   "Uraemia and low albumin raise the free fraction, so a normal total level may hide toxicity. Measure the free level."
  ],
  "hepatic": [
-  "Use lower doses and follow free levels",
-  "Contraindicated after previous phenytoin liver injury"
+  "Use lower doses and follow free levels.",
+  "It is contraindicated after previous liver injury from phenytoin."
  ],
  "pregnancy": [
   "The risk of malformations is raised. They include cleft lip, heart defects and the fetal hydantoin syndrome, and development may also be affected.",
@@ -85,7 +85,7 @@
   "Small amounts enter milk, and breastfeeding is generally compatible.",
   "Watch the infant for drowsiness and poor feeding."
  ],
- "moa": "Blocks voltage-gated sodium channels in a use-dependent way, stopping rapid repetitive firing. Metabolism saturates in the usual range, so small dose changes can cause large level changes.",
+ "moa": "It blocks voltage-gated sodium channels in a use-dependent way, which stops rapid repetitive firing. Its metabolism saturates within the usual range, so a small change in dose can cause a large change in level.",
  "adverse": {
   "common": [
    "Nystagmus, unsteadiness, slurred speech and sedation appear as the level rises.",
@@ -122,8 +122,8 @@
   "It does not work in absence seizures and may make them worse."
  ],
  "boxed": [
-  "Hypotension and arrhythmia with fast IV infusion: adults no faster than 50 mg/min",
-  "Children no faster than 1 to 3 mg/kg/min or 50 mg/min, whichever is slower; monitor the ECG"
+  "A fast IV infusion causes hypotension and arrhythmia. In adults give no faster than 50 mg/min.",
+  "In children give no faster than 1 to 3 mg/kg/min or 50 mg/min, whichever is slower, and monitor the ECG."
  ],
  "admin": [
   "Use a large vein and a large cannula, and flush with sodium chloride 0.9% before and after.",

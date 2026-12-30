@@ -1,5 +1,5 @@
 {
- "summary": "Inhaled gas with analgesic and weak anaesthetic effect, used as a carrier in general anaesthesia and as 50% Entonox for short procedures. Expands air spaces and raises CBF, so avoid in pneumocephalus.",
+ "summary": "Nitrous oxide is an inhaled gas with an analgesic and a weak anaesthetic effect. It is used as a carrier in general anaesthesia and as 50% Entonox for short procedures. It expands air spaces and raises cerebral blood flow, so avoid it in pneumocephalus.",
  "adult": [
   {
    "for": "General anaesthesia (adjunct)",
@@ -54,60 +54,60 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change; eliminated unchanged by the lungs"
+  "No dose change is needed, because the lungs remove it unchanged."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Avoid in early pregnancy unless needed; widely used in labour as Entonox",
-  "Inactivates B12 and can impair folate metabolism"
+  "Avoid it in early pregnancy unless it is needed. It is widely used in labour as Entonox.",
+  "It inactivates B12 and can impair folate metabolism."
  ],
  "lactation": [
-  "Eliminated within minutes; no interruption of breastfeeding needed"
+  "It is gone within minutes, so breastfeeding need not be interrupted."
  ],
- "moa": "Antagonises NMDA receptors and releases endogenous opioids. MAC is about 104%, so it cannot give anaesthesia alone at normal pressure. Oxidises vitamin B12, inhibiting methionine synthase.",
+ "moa": "It blocks NMDA receptors and releases the body's own opioids. Its MAC is about 104%, so it cannot give anaesthesia alone at normal pressure. It oxidises vitamin B12, which inhibits methionine synthase.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea and vomiting",
-   "Neurological: dizziness, euphoria, light-headedness",
-   "Ear pain from middle ear pressure"
+   "Nausea and vomiting are common.",
+   "Dizziness, euphoria and light-headedness may occur.",
+   "Pressure in the middle ear can cause ear pain."
   ],
   "serious": [
-   "Expansion of air spaces: pneumothorax, pneumocephalus, bowel distension, air embolism",
-   "Diffusion hypoxaemia after stopping high concentrations",
-   "Megaloblastic anaemia and subacute combined degeneration with prolonged use or B12 deficiency",
-   "Raised cerebral blood flow and ICP",
-   "Recreational abuse and myeloneuropathy"
+   "It expands air spaces, which worsens pneumothorax, pneumocephalus, bowel distension and air embolism.",
+   "Oxygen saturation can fall after high concentrations are stopped (diffusion hypoxaemia).",
+   "Prolonged use or B12 deficiency can lead to megaloblastic anaemia and subacute combined degeneration.",
+   "Cerebral blood flow and ICP can rise.",
+   "It is abused recreationally, and this can cause myeloneuropathy."
   ]
  },
  "interactions": [
-  "Inhaled anaesthetics, opioids and benzodiazepines: additive effects",
-  "Methotrexate: increased antifolate toxicity",
-  "Vitamin B12: inactivated"
+  "Its effects add to those of inhaled anaesthetics, opioids and benzodiazepines.",
+  "It increases the antifolate toxicity of methotrexate.",
+  "It inactivates vitamin B12."
  ],
  "contra": [
-  "Pneumothorax, pneumopericardium, bullous emphysema, air embolism",
-  "Pneumocephalus, recent craniotomy, severe head injury or raised ICP",
-  "Recent intraocular gas injection, diving, bowel obstruction or distension",
-  "B12 or folate deficiency, or inherited defects of this pathway",
-  "Reduced consciousness when used for analgesia"
+  "Do not give it in pneumothorax, pneumopericardium, bullous emphysema or air embolism.",
+  "Do not give it in pneumocephalus, after recent craniotomy, in severe head injury or when ICP is raised.",
+  "Do not give it after a recent intraocular gas injection or diving, or in bowel obstruction or distension.",
+  "Do not give it in B12 or folate deficiency, or in inherited defects of this pathway.",
+  "Do not use it for analgesia when consciousness is reduced."
  ],
  "cautions": [
-  "Middle ear surgery and recent tympanoplasty",
-  "Heart failure",
-  "Occupational exposure: scavenge"
+  "Take care in middle ear surgery and after recent tympanoplasty.",
+  "Take care in heart failure.",
+  "Scavenge the gas to protect staff."
  ],
  "boxed": [],
  "admin": [
-  "Deliver through equipment that prevents oxygen falling below 21% (30% in anaesthesia)",
-  "Give 100% oxygen for 3 to 5 minutes after stopping high concentrations",
-  "Store Entonox cylinders above 10 degrees C to stop the gases separating"
+  "Deliver it through equipment that stops oxygen falling below 21% (30% in anaesthesia).",
+  "Give 100% oxygen for 3 to 5 minutes after stopping high concentrations.",
+  "Store Entonox cylinders above 10 degrees C, so that the gases do not separate."
  ],
  "monitor": [
-  "Oxygen saturation",
-  "Level of consciousness during analgesia",
-  "B12 status and blood count with repeated or prolonged exposure"
+  "Monitor oxygen saturation.",
+  "Watch the level of consciousness during analgesia.",
+  "Check B12 and the blood count with repeated or prolonged exposure."
  ],
  "refs": [
   "r3a_n2o"

@@ -46,13 +46,13 @@
   "The label gives no dose change"
  ],
  "pregnancy": [
-  "Higher doses may be needed in the second and third trimesters (placental vasopressinase)",
-  "Can cause tonic uterine contractions"
+  "Higher doses may be needed in the second and third trimesters, because the placenta makes vasopressinase.",
+  "It can cause tonic contractions of the uterus."
  ],
  "lactation": [
-  "No data; a peptide destroyed in the infant's gut, so exposure is unlikely"
+  "There are no data. It is a peptide that the infant's gut destroys, so exposure is unlikely."
  ],
- "moa": "Stimulates V1 receptors on vascular smooth muscle, causing vasoconstriction independent of adrenergic receptors. V2 stimulation in the kidney retains water.",
+ "moa": "It stimulates V1 receptors on vascular smooth muscle, which constricts vessels without adrenergic receptors. It also stimulates V2 receptors in the kidney, which retains water.",
  "adverse": {
   "common": [
    "Sodium may fall.",

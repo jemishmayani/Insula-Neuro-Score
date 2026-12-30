@@ -1,5 +1,5 @@
 {
- "summary": "Plasma frozen soon after donation, containing all clotting factors. Used for bleeding with multiple factor deficiency, such as massive haemorrhage, DIC or liver disease, when no specific concentrate is available.",
+ "summary": "Fresh frozen plasma is frozen soon after donation and contains all the clotting factors. It is used for bleeding when several factors are low, as in massive haemorrhage, DIC or liver disease, and no specific concentrate is available.",
  "adult": [
   {
    "for": "Bleeding with clotting factor deficiency, massive haemorrhage, DIC",
@@ -43,59 +43,59 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change is needed",
-  "Watch for volume overload (TACO) in kidney failure"
+  "No dose change is needed.",
+  "Watch for circulatory overload (TACO) in kidney failure."
  ],
  "hepatic": [
-  "Do not give to correct an abnormal INR in a non-bleeding patient before a procedure",
-  "INR overstates bleeding risk in liver disease"
+  "Do not give it to correct an abnormal INR before a procedure in a patient who is not bleeding.",
+  "The INR overstates the risk of bleeding in liver disease."
  ],
  "pregnancy": [
-  "Used in obstetric haemorrhage and DIC; no specific restriction"
+  "It is used in obstetric haemorrhage and DIC, with no specific restriction."
  ],
  "lactation": [
   "There is no restriction"
  ],
- "moa": "Replaces all soluble clotting factors, including factors V and VIII, fibrinogen and natural anticoagulants. A dose of 10 to 15 mL/kg aims for at least 30% of normal factor levels.",
+ "moa": "It replaces all the soluble clotting factors, including factors V and VIII, fibrinogen and natural anticoagulants. A dose of 10 to 15 mL/kg aims for at least 30% of normal factor levels.",
  "adverse": {
   "common": [
-   "Allergic reactions: urticaria, itching",
-   "Febrile non-haemolytic reactions"
+   "Allergic reactions cause urticaria and itching.",
+   "Febrile non-haemolytic reactions may occur."
   ],
   "serious": [
-   "Transfusion-associated circulatory overload (TACO)",
-   "Transfusion-related acute lung injury (TRALI)",
-   "Anaphylaxis, especially with IgA deficiency",
-   "Transfusion-transmitted infection (rare)"
+   "Transfusion-associated circulatory overload (TACO) can occur.",
+   "Transfusion-related acute lung injury (TRALI) can occur.",
+   "Anaphylaxis can occur, especially in IgA deficiency.",
+   "Infection can be transmitted, though rarely."
   ]
  },
  "interactions": [
-  "Calcium-containing fluids such as Ringer's lactate: may clot citrated plasma in the line",
-  "Citrate in large volumes: low ionised calcium in massive transfusion",
-  "Does not reverse direct oral anticoagulants"
+  "Fluids that contain calcium, such as Ringer's lactate, may clot the citrated plasma in the line.",
+  "In massive transfusion the citrate lowers ionised calcium.",
+  "It does not reverse direct oral anticoagulants."
  ],
  "contra": [
-  "Volume replacement alone",
-  "Correcting abnormal tests in patients who are not bleeding and not having a procedure",
-  "Warfarin reversal when PCC is available",
-  "Reversal of direct oral anticoagulants"
+  "Do not use it only to replace volume.",
+  "Do not use it to correct abnormal tests in a patient who is not bleeding and not having a procedure.",
+  "Do not use it to reverse warfarin when PCC is available.",
+  "Do not use it to reverse direct oral anticoagulants."
  ],
  "cautions": [
-  "Heart failure or kidney failure: volume overload",
-  "IgA deficiency with anti-IgA antibodies",
-  "Thawing takes 20 to 30 minutes; ask early in massive haemorrhage"
+  "It can overload the circulation in heart or kidney failure.",
+  "Take care in IgA deficiency with anti-IgA antibodies.",
+  "Thawing takes 20 to 30 minutes, so ask for it early in massive haemorrhage."
  ],
  "boxed": [],
  "admin": [
-  "Must be ABO compatible; Rh D need not match",
-  "Thaw at 37 degrees; give soon after, or keep refrigerated up to 5 days",
-  "Use a standard blood giving set with filter; only 0.9% saline in the line",
-  "Usual rate about 10 to 20 mL/kg/h if not bleeding briskly"
+  "It must be ABO compatible. Rh D need not match.",
+  "Thaw it at 37 degrees. Give it soon after, or keep it refrigerated for up to 5 days.",
+  "Use a standard blood giving set with a filter, and run only 0.9% saline in the line.",
+  "The usual rate is about 10 to 20 mL/kg/h when bleeding is not brisk."
  ],
  "monitor": [
-  "PT, INR, aPTT and fibrinogen after each dose",
-  "Temperature, pulse, blood pressure and breathing at start, 15 minutes and end",
-  "Oxygen saturation and fluid balance for TACO or TRALI"
+  "Check PT, INR, aPTT and fibrinogen after each dose.",
+  "Record temperature, pulse, blood pressure and breathing at the start, at 15 minutes and at the end.",
+  "Follow oxygen saturation and fluid balance to detect TACO or TRALI."
  ],
  "refs": [
   "r3a_nice_ng24",

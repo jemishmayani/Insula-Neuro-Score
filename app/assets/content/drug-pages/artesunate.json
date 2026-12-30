@@ -1,5 +1,5 @@
 {
- "summary": "Injectable artemisinin and first-line treatment for severe and cerebral malaria in adults, children and pregnancy. Follow with a full course of oral artemisinin combination therapy.",
+ "summary": "Injectable artesunate is the first-line treatment for severe and cerebral malaria in adults, children and pregnancy. Follow it with a full course of oral artemisinin combination therapy.",
  "adult": [
   {
    "for": "Severe or cerebral malaria",
@@ -57,46 +57,46 @@
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Use for severe malaria in any trimester; do not delay treatment",
-  "Uncomplicated malaria in the first trimester: national malaria guideline 2013 advises oral quinine for 7 days"
+  "Use it for severe malaria in any trimester, and do not delay treatment.",
+  "For uncomplicated malaria in the first trimester, the national malaria guideline of 2013 advises oral quinine for 7 days."
  ],
  "lactation": [
   "It is compatible with breastfeeding"
  ],
- "moa": "Converted quickly to dihydroartemisinin. Its endoperoxide bridge reacts with haem iron to form free radicals that kill blood-stage parasites, including young ring forms, faster than quinine.",
+ "moa": "It is quickly converted to dihydroartemisinin. Its endoperoxide bridge reacts with haem iron to form free radicals, which kill blood-stage parasites faster than quinine, including young ring forms.",
  "adverse": {
   "common": [
-   "Blood: fall in haemoglobin, low reticulocyte count early",
-   "Gut: nausea, vomiting",
-   "Dizziness, rash"
+   "Haemoglobin falls, and the reticulocyte count is low early on.",
+   "Nausea and vomiting may occur.",
+   "Dizziness and rash may occur."
   ],
   "serious": [
-   "Delayed post-artesunate haemolysis, 7 or more days after starting",
-   "Hypersensitivity, including anaphylaxis",
-   "Acute kidney injury, haemoglobinuria and jaundice (in severe malaria trials)"
+   "Delayed haemolysis can follow 7 or more days after starting.",
+   "Hypersensitivity, including anaphylaxis, can occur.",
+   "In trials of severe malaria acute kidney injury, haemoglobinuria and jaundice occurred."
   ]
  },
  "interactions": [
-  "Strong UGT inducers, ritonavir and nevirapine: may lower dihydroartemisinin levels",
-  "Strong UGT inhibitors: may raise dihydroartemisinin exposure"
+  "Strong UGT inducers, ritonavir and nevirapine may lower dihydroartemisinin levels.",
+  "Strong UGT inhibitors may raise them."
  ],
  "contra": [
-  "Known serious hypersensitivity to artesunate"
+  "Do not give it after serious hypersensitivity to artesunate."
  ],
  "cautions": [
-  "Check G6PD before primaquine",
-  "Hypoglycaemia is common in cerebral malaria (and with quinine); check glucose often"
+  "Check G6PD before giving primaquine.",
+  "Hypoglycaemia is common in cerebral malaria, and with quinine, so check glucose often."
  ],
  "boxed": [],
  "admin": [
-  "US product: reconstitute 110 mg vial to 10 mg/mL; slow IV bolus over 1 to 2 minutes; use within 1.5 hours",
-  "60 mg vial (WHO and Indian products): dissolve in 1 mL 5% sodium bicarbonate, then dilute with saline or 5% glucose",
-  "Not as a continuous infusion"
+  "Reconstitute the US 110 mg vial to 10 mg/mL. Give it as a slow IV bolus over 1 to 2 minutes, and use it within 1.5 hours.",
+  "Dissolve the 60 mg vial (WHO and Indian products) in 1 mL of 5% sodium bicarbonate, then dilute it with saline or 5% glucose.",
+  "Do not give it as a continuous infusion."
  ],
  "monitor": [
-  "Haemoglobin weekly for 4 weeks after treatment (CDC)",
-  "Parasite count every 12 to 24 hours",
-  "Glucose, kidney function and conscious level in cerebral malaria"
+  "Check haemoglobin every week for 4 weeks after treatment (CDC).",
+  "Check the parasite count every 12 to 24 hours.",
+  "In cerebral malaria check glucose, kidney function and conscious level."
  ],
  "refs": [
   "r3n_artesunate",

@@ -1,5 +1,5 @@
 {
- "summary": "Add-on to levodopa for Parkinson's disease with wearing-off. Unlike selegiline and rasagiline its MAO-B block is reversible, and it also dampens glutamate release.",
+ "summary": "Safinamide is added to levodopa for Parkinson's disease when each dose wears off. Unlike selegiline and rasagiline it blocks MAO-B reversibly, and it also dampens glutamate release.",
  "adult": [
   {
    "for": "Parkinson's disease with off periods, with levodopa",
@@ -16,56 +16,56 @@
  ],
  "paeds_note": "Not for children.",
  "renal": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "hepatic": [
-  "Moderate impairment: maximum 50 mg/day",
-  "Severe impairment: contraindicated"
+  "In moderate impairment the maximum is 50 mg a day.",
+  "It is contraindicated in severe impairment."
  ],
  "pregnancy": [
-  "Harmful in animals; avoid"
+  "It was harmful in animals, so avoid it."
  ],
  "lactation": [
-  "Do not breastfeed"
+  "Do not breastfeed."
  ],
- "moa": "Reversibly blocks MAO-B, prolonging the action of dopamine, and blocks sodium channels, which reduces glutamate release.",
+ "moa": "It reversibly blocks MAO-B, which prolongs the action of dopamine. It also blocks sodium channels, which reduces glutamate release.",
  "adverse": {
   "common": [
-   "Dyskinesia",
-   "Falls, nausea",
-   "Insomnia or sleepiness"
+   "Dyskinesia is common.",
+   "Falls and nausea may occur.",
+   "Poor sleep or sleepiness may occur."
   ],
   "serious": [
-   "Serotonin syndrome",
-   "Hypertension",
-   "Hallucinations, impulse control disorders",
-   "Sudden sleep onset",
-   "Retinal damage (seen in animals)"
+   "Serotonin syndrome can occur.",
+   "Blood pressure can rise.",
+   "Hallucinations and impulse control disorders can occur.",
+   "Sleep can come on suddenly.",
+   "Retinal damage was seen in animals."
   ]
  },
  "interactions": [
-  "Pethidine, tramadol and methadone: contraindicated",
-  "SNRIs, tricyclics, St John's wort and dextromethorphan: contraindicated",
-  "SSRIs: lowest effective dose, watch closely",
-  "Linezolid and other MAO inhibitors: contraindicated"
+  "Pethidine, tramadol and methadone are contraindicated.",
+  "SNRIs, tricyclics, St John's wort and dextromethorphan are contraindicated.",
+  "With an SSRI use the lowest effective dose and watch closely.",
+  "Linezolid and other MAO inhibitors are contraindicated."
  ],
  "contra": [
-  "Severe liver impairment",
-  "The drugs listed under interactions; wait 14 days after stopping before pethidine or another MAO inhibitor",
-  "Albinism, retinal degeneration, uveitis or severe diabetic retinopathy (UK label)"
+  "Do not give it in severe liver impairment.",
+  "Do not give it with the drugs listed as contraindicated under interactions. After stopping it wait 14 days before pethidine or another MAO inhibitor.",
+  "Do not give it in albinism, retinal degeneration, uveitis or severe diabetic retinopathy (UK label)."
  ],
  "cautions": [
-  "Tell the anaesthetist before surgery",
-  "Psychosis"
+  "Tell the anaesthetist before surgery.",
+  "Take care in psychosis."
  ],
  "admin": [
-  "With or without food",
-  "Reduce to 50 mg for 1 week before stopping"
+  "Give it with or without food.",
+  "Reduce it to 50 mg for 1 week before stopping."
  ],
  "monitor": [
-  "Blood pressure",
-  "Dyskinesia: the levodopa dose may need lowering",
-  "Eyes, if there is retinal disease"
+  "Check blood pressure.",
+  "Watch for dyskinesia, because the levodopa dose may need lowering.",
+  "Check the eyes if there is retinal disease."
  ],
  "refs": [
   "r7_xadago"

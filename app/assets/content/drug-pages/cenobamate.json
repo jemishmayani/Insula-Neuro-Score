@@ -1,5 +1,5 @@
 {
- "summary": "Newer oral antiseizure medicine for drug-resistant focal seizures in adults, used as add-on therapy. Highly effective but needs a slow two-weekly titration because DRESS occurred with fast schedules.",
+ "summary": "Cenobamate is a newer oral add-on medicine for drug-resistant focal seizures in adults. It is highly effective, but the dose must be raised slowly every two weeks, because DRESS occurred with faster schedules.",
  "adult": [
   {
    "for": "Focal-onset seizures, add-on (adults)",
@@ -26,65 +26,65 @@
  "paeds": [],
  "paeds_note": "Not licensed under 18 years; safety and efficacy in children are not established.",
  "renal": [
-  "Mild to severe impairment: use with caution and consider a lower dose",
-  "UK SmPC suggests a maximum of 300 mg daily in kidney impairment",
-  "End-stage kidney disease on dialysis: not recommended"
+  "In mild to severe impairment use it with caution and consider a lower dose.",
+  "The UK product information suggests a maximum of 300 mg daily in kidney impairment.",
+  "It is not recommended in end-stage kidney disease on dialysis."
  ],
  "hepatic": [
-  "Mild or moderate impairment (Child-Pugh A or B): maximum 200 mg daily; consider lower",
-  "Severe impairment: not recommended"
+  "In mild or moderate impairment (Child-Pugh A or B) give no more than 200 mg daily, and consider less.",
+  "It is not recommended in severe impairment."
  ],
  "pregnancy": [
-  "Animal data suggest possible fetal harm; no adequate human data",
-  "Not recommended in women who could become pregnant unless using effective contraception",
-  "Enrol exposed pregnancies in an antiseizure drug pregnancy registry"
+  "Animal data suggest possible harm to the fetus, and there are no adequate human data.",
+  "It is not recommended in women who could become pregnant unless they use effective contraception.",
+  "Enrol an exposed pregnancy in an antiseizure drug pregnancy registry."
  ],
  "lactation": [
-  "No human milk data; passes into milk in animals",
-  "Weigh the benefit of breastfeeding against the need for treatment; watch the infant for sleepiness"
+  "There are no human milk data, but it passes into milk in animals.",
+  "Weigh the benefit of breastfeeding against the need for treatment, and watch the infant for sleepiness."
  ],
- "moa": "Reduces the persistent (late) sodium current that sustains repetitive firing, and acts as a positive allosteric modulator of GABA-A receptors at a site distinct from benzodiazepines.",
+ "moa": "It reduces the persistent (late) sodium current that sustains repetitive firing. It also enhances GABA-A receptors at a site separate from that of the benzodiazepines.",
  "adverse": {
   "common": [
-   "Neurological: somnolence and fatigue (dose related), dizziness, headache, gait disturbance",
-   "Visual: diplopia, blurred vision",
-   "Gastrointestinal: nausea, constipation"
+   "Sleepiness and fatigue are common and depend on the dose. Dizziness, headache and unsteady gait also occur.",
+   "Vision may be double or blurred.",
+   "Nausea and constipation may occur."
   ],
   "serious": [
-   "DRESS or multi-organ hypersensitivity, mainly with fast titration",
-   "Dose-related QT shortening",
-   "Suicidal thoughts or behaviour",
-   "Raised liver enzymes"
+   "DRESS or multi-organ hypersensitivity can occur, mainly when the dose is raised fast.",
+   "It shortens the QT interval as the dose rises.",
+   "Suicidal thoughts or behaviour can occur.",
+   "Liver enzymes can rise."
   ]
  },
  "interactions": [
-  "Phenytoin: levels rise; lower phenytoin gradually by up to 50% during titration",
-  "Phenobarbital and clobazam: levels rise; consider dose reduction",
-  "Lamotrigine and carbamazepine: levels fall; increase dose if needed",
-  "Hormonal contraceptives: may fail; add non-hormonal contraception",
-  "CYP3A4 and CYP2B6 substrates fall; CYP2C19 substrates rise",
-  "Alcohol and other CNS depressants: additive sedation",
-  "Other QT-shortening drugs: use with caution"
+  "It raises the phenytoin level. Lower phenytoin gradually, by up to 50%, during titration.",
+  "It raises phenobarbital and the active metabolite of clobazam, so consider lowering their doses.",
+  "It lowers lamotrigine and carbamazepine levels, so their doses may need to rise.",
+  "Hormonal contraceptives may fail. Add a non-hormonal method.",
+  "Levels of CYP3A4 and CYP2B6 substrates fall, and those of CYP2C19 substrates rise.",
+  "Alcohol and other CNS depressants add to the sedation.",
+  "Take care with other drugs that shorten the QT interval."
  ],
  "contra": [
-  "Familial short QT syndrome",
-  "Hypersensitivity to cenobamate or excipients"
+  "Do not give it in familial short QT syndrome.",
+  "Do not give it to a patient with hypersensitivity to cenobamate."
  ],
  "cautions": [
-  "Never speed up the titration",
-  "Advise against driving until the effect is known",
-  "Stop at once if rash with fever, lymph node swelling or organ involvement appears"
+  "Never speed up the titration.",
+  "Advise against driving until its effect is known.",
+  "Stop it at once if a rash comes with fever, swollen lymph nodes or organ involvement."
  ],
  "boxed": [],
  "admin": [
-  "Take once daily at the same time, with or without food",
-  "Taper over at least 2 weeks when stopping"
+  "Take it once daily at the same time, with or without food.",
+  "Taper it over at least 2 weeks when stopping."
  ],
  "monitor": [
-  "Rash, fever and liver tests during titration",
-  "ECG if other QT-shortening drugs are used",
-  "Levels of phenytoin, phenobarbital and clobazam when starting",
-  "Mood and suicidality"
+  "Watch for rash and fever, and check liver tests, during titration.",
+  "Record an ECG if the patient takes other drugs that shorten the QT interval.",
+  "Check phenytoin, phenobarbital and clobazam levels when starting it.",
+  "Ask about mood and suicidal thoughts."
  ],
  "refs": [
   "r3n_ontozry",

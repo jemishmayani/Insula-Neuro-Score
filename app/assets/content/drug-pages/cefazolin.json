@@ -1,5 +1,5 @@
 {
- "summary": "First-generation cephalosporin and the standard prophylactic antibiotic for craniotomy, shunt and spinal surgery. Also treats MSSA and streptococcal infection, but does not reach the CSF well enough for meningitis.",
+ "summary": "Cefazolin is a first-generation cephalosporin and the standard antibiotic to prevent infection in craniotomy, shunt and spinal surgery. It also treats MSSA and streptococcal infection. It does not reach the CSF well enough for meningitis.",
  "adult": [
   {
    "for": "Neurosurgical prophylaxis (craniotomy, shunt, spine)",
@@ -56,57 +56,57 @@
  ],
  "paeds_note": "Not recommended in premature infants or neonates by the label.",
  "renal": [
-  "Give a normal first dose, then:",
+  "Give a normal first dose, then adjust by CrCl.",
   "CrCl 35 to 54 mL/min: full dose, at least 8-hourly",
   "CrCl 11 to 34 mL/min: half dose every 12 hours",
   "CrCl 10 mL/min or less: half dose every 18 to 24 hours",
-  "Prophylaxis: single dose unchanged; lengthen the redosing interval"
+  "For prophylaxis the single dose is unchanged, but lengthen the interval before redosing."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Widely used, including at caesarean section; no fetal harm shown"
+  "It is widely used, including at caesarean section, with no harm shown to the fetus."
  ],
  "lactation": [
-  "Very low levels in milk; compatible with breastfeeding"
+  "Very low levels enter milk, so it is compatible with breastfeeding."
  ],
- "moa": "Binds penicillin-binding proteins and blocks cell-wall synthesis, killing the bacteria. Covers MSSA and streptococci; not MRSA, enterococci or most Gram-negative hospital organisms.",
+ "moa": "It binds penicillin-binding proteins and blocks cell-wall synthesis, which kills the bacteria. It covers MSSA and streptococci. It does not cover MRSA, enterococci or most Gram-negative hospital organisms.",
  "adverse": {
   "common": [
-   "Gastrointestinal: diarrhoea, nausea",
-   "Skin: rash, itch",
-   "Local: phlebitis, pain at injection site"
+   "Diarrhoea and nausea may occur.",
+   "Rash and itching may occur.",
+   "Phlebitis and pain at the injection site may occur."
   ],
   "serious": [
-   "Anaphylaxis",
-   "Clostridioides difficile infection",
-   "Seizures with high doses not reduced for kidney failure",
-   "Neutropenia or positive Coombs test with long courses"
+   "Anaphylaxis can occur.",
+   "Clostridioides difficile infection can follow.",
+   "High doses that are not reduced for kidney failure can cause seizures.",
+   "Long courses can cause neutropenia or a positive Coombs test."
   ]
  },
  "interactions": [
-  "Probenecid: raises levels",
-  "Warfarin: INR may rise"
+  "Probenecid raises its level.",
+  "With warfarin the INR may rise."
  ],
  "contra": [
-  "Anaphylaxis to cephalosporins"
+  "Do not give it after anaphylaxis to a cephalosporin."
  ],
  "cautions": [
-  "Severe immediate penicillin allergy: cross-reaction is low (distinct side chain) but take a careful history",
-  "Kidney impairment: reduce treatment doses",
-  "Not for meningitis or ventriculitis"
+  "After a severe immediate reaction to penicillin the risk of a cross-reaction is low, because its side chain is different. Still take a careful history.",
+  "Reduce treatment doses in kidney impairment.",
+  "It is not for meningitis or ventriculitis."
  ],
  "boxed": [],
  "admin": [
-  "IV injection over 3 to 5 minutes or infusion in 50 to 100 mL",
-  "Time the prophylactic dose so infusion ends before incision",
-  "Where cefazolin is unavailable, Indian units often use cefuroxime by local policy"
+  "Inject it IV over 3 to 5 minutes, or infuse it in 50 to 100 mL.",
+  "Time the prophylactic dose so that the infusion ends before incision.",
+  "Where cefazolin is unavailable, Indian units often use cefuroxime by local policy."
  ],
  "monitor": [
-  "Allergy history before the first dose",
-  "Kidney function on treatment courses",
-  "Blood count on long courses"
+  "Ask about allergy before the first dose.",
+  "Check kidney function on treatment courses.",
+  "Check the blood count on long courses."
  ],
  "refs": [
   "d06_cefazolin_pi",

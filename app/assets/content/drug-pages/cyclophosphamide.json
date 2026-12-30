@@ -1,5 +1,5 @@
 {
- "summary": "Alkylating agent used as IV pulse therapy for severe or refractory neuroimmune disease, such as autoimmune encephalitis, CNS vasculitis and neuropsychiatric lupus. It is cytotoxic, with marrow, bladder and fertility risks.",
+ "summary": "Cyclophosphamide is an alkylating agent. It is given as IV pulses for severe or refractory neuroimmune disease, such as autoimmune encephalitis, CNS vasculitis and neuropsychiatric lupus. It is cytotoxic and can harm the marrow, bladder and fertility.",
  "adult": [
   {
    "for": "Severe autoimmune disease (UK SmPC)",
@@ -41,67 +41,67 @@
  "paeds_note": "Paediatric neuroimmune use follows specialist protocols only.",
  "renal": [
   "GFR below 10 mL/min: reduce dose by half",
-  "Dialysable; give after haemodialysis"
+  "Dialysis removes it, so give it after haemodialysis."
  ],
  "hepatic": [
-  "Bilirubin 3.1 to 5 mg/dL: reduce dose by a quarter",
-  "Severe impairment may reduce activation"
+  "When bilirubin is 3.1 to 5 mg/dL reduce the dose by a quarter.",
+  "Severe impairment may reduce its activation."
  ],
  "pregnancy": [
-  "Teratogenic and fetotoxic; avoid, especially in the first trimester",
-  "Contraception for 12 months after treatment (women) and 6 months (men)"
+  "It causes malformations and is toxic to the fetus. Avoid it, especially in the first trimester.",
+  "Women need contraception for 12 months after treatment, and men for 6 months."
  ],
  "lactation": [
-  "It is contraindicated"
+  "It is contraindicated."
  ],
- "moa": "A prodrug activated in the liver to phosphoramide mustard, which cross-links DNA and kills dividing cells. Lymphocytes, especially B cells, are very sensitive, which gives strong immunosuppression.",
+ "moa": "It is a prodrug that the liver turns into phosphoramide mustard, which cross-links DNA and kills dividing cells. Lymphocytes, especially B cells, are very sensitive, which gives strong immunosuppression.",
  "adverse": {
   "common": [
-   "Gut: nausea and vomiting",
-   "Hair: alopecia",
-   "Blood: leucopenia, lowest at 1 to 2 weeks",
-   "Amenorrhoea"
+   "Nausea and vomiting are common.",
+   "Hair may fall out.",
+   "White cells fall and are lowest at 1 to 2 weeks.",
+   "Periods may stop."
   ],
   "serious": [
-   "Serious infection, including Pneumocystis",
-   "Haemorrhagic cystitis; bladder cancer later",
-   "Infertility in both sexes",
-   "Hyponatraemia (SIADH)",
-   "Cardiotoxicity at high doses; pulmonary toxicity",
-   "Secondary malignancy, including leukaemia"
+   "Serious infection can occur, including Pneumocystis.",
+   "Haemorrhagic cystitis can occur, and bladder cancer can follow later.",
+   "Both sexes can become infertile.",
+   "Hyponatraemia (SIADH) can occur.",
+   "High doses can damage the heart. The lungs can also be damaged.",
+   "Second cancers can occur, including leukaemia."
   ]
  },
  "interactions": [
-  "Allopurinol, azathioprine and other myelosuppressants: more marrow toxicity",
-  "Azole antifungals, ciprofloxacin and CYP inducers or inhibitors: change activation",
-  "Suxamethonium: prolonged apnoea if given within 10 days",
-  "Anthracyclines: more cardiotoxicity",
-  "Live vaccines: avoid"
+  "Allopurinol, azathioprine and other myelosuppressants add to marrow toxicity.",
+  "Azole antifungals, ciprofloxacin and CYP inducers or inhibitors change its activation.",
+  "Suxamethonium can cause prolonged apnoea if it is given within 10 days.",
+  "Anthracyclines add to damage to the heart.",
+  "Avoid live vaccines."
  ],
  "contra": [
-  "Acute infection or urinary tract infection",
-  "Existing marrow failure",
-  "Urinary outflow obstruction or acute urothelial toxicity",
-  "Breastfeeding",
-  "Hypersensitivity"
+  "Do not give it in acute infection or urinary tract infection.",
+  "Do not give it in existing marrow failure.",
+  "Do not give it in urinary outflow obstruction or acute urothelial toxicity.",
+  "Do not give it during breastfeeding.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Diabetes, kidney or liver impairment",
-  "Previous radiotherapy or cardiotoxic drugs",
-  "Fertility: counsel and offer sperm or oocyte preservation"
+  "Take care in diabetes and in kidney or liver impairment.",
+  "Take care after radiotherapy or cardiotoxic drugs.",
+  "Counsel about fertility, and offer to preserve sperm or oocytes."
  ],
  "boxed": [],
  "admin": [
-  "Infuse in saline over 30 minutes to 2 hours, preferably in the morning",
-  "Hydrate well before and for 24 hours after; empty the bladder often",
-  "Give mesna and antiemetics per local protocol",
-  "Prepare and handle as a cytotoxic"
+  "Infuse it in saline over 30 minutes to 2 hours, preferably in the morning.",
+  "Hydrate well before it and for 24 hours after, and empty the bladder often.",
+  "Give mesna and antiemetics by local protocol.",
+  "Prepare and handle it as a cytotoxic drug."
  ],
  "monitor": [
-  "Full blood count before each pulse and at 10 to 14 days",
-  "Urine for blood",
-  "Sodium, creatinine and liver tests",
-  "Signs of infection"
+  "Check the full blood count before each pulse and at 10 to 14 days.",
+  "Check urine for blood.",
+  "Check sodium, creatinine and liver tests.",
+  "Look for signs of infection."
  ],
  "refs": [
   "r3n_cyclophosphamide",

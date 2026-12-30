@@ -1,5 +1,5 @@
 {
- "summary": "Potent oral 11-beta-hydroxylase inhibitor for adults with Cushing's syndrome, including Cushing's disease, when surgery is not possible or not curative.",
+ "summary": "Osilodrostat is a potent oral 11-beta-hydroxylase inhibitor for adults with Cushing's syndrome, including Cushing's disease, when surgery is not possible or did not cure it.",
  "adult": [
   {
    "for": "Cushing's syndrome or disease",
@@ -19,61 +19,61 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy in children are not established.",
  "renal": [
-  "No dose change is needed",
-  "Urine free cortisol is harder to interpret in moderate to severe impairment"
+  "No dose change is needed.",
+  "In moderate to severe impairment urine free cortisol is harder to interpret."
  ],
  "hepatic": [
   "Child-Pugh A: no change",
   "Child-Pugh B: start 1 mg twice daily",
   "Child-Pugh C: start 1 mg once daily in the evening",
-  "Monitor cortisol more often"
+  "Check cortisol more often."
  ],
  "pregnancy": [
-  "No human data; embryo-fetal harm in animals at high exposure",
-  "Untreated Cushing's syndrome itself carries maternal and fetal risk"
+  "There are no human data. High exposure harmed the embryo and fetus in animals.",
+  "Untreated Cushing's syndrome is itself a risk to the mother and fetus."
  ],
  "lactation": [
-  "Do not breastfeed during treatment and for 1 week after the last dose"
+  "Do not breastfeed during treatment or for 1 week after the last dose."
  ],
- "moa": "Inhibits CYP11B1 (11-beta-hydroxylase), blocking the final step of cortisol synthesis, and also aldosterone synthase. Precursors and androgens rise.",
+ "moa": "It inhibits CYP11B1 (11-beta-hydroxylase), which blocks the final step of cortisol synthesis, and also aldosterone synthase. Precursors and androgens rise.",
  "adverse": {
   "common": [
-   "General: fatigue, oedema, decreased appetite",
-   "Gastrointestinal: nausea, diarrhoea",
-   "Musculoskeletal: arthralgia, myalgia",
-   "Nervous system: headache",
-   "Skin in women: hirsutism, hypertrichosis, acne"
+   "Tiredness, oedema and poor appetite may occur.",
+   "Nausea and diarrhoea may occur.",
+   "Joints and muscles may hurt.",
+   "Headache may occur.",
+   "Women may develop hirsutism, hypertrichosis and acne."
   ],
   "serious": [
-   "Adrenal insufficiency, which can occur at any dose and persist after stopping",
-   "QTc prolongation",
-   "Hypokalaemia and hypertension from precursor build-up"
+   "Adrenal insufficiency can occur at any dose and can persist after stopping.",
+   "The QTc can lengthen.",
+   "Precursors that build up can cause hypokalaemia and hypertension."
   ]
  },
  "interactions": [
-  "Strong CYP3A4 inhibitors (clarithromycin, itraconazole): halve the dose",
-  "Strong CYP3A4 and CYP2B6 inducers (carbamazepine, phenytoin, phenobarbital, rifampicin): may need a higher dose; reduce when the inducer stops",
-  "Narrow-range CYP1A2 or CYP2C19 substrates (theophylline, tizanidine): use with care",
-  "Other QT-prolonging drugs: additive risk"
+  "With clarithromycin, itraconazole or another strong CYP3A4 inhibitor halve the dose.",
+  "With carbamazepine, phenytoin, phenobarbital or rifampicin, which strongly induce CYP3A4 and CYP2B6, it may need a higher dose. Reduce it when the inducer stops.",
+  "Take care with theophylline, tizanidine and other narrow-range substrates of CYP1A2 or CYP2C19.",
+  "Other drugs that prolong the QT interval add to the risk."
  ],
  "contra": [
-  "None listed in the US label apart from hypersensitivity"
+  "The US label lists no contraindication. Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "QTc above 480 ms: consider pausing",
-  "Hepatic impairment",
-  "Supply and cost may be limiting in India: confirm before planning"
+  "If the QTc is above 480 ms consider pausing it.",
+  "Take care in hepatic impairment.",
+  "Supply and cost may limit it in India, so confirm them before planning."
  ],
  "boxed": [],
  "admin": [
-  "Take with or without food, at about the same times each day",
-  "Teach the symptoms of adrenal insufficiency; give glucocorticoid and hold the dose if they occur"
+  "Take it with or without food, at about the same times each day.",
+  "Teach the symptoms of adrenal insufficiency. If they occur, give glucocorticoid and hold the dose."
  ],
  "monitor": [
-  "Urine free cortisol and serum cortisol every 1 to 2 weeks while titrating, then every 1 to 2 months",
-  "ECG before starting, within 1 week, and as needed",
-  "Potassium, magnesium and blood pressure",
-  "Cortisol after stopping, as suppression can persist"
+  "While titrating check urine free cortisol and serum cortisol every 1 to 2 weeks, and then every 1 to 2 months.",
+  "Check the ECG before starting, within 1 week, and as needed.",
+  "Check potassium, magnesium and blood pressure.",
+  "After stopping check cortisol, because suppression can persist."
  ],
  "refs": [
   "ne_isturisa_pi",

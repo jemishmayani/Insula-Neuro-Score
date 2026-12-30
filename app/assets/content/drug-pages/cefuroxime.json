@@ -1,5 +1,5 @@
 {
- "summary": "Second-generation cephalosporin used for surgical prophylaxis and for respiratory, skin and urinary infections. Widely used for neurosurgical prophylaxis in Indian units where cefazolin is unavailable; not a first-choice drug for meningitis.",
+ "summary": "Cefuroxime is a second-generation cephalosporin for surgical prophylaxis and for respiratory, skin and urinary infections. Indian units widely use it for neurosurgical prophylaxis where cefazolin is unavailable. It is not a first choice for meningitis.",
  "adult": [
   {
    "for": "Surgical prophylaxis (including neurosurgery by local policy)",
@@ -70,52 +70,52 @@
   "CrCl above 20 mL/min: usual dose",
   "CrCl 10 to 20 mL/min: 750 mg every 12 hours",
   "CrCl under 10 mL/min: 750 mg every 24 hours",
-  "Haemodialysis: extra dose after each session"
+  "On haemodialysis give an extra dose after each session."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "No fetal harm in animals or wide clinical use; use when needed"
+  "Neither animal studies nor wide clinical use has shown harm to the fetus. Use it when it is needed."
  ],
  "lactation": [
-  "Passes into milk in small amounts; generally compatible"
+  "It passes into milk in small amounts and is generally compatible with breastfeeding."
  ],
- "moa": "Cell-wall synthesis inhibitor binding penicillin-binding proteins. Covers MSSA, streptococci, Haemophilus and some Enterobacterales; not Pseudomonas, anaerobes, enterococci or MRSA.",
+ "moa": "It binds penicillin-binding proteins and inhibits cell-wall synthesis. It covers MSSA, streptococci, Haemophilus and some Enterobacterales. It does not cover Pseudomonas, anaerobes, enterococci or MRSA.",
  "adverse": {
   "common": [
-   "Gastrointestinal: diarrhoea, nausea",
-   "Skin: rash",
-   "Laboratory: eosinophilia, transient raised liver enzymes",
-   "Local: phlebitis"
+   "Diarrhoea and nausea may occur.",
+   "A rash may appear.",
+   "Eosinophils and liver enzymes may rise for a time.",
+   "Phlebitis may occur."
   ],
   "serious": [
-   "Anaphylaxis",
-   "Clostridioides difficile infection",
-   "Hearing loss reported in children treated for meningitis",
-   "Seizures with high doses in kidney failure"
+   "Anaphylaxis can occur.",
+   "Clostridioides difficile infection can follow.",
+   "Hearing loss has been reported in children treated for meningitis.",
+   "High doses in kidney failure can cause seizures."
   ]
  },
  "interactions": [
-  "Probenecid: raises levels",
-  "Loop diuretics and aminoglycosides: watch kidney function at high doses",
-  "Do not mix in the same bag as aminoglycosides"
+  "Probenecid raises its level.",
+  "With loop diuretics and aminoglycosides watch kidney function at high doses.",
+  "Do not mix it in the same bag as aminoglycosides."
  ],
  "contra": [
-  "Allergy to cephalosporins"
+  "Do not give it in allergy to cephalosporins."
  ],
  "cautions": [
-  "Severe immediate penicillin allergy",
-  "Kidney impairment: adjust dose"
+  "Take care after a severe immediate reaction to penicillin.",
+  "Adjust the dose in kidney impairment."
  ],
  "boxed": [],
  "admin": [
-  "IV injection over 3 to 5 minutes, or infusion",
-  "Reconstituted solution: 24 hours at room temperature"
+  "Inject it IV over 3 to 5 minutes, or infuse it.",
+  "The reconstituted solution lasts 24 hours at room temperature."
  ],
  "monitor": [
-  "Allergy history before the first dose",
-  "Kidney function for dosing"
+  "Ask about allergy before the first dose.",
+  "Check kidney function to choose the dose."
  ],
  "refs": [
   "ab_cefuroxime_pi",

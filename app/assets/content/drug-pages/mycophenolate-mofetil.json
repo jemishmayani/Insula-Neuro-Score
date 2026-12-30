@@ -1,5 +1,5 @@
 {
- "summary": "Oral immunosuppressant used off-label as a steroid-sparing agent in myasthenia gravis, NMOSD and other neuroimmune disease. A major teratogen: strict contraception is essential.",
+ "summary": "Mycophenolate mofetil is an oral immunosuppressant. It is used off-label to spare steroids in myasthenia gravis, NMOSD and other neuroimmune disease. It often causes birth defects, so strict contraception is essential.",
  "adult": [
   {
    "for": "Myasthenia gravis, NMOSD and other neuroimmune disease (off-label)",
@@ -45,62 +45,62 @@
   "GFR below 25 mL/min/1.73 m2: avoid more than 1 g twice daily"
  ],
  "hepatic": [
-  "No change needed in stable liver disease; monitor"
+  "No change is needed in stable liver disease, but monitor the patient."
  ],
  "pregnancy": [
-  "Contraindicated: miscarriage and major malformations (ear, face, heart)",
-  "Two negative pregnancy tests 8 to 10 days apart before starting"
+  "It is contraindicated, because it causes miscarriage and major malformations of the ear, face and heart.",
+  "Before starting, have two negative pregnancy tests 8 to 10 days apart."
  ],
  "lactation": [
-  "It is contraindicated"
+  "It is contraindicated."
  ],
- "moa": "Its active form, mycophenolic acid, inhibits inosine monophosphate dehydrogenase. Lymphocytes depend on this pathway for guanine synthesis, so T and B cell proliferation is selectively reduced.",
+ "moa": "Its active form, mycophenolic acid, inhibits inosine monophosphate dehydrogenase. Lymphocytes depend on this pathway to make guanine, so T and B cells multiply less.",
  "adverse": {
   "common": [
-   "Gut: diarrhoea, nausea, vomiting, abdominal pain",
-   "Blood: leucopenia, anaemia",
-   "Infections: urinary, respiratory, herpes"
+   "Diarrhoea, nausea, vomiting and abdominal pain are common.",
+   "White cells and haemoglobin may fall.",
+   "Urinary, respiratory and herpes infections may occur."
   ],
   "serious": [
-   "Serious and opportunistic infections, including CMV",
-   "Progressive multifocal leukoencephalopathy",
-   "Pure red cell aplasia; severe neutropenia",
-   "Hypogammaglobulinaemia and bronchiectasis",
-   "Lymphoma and skin cancer"
+   "Serious and opportunistic infections can occur, including CMV.",
+   "Progressive multifocal leukoencephalopathy can occur.",
+   "Pure red cell aplasia and severe neutropenia can occur.",
+   "Immunoglobulins can fall, and bronchiectasis can follow.",
+   "Lymphoma and skin cancer can occur."
   ]
  },
  "interactions": [
-  "Azathioprine: do not combine",
-  "Aciclovir, ganciclovir and valganciclovir: both levels rise",
-  "Proton pump inhibitors and antacids: lower exposure",
-  "Colestyramine and sevelamer: reduce absorption",
-  "Rifampicin: lowers exposure",
-  "Live vaccines: avoid"
+  "Do not combine it with azathioprine.",
+  "With aciclovir, ganciclovir and valganciclovir both levels rise.",
+  "Proton pump inhibitors and antacids lower its exposure.",
+  "Colestyramine and sevelamer reduce its absorption.",
+  "Rifampicin lowers its exposure.",
+  "Avoid live vaccines."
  ],
  "contra": [
-  "Pregnancy, unless no suitable alternative",
-  "Breastfeeding",
-  "Women of childbearing potential without highly effective contraception",
-  "Hypersensitivity"
+  "Do not give it in pregnancy unless there is no suitable alternative.",
+  "Do not give it during breastfeeding.",
+  "Do not give it to a woman who could become pregnant without highly effective contraception.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Active gut disease",
-  "Hepatitis B or C carriers",
-  "Recurrent infection"
+  "Take care in active gut disease.",
+  "Take care in hepatitis B or C carriers.",
+  "Take care in recurrent infection."
  ],
  "boxed": [
-  "US label: embryofetal toxicity, malignancies and serious infections"
+  "The US label warns of harm to the embryo and fetus, malignancies and serious infections."
  ],
  "admin": [
-  "Take at regular 12-hour intervals; do not crush tablets",
-  "Highly effective contraception before, during and for 6 weeks after (women); men or partners for 90 days after",
-  "No blood donation during and for 6 weeks after"
+  "Take it at regular 12-hour intervals, and do not crush the tablets.",
+  "Women need highly effective contraception before, during and for 6 weeks after treatment. Men or their partners need it for 90 days after.",
+  "Do not donate blood during treatment or for 6 weeks after."
  ],
  "monitor": [
-  "Full blood count weekly for a month, twice monthly for 2 months, then monthly in year 1",
-  "Pregnancy tests",
-  "Immunoglobulins if infections recur",
-  "New neurological symptoms (PML)"
+  "Check the full blood count every week for a month, twice a month for 2 months, and then every month in year 1.",
+  "Do pregnancy tests.",
+  "Check immunoglobulins if infections recur.",
+  "Look for new neurological symptoms, which may be PML."
  ],
  "refs": [
   "r3n_cellcept",

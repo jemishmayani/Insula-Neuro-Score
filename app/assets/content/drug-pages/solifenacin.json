@@ -1,5 +1,5 @@
 {
- "summary": "Once-daily bladder drug with less dry mouth than oxybutynin. Useful for urgency in multiple sclerosis, Parkinson's disease and after spinal injury, once a residual volume is checked.",
+ "summary": "Solifenacin is a once-daily bladder drug that causes less dry mouth than oxybutynin. It helps urgency in multiple sclerosis, Parkinson's disease and after spinal injury, once a residual volume has been checked.",
  "adult": [
   {
    "for": "Overactive bladder",
@@ -29,49 +29,49 @@
   "CrCl under 30 mL/min: maximum 5 mg"
  ],
  "hepatic": [
-  "Moderate impairment: maximum 5 mg",
-  "Severe: not recommended"
+  "In moderate impairment the maximum is 5 mg.",
+  "It is not recommended in severe impairment."
  ],
  "pregnancy": [
-  "Avoid unless needed"
+  "Avoid it unless it is needed."
  ],
  "lactation": [
-  "Avoid"
+  "Avoid it."
  ],
- "moa": "Blocks M3 receptors on bladder muscle, so it contracts less during filling.",
+ "moa": "It blocks M3 receptors on bladder muscle, so the bladder contracts less while it fills.",
  "adverse": {
   "common": [
-   "Dry mouth, constipation",
-   "Blurred vision"
+   "Dry mouth and constipation are common.",
+   "Vision may blur."
   ],
   "serious": [
-   "Urinary retention",
-   "Confusion",
-   "QT prolongation",
-   "Angioedema",
-   "Bowel obstruction"
+   "Urine can be retained.",
+   "Confusion can occur.",
+   "The QT interval can lengthen.",
+   "Angioedema can occur.",
+   "The bowel can obstruct."
   ]
  },
  "interactions": [
-  "Strong CYP3A4 blockers (ketoconazole, clarithromycin): maximum 5 mg",
-  "Other anticholinergics: additive",
-  "Cholinesterase inhibitors: oppose each other"
+  "With ketoconazole, clarithromycin or another strong CYP3A4 blocker the maximum is 5 mg.",
+  "Other anticholinergics add to its effects.",
+  "Cholinesterase inhibitors and solifenacin oppose each other."
  ],
  "contra": [
-  "Urinary or gastric retention",
-  "Uncontrolled narrow-angle glaucoma",
-  "Myasthenia gravis (UK label)"
+  "Do not give it in urinary or gastric retention.",
+  "Do not give it in uncontrolled narrow-angle glaucoma.",
+  "Do not give it in myasthenia gravis (UK label)."
  ],
  "cautions": [
-  "Dementia",
-  "Long QT"
+  "Take care in dementia.",
+  "Take care in long QT."
  ],
  "admin": [
-  "Swallow whole, with or without food"
+  "Swallow it whole, with or without food."
  ],
  "monitor": [
-  "Residual volume",
-  "Bowels, cognition"
+  "Measure the residual volume.",
+  "Ask about the bowels, and check cognition."
  ],
  "refs": [
   "r8_solifenacin"

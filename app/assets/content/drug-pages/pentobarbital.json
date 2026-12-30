@@ -1,5 +1,5 @@
 {
- "summary": "Barbiturate given by infusion to induce burst suppression in refractory status epilepticus and refractory raised ICP. Effective but causes marked hypotension and very prolonged sedation; often unavailable in India, where thiopental is used.",
+ "summary": "Pentobarbital is a barbiturate given by infusion to induce burst suppression in refractory status epilepticus and refractory raised ICP. It is effective, but causes marked hypotension and very prolonged sedation. It is often unavailable in India, where thiopental is used.",
  "adult": [
   {
    "for": "Refractory and super-refractory status epilepticus",
@@ -70,61 +70,61 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Reduce dose in kidney impairment (label)"
+  "The label advises a lower dose in kidney impairment."
  ],
  "hepatic": [
-  "Reduce dose and start low in liver disease",
-  "Do not give with signs of impending hepatic coma"
+  "Reduce the dose and start low in liver disease.",
+  "Do not give it when there are signs of impending hepatic coma."
  ],
  "pregnancy": [
-  "Barbiturates can harm the fetus and cause neonatal withdrawal and respiratory depression",
-  "Use only for life-threatening indications"
+  "Barbiturates can harm the fetus and cause withdrawal and respiratory depression in the newborn.",
+  "Use it only for life-threatening indications."
  ],
  "lactation": [
-  "Small amounts pass into milk; use caution"
+  "Small amounts pass into milk, so use caution."
  ],
- "moa": "Prolongs GABA-A channel opening and at high doses opens the channel directly. Produces dose-related suppression of EEG activity and cerebral metabolic rate, lowering cerebral blood flow and ICP.",
+ "moa": "It keeps the GABA-A channel open for longer and at high doses opens it directly. It suppresses EEG activity and the cerebral metabolic rate as the dose rises, which lowers cerebral blood flow and ICP.",
  "adverse": {
   "common": [
-   "Cardiovascular: hypotension needing vasopressors",
-   "Gastrointestinal: ileus and feed intolerance",
-   "Hypothermia"
+   "Blood pressure often falls enough to need vasopressors.",
+   "Ileus and feed intolerance are common.",
+   "Body temperature may fall."
   ],
   "serious": [
-   "Cardiovascular collapse and myocardial depression",
-   "Immunosuppression and pneumonia",
-   "Very prolonged coma after stopping, delaying brain-death testing and prognosis",
-   "Tissue necrosis or gangrene after extravasation or intra-arterial injection",
-   "Hepatic dysfunction and hypokalaemia"
+   "Myocardial depression and cardiovascular collapse can occur.",
+   "Immunity is suppressed, and pneumonia can follow.",
+   "Coma can last very long after it is stopped, which delays brain-death testing and prognosis.",
+   "Leakage outside the vein or injection into an artery can cause tissue necrosis or gangrene.",
+   "Liver dysfunction and hypokalaemia can occur."
   ]
  },
  "interactions": [
-  "Potent enzyme inducer: lowers warfarin, corticosteroids, doxycycline, hormonal contraceptives and many antiseizure drugs",
-  "Valproate: slows barbiturate metabolism",
-  "Phenytoin: unpredictable changes in levels",
-  "Other CNS depressants and alcohol: additive",
-  "MAOIs: prolonged barbiturate effect"
+  "It is a potent enzyme inducer. It lowers warfarin, corticosteroids, doxycycline, hormonal contraceptives and many antiseizure drugs.",
+  "Valproate slows the metabolism of barbiturates.",
+  "Phenytoin levels change unpredictably.",
+  "Alcohol and other CNS depressants add to its effect.",
+  "MAO inhibitors prolong the effect of barbiturates."
  ],
  "contra": [
-  "Porphyria, current or past",
-  "Barbiturate hypersensitivity"
+  "Do not give it in current or past porphyria.",
+  "Do not give it after hypersensitivity to a barbiturate."
  ],
  "cautions": [
-  "Needs intubation, ventilation, arterial line and vasopressor support",
-  "Shock or uncorrected hypovolaemia"
+  "The patient needs intubation, ventilation, an arterial line and vasopressor support.",
+  "Correct shock and hypovolaemia first."
  ],
  "boxed": [],
  "admin": [
-  "Highly alkaline: give into a large or central vein",
-  "IV no faster than 50 mg/min",
-  "Stop at once if the patient reports limb pain during injection",
-  "Do not use if a precipitate is visible"
+  "It is highly alkaline, so give it into a large or central vein.",
+  "Inject it no faster than 50 mg/min.",
+  "Stop at once if the patient reports limb pain during the injection.",
+  "Do not use it if a precipitate is visible."
  ],
  "monitor": [
-  "Continuous EEG, aiming for burst suppression",
-  "Invasive blood pressure, CPP and ICP",
-  "Temperature, infection markers, bowel function",
-  "Serum levels where available"
+  "Monitor the EEG continuously, aiming for burst suppression.",
+  "Monitor invasive blood pressure, CPP and ICP.",
+  "Check temperature, infection markers and bowel function.",
+  "Check serum levels where available."
  ],
  "refs": [
   "d02_nembutal",

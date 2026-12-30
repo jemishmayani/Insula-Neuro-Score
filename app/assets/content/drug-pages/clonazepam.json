@@ -1,5 +1,5 @@
 {
- "summary": "Potent long-acting benzodiazepine used for myoclonic and other seizures, panic disorder and REM sleep behaviour disorder, and IV in status epilepticus where the injection is available.",
+ "summary": "Clonazepam is a potent, long-acting benzodiazepine. It is used for myoclonic and other seizures, panic disorder and REM sleep behaviour disorder. Where the injection is available it is also given IV in status epilepticus.",
  "adult": [
   {
    "for": "Seizures (oral)",
@@ -75,62 +75,62 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No set dose change; metabolites accumulate, so use with care"
+  "There is no set dose change, but metabolites accumulate, so use it with care."
  ],
  "hepatic": [
-  "Contraindicated in significant liver disease"
+  "It is contraindicated in significant liver disease."
  ],
  "pregnancy": [
-  "Late pregnancy use can cause floppy infant syndrome and neonatal withdrawal",
-  "Use the lowest effective dose; do not stop abruptly"
+  "Use late in pregnancy can cause floppy infant syndrome and neonatal withdrawal.",
+  "Use the lowest effective dose, and do not stop it suddenly."
  ],
  "lactation": [
-  "Passes into milk; watch the infant for sedation, poor feeding and apnoea"
+  "It passes into milk. Watch the infant for sedation, poor feeding and apnoea."
  ],
- "moa": "Positive allosteric modulator of GABA-A receptors, increasing the frequency of chloride channel opening. Long half-life (30 to 40 hours) allows once or twice daily dosing.",
+ "moa": "It enhances the action of GABA at GABA-A receptors, so the chloride channel opens more often. Its long half-life (30 to 40 hours) allows dosing once or twice daily.",
  "adverse": {
   "common": [
-   "Neurological: drowsiness, ataxia, dizziness, poor concentration",
-   "Behaviour: irritability and hyperactivity, especially in children",
-   "Respiratory: hypersalivation and bronchial secretions"
+   "Drowsiness, ataxia, dizziness and poor concentration are common.",
+   "Irritability and hyperactivity occur, especially in children.",
+   "Saliva and bronchial secretions may increase."
   ],
   "serious": [
-   "Respiratory depression and hypotension with IV use or with opioids",
-   "Dependence, tolerance and withdrawal seizures",
-   "Can increase tonic-clonic seizures in mixed epilepsy",
-   "Depression and suicidal thoughts"
+   "Respiratory depression and hypotension can occur with IV use or with opioids.",
+   "Tolerance and dependence develop, and stopping can cause withdrawal seizures.",
+   "It can increase tonic-clonic seizures in mixed epilepsy.",
+   "Depression and suicidal thoughts can occur."
   ]
  },
  "interactions": [
-  "Opioids: profound sedation, respiratory depression, coma and death",
-  "Alcohol and other CNS depressants: additive sedation",
-  "Carbamazepine, phenytoin and phenobarbital lower clonazepam levels",
-  "CYP3A4 inhibitors may raise levels"
+  "With opioids it can cause profound sedation, respiratory depression, coma and death.",
+  "Alcohol and other CNS depressants add to the sedation.",
+  "Carbamazepine, phenytoin and phenobarbital lower its level.",
+  "CYP3A4 inhibitors may raise its level."
  ],
  "contra": [
-  "Significant liver disease",
-  "Acute narrow-angle glaucoma",
-  "Hypersensitivity to benzodiazepines"
+  "Do not give it in significant liver disease.",
+  "Do not give it in acute narrow-angle glaucoma.",
+  "Do not give it to a patient with hypersensitivity to benzodiazepines."
  ],
  "cautions": [
-  "Respiratory failure, sleep apnoea, myasthenia gravis",
-  "Elderly: falls and confusion",
-  "Substance misuse"
+  "Take great care in respiratory failure, sleep apnoea and myasthenia gravis.",
+  "Older patients are prone to falls and confusion.",
+  "Take care in a patient with a history of substance misuse."
  ],
  "boxed": [
-  "With opioids: profound sedation, respiratory depression, coma and death",
-  "Abuse, misuse and addiction; dependence and withdrawal reactions if stopped suddenly"
+  "With opioids it can cause profound sedation, respiratory depression, coma and death.",
+  "It can lead to abuse, misuse and addiction. Dependence develops, and stopping suddenly causes withdrawal reactions."
  ],
  "admin": [
-  "IV: mix each 1 mg ampoule with the 1 mL diluent supplied before injection",
-  "For infusion use at least 85 mL per 1 mg, not sodium bicarbonate; avoid PVC sets where possible",
-  "Where the injection is unavailable, use lorazepam, diazepam or midazolam",
-  "Taper slowly with a written plan when stopping"
+  "For IV use, mix each 1 mg ampoule with the 1 mL of diluent supplied before injecting it.",
+  "For an infusion use at least 85 mL for each 1 mg. Do not use sodium bicarbonate, and avoid PVC sets where possible.",
+  "Where the injection is unavailable, use lorazepam, diazepam or midazolam.",
+  "Taper it slowly, with a written plan, when stopping."
  ],
  "monitor": [
-  "Breathing, oxygen saturation and blood pressure during IV use",
-  "Sedation, mood and behaviour",
-  "Signs of misuse or dependence"
+  "Watch breathing, oxygen saturation and blood pressure during IV use.",
+  "Follow sedation, mood and behaviour.",
+  "Look for signs of misuse or dependence."
  ],
  "refs": [
   "sa_klonopin_pi",

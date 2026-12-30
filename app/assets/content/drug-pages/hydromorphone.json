@@ -1,5 +1,5 @@
 {
- "summary": "High-potency full mu-opioid agonist, roughly 5 times as potent as morphine by mouth and more by injection. Useful in opioid tolerance; mix-ups with morphine cause serious overdoses.",
+ "summary": "Hydromorphone is a full mu-opioid agonist, roughly 5 times as potent as morphine by mouth and more so by injection. It is useful in patients tolerant to opioids. Mix-ups with morphine cause serious overdoses.",
  "adult": [
   {
    "for": "Acute pain",
@@ -34,67 +34,65 @@
  "paeds": [],
  "paeds_note": "UK capsules are not for children under 12 years; US injection safety in children is not established. Specialist use only.",
  "renal": [
-  "Start at one-quarter to one-half of the usual dose and titrate",
-  "Metabolite (H3G) can accumulate and cause neuroexcitation"
+  "Start at one-quarter to one-half of the usual dose and titrate.",
+  "Its metabolite (H3G) can accumulate and overexcite the nervous system."
  ],
  "hepatic": [
-  "Start at one-quarter to one-half of the usual dose",
-  "UK oral product: contraindicated in hepatic impairment"
+  "Start at one-quarter to one-half of the usual dose.",
+  "The UK oral product is contraindicated in hepatic impairment."
  ],
  "pregnancy": [
-  "Prolonged use causes neonatal withdrawal; avoid near delivery"
+  "Prolonged use causes neonatal withdrawal. Avoid it near delivery."
  ],
  "lactation": [
-  "Passes into milk; not recommended during breastfeeding"
+  "It passes into milk and is not recommended during breastfeeding."
  ],
- "moa": "Semi-synthetic hydrogenated ketone of morphine and full mu-opioid agonist, glucuronidated to hydromorphone-3-glucuronide without active opioid metabolites.",
+ "moa": "It is a semi-synthetic relative of morphine and a full mu-opioid agonist. It is glucuronidated to hydromorphone-3-glucuronide, and has no active opioid metabolites.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea, vomiting, constipation",
-   "Neurological: sedation, dizziness",
-   "Itch, sweating"
+   "Nausea, vomiting and constipation are common.",
+   "Sedation and dizziness may occur.",
+   "Itching and sweating may occur."
   ],
   "serious": [
-   "Respiratory depression",
-   "Hypotension",
-   "Myoclonus or neurotoxicity from metabolite accumulation in kidney failure",
-   "Dependence and misuse"
+   "Respiratory depression can occur.",
+   "Blood pressure can fall.",
+   "In kidney failure its metabolite can accumulate and cause myoclonus or neurotoxicity.",
+   "Dependence and misuse can occur."
   ]
  },
  "interactions": [
-  "Benzodiazepines, gabapentinoids and other CNS depressants: profound sedation and death",
-  "MAOIs: contraindicated (UK)",
-  "Mixed agonist-antagonists: withdrawal",
-  "Serotonergic drugs: serotonin syndrome reported"
+  "Benzodiazepines, gabapentinoids and other CNS depressants can cause profound sedation and death with it.",
+  "The UK label contraindicates it with MAO inhibitors.",
+  "Mixed agonist-antagonists can bring on withdrawal.",
+  "Serotonin syndrome has been reported with serotonergic drugs."
  ],
  "contra": [
-  "Significant respiratory depression",
-  "Paralytic ileus or GI obstruction",
-  "Acute or severe asthma unmonitored",
-  "Coma (UK)",
-  "Hepatic impairment (UK oral)",
-  "MAOI use within 2 weeks (UK)",
-  "Sulfite hypersensitivity (US injection)"
+  "Do not give it in significant respiratory depression.",
+  "Do not give it in paralytic ileus or gastrointestinal obstruction.",
+  "Do not give it in acute or severe asthma without monitoring.",
+  "The UK label also excludes coma, MAO inhibitor use within 2 weeks and, for the oral product, hepatic impairment.",
+  "The US injection is contraindicated in sulfite hypersensitivity."
  ],
  "cautions": [
-  "Head injury and raised ICP",
-  "Older adults",
-  "High-potency injections only in opioid-tolerant patients"
+  "Take care in head injury and raised ICP.",
+  "Take care in older adults.",
+  "Give high-potency injections only to patients tolerant to opioids."
  ],
  "boxed": [
-  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
-  "US class warning: medication errors with high-potency formulations; confirm the concentration",
-  "US class warning: benzodiazepines and neonatal withdrawal"
+  "The US label of every opioid warns of addiction, abuse and misuse, and of life-threatening respiratory depression.",
+  "High-potency products have caused medication errors, so confirm the concentration.",
+  "The US label also warns of the danger with benzodiazepines and of neonatal withdrawal."
  ],
  "admin": [
-  "Check the strength before every dose; never substitute mg for mg with morphine",
-  "IV slowly over 2 to 3 minutes",
-  "Keep naloxone available"
+  "Check the strength before every dose. Never replace morphine with it milligram for milligram.",
+  "Inject it IV slowly, over 2 to 3 minutes.",
+  "Keep naloxone available."
  ],
  "monitor": [
-  "Respiratory rate, sedation and oxygen saturation",
-  "Pain score",
-  "Myoclonus in kidney impairment"
+  "Monitor respiratory rate, sedation and oxygen saturation.",
+  "Record a pain score.",
+  "Look for myoclonus in kidney impairment."
  ],
  "refs": [
   "pn_dilaudid_us",

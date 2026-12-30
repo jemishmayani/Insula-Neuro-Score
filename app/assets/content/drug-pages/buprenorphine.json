@@ -1,5 +1,5 @@
 {
- "summary": "Partial mu-opioid agonist with a ceiling on respiratory depression. Used as a 7-day patch for chronic pain and sublingually for opioid use disorder. Its strong receptor binding blunts other opioids and naloxone.",
+ "summary": "Buprenorphine is a partial mu-opioid agonist with a ceiling on respiratory depression. It is used as a 7-day patch for chronic pain and under the tongue for opioid use disorder. It binds its receptor so strongly that other opioids and naloxone work less well.",
  "adult": [
   {
    "for": "Chronic pain, 7-day transdermal patch",
@@ -34,65 +34,65 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "Mild to moderate impairment: no change; monitor",
-  "Severe impairment: use with caution, if at all",
-  "CYP3A4 metabolism; can raise liver enzymes"
+  "No change is needed in mild to moderate impairment, but monitor the patient.",
+  "Use it with caution, if at all, in severe impairment.",
+  "CYP3A4 metabolises it, and it can raise liver enzymes."
  ],
  "pregnancy": [
-  "Prolonged use causes neonatal withdrawal, often milder than with methadone",
-  "Sublingual buprenorphine is a standard choice for opioid use disorder in pregnancy"
+  "Prolonged use causes neonatal withdrawal, often milder than with methadone.",
+  "Under the tongue, it is a standard choice for opioid use disorder in pregnancy."
  ],
  "lactation": [
-  "Passes into milk in small amounts with poor oral absorption",
-  "UK patch SmPC advises against breastfeeding; in opioid use disorder breastfeeding is usually encouraged"
+  "Small amounts pass into milk, and the infant absorbs little by mouth.",
+  "The UK patch label advises against breastfeeding. In opioid use disorder breastfeeding is usually encouraged."
  ],
- "moa": "High-affinity partial mu agonist and kappa antagonist with slow dissociation from the receptor. Gives analgesia with a ceiling on respiratory depression and blocks full agonists.",
+ "moa": "It is a partial mu agonist and a kappa antagonist that binds tightly and leaves the receptor slowly. It relieves pain with a ceiling on respiratory depression, and blocks full agonists.",
  "adverse": {
   "common": [
-   "Skin: patch-site itch and redness",
-   "Gastrointestinal: nausea, constipation",
-   "Neurological: dizziness, somnolence, headache"
+   "The skin under the patch may itch and redden.",
+   "Nausea and constipation are common.",
+   "Dizziness, sleepiness and headache may occur."
   ],
   "serious": [
-   "Respiratory depression, mainly with benzodiazepines, alcohol or in the opioid-naive",
-   "QTc prolongation above 20 micrograms/hour (US)",
-   "Precipitated withdrawal if started in patients on full agonists",
-   "Hepatitis (rare)"
+   "Breathing can be depressed, mainly with benzodiazepines or alcohol, or in patients new to opioids.",
+   "Above 20 micrograms/hour the QTc interval can lengthen (US label).",
+   "Starting it in a patient on a full agonist can bring on withdrawal.",
+   "Hepatitis is rare."
   ]
  },
  "interactions": [
-  "CYP3A4 inhibitors raise and inducers lower levels",
-  "Benzodiazepines, gabapentinoids and alcohol: respiratory depression and death",
-  "Full agonists: competition at the receptor; extra opioid may work less well",
-  "QT-prolonging drugs: additive risk",
-  "Naloxone: larger, repeated doses may be needed"
+  "CYP3A4 inhibitors raise its level, and inducers lower it.",
+  "Benzodiazepines, gabapentinoids and alcohol can cause respiratory depression and death with it.",
+  "It competes with full agonists at the receptor, so extra opioid may work less well.",
+  "Other drugs that prolong the QT interval add to the risk.",
+  "Naloxone may be needed in larger and repeated doses."
  ],
  "contra": [
-  "Significant respiratory depression",
-  "Paralytic ileus or GI obstruction",
-  "Acute or severe asthma unmonitored",
-  "UK patch: opioid dependence treatment, myasthenia gravis, delirium tremens, MAOIs within 2 weeks",
-  "Hypersensitivity"
+  "Do not give it in significant respiratory depression.",
+  "Do not give it in paralytic ileus or gastrointestinal obstruction.",
+  "Do not give it in acute or severe asthma without monitoring.",
+  "The UK patch label also excludes treatment of opioid dependence, myasthenia gravis, delirium tremens and MAO inhibitors within 2 weeks.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Fever or external heat increase absorption from the patch",
-  "Head injury and raised ICP",
-  "Long QT"
+  "Fever or external heat increases absorption from the patch.",
+  "Take care in head injury and raised ICP.",
+  "Take care in long QT syndrome."
  ],
  "boxed": [
-  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
-  "US class warning: accidental exposure, neonatal withdrawal and risk with benzodiazepines"
+  "The US label of every opioid warns of addiction, abuse and misuse, and of life-threatening respiratory depression.",
+  "It also warns of accidental exposure, neonatal withdrawal and the danger with benzodiazepines."
  ],
  "admin": [
-  "Apply to clean, hairless skin on the upper arm, upper chest, upper back or side of chest",
-  "Rotate sites; do not reuse a site for 3 to 4 weeks",
-  "Avoid heat pads and hot baths over the patch",
-  "Fold used patches sticky side in before disposal"
+  "Apply the patch to clean, hairless skin on the upper arm, upper chest, upper back or side of the chest.",
+  "Rotate sites, and do not use the same site again for 3 to 4 weeks.",
+  "Keep heat pads and hot baths away from the patch.",
+  "Fold a used patch with the sticky side in before throwing it away."
  ],
  "monitor": [
-  "Pain, sedation and breathing after starting or increasing",
-  "Patch site",
-  "ECG if at risk of QT prolongation"
+  "Follow pain, sedation and breathing after starting or increasing it.",
+  "Look at the patch site.",
+  "Record an ECG if the patient is at risk of QT prolongation."
  ],
  "refs": [
   "pn_butrans_us",

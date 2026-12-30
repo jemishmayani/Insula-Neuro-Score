@@ -1,5 +1,5 @@
 {
- "summary": "Butyrophenone dopamine antagonist used in low doses to prevent and treat postoperative nausea and vomiting. A boxed warning on QT prolongation limits its use; not widely marketed in India.",
+ "summary": "Droperidol is a butyrophenone dopamine antagonist. Low doses prevent and treat nausea and vomiting after surgery. A boxed warning on QT prolongation limits its use, and it is not widely marketed in India.",
  "adult": [
   {
    "for": "Postoperative nausea and vomiting",
@@ -42,60 +42,60 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No set dose change; use with caution as clearance partly depends on the kidney"
+  "There is no set dose change. The kidney clears part of it, so use it with caution."
  ],
  "hepatic": [
-  "No set dose change; use with caution as it is cleared by the liver"
+  "There is no set dose change. The liver clears it, so use it with caution."
  ],
  "pregnancy": [
-  "Human data are inadequate; use only if clearly needed",
-  "Not recommended during labour and delivery"
+  "Human data are inadequate, so use it only if it is clearly needed.",
+  "It is not recommended during labour and delivery."
  ],
  "lactation": [
   "It is not known whether it enters milk, so use it with caution"
  ],
- "moa": "Blocks dopamine D2 receptors in the chemoreceptor trigger zone. Low doses are antiemetic; higher doses sedate and tranquillise. It also blocks cardiac potassium channels, which prolongs the QT interval.",
+ "moa": "It blocks dopamine D2 receptors in the chemoreceptor trigger zone. Low doses stop vomiting, and higher doses sedate. It also blocks cardiac potassium channels, which prolongs the QT interval.",
  "adverse": {
   "common": [
-   "Cardiovascular: mild hypotension and tachycardia",
-   "CNS: drowsiness, restlessness, anxiety, dysphoria",
-   "Extrapyramidal: akathisia and dystonia"
+   "Mild hypotension and tachycardia may occur.",
+   "Drowsiness, restlessness, anxiety and low mood may occur.",
+   "Akathisia and dystonia may occur."
   ],
   "serious": [
-   "QT prolongation, torsades de pointes and cardiac arrest, including at standard doses",
-   "Neuroleptic malignant syndrome",
-   "Laryngospasm, bronchospasm, anaphylaxis (rare)"
+   "QT prolongation, torsades de pointes and cardiac arrest can occur, even at standard doses.",
+   "Neuroleptic malignant syndrome can occur.",
+   "Laryngospasm, bronchospasm and anaphylaxis are rare."
   ]
  },
  "interactions": [
-  "Other QT-prolonging drugs (ondansetron, haloperidol, amiodarone, macrolides, quinolones): avoid",
-  "Drugs causing low potassium or magnesium: correct electrolytes first",
-  "Opioids, anaesthetics and benzodiazepines: additive sedation; reduce both",
-  "Levodopa and dopamine agonists: mutual antagonism; avoid in Parkinson disease",
-  "MAOIs: use with extreme caution"
+  "Avoid ondansetron, haloperidol, amiodarone, macrolides, quinolones and other drugs that prolong the QT interval.",
+  "If a drug lowers potassium or magnesium, correct them first.",
+  "Opioids, anaesthetics and benzodiazepines add to sedation, so reduce both.",
+  "Levodopa and dopamine agonists oppose it, and it opposes them. Avoid it in Parkinson's disease.",
+  "With MAO inhibitors use extreme caution."
  ],
  "contra": [
-  "Known or suspected QT prolongation (QTc above 440 ms in men, above 450 ms in women), including congenital long QT",
-  "Hypersensitivity to droperidol"
+  "Do not give it in known or suspected QT prolongation (QTc above 440 ms in men, above 450 ms in women), including congenital long QT.",
+  "Do not give it after hypersensitivity to droperidol."
  ],
  "cautions": [
-  "Risk factors for QT prolongation: heart failure, bradycardia, hypokalaemia, hypomagnesaemia, age over 65, alcohol misuse",
-  "Phaeochromocytoma: severe hypertension reported",
-  "Parkinson disease and other movement disorders",
-  "Sedation and extrapyramidal signs can cloud neurological assessment after craniotomy"
+  "QT prolongation is more likely in heart failure, bradycardia, hypokalaemia, hypomagnesaemia, age over 65 and alcohol misuse.",
+  "In phaeochromocytoma severe hypertension has been reported.",
+  "Take care in Parkinson's disease and other movement disorders.",
+  "After craniotomy sedation and extrapyramidal signs can confuse the neurological assessment."
  ],
  "boxed": [
   "QT prolongation and torsades de pointes, some fatal. ECG before every dose; avoid with prolonged QTc; monitor ECG for 2 to 3 hours after. Reserve for patients who fail other treatments."
  ],
  "admin": [
-  "Give slowly IV or deep IM",
-  "Have fluids and other measures ready for hypotension; avoid adrenaline, which may lower pressure further"
+  "Give it slowly IV, or deep IM.",
+  "Have fluids and other measures ready for hypotension. Avoid adrenaline, which may lower pressure further."
  ],
  "monitor": [
-  "12-lead ECG before, and continuous ECG for 2 to 3 hours after",
-  "Potassium and magnesium",
-  "Blood pressure and level of sedation",
-  "Extrapyramidal signs and temperature"
+  "Record a 12-lead ECG before it, and monitor the ECG for 2 to 3 hours after.",
+  "Check potassium and magnesium.",
+  "Check blood pressure and the level of sedation.",
+  "Watch for extrapyramidal signs, and check temperature."
  ],
  "refs": [
   "r3a_droperidol",

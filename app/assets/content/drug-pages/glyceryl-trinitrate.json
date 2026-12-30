@@ -1,5 +1,5 @@
 {
- "summary": "Organic nitrate given by IV infusion for perioperative hypertension, acute heart failure and angina. It is contraindicated with raised intracranial pressure, so it is rarely used in brain injury.",
+ "summary": "Glyceryl trinitrate is an organic nitrate given by IV infusion for hypertension around surgery, acute heart failure and angina. It is contraindicated when intracranial pressure is raised, so it is rarely used in brain injury.",
  "adult": [
   {
    "for": "Perioperative hypertension, acute heart failure, unstable angina",
@@ -19,58 +19,58 @@
  "paeds": [],
  "paeds_note": "Safety not established in children; published studies used 0.5 to 5 micrograms/kg/min (specialist use only).",
  "renal": [
-  "No set adjustment; watch total fluid volume"
+  "There is no set adjustment. Watch the total volume of fluid."
  ],
  "hepatic": [
-  "No set adjustment; caution in severe disease"
+  "There is no set adjustment. Use caution in severe disease."
  ],
  "pregnancy": [
-  "No adequate studies; use only if clearly needed"
+  "There are no adequate studies, so use it only if it is clearly needed."
  ],
  "lactation": [
-  "Unknown whether it enters milk; short infusions unlikely to matter"
+  "It is not known whether it enters milk. A short infusion is unlikely to matter."
  ],
- "moa": "Releases nitric oxide, relaxing vascular smooth muscle. Veins dilate more than arteries, cutting preload; arteriolar and coronary dilatation also occur. Cerebral vessels dilate too, which can raise ICP.",
+ "moa": "It releases nitric oxide, which relaxes vascular smooth muscle. Veins dilate more than arteries, so preload falls. Arterioles and coronary arteries dilate as well. Cerebral vessels also dilate, which can raise ICP.",
  "adverse": {
   "common": [
-   "Headache (most common)",
-   "Cardiovascular: hypotension, tachycardia, light-headedness",
-   "Flushing"
+   "Headache is the most common effect.",
+   "Hypotension, tachycardia and light-headedness may occur.",
+   "The skin may flush."
   ],
   "serious": [
-   "Severe hypotension and syncope, sometimes with paradoxical bradycardia",
-   "Rise in intracranial pressure",
-   "Methaemoglobinaemia (rare)",
-   "Rebound hypertension and angina on stopping"
+   "Severe hypotension and syncope can occur, sometimes with paradoxical bradycardia.",
+   "Intracranial pressure can rise.",
+   "Methaemoglobinaemia is rare.",
+   "Hypertension and angina can rebound when it is stopped."
   ]
  },
  "interactions": [
-  "PDE5 inhibitors (sildenafil, tadalafil, vardenafil) and riociguat: profound hypotension, contraindicated",
-  "Other antihypertensives and calcium channel blockers: additive hypotension",
-  "Heparin: higher GTN doses may reduce its effect"
+  "It is contraindicated with PDE5 inhibitors (sildenafil, tadalafil and vardenafil) and riociguat, which cause profound hypotension with it.",
+  "Other antihypertensives and calcium channel blockers add to hypotension.",
+  "Higher doses may reduce the effect of heparin."
  ],
  "contra": [
-  "Raised intracranial pressure",
-  "Pericardial tamponade, restrictive cardiomyopathy or constrictive pericarditis",
-  "PDE5 inhibitors or riociguat",
-  "Allergy to nitrates"
+  "Do not give it when intracranial pressure is raised.",
+  "Do not give it in pericardial tamponade, restrictive cardiomyopathy or constrictive pericarditis.",
+  "Do not give it with a PDE5 inhibitor or riociguat.",
+  "Do not give it in nitrate allergy."
  ],
  "cautions": [
-  "Hypovolaemia or low blood pressure",
-  "Tolerance after 24 to 48 hours of continuous use",
-  "Diabetes (glucose diluent)"
+  "Take care in hypovolaemia or low blood pressure.",
+  "Tolerance develops after 24 to 48 hours of continuous use.",
+  "The diluent contains glucose, so take care in diabetes."
  ],
  "boxed": [],
  "admin": [
-  "Use glass or non-PVC bags and non-absorbing tubing; PVC absorbs 20 to 60%",
-  "Flush the line when changing concentration",
-  "Infusion pump only; do not add other drugs"
+  "Use glass or non-PVC bags and non-absorbing tubing, because PVC absorbs 20 to 60% of it.",
+  "Flush the line when you change the concentration.",
+  "Give it only by infusion pump, and do not add other drugs."
  ],
  "monitor": [
-  "Blood pressure every 5 to 15 minutes while titrating",
-  "Heart rate",
-  "Neurological status if any intracranial pathology",
-  "Methaemoglobin if oxygenation worsens unexpectedly"
+  "Check blood pressure every 5 to 15 minutes while titrating.",
+  "Check heart rate.",
+  "Follow neurological status if there is any intracranial pathology.",
+  "Check methaemoglobin if oxygenation worsens unexpectedly."
  ],
  "refs": [
   "r3a_gtn"

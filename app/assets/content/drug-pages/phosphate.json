@@ -1,5 +1,5 @@
 {
- "summary": "IV or oral phosphate to correct hypophosphataemia, which causes weakness, failure to wean from the ventilator, confusion and seizures. Common in refeeding, DKA recovery, alcohol use and prolonged ICU stays.",
+ "summary": "Phosphate is given IV or by mouth to correct a low phosphate, which causes weakness, failure to wean from the ventilator, confusion and seizures. This is common in refeeding, recovery from DKA, alcohol use and long ICU stays.",
  "adult": [
   {
    "for": "Hypophosphataemia, IV (dose by serum phosphorus)",
@@ -75,54 +75,54 @@
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Replacing a deficit is not expected to harm the fetus"
+  "Replacing a deficit is not expected to harm the fetus."
  ],
  "lactation": [
-  "Compatible; phosphorus and potassium are normal milk components"
+  "It is compatible with breastfeeding. Phosphorus and potassium are normal parts of milk."
  ],
- "moa": "Restores phosphate, which is needed for ATP, 2,3-DPG and cell membranes. Low phosphate impairs muscle (including the diaphragm), red cell oxygen release and neurological function.",
+ "moa": "It restores phosphate, which is needed for ATP, 2,3-DPG and cell membranes. A low phosphate impairs muscle (including the diaphragm), the release of oxygen from red cells, and nerve function.",
  "adverse": {
   "common": [
-   "Electrolytes: hyperphosphataemia, hypocalcaemia, hypomagnesaemia",
-   "Potassium salt: hyperkalaemia",
-   "Sodium salt: sodium and fluid load",
-   "Oral: diarrhoea, abdominal pain"
+   "Phosphate may rise too high, and calcium and magnesium may fall.",
+   "The potassium salt may raise potassium.",
+   "The sodium salt adds sodium and fluid.",
+   "By mouth it may cause diarrhoea and abdominal pain."
   ],
   "serious": [
-   "Arrhythmia and cardiac arrest with rapid or undiluted infusion or single doses of 50 mmol or more",
-   "Symptomatic hypocalcaemia and tetany",
-   "Metastatic calcification and acute phosphate nephropathy",
-   "Pulmonary emboli from calcium phosphate precipitates"
+   "A rapid or undiluted infusion, or a single dose of 50 mmol or more, can cause arrhythmia and cardiac arrest.",
+   "Low calcium can cause symptoms and tetany.",
+   "Calcium phosphate can deposit in tissues and injure the kidney.",
+   "Calcium phosphate precipitates can cause pulmonary emboli."
   ]
  },
  "interactions": [
-  "Calcium-containing fluids: precipitate in the same line",
-  "Potassium-raising drugs (ACE inhibitors, spironolactone): hyperkalaemia with potassium phosphate",
-  "Antacids with aluminium, calcium or magnesium: bind oral phosphate"
+  "It precipitates with fluids that contain calcium in the same line.",
+  "Drugs that raise potassium (ACE inhibitors and spironolactone) can cause hyperkalaemia with potassium phosphate.",
+  "Antacids with aluminium, calcium or magnesium bind oral phosphate."
  ],
  "contra": [
-  "Hyperphosphataemia",
-  "Hypercalcaemia or significant hypocalcaemia",
-  "Hyperkalaemia (potassium salt)",
-  "Hypernatraemia (sodium salt)",
-  "Severe kidney impairment (potassium salt)"
+  "Do not give it when phosphate is high.",
+  "Do not give it in hypercalcaemia or significant hypocalcaemia.",
+  "Do not give the potassium salt in hyperkalaemia.",
+  "Do not give the sodium salt in hypernatraemia.",
+  "Do not give the potassium salt in severe kidney impairment."
  ],
  "cautions": [
-  "Correct calcium before giving phosphate",
-  "Use sodium phosphate if serum potassium is 4 mmol/L or more",
-  "Aluminium content: watch in kidney failure and preterm infants"
+  "Correct calcium before giving phosphate.",
+  "Use sodium phosphate if serum potassium is 4 mmol/L or more.",
+  "The product contains aluminium, so take care in kidney failure and preterm infants."
  ],
  "boxed": [],
  "admin": [
-  "Always dilute; never give undiluted or as a push",
-  "Infuse over at least 4 to 6 hours for usual doses",
-  "Prefer oral or enteral phosphate for mild deficits when the gut works",
-  "IV potassium phosphate is not stocked in every Indian hospital; check local salts and their mmol content"
+  "Always dilute it. Never give it undiluted or as a push.",
+  "Infuse usual doses over at least 4 to 6 hours.",
+  "For a mild deficit prefer oral or enteral phosphate when the gut works.",
+  "Not every Indian hospital stocks IV potassium phosphate. Check the local salts and how many mmol they contain."
  ],
  "monitor": [
-  "Phosphate, calcium, potassium and magnesium 6 to 12 hours after each dose",
-  "ECG with fast potassium-containing infusions",
-  "Kidney function"
+  "Check phosphate, calcium, potassium and magnesium 6 to 12 hours after each dose.",
+  "Monitor the ECG with fast infusions that contain potassium.",
+  "Check kidney function."
  ],
  "refs": [
   "el_kphos",

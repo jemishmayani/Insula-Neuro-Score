@@ -1,5 +1,5 @@
 {
- "summary": "Non-absorbed sugar that acts as an osmotic laxative and lowers blood ammonia. Used for constipation in immobile and ICU patients and for treating and preventing hepatic encephalopathy.",
+ "summary": "Lactulose is a sugar that is not absorbed. It is an osmotic laxative and lowers blood ammonia. It treats constipation in immobile and ICU patients, and treats and prevents hepatic encephalopathy.",
  "adult": [
   {
    "for": "Constipation, including opioid-related and after spinal cord injury",
@@ -64,55 +64,55 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change; almost none is absorbed"
+  "No dose change is needed, because almost none is absorbed."
  ],
  "hepatic": [
-  "No dose change; this is a main indication"
+  "No dose change is needed. Hepatic encephalopathy is a main use."
  ],
  "pregnancy": [
-  "Can be used; systemic exposure is negligible"
+  "It can be used, because very little is absorbed."
  ],
  "lactation": [
-  "Can be used; no effect on the breastfed infant is expected"
+  "It can be used, and no effect on the breastfed infant is expected."
  ],
- "moa": "Passes to the colon unchanged, where bacteria ferment it to short-chain acids. These draw water into the bowel and soften stool. The acid environment traps ammonia as ammonium and favours non-urease bacteria, so less ammonia is absorbed.",
+ "moa": "It reaches the colon unchanged, and bacteria ferment it to short-chain acids. These draw water into the bowel and soften stool. The acid also traps ammonia as ammonium and favours bacteria without urease, so less ammonia is absorbed.",
  "adverse": {
   "common": [
-   "Gastrointestinal: flatulence and bloating in the first days, abdominal cramps",
-   "Nausea, especially with the sweet taste",
-   "Diarrhoea with high doses"
+   "Wind and bloating are common in the first days, and cramps may occur.",
+   "Nausea may occur, especially with the sweet taste.",
+   "High doses may cause diarrhoea."
   ],
   "serious": [
-   "Dehydration, hypernatraemia and hypokalaemia from profuse diarrhoea at hepatic encephalopathy doses",
-   "Hydrogen build-up with risk of explosion during electrocautery in the bowel"
+   "At the doses for hepatic encephalopathy profuse diarrhoea can cause dehydration, high sodium and low potassium.",
+   "Hydrogen can build up in the bowel and explode during electrocautery."
   ]
  },
  "interactions": [
-  "Antacids and oral antibiotics may blunt colonic acidification",
-  "Other laxatives: loose stools may hide an inadequate lactulose response in encephalopathy",
-  "Diuretics and steroids: add to potassium loss with high doses"
+  "Antacids and oral antibiotics may stop the colon becoming acid.",
+  "Other laxatives can loosen stools and hide a poor response to lactulose in encephalopathy.",
+  "With high doses diuretics and steroids add to potassium loss."
  ],
  "contra": [
-  "Galactosaemia",
-  "Bowel obstruction, perforation or risk of perforation",
-  "Hypersensitivity to lactulose"
+  "Do not give it in galactosaemia.",
+  "Do not give it in bowel obstruction or perforation, or when perforation is a risk.",
+  "Do not give it after hypersensitivity to lactulose."
  ],
  "cautions": [
-  "Lactose intolerance and rare sugar malabsorption disorders (product contains some lactose, galactose and fructose)",
-  "Diabetes at hepatic encephalopathy doses",
-  "Unexplained abdominal pain: exclude obstruction first",
-  "Neurocritical care: watch sodium, as diarrhoea-related hypernatraemia confuses osmotherapy targets"
+  "It contains some lactose, galactose and fructose, so take care in lactose intolerance and rare sugar malabsorption disorders.",
+  "In diabetes take care with the doses for hepatic encephalopathy.",
+  "If abdominal pain is unexplained exclude obstruction first.",
+  "In neurocritical care watch sodium. High sodium from diarrhoea confuses the targets of osmotherapy."
  ],
  "boxed": [],
  "admin": [
-  "Can be diluted in water or juice to mask the taste",
-  "Give through a nasogastric tube when needed",
-  "For bowel procedures with electrocautery, prepare the bowel with a non-fermentable solution"
+  "It can be diluted in water or juice to hide the taste.",
+  "When needed give it through a nasogastric tube.",
+  "Before bowel procedures with electrocautery prepare the bowel with a solution that does not ferment."
  ],
  "monitor": [
-  "Stool frequency and consistency",
-  "Sodium, potassium and fluid balance at high doses",
-  "Mental state and ammonia trend in hepatic encephalopathy"
+  "Record how often the bowels open and how loose the stool is.",
+  "At high doses check sodium, potassium and fluid balance.",
+  "In hepatic encephalopathy follow mental state and the trend in ammonia."
  ],
  "refs": [
   "icu_duphalac",

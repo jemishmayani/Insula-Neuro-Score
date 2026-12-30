@@ -10,7 +10,7 @@ SOURCES = {
 
 DETAIL = {
     "temozolomide": {
-        "summary": "Oral alkylating chemotherapy that crosses the blood-brain barrier. It is the standard drug given with radiotherapy and then as maintenance for glioblastoma (the Stupp protocol).",
+        "summary": "Temozolomide is an oral alkylating drug that crosses the blood-brain barrier. It is the standard drug for glioblastoma, given with radiotherapy and then as maintenance (the Stupp protocol).",
         "adult": [
             {"for": "Newly diagnosed glioblastoma, with radiotherapy", "routes": [
                 {"route": "Oral", "lines": ["75 mg/m2 once daily for 42 days (up to 49) during radiotherapy 60 Gy in 30 fractions", "Give Pneumocystis prophylaxis during this phase"]},
@@ -24,25 +24,58 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Not licensed for children in the US; paediatric neuro-oncology protocols set the dose.",
-        "renal": ["No dose change for creatinine clearance above 36 mL/min; not studied in severe impairment or dialysis"],
-        "hepatic": ["No change in mild to moderate impairment; use with caution in severe impairment"],
-        "pregnancy": ["Can harm the fetus: avoid, and use effective contraception during treatment and for months afterwards (women and men)"],
-        "lactation": ["Stop breastfeeding during treatment and for at least a week after the last dose"],
-        "moa": "Breaks down without enzymes into MTIC, which methylates guanine in DNA. Unrepaired O6-methylguanine triggers cell death, so tumours that cannot repair it (MGMT promoter methylated) respond better.",
+        "renal": [
+            "No dose change is needed for creatinine clearance above 36 mL/min. It has not been studied in severe impairment or dialysis.",
+        ],
+        "hepatic": [
+            "No change is needed in mild to moderate impairment. Use it with caution in severe impairment.",
+        ],
+        "pregnancy": [
+            "It can harm the fetus, so avoid it. Women and men need effective contraception during treatment and for months afterwards.",
+        ],
+        "lactation": [
+            "Stop breastfeeding during treatment and for at least a week after the last dose.",
+        ],
+        "moa": "It breaks down without enzymes into MTIC, which methylates guanine in DNA. Unrepaired O6-methylguanine triggers cell death, so tumours that cannot repair it (MGMT promoter methylated) respond better.",
         "adverse": {
-            "common": ["Gut: nausea, vomiting, constipation", "General: fatigue, headache, alopecia", "Blood: lymphopenia"],
-            "serious": ["Thrombocytopenia and neutropenia", "Pneumocystis pneumonia", "Hepatotoxicity", "Myelodysplasia and secondary leukaemia"],
+            "common": [
+                "Nausea, vomiting and constipation are common.",
+                "Tiredness, headache and hair loss may occur.",
+                "Lymphocytes may fall.",
+            ],
+            "serious": [
+                "Platelets and neutrophils can fall.",
+                "Pneumocystis pneumonia can occur.",
+                "The liver can be injured.",
+                "Myelodysplasia and secondary leukaemia can occur.",
+            ],
         },
-        "interactions": ["Valproate slightly reduces clearance", "Other marrow-suppressing drugs add to toxicity", "Avoid live vaccines"],
-        "contra": ["Hypersensitivity to temozolomide or dacarbazine"],
-        "cautions": ["Older patients and women have more marrow toxicity", "Long steroid courses raise the infection risk"],
+        "interactions": [
+            "Valproate slightly reduces its clearance.",
+            "Other drugs that suppress the marrow add to toxicity.",
+            "Avoid live vaccines.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to temozolomide or dacarbazine.",
+        ],
+        "cautions": [
+            "Marrow toxicity is more frequent in older patients and women.",
+            "Long steroid courses raise the risk of infection.",
+        ],
         "boxed": [],
-        "admin": ["Take on an empty stomach at the same time each day, often at bedtime", "Give an antiemetic before each dose", "Swallow capsules whole; do not open or chew them"],
-        "monitor": ["Blood count weekly during the concurrent phase and before each cycle", "Liver function before and during treatment"],
+        "admin": [
+            "Take it on an empty stomach at the same time each day, often at bedtime.",
+            "Give an antiemetic before each dose.",
+            "Swallow capsules whole, and do not open or chew them.",
+        ],
+        "monitor": [
+            "Check the blood count every week during the concurrent phase and before each cycle.",
+            "Check liver tests before and during treatment.",
+        ],
         "refs": ["r4_temodar", "p4_stupp2005", "p4_perry2017", "d11_lactmed"],
     },
     "bevacizumab": {
-        "summary": "Anti-VEGF monoclonal antibody given intravenously. In neuro practice it is used for recurrent glioblastoma and, off-label, for symptomatic radiation necrosis.",
+        "summary": "Bevacizumab is an anti-VEGF monoclonal antibody given IV. In neurological practice it treats recurrent glioblastoma and, off-label, symptomatic radiation necrosis.",
         "adult": [
             {"for": "Recurrent glioblastoma", "routes": [
                 {"route": "IV infusion", "lines": ["10 mg/kg every 2 weeks", "First infusion over 90 minutes, then 60 and 30 minutes if tolerated"]},
@@ -55,23 +88,53 @@ DETAIL = {
         "paeds_note": "Not licensed for children; safety not established.",
         "renal": ["No dose change is needed"],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Can cause fetal harm; avoid. Use contraception during treatment and for 6 months after"],
-        "lactation": ["Advise against breastfeeding during treatment and for 6 months after the last dose"],
-        "moa": "Binds VEGF-A so it cannot activate its receptors. New vessel growth and leakiness fall, which reduces contrast enhancement and oedema around tumours and necrosis.",
+        "pregnancy": [
+            "It can harm the fetus, so avoid it. Use contraception during treatment and for 6 months after.",
+        ],
+        "lactation": [
+            "Advise against breastfeeding during treatment and for 6 months after the last dose.",
+        ],
+        "moa": "It binds VEGF-A so that it cannot activate its receptors. Fewer new vessels grow and they leak less, which reduces contrast enhancement and oedema around tumours and necrosis.",
         "adverse": {
-            "common": ["Cardiovascular: hypertension", "Kidney: proteinuria", "General: fatigue, headache, epistaxis"],
-            "serious": ["Gastrointestinal perforation", "Poor wound healing", "Haemorrhage, including intracranial", "Arterial thromboembolism", "Posterior reversible encephalopathy syndrome"],
+            "common": [
+                "Blood pressure often rises.",
+                "Protein may appear in the urine.",
+                "Tiredness, headache and nosebleeds may occur.",
+            ],
+            "serious": [
+                "The gastrointestinal tract can perforate.",
+                "Wounds can heal poorly.",
+                "Haemorrhage can occur, including intracranial.",
+                "Arterial thromboembolism can occur.",
+                "Posterior reversible encephalopathy syndrome can occur.",
+            ],
         },
-        "interactions": ["Anticoagulants and antiplatelets: more bleeding", "Chemotherapy combinations: more neutropenia"],
-        "contra": ["Hypersensitivity to bevacizumab"],
-        "cautions": ["Recent surgery or unhealed wounds", "Uncontrolled hypertension", "Recent arterial thrombosis or bleeding"],
+        "interactions": [
+            "Anticoagulants and antiplatelets add to bleeding.",
+            "Neutropenia is more frequent with chemotherapy combinations.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to bevacizumab.",
+        ],
+        "cautions": [
+            "Take care after recent surgery or with unhealed wounds.",
+            "Take care in uncontrolled hypertension.",
+            "Take care after recent arterial thrombosis or bleeding.",
+        ],
         "boxed": [],
-        "admin": ["Dilute in 0.9% sodium chloride; do not mix with glucose solutions", "Stop 28 days before elective surgery and wait 28 days after surgery"],
-        "monitor": ["Blood pressure before each infusion", "Urine protein", "Neurological signs of bleeding or PRES"],
+        "admin": [
+            "Dilute it in 0.9% sodium chloride, and do not mix it with glucose solutions.",
+            "Stop it 28 days before elective surgery, and wait 28 days after surgery.",
+        ],
+        "monitor": [
+            "Check blood pressure before each infusion.",
+            "Check urine protein.",
+            "Look for neurological signs of bleeding or PRES.",
+        ],
         "refs": ["r4_avastin", "r4_levin2011"],
     },
     "methotrexate": {
-        "summary": "Antifolate used at high doses intravenously for primary CNS lymphoma, intrathecally for leptomeningeal disease, and once weekly as an immunosuppressant. Daily dosing in error has been fatal.",
+        "summary": "Methotrexate is an antifolate. High IV doses treat primary CNS lymphoma, and intrathecal doses treat leptomeningeal disease. Once a week it is an immunosuppressant. Giving it daily by mistake has been fatal.",
         "adult": [
             {"for": "Primary CNS lymphoma (specialist protocols)", "routes": [
                 {"route": "IV infusion", "lines": ["3 to 8 g/m2 over 2 to 4 hours every 2 to 3 weeks, usually with other drugs", "Hydrate and alkalinise urine (pH above 7) before and after", "Leucovorin rescue starting about 24 hours after the start, guided by levels"]},
@@ -89,25 +152,64 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Cleared by the kidneys: reduce or avoid in impairment; high-dose therapy needs normal kidney function", "Toxic levels with kidney failure: glucarpidase"],
-        "hepatic": ["Avoid in significant liver disease for non-cancer uses"],
-        "pregnancy": ["Contraindicated for non-cancer uses: causes fetal death and malformations. Effective contraception for women and men"],
+        "renal": [
+            "The kidneys clear it, so reduce or avoid it in impairment. High-dose treatment needs normal kidney function.",
+            "If levels are toxic and the kidneys fail, give glucarpidase.",
+        ],
+        "hepatic": [
+            "For uses other than cancer avoid it in significant liver disease.",
+        ],
+        "pregnancy": [
+            "For uses other than cancer it is contraindicated, because it causes fetal death and malformations. Women and men need effective contraception.",
+        ],
         "lactation": ["It is contraindicated during breastfeeding"],
-        "moa": "Inhibits dihydrofolate reductase, so cells cannot make thymidine and purines and stop dividing. Leucovorin (folinic acid) bypasses the block and rescues normal cells after high doses.",
+        "moa": "It inhibits dihydrofolate reductase, so cells cannot make thymidine and purines and stop dividing. Leucovorin (folinic acid) bypasses the block and rescues normal cells after high doses.",
         "adverse": {
-            "common": ["Gut: nausea, mouth ulcers", "Liver: raised transaminases", "General: fatigue"],
-            "serious": ["Bone marrow suppression", "Acute kidney injury with high doses", "Pneumonitis", "Hepatic fibrosis", "Leukoencephalopathy and acute neurotoxicity; arachnoiditis after intrathecal use", "Severe skin reactions"],
+            "common": [
+                "Nausea and mouth ulcers are common.",
+                "Transaminases may rise.",
+                "Tiredness may occur.",
+            ],
+            "serious": [
+                "The marrow can be suppressed.",
+                "High doses can cause acute kidney injury.",
+                "Pneumonitis can occur.",
+                "Hepatic fibrosis can occur.",
+                "Leukoencephalopathy and acute neurotoxicity can occur. Intrathecal use can cause arachnoiditis.",
+                "Severe skin reactions can occur.",
+            ],
         },
-        "interactions": ["NSAIDs, proton pump inhibitors, penicillins and probenecid slow clearance", "Co-trimoxazole and trimethoprim: marrow suppression", "Alcohol and other hepatotoxic drugs"],
-        "contra": ["Pregnancy and breastfeeding for non-cancer uses", "Alcoholism, chronic liver disease, immunodeficiency or blood dyscrasias (non-cancer uses)", "Hypersensitivity"],
-        "cautions": ["Pleural effusion or ascites delay clearance", "Dehydration and acidic urine raise toxicity with high doses"],
-        "boxed": ["Serious and sometimes fatal toxicity to marrow, liver, lungs, kidneys, skin and gut", "Embryo-fetal toxicity", "Use only preservative-free products for intrathecal and high-dose use"],
-        "admin": ["Write the weekday on weekly prescriptions", "High dose: give through a protocol with urine pH checks and timed levels"],
-        "monitor": ["Blood count, creatinine and liver function", "Methotrexate levels at 24, 48 and 72 hours after high doses"],
+        "interactions": [
+            "NSAIDs, proton pump inhibitors, penicillins and probenecid slow its clearance.",
+            "Co-trimoxazole and trimethoprim add to marrow suppression.",
+            "Alcohol and other drugs that harm the liver add to liver injury.",
+        ],
+        "contra": [
+            "For uses other than cancer do not give it in pregnancy or breastfeeding.",
+            "For uses other than cancer do not give it in alcoholism, chronic liver disease, immunodeficiency or blood dyscrasias.",
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Pleural effusion or ascites delays its clearance.",
+            "With high doses dehydration and acidic urine raise toxicity.",
+        ],
+        "boxed": [
+            "Serious and sometimes fatal toxicity can affect the marrow, liver, lungs, kidneys, skin and gut.",
+            "It is toxic to the embryo and fetus.",
+            "For intrathecal and high-dose use give only preservative-free products.",
+        ],
+        "admin": [
+            "On weekly prescriptions write the day of the week.",
+            "Give high doses through a protocol with urine pH checks and timed levels.",
+        ],
+        "monitor": [
+            "Check the blood count, creatinine and liver tests.",
+            "After high doses check levels at 24, 48 and 72 hours.",
+        ],
         "refs": ["r4_mtx", "p4_eano_pcnsl", "ismp_high", "d11_lactmed"],
     },
     "aminolevulinic-acid": {
-        "summary": "Oral drink taken before surgery for suspected high-grade glioma. Tumour cells turn it into a fluorescent pigment that glows under blue light, helping the surgeon remove more tumour.",
+        "summary": "Aminolevulinic acid (5-ALA) is a drink taken before surgery for suspected high-grade glioma. Tumour cells turn it into a pigment that glows under blue light, which helps the surgeon remove more tumour.",
         "adult": [
             {"for": "Fluorescence-guided resection of suspected high-grade glioma", "routes": [
                 {"route": "Oral solution", "lines": ["20 mg/kg dissolved in 50 mL of water", "Take 3 hours (range 2 to 4 hours) before induction of anaesthesia"]},
@@ -116,24 +218,53 @@ DETAIL = {
         "paeds": [],
         "paeds_note": "Not studied in children; not licensed below 18 years.",
         "renal": ["It has not been studied, so use it with caution"],
-        "hepatic": ["Not studied; transient rise in liver enzymes is common, so use with caution in liver disease"],
-        "pregnancy": ["No adequate human data; use only if clearly needed"],
-        "lactation": ["Stop breastfeeding for 24 hours after the dose"],
-        "moa": "Taken up by cells and converted to protoporphyrin IX, which builds up in malignant glioma cells. Under blue-violet light the pigment fluoresces red, showing tumour against normal brain.",
+        "hepatic": [
+            "It has not been studied. Liver enzymes often rise for a short time, so use it with caution in liver disease.",
+        ],
+        "pregnancy": [
+            "There are no adequate human data. Use it only if it is clearly needed.",
+        ],
+        "lactation": [
+            "Stop breastfeeding for 24 hours after the dose.",
+        ],
+        "moa": "Cells take it up and convert it to protoporphyrin IX, which builds up in malignant glioma cells. Under blue-violet light the pigment glows red and shows tumour against normal brain.",
         "adverse": {
-            "common": ["Gut: nausea, vomiting", "Liver: raised enzymes", "Skin: sensitivity to light"],
-            "serious": ["Phototoxic burns with strong light", "Hypotension", "New neurological deficit after resection near eloquent areas"],
+            "common": [
+                "Nausea and vomiting may occur.",
+                "Liver enzymes may rise.",
+                "The skin becomes sensitive to light.",
+            ],
+            "serious": [
+                "Strong light can cause burns.",
+                "Blood pressure can fall.",
+                "New neurological deficit can follow resection near eloquent areas.",
+            ],
         },
-        "interactions": ["Photosensitising drugs (tetracyclines, sulfonamides, fluoroquinolones, St John's wort): avoid for 24 hours", "Hepatotoxic drugs: avoid for 24 hours"],
-        "contra": ["Hypersensitivity to aminolevulinic acid or porphyrins", "Acute or chronic porphyria"],
-        "cautions": ["Pre-existing heart disease or hypotension"],
+        "interactions": [
+            "Avoid tetracyclines, sulfonamides, fluoroquinolones, St John's wort and other drugs that sensitise to light for 24 hours.",
+            "Avoid drugs that harm the liver for 24 hours.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to aminolevulinic acid or porphyrins.",
+            "Do not give it in acute or chronic porphyria.",
+        ],
+        "cautions": [
+            "Take care in heart disease or hypotension.",
+        ],
         "boxed": [],
-        "admin": ["Prepare the solution just before use", "Avoid strong light, including direct sunlight and bright room light, for 24 hours"],
-        "monitor": ["Blood pressure in theatre", "Liver function after surgery", "Skin exposure in the first 24 hours"],
+        "admin": [
+            "Prepare the solution just before use.",
+            "Avoid strong light, including direct sunlight and bright room light, for 24 hours.",
+        ],
+        "monitor": [
+            "Check blood pressure in theatre.",
+            "Check liver tests after surgery.",
+            "Check that the skin is protected from light for the first 24 hours.",
+        ],
         "refs": ["r4_gleolan", "p4_stummer2006", "d11_lactmed"],
     },
     "indocyanine-green": {
-        "summary": "Near-infrared fluorescent dye injected intravenously. In neurosurgery it shows flow in vessels during aneurysm and AVM surgery (ICG videoangiography).",
+        "summary": "Indocyanine green is a dye given IV that fluoresces in near-infrared light. In neurosurgery it shows flow in vessels during aneurysm and AVM surgery (ICG videoangiography).",
         "adult": [
             {"for": "Videoangiography in aneurysm or AVM surgery", "routes": [
                 {"route": "IV bolus", "lines": ["0.2 to 0.5 mg/kg, often 25 mg, through a central or large peripheral line", "Can be repeated after a few minutes", "Keep the total below about 2 mg/kg per day"]},
@@ -144,26 +275,50 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Used in children in some procedures, but no labelled neurosurgical dose.",
-        "renal": ["No dose change: excreted in bile"],
-        "hepatic": ["Clearance is slower in liver disease; images may persist longer"],
-        "pregnancy": ["No adequate data; use only if needed"],
-        "lactation": ["Unlikely to reach the infant in meaningful amounts; short use is generally acceptable"],
-        "moa": "Binds plasma proteins and stays in the vessels. Under near-infrared light it emits fluorescence that a microscope camera records, showing whether vessels and branches fill and whether the aneurysm sac is excluded.",
+        "renal": [
+            "No dose change is needed, because it is excreted in bile.",
+        ],
+        "hepatic": [
+            "Liver disease slows its clearance, so images may persist longer.",
+        ],
+        "pregnancy": [
+            "There are no adequate data. Use it only if needed.",
+        ],
+        "lactation": [
+            "A meaningful amount is unlikely to reach the infant, and short use is generally acceptable.",
+        ],
+        "moa": "It binds plasma proteins and stays in the vessels. Under near-infrared light it glows, and a camera in the microscope records it. This shows whether vessels and branches fill and whether the aneurysm sac is excluded.",
         "adverse": {
-            "common": ["Transient fall in pulse oximetry reading"],
-            "serious": ["Anaphylaxis (rare)"],
+            "common": [
+                "The pulse oximetry reading may fall for a short time.",
+            ],
+            "serious": [
+                "Anaphylaxis is rare.",
+            ],
         },
-        "interactions": ["Radioactive iodine uptake studies: wait at least a week", "Some heparin products with sodium bisulfite alter its absorption peak"],
-        "contra": ["Allergy to indocyanine green or iodide"],
-        "cautions": ["Previous reaction to iodinated contrast"],
+        "interactions": [
+            "Wait at least a week before radioactive iodine uptake studies.",
+            "Some heparin products with sodium bisulfite change its absorption peak.",
+        ],
+        "contra": [
+            "Do not give it in allergy to indocyanine green or iodide.",
+        ],
+        "cautions": [
+            "Take care after a reaction to iodinated contrast.",
+        ],
         "boxed": [],
-        "admin": ["Reconstitute with the supplied sterile water just before use", "Warn the anaesthetist before injection"],
-        "monitor": ["Blood pressure and oxygen saturation after injection"],
+        "admin": [
+            "Dissolve it in the supplied sterile water just before use.",
+            "Warn the anaesthetist before injecting it.",
+        ],
+        "monitor": [
+            "Check blood pressure and oxygen saturation after the injection.",
+        ],
         "refs": ["r4_icg", "r4_raabe2003"],
         "check": ["The neurosurgical dose range comes from published series (Raabe 2003 and later), not the label"],
     },
     "adenosine": {
-        "summary": "Ultra-short-acting antiarrhythmic given as a rapid IV bolus. It converts supraventricular tachycardia and, in larger doses, gives seconds of asystole to soften an aneurysm during clipping.",
+        "summary": "Adenosine is an ultra-short-acting antiarrhythmic given as a rapid IV bolus. It converts supraventricular tachycardia. In larger doses it gives seconds of asystole, which softens an aneurysm during clipping.",
         "adult": [
             {"for": "Paroxysmal supraventricular tachycardia", "routes": [
                 {"route": "Rapid IV bolus", "lines": ["6 mg followed at once by a saline flush", "If no response in 1 to 2 minutes, 12 mg; may repeat 12 mg once", "Use smaller doses (about 3 mg) through a central line"]},
@@ -180,23 +335,52 @@ DETAIL = {
         "paeds_note": "",
         "renal": ["No dose change is needed"],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Endogenous compound; used for SVT in pregnancy when needed"],
-        "lactation": ["Very short half-life; no special precautions"],
-        "moa": "Activates A1 receptors in the AV node, briefly blocking conduction, and A2A receptors on vessels, causing vasodilation. Cleared from blood within seconds.",
+        "pregnancy": [
+            "The body makes it naturally. It is used for SVT in pregnancy when needed.",
+        ],
+        "lactation": [
+            "Its half-life is very short, so no special precautions are needed.",
+        ],
+        "moa": "It activates A1 receptors in the AV node, which briefly blocks conduction, and A2A receptors on vessels, which dilates them. Blood clears it within seconds.",
         "adverse": {
-            "common": ["Flushing, chest tightness, dyspnoea", "Headache, light-headedness", "Brief sense of impending doom"],
-            "serious": ["Prolonged asystole or heart block", "Bronchospasm", "Atrial fibrillation or ventricular arrhythmia"],
+            "common": [
+                "Flushing, chest tightness and breathlessness are common.",
+                "Headache and light-headedness may occur.",
+                "Patients may briefly feel that they are about to die, so warn them.",
+            ],
+            "serious": [
+                "Asystole or heart block can be prolonged.",
+                "Bronchospasm can occur.",
+                "Atrial fibrillation or a ventricular arrhythmia can occur.",
+            ],
         },
-        "interactions": ["Dipyridamole: greatly enhances effect", "Theophylline and caffeine: block effect", "Carbamazepine: more heart block"],
-        "contra": ["Second- or third-degree AV block or sick sinus syndrome without a pacemaker", "Hypersensitivity"],
-        "cautions": ["Asthma or COPD with bronchospasm", "Heart transplant recipients are very sensitive"],
+        "interactions": [
+            "Dipyridamole greatly strengthens its effect.",
+            "Theophylline and caffeine block its effect.",
+            "Carbamazepine adds to heart block.",
+        ],
+        "contra": [
+            "Do not give it in second- or third-degree AV block or sick sinus syndrome without a pacemaker.",
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Take care in asthma or COPD with bronchospasm.",
+            "Heart transplant recipients are very sensitive to it.",
+        ],
         "boxed": [],
-        "admin": ["Give as fast as possible into a large vein, then flush with 20 mL saline", "Record a rhythm strip during the dose"],
-        "monitor": ["Continuous ECG", "Blood pressure", "Defibrillator and pacing ready"],
+        "admin": [
+            "Give it as fast as possible into a large vein, then flush with 20 mL of saline.",
+            "Record a rhythm strip during the dose.",
+        ],
+        "monitor": [
+            "Monitor the ECG continuously.",
+            "Check blood pressure.",
+            "Have a defibrillator and pacing ready.",
+        ],
         "refs": ["r4_adenosine", "p4_guinn2011"],
     },
     "papaverine": {
-        "summary": "Direct smooth muscle relaxant. Neurosurgeons apply it topically to cerebral arteries in spasm during surgery; intra-arterial use for vasospasm after SAH has largely given way to calcium channel blockers.",
+        "summary": "Papaverine relaxes smooth muscle directly. Neurosurgeons apply it to cerebral arteries in spasm during surgery. Intra-arterial use for vasospasm after SAH has largely given way to calcium channel blockers.",
         "adult": [
             {"for": "Arterial spasm (label)", "routes": [
                 {"route": "IV (slow) or IM", "lines": ["30 to 120 mg, repeated every 3 hours as needed", "Inject IV over 1 to 2 minutes"]},
@@ -211,25 +395,51 @@ DETAIL = {
         "paeds": [],
         "paeds_note": "No established paediatric dose.",
         "renal": ["There is no specific guidance"],
-        "hepatic": ["Use with caution; can cause hepatic hypersensitivity"],
-        "pregnancy": ["Safety has not been established"],
+        "hepatic": [
+            "It can cause hypersensitivity in the liver, so use it with caution.",
+        ],
+        "pregnancy": [
+            "Its safety has not been established.",
+        ],
         "lactation": ["There are no data, so avoid it unless it is needed"],
-        "moa": "Inhibits phosphodiesterase in smooth muscle, raising cyclic AMP and GMP, so arteries dilate directly. The effect lasts only hours.",
+        "moa": "It inhibits phosphodiesterase in smooth muscle, which raises cyclic AMP and GMP, so arteries dilate directly. The effect lasts only hours.",
         "adverse": {
-            "common": ["Flushing, sweating, nausea", "Hypotension"],
-            "serious": ["Arrhythmia with rapid IV injection", "Hepatic hypersensitivity with jaundice", "After intra-arterial use: raised ICP, seizures, mydriasis, visual loss, brainstem depression"],
+            "common": [
+                "Flushing, sweating and nausea may occur.",
+                "Blood pressure may fall.",
+            ],
+            "serious": [
+                "A rapid IV injection can cause arrhythmia.",
+                "Hypersensitivity in the liver can cause jaundice.",
+                "Intra-arterial use can raise ICP and cause seizures, mydriasis, visual loss and brainstem depression.",
+            ],
         },
-        "interactions": ["Levodopa: effect may be reduced", "Antihypertensives: more hypotension"],
-        "contra": ["Complete AV block (IV use)", "Hypersensitivity"],
-        "cautions": ["Glaucoma", "Recent myocardial infarction or conduction disease"],
+        "interactions": [
+            "It may reduce the effect of levodopa.",
+            "Antihypertensives add to hypotension.",
+        ],
+        "contra": [
+            "Do not give it IV in complete AV block.",
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Take care in glaucoma.",
+            "Take care after a recent myocardial infarction and in conduction disease.",
+        ],
         "boxed": [],
-        "admin": ["Do not mix with lactated Ringer's (precipitates)", "Inject IV slowly"],
-        "monitor": ["Blood pressure and ECG", "ICP and neurological state during intra-arterial use"],
+        "admin": [
+            "Do not mix it with lactated Ringer's, because it precipitates.",
+            "Inject it IV slowly.",
+        ],
+        "monitor": [
+            "Monitor blood pressure and ECG.",
+            "Monitor ICP and neurological state during intra-arterial use.",
+        ],
         "refs": ["r4_papaverine", "aha_sah"],
         "check": ["Intra-arterial and topical regimens are practice from case series, not the label"],
     },
     "tirofiban": {
-        "summary": "Short-acting IV glycoprotein IIb/IIIa platelet blocker. Licensed for acute coronary syndrome; used off-label as rescue for thrombus during neurointervention.",
+        "summary": "Tirofiban is a short-acting IV blocker of platelet glycoprotein IIb/IIIa. It is licensed for acute coronary syndrome, and used off-label as rescue for thrombus during neurointervention.",
         "adult": [
             {"for": "Non-ST-elevation acute coronary syndrome (label)", "routes": [
                 {"route": "IV", "lines": ["25 mcg/kg over 5 minutes or less", "Then 0.15 mcg/kg/min for up to 18 hours"]},
@@ -240,26 +450,56 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Not established in children.",
-        "renal": ["Creatinine clearance 60 mL/min or less: keep the bolus, halve the infusion to 0.075 mcg/kg/min", "Haemodialysis removes it"],
+        "renal": [
+            "Creatinine clearance 60 mL/min or less: keep the bolus, halve the infusion to 0.075 mcg/kg/min",
+            "Haemodialysis removes it.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Limited human data; use only if needed"],
-        "lactation": ["No data; avoid breastfeeding during infusion"],
-        "moa": "Blocks the platelet glycoprotein IIb/IIIa receptor so fibrinogen cannot link platelets, stopping aggregation whatever the trigger. The block reverses within hours of stopping.",
+        "pregnancy": [
+            "Human data are limited, so use it only if needed.",
+        ],
+        "lactation": [
+            "There are no data. Avoid breastfeeding during the infusion.",
+        ],
+        "moa": "It blocks the platelet glycoprotein IIb/IIIa receptor, so fibrinogen cannot link platelets and aggregation stops whatever the trigger. The block reverses within hours of stopping.",
         "adverse": {
-            "common": ["Minor bleeding at access sites", "Bradycardia, dizziness"],
-            "serious": ["Major and intracranial bleeding", "Acute profound thrombocytopenia"],
+            "common": [
+                "Access sites may bleed slightly.",
+                "Bradycardia and dizziness may occur.",
+            ],
+            "serious": [
+                "Major and intracranial bleeding can occur.",
+                "Platelets can fall suddenly and severely.",
+            ],
         },
-        "interactions": ["Heparin, antiplatelets, thrombolytics and anticoagulants: more bleeding"],
-        "contra": ["Active bleeding or bleeding diathesis", "Major surgery or severe trauma in the past month", "Thrombocytopenia with previous glycoprotein IIb/IIIa exposure", "Hypersensitivity"],
-        "cautions": ["Recent stroke or intracranial haemorrhage", "Severe uncontrolled hypertension"],
+        "interactions": [
+            "Heparin, antiplatelets, thrombolytics and anticoagulants add to bleeding.",
+        ],
+        "contra": [
+            "Do not give it during active bleeding or in a patient with a bleeding tendency.",
+            "Do not give it within a month of major surgery or severe trauma.",
+            "Do not give it if a glycoprotein IIb/IIIa blocker has caused thrombocytopenia before.",
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Take care after a recent stroke or intracranial haemorrhage.",
+            "Take care in severe uncontrolled hypertension.",
+        ],
         "boxed": [],
-        "admin": ["Use the premixed bag; calculate by weight", "Bolus from the infusion bag or vial, not by mixing"],
-        "monitor": ["Platelet count within 6 hours and daily", "Haemoglobin", "ACT or aPTT with heparin"],
+        "admin": [
+            "Use the premixed bag, and calculate the dose by weight.",
+            "Give the bolus from the infusion bag or vial, not by mixing.",
+        ],
+        "monitor": [
+            "Check the platelet count within 6 hours and every day.",
+            "Check haemoglobin.",
+            "With heparin check the ACT or aPTT.",
+        ],
         "refs": ["r4_aggrastat", "ismp_high"],
         "check": ["Neurointerventional use rests on case series and Asian trials; doses vary"],
     },
     "sufentanil": {
-        "summary": "Potent short-acting opioid used intravenously in balanced anaesthesia and TIVA, including neuroanaesthesia, and epidurally in labour.",
+        "summary": "Sufentanil is a potent short-acting opioid used IV in balanced and total IV anaesthesia, including neuroanaesthesia, and by the epidural route in labour.",
         "adult": [
             {"for": "Analgesic adjunct in balanced anaesthesia", "routes": [
                 {"route": "IV", "lines": ["1 to 2 mcg/kg at induction", "10 to 25 mcg increments as needed"]},
@@ -278,25 +518,58 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No dose change is needed. Titrate to effect"],
-        "hepatic": ["Clearance falls in severe impairment: titrate carefully"],
-        "pregnancy": ["Neonatal respiratory depression after labour use; have naloxone ready"],
-        "lactation": ["Small amounts pass into milk; a single perioperative dose is acceptable"],
-        "moa": "Strong mu-opioid agonist about 5 to 10 times as potent as fentanyl. Highly lipid soluble, so it acts within minutes and, after infusions of a few hours, wears off faster than fentanyl.",
+        "hepatic": [
+            "Clearance falls in severe impairment, so titrate carefully.",
+        ],
+        "pregnancy": [
+            "It can depress the newborn's breathing after use in labour, so have naloxone ready.",
+        ],
+        "lactation": [
+            "Small amounts pass into milk. A single dose around surgery is acceptable.",
+        ],
+        "moa": "It is a strong mu-opioid agonist, about 5 to 10 times as potent as fentanyl. It is very fat-soluble, so it acts within minutes. After infusions of a few hours it wears off faster than fentanyl.",
         "adverse": {
-            "common": ["Respiratory depression", "Nausea and vomiting", "Bradycardia and hypotension", "Pruritus"],
-            "serious": ["Apnoea", "Chest wall rigidity with large rapid doses", "Serotonin syndrome with serotonergic drugs"],
+            "common": [
+                "Respiratory depression is common.",
+                "Nausea and vomiting may occur.",
+                "Bradycardia and hypotension may occur.",
+                "The skin may itch.",
+            ],
+            "serious": [
+                "Apnoea can occur.",
+                "The chest wall can become rigid with large, rapid doses.",
+                "Serotonin syndrome can occur with serotonergic drugs.",
+            ],
         },
-        "interactions": ["CYP3A4 inhibitors raise levels", "Benzodiazepines and other depressants: profound respiratory depression", "MAO inhibitors and serotonergic drugs"],
-        "contra": ["Hypersensitivity", "Use without airway support and monitoring"],
-        "cautions": ["Raised ICP with spontaneous breathing (hypercapnia)", "Elderly and obese patients"],
-        "boxed": ["Life-threatening respiratory depression; risks with CYP3A4 inhibitors and with benzodiazepines; addiction and misuse"],
-        "admin": ["Dosed in micrograms; label syringes clearly", "Give rapid boluses slowly to reduce rigidity"],
-        "monitor": ["Respiratory rate, SpO2 and end-tidal CO2", "Heart rate and blood pressure"],
+        "interactions": [
+            "CYP3A4 inhibitors raise its level.",
+            "Benzodiazepines and other depressants can cause profound respiratory depression with it.",
+            "Take care with MAO inhibitors and serotonergic drugs.",
+        ],
+        "contra": [
+            "Do not give it to a patient with hypersensitivity to it.",
+            "Do not use it without airway support and monitoring.",
+        ],
+        "cautions": [
+            "When ICP is raised and the patient breathes unaided, a rising CO2 raises it further.",
+            "Take care in older and obese patients.",
+        ],
+        "boxed": [
+            "It can cause life-threatening respiratory depression. CYP3A4 inhibitors and benzodiazepines add to the danger. It can also lead to addiction and misuse.",
+        ],
+        "admin": [
+            "It is dosed in micrograms, so label the syringes clearly.",
+            "Give bolus doses slowly to reduce rigidity.",
+        ],
+        "monitor": [
+            "Monitor respiratory rate, SpO2 and end-tidal CO2.",
+            "Check heart rate and blood pressure.",
+        ],
         "refs": ["r4_sufenta", "ismp_high", "d11_lactmed"],
         "check": ["Infusion rates are common practice, not from the label"],
     },
     "eculizumab": {
-        "summary": "Complement C5 inhibitor given by IV infusion for refractory AChR-antibody-positive generalised myasthenia gravis and AQP4-positive NMOSD. It carries a serious risk of meningococcal infection.",
+        "summary": "Eculizumab is a complement C5 inhibitor given by IV infusion. It treats refractory AChR-antibody-positive generalised myasthenia gravis and AQP4-positive NMOSD. It carries a serious risk of meningococcal infection.",
         "adult": [
             {"for": "Generalised myasthenia gravis and NMOSD", "routes": [
                 {"route": "IV infusion", "lines": ["900 mg weekly for 4 weeks", "1200 mg in week 5", "Then 1200 mg every 2 weeks"]},
@@ -313,23 +586,50 @@ DETAIL = {
         "paeds_note": "",
         "renal": ["No dose change is needed"],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Human IgG crosses the placenta; use only if clearly needed"],
-        "lactation": ["Very little is likely to reach the infant; usually acceptable"],
-        "moa": "Binds complement protein C5 and stops it splitting into C5a and C5b, so the membrane attack complex cannot form and damage the neuromuscular junction or astrocytes.",
+        "pregnancy": [
+            "Human IgG crosses the placenta, so use it only if it is clearly needed.",
+        ],
+        "lactation": [
+            "Very little is likely to reach the infant, and it is usually acceptable.",
+        ],
+        "moa": "It binds complement protein C5 and stops it splitting into C5a and C5b. The membrane attack complex then cannot form and damage the neuromuscular junction or astrocytes.",
         "adverse": {
-            "common": ["Headache", "Upper respiratory and urinary infections", "Nausea, diarrhoea"],
-            "serious": ["Meningococcal sepsis and meningitis", "Disseminated gonococcal infection", "Infusion reactions"],
+            "common": [
+                "Headache is common.",
+                "Upper respiratory and urinary infections may occur.",
+                "Nausea and diarrhoea may occur.",
+            ],
+            "serious": [
+                "Meningococcal sepsis and meningitis can occur.",
+                "Disseminated gonococcal infection can occur.",
+                "Infusion reactions can occur.",
+            ],
         },
-        "interactions": ["Plasma exchange and IVIg lower levels"],
-        "contra": ["Unresolved meningococcal infection", "Not vaccinated against meningococcus, unless delay is riskier"],
-        "cautions": ["Any active systemic infection"],
-        "boxed": ["Life-threatening and fatal meningococcal infections: vaccinate at least 2 weeks before the first dose and watch for early signs"],
-        "admin": ["Dilute to 5 mg/mL and infuse over 35 minutes in adults", "Observe for an hour after the infusion"],
-        "monitor": ["Fever, headache, neck stiffness or rash: treat as meningococcal infection", "Myasthenia symptoms if doses are delayed or stopped"],
+        "interactions": [
+            "Plasma exchange and IVIg lower its level.",
+        ],
+        "contra": [
+            "Do not give it in unresolved meningococcal infection.",
+            "Do not give it to a patient who is not vaccinated against meningococcus, unless delay is riskier.",
+        ],
+        "cautions": [
+            "Take care in any active systemic infection.",
+        ],
+        "boxed": [
+            "Life-threatening and fatal meningococcal infections have occurred. Vaccinate at least 2 weeks before the first dose, and watch for early signs.",
+        ],
+        "admin": [
+            "Dilute it to 5 mg/mL and infuse it over 35 minutes in adults.",
+            "Observe the patient for an hour after the infusion.",
+        ],
+        "monitor": [
+            "Treat fever, headache, neck stiffness or a rash as meningococcal infection.",
+            "Watch myasthenia symptoms if doses are delayed or stopped.",
+        ],
         "refs": ["r4_soliris", "mg_consensus", "d11_lactmed"],
     },
     "tacrolimus": {
-        "summary": "Calcineurin inhibitor used to prevent transplant rejection and, off-label outside Japan, as a steroid-sparing drug in myasthenia gravis. It is a classic cause of PRES and tremor.",
+        "summary": "Tacrolimus is a calcineurin inhibitor that prevents transplant rejection. It also spares steroids in myasthenia gravis, which is off-label outside Japan. It is a classic cause of PRES and tremor.",
         "adult": [
             {"for": "Myasthenia gravis (off-label outside Japan)", "routes": [
                 {"route": "Oral", "lines": ["About 3 mg once daily, or 0.1 mg/kg/day in two doses", "Adjust to trough level and response"]},
@@ -344,26 +644,64 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change for kinetics, but it is nephrotoxic: reduce or stop if creatinine rises"],
-        "hepatic": ["Severe impairment raises levels: lower doses and closer trough monitoring"],
-        "pregnancy": ["Used in transplant pregnancies when needed; risk of preterm birth and neonatal hyperkalaemia"],
-        "lactation": ["Passes into milk in small amounts; many transplant units allow breastfeeding with infant monitoring"],
-        "moa": "Binds FKBP-12 inside T cells; the complex blocks calcineurin, so the transcription factor NFAT is not activated and interleukin-2 is not made, halting T-cell activation.",
+        "renal": [
+            "Clearance does not change, but it harms the kidney. Reduce or stop it if creatinine rises.",
+        ],
+        "hepatic": [
+            "Severe impairment raises levels. Give lower doses and check troughs more closely.",
+        ],
+        "pregnancy": [
+            "It is used in transplant pregnancies when needed. Preterm birth and high potassium in the newborn can occur.",
+        ],
+        "lactation": [
+            "Small amounts pass into milk. Many transplant units allow breastfeeding and monitor the infant.",
+        ],
+        "moa": "It binds FKBP-12 inside T cells, and together they block calcineurin. The transcription factor NFAT is then not activated and interleukin-2 is not made, which stops T-cell activation.",
         "adverse": {
-            "common": ["Tremor and headache", "Hypertension", "Hyperglycaemia", "Diarrhoea", "Hyperkalaemia and hypomagnesaemia"],
-            "serious": ["Nephrotoxicity", "Posterior reversible encephalopathy syndrome and seizures", "Serious infections and lymphoma", "QT prolongation"],
+            "common": [
+                "Tremor and headache are common.",
+                "Blood pressure may rise.",
+                "Blood glucose may rise.",
+                "Diarrhoea may occur.",
+                "Potassium may rise and magnesium may fall.",
+            ],
+            "serious": [
+                "The kidney can be injured.",
+                "Posterior reversible encephalopathy syndrome and seizures can occur.",
+                "Serious infections and lymphoma can occur.",
+                "The QT interval can lengthen.",
+            ],
         },
-        "interactions": ["Azoles, macrolides, diltiazem and grapefruit raise levels", "Rifampicin, carbamazepine, phenytoin and phenobarbital lower levels", "Nephrotoxic drugs and potassium-sparing diuretics"],
-        "contra": ["Hypersensitivity to tacrolimus; IV product with castor oil derivative sensitivity"],
-        "cautions": ["Long QT", "Diabetes", "Existing kidney disease"],
-        "boxed": ["Malignancies and serious infections; prescribe only with experience in immunosuppression"],
-        "admin": ["Take at the same times each day, consistently with or without food", "Do not substitute brands or formulations without monitoring"],
-        "monitor": ["Trough levels", "Creatinine, potassium, magnesium, glucose", "Blood pressure"],
+        "interactions": [
+            "Azoles, macrolides, diltiazem and grapefruit raise its level.",
+            "Rifampicin, carbamazepine, phenytoin and phenobarbital lower its level.",
+            "Take care with other nephrotoxic drugs, which add to kidney injury, and with potassium-sparing diuretics, which raise potassium.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to tacrolimus. Do not give the IV product to a patient sensitive to castor oil derivatives.",
+        ],
+        "cautions": [
+            "Take care in long QT.",
+            "Take care in diabetes.",
+            "Take care in existing kidney disease.",
+        ],
+        "boxed": [
+            "It can cause malignancies and serious infections. Prescribe it only with experience in immunosuppression.",
+        ],
+        "admin": [
+            "Take it at the same times each day, always with or always without food.",
+            "Do not change brand or formulation without monitoring.",
+        ],
+        "monitor": [
+            "Check trough levels.",
+            "Check creatinine, potassium, magnesium and glucose.",
+            "Check blood pressure.",
+        ],
         "refs": ["r4_prograf", "mg_consensus", "d11_lactmed"],
         "check": ["The myasthenia gravis dose is from Japanese practice and published series, not a US label"],
     },
     "amifampridine": {
-        "summary": "Potassium channel blocker that increases acetylcholine release. It is the symptomatic treatment of Lambert-Eaton myasthenic syndrome.",
+        "summary": "Amifampridine is a potassium channel blocker that increases acetylcholine release. It treats the symptoms of Lambert-Eaton myasthenic syndrome.",
         "adult": [
             {"for": "Lambert-Eaton myasthenic syndrome", "routes": [
                 {"route": "Oral", "lines": ["Start 15 to 30 mg daily in 3 to 4 doses", "Increase by 5 mg every 3 to 4 days", "Maximum 20 mg per dose and 100 mg per day"]},
@@ -375,26 +713,53 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Start at the lowest dose and titrate slowly"],
-        "hepatic": ["Start at the lowest dose and titrate slowly"],
+        "renal": [
+            "Start at the lowest dose and titrate slowly.",
+        ],
+        "hepatic": [
+            "Start at the lowest dose and titrate slowly.",
+        ],
         "pregnancy": ["Data are limited, so use it only if it is clearly needed"],
         "lactation": ["There are no data, so weigh the benefit against the risk"],
-        "moa": "Blocks presynaptic voltage-gated potassium channels, prolonging the action potential at the nerve terminal so more calcium enters through the remaining channels and more acetylcholine is released.",
+        "moa": "It blocks presynaptic voltage-gated potassium channels, which prolongs the action potential at the nerve terminal. More calcium then enters through the remaining channels, and more acetylcholine is released.",
         "adverse": {
-            "common": ["Perioral and limb tingling", "Upper respiratory infection", "Abdominal pain, nausea, diarrhoea", "Headache"],
-            "serious": ["Seizures", "Severe hypersensitivity"],
+            "common": [
+                "The lips, mouth and limbs may tingle.",
+                "Upper respiratory infection may occur.",
+                "Abdominal pain, nausea and diarrhoea may occur.",
+                "Headache may occur.",
+            ],
+            "serious": [
+                "Seizures can occur.",
+                "Severe hypersensitivity can occur.",
+            ],
         },
-        "interactions": ["Drugs that lower seizure threshold", "Cholinergic and anticholinergic drugs", "QT-prolonging drugs"],
-        "contra": ["History of seizures", "Hypersensitivity"],
-        "cautions": ["Slow NAT2 acetylators have higher levels", "Long QT"],
+        "interactions": [
+            "Drugs that lower the seizure threshold add to the risk of seizures.",
+            "Cholinergic and anticholinergic drugs interact with it.",
+            "Drugs that prolong the QT interval add to the risk.",
+        ],
+        "contra": [
+            "Do not give it to a patient who has had seizures.",
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Slow NAT2 acetylators have higher levels.",
+            "Take care in long QT.",
+        ],
         "boxed": [],
-        "admin": ["Can be taken with or without food; spread doses through the day"],
-        "monitor": ["Muscle strength and side effects", "ECG at baseline and periodically"],
+        "admin": [
+            "Take it with or without food, with the doses spread through the day.",
+        ],
+        "monitor": [
+            "Check muscle strength and side effects.",
+            "Check the ECG at baseline and periodically.",
+        ],
         "refs": ["r4_firdapse"],
         "check": ["Search for small cell lung cancer in LEMS is general teaching"],
     },
     "deflazacort": {
-        "summary": "Oral glucocorticoid licensed in the US for Duchenne muscular dystrophy from age 2. It slows loss of muscle strength.",
+        "summary": "Deflazacort is an oral glucocorticoid licensed in the US for Duchenne muscular dystrophy from age 2. It slows the loss of muscle strength.",
         "adult": [
             {"for": "Duchenne muscular dystrophy (older patients continuing treatment)", "routes": [
                 {"route": "Oral", "lines": ["0.9 mg/kg once daily"]},
@@ -407,24 +772,58 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No dose change is needed"],
-        "hepatic": ["No change in mild to moderate impairment; not studied in severe impairment"],
-        "pregnancy": ["Corticosteroids may affect the fetus; use only if needed"],
-        "lactation": ["Corticosteroids pass into milk; use the lowest dose"],
-        "moa": "Prodrug of an active glucocorticoid that binds the glucocorticoid receptor and dampens inflammation and muscle fibre damage in dystrophic muscle. About 6 mg is equivalent to 5 mg prednisolone.",
+        "hepatic": [
+            "No change is needed in mild to moderate impairment. Severe impairment has not been studied.",
+        ],
+        "pregnancy": [
+            "Corticosteroids may affect the fetus, so use it only if needed.",
+        ],
+        "lactation": [
+            "Corticosteroids pass into milk, so use the lowest dose.",
+        ],
+        "moa": "It is a prodrug. The active glucocorticoid binds its receptor and dampens inflammation and fibre damage in dystrophic muscle. About 6 mg is equivalent to 5 mg of prednisolone.",
         "adverse": {
-            "common": ["Cushingoid appearance and weight gain", "Irritability and behaviour change", "Hirsutism, erythema", "Frequent urination"],
-            "serious": ["Adrenal suppression", "Cataract", "Osteoporosis and vertebral fractures", "Growth suppression", "Serious skin reactions (rare)"],
+            "common": [
+                "Weight increases and the face becomes Cushingoid.",
+                "The child may be irritable or behave differently.",
+                "Hair growth and redness of the skin may increase.",
+                "Patients pass urine often.",
+            ],
+            "serious": [
+                "The adrenal glands can be suppressed.",
+                "Cataract can form.",
+                "Osteoporosis and vertebral fractures can occur.",
+                "Growth can be suppressed.",
+                "Serious skin reactions are rare.",
+            ],
         },
-        "interactions": ["Strong or moderate CYP3A4 inhibitors: give one third of the dose", "Strong or moderate inducers: avoid", "Live vaccines"],
-        "contra": ["Hypersensitivity"],
-        "cautions": ["Infections", "Diabetes", "Behaviour problems"],
+        "interactions": [
+            "With strong or moderate CYP3A4 inhibitors give one third of the dose.",
+            "Avoid strong or moderate enzyme inducers.",
+            "Avoid live vaccines during treatment.",
+        ],
+        "contra": [
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Take care in infection.",
+            "Take care in diabetes.",
+            "Take care in a child with behaviour problems.",
+        ],
         "boxed": [],
-        "admin": ["Give once daily with or without food; tablets can be crushed into applesauce"],
-        "monitor": ["Height, weight and blood pressure", "Glucose", "Eye checks for cataract", "Bone health"],
+        "admin": [
+            "Give it once daily with or without food. Tablets can be crushed into applesauce.",
+        ],
+        "monitor": [
+            "Follow height, weight and blood pressure.",
+            "Check glucose.",
+            "Have the eyes checked for cataract.",
+            "Check bone health.",
+        ],
         "refs": ["r4_emflaza", "r4_birnkrant2018"],
     },
     "corticotropin": {
-        "summary": "ACTH preparation given by injection. Its main neuro use is infantile spasms; tetracosactide depot is the form used outside the US.",
+        "summary": "Corticotropin (ACTH) is given by injection. Its main use in neurology is infantile spasms. Outside the US the form used is tetracosactide depot.",
         "adult": [
             {"for": "MS relapse (US label)", "routes": [
                 {"route": "IM or SC", "lines": ["80 to 120 units daily for 2 to 3 weeks"]},
@@ -436,26 +835,65 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No specific guidance; watch fluid and sodium retention"],
+        "renal": [
+            "There is no specific guidance. Watch for fluid and sodium retention.",
+        ],
         "hepatic": ["There is no specific guidance"],
-        "pregnancy": ["Can harm the fetus in animal studies; use only if clearly needed"],
-        "lactation": ["Unknown; weigh benefit against risk"],
-        "moa": "Stimulates the adrenal cortex to make cortisol, corticosterone and androgens, and may act directly on brain melanocortin receptors, which may explain its effect on spasms.",
+        "pregnancy": [
+            "It can harm the fetus in animal studies, so use it only if it is clearly needed.",
+        ],
+        "lactation": [
+            "It is not known whether it enters milk. Weigh the benefit against the risk.",
+        ],
+        "moa": "It stimulates the adrenal cortex to make cortisol, corticosterone and androgens. It may also act directly on melanocortin receptors in the brain, which may explain its effect on spasms.",
         "adverse": {
-            "common": ["Irritability and sleep disturbance", "Hypertension", "Weight gain and Cushingoid appearance", "Hyperglycaemia"],
-            "serious": ["Serious infection", "Hypokalaemia", "Cardiac hypertrophy in infants", "Adrenal suppression", "GI bleeding"],
+            "common": [
+                "The child may be irritable and sleep badly.",
+                "Blood pressure may rise.",
+                "Weight increases and the face becomes Cushingoid.",
+                "Glucose may rise.",
+            ],
+            "serious": [
+                "Serious infection can occur.",
+                "Potassium can fall.",
+                "The heart muscle can thicken in infants.",
+                "The adrenal glands can be suppressed.",
+                "Gastrointestinal bleeding can occur.",
+            ],
         },
-        "interactions": ["Live vaccines", "Antidiabetic drugs", "Diuretics (hypokalaemia)"],
-        "contra": ["IV use", "Scleroderma, osteoporosis, systemic fungal infection, ocular herpes simplex", "Recent surgery, peptic ulcer, heart failure, uncontrolled hypertension",
-                   "Primary adrenal insufficiency or overactivity", "Suspected congenital infection in infants", "Porcine protein sensitivity (Acthar)"],
-        "cautions": ["Diabetes", "Psychiatric illness", "Hypothyroidism"],
+        "interactions": [
+            "Avoid live vaccines during treatment.",
+            "It raises glucose, so antidiabetic drugs may need adjusting.",
+            "Diuretics add to hypokalaemia.",
+        ],
+        "contra": [
+            "Never give it IV.",
+            "Do not give it in scleroderma, osteoporosis, systemic fungal infection or ocular herpes simplex.",
+            "Do not give it after recent surgery, or in peptic ulcer, heart failure or uncontrolled hypertension.",
+            "Do not give it in primary adrenal insufficiency or overactivity.",
+            "Do not give it to an infant with suspected congenital infection.",
+            "Do not give Acthar in sensitivity to porcine protein.",
+        ],
+        "cautions": [
+            "Take care in diabetes.",
+            "Take care in psychiatric illness.",
+            "Take care in hypothyroidism.",
+        ],
         "boxed": [],
-        "admin": ["Warm the gel to room temperature before injecting", "Never give intravenously"],
-        "monitor": ["Blood pressure, glucose and electrolytes", "Weight", "Infection signs", "EEG response in infantile spasms"],
+        "admin": [
+            "Warm the gel to room temperature before injecting it.",
+            "Never give it intravenously.",
+        ],
+        "monitor": [
+            "Check blood pressure, glucose and electrolytes.",
+            "Follow weight.",
+            "Look for signs of infection.",
+            "In infantile spasms follow the EEG response.",
+        ],
         "refs": ["r4_acthar", "p4_iciss"],
     },
     "apomorphine": {
-        "summary": "Injectable dopamine agonist that rescues 'off' periods in advanced Parkinson's disease within minutes; also given as a continuous subcutaneous infusion.",
+        "summary": "Apomorphine is an injected dopamine agonist that rescues 'off' periods in advanced Parkinson's disease within minutes. It is also given as a continuous subcutaneous infusion.",
         "adult": [
             {"for": "'Off' episodes in Parkinson's disease", "routes": [
                 {"route": "SC injection (pen)", "lines": ["Test dose 2 mg under supervision with lying and standing BP", "Increase by 1 mg steps; usual 3 to 6 mg per dose", "Maximum 6 mg per dose and 20 mg per day (US label)"]},
@@ -466,26 +904,63 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Not used in children.",
-        "renal": ["Mild to moderate impairment: start with 1 mg test dose (US label)"],
-        "hepatic": ["Mild to moderate impairment: use with caution; higher exposure"],
-        "pregnancy": ["Data are limited, so avoid it unless it is needed"],
-        "lactation": ["Unknown; may suppress prolactin and milk supply"],
-        "moa": "Stimulates D1 and D2 receptors directly, bypassing the failing nigrostriatal neurones. Given subcutaneously it acts in about 10 minutes and lasts about an hour.",
+        "renal": [
+            "In mild to moderate impairment start with a 1 mg test dose (US label).",
+        ],
+        "hepatic": [
+            "In mild to moderate impairment exposure is higher, so use it with caution.",
+        ],
+        "pregnancy": [
+            "Data are limited, so avoid it unless it is needed.",
+        ],
+        "lactation": [
+            "It is not known whether it enters milk. It may suppress prolactin and the milk supply.",
+        ],
+        "moa": "It stimulates D1 and D2 receptors directly and so bypasses the failing nigrostriatal neurones. Given subcutaneously it acts in about 10 minutes and lasts about an hour.",
         "adverse": {
-            "common": ["Nausea and vomiting", "Yawning, somnolence", "Dizziness and orthostatic hypotension", "Injection-site nodules", "Dyskinesia"],
-            "serious": ["Profound hypotension with 5-HT3 antagonists", "Sudden sleep attacks", "Hallucinations and impulse control disorders", "QT prolongation", "Haemolytic anaemia with infusion"],
+            "common": [
+                "Nausea and vomiting are common.",
+                "Yawning and sleepiness may occur.",
+                "Dizziness and a fall in blood pressure on standing may occur.",
+                "Nodules may form at the injection site.",
+                "Dyskinesia may occur.",
+            ],
+            "serious": [
+                "Blood pressure can fall profoundly with 5-HT3 antagonists.",
+                "Sudden sleep attacks can occur.",
+                "Hallucinations and impulse control disorders can occur.",
+                "The QT interval can lengthen.",
+                "Haemolytic anaemia can occur with infusion.",
+            ],
         },
-        "interactions": ["5-HT3 antagonists (ondansetron and others): contraindicated", "Antihypertensives and nitrates", "Dopamine antagonists reduce its effect"],
-        "contra": ["Concomitant 5-HT3 antagonists", "Hypersensitivity, including to sulfite"],
-        "cautions": ["Heart disease and long QT", "Psychosis or dementia"],
+        "interactions": [
+            "Ondansetron and other 5-HT3 antagonists are contraindicated.",
+            "Antihypertensives and nitrates add to the fall in blood pressure.",
+            "Dopamine antagonists reduce its effect.",
+        ],
+        "contra": [
+            "Do not give it with a 5-HT3 antagonist.",
+            "Do not give it to a patient with hypersensitivity to it or to sulfite.",
+        ],
+        "cautions": [
+            "Take care in heart disease and long QT.",
+            "Take care in psychosis or dementia.",
+        ],
         "boxed": [],
-        "admin": ["Rotate injection sites", "Start an antiemetic that is not a dopamine antagonist before the first doses"],
-        "monitor": ["Lying and standing blood pressure", "ECG", "Blood count and Coombs test on long-term infusion"],
+        "admin": [
+            "Rotate the injection sites.",
+            "Before the first doses start an antiemetic that is not a dopamine antagonist.",
+        ],
+        "monitor": [
+            "Check blood pressure lying and standing.",
+            "Check the ECG.",
+            "On a long-term infusion check the blood count and Coombs test.",
+        ],
         "refs": ["r4_apokyn", "nm_nice_ng71"],
         "check": ["Infusion starting rates are UK practice, not from the US label"],
     },
     "primidone": {
-        "summary": "Older barbiturate antiseizure drug, metabolised partly to phenobarbital. Now used mainly, at low doses, for essential tremor.",
+        "summary": "Primidone is an older barbiturate antiseizure drug that is partly metabolised to phenobarbital. It is now used mainly at low doses for essential tremor.",
         "adult": [
             {"for": "Focal and generalised tonic-clonic seizures", "routes": [
                 {"route": "Oral", "lines": ["Days 1 to 3: 100 to 125 mg at bedtime", "Days 4 to 6: twice daily; days 7 to 9: three times daily", "Maintenance 250 mg three to four times daily; maximum 2 g/day"]},
@@ -500,25 +975,60 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Phenobarbital accumulates: reduce dose or lengthen the interval in impairment"],
-        "hepatic": ["Use with caution; can precipitate encephalopathy in severe disease"],
-        "pregnancy": ["Raised risk of malformations; neonatal bleeding and withdrawal. Folic acid before conception and vitamin K for the newborn"],
-        "lactation": ["Passes into milk; watch the infant for sedation and poor feeding"],
+        "renal": [
+            "Phenobarbital accumulates, so reduce the dose or lengthen the interval in impairment.",
+        ],
+        "hepatic": [
+            "Use it with caution. It can bring on encephalopathy in severe disease.",
+        ],
+        "pregnancy": [
+            "It raises the risk of malformations, and the newborn can have bleeding and withdrawal. Give folic acid before conception and vitamin K to the newborn.",
+        ],
+        "lactation": [
+            "It passes into milk. Watch the infant for sedation and poor feeding.",
+        ],
         "moa": "Primidone and its metabolites phenobarbital and phenylethylmalonamide reduce neuronal excitability; phenobarbital prolongs GABA-A channel opening. The mechanism in tremor is unclear.",
         "adverse": {
-            "common": ["Sedation, dizziness, ataxia", "Nausea", "First-dose acute toxic reaction"],
-            "serious": ["Megaloblastic anaemia", "Osteomalacia", "Suicidal thoughts", "Serious skin reactions", "Withdrawal seizures"],
+            "common": [
+                "Sedation, dizziness and ataxia are common.",
+                "Nausea may occur.",
+                "The first dose can cause an acute toxic reaction.",
+            ],
+            "serious": [
+                "Megaloblastic anaemia can occur.",
+                "Long use can cause osteomalacia.",
+                "Suicidal thoughts can occur.",
+                "Serious skin reactions can occur.",
+                "Stopping it can cause withdrawal seizures.",
+            ],
         },
-        "interactions": ["Enzyme inducer: lowers contraceptives, warfarin, DOACs, steroids and other antiseizure drugs", "Valproate and phenytoin raise phenobarbital", "Alcohol and CNS depressants"],
-        "contra": ["Porphyria", "Hypersensitivity to phenobarbital"],
-        "cautions": ["Respiratory disease", "Depression", "Older patients (falls)"],
+        "interactions": [
+            "It induces enzymes, so it lowers the levels of contraceptives, warfarin, DOACs, steroids and other antiseizure drugs.",
+            "Valproate and phenytoin raise the phenobarbital level.",
+            "Alcohol and other CNS depressants add to the sedation.",
+        ],
+        "contra": [
+            "Do not give it in porphyria.",
+            "Do not give it after hypersensitivity to phenobarbital.",
+        ],
+        "cautions": [
+            "Take care in respiratory disease and in depression.",
+            "Older patients are prone to falls.",
+        ],
         "boxed": [],
-        "admin": ["Start at bedtime", "Do not stop suddenly"],
-        "monitor": ["Primidone and phenobarbital levels when needed", "Blood count", "Mood"],
+        "admin": [
+            "Start it at bedtime.",
+            "Do not stop it suddenly.",
+        ],
+        "monitor": [
+            "Check primidone and phenobarbital levels when needed.",
+            "Check the blood count.",
+            "Ask about mood.",
+        ],
         "refs": ["r4_mysoline", "r4_zesiewicz2011", "d11_lactmed"],
     },
     "penicillamine": {
-        "summary": "Oral copper chelator used for Wilson disease, and for cystinuria. It has many immune side effects and can worsen neurological symptoms early in treatment.",
+        "summary": "Penicillamine is an oral copper chelator for Wilson disease, and also treats cystinuria. It has many immune side effects and can worsen neurological symptoms early in treatment.",
         "adult": [
             {"for": "Wilson disease", "routes": [
                 {"route": "Oral", "lines": ["Start 250 to 500 mg/day; increase by 250 mg every 4 to 7 days", "Target 1 to 1.5 g/day in 2 to 4 doses; maintenance about 750 to 1000 mg/day", "Maximum 2 g/day; give pyridoxine 25 to 50 mg daily"]},
@@ -530,26 +1040,62 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Avoid in significant kidney impairment; stop if proteinuria becomes heavy"],
-        "hepatic": ["No dose change; used in Wilson liver disease"],
-        "pregnancy": ["Continue in Wilson disease at the lowest effective dose (often reduced by 25 to 50% in the third trimester); otherwise contraindicated"],
-        "lactation": ["Not recommended by the manufacturer; guideline opinion varies"],
-        "moa": "Thiol group binds copper, forming a soluble complex excreted in urine; it may also induce metallothionein. It also binds cystine and alters immune function.",
+        "renal": [
+            "Avoid it in significant kidney impairment. Stop it if proteinuria becomes heavy.",
+        ],
+        "hepatic": [
+            "No dose change is needed, and it is used in Wilson liver disease.",
+        ],
+        "pregnancy": [
+            "In Wilson disease continue the lowest effective dose, often reduced by 25 to 50% in the third trimester. Otherwise it is contraindicated.",
+        ],
+        "lactation": [
+            "The manufacturer does not recommend it, and guidelines differ.",
+        ],
+        "moa": "Its thiol group binds copper and forms a soluble complex that is excreted in urine. It may also induce metallothionein. It also binds cystine and changes immune function.",
         "adverse": {
-            "common": ["Loss of taste", "Nausea, anorexia", "Rash and early hypersensitivity (fever, lymphadenopathy)"],
-            "serious": ["Aplastic anaemia, agranulocytosis, thrombocytopenia", "Proteinuria, nephrotic syndrome, Goodpasture syndrome", "Drug-induced myasthenia and lupus", "Pemphigus and elastosis perforans serpiginosa", "Early neurological worsening in Wilson disease"],
+            "common": [
+                "Taste may be lost.",
+                "Nausea and poor appetite may occur.",
+                "A rash and early hypersensitivity with fever and swollen lymph nodes may occur.",
+            ],
+            "serious": [
+                "Aplastic anaemia, agranulocytosis and thrombocytopenia can occur.",
+                "Proteinuria, nephrotic syndrome and Goodpasture syndrome can occur.",
+                "It can cause myasthenia and lupus.",
+                "Pemphigus and elastosis perforans serpiginosa can occur.",
+                "In Wilson disease neurological signs can worsen early.",
+            ],
         },
-        "interactions": ["Iron, zinc and antacids: separate by 2 hours", "Gold, antimalarials, cytotoxics: more marrow toxicity"],
-        "contra": ["Previous penicillamine-related aplastic anaemia or agranulocytosis", "Pregnancy, except Wilson disease and cystinuria", "Rheumatoid arthritis with kidney impairment"],
-        "cautions": ["Penicillin allergy (possible cross-reactivity)", "Neurological Wilson disease (start low)"],
-        "boxed": ["Physicians should be familiar with its toxicity; patients need close supervision"],
-        "admin": ["Take on an empty stomach, 1 hour before or 2 hours after food"],
-        "monitor": ["Blood count and urinalysis every 2 weeks for 6 months, then monthly", "24-hour urinary copper", "Liver function"],
+        "interactions": [
+            "Separate it from iron, zinc and antacids by 2 hours.",
+            "Gold, antimalarials and cytotoxics add to marrow toxicity.",
+        ],
+        "contra": [
+            "Do not give it after aplastic anaemia or agranulocytosis from penicillamine.",
+            "Do not give it in pregnancy, except in Wilson disease and cystinuria.",
+            "Do not give it in rheumatoid arthritis with kidney impairment.",
+        ],
+        "cautions": [
+            "In penicillin allergy the patient may react to it.",
+            "In neurological Wilson disease start low.",
+        ],
+        "boxed": [
+            "Prescribers should know its toxicity well, and patients need close supervision.",
+        ],
+        "admin": [
+            "Take it on an empty stomach, 1 hour before or 2 hours after food.",
+        ],
+        "monitor": [
+            "Check the blood count and urinalysis every 2 weeks for 6 months, and then every month.",
+            "Check 24-hour urinary copper.",
+            "Check liver tests.",
+        ],
         "refs": ["r4_cuprimine", "p4_aasld_wilson", "p4_easl_wilson"],
         "check": ["Paediatric dose and pregnancy dose reduction come from the AASLD and EASL guidance"],
     },
     "trientine": {
-        "summary": "Copper chelator for Wilson disease, better tolerated than penicillamine and often preferred in neurological disease.",
+        "summary": "Trientine is a copper chelator for Wilson disease. It is better tolerated than penicillamine and is often preferred in neurological disease.",
         "adult": [
             {"for": "Wilson disease", "routes": [
                 {"route": "Oral (trientine hydrochloride)", "lines": ["750 to 1250 mg/day in 2 to 4 doses; maximum 2 g/day (US label)", "Guidelines: 900 to 2700 mg/day initially, 900 to 1500 mg/day maintenance"]},
@@ -563,23 +1109,48 @@ DETAIL = {
         "paeds_note": "",
         "renal": ["There are few data, so use it with caution"],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Continue in Wilson disease at the lowest effective dose; stopping risks liver failure"],
+        "pregnancy": [
+            "In Wilson disease continue the lowest effective dose, because stopping risks liver failure.",
+        ],
         "lactation": ["There are few data, so weigh the benefit against the risk"],
-        "moa": "A polyamine that chelates copper and increases urinary copper excretion, and may reduce intestinal copper absorption.",
+        "moa": "It is a polyamine that binds copper and increases its excretion in urine. It may also reduce copper absorption from the gut.",
         "adverse": {
-            "common": ["Nausea", "Iron deficiency"],
-            "serious": ["Early neurological worsening", "Colitis", "Lupus-like reactions", "Hypersensitivity"],
+            "common": [
+                "Nausea may occur.",
+                "Iron may become deficient.",
+            ],
+            "serious": [
+                "Neurological signs can worsen early.",
+                "Colitis can occur.",
+                "Reactions like lupus can occur.",
+                "Hypersensitivity can occur.",
+            ],
         },
-        "interactions": ["Iron and mineral supplements: separate by 2 hours", "Zinc: take at different times"],
-        "contra": ["Hypersensitivity"],
-        "cautions": ["Iron deficiency", "Neurological Wilson disease (start low)"],
+        "interactions": [
+            "Separate it from iron and mineral supplements by 2 hours.",
+            "Take zinc at a different time.",
+        ],
+        "contra": [
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Take care in iron deficiency.",
+            "In neurological Wilson disease start low.",
+        ],
         "boxed": [],
-        "admin": ["Take on an empty stomach", "Swallow capsules whole", "Hydrochloride and tetrahydrochloride salts have different doses"],
-        "monitor": ["24-hour urinary copper and non-caeruloplasmin copper", "Blood count and iron studies"],
+        "admin": [
+            "Take it on an empty stomach.",
+            "Swallow the capsules whole.",
+            "The hydrochloride and tetrahydrochloride salts have different doses.",
+        ],
+        "monitor": [
+            "Check 24-hour urinary copper and non-caeruloplasmin copper.",
+            "Check the blood count and iron studies.",
+        ],
         "refs": ["r4_syprine", "p4_aasld_wilson", "p4_easl_wilson"],
     },
     "zinc-acetate": {
-        "summary": "Oral zinc that blocks copper absorption from the gut. It is used to maintain treatment in Wilson disease and for presymptomatic relatives.",
+        "summary": "Zinc by mouth blocks copper absorption from the gut. It maintains treatment in Wilson disease and is given to relatives who have the disease but no symptoms.",
         "adult": [
             {"for": "Wilson disease, maintenance or presymptomatic", "routes": [
                 {"route": "Oral", "lines": ["50 mg elemental zinc three times daily", "Take on an empty stomach, at least 1 hour away from food and chelators"]},
@@ -593,19 +1164,39 @@ DETAIL = {
         "paeds_note": "",
         "renal": ["No dose change is needed"],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Considered safe; continue in Wilson disease"],
+        "pregnancy": [
+            "It is considered safe, so continue it in Wilson disease.",
+        ],
         "lactation": ["It is compatible with breastfeeding"],
-        "moa": "Induces metallothionein in gut lining cells; it binds copper from food and secretions, and the copper is lost in faeces when the cells are shed.",
+        "moa": "It induces metallothionein in the cells that line the gut. This binds copper from food and secretions, and the copper is lost in faeces when the cells are shed.",
         "adverse": {
-            "common": ["Gastric irritation and nausea"],
-            "serious": ["Raised amylase and lipase (usually without pancreatitis)", "Copper deficiency with over-treatment (anaemia, myelopathy)"],
+            "common": [
+                "The stomach may be irritated, with nausea.",
+            ],
+            "serious": [
+                "Amylase and lipase can rise, usually without pancreatitis.",
+                "Too much treatment can cause copper deficiency, with anaemia and myelopathy.",
+            ],
         },
-        "interactions": ["Chelators: separate by at least 1 hour", "Reduces absorption of tetracyclines, quinolones and iron"],
-        "contra": ["Hypersensitivity"],
-        "cautions": ["Not for initial treatment of severe symptomatic liver disease alone"],
+        "interactions": [
+            "Separate it from chelators by at least 1 hour.",
+            "It reduces the absorption of tetracyclines, quinolones and iron.",
+        ],
+        "contra": [
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Do not use it alone as the first treatment of severe symptomatic liver disease.",
+        ],
         "boxed": [],
-        "admin": ["Zinc sulfate, the form in India, is dosed by elemental zinc", "A small protein snack can ease nausea"],
-        "monitor": ["24-hour urinary copper (below about 75 µg/day on stable treatment)", "Non-caeruloplasmin copper, liver function, blood count"],
+        "admin": [
+            "Zinc sulfate, the form in India, is dosed by elemental zinc.",
+            "A small protein snack can ease nausea.",
+        ],
+        "monitor": [
+            "Check 24-hour urinary copper. On stable treatment it is below about 75 µg/day.",
+            "Check non-caeruloplasmin copper, liver tests and the blood count.",
+        ],
         "refs": ["r4_galzin", "p4_aasld_wilson", "p4_easl_wilson"],
         "check": ["Copper deficiency myelopathy from over-treatment is reported in case series"],
     },

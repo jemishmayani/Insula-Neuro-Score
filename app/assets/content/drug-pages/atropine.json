@@ -1,5 +1,5 @@
 {
- "summary": "Antimuscarinic used for vagal bradycardia during neurosurgery, to dry secretions, and in large titrated doses for organophosphorus and carbamate poisoning, a leading poisoning in India.",
+ "summary": "Atropine is an antimuscarinic. It treats vagal bradycardia during neurosurgery and dries secretions. In large titrated doses it treats organophosphorus and carbamate poisoning, a leading poisoning in India.",
  "adult": [
   {
    "for": "Organophosphorus or carbamate poisoning",
@@ -71,58 +71,58 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change; up to half is excreted unchanged",
-  "Dialysis does not remove it"
+  "No dose change is needed. Up to half is excreted unchanged.",
+  "Dialysis does not remove it."
  ],
  "hepatic": [
-  "No dose change; largely broken down in the liver"
+  "No dose change is needed, though the liver breaks down most of it."
  ],
  "pregnancy": [
-  "Crosses the placenta; never withhold in poisoning or symptomatic bradycardia"
+  "It crosses the placenta. Never withhold it in poisoning or symptomatic bradycardia."
  ],
  "lactation": [
-  "Traces enter milk; the label suggests pumping and discarding for 24 hours after a dose if practical"
+  "Traces enter milk. The label suggests pumping and discarding milk for 24 hours after a dose, if practical."
  ],
- "moa": "Competitively blocks acetylcholine at muscarinic receptors in the heart, glands, gut and bronchi. It does not act at the neuromuscular junction, so it does not reverse weakness in poisoning. As a tertiary amine it enters the brain.",
+ "moa": "It competitively blocks acetylcholine at muscarinic receptors in the heart, glands, gut and bronchi. It does not act at the neuromuscular junction, so it does not reverse the weakness of poisoning. It is a tertiary amine, so it enters the brain.",
  "adverse": {
   "common": [
-   "Anticholinergic: dry mouth, blurred vision, photophobia, flushing",
-   "Cardiovascular: tachycardia",
-   "Urinary retention and constipation, especially in older people",
-   "Reduced sweating and heat intolerance"
+   "Dry mouth, blurred vision, sensitivity to light and flushing are common.",
+   "The heart rate rises.",
+   "Urinary retention and constipation occur, especially in older people.",
+   "Sweating is reduced, so heat is tolerated poorly."
   ],
   "serious": [
-   "Atropine toxicity in poisoning: agitated delirium, hyperthermia, ileus; pause and restart at a lower rate",
-   "Myocardial ischaemia in coronary disease",
-   "Acute angle-closure glaucoma"
+   "Too much atropine in poisoning causes agitated delirium, hyperthermia and ileus. Pause it, and restart at a lower rate.",
+   "Myocardial ischaemia can occur in coronary disease.",
+   "Acute angle-closure glaucoma can occur."
   ]
  },
  "interactions": [
-  "Other antimuscarinics (tricyclics, antihistamines, phenothiazines, ipratropium): additive effects",
-  "Pralidoxime: atropinisation may appear sooner",
-  "Mexiletine: absorption slowed"
+  "Other antimuscarinic drugs add to its effects. They include tricyclics, antihistamines, phenothiazines and ipratropium.",
+  "With pralidoxime, atropinisation may appear sooner.",
+  "It slows the absorption of mexiletine."
  ],
  "contra": [
-  "None in life-threatening use (label)"
+  "The label gives no contraindication in life-threatening use."
  ],
  "cautions": [
-  "Angle-closure glaucoma",
-  "Prostatic enlargement or urinary retention",
-  "Pyloric obstruction or ileus",
-  "Chronic lung disease: thick secretions",
-  "Fever: impairs heat loss"
+  "Take care in angle-closure glaucoma.",
+  "Take care in prostatic enlargement or urinary retention.",
+  "Take care in pyloric obstruction or ileus.",
+  "In chronic lung disease it thickens secretions.",
+  "In fever it impairs heat loss."
  ],
  "boxed": [],
  "admin": [
-  "Indian ampoules are usually 0.6 mg/mL; large poisoning doses need many ampoules ready",
-  "Give fast IV push; slow small doses may briefly slow the heart",
-  "Record timing, as dilated pupils confuse neurological examination and brainstem assessment"
+  "Indian ampoules are usually 0.6 mg/mL, so poisoning needs many ampoules ready.",
+  "Give it as a fast IV push. A slow small dose may briefly slow the heart.",
+  "Record the time, because dilated pupils confuse the neurological examination and brainstem assessment."
  ],
  "monitor": [
-  "Heart rate, BP, chest secretions, pupils, axillary sweat and temperature every 5 to 15 minutes while titrating",
-  "Bowel sounds and bladder",
-  "Mental state for toxicity",
-  "Neck flexion power for the intermediate syndrome"
+  "While titrating, check heart rate, BP, chest secretions, pupils, axillary sweat and temperature every 5 to 15 minutes.",
+  "Check bowel sounds and the bladder.",
+  "Follow the mental state for signs of toxicity.",
+  "Test the power of neck flexion for the intermediate syndrome."
  ],
  "refs": [
   "r3a_atropine",

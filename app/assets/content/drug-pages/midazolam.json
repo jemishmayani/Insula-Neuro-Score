@@ -142,15 +142,15 @@
   "Use lower doses. The buccal product Buccolam is contraindicated in severe liver impairment."
  ],
  "pregnancy": [
-  "Crosses the placenta; not recommended for obstetric sedation",
-  "Late-pregnancy exposure can cause neonatal sedation and withdrawal",
-  "Treat status epilepticus in pregnancy without delay"
+  "It crosses the placenta and is not recommended for obstetric sedation.",
+  "Exposure late in pregnancy can cause sedation and withdrawal in the newborn.",
+  "Treat status epilepticus in pregnancy without delay."
  ],
  "lactation": [
-  "Passes into milk in small amounts",
-  "After a single dose, breastfeeding can usually resume once the mother is alert; caution with repeated doses"
+  "It passes into milk in small amounts.",
+  "After a single dose, breastfeeding can usually resume once the mother is alert. Take care with repeated doses."
  ],
- "moa": "Positive allosteric modulator of GABA-A receptors. Water-soluble at the acidic pH of the vial and lipid-soluble at body pH, so it is well absorbed through muscle and mucosa and enters the brain quickly.",
+ "moa": "It enhances the action of GABA at GABA-A receptors. It is water-soluble at the acidic pH of the vial and fat-soluble at body pH, so muscle and mucosa absorb it well and it enters the brain quickly.",
  "adverse": {
   "common": [
    "Sedation and loss of memory for events are expected, and some patients become agitated instead.",
@@ -180,9 +180,9 @@
   "Keep flumazenil and airway equipment ready."
  ],
  "boxed": [
-  "US label: give only where breathing and circulation are continuously monitored and resuscitation is possible",
-  "US class warning: with opioids, profound sedation, respiratory depression, coma and death",
-  "Neonates: avoid rapid IV injection, which can cause severe hypotension and seizures"
+  "The US label says to give it only where breathing and circulation are continuously monitored and resuscitation is possible.",
+  "Taken with an opioid, a benzodiazepine can cause profound sedation, respiratory depression, coma and death (US class warning).",
+  "In neonates avoid rapid IV injection, which can cause severe hypotension and seizures."
  ],
  "admin": [
   "Give IV boluses slowly, and wait 2 to 3 minutes for the full effect before you repeat one.",

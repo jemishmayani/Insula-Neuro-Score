@@ -46,15 +46,15 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "No dose change; severe liver disease raises bleeding risk"
+  "No dose change is needed. Severe liver disease raises the risk of bleeding."
  ],
  "pregnancy": [
-  "Human data are limited; pregnancy is not an absolute bar in stroke, weigh benefit against bleeding risk with obstetrics"
+  "Human data are limited. Pregnancy is not an absolute bar in stroke. Weigh the benefit against the risk of bleeding together with obstetrics."
  ],
  "lactation": [
-  "No data; very short half-life makes transfer unlikely"
+  "There are no data. Its half-life is very short, so transfer into milk is unlikely."
  ],
- "moa": "Binds fibrin in the clot and converts trapped plasminogen to plasmin, which breaks down fibrin and reopens the artery. Its half-life is about 5 minutes, hence the bolus and infusion.",
+ "moa": "It binds fibrin in the clot and converts trapped plasminogen to plasmin, which breaks down fibrin and reopens the artery. Its half-life is about 5 minutes, which is why a bolus is followed by an infusion.",
  "adverse": {
   "common": [
    "Gums and puncture sites bleed, and bruises and blood in the urine may appear.",

@@ -1,5 +1,5 @@
 {
- "summary": "Centrally acting muscle relaxant. Since 2013 the EU licence covers only post-stroke spasticity in adults; in India it is widely used for muscle spasm with back pain, which is outside that licence.",
+ "summary": "Tolperisone is a muscle relaxant that acts in the brain and spinal cord. Since 2013 the EU licence has covered only post-stroke spasticity in adults. In India it is widely used for muscle spasm with back pain, which is outside that licence.",
  "adult": [
   {
    "for": "Post-stroke spasticity (EU indication)",
@@ -30,55 +30,55 @@
  "paeds": [],
  "paeds_note": "Not recommended in children since the 2013 EU review; older paediatric doses are no longer licensed.",
  "renal": [
-  "Moderate impairment: titrate individually with close monitoring of the patient and kidney function",
-  "Severe impairment: not recommended"
+  "In moderate impairment titrate for each patient, and monitor the patient and kidney function closely.",
+  "It is not recommended in severe impairment."
  ],
  "hepatic": [
-  "Moderate impairment: titrate individually with close monitoring",
-  "Severe impairment: not recommended"
+  "In moderate impairment titrate for each patient with close monitoring.",
+  "It is not recommended in severe impairment."
  ],
  "pregnancy": [
-  "Insufficient data; avoid, especially in the first trimester, unless clearly needed"
+  "Data are insufficient. Avoid it, especially in the first trimester, unless it is clearly needed."
  ],
  "lactation": [
-  "Contraindicated while breastfeeding"
+  "It is contraindicated during breastfeeding."
  ],
- "moa": "Blocks voltage-gated sodium and calcium channels in the brainstem and spinal cord, damping mono- and polysynaptic reflexes. It has a lidocaine-like membrane-stabilising action and causes little sedation.",
+ "moa": "It blocks voltage-gated sodium and calcium channels in the brainstem and spinal cord, which damps mono- and polysynaptic reflexes. It stabilises membranes as lidocaine does, and causes little sedation.",
  "adverse": {
   "common": [
-   "Nervous system: dizziness, sleepiness, headache (uncommon)",
-   "Gut: dyspepsia, nausea",
-   "Weakness and fatigue"
+   "Dizziness, sleepiness and headache are uncommon.",
+   "Indigestion and nausea may occur.",
+   "Weakness and tiredness may occur."
   ],
   "serious": [
-   "Hypersensitivity, about half of all reports: rash, flushing, angioedema, dyspnoea, hypotension",
-   "Anaphylaxis (rare)"
+   "Hypersensitivity makes up about half of all reports. It causes rash, flushing, angioedema, breathlessness and hypotension.",
+   "Anaphylaxis is rare."
   ]
  },
  "interactions": [
-  "CYP2D6 substrates (metoprolol, nebivolol, venlafaxine, dextromethorphan, some TCAs and antipsychotics): levels may rise",
-  "Other centrally acting muscle relaxants: consider a lower dose",
-  "NSAIDs: effect potentiated",
-  "Food: absorption falls if taken fasting"
+  "Levels of CYP2D6 substrates may rise. These include metoprolol, nebivolol, venlafaxine, dextromethorphan and some tricyclics and antipsychotics.",
+  "With another centrally acting muscle relaxant consider a lower dose.",
+  "It strengthens the effect of NSAIDs.",
+  "Taken without food it is absorbed less."
  ],
  "contra": [
-  "Hypersensitivity to tolperisone or eperisone",
-  "Myasthenia gravis",
-  "Breastfeeding"
+  "Do not give it after hypersensitivity to tolperisone or eperisone.",
+  "Do not give it in myasthenia gravis.",
+  "Do not give it during breastfeeding."
  ],
  "cautions": [
-  "Lidocaine allergy: possible cross-reaction",
-  "Stop at the first sign of hypersensitivity and never restart",
-  "Low back pain use is off-licence in the EU"
+  "A patient with lidocaine allergy may react to it.",
+  "Stop it at the first sign of hypersensitivity and never restart it.",
+  "Its use in low back pain is off-licence in the EU."
  ],
  "boxed": [],
  "admin": [
-  "Take after meals, consistently",
-  "Warn about allergic symptoms before the first dose"
+  "Take it after meals, the same way each time.",
+  "Warn about allergic symptoms before the first dose."
  ],
  "monitor": [
-  "Skin, breathing and blood pressure for hypersensitivity, especially early",
-  "Kidney and liver function in impairment"
+  "Check the skin, breathing and blood pressure for hypersensitivity, especially early.",
+  "In impairment check kidney and liver function."
  ],
  "refs": [
   "pn_ema_tolperisone",

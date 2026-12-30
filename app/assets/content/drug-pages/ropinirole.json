@@ -1,5 +1,5 @@
 {
- "summary": "Non-ergot dopamine agonist for Parkinson's disease, alone or with levodopa, and for restless legs syndrome. Metabolised by CYP1A2, so ciprofloxacin and smoking change its levels.",
+ "summary": "Ropinirole is a non-ergot dopamine agonist for Parkinson's disease, alone or with levodopa, and for restless legs syndrome. CYP1A2 metabolises it, so ciprofloxacin and smoking change its level.",
  "adult": [
   {
    "for": "Parkinson's disease",
@@ -40,61 +40,61 @@
  "renal": [
   "CrCl 30 to 50 mL/min: no change",
   "CrCl under 30 mL/min without dialysis: contraindicated",
-  "Haemodialysis: Parkinson's start 0.25 mg three times daily, maximum 18 mg/day; restless legs maximum 3 mg/day"
+  "On haemodialysis for Parkinson's disease start with 0.25 mg three times daily, up to 18 mg/day. For restless legs the maximum is 3 mg/day."
  ],
  "hepatic": [
-  "Contraindicated in hepatic impairment (UK SmPC)"
+  "The UK label lists hepatic impairment as a contraindication."
  ],
  "pregnancy": [
-  "Avoid unless benefit outweighs risk; levels rise during pregnancy"
+  "Avoid it unless the benefit outweighs the risk. Levels rise during pregnancy."
  ],
  "lactation": [
-  "Do not use: may inhibit lactation"
+  "Do not use it, because it may inhibit lactation."
  ],
- "moa": "Non-ergot agonist at D2 and D3 dopamine receptors, stimulating striatal receptors directly.",
+ "moa": "It stimulates D2 and D3 dopamine receptors in the striatum directly.",
  "adverse": {
   "common": [
-   "Gut: nausea, vomiting, abdominal pain",
-   "Sleep: somnolence",
-   "Cardiovascular: postural hypotension, leg oedema",
-   "Motor: dyskinesia with levodopa"
+   "Nausea, vomiting and abdominal pain are common.",
+   "Sleepiness may occur.",
+   "Blood pressure may fall on standing, and the legs may swell.",
+   "With levodopa dyskinesia may occur."
   ],
   "serious": [
-   "Sudden onset of sleep",
-   "Impulse control disorders",
-   "Hallucinations and psychosis",
-   "Augmentation in restless legs syndrome",
-   "Withdrawal syndrome and neuroleptic malignant-like syndrome on abrupt stopping"
+   "Sleep can come on suddenly.",
+   "Impulse control disorders can occur.",
+   "Hallucinations and psychosis can occur.",
+   "In restless legs syndrome symptoms can become worse with treatment (augmentation).",
+   "Stopping it suddenly can cause a withdrawal syndrome or one like neuroleptic malignant syndrome."
   ]
  },
  "interactions": [
-  "Ciprofloxacin, fluvoxamine (CYP1A2 inhibitors): raise levels; ciprofloxacin AUC up 84%",
-  "Oestrogens and HRT: raise levels",
-  "Smoking: starting or stopping may need dose change",
-  "Antipsychotics and metoclopramide: oppose effect",
-  "Levodopa: reduce levodopa by about 20% when adding"
+  "Ciprofloxacin and fluvoxamine (CYP1A2 inhibitors) raise its level. Ciprofloxacin raises exposure (AUC) by 84%.",
+  "Oestrogens and HRT raise its level.",
+  "Starting or stopping smoking may call for a dose change.",
+  "Antipsychotics and metoclopramide oppose its effect.",
+  "When adding it reduce levodopa by about 20%."
  ],
  "contra": [
-  "CrCl under 30 mL/min without regular haemodialysis",
-  "Hepatic impairment",
-  "Hypersensitivity"
+  "Do not give it when CrCl is under 30 mL/min without regular haemodialysis.",
+  "Do not give it in hepatic impairment.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Severe cardiovascular disease",
-  "Psychosis or history of impulse control problems",
-  "Driving"
+  "Take care in severe cardiovascular disease.",
+  "Take care in psychosis or past impulse control problems.",
+  "Take care with driving."
  ],
  "boxed": [],
  "admin": [
-  "Parkinson's: preferably with meals to reduce nausea",
-  "Swallow prolonged-release tablets whole",
-  "Re-titrate after an interruption of 1 day or more (a few days for restless legs)",
-  "Stop by tapering over 1 week"
+  "In Parkinson's disease take it preferably with meals to reduce nausea.",
+  "Swallow prolonged-release tablets whole.",
+  "Titrate again after a gap of 1 day or more, or of a few days in restless legs.",
+  "Taper it over 1 week when stopping."
  ],
  "monitor": [
-  "Sleepiness and driving",
-  "Impulse control behaviours",
-  "Blood pressure"
+  "Ask about sleepiness and driving.",
+  "Ask about impulse control.",
+  "Check blood pressure."
  ],
  "refs": [
   "d08_ropinirole_uk",

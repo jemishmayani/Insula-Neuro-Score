@@ -27,45 +27,45 @@
  ],
  "paeds_note": "Seven trials in 1,410 preterm babies found less bleeding into the ventricles but no fall in death or disability, so the Cochrane review does not support routine use.",
  "renal": [
-  "No clear data. Excretion is through the kidney, so use with care"
+  "There are no clear data. The kidney excretes it, so use it with care."
  ],
  "hepatic": [
-  "No data"
+  "There are no data."
  ],
  "pregnancy": [
-  "Data are limited. Avoid unless needed"
+  "Data are limited, so avoid it unless it is needed."
  ],
  "lactation": [
-  "Passes into milk"
+  "It passes into milk."
  ],
- "moa": "Thought to improve platelet adhesion and strengthen the capillary wall. It does not change the clotting cascade or fibrinolysis.",
+ "moa": "It is thought to improve platelet adhesion and strengthen the capillary wall. It does not change the clotting cascade or fibrinolysis.",
  "adverse": {
   "common": [
-   "Nausea and diarrhoea",
-   "Headache",
-   "Rash"
+   "Nausea and diarrhoea may occur.",
+   "Headache may occur.",
+   "A rash may appear."
   ],
   "serious": [
-   "Low blood pressure after a fast IV dose",
-   "Severe allergy in patients with asthma, because of sulfites"
+   "A fast IV dose can lower blood pressure.",
+   "Sulfites in the product can cause severe allergy in patients with asthma."
   ]
  },
  "interactions": [
-  "No important interaction is recorded"
+  "No important interaction is recorded."
  ],
  "contra": [
-  "Acute porphyria",
-  "Allergy to etamsylate or sulfites"
+  "Do not give it in acute porphyria.",
+  "Do not give it in allergy to etamsylate or sulfites."
  ],
  "cautions": [
-  "Previous thrombosis"
+  "Take care after a previous thrombosis."
  ],
  "admin": [
-  "Give the IV dose slowly",
-  "Give the oral dose after food if it causes nausea"
+  "Give the IV dose slowly.",
+  "Give the oral dose after food if it causes nausea."
  ],
  "monitor": [
-  "The bleeding itself, and the coagulation tests that show its cause"
+  "Follow the bleeding itself, and the coagulation tests that show its cause."
  ],
  "refs": [
   "r9_etamsylate",

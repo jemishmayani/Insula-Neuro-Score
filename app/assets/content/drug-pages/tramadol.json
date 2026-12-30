@@ -1,5 +1,5 @@
 {
- "summary": "Weak opioid that also blocks serotonin and noradrenaline reuptake. Widely used for postoperative and musculoskeletal pain in India, but lowers the seizure threshold and causes serotonin syndrome, so use cautiously in neuro patients.",
+ "summary": "Tramadol is a weak opioid that also blocks the reuptake of serotonin and noradrenaline. It is widely used in India for pain after surgery and in muscles and joints. It lowers the seizure threshold and can cause serotonin syndrome, so use it cautiously in neuro patients.",
  "adult": [
   {
    "for": "Moderate to severe acute pain",
@@ -50,69 +50,69 @@
  "paeds_note": "US label: contraindicated under 12 years and under 18 after tonsillectomy or adenoidectomy, because ultra-rapid CYP2D6 metabolisers can stop breathing. Not for under 1 year.",
  "renal": [
   "CrCl under 30 mL/min: every 12 hours, maximum 200 mg daily (US)",
-  "Dialysis removes little; avoid extended-release products"
+  "Dialysis removes little of it, so avoid extended-release products."
  ],
  "hepatic": [
-  "Cirrhosis: 50 mg every 12 hours (US)",
-  "UK: lengthen the dosing interval"
+  "In cirrhosis the US label gives 50 mg every 12 hours.",
+  "The UK label advises lengthening the dosing interval."
  ],
  "pregnancy": [
-  "UK SmPC: avoid; crosses the placenta",
-  "Prolonged use causes neonatal withdrawal"
+  "The UK label advises avoiding it, because it crosses the placenta.",
+  "Prolonged use causes neonatal withdrawal."
  ],
  "lactation": [
-  "UK SmPC: avoid, or stop breastfeeding during repeated treatment; a single dose usually needs no interruption",
-  "US: not recommended"
+  "The UK label advises avoiding it, or stopping breastfeeding during repeated treatment. A single dose usually needs no interruption.",
+  "The US label does not recommend it."
  ],
- "moa": "Racemic drug: the parent compound inhibits serotonin and noradrenaline reuptake, and the CYP2D6 metabolite O-desmethyltramadol (M1) is a mu-opioid agonist. Analgesia depends on CYP2D6 activity.",
+ "moa": "It is a racemic drug. The parent compound blocks the reuptake of serotonin and noradrenaline, and its CYP2D6 metabolite O-desmethyltramadol (M1) is a mu-opioid agonist. Its pain relief therefore depends on CYP2D6 activity.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea, vomiting, constipation, dry mouth",
-   "Neurological: dizziness, drowsiness, headache",
-   "Sweating"
+   "Nausea, vomiting, constipation and a dry mouth are common.",
+   "Dizziness, drowsiness and headache may occur.",
+   "Patients may sweat."
   ],
   "serious": [
-   "Seizures, especially above 400 mg daily, in epilepsy, head injury or with other proconvulsants",
-   "Serotonin syndrome",
-   "Respiratory depression, especially in CYP2D6 ultra-rapid metabolisers",
-   "Hyponatraemia (SIADH) and hypoglycaemia",
-   "Dependence and misuse"
+   "Seizures can occur, especially above 400 mg daily, in epilepsy or head injury, or with other drugs that promote seizures.",
+   "Serotonin syndrome can occur.",
+   "Respiratory depression can occur, especially in CYP2D6 ultra-rapid metabolisers.",
+   "Hyponatraemia (through SIADH) and hypoglycaemia can occur.",
+   "Dependence and misuse can occur."
   ]
  },
  "interactions": [
-  "SSRIs, SNRIs, tricyclics, triptans, linezolid, MAOIs: serotonin syndrome and seizures",
-  "CYP2D6 inhibitors (fluoxetine, paroxetine, bupropion): less analgesia, more serotonergic toxicity",
-  "Carbamazepine: lowers levels and adds seizure risk; avoid",
-  "Benzodiazepines and other CNS depressants: respiratory depression",
-  "Warfarin: INR may rise",
-  "Ondansetron may reduce its analgesic effect"
+  "SSRIs, SNRIs, tricyclics, triptans, linezolid and MAO inhibitors can cause serotonin syndrome and seizures with it.",
+  "CYP2D6 inhibitors such as fluoxetine, paroxetine and bupropion reduce its pain relief and add to serotonergic toxicity.",
+  "Carbamazepine lowers its level and adds to the risk of seizures, so avoid the combination.",
+  "Benzodiazepines and other CNS depressants add to respiratory depression.",
+  "With warfarin the INR may rise.",
+  "Ondansetron may reduce its pain relief."
  ],
  "contra": [
-  "MAOI use now or within 14 days",
-  "Uncontrolled epilepsy",
-  "Acute intoxication with alcohol, hypnotics, opioids or psychotropics",
-  "Significant respiratory depression; paralytic ileus",
-  "US: under 12 years; under 18 after tonsillectomy or adenoidectomy"
+  "Do not give it with an MAO inhibitor or within 14 days of one.",
+  "Do not give it in uncontrolled epilepsy.",
+  "Do not give it in acute intoxication with alcohol, hypnotics, opioids or psychotropic drugs.",
+  "Do not give it in significant respiratory depression or paralytic ileus.",
+  "The US label excludes children under 12 years, and anyone under 18 after tonsillectomy or adenoidectomy."
  ],
  "cautions": [
-  "Recent head injury, raised ICP, brain tumour or craniotomy: lowers seizure threshold",
-  "Patients on antidepressants",
-  "In India tramadol is a psychotropic substance under the NDPS Act; watch for misuse"
+  "It lowers the seizure threshold after recent head injury or craniotomy, and in raised ICP or brain tumour.",
+  "Take care in patients on antidepressants.",
+  "In India tramadol is a psychotropic substance under the NDPS Act, so watch for misuse."
  ],
  "boxed": [
-  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
-  "US class warning: ultra-rapid CYP2D6 metabolism has caused child deaths",
-  "US class warning: CYP2D6 and CYP3A4 interactions; risk with benzodiazepines; neonatal withdrawal"
+  "The US label of every opioid warns of addiction, abuse and misuse, and of life-threatening respiratory depression.",
+  "Children with ultra-rapid CYP2D6 metabolism have died (US class warning).",
+  "The US label also warns of CYP2D6 and CYP3A4 interactions, the danger with benzodiazepines, and neonatal withdrawal."
  ],
  "admin": [
-  "IV: inject over 2 to 3 minutes or infuse; rapid injection causes nausea",
-  "Give an antiemetic with the first IV doses"
+  "Inject it IV over 2 to 3 minutes, or infuse it. A rapid injection causes nausea.",
+  "Give an antiemetic with the first IV doses."
  ],
  "monitor": [
-  "Pain score, sedation and respiratory rate",
-  "Seizures in neurosurgical and epileptic patients",
-  "Sodium and glucose in older adults",
-  "Serotonin syndrome features"
+  "Follow the pain score, sedation and respiratory rate.",
+  "Watch for seizures in neurosurgical and epileptic patients.",
+  "Check sodium and glucose in older adults.",
+  "Look for features of serotonin syndrome."
  ],
  "refs": [
   "op_tramadol_us",

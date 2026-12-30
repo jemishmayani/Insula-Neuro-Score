@@ -1,5 +1,5 @@
 {
- "summary": "Injected vitamin B12 for deficiency, including subacute combined degeneration of the cord and neuropathy. In gram doses it is the antidote to cyanide.",
+ "summary": "Hydroxocobalamin is injected vitamin B12 for deficiency, including subacute combined degeneration of the cord and neuropathy. In gram doses it is the antidote to cyanide.",
  "adult": [
   {
    "for": "B12 deficiency with neurological involvement",
@@ -63,48 +63,48 @@
   }
  ],
  "renal": [
-  "No dose change for deficiency"
+  "For deficiency no dose change is needed."
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "pregnancy": [
-  "Safe for proven deficiency"
+  "It is safe for proven deficiency."
  ],
  "lactation": [
   "Compatible with breastfeeding"
  ],
- "moa": "Restores the cofactor for methionine synthase and methylmalonyl-CoA mutase, needed for myelin and DNA. In poisoning it binds cyanide to form cyanocobalamin, which is passed in urine.",
+ "moa": "It restores the cofactor for methionine synthase and methylmalonyl-CoA mutase, which myelin and DNA need. In poisoning it binds cyanide to form cyanocobalamin, which passes in urine.",
  "adverse": {
   "common": [
-   "Injection-site pain",
-   "Itching, rash",
-   "Red skin and urine for days after cyanide doses"
+   "The injection site may hurt.",
+   "Itching and rash may occur.",
+   "After cyanide doses skin and urine turn red for days."
   ],
   "serious": [
-   "Anaphylaxis",
-   "Hypokalaemia early in treatment of severe anaemia",
-   "Raised blood pressure and kidney injury with gram doses"
+   "Anaphylaxis can occur.",
+   "Early in the treatment of severe anaemia potassium can fall.",
+   "Gram doses can raise blood pressure and injure the kidney."
   ]
  },
  "interactions": [
-  "Nitrous oxide inactivates vitamin B12: avoid it in deficiency",
-  "Metformin and long-term acid suppression cause deficiency",
-  "Red colour after gram doses interferes with colorimetric laboratory tests and with haemodialysis sensors"
+  "Nitrous oxide inactivates vitamin B12, so avoid it in deficiency.",
+  "Metformin and long-term acid suppression cause deficiency.",
+  "After gram doses the red colour disturbs colorimetric laboratory tests and haemodialysis sensors."
  ],
  "contra": [
-  "Hypersensitivity to cobalamins or cobalt"
+  "Do not give it after hypersensitivity to cobalamins or cobalt."
  ],
  "cautions": [
-  "Do not give folic acid alone when B12 deficiency is possible: neurological damage can progress"
+  "If B12 deficiency is possible do not give folic acid alone, because neurological damage can progress."
  ],
  "admin": [
-  "Do not wait for results if cord or optic nerve signs are present: take blood, then treat"
+  "If there are cord or optic nerve signs do not wait for results. Take blood, and then treat."
  ],
  "monitor": [
-  "Neurological examination",
-  "Blood count and reticulocytes at 7 to 10 days",
-  "Potassium in severe anaemia"
+  "Repeat the neurological examination.",
+  "Check the blood count and reticulocytes at 7 to 10 days.",
+  "In severe anaemia check potassium."
  ],
  "refs": [
   "r5_cobalin",

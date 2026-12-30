@@ -1,5 +1,5 @@
 {
- "summary": "Pure opioid antagonist that reverses opioid-induced respiratory depression and coma within minutes. Its effect is shorter than most opioids, so re-sedation is common and repeat doses or an infusion may be needed.",
+ "summary": "Naloxone is a pure opioid antagonist that reverses respiratory depression and coma from opioids within minutes. It wears off sooner than most opioids, so sedation often returns, and repeat doses or an infusion may be needed.",
  "adult": [
   {
    "for": "Suspected opioid overdose",
@@ -92,51 +92,51 @@
   "No dose change is needed. Titrate to effect"
  ],
  "hepatic": [
-  "No dose change; clearance may be slower in liver disease"
+  "No dose change is needed, but clearance may be slower in liver disease."
  ],
  "pregnancy": [
-  "Use when needed to save the mother's life",
-  "Can precipitate fetal withdrawal in opioid-dependent mothers; titrate"
+  "Use it when it is needed to save the mother's life.",
+  "In a mother dependent on opioids it can bring on withdrawal in the fetus, so titrate it."
  ],
  "lactation": [
-  "Poorly absorbed orally by the infant; compatible with breastfeeding"
+  "The infant absorbs little by mouth, so it is compatible with breastfeeding."
  ],
- "moa": "Competitive antagonist with high affinity at mu, kappa and delta opioid receptors, displacing agonists. Onset IV within 2 minutes; effect lasts about 30 to 90 minutes.",
+ "moa": "It binds mu, kappa and delta opioid receptors with high affinity and displaces the agonist. IV it acts within 2 minutes, and the effect lasts about 30 to 90 minutes.",
  "adverse": {
   "common": [
-   "Acute withdrawal: agitation, sweating, vomiting, tachycardia, yawning",
-   "Return of pain after surgery",
-   "Nausea and vomiting"
+   "Acute withdrawal causes agitation, sweating, vomiting, tachycardia and yawning.",
+   "Pain returns after surgery.",
+   "Nausea and vomiting may occur."
   ],
   "serious": [
-   "Pulmonary oedema, hypertension, ventricular arrhythmias and cardiac arrest after abrupt reversal",
-   "Seizures, especially after tramadol overdose",
-   "Re-sedation and respiratory arrest when naloxone wears off"
+   "Abrupt reversal can cause pulmonary oedema, hypertension, ventricular arrhythmias and cardiac arrest.",
+   "Seizures can occur, especially after tramadol overdose.",
+   "Sedation and respiratory arrest can return when naloxone wears off."
   ]
  },
  "interactions": [
-  "Opioid analgesics: reverses analgesia",
-  "Buprenorphine: high and repeated doses may be needed; reversal may be incomplete",
-  "Tramadol overdose: may increase seizure risk"
+  "It reverses the pain relief of opioids.",
+  "Buprenorphine may need high and repeated doses, and reversal may be incomplete.",
+  "In tramadol overdose it may increase the risk of seizures."
  ],
  "contra": [
-  "Hypersensitivity to naloxone"
+  "Do not give it after hypersensitivity to naloxone."
  ],
  "cautions": [
-  "Opioid dependence: titrate small doses",
-  "Heart disease or cardiotoxic drugs",
-  "Observe for at least 2 hours, longer after long-acting or prolonged-release opioids"
+  "In opioid dependence titrate it in small doses.",
+  "Take care in heart disease and with cardiotoxic drugs.",
+  "Observe the patient for at least 2 hours, and longer after long-acting or prolonged-release opioids."
  ],
  "boxed": [],
  "admin": [
-  "Ventilate with bag and mask while waiting for effect",
-  "IV is fastest in hospital; IM or intranasal without access",
-  "Dilute infusions in sodium chloride 0.9% or glucose 5%; use within 24 hours"
+  "Ventilate with a bag and mask while waiting for it to work.",
+  "IV is fastest in hospital. Give it IM or intranasally when there is no access.",
+  "Dilute an infusion in sodium chloride 0.9% or glucose 5%, and use it within 24 hours."
  ],
  "monitor": [
-  "Respiratory rate, oxygen saturation and conscious level",
-  "Re-sedation for several hours",
-  "Withdrawal symptoms and pain"
+  "Monitor respiratory rate, oxygen saturation and conscious level.",
+  "Watch for returning sedation for several hours.",
+  "Look for withdrawal symptoms and pain."
  ],
  "refs": [
   "op_naloxone"

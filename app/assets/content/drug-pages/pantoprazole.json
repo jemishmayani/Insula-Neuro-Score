@@ -1,5 +1,5 @@
 {
- "summary": "Proton pump inhibitor used for stress ulcer prophylaxis in at-risk neurocritical care patients, gastroprotection with antiplatelets or steroids, reflux and peptic ulcer. The preferred PPI with clopidogrel.",
+ "summary": "Pantoprazole is a proton pump inhibitor. It prevents stress ulcers in neurocritical care patients at risk, and protects the stomach with antiplatelets or steroids. It also treats reflux and peptic ulcer. It is the preferred proton pump inhibitor with clopidogrel.",
  "adult": [
   {
    "for": "Stress ulcer prophylaxis in critically ill adults",
@@ -75,59 +75,59 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "Severe impairment: UK SmPC limits to 20 mg/day and advises liver test checks",
-  "US label: no change"
+  "In severe impairment the UK label limits it to 20 mg/day and advises liver test checks.",
+  "The US label advises no change."
  ],
  "pregnancy": [
-  "Large data sets show no clear rise in malformations; use if needed"
+  "Large data sets show no clear rise in malformations. Use it if needed."
  ],
  "lactation": [
-  "Small amounts in milk; generally considered acceptable"
+  "Small amounts enter milk, and it is generally considered acceptable."
  ],
- "moa": "Irreversibly blocks the H+/K+ ATPase proton pump in gastric parietal cells, suppressing acid for over 24 hours. It is activated in acid, so works best taken before a meal.",
+ "moa": "It irreversibly blocks the H+/K+ ATPase proton pump in gastric parietal cells and suppresses acid for over 24 hours. Acid activates it, so it works best when taken before a meal.",
  "adverse": {
   "common": [
-   "Gut: diarrhoea, abdominal pain, nausea, flatulence",
-   "Nervous system: headache, dizziness",
-   "Local: thrombophlebitis at IV site"
+   "Diarrhoea, abdominal pain, nausea and wind may occur.",
+   "Headache and dizziness may occur.",
+   "The vein at the IV site may become inflamed."
   ],
   "serious": [
-   "Clostridioides difficile diarrhoea",
-   "Hypomagnesaemia with long use, causing arrhythmia or seizures",
-   "Acute tubulointerstitial nephritis",
-   "Fractures with long-term high doses",
-   "Cutaneous or systemic lupus",
-   "Hospital pneumonia: a concern with acid suppression, but no rise against placebo in ventilated adults in REVISE"
+   "Clostridioides difficile diarrhoea can occur.",
+   "Long use can lower magnesium and cause arrhythmia or seizures.",
+   "Acute tubulointerstitial nephritis can occur.",
+   "Long-term high doses can lead to fractures.",
+   "Cutaneous or systemic lupus can occur.",
+   "Acid suppression has raised concern about hospital pneumonia. In the REVISE trial it was no more frequent than with placebo in ventilated adults."
   ]
  },
  "interactions": [
-  "Clopidogrel: no meaningful interaction; preferred PPI",
-  "Methotrexate (high dose): levels rise",
-  "Mycophenolate: lower exposure",
-  "Ketoconazole, itraconazole, iron, some kinase inhibitors: less absorption",
-  "Rilpivirine: contraindicated",
-  "Warfarin: watch INR"
+  "It has no meaningful interaction with clopidogrel and is the preferred proton pump inhibitor.",
+  "It raises methotrexate levels at high dose.",
+  "It lowers mycophenolate exposure.",
+  "Ketoconazole, itraconazole, iron and some kinase inhibitors are absorbed less.",
+  "Rilpivirine is contraindicated.",
+  "With warfarin watch the INR."
  ],
  "contra": [
-  "Hypersensitivity to pantoprazole or other benzimidazole PPIs",
-  "With rilpivirine"
+  "Do not give it after hypersensitivity to pantoprazole or other benzimidazole proton pump inhibitors.",
+  "Do not give it with rilpivirine."
  ],
  "cautions": [
-  "Stress ulcers: ventilation alone is not a firmly proven risk factor; not advised in low-risk patients who are fed enterally (Society of Critical Care Medicine 2024)",
-  "Long-term use: review need, check magnesium",
-  "Steroids alone are not a clear indication; add a PPI when other GI risks exist",
-  "LASA: Protonix has been confused with protamine in theatres and ICU"
+  "Ventilation alone is not a firmly proven risk factor for stress ulcers. The Society of Critical Care Medicine (2024) does not advise it in low-risk patients who are fed enterally.",
+  "In long-term use review the need, and check magnesium.",
+  "Steroids alone are not a clear reason to give it. Add it when there are other GI risks.",
+  "The brand name Protonix has been confused with protamine in theatres and ICU."
  ],
  "boxed": [],
  "admin": [
-  "Swallow tablets whole, 1 hour before a meal",
-  "IV: reconstitute 40 mg vial with 10 mL 0.9% sodium chloride",
-  "Indian FDCs with domperidone or levosulpiride add other drug risks"
+  "Swallow tablets whole, 1 hour before a meal.",
+  "For IV use reconstitute a 40 mg vial with 10 mL 0.9% sodium chloride.",
+  "Indian fixed-dose combinations with domperidone or levosulpiride add the risks of those drugs."
  ],
  "monitor": [
-  "Ongoing need, especially at ICU discharge",
-  "Magnesium with long use or with diuretics or digoxin",
-  "Diarrhoea"
+  "Review whether it is still needed, especially at ICU discharge.",
+  "In long use, or with diuretics or digoxin, check magnesium.",
+  "Ask about diarrhoea."
  ],
  "refs": [
   "opd_revise",

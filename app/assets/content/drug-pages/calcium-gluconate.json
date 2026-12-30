@@ -1,5 +1,5 @@
 {
- "summary": "IV calcium salt used to protect the heart in severe hyperkalaemia, to treat symptomatic hypocalcaemia (tetany, seizures, laryngospasm), and as the antidote for magnesium toxicity and calcium channel blocker poisoning.",
+ "summary": "Calcium gluconate is given IV to protect the heart in severe hyperkalaemia and to treat symptomatic hypocalcaemia (tetany, seizures and laryngospasm). It is also the antidote for magnesium toxicity and calcium channel blocker poisoning.",
  "adult": [
   {
    "for": "Hyperkalaemia with ECG changes",
@@ -78,63 +78,63 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Start at the low end and check calcium every 4 hours",
-  "Watch calcium-phosphate balance in chronic kidney disease"
+  "Start at the low end, and check calcium every 4 hours.",
+  "Watch the balance of calcium and phosphate in chronic kidney disease."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Crosses the placenta; use when the maternal condition needs it with calcium monitoring"
+  "It crosses the placenta. Use it when the mother needs it, and monitor calcium."
  ],
  "lactation": [
-  "Calcium passes into milk; usual therapeutic use is compatible"
+  "Calcium passes into milk. Usual treatment is compatible with breastfeeding."
  ],
- "moa": "Raises ionised calcium, which restores the threshold potential of heart and nerve cells. This counters the membrane effects of high potassium or magnesium without changing their levels.",
+ "moa": "It raises ionised calcium, which restores the threshold potential of heart and nerve cells. This counters the effect of high potassium or magnesium on the membrane without changing their levels.",
  "adverse": {
   "common": [
-   "Vascular: flushing, warmth, hypotension with fast injection",
-   "Cardiac: bradycardia",
-   "Gastrointestinal: nausea, chalky taste",
-   "Local: burning at the injection site"
+   "A fast injection causes flushing, warmth and hypotension.",
+   "Bradycardia may occur.",
+   "Nausea and a chalky taste may occur.",
+   "The injection site may burn."
   ],
   "serious": [
-   "Arrhythmia and cardiac arrest with rapid injection, especially on digoxin",
-   "Extravasation: calcinosis cutis and tissue necrosis",
-   "Fatal ceftriaxone-calcium precipitates in neonates",
-   "Hypercalcaemia"
+   "Rapid injection can cause arrhythmia and cardiac arrest, especially in a patient on digoxin.",
+   "Leakage outside the vein can cause calcium deposits in the skin and tissue necrosis.",
+   "In neonates calcium and ceftriaxone form precipitates that can be fatal.",
+   "Calcium can rise too high."
   ]
  },
  "interactions": [
-  "Digoxin: arrhythmia; give slowly with ECG only if essential",
-  "Ceftriaxone: do not give together in neonates; flush lines between in older patients",
-  "Sodium bicarbonate and phosphate: precipitate in the same line",
-  "Calcium channel blockers: calcium reduces their effect",
-  "Thiazides: hypercalcaemia"
+  "With digoxin it can cause arrhythmia. Give it only if essential, slowly and with ECG monitoring.",
+  "Do not give it with ceftriaxone in neonates. In older patients flush the line between the two.",
+  "It precipitates with sodium bicarbonate and phosphate in the same line.",
+  "It reduces the effect of calcium channel blockers.",
+  "Thiazides add to hypercalcaemia."
  ],
  "contra": [
-  "Hypercalcaemia",
-  "Hypercalciuria",
-  "Neonates receiving ceftriaxone",
-  "Digoxin therapy, unless IV calcium is essential"
+  "Do not give it in hypercalcaemia.",
+  "Do not give it in hypercalciuria.",
+  "Do not give it to a neonate who is receiving ceftriaxone.",
+  "Do not give it to a patient on digoxin unless IV calcium is essential."
  ],
  "cautions": [
-  "Kidney impairment and sarcoidosis",
-  "Use a large, free-flowing vein; avoid small hand veins and scalp veins",
-  "Calcium chloride 10% has about three times more calcium per mL: confirm which salt is meant"
+  "Take care in kidney impairment and sarcoidosis.",
+  "Use a large, free-flowing vein. Avoid small hand veins and scalp veins.",
+  "Calcium chloride 10% has about three times more calcium per mL, so confirm which salt is meant."
  ],
  "boxed": [],
  "admin": [
-  "10% calcium gluconate holds 2.25 mmol calcium in 10 mL",
-  "Slow IV injection; dilute in sodium chloride 0.9% or glucose 5% for infusion",
-  "Not IM in children; IV is preferred in adults too",
-  "Separate line or flush before and after bicarbonate or phosphate"
+  "The 10% solution holds 2.25 mmol of calcium in 10 mL.",
+  "Inject it IV slowly. For an infusion dilute it in sodium chloride 0.9% or glucose 5%.",
+  "Do not give it IM to children. IV is preferred in adults too.",
+  "Use a separate line, or flush before and after bicarbonate or phosphate."
  ],
  "monitor": [
-  "Continuous ECG during bolus doses",
-  "Ionised or corrected calcium every 4 to 6 hours during infusion",
-  "Magnesium and phosphate",
-  "Infusion site for extravasation"
+  "Monitor the ECG continuously during a bolus.",
+  "Check ionised or corrected calcium every 4 to 6 hours during an infusion.",
+  "Check magnesium and phosphate.",
+  "Look at the infusion site for leakage."
  ],
  "refs": [
   "el_cagluc_uk",

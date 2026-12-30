@@ -1,5 +1,5 @@
 {
- "summary": "Once-daily carbapenem for ESBL-producing gut bacteria, handy for home IV treatment. Unlike meropenem it misses Pseudomonas and Acinetobacter and does not reach CSF. It sharply lowers valproate.",
+ "summary": "Ertapenem is a once-daily carbapenem for gut bacteria that make ESBL, and is convenient for IV treatment at home. Unlike meropenem it misses Pseudomonas and Acinetobacter and does not reach CSF. It sharply lowers valproate.",
  "adult": [
   {
    "for": "Abdominal, urinary, pelvic, skin infection or pneumonia",
@@ -28,47 +28,47 @@
  ],
  "renal": [
   "CrCl 30 mL/min or less: 500 mg once daily",
-  "Haemodialysis within 6 hours of the dose: give 150 mg more afterwards"
+  "If haemodialysis takes place within 6 hours of the dose, give 150 mg more afterwards."
  ],
  "hepatic": [
-  "No change"
+  "No change is needed."
  ],
  "pregnancy": [
-  "Limited data; use if needed"
+  "Data are limited, so use it if needed."
  ],
  "lactation": [
-  "Low levels in milk"
+  "Low levels enter milk."
  ],
- "moa": "Blocks bacterial cell-wall synthesis and resists most beta-lactamases, including ESBL.",
+ "moa": "It blocks bacterial cell-wall synthesis and resists most beta-lactamases, including ESBL.",
  "adverse": {
   "common": [
-   "Diarrhoea, nausea",
-   "Vein irritation, headache"
+   "Diarrhoea and nausea may occur.",
+   "The vein may be irritated, and headache may occur."
   ],
   "serious": [
-   "Seizures and encephalopathy, most in kidney impairment",
-   "Anaphylaxis",
-   "C. difficile colitis"
+   "Seizures and encephalopathy can occur, mostly in kidney impairment.",
+   "Anaphylaxis can occur.",
+   "C. difficile colitis can follow."
   ]
  },
  "interactions": [
-  "Valproate: level falls within a day or two and seizures return; use another antibiotic",
-  "Probenecid raises its level"
+  "The valproate level falls within a day or two and seizures return, so use another antibiotic.",
+  "Probenecid raises its level."
  ],
  "contra": [
-  "Severe allergy to any beta-lactam",
-  "IM form: allergy to lidocaine-type anaesthetics"
+  "Do not give it in severe allergy to any beta-lactam.",
+  "Do not give the IM form in allergy to lidocaine-type anaesthetics."
  ],
  "cautions": [
-  "Epilepsy or brain lesion",
-  "Meningitis: do not use"
+  "Take care in epilepsy or with a brain lesion.",
+  "Do not use it for meningitis."
  ],
  "admin": [
-  "Infuse over 30 minutes in sodium chloride 0.9%; not glucose"
+  "Infuse it over 30 minutes in sodium chloride 0.9%, not in glucose."
  ],
  "monitor": [
-  "Kidney function",
-  "New confusion or jerks"
+  "Check kidney function.",
+  "Watch for new confusion or jerks."
  ],
  "refs": [
   "r8_ertapenem"

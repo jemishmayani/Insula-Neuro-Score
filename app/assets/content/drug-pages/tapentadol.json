@@ -1,5 +1,5 @@
 {
- "summary": "Oral opioid with added noradrenaline reuptake inhibition, used for moderate to severe acute pain and, as a prolonged-release form, for chronic and neuropathic pain. Less nausea and constipation than equianalgesic oxycodone.",
+ "summary": "Tapentadol is an oral opioid that also blocks noradrenaline reuptake. It is used for moderate to severe acute pain and, in a prolonged-release form, for chronic and neuropathic pain. It causes less nausea and constipation than an equivalent dose of oxycodone.",
  "adult": [
   {
    "for": "Moderate to severe acute pain",
@@ -30,64 +30,64 @@
  "paeds": [],
  "paeds_note": "Not recommended in children in the cited label; specialist only.",
  "renal": [
-  "Mild or moderate impairment: no change",
-  "Severe impairment: not recommended"
+  "No change is needed in mild or moderate impairment.",
+  "It is not recommended in severe impairment."
  ],
  "hepatic": [
-  "Moderate impairment: start 50 mg no more than every 8 hours, maximum 3 doses daily",
-  "Severe impairment: not recommended"
+  "In moderate impairment start at 50 mg no more than every 8 hours, with at most 3 doses daily.",
+  "It is not recommended in severe impairment."
  ],
  "pregnancy": [
-  "Prolonged use causes neonatal opioid withdrawal; avoid unless clearly needed"
+  "Prolonged use causes neonatal opioid withdrawal, so avoid it unless it is clearly needed."
  ],
  "lactation": [
   "It is not recommended during breastfeeding"
  ],
- "moa": "Single molecule that is a mu-opioid agonist and a noradrenaline reuptake inhibitor, adding descending spinal inhibition. No active metabolites; mainly glucuronidated.",
+ "moa": "It is a single molecule that acts as a mu-opioid agonist and also blocks noradrenaline reuptake, which strengthens descending inhibition in the spinal cord. It is mainly glucuronidated and has no active metabolites.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea, vomiting, constipation",
-   "Neurological: dizziness, somnolence, headache",
-   "Itch, dry mouth"
+   "Nausea, vomiting and constipation are common.",
+   "Dizziness, sleepiness and headache may occur.",
+   "Itching and a dry mouth may occur."
   ],
   "serious": [
-   "Respiratory depression",
-   "Seizures in predisposed patients",
-   "Serotonin syndrome with serotonergic drugs",
-   "Dependence, misuse and withdrawal"
+   "Respiratory depression can occur.",
+   "Seizures can occur in patients prone to them.",
+   "Serotonin syndrome can occur with serotonergic drugs.",
+   "Dependence, misuse and withdrawal can occur."
   ]
  },
  "interactions": [
-  "MAOIs: contraindicated",
-  "SSRIs, SNRIs, tricyclics, triptans: serotonin syndrome",
-  "Benzodiazepines, gabapentinoids, alcohol: respiratory depression and death",
-  "Alcohol with prolonged-release tablets: risk of faster release"
+  "It is contraindicated with MAO inhibitors.",
+  "SSRIs, SNRIs, tricyclics and triptans can cause serotonin syndrome with it.",
+  "Benzodiazepines, gabapentinoids and alcohol can cause respiratory depression and death with it.",
+  "Alcohol may make prolonged-release tablets release the drug faster."
  ],
  "contra": [
-  "Significant respiratory depression",
-  "Acute or severe asthma in an unmonitored setting",
-  "Paralytic ileus or GI obstruction",
-  "MAOI use now or within 14 days",
-  "Hypersensitivity to tapentadol"
+  "Do not give it in significant respiratory depression.",
+  "Do not give it in acute or severe asthma where the patient is not monitored.",
+  "Do not give it in paralytic ileus or gastrointestinal obstruction.",
+  "Do not give it with an MAO inhibitor or within 14 days of one.",
+  "Do not give it after hypersensitivity to tapentadol."
  ],
  "cautions": [
-  "Seizure disorders, head injury or raised ICP",
-  "Older adults",
-  "Misuse potential"
+  "Take care in seizure disorders, head injury and raised ICP.",
+  "Take care in older adults.",
+  "It can be misused."
  ],
  "boxed": [
-  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
-  "US class warning: accidental ingestion, neonatal withdrawal and risk with benzodiazepines"
+  "The US label of every opioid warns of addiction, abuse and misuse, and of life-threatening respiratory depression.",
+  "It also warns of accidental ingestion, neonatal withdrawal and the danger with benzodiazepines."
  ],
  "admin": [
-  "Take with or without food",
-  "Swallow prolonged-release tablets whole",
-  "Taper gradually after regular use"
+  "Take it with or without food.",
+  "Swallow prolonged-release tablets whole.",
+  "Taper it gradually after regular use."
  ],
  "monitor": [
-  "Pain score, sedation and breathing",
-  "Bowel function",
-  "Signs of misuse"
+  "Follow the pain score, sedation and breathing.",
+  "Ask about the bowels.",
+  "Look for signs of misuse."
  ],
  "refs": [
   "op_tapentadol"

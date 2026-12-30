@@ -1,5 +1,5 @@
 {
- "summary": "Fully human monoclonal antibody against the CGRP receptor, given as a monthly subcutaneous injection to prevent episodic and chronic migraine after oral preventives have failed.",
+ "summary": "Erenumab is a human monoclonal antibody against the CGRP receptor. A monthly SC injection prevents episodic and chronic migraine after oral preventives have failed.",
  "adult": [
   {
    "for": "Migraine prevention (episodic or chronic)",
@@ -30,57 +30,57 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy in children have not been established; specialist use only.",
  "renal": [
-  "No dose change is needed in mild or moderate impairment",
-  "Not studied when eGFR is below 30 mL/min/1.73 m2"
+  "No dose change is needed in mild or moderate impairment.",
+  "It has not been studied when eGFR is below 30 mL/min/1.73 m2."
  ],
  "hepatic": [
   "No dose change is expected to be needed, although this has not been formally studied"
  ],
  "pregnancy": [
-  "No adequate human data; monkey studies showed no harm",
-  "SIGN 155 advises avoiding CGRP antibodies in pregnancy and stopping them 6 months before trying to conceive"
+  "There are no adequate human data. Monkey studies showed no harm.",
+  "SIGN 155 advises avoiding CGRP antibodies in pregnancy and stopping them 6 months before trying to conceive."
  ],
  "lactation": [
-  "Unknown whether it enters breast milk; SIGN 155 advises avoiding while breastfeeding"
+  "It is not known whether it enters breast milk. SIGN 155 advises avoiding it while breastfeeding."
  ],
- "moa": "Binds the CGRP receptor and stops CGRP, released from trigeminal nerve endings, from activating it. This damps neurogenic vasodilation and pain signalling thought to drive migraine attacks.",
+ "moa": "Trigeminal nerve endings release CGRP, and it binds the CGRP receptor so that CGRP cannot activate it. This damps the vessel dilation and pain signalling thought to drive migraine attacks.",
  "adverse": {
   "common": [
-   "Local: injection-site pain, redness or swelling",
-   "Gut: constipation, more often at 140 mg",
-   "Musculoskeletal: muscle cramps and spasms"
+   "The injection site may hurt, redden or swell.",
+   "Constipation may occur, more often at 140 mg.",
+   "Muscles may cramp or go into spasm."
   ],
   "serious": [
-   "Constipation with serious complications, some needing surgery",
-   "New or worse hypertension, sometimes needing treatment",
-   "Hypersensitivity: rash, angioedema, anaphylaxis, sometimes days after injection",
-   "Raynaud's phenomenon, new or worse"
+   "Constipation can lead to serious complications, and some have needed surgery.",
+   "Hypertension can appear or worsen, and sometimes needs treatment.",
+   "Hypersensitivity can cause rash, angioedema or anaphylaxis, sometimes days after the injection.",
+   "Raynaud's phenomenon can appear or worsen."
   ]
  },
  "interactions": [
-  "Opioids, anticholinergics and other constipating drugs: higher risk of serious constipation",
-  "Drugs that raise blood pressure: watch for hypertension",
-  "No cytochrome P450 interactions expected"
+  "Opioids, anticholinergics and other constipating drugs add to serious constipation.",
+  "With drugs that raise blood pressure watch for hypertension.",
+  "No cytochrome P450 interactions are expected."
  ],
  "contra": [
-  "Serious hypersensitivity to erenumab or an excipient"
+  "Do not give it after serious hypersensitivity to erenumab or an excipient."
  ],
  "cautions": [
-  "Existing severe constipation or a gut motility disorder",
-  "Uncontrolled hypertension or cardiovascular disease",
-  "Raynaud's phenomenon or other vasospastic disease"
+  "Take care in severe constipation or a gut motility disorder.",
+  "Take care in uncontrolled hypertension or cardiovascular disease.",
+  "Take care in Raynaud's phenomenon or another vasospastic disease."
  ],
  "boxed": [],
  "admin": [
-  "Let the pen sit at room temperature for at least 30 minutes; do not warm or shake",
-  "Inject into abdomen, thigh or upper arm, avoiding tender, bruised or scarred skin",
-  "Can be kept at room temperature for up to 7 days",
-  "Missed dose: give as soon as possible, then monthly from that date"
+  "Let the pen sit at room temperature for at least 30 minutes. Do not warm or shake it.",
+  "Inject it into the abdomen, thigh or upper arm, away from tender, bruised or scarred skin.",
+  "It can be kept at room temperature for up to 7 days.",
+  "If a dose is missed, give it as soon as possible, and then every month from that date."
  ],
  "monitor": [
-  "Blood pressure before starting and at follow-up",
-  "Bowel habit",
-  "Headache diary: monthly migraine days and acute medicine use"
+  "Check blood pressure before starting and at follow-up.",
+  "Ask about bowel habit.",
+  "In a headache diary count monthly migraine days and acute medicine use."
  ],
  "refs": [
   "mi_aimovig",

@@ -1,5 +1,5 @@
 {
- "summary": "Widely prescribed for vertigo in India and Europe, licensed only for Meniere's syndrome. The largest trial found no difference from placebo in the number of attacks.",
+ "summary": "Betahistine is widely prescribed for vertigo in India and Europe, but it is licensed only for Meniere's syndrome. In the largest trial it was no better than placebo for the number of attacks.",
  "adult": [
   {
    "for": "Meniere's syndrome: vertigo, tinnitus, hearing loss",
@@ -16,46 +16,46 @@
  ],
  "paeds_note": "Not recommended under 18.",
  "renal": [
-  "No set change"
+  "There is no set change."
  ],
  "hepatic": [
-  "No set change"
+  "There is no set change."
  ],
  "pregnancy": [
-  "Avoid unless clearly needed; little data"
+  "Avoid it unless it is clearly needed, because there are few data."
  ],
  "lactation": [
-  "Not known; weigh benefit and risk"
+  "It is not known whether it enters milk. Weigh the benefit against the risk."
  ],
- "moa": "Weak H1 agonist and stronger H3 antagonist, thought to raise inner-ear blood flow and help vestibular compensation.",
+ "moa": "It is a weak H1 agonist and a stronger H3 antagonist. It is thought to raise blood flow in the inner ear and help vestibular compensation.",
  "adverse": {
   "common": [
-   "Nausea, indigestion",
-   "Headache"
+   "Nausea and indigestion may occur.",
+   "Headache may occur."
   ],
   "serious": [
-   "Hypersensitivity, including anaphylaxis",
-   "Bronchospasm in asthma"
+   "Hypersensitivity can occur, including anaphylaxis.",
+   "In asthma bronchospasm can occur."
   ]
  },
  "interactions": [
-  "Antihistamines: may cancel each other out",
-  "MAO inhibitors, including selegiline: raise its level"
+  "Antihistamines and betahistine may cancel each other out.",
+  "MAO inhibitors, including selegiline, raise its level."
  ],
  "contra": [
-  "Phaeochromocytoma",
-  "Hypersensitivity"
+  "Do not give it in phaeochromocytoma.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Asthma",
-  "Peptic ulcer, now or in the past",
-  "Vertigo with new headache, unsteady gait or focal signs: exclude posterior fossa stroke first"
+  "Take care in asthma.",
+  "Take care in present or past peptic ulcer.",
+  "In vertigo with new headache, unsteady gait or focal signs exclude posterior fossa stroke first."
  ],
  "admin": [
-  "Take with or after food"
+  "Take it with or after food."
  ],
  "monitor": [
-  "Review after a few months; stop if there is no benefit"
+  "Review it after a few months, and stop it if there is no benefit."
  ],
  "refs": [
   "r7_betahistine",

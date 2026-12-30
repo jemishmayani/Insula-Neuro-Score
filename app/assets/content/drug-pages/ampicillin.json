@@ -1,5 +1,5 @@
 {
- "summary": "Aminopenicillin added to empirical meningitis treatment to cover Listeria in neonates, adults over 50 and the immunocompromised. Also first line for Listeria and enterococcal infection.",
+ "summary": "Ampicillin is an aminopenicillin. In empirical treatment of meningitis it covers Listeria in neonates, adults over 50 and the immunocompromised. It is also first line for Listeria and enterococcal infection.",
  "adult": [
   {
    "for": "Bacterial meningitis including Listeria (CNS dose)",
@@ -76,56 +76,56 @@
  ],
  "paeds_note": "",
  "renal": [
-  "The US label gives no kidney table; reduce in severe impairment with pharmacy advice",
-  "Removed by haemodialysis: give after the session"
+  "The US label gives no kidney table. In severe impairment reduce it with advice from pharmacy.",
+  "Haemodialysis removes it, so give it after the session."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Widely used; no fetal harm shown; first choice for Listeria in pregnancy"
+  "It is widely used, with no harm shown to the fetus. It is the first choice for Listeria in pregnancy."
  ],
  "lactation": [
-  "Trace amounts in milk; compatible with breastfeeding"
+  "Trace amounts enter milk, so it is compatible with breastfeeding."
  ],
- "moa": "Binds penicillin-binding proteins and blocks cell-wall synthesis. Covers Listeria, enterococci, streptococci and some Gram-negatives; destroyed by beta-lactamases.",
+ "moa": "It binds penicillin-binding proteins and blocks cell-wall synthesis. It covers Listeria, enterococci, streptococci and some Gram-negatives. Beta-lactamases destroy it.",
  "adverse": {
   "common": [
-   "Gastrointestinal: diarrhoea, nausea",
-   "Skin: maculopapular rash, very common in infectious mononucleosis",
-   "Laboratory: eosinophilia"
+   "Diarrhoea and nausea may occur.",
+   "A maculopapular rash may appear, and is very common in infectious mononucleosis.",
+   "Eosinophils may rise."
   ],
   "serious": [
-   "Anaphylaxis",
-   "Clostridioides difficile infection",
-   "Seizures with rapid injection or very high doses in kidney failure",
-   "Interstitial nephritis (rare)"
+   "Anaphylaxis can occur.",
+   "Clostridioides difficile infection can follow.",
+   "Rapid injection, or very high doses in kidney failure, can cause seizures.",
+   "Interstitial nephritis is rare."
   ]
  },
  "interactions": [
-  "Allopurinol: more rashes",
-  "Probenecid: delays excretion",
-  "Aminoglycosides: often combined but never mixed in the same bag or line",
-  "Methotrexate: reduced clearance"
+  "Allopurinol makes rashes more frequent.",
+  "Probenecid delays its excretion.",
+  "It is often combined with aminoglycosides, but never mix them in the same bag or line.",
+  "It reduces methotrexate clearance."
  ],
  "contra": [
-  "Hypersensitivity to any penicillin"
+  "Do not give it after hypersensitivity to any penicillin."
  ],
  "cautions": [
-  "Penicillin allergy: co-trimoxazole is the usual Listeria alternative; seek infection advice",
-  "Keep strictly to the 4-hourly schedule in meningitis",
-  "Amoxicillin IV is used interchangeably in UK practice"
+  "In penicillin allergy co-trimoxazole is the usual alternative for Listeria. Ask for infection advice.",
+  "In meningitis keep strictly to a dose every 4 hours.",
+  "UK practice uses IV amoxicillin interchangeably."
  ],
  "boxed": [],
  "admin": [
-  "1 to 2 g doses: IV injection over at least 10 to 15 minutes; rapid injection can cause seizures",
-  "Or dilute and infuse; use within 1 hour of preparation in most fluids",
-  "Stability is poor in glucose; prefer sodium chloride 0.9%"
+  "Inject doses of 1 to 2 g IV over at least 10 to 15 minutes. A rapid injection can cause seizures.",
+  "Or dilute and infuse it. In most fluids use it within 1 hour of preparation.",
+  "It is not stable in glucose for long, so prefer sodium chloride 0.9%."
  ],
  "monitor": [
-  "Allergy history",
-  "Kidney function on high-dose courses",
-  "Blood count on long courses"
+  "Ask about allergy.",
+  "Check kidney function on high-dose courses.",
+  "Check the blood count on long courses."
  ],
  "refs": [
   "tunkel",

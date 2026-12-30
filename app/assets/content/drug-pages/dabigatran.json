@@ -1,5 +1,5 @@
 {
- "summary": "Oral direct thrombin inhibitor taken twice daily, mostly cleared by the kidneys and dialysable. It has a specific reversal agent, idarucizumab, and the best trial data among DOACs for cerebral venous thrombosis (RE-SPECT CVT).",
+ "summary": "Dabigatran is an oral direct thrombin inhibitor taken twice daily. The kidneys clear most of it, and dialysis removes it. It has a specific reversal drug, idarucizumab. Among DOACs it has the best trial data for cerebral venous thrombosis (RE-SPECT CVT).",
  "adult": [
   {
    "for": "Stroke prevention in non-valvular AF",
@@ -65,62 +65,62 @@
  "paeds_note": "",
  "renal": [
   "AF: CrCl 15 to 30 mL/min 75 mg twice daily; below 15 or dialysis: no advice",
-  "VTE: no advice at CrCl 30 or less",
-  "With P-gp inhibitors: avoid at CrCl below 30 (AF) or below 50 (VTE)",
+  "For VTE the label gives no advice at a CrCl of 30 or less.",
+  "With P-gp inhibitors avoid it when CrCl is below 30 (AF) or below 50 (VTE).",
   "Children: avoid if eGFR below 50 mL/min/1.73 m2"
  ],
  "hepatic": [
-  "No label dose rule; avoid in severe liver disease with coagulopathy"
+  "The label gives no dose rule. Avoid it in severe liver disease with coagulopathy."
  ],
  "pregnancy": [
-  "Not recommended; use LMWH"
+  "It is not recommended. Use LMWH."
  ],
  "lactation": [
-  "Breastfeeding not recommended"
+  "Breastfeeding is not recommended."
  ],
- "moa": "A prodrug converted to dabigatran, which binds the active site of free and clot-bound thrombin and blocks fibrin formation and thrombin-induced platelet activation.",
+ "moa": "It is given as a prodrug. The active drug binds free and clot-bound thrombin, which stops fibrin forming and stops thrombin from activating platelets.",
  "adverse": {
   "common": [
-   "Gastrointestinal: dyspepsia, gastritis-like pain, nausea (about a third of patients)",
-   "Bleeding: nose, gums, bruising"
+   "About a third of patients have dyspepsia, gastritis-like pain or nausea.",
+   "The nose and gums may bleed, and bruises may appear."
   ],
   "serious": [
-   "Major bleeding, more gastrointestinal bleeding than warfarin",
-   "Intracranial haemorrhage (less than warfarin)",
-   "Spinal or epidural haematoma (boxed)",
-   "Thrombosis after early stopping (boxed)"
+   "Major bleeding can occur, with more gastrointestinal bleeding than on warfarin.",
+   "Intracranial haemorrhage can occur, though less often than on warfarin.",
+   "A spinal or epidural haematoma can occur.",
+   "Stopping early can lead to thrombosis."
   ]
  },
  "interactions": [
-  "P-gp inducers (rifampicin, carbamazepine, phenytoin, St John's wort): avoid",
-  "P-gp inhibitors (dronedarone, ketoconazole, verapamil): raise levels; dose by kidney function",
-  "Antiplatelets, NSAIDs, SSRIs: more bleeding",
-  "Raises aPTT and thrombin time; a normal thrombin time excludes significant drug"
+  "Avoid P-gp inducers (rifampicin, carbamazepine, phenytoin and St John's wort).",
+  "P-gp inhibitors (dronedarone, ketoconazole and verapamil) raise its level, so choose the dose by kidney function.",
+  "Antiplatelets, NSAIDs and SSRIs add to bleeding.",
+  "It raises the aPTT and thrombin time. A normal thrombin time excludes a significant level."
  ],
  "contra": [
-  "Active pathological bleeding",
-  "Mechanical heart valve",
-  "Serious hypersensitivity to dabigatran"
+  "Do not give it during active pathological bleeding.",
+  "Do not give it to a patient with a mechanical heart valve.",
+  "Do not give it after serious hypersensitivity to dabigatran."
  ],
  "cautions": [
-  "Age over 75 and kidney impairment: more bleeding",
-  "Dyspepsia or prior GI bleeding",
-  "Interval before neuraxial procedures is not established in the label"
+  "Bleeding is more likely over the age of 75 and in kidney impairment.",
+  "Take care in dyspepsia or after gastrointestinal bleeding.",
+  "The label gives no established interval before a neuraxial procedure."
  ],
  "boxed": [
-  "Stopping early raises the risk of thrombotic events",
-  "Spinal or epidural haematoma with neuraxial anaesthesia or spinal puncture"
+  "Stopping it early raises the risk of thrombotic events.",
+  "A spinal or epidural haematoma can follow neuraxial anaesthesia or spinal puncture."
  ],
  "admin": [
-  "Swallow capsules whole with water; never open, chew or crush (raises exposure)",
-  "Keep in the original pack to protect from moisture",
-  "Before surgery: stop 1 to 2 days before at CrCl 50 or more, 3 to 5 days before if lower; longer for neurosurgery",
-  "Reversal: idarucizumab 5 g IV; haemodialysis removes about half in 4 hours"
+  "Swallow the capsule whole with water. Never open, chew or crush it, because this raises exposure.",
+  "Keep it in the original pack to protect it from moisture.",
+  "Before surgery stop it 1 to 2 days ahead when CrCl is 50 or more, and 3 to 5 days ahead when it is lower. Neurosurgery needs longer.",
+  "Reverse it with idarucizumab 5 g IV. Haemodialysis removes about half in 4 hours."
  ],
  "monitor": [
-  "Creatinine clearance before starting and at least yearly, more often in older patients",
-  "Thrombin time or dilute thrombin time before urgent surgery or thrombolysis",
-  "GI symptoms and bleeding"
+  "Check creatinine clearance before starting and at least every year, more often in older patients.",
+  "Check the thrombin time or dilute thrombin time before urgent surgery or thrombolysis.",
+  "Ask about stomach symptoms and bleeding."
  ],
  "refs": [
   "r3a_pradaxa",

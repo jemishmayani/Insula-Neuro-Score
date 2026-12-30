@@ -1,5 +1,5 @@
 {
- "summary": "Dopamine D2 antagonist antiemetic and prokinetic. Given IV for acute migraine in the emergency department and for postoperative nausea; restricted to short courses because of extrapyramidal effects.",
+ "summary": "Metoclopramide is a dopamine D2 antagonist that stops vomiting and speeds gastric emptying. It is given IV for acute migraine in the emergency department and for nausea after surgery. Extrapyramidal effects limit it to short courses.",
  "adult": [
   {
    "for": "Acute migraine in the emergency department",
@@ -49,65 +49,65 @@
   "CrCl 15 mL/min or less: reduce the daily dose by 75%"
  ],
  "hepatic": [
-  "Severe impairment: halve the dose"
+  "In severe impairment halve the dose."
  ],
  "pregnancy": [
-  "Large data set shows no malformation risk; can be used if needed",
-  "Avoid near term: neonatal extrapyramidal effects"
+  "A large data set shows no malformation risk, and it can be used if needed.",
+  "Avoid it near term, because the newborn can have extrapyramidal effects."
  ],
  "lactation": [
-  "Low levels in milk; not recommended in the UK SmPC"
+  "Low levels enter milk. The UK label does not recommend it."
  ],
- "moa": "Blocks D2 receptors in the chemoreceptor trigger zone and gut, and at higher doses 5-HT3 receptors. It also enhances acetylcholine release in the upper gut, speeding gastric emptying.",
+ "moa": "It blocks D2 receptors in the chemoreceptor trigger zone and gut, and 5-HT3 receptors at higher doses. It also increases acetylcholine release in the upper gut, which speeds gastric emptying.",
  "adverse": {
   "common": [
-   "Nervous system: drowsiness, restlessness",
-   "Extrapyramidal: akathisia, more with fast IV injection",
-   "Gut: diarrhoea",
-   "Cardiovascular: hypotension"
+   "Drowsiness and restlessness are common.",
+   "Akathisia may occur, more so with a fast IV injection.",
+   "Diarrhoea may occur.",
+   "Blood pressure may fall."
   ],
   "serious": [
-   "Acute dystonia, oculogyric crisis, mainly in young adults and children",
-   "Tardive dyskinesia, possibly irreversible, with longer use",
-   "Neuroleptic malignant syndrome",
-   "Bradycardia, heart block, QT prolongation and cardiac arrest after IV use",
-   "Methaemoglobinaemia"
+   "Acute dystonia and oculogyric crisis can occur, mainly in young adults and children.",
+   "Longer use can cause tardive dyskinesia, which may not reverse.",
+   "Neuroleptic malignant syndrome can occur.",
+   "IV use can cause bradycardia, heart block, QT prolongation and cardiac arrest.",
+   "Methaemoglobinaemia can occur."
   ]
  },
  "interactions": [
-  "Levodopa and dopamine agonists: mutual antagonism; contraindicated",
-  "Antipsychotics, including prochlorperazine: additive extrapyramidal effects and NMS",
-  "Suxamethonium and mivacurium: block may be prolonged",
-  "SSRIs: serotonin syndrome reported",
-  "Alcohol and CNS depressants: additive sedation",
-  "QT-prolonging drugs: arrhythmia risk"
+  "Levodopa and dopamine agonists are contraindicated, because each opposes the other.",
+  "Antipsychotics, including prochlorperazine, add to extrapyramidal effects and neuroleptic malignant syndrome.",
+  "It may prolong the block from suxamethonium and mivacurium.",
+  "Serotonin syndrome has been reported with SSRIs.",
+  "Alcohol and other CNS depressants add to sedation.",
+  "Drugs that prolong the QT interval add to arrhythmia."
  ],
  "contra": [
-  "Gut haemorrhage, obstruction or perforation",
-  "Phaeochromocytoma",
-  "History of tardive dyskinesia or dystonia from neuroleptics",
-  "Epilepsy",
-  "Parkinson's disease, or levodopa or dopamine agonists",
-  "Previous metoclopramide methaemoglobinaemia or NADH cytochrome b5 reductase deficiency",
-  "Children under 1 year"
+  "Do not give it in gut haemorrhage, obstruction or perforation.",
+  "Do not give it in phaeochromocytoma.",
+  "Do not give it after tardive dyskinesia or dystonia from neuroleptics.",
+  "Do not give it in epilepsy.",
+  "Do not give it in Parkinson's disease, or with levodopa or a dopamine agonist.",
+  "Do not give it after methaemoglobinaemia from metoclopramide or in NADH cytochrome b5 reductase deficiency.",
+  "Do not give it to children under 1 year."
  ],
  "cautions": [
-  "Conduction disease, electrolyte disturbance or bradycardia",
-  "Older adults: tardive dyskinesia risk",
-  "Kidney or severe liver impairment: reduce dose"
+  "Take care in conduction disease, electrolyte disturbance or bradycardia.",
+  "In older adults tardive dyskinesia is a risk.",
+  "Reduce the dose in kidney or severe liver impairment."
  ],
  "boxed": [
   "Tardive dyskinesia, which may be irreversible; avoid use beyond 12 weeks (US label)"
  ],
  "admin": [
-  "IV over at least 3 minutes; fast injection causes anxiety and restlessness",
-  "Treat acute dystonia with an anticholinergic such as procyclidine or benzatropine, or diphenhydramine",
-  "India: 10 mg tablets and 10 mg/2 mL injection widely used"
+  "Give it IV over at least 3 minutes, because a fast injection causes anxiety and restlessness.",
+  "Treat acute dystonia with an anticholinergic such as procyclidine or benzatropine, or with diphenhydramine.",
+  "In India 10 mg tablets and a 10 mg/2 mL injection are widely used."
  ],
  "monitor": [
-  "Akathisia and dystonia during and after the dose",
-  "Heart rate and blood pressure with IV use",
-  "Total daily dose and duration"
+  "Watch for akathisia and dystonia during and after the dose.",
+  "With IV use check heart rate and blood pressure.",
+  "Add up the total daily dose, and keep the course short."
  ],
  "refs": [
   "mi_mcp_uk",

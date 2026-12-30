@@ -1,5 +1,5 @@
 {
- "summary": "Narrow-spectrum penicillin for proven penicillin-susceptible meningococcal or pneumococcal meningitis and for neurosyphilis. It is not an empirical choice for meningitis because of resistance.",
+ "summary": "Benzylpenicillin is a narrow-spectrum penicillin for neurosyphilis and for meningococcal or pneumococcal meningitis proven to be susceptible. It is not an empirical choice for meningitis, because of resistance.",
  "adult": [
   {
    "for": "Meningococcal or susceptible pneumococcal meningitis",
@@ -66,49 +66,49 @@
   "Uraemic with CrCl above 10 mL/min: full loading dose, then half that dose every 4 to 5 hours"
  ],
  "hepatic": [
-  "No change unless kidney function is also poor"
+  "No change is needed unless kidney function is also poor."
  ],
  "pregnancy": [
-  "Safe; the treatment of choice for syphilis in pregnancy"
+  "It is safe, and is the treatment of choice for syphilis in pregnancy."
  ],
  "lactation": [
-  "Compatible with breastfeeding"
+  "It is compatible with breastfeeding."
  ],
- "moa": "Binds penicillin-binding proteins and stops cell-wall cross-linking, so growing bacteria burst.",
+ "moa": "It binds penicillin-binding proteins and stops the cell wall cross-linking, so growing bacteria burst.",
  "adverse": {
   "common": [
-   "Diarrhoea",
-   "Vein irritation",
-   "Rash"
+   "Diarrhoea may occur.",
+   "The vein may be irritated.",
+   "A rash may appear."
   ],
   "serious": [
-   "Anaphylaxis",
-   "Seizures at high dose, mainly in kidney failure",
-   "Hyperkalaemia from the potassium salt",
-   "Jarisch-Herxheimer reaction when treating syphilis",
-   "Haemolytic anaemia, interstitial nephritis"
+   "Anaphylaxis can occur.",
+   "High doses can cause seizures, mainly in kidney failure.",
+   "The potassium salt can cause hyperkalaemia.",
+   "A Jarisch-Herxheimer reaction can occur when treating syphilis.",
+   "Haemolytic anaemia and interstitial nephritis can occur."
   ]
  },
  "interactions": [
-  "Probenecid raises levels",
-  "Methotrexate: reduced clearance",
-  "Aminoglycosides: do not mix in the same line"
+  "Probenecid raises its level.",
+  "It reduces methotrexate clearance.",
+  "Do not mix it with aminoglycosides in the same line."
  ],
  "contra": [
-  "Previous anaphylaxis or severe skin reaction to a penicillin"
+  "Do not give it after anaphylaxis or a severe skin reaction to a penicillin."
  ],
  "cautions": [
-  "Kidney impairment and epilepsy: seizure risk"
+  "Seizures are more likely in kidney impairment and epilepsy."
  ],
  "admin": [
-  "Potassium salt holds about 1.7 mmol potassium per million units: 24 million units gives about 40 mmol a day",
-  "Infuse large doses slowly",
-  "Never give benzathine penicillin intravenously"
+  "The potassium salt holds about 1.7 mmol of potassium per million units, so 24 million units give about 40 mmol a day.",
+  "Infuse large doses slowly.",
+  "Never give benzathine penicillin intravenously."
  ],
  "monitor": [
-  "Potassium and creatinine",
-  "Seizures and level of consciousness",
-  "CSF follow-up in neurosyphilis as advised"
+  "Check potassium and creatinine.",
+  "Watch for seizures and changes in consciousness.",
+  "In neurosyphilis repeat the CSF examination as advised."
  ],
  "refs": [
   "r5_peng",

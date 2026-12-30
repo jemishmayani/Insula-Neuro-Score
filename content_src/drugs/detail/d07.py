@@ -23,7 +23,7 @@ _TB_STEROID = "Add dexamethasone 0.4 mg/kg/day IV in 3 to 4 doses while in hospi
 DETAIL = {
     # ------------------------------------------------------------------ aminoglycosides
     "amikacin": {
-        "summary": "Aminoglycoside antibiotic for serious Gram-negative infection, including Pseudomonas and Acinetobacter resistant to gentamicin. In neurosurgical units it is used for Gram-negative meningitis and ventriculitis, sometimes with intraventricular doses.",
+        "summary": "Amikacin is an aminoglycoside antibiotic for serious Gram-negative infection, including Pseudomonas and Acinetobacter resistant to gentamicin. Neurosurgical units use it for Gram-negative meningitis and ventriculitis, sometimes with doses into the ventricle.",
         "adult": [
             {"for": "Serious Gram-negative infection", "routes": [
                 {"route": "IV or IM", "lines": ["15 mg/kg once daily, or 7.5 mg/kg every 12 hours", "Maximum 1.5 g a day; usual course 7 to 10 days", "Use twice-daily dosing in endocarditis and febrile neutropenia"]},
@@ -48,27 +48,73 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Give a normal first dose of 7.5 mg/kg, then cut maintenance doses in line with creatinine clearance", "Lengthen the interval by trough level; avoid once-daily dosing below 20 mL/min", "Haemodialysis: 5 mg/kg after each session is a common regimen"],
+        "renal": [
+            "Give a normal first dose of 7.5 mg/kg, then cut maintenance doses in line with creatinine clearance.",
+            "Lengthen the interval by the trough level. Avoid once-daily dosing below 20 mL/min.",
+            "On haemodialysis 5 mg/kg after each session is a common regimen.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Crosses the placenta; aminoglycosides have caused irreversible congenital deafness", "Use only for serious infection with no safer option, and tell the patient of the risk"],
-        "lactation": ["Not known whether it enters breast milk; the label advises stopping either breastfeeding or the drug"],
-        "moa": "Binds the bacterial 30S ribosomal subunit and causes misreading of mRNA, killing bacteria in a concentration-dependent way. Its side chain protects it from many enzymes that inactivate gentamicin and tobramycin.",
+        "pregnancy": [
+            "It crosses the placenta, and aminoglycosides have caused irreversible congenital deafness.",
+            "Use it only for serious infection with no safer option, and tell the patient of the risk.",
+        ],
+        "lactation": [
+            "It is not known whether it enters breast milk. The label advises stopping either breastfeeding or the drug.",
+        ],
+        "moa": "It binds the bacterial 30S ribosomal subunit, so mRNA is misread and bacteria die. Higher concentrations kill faster. Its side chain protects it from many enzymes that inactivate gentamicin and tobramycin.",
         "adverse": {
-            "common": ["Kidney: rise in creatinine, usually reversible on stopping", "Ear: tinnitus, high-frequency hearing loss, vertigo or unsteadiness", "Skin: rash, injection-site pain"],
-            "serious": ["Permanent cochlear or vestibular damage, more likely with high levels, long courses or the m.1555A>G mitochondrial variant", "Acute kidney injury", "Neuromuscular block and apnoea, especially after anaesthesia or neuromuscular blockers", "Severe allergy or bronchospasm from the sulfite preservative in some products", "Clostridioides difficile diarrhoea"],
+            "common": [
+                "Creatinine may rise, and usually falls again on stopping.",
+                "Tinnitus, high-frequency hearing loss, vertigo or unsteadiness may occur.",
+                "A rash or pain at the injection site may occur.",
+            ],
+            "serious": [
+                "The cochlea or vestibular system can be damaged permanently. High levels, long courses and the m.1555A>G mitochondrial variant raise the risk.",
+                "Acute kidney injury can occur.",
+                "Neuromuscular block and apnoea can occur, especially after anaesthesia or neuromuscular blockers.",
+                "Some products contain a sulfite preservative, which can cause severe allergy or bronchospasm.",
+                "Clostridioides difficile diarrhoea can follow.",
+            ],
         },
-        "interactions": ["Vancomycin, colistin, polymyxin B, amphotericin B, ciclosporin, tacrolimus, cisplatin: more kidney and ear toxicity; avoid together", "Loop diuretics (furosemide): more ototoxicity, especially when given IV quickly", "Neuromuscular blockers and anaesthetics: prolonged block and respiratory depression", "Cephalosporins: more nephrotoxicity", "Penicillins: inactivate amikacin if mixed; give separately", "Bisphosphonates: more hypocalcaemia"],
-        "contra": ["Hypersensitivity to amikacin", "Previous serious reaction to any aminoglycoside", "Sulfite allergy, for products containing sodium metabisulfite"],
-        "cautions": ["Myasthenia gravis or parkinsonism: may worsen weakness", "Known m.1555A>G variant or family history of aminoglycoside deafness: choose another drug", "Older age, dehydration, kidney impairment and courses over 7 days"],
-        "boxed": ["US label: ototoxicity, nephrotoxicity and neuromuscular block with respiratory paralysis; avoid other neurotoxic or nephrotoxic drugs and potent diuretics"],
-        "admin": ["IV: dilute in 100 to 200 mL saline or 5% glucose and infuse over 30 to 60 minutes; infants over 1 to 2 hours", "IM: same dose as IV", "Never mix in the same bag or line with beta-lactams", "Intraventricular: preservative-free product only, by a trained clinician"],
-        "monitor": ["Trough level before the next dose and peak level where used; avoid peaks above 35 mg/L and troughs above 10 mg/L (US label)", "Creatinine and urine output at least every 2 to 3 days", "Hearing and balance; audiometry for courses beyond a week", "CSF levels when given intraventricularly"],
+        "interactions": [
+            "Avoid it with vancomycin, colistin, polymyxin B, amphotericin B, ciclosporin, tacrolimus or cisplatin, which add to damage to the kidney and ear.",
+            "Loop diuretics such as furosemide add to ototoxicity, especially when given IV quickly.",
+            "Neuromuscular blockers and anaesthetics cause a prolonged block and respiratory depression with it.",
+            "Cephalosporins add to nephrotoxicity.",
+            "Penicillins inactivate it if they are mixed, so give them separately.",
+            "Bisphosphonates add to hypocalcaemia.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to amikacin.",
+            "Do not give it after a serious reaction to any aminoglycoside.",
+            "Do not give products that contain sodium metabisulfite in sulfite allergy.",
+        ],
+        "cautions": [
+            "It may worsen weakness in myasthenia gravis or parkinsonism.",
+            "Choose another drug if the patient has the m.1555A>G variant or a family history of aminoglycoside deafness.",
+            "Take care in older age, dehydration, kidney impairment and courses over 7 days.",
+        ],
+        "boxed": [
+            "The US label warns of ototoxicity, nephrotoxicity and neuromuscular block with respiratory paralysis. Avoid other neurotoxic or nephrotoxic drugs and potent diuretics.",
+        ],
+        "admin": [
+            "Dilute the IV dose in 100 to 200 mL of saline or 5% glucose, and infuse it over 30 to 60 minutes. In infants infuse it over 1 to 2 hours.",
+            "The IM dose is the same as the IV dose.",
+            "Never mix it in the same bag or line with a beta-lactam.",
+            "For intraventricular use only a preservative-free product is allowed, given by a trained clinician.",
+        ],
+        "monitor": [
+            "Check the trough before the next dose, and the peak where it is used. The US label advises against peaks above 35 mg/L and troughs above 10 mg/L.",
+            "Check creatinine and urine output at least every 2 to 3 days.",
+            "Check hearing and balance, with audiometry for courses beyond a week.",
+            "Check CSF levels when it is given into the ventricle.",
+        ],
         "refs": ["r3a_amikacin", "d07_amikacin_uk", "ab_idsa2017", "pi"],
         "check": ["Intraventricular dose (30 mg, range 5 to 50 mg) is from the IDSA dosing table as usually quoted; confirm against the full guideline and local protocol"],
     },
 
     "gentamicin": {
-        "summary": "Aminoglycoside antibiotic for serious Gram-negative and staphylococcal infection, and for synergy with beta-lactams. Kidney, ear and neuromuscular toxicity mean levels and kidney function must be watched; avoid in myasthenia gravis.",
+        "summary": "Gentamicin is an aminoglycoside antibiotic for serious Gram-negative and staphylococcal infection, and works together with beta-lactams. It can damage the kidney, the ear and the neuromuscular junction, so watch levels and kidney function. Avoid it in myasthenia gravis.",
         "adult": [
             {"for": "Serious systemic infection", "routes": [
                 {"route": "IV or IM, divided doses", "lines": ["3 to 5 mg/kg a day in 3 doses (every 8 hours)", "Reduce to 3 mg/kg a day as soon as the clinical picture allows", "Usual course 7 to 10 days"]},
@@ -89,28 +135,73 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Reduce dose or lengthen interval by creatinine clearance (UK SmPC table), for example 80 mg every 12 hours at 30 to 70 mL/min", "US label shortcut: interval in hours about serum creatinine (mg/dL) x 8", "Haemodialysis: dose after each session, guided by levels"],
+        "renal": [
+            "Reduce the dose or lengthen the interval by creatinine clearance, as in the UK label table. For example, give 80 mg every 12 hours at 30 to 70 mL/min.",
+            "As a shortcut, the US label takes the interval in hours as about serum creatinine (mg/dL) x 8.",
+            "On haemodialysis give a dose after each session, guided by levels.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Crosses the placenta and can damage the fetal ear and kidney", "Use only for life-threatening infection; monitor maternal levels and check the baby's hearing"],
-        "lactation": ["Passes into milk but infant levels are usually low", "Watch the baby for diarrhoea, thrush and bloody stools"],
-        "moa": "Binds the 30S ribosomal subunit, causing faulty protein synthesis and rapid, concentration-dependent killing of Gram-negative bacilli. It has a post-antibiotic effect, which supports once-daily dosing.",
+        "pregnancy": [
+            "It crosses the placenta and can damage the fetal ear and kidney.",
+            "Use it only for life-threatening infection. Monitor levels in the mother, and check the baby's hearing.",
+        ],
+        "lactation": [
+            "It passes into milk, but infant levels are usually low.",
+            "Watch the baby for diarrhoea, thrush and bloody stools.",
+        ],
+        "moa": "It binds the 30S ribosomal subunit, so bacteria make faulty proteins. It kills Gram-negative bacilli quickly, and faster at higher concentrations. It keeps working after the level falls, which supports once-daily dosing.",
         "adverse": {
-            "common": ["Kidney: rising creatinine", "Ear: tinnitus, dizziness, vertigo", "Neurological: numbness, tingling, muscle twitching"],
-            "serious": ["Irreversible hearing loss or vestibular failure, worse with the m.1555A>G variant", "Acute kidney injury", "Neuromuscular block and respiratory paralysis; worsening of myasthenia gravis", "Seizures (rare)", "Clostridioides difficile colitis; Stevens-Johnson syndrome (rare)"],
+            "common": [
+                "Creatinine may rise.",
+                "Tinnitus, dizziness and vertigo may occur.",
+                "Numbness, tingling and muscle twitching may occur.",
+            ],
+            "serious": [
+                "Hearing or balance can be lost permanently. The risk is higher with the m.1555A>G variant.",
+                "Acute kidney injury can occur.",
+                "Neuromuscular block and respiratory paralysis can occur, and myasthenia gravis can worsen.",
+                "Seizures are rare.",
+                "Clostridioides difficile colitis can follow. Stevens-Johnson syndrome is rare.",
+            ],
         },
-        "interactions": ["Loop diuretics (furosemide, etacrynic acid): more ototoxicity", "Amphotericin B, cisplatin, ciclosporin, vancomycin, cephalosporins: more nephrotoxicity", "Neuromuscular blockers and botulinum toxin: deeper and longer block", "Neostigmine and pyridostigmine: their effect is opposed", "Indometacin in neonates: raises gentamicin levels", "Do not mix with beta-lactams or heparin in the same syringe or bag"],
-        "contra": ["Hypersensitivity to gentamicin", "Myasthenia gravis (UK SmPC; the US label lists it as a caution)"],
-        "cautions": ["Parkinsonism and other causes of muscle weakness", "Older age, dehydration, obesity (dose on adjusted weight and check levels)", "Known m.1555A>G variant or family history of aminoglycoside deafness"],
-        "boxed": ["US label: nephrotoxicity, irreversible ototoxicity and other neurotoxicity; monitor levels and avoid potent diuretics and other nephrotoxic drugs"],
-        "admin": ["IV injection over at least 3 minutes, or infusion in up to 100 mL saline or 5% glucose", "IM and IV doses are the same", "Intraventricular: preservative-free product only"],
-        "monitor": ["Peak 1 hour after dose: below 10 mg/L (UK SmPC)", "Trough: below 2 mg/L with divided dosing, below 1 mg/L with once-daily dosing", "Creatinine and urine output", "Hearing and balance before, during and after treatment"],
+        "interactions": [
+            "Loop diuretics (furosemide and etacrynic acid) add to ototoxicity.",
+            "Amphotericin B, cisplatin, ciclosporin, vancomycin and cephalosporins add to nephrotoxicity.",
+            "Neuromuscular blockers and botulinum toxin cause a deeper and longer block with it.",
+            "It opposes the effect of neostigmine and pyridostigmine.",
+            "In neonates indometacin raises its level.",
+            "Do not mix it with beta-lactams or heparin in the same syringe or bag.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to gentamicin.",
+            "The UK label contraindicates it in myasthenia gravis. The US label lists this as a caution.",
+        ],
+        "cautions": [
+            "Take care in parkinsonism and other causes of muscle weakness.",
+            "Take care in older age and dehydration. In obesity calculate the dose on adjusted weight and check levels.",
+            "Take care if the patient has the m.1555A>G variant or a family history of aminoglycoside deafness.",
+        ],
+        "boxed": [
+            "The US label warns of nephrotoxicity, irreversible ototoxicity and other neurotoxicity. Monitor levels, and avoid potent diuretics and other nephrotoxic drugs.",
+        ],
+        "admin": [
+            "Inject it IV over at least 3 minutes, or infuse it in up to 100 mL of saline or 5% glucose.",
+            "IM and IV doses are the same.",
+            "For intraventricular use only a preservative-free product is allowed.",
+        ],
+        "monitor": [
+            "Check the peak 1 hour after a dose. It should be below 10 mg/L (UK label).",
+            "The trough should be below 2 mg/L with divided dosing, and below 1 mg/L with once-daily dosing.",
+            "Check creatinine and urine output.",
+            "Check hearing and balance before, during and after treatment.",
+        ],
         "refs": ["r3a_gentamicin", "d07_gentamicin_uk", "ab_idsa2017", "pi"],
         "check": ["Once-daily 5 to 7 mg/kg dosing follows local nomograms rather than the cited labels", "Intraventricular doses (4 to 8 mg adults, 1 to 2 mg children) are as usually quoted from the IDSA table; confirm against the full guideline"],
     },
 
     # ------------------------------------------------------------------ doxycycline, azithromycin
     "doxycycline": {
-        "summary": "Tetracycline antibiotic and first-line treatment for scrub typhus and other rickettsial infections in India, including meningoencephalitis. Start it on suspicion rather than waiting for test results.",
+        "summary": "Doxycycline is a tetracycline antibiotic and the first-line treatment in India for scrub typhus and other rickettsial infections, including meningoencephalitis. Start it on suspicion. Do not wait for test results.",
         "adult": [
             {"for": "Scrub typhus or other rickettsial disease, uncomplicated", "routes": [
                 {"route": "Oral", "lines": ["100 mg twice daily for 7 days (adults over 45 kg)"]},
@@ -129,26 +220,64 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No dose change is needed"],
-        "hepatic": ["Use with care in liver disease or with other hepatotoxic drugs"],
-        "pregnancy": ["DHR-ICMR lists it as contraindicated; use azithromycin instead", "Tetracyclines given after mid-pregnancy can stain the baby's teeth"],
-        "lactation": ["Small amounts enter milk; a short course is unlikely to harm the infant, but avoid long courses"],
-        "moa": "Binds the 30S ribosomal subunit and blocks aminoacyl-tRNA attachment, stopping bacterial protein synthesis. It is lipid-soluble and reaches intracellular organisms such as Orientia and Rickettsia.",
+        "hepatic": [
+            "Use it with care in liver disease or with other drugs that harm the liver.",
+        ],
+        "pregnancy": [
+            "DHR-ICMR lists it as contraindicated, so use azithromycin.",
+            "Tetracyclines given after mid-pregnancy can stain the baby's teeth.",
+        ],
+        "lactation": [
+            "Small amounts enter milk. A short course is unlikely to harm the infant, but avoid long courses.",
+        ],
+        "moa": "It binds the 30S ribosomal subunit and stops aminoacyl-tRNA attaching, which stops bacterial protein synthesis. It is fat-soluble and reaches organisms inside cells, such as Orientia and Rickettsia.",
         "adverse": {
-            "common": ["Gut: nausea, vomiting, epigastric pain", "Oesophagus: irritation if swallowed lying down or with little water", "Skin: photosensitivity, rash"],
-            "serious": ["Idiopathic intracranial hypertension: headache, blurred vision, papilloedema", "Oesophageal ulcer", "Severe skin reactions (Stevens-Johnson syndrome, DRESS)", "Clostridioides difficile diarrhoea", "Permanent tooth discolouration with repeated courses before age 8"],
+            "common": [
+                "Nausea, vomiting and upper abdominal pain are common.",
+                "It irritates the oesophagus if swallowed lying down or with little water.",
+                "The skin burns easily in the sun, and a rash may appear.",
+            ],
+            "serious": [
+                "Idiopathic intracranial hypertension causes headache, blurred vision and papilloedema.",
+                "The oesophagus can ulcerate.",
+                "Severe skin reactions include Stevens-Johnson syndrome and DRESS.",
+                "Clostridioides difficile diarrhoea can follow.",
+                "Repeated courses before age 8 can discolour teeth permanently.",
+            ],
         },
-        "interactions": ["Antacids, calcium, magnesium, iron, zinc and bismuth: reduce absorption; separate by 2 to 3 hours", "Carbamazepine, phenytoin and barbiturates: shorten its half-life", "Warfarin: effect may rise; check INR", "Isotretinoin and other retinoids: avoid (intracranial hypertension)", "Penicillins: may blunt their bactericidal effect"],
-        "contra": ["Hypersensitivity to any tetracycline", "Pregnancy (DHR-ICMR)"],
-        "cautions": ["Children under 8 for long or repeated courses", "Sun exposure", "Liver disease"],
+        "interactions": [
+            "Antacids, calcium, magnesium, iron, zinc and bismuth reduce its absorption, so separate them by 2 to 3 hours.",
+            "Carbamazepine, phenytoin and barbiturates shorten its half-life.",
+            "The effect of warfarin may rise, so check the INR.",
+            "Avoid isotretinoin and other retinoids, because of intracranial hypertension.",
+            "It may blunt the killing effect of penicillins.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to any tetracycline.",
+            "DHR-ICMR lists pregnancy as a contraindication.",
+        ],
+        "cautions": [
+            "Take care with long or repeated courses in children under 8.",
+            "Avoid strong sun.",
+            "Take care in liver disease.",
+        ],
         "boxed": [],
-        "admin": ["Swallow with a full glass of water, sitting up, and not at bedtime; food reduces nausea", "IV: infuse slowly, as the product label directs, and protect from light", "Can be crushed and given by nasogastric tube in unconscious patients"],
-        "monitor": ["Fever should settle within about 48 hours; if not, reconsider the diagnosis", "Headache or visual symptoms (intracranial hypertension)", "Liver tests in severe disease"],
+        "admin": [
+            "Swallow it with a full glass of water, sitting up, and not at bedtime. Food reduces nausea.",
+            "Infuse the IV form slowly, as the product label directs, and protect it from light.",
+            "In an unconscious patient it can be crushed and given by nasogastric tube.",
+        ],
+        "monitor": [
+            "Fever should settle within about 48 hours. If it does not, reconsider the diagnosis.",
+            "Ask about headache or visual symptoms, which suggest intracranial hypertension.",
+            "Check liver tests in severe disease.",
+        ],
         "refs": ["r3a_icmr_rick", "r3a_doryx", "pi"],
         "check": ["DHR-ICMR describes IV doxycycline over about 30 minutes; most product labels advise a slower infusion; follow the product in use", "Nasogastric use and short-course safety in young children rest on general teaching"],
     },
 
     "azithromycin": {
-        "summary": "Macrolide (azalide) antibiotic with a very long tissue half-life. It treats community-acquired pneumonia and is the choice for scrub typhus in pregnancy and young children. It can worsen myasthenia gravis and prolong the QT interval.",
+        "summary": "Azithromycin is a macrolide antibiotic with a very long half-life in tissue. It treats community-acquired pneumonia, and is the choice for scrub typhus in pregnancy and young children. It can worsen myasthenia gravis and prolong the QT interval.",
         "adult": [
             {"for": "Scrub typhus or other rickettsial disease", "routes": [
                 {"route": "Oral", "lines": ["500 mg once daily for 5 days (DHR-ICMR)"]},
@@ -164,28 +293,67 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change; use with care if GFR is below 10 mL/min"],
-        "hepatic": ["Avoid in severe liver disease; stop if hepatitis develops"],
-        "pregnancy": ["Preferred drug for rickettsial disease in pregnancy (DHR-ICMR)", "Widely used in pregnancy without a clear signal of harm"],
-        "lactation": ["Small amounts in milk; watch the infant for diarrhoea, thrush and vomiting"],
-        "moa": "Binds the 50S ribosomal subunit and blocks translocation, stopping bacterial protein synthesis. It concentrates in cells and tissues and is released slowly, which allows short courses.",
+        "renal": [
+            "No dose change is needed. Use it with care if GFR is below 10 mL/min.",
+        ],
+        "hepatic": [
+            "Avoid it in severe liver disease, and stop it if hepatitis develops.",
+        ],
+        "pregnancy": [
+            "It is the preferred drug for rickettsial disease in pregnancy (DHR-ICMR).",
+            "It is widely used in pregnancy without a clear signal of harm.",
+        ],
+        "lactation": [
+            "Small amounts enter milk. Watch the infant for diarrhoea, thrush and vomiting.",
+        ],
+        "moa": "It binds the 50S ribosomal subunit and blocks translocation, which stops bacterial protein synthesis. It concentrates in cells and tissues and is released slowly, so short courses work.",
         "adverse": {
-            "common": ["Gut: nausea, diarrhoea, abdominal pain", "IV site: pain and inflammation", "Headache, dizziness"],
-            "serious": ["QT prolongation and torsades de pointes", "Hepatitis and cholestatic jaundice", "Severe skin reactions (Stevens-Johnson syndrome, TEN, DRESS)", "Worsening or unmasking of myasthenia gravis", "Clostridioides difficile diarrhoea; pyloric stenosis in young infants"],
+            "common": [
+                "Nausea, diarrhoea and abdominal pain are common.",
+                "The IV site may be painful and inflamed.",
+                "Headache and dizziness may occur.",
+            ],
+            "serious": [
+                "QT prolongation and torsades de pointes can occur.",
+                "Hepatitis and cholestatic jaundice can occur.",
+                "Severe skin reactions include Stevens-Johnson syndrome, TEN and DRESS.",
+                "Myasthenia gravis can worsen or show itself for the first time.",
+                "Clostridioides difficile diarrhoea can follow. Young infants can develop pyloric stenosis.",
+            ],
         },
-        "interactions": ["QT-prolonging drugs (haloperidol, ondansetron, quinolones, amiodarone): additive risk", "Warfarin: INR may rise", "Digoxin and colchicine: levels may rise", "Aluminium or magnesium antacids: take oral azithromycin apart from them"],
-        "contra": ["Hypersensitivity to azithromycin, erythromycin or any macrolide", "Past cholestatic jaundice or liver dysfunction with azithromycin"],
-        "cautions": ["Myasthenia gravis: avoid in crisis where an alternative exists", "Long QT, low potassium or magnesium, bradycardia", "Liver disease"],
+        "interactions": [
+            "Other drugs that prolong the QT interval (haloperidol, ondansetron, quinolones and amiodarone) add to the risk.",
+            "With warfarin the INR may rise.",
+            "Digoxin and colchicine levels may rise.",
+            "Take oral azithromycin apart from antacids with aluminium or magnesium.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to azithromycin, erythromycin or any macrolide.",
+            "Do not give it if azithromycin has caused cholestatic jaundice or liver dysfunction before.",
+        ],
+        "cautions": [
+            "In a myasthenic crisis avoid it where there is an alternative.",
+            "Take care in long QT, low potassium or magnesium, and bradycardia.",
+            "Take care in liver disease.",
+        ],
         "boxed": [],
-        "admin": ["IV: dilute to 1 mg/mL over 3 hours or 2 mg/mL over 1 hour", "Never give as an IV bolus or IM", "Oral: with or without food"],
-        "monitor": ["ECG when QT risk factors are present", "Muscle and bulbar strength in myasthenia gravis", "Liver tests if symptoms develop"],
+        "admin": [
+            "For IV use dilute it to 1 mg/mL and give it over 3 hours, or to 2 mg/mL and give it over 1 hour.",
+            "Never give it as an IV bolus or IM.",
+            "Give the oral form with or without food.",
+        ],
+        "monitor": [
+            "Record an ECG when there are risk factors for QT prolongation.",
+            "In myasthenia gravis check limb and bulbar strength.",
+            "Check liver tests if symptoms develop.",
+        ],
         "refs": ["r3a_icmr_rick", "r3a_azithro_iv", "pi"],
         "check": ["Breastfeeding advice rests on general teaching"],
     },
 
     # ------------------------------------------------------------------ TB drugs
     "isoniazid": {
-        "summary": "Bactericidal first-line TB drug that enters the CSF well, so it is central to tuberculous meningitis treatment. Always given with other TB drugs; give pyridoxine to prevent neuropathy.",
+        "summary": "Isoniazid is a first-line TB drug that kills bacilli and enters the CSF well, so it is central to treating tuberculous meningitis. Always give it with other TB drugs, and give pyridoxine to prevent neuropathy.",
         "adult": [
             {"for": "Tuberculosis, all forms", "routes": [
                 {"route": "Oral, daily", "lines": ["5 mg/kg (range 4 to 6) once daily; maximum 300 mg (WHO, NTEP)", "India: 4-drug FDC tablets (H 75, R 150, Z 400, E 275 mg) by weight band", "FDC tablets: 25 to 34 kg 2; 35 to 49 kg 3; 50 to 64 kg 4; 65 to 75 kg 5; over 75 kg 6"]},
@@ -209,27 +377,78 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change is needed", "On haemodialysis, give after the session", "Give pyridoxine: kidney failure raises the neuropathy risk"],
-        "hepatic": ["Avoid in acute liver disease", "In stable chronic liver disease, use with frequent liver tests or a regimen with fewer hepatotoxic drugs", "Stop if ALT is above 3 times normal with symptoms or jaundice, or above 5 times without symptoms"],
-        "pregnancy": ["Safe and recommended; give pyridoxine with it"],
-        "lactation": ["Compatible with breastfeeding; give the mother pyridoxine and watch the infant for jaundice"],
-        "moa": "A prodrug activated by mycobacterial KatG. The active form blocks InhA and stops mycolic acid synthesis, killing actively dividing bacilli. It is metabolised by acetylation, which varies by genotype.",
+        "renal": [
+            "No dose change is needed.",
+            "On haemodialysis give it after the session.",
+            "Give pyridoxine, because kidney failure raises the risk of neuropathy.",
+        ],
+        "hepatic": [
+            "Avoid it in acute liver disease.",
+            "In stable chronic liver disease use it with frequent liver tests, or choose a regimen with fewer drugs that harm the liver.",
+            "Stop it if ALT is above 3 times normal with symptoms or jaundice, or above 5 times without symptoms.",
+        ],
+        "pregnancy": [
+            "It is safe and recommended. Give pyridoxine with it.",
+        ],
+        "lactation": [
+            "It is compatible with breastfeeding. Give the mother pyridoxine, and watch the infant for jaundice.",
+        ],
+        "moa": "It is a prodrug that mycobacterial KatG activates. The active form blocks InhA and stops mycolic acid synthesis, which kills actively dividing bacilli. The body clears it by acetylation, at a speed that depends on genotype.",
         "adverse": {
-            "common": ["Liver: asymptomatic rise in transaminases", "Nerves: tingling and numbness in hands and feet", "Gut: nausea, epigastric discomfort", "Skin: rash, acne"],
-            "serious": ["Hepatitis, sometimes fatal; higher with age, alcohol, slow acetylation, HIV and malnutrition", "Peripheral neuropathy", "Seizures, especially in overdose (treat with pyridoxine)", "Optic neuritis (rare); drug-induced lupus", "Severe skin reactions (Stevens-Johnson syndrome, TEN, DRESS)"],
+            "common": [
+                "Transaminases often rise without symptoms.",
+                "Hands and feet may tingle or feel numb.",
+                "Nausea and discomfort in the upper abdomen may occur.",
+                "A rash or acne may appear.",
+            ],
+            "serious": [
+                "Hepatitis can occur and is sometimes fatal. The risk is higher with age, alcohol, slow acetylation, HIV and malnutrition.",
+                "Peripheral neuropathy can occur.",
+                "Seizures can occur, especially in overdose. Treat them with pyridoxine.",
+                "Optic neuritis is rare. Drug-induced lupus can occur.",
+                "Severe skin reactions include Stevens-Johnson syndrome, TEN and DRESS.",
+            ],
         },
-        "interactions": ["Phenytoin: metabolism inhibited, toxicity", "Carbamazepine: levels can rise markedly; monitor and reduce", "Valproate: higher risk of liver injury (monitor liver tests)", "Rifampicin: more liver injury", "Disulfiram: behavioural and coordination changes", "Azole antifungals: azole levels fall", "Paracetamol in regular high doses: more hepatotoxicity", "Tyramine and histamine-rich foods: flushing, headache, palpitations"],
-        "contra": ["Previous isoniazid-induced liver injury", "Acute liver disease", "Hypersensitivity"],
-        "cautions": ["Alcohol misuse, HIV, diabetes, malnutrition, kidney failure", "Epilepsy: important interactions with phenytoin and carbamazepine", "Older age"],
-        "boxed": ["US label: severe and sometimes fatal hepatitis; risk rises with age and daily alcohol use"],
-        "admin": ["Give on an empty stomach, 1 hour before or 2 hours after food, at the same time each day", "Give pyridoxine 10 mg daily (NTEP)", "In unconscious patients, crush the FDC and give by nasogastric tube"],
-        "monitor": ["Liver tests at baseline and whenever symptoms occur; regularly in high-risk patients", "Symptoms of neuropathy", "Antiseizure medicine levels", "Weight each month, to adjust the FDC band"],
+        "interactions": [
+            "It slows phenytoin metabolism, so phenytoin becomes toxic.",
+            "Carbamazepine levels can rise markedly, so monitor and reduce it.",
+            "With valproate liver injury is more likely, so monitor liver tests.",
+            "Rifampicin adds to liver injury.",
+            "Disulfiram with it can change behaviour and coordination.",
+            "Levels of azole antifungals fall.",
+            "Regular high doses of paracetamol are more toxic to the liver.",
+            "Foods rich in tyramine and histamine can cause flushing, headache and palpitations.",
+        ],
+        "contra": [
+            "Do not give it if isoniazid has injured the liver before.",
+            "Do not give it in acute liver disease.",
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Take care in alcohol misuse, HIV, diabetes, malnutrition and kidney failure.",
+            "In epilepsy it interacts strongly with phenytoin and carbamazepine.",
+            "Take care in older age.",
+        ],
+        "boxed": [
+            "The US label warns of severe and sometimes fatal hepatitis. The risk rises with age and daily alcohol use.",
+        ],
+        "admin": [
+            "Give it on an empty stomach, 1 hour before or 2 hours after food, at the same time each day.",
+            "Give pyridoxine 10 mg daily (NTEP).",
+            "In an unconscious patient crush the fixed-dose combination (FDC) and give it by nasogastric tube.",
+        ],
+        "monitor": [
+            "Check liver tests at baseline and whenever symptoms occur, and regularly in high-risk patients.",
+            "Ask about symptoms of neuropathy.",
+            "Check antiseizure medicine levels.",
+            "Check weight each month to adjust the FDC band.",
+        ],
         "refs": ["r3n_isoniazid", "r3n_ats_tb2016", "r3n_who_tb4", "d07_who_tb5", "d07_ntep_stw", "d07_ntep_paed", "d07_icmr_ptbm", "r3n_icmr_tbm", "pi"],
         "check": ["The WHO module 4 chapter gives no separate adult TBM duration; the 12-month figure follows older WHO advice and ATS", "Nasogastric administration of crushed FDCs is general teaching", "The UK SmPC allows up to 10 mg/kg in early TBM; WHO and NTEP use standard doses in adults"],
     },
 
     "rifampicin": {
-        "summary": "Bactericidal rifamycin, core to all first-line TB regimens including tuberculous meningitis. A strong enzyme inducer: check every co-prescribed drug, including antiseizure medicines, steroids, nimodipine and anticoagulants.",
+        "summary": "Rifampicin kills TB bacilli and is the core of every first-line TB regimen, including for tuberculous meningitis. It is a strong enzyme inducer, so check every other drug the patient takes, including antiseizure medicines, steroids, nimodipine and anticoagulants.",
         "adult": [
             {"for": "Tuberculosis, including tuberculous meningitis", "routes": [
                 {"route": "Oral, daily", "lines": ["10 mg/kg (range 8 to 12) once daily; maximum 600 mg (WHO, NTEP)", "Label: 450 mg if under 50 kg; 600 mg if 50 kg or more", "India: given within HRZE and HRE FDCs by weight band", "TBM regimens and durations: see isoniazid"]},
@@ -256,26 +475,71 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No dose change is needed"],
-        "hepatic": ["Contraindicated in jaundice", "In other liver impairment do not exceed 8 mg/kg a day and check liver tests often"],
-        "pregnancy": ["Use as part of standard TB treatment", "If given in the last weeks, give vitamin K to mother and newborn to prevent bleeding"],
-        "lactation": ["Small amounts enter milk; compatible with breastfeeding"],
-        "moa": "Blocks the beta subunit of bacterial DNA-dependent RNA polymerase, stopping transcription. It kills both active and semi-dormant bacilli. It strongly induces CYP3A4, other CYP enzymes, UGT and P-glycoprotein.",
+        "hepatic": [
+            "It is contraindicated in jaundice.",
+            "In other liver impairment give no more than 8 mg/kg a day, and check liver tests often.",
+        ],
+        "pregnancy": [
+            "Use it as part of standard TB treatment.",
+            "If it is given in the last weeks, give vitamin K to the mother and newborn to prevent bleeding.",
+        ],
+        "lactation": [
+            "Small amounts enter milk, and it is compatible with breastfeeding.",
+        ],
+        "moa": "It blocks the beta subunit of bacterial DNA-dependent RNA polymerase, which stops transcription. It kills both active and semi-dormant bacilli. It strongly induces CYP3A4, other CYP enzymes, UGT and P-glycoprotein.",
         "adverse": {
-            "common": ["Orange-red urine, sweat, tears and sputum; stains soft contact lenses", "Gut: nausea, anorexia, abdominal pain", "Skin: flushing, itch, rash", "Liver: transient rise in bilirubin or enzymes"],
-            "serious": ["Hepatitis, including fatal cases", "Thrombocytopenia and purpura, mainly with intermittent dosing", "Flu-like syndrome, haemolysis, kidney injury or anaphylaxis with intermittent dosing", "Severe skin reactions (DRESS, Stevens-Johnson syndrome, TEN)", "Thrombotic microangiopathy; vitamin K-dependent bleeding"],
+            "common": [
+                "Urine, sweat, tears and sputum turn orange-red, and soft contact lenses stain.",
+                "Nausea, poor appetite and abdominal pain may occur.",
+                "Flushing, itching and rash may occur.",
+                "Bilirubin or liver enzymes may rise for a time.",
+            ],
+            "serious": [
+                "Hepatitis can occur and has been fatal.",
+                "Thrombocytopenia and purpura can occur, mainly with intermittent dosing.",
+                "Intermittent dosing can also cause a flu-like syndrome, haemolysis, kidney injury or anaphylaxis.",
+                "Severe skin reactions include DRESS, Stevens-Johnson syndrome and TEN.",
+                "Thrombotic microangiopathy, and bleeding from low vitamin K, can occur.",
+            ],
         },
-        "interactions": ["Phenytoin, carbamazepine, lamotrigine, valproate: levels fall", "Dexamethasone and prednisolone: levels fall; consider higher steroid doses in TBM", "Nimodipine: levels fall sharply; avoid together", "Warfarin and direct oral anticoagulants: effect lost; avoid DOACs", "Hormonal contraceptives: failure; use non-hormonal methods", "Ciclosporin, tacrolimus, azoles, methadone: levels fall", "Many antiretrovirals: reduced or contraindicated", "Isoniazid and pyrazinamide: more liver injury"],
-        "contra": ["Jaundice", "Hypersensitivity to rifamycins", "Saquinavir with ritonavir, and several antivirals listed in the SmPC"],
-        "cautions": ["Liver disease, alcohol misuse, older age", "Paradoxical worsening of TBM (new tuberculomas, hydrocephalus) early on is not drug failure", "Enzyme induction lasts about 2 weeks after stopping"],
+        "interactions": [
+            "Phenytoin, carbamazepine, lamotrigine and valproate levels fall.",
+            "Dexamethasone and prednisolone levels fall, so consider higher steroid doses in TBM.",
+            "The nimodipine level falls sharply, so avoid them together.",
+            "Warfarin and direct oral anticoagulants lose their effect. Avoid DOACs.",
+            "Hormonal contraceptives fail, so use non-hormonal methods.",
+            "Ciclosporin, tacrolimus, azole and methadone levels fall.",
+            "Many antiretrovirals are weakened or contraindicated.",
+            "Isoniazid and pyrazinamide add to liver injury.",
+        ],
+        "contra": [
+            "Do not give it in jaundice.",
+            "Do not give it after hypersensitivity to a rifamycin.",
+            "Do not give it with saquinavir and ritonavir, or with the other antivirals that the label lists.",
+        ],
+        "cautions": [
+            "Take care in liver disease, alcohol misuse and older age.",
+            "Early in treatment TBM can worsen paradoxically, with new tuberculomas or hydrocephalus. This is not drug failure.",
+            "Enzyme induction lasts about 2 weeks after stopping.",
+        ],
         "boxed": [],
-        "admin": ["Empty stomach, at least 30 minutes before or 2 hours after food", "Give antacids at least 1 hour after the dose", "Warn about orange body fluids"],
-        "monitor": ["Liver tests at baseline and with symptoms", "Full blood count", "Review all medicines for interactions at every new prescription", "Antiseizure medicine levels"],
+        "admin": [
+            "Give it on an empty stomach, at least 30 minutes before or 2 hours after food.",
+            "Give antacids at least 1 hour after the dose.",
+            "Warn the patient about orange body fluids.",
+        ],
+        "monitor": [
+            "Check liver tests at baseline and when symptoms appear.",
+            "Check the full blood count.",
+            "At every new prescription review all medicines for interactions.",
+            "Check antiseizure medicine levels.",
+        ],
         "refs": ["r3n_rifadin", "r3n_ats_tb2016", "r3n_who_tb4", "d07_who_tb5", "d07_ntep_stw", "d07_ntep_paed", "d07_harvest", "ismp_lasa", "pi"],
         "check": ["IV rifampicin is not widely stocked in India; confirm local availability", "The nimodipine and DOAC interactions are from those drugs' labels, not the rifampicin label cited", "Steroid dose increase with rifampicin is general teaching; no fixed adjustment is given"],
     },
 
     "pyrazinamide": {
-        "summary": "First-line TB drug that kills semi-dormant bacilli in acidic sites, allowing shorter regimens. Used in the intensive phase of every TB meningitis regimen; Indian guidance differs on whether to continue it beyond 2 months.",
+        "summary": "Pyrazinamide is a first-line TB drug that kills semi-dormant bacilli in acidic sites, which allows shorter regimens. Every TB meningitis regimen uses it in the intensive phase. Indian guidance differs on whether to continue it beyond 2 months.",
         "adult": [
             {"for": "Tuberculosis, intensive phase", "routes": [
                 {"route": "Oral, daily", "lines": ["25 mg/kg (range 20 to 30) once daily for 2 months; maximum 2 g (WHO, NTEP)", "India: given within the HRZE FDC (Z 400 mg per tablet) by weight band", "ATS by weight: 40 to 55 kg 1000 mg; 56 to 75 kg 1500 mg; 76 to 90 kg 2000 mg"]},
@@ -294,26 +558,63 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["Creatinine clearance below 30 mL/min or haemodialysis: 25 to 35 mg/kg three times a week, after dialysis (ATS)"],
-        "hepatic": ["Contraindicated in severe liver impairment or recent hepatitis", "Often left out of regimens in chronic liver disease"],
-        "pregnancy": ["Used in pregnancy in WHO and NTEP regimens; US guidance is more cautious because data are limited"],
-        "lactation": ["The UK SmPC lists breastfeeding as a contraindication; WHO regards first-line TB drugs as compatible with breastfeeding"],
-        "moa": "A prodrug converted inside the bacillus to pyrazinoic acid, which disrupts membrane energy and other targets in an acidic environment. It sterilises semi-dormant organisms that other drugs miss.",
+        "hepatic": [
+            "It is contraindicated in severe liver impairment or recent hepatitis.",
+            "It is often left out of regimens in chronic liver disease.",
+        ],
+        "pregnancy": [
+            "WHO and NTEP regimens use it in pregnancy. US guidance is more cautious, because data are limited.",
+        ],
+        "lactation": [
+            "The UK label lists breastfeeding as a contraindication. WHO regards first-line TB drugs as compatible with breastfeeding.",
+        ],
+        "moa": "It is a prodrug that the bacillus converts to pyrazinoic acid. In an acidic environment this disrupts membrane energy and other targets. It kills semi-dormant organisms that other drugs miss.",
         "adverse": {
-            "common": ["Joints: arthralgia", "Metabolic: raised uric acid", "Gut: nausea, anorexia", "Skin: rash, photosensitivity"],
-            "serious": ["Hepatotoxicity, the main dose-related risk", "Acute gout", "Severe hypersensitivity (rare)"],
+            "common": [
+                "Joints may hurt.",
+                "Uric acid rises.",
+                "Nausea and poor appetite may occur.",
+                "A rash and sensitivity to sunlight may occur.",
+            ],
+            "serious": [
+                "Liver toxicity is the main risk and depends on the dose.",
+                "Acute gout can occur.",
+                "Severe hypersensitivity is rare.",
+            ],
         },
-        "interactions": ["Isoniazid and rifampicin: additive liver injury", "Probenecid and sulfinpyrazone: uricosuric effect opposed", "Antidiabetic drugs: check glucose more often", "Alcohol: avoid"],
-        "contra": ["Severe liver impairment, acute liver disease, or hepatitis within the past 6 months", "Acute porphyria", "Acute gout or marked hyperuricaemia", "Hypersensitivity"],
-        "cautions": ["Diabetes", "History of gout", "Kidney impairment"],
+        "interactions": [
+            "Isoniazid and rifampicin add to liver injury.",
+            "It opposes the uric acid lowering effect of probenecid and sulfinpyrazone.",
+            "With antidiabetic drugs check glucose more often.",
+            "Avoid alcohol.",
+        ],
+        "contra": [
+            "Do not give it in severe liver impairment or acute liver disease, or within 6 months of hepatitis.",
+            "Do not give it in acute porphyria.",
+            "Do not give it in acute gout or marked hyperuricaemia.",
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Take care in diabetes.",
+            "Take care in a patient with a history of gout.",
+            "Take care in kidney impairment.",
+        ],
         "boxed": [],
-        "admin": ["Once daily, with or without food", "Part of the intensive-phase FDC in India"],
-        "monitor": ["Liver tests at baseline and with symptoms; every 2 to 4 weeks in high-risk patients", "Uric acid if joint pain develops", "Glucose in diabetes"],
+        "admin": [
+            "Give it once daily, with or without food.",
+            "In India it is part of the fixed-dose combination of the intensive phase.",
+        ],
+        "monitor": [
+            "Check liver tests at baseline and when symptoms appear, and every 2 to 4 weeks in high-risk patients.",
+            "Check uric acid if joint pain develops.",
+            "Check glucose in diabetes.",
+        ],
         "refs": ["r3n_pyrazinamide", "r3n_ats_tb2016", "d07_who_tb5", "d07_ntep_stw", "d07_ntep_paed", "r3n_icmr_tbm", "pi"],
         "check": ["WHO view on breastfeeding is general teaching; not from a cited document"],
     },
 
     "ethambutol": {
-        "summary": "First-line TB drug used to protect the companion drugs from resistance. Its key risk is optic neuropathy, which is hard to detect in unconscious patients with TB meningitis and in young children.",
+        "summary": "Ethambutol is a first-line TB drug that protects the other drugs from resistance. Its main risk is optic neuropathy, which is hard to detect in unconscious patients with TB meningitis and in young children.",
         "adult": [
             {"for": "Tuberculosis", "routes": [
                 {"route": "Oral, daily", "lines": ["15 mg/kg (range 12 to 18) once daily (NTEP); maximum 1.6 g (ATS weight bands)", "India: in HRZE and HRE FDCs (E 275 mg per tablet) by weight band", "ATS by weight: 40 to 55 kg 800 mg; 56 to 75 kg 1200 mg; 76 to 90 kg 1600 mg"]},
@@ -331,28 +632,58 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Toxicity more likely as it is cleared by the kidney", "Creatinine clearance below 30 mL/min or haemodialysis: 15 to 25 mg/kg three times a week, after dialysis (ATS)"],
-        "hepatic": ["No dose change; useful in regimens for patients with liver disease"],
+        "renal": [
+            "The kidney clears it, so toxicity is more likely in impairment.",
+            "Creatinine clearance below 30 mL/min or haemodialysis: 15 to 25 mg/kg three times a week, after dialysis (ATS)",
+        ],
+        "hepatic": [
+            "No dose change is needed. It is useful in regimens for patients with liver disease.",
+        ],
         "pregnancy": ["It is safe in pregnancy"],
         "lactation": ["It is compatible with breastfeeding"],
-        "moa": "Inhibits mycobacterial arabinosyl transferases, blocking arabinogalactan synthesis in the cell wall. Mainly bacteriostatic; enters CSF only when the meninges are inflamed.",
+        "moa": "It inhibits mycobacterial arabinosyl transferases and so blocks arabinogalactan synthesis in the cell wall. It mainly stops bacilli growing. It enters CSF only when the meninges are inflamed.",
         "adverse": {
-            "common": ["Gut: nausea, abdominal pain", "Metabolic: raised uric acid", "Headache, dizziness"],
-            "serious": ["Optic neuropathy: blurred vision, central scotoma, red-green colour loss; dose and duration related", "Peripheral neuropathy", "Hypersensitivity and rash; thrombocytopenia (rare)"],
+            "common": [
+                "Nausea and abdominal pain may occur.",
+                "Uric acid may rise.",
+                "Headache and dizziness may occur.",
+            ],
+            "serious": [
+                "Optic neuropathy causes blurred vision, a central scotoma and loss of red-green colour vision. It depends on dose and duration.",
+                "Peripheral neuropathy can occur.",
+                "Hypersensitivity and rash can occur. Thrombocytopenia is rare.",
+            ],
         },
-        "interactions": ["Aluminium hydroxide antacids: reduce absorption; separate doses"],
-        "contra": ["Existing optic neuritis, unless benefit clearly outweighs risk", "Patients who cannot report visual change, unless benefit clearly outweighs risk", "Hypersensitivity"],
-        "cautions": ["Kidney impairment", "Young children and unconscious patients", "Diabetic or other existing eye disease"],
+        "interactions": [
+            "Aluminium hydroxide antacids reduce its absorption, so separate the doses.",
+        ],
+        "contra": [
+            "Do not give it in existing optic neuritis, unless the benefit clearly outweighs the risk.",
+            "Do not give it to a patient who cannot report a change in vision, unless the benefit clearly outweighs the risk.",
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Take care in kidney impairment.",
+            "Take care in young children and unconscious patients.",
+            "Take care in diabetic or other existing eye disease.",
+        ],
         "boxed": [],
-        "admin": ["Once daily, with food if it upsets the stomach", "Tell patients to stop and report at once if vision changes"],
-        "monitor": ["Baseline acuity, colour vision (Ishihara), fields and fundi, each eye separately", "Ask about vision at every visit; repeat testing monthly at higher doses or in kidney impairment", "Kidney function"],
+        "admin": [
+            "Give it once daily, with food if it upsets the stomach.",
+            "Tell patients to stop it and report at once if their vision changes.",
+        ],
+        "monitor": [
+            "At baseline check acuity, colour vision (Ishihara), fields and fundi, one eye at a time.",
+            "Ask about vision at every visit. At higher doses or in kidney impairment repeat the tests every month.",
+            "Check kidney function.",
+        ],
         "refs": ["r3n_ethambutol", "r3n_ats_tb2016", "d07_who_tb5", "d07_ntep_stw", "d07_ntep_paed", "r3n_icmr_tbm", "pi"],
         "check": ["Monthly eye checks at higher doses or in kidney impairment is general teaching"],
     },
 
     # ------------------------------------------------------------------ antiparasitics
     "albendazole": {
-        "summary": "Benzimidazole anthelmintic used for viable parenchymal neurocysticercosis, given with corticosteroids, and for hydatid disease. Never start it before raised intracranial pressure is controlled.",
+        "summary": "Albendazole is an anthelmintic for viable parenchymal neurocysticercosis, given with corticosteroids, and for hydatid disease. Never start it before raised intracranial pressure is controlled.",
         "adult": [
             {"for": "Neurocysticercosis, 1 or 2 viable parenchymal cysts", "routes": [
                 {"route": "Oral", "lines": ["15 mg/kg a day in 2 doses with food, for 10 to 14 days; maximum 1200 mg a day (Infectious Diseases Society of America 2017)", "US label: 400 mg twice daily (60 kg and over) for 8 to 30 days", "Start corticosteroids before the first dose"]},
@@ -376,27 +707,69 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change is described"],
-        "hepatic": ["Higher levels and more hepatotoxicity; check liver tests closely and stop if enzymes rise markedly"],
-        "pregnancy": ["Avoid: teratogenic in animals", "Do a pregnancy test before treatment and use effective contraception during and after it"],
-        "lactation": ["Small amounts enter milk; single deworming doses are acceptable, and longer courses need specialist judgement"],
-        "moa": "Binds parasite beta-tubulin and blocks microtubule assembly, so glucose uptake fails and the parasite dies. Its active metabolite, albendazole sulfoxide, reaches the brain and cysts.",
+        "renal": [
+            "No dose change is described.",
+        ],
+        "hepatic": [
+            "Levels are higher and liver toxicity is more likely. Check liver tests closely, and stop it if enzymes rise markedly.",
+        ],
+        "pregnancy": [
+            "Avoid it, because it causes malformations in animals.",
+            "Do a pregnancy test before treatment, and use effective contraception during and after it.",
+        ],
+        "lactation": [
+            "Small amounts enter milk. A single deworming dose is acceptable, and longer courses need a specialist's judgement.",
+        ],
+        "moa": "It binds parasite beta-tubulin and blocks the assembly of microtubules, so the parasite cannot take up glucose and dies. Its active metabolite, albendazole sulfoxide, reaches the brain and cysts.",
         "adverse": {
-            "common": ["Neurological: headache and dizziness, often from cyst inflammation", "Gut: abdominal pain, nausea", "Liver: raised enzymes", "Hair: reversible thinning with long courses"],
-            "serious": ["Seizures, raised intracranial pressure or new deficit as cysts die", "Bone marrow suppression (agranulocytosis, pancytopenia), including fatal cases", "Hepatitis", "Retinal damage when retinal cysts are present", "Severe skin reactions (rare)"],
+            "common": [
+                "Headache and dizziness are common, often from inflammation around the cysts.",
+                "Abdominal pain and nausea may occur.",
+                "Liver enzymes may rise.",
+                "Hair may thin with long courses and grows back.",
+            ],
+            "serious": [
+                "As cysts die, seizures, raised intracranial pressure or a new deficit can occur.",
+                "Bone marrow suppression (agranulocytosis and pancytopenia) can occur and has been fatal.",
+                "Hepatitis can occur.",
+                "The retina can be damaged when it holds cysts.",
+                "Severe skin reactions are rare.",
+            ],
         },
-        "interactions": ["Dexamethasone: albendazole sulfoxide levels about 56% higher", "Praziquantel: sulfoxide exposure about 50% higher", "Cimetidine: higher levels in bile and cyst fluid", "Carbamazepine, phenytoin and phenobarbital: may lower levels", "Theophylline: check levels"],
-        "contra": ["Hypersensitivity to benzimidazoles", "Neurocysticercosis with untreated hydrocephalus or diffuse cerebral oedema (Infectious Diseases Society of America)"],
-        "cautions": ["Liver disease", "Low blood counts", "Ocular cysticercosis: examine the fundi first; eye cysts need surgery"],
+        "interactions": [
+            "Dexamethasone raises albendazole sulfoxide levels by about 56%.",
+            "Praziquantel raises exposure to the sulfoxide by about 50%.",
+            "Cimetidine raises levels in bile and cyst fluid.",
+            "Carbamazepine, phenytoin and phenobarbital may lower its level.",
+            "Check theophylline levels.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to a benzimidazole.",
+            "Do not give it for neurocysticercosis with untreated hydrocephalus or diffuse cerebral oedema (Infectious Diseases Society of America).",
+        ],
+        "cautions": [
+            "Take care in liver disease.",
+            "Take care when blood counts are low.",
+            "Examine the fundi first. Cysts in the eye need surgery.",
+        ],
         "boxed": [],
-        "admin": ["Take with a fatty meal to improve absorption", "Tablets may be crushed or chewed for children", "Continue antiseizure medicine throughout"],
-        "monitor": ["Fundoscopy before treatment", "Full blood count and liver tests at the start and every 2 weeks on long courses", "Neurological status and seizures during treatment", "Repeat MRI at about 6 months to judge cyst resolution"],
+        "admin": [
+            "Take it with a fatty meal, which improves absorption.",
+            "Tablets may be crushed or chewed for children.",
+            "Continue the antiseizure medicine throughout.",
+        ],
+        "monitor": [
+            "Examine the fundi before treatment.",
+            "Check the full blood count and liver tests at the start, and every 2 weeks on long courses.",
+            "Follow neurological status and seizures during treatment.",
+            "Repeat the MRI at about 6 months to judge whether the cysts have resolved.",
+        ],
         "refs": ["r3n_albenza", "r3n_idsa_ncc", "pi"],
         "check": ["Deworming doses follow India's National Deworming Day practice, not a cited source", "Contraception duration after the last dose varies between label versions; check the current label", "Repeat MRI at about 6 months is general teaching"],
     },
 
     "praziquantel": {
-        "summary": "Anthelmintic for schistosomiasis and liver flukes, used off-label with albendazole in neurocysticercosis with more than 2 viable cysts. Rifampicin and enzyme-inducing drugs can make it ineffective.",
+        "summary": "Praziquantel treats schistosomiasis and liver flukes. It is used off-label with albendazole in neurocysticercosis with more than 2 viable cysts. Rifampicin and other enzyme inducers can make it ineffective.",
         "adult": [
             {"for": "Neurocysticercosis, more than 2 viable parenchymal cysts", "routes": [
                 {"route": "Oral", "lines": ["50 mg/kg a day in 3 doses with albendazole 15 mg/kg a day, for 10 to 14 days (Infectious Diseases Society of America 2017)", "Give corticosteroids from before the first dose"]},
@@ -415,26 +788,61 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No dose change is needed"],
-        "hepatic": ["Moderate or severe impairment (Child-Pugh B or C): higher, longer exposure; use with care"],
-        "pregnancy": ["Limited human data; WHO supports treating schistosomiasis in pregnancy", "Neurocysticercosis treatment is usually deferred until after delivery"],
-        "lactation": ["Enters milk; older labels advise not breastfeeding on the day of treatment and for 72 hours after"],
-        "moa": "Increases calcium entry into parasite cells, causing spastic paralysis and damage to the outer tegument, which exposes the parasite to host immunity.",
+        "hepatic": [
+            "In moderate or severe impairment (Child-Pugh B or C) exposure is higher and longer, so use it with care.",
+        ],
+        "pregnancy": [
+            "Human data are limited. WHO supports treating schistosomiasis in pregnancy.",
+            "Treatment of neurocysticercosis is usually left until after delivery.",
+        ],
+        "lactation": [
+            "It enters milk. Older labels advise not breastfeeding on the day of treatment and for 72 hours after.",
+        ],
+        "moa": "It lets more calcium into the parasite's cells, which causes spastic paralysis and damages its outer surface, so host immunity can attack it.",
         "adverse": {
-            "common": ["Neurological: headache, dizziness, drowsiness", "Gut: abdominal pain, nausea", "General: malaise, fever, urticaria"],
-            "serious": ["Worsening of neurological symptoms in cysticercosis (seizures, raised pressure)", "Arrhythmias such as bradycardia and heart block", "Hypersensitivity reactions"],
+            "common": [
+                "Headache, dizziness and drowsiness are common.",
+                "Abdominal pain and nausea may occur.",
+                "Malaise, fever and urticaria may occur.",
+            ],
+            "serious": [
+                "In cysticercosis neurological symptoms can worsen, with seizures and raised pressure.",
+                "Arrhythmias such as bradycardia and heart block can occur.",
+                "Hypersensitivity reactions can occur.",
+            ],
         },
-        "interactions": ["Rifampicin: contraindicated; levels may become undetectable", "Phenytoin, carbamazepine, phenobarbital, efavirenz: lower levels; avoid or expect reduced effect", "Dexamethasone: may lower levels", "Cimetidine, ketoconazole, itraconazole, erythromycin, grapefruit juice: raise levels"],
-        "contra": ["Ocular cysticercosis (risk of permanent eye damage)", "Taking strong CYP3A inducers such as rifampicin", "Hypersensitivity"],
-        "cautions": ["Liver impairment", "Arrhythmia", "Epilepsy and cerebral cysticercosis: treat in hospital"],
+        "interactions": [
+            "It is contraindicated with rifampicin, because its level may become undetectable.",
+            "Phenytoin, carbamazepine, phenobarbital and efavirenz lower its level. Avoid them, or expect a weaker effect.",
+            "Dexamethasone may lower its level.",
+            "Cimetidine, ketoconazole, itraconazole, erythromycin and grapefruit juice raise its level.",
+        ],
+        "contra": [
+            "Do not give it in ocular cysticercosis, because the eye can be damaged permanently.",
+            "Do not give it with a strong CYP3A inducer such as rifampicin.",
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Take care in liver impairment.",
+            "Take care in arrhythmia.",
+            "Treat patients with epilepsy or cerebral cysticercosis in hospital.",
+        ],
         "boxed": [],
-        "admin": ["Swallow whole with water during a meal; the tablets taste bitter", "Space doses 4 to 6 hours apart", "No driving or machinery on the day of treatment and the next day"],
-        "monitor": ["Neurological status in hospital during neurocysticercosis treatment", "Heart rhythm in patients with heart disease"],
+        "admin": [
+            "Swallow it whole with water during a meal, because the tablets taste bitter.",
+            "Space doses 4 to 6 hours apart.",
+            "Do not drive or use machinery on the day of treatment and the next day.",
+        ],
+        "monitor": [
+            "During treatment of neurocysticercosis follow neurological status in hospital.",
+            "Monitor heart rhythm in patients with heart disease.",
+        ],
         "refs": ["r3n_biltricide", "r3n_idsa_ncc", "pi"],
         "check": ["The lower age limit for paediatric use differs between labels; check the product", "Dexamethasone lowering praziquantel levels rests on pharmacokinetic studies, not the cited label"],
     },
 
     "pyrimethamine": {
-        "summary": "Folate antagonist given with sulfadiazine (or clindamycin) and folinic acid for cerebral toxoplasmosis, mostly in people with HIV. Folinic acid, not folic acid, protects the marrow.",
+        "summary": "Pyrimethamine is a folate antagonist for cerebral toxoplasmosis, mostly in people with HIV. It is given with sulfadiazine (or clindamycin) and folinic acid. Folinic acid protects the marrow, and folic acid does not.",
         "adult": [
             {"for": "Toxoplasma encephalitis, acute", "routes": [
                 {"route": "Oral", "lines": ["200 mg once, then 50 mg daily (60 kg or less) or 75 mg daily (over 60 kg)", "Give with sulfadiazine 1 g (60 kg or less) or 1.5 g (over 60 kg) every 6 hours", "Add leucovorin 10 to 25 mg daily; treat for at least 6 weeks"]},
@@ -450,27 +858,63 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Congenital toxoplasmosis is treated by paediatric infectious disease specialists.",
-        "renal": ["No specific dose change; sulfadiazine needs dose adjustment and good hydration"],
-        "hepatic": ["Use with care in liver impairment"],
-        "pregnancy": ["Teratogenic in animals; avoid in the first trimester where possible", "Toxoplasmosis in pregnancy needs specialist care; always give leucovorin"],
-        "lactation": ["Enters breast milk; weigh benefit, and watch the infant for marrow effects"],
-        "moa": "Inhibits protozoal dihydrofolate reductase. With a sulfonamide it blocks two steps of folate synthesis, killing Toxoplasma tachyzoites. At treatment doses it also blocks human folate use.",
+        "renal": [
+            "There is no specific dose change. Sulfadiazine needs a dose adjustment and good hydration.",
+        ],
+        "hepatic": [
+            "Use it with care in liver impairment.",
+        ],
+        "pregnancy": [
+            "It causes malformations in animals, so avoid it in the first trimester where possible.",
+            "Toxoplasmosis in pregnancy needs specialist care. Always give leucovorin.",
+        ],
+        "lactation": [
+            "It enters breast milk. Weigh the benefit, and watch the infant for effects on the marrow.",
+        ],
+        "moa": "It inhibits protozoal dihydrofolate reductase. With a sulfonamide it blocks two steps of folate synthesis and kills Toxoplasma tachyzoites. At treatment doses it also blocks human use of folate.",
         "adverse": {
-            "common": ["Blood: macrocytic anaemia, low white cells and platelets", "Gut: nausea, anorexia, glossitis", "Skin: rash"],
-            "serious": ["Severe bone marrow suppression", "Severe skin reactions, mostly from the sulfonamide partner", "Seizures, especially in overdose or epilepsy"],
+            "common": [
+                "Macrocytic anaemia and low white cells and platelets are common.",
+                "Nausea, poor appetite and a sore tongue may occur.",
+                "A rash may appear.",
+            ],
+            "serious": [
+                "Severe bone marrow suppression can occur.",
+                "Severe skin reactions can occur, mostly from the sulfonamide given with it.",
+                "Seizures can occur, especially in overdose or epilepsy.",
+            ],
         },
-        "interactions": ["Sulfonamides, co-trimoxazole, zidovudine, methotrexate, proguanil: more marrow suppression", "Lorazepam: mild hepatotoxicity reported", "Folic acid: can reduce efficacy; use folinic acid"],
-        "contra": ["Megaloblastic anaemia from folate deficiency", "Hypersensitivity"],
-        "cautions": ["Seizure disorders: start with a smaller dose", "Possible folate deficiency, kidney or liver impairment", "G6PD deficiency (with sulfadiazine)"],
+        "interactions": [
+            "Sulfonamides, co-trimoxazole, zidovudine, methotrexate and proguanil add to marrow suppression.",
+            "Mild liver toxicity has been reported with lorazepam.",
+            "Folic acid can reduce its effect, so use folinic acid.",
+        ],
+        "contra": [
+            "Do not give it in megaloblastic anaemia from folate deficiency.",
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "In seizure disorders start with a smaller dose.",
+            "Take care in possible folate deficiency and in kidney or liver impairment.",
+            "Take care in G6PD deficiency when sulfadiazine is given too.",
+        ],
         "boxed": [],
-        "admin": ["Take with food to reduce nausea", "Drink plenty of fluid with sulfadiazine to prevent crystalluria", "Single-agent pyrimethamine is hard to obtain in India; co-trimoxazole is often used instead"],
-        "monitor": ["Full blood count twice weekly at high doses", "Creatinine and urine (sulfadiazine)", "Clinical and imaging response at 2 to 3 weeks"],
+        "admin": [
+            "Take it with food to reduce nausea.",
+            "With sulfadiazine drink plenty of fluid to prevent crystals in the urine.",
+            "Pyrimethamine alone is hard to obtain in India, and co-trimoxazole is often used instead.",
+        ],
+        "monitor": [
+            "At high doses check the full blood count twice a week.",
+            "With sulfadiazine check creatinine and urine.",
+            "Judge the clinical and imaging response at 2 to 3 weeks.",
+        ],
         "refs": ["r3n_pyrimethamine", "r3n_nih_toxo", "pi"],
         "check": ["Paediatric doses are from the NIH paediatric opportunistic infection guideline, not a cited source", "Availability of single-agent pyrimethamine in India is from practice reports"],
     },
 
     "artesunate": {
-        "summary": "Injectable artemisinin and first-line treatment for severe and cerebral malaria in adults, children and pregnancy. Follow with a full course of oral artemisinin combination therapy.",
+        "summary": "Injectable artesunate is the first-line treatment for severe and cerebral malaria in adults, children and pregnancy. Follow it with a full course of oral artemisinin combination therapy.",
         "adult": [
             {"for": "Severe or cerebral malaria", "routes": [
                 {"route": "IV or IM", "lines": ["2.4 mg/kg at 0, 12 and 24 hours, then once daily until oral treatment is possible", "Give at least 24 hours (3 doses) of parenteral treatment", "Then a full 3-day oral ACT: AS+SP in most of India; artemether-lumefantrine in north-eastern states (NVBDCP)"]},
@@ -488,19 +932,46 @@ DETAIL = {
         "paeds_note": "",
         "renal": ["No dose change is needed"],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Use for severe malaria in any trimester; do not delay treatment", "Uncomplicated malaria in the first trimester: national malaria guideline 2013 advises oral quinine for 7 days"],
+        "pregnancy": [
+            "Use it for severe malaria in any trimester, and do not delay treatment.",
+            "For uncomplicated malaria in the first trimester, the national malaria guideline of 2013 advises oral quinine for 7 days.",
+        ],
         "lactation": ["It is compatible with breastfeeding"],
-        "moa": "Converted quickly to dihydroartemisinin. Its endoperoxide bridge reacts with haem iron to form free radicals that kill blood-stage parasites, including young ring forms, faster than quinine.",
+        "moa": "It is quickly converted to dihydroartemisinin. Its endoperoxide bridge reacts with haem iron to form free radicals, which kill blood-stage parasites faster than quinine, including young ring forms.",
         "adverse": {
-            "common": ["Blood: fall in haemoglobin, low reticulocyte count early", "Gut: nausea, vomiting", "Dizziness, rash"],
-            "serious": ["Delayed post-artesunate haemolysis, 7 or more days after starting", "Hypersensitivity, including anaphylaxis", "Acute kidney injury, haemoglobinuria and jaundice (in severe malaria trials)"],
+            "common": [
+                "Haemoglobin falls, and the reticulocyte count is low early on.",
+                "Nausea and vomiting may occur.",
+                "Dizziness and rash may occur.",
+            ],
+            "serious": [
+                "Delayed haemolysis can follow 7 or more days after starting.",
+                "Hypersensitivity, including anaphylaxis, can occur.",
+                "In trials of severe malaria acute kidney injury, haemoglobinuria and jaundice occurred.",
+            ],
         },
-        "interactions": ["Strong UGT inducers, ritonavir and nevirapine: may lower dihydroartemisinin levels", "Strong UGT inhibitors: may raise dihydroartemisinin exposure"],
-        "contra": ["Known serious hypersensitivity to artesunate"],
-        "cautions": ["Check G6PD before primaquine", "Hypoglycaemia is common in cerebral malaria (and with quinine); check glucose often"],
+        "interactions": [
+            "Strong UGT inducers, ritonavir and nevirapine may lower dihydroartemisinin levels.",
+            "Strong UGT inhibitors may raise them.",
+        ],
+        "contra": [
+            "Do not give it after serious hypersensitivity to artesunate.",
+        ],
+        "cautions": [
+            "Check G6PD before giving primaquine.",
+            "Hypoglycaemia is common in cerebral malaria, and with quinine, so check glucose often.",
+        ],
         "boxed": [],
-        "admin": ["US product: reconstitute 110 mg vial to 10 mg/mL; slow IV bolus over 1 to 2 minutes; use within 1.5 hours", "60 mg vial (WHO and Indian products): dissolve in 1 mL 5% sodium bicarbonate, then dilute with saline or 5% glucose", "Not as a continuous infusion"],
-        "monitor": ["Haemoglobin weekly for 4 weeks after treatment (CDC)", "Parasite count every 12 to 24 hours", "Glucose, kidney function and conscious level in cerebral malaria"],
+        "admin": [
+            "Reconstitute the US 110 mg vial to 10 mg/mL. Give it as a slow IV bolus over 1 to 2 minutes, and use it within 1.5 hours.",
+            "Dissolve the 60 mg vial (WHO and Indian products) in 1 mL of 5% sodium bicarbonate, then dilute it with saline or 5% glucose.",
+            "Do not give it as a continuous infusion.",
+        ],
+        "monitor": [
+            "Check haemoglobin every week for 4 weeks after treatment (CDC).",
+            "Check the parasite count every 12 to 24 hours.",
+            "In cerebral malaria check glucose, kidney function and conscious level.",
+        ],
         "refs": ["r3n_artesunate", "r3n_who_malaria", "r3n_cdc_malaria", "d07_nvbdcp2013", "pi"],
         "check": ["60 mg vial reconstitution steps follow the WHO-prequalified product insert as usually described; check the insert of the product in use", "WHO now also allows artemether-lumefantrine in the first trimester; national malaria guideline 2013 has not been checked for an update"],
     },
@@ -531,11 +1002,20 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Use a sucrose-free product at the slowest practical rate", "Ensure good hydration; avoid loop diuretics", "Check creatinine before and after each course"],
+        "renal": [
+            "Use a sucrose-free product at the slowest practical rate.",
+            "Keep the patient well hydrated, and avoid loop diuretics.",
+            "Check creatinine before and after each course.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Widely used; IgG crosses the placenta mainly in the third trimester", "No harmful effects are expected from clinical experience"],
-        "lactation": ["Compatible; immunoglobulin in milk may protect the infant"],
-        "moa": "Saturates the neonatal Fc receptor so pathogenic IgG is broken down faster. It also blocks Fc receptors on immune cells, neutralises autoantibodies through anti-idiotypes and inhibits complement.",
+        "pregnancy": [
+            "It is widely used. IgG crosses the placenta mainly in the third trimester.",
+            "From clinical experience no harm is expected.",
+        ],
+        "lactation": [
+            "It is compatible with breastfeeding. Immunoglobulin in milk may protect the infant.",
+        ],
+        "moa": "It saturates the neonatal Fc receptor, so harmful IgG is broken down faster. It also blocks Fc receptors on immune cells, neutralises autoantibodies and inhibits complement.",
         "adverse": {
             "common": [
                 "Headache, fever, chills, flushing, muscle pain and nausea are common during the infusion. Slow the rate.",
@@ -567,7 +1047,9 @@ DETAIL = {
             "Kidney injury is more likely with kidney disease, diabetes and dehydration.",
             "The volume can precipitate heart failure.",
         ],
-        "boxed": ["US labels: thrombosis may occur; kidney dysfunction and failure, mainly with sucrose-containing products; use the minimum dose and rate in at-risk patients"],
+        "boxed": [
+            "US labels warn that thrombosis may occur. Kidney dysfunction and failure may also occur, mainly with products that contain sucrose. In patients at risk use the minimum dose and rate.",
+        ],
         "admin": [
             "Follow the rates of the product. For 10% Privigen, start at 0.3 mL/kg/h for 30 minutes, and increase to 4.8 mL/kg/h at most.",
             "Indian products come as 5% and 10%, and their rates differ.",
@@ -585,7 +1067,7 @@ DETAIL = {
     },
 
     "tetanus-immunoglobulin": {
-        "summary": "Human antitoxin given IM for tetanus-prone wounds in incompletely immunised people and as part of treatment of established tetanus. It neutralises circulating toxin only, not toxin already bound to nerves.",
+        "summary": "Tetanus immunoglobulin is human antitoxin given IM. It is for tetanus-prone wounds in people who are not fully immunised, and it is part of the treatment of tetanus itself. It neutralises only circulating toxin, not toxin already bound to nerves.",
         "adult": [
             {"for": "Prophylaxis of tetanus-prone wounds", "routes": [
                 {"route": "Deep IM", "lines": ["250 units once, with tetanus toxoid (Td) at the same time in a different limb", "Complete a primary Td series if the vaccination history is uncertain"]},
@@ -602,19 +1084,45 @@ DETAIL = {
         "paeds_note": "",
         "renal": ["No dose change is needed"],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Give if clearly needed; no animal studies, but human immunoglobulins have long use in pregnancy"],
-        "lactation": ["No known risk to the breastfed infant"],
-        "moa": "Supplies preformed human IgG antibodies that bind and neutralise circulating tetanospasmin before it enters nerve terminals. It gives passive immunity for about 3 to 4 weeks.",
+        "pregnancy": [
+            "Give it if it is clearly needed. There are no animal studies, but human immunoglobulins have long been used in pregnancy.",
+        ],
+        "lactation": [
+            "There is no known risk to the breastfed infant.",
+        ],
+        "moa": "It supplies ready-made human IgG that binds and neutralises circulating tetanospasmin before it enters nerve terminals. The passive immunity lasts about 3 to 4 weeks.",
         "adverse": {
-            "common": ["Injection site: pain, tenderness, stiffness", "Low-grade fever"],
-            "serious": ["Anaphylaxis (rare)", "Severe hypotension and anaphylaxis-like reaction if given IV by mistake"],
+            "common": [
+                "The injection site may hurt, feel tender or stiffen.",
+                "A low fever may occur.",
+            ],
+            "serious": [
+                "Anaphylaxis is rare.",
+                "If it is given IV by mistake severe hypotension and a reaction like anaphylaxis can occur.",
+            ],
         },
-        "interactions": ["Live viral vaccines (measles, mumps, rubella): defer for about 3 months", "Tetanus toxoid: can be given at the same visit at a different site"],
-        "contra": ["None known (label)"],
-        "cautions": ["Severe thrombocytopenia or coagulation disorder: use only if benefit outweighs risk", "Previous systemic reaction to human immunoglobulin"],
+        "interactions": [
+            "After it wait about 3 months before live viral vaccines (measles, mumps, rubella).",
+            "Tetanus toxoid can be given at the same visit at a different site.",
+        ],
+        "contra": [
+            "The label lists no known contraindication.",
+        ],
+        "cautions": [
+            "In severe thrombocytopenia or a coagulation disorder use it only if the benefit outweighs the risk.",
+            "Take care after a systemic reaction to human immunoglobulin.",
+        ],
         "boxed": [],
-        "admin": ["IM only, into the deltoid or lateral thigh; avoid the buttock (sciatic nerve)", "Aspirate first to avoid a vessel", "Use a separate syringe and limb from the toxoid", "Where human TIG is unavailable, some Indian centres still use equine antitetanus serum after a sensitivity test"],
-        "monitor": ["In tetanus: spasms, airway, autonomic instability", "Injection site"],
+        "admin": [
+            "Give it IM only, into the deltoid or lateral thigh. Avoid the buttock because of the sciatic nerve.",
+            "Aspirate first to avoid a vessel.",
+            "Use a separate syringe and limb from the toxoid.",
+            "Where the human product is not available, some Indian centres still use equine antitetanus serum after a sensitivity test.",
+        ],
+        "monitor": [
+            "In tetanus watch spasms, the airway and autonomic instability.",
+            "Look at the injection site.",
+        ],
         "refs": ["r3a_hypertet", "r3a_cdc_tetanus", "pi"],
         "check": ["Intrathecal TIG has been studied in India and elsewhere but is not standard; not covered here", "Equine antitetanus serum use and dosing in India rests on practice, not a cited source"],
     },
@@ -637,11 +1145,21 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Excreted largely unchanged in urine: lower doses may be needed; titrate to effect"],
-        "hepatic": ["No dose change is described"],
-        "pregnancy": ["No harm to pregnancy seen in myasthenia; avoid excessive doses", "IV anticholinesterases can trigger uterine contractions late in pregnancy", "Watch the newborn for transient neonatal myasthenia"],
-        "lactation": ["Only negligible amounts enter milk; compatible with breastfeeding"],
-        "moa": "Reversibly inhibits acetylcholinesterase at the neuromuscular junction, so acetylcholine lasts longer and activates more of the remaining receptors. It is a quaternary amine and does not cross into the brain.",
+        "renal": [
+            "The kidney excretes most of it unchanged, so lower doses may be needed. Titrate to effect.",
+        ],
+        "hepatic": [
+            "No dose change is described.",
+        ],
+        "pregnancy": [
+            "No harm to pregnancy has been seen in myasthenia. Avoid excessive doses.",
+            "Late in pregnancy IV anticholinesterases can trigger uterine contractions.",
+            "Watch the newborn for transient neonatal myasthenia.",
+        ],
+        "lactation": [
+            "Only negligible amounts enter milk, and it is compatible with breastfeeding.",
+        ],
+        "moa": "It reversibly inhibits acetylcholinesterase at the neuromuscular junction, so acetylcholine lasts longer and activates more of the remaining receptors. It is a quaternary amine and does not cross into the brain.",
         "adverse": {
             "common": [
                 "Diarrhoea, abdominal cramps, nausea, salivation and sweating are common.",
@@ -685,7 +1203,7 @@ DETAIL = {
     },
 
     "azathioprine": {
-        "summary": "Oral purine antimetabolite used as a steroid-sparing immunosuppressant in myasthenia gravis, NMOSD and other neuroimmune disease. Full effect takes 6 to 18 months; check TPMT and monitor blood counts.",
+        "summary": "Azathioprine is an oral purine antimetabolite that spares steroids in myasthenia gravis, NMOSD and other neuroimmune disease. Its full effect takes 6 to 18 months. Check TPMT and monitor blood counts.",
         "adult": [
             {"for": "Myasthenia gravis, NMOSD and other neuroimmune disease (off-label)", "routes": [
                 {"route": "Oral", "lines": ["Target 2 to 3 mg/kg a day; SmPC range for autoimmune disease 1 to 3 mg/kg a day", "Start 50 mg daily and increase by 50 mg every 1 to 2 weeks", "Keep steroids until it takes effect, then taper to the lowest effective dose"]},
@@ -695,27 +1213,70 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Used by paediatric specialists at similar mg/kg doses; no neurological licence.",
-        "renal": ["Consider a lower dose and monitor blood counts closely"],
-        "hepatic": ["Consider a lower dose; check liver tests often"],
-        "pregnancy": ["Crosses the placenta; use only if benefit outweighs risk", "Often continued in pregnancy for autoimmune disease under specialist care"],
-        "lactation": ["Small amounts of metabolite enter milk; often considered compatible; check the infant's blood count if concerned"],
-        "moa": "A prodrug of 6-mercaptopurine. Its thioguanine nucleotides block purine synthesis and induce apoptosis of activated T and B lymphocytes, reducing autoantibody production.",
+        "renal": [
+            "Consider a lower dose, and monitor blood counts closely.",
+        ],
+        "hepatic": [
+            "Consider a lower dose, and check liver tests often.",
+        ],
+        "pregnancy": [
+            "It crosses the placenta. Use it only if the benefit outweighs the risk.",
+            "In autoimmune disease it is often continued in pregnancy under specialist care.",
+        ],
+        "lactation": [
+            "A small amount of metabolite enters milk. It is often considered compatible. If you are concerned, check the infant's blood count.",
+        ],
+        "moa": "It is a prodrug of 6-mercaptopurine. Its thioguanine nucleotides block purine synthesis and kill activated T and B lymphocytes, so fewer autoantibodies are made.",
         "adverse": {
-            "common": ["Gut: nausea, vomiting (take with food)", "Blood: leucopenia", "Flu-like hypersensitivity: fever, rash, myalgia in the first weeks"],
-            "serious": ["Bone marrow suppression, including aplastic anaemia", "Serious infections, including viral and opportunistic", "Hepatotoxicity, including non-cirrhotic portal hypertension", "Pancreatitis", "Skin cancer and lymphoma with long-term use", "Progressive multifocal leukoencephalopathy (very rare)"],
+            "common": [
+                "Nausea and vomiting are common, so take it with food.",
+                "White cells may fall.",
+                "In the first weeks a flu-like hypersensitivity may cause fever, rash and muscle pain.",
+            ],
+            "serious": [
+                "The marrow can be suppressed, and aplastic anaemia can occur.",
+                "Serious infections can occur, including viral and opportunistic ones.",
+                "The liver can be injured, and portal hypertension can occur without cirrhosis.",
+                "Pancreatitis can occur.",
+                "Long-term use can lead to skin cancer and lymphoma.",
+                "Progressive multifocal leukoencephalopathy is very rare.",
+            ],
         },
-        "interactions": ["Allopurinol and febuxostat: severe myelosuppression; reduce dose to 25% with allopurinol, avoid febuxostat", "Other myelosuppressants and co-trimoxazole: additive marrow toxicity", "Aminosalicylates (mesalazine, sulfasalazine): may need lower azathioprine doses", "Warfarin: effect may fall", "Non-depolarising neuromuscular blockers: effect opposed; suxamethonium potentiated", "Live vaccines: avoid during treatment and for 3 months after"],
-        "contra": ["Hypersensitivity to azathioprine or 6-mercaptopurine"],
-        "cautions": ["Low TPMT or NUDT15 activity", "Hepatitis B carriers and patients without varicella immunity", "Sun exposure: use sun protection"],
-        "boxed": ["US label: long-term immunosuppression raises the risk of malignancy, including lymphoma and hepatosplenic T-cell lymphoma"],
-        "admin": ["Take with or after food; swallow whole and do not split", "Handle as a cytotoxic drug"],
-        "monitor": ["Full blood count weekly for 8 weeks, then at least every 3 months", "Liver tests regularly", "TPMT (and NUDT15 where available) before starting", "Skin checks with long-term use"],
+        "interactions": [
+            "Allopurinol and febuxostat cause severe myelosuppression. With allopurinol reduce the dose to 25%, and avoid febuxostat.",
+            "Other myelosuppressants and co-trimoxazole add to marrow toxicity.",
+            "With mesalazine and sulfasalazine the azathioprine dose may need to be lower.",
+            "The effect of warfarin may fall.",
+            "It opposes non-depolarising neuromuscular blockers and strengthens suxamethonium.",
+            "Avoid live vaccines during treatment and for 3 months after.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to azathioprine or 6-mercaptopurine.",
+        ],
+        "cautions": [
+            "Take care when TPMT or NUDT15 activity is low.",
+            "Take care in hepatitis B carriers and patients without immunity to varicella.",
+            "Protect the skin from the sun.",
+        ],
+        "boxed": [
+            "The US label warns that long-term immunosuppression raises the risk of malignancy, including lymphoma and hepatosplenic T-cell lymphoma.",
+        ],
+        "admin": [
+            "Take it with or after food. Swallow it whole and do not split it.",
+            "Handle it as a cytotoxic drug.",
+        ],
+        "monitor": [
+            "Check the full blood count every week for 8 weeks, and then at least every 3 months.",
+            "Check liver tests regularly.",
+            "Check TPMT, and NUDT15 where available, before starting.",
+            "Check the skin in long-term use.",
+        ],
         "refs": ["r3n_azathioprine", "r3n_mg2016", "mg_consensus", "p3_kumpfel2023", "pi"],
         "check": ["Starting dose and titration steps are general teaching", "TPMT-based dose reduction amounts follow pharmacogenetic guidance not cited here", "Breastfeeding compatibility rests on secondary sources"],
     },
 
     "mycophenolate-mofetil": {
-        "summary": "Oral immunosuppressant used off-label as a steroid-sparing agent in myasthenia gravis, NMOSD and other neuroimmune disease. A major teratogen: strict contraception is essential.",
+        "summary": "Mycophenolate mofetil is an oral immunosuppressant. It is used off-label to spare steroids in myasthenia gravis, NMOSD and other neuroimmune disease. It often causes birth defects, so strict contraception is essential.",
         "adult": [
             {"for": "Myasthenia gravis, NMOSD and other neuroimmune disease (off-label)", "routes": [
                 {"route": "Oral", "lines": ["Start 500 mg twice daily and increase over 2 to 4 weeks", "Usual target 1 to 1.5 g twice daily", "Full effect may take 6 to 12 months; keep steroids meanwhile"]},
@@ -730,27 +1291,73 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Neurological use in children is specialist only.",
-        "renal": ["GFR below 25 mL/min/1.73 m2: avoid more than 1 g twice daily"],
-        "hepatic": ["No change needed in stable liver disease; monitor"],
-        "pregnancy": ["Contraindicated: miscarriage and major malformations (ear, face, heart)", "Two negative pregnancy tests 8 to 10 days apart before starting"],
-        "lactation": ["It is contraindicated"],
-        "moa": "Its active form, mycophenolic acid, inhibits inosine monophosphate dehydrogenase. Lymphocytes depend on this pathway for guanine synthesis, so T and B cell proliferation is selectively reduced.",
+        "renal": [
+            "GFR below 25 mL/min/1.73 m2: avoid more than 1 g twice daily",
+        ],
+        "hepatic": [
+            "No change is needed in stable liver disease, but monitor the patient.",
+        ],
+        "pregnancy": [
+            "It is contraindicated, because it causes miscarriage and major malformations of the ear, face and heart.",
+            "Before starting, have two negative pregnancy tests 8 to 10 days apart.",
+        ],
+        "lactation": [
+            "It is contraindicated.",
+        ],
+        "moa": "Its active form, mycophenolic acid, inhibits inosine monophosphate dehydrogenase. Lymphocytes depend on this pathway to make guanine, so T and B cells multiply less.",
         "adverse": {
-            "common": ["Gut: diarrhoea, nausea, vomiting, abdominal pain", "Blood: leucopenia, anaemia", "Infections: urinary, respiratory, herpes"],
-            "serious": ["Serious and opportunistic infections, including CMV", "Progressive multifocal leukoencephalopathy", "Pure red cell aplasia; severe neutropenia", "Hypogammaglobulinaemia and bronchiectasis", "Lymphoma and skin cancer"],
+            "common": [
+                "Diarrhoea, nausea, vomiting and abdominal pain are common.",
+                "White cells and haemoglobin may fall.",
+                "Urinary, respiratory and herpes infections may occur.",
+            ],
+            "serious": [
+                "Serious and opportunistic infections can occur, including CMV.",
+                "Progressive multifocal leukoencephalopathy can occur.",
+                "Pure red cell aplasia and severe neutropenia can occur.",
+                "Immunoglobulins can fall, and bronchiectasis can follow.",
+                "Lymphoma and skin cancer can occur.",
+            ],
         },
-        "interactions": ["Azathioprine: do not combine", "Aciclovir, ganciclovir and valganciclovir: both levels rise", "Proton pump inhibitors and antacids: lower exposure", "Colestyramine and sevelamer: reduce absorption", "Rifampicin: lowers exposure", "Live vaccines: avoid"],
-        "contra": ["Pregnancy, unless no suitable alternative", "Breastfeeding", "Women of childbearing potential without highly effective contraception", "Hypersensitivity"],
-        "cautions": ["Active gut disease", "Hepatitis B or C carriers", "Recurrent infection"],
-        "boxed": ["US label: embryofetal toxicity, malignancies and serious infections"],
-        "admin": ["Take at regular 12-hour intervals; do not crush tablets", "Highly effective contraception before, during and for 6 weeks after (women); men or partners for 90 days after", "No blood donation during and for 6 weeks after"],
-        "monitor": ["Full blood count weekly for a month, twice monthly for 2 months, then monthly in year 1", "Pregnancy tests", "Immunoglobulins if infections recur", "New neurological symptoms (PML)"],
+        "interactions": [
+            "Do not combine it with azathioprine.",
+            "With aciclovir, ganciclovir and valganciclovir both levels rise.",
+            "Proton pump inhibitors and antacids lower its exposure.",
+            "Colestyramine and sevelamer reduce its absorption.",
+            "Rifampicin lowers its exposure.",
+            "Avoid live vaccines.",
+        ],
+        "contra": [
+            "Do not give it in pregnancy unless there is no suitable alternative.",
+            "Do not give it during breastfeeding.",
+            "Do not give it to a woman who could become pregnant without highly effective contraception.",
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Take care in active gut disease.",
+            "Take care in hepatitis B or C carriers.",
+            "Take care in recurrent infection.",
+        ],
+        "boxed": [
+            "The US label warns of harm to the embryo and fetus, malignancies and serious infections.",
+        ],
+        "admin": [
+            "Take it at regular 12-hour intervals, and do not crush the tablets.",
+            "Women need highly effective contraception before, during and for 6 weeks after treatment. Men or their partners need it for 90 days after.",
+            "Do not donate blood during treatment or for 6 weeks after.",
+        ],
+        "monitor": [
+            "Check the full blood count every week for a month, twice a month for 2 months, and then every month in year 1.",
+            "Do pregnancy tests.",
+            "Check immunoglobulins if infections recur.",
+            "Look for new neurological symptoms, which may be PML.",
+        ],
         "refs": ["r3n_cellcept", "mg_consensus", "r3n_mg2016", "p3_kumpfel2023", "pi"],
         "check": ["Neurological starting dose and titration are general teaching", "Hepatic advice is general teaching"],
     },
 
     "rituximab": {
-        "summary": "Anti-CD20 monoclonal antibody that depletes B cells. In neurology it is used off-label for NMOSD, MuSK and refractory myasthenia gravis and autoimmune encephalitis. Screen for hepatitis B first.",
+        "summary": "Rituximab is an anti-CD20 monoclonal antibody that depletes B cells. In neurology it is used off-label for NMOSD, MuSK and refractory myasthenia gravis, and autoimmune encephalitis. Screen for hepatitis B first.",
         "adult": [
             {"for": "NMOSD (AQP4 antibody)", "routes": [
                 {"route": "IV infusion", "lines": ["1000 mg twice, 2 weeks apart, or 375 mg/m2 weekly for 4 weeks", "Repeat about every 6 months, or when B cells repopulate (NEMOS)"]},
@@ -772,26 +1379,69 @@ DETAIL = {
         ],
         "paeds_note": "Neurological use in children (NMOSD, autoimmune encephalitis) follows specialist protocols.",
         "renal": ["No dose change is needed"],
-        "hepatic": ["No data; hepatitis B reactivation can cause fulminant hepatitis"],
-        "pregnancy": ["Avoid; effective contraception during and for 12 months after the last dose", "Exposed newborns may have B-cell depletion; delay their live vaccines"],
-        "lactation": ["IgG passes into milk in small amounts and is poorly absorbed; data are limited"],
-        "moa": "Binds CD20 on pre-B and mature B cells and kills them by complement, antibody-dependent cytotoxicity and apoptosis. Plasma cells lack CD20, so existing antibody levels fall only slowly.",
+        "hepatic": [
+            "There are no data. If hepatitis B reactivates, fulminant hepatitis can follow.",
+        ],
+        "pregnancy": [
+            "Avoid it. Use effective contraception during treatment and for 12 months after the last dose.",
+            "Exposed newborns may have few B cells, so delay their live vaccines.",
+        ],
+        "lactation": [
+            "Small amounts of IgG pass into milk and are poorly absorbed. Data are limited.",
+        ],
+        "moa": "It binds CD20 on pre-B and mature B cells and kills them by complement, antibody-dependent cytotoxicity and apoptosis. Plasma cells lack CD20, so existing antibody levels fall only slowly.",
         "adverse": {
-            "common": ["Infusion reactions: fever, rigors, rash, hypotension, mostly with the first dose", "Infections: respiratory and urinary", "Blood: neutropenia"],
-            "serious": ["Severe infusion reactions, bronchospasm, cardiac events", "Hepatitis B reactivation", "Progressive multifocal leukoencephalopathy", "Late-onset neutropenia; hypogammaglobulinaemia", "Severe mucocutaneous reactions (rare); interstitial lung disease"],
+            "common": [
+                "Infusion reactions cause fever, rigors, rash and hypotension, mostly with the first dose.",
+                "Respiratory and urinary infections may occur.",
+                "Neutrophils may fall.",
+            ],
+            "serious": [
+                "Severe infusion reactions, bronchospasm and cardiac events can occur.",
+                "Hepatitis B can reactivate.",
+                "Progressive multifocal leukoencephalopathy can occur.",
+                "Neutrophils can fall late, and immunoglobulins can fall.",
+                "Severe mucocutaneous reactions are rare. Interstitial lung disease can occur.",
+            ],
         },
-        "interactions": ["Live vaccines: avoid; give non-live vaccines at least 4 weeks before the first dose", "Antihypertensives: consider holding for 12 hours before infusion", "Other immunosuppressants: additive infection risk"],
-        "contra": ["Active severe infection", "Severely immunocompromised state", "Severe heart failure (NYHA IV) or uncontrolled heart disease", "Hypersensitivity to rituximab or murine proteins"],
-        "cautions": ["Hepatitis B core antibody positive: give antiviral prophylaxis", "Low immunoglobulins before treatment", "Heart disease"],
-        "boxed": ["US label: fatal infusion reactions, severe mucocutaneous reactions, hepatitis B reactivation and progressive multifocal leukoencephalopathy"],
-        "admin": ["Premedicate with paracetamol, an antihistamine and methylprednisolone 100 mg IV, finished 30 minutes before", "First infusion: start 50 mg/h, increase by 50 mg/h every 30 minutes to 400 mg/h", "Later infusions: start 100 mg/h, increase by 100 mg/h every 30 minutes to 400 mg/h", "India: several biosimilars are available and widely used"],
-        "monitor": ["Hepatitis B surface antigen and core antibody before treatment", "Immunoglobulins before each course", "Observations during infusion", "CD19 B-cell counts to time re-dosing in NMOSD", "Neutrophils if fever develops"],
+        "interactions": [
+            "Avoid live vaccines. Give non-live vaccines at least 4 weeks before the first dose.",
+            "Consider holding antihypertensives for 12 hours before the infusion.",
+            "Other immunosuppressants add to infection.",
+        ],
+        "contra": [
+            "Do not give it in active severe infection.",
+            "Do not give it to a severely immunocompromised patient.",
+            "Do not give it in severe heart failure (NYHA IV) or uncontrolled heart disease.",
+            "Do not give it after hypersensitivity to rituximab or mouse proteins.",
+        ],
+        "cautions": [
+            "If hepatitis B core antibody is positive, give antiviral prophylaxis.",
+            "Take care when immunoglobulins are low before treatment.",
+            "Take care in heart disease.",
+        ],
+        "boxed": [
+            "The US label warns of fatal infusion reactions, severe mucocutaneous reactions, hepatitis B reactivation and progressive multifocal leukoencephalopathy.",
+        ],
+        "admin": [
+            "Premedicate with paracetamol, an antihistamine and methylprednisolone 100 mg IV, finished 30 minutes before.",
+            "Start the first infusion at 50 mg/h, and increase it by 50 mg/h every 30 minutes to 400 mg/h.",
+            "Start later infusions at 100 mg/h, and increase them by 100 mg/h every 30 minutes to 400 mg/h.",
+            "In India several biosimilars are available and widely used.",
+        ],
+        "monitor": [
+            "Check hepatitis B surface antigen and core antibody before treatment.",
+            "Check immunoglobulins before each course.",
+            "Observe the patient during the infusion.",
+            "In NMOSD use CD19 B-cell counts to time the next dose.",
+            "Check neutrophils if fever develops.",
+        ],
         "refs": ["r3n_mabthera", "mg_consensus", "p3_kumpfel2023", "p3_abboud2021", "pi"],
         "check": ["Lower-dose regimens (for example 100 to 500 mg) used in some Indian centres for NMOSD or myasthenia rest on observational studies, not on cited guidance"],
     },
 
     "efgartigimod": {
-        "summary": "Neonatal Fc receptor blocker that lowers IgG, including pathogenic autoantibodies. Licensed for AChR antibody positive generalised myasthenia gravis and, as a subcutaneous product, for CIDP.",
+        "summary": "Efgartigimod blocks the neonatal Fc receptor and so lowers IgG, including harmful autoantibodies. It is licensed for AChR antibody positive generalised myasthenia gravis and, as a subcutaneous product, for CIDP.",
         "adult": [
             {"for": "Generalised myasthenia gravis (AChR antibody positive)", "routes": [
                 {"route": "IV infusion", "lines": ["10 mg/kg over 1 hour once weekly for 4 weeks (one cycle); 1200 mg per infusion if 120 kg or more", "Further cycles by clinical response; earliest 7 weeks after the first dose of the last cycle"]},
@@ -803,27 +1453,60 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Safety and efficacy in children have not been established.",
-        "renal": ["No change in mild impairment; very limited data in moderate or severe impairment"],
+        "renal": [
+            "No change is needed in mild impairment. Data are very limited in moderate or severe impairment.",
+        ],
         "hepatic": ["There are no data"],
-        "pregnancy": ["No human data; use only if benefit outweighs risk", "Expect lower passive antibody protection in the newborn after third-trimester exposure"],
-        "lactation": ["No human data; use only if benefit outweighs risk"],
-        "moa": "A modified IgG1 Fc fragment that binds the neonatal Fc receptor and stops it recycling IgG. IgG, including autoantibodies, is then degraded faster; levels fall by about 60 to 70%.",
+        "pregnancy": [
+            "There are no human data. Use it only if the benefit outweighs the risk.",
+            "After exposure in the third trimester expect the newborn to have less antibody protection from the mother.",
+        ],
+        "lactation": [
+            "There are no human data. Use it only if the benefit outweighs the risk.",
+        ],
+        "moa": "It is a modified IgG1 Fc fragment that binds the neonatal Fc receptor and stops it recycling IgG. IgG, including autoantibodies, is then broken down faster, and levels fall by about 60 to 70%.",
         "adverse": {
-            "common": ["Injection site reactions (subcutaneous)", "Infections: upper respiratory, urinary, bronchitis", "Headache, nausea, myalgia"],
-            "serious": ["Hypersensitivity, including anaphylaxis", "Serious infection"],
+            "common": [
+                "The subcutaneous injection site may react.",
+                "Upper respiratory infection, urinary infection and bronchitis may occur.",
+                "Headache, nausea and muscle pain may occur.",
+            ],
+            "serious": [
+                "Hypersensitivity can occur, including anaphylaxis.",
+                "Serious infection can occur.",
+            ],
         },
-        "interactions": ["IVIg and IgG monoclonal antibodies: their levels fall; start them at least 2 weeks after the last dose", "Plasma exchange and immunoadsorption: remove efgartigimod", "Live vaccines: not recommended; give at least 4 weeks before or 2 weeks after treatment"],
-        "contra": ["Hypersensitivity to efgartigimod or excipients"],
-        "cautions": ["Active serious infection: consider delaying", "Myasthenic crisis (MGFA class V): not studied", "Reducing other myasthenia treatments: monitor closely"],
+        "interactions": [
+            "It lowers the levels of IVIg and IgG monoclonal antibodies. Start them at least 2 weeks after its last dose.",
+            "Plasma exchange and immunoadsorption remove it.",
+            "Live vaccines are not recommended. Give them at least 4 weeks before or 2 weeks after treatment.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to efgartigimod or its excipients.",
+        ],
+        "cautions": [
+            "In active serious infection consider delaying it.",
+            "It has not been studied in myasthenic crisis (MGFA class V).",
+            "When you reduce other myasthenia treatment, monitor closely.",
+        ],
         "boxed": [],
-        "admin": ["IV: dilute in saline and infuse over 1 hour through a 0.2 micron filter", "Subcutaneous: inject over 20 to 30 seconds into the abdomen; never IV", "Observe for 30 to 60 minutes after early doses", "Check current availability and approval in India"],
-        "monitor": ["Signs of infection", "Hypersensitivity during and after dosing", "Myasthenia or INCAT scores to time further cycles"],
+        "admin": [
+            "For IV use dilute it in saline and infuse it over 1 hour through a 0.2 micron filter.",
+            "For subcutaneous use inject it over 20 to 30 seconds into the abdomen, and never IV.",
+            "After early doses observe for 30 to 60 minutes.",
+            "Check whether it is available and approved in India.",
+        ],
+        "monitor": [
+            "Look for signs of infection.",
+            "Watch for hypersensitivity during and after each dose.",
+            "Use myasthenia or INCAT scores to time further cycles.",
+        ],
         "refs": ["r3n_vyvgart", "d07_vyvgart_sc", "pi"],
         "check": ["The in-line filter detail and the size of IgG reduction are from general product information, not confirmed in the cited SmPC text"],
     },
 
     "cyclophosphamide": {
-        "summary": "Alkylating agent used as IV pulse therapy for severe or refractory neuroimmune disease, such as autoimmune encephalitis, CNS vasculitis and neuropsychiatric lupus. It is cytotoxic, with marrow, bladder and fertility risks.",
+        "summary": "Cyclophosphamide is an alkylating agent. It is given as IV pulses for severe or refractory neuroimmune disease, such as autoimmune encephalitis, CNS vasculitis and neuropsychiatric lupus. It is cytotoxic and can harm the marrow, bladder and fertility.",
         "adult": [
             {"for": "Severe autoimmune disease (UK SmPC)", "routes": [
                 {"route": "IV pulse", "lines": ["500 to 1000 mg/m2 once a month"]},
@@ -837,28 +1520,77 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Paediatric neuroimmune use follows specialist protocols only.",
-        "renal": ["GFR below 10 mL/min: reduce dose by half", "Dialysable; give after haemodialysis"],
-        "hepatic": ["Bilirubin 3.1 to 5 mg/dL: reduce dose by a quarter", "Severe impairment may reduce activation"],
-        "pregnancy": ["Teratogenic and fetotoxic; avoid, especially in the first trimester", "Contraception for 12 months after treatment (women) and 6 months (men)"],
-        "lactation": ["It is contraindicated"],
-        "moa": "A prodrug activated in the liver to phosphoramide mustard, which cross-links DNA and kills dividing cells. Lymphocytes, especially B cells, are very sensitive, which gives strong immunosuppression.",
+        "renal": [
+            "GFR below 10 mL/min: reduce dose by half",
+            "Dialysis removes it, so give it after haemodialysis.",
+        ],
+        "hepatic": [
+            "When bilirubin is 3.1 to 5 mg/dL reduce the dose by a quarter.",
+            "Severe impairment may reduce its activation.",
+        ],
+        "pregnancy": [
+            "It causes malformations and is toxic to the fetus. Avoid it, especially in the first trimester.",
+            "Women need contraception for 12 months after treatment, and men for 6 months.",
+        ],
+        "lactation": [
+            "It is contraindicated.",
+        ],
+        "moa": "It is a prodrug that the liver turns into phosphoramide mustard, which cross-links DNA and kills dividing cells. Lymphocytes, especially B cells, are very sensitive, which gives strong immunosuppression.",
         "adverse": {
-            "common": ["Gut: nausea and vomiting", "Hair: alopecia", "Blood: leucopenia, lowest at 1 to 2 weeks", "Amenorrhoea"],
-            "serious": ["Serious infection, including Pneumocystis", "Haemorrhagic cystitis; bladder cancer later", "Infertility in both sexes", "Hyponatraemia (SIADH)", "Cardiotoxicity at high doses; pulmonary toxicity", "Secondary malignancy, including leukaemia"],
+            "common": [
+                "Nausea and vomiting are common.",
+                "Hair may fall out.",
+                "White cells fall and are lowest at 1 to 2 weeks.",
+                "Periods may stop.",
+            ],
+            "serious": [
+                "Serious infection can occur, including Pneumocystis.",
+                "Haemorrhagic cystitis can occur, and bladder cancer can follow later.",
+                "Both sexes can become infertile.",
+                "Hyponatraemia (SIADH) can occur.",
+                "High doses can damage the heart. The lungs can also be damaged.",
+                "Second cancers can occur, including leukaemia.",
+            ],
         },
-        "interactions": ["Allopurinol, azathioprine and other myelosuppressants: more marrow toxicity", "Azole antifungals, ciprofloxacin and CYP inducers or inhibitors: change activation", "Suxamethonium: prolonged apnoea if given within 10 days", "Anthracyclines: more cardiotoxicity", "Live vaccines: avoid"],
-        "contra": ["Acute infection or urinary tract infection", "Existing marrow failure", "Urinary outflow obstruction or acute urothelial toxicity", "Breastfeeding", "Hypersensitivity"],
-        "cautions": ["Diabetes, kidney or liver impairment", "Previous radiotherapy or cardiotoxic drugs", "Fertility: counsel and offer sperm or oocyte preservation"],
+        "interactions": [
+            "Allopurinol, azathioprine and other myelosuppressants add to marrow toxicity.",
+            "Azole antifungals, ciprofloxacin and CYP inducers or inhibitors change its activation.",
+            "Suxamethonium can cause prolonged apnoea if it is given within 10 days.",
+            "Anthracyclines add to damage to the heart.",
+            "Avoid live vaccines.",
+        ],
+        "contra": [
+            "Do not give it in acute infection or urinary tract infection.",
+            "Do not give it in existing marrow failure.",
+            "Do not give it in urinary outflow obstruction or acute urothelial toxicity.",
+            "Do not give it during breastfeeding.",
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Take care in diabetes and in kidney or liver impairment.",
+            "Take care after radiotherapy or cardiotoxic drugs.",
+            "Counsel about fertility, and offer to preserve sperm or oocytes.",
+        ],
         "boxed": [],
-        "admin": ["Infuse in saline over 30 minutes to 2 hours, preferably in the morning", "Hydrate well before and for 24 hours after; empty the bladder often", "Give mesna and antiemetics per local protocol", "Prepare and handle as a cytotoxic"],
-        "monitor": ["Full blood count before each pulse and at 10 to 14 days", "Urine for blood", "Sodium, creatinine and liver tests", "Signs of infection"],
+        "admin": [
+            "Infuse it in saline over 30 minutes to 2 hours, preferably in the morning.",
+            "Hydrate well before it and for 24 hours after, and empty the bladder often.",
+            "Give mesna and antiemetics by local protocol.",
+            "Prepare and handle it as a cytotoxic drug.",
+        ],
+        "monitor": [
+            "Check the full blood count before each pulse and at 10 to 14 days.",
+            "Check urine for blood.",
+            "Check sodium, creatinine and liver tests.",
+            "Look for signs of infection.",
+        ],
         "refs": ["r3n_cyclophosphamide", "p3_abboud2021", "ismp_high", "pi"],
         "check": ["Nadir blood count timing and Pneumocystis prophylaxis practice rest on general teaching"],
     },
 
     # ------------------------------------------------------------------ MS disease-modifying therapies
     "interferon-beta-1a": {
-        "summary": "Injected immunomodulatory cytokine for relapsing multiple sclerosis. A long-established, modestly effective option that is safe in pregnancy and breastfeeding.",
+        "summary": "Interferon beta-1a is an injected cytokine that modulates immunity in relapsing multiple sclerosis. It is long established and modestly effective, and it is safe in pregnancy and breastfeeding.",
         "adult": [
             {"for": "Relapsing MS: Rebif (subcutaneous)", "routes": [
                 {"route": "Subcutaneous", "lines": ["44 micrograms three times a week, on the same days, at least 48 hours apart", "Titrate: 8.8 micrograms for 2 weeks, 22 micrograms for 2 weeks, then 44 micrograms", "22 micrograms three times a week if the higher dose is not tolerated"]},
@@ -869,27 +1601,66 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "No dosing recommendation under 18 years; adolescent safety data look similar to adults.",
-        "renal": ["Use with care in severe kidney impairment; check kidney function"],
-        "hepatic": ["Use with care in liver disease; check liver tests"],
-        "pregnancy": ["Registry data show no rise in major malformations; may be used if clinically needed"],
-        "lactation": ["Negligible amounts in milk; can be used while breastfeeding"],
-        "moa": "Binds type I interferon receptors and shifts immune responses: fewer pro-inflammatory cytokines, less T cell activation and reduced migration of immune cells across the blood-brain barrier.",
+        "renal": [
+            "Use it with care in severe kidney impairment, and check kidney function.",
+        ],
+        "hepatic": [
+            "Use it with care in liver disease, and check liver tests.",
+        ],
+        "pregnancy": [
+            "Registry data show no rise in major malformations. It may be used if it is clinically needed.",
+        ],
+        "lactation": [
+            "Negligible amounts enter milk, and it can be used while breastfeeding.",
+        ],
+        "moa": "It binds type I interferon receptors and shifts immune responses. There are fewer pro-inflammatory cytokines, T cells are less active, and fewer immune cells cross the blood-brain barrier.",
         "adverse": {
-            "common": ["Flu-like symptoms after injection, mostly in the first months", "Injection site reactions (Rebif)", "Raised liver enzymes, low white cells", "Headache, depression"],
-            "serious": ["Severe liver injury (rare)", "Depression and suicidal thoughts", "Thrombotic microangiopathy and nephrotic syndrome", "Thyroid dysfunction", "Injection site necrosis; seizures; worsening heart failure"],
+            "common": [
+                "Flu-like symptoms are common after an injection, mostly in the first months.",
+                "The injection site may react (Rebif).",
+                "Liver enzymes may rise, and white cells may fall.",
+                "Headache and depression may occur.",
+            ],
+            "serious": [
+                "Severe liver injury is rare.",
+                "Depression and suicidal thoughts can occur.",
+                "Thrombotic microangiopathy and nephrotic syndrome can occur.",
+                "The thyroid can be affected.",
+                "The injection site can die, seizures can occur, and heart failure can worsen.",
+            ],
         },
-        "interactions": ["Other hepatotoxic drugs: additive liver injury", "Myelosuppressive drugs: more cytopenias", "Antiseizure medicines: use with care in epilepsy"],
-        "contra": ["Current severe depression or suicidal ideation", "Hypersensitivity to interferon beta"],
-        "cautions": ["History of depression or seizures", "Heart disease", "Thyroid, liver or kidney disease"],
+        "interactions": [
+            "Other drugs that harm the liver add to liver injury.",
+            "Drugs that suppress the marrow add to low blood counts.",
+            "In epilepsy treated with antiseizure medicines use it with care.",
+        ],
+        "contra": [
+            "Do not give it in current severe depression or suicidal ideation.",
+            "Do not give it after hypersensitivity to interferon beta.",
+        ],
+        "cautions": [
+            "Take care after depression or seizures.",
+            "Take care in heart disease.",
+            "Take care in thyroid, liver or kidney disease.",
+        ],
         "boxed": [],
-        "admin": ["Take paracetamol or ibuprofen before each injection and for 24 hours after", "Inject in the evening to sleep through flu-like effects", "Rotate sites; let syringes reach room temperature first"],
-        "monitor": ["Blood counts and liver tests at 1, 3 and 6 months, then periodically", "Thyroid function at baseline and every 6 to 12 months if abnormal", "Kidney function, urine protein and blood pressure", "Mood"],
+        "admin": [
+            "Take paracetamol or ibuprofen before each injection and for 24 hours after.",
+            "Inject it in the evening, so that the patient sleeps through flu-like effects.",
+            "Rotate sites, and let the syringe reach room temperature first.",
+        ],
+        "monitor": [
+            "Check blood counts and liver tests at 1, 3 and 6 months, and then periodically.",
+            "Check thyroid function at baseline, and every 6 to 12 months if it is abnormal.",
+            "Check kidney function, urine protein and blood pressure.",
+            "Ask about mood.",
+        ],
         "refs": ["r3n_rebif", "d07_avonex", "nice_ms", "pi"],
         "check": ["Evening injection advice is general teaching"],
     },
 
     "glatiramer": {
-        "summary": "Synthetic polypeptide injected subcutaneously for relapsing multiple sclerosis. It has no important drug interactions and can be used in pregnancy and breastfeeding.",
+        "summary": "Glatiramer acetate is a synthetic polypeptide injected SC for relapsing multiple sclerosis. It has no important drug interactions and can be used in pregnancy and breastfeeding.",
         "adult": [
             {"for": "Relapsing MS", "routes": [
                 {"route": "Subcutaneous (40 mg/mL)", "lines": ["40 mg three times a week, at least 48 hours apart"]},
@@ -898,27 +1669,59 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Not recommended under 12 years; limited data in adolescents suggest a safety profile similar to adults.",
-        "renal": ["Not studied; monitor kidney function in impairment"],
-        "hepatic": ["Not studied; stop if significant liver injury occurs"],
-        "pregnancy": ["Can be used if clinically needed (UK SmPC)"],
-        "lactation": ["Can be used while breastfeeding (UK SmPC)"],
-        "moa": "A random polymer of four amino acids resembling myelin basic protein. It shifts T cells towards a regulatory, anti-inflammatory type that dampens inflammation in the CNS.",
+        "renal": [
+            "It has not been studied. In impairment monitor kidney function.",
+        ],
+        "hepatic": [
+            "It has not been studied. Stop it if significant liver injury occurs.",
+        ],
+        "pregnancy": [
+            "It can be used if it is clinically needed (UK label).",
+        ],
+        "lactation": [
+            "It can be used while breastfeeding (UK label).",
+        ],
+        "moa": "It is a random polymer of four amino acids and resembles myelin basic protein. It shifts T cells towards a regulatory type that dampens inflammation in the CNS.",
         "adverse": {
-            "common": ["Injection site: redness, pain, lumps, itching", "Immediate post-injection reaction: flushing, chest tightness, palpitations, breathlessness for minutes", "Lipoatrophy at injection sites", "Rash, anxiety"],
-            "serious": ["Anaphylaxis, which can occur months to years after starting", "Skin necrosis at injection sites", "Drug-induced liver injury (rare)"],
+            "common": [
+                "The injection site may redden, hurt, itch or form lumps.",
+                "Just after an injection flushing, chest tightness, palpitations and breathlessness may occur for minutes.",
+                "Fat may be lost at injection sites.",
+                "Rash and anxiety may occur.",
+            ],
+            "serious": [
+                "Anaphylaxis can occur, even months to years after starting.",
+                "The skin can die at injection sites.",
+                "Liver injury is rare.",
+            ],
         },
-        "interactions": ["No important pharmacokinetic interactions described"],
-        "contra": ["Hypersensitivity to glatiramer acetate or mannitol"],
-        "cautions": ["Previous severe post-injection reaction", "Heart disease (the post-injection reaction can mimic angina)", "Liver disease"],
+        "interactions": [
+            "No important pharmacokinetic interactions are described.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to glatiramer acetate or mannitol.",
+        ],
+        "cautions": [
+            "Take care after a severe reaction to an earlier injection.",
+            "Take care in heart disease, because the reaction after an injection can look like angina.",
+            "Take care in liver disease.",
+        ],
         "boxed": [],
-        "admin": ["Rotate sites (abdomen, thigh, arm, hip); let the syringe warm first", "Warn patients that the post-injection reaction is self-limiting; stop if it is severe"],
-        "monitor": ["Injection sites", "Liver tests if symptoms suggest liver injury", "Kidney function in kidney impairment"],
+        "admin": [
+            "Rotate sites (abdomen, thigh, arm, hip), and let the syringe warm first.",
+            "Tell patients that the reaction after an injection passes by itself. Stop the drug if it is severe.",
+        ],
+        "monitor": [
+            "Look at the injection sites.",
+            "If symptoms suggest liver injury check liver tests.",
+            "In kidney impairment check kidney function.",
+        ],
         "refs": ["r3n_copaxone", "nice_ms", "pi"],
         "check": ["Hepatic and renal advice beyond monitoring rests on general teaching"],
     },
 
     "dimethyl-fumarate": {
-        "summary": "Oral disease-modifying therapy for relapsing multiple sclerosis. Flushing and gut upset are common early; lymphopenia raises the risk of progressive multifocal leukoencephalopathy.",
+        "summary": "Dimethyl fumarate is an oral treatment that reduces relapses in multiple sclerosis. Flushing and gut upset are common early on. Low lymphocytes raise the risk of progressive multifocal leukoencephalopathy.",
         "adult": [
             {"for": "Relapsing-remitting MS", "routes": [
                 {"route": "Oral", "lines": ["120 mg twice daily for 7 days, then 240 mg twice daily", "If not tolerated: 120 mg twice daily for up to 1 month, then back to 240 mg twice daily"]},
@@ -930,26 +1733,65 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change; use with care in severe impairment", "Check kidney function before starting, at 3 and 6 months, then every 6 to 12 months"],
-        "hepatic": ["No dose change; use with care in severe impairment"],
-        "pregnancy": ["Preferably avoid; use only if clearly needed"],
-        "lactation": ["Unknown if it enters milk; choose between stopping breastfeeding or the drug"],
-        "moa": "Converted to monomethyl fumarate, which activates the Nrf2 antioxidant pathway and the HCA2 receptor. It shifts immune cells to an anti-inflammatory profile and lowers lymphocyte counts.",
+        "renal": [
+            "No dose change is needed. Use it with care in severe impairment.",
+            "Check kidney function before starting, at 3 and 6 months, and then every 6 to 12 months.",
+        ],
+        "hepatic": [
+            "No dose change is needed. Use it with care in severe impairment.",
+        ],
+        "pregnancy": [
+            "Preferably avoid it. Use it only if it is clearly needed.",
+        ],
+        "lactation": [
+            "It is not known whether it enters milk. Choose between stopping breastfeeding and stopping the drug.",
+        ],
+        "moa": "It is converted to monomethyl fumarate, which activates the Nrf2 antioxidant pathway and the HCA2 receptor. Immune cells become less inflammatory, and lymphocyte counts fall.",
         "adverse": {
-            "common": ["Flushing, mostly in the first month", "Gut: diarrhoea, nausea, abdominal pain", "Blood: lymphopenia", "Liver: raised enzymes; urine: proteinuria"],
-            "serious": ["Progressive multifocal leukoencephalopathy, especially with prolonged lymphopenia", "Herpes zoster and other serious infections", "Drug-induced liver injury", "Anaphylaxis and angioedema; Fanconi syndrome (rare)"],
+            "common": [
+                "Flushing is common, mostly in the first month.",
+                "Diarrhoea, nausea and abdominal pain are common.",
+                "Lymphocytes may fall.",
+                "Liver enzymes may rise, and protein may appear in the urine.",
+            ],
+            "serious": [
+                "Progressive multifocal leukoencephalopathy can occur, especially when lymphocytes stay low.",
+                "Herpes zoster and other serious infections can occur.",
+                "The liver can be injured.",
+                "Anaphylaxis and angioedema can occur. Fanconi syndrome is rare.",
+            ],
         },
-        "interactions": ["Other fumaric acid derivatives: avoid", "Nephrotoxic drugs (aminoglycosides, diuretics, NSAIDs, lithium): more kidney effects", "Live vaccines: generally not recommended", "Strong alcohol within an hour of a dose: more gut upset"],
-        "contra": ["Suspected or confirmed progressive multifocal leukoencephalopathy", "Hypersensitivity"],
-        "cautions": ["Severe lymphopenia: do not start", "Severe kidney or liver impairment", "Severe active gut disease"],
+        "interactions": [
+            "Avoid other fumaric acid derivatives.",
+            "Aminoglycosides, diuretics, NSAIDs, lithium and other nephrotoxic drugs add to its effects on the kidney.",
+            "Live vaccines are generally not recommended.",
+            "Strong alcohol within an hour of a dose adds to gut upset.",
+        ],
+        "contra": [
+            "Do not give it in suspected or confirmed progressive multifocal leukoencephalopathy.",
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Do not start it in severe lymphopenia.",
+            "Take care in severe kidney or liver impairment.",
+            "Take care in severe active gut disease.",
+        ],
         "boxed": [],
-        "admin": ["Take with food; swallow capsules whole", "A short course of 75 mg non-enteric-coated aspirin before doses may reduce flushing"],
-        "monitor": ["Full blood count with lymphocytes before starting and every 3 months", "Stop if lymphocytes stay below 0.5 x 10^9/L for over 6 months", "Kidney and liver tests", "Baseline MRI within 3 months before starting"],
+        "admin": [
+            "Take it with food, and swallow the capsules whole.",
+            "A short course of 75 mg non-enteric-coated aspirin before doses may reduce flushing.",
+        ],
+        "monitor": [
+            "Check the full blood count with lymphocytes before starting and every 3 months.",
+            "Stop it if lymphocytes stay below 0.5 x 10^9/L for over 6 months.",
+            "Check kidney and liver tests.",
+            "Do a baseline MRI within 3 months before starting.",
+        ],
         "refs": ["r3n_tecfidera", "nice_ms", "pi"],
     },
 
     "teriflunomide": {
-        "summary": "Once-daily oral disease-modifying therapy for relapsing multiple sclerosis, widely used in India. It is teratogenic and stays in the body for up to 2 years unless washed out.",
+        "summary": "Teriflunomide is a once-daily oral treatment that reduces relapses in multiple sclerosis, and it is widely used in India. It causes birth defects and stays in the body for up to 2 years unless it is washed out.",
         "adult": [
             {"for": "Relapsing MS", "routes": [
                 {"route": "Oral", "lines": ["14 mg once daily, with or without food"]},
@@ -964,21 +1806,70 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No change if not on dialysis", "Contraindicated in severe kidney impairment on dialysis"],
-        "hepatic": ["No dose change is needed in mild or moderate impairment", "Contraindicated in severe impairment (Child-Pugh C)"],
-        "pregnancy": ["Contraindicated; exclude pregnancy before starting and use reliable contraception", "Before conception, confirm plasma level below 0.02 mg/L on 2 tests 14 days apart, or do accelerated elimination"],
-        "lactation": ["It is contraindicated"],
+        "renal": [
+            "No change is needed if the patient is not on dialysis.",
+            "It is contraindicated in severe kidney impairment on dialysis.",
+        ],
+        "hepatic": [
+            "No dose change is needed in mild or moderate impairment.",
+            "It is contraindicated in severe impairment (Child-Pugh C).",
+        ],
+        "pregnancy": [
+            "It is contraindicated. Exclude pregnancy before starting, and use reliable contraception.",
+            "Before conception confirm a plasma level below 0.02 mg/L on 2 tests 14 days apart, or do accelerated elimination.",
+        ],
+        "lactation": [
+            "It is contraindicated.",
+        ],
         "moa": "The active metabolite of leflunomide. It inhibits dihydroorotate dehydrogenase, blocking de novo pyrimidine synthesis, so rapidly dividing activated T and B cells proliferate less.",
         "adverse": {
-            "common": ["Liver: raised ALT", "Hair thinning, mostly in the first 6 months", "Gut: diarrhoea, nausea", "Blood pressure rise; paraesthesia"],
-            "serious": ["Drug-induced liver injury", "Peripheral neuropathy", "Interstitial lung disease", "Severe skin reactions (Stevens-Johnson syndrome, TEN, DRESS)", "Serious infections, including TB reactivation"],
+            "common": [
+                "ALT may rise.",
+                "Hair may thin, mostly in the first 6 months.",
+                "Diarrhoea and nausea are common.",
+                "Blood pressure may rise, and tingling may occur.",
+            ],
+            "serious": [
+                "The liver can be injured.",
+                "Peripheral neuropathy can occur.",
+                "Interstitial lung disease can occur.",
+                "Severe skin reactions include Stevens-Johnson syndrome, TEN and DRESS.",
+                "Serious infections can occur, and TB can reactivate.",
+            ],
         },
-        "interactions": ["Rifampicin and other strong inducers: exposure about 40% lower", "Warfarin: INR falls; monitor", "Rosuvastatin: halve the dose", "Oral contraceptives: hormone levels rise", "Leflunomide: do not combine", "Colestyramine or charcoal: lower levels (unless washout is intended)"],
-        "contra": ["Pregnancy, and women not using reliable contraception", "Breastfeeding", "Severe liver impairment", "Severe immunodeficiency, marked cytopenias or severe active infection", "Severe kidney impairment on dialysis; severe hypoproteinaemia"],
-        "cautions": ["Latent TB: screen and treat first", "Hypertension", "Diabetes or other risk of neuropathy"],
-        "boxed": ["US label: hepatotoxicity and embryofetal toxicity"],
-        "admin": ["Once daily at the same time", "Wait about 3.5 months after stopping before another DMT, unless accelerated elimination is used"],
-        "monitor": ["ALT every 4 weeks for the first 6 months, then regularly", "Blood pressure", "Full blood count before starting and as indicated", "Latent TB screening before starting"],
+        "interactions": [
+            "Rifampicin and other strong inducers lower its exposure by about 40%.",
+            "With warfarin the INR falls, so monitor it.",
+            "Halve the rosuvastatin dose.",
+            "It raises hormone levels from oral contraceptives.",
+            "Do not combine it with leflunomide.",
+            "Colestyramine and charcoal lower its level, so avoid them unless washout is intended.",
+        ],
+        "contra": [
+            "Do not give it in pregnancy, or to a woman who does not use reliable contraception.",
+            "Do not give it during breastfeeding.",
+            "Do not give it in severe liver impairment.",
+            "Do not give it in severe immunodeficiency, marked cytopenias or severe active infection.",
+            "Do not give it in severe kidney impairment on dialysis or in severe hypoproteinaemia.",
+        ],
+        "cautions": [
+            "Screen for latent TB and treat it first.",
+            "Take care in hypertension.",
+            "Take care in diabetes or other causes of neuropathy.",
+        ],
+        "boxed": [
+            "The US label warns of toxicity to the liver, embryo and fetus.",
+        ],
+        "admin": [
+            "Take it once daily at the same time.",
+            "After stopping it wait about 3.5 months before another disease-modifying drug, unless accelerated elimination is used.",
+        ],
+        "monitor": [
+            "Check ALT every 4 weeks for the first 6 months, and then regularly.",
+            "Check blood pressure.",
+            "Check the full blood count before starting and as needed.",
+            "Screen for latent TB before starting.",
+        ],
         "refs": ["r3n_teriflunomide", "d07_aubagio_ema", "nice_ms", "pi"],
     },
 }

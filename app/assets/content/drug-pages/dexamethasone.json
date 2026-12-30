@@ -105,16 +105,16 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "No set dose change; clearance may fall in severe disease, so watch for stronger effects"
+  "There is no set dose change. Clearance may fall in severe disease, so watch for stronger effects."
  ],
  "pregnancy": [
-  "Crosses the placenta well; this is why it is used for fetal lung maturation",
-  "For maternal disease use the lowest effective dose; watch the newborn for adrenal suppression after high doses"
+  "It crosses the placenta well, which is why it is used to mature fetal lungs.",
+  "To treat the mother, use the lowest effective dose. After high doses watch the newborn for adrenal suppression."
  ],
  "lactation": [
-  "Passes into breast milk; short courses are unlikely to harm the infant, but the label advises against nursing during high pharmacological doses"
+  "It passes into breast milk. Short courses are unlikely to harm the infant, but the label advises against nursing during high doses."
  ],
- "moa": "Binds the glucocorticoid receptor and changes gene transcription, suppressing inflammatory mediators and leucocyte migration. Around tumours it tightens leaky capillaries, which reduces vasogenic oedema; it does not help cytotoxic oedema from stroke or trauma.",
+ "moa": "It binds the glucocorticoid receptor and changes gene transcription, which suppresses inflammatory mediators and the movement of white cells. Around tumours it tightens leaky capillaries and so reduces vasogenic oedema. It does not help the cytotoxic oedema of stroke or trauma.",
  "adverse": {
   "common": [
    "High glucose, fluid retention and weight gain are common.",

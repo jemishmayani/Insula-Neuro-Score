@@ -78,21 +78,21 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Use a sucrose-free product at the slowest practical rate",
-  "Ensure good hydration; avoid loop diuretics",
-  "Check creatinine before and after each course"
+  "Use a sucrose-free product at the slowest practical rate.",
+  "Keep the patient well hydrated, and avoid loop diuretics.",
+  "Check creatinine before and after each course."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Widely used; IgG crosses the placenta mainly in the third trimester",
-  "No harmful effects are expected from clinical experience"
+  "It is widely used. IgG crosses the placenta mainly in the third trimester.",
+  "From clinical experience no harm is expected."
  ],
  "lactation": [
-  "Compatible; immunoglobulin in milk may protect the infant"
+  "It is compatible with breastfeeding. Immunoglobulin in milk may protect the infant."
  ],
- "moa": "Saturates the neonatal Fc receptor so pathogenic IgG is broken down faster. It also blocks Fc receptors on immune cells, neutralises autoantibodies through anti-idiotypes and inhibits complement.",
+ "moa": "It saturates the neonatal Fc receptor, so harmful IgG is broken down faster. It also blocks Fc receptors on immune cells, neutralises autoantibodies and inhibits complement.",
  "adverse": {
   "common": [
    "Headache, fever, chills, flushing, muscle pain and nausea are common during the infusion. Slow the rate.",
@@ -125,7 +125,7 @@
   "The volume can precipitate heart failure."
  ],
  "boxed": [
-  "US labels: thrombosis may occur; kidney dysfunction and failure, mainly with sucrose-containing products; use the minimum dose and rate in at-risk patients"
+  "US labels warn that thrombosis may occur. Kidney dysfunction and failure may also occur, mainly with products that contain sucrose. In patients at risk use the minimum dose and rate."
  ],
  "admin": [
   "Follow the rates of the product. For 10% Privigen, start at 0.3 mL/kg/h for 30 minutes, and increase to 4.8 mL/kg/h at most.",

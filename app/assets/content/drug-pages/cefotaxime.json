@@ -1,5 +1,5 @@
 {
- "summary": "Alternative to ceftriaxone for bacterial meningitis. It is preferred in newborns, because it does not displace bilirubin and can be given alongside calcium.",
+ "summary": "Cefotaxime is an alternative to ceftriaxone for bacterial meningitis. It is preferred in newborns, because it does not displace bilirubin and can be given alongside calcium.",
  "adult": [
   {
    "for": "Bacterial meningitis and other life-threatening infection",
@@ -66,48 +66,48 @@
   "CrCl under 20 mL/min: halve the dose"
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "pregnancy": [
-  "Considered safe"
+  "It is considered safe."
  ],
  "lactation": [
-  "Compatible with breastfeeding"
+  "It is compatible with breastfeeding."
  ],
- "moa": "Binds penicillin-binding proteins and stops bacterial cell-wall building. It resists many beta-lactamases, but not ESBLs.",
+ "moa": "It binds penicillin-binding proteins and stops bacteria building their cell wall. It resists many beta-lactamases, but not ESBLs.",
  "adverse": {
   "common": [
-   "Diarrhoea",
-   "Rash",
-   "Vein irritation"
+   "Diarrhoea may occur.",
+   "A rash may appear.",
+   "The vein may be irritated."
   ],
   "serious": [
-   "Anaphylaxis",
-   "Encephalopathy and seizures, mostly in kidney failure",
-   "Neutropenia with long courses",
-   "C. difficile colitis",
-   "Arrhythmia after a rapid central-line bolus"
+   "Anaphylaxis can occur.",
+   "Encephalopathy and seizures can occur, mostly in kidney failure.",
+   "Long courses can cause neutropenia.",
+   "C. difficile colitis can follow.",
+   "A rapid bolus through a central line can cause arrhythmia."
   ]
  },
  "interactions": [
-  "Probenecid raises the level",
-  "Aminoglycosides: more kidney injury; do not mix in one syringe"
+  "Probenecid raises its level.",
+  "Aminoglycosides add to kidney injury. Do not mix them in one syringe."
  ],
  "contra": [
-  "Hypersensitivity to a cephalosporin",
-  "Severe immediate reaction to a penicillin: seek advice"
+  "Do not give it after hypersensitivity to a cephalosporin.",
+  "After a severe immediate reaction to a penicillin, seek advice first."
  ],
  "cautions": [
-  "Does not cover Listeria: add ampicillin when at risk",
-  "Does not reliably cover Pseudomonas"
+  "It does not cover Listeria, so add ampicillin when the patient is at risk.",
+  "It does not reliably cover Pseudomonas."
  ],
  "admin": [
-  "IV bolus over 3 to 5 minutes, never faster, or a short infusion"
+  "Give an IV bolus over 3 to 5 minutes, never faster, or a short infusion."
  ],
  "monitor": [
-  "Clinical response and repeat CSF if not improving",
-  "Blood count if longer than 10 days",
-  "Creatinine"
+  "Follow the clinical response, and repeat the CSF examination if the patient is not improving.",
+  "Check the blood count if treatment lasts longer than 10 days.",
+  "Check creatinine."
  ],
  "refs": [
   "r6_cefotaxime",

@@ -68,20 +68,20 @@
  ],
  "paeds_note": "",
  "renal": [
-  "US: contraindicated if CrCl below 50 mL/min",
-  "UK: use with caution; antidiuretic effect is prolonged"
+  "The US label contraindicates it when CrCl is below 50 mL/min.",
+  "The UK label advises caution, because the antidiuretic effect lasts longer."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Long experience without clear harm",
-  "Monitor blood pressure; pre-eclampsia risk noted"
+  "Long experience shows no clear harm.",
+  "Monitor blood pressure, because a risk of pre-eclampsia has been noted."
  ],
  "lactation": [
-  "Negligible transfer to milk; compatible with breastfeeding"
+  "A negligible amount passes into milk, so it is compatible with breastfeeding."
  ],
- "moa": "Stimulates V2 receptors in the collecting duct, increasing water reabsorption. It also releases factor VIII and von Willebrand factor from endothelium, which improves platelet adhesion. It has little vasopressor effect.",
+ "moa": "It stimulates V2 receptors in the collecting duct, which increases water reabsorption. It also releases factor VIII and von Willebrand factor from endothelium, which improves platelet adhesion. It hardly raises blood pressure.",
  "adverse": {
   "common": [
    "Headache, flushing, abdominal cramps and nausea may occur.",
@@ -112,7 +112,7 @@
   "Take care in coronary and hypertensive heart disease."
  ],
  "boxed": [
-  "Can cause severe hyponatraemia; confirm normal sodium before starting and check it within 7 days and periodically"
+  "It can cause severe hyponatraemia. Confirm a normal sodium before starting, and check it within 7 days and from time to time after that."
  ],
  "admin": [
   "For diabetes insipidus give it undiluted, IV or SC.",

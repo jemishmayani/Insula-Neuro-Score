@@ -1,5 +1,5 @@
 {
- "summary": "Long-acting 5-HT3 antagonist antiemetic used to prevent and treat postoperative nausea and vomiting, including after craniotomy, and chemotherapy-induced nausea. Available in India as injection and tablets.",
+ "summary": "Granisetron is a long-acting 5-HT3 antagonist. It prevents and treats nausea and vomiting after surgery, including craniotomy, and nausea from chemotherapy. In India it is available as an injection and tablets.",
  "adult": [
   {
    "for": "Postoperative nausea and vomiting",
@@ -47,52 +47,52 @@
  ],
  "paeds_note": "Not recommended for postoperative nausea in children: efficacy was not shown and QT prolongation was seen in a paediatric trial.",
  "renal": [
-  "No dose change; clearance unchanged in severe kidney failure"
+  "No dose change is needed. Clearance is unchanged in severe kidney failure."
  ],
  "hepatic": [
-  "No dose change advised, although clearance is roughly halved"
+  "No dose change is advised, although clearance is roughly halved."
  ],
  "pregnancy": [
-  "Animal studies showed no harm; human data limited; use only if clearly needed"
+  "Animal studies showed no harm, but human data are limited. Use it only if it is clearly needed."
  ],
  "lactation": [
   "It is not known whether it enters milk, so use it with caution"
  ],
- "moa": "Blocks serotonin 5-HT3 receptors on vagal afferents in the gut and in the chemoreceptor trigger zone. It has a longer half-life than ondansetron and does not speed gut transit.",
+ "moa": "It blocks serotonin 5-HT3 receptors on vagal nerves in the gut and in the chemoreceptor trigger zone. It has a longer half-life than ondansetron and does not speed gut transit.",
  "adverse": {
   "common": [
-   "CNS: headache",
-   "Gastrointestinal: constipation, abdominal pain",
-   "General: fever and asthenia; raised liver enzymes after surgery"
+   "Headache is common.",
+   "Constipation and abdominal pain may occur.",
+   "Fever and weakness may occur, and liver enzymes may rise after surgery."
   ],
   "serious": [
-   "QT prolongation",
-   "Serotonin syndrome with other serotonergic drugs, some cases fatal",
-   "Hypersensitivity, including in people allergic to other 5-HT3 antagonists"
+   "The QT interval can lengthen.",
+   "Serotonin syndrome can occur with other serotonergic drugs, and some cases were fatal.",
+   "Hypersensitivity can occur, including in people allergic to other 5-HT3 antagonists."
   ]
  },
  "interactions": [
-  "Serotonergic drugs (SSRIs, SNRIs, MAOIs, fentanyl, tramadol, lithium, methylene blue): serotonin syndrome",
-  "Other QT-prolonging drugs: additive effect",
-  "Enzyme inducers such as phenobarbital: clearance rises by about a quarter"
+  "SSRIs, SNRIs, MAO inhibitors, fentanyl, tramadol, lithium and methylene blue can cause serotonin syndrome with it.",
+  "Other drugs that prolong the QT interval add to its effect.",
+  "Enzyme inducers such as phenobarbital raise its clearance by about a quarter."
  ],
  "contra": [
-  "Hypersensitivity to granisetron or any component"
+  "Do not give it after hypersensitivity to granisetron or any component."
  ],
  "cautions": [
-  "Arrhythmia, conduction disease, electrolyte imbalance or other QT drugs",
-  "Abdominal or spinal surgery: can mask ileus or gastric distension; not a substitute for nasogastric suction"
+  "Take care in arrhythmia, conduction disease or electrolyte imbalance, or with other QT drugs.",
+  "After abdominal or spinal surgery it can hide ileus or gastric distension. It does not replace nasogastric suction."
  ],
  "boxed": [],
  "admin": [
-  "Give undiluted over 30 seconds for PONV",
-  "For chemotherapy, may dilute in 20 to 50 mL saline or glucose 5% and infuse over 5 minutes",
-  "Multi-dose vials contain parabens"
+  "For nausea and vomiting after surgery give it undiluted over 30 seconds.",
+  "For chemotherapy it may be diluted in 20 to 50 mL saline or glucose 5% and infused over 5 minutes.",
+  "Multi-dose vials contain parabens."
  ],
  "monitor": [
-  "ECG when QT risk factors are present",
-  "Signs of serotonin syndrome with other serotonergic drugs",
-  "Bowel sounds and distension after abdominal surgery"
+  "Check the ECG when there are QT risk factors.",
+  "With other serotonergic drugs look for signs of serotonin syndrome.",
+  "After abdominal surgery check bowel sounds and distension."
  ],
  "refs": [
   "r3a_granisetron",

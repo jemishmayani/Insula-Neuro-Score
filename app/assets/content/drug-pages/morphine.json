@@ -1,5 +1,5 @@
 {
- "summary": "Reference full mu-opioid agonist for moderate to severe pain, given IV, SC, IM or orally. Its active metabolites build up in kidney failure, and it can mask pupil and conscious-level signs in brain injury.",
+ "summary": "Morphine is the reference full mu-opioid agonist for moderate to severe pain. It is given IV, SC, IM or by mouth. Its active metabolites build up in kidney failure. In brain injury it can mask the pupils and the level of consciousness.",
  "adult": [
   {
    "for": "Acute severe pain",
@@ -72,72 +72,72 @@
  ],
  "paeds_note": "Martindale SmPC does not recommend this injection under 1 year; neonatal and infant dosing is specialist only.",
  "renal": [
-  "Morphine-6-glucuronide accumulates: prolonged sedation and respiratory depression",
-  "Reduce maintenance doses in moderate to severe impairment",
+  "Morphine-6-glucuronide accumulates and prolongs sedation and respiratory depression.",
+  "Reduce maintenance doses in moderate to severe impairment.",
   "Children: 75% dose if CrCl 10 to 50, 50% if under 10 mL/min/1.73 m2",
-  "Prefer fentanyl in severe kidney failure"
+  "Prefer fentanyl in severe kidney failure."
  ],
  "hepatic": [
-  "Can precipitate hepatic encephalopathy: avoid or reduce dose",
-  "Start low and extend the dosing interval"
+  "It can bring on hepatic encephalopathy, so avoid it or reduce the dose.",
+  "Start low and lengthen the dosing interval."
  ],
  "pregnancy": [
-  "Crosses the placenta; avoid in labour where possible (neonatal respiratory depression)",
-  "Long-term use causes neonatal opioid withdrawal syndrome"
+  "It crosses the placenta. Avoid it in labour where possible, because it can depress the newborn's breathing.",
+  "Long-term use causes neonatal opioid withdrawal syndrome."
  ],
  "lactation": [
-  "Small amounts in milk; occasional doses are compatible",
-  "Watch the infant for drowsiness and poor feeding with repeated doses"
+  "Small amounts pass into milk, and occasional doses are compatible with breastfeeding.",
+  "With repeated doses, watch the infant for drowsiness and poor feeding."
  ],
- "moa": "Full agonist at mu-opioid receptors in the brain, spinal cord and gut, reducing pain transmission and perception. Releases histamine, causing itch and vasodilation.",
+ "moa": "It is a full agonist at mu-opioid receptors in the brain, spinal cord and gut, and reduces both the transmission and the perception of pain. It releases histamine, which causes itching and vasodilation.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea, vomiting, constipation",
-   "Neurological: sedation, confusion in older adults, miosis",
-   "Skin: itch, flushing",
-   "Urinary retention"
+   "Nausea, vomiting and constipation are common.",
+   "Sedation occurs, the pupils become small, and older adults may be confused.",
+   "The skin may itch and flush.",
+   "Urine may be retained."
   ],
   "serious": [
-   "Respiratory depression, worse with sedatives and kidney failure",
-   "Hypotension and bradycardia",
-   "Raised ICP from hypercapnia in non-ventilated brain injury",
-   "Dependence, tolerance and addiction"
+   "Respiratory depression can occur, and is worse with sedatives and in kidney failure.",
+   "Hypotension and bradycardia can occur.",
+   "In brain injury without ventilation, a rising CO2 raises ICP.",
+   "Tolerance, dependence and addiction can develop."
   ]
  },
  "interactions": [
-  "Benzodiazepines, gabapentinoids, propofol and alcohol: profound sedation and respiratory depression",
-  "MAOIs: contraindicated",
-  "Serotonergic drugs: serotonin syndrome reported",
-  "Buprenorphine and other mixed agonist-antagonists: reduced analgesia or withdrawal",
-  "Rifampicin: lower morphine levels"
+  "Benzodiazepines, gabapentinoids, propofol and alcohol can cause profound sedation and respiratory depression with it.",
+  "It is contraindicated with MAO inhibitors.",
+  "Serotonin syndrome has been reported with serotonergic drugs.",
+  "Buprenorphine and other mixed agonist-antagonists reduce its pain relief or bring on withdrawal.",
+  "Rifampicin lowers its level."
  ],
  "contra": [
-  "Significant respiratory depression",
-  "Acute or severe asthma in an unmonitored setting",
-  "Paralytic ileus or GI obstruction",
-  "MAOI use now or within 14 days",
-  "UK SmPC: head injury, coma or raised ICP (masks neurological signs)"
+  "Do not give it in significant respiratory depression.",
+  "Do not give it in acute or severe asthma where the patient is not monitored.",
+  "Do not give it in paralytic ileus or gastrointestinal obstruction.",
+  "Do not give it with an MAO inhibitor or within 14 days of one.",
+  "The UK label excludes head injury, coma and raised ICP, because it masks neurological signs."
  ],
  "cautions": [
-  "Non-ventilated brain injury: hypercapnia raises ICP",
-  "Older adults, hypothyroidism, adrenal insufficiency",
-  "Biliary colic, prostatic enlargement"
+  "In brain injury without ventilation, a rising CO2 raises ICP.",
+  "Take care in older adults, hypothyroidism and adrenal insufficiency.",
+  "Take care in biliary colic and prostatic enlargement."
  ],
  "boxed": [
-  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
-  "US class warning: risk with benzodiazepines or other CNS depressants",
-  "US class warning: neonatal opioid withdrawal syndrome with prolonged use in pregnancy"
+  "The US label of every opioid warns of addiction, abuse and misuse, and of life-threatening respiratory depression.",
+  "Benzodiazepines and other CNS depressants add to the danger (US class warning).",
+  "Prolonged use in pregnancy causes neonatal opioid withdrawal syndrome (US class warning)."
  ],
  "admin": [
-  "Dilute to 1 mg/mL for IV titration; inject over 4 to 5 minutes",
-  "Keep naloxone at the bedside",
-  "In India, prescribe under NDPS rules; recognised medical institutions can stock morphine"
+  "Dilute it to 1 mg/mL for IV titration, and inject it over 4 to 5 minutes.",
+  "Keep naloxone at the bedside.",
+  "In India prescribe it under the NDPS rules. Recognised medical institutions can stock morphine."
  ],
  "monitor": [
-  "Respiratory rate, sedation score and oxygen saturation",
-  "Pain score",
-  "Pupils and GCS in brain-injured patients",
-  "Kidney function with repeated dosing"
+  "Monitor respiratory rate, sedation score and oxygen saturation.",
+  "Record a pain score.",
+  "Check pupils and GCS in brain-injured patients.",
+  "Check kidney function during repeated dosing."
  ],
  "refs": [
   "d02_morphine_uk",

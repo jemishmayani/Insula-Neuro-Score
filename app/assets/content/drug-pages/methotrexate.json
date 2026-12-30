@@ -1,5 +1,5 @@
 {
- "summary": "Antifolate used at high doses intravenously for primary CNS lymphoma, intrathecally for leptomeningeal disease, and once weekly as an immunosuppressant. Daily dosing in error has been fatal.",
+ "summary": "Methotrexate is an antifolate. High IV doses treat primary CNS lymphoma, and intrathecal doses treat leptomeningeal disease. Once a week it is an immunosuppressant. Giving it daily by mistake has been fatal.",
  "adult": [
   {
    "for": "Primary CNS lymphoma (specialist protocols)",
@@ -53,60 +53,60 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Cleared by the kidneys: reduce or avoid in impairment; high-dose therapy needs normal kidney function",
-  "Toxic levels with kidney failure: glucarpidase"
+  "The kidneys clear it, so reduce or avoid it in impairment. High-dose treatment needs normal kidney function.",
+  "If levels are toxic and the kidneys fail, give glucarpidase."
  ],
  "hepatic": [
-  "Avoid in significant liver disease for non-cancer uses"
+  "For uses other than cancer avoid it in significant liver disease."
  ],
  "pregnancy": [
-  "Contraindicated for non-cancer uses: causes fetal death and malformations. Effective contraception for women and men"
+  "For uses other than cancer it is contraindicated, because it causes fetal death and malformations. Women and men need effective contraception."
  ],
  "lactation": [
   "It is contraindicated during breastfeeding"
  ],
- "moa": "Inhibits dihydrofolate reductase, so cells cannot make thymidine and purines and stop dividing. Leucovorin (folinic acid) bypasses the block and rescues normal cells after high doses.",
+ "moa": "It inhibits dihydrofolate reductase, so cells cannot make thymidine and purines and stop dividing. Leucovorin (folinic acid) bypasses the block and rescues normal cells after high doses.",
  "adverse": {
   "common": [
-   "Gut: nausea, mouth ulcers",
-   "Liver: raised transaminases",
-   "General: fatigue"
+   "Nausea and mouth ulcers are common.",
+   "Transaminases may rise.",
+   "Tiredness may occur."
   ],
   "serious": [
-   "Bone marrow suppression",
-   "Acute kidney injury with high doses",
-   "Pneumonitis",
-   "Hepatic fibrosis",
-   "Leukoencephalopathy and acute neurotoxicity; arachnoiditis after intrathecal use",
-   "Severe skin reactions"
+   "The marrow can be suppressed.",
+   "High doses can cause acute kidney injury.",
+   "Pneumonitis can occur.",
+   "Hepatic fibrosis can occur.",
+   "Leukoencephalopathy and acute neurotoxicity can occur. Intrathecal use can cause arachnoiditis.",
+   "Severe skin reactions can occur."
   ]
  },
  "interactions": [
-  "NSAIDs, proton pump inhibitors, penicillins and probenecid slow clearance",
-  "Co-trimoxazole and trimethoprim: marrow suppression",
-  "Alcohol and other hepatotoxic drugs"
+  "NSAIDs, proton pump inhibitors, penicillins and probenecid slow its clearance.",
+  "Co-trimoxazole and trimethoprim add to marrow suppression.",
+  "Alcohol and other drugs that harm the liver add to liver injury."
  ],
  "contra": [
-  "Pregnancy and breastfeeding for non-cancer uses",
-  "Alcoholism, chronic liver disease, immunodeficiency or blood dyscrasias (non-cancer uses)",
-  "Hypersensitivity"
+  "For uses other than cancer do not give it in pregnancy or breastfeeding.",
+  "For uses other than cancer do not give it in alcoholism, chronic liver disease, immunodeficiency or blood dyscrasias.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Pleural effusion or ascites delay clearance",
-  "Dehydration and acidic urine raise toxicity with high doses"
+  "Pleural effusion or ascites delays its clearance.",
+  "With high doses dehydration and acidic urine raise toxicity."
  ],
  "boxed": [
-  "Serious and sometimes fatal toxicity to marrow, liver, lungs, kidneys, skin and gut",
-  "Embryo-fetal toxicity",
-  "Use only preservative-free products for intrathecal and high-dose use"
+  "Serious and sometimes fatal toxicity can affect the marrow, liver, lungs, kidneys, skin and gut.",
+  "It is toxic to the embryo and fetus.",
+  "For intrathecal and high-dose use give only preservative-free products."
  ],
  "admin": [
-  "Write the weekday on weekly prescriptions",
-  "High dose: give through a protocol with urine pH checks and timed levels"
+  "On weekly prescriptions write the day of the week.",
+  "Give high doses through a protocol with urine pH checks and timed levels."
  ],
  "monitor": [
-  "Blood count, creatinine and liver function",
-  "Methotrexate levels at 24, 48 and 72 hours after high doses"
+  "Check the blood count, creatinine and liver tests.",
+  "After high doses check levels at 24, 48 and 72 hours."
  ],
  "refs": [
   "r4_mtx",

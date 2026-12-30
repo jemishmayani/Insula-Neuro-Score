@@ -1,5 +1,5 @@
 {
- "summary": "Broad azole covering moulds, including Mucorales. Used as step-down or salvage after amphotericin in rhino-orbital-cerebral mucormycosis, and for aspergillosis. Never with vincristine if avoidable.",
+ "summary": "Posaconazole is a broad azole that covers moulds, including Mucorales. It follows amphotericin in rhino-orbital-cerebral mucormycosis, as step-down or salvage treatment, and is used for aspergillosis. Do not combine it with vincristine if you can avoid it.",
  "adult": [
   {
    "for": "Invasive aspergillosis",
@@ -37,51 +37,51 @@
  ],
  "paeds_note": "Licensed in children, with doses that differ by product, age and weight: use the label.",
  "renal": [
-  "Tablets: no change",
-  "IV: avoid if eGFR is under 50 mL/min (carrier builds up)"
+  "Tablets need no change.",
+  "Avoid the IV form if eGFR is under 50 mL/min, because its carrier builds up."
  ],
  "hepatic": [
-  "No set change; watch liver tests"
+  "There is no set change. Watch liver tests."
  ],
  "pregnancy": [
-  "Harmful in animals; avoid"
+  "It is harmful in animals, so avoid it."
  ],
  "lactation": [
-  "Avoid"
+  "Avoid it."
  ],
- "moa": "Blocks fungal lanosterol demethylase, stopping ergosterol production.",
+ "moa": "It blocks fungal lanosterol demethylase, which stops ergosterol production.",
  "adverse": {
   "common": [
-   "Nausea, diarrhoea",
-   "Low potassium",
-   "Headache"
+   "Nausea and diarrhoea are common.",
+   "Potassium may fall.",
+   "Headache may occur."
   ],
   "serious": [
-   "Liver injury",
-   "QT prolongation",
-   "High blood pressure with low potassium (pseudoaldosteronism)"
+   "The liver can be injured.",
+   "The QT interval can lengthen.",
+   "High blood pressure with low potassium (pseudoaldosteronism) can occur."
   ]
  },
  "interactions": [
-  "Vincristine: severe neurotoxicity; only if no alternative",
-  "Phenytoin and rifabutin lower its level: avoid",
-  "Statins (simvastatin, atorvastatin), ergots and sirolimus: contraindicated",
-  "Raises midazolam, fentanyl, tacrolimus"
+  "Vincristine can cause severe neurotoxicity with it, so combine them only if there is no alternative.",
+  "Phenytoin and rifabutin lower its level, so avoid them.",
+  "It is contraindicated with simvastatin, atorvastatin, ergots and sirolimus.",
+  "It raises midazolam, fentanyl and tacrolimus."
  ],
  "contra": [
-  "Azole allergy",
-  "The drugs named above as contraindicated"
+  "Do not give it in azole allergy.",
+  "Do not give it with the drugs named above as contraindicated."
  ],
  "cautions": [
-  "QT prolongation or low potassium or magnesium"
+  "Take care in QT prolongation, and when potassium or magnesium is low."
  ],
  "admin": [
-  "Tablets and suspension are not interchangeable",
-  "IV through a central line over 90 minutes with a filter"
+  "Tablets and suspension are not interchangeable.",
+  "Give it IV through a central line over 90 minutes, with a filter."
  ],
  "monitor": [
-  "Trough after 5 to 7 days: above 1 mg/L for treatment",
-  "Potassium, magnesium, ECG, liver tests"
+  "Check the trough after 5 to 7 days. For treatment aim for above 1 mg/L.",
+  "Check potassium, magnesium, ECG and liver tests."
  ],
  "refs": [
   "r8_posaconazole"

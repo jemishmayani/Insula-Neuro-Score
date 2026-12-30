@@ -1,5 +1,5 @@
 {
- "summary": "Monthly self-injected B-cell treatment for relapsing multiple sclerosis. It works like ocrelizumab but needs no infusion centre. An older IV product for leukaemia uses far higher doses.",
+ "summary": "Ofatumumab is a B-cell treatment for relapsing multiple sclerosis that patients inject every month. It works like ocrelizumab but needs no infusion centre. An older IV product for leukaemia uses far higher doses.",
  "adult": [
   {
    "for": "Relapsing multiple sclerosis",
@@ -17,52 +17,52 @@
  ],
  "paeds_note": "Not established in children.",
  "renal": [
-  "No change expected"
+  "No change is expected."
  ],
  "hepatic": [
-  "No change expected"
+  "No change is expected."
  ],
  "pregnancy": [
-  "Can deplete the baby's B cells: contraception during and for 6 months after"
+  "It can deplete the baby's B cells. Use contraception during treatment and for 6 months after."
  ],
  "lactation": [
-  "Not known; weigh benefit and risk"
+  "It is not known whether it enters milk. Weigh the benefit against the risk."
  ],
- "moa": "Binds CD20 on B cells and destroys them, lowering relapses and new MRI lesions.",
+ "moa": "It binds CD20 on B cells and destroys them, which lowers relapses and new MRI lesions.",
  "adverse": {
   "common": [
-   "Upper respiratory infection",
-   "Injection reactions: fever, headache, aches",
-   "Local redness"
+   "Upper respiratory infection is common.",
+   "Fever, headache and aches may follow an injection.",
+   "The site may redden."
   ],
   "serious": [
-   "Serious infection",
-   "Hepatitis B reactivation",
-   "PML (reported with this class)",
-   "Low immunoglobulins",
-   "Liver injury"
+   "Serious infection can occur.",
+   "Hepatitis B can reactivate.",
+   "PML has been reported with this class.",
+   "Immunoglobulins can fall.",
+   "The liver can be injured."
   ]
  },
  "interactions": [
-  "Other immunosuppressants, including steroids: more infection",
-  "Live vaccines: finish at least 4 weeks before; inactivated at least 2 weeks before"
+  "Other immunosuppressants, including steroids, add to infection.",
+  "Finish live vaccines at least 4 weeks before starting, and inactivated vaccines at least 2 weeks before."
  ],
  "contra": [
-  "Active hepatitis B",
-  "Previous life-threatening reaction to ofatumumab"
+  "Do not give it in active hepatitis B.",
+  "Do not give it after a life-threatening reaction to ofatumumab."
  ],
  "cautions": [
-  "Active infection: delay",
-  "Severe immunosuppression (UK label: contraindicated)"
+  "In active infection delay it.",
+  "Take care in severe immunosuppression, which the UK label lists as a contraindication."
  ],
  "admin": [
-  "Give the first dose under supervision",
-  "Abdomen, thigh or outer upper arm; warm for 15 to 30 minutes first"
+  "Give the first dose under supervision.",
+  "Inject it into the abdomen, thigh or outer upper arm, after warming it for 15 to 30 minutes."
  ],
  "monitor": [
-  "Before starting: hepatitis B, immunoglobulins, liver tests",
-  "Immunoglobulins during treatment and after stopping",
-  "New neurological signs: MRI for PML"
+  "Before starting check hepatitis B, immunoglobulins and liver tests.",
+  "Check immunoglobulins during treatment and after stopping.",
+  "For new neurological signs do an MRI to look for PML."
  ],
  "refs": [
   "r7_kesimpta"

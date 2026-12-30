@@ -1,5 +1,5 @@
 {
- "summary": "Short-acting alpha blocker. Injected around a leaking noradrenaline line it prevents skin loss; IV it treats catecholamine surges in phaeochromocytoma and, off-label, autonomic dysreflexia.",
+ "summary": "Phentolamine is a short-acting alpha blocker. Injected around a leaking noradrenaline line, it prevents skin loss. IV, it treats catecholamine surges in phaeochromocytoma and, off-label, autonomic dysreflexia.",
  "adult": [
   {
    "for": "Extravasation of noradrenaline or another vasoconstrictor",
@@ -73,48 +73,48 @@
   }
  ],
  "renal": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "pregnancy": [
-  "Use only if clearly needed"
+  "Use it only if it is clearly needed."
  ],
  "lactation": [
-  "No data; weigh benefit against risk"
+  "There are no data. Weigh the benefit against the risk."
  ],
- "moa": "Blocks alpha-1 and alpha-2 receptors, reversing vasoconstriction. Local infiltration restores skin blood flow within minutes.",
+ "moa": "It blocks alpha-1 and alpha-2 receptors and so reverses vasoconstriction. Infiltrated locally, it restores blood flow to the skin within minutes.",
  "adverse": {
   "common": [
-   "Hypotension",
-   "Tachycardia, flushing",
-   "Nasal stuffiness, nausea"
+   "Blood pressure may fall.",
+   "Tachycardia and flushing may occur.",
+   "The nose may feel blocked, and nausea may occur."
   ],
   "serious": [
-   "Myocardial infarction",
-   "Stroke or cerebral vasospasm, usually with marked hypotension",
-   "Arrhythmia"
+   "Myocardial infarction can occur.",
+   "Stroke or cerebral vasospasm can occur, usually with marked hypotension.",
+   "Arrhythmia can occur."
   ]
  },
  "interactions": [
-  "Antihypertensives and PDE5 inhibitors: deeper hypotension",
-  "Adrenaline: blood pressure can fall further; use noradrenaline if a pressor is needed"
+  "Antihypertensives and PDE5 inhibitors deepen the hypotension.",
+  "With adrenaline the blood pressure can fall further. Use noradrenaline if a pressor is needed."
  ],
  "contra": [
-  "Myocardial infarction (past or present), angina or coronary artery disease",
-  "Hypersensitivity"
+  "Do not give it in past or present myocardial infarction, angina or coronary artery disease.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Brain injury and vasospasm: a fall in blood pressure lowers cerebral perfusion"
+  "In brain injury and vasospasm a fall in blood pressure lowers cerebral perfusion."
  ],
  "admin": [
-  "Reconstitute 5 mg with 1 mL water for injection and use at once",
-  "Stop the vasopressor at that site, leave the cannula, aspirate, then infiltrate"
+  "Reconstitute 5 mg with 1 mL of water for injection, and use it at once.",
+  "Stop the vasopressor at that site, leave the cannula in, aspirate, and then infiltrate."
  ],
  "monitor": [
-  "Blood pressure and heart rate every few minutes",
-  "Skin colour and perfusion; blanching should clear at once"
+  "Check blood pressure and heart rate every few minutes.",
+  "Look at skin colour and perfusion. Blanching should clear at once."
  ],
  "refs": [
   "r5_phentolamine",

@@ -93,16 +93,16 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "No set dose change"
+  "There is no set dose change."
  ],
  "pregnancy": [
-  "Mostly inactivated by the placenta; preferred glucocorticoid for adrenal replacement in pregnancy",
-  "Replacement needs often rise in the third trimester; give stress doses in labour"
+  "The placenta inactivates most of it, so it is the preferred glucocorticoid for adrenal replacement in pregnancy.",
+  "The replacement dose often rises in the third trimester. Give stress doses in labour."
  ],
  "lactation": [
-  "Compatible at replacement doses"
+  "It is compatible with breastfeeding at replacement doses."
  ],
- "moa": "Identical to the body's cortisol. It acts on glucocorticoid receptors and, at doses above about 50 mg/day, on mineralocorticoid receptors, so it restores both glucocorticoid and salt-retaining activity in adrenal failure.",
+ "moa": "It is identical to the body's own cortisol. It acts on glucocorticoid receptors and, above about 50 mg/day, on mineralocorticoid receptors as well. In adrenal failure it therefore restores both glucocorticoid and salt-retaining activity.",
  "adverse": {
   "common": [
    "Sodium and water are retained, with oedema and a low potassium.",

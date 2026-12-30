@@ -1,5 +1,5 @@
 {
- "summary": "Copper chelator for Wilson disease, better tolerated than penicillamine and often preferred in neurological disease.",
+ "summary": "Trientine is a copper chelator for Wilson disease. It is better tolerated than penicillamine and is often preferred in neurological disease.",
  "adult": [
   {
    "for": "Wilson disease",
@@ -35,44 +35,44 @@
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Continue in Wilson disease at the lowest effective dose; stopping risks liver failure"
+  "In Wilson disease continue the lowest effective dose, because stopping risks liver failure."
  ],
  "lactation": [
   "There are few data, so weigh the benefit against the risk"
  ],
- "moa": "A polyamine that chelates copper and increases urinary copper excretion, and may reduce intestinal copper absorption.",
+ "moa": "It is a polyamine that binds copper and increases its excretion in urine. It may also reduce copper absorption from the gut.",
  "adverse": {
   "common": [
-   "Nausea",
-   "Iron deficiency"
+   "Nausea may occur.",
+   "Iron may become deficient."
   ],
   "serious": [
-   "Early neurological worsening",
-   "Colitis",
-   "Lupus-like reactions",
-   "Hypersensitivity"
+   "Neurological signs can worsen early.",
+   "Colitis can occur.",
+   "Reactions like lupus can occur.",
+   "Hypersensitivity can occur."
   ]
  },
  "interactions": [
-  "Iron and mineral supplements: separate by 2 hours",
-  "Zinc: take at different times"
+  "Separate it from iron and mineral supplements by 2 hours.",
+  "Take zinc at a different time."
  ],
  "contra": [
-  "Hypersensitivity"
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Iron deficiency",
-  "Neurological Wilson disease (start low)"
+  "Take care in iron deficiency.",
+  "In neurological Wilson disease start low."
  ],
  "boxed": [],
  "admin": [
-  "Take on an empty stomach",
-  "Swallow capsules whole",
-  "Hydrochloride and tetrahydrochloride salts have different doses"
+  "Take it on an empty stomach.",
+  "Swallow the capsules whole.",
+  "The hydrochloride and tetrahydrochloride salts have different doses."
  ],
  "monitor": [
-  "24-hour urinary copper and non-caeruloplasmin copper",
-  "Blood count and iron studies"
+  "Check 24-hour urinary copper and non-caeruloplasmin copper.",
+  "Check the blood count and iron studies."
  ],
  "refs": [
   "r4_syprine",

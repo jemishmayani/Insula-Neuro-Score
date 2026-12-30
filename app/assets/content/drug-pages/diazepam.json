@@ -84,41 +84,41 @@
  ],
  "paeds_note": "Safety in neonates 30 days or younger is not established.",
  "renal": [
-  "Active metabolites are renally excreted: use caution and lower repeated doses",
-  "Propylene glycol in the injection can accumulate in kidney impairment"
+  "Its active metabolites leave through the kidney, so use caution and lower the repeated doses.",
+  "Propylene glycol in the injection can accumulate in kidney impairment."
  ],
  "hepatic": [
-  "CYP2C19 and CYP3A4 metabolism: half-life rises sharply in cirrhosis",
-  "Reduce dose; avoid in severe impairment (can precipitate encephalopathy)"
+  "It is metabolised by CYP2C19 and CYP3A4, and its half-life rises sharply in cirrhosis.",
+  "Reduce the dose, and avoid it in severe impairment, where it can bring on encephalopathy."
  ],
  "pregnancy": [
-  "Late-pregnancy use can cause neonatal hypotonia, hypothermia, sedation and withdrawal",
-  "Treat status epilepticus in pregnancy without delay"
+  "Use late in pregnancy can cause low tone, hypothermia, sedation and withdrawal in the newborn.",
+  "Treat status epilepticus in pregnancy without delay."
  ],
  "lactation": [
-  "Passes into milk and the long half-life lets it build up in the infant",
-  "US label advises against breastfeeding during treatment; single doses are less of a concern"
+  "It passes into milk, and its long half-life lets it build up in the infant.",
+  "The US label advises against breastfeeding during treatment. Single doses are less of a concern."
  ],
- "moa": "Positive allosteric modulator of GABA-A receptors. High lipid solubility gives rapid brain entry, then redistribution to fat ends the clinical effect within about 30 minutes despite a half-life of 20 to 100 hours.",
+ "moa": "It enhances the action of GABA at GABA-A receptors. It is very fat-soluble, so it enters the brain fast and then moves into fat, which ends the clinical effect within about 30 minutes despite a half-life of 20 to 100 hours.",
  "adverse": {
   "common": [
-   "Neurological: drowsiness, ataxia, amnesia",
-   "Local: pain and thrombophlebitis with IV injection",
-   "Muscle weakness"
+   "Drowsiness, ataxia and amnesia are common.",
+   "IV injection can cause pain and thrombophlebitis.",
+   "Muscles may feel weak."
   ],
   "serious": [
-   "Respiratory depression and apnoea",
-   "Hypotension",
-   "Prolonged sedation in older adults and liver disease from accumulation of desmethyldiazepam",
-   "Dependence and withdrawal seizures after long use"
+   "Respiratory depression and apnoea can occur.",
+   "Blood pressure can fall.",
+   "Its metabolite desmethyldiazepam accumulates in older adults and in liver disease, and prolongs sedation.",
+   "Dependence develops with long use, and stopping can cause withdrawal seizures."
   ]
  },
  "interactions": [
-  "Opioids and other sedatives: additive respiratory depression",
-  "CYP2C19 or CYP3A4 inhibitors (omeprazole, fluconazole, fluvoxamine): higher levels",
-  "Enzyme inducers (rifampicin, carbamazepine, phenytoin): lower levels",
-  "Valproate displaces diazepam from protein and raises free levels",
-  "Alcohol: additive CNS depression"
+  "Opioids and other sedatives add to respiratory depression.",
+  "CYP2C19 or CYP3A4 inhibitors such as omeprazole, fluconazole and fluvoxamine raise its level.",
+  "Enzyme inducers such as rifampicin, carbamazepine and phenytoin lower its level.",
+  "Valproate displaces it from protein and raises its free level.",
+  "Alcohol adds to CNS depression."
  ],
  "contra": [
   "Do not give it to a patient with hypersensitivity to diazepam, or with acute narrow-angle glaucoma.",
@@ -130,20 +130,20 @@
   "When an opioid is also given, reduce the opioid by at least one-third."
  ],
  "boxed": [
-  "US class warning: with opioids, profound sedation, respiratory depression, coma and death",
-  "US class warning: abuse, misuse and addiction; dependence and life-threatening withdrawal if stopped abruptly"
+  "Taken with an opioid, a benzodiazepine can cause profound sedation, respiratory depression, coma and death (US class warning).",
+  "Benzodiazepines can lead to abuse, misuse and addiction. Dependence develops, and stopping suddenly can cause life-threatening withdrawal (US class warning)."
  ],
  "admin": [
-  "Inject undiluted IV, no faster than 5 mg (1 mL) per minute, into a large vein",
-  "Do not mix or dilute with other drugs or fluids: it precipitates",
-  "Avoid small hand veins and intra-arterial injection",
-  "IM absorption is slow and erratic; prefer IV or rectal",
-  "Adsorbs to PVC tubing; avoid prolonged infusions through PVC"
+  "Inject it undiluted into a large vein, no faster than 5 mg (1 mL) per minute.",
+  "Do not mix or dilute it with other drugs or fluids, because it precipitates.",
+  "Avoid small hand veins, and never inject it into an artery.",
+  "IM absorption is slow and erratic, so prefer the IV or rectal route.",
+  "It adsorbs to PVC tubing, so avoid prolonged infusions through PVC."
  ],
  "monitor": [
-  "Airway, breathing and oxygen saturation",
-  "Blood pressure",
-  "Seizure recurrence after 20 to 30 minutes"
+  "Watch the airway, breathing and oxygen saturation.",
+  "Check blood pressure.",
+  "Watch for seizures returning after 20 to 30 minutes."
  ],
  "refs": [
   "d02_diazepam_us",

@@ -1,5 +1,5 @@
 {
- "summary": "Antiemetic of choice in Parkinson's disease, because it hardly enters the brain and does not worsen movement. It can prolong the QT interval, so keep the dose low, the course short and check interactions.",
+ "summary": "Domperidone is the antiemetic of choice in Parkinson's disease, because it hardly enters the brain and does not worsen movement. It can prolong the QT interval, so keep the dose low and the course short, and check interactions.",
  "adult": [
   {
    "for": "Nausea and vomiting, including with levodopa or apomorphine",
@@ -16,48 +16,48 @@
  ],
  "paeds_note": "UK label: not effective under 12 years; same dose from 12 years if 35 kg or more.",
  "renal": [
-  "Severe impairment: give once or twice daily"
+  "In severe impairment give it once or twice daily."
  ],
  "hepatic": [
-  "Contraindicated in moderate or severe impairment"
+  "It is contraindicated in moderate or severe impairment."
  ],
  "pregnancy": [
-  "Little data; avoid unless needed"
+  "There are few data, so avoid it unless it is needed."
  ],
  "lactation": [
-  "Low levels in milk; QT concerns"
+  "Low levels enter milk, and there are concerns about the QT interval."
  ],
- "moa": "Blocks D2 receptors in the gut and the vomiting centre, which lies outside the blood-brain barrier.",
+ "moa": "It blocks D2 receptors in the gut and in the vomiting centre, which lies outside the blood-brain barrier.",
  "adverse": {
   "common": [
-   "Dry mouth",
-   "Breast tenderness or milk"
+   "Dry mouth may occur.",
+   "The breasts may be tender or produce milk."
   ],
   "serious": [
-   "Ventricular arrhythmia, sudden death",
-   "Movement reactions (rare)"
+   "Ventricular arrhythmia and sudden death can occur.",
+   "Movement reactions are rare."
   ]
  },
  "interactions": [
-  "Macrolides, azoles and other CYP3A4 blockers that prolong QT: contraindicated",
-  "Ondansetron, haloperidol, citalopram, amiodarone: more QT risk"
+  "Macrolides, azoles and other CYP3A4 blockers that prolong the QT interval are contraindicated.",
+  "Ondansetron, haloperidol, citalopram and amiodarone add to the QT risk."
  ],
  "contra": [
-  "Prolonged QT, heart failure or conduction disease",
-  "Prolactinoma",
-  "Gut bleeding, blockage or perforation",
-  "Moderate or severe liver disease"
+  "Do not give it in prolonged QT, heart failure or conduction disease.",
+  "Do not give it in prolactinoma.",
+  "Do not give it in gut bleeding, blockage or perforation.",
+  "Do not give it in moderate or severe liver disease."
  ],
  "cautions": [
-  "Over 60 years",
-  "Low potassium or magnesium"
+  "Take care over 60 years.",
+  "Take care when potassium or magnesium is low."
  ],
  "admin": [
-  "15 to 30 minutes before food"
+  "Give it 15 to 30 minutes before food."
  ],
  "monitor": [
-  "ECG before and after starting if risk factors",
-  "Potassium and magnesium"
+  "If there are risk factors, check the ECG before and after starting.",
+  "Check potassium and magnesium."
  ],
  "refs": [
   "r8_domperidone"

@@ -1,5 +1,5 @@
 {
- "summary": "Aminoglycoside antibiotic for serious Gram-negative infection, including Pseudomonas and Acinetobacter resistant to gentamicin. In neurosurgical units it is used for Gram-negative meningitis and ventriculitis, sometimes with intraventricular doses.",
+ "summary": "Amikacin is an aminoglycoside antibiotic for serious Gram-negative infection, including Pseudomonas and Acinetobacter resistant to gentamicin. Neurosurgical units use it for Gram-negative meningitis and ventriculitis, sometimes with doses into the ventricle.",
  "adult": [
   {
    "for": "Serious Gram-negative infection",
@@ -84,67 +84,67 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Give a normal first dose of 7.5 mg/kg, then cut maintenance doses in line with creatinine clearance",
-  "Lengthen the interval by trough level; avoid once-daily dosing below 20 mL/min",
-  "Haemodialysis: 5 mg/kg after each session is a common regimen"
+  "Give a normal first dose of 7.5 mg/kg, then cut maintenance doses in line with creatinine clearance.",
+  "Lengthen the interval by the trough level. Avoid once-daily dosing below 20 mL/min.",
+  "On haemodialysis 5 mg/kg after each session is a common regimen."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Crosses the placenta; aminoglycosides have caused irreversible congenital deafness",
-  "Use only for serious infection with no safer option, and tell the patient of the risk"
+  "It crosses the placenta, and aminoglycosides have caused irreversible congenital deafness.",
+  "Use it only for serious infection with no safer option, and tell the patient of the risk."
  ],
  "lactation": [
-  "Not known whether it enters breast milk; the label advises stopping either breastfeeding or the drug"
+  "It is not known whether it enters breast milk. The label advises stopping either breastfeeding or the drug."
  ],
- "moa": "Binds the bacterial 30S ribosomal subunit and causes misreading of mRNA, killing bacteria in a concentration-dependent way. Its side chain protects it from many enzymes that inactivate gentamicin and tobramycin.",
+ "moa": "It binds the bacterial 30S ribosomal subunit, so mRNA is misread and bacteria die. Higher concentrations kill faster. Its side chain protects it from many enzymes that inactivate gentamicin and tobramycin.",
  "adverse": {
   "common": [
-   "Kidney: rise in creatinine, usually reversible on stopping",
-   "Ear: tinnitus, high-frequency hearing loss, vertigo or unsteadiness",
-   "Skin: rash, injection-site pain"
+   "Creatinine may rise, and usually falls again on stopping.",
+   "Tinnitus, high-frequency hearing loss, vertigo or unsteadiness may occur.",
+   "A rash or pain at the injection site may occur."
   ],
   "serious": [
-   "Permanent cochlear or vestibular damage, more likely with high levels, long courses or the m.1555A>G mitochondrial variant",
-   "Acute kidney injury",
-   "Neuromuscular block and apnoea, especially after anaesthesia or neuromuscular blockers",
-   "Severe allergy or bronchospasm from the sulfite preservative in some products",
-   "Clostridioides difficile diarrhoea"
+   "The cochlea or vestibular system can be damaged permanently. High levels, long courses and the m.1555A>G mitochondrial variant raise the risk.",
+   "Acute kidney injury can occur.",
+   "Neuromuscular block and apnoea can occur, especially after anaesthesia or neuromuscular blockers.",
+   "Some products contain a sulfite preservative, which can cause severe allergy or bronchospasm.",
+   "Clostridioides difficile diarrhoea can follow."
   ]
  },
  "interactions": [
-  "Vancomycin, colistin, polymyxin B, amphotericin B, ciclosporin, tacrolimus, cisplatin: more kidney and ear toxicity; avoid together",
-  "Loop diuretics (furosemide): more ototoxicity, especially when given IV quickly",
-  "Neuromuscular blockers and anaesthetics: prolonged block and respiratory depression",
-  "Cephalosporins: more nephrotoxicity",
-  "Penicillins: inactivate amikacin if mixed; give separately",
-  "Bisphosphonates: more hypocalcaemia"
+  "Avoid it with vancomycin, colistin, polymyxin B, amphotericin B, ciclosporin, tacrolimus or cisplatin, which add to damage to the kidney and ear.",
+  "Loop diuretics such as furosemide add to ototoxicity, especially when given IV quickly.",
+  "Neuromuscular blockers and anaesthetics cause a prolonged block and respiratory depression with it.",
+  "Cephalosporins add to nephrotoxicity.",
+  "Penicillins inactivate it if they are mixed, so give them separately.",
+  "Bisphosphonates add to hypocalcaemia."
  ],
  "contra": [
-  "Hypersensitivity to amikacin",
-  "Previous serious reaction to any aminoglycoside",
-  "Sulfite allergy, for products containing sodium metabisulfite"
+  "Do not give it after hypersensitivity to amikacin.",
+  "Do not give it after a serious reaction to any aminoglycoside.",
+  "Do not give products that contain sodium metabisulfite in sulfite allergy."
  ],
  "cautions": [
-  "Myasthenia gravis or parkinsonism: may worsen weakness",
-  "Known m.1555A>G variant or family history of aminoglycoside deafness: choose another drug",
-  "Older age, dehydration, kidney impairment and courses over 7 days"
+  "It may worsen weakness in myasthenia gravis or parkinsonism.",
+  "Choose another drug if the patient has the m.1555A>G variant or a family history of aminoglycoside deafness.",
+  "Take care in older age, dehydration, kidney impairment and courses over 7 days."
  ],
  "boxed": [
-  "US label: ototoxicity, nephrotoxicity and neuromuscular block with respiratory paralysis; avoid other neurotoxic or nephrotoxic drugs and potent diuretics"
+  "The US label warns of ototoxicity, nephrotoxicity and neuromuscular block with respiratory paralysis. Avoid other neurotoxic or nephrotoxic drugs and potent diuretics."
  ],
  "admin": [
-  "IV: dilute in 100 to 200 mL saline or 5% glucose and infuse over 30 to 60 minutes; infants over 1 to 2 hours",
-  "IM: same dose as IV",
-  "Never mix in the same bag or line with beta-lactams",
-  "Intraventricular: preservative-free product only, by a trained clinician"
+  "Dilute the IV dose in 100 to 200 mL of saline or 5% glucose, and infuse it over 30 to 60 minutes. In infants infuse it over 1 to 2 hours.",
+  "The IM dose is the same as the IV dose.",
+  "Never mix it in the same bag or line with a beta-lactam.",
+  "For intraventricular use only a preservative-free product is allowed, given by a trained clinician."
  ],
  "monitor": [
-  "Trough level before the next dose and peak level where used; avoid peaks above 35 mg/L and troughs above 10 mg/L (US label)",
-  "Creatinine and urine output at least every 2 to 3 days",
-  "Hearing and balance; audiometry for courses beyond a week",
-  "CSF levels when given intraventricularly"
+  "Check the trough before the next dose, and the peak where it is used. The US label advises against peaks above 35 mg/L and troughs above 10 mg/L.",
+  "Check creatinine and urine output at least every 2 to 3 days.",
+  "Check hearing and balance, with audiometry for courses beyond a week.",
+  "Check CSF levels when it is given into the ventricle."
  ],
  "refs": [
   "r3a_amikacin",

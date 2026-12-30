@@ -1,5 +1,5 @@
 {
- "summary": "Tricyclic antidepressant used at low doses for neuropathic pain and to prevent migraine and chronic tension-type headache. Very toxic in overdose.",
+ "summary": "Amitriptyline is a tricyclic antidepressant. Low doses treat neuropathic pain and prevent migraine and chronic tension-type headache. It is very toxic in overdose.",
  "adult": [
   {
    "for": "Neuropathic pain",
@@ -56,67 +56,67 @@
  ],
  "paeds_note": "Use for pain or headache in children is off-label and specialist only.",
  "renal": [
-  "No set adjustment; use with care and start low"
+  "There is no set adjustment. Use it with care and start low."
  ],
  "hepatic": [
-  "Contraindicated in severe liver disease",
-  "Otherwise start low and increase slowly"
+  "It is contraindicated in severe liver disease.",
+  "In other liver disease start low and increase slowly."
  ],
  "pregnancy": [
-  "Use only if needed; neonatal withdrawal and anticholinergic effects after late exposure"
+  "Use it only if needed. After late exposure the newborn may have withdrawal and anticholinergic effects."
  ],
  "lactation": [
-  "Small amounts in milk; low doses are often used, but weigh risk and watch the infant for sedation"
+  "Small amounts enter milk. Low doses are often used, but weigh the risk and watch the infant for sedation."
  ],
- "moa": "Blocks noradrenaline and serotonin reuptake, strengthening descending pain inhibition at low doses. It also blocks muscarinic, H1 and alpha-1 receptors and cardiac sodium channels, which causes most adverse effects.",
+ "moa": "It blocks noradrenaline and serotonin reuptake, which strengthens the brain's own pain inhibition at low doses. It also blocks muscarinic, H1 and alpha-1 receptors and cardiac sodium channels, and this causes most of its adverse effects.",
  "adverse": {
   "common": [
-   "Anticholinergic: dry mouth, constipation, urinary retention, blurred vision",
-   "Nervous system: sedation, dizziness",
-   "Cardiovascular: postural hypotension, tachycardia",
-   "Weight gain"
+   "Dry mouth, constipation, difficulty passing urine and blurred vision are common.",
+   "Sedation and dizziness are common.",
+   "Blood pressure may fall on standing, and the heart may beat fast.",
+   "Weight may increase."
   ],
   "serious": [
-   "QT prolongation, conduction block and arrhythmia; overdose causes seizures, coma and death",
-   "Confusion and delirium in older people",
-   "Seizures (lowered threshold)",
-   "Serotonin syndrome with serotonergic drugs",
-   "Hyponatraemia"
+   "QT prolongation, conduction block and arrhythmia can occur. Overdose causes seizures, coma and death.",
+   "Older people can become confused or delirious.",
+   "Seizures can occur, because it lowers the threshold.",
+   "Serotonergic drugs with it can cause serotonin syndrome.",
+   "Sodium can fall."
   ]
  },
  "interactions": [
-  "MAO inhibitors and linezolid: serotonin syndrome; contraindicated",
-  "Fluoxetine, paroxetine, bupropion (CYP2D6 inhibitors): higher levels",
-  "Tramadol and other serotonergic drugs: serotonin syndrome and seizures",
-  "QT-prolonging drugs (haloperidol, ondansetron, macrolides): arrhythmia",
-  "Alcohol, opioids, sedatives: additive sedation",
-  "Other anticholinergics: retention, ileus, confusion"
+  "MAO inhibitors and linezolid are contraindicated, because they cause serotonin syndrome.",
+  "Fluoxetine, paroxetine and bupropion (CYP2D6 inhibitors) raise its level.",
+  "Tramadol and other serotonergic drugs can cause serotonin syndrome and seizures.",
+  "Haloperidol, ondansetron, macrolides and other drugs that prolong the QT interval can cause arrhythmia with it.",
+  "Alcohol, opioids and sedatives add to sedation.",
+  "Other anticholinergics can cause urinary retention, ileus and confusion with it."
  ],
  "contra": [
-  "Recent myocardial infarction",
-  "Heart block, arrhythmia or coronary insufficiency",
-  "With an MAO inhibitor or within 14 days of one",
-  "Severe liver disease",
-  "Mania"
+  "Do not give it after a recent myocardial infarction.",
+  "Do not give it in heart block, arrhythmia or coronary insufficiency.",
+  "Do not give it with an MAO inhibitor or within 14 days of one.",
+  "Do not give it in severe liver disease.",
+  "Do not give it in mania."
  ],
  "cautions": [
-  "Angle-closure glaucoma and prostatic enlargement",
-  "Epilepsy",
-  "Older people: falls and confusion",
-  "Prescribe small quantities to anyone at risk of self-harm"
+  "Take care in angle-closure glaucoma and prostatic enlargement.",
+  "Take care in epilepsy.",
+  "Older people may fall or become confused.",
+  "Prescribe small quantities to anyone at risk of self-harm."
  ],
  "boxed": [
-  "Antidepressants raise the risk of suicidal thoughts and behaviour in children, adolescents and young adults; watch all patients for worsening mood"
+  "Antidepressants raise the risk of suicidal thoughts and behaviour in children, adolescents and young adults. Watch all patients for worsening mood."
  ],
  "admin": [
-  "Give once at night to use the sedation",
-  "Warn about morning drowsiness and driving",
-  "Taper over weeks when stopping"
+  "Give it once at night, so that sedation helps sleep.",
+  "Warn about morning drowsiness and driving.",
+  "Taper it over weeks when stopping."
  ],
  "monitor": [
-  "ECG before starting in heart disease, older people or doses above 75 mg",
-  "Mood and suicidal thoughts early on",
-  "Postural blood pressure and falls"
+  "Check an ECG before starting in heart disease, in older people and for doses above 75 mg.",
+  "Ask about mood and suicidal thoughts early on.",
+  "Check blood pressure on standing, and ask about falls."
  ],
  "refs": [
   "opd_amitrip_uk",

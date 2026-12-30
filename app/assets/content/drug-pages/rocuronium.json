@@ -67,21 +67,21 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Usual dose; the kidney has a limited role",
-  "Duration is more variable in renal failure (22 to 90 minutes)"
+  "Use the usual dose, because the kidney has a limited role.",
+  "Its duration varies more in renal failure (22 to 90 minutes)."
  ],
  "hepatic": [
-  "Mainly cleared by the liver: duration can be about 1.5 times normal",
-  "Ascites may need a larger initial dose for rapid sequence intubation"
+  "The liver does most of the clearance, so it can last about 1.5 times as long.",
+  "In ascites a larger initial dose may be needed for rapid sequence intubation."
  ],
  "pregnancy": [
-  "Use it only if it is clearly needed",
-  "The label does not recommend it for rapid sequence induction at caesarean section"
+  "Use it only if it is clearly needed.",
+  "The label does not recommend it for rapid sequence induction at caesarean section."
  ],
  "lactation": [
-  "No human data; a quaternary drug, so oral absorption by the infant should be negligible"
+  "There are no human data. It is a quaternary drug, so the infant should absorb a negligible amount by mouth."
  ],
- "moa": "Competes with acetylcholine at nicotinic receptors on the motor end plate, causing flaccid paralysis with no sedation or analgesia. Sugammadex encapsulates it; neostigmine reverses it once recovery has begun.",
+ "moa": "It competes with acetylcholine at nicotinic receptors on the motor end plate and causes flaccid paralysis, with no sedation or pain relief. Sugammadex encapsulates it. Neostigmine reverses it once recovery has begun.",
  "adverse": {
   "common": [
    "The injection may hurt, or make the arm withdraw, before consciousness is lost.",

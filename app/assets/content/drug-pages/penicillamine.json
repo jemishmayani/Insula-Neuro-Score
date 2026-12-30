@@ -1,5 +1,5 @@
 {
- "summary": "Oral copper chelator used for Wilson disease, and for cystinuria. It has many immune side effects and can worsen neurological symptoms early in treatment.",
+ "summary": "Penicillamine is an oral copper chelator for Wilson disease, and also treats cystinuria. It has many immune side effects and can worsen neurological symptoms early in treatment.",
  "adult": [
   {
    "for": "Wilson disease",
@@ -30,55 +30,55 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Avoid in significant kidney impairment; stop if proteinuria becomes heavy"
+  "Avoid it in significant kidney impairment. Stop it if proteinuria becomes heavy."
  ],
  "hepatic": [
-  "No dose change; used in Wilson liver disease"
+  "No dose change is needed, and it is used in Wilson liver disease."
  ],
  "pregnancy": [
-  "Continue in Wilson disease at the lowest effective dose (often reduced by 25 to 50% in the third trimester); otherwise contraindicated"
+  "In Wilson disease continue the lowest effective dose, often reduced by 25 to 50% in the third trimester. Otherwise it is contraindicated."
  ],
  "lactation": [
-  "Not recommended by the manufacturer; guideline opinion varies"
+  "The manufacturer does not recommend it, and guidelines differ."
  ],
- "moa": "Thiol group binds copper, forming a soluble complex excreted in urine; it may also induce metallothionein. It also binds cystine and alters immune function.",
+ "moa": "Its thiol group binds copper and forms a soluble complex that is excreted in urine. It may also induce metallothionein. It also binds cystine and changes immune function.",
  "adverse": {
   "common": [
-   "Loss of taste",
-   "Nausea, anorexia",
-   "Rash and early hypersensitivity (fever, lymphadenopathy)"
+   "Taste may be lost.",
+   "Nausea and poor appetite may occur.",
+   "A rash and early hypersensitivity with fever and swollen lymph nodes may occur."
   ],
   "serious": [
-   "Aplastic anaemia, agranulocytosis, thrombocytopenia",
-   "Proteinuria, nephrotic syndrome, Goodpasture syndrome",
-   "Drug-induced myasthenia and lupus",
-   "Pemphigus and elastosis perforans serpiginosa",
-   "Early neurological worsening in Wilson disease"
+   "Aplastic anaemia, agranulocytosis and thrombocytopenia can occur.",
+   "Proteinuria, nephrotic syndrome and Goodpasture syndrome can occur.",
+   "It can cause myasthenia and lupus.",
+   "Pemphigus and elastosis perforans serpiginosa can occur.",
+   "In Wilson disease neurological signs can worsen early."
   ]
  },
  "interactions": [
-  "Iron, zinc and antacids: separate by 2 hours",
-  "Gold, antimalarials, cytotoxics: more marrow toxicity"
+  "Separate it from iron, zinc and antacids by 2 hours.",
+  "Gold, antimalarials and cytotoxics add to marrow toxicity."
  ],
  "contra": [
-  "Previous penicillamine-related aplastic anaemia or agranulocytosis",
-  "Pregnancy, except Wilson disease and cystinuria",
-  "Rheumatoid arthritis with kidney impairment"
+  "Do not give it after aplastic anaemia or agranulocytosis from penicillamine.",
+  "Do not give it in pregnancy, except in Wilson disease and cystinuria.",
+  "Do not give it in rheumatoid arthritis with kidney impairment."
  ],
  "cautions": [
-  "Penicillin allergy (possible cross-reactivity)",
-  "Neurological Wilson disease (start low)"
+  "In penicillin allergy the patient may react to it.",
+  "In neurological Wilson disease start low."
  ],
  "boxed": [
-  "Physicians should be familiar with its toxicity; patients need close supervision"
+  "Prescribers should know its toxicity well, and patients need close supervision."
  ],
  "admin": [
-  "Take on an empty stomach, 1 hour before or 2 hours after food"
+  "Take it on an empty stomach, 1 hour before or 2 hours after food."
  ],
  "monitor": [
-  "Blood count and urinalysis every 2 weeks for 6 months, then monthly",
-  "24-hour urinary copper",
-  "Liver function"
+  "Check the blood count and urinalysis every 2 weeks for 6 months, and then every month.",
+  "Check 24-hour urinary copper.",
+  "Check liver tests."
  ],
  "refs": [
   "r4_cuprimine",

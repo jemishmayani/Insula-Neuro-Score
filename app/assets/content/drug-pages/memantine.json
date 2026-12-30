@@ -1,5 +1,5 @@
 {
- "summary": "NMDA receptor antagonist for moderate to severe Alzheimer's dementia, alone or with a cholinesterase inhibitor. Mostly cleared unchanged by the kidney.",
+ "summary": "Memantine is an NMDA receptor antagonist for moderate to severe Alzheimer's dementia, alone or with a cholinesterase inhibitor. The kidney clears most of it unchanged.",
  "adult": [
   {
    "for": "Moderate to severe Alzheimer's dementia",
@@ -31,52 +31,52 @@
  ],
  "hepatic": [
   "Child-Pugh A or B: no change",
-  "Severe: not recommended"
+  "It is not recommended in severe impairment."
  ],
  "pregnancy": [
-  "Not unless clearly needed; reduced fetal growth in animals"
+  "Use it only if it is clearly needed. It reduced fetal growth in animals."
  ],
  "lactation": [
-  "Probably passes into milk; women taking memantine should not breastfeed"
+  "It probably passes into milk, and women who take it should not breastfeed."
  ],
- "moa": "Uncompetitive, low to moderate affinity antagonist at NMDA glutamate receptors. It is thought to damp sustained low-level glutamate activity while allowing normal signalling.",
+ "moa": "It is an uncompetitive antagonist at NMDA glutamate receptors with low to moderate affinity. It is thought to damp a constant low level of glutamate activity while normal signals still pass.",
  "adverse": {
   "common": [
-   "Nervous system: dizziness, headache, somnolence",
-   "Gut: constipation",
-   "Cardiovascular: hypertension",
-   "Breathing: dyspnoea"
+   "Dizziness, headache and sleepiness may occur.",
+   "Constipation may occur.",
+   "Blood pressure may rise.",
+   "Breathlessness may occur."
   ],
   "serious": [
-   "Confusion, agitation and hallucinations",
-   "Seizures (uncommon)",
-   "Venous thromboembolism (uncommon)",
-   "Heart failure (uncommon)"
+   "Confusion, agitation and hallucinations can occur.",
+   "Seizures are uncommon.",
+   "Venous thromboembolism is uncommon.",
+   "Heart failure is uncommon."
   ]
  },
  "interactions": [
-  "Urine alkalinisers (acetazolamide, sodium bicarbonate): reduced clearance and accumulation",
-  "Amantadine, ketamine, dextromethorphan: other NMDA antagonists, risk of CNS toxicity",
-  "Cimetidine, ranitidine, quinidine, nicotine: shared renal secretion may raise levels",
-  "Warfarin: monitor INR"
+  "Drugs that make urine alkaline (acetazolamide, sodium bicarbonate) reduce its clearance, so it accumulates.",
+  "Amantadine, ketamine and dextromethorphan are also NMDA antagonists, and together they can be toxic to the CNS.",
+  "Cimetidine, ranitidine, quinidine and nicotine share its route through the kidney and may raise levels.",
+  "With warfarin check the INR."
  ],
  "contra": [
-  "Hypersensitivity"
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Epilepsy or history of seizures",
-  "Recent MI, uncontrolled hypertension or heart failure",
-  "Conditions that raise urine pH, such as renal tubular acidosis or a strict vegetarian diet"
+  "Take care in epilepsy or after previous seizures.",
+  "Take care after a recent MI, and in uncontrolled hypertension or heart failure.",
+  "Take care when urine pH is raised, as in renal tubular acidosis or a strict vegetarian diet."
  ],
  "boxed": [],
  "admin": [
-  "Give with or without food",
-  "Oral solution available for patients who cannot swallow tablets"
+  "Give it with or without food.",
+  "An oral solution is available for patients who cannot swallow tablets."
  ],
  "monitor": [
-  "Creatinine clearance for dosing",
-  "Confusion or agitation after dose increases",
-  "Blood pressure"
+  "Check creatinine clearance to set the dose.",
+  "After each dose increase watch for confusion or agitation.",
+  "Check blood pressure."
  ],
  "refs": [
   "d08_ebixa",

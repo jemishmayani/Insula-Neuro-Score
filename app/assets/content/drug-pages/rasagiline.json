@@ -1,5 +1,5 @@
 {
- "summary": "Irreversible selective MAO-B inhibitor for Parkinson's disease, alone in early disease or with levodopa for end-of-dose fluctuations. Check every new drug for serotonergic and sympathomimetic interactions.",
+ "summary": "Rasagiline is an irreversible, selective MAO-B inhibitor for Parkinson's disease. It is used alone in early disease, or with levodopa when each dose wears off. Check every new drug for serotonergic and sympathomimetic interactions.",
  "adult": [
   {
    "for": "Parkinson's disease",
@@ -21,60 +21,60 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "Mild: caution; 0.5 mg daily in the US label; stop if it progresses to moderate",
-  "Moderate or severe: avoid (exposure up to several-fold higher)"
+  "In mild impairment take care. The US label gives 0.5 mg daily. Stop it if impairment becomes moderate.",
+  "In moderate or severe impairment avoid it, because exposure can be several times higher."
  ],
  "pregnancy": [
-  "Avoid as a precaution; no adequate human data"
+  "Avoid it as a precaution, because there are no adequate human data."
  ],
  "lactation": [
-  "May suppress prolactin and lactation; use with caution"
+  "It may suppress prolactin and lactation, so use it with caution."
  ],
- "moa": "Irreversibly inhibits monoamine oxidase B in the brain, slowing dopamine breakdown and prolonging the effect of endogenous and levodopa-derived dopamine. Selectivity for MAO-B is lost at high doses.",
+ "moa": "It irreversibly inhibits monoamine oxidase B in the brain, which slows dopamine breakdown and prolongs the effect of natural and levodopa-derived dopamine. At high doses it is no longer selective for MAO-B.",
  "adverse": {
   "common": [
-   "Nervous system: headache, dizziness",
-   "Musculoskeletal: arthralgia, neck pain",
-   "With levodopa: dyskinesia, postural hypotension, falls",
-   "Gut: dyspepsia, nausea"
+   "Headache and dizziness may occur.",
+   "Joints and the neck may hurt.",
+   "With levodopa dyskinesia, low blood pressure on standing and falls may occur.",
+   "Indigestion and nausea may occur."
   ],
   "serious": [
-   "Serotonin syndrome with interacting drugs",
-   "Hypertensive reaction with sympathomimetics or very high tyramine intake",
-   "Impulse control disorders",
-   "Sudden onset of sleep",
-   "Hallucinations",
-   "Possible melanoma risk"
+   "Interacting drugs can cause serotonin syndrome.",
+   "Sympathomimetics or a very high tyramine intake can cause a hypertensive reaction.",
+   "Impulse control disorders can occur.",
+   "Sleep can come on suddenly.",
+   "Hallucinations can occur.",
+   "It may be linked to melanoma."
   ]
  },
  "interactions": [
-  "Other MAO inhibitors and pethidine: contraindicated; allow 14 days after rasagiline",
-  "Fluoxetine and fluvoxamine: avoid; wait 5 weeks after stopping fluoxetine",
-  "SSRIs, SNRIs, tricyclics: use lowest doses with caution",
-  "Tramadol, methadone, dextromethorphan: serotonin toxicity",
-  "Ephedrine, pseudoephedrine and other sympathomimetics: not recommended",
-  "Ciprofloxacin: rasagiline AUC up 83%",
-  "Levodopa: may need lower levodopa dose"
+  "Other MAO inhibitors and pethidine are contraindicated. Allow 14 days after rasagiline.",
+  "Avoid fluoxetine and fluvoxamine. Wait 5 weeks after stopping fluoxetine.",
+  "With SSRIs, SNRIs and tricyclics use the lowest doses, with caution.",
+  "Tramadol, methadone and dextromethorphan can cause serotonin toxicity with it.",
+  "Ephedrine, pseudoephedrine and other sympathomimetics are not recommended.",
+  "Ciprofloxacin raises rasagiline exposure (AUC) by 83%.",
+  "The levodopa dose may need to be lower."
  ],
  "contra": [
-  "Other MAO inhibitors, including St John's wort, or pethidine",
-  "Moderate or severe hepatic impairment",
-  "Hypersensitivity"
+  "Do not give it with another MAO inhibitor, St John's wort or pethidine.",
+  "Do not give it in moderate or severe hepatic impairment.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Very high tyramine foods (aged cheese, cured meats, soy sauce) in large amounts",
-  "History of melanoma or suspicious skin lesions",
-  "Psychosis"
+  "Avoid large amounts of foods very high in tyramine, such as aged cheese, cured meats and soy sauce.",
+  "Take care after melanoma or with suspicious skin lesions.",
+  "Take care in psychosis."
  ],
  "boxed": [],
  "admin": [
-  "Give once daily with or without food",
-  "Flag on the chart and anaesthetic record: avoid pethidine and use caution with tramadol"
+  "Give it once daily, with or without food.",
+  "Write on the chart and anaesthetic record that pethidine is to be avoided and tramadol used with caution."
  ],
  "monitor": [
-  "Skin lesions",
-  "Blood pressure",
-  "Impulse control behaviours"
+  "Look for skin lesions.",
+  "Check blood pressure.",
+  "Ask about impulse control."
  ],
  "refs": [
   "r3n_azilect",

@@ -70,20 +70,20 @@
  "paeds_note": "Not licensed in children in the US label; doses are from the American College of Chest Physicians 2012 paediatric guideline.",
  "renal": [
   "CrCl below 30 mL/min: prophylaxis 30 mg once daily; treatment 1 mg/kg once daily",
-  "Consider anti-Xa monitoring or switch to UFH in severe or unstable kidney function",
-  "Double neuraxial timing intervals at CrCl below 30 mL/min"
+  "In severe or unstable kidney function consider anti-Xa monitoring, or change to UFH.",
+  "Double the neuraxial intervals when CrCl is below 30 mL/min."
  ],
  "hepatic": [
-  "No set adjustment; use with care in liver disease with coagulopathy"
+  "There is no set adjustment. Use it with care in liver disease with coagulopathy."
  ],
  "pregnancy": [
-  "Does not cross the placenta; preferred anticoagulant in pregnancy",
-  "Mechanical heart valves in pregnancy need dose adjustment by anti-Xa"
+  "It does not cross the placenta and is the preferred anticoagulant in pregnancy.",
+  "With a mechanical heart valve in pregnancy, adjust the dose by anti-Xa."
  ],
  "lactation": [
-  "Minimal transfer and not absorbed orally; compatible with breastfeeding"
+  "Very little passes into milk and the infant does not absorb it, so it is compatible with breastfeeding."
  ],
- "moa": "Binds antithrombin and mainly inhibits factor Xa, with less effect on thrombin than UFH. Its longer half-life and predictable SC absorption allow fixed or weight-based dosing.",
+ "moa": "It binds antithrombin and mainly inhibits factor Xa, with less effect on thrombin than unfractionated heparin (UFH). Its longer half-life and predictable absorption from under the skin allow fixed or weight-based doses.",
  "adverse": {
   "common": [
    "Bruising, pain and small haematomas at the injection site are common.",
@@ -116,7 +116,7 @@
   "Wait at least 12 hours after a prophylactic dose, and 24 hours after a treatment dose, before you place or remove an epidural catheter."
  ],
  "boxed": [
-  "Spinal or epidural haematoma with neuraxial anaesthesia or spinal puncture, which may cause permanent paralysis"
+  "A spinal or epidural haematoma can follow neuraxial anaesthesia or spinal puncture, and may cause permanent paralysis."
  ],
  "admin": [
   "Inject it deep SC into the abdominal wall, on alternate sides. Do not expel the air bubble from a prefilled syringe.",

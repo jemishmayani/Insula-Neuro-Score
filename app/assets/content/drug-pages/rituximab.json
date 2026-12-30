@@ -1,5 +1,5 @@
 {
- "summary": "Anti-CD20 monoclonal antibody that depletes B cells. In neurology it is used off-label for NMOSD, MuSK and refractory myasthenia gravis and autoimmune encephalitis. Screen for hepatitis B first.",
+ "summary": "Rituximab is an anti-CD20 monoclonal antibody that depletes B cells. In neurology it is used off-label for NMOSD, MuSK and refractory myasthenia gravis, and autoimmune encephalitis. Screen for hepatitis B first.",
  "adult": [
   {
    "for": "NMOSD (AQP4 antibody)",
@@ -67,61 +67,61 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "No data; hepatitis B reactivation can cause fulminant hepatitis"
+  "There are no data. If hepatitis B reactivates, fulminant hepatitis can follow."
  ],
  "pregnancy": [
-  "Avoid; effective contraception during and for 12 months after the last dose",
-  "Exposed newborns may have B-cell depletion; delay their live vaccines"
+  "Avoid it. Use effective contraception during treatment and for 12 months after the last dose.",
+  "Exposed newborns may have few B cells, so delay their live vaccines."
  ],
  "lactation": [
-  "IgG passes into milk in small amounts and is poorly absorbed; data are limited"
+  "Small amounts of IgG pass into milk and are poorly absorbed. Data are limited."
  ],
- "moa": "Binds CD20 on pre-B and mature B cells and kills them by complement, antibody-dependent cytotoxicity and apoptosis. Plasma cells lack CD20, so existing antibody levels fall only slowly.",
+ "moa": "It binds CD20 on pre-B and mature B cells and kills them by complement, antibody-dependent cytotoxicity and apoptosis. Plasma cells lack CD20, so existing antibody levels fall only slowly.",
  "adverse": {
   "common": [
-   "Infusion reactions: fever, rigors, rash, hypotension, mostly with the first dose",
-   "Infections: respiratory and urinary",
-   "Blood: neutropenia"
+   "Infusion reactions cause fever, rigors, rash and hypotension, mostly with the first dose.",
+   "Respiratory and urinary infections may occur.",
+   "Neutrophils may fall."
   ],
   "serious": [
-   "Severe infusion reactions, bronchospasm, cardiac events",
-   "Hepatitis B reactivation",
-   "Progressive multifocal leukoencephalopathy",
-   "Late-onset neutropenia; hypogammaglobulinaemia",
-   "Severe mucocutaneous reactions (rare); interstitial lung disease"
+   "Severe infusion reactions, bronchospasm and cardiac events can occur.",
+   "Hepatitis B can reactivate.",
+   "Progressive multifocal leukoencephalopathy can occur.",
+   "Neutrophils can fall late, and immunoglobulins can fall.",
+   "Severe mucocutaneous reactions are rare. Interstitial lung disease can occur."
   ]
  },
  "interactions": [
-  "Live vaccines: avoid; give non-live vaccines at least 4 weeks before the first dose",
-  "Antihypertensives: consider holding for 12 hours before infusion",
-  "Other immunosuppressants: additive infection risk"
+  "Avoid live vaccines. Give non-live vaccines at least 4 weeks before the first dose.",
+  "Consider holding antihypertensives for 12 hours before the infusion.",
+  "Other immunosuppressants add to infection."
  ],
  "contra": [
-  "Active severe infection",
-  "Severely immunocompromised state",
-  "Severe heart failure (NYHA IV) or uncontrolled heart disease",
-  "Hypersensitivity to rituximab or murine proteins"
+  "Do not give it in active severe infection.",
+  "Do not give it to a severely immunocompromised patient.",
+  "Do not give it in severe heart failure (NYHA IV) or uncontrolled heart disease.",
+  "Do not give it after hypersensitivity to rituximab or mouse proteins."
  ],
  "cautions": [
-  "Hepatitis B core antibody positive: give antiviral prophylaxis",
-  "Low immunoglobulins before treatment",
-  "Heart disease"
+  "If hepatitis B core antibody is positive, give antiviral prophylaxis.",
+  "Take care when immunoglobulins are low before treatment.",
+  "Take care in heart disease."
  ],
  "boxed": [
-  "US label: fatal infusion reactions, severe mucocutaneous reactions, hepatitis B reactivation and progressive multifocal leukoencephalopathy"
+  "The US label warns of fatal infusion reactions, severe mucocutaneous reactions, hepatitis B reactivation and progressive multifocal leukoencephalopathy."
  ],
  "admin": [
-  "Premedicate with paracetamol, an antihistamine and methylprednisolone 100 mg IV, finished 30 minutes before",
-  "First infusion: start 50 mg/h, increase by 50 mg/h every 30 minutes to 400 mg/h",
-  "Later infusions: start 100 mg/h, increase by 100 mg/h every 30 minutes to 400 mg/h",
-  "India: several biosimilars are available and widely used"
+  "Premedicate with paracetamol, an antihistamine and methylprednisolone 100 mg IV, finished 30 minutes before.",
+  "Start the first infusion at 50 mg/h, and increase it by 50 mg/h every 30 minutes to 400 mg/h.",
+  "Start later infusions at 100 mg/h, and increase them by 100 mg/h every 30 minutes to 400 mg/h.",
+  "In India several biosimilars are available and widely used."
  ],
  "monitor": [
-  "Hepatitis B surface antigen and core antibody before treatment",
-  "Immunoglobulins before each course",
-  "Observations during infusion",
-  "CD19 B-cell counts to time re-dosing in NMOSD",
-  "Neutrophils if fever develops"
+  "Check hepatitis B surface antigen and core antibody before treatment.",
+  "Check immunoglobulins before each course.",
+  "Observe the patient during the infusion.",
+  "In NMOSD use CD19 B-cell counts to time the next dose.",
+  "Check neutrophils if fever develops."
  ],
  "refs": [
   "r3n_mabthera",

@@ -1,5 +1,5 @@
 {
- "summary": "Potassium channel blocker that increases acetylcholine release. It is the symptomatic treatment of Lambert-Eaton myasthenic syndrome.",
+ "summary": "Amifampridine is a potassium channel blocker that increases acetylcholine release. It treats the symptoms of Lambert-Eaton myasthenic syndrome.",
  "adult": [
   {
    "for": "Lambert-Eaton myasthenic syndrome",
@@ -31,10 +31,10 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Start at the lowest dose and titrate slowly"
+  "Start at the lowest dose and titrate slowly."
  ],
  "hepatic": [
-  "Start at the lowest dose and titrate slowly"
+  "Start at the lowest dose and titrate slowly."
  ],
  "pregnancy": [
   "Data are limited, so use it only if it is clearly needed"
@@ -42,39 +42,39 @@
  "lactation": [
   "There are no data, so weigh the benefit against the risk"
  ],
- "moa": "Blocks presynaptic voltage-gated potassium channels, prolonging the action potential at the nerve terminal so more calcium enters through the remaining channels and more acetylcholine is released.",
+ "moa": "It blocks presynaptic voltage-gated potassium channels, which prolongs the action potential at the nerve terminal. More calcium then enters through the remaining channels, and more acetylcholine is released.",
  "adverse": {
   "common": [
-   "Perioral and limb tingling",
-   "Upper respiratory infection",
-   "Abdominal pain, nausea, diarrhoea",
-   "Headache"
+   "The lips, mouth and limbs may tingle.",
+   "Upper respiratory infection may occur.",
+   "Abdominal pain, nausea and diarrhoea may occur.",
+   "Headache may occur."
   ],
   "serious": [
-   "Seizures",
-   "Severe hypersensitivity"
+   "Seizures can occur.",
+   "Severe hypersensitivity can occur."
   ]
  },
  "interactions": [
-  "Drugs that lower seizure threshold",
-  "Cholinergic and anticholinergic drugs",
-  "QT-prolonging drugs"
+  "Drugs that lower the seizure threshold add to the risk of seizures.",
+  "Cholinergic and anticholinergic drugs interact with it.",
+  "Drugs that prolong the QT interval add to the risk."
  ],
  "contra": [
-  "History of seizures",
-  "Hypersensitivity"
+  "Do not give it to a patient who has had seizures.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Slow NAT2 acetylators have higher levels",
-  "Long QT"
+  "Slow NAT2 acetylators have higher levels.",
+  "Take care in long QT."
  ],
  "boxed": [],
  "admin": [
-  "Can be taken with or without food; spread doses through the day"
+  "Take it with or without food, with the doses spread through the day."
  ],
  "monitor": [
-  "Muscle strength and side effects",
-  "ECG at baseline and periodically"
+  "Check muscle strength and side effects.",
+  "Check the ECG at baseline and periodically."
  ],
  "refs": [
   "r4_firdapse"

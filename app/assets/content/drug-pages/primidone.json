@@ -1,5 +1,5 @@
 {
- "summary": "Older barbiturate antiseizure drug, metabolised partly to phenobarbital. Now used mainly, at low doses, for essential tremor.",
+ "summary": "Primidone is an older barbiturate antiseizure drug that is partly metabolised to phenobarbital. It is now used mainly at low doses for essential tremor.",
  "adult": [
   {
    "for": "Focal and generalised tonic-clonic seizures",
@@ -43,55 +43,54 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Phenobarbital accumulates: reduce dose or lengthen the interval in impairment"
+  "Phenobarbital accumulates, so reduce the dose or lengthen the interval in impairment."
  ],
  "hepatic": [
-  "Use with caution; can precipitate encephalopathy in severe disease"
+  "Use it with caution. It can bring on encephalopathy in severe disease."
  ],
  "pregnancy": [
-  "Raised risk of malformations; neonatal bleeding and withdrawal. Folic acid before conception and vitamin K for the newborn"
+  "It raises the risk of malformations, and the newborn can have bleeding and withdrawal. Give folic acid before conception and vitamin K to the newborn."
  ],
  "lactation": [
-  "Passes into milk; watch the infant for sedation and poor feeding"
+  "It passes into milk. Watch the infant for sedation and poor feeding."
  ],
  "moa": "Primidone and its metabolites phenobarbital and phenylethylmalonamide reduce neuronal excitability; phenobarbital prolongs GABA-A channel opening. The mechanism in tremor is unclear.",
  "adverse": {
   "common": [
-   "Sedation, dizziness, ataxia",
-   "Nausea",
-   "First-dose acute toxic reaction"
+   "Sedation, dizziness and ataxia are common.",
+   "Nausea may occur.",
+   "The first dose can cause an acute toxic reaction."
   ],
   "serious": [
-   "Megaloblastic anaemia",
-   "Osteomalacia",
-   "Suicidal thoughts",
-   "Serious skin reactions",
-   "Withdrawal seizures"
+   "Megaloblastic anaemia can occur.",
+   "Long use can cause osteomalacia.",
+   "Suicidal thoughts can occur.",
+   "Serious skin reactions can occur.",
+   "Stopping it can cause withdrawal seizures."
   ]
  },
  "interactions": [
-  "Enzyme inducer: lowers contraceptives, warfarin, DOACs, steroids and other antiseizure drugs",
-  "Valproate and phenytoin raise phenobarbital",
-  "Alcohol and CNS depressants"
+  "It induces enzymes, so it lowers the levels of contraceptives, warfarin, DOACs, steroids and other antiseizure drugs.",
+  "Valproate and phenytoin raise the phenobarbital level.",
+  "Alcohol and other CNS depressants add to the sedation."
  ],
  "contra": [
-  "Porphyria",
-  "Hypersensitivity to phenobarbital"
+  "Do not give it in porphyria.",
+  "Do not give it after hypersensitivity to phenobarbital."
  ],
  "cautions": [
-  "Respiratory disease",
-  "Depression",
-  "Older patients (falls)"
+  "Take care in respiratory disease and in depression.",
+  "Older patients are prone to falls."
  ],
  "boxed": [],
  "admin": [
-  "Start at bedtime",
-  "Do not stop suddenly"
+  "Start it at bedtime.",
+  "Do not stop it suddenly."
  ],
  "monitor": [
-  "Primidone and phenobarbital levels when needed",
-  "Blood count",
-  "Mood"
+  "Check primidone and phenobarbital levels when needed.",
+  "Check the blood count.",
+  "Ask about mood."
  ],
  "refs": [
   "r4_mysoline",

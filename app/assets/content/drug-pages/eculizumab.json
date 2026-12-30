@@ -1,5 +1,5 @@
 {
- "summary": "Complement C5 inhibitor given by IV infusion for refractory AChR-antibody-positive generalised myasthenia gravis and AQP4-positive NMOSD. It carries a serious risk of meningococcal infection.",
+ "summary": "Eculizumab is a complement C5 inhibitor given by IV infusion. It treats refractory AChR-antibody-positive generalised myasthenia gravis and AQP4-positive NMOSD. It carries a serious risk of meningococcal infection.",
  "adult": [
   {
    "for": "Generalised myasthenia gravis and NMOSD",
@@ -47,44 +47,44 @@
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Human IgG crosses the placenta; use only if clearly needed"
+  "Human IgG crosses the placenta, so use it only if it is clearly needed."
  ],
  "lactation": [
-  "Very little is likely to reach the infant; usually acceptable"
+  "Very little is likely to reach the infant, and it is usually acceptable."
  ],
- "moa": "Binds complement protein C5 and stops it splitting into C5a and C5b, so the membrane attack complex cannot form and damage the neuromuscular junction or astrocytes.",
+ "moa": "It binds complement protein C5 and stops it splitting into C5a and C5b. The membrane attack complex then cannot form and damage the neuromuscular junction or astrocytes.",
  "adverse": {
   "common": [
-   "Headache",
-   "Upper respiratory and urinary infections",
-   "Nausea, diarrhoea"
+   "Headache is common.",
+   "Upper respiratory and urinary infections may occur.",
+   "Nausea and diarrhoea may occur."
   ],
   "serious": [
-   "Meningococcal sepsis and meningitis",
-   "Disseminated gonococcal infection",
-   "Infusion reactions"
+   "Meningococcal sepsis and meningitis can occur.",
+   "Disseminated gonococcal infection can occur.",
+   "Infusion reactions can occur."
   ]
  },
  "interactions": [
-  "Plasma exchange and IVIg lower levels"
+  "Plasma exchange and IVIg lower its level."
  ],
  "contra": [
-  "Unresolved meningococcal infection",
-  "Not vaccinated against meningococcus, unless delay is riskier"
+  "Do not give it in unresolved meningococcal infection.",
+  "Do not give it to a patient who is not vaccinated against meningococcus, unless delay is riskier."
  ],
  "cautions": [
-  "Any active systemic infection"
+  "Take care in any active systemic infection."
  ],
  "boxed": [
-  "Life-threatening and fatal meningococcal infections: vaccinate at least 2 weeks before the first dose and watch for early signs"
+  "Life-threatening and fatal meningococcal infections have occurred. Vaccinate at least 2 weeks before the first dose, and watch for early signs."
  ],
  "admin": [
-  "Dilute to 5 mg/mL and infuse over 35 minutes in adults",
-  "Observe for an hour after the infusion"
+  "Dilute it to 5 mg/mL and infuse it over 35 minutes in adults.",
+  "Observe the patient for an hour after the infusion."
  ],
  "monitor": [
-  "Fever, headache, neck stiffness or rash: treat as meningococcal infection",
-  "Myasthenia symptoms if doses are delayed or stopped"
+  "Treat fever, headache, neck stiffness or a rash as meningococcal infection.",
+  "Watch myasthenia symptoms if doses are delayed or stopped."
  ],
  "refs": [
   "r4_soliris",

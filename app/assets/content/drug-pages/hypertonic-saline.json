@@ -76,18 +76,18 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No set dose change; sodium and water accumulate, so give smaller boluses and check sodium more often"
+  "There is no set dose change. Sodium and water accumulate, so give smaller boluses and check sodium more often."
  ],
  "hepatic": [
-  "Cirrhosis with chronic hyponatraemia carries a high risk of osmotic demyelination: correct slowly and aim lower"
+  "Cirrhosis with chronic hyponatraemia carries a high risk of osmotic demyelination, so correct slowly and aim lower."
  ],
  "pregnancy": [
-  "No specific risk from the salt itself; manage sodium and fluid as for any adult"
+  "The salt itself carries no specific risk. Manage sodium and fluid as for any adult."
  ],
  "lactation": [
   "It is compatible with breastfeeding"
  ],
- "moa": "Raises serum sodium and osmolality. Sodium crosses the intact blood-brain barrier poorly, so water leaves the brain. It also expands circulating volume, which helps when blood pressure is low.",
+ "moa": "It raises serum sodium and osmolality. Sodium crosses the intact blood-brain barrier poorly, so water leaves the brain. It also expands circulating volume, which helps when blood pressure is low.",
  "adverse": {
   "common": [
    "High sodium, high chloride with acidosis, and low potassium are expected.",

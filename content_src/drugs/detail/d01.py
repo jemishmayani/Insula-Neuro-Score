@@ -49,13 +49,21 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["It is contraindicated in anuria", "With poor urine output, give a test dose first; stop if output does not rise", "Accumulates in kidney failure and can itself cause acute kidney injury; check the osmolar gap before each dose"],
+        "renal": [
+            "It is contraindicated in anuria.",
+            "When urine output is poor, give a test dose first, and stop if output does not rise.",
+            "It accumulates in kidney failure and can itself cause acute kidney injury. Check the osmolar gap before each dose.",
+        ],
         "hepatic": [
             "No dose change is needed.",
         ],
-        "pregnancy": ["Use only if clearly needed; human data are limited"],
-        "lactation": ["Unknown whether it passes into breast milk; short courses are unlikely to harm a breastfed infant"],
-        "moa": "Raises plasma osmolality so water moves out of brain tissue where the blood-brain barrier is intact. It also lowers blood viscosity at once, improving flow, which lowers ICP before the diuresis begins.",
+        "pregnancy": [
+            "Human data are limited, so use it only if it is clearly needed.",
+        ],
+        "lactation": [
+            "It is not known whether it passes into breast milk. Short courses are unlikely to harm a breastfed infant.",
+        ],
+        "moa": "It raises plasma osmolality, so water moves out of brain tissue where the blood-brain barrier is intact. It also lowers blood viscosity at once and improves flow, which lowers ICP before the diuresis begins.",
         "adverse": {
             "common": [
                 "Sodium first falls and then rises as the diuresis removes water. Potassium falls.",
@@ -124,11 +132,17 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No set dose change; sodium and water accumulate, so give smaller boluses and check sodium more often"],
-        "hepatic": ["Cirrhosis with chronic hyponatraemia carries a high risk of osmotic demyelination: correct slowly and aim lower"],
-        "pregnancy": ["No specific risk from the salt itself; manage sodium and fluid as for any adult"],
+        "renal": [
+            "There is no set dose change. Sodium and water accumulate, so give smaller boluses and check sodium more often.",
+        ],
+        "hepatic": [
+            "Cirrhosis with chronic hyponatraemia carries a high risk of osmotic demyelination, so correct slowly and aim lower.",
+        ],
+        "pregnancy": [
+            "The salt itself carries no specific risk. Manage sodium and fluid as for any adult.",
+        ],
         "lactation": ["It is compatible with breastfeeding"],
-        "moa": "Raises serum sodium and osmolality. Sodium crosses the intact blood-brain barrier poorly, so water leaves the brain. It also expands circulating volume, which helps when blood pressure is low.",
+        "moa": "It raises serum sodium and osmolality. Sodium crosses the intact blood-brain barrier poorly, so water leaves the brain. It also expands circulating volume, which helps when blood pressure is low.",
         "adverse": {
             "common": [
                 "High sodium, high chloride with acidosis, and low potassium are expected.",
@@ -206,10 +220,17 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No dose change is needed"],
-        "hepatic": ["No set dose change; clearance may fall in severe disease, so watch for stronger effects"],
-        "pregnancy": ["Crosses the placenta well; this is why it is used for fetal lung maturation", "For maternal disease use the lowest effective dose; watch the newborn for adrenal suppression after high doses"],
-        "lactation": ["Passes into breast milk; short courses are unlikely to harm the infant, but the label advises against nursing during high pharmacological doses"],
-        "moa": "Binds the glucocorticoid receptor and changes gene transcription, suppressing inflammatory mediators and leucocyte migration. Around tumours it tightens leaky capillaries, which reduces vasogenic oedema; it does not help cytotoxic oedema from stroke or trauma.",
+        "hepatic": [
+            "There is no set dose change. Clearance may fall in severe disease, so watch for stronger effects.",
+        ],
+        "pregnancy": [
+            "It crosses the placenta well, which is why it is used to mature fetal lungs.",
+            "To treat the mother, use the lowest effective dose. After high doses watch the newborn for adrenal suppression.",
+        ],
+        "lactation": [
+            "It passes into breast milk. Short courses are unlikely to harm the infant, but the label advises against nursing during high doses.",
+        ],
+        "moa": "It binds the glucocorticoid receptor and changes gene transcription, which suppresses inflammatory mediators and the movement of white cells. Around tumours it tightens leaky capillaries and so reduces vasogenic oedema. It does not help the cytotoxic oedema of stroke or trauma.",
         "adverse": {
             "common": [
                 "High glucose, fluid retention and weight gain are common.",
@@ -287,10 +308,17 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No dose change is needed"],
-        "hepatic": ["No set dose change; effects may be stronger in severe liver disease"],
-        "pregnancy": ["Largely broken down by the placenta before reaching the fetus; short pulses are acceptable when needed", "Watch for maternal hyperglycaemia and hypertension"],
-        "lactation": ["Small amounts in milk; after a pulse of 1 g, some advise waiting a few hours before feeding"],
-        "moa": "Glucocorticoid that suppresses inflammatory gene transcription, cytokine release and leucocyte entry into the CNS. High doses also stabilise cell membranes, the basis of the old spinal cord injury regimen.",
+        "hepatic": [
+            "There is no set dose change. Its effects may be stronger in severe liver disease.",
+        ],
+        "pregnancy": [
+            "The placenta breaks down most of it before it reaches the fetus. Short pulses are acceptable when needed.",
+            "Watch for high glucose and hypertension in the mother.",
+        ],
+        "lactation": [
+            "Small amounts pass into milk. After a pulse of 1 g some advise waiting a few hours before feeding.",
+        ],
+        "moa": "It is a glucocorticoid that suppresses inflammatory gene transcription, cytokine release and the entry of white cells into the CNS. High doses also stabilise cell membranes, which was the basis of the old spinal cord injury regimen.",
         "adverse": {
             "common": [
                 "High glucose and fluid retention are common.",
@@ -368,10 +396,17 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No dose change is needed"],
-        "hepatic": ["No set dose change"],
-        "pregnancy": ["Mostly inactivated by the placenta; preferred glucocorticoid for adrenal replacement in pregnancy", "Replacement needs often rise in the third trimester; give stress doses in labour"],
-        "lactation": ["Compatible at replacement doses"],
-        "moa": "Identical to the body's cortisol. It acts on glucocorticoid receptors and, at doses above about 50 mg/day, on mineralocorticoid receptors, so it restores both glucocorticoid and salt-retaining activity in adrenal failure.",
+        "hepatic": [
+            "There is no set dose change.",
+        ],
+        "pregnancy": [
+            "The placenta inactivates most of it, so it is the preferred glucocorticoid for adrenal replacement in pregnancy.",
+            "The replacement dose often rises in the third trimester. Give stress doses in labour.",
+        ],
+        "lactation": [
+            "It is compatible with breastfeeding at replacement doses.",
+        ],
+        "moa": "It is identical to the body's own cortisol. It acts on glucocorticoid receptors and, above about 50 mg/day, on mineralocorticoid receptors as well. In adrenal failure it therefore restores both glucocorticoid and salt-retaining activity.",
         "adverse": {
             "common": [
                 "Sodium and water are retained, with oedema and a low potassium.",
@@ -416,7 +451,7 @@ DETAIL = {
         "check": ["Some units still use the older schedule of 50 to 100 mg every 6 to 8 hours"],
     },
     "prednisolone": {
-        "summary": "Oral intermediate-acting glucocorticoid. In neurology it treats Bell's palsy, giant cell arteritis, myasthenia gravis, CIDP and infantile spasms, and follows IV methylprednisolone in optic neuritis.",
+        "summary": "Prednisolone is an oral intermediate-acting glucocorticoid. In neurology it treats Bell's palsy, giant cell arteritis, myasthenia gravis, CIDP and infantile spasms. In optic neuritis it follows IV methylprednisolone.",
         "adult": [
             {"for": "Bell's palsy (16 years and over)", "routes": [
                 {"route": "Oral", "lines": ["50 mg once daily for 10 days, started within 72 hours of onset", "Alternative: 60 mg daily for 5 days, then reduce by 10 mg/day (10 days in all)"]},
@@ -441,25 +476,71 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No dose change is needed"],
-        "hepatic": ["Active drug, so no conversion is needed; clearance may fall in severe liver disease, so watch for stronger effects"],
-        "pregnancy": ["Mostly inactivated by the placenta; acceptable when needed", "High doses carry a small risk of oral clefts in early pregnancy, maternal diabetes and preterm birth"],
-        "lactation": ["Compatible; above about 20 mg/day some advise feeding just before the dose or waiting 4 hours"],
-        "moa": "Active glucocorticoid that suppresses inflammatory gene transcription, cytokines and autoantibody-driven inflammation. About 4 times as potent as hydrocortisone, with modest salt retention.",
+        "hepatic": [
+            "It is already active, so the liver need not convert it. Clearance may fall in severe liver disease, so watch for stronger effects.",
+        ],
+        "pregnancy": [
+            "The placenta inactivates most of it, so it is acceptable when needed.",
+            "High doses carry a small risk of oral clefts in early pregnancy, of diabetes in the mother and of preterm birth.",
+        ],
+        "lactation": [
+            "It is compatible with breastfeeding. Above about 20 mg/day some advise feeding just before the dose or waiting 4 hours.",
+        ],
+        "moa": "It is an active glucocorticoid that suppresses inflammatory genes, cytokines and inflammation driven by autoantibodies. It is about 4 times as potent as hydrocortisone and retains some salt.",
         "adverse": {
-            "common": ["Metabolic: hyperglycaemia, weight gain, fluid retention", "Neuropsychiatric: insomnia, mood change", "Gastrointestinal: dyspepsia", "Skin: bruising and acne"],
-            "serious": ["Neuromuscular: transient worsening of myasthenic weakness when starting, sometimes to crisis", "Infection", "Neuropsychiatric: psychosis", "Musculoskeletal: osteoporosis, avascular necrosis, proximal myopathy", "Eye: cataract and glaucoma", "Endocrine: adrenal suppression"],
+            "common": [
+                "Glucose and weight rise, and fluid is retained.",
+                "Sleep is poor and mood may change.",
+                "Dyspepsia may occur.",
+                "Bruising and acne may appear.",
+            ],
+            "serious": [
+                "Myasthenic weakness can worsen for a time when it is started, sometimes to a crisis.",
+                "Infection can occur.",
+                "Psychosis can occur.",
+                "Osteoporosis, avascular necrosis and proximal myopathy can develop.",
+                "Cataract and glaucoma can develop.",
+                "The adrenal glands can be suppressed.",
+            ],
         },
-        "interactions": ["Enzyme inducers (rifampicin, phenytoin, carbamazepine, phenobarbital) lower levels", "CYP3A inhibitors (ritonavir, cobicistat, ketoconazole) raise levels", "Oestrogen-containing contraceptives raise levels", "Warfarin: monitor INR", "NSAIDs: more GI bleeding", "Live vaccines: avoid during immunosuppressive doses"],
-        "contra": ["Systemic infection without specific treatment", "Ocular herpes simplex", "Known hypersensitivity"],
-        "cautions": ["Myasthenia gravis: start low or in hospital", "Diabetes, hypertension, peptic ulcer", "Latent tuberculosis and hepatitis B: screen before long courses", "Do not confuse with prednisone, which is less used in India"],
+        "interactions": [
+            "Enzyme inducers (rifampicin, phenytoin, carbamazepine and phenobarbital) lower its level.",
+            "CYP3A inhibitors (ritonavir, cobicistat and ketoconazole) raise its level.",
+            "Contraceptives that contain oestrogen raise its level.",
+            "Check the INR with warfarin.",
+            "NSAIDs add to gastrointestinal bleeding.",
+            "Avoid live vaccines while doses suppress immunity.",
+        ],
+        "contra": [
+            "Do not give it in systemic infection without specific treatment.",
+            "Do not give it in ocular herpes simplex.",
+            "Do not give it to a patient with known hypersensitivity to it.",
+        ],
+        "cautions": [
+            "In myasthenia gravis start low or in hospital.",
+            "Take care in diabetes, hypertension and peptic ulcer.",
+            "Screen for latent tuberculosis and hepatitis B before a long course.",
+            "Do not confuse it with prednisone, which is less used in India.",
+        ],
         "boxed": [],
-        "admin": ["Give as a single morning dose with food", "Do not stop abruptly after more than 3 weeks of high doses; taper", "Add calcium, vitamin D and a bisphosphonate when use beyond 3 months is planned", "Give a steroid card and sick-day rules"],
-        "monitor": ["Glucose and blood pressure", "Weight and mood", "Bulbar and respiratory function in the first weeks in myasthenia", "Bone health with courses over 3 months", "Eye checks on long-term use"],
+        "admin": [
+            "Give it as a single morning dose with food.",
+            "After more than 3 weeks of high doses do not stop it suddenly. Taper it.",
+            "Add calcium, vitamin D and a bisphosphonate when you plan more than 3 months of use.",
+            "Give the patient a steroid card and sick-day rules.",
+        ],
+        "monitor": [
+            "Check glucose and blood pressure.",
+            "Follow weight and mood.",
+            "In myasthenia check bulbar and respiratory function in the first weeks.",
+            "Check bone health with courses over 3 months.",
+            "Have the eyes checked during long-term use.",
+        ],
         "refs": ["sa_pred_smpc", "sa_davenport_bell", "sa_aaohns_bell", "sa_bsr_gca", "mg_consensus", "sa_sanders2016", "sa_ean_cidp", "r3n_nice_ng217", "liu2013"],
         "check": ["Infantile spasms high-dose regimen follows the UKISS and ICISS trials; confirm the local protocol", "Paediatric general range 1 to 2 mg/kg/day rests on general teaching"],
     },
     "fludrocortisone": {
-        "summary": "Oral synthetic mineralocorticoid. It replaces aldosterone in adrenal failure and salt-losing CAH, and is used off-label for cerebral salt wasting and natriuresis after aneurysmal SAH, and for neurogenic orthostatic hypotension.",
+        "summary": "Fludrocortisone is an oral synthetic mineralocorticoid. It replaces aldosterone in adrenal failure and salt-losing CAH. Off-label, it is used for cerebral salt wasting, for salt loss after aneurysmal SAH and for neurogenic orthostatic hypotension.",
         "adult": [
             {"for": "Primary adrenal insufficiency", "routes": [
                 {"route": "Oral", "lines": ["50 to 100 micrograms once daily with hydrocortisone, without salt restriction", "Label range 0.1 mg three times a week to 0.2 mg daily; reduce to 0.05 mg daily if hypertension develops"]},
@@ -477,21 +558,60 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No set dose change; fluid retention and hypertension are more likely, so monitor closely"],
-        "hepatic": ["No set dose change; watch for fluid retention in cirrhosis"],
-        "pregnancy": ["Continue replacement in adrenal insufficiency; dose may need adjusting by blood pressure and potassium", "Limited data for off-label uses"],
-        "lactation": ["Replacement doses are compatible"],
-        "moa": "Strong agonist at renal mineralocorticoid receptors in the distal tubule. It increases sodium reabsorption and potassium excretion, expanding plasma volume. Glucocorticoid activity is trivial at usual doses.",
+        "renal": [
+            "There is no set dose change. Fluid retention and hypertension are more likely, so monitor closely.",
+        ],
+        "hepatic": [
+            "There is no set dose change. Watch for fluid retention in cirrhosis.",
+        ],
+        "pregnancy": [
+            "Continue replacement in adrenal insufficiency. Blood pressure and potassium show whether the dose needs adjusting.",
+            "Data for off-label uses are limited.",
+        ],
+        "lactation": [
+            "Replacement doses are compatible with breastfeeding.",
+        ],
+        "moa": "It strongly stimulates mineralocorticoid receptors in the distal tubule. The kidney reabsorbs more sodium and excretes more potassium, so plasma volume expands. Its glucocorticoid activity is trivial at usual doses.",
         "adverse": {
-            "common": ["Electrolytes: hypokalaemia", "Cardiovascular: hypertension, including supine hypertension", "Fluid: oedema and weight gain", "Headache"],
-            "serious": ["Cardiac: heart failure in susceptible patients", "Arrhythmia from severe hypokalaemia", "Pulmonary oedema with high doses in SAH"],
+            "common": [
+                "Potassium falls.",
+                "Blood pressure rises, including when lying down.",
+                "Oedema and weight gain may occur.",
+                "Headache may occur.",
+            ],
+            "serious": [
+                "Heart failure can occur in susceptible patients.",
+                "Severe hypokalaemia can cause arrhythmia.",
+                "High doses in SAH can cause pulmonary oedema.",
+            ],
         },
-        "interactions": ["Diuretics, amphotericin and other potassium-wasting drugs: more hypokalaemia", "Digoxin: toxicity if potassium falls", "Enzyme inducers (phenytoin, rifampicin, carbamazepine) raise dose needs", "Antihypertensives: opposing effect"],
-        "contra": ["Systemic fungal infection", "Known hypersensitivity"],
-        "cautions": ["Heart failure and hypertension", "Hypokalaemia: correct first", "Separate cerebral salt wasting from SIADH by volume status before treating"],
+        "interactions": [
+            "Diuretics, amphotericin and other drugs that waste potassium add to hypokalaemia.",
+            "Digoxin becomes toxic if potassium falls.",
+            "Enzyme inducers (phenytoin, rifampicin and carbamazepine) raise the dose needed.",
+            "It opposes antihypertensives.",
+        ],
+        "contra": [
+            "Do not give it in systemic fungal infection.",
+            "Do not give it to a patient with known hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Take care in heart failure and hypertension.",
+            "Correct hypokalaemia first.",
+            "Assess volume status to tell cerebral salt wasting from SIADH before treating.",
+        ],
         "boxed": [],
-        "admin": ["Oral once daily, in the morning", "Can be crushed and given by nasogastric tube in the ICU", "Supplement potassium as needed"],
-        "monitor": ["Blood pressure lying and standing", "Sodium and potassium", "Weight and oedema", "Plasma renin in adrenal insufficiency (aim for the upper normal range)"],
+        "admin": [
+            "Give it by mouth once daily, in the morning.",
+            "In the ICU it can be crushed and given by nasogastric tube.",
+            "Supplement potassium as needed.",
+        ],
+        "monitor": [
+            "Check blood pressure lying and standing.",
+            "Check sodium and potassium.",
+            "Follow weight and oedema.",
+            "In adrenal insufficiency aim for a plasma renin in the upper normal range.",
+        ],
         "refs": ["sa_florinef_pi", "bornstein", "d01_cah2018", "aha_sah", "sa_gibbons_noh"],
         "check": ["SAH dose of 0.1 to 0.2 mg once or twice daily is unit practice; the AHA/ASA guideline gives no dose"],
     },
@@ -522,7 +642,10 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["CrCl above 80 mL/min: 500 to 1500 mg every 12 hours", "CrCl 50 to 80: 500 to 1000 mg every 12 hours", "CrCl 30 to 50: 250 to 750 mg every 12 hours", "CrCl below 30: 250 to 500 mg every 12 hours", "Haemodialysis: 500 to 1000 mg every 24 hours, plus 250 to 500 mg after each session"],
-        "hepatic": ["No change in mild to moderate impairment", "Severe impairment: clearance falls through the kidney effect, so dose by creatinine clearance"],
+        "hepatic": [
+            "No change is needed in mild to moderate impairment.",
+            "In severe impairment the kidneys clear less of it, so choose the dose by creatinine clearance.",
+        ],
         "pregnancy": [
             "It is one of the antiseizure medicines with a lower risk of major malformations, according to the 2021 review by the UK Medicines and Healthcare products Regulatory Agency.",
             "Levels fall during pregnancy, most in the third trimester. Check them, raise the dose if needed, and reduce it again after delivery.",
@@ -531,7 +654,7 @@ DETAIL = {
             "It passes into milk, but levels in the infant are low and breastfeeding is generally compatible.",
             "Watch the infant for drowsiness and poor feeding.",
         ],
-        "moa": "Binds synaptic vesicle protein 2A (SV2A), which reduces abnormal neurotransmitter release during high-frequency firing. Mostly excreted unchanged in urine, so it has almost no drug interactions.",
+        "moa": "It binds synaptic vesicle protein 2A (SV2A), which reduces abnormal neurotransmitter release during high-frequency firing. Most of it is excreted unchanged in urine, so it has almost no drug interactions.",
         "adverse": {
             "common": [
                 "Drowsiness, dizziness, fatigue and weakness are common in the first weeks.",
@@ -600,7 +723,10 @@ DETAIL = {
             "No routine dose change is needed.",
             "Uraemia and low albumin raise the free fraction, so a normal total level may hide toxicity. Measure the free level.",
         ],
-        "hepatic": ["Use lower doses and follow free levels", "Contraindicated after previous phenytoin liver injury"],
+        "hepatic": [
+            "Use lower doses and follow free levels.",
+            "It is contraindicated after previous liver injury from phenytoin.",
+        ],
         "pregnancy": [
             "The risk of malformations is raised. They include cleft lip, heart defects and the fetal hydantoin syndrome, and development may also be affected.",
             "Levels fall in pregnancy, so monitor them. Give the newborn vitamin K.",
@@ -609,7 +735,7 @@ DETAIL = {
             "Small amounts enter milk, and breastfeeding is generally compatible.",
             "Watch the infant for drowsiness and poor feeding.",
         ],
-        "moa": "Blocks voltage-gated sodium channels in a use-dependent way, stopping rapid repetitive firing. Metabolism saturates in the usual range, so small dose changes can cause large level changes.",
+        "moa": "It blocks voltage-gated sodium channels in a use-dependent way, which stops rapid repetitive firing. Its metabolism saturates within the usual range, so a small change in dose can cause a large change in level.",
         "adverse": {
             "common": [
                 "Nystagmus, unsteadiness, slurred speech and sedation appear as the level rises.",
@@ -645,7 +771,10 @@ DETAIL = {
             "It can precipitate an attack of porphyria.",
             "It does not work in absence seizures and may make them worse.",
         ],
-        "boxed": ["Hypotension and arrhythmia with fast IV infusion: adults no faster than 50 mg/min", "Children no faster than 1 to 3 mg/kg/min or 50 mg/min, whichever is slower; monitor the ECG"],
+        "boxed": [
+            "A fast IV infusion causes hypotension and arrhythmia. In adults give no faster than 50 mg/min.",
+            "In children give no faster than 1 to 3 mg/kg/min or 50 mg/min, whichever is slower, and monitor the ECG.",
+        ],
         "admin": [
             "Use a large vein and a large cannula, and flush with sodium chloride 0.9% before and after.",
             "Dilute it only in sodium chloride 0.9%, to at least 5 mg/mL, because it precipitates in glucose. Use an in-line filter of 0.22 to 0.55 micron and finish within 1 to 4 hours.",
@@ -680,11 +809,21 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No set dose change, but conversion is faster and the free phenytoin fraction rises: follow free levels", "Each mg PE carries phosphate (about 0.0037 mmol): consider the load in kidney failure"],
-        "hepatic": ["No set dose change; free fraction rises, so follow free phenytoin levels"],
-        "pregnancy": ["As phenytoin: higher risk of malformations; levels fall in pregnancy", "Give vitamin K to the mother before delivery and to the newborn"],
-        "lactation": ["Phenytoin passes into milk in low amounts; generally compatible"],
-        "moa": "Phosphatases split it to phenytoin (conversion half-life about 15 minutes), which blocks voltage-gated sodium channels. Its neutral pH and water solubility explain the faster safe rate and fewer local injuries.",
+        "renal": [
+            "There is no set dose change, but conversion is faster and the free phenytoin fraction rises, so follow free levels.",
+            "Each mg PE carries about 0.0037 mmol of phosphate. Consider this load in kidney failure.",
+        ],
+        "hepatic": [
+            "There is no set dose change. The free fraction rises, so follow free phenytoin levels.",
+        ],
+        "pregnancy": [
+            "The risks are those of phenytoin. Malformations are more likely, and levels fall during pregnancy.",
+            "Give vitamin K to the mother before delivery and to the newborn.",
+        ],
+        "lactation": [
+            "Phenytoin passes into milk in low amounts and is generally compatible with breastfeeding.",
+        ],
+        "moa": "Phosphatases split it into phenytoin, with a conversion half-life of about 15 minutes, and phenytoin blocks voltage-gated sodium channels. Its neutral pH and water solubility explain the faster safe rate and the fewer local injuries.",
         "adverse": {
             "common": [
                 "Burning, itching or tingling, often in the groin, may occur during the infusion. Slow the rate and it settles.",
@@ -713,7 +852,10 @@ DETAIL = {
             "Consider another drug in carriers of HLA-B*1502 or CYP2C9*3.",
             "Remember its phosphate content when phosphate is restricted.",
         ],
-        "boxed": ["Hypotension and arrhythmia with fast infusion: adults no faster than 150 mg PE/min", "Children no faster than 2 mg PE/kg/min or 150 mg PE/min, whichever is slower; monitor the heart"],
+        "boxed": [
+            "A fast infusion causes hypotension and arrhythmia. In adults give no faster than 150 mg PE/min.",
+            "In children give no faster than 2 mg PE/kg/min or 150 mg PE/min, whichever is slower, and monitor the heart.",
+        ],
         "admin": [
             "Prescribe, dispense and give it only in mg PE. The figure 50 mg PE/mL on the vial is its strength, not its total content.",
             "Dilute it in glucose 5% or sodium chloride 0.9% to 1.5 to 25 mg PE/mL.",
@@ -751,11 +893,24 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No routine dose change is needed", "Free fraction rises, so total levels underestimate exposure; judge by clinical effect"],
-        "hepatic": ["Contraindicated in liver disease or significant liver dysfunction"],
-        "pregnancy": ["Avoid: about 10% risk of major malformations (neural tube defects and others) and 30 to 40% risk of neurodevelopmental disorders", "UK and EU: not for girls or women who could become pregnant outside a pregnancy prevention programme", "UK 2024: two specialists must agree before starting it in anyone under 55 years", "Indian prescribers should counsel the same way, as no national programme exists"],
-        "lactation": ["Low levels in milk (1 to 10% of maternal); generally compatible", "Watch the infant for jaundice, bruising or bleeding"],
-        "moa": "Several actions: blocks sodium and T-type calcium channels and raises brain GABA. This explains its broad spectrum across focal, generalised, absence and myoclonic seizures.",
+        "renal": [
+            "No routine dose change is needed.",
+            "The free fraction rises, so the total level underestimates exposure. Judge by the clinical effect.",
+        ],
+        "hepatic": [
+            "It is contraindicated in liver disease or significant liver dysfunction.",
+        ],
+        "pregnancy": [
+            "Avoid it in pregnancy. It carries about a 10% risk of major malformations, neural tube defects among them, and a 30 to 40% risk of neurodevelopmental disorders.",
+            "In the UK and EU it is not for girls or women who could become pregnant outside a pregnancy prevention programme.",
+            "Since 2024 the UK requires two specialists to agree before it is started in anyone under 55 years.",
+            "India has no national programme, so counsel your patients in the same way.",
+        ],
+        "lactation": [
+            "Levels in milk are low (1 to 10% of the mother's), and it is generally compatible with breastfeeding.",
+            "Watch the infant for jaundice, bruising or bleeding.",
+        ],
+        "moa": "It has several actions. It blocks sodium and T-type calcium channels and raises brain GABA, which explains why it works across focal, generalised, absence and myoclonic seizures.",
         "adverse": {
             "common": [
                 "Tremor and drowsiness are common and related to the dose.",
@@ -790,7 +945,11 @@ DETAIL = {
             "In a metabolic disorder, or an encephalopathy that is not explained, check ammonia.",
             "In older patients start with a low dose and increase it slowly.",
         ],
-        "boxed": ["Hepatotoxicity, sometimes fatal, highest in children under 2 and with mitochondrial disease", "Fetal risk: neural tube defects, other malformations and lower IQ", "Pancreatitis, sometimes haemorrhagic and fatal"],
+        "boxed": [
+            "Liver toxicity is sometimes fatal. The risk is highest in children under 2 and in mitochondrial disease.",
+            "It harms the fetus. It causes neural tube defects and other malformations, and lowers IQ.",
+            "Pancreatitis can occur, and is sometimes haemorrhagic and fatal.",
+        ],
         "admin": [
             "Dilute the IV dose in at least 50 mL of sodium chloride 0.9%, glucose 5% or Ringer's lactate.",
             "Give a routine IV dose over 60 minutes, and a loading dose for status epilepticus over about 10 minutes.",
@@ -829,11 +988,23 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Mild to moderate impairment: no change", "CrCl below 30 mL/min or end-stage disease: reduce the maximum dose by 25% (about 300 mg/day)", "Haemodialysis removes it: consider a supplement of up to 50% after a 4-hour session"],
-        "hepatic": ["Mild to moderate: reduce the maximum dose by 25% and monitor", "Severe: not recommended"],
-        "pregnancy": ["Human data are too limited to judge risk; use the lowest effective dose", "Prefer an antiseizure medicine with more pregnancy data where possible"],
-        "lactation": ["Passes into milk; watch the infant for drowsiness"],
-        "moa": "Enhances slow inactivation of voltage-gated sodium channels, stabilising hyperexcitable membranes without blocking normal firing. Little protein binding and few interactions.",
+        "renal": [
+            "No change is needed in mild to moderate impairment.",
+            "CrCl below 30 mL/min or end-stage disease: reduce the maximum dose by 25% (about 300 mg/day)",
+            "Haemodialysis removes it, so consider a supplement of up to 50% after a 4-hour session.",
+        ],
+        "hepatic": [
+            "In mild to moderate impairment reduce the maximum dose by 25% and monitor.",
+            "It is not recommended in severe impairment.",
+        ],
+        "pregnancy": [
+            "Human data are too limited to judge the risk, so use the lowest effective dose.",
+            "Prefer an antiseizure medicine with more pregnancy data where possible.",
+        ],
+        "lactation": [
+            "It passes into milk. Watch the infant for drowsiness.",
+        ],
+        "moa": "It enhances slow inactivation of voltage-gated sodium channels, which steadies overexcited membranes without blocking normal firing. It binds little to protein and has few interactions.",
         "adverse": {
             "common": [
                 "Dizziness, double vision, unsteadiness, headache and drowsiness are common.",
@@ -895,11 +1066,24 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["About a quarter is excreted unchanged: reduce dose and lengthen interval in severe impairment", "UK label contraindicates severe kidney impairment", "Haemodialysis removes it"],
-        "hepatic": ["Reduce dose in liver impairment; avoid in severe disease or hepatic encephalopathy"],
-        "pregnancy": ["Higher risk of malformations (about 6 to 7%, dose-related) and possible neurodevelopmental effects", "Neonatal withdrawal and bleeding: give vitamin K to mother and newborn", "Women who could become pregnant need effective contraception, continued for 2 months after stopping (UK label)"],
-        "lactation": ["Passes into milk and can sedate the infant; UK label advises against breastfeeding", "If used, watch for drowsiness and poor feeding"],
-        "moa": "Barbiturate that prolongs GABA-A chloride channel opening and, at high doses, opens it directly; it also reduces glutamate excitation. Very long half-life (about 80 to 120 hours in adults).",
+        "renal": [
+            "About a quarter is excreted unchanged, so reduce the dose and lengthen the interval in severe impairment.",
+            "The UK label contraindicates it in severe kidney impairment.",
+            "Haemodialysis removes it.",
+        ],
+        "hepatic": [
+            "Reduce the dose in liver impairment. Avoid it in severe disease or hepatic encephalopathy.",
+        ],
+        "pregnancy": [
+            "The risk of malformations is higher (about 6 to 7%, rising with the dose), and it may affect neurodevelopment.",
+            "The newborn can have withdrawal and bleeding. Give vitamin K to the mother and the newborn.",
+            "Women who could become pregnant need effective contraception, continued for 2 months after stopping, according to the UK label.",
+        ],
+        "lactation": [
+            "It passes into milk and can sedate the infant. The UK label advises against breastfeeding.",
+            "If it is used, watch the infant for drowsiness and poor feeding.",
+        ],
+        "moa": "It is a barbiturate that keeps the GABA-A chloride channel open for longer and, at high doses, opens it directly. It also reduces excitation by glutamate. Its half-life is very long, about 80 to 120 hours in adults.",
         "adverse": {
             "common": [
                 "Sedation, unsteadiness and slowed thinking are common.",
@@ -932,7 +1116,9 @@ DETAIL = {
             "Take care in depression and substance misuse.",
             "Breathing is depressed further when an opioid is also given.",
         ],
-        "boxed": ["US neonatal product: with opioids, profound sedation and respiratory depression; withdrawal reactions after long use; abuse and dependence"],
+        "boxed": [
+            "The US neonatal product warns of profound sedation and respiratory depression with opioids, withdrawal reactions after long use, abuse and dependence.",
+        ],
         "admin": [
             "Give it slowly into a large vein. The solution is strongly alkaline and damages tissue if it leaks.",
             "Dilute the 200 mg/mL ampoules before IV use, as the product states.",
@@ -949,7 +1135,7 @@ DETAIL = {
         "check": ["Adult oral maintenance of 60 to 180 mg/day rests on general teaching; the UK elixir label gives 60 to 200 mg/day", "Paediatric status maximum of 1000 mg and dilution of Indian 200 mg/mL ampoules: confirm with the local product", "Neonatal maintenance practice in India often uses 3 to 5 mg/kg/day, per WHO 2011"],
     },
     "carbamazepine": {
-        "summary": "Sodium-channel antiseizure medicine and first-line drug for trigeminal neuralgia. HLA-B*1502, common in parts of India, raises the risk of SJS and TEN; it also induces liver enzymes and can lower sodium.",
+        "summary": "Carbamazepine is a sodium-channel antiseizure medicine and the first-line drug for trigeminal neuralgia. HLA-B*1502, which is common in parts of India, raises the risk of Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN). It also induces liver enzymes and can lower sodium.",
         "adult": [
             {"for": "Focal epilepsy and generalised tonic-clonic seizures", "routes": [
                 {"route": "Oral (tablets or extended release)", "lines": ["Start 200 mg twice daily (or 100 mg twice daily in the elderly)", "Increase by up to 200 mg/day each week; usual 800 to 1200 mg/day in 2 or 3 doses", "Maximum usually 1200 mg/day, occasionally 1600 mg/day"]},
@@ -967,26 +1153,79 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No set dose change; use with care in severe impairment"],
-        "hepatic": ["Use with caution and lower doses; avoid in active or severe liver disease", "Stop if liver injury develops"],
-        "pregnancy": ["Increased risk of malformations, especially neural tube defects (about 1%), dose-related", "Give folic acid before conception; consider levels in pregnancy"],
-        "lactation": ["It passes into milk, but is generally compatible with breastfeeding", "Watch the infant for drowsiness, poor feeding, jaundice or rash"],
-        "moa": "Blocks voltage-gated sodium channels in a use-dependent way, limiting repetitive firing. Induces its own metabolism over 3 to 5 weeks (autoinduction) and that of many other drugs.",
+        "renal": [
+            "There is no set dose change. Use it with care in severe impairment.",
+        ],
+        "hepatic": [
+            "Use lower doses with caution, and avoid it in active or severe liver disease.",
+            "Stop it if liver injury develops.",
+        ],
+        "pregnancy": [
+            "The risk of malformations rises with the dose, especially of neural tube defects (about 1%).",
+            "Give folic acid before conception, and consider checking levels during pregnancy.",
+        ],
+        "lactation": [
+            "It passes into milk, but is generally compatible with breastfeeding.",
+            "Watch the infant for drowsiness, poor feeding, jaundice or rash.",
+        ],
+        "moa": "It blocks voltage-gated sodium channels in a use-dependent way, which limits repetitive firing. Over 3 to 5 weeks it induces its own metabolism (autoinduction) and that of many other drugs.",
         "adverse": {
-            "common": ["Neurological: dizziness, diplopia, ataxia, drowsiness", "Gastrointestinal: nausea, vomiting", "Blood: mild leucopenia", "Electrolytes: mild hyponatraemia"],
-            "serious": ["Skin: SJS and TEN (HLA-B*1502), DRESS (HLA-A*3101)", "Blood: aplastic anaemia and agranulocytosis", "Electrolytes: severe hyponatraemia and SIADH", "Liver: hepatitis", "Cardiac: AV block and bradycardia", "Seizures: can worsen absence and myoclonic seizures"],
+            "common": [
+                "Dizziness, double vision, ataxia and drowsiness are common.",
+                "Nausea and vomiting may occur.",
+                "The white cell count and sodium often fall slightly.",
+            ],
+            "serious": [
+                "SJS and TEN are linked to HLA-B*1502, and DRESS to HLA-A*3101.",
+                "Aplastic anaemia and agranulocytosis can occur.",
+                "Severe hyponatraemia can develop through SIADH.",
+                "It can cause hepatitis.",
+                "AV block and bradycardia can occur.",
+                "It can worsen absence and myoclonic seizures.",
+            ],
         },
-        "interactions": ["Lowers levels of many drugs: warfarin, DOACs, dexamethasone, hormonal contraceptives, nimodipine, lamotrigine, valproate, many chemotherapy drugs", "CYP3A4 inhibitors (clarithromycin, erythromycin, fluconazole, diltiazem, verapamil, isoniazid) cause toxicity", "Phenytoin, phenobarbital and rifampicin lower carbamazepine levels", "Valproate and brivaracetam raise the epoxide metabolite", "Diuretics and SSRIs: more hyponatraemia", "MAO inhibitors and nefazodone: contraindicated"],
-        "contra": ["History of bone marrow depression", "Hypersensitivity to carbamazepine or tricyclic compounds", "Within 14 days of an MAO inhibitor; use with nefazodone", "HLA-B*1502 carriers, unless the benefit clearly outweighs the risk", "Atrioventricular block"],
-        "cautions": ["Asian ancestry, including Indian: test HLA-B*1502 before starting where possible", "Elderly, diuretics: hyponatraemia", "Mixed seizure types with absences: may worsen them", "Porphyria"],
-        "boxed": ["Serious skin reactions (SJS, TEN) strongly linked to HLA-B*1502; screen at-risk ancestry before starting", "Aplastic anaemia and agranulocytosis: check blood counts before and during treatment"],
-        "admin": ["Give with food; swallow extended-release tablets whole", "Suspension gives higher peaks: start lower and give more often", "Do not give suspension with other liquid medicines in the same tube; flush well", "Stop at the first rash unless clearly unrelated"],
-        "monitor": ["HLA-B*1502 before starting in patients of Asian ancestry", "Full blood count and liver tests at baseline and periodically", "Sodium, especially in the elderly", "Level 4 to 12 mg/L when toxicity, poor control or interactions are suspected"],
+        "interactions": [
+            "It lowers the levels of many drugs, including warfarin, DOACs, dexamethasone, hormonal contraceptives, nimodipine, lamotrigine, valproate and many chemotherapy drugs.",
+            "CYP3A4 inhibitors raise its level and cause toxicity. They include clarithromycin, erythromycin, fluconazole, diltiazem, verapamil and isoniazid.",
+            "Phenytoin, phenobarbital and rifampicin lower the carbamazepine level.",
+            "Valproate and brivaracetam raise its epoxide metabolite.",
+            "Diuretics and SSRIs make hyponatraemia more likely.",
+            "Do not combine it with MAO inhibitors or nefazodone.",
+        ],
+        "contra": [
+            "Do not give it to a patient with a history of bone marrow depression.",
+            "Do not give it after hypersensitivity to carbamazepine or a tricyclic compound.",
+            "Do not give it within 14 days of an MAO inhibitor, or with nefazodone.",
+            "Do not give it to HLA-B*1502 carriers unless the benefit clearly outweighs the risk.",
+            "Do not give it in atrioventricular block.",
+        ],
+        "cautions": [
+            "Test for HLA-B*1502 before starting where possible in patients of Asian ancestry, which includes Indian patients.",
+            "Older patients and those on diuretics are more likely to develop hyponatraemia.",
+            "It may worsen mixed seizure types that include absences.",
+            "Take care in porphyria.",
+        ],
+        "boxed": [
+            "Serious skin reactions (SJS and TEN) are strongly linked to HLA-B*1502. Screen patients with at-risk ancestry before starting.",
+            "Aplastic anaemia and agranulocytosis can occur. Check blood counts before and during treatment.",
+        ],
+        "admin": [
+            "Give it with food, and have extended-release tablets swallowed whole.",
+            "The suspension gives higher peaks, so start lower and give it more often.",
+            "Do not give the suspension with other liquid medicines down the same tube. Flush the tube well.",
+            "Stop it at the first rash unless the rash is clearly unrelated.",
+        ],
+        "monitor": [
+            "Test for HLA-B*1502 before starting in patients of Asian ancestry.",
+            "Check the full blood count and liver tests at baseline and from time to time after that.",
+            "Check sodium, especially in older patients.",
+            "Measure the level when you suspect toxicity, poor control or an interaction. The usual range is 4 to 12 mg/L.",
+        ],
         "refs": ["sa_tegretol_pi", "sa_ean_tn", "d01_mhra_asm2021", "d01_lactmed", "ismp_lasa"],
         "check": ["Paediatric doses are from the Tegretol label as previously summarised in this app; label not re-fetched for this page"],
     },
     "oxcarbazepine": {
-        "summary": "Keto analogue of carbamazepine used for focal epilepsy and off-label for trigeminal neuralgia. Fewer interactions and less marrow toxicity than carbamazepine, but more hyponatraemia.",
+        "summary": "Oxcarbazepine is a close relative of carbamazepine. It is used for focal epilepsy and, off-label, for trigeminal neuralgia. It has fewer interactions and less effect on the marrow than carbamazepine, but lowers sodium more often.",
         "adult": [
             {"for": "Focal epilepsy, add-on", "routes": [
                 {"route": "Oral", "lines": ["Start 300 mg twice daily; increase by up to 600 mg/day each week", "Recommended 1200 mg/day; 2400 mg/day is effective but poorly tolerated"]},
@@ -1008,25 +1247,62 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["CrCl below 30 mL/min: start at half the usual dose (300 mg/day) and increase slowly"],
-        "hepatic": ["Mild to moderate: no change", "Severe: not studied; use with caution"],
-        "pregnancy": ["Data suggest a lower malformation risk than carbamazepine, but fewer exposures are recorded", "Levels of the active metabolite fall in pregnancy: monitor"],
-        "lactation": ["Passes into milk; watch the infant for drowsiness and poor feeding"],
-        "moa": "Prodrug rapidly reduced to its active metabolite (MHD), which blocks voltage-gated sodium channels. It avoids the epoxide pathway and is a weaker enzyme inducer than carbamazepine.",
+        "hepatic": [
+            "No change is needed in mild to moderate impairment.",
+            "It has not been studied in severe impairment, so use it with caution.",
+        ],
+        "pregnancy": [
+            "Data suggest a lower risk of malformation than with carbamazepine, but fewer exposures are recorded.",
+            "The level of the active metabolite falls in pregnancy, so monitor it.",
+        ],
+        "lactation": [
+            "It passes into milk. Watch the infant for drowsiness and poor feeding.",
+        ],
+        "moa": "It is a prodrug that is quickly reduced to its active metabolite (MHD), which blocks voltage-gated sodium channels. It avoids the epoxide pathway and induces enzymes less than carbamazepine does.",
         "adverse": {
-            "common": ["Neurological: dizziness, somnolence, diplopia, ataxia, headache", "Gastrointestinal: nausea and vomiting", "Fatigue"],
-            "serious": ["Electrolytes: hyponatraemia (below 125 mmol/L in about 2.5%), more than with carbamazepine", "Skin: SJS and TEN, higher with HLA-B*1502", "DRESS and multi-organ hypersensitivity", "Blood: rare agranulocytosis or pancytopenia", "Anaphylaxis and angioedema"],
+            "common": [
+                "Dizziness, sleepiness, double vision, ataxia and headache are common.",
+                "Nausea and vomiting may occur.",
+                "Patients may feel tired.",
+            ],
+            "serious": [
+                "Hyponatraemia is more common than with carbamazepine. Sodium falls below 125 mmol/L in about 2.5%.",
+                "SJS and TEN can occur, and the risk is higher with HLA-B*1502.",
+                "DRESS and multi-organ hypersensitivity can occur.",
+                "Agranulocytosis and pancytopenia are rare.",
+                "Anaphylaxis and angioedema can occur.",
+            ],
         },
-        "interactions": ["Hormonal contraceptives become less effective: add or switch to a non-hormonal method", "Carbamazepine, phenytoin and phenobarbital lower MHD levels", "Above 1200 mg/day can raise phenytoin levels by up to about 40%", "Diuretics, desmopressin and SSRIs: more hyponatraemia"],
-        "contra": ["Hypersensitivity to oxcarbazepine or eslicarbazepine"],
-        "cautions": ["Previous carbamazepine hypersensitivity: about a quarter to a third cross-react", "Asian ancestry, including Indian: consider HLA-B*1502 testing", "Elderly and patients on sodium-lowering drugs"],
+        "interactions": [
+            "Hormonal contraceptives become less effective. Add a non-hormonal method or change to one.",
+            "Carbamazepine, phenytoin and phenobarbital lower the MHD level.",
+            "Above 1200 mg/day it can raise the phenytoin level by up to about 40%.",
+            "Diuretics, desmopressin and SSRIs make hyponatraemia more likely.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to oxcarbazepine or eslicarbazepine.",
+        ],
+        "cautions": [
+            "About a quarter to a third of patients who reacted to carbamazepine also react to oxcarbazepine.",
+            "Consider testing for HLA-B*1502 in patients of Asian ancestry, which includes Indian patients.",
+            "Take care in older patients and in those on drugs that lower sodium.",
+        ],
         "boxed": [],
-        "admin": ["Oral twice daily, with or without food", "Tablets and suspension are interchangeable at the same dose", "Withdraw gradually"],
-        "monitor": ["Sodium during maintenance, closely in the elderly and with other sodium-lowering drugs", "Rash in the first months", "Kidney function for dosing"],
+        "admin": [
+            "Give it by mouth twice daily, with or without food.",
+            "Tablets and suspension are interchangeable at the same dose.",
+            "Withdraw it gradually.",
+        ],
+        "monitor": [
+            "Check sodium during maintenance, and more closely in older patients and with other drugs that lower it.",
+            "Look for a rash in the first months.",
+            "Check kidney function to choose the dose.",
+        ],
         "refs": ["sa_trileptal_pi", "sa_ean_tn", "d01_mhra_asm2021", "d01_lactmed", "ismp_lasa"],
         "check": ["Paediatric doses are from the Trileptal label as previously summarised; label not re-fetched for this page"],
     },
     "lamotrigine": {
-        "summary": "Broad-spectrum antiseizure medicine and mood stabiliser, among the preferred options in pregnancy. It must be started slowly because fast titration, and valproate, raise the risk of serious rash.",
+        "summary": "Lamotrigine is a broad-spectrum antiseizure medicine and mood stabiliser, and one of the preferred options in pregnancy. It must be started slowly, because a fast rise in dose raises the risk of a serious rash, and so does valproate.",
         "adult": [
             {"for": "Epilepsy, with valproate", "routes": [
                 {"route": "Oral", "lines": ["25 mg on alternate days for 2 weeks, then 25 mg daily for 2 weeks", "Then increase by 25 to 50 mg/day every 1 to 2 weeks; maintenance 100 to 200 mg/day"]},
@@ -1053,26 +1329,72 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Same starting doses; lower maintenance may suffice in significant impairment", "Inactive metabolite accumulates; little removed by dialysis"],
-        "hepatic": ["Moderate or severe impairment without ascites: reduce all doses by about 25%", "With ascites: reduce by about 50%"],
-        "pregnancy": ["Among the lower-risk antiseizure medicines for major malformations (UK review 2021)", "Clearance rises steeply in pregnancy: check levels each trimester and reduce after delivery"],
-        "lactation": ["Passes into milk; infant levels can reach a third or more of maternal levels", "Generally continued; watch for rash, apnoea, drowsiness and poor feeding"],
-        "moa": "Blocks voltage-gated sodium channels and reduces glutamate release. Cleared by glucuronidation, which valproate inhibits and enzyme inducers and oestrogens speed up.",
+        "renal": [
+            "The starting doses are the same. A lower maintenance dose may be enough in significant impairment.",
+            "An inactive metabolite accumulates, and dialysis removes little of it.",
+        ],
+        "hepatic": [
+            "In moderate or severe impairment without ascites, reduce all doses by about 25%.",
+            "With ascites, reduce them by about 50%.",
+        ],
+        "pregnancy": [
+            "It is one of the lower-risk antiseizure medicines for major malformations, according to the UK review of 2021.",
+            "Clearance rises steeply in pregnancy, so check levels each trimester and reduce the dose after delivery.",
+        ],
+        "lactation": [
+            "It passes into milk, and infant levels can reach a third or more of the mother's.",
+            "Breastfeeding generally continues. Watch the infant for rash, apnoea, drowsiness and poor feeding.",
+        ],
+        "moa": "It blocks voltage-gated sodium channels and reduces glutamate release. It is cleared by glucuronidation, which valproate inhibits and which enzyme inducers and oestrogens speed up.",
         "adverse": {
-            "common": ["Neurological: dizziness, diplopia, ataxia, headache", "Gastrointestinal: nausea", "Sleep: insomnia", "Skin: benign rash (about 10%)"],
-            "serious": ["Skin: SJS and TEN (about 0.1 to 0.3% of adults, higher in children)", "DRESS and haemophagocytic lymphohistiocytosis (HLH)", "Aseptic meningitis", "Cardiac: conduction slowing and arrhythmia in structural or ischaemic heart disease", "Blood dyscrasias"],
+            "common": [
+                "Dizziness, double vision, ataxia and headache are common.",
+                "Nausea may occur.",
+                "Some patients sleep badly.",
+                "A benign rash appears in about 10%.",
+            ],
+            "serious": [
+                "SJS and TEN occur in about 0.1 to 0.3% of adults, and more often in children.",
+                "DRESS and haemophagocytic lymphohistiocytosis (HLH) can occur.",
+                "It can cause aseptic meningitis.",
+                "Conduction can slow, and arrhythmia can occur in structural or ischaemic heart disease.",
+                "Blood counts may fall.",
+            ],
         },
-        "interactions": ["Valproate more than doubles lamotrigine levels: use the valproate schedule", "Carbamazepine, phenytoin, phenobarbital, primidone and rifampicin lower levels by about 40 to 50%", "Oestrogen-containing contraceptives halve levels; levels rise in the pill-free week", "Pregnancy lowers levels", "Adding or stopping valproate or an inducer needs a dose change"],
-        "contra": ["Known hypersensitivity, including previous lamotrigine rash"],
-        "cautions": ["Previous rash with another antiseizure medicine", "Structural or ischaemic heart disease: ECG first", "Myoclonic epilepsy: may worsen myoclonus"],
-        "boxed": ["Serious, sometimes fatal, rashes including SJS and TEN, usually within 2 to 8 weeks; risk rises with valproate, a high starting dose or faster titration"],
-        "admin": ["Follow the titration exactly; give starter packs where available", "After a gap of more than 5 half-lives (about 5 days), restart the titration, not the old dose", "Dispersible tablets can be dispersed in water or chewed", "Stop at the first rash unless clearly not drug-related"],
-        "monitor": ["Rash, fever and lymph nodes in the first 2 months", "Levels in pregnancy, with contraceptive changes or interacting drugs", "ECG in heart disease"],
+        "interactions": [
+            "Valproate more than doubles its level, so use the valproate schedule.",
+            "Carbamazepine, phenytoin, phenobarbital, primidone and rifampicin lower its level by about 40 to 50%.",
+            "Contraceptives that contain oestrogen halve its level, and it rises again in the pill-free week.",
+            "Pregnancy lowers its level.",
+            "Its dose must change whenever valproate or an enzyme inducer is added or stopped.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to lamotrigine, including a previous lamotrigine rash.",
+        ],
+        "cautions": [
+            "Take care after a rash from another antiseizure medicine.",
+            "Record an ECG first in structural or ischaemic heart disease.",
+            "It may worsen myoclonus in myoclonic epilepsy.",
+        ],
+        "boxed": [
+            "Serious and sometimes fatal rashes, including SJS and TEN, usually appear within 2 to 8 weeks. Valproate, a high starting dose and faster titration raise the risk.",
+        ],
+        "admin": [
+            "Follow the titration exactly, and give starter packs where they are available.",
+            "After a gap of more than 5 half-lives (about 5 days), restart the titration. Do not go back to the old dose.",
+            "Dispersible tablets can be dispersed in water or chewed.",
+            "Stop it at the first rash unless the rash is clearly not caused by the drug.",
+        ],
+        "monitor": [
+            "Look for rash, fever and swollen lymph nodes in the first 2 months.",
+            "Check levels in pregnancy, and when contraceptives or interacting drugs change.",
+            "Record an ECG in heart disease.",
+        ],
         "refs": ["sa_lamictal_pi", "d01_mhra_asm2021", "d01_lactmed", "ismp_lasa"],
         "check": ["Paediatric schedules are from the Lamictal label as previously summarised; label not re-fetched for this page"],
     },
     "topiramate": {
-        "summary": "Broad-spectrum antiseizure medicine and migraine preventive that also weakly inhibits carbonic anhydrase. Cognitive slowing, acidosis, stones, angle-closure glaucoma and fetal risk limit its use.",
+        "summary": "Topiramate is a broad-spectrum antiseizure medicine that also prevents migraine and weakly inhibits carbonic anhydrase. Its use is limited by slowed thinking, acidosis, kidney stones, angle-closure glaucoma and harm to the fetus.",
         "adult": [
             {"for": "Epilepsy, monotherapy", "routes": [
                 {"route": "Oral", "lines": ["25 mg twice daily in week 1, then increase each dose by 25 to 50 mg weekly", "Target 200 mg twice daily by week 6; many control on 100 mg twice daily"]},
@@ -1096,26 +1418,73 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["CrCl below 70 mL/min/1.73 m2: use half the usual dose", "Haemodialysis removes it fast: a supplementary dose may be needed"],
-        "hepatic": ["Clearance falls; use with caution"],
-        "pregnancy": ["Oral clefts, small-for-gestational-age babies and a possible 2 to 3 times higher risk of neurodevelopmental disorders", "UK 2024: pregnancy prevention programme; not for migraine prevention in pregnancy or in women not using effective contraception"],
-        "lactation": ["Passes into milk in moderate amounts; watch the infant for diarrhoea, drowsiness and poor weight gain"],
-        "moa": "Blocks sodium channels, enhances GABA-A activity, blocks AMPA and kainate glutamate receptors and weakly inhibits carbonic anhydrase. Mostly excreted unchanged in urine.",
+        "renal": [
+            "CrCl below 70 mL/min/1.73 m2: use half the usual dose",
+            "Haemodialysis removes it fast, so a supplementary dose may be needed.",
+        ],
+        "hepatic": [
+            "Clearance falls, so use it with caution.",
+        ],
+        "pregnancy": [
+            "It is linked to oral clefts, babies who are small for gestational age and a possible 2 to 3 times higher risk of neurodevelopmental disorders.",
+            "Since 2024 the UK has a pregnancy prevention programme for it. It must not be used to prevent migraine in pregnancy, or in women who are not using effective contraception.",
+        ],
+        "lactation": [
+            "It passes into milk in moderate amounts. Watch the infant for diarrhoea, drowsiness and poor weight gain.",
+        ],
+        "moa": "It blocks sodium channels, enhances GABA-A activity, blocks AMPA and kainate glutamate receptors and weakly inhibits carbonic anhydrase. Most of it is excreted unchanged in urine.",
         "adverse": {
-            "common": ["Neurological: cognitive slowing, word-finding difficulty, poor concentration", "Sensory: paraesthesia", "Metabolic: weight loss and poor appetite", "Psychiatric: low mood, irritability", "Taste change for fizzy drinks"],
-            "serious": ["Eye: acute myopia and secondary angle-closure glaucoma, usually in the first month", "Metabolic acidosis", "Kidney stones", "Reduced sweating and hyperthermia, mainly in children", "Hyperammonaemia, especially with valproate", "Fetal harm"],
+            "common": [
+                "Thinking slows, words are hard to find and concentration is poor.",
+                "Tingling is common.",
+                "Appetite and weight fall.",
+                "Mood may be low or irritable.",
+                "Fizzy drinks taste different.",
+            ],
+            "serious": [
+                "Acute myopia with secondary angle-closure glaucoma can occur, usually in the first month.",
+                "Metabolic acidosis can develop.",
+                "Kidney stones can form.",
+                "Reduced sweating can cause hyperthermia, mainly in children.",
+                "Ammonia can rise, especially with valproate.",
+                "It harms the fetus.",
+            ],
         },
-        "interactions": ["Valproate: hyperammonaemic encephalopathy and hypothermia", "Hormonal contraceptives: less effective, especially above 200 mg/day", "Acetazolamide, zonisamide and the ketogenic diet: more acidosis and stones", "Phenytoin and carbamazepine lower topiramate levels", "Lithium and metformin: monitor at higher doses"],
-        "contra": ["Known hypersensitivity", "UK: pregnancy for migraine prevention; women who could become pregnant outside the prevention programme"],
-        "cautions": ["Kidney stones, metabolic acidosis or angle-closure glaucoma", "Depression", "Children in hot weather: keep hydrated"],
+        "interactions": [
+            "With valproate it can cause hyperammonaemic encephalopathy and hypothermia.",
+            "Hormonal contraceptives are less effective, especially above 200 mg/day.",
+            "Acetazolamide, zonisamide and the ketogenic diet add to acidosis and stones.",
+            "Phenytoin and carbamazepine lower its level.",
+            "Monitor lithium and metformin when topiramate is given at higher doses.",
+        ],
+        "contra": [
+            "Do not give it to a patient with known hypersensitivity to it.",
+            "In the UK it is contraindicated for migraine prevention in pregnancy, and in women who could become pregnant and are outside the prevention programme.",
+        ],
+        "cautions": [
+            "Take care in a patient who has had kidney stones, metabolic acidosis or angle-closure glaucoma.",
+            "Take care in depression.",
+            "Keep children well hydrated in hot weather.",
+        ],
         "boxed": [],
-        "admin": ["Oral twice daily; swallow tablets whole, or open sprinkle capsules onto soft food", "Titrate slowly to limit cognitive effects", "Encourage good fluid intake", "Withdraw gradually"],
-        "monitor": ["Serum bicarbonate at baseline and periodically", "Cognition and mood", "Weight and growth in children", "Sudden eye pain or blurred vision: stop and refer urgently", "Pregnancy status"],
+        "admin": [
+            "Give it by mouth twice daily. Swallow tablets whole, or open sprinkle capsules onto soft food.",
+            "Raise the dose slowly to limit the effect on thinking.",
+            "Encourage a good fluid intake.",
+            "Withdraw it gradually.",
+        ],
+        "monitor": [
+            "Check serum bicarbonate at baseline and from time to time.",
+            "Ask about thinking and mood.",
+            "Follow weight and growth in children.",
+            "If the eye becomes painful or vision blurs suddenly, stop it and refer urgently.",
+            "Check whether the patient could be pregnant.",
+        ],
         "refs": ["sa_topamax_pi", "sa_mhra_topiramate", "d01_mhra_asm2021", "d01_lactmed", "ismp_lasa"],
         "check": ["Paediatric doses are from the Topamax label as previously summarised; label not re-fetched for this page"],
     },
     "clobazam": {
-        "summary": "1,5-benzodiazepine used as add-on treatment for epilepsy, including Lennox-Gastaut syndrome, and for short courses around seizure clusters or menstruation. Widely used in India; tolerance and dependence limit long-term benefit.",
+        "summary": "Clobazam is a 1,5-benzodiazepine used as add-on treatment for epilepsy, including Lennox-Gastaut syndrome, and in short courses around seizure clusters or menstruation. It is widely used in India. Tolerance and dependence limit its long-term benefit.",
         "adult": [
             {"for": "Epilepsy, add-on", "routes": [
                 {"route": "Oral", "lines": ["Start 10 mg at night (5 mg in the elderly); usual 20 to 30 mg/day", "Maximum 60 mg/day (UK) or 40 mg/day (US, Lennox-Gastaut syndrome)"]},
@@ -1139,26 +1508,74 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No set dose change; patients may be more sensitive, so start low"],
-        "hepatic": ["Mild to moderate: start at 5 mg/day and titrate slowly", "Severe: contraindicated (UK)"],
-        "pregnancy": ["UK label contraindicates the first trimester", "Late pregnancy use can cause floppy infant syndrome and neonatal withdrawal"],
-        "lactation": ["Passes into milk; UK label advises against breastfeeding", "If continued, watch the infant for sedation and poor feeding"],
-        "moa": "Positive allosteric modulator of GABA-A receptors. As a 1,5-benzodiazepine it is somewhat less sedating than 1,4-benzodiazepines; its long-lived active metabolite N-desmethylclobazam gives much of the effect.",
+        "renal": [
+            "There is no set dose change. Patients may be more sensitive to it, so start low.",
+        ],
+        "hepatic": [
+            "In mild to moderate impairment start at 5 mg/day and raise the dose slowly.",
+            "The UK label contraindicates it in severe impairment.",
+        ],
+        "pregnancy": [
+            "The UK label contraindicates it in the first trimester.",
+            "Use late in pregnancy can cause floppy infant syndrome and neonatal withdrawal.",
+        ],
+        "lactation": [
+            "It passes into milk, and the UK label advises against breastfeeding.",
+            "If it is continued, watch the infant for sedation and poor feeding.",
+        ],
+        "moa": "It enhances the action of GABA at GABA-A receptors. As a 1,5-benzodiazepine it is somewhat less sedating than the 1,4-benzodiazepines. Its long-lived active metabolite, N-desmethylclobazam, gives much of the effect.",
         "adverse": {
-            "common": ["Neurological: somnolence, fatigue, dizziness, ataxia", "Behaviour: irritability, aggression, drooling in children", "Constipation and appetite change"],
-            "serious": ["Respiratory depression with opioids or other depressants", "Dependence and withdrawal seizures on abrupt stopping", "Tolerance to the antiseizure effect over months", "Skin: SJS and TEN (rare)", "Suicidal thoughts (class warning)"],
+            "common": [
+                "Sleepiness, fatigue, dizziness and ataxia are common.",
+                "Children may become irritable or aggressive, and may drool.",
+                "Constipation and changes in appetite may occur.",
+            ],
+            "serious": [
+                "Breathing can be depressed with opioids or other depressants.",
+                "Dependence develops, and stopping suddenly can cause withdrawal seizures.",
+                "Tolerance to its antiseizure effect builds over months.",
+                "SJS and TEN occur rarely.",
+                "Suicidal thoughts can occur, as with all antiseizure medicines.",
+            ],
         },
-        "interactions": ["Opioids: profound sedation, respiratory depression, coma and death", "Alcohol and other CNS depressants: additive sedation", "CYP2C19 inhibitors (fluconazole, fluvoxamine, omeprazole) raise the active metabolite: lower the dose", "Hormonal contraceptives metabolised by CYP3A4 may be less effective", "Can raise levels of drugs cleared by CYP2D6"],
-        "contra": ["Myasthenia gravis", "Severe respiratory insufficiency or sleep apnoea", "Severe liver impairment", "History of drug or alcohol dependence (UK)", "First trimester of pregnancy and breastfeeding (UK)", "Known hypersensitivity to benzodiazepines"],
-        "cautions": ["Elderly and CYP2C19 poor metabolisers: start at 5 mg/day", "Respiratory disease", "Depression"],
-        "boxed": ["With opioids: profound sedation, respiratory depression, coma and death", "Abuse, misuse and addiction; dependence and withdrawal reactions if stopped suddenly"],
-        "admin": ["Oral; tablets can be crushed into soft food", "Give single doses at night", "Taper gradually after long use"],
-        "monitor": ["Sedation and breathing, especially with opioids", "Mood and behaviour", "Loss of effect over time", "Signs of misuse"],
+        "interactions": [
+            "With opioids it can cause profound sedation, respiratory depression, coma and death.",
+            "Alcohol and other CNS depressants add to the sedation.",
+            "CYP2C19 inhibitors such as fluconazole, fluvoxamine and omeprazole raise the active metabolite, so lower the dose.",
+            "Hormonal contraceptives metabolised by CYP3A4 may be less effective.",
+            "It can raise the levels of drugs cleared by CYP2D6.",
+        ],
+        "contra": [
+            "Do not give it in myasthenia gravis.",
+            "Do not give it in severe respiratory insufficiency or sleep apnoea.",
+            "Do not give it in severe liver impairment.",
+            "The UK label also excludes patients with a history of drug or alcohol dependence, the first trimester of pregnancy, and breastfeeding.",
+            "Do not give it to a patient with known hypersensitivity to benzodiazepines.",
+        ],
+        "cautions": [
+            "Start at 5 mg/day in older patients and in CYP2C19 poor metabolisers.",
+            "Take care in respiratory disease and in depression.",
+        ],
+        "boxed": [
+            "With opioids it can cause profound sedation, respiratory depression, coma and death.",
+            "It can lead to abuse, misuse and addiction. Dependence develops, and stopping suddenly causes withdrawal reactions.",
+        ],
+        "admin": [
+            "Give it by mouth. The tablets can be crushed into soft food.",
+            "Give a single daily dose at night.",
+            "Taper it gradually after long use.",
+        ],
+        "monitor": [
+            "Watch sedation and breathing, especially with opioids.",
+            "Ask about mood and behaviour.",
+            "Look for loss of effect over time.",
+            "Look for signs of misuse.",
+        ],
         "refs": ["sa_frisium_smpc", "sa_onfi_pi", "d01_lactmed", "ismp_lasa"],
         "check": ["Cluster and catamenial short-course regimens are local practice, not label doses"],
     },
     "clonazepam": {
-        "summary": "Potent long-acting benzodiazepine used for myoclonic and other seizures, panic disorder and REM sleep behaviour disorder, and IV in status epilepticus where the injection is available.",
+        "summary": "Clonazepam is a potent, long-acting benzodiazepine. It is used for myoclonic and other seizures, panic disorder and REM sleep behaviour disorder. Where the injection is available it is also given IV in status epilepticus.",
         "adult": [
             {"for": "Seizures (oral)", "routes": [
                 {"route": "Oral", "lines": ["Start no more than 1.5 mg/day in 3 doses (0.5 mg at night in many patients)", "Increase by 0.5 to 1 mg every 3 days; usual 4 to 8 mg/day; maximum 20 mg/day"]},
@@ -1182,26 +1599,69 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No set dose change; metabolites accumulate, so use with care"],
-        "hepatic": ["Contraindicated in significant liver disease"],
-        "pregnancy": ["Late pregnancy use can cause floppy infant syndrome and neonatal withdrawal", "Use the lowest effective dose; do not stop abruptly"],
-        "lactation": ["Passes into milk; watch the infant for sedation, poor feeding and apnoea"],
-        "moa": "Positive allosteric modulator of GABA-A receptors, increasing the frequency of chloride channel opening. Long half-life (30 to 40 hours) allows once or twice daily dosing.",
+        "renal": [
+            "There is no set dose change, but metabolites accumulate, so use it with care.",
+        ],
+        "hepatic": [
+            "It is contraindicated in significant liver disease.",
+        ],
+        "pregnancy": [
+            "Use late in pregnancy can cause floppy infant syndrome and neonatal withdrawal.",
+            "Use the lowest effective dose, and do not stop it suddenly.",
+        ],
+        "lactation": [
+            "It passes into milk. Watch the infant for sedation, poor feeding and apnoea.",
+        ],
+        "moa": "It enhances the action of GABA at GABA-A receptors, so the chloride channel opens more often. Its long half-life (30 to 40 hours) allows dosing once or twice daily.",
         "adverse": {
-            "common": ["Neurological: drowsiness, ataxia, dizziness, poor concentration", "Behaviour: irritability and hyperactivity, especially in children", "Respiratory: hypersalivation and bronchial secretions"],
-            "serious": ["Respiratory depression and hypotension with IV use or with opioids", "Dependence, tolerance and withdrawal seizures", "Can increase tonic-clonic seizures in mixed epilepsy", "Depression and suicidal thoughts"],
+            "common": [
+                "Drowsiness, ataxia, dizziness and poor concentration are common.",
+                "Irritability and hyperactivity occur, especially in children.",
+                "Saliva and bronchial secretions may increase.",
+            ],
+            "serious": [
+                "Respiratory depression and hypotension can occur with IV use or with opioids.",
+                "Tolerance and dependence develop, and stopping can cause withdrawal seizures.",
+                "It can increase tonic-clonic seizures in mixed epilepsy.",
+                "Depression and suicidal thoughts can occur.",
+            ],
         },
-        "interactions": ["Opioids: profound sedation, respiratory depression, coma and death", "Alcohol and other CNS depressants: additive sedation", "Carbamazepine, phenytoin and phenobarbital lower clonazepam levels", "CYP3A4 inhibitors may raise levels"],
-        "contra": ["Significant liver disease", "Acute narrow-angle glaucoma", "Hypersensitivity to benzodiazepines"],
-        "cautions": ["Respiratory failure, sleep apnoea, myasthenia gravis", "Elderly: falls and confusion", "Substance misuse"],
-        "boxed": ["With opioids: profound sedation, respiratory depression, coma and death", "Abuse, misuse and addiction; dependence and withdrawal reactions if stopped suddenly"],
-        "admin": ["IV: mix each 1 mg ampoule with the 1 mL diluent supplied before injection", "For infusion use at least 85 mL per 1 mg, not sodium bicarbonate; avoid PVC sets where possible", "Where the injection is unavailable, use lorazepam, diazepam or midazolam", "Taper slowly with a written plan when stopping"],
-        "monitor": ["Breathing, oxygen saturation and blood pressure during IV use", "Sedation, mood and behaviour", "Signs of misuse or dependence"],
+        "interactions": [
+            "With opioids it can cause profound sedation, respiratory depression, coma and death.",
+            "Alcohol and other CNS depressants add to the sedation.",
+            "Carbamazepine, phenytoin and phenobarbital lower its level.",
+            "CYP3A4 inhibitors may raise its level.",
+        ],
+        "contra": [
+            "Do not give it in significant liver disease.",
+            "Do not give it in acute narrow-angle glaucoma.",
+            "Do not give it to a patient with hypersensitivity to benzodiazepines.",
+        ],
+        "cautions": [
+            "Take great care in respiratory failure, sleep apnoea and myasthenia gravis.",
+            "Older patients are prone to falls and confusion.",
+            "Take care in a patient with a history of substance misuse.",
+        ],
+        "boxed": [
+            "With opioids it can cause profound sedation, respiratory depression, coma and death.",
+            "It can lead to abuse, misuse and addiction. Dependence develops, and stopping suddenly causes withdrawal reactions.",
+        ],
+        "admin": [
+            "For IV use, mix each 1 mg ampoule with the 1 mL of diluent supplied before injecting it.",
+            "For an infusion use at least 85 mL for each 1 mg. Do not use sodium bicarbonate, and avoid PVC sets where possible.",
+            "Where the injection is unavailable, use lorazepam, diazepam or midazolam.",
+            "Taper it slowly, with a written plan, when stopping.",
+        ],
+        "monitor": [
+            "Watch breathing, oxygen saturation and blood pressure during IV use.",
+            "Follow sedation, mood and behaviour.",
+            "Look for signs of misuse or dependence.",
+        ],
         "refs": ["sa_klonopin_pi", "sa_rivotril_nz", "d01_lactmed", "ismp_lasa"],
         "check": ["REM sleep behaviour disorder dose rests on general teaching", "Paediatric IV 0.5 mg dose is from the Rivotril data sheet as previously summarised"],
     },
     "brivaracetam": {
-        "summary": "SV2A ligand related to levetiracetam, with higher binding affinity and faster brain entry. Used for focal seizures orally or IV at the same dose, and sometimes when levetiracetam causes behavioural side effects.",
+        "summary": "Brivaracetam is closely related to levetiracetam. It binds the same target more tightly and enters the brain faster. It is used for focal seizures, by mouth or IV at the same dose, and sometimes when levetiracetam has caused behavioural side effects.",
         "adult": [
             {"for": "Focal seizures (monotherapy or add-on)", "routes": [
                 {"route": "Oral or IV", "lines": ["Start 50 mg twice daily (no titration needed)", "Adjust between 25 mg and 100 mg twice daily by response and tolerance"]},
@@ -1216,26 +1676,65 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No change for any stage short of dialysis", "End-stage kidney disease on dialysis: not recommended (no data)"],
-        "hepatic": ["Any stage of liver impairment: start 25 mg twice daily; maximum 75 mg twice daily", "Children: lower weight-based starting and maximum doses per label"],
-        "pregnancy": ["Human data are too limited to judge risk; animal studies showed harm only above clinical exposure"],
-        "lactation": ["Present in breast milk; effects on the infant unknown, so watch for drowsiness"],
-        "moa": "Binds synaptic vesicle protein 2A (SV2A) with about 15 to 30 times the affinity of levetiracetam, reducing abnormal neurotransmitter release. Enters the brain within minutes.",
+        "renal": [
+            "No dose change is needed at any stage short of dialysis.",
+            "It is not recommended in end-stage kidney disease on dialysis, because there are no data.",
+        ],
+        "hepatic": [
+            "At any stage of liver impairment, start at 25 mg twice daily and give no more than 75 mg twice daily.",
+            "Children need lower weight-based starting and maximum doses, as the label sets out.",
+        ],
+        "pregnancy": [
+            "Human data are too limited to judge the risk. Animal studies showed harm only above the exposure reached in patients.",
+        ],
+        "lactation": [
+            "It is present in breast milk and its effects on the infant are unknown, so watch for drowsiness.",
+        ],
+        "moa": "It binds synaptic vesicle protein 2A (SV2A) with about 15 to 30 times the affinity of levetiracetam, which reduces abnormal neurotransmitter release. It enters the brain within minutes.",
         "adverse": {
-            "common": ["Neurological: somnolence, sedation, dizziness, fatigue", "Gastrointestinal: nausea and vomiting", "Psychiatric: irritability and anxiety (less often than with levetiracetam)"],
-            "serious": ["Psychiatric: psychosis, aggression, depression and suicidal thoughts", "Allergy: bronchospasm and angioedema", "Skin: serious dermatological reactions (SJS, TEN)", "Withdrawal seizures if stopped suddenly"],
+            "common": [
+                "Sleepiness, sedation, dizziness and fatigue are common.",
+                "Nausea and vomiting may occur.",
+                "Irritability and anxiety occur, though less often than with levetiracetam.",
+            ],
+            "serious": [
+                "Psychosis, aggression, depression and suicidal thoughts can occur.",
+                "Bronchospasm and angioedema have been reported.",
+                "Serious skin reactions include Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN).",
+                "Stopping it suddenly can cause withdrawal seizures.",
+            ],
         },
-        "interactions": ["Rifampicin lowers levels: double the brivaracetam dose", "Raises carbamazepine-epoxide: reduce carbamazepine if poorly tolerated", "Can raise phenytoin levels: monitor", "No added benefit when given with levetiracetam", "Alcohol and CNS depressants: additive drowsiness"],
-        "contra": ["Hypersensitivity to brivaracetam (bronchospasm and angioedema reported)"],
-        "cautions": ["History of psychiatric illness", "Driving and machinery until effects are known", "Withdraw gradually"],
+        "interactions": [
+            "Rifampicin lowers its level, so double the brivaracetam dose.",
+            "It raises carbamazepine-epoxide. Reduce carbamazepine if the patient tolerates it poorly.",
+            "It can raise the phenytoin level, so check it.",
+            "Giving it together with levetiracetam adds no benefit.",
+            "Alcohol and other CNS depressants add to the drowsiness.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to brivaracetam, which has caused bronchospasm and angioedema.",
+        ],
+        "cautions": [
+            "Take care in a patient with a history of psychiatric illness.",
+            "Advise against driving or using machinery until its effects are known.",
+            "Withdraw it gradually.",
+        ],
         "boxed": [],
-        "admin": ["Oral and IV doses are the same; IV over 2 to 15 minutes", "IV can be given undiluted or in sodium chloride 0.9%, glucose 5% or Ringer's lactate", "Can be switched directly from levetiracetam in most patients"],
-        "monitor": ["Mood and behaviour", "Sedation", "Phenytoin levels when combined"],
+        "admin": [
+            "Oral and IV doses are the same. Give the IV dose over 2 to 15 minutes.",
+            "It can be given IV undiluted, or in sodium chloride 0.9%, glucose 5% or Ringer's lactate.",
+            "Most patients can change to it directly from levetiracetam.",
+        ],
+        "monitor": [
+            "Ask about mood and behaviour.",
+            "Look for sedation.",
+            "Check the phenytoin level when the two are combined.",
+        ],
         "refs": ["sa_briviact_pi", "sa_orlandi_brv", "d01_lactmed", "ismp_lasa"],
         "check": ["Direct switch from levetiracetam rests on trial and practice reports, not the label dose section"],
     },
     "ethosuximide": {
-        "summary": "Succinimide antiseizure medicine and a first-line choice for childhood absence epilepsy. It treats absences only, so tonic-clonic seizures need another drug.",
+        "summary": "Ethosuximide is a first-line choice for childhood absence epilepsy. It treats absences only, so tonic-clonic seizures need another drug.",
         "adult": [
             {"for": "Absence seizures (adults and children over 6 years)", "routes": [
                 {"route": "Oral (capsules or syrup)", "lines": ["Start 500 mg/day; increase by 250 mg every 4 to 7 days until controlled", "Usual 1000 to 1500 mg/day in 2 doses; above 1500 mg/day only under close supervision (maximum 2000 mg/day)"]},
@@ -1250,26 +1749,66 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No set dose change; use with caution"],
-        "hepatic": ["No set dose change; use with caution and check liver tests"],
-        "pregnancy": ["Crosses the placenta; human data are limited", "Do not stop abruptly in pregnancy"],
-        "lactation": ["Passes into milk in high amounts (infant levels close to maternal)", "Watch the infant for sedation, poor feeding and irritability"],
-        "moa": "Blocks low-threshold T-type calcium currents in thalamic neurones, which drive the 3 Hz spike-wave discharges of absence seizures.",
+        "renal": [
+            "There is no set dose change. Use it with caution.",
+        ],
+        "hepatic": [
+            "There is no set dose change. Use it with caution and check liver tests.",
+        ],
+        "pregnancy": [
+            "It crosses the placenta, and human data are limited.",
+            "Do not stop it suddenly in pregnancy.",
+        ],
+        "lactation": [
+            "It passes into milk in high amounts, and infant levels come close to the mother's.",
+            "Watch the infant for sedation, poor feeding and irritability.",
+        ],
+        "moa": "It blocks low-threshold T-type calcium currents in thalamic neurones, which drive the 3 Hz spike-wave discharges of absence seizures.",
         "adverse": {
-            "common": ["Gastrointestinal: nausea, vomiting, abdominal pain, anorexia", "Neurological: drowsiness, dizziness, headache, hiccups", "Behaviour: irritability"],
-            "serious": ["Blood: agranulocytosis, aplastic anaemia, pancytopenia", "Immune: drug-induced lupus", "Psychiatric: psychosis and depression", "Skin: SJS and DRESS", "Seizures: may increase tonic-clonic seizures in mixed epilepsy when used alone"],
+            "common": [
+                "Nausea, vomiting, abdominal pain and loss of appetite are common.",
+                "Drowsiness, dizziness, headache and hiccups may occur.",
+                "The child may become irritable.",
+            ],
+            "serious": [
+                "Agranulocytosis, aplastic anaemia and pancytopenia can occur.",
+                "It can cause drug-induced lupus.",
+                "Psychosis and depression can occur.",
+                "SJS and DRESS have been reported.",
+                "Used alone in mixed epilepsy, it may increase tonic-clonic seizures.",
+            ],
         },
-        "interactions": ["Valproate can raise or lower ethosuximide levels", "May raise phenytoin levels", "Carbamazepine, phenytoin and phenobarbital lower ethosuximide levels"],
-        "contra": ["Hypersensitivity to succinimides", "Porphyria", "Soya allergy (some capsules contain soya oil)"],
-        "cautions": ["Mixed seizure types: add a drug for tonic-clonic seizures", "Liver or kidney disease"],
+        "interactions": [
+            "Valproate can raise or lower its level.",
+            "It may raise the phenytoin level.",
+            "Carbamazepine, phenytoin and phenobarbital lower its level.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to a succinimide.",
+            "Do not give it in porphyria.",
+            "Do not give it in soya allergy if the capsules contain soya oil.",
+        ],
+        "cautions": [
+            "In mixed seizure types add a drug that covers tonic-clonic seizures.",
+            "Take care in liver or kidney disease.",
+        ],
         "boxed": [],
-        "admin": ["Give with food to reduce stomach upset", "Twice-daily dosing reduces side effects", "Reduce or stop if leucocytes fall below 3500/mm3 or granulocytes below 25%"],
-        "monitor": ["Full blood count monthly at first, then less often", "Liver tests and urinalysis periodically", "Level 40 to 100 mg/L as a guide", "Mood"],
+        "admin": [
+            "Give it with food to reduce stomach upset.",
+            "Dividing the dose into two reduces side effects.",
+            "Reduce or stop it if leucocytes fall below 3500/mm3 or granulocytes below 25%.",
+        ],
+        "monitor": [
+            "Check the full blood count monthly at first, then less often.",
+            "Check liver tests and urine from time to time.",
+            "Use a level of 40 to 100 mg/L as a guide.",
+            "Ask about mood.",
+        ],
         "refs": ["d01_zarontin_pi", "r3n_emeside", "r3n_nice_ng217", "d01_lactmed"],
         "check": ["Ethosuximide supply in India is limited; confirm local availability"],
     },
     "zonisamide": {
-        "summary": "Sulfonamide antiseizure medicine with sodium and T-type calcium channel actions and a long half-life (about 60 hours), allowing once-daily dosing. Used for focal seizures alone or as add-on.",
+        "summary": "Zonisamide is a sulfonamide antiseizure medicine for focal seizures, used alone or as add-on. Its long half-life (about 60 hours) allows once-daily dosing.",
         "adult": [
             {"for": "Focal seizures, monotherapy (newly diagnosed)", "routes": [
                 {"route": "Oral", "lines": ["100 mg/day for 2 weeks, 200 mg/day for 2 weeks, then 300 mg/day", "Increase by 100 mg every 2 weeks if needed; maximum 500 mg/day"]},
@@ -1287,26 +1826,72 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Titrate more slowly and use with caution", "Stop in acute kidney failure or a sustained rise in creatinine", "US label advises against use when GFR is below 50 mL/min"],
-        "hepatic": ["Mild to moderate: titrate more slowly", "Severe: not recommended"],
-        "pregnancy": ["Registry data show more low birth weight, preterm and small-for-age babies", "Effective contraception during treatment and for 1 month after stopping"],
-        "lactation": ["Passes into milk at levels near maternal; the EU label advises no breastfeeding until 1 month after stopping"],
-        "moa": "Blocks voltage-gated sodium channels and T-type calcium channels, and weakly inhibits carbonic anhydrase. Metabolised by CYP3A4, so inducers shorten its half-life.",
+        "renal": [
+            "Raise the dose more slowly and use it with caution.",
+            "Stop it in acute kidney failure or if creatinine keeps rising.",
+            "The US label advises against its use when GFR is below 50 mL/min.",
+        ],
+        "hepatic": [
+            "In mild to moderate impairment raise the dose more slowly.",
+            "It is not recommended in severe impairment.",
+        ],
+        "pregnancy": [
+            "Registry data show more babies with low birth weight, preterm birth and small size for age.",
+            "Use effective contraception during treatment and for 1 month after stopping.",
+        ],
+        "lactation": [
+            "It passes into milk at levels near the mother's. The EU label advises no breastfeeding until 1 month after stopping.",
+        ],
+        "moa": "It blocks voltage-gated sodium channels and T-type calcium channels, and weakly inhibits carbonic anhydrase. CYP3A4 metabolises it, so enzyme inducers shorten its half-life.",
         "adverse": {
-            "common": ["Neurological: somnolence, dizziness, poor concentration, ataxia", "Metabolic: anorexia and weight loss", "Psychiatric: irritability and low mood", "Gastrointestinal: nausea"],
-            "serious": ["Kidney stones", "Metabolic acidosis", "Reduced sweating and heat stroke, mainly in children", "Skin: SJS and TEN; DRESS", "Blood dyscrasias", "Eye: acute myopia and angle-closure glaucoma", "Pancreatitis and rhabdomyolysis; suicidal thoughts"],
+            "common": [
+                "Sleepiness, dizziness, poor concentration and ataxia are common.",
+                "Appetite and weight may fall.",
+                "Mood may be low or irritable.",
+                "Nausea may occur.",
+            ],
+            "serious": [
+                "Kidney stones can form.",
+                "Metabolic acidosis can develop.",
+                "Reduced sweating can lead to heat stroke, mainly in children.",
+                "SJS, TEN and DRESS can occur.",
+                "Blood counts may fall.",
+                "Acute myopia and angle-closure glaucoma can occur.",
+                "Pancreatitis, rhabdomyolysis and suicidal thoughts have been reported.",
+            ],
         },
-        "interactions": ["Phenytoin, carbamazepine, phenobarbital and rifampicin roughly halve zonisamide exposure", "Topiramate and acetazolamide: more acidosis and stones", "Anticholinergic drugs: more heat stroke risk", "Other drugs that promote stones: avoid"],
-        "contra": ["Hypersensitivity to zonisamide or sulfonamides", "Peanut or soya allergy (capsules contain soya oil)"],
-        "cautions": ["History of kidney stones or acidosis", "Underweight children: weight loss", "Hot weather and exercise in children"],
+        "interactions": [
+            "Phenytoin, carbamazepine, phenobarbital and rifampicin roughly halve its exposure.",
+            "Topiramate and acetazolamide add to acidosis and stones.",
+            "Anticholinergic drugs add to the risk of heat stroke.",
+            "Avoid other drugs that promote stones.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to zonisamide or a sulfonamide.",
+            "Do not give it in peanut or soya allergy, because the capsules contain soya oil.",
+        ],
+        "cautions": [
+            "Take care in a patient with a history of kidney stones or acidosis.",
+            "Underweight children may lose more weight.",
+            "Children are at risk in hot weather and during exercise.",
+        ],
         "boxed": [],
-        "admin": ["Oral once or twice daily, with or without food", "Encourage fluids to reduce stone risk", "Reduce by about 100 mg each week when stopping"],
-        "monitor": ["Bicarbonate, especially in children", "Weight and growth", "Kidney function", "Rash and mood"],
+        "admin": [
+            "Give it by mouth once or twice daily, with or without food.",
+            "Encourage fluids to reduce the risk of stones.",
+            "Reduce it by about 100 mg each week when stopping.",
+        ],
+        "monitor": [
+            "Check bicarbonate, especially in children.",
+            "Follow weight and growth.",
+            "Check kidney function.",
+            "Look for a rash, and ask about mood.",
+        ],
         "refs": ["r3n_zonegran", "d01_zonegran_epar", "d01_lactmed"],
         "check": ["Paediatric schedule table in the EU label was hard to read; confirm against the current SmPC", "US kidney threshold (GFR below 50) is from general labelling knowledge, not fetched"],
     },
     "perampanel": {
-        "summary": "Non-competitive AMPA glutamate receptor antagonist taken once daily at bedtime, used as add-on for focal and generalised tonic-clonic seizures. Dose-related aggression and hostility carry a boxed warning in the US.",
+        "summary": "Perampanel is taken once daily at bedtime as add-on treatment for focal and generalised tonic-clonic seizures. It blocks AMPA glutamate receptors. It can cause aggression and hostility as the dose rises, which carries a boxed warning in the US.",
         "adult": [
             {"for": "Focal seizures (4 years and over in US) and generalised tonic-clonic seizures (12 years and over)", "routes": [
                 {"route": "Oral (tablets or suspension 0.5 mg/mL)", "lines": ["Start 2 mg at bedtime; increase by 2 mg no more often than every week (UK: every 2 weeks without inducers)", "Maintenance 4 to 8 mg/day; maximum 12 mg/day"]},
@@ -1319,26 +1904,70 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Mild: no change", "Moderate: monitor closely and titrate slowly", "Severe or haemodialysis: not recommended"],
-        "hepatic": ["Mild: maximum 6 mg/day (US) or 8 mg/day (UK); moderate: maximum 4 mg/day (US) or 8 mg/day (UK)", "Titrate no faster than every 2 weeks; severe: not recommended"],
-        "pregnancy": ["Human data are too limited to judge risk", "Can lower levonorgestrel levels: use a non-hormonal method too"],
-        "lactation": ["No human data; present in animal milk. Weigh benefits and watch the infant for sedation"],
-        "moa": "Blocks AMPA-type glutamate receptors non-competitively, reducing fast excitatory transmission. Very long half-life (about 105 hours) shortened by enzyme inducers.",
+        "renal": [
+            "No change is needed in mild impairment.",
+            "In moderate impairment monitor closely and raise the dose slowly.",
+            "It is not recommended in severe impairment or on haemodialysis.",
+        ],
+        "hepatic": [
+            "In mild impairment the maximum is 6 mg/day (US) or 8 mg/day (UK). In moderate impairment it is 4 mg/day (US) or 8 mg/day (UK).",
+            "Raise the dose no faster than every 2 weeks. It is not recommended in severe impairment.",
+        ],
+        "pregnancy": [
+            "Human data are too limited to judge the risk.",
+            "It can lower levonorgestrel levels, so use a non-hormonal method as well.",
+        ],
+        "lactation": [
+            "There are no human data, but it is present in animal milk. Weigh the benefits, and watch the infant for sedation.",
+        ],
+        "moa": "It blocks AMPA-type glutamate receptors without competing with glutamate, which reduces fast excitatory transmission. Its very long half-life (about 105 hours) is shortened by enzyme inducers.",
         "adverse": {
-            "common": ["Neurological: dizziness, somnolence, ataxia, gait disturbance, fatigue", "Psychiatric: irritability", "Metabolic: weight gain", "Falls"],
-            "serious": ["Psychiatric: aggression, hostility, anger and homicidal ideation (dose-related)", "Suicidal thoughts", "Falls with injury, especially in the elderly", "Skin: DRESS and SJS", "Abuse potential (controlled drug in the US)"],
+            "common": [
+                "Dizziness, sleepiness, ataxia, unsteady gait and fatigue are common.",
+                "Patients may become irritable.",
+                "Weight may increase.",
+                "Falls may occur.",
+            ],
+            "serious": [
+                "Aggression, hostility, anger and homicidal thoughts can occur, more often at higher doses.",
+                "Suicidal thoughts can occur.",
+                "Falls can cause injury, especially in older patients.",
+                "DRESS and SJS have been reported.",
+                "It can be abused, and is a controlled drug in the US.",
+            ],
         },
-        "interactions": ["Carbamazepine (about 3-fold), phenytoin and oxcarbazepine (about 2-fold) lower levels", "Rifampicin and St John's wort lower levels", "Levonorgestrel contraceptives: about 40% lower at 12 mg/day; add a barrier method during use and for 1 month after", "Alcohol: worse mood, anger and impairment"],
-        "contra": ["Known hypersensitivity"],
-        "cautions": ["Psychiatric history or aggression", "Elderly: falls", "Substance misuse"],
-        "boxed": ["US: serious psychiatric and behavioural reactions, including aggression, hostility and homicidal ideation; reduce or stop if they occur"],
-        "admin": ["Give once daily at bedtime", "Shake the suspension; use the oral syringe supplied", "Warn patient and family about mood and behaviour changes before starting"],
-        "monitor": ["Mood and behaviour, asking carers too, especially during titration", "Falls risk", "Weight"],
+        "interactions": [
+            "Enzyme inducers lower its level. Carbamazepine does so about 3-fold, and phenytoin and oxcarbazepine about 2-fold.",
+            "Rifampicin and St John's wort also lower its level.",
+            "At 12 mg/day it lowers levonorgestrel by about 40%. Add a barrier method during use and for 1 month after.",
+            "Alcohol worsens mood, anger and impairment.",
+        ],
+        "contra": [
+            "Do not give it to a patient with known hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Take care in a patient with a psychiatric history or a history of aggression.",
+            "Older patients are prone to falls.",
+            "Take care in a patient with a history of substance misuse.",
+        ],
+        "boxed": [
+            "The US label warns of serious psychiatric and behavioural reactions, including aggression, hostility and homicidal thoughts. Reduce or stop it if they occur.",
+        ],
+        "admin": [
+            "Give it once daily at bedtime.",
+            "Shake the suspension, and measure it with the oral syringe supplied.",
+            "Warn the patient and family about changes in mood and behaviour before starting.",
+        ],
+        "monitor": [
+            "Ask about mood and behaviour, and ask carers too, especially during titration.",
+            "Assess the risk of falls.",
+            "Follow weight.",
+        ],
         "refs": ["d01_fycompa_pi", "r3n_perampanel", "d01_lactmed"],
         "check": ["UK weight-based paediatric doses under 30 kg were not re-checked for this page"],
     },
     "vigabatrin": {
-        "summary": "Irreversible GABA transaminase inhibitor, first-line for infantile spasms (especially with tuberous sclerosis) and a last-resort add-on for refractory focal seizures. It causes permanent visual field loss in about a third of patients.",
+        "summary": "Vigabatrin is the first-line drug for infantile spasms, especially in tuberous sclerosis, and a last-resort add-on for refractory focal seizures. It permanently inhibits GABA transaminase. It causes permanent loss of visual field in about a third of patients.",
         "adult": [
             {"for": "Refractory focal seizures (add-on)", "routes": [
                 {"route": "Oral (tablets or powder)", "lines": ["Start 1 g/day in 1 or 2 doses; increase by 500 mg each week", "Usual 2 to 3 g/day; maximum 3 g/day", "Stop if no clear benefit within 3 months"]},
@@ -1353,21 +1982,69 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["CrCl over 50 to 80 mL/min: reduce dose by 25%", "CrCl over 30 to 50: reduce by 50%", "CrCl over 10 to 30: reduce by 75%", "No data for infants with kidney impairment"],
-        "hepatic": ["No dose change; it is not metabolised by the liver", "Falsely lowers ALT and AST results"],
-        "pregnancy": ["Animal studies showed harm; human data are limited", "Use only if the benefit clearly justifies the risk"],
-        "lactation": ["Passes into milk; decide between stopping the drug or breastfeeding"],
-        "moa": "Irreversibly inhibits GABA transaminase, the enzyme that breaks down GABA, so brain GABA rises. Effect lasts days despite a short half-life because new enzyme must be made.",
+        "renal": [
+            "CrCl over 50 to 80 mL/min: reduce dose by 25%",
+            "CrCl over 30 to 50: reduce by 50%",
+            "CrCl over 10 to 30: reduce by 75%",
+            "There are no data for infants with kidney impairment.",
+        ],
+        "hepatic": [
+            "No dose change is needed, because the liver does not metabolise it.",
+            "It makes ALT and AST read falsely low.",
+        ],
+        "pregnancy": [
+            "Animal studies showed harm, and human data are limited.",
+            "Use it only if the benefit clearly justifies the risk.",
+        ],
+        "lactation": [
+            "It passes into milk. Decide between stopping the drug and stopping breastfeeding.",
+        ],
+        "moa": "It irreversibly inhibits GABA transaminase, the enzyme that breaks down GABA, so brain GABA rises. The effect lasts days despite a short half-life, because new enzyme must be made.",
         "adverse": {
-            "common": ["Neurological: sedation, fatigue, dizziness", "Metabolic: weight gain", "Psychiatric: irritability, agitation, depression", "Peripheral oedema in adults"],
-            "serious": ["Eye: permanent concentric visual field loss in about one third; rarely retinal damage reducing acuity", "Brain: MRI signal changes and intramyelinic oedema in infants", "Encephalopathy soon after starting", "Psychosis; suicidal thoughts", "Seizures: new or worse myoclonic seizures", "Anaemia and peripheral neuropathy"],
+            "common": [
+                "Sedation, fatigue and dizziness are common.",
+                "Weight may increase.",
+                "Irritability, agitation and depression may occur.",
+                "Adults may develop peripheral oedema.",
+            ],
+            "serious": [
+                "About one third of patients lose peripheral vision permanently. Rarely, retinal damage reduces acuity.",
+                "Infants can show MRI signal changes and intramyelinic oedema.",
+                "Encephalopathy can appear soon after starting.",
+                "Psychosis and suicidal thoughts can occur.",
+                "Myoclonic seizures may appear or worsen.",
+                "Anaemia and peripheral neuropathy can occur.",
+            ],
         },
-        "interactions": ["Phenytoin levels fall by about 16 to 33% (usually not significant)", "Clonazepam: more sedation", "Other retinotoxic drugs: avoid"],
-        "contra": ["Known hypersensitivity", "Existing visual field defects (avoid)"],
-        "cautions": ["Psychiatric history", "Kidney impairment", "Absence and myoclonic epilepsy: may worsen", "Not to be started alone except for infantile spasms"],
-        "boxed": ["Permanent vision loss, including tunnel vision; no dose is free of risk. Test vision at baseline and regularly; use only when benefit outweighs risk (US REMS programme)"],
-        "admin": ["Oral once or twice daily, with or without food", "Dissolve the powder in water just before giving", "Withdraw gradually over 2 to 4 weeks"],
-        "monitor": ["Visual field testing at baseline (within 4 weeks of starting), at least every 3 months, and 3 to 6 months after stopping", "Visual acuity; electroretinography in infants where available", "Mood and weight", "Seizure response at 3 months"],
+        "interactions": [
+            "Phenytoin levels fall by about 16 to 33%, which is usually not significant.",
+            "Clonazepam adds to the sedation.",
+            "Avoid other drugs that are toxic to the retina.",
+        ],
+        "contra": [
+            "Do not give it to a patient with known hypersensitivity to it.",
+            "Avoid it in a patient who already has a visual field defect.",
+        ],
+        "cautions": [
+            "Take care in a patient with a psychiatric history.",
+            "Take care in kidney impairment.",
+            "It may worsen absence and myoclonic epilepsy.",
+            "Do not start it alone, except for infantile spasms.",
+        ],
+        "boxed": [
+            "It causes permanent loss of vision, including tunnel vision, and no dose is free of this risk. Test vision at baseline and regularly, and use it only when the benefit outweighs the risk. In the US it is supplied through a REMS programme.",
+        ],
+        "admin": [
+            "Give it by mouth once or twice daily, with or without food.",
+            "Dissolve the powder in water just before giving it.",
+            "Withdraw it gradually over 2 to 4 weeks.",
+        ],
+        "monitor": [
+            "Test visual fields at baseline (within 4 weeks of starting), at least every 3 months, and 3 to 6 months after stopping.",
+            "Check visual acuity, and use electroretinography in infants where it is available.",
+            "Follow mood and weight.",
+            "Judge the seizure response at 3 months.",
+        ],
         "refs": ["d01_sabril_pi", "r3n_sabril", "r3n_nice_ng217", "d01_lactmed"],
         "check": ["Visual field testing interval differs: US label at least every 3 months, UK label every 6 months"],
     },

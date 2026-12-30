@@ -1,5 +1,5 @@
 {
- "summary": "Mixed direct and indirect sympathomimetic given as IV boluses to treat hypotension during anaesthesia. It raises heart rate as well as blood pressure, so it suits hypotension with a slow pulse.",
+ "summary": "Ephedrine is given as IV boluses to treat hypotension during anaesthesia. It stimulates the sympathetic system both directly and indirectly. It raises heart rate as well as blood pressure, so it suits hypotension with a slow pulse.",
  "adult": [
   {
    "for": "Hypotension during general or neuraxial anaesthesia",
@@ -18,57 +18,57 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy in children are not established in the US labels; paediatric dosing is specialist practice.",
  "renal": [
-  "There is no set dose change",
-  "Elimination slows in kidney impairment; watch for a longer effect after the first bolus"
+  "There is no set dose change.",
+  "Elimination slows in kidney impairment, so watch for a longer effect after the first bolus."
  ],
  "hepatic": [
-  "No dosing advice in the label"
+  "The label gives no dosing advice."
  ],
  "pregnancy": [
-  "Widely used for spinal hypotension at caesarean section",
-  "Crosses the placenta; neonatal acidosis has been reported, so check cord gases if large doses were needed"
+  "It is widely used for hypotension after spinal anaesthesia at caesarean section.",
+  "It crosses the placenta. Acidosis in the newborn has been reported, so check cord gases if large doses were needed."
  ],
  "lactation": [
-  "Found in breast milk in a single report; a few anaesthetic doses are unlikely to harm the infant"
+  "A single report found it in breast milk. A few anaesthetic doses are unlikely to harm the infant."
  ],
- "moa": "Stimulates alpha and beta receptors directly and releases noradrenaline from nerve endings. Blood pressure rises through higher cardiac output and vascular tone. Repeated doses deplete noradrenaline stores, causing tachyphylaxis.",
+ "moa": "It stimulates alpha and beta receptors directly and releases noradrenaline from nerve endings. Blood pressure rises through a higher cardiac output and vascular tone. Repeated doses empty the noradrenaline stores, so the effect fades (tachyphylaxis).",
  "adverse": {
   "common": [
-   "Cardiovascular: tachycardia, palpitations, reactive hypertension",
-   "Gastrointestinal: nausea and vomiting",
-   "Dizziness and restlessness"
+   "Tachycardia, palpitations and reactive hypertension are common.",
+   "Nausea and vomiting may occur.",
+   "Dizziness and restlessness may occur."
   ],
   "serious": [
-   "Ventricular ectopy and arrhythmias",
-   "Severe postpartum hypertension or stroke with ergot oxytocics",
-   "Tachyphylaxis leaving hypotension untreated"
+   "Ventricular ectopy and arrhythmias can occur.",
+   "With ergot oxytocics, severe postpartum hypertension or stroke can occur.",
+   "When its effect fades, hypotension can remain untreated."
   ]
  },
  "interactions": [
-  "Oxytocin, ergometrine, MAO inhibitors, clonidine, propofol, atropine: stronger pressor effect",
-  "Alpha and beta blockers, reserpine: weaker effect",
-  "Digoxin: more arrhythmias",
-  "Theophylline: more nausea and nervousness",
-  "Rocuronium: faster onset of block when given at induction"
+  "Oxytocin, ergometrine, MAO inhibitors, clonidine, propofol and atropine strengthen its pressor effect.",
+  "Alpha and beta blockers and reserpine weaken its effect.",
+  "Digoxin adds to arrhythmias.",
+  "Theophylline adds to nausea and nervousness.",
+  "Rocuronium acts faster when ephedrine is given at induction."
  ],
  "contra": [
-  "None listed in the US labels",
-  "Avoid where tachycardia would be harmful, such as severe coronary disease (general teaching)"
+  "The US labels list no contraindication.",
+  "General teaching is to avoid it where tachycardia would be harmful, such as in severe coronary disease."
  ],
  "cautions": [
-  "Two strengths exist; 50 mg/mL must be diluted to 5 mg/mL",
-  "Confusion with epinephrine (adrenaline) has caused errors",
-  "Prophylactic use causes more hypertension than treating as needed"
+  "Two strengths exist, and the 50 mg/mL one must be diluted to 5 mg/mL.",
+  "Confusion with epinephrine (adrenaline) has caused errors.",
+  "Giving it to prevent hypotension causes more hypertension than treating as needed."
  ],
  "boxed": [],
  "admin": [
-  "Use 5 mg/mL ready-to-use syringes undiluted",
-  "Dilute 50 mg/mL vials: 1 mL plus 9 mL saline or 5% glucose gives 5 mg/mL",
-  "Give by slow IV injection"
+  "Use the 5 mg/mL ready-to-use syringes undiluted.",
+  "Dilute 50 mg/mL vials. Adding 1 mL to 9 mL of saline or 5% glucose gives 5 mg/mL.",
+  "Give it by slow IV injection."
  ],
  "monitor": [
-  "Blood pressure and heart rate after every bolus",
-  "ECG in patients with heart disease"
+  "Check blood pressure and heart rate after every bolus.",
+  "Monitor the ECG in patients with heart disease."
  ],
  "refs": [
   "va_ephedrine",

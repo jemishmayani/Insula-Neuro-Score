@@ -61,19 +61,19 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change, but avoid when potassium is already raised"
+  "No dose change is needed, but avoid it when potassium is already raised."
  ],
  "hepatic": [
-  "Severe liver disease lowers plasma cholinesterase, so the block may last longer"
+  "Severe liver disease lowers plasma cholinesterase, so the block may last longer."
  ],
  "pregnancy": [
-  "Commonly used for caesarean section",
-  "Plasma cholinesterase falls by about 24% in pregnancy and after delivery, which can prolong apnoea"
+  "It is commonly used for caesarean section.",
+  "Plasma cholinesterase falls by about 24% in pregnancy and after delivery, which can prolong apnoea."
  ],
  "lactation": [
-  "No data; it is hydrolysed in seconds, so infant exposure is unlikely"
+  "There are no data. It is hydrolysed in seconds, so the infant is unlikely to be exposed."
  ],
- "moa": "Acts like acetylcholine at the motor end plate, causing persistent depolarisation: fasciculations, then flaccid paralysis. Plasma cholinesterase breaks it down within minutes; anticholinesterases do not reverse it.",
+ "moa": "It acts like acetylcholine at the motor end plate and keeps it depolarised, which causes fasciculations and then flaccid paralysis. Plasma cholinesterase breaks it down within minutes. Anticholinesterases do not reverse it.",
  "adverse": {
   "common": [
    "Muscle twitching is followed by muscle pain in the next days.",
@@ -109,7 +109,7 @@
   "Take care with an open eye injury."
  ],
  "boxed": [
-  "Hyperkalaemic rhabdomyolysis, ventricular arrhythmia, cardiac arrest and death in apparently healthy children, often with undiagnosed muscular dystrophy; reserve use in children for emergency airway control"
+  "Hyperkalaemic rhabdomyolysis, ventricular arrhythmia, cardiac arrest and death have occurred in apparently healthy children, often with undiagnosed muscular dystrophy. In children reserve it for emergency control of the airway."
  ],
  "admin": [
   "Give it as an undiluted IV bolus. Dilute it only for infusion, to 1 to 2 mg/mL.",

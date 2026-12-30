@@ -64,20 +64,20 @@
  ],
  "paeds_note": "Use preservative-free heparin in neonates and infants.",
  "renal": [
-  "No dose change; preferred anticoagulant in severe kidney failure",
-  "Higher hyperkalaemia risk in chronic kidney disease: check potassium"
+  "No dose change is needed. It is the preferred anticoagulant in severe kidney failure.",
+  "The risk of hyperkalaemia is higher in chronic kidney disease, so check potassium."
  ],
  "hepatic": [
-  "No set adjustment; liver disease with coagulopathy raises bleeding risk"
+  "There is no set adjustment. Liver disease with coagulopathy raises the risk of bleeding."
  ],
  "pregnancy": [
-  "Does not cross the placenta; suitable in pregnancy",
-  "Use preservative-free vials"
+  "It does not cross the placenta and is suitable in pregnancy.",
+  "Use vials without preservative."
  ],
  "lactation": [
-  "Not excreted in useful amounts and not absorbed orally; compatible with breastfeeding (use preservative-free products)"
+  "Very little enters milk and the infant does not absorb it, so it is compatible with breastfeeding. Use products without preservative."
  ],
- "moa": "Binds antithrombin and speeds its inhibition of thrombin and factor Xa many-fold. It stops clot growth but does not dissolve existing clot.",
+ "moa": "It binds antithrombin and speeds up many-fold its inhibition of thrombin and factor Xa. It stops a clot from growing but does not dissolve it.",
  "adverse": {
   "common": [
    "Minor bleeding and bruising are common.",

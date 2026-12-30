@@ -84,16 +84,16 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "No set dose change; effects may be stronger in severe liver disease"
+  "There is no set dose change. Its effects may be stronger in severe liver disease."
  ],
  "pregnancy": [
-  "Largely broken down by the placenta before reaching the fetus; short pulses are acceptable when needed",
-  "Watch for maternal hyperglycaemia and hypertension"
+  "The placenta breaks down most of it before it reaches the fetus. Short pulses are acceptable when needed.",
+  "Watch for high glucose and hypertension in the mother."
  ],
  "lactation": [
-  "Small amounts in milk; after a pulse of 1 g, some advise waiting a few hours before feeding"
+  "Small amounts pass into milk. After a pulse of 1 g some advise waiting a few hours before feeding."
  ],
- "moa": "Glucocorticoid that suppresses inflammatory gene transcription, cytokine release and leucocyte entry into the CNS. High doses also stabilise cell membranes, the basis of the old spinal cord injury regimen.",
+ "moa": "It is a glucocorticoid that suppresses inflammatory gene transcription, cytokine release and the entry of white cells into the CNS. High doses also stabilise cell membranes, which was the basis of the old spinal cord injury regimen.",
  "adverse": {
   "common": [
    "High glucose and fluid retention are common.",

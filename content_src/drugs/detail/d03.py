@@ -8,12 +8,12 @@ SOURCES = {
     "d03_aha_pals2025": "American Heart Association. Part 8: Pediatric Advanced Life Support, and the Pediatric Cardiac Arrest Algorithm. 2025 American Heart Association Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care. Circulation. 2025.",
 }
 
-_NSAID_BOX = "US class boxed warning: higher risk of serious cardiovascular thrombotic events (heart attack, stroke) and of serious GI bleeding, ulceration and perforation; contraindicated for pain around CABG surgery"
+_NSAID_BOX = "The US label of every NSAID warns of serious thrombotic events (heart attack and stroke), and of serious bleeding, ulceration and perforation of the gut. It must not be used for pain around CABG surgery."
 
 DETAIL = {
     # ------------------------------------------------------------------ analgesics
     "paracetamol": {
-        "summary": "Non-opioid analgesic and antipyretic. It is the base of multimodal analgesia after craniotomy and spine surgery and the usual first drug for fever in brain injury. It does not affect platelets, so it adds no bleeding risk.",
+        "summary": "Paracetamol relieves pain and lowers fever and is not an opioid. It is the base of combined pain relief after craniotomy and spine surgery, and the usual first drug for fever in brain injury. It does not affect platelets, so it adds no bleeding risk.",
         "adult": [
             {"for": "Pain after craniotomy or spine surgery, and fever in neurocritical care", "routes": [
                 {"route": "IV infusion (10 mg/mL)", "lines": ["50 kg or more: 1 g over 15 minutes every 6 hours (or 650 mg every 4 hours)", "Under 50 kg: 15 mg/kg every 6 hours, maximum 750 mg per dose", "Daily maximum 4 g from all sources (US label 75 mg/kg/day under 50 kg; UK SmPC 60 mg/kg/day for 33 to 50 kg)", "Give regularly, started during surgery, with an NSAID unless contraindicated (PROSPECT)"]},
@@ -33,27 +33,73 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["CrCl 30 mL/min or less: give IV doses at least 6 hours apart", "Consider a lower total daily dose in severe impairment (US label)"],
-        "hepatic": ["IV form contraindicated in severe hepatic impairment or severe active liver disease", "Mild to moderate liver disease or chronic alcohol use: maximum 3 g/day and monitor liver tests"],
-        "pregnancy": ["Analgesic of choice in pregnancy; use the lowest effective dose for the shortest time", "Large epidemiological studies show no clear link with birth defects or miscarriage"],
-        "lactation": ["Passes into milk in small amounts (about 1 to 2% of the maternal dose); compatible with breastfeeding"],
-        "moa": "Acts centrally to relieve pain and lower fever, probably through central COX inhibition and descending serotonergic pathways. It has little peripheral anti-inflammatory effect and no effect on platelets.",
+        "renal": [
+            "CrCl 30 mL/min or less: give IV doses at least 6 hours apart",
+            "In severe impairment consider a lower total daily dose (US label).",
+        ],
+        "hepatic": [
+            "The IV form is contraindicated in severe hepatic impairment or severe active liver disease.",
+            "In mild to moderate liver disease or chronic alcohol use the maximum is 3 g/day. Monitor liver tests.",
+        ],
+        "pregnancy": [
+            "It is the painkiller of choice in pregnancy. Use the lowest effective dose for the shortest time.",
+            "Large epidemiological studies show no clear link with birth defects or miscarriage.",
+        ],
+        "lactation": [
+            "Small amounts pass into milk (about 1 to 2% of the maternal dose). It is compatible with breastfeeding.",
+        ],
+        "moa": "It relieves pain and lowers fever in the brain, probably through central COX inhibition and descending serotonergic pathways. It has little anti-inflammatory effect elsewhere and no effect on platelets.",
         "adverse": {
-            "common": ["Gastrointestinal: nausea and vomiting (IV use)", "Nervous system: headache, insomnia", "Cardiovascular: hypotension during IV infusion, mainly in the critically ill"],
-            "serious": ["Liver: hepatotoxicity and acute liver failure in overdose, or at lower doses with risk factors", "Medication error: tenfold overdose from mg and mL confusion with the IV solution, mostly in infants", "Skin: Stevens-Johnson syndrome, toxic epidermal necrolysis and acute generalised exanthematous pustulosis (rare)", "Immune: anaphylaxis (rare)", "Metabolic: high anion gap metabolic acidosis (pyroglutamic acidosis) with flucloxacillin or in malnourished patients"],
+            "common": [
+                "With IV use nausea and vomiting may occur.",
+                "Headache and poor sleep may occur.",
+                "Blood pressure may fall during an IV infusion, mainly in the critically ill.",
+            ],
+            "serious": [
+                "Overdose, or lower doses with risk factors, can injure the liver and cause acute liver failure.",
+                "Confusing mg with mL of the IV solution can cause a tenfold overdose, mostly in infants.",
+                "Stevens-Johnson syndrome, toxic epidermal necrolysis and acute generalised exanthematous pustulosis are rare.",
+                "Anaphylaxis is rare.",
+                "With flucloxacillin or in malnourished patients metabolic acidosis with a high anion gap (pyroglutamic acidosis) can occur.",
+            ],
         },
-        "interactions": ["Warfarin: regular use for several days can raise the INR", "Flucloxacillin: pyroglutamic acidosis, mainly with sepsis, malnutrition or kidney disease", "Other paracetamol-containing products: risk of unintended overdose", "Enzyme-inducing antiepileptics (phenytoin, carbamazepine, phenobarbital) and isoniazid: may raise the risk of liver injury", "Metoclopramide speeds and colestyramine reduces oral absorption"],
-        "contra": ["Hypersensitivity to paracetamol", "Severe hepatic impairment or severe active liver disease (IV form)"],
-        "cautions": ["Weight under 50 kg, chronic malnutrition, dehydration or chronic alcohol use", "Severe renal impairment", "Prolonged high-dose use"],
-        "boxed": ["IV form (US): medication errors and hepatotoxicity; dose by weight under 50 kg and keep the total from all sources within the daily maximum"],
-        "admin": ["IV: infuse over 15 minutes; the solution is 10 mg/mL, so prescribe in mg and convert to mL deliberately", "For doses under 60 mL, use a syringe pump rather than the bag", "Do not give IV and oral doses together beyond the daily maximum", "Oral: with or without food"],
-        "monitor": ["Total daily dose from all routes and products", "Weight before IV dosing", "Liver tests with prolonged use or risk factors", "Temperature and pain scores"],
+        "interactions": [
+            "With warfarin regular use for several days can raise the INR.",
+            "Flucloxacillin can cause pyroglutamic acidosis with it, mainly in sepsis, malnutrition or kidney disease.",
+            "Other products that contain paracetamol can cause an unintended overdose.",
+            "Phenytoin, carbamazepine, phenobarbital and isoniazid may raise the risk of liver injury.",
+            "Metoclopramide speeds its absorption by mouth, and colestyramine reduces it.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to paracetamol.",
+            "Do not give the IV form in severe hepatic impairment or severe active liver disease.",
+        ],
+        "cautions": [
+            "Take care at a weight under 50 kg, and in chronic malnutrition, dehydration or chronic alcohol use.",
+            "Take care in severe renal impairment.",
+            "Take care with prolonged high-dose use.",
+        ],
+        "boxed": [
+            "The US warning on the IV form is for medication errors and liver toxicity. Dose by weight under 50 kg, and keep the total from all sources within the daily maximum.",
+        ],
+        "admin": [
+            "Infuse the IV form over 15 minutes. The solution is 10 mg/mL, so prescribe in mg and convert to mL with care.",
+            "For doses under 60 mL use a syringe pump rather than the bag.",
+            "Do not give IV and oral doses together beyond the daily maximum.",
+            "By mouth give it with or without food.",
+        ],
+        "monitor": [
+            "Add up the total daily dose from all routes and products.",
+            "Weigh the patient before IV dosing.",
+            "In prolonged use or with risk factors check liver tests.",
+            "Follow temperature and pain scores.",
+        ],
         "refs": ["an_apap_iv", "an_apap_iv_uk", "an_apap_oral", "d03_apap_susp_uk", "an_mhra_apap", "an_prospect_cranio", "an_prospect_spine", "an_nice_lbp"],
         "check": ["Oral 15 mg/kg per dose in children is common practice; the UK suspension label doses by age band", "The interaction with enzyme-inducing antiepileptics and isoniazid rests on general teaching"],
     },
 
     "ibuprofen": {
-        "summary": "Non-selective NSAID for mild to moderate pain, fever and inflammation. Given orally or IV, it is part of multimodal analgesia after spine surgery and a first choice for acute low back pain and headache.",
+        "summary": "Ibuprofen is a non-selective NSAID for mild to moderate pain, fever and inflammation. By mouth or IV it is part of combined pain relief after spine surgery. It is a first choice for acute low back pain and headache.",
         "adult": [
             {"for": "Acute and postoperative pain, including after spine surgery", "routes": [
                 {"route": "Oral", "lines": ["400 mg every 4 to 6 hours as needed, with food", "Maximum 3200 mg/day under prescription; keep courses short"]},
@@ -79,26 +125,78 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Avoid in advanced renal disease unless benefit outweighs the risk", "Correct dehydration first; monitor creatinine and potassium in older, dehydrated or ICU patients", "Contraindicated in renal failure (UK SmPC)"],
-        "hepatic": ["Contraindicated in severe hepatic failure (UK SmPC)", "Stop if liver tests rise persistently"],
-        "pregnancy": ["20 to 30 weeks: only if needed, lowest dose, shortest time (risk of oligohydramnios and fetal kidney dysfunction)", "From about 30 weeks: avoid (premature closure of the ductus arteriosus); contraindicated in the third trimester in the UK"],
-        "lactation": ["Very low amounts pass into milk; no infant harm reported; suitable during breastfeeding"],
-        "moa": "Reversibly inhibits COX-1 and COX-2, so less prostaglandin is made, giving analgesic, anti-inflammatory and antipyretic effects. COX-1 block also reduces platelet aggregation, gastric protection and kidney blood flow when the patient is volume depleted.",
+        "renal": [
+            "In advanced renal disease avoid it unless the benefit outweighs the risk.",
+            "Correct dehydration first. In older, dehydrated or ICU patients monitor creatinine and potassium.",
+            "It is contraindicated in renal failure (UK label).",
+        ],
+        "hepatic": [
+            "It is contraindicated in severe hepatic failure (UK label).",
+            "Stop it if liver tests keep rising.",
+        ],
+        "pregnancy": [
+            "From 20 to 30 weeks use it only if needed, at the lowest dose for the shortest time. It can reduce amniotic fluid and harm the fetal kidney.",
+            "Avoid it from about 30 weeks, because the ductus arteriosus can close early. In the UK it is contraindicated in the third trimester.",
+        ],
+        "lactation": [
+            "Very low amounts pass into milk, and no harm to infants has been reported. It is suitable during breastfeeding.",
+        ],
+        "moa": "It reversibly inhibits COX-1 and COX-2, so less prostaglandin is made and pain, inflammation and fever settle. Blocking COX-1 also reduces platelet aggregation, the protection of the stomach and, when volume is low, blood flow to the kidney.",
         "adverse": {
-            "common": ["Gastrointestinal: dyspepsia, nausea, flatulence, abdominal pain", "Nervous system: headache, dizziness", "Fluid: mild oedema and fluid retention"],
-            "serious": ["Gastrointestinal: ulceration, bleeding and perforation", "Cardiovascular: myocardial infarction and stroke, more with high doses and long use; hypertension and heart failure", "Renal: acute kidney injury and hyperkalaemia", "Respiratory: bronchospasm in aspirin-sensitive asthma", "Skin and immune: serious skin reactions, DRESS and anaphylaxis (rare)"],
+            "common": [
+                "Indigestion, nausea, wind and abdominal pain are common.",
+                "Headache and dizziness may occur.",
+                "Fluid may be retained, with mild oedema.",
+            ],
+            "serious": [
+                "The gut can ulcerate, bleed and perforate.",
+                "Myocardial infarction and stroke can occur, more often with high doses and long use. Hypertension and heart failure can occur.",
+                "Acute kidney injury and hyperkalaemia can occur.",
+                "In aspirin-sensitive asthma bronchospasm can occur.",
+                "Serious skin reactions, DRESS and anaphylaxis are rare.",
+            ],
         },
-        "interactions": ["Anticoagulants, antiplatelets, SSRIs and SNRIs: higher bleeding risk", "Low-dose aspirin: may blunt its antiplatelet effect; avoid regular use together", "ACE inhibitors, ARBs and diuretics: weaker effect and risk of acute kidney injury", "Lithium: raised lithium levels", "Methotrexate: more toxicity", "Corticosteroids: more GI bleeding"],
-        "contra": ["Hypersensitivity to ibuprofen", "Asthma, urticaria or allergic reactions after aspirin or another NSAID", "Pain around CABG surgery", "Active peptic ulcer or GI bleeding", "Severe heart, liver or kidney failure", "Third trimester of pregnancy"],
-        "cautions": ["Previous GI bleeding or ulcer, older age, steroid or anticoagulant use: consider GI protection", "Hypertension, heart failure or cardiovascular disease", "Dehydration and hypovolaemia"],
-        "boxed": [_NSAID_BOX],
-        "admin": ["Oral: take with food or milk", "IV vials (100 mg/mL) must be diluted to 4 mg/mL or less in 0.9% sodium chloride, 5% glucose or Hartmann's", "Infuse over at least 30 minutes in adults and at least 10 minutes in children", "Ready-mixed 4 mg/mL bags are for 800 mg doses only; do not dilute them"],
-        "monitor": ["Creatinine, potassium and urine output", "Blood pressure", "Signs of GI bleeding", "Liver tests with long use"],
+        "interactions": [
+            "Anticoagulants, antiplatelets, SSRIs and SNRIs add to bleeding.",
+            "It may weaken the antiplatelet effect of low-dose aspirin, so avoid regular use together.",
+            "It weakens ACE inhibitors, ARBs and diuretics, and acute kidney injury can follow.",
+            "It raises lithium levels.",
+            "It makes methotrexate more toxic.",
+            "Corticosteroids add to GI bleeding.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to ibuprofen.",
+            "Do not give it if aspirin or another NSAID has caused asthma, urticaria or an allergic reaction.",
+            "Do not give it for pain around CABG surgery.",
+            "Do not give it in active peptic ulcer or GI bleeding.",
+            "Do not give it in severe heart, liver or kidney failure.",
+            "Do not give it in the third trimester of pregnancy.",
+        ],
+        "cautions": [
+            "After GI bleeding or ulcer, in older age, or with a steroid or anticoagulant, consider GI protection.",
+            "Take care in hypertension, heart failure or cardiovascular disease.",
+            "Take care in dehydration and hypovolaemia.",
+        ],
+        "boxed": [
+            "The US class warning is for serious cardiovascular thrombotic events (heart attack, stroke) and serious GI bleeding, ulceration and perforation. It is contraindicated for pain around CABG surgery.",
+        ],
+        "admin": [
+            "By mouth take it with food or milk.",
+            "Dilute IV vials (100 mg/mL) to 4 mg/mL or less in 0.9% sodium chloride, 5% glucose or Hartmann's.",
+            "Infuse it over at least 30 minutes in adults and at least 10 minutes in children.",
+            "Ready-mixed 4 mg/mL bags are for 800 mg doses only. Do not dilute them.",
+        ],
+        "monitor": [
+            "Check creatinine, potassium and urine output.",
+            "Check blood pressure.",
+            "Look for signs of GI bleeding.",
+            "In long use check liver tests.",
+        ],
         "refs": ["an_ibu", "an_ibu_iv", "d03_ibu_susp_uk", "an_nice_lbp", "an_acp_lbp", "an_prospect_spine"],
     },
 
     "diclofenac": {
-        "summary": "Non-selective NSAID used widely in India as tablets, IM injection and IV infusion for musculoskeletal, postoperative and renal colic pain. It carries a higher arterial thrombotic risk than some NSAIDs, and its IV contraindications cover many neurosurgical patients.",
+        "summary": "Diclofenac is a non-selective NSAID used widely in India as tablets, IM injection and IV infusion. It treats musculoskeletal, postoperative and renal colic pain. It carries a higher risk of arterial thrombosis than some NSAIDs. Its IV contraindications cover many neurosurgical patients.",
         "adult": [
             {"for": "Postoperative pain", "routes": [
                 {"route": "IV infusion", "lines": ["75 mg infused over 30 minutes to 2 hours; may repeat once after 4 to 6 hours", "Maximum 150 mg in 24 hours and no more than 2 days; never as an IV bolus"]},
@@ -114,27 +212,79 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "The UK injection and prolonged-release labels do not recommend these products in children. Oral use in juvenile arthritis is specialist only.",
-        "renal": ["Contraindicated in renal failure", "IV use contraindicated in moderate or severe impairment (creatinine above 160 micromol/L) and in hypovolaemia or dehydration", "Monitor creatinine and potassium in any kidney impairment"],
-        "hepatic": ["Contraindicated in hepatic failure", "Liver enzymes often rise; check liver tests during longer courses and stop if hepatitis develops"],
-        "pregnancy": ["Contraindicated in the last trimester", "First and second trimesters: avoid unless clearly needed, at the lowest dose; from 20 weeks it can reduce amniotic fluid"],
-        "lactation": ["Small amounts pass into milk; the UK labels advise against use while breastfeeding"],
-        "moa": "Inhibits COX-1 and COX-2, with some COX-2 preference, reducing prostaglandin synthesis for analgesic, anti-inflammatory and antipyretic effects. The COX-2 preference may explain its higher arterial thrombotic risk.",
+        "renal": [
+            "It is contraindicated in renal failure.",
+            "IV use is contraindicated in moderate or severe impairment (creatinine above 160 micromol/L) and in hypovolaemia or dehydration.",
+            "In any kidney impairment monitor creatinine and potassium.",
+        ],
+        "hepatic": [
+            "It is contraindicated in hepatic failure.",
+            "Liver enzymes often rise. Check liver tests during longer courses, and stop it if hepatitis develops.",
+        ],
+        "pregnancy": [
+            "It is contraindicated in the last trimester.",
+            "In the first and second trimesters avoid it unless it is clearly needed, and give the lowest dose. From 20 weeks it can reduce amniotic fluid.",
+        ],
+        "lactation": [
+            "Small amounts pass into milk. The UK labels advise against use while breastfeeding.",
+        ],
+        "moa": "It inhibits COX-1 and COX-2, and prefers COX-2 slightly. This reduces prostaglandins and so relieves pain, inflammation and fever. The preference for COX-2 may explain its higher risk of arterial thrombosis.",
         "adverse": {
-            "common": ["Gastrointestinal: dyspepsia, nausea, diarrhoea, abdominal pain", "Nervous system: headache, dizziness", "Liver: raised transaminases", "Local: pain and induration at the IM site; rash"],
-            "serious": ["Cardiovascular: myocardial infarction and stroke, especially at 150 mg/day and with long use", "Gastrointestinal: ulceration, bleeding and perforation", "Liver: hepatitis, rarely fulminant", "Renal: acute kidney injury, fluid retention, hyperkalaemia", "Skin: injection site necrosis and Nicolau syndrome after IM injection; severe skin reactions", "Immune: anaphylaxis and bronchospasm"],
+            "common": [
+                "Indigestion, nausea, diarrhoea and abdominal pain are common.",
+                "Headache and dizziness may occur.",
+                "Transaminases may rise.",
+                "The IM site may hurt and harden, and a rash may appear.",
+            ],
+            "serious": [
+                "Myocardial infarction and stroke can occur, especially at 150 mg/day and with long use.",
+                "The gut can ulcerate, bleed and perforate.",
+                "Hepatitis can occur and is rarely fulminant.",
+                "Acute kidney injury, fluid retention and hyperkalaemia can occur.",
+                "After an IM injection the tissue can die (Nicolau syndrome). Severe skin reactions can occur.",
+                "Anaphylaxis and bronchospasm can occur.",
+            ],
         },
-        "interactions": ["Anticoagulants (including low-dose heparin for IV use), antiplatelets, SSRIs and SNRIs: higher bleeding risk", "ACE inhibitors, ARBs and diuretics: weaker effect and risk of acute kidney injury", "Lithium and methotrexate: raised levels and toxicity", "Ciclosporin and tacrolimus: more nephrotoxicity", "Strong CYP2C9 inhibitors (voriconazole) raise levels"],
-        "contra": ["Active or previous peptic ulcer, GI bleeding or perforation", "Heart failure (NYHA II to IV), ischaemic heart disease, peripheral arterial disease or cerebrovascular disease, including previous stroke or TIA", "Hepatic or renal failure", "Last trimester of pregnancy", "Aspirin- or NSAID-induced asthma, urticaria or rhinitis", "IV use: other NSAIDs or anticoagulants, bleeding disorders, history of intracranial bleeding, high-bleeding-risk surgery, asthma, hypovolaemia, moderate or severe kidney impairment"],
-        "cautions": ["Hypertension, diabetes, high cholesterol or smoking (cardiovascular risk)", "Older or frail patients", "After cranial surgery: check the IV contraindications before use"],
-        "boxed": ["US labels carry the NSAID class boxed warning for cardiovascular thrombotic events and GI bleeding, and contraindicate use around CABG surgery"],
-        "admin": ["IV: dilute 75 mg in 100 to 500 mL of 0.9% sodium chloride or 5% glucose buffered with sodium bicarbonate, then infuse; never give as a bolus", "IM: deep into the upper outer gluteal muscle with a long needle; avoid subcutaneous or fat injection", "Oral: swallow prolonged-release tablets whole with food"],
-        "monitor": ["Creatinine, potassium and urine output", "Liver tests with longer courses", "Blood pressure", "IM injection site"],
+        "interactions": [
+            "Anticoagulants (including low-dose heparin for IV use), antiplatelets, SSRIs and SNRIs add to bleeding.",
+            "It weakens ACE inhibitors, ARBs and diuretics, and acute kidney injury can follow.",
+            "It raises lithium and methotrexate levels and makes them more toxic.",
+            "It adds to kidney injury from ciclosporin and tacrolimus.",
+            "Voriconazole and other strong CYP2C9 inhibitors raise its level.",
+        ],
+        "contra": [
+            "Do not give it in active or previous peptic ulcer, GI bleeding or perforation.",
+            "Do not give it in heart failure (NYHA II to IV), ischaemic heart disease, peripheral arterial disease or cerebrovascular disease, including previous stroke or TIA.",
+            "Do not give it in hepatic or renal failure.",
+            "Do not give it in the last trimester of pregnancy.",
+            "Do not give it if aspirin or an NSAID has caused asthma, urticaria or rhinitis.",
+            "Do not give it IV with other NSAIDs or anticoagulants, or in bleeding disorders, past intracranial bleeding, surgery with a high bleeding risk, asthma, hypovolaemia, or moderate or severe kidney impairment.",
+        ],
+        "cautions": [
+            "Hypertension, diabetes, high cholesterol and smoking raise the cardiovascular risk.",
+            "Take care in older or frail patients.",
+            "After cranial surgery check the IV contraindications before use.",
+        ],
+        "boxed": [
+            "US labels carry the NSAID class warning for cardiovascular thrombotic events and GI bleeding. They contraindicate use around CABG surgery.",
+        ],
+        "admin": [
+            "For IV use dilute 75 mg in 100 to 500 mL of 0.9% sodium chloride or 5% glucose buffered with sodium bicarbonate, and infuse it. Never give it as a bolus.",
+            "For IM use inject it deep into the upper outer gluteal muscle with a long needle. Avoid injecting it under the skin or into fat.",
+            "By mouth swallow prolonged-release tablets whole with food.",
+        ],
+        "monitor": [
+            "Check creatinine, potassium and urine output.",
+            "In longer courses check liver tests.",
+            "Check blood pressure.",
+            "Look at the IM site.",
+        ],
         "refs": ["an_diclo_inj", "an_diclo_sr", "an_nice_lbp", "pi"],
         "check": ["Breastfeeding advice and the bicarbonate-buffered dilution are from the UK SmPC; confirm against the Indian product insert in use", "US boxed warning statement rests on US diclofenac labels, not fetched for this page"],
     },
 
     "ketorolac": {
-        "summary": "Potent parenteral NSAID for short-term moderately severe pain, giving analgesia close to a moderate opioid dose. Treatment is capped at 5 days, and the label contraindicates it in cerebrovascular bleeding and before major surgery.",
+        "summary": "Ketorolac is a potent injected NSAID for short-term, moderately severe pain. Its pain relief is close to that of a moderate opioid dose. Treatment stops at 5 days. The label contraindicates it in cerebrovascular bleeding and before major surgery.",
         "adult": [
             {"for": "Short-term moderately severe postoperative pain, under 65 years", "routes": [
                 {"route": "IV or IM, single dose", "lines": ["30 mg IV (bolus over at least 15 seconds) or 60 mg IM"]},
@@ -152,26 +302,88 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "The US label says ketorolac is not indicated in children; safety below 17 years is not established.",
-        "renal": ["Contraindicated in advanced renal impairment or risk of renal failure from volume depletion", "Moderately raised creatinine: use the reduced dose (15 mg every 6 hours, maximum 60 mg/day)", "Correct hypovolaemia before the first dose"],
-        "hepatic": ["Use with caution in liver disease", "Stop if signs of liver disease, eosinophilia or rash develop"],
-        "pregnancy": ["Avoid from about 30 weeks (premature ductal closure)", "20 to 30 weeks: limit dose and duration", "Contraindicated during labour and delivery"],
-        "lactation": ["Passes into milk in low amounts (about 0.4% of the maternal dose); use with caution"],
-        "moa": "Strongly inhibits COX-1 and COX-2, blocking prostaglandin synthesis. It inhibits platelet function, and its renal and GI toxicity rise with dose, duration, age and volume depletion.",
+        "renal": [
+            "It is contraindicated in advanced renal impairment, or when volume depletion puts the kidney at risk of failure.",
+            "When creatinine is moderately raised use the reduced dose (15 mg every 6 hours, maximum 60 mg/day).",
+            "Correct hypovolaemia before the first dose.",
+        ],
+        "hepatic": [
+            "Use it with caution in liver disease.",
+            "Stop it if signs of liver disease, eosinophilia or a rash develop.",
+        ],
+        "pregnancy": [
+            "Avoid it from about 30 weeks, because the ductus can close early.",
+            "From 20 to 30 weeks limit the dose and duration.",
+            "It is contraindicated during labour and delivery.",
+        ],
+        "lactation": [
+            "Low amounts pass into milk (about 0.4% of the maternal dose). Use it with caution.",
+        ],
+        "moa": "It strongly inhibits COX-1 and COX-2, which blocks prostaglandin synthesis. It inhibits platelets. Harm to the kidney and gut rises with dose, duration, age and volume depletion.",
         "adverse": {
-            "common": ["Gastrointestinal: abdominal pain, dyspepsia, nausea", "Nervous system: headache, drowsiness, dizziness", "Fluid: oedema", "Local: injection site pain"],
-            "serious": ["Bleeding: surgical-site and postoperative bleeding", "Gastrointestinal: ulceration, bleeding and perforation", "Renal: acute kidney injury", "Cardiovascular: thrombotic events, hypertension", "Immune: anaphylactoid reactions, bronchospasm, severe skin reactions"],
+            "common": [
+                "Abdominal pain, indigestion and nausea are common.",
+                "Headache, drowsiness and dizziness may occur.",
+                "Oedema may occur.",
+                "The injection site may hurt.",
+            ],
+            "serious": [
+                "The surgical site can bleed, and bleeding can follow surgery.",
+                "The gut can ulcerate, bleed and perforate.",
+                "Acute kidney injury can occur.",
+                "Thrombotic events and hypertension can occur.",
+                "Anaphylactoid reactions, bronchospasm and severe skin reactions can occur.",
+            ],
         },
-        "interactions": ["Aspirin and other NSAIDs: contraindicated", "Probenecid and pentoxifylline: contraindicated", "Anticoagulants, therapeutic heparin, antiplatelets, SSRIs and SNRIs: higher bleeding risk", "ACE inhibitors, ARBs and diuretics: renal impairment", "Lithium and methotrexate: raised levels and toxicity"],
-        "contra": ["Suspected or confirmed cerebrovascular bleeding, bleeding disorder, incomplete haemostasis or high bleeding risk", "Prophylactic analgesia before any major surgery", "Active or previous peptic ulcer or GI bleeding", "Advanced renal impairment or volume depletion", "Pain around CABG surgery", "Aspirin, other NSAIDs, probenecid or pentoxifylline", "Intrathecal or epidural use", "Labour and delivery", "Aspirin- or NSAID-induced allergy"],
-        "cautions": ["Age 65 or over, weight under 50 kg", "After cranial surgery: PROSPECT could not conclude on safety after craniotomy", "Name confusion with ketamine (Ketalar): check drug and strength"],
-        "boxed": ["Maximum 5 days of injection and tablets combined", "GI bleeding, ulceration and perforation", "Cardiovascular thrombotic events; contraindicated around CABG", "Renal failure risk; correct hypovolaemia first", "Bleeding risk; contraindicated in cerebrovascular bleeding and before major surgery", "Lower doses at 65 years or older, under 50 kg, or with raised creatinine", "Hypersensitivity reactions; not for intrathecal or epidural use"],
-        "admin": ["IV: bolus over at least 15 seconds", "IM: slowly and deep into the muscle", "Do not give intrathecally or epidurally (contains alcohol)", "Record the start date and stop by day 5"],
-        "monitor": ["Creatinine, urine output and potassium", "Wound and drain output", "Signs of GI bleeding", "Number of days of treatment"],
+        "interactions": [
+            "Aspirin and other NSAIDs are contraindicated.",
+            "Probenecid and pentoxifylline are contraindicated.",
+            "Anticoagulants, therapeutic heparin, antiplatelets, SSRIs and SNRIs add to bleeding.",
+            "ACE inhibitors, ARBs and diuretics with it can impair the kidney.",
+            "It raises lithium and methotrexate levels and makes them more toxic.",
+        ],
+        "contra": [
+            "Do not give it in suspected or confirmed cerebrovascular bleeding, a bleeding disorder, incomplete haemostasis or a high bleeding risk.",
+            "Do not give it to prevent pain before any major surgery.",
+            "Do not give it in active or previous peptic ulcer or GI bleeding.",
+            "Do not give it in advanced renal impairment or volume depletion.",
+            "Do not give it for pain around CABG surgery.",
+            "Do not give it with aspirin, other NSAIDs, probenecid or pentoxifylline.",
+            "Do not give it into the CSF or epidural space.",
+            "Do not give it during labour and delivery.",
+            "Do not give it if aspirin or an NSAID has caused an allergy.",
+        ],
+        "cautions": [
+            "Take care at age 65 or over and at a weight under 50 kg.",
+            "The PROSPECT group could not conclude whether it is safe after craniotomy.",
+            "Its name is easily confused with ketamine (Ketalar), so check the drug and strength.",
+        ],
+        "boxed": [
+            "Give it for at most 5 days, injection and tablets combined.",
+            "It can cause GI bleeding, ulceration and perforation.",
+            "It can cause cardiovascular thrombotic events and is contraindicated around CABG.",
+            "It can cause renal failure, so correct hypovolaemia first.",
+            "It can cause bleeding. It is contraindicated in cerebrovascular bleeding and before major surgery.",
+            "Use lower doses at 65 years or older, under 50 kg, or with raised creatinine.",
+            "Hypersensitivity reactions can occur. It is not for intrathecal or epidural use.",
+        ],
+        "admin": [
+            "Give an IV bolus over at least 15 seconds.",
+            "Give an IM dose slowly and deep into the muscle.",
+            "Do not give it intrathecally or epidurally, because it contains alcohol.",
+            "Record the start date, and stop by day 5.",
+        ],
+        "monitor": [
+            "Check creatinine, urine output and potassium.",
+            "Check the wound and drain output.",
+            "Look for signs of GI bleeding.",
+            "Count the days of treatment.",
+        ],
         "refs": ["an_ketorolac", "an_prospect_cranio", "an_prospect_spine", "ismp_lasa"],
     },
 
     "naproxen": {
-        "summary": "Long-acting non-selective NSAID taken twice daily for acute pain, low back pain, arthritis, gout and dysmenorrhoea. It shares the class cardiovascular, GI and kidney risks.",
+        "summary": "Naproxen is a long-acting non-selective NSAID taken twice daily for acute pain, low back pain, arthritis, gout and painful periods. It shares the class risks for the heart, gut and kidney.",
         "adult": [
             {"for": "Acute pain, including low back pain, tendonitis, bursitis and dysmenorrhoea", "routes": [
                 {"route": "Oral naproxen", "lines": ["500 mg, then 250 mg every 6 to 8 hours as needed", "Maximum 1250 mg/day"]},
@@ -190,27 +402,70 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["CrCl under 30 mL/min: not recommended", "Correct dehydration first; monitor creatinine in mild to moderate impairment"],
-        "hepatic": ["Use the lowest effective dose in liver disease; unbound drug rises in chronic alcoholic liver disease"],
-        "pregnancy": ["20 to 30 weeks: only if needed, lowest dose, shortest time", "Avoid from about 30 weeks (premature ductal closure, oligohydramnios)"],
-        "lactation": ["Passes into milk; its long half-life makes ibuprofen a better choice for short-term use when breastfeeding"],
-        "moa": "Reversibly inhibits COX-1 and COX-2, reducing prostaglandin synthesis. Its long half-life of 12 to 17 hours allows twice-daily dosing.",
+        "renal": [
+            "CrCl under 30 mL/min: not recommended",
+            "Correct dehydration first. In mild to moderate impairment monitor creatinine.",
+        ],
+        "hepatic": [
+            "In liver disease use the lowest effective dose. In chronic alcoholic liver disease unbound drug rises.",
+        ],
+        "pregnancy": [
+            "From 20 to 30 weeks use it only if needed, at the lowest dose for the shortest time.",
+            "Avoid it from about 30 weeks, because the ductus can close early and amniotic fluid can fall.",
+        ],
+        "lactation": [
+            "It passes into milk. Its half-life is long, so ibuprofen is a better choice for short-term use when breastfeeding.",
+        ],
+        "moa": "It reversibly inhibits COX-1 and COX-2, which reduces prostaglandin synthesis. Its long half-life of 12 to 17 hours allows twice-daily dosing.",
         "adverse": {
-            "common": ["Gastrointestinal: dyspepsia, heartburn, nausea, abdominal pain", "Nervous system: drowsiness, dizziness, headache", "Fluid: oedema"],
-            "serious": ["Gastrointestinal: ulceration, bleeding and perforation", "Cardiovascular: myocardial infarction, stroke, hypertension, heart failure", "Renal: acute kidney injury, hyperkalaemia", "Immune and skin: anaphylaxis, severe skin reactions"],
+            "common": [
+                "Indigestion, heartburn, nausea and abdominal pain are common.",
+                "Drowsiness, dizziness and headache may occur.",
+                "Oedema may occur.",
+            ],
+            "serious": [
+                "The gut can ulcerate, bleed and perforate.",
+                "Myocardial infarction, stroke, hypertension and heart failure can occur.",
+                "Acute kidney injury and hyperkalaemia can occur.",
+                "Anaphylaxis and severe skin reactions can occur.",
+            ],
         },
-        "interactions": ["Anticoagulants, antiplatelets, SSRIs and SNRIs: higher bleeding risk", "ACE inhibitors, ARBs, beta blockers and diuretics: weaker effect and renal risk", "Lithium: raised levels", "Methotrexate: more toxicity", "Probenecid: raised naproxen levels and longer half-life"],
-        "contra": ["Hypersensitivity to naproxen", "Asthma, urticaria or allergic reactions after aspirin or another NSAID", "Pain around CABG surgery"],
-        "cautions": ["Previous GI bleeding or ulcer", "Cardiovascular disease, hypertension, heart failure", "Older patients", "Write which salt is meant: naproxen 250 mg equals naproxen sodium 275 mg"],
-        "boxed": [_NSAID_BOX],
-        "admin": ["Take with food or milk", "Enteric-coated tablets are not for initial treatment of acute pain (slow onset)", "Do not crush or chew enteric-coated or prolonged-release forms"],
-        "monitor": ["Creatinine and blood pressure", "Signs of GI bleeding"],
+        "interactions": [
+            "Anticoagulants, antiplatelets, SSRIs and SNRIs add to bleeding.",
+            "It weakens ACE inhibitors, ARBs, beta blockers and diuretics, and the kidney is at risk.",
+            "It raises lithium levels.",
+            "It makes methotrexate more toxic.",
+            "Probenecid raises its level and prolongs its half-life.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to naproxen.",
+            "Do not give it if aspirin or another NSAID has caused asthma, urticaria or an allergic reaction.",
+            "Do not give it for pain around CABG surgery.",
+        ],
+        "cautions": [
+            "Take care after GI bleeding or ulcer.",
+            "Take care in cardiovascular disease, hypertension and heart failure.",
+            "Take care in older patients.",
+            "Write which salt is meant. Naproxen 250 mg equals naproxen sodium 275 mg.",
+        ],
+        "boxed": [
+            "The US class warning is for serious cardiovascular thrombotic events (heart attack, stroke) and serious GI bleeding, ulceration and perforation. It is contraindicated for pain around CABG surgery.",
+        ],
+        "admin": [
+            "Take it with food or milk.",
+            "Enteric-coated tablets act slowly, so they are not for the first treatment of acute pain.",
+            "Do not crush or chew enteric-coated or prolonged-release forms.",
+        ],
+        "monitor": [
+            "Check creatinine and blood pressure.",
+            "Look for signs of GI bleeding.",
+        ],
         "refs": ["an_naproxen", "an_nice_lbp", "an_acp_lbp"],
         "check": ["Paediatric juvenile arthritis dose of 10 mg/kg/day is from the US label suspension section, not re-read for this page", "Preference for ibuprofen over naproxen in breastfeeding is general teaching"],
     },
 
     "etoricoxib": {
-        "summary": "Once-daily selective COX-2 inhibitor for arthritis, acute gout and short-term pain, often prescribed in India for back pain. It is not FDA approved and is contraindicated after stroke or TIA and in uncontrolled hypertension.",
+        "summary": "Etoricoxib is a once-daily selective COX-2 inhibitor for arthritis, acute gout and short-term pain. In India it is often prescribed for back pain. It is not FDA approved. It is contraindicated after stroke or TIA and in uncontrolled hypertension.",
         "adult": [
             {"for": "Osteoarthritis", "routes": [
                 {"route": "Oral", "lines": ["30 mg once daily; maximum 60 mg/day"]},
@@ -227,26 +482,72 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Not for children or adolescents under 16 years (UK SmPC).",
-        "renal": ["CrCl 30 mL/min or more: no change", "CrCl under 30 mL/min: contraindicated"],
-        "hepatic": ["Child-Pugh 5 to 6: maximum 60 mg/day", "Child-Pugh 7 to 9: maximum 30 mg/day", "Child-Pugh 10 or more: contraindicated"],
-        "pregnancy": ["Contraindicated throughout pregnancy (UK SmPC)"],
-        "lactation": ["Contraindicated during breastfeeding (UK SmPC)"],
-        "moa": "Selectively inhibits COX-2, giving analgesic and anti-inflammatory effects with less gastric injury and no platelet effect at usual doses. Loss of COX-2 prostacyclin may tip the balance toward thrombosis and raise blood pressure.",
+        "renal": [
+            "CrCl 30 mL/min or more: no change",
+            "CrCl under 30 mL/min: contraindicated",
+        ],
+        "hepatic": [
+            "At Child-Pugh 5 to 6 the maximum is 60 mg/day.",
+            "At Child-Pugh 7 to 9 the maximum is 30 mg/day.",
+            "At Child-Pugh 10 or more it is contraindicated.",
+        ],
+        "pregnancy": [
+            "The UK label contraindicates it throughout pregnancy.",
+        ],
+        "lactation": [
+            "The UK label contraindicates it during breastfeeding.",
+        ],
+        "moa": "It selectively inhibits COX-2 and relieves pain and inflammation. It injures the stomach less and does not affect platelets at usual doses. The loss of COX-2 prostacyclin may favour thrombosis and raise blood pressure.",
         "adverse": {
-            "common": ["Cardiovascular: hypertension, oedema", "Gastrointestinal: dyspepsia, abdominal pain, diarrhoea", "Nervous system: dizziness, headache", "Liver: raised transaminases"],
-            "serious": ["Cardiovascular: myocardial infarction and stroke, rising with dose and duration", "Gastrointestinal: ulceration and bleeding (less than non-selective NSAIDs)", "Renal: acute kidney injury", "Skin and immune: anaphylaxis, angioedema, severe skin reactions"],
+            "common": [
+                "Blood pressure may rise, and oedema may occur.",
+                "Indigestion, abdominal pain and diarrhoea may occur.",
+                "Dizziness and headache may occur.",
+                "Transaminases may rise.",
+            ],
+            "serious": [
+                "Myocardial infarction and stroke can occur, and the risk rises with dose and duration.",
+                "The gut can ulcerate and bleed, less often than with non-selective NSAIDs.",
+                "Acute kidney injury can occur.",
+                "Anaphylaxis, angioedema and severe skin reactions can occur.",
+            ],
         },
-        "interactions": ["Warfarin: INR may rise", "ACE inhibitors, ARBs and diuretics: weaker effect and renal risk", "Lithium and methotrexate: raised levels and toxicity", "Low-dose aspirin: more GI complications; do not stop aspirin used for prevention", "Rifampicin: lowers etoricoxib levels"],
-        "contra": ["Ischaemic heart disease, peripheral arterial disease or cerebrovascular disease (including previous stroke or TIA)", "Heart failure NYHA II to IV", "Hypertension persistently above 140/90 mmHg", "Active peptic ulcer or GI bleeding; inflammatory bowel disease", "CrCl under 30 mL/min; severe hepatic dysfunction", "Pregnancy and breastfeeding", "Aspirin- or NSAID-induced asthma, urticaria or angioedema"],
-        "cautions": ["Cardiovascular risk factors (diabetes, smoking, high cholesterol)", "Dehydration", "Not FDA approved; doses follow the UK SmPC"],
+        "interactions": [
+            "With warfarin the INR may rise.",
+            "It weakens ACE inhibitors, ARBs and diuretics, and the kidney is at risk.",
+            "It raises lithium and methotrexate levels and makes them more toxic.",
+            "With low-dose aspirin GI complications are more frequent. Do not stop aspirin used for prevention.",
+            "Rifampicin lowers its level.",
+        ],
+        "contra": [
+            "Do not give it in ischaemic heart disease, peripheral arterial disease or cerebrovascular disease (including previous stroke or TIA).",
+            "Do not give it in heart failure NYHA II to IV.",
+            "Do not give it when blood pressure stays above 140/90 mmHg.",
+            "Do not give it in active peptic ulcer or GI bleeding, or in inflammatory bowel disease.",
+            "Do not give it when CrCl is under 30 mL/min or in severe hepatic dysfunction.",
+            "Do not give it in pregnancy or breastfeeding.",
+            "Do not give it if aspirin or an NSAID has caused asthma, urticaria or angioedema.",
+        ],
+        "cautions": [
+            "Take care in diabetes, smoking and high cholesterol, which raise the cardiovascular risk.",
+            "Take care in dehydration.",
+            "It is not FDA approved, and the doses here follow the UK label.",
+        ],
         "boxed": [],
-        "admin": ["Once daily, with or without food", "Use the lowest dose for the shortest time and review the need regularly"],
-        "monitor": ["Blood pressure within 2 weeks of starting and periodically", "Creatinine", "Cardiovascular risk factors"],
+        "admin": [
+            "Give it once daily, with or without food.",
+            "Use the lowest dose for the shortest time, and review the need regularly.",
+        ],
+        "monitor": [
+            "Check blood pressure within 2 weeks of starting and periodically.",
+            "Check creatinine.",
+            "Review cardiovascular risk factors.",
+        ],
         "refs": ["an_etoricoxib"],
     },
 
     "celecoxib": {
-        "summary": "Selective COX-2 inhibitor used as the NSAID part of multimodal analgesia after spine surgery and craniotomy, and for arthritis and acute pain. It does not affect platelets but carries the NSAID cardiovascular and GI boxed warnings.",
+        "summary": "Celecoxib is a selective COX-2 inhibitor. It is the NSAID part of combined pain relief after spine surgery and craniotomy, and it treats arthritis and acute pain. It does not affect platelets, but it carries the NSAID boxed warnings for the heart and gut.",
         "adult": [
             {"for": "Acute pain, including after spine surgery or craniotomy", "routes": [
                 {"route": "Oral", "lines": ["400 mg once, then a further 200 mg on the first day if needed", "Then 200 mg twice daily as needed", "PROSPECT lists a COX-2 inhibitor as an option with paracetamol after spine surgery and craniotomy"]},
@@ -264,28 +565,75 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Avoid in advanced renal disease unless the benefit outweighs the risk", "Correct dehydration first; monitor creatinine"],
-        "hepatic": ["Moderate impairment (Child-Pugh B): halve the daily dose", "Severe impairment: not recommended"],
-        "pregnancy": ["20 to 30 weeks: only if needed, lowest dose, shortest time", "Avoid from about 30 weeks"],
-        "lactation": ["Small amounts pass into milk; limited data show no infant harm"],
-        "moa": "Selectively inhibits COX-2, reducing inflammatory prostaglandins with less gastric injury and no platelet effect at usual doses. It is metabolised mainly by CYP2C9.",
+        "renal": [
+            "In advanced renal disease avoid it unless the benefit outweighs the risk.",
+            "Correct dehydration first, and monitor creatinine.",
+        ],
+        "hepatic": [
+            "In moderate impairment (Child-Pugh B) halve the daily dose.",
+            "It is not recommended in severe impairment.",
+        ],
+        "pregnancy": [
+            "From 20 to 30 weeks use it only if needed, at the lowest dose for the shortest time.",
+            "Avoid it from about 30 weeks.",
+        ],
+        "lactation": [
+            "Small amounts pass into milk. Limited data show no harm to the infant.",
+        ],
+        "moa": "It selectively inhibits COX-2, which reduces inflammatory prostaglandins. It injures the stomach less and does not affect platelets at usual doses. CYP2C9 metabolises most of it.",
         "adverse": {
-            "common": ["Gastrointestinal: dyspepsia, abdominal pain, diarrhoea", "Cardiovascular: hypertension, peripheral oedema", "Nervous system: headache, dizziness", "Skin: rash"],
-            "serious": ["Cardiovascular: myocardial infarction and stroke", "Gastrointestinal: ulceration and bleeding", "Renal: acute kidney injury", "Skin: Stevens-Johnson syndrome, DRESS", "Blood: disseminated intravascular coagulation in systemic-onset juvenile arthritis"],
+            "common": [
+                "Indigestion, abdominal pain and diarrhoea may occur.",
+                "Blood pressure may rise, and the ankles may swell.",
+                "Headache and dizziness may occur.",
+                "A rash may appear.",
+            ],
+            "serious": [
+                "Myocardial infarction and stroke can occur.",
+                "The gut can ulcerate and bleed.",
+                "Acute kidney injury can occur.",
+                "Severe skin reactions include Stevens-Johnson syndrome and DRESS.",
+                "In systemic-onset juvenile arthritis disseminated intravascular coagulation can occur.",
+            ],
         },
-        "interactions": ["Warfarin, antiplatelets, SSRIs and SNRIs: higher bleeding risk", "Fluconazole (CYP2C9 inhibitor): doubles levels; start at the lowest dose", "ACE inhibitors, ARBs, beta blockers and diuretics: weaker effect and renal risk", "Lithium: raised levels", "Methotrexate and ciclosporin: more toxicity", "Raises levels of CYP2D6 substrates (some antidepressants, metoprolol)"],
-        "contra": ["Hypersensitivity to celecoxib", "Allergic reactions to sulfonamides", "Asthma, urticaria or allergic reactions after aspirin or another NSAID", "Pain around CABG surgery"],
-        "cautions": ["CYP2C9 poor metabolisers: start at half the lowest dose", "Cardiovascular disease or risk factors", "Previous GI bleeding"],
-        "boxed": [_NSAID_BOX],
-        "admin": ["Take with or without food", "Use the lowest effective dose for the shortest time"],
-        "monitor": ["Blood pressure", "Creatinine", "Signs of GI bleeding"],
+        "interactions": [
+            "Warfarin, antiplatelets, SSRIs and SNRIs add to bleeding.",
+            "Fluconazole (CYP2C9 inhibitor) doubles its level, so start at the lowest dose.",
+            "It weakens ACE inhibitors, ARBs, beta blockers and diuretics, and the kidney is at risk.",
+            "It raises lithium levels.",
+            "It makes methotrexate and ciclosporin more toxic.",
+            "It raises levels of CYP2D6 substrates (some antidepressants, metoprolol).",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to celecoxib.",
+            "Do not give it after an allergic reaction to a sulfonamide.",
+            "Do not give it if aspirin or another NSAID has caused asthma, urticaria or an allergic reaction.",
+            "Do not give it for pain around CABG surgery.",
+        ],
+        "cautions": [
+            "In CYP2C9 poor metabolisers start at half the lowest dose.",
+            "Take care in cardiovascular disease or with its risk factors.",
+            "Take care after GI bleeding.",
+        ],
+        "boxed": [
+            "The US class warning is for serious cardiovascular thrombotic events (heart attack, stroke) and serious GI bleeding, ulceration and perforation. It is contraindicated for pain around CABG surgery.",
+        ],
+        "admin": [
+            "Take it with or without food.",
+            "Use the lowest effective dose for the shortest time.",
+        ],
+        "monitor": [
+            "Check blood pressure.",
+            "Check creatinine.",
+            "Look for signs of GI bleeding.",
+        ],
         "refs": ["an_celecoxib", "an_prospect_spine", "an_prospect_cranio", "ismp_lasa"],
         "check": ["Lactation line rests on the label summary and LactMed, which were not re-read in full for this page"],
     },
 
     # ------------------------------------------------------------------ local anaesthetics
     "lidocaine": {
-        "summary": "Intermediate-acting amide local anaesthetic used for scalp and pin-site infiltration, nerve blocks and epidurals. A separate IV product is an antiarrhythmic, and IV doses before intubation in head injury lack outcome evidence.",
+        "summary": "Lidocaine is an intermediate-acting amide local anaesthetic for scalp and pin-site infiltration, nerve blocks and epidurals. A separate IV product is an antiarrhythmic. IV doses before intubation in head injury have no evidence of better outcome.",
         "adult": [
             {"for": "Scalp block, pin-site and wound infiltration", "routes": [
                 {"route": "Infiltration", "lines": ["0.5 to 1% solution within the maximum dose", "Maximum 4.5 mg/kg plain (not over 300 mg) or 7 mg/kg with adrenaline (not over 500 mg)", "Add every site (scalp block, pins, wound) into one total"]},
@@ -310,27 +658,70 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Kinetics of lidocaine itself are unchanged", "Metabolites can accumulate with repeated doses or infusions"],
-        "hepatic": ["Half-life can double or more", "Moderate to severe impairment: reduce the dose and watch closely for toxicity"],
-        "pregnancy": ["Decades of use show no link with birth defects or miscarriage", "Neuraxial use can cause maternal hypotension; monitor the fetal heart"],
-        "lactation": ["Small amounts in milk and poor oral absorption by the infant; compatible with breastfeeding"],
-        "moa": "Blocks voltage-gated sodium channels from inside the nerve membrane, stopping impulse generation and conduction. Adding adrenaline slows absorption, prolongs the block and raises the safe maximum dose.",
+        "renal": [
+            "The kidney does not change the kinetics of lidocaine itself.",
+            "Metabolites can accumulate with repeated doses or infusions.",
+        ],
+        "hepatic": [
+            "Its half-life can double or more.",
+            "In moderate to severe impairment reduce the dose and watch closely for toxicity.",
+        ],
+        "pregnancy": [
+            "Decades of use show no link with birth defects or miscarriage.",
+            "Neuraxial use can cause hypotension in the mother, so monitor the fetal heart.",
+        ],
+        "lactation": [
+            "Small amounts enter milk, and the infant absorbs little by mouth. It is compatible with breastfeeding.",
+        ],
+        "moa": "It blocks voltage-gated sodium channels from inside the nerve membrane, so impulses cannot start or travel. Adding adrenaline slows its absorption, prolongs the block and raises the safe maximum dose.",
         "adverse": {
-            "common": ["Local: pain, bruising or swelling at the injection site", "Nervous system: transient perioral tingling, light-headedness at higher levels", "Cardiovascular: hypotension and bradycardia after neuraxial block"],
-            "serious": ["Local anaesthetic systemic toxicity: tinnitus, metallic taste, confusion, seizures, then bradycardia, arrhythmia and cardiac arrest", "Blood: methaemoglobinaemia", "Immune: allergic reactions (rare)", "Neuraxial: high or total spinal block after accidental intrathecal injection", "Joint: chondrolysis with intra-articular infusions (unapproved use)"],
+            "common": [
+                "The injection site may hurt, bruise or swell.",
+                "At higher levels tingling around the mouth and light-headedness may occur for a short time.",
+                "After a neuraxial block blood pressure and heart rate may fall.",
+            ],
+            "serious": [
+                "Local anaesthetic systemic toxicity causes tinnitus, a metallic taste, confusion and seizures. Bradycardia, arrhythmia and cardiac arrest can follow.",
+                "Methaemoglobinaemia can occur.",
+                "Allergic reactions are rare.",
+                "An accidental intrathecal injection can cause a high or total spinal block.",
+                "Infusions into a joint, which are not approved, can destroy cartilage.",
+            ],
         },
-        "interactions": ["Other local anaesthetics: toxicity is additive; count every source", "Beta blockers and cimetidine: reduce lidocaine clearance", "Class I antiarrhythmics: additive cardiac effects", "Drugs that cause methaemoglobinaemia (nitrates, dapsone, sulfonamides): higher risk"],
-        "contra": ["Hypersensitivity to amide local anaesthetics or other product components"],
-        "cautions": ["Heart block, severe bradycardia or shock", "Liver disease", "Adrenaline-containing solutions in end-artery sites (digits, penis) per local practice", "G6PD deficiency or methaemoglobinaemia risk"],
+        "interactions": [
+            "The toxicity of all local anaesthetics adds up, so count every source.",
+            "Beta blockers and cimetidine reduce its clearance.",
+            "Class I antiarrhythmics add to its effects on the heart.",
+            "Nitrates, dapsone and sulfonamides also cause methaemoglobinaemia and add to the risk.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to amide local anaesthetics or other parts of the product.",
+        ],
+        "cautions": [
+            "Take care in heart block, severe bradycardia or shock.",
+            "Take care in liver disease.",
+            "For the fingers, toes and penis follow local practice on solutions with adrenaline.",
+            "Take care in G6PD deficiency or a risk of methaemoglobinaemia.",
+        ],
         "boxed": [],
-        "admin": ["Calculate the maximum dose in mg before starting", "Aspirate before injecting and give in small increments", "Multi-dose vials (methylparaben) are not for epidural or caudal use; no formulation is for intrathecal use", "Solutions with adrenaline contain sodium metabisulfite", "Keep 20% lipid emulsion available: 1.5 mL/kg IV over 2 to 3 minutes, then 15 mL/kg/hour, for systemic toxicity"],
-        "monitor": ["Talk to the patient and watch for early CNS symptoms", "ECG, blood pressure and oxygen saturation with larger doses", "Block level and haemodynamics after neuraxial use"],
+        "admin": [
+            "Work out the maximum dose in mg before starting.",
+            "Aspirate before injecting, and give it in small increments.",
+            "Multi-dose vials (methylparaben) are not for epidural or caudal use. No formulation is for intrathecal use.",
+            "Solutions with adrenaline contain sodium metabisulfite.",
+            "Keep 20% lipid emulsion available. For systemic toxicity give 1.5 mL/kg IV over 2 to 3 minutes, then 15 mL/kg/hour.",
+        ],
+        "monitor": [
+            "Talk to the patient, and watch for early CNS symptoms.",
+            "With larger doses monitor the ECG, blood pressure and oxygen saturation.",
+            "After neuraxial use check the block level and haemodynamics.",
+        ],
         "refs": ["ga_xylocaine", "ga_aoa_last", "ga_asra_last", "ga_robinson2001", "va_aha_als2025", "d03_aha_pals2025"],
         "check": ["IV 1.5 mg/kg before laryngoscopy is common practice, not a labelled dose", "Adult ALS lidocaine dose of 1 to 1.5 mg/kg was not re-read in the 2025 AHA text"],
     },
 
     "bupivacaine": {
-        "summary": "Long-acting amide local anaesthetic for scalp blocks, infiltration, nerve blocks, epidurals and spinal anaesthesia. It is more cardiotoxic than lidocaine, and cardiac arrest from toxicity is hard to resuscitate.",
+        "summary": "Bupivacaine is a long-acting amide local anaesthetic for scalp blocks, infiltration, nerve blocks, epidurals and spinal anaesthesia. It is more toxic to the heart than lidocaine, and cardiac arrest from it is hard to resuscitate.",
         "adult": [
             {"for": "Scalp block and local infiltration", "routes": [
                 {"route": "Infiltration", "lines": ["0.25% solution: up to 175 mg plain or 225 mg with adrenaline"]},
@@ -350,27 +741,70 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "The US label does not recommend bupivacaine under 12 years; continuous infusions in children have caused seizures. Paediatric caudal and regional doses are specialist anaesthetic practice.",
-        "renal": ["Excreted by the kidney: toxicity risk may be higher; reduce repeat doses"],
-        "hepatic": ["Moderate to severe impairment: consider lower doses and closer monitoring, especially with repeat doses"],
-        "pregnancy": ["Obstetric epidural: use only 0.25% or 0.5%, in 3 to 5 mL increments, not more than 50 to 100 mg per dosing interval", "0.75% is not for obstetric anaesthesia; paracervical block is contraindicated"],
-        "lactation": ["Passes into milk in small amounts; use when clearly indicated; harm to the infant is unlikely"],
-        "moa": "Blocks voltage-gated sodium channels to stop nerve conduction, with a long sensory block. It binds cardiac sodium channels tightly and dissociates slowly, which explains its cardiotoxicity.",
+        "renal": [
+            "The kidney excretes it, so toxicity may be more likely. Reduce repeat doses.",
+        ],
+        "hepatic": [
+            "In moderate to severe impairment consider lower doses and closer monitoring, especially with repeat doses.",
+        ],
+        "pregnancy": [
+            "For an obstetric epidural use only 0.25% or 0.5%, in 3 to 5 mL increments, and not more than 50 to 100 mg per dosing interval.",
+            "The 0.75% strength is not for obstetric anaesthesia. Paracervical block is contraindicated.",
+        ],
+        "lactation": [
+            "Small amounts pass into milk. Use it when it is clearly indicated, because harm to the infant is unlikely.",
+        ],
+        "moa": "It blocks voltage-gated sodium channels and stops nerve conduction, with a long sensory block. It binds cardiac sodium channels tightly and leaves them slowly, which explains its toxicity to the heart.",
         "adverse": {
-            "common": ["Cardiovascular: hypotension and bradycardia after neuraxial block", "Gastrointestinal: nausea and vomiting", "Neuraxial: urinary retention, pruritus with added opioids"],
-            "serious": ["Cardiac: ventricular arrhythmia, profound hypotension and cardiac arrest resistant to resuscitation", "Nervous system: tinnitus, perioral numbness, agitation, seizures", "Neuraxial: high or total spinal block, nerve injury", "Blood: methaemoglobinaemia", "Joint: chondrolysis with intra-articular infusions"],
+            "common": [
+                "After a neuraxial block blood pressure and heart rate may fall.",
+                "Nausea and vomiting may occur.",
+                "After a neuraxial block urine may be retained, and an added opioid may cause itching.",
+            ],
+            "serious": [
+                "Ventricular arrhythmia, profound hypotension and cardiac arrest can occur and resist resuscitation.",
+                "Tinnitus, numbness around the mouth, agitation and seizures can occur.",
+                "A neuraxial block can rise too high or become total. A nerve can be injured.",
+                "Methaemoglobinaemia can occur.",
+                "Infusions into a joint can destroy cartilage.",
+            ],
         },
-        "interactions": ["Other local anaesthetics: additive toxicity", "Class III antiarrhythmics (amiodarone): additive cardiac effects", "Beta blockers: reduced clearance"],
-        "contra": ["Obstetric paracervical block", "IV regional anaesthesia (Bier block)", "Hypersensitivity to amide local anaesthetics", "0.75% for obstetric anaesthesia"],
-        "cautions": ["Heart block, cardiovascular disease", "Liver disease", "Hypovolaemia before neuraxial block"],
-        "boxed": ["Cardiac arrest with difficult resuscitation or death after epidural use in obstetrics, mostly with 0.75%; 0.75% is not recommended for obstetric anaesthesia"],
-        "admin": ["Aspirate, use an epidural test dose and inject slowly in increments", "Use preservative-free solutions for neuraxial use", "Plain and hyperbaric (heavy) spinal solutions are different products: check the label", "Label epidural lines and pumps; have lipid emulsion available (see lidocaine)"],
-        "monitor": ["ECG, blood pressure and oxygen saturation", "Early CNS symptoms of toxicity", "Block height and motor function after neuraxial use"],
+        "interactions": [
+            "Other local anaesthetics add to its toxicity.",
+            "Amiodarone and other class III antiarrhythmics add to its effects on the heart.",
+            "Beta blockers reduce its clearance.",
+        ],
+        "contra": [
+            "Do not give it for obstetric paracervical block.",
+            "Do not give it for IV regional anaesthesia (Bier block).",
+            "Do not give it after hypersensitivity to amide local anaesthetics.",
+            "Do not give the 0.75% strength for obstetric anaesthesia.",
+        ],
+        "cautions": [
+            "Take care in heart block and cardiovascular disease.",
+            "Take care in liver disease.",
+            "Correct hypovolaemia before a neuraxial block.",
+        ],
+        "boxed": [
+            "Cardiac arrest with difficult resuscitation or death has followed epidural use in obstetrics, mostly with 0.75%. The 0.75% strength is not recommended for obstetric anaesthesia.",
+        ],
+        "admin": [
+            "Aspirate, use a test dose for epidurals, and inject slowly in increments.",
+            "For neuraxial use give preservative-free solutions.",
+            "Plain and hyperbaric (heavy) spinal solutions are different products, so check the label.",
+            "Label epidural lines and pumps, and have lipid emulsion available (see lidocaine).",
+        ],
+        "monitor": [
+            "Monitor the ECG, blood pressure and oxygen saturation.",
+            "Watch for early CNS symptoms of toxicity.",
+            "After neuraxial use check block height and motor function.",
+        ],
         "refs": ["ga_marcaine", "ga_bupi_uk", "ga_aoa_last", "ga_asra_last", "ismp_high", "ismp_lasa"],
         "check": ["The spinal dose of 7.5 to 15 mg hyperbaric 0.5% rests on general practice; the hyperbaric product label was not read"],
     },
 
     "ropivacaine": {
-        "summary": "Long-acting amide local anaesthetic (pure S-enantiomer) for scalp blocks, nerve blocks, epidurals and long postoperative infusions. It is somewhat less cardiotoxic than bupivacaine, but toxicity still occurs.",
+        "summary": "Ropivacaine is a long-acting amide local anaesthetic (pure S-enantiomer) for scalp blocks, nerve blocks, epidurals and long infusions after surgery. It is somewhat less toxic to the heart than bupivacaine, but toxicity still occurs.",
         "adult": [
             {"for": "Scalp block, infiltration and field block", "routes": [
                 {"route": "Infiltration", "lines": ["5 mg/mL, 1 to 40 mL (5 to 200 mg), or 2 mg/mL, 1 to 100 mL (2 to 200 mg)"]},
@@ -387,21 +821,60 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "The US label says safety in children is not established. Paediatric caudal and epidural doses exist in some European labels but are specialist anaesthetic practice.",
-        "renal": ["Drug and metabolites are renally excreted: start at the low end and watch for toxicity"],
-        "hepatic": ["Metabolised in the liver: use cautiously, especially with repeat doses or infusions in severe liver disease"],
-        "pregnancy": ["Widely used for labour epidurals; local anaesthetics cross the placenta", "Watch for maternal hypotension; use left lateral tilt and fetal heart monitoring"],
-        "lactation": ["Low levels found in milk with no infant reactions; compatible with breastfeeding"],
-        "moa": "Blocks voltage-gated sodium channels in nerve membranes. As the pure S-enantiomer it has less cardiac sodium-channel affinity than bupivacaine, with a slightly greater separation between sensory and motor block.",
+        "renal": [
+            "The kidney excretes the drug and its metabolites, so start at the low end and watch for toxicity.",
+        ],
+        "hepatic": [
+            "The liver metabolises it. Use it cautiously, especially with repeat doses or infusions in severe liver disease.",
+        ],
+        "pregnancy": [
+            "It is widely used for labour epidurals. Local anaesthetics cross the placenta.",
+            "Watch for hypotension in the mother. Use left lateral tilt and monitor the fetal heart.",
+        ],
+        "lactation": [
+            "Low levels were found in milk with no reactions in infants, so it is compatible with breastfeeding.",
+        ],
+        "moa": "It blocks voltage-gated sodium channels in nerve membranes. As the pure S-enantiomer it binds cardiac sodium channels less than bupivacaine does. It also spares movement slightly more for the same sensory block.",
         "adverse": {
-            "common": ["Cardiovascular: hypotension, bradycardia", "Gastrointestinal: nausea, vomiting", "Nervous system: paraesthesia, headache", "Other: fever, urinary retention, back pain"],
-            "serious": ["Local anaesthetic systemic toxicity: seizures, arrhythmia and cardiac arrest after accidental intravascular injection", "Blood: methaemoglobinaemia", "Neuraxial: high block, nerve injury", "Joint: chondrolysis with intra-articular infusions"],
+            "common": [
+                "Blood pressure and heart rate may fall.",
+                "Nausea and vomiting may occur.",
+                "Tingling and headache may occur.",
+                "Fever, urinary retention and back pain may occur.",
+            ],
+            "serious": [
+                "If it enters a vessel by accident, local anaesthetic systemic toxicity can cause seizures, arrhythmia and cardiac arrest.",
+                "Methaemoglobinaemia can occur.",
+                "A neuraxial block can rise too high, or a nerve can be injured.",
+                "Infusions into a joint can destroy cartilage.",
+            ],
         },
-        "interactions": ["Fluvoxamine and other strong CYP1A2 inhibitors: clearance falls by up to 70%; avoid long infusions", "Other local anaesthetics: additive toxicity", "Class III antiarrhythmics (amiodarone): additive cardiac effects"],
-        "contra": ["Hypersensitivity to ropivacaine or other amide local anaesthetics", "IV regional anaesthesia (Bier block)"],
-        "cautions": ["Impaired cardiovascular function or heart block", "Severe liver disease", "Infusions longer than about 70 hours in debilitated patients"],
+        "interactions": [
+            "Fluvoxamine and other strong CYP1A2 inhibitors cut its clearance by up to 70%, so avoid long infusions.",
+            "Other local anaesthetics add to its toxicity.",
+            "Amiodarone and other class III antiarrhythmics add to its effects on the heart.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to ropivacaine or other amide local anaesthetics.",
+            "Do not give it for IV regional anaesthesia (Bier block).",
+        ],
+        "cautions": [
+            "Take care in impaired heart function or heart block.",
+            "Take care in severe liver disease.",
+            "Take care with infusions longer than about 70 hours in debilitated patients.",
+        ],
         "boxed": [],
-        "admin": ["Aspirate and inject in increments; use a test dose for epidurals", "Single-use, preservative-free: discard unused solution", "Label epidural lines and pumps clearly", "Have lipid emulsion available (see lidocaine)"],
-        "monitor": ["Blood pressure and heart rate", "Early signs of toxicity during and after large blocks", "Block level and motor function during epidural infusions"],
+        "admin": [
+            "Aspirate and inject it in increments, and use a test dose for epidurals.",
+            "It is single-use and preservative-free, so discard unused solution.",
+            "Label epidural lines and pumps clearly.",
+            "Have lipid emulsion available (see lidocaine).",
+        ],
+        "monitor": [
+            "Check blood pressure and heart rate.",
+            "During and after large blocks watch for early signs of toxicity.",
+            "During an epidural infusion check block level and motor function.",
+        ],
         "refs": ["ga_naropin", "ga_aoa_last", "ga_asra_last", "ismp_lasa", "ismp_high"],
     },
 
@@ -427,11 +900,22 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Usual dose; the kidney has a limited role", "Duration is more variable in renal failure (22 to 90 minutes)"],
-        "hepatic": ["Mainly cleared by the liver: duration can be about 1.5 times normal", "Ascites may need a larger initial dose for rapid sequence intubation"],
-        "pregnancy": ["Use it only if it is clearly needed", "The label does not recommend it for rapid sequence induction at caesarean section"],
-        "lactation": ["No human data; a quaternary drug, so oral absorption by the infant should be negligible"],
-        "moa": "Competes with acetylcholine at nicotinic receptors on the motor end plate, causing flaccid paralysis with no sedation or analgesia. Sugammadex encapsulates it; neostigmine reverses it once recovery has begun.",
+        "renal": [
+            "Use the usual dose, because the kidney has a limited role.",
+            "Its duration varies more in renal failure (22 to 90 minutes).",
+        ],
+        "hepatic": [
+            "The liver does most of the clearance, so it can last about 1.5 times as long.",
+            "In ascites a larger initial dose may be needed for rapid sequence intubation.",
+        ],
+        "pregnancy": [
+            "Use it only if it is clearly needed.",
+            "The label does not recommend it for rapid sequence induction at caesarean section.",
+        ],
+        "lactation": [
+            "There are no human data. It is a quaternary drug, so the infant should absorb a negligible amount by mouth.",
+        ],
+        "moa": "It competes with acetylcholine at nicotinic receptors on the motor end plate and causes flaccid paralysis, with no sedation or pain relief. Sugammadex encapsulates it. Neostigmine reverses it once recovery has begun.",
         "adverse": {
             "common": [
                 "The injection may hurt, or make the arm withdraw, before consciousness is lost.",
@@ -497,11 +981,20 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change, but avoid when potassium is already raised"],
-        "hepatic": ["Severe liver disease lowers plasma cholinesterase, so the block may last longer"],
-        "pregnancy": ["Commonly used for caesarean section", "Plasma cholinesterase falls by about 24% in pregnancy and after delivery, which can prolong apnoea"],
-        "lactation": ["No data; it is hydrolysed in seconds, so infant exposure is unlikely"],
-        "moa": "Acts like acetylcholine at the motor end plate, causing persistent depolarisation: fasciculations, then flaccid paralysis. Plasma cholinesterase breaks it down within minutes; anticholinesterases do not reverse it.",
+        "renal": [
+            "No dose change is needed, but avoid it when potassium is already raised.",
+        ],
+        "hepatic": [
+            "Severe liver disease lowers plasma cholinesterase, so the block may last longer.",
+        ],
+        "pregnancy": [
+            "It is commonly used for caesarean section.",
+            "Plasma cholinesterase falls by about 24% in pregnancy and after delivery, which can prolong apnoea.",
+        ],
+        "lactation": [
+            "There are no data. It is hydrolysed in seconds, so the infant is unlikely to be exposed.",
+        ],
+        "moa": "It acts like acetylcholine at the motor end plate and keeps it depolarised, which causes fasciculations and then flaccid paralysis. Plasma cholinesterase breaks it down within minutes. Anticholinesterases do not reverse it.",
         "adverse": {
             "common": [
                 "Muscle twitching is followed by muscle pain in the next days.",
@@ -536,7 +1029,9 @@ DETAIL = {
             "In myasthenia gravis a larger dose is needed, and a phase II block may follow.",
             "Take care with an open eye injury.",
         ],
-        "boxed": ["Hyperkalaemic rhabdomyolysis, ventricular arrhythmia, cardiac arrest and death in apparently healthy children, often with undiagnosed muscular dystrophy; reserve use in children for emergency airway control"],
+        "boxed": [
+            "Hyperkalaemic rhabdomyolysis, ventricular arrhythmia, cardiac arrest and death have occurred in apparently healthy children, often with undiagnosed muscular dystrophy. In children reserve it for emergency control of the airway.",
+        ],
         "admin": [
             "Give it as an undiluted IV bolus. Dilute it only for infusion, to 1 to 2 mg/mL.",
             "Store it in a refrigerator, as the label states.",
@@ -553,7 +1048,7 @@ DETAIL = {
     },
 
     "vecuronium": {
-        "summary": "Intermediate-acting aminosteroid neuromuscular blocker with almost no histamine release or cardiovascular effect. It is supplied as a powder, and its active metabolite can accumulate during long ICU infusions.",
+        "summary": "Vecuronium is an intermediate-acting aminosteroid neuromuscular blocker with almost no histamine release or effect on the circulation. It is supplied as a powder. Its active metabolite can accumulate during long ICU infusions.",
         "adult": [
             {"for": "Intubation", "routes": [
                 {"route": "IV bolus", "lines": ["0.08 to 0.1 mg/kg; intubating conditions in about 2.5 to 3 minutes", "After suxamethonium: 0.04 to 0.06 mg/kg"]},
@@ -569,26 +1064,67 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Well tolerated in patients prepared by dialysis", "Anephric patients in emergencies: consider a lower first dose", "The active metabolite accumulates with long ICU infusions in kidney failure"],
-        "hepatic": ["Cirrhosis or cholestasis prolongs recovery, which may double; no specific dose guidance"],
-        "pregnancy": ["Use it only if it is clearly needed", "At caesarean after suxamethonium, 0.04 to 0.08 mg/kg was used with good Apgar scores", "Magnesium for eclampsia enhances the block"],
+        "renal": [
+            "Patients prepared by dialysis tolerate it well.",
+            "In an emergency consider a lower first dose for a patient without kidneys.",
+            "Its active metabolite accumulates during long ICU infusions in kidney failure.",
+        ],
+        "hepatic": [
+            "Cirrhosis or cholestasis can double the recovery time. There is no specific dose guidance.",
+        ],
+        "pregnancy": [
+            "Use it only if it is clearly needed.",
+            "At caesarean section 0.04 to 0.08 mg/kg after suxamethonium was used with good Apgar scores.",
+            "Magnesium for eclampsia strengthens the block.",
+        ],
         "lactation": ["It is not known whether it enters milk, so use it with caution"],
-        "moa": "Competitive nicotinic antagonist at the motor end plate, with intermediate duration and minimal histamine release. Its 3-desacetyl metabolite is about half as potent and is renally excreted.",
+        "moa": "It competes with acetylcholine at nicotinic receptors on the motor end plate. It has an intermediate duration and releases very little histamine. Its 3-desacetyl metabolite is about half as potent and is excreted by the kidney.",
         "adverse": {
-            "common": ["Usually haemodynamically neutral", "Residual weakness after surgery if not fully reversed"],
-            "serious": ["Long ICU use: prolonged paralysis, muscle weakness and atrophy", "Immune: anaphylaxis", "Residual paralysis and respiratory compromise", "Awareness if sedation is inadequate"],
+            "common": [
+                "It usually has no effect on the circulation.",
+                "Weakness can remain after surgery if it is not fully reversed.",
+            ],
+            "serious": [
+                "Long use in the ICU can cause prolonged paralysis, muscle weakness and atrophy.",
+                "Anaphylaxis can occur.",
+                "Paralysis can remain and compromise breathing.",
+                "The patient may be aware if sedation is inadequate.",
+            ],
         },
-        "interactions": ["Aminoglycosides, tetracyclines, polymyxins and colistin: prolonged block", "Magnesium salts: enhanced block", "Volatile anaesthetics: enhanced block", "Chronic phenytoin or carbamazepine: likely shorter block; monitor with a nerve stimulator", "Do not mix with alkaline solutions such as thiopental"],
-        "contra": ["Hypersensitivity to vecuronium or bromide", "No means to ventilate and secure the airway"],
-        "cautions": ["Myasthenia gravis and Lambert-Eaton syndrome: profound effect from small doses", "Liver disease", "Severe obesity: airway and ventilation difficulty", "Stop before clinical brain death testing (Society of Critical Care Medicine)"],
+        "interactions": [
+            "Aminoglycosides, tetracyclines, polymyxins and colistin prolong the block.",
+            "Magnesium salts strengthen the block.",
+            "Volatile anaesthetics strengthen the block.",
+            "Long-term phenytoin or carbamazepine is likely to shorten the block. Monitor with a nerve stimulator.",
+            "Do not mix it with alkaline solutions such as thiopental.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to vecuronium or bromide.",
+            "Do not give it without the means to ventilate and secure the airway.",
+        ],
+        "cautions": [
+            "Small doses have a profound effect in myasthenia gravis and Lambert-Eaton syndrome.",
+            "Take care in liver disease.",
+            "In severe obesity the airway and ventilation may be difficult.",
+            "Stop it before clinical brain death testing, as the Society of Critical Care Medicine advises.",
+        ],
         "boxed": [],
-        "admin": ["Reconstitute the powder to 1 mg/mL with sterile water; use within 24 hours (refrigerated)", "Vials reconstituted with bacteriostatic water contain benzyl alcohol and are not for newborns", "Do not give in the same line as alkaline drugs", "Store segregated with a paralysing agent warning label"],
-        "monitor": ["Train-of-four", "Depth of sedation", "Kidney and liver function with long infusions"],
+        "admin": [
+            "Reconstitute the powder to 1 mg/mL with sterile water, keep it refrigerated and use it within 24 hours.",
+            "Vials reconstituted with bacteriostatic water contain benzyl alcohol and are not for newborns.",
+            "Do not give it in the same line as alkaline drugs.",
+            "Store it apart from other drugs, with a warning label for a paralysing agent.",
+        ],
+        "monitor": [
+            "Monitor with train-of-four.",
+            "Check the depth of sedation.",
+            "Check kidney and liver function during long infusions.",
+        ],
         "refs": ["nmb_vec", "nmb_roc", "nmb_cis", "nmb_sccm", "nmb_ismp_tmsbp", "ismp_high"],
     },
 
     "atracurium": {
-        "summary": "Intermediate-acting benzylisoquinolinium neuromuscular blocker cleared by Hofmann elimination and ester hydrolysis, so its action does not depend on kidney or liver function. It releases histamine at larger or faster doses.",
+        "summary": "Atracurium is an intermediate-acting neuromuscular blocker. Hofmann elimination and ester hydrolysis clear it, so its action does not depend on the kidney or liver. It releases histamine at larger or faster doses.",
         "adult": [
             {"for": "Intubation", "routes": [
                 {"route": "IV bolus", "lines": ["0.4 to 0.5 mg/kg", "Cardiovascular disease or histamine-release risk: 0.3 to 0.4 mg/kg slowly or in divided doses over 1 minute", "After suxamethonium: 0.3 to 0.4 mg/kg"]},
@@ -604,26 +1140,66 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change; duration does not depend on kidney function", "Laudanosine accumulates more with long infusions in kidney failure"],
-        "hepatic": ["No dose change; elimination does not rely on the liver", "Laudanosine levels are higher in liver failure with long infusions"],
-        "pregnancy": ["Use it only if the benefit justifies the risk", "At caesarean 0.3 mg/kg caused no harm to neonates; small amounts cross the placenta", "Magnesium sulfate may make reversal harder"],
+        "renal": [
+            "No dose change is needed, because its duration does not depend on kidney function.",
+            "Laudanosine accumulates more with long infusions in kidney failure.",
+        ],
+        "hepatic": [
+            "No dose change is needed, because its elimination does not rely on the liver.",
+            "Laudanosine levels are higher with long infusions in liver failure.",
+        ],
+        "pregnancy": [
+            "Use it only if the benefit justifies the risk.",
+            "At caesarean section 0.3 mg/kg caused no harm to newborns, though small amounts cross the placenta.",
+            "Magnesium sulfate may make reversal harder.",
+        ],
         "lactation": ["It is not known whether it enters milk, so use it with caution"],
-        "moa": "Competitive nicotinic antagonist at the motor end plate. It breaks down spontaneously at body pH and temperature (Hofmann elimination) and by ester hydrolysis, producing laudanosine.",
+        "moa": "It competes with acetylcholine at nicotinic receptors on the motor end plate. It breaks down by itself at body pH and temperature (Hofmann elimination) and by ester hydrolysis, which produces laudanosine.",
         "adverse": {
-            "common": ["Histamine release: flushing, mild hypotension and tachycardia", "Skin: erythema or wheals along the vein"],
-            "serious": ["Respiratory: bronchospasm", "Immune: anaphylaxis", "Residual paralysis", "Long ICU use: residual weakness (class effect)"],
+            "common": [
+                "Histamine release causes flushing, mild hypotension and tachycardia.",
+                "The skin may redden or wheal along the vein.",
+            ],
+            "serious": [
+                "Bronchospasm can occur.",
+                "Anaphylaxis can occur.",
+                "Paralysis can remain after surgery.",
+                "Long use in the ICU can leave weakness, as with all these drugs.",
+            ],
         },
-        "interactions": ["Aminoglycosides, polymyxins, lithium, magnesium, procainamide and quinidine: enhanced block", "Volatile anaesthetics: enhanced block", "Chronic phenytoin or carbamazepine: may raise dose needs; monitor with a nerve stimulator"],
-        "contra": ["Hypersensitivity to atracurium", "Benzyl alcohol hypersensitivity (multiple-dose vials)"],
-        "cautions": ["Asthma or history of histamine-related reactions: give slowly", "Myasthenia gravis: profound effect; use small doses", "Burns: resistance", "Hypothermia or acidosis slows Hofmann elimination"],
+        "interactions": [
+            "Aminoglycosides, polymyxins, lithium, magnesium, procainamide and quinidine strengthen the block.",
+            "Volatile anaesthetics strengthen the block.",
+            "Long-term phenytoin or carbamazepine may raise the dose needed. Monitor with a nerve stimulator.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to atracurium.",
+            "Do not use multiple-dose vials in benzyl alcohol hypersensitivity.",
+        ],
+        "cautions": [
+            "Give it slowly in asthma or after a previous histamine reaction.",
+            "In myasthenia gravis its effect is profound, so use small doses.",
+            "Patients with burns resist it.",
+            "Hypothermia or acidosis slows Hofmann elimination.",
+        ],
         "boxed": [],
-        "admin": ["IV only; never IM; give after loss of consciousness", "Dilute infusions in 0.9% sodium chloride or 5% glucose, not Hartmann's; use within 24 hours", "Do not mix with alkaline drugs such as thiopental", "Store at 2 to 8 C; once at room temperature, use within 14 days", "Multiple-dose vials contain benzyl alcohol: avoid in neonates"],
-        "monitor": ["Train-of-four", "Blood pressure and heart rate after the bolus", "Depth of sedation"],
+        "admin": [
+            "Give it IV only, never IM, and only after the patient has lost consciousness.",
+            "Dilute an infusion in 0.9% sodium chloride or 5% glucose, not Hartmann's, and use it within 24 hours.",
+            "Do not mix it with alkaline drugs such as thiopental.",
+            "Store it at 2 to 8 C. Once at room temperature, use it within 14 days.",
+            "Multiple-dose vials contain benzyl alcohol, so avoid them in neonates.",
+        ],
+        "monitor": [
+            "Monitor with train-of-four.",
+            "Check blood pressure and heart rate after the bolus.",
+            "Check the depth of sedation.",
+        ],
         "refs": ["nmb_atr", "nmb_cis", "nmb_sccm", "ismp_high"],
     },
 
     "cisatracurium": {
-        "summary": "Benzylisoquinolinium neuromuscular blocker, a purified isomer of atracurium, with organ-independent elimination and little histamine release. It is the usual choice for sustained paralysis in the ICU, including raised ICP and severe ARDS.",
+        "summary": "Cisatracurium is a purified isomer of atracurium. It is cleared without the kidney or liver and releases little histamine. It is the usual choice for sustained paralysis in the ICU, including in raised ICP and severe ARDS.",
         "adult": [
             {"for": "Intubation and maintenance in theatre", "routes": [
                 {"route": "IV bolus", "lines": ["Intubation 0.15 to 0.2 mg/kg", "Maintenance 0.03 mg/kg, first about 40 to 50 minutes after 0.15 mg/kg"]},
@@ -643,21 +1219,64 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Usual dose; in end-stage kidney disease onset is about 1 minute slower, so allow an extra minute before intubation", "Laudanosine may accumulate with long infusions"],
-        "hepatic": ["No dose change; recovery is not altered", "Laudanosine may accumulate with long infusions"],
-        "pregnancy": ["No clinical trial data; no fetal harm in animals", "Prefer benzyl alcohol-free vials", "Magnesium enhances the block"],
-        "lactation": ["No data; prefer benzyl alcohol-free vials"],
-        "moa": "Competitive nicotinic antagonist at the motor end plate. It degrades by Hofmann elimination at body pH and temperature, forming laudanosine, so clearance is largely independent of kidney and liver function.",
+        "renal": [
+            "Use the usual dose. In end-stage kidney disease the onset is about 1 minute slower, so allow an extra minute before intubation.",
+            "Laudanosine may accumulate with long infusions.",
+        ],
+        "hepatic": [
+            "No dose change is needed, and recovery is not altered.",
+            "Laudanosine may accumulate with long infusions.",
+        ],
+        "pregnancy": [
+            "There are no clinical trial data, and it caused no fetal harm in animals.",
+            "Prefer vials without benzyl alcohol.",
+            "Magnesium strengthens the block.",
+        ],
+        "lactation": [
+            "There are no data. Prefer vials without benzyl alcohol.",
+        ],
+        "moa": "It competes with acetylcholine at nicotinic receptors on the motor end plate. It breaks down by Hofmann elimination at body pH and temperature, forming laudanosine, so its clearance hardly depends on the kidney or liver.",
         "adverse": {
-            "common": ["Cardiovascular: bradycardia and hypotension (uncommon)", "Skin: flushing or rash (uncommon)"],
-            "serious": ["Long ICU use: prolonged block, weakness and myopathy", "Immune: anaphylaxis", "Respiratory: bronchospasm (rare)", "Awareness if sedation is inadequate"],
+            "common": [
+                "Bradycardia and hypotension are uncommon.",
+                "Flushing or rash is uncommon.",
+            ],
+            "serious": [
+                "Long use in the ICU can cause a prolonged block, weakness and myopathy.",
+                "Anaphylaxis can occur.",
+                "Bronchospasm is rare.",
+                "The patient may be aware if sedation is inadequate.",
+            ],
         },
-        "interactions": ["Chronic phenytoin or carbamazepine: shorter block and higher infusion needs", "Volatile anaesthetics, aminoglycosides, magnesium, lithium, local anaesthetics, procainamide and quinidine: prolonged block", "Suxamethonium given first: faster onset, same duration"],
-        "contra": ["Hypersensitivity to cisatracurium", "Multiple-dose vials with benzyl alcohol: neonates and low-birth-weight infants"],
-        "cautions": ["Hemiparesis or paraparesis: resistance in affected limbs; monitor a non-paretic limb (stroke, spinal cord injury)", "Burns: resistance", "Paralysis hides seizures and the neurological examination", "Stop before clinical brain death testing (Society of Critical Care Medicine)"],
+        "interactions": [
+            "Long-term phenytoin or carbamazepine shortens the block and raises the infusion rate needed.",
+            "Volatile anaesthetics, aminoglycosides, magnesium, lithium, local anaesthetics, procainamide and quinidine prolong the block.",
+            "After suxamethonium its onset is faster and its duration is the same.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to cisatracurium.",
+            "Do not give multiple-dose vials with benzyl alcohol to neonates and low-birth-weight infants.",
+        ],
+        "cautions": [
+            "After stroke or spinal cord injury the weak limbs resist it, so monitor a limb that is not weak.",
+            "Patients with burns resist it.",
+            "Paralysis hides seizures and the neurological examination.",
+            "Stop it before clinical brain death testing, as the Society of Critical Care Medicine advises.",
+        ],
         "boxed": [],
-        "admin": ["IV only", "Do not dilute in plain Hartmann's; not compatible at the Y-site with propofol or ketorolac or with alkaline drugs", "Store at 2 to 8 C; once at room temperature, use within 21 days", "Multiple-dose vials contain benzyl alcohol", "Store segregated with a paralysing agent warning label"],
-        "monitor": ["Train-of-four with clinical assessment (Society of Critical Care Medicine)", "Deep sedation and analgesia before and during paralysis", "Eye care: lubrication and lid closure", "Pressure areas and DVT prophylaxis"],
+        "admin": [
+            "Give it IV only.",
+            "Do not dilute it in plain Hartmann's. At the Y-site it is not compatible with propofol, ketorolac or alkaline drugs.",
+            "Store it at 2 to 8 C. Once at room temperature, use it within 21 days.",
+            "Multiple-dose vials contain benzyl alcohol.",
+            "Store it apart from other drugs, with a warning label for a paralysing agent.",
+        ],
+        "monitor": [
+            "Use train-of-four together with clinical assessment, as the Society of Critical Care Medicine advises.",
+            "Give deep sedation and analgesia before and during paralysis.",
+            "Protect the eyes with lubrication and lid closure.",
+            "Care for pressure areas and give DVT prophylaxis.",
+        ],
         "refs": ["nmb_cis", "nmb_sccm", "nmb_ismp_tmsbp", "ismp_high"],
     },
 
@@ -680,11 +1299,21 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Mild or moderate impairment (CrCl 30 to 80 mL/min): no change", "CrCl under 30 mL/min, including dialysis: not recommended", "High-flux haemodialysis removes about 70%"],
-        "hepatic": ["Not metabolised by the liver; use caution with coagulopathy or severe oedema"],
-        "pregnancy": ["No human trial data; animal studies show no malformations at clinical doses"],
-        "lactation": ["No human data; poor oral absorption is expected; weigh benefit"],
-        "moa": "Its cyclodextrin ring encapsulates rocuronium or vecuronium in plasma in a tight 1:1 complex. Free drug moves away from the end plate into plasma, and the complex is excreted by the kidney.",
+        "renal": [
+            "Mild or moderate impairment (CrCl 30 to 80 mL/min): no change",
+            "CrCl under 30 mL/min, including dialysis: not recommended",
+            "High-flux haemodialysis removes about 70% of it.",
+        ],
+        "hepatic": [
+            "The liver does not metabolise it. Use caution in coagulopathy or severe oedema.",
+        ],
+        "pregnancy": [
+            "There are no human trial data. Animal studies show no malformations at clinical doses.",
+        ],
+        "lactation": [
+            "There are no human data. The infant should absorb little by mouth, so weigh the benefit.",
+        ],
+        "moa": "Its cyclodextrin ring encapsulates rocuronium or vecuronium in plasma in a tight 1:1 complex. Free drug then moves away from the end plate into plasma, and the kidney excretes the complex.",
         "adverse": {
             "common": [
                 "Nausea, vomiting and headache are common.",
@@ -727,7 +1356,7 @@ DETAIL = {
     },
 
     "neostigmine": {
-        "summary": "Anticholinesterase used to reverse non-depolarising block once recovery has started, always with glycopyrronium or atropine. It is also used parenterally in myasthenia gravis when oral pyridostigmine cannot be given.",
+        "summary": "Neostigmine is an anticholinesterase that reverses non-depolarising block once recovery has started. Always give it with glycopyrronium or atropine. It is also given by injection in myasthenia gravis when oral pyridostigmine cannot be used.",
         "adult": [
             {"for": "Reversal of non-depolarising neuromuscular block", "routes": [
                 {"route": "IV over at least 1 minute", "lines": ["0.03 to 0.07 mg/kg, maximum 0.07 mg/kg or 5 mg, whichever is less", "Use 0.03 mg/kg for shorter-acting blockers or when the second twitch is present; 0.07 mg/kg for weaker recovery", "Give only once the first twitch is at least 10% of baseline", "UK label: 2.5 mg, maximum 5 mg per dose"]},
@@ -742,27 +1371,65 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change, but half-life is longer in kidney failure", "Watch that the neuromuscular block does not outlast the reversal"],
-        "hepatic": ["No dose change; block from liver-cleared relaxants may outlast reversal"],
-        "pregnancy": ["No drug-related risk identified; data come mostly from caesarean and labour"],
-        "lactation": ["Not enough data; weigh benefit"],
-        "moa": "Inhibits acetylcholinesterase, so more acetylcholine reaches the end plate to compete with the relaxant. Muscarinic effects (bradycardia, secretions, gut activity) need an anticholinergic.",
+        "renal": [
+            "No dose change is needed, but its half-life is longer in kidney failure.",
+            "Make sure that the block does not outlast the reversal.",
+        ],
+        "hepatic": [
+            "No dose change is needed. The block from relaxants cleared by the liver may outlast the reversal.",
+        ],
+        "pregnancy": [
+            "No drug-related risk has been identified. The data come mostly from caesarean section and labour.",
+        ],
+        "lactation": [
+            "There are not enough data, so weigh the benefit.",
+        ],
+        "moa": "It inhibits acetylcholinesterase, so more acetylcholine reaches the end plate to compete with the relaxant. It also causes muscarinic effects (bradycardia, secretions and gut activity), which need an anticholinergic.",
         "adverse": {
-            "common": ["Cardiovascular: bradycardia", "Gastrointestinal: nausea, vomiting, abdominal cramps, increased bowel activity", "Secretions: salivation, sweating"],
-            "serious": ["Cardiac: heart block and asystole, especially without an anticholinergic", "Respiratory: bronchospasm and excess secretions", "Neuromuscular: weakness when given with little block left; cholinergic crisis in overdose", "Immune: hypersensitivity"],
+            "common": [
+                "Bradycardia is common.",
+                "Nausea, vomiting, abdominal cramps and an active bowel may occur.",
+                "Salivation and sweating increase.",
+            ],
+            "serious": [
+                "Heart block and asystole can occur, especially without an anticholinergic.",
+                "Bronchospasm and excess secretions can occur.",
+                "It can cause weakness when little block remains. An overdose can cause a cholinergic crisis.",
+                "Hypersensitivity can occur.",
+            ],
         },
-        "interactions": ["Suxamethonium: does not reverse it and prolongs phase I block", "Glycopyrronium or atropine: give before or with neostigmine", "Aminoglycosides and other drugs with neuromuscular blocking effect: weaker reversal"],
-        "contra": ["Hypersensitivity to neostigmine", "Peritonitis or mechanical obstruction of the bowel or urinary tract"],
-        "cautions": ["Asthma, bradycardia, recent coronary event, arrhythmia", "Epilepsy and parkinsonism", "Deep block with no twitches: will not reverse; use sugammadex for rocuronium or vecuronium", "In myasthenia, distinguish cholinergic from myasthenic crisis"],
+        "interactions": [
+            "It does not reverse suxamethonium, and prolongs its phase I block.",
+            "Give glycopyrronium or atropine before it or with it.",
+            "Aminoglycosides and other drugs that block the neuromuscular junction weaken the reversal.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to neostigmine.",
+            "Do not give it in peritonitis or mechanical obstruction of the bowel or urinary tract.",
+        ],
+        "cautions": [
+            "Take care in asthma, bradycardia, arrhythmia and after a recent coronary event.",
+            "Take care in epilepsy and parkinsonism.",
+            "It will not reverse a deep block with no twitches. Use sugammadex for rocuronium or vecuronium.",
+            "In myasthenia gravis tell a cholinergic crisis from a myasthenic one.",
+        ],
         "boxed": [],
-        "admin": ["IV slowly over at least 1 minute", "Give glycopyrronium 0.2 mg per 1 mg neostigmine, at the same time or just before; give the anticholinergic first if bradycardic", "Check the ampoule strength: concentrations differ between products"],
-        "monitor": ["Heart rate and ECG", "Train-of-four ratio of 0.9 or more before extubation", "Breathing in recovery"],
+        "admin": [
+            "Give it IV slowly, over at least 1 minute.",
+            "Give glycopyrronium 0.2 mg for each 1 mg of neostigmine, at the same time or just before. Give the anticholinergic first if the patient is bradycardic.",
+            "Check the strength of the ampoule, because concentrations differ between products.",
+        ],
+        "monitor": [
+            "Watch heart rate and ECG.",
+            "Confirm a train-of-four ratio of 0.9 or more before extubation.",
+            "Watch breathing in recovery.",
+        ],
         "refs": ["nmb_neo_us", "nmb_neo_uk", "nmb_glyco"],
         "check": ["The 0.9 train-of-four ratio target is consensus practice, not stated on this label"],
     },
 
     "glycopyrrolate": {
-        "summary": "Quaternary antimuscarinic given with neostigmine to block its muscarinic effects, and used to treat intraoperative bradycardia and dry secretions. It does not cross the blood-brain barrier, so central effects are few.",
+        "summary": "Glycopyrronium is an antimuscarinic given with neostigmine to block its muscarinic effects. It is also used to treat bradycardia during surgery and to dry secretions. It does not cross the blood-brain barrier, so its central effects are few.",
         "adult": [
             {"for": "With neostigmine for reversal", "routes": [
                 {"route": "IV", "lines": ["0.2 mg for each 1 mg of neostigmine, given at the same time"]},
@@ -784,21 +1451,58 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Elimination falls in kidney failure (half-life about 47 minutes versus 19); a lower dose may be needed"],
-        "hepatic": ["No specific advice in the label"],
-        "pregnancy": ["Caesarean data show no harm to mother or baby; little crosses the placenta"],
-        "lactation": ["No data; it may reduce milk supply"],
-        "moa": "Competitively blocks muscarinic receptors, raising heart rate and drying secretions. Being a quaternary amine, it hardly crosses the blood-brain barrier or placenta.",
+        "renal": [
+            "Elimination falls in kidney failure, where the half-life is about 47 minutes against 19. A lower dose may be needed.",
+        ],
+        "hepatic": [
+            "The label gives no specific advice.",
+        ],
+        "pregnancy": [
+            "Data from caesarean section show no harm to mother or baby, and little crosses the placenta.",
+        ],
+        "lactation": [
+            "There are no data. It may reduce the milk supply.",
+        ],
+        "moa": "It competitively blocks muscarinic receptors, which raises heart rate and dries secretions. It is a quaternary amine, so it hardly crosses the blood-brain barrier or placenta.",
         "adverse": {
-            "common": ["Cardiovascular: tachycardia", "Anticholinergic: dry mouth, urinary retention, constipation", "Eye: blurred vision", "Skin: reduced sweating"],
-            "serious": ["Eye: acute angle-closure glaucoma", "Heat illness from reduced sweating", "Cardiac: arrhythmia", "Immune: hypersensitivity"],
+            "common": [
+                "Tachycardia is common.",
+                "Dry mouth, urinary retention and constipation may occur.",
+                "Vision may blur.",
+                "Sweating is reduced.",
+            ],
+            "serious": [
+                "Acute angle-closure glaucoma can occur.",
+                "Reduced sweating can lead to heat illness.",
+                "Arrhythmia can occur.",
+                "Hypersensitivity can occur.",
+            ],
         },
-        "interactions": ["Other anticholinergics (phenothiazines, antiparkinson drugs, tricyclic antidepressants): additive effects", "Solid oral potassium chloride: slower gut transit may worsen gut injury"],
-        "contra": ["Hypersensitivity to glycopyrronium", "For repeated use: glaucoma, obstructive uropathy, bowel obstruction or paralytic ileus, myasthenia gravis, severe ulcerative colitis or toxic megacolon, unstable cardiovascular state in acute bleeding"],
-        "cautions": ["Fever or hot environments", "Tachyarrhythmia, heart failure, thyrotoxicosis", "Older men with prostate enlargement"],
+        "interactions": [
+            "Other anticholinergic drugs add to its effects. They include phenothiazines, antiparkinson drugs and tricyclic antidepressants.",
+            "Solid oral potassium chloride stays longer in a slowed gut and may injure it more.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to glycopyrronium.",
+            "Do not use it repeatedly in glaucoma, obstructive uropathy, bowel obstruction or paralytic ileus, myasthenia gravis, severe ulcerative colitis or toxic megacolon, or an unstable circulation in acute bleeding.",
+        ],
+        "cautions": [
+            "Take care in fever and hot environments.",
+            "Take care in tachyarrhythmia, heart failure and thyrotoxicosis.",
+            "Take care in older men with an enlarged prostate.",
+        ],
         "boxed": [],
-        "admin": ["Give IM or IV undiluted, or through a running saline line", "Compatible in the same syringe with neostigmine", "Not compatible with Hartmann's or with alkaline drugs (thiopental, sodium bicarbonate, diazepam, dexamethasone)", "Vials with benzyl alcohol are not for newborns"],
-        "monitor": ["Heart rate", "Urine output and bladder", "Bowel function with oral use"],
+        "admin": [
+            "Give it IM or IV undiluted, or through a running saline line.",
+            "It can share a syringe with neostigmine.",
+            "It is not compatible with Hartmann's or with alkaline drugs such as thiopental, sodium bicarbonate, diazepam and dexamethasone.",
+            "Vials with benzyl alcohol are not for newborns.",
+        ],
+        "monitor": [
+            "Check heart rate.",
+            "Check urine output and the bladder.",
+            "Ask about the bowels during oral use.",
+        ],
         "refs": ["nmb_glyco", "nmb_glyco_oral", "nmb_neo_us", "ismp_lasa"],
     },
 
@@ -823,9 +1527,14 @@ DETAIL = {
         "paeds_note": "Labels do not establish paediatric dosing. Weight-based infusions in paediatric shock follow PICU protocols and specialist advice.",
         "renal": ["The label gives no dose change, so titrate to effect"],
         "hepatic": ["The label gives no dose change, so titrate to effect"],
-        "pregnancy": ["Limited data show no rise in birth defects or adverse outcomes", "Do not withhold it in life-threatening hypotension because of fetal concerns"],
-        "lactation": ["No data; short half-life and poor oral absorption mean infant exposure is not expected"],
-        "moa": "Stimulates alpha-1 receptors, causing strong arterial and venous constriction that raises MAP, with moderate beta-1 stimulation that supports contractility. Reflex vagal slowing usually offsets any rise in heart rate.",
+        "pregnancy": [
+            "Limited data show no rise in birth defects or adverse outcomes.",
+            "Do not withhold it in life-threatening hypotension because of concern for the fetus.",
+        ],
+        "lactation": [
+            "There are no data. Its half-life is short and it is poorly absorbed by mouth, so the infant is not expected to be exposed.",
+        ],
+        "moa": "It stimulates alpha-1 receptors, which strongly constricts arteries and veins and raises MAP. It moderately stimulates beta-1 receptors, which supports contractility. Reflex vagal slowing usually offsets any rise in heart rate.",
         "adverse": {
             "common": [
                 "Hypertension with a reflex slowing of the heart may occur.",
@@ -872,7 +1581,7 @@ DETAIL = {
     },
 
     "adrenaline": {
-        "summary": "Catecholamine with alpha and beta effects: the first drug in anaphylaxis (IM) and in cardiac arrest (IV), and an infusion for refractory septic shock or low output. Strength is now labelled in mg/mL, not as a ratio.",
+        "summary": "Adrenaline is a catecholamine with alpha and beta effects. It is the first drug in anaphylaxis (IM) and in cardiac arrest (IV), and is infused for refractory septic shock or low output. Its strength is now labelled in mg/mL, not as a ratio.",
         "adult": [
             {"for": "Anaphylaxis", "routes": [
                 {"route": "IM, 1 mg/mL, anterolateral thigh", "lines": ["0.5 mg (0.5 mL); repeat after 5 minutes if airway, breathing or circulation problems persist (Resuscitation Council UK 2021)", "US label: 0.3 to 0.5 mg, maximum 0.5 mg per injection, every 5 to 10 minutes"]},
@@ -898,27 +1607,68 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Septic shock infusion dosing in children is not established in the label; follow PICU protocols.",
-        "renal": ["IV infusion can briefly constrict renal vessels and reduce urine output; no dose change"],
-        "hepatic": ["No label guidance; cleared mainly by the liver and other tissues"],
-        "pregnancy": ["Use as usual for anaphylaxis and septic shock; do not withhold", "Avoid in the second stage of labour and in obstetrics when blood pressure is above 130/80 mmHg"],
-        "lactation": ["Very low infant exposure expected (poor oral absorption, short half-life); use normally"],
-        "moa": "Stimulates beta-1 (more contractility and rate), beta-2 (bronchodilation, mast cell stabilisation) and alpha-1 receptors (vasoconstriction). Low doses favour beta effects; higher doses add strong alpha constriction.",
+        "renal": [
+            "No dose change is needed. An IV infusion can briefly constrict renal vessels and reduce urine output.",
+        ],
+        "hepatic": [
+            "The label gives no guidance. The liver and other tissues do most of the clearance.",
+        ],
+        "pregnancy": [
+            "Use it as usual for anaphylaxis and septic shock. Do not withhold it.",
+            "Avoid it in the second stage of labour, and in obstetrics when blood pressure is above 130/80 mmHg.",
+        ],
+        "lactation": [
+            "The infant is expected to receive very little, because it is poorly absorbed by mouth and has a short half-life. Use it normally.",
+        ],
+        "moa": "It stimulates beta-1 receptors (stronger and faster heartbeat), beta-2 receptors (bronchodilation and stable mast cells) and alpha-1 receptors (vasoconstriction). Low doses favour the beta effects, and higher doses add strong constriction.",
         "adverse": {
-            "common": ["Cardiovascular: tachycardia, palpitations", "Nervous system: anxiety, tremor, headache", "Metabolic: hyperglycaemia, hypokalaemia, raised lactate"],
-            "serious": ["Cardiac: arrhythmia, myocardial ischaemia, stress cardiomyopathy", "Cardiovascular: severe hypertension and cerebral haemorrhage after IV use or overdose", "Respiratory: pulmonary oedema", "Local: necrosis after extravasation or injection into digits, hands or feet", "Infection: serious injection-site infections reported"],
+            "common": [
+                "Tachycardia and palpitations are common.",
+                "Anxiety, tremor and headache may occur.",
+                "Glucose and lactate rise, and potassium falls.",
+            ],
+            "serious": [
+                "Arrhythmia, myocardial ischaemia and stress cardiomyopathy can occur.",
+                "IV use or overdose can cause severe hypertension and cerebral haemorrhage.",
+                "Pulmonary oedema can occur.",
+                "Leakage outside the vein, or injection into digits, hands or feet, can cause necrosis.",
+                "Serious infections at the injection site have been reported.",
+            ],
         },
-        "interactions": ["Beta blockers: unopposed alpha effect with hypertension and bradycardia, and weaker anaphylaxis response", "Tricyclic antidepressants, MAO inhibitors, COMT inhibitors and other sympathomimetics: stronger pressor effect", "Halogenated anaesthetics, digoxin and quinidine: arrhythmia risk", "Alpha blockers, nitrates and other antihypertensives: weaker pressor effect", "Corticosteroids, diuretics and theophylline: additive hypokalaemia"],
-        "contra": ["None in life-threatening emergencies (US label)"],
-        "cautions": ["Coronary or other heart disease", "Hyperthyroidism, diabetes, Parkinson disease", "Sulfite content should not stop its use in anaphylaxis"],
+        "interactions": [
+            "With beta blockers its alpha effect is unopposed, which causes hypertension and bradycardia, and it works less well in anaphylaxis.",
+            "Tricyclic antidepressants, MAO inhibitors, COMT inhibitors and other sympathomimetics strengthen its pressor effect.",
+            "Halogenated anaesthetics, digoxin and quinidine add to the risk of arrhythmia.",
+            "Alpha blockers, nitrates and other antihypertensives weaken its pressor effect.",
+            "Corticosteroids, diuretics and theophylline add to hypokalaemia.",
+        ],
+        "contra": [
+            "The US label gives no contraindication in a life-threatening emergency.",
+        ],
+        "cautions": [
+            "Take care in coronary or other heart disease.",
+            "Take care in hyperthyroidism, diabetes and Parkinson disease.",
+            "Its sulfite content should not stop its use in anaphylaxis.",
+        ],
         "boxed": [],
-        "admin": ["Anaphylaxis: IM into the thigh, not the buttock, digits, hands or feet", "Infusion: dilute in glucose-containing fluid (US: 1 mg in 1000 mL gives 1 microgram/mL); use a large vein and a pump", "Old ratios: 1:1000 is 1 mg/mL, 1:10,000 is 0.1 mg/mL; check the strength before every dose", "Indian ampoules are usually 1 mg/mL: never give undiluted IV outside cardiac arrest"],
-        "monitor": ["Continuous ECG and blood pressure (arterial line for infusions)", "Glucose, potassium and lactate", "Infusion site", "Response and recurrence of anaphylaxis"],
+        "admin": [
+            "In anaphylaxis inject it IM into the thigh, not into the buttock, digits, hands or feet.",
+            "For an infusion dilute it in fluid that contains glucose. The US label uses 1 mg in 1000 mL, which gives 1 microgram/mL. Use a large vein and a pump.",
+            "The old ratio 1:1000 means 1 mg/mL, and 1:10,000 means 0.1 mg/mL. Check the strength before every dose.",
+            "Indian ampoules are usually 1 mg/mL. Never give this undiluted IV outside cardiac arrest.",
+        ],
+        "monitor": [
+            "Monitor ECG and blood pressure continuously, with an arterial line for infusions.",
+            "Check glucose, potassium and lactate.",
+            "Look at the infusion site.",
+            "Follow the response, and watch for anaphylaxis returning.",
+        ],
         "refs": ["va_epi_us", "va_rcuk_ana", "va_aha_als2025", "d03_aha_pals2025", "va_ssc2021", "va_apsf2016", "ismp_high", "ismp_lasa"],
         "check": ["Stress cardiomyopathy and cerebral haemorrhage after IV overdose rest on general teaching, not the current label warnings"],
     },
 
     "phenylephrine": {
-        "summary": "Pure alpha-1 agonist given as small IV boluses or an infusion for hypotension under anaesthesia, including spinal hypotension at caesarean section. It raises blood pressure but slows the heart reflexly and can lower cardiac output.",
+        "summary": "Phenylephrine is a pure alpha-1 agonist. It is given as small IV boluses or an infusion for hypotension under anaesthesia, including after spinal anaesthesia at caesarean section. It raises blood pressure, but slows the heart by reflex and can lower cardiac output.",
         "adult": [
             {"for": "Hypotension during anaesthesia, including neuraxial block at caesarean", "routes": [
                 {"route": "IV bolus (100 micrograms/mL)", "lines": ["50 to 250 micrograms, usually 50 or 100 micrograms first, titrated to blood pressure"]},
@@ -930,21 +1680,61 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "The label says safety and effectiveness in children are not established. Paediatric use follows specialist anaesthesia protocols.",
-        "renal": ["End-stage kidney disease on haemodialysis: more responsive, consider lower doses", "May increase the need for renal replacement therapy in septic shock"],
-        "hepatic": ["Cirrhosis: less responsive, larger doses may be needed"],
-        "pregnancy": ["Well established for hypotension with neuraxial anaesthesia at caesarean", "Otherwise use only if clearly needed"],
-        "lactation": ["No data; short action and single-dose use make infant exposure unlikely"],
-        "moa": "Directly stimulates alpha-1 receptors, constricting arterioles and veins and raising systemic vascular resistance. It has almost no beta activity, so the rise in pressure triggers a reflex fall in heart rate.",
+        "renal": [
+            "Patients on haemodialysis for end-stage kidney disease respond more, so consider lower doses.",
+            "In septic shock it may increase the need for renal replacement therapy.",
+        ],
+        "hepatic": [
+            "Patients with cirrhosis respond less, so larger doses may be needed.",
+        ],
+        "pregnancy": [
+            "It is well established for hypotension with neuraxial anaesthesia at caesarean section.",
+            "Otherwise use it only if it is clearly needed.",
+        ],
+        "lactation": [
+            "There are no data. Its action is short and it is given as single doses, so the infant is unlikely to be exposed.",
+        ],
+        "moa": "It directly stimulates alpha-1 receptors, which constricts arterioles and veins and raises systemic vascular resistance. It has almost no beta activity, so the rise in pressure triggers a reflex fall in heart rate.",
         "adverse": {
-            "common": ["Cardiovascular: reflex bradycardia, hypertension", "Gastrointestinal: nausea, vomiting", "Nervous system: headache, nervousness"],
-            "serious": ["Cardiac: atrioventricular block; reduced cardiac output, angina or worse heart failure", "Respiratory: raised pulmonary arterial pressure", "Ischaemia: peripheral and visceral ischaemia", "Local: extravasation necrosis", "Immune: allergic reactions (sulfite in the 10 mg/mL product)"],
+            "common": [
+                "Reflex bradycardia and hypertension are common.",
+                "Nausea and vomiting may occur.",
+                "Headache and nervousness may occur.",
+            ],
+            "serious": [
+                "AV block, reduced cardiac output, angina or worse heart failure can occur.",
+                "Pulmonary arterial pressure can rise.",
+                "Peripheral and visceral ischaemia can occur.",
+                "Leakage outside the vein can cause necrosis.",
+                "The 10 mg/mL product contains sulfite, which can cause allergic reactions.",
+            ],
         },
-        "interactions": ["MAO inhibitors, tricyclic antidepressants, beta blockers, alpha-2 agonists, ergot alkaloids, steroids and atropine: stronger pressor effect", "Oxytocic drugs: stronger pressor effect, with reports of haemorrhagic stroke", "Alpha blockers, phenothiazines and amiodarone: weaker effect"],
-        "contra": ["Hypersensitivity to the product or its components"],
-        "cautions": ["Severe bradycardia or heart block: in neurogenic shock with bradycardia after cervical injury, an agent with beta activity is usually preferred", "Heart failure, angina, pulmonary hypertension", "Autonomic dysfunction (including spinal cord injury): exaggerated response"],
+        "interactions": [
+            "MAO inhibitors, tricyclic antidepressants, beta blockers, alpha-2 agonists, ergot alkaloids, steroids and atropine strengthen its pressor effect.",
+            "Oxytocic drugs also strengthen it, and haemorrhagic stroke has been reported.",
+            "Alpha blockers, phenothiazines and amiodarone weaken its effect.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to the product or its components.",
+        ],
+        "cautions": [
+            "Take care in severe bradycardia or heart block. In neurogenic shock with bradycardia after cervical injury, a drug with beta activity is usually preferred.",
+            "Take care in heart failure, angina and pulmonary hypertension.",
+            "The response is exaggerated in autonomic dysfunction, including after spinal cord injury.",
+        ],
         "boxed": [],
-        "admin": ["The 10 mg/mL vial must be diluted: 10 mg in 100 mL gives 100 micrograms/mL for boluses", "An undiluted bolus from the 10 mg/mL vial is a 100-fold overdose", "Ready-to-use 100 micrograms/mL products are not diluted", "Check whether the chart uses micrograms/minute or micrograms/kg/minute"],
-        "monitor": ["Blood pressure every few minutes during boluses and infusion", "Heart rate and rhythm", "Infusion site", "Kidney function in septic shock"],
+        "admin": [
+            "Dilute the 10 mg/mL vial. For boluses, 10 mg in 100 mL gives 100 micrograms/mL.",
+            "An undiluted bolus from the 10 mg/mL vial is a 100-fold overdose.",
+            "Do not dilute ready-to-use 100 micrograms/mL products.",
+            "Check whether the chart uses micrograms/minute or micrograms/kg/minute.",
+        ],
+        "monitor": [
+            "Check blood pressure every few minutes during boluses and infusion.",
+            "Check heart rate and rhythm.",
+            "Look at the infusion site.",
+            "Check kidney function in septic shock.",
+        ],
         "refs": ["va_phenyl", "va_taman2025", "va_kwon2024", "ismp_high", "ismp_lasa"],
     },
 
@@ -965,9 +1755,14 @@ DETAIL = {
         "paeds_note": "Safety and effectiveness in children with vasodilatory shock are not established in the label.",
         "renal": ["The label gives no dose change"],
         "hepatic": ["The label gives no dose change"],
-        "pregnancy": ["Higher doses may be needed in the second and third trimesters (placental vasopressinase)", "Can cause tonic uterine contractions"],
-        "lactation": ["No data; a peptide destroyed in the infant's gut, so exposure is unlikely"],
-        "moa": "Stimulates V1 receptors on vascular smooth muscle, causing vasoconstriction independent of adrenergic receptors. V2 stimulation in the kidney retains water.",
+        "pregnancy": [
+            "Higher doses may be needed in the second and third trimesters, because the placenta makes vasopressinase.",
+            "It can cause tonic contractions of the uterus.",
+        ],
+        "lactation": [
+            "There are no data. It is a peptide that the infant's gut destroys, so exposure is unlikely.",
+        ],
+        "moa": "It stimulates V1 receptors on vascular smooth muscle, which constricts vessels without adrenergic receptors. It also stimulates V2 receptors in the kidney, which retains water.",
         "adverse": {
             "common": [
                 "Sodium may fall.",
@@ -1010,7 +1805,7 @@ DETAIL = {
     },
 
     "dopamine": {
-        "summary": "Catecholamine whose effect changes with dose: dopaminergic at low rates, beta-1 at moderate rates and alpha at high rates. It is now a second-line agent, used when noradrenaline is unavailable or for bradycardia with poor perfusion.",
+        "summary": "The effect of dopamine changes with its dose. It acts on dopamine receptors at low rates, beta-1 receptors at moderate rates and alpha receptors at high rates. It is now a second-line drug, for when noradrenaline is unavailable or for bradycardia with poor perfusion.",
         "adult": [
             {"for": "Shock", "routes": [
                 {"route": "IV infusion", "lines": ["Start 2 to 5 micrograms/kg/minute; titrate in steps of 5 to 10 micrograms/kg/minute", "Maximum 50 micrograms/kg/minute", "Surviving Sepsis Campaign 2021: only if noradrenaline is unavailable, watching for arrhythmia"]},
@@ -1028,27 +1823,63 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Low-dose dopamine does not protect the kidney; Surviving Sepsis Campaign 2021 recommends against it for that purpose", "In hypovolaemia it can reduce renal perfusion despite normal pressure"],
+        "renal": [
+            "Low-dose dopamine does not protect the kidney. The Surviving Sepsis Campaign 2021 guideline recommends against it for that purpose.",
+            "In hypovolaemia it can reduce blood flow to the kidney even when the pressure is normal.",
+        ],
         "hepatic": ["The label gives no dose change"],
-        "pregnancy": ["No human data; do not withhold in life-threatening hypotension", "With some oxytocics it can cause severe maternal hypertension"],
+        "pregnancy": [
+            "There are no human data. Do not withhold it in life-threatening hypotension.",
+            "With some oxytocics it can cause severe hypertension in the mother.",
+        ],
         "lactation": ["There are no data"],
-        "moa": "Below about 5 micrograms/kg/minute it stimulates dopamine receptors in renal and mesenteric vessels; at 5 to 10 it stimulates beta-1 receptors; above 10 alpha-1 vasoconstriction predominates. It also releases noradrenaline from nerve endings.",
+        "moa": "Below about 5 micrograms/kg/minute it stimulates dopamine receptors in renal and mesenteric vessels. At 5 to 10 it stimulates beta-1 receptors, and above 10 alpha-1 vasoconstriction dominates. It also releases noradrenaline from nerve endings.",
         "adverse": {
-            "common": ["Cardiovascular: palpitations, tachycardia, ectopic beats", "Gastrointestinal: nausea, vomiting", "Nervous system: headache, anxiety"],
-            "serious": ["Cardiac: tachyarrhythmia and angina; more arrhythmia than noradrenaline in shock and spinal cord injury", "Ischaemia: severe peripheral and visceral vasoconstriction", "Local: necrosis after extravasation", "Immune: allergic reactions in sulfite-sensitive patients"],
+            "common": [
+                "Palpitations, tachycardia and ectopic beats are common.",
+                "Nausea and vomiting may occur.",
+                "Headache and anxiety may occur.",
+            ],
+            "serious": [
+                "Tachyarrhythmia and angina can occur. In shock and spinal cord injury it causes more arrhythmia than noradrenaline.",
+                "Severe constriction of peripheral and visceral vessels can cause ischaemia.",
+                "Leakage outside the vein can cause necrosis.",
+                "Sulfite-sensitive patients can have allergic reactions.",
+            ],
         },
-        "interactions": ["MAO inhibitors: greatly increased effect; reduce the dose", "Tricyclic antidepressants: stronger cardiovascular effect", "Halogenated anaesthetics: arrhythmia", "Phenytoin: hypotension and bradycardia reported with IV phenytoin during dopamine infusion"],
-        "contra": ["Phaeochromocytoma"],
-        "cautions": ["Correct hypovolaemia, acidosis and hypoxia first", "Peripheral vascular disease", "Wean gradually; abrupt stop can cause hypotension"],
+        "interactions": [
+            "MAO inhibitors greatly increase its effect, so reduce the dose.",
+            "Tricyclic antidepressants strengthen its effect on the circulation.",
+            "Halogenated anaesthetics can cause arrhythmia with it.",
+            "Hypotension and bradycardia have been reported when IV phenytoin was given during a dopamine infusion.",
+        ],
+        "contra": [
+            "Do not give it in phaeochromocytoma.",
+        ],
+        "cautions": [
+            "Correct hypovolaemia, acidosis and hypoxia first.",
+            "Take care in peripheral vascular disease.",
+            "Wean it gradually, because an abrupt stop can cause hypotension.",
+        ],
         "boxed": [],
-        "admin": ["Dilute the 40 mg/mL vial (for example 200 mg in 250 mL gives 800 micrograms/mL); use within 24 hours", "Large vein and infusion pump, preferably in a monitored setting", "Do not run with sodium bicarbonate or other alkaline solutions, blood or iron salts", "Extravasation: infiltrate phentolamine 5 to 10 mg in 10 to 15 mL 0.9% sodium chloride"],
-        "monitor": ["Continuous ECG and blood pressure", "Skin of the extremities", "Infusion site for free flow and extravasation", "Urine output"],
+        "admin": [
+            "Dilute the 40 mg/mL vial and use it within 24 hours. For example, 200 mg in 250 mL gives 800 micrograms/mL.",
+            "Use a large vein and an infusion pump, preferably where the patient can be monitored.",
+            "Do not run it with sodium bicarbonate or other alkaline solutions, blood or iron salts.",
+            "If it leaks outside the vein, infiltrate phentolamine 5 to 10 mg in 10 to 15 mL of 0.9% sodium chloride.",
+        ],
+        "monitor": [
+            "Monitor ECG and blood pressure continuously.",
+            "Look at the skin of the hands and feet.",
+            "Check the infusion site for free flow and leakage.",
+            "Follow urine output.",
+        ],
         "refs": ["va_dopamine", "va_ssc2021", "va_aha_als2025", "va_taman2025", "va_kwon2024", "ismp_high", "ismp_lasa"],
         "check": ["The phenytoin interaction rests on general teaching, not the current dopamine label"],
     },
 
     "dobutamine": {
-        "summary": "Synthetic beta-1 agonist inotrope that raises cardiac output with little effect on blood pressure. It is used for low output from heart failure or septic cardiomyopathy, usually alongside a vasopressor.",
+        "summary": "Dobutamine is a synthetic beta-1 agonist that strengthens the heartbeat and raises cardiac output, with little effect on blood pressure. It is used for low output from heart failure or septic cardiomyopathy, usually together with a vasopressor.",
         "adult": [
             {"for": "Cardiac decompensation and low cardiac output", "routes": [
                 {"route": "IV infusion", "lines": ["Start 0.5 to 1 microgram/kg/minute; titrate every few minutes", "Usual range 2 to 20 micrograms/kg/minute; up to 40 rarely needed"]},
@@ -1068,19 +1899,53 @@ DETAIL = {
         "paeds_note": "",
         "renal": ["The label gives no dose change"],
         "hepatic": ["The label gives no dose change"],
-        "pregnancy": ["No adequate human studies; use only if clearly needed"],
-        "lactation": ["Unknown whether it enters milk; the label advises stopping breastfeeding during treatment"],
-        "moa": "Mainly stimulates beta-1 receptors, increasing contractility with a modest rise in heart rate. Mild beta-2 and alpha-1 effects roughly balance, so blood pressure changes little.",
+        "pregnancy": [
+            "There are no adequate human studies, so use it only if it is clearly needed.",
+        ],
+        "lactation": [
+            "It is not known whether it enters milk. The label advises stopping breastfeeding during treatment.",
+        ],
+        "moa": "It mainly stimulates beta-1 receptors, which increases contractility with a modest rise in heart rate. Its mild beta-2 and alpha-1 effects roughly balance, so blood pressure changes little.",
         "adverse": {
-            "common": ["Cardiovascular: rise in heart rate (5 to 15 beats/minute) and systolic pressure (10 to 20 mmHg)", "Cardiac: ventricular ectopic beats", "Metabolic: mild fall in potassium", "Local: phlebitis"],
-            "serious": ["Cardiac: ventricular tachycardia; fast ventricular response in atrial fibrillation; myocardial ischaemia", "Cardiovascular: sudden hypotension", "Immune: hypersensitivity, including sulfite reactions", "Skin: necrosis after infiltration (rare)"],
+            "common": [
+                "Heart rate rises by 5 to 15 beats/minute, and systolic pressure by 10 to 20 mmHg.",
+                "Ventricular ectopic beats may occur.",
+                "Potassium may fall slightly.",
+                "Phlebitis may occur.",
+            ],
+            "serious": [
+                "Ventricular tachycardia, a fast ventricular response in atrial fibrillation, and myocardial ischaemia can occur.",
+                "Blood pressure can fall suddenly.",
+                "Hypersensitivity can occur, including reactions to sulfite.",
+                "Skin necrosis after leakage is rare.",
+            ],
         },
-        "interactions": ["Recent beta blockers: weaker effect", "Nitroprusside: higher output and lower wedge pressure together"],
-        "contra": ["Hypertrophic obstructive cardiomyopathy (idiopathic hypertrophic subaortic stenosis)", "Hypersensitivity to dobutamine"],
-        "cautions": ["Hypovolaemia: correct first", "Atrial fibrillation: control the rate first", "Severe aortic stenosis or other fixed obstruction", "Recent myocardial infarction"],
+        "interactions": [
+            "Recent beta blockers weaken its effect.",
+            "With nitroprusside, cardiac output is higher and wedge pressure lower.",
+        ],
+        "contra": [
+            "Do not give it in hypertrophic obstructive cardiomyopathy (idiopathic hypertrophic subaortic stenosis).",
+            "Do not give it after hypersensitivity to dobutamine.",
+        ],
+        "cautions": [
+            "Correct hypovolaemia first.",
+            "In atrial fibrillation control the rate first.",
+            "Take care in severe aortic stenosis or another fixed obstruction.",
+            "Take care after a recent myocardial infarction.",
+        ],
         "boxed": [],
-        "admin": ["Dilute the 12.5 mg/mL vial to at least 50 mL in 5% glucose or 0.9% sodium chloride; use within 24 hours", "Do not add to sodium bicarbonate or other alkaline solutions", "Can run peripherally, through a pump"],
-        "monitor": ["Continuous ECG and blood pressure", "Cardiac output, echocardiography or filling pressures where available", "Potassium", "Lactate and urine output"],
+        "admin": [
+            "Dilute the 12.5 mg/mL vial to at least 50 mL in 5% glucose or 0.9% sodium chloride, and use it within 24 hours.",
+            "Do not add it to sodium bicarbonate or another alkaline solution.",
+            "It can run through a peripheral vein, by pump.",
+        ],
+        "monitor": [
+            "Monitor ECG and blood pressure continuously.",
+            "Follow cardiac output, echocardiography or filling pressures where available.",
+            "Check potassium.",
+            "Follow lactate and urine output.",
+        ],
         "refs": ["va_dobutamine", "va_ssc2021", "aha_sah", "ismp_high", "ismp_lasa"],
         "check": ["Use after SAH for stress cardiomyopathy is not addressed by the label; confirm against the American Heart Association 2023 SAH guideline text", "Paediatric use of the adult micrograms/kg/minute range is general practice"],
     },

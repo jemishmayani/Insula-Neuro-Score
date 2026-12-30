@@ -1,5 +1,5 @@
 {
- "summary": "Non-selective NSAID used widely in India as tablets, IM injection and IV infusion for musculoskeletal, postoperative and renal colic pain. It carries a higher arterial thrombotic risk than some NSAIDs, and its IV contraindications cover many neurosurgical patients.",
+ "summary": "Diclofenac is a non-selective NSAID used widely in India as tablets, IM injection and IV infusion. It treats musculoskeletal, postoperative and renal colic pain. It carries a higher risk of arterial thrombosis than some NSAIDs. Its IV contraindications cover many neurosurgical patients.",
  "adult": [
   {
    "for": "Postoperative pain",
@@ -53,71 +53,71 @@
  "paeds": [],
  "paeds_note": "The UK injection and prolonged-release labels do not recommend these products in children. Oral use in juvenile arthritis is specialist only.",
  "renal": [
-  "Contraindicated in renal failure",
-  "IV use contraindicated in moderate or severe impairment (creatinine above 160 micromol/L) and in hypovolaemia or dehydration",
-  "Monitor creatinine and potassium in any kidney impairment"
+  "It is contraindicated in renal failure.",
+  "IV use is contraindicated in moderate or severe impairment (creatinine above 160 micromol/L) and in hypovolaemia or dehydration.",
+  "In any kidney impairment monitor creatinine and potassium."
  ],
  "hepatic": [
-  "Contraindicated in hepatic failure",
-  "Liver enzymes often rise; check liver tests during longer courses and stop if hepatitis develops"
+  "It is contraindicated in hepatic failure.",
+  "Liver enzymes often rise. Check liver tests during longer courses, and stop it if hepatitis develops."
  ],
  "pregnancy": [
-  "Contraindicated in the last trimester",
-  "First and second trimesters: avoid unless clearly needed, at the lowest dose; from 20 weeks it can reduce amniotic fluid"
+  "It is contraindicated in the last trimester.",
+  "In the first and second trimesters avoid it unless it is clearly needed, and give the lowest dose. From 20 weeks it can reduce amniotic fluid."
  ],
  "lactation": [
-  "Small amounts pass into milk; the UK labels advise against use while breastfeeding"
+  "Small amounts pass into milk. The UK labels advise against use while breastfeeding."
  ],
- "moa": "Inhibits COX-1 and COX-2, with some COX-2 preference, reducing prostaglandin synthesis for analgesic, anti-inflammatory and antipyretic effects. The COX-2 preference may explain its higher arterial thrombotic risk.",
+ "moa": "It inhibits COX-1 and COX-2, and prefers COX-2 slightly. This reduces prostaglandins and so relieves pain, inflammation and fever. The preference for COX-2 may explain its higher risk of arterial thrombosis.",
  "adverse": {
   "common": [
-   "Gastrointestinal: dyspepsia, nausea, diarrhoea, abdominal pain",
-   "Nervous system: headache, dizziness",
-   "Liver: raised transaminases",
-   "Local: pain and induration at the IM site; rash"
+   "Indigestion, nausea, diarrhoea and abdominal pain are common.",
+   "Headache and dizziness may occur.",
+   "Transaminases may rise.",
+   "The IM site may hurt and harden, and a rash may appear."
   ],
   "serious": [
-   "Cardiovascular: myocardial infarction and stroke, especially at 150 mg/day and with long use",
-   "Gastrointestinal: ulceration, bleeding and perforation",
-   "Liver: hepatitis, rarely fulminant",
-   "Renal: acute kidney injury, fluid retention, hyperkalaemia",
-   "Skin: injection site necrosis and Nicolau syndrome after IM injection; severe skin reactions",
-   "Immune: anaphylaxis and bronchospasm"
+   "Myocardial infarction and stroke can occur, especially at 150 mg/day and with long use.",
+   "The gut can ulcerate, bleed and perforate.",
+   "Hepatitis can occur and is rarely fulminant.",
+   "Acute kidney injury, fluid retention and hyperkalaemia can occur.",
+   "After an IM injection the tissue can die (Nicolau syndrome). Severe skin reactions can occur.",
+   "Anaphylaxis and bronchospasm can occur."
   ]
  },
  "interactions": [
-  "Anticoagulants (including low-dose heparin for IV use), antiplatelets, SSRIs and SNRIs: higher bleeding risk",
-  "ACE inhibitors, ARBs and diuretics: weaker effect and risk of acute kidney injury",
-  "Lithium and methotrexate: raised levels and toxicity",
-  "Ciclosporin and tacrolimus: more nephrotoxicity",
-  "Strong CYP2C9 inhibitors (voriconazole) raise levels"
+  "Anticoagulants (including low-dose heparin for IV use), antiplatelets, SSRIs and SNRIs add to bleeding.",
+  "It weakens ACE inhibitors, ARBs and diuretics, and acute kidney injury can follow.",
+  "It raises lithium and methotrexate levels and makes them more toxic.",
+  "It adds to kidney injury from ciclosporin and tacrolimus.",
+  "Voriconazole and other strong CYP2C9 inhibitors raise its level."
  ],
  "contra": [
-  "Active or previous peptic ulcer, GI bleeding or perforation",
-  "Heart failure (NYHA II to IV), ischaemic heart disease, peripheral arterial disease or cerebrovascular disease, including previous stroke or TIA",
-  "Hepatic or renal failure",
-  "Last trimester of pregnancy",
-  "Aspirin- or NSAID-induced asthma, urticaria or rhinitis",
-  "IV use: other NSAIDs or anticoagulants, bleeding disorders, history of intracranial bleeding, high-bleeding-risk surgery, asthma, hypovolaemia, moderate or severe kidney impairment"
+  "Do not give it in active or previous peptic ulcer, GI bleeding or perforation.",
+  "Do not give it in heart failure (NYHA II to IV), ischaemic heart disease, peripheral arterial disease or cerebrovascular disease, including previous stroke or TIA.",
+  "Do not give it in hepatic or renal failure.",
+  "Do not give it in the last trimester of pregnancy.",
+  "Do not give it if aspirin or an NSAID has caused asthma, urticaria or rhinitis.",
+  "Do not give it IV with other NSAIDs or anticoagulants, or in bleeding disorders, past intracranial bleeding, surgery with a high bleeding risk, asthma, hypovolaemia, or moderate or severe kidney impairment."
  ],
  "cautions": [
-  "Hypertension, diabetes, high cholesterol or smoking (cardiovascular risk)",
-  "Older or frail patients",
-  "After cranial surgery: check the IV contraindications before use"
+  "Hypertension, diabetes, high cholesterol and smoking raise the cardiovascular risk.",
+  "Take care in older or frail patients.",
+  "After cranial surgery check the IV contraindications before use."
  ],
  "boxed": [
-  "US labels carry the NSAID class boxed warning for cardiovascular thrombotic events and GI bleeding, and contraindicate use around CABG surgery"
+  "US labels carry the NSAID class warning for cardiovascular thrombotic events and GI bleeding. They contraindicate use around CABG surgery."
  ],
  "admin": [
-  "IV: dilute 75 mg in 100 to 500 mL of 0.9% sodium chloride or 5% glucose buffered with sodium bicarbonate, then infuse; never give as a bolus",
-  "IM: deep into the upper outer gluteal muscle with a long needle; avoid subcutaneous or fat injection",
-  "Oral: swallow prolonged-release tablets whole with food"
+  "For IV use dilute 75 mg in 100 to 500 mL of 0.9% sodium chloride or 5% glucose buffered with sodium bicarbonate, and infuse it. Never give it as a bolus.",
+  "For IM use inject it deep into the upper outer gluteal muscle with a long needle. Avoid injecting it under the skin or into fat.",
+  "By mouth swallow prolonged-release tablets whole with food."
  ],
  "monitor": [
-  "Creatinine, potassium and urine output",
-  "Liver tests with longer courses",
-  "Blood pressure",
-  "IM injection site"
+  "Check creatinine, potassium and urine output.",
+  "In longer courses check liver tests.",
+  "Check blood pressure.",
+  "Look at the IM site."
  ],
  "refs": [
   "an_diclo_inj",

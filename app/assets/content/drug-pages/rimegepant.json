@@ -1,5 +1,5 @@
 {
- "summary": "Orally dissolving CGRP blocker that both treats a migraine attack and, taken every other day, prevents episodic migraine. It does not constrict blood vessels.",
+ "summary": "Rimegepant is a CGRP blocker that dissolves in the mouth. It treats a migraine attack and, taken every other day, prevents episodic migraine. It does not constrict blood vessels.",
  "adult": [
   {
    "for": "Acute migraine, with or without aura",
@@ -28,47 +28,47 @@
  ],
  "paeds_note": "Not established in children.",
  "renal": [
-  "No change in mild to severe impairment; avoid in end-stage disease (CrCl under 15 mL/min)"
+  "No change is needed in mild to severe impairment. Avoid it in end-stage disease (CrCl under 15 mL/min)."
  ],
  "hepatic": [
-  "No change in mild or moderate impairment; avoid in severe impairment (Child-Pugh C)"
+  "No change is needed in mild or moderate impairment. Avoid it in severe impairment (Child-Pugh C)."
  ],
  "pregnancy": [
-  "Too little human data; avoid unless clearly needed"
+  "There are too few human data, so avoid it unless it is clearly needed."
  ],
  "lactation": [
-  "Relative infant dose under 1%; weigh benefit and risk"
+  "The infant receives under 1% of the relative dose. Weigh the benefit against the risk."
  ],
- "moa": "Blocks the receptor for calcitonin gene-related peptide, a peptide released from trigeminal nerve endings during migraine.",
+ "moa": "It blocks the receptor for calcitonin gene-related peptide, which trigeminal nerve endings release during migraine.",
  "adverse": {
   "common": [
-   "Nausea",
-   "Abdominal pain and indigestion"
+   "Nausea may occur.",
+   "Abdominal pain and indigestion may occur."
   ],
   "serious": [
-   "Hypersensitivity, including breathlessness and severe rash, sometimes days after the dose",
-   "New or worse hypertension",
-   "Raynaud's phenomenon"
+   "Hypersensitivity can cause breathlessness and severe rash, sometimes days after the dose.",
+   "Hypertension can appear or worsen.",
+   "Raynaud's phenomenon can occur."
   ]
  },
  "interactions": [
-  "Strong CYP3A4 inhibitors (clarithromycin, itraconazole): avoid",
-  "Moderate CYP3A4 or strong P-gp inhibitors: no second dose within 48 hours",
-  "CYP3A4 inducers (carbamazepine, phenytoin, rifampicin): avoid, loss of effect"
+  "Avoid clarithromycin, itraconazole and other strong CYP3A4 inhibitors.",
+  "With moderate CYP3A4 or strong P-gp inhibitors do not repeat it within 48 hours.",
+  "Avoid carbamazepine, phenytoin, rifampicin and other CYP3A4 inducers, because it stops working."
  ],
  "contra": [
-  "Hypersensitivity to rimegepant"
+  "Do not give it after hypersensitivity to rimegepant."
  ],
  "cautions": [
-  "Recent major cardiovascular events: little trial experience"
+  "There is little trial experience after recent major cardiovascular events."
  ],
  "admin": [
-  "Open the blister with dry hands; place on or under the tongue; no water needed",
-  "With or without food"
+  "Open the blister with dry hands, and place it on or under the tongue. No water is needed.",
+  "Take it with or without food."
  ],
  "monitor": [
-  "Headache days per month and days of acute medicine use",
-  "Blood pressure"
+  "Count headache days each month and days of acute medicine use.",
+  "Check blood pressure."
  ],
  "refs": [
   "r5_nurtec"

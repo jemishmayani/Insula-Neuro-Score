@@ -1,5 +1,5 @@
 {
- "summary": "Calcineurin inhibitor used to prevent transplant rejection and, off-label outside Japan, as a steroid-sparing drug in myasthenia gravis. It is a classic cause of PRES and tremor.",
+ "summary": "Tacrolimus is a calcineurin inhibitor that prevents transplant rejection. It also spares steroids in myasthenia gravis, which is off-label outside Japan. It is a classic cause of PRES and tremor.",
  "adult": [
   {
    "for": "Myasthenia gravis (off-label outside Japan)",
@@ -40,57 +40,57 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change for kinetics, but it is nephrotoxic: reduce or stop if creatinine rises"
+  "Clearance does not change, but it harms the kidney. Reduce or stop it if creatinine rises."
  ],
  "hepatic": [
-  "Severe impairment raises levels: lower doses and closer trough monitoring"
+  "Severe impairment raises levels. Give lower doses and check troughs more closely."
  ],
  "pregnancy": [
-  "Used in transplant pregnancies when needed; risk of preterm birth and neonatal hyperkalaemia"
+  "It is used in transplant pregnancies when needed. Preterm birth and high potassium in the newborn can occur."
  ],
  "lactation": [
-  "Passes into milk in small amounts; many transplant units allow breastfeeding with infant monitoring"
+  "Small amounts pass into milk. Many transplant units allow breastfeeding and monitor the infant."
  ],
- "moa": "Binds FKBP-12 inside T cells; the complex blocks calcineurin, so the transcription factor NFAT is not activated and interleukin-2 is not made, halting T-cell activation.",
+ "moa": "It binds FKBP-12 inside T cells, and together they block calcineurin. The transcription factor NFAT is then not activated and interleukin-2 is not made, which stops T-cell activation.",
  "adverse": {
   "common": [
-   "Tremor and headache",
-   "Hypertension",
-   "Hyperglycaemia",
-   "Diarrhoea",
-   "Hyperkalaemia and hypomagnesaemia"
+   "Tremor and headache are common.",
+   "Blood pressure may rise.",
+   "Blood glucose may rise.",
+   "Diarrhoea may occur.",
+   "Potassium may rise and magnesium may fall."
   ],
   "serious": [
-   "Nephrotoxicity",
-   "Posterior reversible encephalopathy syndrome and seizures",
-   "Serious infections and lymphoma",
-   "QT prolongation"
+   "The kidney can be injured.",
+   "Posterior reversible encephalopathy syndrome and seizures can occur.",
+   "Serious infections and lymphoma can occur.",
+   "The QT interval can lengthen."
   ]
  },
  "interactions": [
-  "Azoles, macrolides, diltiazem and grapefruit raise levels",
-  "Rifampicin, carbamazepine, phenytoin and phenobarbital lower levels",
-  "Nephrotoxic drugs and potassium-sparing diuretics"
+  "Azoles, macrolides, diltiazem and grapefruit raise its level.",
+  "Rifampicin, carbamazepine, phenytoin and phenobarbital lower its level.",
+  "Take care with other nephrotoxic drugs, which add to kidney injury, and with potassium-sparing diuretics, which raise potassium."
  ],
  "contra": [
-  "Hypersensitivity to tacrolimus; IV product with castor oil derivative sensitivity"
+  "Do not give it after hypersensitivity to tacrolimus. Do not give the IV product to a patient sensitive to castor oil derivatives."
  ],
  "cautions": [
-  "Long QT",
-  "Diabetes",
-  "Existing kidney disease"
+  "Take care in long QT.",
+  "Take care in diabetes.",
+  "Take care in existing kidney disease."
  ],
  "boxed": [
-  "Malignancies and serious infections; prescribe only with experience in immunosuppression"
+  "It can cause malignancies and serious infections. Prescribe it only with experience in immunosuppression."
  ],
  "admin": [
-  "Take at the same times each day, consistently with or without food",
-  "Do not substitute brands or formulations without monitoring"
+  "Take it at the same times each day, always with or always without food.",
+  "Do not change brand or formulation without monitoring."
  ],
  "monitor": [
-  "Trough levels",
-  "Creatinine, potassium, magnesium, glucose",
-  "Blood pressure"
+  "Check trough levels.",
+  "Check creatinine, potassium, magnesium and glucose.",
+  "Check blood pressure."
  ],
  "refs": [
   "r4_prograf",

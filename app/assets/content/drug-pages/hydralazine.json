@@ -1,5 +1,5 @@
 {
- "summary": "Direct arteriolar vasodilator given by IV bolus or IM. A standard drug for severe hypertension in pregnancy; in brain injury it is second line because boluses act unpredictably.",
+ "summary": "Hydralazine is a direct arteriolar vasodilator given by IV bolus or IM. It is a standard drug for severe hypertension in pregnancy. In brain injury it is second line, because boluses act unpredictably.",
  "adult": [
   {
    "for": "Severe hypertension in pregnancy or postpartum",
@@ -56,60 +56,59 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Half-life lengthens greatly when CrCl is below 20 mL/min",
-  "Lower the dose or widen the interval"
+  "Its half-life lengthens greatly when CrCl is below 20 mL/min.",
+  "Lower the dose or widen the interval."
  ],
  "hepatic": [
-  "Adjust dose or interval to response (UK)"
+  "The UK label advises adjusting the dose or interval to the response."
  ],
  "pregnancy": [
-  "Long used for severe hypertension in pregnancy",
-  "May cause maternal hypotension and fetal distress; monitor the fetus"
+  "It has long been used for severe hypertension in pregnancy.",
+  "It may cause maternal hypotension and fetal distress, so monitor the fetus."
  ],
  "lactation": [
-  "Enters milk in small amounts; generally regarded as compatible with breastfeeding"
+  "It enters milk in small amounts and is generally regarded as compatible with breastfeeding."
  ],
- "moa": "Relaxes arteriolar smooth muscle directly, probably by altering calcium handling. Peripheral resistance falls, triggering reflex tachycardia and a rise in cardiac output.",
+ "moa": "It relaxes arteriolar smooth muscle directly, probably by altering how the cells handle calcium. Peripheral resistance falls, which triggers a reflex tachycardia and a rise in cardiac output.",
  "adverse": {
   "common": [
-   "Cardiovascular: reflex tachycardia, palpitations, headache, flushing",
-   "Gastrointestinal: nausea, vomiting",
-   "Fluid retention"
+   "Reflex tachycardia, palpitations, headache and flushing are common.",
+   "Nausea and vomiting may occur.",
+   "Fluid may be retained."
   ],
   "serious": [
-   "Overshoot hypotension reducing cerebral or placental perfusion",
-   "Angina and myocardial ischaemia",
-   "Drug-induced lupus with long use",
-   "Blood dyscrasias, peripheral neuritis (rare)"
+   "Blood pressure can overshoot downwards and reduce blood flow to the brain or placenta.",
+   "Angina and myocardial ischaemia can occur.",
+   "Long use can cause drug-induced lupus.",
+   "Blood dyscrasias and peripheral neuritis are rare."
   ]
  },
  "interactions": [
-  "Other antihypertensives and diazoxide: profound hypotension",
-  "MAO inhibitors: use with caution",
-  "Beta blockers: blunt reflex tachycardia"
+  "Other antihypertensives and diazoxide can cause profound hypotension with it.",
+  "Use it with caution with MAO inhibitors.",
+  "Beta blockers blunt the reflex tachycardia."
  ],
  "contra": [
-  "Coronary artery disease (US)",
-  "Mitral valve rheumatic disease (US)",
-  "Dissecting aortic aneurysm, severe tachycardia, outflow obstruction (UK)",
-  "Idiopathic SLE, porphyria (UK)"
+  "The US label excludes coronary artery disease and rheumatic mitral valve disease.",
+  "The UK label excludes dissecting aortic aneurysm, severe tachycardia and outflow obstruction.",
+  "The UK label also excludes idiopathic SLE and porphyria."
  ],
  "cautions": [
-  "Raised ICP or recent stroke: falls in pressure may worsen ischaemia",
-  "May dilate cerebral vessels; data in brain injury are poor",
-  "Slow acetylators: higher lupus risk"
+  "In raised ICP or recent stroke a fall in pressure may worsen ischaemia.",
+  "It may dilate cerebral vessels, and data in brain injury are poor.",
+  "Slow acetylators have a higher risk of lupus."
  ],
  "boxed": [],
  "admin": [
-  "Use promptly after drawing up",
-  "Discard if discoloured; avoid contact with metal",
-  "Most patients can switch to oral within 24 to 48 hours"
+  "Use it promptly after drawing it up.",
+  "Discard it if it is discoloured, and keep it away from metal.",
+  "Most patients can change to oral treatment within 24 to 48 hours."
  ],
  "monitor": [
-  "Blood pressure every 5 to 15 minutes after each dose",
-  "Heart rate",
-  "Fetal heart rate in pregnancy",
-  "Full blood count and ANA with prolonged use"
+  "Check blood pressure every 5 to 15 minutes after each dose.",
+  "Check heart rate.",
+  "Monitor the fetal heart rate in pregnancy.",
+  "Check the full blood count and ANA during prolonged use."
  ],
  "refs": [
   "icu_hydralazine_us",

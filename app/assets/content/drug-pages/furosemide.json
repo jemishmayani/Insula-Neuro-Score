@@ -1,5 +1,5 @@
 {
- "summary": "Potent loop diuretic used for fluid overload, pulmonary oedema and hyperkalaemia, and as an adjunct with oral salt in SIADH. Not a recommended treatment for raised ICP, and volume depletion after SAH is harmful.",
+ "summary": "Furosemide is a potent loop diuretic for fluid overload, pulmonary oedema and hyperkalaemia. It is also given with oral salt in SIADH. It is not a recommended treatment for raised ICP, and volume depletion after SAH is harmful.",
  "adult": [
   {
    "for": "Oedema and fluid overload",
@@ -61,64 +61,64 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Higher doses needed in kidney impairment; stop if oliguria and azotaemia worsen",
-  "Higher ototoxicity risk in severe kidney failure: give slowly"
+  "Higher doses are needed in kidney impairment. Stop it if oliguria and azotaemia worsen.",
+  "The risk of hearing damage is higher in severe kidney failure, so give it slowly."
  ],
  "hepatic": [
-  "Cirrhosis with ascites: start low in hospital; sudden fluid shifts can trigger encephalopathy"
+  "In cirrhosis with ascites start low and in hospital, because sudden fluid shifts can bring on encephalopathy."
  ],
  "pregnancy": [
-  "No proven fetal harm but can reduce placental perfusion; use only when needed"
+  "It has no proven fetal harm but can reduce blood flow to the placenta, so use it only when needed."
  ],
  "lactation": [
-  "Passes into milk and may suppress milk supply"
+  "It passes into milk and may suppress the milk supply."
  ],
- "moa": "Blocks the Na-K-2Cl cotransporter in the thick ascending loop of Henle, causing a large sodium, chloride and water diuresis with potassium, magnesium and calcium loss.",
+ "moa": "It blocks the Na-K-2Cl cotransporter in the thick ascending loop of Henle. Large amounts of sodium, chloride and water are lost, along with potassium, magnesium and calcium.",
  "adverse": {
   "common": [
-   "Fluid and electrolytes: hypokalaemia, hyponatraemia, hypomagnesaemia, dehydration",
-   "Cardiovascular: postural hypotension",
-   "Metabolic: hyperuricaemia, hyperglycaemia",
-   "Dizziness, headache"
+   "Hypokalaemia, hyponatraemia, hypomagnesaemia and dehydration are common.",
+   "Blood pressure may fall on standing.",
+   "Uric acid and glucose may rise.",
+   "Dizziness and headache may occur."
   ],
   "serious": [
-   "Ototoxicity: tinnitus and deafness with fast IV doses or kidney failure",
-   "Severe hypovolaemia and acute kidney injury",
-   "Pancreatitis, interstitial nephritis",
-   "Stevens-Johnson syndrome and other severe skin reactions",
-   "Agranulocytosis and other blood dyscrasias"
+   "Fast IV doses or kidney failure can lead to tinnitus and deafness.",
+   "Severe hypovolaemia and acute kidney injury can occur.",
+   "Pancreatitis and interstitial nephritis can occur.",
+   "Stevens-Johnson syndrome and other severe skin reactions can occur.",
+   "Agranulocytosis and other blood dyscrasias can occur."
   ]
  },
  "interactions": [
-  "Aminoglycosides, cisplatin, vancomycin: more ototoxicity and nephrotoxicity",
-  "Lithium: toxicity from reduced clearance",
-  "NSAIDs: weaker diuresis and kidney injury",
-  "Digoxin: hypokalaemia raises toxicity",
-  "ACE inhibitors and ARBs: first-dose hypotension and kidney injury",
-  "Phenytoin reduces its effect"
+  "Aminoglycosides, cisplatin and vancomycin add to damage to hearing and the kidneys.",
+  "It reduces lithium clearance and can cause lithium toxicity.",
+  "NSAIDs weaken the diuresis and can injure the kidney.",
+  "Hypokalaemia makes digoxin more toxic.",
+  "ACE inhibitors and ARBs can cause hypotension with the first dose, and kidney injury.",
+  "Phenytoin reduces its effect."
  ],
  "contra": [
-  "Anuria",
-  "Hypersensitivity to furosemide"
+  "Do not give it in anuria.",
+  "Do not give it after hypersensitivity to furosemide."
  ],
  "cautions": [
-  "Sulfonamide allergy",
-  "Hypovolaemia; after SAH keep the patient euvolaemic",
-  "Gout, diabetes, prostatic obstruction",
-  "Hepatic coma"
+  "Take care in sulfonamide allergy.",
+  "Correct hypovolaemia. After SAH keep the patient euvolaemic.",
+  "Take care in gout, diabetes and prostatic obstruction.",
+  "Take care in hepatic coma."
  ],
  "boxed": [],
  "admin": [
-  "IV over 1 to 2 minutes; infusions no faster than 4 mg/min",
-  "Precipitates in acidic fluids: dilute in sodium chloride 0.9% or Hartmann's",
-  "Do not mix with labetalol, ciprofloxacin or milrinone",
-  "Morning dosing for oral use to avoid night-time diuresis"
+  "Give it IV over 1 to 2 minutes, or infuse it no faster than 4 mg/min.",
+  "It precipitates in acidic fluids, so dilute it in sodium chloride 0.9% or Hartmann's.",
+  "Do not mix it with labetalol, ciprofloxacin or milrinone.",
+  "Give oral doses in the morning, so that diuresis does not disturb the night."
  ],
  "monitor": [
-  "Urine output, fluid balance and weight",
-  "Sodium, potassium, magnesium and creatinine daily in hospital",
-  "Blood pressure, including postural",
-  "Hearing with high doses"
+  "Follow urine output, fluid balance and weight.",
+  "Check sodium, potassium, magnesium and creatinine every day in hospital.",
+  "Check blood pressure lying and standing.",
+  "Ask about hearing with high doses."
  ],
  "refs": [
   "el_furo_iv",

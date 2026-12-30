@@ -1,5 +1,5 @@
 {
- "summary": "Broad oral and IV penicillin for bites, sinus and ear infection, aspiration and mixed skin infection. Good before planned contaminated head and neck surgery. It reaches CSF poorly, so it is not for meningitis.",
+ "summary": "Co-amoxiclav is a broad oral and IV penicillin for bites, sinus and ear infection, aspiration and mixed skin infection. It suits prophylaxis before contaminated head and neck surgery. It reaches CSF poorly, so it is not for meningitis.",
  "adult": [
   {
    "for": "Treatment, 40 kg or more",
@@ -49,47 +49,47 @@
   "CrCl under 10 mL/min: 1000/200 mg once, then 500/100 mg once daily"
  ],
  "hepatic": [
-  "Use with care; check liver tests"
+  "Use it with care, and check liver tests."
  ],
  "pregnancy": [
-  "Used when needed; avoid in preterm waters-broken labour (newborn bowel disease)"
+  "It is used when needed. Avoid it in preterm labour with broken waters, because it is linked to bowel disease in the newborn."
  ],
  "lactation": [
-  "Compatible; baby may get loose stools"
+  "It is compatible with breastfeeding. The baby may have loose stools."
  ],
  "moa": "Amoxicillin blocks cell-wall synthesis. Clavulanate blocks many beta-lactamases that would destroy it.",
  "adverse": {
   "common": [
-   "Diarrhoea, nausea",
-   "Thrush, rash"
+   "Diarrhoea and nausea are common.",
+   "Thrush and rash may occur."
   ],
   "serious": [
-   "Cholestatic hepatitis, often after stopping",
-   "Anaphylaxis",
-   "C. difficile colitis",
-   "Severe skin reactions"
+   "Cholestatic hepatitis can occur, often after stopping.",
+   "Anaphylaxis can occur.",
+   "C. difficile colitis can follow.",
+   "Severe skin reactions can occur."
   ]
  },
  "interactions": [
-  "Warfarin: INR may rise",
-  "Methotrexate: cleared more slowly",
-  "Allopurinol: more rashes"
+  "With warfarin the INR may rise.",
+  "Methotrexate is cleared more slowly.",
+  "Allopurinol makes rashes more frequent."
  ],
  "contra": [
-  "Penicillin allergy",
-  "Past jaundice with co-amoxiclav"
+  "Do not give it in penicillin allergy.",
+  "Do not give it if co-amoxiclav has caused jaundice before."
  ],
  "cautions": [
-  "Glandular fever: rash",
-  "Over 65 or courses beyond 14 days: more liver injury"
+  "In glandular fever it causes a rash.",
+  "Liver injury is more likely over the age of 65 or in courses beyond 14 days."
  ],
  "admin": [
-  "IV injection over 3 to 4 minutes or infusion over 30 to 40 minutes",
-  "Oral with the start of a meal"
+  "Inject it IV over 3 to 4 minutes, or infuse it over 30 to 40 minutes.",
+  "Take the oral form at the start of a meal."
  ],
  "monitor": [
-  "Liver tests in long courses",
-  "Kidney function"
+  "Check liver tests in long courses.",
+  "Check kidney function."
  ],
  "refs": [
   "r8_coamoxiclav"

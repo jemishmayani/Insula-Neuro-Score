@@ -1,5 +1,5 @@
 {
- "summary": "Quaternary antimuscarinic given with neostigmine to block its muscarinic effects, and used to treat intraoperative bradycardia and dry secretions. It does not cross the blood-brain barrier, so central effects are few.",
+ "summary": "Glycopyrronium is an antimuscarinic given with neostigmine to block its muscarinic effects. It is also used to treat bradycardia during surgery and to dry secretions. It does not cross the blood-brain barrier, so its central effects are few.",
  "adult": [
   {
    "for": "With neostigmine for reversal",
@@ -68,56 +68,56 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Elimination falls in kidney failure (half-life about 47 minutes versus 19); a lower dose may be needed"
+  "Elimination falls in kidney failure, where the half-life is about 47 minutes against 19. A lower dose may be needed."
  ],
  "hepatic": [
-  "No specific advice in the label"
+  "The label gives no specific advice."
  ],
  "pregnancy": [
-  "Caesarean data show no harm to mother or baby; little crosses the placenta"
+  "Data from caesarean section show no harm to mother or baby, and little crosses the placenta."
  ],
  "lactation": [
-  "No data; it may reduce milk supply"
+  "There are no data. It may reduce the milk supply."
  ],
- "moa": "Competitively blocks muscarinic receptors, raising heart rate and drying secretions. Being a quaternary amine, it hardly crosses the blood-brain barrier or placenta.",
+ "moa": "It competitively blocks muscarinic receptors, which raises heart rate and dries secretions. It is a quaternary amine, so it hardly crosses the blood-brain barrier or placenta.",
  "adverse": {
   "common": [
-   "Cardiovascular: tachycardia",
-   "Anticholinergic: dry mouth, urinary retention, constipation",
-   "Eye: blurred vision",
-   "Skin: reduced sweating"
+   "Tachycardia is common.",
+   "Dry mouth, urinary retention and constipation may occur.",
+   "Vision may blur.",
+   "Sweating is reduced."
   ],
   "serious": [
-   "Eye: acute angle-closure glaucoma",
-   "Heat illness from reduced sweating",
-   "Cardiac: arrhythmia",
-   "Immune: hypersensitivity"
+   "Acute angle-closure glaucoma can occur.",
+   "Reduced sweating can lead to heat illness.",
+   "Arrhythmia can occur.",
+   "Hypersensitivity can occur."
   ]
  },
  "interactions": [
-  "Other anticholinergics (phenothiazines, antiparkinson drugs, tricyclic antidepressants): additive effects",
-  "Solid oral potassium chloride: slower gut transit may worsen gut injury"
+  "Other anticholinergic drugs add to its effects. They include phenothiazines, antiparkinson drugs and tricyclic antidepressants.",
+  "Solid oral potassium chloride stays longer in a slowed gut and may injure it more."
  ],
  "contra": [
-  "Hypersensitivity to glycopyrronium",
-  "For repeated use: glaucoma, obstructive uropathy, bowel obstruction or paralytic ileus, myasthenia gravis, severe ulcerative colitis or toxic megacolon, unstable cardiovascular state in acute bleeding"
+  "Do not give it after hypersensitivity to glycopyrronium.",
+  "Do not use it repeatedly in glaucoma, obstructive uropathy, bowel obstruction or paralytic ileus, myasthenia gravis, severe ulcerative colitis or toxic megacolon, or an unstable circulation in acute bleeding."
  ],
  "cautions": [
-  "Fever or hot environments",
-  "Tachyarrhythmia, heart failure, thyrotoxicosis",
-  "Older men with prostate enlargement"
+  "Take care in fever and hot environments.",
+  "Take care in tachyarrhythmia, heart failure and thyrotoxicosis.",
+  "Take care in older men with an enlarged prostate."
  ],
  "boxed": [],
  "admin": [
-  "Give IM or IV undiluted, or through a running saline line",
-  "Compatible in the same syringe with neostigmine",
-  "Not compatible with Hartmann's or with alkaline drugs (thiopental, sodium bicarbonate, diazepam, dexamethasone)",
-  "Vials with benzyl alcohol are not for newborns"
+  "Give it IM or IV undiluted, or through a running saline line.",
+  "It can share a syringe with neostigmine.",
+  "It is not compatible with Hartmann's or with alkaline drugs such as thiopental, sodium bicarbonate, diazepam and dexamethasone.",
+  "Vials with benzyl alcohol are not for newborns."
  ],
  "monitor": [
-  "Heart rate",
-  "Urine output and bladder",
-  "Bowel function with oral use"
+  "Check heart rate.",
+  "Check urine output and the bladder.",
+  "Ask about the bowels during oral use."
  ],
  "refs": [
   "nmb_glyco",

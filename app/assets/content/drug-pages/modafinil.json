@@ -1,5 +1,5 @@
 {
- "summary": "Wake-promoting medicine for narcolepsy, and in some countries for residual sleepiness in sleep apnoea and for shift-work disorder. It is sometimes tried off-label for fatigue after brain injury or in multiple sclerosis, with weak evidence.",
+ "summary": "Modafinil promotes wakefulness in narcolepsy. Some countries also license it for remaining sleepiness in sleep apnoea and for shift-work disorder. It is sometimes tried off-label for fatigue after brain injury or in multiple sclerosis, with weak evidence.",
  "adult": [
   {
    "for": "Narcolepsy, or sleepiness despite treatment of sleep apnoea",
@@ -38,53 +38,53 @@
  ],
  "paeds_note": "Not approved in children: serious skin reactions were seen in trials.",
  "renal": [
-  "No clear guidance in severe impairment; use the lowest effective dose"
+  "There is no clear guidance in severe impairment. Use the lowest effective dose."
  ],
  "hepatic": [
-  "Severe impairment: halve the dose (100 mg once daily)"
+  "In severe impairment halve the dose (100 mg once daily)."
  ],
  "pregnancy": [
-  "Avoid: linked to birth defects in registry data"
+  "Avoid it, because registry data link it to birth defects."
  ],
  "lactation": [
-  "Not recommended"
+  "It is not recommended."
  ],
- "moa": "Blocks dopamine reuptake and indirectly raises noradrenaline, histamine and orexin signalling in wake-promoting areas.",
+ "moa": "It blocks dopamine reuptake and indirectly raises noradrenaline, histamine and orexin signalling in areas that promote wakefulness.",
  "adverse": {
   "common": [
-   "Headache",
-   "Nausea",
-   "Anxiety, insomnia",
-   "Dizziness"
+   "Headache is common.",
+   "Nausea may occur.",
+   "Anxiety and poor sleep may occur.",
+   "Dizziness may occur."
   ],
   "serious": [
-   "Stevens-Johnson syndrome and DRESS",
-   "Psychosis, mania, suicidal thoughts",
-   "Raised blood pressure, palpitations",
-   "Angioedema, anaphylaxis"
+   "Stevens-Johnson syndrome and DRESS can occur.",
+   "Psychosis, mania and suicidal thoughts can occur.",
+   "Blood pressure can rise, and palpitations can occur.",
+   "Angioedema and anaphylaxis can occur."
   ]
  },
  "interactions": [
-  "Hormonal contraceptives: reduced effect during and for 1 month after treatment; use another method",
-  "Raises phenytoin, diazepam and warfarin effect (CYP2C19 and 2C9)",
-  "Lowers ciclosporin and other CYP3A4 substrates"
+  "It weakens hormonal contraceptives during treatment and for 1 month after. Use another method.",
+  "It raises phenytoin, diazepam and the effect of warfarin (CYP2C19 and 2C9).",
+  "It lowers ciclosporin and other CYP3A4 substrates."
  ],
  "contra": [
-  "Hypersensitivity to modafinil or armodafinil",
-  "Uncontrolled hypertension or arrhythmia (European label)"
+  "Do not give it after hypersensitivity to modafinil or armodafinil.",
+  "Do not give it in uncontrolled hypertension or arrhythmia (European label)."
  ],
  "cautions": [
-  "Left ventricular hypertrophy or mitral prolapse with previous stimulant symptoms",
-  "History of psychosis or drug misuse",
-  "Older people: consider a lower dose"
+  "Take care in left ventricular hypertrophy, or in mitral prolapse if stimulants have caused symptoms before.",
+  "Take care after psychosis or drug misuse.",
+  "In older people consider a lower dose."
  ],
  "admin": [
-  "Take in the morning to protect sleep"
+  "Take it in the morning to protect sleep."
  ],
  "monitor": [
-  "Rash, especially in the first 6 weeks: stop at once",
-  "Blood pressure and pulse",
-  "Mood and sleep"
+  "Look for a rash, especially in the first 6 weeks, and stop it at once if one appears.",
+  "Check blood pressure and pulse.",
+  "Ask about mood and sleep."
  ],
  "refs": [
   "r5_provigil"

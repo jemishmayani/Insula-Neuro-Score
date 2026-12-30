@@ -48,15 +48,15 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "No dose change; in liver disease the INR may not reflect bleeding risk"
+  "No dose change is needed. In liver disease the INR may not reflect the risk of bleeding."
  ],
  "pregnancy": [
-  "No human or animal data; use only if clearly needed"
+  "There are no human or animal data, so use it only if it is clearly needed."
  ],
  "lactation": [
-  "No data; use only if clearly needed"
+  "There are no data, so use it only if it is clearly needed."
  ],
- "moa": "Directly replaces the vitamin K-dependent clotting factors that warfarin depletes, correcting the INR within minutes. Factor VII lasts about 5 hours, so vitamin K is needed to sustain the effect.",
+ "moa": "It directly replaces the clotting factors that depend on vitamin K and that warfarin depletes, and corrects the INR within minutes. Factor VII lasts about 5 hours, so vitamin K is needed to keep the effect.",
  "adverse": {
   "common": [
    "Headache, nausea and vomiting may occur.",
@@ -84,7 +84,7 @@
   "It is made from human plasma and carries a very small risk of infection."
  ],
  "boxed": [
-  "Fatal and non-fatal arterial and venous thromboembolic events; weigh reversal benefit against thrombosis risk"
+  "Fatal and non-fatal arterial and venous thromboembolism has occurred. Weigh the benefit of reversal against the risk of thrombosis."
  ],
  "admin": [
   "Reconstitute it and start within 4 hours.",

@@ -1,5 +1,5 @@
 {
- "summary": "Sulfonamide antiseizure medicine with sodium and T-type calcium channel actions and a long half-life (about 60 hours), allowing once-daily dosing. Used for focal seizures alone or as add-on.",
+ "summary": "Zonisamide is a sulfonamide antiseizure medicine for focal seizures, used alone or as add-on. Its long half-life (about 60 hours) allows once-daily dosing.",
  "adult": [
   {
    "for": "Focal seizures, monotherapy (newly diagnosed)",
@@ -53,65 +53,65 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Titrate more slowly and use with caution",
-  "Stop in acute kidney failure or a sustained rise in creatinine",
-  "US label advises against use when GFR is below 50 mL/min"
+  "Raise the dose more slowly and use it with caution.",
+  "Stop it in acute kidney failure or if creatinine keeps rising.",
+  "The US label advises against its use when GFR is below 50 mL/min."
  ],
  "hepatic": [
-  "Mild to moderate: titrate more slowly",
-  "Severe: not recommended"
+  "In mild to moderate impairment raise the dose more slowly.",
+  "It is not recommended in severe impairment."
  ],
  "pregnancy": [
-  "Registry data show more low birth weight, preterm and small-for-age babies",
-  "Effective contraception during treatment and for 1 month after stopping"
+  "Registry data show more babies with low birth weight, preterm birth and small size for age.",
+  "Use effective contraception during treatment and for 1 month after stopping."
  ],
  "lactation": [
-  "Passes into milk at levels near maternal; the EU label advises no breastfeeding until 1 month after stopping"
+  "It passes into milk at levels near the mother's. The EU label advises no breastfeeding until 1 month after stopping."
  ],
- "moa": "Blocks voltage-gated sodium channels and T-type calcium channels, and weakly inhibits carbonic anhydrase. Metabolised by CYP3A4, so inducers shorten its half-life.",
+ "moa": "It blocks voltage-gated sodium channels and T-type calcium channels, and weakly inhibits carbonic anhydrase. CYP3A4 metabolises it, so enzyme inducers shorten its half-life.",
  "adverse": {
   "common": [
-   "Neurological: somnolence, dizziness, poor concentration, ataxia",
-   "Metabolic: anorexia and weight loss",
-   "Psychiatric: irritability and low mood",
-   "Gastrointestinal: nausea"
+   "Sleepiness, dizziness, poor concentration and ataxia are common.",
+   "Appetite and weight may fall.",
+   "Mood may be low or irritable.",
+   "Nausea may occur."
   ],
   "serious": [
-   "Kidney stones",
-   "Metabolic acidosis",
-   "Reduced sweating and heat stroke, mainly in children",
-   "Skin: SJS and TEN; DRESS",
-   "Blood dyscrasias",
-   "Eye: acute myopia and angle-closure glaucoma",
-   "Pancreatitis and rhabdomyolysis; suicidal thoughts"
+   "Kidney stones can form.",
+   "Metabolic acidosis can develop.",
+   "Reduced sweating can lead to heat stroke, mainly in children.",
+   "SJS, TEN and DRESS can occur.",
+   "Blood counts may fall.",
+   "Acute myopia and angle-closure glaucoma can occur.",
+   "Pancreatitis, rhabdomyolysis and suicidal thoughts have been reported."
   ]
  },
  "interactions": [
-  "Phenytoin, carbamazepine, phenobarbital and rifampicin roughly halve zonisamide exposure",
-  "Topiramate and acetazolamide: more acidosis and stones",
-  "Anticholinergic drugs: more heat stroke risk",
-  "Other drugs that promote stones: avoid"
+  "Phenytoin, carbamazepine, phenobarbital and rifampicin roughly halve its exposure.",
+  "Topiramate and acetazolamide add to acidosis and stones.",
+  "Anticholinergic drugs add to the risk of heat stroke.",
+  "Avoid other drugs that promote stones."
  ],
  "contra": [
-  "Hypersensitivity to zonisamide or sulfonamides",
-  "Peanut or soya allergy (capsules contain soya oil)"
+  "Do not give it after hypersensitivity to zonisamide or a sulfonamide.",
+  "Do not give it in peanut or soya allergy, because the capsules contain soya oil."
  ],
  "cautions": [
-  "History of kidney stones or acidosis",
-  "Underweight children: weight loss",
-  "Hot weather and exercise in children"
+  "Take care in a patient with a history of kidney stones or acidosis.",
+  "Underweight children may lose more weight.",
+  "Children are at risk in hot weather and during exercise."
  ],
  "boxed": [],
  "admin": [
-  "Oral once or twice daily, with or without food",
-  "Encourage fluids to reduce stone risk",
-  "Reduce by about 100 mg each week when stopping"
+  "Give it by mouth once or twice daily, with or without food.",
+  "Encourage fluids to reduce the risk of stones.",
+  "Reduce it by about 100 mg each week when stopping."
  ],
  "monitor": [
-  "Bicarbonate, especially in children",
-  "Weight and growth",
-  "Kidney function",
-  "Rash and mood"
+  "Check bicarbonate, especially in children.",
+  "Follow weight and growth.",
+  "Check kidney function.",
+  "Look for a rash, and ask about mood."
  ],
  "refs": [
   "r3n_zonegran",

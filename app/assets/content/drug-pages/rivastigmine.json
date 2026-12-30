@@ -1,5 +1,5 @@
 {
- "summary": "Acetylcholinesterase and butyrylcholinesterase inhibitor for mild to moderate Alzheimer's dementia and Parkinson's disease dementia. Available as capsules and a daily patch.",
+ "summary": "Rivastigmine inhibits acetylcholinesterase and butyrylcholinesterase. It treats mild to moderate Alzheimer's dementia and Parkinson's disease dementia, as capsules or a daily patch.",
  "adult": [
   {
    "for": "Alzheimer's dementia or Parkinson's disease dementia",
@@ -33,65 +33,65 @@
  "paeds": [],
  "paeds_note": "No paediatric indication.",
  "renal": [
-  "No dose change, but titrate carefully by tolerance"
+  "No dose change is needed, but titrate carefully by tolerance."
  ],
  "hepatic": [
-  "Mild to moderate: titrate carefully; may tolerate only lower doses",
-  "Severe: not studied; use with great caution"
+  "In mild to moderate impairment titrate carefully. The patient may tolerate only lower doses.",
+  "It has not been studied in severe impairment, so use it with great caution."
  ],
  "pregnancy": [
-  "Not unless clearly needed; no human data"
+  "Use it only if it is clearly needed. There are no human data."
  ],
  "lactation": [
-  "Passes into animal milk; do not breastfeed"
+  "It passes into animal milk, so do not breastfeed."
  ],
- "moa": "Pseudo-irreversible carbamate inhibitor of acetylcholinesterase and butyrylcholinesterase, raising brain acetylcholine. It is broken down by the cholinesterases themselves, with little liver involvement.",
+ "moa": "It is a carbamate that inhibits acetylcholinesterase and butyrylcholinesterase almost irreversibly, which raises acetylcholine in the brain. The cholinesterases themselves break it down, with little work for the liver.",
  "adverse": {
   "common": [
-   "Gut: nausea, vomiting, diarrhoea, anorexia, dose-related",
-   "Weight loss",
-   "Nervous system: dizziness, headache, tremor",
-   "Skin: application site redness and itch with the patch"
+   "Nausea, vomiting, diarrhoea and poor appetite are common and depend on the dose.",
+   "Weight may fall.",
+   "Dizziness, headache and tremor may occur.",
+   "The skin under the patch may redden and itch."
   ],
   "serious": [
-   "Bradycardia, heart block and syncope",
-   "Severe vomiting with dehydration, sometimes oesophageal rupture",
-   "Worsening parkinsonism in Parkinson's disease dementia",
-   "Seizures (rare)",
-   "Allergic contact dermatitis spreading beyond the patch"
+   "Bradycardia, heart block and syncope can occur.",
+   "Severe vomiting can cause dehydration and sometimes rupture of the oesophagus.",
+   "In Parkinson's disease dementia parkinsonism can worsen.",
+   "Seizures are rare.",
+   "Allergic contact dermatitis can spread beyond the patch."
   ]
  },
  "interactions": [
-  "Suxamethonium-type relaxants: block may be exaggerated",
-  "Other cholinomimetics: do not combine",
-  "Anticholinergics (oxybutynin, tolterodine): opposing effects",
-  "Beta-blockers and other bradycardic drugs: bradycardia and syncope",
-  "Metoclopramide: additive extrapyramidal effects; avoid",
-  "QT-prolonging drugs: caution"
+  "Block from suxamethonium-type relaxants may be exaggerated.",
+  "Do not combine it with other cholinomimetics.",
+  "Oxybutynin, tolterodine and other anticholinergics oppose it.",
+  "Beta-blockers and other drugs that slow the heart can cause bradycardia and syncope with it.",
+  "Avoid metoclopramide, which adds to extrapyramidal effects.",
+  "Take care with drugs that prolong the QT interval."
  ],
  "contra": [
-  "Hypersensitivity to rivastigmine or other carbamates",
-  "Previous allergic contact dermatitis to the patch"
+  "Do not give it after hypersensitivity to rivastigmine or other carbamates.",
+  "Do not give it after allergic contact dermatitis from the patch."
  ],
  "cautions": [
-  "Sick sinus syndrome or conduction disease",
-  "Peptic ulcer",
-  "Asthma or COPD",
-  "Seizure disorder",
-  "Body weight under 50 kg: more adverse effects"
+  "Take care in sick sinus syndrome or conduction disease.",
+  "Take care in peptic ulcer.",
+  "Take care in asthma or COPD.",
+  "Take care in a seizure disorder.",
+  "Below 50 kg adverse effects are more frequent."
  ],
  "boxed": [],
  "admin": [
-  "Capsules: with morning and evening meals, swallowed whole",
-  "Patch: apply to clean, dry, hairless skin on the back, upper arm or chest; replace every 24 hours",
-  "Remove the old patch first; do not reuse the same site within 14 days",
-  "Restart at the lowest dose after more than 3 days off"
+  "Take capsules with morning and evening meals, and swallow them whole.",
+  "Apply the patch to clean, dry, hairless skin on the back, upper arm or chest, and replace it every 24 hours.",
+  "Remove the old patch first, and do not reuse the same site within 14 days.",
+  "After more than 3 days off it, restart at the lowest dose."
  ],
  "monitor": [
-  "Weight",
-  "Pulse",
-  "Tremor and parkinsonism",
-  "Skin at patch sites"
+  "Check weight.",
+  "Check the pulse.",
+  "Watch for tremor and parkinsonism.",
+  "Look at the skin at patch sites."
  ],
  "refs": [
   "r3n_rivastigmine_caps",

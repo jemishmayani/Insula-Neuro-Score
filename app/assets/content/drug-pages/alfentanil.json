@@ -1,5 +1,5 @@
 {
- "summary": "Very fast, short-acting opioid for brief intense stimuli such as laryngoscopy, skull-pin placement and short procedures.",
+ "summary": "Alfentanil is a very fast, short-acting opioid for brief, intense stimuli such as laryngoscopy and skull-pin placement, and for short procedures.",
  "adult": [
   {
    "for": "Short procedures, breathing spontaneously",
@@ -50,55 +50,55 @@
  ],
  "paeds_note": "US label: not recommended under 12 years. Used in children in the UK by anaesthetists.",
  "renal": [
-  "No change; more free drug in kidney failure, so titrate"
+  "No change is needed. More of the drug is free in kidney failure, so titrate it."
  ],
  "hepatic": [
-  "Longer effect: smaller doses and slower repeats"
+  "Its effect lasts longer, so give smaller doses and repeat them more slowly."
  ],
  "pregnancy": [
-  "Use only if needed; newborn breathing may be depressed after delivery"
+  "Use it only if needed. The newborn's breathing may be depressed after delivery."
  ],
  "lactation": [
-  "A single dose passes into milk in tiny amounts; usual to resume when awake"
+  "A single dose passes into milk in tiny amounts. Breastfeeding usually resumes once the mother is awake."
  ],
- "moa": "Mu-opioid agonist. Most of the drug is un-ionised at body pH, so it crosses into the brain faster than fentanyl and wears off sooner.",
+ "moa": "It is a mu-opioid agonist. Most of the drug is un-ionised at body pH, so it crosses into the brain faster than fentanyl and wears off sooner.",
  "adverse": {
   "common": [
-   "Slow breathing",
-   "Hypotension, bradycardia",
-   "Nausea and vomiting, itching"
+   "Breathing slows.",
+   "Hypotension and bradycardia are common.",
+   "Nausea, vomiting and itching may occur."
   ],
   "serious": [
-   "Apnoea",
-   "Chest wall rigidity with fast or large doses",
-   "Serotonin syndrome with interacting drugs"
+   "Apnoea can occur.",
+   "The chest wall can become rigid with fast or large doses.",
+   "Serotonin syndrome can occur with interacting drugs."
   ]
  },
  "interactions": [
-  "CYP3A4 inhibitors (erythromycin, clarithromycin, azoles): prolonged breathing depression",
-  "Benzodiazepines, propofol and other sedatives: additive hypotension and breathing depression",
-  "MAO inhibitors: avoid within 14 days"
+  "CYP3A4 inhibitors such as erythromycin, clarithromycin and azoles prolong the depression of breathing.",
+  "Benzodiazepines, propofol and other sedatives add to hypotension and depressed breathing.",
+  "Avoid it within 14 days of an MAO inhibitor."
  ],
  "contra": [
-  "Hypersensitivity to alfentanil or other opioids"
+  "Do not give it after hypersensitivity to alfentanil or another opioid."
  ],
  "cautions": [
-  "Raised ICP without controlled ventilation: carbon dioxide rises and so does ICP",
-  "Older or frail patients: reduce the dose"
+  "When ICP is raised and ventilation is not controlled, carbon dioxide rises and ICP rises with it.",
+  "Reduce the dose in older or frail patients."
  ],
  "boxed": [
-  "Give only where staff can manage the airway and breathing",
-  "Profound sedation and death with benzodiazepines or other depressants",
-  "CYP3A4 inhibitors can raise levels"
+  "Give it only where staff can manage the airway and breathing.",
+  "Benzodiazepines or other depressants can cause profound sedation and death with it.",
+  "CYP3A4 inhibitors can raise its level."
  ],
  "admin": [
-  "Give induction doses slowly, over about 3 minutes",
-  "Use lean body weight when more than 20% above ideal weight",
-  "Label syringes: micrograms/mL strengths vary"
+  "Give an induction dose slowly, over about 3 minutes.",
+  "Use lean body weight when the patient is more than 20% above ideal weight.",
+  "Label the syringes, because the strengths in micrograms/mL vary."
  ],
  "monitor": [
-  "Oxygen saturation, capnography, blood pressure",
-  "Breathing for some time after the last dose"
+  "Monitor oxygen saturation, capnography and blood pressure.",
+  "Watch breathing for some time after the last dose."
  ],
  "refs": [
   "r5_alfentanil"

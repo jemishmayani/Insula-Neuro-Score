@@ -1,5 +1,5 @@
 {
- "summary": "Oral full mu-opioid agonist available as immediate-release and prolonged-release tablets, about 1.5 to 2 times as potent as oral morphine. Used for severe acute and cancer pain.",
+ "summary": "Oxycodone is an oral full mu-opioid agonist, about 1.5 to 2 times as potent as oral morphine. It comes as immediate-release and prolonged-release tablets, and is used for severe acute pain and cancer pain.",
  "adult": [
   {
    "for": "Severe pain, immediate release",
@@ -41,68 +41,68 @@
  "paeds": [],
  "paeds_note": "UK products are not recommended under 12 years; US prolonged-release use from 11 years is only in opioid-tolerant patients under specialists.",
  "renal": [
-  "Reduce the starting dose by 50% and titrate (UK)",
-  "Metabolites accumulate; monitor sedation"
+  "The UK label advises reducing the starting dose by 50% and titrating.",
+  "Metabolites accumulate, so watch sedation."
  ],
  "hepatic": [
-  "Mild impairment: start at 50% of the usual dose",
-  "UK SmPC contraindicates moderate to severe impairment"
+  "In mild impairment start at 50% of the usual dose.",
+  "The UK label contraindicates it in moderate to severe impairment."
  ],
  "pregnancy": [
-  "Avoid where possible; prolonged use causes neonatal withdrawal",
-  "Use near delivery can depress neonatal breathing"
+  "Avoid it where possible, because prolonged use causes neonatal withdrawal.",
+  "Given near delivery, it can depress the newborn's breathing."
  ],
  "lactation": [
-  "Passes into milk; UK advises against breastfeeding",
-  "If used, give the lowest dose briefly and watch the infant for sedation"
+  "It passes into milk, and the UK advises against breastfeeding.",
+  "If it is used, give the lowest dose briefly and watch the infant for sedation."
  ],
- "moa": "Full mu-opioid agonist with some kappa activity, metabolised by CYP3A4 to noroxycodone and by CYP2D6 to oxymorphone. High oral bioavailability (60 to 87%).",
+ "moa": "It is a full mu-opioid agonist with some kappa activity. CYP3A4 metabolises it to noroxycodone and CYP2D6 to oxymorphone. Its oral bioavailability is high (60 to 87%).",
  "adverse": {
   "common": [
-   "Gastrointestinal: constipation, nausea, vomiting",
-   "Neurological: sedation, dizziness, confusion in older people",
-   "Itch, sweating"
+   "Constipation, nausea and vomiting are common.",
+   "Sedation and dizziness occur, and older people may be confused.",
+   "Itching and sweating may occur."
   ],
   "serious": [
-   "Respiratory depression",
-   "Fatal overdose if prolonged-release tablets are crushed or chewed",
-   "Dependence, addiction and misuse",
-   "Hypotension"
+   "Respiratory depression can occur.",
+   "Crushing or chewing a prolonged-release tablet can cause a fatal overdose.",
+   "Dependence, addiction and misuse can occur.",
+   "Blood pressure can fall."
   ]
  },
  "interactions": [
-  "CYP3A4 inhibitors (clarithromycin, azoles, ritonavir): higher levels and fatal respiratory depression",
-  "CYP3A4 inducers (rifampicin, carbamazepine, phenytoin): loss of analgesia; stopping them raises levels",
-  "Benzodiazepines, gabapentinoids, alcohol: profound sedation and death",
-  "Serotonergic drugs: serotonin syndrome reported",
-  "MAOIs: avoid"
+  "CYP3A4 inhibitors such as clarithromycin, azoles and ritonavir raise its level and can cause fatal respiratory depression.",
+  "CYP3A4 inducers such as rifampicin, carbamazepine and phenytoin reduce its pain relief. Stopping them raises its level.",
+  "Benzodiazepines, gabapentinoids and alcohol can cause profound sedation and death with it.",
+  "Serotonin syndrome has been reported with serotonergic drugs.",
+  "Avoid it with MAO inhibitors."
  ],
  "contra": [
-  "Severe respiratory depression or hypercapnia",
-  "Paralytic ileus, acute abdomen, delayed gastric emptying",
-  "Severe COPD, cor pulmonale, severe asthma",
-  "Moderate to severe hepatic impairment (UK)",
-  "Hypersensitivity"
+  "Do not give it in severe respiratory depression or hypercapnia.",
+  "Do not give it in paralytic ileus, acute abdomen or delayed gastric emptying.",
+  "Do not give it in severe COPD, cor pulmonale or severe asthma.",
+  "The UK label excludes moderate to severe hepatic impairment.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Head injury or raised ICP",
-  "Older and frail patients",
-  "History of substance misuse"
+  "Take care in head injury or raised ICP.",
+  "Take care in older and frail patients.",
+  "Take care in a patient with a history of substance misuse."
  ],
  "boxed": [
-  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
-  "US class warning: accidental ingestion, neonatal withdrawal, CYP3A4 interactions and benzodiazepines",
-  "Swallow prolonged-release tablets whole: crushing can release a fatal dose"
+  "The US label of every opioid warns of addiction, abuse and misuse, and of life-threatening respiratory depression.",
+  "It also warns of accidental ingestion, neonatal withdrawal, CYP3A4 interactions and the danger with benzodiazepines.",
+  "Prolonged-release tablets must be swallowed whole, because crushing can release a fatal dose."
  ],
  "admin": [
-  "Prescribe by brand and release form",
-  "Give a laxative regularly",
-  "Taper gradually after regular use"
+  "Prescribe it by brand and release form.",
+  "Give a laxative regularly.",
+  "Taper it gradually after regular use."
  ],
  "monitor": [
-  "Pain, sedation and respiratory rate",
-  "Bowel function",
-  "Signs of misuse or diversion"
+  "Follow pain, sedation and respiratory rate.",
+  "Ask about the bowels.",
+  "Look for signs of misuse or diversion."
  ],
  "refs": [
   "pn_oxynorm_uk",

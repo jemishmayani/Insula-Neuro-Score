@@ -1,5 +1,5 @@
 {
- "summary": "Once-daily dopamine agonist patch for Parkinson's disease and restless legs syndrome. Because it needs no swallowing, it is also used when a patient with Parkinson's disease is nil by mouth.",
+ "summary": "Rotigotine is a once-daily dopamine agonist patch for Parkinson's disease and restless legs syndrome. Because it needs no swallowing, it is also used when a patient with Parkinson's disease is nil by mouth.",
  "adult": [
   {
    "for": "Parkinson's disease, early stage",
@@ -52,54 +52,54 @@
  ],
  "paeds_note": "Not established in children.",
  "renal": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "hepatic": [
-  "No dose change in mild or moderate impairment; not studied in severe impairment"
+  "No dose change is needed in mild or moderate impairment. It has not been studied in severe impairment."
  ],
  "pregnancy": [
-  "Too little human data; use only if the benefit outweighs the risk"
+  "There are too few human data. Use it only if the benefit outweighs the risk."
  ],
  "lactation": [
-  "May suppress lactation; not advised"
+  "It may suppress lactation and is not advised."
  ],
- "moa": "Stimulates D3, D2 and D1 dopamine receptors, replacing some of the lost dopamine signal in the striatum. The patch gives a steady level over 24 hours.",
+ "moa": "It stimulates D3, D2 and D1 dopamine receptors, which replaces some of the lost dopamine signal in the striatum. The patch gives a steady level over 24 hours.",
  "adverse": {
   "common": [
-   "Application-site reactions",
-   "Nausea and vomiting",
-   "Sleepiness, dizziness",
-   "Ankle oedema"
+   "The skin under the patch may react.",
+   "Nausea and vomiting are common.",
+   "Sleepiness and dizziness may occur.",
+   "The ankles may swell."
   ],
   "serious": [
-   "Sudden sleep onset",
-   "Hallucinations and psychosis",
-   "Impulse control disorders",
-   "Postural hypotension",
-   "Withdrawal syndrome if stopped abruptly"
+   "Sleep can come on suddenly.",
+   "Hallucinations and psychosis can occur.",
+   "Impulse control disorders can occur.",
+   "Blood pressure can fall on standing.",
+   "Stopping it suddenly can cause a withdrawal syndrome."
   ]
  },
  "interactions": [
-  "Antipsychotics and metoclopramide: oppose its effect",
-  "Alcohol and sedatives: additive sleepiness",
-  "Levodopa: more dyskinesia; the levodopa dose may need reducing"
+  "Antipsychotics and metoclopramide oppose its effect.",
+  "Alcohol and sedatives add to sleepiness.",
+  "With levodopa dyskinesia is more likely, and the levodopa dose may need reducing."
  ],
  "contra": [
-  "Hypersensitivity to rotigotine or the patch components"
+  "Do not give it after hypersensitivity to rotigotine or the parts of the patch."
  ],
  "cautions": [
-  "Contains sodium metabisulfite: allergic reactions in sulfite-sensitive people",
-  "Delirium or psychosis: worsens confusion"
+  "It contains sodium metabisulfite, which can cause allergic reactions in people sensitive to sulfite.",
+  "In delirium or psychosis it worsens confusion."
  ],
  "admin": [
-  "Apply to clean, dry, intact skin and press for 30 seconds; rotate sites and do not reuse a site for 14 days",
-  "Remove before MRI or cardioversion: the backing contains aluminium and can burn",
-  "Do not cut the patch; keep heat sources away from it"
+  "Apply it to clean, dry, intact skin and press for 30 seconds. Rotate sites, and do not reuse one for 14 days.",
+  "Remove it before MRI or cardioversion, because the backing contains aluminium and can burn.",
+  "Do not cut the patch, and keep heat away from it."
  ],
  "monitor": [
-  "Lying and standing blood pressure",
-  "Sleepiness, hallucinations and compulsive behaviour",
-  "Skin at the patch site"
+  "Check blood pressure lying and standing.",
+  "Ask about sleepiness, hallucinations and compulsive behaviour.",
+  "Look at the skin under the patch."
  ],
  "refs": [
   "r5_neupro",

@@ -1,5 +1,5 @@
 {
- "summary": "First choice for Candida in the blood of ICU patients. Few interactions and kind to kidneys. It does not reach brain, eye or urine well, so not for fungal meningitis.",
+ "summary": "Caspofungin is the first choice for Candida in the blood of ICU patients. It has few interactions and spares the kidneys. It reaches the brain, eye and urine poorly, so it is not for fungal meningitis.",
  "adult": [
   {
    "for": "Invasive candidiasis, or fungal cover in neutropenic fever",
@@ -39,50 +39,50 @@
   }
  ],
  "renal": [
-  "No change"
+  "No change is needed."
  ],
  "hepatic": [
-  "Moderate impairment: 70 mg on day 1, then 35 mg once daily",
-  "Severe: no data"
+  "In moderate impairment give 70 mg on day 1, then 35 mg once daily.",
+  "There are no data in severe impairment."
  ],
  "pregnancy": [
-  "Harmful in animals; use only if essential"
+  "It is harmful in animals, so use it only if essential."
  ],
  "lactation": [
-  "Not known"
+  "It is not known whether it enters milk."
  ],
- "moa": "Blocks glucan synthase, so the fungal cell wall weakens and bursts.",
+ "moa": "It blocks glucan synthase, so the fungal cell wall weakens and bursts.",
  "adverse": {
   "common": [
-   "Fever, chills, rash",
-   "Raised liver enzymes",
-   "Low potassium"
+   "Fever, chills and rash may occur.",
+   "Liver enzymes may rise.",
+   "Potassium may fall."
   ],
   "serious": [
-   "Anaphylaxis",
-   "Hepatitis",
-   "Severe skin reactions"
+   "Anaphylaxis can occur.",
+   "Hepatitis can occur.",
+   "Severe skin reactions can occur."
   ]
  },
  "interactions": [
-  "Phenytoin, carbamazepine and dexamethasone: consider 70 mg daily",
-  "Rifampicin: 70 mg daily",
-  "Ciclosporin: liver enzymes rise",
-  "Tacrolimus: level falls"
+  "With phenytoin, carbamazepine or dexamethasone consider 70 mg daily.",
+  "With rifampicin give 70 mg daily.",
+  "With ciclosporin liver enzymes rise.",
+  "The tacrolimus level falls."
  ],
  "contra": [
-  "Hypersensitivity to an echinocandin"
+  "Do not give it after hypersensitivity to an echinocandin."
  ],
  "cautions": [
-  "Brain, eye or urinary Candida: choose another drug"
+  "For Candida in the brain, eye or urine choose another drug."
  ],
  "admin": [
-  "Infuse over about 1 hour",
-  "Never dilute in glucose"
+  "Infuse it over about 1 hour.",
+  "Never dilute it in glucose."
  ],
  "monitor": [
-  "Liver tests, potassium",
-  "Repeat blood cultures; eye examination in candidaemia"
+  "Check liver tests and potassium.",
+  "In candidaemia repeat blood cultures and examine the eyes."
  ],
  "refs": [
   "r8_caspofungin"

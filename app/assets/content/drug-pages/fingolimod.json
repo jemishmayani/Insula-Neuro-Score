@@ -1,5 +1,5 @@
 {
- "summary": "Oral sphingosine 1-phosphate receptor modulator that keeps lymphocytes in lymph nodes. Used for highly active relapsing-remitting multiple sclerosis; the first dose needs cardiac monitoring.",
+ "summary": "Fingolimod is an oral sphingosine 1-phosphate receptor modulator that keeps lymphocytes in lymph nodes. It treats highly active relapsing-remitting multiple sclerosis. The first dose needs cardiac monitoring.",
  "adult": [
   {
    "for": "Highly active relapsing-remitting multiple sclerosis",
@@ -38,71 +38,71 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change expected from mild to severe impairment, based on pharmacology studies"
+  "Pharmacology studies suggest no dose change in mild to severe impairment."
  ],
  "hepatic": [
-  "Severe impairment (Child-Pugh C): contraindicated",
-  "Mild or moderate: no dose change, but start with caution"
+  "It is contraindicated in severe impairment (Child-Pugh C).",
+  "In mild or moderate impairment no dose change is needed, but start with caution."
  ],
  "pregnancy": [
-  "Contraindicated: about a two-fold rise in major malformations (heart, kidney, skeletal) in postmarketing data",
-  "Stop 2 months before a planned pregnancy; effective contraception during and for 2 months after treatment"
+  "It is contraindicated. Major malformations of the heart, kidney and skeleton were about twice as frequent in postmarketing data.",
+  "Stop it 2 months before a planned pregnancy. Use effective contraception during treatment and for 2 months after."
  ],
  "lactation": [
-  "Do not breastfeed; passes into milk in animals"
+  "Do not breastfeed, because it passes into milk in animals."
  ],
- "moa": "Phosphorylated to fingolimod phosphate, which down-regulates S1P1 receptors on lymphocytes so they stay in lymph nodes and fewer enter the CNS. S1P receptors on atrial cells explain the first-dose slowing of heart rate and AV conduction.",
+ "moa": "It is converted to fingolimod phosphate, which removes S1P1 receptors from lymphocytes. They then stay in lymph nodes and fewer enter the CNS. S1P receptors on atrial cells explain why the first dose slows heart rate and AV conduction.",
  "adverse": {
   "common": [
-   "Cardiac: transient bradycardia after the first dose",
-   "Liver: raised transaminases",
-   "Infection: respiratory infections, influenza, herpes",
-   "Other: headache, diarrhoea, back pain, cough"
+   "After the first dose the heart may slow for a short time.",
+   "Transaminases may rise.",
+   "Respiratory infections, influenza and herpes may occur.",
+   "Headache, diarrhoea, back pain and cough may occur."
   ],
   "serious": [
-   "Second- or third-degree AV block after the first dose",
-   "Macular oedema, mostly in the first 3 to 4 months; higher risk with diabetes or uveitis",
-   "Opportunistic infection: cryptococcal meningitis, PML, disseminated zoster",
-   "Skin cancers, especially basal cell carcinoma",
-   "Posterior reversible encephalopathy syndrome",
-   "Severe MS rebound after stopping"
+   "After the first dose second- or third-degree AV block can occur.",
+   "Macular oedema can occur, mostly in the first 3 to 4 months. Diabetes or uveitis raises the risk.",
+   "Opportunistic infection includes cryptococcal meningitis, PML and disseminated zoster.",
+   "Skin cancers can occur, especially basal cell carcinoma.",
+   "Posterior reversible encephalopathy syndrome can occur.",
+   "After stopping it MS can rebound severely."
   ]
  },
  "interactions": [
-  "Class Ia and III antiarrhythmics: contraindicated",
-  "Beta-blockers, verapamil, diltiazem, ivabradine, digoxin, cholinesterase inhibitors: additive bradycardia; seek cardiology advice",
-  "QT-prolonging drugs: avoid at initiation",
-  "Ketoconazole: fingolimod exposure about 1.7-fold higher",
-  "Carbamazepine and other strong inducers: exposure lower",
-  "Live vaccines: avoid during and for 2 months after treatment",
-  "Other immunosuppressants and antineoplastics: additive immune suppression"
+  "Class Ia and III antiarrhythmics are contraindicated.",
+  "Beta-blockers, verapamil, diltiazem, ivabradine, digoxin and cholinesterase inhibitors add to bradycardia. Ask for cardiology advice.",
+  "When starting it avoid drugs that prolong the QT interval.",
+  "Ketoconazole raises its exposure about 1.7 times.",
+  "Carbamazepine and other strong inducers lower its exposure.",
+  "Avoid live vaccines during treatment and for 2 months after.",
+  "Other immunosuppressants and antineoplastics add to immune suppression."
  ],
  "contra": [
-  "MI, unstable angina, stroke, TIA or decompensated heart failure in the last 6 months; NYHA III or IV heart failure",
-  "Mobitz II or third-degree AV block or sick sinus syndrome without a pacemaker; QTc 500 ms or more",
-  "Immunodeficiency, severe active or chronic infection, or suspected PML",
-  "Active malignancy",
-  "Severe liver impairment",
-  "Pregnancy, or no effective contraception"
+  "Do not give it within 6 months of MI, unstable angina, stroke, TIA or decompensated heart failure, or in NYHA III or IV heart failure.",
+  "Do not give it in Mobitz II or third-degree AV block or sick sinus syndrome without a pacemaker, or when QTc is 500 ms or more.",
+  "Do not give it in immunodeficiency, severe active or chronic infection, or suspected PML.",
+  "Do not give it in active malignancy.",
+  "Do not give it in severe liver impairment.",
+  "Do not give it in pregnancy or without effective contraception."
  ],
  "cautions": [
-  "Diabetes or uveitis: higher risk of macular oedema",
-  "Severe respiratory disease: FEV1 may fall",
-  "Older adults over 65: little data",
-  "Varicella antibody negative: vaccinate and wait 1 month before starting"
+  "In diabetes or uveitis macular oedema is more likely.",
+  "In severe respiratory disease FEV1 may fall.",
+  "There are few data in adults over 65.",
+  "If the patient has no varicella antibody, vaccinate and wait 1 month before starting."
  ],
  "boxed": [],
  "admin": [
-  "Give the first dose in a setting with ECG monitoring",
-  "Swallow the capsule whole; do not open",
-  "Treat symptomatic bradycardia after the first dose as needed, for example with atropine"
+  "Give the first dose where the ECG can be monitored.",
+  "Swallow the capsule whole, and do not open it.",
+  "If the first dose causes symptoms from bradycardia, treat them, for example with atropine."
  ],
  "monitor": [
-  "ECG, pulse and blood pressure for at least 6 hours after the first dose",
-  "Eye examination 3 to 4 months after starting",
-  "Liver tests at months 1, 3, 6, 9 and 12, then periodically",
-  "Full blood count; interrupt if lymphocytes are confirmed below 0.2 x 10^9/L",
-  "Skin check every 6 to 12 months"
+  "After the first dose monitor the ECG, pulse and blood pressure for at least 6 hours.",
+  "Examine the eyes 3 to 4 months after starting.",
+  "Check liver tests at months 1, 3, 6, 9 and 12, and then periodically.",
+  "Check the full blood count. Interrupt it if lymphocytes are confirmed below 0.2 x 10^9/L.",
+  "Check the skin every 6 to 12 months."
  ],
  "refs": [
   "r3n_gilenya",

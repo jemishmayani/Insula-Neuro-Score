@@ -1,5 +1,5 @@
 {
- "summary": "Atypical antipsychotic used off-label for agitated delirium in ICU and for psychosis in Parkinson's disease or Lewy body dementia. Licensed for schizophrenia, bipolar disorder and as an add-on for depression.",
+ "summary": "Quetiapine is an atypical antipsychotic. It is used off-label for agitated delirium in ICU and for psychosis in Parkinson's disease or Lewy body dementia. It is licensed for schizophrenia, bipolar disorder and as an add-on for depression.",
  "adult": [
   {
    "for": "ICU delirium with agitation (off-label)",
@@ -81,63 +81,62 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "Start 25 mg/day and increase by 25 to 50 mg/day"
+  "Start with 25 mg/day and increase it by 25 to 50 mg/day."
  ],
  "pregnancy": [
-  "Third-trimester exposure: neonatal extrapyramidal and withdrawal symptoms",
-  "Use it only if the benefit justifies the risk"
+  "After exposure in the third trimester the newborn may have extrapyramidal and withdrawal symptoms."
  ],
  "lactation": [
-  "Passes into milk in small amounts; weigh benefit and watch the infant for sedation"
+  "Small amounts pass into milk. Weigh the benefit, and watch the infant for sedation."
  ],
- "moa": "Blocks serotonin 5-HT2A and dopamine D2 receptors, with fast D2 dissociation and so few extrapyramidal effects. Strong H1 and alpha-1 block explains sedation and hypotension.",
+ "moa": "It blocks serotonin 5-HT2A and dopamine D2 receptors. It leaves D2 quickly, so extrapyramidal effects are few. It strongly blocks H1 and alpha-1 receptors, which explains the sedation and hypotension.",
  "adverse": {
   "common": [
-   "Nervous system: sedation, dizziness, headache",
-   "Cardiovascular: postural hypotension, tachycardia",
-   "Anticholinergic: dry mouth, constipation",
-   "Metabolic: weight gain, raised glucose and lipids"
+   "Sedation, dizziness and headache are common.",
+   "Blood pressure may fall on standing, and the heart may beat fast.",
+   "Dry mouth and constipation may occur.",
+   "Weight, glucose and lipids may rise."
   ],
   "serious": [
-   "QT prolongation",
-   "Neuroleptic malignant syndrome",
-   "Syncope and falls",
-   "Seizures",
-   "Neutropenia and agranulocytosis (rare)",
-   "Tardive dyskinesia"
+   "The QT interval can lengthen.",
+   "Neuroleptic malignant syndrome can occur.",
+   "Syncope and falls can occur.",
+   "Seizures can occur.",
+   "Neutropenia and agranulocytosis are rare.",
+   "Tardive dyskinesia can occur."
   ]
  },
  "interactions": [
-  "Strong CYP3A4 inhibitors (clarithromycin, ketoconazole, ritonavir): reduce dose to one sixth",
-  "CYP3A4 inducers (phenytoin, carbamazepine, rifampicin): levels fall sharply; may need up to 5 times the dose",
-  "QT-prolonging drugs: additive risk",
-  "Opioids, benzodiazepines, alcohol: sedation and respiratory depression",
-  "Antihypertensives: postural hypotension"
+  "With clarithromycin, ketoconazole, ritonavir or another strong CYP3A4 inhibitor reduce the dose to one sixth.",
+  "Phenytoin, carbamazepine and rifampicin induce CYP3A4 and lower its level sharply. It may need up to 5 times the dose.",
+  "Other drugs that prolong the QT interval add to the risk.",
+  "Opioids, benzodiazepines and alcohol add to sedation and respiratory depression.",
+  "Antihypertensives add to the fall in blood pressure on standing."
  ],
  "contra": [
-  "Hypersensitivity",
-  "Strong CYP3A4 inhibitors (UK SmPC)"
+  "Do not give it to a patient with hypersensitivity to it.",
+  "Do not give it with a strong CYP3A4 inhibitor (UK label)."
  ],
  "cautions": [
-  "Congenital long QT or other QT-prolonging drugs",
-  "Older people: falls, confusion and stroke risk in dementia",
-  "Diabetes: check glucose",
-  "Do not continue ICU-started doses after discharge without a reason"
+  "Take care in congenital long QT or with other drugs that prolong the QT interval.",
+  "Older people may fall or become confused, and in dementia stroke is a risk.",
+  "In diabetes check glucose.",
+  "If it was started in ICU do not continue it after discharge without a reason."
  ],
  "boxed": [
-  "Antipsychotics raise the risk of death in older people with dementia-related psychosis; not approved for that use",
-  "Antidepressant-indication warning: suicidal thoughts in children, adolescents and young adults"
+  "Antipsychotics raise the risk of death in older people with dementia-related psychosis. It is not approved for that use.",
+  "For its use in depression the warning is for suicidal thoughts in children, adolescents and young adults."
  ],
  "admin": [
-  "Immediate-release tablets can be crushed and given by tube",
-  "Do not crush extended-release tablets",
-  "Give most of the dose at night to use the sedation"
+  "Immediate-release tablets can be crushed and given by tube.",
+  "Do not crush extended-release tablets.",
+  "Give most of the dose at night, so that sedation helps sleep."
  ],
  "monitor": [
-  "QTc when combined with other QT drugs",
-  "Blood pressure lying and standing",
-  "Glucose, lipids and weight with longer use",
-  "Daily review of need in ICU"
+  "With other QT drugs check the QTc.",
+  "Check blood pressure lying and standing.",
+  "In longer use check glucose, lipids and weight.",
+  "In ICU review the need every day."
  ],
  "refs": [
   "icu_seroquel",

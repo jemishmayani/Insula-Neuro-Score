@@ -42,7 +42,7 @@
  "lactation": [
   "It is not known whether it enters milk, so use it with caution"
  ],
- "moa": "Positively charged protamine binds negatively charged heparin, forming an inactive salt. Onset is within 5 minutes. Excess protamine has a weak anticoagulant effect of its own.",
+ "moa": "Protamine is positively charged and heparin is negatively charged, so they bind and form an inactive salt. It acts within 5 minutes. Excess protamine has a weak anticoagulant effect of its own.",
  "adverse": {
   "common": [
    "Blood pressure may fall suddenly, with a slow heart rate.",
@@ -70,7 +70,7 @@
   "Avoid more than 50 mg in a short time."
  ],
  "boxed": [
-  "Can cause severe hypotension, collapse, pulmonary oedema and pulmonary hypertension; have vasopressors and resuscitation ready"
+  "It can cause severe hypotension, collapse, pulmonary oedema and pulmonary hypertension. Have vasopressors and resuscitation ready."
  ],
  "admin": [
   "Give it over about 10 minutes, and no faster than 5 mg/min.",

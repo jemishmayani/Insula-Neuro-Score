@@ -18,7 +18,7 @@ SOURCES = {
 
 DETAIL = {
     "atorvastatin": {
-        "summary": "High-intensity statin used for secondary prevention after ischaemic stroke or TIA and for cardiovascular prevention and hyperlipidaemia. Taken once daily at any time.",
+        "summary": "Atorvastatin is a high-intensity statin. It prevents another event after ischaemic stroke or TIA, and is used for cardiovascular prevention and hyperlipidaemia. It is taken once daily at any time.",
         "adult": [
             {"for": "After ischaemic stroke or TIA of atherosclerotic origin", "routes": [
                 {"route": "Oral", "lines": ["80 mg once daily, as used in SPARCL", "Aim for LDL cholesterol below 70 mg/dL; add ezetimibe if the target is not reached (American Heart Association 2021)", "Recheck lipids 4 to 12 weeks after starting or changing the dose"]},
@@ -36,27 +36,73 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change; levels are not affected by kidney function", "Haemodialysis does not remove it", "Watch for myopathy, which is commoner in kidney impairment"],
-        "hepatic": ["Contraindicated in acute liver failure and decompensated cirrhosis", "Exposure rises sharply in chronic alcoholic liver disease; use with care", "Stop if serious liver injury develops"],
-        "pregnancy": ["Stop once pregnancy is recognised, unless the patient's cardiovascular risk clearly needs continued treatment", "Cohort data have not shown a clear rise in malformations, but data are limited"],
-        "lactation": ["Breastfeeding is not recommended during treatment (label)"],
-        "moa": "Blocks HMG-CoA reductase, the rate-limiting step in liver cholesterol synthesis. Liver cells respond by making more LDL receptors, so more LDL is cleared from blood. Plaque stabilising effects add to the benefit after stroke.",
+        "renal": [
+            "No dose change is needed. Kidney function does not affect its level.",
+            "Haemodialysis does not remove it.",
+            "Watch for myopathy, which is commoner in kidney impairment.",
+        ],
+        "hepatic": [
+            "It is contraindicated in acute liver failure and decompensated cirrhosis.",
+            "Exposure rises sharply in chronic alcoholic liver disease, so use it with care.",
+            "Stop it if serious liver injury develops.",
+        ],
+        "pregnancy": [
+            "Stop it once pregnancy is recognised, unless the patient's cardiovascular risk clearly needs continued treatment.",
+            "Cohort data have not shown a clear rise in malformations, but they are limited.",
+        ],
+        "lactation": [
+            "The label does not recommend breastfeeding during treatment.",
+        ],
+        "moa": "It blocks HMG-CoA reductase, the rate-limiting step in making cholesterol in the liver. Liver cells respond by making more LDL receptors, so they clear more LDL from blood. It also stabilises plaque, which adds to the benefit after stroke.",
         "adverse": {
-            "common": ["Musculoskeletal: myalgia, arthralgia, pain in the limbs", "Gastrointestinal: diarrhoea, dyspepsia", "Infection: nasopharyngitis and urinary infection reported more than placebo", "Metabolic: small rise in HbA1c and fasting glucose"],
-            "serious": ["Myopathy and rhabdomyolysis, more likely over 65, with hypothyroidism, kidney impairment or interacting drugs", "Immune-mediated necrotising myopathy, which persists after stopping", "Hepatic failure (rare)", "More haemorrhagic strokes with 80 mg in SPARCL, especially after a previous haemorrhage"],
+            "common": [
+                "Muscles, joints and limbs may ache.",
+                "Diarrhoea and dyspepsia may occur.",
+                "Nasopharyngitis and urinary infection were reported more often than with placebo.",
+                "HbA1c and fasting glucose may rise slightly.",
+            ],
+            "serious": [
+                "Myopathy and rhabdomyolysis can occur, more often over 65, in hypothyroidism or kidney impairment, or with interacting drugs.",
+                "Immune-mediated necrotising myopathy persists after stopping.",
+                "Hepatic failure is rare.",
+                "In the SPARCL trial 80 mg caused more haemorrhagic strokes, especially after a previous haemorrhage.",
+            ],
         },
-        "interactions": ["Strong CYP3A4 inhibitors (clarithromycin, itraconazole, ritonavir): higher levels and myopathy; cap the dose", "Ciclosporin and gemfibrozil: avoid", "Fusidic acid (systemic): rhabdomyolysis reported; pause the statin", "Colchicine and fibrates: added myopathy risk", "Rifampicin: give at the same time as atorvastatin, because a delayed dose loses effect", "Large amounts of grapefruit juice: higher levels"],
-        "contra": ["Acute liver failure or decompensated cirrhosis", "Hypersensitivity to atorvastatin"],
-        "cautions": ["Previous haemorrhagic stroke or lacunar infarct: weigh the 80 mg dose", "Untreated hypothyroidism, heavy alcohol use, older age", "Aneurysmal SAH: do not start a statin just to prevent vasospasm (American Heart Association 2023); continue one already prescribed"],
+        "interactions": [
+            "Strong CYP3A4 inhibitors (clarithromycin, itraconazole and ritonavir) raise its level and cause myopathy, so cap the dose.",
+            "Avoid ciclosporin and gemfibrozil.",
+            "Rhabdomyolysis has been reported with systemic fusidic acid, so pause the statin.",
+            "Colchicine and fibrates add to the risk of myopathy.",
+            "Give rifampicin at the same time as atorvastatin, because a delayed dose loses effect.",
+            "Large amounts of grapefruit juice raise its level.",
+        ],
+        "contra": [
+            "Do not give it in acute liver failure or decompensated cirrhosis.",
+            "Do not give it after hypersensitivity to atorvastatin.",
+        ],
+        "cautions": [
+            "After a haemorrhagic stroke or lacunar infarct, weigh the 80 mg dose.",
+            "Take care in untreated hypothyroidism, heavy alcohol use and older age.",
+            "In aneurysmal SAH do not start a statin just to prevent vasospasm (American Heart Association 2023). Continue one already prescribed.",
+        ],
         "boxed": [],
-        "admin": ["Once daily at any time, with or without food", "Missed dose: skip it and take the next at the usual time", "NICE advises continuing an existing statin in acute stroke and starting a new one after about 48 hours"],
-        "monitor": ["Lipid profile 4 to 12 weeks after starting, then yearly", "Liver enzymes at baseline and when clinically indicated", "CK only if muscle symptoms appear", "HbA1c in people at risk of diabetes"],
+        "admin": [
+            "Take it once daily at any time, with or without food.",
+            "If a dose is missed, skip it and take the next at the usual time.",
+            "In acute stroke NICE advises continuing an existing statin, and starting a new one after about 48 hours.",
+        ],
+        "monitor": [
+            "Check the lipid profile 4 to 12 weeks after starting, then every year.",
+            "Check liver enzymes at baseline, and later if there is a clinical reason.",
+            "Check CK only if muscle symptoms appear.",
+            "Check HbA1c in people at risk of diabetes.",
+        ],
         "refs": ["opd_lipitor", "opd_sparcl", "opd_aha_sp2021", "aha_sah", "opd_nice_stroke"],
         "check": ["The 48-hour timing for starting a statin after acute stroke comes from older NICE wording carried into NG128; confirm against the current guideline", "Fusidic acid and rifampicin timing points rest on general teaching and the UK SmPC rather than the cited US label"],
     },
 
     "lactulose": {
-        "summary": "Non-absorbed sugar that acts as an osmotic laxative and lowers blood ammonia. Used for constipation in immobile and ICU patients and for treating and preventing hepatic encephalopathy.",
+        "summary": "Lactulose is a sugar that is not absorbed. It is an osmotic laxative and lowers blood ammonia. It treats constipation in immobile and ICU patients, and treats and prevents hepatic encephalopathy.",
         "adult": [
             {"for": "Constipation, including opioid-related and after spinal cord injury", "routes": [
                 {"route": "Oral solution (about 3.3 g per 5 mL)", "lines": ["Start 15 to 45 mL daily, once or in 2 doses", "Maintenance 15 to 30 mL daily", "Effect may take 2 to 3 days"]},
@@ -75,27 +121,63 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change; almost none is absorbed"],
-        "hepatic": ["No dose change; this is a main indication"],
-        "pregnancy": ["Can be used; systemic exposure is negligible"],
-        "lactation": ["Can be used; no effect on the breastfed infant is expected"],
-        "moa": "Passes to the colon unchanged, where bacteria ferment it to short-chain acids. These draw water into the bowel and soften stool. The acid environment traps ammonia as ammonium and favours non-urease bacteria, so less ammonia is absorbed.",
+        "renal": [
+            "No dose change is needed, because almost none is absorbed.",
+        ],
+        "hepatic": [
+            "No dose change is needed. Hepatic encephalopathy is a main use.",
+        ],
+        "pregnancy": [
+            "It can be used, because very little is absorbed.",
+        ],
+        "lactation": [
+            "It can be used, and no effect on the breastfed infant is expected.",
+        ],
+        "moa": "It reaches the colon unchanged, and bacteria ferment it to short-chain acids. These draw water into the bowel and soften stool. The acid also traps ammonia as ammonium and favours bacteria without urease, so less ammonia is absorbed.",
         "adverse": {
-            "common": ["Gastrointestinal: flatulence and bloating in the first days, abdominal cramps", "Nausea, especially with the sweet taste", "Diarrhoea with high doses"],
-            "serious": ["Dehydration, hypernatraemia and hypokalaemia from profuse diarrhoea at hepatic encephalopathy doses", "Hydrogen build-up with risk of explosion during electrocautery in the bowel"],
+            "common": [
+                "Wind and bloating are common in the first days, and cramps may occur.",
+                "Nausea may occur, especially with the sweet taste.",
+                "High doses may cause diarrhoea.",
+            ],
+            "serious": [
+                "At the doses for hepatic encephalopathy profuse diarrhoea can cause dehydration, high sodium and low potassium.",
+                "Hydrogen can build up in the bowel and explode during electrocautery.",
+            ],
         },
-        "interactions": ["Antacids and oral antibiotics may blunt colonic acidification", "Other laxatives: loose stools may hide an inadequate lactulose response in encephalopathy", "Diuretics and steroids: add to potassium loss with high doses"],
-        "contra": ["Galactosaemia", "Bowel obstruction, perforation or risk of perforation", "Hypersensitivity to lactulose"],
-        "cautions": ["Lactose intolerance and rare sugar malabsorption disorders (product contains some lactose, galactose and fructose)", "Diabetes at hepatic encephalopathy doses", "Unexplained abdominal pain: exclude obstruction first", "Neurocritical care: watch sodium, as diarrhoea-related hypernatraemia confuses osmotherapy targets"],
+        "interactions": [
+            "Antacids and oral antibiotics may stop the colon becoming acid.",
+            "Other laxatives can loosen stools and hide a poor response to lactulose in encephalopathy.",
+            "With high doses diuretics and steroids add to potassium loss.",
+        ],
+        "contra": [
+            "Do not give it in galactosaemia.",
+            "Do not give it in bowel obstruction or perforation, or when perforation is a risk.",
+            "Do not give it after hypersensitivity to lactulose.",
+        ],
+        "cautions": [
+            "It contains some lactose, galactose and fructose, so take care in lactose intolerance and rare sugar malabsorption disorders.",
+            "In diabetes take care with the doses for hepatic encephalopathy.",
+            "If abdominal pain is unexplained exclude obstruction first.",
+            "In neurocritical care watch sodium. High sodium from diarrhoea confuses the targets of osmotherapy.",
+        ],
         "boxed": [],
-        "admin": ["Can be diluted in water or juice to mask the taste", "Give through a nasogastric tube when needed", "For bowel procedures with electrocautery, prepare the bowel with a non-fermentable solution"],
-        "monitor": ["Stool frequency and consistency", "Sodium, potassium and fluid balance at high doses", "Mental state and ammonia trend in hepatic encephalopathy"],
+        "admin": [
+            "It can be diluted in water or juice to hide the taste.",
+            "When needed give it through a nasogastric tube.",
+            "Before bowel procedures with electrocautery prepare the bowel with a solution that does not ferment.",
+        ],
+        "monitor": [
+            "Record how often the bowels open and how loose the stool is.",
+            "At high doses check sodium, potassium and fluid balance.",
+            "In hepatic encephalopathy follow mental state and the trend in ammonia.",
+        ],
         "refs": ["icu_duphalac", "icu_lactulose_us"],
         "check": ["Paediatric hepatic encephalopathy doses and the hourly loading approach are from the US lactulose label; confirm against the product used locally"],
     },
 
     "droperidol": {
-        "summary": "Butyrophenone dopamine antagonist used in low doses to prevent and treat postoperative nausea and vomiting. A boxed warning on QT prolongation limits its use; not widely marketed in India.",
+        "summary": "Droperidol is a butyrophenone dopamine antagonist. Low doses prevent and treat nausea and vomiting after surgery. A boxed warning on QT prolongation limits its use, and it is not widely marketed in India.",
         "adult": [
             {"for": "Postoperative nausea and vomiting", "routes": [
                 {"route": "IV or IM", "lines": ["Label: maximum initial dose 2.5 mg; further 1.25 mg doses only with caution", "Prevention (2026 consensus): 0.625 mg IV at the end of surgery", "Obtain a 12-lead ECG first; do not give if the QTc is prolonged"]},
@@ -110,27 +192,64 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No set dose change; use with caution as clearance partly depends on the kidney"],
-        "hepatic": ["No set dose change; use with caution as it is cleared by the liver"],
-        "pregnancy": ["Human data are inadequate; use only if clearly needed", "Not recommended during labour and delivery"],
+        "renal": [
+            "There is no set dose change. The kidney clears part of it, so use it with caution.",
+        ],
+        "hepatic": [
+            "There is no set dose change. The liver clears it, so use it with caution.",
+        ],
+        "pregnancy": [
+            "Human data are inadequate, so use it only if it is clearly needed.",
+            "It is not recommended during labour and delivery.",
+        ],
         "lactation": ["It is not known whether it enters milk, so use it with caution"],
-        "moa": "Blocks dopamine D2 receptors in the chemoreceptor trigger zone. Low doses are antiemetic; higher doses sedate and tranquillise. It also blocks cardiac potassium channels, which prolongs the QT interval.",
+        "moa": "It blocks dopamine D2 receptors in the chemoreceptor trigger zone. Low doses stop vomiting, and higher doses sedate. It also blocks cardiac potassium channels, which prolongs the QT interval.",
         "adverse": {
-            "common": ["Cardiovascular: mild hypotension and tachycardia", "CNS: drowsiness, restlessness, anxiety, dysphoria", "Extrapyramidal: akathisia and dystonia"],
-            "serious": ["QT prolongation, torsades de pointes and cardiac arrest, including at standard doses", "Neuroleptic malignant syndrome", "Laryngospasm, bronchospasm, anaphylaxis (rare)"],
+            "common": [
+                "Mild hypotension and tachycardia may occur.",
+                "Drowsiness, restlessness, anxiety and low mood may occur.",
+                "Akathisia and dystonia may occur.",
+            ],
+            "serious": [
+                "QT prolongation, torsades de pointes and cardiac arrest can occur, even at standard doses.",
+                "Neuroleptic malignant syndrome can occur.",
+                "Laryngospasm, bronchospasm and anaphylaxis are rare.",
+            ],
         },
-        "interactions": ["Other QT-prolonging drugs (ondansetron, haloperidol, amiodarone, macrolides, quinolones): avoid", "Drugs causing low potassium or magnesium: correct electrolytes first", "Opioids, anaesthetics and benzodiazepines: additive sedation; reduce both", "Levodopa and dopamine agonists: mutual antagonism; avoid in Parkinson disease", "MAOIs: use with extreme caution"],
-        "contra": ["Known or suspected QT prolongation (QTc above 440 ms in men, above 450 ms in women), including congenital long QT", "Hypersensitivity to droperidol"],
-        "cautions": ["Risk factors for QT prolongation: heart failure, bradycardia, hypokalaemia, hypomagnesaemia, age over 65, alcohol misuse", "Phaeochromocytoma: severe hypertension reported", "Parkinson disease and other movement disorders", "Sedation and extrapyramidal signs can cloud neurological assessment after craniotomy"],
+        "interactions": [
+            "Avoid ondansetron, haloperidol, amiodarone, macrolides, quinolones and other drugs that prolong the QT interval.",
+            "If a drug lowers potassium or magnesium, correct them first.",
+            "Opioids, anaesthetics and benzodiazepines add to sedation, so reduce both.",
+            "Levodopa and dopamine agonists oppose it, and it opposes them. Avoid it in Parkinson's disease.",
+            "With MAO inhibitors use extreme caution.",
+        ],
+        "contra": [
+            "Do not give it in known or suspected QT prolongation (QTc above 440 ms in men, above 450 ms in women), including congenital long QT.",
+            "Do not give it after hypersensitivity to droperidol.",
+        ],
+        "cautions": [
+            "QT prolongation is more likely in heart failure, bradycardia, hypokalaemia, hypomagnesaemia, age over 65 and alcohol misuse.",
+            "In phaeochromocytoma severe hypertension has been reported.",
+            "Take care in Parkinson's disease and other movement disorders.",
+            "After craniotomy sedation and extrapyramidal signs can confuse the neurological assessment.",
+        ],
         "boxed": ["QT prolongation and torsades de pointes, some fatal. ECG before every dose; avoid with prolonged QTc; monitor ECG for 2 to 3 hours after. Reserve for patients who fail other treatments."],
-        "admin": ["Give slowly IV or deep IM", "Have fluids and other measures ready for hypotension; avoid adrenaline, which may lower pressure further"],
-        "monitor": ["12-lead ECG before, and continuous ECG for 2 to 3 hours after", "Potassium and magnesium", "Blood pressure and level of sedation", "Extrapyramidal signs and temperature"],
+        "admin": [
+            "Give it slowly IV, or deep IM.",
+            "Have fluids and other measures ready for hypotension. Avoid adrenaline, which may lower pressure further.",
+        ],
+        "monitor": [
+            "Record a 12-lead ECG before it, and monitor the ECG for 2 to 3 hours after.",
+            "Check potassium and magnesium.",
+            "Check blood pressure and the level of sedation.",
+            "Watch for extrapyramidal signs, and check temperature.",
+        ],
         "refs": ["r3a_droperidol", "p3_gan2026"],
         "check": ["Availability in India is limited; confirm a local source before relying on it"],
     },
 
     "granisetron": {
-        "summary": "Long-acting 5-HT3 antagonist antiemetic used to prevent and treat postoperative nausea and vomiting, including after craniotomy, and chemotherapy-induced nausea. Available in India as injection and tablets.",
+        "summary": "Granisetron is a long-acting 5-HT3 antagonist. It prevents and treats nausea and vomiting after surgery, including craniotomy, and nausea from chemotherapy. In India it is available as an injection and tablets.",
         "adult": [
             {"for": "Postoperative nausea and vomiting", "routes": [
                 {"route": "IV", "lines": ["Prevention: 1 mg over 30 seconds before induction or before reversal of anaesthesia", "Treatment: 1 mg over 30 seconds", "The 2026 consensus gives a range of 0.1 to 3 mg IV at the end of surgery"]},
@@ -146,27 +265,58 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Not recommended for postoperative nausea in children: efficacy was not shown and QT prolongation was seen in a paediatric trial.",
-        "renal": ["No dose change; clearance unchanged in severe kidney failure"],
-        "hepatic": ["No dose change advised, although clearance is roughly halved"],
-        "pregnancy": ["Animal studies showed no harm; human data limited; use only if clearly needed"],
+        "renal": [
+            "No dose change is needed. Clearance is unchanged in severe kidney failure.",
+        ],
+        "hepatic": [
+            "No dose change is advised, although clearance is roughly halved.",
+        ],
+        "pregnancy": [
+            "Animal studies showed no harm, but human data are limited. Use it only if it is clearly needed.",
+        ],
         "lactation": ["It is not known whether it enters milk, so use it with caution"],
-        "moa": "Blocks serotonin 5-HT3 receptors on vagal afferents in the gut and in the chemoreceptor trigger zone. It has a longer half-life than ondansetron and does not speed gut transit.",
+        "moa": "It blocks serotonin 5-HT3 receptors on vagal nerves in the gut and in the chemoreceptor trigger zone. It has a longer half-life than ondansetron and does not speed gut transit.",
         "adverse": {
-            "common": ["CNS: headache", "Gastrointestinal: constipation, abdominal pain", "General: fever and asthenia; raised liver enzymes after surgery"],
-            "serious": ["QT prolongation", "Serotonin syndrome with other serotonergic drugs, some cases fatal", "Hypersensitivity, including in people allergic to other 5-HT3 antagonists"],
+            "common": [
+                "Headache is common.",
+                "Constipation and abdominal pain may occur.",
+                "Fever and weakness may occur, and liver enzymes may rise after surgery.",
+            ],
+            "serious": [
+                "The QT interval can lengthen.",
+                "Serotonin syndrome can occur with other serotonergic drugs, and some cases were fatal.",
+                "Hypersensitivity can occur, including in people allergic to other 5-HT3 antagonists.",
+            ],
         },
-        "interactions": ["Serotonergic drugs (SSRIs, SNRIs, MAOIs, fentanyl, tramadol, lithium, methylene blue): serotonin syndrome", "Other QT-prolonging drugs: additive effect", "Enzyme inducers such as phenobarbital: clearance rises by about a quarter"],
-        "contra": ["Hypersensitivity to granisetron or any component"],
-        "cautions": ["Arrhythmia, conduction disease, electrolyte imbalance or other QT drugs", "Abdominal or spinal surgery: can mask ileus or gastric distension; not a substitute for nasogastric suction"],
+        "interactions": [
+            "SSRIs, SNRIs, MAO inhibitors, fentanyl, tramadol, lithium and methylene blue can cause serotonin syndrome with it.",
+            "Other drugs that prolong the QT interval add to its effect.",
+            "Enzyme inducers such as phenobarbital raise its clearance by about a quarter.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to granisetron or any component.",
+        ],
+        "cautions": [
+            "Take care in arrhythmia, conduction disease or electrolyte imbalance, or with other QT drugs.",
+            "After abdominal or spinal surgery it can hide ileus or gastric distension. It does not replace nasogastric suction.",
+        ],
         "boxed": [],
-        "admin": ["Give undiluted over 30 seconds for PONV", "For chemotherapy, may dilute in 20 to 50 mL saline or glucose 5% and infuse over 5 minutes", "Multi-dose vials contain parabens"],
-        "monitor": ["ECG when QT risk factors are present", "Signs of serotonin syndrome with other serotonergic drugs", "Bowel sounds and distension after abdominal surgery"],
+        "admin": [
+            "For nausea and vomiting after surgery give it undiluted over 30 seconds.",
+            "For chemotherapy it may be diluted in 20 to 50 mL saline or glucose 5% and infused over 5 minutes.",
+            "Multi-dose vials contain parabens.",
+        ],
+        "monitor": [
+            "Check the ECG when there are QT risk factors.",
+            "With other serotonergic drugs look for signs of serotonin syndrome.",
+            "After abdominal surgery check bowel sounds and distension.",
+        ],
         "refs": ["r3a_granisetron", "p3_gan2026"],
         "check": ["The oral chemotherapy dose is from general teaching rather than the cited injection label"],
     },
 
     "ticagrelor": {
-        "summary": "Reversible oral P2Y12 antagonist that does not need liver activation. Used with aspirin for a short course after minor stroke or high-risk TIA, and for acute coronary syndrome.",
+        "summary": "Ticagrelor is an oral antiplatelet that blocks P2Y12 reversibly and does not need activation in the liver. It is used with aspirin for a short course after a minor stroke or high-risk TIA, and for acute coronary syndrome.",
         "adult": [
             {"for": "Minor ischaemic stroke (NIHSS 5 or less) or high-risk TIA", "routes": [
                 {"route": "Oral", "lines": ["180 mg loading dose, then 90 mg twice daily for up to 30 days", "Aspirin 300 to 325 mg load, then 75 to 100 mg daily", "Not for NIHSS above 5 or patients who had thrombolysis (label)"]},
@@ -180,27 +330,73 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Not established in children; a trial in sickle cell disease did not show benefit.",
-        "renal": ["No dose change is needed", "Not studied in dialysis; exposure is higher on haemodialysis and it is not dialysable"],
-        "hepatic": ["Avoid it in severe impairment", "Moderate impairment: limited data, higher exposure; weigh risk and benefit", "Mild: no change"],
-        "pregnancy": ["Human data limited to case reports; animal studies showed harm at high doses", "Use only if the benefit is clear"],
-        "lactation": ["Breastfeeding is not recommended (label)"],
-        "moa": "Binds the platelet P2Y12 ADP receptor reversibly and blocks ADP-driven activation. It acts directly and also through an active metabolite. Platelet function returns as the drug clears, over 3 to 5 days.",
+        "renal": [
+            "No dose change is needed.",
+            "It has not been studied in dialysis. Exposure is higher on haemodialysis, which does not remove it.",
+        ],
+        "hepatic": [
+            "Avoid it in severe impairment.",
+            "In moderate impairment data are limited and exposure is higher, so weigh the risk and benefit.",
+            "No change is needed in mild impairment.",
+        ],
+        "pregnancy": [
+            "Human data are limited to case reports. Animal studies showed harm at high doses.",
+            "Use it only if the benefit is clear.",
+        ],
+        "lactation": [
+            "The label does not recommend breastfeeding.",
+        ],
+        "moa": "It binds the platelet P2Y12 ADP receptor reversibly and blocks activation by ADP. It acts directly and through an active metabolite. Platelet function returns as the drug clears, over 3 to 5 days.",
         "adverse": {
-            "common": ["Respiratory: dyspnoea in about 14 to 21%, usually mild and self-limiting", "Haematological: bruising, epistaxis, minor bleeding", "CNS: dizziness; gastrointestinal: nausea, diarrhoea", "Raised uric acid and creatinine"],
-            "serious": ["Major and fatal bleeding, including intracranial haemorrhage", "Ventricular pauses, bradyarrhythmia and AV block", "Central sleep apnoea and Cheyne-Stokes breathing"],
+            "common": [
+                "Breathlessness occurs in about 14 to 21%. It is usually mild and settles by itself.",
+                "Bruising, nosebleeds and minor bleeding are common.",
+                "Dizziness, nausea and diarrhoea may occur.",
+                "Uric acid and creatinine may rise.",
+            ],
+            "serious": [
+                "Major and fatal bleeding can occur, including intracranial haemorrhage.",
+                "Ventricular pauses, bradyarrhythmia and AV block can occur.",
+                "Central sleep apnoea and Cheyne-Stokes breathing can occur.",
+            ],
         },
-        "interactions": ["Strong CYP3A inhibitors (clarithromycin, ketoconazole, ritonavir): avoid", "Strong CYP3A inducers (rifampicin, phenytoin, carbamazepine, phenobarbital): avoid; effect becomes unreliable", "Aspirin above 100 mg daily: reduces benefit", "Simvastatin or lovastatin above 40 mg daily: avoid; rosuvastatin levels rise", "Digoxin: monitor levels", "Morphine and other opioids: slower, weaker absorption", "Anticoagulants, other antiplatelets, NSAIDs: more bleeding"],
-        "contra": ["History of intracranial haemorrhage", "Active pathological bleeding", "Hypersensitivity to ticagrelor"],
-        "cautions": ["Sick sinus syndrome or high-grade AV block without a pacemaker", "Asthma or COPD (dyspnoea)", "Can give falsely negative functional tests for heparin-induced thrombocytopenia"],
+        "interactions": [
+            "Avoid strong CYP3A inhibitors (clarithromycin, ketoconazole and ritonavir).",
+            "Avoid strong CYP3A inducers (rifampicin, phenytoin, carbamazepine and phenobarbital), because its effect becomes unreliable.",
+            "Aspirin above 100 mg daily reduces its benefit.",
+            "Avoid simvastatin or lovastatin above 40 mg daily. Rosuvastatin levels rise.",
+            "Monitor digoxin levels.",
+            "Morphine and other opioids slow and weaken its absorption.",
+            "Anticoagulants, other antiplatelets and NSAIDs add to bleeding.",
+        ],
+        "contra": [
+            "Do not give it after any intracranial haemorrhage.",
+            "Do not give it during active pathological bleeding.",
+            "Do not give it after hypersensitivity to ticagrelor.",
+        ],
+        "cautions": [
+            "Take care in sick sinus syndrome or high-grade AV block without a pacemaker.",
+            "It causes breathlessness, so take care in asthma or COPD.",
+            "It can make functional tests for heparin-induced thrombocytopenia falsely negative.",
+        ],
         "boxed": ["Significant, sometimes fatal, bleeding. Do not use with active bleeding or prior intracranial haemorrhage. Do not start before urgent CABG.", "Aspirin doses above 100 mg daily reduce its effectiveness."],
-        "admin": ["With or without food", "Tablets can be crushed in water and swallowed or given through a nasogastric tube", "Missed dose: take the next one at the usual time", "Stop 5 days before surgery with major bleeding risk where possible; restart once haemostasis is secure"],
-        "monitor": ["Signs of bleeding; haemoglobin if suspected", "Heart rate and rhythm in those at risk of bradycardia", "Breathlessness"],
+        "admin": [
+            "Take it with or without food.",
+            "Tablets can be crushed in water and swallowed, or given through a nasogastric tube.",
+            "If a dose is missed, take the next one at the usual time.",
+            "Where possible stop it 5 days before surgery with a major risk of bleeding. Restart it once haemostasis is secure.",
+        ],
+        "monitor": [
+            "Look for signs of bleeding, and check haemoglobin if you suspect it.",
+            "Check heart rate and rhythm in patients at risk of bradycardia.",
+            "Ask about breathlessness.",
+        ],
         "refs": ["r3a_brilinta", "d10_chance2", "frontera2016"],
         "check": ["No approved reversal agent; Neurocritical Care Society 2016 suggests platelet transfusion only for antiplatelet-associated ICH needing surgery; confirm current guidance"],
     },
 
     "prasugrel": {
-        "summary": "Potent irreversible P2Y12 antagonist used with aspirin in acute coronary syndrome treated with PCI. Contraindicated after stroke or TIA, which matters when neurology reviews cardiac patients.",
+        "summary": "Prasugrel is a potent antiplatelet that blocks P2Y12 irreversibly. It is used with aspirin in acute coronary syndrome treated with PCI. It is contraindicated after stroke or TIA, which matters when neurology reviews cardiac patients.",
         "adult": [
             {"for": "Acute coronary syndrome managed with PCI", "routes": [
                 {"route": "Oral", "lines": ["60 mg loading dose, then 10 mg once daily", "With aspirin 75 to 325 mg daily", "Weight under 60 kg: consider 5 mg daily (not prospectively studied)"]},
@@ -211,27 +407,66 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Not established in children; a trial in sickle cell disease did not meet its goal.",
-        "renal": ["No dose change is needed", "Limited experience in end-stage kidney disease, where bleeding risk is higher"],
-        "hepatic": ["No dose change is needed in mild or moderate impairment", "Severe impairment not studied; bleeding risk is higher"],
-        "pregnancy": ["No human data; animal studies showed no malformations", "Weigh benefit against possible risk"],
-        "lactation": ["No human data; metabolites found in rat milk; weigh infant risk against maternal need"],
-        "moa": "A prodrug converted in the gut and liver to an active metabolite that binds the P2Y12 receptor permanently. Platelets stay inhibited for their lifespan, so recovery takes 5 to 9 days.",
+        "renal": [
+            "No dose change is needed.",
+            "Experience in end-stage kidney disease is limited, and the risk of bleeding is higher.",
+        ],
+        "hepatic": [
+            "No dose change is needed in mild or moderate impairment.",
+            "Severe impairment has not been studied, and the risk of bleeding is higher.",
+        ],
+        "pregnancy": [
+            "There are no human data. Animal studies showed no malformations.",
+            "Weigh the benefit against the possible risk.",
+        ],
+        "lactation": [
+            "There are no human data, but metabolites were found in rat milk. Weigh the risk to the infant against the mother's need.",
+        ],
+        "moa": "It is a prodrug that the gut and liver convert to an active metabolite, which binds the P2Y12 receptor permanently. Platelets stay inhibited for their lifespan, so recovery takes 5 to 9 days.",
         "adverse": {
-            "common": ["Haematological: epistaxis, bruising, gastrointestinal bleeding", "Cardiovascular: hypertension, hypotension", "Headache, back pain, nausea, dyspnoea"],
-            "serious": ["Major and fatal bleeding, higher than with clopidogrel", "Intracranial haemorrhage, more frequent in patients with prior stroke", "Thrombotic thrombocytopenic purpura, even within 2 weeks", "Angioedema and other hypersensitivity, including in people allergic to clopidogrel"],
+            "common": [
+                "Nosebleeds, bruising and gastrointestinal bleeding are common.",
+                "Blood pressure may rise or fall.",
+                "Headache, back pain, nausea and breathlessness may occur.",
+            ],
+            "serious": [
+                "Major and fatal bleeding is more frequent than with clopidogrel.",
+                "Intracranial haemorrhage can occur, more often after a previous stroke.",
+                "Thrombotic thrombocytopenic purpura can occur, even within 2 weeks.",
+                "Angioedema and other hypersensitivity can occur, including in people allergic to clopidogrel.",
+            ],
         },
-        "interactions": ["Warfarin and other anticoagulants: more bleeding", "Long-term NSAIDs: more bleeding", "Morphine and other opioids: slower, lower active metabolite levels", "Fibrinolytics and other antiplatelets: additive bleeding"],
-        "contra": ["Prior TIA or stroke", "Active pathological bleeding", "Hypersensitivity to prasugrel"],
-        "cautions": ["Age 75 or over: generally not recommended unless diabetes or prior MI", "Weight under 60 kg", "Surgery: stop at least 7 days before where possible"],
+        "interactions": [
+            "Warfarin and other anticoagulants add to bleeding.",
+            "Long-term NSAIDs add to bleeding.",
+            "Morphine and other opioids make its active metabolite rise later and less.",
+            "Fibrinolytics and other antiplatelets add to bleeding.",
+        ],
+        "contra": [
+            "Do not give it after a TIA or stroke.",
+            "Do not give it during active pathological bleeding.",
+            "Do not give it after hypersensitivity to prasugrel.",
+        ],
+        "cautions": [
+            "From the age of 75 it is generally not recommended unless the patient has diabetes or a previous MI.",
+            "Take care when weight is under 60 kg.",
+            "Stop it at least 7 days before surgery where possible.",
+        ],
         "boxed": ["Significant, sometimes fatal, bleeding. Contraindicated after TIA or stroke. Generally not recommended at 75 or over. Do not start before urgent CABG; stop at least 7 days before surgery where possible."],
-        "admin": ["Once daily with or without food", "Do not stop early without cardiology advice: stent thrombosis risk rises"],
-        "monitor": ["Signs of bleeding", "Platelet count and blood film if TTP is suspected"],
+        "admin": [
+            "Take it once daily with or without food.",
+            "Do not stop it early without advice from cardiology, because the risk of stent thrombosis rises.",
+        ],
+        "monitor": [
+            "Look for signs of bleeding.",
+            "Check the platelet count and blood film if TTP is suspected.",
+        ],
         "refs": ["r3a_effient", "frontera2016"],
         "check": ["Reversal in prasugrel-associated ICH (platelet transfusion if surgery is needed) is summarised from Neurocritical Care Society 2016; confirm current guidance"],
     },
 
     "cilostazol": {
-        "summary": "Phosphodiesterase III inhibitor with reversible antiplatelet and vasodilator effects. Licensed for intermittent claudication; used in East Asia for secondary stroke prevention with lower bleeding risk than aspirin.",
+        "summary": "Cilostazol is a phosphodiesterase III inhibitor that reversibly inhibits platelets and dilates vessels. It is licensed for intermittent claudication. In East Asia it is used for secondary stroke prevention, with a lower risk of bleeding than aspirin.",
         "adult": [
             {"for": "Intermittent claudication", "routes": [
                 {"route": "Oral", "lines": ["100 mg twice daily, 30 minutes before breakfast and the evening meal", "Review at 3 months; stop if walking has not improved", "50 mg twice daily with strong CYP3A4 or CYP2C19 inhibitors"]},
@@ -242,27 +477,70 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Safety and efficacy in children are not established.",
-        "renal": ["No change if creatinine clearance is above 25 mL/min", "Contraindicated at 25 mL/min or below (UK)"],
-        "hepatic": ["No change in mild impairment", "Contraindicated in moderate or severe impairment (UK)"],
-        "pregnancy": ["Contraindicated (UK); animal studies showed reproductive toxicity"],
+        "renal": [
+            "No change is needed if creatinine clearance is above 25 mL/min.",
+            "The UK label contraindicates it at 25 mL/min or below.",
+        ],
+        "hepatic": [
+            "No change is needed in mild impairment.",
+            "The UK label contraindicates it in moderate or severe impairment.",
+        ],
+        "pregnancy": [
+            "The UK label contraindicates it. Animal studies showed reproductive toxicity.",
+        ],
         "lactation": ["It is not recommended"],
-        "moa": "Inhibits phosphodiesterase III, raising cyclic AMP in platelets and vascular smooth muscle. This gives reversible platelet inhibition and arterial vasodilatation. Platelet function recovers within about 4 days of stopping.",
+        "moa": "It inhibits phosphodiesterase III, which raises cyclic AMP in platelets and vascular smooth muscle. Platelets are reversibly inhibited and arteries dilate. Platelet function recovers within about 4 days of stopping.",
         "adverse": {
-            "common": ["CNS: headache (very common), dizziness", "Gastrointestinal: diarrhoea and abnormal stools (very common), nausea, dyspepsia", "Cardiovascular: palpitations, tachycardia, oedema", "Bruising and rash"],
-            "serious": ["Angina, arrhythmia and ventricular ectopy", "Worsening heart failure", "Bleeding, including retinal haemorrhage", "Thrombocytopenia, agranulocytosis and aplastic anaemia (rare)"],
+            "common": [
+                "Headache is very common, and dizziness may occur.",
+                "Diarrhoea and abnormal stools are very common. Nausea and dyspepsia may occur.",
+                "Palpitations, tachycardia and oedema may occur.",
+                "Bruising and rash may occur.",
+            ],
+            "serious": [
+                "Angina, arrhythmia and ventricular ectopy can occur.",
+                "Heart failure can worsen.",
+                "Bleeding can occur, including in the retina.",
+                "Thrombocytopenia, agranulocytosis and aplastic anaemia are rare.",
+            ],
         },
-        "interactions": ["CYP3A4 inhibitors (erythromycin, clarithromycin, ketoconazole) and CYP2C19 inhibitors (omeprazole): halve the dose", "Aspirin, clopidogrel, anticoagulants: more bleeding; avoid with two or more other antithrombotic drugs", "Statins metabolised by CYP3A4: levels rise", "Antihypertensives: added hypotension and reflex tachycardia", "Smoking lowers its levels"],
-        "contra": ["Heart failure of any severity", "Creatinine clearance 25 mL/min or less; moderate or severe liver impairment", "Pregnancy", "Bleeding tendency, including haemorrhagic stroke within 6 months, active peptic ulcer or proliferative diabetic retinopathy", "Ventricular tachycardia, fibrillation, QTc prolongation or severe tachyarrhythmia", "Unstable angina, MI or coronary intervention within 6 months", "Two or more additional antiplatelet or anticoagulant drugs"],
-        "cautions": ["Atrial fibrillation or flutter and ectopy", "Stable coronary disease: monitor closely", "Dizziness may affect driving"],
+        "interactions": [
+            "Halve the dose with CYP3A4 inhibitors (erythromycin, clarithromycin and ketoconazole) and CYP2C19 inhibitors (omeprazole).",
+            "Aspirin, clopidogrel and anticoagulants add to bleeding. Avoid it with two or more other antithrombotic drugs.",
+            "Levels of statins metabolised by CYP3A4 rise.",
+            "Antihypertensives add to hypotension and reflex tachycardia.",
+            "Smoking lowers its level.",
+        ],
+        "contra": [
+            "Do not give it in heart failure of any severity.",
+            "Do not give it when creatinine clearance is 25 mL/min or less, or in moderate or severe liver impairment.",
+            "Do not give it in pregnancy.",
+            "Do not give it to a patient who is likely to bleed. This includes haemorrhagic stroke within 6 months, active peptic ulcer and proliferative diabetic retinopathy.",
+            "Do not give it in ventricular tachycardia or fibrillation, QTc prolongation or severe tachyarrhythmia.",
+            "Do not give it in unstable angina, or within 6 months of an MI or coronary intervention.",
+            "Do not give it with two or more other antiplatelet or anticoagulant drugs.",
+        ],
+        "cautions": [
+            "Take care in atrial fibrillation or flutter and ectopy.",
+            "Monitor stable coronary disease closely.",
+            "Dizziness may affect driving.",
+        ],
         "boxed": ["Contraindicated in heart failure of any severity, because related PDE III inhibitors reduced survival in advanced heart failure."],
-        "admin": ["Take on an empty stomach; food raises levels and side effects", "Stop 5 days before elective surgery when antiplatelet cover is not needed (UK)"],
-        "monitor": ["Blood count, especially in the first months", "Heart rate, rhythm, angina and signs of heart failure", "Bleeding"],
+        "admin": [
+            "Take it on an empty stomach, because food raises its level and side effects.",
+            "The UK label advises stopping it 5 days before elective surgery when antiplatelet cover is not needed.",
+        ],
+        "monitor": [
+            "Check the blood count, especially in the first months.",
+            "Check heart rate and rhythm, and look for angina and heart failure.",
+            "Look for bleeding.",
+        ],
         "refs": ["d10_cilostazol_uk", "r3a_pletal", "d10_csps2", "d10_cspscom"],
         "check": ["Stroke prevention doses come from Japanese trials; no Western licence or guideline endorses it as first line"],
     },
 
     "famotidine": {
-        "summary": "Histamine H2 antagonist given IV or orally to reduce gastric acid. Used for stress ulcer prophylaxis in ICU and for peptic ulcer and reflux when a PPI is unsuitable.",
+        "summary": "Famotidine is a histamine H2 antagonist that reduces gastric acid, IV or by mouth. It prevents stress ulcers in ICU, and treats peptic ulcer and reflux when a proton pump inhibitor is unsuitable.",
         "adult": [
             {"for": "Stress ulcer prophylaxis in ventilated or high-risk ICU patients (off-label)", "routes": [
                 {"route": "IV", "lines": ["20 mg every 12 hours", "Stop when risk factors resolve or enteral feeding is established"]},
@@ -278,27 +556,61 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Not established under 1 year. Multi-dose vials contain benzyl alcohol, which is dangerous in neonates.",
-        "renal": ["Creatinine clearance 30 to 60 mL/min: 20 mg once daily", "Below 30 mL/min: 10 mg once daily", "Avoid in hypersecretory states with clearance below 60 mL/min"],
+        "renal": [
+            "Creatinine clearance 30 to 60 mL/min: 20 mg once daily",
+            "Below 30 mL/min: 10 mg once daily",
+            "In hypersecretory states avoid it when clearance is below 60 mL/min.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Decades of H2 antagonist use show no rise in birth defects or miscarriage"],
-        "lactation": ["Passes into milk in small amounts with no effect seen on infants; acceptable"],
-        "moa": "Competitively blocks histamine H2 receptors on parietal cells, reducing basal, nocturnal and stimulated acid secretion. Unlike cimetidine it does not inhibit liver CYP enzymes.",
+        "pregnancy": [
+            "Decades of H2 antagonist use show no rise in birth defects or miscarriage.",
+        ],
+        "lactation": [
+            "Small amounts pass into milk with no effect seen in infants, so it is acceptable.",
+        ],
+        "moa": "It competitively blocks histamine H2 receptors on parietal cells, which reduces basal, night-time and stimulated acid. Unlike cimetidine it does not inhibit liver CYP enzymes.",
         "adverse": {
-            "common": ["CNS: headache, dizziness", "Gastrointestinal: constipation, diarrhoea", "Local irritation at the injection site"],
-            "serious": ["Confusion, delirium, hallucinations and seizures, mainly in older people and kidney impairment", "QT prolongation and arrhythmia in kidney impairment", "Cytopenias, hepatitis, Stevens-Johnson syndrome and anaphylaxis (rare)"],
+            "common": [
+                "Headache and dizziness may occur.",
+                "Constipation and diarrhoea may occur.",
+                "The injection site may be irritated.",
+            ],
+            "serious": [
+                "Confusion, delirium, hallucinations and seizures can occur, mainly in older people and kidney impairment.",
+                "In kidney impairment QT prolongation and arrhythmia can occur.",
+                "Low blood counts, hepatitis, Stevens-Johnson syndrome and anaphylaxis are rare.",
+            ],
         },
-        "interactions": ["Tizanidine: famotidine raises its levels; hypotension, bradycardia and sedation; avoid", "Drugs that need acid for absorption (itraconazole, ketoconazole, atazanavir, dasatinib, some iron salts): absorption falls", "Probenecid: raises famotidine levels"],
-        "contra": ["Serious hypersensitivity to famotidine or another H2 antagonist"],
-        "cautions": ["Kidney impairment: reduce the dose", "Older patients: watch for delirium, which can mimic neurological deterioration", "Symptom relief does not exclude gastric cancer"],
+        "interactions": [
+            "Avoid tizanidine, because its level rises and causes hypotension, bradycardia and sedation.",
+            "Itraconazole, ketoconazole, atazanavir, dasatinib and some iron salts need acid, so less of them is absorbed.",
+            "Probenecid raises its level.",
+        ],
+        "contra": [
+            "Do not give it after serious hypersensitivity to famotidine or another H2 antagonist.",
+        ],
+        "cautions": [
+            "In kidney impairment reduce the dose.",
+            "In older patients watch for delirium, which can look like neurological deterioration.",
+            "Relief of symptoms does not exclude gastric cancer.",
+        ],
         "boxed": [],
-        "admin": ["IV push: give over at least 2 minutes", "Infusion: dilute in 100 mL saline, glucose or Hartmann's and give over 15 to 30 minutes", "Diluted solution keeps 48 hours in a fridge"],
-        "monitor": ["Kidney function", "Mental state in older or kidney-impaired patients", "Daily review of the need for prophylaxis"],
+        "admin": [
+            "Give an IV push over at least 2 minutes.",
+            "For an infusion dilute it in 100 mL saline, glucose or Hartmann's, and give it over 15 to 30 minutes.",
+            "The diluted solution keeps for 48 hours in a fridge.",
+        ],
+        "monitor": [
+            "Check kidney function.",
+            "In older or kidney-impaired patients follow mental state.",
+            "Review the need for prophylaxis every day.",
+        ],
         "refs": ["d10_famotidine_inj", "r3a_famotidine", "opd_revise"],
         "check": ["Stress ulcer prophylaxis dosing is off-label and rests on general ICU practice; REVISE tested pantoprazole, not famotidine", "Oral 20 mg twice daily for prophylaxis is general teaching, not in the injection label"],
     },
 
     "thiamine": {
-        "summary": "Vitamin B1, given urgently and in high doses for suspected Wernicke encephalopathy and before glucose in at-risk patients. Also used for refeeding risk, beriberi and malnutrition.",
+        "summary": "Thiamine is vitamin B1. In suspected Wernicke encephalopathy it is given urgently in high doses, and patients at risk get it before glucose. It also treats refeeding risk, beriberi and malnutrition.",
         "adult": [
             {"for": "Suspected or confirmed Wernicke encephalopathy", "routes": [
                 {"route": "IV (thiamine 100 mg/mL ampoules, common in India)", "lines": ["EFNS: 200 mg three times daily, diluted and infused, before any carbohydrate", "Many units give 500 mg three times daily for 2 to 3 days, then 250 mg daily for 3 to 5 days", "Continue until there is no further clinical improvement"]},
@@ -318,27 +630,60 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change; excess is excreted in urine", "Haemodialysis removes thiamine: Pabrinex gives 1 pair every 2 weeks after dialysis"],
-        "hepatic": ["No dose change; patients with alcohol-related liver disease are a key at-risk group"],
-        "pregnancy": ["No harm reported at treatment doses; do not withhold in hyperemesis gravidarum, a known cause of Wernicke encephalopathy"],
-        "lactation": ["Passes into breast milk; treatment doses are considered compatible"],
-        "moa": "Converted to thiamine diphosphate, a coenzyme for pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase and transketolase. Without it neurons cannot use glucose, and the thalami, mamillary bodies and periaqueductal grey are damaged first.",
+        "renal": [
+            "No dose change is needed, because excess is excreted in urine.",
+            "Haemodialysis removes thiamine. Pabrinex gives 1 pair every 2 weeks after dialysis.",
+        ],
+        "hepatic": [
+            "No dose change is needed. Patients with alcohol-related liver disease are a key group at risk.",
+        ],
+        "pregnancy": [
+            "No harm has been reported at treatment doses. Hyperemesis gravidarum is a known cause of Wernicke encephalopathy, so do not withhold it.",
+        ],
+        "lactation": [
+            "It passes into breast milk, and treatment doses are considered compatible.",
+        ],
+        "moa": "It is converted to thiamine diphosphate, a coenzyme for pyruvate dehydrogenase, alpha-ketoglutarate dehydrogenase and transketolase. Without it neurones cannot use glucose. The thalami, mamillary bodies and periaqueductal grey are damaged first.",
         "adverse": {
-            "common": ["Local: pain or swelling at the injection site", "Paraesthesia during infusion"],
-            "serious": ["Anaphylaxis with IV preparations (rare; less with slow infusion)", "Hypotension"],
+            "common": [
+                "The injection site may hurt or swell.",
+                "Tingling may occur during the infusion.",
+            ],
+            "serious": [
+                "Anaphylaxis is rare with IV preparations, and less likely with a slow infusion.",
+                "Blood pressure can fall.",
+            ],
         },
-        "interactions": ["Fluorouracil: inhibits thiamine activation", "Loop diuretics with long-term use: increase urinary thiamine loss", "Combined B vitamin injections contain pyridoxine, which can blunt plain levodopa"],
-        "contra": ["Hypersensitivity to thiamine or any component"],
-        "cautions": ["Have resuscitation equipment ready when giving IV", "Never delay glucose in hypoglycaemia while waiting for thiamine; give both"],
+        "interactions": [
+            "Fluorouracil stops thiamine being activated.",
+            "Long-term loop diuretics increase its loss in urine.",
+            "Combined B vitamin injections contain pyridoxine, which can weaken plain levodopa.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to thiamine or any component.",
+        ],
+        "cautions": [
+            "When giving it IV have resuscitation equipment ready.",
+            "In hypoglycaemia never delay glucose while waiting for thiamine. Give both.",
+        ],
         "boxed": [],
-        "admin": ["Dilute IV doses in 50 to 100 mL saline or glucose 5% and infuse over 30 minutes", "Pabrinex is IV only and must not be given by any other route", "Oral absorption is limited at high doses, so use IV in suspected Wernicke encephalopathy", "Treat on suspicion: the classic triad is present in only a minority"],
-        "monitor": ["Confusion, eye movements, nystagmus and gait daily", "Signs of anaphylaxis during and after infusion", "Magnesium, as low magnesium blunts the response to thiamine"],
+        "admin": [
+            "Dilute IV doses in 50 to 100 mL saline or glucose 5%, and infuse them over 30 minutes.",
+            "Pabrinex is IV only and must not be given by any other route.",
+            "At high doses little is absorbed by mouth, so use IV in suspected Wernicke encephalopathy.",
+            "Treat on suspicion, because only a minority have the classic triad.",
+        ],
+        "monitor": [
+            "Check confusion, eye movements, nystagmus and gait every day.",
+            "Watch for anaphylaxis during and after the infusion.",
+            "Check magnesium, because low magnesium weakens the response to thiamine.",
+        ],
         "refs": ["r3n_efns_wernicke", "p3_thomson2002", "r3n_pabrinex", "r3n_thiamine_tab", "el_nice_refeed"],
         "check": ["The 500 mg three times daily regimen is the Royal College of Physicians 2002 Pabrinex regimen expressed as thiamine; trial evidence for the ideal dose is lacking", "The magnesium point and loop diuretic interaction rest on general teaching"],
     },
 
     "pyridoxine": {
-        "summary": "Vitamin B6, used to prevent and treat isoniazid neuropathy, as the antidote for isoniazid-induced seizures, and lifelong in pyridoxine-dependent epilepsy. Large long-term doses cause a sensory neuropathy.",
+        "summary": "Pyridoxine is vitamin B6. It prevents and treats neuropathy from isoniazid, and is the antidote for isoniazid-induced seizures. In pyridoxine-dependent epilepsy it is given for life. Large long-term doses cause a sensory neuropathy.",
         "adult": [
             {"for": "Isoniazid poisoning with seizures or coma", "routes": [
                 {"route": "IV", "lines": ["Give 1 mg for each mg of isoniazid taken, up to 5 g", "Amount unknown: 5 g", "Give at about 500 mg per minute in glucose 5%; repeat after 30 minutes if seizures continue"]},
@@ -363,27 +708,57 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change for usual doses; kidney failure is a risk factor for isoniazid neuropathy"],
+        "renal": [
+            "No dose change is needed at usual doses. Kidney failure is a risk factor for isoniazid neuropathy.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["No harm at usual doses; recommended with isoniazid in pregnancy", "Antidote doses should not be withheld"],
-        "lactation": ["Passes into milk; usual doses are compatible"],
-        "moa": "Converted to pyridoxal 5-phosphate, a cofactor for glutamic acid decarboxylase and many amino acid enzymes. Isoniazid depletes it, so GABA synthesis falls and seizures follow; replacing it restores GABA.",
+        "pregnancy": [
+            "Usual doses cause no harm. It is recommended with isoniazid in pregnancy.",
+            "Do not withhold antidote doses.",
+        ],
+        "lactation": [
+            "It passes into milk, and usual doses are compatible.",
+        ],
+        "moa": "It is converted to pyridoxal 5-phosphate, a cofactor for glutamic acid decarboxylase and many amino acid enzymes. Isoniazid depletes it, so GABA synthesis falls and seizures follow. Replacing it restores GABA.",
         "adverse": {
-            "common": ["Gastrointestinal: nausea", "Paraesthesia with high doses"],
-            "serious": ["Sensory neuropathy and ataxia with long-term large doses (risk rises above 500 mg/day)", "Apnoea and hypotonia after the first IV dose in pyridoxine-dependent infants"],
+            "common": [
+                "Nausea may occur.",
+                "High doses may cause tingling.",
+            ],
+            "serious": [
+                "Large long-term doses can cause sensory neuropathy and ataxia. The risk rises above 500 mg/day.",
+                "In pyridoxine-dependent infants the first IV dose can cause apnoea and low tone.",
+            ],
         },
-        "interactions": ["Levodopa without carbidopa or benserazide: effect reduced", "Phenytoin and phenobarbital: high pyridoxine doses can lower their levels", "Isoniazid, cycloserine, penicillamine, hydralazine and oral contraceptives: raise pyridoxine needs"],
-        "contra": ["Hypersensitivity to pyridoxine"],
-        "cautions": ["Do not exceed the intended dose long term", "Give large IV doses with seizure and airway support ready"],
+        "interactions": [
+            "It reduces the effect of levodopa given without carbidopa or benserazide.",
+            "High doses can lower phenytoin and phenobarbital levels.",
+            "Isoniazid, cycloserine, penicillamine, hydralazine and oral contraceptives raise the need for pyridoxine.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to pyridoxine.",
+        ],
+        "cautions": [
+            "In long-term use do not exceed the intended dose.",
+            "For large IV doses have seizure and airway support ready.",
+        ],
         "boxed": [],
-        "admin": ["IV antidote: give with a benzodiazepine; seizures from isoniazid respond poorly to other antiseizure drugs", "If seizures stop early, give the rest of the antidote dose over 1 to 2 hours", "Stock enough IV pyridoxine where isoniazid overdose is likely; oral tablets crushed via nasogastric tube are a fallback (general teaching)"],
-        "monitor": ["Seizures, conscious level and acid-base status in poisoning", "Tendon reflexes and sensation on long-term high doses", "EEG and breathing during an infant trial"],
+        "admin": [
+            "As an IV antidote give it with a benzodiazepine. Seizures from isoniazid respond poorly to other antiseizure drugs.",
+            "If seizures stop early, give the rest of the antidote dose over 1 to 2 hours.",
+            "Where isoniazid overdose is likely, stock enough IV pyridoxine. Tablets crushed and given by nasogastric tube are a fallback (general teaching).",
+        ],
+        "monitor": [
+            "In poisoning follow seizures, conscious level and acid-base status.",
+            "On long-term high doses check tendon reflexes and sensation.",
+            "During a trial in an infant monitor the EEG and breathing.",
+        ],
         "refs": ["d10_qpic_pyridoxine", "d10_coughlin2021", "r3n_pyridoxine", "r3n_isoniazid"],
         "check": ["The 10 to 25 mg prophylactic dose follows common TB programme practice; confirm the current NTEP India dose", "Interaction with phenytoin and phenobarbital and the crushed-tablet fallback rest on general teaching"],
     },
 
     "folic-acid": {
-        "summary": "Folate supplement used for folate-deficient megaloblastic anaemia, deficiency from antiseizure medicines, and before conception to prevent neural tube defects. Never give alone for undiagnosed megaloblastic anaemia.",
+        "summary": "Folic acid treats megaloblastic anaemia from folate deficiency, and deficiency caused by antiseizure medicines. Before conception it prevents neural tube defects. Never give it alone for undiagnosed megaloblastic anaemia.",
         "adult": [
             {"for": "Folate-deficient megaloblastic anaemia", "routes": [
                 {"route": "Oral", "lines": ["5 mg daily for 4 months", "Up to 15 mg daily in malabsorption", "Exclude or treat B12 deficiency first"]},
@@ -404,27 +779,58 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change; removed by haemodialysis, so dialysis patients often need supplements"],
+        "renal": [
+            "No dose change is needed. Haemodialysis removes it, so dialysis patients often need supplements.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Recommended; deficiency causes neural tube defects and other complications"],
-        "lactation": ["Passes into milk; no harm to infants"],
-        "moa": "Reduced to tetrahydrofolate, which carries one-carbon units for purine and thymidine synthesis. This supports DNA synthesis in dividing cells, red cell production and neural tube closure.",
+        "pregnancy": [
+            "It is recommended, because deficiency causes neural tube defects and other complications.",
+        ],
+        "lactation": [
+            "It passes into milk and does not harm infants.",
+        ],
+        "moa": "It is reduced to tetrahydrofolate, which carries one-carbon units for making purines and thymidine. This supports DNA synthesis in dividing cells, red cell production and closure of the neural tube.",
         "adverse": {
-            "common": ["Gastrointestinal: bloating, flatulence, nausea, loss of appetite"],
-            "serious": ["Masking of B12 deficiency, allowing subacute combined degeneration of the cord to progress", "Allergic reactions including anaphylaxis (rare)"],
+            "common": [
+                "Bloating, wind, nausea and poor appetite may occur.",
+            ],
+            "serious": [
+                "It can hide B12 deficiency, so subacute combined degeneration of the cord progresses.",
+                "Allergic reactions, including anaphylaxis, are rare.",
+            ],
         },
-        "interactions": ["Phenytoin, phenobarbital and primidone: their levels may fall; monitor and adjust", "Fluorouracil and capecitabine: increased toxicity; avoid", "Trimethoprim and co-trimoxazole: reduce effect", "Sulfasalazine, colestyramine and antacids: reduce absorption; separate doses", "Methotrexate: folic acid is used to reduce toxicity in low-dose regimens"],
-        "contra": ["Malignant disease, unless anaemia is from folate deficiency", "Hypersensitivity to folic acid"],
-        "cautions": ["Undiagnosed megaloblastic anaemia or possible B12 deficiency: check B12 first", "Folate-dependent tumours", "Not for routine use in patients with coronary stents"],
+        "interactions": [
+            "Phenytoin, phenobarbital and primidone levels may fall, so monitor and adjust them.",
+            "Avoid fluorouracil and capecitabine, because it makes them more toxic.",
+            "Trimethoprim and co-trimoxazole reduce its effect.",
+            "Sulfasalazine, colestyramine and antacids reduce its absorption, so separate the doses.",
+            "With low-dose methotrexate it is used to reduce toxicity.",
+        ],
+        "contra": [
+            "Do not give it in malignant disease, unless the anaemia is from folate deficiency.",
+            "Do not give it after hypersensitivity to folic acid.",
+        ],
+        "cautions": [
+            "In undiagnosed megaloblastic anaemia or possible B12 deficiency check B12 first.",
+            "Take care in folate-dependent tumours.",
+            "It is not for routine use in patients with coronary stents.",
+        ],
         "boxed": [],
-        "admin": ["Oral, once daily, with or without food", "Take 1 hour before or 4 to 6 hours after colestyramine, and 2 hours before antacids"],
-        "monitor": ["Haemoglobin, MCV and reticulocytes in anaemia", "B12 level before starting", "Antiseizure drug levels when starting or stopping"],
+        "admin": [
+            "Give it by mouth once daily, with or without food.",
+            "Take it 1 hour before or 4 to 6 hours after colestyramine, and 2 hours before antacids.",
+        ],
+        "monitor": [
+            "In anaemia check haemoglobin, MCV and reticulocytes.",
+            "Check the B12 level before starting.",
+            "When starting or stopping it check antiseizure drug levels.",
+        ],
         "refs": ["r3n_folic", "d10_who_anc2016", "r3n_nice_ng217"],
         "check": ["The 5 mg dose for women on antiseizure medicines is common UK practice; NICE NG217 mentions supplementation without stating the dose", "Indian antenatal iron and folic acid content (500 micrograms) follows Anaemia Mukt Bharat; confirm the current MoHFW schedule"],
     },
 
     "atropine": {
-        "summary": "Antimuscarinic used for vagal bradycardia during neurosurgery, to dry secretions, and in large titrated doses for organophosphorus and carbamate poisoning, a leading poisoning in India.",
+        "summary": "Atropine is an antimuscarinic. It treats vagal bradycardia during neurosurgery and dries secretions. In large titrated doses it treats organophosphorus and carbamate poisoning, a leading poisoning in India.",
         "adult": [
             {"for": "Organophosphorus or carbamate poisoning", "routes": [
                 {"route": "IV bolus, doubling", "lines": ["Start 1 to 2 mg, then double the dose every 5 minutes until atropinised", "Targets: clear chest, heart rate above 80, systolic BP above 80 mmHg, dry axillae, pupils no longer pinpoint", "Then infuse 10 to 20% of the total loading dose per hour and titrate"]},
@@ -446,21 +852,60 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change; up to half is excreted unchanged", "Dialysis does not remove it"],
-        "hepatic": ["No dose change; largely broken down in the liver"],
-        "pregnancy": ["Crosses the placenta; never withhold in poisoning or symptomatic bradycardia"],
-        "lactation": ["Traces enter milk; the label suggests pumping and discarding for 24 hours after a dose if practical"],
-        "moa": "Competitively blocks acetylcholine at muscarinic receptors in the heart, glands, gut and bronchi. It does not act at the neuromuscular junction, so it does not reverse weakness in poisoning. As a tertiary amine it enters the brain.",
+        "renal": [
+            "No dose change is needed. Up to half is excreted unchanged.",
+            "Dialysis does not remove it.",
+        ],
+        "hepatic": [
+            "No dose change is needed, though the liver breaks down most of it.",
+        ],
+        "pregnancy": [
+            "It crosses the placenta. Never withhold it in poisoning or symptomatic bradycardia.",
+        ],
+        "lactation": [
+            "Traces enter milk. The label suggests pumping and discarding milk for 24 hours after a dose, if practical.",
+        ],
+        "moa": "It competitively blocks acetylcholine at muscarinic receptors in the heart, glands, gut and bronchi. It does not act at the neuromuscular junction, so it does not reverse the weakness of poisoning. It is a tertiary amine, so it enters the brain.",
         "adverse": {
-            "common": ["Anticholinergic: dry mouth, blurred vision, photophobia, flushing", "Cardiovascular: tachycardia", "Urinary retention and constipation, especially in older people", "Reduced sweating and heat intolerance"],
-            "serious": ["Atropine toxicity in poisoning: agitated delirium, hyperthermia, ileus; pause and restart at a lower rate", "Myocardial ischaemia in coronary disease", "Acute angle-closure glaucoma"],
+            "common": [
+                "Dry mouth, blurred vision, sensitivity to light and flushing are common.",
+                "The heart rate rises.",
+                "Urinary retention and constipation occur, especially in older people.",
+                "Sweating is reduced, so heat is tolerated poorly.",
+            ],
+            "serious": [
+                "Too much atropine in poisoning causes agitated delirium, hyperthermia and ileus. Pause it, and restart at a lower rate.",
+                "Myocardial ischaemia can occur in coronary disease.",
+                "Acute angle-closure glaucoma can occur.",
+            ],
         },
-        "interactions": ["Other antimuscarinics (tricyclics, antihistamines, phenothiazines, ipratropium): additive effects", "Pralidoxime: atropinisation may appear sooner", "Mexiletine: absorption slowed"],
-        "contra": ["None in life-threatening use (label)"],
-        "cautions": ["Angle-closure glaucoma", "Prostatic enlargement or urinary retention", "Pyloric obstruction or ileus", "Chronic lung disease: thick secretions", "Fever: impairs heat loss"],
+        "interactions": [
+            "Other antimuscarinic drugs add to its effects. They include tricyclics, antihistamines, phenothiazines and ipratropium.",
+            "With pralidoxime, atropinisation may appear sooner.",
+            "It slows the absorption of mexiletine.",
+        ],
+        "contra": [
+            "The label gives no contraindication in life-threatening use.",
+        ],
+        "cautions": [
+            "Take care in angle-closure glaucoma.",
+            "Take care in prostatic enlargement or urinary retention.",
+            "Take care in pyloric obstruction or ileus.",
+            "In chronic lung disease it thickens secretions.",
+            "In fever it impairs heat loss.",
+        ],
         "boxed": [],
-        "admin": ["Indian ampoules are usually 0.6 mg/mL; large poisoning doses need many ampoules ready", "Give fast IV push; slow small doses may briefly slow the heart", "Record timing, as dilated pupils confuse neurological examination and brainstem assessment"],
-        "monitor": ["Heart rate, BP, chest secretions, pupils, axillary sweat and temperature every 5 to 15 minutes while titrating", "Bowel sounds and bladder", "Mental state for toxicity", "Neck flexion power for the intermediate syndrome"],
+        "admin": [
+            "Indian ampoules are usually 0.6 mg/mL, so poisoning needs many ampoules ready.",
+            "Give it as a fast IV push. A slow small dose may briefly slow the heart.",
+            "Record the time, because dilated pupils confuse the neurological examination and brainstem assessment.",
+        ],
+        "monitor": [
+            "While titrating, check heart rate, BP, chest secretions, pupils, axillary sweat and temperature every 5 to 15 minutes.",
+            "Check bowel sounds and the bladder.",
+            "Follow the mental state for signs of toxicity.",
+            "Test the power of neck flexion for the intermediate syndrome.",
+        ],
         "refs": ["r3a_atropine", "p3_eddleston2008", "va_aha_als2025", "r3a_protopam"],
         "check": ["The doubling regimen and its targets are from the Eddleston review, not a label; confirm the exact starting dose", "Paediatric poisoning dose (0.02 to 0.05 mg/kg) rests on secondary sources", "The 0.3 to 0.6 mg perioperative dose is common practice; the label states 0.5 to 1 mg"],
     },
@@ -485,11 +930,22 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change is needed", "Each 20 mg vial contains 3 g mannitol, which adds diuresis; count it if mannitol is given for myoglobinuria"],
-        "hepatic": ["No dose change for crisis use", "Hepatotoxicity is linked to dose and duration; avoid long courses in liver disease"],
-        "pregnancy": ["Crosses the placenta; limited data", "Do not withhold in an MH crisis"],
-        "lactation": ["Enters milk; stop breastfeeding and restart 60 hours after the last dose (UK SmPC)"],
-        "moa": "Binds the ryanodine receptor (RyR1) in skeletal muscle and reduces calcium release from the sarcoplasmic reticulum. This stops the runaway muscle metabolism, heat and CO2 production of MH. It has little effect on the heart.",
+        "renal": [
+            "No dose change is needed.",
+            "Each 20 mg vial contains 3 g of mannitol, which adds to diuresis. Count it if you give mannitol for myoglobinuria.",
+        ],
+        "hepatic": [
+            "No dose change is needed in a crisis.",
+            "Liver toxicity depends on dose and duration, so avoid long courses in liver disease.",
+        ],
+        "pregnancy": [
+            "It crosses the placenta, and data are limited.",
+            "Do not withhold it in an MH crisis.",
+        ],
+        "lactation": [
+            "It enters milk. The UK label advises stopping breastfeeding and restarting 60 hours after the last dose.",
+        ],
+        "moa": "It binds the ryanodine receptor (RyR1) in skeletal muscle, so less calcium leaves the sarcoplasmic reticulum. This stops the runaway muscle metabolism, heat and CO2 production of malignant hyperthermia (MH). It has little effect on the heart.",
         "adverse": {
             "common": [
                 "Muscle weakness and a weak grip last for a day or two.",
@@ -534,7 +990,7 @@ DETAIL = {
     },
 
     "lipid-emulsion": {
-        "summary": "Intravenous 20% fat emulsion used as the antidote for local anaesthetic systemic toxicity (LAST), relevant to scalp blocks and pin-site infiltration in neurosurgery, and as an energy source in parenteral nutrition.",
+        "summary": "This 20% fat emulsion is the IV antidote for local anaesthetic systemic toxicity (LAST). In neurosurgery that matters for scalp blocks and infiltration of pin sites. It is also a source of energy in parenteral nutrition.",
         "adult": [
             {"for": "Local anaesthetic systemic toxicity with arrest or instability", "routes": [
                 {"route": "IV, 20% emulsion", "lines": ["Bolus 1.5 mL/kg over 2 to 3 minutes", "Over 70 kg: about 100 mL bolus, then about 250 mL over 15 to 20 minutes (American Society of Regional Anesthesia 2020)", "Then infuse 15 mL/kg/hour", "Still unstable at 5 minutes: repeat the bolus at 5 and 10 minutes (3 boluses at most) and double the infusion to 30 mL/kg/hour", "Maximum cumulative dose 12 mL/kg"]},
@@ -549,27 +1005,62 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Neonatal and paediatric nutrition dosing is specialist and product specific.",
-        "renal": ["No dose change for LAST"],
-        "hepatic": ["No change for LAST; in nutrition use, long courses can contribute to liver dysfunction"],
-        "pregnancy": ["Use in LAST is life saving and should not be withheld"],
-        "lactation": ["No specific concern after a single antidote course"],
-        "moa": "Creates a lipid compartment in plasma that soaks up fat-soluble local anaesthetic and speeds its redistribution away from heart and brain. It may also supply fatty acids to the poisoned myocardium.",
+        "renal": [
+            "No dose change is needed for LAST.",
+        ],
+        "hepatic": [
+            "No change is needed for LAST. In nutrition, long courses can add to liver dysfunction.",
+        ],
+        "pregnancy": [
+            "In LAST it is life-saving and should not be withheld.",
+        ],
+        "lactation": [
+            "There is no specific concern after a single antidote course.",
+        ],
+        "moa": "It creates a pool of lipid in plasma that soaks up fat-soluble local anaesthetic and carries it away from the heart and brain. It may also supply fatty acids to the poisoned myocardium.",
         "adverse": {
-            "common": ["Hypertriglyceridaemia", "Interference with blood tests (lipaemic samples)", "Nausea and fever in nutrition use"],
-            "serious": ["Pancreatitis", "Fat overload syndrome with high doses", "Hypersensitivity, including in egg or soy allergy", "Acute lung injury or fat embolism with very large doses"],
+            "common": [
+                "Triglycerides may rise.",
+                "Fat in the sample interferes with blood tests.",
+                "Nausea and fever may occur when it is used for nutrition.",
+            ],
+            "serious": [
+                "Pancreatitis can occur.",
+                "High doses can cause fat overload syndrome.",
+                "Hypersensitivity can occur, including in egg or soy allergy.",
+                "Very large doses can cause acute lung injury or fat embolism.",
+            ],
         },
-        "interactions": ["Propofol is not a substitute: too little lipid and too much cardiovascular depression", "Warfarin: vitamin K in soybean oil can lower the INR response", "Lipid soaks up other lipophilic drugs given at the same time, which may reduce their effect"],
-        "contra": ["Egg, soy or peanut protein allergy and severe disorders of fat metabolism (label), but in LAST the benefit usually outweighs these"],
-        "cautions": ["Exceeding 12 mL/kg", "Pancreatitis or severe hypertriglyceridaemia"],
+        "interactions": [
+            "Propofol is not a substitute. It has too little lipid and depresses the circulation too much.",
+            "Vitamin K in the soybean oil can lower the INR response to warfarin.",
+            "The lipid soaks up other fat-soluble drugs given at the same time, which may reduce their effect.",
+        ],
+        "contra": [
+            "The label excludes egg, soy or peanut protein allergy and severe disorders of fat metabolism. In LAST the benefit usually outweighs these.",
+        ],
+        "cautions": [
+            "Do not exceed 12 mL/kg.",
+            "Take care in pancreatitis or severe hypertriglyceridaemia.",
+        ],
         "boxed": [],
-        "admin": ["Stop injecting the local anaesthetic; call for help; give 100% oxygen", "Treat seizures with a small dose of benzodiazepine", "In arrest, use adrenaline in doses of 1 microgram/kg or less and avoid vasopressin; CPR may be needed for over an hour", "Keep lipid emulsion where scalp blocks or large-volume infiltration are done"],
-        "monitor": ["Continuous ECG and blood pressure", "Amylase or lipase daily for 2 days after LAST", "Triglycerides in nutrition use"],
+        "admin": [
+            "Stop injecting the local anaesthetic, call for help and give 100% oxygen.",
+            "Treat seizures with a small dose of a benzodiazepine.",
+            "In cardiac arrest use adrenaline in doses of 1 microgram/kg or less, and avoid vasopressin. CPR may be needed for over an hour.",
+            "Keep lipid emulsion wherever scalp blocks or large-volume infiltration are done.",
+        ],
+        "monitor": [
+            "Monitor ECG and blood pressure continuously.",
+            "Check amylase or lipase every day for 2 days after LAST.",
+            "Check triglycerides when it is used for nutrition.",
+        ],
         "refs": ["ga_aoa_last", "ga_asra_last", "r3a_intralipid"],
         "check": ["Paediatric LAST dosing on a mL/kg basis follows the adult guideline arithmetic; confirm in a paediatric resource", "The point that lipid may bind other lipophilic drugs, and the lung injury or fat embolism risk, rest on general teaching"],
     },
 
     "pralidoxime": {
-        "summary": "Oxime that reactivates acetylcholinesterase inhibited by organophosphorus compounds, given with atropine for nicotinic weakness. Its benefit in pesticide poisoning is uncertain, but Indian practice often uses it.",
+        "summary": "Pralidoxime is an oxime that reactivates acetylcholinesterase after organophosphorus poisoning. It is given with atropine for nicotinic weakness. Its benefit in pesticide poisoning is uncertain, but Indian practice often uses it.",
         "adult": [
             {"for": "Organophosphorus poisoning (label)", "routes": [
                 {"route": "IV infusion", "lines": ["1 to 2 g in 100 mL saline over 15 to 30 minutes", "Second 1 to 2 g after about 1 hour if weakness persists, then every 10 to 12 hours if needed", "Never faster than 200 mg/minute"]},
@@ -586,27 +1077,64 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Excreted in urine: reduce the dose in kidney impairment"],
-        "hepatic": ["No dose change is stated"],
-        "pregnancy": ["No animal or human data; give if clearly needed, as untreated poisoning is far more dangerous"],
-        "lactation": ["Unknown; use with caution"],
-        "moa": "Binds the phosphorylated enzyme and pulls off the organophosphate, restoring acetylcholinesterase before the bond 'ages'. It acts mainly at the neuromuscular junction, so it helps weakness that atropine cannot.",
+        "renal": [
+            "It is excreted in urine, so reduce the dose in kidney impairment.",
+        ],
+        "hepatic": [
+            "No dose change is stated.",
+        ],
+        "pregnancy": [
+            "There are no animal or human data. Give it if it is clearly needed, because untreated poisoning is far more dangerous.",
+        ],
+        "lactation": [
+            "It is not known whether it enters milk, so use it with caution.",
+        ],
+        "moa": "It binds the phosphorylated enzyme and pulls off the organophosphate, which restores acetylcholinesterase before the bond 'ages'. It acts mainly at the neuromuscular junction, so it helps the weakness that atropine cannot.",
         "adverse": {
-            "common": ["CNS: dizziness, headache, drowsiness, blurred vision, diplopia", "Gastrointestinal: nausea", "Local pain after IM injection", "Transient rise in liver enzymes and CK"],
-            "serious": ["Rapid injection: laryngospasm, muscle rigidity, tachycardia and cardiac arrest", "Hypertension", "Possible harm in some trials (Sri Lanka)"],
+            "common": [
+                "Dizziness, headache, drowsiness, blurred vision and double vision may occur.",
+                "Nausea may occur.",
+                "An IM injection may hurt.",
+                "Liver enzymes and CK may rise for a short time.",
+            ],
+            "serious": [
+                "A rapid injection can cause laryngospasm, muscle rigidity, tachycardia and cardiac arrest.",
+                "Blood pressure can rise.",
+                "Some trials in Sri Lanka suggested possible harm.",
+            ],
         },
-        "interactions": ["Atropine: atropinisation appears sooner; titrate atropine carefully", "Succinylcholine: prolonged paralysis after organophosphate exposure", "Avoid morphine, theophylline, aminophylline, reserpine and phenothiazines in organophosphate poisoning", "Barbiturates are potentiated; use with care for seizures"],
-        "contra": ["No absolute contraindication (label)"],
-        "cautions": ["Myasthenia gravis: may trigger a crisis", "Carbamate poisoning, especially carbaryl: not indicated", "Not effective for inorganic phosphorus or organophosphates without anticholinesterase activity"],
+        "interactions": [
+            "With atropine, atropinisation appears sooner, so titrate atropine carefully.",
+            "Succinylcholine causes prolonged paralysis after organophosphate exposure.",
+            "Avoid morphine, theophylline, aminophylline, reserpine and phenothiazines in organophosphate poisoning.",
+            "Barbiturates act more strongly, so use them with care for seizures.",
+        ],
+        "contra": [
+            "The label gives no absolute contraindication.",
+        ],
+        "cautions": [
+            "It may trigger a crisis in myasthenia gravis.",
+            "It is not indicated in carbamate poisoning, especially with carbaryl.",
+            "It does not work for inorganic phosphorus, or for organophosphates without anticholinesterase activity.",
+        ],
         "boxed": [],
-        "admin": ["Start early, ideally before ageing occurs, after atropine and airway care", "Dilute in saline and infuse; use a slow 5-minute injection of 50 mg/mL only if infusion is not possible", "Continue supportive ventilation; the oxime does not replace it"],
-        "monitor": ["Neck flexion power, breathing and need for ventilation", "Heart rate and blood pressure during infusion", "Red cell cholinesterase where available", "Watch for the intermediate syndrome 1 to 4 days after exposure"],
+        "admin": [
+            "Start it early, ideally before ageing occurs, after atropine and care of the airway.",
+            "Dilute it in saline and infuse it. Give a slow 5-minute injection of 50 mg/mL only if an infusion is not possible.",
+            "Continue to support ventilation, because the oxime does not replace it.",
+        ],
+        "monitor": [
+            "Test neck flexion, breathing and the need for ventilation.",
+            "Check heart rate and blood pressure during the infusion.",
+            "Check red cell cholinesterase where available.",
+            "Watch for the intermediate syndrome 1 to 4 days after exposure.",
+        ],
         "refs": ["r3a_protopam", "r3a_eddleston2009", "d10_pawar2006", "r3a_eyer2006", "p3_eddleston2008"],
         "check": ["Trials disagree on benefit; follow local poison centre advice"],
     },
 
     "anti-snake-venom": {
-        "summary": "Indian polyvalent equine antivenom against the big four snakes (cobra, common krait, Russell's viper, saw-scaled viper). Given IV only, when there are signs of systemic envenoming, following the Ministry of Health 2017 Standard Treatment Guidelines.",
+        "summary": "This is the Indian polyvalent horse antivenom against the big four snakes: cobra, common krait, Russell's viper and saw-scaled viper. Give it only IV, and only when there are signs of systemic envenoming. This page follows the Ministry of Health Standard Treatment Guidelines of 2017.",
         "adult": [
             {"for": "When to give (STG)", "routes": [
                 {"route": "Indications", "lines": ["Give only for systemic envenoming: non-clotting 20WBCT, bleeding, neuroparalysis, shock, AKI or rapidly spreading swelling", "Do not give for a bite with no signs; observe for 24 hours"]},
@@ -627,27 +1155,63 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change; Russell's viper bites often cause AKI needing dialysis", "In oliguria, restrict fluid and give the full dose by pump over 30 minutes"],
+        "renal": [
+            "No dose change is needed. Russell's viper bites often cause kidney injury that needs dialysis.",
+            "In oliguria restrict fluid, and give the full dose by pump over 30 minutes.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Same dose as other patients; get obstetric review for fetal assessment"],
-        "lactation": ["Not a reason to withhold antivenom"],
-        "moa": "Purified equine immunoglobulin fragments that bind circulating venom toxins and neutralise them. It cannot reverse damage already done, so early treatment matters. Each vial neutralises about 6 mg of Russell's viper venom.",
+        "pregnancy": [
+            "Give the same dose as in other patients. Ask obstetrics to assess the fetus.",
+        ],
+        "lactation": [
+            "Breastfeeding is not a reason to withhold antivenom.",
+        ],
+        "moa": "It contains purified fragments of horse antibodies that bind circulating venom and neutralise it. It cannot reverse damage already done, so early treatment matters. Each vial neutralises about 6 mg of Russell's viper venom.",
         "adverse": {
-            "common": ["Early reactions within hours: urticaria, itching, fever, rigors (pyrogenic), nausea", "Mild hypotension during the infusion"],
-            "serious": ["Anaphylaxis: bronchospasm, angioedema, shock", "Late serum sickness 5 to 24 days later: fever, joint pain, rash, lymphadenopathy"],
+            "common": [
+                "Early reactions come within hours, with urticaria, itching, nausea, fever and rigors.",
+                "Blood pressure may fall slightly during the infusion.",
+            ],
+            "serious": [
+                "Anaphylaxis can cause bronchospasm, angioedema and shock.",
+                "Serum sickness can follow 5 to 24 days later, with fever, joint pain, rash and swollen lymph nodes.",
+            ],
         },
-        "interactions": ["Heparin and antifibrinolytics: avoid in viper coagulopathy", "Aspirin and NSAIDs: avoid", "Sedatives, opioids and neuromuscular blockers: mask neuroparalysis; avoid unless ventilated"],
-        "contra": ["No absolute contraindication when systemic envenoming is present", "Previous equine serum reaction or atopy: give with premedication and anaphylaxis treatment ready"],
-        "cautions": ["Not effective for sea snakes or hump-nosed pit viper", "Never give IM or into the bite", "Do not give a test dose: skin and eye tests do not predict reactions"],
+        "interactions": [
+            "Avoid heparin and antifibrinolytics in viper coagulopathy.",
+            "Avoid aspirin and NSAIDs.",
+            "Sedatives, opioids and neuromuscular blockers mask neuroparalysis. Avoid them unless the patient is ventilated.",
+        ],
+        "contra": [
+            "There is no absolute contraindication when systemic envenoming is present.",
+            "After a previous reaction to horse serum, or in atopy, give it with premedication and with anaphylaxis treatment ready.",
+        ],
+        "cautions": [
+            "It does not work for sea snakes or the hump-nosed pit viper.",
+            "Never give it IM or into the bite.",
+            "Do not give a test dose. Skin and eye tests do not predict reactions.",
+        ],
         "boxed": [],
-        "admin": ["Reconstitute each vial in 10 mL water or saline; swirl, do not shake", "Draw up adrenaline in two syringes before starting; doctor at the bedside for the first part", "Premedication: adrenaline 0.25 mg (0.1%) SC, omitted in hypertension or heart disease; children 0.005 mg/kg", "Reaction: stop ASV, give adrenaline 0.5 mg IM (children 0.01 mg/kg), chlorpheniramine 10 mg IV (children 0.2 mg/kg), fluids; restart slowly once settled", "Neurotoxic bites: trial of atropine 0.6 mg then neostigmine 1.5 mg IV; continue 0.5 mg every 30 minutes for 5 doses if ptosis improves by half. Not for krait", "Give tetanus toxoid after clotting is corrected"],
-        "monitor": ["20WBCT hourly for 3 hours, then 6-hourly for 24 hours", "Ptosis, eye movements, neck flexion, swallowing, single breath count", "Urine output, creatinine and potassium", "Vital signs and skin every 15 minutes during infusion"],
+        "admin": [
+            "Reconstitute each vial in 10 mL of water or saline. Swirl it and do not shake it.",
+            "Draw up adrenaline in two syringes before starting. A doctor stays at the bedside for the first part.",
+            "For premedication give adrenaline 0.25 mg (0.1%) SC, or 0.005 mg/kg in children. Omit it in hypertension or heart disease.",
+            "If a reaction occurs, stop the antivenom. Give adrenaline 0.5 mg IM (children 0.01 mg/kg), chlorpheniramine 10 mg IV (children 0.2 mg/kg) and fluids. Restart slowly once the patient has settled.",
+            "In a neurotoxic bite try atropine 0.6 mg and then neostigmine 1.5 mg IV. If ptosis improves by half, continue 0.5 mg every 30 minutes for 5 doses. Do not use this for a krait bite.",
+            "Give tetanus toxoid after clotting is corrected.",
+        ],
+        "monitor": [
+            "Do the 20-minute whole blood clotting test (20WBCT) every hour for 3 hours, then every 6 hours for 24 hours.",
+            "Examine ptosis, eye movements, neck flexion, swallowing and the single breath count.",
+            "Check urine output, creatinine and potassium.",
+            "Check vital signs and skin every 15 minutes during the infusion.",
+        ],
         "refs": ["r3a_stg_snake"],
         "check": ["The STG gives both 30 minutes and 1 hour for the initial infusion; follow local protocol", "The STG high-risk premedication dose of chlorpheniramine appears misprinted; confirm before use", "Timing of serum sickness (5 to 24 days) and the single breath count rest on general teaching, not the STG"],
     },
 
     "flumazenil": {
-        "summary": "Competitive benzodiazepine antagonist used to reverse benzodiazepine sedation after procedures. Avoid in patients on benzodiazepines for seizures or raised ICP and in mixed overdoses, as it can trigger seizures.",
+        "summary": "Flumazenil is a benzodiazepine antagonist that reverses sedation after procedures. It can trigger seizures. Avoid it in a patient who takes a benzodiazepine for seizures or raised ICP, and in a mixed overdose.",
         "adult": [
             {"for": "Reversal of procedural or anaesthetic sedation", "routes": [
                 {"route": "IV", "lines": ["0.2 mg over 15 seconds", "After 45 seconds, 0.2 mg every 60 seconds as needed", "Maximum 1 mg total (usual 0.6 to 1 mg)"]},
@@ -665,21 +1229,58 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Not established under 1 year, for overdose or for neonatal resuscitation.",
-        "renal": ["No dose change; kinetics unaffected even on haemodialysis"],
-        "hepatic": ["Usual first dose", "Reduce the size or frequency of repeat doses; clearance falls to a quarter in severe disease"],
-        "pregnancy": ["Human data lacking; use only if benefit justifies risk", "Not recommended during labour and delivery"],
+        "renal": [
+            "No dose change is needed. Its kinetics are unaffected even on haemodialysis.",
+        ],
+        "hepatic": [
+            "Give the usual first dose.",
+            "Make repeat doses smaller or less frequent, because clearance falls to a quarter in severe disease.",
+        ],
+        "pregnancy": [
+            "Human data are lacking, so use it only if the benefit justifies the risk.",
+            "It is not recommended during labour and delivery.",
+        ],
         "lactation": ["It is not known whether it enters milk, so use it with caution"],
-        "moa": "Competes with benzodiazepines at the GABA-A receptor benzodiazepine site and reverses sedation and amnesia. Its short half-life (about 1 hour) means resedation can follow with long-acting benzodiazepines. It does not reliably reverse respiratory depression.",
+        "moa": "It competes with benzodiazepines at their site on the GABA-A receptor and reverses sedation and amnesia. Its half-life is short (about 1 hour), so sedation can return with a long-acting benzodiazepine. It does not reliably reverse respiratory depression.",
         "adverse": {
-            "common": ["Gastrointestinal: nausea and vomiting", "CNS: dizziness, agitation, anxiety, headache", "Sweating, flushing, pain at the injection site"],
-            "serious": ["Seizures, especially with long-term benzodiazepine use, epilepsy or mixed overdose", "Acute benzodiazepine withdrawal", "Arrhythmias in tricyclic overdose", "Resedation and hypoventilation after the effect wears off"],
+            "common": [
+                "Nausea and vomiting are common.",
+                "Dizziness, agitation, anxiety and headache may occur.",
+                "Sweating, flushing and pain at the injection site may occur.",
+            ],
+            "serious": [
+                "Seizures can occur, especially with long-term benzodiazepine use, epilepsy or a mixed overdose.",
+                "It can bring on acute benzodiazepine withdrawal.",
+                "Arrhythmias can occur in tricyclic overdose.",
+                "Sedation and poor breathing can return after it wears off.",
+            ],
         },
-        "interactions": ["Tricyclics and other proconvulsant drugs in mixed overdose: seizures and arrhythmias", "Non-benzodiazepine hypnotics (zolpidem, zopiclone): also reversed", "Does not reverse opioids, alcohol, barbiturates or general anaesthetics"],
-        "contra": ["Benzodiazepine given for a life-threatening condition, such as status epilepticus or raised ICP", "Signs of serious tricyclic antidepressant overdose", "Hypersensitivity to flumazenil or benzodiazepines"],
-        "cautions": ["Head injury: may provoke seizures or alter cerebral blood flow", "Long-term benzodiazepine use, epilepsy, panic disorder", "Ensure the airway and breathing are supported before relying on reversal"],
+        "interactions": [
+            "In a mixed overdose with tricyclics or other drugs that promote seizures, it can cause seizures and arrhythmias.",
+            "It also reverses non-benzodiazepine hypnotics such as zolpidem and zopiclone.",
+            "It does not reverse opioids, alcohol, barbiturates or general anaesthetics.",
+        ],
+        "contra": [
+            "Do not give it when a benzodiazepine was given for a life-threatening condition, such as status epilepticus or raised ICP.",
+            "Do not give it when there are signs of a serious tricyclic antidepressant overdose.",
+            "Do not give it after hypersensitivity to flumazenil or a benzodiazepine.",
+        ],
+        "cautions": [
+            "In head injury it may provoke seizures or alter cerebral blood flow.",
+            "Take care in long-term benzodiazepine use, epilepsy and panic disorder.",
+            "Support the airway and breathing before you rely on reversal.",
+        ],
         "boxed": ["Seizures have been reported, most often in long-term benzodiazepine users and in overdoses with tricyclics. Be ready to manage seizures and titrate to the lowest effective dose."],
-        "admin": ["Give through a free-running IV line into a large vein to reduce pain", "Small repeated doses, not a single bolus", "Compatible with saline, glucose 5% and Hartmann's; discard after 24 hours"],
-        "monitor": ["Conscious level, breathing and oxygen saturation for at least 2 hours", "Seizure activity", "ECG in overdose"],
+        "admin": [
+            "Give it through a free-running IV line into a large vein to reduce pain.",
+            "Give small repeated doses, not a single bolus.",
+            "It is compatible with saline, glucose 5% and Hartmann's. Discard it after 24 hours.",
+        ],
+        "monitor": [
+            "Watch conscious level, breathing and oxygen saturation for at least 2 hours.",
+            "Watch for seizures.",
+            "Monitor the ECG in overdose.",
+        ],
         "refs": ["r3a_flumazenil", "ncs_se"],
         "check": ["Advice against routine use in undifferentiated overdose comes from toxicology teaching rather than the label"],
     },

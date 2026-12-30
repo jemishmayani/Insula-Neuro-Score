@@ -74,20 +74,20 @@
  ],
  "paeds_note": "Safety in raised ICP in children is not established in the SmPC.",
  "renal": [
-  "Use caution; reduce doses in severe kidney disease"
+  "Use caution, and reduce doses in severe kidney disease."
  ],
  "hepatic": [
-  "Reduce the dose: mainly metabolised by the liver"
+  "Reduce the dose, because the liver does most of the metabolism."
  ],
  "pregnancy": [
-  "Has been used in pregnancy without harm; use when the benefit outweighs the risk",
-  "Crosses the placenta; may depress the newborn"
+  "It has been used in pregnancy without harm. Use it when the benefit outweighs the risk.",
+  "It crosses the placenta and may depress the newborn."
  ],
  "lactation": [
-  "It passes into milk",
-  "Express milk before, or suspend breastfeeding for at least 12 hours after, induction"
+  "It passes into milk.",
+  "Express milk before induction, or suspend breastfeeding for at least 12 hours after it."
  ],
- "moa": "Barbiturate that prolongs GABA-A channel opening. Highly lipid-soluble, so it reaches the brain in one arm-brain time, then redistributes. Lowers cerebral metabolic rate, blood flow and ICP.",
+ "moa": "It is a barbiturate that keeps the GABA-A channel open for longer. It is very fat-soluble, so it reaches the brain in one arm-brain time and then redistributes. It lowers the cerebral metabolic rate, blood flow and ICP.",
  "adverse": {
   "common": [
    "Hypotension and depression of the heart are expected.",

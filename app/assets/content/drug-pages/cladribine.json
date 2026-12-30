@@ -1,5 +1,5 @@
 {
- "summary": "Oral purine analogue that causes lasting reduction of B and T lymphocytes. Given as two short treatment courses a year apart for highly active relapsing MS, with no treatment in years 3 and 4.",
+ "summary": "Cladribine is an oral purine analogue that lowers B and T lymphocytes for a long time. For highly active relapsing MS it is given as two short courses a year apart, with no treatment in years 3 and 4.",
  "adult": [
   {
    "for": "Highly active relapsing MS",
@@ -38,64 +38,64 @@
   "CrCl under 60 mL/min: contraindicated"
  ],
  "hepatic": [
-  "Moderate or severe impairment (Child-Pugh above 6): not recommended"
+  "It is not recommended in moderate or severe impairment (Child-Pugh above 6)."
  ],
  "pregnancy": [
-  "Contraindicated; teratogenic in animals",
-  "Exclude pregnancy before each treatment year",
-  "Contraception for at least 6 months after the last dose in women and 3 months in men"
+  "It is contraindicated, because it causes malformations in animals.",
+  "Exclude pregnancy before each treatment year.",
+  "Women need contraception for at least 6 months after the last dose, and men for 3 months."
  ],
  "lactation": [
-  "Contraindicated during treatment and for 1 week after the last dose"
+  "It is contraindicated during treatment and for 1 week after the last dose."
  ],
- "moa": "A deoxyadenosine analogue that is phosphorylated inside lymphocytes, which have high deoxycytidine kinase activity. The active nucleotide builds up and kills the cells, causing a selective, sustained fall in B and T cells followed by gradual reconstitution.",
+ "moa": "It is a deoxyadenosine analogue that is phosphorylated inside lymphocytes, which have high deoxycytidine kinase activity. The active nucleotide builds up and kills the cells. B and T cells fall for a long time and then slowly recover.",
  "adverse": {
   "common": [
-   "Blood: lymphopenia, often grade 3 for months",
-   "Infection: herpes zoster, oral herpes",
-   "Skin: rash, alopecia"
+   "Lymphocytes often fall to grade 3 levels for months.",
+   "Shingles and oral herpes may occur.",
+   "Rash and hair loss may occur."
   ],
   "serious": [
-   "Severe lymphopenia below 200 cells/mm3",
-   "Opportunistic infection and tuberculosis reactivation",
-   "Malignancy",
-   "Liver injury",
-   "Hypersensitivity"
+   "Lymphocytes can fall severely, below 200 cells/mm3.",
+   "Opportunistic infection can occur, and tuberculosis can reactivate.",
+   "Malignancy can occur.",
+   "The liver can be injured.",
+   "Hypersensitivity can occur."
   ]
  },
  "interactions": [
-  "Other oral medicines: take at least 3 hours apart on treatment days",
-  "ENT1, CNT3 or BCRP inhibitors (eltrombopag, nifedipine, ciclosporin): avoid on treatment days",
-  "Strong BCRP or P-gp inducers (rifampicin, St John's wort): may lower exposure",
-  "Interferon beta and other immunosuppressants: additive lymphopenia",
-  "Live vaccines: not within 4 to 6 weeks before treatment or while white cells are low"
+  "On treatment days take other oral medicines at least 3 hours apart.",
+  "On treatment days avoid eltrombopag, nifedipine, ciclosporin and other ENT1, CNT3 or BCRP inhibitors.",
+  "Rifampicin, St John's wort and other strong BCRP or P-gp inducers may lower its exposure.",
+  "Interferon beta and other immunosuppressants add to lymphopenia.",
+  "Do not give live vaccines within 4 to 6 weeks before treatment or while white cells are low."
  ],
  "contra": [
-  "HIV infection",
-  "Active chronic infection such as TB or hepatitis",
-  "Active malignancy",
-  "Starting in immunocompromised patients",
-  "CrCl under 60 mL/min",
-  "Pregnancy and breastfeeding"
+  "Do not give it in HIV infection.",
+  "Do not give it in active chronic infection such as TB or hepatitis.",
+  "Do not give it in active malignancy.",
+  "Do not start it in an immunocompromised patient.",
+  "Do not give it when CrCl is under 60 mL/min.",
+  "Do not give it in pregnancy or breastfeeding."
  ],
  "cautions": [
-  "Previous or current malignancy: weigh risk carefully",
-  "Varicella antibody negative: vaccinate first",
-  "Transfusion: irradiate cellular blood products"
+  "In present or past malignancy weigh the risk carefully.",
+  "If the patient has no varicella antibody, vaccinate first.",
+  "For transfusion irradiate cellular blood products."
  ],
  "boxed": [
-  "Malignancy and risk of teratogenicity (US label)"
+  "It can cause malignancy and birth defects (US label)."
  ],
  "admin": [
-  "Swallow whole with water, with or without food; do not chew",
-  "Handle with dry hands and wash hands afterwards",
-  "Missed dose: take the same day if remembered; otherwise extend the treatment week by one day"
+  "Swallow it whole with water, with or without food, and do not chew it.",
+  "Handle it with dry hands, and wash them afterwards.",
+  "If a dose is missed, take it the same day if remembered. Otherwise extend the treatment week by one day."
  ],
  "monitor": [
-  "Lymphocytes before each year and at 2 and 6 months after each course",
-  "TB, hepatitis B and C screening and liver tests before years 1 and 2",
-  "Varicella antibodies",
-  "Consider herpes prophylaxis if lymphocytes fall below 200 cells/mm3"
+  "Check lymphocytes before each year, and at 2 and 6 months after each course.",
+  "Before years 1 and 2 screen for TB and hepatitis B and C, and check liver tests.",
+  "Check varicella antibodies.",
+  "If lymphocytes fall below 200 cells/mm3, consider herpes prophylaxis."
  ],
  "refs": [
   "r3n_mavenclad",

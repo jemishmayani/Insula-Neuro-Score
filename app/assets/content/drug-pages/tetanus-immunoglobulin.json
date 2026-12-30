@@ -1,5 +1,5 @@
 {
- "summary": "Human antitoxin given IM for tetanus-prone wounds in incompletely immunised people and as part of treatment of established tetanus. It neutralises circulating toxin only, not toxin already bound to nerves.",
+ "summary": "Tetanus immunoglobulin is human antitoxin given IM. It is for tetanus-prone wounds in people who are not fully immunised, and it is part of the treatment of tetanus itself. It neutralises only circulating toxin, not toxin already bound to nerves.",
  "adult": [
   {
    "for": "Prophylaxis of tetanus-prone wounds",
@@ -50,43 +50,43 @@
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Give if clearly needed; no animal studies, but human immunoglobulins have long use in pregnancy"
+  "Give it if it is clearly needed. There are no animal studies, but human immunoglobulins have long been used in pregnancy."
  ],
  "lactation": [
-  "No known risk to the breastfed infant"
+  "There is no known risk to the breastfed infant."
  ],
- "moa": "Supplies preformed human IgG antibodies that bind and neutralise circulating tetanospasmin before it enters nerve terminals. It gives passive immunity for about 3 to 4 weeks.",
+ "moa": "It supplies ready-made human IgG that binds and neutralises circulating tetanospasmin before it enters nerve terminals. The passive immunity lasts about 3 to 4 weeks.",
  "adverse": {
   "common": [
-   "Injection site: pain, tenderness, stiffness",
-   "Low-grade fever"
+   "The injection site may hurt, feel tender or stiffen.",
+   "A low fever may occur."
   ],
   "serious": [
-   "Anaphylaxis (rare)",
-   "Severe hypotension and anaphylaxis-like reaction if given IV by mistake"
+   "Anaphylaxis is rare.",
+   "If it is given IV by mistake severe hypotension and a reaction like anaphylaxis can occur."
   ]
  },
  "interactions": [
-  "Live viral vaccines (measles, mumps, rubella): defer for about 3 months",
-  "Tetanus toxoid: can be given at the same visit at a different site"
+  "After it wait about 3 months before live viral vaccines (measles, mumps, rubella).",
+  "Tetanus toxoid can be given at the same visit at a different site."
  ],
  "contra": [
-  "None known (label)"
+  "The label lists no known contraindication."
  ],
  "cautions": [
-  "Severe thrombocytopenia or coagulation disorder: use only if benefit outweighs risk",
-  "Previous systemic reaction to human immunoglobulin"
+  "In severe thrombocytopenia or a coagulation disorder use it only if the benefit outweighs the risk.",
+  "Take care after a systemic reaction to human immunoglobulin."
  ],
  "boxed": [],
  "admin": [
-  "IM only, into the deltoid or lateral thigh; avoid the buttock (sciatic nerve)",
-  "Aspirate first to avoid a vessel",
-  "Use a separate syringe and limb from the toxoid",
-  "Where human TIG is unavailable, some Indian centres still use equine antitetanus serum after a sensitivity test"
+  "Give it IM only, into the deltoid or lateral thigh. Avoid the buttock because of the sciatic nerve.",
+  "Aspirate first to avoid a vessel.",
+  "Use a separate syringe and limb from the toxoid.",
+  "Where the human product is not available, some Indian centres still use equine antitetanus serum after a sensitivity test."
  ],
  "monitor": [
-  "In tetanus: spasms, airway, autonomic instability",
-  "Injection site"
+  "In tetanus watch spasms, the airway and autonomic instability.",
+  "Look at the injection site."
  ],
  "refs": [
   "r3a_hypertet",

@@ -1,5 +1,5 @@
 {
- "summary": "Oral prodrug that gives higher aciclovir levels than aciclovir tablets. It is for shingles, including the face and ear, and for herpes; herpes encephalitis needs IV aciclovir.",
+ "summary": "Valaciclovir is an oral prodrug that gives higher aciclovir levels than aciclovir tablets. It treats shingles, including of the face and ear, and herpes. Herpes encephalitis needs IV aciclovir.",
  "adult": [
   {
    "for": "Shingles, including Ramsay Hunt syndrome",
@@ -76,43 +76,43 @@
   "Shingles dose: CrCl 30 to 49 mL/min, 1 g every 12 hours; 10 to 29, 1 g every 24 hours; under 10, 500 mg every 24 hours"
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "pregnancy": [
-  "Data are reassuring; use when needed"
+  "Data are reassuring. Use it when it is needed."
  ],
  "lactation": [
-  "Compatible with breastfeeding"
+  "It is compatible with breastfeeding."
  ],
- "moa": "Turned into aciclovir, which viral thymidine kinase activates. The active form blocks viral DNA polymerase.",
+ "moa": "The body turns it into aciclovir, which viral thymidine kinase activates. The active form blocks viral DNA polymerase.",
  "adverse": {
   "common": [
-   "Headache",
-   "Nausea, abdominal pain"
+   "Headache is common.",
+   "Nausea and abdominal pain may occur."
   ],
   "serious": [
-   "Confusion, hallucinations, myoclonus and coma, mostly with kidney impairment or age",
-   "Kidney injury",
-   "TTP/HUS in severe immunosuppression at high dose"
+   "Confusion, hallucinations, myoclonus and coma can occur, mostly in kidney impairment or older age.",
+   "The kidney can be injured.",
+   "At high doses in severe immunosuppression TTP or HUS can occur."
   ]
  },
  "interactions": [
-  "Other nephrotoxic drugs",
-  "Probenecid and cimetidine raise the level slightly",
-  "Mycophenolate: both levels rise in kidney impairment"
+  "Other nephrotoxic drugs add to kidney injury.",
+  "Probenecid and cimetidine raise its level slightly.",
+  "In kidney impairment it and mycophenolate raise each other's levels."
  ],
  "contra": [
-  "Hypersensitivity to valaciclovir or aciclovir"
+  "Do not give it after hypersensitivity to valaciclovir or aciclovir."
  ],
  "cautions": [
-  "Older people and kidney impairment: new confusion may be the drug, not encephalitis"
+  "In older people and in kidney impairment new confusion may come from the drug and not from encephalitis."
  ],
  "admin": [
-  "With or without food; keep well hydrated"
+  "Give it with or without food, and keep the patient well hydrated."
  ],
  "monitor": [
-  "Kidney function before and during treatment",
-  "Mental state in older people"
+  "Check kidney function before and during treatment.",
+  "In older people follow mental state."
  ],
  "refs": [
   "r6_valtrex",

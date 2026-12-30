@@ -1,5 +1,5 @@
 {
- "summary": "Third-generation anti-pseudomonal cephalosporin. Used with vancomycin for postneurosurgical meningitis and ventriculitis, and for Pseudomonas meningitis.",
+ "summary": "Ceftazidime is a third-generation cephalosporin that covers Pseudomonas. It is used with vancomycin for meningitis and ventriculitis after neurosurgery, and for Pseudomonas meningitis.",
  "adult": [
   {
    "for": "Healthcare-associated ventriculitis or meningitis, Pseudomonas meningitis (CNS dose)",
@@ -55,56 +55,56 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Consider a 1 g loading dose",
+  "Consider a loading dose of 1 g.",
   "CrCl 31 to 50 mL/min: 1 g every 12 hours",
   "CrCl 16 to 30 mL/min: 1 g every 24 hours",
   "CrCl 6 to 15 mL/min: 500 mg every 24 hours; under 5 mL/min every 48 hours",
-  "Haemodialysis: 1 g after each session"
+  "On haemodialysis give 1 g after each session."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "No harm in animal studies; use when clearly needed"
+  "It caused no harm in animal studies. Use it when it is clearly needed."
  ],
  "lactation": [
   "Levels in milk are low, and it is compatible with breastfeeding"
  ],
- "moa": "Cell-wall synthesis inhibitor with strong activity against Pseudomonas and Enterobacterales. Weak against Gram-positives; no activity against MRSA, enterococci, Listeria or anaerobes.",
+ "moa": "It inhibits cell-wall synthesis and is strong against Pseudomonas and Enterobacterales. It is weak against Gram-positives, and does not act on MRSA, enterococci, Listeria or anaerobes.",
  "adverse": {
   "common": [
-   "Gastrointestinal: diarrhoea",
-   "Skin: rash",
-   "Laboratory: eosinophilia, positive Coombs test",
-   "Local: phlebitis"
+   "Diarrhoea may occur.",
+   "A rash may appear.",
+   "Eosinophils may rise, and the Coombs test may be positive.",
+   "Phlebitis may occur."
   ],
   "serious": [
-   "Seizures, encephalopathy, myoclonus and non-convulsive status when levels are high in kidney impairment",
-   "Anaphylaxis",
-   "Clostridioides difficile infection"
+   "High levels in kidney impairment can cause seizures, encephalopathy, myoclonus and non-convulsive status.",
+   "Anaphylaxis can occur.",
+   "Clostridioides difficile infection can follow."
   ]
  },
  "interactions": [
-  "Aminoglycosides and loop diuretics: additive kidney toxicity",
-  "Chloramphenicol: possible antagonism",
-  "Do not mix with aminoglycosides or vancomycin in the same bag; flush between"
+  "Aminoglycosides and loop diuretics add to kidney toxicity.",
+  "Chloramphenicol may oppose it.",
+  "Do not mix it with aminoglycosides or vancomycin in the same bag. Flush the line between them."
  ],
  "contra": [
-  "Anaphylaxis to cephalosporins"
+  "Do not give it after anaphylaxis to a cephalosporin."
  ],
  "cautions": [
-  "Kidney impairment: reduce dose to avoid neurotoxicity",
-  "Many ESBL organisms are resistant: check susceptibility"
+  "Reduce the dose in kidney impairment to avoid neurotoxicity.",
+  "Many ESBL organisms are resistant, so check susceptibility."
  ],
  "boxed": [],
  "admin": [
-  "IV injection over 3 to 5 minutes or infusion over 15 to 30 minutes",
-  "Reconstitution releases gas; vent the vial as directed"
+  "Inject it IV over 3 to 5 minutes, or infuse it over 15 to 30 minutes.",
+  "Reconstitution releases gas, so vent the vial as directed."
  ],
  "monitor": [
-  "Kidney function for dosing",
-  "Mental state in kidney impairment",
-  "CSF cultures in ventriculitis"
+  "Check kidney function to choose the dose.",
+  "In kidney impairment follow mental state.",
+  "In ventriculitis follow CSF cultures."
  ],
  "refs": [
   "ab_idsa2017",

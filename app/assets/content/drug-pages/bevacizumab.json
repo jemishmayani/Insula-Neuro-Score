@@ -1,5 +1,5 @@
 {
- "summary": "Anti-VEGF monoclonal antibody given intravenously. In neuro practice it is used for recurrent glioblastoma and, off-label, for symptomatic radiation necrosis.",
+ "summary": "Bevacizumab is an anti-VEGF monoclonal antibody given IV. In neurological practice it treats recurrent glioblastoma and, off-label, symptomatic radiation necrosis.",
  "adult": [
   {
    "for": "Recurrent glioblastoma",
@@ -34,47 +34,47 @@
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Can cause fetal harm; avoid. Use contraception during treatment and for 6 months after"
+  "It can harm the fetus, so avoid it. Use contraception during treatment and for 6 months after."
  ],
  "lactation": [
-  "Advise against breastfeeding during treatment and for 6 months after the last dose"
+  "Advise against breastfeeding during treatment and for 6 months after the last dose."
  ],
- "moa": "Binds VEGF-A so it cannot activate its receptors. New vessel growth and leakiness fall, which reduces contrast enhancement and oedema around tumours and necrosis.",
+ "moa": "It binds VEGF-A so that it cannot activate its receptors. Fewer new vessels grow and they leak less, which reduces contrast enhancement and oedema around tumours and necrosis.",
  "adverse": {
   "common": [
-   "Cardiovascular: hypertension",
-   "Kidney: proteinuria",
-   "General: fatigue, headache, epistaxis"
+   "Blood pressure often rises.",
+   "Protein may appear in the urine.",
+   "Tiredness, headache and nosebleeds may occur."
   ],
   "serious": [
-   "Gastrointestinal perforation",
-   "Poor wound healing",
-   "Haemorrhage, including intracranial",
-   "Arterial thromboembolism",
-   "Posterior reversible encephalopathy syndrome"
+   "The gastrointestinal tract can perforate.",
+   "Wounds can heal poorly.",
+   "Haemorrhage can occur, including intracranial.",
+   "Arterial thromboembolism can occur.",
+   "Posterior reversible encephalopathy syndrome can occur."
   ]
  },
  "interactions": [
-  "Anticoagulants and antiplatelets: more bleeding",
-  "Chemotherapy combinations: more neutropenia"
+  "Anticoagulants and antiplatelets add to bleeding.",
+  "Neutropenia is more frequent with chemotherapy combinations."
  ],
  "contra": [
-  "Hypersensitivity to bevacizumab"
+  "Do not give it after hypersensitivity to bevacizumab."
  ],
  "cautions": [
-  "Recent surgery or unhealed wounds",
-  "Uncontrolled hypertension",
-  "Recent arterial thrombosis or bleeding"
+  "Take care after recent surgery or with unhealed wounds.",
+  "Take care in uncontrolled hypertension.",
+  "Take care after recent arterial thrombosis or bleeding."
  ],
  "boxed": [],
  "admin": [
-  "Dilute in 0.9% sodium chloride; do not mix with glucose solutions",
-  "Stop 28 days before elective surgery and wait 28 days after surgery"
+  "Dilute it in 0.9% sodium chloride, and do not mix it with glucose solutions.",
+  "Stop it 28 days before elective surgery, and wait 28 days after surgery."
  ],
  "monitor": [
-  "Blood pressure before each infusion",
-  "Urine protein",
-  "Neurological signs of bleeding or PRES"
+  "Check blood pressure before each infusion.",
+  "Check urine protein.",
+  "Look for neurological signs of bleeding or PRES."
  ],
  "refs": [
   "r4_avastin",

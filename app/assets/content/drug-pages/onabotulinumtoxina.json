@@ -1,5 +1,5 @@
 {
- "summary": "Botulinum toxin type A injected into muscle to prevent headache in chronic migraine and to treat focal spasticity, cervical dystonia and blepharospasm. Units are specific to this product.",
+ "summary": "OnabotulinumtoxinA is a botulinum toxin type A injected into muscle. It prevents headache in chronic migraine and treats focal spasticity, cervical dystonia and blepharospasm. Its units are specific to this product.",
  "adult": [
   {
    "for": "Chronic migraine (15 or more headache days a month)",
@@ -80,60 +80,60 @@
  ],
  "paeds_note": "Blepharospasm is licensed from 12 years; chronic migraine and cervical dystonia are adult indications only.",
  "renal": [
-  "No dose change; systemic exposure is negligible"
+  "No dose change is needed, because very little reaches the blood."
  ],
  "hepatic": [
-  "No dose change; systemic exposure is negligible"
+  "No dose change is needed, because very little reaches the blood."
  ],
  "pregnancy": [
-  "Animal data suggest possible fetal harm; avoid unless clearly needed"
+  "Animal data suggest possible harm to the fetus. Avoid it unless it is clearly needed."
  ],
  "lactation": [
-  "Unknown whether it enters milk; systemic levels are undetectable, so transfer is unlikely"
+  "It is not known whether it enters milk. Blood levels are undetectable, so transfer is unlikely."
  ],
- "moa": "Enters cholinergic nerve terminals and cleaves SNAP-25, blocking acetylcholine release and weakening the injected muscle for about 3 months. In chronic migraine it may also reduce release of pain peptides from sensory nerves.",
+ "moa": "It enters cholinergic nerve terminals and cuts SNAP-25. This blocks acetylcholine release and weakens the injected muscle for about 3 months. In chronic migraine it may also reduce the release of pain peptides from sensory nerves.",
  "adverse": {
   "common": [
-   "Musculoskeletal: neck pain and local weakness after migraine injections",
-   "Eyes: ptosis after forehead injections",
-   "Headache or migraine flare in the first week",
-   "Local: pain or bruising at the site"
+   "After migraine injections neck pain and local weakness may occur.",
+   "After forehead injections the eyelid may droop.",
+   "Headache or a flare of migraine may occur in the first week.",
+   "The site may hurt or bruise."
   ],
   "serious": [
-   "Spread of toxin effect: generalised weakness, diplopia, dysphagia, dysarthria or breathing difficulty, hours to weeks later",
-   "Aspiration pneumonia from dysphagia, especially after neck injections",
-   "Hypersensitivity, including anaphylaxis",
-   "Urinary retention after intradetrusor injection"
+   "The toxin can spread hours to weeks later and cause general weakness, double vision, or difficulty swallowing, speaking or breathing.",
+   "Difficulty swallowing can lead to aspiration pneumonia, especially after neck injections.",
+   "Hypersensitivity can occur, including anaphylaxis.",
+   "After injection into the bladder muscle urine can be retained."
   ]
  },
  "interactions": [
-  "Aminoglycosides and other drugs that impair neuromuscular transmission: stronger effect",
-  "Neuromuscular blockers and muscle relaxants: additive weakness",
-  "Another botulinum toxin product within a few months: excessive weakness"
+  "Aminoglycosides and other drugs that impair neuromuscular transmission strengthen its effect.",
+  "Neuromuscular blockers and muscle relaxants add to weakness.",
+  "Another botulinum toxin product within a few months can cause excessive weakness."
  ],
  "contra": [
-  "Hypersensitivity to any botulinum toxin product or excipient",
-  "Infection at the planned injection site",
-  "Intradetrusor use with urinary tract infection or urinary retention"
+  "Do not give it after hypersensitivity to any botulinum toxin product or excipient.",
+  "Do not inject it into an infected site.",
+  "Do not inject it into the bladder in urinary tract infection or urinary retention."
  ],
  "cautions": [
-  "Myasthenia gravis, Lambert-Eaton syndrome or motor neurone disease: higher risk of severe weakness",
-  "Existing dysphagia or poor respiratory reserve",
-  "Not for episodic migraine (fewer than 15 headache days a month)"
+  "In myasthenia gravis, Lambert-Eaton syndrome or motor neurone disease severe weakness is more likely.",
+  "Take care in existing dysphagia or poor respiratory reserve.",
+  "It is not for episodic migraine (fewer than 15 headache days a month)."
  ],
  "boxed": [
-  "Distant spread of toxin effect can cause swallowing and breathing problems that may be fatal, hours to weeks after injection"
+  "The toxin can spread and cause swallowing and breathing problems that may be fatal, hours to weeks after the injection."
  ],
  "admin": [
-  "Prescribe in onabotulinumtoxinA units by brand; never convert to another toxin's units",
-  "Use a fine needle (30 gauge for migraine sites)",
-  "Discard reconstituted toxin after 24 hours (refrigerated)",
-  "Only trained injectors should give it"
+  "Prescribe it in onabotulinumtoxinA units by brand, and never convert to the units of another toxin.",
+  "Use a fine needle (30 gauge for migraine sites).",
+  "Discard reconstituted toxin after 24 hours, kept in a fridge.",
+  "Only trained injectors should give it."
  ],
  "monitor": [
-  "Swallowing, speech and breathing after injection, especially with neck or high doses",
-  "Headache diary before each 12-weekly cycle",
-  "Spasticity scores and function at review"
+  "After the injection check swallowing, speech and breathing, especially with neck or high doses.",
+  "Look at the headache diary before each 12-weekly cycle.",
+  "At review check spasticity scores and function."
  ],
  "refs": [
   "mi_botox",

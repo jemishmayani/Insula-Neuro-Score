@@ -1,5 +1,5 @@
 {
- "summary": "Anticholinesterase used to reverse non-depolarising block once recovery has started, always with glycopyrronium or atropine. It is also used parenterally in myasthenia gravis when oral pyridostigmine cannot be given.",
+ "summary": "Neostigmine is an anticholinesterase that reverses non-depolarising block once recovery has started. Always give it with glycopyrronium or atropine. It is also given by injection in myasthenia gravis when oral pyridostigmine cannot be used.",
  "adult": [
   {
    "for": "Reversal of non-depolarising neuromuscular block",
@@ -43,57 +43,57 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change, but half-life is longer in kidney failure",
-  "Watch that the neuromuscular block does not outlast the reversal"
+  "No dose change is needed, but its half-life is longer in kidney failure.",
+  "Make sure that the block does not outlast the reversal."
  ],
  "hepatic": [
-  "No dose change; block from liver-cleared relaxants may outlast reversal"
+  "No dose change is needed. The block from relaxants cleared by the liver may outlast the reversal."
  ],
  "pregnancy": [
-  "No drug-related risk identified; data come mostly from caesarean and labour"
+  "No drug-related risk has been identified. The data come mostly from caesarean section and labour."
  ],
  "lactation": [
-  "Not enough data; weigh benefit"
+  "There are not enough data, so weigh the benefit."
  ],
- "moa": "Inhibits acetylcholinesterase, so more acetylcholine reaches the end plate to compete with the relaxant. Muscarinic effects (bradycardia, secretions, gut activity) need an anticholinergic.",
+ "moa": "It inhibits acetylcholinesterase, so more acetylcholine reaches the end plate to compete with the relaxant. It also causes muscarinic effects (bradycardia, secretions and gut activity), which need an anticholinergic.",
  "adverse": {
   "common": [
-   "Cardiovascular: bradycardia",
-   "Gastrointestinal: nausea, vomiting, abdominal cramps, increased bowel activity",
-   "Secretions: salivation, sweating"
+   "Bradycardia is common.",
+   "Nausea, vomiting, abdominal cramps and an active bowel may occur.",
+   "Salivation and sweating increase."
   ],
   "serious": [
-   "Cardiac: heart block and asystole, especially without an anticholinergic",
-   "Respiratory: bronchospasm and excess secretions",
-   "Neuromuscular: weakness when given with little block left; cholinergic crisis in overdose",
-   "Immune: hypersensitivity"
+   "Heart block and asystole can occur, especially without an anticholinergic.",
+   "Bronchospasm and excess secretions can occur.",
+   "It can cause weakness when little block remains. An overdose can cause a cholinergic crisis.",
+   "Hypersensitivity can occur."
   ]
  },
  "interactions": [
-  "Suxamethonium: does not reverse it and prolongs phase I block",
-  "Glycopyrronium or atropine: give before or with neostigmine",
-  "Aminoglycosides and other drugs with neuromuscular blocking effect: weaker reversal"
+  "It does not reverse suxamethonium, and prolongs its phase I block.",
+  "Give glycopyrronium or atropine before it or with it.",
+  "Aminoglycosides and other drugs that block the neuromuscular junction weaken the reversal."
  ],
  "contra": [
-  "Hypersensitivity to neostigmine",
-  "Peritonitis or mechanical obstruction of the bowel or urinary tract"
+  "Do not give it after hypersensitivity to neostigmine.",
+  "Do not give it in peritonitis or mechanical obstruction of the bowel or urinary tract."
  ],
  "cautions": [
-  "Asthma, bradycardia, recent coronary event, arrhythmia",
-  "Epilepsy and parkinsonism",
-  "Deep block with no twitches: will not reverse; use sugammadex for rocuronium or vecuronium",
-  "In myasthenia, distinguish cholinergic from myasthenic crisis"
+  "Take care in asthma, bradycardia, arrhythmia and after a recent coronary event.",
+  "Take care in epilepsy and parkinsonism.",
+  "It will not reverse a deep block with no twitches. Use sugammadex for rocuronium or vecuronium.",
+  "In myasthenia gravis tell a cholinergic crisis from a myasthenic one."
  ],
  "boxed": [],
  "admin": [
-  "IV slowly over at least 1 minute",
-  "Give glycopyrronium 0.2 mg per 1 mg neostigmine, at the same time or just before; give the anticholinergic first if bradycardic",
-  "Check the ampoule strength: concentrations differ between products"
+  "Give it IV slowly, over at least 1 minute.",
+  "Give glycopyrronium 0.2 mg for each 1 mg of neostigmine, at the same time or just before. Give the anticholinergic first if the patient is bradycardic.",
+  "Check the strength of the ampoule, because concentrations differ between products."
  ],
  "monitor": [
-  "Heart rate and ECG",
-  "Train-of-four ratio of 0.9 or more before extubation",
-  "Breathing in recovery"
+  "Watch heart rate and ECG.",
+  "Confirm a train-of-four ratio of 0.9 or more before extubation.",
+  "Watch breathing in recovery."
  ],
  "refs": [
   "nmb_neo_us",

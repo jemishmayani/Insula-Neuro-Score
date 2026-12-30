@@ -1,5 +1,5 @@
 {
- "summary": "Once-daily oral anticoagulant for stroke prevention in non-valvular atrial fibrillation and for treating DVT and pulmonary embolism. Unusually, very good kidney function makes it less effective.",
+ "summary": "Edoxaban is a once-daily oral anticoagulant. It prevents stroke in non-valvular atrial fibrillation and treats DVT and pulmonary embolism. Unusually, very good kidney function makes it less effective.",
  "adult": [
   {
    "for": "Stroke prevention in non-valvular atrial fibrillation",
@@ -34,54 +34,54 @@
   "Atrial fibrillation with CrCl above 95 mL/min: avoid"
  ],
  "hepatic": [
-  "No change in mild impairment; not recommended in moderate or severe impairment"
+  "No change is needed in mild impairment. It is not recommended in moderate or severe impairment."
  ],
  "pregnancy": [
-  "Avoid; use low-molecular-weight heparin"
+  "Avoid it, and use low-molecular-weight heparin."
  ],
  "lactation": [
-  "Not recommended"
+  "It is not recommended."
  ],
- "moa": "Blocks factor Xa directly, reducing the thrombin burst and clot formation.",
+ "moa": "It blocks factor Xa directly, which reduces thrombin generation and clot formation.",
  "adverse": {
   "common": [
-   "Bleeding, bruising",
-   "Anaemia",
-   "Rash, abnormal liver tests"
+   "Bleeding and bruising are common.",
+   "Anaemia may develop.",
+   "A rash or abnormal liver tests may occur."
   ],
   "serious": [
-   "Intracranial haemorrhage (less often than with warfarin)",
-   "Gastrointestinal bleeding",
-   "Spinal or epidural haematoma after neuraxial procedures"
+   "Intracranial haemorrhage can occur, though less often than with warfarin.",
+   "Gastrointestinal bleeding can occur.",
+   "A spinal or epidural haematoma can follow neuraxial procedures."
   ]
  },
  "interactions": [
-  "Antiplatelets, NSAIDs, SSRIs: more bleeding",
-  "Rifampicin: avoid, lower level",
-  "Verapamil, quinidine, dronedarone, macrolides, azoles: higher level; see the label for dose rules",
-  "Phenytoin, carbamazepine, phenobarbital: may lower the level"
+  "Antiplatelets, NSAIDs and SSRIs add to bleeding.",
+  "Avoid rifampicin, which lowers its level.",
+  "Verapamil, quinidine, dronedarone, macrolides and azoles raise its level. See the label for the dose rules.",
+  "Phenytoin, carbamazepine and phenobarbital may lower its level."
  ],
  "contra": [
-  "Active pathological bleeding",
-  "Hypersensitivity"
+  "Do not give it during active pathological bleeding.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Mechanical heart valve or moderate to severe mitral stenosis: not recommended",
-  "Antiphospholipid syndrome"
+  "It is not recommended with a mechanical heart valve or in moderate to severe mitral stenosis.",
+  "Take care in antiphospholipid syndrome."
  ],
  "boxed": [
-  "Less effective in atrial fibrillation when CrCl is above 95 mL/min",
-  "Stopping early raises the risk of ischaemic events",
-  "Epidural or spinal haematoma with neuraxial anaesthesia or puncture"
+  "In atrial fibrillation it is less effective when CrCl is above 95 mL/min.",
+  "Stopping it early raises the risk of ischaemic events.",
+  "An epidural or spinal haematoma can follow neuraxial anaesthesia or puncture."
  ],
  "admin": [
-  "With or without food",
-  "Stop at least 24 hours before low-risk procedures; longer before brain or spine surgery and with poor kidney function"
+  "Give it with or without food.",
+  "Stop it at least 24 hours before a low-risk procedure. Allow longer before brain or spine surgery and when kidney function is poor."
  ],
  "monitor": [
-  "Creatinine clearance (Cockcroft-Gault) and weight before starting, then at least yearly",
-  "Haemoglobin; signs of bleeding",
-  "Anti-Xa level calibrated for edoxaban in emergencies"
+  "Check creatinine clearance (Cockcroft-Gault) and weight before starting, then at least every year.",
+  "Check haemoglobin, and look for signs of bleeding.",
+  "In an emergency measure anti-Xa calibrated for edoxaban."
  ],
  "refs": [
   "r5_savaysa",

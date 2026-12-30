@@ -1,5 +1,5 @@
 {
- "summary": "Synthetic beta-1 agonist inotrope that raises cardiac output with little effect on blood pressure. It is used for low output from heart failure or septic cardiomyopathy, usually alongside a vasopressor.",
+ "summary": "Dobutamine is a synthetic beta-1 agonist that strengthens the heartbeat and raises cardiac output, with little effect on blood pressure. It is used for low output from heart failure or septic cardiomyopathy, usually together with a vasopressor.",
  "adult": [
   {
    "for": "Cardiac decompensation and low cardiac output",
@@ -59,51 +59,51 @@
   "The label gives no dose change"
  ],
  "pregnancy": [
-  "No adequate human studies; use only if clearly needed"
+  "There are no adequate human studies, so use it only if it is clearly needed."
  ],
  "lactation": [
-  "Unknown whether it enters milk; the label advises stopping breastfeeding during treatment"
+  "It is not known whether it enters milk. The label advises stopping breastfeeding during treatment."
  ],
- "moa": "Mainly stimulates beta-1 receptors, increasing contractility with a modest rise in heart rate. Mild beta-2 and alpha-1 effects roughly balance, so blood pressure changes little.",
+ "moa": "It mainly stimulates beta-1 receptors, which increases contractility with a modest rise in heart rate. Its mild beta-2 and alpha-1 effects roughly balance, so blood pressure changes little.",
  "adverse": {
   "common": [
-   "Cardiovascular: rise in heart rate (5 to 15 beats/minute) and systolic pressure (10 to 20 mmHg)",
-   "Cardiac: ventricular ectopic beats",
-   "Metabolic: mild fall in potassium",
-   "Local: phlebitis"
+   "Heart rate rises by 5 to 15 beats/minute, and systolic pressure by 10 to 20 mmHg.",
+   "Ventricular ectopic beats may occur.",
+   "Potassium may fall slightly.",
+   "Phlebitis may occur."
   ],
   "serious": [
-   "Cardiac: ventricular tachycardia; fast ventricular response in atrial fibrillation; myocardial ischaemia",
-   "Cardiovascular: sudden hypotension",
-   "Immune: hypersensitivity, including sulfite reactions",
-   "Skin: necrosis after infiltration (rare)"
+   "Ventricular tachycardia, a fast ventricular response in atrial fibrillation, and myocardial ischaemia can occur.",
+   "Blood pressure can fall suddenly.",
+   "Hypersensitivity can occur, including reactions to sulfite.",
+   "Skin necrosis after leakage is rare."
   ]
  },
  "interactions": [
-  "Recent beta blockers: weaker effect",
-  "Nitroprusside: higher output and lower wedge pressure together"
+  "Recent beta blockers weaken its effect.",
+  "With nitroprusside, cardiac output is higher and wedge pressure lower."
  ],
  "contra": [
-  "Hypertrophic obstructive cardiomyopathy (idiopathic hypertrophic subaortic stenosis)",
-  "Hypersensitivity to dobutamine"
+  "Do not give it in hypertrophic obstructive cardiomyopathy (idiopathic hypertrophic subaortic stenosis).",
+  "Do not give it after hypersensitivity to dobutamine."
  ],
  "cautions": [
-  "Hypovolaemia: correct first",
-  "Atrial fibrillation: control the rate first",
-  "Severe aortic stenosis or other fixed obstruction",
-  "Recent myocardial infarction"
+  "Correct hypovolaemia first.",
+  "In atrial fibrillation control the rate first.",
+  "Take care in severe aortic stenosis or another fixed obstruction.",
+  "Take care after a recent myocardial infarction."
  ],
  "boxed": [],
  "admin": [
-  "Dilute the 12.5 mg/mL vial to at least 50 mL in 5% glucose or 0.9% sodium chloride; use within 24 hours",
-  "Do not add to sodium bicarbonate or other alkaline solutions",
-  "Can run peripherally, through a pump"
+  "Dilute the 12.5 mg/mL vial to at least 50 mL in 5% glucose or 0.9% sodium chloride, and use it within 24 hours.",
+  "Do not add it to sodium bicarbonate or another alkaline solution.",
+  "It can run through a peripheral vein, by pump."
  ],
  "monitor": [
-  "Continuous ECG and blood pressure",
-  "Cardiac output, echocardiography or filling pressures where available",
-  "Potassium",
-  "Lactate and urine output"
+  "Monitor ECG and blood pressure continuously.",
+  "Follow cardiac output, echocardiography or filling pressures where available.",
+  "Check potassium.",
+  "Follow lactate and urine output."
  ],
  "refs": [
   "va_dobutamine",

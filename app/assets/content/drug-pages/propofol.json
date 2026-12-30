@@ -100,14 +100,14 @@
   "Long-term use in liver failure has not been studied."
  ],
  "pregnancy": [
-  "Crosses the placenta and can cause neonatal depression",
-  "No signal of birth defects in human data; safe for indicated anaesthesia"
+  "It crosses the placenta and can depress the newborn.",
+  "Human data show no signal of birth defects, and it is safe for anaesthesia that is indicated."
  ],
  "lactation": [
-  "Small amounts pass into milk with no reported harm",
-  "Breastfeeding can resume once the mother is awake"
+  "Small amounts pass into milk, with no reported harm.",
+  "Breastfeeding can resume once the mother is awake."
  ],
- "moa": "Potentiates GABA-A receptor chloride currents. It lowers cerebral metabolic rate with coupled falls in cerebral blood flow and ICP, and stops seizures at anaesthetic doses.",
+ "moa": "It strengthens chloride currents through GABA-A receptors. It lowers the cerebral metabolic rate, and cerebral blood flow and ICP fall with it. At anaesthetic doses it stops seizures.",
  "adverse": {
   "common": [
    "Hypotension and bradycardia are related to the dose.",

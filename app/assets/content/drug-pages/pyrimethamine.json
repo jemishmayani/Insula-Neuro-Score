@@ -1,5 +1,5 @@
 {
- "summary": "Folate antagonist given with sulfadiazine (or clindamycin) and folinic acid for cerebral toxoplasmosis, mostly in people with HIV. Folinic acid, not folic acid, protects the marrow.",
+ "summary": "Pyrimethamine is a folate antagonist for cerebral toxoplasmosis, mostly in people with HIV. It is given with sulfadiazine (or clindamycin) and folinic acid. Folinic acid protects the marrow, and folic acid does not.",
  "adult": [
   {
    "for": "Toxoplasma encephalitis, acute",
@@ -48,55 +48,55 @@
  ],
  "paeds_note": "Congenital toxoplasmosis is treated by paediatric infectious disease specialists.",
  "renal": [
-  "No specific dose change; sulfadiazine needs dose adjustment and good hydration"
+  "There is no specific dose change. Sulfadiazine needs a dose adjustment and good hydration."
  ],
  "hepatic": [
-  "Use with care in liver impairment"
+  "Use it with care in liver impairment."
  ],
  "pregnancy": [
-  "Teratogenic in animals; avoid in the first trimester where possible",
-  "Toxoplasmosis in pregnancy needs specialist care; always give leucovorin"
+  "It causes malformations in animals, so avoid it in the first trimester where possible.",
+  "Toxoplasmosis in pregnancy needs specialist care. Always give leucovorin."
  ],
  "lactation": [
-  "Enters breast milk; weigh benefit, and watch the infant for marrow effects"
+  "It enters breast milk. Weigh the benefit, and watch the infant for effects on the marrow."
  ],
- "moa": "Inhibits protozoal dihydrofolate reductase. With a sulfonamide it blocks two steps of folate synthesis, killing Toxoplasma tachyzoites. At treatment doses it also blocks human folate use.",
+ "moa": "It inhibits protozoal dihydrofolate reductase. With a sulfonamide it blocks two steps of folate synthesis and kills Toxoplasma tachyzoites. At treatment doses it also blocks human use of folate.",
  "adverse": {
   "common": [
-   "Blood: macrocytic anaemia, low white cells and platelets",
-   "Gut: nausea, anorexia, glossitis",
-   "Skin: rash"
+   "Macrocytic anaemia and low white cells and platelets are common.",
+   "Nausea, poor appetite and a sore tongue may occur.",
+   "A rash may appear."
   ],
   "serious": [
-   "Severe bone marrow suppression",
-   "Severe skin reactions, mostly from the sulfonamide partner",
-   "Seizures, especially in overdose or epilepsy"
+   "Severe bone marrow suppression can occur.",
+   "Severe skin reactions can occur, mostly from the sulfonamide given with it.",
+   "Seizures can occur, especially in overdose or epilepsy."
   ]
  },
  "interactions": [
-  "Sulfonamides, co-trimoxazole, zidovudine, methotrexate, proguanil: more marrow suppression",
-  "Lorazepam: mild hepatotoxicity reported",
-  "Folic acid: can reduce efficacy; use folinic acid"
+  "Sulfonamides, co-trimoxazole, zidovudine, methotrexate and proguanil add to marrow suppression.",
+  "Mild liver toxicity has been reported with lorazepam.",
+  "Folic acid can reduce its effect, so use folinic acid."
  ],
  "contra": [
-  "Megaloblastic anaemia from folate deficiency",
-  "Hypersensitivity"
+  "Do not give it in megaloblastic anaemia from folate deficiency.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Seizure disorders: start with a smaller dose",
-  "Possible folate deficiency, kidney or liver impairment",
-  "G6PD deficiency (with sulfadiazine)"
+  "In seizure disorders start with a smaller dose.",
+  "Take care in possible folate deficiency and in kidney or liver impairment.",
+  "Take care in G6PD deficiency when sulfadiazine is given too."
  ],
  "boxed": [],
  "admin": [
-  "Take with food to reduce nausea",
-  "Drink plenty of fluid with sulfadiazine to prevent crystalluria",
-  "Single-agent pyrimethamine is hard to obtain in India; co-trimoxazole is often used instead"
+  "Take it with food to reduce nausea.",
+  "With sulfadiazine drink plenty of fluid to prevent crystals in the urine.",
+  "Pyrimethamine alone is hard to obtain in India, and co-trimoxazole is often used instead."
  ],
  "monitor": [
-  "Full blood count twice weekly at high doses",
-  "Creatinine and urine (sulfadiazine)",
-  "Clinical and imaging response at 2 to 3 weeks"
+  "At high doses check the full blood count twice a week.",
+  "With sulfadiazine check creatinine and urine.",
+  "Judge the clinical and imaging response at 2 to 3 weeks."
  ],
  "refs": [
   "r3n_pyrimethamine",

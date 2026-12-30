@@ -1,5 +1,5 @@
 {
- "summary": "Pooled whole blood or apheresis platelets given to prevent or treat bleeding from a low count or platelet dysfunction. Neurosurgery and intracranial bleeding need the highest threshold.",
+ "summary": "Platelets are pooled from whole blood or collected by apheresis. They prevent or treat bleeding when the count is low or platelets work poorly. Neurosurgery and intracranial bleeding need the highest threshold.",
  "adult": [
   {
    "for": "Thresholds for prophylactic transfusion",
@@ -58,57 +58,57 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Uraemic platelet dysfunction responds poorly; consider desmopressin and dialysis first",
-  "Watch for volume overload"
+  "The platelet defect of uraemia responds poorly, so consider desmopressin and dialysis first.",
+  "Watch for volume overload."
  ],
  "hepatic": [
-  "Splenic pooling lowers the increment in portal hypertension"
+  "In portal hypertension the spleen traps platelets, so the count rises less."
  ],
  "pregnancy": [
-  "Give Rh D negative platelets to Rh D negative women of childbearing age, or give anti-D"
+  "Give Rh D negative platelets to Rh D negative women of childbearing age, or give anti-D."
  ],
  "lactation": [
   "There is no restriction"
  ],
- "moa": "Replaces functional platelets that form the primary haemostatic plug. They circulate for a few days; increments fall with fever, sepsis, DIC, splenomegaly or HLA antibodies.",
+ "moa": "They replace working platelets, which form the primary haemostatic plug. They circulate for a few days. The count rises less in fever, sepsis, DIC, splenomegaly or when HLA antibodies are present.",
  "adverse": {
   "common": [
-   "Febrile non-haemolytic reactions",
-   "Allergic reactions: urticaria, itching"
+   "Febrile non-haemolytic reactions may occur.",
+   "Allergic reactions cause urticaria and itching."
   ],
   "serious": [
-   "Bacterial sepsis (platelets are stored warm)",
-   "TRALI and TACO",
-   "Anaphylaxis",
-   "Platelet refractoriness from HLA alloimmunisation"
+   "Bacterial sepsis can occur, because platelets are stored warm.",
+   "TRALI and TACO can occur.",
+   "Anaphylaxis can occur.",
+   "HLA antibodies can make the patient refractory to platelets."
   ]
  },
  "interactions": [
-  "Ticagrelor: still-circulating drug inactivates transfused platelets",
-  "Clopidogrel and prasugrel: less effect within hours of the last dose",
-  "Only 0.9% saline in the same line"
+  "Ticagrelor that is still circulating inactivates transfused platelets.",
+  "Within hours of the last dose of clopidogrel or prasugrel, platelets work less well.",
+  "Run only 0.9% saline in the same line."
  ],
  "contra": [
-  "TTP unless bleeding is life-threatening",
-  "Heparin-induced thrombocytopenia and immune thrombocytopenia without serious bleeding",
-  "Routine prophylaxis in chronic marrow failure",
-  "Antiplatelet dysfunction without severe bleeding or surgery"
+  "Do not give them in TTP unless bleeding is life-threatening.",
+  "Do not give them in heparin-induced or immune thrombocytopenia without serious bleeding.",
+  "Do not give routine prophylaxis in chronic marrow failure.",
+  "Do not give them for the effect of antiplatelet drugs without severe bleeding or surgery."
  ],
  "cautions": [
-  "Use ABO-compatible platelets where possible",
-  "Rh D matching in girls and women of childbearing age",
-  "Irradiated products for at-risk patients"
+  "Use ABO-compatible platelets where possible.",
+  "Match Rh D in girls and in women of childbearing age.",
+  "Give irradiated products to patients at risk."
  ],
  "boxed": [],
  "admin": [
-  "Do not refrigerate; store at 20 to 24 degrees with agitation",
-  "Give through a fresh blood or platelet giving set over about 30 minutes",
-  "Check the count 10 to 60 minutes after transfusion"
+  "Do not refrigerate them. Store them at 20 to 24 degrees with agitation.",
+  "Give them through a fresh blood or platelet giving set over about 30 minutes.",
+  "Check the count 10 to 60 minutes after transfusion."
  ],
  "monitor": [
-  "Platelet count 10 to 60 minutes after transfusion",
-  "Temperature, pulse and blood pressure at start, 15 minutes and end",
-  "Signs of sepsis during or soon after"
+  "Check the platelet count 10 to 60 minutes after transfusion.",
+  "Record temperature, pulse and blood pressure at the start, at 15 minutes and at the end.",
+  "Look for signs of sepsis during the transfusion and soon after."
  ],
  "refs": [
   "r3a_bsh_plt",

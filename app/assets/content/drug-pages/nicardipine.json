@@ -51,20 +51,20 @@
  ],
  "paeds_note": "Not licensed under 18 years; doses are from the American Academy of Pediatrics 2017 guideline.",
  "renal": [
-  "Exposure rises in moderate impairment; titrate carefully"
+  "Exposure rises in moderate impairment, so titrate carefully."
  ],
  "hepatic": [
-  "Extensively metabolised by the liver; consider lower doses",
-  "Caution in portal hypertension"
+  "The liver metabolises most of it, so consider lower doses.",
+  "Use caution in portal hypertension."
  ],
  "pregnancy": [
-  "Animal data show embryolethality; limited human data",
-  "Used in some units for severe pre-eclampsia; use only if benefit outweighs risk"
+  "It caused loss of embryos in animals, and human data are limited.",
+  "Some units use it for severe pre-eclampsia. Use it only if the benefit outweighs the risk."
  ],
  "lactation": [
-  "Minimal transfer to milk; the US label advises against breastfeeding during treatment"
+  "Very little passes into milk. The US label advises against breastfeeding during treatment."
  ],
- "moa": "Blocks L-type calcium channels, more in vascular than cardiac muscle. Systemic vascular resistance falls, lowering blood pressure with little negative inotropy.",
+ "moa": "It blocks L-type calcium channels, more in vascular than in cardiac muscle. Systemic vascular resistance and blood pressure fall, with little loss of contractility.",
  "adverse": {
   "common": [
    "Headache occurs in about 13%.",

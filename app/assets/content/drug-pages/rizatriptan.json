@@ -1,5 +1,5 @@
 {
- "summary": "Oral 5-HT1B/1D agonist for acute migraine, as a tablet or orally disintegrating wafer. Propranolol raises its levels, so the dose is halved.",
+ "summary": "Rizatriptan is an oral 5-HT1B/1D agonist for acute migraine, as a tablet or a wafer that dissolves in the mouth. Propranolol raises its level, so the dose is halved.",
  "adult": [
   {
    "for": "Acute migraine",
@@ -40,62 +40,62 @@
  ],
  "paeds_note": "Not established under 18 in the UK SmPC.",
  "renal": [
-  "Mild to moderate: 5 mg dose (UK)",
-  "Severe: contraindicated (UK)"
+  "In mild to moderate impairment give 5 mg (UK).",
+  "It is contraindicated in severe impairment (UK)."
  ],
  "hepatic": [
-  "Mild to moderate: 5 mg dose (UK)",
-  "Severe: contraindicated (UK)"
+  "In mild to moderate impairment give 5 mg (UK).",
+  "It is contraindicated in severe impairment (UK)."
  ],
  "pregnancy": [
-  "Can be considered if clinically needed; limited data in later trimesters"
+  "It can be considered if it is clinically needed. Data in the later trimesters are limited."
  ],
  "lactation": [
-  "Passes into milk at low levels; avoid breastfeeding for 12 hours after a dose (UK)"
+  "Low levels pass into milk. Avoid breastfeeding for 12 hours after a dose (UK)."
  ],
- "moa": "Agonist at 5-HT1B receptors on cranial vessels and 5-HT1D receptors on trigeminal nerve endings, causing vasoconstriction and blocking neuropeptide release.",
+ "moa": "It activates 5-HT1B receptors on cranial vessels, which constricts them. It also activates 5-HT1D receptors on trigeminal nerve endings, which blocks neuropeptide release.",
  "adverse": {
   "common": [
-   "Nervous system: dizziness, somnolence, paraesthesia",
-   "General: fatigue, chest or throat tightness",
-   "Gut: dry mouth, nausea"
+   "Dizziness, sleepiness and tingling may occur.",
+   "Tiredness and tightness in the chest or throat may occur.",
+   "Dry mouth and nausea may occur."
   ],
   "serious": [
-   "Myocardial ischaemia and arrhythmia (rare)",
-   "Stroke (rare)",
-   "Serotonin syndrome",
-   "Angioedema and anaphylaxis (rare)",
-   "Medication-overuse headache with frequent use"
+   "Myocardial ischaemia and arrhythmia are rare.",
+   "Stroke is rare.",
+   "Serotonin syndrome can occur.",
+   "Angioedema and anaphylaxis are rare.",
+   "Frequent use can cause medication-overuse headache."
   ]
  },
  "interactions": [
-  "Propranolol: rizatriptan levels up about 70%; use 5 mg",
-  "MAO-A inhibitors: contraindicated",
-  "Ergot drugs or another triptan within 24 hours: additive vasospasm",
-  "SSRIs, SNRIs and other serotonergic drugs: serotonin syndrome"
+  "Propranolol raises its level by about 70%, so use 5 mg.",
+  "MAO-A inhibitors are contraindicated.",
+  "An ergot drug or another triptan within 24 hours adds to vasospasm.",
+  "SSRIs, SNRIs and other serotonergic drugs can cause serotonin syndrome with it."
  ],
  "contra": [
-  "Ischaemic heart disease, coronary vasospasm or other significant cardiovascular disease",
-  "Previous stroke or TIA",
-  "Uncontrolled hypertension",
-  "Peripheral vascular disease",
-  "Hemiplegic migraine or migraine with brainstem aura",
-  "MAO-A inhibitor within 2 weeks; ergot or triptan within 24 hours",
-  "Severe renal or hepatic impairment (UK)"
+  "Do not give it in ischaemic heart disease, coronary vasospasm or other significant cardiovascular disease.",
+  "Do not give it after a stroke or TIA.",
+  "Do not give it in uncontrolled hypertension.",
+  "Do not give it in peripheral vascular disease.",
+  "Do not give it in hemiplegic migraine or migraine with brainstem aura.",
+  "Do not give it within 2 weeks of an MAO-A inhibitor, or within 24 hours of an ergot or triptan.",
+  "Do not give it in severe renal or hepatic impairment (UK)."
  ],
  "cautions": [
-  "Cardiovascular risk factors",
-  "Phenylketonuria: wafers contain aspartame",
-  "Over 65: not systematically studied"
+  "Take care with cardiovascular risk factors.",
+  "In phenylketonuria note that the wafers contain aspartame.",
+  "It has not been studied systematically over 65."
  ],
  "boxed": [],
  "admin": [
-  "Wafer: place on the tongue to dissolve; no water needed, but absorption is slightly slower",
-  "Do not take a second dose for an attack that did not respond to the first"
+  "Place the wafer on the tongue to dissolve. No water is needed, but it is absorbed slightly more slowly.",
+  "Do not take a second dose for an attack that did not respond to the first."
  ],
  "monitor": [
-  "Cardiovascular risk before first use",
-  "Days of acute medicine use each month"
+  "Assess cardiovascular risk before the first use.",
+  "Count days of acute medicine use each month."
  ],
  "refs": [
   "d08_maxalt_uk",

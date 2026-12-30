@@ -1,5 +1,5 @@
 {
- "summary": "Mood stabiliser for bipolar disorder, also used to prevent cluster headache. Toxicity is mainly neurological and occurs close to treatment levels, so blood tests guide every dose.",
+ "summary": "Lithium is a mood stabiliser for bipolar disorder that also prevents cluster headache. Its toxicity is mainly neurological and occurs close to treatment levels, so blood tests guide every dose.",
  "adult": [
   {
    "for": "Bipolar disorder, acute mania",
@@ -55,56 +55,56 @@
   "CrCl under 30 mL/min: avoid"
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "pregnancy": [
-  "Small rise in heart malformations with first-trimester use; plan with a specialist",
-  "Levels fall in pregnancy and rise after delivery"
+  "First-trimester use slightly raises heart malformations, so plan with a specialist.",
+  "Levels fall in pregnancy and rise after delivery."
  ],
  "lactation": [
-  "Usually avoided; the infant needs monitoring if used"
+  "It is usually avoided. If it is used, the infant needs monitoring."
  ],
- "moa": "Acts on second-messenger systems, including inositol phosphate and GSK-3 signalling. How this steadies mood is not fully known.",
+ "moa": "It acts on second-messenger systems, including inositol phosphate and GSK-3 signalling. How this steadies mood is not fully known.",
  "adverse": {
   "common": [
-   "Fine tremor",
-   "Thirst, passing more urine",
-   "Nausea, weight gain"
+   "A fine tremor is common.",
+   "Thirst and passing more urine are common.",
+   "Nausea and weight gain may occur."
   ],
   "serious": [
-   "Toxicity: coarse tremor, ataxia, slurred speech, confusion, seizures",
-   "Lasting cerebellar damage after severe toxicity",
-   "Nephrogenic diabetes insipidus with hypernatraemia",
-   "Kidney impairment, hypothyroidism, hypercalcaemia",
-   "Bradycardia"
+   "Toxicity causes coarse tremor, ataxia, slurred speech, confusion and seizures.",
+   "Severe toxicity can damage the cerebellum for good.",
+   "Nephrogenic diabetes insipidus can occur, with high sodium.",
+   "Kidney impairment, hypothyroidism and hypercalcaemia can occur.",
+   "Bradycardia can occur."
   ]
  },
  "interactions": [
-  "NSAIDs, ACE inhibitors, ARBs and thiazides raise the level",
-  "Mannitol, acetazolamide and high sodium intake lower it",
-  "Antipsychotics, carbamazepine and phenytoin: neurotoxicity even at normal levels",
-  "Serotonergic drugs: serotonin syndrome",
-  "Neuromuscular blockers: longer paralysis"
+  "NSAIDs, ACE inhibitors, ARBs and thiazides raise its level.",
+  "Mannitol, acetazolamide and high sodium intake lower its level.",
+  "Antipsychotics, carbamazepine and phenytoin can make it toxic to the nervous system even at normal levels.",
+  "Serotonergic drugs can cause serotonin syndrome with it.",
+  "Neuromuscular blockers paralyse for longer."
  ],
  "contra": [
-  "Hypersensitivity",
-  "Severe kidney impairment, dehydration or sodium depletion",
-  "Brugada syndrome"
+  "Do not give it to a patient with hypersensitivity to it.",
+  "Do not give it in severe kidney impairment, dehydration or sodium depletion.",
+  "Do not give it in Brugada syndrome."
  ],
  "cautions": [
-  "Vomiting, diarrhoea, fever or fasting for surgery: the level can climb quickly"
+  "In vomiting, diarrhoea, fever or fasting for surgery the level can climb quickly."
  ],
  "boxed": [
-  "Toxicity is closely tied to blood level and can occur near treatment levels: levels must be readily available"
+  "Toxicity is closely tied to the blood level and can occur near treatment levels. Levels must be readily available."
  ],
  "admin": [
-  "Keep salt and fluid intake steady",
-  "Before major surgery: many units stop it 24 to 72 hours before; check with psychiatry"
+  "Keep salt and fluid intake steady.",
+  "Many units stop it 24 to 72 hours before major surgery. Check with psychiatry."
  ],
  "monitor": [
-  "12-hour level after 3 days (US label), then regularly until stable; 1.5 mmol/L or more is toxic",
-  "Creatinine, sodium, calcium and thyroid function every 6 months",
-  "Tremor, gait and speech"
+  "Check a 12-hour level after 3 days (US label), and then regularly until stable. A level of 1.5 mmol/L or more is toxic.",
+  "Check creatinine, sodium, calcium and thyroid function every 6 months.",
+  "Look for tremor, and check gait and speech."
  ],
  "refs": [
   "r6_lithium",

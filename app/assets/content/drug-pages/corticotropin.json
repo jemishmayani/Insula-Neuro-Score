@@ -1,5 +1,5 @@
 {
- "summary": "ACTH preparation given by injection. Its main neuro use is infantile spasms; tetracosactide depot is the form used outside the US.",
+ "summary": "Corticotropin (ACTH) is given by injection. Its main use in neurology is infantile spasms. Outside the US the form used is tetracosactide depot.",
  "adult": [
   {
    "for": "MS relapse (US label)",
@@ -29,61 +29,61 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No specific guidance; watch fluid and sodium retention"
+  "There is no specific guidance. Watch for fluid and sodium retention."
  ],
  "hepatic": [
   "There is no specific guidance"
  ],
  "pregnancy": [
-  "Can harm the fetus in animal studies; use only if clearly needed"
+  "It can harm the fetus in animal studies, so use it only if it is clearly needed."
  ],
  "lactation": [
-  "Unknown; weigh benefit against risk"
+  "It is not known whether it enters milk. Weigh the benefit against the risk."
  ],
- "moa": "Stimulates the adrenal cortex to make cortisol, corticosterone and androgens, and may act directly on brain melanocortin receptors, which may explain its effect on spasms.",
+ "moa": "It stimulates the adrenal cortex to make cortisol, corticosterone and androgens. It may also act directly on melanocortin receptors in the brain, which may explain its effect on spasms.",
  "adverse": {
   "common": [
-   "Irritability and sleep disturbance",
-   "Hypertension",
-   "Weight gain and Cushingoid appearance",
-   "Hyperglycaemia"
+   "The child may be irritable and sleep badly.",
+   "Blood pressure may rise.",
+   "Weight increases and the face becomes Cushingoid.",
+   "Glucose may rise."
   ],
   "serious": [
-   "Serious infection",
-   "Hypokalaemia",
-   "Cardiac hypertrophy in infants",
-   "Adrenal suppression",
-   "GI bleeding"
+   "Serious infection can occur.",
+   "Potassium can fall.",
+   "The heart muscle can thicken in infants.",
+   "The adrenal glands can be suppressed.",
+   "Gastrointestinal bleeding can occur."
   ]
  },
  "interactions": [
-  "Live vaccines",
-  "Antidiabetic drugs",
-  "Diuretics (hypokalaemia)"
+  "Avoid live vaccines during treatment.",
+  "It raises glucose, so antidiabetic drugs may need adjusting.",
+  "Diuretics add to hypokalaemia."
  ],
  "contra": [
-  "IV use",
-  "Scleroderma, osteoporosis, systemic fungal infection, ocular herpes simplex",
-  "Recent surgery, peptic ulcer, heart failure, uncontrolled hypertension",
-  "Primary adrenal insufficiency or overactivity",
-  "Suspected congenital infection in infants",
-  "Porcine protein sensitivity (Acthar)"
+  "Never give it IV.",
+  "Do not give it in scleroderma, osteoporosis, systemic fungal infection or ocular herpes simplex.",
+  "Do not give it after recent surgery, or in peptic ulcer, heart failure or uncontrolled hypertension.",
+  "Do not give it in primary adrenal insufficiency or overactivity.",
+  "Do not give it to an infant with suspected congenital infection.",
+  "Do not give Acthar in sensitivity to porcine protein."
  ],
  "cautions": [
-  "Diabetes",
-  "Psychiatric illness",
-  "Hypothyroidism"
+  "Take care in diabetes.",
+  "Take care in psychiatric illness.",
+  "Take care in hypothyroidism."
  ],
  "boxed": [],
  "admin": [
-  "Warm the gel to room temperature before injecting",
-  "Never give intravenously"
+  "Warm the gel to room temperature before injecting it.",
+  "Never give it intravenously."
  ],
  "monitor": [
-  "Blood pressure, glucose and electrolytes",
-  "Weight",
-  "Infection signs",
-  "EEG response in infantile spasms"
+  "Check blood pressure, glucose and electrolytes.",
+  "Follow weight.",
+  "Look for signs of infection.",
+  "In infantile spasms follow the EEG response."
  ],
  "refs": [
   "r4_acthar",

@@ -1,5 +1,5 @@
 {
- "summary": "Oral 11-beta-hydroxylase inhibitor that lowers cortisol within hours. Used to control Cushing's syndrome before surgery, after non-curative surgery or while awaiting radiotherapy, and as a test of ACTH reserve.",
+ "summary": "Metyrapone is an oral 11-beta-hydroxylase inhibitor that lowers cortisol within hours. It controls Cushing's syndrome before surgery, after surgery that did not cure it or while awaiting radiotherapy. It is also a test of ACTH reserve.",
  "adult": [
   {
    "for": "Cushing's syndrome",
@@ -44,60 +44,60 @@
  ],
  "paeds_note": "No fixed dose for paediatric Cushing's syndrome; individualise by cortisol under specialist care.",
  "renal": [
-  "No specific guidance in the SmPC; titrate by cortisol and watch potassium"
+  "The UK label gives no specific guidance. Titrate by cortisol, and watch potassium."
  ],
  "hepatic": [
-  "Response may be slower in cirrhosis because cortisol is cleared more slowly"
+  "In cirrhosis cortisol is cleared more slowly, so the response may be slower."
  ],
  "pregnancy": [
-  "Limited human data; use only if benefit outweighs risk and watch blood pressure",
-  "Crosses the placenta: check neonatal cortisol and electrolytes"
+  "Human data are limited. Use it only if the benefit outweighs the risk, and watch blood pressure.",
+  "It crosses the placenta, so check cortisol and electrolytes in the newborn."
  ],
  "lactation": [
-  "Stop breastfeeding during treatment; milk data are insufficient"
+  "Stop breastfeeding during treatment, because milk data are insufficient."
  ],
- "moa": "Blocks 11-beta-hydroxylase, the last step of cortisol synthesis. Upstream precursors (11-deoxycortisol, 11-deoxycorticosterone, androgens) build up, causing hypertension, hypokalaemia and hirsutism with long use.",
+ "moa": "It blocks 11-beta-hydroxylase, the last step of cortisol synthesis. The precursors (11-deoxycortisol, 11-deoxycorticosterone and androgens) build up, and in long use they cause hypertension, hypokalaemia and hirsutism.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea, vomiting, abdominal pain, mostly during titration",
-   "Nervous system: dizziness, sedation, headache",
-   "Skin: hirsutism and acne with longer use",
-   "Metabolic: hypokalaemia"
+   "Nausea, vomiting and abdominal pain are common, mostly during titration.",
+   "Dizziness, sedation and headache may occur.",
+   "Longer use may cause hirsutism and acne.",
+   "Potassium may fall."
   ],
   "serious": [
-   "Adrenal insufficiency (weakness, vomiting, hypotension)",
-   "Hypertension from mineralocorticoid precursors",
-   "QTc prolongation",
-   "Pneumocystis pneumonia in severe Cushing's syndrome",
-   "Raised liver enzymes; rarely cytopenias"
+   "Adrenal insufficiency can cause weakness, vomiting and hypotension.",
+   "Precursors that act like mineralocorticoids can cause hypertension.",
+   "The QTc can lengthen.",
+   "In severe Cushing's syndrome Pneumocystis pneumonia can occur.",
+   "Liver enzymes can rise. Low blood counts are rare."
   ]
  },
  "interactions": [
-  "Paracetamol: toxicity may be increased",
-  "Antiseizure medicines, antidepressants, antipsychotics and corticosteroids: alter test results",
-  "Antihypertensives and potassium-wasting diuretics: watch blood pressure and potassium"
+  "It may make paracetamol more toxic.",
+  "Antiseizure medicines, antidepressants, antipsychotics and corticosteroids change test results.",
+  "With antihypertensives and diuretics that lower potassium watch blood pressure and potassium."
  ],
  "contra": [
-  "Primary adrenal insufficiency",
-  "Hypersensitivity to metyrapone or excipients (parabens)"
+  "Do not give it in primary adrenal insufficiency.",
+  "Do not give it after hypersensitivity to metyrapone or its excipients (parabens)."
  ],
  "cautions": [
-  "Reduced adrenal reserve or hypopituitarism: risk of acute adrenal crisis",
-  "Heart disease or electrolyte disturbance (QTc)",
-  "Causes dizziness: no driving until it settles",
-  "Do not confuse with metyrosine"
+  "In reduced adrenal reserve or hypopituitarism acute adrenal crisis can occur.",
+  "Take care in heart disease or electrolyte disturbance (QTc).",
+  "It causes dizziness, so the patient should not drive until this settles.",
+  "Do not confuse it with metyrosine."
  ],
  "boxed": [],
  "admin": [
-  "Take with milk or after food to reduce nausea",
-  "Give a steroid emergency card and sick-day rules when block-and-replace is used",
-  "Start in hospital in severe hypercortisolism"
+  "Take it with milk or after food to reduce nausea.",
+  "When block-and-replace is used, give the patient a steroid emergency card and sick-day rules.",
+  "In severe hypercortisolism start it in hospital."
  ],
  "monitor": [
-  "Serum or urine cortisol weekly while titrating, then every 1 to 2 months",
-  "Use an assay that does not cross-react with 11-deoxycortisol (LC-MS/MS or specific immunoassay)",
-  "Potassium before starting and during treatment",
-  "Blood pressure; ECG in heart disease"
+  "While titrating check serum or urine cortisol every week, and then every 1 to 2 months.",
+  "Use an assay that does not cross-react with 11-deoxycortisol (LC-MS/MS or a specific immunoassay).",
+  "Check potassium before starting and during treatment.",
+  "Check blood pressure, and the ECG in heart disease."
  ],
  "refs": [
   "ne_metyrapone_smpc",

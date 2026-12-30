@@ -71,23 +71,23 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No routine dose change is needed",
-  "Free fraction rises, so total levels underestimate exposure; judge by clinical effect"
+  "No routine dose change is needed.",
+  "The free fraction rises, so the total level underestimates exposure. Judge by the clinical effect."
  ],
  "hepatic": [
-  "Contraindicated in liver disease or significant liver dysfunction"
+  "It is contraindicated in liver disease or significant liver dysfunction."
  ],
  "pregnancy": [
-  "Avoid: about 10% risk of major malformations (neural tube defects and others) and 30 to 40% risk of neurodevelopmental disorders",
-  "UK and EU: not for girls or women who could become pregnant outside a pregnancy prevention programme",
-  "UK 2024: two specialists must agree before starting it in anyone under 55 years",
-  "Indian prescribers should counsel the same way, as no national programme exists"
+  "Avoid it in pregnancy. It carries about a 10% risk of major malformations, neural tube defects among them, and a 30 to 40% risk of neurodevelopmental disorders.",
+  "In the UK and EU it is not for girls or women who could become pregnant outside a pregnancy prevention programme.",
+  "Since 2024 the UK requires two specialists to agree before it is started in anyone under 55 years.",
+  "India has no national programme, so counsel your patients in the same way."
  ],
  "lactation": [
-  "Low levels in milk (1 to 10% of maternal); generally compatible",
-  "Watch the infant for jaundice, bruising or bleeding"
+  "Levels in milk are low (1 to 10% of the mother's), and it is generally compatible with breastfeeding.",
+  "Watch the infant for jaundice, bruising or bleeding."
  ],
- "moa": "Several actions: blocks sodium and T-type calcium channels and raises brain GABA. This explains its broad spectrum across focal, generalised, absence and myoclonic seizures.",
+ "moa": "It has several actions. It blocks sodium and T-type calcium channels and raises brain GABA, which explains why it works across focal, generalised, absence and myoclonic seizures.",
  "adverse": {
   "common": [
    "Tremor and drowsiness are common and related to the dose.",
@@ -123,9 +123,9 @@
   "In older patients start with a low dose and increase it slowly."
  ],
  "boxed": [
-  "Hepatotoxicity, sometimes fatal, highest in children under 2 and with mitochondrial disease",
-  "Fetal risk: neural tube defects, other malformations and lower IQ",
-  "Pancreatitis, sometimes haemorrhagic and fatal"
+  "Liver toxicity is sometimes fatal. The risk is highest in children under 2 and in mitochondrial disease.",
+  "It harms the fetus. It causes neural tube defects and other malformations, and lowers IQ.",
+  "Pancreatitis can occur, and is sometimes haemorrhagic and fatal."
  ],
  "admin": [
   "Dilute the IV dose in at least 50 mL of sodium chloride 0.9%, glucose 5% or Ringer's lactate.",

@@ -1,5 +1,5 @@
 {
- "summary": "Long-acting tablets treat hypertension and angina. Short-acting capsules drop blood pressure too fast for routine use; their remaining neurological role is autonomic dysreflexia after spinal cord injury.",
+ "summary": "Long-acting nifedipine tablets treat hypertension and angina. Short-acting capsules drop blood pressure too fast for routine use. Their remaining role in neurology is autonomic dysreflexia after spinal cord injury.",
  "adult": [
   {
    "for": "Hypertension or angina",
@@ -38,52 +38,52 @@
  ],
  "paeds_note": "Not established in children by the label; specialist use only.",
  "renal": [
-  "No set change"
+  "There is no set change."
  ],
  "hepatic": [
-  "Start low: levels rise in cirrhosis"
+  "Start low, because levels rise in cirrhosis."
  ],
  "pregnancy": [
-  "Extended release is a usual choice for hypertension in pregnancy",
-  "Also used to delay preterm labour"
+  "The extended-release form is a usual choice for hypertension in pregnancy.",
+  "It is also used to delay preterm labour."
  ],
  "lactation": [
-  "Compatible with breastfeeding"
+  "It is compatible with breastfeeding."
  ],
- "moa": "Blocks L-type calcium channels in artery walls, widening arteries with little effect on heart conduction.",
+ "moa": "It blocks L-type calcium channels in artery walls, which widens arteries with little effect on conduction in the heart.",
  "adverse": {
   "common": [
-   "Headache, flushing",
-   "Ankle swelling",
-   "Dizziness"
+   "Headache and flushing are common.",
+   "Ankles may swell.",
+   "Dizziness may occur."
   ],
   "serious": [
-   "Severe hypotension, stroke or myocardial infarction with short-acting capsules",
-   "Worsening angina",
-   "Gum overgrowth with long use"
+   "Short-acting capsules can cause severe hypotension, stroke or myocardial infarction.",
+   "Angina can worsen.",
+   "Gums can overgrow with long use."
   ]
  },
  "interactions": [
-  "Phenytoin, carbamazepine, phenobarbital and rifampicin: marked loss of effect; avoid",
-  "Azoles, macrolides and grapefruit raise the level",
-  "IV magnesium: deeper hypotension",
-  "Sildenafil within 24 hours: severe hypotension, so ask before treating dysreflexia"
+  "Phenytoin, carbamazepine, phenobarbital and rifampicin greatly reduce its effect, so avoid them together.",
+  "Azoles, macrolides and grapefruit raise its level.",
+  "IV magnesium deepens hypotension.",
+  "Sildenafil within 24 hours can cause severe hypotension, so ask before treating dysreflexia."
  ],
  "contra": [
-  "Hypersensitivity",
-  "Cardiogenic shock",
-  "Short-acting capsules for hypertensive emergencies or stroke"
+  "Do not give it to a patient with hypersensitivity to it.",
+  "Do not give it in cardiogenic shock.",
+  "Do not use short-acting capsules for hypertensive emergencies or stroke."
  ],
  "cautions": [
-  "Severe aortic stenosis",
-  "Bowel narrowing with the extended-release tablet"
+  "Take care in severe aortic stenosis.",
+  "The extended-release tablet can lodge where the bowel is narrowed."
  ],
  "admin": [
-  "Swallow extended-release tablets whole; never crush them for a feeding tube"
+  "Swallow extended-release tablets whole. Never crush them for a feeding tube."
  ],
  "monitor": [
-  "Blood pressure and pulse",
-  "Every 2 to 5 minutes during dysreflexia"
+  "Check blood pressure and pulse.",
+  "During dysreflexia check them every 2 to 5 minutes."
  ],
  "refs": [
   "r6_nifedipine",

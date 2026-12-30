@@ -1,5 +1,5 @@
 {
- "summary": "Non-selective beta-blocker used first line for migraine prevention and for essential tremor. In neuro-ICU it is used off-label for paroxysmal sympathetic hyperactivity after brain injury.",
+ "summary": "Propranolol is a non-selective beta-blocker used first line to prevent migraine and to treat essential tremor. In neuro-ICU it is used off-label for paroxysmal sympathetic hyperactivity after brain injury.",
  "adult": [
   {
    "for": "Migraine prophylaxis",
@@ -79,70 +79,70 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Half-life may lengthen; start low and titrate carefully"
+  "Its half-life may lengthen, so start low and titrate carefully."
  ],
  "hepatic": [
-  "Half-life lengthens; start low",
-  "Decompensated cirrhosis or portal hypertension: caution, may precipitate encephalopathy"
+  "Its half-life lengthens, so start low.",
+  "Take care in decompensated cirrhosis or portal hypertension, because it may bring on encephalopathy."
  ],
  "pregnancy": [
-  "Only if essential; no teratogenicity but can reduce placental perfusion and fetal growth",
-  "Watch the newborn for bradycardia and hypoglycaemia"
+  "Use it only if it is essential. It does not cause malformations, but it can reduce placental flow and fetal growth.",
+  "Watch the newborn for bradycardia and hypoglycaemia."
  ],
  "lactation": [
-  "Passes into milk; UK SmPC does not recommend breastfeeding, though infant doses are low"
+  "It passes into milk. The UK label does not recommend breastfeeding, though the infant receives low doses."
  ],
- "moa": "Blocks beta-1 and beta-2 adrenoceptors, slowing heart rate and reducing sympathetic drive. Lipophilic, so it enters the brain; migraine benefit may come from effects on cortical excitability and thalamic signalling.",
+ "moa": "It blocks beta-1 and beta-2 adrenoceptors, which slows the heart and reduces sympathetic drive. It is fat-soluble and enters the brain. In migraine it may act on cortical excitability and thalamic signalling.",
  "adverse": {
   "common": [
-   "Cardiovascular: bradycardia, cold hands, postural dizziness",
-   "Nervous system: fatigue, sleep disturbance, vivid dreams",
-   "Gut: nausea, diarrhoea"
+   "A slow pulse, cold hands and dizziness on standing may occur.",
+   "Tiredness, poor sleep and vivid dreams may occur.",
+   "Nausea and diarrhoea may occur."
   ],
   "serious": [
-   "Bronchospasm in asthma or COPD",
-   "Heart block and worsening heart failure",
-   "Masked hypoglycaemia, especially in diabetes and fasting children",
-   "Rebound angina or arrhythmia on abrupt withdrawal",
-   "Depression"
+   "Bronchospasm can occur in asthma or COPD.",
+   "Heart block can occur, and heart failure can worsen.",
+   "It can hide the signs of hypoglycaemia, especially in diabetes and in fasting children.",
+   "Stopping it suddenly can cause rebound angina or arrhythmia.",
+   "Depression can occur."
   ]
  },
  "interactions": [
-  "Verapamil and diltiazem: severe bradycardia, hypotension and heart failure",
-  "Rizatriptan: levels rise about 70%; use rizatriptan 5 mg",
-  "Amiodarone and class I antiarrhythmics: additive conduction block",
-  "Clonidine: rebound hypertension if clonidine is stopped first",
-  "Insulin and sulfonylureas: masked hypoglycaemia",
-  "NSAIDs: blunted blood pressure effect",
-  "Lidocaine: levels rise"
+  "Verapamil and diltiazem can cause severe bradycardia, hypotension and heart failure with it.",
+  "It raises rizatriptan levels by about 70%, so use rizatriptan 5 mg.",
+  "Amiodarone and class I antiarrhythmics add to conduction block.",
+  "If clonidine is stopped first, blood pressure can rebound.",
+  "With insulin and sulfonylureas it can hide hypoglycaemia.",
+  "NSAIDs weaken its effect on blood pressure.",
+  "It raises lidocaine levels."
  ],
  "contra": [
-  "Asthma or history of bronchospasm",
-  "Bradycardia, hypotension, cardiogenic shock or metabolic acidosis",
-  "Second- or third-degree heart block or sick sinus syndrome",
-  "Uncontrolled heart failure or Prinzmetal's angina",
-  "Untreated phaeochromocytoma",
-  "Severe peripheral arterial disease",
-  "Prolonged fasting"
+  "Do not give it in asthma or after bronchospasm.",
+  "Do not give it in bradycardia, hypotension, cardiogenic shock or metabolic acidosis.",
+  "Do not give it in second- or third-degree heart block or sick sinus syndrome.",
+  "Do not give it in uncontrolled heart failure or Prinzmetal's angina.",
+  "Do not give it in untreated phaeochromocytoma.",
+  "Do not give it in severe peripheral arterial disease.",
+  "Do not give it during prolonged fasting."
  ],
  "cautions": [
-  "Diabetes",
-  "First-degree heart block",
-  "History of anaphylaxis: may respond poorly to adrenaline",
-  "Myasthenia gravis",
-  "Psoriasis may worsen"
+  "Take care in diabetes.",
+  "Take care in first-degree heart block.",
+  "Patients with previous anaphylaxis may respond poorly to adrenaline.",
+  "Take care in myasthenia gravis.",
+  "Psoriasis may worsen."
  ],
  "boxed": [],
  "admin": [
-  "Taper over 7 to 14 days when stopping",
-  "If stopping before surgery, stop at least 24 hours before",
-  "India: 10, 20 and 40 mg tablets and long-acting 40 and 80 mg capsules are common"
+  "Taper it over 7 to 14 days when stopping.",
+  "If it is stopped before surgery, stop it at least 24 hours before.",
+  "In India 10, 20 and 40 mg tablets and long-acting 40 and 80 mg capsules are common."
  ],
  "monitor": [
-  "Heart rate and blood pressure during titration",
-  "Headache diary",
-  "Glucose awareness in diabetes",
-  "Hourly heart rate and blood pressure when used for sympathetic storms"
+  "During titration check heart rate and blood pressure.",
+  "Follow a headache diary.",
+  "In diabetes explain that it can hide low glucose.",
+  "In sympathetic storms check heart rate and blood pressure every hour."
  ],
  "refs": [
   "mi_propranolol_uk",

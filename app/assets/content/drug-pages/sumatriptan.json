@@ -1,5 +1,5 @@
 {
- "summary": "Serotonin 5-HT1B/1D agonist for acute migraine and, by injection or nasal spray, acute cluster headache. Subcutaneous sumatriptan is one of the standard parenteral migraine treatments in the emergency department.",
+ "summary": "Sumatriptan is a serotonin 5-HT1B/1D agonist for acute migraine and, by injection or nasal spray, for acute cluster headache. The SC injection is one of the standard migraine treatments in the emergency department.",
  "adult": [
   {
    "for": "Acute migraine",
@@ -57,68 +57,67 @@
  ],
  "paeds_note": "Oral tablets are not recommended under 18 in the UK. Not established under 12.",
  "renal": [
-  "Use with caution; no set dose change"
+  "Use it with caution. There is no set dose change."
  ],
  "hepatic": [
-  "Mild to moderate: maximum single oral dose 50 mg",
-  "Severe: contraindicated"
+  "In mild to moderate impairment the maximum single oral dose is 50 mg.",
+  "It is contraindicated in severe impairment."
  ],
  "pregnancy": [
-  "Registry data from many first-trimester exposures show no clear rise in malformations",
-  "Use if the benefit outweighs the risk"
+  "Registry data from many first-trimester exposures show no clear rise in malformations."
  ],
  "lactation": [
-  "Passes into milk in small amounts; UK advises avoiding breastfeeding for 12 hours after a dose and discarding milk"
+  "Small amounts pass into milk. The UK advice is to avoid breastfeeding for 12 hours after a dose and discard the milk."
  ],
- "moa": "Agonist at 5-HT1B receptors on cranial blood vessels, causing vasoconstriction, and at 5-HT1D receptors on trigeminal nerve endings, blocking release of CGRP and other inflammatory neuropeptides.",
+ "moa": "It activates 5-HT1B receptors on cranial blood vessels, which constricts them. It also activates 5-HT1D receptors on trigeminal nerve endings, which blocks the release of CGRP and other inflammatory neuropeptides.",
  "adverse": {
   "common": [
-   "Sensory: tingling, warmth, flushing",
-   "Chest, throat, neck or jaw tightness, usually not cardiac",
-   "Nervous system: dizziness, drowsiness",
-   "Local: injection-site pain; bad taste with nasal spray"
+   "Tingling, warmth and flushing may occur.",
+   "The chest, throat, neck or jaw may feel tight. This is usually not from the heart.",
+   "Dizziness and drowsiness may occur.",
+   "The injection site may hurt, and the nasal spray may taste bad."
   ],
   "serious": [
-   "Myocardial ischaemia, infarction and arrhythmias, rarely without known heart disease",
-   "Stroke and cerebral haemorrhage",
-   "Serotonin syndrome",
-   "Seizures",
-   "Medication-overuse headache with use on 10 or more days a month"
+   "Myocardial ischaemia, infarction and arrhythmias can occur, rarely in people without known heart disease.",
+   "Stroke and cerebral haemorrhage can occur.",
+   "Serotonin syndrome can occur.",
+   "Seizures can occur.",
+   "Use on 10 or more days a month can cause medication-overuse headache."
   ]
  },
  "interactions": [
-  "MAO-A inhibitors: contraindicated; sumatriptan levels rise sharply",
-  "Ergotamine, dihydroergotamine or another triptan within 24 hours: additive vasospasm",
-  "SSRIs, SNRIs, tricyclics, tramadol, linezolid: serotonin syndrome",
-  "Lithium: possible serotonin toxicity"
+  "MAO-A inhibitors are contraindicated, because they raise its level sharply.",
+  "Ergotamine, dihydroergotamine or another triptan within 24 hours adds to vasospasm.",
+  "SSRIs, SNRIs, tricyclics, tramadol and linezolid can cause serotonin syndrome with it.",
+  "Lithium may cause serotonin toxicity with it."
  ],
  "contra": [
-  "Ischaemic heart disease or coronary vasospasm",
-  "Previous stroke or TIA",
-  "Peripheral vascular disease or ischaemic bowel",
-  "Uncontrolled hypertension",
-  "Hemiplegic migraine or migraine with brainstem aura",
-  "Wolff-Parkinson-White or other accessory pathway arrhythmia",
-  "MAO-A inhibitor within 2 weeks; ergot or another triptan within 24 hours",
-  "Severe hepatic impairment"
+  "Do not give it in ischaemic heart disease or coronary vasospasm.",
+  "Do not give it after a stroke or TIA.",
+  "Do not give it in peripheral vascular disease or ischaemic bowel.",
+  "Do not give it in uncontrolled hypertension.",
+  "Do not give it in hemiplegic migraine or migraine with brainstem aura.",
+  "Do not give it in Wolff-Parkinson-White or another arrhythmia with an accessory pathway.",
+  "Do not give it within 2 weeks of an MAO-A inhibitor, or within 24 hours of an ergot or another triptan.",
+  "Do not give it in severe hepatic impairment."
  ],
  "cautions": [
-  "Cardiovascular risk factors: assess before first dose",
-  "Epilepsy",
-  "Sulfonamide allergy",
-  "Over 65 years: not recommended in the UK"
+  "Assess cardiovascular risk factors before the first dose.",
+  "Take care in epilepsy.",
+  "Take care in sulfonamide allergy.",
+  "Over 65 years it is not recommended in the UK."
  ],
  "boxed": [],
  "admin": [
-  "Take at the start of the headache phase, not during the aura",
-  "Injection: thigh or upper arm",
-  "Combine an oral triptan with an NSAID or paracetamol, and add an antiemetic (NICE)",
-  "Exclude secondary headache before treating a new or changed headache as migraine"
+  "Take it when the headache starts, not during the aura.",
+  "Inject it into the thigh or upper arm.",
+  "Combine an oral triptan with an NSAID or paracetamol, and add an antiemetic (NICE).",
+  "If the headache is new or has changed, exclude a secondary cause before treating it as migraine."
  ],
  "monitor": [
-  "Cardiovascular risk before first dose",
-  "Days of acute medicine use each month",
-  "Blood pressure in hypertension"
+  "Assess cardiovascular risk before the first dose.",
+  "Count days of acute medicine use each month.",
+  "In hypertension check blood pressure."
  ],
  "refs": [
   "d08_imigran_uk",

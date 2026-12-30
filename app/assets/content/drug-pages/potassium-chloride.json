@@ -1,5 +1,5 @@
 {
- "summary": "Potassium salt used to treat and prevent hypokalaemia, common in neuro ICU patients on mannitol, diuretics, steroids or insulin. Concentrated IV potassium is a high-alert medicine: always diluted, rate-limited and never given as a push.",
+ "summary": "Potassium chloride treats and prevents hypokalaemia, which is common in neuro ICU patients on mannitol, diuretics, steroids or insulin. Concentrated IV potassium is a high-alert medicine. It must always be diluted and given at a limited rate, never as a push.",
  "adult": [
   {
    "for": "Hypokalaemia, oral",
@@ -64,60 +64,60 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Use with great care; potassium accumulates in kidney failure",
-  "Severe kidney impairment or dialysis: manage with nephrology and frequent levels"
+  "Use it with great care, because potassium accumulates in kidney failure.",
+  "In severe kidney impairment or on dialysis manage it with nephrology, and check levels often."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Correcting a low potassium is safe and needed in pregnancy"
+  "Correcting a low potassium is safe and needed in pregnancy."
  ],
  "lactation": [
-  "Compatible; normal doses do not change breast milk potassium"
+  "It is compatible with breastfeeding. Normal doses do not change potassium in breast milk."
  ],
- "moa": "Replaces potassium, the main intracellular cation, restoring the resting membrane potential of nerve, muscle and heart cells.",
+ "moa": "It replaces potassium, the main cation inside cells, and restores the resting membrane potential of nerve, muscle and heart.",
  "adverse": {
   "common": [
-   "Gastrointestinal (oral): nausea, vomiting, abdominal discomfort, diarrhoea",
-   "Local (IV): pain and phlebitis at the infusion site",
-   "Metabolic: hyperchloraemic acidosis with large volumes"
+   "By mouth it may cause nausea, vomiting, abdominal discomfort and diarrhoea.",
+   "An IV infusion may cause pain and phlebitis.",
+   "Large volumes can cause hyperchloraemic acidosis."
   ],
   "serious": [
-   "Hyperkalaemia with arrhythmia or cardiac arrest from fast or concentrated infusion",
-   "Extravasation injury",
-   "Oral solid forms: GI ulceration or stricture"
+   "A fast or concentrated infusion can raise potassium and cause arrhythmia or cardiac arrest.",
+   "Leakage outside the vein damages tissue.",
+   "Solid oral forms can cause ulcers or strictures of the gut."
   ]
  },
  "interactions": [
-  "Potassium-sparing diuretics, ACE inhibitors, ARBs: hyperkalaemia",
-  "Heparin, ciclosporin, tacrolimus, NSAIDs: hyperkalaemia",
-  "Suxamethonium: severe hyperkalaemia",
-  "Digoxin: low potassium worsens toxicity, high potassium reduces effect",
-  "Anticholinergics: slower GI transit raises ulcer risk with solid oral forms"
+  "Potassium-sparing diuretics, ACE inhibitors and ARBs add to hyperkalaemia.",
+  "Heparin, ciclosporin, tacrolimus and NSAIDs also add to hyperkalaemia.",
+  "Suxamethonium can cause severe hyperkalaemia with it.",
+  "A low potassium worsens digoxin toxicity, and a high potassium reduces its effect.",
+  "Anticholinergics slow the gut, which raises the risk of ulcers with solid oral forms."
  ],
  "contra": [
-  "Hyperkalaemia",
-  "Hyperchloraemia",
-  "Solid oral forms with amiloride or triamterene, or with delayed GI transit"
+  "Do not give it in hyperkalaemia.",
+  "Do not give it in hyperchloraemia.",
+  "Do not give solid oral forms with amiloride or triamterene, or when gut transit is delayed."
  ],
  "cautions": [
-  "Kidney impairment, adrenal insufficiency, heart disease",
-  "Correct magnesium too or potassium will not hold",
-  "Rhabdomyolysis, burns, acidosis: shifts can raise potassium suddenly"
+  "Take care in kidney impairment, adrenal insufficiency and heart disease.",
+  "Correct magnesium too, or the potassium will not hold.",
+  "In rhabdomyolysis, burns and acidosis potassium can rise suddenly."
  ],
  "boxed": [],
  "admin": [
-  "Never give concentrate undiluted or as an IV push",
-  "Use premixed bags where available; if adding to a bag, invert and mix thoroughly before hanging",
-  "Indian 15% ampoules hold 20 mmol in 10 mL (2 mmol/mL); store concentrate away from other diluents",
-  "Prefer oral replacement when the gut works and potassium is above 2.5 mmol/L"
+  "Never give the concentrate undiluted or as an IV push.",
+  "Use premixed bags where available. If you add it to a bag, invert and mix the bag thoroughly before hanging it.",
+  "Indian 15% ampoules hold 20 mmol in 10 mL (2 mmol/mL). Store the concentrate away from other diluents.",
+  "Prefer oral replacement when the gut works and potassium is above 2.5 mmol/L."
  ],
  "monitor": [
-  "Serum potassium 2 to 4 hours after IV replacement, sooner with fast rates",
-  "Continuous ECG for rates above 10 mmol/h",
-  "Magnesium, kidney function and urine output",
-  "Infusion site"
+  "Check serum potassium 2 to 4 hours after IV replacement, and sooner with fast rates.",
+  "Monitor the ECG continuously at rates above 10 mmol/h.",
+  "Check magnesium, kidney function and urine output.",
+  "Look at the infusion site."
  ],
  "refs": [
   "el_kcl_premix",

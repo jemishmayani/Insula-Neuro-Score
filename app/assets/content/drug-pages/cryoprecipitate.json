@@ -1,5 +1,5 @@
 {
- "summary": "Fibrinogen-rich fraction made by thawing plasma slowly. Used to correct low fibrinogen in bleeding, including thrombolysis-related intracranial haemorrhage, obstetric bleeding and massive transfusion.",
+ "summary": "Cryoprecipitate is the fibrinogen-rich part of plasma, made by thawing it slowly. It corrects a low fibrinogen in bleeding, including intracranial haemorrhage after thrombolysis, obstetric bleeding and massive transfusion.",
  "adult": [
   {
    "for": "Bleeding with fibrinogen below 1.5 g/L (below 2 g/L in obstetric or cardiac bleeding)",
@@ -43,13 +43,13 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change; small volume"
+  "No dose change is needed, because the volume is small."
  ],
  "hepatic": [
-  "Do not give to raise fibrinogen in non-bleeding patients before procedures"
+  "Do not give it to raise fibrinogen before a procedure in a patient who is not bleeding."
  ],
  "pregnancy": [
-  "Key treatment in obstetric haemorrhage; aim fibrinogen above 2 g/L"
+  "It is a key treatment in obstetric haemorrhage. Aim for a fibrinogen above 2 g/L."
  ],
  "lactation": [
   "There is no restriction"
@@ -57,37 +57,37 @@
  "moa": "Each unit holds about 300 to 370 mg of fibrinogen in about 10 to 15 mL, with factor VIII, von Willebrand factor, factor XIII and fibronectin. Ten units give about 3 to 4 g of fibrinogen.",
  "adverse": {
   "common": [
-   "Allergic and febrile reactions"
+   "Allergic and febrile reactions may occur."
   ],
   "serious": [
-   "TRALI and anaphylaxis (rare)",
-   "Thrombosis with large doses",
-   "Transfusion-transmitted infection (rare; pooled donors)"
+   "TRALI and anaphylaxis are rare.",
+   "Large doses can cause thrombosis.",
+   "Infection can be transmitted, though rarely. Pools come from several donors."
   ]
  },
  "interactions": [
-  "Antifibrinolytics: complementary effect; watch for thrombosis",
-  "Fibrinogen concentrate: an alternative, do not double dose",
-  "Only 0.9% saline in the same line"
+  "Antifibrinolytics complement its effect, so watch for thrombosis.",
+  "Fibrinogen concentrate is an alternative. Do not give both in full dose.",
+  "Run only 0.9% saline in the same line."
  ],
  "contra": [
-  "Raising fibrinogen in patients who are not bleeding and not having a high-risk procedure",
-  "Factor VIII deficiency or von Willebrand disease when specific concentrates are available"
+  "Do not use it to raise fibrinogen in a patient who is not bleeding and is not having a high-risk procedure.",
+  "Do not use it for factor VIII deficiency or von Willebrand disease when specific concentrates are available."
  ],
  "cautions": [
-  "Give ABO-compatible units where possible, especially in children",
-  "Pooled products expose the patient to several donors"
+  "Give ABO-compatible units where possible, especially in children.",
+  "A pooled product exposes the patient to several donors."
  ],
  "boxed": [],
  "admin": [
-  "Thaw and give within 4 hours; do not refrigerate after thawing",
-  "Use a standard blood giving set with filter",
-  "Infuse over about 30 minutes per pool"
+  "Thaw it and give it within 4 hours. Do not refrigerate it after thawing.",
+  "Use a standard blood giving set with a filter.",
+  "Infuse each pool over about 30 minutes."
  ],
  "monitor": [
-  "Fibrinogen (Clauss) before and after each dose",
-  "Viscoelastic tests where available",
-  "Transfusion observations at start, 15 minutes and end"
+  "Check fibrinogen (Clauss) before and after each dose.",
+  "Use viscoelastic tests where available.",
+  "Record transfusion observations at the start, at 15 minutes and at the end."
  ],
  "refs": [
   "r3a_nice_ng24",

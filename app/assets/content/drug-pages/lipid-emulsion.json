@@ -1,5 +1,5 @@
 {
- "summary": "Intravenous 20% fat emulsion used as the antidote for local anaesthetic systemic toxicity (LAST), relevant to scalp blocks and pin-site infiltration in neurosurgery, and as an energy source in parenteral nutrition.",
+ "summary": "This 20% fat emulsion is the IV antidote for local anaesthetic systemic toxicity (LAST). In neurosurgery that matters for scalp blocks and infiltration of pin sites. It is also a source of energy in parenteral nutrition.",
  "adult": [
   {
    "for": "Local anaesthetic systemic toxicity with arrest or instability",
@@ -44,54 +44,54 @@
  ],
  "paeds_note": "Neonatal and paediatric nutrition dosing is specialist and product specific.",
  "renal": [
-  "No dose change for LAST"
+  "No dose change is needed for LAST."
  ],
  "hepatic": [
-  "No change for LAST; in nutrition use, long courses can contribute to liver dysfunction"
+  "No change is needed for LAST. In nutrition, long courses can add to liver dysfunction."
  ],
  "pregnancy": [
-  "Use in LAST is life saving and should not be withheld"
+  "In LAST it is life-saving and should not be withheld."
  ],
  "lactation": [
-  "No specific concern after a single antidote course"
+  "There is no specific concern after a single antidote course."
  ],
- "moa": "Creates a lipid compartment in plasma that soaks up fat-soluble local anaesthetic and speeds its redistribution away from heart and brain. It may also supply fatty acids to the poisoned myocardium.",
+ "moa": "It creates a pool of lipid in plasma that soaks up fat-soluble local anaesthetic and carries it away from the heart and brain. It may also supply fatty acids to the poisoned myocardium.",
  "adverse": {
   "common": [
-   "Hypertriglyceridaemia",
-   "Interference with blood tests (lipaemic samples)",
-   "Nausea and fever in nutrition use"
+   "Triglycerides may rise.",
+   "Fat in the sample interferes with blood tests.",
+   "Nausea and fever may occur when it is used for nutrition."
   ],
   "serious": [
-   "Pancreatitis",
-   "Fat overload syndrome with high doses",
-   "Hypersensitivity, including in egg or soy allergy",
-   "Acute lung injury or fat embolism with very large doses"
+   "Pancreatitis can occur.",
+   "High doses can cause fat overload syndrome.",
+   "Hypersensitivity can occur, including in egg or soy allergy.",
+   "Very large doses can cause acute lung injury or fat embolism."
   ]
  },
  "interactions": [
-  "Propofol is not a substitute: too little lipid and too much cardiovascular depression",
-  "Warfarin: vitamin K in soybean oil can lower the INR response",
-  "Lipid soaks up other lipophilic drugs given at the same time, which may reduce their effect"
+  "Propofol is not a substitute. It has too little lipid and depresses the circulation too much.",
+  "Vitamin K in the soybean oil can lower the INR response to warfarin.",
+  "The lipid soaks up other fat-soluble drugs given at the same time, which may reduce their effect."
  ],
  "contra": [
-  "Egg, soy or peanut protein allergy and severe disorders of fat metabolism (label), but in LAST the benefit usually outweighs these"
+  "The label excludes egg, soy or peanut protein allergy and severe disorders of fat metabolism. In LAST the benefit usually outweighs these."
  ],
  "cautions": [
-  "Exceeding 12 mL/kg",
-  "Pancreatitis or severe hypertriglyceridaemia"
+  "Do not exceed 12 mL/kg.",
+  "Take care in pancreatitis or severe hypertriglyceridaemia."
  ],
  "boxed": [],
  "admin": [
-  "Stop injecting the local anaesthetic; call for help; give 100% oxygen",
-  "Treat seizures with a small dose of benzodiazepine",
-  "In arrest, use adrenaline in doses of 1 microgram/kg or less and avoid vasopressin; CPR may be needed for over an hour",
-  "Keep lipid emulsion where scalp blocks or large-volume infiltration are done"
+  "Stop injecting the local anaesthetic, call for help and give 100% oxygen.",
+  "Treat seizures with a small dose of a benzodiazepine.",
+  "In cardiac arrest use adrenaline in doses of 1 microgram/kg or less, and avoid vasopressin. CPR may be needed for over an hour.",
+  "Keep lipid emulsion wherever scalp blocks or large-volume infiltration are done."
  ],
  "monitor": [
-  "Continuous ECG and blood pressure",
-  "Amylase or lipase daily for 2 days after LAST",
-  "Triglycerides in nutrition use"
+  "Monitor ECG and blood pressure continuously.",
+  "Check amylase or lipase every day for 2 days after LAST.",
+  "Check triglycerides when it is used for nutrition."
  ],
  "refs": [
   "ga_aoa_last",

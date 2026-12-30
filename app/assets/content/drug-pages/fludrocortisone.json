@@ -1,5 +1,5 @@
 {
- "summary": "Oral synthetic mineralocorticoid. It replaces aldosterone in adrenal failure and salt-losing CAH, and is used off-label for cerebral salt wasting and natriuresis after aneurysmal SAH, and for neurogenic orthostatic hypotension.",
+ "summary": "Fludrocortisone is an oral synthetic mineralocorticoid. It replaces aldosterone in adrenal failure and salt-losing CAH. Off-label, it is used for cerebral salt wasting, for salt loss after aneurysmal SAH and for neurogenic orthostatic hypotension.",
  "adult": [
   {
    "for": "Primary adrenal insufficiency",
@@ -54,58 +54,58 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No set dose change; fluid retention and hypertension are more likely, so monitor closely"
+  "There is no set dose change. Fluid retention and hypertension are more likely, so monitor closely."
  ],
  "hepatic": [
-  "No set dose change; watch for fluid retention in cirrhosis"
+  "There is no set dose change. Watch for fluid retention in cirrhosis."
  ],
  "pregnancy": [
-  "Continue replacement in adrenal insufficiency; dose may need adjusting by blood pressure and potassium",
-  "Limited data for off-label uses"
+  "Continue replacement in adrenal insufficiency. Blood pressure and potassium show whether the dose needs adjusting.",
+  "Data for off-label uses are limited."
  ],
  "lactation": [
-  "Replacement doses are compatible"
+  "Replacement doses are compatible with breastfeeding."
  ],
- "moa": "Strong agonist at renal mineralocorticoid receptors in the distal tubule. It increases sodium reabsorption and potassium excretion, expanding plasma volume. Glucocorticoid activity is trivial at usual doses.",
+ "moa": "It strongly stimulates mineralocorticoid receptors in the distal tubule. The kidney reabsorbs more sodium and excretes more potassium, so plasma volume expands. Its glucocorticoid activity is trivial at usual doses.",
  "adverse": {
   "common": [
-   "Electrolytes: hypokalaemia",
-   "Cardiovascular: hypertension, including supine hypertension",
-   "Fluid: oedema and weight gain",
-   "Headache"
+   "Potassium falls.",
+   "Blood pressure rises, including when lying down.",
+   "Oedema and weight gain may occur.",
+   "Headache may occur."
   ],
   "serious": [
-   "Cardiac: heart failure in susceptible patients",
-   "Arrhythmia from severe hypokalaemia",
-   "Pulmonary oedema with high doses in SAH"
+   "Heart failure can occur in susceptible patients.",
+   "Severe hypokalaemia can cause arrhythmia.",
+   "High doses in SAH can cause pulmonary oedema."
   ]
  },
  "interactions": [
-  "Diuretics, amphotericin and other potassium-wasting drugs: more hypokalaemia",
-  "Digoxin: toxicity if potassium falls",
-  "Enzyme inducers (phenytoin, rifampicin, carbamazepine) raise dose needs",
-  "Antihypertensives: opposing effect"
+  "Diuretics, amphotericin and other drugs that waste potassium add to hypokalaemia.",
+  "Digoxin becomes toxic if potassium falls.",
+  "Enzyme inducers (phenytoin, rifampicin and carbamazepine) raise the dose needed.",
+  "It opposes antihypertensives."
  ],
  "contra": [
-  "Systemic fungal infection",
-  "Known hypersensitivity"
+  "Do not give it in systemic fungal infection.",
+  "Do not give it to a patient with known hypersensitivity to it."
  ],
  "cautions": [
-  "Heart failure and hypertension",
-  "Hypokalaemia: correct first",
-  "Separate cerebral salt wasting from SIADH by volume status before treating"
+  "Take care in heart failure and hypertension.",
+  "Correct hypokalaemia first.",
+  "Assess volume status to tell cerebral salt wasting from SIADH before treating."
  ],
  "boxed": [],
  "admin": [
-  "Oral once daily, in the morning",
-  "Can be crushed and given by nasogastric tube in the ICU",
-  "Supplement potassium as needed"
+  "Give it by mouth once daily, in the morning.",
+  "In the ICU it can be crushed and given by nasogastric tube.",
+  "Supplement potassium as needed."
  ],
  "monitor": [
-  "Blood pressure lying and standing",
-  "Sodium and potassium",
-  "Weight and oedema",
-  "Plasma renin in adrenal insufficiency (aim for the upper normal range)"
+  "Check blood pressure lying and standing.",
+  "Check sodium and potassium.",
+  "Follow weight and oedema.",
+  "In adrenal insufficiency aim for a plasma renin in the upper normal range."
  ],
  "refs": [
   "sa_florinef_pi",

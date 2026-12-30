@@ -1,5 +1,5 @@
 {
- "summary": "Long-acting amide local anaesthetic for scalp blocks, infiltration, nerve blocks, epidurals and spinal anaesthesia. It is more cardiotoxic than lidocaine, and cardiac arrest from toxicity is hard to resuscitate.",
+ "summary": "Bupivacaine is a long-acting amide local anaesthetic for scalp blocks, infiltration, nerve blocks, epidurals and spinal anaesthesia. It is more toxic to the heart than lidocaine, and cardiac arrest from it is hard to resuscitate.",
  "adult": [
   {
    "for": "Scalp block and local infiltration",
@@ -63,62 +63,62 @@
  "paeds": [],
  "paeds_note": "The US label does not recommend bupivacaine under 12 years; continuous infusions in children have caused seizures. Paediatric caudal and regional doses are specialist anaesthetic practice.",
  "renal": [
-  "Excreted by the kidney: toxicity risk may be higher; reduce repeat doses"
+  "The kidney excretes it, so toxicity may be more likely. Reduce repeat doses."
  ],
  "hepatic": [
-  "Moderate to severe impairment: consider lower doses and closer monitoring, especially with repeat doses"
+  "In moderate to severe impairment consider lower doses and closer monitoring, especially with repeat doses."
  ],
  "pregnancy": [
-  "Obstetric epidural: use only 0.25% or 0.5%, in 3 to 5 mL increments, not more than 50 to 100 mg per dosing interval",
-  "0.75% is not for obstetric anaesthesia; paracervical block is contraindicated"
+  "For an obstetric epidural use only 0.25% or 0.5%, in 3 to 5 mL increments, and not more than 50 to 100 mg per dosing interval.",
+  "The 0.75% strength is not for obstetric anaesthesia. Paracervical block is contraindicated."
  ],
  "lactation": [
-  "Passes into milk in small amounts; use when clearly indicated; harm to the infant is unlikely"
+  "Small amounts pass into milk. Use it when it is clearly indicated, because harm to the infant is unlikely."
  ],
- "moa": "Blocks voltage-gated sodium channels to stop nerve conduction, with a long sensory block. It binds cardiac sodium channels tightly and dissociates slowly, which explains its cardiotoxicity.",
+ "moa": "It blocks voltage-gated sodium channels and stops nerve conduction, with a long sensory block. It binds cardiac sodium channels tightly and leaves them slowly, which explains its toxicity to the heart.",
  "adverse": {
   "common": [
-   "Cardiovascular: hypotension and bradycardia after neuraxial block",
-   "Gastrointestinal: nausea and vomiting",
-   "Neuraxial: urinary retention, pruritus with added opioids"
+   "After a neuraxial block blood pressure and heart rate may fall.",
+   "Nausea and vomiting may occur.",
+   "After a neuraxial block urine may be retained, and an added opioid may cause itching."
   ],
   "serious": [
-   "Cardiac: ventricular arrhythmia, profound hypotension and cardiac arrest resistant to resuscitation",
-   "Nervous system: tinnitus, perioral numbness, agitation, seizures",
-   "Neuraxial: high or total spinal block, nerve injury",
-   "Blood: methaemoglobinaemia",
-   "Joint: chondrolysis with intra-articular infusions"
+   "Ventricular arrhythmia, profound hypotension and cardiac arrest can occur and resist resuscitation.",
+   "Tinnitus, numbness around the mouth, agitation and seizures can occur.",
+   "A neuraxial block can rise too high or become total. A nerve can be injured.",
+   "Methaemoglobinaemia can occur.",
+   "Infusions into a joint can destroy cartilage."
   ]
  },
  "interactions": [
-  "Other local anaesthetics: additive toxicity",
-  "Class III antiarrhythmics (amiodarone): additive cardiac effects",
-  "Beta blockers: reduced clearance"
+  "Other local anaesthetics add to its toxicity.",
+  "Amiodarone and other class III antiarrhythmics add to its effects on the heart.",
+  "Beta blockers reduce its clearance."
  ],
  "contra": [
-  "Obstetric paracervical block",
-  "IV regional anaesthesia (Bier block)",
-  "Hypersensitivity to amide local anaesthetics",
-  "0.75% for obstetric anaesthesia"
+  "Do not give it for obstetric paracervical block.",
+  "Do not give it for IV regional anaesthesia (Bier block).",
+  "Do not give it after hypersensitivity to amide local anaesthetics.",
+  "Do not give the 0.75% strength for obstetric anaesthesia."
  ],
  "cautions": [
-  "Heart block, cardiovascular disease",
-  "Liver disease",
-  "Hypovolaemia before neuraxial block"
+  "Take care in heart block and cardiovascular disease.",
+  "Take care in liver disease.",
+  "Correct hypovolaemia before a neuraxial block."
  ],
  "boxed": [
-  "Cardiac arrest with difficult resuscitation or death after epidural use in obstetrics, mostly with 0.75%; 0.75% is not recommended for obstetric anaesthesia"
+  "Cardiac arrest with difficult resuscitation or death has followed epidural use in obstetrics, mostly with 0.75%. The 0.75% strength is not recommended for obstetric anaesthesia."
  ],
  "admin": [
-  "Aspirate, use an epidural test dose and inject slowly in increments",
-  "Use preservative-free solutions for neuraxial use",
-  "Plain and hyperbaric (heavy) spinal solutions are different products: check the label",
-  "Label epidural lines and pumps; have lipid emulsion available (see lidocaine)"
+  "Aspirate, use a test dose for epidurals, and inject slowly in increments.",
+  "For neuraxial use give preservative-free solutions.",
+  "Plain and hyperbaric (heavy) spinal solutions are different products, so check the label.",
+  "Label epidural lines and pumps, and have lipid emulsion available (see lidocaine)."
  ],
  "monitor": [
-  "ECG, blood pressure and oxygen saturation",
-  "Early CNS symptoms of toxicity",
-  "Block height and motor function after neuraxial use"
+  "Monitor the ECG, blood pressure and oxygen saturation.",
+  "Watch for early CNS symptoms of toxicity.",
+  "After neuraxial use check block height and motor function."
  ],
  "refs": [
   "ga_marcaine",

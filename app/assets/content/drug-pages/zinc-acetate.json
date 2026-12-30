@@ -1,5 +1,5 @@
 {
- "summary": "Oral zinc that blocks copper absorption from the gut. It is used to maintain treatment in Wilson disease and for presymptomatic relatives.",
+ "summary": "Zinc by mouth blocks copper absorption from the gut. It maintains treatment in Wilson disease and is given to relatives who have the disease but no symptoms.",
  "adult": [
   {
    "for": "Wilson disease, maintenance or presymptomatic",
@@ -36,39 +36,39 @@
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Considered safe; continue in Wilson disease"
+  "It is considered safe, so continue it in Wilson disease."
  ],
  "lactation": [
   "It is compatible with breastfeeding"
  ],
- "moa": "Induces metallothionein in gut lining cells; it binds copper from food and secretions, and the copper is lost in faeces when the cells are shed.",
+ "moa": "It induces metallothionein in the cells that line the gut. This binds copper from food and secretions, and the copper is lost in faeces when the cells are shed.",
  "adverse": {
   "common": [
-   "Gastric irritation and nausea"
+   "The stomach may be irritated, with nausea."
   ],
   "serious": [
-   "Raised amylase and lipase (usually without pancreatitis)",
-   "Copper deficiency with over-treatment (anaemia, myelopathy)"
+   "Amylase and lipase can rise, usually without pancreatitis.",
+   "Too much treatment can cause copper deficiency, with anaemia and myelopathy."
   ]
  },
  "interactions": [
-  "Chelators: separate by at least 1 hour",
-  "Reduces absorption of tetracyclines, quinolones and iron"
+  "Separate it from chelators by at least 1 hour.",
+  "It reduces the absorption of tetracyclines, quinolones and iron."
  ],
  "contra": [
-  "Hypersensitivity"
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Not for initial treatment of severe symptomatic liver disease alone"
+  "Do not use it alone as the first treatment of severe symptomatic liver disease."
  ],
  "boxed": [],
  "admin": [
-  "Zinc sulfate, the form in India, is dosed by elemental zinc",
-  "A small protein snack can ease nausea"
+  "Zinc sulfate, the form in India, is dosed by elemental zinc.",
+  "A small protein snack can ease nausea."
  ],
  "monitor": [
-  "24-hour urinary copper (below about 75 µg/day on stable treatment)",
-  "Non-caeruloplasmin copper, liver function, blood count"
+  "Check 24-hour urinary copper. On stable treatment it is below about 75 µg/day.",
+  "Check non-caeruloplasmin copper, liver tests and the blood count."
  ],
  "refs": [
   "r4_galzin",

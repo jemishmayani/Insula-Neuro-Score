@@ -1,5 +1,5 @@
 {
- "summary": "Acid suppressant for reflux, ulcers and bleeding ulcers, and to prevent stress ulcers in high-risk ICU patients. It weakens clopidogrel, so pantoprazole is the usual choice after stroke or stenting.",
+ "summary": "Esomeprazole suppresses acid in reflux, ulcers and bleeding ulcers, and prevents stress ulcers in high-risk ICU patients. It weakens clopidogrel, so pantoprazole is the usual choice after stroke or stenting.",
  "adult": [
   {
    "for": "Reflux oesophagitis when tablets are not possible",
@@ -61,48 +61,48 @@
   }
  ],
  "renal": [
-  "No change"
+  "No change is needed."
  ],
  "hepatic": [
-  "Severe impairment: maximum 20 mg/day; bleeding ulcer infusion 4 mg/hour (6 mg/hour if mild or moderate)"
+  "In severe impairment the maximum is 20 mg/day. For a bleeding ulcer infuse 4 mg/hour, or 6 mg/hour if impairment is mild or moderate."
  ],
  "pregnancy": [
-  "Used when needed"
+  "It is used when needed."
  ],
  "lactation": [
-  "Low levels in milk"
+  "Low levels enter milk."
  ],
- "moa": "Permanently blocks the acid pump in stomach parietal cells.",
+ "moa": "It permanently blocks the acid pump in stomach parietal cells.",
  "adverse": {
   "common": [
-   "Headache, diarrhoea, nausea"
+   "Headache, diarrhoea and nausea may occur."
   ],
   "serious": [
-   "C. difficile infection",
-   "Low magnesium, with seizures",
-   "Kidney inflammation",
-   "Fractures and low B12 with long use"
+   "C. difficile infection can occur.",
+   "Magnesium can fall and cause seizures.",
+   "The kidney can become inflamed.",
+   "Long use can lead to fractures and low B12."
   ]
  },
  "interactions": [
-  "Clopidogrel: weaker effect; avoid",
-  "Raises phenytoin, diazepam and citalopram",
-  "Methotrexate: slower clearance",
-  "Rifampicin lowers its level"
+  "Avoid clopidogrel, because it works less well.",
+  "It raises phenytoin, diazepam and citalopram.",
+  "It slows methotrexate clearance.",
+  "Rifampicin lowers its level."
  ],
  "contra": [
-  "PPI hypersensitivity"
+  "Do not give it after hypersensitivity to a proton pump inhibitor."
  ],
  "cautions": [
-  "Stop when the reason has gone"
+  "Stop it when the reason for it has gone."
  ],
  "admin": [
-  "IV over at least 3 minutes, or infusion",
-  "Tablets can be dispersed for a feeding tube"
+  "Give it IV over at least 3 minutes, or as an infusion.",
+  "The tablets can be dispersed for a feeding tube."
  ],
  "monitor": [
-  "Magnesium in long use",
-  "Need for it at each ward round"
+  "In long use check magnesium.",
+  "At each ward round ask whether it is still needed."
  ],
  "refs": [
   "r8_esomeprazole"

@@ -1,5 +1,5 @@
 {
- "summary": "High-intensity statin used for secondary prevention after ischaemic stroke or TIA and for cardiovascular prevention and hyperlipidaemia. Taken once daily at any time.",
+ "summary": "Atorvastatin is a high-intensity statin. It prevents another event after ischaemic stroke or TIA, and is used for cardiovascular prevention and hyperlipidaemia. It is taken once daily at any time.",
  "adult": [
   {
    "for": "After ischaemic stroke or TIA of atherosclerotic origin",
@@ -56,65 +56,65 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change; levels are not affected by kidney function",
-  "Haemodialysis does not remove it",
-  "Watch for myopathy, which is commoner in kidney impairment"
+  "No dose change is needed. Kidney function does not affect its level.",
+  "Haemodialysis does not remove it.",
+  "Watch for myopathy, which is commoner in kidney impairment."
  ],
  "hepatic": [
-  "Contraindicated in acute liver failure and decompensated cirrhosis",
-  "Exposure rises sharply in chronic alcoholic liver disease; use with care",
-  "Stop if serious liver injury develops"
+  "It is contraindicated in acute liver failure and decompensated cirrhosis.",
+  "Exposure rises sharply in chronic alcoholic liver disease, so use it with care.",
+  "Stop it if serious liver injury develops."
  ],
  "pregnancy": [
-  "Stop once pregnancy is recognised, unless the patient's cardiovascular risk clearly needs continued treatment",
-  "Cohort data have not shown a clear rise in malformations, but data are limited"
+  "Stop it once pregnancy is recognised, unless the patient's cardiovascular risk clearly needs continued treatment.",
+  "Cohort data have not shown a clear rise in malformations, but they are limited."
  ],
  "lactation": [
-  "Breastfeeding is not recommended during treatment (label)"
+  "The label does not recommend breastfeeding during treatment."
  ],
- "moa": "Blocks HMG-CoA reductase, the rate-limiting step in liver cholesterol synthesis. Liver cells respond by making more LDL receptors, so more LDL is cleared from blood. Plaque stabilising effects add to the benefit after stroke.",
+ "moa": "It blocks HMG-CoA reductase, the rate-limiting step in making cholesterol in the liver. Liver cells respond by making more LDL receptors, so they clear more LDL from blood. It also stabilises plaque, which adds to the benefit after stroke.",
  "adverse": {
   "common": [
-   "Musculoskeletal: myalgia, arthralgia, pain in the limbs",
-   "Gastrointestinal: diarrhoea, dyspepsia",
-   "Infection: nasopharyngitis and urinary infection reported more than placebo",
-   "Metabolic: small rise in HbA1c and fasting glucose"
+   "Muscles, joints and limbs may ache.",
+   "Diarrhoea and dyspepsia may occur.",
+   "Nasopharyngitis and urinary infection were reported more often than with placebo.",
+   "HbA1c and fasting glucose may rise slightly."
   ],
   "serious": [
-   "Myopathy and rhabdomyolysis, more likely over 65, with hypothyroidism, kidney impairment or interacting drugs",
-   "Immune-mediated necrotising myopathy, which persists after stopping",
-   "Hepatic failure (rare)",
-   "More haemorrhagic strokes with 80 mg in SPARCL, especially after a previous haemorrhage"
+   "Myopathy and rhabdomyolysis can occur, more often over 65, in hypothyroidism or kidney impairment, or with interacting drugs.",
+   "Immune-mediated necrotising myopathy persists after stopping.",
+   "Hepatic failure is rare.",
+   "In the SPARCL trial 80 mg caused more haemorrhagic strokes, especially after a previous haemorrhage."
   ]
  },
  "interactions": [
-  "Strong CYP3A4 inhibitors (clarithromycin, itraconazole, ritonavir): higher levels and myopathy; cap the dose",
-  "Ciclosporin and gemfibrozil: avoid",
-  "Fusidic acid (systemic): rhabdomyolysis reported; pause the statin",
-  "Colchicine and fibrates: added myopathy risk",
-  "Rifampicin: give at the same time as atorvastatin, because a delayed dose loses effect",
-  "Large amounts of grapefruit juice: higher levels"
+  "Strong CYP3A4 inhibitors (clarithromycin, itraconazole and ritonavir) raise its level and cause myopathy, so cap the dose.",
+  "Avoid ciclosporin and gemfibrozil.",
+  "Rhabdomyolysis has been reported with systemic fusidic acid, so pause the statin.",
+  "Colchicine and fibrates add to the risk of myopathy.",
+  "Give rifampicin at the same time as atorvastatin, because a delayed dose loses effect.",
+  "Large amounts of grapefruit juice raise its level."
  ],
  "contra": [
-  "Acute liver failure or decompensated cirrhosis",
-  "Hypersensitivity to atorvastatin"
+  "Do not give it in acute liver failure or decompensated cirrhosis.",
+  "Do not give it after hypersensitivity to atorvastatin."
  ],
  "cautions": [
-  "Previous haemorrhagic stroke or lacunar infarct: weigh the 80 mg dose",
-  "Untreated hypothyroidism, heavy alcohol use, older age",
-  "Aneurysmal SAH: do not start a statin just to prevent vasospasm (American Heart Association 2023); continue one already prescribed"
+  "After a haemorrhagic stroke or lacunar infarct, weigh the 80 mg dose.",
+  "Take care in untreated hypothyroidism, heavy alcohol use and older age.",
+  "In aneurysmal SAH do not start a statin just to prevent vasospasm (American Heart Association 2023). Continue one already prescribed."
  ],
  "boxed": [],
  "admin": [
-  "Once daily at any time, with or without food",
-  "Missed dose: skip it and take the next at the usual time",
-  "NICE advises continuing an existing statin in acute stroke and starting a new one after about 48 hours"
+  "Take it once daily at any time, with or without food.",
+  "If a dose is missed, skip it and take the next at the usual time.",
+  "In acute stroke NICE advises continuing an existing statin, and starting a new one after about 48 hours."
  ],
  "monitor": [
-  "Lipid profile 4 to 12 weeks after starting, then yearly",
-  "Liver enzymes at baseline and when clinically indicated",
-  "CK only if muscle symptoms appear",
-  "HbA1c in people at risk of diabetes"
+  "Check the lipid profile 4 to 12 weeks after starting, then every year.",
+  "Check liver enzymes at baseline, and later if there is a clinical reason.",
+  "Check CK only if muscle symptoms appear.",
+  "Check HbA1c in people at risk of diabetes."
  ],
  "refs": [
   "opd_lipitor",

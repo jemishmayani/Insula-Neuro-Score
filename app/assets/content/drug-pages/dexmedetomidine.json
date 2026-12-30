@@ -72,20 +72,20 @@
  ],
  "paeds_note": "Paediatric ICU sedation is off-label.",
  "renal": [
-  "No dose change; pharmacokinetics are not altered in severe kidney impairment"
+  "No dose change is needed. Severe kidney impairment does not alter its pharmacokinetics."
  ],
  "hepatic": [
-  "Clearance falls with severity (about half in severe impairment): consider a lower dose"
+  "Clearance falls as liver disease worsens, by about half in severe impairment, so consider a lower dose."
  ],
  "pregnancy": [
-  "Limited human data; crosses the placenta",
-  "Use it only if the benefit justifies the risk"
+  "Human data are limited, and it crosses the placenta.",
+  "Use it only if the benefit justifies the risk."
  ],
  "lactation": [
-  "Small amounts pass into milk; limited data",
-  "Watch the infant if breastfeeding during continued infusion"
+  "Small amounts pass into milk, and data are limited.",
+  "Watch the infant if the mother breastfeeds during a continued infusion."
  ],
- "moa": "Activates central alpha-2A receptors in the locus coeruleus, reducing noradrenergic output to give sleep-like, rousable sedation and mild analgesia. Peripheral alpha-2 effects lower heart rate and blood pressure.",
+ "moa": "It activates central alpha-2A receptors in the locus coeruleus, which reduces noradrenergic output and gives sleep-like, rousable sedation with mild analgesia. Its peripheral alpha-2 effects lower heart rate and blood pressure.",
  "adverse": {
   "common": [
    "Hypotension and bradycardia are common.",

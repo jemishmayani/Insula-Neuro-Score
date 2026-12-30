@@ -1,5 +1,5 @@
 {
- "summary": "Lipid formulation of amphotericin B for cryptococcal meningitis, mucormycosis including rhino-orbito-cerebral disease, CNS candidiasis and other invasive fungal infection. Not interchangeable mg for mg with conventional amphotericin.",
+ "summary": "Liposomal amphotericin B treats cryptococcal meningitis, mucormycosis (including rhino-orbito-cerebral disease), CNS candidiasis and other invasive fungal infection. Its doses in mg are not interchangeable with those of conventional amphotericin.",
  "adult": [
   {
    "for": "Cryptococcal meningitis in HIV (WHO preferred induction)",
@@ -68,58 +68,58 @@
  ],
  "paeds_note": "Not established under 1 month of age.",
  "renal": [
-  "No set adjustment; used in kidney impairment with close monitoring",
-  "Less nephrotoxic than conventional amphotericin"
+  "There is no set adjustment. It is used in kidney impairment with close monitoring.",
+  "It injures the kidney less than conventional amphotericin."
  ],
  "hepatic": [
   "There is no set dose change"
  ],
  "pregnancy": [
-  "No adequate human studies; amphotericin is the preferred antifungal for serious infection in pregnancy"
+  "There are no adequate human studies, but amphotericin is the preferred antifungal for serious infection in pregnancy."
  ],
  "lactation": [
-  "Unknown whether it enters milk; the label advises stopping breastfeeding or the drug"
+  "It is not known whether it enters milk. The label advises stopping either breastfeeding or the drug."
  ],
- "moa": "Binds ergosterol in the fungal cell membrane, forming pores that leak ions so the cell dies. The liposome carries it to infected tissue with less kidney exposure.",
+ "moa": "It binds ergosterol in the fungal cell membrane and forms pores that leak ions, so the cell dies. The liposome carries it to infected tissue with less exposure of the kidney.",
  "adverse": {
   "common": [
-   "Infusion reactions: fever, chills, rigors, flushing, back or chest pain",
-   "Electrolytes: hypokalaemia, hypomagnesaemia",
-   "Gastrointestinal: nausea, vomiting",
-   "Laboratory: raised creatinine and liver enzymes"
+   "Fever, chills, rigors, flushing and back or chest pain may occur during the infusion.",
+   "Potassium and magnesium may fall.",
+   "Nausea and vomiting may occur.",
+   "Creatinine and liver enzymes may rise."
   ],
   "serious": [
-   "Anaphylaxis (rare)",
-   "Acute kidney injury",
-   "Severe hypokalaemia with arrhythmia",
-   "Anaemia"
+   "Anaphylaxis is rare.",
+   "Acute kidney injury can occur.",
+   "Severe hypokalaemia can cause arrhythmia.",
+   "Anaemia can develop."
   ]
  },
  "interactions": [
-  "Nephrotoxic drugs (aminoglycosides, colistin, vancomycin, ciclosporin, contrast): more kidney injury",
-  "Corticosteroids: more hypokalaemia",
-  "Digoxin and neuromuscular blockers: effects increased by hypokalaemia",
-  "Flucytosine: more flucytosine toxicity"
+  "Nephrotoxic drugs (aminoglycosides, colistin, vancomycin, ciclosporin and contrast) add to kidney injury.",
+  "Corticosteroids add to hypokalaemia.",
+  "Hypokalaemia strengthens digoxin and neuromuscular blockers.",
+  "It makes flucytosine more toxic."
  ],
  "contra": [
-  "Hypersensitivity to amphotericin B or components, unless benefit clearly outweighs risk"
+  "Do not give it after hypersensitivity to amphotericin B or its components, unless the benefit clearly outweighs the risk."
  ],
  "cautions": [
-  "Never substitute conventional amphotericin at liposomal doses: fatal cardiac arrest",
-  "Mucormycosis is common in India: start a full dose and surgery early",
-  "Prehydrate with 500 to 1000 mL sodium chloride 0.9%"
+  "Never give conventional amphotericin at liposomal doses, because it causes fatal cardiac arrest.",
+  "Mucormycosis is common in India. Start a full dose and surgery early.",
+  "Hydrate first with 500 to 1000 mL of sodium chloride 0.9%."
  ],
  "boxed": [],
  "admin": [
-  "Reconstitute with sterile water only; dilute in glucose 5% to 1 to 2 mg/mL (0.2 to 0.5 mg/mL in small children)",
-  "Flush lines with glucose 5%; do not mix with saline",
-  "Infuse over 2 hours, shortening to 1 hour if tolerated; in-line filter at least 1 micron"
+  "Reconstitute it with sterile water only. Dilute it in glucose 5% to 1 to 2 mg/mL, or 0.2 to 0.5 mg/mL in small children.",
+  "Flush lines with glucose 5%, and do not mix it with saline.",
+  "Infuse it over 2 hours, and shorten this to 1 hour if tolerated. An in-line filter must be at least 1 micron."
  ],
  "monitor": [
-  "Creatinine, potassium and magnesium daily during induction",
-  "Blood count",
-  "Fluid balance",
-  "Infusion reactions with early doses"
+  "Check creatinine, potassium and magnesium every day during induction.",
+  "Check the blood count.",
+  "Follow fluid balance.",
+  "Watch for infusion reactions with the early doses."
  ],
  "refs": [
   "nm_ambisome",

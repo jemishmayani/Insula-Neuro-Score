@@ -1,5 +1,5 @@
 {
- "summary": "Indian polyvalent equine antivenom against the big four snakes (cobra, common krait, Russell's viper, saw-scaled viper). Given IV only, when there are signs of systemic envenoming, following the Ministry of Health 2017 Standard Treatment Guidelines.",
+ "summary": "This is the Indian polyvalent horse antivenom against the big four snakes: cobra, common krait, Russell's viper and saw-scaled viper. Give it only IV, and only when there are signs of systemic envenoming. This page follows the Ministry of Health Standard Treatment Guidelines of 2017.",
  "adult": [
   {
    "for": "When to give (STG)",
@@ -68,57 +68,57 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change; Russell's viper bites often cause AKI needing dialysis",
-  "In oliguria, restrict fluid and give the full dose by pump over 30 minutes"
+  "No dose change is needed. Russell's viper bites often cause kidney injury that needs dialysis.",
+  "In oliguria restrict fluid, and give the full dose by pump over 30 minutes."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Same dose as other patients; get obstetric review for fetal assessment"
+  "Give the same dose as in other patients. Ask obstetrics to assess the fetus."
  ],
  "lactation": [
-  "Not a reason to withhold antivenom"
+  "Breastfeeding is not a reason to withhold antivenom."
  ],
- "moa": "Purified equine immunoglobulin fragments that bind circulating venom toxins and neutralise them. It cannot reverse damage already done, so early treatment matters. Each vial neutralises about 6 mg of Russell's viper venom.",
+ "moa": "It contains purified fragments of horse antibodies that bind circulating venom and neutralise it. It cannot reverse damage already done, so early treatment matters. Each vial neutralises about 6 mg of Russell's viper venom.",
  "adverse": {
   "common": [
-   "Early reactions within hours: urticaria, itching, fever, rigors (pyrogenic), nausea",
-   "Mild hypotension during the infusion"
+   "Early reactions come within hours, with urticaria, itching, nausea, fever and rigors.",
+   "Blood pressure may fall slightly during the infusion."
   ],
   "serious": [
-   "Anaphylaxis: bronchospasm, angioedema, shock",
-   "Late serum sickness 5 to 24 days later: fever, joint pain, rash, lymphadenopathy"
+   "Anaphylaxis can cause bronchospasm, angioedema and shock.",
+   "Serum sickness can follow 5 to 24 days later, with fever, joint pain, rash and swollen lymph nodes."
   ]
  },
  "interactions": [
-  "Heparin and antifibrinolytics: avoid in viper coagulopathy",
-  "Aspirin and NSAIDs: avoid",
-  "Sedatives, opioids and neuromuscular blockers: mask neuroparalysis; avoid unless ventilated"
+  "Avoid heparin and antifibrinolytics in viper coagulopathy.",
+  "Avoid aspirin and NSAIDs.",
+  "Sedatives, opioids and neuromuscular blockers mask neuroparalysis. Avoid them unless the patient is ventilated."
  ],
  "contra": [
-  "No absolute contraindication when systemic envenoming is present",
-  "Previous equine serum reaction or atopy: give with premedication and anaphylaxis treatment ready"
+  "There is no absolute contraindication when systemic envenoming is present.",
+  "After a previous reaction to horse serum, or in atopy, give it with premedication and with anaphylaxis treatment ready."
  ],
  "cautions": [
-  "Not effective for sea snakes or hump-nosed pit viper",
-  "Never give IM or into the bite",
-  "Do not give a test dose: skin and eye tests do not predict reactions"
+  "It does not work for sea snakes or the hump-nosed pit viper.",
+  "Never give it IM or into the bite.",
+  "Do not give a test dose. Skin and eye tests do not predict reactions."
  ],
  "boxed": [],
  "admin": [
-  "Reconstitute each vial in 10 mL water or saline; swirl, do not shake",
-  "Draw up adrenaline in two syringes before starting; doctor at the bedside for the first part",
-  "Premedication: adrenaline 0.25 mg (0.1%) SC, omitted in hypertension or heart disease; children 0.005 mg/kg",
-  "Reaction: stop ASV, give adrenaline 0.5 mg IM (children 0.01 mg/kg), chlorpheniramine 10 mg IV (children 0.2 mg/kg), fluids; restart slowly once settled",
-  "Neurotoxic bites: trial of atropine 0.6 mg then neostigmine 1.5 mg IV; continue 0.5 mg every 30 minutes for 5 doses if ptosis improves by half. Not for krait",
-  "Give tetanus toxoid after clotting is corrected"
+  "Reconstitute each vial in 10 mL of water or saline. Swirl it and do not shake it.",
+  "Draw up adrenaline in two syringes before starting. A doctor stays at the bedside for the first part.",
+  "For premedication give adrenaline 0.25 mg (0.1%) SC, or 0.005 mg/kg in children. Omit it in hypertension or heart disease.",
+  "If a reaction occurs, stop the antivenom. Give adrenaline 0.5 mg IM (children 0.01 mg/kg), chlorpheniramine 10 mg IV (children 0.2 mg/kg) and fluids. Restart slowly once the patient has settled.",
+  "In a neurotoxic bite try atropine 0.6 mg and then neostigmine 1.5 mg IV. If ptosis improves by half, continue 0.5 mg every 30 minutes for 5 doses. Do not use this for a krait bite.",
+  "Give tetanus toxoid after clotting is corrected."
  ],
  "monitor": [
-  "20WBCT hourly for 3 hours, then 6-hourly for 24 hours",
-  "Ptosis, eye movements, neck flexion, swallowing, single breath count",
-  "Urine output, creatinine and potassium",
-  "Vital signs and skin every 15 minutes during infusion"
+  "Do the 20-minute whole blood clotting test (20WBCT) every hour for 3 hours, then every 6 hours for 24 hours.",
+  "Examine ptosis, eye movements, neck flexion, swallowing and the single breath count.",
+  "Check urine output, creatinine and potassium.",
+  "Check vital signs and skin every 15 minutes during the infusion."
  ],
  "refs": [
   "r3a_stg_snake"

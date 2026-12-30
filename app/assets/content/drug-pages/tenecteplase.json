@@ -35,15 +35,15 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "No dose change; cleared by the liver, and liver disease raises bleeding risk"
+  "No dose change is needed. The liver clears it, and liver disease raises the risk of bleeding."
  ],
  "pregnancy": [
-  "No human data; do not withhold life-saving reperfusion for fetal concerns alone"
+  "There are no human data. Do not withhold life-saving reperfusion because of the fetus alone."
  ],
  "lactation": [
   "There are no data"
  ],
- "moa": "Converts fibrin-bound plasminogen to plasmin to lyse the clot. Changes to the molecule slow its clearance and resist plasminogen activator inhibitor 1, so one bolus is enough.",
+ "moa": "It converts fibrin-bound plasminogen to plasmin, which lyses the clot. Changes to the molecule slow its clearance and make it resist plasminogen activator inhibitor 1, so one bolus is enough.",
  "adverse": {
   "common": [
    "Puncture sites, gums and the nose may bleed.",

@@ -1,5 +1,5 @@
 {
- "summary": "Injected immunomodulatory cytokine for relapsing multiple sclerosis. A long-established, modestly effective option that is safe in pregnancy and breastfeeding.",
+ "summary": "Interferon beta-1a is an injected cytokine that modulates immunity in relapsing multiple sclerosis. It is long established and modestly effective, and it is safe in pregnancy and breastfeeding.",
  "adult": [
   {
    "for": "Relapsing MS: Rebif (subcutaneous)",
@@ -30,58 +30,58 @@
  "paeds": [],
  "paeds_note": "No dosing recommendation under 18 years; adolescent safety data look similar to adults.",
  "renal": [
-  "Use with care in severe kidney impairment; check kidney function"
+  "Use it with care in severe kidney impairment, and check kidney function."
  ],
  "hepatic": [
-  "Use with care in liver disease; check liver tests"
+  "Use it with care in liver disease, and check liver tests."
  ],
  "pregnancy": [
-  "Registry data show no rise in major malformations; may be used if clinically needed"
+  "Registry data show no rise in major malformations. It may be used if it is clinically needed."
  ],
  "lactation": [
-  "Negligible amounts in milk; can be used while breastfeeding"
+  "Negligible amounts enter milk, and it can be used while breastfeeding."
  ],
- "moa": "Binds type I interferon receptors and shifts immune responses: fewer pro-inflammatory cytokines, less T cell activation and reduced migration of immune cells across the blood-brain barrier.",
+ "moa": "It binds type I interferon receptors and shifts immune responses. There are fewer pro-inflammatory cytokines, T cells are less active, and fewer immune cells cross the blood-brain barrier.",
  "adverse": {
   "common": [
-   "Flu-like symptoms after injection, mostly in the first months",
-   "Injection site reactions (Rebif)",
-   "Raised liver enzymes, low white cells",
-   "Headache, depression"
+   "Flu-like symptoms are common after an injection, mostly in the first months.",
+   "The injection site may react (Rebif).",
+   "Liver enzymes may rise, and white cells may fall.",
+   "Headache and depression may occur."
   ],
   "serious": [
-   "Severe liver injury (rare)",
-   "Depression and suicidal thoughts",
-   "Thrombotic microangiopathy and nephrotic syndrome",
-   "Thyroid dysfunction",
-   "Injection site necrosis; seizures; worsening heart failure"
+   "Severe liver injury is rare.",
+   "Depression and suicidal thoughts can occur.",
+   "Thrombotic microangiopathy and nephrotic syndrome can occur.",
+   "The thyroid can be affected.",
+   "The injection site can die, seizures can occur, and heart failure can worsen."
   ]
  },
  "interactions": [
-  "Other hepatotoxic drugs: additive liver injury",
-  "Myelosuppressive drugs: more cytopenias",
-  "Antiseizure medicines: use with care in epilepsy"
+  "Other drugs that harm the liver add to liver injury.",
+  "Drugs that suppress the marrow add to low blood counts.",
+  "In epilepsy treated with antiseizure medicines use it with care."
  ],
  "contra": [
-  "Current severe depression or suicidal ideation",
-  "Hypersensitivity to interferon beta"
+  "Do not give it in current severe depression or suicidal ideation.",
+  "Do not give it after hypersensitivity to interferon beta."
  ],
  "cautions": [
-  "History of depression or seizures",
-  "Heart disease",
-  "Thyroid, liver or kidney disease"
+  "Take care after depression or seizures.",
+  "Take care in heart disease.",
+  "Take care in thyroid, liver or kidney disease."
  ],
  "boxed": [],
  "admin": [
-  "Take paracetamol or ibuprofen before each injection and for 24 hours after",
-  "Inject in the evening to sleep through flu-like effects",
-  "Rotate sites; let syringes reach room temperature first"
+  "Take paracetamol or ibuprofen before each injection and for 24 hours after.",
+  "Inject it in the evening, so that the patient sleeps through flu-like effects.",
+  "Rotate sites, and let the syringe reach room temperature first."
  ],
  "monitor": [
-  "Blood counts and liver tests at 1, 3 and 6 months, then periodically",
-  "Thyroid function at baseline and every 6 to 12 months if abnormal",
-  "Kidney function, urine protein and blood pressure",
-  "Mood"
+  "Check blood counts and liver tests at 1, 3 and 6 months, and then periodically.",
+  "Check thyroid function at baseline, and every 6 to 12 months if it is abnormal.",
+  "Check kidney function, urine protein and blood pressure.",
+  "Ask about mood."
  ],
  "refs": [
   "r3n_rebif",

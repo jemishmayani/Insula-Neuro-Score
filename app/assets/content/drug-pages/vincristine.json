@@ -1,5 +1,5 @@
 {
- "summary": "Part of PCV chemotherapy for oligodendroglioma and of children's brain tumour regimens. Neuropathy limits the dose. Given into the CSF by mistake, it is almost always fatal.",
+ "summary": "Vincristine is part of PCV chemotherapy for oligodendroglioma and of regimens for children's brain tumours. Neuropathy limits its dose. If it is given into the CSF by mistake, it is almost always fatal.",
  "adult": [
   {
    "for": "Cancer regimens, general (label)",
@@ -39,56 +39,56 @@
   }
  ],
  "renal": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "hepatic": [
-  "Direct bilirubin above 3 mg/dL (51 micromol/L): halve the dose"
+  "When direct bilirubin is above 3 mg/dL (51 micromol/L) halve the dose."
  ],
  "pregnancy": [
-  "Can harm the fetus; use effective contraception"
+  "It can harm the fetus, so use effective contraception."
  ],
  "lactation": [
-  "Do not breastfeed"
+  "Do not breastfeed."
  ],
- "moa": "Binds tubulin and stops microtubules forming, halting cell division. The same effect on axons causes neuropathy.",
+ "moa": "It binds tubulin and stops microtubules forming, which halts cell division. The same effect on axons causes neuropathy.",
  "adverse": {
   "common": [
-   "Peripheral neuropathy: tingling, lost ankle jerks, foot drop",
-   "Constipation, jaw pain",
-   "Hair loss"
+   "Peripheral neuropathy causes tingling, lost ankle jerks and foot drop.",
+   "Constipation and jaw pain may occur.",
+   "Hair may fall out."
   ],
   "serious": [
-   "Paralytic ileus",
-   "Cranial nerve palsy, vocal cord paralysis",
-   "SIADH and hyponatraemia with seizures",
-   "Tissue death if it leaks",
-   "Liver veno-occlusive disease in children"
+   "Paralytic ileus can occur.",
+   "A cranial nerve or the vocal cords can be paralysed.",
+   "SIADH and hyponatraemia can cause seizures.",
+   "Tissue dies if it leaks from the vein.",
+   "In children veno-occlusive disease of the liver can occur."
   ]
  },
  "interactions": [
-  "Itraconazole, voriconazole and posaconazole: severe neurotoxicity; avoid",
-  "Phenytoin and carbamazepine lower its level, and it can lower phenytoin"
+  "Avoid itraconazole, voriconazole and posaconazole, which make it severely toxic to nerves.",
+  "Phenytoin and carbamazepine lower its level, and it can lower phenytoin."
  ],
  "contra": [
-  "Intrathecal or any route other than IV",
-  "Demyelinating Charcot-Marie-Tooth disease"
+  "Do not give it into the CSF or by any route other than IV.",
+  "Do not give it in demyelinating Charcot-Marie-Tooth disease."
  ],
  "cautions": [
-  "Existing neuropathy or other neurotoxic drugs",
-  "Radiation field that includes the liver"
+  "Take care in existing neuropathy or with other neurotoxic drugs.",
+  "Take care when the radiation field includes the liver."
  ],
  "boxed": [
-  "For IV use only: fatal by any other route",
-  "Leakage causes severe tissue damage: confirm the cannula is in the vein"
+  "It is for IV use only and is fatal by any other route.",
+  "Leakage causes severe tissue damage, so confirm that the cannula is in the vein."
  ],
  "admin": [
-  "Dilute in a small infusion bag, never a syringe, to prevent intrathecal error",
-  "Keep apart in time and place from intrathecal drugs",
-  "If it leaks: stop, aspirate, warm compress, hyaluronidase"
+  "Dilute it in a small infusion bag, never a syringe, to prevent an intrathecal error.",
+  "Keep it apart in time and place from intrathecal drugs.",
+  "If it leaks, stop, aspirate, and use a warm compress and hyaluronidase."
  ],
  "monitor": [
-  "Neuropathy and bowels before each dose",
-  "Sodium, blood count, bilirubin"
+  "Before each dose check for neuropathy and ask about the bowels.",
+  "Check sodium, the blood count and bilirubin."
  ],
  "refs": [
   "r7_vincristine",

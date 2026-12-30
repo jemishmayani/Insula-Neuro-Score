@@ -1,5 +1,5 @@
 {
- "summary": "Cardioselective beta-1 blocker given IV in small boluses for acute myocardial infarction and, off-label, for rate control of atrial fibrillation. Needs a stable blood pressure.",
+ "summary": "Metoprolol is a cardioselective beta-1 blocker. It is given IV in small boluses for acute myocardial infarction and, off-label, to control the rate of atrial fibrillation. The blood pressure must be stable first.",
  "adult": [
   {
    "for": "Acute myocardial infarction (label)",
@@ -38,57 +38,57 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "Mainly metabolised by the liver (CYP2D6); start at lower doses in impairment"
+  "The liver does most of the metabolism (CYP2D6), so start at lower doses in impairment."
  ],
  "pregnancy": [
-  "No clear link with malformations; growth restriction data are mixed",
-  "Neonates may have bradycardia, hypotension and hypoglycaemia"
+  "There is no clear link with malformations. Data on growth restriction are mixed.",
+  "The newborn may have bradycardia, hypotension and hypoglycaemia."
  ],
  "lactation": [
-  "Small amounts in milk; compatible, but watch the infant for bradycardia"
+  "Small amounts enter milk. It is compatible with breastfeeding, but watch the infant for bradycardia."
  ],
- "moa": "Blocks beta-1 receptors, slowing sinus rate and AV conduction and reducing contractility and oxygen demand. Selectivity is lost at high concentrations.",
+ "moa": "It blocks beta-1 receptors, which slows the sinus rate and AV conduction and reduces contractility and oxygen demand. It loses its selectivity at high concentrations.",
  "adverse": {
   "common": [
-   "Cardiovascular: hypotension, bradycardia, first degree heart block",
-   "Tiredness, dizziness"
+   "Hypotension, bradycardia and first degree heart block are common.",
+   "Tiredness and dizziness may occur."
   ],
   "serious": [
-   "Second or third degree heart block",
-   "Worsening heart failure",
-   "Bronchospasm",
-   "Masked hypoglycaemia",
-   "Rebound angina if stopped suddenly in coronary disease"
+   "Second or third degree heart block can occur.",
+   "Heart failure can worsen.",
+   "Bronchospasm can occur.",
+   "It can mask hypoglycaemia.",
+   "In coronary disease angina can rebound if it is stopped suddenly."
   ]
  },
  "interactions": [
-  "CYP2D6 inhibitors (fluoxetine, paroxetine, quinidine): levels roughly double",
-  "Verapamil, diltiazem, digoxin, amiodarone: bradycardia and block",
-  "Clonidine: stop metoprolol days before tapering clonidine",
-  "Reserpine and MAO inhibitors: additive hypotension",
-  "Adrenaline: weaker response in anaphylaxis"
+  "CYP2D6 inhibitors such as fluoxetine, paroxetine and quinidine roughly double its level.",
+  "Verapamil, diltiazem, digoxin and amiodarone add to bradycardia and heart block.",
+  "Stop metoprolol days before tapering clonidine.",
+  "Reserpine and MAO inhibitors add to hypotension.",
+  "Adrenaline works less well in anaphylaxis."
  ],
  "contra": [
-  "Heart rate below 45/min",
-  "Second or third degree block, or PR 0.24 s or more, unless paced",
-  "Systolic pressure below 100 mmHg",
-  "Decompensated heart failure",
-  "Hypersensitivity"
+  "Do not give it when the heart rate is below 45/min.",
+  "Do not give it in second or third degree block, or when the PR interval is 0.24 s or more, unless the patient is paced.",
+  "Do not give it when systolic pressure is below 100 mmHg.",
+  "Do not give it in decompensated heart failure.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Phaeochromocytoma: give an alpha blocker first",
-  "Bronchospastic disease: cautious use with a bronchodilator ready",
-  "Stunned myocardium after SAH: check cardiac function first"
+  "In phaeochromocytoma give an alpha blocker first.",
+  "In bronchospastic disease use it cautiously, with a bronchodilator ready.",
+  "The heart can be stunned after SAH, so check cardiac function first."
  ],
  "boxed": [],
  "admin": [
-  "Give undiluted by slow IV injection over 1 to 2 minutes",
-  "Check blood pressure and heart rate before each dose"
+  "Give it undiluted by slow IV injection over 1 to 2 minutes.",
+  "Check blood pressure and heart rate before each dose."
  ],
  "monitor": [
-  "Blood pressure, heart rate and ECG",
-  "Signs of heart failure",
-  "Glucose in diabetic patients"
+  "Monitor blood pressure, heart rate and ECG.",
+  "Look for signs of heart failure.",
+  "Check glucose in diabetic patients."
  ],
  "refs": [
   "r3a_metoprolol_iv",

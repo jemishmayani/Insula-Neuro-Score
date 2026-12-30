@@ -1,5 +1,5 @@
 {
- "summary": "Phosphodiesterase III inhibitor with reversible antiplatelet and vasodilator effects. Licensed for intermittent claudication; used in East Asia for secondary stroke prevention with lower bleeding risk than aspirin.",
+ "summary": "Cilostazol is a phosphodiesterase III inhibitor that reversibly inhibits platelets and dilates vessels. It is licensed for intermittent claudication. In East Asia it is used for secondary stroke prevention, with a lower risk of bleeding than aspirin.",
  "adult": [
   {
    "for": "Intermittent claudication",
@@ -30,66 +30,66 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy in children are not established.",
  "renal": [
-  "No change if creatinine clearance is above 25 mL/min",
-  "Contraindicated at 25 mL/min or below (UK)"
+  "No change is needed if creatinine clearance is above 25 mL/min.",
+  "The UK label contraindicates it at 25 mL/min or below."
  ],
  "hepatic": [
-  "No change in mild impairment",
-  "Contraindicated in moderate or severe impairment (UK)"
+  "No change is needed in mild impairment.",
+  "The UK label contraindicates it in moderate or severe impairment."
  ],
  "pregnancy": [
-  "Contraindicated (UK); animal studies showed reproductive toxicity"
+  "The UK label contraindicates it. Animal studies showed reproductive toxicity."
  ],
  "lactation": [
   "It is not recommended"
  ],
- "moa": "Inhibits phosphodiesterase III, raising cyclic AMP in platelets and vascular smooth muscle. This gives reversible platelet inhibition and arterial vasodilatation. Platelet function recovers within about 4 days of stopping.",
+ "moa": "It inhibits phosphodiesterase III, which raises cyclic AMP in platelets and vascular smooth muscle. Platelets are reversibly inhibited and arteries dilate. Platelet function recovers within about 4 days of stopping.",
  "adverse": {
   "common": [
-   "CNS: headache (very common), dizziness",
-   "Gastrointestinal: diarrhoea and abnormal stools (very common), nausea, dyspepsia",
-   "Cardiovascular: palpitations, tachycardia, oedema",
-   "Bruising and rash"
+   "Headache is very common, and dizziness may occur.",
+   "Diarrhoea and abnormal stools are very common. Nausea and dyspepsia may occur.",
+   "Palpitations, tachycardia and oedema may occur.",
+   "Bruising and rash may occur."
   ],
   "serious": [
-   "Angina, arrhythmia and ventricular ectopy",
-   "Worsening heart failure",
-   "Bleeding, including retinal haemorrhage",
-   "Thrombocytopenia, agranulocytosis and aplastic anaemia (rare)"
+   "Angina, arrhythmia and ventricular ectopy can occur.",
+   "Heart failure can worsen.",
+   "Bleeding can occur, including in the retina.",
+   "Thrombocytopenia, agranulocytosis and aplastic anaemia are rare."
   ]
  },
  "interactions": [
-  "CYP3A4 inhibitors (erythromycin, clarithromycin, ketoconazole) and CYP2C19 inhibitors (omeprazole): halve the dose",
-  "Aspirin, clopidogrel, anticoagulants: more bleeding; avoid with two or more other antithrombotic drugs",
-  "Statins metabolised by CYP3A4: levels rise",
-  "Antihypertensives: added hypotension and reflex tachycardia",
-  "Smoking lowers its levels"
+  "Halve the dose with CYP3A4 inhibitors (erythromycin, clarithromycin and ketoconazole) and CYP2C19 inhibitors (omeprazole).",
+  "Aspirin, clopidogrel and anticoagulants add to bleeding. Avoid it with two or more other antithrombotic drugs.",
+  "Levels of statins metabolised by CYP3A4 rise.",
+  "Antihypertensives add to hypotension and reflex tachycardia.",
+  "Smoking lowers its level."
  ],
  "contra": [
-  "Heart failure of any severity",
-  "Creatinine clearance 25 mL/min or less; moderate or severe liver impairment",
-  "Pregnancy",
-  "Bleeding tendency, including haemorrhagic stroke within 6 months, active peptic ulcer or proliferative diabetic retinopathy",
-  "Ventricular tachycardia, fibrillation, QTc prolongation or severe tachyarrhythmia",
-  "Unstable angina, MI or coronary intervention within 6 months",
-  "Two or more additional antiplatelet or anticoagulant drugs"
+  "Do not give it in heart failure of any severity.",
+  "Do not give it when creatinine clearance is 25 mL/min or less, or in moderate or severe liver impairment.",
+  "Do not give it in pregnancy.",
+  "Do not give it to a patient who is likely to bleed. This includes haemorrhagic stroke within 6 months, active peptic ulcer and proliferative diabetic retinopathy.",
+  "Do not give it in ventricular tachycardia or fibrillation, QTc prolongation or severe tachyarrhythmia.",
+  "Do not give it in unstable angina, or within 6 months of an MI or coronary intervention.",
+  "Do not give it with two or more other antiplatelet or anticoagulant drugs."
  ],
  "cautions": [
-  "Atrial fibrillation or flutter and ectopy",
-  "Stable coronary disease: monitor closely",
-  "Dizziness may affect driving"
+  "Take care in atrial fibrillation or flutter and ectopy.",
+  "Monitor stable coronary disease closely.",
+  "Dizziness may affect driving."
  ],
  "boxed": [
   "Contraindicated in heart failure of any severity, because related PDE III inhibitors reduced survival in advanced heart failure."
  ],
  "admin": [
-  "Take on an empty stomach; food raises levels and side effects",
-  "Stop 5 days before elective surgery when antiplatelet cover is not needed (UK)"
+  "Take it on an empty stomach, because food raises its level and side effects.",
+  "The UK label advises stopping it 5 days before elective surgery when antiplatelet cover is not needed."
  ],
  "monitor": [
-  "Blood count, especially in the first months",
-  "Heart rate, rhythm, angina and signs of heart failure",
-  "Bleeding"
+  "Check the blood count, especially in the first months.",
+  "Check heart rate and rhythm, and look for angina and heart failure.",
+  "Look for bleeding."
  ],
  "refs": [
   "d10_cilostazol_uk",

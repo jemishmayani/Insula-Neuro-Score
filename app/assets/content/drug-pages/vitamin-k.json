@@ -66,20 +66,20 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change is needed",
-  "Product contains aluminium; avoid long courses in kidney failure"
+  "No dose change is needed.",
+  "The product contains aluminium, so avoid long courses in kidney failure."
  ],
  "hepatic": [
-  "Response may be poor in severe liver disease",
-  "Do not repeat large doses if the first dose fails"
+  "The response may be poor in severe liver disease.",
+  "Do not repeat large doses if the first dose fails."
  ],
  "pregnancy": [
   "There are no animal studies, so use it only if it is clearly needed"
  ],
  "lactation": [
-  "Unknown whether it enters milk; caution, though harm is unlikely"
+  "It is not known whether it enters milk. Use it with caution, though harm is unlikely."
  ],
- "moa": "Cofactor for the liver enzyme that carboxylates factors II, VII, IX and X and proteins C and S, making them active. Effect starts in 1 to 2 hours; INR may normalise in 12 to 14 hours.",
+ "moa": "It is a cofactor for the liver enzyme that activates factors II, VII, IX and X and proteins C and S. Its effect starts in 1 to 2 hours, and the INR may become normal in 12 to 14 hours.",
  "adverse": {
   "common": [
    "The injection site may be painful and swollen.",
@@ -105,7 +105,7 @@
   "In a patient who still needs warfarin use the lowest effective dose."
  ],
  "boxed": [
-  "Severe and fatal hypersensitivity reactions have followed IV and IM injection, even when diluted; use SC when feasible"
+  "Severe and fatal hypersensitivity reactions have followed IV and IM injection, even when it was diluted. Give it SC when that is feasible."
  ],
  "admin": [
   "For IV use dilute it in saline or glucose 5%, and give it no faster than 1 mg/min.",

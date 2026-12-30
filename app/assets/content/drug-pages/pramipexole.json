@@ -1,5 +1,5 @@
 {
- "summary": "Non-ergot dopamine agonist for Parkinson's disease, alone or with levodopa, and for restless legs syndrome at much lower doses. Excreted unchanged by the kidney.",
+ "summary": "Pramipexole is a non-ergot dopamine agonist for Parkinson's disease, alone or with levodopa. It also treats restless legs syndrome at much lower doses. The kidney excretes it unchanged.",
  "adult": [
   {
    "for": "Parkinson's disease",
@@ -40,59 +40,59 @@
  "renal": [
   "Parkinson's, CrCl 20 to 50 mL/min: 0.088 mg twice daily to start, maximum 1.57 mg/day",
   "CrCl under 20 mL/min: once daily, maximum 1.1 mg/day",
-  "Reduce further if kidney function falls during treatment"
+  "Reduce it further if kidney function falls during treatment."
  ],
  "hepatic": [
-  "No dose change expected; little hepatic metabolism"
+  "No dose change is expected, because the liver metabolises little of it."
  ],
  "pregnancy": [
-  "Not unless clearly needed; no adequate human data"
+  "Use it only if it is clearly needed. There are no adequate human data."
  ],
  "lactation": [
-  "Suppresses prolactin and may stop lactation; avoid"
+  "It suppresses prolactin and may stop lactation, so avoid it."
  ],
- "moa": "Full agonist at D2-family dopamine receptors with highest affinity for D3, stimulating striatal receptors directly without needing conversion by degenerating neurones.",
+ "moa": "It is a full agonist at D2-family dopamine receptors, with highest affinity for D3. It stimulates striatal receptors directly, without needing the degenerating neurones to convert it.",
  "adverse": {
   "common": [
-   "Gut: nausea, constipation",
-   "Sleep: somnolence, insomnia",
-   "Cardiovascular: postural hypotension, peripheral oedema",
-   "Motor: dyskinesia with levodopa"
+   "Nausea and constipation are common.",
+   "Sleepiness or poor sleep may occur.",
+   "Blood pressure may fall on standing, and the ankles may swell.",
+   "With levodopa dyskinesia may occur."
   ],
   "serious": [
-   "Sudden onset of sleep",
-   "Impulse control disorders: gambling, shopping, eating, hypersexuality",
-   "Hallucinations and psychosis",
-   "Augmentation in restless legs syndrome",
-   "Dopamine agonist withdrawal syndrome and neuroleptic malignant-like syndrome on abrupt stopping"
+   "Sleep can come on suddenly.",
+   "Impulse control disorders can cause gambling, shopping, overeating or hypersexuality.",
+   "Hallucinations and psychosis can occur.",
+   "In restless legs syndrome symptoms can become worse with treatment (augmentation).",
+   "Stopping it suddenly can cause a dopamine agonist withdrawal syndrome or one like neuroleptic malignant syndrome."
   ]
  },
  "interactions": [
-  "Antipsychotics and metoclopramide: oppose effect",
-  "Cimetidine, amantadine and other drugs secreted by renal tubules: higher pramipexole levels",
-  "Levodopa: reduce levodopa when adding pramipexole",
-  "Sedatives and alcohol: additive sleepiness"
+  "Antipsychotics and metoclopramide oppose its effect.",
+  "Cimetidine, amantadine and other drugs that the kidney tubules secrete raise its level.",
+  "Reduce levodopa when adding it.",
+  "Sedatives and alcohol add to sleepiness."
  ],
  "contra": [
-  "Hypersensitivity"
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Psychosis or history of impulse control problems",
-  "Severe cardiovascular disease: postural hypotension",
-  "Driving or hazardous work"
+  "Take care in psychosis or past impulse control problems.",
+  "In severe cardiovascular disease watch for a fall in blood pressure on standing.",
+  "Take care with driving or hazardous work."
  ],
  "boxed": [],
  "admin": [
-  "Give with or without food; food may reduce nausea",
-  "Swallow prolonged-release tablets whole",
-  "State on each prescription whether the dose is base or salt: 0.088 mg base equals 0.125 mg salt",
-  "Taper when stopping: by 0.54 mg/day to 0.54 mg/day, then by 0.264 mg/day"
+  "Give it with or without food. Food may reduce nausea.",
+  "Swallow prolonged-release tablets whole.",
+  "State on each prescription whether the dose is base or salt. 0.088 mg of base equals 0.125 mg of salt.",
+  "When stopping, taper by 0.54 mg/day to 0.54 mg/day, and then by 0.264 mg/day."
  ],
  "monitor": [
-  "Sleepiness and driving",
-  "Impulse control, asking patient and carers at each review",
-  "Lying and standing blood pressure",
-  "Kidney function"
+  "Ask about sleepiness and driving.",
+  "At each review ask the patient and carers about impulse control.",
+  "Check blood pressure lying and standing.",
+  "Check kidney function."
  ],
  "refs": [
   "r3n_mirapexin",

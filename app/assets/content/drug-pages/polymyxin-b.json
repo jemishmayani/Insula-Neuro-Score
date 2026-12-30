@@ -1,5 +1,5 @@
 {
- "summary": "Reserve antibiotic for carbapenem-resistant Gram-negative infection. It barely enters CSF, so meningitis and ventriculitis need a dose into the CSF as well as IV treatment.",
+ "summary": "Polymyxin B is a reserve antibiotic for carbapenem-resistant Gram-negative infection. It barely enters CSF, so meningitis and ventriculitis need a dose into the CSF as well as IV treatment.",
  "adult": [
   {
    "for": "Severe resistant Gram-negative infection",
@@ -60,56 +60,56 @@
   }
  ],
  "renal": [
-  "US label: reduce the dose",
-  "2019 consensus: do not reduce for kidney function, because clearance is mainly non-renal"
+  "The US label says to reduce the dose.",
+  "The 2019 consensus says not to reduce it for kidney function, because clearance is mainly non-renal."
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "pregnancy": [
-  "Safety not established; use only for life-threatening infection"
+  "Its safety is not established, so use it only for life-threatening infection."
  ],
  "lactation": [
-  "Little data; weigh benefit against risk"
+  "There are few data. Weigh the benefit against the risk."
  ],
- "moa": "Binds lipopolysaccharide in the outer membrane of Gram-negative bacteria and breaks up the membrane, so the cell leaks and dies.",
+ "moa": "It binds lipopolysaccharide in the outer membrane of Gram-negative bacteria and breaks up the membrane, so the cell leaks and dies.",
  "adverse": {
   "common": [
-   "Pain at IM sites (avoid IM)",
-   "Numbness around the mouth or limbs",
-   "Darkening of the skin"
+   "IM sites hurt, so avoid the IM route.",
+   "The mouth or limbs may feel numb.",
+   "The skin may darken."
   ],
   "serious": [
-   "Kidney injury",
-   "Neuromuscular block and respiratory paralysis",
-   "Seizures or meningeal irritation after intrathecal doses"
+   "The kidney can be injured.",
+   "Neuromuscular block and respiratory paralysis can occur.",
+   "Intrathecal doses can cause seizures or meningeal irritation."
   ]
  },
  "interactions": [
-  "Neuromuscular blockers: prolonged paralysis",
-  "Aminoglycosides, vancomycin, amphotericin and other nephrotoxic drugs: more kidney injury"
+  "Neuromuscular blockers can cause prolonged paralysis with it.",
+  "Aminoglycosides, vancomycin, amphotericin and other nephrotoxic drugs add to kidney injury."
  ],
  "contra": [
-  "Hypersensitivity to polymyxins"
+  "Do not give it after hypersensitivity to a polymyxin."
  ],
  "cautions": [
-  "Myasthenia gravis",
-  "Not interchangeable with colistin: the units differ"
+  "Take care in myasthenia gravis.",
+  "It is not interchangeable with colistin, because the units differ."
  ],
  "boxed": [
-  "Kidney toxicity and neurotoxicity, including respiratory paralysis: give in hospital with close monitoring",
-  "Avoid other nephrotoxic or neurotoxic drugs",
-  "Safety in pregnancy is not established"
+  "It can damage the kidney and nervous system, and cause respiratory paralysis. Give it in hospital with close monitoring.",
+  "Avoid other nephrotoxic or neurotoxic drugs.",
+  "Its safety in pregnancy is not established."
  ],
  "admin": [
-  "10,000 units is about 1 mg: write the dose in units and check it twice",
-  "For CSF use, dissolve 500,000 units in 10 mL preservative-free saline (50,000 units/mL)",
-  "Clamp the drain after an intraventricular dose, as unit protocol says"
+  "10,000 units is about 1 mg. Write the dose in units and check it twice.",
+  "For use in CSF dissolve 500,000 units in 10 mL of preservative-free saline (50,000 units/mL).",
+  "After an intraventricular dose clamp the drain as the unit protocol says."
  ],
  "monitor": [
-  "Creatinine and urine output daily",
-  "Breathing and limb strength",
-  "CSF cell count, glucose and culture"
+  "Check creatinine and urine output every day.",
+  "Check breathing and limb strength.",
+  "Follow CSF cell count, glucose and culture."
  ],
  "refs": [
   "r5_polymyxin",

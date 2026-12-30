@@ -1,5 +1,5 @@
 {
- "summary": "Sodium-channel antiseizure medicine and first-line drug for trigeminal neuralgia. HLA-B*1502, common in parts of India, raises the risk of SJS and TEN; it also induces liver enzymes and can lower sodium.",
+ "summary": "Carbamazepine is a sodium-channel antiseizure medicine and the first-line drug for trigeminal neuralgia. HLA-B*1502, which is common in parts of India, raises the risk of Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN). It also induces liver enzymes and can lower sodium.",
  "adult": [
   {
    "for": "Focal epilepsy and generalised tonic-clonic seizures",
@@ -56,73 +56,72 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No set dose change; use with care in severe impairment"
+  "There is no set dose change. Use it with care in severe impairment."
  ],
  "hepatic": [
-  "Use with caution and lower doses; avoid in active or severe liver disease",
-  "Stop if liver injury develops"
+  "Use lower doses with caution, and avoid it in active or severe liver disease.",
+  "Stop it if liver injury develops."
  ],
  "pregnancy": [
-  "Increased risk of malformations, especially neural tube defects (about 1%), dose-related",
-  "Give folic acid before conception; consider levels in pregnancy"
+  "The risk of malformations rises with the dose, especially of neural tube defects (about 1%).",
+  "Give folic acid before conception, and consider checking levels during pregnancy."
  ],
  "lactation": [
-  "It passes into milk, but is generally compatible with breastfeeding",
-  "Watch the infant for drowsiness, poor feeding, jaundice or rash"
+  "It passes into milk, but is generally compatible with breastfeeding.",
+  "Watch the infant for drowsiness, poor feeding, jaundice or rash."
  ],
- "moa": "Blocks voltage-gated sodium channels in a use-dependent way, limiting repetitive firing. Induces its own metabolism over 3 to 5 weeks (autoinduction) and that of many other drugs.",
+ "moa": "It blocks voltage-gated sodium channels in a use-dependent way, which limits repetitive firing. Over 3 to 5 weeks it induces its own metabolism (autoinduction) and that of many other drugs.",
  "adverse": {
   "common": [
-   "Neurological: dizziness, diplopia, ataxia, drowsiness",
-   "Gastrointestinal: nausea, vomiting",
-   "Blood: mild leucopenia",
-   "Electrolytes: mild hyponatraemia"
+   "Dizziness, double vision, ataxia and drowsiness are common.",
+   "Nausea and vomiting may occur.",
+   "The white cell count and sodium often fall slightly."
   ],
   "serious": [
-   "Skin: SJS and TEN (HLA-B*1502), DRESS (HLA-A*3101)",
-   "Blood: aplastic anaemia and agranulocytosis",
-   "Electrolytes: severe hyponatraemia and SIADH",
-   "Liver: hepatitis",
-   "Cardiac: AV block and bradycardia",
-   "Seizures: can worsen absence and myoclonic seizures"
+   "SJS and TEN are linked to HLA-B*1502, and DRESS to HLA-A*3101.",
+   "Aplastic anaemia and agranulocytosis can occur.",
+   "Severe hyponatraemia can develop through SIADH.",
+   "It can cause hepatitis.",
+   "AV block and bradycardia can occur.",
+   "It can worsen absence and myoclonic seizures."
   ]
  },
  "interactions": [
-  "Lowers levels of many drugs: warfarin, DOACs, dexamethasone, hormonal contraceptives, nimodipine, lamotrigine, valproate, many chemotherapy drugs",
-  "CYP3A4 inhibitors (clarithromycin, erythromycin, fluconazole, diltiazem, verapamil, isoniazid) cause toxicity",
-  "Phenytoin, phenobarbital and rifampicin lower carbamazepine levels",
-  "Valproate and brivaracetam raise the epoxide metabolite",
-  "Diuretics and SSRIs: more hyponatraemia",
-  "MAO inhibitors and nefazodone: contraindicated"
+  "It lowers the levels of many drugs, including warfarin, DOACs, dexamethasone, hormonal contraceptives, nimodipine, lamotrigine, valproate and many chemotherapy drugs.",
+  "CYP3A4 inhibitors raise its level and cause toxicity. They include clarithromycin, erythromycin, fluconazole, diltiazem, verapamil and isoniazid.",
+  "Phenytoin, phenobarbital and rifampicin lower the carbamazepine level.",
+  "Valproate and brivaracetam raise its epoxide metabolite.",
+  "Diuretics and SSRIs make hyponatraemia more likely.",
+  "Do not combine it with MAO inhibitors or nefazodone."
  ],
  "contra": [
-  "History of bone marrow depression",
-  "Hypersensitivity to carbamazepine or tricyclic compounds",
-  "Within 14 days of an MAO inhibitor; use with nefazodone",
-  "HLA-B*1502 carriers, unless the benefit clearly outweighs the risk",
-  "Atrioventricular block"
+  "Do not give it to a patient with a history of bone marrow depression.",
+  "Do not give it after hypersensitivity to carbamazepine or a tricyclic compound.",
+  "Do not give it within 14 days of an MAO inhibitor, or with nefazodone.",
+  "Do not give it to HLA-B*1502 carriers unless the benefit clearly outweighs the risk.",
+  "Do not give it in atrioventricular block."
  ],
  "cautions": [
-  "Asian ancestry, including Indian: test HLA-B*1502 before starting where possible",
-  "Elderly, diuretics: hyponatraemia",
-  "Mixed seizure types with absences: may worsen them",
-  "Porphyria"
+  "Test for HLA-B*1502 before starting where possible in patients of Asian ancestry, which includes Indian patients.",
+  "Older patients and those on diuretics are more likely to develop hyponatraemia.",
+  "It may worsen mixed seizure types that include absences.",
+  "Take care in porphyria."
  ],
  "boxed": [
-  "Serious skin reactions (SJS, TEN) strongly linked to HLA-B*1502; screen at-risk ancestry before starting",
-  "Aplastic anaemia and agranulocytosis: check blood counts before and during treatment"
+  "Serious skin reactions (SJS and TEN) are strongly linked to HLA-B*1502. Screen patients with at-risk ancestry before starting.",
+  "Aplastic anaemia and agranulocytosis can occur. Check blood counts before and during treatment."
  ],
  "admin": [
-  "Give with food; swallow extended-release tablets whole",
-  "Suspension gives higher peaks: start lower and give more often",
-  "Do not give suspension with other liquid medicines in the same tube; flush well",
-  "Stop at the first rash unless clearly unrelated"
+  "Give it with food, and have extended-release tablets swallowed whole.",
+  "The suspension gives higher peaks, so start lower and give it more often.",
+  "Do not give the suspension with other liquid medicines down the same tube. Flush the tube well.",
+  "Stop it at the first rash unless the rash is clearly unrelated."
  ],
  "monitor": [
-  "HLA-B*1502 before starting in patients of Asian ancestry",
-  "Full blood count and liver tests at baseline and periodically",
-  "Sodium, especially in the elderly",
-  "Level 4 to 12 mg/L when toxicity, poor control or interactions are suspected"
+  "Test for HLA-B*1502 before starting in patients of Asian ancestry.",
+  "Check the full blood count and liver tests at baseline and from time to time after that.",
+  "Check sodium, especially in older patients.",
+  "Measure the level when you suspect toxicity, poor control or an interaction. The usual range is 4 to 12 mg/L."
  ],
  "refs": [
   "sa_tegretol_pi",

@@ -1,5 +1,5 @@
 {
- "summary": "Carbonic anhydrase inhibitor used to lower CSF production in idiopathic intracranial hypertension, as an add-on in epilepsy, for glaucoma, and to prevent acute mountain sickness.",
+ "summary": "Acetazolamide is a carbonic anhydrase inhibitor. It lowers CSF production in idiopathic intracranial hypertension (IIH). It is also used as an add-on in epilepsy, for glaucoma, and to prevent acute mountain sickness.",
  "adult": [
   {
    "for": "Idiopathic intracranial hypertension (off-label)",
@@ -71,65 +71,65 @@
  ],
  "paeds_note": "Paediatric IIH dosing is off-label and specialist only.",
  "renal": [
-  "Contraindicated in marked kidney disease",
-  "Accumulates and worsens acidosis in impairment; reduce dose or lengthen interval"
+  "It is contraindicated in marked kidney disease.",
+  "In lesser impairment it accumulates and worsens acidosis, so reduce the dose or lengthen the interval."
  ],
  "hepatic": [
-  "Contraindicated in marked liver disease and cirrhosis: can precipitate hepatic encephalopathy"
+  "It is contraindicated in marked liver disease and cirrhosis, because it can bring on hepatic encephalopathy."
  ],
  "pregnancy": [
-  "Teratogenic in animals; UK SmPC advises against use, especially in the first trimester",
-  "In IIH, discuss risks and consider stopping during pregnancy"
+  "It causes malformations in animals. The UK label advises against its use, especially in the first trimester.",
+  "In IIH discuss the risks, and consider stopping it during pregnancy."
  ],
  "lactation": [
-  "Low levels in milk; harm unlikely, but use with great caution"
+  "Levels in milk are low and harm is unlikely, but use it with great caution."
  ],
- "moa": "Inhibits carbonic anhydrase in the choroid plexus, kidney and eye, reducing CSF and aqueous humour production and causing a bicarbonate diuresis. The resulting metabolic acidosis also raises the seizure threshold and stimulates breathing at altitude.",
+ "moa": "It inhibits carbonic anhydrase in the choroid plexus, kidney and eye. Less CSF and aqueous humour is made, and bicarbonate is lost in the urine. The metabolic acidosis that results also raises the seizure threshold and stimulates breathing at altitude.",
  "adverse": {
   "common": [
-   "Nervous system: tingling of hands, feet and lips, fatigue, low mood",
-   "Taste: carbonated drinks taste flat or metallic",
-   "Gut: nausea, diarrhoea, poor appetite",
-   "Kidney: polyuria"
+   "Hands, feet and lips tingle, and patients may be tired or low in mood.",
+   "Fizzy drinks taste flat or metallic.",
+   "Nausea, diarrhoea and poor appetite may occur.",
+   "Patients pass more urine."
   ],
   "serious": [
-   "Metabolic acidosis and hypokalaemia",
-   "Kidney stones",
-   "Severe skin reactions: Stevens-Johnson syndrome, toxic epidermal necrolysis",
-   "Blood disorders: agranulocytosis, aplastic anaemia",
-   "Fulminant hepatic necrosis (rare)"
+   "Metabolic acidosis and hypokalaemia can develop.",
+   "Kidney stones can form.",
+   "Severe skin reactions include Stevens-Johnson syndrome and toxic epidermal necrolysis.",
+   "Agranulocytosis and aplastic anaemia can occur.",
+   "Fulminant hepatic necrosis is rare."
   ]
  },
  "interactions": [
-  "High-dose aspirin: salicylate toxicity and severe acidosis",
-  "Topiramate and zonisamide: more acidosis and kidney stones",
-  "Other diuretics and steroids: hypokalaemia",
-  "Phenytoin: raised phenytoin levels and osteomalacia",
-  "Lithium: lower lithium levels"
+  "High-dose aspirin can cause salicylate toxicity and severe acidosis with it.",
+  "Topiramate and zonisamide add to acidosis and kidney stones.",
+  "Other diuretics and steroids add to hypokalaemia.",
+  "It raises the phenytoin level and adds to osteomalacia.",
+  "It lowers the lithium level."
  ],
  "contra": [
-  "Low sodium or potassium",
-  "Hyperchloraemic acidosis",
-  "Marked kidney or liver disease, including cirrhosis",
-  "Adrenal insufficiency",
-  "Long-term use in chronic angle-closure glaucoma",
-  "Sulfonamide hypersensitivity"
+  "Do not give it when sodium or potassium is low.",
+  "Do not give it in hyperchloraemic acidosis.",
+  "Do not give it in marked kidney or liver disease, including cirrhosis.",
+  "Do not give it in adrenal insufficiency.",
+  "Do not use it long term in chronic angle-closure glaucoma.",
+  "Do not give it in sulfonamide hypersensitivity."
  ],
  "cautions": [
-  "Older people and urinary obstruction",
-  "Respiratory acidosis or severe COPD",
-  "Not a substitute for CSF diversion or optic nerve sheath fenestration when vision is failing"
+  "Take care in older people and in urinary obstruction.",
+  "Take care in respiratory acidosis or severe COPD.",
+  "When vision is failing, it does not replace CSF diversion or optic nerve sheath fenestration."
  ],
  "boxed": [],
  "admin": [
-  "Take with food",
-  "Slow-release capsules (250 to 500 mg) can be given once or twice daily",
-  "Encourage fluids to lower stone risk"
+  "Take it with food.",
+  "Slow-release capsules (250 to 500 mg) can be given once or twice daily.",
+  "Encourage fluids to lower the risk of stones."
  ],
  "monitor": [
-  "Sodium, potassium and bicarbonate at baseline and periodically",
-  "Visual fields, acuity and papilloedema in IIH",
-  "Blood count if long term"
+  "Check sodium, potassium and bicarbonate at baseline and from time to time.",
+  "In IIH follow visual fields, acuity and papilloedema.",
+  "Check the blood count during long-term use."
  ],
  "refs": [
   "opd_iihtt",

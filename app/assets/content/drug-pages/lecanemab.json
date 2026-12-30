@@ -1,5 +1,5 @@
 {
- "summary": "Amyloid-clearing antibody for early Alzheimer's disease with proven amyloid. It modestly slows decline. Brain swelling and bleeding (ARIA) mean repeated MRI, and they matter if the patient presents with a possible stroke.",
+ "summary": "Lecanemab is an antibody that clears amyloid in early Alzheimer's disease with proven amyloid. It modestly slows decline. It can cause brain swelling and bleeding (ARIA), so MRI is repeated. This also matters if the patient presents with a possible stroke.",
  "adult": [
   {
    "for": "Early Alzheimer's disease (mild cognitive impairment or mild dementia), starting",
@@ -38,54 +38,54 @@
  ],
  "paeds_note": "Not for children.",
  "renal": [
-  "No change expected"
+  "No change is expected."
  ],
  "hepatic": [
-  "No change expected"
+  "No change is expected."
  ],
  "pregnancy": [
-  "No data; not expected to be needed"
+  "There are no data, and it is not expected to be needed."
  ],
  "lactation": [
-  "No data"
+  "There are no data."
  ],
- "moa": "Binds soluble amyloid-beta protofibrils and plaque, and marks them for clearance by immune cells.",
+ "moa": "It binds soluble amyloid-beta protofibrils and plaque, and marks them for clearance by immune cells.",
  "adverse": {
   "common": [
-   "Infusion reactions: fever, chills, aches",
-   "Headache",
-   "ARIA, usually without symptoms"
+   "Infusion reactions cause fever, chills and aches.",
+   "Headache may occur.",
+   "ARIA may occur, usually without symptoms."
   ],
   "serious": [
-   "ARIA-E (brain oedema) and ARIA-H (microbleeds, superficial siderosis)",
-   "Intracerebral haemorrhage over 1 cm, sometimes fatal",
-   "Seizures or status from ARIA",
-   "Anaphylaxis"
+   "ARIA-E is brain oedema. ARIA-H is microbleeds and superficial siderosis.",
+   "Intracerebral haemorrhage over 1 cm can occur and is sometimes fatal.",
+   "ARIA can cause seizures or status epilepticus.",
+   "Anaphylaxis can occur."
   ]
  },
  "interactions": [
-  "Thrombolytics: fatal brain haemorrhage reported",
-  "Anticoagulants: more haemorrhage; the UK label excludes them"
+  "Fatal brain haemorrhage has been reported with thrombolytics.",
+  "Anticoagulants add to haemorrhage, and the UK label excludes them."
  ],
  "contra": [
-  "Serious hypersensitivity to lecanemab",
-  "Anticoagulation, or bleeding disorder not controlled (UK label)"
+  "Do not give it after serious hypersensitivity to lecanemab.",
+  "Do not give it with anticoagulation or an uncontrolled bleeding disorder (UK label)."
  ],
  "cautions": [
-  "ApoE e4 homozygotes: much more ARIA (not licensed for them in the UK)",
-  "More than 4 microbleeds, superficial siderosis or a past large haemorrhage on MRI"
+  "People with two ApoE e4 copies have much more ARIA. In the UK it is not licensed for them.",
+  "Take care if MRI shows more than 4 microbleeds, superficial siderosis or a past large haemorrhage."
  ],
  "boxed": [
-  "ARIA, which can be serious or fatal, most often in ApoE e4 homozygotes: test for the genotype first"
+  "ARIA can be serious or fatal, most often in people with two ApoE e4 copies. Test for the genotype first."
  ],
  "admin": [
-  "Dilute in 250 mL sodium chloride 0.9%; use a 0.2 micron in-line filter",
-  "Confirm amyloid by PET or CSF before starting"
+  "Dilute it in 250 mL sodium chloride 0.9%, and use a 0.2 micron in-line filter.",
+  "Confirm amyloid by PET or CSF before starting."
  ],
  "monitor": [
-  "MRI within the year before starting",
-  "MRI at about 1, 2, 3 and 6 months (before the 3rd, 5th, 7th and 14th infusions)",
-  "New headache, confusion, visual change or focal signs: urgent MRI with blood-sensitive sequences"
+  "Have an MRI from within the year before starting.",
+  "Repeat MRI at about 1, 2, 3 and 6 months (before the 3rd, 5th, 7th and 14th infusions).",
+  "For new headache, confusion, visual change or focal signs do an urgent MRI with blood-sensitive sequences."
  ],
  "refs": [
   "r7_leqembi"

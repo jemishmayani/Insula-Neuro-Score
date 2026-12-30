@@ -1,5 +1,5 @@
 {
- "summary": "Oral antifungal that enters CSF well. It is always combined, usually with amphotericin B, for cryptococcal meningitis.",
+ "summary": "Flucytosine is an oral antifungal that enters CSF well. For cryptococcal meningitis it is always combined, usually with amphotericin B.",
  "adult": [
   {
    "for": "Cryptococcal meningitis, induction",
@@ -39,55 +39,55 @@
   }
  ],
  "renal": [
-  "Reduce in all kidney impairment and measure levels",
-  "A common scheme keeps 25 mg/kg per dose: every 12 hours at CrCl 20 to 40 mL/min, every 24 hours at 10 to 20 mL/min"
+  "Reduce it in all kidney impairment, and measure levels.",
+  "A common scheme keeps 25 mg/kg per dose and lengthens the interval. Give it every 12 hours at CrCl 20 to 40 mL/min, and every 24 hours at 10 to 20 mL/min."
  ],
  "hepatic": [
-  "No set change; monitor liver tests"
+  "There is no set change. Monitor liver tests."
  ],
  "pregnancy": [
-  "Avoid in the first trimester; specialist advice"
+  "Avoid it in the first trimester, and take specialist advice."
  ],
  "lactation": [
-  "Not recommended"
+  "It is not recommended."
  ],
- "moa": "Taken up by fungal cells and turned into 5-fluorouracil, which blocks RNA and DNA synthesis. Resistance appears quickly if it is used alone.",
+ "moa": "Fungal cells take it up and turn it into 5-fluorouracil, which blocks RNA and DNA synthesis. Resistance appears quickly if it is used alone.",
  "adverse": {
   "common": [
-   "Nausea, vomiting, diarrhoea",
-   "Rash",
-   "Raised liver enzymes"
+   "Nausea, vomiting and diarrhoea are common.",
+   "A rash may appear.",
+   "Liver enzymes may rise."
   ],
   "serious": [
-   "Marrow suppression",
-   "Colitis",
-   "Liver injury"
+   "The marrow can be suppressed.",
+   "Colitis can occur.",
+   "The liver can be injured."
   ]
  },
  "interactions": [
-  "Amphotericin B: slows its clearance through kidney injury, so toxicity rises",
-  "Cytarabine: blocks its effect",
-  "Zidovudine, linezolid, ganciclovir: more marrow suppression"
+  "Amphotericin B injures the kidney and slows its clearance, so it becomes more toxic.",
+  "Cytarabine blocks its effect.",
+  "Zidovudine, linezolid and ganciclovir add to marrow suppression."
  ],
  "contra": [
-  "Known complete DPD (dihydropyrimidine dehydrogenase) deficiency",
-  "Hypersensitivity"
+  "Do not give it in known complete deficiency of DPD (dihydropyrimidine dehydrogenase).",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Low marrow reserve",
-  "Partial DPD deficiency"
+  "Take care when marrow reserve is low.",
+  "Take care in partial DPD deficiency."
  ],
  "boxed": [
-  "Use with extreme caution in kidney impairment, with close monitoring of blood count, kidney and liver"
+  "Use it with extreme caution in kidney impairment, and closely monitor the blood count, kidney and liver."
  ],
  "admin": [
-  "Take a few capsules at a time over 15 minutes to reduce nausea",
-  "Some suppliers offer an IV form"
+  "Take a few capsules at a time over 15 minutes to reduce nausea.",
+  "Some suppliers offer an IV form."
  ],
  "monitor": [
-  "Level 2 hours after a dose, 3 to 5 days in: about 30 to 80 mg/L; above 100 mg/L is toxic",
-  "Blood count and creatinine at least twice weekly",
-  "Liver tests"
+  "Check the level 2 hours after a dose, 3 to 5 days into treatment. Aim for about 30 to 80 mg/L. Above 100 mg/L is toxic.",
+  "Check the blood count and creatinine at least twice a week.",
+  "Check liver tests."
  ],
  "refs": [
   "r5_flucytosine",

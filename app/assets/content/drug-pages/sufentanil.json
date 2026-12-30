@@ -1,5 +1,5 @@
 {
- "summary": "Potent short-acting opioid used intravenously in balanced anaesthesia and TIVA, including neuroanaesthesia, and epidurally in labour.",
+ "summary": "Sufentanil is a potent short-acting opioid used IV in balanced and total IV anaesthesia, including neuroanaesthesia, and by the epidural route in labour.",
  "adult": [
   {
    "for": "Analgesic adjunct in balanced anaesthesia",
@@ -55,51 +55,51 @@
   "No dose change is needed. Titrate to effect"
  ],
  "hepatic": [
-  "Clearance falls in severe impairment: titrate carefully"
+  "Clearance falls in severe impairment, so titrate carefully."
  ],
  "pregnancy": [
-  "Neonatal respiratory depression after labour use; have naloxone ready"
+  "It can depress the newborn's breathing after use in labour, so have naloxone ready."
  ],
  "lactation": [
-  "Small amounts pass into milk; a single perioperative dose is acceptable"
+  "Small amounts pass into milk. A single dose around surgery is acceptable."
  ],
- "moa": "Strong mu-opioid agonist about 5 to 10 times as potent as fentanyl. Highly lipid soluble, so it acts within minutes and, after infusions of a few hours, wears off faster than fentanyl.",
+ "moa": "It is a strong mu-opioid agonist, about 5 to 10 times as potent as fentanyl. It is very fat-soluble, so it acts within minutes. After infusions of a few hours it wears off faster than fentanyl.",
  "adverse": {
   "common": [
-   "Respiratory depression",
-   "Nausea and vomiting",
-   "Bradycardia and hypotension",
-   "Pruritus"
+   "Respiratory depression is common.",
+   "Nausea and vomiting may occur.",
+   "Bradycardia and hypotension may occur.",
+   "The skin may itch."
   ],
   "serious": [
-   "Apnoea",
-   "Chest wall rigidity with large rapid doses",
-   "Serotonin syndrome with serotonergic drugs"
+   "Apnoea can occur.",
+   "The chest wall can become rigid with large, rapid doses.",
+   "Serotonin syndrome can occur with serotonergic drugs."
   ]
  },
  "interactions": [
-  "CYP3A4 inhibitors raise levels",
-  "Benzodiazepines and other depressants: profound respiratory depression",
-  "MAO inhibitors and serotonergic drugs"
+  "CYP3A4 inhibitors raise its level.",
+  "Benzodiazepines and other depressants can cause profound respiratory depression with it.",
+  "Take care with MAO inhibitors and serotonergic drugs."
  ],
  "contra": [
-  "Hypersensitivity",
-  "Use without airway support and monitoring"
+  "Do not give it to a patient with hypersensitivity to it.",
+  "Do not use it without airway support and monitoring."
  ],
  "cautions": [
-  "Raised ICP with spontaneous breathing (hypercapnia)",
-  "Elderly and obese patients"
+  "When ICP is raised and the patient breathes unaided, a rising CO2 raises it further.",
+  "Take care in older and obese patients."
  ],
  "boxed": [
-  "Life-threatening respiratory depression; risks with CYP3A4 inhibitors and with benzodiazepines; addiction and misuse"
+  "It can cause life-threatening respiratory depression. CYP3A4 inhibitors and benzodiazepines add to the danger. It can also lead to addiction and misuse."
  ],
  "admin": [
-  "Dosed in micrograms; label syringes clearly",
-  "Give rapid boluses slowly to reduce rigidity"
+  "It is dosed in micrograms, so label the syringes clearly.",
+  "Give bolus doses slowly to reduce rigidity."
  ],
  "monitor": [
-  "Respiratory rate, SpO2 and end-tidal CO2",
-  "Heart rate and blood pressure"
+  "Monitor respiratory rate, SpO2 and end-tidal CO2.",
+  "Check heart rate and blood pressure."
  ],
  "refs": [
   "r4_sufenta",

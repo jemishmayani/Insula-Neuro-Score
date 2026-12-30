@@ -1,5 +1,5 @@
 {
- "summary": "Intermediate-acting benzylisoquinolinium neuromuscular blocker cleared by Hofmann elimination and ester hydrolysis, so its action does not depend on kidney or liver function. It releases histamine at larger or faster doses.",
+ "summary": "Atracurium is an intermediate-acting neuromuscular blocker. Hofmann elimination and ester hydrolysis clear it, so its action does not depend on the kidney or liver. It releases histamine at larger or faster doses.",
  "adult": [
   {
    "for": "Intubation",
@@ -49,61 +49,61 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change; duration does not depend on kidney function",
-  "Laudanosine accumulates more with long infusions in kidney failure"
+  "No dose change is needed, because its duration does not depend on kidney function.",
+  "Laudanosine accumulates more with long infusions in kidney failure."
  ],
  "hepatic": [
-  "No dose change; elimination does not rely on the liver",
-  "Laudanosine levels are higher in liver failure with long infusions"
+  "No dose change is needed, because its elimination does not rely on the liver.",
+  "Laudanosine levels are higher with long infusions in liver failure."
  ],
  "pregnancy": [
-  "Use it only if the benefit justifies the risk",
-  "At caesarean 0.3 mg/kg caused no harm to neonates; small amounts cross the placenta",
-  "Magnesium sulfate may make reversal harder"
+  "Use it only if the benefit justifies the risk.",
+  "At caesarean section 0.3 mg/kg caused no harm to newborns, though small amounts cross the placenta.",
+  "Magnesium sulfate may make reversal harder."
  ],
  "lactation": [
   "It is not known whether it enters milk, so use it with caution"
  ],
- "moa": "Competitive nicotinic antagonist at the motor end plate. It breaks down spontaneously at body pH and temperature (Hofmann elimination) and by ester hydrolysis, producing laudanosine.",
+ "moa": "It competes with acetylcholine at nicotinic receptors on the motor end plate. It breaks down by itself at body pH and temperature (Hofmann elimination) and by ester hydrolysis, which produces laudanosine.",
  "adverse": {
   "common": [
-   "Histamine release: flushing, mild hypotension and tachycardia",
-   "Skin: erythema or wheals along the vein"
+   "Histamine release causes flushing, mild hypotension and tachycardia.",
+   "The skin may redden or wheal along the vein."
   ],
   "serious": [
-   "Respiratory: bronchospasm",
-   "Immune: anaphylaxis",
-   "Residual paralysis",
-   "Long ICU use: residual weakness (class effect)"
+   "Bronchospasm can occur.",
+   "Anaphylaxis can occur.",
+   "Paralysis can remain after surgery.",
+   "Long use in the ICU can leave weakness, as with all these drugs."
   ]
  },
  "interactions": [
-  "Aminoglycosides, polymyxins, lithium, magnesium, procainamide and quinidine: enhanced block",
-  "Volatile anaesthetics: enhanced block",
-  "Chronic phenytoin or carbamazepine: may raise dose needs; monitor with a nerve stimulator"
+  "Aminoglycosides, polymyxins, lithium, magnesium, procainamide and quinidine strengthen the block.",
+  "Volatile anaesthetics strengthen the block.",
+  "Long-term phenytoin or carbamazepine may raise the dose needed. Monitor with a nerve stimulator."
  ],
  "contra": [
-  "Hypersensitivity to atracurium",
-  "Benzyl alcohol hypersensitivity (multiple-dose vials)"
+  "Do not give it after hypersensitivity to atracurium.",
+  "Do not use multiple-dose vials in benzyl alcohol hypersensitivity."
  ],
  "cautions": [
-  "Asthma or history of histamine-related reactions: give slowly",
-  "Myasthenia gravis: profound effect; use small doses",
-  "Burns: resistance",
-  "Hypothermia or acidosis slows Hofmann elimination"
+  "Give it slowly in asthma or after a previous histamine reaction.",
+  "In myasthenia gravis its effect is profound, so use small doses.",
+  "Patients with burns resist it.",
+  "Hypothermia or acidosis slows Hofmann elimination."
  ],
  "boxed": [],
  "admin": [
-  "IV only; never IM; give after loss of consciousness",
-  "Dilute infusions in 0.9% sodium chloride or 5% glucose, not Hartmann's; use within 24 hours",
-  "Do not mix with alkaline drugs such as thiopental",
-  "Store at 2 to 8 C; once at room temperature, use within 14 days",
-  "Multiple-dose vials contain benzyl alcohol: avoid in neonates"
+  "Give it IV only, never IM, and only after the patient has lost consciousness.",
+  "Dilute an infusion in 0.9% sodium chloride or 5% glucose, not Hartmann's, and use it within 24 hours.",
+  "Do not mix it with alkaline drugs such as thiopental.",
+  "Store it at 2 to 8 C. Once at room temperature, use it within 14 days.",
+  "Multiple-dose vials contain benzyl alcohol, so avoid them in neonates."
  ],
  "monitor": [
-  "Train-of-four",
-  "Blood pressure and heart rate after the bolus",
-  "Depth of sedation"
+  "Monitor with train-of-four.",
+  "Check blood pressure and heart rate after the bolus.",
+  "Check the depth of sedation."
  ],
  "refs": [
   "nmb_atr",

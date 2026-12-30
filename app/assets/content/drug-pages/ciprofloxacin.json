@@ -1,5 +1,5 @@
 {
- "summary": "Broad Gram-negative antibiotic that covers Pseudomonas. It can cause seizures and confusion and can worsen myasthenia gravis, so it is a second choice in many neurological patients.",
+ "summary": "Ciprofloxacin is an antibiotic with broad Gram-negative cover, including Pseudomonas. It can cause seizures and confusion and can worsen myasthenia gravis, so it is a second choice in many neurological patients.",
  "adult": [
   {
    "for": "Serious infection, including hospital pneumonia",
@@ -69,61 +69,61 @@
   "CrCl 5 to 29 mL/min: 250 to 500 mg orally every 18 hours, or 200 to 400 mg IV every 18 to 24 hours"
  ],
  "hepatic": [
-  "No change in stable cirrhosis"
+  "No change is needed in stable cirrhosis."
  ],
  "pregnancy": [
-  "Avoid when there is an alternative"
+  "Avoid it when there is an alternative."
  ],
  "lactation": [
-  "Short courses acceptable; watch the infant for diarrhoea"
+  "Short courses are acceptable. Watch the infant for diarrhoea."
  ],
- "moa": "Blocks bacterial DNA gyrase and topoisomerase IV, stopping DNA copying.",
+ "moa": "It blocks bacterial DNA gyrase and topoisomerase IV, which stops DNA copying.",
  "adverse": {
   "common": [
-   "Nausea, diarrhoea",
-   "Headache, dizziness"
+   "Nausea and diarrhoea are common.",
+   "Headache and dizziness may occur."
   ],
   "serious": [
-   "Seizures, confusion, psychosis",
-   "Tendon rupture",
-   "Peripheral neuropathy, which may be permanent",
-   "Myasthenic crisis",
-   "QT prolongation, low blood glucose",
-   "Aortic aneurysm rupture, C. difficile colitis"
+   "Seizures, confusion and psychosis can occur.",
+   "A tendon can rupture.",
+   "Peripheral neuropathy can occur and may be permanent.",
+   "It can bring on a myasthenic crisis.",
+   "The QT interval can lengthen, and blood glucose can fall.",
+   "An aortic aneurysm can rupture, and C. difficile colitis can follow."
   ]
  },
  "interactions": [
-  "Tizanidine: contraindicated (severe hypotension)",
-  "Raises theophylline, clozapine and warfarin effect",
-  "Phenytoin: level can rise or fall, so check",
-  "NSAIDs: more seizures",
-  "Calcium, iron, magnesium, zinc and tube feeds block oral absorption: give 2 hours before or 6 hours after"
+  "It is contraindicated with tizanidine, because it causes severe hypotension.",
+  "It raises theophylline and clozapine, and strengthens warfarin.",
+  "The phenytoin level can rise or fall, so check it.",
+  "NSAIDs add to the risk of seizures.",
+  "Calcium, iron, magnesium, zinc and tube feeds block its absorption, so give it 2 hours before or 6 hours after them."
  ],
  "contra": [
-  "Use with tizanidine",
-  "Hypersensitivity to a quinolone"
+  "Do not give it with tizanidine.",
+  "Do not give it after hypersensitivity to a quinolone."
  ],
  "cautions": [
-  "Myasthenia gravis: avoid",
-  "Epilepsy or a low seizure threshold",
-  "Known aortic aneurysm",
-  "Steroid use or age over 60: tendon rupture"
+  "Avoid it in myasthenia gravis.",
+  "Take care in epilepsy or a low seizure threshold.",
+  "Take care in a known aortic aneurysm.",
+  "Steroid use or age over 60 makes tendon rupture more likely."
  ],
  "boxed": [
-  "Tendinitis and tendon rupture",
-  "Peripheral neuropathy",
-  "Central nervous system effects",
-  "Worsening of myasthenia gravis: avoid if there is a history"
+  "It can cause tendinitis and tendon rupture.",
+  "It can cause peripheral neuropathy.",
+  "It can affect the central nervous system.",
+  "It can worsen myasthenia gravis, so avoid it if there is a history of this."
  ],
  "admin": [
-  "Infuse over 60 minutes into a large vein",
-  "Stop tube feeds around enteral doses"
+  "Infuse it over 60 minutes into a large vein.",
+  "Stop tube feeds around enteral doses."
  ],
  "monitor": [
-  "Mental state and seizures",
-  "Tendon pain or tingling: stop",
-  "ECG with other QT-prolonging drugs",
-  "Kidney function, glucose"
+  "Follow mental state, and watch for seizures.",
+  "Stop it if a tendon hurts or the limbs tingle.",
+  "Check the ECG with other drugs that prolong the QT interval.",
+  "Check kidney function and glucose."
  ],
  "refs": [
   "r6_cipro",

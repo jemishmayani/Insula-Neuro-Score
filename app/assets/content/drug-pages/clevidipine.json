@@ -1,5 +1,5 @@
 {
- "summary": "Ultra-short-acting IV dihydropyridine in a lipid emulsion. It lowers blood pressure within minutes and wears off in 5 to 15 minutes, so it is easy to titrate in stroke and ICH.",
+ "summary": "Clevidipine is an ultra-short-acting IV dihydropyridine in a lipid emulsion. It lowers blood pressure within minutes and wears off in 5 to 15 minutes, so it is easy to titrate in stroke and ICH.",
  "adult": [
   {
    "for": "Acute stroke and ICH blood pressure control",
@@ -31,58 +31,58 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy under 18 years are not established.",
  "renal": [
-  "No adjustment; cleared by blood esterases",
-  "Start at 1 to 2 mg/h"
+  "No adjustment is needed, because blood esterases clear it.",
+  "Start at 1 to 2 mg/h."
  ],
  "hepatic": [
-  "No adjustment; cleared by blood esterases",
-  "Start at 1 to 2 mg/h"
+  "No adjustment is needed, because blood esterases clear it.",
+  "Start at 1 to 2 mg/h."
  ],
  "pregnancy": [
-  "Animal studies show fetal harm and prolonged labour",
-  "Use only if benefit justifies the risk"
+  "Animal studies show fetal harm and prolonged labour.",
+  "Use it only if the benefit justifies the risk."
  ],
  "lactation": [
-  "Unknown whether it enters milk; very short half-life"
+  "It is not known whether it enters milk. Its half-life is very short."
  ],
- "moa": "Blocks L-type calcium channels in arterial smooth muscle, lowering resistance without reducing venous return. Blood and tissue esterases hydrolyse it, giving a terminal half-life of about 15 minutes.",
+ "moa": "It blocks L-type calcium channels in arterial smooth muscle, which lowers resistance without reducing venous return. Esterases in blood and tissue hydrolyse it, so its terminal half-life is about 15 minutes.",
  "adverse": {
   "common": [
-   "Headache, nausea, vomiting",
-   "Cardiovascular: reflex tachycardia, atrial fibrillation (perioperative)"
+   "Headache, nausea and vomiting may occur.",
+   "The heart rate rises by reflex, and atrial fibrillation can occur around surgery."
   ],
   "serious": [
-   "Excessive hypotension",
-   "Worsening heart failure from negative inotropy",
-   "Acute kidney injury (perioperative trials)",
-   "Hypertriglyceridaemia and pancreatitis from the lipid load"
+   "Blood pressure can fall too far.",
+   "It weakens contraction and can worsen heart failure.",
+   "Acute kidney injury occurred in trials around surgery.",
+   "The lipid load can cause high triglycerides and pancreatitis."
   ]
  },
  "interactions": [
-  "Other antihypertensives: additive hypotension",
-  "Propofol and parenteral nutrition lipid: count total lipid",
-  "Beta blockers: not a substitute when stopping them"
+  "Other antihypertensives add to hypotension.",
+  "Count the total lipid when propofol or parenteral nutrition is also given.",
+  "It does not replace a beta blocker that is being stopped."
  ],
  "contra": [
-  "Soy or egg allergy",
-  "Defective lipid metabolism, such as pathological hyperlipidaemia or acute pancreatitis with hyperlipidaemia",
-  "Severe aortic stenosis"
+  "Do not give it in soy or egg allergy.",
+  "Do not give it in defective lipid metabolism, such as pathological hyperlipidaemia or acute pancreatitis with hyperlipidaemia.",
+  "Do not give it in severe aortic stenosis."
  ],
  "cautions": [
-  "Heart failure",
-  "Treat reflex tachycardia by lowering the dose, not with a beta blocker",
-  "Watch for rebound hypertension after long infusions"
+  "Take care in heart failure.",
+  "Treat reflex tachycardia by lowering the dose, not with a beta blocker.",
+  "Watch for rebound hypertension after long infusions."
  ],
  "boxed": [],
  "admin": [
-  "Give undiluted through a dedicated peripheral or central line",
-  "Use strict asepsis; discard an opened vial after 12 hours",
-  "Invert gently before use; do not use if separated"
+  "Give it undiluted through a dedicated peripheral or central line.",
+  "Use strict asepsis, and discard an opened vial after 12 hours.",
+  "Invert it gently before use. Do not use it if it has separated."
  ],
  "monitor": [
-  "Blood pressure every 5 to 15 minutes while titrating",
-  "Heart rate",
-  "Triglycerides with infusions over 24 hours"
+  "Check blood pressure every 5 to 15 minutes while titrating.",
+  "Check heart rate.",
+  "Check triglycerides with infusions over 24 hours."
  ],
  "refs": [
   "r3a_cleviprex",

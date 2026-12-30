@@ -1,5 +1,5 @@
 {
- "summary": "Intrathecal treatment for spinal muscular atrophy, given by lumbar puncture for life. There are now two regimens, low dose and high dose, and their vials are not interchangeable.",
+ "summary": "Nusinersen treats spinal muscular atrophy and is given by lumbar puncture for life. There are now two regimens, low dose and high dose, and their vials are not interchangeable.",
  "adult": [
   {
    "for": "Spinal muscular atrophy, low-dose regimen",
@@ -40,49 +40,49 @@
   }
  ],
  "renal": [
-  "Not studied; test urine protein before each dose"
+  "It has not been studied. Test urine protein before each dose."
  ],
  "hepatic": [
-  "Not studied; not metabolised by CYP enzymes"
+  "It has not been studied. CYP enzymes do not metabolise it."
  ],
  "pregnancy": [
-  "No adequate human data; weigh benefit and risk"
+  "There are no adequate human data. Weigh the benefit against the risk."
  ],
  "lactation": [
-  "Not known whether it passes into milk"
+  "It is not known whether it passes into milk."
  ],
- "moa": "Binds SMN2 messenger RNA and changes its splicing so that more full-length survival motor neuron protein is made.",
+ "moa": "It binds SMN2 messenger RNA and changes its splicing, so that more full-length survival motor neuron protein is made.",
  "adverse": {
   "common": [
-   "Headache, back pain and vomiting after lumbar puncture",
-   "Respiratory infection",
-   "Constipation, fever"
+   "Headache, back pain and vomiting may follow the lumbar puncture.",
+   "Respiratory infection may occur.",
+   "Constipation and fever may occur."
   ],
   "serious": [
-   "Low platelets and bleeding",
-   "Kidney toxicity with proteinuria",
-   "Meningitis or hydrocephalus (reported)"
+   "Platelets can fall, and bleeding can occur.",
+   "The kidney can be injured, with proteinuria.",
+   "Meningitis or hydrocephalus has been reported."
   ]
  },
  "interactions": [
-  "Anticoagulants and antiplatelets: manage as for any lumbar puncture"
+  "Manage anticoagulants and antiplatelets as for any lumbar puncture."
  ],
  "contra": [
-  "No absolute contraindication in the US label; hypersensitivity (UK label)"
+  "The US label lists no absolute contraindication. The UK label lists hypersensitivity."
  ],
  "cautions": [
-  "Infection at the puncture site or raised ICP",
-  "Scoliosis or spinal fusion: may need image guidance",
-  "Ventriculoperitoneal shunt: little evidence"
+  "Take care with infection at the puncture site or raised ICP.",
+  "In scoliosis or spinal fusion image guidance may be needed.",
+  "There is little evidence with a ventriculoperitoneal shunt."
  ],
  "admin": [
-  "Warm to room temperature; no filter needed",
-  "Remove 5 mL of CSF, then inject over 1 to 3 minutes",
-  "Use within 4 hours of drawing up"
+  "Warm it to room temperature. No filter is needed.",
+  "Remove 5 mL of CSF, and then inject it over 1 to 3 minutes.",
+  "Use it within 4 hours of drawing it up."
  ],
  "monitor": [
-  "Platelets, clotting tests and urine protein before every dose",
-  "Motor function scales"
+  "Before every dose check platelets, clotting tests and urine protein.",
+  "Follow motor function scales."
  ],
  "refs": [
   "r7_spinraza"

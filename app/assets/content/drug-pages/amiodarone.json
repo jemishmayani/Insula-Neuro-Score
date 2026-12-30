@@ -1,5 +1,5 @@
 {
- "summary": "Broad-spectrum antiarrhythmic used IV for shock-refractory VF or pulseless VT and for unstable ventricular and atrial tachyarrhythmias. Its very long half-life means effects and interactions persist for weeks.",
+ "summary": "Amiodarone is a broad-spectrum antiarrhythmic. It is given IV for VF or pulseless VT that resists shocks, and for unstable ventricular and atrial tachyarrhythmias. Its half-life is very long, so its effects and interactions last for weeks.",
  "adult": [
   {
    "for": "Cardiac arrest with shock-refractory VF or pulseless VT",
@@ -64,70 +64,70 @@
  ],
  "paeds_note": "Outside arrest, IV use in children is not licensed in the US and is specialist only.",
  "renal": [
-  "No adjustment; kidney disease does not change its kinetics",
-  "Dialysis does not remove it"
+  "No adjustment is needed. Kidney disease does not change its kinetics.",
+  "Dialysis does not remove it."
  ],
  "hepatic": [
-  "There is no set dose change",
-  "Monitor liver enzymes; stop if they rise progressively"
+  "There is no set dose change.",
+  "Monitor liver enzymes, and stop it if they keep rising."
  ],
  "pregnancy": [
-  "Avoid unless the arrhythmia is life-threatening",
-  "Can cause neonatal hypothyroidism, goitre and bradycardia"
+  "Avoid it unless the arrhythmia is life-threatening.",
+  "It can cause hypothyroidism, goitre and bradycardia in the newborn."
  ],
  "lactation": [
-  "Enters milk in significant amounts; do not breastfeed"
+  "It enters milk in significant amounts, so do not breastfeed."
  ],
- "moa": "Mainly blocks potassium channels, prolonging repolarisation and refractoriness in all cardiac tissue. It also blocks sodium and calcium channels and beta receptors, slowing AV conduction.",
+ "moa": "It mainly blocks potassium channels, which prolongs repolarisation and refractoriness in all cardiac tissue. It also blocks sodium and calcium channels and beta receptors, which slows AV conduction.",
  "adverse": {
   "common": [
-   "Cardiovascular: hypotension during infusion (about 16%), bradycardia",
-   "Raised liver enzymes",
-   "Nausea",
-   "Phlebitis with peripheral infusion"
+   "Hypotension occurs during the infusion in about 16%, and bradycardia is common.",
+   "Liver enzymes may rise.",
+   "Nausea may occur.",
+   "An infusion into a peripheral vein can cause phlebitis."
   ],
   "serious": [
-   "AV block and asystole",
-   "QT prolongation and torsades de pointes (under 2%)",
-   "Acute liver injury with fast high-concentration loading",
-   "ARDS and pulmonary toxicity",
-   "Hyper or hypothyroidism",
-   "Optic neuropathy with long-term use"
+   "AV block and asystole can occur.",
+   "QT prolongation and torsades de pointes occur in under 2%.",
+   "Fast loading at a high concentration can cause acute liver injury.",
+   "ARDS and lung toxicity can occur.",
+   "The thyroid can become overactive or underactive.",
+   "Long-term use can cause optic neuropathy."
   ]
  },
  "interactions": [
-  "Warfarin: INR rises; cut the dose by a third to a half",
-  "Digoxin: levels rise; halve the dose",
-  "Simvastatin and atorvastatin at high doses: myopathy",
-  "Sofosbuvir regimens: severe bradycardia",
-  "QT-prolonging drugs (haloperidol, ondansetron, macrolides, quetiapine): torsades",
-  "Beta blockers, verapamil, diltiazem: bradycardia and block",
-  "Ciclosporin and tacrolimus: levels rise"
+  "The INR rises with warfarin, so cut the warfarin dose by a third to a half.",
+  "The digoxin level rises, so halve the digoxin dose.",
+  "High doses of simvastatin and atorvastatin can cause myopathy with it.",
+  "Sofosbuvir regimens can cause severe bradycardia with it.",
+  "Other drugs that prolong the QT interval (haloperidol, ondansetron, macrolides and quetiapine) can cause torsades with it.",
+  "Beta blockers, verapamil and diltiazem add to bradycardia and heart block.",
+  "Ciclosporin and tacrolimus levels rise."
  ],
  "contra": [
-  "Cardiogenic shock",
-  "Marked sinus bradycardia or second or third degree AV block without a pacemaker",
-  "Iodine or amiodarone hypersensitivity",
-  "Thyroid dysfunction (UK, oral and non-emergency use)"
+  "Do not give it in cardiogenic shock.",
+  "Do not give it in marked sinus bradycardia, or in second or third degree AV block without a pacemaker.",
+  "Do not give it after hypersensitivity to iodine or amiodarone.",
+  "The UK label excludes thyroid dysfunction for oral and non-emergency use."
  ],
  "cautions": [
-  "Correct potassium and magnesium first",
-  "More sensitive to inhalational anaesthetics during surgery",
-  "Contains benzyl alcohol and leaches DEHP from PVC"
+  "Correct potassium and magnesium first.",
+  "During surgery patients on it are more sensitive to inhalational anaesthetics.",
+  "The injection contains benzyl alcohol, and leaches DEHP from PVC."
  ],
  "boxed": [],
  "admin": [
-  "Dilute in 5% glucose only",
-  "Concentrations above 2 mg/mL need a central line",
-  "Use a volumetric pump and an in-line filter",
-  "For infusions over 2 hours use glass or polyolefin containers"
+  "Dilute it in 5% glucose only.",
+  "Concentrations above 2 mg/mL need a central line.",
+  "Use a volumetric pump and an in-line filter.",
+  "For infusions over 2 hours use glass or polyolefin containers."
  ],
  "monitor": [
-  "Continuous ECG, blood pressure and QTc during loading",
-  "Liver function at baseline and during treatment",
-  "Thyroid function at baseline",
-  "Chest X-ray if new breathlessness or cough",
-  "INR if on warfarin"
+  "Monitor ECG, blood pressure and QTc continuously during loading.",
+  "Check liver function at baseline and during treatment.",
+  "Check thyroid function at baseline.",
+  "Take a chest X-ray for new breathlessness or cough.",
+  "Check the INR in a patient on warfarin."
  ],
  "refs": [
   "icu_amio_us",

@@ -1,5 +1,5 @@
 {
- "summary": "Weak NMDA antagonist with dopaminergic action, used in Parkinson's disease and levodopa-induced dyskinesia. Also used off-label to speed recovery in disorders of consciousness after traumatic brain injury.",
+ "summary": "Amantadine is a weak NMDA antagonist that also raises dopamine. It treats Parkinson's disease and the dyskinesia caused by levodopa. It is also used off-label to speed recovery in disorders of consciousness after traumatic brain injury.",
  "adult": [
   {
    "for": "Parkinson's disease and dyskinesia",
@@ -72,62 +72,61 @@
   "CrCl under 15 mL/min: contraindicated; not removed by dialysis"
  ],
  "hepatic": [
-  "No specific dose change; use with caution"
+  "There is no specific dose change. Use it with caution."
  ],
  "pregnancy": [
-  "Contraindicated in the UK SmPC, including women trying to conceive"
+  "The UK label lists pregnancy as a contraindication, and also includes women who are trying to conceive."
  ],
  "lactation": [
-  "Passes into milk with reported infant effects; do not breastfeed"
+  "It passes into milk and has affected infants, so do not breastfeed."
  ],
- "moa": "Increases dopamine release and blocks its reuptake, and blocks NMDA glutamate receptors, which explains its benefit in levodopa-induced dyskinesia. It also blocks the influenza A M2 ion channel.",
+ "moa": "It increases dopamine release and blocks its reuptake. It also blocks NMDA glutamate receptors, which explains its benefit in levodopa-induced dyskinesia. In influenza A it blocks the M2 ion channel.",
  "adverse": {
   "common": [
-   "Skin: livedo reticularis",
-   "Cardiovascular: ankle oedema, postural hypotension",
-   "Nervous system: dizziness, insomnia, nightmares",
-   "Anticholinergic-like: dry mouth, constipation"
+   "The skin may show livedo reticularis.",
+   "Ankles may swell, and blood pressure may fall on standing.",
+   "Dizziness, poor sleep and nightmares may occur.",
+   "Dry mouth and constipation may occur."
   ],
   "serious": [
-   "Hallucinations, confusion and psychosis, especially in older people and kidney impairment",
-   "Seizures",
-   "Corneal oedema and blurred vision",
-   "Impulse control disorders",
-   "Suicidal ideation",
-   "Neuroleptic malignant-like syndrome on abrupt withdrawal"
+   "Hallucinations, confusion and psychosis can occur, especially in older people and kidney impairment.",
+   "Seizures can occur.",
+   "The cornea can swell and blur vision.",
+   "Impulse control disorders and suicidal thoughts can occur.",
+   "Stopping it suddenly can cause a syndrome like neuroleptic malignant syndrome."
   ]
  },
  "interactions": [
-  "Anticholinergics and levodopa: more confusion and hallucinations",
-  "Memantine and other NMDA antagonists: CNS toxicity",
-  "Antipsychotics: may worsen psychosis",
-  "Hydrochlorothiazide with triamterene or amiloride: raised amantadine levels",
-  "Alcohol and CNS depressants: additive effects"
+  "Anticholinergics and levodopa add to confusion and hallucinations.",
+  "Memantine and other NMDA antagonists add to toxicity in the CNS.",
+  "Antipsychotics may worsen psychosis.",
+  "Hydrochlorothiazide with triamterene or amiloride raises amantadine levels.",
+  "Alcohol and other CNS depressants add to its effects."
  ],
  "contra": [
-  "Epilepsy or history of convulsions",
-  "History of gastric ulcer",
-  "Severe kidney disease (CrCl under 15 mL/min)",
-  "Pregnancy",
-  "Hypersensitivity"
+  "Do not give it in epilepsy or after previous convulsions.",
+  "Do not give it after a gastric ulcer.",
+  "Do not give it in severe kidney disease (CrCl under 15 mL/min).",
+  "Do not give it in pregnancy.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Older adults and kidney impairment: accumulation",
-  "Untreated angle-closure glaucoma",
-  "Heart failure or peripheral oedema",
-  "Psychiatric history"
+  "It accumulates in older adults and in kidney impairment.",
+  "Take care in untreated angle-closure glaucoma.",
+  "Take care in heart failure or peripheral oedema.",
+  "Take care with a psychiatric history."
  ],
  "boxed": [],
  "admin": [
-  "Give the last dose by mid-afternoon to limit insomnia",
-  "Withdraw gradually, for example halving the dose weekly",
-  "Effect in Parkinson's may wane after months"
+  "Give the last dose by mid-afternoon to limit insomnia.",
+  "Withdraw it gradually, for example by halving the dose each week.",
+  "In Parkinson's disease its effect may fade after some months."
  ],
  "monitor": [
-  "Creatinine clearance for dosing",
-  "Confusion and hallucinations",
-  "Oedema and skin",
-  "Level of consciousness scores when used after TBI"
+  "Check creatinine clearance to set the dose.",
+  "Watch for confusion and hallucinations.",
+  "Look for oedema and skin changes.",
+  "After brain injury score the level of consciousness."
  ],
  "refs": [
   "p3_strawn2007",

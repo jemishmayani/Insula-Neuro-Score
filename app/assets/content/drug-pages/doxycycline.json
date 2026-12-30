@@ -1,5 +1,5 @@
 {
- "summary": "Tetracycline antibiotic and first-line treatment for scrub typhus and other rickettsial infections in India, including meningoencephalitis. Start it on suspicion rather than waiting for test results.",
+ "summary": "Doxycycline is a tetracycline antibiotic and the first-line treatment in India for scrub typhus and other rickettsial infections, including meningoencephalitis. Start it on suspicion. Do not wait for test results.",
  "adult": [
   {
    "for": "Scrub typhus or other rickettsial disease, uncomplicated",
@@ -58,56 +58,56 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "Use with care in liver disease or with other hepatotoxic drugs"
+  "Use it with care in liver disease or with other drugs that harm the liver."
  ],
  "pregnancy": [
-  "DHR-ICMR lists it as contraindicated; use azithromycin instead",
-  "Tetracyclines given after mid-pregnancy can stain the baby's teeth"
+  "DHR-ICMR lists it as contraindicated, so use azithromycin.",
+  "Tetracyclines given after mid-pregnancy can stain the baby's teeth."
  ],
  "lactation": [
-  "Small amounts enter milk; a short course is unlikely to harm the infant, but avoid long courses"
+  "Small amounts enter milk. A short course is unlikely to harm the infant, but avoid long courses."
  ],
- "moa": "Binds the 30S ribosomal subunit and blocks aminoacyl-tRNA attachment, stopping bacterial protein synthesis. It is lipid-soluble and reaches intracellular organisms such as Orientia and Rickettsia.",
+ "moa": "It binds the 30S ribosomal subunit and stops aminoacyl-tRNA attaching, which stops bacterial protein synthesis. It is fat-soluble and reaches organisms inside cells, such as Orientia and Rickettsia.",
  "adverse": {
   "common": [
-   "Gut: nausea, vomiting, epigastric pain",
-   "Oesophagus: irritation if swallowed lying down or with little water",
-   "Skin: photosensitivity, rash"
+   "Nausea, vomiting and upper abdominal pain are common.",
+   "It irritates the oesophagus if swallowed lying down or with little water.",
+   "The skin burns easily in the sun, and a rash may appear."
   ],
   "serious": [
-   "Idiopathic intracranial hypertension: headache, blurred vision, papilloedema",
-   "Oesophageal ulcer",
-   "Severe skin reactions (Stevens-Johnson syndrome, DRESS)",
-   "Clostridioides difficile diarrhoea",
-   "Permanent tooth discolouration with repeated courses before age 8"
+   "Idiopathic intracranial hypertension causes headache, blurred vision and papilloedema.",
+   "The oesophagus can ulcerate.",
+   "Severe skin reactions include Stevens-Johnson syndrome and DRESS.",
+   "Clostridioides difficile diarrhoea can follow.",
+   "Repeated courses before age 8 can discolour teeth permanently."
   ]
  },
  "interactions": [
-  "Antacids, calcium, magnesium, iron, zinc and bismuth: reduce absorption; separate by 2 to 3 hours",
-  "Carbamazepine, phenytoin and barbiturates: shorten its half-life",
-  "Warfarin: effect may rise; check INR",
-  "Isotretinoin and other retinoids: avoid (intracranial hypertension)",
-  "Penicillins: may blunt their bactericidal effect"
+  "Antacids, calcium, magnesium, iron, zinc and bismuth reduce its absorption, so separate them by 2 to 3 hours.",
+  "Carbamazepine, phenytoin and barbiturates shorten its half-life.",
+  "The effect of warfarin may rise, so check the INR.",
+  "Avoid isotretinoin and other retinoids, because of intracranial hypertension.",
+  "It may blunt the killing effect of penicillins."
  ],
  "contra": [
-  "Hypersensitivity to any tetracycline",
-  "Pregnancy (DHR-ICMR)"
+  "Do not give it after hypersensitivity to any tetracycline.",
+  "DHR-ICMR lists pregnancy as a contraindication."
  ],
  "cautions": [
-  "Children under 8 for long or repeated courses",
-  "Sun exposure",
-  "Liver disease"
+  "Take care with long or repeated courses in children under 8.",
+  "Avoid strong sun.",
+  "Take care in liver disease."
  ],
  "boxed": [],
  "admin": [
-  "Swallow with a full glass of water, sitting up, and not at bedtime; food reduces nausea",
-  "IV: infuse slowly, as the product label directs, and protect from light",
-  "Can be crushed and given by nasogastric tube in unconscious patients"
+  "Swallow it with a full glass of water, sitting up, and not at bedtime. Food reduces nausea.",
+  "Infuse the IV form slowly, as the product label directs, and protect it from light.",
+  "In an unconscious patient it can be crushed and given by nasogastric tube."
  ],
  "monitor": [
-  "Fever should settle within about 48 hours; if not, reconsider the diagnosis",
-  "Headache or visual symptoms (intracranial hypertension)",
-  "Liver tests in severe disease"
+  "Fever should settle within about 48 hours. If it does not, reconsider the diagnosis.",
+  "Ask about headache or visual symptoms, which suggest intracranial hypertension.",
+  "Check liver tests in severe disease."
  ],
  "refs": [
   "r3a_icmr_rick",

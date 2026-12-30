@@ -1,5 +1,5 @@
 {
- "summary": "First-line TB drug used to protect the companion drugs from resistance. Its key risk is optic neuropathy, which is hard to detect in unconscious patients with TB meningitis and in young children.",
+ "summary": "Ethambutol is a first-line TB drug that protects the other drugs from resistance. Its main risk is optic neuropathy, which is hard to detect in unconscious patients with TB meningitis and in young children.",
  "adult": [
   {
    "for": "Tuberculosis",
@@ -55,11 +55,11 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Toxicity more likely as it is cleared by the kidney",
+  "The kidney clears it, so toxicity is more likely in impairment.",
   "Creatinine clearance below 30 mL/min or haemodialysis: 15 to 25 mg/kg three times a week, after dialysis (ATS)"
  ],
  "hepatic": [
-  "No dose change; useful in regimens for patients with liver disease"
+  "No dose change is needed. It is useful in regimens for patients with liver disease."
  ],
  "pregnancy": [
   "It is safe in pregnancy"
@@ -67,41 +67,41 @@
  "lactation": [
   "It is compatible with breastfeeding"
  ],
- "moa": "Inhibits mycobacterial arabinosyl transferases, blocking arabinogalactan synthesis in the cell wall. Mainly bacteriostatic; enters CSF only when the meninges are inflamed.",
+ "moa": "It inhibits mycobacterial arabinosyl transferases and so blocks arabinogalactan synthesis in the cell wall. It mainly stops bacilli growing. It enters CSF only when the meninges are inflamed.",
  "adverse": {
   "common": [
-   "Gut: nausea, abdominal pain",
-   "Metabolic: raised uric acid",
-   "Headache, dizziness"
+   "Nausea and abdominal pain may occur.",
+   "Uric acid may rise.",
+   "Headache and dizziness may occur."
   ],
   "serious": [
-   "Optic neuropathy: blurred vision, central scotoma, red-green colour loss; dose and duration related",
-   "Peripheral neuropathy",
-   "Hypersensitivity and rash; thrombocytopenia (rare)"
+   "Optic neuropathy causes blurred vision, a central scotoma and loss of red-green colour vision. It depends on dose and duration.",
+   "Peripheral neuropathy can occur.",
+   "Hypersensitivity and rash can occur. Thrombocytopenia is rare."
   ]
  },
  "interactions": [
-  "Aluminium hydroxide antacids: reduce absorption; separate doses"
+  "Aluminium hydroxide antacids reduce its absorption, so separate the doses."
  ],
  "contra": [
-  "Existing optic neuritis, unless benefit clearly outweighs risk",
-  "Patients who cannot report visual change, unless benefit clearly outweighs risk",
-  "Hypersensitivity"
+  "Do not give it in existing optic neuritis, unless the benefit clearly outweighs the risk.",
+  "Do not give it to a patient who cannot report a change in vision, unless the benefit clearly outweighs the risk.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Kidney impairment",
-  "Young children and unconscious patients",
-  "Diabetic or other existing eye disease"
+  "Take care in kidney impairment.",
+  "Take care in young children and unconscious patients.",
+  "Take care in diabetic or other existing eye disease."
  ],
  "boxed": [],
  "admin": [
-  "Once daily, with food if it upsets the stomach",
-  "Tell patients to stop and report at once if vision changes"
+  "Give it once daily, with food if it upsets the stomach.",
+  "Tell patients to stop it and report at once if their vision changes."
  ],
  "monitor": [
-  "Baseline acuity, colour vision (Ishihara), fields and fundi, each eye separately",
-  "Ask about vision at every visit; repeat testing monthly at higher doses or in kidney impairment",
-  "Kidney function"
+  "At baseline check acuity, colour vision (Ishihara), fields and fundi, one eye at a time.",
+  "Ask about vision at every visit. At higher doses or in kidney impairment repeat the tests every month.",
+  "Check kidney function."
  ],
  "refs": [
   "r3n_ethambutol",

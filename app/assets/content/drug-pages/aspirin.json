@@ -1,5 +1,5 @@
 {
- "summary": "Irreversible COX-1 inhibitor antiplatelet. Given within 24 hours of ischaemic stroke once haemorrhage is excluded, with clopidogrel for 21 days after minor stroke or high-risk TIA, and long term for secondary prevention.",
+ "summary": "Aspirin is an antiplatelet that blocks COX-1 irreversibly. It is given within 24 hours of an ischaemic stroke once haemorrhage is excluded. After a minor stroke or high-risk TIA it is given with clopidogrel for 21 days, and then long term for secondary prevention.",
  "adult": [
   {
    "for": "Acute ischaemic stroke",
@@ -65,63 +65,63 @@
  ],
  "paeds_note": "Avoid under 16 years because of Reye's syndrome, except for specialist indications such as Kawasaki disease or after cardiac surgery.",
  "renal": [
-  "Avoid in severe impairment (GFR under 10 mL/min)",
-  "Low dose is usually acceptable in milder impairment; watch for kidney injury and bleeding"
+  "Avoid it in severe impairment (GFR under 10 mL/min).",
+  "A low dose is usually acceptable in milder impairment. Watch for kidney injury and bleeding."
  ],
  "hepatic": [
-  "Avoid in severe impairment: bleeding risk"
+  "Avoid it in severe impairment, because of the risk of bleeding."
  ],
  "pregnancy": [
-  "Low dose (75 to 150 mg) is used to prevent pre-eclampsia in high-risk pregnancy",
-  "Avoid analgesic doses in the third trimester: ductus closure and bleeding"
+  "A low dose (75 to 150 mg) is used to prevent pre-eclampsia in high-risk pregnancy.",
+  "Avoid analgesic doses in the third trimester, because the ductus can close and bleeding can occur."
  ],
  "lactation": [
-  "Low antiplatelet doses are generally acceptable; avoid regular analgesic doses (theoretical Reye's risk)"
+  "Low antiplatelet doses are generally acceptable. Avoid regular analgesic doses, because of a theoretical risk of Reye's syndrome."
  ],
- "moa": "Acetylates COX-1 in platelets for their 7 to 10 day lifespan, stopping thromboxane A2 production and platelet aggregation. Higher doses also inhibit COX-2, giving analgesic and anti-inflammatory effects.",
+ "moa": "It acetylates COX-1 in platelets for their 7 to 10 day lifespan, which stops thromboxane A2 production and platelet aggregation. Higher doses also inhibit COX-2 and relieve pain and inflammation.",
  "adverse": {
   "common": [
-   "Gut: dyspepsia, nausea, gastric erosions",
-   "Bleeding: bruising, nosebleeds"
+   "Dyspepsia, nausea and gastric erosions are common.",
+   "Bruising and nosebleeds may occur."
   ],
   "serious": [
-   "GI ulceration and major bleeding",
-   "Intracranial haemorrhage",
-   "Bronchospasm and angioedema in aspirin-sensitive asthma",
-   "Salicylate toxicity at high doses: tinnitus, acidosis, confusion",
-   "Reye's syndrome in children"
+   "The gut can ulcerate, and major bleeding can occur.",
+   "Intracranial haemorrhage can occur.",
+   "Bronchospasm and angioedema can occur in aspirin-sensitive asthma.",
+   "High doses can cause salicylate toxicity, with tinnitus, acidosis and confusion.",
+   "Children can develop Reye's syndrome."
   ]
  },
  "interactions": [
-  "Anticoagulants, other antiplatelets, thrombolytics: bleeding",
-  "Ibuprofen and naproxen taken before aspirin can block its antiplatelet effect",
-  "NSAIDs, SSRIs, steroids: GI bleeding",
-  "Methotrexate: toxicity",
-  "High-dose aspirin with acetazolamide: severe acidosis"
+  "Anticoagulants, other antiplatelets and thrombolytics add to bleeding.",
+  "Ibuprofen or naproxen taken before aspirin can block its antiplatelet effect.",
+  "NSAIDs, SSRIs and steroids add to gastrointestinal bleeding.",
+  "It adds to methotrexate toxicity.",
+  "High-dose aspirin with acetazolamide can cause severe acidosis."
  ],
  "contra": [
-  "Active peptic ulcer or bleeding",
-  "Haemophilia and other bleeding disorders",
-  "Aspirin or NSAID hypersensitivity",
-  "Children under 16 except specialist use",
-  "Severe kidney or liver failure"
+  "Do not give it in active peptic ulcer or bleeding.",
+  "Do not give it in haemophilia or another bleeding disorder.",
+  "Do not give it after hypersensitivity to aspirin or an NSAID.",
+  "Do not give it to children under 16 except in specialist use.",
+  "Do not give it in severe kidney or liver failure."
  ],
  "cautions": [
-  "Previous peptic ulcer: add a PPI",
-  "Uncontrolled hypertension: higher bleeding risk",
-  "Elective spine or cranial surgery: weigh stent and stroke risk against bleeding with the treating cardiologist or neurologist",
-  "G6PD deficiency: haemolysis at higher doses"
+  "After a peptic ulcer add a PPI.",
+  "Uncontrolled hypertension raises the risk of bleeding.",
+  "Before elective spine or cranial surgery, weigh the risk to a stent or of stroke against bleeding, together with the treating cardiologist or neurologist.",
+  "In G6PD deficiency higher doses can cause haemolysis."
  ],
  "boxed": [],
  "admin": [
-  "Give with or after food",
-  "Dispersible tablets can go by nasogastric tube; rectal 300 mg if swallowing is unsafe",
-  "Enteric-coated tablets: do not crush"
+  "Give it with or after food.",
+  "Dispersible tablets can go by nasogastric tube. Give 300 mg rectally if swallowing is unsafe.",
+  "Do not crush enteric-coated tablets."
  ],
  "monitor": [
-  "Signs of bleeding and haemoglobin",
-  "GI symptoms",
-  "Kidney function with other nephrotoxins"
+  "Look for signs of bleeding, and check haemoglobin.",
+  "Ask about stomach symptoms.",
+  "Check kidney function when other nephrotoxic drugs are used."
  ],
  "refs": [
   "opd_nice_stroke",

@@ -45,20 +45,20 @@
  "paeds": [],
  "paeds_note": "Children need specialist dosing; infants need higher mg/kg doses and frequent INR checks. Doses follow paediatric haematology protocols.",
  "renal": [
-  "No dose change, but INR is less stable in kidney disease: check more often",
-  "Excess anticoagulation can cause acute kidney injury"
+  "No dose change is needed, but the INR is less stable in kidney disease, so check it more often.",
+  "Too much anticoagulation can cause acute kidney injury."
  ],
  "hepatic": [
-  "Liver disease raises sensitivity: start low and check INR often"
+  "Liver disease raises sensitivity to it, so start low and check the INR often."
  ],
  "pregnancy": [
-  "Contraindicated except in women with mechanical heart valves at high thrombotic risk (embryopathy, fetal bleeding)",
-  "Switch to LMWH where possible"
+  "It is contraindicated, except in women with mechanical heart valves at high risk of thrombosis. It can cause embryopathy and fetal bleeding.",
+  "Change to LMWH where possible."
  ],
  "lactation": [
-  "Not found in breast milk in useful amounts; compatible with breastfeeding, watch the infant for bruising"
+  "Little is found in breast milk, so it is compatible with breastfeeding. Watch the infant for bruising."
  ],
- "moa": "Blocks vitamin K epoxide reductase, so the liver makes inactive factors II, VII, IX and X and proteins C and S. Full effect takes several days as existing factors clear.",
+ "moa": "It blocks vitamin K epoxide reductase, so the liver makes inactive factors II, VII, IX and X and proteins C and S. Its full effect takes several days, while the existing factors clear.",
  "adverse": {
   "common": [
    "Minor bleeding, bruises and nosebleeds are common.",
@@ -92,7 +92,7 @@
   "In protein C or S deficiency start it with heparin, to avoid necrosis of the skin."
  ],
  "boxed": [
-  "Can cause major or fatal bleeding; regular INR monitoring is needed"
+  "It can cause major or fatal bleeding, so the INR must be monitored regularly."
  ],
  "admin": [
   "Take it at the same time each day and keep the diet steady.",

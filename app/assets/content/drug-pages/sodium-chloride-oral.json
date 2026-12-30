@@ -1,5 +1,5 @@
 {
- "summary": "Oral salt tablets used to replace sodium in salt depletion and to support serum sodium in SIADH (with fluid restriction or loop diuretic) and cerebral salt wasting (with fluids or fludrocortisone).",
+ "summary": "Oral salt tablets replace sodium in salt depletion. They also support serum sodium in SIADH, with fluid restriction or a loop diuretic, and in cerebral salt wasting, with fluids or fludrocortisone.",
  "adult": [
   {
    "for": "Sodium chloride deficiency and salt wasting",
@@ -29,55 +29,55 @@
  "paeds": [],
  "paeds_note": "No paediatric dose in the cited SmPC; doses are weight-based by specialist and unit protocol.",
  "renal": [
-  "Use with care; sodium and fluid retention in kidney failure"
+  "Use them with care, because kidney failure retains sodium and fluid."
  ],
  "hepatic": [
-  "Avoid in cirrhosis with ascites unless there is clear salt depletion"
+  "Avoid them in cirrhosis with ascites, unless salt depletion is clear."
  ],
  "pregnancy": [
-  "No specific risk when replacing a deficit"
+  "There is no specific risk when they replace a deficit."
  ],
  "lactation": [
   "It is compatible with breastfeeding"
  ],
- "moa": "Adds solute and sodium. In SIADH the extra solute raises urine output of free water; in salt wasting it replaces sodium lost in urine.",
+ "moa": "They add solute and sodium. In SIADH the extra solute makes the kidney pass more free water. In salt wasting they replace the sodium lost in urine.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea, vomiting, abdominal cramps",
-   "Thirst",
-   "Ankle swelling"
+   "Nausea, vomiting and abdominal cramps may occur.",
+   "Patients feel thirsty.",
+   "Ankles may swell."
   ],
   "serious": [
-   "Fluid overload and pulmonary oedema in heart or kidney failure",
-   "Hypernatraemia",
-   "Overcorrection of chronic hyponatraemia with osmotic demyelination"
+   "Fluid overload and pulmonary oedema can occur in heart or kidney failure.",
+   "Sodium can rise too high.",
+   "Correcting chronic hyponatraemia too fast can cause osmotic demyelination."
   ]
  },
  "interactions": [
-  "Lithium: high salt intake lowers lithium levels",
-  "Corticosteroids and fludrocortisone: added sodium and fluid retention",
-  "Loop diuretics: used together in SIADH to increase free water loss"
+  "A high salt intake lowers the lithium level.",
+  "Corticosteroids and fludrocortisone add to sodium and fluid retention.",
+  "Loop diuretics are used with them in SIADH to increase the loss of free water."
  ],
  "contra": [
-  "Oedema, heart failure or other states where sodium retention is harmful",
-  "Primary or secondary aldosteronism",
-  "Hypernatraemia"
+  "Do not give them in oedema, heart failure or any state where sodium retention is harmful.",
+  "Do not give them in primary or secondary aldosteronism.",
+  "Do not give them in hypernatraemia."
  ],
  "cautions": [
-  "Hypertension",
-  "Distinguish SIADH from cerebral salt wasting before choosing fluid restriction",
-  "Keep within correction limits"
+  "Take care in hypertension.",
+  "Tell SIADH from cerebral salt wasting before you restrict fluid.",
+  "Keep within the limits for correcting sodium."
  ],
  "boxed": [],
  "admin": [
-  "Swallow slow-release tablets whole with about 70 mL water each",
-  "Indian plain salt tablets and capsules vary in strength: calculate mmol of sodium per tablet (1 g sodium chloride is about 17 mmol)",
-  "Spread doses through the day with meals"
+  "Swallow slow-release tablets whole, each with about 70 mL of water.",
+  "Indian plain salt tablets and capsules vary in strength. Work out the mmol of sodium in each tablet (1 g of sodium chloride is about 17 mmol).",
+  "Spread doses through the day with meals."
  ],
  "monitor": [
-  "Serum sodium daily in hospital, more often early",
-  "Fluid balance, weight and blood pressure",
-  "Watch for oedema"
+  "Check serum sodium every day in hospital, and more often early on.",
+  "Follow fluid balance, weight and blood pressure.",
+  "Look for oedema."
  ],
  "refs": [
   "el_slow_na",

@@ -1,5 +1,5 @@
 {
- "summary": "Long-acting antidepressant, also used for obsessive-compulsive disorder, bulimia and panic. Large trials found that routine use after stroke does not improve disability.",
+ "summary": "Fluoxetine is a long-acting antidepressant that also treats obsessive-compulsive disorder, bulimia and panic. Large trials found that routine use after stroke does not reduce disability.",
  "adult": [
   {
    "for": "Depression",
@@ -72,61 +72,61 @@
   }
  ],
  "renal": [
-  "No routine change"
+  "No routine change is needed."
  ],
  "hepatic": [
-  "Lower or less frequent doses"
+  "Give lower or less frequent doses."
  ],
  "pregnancy": [
-  "Weigh risk and benefit; late use is linked to newborn adaptation problems and rare pulmonary hypertension"
+  "Weigh the risk against the benefit. Late use is linked to adaptation problems and rare pulmonary hypertension in the newborn."
  ],
  "lactation": [
-  "Highest milk transfer of the SSRIs; another is usually preferred"
+  "More of it passes into milk than of any other SSRI, so another is usually preferred."
  ],
- "moa": "Blocks the serotonin transporter, raising serotonin at the synapse.",
+ "moa": "It blocks the serotonin transporter, which raises serotonin at the synapse.",
  "adverse": {
   "common": [
-   "Nausea, diarrhoea",
-   "Insomnia, anxiety",
-   "Headache, sexual dysfunction"
+   "Nausea and diarrhoea are common.",
+   "Poor sleep and anxiety may occur.",
+   "Headache and sexual dysfunction may occur."
   ],
   "serious": [
-   "Suicidal thoughts in young people",
-   "Serotonin syndrome",
-   "Hyponatraemia, mostly in older people",
-   "Bleeding, including gastrointestinal",
-   "Seizures, mania, QT prolongation",
-   "Fractures (more in stroke trials)"
+   "Young people can have suicidal thoughts.",
+   "Serotonin syndrome can occur.",
+   "Sodium can fall, mostly in older people.",
+   "Bleeding can occur, including gastrointestinal.",
+   "Seizures, mania and QT prolongation can occur.",
+   "Fractures can occur, and were more frequent in the stroke trials."
   ]
  },
  "interactions": [
-  "MAO inhibitors, linezolid and methylene blue: serotonin syndrome. Wait 5 weeks after stopping fluoxetine before an MAO inhibitor",
-  "Raises phenytoin, carbamazepine and tricyclic levels",
-  "Triptans, tramadol, pethidine, fentanyl, lithium: serotonin syndrome risk",
-  "Antiplatelets, NSAIDs and anticoagulants: bleeding",
-  "Pimozide and thioridazine: contraindicated"
+  "MAO inhibitors, linezolid and methylene blue cause serotonin syndrome. After stopping fluoxetine wait 5 weeks before an MAO inhibitor.",
+  "It raises phenytoin, carbamazepine and tricyclic levels.",
+  "Triptans, tramadol, pethidine, fentanyl and lithium can cause serotonin syndrome with it.",
+  "Antiplatelets, NSAIDs and anticoagulants add to bleeding.",
+  "Pimozide and thioridazine are contraindicated."
  ],
  "contra": [
-  "Use with an MAO inhibitor, or within 14 days of stopping one",
-  "Use with pimozide or thioridazine",
-  "Hypersensitivity"
+  "Do not give it with an MAO inhibitor or within 14 days of stopping one.",
+  "Do not give it with pimozide or thioridazine.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Epilepsy",
-  "Recent intracranial bleeding",
-  "Bipolar disorder"
+  "Take care in epilepsy.",
+  "Take care after recent intracranial bleeding.",
+  "Take care in bipolar disorder."
  ],
  "boxed": [
-  "Suicidal thoughts and behaviour rise in children, adolescents and young adults: monitor closely"
+  "Suicidal thoughts and behaviour rise in children, adolescents and young adults, so monitor them closely."
  ],
  "admin": [
-  "Give in the morning",
-  "Effects last for weeks after stopping: remember this before surgery or a new serotonergic drug"
+  "Give it in the morning.",
+  "Its effects last for weeks after stopping. Remember this before surgery or a new serotonergic drug."
  ],
  "monitor": [
-  "Mood and suicidal thoughts, especially in the first weeks",
-  "Sodium in older people",
-  "Seizure control"
+  "Ask about mood and suicidal thoughts, especially in the first weeks.",
+  "In older people check sodium.",
+  "Follow seizure control."
  ],
  "refs": [
   "r6_fluoxetine",

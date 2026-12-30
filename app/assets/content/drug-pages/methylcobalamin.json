@@ -1,5 +1,5 @@
 {
- "summary": "Coenzyme form of vitamin B12 (mecobalamin), licensed in Japan and widely used in India for peripheral neuropathy. Evidence for pain relief is weak; it treats B12 deficiency like other B12 forms.",
+ "summary": "Methylcobalamin (mecobalamin) is a coenzyme form of vitamin B12. It is licensed in Japan and widely used in India for peripheral neuropathy, but evidence that it relieves pain is weak. It treats B12 deficiency like other forms of B12.",
  "adult": [
   {
    "for": "Peripheral neuropathy (Japanese label)",
@@ -47,47 +47,47 @@
  "paeds": [],
  "paeds_note": "No established paediatric dose for neuropathy. For B12 deficiency in children, follow standard paediatric B12 replacement.",
  "renal": [
-  "No dose change for usual doses"
+  "No dose change is needed at usual doses."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "No harm reported at approved doses"
+  "No harm has been reported at approved doses."
  ],
  "lactation": [
-  "Vitamin B12 passes into milk normally; usual doses are compatible"
+  "Vitamin B12 passes into milk normally, and usual doses are compatible."
  ],
- "moa": "Acts as a cofactor for methionine synthase, supporting methylation, myelin and nerve repair. Animal work suggests it helps axonal regeneration; human benefit for neuropathic pain is unproven.",
+ "moa": "It is a cofactor for methionine synthase, which supports methylation, myelin and nerve repair. Animal work suggests that it helps axons regrow. Its benefit for neuropathic pain in people is unproven.",
  "adverse": {
   "common": [
-   "Gut: anorexia, nausea, diarrhoea (uncommon)",
-   "Skin: rash",
-   "Injection: pain or hardness at the site, headache, sweating, hot feeling"
+   "Poor appetite, nausea and diarrhoea are uncommon.",
+   "A rash may appear.",
+   "An injection may cause pain or hardness at the site, headache, sweating or a hot feeling."
   ],
   "serious": [
-   "Anaphylactoid reactions after injection: fall in blood pressure, breathlessness"
+   "After an injection an anaphylactoid reaction can cause a fall in blood pressure and breathlessness."
   ]
  },
  "interactions": [
-  "No important interactions listed in the labels"
+  "The labels list no important interactions."
  ],
  "contra": [
-  "Hypersensitivity to any vitamin B12 product (injection also to mannitol)"
+  "Do not give it after hypersensitivity to any vitamin B12 product. Do not give the injection after hypersensitivity to mannitol."
  ],
  "cautions": [
-  "Do not let it replace an evidence-based neuropathic drug or a search for the cause",
-  "Confirmed B12 deficiency needs a cause (pernicious anaemia, metformin, diet) and standard replacement",
-  "Indian fixed-dose combinations with pregabalin: check each component"
+  "Do not let it replace a neuropathic drug with good evidence or a search for the cause.",
+  "If B12 deficiency is confirmed, find the cause (pernicious anaemia, metformin, diet) and give standard replacement.",
+  "Indian fixed-dose combinations may contain pregabalin, so check each component."
  ],
  "boxed": [],
  "admin": [
-  "Injection breaks down in light: use promptly after opening and protect from light",
-  "IM: rotate sites and avoid nerve-rich areas"
+  "Light breaks down the injection. Use it promptly after opening and protect it from light.",
+  "For IM use rotate sites and avoid areas rich in nerves."
  ],
  "monitor": [
-  "Symptom response; stop if no benefit",
-  "Serum B12, blood count and MMA or homocysteine when treating deficiency"
+  "Follow symptoms, and stop it if there is no benefit.",
+  "When treating deficiency check serum B12, the blood count and MMA or homocysteine."
  ],
  "refs": [
   "pn_mecobal_jp",

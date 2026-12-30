@@ -1,5 +1,5 @@
 {
- "summary": "Carbapenem for severe resistant infection outside the brain. It causes seizures more often than meropenem and is not licensed for meningitis, so meropenem is preferred in neurosurgical patients.",
+ "summary": "Imipenem-cilastatin is a carbapenem for severe resistant infection outside the brain. It causes seizures more often than meropenem and is not licensed for meningitis, so meropenem is preferred in neurosurgical patients.",
  "adult": [
   {
    "for": "Severe infection, normal kidney function (dose as imipenem)",
@@ -42,48 +42,48 @@
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Human data are limited. Use when the benefit outweighs the risk"
+  "Human data are limited, so use it when the benefit outweighs the risk."
  ],
  "lactation": [
-  "Data are too few to judge"
+  "Data are too few to judge."
  ],
  "moa": "Imipenem blocks cell wall synthesis and resists most beta-lactamases. Cilastatin stops the kidney from breaking it down.",
  "adverse": {
   "common": [
-   "Phlebitis",
-   "Nausea, vomiting and diarrhoea",
-   "Rash"
+   "Phlebitis may occur.",
+   "Nausea, vomiting and diarrhoea may occur.",
+   "A rash may appear."
   ],
   "serious": [
-   "Seizures",
-   "Anaphylaxis",
-   "Clostridioides difficile colitis",
-   "Hepatitis",
-   "Low blood counts"
+   "Seizures can occur.",
+   "Anaphylaxis can occur.",
+   "Clostridioides difficile colitis can follow.",
+   "Hepatitis can occur.",
+   "Blood counts can fall."
   ]
  },
  "interactions": [
-  "Valproate: the level falls within a day or two and seizures can return. Avoid the combination",
-  "Ganciclovir: seizures have been reported",
-  "Probenecid: raises imipenem levels"
+  "The valproate level falls within a day or two and seizures can return, so avoid the combination.",
+  "Seizures have been reported with ganciclovir.",
+  "Probenecid raises its level."
  ],
  "contra": [
-  "Allergy to imipenem or cilastatin",
-  "Previous anaphylaxis to a beta-lactam"
+  "Do not give it in allergy to imipenem or cilastatin.",
+  "Do not give it after anaphylaxis to a beta-lactam."
  ],
  "cautions": [
-  "Brain lesion, previous seizures or kidney impairment: the risk of seizures is higher"
+  "Seizures are more likely with a brain lesion, previous seizures or kidney impairment."
  ],
  "admin": [
-  "Up to 500 mg: infuse over 20 to 30 minutes",
-  "Over 500 mg: infuse over 40 to 60 minutes",
-  "Slow the infusion if the patient feels sick",
-  "Never inject it directly"
+  "Infuse a dose of up to 500 mg over 20 to 30 minutes.",
+  "Infuse a dose of over 500 mg over 40 to 60 minutes.",
+  "Slow the infusion if the patient feels sick.",
+  "Never inject it directly."
  ],
  "monitor": [
-  "Seizures",
-  "Creatinine, with a dose change as soon as it rises",
-  "Liver tests and blood count in long courses"
+  "Watch for seizures.",
+  "Check creatinine, and change the dose as soon as it rises.",
+  "Check liver tests and the blood count in long courses."
  ],
  "refs": [
   "r9_imipenem"

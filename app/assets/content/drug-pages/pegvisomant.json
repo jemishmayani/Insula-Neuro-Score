@@ -1,5 +1,5 @@
 {
- "summary": "Growth hormone receptor antagonist given by daily subcutaneous injection for acromegaly. Used after non-curative pituitary surgery or when a somatostatin analogue does not control IGF-1.",
+ "summary": "Pegvisomant is a growth hormone receptor antagonist given as a daily SC injection for acromegaly. It is used when pituitary surgery did not cure the disease or a somatostatin analogue does not control IGF-1.",
  "adult": [
   {
    "for": "Acromegaly",
@@ -19,60 +19,60 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy in children are not established; specialist use only.",
  "renal": [
-  "Not studied in kidney impairment; no dose guidance in the label"
+  "It has not been studied in kidney impairment, and the label gives no dose guidance."
  ],
  "hepatic": [
-  "Not studied; check liver tests before starting",
-  "Baseline ALT or AST above 3 times normal: find the cause before starting",
-  "On treatment, 3 to under 5 times normal: may continue with weekly tests; 5 times or more, or 3 times with raised bilirubin: stop"
+  "It has not been studied. Check liver tests before starting.",
+  "If baseline ALT or AST is above 3 times normal, find the cause before starting.",
+  "On treatment, at 3 to under 5 times normal it may continue with weekly tests. Stop it at 5 times or more, or at 3 times with raised bilirubin."
  ],
  "pregnancy": [
-  "Human data are too few to judge risk; fetotoxic in rabbits at high doses",
-  "Fertility may return as IGF-1 falls: advise contraception"
+  "Human data are too few to judge the risk. High doses were toxic to the fetus in rabbits.",
+  "Fertility may return as IGF-1 falls, so advise contraception."
  ],
  "lactation": [
-  "Not detected in milk in one case report; infant effects unknown"
+  "In one case report it was not detected in milk. Its effects on the infant are unknown."
  ],
- "moa": "Modified GH molecule that binds the GH receptor but blocks the receptor dimerisation needed for signalling, so IGF-1 falls. It does not act on the tumour, and measured GH rises.",
+ "moa": "It is a modified GH molecule that binds the GH receptor but stops the two halves pairing, which signalling needs. IGF-1 therefore falls. It does not act on the tumour, and measured GH rises.",
  "adverse": {
   "common": [
-   "Local: injection-site reactions and lipohypertrophy",
-   "Gastrointestinal: nausea, diarrhoea",
-   "General: flu-like symptoms, infection, pain",
-   "Liver: raised transaminases"
+   "The injection site may react, and fat may build up there.",
+   "Nausea and diarrhoea may occur.",
+   "Flu-like symptoms, infection and pain may occur.",
+   "Transaminases may rise."
   ],
   "serious": [
-   "Liver injury, rarely with transaminases above 20 times normal and jaundice",
-   "Hypoglycaemia in treated diabetes as glucose tolerance improves",
-   "Growth of the GH-secreting adenoma (uncommon)",
-   "Systemic hypersensitivity reactions"
+   "The liver can be injured, rarely with transaminases above 20 times normal and jaundice.",
+   "In treated diabetes blood glucose can fall too low as glucose tolerance improves.",
+   "Growth of the GH-secreting adenoma is uncommon.",
+   "Systemic hypersensitivity reactions can occur."
   ]
  },
  "interactions": [
-  "Insulin and oral hypoglycaemics: may need dose reduction",
-  "Opioids: patients often need higher pegvisomant doses",
-  "GH assays: pegvisomant cross-reacts, so GH reads falsely high; dose by IGF-1 only"
+  "Insulin and oral hypoglycaemic drugs may need lower doses.",
+  "Patients on opioids often need higher doses of it.",
+  "It cross-reacts in GH assays, so GH reads falsely high. Set the dose by IGF-1 only."
  ],
  "contra": [
-  "Hypersensitivity to pegvisomant or excipients"
+  "Do not give it after hypersensitivity to pegvisomant or its excipients."
  ],
  "cautions": [
-  "Existing liver disease",
-  "Diabetes on insulin or sulfonylureas",
-  "Large tumours near the optic chiasm: watch tumour size",
-  "Expensive and not always stocked in India: secure supply before starting"
+  "Take care in existing liver disease.",
+  "Take care in diabetes treated with insulin or sulfonylureas.",
+  "If a large tumour lies near the optic chiasm, watch its size.",
+  "It is expensive and not always stocked in India, so secure a supply before starting."
  ],
  "boxed": [],
  "admin": [
-  "Reconstitute only with the supplied diluent; swirl gently, do not shake",
-  "Inject SC at once into upper arm, thigh, abdomen or buttock",
-  "Rotate sites every day to prevent lipohypertrophy"
+  "Reconstitute it only with the supplied diluent. Swirl it gently and do not shake it.",
+  "Inject it SC at once into the upper arm, thigh, abdomen or buttock.",
+  "Rotate sites every day to stop fat building up."
  ],
  "monitor": [
-  "IGF-1 every 4 to 6 weeks while titrating",
-  "Liver tests monthly for 6 months, quarterly for the next 6 months, then twice yearly",
-  "Pituitary MRI at intervals",
-  "Glucose in diabetes"
+  "While titrating check IGF-1 every 4 to 6 weeks.",
+  "Check liver tests every month for 6 months, every 3 months for the next 6 months, and then twice a year.",
+  "Do a pituitary MRI at intervals.",
+  "Check glucose in diabetes."
  ],
  "refs": [
   "ne_somavert_pi",

@@ -1,5 +1,5 @@
 {
- "summary": "Bactericidal rifamycin, core to all first-line TB regimens including tuberculous meningitis. A strong enzyme inducer: check every co-prescribed drug, including antiseizure medicines, steroids, nimodipine and anticoagulants.",
+ "summary": "Rifampicin kills TB bacilli and is the core of every first-line TB regimen, including for tuberculous meningitis. It is a strong enzyme inducer, so check every other drug the patient takes, including antiseizure medicines, steroids, nimodipine and anticoagulants.",
  "adult": [
   {
    "for": "Tuberculosis, including tuberculous meningitis",
@@ -91,63 +91,63 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "Contraindicated in jaundice",
-  "In other liver impairment do not exceed 8 mg/kg a day and check liver tests often"
+  "It is contraindicated in jaundice.",
+  "In other liver impairment give no more than 8 mg/kg a day, and check liver tests often."
  ],
  "pregnancy": [
-  "Use as part of standard TB treatment",
-  "If given in the last weeks, give vitamin K to mother and newborn to prevent bleeding"
+  "Use it as part of standard TB treatment.",
+  "If it is given in the last weeks, give vitamin K to the mother and newborn to prevent bleeding."
  ],
  "lactation": [
-  "Small amounts enter milk; compatible with breastfeeding"
+  "Small amounts enter milk, and it is compatible with breastfeeding."
  ],
- "moa": "Blocks the beta subunit of bacterial DNA-dependent RNA polymerase, stopping transcription. It kills both active and semi-dormant bacilli. It strongly induces CYP3A4, other CYP enzymes, UGT and P-glycoprotein.",
+ "moa": "It blocks the beta subunit of bacterial DNA-dependent RNA polymerase, which stops transcription. It kills both active and semi-dormant bacilli. It strongly induces CYP3A4, other CYP enzymes, UGT and P-glycoprotein.",
  "adverse": {
   "common": [
-   "Orange-red urine, sweat, tears and sputum; stains soft contact lenses",
-   "Gut: nausea, anorexia, abdominal pain",
-   "Skin: flushing, itch, rash",
-   "Liver: transient rise in bilirubin or enzymes"
+   "Urine, sweat, tears and sputum turn orange-red, and soft contact lenses stain.",
+   "Nausea, poor appetite and abdominal pain may occur.",
+   "Flushing, itching and rash may occur.",
+   "Bilirubin or liver enzymes may rise for a time."
   ],
   "serious": [
-   "Hepatitis, including fatal cases",
-   "Thrombocytopenia and purpura, mainly with intermittent dosing",
-   "Flu-like syndrome, haemolysis, kidney injury or anaphylaxis with intermittent dosing",
-   "Severe skin reactions (DRESS, Stevens-Johnson syndrome, TEN)",
-   "Thrombotic microangiopathy; vitamin K-dependent bleeding"
+   "Hepatitis can occur and has been fatal.",
+   "Thrombocytopenia and purpura can occur, mainly with intermittent dosing.",
+   "Intermittent dosing can also cause a flu-like syndrome, haemolysis, kidney injury or anaphylaxis.",
+   "Severe skin reactions include DRESS, Stevens-Johnson syndrome and TEN.",
+   "Thrombotic microangiopathy, and bleeding from low vitamin K, can occur."
   ]
  },
  "interactions": [
-  "Phenytoin, carbamazepine, lamotrigine, valproate: levels fall",
-  "Dexamethasone and prednisolone: levels fall; consider higher steroid doses in TBM",
-  "Nimodipine: levels fall sharply; avoid together",
-  "Warfarin and direct oral anticoagulants: effect lost; avoid DOACs",
-  "Hormonal contraceptives: failure; use non-hormonal methods",
-  "Ciclosporin, tacrolimus, azoles, methadone: levels fall",
-  "Many antiretrovirals: reduced or contraindicated",
-  "Isoniazid and pyrazinamide: more liver injury"
+  "Phenytoin, carbamazepine, lamotrigine and valproate levels fall.",
+  "Dexamethasone and prednisolone levels fall, so consider higher steroid doses in TBM.",
+  "The nimodipine level falls sharply, so avoid them together.",
+  "Warfarin and direct oral anticoagulants lose their effect. Avoid DOACs.",
+  "Hormonal contraceptives fail, so use non-hormonal methods.",
+  "Ciclosporin, tacrolimus, azole and methadone levels fall.",
+  "Many antiretrovirals are weakened or contraindicated.",
+  "Isoniazid and pyrazinamide add to liver injury."
  ],
  "contra": [
-  "Jaundice",
-  "Hypersensitivity to rifamycins",
-  "Saquinavir with ritonavir, and several antivirals listed in the SmPC"
+  "Do not give it in jaundice.",
+  "Do not give it after hypersensitivity to a rifamycin.",
+  "Do not give it with saquinavir and ritonavir, or with the other antivirals that the label lists."
  ],
  "cautions": [
-  "Liver disease, alcohol misuse, older age",
-  "Paradoxical worsening of TBM (new tuberculomas, hydrocephalus) early on is not drug failure",
-  "Enzyme induction lasts about 2 weeks after stopping"
+  "Take care in liver disease, alcohol misuse and older age.",
+  "Early in treatment TBM can worsen paradoxically, with new tuberculomas or hydrocephalus. This is not drug failure.",
+  "Enzyme induction lasts about 2 weeks after stopping."
  ],
  "boxed": [],
  "admin": [
-  "Empty stomach, at least 30 minutes before or 2 hours after food",
-  "Give antacids at least 1 hour after the dose",
-  "Warn about orange body fluids"
+  "Give it on an empty stomach, at least 30 minutes before or 2 hours after food.",
+  "Give antacids at least 1 hour after the dose.",
+  "Warn the patient about orange body fluids."
  ],
  "monitor": [
-  "Liver tests at baseline and with symptoms",
-  "Full blood count",
-  "Review all medicines for interactions at every new prescription",
-  "Antiseizure medicine levels"
+  "Check liver tests at baseline and when symptoms appear.",
+  "Check the full blood count.",
+  "At every new prescription review all medicines for interactions.",
+  "Check antiseizure medicine levels."
  ],
  "refs": [
   "r3n_rifadin",

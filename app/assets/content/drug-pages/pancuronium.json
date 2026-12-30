@@ -1,5 +1,5 @@
 {
- "summary": "Long-acting muscle relaxant that raises heart rate and blood pressure. Mostly replaced by rocuronium and cisatracurium in neurosurgery, but still in use and often asked about in exams.",
+ "summary": "Pancuronium is a long-acting muscle relaxant that raises heart rate and blood pressure. Rocuronium and cisatracurium have mostly replaced it in neurosurgery, but it is still in use and is often asked about in exams.",
  "adult": [
   {
    "for": "Muscle relaxation during anaesthesia",
@@ -41,53 +41,53 @@
   }
  ],
  "renal": [
-  "Lasts much longer; avoid or use smaller doses"
+  "It lasts much longer, so avoid it or use smaller doses."
  ],
  "hepatic": [
-  "May need a larger first dose, with a slower recovery"
+  "A larger first dose may be needed, and recovery is slower."
  ],
  "pregnancy": [
-  "Crosses the placenta a little; magnesium prolongs the block"
+  "It crosses the placenta a little. Magnesium prolongs the block."
  ],
  "lactation": [
-  "Unlikely to matter after a single dose"
+  "It is unlikely to matter after a single dose."
  ],
- "moa": "Competes with acetylcholine at the muscle endplate. It also blocks cardiac muscarinic receptors, which causes the fast pulse.",
+ "moa": "It competes with acetylcholine at the muscle endplate. It also blocks cardiac muscarinic receptors, which causes the fast pulse.",
  "adverse": {
   "common": [
-   "Fast pulse, raised blood pressure",
-   "Salivation"
+   "The pulse and blood pressure rise.",
+   "Saliva may increase."
   ],
   "serious": [
-   "Residual paralysis and breathing failure",
-   "Lasting weakness after long ICU use, more so with steroids",
-   "Anaphylaxis"
+   "Paralysis can remain and breathing can fail.",
+   "Weakness can last after long use in the ICU, more so with steroids.",
+   "Anaphylaxis can occur."
   ]
  },
  "interactions": [
-  "Volatile anaesthetics, aminoglycosides, magnesium and lithium: longer block",
-  "Long-term phenytoin or carbamazepine: shorter block, larger doses",
-  "Tricyclics with halothane: arrhythmias"
+  "Volatile anaesthetics, aminoglycosides, magnesium and lithium prolong the block.",
+  "Long-term phenytoin or carbamazepine shortens the block, so larger doses are needed.",
+  "Tricyclics together with halothane can cause arrhythmias."
  ],
  "contra": [
-  "Hypersensitivity to pancuronium or bromide"
+  "Do not give it after hypersensitivity to pancuronium or bromide."
  ],
  "cautions": [
-  "Myasthenia gravis or Lambert-Eaton: extreme sensitivity",
-  "Coronary disease, or an aneurysm not yet secured: the pulse and pressure rise is unwelcome",
-  "Will hide seizures: use EEG"
+  "Patients with myasthenia gravis or Lambert-Eaton syndrome are extremely sensitive to it.",
+  "The rise in pulse and pressure is unwelcome in coronary disease, or before an aneurysm is secured.",
+  "It hides seizures, so use EEG."
  ],
  "boxed": [
-  "To be given only by experienced clinicians, with intubation, ventilation, oxygen and reversal at hand"
+  "Only experienced clinicians should give it, with intubation, ventilation, oxygen and reversal at hand."
  ],
  "admin": [
-  "Ampoules are 1 mg/mL or 2 mg/mL: check",
-  "Reverse with neostigmine and glycopyrrolate; sugammadex is not licensed for it",
-  "Always with sedation or anaesthesia"
+  "Ampoules are 1 mg/mL or 2 mg/mL, so check the strength.",
+  "Reverse it with neostigmine and glycopyrrolate. Sugammadex is not licensed for it.",
+  "Always give it with sedation or anaesthesia."
  ],
  "monitor": [
-  "Train-of-four; ratio 0.9 or more before extubation",
-  "Heart rate, blood pressure, temperature"
+  "Monitor with train-of-four, and confirm a ratio of 0.9 or more before extubation.",
+  "Check heart rate, blood pressure and temperature."
  ],
  "refs": [
   "r7_pancuronium"

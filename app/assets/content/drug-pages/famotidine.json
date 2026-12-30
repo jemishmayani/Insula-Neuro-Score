@@ -1,5 +1,5 @@
 {
- "summary": "Histamine H2 antagonist given IV or orally to reduce gastric acid. Used for stress ulcer prophylaxis in ICU and for peptic ulcer and reflux when a PPI is unsuitable.",
+ "summary": "Famotidine is a histamine H2 antagonist that reduces gastric acid, IV or by mouth. It prevents stress ulcers in ICU, and treats peptic ulcer and reflux when a proton pump inhibitor is unsuitable.",
  "adult": [
   {
    "for": "Stress ulcer prophylaxis in ventilated or high-risk ICU patients (off-label)",
@@ -50,53 +50,53 @@
  "renal": [
   "Creatinine clearance 30 to 60 mL/min: 20 mg once daily",
   "Below 30 mL/min: 10 mg once daily",
-  "Avoid in hypersecretory states with clearance below 60 mL/min"
+  "In hypersecretory states avoid it when clearance is below 60 mL/min."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Decades of H2 antagonist use show no rise in birth defects or miscarriage"
+  "Decades of H2 antagonist use show no rise in birth defects or miscarriage."
  ],
  "lactation": [
-  "Passes into milk in small amounts with no effect seen on infants; acceptable"
+  "Small amounts pass into milk with no effect seen in infants, so it is acceptable."
  ],
- "moa": "Competitively blocks histamine H2 receptors on parietal cells, reducing basal, nocturnal and stimulated acid secretion. Unlike cimetidine it does not inhibit liver CYP enzymes.",
+ "moa": "It competitively blocks histamine H2 receptors on parietal cells, which reduces basal, night-time and stimulated acid. Unlike cimetidine it does not inhibit liver CYP enzymes.",
  "adverse": {
   "common": [
-   "CNS: headache, dizziness",
-   "Gastrointestinal: constipation, diarrhoea",
-   "Local irritation at the injection site"
+   "Headache and dizziness may occur.",
+   "Constipation and diarrhoea may occur.",
+   "The injection site may be irritated."
   ],
   "serious": [
-   "Confusion, delirium, hallucinations and seizures, mainly in older people and kidney impairment",
-   "QT prolongation and arrhythmia in kidney impairment",
-   "Cytopenias, hepatitis, Stevens-Johnson syndrome and anaphylaxis (rare)"
+   "Confusion, delirium, hallucinations and seizures can occur, mainly in older people and kidney impairment.",
+   "In kidney impairment QT prolongation and arrhythmia can occur.",
+   "Low blood counts, hepatitis, Stevens-Johnson syndrome and anaphylaxis are rare."
   ]
  },
  "interactions": [
-  "Tizanidine: famotidine raises its levels; hypotension, bradycardia and sedation; avoid",
-  "Drugs that need acid for absorption (itraconazole, ketoconazole, atazanavir, dasatinib, some iron salts): absorption falls",
-  "Probenecid: raises famotidine levels"
+  "Avoid tizanidine, because its level rises and causes hypotension, bradycardia and sedation.",
+  "Itraconazole, ketoconazole, atazanavir, dasatinib and some iron salts need acid, so less of them is absorbed.",
+  "Probenecid raises its level."
  ],
  "contra": [
-  "Serious hypersensitivity to famotidine or another H2 antagonist"
+  "Do not give it after serious hypersensitivity to famotidine or another H2 antagonist."
  ],
  "cautions": [
-  "Kidney impairment: reduce the dose",
-  "Older patients: watch for delirium, which can mimic neurological deterioration",
-  "Symptom relief does not exclude gastric cancer"
+  "In kidney impairment reduce the dose.",
+  "In older patients watch for delirium, which can look like neurological deterioration.",
+  "Relief of symptoms does not exclude gastric cancer."
  ],
  "boxed": [],
  "admin": [
-  "IV push: give over at least 2 minutes",
-  "Infusion: dilute in 100 mL saline, glucose or Hartmann's and give over 15 to 30 minutes",
-  "Diluted solution keeps 48 hours in a fridge"
+  "Give an IV push over at least 2 minutes.",
+  "For an infusion dilute it in 100 mL saline, glucose or Hartmann's, and give it over 15 to 30 minutes.",
+  "The diluted solution keeps for 48 hours in a fridge."
  ],
  "monitor": [
-  "Kidney function",
-  "Mental state in older or kidney-impaired patients",
-  "Daily review of the need for prophylaxis"
+  "Check kidney function.",
+  "In older or kidney-impaired patients follow mental state.",
+  "Review the need for prophylaxis every day."
  ],
  "refs": [
   "d10_famotidine_inj",

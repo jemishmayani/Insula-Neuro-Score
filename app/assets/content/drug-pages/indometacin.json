@@ -1,5 +1,5 @@
 {
- "summary": "Non-selective NSAID. In headache practice a complete response to indometacin defines paroxysmal hemicrania and hemicrania continua; it is also used for arthritis and gout.",
+ "summary": "Indometacin is a non-selective NSAID. In headache practice a complete response to it defines paroxysmal hemicrania and hemicrania continua. It also treats arthritis and gout.",
  "adult": [
   {
    "for": "Paroxysmal hemicrania or hemicrania continua (diagnostic trial, off-label)",
@@ -47,69 +47,69 @@
  "paeds": [],
  "paeds_note": "Not recommended in children (safety not established in the UK SmPC). IV indometacin for patent ductus arteriosus in preterm neonates is a separate neonatal product.",
  "renal": [
-  "Avoid in significant impairment; can cause acute kidney injury and hyperkalaemia",
-  "Use the lowest dose and check creatinine if unavoidable"
+  "Avoid it in significant impairment, because it can cause acute kidney injury and hyperkalaemia.",
+  "If it cannot be avoided, use the lowest dose and check creatinine."
  ],
  "hepatic": [
-  "Use with caution; stop if liver tests rise",
-  "Avoid it in severe impairment"
+  "Use it with caution, and stop it if liver tests rise.",
+  "Avoid it in severe impairment."
  ],
  "pregnancy": [
-  "Avoid from 20 weeks: fetal kidney damage and low amniotic fluid (FDA 2020)",
-  "Contraindicated in the third trimester: premature ductus closure"
+  "Avoid it from 20 weeks, because it can damage the fetal kidney and lower amniotic fluid (FDA 2020).",
+  "It is contraindicated in the third trimester, because the ductus can close early."
  ],
  "lactation": [
-  "Contraindicated while breastfeeding in the UK SmPC"
+  "The UK label lists breastfeeding as a contraindication."
  ],
- "moa": "Inhibits COX-1 and COX-2, cutting prostaglandin synthesis. Its unique effect in trigeminal autonomic headaches may involve lowering CSF pressure and nitric oxide pathways, beyond COX inhibition.",
+ "moa": "It inhibits COX-1 and COX-2, which cuts prostaglandin synthesis. In trigeminal autonomic headaches it may also lower CSF pressure and act on nitric oxide pathways, which would explain its unique effect.",
  "adverse": {
   "common": [
-   "Nervous system: headache, dizziness, light-headedness (frequent with indometacin)",
-   "Gut: dyspepsia, nausea, abdominal pain",
-   "Fluid retention and raised blood pressure"
+   "Headache, dizziness and light-headedness are frequent.",
+   "Indigestion, nausea and abdominal pain are common.",
+   "Fluid may be retained, and blood pressure may rise."
   ],
   "serious": [
-   "GI ulceration, bleeding and perforation",
-   "Heart attack and stroke risk with longer use",
-   "Acute kidney injury and hyperkalaemia",
-   "Bronchospasm in aspirin-sensitive asthma",
-   "Corneal deposits and retinal changes with long use"
+   "The GI tract can ulcerate, bleed and perforate.",
+   "Longer use raises the risk of heart attack and stroke.",
+   "Acute kidney injury and hyperkalaemia can occur.",
+   "In aspirin-sensitive asthma bronchospasm can occur.",
+   "Long use can cause deposits in the cornea and changes in the retina."
   ]
  },
  "interactions": [
-  "Anticoagulants, antiplatelets, SSRIs: bleeding",
-  "Lithium and methotrexate: toxicity",
-  "ACE inhibitors, ARBs and diuretics: kidney injury and weaker BP control",
-  "Potassium-sparing diuretics: hyperkalaemia; avoid with triamterene",
-  "Ciclosporin and tacrolimus: nephrotoxicity",
-  "Probenecid: raises indometacin levels",
-  "Other NSAIDs and aspirin: avoid combining"
+  "Anticoagulants, antiplatelets and SSRIs add to bleeding.",
+  "It makes lithium and methotrexate more toxic.",
+  "With ACE inhibitors, ARBs and diuretics the kidney can be injured, and blood pressure control is weaker.",
+  "With potassium-sparing diuretics potassium can rise. Avoid triamterene.",
+  "Ciclosporin and tacrolimus add to kidney injury.",
+  "Probenecid raises its level.",
+  "Avoid combining it with other NSAIDs or aspirin."
  ],
  "contra": [
-  "Active or past peptic ulcer or GI bleeding",
-  "Aspirin or NSAID-induced asthma, urticaria or rhinitis",
-  "Severe heart failure",
-  "Proctitis or recent rectal bleeding (suppositories)",
-  "Third trimester of pregnancy and breastfeeding"
+  "Do not give it in active or past peptic ulcer or GI bleeding.",
+  "Do not give it if aspirin or an NSAID has caused asthma, urticaria or rhinitis.",
+  "Do not give it in severe heart failure.",
+  "Do not give suppositories in proctitis or after recent rectal bleeding.",
+  "Do not give it in the third trimester of pregnancy or in breastfeeding."
  ],
  "cautions": [
-  "Older age, steroids or anticoagulants: add gastroprotection",
-  "Hypertension, heart disease or stroke history",
-  "Epilepsy, parkinsonism or psychiatric illness: CNS effects may worsen"
+  "In older age, or with steroids or anticoagulants, add gastroprotection.",
+  "Take care in hypertension, heart disease or after stroke.",
+  "In epilepsy, parkinsonism or psychiatric illness effects on the CNS may worsen."
  ],
  "boxed": [
-  "NSAIDs raise the risk of serious heart attack and stroke; avoid after coronary bypass surgery",
-  "NSAIDs can cause serious, sometimes fatal, GI bleeding, ulceration and perforation"
+  "NSAIDs raise the risk of serious heart attack and stroke. Avoid them after coronary bypass surgery.",
+  "NSAIDs can cause serious, sometimes fatal, GI bleeding, ulceration and perforation."
  ],
  "admin": [
-  "Take capsules with food or milk",
-  "Give a PPI with long-term use",
-  "Insert suppositories at night"
+  "Take capsules with food or milk.",
+  "With long-term use give a PPI.",
+  "Insert suppositories at night."
  ],
  "monitor": [
-  "Blood pressure and creatinine during long use",
-  "Haemoglobin and GI symptoms",
-  "Eye examination if used long term"
+  "During long use check blood pressure and creatinine.",
+  "Check haemoglobin, and ask about GI symptoms.",
+  "In long-term use examine the eyes."
  ],
  "refs": [
   "r3n_indometacin",

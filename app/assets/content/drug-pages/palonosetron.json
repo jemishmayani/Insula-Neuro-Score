@@ -1,5 +1,5 @@
 {
- "summary": "Long-acting relative of ondansetron. One IV dose before induction helps prevent nausea and vomiting for about a day, with little effect on the QT interval.",
+ "summary": "Palonosetron is a long-acting relative of ondansetron. One IV dose before induction helps prevent nausea and vomiting for about a day, with little effect on the QT interval.",
  "adult": [
   {
    "for": "Prevention of postoperative nausea and vomiting",
@@ -39,46 +39,46 @@
  ],
  "paeds_note": "Not established for postoperative use in children in the US.",
  "renal": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "pregnancy": [
-  "Too little data; use only if needed"
+  "There are too few data, so use it only if needed."
  ],
  "lactation": [
-  "No data; weigh benefit against risk"
+  "There are no data. Weigh the benefit against the risk."
  ],
- "moa": "Blocks 5-HT3 receptors on vagal nerves and in the brain's vomiting centre, binding more tightly and for longer than ondansetron.",
+ "moa": "It blocks 5-HT3 receptors on vagal nerves and in the brain's vomiting centre. It binds more tightly and for longer than ondansetron.",
  "adverse": {
   "common": [
-   "Headache",
-   "Constipation"
+   "Headache may occur.",
+   "Constipation may occur."
   ],
   "serious": [
-   "Hypersensitivity",
-   "Serotonin syndrome with other serotonergic drugs"
+   "Hypersensitivity can occur.",
+   "Serotonin syndrome can occur with other serotonergic drugs."
   ]
  },
  "interactions": [
-  "Apomorphine: avoid with any 5-HT3 antagonist (severe hypotension)",
-  "SSRIs, SNRIs, fentanyl, tramadol: serotonin syndrome, rare"
+  "Avoid apomorphine with any 5-HT3 antagonist, because severe hypotension can occur.",
+  "SSRIs, SNRIs, fentanyl and tramadol rarely cause serotonin syndrome with it."
  ],
  "contra": [
-  "Hypersensitivity to palonosetron"
+  "Do not give it after hypersensitivity to palonosetron."
  ],
  "cautions": [
-  "Can hide bowel obstruction after surgery",
-  "Do not repeat, or add another 5-HT3 antagonist, on the same day"
+  "It can hide bowel obstruction after surgery.",
+  "Do not repeat it, or add another 5-HT3 antagonist, on the same day."
  ],
  "admin": [
-  "Doses differ more than threefold between surgery and chemotherapy: check the indication",
-  "Flush the line before and after"
+  "Doses for surgery and chemotherapy differ more than threefold, so check the indication.",
+  "Flush the line before and after it."
  ],
  "monitor": [
-  "Nausea and need for rescue",
-  "Bowel function"
+  "Follow nausea and the need for rescue drugs.",
+  "Follow bowel function."
  ],
  "refs": [
   "r6_palo",

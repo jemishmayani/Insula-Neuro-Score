@@ -1,5 +1,5 @@
 {
- "summary": "Non-selective NSAID for mild to moderate pain, fever and inflammation. Given orally or IV, it is part of multimodal analgesia after spine surgery and a first choice for acute low back pain and headache.",
+ "summary": "Ibuprofen is a non-selective NSAID for mild to moderate pain, fever and inflammation. By mouth or IV it is part of combined pain relief after spine surgery. It is a first choice for acute low back pain and headache.",
  "adult": [
   {
    "for": "Acute and postoperative pain, including after spine surgery",
@@ -90,71 +90,71 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Avoid in advanced renal disease unless benefit outweighs the risk",
-  "Correct dehydration first; monitor creatinine and potassium in older, dehydrated or ICU patients",
-  "Contraindicated in renal failure (UK SmPC)"
+  "In advanced renal disease avoid it unless the benefit outweighs the risk.",
+  "Correct dehydration first. In older, dehydrated or ICU patients monitor creatinine and potassium.",
+  "It is contraindicated in renal failure (UK label)."
  ],
  "hepatic": [
-  "Contraindicated in severe hepatic failure (UK SmPC)",
-  "Stop if liver tests rise persistently"
+  "It is contraindicated in severe hepatic failure (UK label).",
+  "Stop it if liver tests keep rising."
  ],
  "pregnancy": [
-  "20 to 30 weeks: only if needed, lowest dose, shortest time (risk of oligohydramnios and fetal kidney dysfunction)",
-  "From about 30 weeks: avoid (premature closure of the ductus arteriosus); contraindicated in the third trimester in the UK"
+  "From 20 to 30 weeks use it only if needed, at the lowest dose for the shortest time. It can reduce amniotic fluid and harm the fetal kidney.",
+  "Avoid it from about 30 weeks, because the ductus arteriosus can close early. In the UK it is contraindicated in the third trimester."
  ],
  "lactation": [
-  "Very low amounts pass into milk; no infant harm reported; suitable during breastfeeding"
+  "Very low amounts pass into milk, and no harm to infants has been reported. It is suitable during breastfeeding."
  ],
- "moa": "Reversibly inhibits COX-1 and COX-2, so less prostaglandin is made, giving analgesic, anti-inflammatory and antipyretic effects. COX-1 block also reduces platelet aggregation, gastric protection and kidney blood flow when the patient is volume depleted.",
+ "moa": "It reversibly inhibits COX-1 and COX-2, so less prostaglandin is made and pain, inflammation and fever settle. Blocking COX-1 also reduces platelet aggregation, the protection of the stomach and, when volume is low, blood flow to the kidney.",
  "adverse": {
   "common": [
-   "Gastrointestinal: dyspepsia, nausea, flatulence, abdominal pain",
-   "Nervous system: headache, dizziness",
-   "Fluid: mild oedema and fluid retention"
+   "Indigestion, nausea, wind and abdominal pain are common.",
+   "Headache and dizziness may occur.",
+   "Fluid may be retained, with mild oedema."
   ],
   "serious": [
-   "Gastrointestinal: ulceration, bleeding and perforation",
-   "Cardiovascular: myocardial infarction and stroke, more with high doses and long use; hypertension and heart failure",
-   "Renal: acute kidney injury and hyperkalaemia",
-   "Respiratory: bronchospasm in aspirin-sensitive asthma",
-   "Skin and immune: serious skin reactions, DRESS and anaphylaxis (rare)"
+   "The gut can ulcerate, bleed and perforate.",
+   "Myocardial infarction and stroke can occur, more often with high doses and long use. Hypertension and heart failure can occur.",
+   "Acute kidney injury and hyperkalaemia can occur.",
+   "In aspirin-sensitive asthma bronchospasm can occur.",
+   "Serious skin reactions, DRESS and anaphylaxis are rare."
   ]
  },
  "interactions": [
-  "Anticoagulants, antiplatelets, SSRIs and SNRIs: higher bleeding risk",
-  "Low-dose aspirin: may blunt its antiplatelet effect; avoid regular use together",
-  "ACE inhibitors, ARBs and diuretics: weaker effect and risk of acute kidney injury",
-  "Lithium: raised lithium levels",
-  "Methotrexate: more toxicity",
-  "Corticosteroids: more GI bleeding"
+  "Anticoagulants, antiplatelets, SSRIs and SNRIs add to bleeding.",
+  "It may weaken the antiplatelet effect of low-dose aspirin, so avoid regular use together.",
+  "It weakens ACE inhibitors, ARBs and diuretics, and acute kidney injury can follow.",
+  "It raises lithium levels.",
+  "It makes methotrexate more toxic.",
+  "Corticosteroids add to GI bleeding."
  ],
  "contra": [
-  "Hypersensitivity to ibuprofen",
-  "Asthma, urticaria or allergic reactions after aspirin or another NSAID",
-  "Pain around CABG surgery",
-  "Active peptic ulcer or GI bleeding",
-  "Severe heart, liver or kidney failure",
-  "Third trimester of pregnancy"
+  "Do not give it after hypersensitivity to ibuprofen.",
+  "Do not give it if aspirin or another NSAID has caused asthma, urticaria or an allergic reaction.",
+  "Do not give it for pain around CABG surgery.",
+  "Do not give it in active peptic ulcer or GI bleeding.",
+  "Do not give it in severe heart, liver or kidney failure.",
+  "Do not give it in the third trimester of pregnancy."
  ],
  "cautions": [
-  "Previous GI bleeding or ulcer, older age, steroid or anticoagulant use: consider GI protection",
-  "Hypertension, heart failure or cardiovascular disease",
-  "Dehydration and hypovolaemia"
+  "After GI bleeding or ulcer, in older age, or with a steroid or anticoagulant, consider GI protection.",
+  "Take care in hypertension, heart failure or cardiovascular disease.",
+  "Take care in dehydration and hypovolaemia."
  ],
  "boxed": [
-  "US class boxed warning: higher risk of serious cardiovascular thrombotic events (heart attack, stroke) and of serious GI bleeding, ulceration and perforation; contraindicated for pain around CABG surgery"
+  "The US class warning is for serious cardiovascular thrombotic events (heart attack, stroke) and serious GI bleeding, ulceration and perforation. It is contraindicated for pain around CABG surgery."
  ],
  "admin": [
-  "Oral: take with food or milk",
-  "IV vials (100 mg/mL) must be diluted to 4 mg/mL or less in 0.9% sodium chloride, 5% glucose or Hartmann's",
-  "Infuse over at least 30 minutes in adults and at least 10 minutes in children",
-  "Ready-mixed 4 mg/mL bags are for 800 mg doses only; do not dilute them"
+  "By mouth take it with food or milk.",
+  "Dilute IV vials (100 mg/mL) to 4 mg/mL or less in 0.9% sodium chloride, 5% glucose or Hartmann's.",
+  "Infuse it over at least 30 minutes in adults and at least 10 minutes in children.",
+  "Ready-mixed 4 mg/mL bags are for 800 mg doses only. Do not dilute them."
  ],
  "monitor": [
-  "Creatinine, potassium and urine output",
-  "Blood pressure",
-  "Signs of GI bleeding",
-  "Liver tests with long use"
+  "Check creatinine, potassium and urine output.",
+  "Check blood pressure.",
+  "Look for signs of GI bleeding.",
+  "In long use check liver tests."
  ],
  "refs": [
   "an_ibu",

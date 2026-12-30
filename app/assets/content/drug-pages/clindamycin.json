@@ -1,5 +1,5 @@
 {
- "summary": "Covers Gram-positive cocci and anaerobes and is an option for surgical prophylaxis in serious beta-lactam allergy. It does not treat meningitis, although it does work against brain toxoplasmosis.",
+ "summary": "Clindamycin covers Gram-positive cocci and anaerobes, and is an option for surgical prophylaxis in serious beta-lactam allergy. It does not treat meningitis, although it does work against brain toxoplasmosis.",
  "adult": [
   {
    "for": "Serious infection",
@@ -60,54 +60,54 @@
   }
  ],
  "renal": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "hepatic": [
-  "Severe impairment: longer intervals and liver tests"
+  "In severe impairment lengthen the interval and check liver tests."
  ],
  "pregnancy": [
-  "Considered safe when needed"
+  "It is considered safe when needed."
  ],
  "lactation": [
-  "Acceptable; watch the infant for diarrhoea"
+  "It is acceptable. Watch the infant for diarrhoea."
  ],
- "moa": "Binds the 50S ribosome and stops bacterial protein building, including toxins.",
+ "moa": "It binds the 50S ribosome and stops bacteria making proteins, including toxins.",
  "adverse": {
   "common": [
-   "Diarrhoea, nausea",
-   "Rash",
-   "Metallic taste with fast infusion"
+   "Diarrhoea and nausea are common.",
+   "A rash may appear.",
+   "A fast infusion causes a metallic taste."
   ],
   "serious": [
-   "C. difficile colitis",
-   "Severe skin reactions",
-   "Hypotension or cardiac arrest if infused too fast"
+   "C. difficile colitis can follow.",
+   "Severe skin reactions can occur.",
+   "Infusing it too fast can cause hypotension or cardiac arrest."
   ]
  },
  "interactions": [
-  "Neuromuscular blockers: longer paralysis",
-  "Erythromycin: blocks its effect",
-  "Rifampicin lowers its level"
+  "It prolongs the paralysis from neuromuscular blockers.",
+  "Erythromycin blocks its effect.",
+  "Rifampicin lowers its level."
  ],
  "contra": [
-  "Hypersensitivity to clindamycin or lincomycin"
+  "Do not give it after hypersensitivity to clindamycin or lincomycin."
  ],
  "cautions": [
-  "Previous colitis",
-  "Myasthenia gravis: may add to weakness"
+  "Take care after previous colitis.",
+  "It may add to weakness in myasthenia gravis."
  ],
  "boxed": [
-  "C. difficile colitis, which can be fatal: keep for serious infection when safer antibiotics are unsuitable"
+  "C. difficile colitis can be fatal. Keep it for serious infection when safer antibiotics are unsuitable."
  ],
  "admin": [
-  "Dilute and infuse at no more than 30 mg/min, over at least 10 minutes",
-  "Never give undiluted as a bolus",
-  "No more than 600 mg in one IM site"
+  "Dilute it and infuse it at no more than 30 mg/min, over at least 10 minutes.",
+  "Never give it undiluted as a bolus.",
+  "Give no more than 600 mg in one IM site."
  ],
  "monitor": [
-  "Stool frequency, during and for weeks after treatment",
-  "Liver and kidney tests in long courses",
-  "Local resistance (D-test)"
+  "Ask how often the bowels open, during treatment and for weeks after.",
+  "Check liver and kidney tests in long courses.",
+  "Check local resistance (D-test)."
  ],
  "refs": [
   "r6_clinda",

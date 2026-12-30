@@ -1,5 +1,5 @@
 {
- "summary": "Oral disease-modifying therapy for relapsing multiple sclerosis. Flushing and gut upset are common early; lymphopenia raises the risk of progressive multifocal leukoencephalopathy.",
+ "summary": "Dimethyl fumarate is an oral treatment that reduces relapses in multiple sclerosis. Flushing and gut upset are common early on. Low lymphocytes raise the risk of progressive multifocal leukoencephalopathy.",
  "adult": [
   {
    "for": "Relapsing-remitting MS",
@@ -30,58 +30,58 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change; use with care in severe impairment",
-  "Check kidney function before starting, at 3 and 6 months, then every 6 to 12 months"
+  "No dose change is needed. Use it with care in severe impairment.",
+  "Check kidney function before starting, at 3 and 6 months, and then every 6 to 12 months."
  ],
  "hepatic": [
-  "No dose change; use with care in severe impairment"
+  "No dose change is needed. Use it with care in severe impairment."
  ],
  "pregnancy": [
-  "Preferably avoid; use only if clearly needed"
+  "Preferably avoid it. Use it only if it is clearly needed."
  ],
  "lactation": [
-  "Unknown if it enters milk; choose between stopping breastfeeding or the drug"
+  "It is not known whether it enters milk. Choose between stopping breastfeeding and stopping the drug."
  ],
- "moa": "Converted to monomethyl fumarate, which activates the Nrf2 antioxidant pathway and the HCA2 receptor. It shifts immune cells to an anti-inflammatory profile and lowers lymphocyte counts.",
+ "moa": "It is converted to monomethyl fumarate, which activates the Nrf2 antioxidant pathway and the HCA2 receptor. Immune cells become less inflammatory, and lymphocyte counts fall.",
  "adverse": {
   "common": [
-   "Flushing, mostly in the first month",
-   "Gut: diarrhoea, nausea, abdominal pain",
-   "Blood: lymphopenia",
-   "Liver: raised enzymes; urine: proteinuria"
+   "Flushing is common, mostly in the first month.",
+   "Diarrhoea, nausea and abdominal pain are common.",
+   "Lymphocytes may fall.",
+   "Liver enzymes may rise, and protein may appear in the urine."
   ],
   "serious": [
-   "Progressive multifocal leukoencephalopathy, especially with prolonged lymphopenia",
-   "Herpes zoster and other serious infections",
-   "Drug-induced liver injury",
-   "Anaphylaxis and angioedema; Fanconi syndrome (rare)"
+   "Progressive multifocal leukoencephalopathy can occur, especially when lymphocytes stay low.",
+   "Herpes zoster and other serious infections can occur.",
+   "The liver can be injured.",
+   "Anaphylaxis and angioedema can occur. Fanconi syndrome is rare."
   ]
  },
  "interactions": [
-  "Other fumaric acid derivatives: avoid",
-  "Nephrotoxic drugs (aminoglycosides, diuretics, NSAIDs, lithium): more kidney effects",
-  "Live vaccines: generally not recommended",
-  "Strong alcohol within an hour of a dose: more gut upset"
+  "Avoid other fumaric acid derivatives.",
+  "Aminoglycosides, diuretics, NSAIDs, lithium and other nephrotoxic drugs add to its effects on the kidney.",
+  "Live vaccines are generally not recommended.",
+  "Strong alcohol within an hour of a dose adds to gut upset."
  ],
  "contra": [
-  "Suspected or confirmed progressive multifocal leukoencephalopathy",
-  "Hypersensitivity"
+  "Do not give it in suspected or confirmed progressive multifocal leukoencephalopathy.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Severe lymphopenia: do not start",
-  "Severe kidney or liver impairment",
-  "Severe active gut disease"
+  "Do not start it in severe lymphopenia.",
+  "Take care in severe kidney or liver impairment.",
+  "Take care in severe active gut disease."
  ],
  "boxed": [],
  "admin": [
-  "Take with food; swallow capsules whole",
-  "A short course of 75 mg non-enteric-coated aspirin before doses may reduce flushing"
+  "Take it with food, and swallow the capsules whole.",
+  "A short course of 75 mg non-enteric-coated aspirin before doses may reduce flushing."
  ],
  "monitor": [
-  "Full blood count with lymphocytes before starting and every 3 months",
-  "Stop if lymphocytes stay below 0.5 x 10^9/L for over 6 months",
-  "Kidney and liver tests",
-  "Baseline MRI within 3 months before starting"
+  "Check the full blood count with lymphocytes before starting and every 3 months.",
+  "Stop it if lymphocytes stay below 0.5 x 10^9/L for over 6 months.",
+  "Check kidney and liver tests.",
+  "Do a baseline MRI within 3 months before starting."
  ],
  "refs": [
   "r3n_tecfidera",

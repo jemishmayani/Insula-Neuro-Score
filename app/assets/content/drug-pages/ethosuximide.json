@@ -1,5 +1,5 @@
 {
- "summary": "Succinimide antiseizure medicine and a first-line choice for childhood absence epilepsy. It treats absences only, so tonic-clonic seizures need another drug.",
+ "summary": "Ethosuximide is a first-line choice for childhood absence epilepsy. It treats absences only, so tonic-clonic seizures need another drug.",
  "adult": [
   {
    "for": "Absence seizures (adults and children over 6 years)",
@@ -41,59 +41,59 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No set dose change; use with caution"
+  "There is no set dose change. Use it with caution."
  ],
  "hepatic": [
-  "No set dose change; use with caution and check liver tests"
+  "There is no set dose change. Use it with caution and check liver tests."
  ],
  "pregnancy": [
-  "Crosses the placenta; human data are limited",
-  "Do not stop abruptly in pregnancy"
+  "It crosses the placenta, and human data are limited.",
+  "Do not stop it suddenly in pregnancy."
  ],
  "lactation": [
-  "Passes into milk in high amounts (infant levels close to maternal)",
-  "Watch the infant for sedation, poor feeding and irritability"
+  "It passes into milk in high amounts, and infant levels come close to the mother's.",
+  "Watch the infant for sedation, poor feeding and irritability."
  ],
- "moa": "Blocks low-threshold T-type calcium currents in thalamic neurones, which drive the 3 Hz spike-wave discharges of absence seizures.",
+ "moa": "It blocks low-threshold T-type calcium currents in thalamic neurones, which drive the 3 Hz spike-wave discharges of absence seizures.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea, vomiting, abdominal pain, anorexia",
-   "Neurological: drowsiness, dizziness, headache, hiccups",
-   "Behaviour: irritability"
+   "Nausea, vomiting, abdominal pain and loss of appetite are common.",
+   "Drowsiness, dizziness, headache and hiccups may occur.",
+   "The child may become irritable."
   ],
   "serious": [
-   "Blood: agranulocytosis, aplastic anaemia, pancytopenia",
-   "Immune: drug-induced lupus",
-   "Psychiatric: psychosis and depression",
-   "Skin: SJS and DRESS",
-   "Seizures: may increase tonic-clonic seizures in mixed epilepsy when used alone"
+   "Agranulocytosis, aplastic anaemia and pancytopenia can occur.",
+   "It can cause drug-induced lupus.",
+   "Psychosis and depression can occur.",
+   "SJS and DRESS have been reported.",
+   "Used alone in mixed epilepsy, it may increase tonic-clonic seizures."
   ]
  },
  "interactions": [
-  "Valproate can raise or lower ethosuximide levels",
-  "May raise phenytoin levels",
-  "Carbamazepine, phenytoin and phenobarbital lower ethosuximide levels"
+  "Valproate can raise or lower its level.",
+  "It may raise the phenytoin level.",
+  "Carbamazepine, phenytoin and phenobarbital lower its level."
  ],
  "contra": [
-  "Hypersensitivity to succinimides",
-  "Porphyria",
-  "Soya allergy (some capsules contain soya oil)"
+  "Do not give it after hypersensitivity to a succinimide.",
+  "Do not give it in porphyria.",
+  "Do not give it in soya allergy if the capsules contain soya oil."
  ],
  "cautions": [
-  "Mixed seizure types: add a drug for tonic-clonic seizures",
-  "Liver or kidney disease"
+  "In mixed seizure types add a drug that covers tonic-clonic seizures.",
+  "Take care in liver or kidney disease."
  ],
  "boxed": [],
  "admin": [
-  "Give with food to reduce stomach upset",
-  "Twice-daily dosing reduces side effects",
-  "Reduce or stop if leucocytes fall below 3500/mm3 or granulocytes below 25%"
+  "Give it with food to reduce stomach upset.",
+  "Dividing the dose into two reduces side effects.",
+  "Reduce or stop it if leucocytes fall below 3500/mm3 or granulocytes below 25%."
  ],
  "monitor": [
-  "Full blood count monthly at first, then less often",
-  "Liver tests and urinalysis periodically",
-  "Level 40 to 100 mg/L as a guide",
-  "Mood"
+  "Check the full blood count monthly at first, then less often.",
+  "Check liver tests and urine from time to time.",
+  "Use a level of 40 to 100 mg/L as a guide.",
+  "Ask about mood."
  ],
  "refs": [
   "d01_zarontin_pi",

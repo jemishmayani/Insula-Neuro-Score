@@ -1,5 +1,5 @@
 {
- "summary": "Macrolide (azalide) antibiotic with a very long tissue half-life. It treats community-acquired pneumonia and is the choice for scrub typhus in pregnancy and young children. It can worsen myasthenia gravis and prolong the QT interval.",
+ "summary": "Azithromycin is a macrolide antibiotic with a very long half-life in tissue. It treats community-acquired pneumonia, and is the choice for scrub typhus in pregnancy and young children. It can worsen myasthenia gravis and prolong the QT interval.",
  "adult": [
   {
    "for": "Scrub typhus or other rickettsial disease",
@@ -45,58 +45,58 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change; use with care if GFR is below 10 mL/min"
+  "No dose change is needed. Use it with care if GFR is below 10 mL/min."
  ],
  "hepatic": [
-  "Avoid in severe liver disease; stop if hepatitis develops"
+  "Avoid it in severe liver disease, and stop it if hepatitis develops."
  ],
  "pregnancy": [
-  "Preferred drug for rickettsial disease in pregnancy (DHR-ICMR)",
-  "Widely used in pregnancy without a clear signal of harm"
+  "It is the preferred drug for rickettsial disease in pregnancy (DHR-ICMR).",
+  "It is widely used in pregnancy without a clear signal of harm."
  ],
  "lactation": [
-  "Small amounts in milk; watch the infant for diarrhoea, thrush and vomiting"
+  "Small amounts enter milk. Watch the infant for diarrhoea, thrush and vomiting."
  ],
- "moa": "Binds the 50S ribosomal subunit and blocks translocation, stopping bacterial protein synthesis. It concentrates in cells and tissues and is released slowly, which allows short courses.",
+ "moa": "It binds the 50S ribosomal subunit and blocks translocation, which stops bacterial protein synthesis. It concentrates in cells and tissues and is released slowly, so short courses work.",
  "adverse": {
   "common": [
-   "Gut: nausea, diarrhoea, abdominal pain",
-   "IV site: pain and inflammation",
-   "Headache, dizziness"
+   "Nausea, diarrhoea and abdominal pain are common.",
+   "The IV site may be painful and inflamed.",
+   "Headache and dizziness may occur."
   ],
   "serious": [
-   "QT prolongation and torsades de pointes",
-   "Hepatitis and cholestatic jaundice",
-   "Severe skin reactions (Stevens-Johnson syndrome, TEN, DRESS)",
-   "Worsening or unmasking of myasthenia gravis",
-   "Clostridioides difficile diarrhoea; pyloric stenosis in young infants"
+   "QT prolongation and torsades de pointes can occur.",
+   "Hepatitis and cholestatic jaundice can occur.",
+   "Severe skin reactions include Stevens-Johnson syndrome, TEN and DRESS.",
+   "Myasthenia gravis can worsen or show itself for the first time.",
+   "Clostridioides difficile diarrhoea can follow. Young infants can develop pyloric stenosis."
   ]
  },
  "interactions": [
-  "QT-prolonging drugs (haloperidol, ondansetron, quinolones, amiodarone): additive risk",
-  "Warfarin: INR may rise",
-  "Digoxin and colchicine: levels may rise",
-  "Aluminium or magnesium antacids: take oral azithromycin apart from them"
+  "Other drugs that prolong the QT interval (haloperidol, ondansetron, quinolones and amiodarone) add to the risk.",
+  "With warfarin the INR may rise.",
+  "Digoxin and colchicine levels may rise.",
+  "Take oral azithromycin apart from antacids with aluminium or magnesium."
  ],
  "contra": [
-  "Hypersensitivity to azithromycin, erythromycin or any macrolide",
-  "Past cholestatic jaundice or liver dysfunction with azithromycin"
+  "Do not give it after hypersensitivity to azithromycin, erythromycin or any macrolide.",
+  "Do not give it if azithromycin has caused cholestatic jaundice or liver dysfunction before."
  ],
  "cautions": [
-  "Myasthenia gravis: avoid in crisis where an alternative exists",
-  "Long QT, low potassium or magnesium, bradycardia",
-  "Liver disease"
+  "In a myasthenic crisis avoid it where there is an alternative.",
+  "Take care in long QT, low potassium or magnesium, and bradycardia.",
+  "Take care in liver disease."
  ],
  "boxed": [],
  "admin": [
-  "IV: dilute to 1 mg/mL over 3 hours or 2 mg/mL over 1 hour",
-  "Never give as an IV bolus or IM",
-  "Oral: with or without food"
+  "For IV use dilute it to 1 mg/mL and give it over 3 hours, or to 2 mg/mL and give it over 1 hour.",
+  "Never give it as an IV bolus or IM.",
+  "Give the oral form with or without food."
  ],
  "monitor": [
-  "ECG when QT risk factors are present",
-  "Muscle and bulbar strength in myasthenia gravis",
-  "Liver tests if symptoms develop"
+  "Record an ECG when there are risk factors for QT prolongation.",
+  "In myasthenia gravis check limb and bulbar strength.",
+  "Check liver tests if symptoms develop."
  ],
  "refs": [
   "r3a_icmr_rick",

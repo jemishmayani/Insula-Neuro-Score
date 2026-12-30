@@ -1,5 +1,5 @@
 {
- "summary": "1,5-benzodiazepine used as add-on treatment for epilepsy, including Lennox-Gastaut syndrome, and for short courses around seizure clusters or menstruation. Widely used in India; tolerance and dependence limit long-term benefit.",
+ "summary": "Clobazam is a 1,5-benzodiazepine used as add-on treatment for epilepsy, including Lennox-Gastaut syndrome, and in short courses around seizure clusters or menstruation. It is widely used in India. Tolerance and dependence limit its long-term benefit.",
  "adult": [
   {
    "for": "Epilepsy, add-on",
@@ -73,69 +73,67 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No set dose change; patients may be more sensitive, so start low"
+  "There is no set dose change. Patients may be more sensitive to it, so start low."
  ],
  "hepatic": [
-  "Mild to moderate: start at 5 mg/day and titrate slowly",
-  "Severe: contraindicated (UK)"
+  "In mild to moderate impairment start at 5 mg/day and raise the dose slowly.",
+  "The UK label contraindicates it in severe impairment."
  ],
  "pregnancy": [
-  "UK label contraindicates the first trimester",
-  "Late pregnancy use can cause floppy infant syndrome and neonatal withdrawal"
+  "The UK label contraindicates it in the first trimester.",
+  "Use late in pregnancy can cause floppy infant syndrome and neonatal withdrawal."
  ],
  "lactation": [
-  "Passes into milk; UK label advises against breastfeeding",
-  "If continued, watch the infant for sedation and poor feeding"
+  "It passes into milk, and the UK label advises against breastfeeding.",
+  "If it is continued, watch the infant for sedation and poor feeding."
  ],
- "moa": "Positive allosteric modulator of GABA-A receptors. As a 1,5-benzodiazepine it is somewhat less sedating than 1,4-benzodiazepines; its long-lived active metabolite N-desmethylclobazam gives much of the effect.",
+ "moa": "It enhances the action of GABA at GABA-A receptors. As a 1,5-benzodiazepine it is somewhat less sedating than the 1,4-benzodiazepines. Its long-lived active metabolite, N-desmethylclobazam, gives much of the effect.",
  "adverse": {
   "common": [
-   "Neurological: somnolence, fatigue, dizziness, ataxia",
-   "Behaviour: irritability, aggression, drooling in children",
-   "Constipation and appetite change"
+   "Sleepiness, fatigue, dizziness and ataxia are common.",
+   "Children may become irritable or aggressive, and may drool.",
+   "Constipation and changes in appetite may occur."
   ],
   "serious": [
-   "Respiratory depression with opioids or other depressants",
-   "Dependence and withdrawal seizures on abrupt stopping",
-   "Tolerance to the antiseizure effect over months",
-   "Skin: SJS and TEN (rare)",
-   "Suicidal thoughts (class warning)"
+   "Breathing can be depressed with opioids or other depressants.",
+   "Dependence develops, and stopping suddenly can cause withdrawal seizures.",
+   "Tolerance to its antiseizure effect builds over months.",
+   "SJS and TEN occur rarely.",
+   "Suicidal thoughts can occur, as with all antiseizure medicines."
   ]
  },
  "interactions": [
-  "Opioids: profound sedation, respiratory depression, coma and death",
-  "Alcohol and other CNS depressants: additive sedation",
-  "CYP2C19 inhibitors (fluconazole, fluvoxamine, omeprazole) raise the active metabolite: lower the dose",
-  "Hormonal contraceptives metabolised by CYP3A4 may be less effective",
-  "Can raise levels of drugs cleared by CYP2D6"
+  "With opioids it can cause profound sedation, respiratory depression, coma and death.",
+  "Alcohol and other CNS depressants add to the sedation.",
+  "CYP2C19 inhibitors such as fluconazole, fluvoxamine and omeprazole raise the active metabolite, so lower the dose.",
+  "Hormonal contraceptives metabolised by CYP3A4 may be less effective.",
+  "It can raise the levels of drugs cleared by CYP2D6."
  ],
  "contra": [
-  "Myasthenia gravis",
-  "Severe respiratory insufficiency or sleep apnoea",
-  "Severe liver impairment",
-  "History of drug or alcohol dependence (UK)",
-  "First trimester of pregnancy and breastfeeding (UK)",
-  "Known hypersensitivity to benzodiazepines"
+  "Do not give it in myasthenia gravis.",
+  "Do not give it in severe respiratory insufficiency or sleep apnoea.",
+  "Do not give it in severe liver impairment.",
+  "The UK label also excludes patients with a history of drug or alcohol dependence, the first trimester of pregnancy, and breastfeeding.",
+  "Do not give it to a patient with known hypersensitivity to benzodiazepines."
  ],
  "cautions": [
-  "Elderly and CYP2C19 poor metabolisers: start at 5 mg/day",
-  "Respiratory disease",
-  "Depression"
+  "Start at 5 mg/day in older patients and in CYP2C19 poor metabolisers.",
+  "Take care in respiratory disease and in depression."
  ],
  "boxed": [
-  "With opioids: profound sedation, respiratory depression, coma and death",
-  "Abuse, misuse and addiction; dependence and withdrawal reactions if stopped suddenly"
+  "With opioids it can cause profound sedation, respiratory depression, coma and death.",
+  "It can lead to abuse, misuse and addiction. Dependence develops, and stopping suddenly causes withdrawal reactions."
  ],
  "admin": [
-  "Oral; tablets can be crushed into soft food",
-  "Give single doses at night",
-  "Taper gradually after long use"
+  "Give it by mouth. The tablets can be crushed into soft food.",
+  "Give a single daily dose at night.",
+  "Taper it gradually after long use."
  ],
  "monitor": [
-  "Sedation and breathing, especially with opioids",
-  "Mood and behaviour",
-  "Loss of effect over time",
-  "Signs of misuse"
+  "Watch sedation and breathing, especially with opioids.",
+  "Ask about mood and behaviour.",
+  "Look for loss of effect over time.",
+  "Look for signs of misuse."
  ],
  "refs": [
   "sa_frisium_smpc",

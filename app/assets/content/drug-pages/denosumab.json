@@ -1,5 +1,5 @@
 {
- "summary": "Injection that prevents fractures from bone metastases and treats osteoporosis. It works in kidney failure, where zoledronic acid cannot, but low calcium is then common. Stopping it suddenly can cause several vertebral fractures.",
+ "summary": "Denosumab is an injection that prevents fractures from bone metastases and treats osteoporosis. It works in kidney failure, where zoledronic acid cannot be used, but low calcium is then common. Stopping it suddenly can cause several vertebral fractures.",
  "adult": [
   {
    "for": "Bone metastases or myeloma (120 mg product)",
@@ -40,49 +40,49 @@
   "No dose change; CrCl under 30 mL/min: high risk of severe low calcium"
  ],
  "hepatic": [
-  "Not studied"
+  "It has not been studied."
  ],
  "pregnancy": [
-  "Harmful: use contraception during and for 5 months after"
+  "It is harmful in pregnancy. Use contraception during treatment and for 5 months after."
  ],
  "lactation": [
-  "Not known"
+  "It is not known whether it enters milk."
  ],
- "moa": "Binds RANK ligand, so osteoclasts do not form or work.",
+ "moa": "It binds RANK ligand, so osteoclasts do not form or work.",
  "adverse": {
   "common": [
-   "Back, muscle or limb pain",
-   "Tiredness, nausea"
+   "The back, muscles or limbs may hurt.",
+   "Tiredness and nausea may occur."
   ],
   "serious": [
-   "Severe low calcium with seizures or arrhythmia",
-   "Osteonecrosis of the jaw",
-   "Atypical thigh fractures",
-   "Several vertebral fractures after stopping",
-   "Serious infection"
+   "Calcium can fall severely and cause seizures or arrhythmia.",
+   "Osteonecrosis of the jaw can occur.",
+   "The thigh bone can break in an atypical way.",
+   "After stopping several vertebrae can fracture.",
+   "Serious infection can occur."
   ]
  },
  "interactions": [
-  "Other calcium-lowering drugs: more low calcium",
-  "Never both denosumab products together"
+  "Other drugs that lower calcium add to low calcium.",
+  "Never give both denosumab products together."
  ],
  "contra": [
-  "Low calcium until corrected",
-  "Pregnancy (osteoporosis product)"
+  "Do not give it until low calcium is corrected.",
+  "Do not give the osteoporosis product in pregnancy."
  ],
  "cautions": [
-  "Dental work: finish first"
+  "Finish dental work first."
  ],
  "boxed": [
-  "Osteoporosis product: severe low calcium in advanced kidney disease"
+  "With the osteoporosis product calcium can fall severely in advanced kidney disease."
  ],
  "admin": [
-  "Upper arm, thigh or abdomen",
-  "Do not delay the 6-monthly dose; plan a bisphosphonate when stopping"
+  "Inject it into the upper arm, thigh or abdomen.",
+  "Do not delay the 6-monthly dose. Plan a bisphosphonate when stopping."
  ],
  "monitor": [
-  "Calcium before each dose, and within 2 weeks in kidney disease",
-  "Teeth, thigh pain"
+  "Check calcium before each dose, and within 2 weeks in kidney disease.",
+  "Ask about the teeth and about thigh pain."
  ],
  "refs": [
   "r8_denosumab"

@@ -81,8 +81,8 @@
   "Haemodialysis: 500 to 1000 mg every 24 hours, plus 250 to 500 mg after each session"
  ],
  "hepatic": [
-  "No change in mild to moderate impairment",
-  "Severe impairment: clearance falls through the kidney effect, so dose by creatinine clearance"
+  "No change is needed in mild to moderate impairment.",
+  "In severe impairment the kidneys clear less of it, so choose the dose by creatinine clearance."
  ],
  "pregnancy": [
   "It is one of the antiseizure medicines with a lower risk of major malformations, according to the 2021 review by the UK Medicines and Healthcare products Regulatory Agency.",
@@ -92,7 +92,7 @@
   "It passes into milk, but levels in the infant are low and breastfeeding is generally compatible.",
   "Watch the infant for drowsiness and poor feeding."
  ],
- "moa": "Binds synaptic vesicle protein 2A (SV2A), which reduces abnormal neurotransmitter release during high-frequency firing. Mostly excreted unchanged in urine, so it has almost no drug interactions.",
+ "moa": "It binds synaptic vesicle protein 2A (SV2A), which reduces abnormal neurotransmitter release during high-frequency firing. Most of it is excreted unchanged in urine, so it has almost no drug interactions.",
  "adverse": {
   "common": [
    "Drowsiness, dizziness, fatigue and weakness are common in the first weeks.",

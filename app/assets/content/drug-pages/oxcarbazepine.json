@@ -1,5 +1,5 @@
 {
- "summary": "Keto analogue of carbamazepine used for focal epilepsy and off-label for trigeminal neuralgia. Fewer interactions and less marrow toxicity than carbamazepine, but more hyponatraemia.",
+ "summary": "Oxcarbazepine is a close relative of carbamazepine. It is used for focal epilepsy and, off-label, for trigeminal neuralgia. It has fewer interactions and less effect on the marrow than carbamazepine, but lowers sodium more often.",
  "adult": [
   {
    "for": "Focal epilepsy, add-on",
@@ -68,55 +68,55 @@
   "CrCl below 30 mL/min: start at half the usual dose (300 mg/day) and increase slowly"
  ],
  "hepatic": [
-  "Mild to moderate: no change",
-  "Severe: not studied; use with caution"
+  "No change is needed in mild to moderate impairment.",
+  "It has not been studied in severe impairment, so use it with caution."
  ],
  "pregnancy": [
-  "Data suggest a lower malformation risk than carbamazepine, but fewer exposures are recorded",
-  "Levels of the active metabolite fall in pregnancy: monitor"
+  "Data suggest a lower risk of malformation than with carbamazepine, but fewer exposures are recorded.",
+  "The level of the active metabolite falls in pregnancy, so monitor it."
  ],
  "lactation": [
-  "Passes into milk; watch the infant for drowsiness and poor feeding"
+  "It passes into milk. Watch the infant for drowsiness and poor feeding."
  ],
- "moa": "Prodrug rapidly reduced to its active metabolite (MHD), which blocks voltage-gated sodium channels. It avoids the epoxide pathway and is a weaker enzyme inducer than carbamazepine.",
+ "moa": "It is a prodrug that is quickly reduced to its active metabolite (MHD), which blocks voltage-gated sodium channels. It avoids the epoxide pathway and induces enzymes less than carbamazepine does.",
  "adverse": {
   "common": [
-   "Neurological: dizziness, somnolence, diplopia, ataxia, headache",
-   "Gastrointestinal: nausea and vomiting",
-   "Fatigue"
+   "Dizziness, sleepiness, double vision, ataxia and headache are common.",
+   "Nausea and vomiting may occur.",
+   "Patients may feel tired."
   ],
   "serious": [
-   "Electrolytes: hyponatraemia (below 125 mmol/L in about 2.5%), more than with carbamazepine",
-   "Skin: SJS and TEN, higher with HLA-B*1502",
-   "DRESS and multi-organ hypersensitivity",
-   "Blood: rare agranulocytosis or pancytopenia",
-   "Anaphylaxis and angioedema"
+   "Hyponatraemia is more common than with carbamazepine. Sodium falls below 125 mmol/L in about 2.5%.",
+   "SJS and TEN can occur, and the risk is higher with HLA-B*1502.",
+   "DRESS and multi-organ hypersensitivity can occur.",
+   "Agranulocytosis and pancytopenia are rare.",
+   "Anaphylaxis and angioedema can occur."
   ]
  },
  "interactions": [
-  "Hormonal contraceptives become less effective: add or switch to a non-hormonal method",
-  "Carbamazepine, phenytoin and phenobarbital lower MHD levels",
-  "Above 1200 mg/day can raise phenytoin levels by up to about 40%",
-  "Diuretics, desmopressin and SSRIs: more hyponatraemia"
+  "Hormonal contraceptives become less effective. Add a non-hormonal method or change to one.",
+  "Carbamazepine, phenytoin and phenobarbital lower the MHD level.",
+  "Above 1200 mg/day it can raise the phenytoin level by up to about 40%.",
+  "Diuretics, desmopressin and SSRIs make hyponatraemia more likely."
  ],
  "contra": [
-  "Hypersensitivity to oxcarbazepine or eslicarbazepine"
+  "Do not give it after hypersensitivity to oxcarbazepine or eslicarbazepine."
  ],
  "cautions": [
-  "Previous carbamazepine hypersensitivity: about a quarter to a third cross-react",
-  "Asian ancestry, including Indian: consider HLA-B*1502 testing",
-  "Elderly and patients on sodium-lowering drugs"
+  "About a quarter to a third of patients who reacted to carbamazepine also react to oxcarbazepine.",
+  "Consider testing for HLA-B*1502 in patients of Asian ancestry, which includes Indian patients.",
+  "Take care in older patients and in those on drugs that lower sodium."
  ],
  "boxed": [],
  "admin": [
-  "Oral twice daily, with or without food",
-  "Tablets and suspension are interchangeable at the same dose",
-  "Withdraw gradually"
+  "Give it by mouth twice daily, with or without food.",
+  "Tablets and suspension are interchangeable at the same dose.",
+  "Withdraw it gradually."
  ],
  "monitor": [
-  "Sodium during maintenance, closely in the elderly and with other sodium-lowering drugs",
-  "Rash in the first months",
-  "Kidney function for dosing"
+  "Check sodium during maintenance, and more closely in older patients and with other drugs that lower it.",
+  "Look for a rash in the first months.",
+  "Check kidney function to choose the dose."
  ],
  "refs": [
   "sa_trileptal_pi",

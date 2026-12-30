@@ -1,5 +1,5 @@
 {
- "summary": "Oral glucocorticoid licensed in the US for Duchenne muscular dystrophy from age 2. It slows loss of muscle strength.",
+ "summary": "Deflazacort is an oral glucocorticoid licensed in the US for Duchenne muscular dystrophy from age 2. It slows the loss of muscle strength.",
  "adult": [
   {
    "for": "Duchenne muscular dystrophy (older patients continuing treatment)",
@@ -32,52 +32,52 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "No change in mild to moderate impairment; not studied in severe impairment"
+  "No change is needed in mild to moderate impairment. Severe impairment has not been studied."
  ],
  "pregnancy": [
-  "Corticosteroids may affect the fetus; use only if needed"
+  "Corticosteroids may affect the fetus, so use it only if needed."
  ],
  "lactation": [
-  "Corticosteroids pass into milk; use the lowest dose"
+  "Corticosteroids pass into milk, so use the lowest dose."
  ],
- "moa": "Prodrug of an active glucocorticoid that binds the glucocorticoid receptor and dampens inflammation and muscle fibre damage in dystrophic muscle. About 6 mg is equivalent to 5 mg prednisolone.",
+ "moa": "It is a prodrug. The active glucocorticoid binds its receptor and dampens inflammation and fibre damage in dystrophic muscle. About 6 mg is equivalent to 5 mg of prednisolone.",
  "adverse": {
   "common": [
-   "Cushingoid appearance and weight gain",
-   "Irritability and behaviour change",
-   "Hirsutism, erythema",
-   "Frequent urination"
+   "Weight increases and the face becomes Cushingoid.",
+   "The child may be irritable or behave differently.",
+   "Hair growth and redness of the skin may increase.",
+   "Patients pass urine often."
   ],
   "serious": [
-   "Adrenal suppression",
-   "Cataract",
-   "Osteoporosis and vertebral fractures",
-   "Growth suppression",
-   "Serious skin reactions (rare)"
+   "The adrenal glands can be suppressed.",
+   "Cataract can form.",
+   "Osteoporosis and vertebral fractures can occur.",
+   "Growth can be suppressed.",
+   "Serious skin reactions are rare."
   ]
  },
  "interactions": [
-  "Strong or moderate CYP3A4 inhibitors: give one third of the dose",
-  "Strong or moderate inducers: avoid",
-  "Live vaccines"
+  "With strong or moderate CYP3A4 inhibitors give one third of the dose.",
+  "Avoid strong or moderate enzyme inducers.",
+  "Avoid live vaccines during treatment."
  ],
  "contra": [
-  "Hypersensitivity"
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Infections",
-  "Diabetes",
-  "Behaviour problems"
+  "Take care in infection.",
+  "Take care in diabetes.",
+  "Take care in a child with behaviour problems."
  ],
  "boxed": [],
  "admin": [
-  "Give once daily with or without food; tablets can be crushed into applesauce"
+  "Give it once daily with or without food. Tablets can be crushed into applesauce."
  ],
  "monitor": [
-  "Height, weight and blood pressure",
-  "Glucose",
-  "Eye checks for cataract",
-  "Bone health"
+  "Follow height, weight and blood pressure.",
+  "Check glucose.",
+  "Have the eyes checked for cataract.",
+  "Check bone health."
  ],
  "refs": [
   "r4_emflaza",

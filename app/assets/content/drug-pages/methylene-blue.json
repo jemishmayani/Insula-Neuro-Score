@@ -1,5 +1,5 @@
 {
- "summary": "Antidote for methaemoglobinaemia, for example after benzocaine, prilocaine or nitrates. It also blocks MAO-A, so it can cause serotonin syndrome in people on antidepressants.",
+ "summary": "Methylene blue is the antidote for methaemoglobinaemia, for example after benzocaine, prilocaine or nitrates. It also blocks MAO-A, so it can cause serotonin syndrome in people on antidepressants.",
  "adult": [
   {
    "for": "Methaemoglobinaemia",
@@ -53,51 +53,51 @@
   "Moderate or severe impairment (eGFR 15 to 59): a single 1 mg/kg dose only"
  ],
  "hepatic": [
-  "Monitor for longer: the liver clears it"
+  "The liver clears it, so monitor for longer."
  ],
  "pregnancy": [
-  "Can harm the fetus; use only for life-threatening need"
+  "It can harm the fetus, so use it only for life-threatening need."
  ],
  "lactation": [
-  "Stop breastfeeding during treatment and for 8 days after (US label)"
+  "Stop breastfeeding during treatment and for 8 days after (US label)."
  ],
- "moa": "Changed to leucomethylene blue by NADPH, which turns methaemoglobin back to haemoglobin. This needs G6PD, so it fails and causes haemolysis when G6PD is deficient.",
+ "moa": "NADPH changes it to leucomethylene blue, which turns methaemoglobin back to haemoglobin. This needs G6PD, so in G6PD deficiency it fails and causes haemolysis.",
  "adverse": {
   "common": [
-   "Blue-green urine and skin",
-   "Limb pain, sweating",
-   "Dizziness, headache, nausea"
+   "Urine and skin turn blue-green.",
+   "Limb pain and sweating may occur.",
+   "Dizziness, headache and nausea may occur."
   ],
   "serious": [
-   "Serotonin syndrome",
-   "Haemolysis",
-   "Anaphylaxis",
-   "Methaemoglobinaemia from too high a dose"
+   "Serotonin syndrome can occur.",
+   "Haemolysis can occur.",
+   "Anaphylaxis can occur.",
+   "Too high a dose itself causes methaemoglobinaemia."
   ]
  },
  "interactions": [
-  "SSRIs, SNRIs, MAO inhibitors, tricyclics and serotonergic opioids: serotonin syndrome, sometimes fatal",
-  "Fluoxetine: the risk lasts for weeks after stopping"
+  "SSRIs, SNRIs, MAO inhibitors, tricyclics and serotonergic opioids can cause serotonin syndrome with it, sometimes fatal.",
+  "With fluoxetine the risk lasts for weeks after stopping."
  ],
  "contra": [
-  "G6PD deficiency",
-  "Severe hypersensitivity"
+  "Do not give it in G6PD deficiency.",
+  "Do not give it after severe hypersensitivity to it."
  ],
  "cautions": [
-  "Exchange transfusion or hyperbaric oxygen are alternatives in G6PD deficiency"
+  "In G6PD deficiency exchange transfusion or hyperbaric oxygen are alternatives."
  ],
  "boxed": [
-  "Serious or fatal serotonin syndrome with serotonergic drugs and opioids: avoid the combination"
+  "Serious or fatal serotonin syndrome can occur with serotonergic drugs and opioids, so avoid the combination."
  ],
  "admin": [
-  "Dilute in glucose 5%, not saline (it can precipitate)",
-  "Never inject under the skin or into the spine: tissue and cord damage"
+  "Dilute it in glucose 5%, not in saline, where it can precipitate.",
+  "Never inject it under the skin or into the spine, because it damages tissue and the cord."
  ],
  "monitor": [
-  "Methaemoglobin by co-oximetry: pulse oximetry reads falsely low",
-  "ECG and blood pressure",
-  "Clonus, agitation and temperature for at least 4 hours",
-  "Haemoglobin"
+  "Measure methaemoglobin by co-oximetry, because pulse oximetry reads falsely low.",
+  "Monitor ECG and blood pressure.",
+  "Watch for clonus, agitation and fever for at least 4 hours.",
+  "Check haemoglobin."
  ],
  "refs": [
   "r6_provayblue"

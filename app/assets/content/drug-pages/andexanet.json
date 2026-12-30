@@ -1,5 +1,5 @@
 {
- "summary": "Recombinant factor Xa decoy that binds apixaban and rivaroxaban. It improved haemostasis in factor Xa inhibitor ICH but raised thrombosis; it was withdrawn from the US in December 2025.",
+ "summary": "Andexanet alfa is a decoy form of factor Xa that binds apixaban and rivaroxaban. In intracranial haemorrhage on a factor Xa inhibitor it improved haemostasis but caused more thrombosis. It was withdrawn from the US in December 2025.",
  "adult": [
   {
    "for": "Life-threatening bleeding on apixaban or rivaroxaban (UK licence)",
@@ -35,46 +35,46 @@
   "There are no data, and it is not recommended"
  ],
  "lactation": [
-  "Unknown; stop breastfeeding during treatment"
+  "It is not known whether it enters milk. Stop breastfeeding during treatment."
  ],
- "moa": "A modified, inactive factor Xa that soaks up factor Xa inhibitors. It also binds tissue factor pathway inhibitor, which adds an independent procoagulant effect.",
+ "moa": "It is a modified, inactive factor Xa that soaks up factor Xa inhibitors. It also binds tissue factor pathway inhibitor, which adds a clotting effect of its own.",
  "adverse": {
   "common": [
-   "Fever",
-   "Infusion reactions (mild)",
-   "Urinary tract infection and pneumonia (bleeding trials)"
+   "Fever may occur.",
+   "Mild infusion reactions may occur.",
+   "Urinary tract infection and pneumonia occurred in the bleeding trials."
   ],
   "serious": [
-   "Thrombosis: ischaemic stroke, MI, DVT, PE (about 10 to 15%)",
-   "Cardiac arrest and sudden death",
-   "Heparin unresponsiveness"
+   "Ischaemic stroke, MI, DVT or PE occurs in about 10 to 15%.",
+   "Cardiac arrest and sudden death have occurred.",
+   "The patient can become unresponsive to heparin."
   ]
  },
  "interactions": [
-  "Unfractionated heparin given afterwards may not work; avoid before heparinisation",
-  "PCC, factor VIIa and plasma: avoid unless essential",
-  "Not for edoxaban, enoxaparin or other heparins"
+  "Unfractionated heparin given afterwards may not work, so avoid andexanet before heparinisation.",
+  "Avoid PCC, factor VIIa and plasma with it unless they are essential.",
+  "It is not for edoxaban, enoxaparin or other heparins."
  ],
  "contra": [
-  "Hypersensitivity, including to hamster proteins"
+  "Do not give it in hypersensitivity to it or to hamster proteins."
  ],
  "cautions": [
-  "Not for pre-treatment before urgent surgery",
-  "Unknown dose or timing: no dose recommendation in the UK SmPC",
-  "Anti-Xa assays underestimate reversal"
+  "Do not use it as preparation for urgent surgery.",
+  "When the dose or timing of the anticoagulant is unknown, the UK label gives no dose.",
+  "Anti-Xa assays underestimate the reversal."
  ],
  "boxed": [
-  "Thromboembolism, ischaemic events, cardiac arrest and sudden death; restart anticoagulation as soon as safe"
+  "Thromboembolism, ischaemic events, cardiac arrest and sudden death can occur. Restart anticoagulation as soon as it is safe."
  ],
  "admin": [
-  "Reconstitute each 200 mg vial with 20 mL water; give undiluted",
-  "Use a 0.2 or 0.22 micron in-line filter",
-  "Start the infusion within 2 minutes of the bolus"
+  "Reconstitute each 200 mg vial with 20 mL of water, and give it undiluted.",
+  "Use a 0.2 or 0.22 micron in-line filter.",
+  "Start the infusion within 2 minutes of the bolus."
  ],
  "monitor": [
-  "Clinical haemostasis and haematoma growth",
-  "Signs of thrombosis for weeks",
-  "Restart anticoagulation when safe; effect lasts about 2 hours"
+  "Judge haemostasis clinically, and look for growth of the haematoma.",
+  "Look for signs of thrombosis for weeks.",
+  "Restart anticoagulation when it is safe. The effect lasts about 2 hours."
  ],
  "refs": [
   "d04_ondexxya_uk",

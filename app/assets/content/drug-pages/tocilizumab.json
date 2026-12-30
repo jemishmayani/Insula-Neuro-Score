@@ -1,5 +1,5 @@
 {
- "summary": "Blocks interleukin-6. It spares steroids in giant cell arteritis, treats cytokine release syndrome after CAR-T therapy, and is a second-line option in new-onset refractory status epilepticus. It hides the CRP rise and fever of infection.",
+ "summary": "Tocilizumab blocks interleukin-6. It spares steroids in giant cell arteritis and treats cytokine release syndrome after CAR-T therapy. It is a second-line option in new-onset refractory status epilepticus. It hides the CRP rise and fever of infection.",
  "adult": [
   {
    "for": "Giant cell arteritis, with a tapering steroid",
@@ -75,56 +75,56 @@
   }
  ],
  "renal": [
-  "No change in mild or moderate impairment; severe not studied"
+  "No change is needed in mild or moderate impairment. It has not been studied in severe impairment."
  ],
  "hepatic": [
-  "Not recommended in active liver disease"
+  "It is not recommended in active liver disease."
  ],
  "pregnancy": [
-  "Limited data; use only if needed"
+  "Data are limited, so use it only if needed."
  ],
  "lactation": [
-  "Limited data; weigh benefit and risk"
+  "Data are limited. Weigh the benefit against the risk."
  ],
- "moa": "Blocks both the soluble and membrane forms of the interleukin-6 receptor, damping inflammation.",
+ "moa": "It blocks both the soluble and membrane forms of the interleukin-6 receptor, which damps inflammation.",
  "adverse": {
   "common": [
-   "Colds, headache",
-   "Raised blood pressure and cholesterol",
-   "Raised liver enzymes"
+   "Colds and headache are common.",
+   "Blood pressure and cholesterol may rise.",
+   "Liver enzymes may rise."
   ],
   "serious": [
-   "Serious infection, including tuberculosis",
-   "Bowel perforation",
-   "Liver injury",
-   "Low neutrophils or platelets",
-   "Anaphylaxis"
+   "Serious infection can occur, including tuberculosis.",
+   "The bowel can perforate.",
+   "The liver can be injured.",
+   "Neutrophils or platelets can fall.",
+   "Anaphylaxis can occur."
   ]
  },
  "interactions": [
-  "As inflammation settles, CYP enzymes recover: warfarin, ciclosporin and similar levels may fall",
-  "Live vaccines: avoid",
-  "Other biologics: avoid"
+  "As inflammation settles, CYP enzymes recover. Levels of warfarin, ciclosporin and similar drugs may then fall.",
+  "Avoid live vaccines.",
+  "Avoid other biologics."
  ],
  "contra": [
-  "Hypersensitivity",
-  "Active severe infection (UK label)"
+  "Do not give it to a patient with hypersensitivity to it.",
+  "Do not give it in active severe infection (UK label)."
  ],
  "cautions": [
-  "Diverticulitis or steroid use: perforation",
-  "Do not start with neutrophils under 2000/mm³, platelets under 100,000/mm³ or ALT or AST above 1.5 times normal (not applied to cytokine release)"
+  "In diverticulitis or with steroids the bowel may perforate.",
+  "Do not start it with neutrophils under 2000/mm³, platelets under 100,000/mm³, or ALT or AST above 1.5 times normal. These limits are not applied to cytokine release."
  ],
  "boxed": [
-  "Serious infections, sometimes fatal, including tuberculosis: test and treat latent TB first"
+  "Serious infections, including tuberculosis, can occur and are sometimes fatal. Test for and treat latent TB first."
  ],
  "admin": [
-  "Infuse IV over 1 hour, never as a bolus",
-  "Cytokine release syndrome: IV route only"
+  "Infuse it IV over 1 hour, never as a bolus.",
+  "For cytokine release syndrome use only the IV route."
  ],
  "monitor": [
-  "Neutrophils, platelets, liver tests every 4 to 8 weeks at first",
-  "Lipids",
-  "Infection by examination and cultures: CRP is unreliable"
+  "Check neutrophils, platelets and liver tests every 4 to 8 weeks at first.",
+  "Check lipids.",
+  "Look for infection by examination and cultures, because CRP is unreliable."
  ],
  "refs": [
   "r7_actemra",

@@ -1,5 +1,5 @@
 {
- "summary": "Topical TRPV1 agonist for localised peripheral neuropathic pain. The 8% patch is a second-line clinic treatment; the 0.075% cream is applied by the patient several times a day.",
+ "summary": "Capsaicin is a TRPV1 agonist put on the skin for localised peripheral neuropathic pain. The 8% patch is a second-line treatment given in a clinic. Patients apply the 0.075% cream themselves several times a day.",
  "adult": [
   {
    "for": "Peripheral neuropathic pain, including post-herpetic neuralgia",
@@ -36,53 +36,53 @@
  "paeds": [],
  "paeds_note": "Not established in children; both products are for adults.",
  "renal": [
-  "No dose change; very little reaches the blood"
+  "No dose change is needed, because very little reaches the blood."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Minimal systemic exposure; no known harm, but data are limited"
+  "Very little reaches the blood and no harm is known, but data are limited."
  ],
  "lactation": [
-  "After the patch, some advise stopping breastfeeding on the day of treatment; cream unlikely to matter if not on the breast"
+  "After the patch some advise stopping breastfeeding on the day of treatment. The cream is unlikely to matter unless it is on the breast."
  ],
- "moa": "Activates TRPV1 channels on nociceptive C fibres, causing an initial burn then defunctionalisation and retraction of epidermal nerve endings, which reduces pain for weeks to months.",
+ "moa": "It activates TRPV1 channels on pain-carrying C fibres. The skin burns at first, and then the nerve endings stop working and retract, which reduces pain for weeks to months.",
  "adverse": {
   "common": [
-   "Skin: burning, redness, pain and itching at the site, worst during and soon after application",
-   "Short-lived rise in blood pressure from treatment pain",
-   "Cough or sneezing if inhaled"
+   "The site burns, reddens, hurts and itches, most during and soon after application.",
+   "Treatment pain may raise blood pressure for a short time.",
+   "Inhaling it may cause cough or sneezing."
   ],
   "serious": [
-   "Burns if left on too long or applied to the wrong area",
-   "Eye and mucosal irritation on contact",
-   "Reduced sensation at the site, usually temporary"
+   "It can burn the skin if it is left on too long or put on the wrong area.",
+   "It irritates the eyes and mucous membranes on contact.",
+   "Sensation at the site can fall, usually for a time."
   ]
  },
  "interactions": [
-  "No significant systemic interactions"
+  "It has no significant systemic interactions."
  ],
  "contra": [
-  "Hypersensitivity to capsaicin",
-  "Broken or inflamed skin",
-  "Patch: face, scalp above the hairline or near mucous membranes"
+  "Do not give it after hypersensitivity to capsaicin.",
+  "Do not put it on broken or inflamed skin.",
+  "Do not put the patch on the face, on the scalp above the hairline or near mucous membranes."
  ],
  "cautions": [
-  "Uncontrolled hypertension or recent cardiovascular event: pain can raise blood pressure",
-  "Reduced sensation in the feet: check the skin carefully",
-  "Cream: wash hands after use and avoid hot showers soon after"
+  "Pain can raise blood pressure, so take care in uncontrolled hypertension or after a recent cardiovascular event.",
+  "If the feet have reduced sensation, check the skin carefully.",
+  "With the cream wash the hands after use, and avoid hot showers soon after."
  ],
  "boxed": [],
  "admin": [
-  "Patch: wear nitrile gloves, use a ventilated room, mark the painful area and cut patch to size",
-  "Topical anaesthetic or oral analgesia beforehand is optional",
-  "Remove with the cleansing gel, then wash the skin",
-  "Cool packs and oral analgesia for post-treatment pain"
+  "For the patch wear nitrile gloves, use a ventilated room, mark the painful area and cut the patch to size.",
+  "A topical anaesthetic or oral analgesia beforehand is optional.",
+  "Remove it with the cleansing gel, and then wash the skin.",
+  "Use cool packs and oral analgesia for pain after treatment."
  ],
  "monitor": [
-  "Blood pressure during the patch session",
-  "Pain scores at 2 to 12 weeks to decide on repeat"
+  "Check blood pressure during the patch session.",
+  "Score pain at 2 to 12 weeks to decide whether to repeat it."
  ],
  "refs": [
   "pn_qutenza_eu",

@@ -1,5 +1,5 @@
 {
- "summary": "Inexpensive volatile anaesthetic used for maintenance; pungent, so IV induction is usual. Widely used in Indian theatres. Above about 1 MAC it dilates cerebral vessels and can raise ICP.",
+ "summary": "Isoflurane is an inexpensive volatile anaesthetic for maintenance, and is widely used in Indian theatres. It is pungent, so induction is usually IV. Above about 1 MAC it dilates cerebral vessels and can raise ICP.",
  "adult": [
   {
    "for": "Induction (uncommon)",
@@ -43,58 +43,58 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change; minimal metabolism to fluoride"
+  "No dose change is needed, because little of it is metabolised to fluoride."
  ],
  "hepatic": [
-  "Contraindicated after unexplained hepatitis with a previous halogenated anaesthetic",
-  "Otherwise no dose change"
+  "It is contraindicated after unexplained hepatitis with a previous halogenated anaesthetic.",
+  "Otherwise no dose change is needed."
  ],
  "pregnancy": [
-  "Relaxes the uterus at higher concentrations",
-  "FDA class warning on repeated or long third-trimester exposure"
+  "It relaxes the uterus at higher concentrations.",
+  "The FDA warns about repeated or long anaesthetic exposure in the third trimester."
  ],
  "lactation": [
   "Very little enters milk, and breastfeeding can resume once the mother is awake"
  ],
- "moa": "Enhances GABA-A and glycine receptor function and inhibits excitatory channels. Lowers cerebral metabolic rate; cerebral vasodilation increases above about 1 MAC.",
+ "moa": "It enhances GABA-A and glycine receptor function and inhibits excitatory channels. It lowers the cerebral metabolic rate. Cerebral vasodilation increases above about 1 MAC.",
  "adverse": {
   "common": [
-   "Cardiovascular: hypotension from vasodilation, reflex tachycardia",
-   "Respiratory: dose-related depression; airway irritation at induction",
-   "Shivering, nausea and vomiting, emergence delirium"
+   "Vasodilation causes hypotension and a reflex tachycardia.",
+   "Breathing is depressed as the dose rises, and the airway is irritated at induction.",
+   "Shivering, nausea, vomiting and delirium may occur on waking."
   ],
   "serious": [
-   "Malignant hyperthermia in susceptible patients",
-   "Postoperative hepatitis (rare, occasionally fatal)",
-   "Hyperkalaemia in children with neuromuscular disease",
-   "QT prolongation",
-   "Raised ICP at high concentrations"
+   "It can trigger malignant hyperthermia in susceptible patients.",
+   "Hepatitis after surgery is rare and occasionally fatal.",
+   "Hyperkalaemia can occur in children with neuromuscular disease.",
+   "The QT interval may lengthen.",
+   "ICP can rise at high concentrations."
   ]
  },
  "interactions": [
-  "Neuromuscular blockers: potentiated",
-  "Nitrous oxide, opioids and benzodiazepines: lower MAC",
-  "Calcium-channel blockers: marked hypotension; beta blockers: exaggerated effects",
-  "Adrenaline: myocardial sensitisation"
+  "It strengthens the effect of neuromuscular blockers.",
+  "Nitrous oxide, opioids and benzodiazepines lower its MAC.",
+  "Calcium-channel blockers can cause marked hypotension with it, and the effects of beta blockers are exaggerated.",
+  "It sensitises the heart to adrenaline."
  ],
  "contra": [
-  "Known or suspected susceptibility to malignant hyperthermia",
-  "Sensitivity to isoflurane or other halogenated agents",
-  "Hepatitis or unexplained liver dysfunction after a previous halogenated anaesthetic"
+  "Do not give it to a patient with known or suspected susceptibility to malignant hyperthermia.",
+  "Do not give it after sensitivity to isoflurane or another halogenated agent.",
+  "Do not give it after hepatitis or unexplained liver dysfunction with a previous halogenated anaesthetic."
  ],
  "cautions": [
-  "Raised ICP",
-  "Coronary disease: avoid tachycardia",
-  "Dantrolene must be available"
+  "Take care when intracranial pressure is raised.",
+  "Avoid tachycardia in coronary disease.",
+  "Dantrolene must be available."
  ],
  "boxed": [],
  "admin": [
-  "Agent-specific calibrated vaporiser",
-  "Scavenge waste gas"
+  "Use a calibrated vaporiser made for isoflurane.",
+  "Scavenge the waste gas."
  ],
  "monitor": [
-  "End-tidal agent and MAC",
-  "Blood pressure, ECG, end-tidal CO2, temperature"
+  "Monitor the end-tidal agent and MAC.",
+  "Monitor blood pressure, ECG, end-tidal CO2 and temperature."
  ],
  "refs": [
   "r3a_forane",

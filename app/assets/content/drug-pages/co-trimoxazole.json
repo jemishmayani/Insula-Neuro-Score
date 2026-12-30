@@ -1,5 +1,5 @@
 {
- "summary": "Trimethoprim with sulfamethoxazole. Neuro uses include Toxoplasma encephalitis, Listeria meningitis in penicillin allergy and Nocardia brain abscess; it also treats and prevents Pneumocystis pneumonia.",
+ "summary": "Co-trimoxazole combines trimethoprim with sulfamethoxazole. In neurology it treats Toxoplasma encephalitis, Listeria meningitis in penicillin allergy, and Nocardia brain abscess. It also treats and prevents Pneumocystis pneumonia.",
  "adult": [
   {
    "for": "Toxoplasma encephalitis",
@@ -92,67 +92,67 @@
  "renal": [
   "CrCl 15 to 30 mL/min: half dose",
   "CrCl under 15 mL/min: not recommended unless levels can be monitored",
-  "Measure sulfamethoxazole levels every 2 to 3 days in kidney impairment"
+  "In kidney impairment measure sulfamethoxazole levels every 2 to 3 days."
  ],
  "hepatic": [
-  "Contraindicated in severe hepatic impairment"
+  "It is contraindicated in severe hepatic impairment."
  ],
  "pregnancy": [
-  "Contraindicated in the first trimester (folate antagonist)",
-  "Avoid near term (neonatal jaundice); give folic acid if used"
+  "It is contraindicated in the first trimester, because it is a folate antagonist.",
+  "Avoid it near term, because the newborn can become jaundiced. Give folic acid if it is used."
  ],
  "lactation": [
-  "Passes into milk; avoid if the infant is under 8 weeks, jaundiced or G6PD deficient"
+  "It passes into milk. Avoid it if the infant is under 8 weeks, jaundiced or G6PD deficient."
  ],
- "moa": "Sulfamethoxazole blocks dihydropteroate synthase and trimethoprim blocks dihydrofolate reductase, two steps in bacterial folate synthesis. The pair is synergistic and active against Toxoplasma, Pneumocystis, Listeria and Nocardia.",
+ "moa": "Sulfamethoxazole blocks dihydropteroate synthase and trimethoprim blocks dihydrofolate reductase, which are two steps in bacterial folate synthesis. Together they work better than either alone, and are active against Toxoplasma, Pneumocystis, Listeria and Nocardia.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea, vomiting",
-   "Skin: rash, itch",
-   "Electrolytes: hyperkalaemia, hyponatraemia",
-   "Laboratory: rising creatinine from blocked secretion"
+   "Nausea and vomiting are common.",
+   "Rash and itching are common.",
+   "Potassium may rise and sodium may fall.",
+   "Creatinine may rise, because the kidney secretes less of it."
   ],
   "serious": [
-   "Stevens-Johnson syndrome, TEN and DRESS, highest in the first weeks",
-   "Bone marrow suppression and megaloblastic anaemia",
-   "Haemolysis in G6PD deficiency",
-   "Aseptic meningitis",
-   "Hepatitis"
+   "Stevens-Johnson syndrome, TEN and DRESS can occur, most often in the first weeks.",
+   "The marrow can be suppressed, and megaloblastic anaemia can occur.",
+   "In G6PD deficiency it can cause haemolysis.",
+   "Aseptic meningitis can occur.",
+   "Hepatitis can occur."
   ]
  },
  "interactions": [
-  "Methotrexate: serious toxicity",
-  "Warfarin: INR rises",
-  "Phenytoin: levels rise",
-  "ACE inhibitors, ARBs, spironolactone: hyperkalaemia",
-  "Pyrimethamine above 25 mg a week: megaloblastic anaemia",
-  "Ciclosporin: worse kidney function",
-  "Digoxin: levels rise in older people"
+  "It can make methotrexate seriously toxic.",
+  "With warfarin the INR rises.",
+  "It raises the phenytoin level.",
+  "ACE inhibitors, ARBs and spironolactone add to hyperkalaemia.",
+  "Pyrimethamine above 25 mg a week can cause megaloblastic anaemia with it.",
+  "With ciclosporin kidney function worsens.",
+  "In older people digoxin levels rise."
  ],
  "contra": [
-  "Hypersensitivity to sulfonamides or trimethoprim",
-  "Severe liver impairment",
-  "Severe kidney impairment without level monitoring",
-  "Previous drug-induced immune thrombocytopenia with either component",
-  "Acute porphyria",
-  "First trimester of pregnancy"
+  "Do not give it after hypersensitivity to a sulfonamide or trimethoprim.",
+  "Do not give it in severe liver impairment.",
+  "Do not give it in severe kidney impairment unless levels are monitored.",
+  "Do not give it if either component has caused immune thrombocytopenia before.",
+  "Do not give it in acute porphyria.",
+  "Do not give it in the first trimester of pregnancy."
  ],
  "cautions": [
-  "HIV: adverse reactions are more frequent",
-  "G6PD deficiency (common in parts of India)",
-  "Older people and folate deficiency"
+  "Adverse reactions are more frequent in HIV.",
+  "Take care in G6PD deficiency, which is common in parts of India.",
+  "Take care in older people and in folate deficiency."
  ],
  "boxed": [],
  "admin": [
-  "Dilute IV: 5 mL in 125 mL, 10 mL in 250 mL; infuse over 60 to 90 minutes",
-  "Fluid restriction: 5 mL in 75 mL glucose 5% over up to 1 hour",
-  "Discard if cloudy or crystals form"
+  "For IV use dilute 5 mL in 125 mL or 10 mL in 250 mL, and infuse it over 60 to 90 minutes.",
+  "When fluid is restricted, dilute 5 mL in 75 mL of glucose 5% and give it over up to 1 hour.",
+  "Discard it if it becomes cloudy or crystals form."
  ],
  "monitor": [
-  "Potassium and sodium",
-  "Full blood count on long courses",
-  "Kidney function; drug levels in kidney impairment",
-  "Rash, especially in the first weeks"
+  "Check potassium and sodium.",
+  "Check the full blood count on long courses.",
+  "Check kidney function, and drug levels in kidney impairment.",
+  "Look for a rash, especially in the first weeks."
  ],
  "refs": [
   "r3n_cotrimoxazole",

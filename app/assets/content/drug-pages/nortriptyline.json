@@ -1,5 +1,5 @@
 {
- "summary": "Secondary-amine tricyclic, the active metabolite of amitriptyline, used off-label for neuropathic pain and headache prevention. Causes less sedation and fewer anticholinergic effects than amitriptyline.",
+ "summary": "Nortriptyline is a tricyclic and the active metabolite of amitriptyline. It is used off-label for neuropathic pain and to prevent headache. It sedates less than amitriptyline and has fewer anticholinergic effects.",
  "adult": [
   {
    "for": "Neuropathic pain or headache prevention (off-label)",
@@ -42,63 +42,63 @@
  "paeds": [],
  "paeds_note": "Not recommended in children under 12; adolescent dosing is in the adult section.",
  "renal": [
-  "No set adjustment; start low"
+  "There is no set adjustment, so start low."
  ],
  "hepatic": [
-  "Avoid in severe liver disease (UK SmPC)",
-  "Otherwise use lower doses and titrate slowly"
+  "Avoid it in severe liver disease (UK label).",
+  "In other liver disease use lower doses and titrate slowly."
  ],
  "pregnancy": [
-  "Use only if needed; neonatal withdrawal after late exposure"
+  "Use it only if needed. After late exposure the newborn may have withdrawal."
  ],
  "lactation": [
-  "Small amounts in milk; UK SmPC advises against breastfeeding"
+  "Small amounts enter milk. The UK label advises against breastfeeding."
  ],
- "moa": "Mainly blocks noradrenaline reuptake, with weaker serotonin reuptake inhibition, enhancing descending pain inhibition. Its receptor blockade (muscarinic, H1, alpha-1) is weaker than amitriptyline's.",
+ "moa": "It mainly blocks noradrenaline reuptake, and serotonin reuptake less, which strengthens the brain's own pain inhibition. It blocks muscarinic, H1 and alpha-1 receptors less than amitriptyline does.",
  "adverse": {
   "common": [
-   "Anticholinergic: dry mouth, constipation, blurred vision, urinary hesitancy",
-   "Nervous system: drowsiness, tremor",
-   "Cardiovascular: postural hypotension, tachycardia"
+   "Dry mouth, constipation, blurred vision and slow urination may occur.",
+   "Drowsiness and tremor may occur.",
+   "Blood pressure may fall on standing, and the heart may beat fast."
   ],
   "serious": [
-   "Conduction delay, QT prolongation and arrhythmia; very toxic in overdose",
-   "Seizures",
-   "Serotonin syndrome with serotonergic drugs",
-   "Hyponatraemia",
-   "Mania in bipolar disorder"
+   "Conduction delay, QT prolongation and arrhythmia can occur. It is very toxic in overdose.",
+   "Seizures can occur.",
+   "Serotonergic drugs with it can cause serotonin syndrome.",
+   "Sodium can fall.",
+   "In bipolar disorder mania can occur."
   ]
  },
  "interactions": [
-  "MAO inhibitors, linezolid, IV methylene blue: contraindicated",
-  "Fluoxetine, paroxetine, bupropion, cimetidine: higher levels",
-  "Tramadol and other serotonergic drugs: serotonin syndrome",
-  "QT-prolonging drugs: arrhythmia",
-  "Alcohol, opioids, sedatives: additive sedation"
+  "MAO inhibitors, linezolid and IV methylene blue are contraindicated.",
+  "Fluoxetine, paroxetine, bupropion and cimetidine raise its level.",
+  "Tramadol and other serotonergic drugs can cause serotonin syndrome with it.",
+  "Drugs that prolong the QT interval can cause arrhythmia with it.",
+  "Alcohol, opioids and sedatives add to sedation."
  ],
  "contra": [
-  "Recent myocardial infarction, heart block or arrhythmia",
-  "With or within 14 days of an MAO inhibitor",
-  "Severe liver disease and mania (UK SmPC)",
-  "Breastfeeding (UK SmPC)"
+  "Do not give it after a recent myocardial infarction, or in heart block or arrhythmia.",
+  "Do not give it with an MAO inhibitor or within 14 days of one.",
+  "Do not give it in severe liver disease or mania (UK label).",
+  "Do not give it during breastfeeding (UK label)."
  ],
  "cautions": [
-  "Angle-closure glaucoma and prostatic enlargement",
-  "Epilepsy",
-  "Prescribe small quantities to people at risk of self-harm",
-  "Indian fixed-dose combinations with pregabalin: check each component"
+  "Take care in angle-closure glaucoma and prostatic enlargement.",
+  "Take care in epilepsy.",
+  "Prescribe small quantities to people at risk of self-harm.",
+  "Indian fixed-dose combinations may contain pregabalin, so check each component."
  ],
  "boxed": [
-  "Antidepressants raise the risk of suicidal thoughts and behaviour in children, adolescents and young adults; watch all patients for worsening mood"
+  "Antidepressants raise the risk of suicidal thoughts and behaviour in children, adolescents and young adults. Watch all patients for worsening mood."
  ],
  "admin": [
-  "Usually once at night",
-  "Taper when stopping"
+  "Give it usually once at night.",
+  "Taper it when stopping."
  ],
  "monitor": [
-  "ECG in heart disease, older people or higher doses",
-  "Mood and suicidal thoughts",
-  "Plasma level above 100 mg/day"
+  "Check the ECG in heart disease, in older people and at higher doses.",
+  "Ask about mood and suicidal thoughts.",
+  "Above 100 mg/day check the plasma level."
  ],
  "refs": [
   "pn_nortrip_us",

@@ -53,20 +53,20 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No set dose change, but conversion is faster and the free phenytoin fraction rises: follow free levels",
-  "Each mg PE carries phosphate (about 0.0037 mmol): consider the load in kidney failure"
+  "There is no set dose change, but conversion is faster and the free phenytoin fraction rises, so follow free levels.",
+  "Each mg PE carries about 0.0037 mmol of phosphate. Consider this load in kidney failure."
  ],
  "hepatic": [
-  "No set dose change; free fraction rises, so follow free phenytoin levels"
+  "There is no set dose change. The free fraction rises, so follow free phenytoin levels."
  ],
  "pregnancy": [
-  "As phenytoin: higher risk of malformations; levels fall in pregnancy",
-  "Give vitamin K to the mother before delivery and to the newborn"
+  "The risks are those of phenytoin. Malformations are more likely, and levels fall during pregnancy.",
+  "Give vitamin K to the mother before delivery and to the newborn."
  ],
  "lactation": [
-  "Phenytoin passes into milk in low amounts; generally compatible"
+  "Phenytoin passes into milk in low amounts and is generally compatible with breastfeeding."
  ],
- "moa": "Phosphatases split it to phenytoin (conversion half-life about 15 minutes), which blocks voltage-gated sodium channels. Its neutral pH and water solubility explain the faster safe rate and fewer local injuries.",
+ "moa": "Phosphatases split it into phenytoin, with a conversion half-life of about 15 minutes, and phenytoin blocks voltage-gated sodium channels. Its neutral pH and water solubility explain the faster safe rate and the fewer local injuries.",
  "adverse": {
   "common": [
    "Burning, itching or tingling, often in the groin, may occur during the infusion. Slow the rate and it settles.",
@@ -96,8 +96,8 @@
   "Remember its phosphate content when phosphate is restricted."
  ],
  "boxed": [
-  "Hypotension and arrhythmia with fast infusion: adults no faster than 150 mg PE/min",
-  "Children no faster than 2 mg PE/kg/min or 150 mg PE/min, whichever is slower; monitor the heart"
+  "A fast infusion causes hypotension and arrhythmia. In adults give no faster than 150 mg PE/min.",
+  "In children give no faster than 2 mg PE/kg/min or 150 mg PE/min, whichever is slower, and monitor the heart."
  ],
  "admin": [
   "Prescribe, dispense and give it only in mg PE. The figure 50 mg PE/mL on the vial is its strength, not its total content.",

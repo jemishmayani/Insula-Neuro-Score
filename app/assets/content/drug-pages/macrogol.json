@@ -1,5 +1,5 @@
 {
- "summary": "Laxative of choice for neurogenic bowel, opioid constipation and long ICU stays. Causes less wind than lactulose. Straining raises ICP, so prevent constipation early in brain injury.",
+ "summary": "Macrogol is the laxative of choice for neurogenic bowel, constipation from opioids and long ICU stays. It causes less wind than lactulose. Straining raises ICP, so prevent constipation early in brain injury.",
  "adult": [
   {
    "for": "Constipation",
@@ -27,46 +27,46 @@
  ],
  "paeds_note": "Children under 12 need the paediatric half-strength product and its own dose steps.",
  "renal": [
-  "No change; impaction dose: no data"
+  "No change is needed. For the impaction dose there are no data."
  ],
  "hepatic": [
-  "No change"
+  "No change is needed."
  ],
  "pregnancy": [
-  "Can be used"
+  "It can be used."
  ],
  "lactation": [
-  "Can be used"
+  "It can be used."
  ],
- "moa": "Holds water in the bowel, softening and enlarging the stool.",
+ "moa": "It holds water in the bowel, which softens and enlarges the stool.",
  "adverse": {
   "common": [
-   "Bloating, cramps, diarrhoea",
-   "Nausea"
+   "Bloating, cramps and diarrhoea may occur.",
+   "Nausea may occur."
   ],
   "serious": [
-   "Electrolyte disturbance with impaction doses",
-   "Aspiration if swallowing is unsafe"
+   "Impaction doses can disturb electrolytes.",
+   "If swallowing is unsafe the patient can aspirate it."
   ]
  },
  "interactions": [
-  "Starch-based thickeners turn thin: aspiration risk in dysphagia",
-  "Antiepileptic absorption may fall briefly during impaction doses"
+  "It thins starch-based thickeners, so patients with dysphagia can aspirate.",
+  "During impaction doses antiseizure medicines may be absorbed less for a short time."
  ],
  "contra": [
-  "Bowel obstruction or perforation, ileus",
-  "Severe inflammatory bowel disease, toxic megacolon"
+  "Do not give it in bowel obstruction, perforation or ileus.",
+  "Do not give it in severe inflammatory bowel disease or toxic megacolon."
  ],
  "cautions": [
-  "Dysphagia or reduced consciousness: give by tube",
-  "Heart failure: not more than 2 sachets in an hour"
+  "In dysphagia or reduced consciousness give it by tube.",
+  "In heart failure give no more than 2 sachets in an hour."
  ],
  "admin": [
-  "Can go down a feeding tube"
+  "It can go down a feeding tube."
  ],
  "monitor": [
-  "Bowel chart",
-  "Electrolytes in impaction treatment"
+  "Keep a bowel chart.",
+  "During impaction treatment check electrolytes."
  ],
  "refs": [
   "r8_macrogol"

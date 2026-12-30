@@ -1,5 +1,5 @@
 {
- "summary": "Triazole antifungal for cryptococcal meningitis (with amphotericin and flucytosine), consolidation and maintenance, CNS candidiasis step-down and candidaemia. It raises phenytoin and carbamazepine levels.",
+ "summary": "Fluconazole is a triazole antifungal. It treats cryptococcal meningitis, with amphotericin and flucytosine at first and then alone for consolidation and maintenance. It is also used for candidaemia and as step-down treatment in CNS candidiasis. It raises phenytoin and carbamazepine levels.",
  "adult": [
   {
    "for": "Cryptococcal meningitis",
@@ -67,65 +67,65 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Give the usual loading dose",
+  "Give the usual loading dose.",
   "CrCl 50 mL/min or less: 50% of the usual dose",
-  "Haemodialysis: full dose after each session"
+  "On haemodialysis give a full dose after each session."
  ],
  "hepatic": [
-  "No set adjustment; stop if clinical liver disease develops"
+  "There is no set adjustment. Stop it if clinical liver disease develops."
  ],
  "pregnancy": [
-  "Avoid unless life-threatening infection; high doses in the first trimester linked to birth defects",
-  "Women on 400 to 800 mg a day: contraception during and for 1 week after"
+  "Avoid it unless the infection is life-threatening. High doses in the first trimester are linked to birth defects.",
+  "Women on 400 to 800 mg a day need contraception during treatment and for 1 week after."
  ],
  "lactation": [
-  "Low levels after single doses; no data for high doses; use with caution"
+  "Levels are low after single doses. There are no data for high doses, so use it with caution."
  ],
- "moa": "Inhibits fungal lanosterol 14-alpha-demethylase (CYP51), stopping ergosterol synthesis. Fungistatic against Candida and Cryptococcus; good CSF penetration. Inhibits human CYP2C9, 2C19 and 3A4.",
+ "moa": "It inhibits fungal lanosterol 14-alpha-demethylase (CYP51), which stops ergosterol synthesis. It stops Candida and Cryptococcus growing without killing them, and enters CSF well. It also inhibits human CYP2C9, 2C19 and 3A4.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea, abdominal pain, diarrhoea",
-   "Nervous system: headache",
-   "Skin: rash",
-   "Laboratory: raised liver enzymes"
+   "Nausea, abdominal pain and diarrhoea may occur.",
+   "Headache may occur.",
+   "A rash may appear.",
+   "Liver enzymes may rise."
   ],
   "serious": [
-   "Hepatotoxicity, rarely fatal",
-   "QT prolongation and torsade de pointes",
-   "Exfoliative skin reactions",
-   "Anaphylaxis (rare)",
-   "Adrenal insufficiency (rare)"
+   "The liver can be injured, rarely fatally.",
+   "QT prolongation and torsades de pointes can occur.",
+   "Exfoliative skin reactions can occur.",
+   "Anaphylaxis is rare.",
+   "Adrenal insufficiency is rare."
   ]
  },
  "interactions": [
-  "Phenytoin: levels rise; check levels",
-  "Carbamazepine: levels rise; risk of toxicity",
-  "Clobazam and other CYP2C19 substrates: higher levels",
-  "Midazolam: higher levels and longer sedation",
-  "Warfarin: INR rises",
-  "Ciclosporin and tacrolimus: levels rise",
-  "Rifampicin: lowers fluconazole levels",
-  "QT-prolonging drugs: additive risk"
+  "It raises the phenytoin level, so check it.",
+  "It raises the carbamazepine level, which can become toxic.",
+  "It raises clobazam and other CYP2C19 substrates.",
+  "It raises midazolam and prolongs sedation.",
+  "With warfarin the INR rises.",
+  "It raises ciclosporin and tacrolimus levels.",
+  "Rifampicin lowers its level.",
+  "Other drugs that prolong the QT interval add to the risk."
  ],
  "contra": [
-  "Hypersensitivity to fluconazole or other azoles",
-  "QT-prolonging CYP3A4 substrates: erythromycin, pimozide, quinidine"
+  "Do not give it after hypersensitivity to fluconazole or another azole.",
+  "Do not give it with CYP3A4 substrates that prolong the QT interval, such as erythromycin, pimozide and quinidine."
  ],
  "cautions": [
-  "Review antiseizure medicines before starting",
-  "Not adequate alone for cryptococcal induction",
-  "Liver disease, heart disease or electrolyte disturbance"
+  "Review antiseizure medicines before starting it.",
+  "Alone it is not enough for induction in cryptococcal meningitis.",
+  "Take care in liver disease, heart disease and electrolyte disturbance."
  ],
  "boxed": [],
  "admin": [
-  "Oral and IV doses are the same (bioavailability over 90%)",
-  "IV infusion no faster than about 10 mL per minute"
+  "Oral and IV doses are the same, because over 90% is absorbed.",
+  "Infuse it IV no faster than about 10 mL per minute."
  ],
  "monitor": [
-  "Liver tests on long courses",
-  "ECG and potassium with other QT-prolonging drugs",
-  "Phenytoin and carbamazepine levels",
-  "Kidney function for dosing"
+  "Check liver tests on long courses.",
+  "Check the ECG and potassium with other drugs that prolong the QT interval.",
+  "Check phenytoin and carbamazepine levels.",
+  "Check kidney function to choose the dose."
  ],
  "refs": [
   "nm_diflucan",

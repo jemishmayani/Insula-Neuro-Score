@@ -1,5 +1,5 @@
 {
- "summary": "Folate supplement used for folate-deficient megaloblastic anaemia, deficiency from antiseizure medicines, and before conception to prevent neural tube defects. Never give alone for undiagnosed megaloblastic anaemia.",
+ "summary": "Folic acid treats megaloblastic anaemia from folate deficiency, and deficiency caused by antiseizure medicines. Before conception it prevents neural tube defects. Never give it alone for undiagnosed megaloblastic anaemia.",
  "adult": [
   {
    "for": "Folate-deficient megaloblastic anaemia",
@@ -67,52 +67,52 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change; removed by haemodialysis, so dialysis patients often need supplements"
+  "No dose change is needed. Haemodialysis removes it, so dialysis patients often need supplements."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Recommended; deficiency causes neural tube defects and other complications"
+  "It is recommended, because deficiency causes neural tube defects and other complications."
  ],
  "lactation": [
-  "Passes into milk; no harm to infants"
+  "It passes into milk and does not harm infants."
  ],
- "moa": "Reduced to tetrahydrofolate, which carries one-carbon units for purine and thymidine synthesis. This supports DNA synthesis in dividing cells, red cell production and neural tube closure.",
+ "moa": "It is reduced to tetrahydrofolate, which carries one-carbon units for making purines and thymidine. This supports DNA synthesis in dividing cells, red cell production and closure of the neural tube.",
  "adverse": {
   "common": [
-   "Gastrointestinal: bloating, flatulence, nausea, loss of appetite"
+   "Bloating, wind, nausea and poor appetite may occur."
   ],
   "serious": [
-   "Masking of B12 deficiency, allowing subacute combined degeneration of the cord to progress",
-   "Allergic reactions including anaphylaxis (rare)"
+   "It can hide B12 deficiency, so subacute combined degeneration of the cord progresses.",
+   "Allergic reactions, including anaphylaxis, are rare."
   ]
  },
  "interactions": [
-  "Phenytoin, phenobarbital and primidone: their levels may fall; monitor and adjust",
-  "Fluorouracil and capecitabine: increased toxicity; avoid",
-  "Trimethoprim and co-trimoxazole: reduce effect",
-  "Sulfasalazine, colestyramine and antacids: reduce absorption; separate doses",
-  "Methotrexate: folic acid is used to reduce toxicity in low-dose regimens"
+  "Phenytoin, phenobarbital and primidone levels may fall, so monitor and adjust them.",
+  "Avoid fluorouracil and capecitabine, because it makes them more toxic.",
+  "Trimethoprim and co-trimoxazole reduce its effect.",
+  "Sulfasalazine, colestyramine and antacids reduce its absorption, so separate the doses.",
+  "With low-dose methotrexate it is used to reduce toxicity."
  ],
  "contra": [
-  "Malignant disease, unless anaemia is from folate deficiency",
-  "Hypersensitivity to folic acid"
+  "Do not give it in malignant disease, unless the anaemia is from folate deficiency.",
+  "Do not give it after hypersensitivity to folic acid."
  ],
  "cautions": [
-  "Undiagnosed megaloblastic anaemia or possible B12 deficiency: check B12 first",
-  "Folate-dependent tumours",
-  "Not for routine use in patients with coronary stents"
+  "In undiagnosed megaloblastic anaemia or possible B12 deficiency check B12 first.",
+  "Take care in folate-dependent tumours.",
+  "It is not for routine use in patients with coronary stents."
  ],
  "boxed": [],
  "admin": [
-  "Oral, once daily, with or without food",
-  "Take 1 hour before or 4 to 6 hours after colestyramine, and 2 hours before antacids"
+  "Give it by mouth once daily, with or without food.",
+  "Take it 1 hour before or 4 to 6 hours after colestyramine, and 2 hours before antacids."
  ],
  "monitor": [
-  "Haemoglobin, MCV and reticulocytes in anaemia",
-  "B12 level before starting",
-  "Antiseizure drug levels when starting or stopping"
+  "In anaemia check haemoglobin, MCV and reticulocytes.",
+  "Check the B12 level before starting.",
+  "When starting or stopping it check antiseizure drug levels."
  ],
  "refs": [
   "r3n_folic",

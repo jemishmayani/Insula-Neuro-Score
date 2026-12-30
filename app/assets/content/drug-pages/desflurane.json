@@ -1,5 +1,5 @@
 {
- "summary": "Least soluble volatile anaesthetic, giving the fastest wake-up, useful in obese patients and long cases. Pungent, so not for mask induction in children. Has a very high climate impact.",
+ "summary": "Desflurane is the least soluble of the volatile anaesthetics, so patients wake fastest from it. This is useful in obese patients and long cases. It is pungent, so it is not used for mask induction in children. It has a very high climate impact.",
  "adult": [
   {
    "for": "Induction by mask (uncommon)",
@@ -57,56 +57,56 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "Avoid after unexplained liver dysfunction with a previous halogenated anaesthetic"
+  "Avoid it after unexplained liver dysfunction with a previous halogenated anaesthetic."
  ],
  "pregnancy": [
-  "Uterine relaxation at higher concentrations",
-  "FDA class warning on repeated or long third-trimester exposure"
+  "It relaxes the uterus at higher concentrations.",
+  "The FDA warns about repeated or long anaesthetic exposure in the third trimester."
  ],
  "lactation": [
   "Very little enters milk, and breastfeeding can resume once the mother is awake"
  ],
- "moa": "Volatile ether acting on GABA-A, glycine and NMDA receptors. Very low blood solubility gives fast onset and offset. Causes dose-related cerebral vasodilation and rise in CSF pressure.",
+ "moa": "It is a volatile ether that acts on GABA-A, glycine and NMDA receptors. Its very low blood solubility gives fast onset and offset. It dilates cerebral vessels and raises CSF pressure as the dose rises.",
  "adverse": {
   "common": [
-   "Respiratory: cough, breath holding, laryngospasm with mask use",
-   "Postoperative nausea and vomiting",
-   "Tachycardia and hypertension with rapid concentration rises"
+   "Used by mask, it causes cough, breath holding and laryngospasm.",
+   "Nausea and vomiting may follow surgery.",
+   "A rapid rise in concentration causes tachycardia and hypertension."
   ],
   "serious": [
-   "Malignant hyperthermia",
-   "Hyperkalaemia in children with neuromuscular disease",
-   "Rise in CSF pressure",
-   "QT prolongation and torsades (reported)",
-   "Carbon monoxide formation with dry CO2 absorbent"
+   "It can trigger malignant hyperthermia.",
+   "Hyperkalaemia can occur in children with neuromuscular disease.",
+   "CSF pressure can rise.",
+   "QT prolongation and torsades have been reported.",
+   "Dry CO2 absorbent can produce carbon monoxide."
   ]
  },
  "interactions": [
-  "Opioids and benzodiazepines: lower MAC",
-  "Nitrous oxide: lowers MAC",
-  "Neuromuscular blockers: lower doses needed"
+  "Opioids and benzodiazepines lower its MAC.",
+  "Nitrous oxide lowers its MAC.",
+  "Neuromuscular blockers are needed in lower doses."
  ],
  "contra": [
-  "Known or suspected susceptibility to malignant hyperthermia",
-  "Induction of anaesthesia in children",
-  "Sensitivity to halogenated agents",
-  "Unexplained liver dysfunction after a previous halogenated anaesthetic"
+  "Do not give it to a patient with known or suspected susceptibility to malignant hyperthermia.",
+  "Do not use it to induce anaesthesia in children.",
+  "Do not give it after sensitivity to a halogenated agent.",
+  "Do not give it after unexplained liver dysfunction with a previous halogenated anaesthetic."
  ],
  "cautions": [
-  "Coronary disease: avoid tachycardia",
-  "Raised ICP",
-  "Dantrolene must be available"
+  "Avoid tachycardia in coronary disease.",
+  "Take care when intracranial pressure is raised.",
+  "Dantrolene must be available."
  ],
  "boxed": [],
  "admin": [
-  "Needs a heated, pressurised desflurane vaporiser",
-  "Use fresh CO2 absorbent",
-  "Use low fresh gas flows and scavenging to limit environmental release"
+  "It needs a heated, pressurised desflurane vaporiser.",
+  "Use fresh CO2 absorbent.",
+  "Use low fresh gas flows and scavenging to limit release into the environment."
  ],
  "monitor": [
-  "End-tidal agent and MAC",
-  "Heart rate and blood pressure during concentration changes",
-  "End-tidal CO2 and temperature"
+  "Monitor the end-tidal agent and MAC.",
+  "Watch heart rate and blood pressure while the concentration changes.",
+  "Monitor end-tidal CO2 and temperature."
  ],
  "refs": [
   "r3a_suprane",

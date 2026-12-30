@@ -12,7 +12,7 @@ SOURCES = {
 DETAIL = {
     # ------------------------------------------------------------------ neuroendocrine
     "pegvisomant": {
-        "summary": "Growth hormone receptor antagonist given by daily subcutaneous injection for acromegaly. Used after non-curative pituitary surgery or when a somatostatin analogue does not control IGF-1.",
+        "summary": "Pegvisomant is a growth hormone receptor antagonist given as a daily SC injection for acromegaly. It is used when pituitary surgery did not cure the disease or a somatostatin analogue does not control IGF-1.",
         "adult": [
             {"for": "Acromegaly", "routes": [
                 {"route": "SC injection", "lines": ["Loading dose 40 mg SC, given under supervision", "Then 10 mg SC once daily from the next day", "Adjust by 5 mg every 4 to 6 weeks to keep IGF-1 in the normal range", "Usual range 10 to 30 mg daily; maximum 30 mg daily"]},
@@ -20,26 +20,67 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Safety and efficacy in children are not established; specialist use only.",
-        "renal": ["Not studied in kidney impairment; no dose guidance in the label"],
-        "hepatic": ["Not studied; check liver tests before starting", "Baseline ALT or AST above 3 times normal: find the cause before starting", "On treatment, 3 to under 5 times normal: may continue with weekly tests; 5 times or more, or 3 times with raised bilirubin: stop"],
-        "pregnancy": ["Human data are too few to judge risk; fetotoxic in rabbits at high doses", "Fertility may return as IGF-1 falls: advise contraception"],
-        "lactation": ["Not detected in milk in one case report; infant effects unknown"],
-        "moa": "Modified GH molecule that binds the GH receptor but blocks the receptor dimerisation needed for signalling, so IGF-1 falls. It does not act on the tumour, and measured GH rises.",
+        "renal": [
+            "It has not been studied in kidney impairment, and the label gives no dose guidance.",
+        ],
+        "hepatic": [
+            "It has not been studied. Check liver tests before starting.",
+            "If baseline ALT or AST is above 3 times normal, find the cause before starting.",
+            "On treatment, at 3 to under 5 times normal it may continue with weekly tests. Stop it at 5 times or more, or at 3 times with raised bilirubin.",
+        ],
+        "pregnancy": [
+            "Human data are too few to judge the risk. High doses were toxic to the fetus in rabbits.",
+            "Fertility may return as IGF-1 falls, so advise contraception.",
+        ],
+        "lactation": [
+            "In one case report it was not detected in milk. Its effects on the infant are unknown.",
+        ],
+        "moa": "It is a modified GH molecule that binds the GH receptor but stops the two halves pairing, which signalling needs. IGF-1 therefore falls. It does not act on the tumour, and measured GH rises.",
         "adverse": {
-            "common": ["Local: injection-site reactions and lipohypertrophy", "Gastrointestinal: nausea, diarrhoea", "General: flu-like symptoms, infection, pain", "Liver: raised transaminases"],
-            "serious": ["Liver injury, rarely with transaminases above 20 times normal and jaundice", "Hypoglycaemia in treated diabetes as glucose tolerance improves", "Growth of the GH-secreting adenoma (uncommon)", "Systemic hypersensitivity reactions"],
+            "common": [
+                "The injection site may react, and fat may build up there.",
+                "Nausea and diarrhoea may occur.",
+                "Flu-like symptoms, infection and pain may occur.",
+                "Transaminases may rise.",
+            ],
+            "serious": [
+                "The liver can be injured, rarely with transaminases above 20 times normal and jaundice.",
+                "In treated diabetes blood glucose can fall too low as glucose tolerance improves.",
+                "Growth of the GH-secreting adenoma is uncommon.",
+                "Systemic hypersensitivity reactions can occur.",
+            ],
         },
-        "interactions": ["Insulin and oral hypoglycaemics: may need dose reduction", "Opioids: patients often need higher pegvisomant doses", "GH assays: pegvisomant cross-reacts, so GH reads falsely high; dose by IGF-1 only"],
-        "contra": ["Hypersensitivity to pegvisomant or excipients"],
-        "cautions": ["Existing liver disease", "Diabetes on insulin or sulfonylureas", "Large tumours near the optic chiasm: watch tumour size", "Expensive and not always stocked in India: secure supply before starting"],
+        "interactions": [
+            "Insulin and oral hypoglycaemic drugs may need lower doses.",
+            "Patients on opioids often need higher doses of it.",
+            "It cross-reacts in GH assays, so GH reads falsely high. Set the dose by IGF-1 only.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to pegvisomant or its excipients.",
+        ],
+        "cautions": [
+            "Take care in existing liver disease.",
+            "Take care in diabetes treated with insulin or sulfonylureas.",
+            "If a large tumour lies near the optic chiasm, watch its size.",
+            "It is expensive and not always stocked in India, so secure a supply before starting.",
+        ],
         "boxed": [],
-        "admin": ["Reconstitute only with the supplied diluent; swirl gently, do not shake", "Inject SC at once into upper arm, thigh, abdomen or buttock", "Rotate sites every day to prevent lipohypertrophy"],
-        "monitor": ["IGF-1 every 4 to 6 weeks while titrating", "Liver tests monthly for 6 months, quarterly for the next 6 months, then twice yearly", "Pituitary MRI at intervals", "Glucose in diabetes"],
+        "admin": [
+            "Reconstitute it only with the supplied diluent. Swirl it gently and do not shake it.",
+            "Inject it SC at once into the upper arm, thigh, abdomen or buttock.",
+            "Rotate sites every day to stop fat building up.",
+        ],
+        "monitor": [
+            "While titrating check IGF-1 every 4 to 6 weeks.",
+            "Check liver tests every month for 6 months, every 3 months for the next 6 months, and then twice a year.",
+            "Do a pituitary MRI at intervals.",
+            "Check glucose in diabetes.",
+        ],
         "refs": ["ne_somavert_pi", "ne_katznelson2014"],
         "check": [],
     },
     "pasireotide": {
-        "summary": "Multireceptor somatostatin analogue for Cushing's disease when pituitary surgery is not possible or has failed, and as a monthly depot for acromegaly. Hyperglycaemia is its main limiting effect.",
+        "summary": "Pasireotide is a somatostatin analogue for Cushing's disease when pituitary surgery is not possible or has failed. A monthly depot treats acromegaly. High blood glucose is the main effect that limits it.",
         "adult": [
             {"for": "Cushing's disease", "routes": [
                 {"route": "SC injection", "lines": ["0.6 mg or 0.9 mg SC twice daily to start", "Range 0.3 to 0.9 mg twice daily, titrated by urine free cortisol", "Reduce by 0.3 mg steps for adverse effects"]},
@@ -52,25 +93,70 @@ DETAIL = {
         "paeds": [],
         "paeds_note": "Safety and efficacy in children are not established.",
         "renal": ["No dose change is needed"],
-        "hepatic": ["Child-Pugh A: no change", "Child-Pugh B (SC): start 0.3 mg twice daily, maximum 0.6 mg twice daily", "Child-Pugh B (depot): acromegaly 20 mg, maximum 40 mg; Cushing's 10 mg, maximum 20 mg every 4 weeks", "Child-Pugh C: avoid"],
-        "pregnancy": ["Human data are insufficient; developmental delay in rabbits", "Fertility may improve with cortisol control: advise contraception"],
-        "lactation": ["No human data; passes into rat milk; weigh benefit against risk"],
-        "moa": "Somatostatin analogue binding receptor subtypes 1, 2, 3 and especially 5, which corticotroph adenomas express. It lowers ACTH and cortisol, and GH and IGF-1, but strongly suppresses insulin and incretins.",
+        "hepatic": [
+            "Child-Pugh A: no change",
+            "Child-Pugh B (SC): start 0.3 mg twice daily, maximum 0.6 mg twice daily",
+            "Child-Pugh B (depot): acromegaly 20 mg, maximum 40 mg; Cushing's 10 mg, maximum 20 mg every 4 weeks",
+            "Child-Pugh C: avoid",
+        ],
+        "pregnancy": [
+            "Human data are insufficient, and it delayed development in rabbits.",
+            "Controlling cortisol may improve fertility, so advise contraception.",
+        ],
+        "lactation": [
+            "There are no human data, and it passes into rat milk. Weigh the benefit against the risk.",
+        ],
+        "moa": "It binds somatostatin receptor subtypes 1, 2, 3 and especially 5, which corticotroph adenomas express. It lowers ACTH and cortisol, and GH and IGF-1, but it also strongly suppresses insulin and incretins.",
         "adverse": {
-            "common": ["Metabolic: hyperglycaemia and new diabetes", "Gastrointestinal: diarrhoea, nausea, abdominal pain", "Hepatobiliary: gallstones", "General: headache, fatigue"],
-            "serious": ["Hypocortisolism and adrenal insufficiency", "Severe hyperglycaemia, more with HbA1c above 8%", "Bradycardia and QT prolongation", "Raised liver enzymes, rarely with jaundice", "Suppression of other pituitary hormones"],
+            "common": [
+                "High blood glucose and new diabetes are common.",
+                "Diarrhoea, nausea and abdominal pain are common.",
+                "Gallstones may form.",
+                "Headache and tiredness may occur.",
+            ],
+            "serious": [
+                "Low cortisol and adrenal insufficiency can occur.",
+                "Blood glucose can rise severely, more often with HbA1c above 8%.",
+                "Bradycardia and QT prolongation can occur.",
+                "Liver enzymes can rise, rarely with jaundice.",
+                "Other pituitary hormones can be suppressed.",
+            ],
         },
-        "interactions": ["QT-prolonging drugs: additive QT effect", "Bradycardic drugs (beta-blockers, calcium channel blockers): additive bradycardia", "Ciclosporin: levels may fall", "Bromocriptine: levels may rise; consider a lower dose", "Antidiabetic treatment often needs starting or increasing"],
-        "contra": ["Severe hepatic impairment (Child-Pugh C)", "Hypersensitivity to pasireotide or excipients"],
-        "cautions": ["Poorly controlled diabetes: optimise first with endocrine input", "Heart disease, bradycardia or long QT", "After pituitary surgery or radiotherapy: other axes may fail", "Availability and cost may limit use in India"],
+        "interactions": [
+            "Drugs that prolong the QT interval add to its effect.",
+            "Beta-blockers, calcium channel blockers and other drugs that slow the heart add to bradycardia.",
+            "Ciclosporin levels may fall.",
+            "Bromocriptine levels may rise, so consider a lower dose.",
+            "Antidiabetic treatment often needs starting or increasing.",
+        ],
+        "contra": [
+            "Do not give it in severe hepatic impairment (Child-Pugh C).",
+            "Do not give it after hypersensitivity to pasireotide or its excipients.",
+        ],
+        "cautions": [
+            "If diabetes is poorly controlled, improve it first with endocrine advice.",
+            "Take care in heart disease, bradycardia or long QT.",
+            "After pituitary surgery or radiotherapy other hormone axes may fail.",
+            "Availability and cost may limit its use in India.",
+        ],
         "boxed": [],
-        "admin": ["SC into the top of the thigh or the abdomen; rotate sites", "Depot: deep IM gluteal injection by a health professional every 4 weeks", "Missed SC dose: give the next at the usual time, do not double"],
-        "monitor": ["Fasting glucose and HbA1c before starting; glucose weekly for 2 to 3 months and after dose rises", "ECG before starting; correct potassium and magnesium first", "Liver tests at 1 to 2 weeks, monthly for 3 months, then 6-monthly", "Gallbladder ultrasound before and periodically", "Urine free cortisol, symptoms of adrenal insufficiency, TSH and free T4"],
+        "admin": [
+            "Inject it SC into the top of the thigh or the abdomen, and rotate sites.",
+            "A health professional gives the depot as a deep IM gluteal injection every 4 weeks.",
+            "If an SC dose is missed, give the next at the usual time and do not double it.",
+        ],
+        "monitor": [
+            "Check fasting glucose and HbA1c before starting. Check glucose every week for 2 to 3 months and after dose rises.",
+            "Check the ECG before starting, and correct potassium and magnesium first.",
+            "Check liver tests at 1 to 2 weeks, every month for 3 months, and then every 6 months.",
+            "Do a gallbladder ultrasound before starting and periodically.",
+            "Check urine free cortisol, TSH and free T4, and ask about symptoms of adrenal insufficiency.",
+        ],
         "refs": ["ne_signifor_pi", "ne_signifor_lar_smpc", "ne_nieman2015", "ne_katznelson2014"],
         "check": [],
     },
     "metyrapone": {
-        "summary": "Oral 11-beta-hydroxylase inhibitor that lowers cortisol within hours. Used to control Cushing's syndrome before surgery, after non-curative surgery or while awaiting radiotherapy, and as a test of ACTH reserve.",
+        "summary": "Metyrapone is an oral 11-beta-hydroxylase inhibitor that lowers cortisol within hours. It controls Cushing's syndrome before surgery, after surgery that did not cure it or while awaiting radiotherapy. It is also a test of ACTH reserve.",
         "adult": [
             {"for": "Cushing's syndrome", "routes": [
                 {"route": "Oral", "lines": ["Start 250 to 1500 mg a day in 3 to 4 doses, by severity (about 750 mg a day for moderate disease)", "Maintenance usually 500 mg to 6 g a day in 3 to 4 doses", "Adjust every few days by cortisol, weekly at first", "Block-and-replace: once cortisol is normal, block fully and add physiological glucocorticoid"]},
@@ -85,26 +171,67 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "No fixed dose for paediatric Cushing's syndrome; individualise by cortisol under specialist care.",
-        "renal": ["No specific guidance in the SmPC; titrate by cortisol and watch potassium"],
-        "hepatic": ["Response may be slower in cirrhosis because cortisol is cleared more slowly"],
-        "pregnancy": ["Limited human data; use only if benefit outweighs risk and watch blood pressure", "Crosses the placenta: check neonatal cortisol and electrolytes"],
-        "lactation": ["Stop breastfeeding during treatment; milk data are insufficient"],
-        "moa": "Blocks 11-beta-hydroxylase, the last step of cortisol synthesis. Upstream precursors (11-deoxycortisol, 11-deoxycorticosterone, androgens) build up, causing hypertension, hypokalaemia and hirsutism with long use.",
+        "renal": [
+            "The UK label gives no specific guidance. Titrate by cortisol, and watch potassium.",
+        ],
+        "hepatic": [
+            "In cirrhosis cortisol is cleared more slowly, so the response may be slower.",
+        ],
+        "pregnancy": [
+            "Human data are limited. Use it only if the benefit outweighs the risk, and watch blood pressure.",
+            "It crosses the placenta, so check cortisol and electrolytes in the newborn.",
+        ],
+        "lactation": [
+            "Stop breastfeeding during treatment, because milk data are insufficient.",
+        ],
+        "moa": "It blocks 11-beta-hydroxylase, the last step of cortisol synthesis. The precursors (11-deoxycortisol, 11-deoxycorticosterone and androgens) build up, and in long use they cause hypertension, hypokalaemia and hirsutism.",
         "adverse": {
-            "common": ["Gastrointestinal: nausea, vomiting, abdominal pain, mostly during titration", "Nervous system: dizziness, sedation, headache", "Skin: hirsutism and acne with longer use", "Metabolic: hypokalaemia"],
-            "serious": ["Adrenal insufficiency (weakness, vomiting, hypotension)", "Hypertension from mineralocorticoid precursors", "QTc prolongation", "Pneumocystis pneumonia in severe Cushing's syndrome", "Raised liver enzymes; rarely cytopenias"],
+            "common": [
+                "Nausea, vomiting and abdominal pain are common, mostly during titration.",
+                "Dizziness, sedation and headache may occur.",
+                "Longer use may cause hirsutism and acne.",
+                "Potassium may fall.",
+            ],
+            "serious": [
+                "Adrenal insufficiency can cause weakness, vomiting and hypotension.",
+                "Precursors that act like mineralocorticoids can cause hypertension.",
+                "The QTc can lengthen.",
+                "In severe Cushing's syndrome Pneumocystis pneumonia can occur.",
+                "Liver enzymes can rise. Low blood counts are rare.",
+            ],
         },
-        "interactions": ["Paracetamol: toxicity may be increased", "Antiseizure medicines, antidepressants, antipsychotics and corticosteroids: alter test results", "Antihypertensives and potassium-wasting diuretics: watch blood pressure and potassium"],
-        "contra": ["Primary adrenal insufficiency", "Hypersensitivity to metyrapone or excipients (parabens)"],
-        "cautions": ["Reduced adrenal reserve or hypopituitarism: risk of acute adrenal crisis", "Heart disease or electrolyte disturbance (QTc)", "Causes dizziness: no driving until it settles", "Do not confuse with metyrosine"],
+        "interactions": [
+            "It may make paracetamol more toxic.",
+            "Antiseizure medicines, antidepressants, antipsychotics and corticosteroids change test results.",
+            "With antihypertensives and diuretics that lower potassium watch blood pressure and potassium.",
+        ],
+        "contra": [
+            "Do not give it in primary adrenal insufficiency.",
+            "Do not give it after hypersensitivity to metyrapone or its excipients (parabens).",
+        ],
+        "cautions": [
+            "In reduced adrenal reserve or hypopituitarism acute adrenal crisis can occur.",
+            "Take care in heart disease or electrolyte disturbance (QTc).",
+            "It causes dizziness, so the patient should not drive until this settles.",
+            "Do not confuse it with metyrosine.",
+        ],
         "boxed": [],
-        "admin": ["Take with milk or after food to reduce nausea", "Give a steroid emergency card and sick-day rules when block-and-replace is used", "Start in hospital in severe hypercortisolism"],
-        "monitor": ["Serum or urine cortisol weekly while titrating, then every 1 to 2 months", "Use an assay that does not cross-react with 11-deoxycortisol (LC-MS/MS or specific immunoassay)", "Potassium before starting and during treatment", "Blood pressure; ECG in heart disease"],
+        "admin": [
+            "Take it with milk or after food to reduce nausea.",
+            "When block-and-replace is used, give the patient a steroid emergency card and sick-day rules.",
+            "In severe hypercortisolism start it in hospital.",
+        ],
+        "monitor": [
+            "While titrating check serum or urine cortisol every week, and then every 1 to 2 months.",
+            "Use an assay that does not cross-react with 11-deoxycortisol (LC-MS/MS or a specific immunoassay).",
+            "Check potassium before starting and during treatment.",
+            "Check blood pressure, and the ECG in heart disease.",
+        ],
         "refs": ["ne_metyrapone_smpc", "ne_nieman2015", "ismp_lasa"],
         "check": ["Kidney dosing: no statement found in the SmPC"],
     },
     "osilodrostat": {
-        "summary": "Potent oral 11-beta-hydroxylase inhibitor for adults with Cushing's syndrome, including Cushing's disease, when surgery is not possible or not curative.",
+        "summary": "Osilodrostat is a potent oral 11-beta-hydroxylase inhibitor for adults with Cushing's syndrome, including Cushing's disease, when surgery is not possible or did not cure it.",
         "adult": [
             {"for": "Cushing's syndrome or disease", "routes": [
                 {"route": "Oral", "lines": ["Start 2 mg twice daily", "Increase by 1 to 2 mg twice daily, no more often than every 2 weeks", "Usual maintenance 2 to 7 mg twice daily; maximum 30 mg twice daily", "Correct potassium and magnesium and take a baseline ECG first"]},
@@ -112,26 +239,68 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Safety and efficacy in children are not established.",
-        "renal": ["No dose change is needed", "Urine free cortisol is harder to interpret in moderate to severe impairment"],
-        "hepatic": ["Child-Pugh A: no change", "Child-Pugh B: start 1 mg twice daily", "Child-Pugh C: start 1 mg once daily in the evening", "Monitor cortisol more often"],
-        "pregnancy": ["No human data; embryo-fetal harm in animals at high exposure", "Untreated Cushing's syndrome itself carries maternal and fetal risk"],
-        "lactation": ["Do not breastfeed during treatment and for 1 week after the last dose"],
-        "moa": "Inhibits CYP11B1 (11-beta-hydroxylase), blocking the final step of cortisol synthesis, and also aldosterone synthase. Precursors and androgens rise.",
+        "renal": [
+            "No dose change is needed.",
+            "In moderate to severe impairment urine free cortisol is harder to interpret.",
+        ],
+        "hepatic": [
+            "Child-Pugh A: no change",
+            "Child-Pugh B: start 1 mg twice daily",
+            "Child-Pugh C: start 1 mg once daily in the evening",
+            "Check cortisol more often.",
+        ],
+        "pregnancy": [
+            "There are no human data. High exposure harmed the embryo and fetus in animals.",
+            "Untreated Cushing's syndrome is itself a risk to the mother and fetus.",
+        ],
+        "lactation": [
+            "Do not breastfeed during treatment or for 1 week after the last dose.",
+        ],
+        "moa": "It inhibits CYP11B1 (11-beta-hydroxylase), which blocks the final step of cortisol synthesis, and also aldosterone synthase. Precursors and androgens rise.",
         "adverse": {
-            "common": ["General: fatigue, oedema, decreased appetite", "Gastrointestinal: nausea, diarrhoea", "Musculoskeletal: arthralgia, myalgia", "Nervous system: headache", "Skin in women: hirsutism, hypertrichosis, acne"],
-            "serious": ["Adrenal insufficiency, which can occur at any dose and persist after stopping", "QTc prolongation", "Hypokalaemia and hypertension from precursor build-up"],
+            "common": [
+                "Tiredness, oedema and poor appetite may occur.",
+                "Nausea and diarrhoea may occur.",
+                "Joints and muscles may hurt.",
+                "Headache may occur.",
+                "Women may develop hirsutism, hypertrichosis and acne.",
+            ],
+            "serious": [
+                "Adrenal insufficiency can occur at any dose and can persist after stopping.",
+                "The QTc can lengthen.",
+                "Precursors that build up can cause hypokalaemia and hypertension.",
+            ],
         },
-        "interactions": ["Strong CYP3A4 inhibitors (clarithromycin, itraconazole): halve the dose", "Strong CYP3A4 and CYP2B6 inducers (carbamazepine, phenytoin, phenobarbital, rifampicin): may need a higher dose; reduce when the inducer stops", "Narrow-range CYP1A2 or CYP2C19 substrates (theophylline, tizanidine): use with care", "Other QT-prolonging drugs: additive risk"],
-        "contra": ["None listed in the US label apart from hypersensitivity"],
-        "cautions": ["QTc above 480 ms: consider pausing", "Hepatic impairment", "Supply and cost may be limiting in India: confirm before planning"],
+        "interactions": [
+            "With clarithromycin, itraconazole or another strong CYP3A4 inhibitor halve the dose.",
+            "With carbamazepine, phenytoin, phenobarbital or rifampicin, which strongly induce CYP3A4 and CYP2B6, it may need a higher dose. Reduce it when the inducer stops.",
+            "Take care with theophylline, tizanidine and other narrow-range substrates of CYP1A2 or CYP2C19.",
+            "Other drugs that prolong the QT interval add to the risk.",
+        ],
+        "contra": [
+            "The US label lists no contraindication. Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "If the QTc is above 480 ms consider pausing it.",
+            "Take care in hepatic impairment.",
+            "Supply and cost may limit it in India, so confirm them before planning.",
+        ],
         "boxed": [],
-        "admin": ["Take with or without food, at about the same times each day", "Teach the symptoms of adrenal insufficiency; give glucocorticoid and hold the dose if they occur"],
-        "monitor": ["Urine free cortisol and serum cortisol every 1 to 2 weeks while titrating, then every 1 to 2 months", "ECG before starting, within 1 week, and as needed", "Potassium, magnesium and blood pressure", "Cortisol after stopping, as suppression can persist"],
+        "admin": [
+            "Take it with or without food, at about the same times each day.",
+            "Teach the symptoms of adrenal insufficiency. If they occur, give glucocorticoid and hold the dose.",
+        ],
+        "monitor": [
+            "While titrating check urine free cortisol and serum cortisol every 1 to 2 weeks, and then every 1 to 2 months.",
+            "Check the ECG before starting, within 1 week, and as needed.",
+            "Check potassium, magnesium and blood pressure.",
+            "After stopping check cortisol, because suppression can persist.",
+        ],
         "refs": ["ne_isturisa_pi", "ne_nieman2015"],
         "check": [],
     },
     "levothyroxine": {
-        "summary": "Synthetic T4 for primary hypothyroidism and for central hypothyroidism after pituitary surgery, radiotherapy or apoplexy. In hypopituitarism, cortisol must be replaced first.",
+        "summary": "Levothyroxine is synthetic T4 for primary hypothyroidism, and for central hypothyroidism after pituitary surgery, radiotherapy or apoplexy. In hypopituitarism replace cortisol first.",
         "adult": [
             {"for": "Central hypothyroidism after pituitary surgery, radiotherapy or apoplexy", "routes": [
                 {"route": "Oral", "lines": ["Average about 1.6 micrograms/kg a day", "Titrate by free T4 to the mid or upper half of the range; TSH is unreliable", "Replace cortisol first, or give empirical glucocorticoid, before starting", "Recheck free T4 about 6 to 8 weeks after pituitary surgery"]},
@@ -153,26 +322,67 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No dose change is needed"],
-        "hepatic": ["No dose change needed; titrate by thyroid tests"],
-        "pregnancy": ["Continue; requirement usually rises", "Check TSH and free T4 when pregnancy is confirmed and at least each trimester"],
-        "lactation": ["Passes into milk in small amounts; no harm reported; continue"],
-        "moa": "Synthetic T4, converted in tissues to T3, which acts on nuclear thyroid hormone receptors to regulate metabolism, heart rate and growth.",
+        "hepatic": [
+            "No dose change is needed. Titrate by thyroid tests.",
+        ],
+        "pregnancy": [
+            "Continue it. The dose needed usually rises.",
+            "Check TSH and free T4 when pregnancy is confirmed and at least once each trimester.",
+        ],
+        "lactation": [
+            "Small amounts pass into milk, and no harm has been reported. Continue it.",
+        ],
+        "moa": "Tissues convert it to T3, which acts on nuclear thyroid hormone receptors to regulate metabolism, heart rate and growth.",
         "adverse": {
-            "common": ["Over-replacement: palpitations, tremor, insomnia, heat intolerance, weight loss", "Cardiovascular: tachycardia", "Infants: hyperactivity when started at full dose"],
-            "serious": ["Atrial fibrillation, angina or myocardial infarction, mainly in older or cardiac patients", "Adrenal crisis if glucocorticoid deficiency is untreated", "Bone loss with long-term over-treatment", "Unmasking of diabetes insipidus in hypopituitarism"],
+            "common": [
+                "Too high a dose causes palpitations, tremor, poor sleep, heat intolerance and weight loss.",
+                "The heart may beat fast.",
+                "Infants may be overactive when they start on the full dose.",
+            ],
+            "serious": [
+                "Atrial fibrillation, angina or myocardial infarction can occur, mainly in older or cardiac patients.",
+                "If glucocorticoid deficiency is not treated, adrenal crisis can occur.",
+                "Too high a dose over a long time causes bone loss.",
+                "In hypopituitarism it can unmask diabetes insipidus.",
+            ],
         },
-        "interactions": ["Calcium, iron, antacids and phosphate binders: separate by at least 4 hours", "Proton pump inhibitors and sucralfate: less absorption", "Rifampicin and phenobarbital speed clearance; phenytoin and carbamazepine lower T4", "Warfarin: effect rises as the patient becomes euthyroid; check INR", "Insulin and oral hypoglycaemics: needs may change"],
-        "contra": ["Uncorrected adrenal insufficiency", "Not for obesity or weight loss"],
-        "cautions": ["Heart disease and older age: start low", "Hypopituitarism: test and replace cortisol before thyroxine", "Indian tablets come in many strengths (for example Thyronorm, Eltroxin): check the strength in micrograms"],
-        "boxed": ["Not for obesity or weight loss; large doses can cause serious or fatal toxicity, especially with sympathomimetic amines"],
-        "admin": ["Oral: once daily on an empty stomach, 30 to 60 minutes before breakfast", "Infants: crush the tablet into 5 to 10 mL water and give at once; not with soya formula", "IV: reconstitute with 5 mL sodium chloride 0.9%; give alone, not added to other fluids", "Oral levothyroxine is not advised for myxoedema coma"],
-        "monitor": ["Primary hypothyroidism: TSH 6 to 8 weeks after each change", "Central hypothyroidism: free T4", "Infants: TSH and T4 at 2 and 4 weeks, then every 3 to 12 months", "Heart rate and angina in older or cardiac patients"],
+        "interactions": [
+            "Separate it from calcium, iron, antacids and phosphate binders by at least 4 hours.",
+            "Proton pump inhibitors and sucralfate reduce its absorption.",
+            "Rifampicin and phenobarbital speed its clearance. Phenytoin and carbamazepine lower T4.",
+            "The effect of warfarin rises as thyroid function returns to normal, so check the INR.",
+            "Needs for insulin and oral hypoglycaemic drugs may change.",
+        ],
+        "contra": [
+            "Do not give it in uncorrected adrenal insufficiency.",
+            "Do not give it for obesity or weight loss.",
+        ],
+        "cautions": [
+            "In heart disease and older age start low.",
+            "In hypopituitarism test and replace cortisol before thyroxine.",
+            "Indian tablets come in many strengths (for example Thyronorm, Eltroxin), so check the strength in micrograms.",
+        ],
+        "boxed": [
+            "It is not for obesity or weight loss. Large doses can cause serious or fatal toxicity, especially with sympathomimetic amines.",
+        ],
+        "admin": [
+            "Take the oral dose once daily on an empty stomach, 30 to 60 minutes before breakfast.",
+            "For infants crush the tablet into 5 to 10 mL water and give it at once, but not with soya formula.",
+            "For IV use reconstitute it with 5 mL sodium chloride 0.9%, and give it alone, not added to other fluids.",
+            "Oral levothyroxine is not advised for myxoedema coma.",
+        ],
+        "monitor": [
+            "In primary hypothyroidism check TSH 6 to 8 weeks after each change.",
+            "In central hypothyroidism check free T4.",
+            "In infants check TSH and T4 at 2 and 4 weeks, and then every 3 to 12 months.",
+            "In older or cardiac patients check the heart rate and ask about angina.",
+        ],
         "refs": ["ne_synthroid_pi", "d06_levo_inj_pi", "ne_fleseriu2016", "ismp_lasa"],
         "check": [],
     },
     # ------------------------------------------------------------------ antimicrobials
     "cefazolin": {
-        "summary": "First-generation cephalosporin and the standard prophylactic antibiotic for craniotomy, shunt and spinal surgery. Also treats MSSA and streptococcal infection, but does not reach the CSF well enough for meningitis.",
+        "summary": "Cefazolin is a first-generation cephalosporin and the standard antibiotic to prevent infection in craniotomy, shunt and spinal surgery. It also treats MSSA and streptococcal infection. It does not reach the CSF well enough for meningitis.",
         "adult": [
             {"for": "Neurosurgical prophylaxis (craniotomy, shunt, spine)", "routes": [
                 {"route": "IV", "lines": ["2 g IV within 60 minutes before incision; 3 g if 120 kg or more", "Redose every 4 hours during surgery and after major blood loss", "Stop within 24 hours; a single dose is often enough"]},
@@ -190,21 +400,57 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Not recommended in premature infants or neonates by the label.",
-        "renal": ["Give a normal first dose, then:", "CrCl 35 to 54 mL/min: full dose, at least 8-hourly", "CrCl 11 to 34 mL/min: half dose every 12 hours", "CrCl 10 mL/min or less: half dose every 18 to 24 hours", "Prophylaxis: single dose unchanged; lengthen the redosing interval"],
+        "renal": [
+            "Give a normal first dose, then adjust by CrCl.",
+            "CrCl 35 to 54 mL/min: full dose, at least 8-hourly",
+            "CrCl 11 to 34 mL/min: half dose every 12 hours",
+            "CrCl 10 mL/min or less: half dose every 18 to 24 hours",
+            "For prophylaxis the single dose is unchanged, but lengthen the interval before redosing.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Widely used, including at caesarean section; no fetal harm shown"],
-        "lactation": ["Very low levels in milk; compatible with breastfeeding"],
-        "moa": "Binds penicillin-binding proteins and blocks cell-wall synthesis, killing the bacteria. Covers MSSA and streptococci; not MRSA, enterococci or most Gram-negative hospital organisms.",
+        "pregnancy": [
+            "It is widely used, including at caesarean section, with no harm shown to the fetus.",
+        ],
+        "lactation": [
+            "Very low levels enter milk, so it is compatible with breastfeeding.",
+        ],
+        "moa": "It binds penicillin-binding proteins and blocks cell-wall synthesis, which kills the bacteria. It covers MSSA and streptococci. It does not cover MRSA, enterococci or most Gram-negative hospital organisms.",
         "adverse": {
-            "common": ["Gastrointestinal: diarrhoea, nausea", "Skin: rash, itch", "Local: phlebitis, pain at injection site"],
-            "serious": ["Anaphylaxis", "Clostridioides difficile infection", "Seizures with high doses not reduced for kidney failure", "Neutropenia or positive Coombs test with long courses"],
+            "common": [
+                "Diarrhoea and nausea may occur.",
+                "Rash and itching may occur.",
+                "Phlebitis and pain at the injection site may occur.",
+            ],
+            "serious": [
+                "Anaphylaxis can occur.",
+                "Clostridioides difficile infection can follow.",
+                "High doses that are not reduced for kidney failure can cause seizures.",
+                "Long courses can cause neutropenia or a positive Coombs test.",
+            ],
         },
-        "interactions": ["Probenecid: raises levels", "Warfarin: INR may rise"],
-        "contra": ["Anaphylaxis to cephalosporins"],
-        "cautions": ["Severe immediate penicillin allergy: cross-reaction is low (distinct side chain) but take a careful history", "Kidney impairment: reduce treatment doses", "Not for meningitis or ventriculitis"],
+        "interactions": [
+            "Probenecid raises its level.",
+            "With warfarin the INR may rise.",
+        ],
+        "contra": [
+            "Do not give it after anaphylaxis to a cephalosporin.",
+        ],
+        "cautions": [
+            "After a severe immediate reaction to penicillin the risk of a cross-reaction is low, because its side chain is different. Still take a careful history.",
+            "Reduce treatment doses in kidney impairment.",
+            "It is not for meningitis or ventriculitis.",
+        ],
         "boxed": [],
-        "admin": ["IV injection over 3 to 5 minutes or infusion in 50 to 100 mL", "Time the prophylactic dose so infusion ends before incision", "Where cefazolin is unavailable, Indian units often use cefuroxime by local policy"],
-        "monitor": ["Allergy history before the first dose", "Kidney function on treatment courses", "Blood count on long courses"],
+        "admin": [
+            "Inject it IV over 3 to 5 minutes, or infuse it in 50 to 100 mL.",
+            "Time the prophylactic dose so that the infusion ends before incision.",
+            "Where cefazolin is unavailable, Indian units often use cefuroxime by local policy.",
+        ],
+        "monitor": [
+            "Ask about allergy before the first dose.",
+            "Check kidney function on treatment courses.",
+            "Check the blood count on long courses.",
+        ],
         "refs": ["d06_cefazolin_pi", "bratzler"],
         "check": ["2 g every 8 hours for MSSA bacteraemia rests on clinical practice, not the label"],
     },
@@ -236,11 +482,20 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No change in kidney failure alone", "Severe kidney impairment: neurotoxicity reported; consider dose reduction", "Not removed by dialysis; no extra dose needed"],
-        "hepatic": ["No change with liver impairment alone", "Combined kidney and liver impairment: maximum 2 g a day"],
-        "pregnancy": ["Widely used; no fetal harm shown; avoid near term only if neonatal jaundice is a concern"],
+        "renal": [
+            "No change is needed in kidney failure alone.",
+            "Neurotoxicity has been reported in severe kidney impairment, so consider a lower dose.",
+            "Dialysis does not remove it, so no extra dose is needed.",
+        ],
+        "hepatic": [
+            "No change is needed in liver impairment alone.",
+            "When both kidney and liver are impaired give no more than 2 g a day.",
+        ],
+        "pregnancy": [
+            "It is widely used, with no harm shown to the fetus. Avoid it near term only if jaundice in the newborn is a concern.",
+        ],
         "lactation": ["Levels in milk are low, and it is compatible with breastfeeding"],
-        "moa": "Binds penicillin-binding proteins and blocks cell-wall synthesis. Covers pneumococci, meningococci, Haemophilus and many Enterobacterales, and penetrates inflamed meninges. No useful activity against Listeria, Pseudomonas, enterococci or MRSA.",
+        "moa": "It binds penicillin-binding proteins and blocks cell-wall synthesis. It covers pneumococci, meningococci, Haemophilus and many Enterobacterales, and penetrates inflamed meninges. It has no useful activity against Listeria, Pseudomonas, enterococci or MRSA.",
         "adverse": {
             "common": [
                 "Diarrhoea and rash are common.",
@@ -285,7 +540,7 @@ DETAIL = {
         "check": ["Brain abscess regimen and duration rest on general teaching, not a primary label"],
     },
     "cefuroxime": {
-        "summary": "Second-generation cephalosporin used for surgical prophylaxis and for respiratory, skin and urinary infections. Widely used for neurosurgical prophylaxis in Indian units where cefazolin is unavailable; not a first-choice drug for meningitis.",
+        "summary": "Cefuroxime is a second-generation cephalosporin for surgical prophylaxis and for respiratory, skin and urinary infections. Indian units widely use it for neurosurgical prophylaxis where cefazolin is unavailable. It is not a first choice for meningitis.",
         "adult": [
             {"for": "Surgical prophylaxis (including neurosurgery by local policy)", "routes": [
                 {"route": "IV", "lines": ["1.5 g IV 30 to 60 minutes before incision", "Redose every 4 hours during long surgery", "Stop within 24 hours"]},
@@ -306,26 +561,60 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Not established under 3 months of age.",
-        "renal": ["CrCl above 20 mL/min: usual dose", "CrCl 10 to 20 mL/min: 750 mg every 12 hours", "CrCl under 10 mL/min: 750 mg every 24 hours", "Haemodialysis: extra dose after each session"],
+        "renal": [
+            "CrCl above 20 mL/min: usual dose",
+            "CrCl 10 to 20 mL/min: 750 mg every 12 hours",
+            "CrCl under 10 mL/min: 750 mg every 24 hours",
+            "On haemodialysis give an extra dose after each session.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["No fetal harm in animals or wide clinical use; use when needed"],
-        "lactation": ["Passes into milk in small amounts; generally compatible"],
-        "moa": "Cell-wall synthesis inhibitor binding penicillin-binding proteins. Covers MSSA, streptococci, Haemophilus and some Enterobacterales; not Pseudomonas, anaerobes, enterococci or MRSA.",
+        "pregnancy": [
+            "Neither animal studies nor wide clinical use has shown harm to the fetus. Use it when it is needed.",
+        ],
+        "lactation": [
+            "It passes into milk in small amounts and is generally compatible with breastfeeding.",
+        ],
+        "moa": "It binds penicillin-binding proteins and inhibits cell-wall synthesis. It covers MSSA, streptococci, Haemophilus and some Enterobacterales. It does not cover Pseudomonas, anaerobes, enterococci or MRSA.",
         "adverse": {
-            "common": ["Gastrointestinal: diarrhoea, nausea", "Skin: rash", "Laboratory: eosinophilia, transient raised liver enzymes", "Local: phlebitis"],
-            "serious": ["Anaphylaxis", "Clostridioides difficile infection", "Hearing loss reported in children treated for meningitis", "Seizures with high doses in kidney failure"],
+            "common": [
+                "Diarrhoea and nausea may occur.",
+                "A rash may appear.",
+                "Eosinophils and liver enzymes may rise for a time.",
+                "Phlebitis may occur.",
+            ],
+            "serious": [
+                "Anaphylaxis can occur.",
+                "Clostridioides difficile infection can follow.",
+                "Hearing loss has been reported in children treated for meningitis.",
+                "High doses in kidney failure can cause seizures.",
+            ],
         },
-        "interactions": ["Probenecid: raises levels", "Loop diuretics and aminoglycosides: watch kidney function at high doses", "Do not mix in the same bag as aminoglycosides"],
-        "contra": ["Allergy to cephalosporins"],
-        "cautions": ["Severe immediate penicillin allergy", "Kidney impairment: adjust dose"],
+        "interactions": [
+            "Probenecid raises its level.",
+            "With loop diuretics and aminoglycosides watch kidney function at high doses.",
+            "Do not mix it in the same bag as aminoglycosides.",
+        ],
+        "contra": [
+            "Do not give it in allergy to cephalosporins.",
+        ],
+        "cautions": [
+            "Take care after a severe immediate reaction to penicillin.",
+            "Adjust the dose in kidney impairment.",
+        ],
         "boxed": [],
-        "admin": ["IV injection over 3 to 5 minutes, or infusion", "Reconstituted solution: 24 hours at room temperature"],
-        "monitor": ["Allergy history before the first dose", "Kidney function for dosing"],
+        "admin": [
+            "Inject it IV over 3 to 5 minutes, or infuse it.",
+            "The reconstituted solution lasts 24 hours at room temperature.",
+        ],
+        "monitor": [
+            "Ask about allergy before the first dose.",
+            "Check kidney function to choose the dose.",
+        ],
         "refs": ["ab_cefuroxime_pi", "bratzler", "ismp_lasa"],
         "check": ["Neurosurgical use in Indian units is local practice, not a guideline recommendation"],
     },
     "cefepime": {
-        "summary": "Fourth-generation anti-pseudomonal cephalosporin. Paired with vancomycin for empirical treatment of postneurosurgical meningitis, ventriculitis and drain infections.",
+        "summary": "Cefepime is a fourth-generation cephalosporin that covers Pseudomonas. With vancomycin it is used for empirical treatment of meningitis, ventriculitis and drain infections after neurosurgery.",
         "adult": [
             {"for": "Healthcare-associated ventriculitis or meningitis, shunt or drain infection (CNS dose)", "routes": [
                 {"route": "IV", "lines": ["2 g IV every 8 hours (6 g a day), with vancomycin", "Not a US-labelled indication; dose from the Infectious Diseases Society of America 2017 guideline", "Remove infected hardware where possible"]},
@@ -349,26 +638,60 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["For the 2 g every 8 hours regimen:", "CrCl 30 to 60 mL/min: 2 g every 12 hours", "CrCl 11 to 29 mL/min: 2 g every 24 hours", "CrCl under 11 mL/min: 1 g every 24 hours", "Haemodialysis: 1 g every 24 hours, after dialysis on dialysis days"],
+        "renal": [
+            "These changes are for the regimen of 2 g every 8 hours.",
+            "CrCl 30 to 60 mL/min: 2 g every 12 hours",
+            "CrCl 11 to 29 mL/min: 2 g every 24 hours",
+            "CrCl under 11 mL/min: 1 g every 24 hours",
+            "On haemodialysis give 1 g every 24 hours, after dialysis on dialysis days.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["No increased risk seen with cephalosporins; use when needed"],
-        "lactation": ["Very small amounts in milk; compatible with breastfeeding"],
-        "moa": "Cell-wall synthesis inhibitor more stable to many beta-lactamases than third-generation agents. Covers Pseudomonas, Enterobacterales and MSSA; not MRSA, enterococci, Listeria or anaerobes.",
+        "pregnancy": [
+            "Cephalosporins have shown no increased risk. Use it when it is needed.",
+        ],
+        "lactation": [
+            "Very small amounts enter milk, so it is compatible with breastfeeding.",
+        ],
+        "moa": "It inhibits cell-wall synthesis and resists many beta-lactamases better than third-generation drugs. It covers Pseudomonas, Enterobacterales and MSSA. It does not cover MRSA, enterococci, Listeria or anaerobes.",
         "adverse": {
-            "common": ["Gastrointestinal: diarrhoea, nausea", "Skin: rash", "Laboratory: positive Coombs test, raised liver enzymes", "Local: phlebitis"],
-            "serious": ["Neurotoxicity: encephalopathy, aphasia, myoclonus, seizures, non-convulsive status epilepticus, sometimes fatal", "Anaphylaxis", "Clostridioides difficile infection"],
+            "common": [
+                "Diarrhoea and nausea may occur.",
+                "A rash may appear.",
+                "The Coombs test may be positive, and liver enzymes may rise.",
+                "Phlebitis may occur.",
+            ],
+            "serious": [
+                "Neurotoxicity can cause encephalopathy, aphasia, myoclonus, seizures and non-convulsive status epilepticus, and is sometimes fatal.",
+                "Anaphylaxis can occur.",
+                "Clostridioides difficile infection can follow.",
+            ],
         },
-        "interactions": ["Aminoglycosides and loop diuretics: additive kidney toxicity"],
-        "contra": ["Anaphylaxis to cephalosporins, penicillins or other beta-lactams"],
-        "cautions": ["Kidney impairment and older age: highest neurotoxicity risk", "New confusion or drowsiness on cefepime: think drug neurotoxicity or NCSE and get an EEG", "Carbapenem-resistant Gram-negatives are common in Indian ICUs: choose by local antibiogram"],
+        "interactions": [
+            "Aminoglycosides and loop diuretics add to kidney toxicity.",
+        ],
+        "contra": [
+            "Do not give it after anaphylaxis to a cephalosporin, penicillin or other beta-lactam.",
+        ],
+        "cautions": [
+            "The risk of neurotoxicity is highest in kidney impairment and older age.",
+            "If a patient becomes confused or drowsy on cefepime, think of neurotoxicity or NCSE and get an EEG.",
+            "Gram-negatives resistant to carbapenems are common in Indian ICUs, so choose by the local antibiogram.",
+        ],
         "boxed": [],
-        "admin": ["IV infusion over about 30 minutes", "Extended infusion is used in some ICUs by local protocol"],
-        "monitor": ["Kidney function before and during treatment", "Mental state; EEG if confusion or reduced consciousness", "CSF cultures in ventriculitis"],
+        "admin": [
+            "Infuse it IV over about 30 minutes.",
+            "Some ICUs use an extended infusion by local protocol.",
+        ],
+        "monitor": [
+            "Check kidney function before and during treatment.",
+            "Follow mental state, and get an EEG for confusion or reduced consciousness.",
+            "In ventriculitis follow CSF cultures.",
+        ],
         "refs": ["ab_idsa2017", "tunkel", "ab_cefepime_pi"],
         "check": [],
     },
     "ceftazidime": {
-        "summary": "Third-generation anti-pseudomonal cephalosporin. Used with vancomycin for postneurosurgical meningitis and ventriculitis, and for Pseudomonas meningitis.",
+        "summary": "Ceftazidime is a third-generation cephalosporin that covers Pseudomonas. It is used with vancomycin for meningitis and ventriculitis after neurosurgery, and for Pseudomonas meningitis.",
         "adult": [
             {"for": "Healthcare-associated ventriculitis or meningitis, Pseudomonas meningitis (CNS dose)", "routes": [
                 {"route": "IV", "lines": ["2 g IV every 8 hours (6 g a day)", "Combine with vancomycin for empirical cover (weak Gram-positive activity)"]},
@@ -386,21 +709,54 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Consider a 1 g loading dose", "CrCl 31 to 50 mL/min: 1 g every 12 hours", "CrCl 16 to 30 mL/min: 1 g every 24 hours", "CrCl 6 to 15 mL/min: 500 mg every 24 hours; under 5 mL/min every 48 hours", "Haemodialysis: 1 g after each session"],
+        "renal": [
+            "Consider a loading dose of 1 g.",
+            "CrCl 31 to 50 mL/min: 1 g every 12 hours",
+            "CrCl 16 to 30 mL/min: 1 g every 24 hours",
+            "CrCl 6 to 15 mL/min: 500 mg every 24 hours; under 5 mL/min every 48 hours",
+            "On haemodialysis give 1 g after each session.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["No harm in animal studies; use when clearly needed"],
+        "pregnancy": [
+            "It caused no harm in animal studies. Use it when it is clearly needed.",
+        ],
         "lactation": ["Levels in milk are low, and it is compatible with breastfeeding"],
-        "moa": "Cell-wall synthesis inhibitor with strong activity against Pseudomonas and Enterobacterales. Weak against Gram-positives; no activity against MRSA, enterococci, Listeria or anaerobes.",
+        "moa": "It inhibits cell-wall synthesis and is strong against Pseudomonas and Enterobacterales. It is weak against Gram-positives, and does not act on MRSA, enterococci, Listeria or anaerobes.",
         "adverse": {
-            "common": ["Gastrointestinal: diarrhoea", "Skin: rash", "Laboratory: eosinophilia, positive Coombs test", "Local: phlebitis"],
-            "serious": ["Seizures, encephalopathy, myoclonus and non-convulsive status when levels are high in kidney impairment", "Anaphylaxis", "Clostridioides difficile infection"],
+            "common": [
+                "Diarrhoea may occur.",
+                "A rash may appear.",
+                "Eosinophils may rise, and the Coombs test may be positive.",
+                "Phlebitis may occur.",
+            ],
+            "serious": [
+                "High levels in kidney impairment can cause seizures, encephalopathy, myoclonus and non-convulsive status.",
+                "Anaphylaxis can occur.",
+                "Clostridioides difficile infection can follow.",
+            ],
         },
-        "interactions": ["Aminoglycosides and loop diuretics: additive kidney toxicity", "Chloramphenicol: possible antagonism", "Do not mix with aminoglycosides or vancomycin in the same bag; flush between"],
-        "contra": ["Anaphylaxis to cephalosporins"],
-        "cautions": ["Kidney impairment: reduce dose to avoid neurotoxicity", "Many ESBL organisms are resistant: check susceptibility"],
+        "interactions": [
+            "Aminoglycosides and loop diuretics add to kidney toxicity.",
+            "Chloramphenicol may oppose it.",
+            "Do not mix it with aminoglycosides or vancomycin in the same bag. Flush the line between them.",
+        ],
+        "contra": [
+            "Do not give it after anaphylaxis to a cephalosporin.",
+        ],
+        "cautions": [
+            "Reduce the dose in kidney impairment to avoid neurotoxicity.",
+            "Many ESBL organisms are resistant, so check susceptibility.",
+        ],
         "boxed": [],
-        "admin": ["IV injection over 3 to 5 minutes or infusion over 15 to 30 minutes", "Reconstitution releases gas; vent the vial as directed"],
-        "monitor": ["Kidney function for dosing", "Mental state in kidney impairment", "CSF cultures in ventriculitis"],
+        "admin": [
+            "Inject it IV over 3 to 5 minutes, or infuse it over 15 to 30 minutes.",
+            "Reconstitution releases gas, so vent the vial as directed.",
+        ],
+        "monitor": [
+            "Check kidney function to choose the dose.",
+            "In kidney impairment follow mental state.",
+            "In ventriculitis follow CSF cultures.",
+        ],
         "refs": ["ab_idsa2017", "tunkel", "ab_ceftazidime_pi", "ismp_lasa"],
         "check": [],
     },
@@ -426,11 +782,20 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["CrCl 26 to 50 mL/min: full dose every 12 hours", "CrCl 10 to 25 mL/min: half dose every 12 hours", "CrCl under 10 mL/min: half dose every 24 hours", "Dialysis data are limited; give the dose after haemodialysis"],
+        "renal": [
+            "CrCl 26 to 50 mL/min: full dose every 12 hours",
+            "CrCl 10 to 25 mL/min: half dose every 12 hours",
+            "CrCl under 10 mL/min: half dose every 24 hours",
+            "Data on dialysis are limited. Give the dose after haemodialysis.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Human data insufficient; no malformations in animals; use when clearly needed"],
-        "lactation": ["Passes into milk; weigh benefit; watch the infant for diarrhoea"],
-        "moa": "Cell-wall synthesis inhibitor stable to most ESBLs and AmpC enzymes. Covers Pseudomonas, Acinetobacter (variable), Enterobacterales and anaerobes; not MRSA, Enterococcus faecium or carbapenemase producers.",
+        "pregnancy": [
+            "Human data are insufficient, and it caused no malformations in animals. Use it when it is clearly needed.",
+        ],
+        "lactation": [
+            "It passes into milk. Weigh the benefit, and watch the infant for diarrhoea.",
+        ],
+        "moa": "It inhibits cell-wall synthesis and resists most ESBLs and AmpC enzymes. It covers Pseudomonas, Enterobacterales, anaerobes and some Acinetobacter. It does not cover MRSA, Enterococcus faecium or bacteria that make carbapenemase.",
         "adverse": {
             "common": [
                 "Diarrhoea, nausea, rash and itching may occur.",
@@ -470,7 +835,7 @@ DETAIL = {
         "check": ["Meropenem for post-neurosurgical brain abscess rests on general teaching"],
     },
     "piperacillin-tazobactam": {
-        "summary": "Anti-pseudomonal penicillin with a beta-lactamase inhibitor for hospital pneumonia, intra-abdominal and soft tissue infection. Not recommended for meningitis or ventriculitis.",
+        "summary": "Piperacillin-tazobactam is a penicillin with a beta-lactamase inhibitor that covers Pseudomonas. It treats hospital pneumonia and intra-abdominal and soft tissue infection. It is not recommended for meningitis or ventriculitis.",
         "adult": [
             {"for": "CNS infection", "routes": [
                 {"route": "It is not recommended", "lines": ["Not among Infectious Diseases Society of America 2017 agents for meningitis or ventriculitis; use cefepime, ceftazidime or meropenem"]},
@@ -491,21 +856,59 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "No paediatric kidney dosing has been set.",
-        "renal": ["CrCl 20 to 40 mL/min: 2.25 g every 6 hours (pneumonia 3.375 g every 6 hours)", "CrCl under 20 mL/min: 2.25 g every 8 hours (pneumonia 2.25 g every 6 hours)", "Haemodialysis: 2.25 g every 12 hours (pneumonia every 8 hours) plus 0.75 g after each session"],
+        "renal": [
+            "CrCl 20 to 40 mL/min: 2.25 g every 6 hours (pneumonia 3.375 g every 6 hours)",
+            "CrCl under 20 mL/min: 2.25 g every 8 hours (pneumonia 2.25 g every 6 hours)",
+            "On haemodialysis give 2.25 g every 12 hours (every 8 hours in pneumonia), plus 0.75 g after each session.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Crosses the placenta; human data limited; penicillins are generally used when needed"],
-        "lactation": ["Piperacillin passes into milk in small amounts; generally compatible"],
-        "moa": "Piperacillin blocks cell-wall synthesis; tazobactam inhibits many beta-lactamases. Covers Pseudomonas, Enterobacterales, anaerobes and enterococci (ampicillin-sensitive); unreliable for ESBL bacteraemia.",
+        "pregnancy": [
+            "It crosses the placenta, and human data are limited. Penicillins are generally used when needed.",
+        ],
+        "lactation": [
+            "Small amounts of piperacillin pass into milk, and it is generally compatible with breastfeeding.",
+        ],
+        "moa": "Piperacillin blocks cell-wall synthesis, and tazobactam inhibits many beta-lactamases. The pair covers Pseudomonas, Enterobacterales, anaerobes and ampicillin-sensitive enterococci. It is unreliable for ESBL bacteraemia.",
         "adverse": {
-            "common": ["Gastrointestinal: diarrhoea, nausea", "Skin: rash", "Laboratory: hypokalaemia, raised liver enzymes", "Local: phlebitis"],
-            "serious": ["Anaphylaxis and severe skin reactions", "Clostridioides difficile infection", "Seizures or neuromuscular excitability at high doses in kidney impairment", "Bleeding, leukopenia or neutropenia on long courses", "Acute kidney injury in critical illness, more with vancomycin", "Haemophagocytic lymphohistiocytosis (rare)"],
+            "common": [
+                "Diarrhoea and nausea are common.",
+                "A rash may appear.",
+                "Potassium may fall, and liver enzymes may rise.",
+                "Phlebitis may occur.",
+            ],
+            "serious": [
+                "Anaphylaxis and severe skin reactions can occur.",
+                "Clostridioides difficile infection can follow.",
+                "High doses in kidney impairment can cause seizures or overexcite nerve and muscle.",
+                "Long courses can cause bleeding, leukopenia or neutropenia.",
+                "Acute kidney injury can occur in critical illness, more often with vancomycin.",
+                "Haemophagocytic lymphohistiocytosis is rare.",
+            ],
         },
-        "interactions": ["Vancomycin: more acute kidney injury", "Non-depolarising neuromuscular blockers (vecuronium): prolonged block", "Methotrexate: reduced clearance", "Heparin and oral anticoagulants: check coagulation more often", "Aminoglycosides: inactivated if mixed in the same bag"],
-        "contra": ["Allergy to penicillins, cephalosporins or beta-lactamase inhibitors"],
-        "cautions": ["Sodium load: 2.84 mmol per gram of piperacillin", "Choose by local antibiogram; very widely used in Indian hospitals"],
+        "interactions": [
+            "Vancomycin adds to acute kidney injury.",
+            "It prolongs the block from non-depolarising neuromuscular blockers such as vecuronium.",
+            "It reduces methotrexate clearance.",
+            "With heparin and oral anticoagulants check coagulation more often.",
+            "Aminoglycosides are inactivated if they are mixed in the same bag.",
+        ],
+        "contra": [
+            "Do not give it in allergy to penicillins, cephalosporins or beta-lactamase inhibitors.",
+        ],
+        "cautions": [
+            "It carries 2.84 mmol of sodium per gram of piperacillin.",
+            "It is very widely used in Indian hospitals, so choose by the local antibiogram.",
+        ],
         "boxed": [],
-        "admin": ["IV infusion over 30 minutes; extended infusion by local protocol", "Give aminoglycosides separately"],
-        "monitor": ["Kidney function, especially with vancomycin", "Blood count on courses over 21 days", "Electrolytes, including potassium and sodium"],
+        "admin": [
+            "Infuse it IV over 30 minutes, or longer by local protocol.",
+            "Give aminoglycosides separately.",
+        ],
+        "monitor": [
+            "Check kidney function, especially with vancomycin.",
+            "Check the blood count on courses over 21 days.",
+            "Check electrolytes, including potassium and sodium.",
+        ],
         "refs": ["ab_piptaz_pi", "ab_idsa2017", "bratzler"],
         "check": ["Extended-infusion 4.5 g every 8 hours is practice-based, not in the US label"],
     },
@@ -535,11 +938,19 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["First dose at least 15 mg/kg whatever the kidney function", "Then adjust dose and interval to levels", "Anuria: about 15 mg/kg, then redose by level"],
+        "renal": [
+            "Give a first dose of at least 15 mg/kg whatever the kidney function.",
+            "Then adjust the dose and interval to levels.",
+            "In anuria give about 15 mg/kg, then repeat by level.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["No harm seen in second and third trimester data; use when needed and monitor levels"],
-        "lactation": ["Passes into milk but poorly absorbed orally by the infant; generally compatible"],
-        "moa": "Binds the D-alanyl-D-alanine end of cell-wall precursors and blocks cell-wall synthesis. Active only against Gram-positive organisms, including MRSA; penetrates CSF poorly unless meninges are inflamed.",
+        "pregnancy": [
+            "Data from the second and third trimesters show no harm. Use it when it is needed and monitor levels.",
+        ],
+        "lactation": [
+            "It passes into milk, but the infant absorbs little by mouth, so it is generally compatible.",
+        ],
+        "moa": "It binds the D-alanyl-D-alanine end of cell-wall precursors and blocks cell-wall synthesis. It works only against Gram-positive organisms, including MRSA. It penetrates CSF poorly unless the meninges are inflamed.",
         "adverse": {
             "common": [
                 "A fast infusion causes flushing, itching and hypotension.",
@@ -581,7 +992,7 @@ DETAIL = {
         "check": ["Intraventricular dose range 10 to 20 mg is from the Infectious Diseases Society of America 2017 table; confirm against the full guideline before use"],
     },
     "linezolid": {
-        "summary": "Oxazolidinone active against MRSA, VRE and other resistant Gram-positives, with good CSF and oral penetration. An alternative to vancomycin for staphylococcal ventriculitis and shunt infection.",
+        "summary": "Linezolid is active against MRSA, VRE and other resistant Gram-positive bacteria. It enters CSF well and is well absorbed by mouth. It is an alternative to vancomycin for staphylococcal ventriculitis and shunt infection.",
         "adult": [
             {"for": "Ventriculitis, meningitis or shunt infection (CNS dose, off-label)", "routes": [
                 {"route": "IV or oral", "lines": ["600 mg every 12 hours", "Use when vancomycin fails, cannot be used or the MIC is high"]},
@@ -599,21 +1010,62 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change; metabolites accumulate in severe impairment", "Haemodialysis: give the dose after dialysis", "More thrombocytopenia in severe kidney impairment"],
-        "hepatic": ["No dose change; more thrombocytopenia in moderate to severe liver impairment"],
-        "pregnancy": ["No drug-related birth defects identified in case reports; use if needed"],
-        "lactation": ["Passes into milk (about 6 to 9% of an infant dose); watch the infant for diarrhoea and vomiting"],
-        "moa": "Binds the 50S ribosomal subunit and blocks formation of the initiation complex, stopping protein synthesis. Bacteriostatic against staphylococci and enterococci; a weak reversible MAO inhibitor.",
+        "renal": [
+            "No dose change is needed. Metabolites accumulate in severe impairment.",
+            "On haemodialysis give the dose after dialysis.",
+            "Thrombocytopenia is more frequent in severe kidney impairment.",
+        ],
+        "hepatic": [
+            "No dose change is needed. Thrombocytopenia is more frequent in moderate to severe liver impairment.",
+        ],
+        "pregnancy": [
+            "Case reports have shown no birth defects from it. Use it if needed.",
+        ],
+        "lactation": [
+            "It passes into milk, and the infant receives about 6 to 9% of an infant dose. Watch for diarrhoea and vomiting.",
+        ],
+        "moa": "It binds the 50S ribosomal subunit and stops the initiation complex forming, so bacteria cannot make proteins. It stops staphylococci and enterococci growing without killing them. It is also a weak, reversible MAO inhibitor.",
         "adverse": {
-            "common": ["Gastrointestinal: diarrhoea, nausea", "Nervous system: headache", "Laboratory: raised liver enzymes"],
-            "serious": ["Myelosuppression (thrombocytopenia, anaemia), more after 2 weeks", "Peripheral and optic neuropathy, mainly beyond 28 days", "Serotonin syndrome with serotonergic drugs", "Lactic acidosis", "Seizures, hyponatraemia (SIADH) and hypoglycaemia in diabetes"],
+            "common": [
+                "Diarrhoea and nausea are common.",
+                "Headache may occur.",
+                "Liver enzymes may rise.",
+            ],
+            "serious": [
+                "Platelets and haemoglobin can fall, more often after 2 weeks.",
+                "Peripheral and optic neuropathy can occur, mainly beyond 28 days.",
+                "Serotonin syndrome can occur with serotonergic drugs.",
+                "Lactic acidosis can occur.",
+                "Seizures, hyponatraemia (SIADH) and, in diabetes, hypoglycaemia can occur.",
+            ],
         },
-        "interactions": ["SSRIs, SNRIs, tricyclics, triptans, pethidine, methylene blue: serotonin syndrome", "Sympathomimetics and vasopressors (pseudoephedrine, dopamine, adrenaline): blood pressure rise; titrate carefully", "Large amounts of tyramine-rich food: pressor response", "Rifampicin: lowers linezolid levels", "Insulin and oral hypoglycaemics: hypoglycaemia"],
-        "contra": ["Taking an MAO inhibitor or within 2 weeks of one", "Known hypersensitivity"],
-        "cautions": ["Existing myelosuppression", "Uncontrolled hypertension, phaeochromocytoma, carcinoid, thyrotoxicosis", "Courses over 28 days: check vision"],
+        "interactions": [
+            "SSRIs, SNRIs, tricyclics, triptans, pethidine and methylene blue can cause serotonin syndrome with it.",
+            "With sympathomimetics and vasopressors (pseudoephedrine, dopamine and adrenaline) blood pressure rises, so titrate them carefully.",
+            "Large amounts of food rich in tyramine can raise blood pressure.",
+            "Rifampicin lowers its level.",
+            "With insulin and oral hypoglycaemic drugs glucose can fall too low.",
+        ],
+        "contra": [
+            "Do not give it with an MAO inhibitor or within 2 weeks of one.",
+            "Do not give it to a patient with known hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Take care in existing myelosuppression.",
+            "Take care in uncontrolled hypertension, phaeochromocytoma, carcinoid and thyrotoxicosis.",
+            "Check vision in courses over 28 days.",
+        ],
         "boxed": [],
-        "admin": ["IV over 30 to 120 minutes; no dose change when switching to oral", "Do not add other drugs to the bag; flush shared lines"],
-        "monitor": ["Full blood count weekly", "Visual acuity and colour vision on courses beyond 28 days", "Sodium, glucose and lactate when indicated", "Signs of serotonin toxicity with serotonergic drugs"],
+        "admin": [
+            "Infuse it IV over 30 to 120 minutes. The dose stays the same when changing to oral.",
+            "Do not add other drugs to the bag, and flush shared lines.",
+        ],
+        "monitor": [
+            "Check the full blood count every week.",
+            "Check visual acuity and colour vision on courses beyond 28 days.",
+            "Check sodium, glucose and lactate when there is a reason.",
+            "With serotonergic drugs look for signs of serotonin toxicity.",
+        ],
         "refs": ["ab_idsa2017", "ab_linezolid_pi", "ismp_lasa"],
         "check": ["Use for MRSA brain abscess rests on general teaching"],
     },
@@ -639,11 +1091,21 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No routine reduction, including anuria", "Haemodialysis: give the dose after the session"],
-        "hepatic": ["Severe impairment or hepatic encephalopathy: reduce the dose and monitor levels if available", "Cockayne syndrome: severe, sometimes fatal liver failure"],
-        "pregnancy": ["Crosses the placenta; no teratogenicity shown; use when clearly needed"],
-        "lactation": ["Milk levels similar to plasma; the UK SmPC advises stopping breastfeeding or the drug"],
-        "moa": "Reduced inside anaerobic cells to reactive intermediates that break DNA. Kills anaerobic bacteria and protozoa; no activity against aerobes.",
+        "renal": [
+            "No routine reduction is needed, even in anuria.",
+            "On haemodialysis give the dose after the session.",
+        ],
+        "hepatic": [
+            "In severe impairment or hepatic encephalopathy reduce the dose, and monitor levels if available.",
+            "In Cockayne syndrome it has caused severe and sometimes fatal liver failure.",
+        ],
+        "pregnancy": [
+            "It crosses the placenta, with no malformations shown. Use it when it is clearly needed.",
+        ],
+        "lactation": [
+            "Milk levels are similar to those in plasma. The UK label advises stopping either breastfeeding or the drug.",
+        ],
+        "moa": "Inside anaerobic cells it is reduced to reactive intermediates that break DNA. It kills anaerobic bacteria and protozoa and has no activity against aerobes.",
         "adverse": {
             "common": [
                 "A metallic taste, nausea and loss of appetite are common.",
@@ -674,7 +1136,9 @@ DETAIL = {
             "On courses longer than 10 days, as in brain abscess, watch for unsteadiness, neuropathy and confusion.",
             "Take care in active disease of the brain, epilepsy and severe liver disease.",
         ],
-        "boxed": ["Carcinogenic in mice and rats: avoid unnecessary use and keep to recognised indications"],
+        "boxed": [
+            "It causes cancer in mice and rats, so avoid unnecessary use and keep to recognised indications.",
+        ],
         "admin": [
             "Infuse 500 mg in 100 mL over 20 to 60 minutes. No dilution is needed.",
             "Do not add other drugs to the bag.",
@@ -688,7 +1152,7 @@ DETAIL = {
         "check": ["Brain abscess duration and combination follow general teaching; no primary label covers it"],
     },
     "ampicillin": {
-        "summary": "Aminopenicillin added to empirical meningitis treatment to cover Listeria in neonates, adults over 50 and the immunocompromised. Also first line for Listeria and enterococcal infection.",
+        "summary": "Ampicillin is an aminopenicillin. In empirical treatment of meningitis it covers Listeria in neonates, adults over 50 and the immunocompromised. It is also first line for Listeria and enterococcal infection.",
         "adult": [
             {"for": "Bacterial meningitis including Listeria (CNS dose)", "routes": [
                 {"route": "IV", "lines": ["2 g IV every 4 hours (12 g a day)", "Label weight-based: 150 to 200 mg/kg a day divided every 3 to 4 hours", "Listeria: at least 21 days; consider adding gentamicin"]},
@@ -712,21 +1176,56 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["The US label gives no kidney table; reduce in severe impairment with pharmacy advice", "Removed by haemodialysis: give after the session"],
+        "renal": [
+            "The US label gives no kidney table. In severe impairment reduce it with advice from pharmacy.",
+            "Haemodialysis removes it, so give it after the session.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Widely used; no fetal harm shown; first choice for Listeria in pregnancy"],
-        "lactation": ["Trace amounts in milk; compatible with breastfeeding"],
-        "moa": "Binds penicillin-binding proteins and blocks cell-wall synthesis. Covers Listeria, enterococci, streptococci and some Gram-negatives; destroyed by beta-lactamases.",
+        "pregnancy": [
+            "It is widely used, with no harm shown to the fetus. It is the first choice for Listeria in pregnancy.",
+        ],
+        "lactation": [
+            "Trace amounts enter milk, so it is compatible with breastfeeding.",
+        ],
+        "moa": "It binds penicillin-binding proteins and blocks cell-wall synthesis. It covers Listeria, enterococci, streptococci and some Gram-negatives. Beta-lactamases destroy it.",
         "adverse": {
-            "common": ["Gastrointestinal: diarrhoea, nausea", "Skin: maculopapular rash, very common in infectious mononucleosis", "Laboratory: eosinophilia"],
-            "serious": ["Anaphylaxis", "Clostridioides difficile infection", "Seizures with rapid injection or very high doses in kidney failure", "Interstitial nephritis (rare)"],
+            "common": [
+                "Diarrhoea and nausea may occur.",
+                "A maculopapular rash may appear, and is very common in infectious mononucleosis.",
+                "Eosinophils may rise.",
+            ],
+            "serious": [
+                "Anaphylaxis can occur.",
+                "Clostridioides difficile infection can follow.",
+                "Rapid injection, or very high doses in kidney failure, can cause seizures.",
+                "Interstitial nephritis is rare.",
+            ],
         },
-        "interactions": ["Allopurinol: more rashes", "Probenecid: delays excretion", "Aminoglycosides: often combined but never mixed in the same bag or line", "Methotrexate: reduced clearance"],
-        "contra": ["Hypersensitivity to any penicillin"],
-        "cautions": ["Penicillin allergy: co-trimoxazole is the usual Listeria alternative; seek infection advice", "Keep strictly to the 4-hourly schedule in meningitis", "Amoxicillin IV is used interchangeably in UK practice"],
+        "interactions": [
+            "Allopurinol makes rashes more frequent.",
+            "Probenecid delays its excretion.",
+            "It is often combined with aminoglycosides, but never mix them in the same bag or line.",
+            "It reduces methotrexate clearance.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to any penicillin.",
+        ],
+        "cautions": [
+            "In penicillin allergy co-trimoxazole is the usual alternative for Listeria. Ask for infection advice.",
+            "In meningitis keep strictly to a dose every 4 hours.",
+            "UK practice uses IV amoxicillin interchangeably.",
+        ],
         "boxed": [],
-        "admin": ["1 to 2 g doses: IV injection over at least 10 to 15 minutes; rapid injection can cause seizures", "Or dilute and infuse; use within 1 hour of preparation in most fluids", "Stability is poor in glucose; prefer sodium chloride 0.9%"],
-        "monitor": ["Allergy history", "Kidney function on high-dose courses", "Blood count on long courses"],
+        "admin": [
+            "Inject doses of 1 to 2 g IV over at least 10 to 15 minutes. A rapid injection can cause seizures.",
+            "Or dilute and infuse it. In most fluids use it within 1 hour of preparation.",
+            "It is not stable in glucose for long, so prefer sodium chloride 0.9%.",
+        ],
+        "monitor": [
+            "Ask about allergy.",
+            "Check kidney function on high-dose courses.",
+            "Check the blood count on long courses.",
+        ],
         "refs": ["tunkel", "ab_idsa2017", "ab_nice_men", "ab_ampicillin_pi", "bratzler"],
         "check": ["Adding gentamicin for Listeria meningitis is guideline-optional; local practice varies"],
     },
@@ -754,9 +1253,13 @@ DETAIL = {
         "paeds_note": "",
         "renal": ["CrCl 25 to 50 mL/min: full dose every 12 hours", "CrCl 10 to 25 mL/min: full dose every 24 hours", "CrCl under 10 mL/min: half dose every 24 hours", "Haemodialysis: give the dose after each session"],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Registry data show no rise in birth defects; give when indicated, as HSE is life-threatening"],
-        "lactation": ["Passes into milk at low infant doses; generally compatible"],
-        "moa": "Phosphorylated by viral thymidine kinase, then by host enzymes, to aciclovir triphosphate. This blocks viral DNA polymerase and ends the DNA chain, so it acts mainly in infected cells.",
+        "pregnancy": [
+            "Registry data show no rise in birth defects. Give it when it is indicated, because herpes simplex encephalitis is life-threatening.",
+        ],
+        "lactation": [
+            "It passes into milk at low doses for the infant and is generally compatible with breastfeeding.",
+        ],
+        "moa": "Viral thymidine kinase and then host enzymes phosphorylate it to aciclovir triphosphate, which blocks viral DNA polymerase and ends the DNA chain. It therefore acts mainly in infected cells.",
         "adverse": {
             "common": [
                 "Nausea, vomiting and rash may occur.",
@@ -798,7 +1301,7 @@ DETAIL = {
         "check": [],
     },
     "colistin": {
-        "summary": "Polymyxin (colistimethate) reserved for carbapenem-resistant Gram-negative infection such as Acinetobacter. For ventriculitis it is given intraventricularly as well as IV because CSF penetration is poor.",
+        "summary": "Colistin is a polymyxin, given as colistimethate. It is reserved for carbapenem-resistant Gram-negative infection such as Acinetobacter. It penetrates CSF poorly, so in ventriculitis it is given into the ventricle as well as IV.",
         "adult": [
             {"for": "Carbapenem-resistant ventriculitis or meningitis (with IV therapy)", "routes": [
                 {"route": "Intraventricular (specialist)", "lines": ["125,000 IU once daily (European Medicines Agency). This equals about 10 mg of colistimethate sodium, or 4 mg of colistin base activity", "The 2017 guideline of the Infectious Diseases Society of America writes the dose as 10 mg of colistin. Prescribe in international units, because the two milligram figures are easily confused", "Use a product without preservative, and clamp the drain for 15 to 60 minutes after the dose", "Continue until CSF cultures are negative, with IV colistin"]},
@@ -814,26 +1317,66 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "No paediatric intraventricular dose is given in the SmPC; specialist microbiology advice only.",
-        "renal": ["Give the full loading dose whatever the kidney function", "CrCl 30 to 49 mL/min: 5.5 to 7.5 million IU a day", "CrCl 10 to 29 mL/min: 4.5 to 5.5 million IU a day; under 10 mL/min: 3.5 million IU a day", "Haemodialysis and CRRT: follow the polymyxin consensus doses and give after dialysis"],
+        "renal": [
+            "Give the full loading dose whatever the kidney function.",
+            "CrCl 30 to 49 mL/min: 5.5 to 7.5 million IU a day",
+            "CrCl 10 to 29 mL/min: 4.5 to 5.5 million IU a day; under 10 mL/min: 3.5 million IU a day",
+            "On haemodialysis or CRRT follow the polymyxin consensus doses, and give it after dialysis.",
+        ],
         "hepatic": ["There are no data, so use it with care"],
-        "pregnancy": ["Crosses the placenta; possible fetal toxicity; use only for life-threatening infection"],
-        "lactation": ["Passes into milk; use only if clearly needed"],
-        "moa": "Cationic polypeptide that binds lipopolysaccharide and disrupts the Gram-negative outer and inner membranes. Colistimethate is an inactive prodrug converted slowly to colistin.",
+        "pregnancy": [
+            "It crosses the placenta and may harm the fetus, so use it only for life-threatening infection.",
+        ],
+        "lactation": [
+            "It passes into milk, so use it only if it is clearly needed.",
+        ],
+        "moa": "It is a positively charged peptide that binds lipopolysaccharide and breaks up the outer and inner membranes of Gram-negative bacteria. Colistimethate is an inactive prodrug that is slowly converted to colistin.",
         "adverse": {
-            "common": ["Kidney: rising creatinine", "Nervous system: perioral and limb paraesthesia, dizziness", "Local: pain at injection site"],
-            "serious": ["Acute kidney injury (about 20 to 50%), dose-related and usually reversible", "Neuromuscular blockade with apnoea, more in kidney impairment and myasthenia", "Confusion, slurred speech, visual disturbance, psychosis", "Chemical ventriculitis with intraventricular use", "Pseudo-Bartter syndrome"],
+            "common": [
+                "Creatinine often rises.",
+                "The mouth and limbs may tingle, and dizziness may occur.",
+                "The injection site may hurt.",
+            ],
+            "serious": [
+                "Acute kidney injury occurs in about 20 to 50%. It depends on the dose and usually reverses.",
+                "Neuromuscular block with apnoea can occur, more often in kidney impairment and myasthenia.",
+                "Confusion, slurred speech, visual disturbance and psychosis can occur.",
+                "Intraventricular use can cause chemical ventriculitis.",
+                "Pseudo-Bartter syndrome can occur.",
+            ],
         },
-        "interactions": ["Neuromuscular blockers: prolonged block and apnoea", "Aminoglycosides: avoid; additive kidney and neuromuscular toxicity", "Vancomycin, amphotericin B, contrast, cephalosporins: more kidney injury", "Macrolides and fluoroquinolones: caution in myasthenia"],
-        "contra": ["Hypersensitivity to colistimethate or polymyxin B"],
-        "cautions": ["Myasthenia gravis: use with great caution", "Units cause errors: million IU (UK, EU, India) versus mg CBA (US); 1 million IU is about 33 mg CBA", "Never prescribe in mg of colistimethate sodium", "Polymyxin B is preferred for systemic use where available; colistin for lower urinary infection"],
+        "interactions": [
+            "Neuromuscular blockers can cause a prolonged block and apnoea with it.",
+            "Avoid aminoglycosides, which add to toxicity to the kidney and neuromuscular junction.",
+            "Vancomycin, amphotericin B, contrast and cephalosporins add to kidney injury.",
+            "In myasthenia take care with macrolides and fluoroquinolones.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to colistimethate or polymyxin B.",
+        ],
+        "cautions": [
+            "Use it with great caution in myasthenia gravis.",
+            "Units cause errors. The UK, EU and India use million IU, and the US uses mg CBA. 1 million IU is about 33 mg CBA.",
+            "Never prescribe it in mg of colistimethate sodium.",
+            "Prefer polymyxin B for systemic use where it is available, and colistin for lower urinary infection.",
+        ],
         "boxed": [],
-        "admin": ["IV infusion over 30 to 60 minutes in 50 mL sodium chloride 0.9%", "Bolus up to 2 million IU over 5 minutes only through an implanted port", "Intraventricular: preservative-free, small volume, aseptic technique, by trained staff"],
-        "monitor": ["Creatinine and urine output daily", "Neurological symptoms, muscle power and breathing effort", "Electrolytes", "CSF cultures and cell counts during intraventricular therapy"],
+        "admin": [
+            "Infuse it IV over 30 to 60 minutes in 50 mL of sodium chloride 0.9%.",
+            "A bolus of up to 2 million IU over 5 minutes is allowed only through an implanted port.",
+            "For intraventricular use trained staff give a small volume of a preservative-free product with aseptic technique.",
+        ],
+        "monitor": [
+            "Check creatinine and urine output every day.",
+            "Check neurological symptoms, muscle power and breathing effort.",
+            "Check electrolytes.",
+            "During intraventricular treatment follow CSF cultures and cell counts.",
+        ],
         "refs": ["v42_ema_colistin", "nm_colomycin", "nm_colymycin", "nm_tsuji", "ab_idsa2017"],
         "check": ["Intraventricular dose: SmPC 125,000 IU differs from the Infectious Diseases Society of America 2017 table figure (about 10 mg CBA); follow local microbiology protocol"],
     },
     "amphotericin-b-liposomal": {
-        "summary": "Lipid formulation of amphotericin B for cryptococcal meningitis, mucormycosis including rhino-orbito-cerebral disease, CNS candidiasis and other invasive fungal infection. Not interchangeable mg for mg with conventional amphotericin.",
+        "summary": "Liposomal amphotericin B treats cryptococcal meningitis, mucormycosis (including rhino-orbito-cerebral disease), CNS candidiasis and other invasive fungal infection. Its doses in mg are not interchangeable with those of conventional amphotericin.",
         "adult": [
             {"for": "Cryptococcal meningitis in HIV (WHO preferred induction)", "routes": [
                 {"route": "IV infusion", "lines": ["10 mg/kg as a single dose on day 1", "Plus flucytosine 25 mg/kg orally 6-hourly and fluconazole 1200 mg daily for 14 days", "Alternative: 3 to 4 mg/kg daily with flucytosine for 2 weeks (US label 6 mg/kg daily)"]},
@@ -854,26 +1397,63 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Not established under 1 month of age.",
-        "renal": ["No set adjustment; used in kidney impairment with close monitoring", "Less nephrotoxic than conventional amphotericin"],
+        "renal": [
+            "There is no set adjustment. It is used in kidney impairment with close monitoring.",
+            "It injures the kidney less than conventional amphotericin.",
+        ],
         "hepatic": ["There is no set dose change"],
-        "pregnancy": ["No adequate human studies; amphotericin is the preferred antifungal for serious infection in pregnancy"],
-        "lactation": ["Unknown whether it enters milk; the label advises stopping breastfeeding or the drug"],
-        "moa": "Binds ergosterol in the fungal cell membrane, forming pores that leak ions so the cell dies. The liposome carries it to infected tissue with less kidney exposure.",
+        "pregnancy": [
+            "There are no adequate human studies, but amphotericin is the preferred antifungal for serious infection in pregnancy.",
+        ],
+        "lactation": [
+            "It is not known whether it enters milk. The label advises stopping either breastfeeding or the drug.",
+        ],
+        "moa": "It binds ergosterol in the fungal cell membrane and forms pores that leak ions, so the cell dies. The liposome carries it to infected tissue with less exposure of the kidney.",
         "adverse": {
-            "common": ["Infusion reactions: fever, chills, rigors, flushing, back or chest pain", "Electrolytes: hypokalaemia, hypomagnesaemia", "Gastrointestinal: nausea, vomiting", "Laboratory: raised creatinine and liver enzymes"],
-            "serious": ["Anaphylaxis (rare)", "Acute kidney injury", "Severe hypokalaemia with arrhythmia", "Anaemia"],
+            "common": [
+                "Fever, chills, rigors, flushing and back or chest pain may occur during the infusion.",
+                "Potassium and magnesium may fall.",
+                "Nausea and vomiting may occur.",
+                "Creatinine and liver enzymes may rise.",
+            ],
+            "serious": [
+                "Anaphylaxis is rare.",
+                "Acute kidney injury can occur.",
+                "Severe hypokalaemia can cause arrhythmia.",
+                "Anaemia can develop.",
+            ],
         },
-        "interactions": ["Nephrotoxic drugs (aminoglycosides, colistin, vancomycin, ciclosporin, contrast): more kidney injury", "Corticosteroids: more hypokalaemia", "Digoxin and neuromuscular blockers: effects increased by hypokalaemia", "Flucytosine: more flucytosine toxicity"],
-        "contra": ["Hypersensitivity to amphotericin B or components, unless benefit clearly outweighs risk"],
-        "cautions": ["Never substitute conventional amphotericin at liposomal doses: fatal cardiac arrest", "Mucormycosis is common in India: start a full dose and surgery early", "Prehydrate with 500 to 1000 mL sodium chloride 0.9%"],
+        "interactions": [
+            "Nephrotoxic drugs (aminoglycosides, colistin, vancomycin, ciclosporin and contrast) add to kidney injury.",
+            "Corticosteroids add to hypokalaemia.",
+            "Hypokalaemia strengthens digoxin and neuromuscular blockers.",
+            "It makes flucytosine more toxic.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to amphotericin B or its components, unless the benefit clearly outweighs the risk.",
+        ],
+        "cautions": [
+            "Never give conventional amphotericin at liposomal doses, because it causes fatal cardiac arrest.",
+            "Mucormycosis is common in India. Start a full dose and surgery early.",
+            "Hydrate first with 500 to 1000 mL of sodium chloride 0.9%.",
+        ],
         "boxed": [],
-        "admin": ["Reconstitute with sterile water only; dilute in glucose 5% to 1 to 2 mg/mL (0.2 to 0.5 mg/mL in small children)", "Flush lines with glucose 5%; do not mix with saline", "Infuse over 2 hours, shortening to 1 hour if tolerated; in-line filter at least 1 micron"],
-        "monitor": ["Creatinine, potassium and magnesium daily during induction", "Blood count", "Fluid balance", "Infusion reactions with early doses"],
+        "admin": [
+            "Reconstitute it with sterile water only. Dilute it in glucose 5% to 1 to 2 mg/mL, or 0.2 to 0.5 mg/mL in small children.",
+            "Flush lines with glucose 5%, and do not mix it with saline.",
+            "Infuse it over 2 hours, and shorten this to 1 hour if tolerated. An in-line filter must be at least 1 micron.",
+        ],
+        "monitor": [
+            "Check creatinine, potassium and magnesium every day during induction.",
+            "Check the blood count.",
+            "Follow fluid balance.",
+            "Watch for infusion reactions with the early doses.",
+        ],
         "refs": ["nm_ambisome", "nm_who_crypto", "nm_hiv_oi", "nm_cornely", "nm_idsa_cand", "ab_idsa2017", "ismp_lasa"],
         "check": [],
     },
     "fluconazole": {
-        "summary": "Triazole antifungal for cryptococcal meningitis (with amphotericin and flucytosine), consolidation and maintenance, CNS candidiasis step-down and candidaemia. It raises phenytoin and carbamazepine levels.",
+        "summary": "Fluconazole is a triazole antifungal. It treats cryptococcal meningitis, with amphotericin and flucytosine at first and then alone for consolidation and maintenance. It is also used for candidaemia and as step-down treatment in CNS candidiasis. It raises phenytoin and carbamazepine levels.",
         "adult": [
             {"for": "Cryptococcal meningitis", "routes": [
                 {"route": "Oral or IV", "lines": ["Induction: 1200 mg daily for 14 days with liposomal amphotericin and flucytosine (WHO)", "Consolidation: 800 mg daily for at least 8 weeks", "Maintenance: 200 mg daily until immune recovery on ART", "US label: 400 mg day 1, then 200 to 400 mg daily for 10 to 12 weeks after negative CSF culture"]},
@@ -894,26 +1474,72 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Give the usual loading dose", "CrCl 50 mL/min or less: 50% of the usual dose", "Haemodialysis: full dose after each session"],
-        "hepatic": ["No set adjustment; stop if clinical liver disease develops"],
-        "pregnancy": ["Avoid unless life-threatening infection; high doses in the first trimester linked to birth defects", "Women on 400 to 800 mg a day: contraception during and for 1 week after"],
-        "lactation": ["Low levels after single doses; no data for high doses; use with caution"],
-        "moa": "Inhibits fungal lanosterol 14-alpha-demethylase (CYP51), stopping ergosterol synthesis. Fungistatic against Candida and Cryptococcus; good CSF penetration. Inhibits human CYP2C9, 2C19 and 3A4.",
+        "renal": [
+            "Give the usual loading dose.",
+            "CrCl 50 mL/min or less: 50% of the usual dose",
+            "On haemodialysis give a full dose after each session.",
+        ],
+        "hepatic": [
+            "There is no set adjustment. Stop it if clinical liver disease develops.",
+        ],
+        "pregnancy": [
+            "Avoid it unless the infection is life-threatening. High doses in the first trimester are linked to birth defects.",
+            "Women on 400 to 800 mg a day need contraception during treatment and for 1 week after.",
+        ],
+        "lactation": [
+            "Levels are low after single doses. There are no data for high doses, so use it with caution.",
+        ],
+        "moa": "It inhibits fungal lanosterol 14-alpha-demethylase (CYP51), which stops ergosterol synthesis. It stops Candida and Cryptococcus growing without killing them, and enters CSF well. It also inhibits human CYP2C9, 2C19 and 3A4.",
         "adverse": {
-            "common": ["Gastrointestinal: nausea, abdominal pain, diarrhoea", "Nervous system: headache", "Skin: rash", "Laboratory: raised liver enzymes"],
-            "serious": ["Hepatotoxicity, rarely fatal", "QT prolongation and torsade de pointes", "Exfoliative skin reactions", "Anaphylaxis (rare)", "Adrenal insufficiency (rare)"],
+            "common": [
+                "Nausea, abdominal pain and diarrhoea may occur.",
+                "Headache may occur.",
+                "A rash may appear.",
+                "Liver enzymes may rise.",
+            ],
+            "serious": [
+                "The liver can be injured, rarely fatally.",
+                "QT prolongation and torsades de pointes can occur.",
+                "Exfoliative skin reactions can occur.",
+                "Anaphylaxis is rare.",
+                "Adrenal insufficiency is rare.",
+            ],
         },
-        "interactions": ["Phenytoin: levels rise; check levels", "Carbamazepine: levels rise; risk of toxicity", "Clobazam and other CYP2C19 substrates: higher levels", "Midazolam: higher levels and longer sedation", "Warfarin: INR rises", "Ciclosporin and tacrolimus: levels rise", "Rifampicin: lowers fluconazole levels", "QT-prolonging drugs: additive risk"],
-        "contra": ["Hypersensitivity to fluconazole or other azoles", "QT-prolonging CYP3A4 substrates: erythromycin, pimozide, quinidine"],
-        "cautions": ["Review antiseizure medicines before starting", "Not adequate alone for cryptococcal induction", "Liver disease, heart disease or electrolyte disturbance"],
+        "interactions": [
+            "It raises the phenytoin level, so check it.",
+            "It raises the carbamazepine level, which can become toxic.",
+            "It raises clobazam and other CYP2C19 substrates.",
+            "It raises midazolam and prolongs sedation.",
+            "With warfarin the INR rises.",
+            "It raises ciclosporin and tacrolimus levels.",
+            "Rifampicin lowers its level.",
+            "Other drugs that prolong the QT interval add to the risk.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to fluconazole or another azole.",
+            "Do not give it with CYP3A4 substrates that prolong the QT interval, such as erythromycin, pimozide and quinidine.",
+        ],
+        "cautions": [
+            "Review antiseizure medicines before starting it.",
+            "Alone it is not enough for induction in cryptococcal meningitis.",
+            "Take care in liver disease, heart disease and electrolyte disturbance.",
+        ],
         "boxed": [],
-        "admin": ["Oral and IV doses are the same (bioavailability over 90%)", "IV infusion no faster than about 10 mL per minute"],
-        "monitor": ["Liver tests on long courses", "ECG and potassium with other QT-prolonging drugs", "Phenytoin and carbamazepine levels", "Kidney function for dosing"],
+        "admin": [
+            "Oral and IV doses are the same, because over 90% is absorbed.",
+            "Infuse it IV no faster than about 10 mL per minute.",
+        ],
+        "monitor": [
+            "Check liver tests on long courses.",
+            "Check the ECG and potassium with other drugs that prolong the QT interval.",
+            "Check phenytoin and carbamazepine levels.",
+            "Check kidney function to choose the dose.",
+        ],
         "refs": ["nm_diflucan", "nm_who_crypto", "nm_hiv_oi", "nm_idsa_cand", "ab_idsa2017", "ismp_lasa"],
         "check": ["IV infusion rate of 10 mL per minute is from general teaching"],
     },
     "co-trimoxazole": {
-        "summary": "Trimethoprim with sulfamethoxazole. Neuro uses include Toxoplasma encephalitis, Listeria meningitis in penicillin allergy and Nocardia brain abscess; it also treats and prevents Pneumocystis pneumonia.",
+        "summary": "Co-trimoxazole combines trimethoprim with sulfamethoxazole. In neurology it treats Toxoplasma encephalitis, Listeria meningitis in penicillin allergy, and Nocardia brain abscess. It also treats and prevents Pneumocystis pneumonia.",
         "adult": [
             {"for": "Toxoplasma encephalitis", "routes": [
                 {"route": "IV or oral", "lines": ["Trimethoprim 5 mg/kg with sulfamethoxazole 25 mg/kg twice daily", "At least 6 weeks, then secondary prophylaxis"]},
@@ -940,26 +1566,76 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Avoid in infants under 6 weeks (kernicterus risk).",
-        "renal": ["CrCl 15 to 30 mL/min: half dose", "CrCl under 15 mL/min: not recommended unless levels can be monitored", "Measure sulfamethoxazole levels every 2 to 3 days in kidney impairment"],
-        "hepatic": ["Contraindicated in severe hepatic impairment"],
-        "pregnancy": ["Contraindicated in the first trimester (folate antagonist)", "Avoid near term (neonatal jaundice); give folic acid if used"],
-        "lactation": ["Passes into milk; avoid if the infant is under 8 weeks, jaundiced or G6PD deficient"],
-        "moa": "Sulfamethoxazole blocks dihydropteroate synthase and trimethoprim blocks dihydrofolate reductase, two steps in bacterial folate synthesis. The pair is synergistic and active against Toxoplasma, Pneumocystis, Listeria and Nocardia.",
+        "renal": [
+            "CrCl 15 to 30 mL/min: half dose",
+            "CrCl under 15 mL/min: not recommended unless levels can be monitored",
+            "In kidney impairment measure sulfamethoxazole levels every 2 to 3 days.",
+        ],
+        "hepatic": [
+            "It is contraindicated in severe hepatic impairment.",
+        ],
+        "pregnancy": [
+            "It is contraindicated in the first trimester, because it is a folate antagonist.",
+            "Avoid it near term, because the newborn can become jaundiced. Give folic acid if it is used.",
+        ],
+        "lactation": [
+            "It passes into milk. Avoid it if the infant is under 8 weeks, jaundiced or G6PD deficient.",
+        ],
+        "moa": "Sulfamethoxazole blocks dihydropteroate synthase and trimethoprim blocks dihydrofolate reductase, which are two steps in bacterial folate synthesis. Together they work better than either alone, and are active against Toxoplasma, Pneumocystis, Listeria and Nocardia.",
         "adverse": {
-            "common": ["Gastrointestinal: nausea, vomiting", "Skin: rash, itch", "Electrolytes: hyperkalaemia, hyponatraemia", "Laboratory: rising creatinine from blocked secretion"],
-            "serious": ["Stevens-Johnson syndrome, TEN and DRESS, highest in the first weeks", "Bone marrow suppression and megaloblastic anaemia", "Haemolysis in G6PD deficiency", "Aseptic meningitis", "Hepatitis"],
+            "common": [
+                "Nausea and vomiting are common.",
+                "Rash and itching are common.",
+                "Potassium may rise and sodium may fall.",
+                "Creatinine may rise, because the kidney secretes less of it.",
+            ],
+            "serious": [
+                "Stevens-Johnson syndrome, TEN and DRESS can occur, most often in the first weeks.",
+                "The marrow can be suppressed, and megaloblastic anaemia can occur.",
+                "In G6PD deficiency it can cause haemolysis.",
+                "Aseptic meningitis can occur.",
+                "Hepatitis can occur.",
+            ],
         },
-        "interactions": ["Methotrexate: serious toxicity", "Warfarin: INR rises", "Phenytoin: levels rise", "ACE inhibitors, ARBs, spironolactone: hyperkalaemia", "Pyrimethamine above 25 mg a week: megaloblastic anaemia", "Ciclosporin: worse kidney function", "Digoxin: levels rise in older people"],
-        "contra": ["Hypersensitivity to sulfonamides or trimethoprim", "Severe liver impairment", "Severe kidney impairment without level monitoring", "Previous drug-induced immune thrombocytopenia with either component", "Acute porphyria", "First trimester of pregnancy"],
-        "cautions": ["HIV: adverse reactions are more frequent", "G6PD deficiency (common in parts of India)", "Older people and folate deficiency"],
+        "interactions": [
+            "It can make methotrexate seriously toxic.",
+            "With warfarin the INR rises.",
+            "It raises the phenytoin level.",
+            "ACE inhibitors, ARBs and spironolactone add to hyperkalaemia.",
+            "Pyrimethamine above 25 mg a week can cause megaloblastic anaemia with it.",
+            "With ciclosporin kidney function worsens.",
+            "In older people digoxin levels rise.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to a sulfonamide or trimethoprim.",
+            "Do not give it in severe liver impairment.",
+            "Do not give it in severe kidney impairment unless levels are monitored.",
+            "Do not give it if either component has caused immune thrombocytopenia before.",
+            "Do not give it in acute porphyria.",
+            "Do not give it in the first trimester of pregnancy.",
+        ],
+        "cautions": [
+            "Adverse reactions are more frequent in HIV.",
+            "Take care in G6PD deficiency, which is common in parts of India.",
+            "Take care in older people and in folate deficiency.",
+        ],
         "boxed": [],
-        "admin": ["Dilute IV: 5 mL in 125 mL, 10 mL in 250 mL; infuse over 60 to 90 minutes", "Fluid restriction: 5 mL in 75 mL glucose 5% over up to 1 hour", "Discard if cloudy or crystals form"],
-        "monitor": ["Potassium and sodium", "Full blood count on long courses", "Kidney function; drug levels in kidney impairment", "Rash, especially in the first weeks"],
+        "admin": [
+            "For IV use dilute 5 mL in 125 mL or 10 mL in 250 mL, and infuse it over 60 to 90 minutes.",
+            "When fluid is restricted, dilute 5 mL in 75 mL of glucose 5% and give it over up to 1 hour.",
+            "Discard it if it becomes cloudy or crystals form.",
+        ],
+        "monitor": [
+            "Check potassium and sodium.",
+            "Check the full blood count on long courses.",
+            "Check kidney function, and drug levels in kidney impairment.",
+            "Look for a rash, especially in the first weeks.",
+        ],
         "refs": ["r3n_cotrimoxazole", "r3n_nih_toxo", "tunkel", "ab_idsa2017"],
         "check": ["Nocardia brain abscess dosing rests on general teaching; the SmPC states no consensus dose"],
     },
     "ganciclovir": {
-        "summary": "Guanosine analogue antiviral for CMV disease. In neurology it is used with foscarnet for CMV encephalitis, ventriculitis and polyradiculopathy in immunocompromised patients.",
+        "summary": "Ganciclovir is an antiviral for CMV disease. In neurology it is used with foscarnet for CMV encephalitis, ventriculitis and polyradiculopathy in immunocompromised patients.",
         "adult": [
             {"for": "CMV encephalitis, ventriculitis or polyradiculopathy", "routes": [
                 {"route": "IV infusion", "lines": ["5 mg/kg every 12 hours, with foscarnet (NIH OI guideline)", "At least 21 days, guided by response", "Start ART within 2 weeks in HIV"]},
@@ -970,26 +1646,71 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "The UK SmPC gives no treatment dose under 12 years; prophylaxis uses a BSA and creatinine clearance formula. Congenital CMV and CNS disease need specialist dosing.",
-        "renal": ["CrCl 50 to 69 mL/min: induction 2.5 mg/kg every 12 hours; maintenance 2.5 mg/kg daily", "CrCl 25 to 49 mL/min: induction 2.5 mg/kg daily; maintenance 1.25 mg/kg daily", "CrCl 10 to 24 mL/min: induction 1.25 mg/kg daily; maintenance 0.625 mg/kg daily", "Under 10 mL/min: 1.25 mg/kg (induction) or 0.625 mg/kg three times a week after dialysis"],
-        "hepatic": ["Not studied; no set adjustment"],
-        "pregnancy": ["Teratogenic in animals; avoid unless the mother's need outweighs fetal risk", "Women: contraception for 30 days after; men: barrier contraception for 90 days after"],
-        "lactation": ["Contraindicated; stop breastfeeding during treatment"],
-        "moa": "Phosphorylated first by a CMV kinase (UL97) and then by host enzymes to ganciclovir triphosphate, which inhibits viral DNA polymerase. It also affects dividing human cells, hence marrow toxicity.",
+        "renal": [
+            "CrCl 50 to 69 mL/min: induction 2.5 mg/kg every 12 hours; maintenance 2.5 mg/kg daily",
+            "CrCl 25 to 49 mL/min: induction 2.5 mg/kg daily; maintenance 1.25 mg/kg daily",
+            "CrCl 10 to 24 mL/min: induction 1.25 mg/kg daily; maintenance 0.625 mg/kg daily",
+            "Under 10 mL/min: 1.25 mg/kg (induction) or 0.625 mg/kg three times a week after dialysis",
+        ],
+        "hepatic": [
+            "It has not been studied, so there is no set adjustment.",
+        ],
+        "pregnancy": [
+            "It causes malformations in animals. Avoid it unless the mother's need outweighs the risk to the fetus.",
+            "Women need contraception for 30 days after treatment, and men barrier contraception for 90 days after.",
+        ],
+        "lactation": [
+            "It is contraindicated. Stop breastfeeding during treatment.",
+        ],
+        "moa": "A CMV kinase (UL97) and then host enzymes phosphorylate it to ganciclovir triphosphate, which inhibits viral DNA polymerase. It also affects dividing human cells, which explains its marrow toxicity.",
         "adverse": {
-            "common": ["Blood: neutropenia, anaemia, thrombocytopenia", "General: fever", "Gastrointestinal: diarrhoea, nausea", "Local: phlebitis"],
-            "serious": ["Severe neutropenia and thrombocytopenia", "Kidney impairment", "Seizures, confusion and other CNS effects", "Infertility, fetal toxicity and potential carcinogenicity"],
+            "common": [
+                "Neutrophils, haemoglobin and platelets often fall.",
+                "Fever may occur.",
+                "Diarrhoea and nausea may occur.",
+                "Phlebitis may occur.",
+            ],
+            "serious": [
+                "Severe neutropenia and thrombocytopenia can occur.",
+                "Kidney function can worsen.",
+                "Seizures, confusion and other CNS effects can occur.",
+                "It can impair fertility, harm the fetus and may cause cancer.",
+            ],
         },
-        "interactions": ["Imipenem-cilastatin: seizures; avoid", "Mycophenolate, zidovudine, co-trimoxazole and other myelosuppressants: additive marrow toxicity", "Ciclosporin, tacrolimus, amphotericin B, foscarnet: more kidney injury", "Probenecid: raises ganciclovir levels"],
-        "contra": ["Hypersensitivity to ganciclovir or valganciclovir", "Breastfeeding"],
-        "cautions": ["Do not start if neutrophils under 500 per microlitre, platelets under 25,000 per microlitre or haemoglobin under 8 g/dL", "Kidney impairment: adjust dose", "Handle as a cytotoxic: avoid skin contact with powder or solution"],
-        "boxed": ["Haematological toxicity, impaired fertility, fetal toxicity, mutagenesis and carcinogenesis (US label)"],
-        "admin": ["IV infusion over 1 hour at no more than 10 mg/mL, in at least 100 mL", "Never as a rapid bolus, IM or SC (pH about 11)", "Use a large vein with good flow"],
-        "monitor": ["White cell count every 2 days for the first 14 days, daily if low or kidney impairment", "Full blood count including platelets throughout", "Creatinine to adjust dose", "CSF CMV PCR to guide CNS treatment"],
+        "interactions": [
+            "Avoid imipenem-cilastatin, which can cause seizures with it.",
+            "Mycophenolate, zidovudine, co-trimoxazole and other marrow-suppressing drugs add to its toxicity.",
+            "Ciclosporin, tacrolimus, amphotericin B and foscarnet add to kidney injury.",
+            "Probenecid raises its level.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to ganciclovir or valganciclovir.",
+            "Do not give it during breastfeeding.",
+        ],
+        "cautions": [
+            "Do not start it if neutrophils are under 500 per microlitre, platelets under 25,000 per microlitre or haemoglobin under 8 g/dL.",
+            "Adjust the dose in kidney impairment.",
+            "Handle it as a cytotoxic drug, and keep the powder and solution off the skin.",
+        ],
+        "boxed": [
+            "The US label warns of blood toxicity, impaired fertility, harm to the fetus, mutations and cancer.",
+        ],
+        "admin": [
+            "Infuse it IV over 1 hour at no more than 10 mg/mL, in at least 100 mL.",
+            "Never give it as a rapid bolus, IM or SC, because its pH is about 11.",
+            "Use a large vein with good flow.",
+        ],
+        "monitor": [
+            "Check the white cell count every 2 days for the first 14 days, and every day if it is low or the kidney is impaired.",
+            "Check the full blood count, including platelets, throughout.",
+            "Check creatinine to adjust the dose.",
+            "CSF CMV PCR guides treatment of CNS disease.",
+        ],
         "refs": ["r3n_cymevene", "d06_nih_cmv"],
         "check": [],
     },
     "voriconazole": {
-        "summary": "Triazole antifungal and primary treatment for CNS aspergillosis. Not active against Mucorales, and contraindicated with carbamazepine and phenobarbital.",
+        "summary": "Voriconazole is a triazole antifungal and the primary treatment for CNS aspergillosis. It is not active against Mucorales, and is contraindicated with carbamazepine and phenobarbital.",
         "adult": [
             {"for": "CNS aspergillosis and other invasive aspergillosis", "routes": [
                 {"route": "IV", "lines": ["6 mg/kg every 12 hours for 2 doses, then 4 mg/kg every 12 hours", "Reduce to 3 mg/kg every 12 hours if not tolerated", "Combine with surgery where feasible; guide by trough levels"]},
@@ -1006,26 +1727,73 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Not established under 2 years. 12 to 14 years weighing 50 kg or more, and 15 years and older, take adult doses.",
-        "renal": ["CrCl under 50 mL/min: IV vehicle (SBECD) accumulates; prefer oral unless IV is justified", "Oral dosing needs no kidney adjustment; not removed enough by haemodialysis to change dose"],
-        "hepatic": ["Child-Pugh A or B: usual loading dose, then halve the maintenance dose", "Child-Pugh C: not studied; use only if benefit outweighs risk"],
-        "pregnancy": ["Reproductive toxicity in animals; avoid unless benefit clearly outweighs risk", "Effective contraception during treatment"],
-        "lactation": ["Stop breastfeeding during treatment"],
-        "moa": "Inhibits fungal CYP51, blocking ergosterol synthesis. Fungicidal against Aspergillus and active against Candida, Scedosporium and Fusarium; good CNS penetration. Inhibits human CYP2C19, 2C9 and 3A4.",
+        "renal": [
+            "CrCl under 50 mL/min: IV vehicle (SBECD) accumulates; prefer oral unless IV is justified",
+            "Oral dosing needs no adjustment for the kidney. Haemodialysis removes too little of it to change the dose.",
+        ],
+        "hepatic": [
+            "Child-Pugh A or B: usual loading dose, then halve the maintenance dose",
+            "Child-Pugh C: not studied; use only if benefit outweighs risk",
+        ],
+        "pregnancy": [
+            "It is toxic to reproduction in animals, so avoid it unless the benefit clearly outweighs the risk.",
+            "Use effective contraception during treatment.",
+        ],
+        "lactation": [
+            "Stop breastfeeding during treatment.",
+        ],
+        "moa": "It inhibits fungal CYP51, which blocks ergosterol synthesis. It kills Aspergillus and is active against Candida, Scedosporium and Fusarium. It penetrates the CNS well. It also inhibits human CYP2C19, 2C9 and 3A4.",
         "adverse": {
-            "common": ["Visual disturbance (blurring, altered colour, photophobia), usually transient", "Skin: rash, photosensitivity", "Nervous system: headache, hallucinations", "Laboratory: raised liver enzymes"],
-            "serious": ["Hepatotoxicity", "QTc prolongation and torsade de pointes", "Severe skin reactions; squamous cell carcinoma with long-term phototoxicity", "Periostitis with high fluoride on long courses", "Adrenal insufficiency, especially with corticosteroids"],
+            "common": [
+                "Vision may blur, colours may change and light may hurt. This usually passes.",
+                "A rash and sensitivity to sunlight may occur.",
+                "Headache and hallucinations may occur.",
+                "Liver enzymes may rise.",
+            ],
+            "serious": [
+                "The liver can be injured.",
+                "QTc prolongation and torsades de pointes can occur.",
+                "Severe skin reactions can occur. Long-term sensitivity to light can lead to squamous cell carcinoma.",
+                "Long courses can cause periostitis, with high fluoride.",
+                "Adrenal insufficiency can occur, especially with corticosteroids.",
+            ],
         },
-        "interactions": ["Carbamazepine, phenobarbital, rifampicin, St John's wort: contraindicated (voriconazole levels collapse)", "Phenytoin: lowers voriconazole and voriconazole raises phenytoin", "Ciclosporin: halve the dose; tacrolimus: one third; check levels", "Midazolam and other CYP3A4 substrates: higher levels", "Omeprazole 40 mg or more: halve omeprazole", "Other QT-prolonging drugs: caution"],
-        "contra": ["Rifampicin, carbamazepine, phenobarbital or St John's wort", "High-dose ritonavir; efavirenz 400 mg or more a day at standard doses", "Pimozide, quinidine, ivabradine, ergot alkaloids, sirolimus and other listed CYP3A4 substrates", "Hypersensitivity"],
-        "cautions": ["Neurosurgical patients on carbamazepine or phenobarbital: switch, for example to levetiracetam, before starting", "Not for rhino-orbito-cerebral mucormycosis: use liposomal amphotericin", "Avoid sunlight on long courses"],
+        "interactions": [
+            "It is contraindicated with carbamazepine, phenobarbital, rifampicin and St John's wort, because its level collapses.",
+            "Phenytoin lowers its level, and it raises the phenytoin level.",
+            "Halve the ciclosporin dose and cut tacrolimus to one third, and check levels.",
+            "It raises midazolam and other CYP3A4 substrates.",
+            "If the omeprazole dose is 40 mg or more, halve it.",
+            "Take care with other drugs that prolong the QT interval.",
+        ],
+        "contra": [
+            "Do not give it with rifampicin, carbamazepine, phenobarbital or St John's wort.",
+            "Do not give it with high-dose ritonavir, or at standard doses with efavirenz 400 mg or more a day.",
+            "Do not give it with pimozide, quinidine, ivabradine, ergot alkaloids, sirolimus or the other CYP3A4 substrates that the label lists.",
+            "Do not give it to a patient with hypersensitivity to it.",
+        ],
+        "cautions": [
+            "Change neurosurgical patients on carbamazepine or phenobarbital to another drug, such as levetiracetam, before starting it.",
+            "It is not for rhino-orbito-cerebral mucormycosis. Use liposomal amphotericin.",
+            "Avoid sunlight on long courses.",
+        ],
         "boxed": [],
-        "admin": ["IV infusion over 1 to 3 hours, no faster than 3 mg/kg per hour; not as a bolus", "Oral: take at least 1 hour before or after food", "Switch IV to oral when clinically appropriate"],
-        "monitor": ["Liver tests at baseline, weekly for the first month, then monthly", "Potassium, magnesium and calcium; ECG if QT risk", "Trough levels where available", "Visual symptoms and skin"],
+        "admin": [
+            "Infuse it IV over 1 to 3 hours, no faster than 3 mg/kg per hour, and never as a bolus.",
+            "Take the oral form at least 1 hour before or after food.",
+            "Change from IV to oral when it is clinically appropriate.",
+        ],
+        "monitor": [
+            "Check liver tests at baseline, every week for the first month, and then every month.",
+            "Check potassium, magnesium and calcium, and the ECG if QT prolongation is a risk.",
+            "Check trough levels where available.",
+            "Ask about vision, and look at the skin.",
+        ],
         "refs": ["r3n_vfend", "r3n_idsa_asp", "ab_idsa2017"],
         "check": ["Switching to levetiracetam to avoid the interaction is general teaching"],
     },
     "erythromycin": {
-        "summary": "Macrolide antibiotic that also stimulates motilin receptors. In neuro ICU it is mainly used as a short-course prokinetic for feed intolerance; it raises carbamazepine and midazolam levels.",
+        "summary": "Erythromycin is a macrolide antibiotic that also stimulates motilin receptors. The neuro ICU mainly uses it in short courses to empty the stomach when feeds are not tolerated. It raises carbamazepine and midazolam levels.",
         "adult": [
             {"for": "Prokinetic for gastric feed intolerance (ICU)", "routes": [
                 {"route": "IV infusion", "lines": ["100 to 250 mg three times a day for 24 to 48 hours (European Society for Clinical Nutrition and Metabolism 2023)", "Stop after about 3 days: tachyphylaxis", "Consider post-pyloric feeding if intolerance persists"]},
@@ -1040,21 +1808,63 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Prokinetic use in children is off-label and specialist only. Infantile hypertrophic pyloric stenosis is reported after use in young infants.",
-        "renal": ["No set adjustment; hearing loss is more likely in kidney failure at high doses", "Dialysis does not remove it"],
-        "hepatic": ["Use with care; monitor liver tests; hearing loss more likely at high doses"],
-        "pregnancy": ["Crosses the placenta at low levels; use when clearly needed"],
-        "lactation": ["Passes into milk; generally compatible; watch the infant for diarrhoea"],
-        "moa": "Binds the 50S ribosomal subunit and blocks protein synthesis. Separately it acts as a motilin receptor agonist, triggering antral contractions and faster gastric emptying.",
+        "renal": [
+            "There is no set adjustment. High doses are more likely to cause hearing loss in kidney failure.",
+            "Dialysis does not remove it.",
+        ],
+        "hepatic": [
+            "Use it with care and monitor liver tests. High doses are more likely to cause hearing loss.",
+        ],
+        "pregnancy": [
+            "It crosses the placenta at low levels. Use it when it is clearly needed.",
+        ],
+        "lactation": [
+            "It passes into milk and is generally compatible. Watch the infant for diarrhoea.",
+        ],
+        "moa": "It binds the 50S ribosomal subunit and blocks protein synthesis. Separately it stimulates motilin receptors, which makes the antrum contract and the stomach empty faster.",
         "adverse": {
-            "common": ["Gastrointestinal: nausea, cramps, diarrhoea", "Local: venous irritation and phlebitis", "Laboratory: raised liver enzymes"],
-            "serious": ["QT prolongation and torsade de pointes", "Cholestatic hepatitis", "Reversible hearing loss at high doses or in kidney or liver failure", "Clostridioides difficile infection", "Worsening weakness in myasthenia gravis"],
+            "common": [
+                "Nausea, cramps and diarrhoea are common.",
+                "The vein may be irritated, with phlebitis.",
+                "Liver enzymes may rise.",
+            ],
+            "serious": [
+                "QT prolongation and torsades de pointes can occur.",
+                "Cholestatic hepatitis can occur.",
+                "High doses, or kidney or liver failure, can cause reversible hearing loss.",
+                "Clostridioides difficile infection can follow.",
+                "Weakness can worsen in myasthenia gravis.",
+            ],
         },
-        "interactions": ["Carbamazepine, valproate, phenytoin: levels may rise; carbamazepine toxicity is common", "Midazolam, ciclosporin, theophylline: higher levels", "Simvastatin, lovastatin and colchicine: toxicity", "Warfarin: INR rises; digoxin levels rise", "QT-prolonging drugs (including fluconazole): additive risk"],
-        "contra": ["Hypersensitivity to macrolides", "Terfenadine, astemizole, cisapride, pimozide, ergotamine or dihydroergotamine", "Lovastatin or simvastatin"],
-        "cautions": ["Long QT, low potassium or magnesium", "Myasthenia gravis", "Keep prokinetic courses short to limit resistance"],
+        "interactions": [
+            "Carbamazepine, valproate and phenytoin levels may rise. Carbamazepine toxicity is common.",
+            "Midazolam, ciclosporin and theophylline levels rise.",
+            "Simvastatin, lovastatin and colchicine can become toxic.",
+            "With warfarin the INR rises. Digoxin levels rise.",
+            "Other drugs that prolong the QT interval, including fluconazole, add to the risk.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to a macrolide.",
+            "Do not give it with terfenadine, astemizole, cisapride, pimozide, ergotamine or dihydroergotamine.",
+            "Do not give it with lovastatin or simvastatin.",
+        ],
+        "cautions": [
+            "Take care in long QT and when potassium or magnesium is low.",
+            "Take care in myasthenia gravis.",
+            "Keep prokinetic courses short to limit resistance.",
+        ],
         "boxed": [],
-        "admin": ["Never as an IV push", "Reconstitute with 10 mL sterile water, then dilute in sodium chloride 0.9% to 1 to 5 mg/mL", "Intermittent doses over 20 to 60 minutes; use within 8 hours"],
-        "monitor": ["ECG (QTc) before and during treatment", "Gastric residual volume and feed tolerance", "Levels of carbamazepine and other interacting antiseizure medicines", "Liver tests on longer courses"],
+        "admin": [
+            "Never give it as an IV push.",
+            "Reconstitute it with 10 mL of sterile water, then dilute it in sodium chloride 0.9% to 1 to 5 mg/mL.",
+            "Give intermittent doses over 20 to 60 minutes, and use them within 8 hours.",
+        ],
+        "monitor": [
+            "Check the QTc on an ECG before and during treatment.",
+            "Check gastric residual volume and how well feeds are tolerated.",
+            "Check levels of carbamazepine and other antiseizure medicines that interact.",
+            "Check liver tests on longer courses.",
+        ],
         "refs": ["r3a_espen2023", "r3a_erythro_iv"],
         "check": [],
     },

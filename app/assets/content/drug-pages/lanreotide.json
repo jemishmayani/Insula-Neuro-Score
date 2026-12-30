@@ -1,5 +1,5 @@
 {
- "summary": "Long-acting somatostatin analogue given by deep SC injection every 4 weeks for acromegaly, gastroenteropancreatic neuroendocrine tumours and carcinoid syndrome. Its effects and cautions mirror octreotide.",
+ "summary": "Lanreotide is a long-acting somatostatin analogue given by deep SC injection every 4 weeks. It treats acromegaly, gastroenteropancreatic neuroendocrine tumours and carcinoid syndrome. Its effects and cautions are those of octreotide.",
  "adult": [
   {
    "for": "Acromegaly",
@@ -31,11 +31,11 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy in children are not established.",
  "renal": [
-  "Acromegaly: CrCl below 60 mL/min, start at 60 mg every 4 weeks",
-  "Tumour indications: no change"
+  "In acromegaly with CrCl below 60 mL/min start at 60 mg every 4 weeks.",
+  "For tumours no change is needed."
  ],
  "hepatic": [
-  "Acromegaly: Child-Pugh B or C, start at 60 mg every 4 weeks"
+  "In acromegaly with Child-Pugh B or C start at 60 mg every 4 weeks."
  ],
  "pregnancy": [
   "Data are limited, so use it only if it is clearly needed"
@@ -43,47 +43,47 @@
  "lactation": [
   "This is not known, so avoid breastfeeding"
  ],
- "moa": "Binds somatostatin receptors SSTR2 and SSTR5, suppressing GH, IGF-1 and gut hormone release, and slowing growth of neuroendocrine tumours.",
+ "moa": "It binds somatostatin receptors SSTR2 and SSTR5. This lowers GH, IGF-1 and gut hormone release, and slows the growth of neuroendocrine tumours.",
  "adverse": {
   "common": [
-   "Gastrointestinal: diarrhoea, abdominal pain, nausea, flatulence",
-   "Injection-site pain and nodules",
-   "Metabolic: hyper- or hypoglycaemia",
-   "Headache"
+   "Diarrhoea, abdominal pain, nausea and wind are common.",
+   "The injection site may hurt or form nodules.",
+   "Blood glucose may rise or fall.",
+   "Headache may occur."
   ],
   "serious": [
-   "Gallstones and biliary complications",
-   "Bradycardia",
-   "Hypothyroidism",
-   "Pancreatitis"
+   "Gallstones and biliary complications can occur.",
+   "Bradycardia can occur.",
+   "Hypothyroidism can occur.",
+   "Pancreatitis can occur."
   ]
  },
  "interactions": [
-  "Ciclosporin: lower levels",
-  "Insulin and oral hypoglycaemics: adjust doses",
-  "Beta blockers and other bradycardic drugs: added bradycardia",
-  "Bromocriptine: levels rise"
+  "It lowers ciclosporin levels.",
+  "Adjust insulin and oral hypoglycaemic drugs.",
+  "Beta blockers and other drugs that slow the heart add to bradycardia.",
+  "It raises bromocriptine levels."
  ],
  "contra": [
-  "Hypersensitivity to lanreotide or excipients"
+  "Do not give it after hypersensitivity to lanreotide or its excipients."
  ],
  "cautions": [
-  "Gallbladder disease",
-  "Diabetes",
-  "Bradycardia or heart disease"
+  "Take care in gallbladder disease.",
+  "Take care in diabetes.",
+  "Take care in bradycardia or heart disease."
  ],
  "boxed": [],
  "admin": [
-  "Deep SC into the upper outer buttock, alternating sides",
-  "Let the prefilled syringe reach room temperature for 30 minutes",
-  "Do not reconstitute or dilute",
-  "Availability in India is limited; check the local supplier"
+  "Inject it deep SC into the upper outer buttock, on alternate sides.",
+  "Let the prefilled syringe reach room temperature for 30 minutes.",
+  "Do not reconstitute or dilute it.",
+  "Its availability in India is limited, so check the local supplier."
  ],
  "monitor": [
-  "GH and IGF-1 after 3 months and after dose changes",
-  "Glucose and thyroid function",
-  "Heart rate",
-  "Gallbladder ultrasound if symptoms"
+  "Check GH and IGF-1 after 3 months and after dose changes.",
+  "Check glucose and thyroid function.",
+  "Check the heart rate.",
+  "If there are symptoms do a gallbladder ultrasound."
  ],
  "refs": [
   "ne_somatuline_pi",

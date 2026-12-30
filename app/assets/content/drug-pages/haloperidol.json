@@ -1,5 +1,5 @@
 {
- "summary": "Typical antipsychotic used briefly for distressing agitation in delirium and for acute agitation or psychosis. Also used for tics, chorea and palliative nausea. Watch the QT interval and extrapyramidal effects.",
+ "summary": "Haloperidol is a typical antipsychotic. It is used briefly for distressing agitation in delirium and for acute agitation or psychosis. It also treats tics, chorea and nausea in palliative care. Watch the QT interval and extrapyramidal effects.",
  "adult": [
   {
    "for": "Distressing agitation in delirium, when non-drug measures fail",
@@ -63,65 +63,64 @@
  ],
  "paeds_note": "Not for children under 3. Injection is not approved for children in the US.",
  "renal": [
-  "No adjustment usually needed; start low in severe impairment"
+  "Adjustment is not usually needed. In severe impairment start low."
  ],
  "hepatic": [
-  "Halve the starting dose and titrate slowly (UK SmPC)"
+  "Halve the starting dose and titrate slowly (UK label)."
  ],
  "pregnancy": [
-  "Third-trimester exposure: neonatal extrapyramidal and withdrawal symptoms",
-  "Use it only if the benefit justifies the risk"
+  "After exposure in the third trimester the newborn may have extrapyramidal and withdrawal symptoms."
  ],
  "lactation": [
-  "Passes into milk; US label advises against breastfeeding, UK asks for a risk-benefit decision"
+  "It passes into milk. The US label advises against breastfeeding, and the UK label asks for the benefit to be weighed against the risk."
  ],
- "moa": "Strong dopamine D2 antagonist in mesolimbic pathways, which calms agitation and psychosis. D2 block in the nigrostriatal pathway causes extrapyramidal effects and in the chemoreceptor trigger zone is antiemetic.",
+ "moa": "It strongly blocks dopamine D2 receptors in mesolimbic pathways, which calms agitation and psychosis. The same block in the nigrostriatal pathway causes extrapyramidal effects, and in the chemoreceptor trigger zone it stops vomiting.",
  "adverse": {
   "common": [
-   "Extrapyramidal: akathisia, acute dystonia, parkinsonism",
-   "Nervous system: sedation",
-   "Cardiovascular: postural hypotension (less than with other antipsychotics)"
+   "Akathisia, acute dystonia and parkinsonism are common.",
+   "Sedation may occur.",
+   "Blood pressure may fall on standing, less than with other antipsychotics."
   ],
   "serious": [
-   "QT prolongation, torsades de pointes and sudden death",
-   "Neuroleptic malignant syndrome",
-   "Tardive dyskinesia with longer use",
-   "Lowered seizure threshold",
-   "Laryngeal dystonia"
+   "QT prolongation, torsades de pointes and sudden death can occur.",
+   "Neuroleptic malignant syndrome can occur.",
+   "Longer use can cause tardive dyskinesia.",
+   "The seizure threshold can fall.",
+   "Dystonia can affect the larynx."
   ]
  },
  "interactions": [
-  "QT-prolonging drugs (ondansetron, amiodarone, macrolides, fluoroquinolones, quetiapine): additive risk",
-  "Levodopa and dopamine agonists: opposing effects",
-  "CYP3A4 or CYP2D6 inhibitors raise levels; carbamazepine, phenytoin, rifampicin lower them",
-  "Lithium: neurotoxicity reported",
-  "CNS depressants: additive sedation"
+  "Ondansetron, amiodarone, macrolides, fluoroquinolones, quetiapine and other drugs that prolong the QT interval add to the risk.",
+  "Levodopa and dopamine agonists oppose it, and it opposes them.",
+  "CYP3A4 or CYP2D6 inhibitors raise its level. Carbamazepine, phenytoin and rifampicin lower it.",
+  "With lithium toxicity to the nervous system has been reported.",
+  "Other CNS depressants add to sedation."
  ],
  "contra": [
-  "Parkinson's disease",
-  "Dementia with Lewy bodies",
-  "Coma or severe CNS depression",
-  "Known QT prolongation or congenital long QT",
-  "Recent myocardial infarction or uncompensated heart failure"
+  "Do not give it in Parkinson's disease.",
+  "Do not give it in dementia with Lewy bodies.",
+  "Do not give it in coma or severe CNS depression.",
+  "Do not give it in known QT prolongation or congenital long QT.",
+  "Do not give it after a recent myocardial infarction or in uncompensated heart failure."
  ],
  "cautions": [
-  "Correct potassium and magnesium first",
-  "Rigidity and sedation can cloud the neurological examination after brain injury",
-  "PADIS guideline 2018: do not use routinely to prevent or treat ICU delirium; look for the cause first",
-  "Stop once the agitation settles; do not continue to the ward without a reason"
+  "Correct potassium and magnesium first.",
+  "After brain injury rigidity and sedation can confuse the neurological examination.",
+  "The 2018 PADIS guideline says not to use it routinely to prevent or treat ICU delirium. Look for the cause first.",
+  "Stop it once the agitation settles, and do not continue it to the ward without a reason."
  ],
  "boxed": [
-  "Antipsychotics raise the risk of death in older people with dementia-related psychosis; not approved for that use"
+  "Antipsychotics raise the risk of death in older people with dementia-related psychosis. It is not approved for that use."
  ],
  "admin": [
-  "Lactate injection is for IM use in the label",
-  "Decanoate (depot) is IM only and never given IV",
-  "Have an anticholinergic ready for acute dystonia"
+  "The label gives the lactate injection by the IM route.",
+  "The decanoate (depot) is IM only and is never given IV.",
+  "Have an anticholinergic ready for acute dystonia."
  ],
  "monitor": [
-  "ECG and QTc before and during repeated doses, especially IV",
-  "Potassium and magnesium",
-  "Extrapyramidal signs and temperature (NMS)"
+  "Check the ECG and QTc before and during repeated doses, especially IV.",
+  "Check potassium and magnesium.",
+  "Look for extrapyramidal signs, and check temperature for neuroleptic malignant syndrome."
  ],
  "refs": [
   "icu_haloperidol_uk",

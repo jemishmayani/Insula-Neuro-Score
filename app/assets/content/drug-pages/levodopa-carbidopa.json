@@ -1,5 +1,5 @@
 {
- "summary": "Dopamine precursor with a peripheral decarboxylase inhibitor; the most effective symptomatic treatment for Parkinson's disease. Doses are time-critical: never stop abruptly, including around surgery.",
+ "summary": "Levodopa is a dopamine precursor, given with carbidopa, which stops it breaking down before it reaches the brain. It is the most effective symptomatic treatment for Parkinson's disease. Doses must be given on time. Never stop it suddenly, even around surgery.",
  "adult": [
   {
    "for": "Parkinson's disease",
@@ -38,67 +38,67 @@
  "paeds": [],
  "paeds_note": "Not established under 18 years. Low doses are used by specialists for dopa-responsive dystonia.",
  "renal": [
-  "No specific dose change; use with caution in severe impairment"
+  "There is no specific dose change. Use it with caution in severe impairment."
  ],
  "hepatic": [
-  "No specific dose change; use with caution in severe impairment"
+  "There is no specific dose change. Use it with caution in severe impairment."
  ],
  "pregnancy": [
-  "Limited human data; malformations in animal studies",
-  "Use only if benefit outweighs risk; usually continued in established Parkinson's disease"
+  "Human data are limited, and it caused malformations in animals.",
+  "Use it only if the benefit outweighs the risk. In established Parkinson's disease it is usually continued."
  ],
  "lactation": [
-  "Levodopa passes into milk and may suppress lactation; weigh benefit and risk"
+  "Levodopa passes into milk and may suppress lactation. Weigh the benefit against the risk."
  ],
- "moa": "Levodopa crosses the blood-brain barrier and is decarboxylated to dopamine, replacing striatal dopamine lost in Parkinson's disease. Carbidopa blocks peripheral dopa decarboxylase without entering the brain, so more levodopa reaches the brain with less nausea.",
+ "moa": "Levodopa crosses the blood-brain barrier and is converted to dopamine, which replaces the striatal dopamine lost in Parkinson's disease. Carbidopa blocks dopa decarboxylase outside the brain only, so more levodopa reaches the brain with less nausea.",
  "adverse": {
   "common": [
-   "Gut: nausea, anorexia",
-   "Motor: dyskinesia, wearing off",
-   "Cardiovascular: orthostatic hypotension",
-   "Psychiatric: vivid dreams, confusion"
+   "Nausea and poor appetite are common.",
+   "Dyskinesia may occur, and each dose may wear off early.",
+   "Blood pressure may fall on standing.",
+   "Vivid dreams and confusion may occur."
   ],
   "serious": [
-   "Hallucinations and psychosis",
-   "Sudden onset of sleep",
-   "Impulse control disorders and dopamine dysregulation syndrome",
-   "Parkinsonism-hyperpyrexia (neuroleptic malignant-like) syndrome after missed, reduced or stopped doses",
-   "Melanoma: link uncertain, skin checks advised"
+   "Hallucinations and psychosis can occur.",
+   "Sleep can come on suddenly.",
+   "Impulse control disorders and dopamine dysregulation syndrome can occur.",
+   "Missed, reduced or stopped doses can cause parkinsonism-hyperpyrexia syndrome, which looks like neuroleptic malignant syndrome.",
+   "A link with melanoma is uncertain, but skin checks are advised."
   ]
  },
  "interactions": [
-  "Dopamine antagonists (metoclopramide, prochlorperazine, haloperidol, risperidone): reduce effect, can cause severe deterioration",
-  "Non-selective MAO inhibitors: hypertensive crisis; contraindicated",
-  "Reserpine and tetrabenazine: oppose effect",
-  "Antihypertensives: additive postural hypotension",
-  "Iron salts: reduce absorption",
-  "High-protein meals: compete for absorption",
-  "Isoniazid: may reduce effect"
+  "Metoclopramide, prochlorperazine, haloperidol and risperidone block dopamine. They reduce its effect and can cause severe deterioration.",
+  "Non-selective MAO inhibitors are contraindicated, because they cause a hypertensive crisis.",
+  "Reserpine and tetrabenazine oppose its effect.",
+  "Antihypertensives add to the fall in blood pressure on standing.",
+  "Iron salts reduce its absorption.",
+  "High-protein meals compete with it for absorption.",
+  "Isoniazid may reduce its effect."
  ],
  "contra": [
-  "Non-selective MAO inhibitors, or within 2 weeks of stopping one",
-  "Narrow-angle glaucoma",
-  "Hypersensitivity"
+  "Do not give it with a non-selective MAO inhibitor or within 2 weeks of stopping one.",
+  "Do not give it in narrow-angle glaucoma.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Severe cardiovascular or pulmonary disease, asthma, peptic ulcer",
-  "Psychosis or history of impulse control problems",
-  "Open-angle glaucoma: monitor eye pressure",
-  "Driving: warn about sudden sleep"
+  "Take care in severe cardiovascular or pulmonary disease, asthma and peptic ulcer.",
+  "Take care in psychosis or past impulse control problems.",
+  "In open-angle glaucoma monitor eye pressure.",
+  "Warn drivers about sudden sleep."
  ],
  "boxed": [],
  "admin": [
-  "Give at the exact prescribed times; flag as time-critical on the chart",
-  "Do not crush or split modified-release tablets",
-  "For nausea use domperidone, ondansetron or cyclizine, not metoclopramide or prochlorperazine",
-  "India: co-careldopa 10/100, 25/100 and 25/250 tablets are widely available; co-beneldopa is an alternative"
+  "Give it at the exact prescribed times, and mark it as time-critical on the chart.",
+  "Do not crush or split modified-release tablets.",
+  "For nausea use domperidone, ondansetron or cyclizine, not metoclopramide or prochlorperazine.",
+  "In India co-careldopa 10/100, 25/100 and 25/250 tablets are widely available. Co-beneldopa is an alternative."
  ],
  "monitor": [
-  "Doses given on time",
-  "Rigidity, swallowing and conscious level after surgery",
-  "Temperature and creatine kinase after missed doses",
-  "Lying and standing blood pressure",
-  "Hallucinations, sleepiness and impulse control"
+  "Check that doses are given on time.",
+  "After surgery check rigidity, swallowing and conscious level.",
+  "After missed doses check temperature and creatine kinase.",
+  "Check blood pressure lying and standing.",
+  "Ask about hallucinations, sleepiness and impulse control."
  ],
  "refs": [
   "nm_sinemet",

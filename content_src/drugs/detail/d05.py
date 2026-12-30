@@ -16,7 +16,7 @@ SOURCES = {
 
 DETAIL = {
     "fibrinogen-concentrate": {
-        "summary": "Purified human fibrinogen (factor I) that restores clotting substrate in a small volume with a known dose. Used for bleeding with low fibrinogen after trauma, surgery or obstetric haemorrhage, and for congenital fibrinogen deficiency.",
+        "summary": "This is purified human fibrinogen (factor I). It restores fibrinogen in a small volume with a known dose. It is used for bleeding with a low fibrinogen after trauma, surgery or obstetric haemorrhage, and for congenital fibrinogen deficiency.",
         "adult": [
             {"for": "Bleeding with acquired fibrinogen deficiency (trauma, surgery, massive transfusion)", "routes": [
                 {"route": "IV (Fibryga)", "lines": ["4 g IV", "Give more when Clauss fibrinogen is 2 g/L (200 mg/dL) or less, or FIBTEM A10 is 10 mm or less", "Canadian guidance: consider replacement when fibrinogen is below 1.0 g/L with significant bleeding, higher in obstetric haemorrhage"]},
@@ -35,20 +35,52 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No dose change is needed"],
-        "hepatic": ["No dose change; liver disease often lowers fibrinogen, so dose to measured levels"],
-        "pregnancy": ["No human data; used in major obstetric haemorrhage when benefit is clear"],
-        "lactation": ["No data; a plasma protein unlikely to harm a breastfed infant"],
-        "moa": "Supplies fibrinogen, which thrombin converts to fibrin to form a stable clot with platelets and factor XIII. It raises plasma fibrinogen predictably without the volume of plasma or cryoprecipitate.",
+        "hepatic": [
+            "No dose change is needed. Liver disease often lowers fibrinogen, so dose to measured levels.",
+        ],
+        "pregnancy": [
+            "There are no human trial data. It is used in major obstetric haemorrhage when the benefit is clear.",
+        ],
+        "lactation": [
+            "There are no data. It is a plasma protein and is unlikely to harm a breastfed infant.",
+        ],
+        "moa": "It supplies fibrinogen, which thrombin converts to fibrin to form a stable clot with platelets and factor XIII. It raises plasma fibrinogen predictably without the volume of plasma or cryoprecipitate.",
         "adverse": {
-            "common": ["Allergic: fever, chills, urticaria", "Gastrointestinal: nausea, vomiting (congenital deficiency studies)", "Haematological: thrombocytosis"],
-            "serious": ["Arterial and venous thrombosis (MI, PE, DVT), more likely at higher targets", "Anaphylaxis", "Possible transmission of infectious agents (plasma-derived product)"],
+            "common": [
+                "Fever, chills and urticaria may occur.",
+                "Nausea and vomiting occurred in studies of congenital deficiency.",
+                "The platelet count may rise.",
+            ],
+            "serious": [
+                "Arterial and venous thrombosis (MI, PE and DVT) can occur, more likely at higher targets.",
+                "Anaphylaxis can occur.",
+                "It is made from plasma, so it may transmit infection.",
+            ],
         },
-        "interactions": ["Tranexamic acid and prothrombin complex concentrate: added thrombotic risk when combined; use by measured need", "No known pharmacokinetic interactions"],
-        "contra": ["Severe immediate hypersensitivity to the product or its components"],
-        "cautions": ["History of thrombosis or high thrombotic risk", "Products differ in licensed uses and dosing: check the product in hand", "Treat the cause of bleeding and replace other components as needed"],
+        "interactions": [
+            "Tranexamic acid and prothrombin complex concentrate add to the risk of thrombosis. Combine them only when measurements show the need.",
+            "It has no known pharmacokinetic interactions.",
+        ],
+        "contra": [
+            "Do not give it after severe immediate hypersensitivity to the product or its components.",
+        ],
+        "cautions": [
+            "Take care in a patient with previous thrombosis or a high risk of it.",
+            "Products differ in licensed use and dosing, so check the one in hand.",
+            "Treat the cause of the bleeding, and replace other components as needed.",
+        ],
         "boxed": [],
-        "admin": ["Reconstitute with the supplied diluent; swirl gently, do not shake", "Acquired deficiency: up to 20 mL/min; congenital: up to 5 mL/min", "Use a separate line; do not mix with other drugs", "In many Indian hospitals cryoprecipitate is the usual source of fibrinogen; check local availability"],
-        "monitor": ["Clauss fibrinogen or FIBTEM before and after each dose", "Signs of thrombosis", "Allergic reactions during infusion"],
+        "admin": [
+            "Reconstitute it with the diluent supplied. Swirl it gently and do not shake it.",
+            "For acquired deficiency give up to 20 mL/min, and for congenital deficiency up to 5 mL/min.",
+            "Use a separate line, and do not mix it with other drugs.",
+            "In many Indian hospitals cryoprecipitate is the usual source of fibrinogen, so check what is available locally.",
+        ],
+        "monitor": [
+            "Check Clauss fibrinogen or FIBTEM before and after each dose.",
+            "Look for signs of thrombosis.",
+            "Watch for allergic reactions during the infusion.",
+        ],
         "refs": ["r3a_fibryga", "r3a_cbs_guide", "pi"],
         "check": ["The obstetric threshold above 1.0 g/L comes from the Canadian Blood Services guide, not the label", "Fibrinogen concentrate availability and cost in India vary; confirm the local product and its leaflet"],
     },
@@ -69,10 +101,16 @@ DETAIL = {
         "paeds": [],
         "paeds_note": "Safety and efficacy in children are not established. Paediatric stroke thrombolysis is a specialist decision.",
         "renal": ["No dose change is needed"],
-        "hepatic": ["No dose change; severe liver disease raises bleeding risk"],
-        "pregnancy": ["Human data are limited; pregnancy is not an absolute bar in stroke, weigh benefit against bleeding risk with obstetrics"],
-        "lactation": ["No data; very short half-life makes transfer unlikely"],
-        "moa": "Binds fibrin in the clot and converts trapped plasminogen to plasmin, which breaks down fibrin and reopens the artery. Its half-life is about 5 minutes, hence the bolus and infusion.",
+        "hepatic": [
+            "No dose change is needed. Severe liver disease raises the risk of bleeding.",
+        ],
+        "pregnancy": [
+            "Human data are limited. Pregnancy is not an absolute bar in stroke. Weigh the benefit against the risk of bleeding together with obstetrics.",
+        ],
+        "lactation": [
+            "There are no data. Its half-life is very short, so transfer into milk is unlikely.",
+        ],
+        "moa": "It binds fibrin in the clot and converts trapped plasminogen to plasmin, which breaks down fibrin and reopens the artery. Its half-life is about 5 minutes, which is why a bolus is followed by an infusion.",
         "adverse": {
             "common": [
                 "Gums and puncture sites bleed, and bruises and blood in the urine may appear.",
@@ -134,10 +172,14 @@ DETAIL = {
         "paeds": [],
         "paeds_note": "Safety and efficacy in children are not established. Paediatric use is specialist only.",
         "renal": ["No dose change is needed"],
-        "hepatic": ["No dose change; cleared by the liver, and liver disease raises bleeding risk"],
-        "pregnancy": ["No human data; do not withhold life-saving reperfusion for fetal concerns alone"],
+        "hepatic": [
+            "No dose change is needed. The liver clears it, and liver disease raises the risk of bleeding.",
+        ],
+        "pregnancy": [
+            "There are no human data. Do not withhold life-saving reperfusion because of the fetus alone.",
+        ],
         "lactation": ["There are no data"],
-        "moa": "Converts fibrin-bound plasminogen to plasmin to lyse the clot. Changes to the molecule slow its clearance and resist plasminogen activator inhibitor 1, so one bolus is enough.",
+        "moa": "It converts fibrin-bound plasminogen to plasmin, which lyses the clot. Changes to the molecule slow its clearance and make it resist plasminogen activator inhibitor 1, so one bolus is enough.",
         "adverse": {
             "common": [
                 "Puncture sites, gums and the nose may bleed.",
@@ -203,11 +245,21 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Use preservative-free heparin in neonates and infants.",
-        "renal": ["No dose change; preferred anticoagulant in severe kidney failure", "Higher hyperkalaemia risk in chronic kidney disease: check potassium"],
-        "hepatic": ["No set adjustment; liver disease with coagulopathy raises bleeding risk"],
-        "pregnancy": ["Does not cross the placenta; suitable in pregnancy", "Use preservative-free vials"],
-        "lactation": ["Not excreted in useful amounts and not absorbed orally; compatible with breastfeeding (use preservative-free products)"],
-        "moa": "Binds antithrombin and speeds its inhibition of thrombin and factor Xa many-fold. It stops clot growth but does not dissolve existing clot.",
+        "renal": [
+            "No dose change is needed. It is the preferred anticoagulant in severe kidney failure.",
+            "The risk of hyperkalaemia is higher in chronic kidney disease, so check potassium.",
+        ],
+        "hepatic": [
+            "There is no set adjustment. Liver disease with coagulopathy raises the risk of bleeding.",
+        ],
+        "pregnancy": [
+            "It does not cross the placenta and is suitable in pregnancy.",
+            "Use vials without preservative.",
+        ],
+        "lactation": [
+            "Very little enters milk and the infant does not absorb it, so it is compatible with breastfeeding. Use products without preservative.",
+        ],
+        "moa": "It binds antithrombin and speeds up many-fold its inhibition of thrombin and factor Xa. It stops a clot from growing but does not dissolve it.",
         "adverse": {
             "common": [
                 "Minor bleeding and bruising are common.",
@@ -280,11 +332,22 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "Not licensed in children in the US label; doses are from the American College of Chest Physicians 2012 paediatric guideline.",
-        "renal": ["CrCl below 30 mL/min: prophylaxis 30 mg once daily; treatment 1 mg/kg once daily", "Consider anti-Xa monitoring or switch to UFH in severe or unstable kidney function", "Double neuraxial timing intervals at CrCl below 30 mL/min"],
-        "hepatic": ["No set adjustment; use with care in liver disease with coagulopathy"],
-        "pregnancy": ["Does not cross the placenta; preferred anticoagulant in pregnancy", "Mechanical heart valves in pregnancy need dose adjustment by anti-Xa"],
-        "lactation": ["Minimal transfer and not absorbed orally; compatible with breastfeeding"],
-        "moa": "Binds antithrombin and mainly inhibits factor Xa, with less effect on thrombin than UFH. Its longer half-life and predictable SC absorption allow fixed or weight-based dosing.",
+        "renal": [
+            "CrCl below 30 mL/min: prophylaxis 30 mg once daily; treatment 1 mg/kg once daily",
+            "In severe or unstable kidney function consider anti-Xa monitoring, or change to UFH.",
+            "Double the neuraxial intervals when CrCl is below 30 mL/min.",
+        ],
+        "hepatic": [
+            "There is no set adjustment. Use it with care in liver disease with coagulopathy.",
+        ],
+        "pregnancy": [
+            "It does not cross the placenta and is the preferred anticoagulant in pregnancy.",
+            "With a mechanical heart valve in pregnancy, adjust the dose by anti-Xa.",
+        ],
+        "lactation": [
+            "Very little passes into milk and the infant does not absorb it, so it is compatible with breastfeeding.",
+        ],
+        "moa": "It binds antithrombin and mainly inhibits factor Xa, with less effect on thrombin than unfractionated heparin (UFH). Its longer half-life and predictable absorption from under the skin allow fixed or weight-based doses.",
         "adverse": {
             "common": [
                 "Bruising, pain and small haematomas at the injection site are common.",
@@ -316,7 +379,9 @@ DETAIL = {
             "Take care after recent brain, spine or eye surgery.",
             "Wait at least 12 hours after a prophylactic dose, and 24 hours after a treatment dose, before you place or remove an epidural catheter.",
         ],
-        "boxed": ["Spinal or epidural haematoma with neuraxial anaesthesia or spinal puncture, which may cause permanent paralysis"],
+        "boxed": [
+            "A spinal or epidural haematoma can follow neuraxial anaesthesia or spinal puncture, and may cause permanent paralysis.",
+        ],
         "admin": [
             "Inject it deep SC into the abdominal wall, on alternate sides. Do not expel the air bubble from a prefilled syringe.",
             "Do not rub the site.",
@@ -347,11 +412,21 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Children need specialist dosing; infants need higher mg/kg doses and frequent INR checks. Doses follow paediatric haematology protocols.",
-        "renal": ["No dose change, but INR is less stable in kidney disease: check more often", "Excess anticoagulation can cause acute kidney injury"],
-        "hepatic": ["Liver disease raises sensitivity: start low and check INR often"],
-        "pregnancy": ["Contraindicated except in women with mechanical heart valves at high thrombotic risk (embryopathy, fetal bleeding)", "Switch to LMWH where possible"],
-        "lactation": ["Not found in breast milk in useful amounts; compatible with breastfeeding, watch the infant for bruising"],
-        "moa": "Blocks vitamin K epoxide reductase, so the liver makes inactive factors II, VII, IX and X and proteins C and S. Full effect takes several days as existing factors clear.",
+        "renal": [
+            "No dose change is needed, but the INR is less stable in kidney disease, so check it more often.",
+            "Too much anticoagulation can cause acute kidney injury.",
+        ],
+        "hepatic": [
+            "Liver disease raises sensitivity to it, so start low and check the INR often.",
+        ],
+        "pregnancy": [
+            "It is contraindicated, except in women with mechanical heart valves at high risk of thrombosis. It can cause embryopathy and fetal bleeding.",
+            "Change to LMWH where possible.",
+        ],
+        "lactation": [
+            "Little is found in breast milk, so it is compatible with breastfeeding. Watch the infant for bruising.",
+        ],
+        "moa": "It blocks vitamin K epoxide reductase, so the liver makes inactive factors II, VII, IX and X and proteins C and S. Its full effect takes several days, while the existing factors clear.",
         "adverse": {
             "common": [
                 "Minor bleeding, bruises and nosebleeds are common.",
@@ -384,7 +459,9 @@ DETAIL = {
             "Thyroid disease, fever and heart failure change the INR.",
             "In protein C or S deficiency start it with heparin, to avoid necrosis of the skin.",
         ],
-        "boxed": ["Can cause major or fatal bleeding; regular INR monitoring is needed"],
+        "boxed": [
+            "It can cause major or fatal bleeding, so the INR must be monitored regularly.",
+        ],
         "admin": [
             "Take it at the same time each day and keep the diet steady.",
             "Before elective neurosurgery it is usually stopped about 5 days ahead, with an INR check. Bridging follows the local protocol.",
@@ -401,7 +478,7 @@ DETAIL = {
     },
 
     "apixaban": {
-        "summary": "Direct oral factor Xa inhibitor taken twice daily, with less dependence on the kidneys than other DOACs. Used for stroke prevention in AF, treatment and prevention of VTE, and increasingly for cerebral venous thrombosis after initial heparin.",
+        "summary": "Apixaban is a direct oral factor Xa inhibitor taken twice daily. It depends less on the kidneys than other DOACs. It prevents stroke in AF and prevents and treats VTE. It is increasingly used for cerebral venous thrombosis after initial heparin.",
         "adult": [
             {"for": "Stroke prevention in non-valvular AF", "routes": [
                 {"route": "Oral", "lines": ["5 mg twice daily", "2.5 mg twice daily if two of: age 80 or over, weight 60 kg or less, creatinine 1.5 mg/dL (133 micromol/L) or more", "After ischaemic stroke: ELAN supports an early start, within 48 hours for minor or moderate and day 6 to 7 for major stroke"]},
@@ -419,27 +496,69 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No change by CrCl alone outside the AF criteria", "Dialysis in AF: label dose, but trial evidence is lacking", "Children 2 years and over: avoid if eGFR below 30 mL/min/1.73 m2"],
-        "hepatic": ["Child-Pugh A: no change", "Child-Pugh B: no dosing advice", "Child-Pugh C: not recommended"],
-        "pregnancy": ["Not recommended; switch to LMWH"],
+        "renal": [
+            "CrCl alone needs no change outside the AF criteria.",
+            "In AF on dialysis there is a label dose, but trial evidence is lacking.",
+            "Children 2 years and over: avoid if eGFR below 30 mL/min/1.73 m2",
+        ],
+        "hepatic": [
+            "Child-Pugh A: no change",
+            "Child-Pugh B: no dosing advice",
+            "Child-Pugh C: not recommended",
+        ],
+        "pregnancy": [
+            "It is not recommended. Change to LMWH.",
+        ],
         "lactation": ["Breastfeeding is not recommended, because there are no human data"],
-        "moa": "Directly and reversibly blocks free and clot-bound factor Xa, lowering thrombin generation without needing antithrombin.",
+        "moa": "It directly and reversibly blocks free and clot-bound factor Xa, which lowers thrombin generation without needing antithrombin.",
         "adverse": {
-            "common": ["Bleeding: gums, nose, bruising, haematuria, heavy periods", "Children: headache, vomiting"],
-            "serious": ["Major bleeding, including intracranial", "Spinal or epidural haematoma with neuraxial procedures (boxed)", "Stroke or thrombosis after early stopping (boxed)", "Hypersensitivity"],
+            "common": [
+                "Gums and nose may bleed, bruises appear, and haematuria or heavy periods can occur.",
+                "Children may have headache and vomiting.",
+            ],
+            "serious": [
+                "Major bleeding can occur, including inside the skull.",
+                "Neuraxial procedures can cause a spinal or epidural haematoma.",
+                "Stopping early can lead to stroke or thrombosis.",
+                "Hypersensitivity can occur.",
+            ],
         },
-        "interactions": ["Strong combined CYP3A4 and P-gp inhibitors (ketoconazole, itraconazole, ritonavir): halve the dose or avoid", "Strong combined inducers (rifampicin, carbamazepine, phenytoin, St John's wort): avoid", "Enzyme-inducing antiseizure drugs make levels unreliable after stroke: choose another drug pairing", "Antiplatelets, NSAIDs, SSRIs: more bleeding"],
-        "contra": ["Active pathological bleeding", "Severe hypersensitivity to apixaban"],
-        "cautions": ["Mechanical valves and moderate to severe mitral stenosis: not studied, use warfarin", "Antiphospholipid syndrome (triple positive): avoid DOACs", "Neuraxial catheters: remove 24 hours after the last dose; next dose 5 hours after removal"],
-        "boxed": ["Stopping early raises the risk of thrombotic events", "Spinal or epidural haematoma with neuraxial anaesthesia or spinal puncture"],
-        "admin": ["With or without food", "Tablets may be crushed and given in water or via nasogastric tube", "Before surgery: stop 48 hours before moderate or high bleeding-risk procedures, 24 hours before low-risk", "Reversal: andexanet alfa where available, or 4-factor PCC 50 units/kg (Neurocritical Care Society 2016); charcoal if taken within 2 hours"],
-        "monitor": ["Creatinine, age and weight at start and periodically", "Bleeding signs", "Apixaban-calibrated anti-Xa if urgent surgery or thrombolysis is considered"],
+        "interactions": [
+            "Strong combined CYP3A4 and P-gp inhibitors (ketoconazole, itraconazole and ritonavir) raise its level, so halve the dose or avoid it.",
+            "Avoid strong combined inducers (rifampicin, carbamazepine, phenytoin and St John's wort).",
+            "Enzyme-inducing antiseizure drugs make its level unreliable after stroke, so choose another pairing.",
+            "Antiplatelets, NSAIDs and SSRIs add to bleeding.",
+        ],
+        "contra": [
+            "Do not give it during active pathological bleeding.",
+            "Do not give it after severe hypersensitivity to apixaban.",
+        ],
+        "cautions": [
+            "It has not been studied with mechanical valves or moderate to severe mitral stenosis, so use warfarin.",
+            "Avoid DOACs in triple-positive antiphospholipid syndrome.",
+            "Remove a neuraxial catheter 24 hours after the last dose, and give the next dose 5 hours after removal.",
+        ],
+        "boxed": [
+            "Stopping it early raises the risk of thrombotic events.",
+            "A spinal or epidural haematoma can follow neuraxial anaesthesia or spinal puncture.",
+        ],
+        "admin": [
+            "Give it with or without food.",
+            "Tablets may be crushed and given in water or by nasogastric tube.",
+            "Stop it 48 hours before a procedure with a moderate or high risk of bleeding, and 24 hours before a low-risk one.",
+            "Reverse it with andexanet alfa where available, or 4-factor PCC 50 units/kg (Neurocritical Care Society 2016). Give charcoal if it was taken within 2 hours.",
+        ],
+        "monitor": [
+            "Check creatinine, age and weight at the start and from time to time.",
+            "Look for signs of bleeding.",
+            "Measure anti-Xa calibrated for apixaban if urgent surgery or thrombolysis is considered.",
+        ],
         "refs": ["r3a_eliquis", "frontera2016", "d05_elan", "p3_saposnik2024", "ismp_high", "pi"],
         "check": ["Apixaban for CVT is off-label; American Heart Association 2024 statement supports DOACs but evidence is mainly for dabigatran", "Neurosurgical procedures often need a longer stop than 48 hours by local protocol"],
     },
 
     "rivaroxaban": {
-        "summary": "Direct oral factor Xa inhibitor taken once daily for most indications. The 15 and 20 mg tablets must be taken with food. Licensed for AF, VTE treatment and prevention, vascular disease with aspirin, and VTE in children.",
+        "summary": "Rivaroxaban is a direct oral factor Xa inhibitor, taken once daily for most indications. The 15 and 20 mg tablets must be taken with food. It is licensed for AF, for preventing and treating VTE, for vascular disease with aspirin, and for VTE in children.",
         "adult": [
             {"for": "Stroke prevention in non-valvular AF", "routes": [
                 {"route": "Oral", "lines": ["20 mg once daily with the evening meal", "15 mg once daily if CrCl is 50 mL/min or less"]},
@@ -463,27 +582,70 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["AF: 15 mg once daily at CrCl 50 mL/min or less", "VTE treatment and prophylaxis: avoid at CrCl below 15 mL/min; caution at 15 to 29", "Children 1 year and over: avoid if eGFR is below 50 mL/min/1.73 m2"],
-        "hepatic": ["Avoid in Child-Pugh B or C or any liver disease with coagulopathy"],
-        "pregnancy": ["Crosses the placenta; avoid and use LMWH"],
-        "lactation": ["Present in breast milk; generally avoided"],
-        "moa": "Directly blocks free and clot-bound factor Xa, reducing thrombin generation.",
+        "renal": [
+            "AF: 15 mg once daily at CrCl 50 mL/min or less",
+            "For VTE treatment and prevention avoid it when CrCl is below 15 mL/min, and use caution at 15 to 29.",
+            "Children 1 year and over: avoid if eGFR is below 50 mL/min/1.73 m2",
+        ],
+        "hepatic": [
+            "Avoid it in Child-Pugh B or C, and in any liver disease with coagulopathy.",
+        ],
+        "pregnancy": [
+            "It crosses the placenta, so avoid it and use LMWH.",
+        ],
+        "lactation": [
+            "It is present in breast milk and is generally avoided.",
+        ],
+        "moa": "It directly blocks free and clot-bound factor Xa, which reduces thrombin generation.",
         "adverse": {
-            "common": ["Bleeding: nose, gums, bruising, heavy periods", "Back or abdominal pain, dizziness", "Children: cough, vomiting, gastroenteritis"],
-            "serious": ["Major bleeding, including intracranial", "Spinal or epidural haematoma with neuraxial procedures (boxed)", "Thrombosis after early stopping (boxed)", "Liver injury (rare)"],
+            "common": [
+                "The nose and gums may bleed, bruises appear and periods may be heavy.",
+                "Back or abdominal pain and dizziness may occur.",
+                "Children may have cough, vomiting and gastroenteritis.",
+            ],
+            "serious": [
+                "Major bleeding can occur, including inside the skull.",
+                "Neuraxial procedures can cause a spinal or epidural haematoma.",
+                "Stopping early can lead to thrombosis.",
+                "Liver injury is rare.",
+            ],
         },
-        "interactions": ["Combined strong CYP3A4 and P-gp inhibitors (ketoconazole, ritonavir): avoid", "Combined inducers (rifampicin, carbamazepine, phenytoin, phenobarbital): avoid", "Antiplatelets, NSAIDs, SSRIs: more bleeding", "Dialysis does not remove it"],
-        "contra": ["Active pathological bleeding", "Severe hypersensitivity to rivaroxaban"],
-        "cautions": ["Mechanical valves: not recommended", "Triple-positive antiphospholipid syndrome: avoid", "Neuraxial catheters: remove at least 2 half-lives after the last dose; next dose 6 hours after removal"],
-        "boxed": ["Stopping early raises the risk of thrombotic events", "Spinal or epidural haematoma with neuraxial anaesthesia or spinal puncture"],
-        "admin": ["15 and 20 mg with food; 2.5 and 10 mg with or without food", "Tablets may be crushed into water or applesauce, or given via nasogastric tube followed by feed", "Before surgery: stop at least 24 hours before; neurosurgery usually needs longer", "Reversal: andexanet alfa where available, or 4-factor PCC 50 units/kg (Neurocritical Care Society 2016)"],
-        "monitor": ["Creatinine clearance at start and periodically", "Liver function if symptoms", "Rivaroxaban-calibrated anti-Xa if urgent surgery or thrombolysis is considered"],
+        "interactions": [
+            "Avoid combined strong CYP3A4 and P-gp inhibitors (ketoconazole and ritonavir).",
+            "Avoid combined inducers (rifampicin, carbamazepine, phenytoin and phenobarbital).",
+            "Antiplatelets, NSAIDs and SSRIs add to bleeding.",
+            "Dialysis does not remove it.",
+        ],
+        "contra": [
+            "Do not give it during active pathological bleeding.",
+            "Do not give it after severe hypersensitivity to rivaroxaban.",
+        ],
+        "cautions": [
+            "It is not recommended with a mechanical valve.",
+            "Avoid it in triple-positive antiphospholipid syndrome.",
+            "Remove a neuraxial catheter at least 2 half-lives after the last dose, and give the next dose 6 hours after removal.",
+        ],
+        "boxed": [
+            "Stopping it early raises the risk of thrombotic events.",
+            "A spinal or epidural haematoma can follow neuraxial anaesthesia or spinal puncture.",
+        ],
+        "admin": [
+            "Take the 15 and 20 mg tablets with food. The 2.5 and 10 mg tablets can be taken with or without food.",
+            "Tablets may be crushed into water or applesauce, or given by nasogastric tube and followed by feed.",
+            "Stop it at least 24 hours before surgery. Neurosurgery usually needs longer.",
+            "Reverse it with andexanet alfa where available, or 4-factor PCC 50 units/kg (Neurocritical Care Society 2016).",
+        ],
+        "monitor": [
+            "Check creatinine clearance at the start and from time to time.",
+            "Check liver function if symptoms appear.",
+            "Measure anti-Xa calibrated for rivaroxaban if urgent surgery or thrombolysis is considered.",
+        ],
         "refs": ["r3a_xarelto", "frontera2016", "ismp_high", "pi"],
         "check": ["Neurosurgical stop intervals longer than 24 hours follow local protocol, not the label"],
     },
 
     "dabigatran": {
-        "summary": "Oral direct thrombin inhibitor taken twice daily, mostly cleared by the kidneys and dialysable. It has a specific reversal agent, idarucizumab, and the best trial data among DOACs for cerebral venous thrombosis (RE-SPECT CVT).",
+        "summary": "Dabigatran is an oral direct thrombin inhibitor taken twice daily. The kidneys clear most of it, and dialysis removes it. It has a specific reversal drug, idarucizumab. Among DOACs it has the best trial data for cerebral venous thrombosis (RE-SPECT CVT).",
         "adult": [
             {"for": "Stroke prevention in non-valvular AF", "routes": [
                 {"route": "Oral", "lines": ["150 mg twice daily if CrCl above 30 mL/min", "75 mg twice daily if CrCl 15 to 30 mL/min (US label)", "UK and India also use 110 mg twice daily for age 80 or over or high bleeding risk"]},
@@ -502,27 +664,71 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["AF: CrCl 15 to 30 mL/min 75 mg twice daily; below 15 or dialysis: no advice", "VTE: no advice at CrCl 30 or less", "With P-gp inhibitors: avoid at CrCl below 30 (AF) or below 50 (VTE)", "Children: avoid if eGFR below 50 mL/min/1.73 m2"],
-        "hepatic": ["No label dose rule; avoid in severe liver disease with coagulopathy"],
-        "pregnancy": ["Not recommended; use LMWH"],
-        "lactation": ["Breastfeeding not recommended"],
-        "moa": "A prodrug converted to dabigatran, which binds the active site of free and clot-bound thrombin and blocks fibrin formation and thrombin-induced platelet activation.",
+        "renal": [
+            "AF: CrCl 15 to 30 mL/min 75 mg twice daily; below 15 or dialysis: no advice",
+            "For VTE the label gives no advice at a CrCl of 30 or less.",
+            "With P-gp inhibitors avoid it when CrCl is below 30 (AF) or below 50 (VTE).",
+            "Children: avoid if eGFR below 50 mL/min/1.73 m2",
+        ],
+        "hepatic": [
+            "The label gives no dose rule. Avoid it in severe liver disease with coagulopathy.",
+        ],
+        "pregnancy": [
+            "It is not recommended. Use LMWH.",
+        ],
+        "lactation": [
+            "Breastfeeding is not recommended.",
+        ],
+        "moa": "It is given as a prodrug. The active drug binds free and clot-bound thrombin, which stops fibrin forming and stops thrombin from activating platelets.",
         "adverse": {
-            "common": ["Gastrointestinal: dyspepsia, gastritis-like pain, nausea (about a third of patients)", "Bleeding: nose, gums, bruising"],
-            "serious": ["Major bleeding, more gastrointestinal bleeding than warfarin", "Intracranial haemorrhage (less than warfarin)", "Spinal or epidural haematoma (boxed)", "Thrombosis after early stopping (boxed)"],
+            "common": [
+                "About a third of patients have dyspepsia, gastritis-like pain or nausea.",
+                "The nose and gums may bleed, and bruises may appear.",
+            ],
+            "serious": [
+                "Major bleeding can occur, with more gastrointestinal bleeding than on warfarin.",
+                "Intracranial haemorrhage can occur, though less often than on warfarin.",
+                "A spinal or epidural haematoma can occur.",
+                "Stopping early can lead to thrombosis.",
+            ],
         },
-        "interactions": ["P-gp inducers (rifampicin, carbamazepine, phenytoin, St John's wort): avoid", "P-gp inhibitors (dronedarone, ketoconazole, verapamil): raise levels; dose by kidney function", "Antiplatelets, NSAIDs, SSRIs: more bleeding", "Raises aPTT and thrombin time; a normal thrombin time excludes significant drug"],
-        "contra": ["Active pathological bleeding", "Mechanical heart valve", "Serious hypersensitivity to dabigatran"],
-        "cautions": ["Age over 75 and kidney impairment: more bleeding", "Dyspepsia or prior GI bleeding", "Interval before neuraxial procedures is not established in the label"],
-        "boxed": ["Stopping early raises the risk of thrombotic events", "Spinal or epidural haematoma with neuraxial anaesthesia or spinal puncture"],
-        "admin": ["Swallow capsules whole with water; never open, chew or crush (raises exposure)", "Keep in the original pack to protect from moisture", "Before surgery: stop 1 to 2 days before at CrCl 50 or more, 3 to 5 days before if lower; longer for neurosurgery", "Reversal: idarucizumab 5 g IV; haemodialysis removes about half in 4 hours"],
-        "monitor": ["Creatinine clearance before starting and at least yearly, more often in older patients", "Thrombin time or dilute thrombin time before urgent surgery or thrombolysis", "GI symptoms and bleeding"],
+        "interactions": [
+            "Avoid P-gp inducers (rifampicin, carbamazepine, phenytoin and St John's wort).",
+            "P-gp inhibitors (dronedarone, ketoconazole and verapamil) raise its level, so choose the dose by kidney function.",
+            "Antiplatelets, NSAIDs and SSRIs add to bleeding.",
+            "It raises the aPTT and thrombin time. A normal thrombin time excludes a significant level.",
+        ],
+        "contra": [
+            "Do not give it during active pathological bleeding.",
+            "Do not give it to a patient with a mechanical heart valve.",
+            "Do not give it after serious hypersensitivity to dabigatran.",
+        ],
+        "cautions": [
+            "Bleeding is more likely over the age of 75 and in kidney impairment.",
+            "Take care in dyspepsia or after gastrointestinal bleeding.",
+            "The label gives no established interval before a neuraxial procedure.",
+        ],
+        "boxed": [
+            "Stopping it early raises the risk of thrombotic events.",
+            "A spinal or epidural haematoma can follow neuraxial anaesthesia or spinal puncture.",
+        ],
+        "admin": [
+            "Swallow the capsule whole with water. Never open, chew or crush it, because this raises exposure.",
+            "Keep it in the original pack to protect it from moisture.",
+            "Before surgery stop it 1 to 2 days ahead when CrCl is 50 or more, and 3 to 5 days ahead when it is lower. Neurosurgery needs longer.",
+            "Reverse it with idarucizumab 5 g IV. Haemodialysis removes about half in 4 hours.",
+        ],
+        "monitor": [
+            "Check creatinine clearance before starting and at least every year, more often in older patients.",
+            "Check the thrombin time or dilute thrombin time before urgent surgery or thrombolysis.",
+            "Ask about stomach symptoms and bleeding.",
+        ],
         "refs": ["r3a_pradaxa", "frontera2016", "reverse_ad", "p3_saposnik2024", "ismp_high", "pi"],
         "check": ["The 110 mg twice-daily AF dose is from the UK SmPC and Indian labelling, not the US label"],
     },
 
     "potassium-chloride": {
-        "summary": "Potassium salt used to treat and prevent hypokalaemia, common in neuro ICU patients on mannitol, diuretics, steroids or insulin. Concentrated IV potassium is a high-alert medicine: always diluted, rate-limited and never given as a push.",
+        "summary": "Potassium chloride treats and prevents hypokalaemia, which is common in neuro ICU patients on mannitol, diuretics, steroids or insulin. Concentrated IV potassium is a high-alert medicine. It must always be diluted and given at a limited rate, never as a push.",
         "adult": [
             {"for": "Hypokalaemia, oral", "routes": [
                 {"route": "Oral (tablets or syrup)", "lines": ["Treatment: 40 to 100 mmol per day in divided doses, no more than 20 mmol per dose", "Prevention: 20 mmol per day", "Take with food and a full glass of water"]},
@@ -541,27 +747,66 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Use with great care; potassium accumulates in kidney failure", "Severe kidney impairment or dialysis: manage with nephrology and frequent levels"],
+        "renal": [
+            "Use it with great care, because potassium accumulates in kidney failure.",
+            "In severe kidney impairment or on dialysis manage it with nephrology, and check levels often.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Correcting a low potassium is safe and needed in pregnancy"],
-        "lactation": ["Compatible; normal doses do not change breast milk potassium"],
-        "moa": "Replaces potassium, the main intracellular cation, restoring the resting membrane potential of nerve, muscle and heart cells.",
+        "pregnancy": [
+            "Correcting a low potassium is safe and needed in pregnancy.",
+        ],
+        "lactation": [
+            "It is compatible with breastfeeding. Normal doses do not change potassium in breast milk.",
+        ],
+        "moa": "It replaces potassium, the main cation inside cells, and restores the resting membrane potential of nerve, muscle and heart.",
         "adverse": {
-            "common": ["Gastrointestinal (oral): nausea, vomiting, abdominal discomfort, diarrhoea", "Local (IV): pain and phlebitis at the infusion site", "Metabolic: hyperchloraemic acidosis with large volumes"],
-            "serious": ["Hyperkalaemia with arrhythmia or cardiac arrest from fast or concentrated infusion", "Extravasation injury", "Oral solid forms: GI ulceration or stricture"],
+            "common": [
+                "By mouth it may cause nausea, vomiting, abdominal discomfort and diarrhoea.",
+                "An IV infusion may cause pain and phlebitis.",
+                "Large volumes can cause hyperchloraemic acidosis.",
+            ],
+            "serious": [
+                "A fast or concentrated infusion can raise potassium and cause arrhythmia or cardiac arrest.",
+                "Leakage outside the vein damages tissue.",
+                "Solid oral forms can cause ulcers or strictures of the gut.",
+            ],
         },
-        "interactions": ["Potassium-sparing diuretics, ACE inhibitors, ARBs: hyperkalaemia", "Heparin, ciclosporin, tacrolimus, NSAIDs: hyperkalaemia", "Suxamethonium: severe hyperkalaemia", "Digoxin: low potassium worsens toxicity, high potassium reduces effect", "Anticholinergics: slower GI transit raises ulcer risk with solid oral forms"],
-        "contra": ["Hyperkalaemia", "Hyperchloraemia", "Solid oral forms with amiloride or triamterene, or with delayed GI transit"],
-        "cautions": ["Kidney impairment, adrenal insufficiency, heart disease", "Correct magnesium too or potassium will not hold", "Rhabdomyolysis, burns, acidosis: shifts can raise potassium suddenly"],
+        "interactions": [
+            "Potassium-sparing diuretics, ACE inhibitors and ARBs add to hyperkalaemia.",
+            "Heparin, ciclosporin, tacrolimus and NSAIDs also add to hyperkalaemia.",
+            "Suxamethonium can cause severe hyperkalaemia with it.",
+            "A low potassium worsens digoxin toxicity, and a high potassium reduces its effect.",
+            "Anticholinergics slow the gut, which raises the risk of ulcers with solid oral forms.",
+        ],
+        "contra": [
+            "Do not give it in hyperkalaemia.",
+            "Do not give it in hyperchloraemia.",
+            "Do not give solid oral forms with amiloride or triamterene, or when gut transit is delayed.",
+        ],
+        "cautions": [
+            "Take care in kidney impairment, adrenal insufficiency and heart disease.",
+            "Correct magnesium too, or the potassium will not hold.",
+            "In rhabdomyolysis, burns and acidosis potassium can rise suddenly.",
+        ],
         "boxed": [],
-        "admin": ["Never give concentrate undiluted or as an IV push", "Use premixed bags where available; if adding to a bag, invert and mix thoroughly before hanging", "Indian 15% ampoules hold 20 mmol in 10 mL (2 mmol/mL); store concentrate away from other diluents", "Prefer oral replacement when the gut works and potassium is above 2.5 mmol/L"],
-        "monitor": ["Serum potassium 2 to 4 hours after IV replacement, sooner with fast rates", "Continuous ECG for rates above 10 mmol/h", "Magnesium, kidney function and urine output", "Infusion site"],
+        "admin": [
+            "Never give the concentrate undiluted or as an IV push.",
+            "Use premixed bags where available. If you add it to a bag, invert and mix the bag thoroughly before hanging it.",
+            "Indian 15% ampoules hold 20 mmol in 10 mL (2 mmol/mL). Store the concentrate away from other diluents.",
+            "Prefer oral replacement when the gut works and potassium is above 2.5 mmol/L.",
+        ],
+        "monitor": [
+            "Check serum potassium 2 to 4 hours after IV replacement, and sooner with fast rates.",
+            "Monitor the ECG continuously at rates above 10 mmol/h.",
+            "Check magnesium, kidney function and urine output.",
+            "Look at the infusion site.",
+        ],
         "refs": ["el_kcl_premix", "el_kcl_uk", "el_kcl_oral", "d05_hhs2024", "el_nice_refeed", "ismp_high", "pi"],
         "check": ["Many paediatric units use lower IV rates (around 0.2 to 0.5 mmol/kg/h) than the SmPC maximum; follow the local paediatric protocol", "The 2 to 4 hour recheck interval is general teaching"],
     },
 
     "phosphate": {
-        "summary": "IV or oral phosphate to correct hypophosphataemia, which causes weakness, failure to wean from the ventilator, confusion and seizures. Common in refeeding, DKA recovery, alcohol use and prolonged ICU stays.",
+        "summary": "Phosphate is given IV or by mouth to correct a low phosphate, which causes weakness, failure to wean from the ventilator, confusion and seizures. This is common in refeeding, recovery from DKA, alcohol use and long ICU stays.",
         "adult": [
             {"for": "Hypophosphataemia, IV (dose by serum phosphorus)", "routes": [
                 {"route": "IV infusion (potassium or sodium phosphate)", "lines": ["0.58 mmol/L (1.8 mg/dL) to normal: 0.16 to 0.31 mmol/kg", "0.32 to 0.55 mmol/L (1 to 1.7 mg/dL): 0.32 to 0.43 mmol/kg", "Below 0.32 mmol/L (below 1 mg/dL): 0.44 to 0.64 mmol/kg", "Maximum single dose 45 mmol phosphorus", "Peripheral line up to 6.8 mmol/h; central up to 15 mmol/h"]},
@@ -584,25 +829,62 @@ DETAIL = {
         "paeds_note": "",
         "renal": ["eGFR 30 to 59: start at the low end and monitor closely", "eGFR below 30 or end-stage kidney disease: potassium phosphate contraindicated; use sodium phosphate with great care"],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Replacing a deficit is not expected to harm the fetus"],
-        "lactation": ["Compatible; phosphorus and potassium are normal milk components"],
-        "moa": "Restores phosphate, which is needed for ATP, 2,3-DPG and cell membranes. Low phosphate impairs muscle (including the diaphragm), red cell oxygen release and neurological function.",
+        "pregnancy": [
+            "Replacing a deficit is not expected to harm the fetus.",
+        ],
+        "lactation": [
+            "It is compatible with breastfeeding. Phosphorus and potassium are normal parts of milk.",
+        ],
+        "moa": "It restores phosphate, which is needed for ATP, 2,3-DPG and cell membranes. A low phosphate impairs muscle (including the diaphragm), the release of oxygen from red cells, and nerve function.",
         "adverse": {
-            "common": ["Electrolytes: hyperphosphataemia, hypocalcaemia, hypomagnesaemia", "Potassium salt: hyperkalaemia", "Sodium salt: sodium and fluid load", "Oral: diarrhoea, abdominal pain"],
-            "serious": ["Arrhythmia and cardiac arrest with rapid or undiluted infusion or single doses of 50 mmol or more", "Symptomatic hypocalcaemia and tetany", "Metastatic calcification and acute phosphate nephropathy", "Pulmonary emboli from calcium phosphate precipitates"],
+            "common": [
+                "Phosphate may rise too high, and calcium and magnesium may fall.",
+                "The potassium salt may raise potassium.",
+                "The sodium salt adds sodium and fluid.",
+                "By mouth it may cause diarrhoea and abdominal pain.",
+            ],
+            "serious": [
+                "A rapid or undiluted infusion, or a single dose of 50 mmol or more, can cause arrhythmia and cardiac arrest.",
+                "Low calcium can cause symptoms and tetany.",
+                "Calcium phosphate can deposit in tissues and injure the kidney.",
+                "Calcium phosphate precipitates can cause pulmonary emboli.",
+            ],
         },
-        "interactions": ["Calcium-containing fluids: precipitate in the same line", "Potassium-raising drugs (ACE inhibitors, spironolactone): hyperkalaemia with potassium phosphate", "Antacids with aluminium, calcium or magnesium: bind oral phosphate"],
-        "contra": ["Hyperphosphataemia", "Hypercalcaemia or significant hypocalcaemia", "Hyperkalaemia (potassium salt)", "Hypernatraemia (sodium salt)", "Severe kidney impairment (potassium salt)"],
-        "cautions": ["Correct calcium before giving phosphate", "Use sodium phosphate if serum potassium is 4 mmol/L or more", "Aluminium content: watch in kidney failure and preterm infants"],
+        "interactions": [
+            "It precipitates with fluids that contain calcium in the same line.",
+            "Drugs that raise potassium (ACE inhibitors and spironolactone) can cause hyperkalaemia with potassium phosphate.",
+            "Antacids with aluminium, calcium or magnesium bind oral phosphate.",
+        ],
+        "contra": [
+            "Do not give it when phosphate is high.",
+            "Do not give it in hypercalcaemia or significant hypocalcaemia.",
+            "Do not give the potassium salt in hyperkalaemia.",
+            "Do not give the sodium salt in hypernatraemia.",
+            "Do not give the potassium salt in severe kidney impairment.",
+        ],
+        "cautions": [
+            "Correct calcium before giving phosphate.",
+            "Use sodium phosphate if serum potassium is 4 mmol/L or more.",
+            "The product contains aluminium, so take care in kidney failure and preterm infants.",
+        ],
         "boxed": [],
-        "admin": ["Always dilute; never give undiluted or as a push", "Infuse over at least 4 to 6 hours for usual doses", "Prefer oral or enteral phosphate for mild deficits when the gut works", "IV potassium phosphate is not stocked in every Indian hospital; check local salts and their mmol content"],
-        "monitor": ["Phosphate, calcium, potassium and magnesium 6 to 12 hours after each dose", "ECG with fast potassium-containing infusions", "Kidney function"],
+        "admin": [
+            "Always dilute it. Never give it undiluted or as a push.",
+            "Infuse usual doses over at least 4 to 6 hours.",
+            "For a mild deficit prefer oral or enteral phosphate when the gut works.",
+            "Not every Indian hospital stocks IV potassium phosphate. Check the local salts and how many mmol they contain.",
+        ],
+        "monitor": [
+            "Check phosphate, calcium, potassium and magnesium 6 to 12 hours after each dose.",
+            "Monitor the ECG with fast infusions that contain potassium.",
+            "Check kidney function.",
+        ],
         "refs": ["el_kphos", "el_naphos", "el_nice_refeed", "d05_hhs2024", "pi"],
         "check": ["The 6 to 12 hour recheck and 4 to 6 hour infusion duration are general teaching", "Availability of IV phosphate salts in India varies; confirm the local product"],
     },
 
     "magnesium-sulfate": {
-        "summary": "First-line drug to prevent and treat eclamptic seizures, ahead of antiseizure medicines. Also replaces low magnesium and treats torsades de pointes. Routine IV magnesium to prevent delayed ischaemia after aneurysmal SAH is not recommended.",
+        "summary": "Magnesium sulfate is the first-line drug to prevent and treat eclamptic seizures, ahead of antiseizure medicines. It also replaces low magnesium and treats torsades de pointes. Routine IV magnesium to prevent delayed ischaemia after aneurysmal SAH is not recommended.",
         "adult": [
             {"for": "Severe pre-eclampsia and eclampsia", "routes": [
                 {"route": "IV and IM (Pritchard regimen, used widely in India)", "lines": ["Loading: 4 g IV over 5 to 20 minutes plus 5 g deep IM into each buttock (10 g)", "Maintenance: 5 g IM into alternate buttocks every 4 hours for 24 hours after delivery or the last fit"]},
@@ -617,27 +899,68 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "The cited labels give no paediatric doses. Resuscitation guidelines use 25 to 50 mg/kg IV (maximum 2 g) for torsades and severe asthma; follow the local paediatric protocol.",
-        "renal": ["Reduce dose and monitor levels in any kidney impairment", "Eclampsia with severe kidney impairment: maximum 20 g per 48 hours", "Contraindicated in severe kidney failure for replacement"],
+        "renal": [
+            "Reduce the dose and monitor levels in any kidney impairment.",
+            "In eclampsia with severe kidney impairment give no more than 20 g in 48 hours.",
+            "It is contraindicated for replacement in severe kidney failure.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Used in eclampsia because benefit is clear", "Continuous use beyond 5 to 7 days linked to fetal hypocalcaemia and bone demineralisation"],
-        "lactation": ["Milk magnesium rises only briefly after intrapartum use; compatible"],
-        "moa": "Blocks calcium entry at NMDA receptors and calcium channels, raising the seizure threshold and relaxing smooth muscle. It stabilises cardiac membranes, which suppresses torsades.",
+        "pregnancy": [
+            "It is used in eclampsia because the benefit is clear.",
+            "Continuous use beyond 5 to 7 days is linked to low calcium and loss of bone mineral in the fetus.",
+        ],
+        "lactation": [
+            "Milk magnesium rises only briefly after use in labour, so it is compatible with breastfeeding.",
+        ],
+        "moa": "It blocks calcium entry at NMDA receptors and calcium channels, which raises the seizure threshold and relaxes smooth muscle. It also stabilises cardiac membranes, which suppresses torsades.",
         "adverse": {
-            "common": ["Vascular: flushing, warmth, sweating", "Cardiovascular: mild hypotension", "Local: pain at IM site and burning at the IV site", "Nausea, drowsiness"],
-            "serious": ["Magnesium toxicity: loss of tendon reflexes, then respiratory depression, heart block and cardiac arrest", "Hypocalcaemia", "Neonatal hypotonia and respiratory depression after maternal use near delivery"],
+            "common": [
+                "Flushing, warmth and sweating are common.",
+                "Blood pressure may fall slightly.",
+                "The IM site may hurt, and the IV site may burn.",
+                "Nausea and drowsiness may occur.",
+            ],
+            "serious": [
+                "In magnesium toxicity tendon reflexes go first. Respiratory depression, heart block and cardiac arrest follow.",
+                "Calcium can fall.",
+                "Use near delivery can make the newborn floppy and depress breathing.",
+            ],
         },
-        "interactions": ["Non-depolarising neuromuscular blockers: prolonged block", "Nifedipine and other calcium channel blockers: hypotension and muscle weakness", "Aminoglycosides: added neuromuscular block", "Opioids, barbiturates, sedatives: respiratory depression"],
-        "contra": ["Heart block or myocardial damage", "Severe kidney failure (replacement use)", "Myasthenia gravis (can precipitate crisis)"],
-        "cautions": ["Kidney impairment", "Neuromuscular disease", "Avoid giving within 2 hours of delivery where possible; monitor fetal heart rate"],
+        "interactions": [
+            "It prolongs the block from non-depolarising neuromuscular blockers.",
+            "Nifedipine and other calcium channel blockers can cause hypotension and muscle weakness with it.",
+            "Aminoglycosides add to the neuromuscular block.",
+            "Opioids, barbiturates and sedatives add to respiratory depression.",
+        ],
+        "contra": [
+            "Do not give it in heart block or myocardial damage.",
+            "Do not use it for replacement in severe kidney failure.",
+            "Do not give it in myasthenia gravis, where it can bring on a crisis.",
+        ],
+        "cautions": [
+            "Take care in kidney impairment.",
+            "Take care in neuromuscular disease.",
+            "Avoid it within 2 hours of delivery where possible, and monitor the fetal heart rate.",
+        ],
         "boxed": [],
-        "admin": ["Dilute 50% to 20% or less for IV use", "IV rate usually no faster than 150 mg/min except in eclampsia", "IM 50% may be given undiluted in adults (deep gluteal, often with lidocaine); dilute to 20% for children", "Keep calcium gluconate 10% at the bedside"],
-        "monitor": ["Before each dose in eclampsia: patellar reflex present, respiratory rate at least 16 per minute, urine output at least 30 mL/h over 4 hours (WHO)", "Serum magnesium in kidney impairment or long infusions", "Fetal heart rate", "Toxicity: stop and give calcium gluconate 1 g IV"],
+        "admin": [
+            "For IV use dilute the 50% solution to 20% or less.",
+            "The IV rate is usually no faster than 150 mg/min, except in eclampsia.",
+            "In adults the 50% solution may be given IM undiluted, deep into the buttock and often with lidocaine. Dilute it to 20% for children.",
+            "Keep calcium gluconate 10% at the bedside.",
+        ],
+        "monitor": [
+            "Before each dose in eclampsia confirm that the patellar reflex is present, that the respiratory rate is at least 16 per minute and that urine output is at least 30 mL/h over 4 hours (WHO).",
+            "Check serum magnesium in kidney impairment or during long infusions.",
+            "Monitor the fetal heart rate.",
+            "If toxicity appears, stop it and give calcium gluconate 1 g IV.",
+        ],
         "refs": ["el_mgso4", "d05_mgso4_uk", "d05_who_pe2011", "el_merck_tdp", "aha_sah", "ismp_high", "pi"],
         "check": ["Paediatric 25 to 50 mg/kg dosing is from resuscitation teaching, not the cited labels", "Myasthenia gravis as a contraindication is general teaching; it is not listed in the cited labels", "Monitoring thresholds (reflexes, respiratory rate, urine output) should be matched to the national obstetric protocol in use"],
     },
 
     "calcium-gluconate": {
-        "summary": "IV calcium salt used to protect the heart in severe hyperkalaemia, to treat symptomatic hypocalcaemia (tetany, seizures, laryngospasm), and as the antidote for magnesium toxicity and calcium channel blocker poisoning.",
+        "summary": "Calcium gluconate is given IV to protect the heart in severe hyperkalaemia and to treat symptomatic hypocalcaemia (tetany, seizures and laryngospasm). It is also the antidote for magnesium toxicity and calcium channel blocker poisoning.",
         "adult": [
             {"for": "Hyperkalaemia with ECG changes", "routes": [
                 {"route": "IV", "lines": ["30 mL of 10% (6.8 mmol) over 10 minutes", "Repeat after 5 to 10 minutes if ECG changes persist", "Does not lower potassium; start insulin-glucose too"]},
@@ -661,27 +984,69 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Start at the low end and check calcium every 4 hours", "Watch calcium-phosphate balance in chronic kidney disease"],
+        "renal": [
+            "Start at the low end, and check calcium every 4 hours.",
+            "Watch the balance of calcium and phosphate in chronic kidney disease.",
+        ],
         "hepatic": ["No dose change is needed"],
-        "pregnancy": ["Crosses the placenta; use when the maternal condition needs it with calcium monitoring"],
-        "lactation": ["Calcium passes into milk; usual therapeutic use is compatible"],
-        "moa": "Raises ionised calcium, which restores the threshold potential of heart and nerve cells. This counters the membrane effects of high potassium or magnesium without changing their levels.",
+        "pregnancy": [
+            "It crosses the placenta. Use it when the mother needs it, and monitor calcium.",
+        ],
+        "lactation": [
+            "Calcium passes into milk. Usual treatment is compatible with breastfeeding.",
+        ],
+        "moa": "It raises ionised calcium, which restores the threshold potential of heart and nerve cells. This counters the effect of high potassium or magnesium on the membrane without changing their levels.",
         "adverse": {
-            "common": ["Vascular: flushing, warmth, hypotension with fast injection", "Cardiac: bradycardia", "Gastrointestinal: nausea, chalky taste", "Local: burning at the injection site"],
-            "serious": ["Arrhythmia and cardiac arrest with rapid injection, especially on digoxin", "Extravasation: calcinosis cutis and tissue necrosis", "Fatal ceftriaxone-calcium precipitates in neonates", "Hypercalcaemia"],
+            "common": [
+                "A fast injection causes flushing, warmth and hypotension.",
+                "Bradycardia may occur.",
+                "Nausea and a chalky taste may occur.",
+                "The injection site may burn.",
+            ],
+            "serious": [
+                "Rapid injection can cause arrhythmia and cardiac arrest, especially in a patient on digoxin.",
+                "Leakage outside the vein can cause calcium deposits in the skin and tissue necrosis.",
+                "In neonates calcium and ceftriaxone form precipitates that can be fatal.",
+                "Calcium can rise too high.",
+            ],
         },
-        "interactions": ["Digoxin: arrhythmia; give slowly with ECG only if essential", "Ceftriaxone: do not give together in neonates; flush lines between in older patients", "Sodium bicarbonate and phosphate: precipitate in the same line", "Calcium channel blockers: calcium reduces their effect", "Thiazides: hypercalcaemia"],
-        "contra": ["Hypercalcaemia", "Hypercalciuria", "Neonates receiving ceftriaxone", "Digoxin therapy, unless IV calcium is essential"],
-        "cautions": ["Kidney impairment and sarcoidosis", "Use a large, free-flowing vein; avoid small hand veins and scalp veins", "Calcium chloride 10% has about three times more calcium per mL: confirm which salt is meant"],
+        "interactions": [
+            "With digoxin it can cause arrhythmia. Give it only if essential, slowly and with ECG monitoring.",
+            "Do not give it with ceftriaxone in neonates. In older patients flush the line between the two.",
+            "It precipitates with sodium bicarbonate and phosphate in the same line.",
+            "It reduces the effect of calcium channel blockers.",
+            "Thiazides add to hypercalcaemia.",
+        ],
+        "contra": [
+            "Do not give it in hypercalcaemia.",
+            "Do not give it in hypercalciuria.",
+            "Do not give it to a neonate who is receiving ceftriaxone.",
+            "Do not give it to a patient on digoxin unless IV calcium is essential.",
+        ],
+        "cautions": [
+            "Take care in kidney impairment and sarcoidosis.",
+            "Use a large, free-flowing vein. Avoid small hand veins and scalp veins.",
+            "Calcium chloride 10% has about three times more calcium per mL, so confirm which salt is meant.",
+        ],
         "boxed": [],
-        "admin": ["10% calcium gluconate holds 2.25 mmol calcium in 10 mL", "Slow IV injection; dilute in sodium chloride 0.9% or glucose 5% for infusion", "Not IM in children; IV is preferred in adults too", "Separate line or flush before and after bicarbonate or phosphate"],
-        "monitor": ["Continuous ECG during bolus doses", "Ionised or corrected calcium every 4 to 6 hours during infusion", "Magnesium and phosphate", "Infusion site for extravasation"],
+        "admin": [
+            "The 10% solution holds 2.25 mmol of calcium in 10 mL.",
+            "Inject it IV slowly. For an infusion dilute it in sodium chloride 0.9% or glucose 5%.",
+            "Do not give it IM to children. IV is preferred in adults too.",
+            "Use a separate line, or flush before and after bicarbonate or phosphate.",
+        ],
+        "monitor": [
+            "Monitor the ECG continuously during a bolus.",
+            "Check ionised or corrected calcium every 4 to 6 hours during an infusion.",
+            "Check magnesium and phosphate.",
+            "Look at the infusion site for leakage.",
+        ],
         "refs": ["el_cagluc_uk", "el_cagluc_us", "el_ukka_k", "el_stonge_ccb", "pi"],
         "check": ["The 1 g dose for magnesium toxicity follows obstetric practice and is not stated as such in the cited labels"],
     },
 
     "sodium-bicarbonate": {
-        "summary": "Hypertonic alkalinising agent used for sodium channel blocker (tricyclic) poisoning with wide QRS, urinary alkalinisation in salicylate poisoning, and selected severe metabolic acidosis or hyperkalaemic cardiac arrest. Not routine for hyperkalaemia or DKA.",
+        "summary": "Sodium bicarbonate is a hypertonic alkali. It treats poisoning with sodium channel blockers (tricyclics) when the QRS is wide, alkalinises urine in salicylate poisoning, and is used in selected severe metabolic acidosis or cardiac arrest from hyperkalaemia. It is not routine for hyperkalaemia or DKA.",
         "adult": [
             {"for": "Tricyclic or other sodium channel blocker poisoning with QRS above 120 ms, seizures or arrhythmia", "routes": [
                 {"route": "IV bolus (8.4%)", "lines": ["1 to 2 mmol/kg, repeated every 5 minutes to narrow the QRS", "Aim for arterial pH 7.45 to 7.55; maximum about 6 mmol/kg"]},
@@ -702,27 +1067,67 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Large sodium load: use with care in kidney failure and fluid overload"],
-        "hepatic": ["No dose change; watch sodium and fluid in cirrhosis with ascites"],
-        "pregnancy": ["Use only when clearly needed"],
-        "lactation": ["No data; unlikely to affect the infant"],
-        "moa": "Supplies bicarbonate, which buffers hydrogen ions and raises pH. The sodium load and alkalosis reverse sodium channel blockade in tricyclic poisoning, and urine alkalinisation traps salicylate for excretion.",
+        "renal": [
+            "It carries a large sodium load, so use it with care in kidney failure and fluid overload.",
+        ],
+        "hepatic": [
+            "No dose change is needed. Watch sodium and fluid in cirrhosis with ascites.",
+        ],
+        "pregnancy": [
+            "Use it only when it is clearly needed.",
+        ],
+        "lactation": [
+            "There are no data. It is unlikely to affect the infant.",
+        ],
+        "moa": "It supplies bicarbonate, which buffers hydrogen ions and raises pH. The sodium load and the alkalosis reverse sodium channel blockade in tricyclic poisoning. Alkaline urine traps salicylate, so more is excreted.",
         "adverse": {
-            "common": ["Electrolytes: hypokalaemia, hypernatraemia", "Metabolic alkalosis: twitching, tetany", "Local: phlebitis"],
-            "serious": ["Fluid overload and pulmonary oedema", "Hypocalcaemia and tetany", "Extravasation: tissue necrosis", "Paradoxical CSF acidosis and fall in ionised calcium; rapid hypertonic doses in neonates linked to intracranial bleeding"],
+            "common": [
+                "Potassium falls and sodium rises.",
+                "Alkalosis can cause twitching and tetany.",
+                "Phlebitis may occur.",
+            ],
+            "serious": [
+                "Fluid overload and pulmonary oedema can occur.",
+                "Low calcium can cause tetany.",
+                "Leakage outside the vein causes tissue necrosis.",
+                "CSF can become paradoxically acidic, and ionised calcium can fall. In neonates rapid hypertonic doses are linked to intracranial bleeding.",
+            ],
         },
-        "interactions": ["Calcium salts: precipitate in the same line", "Catecholamines (adrenaline, noradrenaline, dobutamine): inactivated in the same line", "Alkaline urine increases excretion of salicylate, phenobarbital and lithium", "Alkaline urine slows excretion of amphetamines and quinidine"],
-        "contra": ["Chloride loss from vomiting or gastric suction", "Diuretic-induced hypochloraemic alkalosis"],
-        "cautions": ["Existing metabolic or respiratory alkalosis", "Hypocalcaemia: alkalosis can trigger tetany; correct calcium", "Heart failure, oedema, hypernatraemia", "Ventilation must clear the extra CO2", "Raised ICP: the sodium load may help but rapid alkalosis can worsen cerebral vasoconstriction"],
+        "interactions": [
+            "It precipitates with calcium salts in the same line.",
+            "It inactivates catecholamines (adrenaline, noradrenaline and dobutamine) in the same line.",
+            "Alkaline urine speeds the excretion of salicylate, phenobarbital and lithium.",
+            "Alkaline urine slows the excretion of amphetamines and quinidine.",
+        ],
+        "contra": [
+            "Do not give it when chloride is lost through vomiting or gastric suction.",
+            "Do not give it in hypochloraemic alkalosis from diuretics.",
+        ],
+        "cautions": [
+            "Take care in existing metabolic or respiratory alkalosis.",
+            "In hypocalcaemia the alkalosis can trigger tetany, so correct calcium.",
+            "Take care in heart failure, oedema and hypernatraemia.",
+            "Ventilation must clear the extra CO2.",
+            "In raised ICP the sodium load may help, but rapid alkalosis can worsen cerebral vasoconstriction.",
+        ],
         "boxed": [],
-        "admin": ["8.4% holds 1 mmol/mL; Indian 7.5% ampoules hold about 0.9 mmol/mL: check the strength", "Large vein or central line; flush before and after other drugs", "Not with calcium or catecholamines in the same line"],
-        "monitor": ["Arterial or venous gas every 1 to 2 hours during boluses", "Sodium, potassium and ionised calcium", "ECG (QRS width) in poisoning", "Urine pH in salicylate poisoning"],
+        "admin": [
+            "The 8.4% solution holds 1 mmol/mL. Indian 7.5% ampoules hold about 0.9 mmol/mL, so check the strength.",
+            "Use a large vein or central line, and flush before and after other drugs.",
+            "Do not run it with calcium or catecholamines in the same line.",
+        ],
+        "monitor": [
+            "During boluses check an arterial or venous gas every 1 to 2 hours.",
+            "Check sodium, potassium and ionised calcium.",
+            "In poisoning follow the QRS width on the ECG.",
+            "In salicylate poisoning check urine pH.",
+        ],
         "refs": ["el_bicarb", "el_qpic_bicarb", "el_ukka_k", "d05_hhs2024", "pi"],
         "check": ["Paediatric poisoning doses matching adult mmol/kg are from poisons-centre teaching", "The pH target of 7.45 to 7.55 in tricyclic poisoning is toxicology teaching", "The comment on raised ICP is general teaching, not from a label or guideline"],
     },
 
     "tolvaptan": {
-        "summary": "Oral vasopressin V2 receptor antagonist that causes free water loss and raises serum sodium. Used for euvolaemic or hypervolaemic hyponatraemia such as SIADH, started in hospital. Not for cerebral salt wasting, hypovolaemia or severe symptomatic hyponatraemia.",
+        "summary": "Tolvaptan is an oral vasopressin V2 receptor antagonist that makes the kidney lose free water, so sodium rises. It is used for hyponatraemia with normal or high volume, such as SIADH, and is started in hospital. It is not for cerebral salt wasting, hypovolaemia or severe symptomatic hyponatraemia.",
         "adult": [
             {"for": "Euvolaemic or hypervolaemic hyponatraemia (SIADH, heart failure)", "routes": [
                 {"route": "Oral", "lines": ["15 mg once daily, started in hospital", "After at least 24 hours increase to 30 mg, then up to 60 mg once daily by sodium response", "Do not fluid restrict in the first 24 hours; let the patient drink to thirst", "Maximum 30 days of treatment"]},
@@ -730,27 +1135,72 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Safety and efficacy in children are not established.",
-        "renal": ["It is contraindicated in anuria", "Little effect at CrCl below 10 mL/min (not studied)"],
-        "hepatic": ["Avoid in underlying liver disease, including cirrhosis (liver injury risk)"],
-        "pregnancy": ["Human data lacking; avoid"],
+        "renal": [
+            "It is contraindicated in anuria.",
+            "It has little effect when CrCl is below 10 mL/min, which has not been studied.",
+        ],
+        "hepatic": [
+            "Avoid it in underlying liver disease, including cirrhosis, because it can injure the liver.",
+        ],
+        "pregnancy": [
+            "Human data are lacking, so avoid it.",
+        ],
         "lactation": ["It is not recommended"],
-        "moa": "Blocks vasopressin at V2 receptors in the collecting duct so aquaporin channels are not inserted. Free water is lost (aquaresis) without much sodium loss.",
+        "moa": "It blocks vasopressin at V2 receptors in the collecting duct, so aquaporin channels are not inserted. Free water is lost (aquaresis) without much sodium.",
         "adverse": {
-            "common": ["Thirst and dry mouth", "Polyuria and frequent urination", "Weakness, constipation", "Hyperglycaemia"],
-            "serious": ["Osmotic demyelination from too-rapid sodium correction (boxed)", "Liver injury, including failure, with longer use", "Dehydration and hypovolaemia", "Hyperkalaemia"],
+            "common": [
+                "Thirst and a dry mouth are common.",
+                "Patients pass a lot of urine, and often.",
+                "Weakness and constipation may occur.",
+                "Glucose may rise.",
+            ],
+            "serious": [
+                "Correcting sodium too fast can cause osmotic demyelination.",
+                "Longer use can injure the liver, and liver failure has occurred.",
+                "Dehydration and hypovolaemia can occur.",
+                "Potassium can rise.",
+            ],
         },
-        "interactions": ["Strong CYP3A inhibitors (ketoconazole, clarithromycin, ritonavir): contraindicated", "Moderate CYP3A inhibitors and grapefruit juice: avoid", "CYP3A inducers (rifampicin, phenytoin, carbamazepine): reduce effect", "P-gp substrates (digoxin): levels rise", "Hypertonic saline: avoid together; risk of overcorrection"],
-        "contra": ["Urgent need to raise sodium for serious neurological symptoms", "Hypovolaemic hyponatraemia, including cerebral salt wasting", "Unable to sense or respond to thirst", "Anuria", "Strong CYP3A inhibitors"],
-        "cautions": ["After SAH or neurosurgery, exclude hypovolaemia and salt wasting first; AHA aSAH guideline targets euvolaemia", "Malnutrition, alcohol use and liver disease: correct more slowly", "Patients who cannot drink freely"],
-        "boxed": ["Start or restart only in hospital with close sodium monitoring; too-rapid correction can cause osmotic demyelination", "Not for autosomal dominant polycystic kidney disease outside its own programme (US Samsca label)"],
-        "admin": ["Same time each day, with or without food", "Keep water at the bedside", "Correction limits: no more than 10 mmol/L in the first 24 hours and 8 mmol/L in each following 24 hours", "Available in India as 15 mg and 30 mg tablets"],
-        "monitor": ["Serum sodium at 6 and 12 hours, then daily, more often early", "Volume status and fluid balance", "Liver tests before and during treatment; stop if they rise"],
+        "interactions": [
+            "It is contraindicated with strong CYP3A inhibitors (ketoconazole, clarithromycin and ritonavir).",
+            "Avoid moderate CYP3A inhibitors and grapefruit juice.",
+            "CYP3A inducers (rifampicin, phenytoin and carbamazepine) reduce its effect.",
+            "Levels of P-gp substrates such as digoxin rise.",
+            "Avoid hypertonic saline with it, because sodium can be overcorrected.",
+        ],
+        "contra": [
+            "Do not give it when sodium must rise urgently for serious neurological symptoms.",
+            "Do not give it in hypovolaemic hyponatraemia, including cerebral salt wasting.",
+            "Do not give it to a patient who cannot sense or respond to thirst.",
+            "Do not give it in anuria.",
+            "Do not give it with a strong CYP3A inhibitor.",
+        ],
+        "cautions": [
+            "After SAH or neurosurgery first exclude hypovolaemia and salt wasting. The American Heart Association guideline on aneurysmal SAH aims for a normal blood volume.",
+            "In malnutrition, alcohol use and liver disease correct sodium more slowly.",
+            "Take care in patients who cannot drink freely.",
+        ],
+        "boxed": [
+            "Start or restart it only in hospital, with close sodium monitoring. Correcting sodium too fast can cause osmotic demyelination.",
+            "The US Samsca label says it is not for autosomal dominant polycystic kidney disease outside its own programme.",
+        ],
+        "admin": [
+            "Give it at the same time each day, with or without food.",
+            "Keep water at the bedside.",
+            "Correct sodium by no more than 10 mmol/L in the first 24 hours, and 8 mmol/L in each following 24 hours.",
+            "In India it is available as 15 mg and 30 mg tablets.",
+        ],
+        "monitor": [
+            "Check serum sodium at 6 and 12 hours, then every day, and more often early on.",
+            "Follow volume status and fluid balance.",
+            "Check liver tests before and during treatment, and stop it if they rise.",
+        ],
         "refs": ["el_samsca", "hypona", "aha_sah", "pi"],
         "check": ["Sodium check times at 6 and 12 hours are general teaching; the label says frequent monitoring", "Indian tablet strengths should be confirmed locally"],
     },
 
     "sodium-chloride-oral": {
-        "summary": "Oral salt tablets used to replace sodium in salt depletion and to support serum sodium in SIADH (with fluid restriction or loop diuretic) and cerebral salt wasting (with fluids or fludrocortisone).",
+        "summary": "Oral salt tablets replace sodium in salt depletion. They also support serum sodium in SIADH, with fluid restriction or a loop diuretic, and in cerebral salt wasting, with fluids or fludrocortisone.",
         "adult": [
             {"for": "Sodium chloride deficiency and salt wasting", "routes": [
                 {"route": "Oral (600 mg tablets, about 10 mmol sodium each)", "lines": ["Prevention: 2.4 to 4.8 g (40 to 80 mmol sodium) per day in divided doses", "Severe depletion or renal salt wasting: up to 12 g (about 200 mmol) per day, with enough fluid"]},
@@ -761,27 +1211,61 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "No paediatric dose in the cited SmPC; doses are weight-based by specialist and unit protocol.",
-        "renal": ["Use with care; sodium and fluid retention in kidney failure"],
-        "hepatic": ["Avoid in cirrhosis with ascites unless there is clear salt depletion"],
-        "pregnancy": ["No specific risk when replacing a deficit"],
+        "renal": [
+            "Use them with care, because kidney failure retains sodium and fluid.",
+        ],
+        "hepatic": [
+            "Avoid them in cirrhosis with ascites, unless salt depletion is clear.",
+        ],
+        "pregnancy": [
+            "There is no specific risk when they replace a deficit.",
+        ],
         "lactation": ["It is compatible with breastfeeding"],
-        "moa": "Adds solute and sodium. In SIADH the extra solute raises urine output of free water; in salt wasting it replaces sodium lost in urine.",
+        "moa": "They add solute and sodium. In SIADH the extra solute makes the kidney pass more free water. In salt wasting they replace the sodium lost in urine.",
         "adverse": {
-            "common": ["Gastrointestinal: nausea, vomiting, abdominal cramps", "Thirst", "Ankle swelling"],
-            "serious": ["Fluid overload and pulmonary oedema in heart or kidney failure", "Hypernatraemia", "Overcorrection of chronic hyponatraemia with osmotic demyelination"],
+            "common": [
+                "Nausea, vomiting and abdominal cramps may occur.",
+                "Patients feel thirsty.",
+                "Ankles may swell.",
+            ],
+            "serious": [
+                "Fluid overload and pulmonary oedema can occur in heart or kidney failure.",
+                "Sodium can rise too high.",
+                "Correcting chronic hyponatraemia too fast can cause osmotic demyelination.",
+            ],
         },
-        "interactions": ["Lithium: high salt intake lowers lithium levels", "Corticosteroids and fludrocortisone: added sodium and fluid retention", "Loop diuretics: used together in SIADH to increase free water loss"],
-        "contra": ["Oedema, heart failure or other states where sodium retention is harmful", "Primary or secondary aldosteronism", "Hypernatraemia"],
-        "cautions": ["Hypertension", "Distinguish SIADH from cerebral salt wasting before choosing fluid restriction", "Keep within correction limits"],
+        "interactions": [
+            "A high salt intake lowers the lithium level.",
+            "Corticosteroids and fludrocortisone add to sodium and fluid retention.",
+            "Loop diuretics are used with them in SIADH to increase the loss of free water.",
+        ],
+        "contra": [
+            "Do not give them in oedema, heart failure or any state where sodium retention is harmful.",
+            "Do not give them in primary or secondary aldosteronism.",
+            "Do not give them in hypernatraemia.",
+        ],
+        "cautions": [
+            "Take care in hypertension.",
+            "Tell SIADH from cerebral salt wasting before you restrict fluid.",
+            "Keep within the limits for correcting sodium.",
+        ],
         "boxed": [],
-        "admin": ["Swallow slow-release tablets whole with about 70 mL water each", "Indian plain salt tablets and capsules vary in strength: calculate mmol of sodium per tablet (1 g sodium chloride is about 17 mmol)", "Spread doses through the day with meals"],
-        "monitor": ["Serum sodium daily in hospital, more often early", "Fluid balance, weight and blood pressure", "Watch for oedema"],
+        "admin": [
+            "Swallow slow-release tablets whole, each with about 70 mL of water.",
+            "Indian plain salt tablets and capsules vary in strength. Work out the mmol of sodium in each tablet (1 g of sodium chloride is about 17 mmol).",
+            "Spread doses through the day with meals.",
+        ],
+        "monitor": [
+            "Check serum sodium every day in hospital, and more often early on.",
+            "Follow fluid balance, weight and blood pressure.",
+            "Look for oedema.",
+        ],
         "refs": ["el_slow_na", "hypona", "aha_sah", "pi"],
         "check": ["No label or guideline gives a specific oral salt dose for SIADH or cerebral salt wasting"],
     },
 
     "furosemide": {
-        "summary": "Potent loop diuretic used for fluid overload, pulmonary oedema and hyperkalaemia, and as an adjunct with oral salt in SIADH. Not a recommended treatment for raised ICP, and volume depletion after SAH is harmful.",
+        "summary": "Furosemide is a potent loop diuretic for fluid overload, pulmonary oedema and hyperkalaemia. It is also given with oral salt in SIADH. It is not a recommended treatment for raised ICP, and volume depletion after SAH is harmful.",
         "adult": [
             {"for": "Oedema and fluid overload", "routes": [
                 {"route": "IV or IM", "lines": ["20 to 40 mg as a single dose, IV over 1 to 2 minutes", "Increase by 20 mg no sooner than 2 hours after the previous dose", "High-dose infusion no faster than 4 mg/min"]},
@@ -800,27 +1284,72 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Higher doses needed in kidney impairment; stop if oliguria and azotaemia worsen", "Higher ototoxicity risk in severe kidney failure: give slowly"],
-        "hepatic": ["Cirrhosis with ascites: start low in hospital; sudden fluid shifts can trigger encephalopathy"],
-        "pregnancy": ["No proven fetal harm but can reduce placental perfusion; use only when needed"],
-        "lactation": ["Passes into milk and may suppress milk supply"],
-        "moa": "Blocks the Na-K-2Cl cotransporter in the thick ascending loop of Henle, causing a large sodium, chloride and water diuresis with potassium, magnesium and calcium loss.",
+        "renal": [
+            "Higher doses are needed in kidney impairment. Stop it if oliguria and azotaemia worsen.",
+            "The risk of hearing damage is higher in severe kidney failure, so give it slowly.",
+        ],
+        "hepatic": [
+            "In cirrhosis with ascites start low and in hospital, because sudden fluid shifts can bring on encephalopathy.",
+        ],
+        "pregnancy": [
+            "It has no proven fetal harm but can reduce blood flow to the placenta, so use it only when needed.",
+        ],
+        "lactation": [
+            "It passes into milk and may suppress the milk supply.",
+        ],
+        "moa": "It blocks the Na-K-2Cl cotransporter in the thick ascending loop of Henle. Large amounts of sodium, chloride and water are lost, along with potassium, magnesium and calcium.",
         "adverse": {
-            "common": ["Fluid and electrolytes: hypokalaemia, hyponatraemia, hypomagnesaemia, dehydration", "Cardiovascular: postural hypotension", "Metabolic: hyperuricaemia, hyperglycaemia", "Dizziness, headache"],
-            "serious": ["Ototoxicity: tinnitus and deafness with fast IV doses or kidney failure", "Severe hypovolaemia and acute kidney injury", "Pancreatitis, interstitial nephritis", "Stevens-Johnson syndrome and other severe skin reactions", "Agranulocytosis and other blood dyscrasias"],
+            "common": [
+                "Hypokalaemia, hyponatraemia, hypomagnesaemia and dehydration are common.",
+                "Blood pressure may fall on standing.",
+                "Uric acid and glucose may rise.",
+                "Dizziness and headache may occur.",
+            ],
+            "serious": [
+                "Fast IV doses or kidney failure can lead to tinnitus and deafness.",
+                "Severe hypovolaemia and acute kidney injury can occur.",
+                "Pancreatitis and interstitial nephritis can occur.",
+                "Stevens-Johnson syndrome and other severe skin reactions can occur.",
+                "Agranulocytosis and other blood dyscrasias can occur.",
+            ],
         },
-        "interactions": ["Aminoglycosides, cisplatin, vancomycin: more ototoxicity and nephrotoxicity", "Lithium: toxicity from reduced clearance", "NSAIDs: weaker diuresis and kidney injury", "Digoxin: hypokalaemia raises toxicity", "ACE inhibitors and ARBs: first-dose hypotension and kidney injury", "Phenytoin reduces its effect"],
-        "contra": ["Anuria", "Hypersensitivity to furosemide"],
-        "cautions": ["Sulfonamide allergy", "Hypovolaemia; after SAH keep the patient euvolaemic", "Gout, diabetes, prostatic obstruction", "Hepatic coma"],
+        "interactions": [
+            "Aminoglycosides, cisplatin and vancomycin add to damage to hearing and the kidneys.",
+            "It reduces lithium clearance and can cause lithium toxicity.",
+            "NSAIDs weaken the diuresis and can injure the kidney.",
+            "Hypokalaemia makes digoxin more toxic.",
+            "ACE inhibitors and ARBs can cause hypotension with the first dose, and kidney injury.",
+            "Phenytoin reduces its effect.",
+        ],
+        "contra": [
+            "Do not give it in anuria.",
+            "Do not give it after hypersensitivity to furosemide.",
+        ],
+        "cautions": [
+            "Take care in sulfonamide allergy.",
+            "Correct hypovolaemia. After SAH keep the patient euvolaemic.",
+            "Take care in gout, diabetes and prostatic obstruction.",
+            "Take care in hepatic coma.",
+        ],
         "boxed": [],
-        "admin": ["IV over 1 to 2 minutes; infusions no faster than 4 mg/min", "Precipitates in acidic fluids: dilute in sodium chloride 0.9% or Hartmann's", "Do not mix with labetalol, ciprofloxacin or milrinone", "Morning dosing for oral use to avoid night-time diuresis"],
-        "monitor": ["Urine output, fluid balance and weight", "Sodium, potassium, magnesium and creatinine daily in hospital", "Blood pressure, including postural", "Hearing with high doses"],
+        "admin": [
+            "Give it IV over 1 to 2 minutes, or infuse it no faster than 4 mg/min.",
+            "It precipitates in acidic fluids, so dilute it in sodium chloride 0.9% or Hartmann's.",
+            "Do not mix it with labetalol, ciprofloxacin or milrinone.",
+            "Give oral doses in the morning, so that diuresis does not disturb the night.",
+        ],
+        "monitor": [
+            "Follow urine output, fluid balance and weight.",
+            "Check sodium, potassium, magnesium and creatinine every day in hospital.",
+            "Check blood pressure lying and standing.",
+            "Ask about hearing with high doses.",
+        ],
         "refs": ["el_furo_iv", "el_furo_oral", "el_ukka_k", "hypona", "aha_sah", "ismp_lasa", "pi"],
         "check": ["Use in raised ICP is not supported by the guidelines cited; any such use is local practice"],
     },
 
     "insulin-regular": {
-        "summary": "Short-acting human insulin given IV by infusion in ICU hyperglycaemia and DKA, SC before meals, and IV with glucose for hyperkalaemia. In the neuro ICU, aim for 140 to 180 mg/dL and avoid hypoglycaemia.",
+        "summary": "Regular insulin is short-acting human insulin. It is infused IV for high glucose in the ICU and for DKA, given SC before meals, and given IV with glucose for hyperkalaemia. In the neuro ICU aim for 140 to 180 mg/dL and avoid hypoglycaemia.",
         "adult": [
             {"for": "ICU hyperglycaemia (including stroke, TBI, SAH)", "routes": [
                 {"route": "IV infusion (1 unit/mL in sodium chloride 0.9%)", "lines": ["Start for persistent glucose of 180 mg/dL (10 mmol/L) or more", "Target 140 to 180 mg/dL (7.8 to 10 mmol/L) using a validated protocol", "Avoid targets below 110 mg/dL (NICE-SUGAR harm)"]},
@@ -841,27 +1370,66 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["Less insulin is cleared; lower doses and closer glucose checks"],
-        "hepatic": ["Less gluconeogenesis and insulin clearance; higher hypoglycaemia risk"],
-        "pregnancy": ["Insulin is the preferred glucose-lowering treatment in pregnancy"],
-        "lactation": ["Compatible; needs often fall after delivery"],
-        "moa": "Binds insulin receptors to move glucose and potassium into cells, stop hepatic glucose output and suppress lipolysis and ketone formation.",
+        "renal": [
+            "Less insulin is cleared, so use lower doses and check glucose more often.",
+        ],
+        "hepatic": [
+            "The liver makes less glucose and clears less insulin, so hypoglycaemia is more likely.",
+        ],
+        "pregnancy": [
+            "Insulin is the preferred glucose-lowering treatment in pregnancy.",
+        ],
+        "lactation": [
+            "It is compatible with breastfeeding. The dose needed often falls after delivery.",
+        ],
+        "moa": "It binds insulin receptors, which moves glucose and potassium into cells, stops the liver releasing glucose, and suppresses lipolysis and ketone formation.",
         "adverse": {
-            "common": ["Metabolic: hypoglycaemia, hypokalaemia", "Local: lipodystrophy and site reactions with SC use", "Weight gain, oedema"],
-            "serious": ["Severe hypoglycaemia with seizures, coma or brain injury", "Severe hypokalaemia with arrhythmia during IV therapy", "Anaphylaxis (rare)", "Cerebral oedema in children with DKA (linked to fluids and treatment)"],
+            "common": [
+                "Glucose and potassium may fall too low.",
+                "SC use can cause lipodystrophy and reactions at the site.",
+                "Weight gain and oedema may occur.",
+            ],
+            "serious": [
+                "Severe hypoglycaemia can cause seizures, coma or brain injury.",
+                "During IV therapy severe hypokalaemia can cause arrhythmia.",
+                "Anaphylaxis is rare.",
+                "Children with DKA can develop cerebral oedema, which is linked to fluids and treatment.",
+            ],
         },
-        "interactions": ["Corticosteroids, adrenaline, thiazides: raise glucose", "Beta blockers: mask hypoglycaemia", "Sulfonylureas, alcohol, quinolones: more hypoglycaemia", "Dextrose-containing feeds: stopping feeds on an infusion causes hypoglycaemia"],
-        "contra": ["Hypoglycaemia", "Hypersensitivity to the product"],
-        "cautions": ["Kidney or liver impairment", "Enteral or parenteral feeds interrupted", "Brain-injured patients tolerate hypoglycaemia poorly"],
+        "interactions": [
+            "Corticosteroids, adrenaline and thiazides raise glucose.",
+            "Beta blockers mask hypoglycaemia.",
+            "Sulfonylureas, alcohol and quinolones add to hypoglycaemia.",
+            "If feeds or dextrose stop while the infusion runs, glucose falls.",
+        ],
+        "contra": [
+            "Do not give it in hypoglycaemia.",
+            "Do not give it after hypersensitivity to the product.",
+        ],
+        "cautions": [
+            "Take care in kidney or liver impairment.",
+            "Take care when enteral or parenteral feeds are interrupted.",
+            "Brain-injured patients tolerate hypoglycaemia poorly.",
+        ],
         "boxed": [],
-        "admin": ["Prescribe in units, never mL; write units in full", "India sells U-40 and U-100 vials: match the syringe to the strength", "Prime IV tubing with the infusion to saturate binding", "SC 30 minutes before meals"],
-        "monitor": ["Capillary glucose hourly on IV infusion, every 2 hours when stable", "Potassium every 2 to 4 hours in DKA and on infusion", "Ketones and venous gas in DKA", "Feeds and steroid timing"],
+        "admin": [
+            "Prescribe it in units, never in mL, and write the word units in full.",
+            "India sells U-40 and U-100 vials, so match the syringe to the strength.",
+            "Prime the IV tubing with the infusion, because insulin binds to it.",
+            "Give SC doses 30 minutes before meals.",
+        ],
+        "monitor": [
+            "On an IV infusion check capillary glucose every hour, and every 2 hours when stable.",
+            "In DKA and on an infusion check potassium every 2 to 4 hours.",
+            "In DKA check ketones and venous gas.",
+            "Note the timing of feeds and steroids.",
+        ],
         "refs": ["el_humulin", "el_ada_hosp", "el_nicesugar", "d05_hhs2024", "d05_ispad2022", "el_ukka_k", "el_stonge_ccb", "ismp_high", "pi"],
         "check": ["Hourly then 2-hourly glucose checks are protocol practice, not label text"],
     },
 
     "glucose-iv": {
-        "summary": "Concentrated IV glucose to treat hypoglycaemia and to accompany insulin for hyperkalaemia. In brain injury, use isotonic maintenance fluids and give concentrated glucose only to treat proven low glucose, after thiamine in at-risk patients.",
+        "summary": "Concentrated IV glucose treats hypoglycaemia and accompanies insulin in hyperkalaemia. In brain injury use isotonic maintenance fluids. Give concentrated glucose only for a proven low glucose, and give thiamine first to patients at risk.",
         "adult": [
             {"for": "Hypoglycaemia (glucose below 70 mg/dL, 3.9 mmol/L)", "routes": [
                 {"route": "IV (50%, 25% or 10%)", "lines": ["10 to 25 g IV: 20 to 50 mL of 50%, or 100 to 250 mL of 10%", "Recheck in 15 minutes and repeat if still low", "Follow with 5 to 10% glucose infusion if the cause persists"]},
@@ -879,27 +1447,62 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change; watch fluid and sodium"],
-        "hepatic": ["Liver failure causes hypoglycaemia; may need continuous glucose"],
-        "pregnancy": ["Safe when needed; maternal hyperglycaemia at delivery causes neonatal hypoglycaemia"],
+        "renal": [
+            "No dose change is needed. Watch fluid and sodium.",
+        ],
+        "hepatic": [
+            "Liver failure causes hypoglycaemia, so continuous glucose may be needed.",
+        ],
+        "pregnancy": [
+            "It is safe when needed. High glucose in the mother at delivery causes hypoglycaemia in the newborn.",
+        ],
         "lactation": ["It is compatible with breastfeeding"],
-        "moa": "Supplies glucose directly, the main fuel for the brain, restoring blood glucose within minutes. With insulin it drives potassium into cells while preventing hypoglycaemia.",
+        "moa": "It supplies glucose directly, which is the main fuel for the brain, and restores blood glucose within minutes. With insulin it drives potassium into cells while preventing hypoglycaemia.",
         "adverse": {
-            "common": ["Metabolic: hyperglycaemia, glycosuria", "Local: phlebitis and pain with 50%", "Electrolytes: hypokalaemia, hypophosphataemia"],
-            "serious": ["Hyponatraemia and cerebral oedema from glucose-containing hypotonic fluids", "Extravasation injury with concentrated solutions", "Wernicke encephalopathy if given before thiamine in deficient patients", "Hyperosmolar state and refeeding syndrome"],
+            "common": [
+                "Glucose rises and appears in the urine.",
+                "The 50% solution can cause phlebitis and pain.",
+                "Potassium and phosphate may fall.",
+            ],
+            "serious": [
+                "Hypotonic fluids that contain glucose can cause hyponatraemia and cerebral oedema.",
+                "Concentrated solutions damage tissue if they leak outside the vein.",
+                "Given before thiamine in a deficient patient, it can cause Wernicke encephalopathy.",
+                "A hyperosmolar state and refeeding syndrome can occur.",
+            ],
         },
-        "interactions": ["Insulin and sulfonylureas: treated hypoglycaemia may recur", "Corticosteroids: worsen hyperglycaemia", "Blood products: do not give through the same line (haemolysis, clumping)"],
-        "contra": ["Intracranial or intraspinal haemorrhage (50% label), unless treating hypoglycaemia", "Severe dehydration", "Alcohol withdrawal without thiamine first"],
-        "cautions": ["Raised ICP and cerebral oedema: avoid as maintenance fluid", "Diabetes and stress hyperglycaemia", "Refeeding risk: start slowly with thiamine"],
+        "interactions": [
+            "After insulin or a sulfonylurea, treated hypoglycaemia may return.",
+            "Corticosteroids worsen hyperglycaemia.",
+            "Do not give blood products through the same line, because the cells haemolyse and clump.",
+        ],
+        "contra": [
+            "The 50% label excludes intracranial or intraspinal haemorrhage, unless you are treating hypoglycaemia.",
+            "Do not give it in severe dehydration.",
+            "In alcohol withdrawal do not give it before thiamine.",
+        ],
+        "cautions": [
+            "In raised ICP and cerebral oedema avoid it as a maintenance fluid.",
+            "Take care in diabetes and stress hyperglycaemia.",
+            "When refeeding is a risk, start slowly and give thiamine.",
+        ],
         "boxed": [],
-        "admin": ["Give 50% into a large or central vein; maximum 0.5 g/kg/h", "Thiamine 100 mg IV before glucose in malnourished or alcohol-dependent patients", "Check the strength before giving (10%, 25%, 50%)"],
-        "monitor": ["Capillary glucose 15 minutes after treatment, then hourly until stable", "Sodium, potassium and phosphate on infusions", "Infusion site"],
+        "admin": [
+            "Give 50% into a large or central vein, at no more than 0.5 g/kg/h.",
+            "Give thiamine 100 mg IV before glucose to malnourished or alcohol-dependent patients.",
+            "Check the strength before giving it (10%, 25% or 50%).",
+        ],
+        "monitor": [
+            "Check capillary glucose 15 minutes after treatment, then every hour until stable.",
+            "During infusions check sodium, potassium and phosphate.",
+            "Look at the infusion site.",
+        ],
         "refs": ["el_d50", "el_ada_hosp", "el_ukka_k", "d05_hhs2024", "ismp_high", "pi"],
         "check": ["Paediatric 2 mL/kg of 10% glucose is standard resuscitation teaching, not a label dose", "Thiamine 100 mg before glucose is general teaching; dosing differs by protocol"],
     },
 
     "albumin": {
-        "summary": "Plasma-derived colloid (4 to 5% and 20 to 25%) used for hypovolaemia in selected patients, large-volume paracentesis and hypoalbuminaemia with oedema. Avoid for resuscitation in traumatic brain injury (higher mortality in SAFE-TBI).",
+        "summary": "Human albumin is a colloid made from plasma. It is used for hypovolaemia in selected patients, large-volume paracentesis, and low albumin with oedema. Avoid it for resuscitation in traumatic brain injury, where mortality was higher in SAFE-TBI.",
         "adult": [
             {"for": "Hypovolaemia (not TBI)", "routes": [
                 {"route": "IV, 20 to 25%", "lines": ["100 to 200 mL (25 to 50 g), repeated after 15 to 30 minutes if needed"]},
@@ -921,27 +1524,64 @@ DETAIL = {
             ]},
         ],
         "paeds_note": "",
-        "renal": ["No dose change; watch for fluid overload"],
-        "hepatic": ["No dose change; main uses in cirrhosis follow hepatology guidance"],
-        "pregnancy": ["No data; use when clearly needed"],
-        "lactation": ["No data; a normal plasma protein"],
-        "moa": "Raises plasma oncotic pressure and holds fluid in the circulation. The 20 to 25% solution draws in about 3 to 4 times its own volume from tissue fluid.",
+        "renal": [
+            "No dose change is needed. Watch for fluid overload.",
+        ],
+        "hepatic": [
+            "No dose change is needed. Its main uses in cirrhosis follow hepatology guidance.",
+        ],
+        "pregnancy": [
+            "There are no data, so use it when it is clearly needed.",
+        ],
+        "lactation": [
+            "There are no data. It is a normal plasma protein.",
+        ],
+        "moa": "It raises plasma oncotic pressure and holds fluid in the circulation. The 20 to 25% solution draws in about 3 to 4 times its own volume from tissue fluid.",
         "adverse": {
-            "common": ["Fever, chills, flushing", "Nausea", "Urticaria"],
-            "serious": ["Fluid overload and pulmonary oedema", "Anaphylaxis", "Haemolysis if diluted with sterile water", "Higher mortality when used for resuscitation in TBI"],
+            "common": [
+                "Fever, chills and flushing may occur.",
+                "Nausea may occur.",
+                "Urticaria may appear.",
+            ],
+            "serious": [
+                "Fluid overload and pulmonary oedema can occur.",
+                "Anaphylaxis can occur.",
+                "Diluting it with sterile water causes haemolysis.",
+                "Mortality was higher when it was used for resuscitation in TBI.",
+            ],
         },
-        "interactions": ["Few drug interactions", "Highly protein-bound drugs: free fraction may fall when albumin rises"],
-        "contra": ["Hypersensitivity to albumin or its stabilisers", "Severe anaemia or heart failure with normal or high blood volume"],
-        "cautions": ["Traumatic brain injury: avoid for resuscitation", "Aneurysmal SAH: American Heart Association 2023 notes dose-related cardiac complications", "Heart failure, pulmonary oedema", "Plasma-derived product"],
+        "interactions": [
+            "It has few drug interactions.",
+            "When albumin rises, less of a highly protein-bound drug is free.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to albumin or its stabilisers.",
+            "Do not give it in severe anaemia, or in heart failure with a normal or high blood volume.",
+        ],
+        "cautions": [
+            "Avoid it for resuscitation in traumatic brain injury.",
+            "In aneurysmal SAH the American Heart Association 2023 guideline notes cardiac complications that depend on the dose.",
+            "Take care in heart failure and pulmonary oedema.",
+            "It is made from plasma, so it may transmit infection.",
+        ],
         "boxed": [],
-        "admin": ["Never dilute 20 to 25% with sterile water (fatal haemolysis); use sodium chloride 0.9% or glucose 5%", "20 to 25% no faster than 1 mL/min in normovolaemic patients", "Use within 4 hours of opening", "India mainly stocks 20% (100 mL = 20 g) and 5%; costly, so reserve for evidence-based uses"],
-        "monitor": ["Blood pressure, heart rate and signs of fluid overload", "Haemoglobin (dilution)", "Serum albumin when used for hypoalbuminaemia"],
+        "admin": [
+            "Never dilute the 20 to 25% solution with sterile water, which causes fatal haemolysis. Use sodium chloride 0.9% or glucose 5%.",
+            "In a patient with normal blood volume give the 20 to 25% solution no faster than 1 mL/min.",
+            "Use it within 4 hours of opening.",
+            "India mainly stocks 20% (100 mL = 20 g) and 5%. It is costly, so keep it for uses with evidence.",
+        ],
+        "monitor": [
+            "Check blood pressure and heart rate, and look for fluid overload.",
+            "Check haemoglobin, which falls by dilution.",
+            "Check serum albumin when you are treating a low albumin.",
+        ],
         "refs": ["el_flexbumin", "el_alb5", "el_safe_tbi", "aha_sah", "pi"],
         "check": ["The 6 to 8 g per litre paracentesis range is from hepatology practice; the 5% label gives 8 g per litre"],
     },
 
     "cabergoline": {
-        "summary": "Long-acting ergot-derived dopamine agonist, first-line treatment for most prolactinomas, including macroadenomas with visual loss. Also used to stop lactation and as adjunct therapy in acromegaly.",
+        "summary": "Cabergoline is a long-acting ergot dopamine agonist. It is the first-line treatment for most prolactinomas, including macroadenomas with visual loss. It also stops lactation and is added to other treatment in acromegaly.",
         "adult": [
             {"for": "Hyperprolactinaemia and prolactinoma", "routes": [
                 {"route": "Oral", "lines": ["0.25 to 0.5 mg once or twice a week", "Increase by 0.25 to 0.5 mg a week every 4 weeks by prolactin", "Usual 1 mg a week; up to 2 mg a week (higher in resistant tumours)", "Consider tapering after 2 years with normal prolactin and no visible tumour"]},
@@ -953,26 +1593,67 @@ DETAIL = {
         "paeds": [],
         "paeds_note": "Safety in children is not established in the labels. Used in adolescents with prolactinoma by paediatric endocrinologists.",
         "renal": ["No dose change is needed"],
-        "hepatic": ["Use lower doses in severe liver impairment (Child-Pugh C); UK SmPC lists hepatic insufficiency as a contraindication"],
-        "pregnancy": ["Stop when pregnancy is confirmed unless a macroadenoma needs ongoing control; UK advises stopping a month before planned conception"],
-        "lactation": ["Suppresses lactation; women who wish to breastfeed should not take it"],
-        "moa": "Stimulates D2 receptors on pituitary lactotrophs, suppressing prolactin secretion and shrinking prolactinomas. Its long half-life allows weekly dosing.",
+        "hepatic": [
+            "Use lower doses in severe liver impairment (Child-Pugh C). The UK label lists hepatic insufficiency as a contraindication.",
+        ],
+        "pregnancy": [
+            "Stop it when pregnancy is confirmed, unless a macroadenoma still needs control. The UK advice is to stop a month before planned conception.",
+        ],
+        "lactation": [
+            "It suppresses lactation, so women who wish to breastfeed should not take it.",
+        ],
+        "moa": "It stimulates D2 receptors on the pituitary cells that make prolactin, which lowers prolactin and shrinks prolactinomas. Its long half-life allows weekly dosing.",
         "adverse": {
-            "common": ["Gastrointestinal: nausea, constipation, abdominal pain", "Neurological: headache, dizziness, fatigue", "Cardiovascular: postural hypotension", "Mood change, depression"],
-            "serious": ["Cardiac valve fibrosis (mainly at Parkinson's disease doses)", "Pulmonary, pleural, pericardial or retroperitoneal fibrosis", "Impulse control disorders (gambling, hypersexuality)", "CSF rhinorrhoea after shrinkage of invasive macroadenomas", "Sudden sleep onset"],
+            "common": [
+                "Nausea, constipation and abdominal pain are common.",
+                "Headache, dizziness and tiredness may occur.",
+                "Blood pressure may fall on standing.",
+                "Mood may change, and depression may occur.",
+            ],
+            "serious": [
+                "Heart valves can become fibrosed, mainly at the doses used in Parkinson's disease.",
+                "Lung, pleural, pericardial or retroperitoneal fibrosis can occur.",
+                "Impulse control disorders such as gambling or hypersexuality can occur.",
+                "When an invasive macroadenoma shrinks, CSF can leak from the nose.",
+                "Sleep can come on suddenly.",
+            ],
         },
-        "interactions": ["Dopamine antagonists (antipsychotics, metoclopramide): reduce effect", "Macrolides and other CYP3A4 inhibitors: higher levels", "Other ergot alkaloids: avoid", "Antihypertensives: more postural hypotension"],
-        "contra": ["Hypersensitivity to ergot derivatives", "Cardiac valvulopathy on echocardiography (long-term use)", "History of fibrotic disorders", "Uncontrolled hypertension or pre-eclampsia", "Puerperal psychosis history"],
-        "cautions": ["Raynaud's, peptic ulcer, psychiatric history", "Invasive macroadenoma: warn about clear nasal drip", "Warn about impulse control symptoms"],
+        "interactions": [
+            "Antipsychotics, metoclopramide and other dopamine antagonists reduce its effect.",
+            "Macrolides and other CYP3A4 inhibitors raise its level.",
+            "Avoid other ergot alkaloids.",
+            "Antihypertensives add to the fall in blood pressure on standing.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to ergot derivatives.",
+            "Do not give it long term when echocardiography shows valve disease.",
+            "Do not give it after fibrotic disorders.",
+            "Do not give it in uncontrolled hypertension or pre-eclampsia.",
+            "Do not give it after puerperal psychosis.",
+        ],
+        "cautions": [
+            "Take care in Raynaud's phenomenon, peptic ulcer and psychiatric history.",
+            "In invasive macroadenoma warn the patient about a clear nasal drip.",
+            "Warn about symptoms of poor impulse control.",
+        ],
         "boxed": [],
-        "admin": ["With food to reduce nausea; start at bedtime", "Dose is weekly, not daily: Indian brands (for example Cabgolin) come as 0.25 and 0.5 mg tablets", "Echocardiogram at baseline and periodically on long-term treatment"],
-        "monitor": ["Prolactin 1 month after each dose change", "MRI at about 3 months for macroadenomas; visual fields if chiasm involved", "Echocardiogram every 1 to 2 years on prolonged treatment", "Mood and impulse control"],
+        "admin": [
+            "Give it with food to reduce nausea, and start at bedtime.",
+            "The dose is weekly, not daily. Indian brands (for example Cabgolin) come as 0.25 and 0.5 mg tablets.",
+            "On long-term treatment do an echocardiogram at baseline and periodically.",
+        ],
+        "monitor": [
+            "Check prolactin 1 month after each dose change.",
+            "For macroadenomas do an MRI at about 3 months. Check visual fields if the chiasm is involved.",
+            "On prolonged treatment do an echocardiogram every 1 to 2 years.",
+            "Ask about mood and impulse control.",
+        ],
         "refs": ["ne_dostinex_pi", "ne_dostinex_smpc", "ne_melmed2011", "ne_hermann2025", "pi"],
         "check": ["Echocardiography interval varies between guidelines; confirm with local endocrine practice"],
     },
 
     "bromocriptine": {
-        "summary": "Short-acting ergot dopamine agonist used for hyperprolactinaemia (especially when pregnancy is planned), acromegaly and Parkinson's disease. Also used off-label for neuroleptic malignant syndrome.",
+        "summary": "Bromocriptine is a short-acting ergot dopamine agonist. It treats high prolactin, especially when pregnancy is planned, acromegaly and Parkinson's disease. It is also used off-label for neuroleptic malignant syndrome.",
         "adult": [
             {"for": "Hyperprolactinaemia", "routes": [
                 {"route": "Oral", "lines": ["1.25 to 2.5 mg at bedtime with food", "Increase by 2.5 mg every 2 to 7 days as tolerated", "Usual 2.5 to 15 mg daily in divided doses"]},
@@ -991,26 +1672,67 @@ DETAIL = {
         ],
         "paeds_note": "",
         "renal": ["No dose change is needed"],
-        "hepatic": ["Mainly liver-metabolised: use lower doses in liver impairment"],
-        "pregnancy": ["Most pregnancy data of the dopamine agonists; usually stopped once pregnancy is confirmed", "Restart if a macroprolactinoma enlarges symptomatically in pregnancy"],
-        "lactation": ["Suppresses lactation; avoid if breastfeeding (not used for routine postpartum suppression)"],
-        "moa": "Stimulates D2 receptors, lowering prolactin and paradoxically lowering growth hormone in acromegaly. In NMS it restores dopamine tone in the hypothalamus and basal ganglia.",
+        "hepatic": [
+            "The liver metabolises most of it, so use lower doses in liver impairment.",
+        ],
+        "pregnancy": [
+            "Of the dopamine agonists it has the most pregnancy data. It is usually stopped once pregnancy is confirmed.",
+            "Restart it if a macroprolactinoma grows and causes symptoms in pregnancy.",
+        ],
+        "lactation": [
+            "It suppresses lactation, so avoid it during breastfeeding. It is not used routinely to stop milk after birth.",
+        ],
+        "moa": "It stimulates D2 receptors, which lowers prolactin and, in acromegaly, also growth hormone. In neuroleptic malignant syndrome it restores dopamine tone in the hypothalamus and basal ganglia.",
         "adverse": {
-            "common": ["Gastrointestinal: nausea, vomiting, constipation", "Neurological: headache, dizziness, drowsiness", "Cardiovascular: postural hypotension, especially with the first dose", "Nasal congestion"],
-            "serious": ["Hypertension, stroke, seizures and MI in the postpartum period", "Psychosis, hallucinations and confusion", "Pleuropulmonary and retroperitoneal fibrosis with long use", "Impulse control disorders", "CSF rhinorrhoea with large tumours"],
+            "common": [
+                "Nausea, vomiting and constipation are common.",
+                "Headache, dizziness and drowsiness may occur.",
+                "Blood pressure may fall on standing, especially with the first dose.",
+                "The nose may be blocked.",
+            ],
+            "serious": [
+                "After childbirth hypertension, stroke, seizures and MI can occur.",
+                "Psychosis, hallucinations and confusion can occur.",
+                "Long use can cause pleuropulmonary and retroperitoneal fibrosis.",
+                "Impulse control disorders can occur.",
+                "With large tumours CSF can leak from the nose.",
+            ],
         },
-        "interactions": ["Antipsychotics and metoclopramide: reduce effect", "Macrolides and CYP3A4 inhibitors: raise levels", "Other ergot alkaloids and triptans: vasospasm", "Alcohol: poorer tolerance"],
-        "contra": ["Uncontrolled hypertension", "Hypersensitivity to ergot alkaloids", "Hypertensive disorders of pregnancy and postpartum period", "Severe psychotic disorders"],
-        "cautions": ["Cardiovascular disease, psychiatric history", "Peptic ulcer", "Visual field checks through pregnancy in macroadenoma"],
+        "interactions": [
+            "Antipsychotics and metoclopramide reduce its effect.",
+            "Macrolides and CYP3A4 inhibitors raise its level.",
+            "Other ergot alkaloids and triptans can cause vasospasm with it.",
+            "Alcohol makes it harder to tolerate.",
+        ],
+        "contra": [
+            "Do not give it in uncontrolled hypertension.",
+            "Do not give it after hypersensitivity to ergot alkaloids.",
+            "Do not give it in hypertensive disorders of pregnancy or after childbirth.",
+            "Do not give it in severe psychotic disorders.",
+        ],
+        "cautions": [
+            "Take care in cardiovascular disease and with a psychiatric history.",
+            "Take care in peptic ulcer.",
+            "In macroadenoma check visual fields through pregnancy.",
+        ],
         "boxed": [],
-        "admin": ["Always with food; start at bedtime", "Increase slowly to limit nausea and dizziness", "Patients resistant or intolerant should usually switch to cabergoline"],
-        "monitor": ["Prolactin or IGF-1 and GH after dose changes", "Blood pressure, including postural", "Visual fields and MRI in macroadenoma", "Mental state"],
+        "admin": [
+            "Always give it with food, and start at bedtime.",
+            "Increase it slowly to limit nausea and dizziness.",
+            "Patients who do not respond to it or cannot tolerate it should usually switch to cabergoline.",
+        ],
+        "monitor": [
+            "After dose changes check prolactin, or IGF-1 and GH.",
+            "Check blood pressure, including on standing.",
+            "In macroadenoma check visual fields and MRI.",
+            "Follow mental state.",
+        ],
         "refs": ["p3_strawn2007", "ne_parlodel_pi", "ne_melmed2011", "ne_katznelson2014", "pi"],
         "check": ["NMS dosing is off-label and based on case series and a published treatment table", "Confirm the 11 to 15 year paediatric range against the current Parlodel label"],
     },
 
     "octreotide": {
-        "summary": "Somatostatin analogue used in acromegaly (after non-curative surgery), TSH-secreting adenomas and neuroendocrine tumours. In ICU it is used for variceal bleeding and sulfonylurea-induced hypoglycaemia.",
+        "summary": "Octreotide is a somatostatin analogue for acromegaly that surgery did not cure, TSH-secreting adenomas and neuroendocrine tumours. In ICU it treats variceal bleeding and hypoglycaemia caused by a sulfonylurea.",
         "adult": [
             {"for": "Acromegaly", "routes": [
                 {"route": "SC (short-acting)", "lines": ["50 micrograms three times daily, titrated to GH and IGF-1", "Most need 100 to 200 micrograms three times daily; maximum 500 micrograms three times daily"]},
@@ -1028,27 +1750,66 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Safety and efficacy in children are not established. Specialist use only (for example congenital hyperinsulinism, chylothorax).",
-        "renal": ["Dialysis-dependent kidney failure: start LAR at 10 mg every 4 weeks"],
-        "hepatic": ["Cirrhosis: start LAR at 10 mg every 4 weeks"],
-        "pregnancy": ["Limited data; stop if pregnancy occurs unless clearly needed"],
+        "renal": [
+            "In kidney failure on dialysis start LAR at 10 mg every 4 weeks.",
+        ],
+        "hepatic": [
+            "In cirrhosis start LAR at 10 mg every 4 weeks.",
+        ],
+        "pregnancy": [
+            "Data are limited. Stop it if pregnancy occurs unless it is clearly needed.",
+        ],
         "lactation": ["This is not known, so avoid breastfeeding"],
-        "moa": "Binds somatostatin receptors (mainly SSTR2 and SSTR5) to inhibit growth hormone, TSH, insulin, glucagon and gut hormone secretion. It also reduces splanchnic blood flow and portal pressure.",
+        "moa": "It binds somatostatin receptors, mainly SSTR2 and SSTR5, and inhibits growth hormone, TSH, insulin, glucagon and gut hormones. It also reduces splanchnic blood flow and portal pressure.",
         "adverse": {
-            "common": ["Gastrointestinal: diarrhoea, abdominal pain, nausea, flatulence, fat malabsorption", "Metabolic: hyper- or hypoglycaemia", "Local: pain at injection site", "Headache"],
-            "serious": ["Gallstones and biliary sludge with long-term use", "Bradycardia and conduction disturbance", "Hypothyroidism", "Pancreatitis", "Vitamin B12 deficiency with long use"],
+            "common": [
+                "Diarrhoea, abdominal pain, nausea, wind and poor fat absorption may occur.",
+                "Blood glucose may rise or fall.",
+                "The injection site may hurt.",
+                "Headache may occur.",
+            ],
+            "serious": [
+                "Long-term use can cause gallstones and biliary sludge.",
+                "Bradycardia and conduction disturbance can occur.",
+                "Hypothyroidism can occur.",
+                "Pancreatitis can occur.",
+                "Long use can cause vitamin B12 deficiency.",
+            ],
         },
-        "interactions": ["Ciclosporin: absorption falls, levels drop", "Insulin and oral hypoglycaemics: dose changes needed", "Beta blockers and calcium channel blockers: added bradycardia", "Bromocriptine: levels rise"],
-        "contra": ["Hypersensitivity to octreotide or excipients"],
-        "cautions": ["Gallbladder disease", "Diabetes", "Bradycardia or conduction disease", "Routine pre-operative use in acromegaly is not advised except in severe airway or cardiac disease"],
+        "interactions": [
+            "It reduces ciclosporin absorption, so levels drop.",
+            "Doses of insulin and oral hypoglycaemic drugs need changing.",
+            "Beta blockers and calcium channel blockers add to bradycardia.",
+            "It raises bromocriptine levels.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to octreotide or its excipients.",
+        ],
+        "cautions": [
+            "Take care in gallbladder disease.",
+            "Take care in diabetes.",
+            "Take care in bradycardia or conduction disease.",
+            "Routine use before surgery for acromegaly is not advised, except in severe airway or cardiac disease.",
+        ],
         "boxed": [],
-        "admin": ["SC: rotate sites; warm to room temperature", "LAR: reconstitute and give deep gluteal IM by trained staff; never IV or SC", "Short-acting ampoules (50 and 100 micrograms) and LAR are available in India", "Do not confuse Sandostatin with Sandimmune (ciclosporin)"],
-        "monitor": ["GH and IGF-1 at 3 months and after dose changes", "Glucose, thyroid function, heart rate", "Gallbladder ultrasound if symptoms", "Vitamin B12 periodically on long-term use"],
+        "admin": [
+            "For SC use rotate sites, and warm it to room temperature.",
+            "LAR is reconstituted and given by trained staff as a deep gluteal IM injection, never IV or SC.",
+            "Short-acting ampoules (50 and 100 micrograms) and LAR are available in India.",
+            "Do not confuse Sandostatin with Sandimmune (ciclosporin).",
+        ],
+        "monitor": [
+            "Check GH and IGF-1 at 3 months and after dose changes.",
+            "Check glucose, thyroid function and heart rate.",
+            "If there are symptoms do a gallbladder ultrasound.",
+            "On long-term use check vitamin B12 periodically.",
+        ],
         "refs": ["ne_sandostatin_lar_pi", "ne_sandostatin_lar_smpc", "ne_katznelson2014", "d05_baveno7", "ismp_lasa", "pi"],
         "check": ["Variceal bleeding dose (50 micrograms bolus then 50 micrograms/h) is standard practice; Baveno VII advises vasoactive drugs for 2 to 5 days without giving the dose", "Sulfonylurea-induced hypoglycaemia use (50 to 100 micrograms SC every 6 to 12 hours) is off-label teaching and is not listed above"],
     },
 
     "lanreotide": {
-        "summary": "Long-acting somatostatin analogue given by deep SC injection every 4 weeks for acromegaly, gastroenteropancreatic neuroendocrine tumours and carcinoid syndrome. Its effects and cautions mirror octreotide.",
+        "summary": "Lanreotide is a long-acting somatostatin analogue given by deep SC injection every 4 weeks. It treats acromegaly, gastroenteropancreatic neuroendocrine tumours and carcinoid syndrome. Its effects and cautions are those of octreotide.",
         "adult": [
             {"for": "Acromegaly", "routes": [
                 {"route": "Deep SC (depot)", "lines": ["90 mg every 4 weeks for 3 months", "Then 60, 90 or 120 mg every 4 weeks by GH and IGF-1", "Well controlled on 60 or 90 mg: 120 mg every 6 or 8 weeks may be used", "Moderate or severe kidney or liver impairment: start 60 mg"]},
@@ -1059,21 +1820,57 @@ DETAIL = {
         ],
         "paeds": [],
         "paeds_note": "Safety and efficacy in children are not established.",
-        "renal": ["Acromegaly: CrCl below 60 mL/min, start at 60 mg every 4 weeks", "Tumour indications: no change"],
-        "hepatic": ["Acromegaly: Child-Pugh B or C, start at 60 mg every 4 weeks"],
+        "renal": [
+            "In acromegaly with CrCl below 60 mL/min start at 60 mg every 4 weeks.",
+            "For tumours no change is needed.",
+        ],
+        "hepatic": [
+            "In acromegaly with Child-Pugh B or C start at 60 mg every 4 weeks.",
+        ],
         "pregnancy": ["Data are limited, so use it only if it is clearly needed"],
         "lactation": ["This is not known, so avoid breastfeeding"],
-        "moa": "Binds somatostatin receptors SSTR2 and SSTR5, suppressing GH, IGF-1 and gut hormone release, and slowing growth of neuroendocrine tumours.",
+        "moa": "It binds somatostatin receptors SSTR2 and SSTR5. This lowers GH, IGF-1 and gut hormone release, and slows the growth of neuroendocrine tumours.",
         "adverse": {
-            "common": ["Gastrointestinal: diarrhoea, abdominal pain, nausea, flatulence", "Injection-site pain and nodules", "Metabolic: hyper- or hypoglycaemia", "Headache"],
-            "serious": ["Gallstones and biliary complications", "Bradycardia", "Hypothyroidism", "Pancreatitis"],
+            "common": [
+                "Diarrhoea, abdominal pain, nausea and wind are common.",
+                "The injection site may hurt or form nodules.",
+                "Blood glucose may rise or fall.",
+                "Headache may occur.",
+            ],
+            "serious": [
+                "Gallstones and biliary complications can occur.",
+                "Bradycardia can occur.",
+                "Hypothyroidism can occur.",
+                "Pancreatitis can occur.",
+            ],
         },
-        "interactions": ["Ciclosporin: lower levels", "Insulin and oral hypoglycaemics: adjust doses", "Beta blockers and other bradycardic drugs: added bradycardia", "Bromocriptine: levels rise"],
-        "contra": ["Hypersensitivity to lanreotide or excipients"],
-        "cautions": ["Gallbladder disease", "Diabetes", "Bradycardia or heart disease"],
+        "interactions": [
+            "It lowers ciclosporin levels.",
+            "Adjust insulin and oral hypoglycaemic drugs.",
+            "Beta blockers and other drugs that slow the heart add to bradycardia.",
+            "It raises bromocriptine levels.",
+        ],
+        "contra": [
+            "Do not give it after hypersensitivity to lanreotide or its excipients.",
+        ],
+        "cautions": [
+            "Take care in gallbladder disease.",
+            "Take care in diabetes.",
+            "Take care in bradycardia or heart disease.",
+        ],
         "boxed": [],
-        "admin": ["Deep SC into the upper outer buttock, alternating sides", "Let the prefilled syringe reach room temperature for 30 minutes", "Do not reconstitute or dilute", "Availability in India is limited; check the local supplier"],
-        "monitor": ["GH and IGF-1 after 3 months and after dose changes", "Glucose and thyroid function", "Heart rate", "Gallbladder ultrasound if symptoms"],
+        "admin": [
+            "Inject it deep SC into the upper outer buttock, on alternate sides.",
+            "Let the prefilled syringe reach room temperature for 30 minutes.",
+            "Do not reconstitute or dilute it.",
+            "Its availability in India is limited, so check the local supplier.",
+        ],
+        "monitor": [
+            "Check GH and IGF-1 after 3 months and after dose changes.",
+            "Check glucose and thyroid function.",
+            "Check the heart rate.",
+            "If there are symptoms do a gallbladder ultrasound.",
+        ],
         "refs": ["ne_somatuline_pi", "ne_lanreotide_cipla_pi", "ne_katznelson2014", "pi"],
         "check": ["Indian availability of lanreotide should be confirmed locally"],
     },

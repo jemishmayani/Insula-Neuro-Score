@@ -1,5 +1,5 @@
 {
- "summary": "Hypertonic alkalinising agent used for sodium channel blocker (tricyclic) poisoning with wide QRS, urinary alkalinisation in salicylate poisoning, and selected severe metabolic acidosis or hyperkalaemic cardiac arrest. Not routine for hyperkalaemia or DKA.",
+ "summary": "Sodium bicarbonate is a hypertonic alkali. It treats poisoning with sodium channel blockers (tricyclics) when the QRS is wide, alkalinises urine in salicylate poisoning, and is used in selected severe metabolic acidosis or cardiac arrest from hyperkalaemia. It is not routine for hyperkalaemia or DKA.",
  "adult": [
   {
    "for": "Tricyclic or other sodium channel blocker poisoning with QRS above 120 ms, seizures or arrhythmia",
@@ -67,59 +67,59 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Large sodium load: use with care in kidney failure and fluid overload"
+  "It carries a large sodium load, so use it with care in kidney failure and fluid overload."
  ],
  "hepatic": [
-  "No dose change; watch sodium and fluid in cirrhosis with ascites"
+  "No dose change is needed. Watch sodium and fluid in cirrhosis with ascites."
  ],
  "pregnancy": [
-  "Use only when clearly needed"
+  "Use it only when it is clearly needed."
  ],
  "lactation": [
-  "No data; unlikely to affect the infant"
+  "There are no data. It is unlikely to affect the infant."
  ],
- "moa": "Supplies bicarbonate, which buffers hydrogen ions and raises pH. The sodium load and alkalosis reverse sodium channel blockade in tricyclic poisoning, and urine alkalinisation traps salicylate for excretion.",
+ "moa": "It supplies bicarbonate, which buffers hydrogen ions and raises pH. The sodium load and the alkalosis reverse sodium channel blockade in tricyclic poisoning. Alkaline urine traps salicylate, so more is excreted.",
  "adverse": {
   "common": [
-   "Electrolytes: hypokalaemia, hypernatraemia",
-   "Metabolic alkalosis: twitching, tetany",
-   "Local: phlebitis"
+   "Potassium falls and sodium rises.",
+   "Alkalosis can cause twitching and tetany.",
+   "Phlebitis may occur."
   ],
   "serious": [
-   "Fluid overload and pulmonary oedema",
-   "Hypocalcaemia and tetany",
-   "Extravasation: tissue necrosis",
-   "Paradoxical CSF acidosis and fall in ionised calcium; rapid hypertonic doses in neonates linked to intracranial bleeding"
+   "Fluid overload and pulmonary oedema can occur.",
+   "Low calcium can cause tetany.",
+   "Leakage outside the vein causes tissue necrosis.",
+   "CSF can become paradoxically acidic, and ionised calcium can fall. In neonates rapid hypertonic doses are linked to intracranial bleeding."
   ]
  },
  "interactions": [
-  "Calcium salts: precipitate in the same line",
-  "Catecholamines (adrenaline, noradrenaline, dobutamine): inactivated in the same line",
-  "Alkaline urine increases excretion of salicylate, phenobarbital and lithium",
-  "Alkaline urine slows excretion of amphetamines and quinidine"
+  "It precipitates with calcium salts in the same line.",
+  "It inactivates catecholamines (adrenaline, noradrenaline and dobutamine) in the same line.",
+  "Alkaline urine speeds the excretion of salicylate, phenobarbital and lithium.",
+  "Alkaline urine slows the excretion of amphetamines and quinidine."
  ],
  "contra": [
-  "Chloride loss from vomiting or gastric suction",
-  "Diuretic-induced hypochloraemic alkalosis"
+  "Do not give it when chloride is lost through vomiting or gastric suction.",
+  "Do not give it in hypochloraemic alkalosis from diuretics."
  ],
  "cautions": [
-  "Existing metabolic or respiratory alkalosis",
-  "Hypocalcaemia: alkalosis can trigger tetany; correct calcium",
-  "Heart failure, oedema, hypernatraemia",
-  "Ventilation must clear the extra CO2",
-  "Raised ICP: the sodium load may help but rapid alkalosis can worsen cerebral vasoconstriction"
+  "Take care in existing metabolic or respiratory alkalosis.",
+  "In hypocalcaemia the alkalosis can trigger tetany, so correct calcium.",
+  "Take care in heart failure, oedema and hypernatraemia.",
+  "Ventilation must clear the extra CO2.",
+  "In raised ICP the sodium load may help, but rapid alkalosis can worsen cerebral vasoconstriction."
  ],
  "boxed": [],
  "admin": [
-  "8.4% holds 1 mmol/mL; Indian 7.5% ampoules hold about 0.9 mmol/mL: check the strength",
-  "Large vein or central line; flush before and after other drugs",
-  "Not with calcium or catecholamines in the same line"
+  "The 8.4% solution holds 1 mmol/mL. Indian 7.5% ampoules hold about 0.9 mmol/mL, so check the strength.",
+  "Use a large vein or central line, and flush before and after other drugs.",
+  "Do not run it with calcium or catecholamines in the same line."
  ],
  "monitor": [
-  "Arterial or venous gas every 1 to 2 hours during boluses",
-  "Sodium, potassium and ionised calcium",
-  "ECG (QRS width) in poisoning",
-  "Urine pH in salicylate poisoning"
+  "During boluses check an arterial or venous gas every 1 to 2 hours.",
+  "Check sodium, potassium and ionised calcium.",
+  "In poisoning follow the QRS width on the ECG.",
+  "In salicylate poisoning check urine pH."
  ],
  "refs": [
   "el_bicarb",

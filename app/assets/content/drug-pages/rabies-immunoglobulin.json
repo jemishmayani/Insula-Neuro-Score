@@ -1,5 +1,5 @@
 {
- "summary": "Ready-made antibody put into and around the wound for category III bites, once, with the first vaccine dose. It protects during the week before the vaccine works. Not needed if the patient was fully vaccinated before.",
+ "summary": "Rabies immunoglobulin is ready-made antibody put into and around the wound for category III bites. It is given once, with the first vaccine dose. It protects during the week before the vaccine works. It is not needed if the patient was fully vaccinated before.",
  "adult": [
   {
    "for": "Category III exposure, not vaccinated before",
@@ -29,49 +29,49 @@
   }
  ],
  "renal": [
-  "No change"
+  "No change is needed."
  ],
  "hepatic": [
-  "No change"
+  "No change is needed."
  ],
  "pregnancy": [
-  "Give when needed"
+  "Give it when it is needed."
  ],
  "lactation": [
-  "Give when needed"
+  "Give it when it is needed."
  ],
- "moa": "Neutralises rabies virus in the wound before it enters nerve endings.",
+ "moa": "It neutralises rabies virus in the wound before the virus enters nerve endings.",
  "adverse": {
   "common": [
-   "Pain and swelling at the wound",
-   "Mild fever"
+   "The wound may hurt and swell.",
+   "A mild fever may occur."
   ],
   "serious": [
-   "Anaphylaxis (more with equine)",
-   "Serum sickness about a week later (equine)",
-   "Compartment syndrome if too much is forced into a finger or toe"
+   "Anaphylaxis can occur, more often with the equine form.",
+   "With the equine form serum sickness can occur about a week later.",
+   "If too much is forced into a finger or toe compartment syndrome can occur."
   ]
  },
  "interactions": [
-  "More than the calculated dose weakens the vaccine response",
-  "Live vaccines (measles, varicella): delay by about 3 to 4 months after HRIG"
+  "More than the calculated dose weakens the response to the vaccine.",
+  "After the human form (HRIG) delay live vaccines (measles, varicella) by about 3 to 4 months."
  ],
  "contra": [
-  "Previous full rabies vaccination",
-  "More than 7 days after the first vaccine dose"
+  "Do not give it after full rabies vaccination in the past.",
+  "Do not give it more than 7 days after the first vaccine dose."
  ],
  "cautions": [
-  "Horse allergy or past horse serum: use human product or monoclonal antibody"
+  "In horse allergy or after horse serum use the human product or a monoclonal antibody."
  ],
  "admin": [
-  "Put as much as possible into the wound; WHO no longer needs the rest given IM at a distance",
-  "Never into a blood vessel, and never in the vaccine's syringe or site",
-  "Have adrenaline ready; WHO does not advise skin testing before ERIG",
-  "If none is available, start the vaccine without delay"
+  "Put as much as possible into the wound. WHO no longer asks for the rest to be given IM at a distance.",
+  "Never put it into a blood vessel, and never use the vaccine's syringe or site.",
+  "Have adrenaline ready. WHO does not advise skin testing before the equine form (ERIG).",
+  "If none is available start the vaccine without delay."
  ],
  "monitor": [
-  "Watch for 30 to 60 minutes after ERIG",
-  "Finger and toe circulation"
+  "After the equine form (ERIG) watch for 30 to 60 minutes.",
+  "Check the circulation in the finger or toe."
  ],
  "refs": [
   "r8_who_rabies",

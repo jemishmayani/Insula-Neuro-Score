@@ -1,5 +1,5 @@
 {
- "summary": "Central alpha-2 agonist that lowers sympathetic outflow. The injection is licensed in the UK for hypertensive crisis; in ICU it is also used off-label for sedation and withdrawal.",
+ "summary": "Clonidine is a central alpha-2 agonist that lowers sympathetic outflow. In the UK the injection is licensed for hypertensive crisis. In the ICU it is also used off-label for sedation and withdrawal.",
  "adult": [
   {
    "for": "Hypertensive crisis (UK licence)",
@@ -28,59 +28,59 @@
  "paeds": [],
  "paeds_note": "The injection is contraindicated in children in the UK SmPC.",
  "renal": [
-  "Half-life up to 41 hours in severe impairment; adjust to response",
-  "Little removed by dialysis; no supplementary dose"
+  "Its half-life can reach 41 hours in severe impairment, so adjust the dose to the response.",
+  "Dialysis removes little of it, so no supplementary dose is needed."
  ],
  "hepatic": [
-  "No specific advice; abnormal liver tests and hepatitis are rare"
+  "There is no specific advice. Abnormal liver tests and hepatitis are rare."
  ],
  "pregnancy": [
-  "Limited data; may slow fetal heart rate",
-  "Use only if essential, with monitoring of mother and baby"
+  "Data are limited, and it may slow the fetal heart rate.",
+  "Use it only if essential, and monitor mother and baby."
  ],
  "lactation": [
-  "Passes into milk; not recommended while breastfeeding"
+  "It passes into milk and is not recommended while breastfeeding."
  ],
- "moa": "Stimulates alpha-2 receptors in the brainstem, cutting sympathetic outflow, heart rate and blood pressure. Rapid IV injection can briefly raise pressure through peripheral alpha stimulation.",
+ "moa": "It stimulates alpha-2 receptors in the brainstem, which cuts sympathetic outflow, heart rate and blood pressure. A rapid IV injection can briefly raise pressure by stimulating peripheral alpha receptors.",
  "adverse": {
   "common": [
-   "Nervous system: sedation, dizziness, headache",
-   "Cardiovascular: orthostatic hypotension",
-   "Dry mouth, constipation, nausea"
+   "Sedation, dizziness and headache are common.",
+   "Blood pressure may fall on standing.",
+   "Dry mouth, constipation and nausea may occur."
   ],
   "serious": [
-   "Bradycardia and AV block",
-   "Rebound hypertension if stopped suddenly after regular use",
-   "Depression, hallucinations (rare)"
+   "Bradycardia and AV block can occur.",
+   "Stopping it suddenly after regular use can cause rebound hypertension.",
+   "Depression and hallucinations are rare."
   ]
  },
  "interactions": [
-  "Beta blockers and digoxin: bradycardia and heart block",
-  "Beta blocker co-therapy: stop the beta blocker days before tapering clonidine",
-  "Tricyclics and alpha-blocking antipsychotics: weaker effect, orthostatic hypotension",
-  "Mirtazapine may abolish its effect",
-  "Alcohol and CNS depressants: more sedation"
+  "Beta blockers and digoxin add to bradycardia and heart block.",
+  "In a patient who also takes a beta blocker, stop the beta blocker days before tapering clonidine.",
+  "Tricyclics and antipsychotics that block alpha receptors weaken its effect and cause hypotension on standing.",
+  "Mirtazapine may abolish its effect.",
+  "Alcohol and CNS depressants add to the sedation."
  ],
  "contra": [
-  "Severe bradyarrhythmia from sick sinus syndrome or second or third degree AV block",
-  "Children (injection)",
-  "Hypersensitivity"
+  "Do not give it in severe bradyarrhythmia from sick sinus syndrome, or in second or third degree AV block.",
+  "Do not give the injection to children.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Cerebrovascular or coronary insufficiency: avoid sudden large falls",
-  "Depression, polyneuropathy, Raynaud's",
-  "Sedation and bradycardia can cloud neurological assessment"
+  "Avoid sudden large falls in pressure in cerebrovascular or coronary disease.",
+  "Take care in depression, polyneuropathy and Raynaud's.",
+  "Its sedation and bradycardia can cloud the neurological assessment."
  ],
  "boxed": [],
  "admin": [
-  "Give slowly over 10 to 15 minutes",
-  "Compatible with 0.9% saline and 5% glucose",
-  "Taper rather than stop abruptly after prolonged use"
+  "Give it slowly, over 10 to 15 minutes.",
+  "It is compatible with 0.9% saline and 5% glucose.",
+  "After prolonged use taper it. Do not stop it suddenly."
  ],
  "monitor": [
-  "Blood pressure and heart rate",
-  "Sedation score and neurological examination",
-  "Blood pressure for 24 to 48 hours after stopping"
+  "Check blood pressure and heart rate.",
+  "Record a sedation score and examine the nervous system.",
+  "Check blood pressure for 24 to 48 hours after stopping."
  ],
  "refs": [
   "r3a_clonidine_uk",

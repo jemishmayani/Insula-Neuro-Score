@@ -1,5 +1,5 @@
 {
- "summary": "Centrally acting antimuscarinic for tremor-predominant parkinsonism, dystonia and drug-induced extrapyramidal symptoms. Avoid in older people because of confusion.",
+ "summary": "Trihexyphenidyl is an antimuscarinic that acts in the brain. It treats tremor-predominant parkinsonism, dystonia and extrapyramidal symptoms caused by drugs. Avoid it in older people, because it causes confusion.",
  "adult": [
   {
    "for": "Parkinsonism",
@@ -30,62 +30,62 @@
  "paeds": [],
  "paeds_note": "Not recommended in children (UK SmPC). Specialists use it for dystonia, including cerebral palsy, under close supervision.",
  "renal": [
-  "No dose guidance; follow closely"
+  "There is no dose guidance, so follow the patient closely."
  ],
  "hepatic": [
-  "No dose guidance; follow closely"
+  "There is no dose guidance, so follow the patient closely."
  ],
  "pregnancy": [
-  "Avoid unless clearly needed; inadequate human data"
+  "Avoid it unless it is clearly needed, because human data are inadequate."
  ],
  "lactation": [
-  "Do not use: infants are sensitive to antimuscarinics"
+  "Do not use it, because infants are sensitive to antimuscarinics."
  ],
- "moa": "Blocks central muscarinic receptors, restoring the balance between striatal acetylcholine and dopamine. Most effective for tremor and dystonia; little effect on bradykinesia.",
+ "moa": "It blocks muscarinic receptors in the brain, which restores the balance between striatal acetylcholine and dopamine. It helps tremor and dystonia most, and bradykinesia little.",
  "adverse": {
   "common": [
-   "Antimuscarinic: dry mouth, constipation, blurred vision",
-   "Urinary: hesitancy",
-   "Cardiac: tachycardia",
-   "Nervous system: dizziness, nervousness"
+   "Dry mouth, constipation and blurred vision are common.",
+   "Passing urine may be slow to start.",
+   "The heart may beat fast.",
+   "Dizziness and nervousness may occur."
   ],
   "serious": [
-   "Confusion, hallucinations and memory loss, especially in older people",
-   "Urinary retention",
-   "Acute angle-closure glaucoma",
-   "Heat stroke from reduced sweating",
-   "Misuse for euphoria",
-   "Worsening tardive dyskinesia"
+   "Confusion, hallucinations and memory loss can occur, especially in older people.",
+   "Urine can be retained.",
+   "Acute angle-closure glaucoma can occur.",
+   "Reduced sweating can lead to heat stroke.",
+   "Some people misuse it for euphoria.",
+   "Tardive dyskinesia can worsen."
   ]
  },
  "interactions": [
-  "Other antimuscarinics (phenothiazines, tricyclics, antihistamines, clozapine, amantadine): additive effects",
-  "Metoclopramide and domperidone: gut effects opposed",
-  "Levodopa: absorption may be reduced",
-  "Cholinesterase inhibitors: opposing effects",
-  "MAO inhibitors: use with caution"
+  "Phenothiazines, tricyclics, antihistamines, clozapine and amantadine add to its antimuscarinic effects.",
+  "It opposes the gut effects of metoclopramide and domperidone.",
+  "It may reduce levodopa absorption.",
+  "Cholinesterase inhibitors oppose it.",
+  "Use it with caution with MAO inhibitors."
  ],
  "contra": [
-  "Hypersensitivity",
-  "Untreated narrow-angle glaucoma (general teaching)"
+  "Do not give it to a patient with hypersensitivity to it.",
+  "Do not give it in untreated narrow-angle glaucoma (general teaching)."
  ],
  "cautions": [
-  "Older adults: confusion risk usually outweighs benefit",
-  "Glaucoma, prostatic enlargement, gut obstruction",
-  "Myasthenia gravis: avoid",
-  "Heart, liver or kidney disease",
-  "Tardive dyskinesia: not recommended"
+  "In older adults the risk of confusion usually outweighs the benefit.",
+  "Take care in glaucoma, prostatic enlargement and gut obstruction.",
+  "Avoid it in myasthenia gravis.",
+  "Take care in heart, liver or kidney disease.",
+  "It is not recommended in tardive dyskinesia."
  ],
  "boxed": [],
  "admin": [
-  "Give with meals in divided doses",
-  "Avoid stopping abruptly",
-  "India: 2 mg tablets widely used"
+  "Give it with meals in divided doses.",
+  "Avoid stopping it suddenly.",
+  "In India 2 mg tablets are widely used."
  ],
  "monitor": [
-  "Cognition and confusion",
-  "Bladder and bowel function",
-  "Eye pain or blurred vision"
+  "Check cognition and look for confusion.",
+  "Ask about bladder and bowel function.",
+  "Ask about eye pain or blurred vision."
  ],
  "refs": [
   "r3n_trihexyphenidyl",

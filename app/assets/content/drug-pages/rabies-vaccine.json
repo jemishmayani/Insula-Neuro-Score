@@ -1,5 +1,5 @@
 {
- "summary": "Prevents rabies after an animal bite if started before symptoms, at any interval after the bite. Wash the wound for 15 minutes first. Bites that break the skin and bleed also need rabies immunoglobulin or monoclonal antibody.",
+ "summary": "Rabies vaccine prevents rabies after an animal bite if it is started before symptoms, at any interval after the bite. Wash the wound for 15 minutes first. Bites that break the skin and bleed also need rabies immunoglobulin or monoclonal antibody.",
  "adult": [
   {
    "for": "After exposure, not vaccinated before",
@@ -56,49 +56,51 @@
   }
  ],
  "renal": [
-  "No change"
+  "No change is needed."
  ],
  "hepatic": [
-  "No change"
+  "No change is needed."
  ],
  "pregnancy": [
-  "Give when needed: rabies is almost always fatal"
+  "Give it when it is needed, because rabies is almost always fatal."
  ],
  "lactation": [
-  "Give when needed"
+  "Give it when it is needed."
  ],
- "moa": "Killed rabies virus makes the body produce neutralising antibody before the virus travels along nerves to the brain.",
+ "moa": "It contains killed rabies virus. The body then makes neutralising antibody before the virus travels along nerves to the brain.",
  "adverse": {
   "common": [
-   "Pain, redness and itch at the site",
-   "Headache, fever, tiredness"
+   "The site may hurt, redden and itch.",
+   "Headache, fever and tiredness may occur."
   ],
   "serious": [
-   "Anaphylaxis (rare)",
-   "Guillain-Barré syndrome (very rare reports)"
+   "Anaphylaxis is rare.",
+   "Guillain-Barré syndrome has been reported very rarely."
   ]
  },
  "interactions": [
-  "Immunosuppressants and steroids weaken the response: use the full IM course, add immunoglobulin and check antibody",
-  "Never in the same syringe or site as rabies immunoglobulin"
+  "Immunosuppressants and steroids weaken the response. Use the full IM course, add immunoglobulin and check antibody.",
+  "Never give it in the same syringe or site as rabies immunoglobulin."
  ],
  "contra": [
-  "None after exposure"
+  "After exposure there is no contraindication."
  ],
  "cautions": [
-  "Immunosuppressed patients: intramuscular route and expert advice",
-  "Severe allergy to a past dose: give with resuscitation ready, or change brand type"
+  "In immunosuppressed patients use the IM route and ask for expert advice.",
+  "After a severe allergy to a past dose give it with resuscitation ready, or change to another type of vaccine."
  ],
  "admin": [
-  "Deltoid; in small children the outer thigh. Never the buttock, which gives poor protection",
-  "Reconstitute just before use; intradermal vials: use within 6 to 8 hours",
-  "Category I (touching, licks on intact skin): no vaccine. Category II (nibbles, scratches without bleeding): vaccine. Category III (bites or scratches that bleed, licks on broken skin or mucosa): vaccine and immunoglobulin",
-  "Tetanus cover and wound care; avoid suturing early"
+  "Inject it into the deltoid, or into the outer thigh in small children. Never use the buttock, which gives poor protection.",
+  "Reconstitute it just before use. Use intradermal vials within 6 to 8 hours.",
+  "Category I is touching, or licks on intact skin, and needs no vaccine.",
+  "Category II is nibbles or scratches without bleeding, and needs vaccine.",
+  "Category III is bites or scratches that bleed, or licks on broken skin or mucosa. It needs vaccine and immunoglobulin.",
+  "Give tetanus cover and wound care, and avoid early suturing."
  ],
  "monitor": [
-  "That every dose is given on time",
-  "Observe the dog or cat for 10 days; stop if it stays healthy and local policy allows",
-  "Antibody level in immunosuppressed patients"
+  "Make sure that every dose is given on time.",
+  "Observe the dog or cat for 10 days. If it stays healthy and local policy allows, stop the course.",
+  "In immunosuppressed patients check the antibody level."
  ],
  "refs": [
   "r8_ncdc_rabies",

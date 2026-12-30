@@ -1,5 +1,5 @@
 {
- "summary": "Once-daily oral treatment for spinal muscular atrophy at any age, avoiding repeated lumbar punctures. The dose goes by age first and then by weight.",
+ "summary": "Risdiplam is a once-daily oral treatment for spinal muscular atrophy at any age, so repeated lumbar punctures are not needed. The dose goes by age first and then by weight.",
  "adult": [
   {
    "for": "Spinal muscular atrophy, 20 kg or more",
@@ -30,46 +30,46 @@
   }
  ],
  "renal": [
-  "No change expected"
+  "No change is expected."
  ],
  "hepatic": [
-  "No change in mild or moderate impairment; not studied in severe impairment"
+  "No change is needed in mild or moderate impairment. It has not been studied in severe impairment."
  ],
  "pregnancy": [
-  "Harmful in animals: test before starting and use contraception during and for 1 month after"
+  "It was harmful in animals. Test for pregnancy before starting, and use contraception during treatment and for 1 month after."
  ],
  "lactation": [
-  "Not recommended"
+  "It is not recommended."
  ],
- "moa": "Small molecule that corrects SMN2 splicing in the nervous system and other tissues, raising survival motor neuron protein.",
+ "moa": "It is a small molecule that corrects SMN2 splicing in the nervous system and other tissues, which raises survival motor neuron protein.",
  "adverse": {
   "common": [
-   "Fever, rash",
-   "Diarrhoea, vomiting",
-   "Chest infection, constipation in infants"
+   "Fever and rash may occur.",
+   "Diarrhoea and vomiting may occur.",
+   "Infants may have chest infection and constipation."
   ],
   "serious": [
-   "Skin vasculitis (rare)",
-   "Possible reduced male fertility"
+   "Vasculitis of the skin is rare.",
+   "It may reduce male fertility."
   ]
  },
  "interactions": [
-  "May raise metformin and other MATE-transported drugs"
+  "It may raise metformin and other drugs that MATE transports."
  ],
  "contra": [
-  "Hypersensitivity (UK label)"
+  "Do not give it to a patient with hypersensitivity to it (UK label)."
  ],
  "cautions": [
-  "Men planning a family: discuss sperm storage first"
+  "With men who plan a family discuss storing sperm first."
  ],
  "admin": [
-  "Solution is 0.75 mg/mL once made up by the pharmacy: give within 5 minutes with the oral syringe supplied",
-  "Do not mix into milk or formula",
-  "The 5 mg tablet can be swallowed or dispersed in water, not given down a tube"
+  "The pharmacy makes up the solution to 0.75 mg/mL. Give it within 5 minutes with the oral syringe supplied.",
+  "Do not mix it into milk or formula.",
+  "The 5 mg tablet can be swallowed or dispersed in water, but not given down a tube."
  ],
  "monitor": [
-  "Weight and age at every review, as the dose changes",
-  "Motor, swallowing and breathing function"
+  "Check weight and age at every review, because the dose changes.",
+  "Follow motor, swallowing and breathing function."
  ],
  "refs": [
   "r7_evrysdi"

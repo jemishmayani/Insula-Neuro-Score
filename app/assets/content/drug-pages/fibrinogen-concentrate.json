@@ -1,5 +1,5 @@
 {
- "summary": "Purified human fibrinogen (factor I) that restores clotting substrate in a small volume with a known dose. Used for bleeding with low fibrinogen after trauma, surgery or obstetric haemorrhage, and for congenital fibrinogen deficiency.",
+ "summary": "This is purified human fibrinogen (factor I). It restores fibrinogen in a small volume with a known dose. It is used for bleeding with a low fibrinogen after trauma, surgery or obstetric haemorrhage, and for congenital fibrinogen deficiency.",
  "adult": [
   {
    "for": "Bleeding with acquired fibrinogen deficiency (trauma, surgery, massive transfusion)",
@@ -61,50 +61,50 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "No dose change; liver disease often lowers fibrinogen, so dose to measured levels"
+  "No dose change is needed. Liver disease often lowers fibrinogen, so dose to measured levels."
  ],
  "pregnancy": [
-  "No human data; used in major obstetric haemorrhage when benefit is clear"
+  "There are no human trial data. It is used in major obstetric haemorrhage when the benefit is clear."
  ],
  "lactation": [
-  "No data; a plasma protein unlikely to harm a breastfed infant"
+  "There are no data. It is a plasma protein and is unlikely to harm a breastfed infant."
  ],
- "moa": "Supplies fibrinogen, which thrombin converts to fibrin to form a stable clot with platelets and factor XIII. It raises plasma fibrinogen predictably without the volume of plasma or cryoprecipitate.",
+ "moa": "It supplies fibrinogen, which thrombin converts to fibrin to form a stable clot with platelets and factor XIII. It raises plasma fibrinogen predictably without the volume of plasma or cryoprecipitate.",
  "adverse": {
   "common": [
-   "Allergic: fever, chills, urticaria",
-   "Gastrointestinal: nausea, vomiting (congenital deficiency studies)",
-   "Haematological: thrombocytosis"
+   "Fever, chills and urticaria may occur.",
+   "Nausea and vomiting occurred in studies of congenital deficiency.",
+   "The platelet count may rise."
   ],
   "serious": [
-   "Arterial and venous thrombosis (MI, PE, DVT), more likely at higher targets",
-   "Anaphylaxis",
-   "Possible transmission of infectious agents (plasma-derived product)"
+   "Arterial and venous thrombosis (MI, PE and DVT) can occur, more likely at higher targets.",
+   "Anaphylaxis can occur.",
+   "It is made from plasma, so it may transmit infection."
   ]
  },
  "interactions": [
-  "Tranexamic acid and prothrombin complex concentrate: added thrombotic risk when combined; use by measured need",
-  "No known pharmacokinetic interactions"
+  "Tranexamic acid and prothrombin complex concentrate add to the risk of thrombosis. Combine them only when measurements show the need.",
+  "It has no known pharmacokinetic interactions."
  ],
  "contra": [
-  "Severe immediate hypersensitivity to the product or its components"
+  "Do not give it after severe immediate hypersensitivity to the product or its components."
  ],
  "cautions": [
-  "History of thrombosis or high thrombotic risk",
-  "Products differ in licensed uses and dosing: check the product in hand",
-  "Treat the cause of bleeding and replace other components as needed"
+  "Take care in a patient with previous thrombosis or a high risk of it.",
+  "Products differ in licensed use and dosing, so check the one in hand.",
+  "Treat the cause of the bleeding, and replace other components as needed."
  ],
  "boxed": [],
  "admin": [
-  "Reconstitute with the supplied diluent; swirl gently, do not shake",
-  "Acquired deficiency: up to 20 mL/min; congenital: up to 5 mL/min",
-  "Use a separate line; do not mix with other drugs",
-  "In many Indian hospitals cryoprecipitate is the usual source of fibrinogen; check local availability"
+  "Reconstitute it with the diluent supplied. Swirl it gently and do not shake it.",
+  "For acquired deficiency give up to 20 mL/min, and for congenital deficiency up to 5 mL/min.",
+  "Use a separate line, and do not mix it with other drugs.",
+  "In many Indian hospitals cryoprecipitate is the usual source of fibrinogen, so check what is available locally."
  ],
  "monitor": [
-  "Clauss fibrinogen or FIBTEM before and after each dose",
-  "Signs of thrombosis",
-  "Allergic reactions during infusion"
+  "Check Clauss fibrinogen or FIBTEM before and after each dose.",
+  "Look for signs of thrombosis.",
+  "Watch for allergic reactions during the infusion."
  ],
  "refs": [
   "r3a_fibryga",

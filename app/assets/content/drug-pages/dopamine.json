@@ -1,5 +1,5 @@
 {
- "summary": "Catecholamine whose effect changes with dose: dopaminergic at low rates, beta-1 at moderate rates and alpha at high rates. It is now a second-line agent, used when noradrenaline is unavailable or for bradycardia with poor perfusion.",
+ "summary": "The effect of dopamine changes with its dose. It acts on dopamine receptors at low rates, beta-1 receptors at moderate rates and alpha receptors at high rates. It is now a second-line drug, for when noradrenaline is unavailable or for bradycardia with poor perfusion.",
  "adult": [
   {
    "for": "Shock",
@@ -54,59 +54,59 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Low-dose dopamine does not protect the kidney; Surviving Sepsis Campaign 2021 recommends against it for that purpose",
-  "In hypovolaemia it can reduce renal perfusion despite normal pressure"
+  "Low-dose dopamine does not protect the kidney. The Surviving Sepsis Campaign 2021 guideline recommends against it for that purpose.",
+  "In hypovolaemia it can reduce blood flow to the kidney even when the pressure is normal."
  ],
  "hepatic": [
   "The label gives no dose change"
  ],
  "pregnancy": [
-  "No human data; do not withhold in life-threatening hypotension",
-  "With some oxytocics it can cause severe maternal hypertension"
+  "There are no human data. Do not withhold it in life-threatening hypotension.",
+  "With some oxytocics it can cause severe hypertension in the mother."
  ],
  "lactation": [
   "There are no data"
  ],
- "moa": "Below about 5 micrograms/kg/minute it stimulates dopamine receptors in renal and mesenteric vessels; at 5 to 10 it stimulates beta-1 receptors; above 10 alpha-1 vasoconstriction predominates. It also releases noradrenaline from nerve endings.",
+ "moa": "Below about 5 micrograms/kg/minute it stimulates dopamine receptors in renal and mesenteric vessels. At 5 to 10 it stimulates beta-1 receptors, and above 10 alpha-1 vasoconstriction dominates. It also releases noradrenaline from nerve endings.",
  "adverse": {
   "common": [
-   "Cardiovascular: palpitations, tachycardia, ectopic beats",
-   "Gastrointestinal: nausea, vomiting",
-   "Nervous system: headache, anxiety"
+   "Palpitations, tachycardia and ectopic beats are common.",
+   "Nausea and vomiting may occur.",
+   "Headache and anxiety may occur."
   ],
   "serious": [
-   "Cardiac: tachyarrhythmia and angina; more arrhythmia than noradrenaline in shock and spinal cord injury",
-   "Ischaemia: severe peripheral and visceral vasoconstriction",
-   "Local: necrosis after extravasation",
-   "Immune: allergic reactions in sulfite-sensitive patients"
+   "Tachyarrhythmia and angina can occur. In shock and spinal cord injury it causes more arrhythmia than noradrenaline.",
+   "Severe constriction of peripheral and visceral vessels can cause ischaemia.",
+   "Leakage outside the vein can cause necrosis.",
+   "Sulfite-sensitive patients can have allergic reactions."
   ]
  },
  "interactions": [
-  "MAO inhibitors: greatly increased effect; reduce the dose",
-  "Tricyclic antidepressants: stronger cardiovascular effect",
-  "Halogenated anaesthetics: arrhythmia",
-  "Phenytoin: hypotension and bradycardia reported with IV phenytoin during dopamine infusion"
+  "MAO inhibitors greatly increase its effect, so reduce the dose.",
+  "Tricyclic antidepressants strengthen its effect on the circulation.",
+  "Halogenated anaesthetics can cause arrhythmia with it.",
+  "Hypotension and bradycardia have been reported when IV phenytoin was given during a dopamine infusion."
  ],
  "contra": [
-  "Phaeochromocytoma"
+  "Do not give it in phaeochromocytoma."
  ],
  "cautions": [
-  "Correct hypovolaemia, acidosis and hypoxia first",
-  "Peripheral vascular disease",
-  "Wean gradually; abrupt stop can cause hypotension"
+  "Correct hypovolaemia, acidosis and hypoxia first.",
+  "Take care in peripheral vascular disease.",
+  "Wean it gradually, because an abrupt stop can cause hypotension."
  ],
  "boxed": [],
  "admin": [
-  "Dilute the 40 mg/mL vial (for example 200 mg in 250 mL gives 800 micrograms/mL); use within 24 hours",
-  "Large vein and infusion pump, preferably in a monitored setting",
-  "Do not run with sodium bicarbonate or other alkaline solutions, blood or iron salts",
-  "Extravasation: infiltrate phentolamine 5 to 10 mg in 10 to 15 mL 0.9% sodium chloride"
+  "Dilute the 40 mg/mL vial and use it within 24 hours. For example, 200 mg in 250 mL gives 800 micrograms/mL.",
+  "Use a large vein and an infusion pump, preferably where the patient can be monitored.",
+  "Do not run it with sodium bicarbonate or other alkaline solutions, blood or iron salts.",
+  "If it leaks outside the vein, infiltrate phentolamine 5 to 10 mg in 10 to 15 mL of 0.9% sodium chloride."
  ],
  "monitor": [
-  "Continuous ECG and blood pressure",
-  "Skin of the extremities",
-  "Infusion site for free flow and extravasation",
-  "Urine output"
+  "Monitor ECG and blood pressure continuously.",
+  "Look at the skin of the hands and feet.",
+  "Check the infusion site for free flow and leakage.",
+  "Follow urine output."
  ],
  "refs": [
   "va_dopamine",

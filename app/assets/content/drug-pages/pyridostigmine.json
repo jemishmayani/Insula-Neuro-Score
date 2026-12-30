@@ -50,20 +50,20 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Excreted largely unchanged in urine: lower doses may be needed; titrate to effect"
+  "The kidney excretes most of it unchanged, so lower doses may be needed. Titrate to effect."
  ],
  "hepatic": [
-  "No dose change is described"
+  "No dose change is described."
  ],
  "pregnancy": [
-  "No harm to pregnancy seen in myasthenia; avoid excessive doses",
-  "IV anticholinesterases can trigger uterine contractions late in pregnancy",
-  "Watch the newborn for transient neonatal myasthenia"
+  "No harm to pregnancy has been seen in myasthenia. Avoid excessive doses.",
+  "Late in pregnancy IV anticholinesterases can trigger uterine contractions.",
+  "Watch the newborn for transient neonatal myasthenia."
  ],
  "lactation": [
-  "Only negligible amounts enter milk; compatible with breastfeeding"
+  "Only negligible amounts enter milk, and it is compatible with breastfeeding."
  ],
- "moa": "Reversibly inhibits acetylcholinesterase at the neuromuscular junction, so acetylcholine lasts longer and activates more of the remaining receptors. It is a quaternary amine and does not cross into the brain.",
+ "moa": "It reversibly inhibits acetylcholinesterase at the neuromuscular junction, so acetylcholine lasts longer and activates more of the remaining receptors. It is a quaternary amine and does not cross into the brain.",
  "adverse": {
   "common": [
    "Diarrhoea, abdominal cramps, nausea, salivation and sweating are common.",

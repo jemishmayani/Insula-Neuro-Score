@@ -1,5 +1,5 @@
 {
- "summary": "Non-opioid analgesic and antipyretic. It is the base of multimodal analgesia after craniotomy and spine surgery and the usual first drug for fever in brain injury. It does not affect platelets, so it adds no bleeding risk.",
+ "summary": "Paracetamol relieves pain and lowers fever and is not an opioid. It is the base of combined pain relief after craniotomy and spine surgery, and the usual first drug for fever in brain injury. It does not affect platelets, so it adds no bleeding risk.",
  "adult": [
   {
    "for": "Pain after craniotomy or spine surgery, and fever in neurocritical care",
@@ -75,64 +75,64 @@
  "paeds_note": "",
  "renal": [
   "CrCl 30 mL/min or less: give IV doses at least 6 hours apart",
-  "Consider a lower total daily dose in severe impairment (US label)"
+  "In severe impairment consider a lower total daily dose (US label)."
  ],
  "hepatic": [
-  "IV form contraindicated in severe hepatic impairment or severe active liver disease",
-  "Mild to moderate liver disease or chronic alcohol use: maximum 3 g/day and monitor liver tests"
+  "The IV form is contraindicated in severe hepatic impairment or severe active liver disease.",
+  "In mild to moderate liver disease or chronic alcohol use the maximum is 3 g/day. Monitor liver tests."
  ],
  "pregnancy": [
-  "Analgesic of choice in pregnancy; use the lowest effective dose for the shortest time",
-  "Large epidemiological studies show no clear link with birth defects or miscarriage"
+  "It is the painkiller of choice in pregnancy. Use the lowest effective dose for the shortest time.",
+  "Large epidemiological studies show no clear link with birth defects or miscarriage."
  ],
  "lactation": [
-  "Passes into milk in small amounts (about 1 to 2% of the maternal dose); compatible with breastfeeding"
+  "Small amounts pass into milk (about 1 to 2% of the maternal dose). It is compatible with breastfeeding."
  ],
- "moa": "Acts centrally to relieve pain and lower fever, probably through central COX inhibition and descending serotonergic pathways. It has little peripheral anti-inflammatory effect and no effect on platelets.",
+ "moa": "It relieves pain and lowers fever in the brain, probably through central COX inhibition and descending serotonergic pathways. It has little anti-inflammatory effect elsewhere and no effect on platelets.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea and vomiting (IV use)",
-   "Nervous system: headache, insomnia",
-   "Cardiovascular: hypotension during IV infusion, mainly in the critically ill"
+   "With IV use nausea and vomiting may occur.",
+   "Headache and poor sleep may occur.",
+   "Blood pressure may fall during an IV infusion, mainly in the critically ill."
   ],
   "serious": [
-   "Liver: hepatotoxicity and acute liver failure in overdose, or at lower doses with risk factors",
-   "Medication error: tenfold overdose from mg and mL confusion with the IV solution, mostly in infants",
-   "Skin: Stevens-Johnson syndrome, toxic epidermal necrolysis and acute generalised exanthematous pustulosis (rare)",
-   "Immune: anaphylaxis (rare)",
-   "Metabolic: high anion gap metabolic acidosis (pyroglutamic acidosis) with flucloxacillin or in malnourished patients"
+   "Overdose, or lower doses with risk factors, can injure the liver and cause acute liver failure.",
+   "Confusing mg with mL of the IV solution can cause a tenfold overdose, mostly in infants.",
+   "Stevens-Johnson syndrome, toxic epidermal necrolysis and acute generalised exanthematous pustulosis are rare.",
+   "Anaphylaxis is rare.",
+   "With flucloxacillin or in malnourished patients metabolic acidosis with a high anion gap (pyroglutamic acidosis) can occur."
   ]
  },
  "interactions": [
-  "Warfarin: regular use for several days can raise the INR",
-  "Flucloxacillin: pyroglutamic acidosis, mainly with sepsis, malnutrition or kidney disease",
-  "Other paracetamol-containing products: risk of unintended overdose",
-  "Enzyme-inducing antiepileptics (phenytoin, carbamazepine, phenobarbital) and isoniazid: may raise the risk of liver injury",
-  "Metoclopramide speeds and colestyramine reduces oral absorption"
+  "With warfarin regular use for several days can raise the INR.",
+  "Flucloxacillin can cause pyroglutamic acidosis with it, mainly in sepsis, malnutrition or kidney disease.",
+  "Other products that contain paracetamol can cause an unintended overdose.",
+  "Phenytoin, carbamazepine, phenobarbital and isoniazid may raise the risk of liver injury.",
+  "Metoclopramide speeds its absorption by mouth, and colestyramine reduces it."
  ],
  "contra": [
-  "Hypersensitivity to paracetamol",
-  "Severe hepatic impairment or severe active liver disease (IV form)"
+  "Do not give it after hypersensitivity to paracetamol.",
+  "Do not give the IV form in severe hepatic impairment or severe active liver disease."
  ],
  "cautions": [
-  "Weight under 50 kg, chronic malnutrition, dehydration or chronic alcohol use",
-  "Severe renal impairment",
-  "Prolonged high-dose use"
+  "Take care at a weight under 50 kg, and in chronic malnutrition, dehydration or chronic alcohol use.",
+  "Take care in severe renal impairment.",
+  "Take care with prolonged high-dose use."
  ],
  "boxed": [
-  "IV form (US): medication errors and hepatotoxicity; dose by weight under 50 kg and keep the total from all sources within the daily maximum"
+  "The US warning on the IV form is for medication errors and liver toxicity. Dose by weight under 50 kg, and keep the total from all sources within the daily maximum."
  ],
  "admin": [
-  "IV: infuse over 15 minutes; the solution is 10 mg/mL, so prescribe in mg and convert to mL deliberately",
-  "For doses under 60 mL, use a syringe pump rather than the bag",
-  "Do not give IV and oral doses together beyond the daily maximum",
-  "Oral: with or without food"
+  "Infuse the IV form over 15 minutes. The solution is 10 mg/mL, so prescribe in mg and convert to mL with care.",
+  "For doses under 60 mL use a syringe pump rather than the bag.",
+  "Do not give IV and oral doses together beyond the daily maximum.",
+  "By mouth give it with or without food."
  ],
  "monitor": [
-  "Total daily dose from all routes and products",
-  "Weight before IV dosing",
-  "Liver tests with prolonged use or risk factors",
-  "Temperature and pain scores"
+  "Add up the total daily dose from all routes and products.",
+  "Weigh the patient before IV dosing.",
+  "In prolonged use or with risk factors check liver tests.",
+  "Follow temperature and pain scores."
  ],
  "refs": [
   "an_apap_iv",

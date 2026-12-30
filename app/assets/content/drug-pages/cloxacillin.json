@@ -1,5 +1,5 @@
 {
- "summary": "India's usual first choice for methicillin-sensitive Staphylococcus aureus (MSSA): skin, bone, spine and bloodstream infection. Equivalent to flucloxacillin. No action against MRSA.",
+ "summary": "Cloxacillin is India's usual first choice for methicillin-sensitive Staphylococcus aureus (MSSA) in skin, bone, spine and bloodstream. It is equivalent to flucloxacillin and has no action against MRSA.",
  "adult": [
   {
    "for": "Usual infections",
@@ -56,51 +56,51 @@
   }
  ],
  "renal": [
-  "No change usually needed"
+  "No change is usually needed."
  ],
  "hepatic": [
-  "Lower the dose in combined severe liver and kidney disease"
+  "Lower the dose when both liver and kidney disease are severe."
  ],
  "pregnancy": [
-  "Used when needed"
+  "It is used when needed."
  ],
  "lactation": [
-  "Compatible"
+  "It is compatible with breastfeeding."
  ],
- "moa": "Blocks bacterial cell-wall cross-linking and resists staphylococcal penicillinase.",
+ "moa": "It blocks the cross-linking of the bacterial cell wall and resists staphylococcal penicillinase.",
  "adverse": {
   "common": [
-   "Nausea, diarrhoea",
-   "Rash",
-   "Vein irritation"
+   "Nausea and diarrhoea may occur.",
+   "A rash may appear.",
+   "The vein may be irritated."
   ],
   "serious": [
-   "Anaphylaxis",
-   "Hepatitis or cholestatic jaundice",
-   "Kidney inflammation",
-   "Low neutrophils in long courses",
-   "Seizures at very high doses"
+   "Anaphylaxis can occur.",
+   "Hepatitis or cholestatic jaundice can occur.",
+   "The kidney can become inflamed.",
+   "Long courses can lower neutrophils.",
+   "Very high doses can cause seizures."
   ]
  },
  "interactions": [
-  "Probenecid raises its level",
-  "Warfarin: INR may fall",
-  "Methotrexate: cleared more slowly"
+  "Probenecid raises its level.",
+  "With warfarin the INR may fall.",
+  "Methotrexate is cleared more slowly."
  ],
  "contra": [
-  "Penicillin allergy"
+  "Do not give it in penicillin allergy."
  ],
  "cautions": [
-  "Past jaundice with a penicillin",
-  "Newborns: may displace bilirubin"
+  "Take care if a penicillin has caused jaundice before.",
+  "In newborns it may displace bilirubin."
  ],
  "admin": [
-  "Oral: 1 hour before or 2 hours after food",
-  "IV over 30 to 60 minutes"
+  "Take the oral form 1 hour before or 2 hours after food.",
+  "Give the IV form over 30 to 60 minutes."
  ],
  "monitor": [
-  "Blood count and liver tests weekly in long courses",
-  "Repeat blood cultures in bacteraemia"
+  "Check the blood count and liver tests every week in long courses.",
+  "In bacteraemia repeat blood cultures."
  ],
  "refs": [
   "r8_cloxacillin"

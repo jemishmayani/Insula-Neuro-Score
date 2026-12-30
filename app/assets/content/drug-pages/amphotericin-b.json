@@ -76,59 +76,59 @@
   }
  ],
  "renal": [
-  "Use with caution. No reduced dose is defined, so protect the kidney with saline and avoid other nephrotoxic drugs",
-  "If creatinine doubles, stop for a day, give more saline, or change to the liposomal form"
+  "Use it with caution. No reduced dose is defined, so protect the kidney with saline and avoid other nephrotoxic drugs.",
+  "If creatinine doubles, stop for a day, give more saline, or change to the liposomal form."
  ],
  "hepatic": [
-  "No data on dose change"
+  "There are no data on changing the dose."
  ],
  "pregnancy": [
-  "The antifungal with most experience in pregnancy"
+  "It is the antifungal with the most experience in pregnancy."
  ],
  "lactation": [
-  "No data. It is poorly absorbed by mouth"
+  "There are no data. It is poorly absorbed by mouth."
  ],
- "moa": "Binds ergosterol in the fungal membrane and makes pores, so the cell leaks and dies.",
+ "moa": "It binds ergosterol in the fungal membrane and makes pores, so the cell leaks and dies.",
  "adverse": {
   "common": [
-   "Fever, chills and rigors during the infusion",
-   "Kidney injury",
-   "Low potassium and low magnesium",
-   "Anaemia",
-   "Phlebitis"
+   "Fever, chills and rigors are common during the infusion.",
+   "The kidney is often injured.",
+   "Potassium and magnesium fall.",
+   "Anaemia may develop.",
+   "Phlebitis may occur."
   ],
   "serious": [
-   "Cardiac arrest after an overdose or a rapid infusion",
-   "Arrhythmia from low potassium",
-   "Anaphylaxis"
+   "An overdose or a rapid infusion can cause cardiac arrest.",
+   "Low potassium can cause arrhythmia.",
+   "Anaphylaxis can occur."
   ]
  },
  "interactions": [
-  "Aminoglycosides, vancomycin, colistin, ciclosporin and contrast: more kidney injury",
-  "Steroids and diuretics: lower potassium",
-  "Digoxin: toxicity from low potassium",
-  "Flucytosine: levels rise as the kidney fails"
+  "Aminoglycosides, vancomycin, colistin, ciclosporin and contrast add to kidney injury.",
+  "Steroids and diuretics lower potassium further.",
+  "Low potassium makes digoxin toxic.",
+  "Flucytosine levels rise as the kidney fails."
  ],
  "contra": [
-  "Allergy to amphotericin B, unless the infection is life-threatening and nothing else will work"
+  "Do not give it in allergy to amphotericin B, unless the infection is life-threatening and nothing else will work."
  ],
  "cautions": [
-  "Existing kidney impairment",
-  "Heart disease"
+  "Take care in existing kidney impairment.",
+  "Take care in heart disease."
  ],
  "boxed": [
-  "Check the product and the dose when it exceeds 1.5 mg/kg a day. An overdose causes fatal cardiac or respiratory arrest"
+  "Check the product and the dose when it exceeds 1.5 mg/kg a day. An overdose causes fatal cardiac or respiratory arrest."
  ],
  "admin": [
-  "Dilute in 5% glucose to 0.1 mg/mL. Saline makes it precipitate",
-  "Infuse over 4 to 6 hours",
-  "Give 500 mL to 1 L of 0.9% saline before each dose, with potassium when needed",
-  "Paracetamol before the dose reduces fever. Hydrocortisone or pethidine helps with rigors"
+  "Dilute it in 5% glucose to 0.1 mg/mL. Saline makes it precipitate.",
+  "Infuse it over 4 to 6 hours.",
+  "Give 500 mL to 1 L of 0.9% saline before each dose, with potassium when needed.",
+  "Paracetamol before the dose reduces fever. Hydrocortisone or pethidine helps with rigors."
  ],
  "monitor": [
-  "Creatinine, potassium and magnesium every day at first, then at least twice a week",
-  "Haemoglobin weekly",
-  "Temperature, pulse and blood pressure every 30 minutes during the first infusion"
+  "Check creatinine, potassium and magnesium every day at first, then at least twice a week.",
+  "Check haemoglobin every week.",
+  "During the first infusion check temperature, pulse and blood pressure every 30 minutes."
  ],
  "refs": [
   "r9_ampho_b",

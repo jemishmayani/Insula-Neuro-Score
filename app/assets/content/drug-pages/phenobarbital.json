@@ -65,23 +65,23 @@
  ],
  "paeds_note": "",
  "renal": [
-  "About a quarter is excreted unchanged: reduce dose and lengthen interval in severe impairment",
-  "UK label contraindicates severe kidney impairment",
-  "Haemodialysis removes it"
+  "About a quarter is excreted unchanged, so reduce the dose and lengthen the interval in severe impairment.",
+  "The UK label contraindicates it in severe kidney impairment.",
+  "Haemodialysis removes it."
  ],
  "hepatic": [
-  "Reduce dose in liver impairment; avoid in severe disease or hepatic encephalopathy"
+  "Reduce the dose in liver impairment. Avoid it in severe disease or hepatic encephalopathy."
  ],
  "pregnancy": [
-  "Higher risk of malformations (about 6 to 7%, dose-related) and possible neurodevelopmental effects",
-  "Neonatal withdrawal and bleeding: give vitamin K to mother and newborn",
-  "Women who could become pregnant need effective contraception, continued for 2 months after stopping (UK label)"
+  "The risk of malformations is higher (about 6 to 7%, rising with the dose), and it may affect neurodevelopment.",
+  "The newborn can have withdrawal and bleeding. Give vitamin K to the mother and the newborn.",
+  "Women who could become pregnant need effective contraception, continued for 2 months after stopping, according to the UK label."
  ],
  "lactation": [
-  "Passes into milk and can sedate the infant; UK label advises against breastfeeding",
-  "If used, watch for drowsiness and poor feeding"
+  "It passes into milk and can sedate the infant. The UK label advises against breastfeeding.",
+  "If it is used, watch the infant for drowsiness and poor feeding."
  ],
- "moa": "Barbiturate that prolongs GABA-A chloride channel opening and, at high doses, opens it directly; it also reduces glutamate excitation. Very long half-life (about 80 to 120 hours in adults).",
+ "moa": "It is a barbiturate that keeps the GABA-A chloride channel open for longer and, at high doses, opens it directly. It also reduces excitation by glutamate. Its half-life is very long, about 80 to 120 hours in adults.",
  "adverse": {
   "common": [
    "Sedation, unsteadiness and slowed thinking are common.",
@@ -115,7 +115,7 @@
   "Breathing is depressed further when an opioid is also given."
  ],
  "boxed": [
-  "US neonatal product: with opioids, profound sedation and respiratory depression; withdrawal reactions after long use; abuse and dependence"
+  "The US neonatal product warns of profound sedation and respiratory depression with opioids, withdrawal reactions after long use, abuse and dependence."
  ],
  "admin": [
   "Give it slowly into a large vein. The solution is strongly alkaline and damages tissue if it leaks.",

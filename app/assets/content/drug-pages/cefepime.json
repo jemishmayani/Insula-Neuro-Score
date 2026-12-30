@@ -1,5 +1,5 @@
 {
- "summary": "Fourth-generation anti-pseudomonal cephalosporin. Paired with vancomycin for empirical treatment of postneurosurgical meningitis, ventriculitis and drain infections.",
+ "summary": "Cefepime is a fourth-generation cephalosporin that covers Pseudomonas. With vancomycin it is used for empirical treatment of meningitis, ventriculitis and drain infections after neurosurgery.",
  "adult": [
   {
    "for": "Healthcare-associated ventriculitis or meningitis, shunt or drain infection (CNS dose)",
@@ -75,55 +75,55 @@
  ],
  "paeds_note": "",
  "renal": [
-  "For the 2 g every 8 hours regimen:",
+  "These changes are for the regimen of 2 g every 8 hours.",
   "CrCl 30 to 60 mL/min: 2 g every 12 hours",
   "CrCl 11 to 29 mL/min: 2 g every 24 hours",
   "CrCl under 11 mL/min: 1 g every 24 hours",
-  "Haemodialysis: 1 g every 24 hours, after dialysis on dialysis days"
+  "On haemodialysis give 1 g every 24 hours, after dialysis on dialysis days."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "No increased risk seen with cephalosporins; use when needed"
+  "Cephalosporins have shown no increased risk. Use it when it is needed."
  ],
  "lactation": [
-  "Very small amounts in milk; compatible with breastfeeding"
+  "Very small amounts enter milk, so it is compatible with breastfeeding."
  ],
- "moa": "Cell-wall synthesis inhibitor more stable to many beta-lactamases than third-generation agents. Covers Pseudomonas, Enterobacterales and MSSA; not MRSA, enterococci, Listeria or anaerobes.",
+ "moa": "It inhibits cell-wall synthesis and resists many beta-lactamases better than third-generation drugs. It covers Pseudomonas, Enterobacterales and MSSA. It does not cover MRSA, enterococci, Listeria or anaerobes.",
  "adverse": {
   "common": [
-   "Gastrointestinal: diarrhoea, nausea",
-   "Skin: rash",
-   "Laboratory: positive Coombs test, raised liver enzymes",
-   "Local: phlebitis"
+   "Diarrhoea and nausea may occur.",
+   "A rash may appear.",
+   "The Coombs test may be positive, and liver enzymes may rise.",
+   "Phlebitis may occur."
   ],
   "serious": [
-   "Neurotoxicity: encephalopathy, aphasia, myoclonus, seizures, non-convulsive status epilepticus, sometimes fatal",
-   "Anaphylaxis",
-   "Clostridioides difficile infection"
+   "Neurotoxicity can cause encephalopathy, aphasia, myoclonus, seizures and non-convulsive status epilepticus, and is sometimes fatal.",
+   "Anaphylaxis can occur.",
+   "Clostridioides difficile infection can follow."
   ]
  },
  "interactions": [
-  "Aminoglycosides and loop diuretics: additive kidney toxicity"
+  "Aminoglycosides and loop diuretics add to kidney toxicity."
  ],
  "contra": [
-  "Anaphylaxis to cephalosporins, penicillins or other beta-lactams"
+  "Do not give it after anaphylaxis to a cephalosporin, penicillin or other beta-lactam."
  ],
  "cautions": [
-  "Kidney impairment and older age: highest neurotoxicity risk",
-  "New confusion or drowsiness on cefepime: think drug neurotoxicity or NCSE and get an EEG",
-  "Carbapenem-resistant Gram-negatives are common in Indian ICUs: choose by local antibiogram"
+  "The risk of neurotoxicity is highest in kidney impairment and older age.",
+  "If a patient becomes confused or drowsy on cefepime, think of neurotoxicity or NCSE and get an EEG.",
+  "Gram-negatives resistant to carbapenems are common in Indian ICUs, so choose by the local antibiogram."
  ],
  "boxed": [],
  "admin": [
-  "IV infusion over about 30 minutes",
-  "Extended infusion is used in some ICUs by local protocol"
+  "Infuse it IV over about 30 minutes.",
+  "Some ICUs use an extended infusion by local protocol."
  ],
  "monitor": [
-  "Kidney function before and during treatment",
-  "Mental state; EEG if confusion or reduced consciousness",
-  "CSF cultures in ventriculitis"
+  "Check kidney function before and during treatment.",
+  "Follow mental state, and get an EEG for confusion or reduced consciousness.",
+  "In ventriculitis follow CSF cultures."
  ],
  "refs": [
   "ab_idsa2017",

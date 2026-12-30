@@ -1,5 +1,5 @@
 {
- "summary": "Tetracycline with good tissue spread, for acne, MRSA skin infection and some resistant Acinetobacter. Two neurological effects matter: dizziness, and raised intracranial pressure with papilloedema.",
+ "summary": "Minocycline is a tetracycline that spreads well into tissue. It is used for acne, MRSA skin infection and some resistant Acinetobacter. Two neurological effects matter, dizziness and raised intracranial pressure with papilloedema.",
  "adult": [
   {
    "for": "Usual infections",
@@ -28,49 +28,49 @@
   }
  ],
  "renal": [
-  "Maximum 200 mg in 24 hours"
+  "Give no more than 200 mg in 24 hours."
  ],
  "hepatic": [
-  "Use with care"
+  "Use it with care."
  ],
  "pregnancy": [
-  "Avoid: affects teeth and bone"
+  "Avoid it, because it affects teeth and bone."
  ],
  "lactation": [
-  "Avoid longer courses"
+  "Avoid longer courses."
  ],
- "moa": "Binds the bacterial 30S ribosome and stops protein synthesis.",
+ "moa": "It binds the bacterial 30S ribosome and stops protein synthesis.",
  "adverse": {
   "common": [
-   "Dizziness, vertigo",
-   "Nausea",
-   "Skin or gum darkening with long use"
+   "Dizziness and vertigo are common.",
+   "Nausea may occur.",
+   "Long use can darken the skin or gums."
   ],
   "serious": [
-   "Raised ICP with visual loss",
-   "Autoimmune hepatitis or lupus",
-   "DRESS"
+   "Raised ICP can cause visual loss.",
+   "Autoimmune hepatitis or lupus can occur.",
+   "DRESS can occur."
   ]
  },
  "interactions": [
-  "Isotretinoin and other retinoids: more raised ICP",
-  "Antacids, iron and calcium block absorption",
-  "Warfarin: INR may rise"
+  "Isotretinoin and other retinoids add to raised ICP.",
+  "Antacids, iron and calcium block its absorption.",
+  "With warfarin the INR may rise."
  ],
  "contra": [
-  "Tetracycline allergy"
+  "Do not give it in tetracycline allergy."
  ],
  "cautions": [
-  "Past idiopathic intracranial hypertension",
-  "Children under 8 years"
+  "Take care after idiopathic intracranial hypertension.",
+  "Take care in children under 8 years."
  ],
  "admin": [
-  "Swallow upright with water",
-  "IV over 60 minutes"
+  "Swallow it upright with water.",
+  "Give the IV form over 60 minutes."
  ],
  "monitor": [
-  "Headache or blurred vision: check for papilloedema",
-  "Liver tests and ANA in long courses"
+  "If headache or blurred vision appears, check for papilloedema.",
+  "In long courses check liver tests and ANA."
  ],
  "refs": [
   "r8_minocin"

@@ -1,5 +1,5 @@
 {
- "summary": "Long-acting acetylcholinesterase inhibitor that gives modest symptomatic benefit in Alzheimer's dementia. It prolongs suxamethonium block and can slow the heart.",
+ "summary": "Donepezil is a long-acting acetylcholinesterase inhibitor that modestly helps the symptoms of Alzheimer's dementia. It prolongs suxamethonium block and can slow the heart.",
  "adult": [
   {
    "for": "Alzheimer's dementia, mild to severe",
@@ -21,58 +21,58 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "Mild to moderate: no change, titrate by tolerance; clearance about 20% lower in cirrhosis",
-  "Severe: no data"
+  "In mild to moderate impairment no change is needed, so titrate by tolerance. Clearance is about 20% lower in cirrhosis.",
+  "There are no data in severe impairment."
  ],
  "pregnancy": [
-  "No adequate human data; not recommended unless clearly needed"
+  "There are no adequate human data. It is not recommended unless it is clearly needed."
  ],
  "lactation": [
-  "Unknown whether it passes into milk; avoid breastfeeding"
+  "It is not known whether it passes into milk, so avoid breastfeeding."
  ],
- "moa": "Reversibly inhibits acetylcholinesterase, raising acetylcholine at cortical cholinergic synapses. It does not slow the underlying disease. Peripheral vagal effects can slow heart rate and AV conduction.",
+ "moa": "It reversibly inhibits acetylcholinesterase, which raises acetylcholine at cortical synapses. It does not slow the underlying disease. Its vagal effects outside the brain can slow the heart rate and AV conduction.",
  "adverse": {
   "common": [
-   "Gut: nausea, diarrhoea, vomiting, anorexia, more at higher doses",
-   "Sleep: insomnia, vivid dreams",
-   "Muscle: cramps; general fatigue"
+   "Nausea, diarrhoea, vomiting and poor appetite are common, more so at higher doses.",
+   "Poor sleep and vivid dreams may occur.",
+   "Muscle cramps and tiredness may occur."
   ],
   "serious": [
-   "Bradycardia, heart block, syncope and falls",
-   "Peptic ulcer and gastrointestinal bleeding, more with NSAIDs and at 23 mg",
-   "Seizures (rare)",
-   "QT prolongation and torsade de pointes",
-   "Neuroleptic malignant syndrome and rhabdomyolysis (rare)"
+   "Bradycardia, heart block, syncope and falls can occur.",
+   "Peptic ulcer and gastrointestinal bleeding can occur, more often with NSAIDs and at 23 mg.",
+   "Seizures are rare.",
+   "QT prolongation and torsades de pointes can occur.",
+   "Neuroleptic malignant syndrome and rhabdomyolysis are rare."
   ]
  },
  "interactions": [
-  "Suxamethonium: exaggerated and prolonged block",
-  "Anticholinergic drugs: opposing effects",
-  "Beta-blockers, digoxin, rate-slowing calcium channel blockers: additive bradycardia",
-  "Ketoconazole, quinidine (CYP3A4 and CYP2D6 inhibitors): raise levels",
-  "Rifampicin, phenytoin, carbamazepine: lower levels",
-  "QT-prolonging drugs: caution"
+  "Suxamethonium block is exaggerated and prolonged.",
+  "Anticholinergic drugs and donepezil oppose each other.",
+  "Beta-blockers, digoxin and calcium channel blockers that slow the heart add to bradycardia.",
+  "Ketoconazole and quinidine (CYP3A4 and CYP2D6 inhibitors) raise its level.",
+  "Rifampicin, phenytoin and carbamazepine lower its level.",
+  "Take care with drugs that prolong the QT interval."
  ],
  "contra": [
-  "Hypersensitivity to donepezil or piperidine derivatives"
+  "Do not give it after hypersensitivity to donepezil or piperidine derivatives."
  ],
  "cautions": [
-  "Sick sinus syndrome or conduction disease",
-  "Peptic ulcer history or NSAID use",
-  "Asthma or obstructive airways disease",
-  "Seizure disorder",
-  "Bladder outflow obstruction"
+  "Take care in sick sinus syndrome or conduction disease.",
+  "Take care with past peptic ulcer or NSAID use.",
+  "Take care in asthma or obstructive airways disease.",
+  "Take care in a seizure disorder.",
+  "Take care in bladder outflow obstruction."
  ],
  "boxed": [],
  "admin": [
-  "Give in the evening, with or without food",
-  "Swallow the 23 mg tablet whole",
-  "Tell the anaesthetist: the effect can last days after the last dose"
+  "Give it in the evening, with or without food.",
+  "Swallow the 23 mg tablet whole.",
+  "Tell the anaesthetist, because the effect can last days after the last dose."
  ],
  "monitor": [
-  "Pulse, falls and syncope",
-  "Weight and gut symptoms",
-  "ECG if conduction disease or QT-prolonging drugs"
+  "Check the pulse, and ask about falls and syncope.",
+  "Check weight and gut symptoms.",
+  "Check the ECG in conduction disease or with drugs that prolong the QT interval."
  ],
  "refs": [
   "nm_aricept",

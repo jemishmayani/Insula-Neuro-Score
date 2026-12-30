@@ -1,5 +1,5 @@
 {
- "summary": "Anthelmintic for schistosomiasis and liver flukes, used off-label with albendazole in neurocysticercosis with more than 2 viable cysts. Rifampicin and enzyme-inducing drugs can make it ineffective.",
+ "summary": "Praziquantel treats schistosomiasis and liver flukes. It is used off-label with albendazole in neurocysticercosis with more than 2 viable cysts. Rifampicin and other enzyme inducers can make it ineffective.",
  "adult": [
   {
    "for": "Neurocysticercosis, more than 2 viable parenchymal cysts",
@@ -54,53 +54,53 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "Moderate or severe impairment (Child-Pugh B or C): higher, longer exposure; use with care"
+  "In moderate or severe impairment (Child-Pugh B or C) exposure is higher and longer, so use it with care."
  ],
  "pregnancy": [
-  "Limited human data; WHO supports treating schistosomiasis in pregnancy",
-  "Neurocysticercosis treatment is usually deferred until after delivery"
+  "Human data are limited. WHO supports treating schistosomiasis in pregnancy.",
+  "Treatment of neurocysticercosis is usually left until after delivery."
  ],
  "lactation": [
-  "Enters milk; older labels advise not breastfeeding on the day of treatment and for 72 hours after"
+  "It enters milk. Older labels advise not breastfeeding on the day of treatment and for 72 hours after."
  ],
- "moa": "Increases calcium entry into parasite cells, causing spastic paralysis and damage to the outer tegument, which exposes the parasite to host immunity.",
+ "moa": "It lets more calcium into the parasite's cells, which causes spastic paralysis and damages its outer surface, so host immunity can attack it.",
  "adverse": {
   "common": [
-   "Neurological: headache, dizziness, drowsiness",
-   "Gut: abdominal pain, nausea",
-   "General: malaise, fever, urticaria"
+   "Headache, dizziness and drowsiness are common.",
+   "Abdominal pain and nausea may occur.",
+   "Malaise, fever and urticaria may occur."
   ],
   "serious": [
-   "Worsening of neurological symptoms in cysticercosis (seizures, raised pressure)",
-   "Arrhythmias such as bradycardia and heart block",
-   "Hypersensitivity reactions"
+   "In cysticercosis neurological symptoms can worsen, with seizures and raised pressure.",
+   "Arrhythmias such as bradycardia and heart block can occur.",
+   "Hypersensitivity reactions can occur."
   ]
  },
  "interactions": [
-  "Rifampicin: contraindicated; levels may become undetectable",
-  "Phenytoin, carbamazepine, phenobarbital, efavirenz: lower levels; avoid or expect reduced effect",
-  "Dexamethasone: may lower levels",
-  "Cimetidine, ketoconazole, itraconazole, erythromycin, grapefruit juice: raise levels"
+  "It is contraindicated with rifampicin, because its level may become undetectable.",
+  "Phenytoin, carbamazepine, phenobarbital and efavirenz lower its level. Avoid them, or expect a weaker effect.",
+  "Dexamethasone may lower its level.",
+  "Cimetidine, ketoconazole, itraconazole, erythromycin and grapefruit juice raise its level."
  ],
  "contra": [
-  "Ocular cysticercosis (risk of permanent eye damage)",
-  "Taking strong CYP3A inducers such as rifampicin",
-  "Hypersensitivity"
+  "Do not give it in ocular cysticercosis, because the eye can be damaged permanently.",
+  "Do not give it with a strong CYP3A inducer such as rifampicin.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Liver impairment",
-  "Arrhythmia",
-  "Epilepsy and cerebral cysticercosis: treat in hospital"
+  "Take care in liver impairment.",
+  "Take care in arrhythmia.",
+  "Treat patients with epilepsy or cerebral cysticercosis in hospital."
  ],
  "boxed": [],
  "admin": [
-  "Swallow whole with water during a meal; the tablets taste bitter",
-  "Space doses 4 to 6 hours apart",
-  "No driving or machinery on the day of treatment and the next day"
+  "Swallow it whole with water during a meal, because the tablets taste bitter.",
+  "Space doses 4 to 6 hours apart.",
+  "Do not drive or use machinery on the day of treatment and the next day."
  ],
  "monitor": [
-  "Neurological status in hospital during neurocysticercosis treatment",
-  "Heart rhythm in patients with heart disease"
+  "During treatment of neurocysticercosis follow neurological status in hospital.",
+  "Monitor heart rhythm in patients with heart disease."
  ],
  "refs": [
   "r3n_biltricide",

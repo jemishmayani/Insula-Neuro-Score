@@ -1,5 +1,5 @@
 {
- "summary": "Angiotensin II receptor blocker for hypertension and heart failure, also used off-label for migraine prophylaxis, especially when beta-blockers are unsuitable. Contraindicated in pregnancy.",
+ "summary": "Candesartan is an angiotensin II receptor blocker for hypertension and heart failure. It is also used off-label to prevent migraine, especially when beta-blockers are unsuitable. It is contraindicated in pregnancy.",
  "adult": [
   {
    "for": "Migraine prophylaxis (off-label)",
@@ -55,65 +55,65 @@
  ],
  "paeds_note": "Not for children under 1 year: kidney development may be harmed.",
  "renal": [
-  "Start low (4 mg in the UK) in moderate to severe impairment or dialysis",
-  "Check creatinine and potassium after starting"
+  "In moderate to severe impairment or dialysis start low (4 mg in the UK).",
+  "After starting check creatinine and potassium."
  ],
  "hepatic": [
-  "Moderate impairment: start 8 mg (US); UK starts 4 mg in mild to moderate",
-  "Severe impairment or cholestasis: avoid"
+  "In moderate impairment the US label starts with 8 mg. The UK starts with 4 mg in mild to moderate impairment.",
+  "In severe impairment or cholestasis avoid it."
  ],
  "pregnancy": [
-  "Contraindicated in the second and third trimesters, avoid in the first",
-  "Stop as soon as pregnancy is detected"
+  "It is contraindicated in the second and third trimesters. Avoid it in the first.",
+  "Stop it as soon as pregnancy is detected."
  ],
  "lactation": [
   "It is not recommended, because there are no human data"
  ],
- "moa": "Blocks the AT1 receptor so angiotensin II cannot constrict vessels or release aldosterone. The migraine benefit mechanism is unclear.",
+ "moa": "It blocks the AT1 receptor, so angiotensin II cannot constrict vessels or release aldosterone. How it helps migraine is unclear.",
  "adverse": {
   "common": [
-   "Cardiovascular: dizziness, hypotension, especially at the start",
-   "Metabolic: hyperkalaemia",
-   "Kidney: rise in creatinine",
-   "Respiratory: upper respiratory infection"
+   "Dizziness and low blood pressure may occur, especially at the start.",
+   "Potassium may rise.",
+   "Creatinine may rise.",
+   "Upper respiratory infection may occur."
   ],
   "serious": [
-   "Acute kidney injury, especially with volume depletion, NSAIDs or renal artery stenosis",
-   "Severe hyperkalaemia",
-   "Angioedema (rare)",
-   "Fetal injury and death in pregnancy"
+   "Acute kidney injury can occur, especially with volume depletion, NSAIDs or renal artery stenosis.",
+   "Potassium can rise severely.",
+   "Angioedema is rare.",
+   "In pregnancy it can injure or kill the fetus."
   ]
  },
  "interactions": [
-  "Aliskiren, ACE inhibitors: hypotension, hyperkalaemia and kidney injury",
-  "Potassium supplements, potassium-sparing diuretics, trimethoprim: hyperkalaemia",
-  "Lithium: raised levels",
-  "NSAIDs: reduced effect and kidney injury",
-  "Diuretics: first-dose hypotension"
+  "Aliskiren and ACE inhibitors can cause hypotension, hyperkalaemia and kidney injury with it.",
+  "Potassium supplements, potassium-sparing diuretics and trimethoprim add to hyperkalaemia.",
+  "It raises lithium levels.",
+  "NSAIDs reduce its effect and add to kidney injury.",
+  "With diuretics the first dose can cause hypotension."
  ],
  "contra": [
-  "Pregnancy",
-  "Aliskiren in diabetes or eGFR under 60 mL/min",
-  "Hypersensitivity"
+  "Do not give it in pregnancy.",
+  "Do not give it with aliskiren in diabetes or when eGFR is under 60 mL/min.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Volume or salt depletion: correct first",
-  "Renal artery stenosis",
-  "Aortic or mitral stenosis, hypertrophic cardiomyopathy",
-  "Normotensive migraine patients: dizziness"
+  "Correct volume or salt depletion first.",
+  "Take care in renal artery stenosis.",
+  "Take care in aortic or mitral stenosis and hypertrophic cardiomyopathy.",
+  "Migraine patients with normal blood pressure may feel dizzy."
  ],
  "boxed": [
-  "Fetal toxicity: stop as soon as pregnancy is detected (US label)"
+  "It is toxic to the fetus. Stop it as soon as pregnancy is detected (US label)."
  ],
  "admin": [
-  "Once daily with or without food",
-  "Discuss contraception before starting in women who could become pregnant"
+  "Give it once daily, with or without food.",
+  "Discuss contraception before starting in women who could become pregnant."
  ],
  "monitor": [
-  "Blood pressure",
-  "Potassium and creatinine at baseline, 1 to 2 weeks after starting or a dose rise, then periodically",
-  "Pregnancy status",
-  "Headache diary for migraine response"
+  "Check blood pressure.",
+  "Check potassium and creatinine at baseline, 1 to 2 weeks after starting or a dose rise, and then periodically.",
+  "Ask about pregnancy.",
+  "In migraine follow the response with a headache diary."
  ],
  "refs": [
   "mi_candesartan",

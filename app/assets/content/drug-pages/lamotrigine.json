@@ -1,5 +1,5 @@
 {
- "summary": "Broad-spectrum antiseizure medicine and mood stabiliser, among the preferred options in pregnancy. It must be started slowly because fast titration, and valproate, raise the risk of serious rash.",
+ "summary": "Lamotrigine is a broad-spectrum antiseizure medicine and mood stabiliser, and one of the preferred options in pregnancy. It must be started slowly, because a fast rise in dose raises the risk of a serious rash, and so does valproate.",
  "adult": [
   {
    "for": "Epilepsy, with valproate",
@@ -90,65 +90,65 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Same starting doses; lower maintenance may suffice in significant impairment",
-  "Inactive metabolite accumulates; little removed by dialysis"
+  "The starting doses are the same. A lower maintenance dose may be enough in significant impairment.",
+  "An inactive metabolite accumulates, and dialysis removes little of it."
  ],
  "hepatic": [
-  "Moderate or severe impairment without ascites: reduce all doses by about 25%",
-  "With ascites: reduce by about 50%"
+  "In moderate or severe impairment without ascites, reduce all doses by about 25%.",
+  "With ascites, reduce them by about 50%."
  ],
  "pregnancy": [
-  "Among the lower-risk antiseizure medicines for major malformations (UK review 2021)",
-  "Clearance rises steeply in pregnancy: check levels each trimester and reduce after delivery"
+  "It is one of the lower-risk antiseizure medicines for major malformations, according to the UK review of 2021.",
+  "Clearance rises steeply in pregnancy, so check levels each trimester and reduce the dose after delivery."
  ],
  "lactation": [
-  "Passes into milk; infant levels can reach a third or more of maternal levels",
-  "Generally continued; watch for rash, apnoea, drowsiness and poor feeding"
+  "It passes into milk, and infant levels can reach a third or more of the mother's.",
+  "Breastfeeding generally continues. Watch the infant for rash, apnoea, drowsiness and poor feeding."
  ],
- "moa": "Blocks voltage-gated sodium channels and reduces glutamate release. Cleared by glucuronidation, which valproate inhibits and enzyme inducers and oestrogens speed up.",
+ "moa": "It blocks voltage-gated sodium channels and reduces glutamate release. It is cleared by glucuronidation, which valproate inhibits and which enzyme inducers and oestrogens speed up.",
  "adverse": {
   "common": [
-   "Neurological: dizziness, diplopia, ataxia, headache",
-   "Gastrointestinal: nausea",
-   "Sleep: insomnia",
-   "Skin: benign rash (about 10%)"
+   "Dizziness, double vision, ataxia and headache are common.",
+   "Nausea may occur.",
+   "Some patients sleep badly.",
+   "A benign rash appears in about 10%."
   ],
   "serious": [
-   "Skin: SJS and TEN (about 0.1 to 0.3% of adults, higher in children)",
-   "DRESS and haemophagocytic lymphohistiocytosis (HLH)",
-   "Aseptic meningitis",
-   "Cardiac: conduction slowing and arrhythmia in structural or ischaemic heart disease",
-   "Blood dyscrasias"
+   "SJS and TEN occur in about 0.1 to 0.3% of adults, and more often in children.",
+   "DRESS and haemophagocytic lymphohistiocytosis (HLH) can occur.",
+   "It can cause aseptic meningitis.",
+   "Conduction can slow, and arrhythmia can occur in structural or ischaemic heart disease.",
+   "Blood counts may fall."
   ]
  },
  "interactions": [
-  "Valproate more than doubles lamotrigine levels: use the valproate schedule",
-  "Carbamazepine, phenytoin, phenobarbital, primidone and rifampicin lower levels by about 40 to 50%",
-  "Oestrogen-containing contraceptives halve levels; levels rise in the pill-free week",
-  "Pregnancy lowers levels",
-  "Adding or stopping valproate or an inducer needs a dose change"
+  "Valproate more than doubles its level, so use the valproate schedule.",
+  "Carbamazepine, phenytoin, phenobarbital, primidone and rifampicin lower its level by about 40 to 50%.",
+  "Contraceptives that contain oestrogen halve its level, and it rises again in the pill-free week.",
+  "Pregnancy lowers its level.",
+  "Its dose must change whenever valproate or an enzyme inducer is added or stopped."
  ],
  "contra": [
-  "Known hypersensitivity, including previous lamotrigine rash"
+  "Do not give it after hypersensitivity to lamotrigine, including a previous lamotrigine rash."
  ],
  "cautions": [
-  "Previous rash with another antiseizure medicine",
-  "Structural or ischaemic heart disease: ECG first",
-  "Myoclonic epilepsy: may worsen myoclonus"
+  "Take care after a rash from another antiseizure medicine.",
+  "Record an ECG first in structural or ischaemic heart disease.",
+  "It may worsen myoclonus in myoclonic epilepsy."
  ],
  "boxed": [
-  "Serious, sometimes fatal, rashes including SJS and TEN, usually within 2 to 8 weeks; risk rises with valproate, a high starting dose or faster titration"
+  "Serious and sometimes fatal rashes, including SJS and TEN, usually appear within 2 to 8 weeks. Valproate, a high starting dose and faster titration raise the risk."
  ],
  "admin": [
-  "Follow the titration exactly; give starter packs where available",
-  "After a gap of more than 5 half-lives (about 5 days), restart the titration, not the old dose",
-  "Dispersible tablets can be dispersed in water or chewed",
-  "Stop at the first rash unless clearly not drug-related"
+  "Follow the titration exactly, and give starter packs where they are available.",
+  "After a gap of more than 5 half-lives (about 5 days), restart the titration. Do not go back to the old dose.",
+  "Dispersible tablets can be dispersed in water or chewed.",
+  "Stop it at the first rash unless the rash is clearly not caused by the drug."
  ],
  "monitor": [
-  "Rash, fever and lymph nodes in the first 2 months",
-  "Levels in pregnancy, with contraceptive changes or interacting drugs",
-  "ECG in heart disease"
+  "Look for rash, fever and swollen lymph nodes in the first 2 months.",
+  "Check levels in pregnancy, and when contraceptives or interacting drugs change.",
+  "Record an ECG in heart disease."
  ],
  "refs": [
   "sa_lamictal_pi",

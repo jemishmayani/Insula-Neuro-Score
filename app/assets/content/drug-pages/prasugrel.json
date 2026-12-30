@@ -1,5 +1,5 @@
 {
- "summary": "Potent irreversible P2Y12 antagonist used with aspirin in acute coronary syndrome treated with PCI. Contraindicated after stroke or TIA, which matters when neurology reviews cardiac patients.",
+ "summary": "Prasugrel is a potent antiplatelet that blocks P2Y12 irreversibly. It is used with aspirin in acute coronary syndrome treated with PCI. It is contraindicated after stroke or TIA, which matters when neurology reviews cardiac patients.",
  "adult": [
   {
    "for": "Acute coronary syndrome managed with PCI",
@@ -29,60 +29,60 @@
  "paeds": [],
  "paeds_note": "Not established in children; a trial in sickle cell disease did not meet its goal.",
  "renal": [
-  "No dose change is needed",
-  "Limited experience in end-stage kidney disease, where bleeding risk is higher"
+  "No dose change is needed.",
+  "Experience in end-stage kidney disease is limited, and the risk of bleeding is higher."
  ],
  "hepatic": [
-  "No dose change is needed in mild or moderate impairment",
-  "Severe impairment not studied; bleeding risk is higher"
+  "No dose change is needed in mild or moderate impairment.",
+  "Severe impairment has not been studied, and the risk of bleeding is higher."
  ],
  "pregnancy": [
-  "No human data; animal studies showed no malformations",
-  "Weigh benefit against possible risk"
+  "There are no human data. Animal studies showed no malformations.",
+  "Weigh the benefit against the possible risk."
  ],
  "lactation": [
-  "No human data; metabolites found in rat milk; weigh infant risk against maternal need"
+  "There are no human data, but metabolites were found in rat milk. Weigh the risk to the infant against the mother's need."
  ],
- "moa": "A prodrug converted in the gut and liver to an active metabolite that binds the P2Y12 receptor permanently. Platelets stay inhibited for their lifespan, so recovery takes 5 to 9 days.",
+ "moa": "It is a prodrug that the gut and liver convert to an active metabolite, which binds the P2Y12 receptor permanently. Platelets stay inhibited for their lifespan, so recovery takes 5 to 9 days.",
  "adverse": {
   "common": [
-   "Haematological: epistaxis, bruising, gastrointestinal bleeding",
-   "Cardiovascular: hypertension, hypotension",
-   "Headache, back pain, nausea, dyspnoea"
+   "Nosebleeds, bruising and gastrointestinal bleeding are common.",
+   "Blood pressure may rise or fall.",
+   "Headache, back pain, nausea and breathlessness may occur."
   ],
   "serious": [
-   "Major and fatal bleeding, higher than with clopidogrel",
-   "Intracranial haemorrhage, more frequent in patients with prior stroke",
-   "Thrombotic thrombocytopenic purpura, even within 2 weeks",
-   "Angioedema and other hypersensitivity, including in people allergic to clopidogrel"
+   "Major and fatal bleeding is more frequent than with clopidogrel.",
+   "Intracranial haemorrhage can occur, more often after a previous stroke.",
+   "Thrombotic thrombocytopenic purpura can occur, even within 2 weeks.",
+   "Angioedema and other hypersensitivity can occur, including in people allergic to clopidogrel."
   ]
  },
  "interactions": [
-  "Warfarin and other anticoagulants: more bleeding",
-  "Long-term NSAIDs: more bleeding",
-  "Morphine and other opioids: slower, lower active metabolite levels",
-  "Fibrinolytics and other antiplatelets: additive bleeding"
+  "Warfarin and other anticoagulants add to bleeding.",
+  "Long-term NSAIDs add to bleeding.",
+  "Morphine and other opioids make its active metabolite rise later and less.",
+  "Fibrinolytics and other antiplatelets add to bleeding."
  ],
  "contra": [
-  "Prior TIA or stroke",
-  "Active pathological bleeding",
-  "Hypersensitivity to prasugrel"
+  "Do not give it after a TIA or stroke.",
+  "Do not give it during active pathological bleeding.",
+  "Do not give it after hypersensitivity to prasugrel."
  ],
  "cautions": [
-  "Age 75 or over: generally not recommended unless diabetes or prior MI",
-  "Weight under 60 kg",
-  "Surgery: stop at least 7 days before where possible"
+  "From the age of 75 it is generally not recommended unless the patient has diabetes or a previous MI.",
+  "Take care when weight is under 60 kg.",
+  "Stop it at least 7 days before surgery where possible."
  ],
  "boxed": [
   "Significant, sometimes fatal, bleeding. Contraindicated after TIA or stroke. Generally not recommended at 75 or over. Do not start before urgent CABG; stop at least 7 days before surgery where possible."
  ],
  "admin": [
-  "Once daily with or without food",
-  "Do not stop early without cardiology advice: stent thrombosis risk rises"
+  "Take it once daily with or without food.",
+  "Do not stop it early without advice from cardiology, because the risk of stent thrombosis rises."
  ],
  "monitor": [
-  "Signs of bleeding",
-  "Platelet count and blood film if TTP is suspected"
+  "Look for signs of bleeding.",
+  "Check the platelet count and blood film if TTP is suspected."
  ],
  "refs": [
   "r3a_effient",

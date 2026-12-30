@@ -1,5 +1,5 @@
 {
- "summary": "Triazole antifungal and primary treatment for CNS aspergillosis. Not active against Mucorales, and contraindicated with carbamazepine and phenobarbital.",
+ "summary": "Voriconazole is a triazole antifungal and the primary treatment for CNS aspergillosis. It is not active against Mucorales, and is contraindicated with carbamazepine and phenobarbital.",
  "adult": [
   {
    "for": "CNS aspergillosis and other invasive aspergillosis",
@@ -57,65 +57,65 @@
  "paeds_note": "Not established under 2 years. 12 to 14 years weighing 50 kg or more, and 15 years and older, take adult doses.",
  "renal": [
   "CrCl under 50 mL/min: IV vehicle (SBECD) accumulates; prefer oral unless IV is justified",
-  "Oral dosing needs no kidney adjustment; not removed enough by haemodialysis to change dose"
+  "Oral dosing needs no adjustment for the kidney. Haemodialysis removes too little of it to change the dose."
  ],
  "hepatic": [
   "Child-Pugh A or B: usual loading dose, then halve the maintenance dose",
   "Child-Pugh C: not studied; use only if benefit outweighs risk"
  ],
  "pregnancy": [
-  "Reproductive toxicity in animals; avoid unless benefit clearly outweighs risk",
-  "Effective contraception during treatment"
+  "It is toxic to reproduction in animals, so avoid it unless the benefit clearly outweighs the risk.",
+  "Use effective contraception during treatment."
  ],
  "lactation": [
-  "Stop breastfeeding during treatment"
+  "Stop breastfeeding during treatment."
  ],
- "moa": "Inhibits fungal CYP51, blocking ergosterol synthesis. Fungicidal against Aspergillus and active against Candida, Scedosporium and Fusarium; good CNS penetration. Inhibits human CYP2C19, 2C9 and 3A4.",
+ "moa": "It inhibits fungal CYP51, which blocks ergosterol synthesis. It kills Aspergillus and is active against Candida, Scedosporium and Fusarium. It penetrates the CNS well. It also inhibits human CYP2C19, 2C9 and 3A4.",
  "adverse": {
   "common": [
-   "Visual disturbance (blurring, altered colour, photophobia), usually transient",
-   "Skin: rash, photosensitivity",
-   "Nervous system: headache, hallucinations",
-   "Laboratory: raised liver enzymes"
+   "Vision may blur, colours may change and light may hurt. This usually passes.",
+   "A rash and sensitivity to sunlight may occur.",
+   "Headache and hallucinations may occur.",
+   "Liver enzymes may rise."
   ],
   "serious": [
-   "Hepatotoxicity",
-   "QTc prolongation and torsade de pointes",
-   "Severe skin reactions; squamous cell carcinoma with long-term phototoxicity",
-   "Periostitis with high fluoride on long courses",
-   "Adrenal insufficiency, especially with corticosteroids"
+   "The liver can be injured.",
+   "QTc prolongation and torsades de pointes can occur.",
+   "Severe skin reactions can occur. Long-term sensitivity to light can lead to squamous cell carcinoma.",
+   "Long courses can cause periostitis, with high fluoride.",
+   "Adrenal insufficiency can occur, especially with corticosteroids."
   ]
  },
  "interactions": [
-  "Carbamazepine, phenobarbital, rifampicin, St John's wort: contraindicated (voriconazole levels collapse)",
-  "Phenytoin: lowers voriconazole and voriconazole raises phenytoin",
-  "Ciclosporin: halve the dose; tacrolimus: one third; check levels",
-  "Midazolam and other CYP3A4 substrates: higher levels",
-  "Omeprazole 40 mg or more: halve omeprazole",
-  "Other QT-prolonging drugs: caution"
+  "It is contraindicated with carbamazepine, phenobarbital, rifampicin and St John's wort, because its level collapses.",
+  "Phenytoin lowers its level, and it raises the phenytoin level.",
+  "Halve the ciclosporin dose and cut tacrolimus to one third, and check levels.",
+  "It raises midazolam and other CYP3A4 substrates.",
+  "If the omeprazole dose is 40 mg or more, halve it.",
+  "Take care with other drugs that prolong the QT interval."
  ],
  "contra": [
-  "Rifampicin, carbamazepine, phenobarbital or St John's wort",
-  "High-dose ritonavir; efavirenz 400 mg or more a day at standard doses",
-  "Pimozide, quinidine, ivabradine, ergot alkaloids, sirolimus and other listed CYP3A4 substrates",
-  "Hypersensitivity"
+  "Do not give it with rifampicin, carbamazepine, phenobarbital or St John's wort.",
+  "Do not give it with high-dose ritonavir, or at standard doses with efavirenz 400 mg or more a day.",
+  "Do not give it with pimozide, quinidine, ivabradine, ergot alkaloids, sirolimus or the other CYP3A4 substrates that the label lists.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Neurosurgical patients on carbamazepine or phenobarbital: switch, for example to levetiracetam, before starting",
-  "Not for rhino-orbito-cerebral mucormycosis: use liposomal amphotericin",
-  "Avoid sunlight on long courses"
+  "Change neurosurgical patients on carbamazepine or phenobarbital to another drug, such as levetiracetam, before starting it.",
+  "It is not for rhino-orbito-cerebral mucormycosis. Use liposomal amphotericin.",
+  "Avoid sunlight on long courses."
  ],
  "boxed": [],
  "admin": [
-  "IV infusion over 1 to 3 hours, no faster than 3 mg/kg per hour; not as a bolus",
-  "Oral: take at least 1 hour before or after food",
-  "Switch IV to oral when clinically appropriate"
+  "Infuse it IV over 1 to 3 hours, no faster than 3 mg/kg per hour, and never as a bolus.",
+  "Take the oral form at least 1 hour before or after food.",
+  "Change from IV to oral when it is clinically appropriate."
  ],
  "monitor": [
-  "Liver tests at baseline, weekly for the first month, then monthly",
-  "Potassium, magnesium and calcium; ECG if QT risk",
-  "Trough levels where available",
-  "Visual symptoms and skin"
+  "Check liver tests at baseline, every week for the first month, and then every month.",
+  "Check potassium, magnesium and calcium, and the ECG if QT prolongation is a risk.",
+  "Check trough levels where available.",
+  "Ask about vision, and look at the skin."
  ],
  "refs": [
   "r3n_vfend",

@@ -19039,7 +19039,7 @@
    "class": "Short-acting opioid (IV)",
    "topics": [],
    "pd": [
-    "Mu-opioid agonist. Most of the drug is un-ionised at body pH, so it crosses into the brain faster than fentanyl and wears off sooner."
+    "It is a mu-opioid agonist. Most of the drug is un-ionised at body pH, so it crosses into the brain faster than fentanyl and wears off sooner."
    ],
    "pk": [
     [
@@ -19106,28 +19106,28 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to alfentanil or other opioids"
+    "Do not give it after hypersensitivity to alfentanil or another opioid."
    ],
    "interactions": [
-    "CYP3A4 inhibitors (erythromycin, clarithromycin, azoles): prolonged breathing depression",
-    "Benzodiazepines, propofol and other sedatives: additive hypotension and breathing depression",
-    "MAO inhibitors: avoid within 14 days"
+    "CYP3A4 inhibitors such as erythromycin, clarithromycin and azoles prolong the depression of breathing.",
+    "Benzodiazepines, propofol and other sedatives add to hypotension and depressed breathing.",
+    "Avoid it within 14 days of an MAO inhibitor."
    ],
    "adverse": [
-    "Slow breathing",
-    "Hypotension, bradycardia",
-    "Nausea and vomiting, itching",
-    "Apnoea",
-    "Chest wall rigidity with fast or large doses",
-    "Serotonin syndrome with interacting drugs"
+    "Breathing slows.",
+    "Hypotension and bradycardia are common.",
+    "Nausea, vomiting and itching may occur.",
+    "Apnoea can occur.",
+    "The chest wall can become rigid with fast or large doses.",
+    "Serotonin syndrome can occur with interacting drugs."
    ],
    "monitor": [
-    "Oxygen saturation, capnography, blood pressure",
-    "Breathing for some time after the last dose"
+    "Monitor oxygen saturation, capnography and blood pressure.",
+    "Watch breathing for some time after the last dose."
    ],
    "special": [
-    "Raised ICP without controlled ventilation: carbon dioxide rises and so does ICP",
-    "Older or frail patients: reduce the dose"
+    "When ICP is raised and ventilation is not controlled, carbon dioxide rises and ICP rises with it.",
+    "Reduce the dose in older or frail patients."
    ],
    "refs": [
     "r5_alfentanil"
@@ -20116,7 +20116,7 @@
     "crypto-meningitis"
    ],
    "pd": [
-    "Binds ergosterol in the fungal membrane and makes pores, so the cell leaks and dies."
+    "It binds ergosterol in the fungal membrane and makes pores, so the cell leaks and dies."
    ],
    "pk": [
     [
@@ -20175,32 +20175,32 @@
     ]
    ],
    "contra": [
-    "Allergy to amphotericin B, unless the infection is life-threatening and nothing else will work"
+    "Do not give it in allergy to amphotericin B, unless the infection is life-threatening and nothing else will work."
    ],
    "interactions": [
-    "Aminoglycosides, vancomycin, colistin, ciclosporin and contrast: more kidney injury",
-    "Steroids and diuretics: lower potassium",
-    "Digoxin: toxicity from low potassium",
-    "Flucytosine: levels rise as the kidney fails"
+    "Aminoglycosides, vancomycin, colistin, ciclosporin and contrast add to kidney injury.",
+    "Steroids and diuretics lower potassium further.",
+    "Low potassium makes digoxin toxic.",
+    "Flucytosine levels rise as the kidney fails."
    ],
    "adverse": [
-    "Fever, chills and rigors during the infusion",
-    "Kidney injury",
-    "Low potassium and low magnesium",
-    "Anaemia",
-    "Phlebitis",
-    "Cardiac arrest after an overdose or a rapid infusion",
-    "Arrhythmia from low potassium",
-    "Anaphylaxis"
+    "Fever, chills and rigors are common during the infusion.",
+    "The kidney is often injured.",
+    "Potassium and magnesium fall.",
+    "Anaemia may develop.",
+    "Phlebitis may occur.",
+    "An overdose or a rapid infusion can cause cardiac arrest.",
+    "Low potassium can cause arrhythmia.",
+    "Anaphylaxis can occur."
    ],
    "monitor": [
-    "Creatinine, potassium and magnesium every day at first, then at least twice a week",
-    "Haemoglobin weekly",
-    "Temperature, pulse and blood pressure every 30 minutes during the first infusion"
+    "Check creatinine, potassium and magnesium every day at first, then at least twice a week.",
+    "Check haemoglobin every week.",
+    "During the first infusion check temperature, pulse and blood pressure every 30 minutes."
    ],
    "special": [
-    "Existing kidney impairment",
-    "Heart disease"
+    "Take care in existing kidney impairment.",
+    "Take care in heart disease."
    ],
    "refs": [
     "r9_ampho_b",
@@ -21001,7 +21001,7 @@
     "ponv-craniotomy"
    ],
    "pd": [
-    "Blocks neurokinin-1 receptors for substance P in the vomiting centre and the nucleus of the solitary tract."
+    "It blocks neurokinin-1 receptors for substance P in the vomiting centre and the nucleus of the solitary tract."
    ],
    "pk": [
     [
@@ -21052,29 +21052,29 @@
     ]
    ],
    "contra": [
-    "Use with pimozide",
-    "Hypersensitivity"
+    "Do not give it with pimozide.",
+    "Do not give it to a patient with hypersensitivity to it."
    ],
    "interactions": [
-    "Dexamethasone and methylprednisolone levels rise with the chemotherapy regimen: reduce the steroid dose used as an antiemetic",
-    "Hormonal contraceptives: reduced effect for 28 days; use a back-up method",
-    "Warfarin: check the INR 7 to 10 days later",
-    "Pimozide: contraindicated",
-    "Phenytoin, carbamazepine and rifampicin lower its level"
+    "With the chemotherapy regimen dexamethasone and methylprednisolone levels rise. Reduce the steroid dose if it is used as an antiemetic.",
+    "Hormonal contraceptives work less well for 28 days, so use a back-up method.",
+    "With warfarin check the INR 7 to 10 days later.",
+    "Pimozide is contraindicated.",
+    "Phenytoin, carbamazepine and rifampicin lower its level."
    ],
    "adverse": [
-    "Fatigue",
-    "Constipation or diarrhoea",
-    "Hiccups, headache",
-    "Hypersensitivity, including anaphylaxis",
-    "Stevens-Johnson syndrome (rare)"
+    "Tiredness may occur.",
+    "Constipation or diarrhoea may occur.",
+    "Hiccups and headache may occur.",
+    "Hypersensitivity can occur, including anaphylaxis.",
+    "Stevens-Johnson syndrome is rare."
    ],
    "monitor": [
-    "Nausea scores and rescue antiemetic use",
-    "INR in patients on warfarin"
+    "Record nausea scores and use of rescue antiemetics.",
+    "Check the INR in patients on warfarin."
    ],
    "special": [
-    "Not studied for vomiting that has already started"
+    "It has not been studied for vomiting that has already started."
    ],
    "refs": [
     "r5_aprepitant",
@@ -21092,7 +21092,7 @@
    "class": "Direct thrombin inhibitor (IV)",
    "topics": [],
    "pd": [
-    "Binds directly and reversibly to the active site of thrombin, free and clot-bound, without needing antithrombin."
+    "It binds directly and reversibly to the active site of thrombin, free and clot-bound, without needing antithrombin."
    ],
    "pk": [
     [
@@ -21152,27 +21152,27 @@
     ]
    ],
    "contra": [
-    "Major active bleeding",
-    "Hypersensitivity"
+    "Do not give it during major active bleeding.",
+    "Do not give it to a patient with hypersensitivity to it."
    ],
    "interactions": [
-    "Warfarin: the INR reads falsely high on both drugs; overlap for at least 5 days and recheck the INR 4 to 6 hours after stopping argatroban",
-    "Thrombolytics and antiplatelets: more bleeding, including intracranial"
+    "With warfarin the INR reads falsely high. Overlap the two for at least 5 days, and check the INR again 4 to 6 hours after stopping argatroban.",
+    "Thrombolytics and antiplatelets add to bleeding, including intracranial bleeding."
    ],
    "adverse": [
-    "Minor bleeding",
-    "Hypotension, fever, diarrhoea",
-    "Major bleeding, including intracranial haemorrhage",
-    "Hypersensitivity"
+    "Minor bleeding is common.",
+    "Hypotension, fever and diarrhoea may occur.",
+    "Major bleeding can occur, including intracranial haemorrhage.",
+    "Hypersensitivity can occur."
    ],
    "monitor": [
-    "aPTT 2 hours after starting and after each change",
-    "Platelets, haemoglobin and neurological checks",
-    "Liver function"
+    "Check aPTT 2 hours after starting and after each change.",
+    "Check platelets and haemoglobin, and examine the nervous system.",
+    "Check liver function."
    ],
    "special": [
-    "Recent brain or spine surgery, lumbar puncture, severe hypertension",
-    "No antidote: stop the infusion"
+    "Take care after recent brain or spine surgery or lumbar puncture, and in severe hypertension.",
+    "It has no antidote. Stop the infusion."
    ],
    "refs": [
     "r5_argatroban"
@@ -22198,7 +22198,7 @@
    "class": "Monobactam",
    "topics": [],
    "pd": [
-    "Binds penicillin-binding protein 3 of Gram-negative bacteria and stops the cell wall from forming. Metallo-beta-lactamases cannot break it down, but other enzymes can."
+    "It binds penicillin-binding protein 3 of Gram-negative bacteria and stops the cell wall from forming. Metallo-beta-lactamases cannot break it down, but other enzymes can."
    ],
    "pk": [
     [
@@ -22257,28 +22257,28 @@
     ]
    ],
    "contra": [
-    "Allergy to aztreonam"
+    "Do not give it in allergy to aztreonam."
    ],
    "interactions": [
-    "Imipenem and cefoxitin induce enzymes that destroy it. Do not combine them",
-    "Aminoglycosides: watch the kidney function"
+    "Imipenem and cefoxitin induce enzymes that destroy it, so do not combine them.",
+    "With aminoglycosides watch the kidney function."
    ],
    "adverse": [
-    "Phlebitis and pain at the injection site",
-    "Diarrhoea, nausea",
-    "Rash",
-    "Low neutrophils in children under 2 years",
-    "Anaphylaxis (rare)",
-    "Clostridioides difficile colitis",
-    "Toxic epidermal necrolysis (rare)",
-    "Seizures"
+    "Phlebitis and pain at the injection site may occur.",
+    "Diarrhoea and nausea may occur.",
+    "A rash may appear.",
+    "Neutrophils may fall in children under 2 years.",
+    "Anaphylaxis is rare.",
+    "Clostridioides difficile colitis can follow.",
+    "Toxic epidermal necrolysis is rare.",
+    "Seizures can occur."
    ],
    "monitor": [
-    "Creatinine",
-    "Liver tests and blood count in long courses"
+    "Check creatinine.",
+    "Check liver tests and the blood count in long courses."
    ],
    "special": [
-    "Severe allergy to ceftazidime: the two share a side chain, so cross-reaction is possible"
+    "It shares a side chain with ceftazidime, so a patient with a severe allergy to ceftazidime may react to it."
    ],
    "refs": [
     "r9_aztreonam",
@@ -22447,7 +22447,7 @@
     "meningitis"
    ],
    "pd": [
-    "Binds penicillin-binding proteins and stops cell-wall cross-linking, so growing bacteria burst."
+    "It binds penicillin-binding proteins and stops the cell wall cross-linking, so growing bacteria burst."
    ],
    "pk": [
     [
@@ -22527,30 +22527,30 @@
     ]
    ],
    "contra": [
-    "Previous anaphylaxis or severe skin reaction to a penicillin"
+    "Do not give it after anaphylaxis or a severe skin reaction to a penicillin."
    ],
    "interactions": [
-    "Probenecid raises levels",
-    "Methotrexate: reduced clearance",
-    "Aminoglycosides: do not mix in the same line"
+    "Probenecid raises its level.",
+    "It reduces methotrexate clearance.",
+    "Do not mix it with aminoglycosides in the same line."
    ],
    "adverse": [
-    "Diarrhoea",
-    "Vein irritation",
-    "Rash",
-    "Anaphylaxis",
-    "Seizures at high dose, mainly in kidney failure",
-    "Hyperkalaemia from the potassium salt",
-    "Jarisch-Herxheimer reaction when treating syphilis",
-    "Haemolytic anaemia, interstitial nephritis"
+    "Diarrhoea may occur.",
+    "The vein may be irritated.",
+    "A rash may appear.",
+    "Anaphylaxis can occur.",
+    "High doses can cause seizures, mainly in kidney failure.",
+    "The potassium salt can cause hyperkalaemia.",
+    "A Jarisch-Herxheimer reaction can occur when treating syphilis.",
+    "Haemolytic anaemia and interstitial nephritis can occur."
    ],
    "monitor": [
-    "Potassium and creatinine",
-    "Seizures and level of consciousness",
-    "CSF follow-up in neurosyphilis as advised"
+    "Check potassium and creatinine.",
+    "Watch for seizures and changes in consciousness.",
+    "In neurosyphilis repeat the CSF examination as advised."
    ],
    "special": [
-    "Kidney impairment and epilepsy: seizure risk"
+    "Seizures are more likely in kidney impairment and epilepsy."
    ],
    "refs": [
     "r5_peng",
@@ -22595,7 +22595,7 @@
    "class": "Histamine analogue (vestibular)",
    "topics": [],
    "pd": [
-    "Weak H1 agonist and stronger H3 antagonist, thought to raise inner-ear blood flow and help vestibular compensation."
+    "It is a weak H1 agonist and a stronger H3 antagonist. It is thought to raise blood flow in the inner ear and help vestibular compensation."
    ],
    "pk": [
     [
@@ -22638,26 +22638,26 @@
     ]
    ],
    "contra": [
-    "Phaeochromocytoma",
-    "Hypersensitivity"
+    "Do not give it in phaeochromocytoma.",
+    "Do not give it to a patient with hypersensitivity to it."
    ],
    "interactions": [
-    "Antihistamines: may cancel each other out",
-    "MAO inhibitors, including selegiline: raise its level"
+    "Antihistamines and betahistine may cancel each other out.",
+    "MAO inhibitors, including selegiline, raise its level."
    ],
    "adverse": [
-    "Nausea, indigestion",
-    "Headache",
-    "Hypersensitivity, including anaphylaxis",
-    "Bronchospasm in asthma"
+    "Nausea and indigestion may occur.",
+    "Headache may occur.",
+    "Hypersensitivity can occur, including anaphylaxis.",
+    "In asthma bronchospasm can occur."
    ],
    "monitor": [
-    "Review after a few months; stop if there is no benefit"
+    "Review it after a few months, and stop it if there is no benefit."
    ],
    "special": [
-    "Asthma",
-    "Peptic ulcer, now or in the past",
-    "Vertigo with new headache, unsteady gait or focal signs: exclude posterior fossa stroke first"
+    "Take care in asthma.",
+    "Take care in present or past peptic ulcer.",
+    "In vertigo with new headache, unsteady gait or focal signs exclude posterior fossa stroke first."
    ],
    "refs": [
     "r7_betahistine",
@@ -22785,7 +22785,7 @@
    "class": "Direct thrombin inhibitor (IV)",
    "topics": [],
    "pd": [
-    "Binds thrombin directly at two sites, including thrombin already in a clot, without needing antithrombin."
+    "It binds thrombin directly at two sites, including thrombin already in a clot, without needing antithrombin."
    ],
    "pk": [
     [
@@ -22841,28 +22841,28 @@
     ]
    ],
    "contra": [
-    "Active major bleeding",
-    "Hypersensitivity"
+    "Do not give it during active major bleeding.",
+    "Do not give it to a patient with hypersensitivity to it."
    ],
    "interactions": [
-    "Heparin, warfarin, thrombolytics and IIb/IIIa blockers: more bleeding",
-    "Raises INR: take care when moving to warfarin"
+    "Heparin, warfarin, thrombolytics and IIb/IIIa blockers add to bleeding.",
+    "It raises the INR, so take care when moving to warfarin."
    ],
    "adverse": [
-    "Bleeding",
-    "Headache, back pain",
-    "Hypotension",
-    "Major or intracranial bleeding",
-    "Stent clot soon after stopping",
-    "Hypersensitivity"
+    "Bleeding is common.",
+    "Headache and back pain may occur.",
+    "Blood pressure may fall.",
+    "Major or intracranial bleeding can occur.",
+    "A stent can clot soon after it is stopped.",
+    "Hypersensitivity can occur."
    ],
    "monitor": [
-    "ACT in procedures; aPTT in HIT",
-    "Haemoglobin, platelets, creatinine"
+    "Follow the ACT in procedures and the aPTT in HIT.",
+    "Check haemoglobin, platelets and creatinine."
    ],
    "special": [
-    "Recent brain or spinal surgery or haemorrhage",
-    "Stagnant blood in a circuit can clot, because the drug breaks down there"
+    "Take care after recent brain or spinal surgery or haemorrhage.",
+    "Blood that stands still in a circuit can clot, because the drug breaks down there."
    ],
    "refs": [
     "r7_bivalirudin"
@@ -23937,7 +23937,7 @@
     "inr-anaes"
    ],
    "pd": [
-    "Reversibly blocks the platelet P2Y12 receptor for ADP."
+    "It reversibly blocks the platelet P2Y12 receptor for ADP."
    ],
    "pk": [
     [
@@ -23996,27 +23996,27 @@
     ]
    ],
    "contra": [
-    "Significant active bleeding",
-    "Hypersensitivity",
-    "Past stroke or TIA (European label)"
+    "Do not give it during significant active bleeding.",
+    "Do not give it to a patient with hypersensitivity to it.",
+    "The European label excludes past stroke or TIA."
    ],
    "interactions": [
-    "Clopidogrel and prasugrel do not work if given during the infusion",
-    "Heparin and other antithrombotics: more bleeding"
+    "Clopidogrel and prasugrel do not work if they are given during the infusion.",
+    "Heparin and other antithrombotics add to bleeding."
    ],
    "adverse": [
-    "Bleeding",
-    "Breathlessness",
-    "Intracranial or major bleeding",
-    "Anaphylaxis",
-    "Stent clot if the oral drug is late"
+    "Bleeding is common.",
+    "Breathlessness may occur.",
+    "Intracranial or other major bleeding can occur.",
+    "Anaphylaxis can occur.",
+    "A stent can clot if the oral drug is given late."
    ],
    "monitor": [
-    "Neurological checks",
-    "Platelet function test if available"
+    "Examine the nervous system repeatedly.",
+    "Use a platelet function test if available."
    ],
    "special": [
-    "Recent infarct or haemorrhage"
+    "Take care after a recent infarct or haemorrhage."
    ],
    "refs": [
     "r8_cangrelor"
@@ -24069,7 +24069,7 @@
     "epilepsy-asm"
    ],
    "pd": [
-    "Reduces neuronal excitability through several targets, including GPR55 and TRPV1. It does not act on CB1 receptors to cause a high."
+    "It reduces neuronal excitability through several targets, including GPR55 and TRPV1. It does not act on CB1 receptors, so it causes no high."
    ],
    "pk": [
     [
@@ -24119,31 +24119,31 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to cannabidiol or sesame oil"
+    "Do not give it to a patient with hypersensitivity to cannabidiol or sesame oil."
    ],
    "interactions": [
-    "Clobazam: its active metabolite rises about threefold; lower clobazam if drowsy",
-    "Valproate: more liver enzyme rises",
-    "Raises everolimus, sirolimus, tacrolimus, phenytoin and diazepam",
-    "Rifampicin and other strong inducers lower its level"
+    "The active metabolite of clobazam rises about threefold. Lower the clobazam dose if the patient is drowsy.",
+    "With valproate, liver enzymes rise more often.",
+    "It raises the levels of everolimus, sirolimus, tacrolimus, phenytoin and diazepam.",
+    "Rifampicin and other strong enzyme inducers lower its level."
    ],
    "adverse": [
-    "Sleepiness",
-    "Poor appetite, diarrhoea, weight loss",
-    "Rash, fatigue",
-    "Raised liver enzymes, mostly with valproate or high doses",
-    "Heavy sedation with clobazam",
-    "Pneumonia",
-    "Suicidal thoughts (all antiseizure medicines)"
+    "Sleepiness and fatigue are common.",
+    "Poor appetite, diarrhoea and weight loss may occur.",
+    "A rash may appear.",
+    "Liver enzymes can rise, mostly with valproate or at high doses.",
+    "Heavy sedation can occur with clobazam.",
+    "Pneumonia has been reported.",
+    "Suicidal thoughts can occur, as with all antiseizure medicines."
    ],
    "monitor": [
-    "ALT, AST and bilirubin before starting, then at 1, 3 and 6 months",
-    "Repeat within a month of any change in dose or in valproate",
-    "Weight and sedation"
+    "Check ALT, AST and bilirubin before starting, then at 1, 3 and 6 months.",
+    "Repeat them within a month of any change in its dose or in valproate.",
+    "Follow weight and sedation."
    ],
    "special": [
-    "Raised liver enzymes at baseline",
-    "Alcohol and other sedatives"
+    "Take care if liver enzymes are already raised at baseline.",
+    "Alcohol and other sedatives add to the sleepiness."
    ],
    "refs": [
     "r7_epidiolex"
@@ -24478,7 +24478,7 @@
    "class": "Echinocandin antifungal",
    "topics": [],
    "pd": [
-    "Blocks glucan synthase, so the fungal cell wall weakens and bursts."
+    "It blocks glucan synthase, so the fungal cell wall weakens and bursts."
    ],
    "pk": [
     [
@@ -24537,28 +24537,28 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to an echinocandin"
+    "Do not give it after hypersensitivity to an echinocandin."
    ],
    "interactions": [
-    "Phenytoin, carbamazepine and dexamethasone: consider 70 mg daily",
-    "Rifampicin: 70 mg daily",
-    "Ciclosporin: liver enzymes rise",
-    "Tacrolimus: level falls"
+    "With phenytoin, carbamazepine or dexamethasone consider 70 mg daily.",
+    "With rifampicin give 70 mg daily.",
+    "With ciclosporin liver enzymes rise.",
+    "The tacrolimus level falls."
    ],
    "adverse": [
-    "Fever, chills, rash",
-    "Raised liver enzymes",
-    "Low potassium",
-    "Anaphylaxis",
-    "Hepatitis",
-    "Severe skin reactions"
+    "Fever, chills and rash may occur.",
+    "Liver enzymes may rise.",
+    "Potassium may fall.",
+    "Anaphylaxis can occur.",
+    "Hepatitis can occur.",
+    "Severe skin reactions can occur."
    ],
    "monitor": [
-    "Liver tests, potassium",
-    "Repeat blood cultures; eye examination in candidaemia"
+    "Check liver tests and potassium.",
+    "In candidaemia repeat blood cultures and examine the eyes."
    ],
    "special": [
-    "Brain, eye or urinary Candida: choose another drug"
+    "For Candida in the brain, eye or urine choose another drug."
    ],
    "refs": [
     "r8_caspofungin"
@@ -24880,28 +24880,28 @@
     ]
    ],
    "contra": [
-    "Allergy to cefoperazone, sulbactam or any other beta-lactam"
+    "Do not give it in allergy to cefoperazone, sulbactam or any other beta-lactam."
    ],
    "interactions": [
-    "Alcohol: flushing, sweating and a fast pulse, up to 5 days after the last dose",
-    "Warfarin and other anticoagulants: more bleeding"
+    "Alcohol causes flushing, sweating and a fast pulse, up to 5 days after the last dose.",
+    "Warfarin and other anticoagulants add to bleeding."
    ],
    "adverse": [
-    "Diarrhoea, nausea and vomiting",
-    "Rash and itching",
-    "Phlebitis and fever",
-    "Bleeding from low vitamin K, sometimes fatal",
-    "Anaphylaxis",
-    "Clostridioides difficile colitis",
-    "Low neutrophils or platelets"
+    "Diarrhoea, nausea and vomiting may occur.",
+    "Rash and itching may occur.",
+    "Phlebitis and fever may occur.",
+    "Low vitamin K can cause bleeding, which is sometimes fatal.",
+    "Anaphylaxis can occur.",
+    "Clostridioides difficile colitis can follow.",
+    "Neutrophils or platelets can fall."
    ],
    "monitor": [
-    "Prothrombin time (INR) twice a week and before any procedure",
-    "Give vitamin K if the INR rises or the patient is not eating",
-    "Blood count in long courses"
+    "Check the prothrombin time (INR) twice a week and before any procedure.",
+    "Give vitamin K if the INR rises or the patient is not eating.",
+    "Check the blood count in long courses."
    ],
    "special": [
-    "Poor nutrition, long courses, liver disease or recent craniotomy: the risk of bleeding is higher"
+    "The risk of bleeding is higher with poor nutrition, long courses, liver disease or recent craniotomy."
    ],
    "refs": [
     "r9_magnex"
@@ -24927,7 +24927,7 @@
     "brain-abscess"
    ],
    "pd": [
-    "Binds penicillin-binding proteins and stops bacterial cell-wall building. It resists many beta-lactamases, but not ESBLs."
+    "It binds penicillin-binding proteins and stops bacteria building their cell wall. It resists many beta-lactamases, but not ESBLs."
    ],
    "pk": [
     [
@@ -24995,31 +24995,31 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to a cephalosporin",
-    "Severe immediate reaction to a penicillin: seek advice"
+    "Do not give it after hypersensitivity to a cephalosporin.",
+    "After a severe immediate reaction to a penicillin, seek advice first."
    ],
    "interactions": [
-    "Probenecid raises the level",
-    "Aminoglycosides: more kidney injury; do not mix in one syringe"
+    "Probenecid raises its level.",
+    "Aminoglycosides add to kidney injury. Do not mix them in one syringe."
    ],
    "adverse": [
-    "Diarrhoea",
-    "Rash",
-    "Vein irritation",
-    "Anaphylaxis",
-    "Encephalopathy and seizures, mostly in kidney failure",
-    "Neutropenia with long courses",
-    "C. difficile colitis",
-    "Arrhythmia after a rapid central-line bolus"
+    "Diarrhoea may occur.",
+    "A rash may appear.",
+    "The vein may be irritated.",
+    "Anaphylaxis can occur.",
+    "Encephalopathy and seizures can occur, mostly in kidney failure.",
+    "Long courses can cause neutropenia.",
+    "C. difficile colitis can follow.",
+    "A rapid bolus through a central line can cause arrhythmia."
    ],
    "monitor": [
-    "Clinical response and repeat CSF if not improving",
-    "Blood count if longer than 10 days",
-    "Creatinine"
+    "Follow the clinical response, and repeat the CSF examination if the patient is not improving.",
+    "Check the blood count if treatment lasts longer than 10 days.",
+    "Check creatinine."
    ],
    "special": [
-    "Does not cover Listeria: add ampicillin when at risk",
-    "Does not reliably cover Pseudomonas"
+    "It does not cover Listeria, so add ampicillin when the patient is at risk.",
+    "It does not reliably cover Pseudomonas."
    ],
    "refs": [
     "r6_cefotaxime",
@@ -25228,25 +25228,25 @@
     ]
    ],
    "contra": [
-    "Serious cephalosporin allergy"
+    "Do not give it in serious cephalosporin allergy."
    ],
    "interactions": [
-    "Probenecid: avoid",
-    "Can give false urine glucose readings with copper tests"
+    "Avoid probenecid.",
+    "Copper tests can give falsely high urine glucose readings."
    ],
    "adverse": [
-    "Diarrhoea, nausea, vomiting",
-    "Positive Coombs test",
-    "Encephalopathy, jerks and seizures if not reduced in kidney failure",
-    "Anaphylaxis",
-    "C. difficile colitis"
+    "Diarrhoea, nausea and vomiting may occur.",
+    "The Coombs test may be positive.",
+    "If the dose is not reduced in kidney failure, encephalopathy, jerks and seizures can occur.",
+    "Anaphylaxis can occur.",
+    "C. difficile colitis can follow."
    ],
    "monitor": [
-    "Creatinine daily while unstable",
-    "Sensitivity report, including enzyme type"
+    "Check creatinine every day while the patient is unstable.",
+    "Check the sensitivity report, including the enzyme type."
    ],
    "special": [
-    "Changing kidney function: check daily and re-dose"
+    "When kidney function is changing, check it every day and adjust the dose."
    ],
    "refs": [
     "r8_avycaz"
@@ -25833,7 +25833,7 @@
     "meningitis"
    ],
    "pd": [
-    "Binds the bacterial 50S ribosome and stops protein synthesis. It kills the common meningitis bacteria."
+    "It binds the bacterial 50S ribosome and stops protein synthesis. It kills the common meningitis bacteria."
    ],
    "pk": [
     [
@@ -25880,29 +25880,29 @@
     ]
    ],
    "contra": [
-    "Past reaction to chloramphenicol",
-    "Minor infections or prophylaxis"
+    "Do not give it after a reaction to chloramphenicol.",
+    "Do not give it for minor infections or prophylaxis."
    ],
    "interactions": [
-    "Raises phenytoin and warfarin",
-    "Phenobarbital and rifampicin lower its level",
-    "Other marrow-suppressing drugs: avoid"
+    "It raises phenytoin and warfarin.",
+    "Phenobarbital and rifampicin lower its level.",
+    "Avoid other drugs that suppress the marrow."
    ],
    "adverse": [
-    "Nausea, diarrhoea",
-    "Dose-related, reversible marrow suppression",
-    "Aplastic anaemia, not dose-related, often fatal",
-    "Grey baby syndrome",
-    "Optic and peripheral neuropathy in long courses"
+    "Nausea and diarrhoea may occur.",
+    "Higher doses suppress the marrow, and this reverses.",
+    "Aplastic anaemia does not depend on the dose and is often fatal.",
+    "Newborns can develop the grey baby syndrome.",
+    "Long courses can cause optic and peripheral neuropathy."
    ],
    "monitor": [
-    "Blood count before and every 2 days",
-    "Peak level about 10 to 20 mg/L in newborns and long courses",
-    "Vision in long courses"
+    "Check the blood count before treatment and every 2 days.",
+    "In newborns and long courses aim for a peak level of about 10 to 20 mg/L.",
+    "Check vision in long courses."
    ],
    "special": [
-    "Newborns",
-    "G6PD deficiency"
+    "Take care in newborns.",
+    "Take care in G6PD deficiency."
    ],
    "refs": [
     "r8_chloramphenicol"
@@ -26025,7 +26025,7 @@
    "class": "Fluoroquinolone antibiotic",
    "topics": [],
    "pd": [
-    "Blocks bacterial DNA gyrase and topoisomerase IV, stopping DNA copying."
+    "It blocks bacterial DNA gyrase and topoisomerase IV, which stops DNA copying."
    ],
    "pk": [
     [
@@ -26105,37 +26105,37 @@
     ]
    ],
    "contra": [
-    "Use with tizanidine",
-    "Hypersensitivity to a quinolone"
+    "Do not give it with tizanidine.",
+    "Do not give it after hypersensitivity to a quinolone."
    ],
    "interactions": [
-    "Tizanidine: contraindicated (severe hypotension)",
-    "Raises theophylline, clozapine and warfarin effect",
-    "Phenytoin: level can rise or fall, so check",
-    "NSAIDs: more seizures",
-    "Calcium, iron, magnesium, zinc and tube feeds block oral absorption: give 2 hours before or 6 hours after"
+    "It is contraindicated with tizanidine, because it causes severe hypotension.",
+    "It raises theophylline and clozapine, and strengthens warfarin.",
+    "The phenytoin level can rise or fall, so check it.",
+    "NSAIDs add to the risk of seizures.",
+    "Calcium, iron, magnesium, zinc and tube feeds block its absorption, so give it 2 hours before or 6 hours after them."
    ],
    "adverse": [
-    "Nausea, diarrhoea",
-    "Headache, dizziness",
-    "Seizures, confusion, psychosis",
-    "Tendon rupture",
-    "Peripheral neuropathy, which may be permanent",
-    "Myasthenic crisis",
-    "QT prolongation, low blood glucose",
-    "Aortic aneurysm rupture, C. difficile colitis"
+    "Nausea and diarrhoea are common.",
+    "Headache and dizziness may occur.",
+    "Seizures, confusion and psychosis can occur.",
+    "A tendon can rupture.",
+    "Peripheral neuropathy can occur and may be permanent.",
+    "It can bring on a myasthenic crisis.",
+    "The QT interval can lengthen, and blood glucose can fall.",
+    "An aortic aneurysm can rupture, and C. difficile colitis can follow."
    ],
    "monitor": [
-    "Mental state and seizures",
-    "Tendon pain or tingling: stop",
-    "ECG with other QT-prolonging drugs",
-    "Kidney function, glucose"
+    "Follow mental state, and watch for seizures.",
+    "Stop it if a tendon hurts or the limbs tingle.",
+    "Check the ECG with other drugs that prolong the QT interval.",
+    "Check kidney function and glucose."
    ],
    "special": [
-    "Myasthenia gravis: avoid",
-    "Epilepsy or a low seizure threshold",
-    "Known aortic aneurysm",
-    "Steroid use or age over 60: tendon rupture"
+    "Avoid it in myasthenia gravis.",
+    "Take care in epilepsy or a low seizure threshold.",
+    "Take care in a known aortic aneurysm.",
+    "Steroid use or age over 60 makes tendon rupture more likely."
    ],
    "refs": [
     "r6_cipro",
@@ -26323,7 +26323,7 @@
    "class": "Choline precursor (neuroprotectant)",
    "topics": [],
    "pd": [
-    "Supplies choline and cytidine, which cells use to make phosphatidylcholine for membranes. This protects neurons in animals, but the effect was not reproduced in large human trials."
+    "It supplies choline and cytidine, which cells use to make phosphatidylcholine for membranes. This protects neurones in animals, but large human trials did not reproduce the effect."
    ],
    "pk": [
     [
@@ -26357,22 +26357,22 @@
     ]
    ],
    "contra": [
-    "Allergy to citicoline"
+    "Do not give it in allergy to citicoline."
    ],
    "interactions": [
-    "Levodopa: the effect may increase"
+    "It may increase the effect of levodopa."
    ],
    "adverse": [
-    "Nausea and diarrhoea",
-    "Headache",
-    "Restlessness and poor sleep",
-    "Low blood pressure after a fast IV dose"
+    "Nausea and diarrhoea may occur.",
+    "Headache may occur.",
+    "Restlessness and poor sleep may occur.",
+    "A fast IV dose can lower blood pressure."
    ],
    "monitor": [
-    "Nothing specific"
+    "No specific monitoring is needed."
    ],
    "special": [
-    "Do not stop proven treatment in order to give it"
+    "Do not stop proven treatment in order to give it."
    ],
    "refs": [
     "r9_ictus",
@@ -26620,7 +26620,7 @@
     "prophylaxis"
    ],
    "pd": [
-    "Binds the 50S ribosome and stops bacterial protein building, including toxins."
+    "It binds the 50S ribosome and stops bacteria making proteins, including toxins."
    ],
    "pk": [
     [
@@ -26692,29 +26692,29 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to clindamycin or lincomycin"
+    "Do not give it after hypersensitivity to clindamycin or lincomycin."
    ],
    "interactions": [
-    "Neuromuscular blockers: longer paralysis",
-    "Erythromycin: blocks its effect",
-    "Rifampicin lowers its level"
+    "It prolongs the paralysis from neuromuscular blockers.",
+    "Erythromycin blocks its effect.",
+    "Rifampicin lowers its level."
    ],
    "adverse": [
-    "Diarrhoea, nausea",
-    "Rash",
-    "Metallic taste with fast infusion",
-    "C. difficile colitis",
-    "Severe skin reactions",
-    "Hypotension or cardiac arrest if infused too fast"
+    "Diarrhoea and nausea are common.",
+    "A rash may appear.",
+    "A fast infusion causes a metallic taste.",
+    "C. difficile colitis can follow.",
+    "Severe skin reactions can occur.",
+    "Infusing it too fast can cause hypotension or cardiac arrest."
    ],
    "monitor": [
-    "Stool frequency, during and for weeks after treatment",
-    "Liver and kidney tests in long courses",
-    "Local resistance (D-test)"
+    "Ask how often the bowels open, during treatment and for weeks after.",
+    "Check liver and kidney tests in long courses.",
+    "Check local resistance (D-test)."
    ],
    "special": [
-    "Previous colitis",
-    "Myasthenia gravis: may add to weakness"
+    "Take care after previous colitis.",
+    "It may add to weakness in myasthenia gravis."
    ],
    "refs": [
     "r6_clinda",
@@ -27303,7 +27303,7 @@
    "class": "Penicillinase-resistant penicillin",
    "topics": [],
    "pd": [
-    "Blocks bacterial cell-wall cross-linking and resists staphylococcal penicillinase."
+    "It blocks the cross-linking of the bacterial cell wall and resists staphylococcal penicillinase."
    ],
    "pk": [
     [
@@ -27362,30 +27362,30 @@
     ]
    ],
    "contra": [
-    "Penicillin allergy"
+    "Do not give it in penicillin allergy."
    ],
    "interactions": [
-    "Probenecid raises its level",
-    "Warfarin: INR may fall",
-    "Methotrexate: cleared more slowly"
+    "Probenecid raises its level.",
+    "With warfarin the INR may fall.",
+    "Methotrexate is cleared more slowly."
    ],
    "adverse": [
-    "Nausea, diarrhoea",
-    "Rash",
-    "Vein irritation",
-    "Anaphylaxis",
-    "Hepatitis or cholestatic jaundice",
-    "Kidney inflammation",
-    "Low neutrophils in long courses",
-    "Seizures at very high doses"
+    "Nausea and diarrhoea may occur.",
+    "A rash may appear.",
+    "The vein may be irritated.",
+    "Anaphylaxis can occur.",
+    "Hepatitis or cholestatic jaundice can occur.",
+    "The kidney can become inflamed.",
+    "Long courses can lower neutrophils.",
+    "Very high doses can cause seizures."
    ],
    "monitor": [
-    "Blood count and liver tests weekly in long courses",
-    "Repeat blood cultures in bacteraemia"
+    "Check the blood count and liver tests every week in long courses.",
+    "In bacteraemia repeat blood cultures."
    ],
    "special": [
-    "Past jaundice with a penicillin",
-    "Newborns: may displace bilirubin"
+    "Take care if a penicillin has caused jaundice before.",
+    "In newborns it may displace bilirubin."
    ],
    "refs": [
     "r8_cloxacillin"
@@ -27413,7 +27413,7 @@
     "pd-treatment"
    ],
    "pd": [
-    "Blocks many receptors, with weak D2 and strong serotonin 5-HT2A blockade. The loose D2 binding explains why parkinsonism is rare."
+    "It blocks many receptors. It blocks D2 weakly and serotonin 5-HT2A strongly. It leaves D2 quickly, which explains why parkinsonism is rare."
    ],
    "pk": [
     [
@@ -27468,39 +27468,39 @@
     ]
    ],
    "contra": [
-    "Low white-cell count or previous clozapine-induced neutropenia",
-    "Uncontrolled epilepsy (UK label)",
-    "Paralytic ileus",
-    "Severe heart, kidney or liver disease (UK label)"
+    "Do not give it with a low white-cell count or after neutropenia from clozapine.",
+    "Do not give it in uncontrolled epilepsy (UK label).",
+    "Do not give it in paralytic ileus.",
+    "Do not give it in severe heart, kidney or liver disease (UK label)."
    ],
    "interactions": [
-    "Carbamazepine: avoid (marrow suppression, lower level)",
-    "Ciprofloxacin and fluvoxamine: large rise in level",
-    "Stopping smoking raises the level by up to half",
-    "Benzodiazepines: collapse or respiratory arrest reported",
-    "Other marrow-suppressing drugs: avoid"
+    "Avoid carbamazepine, because it suppresses the marrow and lowers the clozapine level.",
+    "Ciprofloxacin and fluvoxamine raise its level greatly.",
+    "Stopping smoking raises its level by up to half.",
+    "Collapse or respiratory arrest has been reported with benzodiazepines.",
+    "Avoid other drugs that suppress the marrow."
    ],
    "adverse": [
-    "Sleepiness, drooling",
-    "Dizziness, fast pulse",
-    "Constipation, weight gain",
-    "Severe neutropenia and infection",
-    "Seizures, dose-related",
-    "Myocarditis and cardiomyopathy, mostly in the first weeks",
-    "Severe constipation with bowel obstruction",
-    "Collapse from low blood pressure",
-    "Diabetes"
+    "Sleepiness and drooling are common.",
+    "Dizziness and a fast pulse are common.",
+    "Constipation and weight gain are common.",
+    "Severe neutropenia and infection can occur.",
+    "Seizures can occur and depend on the dose.",
+    "Myocarditis and cardiomyopathy can occur, mostly in the first weeks.",
+    "Severe constipation can obstruct the bowel.",
+    "Blood pressure can fall and cause collapse.",
+    "Diabetes can occur."
    ],
    "monitor": [
-    "Neutrophils before starting, weekly at first, then as the scheme sets",
-    "Troponin, CRP and ECG in the first month",
-    "Bowel habit, glucose, lipids, weight",
-    "Lying and standing blood pressure"
+    "Check neutrophils before starting, every week at first, and then as the scheme sets.",
+    "In the first month check troponin, CRP and the ECG.",
+    "Check bowel habit, glucose, lipids and weight.",
+    "Check blood pressure lying and standing."
    ],
    "special": [
-    "Dementia",
-    "Prostate enlargement or narrow-angle glaucoma",
-    "Infection or fever: check the neutrophil count the same day"
+    "Take care in dementia.",
+    "Take care in prostate enlargement or narrow-angle glaucoma.",
+    "In infection or fever check the neutrophil count the same day."
    ],
    "refs": [
     "r6_clozapine_uk",
@@ -27590,29 +27590,29 @@
     ]
    ],
    "contra": [
-    "Penicillin allergy",
-    "Past jaundice with co-amoxiclav"
+    "Do not give it in penicillin allergy.",
+    "Do not give it if co-amoxiclav has caused jaundice before."
    ],
    "interactions": [
-    "Warfarin: INR may rise",
-    "Methotrexate: cleared more slowly",
-    "Allopurinol: more rashes"
+    "With warfarin the INR may rise.",
+    "Methotrexate is cleared more slowly.",
+    "Allopurinol makes rashes more frequent."
    ],
    "adverse": [
-    "Diarrhoea, nausea",
-    "Thrush, rash",
-    "Cholestatic hepatitis, often after stopping",
-    "Anaphylaxis",
-    "C. difficile colitis",
-    "Severe skin reactions"
+    "Diarrhoea and nausea are common.",
+    "Thrush and rash may occur.",
+    "Cholestatic hepatitis can occur, often after stopping.",
+    "Anaphylaxis can occur.",
+    "C. difficile colitis can follow.",
+    "Severe skin reactions can occur."
    ],
    "monitor": [
-    "Liver tests in long courses",
-    "Kidney function"
+    "Check liver tests in long courses.",
+    "Check kidney function."
    ],
    "special": [
-    "Glandular fever: rash",
-    "Over 65 or courses beyond 14 days: more liver injury"
+    "In glandular fever it causes a rash.",
+    "Liver injury is more likely over the age of 65 or in courses beyond 14 days."
    ],
    "refs": [
     "r8_coamoxiclav"
@@ -28532,7 +28532,7 @@
     "nms-serotonin"
    ],
    "pd": [
-    "Blocks serotonin 5-HT1A and 5-HT2A receptors and histamine H1 receptors, with mild anticholinergic action."
+    "It blocks serotonin 5-HT1A and 5-HT2A receptors and histamine H1 receptors, and has a mild anticholinergic action."
    ],
    "pk": [
     [
@@ -28597,31 +28597,31 @@
     ]
    ],
    "contra": [
-    "Newborns and premature infants, and breastfeeding",
-    "Narrow-angle glaucoma",
-    "Urinary retention or bowel obstruction",
-    "Use with an MAO inhibitor (label)"
+    "Do not give it to newborns, premature infants or breastfeeding mothers.",
+    "Do not give it in narrow-angle glaucoma.",
+    "Do not give it in urinary retention or bowel obstruction.",
+    "The label contraindicates it with an MAO inhibitor."
    ],
    "interactions": [
-    "MAO inhibitors: contraindicated by the label (stronger anticholinergic effects)",
-    "Alcohol and sedatives: additive",
-    "Makes SSRIs less effective"
+    "The label contraindicates it with MAO inhibitors, which strengthen its anticholinergic effects.",
+    "Alcohol and sedatives add to the sleepiness.",
+    "It makes SSRIs less effective."
    ],
    "adverse": [
-    "Sleepiness",
-    "Dry mouth",
-    "Increased appetite and weight gain",
-    "Delirium, urinary retention",
-    "Paradoxical excitement in children",
-    "Seizures in overdose"
+    "Sleepiness is common.",
+    "The mouth may be dry.",
+    "Appetite and weight increase.",
+    "Delirium and urinary retention can occur.",
+    "Children can become excited instead of sleepy.",
+    "An overdose can cause seizures."
    ],
    "monitor": [
-    "Temperature, clonus, tone and heart rate",
-    "Sedation and urine output"
+    "Follow temperature, clonus, tone and heart rate.",
+    "Watch sedation and urine output."
    ],
    "special": [
-    "Older people: falls and confusion",
-    "Its anticholinergic action can hide or worsen fever from anticholinergic poisoning, which looks similar"
+    "Older people are prone to falls and confusion.",
+    "Anticholinergic poisoning looks similar, and cyproheptadine can hide or worsen its fever."
    ],
    "refs": [
     "r6_cypro",
@@ -29023,7 +29023,7 @@
    "class": "Lipopeptide antibiotic",
    "topics": [],
    "pd": [
-    "Inserts into the bacterial membrane with calcium and causes rapid loss of its electrical charge."
+    "With calcium it inserts into the bacterial membrane, which quickly loses its electrical charge."
    ],
    "pk": [
     [
@@ -29077,28 +29077,28 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity"
+    "Do not give it to a patient with hypersensitivity to it."
    ],
    "interactions": [
-    "Statins: consider pausing",
-    "Falsely raises INR with some reagents: sample just before the dose"
+    "Consider pausing statins.",
+    "It falsely raises the INR with some reagents, so take the sample just before the dose."
    ],
    "adverse": [
-    "Diarrhoea, headache",
-    "Raised CK",
-    "Myopathy and rhabdomyolysis",
-    "Eosinophilic pneumonia",
-    "Peripheral neuropathy",
-    "DRESS"
+    "Diarrhoea and headache may occur.",
+    "CK may rise.",
+    "Myopathy and rhabdomyolysis can occur.",
+    "Eosinophilic pneumonia can occur.",
+    "Peripheral neuropathy can occur.",
+    "DRESS can occur."
    ],
    "monitor": [
-    "CK weekly; stop if over 1000 U/L with symptoms, or over 2000 U/L",
-    "Kidney function",
-    "New cough or fever after 2 weeks"
+    "Check CK every week. Stop it if CK is over 1000 U/L with symptoms, or over 2000 U/L.",
+    "Check kidney function.",
+    "After 2 weeks watch for new cough or fever."
    ],
    "special": [
-    "Pneumonia: does not work",
-    "Left-sided endocarditis: not established"
+    "It does not work in pneumonia.",
+    "Its use in left-sided endocarditis is not established."
    ],
    "refs": [
     "r8_daptomycin"
@@ -29236,7 +29236,7 @@
     "spinal-emergencies"
    ],
    "pd": [
-    "Binds RANK ligand, so osteoclasts do not form or work."
+    "It binds RANK ligand, so osteoclasts do not form or work."
    ],
    "pk": [
     [
@@ -29299,28 +29299,28 @@
     ]
    ],
    "contra": [
-    "Low calcium until corrected",
-    "Pregnancy (osteoporosis product)"
+    "Do not give it until low calcium is corrected.",
+    "Do not give the osteoporosis product in pregnancy."
    ],
    "interactions": [
-    "Other calcium-lowering drugs: more low calcium",
-    "Never both denosumab products together"
+    "Other drugs that lower calcium add to low calcium.",
+    "Never give both denosumab products together."
    ],
    "adverse": [
-    "Back, muscle or limb pain",
-    "Tiredness, nausea",
-    "Severe low calcium with seizures or arrhythmia",
-    "Osteonecrosis of the jaw",
-    "Atypical thigh fractures",
-    "Several vertebral fractures after stopping",
-    "Serious infection"
+    "The back, muscles or limbs may hurt.",
+    "Tiredness and nausea may occur.",
+    "Calcium can fall severely and cause seizures or arrhythmia.",
+    "Osteonecrosis of the jaw can occur.",
+    "The thigh bone can break in an atypical way.",
+    "After stopping several vertebrae can fracture.",
+    "Serious infection can occur."
    ],
    "monitor": [
-    "Calcium before each dose, and within 2 weeks in kidney disease",
-    "Teeth, thigh pain"
+    "Check calcium before each dose, and within 2 weeks in kidney disease.",
+    "Ask about the teeth and about thigh pain."
    ],
    "special": [
-    "Dental work: finish first"
+    "Finish dental work first."
    ],
    "refs": [
     "r8_denosumab"
@@ -30448,7 +30448,7 @@
    "class": "Cardiac glycoside",
    "topics": [],
    "pd": [
-    "Blocks the sodium-potassium pump in heart muscle, raising calcium inside the cell, and increases vagal tone, which slows the AV node."
+    "It blocks the sodium-potassium pump in heart muscle, which raises calcium inside the cell. It also increases vagal tone, which slows the AV node."
    ],
    "pk": [
     [
@@ -30511,32 +30511,32 @@
     ]
    ],
    "contra": [
-    "Ventricular fibrillation",
-    "Hypersensitivity to digoxin"
+    "Do not give it in ventricular fibrillation.",
+    "Do not give it after hypersensitivity to digoxin."
    ],
    "interactions": [
-    "Amiodarone, verapamil, quinidine, macrolides and ciclosporin raise the level: cut the dose, often by half",
-    "Phenytoin and rifampicin can lower the level",
-    "Diuretics, steroids, amphotericin and mannitol: low potassium or magnesium brings on toxicity",
-    "IV calcium and suxamethonium: arrhythmia reports, so take care"
+    "Amiodarone, verapamil, quinidine, macrolides and ciclosporin raise its level, so cut the dose, often by half.",
+    "Phenytoin and rifampicin can lower its level.",
+    "Diuretics, steroids, amphotericin and mannitol lower potassium or magnesium, which brings on toxicity.",
+    "Arrhythmias have been reported with IV calcium and suxamethonium, so take care."
    ],
    "adverse": [
-    "Loss of appetite, nausea",
-    "Dizziness, fatigue",
-    "Any arrhythmia, typically atrial tachycardia with block or ventricular ectopics",
-    "Heart block",
-    "Confusion, yellow-green or blurred vision (toxicity)",
-    "Hyperkalaemia in acute overdose"
+    "Appetite may fall, and nausea may occur.",
+    "Dizziness and fatigue may occur.",
+    "It can cause any arrhythmia. The typical ones are atrial tachycardia with block and ventricular ectopics.",
+    "Heart block can occur.",
+    "Toxicity causes confusion and yellow-green or blurred vision.",
+    "An acute overdose raises potassium."
    ],
    "monitor": [
-    "Level at least 6 hours after a dose: 0.5 to 0.9 ng/mL in heart failure",
-    "Potassium, magnesium, creatinine",
-    "Pulse and ECG"
+    "Check the level at least 6 hours after a dose. In heart failure aim for 0.5 to 0.9 ng/mL.",
+    "Check potassium, magnesium and creatinine.",
+    "Check the pulse and ECG."
    ],
    "special": [
-    "Accessory pathway with atrial fibrillation (Wolff-Parkinson-White)",
-    "AV block without a pacemaker",
-    "Low potassium or magnesium"
+    "Take care in atrial fibrillation with an accessory pathway (Wolff-Parkinson-White).",
+    "Take care in AV block without a pacemaker.",
+    "Take care when potassium or magnesium is low."
    ],
    "refs": [
     "r6_digoxin"
@@ -30580,7 +30580,7 @@
     "acute-migraine"
    ],
    "pd": [
-    "Activates 5-HT1B and 5-HT1D receptors, narrowing dilated meningeal vessels and reducing release of inflammatory peptides from trigeminal nerve endings."
+    "It activates 5-HT1B and 5-HT1D receptors. This narrows dilated meningeal vessels and reduces the release of inflammatory peptides from trigeminal nerve endings."
    ],
    "pk": [
     [
@@ -30630,34 +30630,34 @@
     ]
    ],
    "contra": [
-    "Ischaemic heart disease, coronary spasm, peripheral arterial disease",
-    "Uncontrolled hypertension",
-    "Hemiplegic migraine or migraine with brainstem aura",
-    "Sepsis, recent vascular surgery",
-    "Severe kidney or liver disease",
-    "Pregnancy and breastfeeding"
+    "Do not give it in ischaemic heart disease, coronary spasm or peripheral arterial disease.",
+    "Do not give it in uncontrolled hypertension.",
+    "Do not give it in hemiplegic migraine or migraine with brainstem aura.",
+    "Do not give it in sepsis or after recent vascular surgery.",
+    "Do not give it in severe kidney or liver disease.",
+    "Do not give it in pregnancy or breastfeeding."
    ],
    "interactions": [
-    "Strong CYP3A4 inhibitors (macrolides, azoles, protease inhibitors): contraindicated",
-    "Triptans and other ergots: not within 24 hours",
-    "Vasoconstrictors and beta blockers: more vasoconstriction"
+    "Macrolides, azoles, protease inhibitors and other strong CYP3A4 inhibitors are contraindicated.",
+    "Do not give it within 24 hours of a triptan or another ergot.",
+    "Vasoconstrictors and beta blockers add to vasoconstriction."
    ],
    "adverse": [
-    "Nausea and vomiting",
-    "Tingling, flushing, dizziness",
-    "Injection-site reaction",
-    "Coronary spasm and myocardial infarction",
-    "Limb or cerebral ischaemia",
-    "Stroke",
-    "Pleural, retroperitoneal or valve fibrosis with long use"
+    "Nausea and vomiting are common.",
+    "Tingling, flushing and dizziness may occur.",
+    "The injection site may react.",
+    "Coronary spasm and myocardial infarction can occur.",
+    "The limbs or brain can become ischaemic.",
+    "Stroke can occur.",
+    "Long use can cause pleural, retroperitoneal or valve fibrosis."
    ],
    "monitor": [
-    "Blood pressure, chest pain and limb perfusion",
-    "ECG after the first dose if there are risk factors",
-    "Total dose per day and per week"
+    "Check blood pressure and limb perfusion, and ask about chest pain.",
+    "If there are risk factors, record an ECG after the first dose.",
+    "Add up the total dose per day and per week."
    ],
    "special": [
-    "Cardiac risk factors: give the first dose under supervision"
+    "If there are cardiac risk factors, give the first dose under supervision."
    ],
    "refs": [
     "r5_dhe"
@@ -30683,7 +30683,7 @@
    "class": "Calcium-channel blocker (rate-limiting)",
    "topics": [],
    "pd": [
-    "Blocks L-type calcium channels in the AV node and arteries, slowing conduction and relaxing vessels."
+    "It blocks L-type calcium channels in the AV node and arteries, which slows conduction and relaxes vessels."
    ],
    "pk": [
     [
@@ -30737,31 +30737,31 @@
     ]
    ],
    "contra": [
-    "Sick sinus syndrome or second- or third-degree AV block without a pacemaker",
-    "Severe hypotension or cardiogenic shock",
-    "Atrial fibrillation or flutter with an accessory pathway",
-    "Ventricular tachycardia"
+    "Do not give it in sick sinus syndrome, or in second- or third-degree AV block without a pacemaker.",
+    "Do not give it in severe hypotension or cardiogenic shock.",
+    "Do not give it in atrial fibrillation or flutter with an accessory pathway.",
+    "Do not give it in ventricular tachycardia."
    ],
    "interactions": [
-    "IV beta blockers: do not give within a few hours",
-    "Raises carbamazepine (toxicity), midazolam, statins, ciclosporin and digoxin",
-    "Phenytoin, phenobarbital and rifampicin lower its level"
+    "Do not give it within a few hours of an IV beta blocker.",
+    "It raises midazolam, statins, ciclosporin, digoxin and carbamazepine, which can become toxic.",
+    "Phenytoin, phenobarbital and rifampicin lower its level."
    ],
    "adverse": [
-    "Hypotension",
-    "Ankle swelling, headache",
-    "Constipation, flushing",
-    "Severe bradycardia or heart block",
-    "Worsening heart failure",
-    "Severe rash (rare)"
+    "Hypotension is common.",
+    "Ankles may swell, and headache may occur.",
+    "Constipation and flushing may occur.",
+    "Severe bradycardia or heart block can occur.",
+    "Heart failure can worsen.",
+    "A severe rash is rare."
    ],
    "monitor": [
-    "Continuous ECG and frequent blood pressure during IV use",
-    "Heart rate and signs of heart failure"
+    "During IV use monitor the ECG continuously and check blood pressure often.",
+    "Check heart rate, and look for signs of heart failure."
    ],
    "special": [
-    "Reduced ejection fraction",
-    "Raised ICP or stroke: avoid a sharp fall in blood pressure"
+    "Take care when the ejection fraction is reduced.",
+    "In raised ICP or stroke avoid a sharp fall in blood pressure."
    ],
    "refs": [
     "r6_diltiazem"
@@ -30918,7 +30918,7 @@
     "stroke-secondary"
    ],
    "pd": [
-    "Blocks phosphodiesterase and adenosine uptake, raising cyclic AMP in platelets and widening vessels."
+    "It blocks phosphodiesterase and adenosine uptake, which raises cyclic AMP in platelets and widens vessels."
    ],
    "pk": [
     [
@@ -30977,31 +30977,31 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity",
-    "Combination product: aspirin allergy, or asthma with nasal polyps"
+    "Do not give it to a patient with hypersensitivity to it.",
+    "Do not give the combination product in aspirin allergy, or in asthma with nasal polyps."
    ],
    "interactions": [
-    "Adenosine: much stronger effect; avoid or cut the adenosine dose sharply",
-    "Cholinesterase inhibitors such as pyridostigmine: may be opposed, so myasthenia can worsen",
-    "Anticoagulants and other antiplatelets: bleeding"
+    "It greatly strengthens adenosine. Avoid adenosine or cut its dose sharply.",
+    "It may oppose cholinesterase inhibitors such as pyridostigmine, so myasthenia can worsen.",
+    "Anticoagulants and other antiplatelets add to bleeding."
    ],
    "adverse": [
-    "Headache",
-    "Dizziness, flushing",
-    "Diarrhoea, nausea",
-    "Bleeding with aspirin",
-    "Worse angina or fast heart rate",
-    "Hypotension",
-    "Worse myasthenia gravis"
+    "Headache is common.",
+    "Dizziness and flushing may occur.",
+    "Diarrhoea and nausea may occur.",
+    "Bleeding can occur with aspirin.",
+    "Angina can worsen, and the heart can race.",
+    "Blood pressure can fall.",
+    "Myasthenia gravis can worsen."
    ],
    "monitor": [
-    "Headache in the first month",
-    "Bleeding",
-    "Blood pressure and angina"
+    "Ask about headache in the first month.",
+    "Look for bleeding.",
+    "Check blood pressure, and ask about angina."
    ],
    "special": [
-    "Unstable angina, recent infarction or aortic outflow obstruction",
-    "Stop 24 to 48 hours before a dipyridamole or adenosine stress test"
+    "Take care in unstable angina, after a recent infarction and in aortic outflow obstruction.",
+    "Stop it 24 to 48 hours before a dipyridamole or adenosine stress test."
    ],
    "refs": [
     "r6_aggrenox",
@@ -31161,7 +31161,7 @@
     "pd-treatment"
    ],
    "pd": [
-    "Blocks D2 receptors in the gut and the vomiting centre, which lies outside the blood-brain barrier."
+    "It blocks D2 receptors in the gut and in the vomiting centre, which lies outside the blood-brain barrier."
    ],
    "pk": [
     [
@@ -31212,28 +31212,28 @@
     ]
    ],
    "contra": [
-    "Prolonged QT, heart failure or conduction disease",
-    "Prolactinoma",
-    "Gut bleeding, blockage or perforation",
-    "Moderate or severe liver disease"
+    "Do not give it in prolonged QT, heart failure or conduction disease.",
+    "Do not give it in prolactinoma.",
+    "Do not give it in gut bleeding, blockage or perforation.",
+    "Do not give it in moderate or severe liver disease."
    ],
    "interactions": [
-    "Macrolides, azoles and other CYP3A4 blockers that prolong QT: contraindicated",
-    "Ondansetron, haloperidol, citalopram, amiodarone: more QT risk"
+    "Macrolides, azoles and other CYP3A4 blockers that prolong the QT interval are contraindicated.",
+    "Ondansetron, haloperidol, citalopram and amiodarone add to the QT risk."
    ],
    "adverse": [
-    "Dry mouth",
-    "Breast tenderness or milk",
-    "Ventricular arrhythmia, sudden death",
-    "Movement reactions (rare)"
+    "Dry mouth may occur.",
+    "The breasts may be tender or produce milk.",
+    "Ventricular arrhythmia and sudden death can occur.",
+    "Movement reactions are rare."
    ],
    "monitor": [
-    "ECG before and after starting if risk factors",
-    "Potassium and magnesium"
+    "If there are risk factors, check the ECG before and after starting.",
+    "Check potassium and magnesium."
    ],
    "special": [
-    "Over 60 years",
-    "Low potassium or magnesium"
+    "Take care over 60 years.",
+    "Take care when potassium or magnesium is low."
    ],
    "refs": [
     "r8_domperidone"
@@ -32094,7 +32094,7 @@
     "reversal"
    ],
    "pd": [
-    "Blocks factor Xa directly, reducing the thrombin burst and clot formation."
+    "It blocks factor Xa directly, which reduces thrombin generation and clot formation."
    ],
    "pk": [
     [
@@ -32158,31 +32158,31 @@
     ]
    ],
    "contra": [
-    "Active pathological bleeding",
-    "Hypersensitivity"
+    "Do not give it during active pathological bleeding.",
+    "Do not give it to a patient with hypersensitivity to it."
    ],
    "interactions": [
-    "Antiplatelets, NSAIDs, SSRIs: more bleeding",
-    "Rifampicin: avoid, lower level",
-    "Verapamil, quinidine, dronedarone, macrolides, azoles: higher level; see the label for dose rules",
-    "Phenytoin, carbamazepine, phenobarbital: may lower the level"
+    "Antiplatelets, NSAIDs and SSRIs add to bleeding.",
+    "Avoid rifampicin, which lowers its level.",
+    "Verapamil, quinidine, dronedarone, macrolides and azoles raise its level. See the label for the dose rules.",
+    "Phenytoin, carbamazepine and phenobarbital may lower its level."
    ],
    "adverse": [
-    "Bleeding, bruising",
-    "Anaemia",
-    "Rash, abnormal liver tests",
-    "Intracranial haemorrhage (less often than with warfarin)",
-    "Gastrointestinal bleeding",
-    "Spinal or epidural haematoma after neuraxial procedures"
+    "Bleeding and bruising are common.",
+    "Anaemia may develop.",
+    "A rash or abnormal liver tests may occur.",
+    "Intracranial haemorrhage can occur, though less often than with warfarin.",
+    "Gastrointestinal bleeding can occur.",
+    "A spinal or epidural haematoma can follow neuraxial procedures."
    ],
    "monitor": [
-    "Creatinine clearance (Cockcroft-Gault) and weight before starting, then at least yearly",
-    "Haemoglobin; signs of bleeding",
-    "Anti-Xa level calibrated for edoxaban in emergencies"
+    "Check creatinine clearance (Cockcroft-Gault) and weight before starting, then at least every year.",
+    "Check haemoglobin, and look for signs of bleeding.",
+    "In an emergency measure anti-Xa calibrated for edoxaban."
    ],
    "special": [
-    "Mechanical heart valve or moderate to severe mitral stenosis: not recommended",
-    "Antiphospholipid syndrome"
+    "It is not recommended with a mechanical heart valve or in moderate to severe mitral stenosis.",
+    "Take care in antiphospholipid syndrome."
    ],
    "refs": [
     "r5_savaysa",
@@ -32731,7 +32731,7 @@
     "inr-anaes"
    ],
    "pd": [
-    "Reversibly blocks the platelet IIb/IIIa receptor, the final step that links platelets through fibrinogen."
+    "It reversibly blocks the platelet IIb/IIIa receptor, the final step that links platelets through fibrinogen."
    ],
    "pk": [
     [
@@ -32790,31 +32790,31 @@
     ]
    ],
    "contra": [
-    "Stroke within 30 days, or any past haemorrhagic stroke",
-    "Active or recent bleeding (30 days)",
-    "Major surgery within 6 weeks",
-    "Blood pressure above 200/110 mmHg despite treatment",
-    "Dialysis"
+    "Do not give it within 30 days of a stroke, or after any haemorrhagic stroke.",
+    "Do not give it during active bleeding or within 30 days of it.",
+    "Do not give it within 6 weeks of major surgery.",
+    "Do not give it when blood pressure stays above 200/110 mmHg despite treatment.",
+    "Do not give it to a patient on dialysis."
    ],
    "interactions": [
-    "Thrombolytics, heparin and other antiplatelets: more bleeding",
-    "Tirofiban or another IIb/IIIa blocker: contraindicated"
+    "Thrombolytics, heparin and other antiplatelets add to bleeding.",
+    "It is contraindicated with tirofiban or another IIb/IIIa blocker."
    ],
    "adverse": [
-    "Bleeding at the puncture site",
-    "Hypotension",
-    "Intracranial haemorrhage",
-    "Major bleeding",
-    "Sudden severe low platelets",
-    "Anaphylaxis"
+    "The puncture site may bleed.",
+    "Blood pressure may fall.",
+    "Intracranial haemorrhage can occur.",
+    "Other major bleeding can occur.",
+    "Platelets can fall suddenly and severely.",
+    "Anaphylaxis can occur."
    ],
    "monitor": [
-    "Platelets at 4 to 6 hours, then daily",
-    "Neurological checks, puncture site, haemoglobin",
-    "Bleeding: stop the infusion; platelets if severe"
+    "Check platelets at 4 to 6 hours, then every day.",
+    "Examine the nervous system and the puncture site, and check haemoglobin.",
+    "If bleeding occurs, stop the infusion. Give platelets if it is severe."
    ],
    "special": [
-    "Platelets under 100,000/mm³"
+    "Take care when platelets are under 100,000/mm³."
    ],
    "refs": [
     "r7_eptifibatide"
@@ -32977,7 +32977,7 @@
    "class": "Carbapenem (no Pseudomonas cover)",
    "topics": [],
    "pd": [
-    "Blocks bacterial cell-wall synthesis and resists most beta-lactamases, including ESBL."
+    "It blocks bacterial cell-wall synthesis and resists most beta-lactamases, including ESBL."
    ],
    "pk": [
     [
@@ -33032,27 +33032,27 @@
     ]
    ],
    "contra": [
-    "Severe allergy to any beta-lactam",
-    "IM form: allergy to lidocaine-type anaesthetics"
+    "Do not give it in severe allergy to any beta-lactam.",
+    "Do not give the IM form in allergy to lidocaine-type anaesthetics."
    ],
    "interactions": [
-    "Valproate: level falls within a day or two and seizures return; use another antibiotic",
-    "Probenecid raises its level"
+    "The valproate level falls within a day or two and seizures return, so use another antibiotic.",
+    "Probenecid raises its level."
    ],
    "adverse": [
-    "Diarrhoea, nausea",
-    "Vein irritation, headache",
-    "Seizures and encephalopathy, most in kidney impairment",
-    "Anaphylaxis",
-    "C. difficile colitis"
+    "Diarrhoea and nausea may occur.",
+    "The vein may be irritated, and headache may occur.",
+    "Seizures and encephalopathy can occur, mostly in kidney impairment.",
+    "Anaphylaxis can occur.",
+    "C. difficile colitis can follow."
    ],
    "monitor": [
-    "Kidney function",
-    "New confusion or jerks"
+    "Check kidney function.",
+    "Watch for new confusion or jerks."
    ],
    "special": [
-    "Epilepsy or brain lesion",
-    "Meningitis: do not use"
+    "Take care in epilepsy or with a brain lesion.",
+    "Do not use it for meningitis."
    ],
    "refs": [
     "r8_ertapenem"
@@ -33190,7 +33190,7 @@
     "epilepsy-asm"
    ],
    "pd": [
-    "Binds the inactivated state of voltage-gated sodium channels, limiting repetitive firing of overactive neurons."
+    "It binds the inactivated state of voltage-gated sodium channels, which limits repetitive firing of overactive neurons."
    ],
    "pk": [
     [
@@ -33228,34 +33228,34 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to eslicarbazepine or oxcarbazepine",
-    "Second- or third-degree AV block (European label)"
+    "Do not give it after hypersensitivity to eslicarbazepine or oxcarbazepine.",
+    "The European label excludes second- or third-degree AV block."
    ],
    "interactions": [
-    "Oral contraceptives: levels fall, so use another or an additional method",
-    "Carbamazepine, phenytoin and phenobarbital lower its level; it can raise phenytoin",
-    "Oxcarbazepine: do not combine",
-    "Diuretics and desmopressin: more hyponatraemia"
+    "It lowers the level of oral contraceptives, so use another method or an additional one.",
+    "Carbamazepine, phenytoin and phenobarbital lower its level, and it can raise phenytoin.",
+    "Do not combine it with oxcarbazepine.",
+    "Diuretics and desmopressin make hyponatraemia more likely."
    ],
    "adverse": [
-    "Dizziness, sleepiness, unsteadiness",
-    "Nausea, vomiting",
-    "Double or blurred vision",
-    "Headache, tremor",
-    "Hyponatraemia",
-    "Stevens-Johnson syndrome, DRESS",
-    "PR prolongation and AV block",
-    "Suicidal thoughts",
-    "Liver injury"
+    "Dizziness, sleepiness and unsteadiness are common.",
+    "Nausea and vomiting may occur.",
+    "Vision may be double or blurred.",
+    "Headache and tremor may occur.",
+    "Hyponatraemia can develop.",
+    "Stevens-Johnson syndrome and DRESS can occur.",
+    "The PR interval may lengthen, and AV block can follow.",
+    "Suicidal thoughts can occur.",
+    "The liver may be injured."
    ],
    "monitor": [
-    "Sodium at baseline, after dose rises and if drowsy or confused",
-    "Rash, especially in the first weeks",
-    "Mood"
+    "Check sodium at baseline, after each dose rise, and whenever the patient is drowsy or confused.",
+    "Look for a rash, especially in the first weeks.",
+    "Ask about mood."
    ],
    "special": [
-    "HLA-B*1502 (more common in parts of Asia) and previous carbamazepine rash",
-    "Can worsen absence and myoclonic seizures"
+    "The risk of severe skin reactions is higher with HLA-B*1502, which is more common in parts of Asia, and after a carbamazepine rash.",
+    "It can worsen absence and myoclonic seizures."
    ],
    "refs": [
     "r5_aptiom"
@@ -33451,7 +33451,7 @@
    "class": "Proton pump inhibitor",
    "topics": [],
    "pd": [
-    "Permanently blocks the acid pump in stomach parietal cells."
+    "It permanently blocks the acid pump in stomach parietal cells."
    ],
    "pk": [
     [
@@ -33510,27 +33510,27 @@
     ]
    ],
    "contra": [
-    "PPI hypersensitivity"
+    "Do not give it after hypersensitivity to a proton pump inhibitor."
    ],
    "interactions": [
-    "Clopidogrel: weaker effect; avoid",
-    "Raises phenytoin, diazepam and citalopram",
-    "Methotrexate: slower clearance",
-    "Rifampicin lowers its level"
+    "Avoid clopidogrel, because it works less well.",
+    "It raises phenytoin, diazepam and citalopram.",
+    "It slows methotrexate clearance.",
+    "Rifampicin lowers its level."
    ],
    "adverse": [
-    "Headache, diarrhoea, nausea",
-    "C. difficile infection",
-    "Low magnesium, with seizures",
-    "Kidney inflammation",
-    "Fractures and low B12 with long use"
+    "Headache, diarrhoea and nausea may occur.",
+    "C. difficile infection can occur.",
+    "Magnesium can fall and cause seizures.",
+    "The kidney can become inflamed.",
+    "Long use can lead to fractures and low B12."
    ],
    "monitor": [
-    "Magnesium in long use",
-    "Need for it at each ward round"
+    "In long use check magnesium.",
+    "At each ward round ask whether it is still needed."
    ],
    "special": [
-    "Stop when the reason has gone"
+    "Stop it when the reason for it has gone."
    ],
    "refs": [
     "r8_esomeprazole"
@@ -33547,7 +33547,7 @@
    "class": "Haemostatic agent",
    "topics": [],
    "pd": [
-    "Thought to improve platelet adhesion and strengthen the capillary wall. It does not change the clotting cascade or fibrinolysis."
+    "It is thought to improve platelet adhesion and strengthen the capillary wall. It does not change the clotting cascade or fibrinolysis."
    ],
    "pk": [
     [
@@ -33595,24 +33595,24 @@
     ]
    ],
    "contra": [
-    "Acute porphyria",
-    "Allergy to etamsylate or sulfites"
+    "Do not give it in acute porphyria.",
+    "Do not give it in allergy to etamsylate or sulfites."
    ],
    "interactions": [
-    "No important interaction is recorded"
+    "No important interaction is recorded."
    ],
    "adverse": [
-    "Nausea and diarrhoea",
-    "Headache",
-    "Rash",
-    "Low blood pressure after a fast IV dose",
-    "Severe allergy in patients with asthma, because of sulfites"
+    "Nausea and diarrhoea may occur.",
+    "Headache may occur.",
+    "A rash may appear.",
+    "A fast IV dose can lower blood pressure.",
+    "Sulfites in the product can cause severe allergy in patients with asthma."
    ],
    "monitor": [
-    "The bleeding itself, and the coagulation tests that show its cause"
+    "Follow the bleeding itself, and the coagulation tests that show its cause."
    ],
    "special": [
-    "Previous thrombosis"
+    "Take care after a previous thrombosis."
    ],
    "refs": [
     "r9_etamsylate",
@@ -34122,7 +34122,7 @@
     "epilepsy-asm"
    ],
    "pd": [
-    "Blocks mTORC1, which is overactive when TSC1 or TSC2 is lost, and so slows cell growth and abnormal excitability."
+    "It blocks mTORC1, which is overactive when TSC1 or TSC2 is lost. This slows cell growth and abnormal excitability."
    ],
    "pk": [
     [
@@ -34199,34 +34199,34 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to everolimus, sirolimus or temsirolimus"
+    "Do not give it after hypersensitivity to everolimus, sirolimus or temsirolimus."
    ],
    "interactions": [
-    "Phenytoin, carbamazepine, phenobarbital and rifampicin: may need double the dose; recheck the trough",
-    "Azoles, macrolides and verapamil raise the level; cannabidiol does too",
-    "Live vaccines: avoid"
+    "With phenytoin, carbamazepine, phenobarbital or rifampicin it may need double the dose. Check the trough again.",
+    "Azoles, macrolides, verapamil and cannabidiol raise its level.",
+    "Avoid live vaccines."
    ],
    "adverse": [
-    "Mouth ulcers",
-    "Infections, fever",
-    "Diarrhoea, rash, tiredness",
-    "Non-infectious pneumonitis",
-    "Serious infection",
-    "Kidney failure, proteinuria",
-    "Poor wound healing",
-    "High glucose and lipids",
-    "Low blood counts",
-    "Angioedema, more so with ACE inhibitors"
+    "Mouth ulcers are common.",
+    "Infections and fever may occur.",
+    "Diarrhoea, rash and tiredness may occur.",
+    "Pneumonitis without infection can occur.",
+    "Serious infection can occur.",
+    "Kidney failure and proteinuria can occur.",
+    "Wounds can heal poorly.",
+    "Glucose and lipids can rise.",
+    "Blood counts can fall.",
+    "Angioedema can occur, more often with ACE inhibitors."
    ],
    "monitor": [
-    "Trough 1 to 2 weeks after starting or any change in dose, form or interacting drug",
-    "Blood count, creatinine, urine protein, glucose, lipids",
-    "New cough or breathlessness",
-    "MRI for SEGA size"
+    "Check the trough 1 to 2 weeks after starting or after any change in dose, form or interacting drug.",
+    "Check the blood count, creatinine, urine protein, glucose and lipids.",
+    "Ask about new cough or breathlessness.",
+    "Follow SEGA size with MRI."
    ],
    "special": [
-    "Active infection, including hepatitis B",
-    "Before surgery: see how to give"
+    "Take care in active infection, including hepatitis B.",
+    "Before surgery follow the advice under how to give it."
    ],
    "refs": [
     "r7_afinitor"
@@ -34335,7 +34335,7 @@
    "class": "Potassium-channel blocker",
    "topics": [],
    "pd": [
-    "Blocks potassium channels exposed on demyelinated axons, so the action potential lasts longer and conducts further."
+    "It blocks potassium channels that demyelination exposes on axons. The action potential then lasts longer and travels further."
    ],
    "pk": [
     [
@@ -34373,30 +34373,30 @@
     ]
    ],
    "contra": [
-    "Any past seizure",
-    "CrCl 50 mL/min or less",
-    "Hypersensitivity to 4-aminopyridine"
+    "Do not give it to a patient who has ever had a seizure.",
+    "Do not give it when CrCl is 50 mL/min or less.",
+    "Do not give it after hypersensitivity to 4-aminopyridine."
    ],
    "interactions": [
-    "Other forms of 4-aminopyridine, and amifampridine: do not combine",
-    "Cimetidine and other OCT2 blockers raise the level (contraindicated in the UK)"
+    "Do not combine it with other forms of 4-aminopyridine or with amifampridine.",
+    "Cimetidine and other OCT2 blockers raise its level, and are contraindicated in the UK."
    ],
    "adverse": [
-    "Urinary tract infection",
-    "Insomnia, dizziness, headache",
-    "Unsteadiness, back pain",
-    "Seizures",
-    "Anaphylaxis",
-    "Trigeminal neuralgia (reported)"
+    "Urinary tract infection is common.",
+    "Poor sleep, dizziness and headache may occur.",
+    "Unsteadiness and back pain may occur.",
+    "Seizures can occur.",
+    "Anaphylaxis can occur.",
+    "Trigeminal neuralgia has been reported."
    ],
    "monitor": [
-    "CrCl before starting and at least yearly",
-    "Timed 25-foot walk before and after",
-    "Stop for good if a seizure occurs"
+    "Check CrCl before starting and at least once a year.",
+    "Time a 25-foot walk before and after starting.",
+    "If a seizure occurs, stop it for good."
    ],
    "special": [
-    "Drugs that lower the seizure threshold",
-    "Older age: kidney function is often lower than creatinine suggests"
+    "Take care with drugs that lower the seizure threshold.",
+    "In older age kidney function is often lower than creatinine suggests."
    ],
    "refs": [
     "r7_ampyra"
@@ -34859,7 +34859,7 @@
     "spinal-infection"
    ],
    "pd": [
-    "Blocks bacterial cell-wall cross-linking and resists staphylococcal penicillinase."
+    "It blocks the cross-linking of the bacterial cell wall and resists staphylococcal penicillinase."
    ],
    "pk": [
     [
@@ -34943,35 +34943,35 @@
     ]
    ],
    "contra": [
-    "Penicillin allergy",
-    "Past jaundice or liver injury with flucloxacillin"
+    "Do not give it in penicillin allergy.",
+    "Do not give it if flucloxacillin has caused jaundice or liver injury before."
    ],
    "interactions": [
-    "Regular paracetamol, especially with sepsis, malnutrition or kidney disease: pyroglutamic acidosis",
-    "Methotrexate: cleared more slowly",
-    "Probenecid raises its level",
-    "Warfarin: INR may fall",
-    "Voriconazole: level may fall"
+    "Regular paracetamol can cause pyroglutamic acidosis with it, especially in sepsis, malnutrition or kidney disease.",
+    "Methotrexate is cleared more slowly.",
+    "Probenecid raises its level.",
+    "With warfarin the INR may fall.",
+    "The voriconazole level may fall."
    ],
    "adverse": [
-    "Nausea, diarrhoea",
-    "Rash",
-    "Vein irritation",
-    "Cholestatic jaundice, up to 2 months after stopping",
-    "Anaphylaxis",
-    "Kidney inflammation",
-    "High anion gap acidosis with paracetamol",
-    "Seizures at very high doses",
-    "Low potassium"
+    "Nausea and diarrhoea may occur.",
+    "A rash may appear.",
+    "The vein may be irritated.",
+    "Cholestatic jaundice can appear up to 2 months after stopping.",
+    "Anaphylaxis can occur.",
+    "The kidney can become inflamed.",
+    "With paracetamol it can cause acidosis with a high anion gap.",
+    "Very high doses can cause seizures.",
+    "Potassium can fall."
    ],
    "monitor": [
-    "Liver tests in courses over 2 weeks",
-    "Creatinine and potassium",
-    "Unexplained acidosis: stop paracetamol and check"
+    "Check liver tests in courses over 2 weeks.",
+    "Check creatinine and potassium.",
+    "If acidosis is unexplained, stop paracetamol and check for this cause."
    ],
    "special": [
-    "Over 55 years or more than 14 days: more jaundice",
-    "Each gram carries about 2.3 mmol of sodium"
+    "Jaundice is more likely over 55 years or after more than 14 days.",
+    "Each gram carries about 2.3 mmol of sodium."
    ],
    "refs": [
     "r7_fluclox"
@@ -35183,7 +35183,7 @@
     "crypto-meningitis"
    ],
    "pd": [
-    "Taken up by fungal cells and turned into 5-fluorouracil, which blocks RNA and DNA synthesis. Resistance appears quickly if it is used alone."
+    "Fungal cells take it up and turn it into 5-fluorouracil, which blocks RNA and DNA synthesis. Resistance appears quickly if it is used alone."
    ],
    "pk": [
     [
@@ -35229,30 +35229,30 @@
     ]
    ],
    "contra": [
-    "Known complete DPD (dihydropyrimidine dehydrogenase) deficiency",
-    "Hypersensitivity"
+    "Do not give it in known complete deficiency of DPD (dihydropyrimidine dehydrogenase).",
+    "Do not give it to a patient with hypersensitivity to it."
    ],
    "interactions": [
-    "Amphotericin B: slows its clearance through kidney injury, so toxicity rises",
-    "Cytarabine: blocks its effect",
-    "Zidovudine, linezolid, ganciclovir: more marrow suppression"
+    "Amphotericin B injures the kidney and slows its clearance, so it becomes more toxic.",
+    "Cytarabine blocks its effect.",
+    "Zidovudine, linezolid and ganciclovir add to marrow suppression."
    ],
    "adverse": [
-    "Nausea, vomiting, diarrhoea",
-    "Rash",
-    "Raised liver enzymes",
-    "Marrow suppression",
-    "Colitis",
-    "Liver injury"
+    "Nausea, vomiting and diarrhoea are common.",
+    "A rash may appear.",
+    "Liver enzymes may rise.",
+    "The marrow can be suppressed.",
+    "Colitis can occur.",
+    "The liver can be injured."
    ],
    "monitor": [
-    "Level 2 hours after a dose, 3 to 5 days in: about 30 to 80 mg/L; above 100 mg/L is toxic",
-    "Blood count and creatinine at least twice weekly",
-    "Liver tests"
+    "Check the level 2 hours after a dose, 3 to 5 days into treatment. Aim for about 30 to 80 mg/L. Above 100 mg/L is toxic.",
+    "Check the blood count and creatinine at least twice a week.",
+    "Check liver tests."
    ],
    "special": [
-    "Low marrow reserve",
-    "Partial DPD deficiency"
+    "Take care when marrow reserve is low.",
+    "Take care in partial DPD deficiency."
    ],
    "refs": [
     "r5_flucytosine",
@@ -35640,7 +35640,7 @@
     "nms-serotonin"
    ],
    "pd": [
-    "Blocks the serotonin transporter, raising serotonin at the synapse."
+    "It blocks the serotonin transporter, which raises serotonin at the synapse."
    ],
    "pk": [
     [
@@ -35711,37 +35711,37 @@
     ]
    ],
    "contra": [
-    "Use with an MAO inhibitor, or within 14 days of stopping one",
-    "Use with pimozide or thioridazine",
-    "Hypersensitivity"
+    "Do not give it with an MAO inhibitor or within 14 days of stopping one.",
+    "Do not give it with pimozide or thioridazine.",
+    "Do not give it to a patient with hypersensitivity to it."
    ],
    "interactions": [
-    "MAO inhibitors, linezolid and methylene blue: serotonin syndrome. Wait 5 weeks after stopping fluoxetine before an MAO inhibitor",
-    "Raises phenytoin, carbamazepine and tricyclic levels",
-    "Triptans, tramadol, pethidine, fentanyl, lithium: serotonin syndrome risk",
-    "Antiplatelets, NSAIDs and anticoagulants: bleeding",
-    "Pimozide and thioridazine: contraindicated"
+    "MAO inhibitors, linezolid and methylene blue cause serotonin syndrome. After stopping fluoxetine wait 5 weeks before an MAO inhibitor.",
+    "It raises phenytoin, carbamazepine and tricyclic levels.",
+    "Triptans, tramadol, pethidine, fentanyl and lithium can cause serotonin syndrome with it.",
+    "Antiplatelets, NSAIDs and anticoagulants add to bleeding.",
+    "Pimozide and thioridazine are contraindicated."
    ],
    "adverse": [
-    "Nausea, diarrhoea",
-    "Insomnia, anxiety",
-    "Headache, sexual dysfunction",
-    "Suicidal thoughts in young people",
-    "Serotonin syndrome",
-    "Hyponatraemia, mostly in older people",
-    "Bleeding, including gastrointestinal",
-    "Seizures, mania, QT prolongation",
-    "Fractures (more in stroke trials)"
+    "Nausea and diarrhoea are common.",
+    "Poor sleep and anxiety may occur.",
+    "Headache and sexual dysfunction may occur.",
+    "Young people can have suicidal thoughts.",
+    "Serotonin syndrome can occur.",
+    "Sodium can fall, mostly in older people.",
+    "Bleeding can occur, including gastrointestinal.",
+    "Seizures, mania and QT prolongation can occur.",
+    "Fractures can occur, and were more frequent in the stroke trials."
    ],
    "monitor": [
-    "Mood and suicidal thoughts, especially in the first weeks",
-    "Sodium in older people",
-    "Seizure control"
+    "Ask about mood and suicidal thoughts, especially in the first weeks.",
+    "In older people check sodium.",
+    "Follow seizure control."
    ],
    "special": [
-    "Epilepsy",
-    "Recent intracranial bleeding",
-    "Bipolar disorder"
+    "Take care in epilepsy.",
+    "Take care after recent intracranial bleeding.",
+    "Take care in bipolar disorder."
    ],
    "refs": [
     "r6_fluoxetine",
@@ -35885,7 +35885,7 @@
    "class": "Antiviral (pyrophosphate analogue)",
    "topics": [],
    "pd": [
-    "Blocks the pyrophosphate site of viral DNA polymerase directly. It needs no viral thymidine kinase, so it works when aciclovir fails."
+    "It directly blocks the pyrophosphate site of viral DNA polymerase. It does not need viral thymidine kinase, so it works when aciclovir fails."
    ],
    "pk": [
     [
@@ -35953,30 +35953,30 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to foscarnet"
+    "Do not give it after hypersensitivity to foscarnet."
    ],
    "interactions": [
-    "IV pentamidine: severe low calcium",
-    "Aminoglycosides, amphotericin and other nephrotoxic drugs: more kidney injury",
-    "QT-prolonging drugs"
+    "IV pentamidine can cause severe hypocalcaemia with it.",
+    "Aminoglycosides, amphotericin and other nephrotoxic drugs add to kidney injury.",
+    "Drugs that prolong the QT interval add to the risk."
    ],
    "adverse": [
-    "Nausea, fever",
-    "Anaemia",
-    "Genital ulcers from drug in urine",
-    "Kidney injury, often in week 2",
-    "Seizures",
-    "Low calcium, magnesium and potassium; phosphate high or low",
-    "QT prolongation"
+    "Nausea and fever are common.",
+    "Anaemia may develop.",
+    "Drug in the urine can cause genital ulcers.",
+    "The kidney can be injured, often in week 2.",
+    "Seizures can occur.",
+    "Calcium, magnesium and potassium fall. Phosphate can be high or low.",
+    "The QT interval can lengthen."
    ],
    "monitor": [
-    "Creatinine 2 to 3 times a week in induction, then at least every 1 to 2 weeks",
-    "Calcium (ionised if possible), magnesium, potassium and phosphate at the same times",
-    "Tingling around the mouth: slow or stop and check calcium"
+    "Check creatinine 2 to 3 times a week in induction, then at least every 1 to 2 weeks.",
+    "At the same times check calcium (ionised if possible), magnesium, potassium and phosphate.",
+    "If the skin tingles around the mouth, slow or stop it and check calcium."
    ],
    "special": [
-    "Epilepsy",
-    "Electrolyte disturbance: correct it first"
+    "Take care in epilepsy.",
+    "Correct any electrolyte disturbance first."
    ],
    "refs": [
     "r6_foscavir",
@@ -36066,29 +36066,29 @@
     ]
    ],
    "contra": [
-    "Allergy to fosfomycin"
+    "Do not give it in allergy to fosfomycin."
    ],
    "interactions": [
-    "Oral anticoagulants: the INR may rise",
-    "Loop diuretics, steroids and amphotericin B: more potassium loss"
+    "With oral anticoagulants the INR may rise.",
+    "Loop diuretics, steroids and amphotericin B add to potassium loss."
    ],
    "adverse": [
-    "High sodium and low potassium",
-    "Phlebitis",
-    "Rash",
-    "Altered taste",
-    "Heart failure from the sodium load",
-    "Low neutrophils",
-    "Anaphylaxis (very rare)",
-    "Clostridioides difficile colitis"
+    "Sodium rises and potassium falls.",
+    "Phlebitis may occur.",
+    "A rash may appear.",
+    "Taste may change.",
+    "The sodium load can cause heart failure.",
+    "Neutrophils can fall.",
+    "Anaphylaxis is very rare.",
+    "Clostridioides difficile colitis can follow."
    ],
    "monitor": [
-    "Sodium and potassium every day",
-    "Fluid balance",
-    "Creatinine and white cell count"
+    "Check sodium and potassium every day.",
+    "Follow fluid balance.",
+    "Check creatinine and the white cell count."
    ],
    "special": [
-    "Heart failure, high blood pressure, diabetes insipidus or high sodium"
+    "Take care in heart failure, high blood pressure, diabetes insipidus or high sodium."
    ],
    "refs": [
     "r9_fomicyt"
@@ -36736,7 +36736,7 @@
    "class": "Cholinesterase inhibitor",
    "topics": [],
    "pd": [
-    "Reversibly blocks acetylcholinesterase and boosts nicotinic receptors, strengthening cholinergic signalling."
+    "It reversibly blocks acetylcholinesterase and boosts nicotinic receptors, which strengthens cholinergic signalling."
    ],
    "pk": [
     [
@@ -36782,33 +36782,33 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity"
+    "Do not give it to a patient with hypersensitivity to it."
    ],
    "interactions": [
-    "Beta blockers, digoxin and diltiazem: bradycardia",
-    "Suxamethonium: longer paralysis; tell the anaesthetist",
-    "Anticholinergics: oppose each other",
-    "Paroxetine, fluoxetine and ketoconazole raise the level"
+    "Beta blockers, digoxin and diltiazem add to bradycardia.",
+    "Suxamethonium paralysis lasts longer, so tell the anaesthetist.",
+    "Anticholinergics and galantamine oppose each other.",
+    "Paroxetine, fluoxetine and ketoconazole raise its level."
    ],
    "adverse": [
-    "Nausea, vomiting",
-    "Loss of appetite and weight",
-    "Dizziness",
-    "Bradycardia, heart block, syncope",
-    "Gastrointestinal bleeding",
-    "Seizures",
-    "Severe skin reactions",
-    "More deaths in mild cognitive impairment trials"
+    "Nausea and vomiting are common.",
+    "Appetite and weight may fall.",
+    "Dizziness may occur.",
+    "Bradycardia, heart block and syncope can occur.",
+    "Gastrointestinal bleeding can occur.",
+    "Seizures can occur.",
+    "Severe skin reactions can occur.",
+    "More patients died in trials of mild cognitive impairment."
    ],
    "monitor": [
-    "Pulse, fainting and falls",
-    "Weight",
-    "Benefit after 3 to 6 months; stop if there is none"
+    "Check the pulse, and ask about fainting and falls.",
+    "Check weight.",
+    "Judge the benefit after 3 to 6 months, and stop it if there is none."
    ],
    "special": [
-    "Sick sinus syndrome or conduction disease",
-    "Asthma or COPD",
-    "Peptic ulcer, urinary obstruction, epilepsy"
+    "Take care in sick sinus syndrome or conduction disease.",
+    "Take care in asthma or COPD.",
+    "Take care in peptic ulcer, urinary obstruction and epilepsy."
    ],
    "refs": [
     "r6_galantamine"
@@ -37391,7 +37391,7 @@
    "class": "Osmotic agent (trihydric alcohol)",
    "topics": [],
    "pd": [
-    "Raises blood osmolality and draws water out of brain and eye. Some enters the brain and is used as fuel, which may blunt its effect."
+    "It raises blood osmolality and draws water out of the brain and eye. Some enters the brain and is used as fuel, which may blunt its effect."
    ],
    "pk": [
     [
@@ -37455,30 +37455,30 @@
     ]
    ],
    "contra": [
-    "Anuria, severe dehydration or pulmonary oedema",
-    "Active intracranial bleeding outside surgery is a listed bar for osmotic agents on some labels"
+    "Do not give it in anuria, severe dehydration or pulmonary oedema.",
+    "Some labels bar osmotic agents during active intracranial bleeding outside surgery."
    ],
    "interactions": [
-    "Other osmotic agents and loop diuretics: more dehydration",
-    "Insulin and other diabetes medicines: glucose rises"
+    "Other osmotic agents and loop diuretics add to dehydration.",
+    "It raises glucose, so insulin and other diabetes medicines may need adjusting."
    ],
    "adverse": [
-    "Nausea, vomiting, headache (oral)",
-    "High blood glucose",
-    "Haemolysis with blood in the urine (IV)",
-    "Kidney injury",
-    "Hyperosmolar state",
-    "Fluid overload",
-    "Rebound rise in ICP"
+    "By mouth it causes nausea, vomiting and headache.",
+    "Blood glucose may rise.",
+    "IV use can cause haemolysis with blood in the urine.",
+    "The kidney can be injured.",
+    "A hyperosmolar state can develop.",
+    "Fluid overload can occur.",
+    "ICP can rebound."
    ],
    "monitor": [
-    "Urine colour, haemoglobin and creatinine",
-    "Glucose, sodium and osmolality",
-    "Fluid balance"
+    "Check urine colour, haemoglobin and creatinine.",
+    "Check glucose, sodium and osmolality.",
+    "Follow fluid balance."
    ],
    "special": [
-    "Diabetes",
-    "Heart or kidney failure"
+    "Take care in diabetes.",
+    "Take care in heart or kidney failure."
    ],
    "refs": [
     "r8_glycerol",
@@ -38899,7 +38899,7 @@
    "class": "Vitamin B12 (long-acting injection); cyanide antidote",
    "topics": [],
    "pd": [
-    "Restores the cofactor for methionine synthase and methylmalonyl-CoA mutase, needed for myelin and DNA. In poisoning it binds cyanide to form cyanocobalamin, which is passed in urine."
+    "It restores the cofactor for methionine synthase and methylmalonyl-CoA mutase, which myelin and DNA need. In poisoning it binds cyanide to form cyanocobalamin, which passes in urine."
    ],
    "pk": [
     [
@@ -38972,28 +38972,28 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to cobalamins or cobalt"
+    "Do not give it after hypersensitivity to cobalamins or cobalt."
    ],
    "interactions": [
-    "Nitrous oxide inactivates vitamin B12: avoid it in deficiency",
-    "Metformin and long-term acid suppression cause deficiency",
-    "Red colour after gram doses interferes with colorimetric laboratory tests and with haemodialysis sensors"
+    "Nitrous oxide inactivates vitamin B12, so avoid it in deficiency.",
+    "Metformin and long-term acid suppression cause deficiency.",
+    "After gram doses the red colour disturbs colorimetric laboratory tests and haemodialysis sensors."
    ],
    "adverse": [
-    "Injection-site pain",
-    "Itching, rash",
-    "Red skin and urine for days after cyanide doses",
-    "Anaphylaxis",
-    "Hypokalaemia early in treatment of severe anaemia",
-    "Raised blood pressure and kidney injury with gram doses"
+    "The injection site may hurt.",
+    "Itching and rash may occur.",
+    "After cyanide doses skin and urine turn red for days.",
+    "Anaphylaxis can occur.",
+    "Early in the treatment of severe anaemia potassium can fall.",
+    "Gram doses can raise blood pressure and injure the kidney."
    ],
    "monitor": [
-    "Neurological examination",
-    "Blood count and reticulocytes at 7 to 10 days",
-    "Potassium in severe anaemia"
+    "Repeat the neurological examination.",
+    "Check the blood count and reticulocytes at 7 to 10 days.",
+    "In severe anaemia check potassium."
    ],
    "special": [
-    "Do not give folic acid alone when B12 deficiency is possible: neurological damage can progress"
+    "If B12 deficiency is possible do not give folic acid alone, because neurological damage can progress."
    ],
    "refs": [
     "r5_cobalin",
@@ -39617,31 +39617,31 @@
     ]
    ],
    "contra": [
-    "Allergy to imipenem or cilastatin",
-    "Previous anaphylaxis to a beta-lactam"
+    "Do not give it in allergy to imipenem or cilastatin.",
+    "Do not give it after anaphylaxis to a beta-lactam."
    ],
    "interactions": [
-    "Valproate: the level falls within a day or two and seizures can return. Avoid the combination",
-    "Ganciclovir: seizures have been reported",
-    "Probenecid: raises imipenem levels"
+    "The valproate level falls within a day or two and seizures can return, so avoid the combination.",
+    "Seizures have been reported with ganciclovir.",
+    "Probenecid raises its level."
    ],
    "adverse": [
-    "Phlebitis",
-    "Nausea, vomiting and diarrhoea",
-    "Rash",
-    "Seizures",
-    "Anaphylaxis",
-    "Clostridioides difficile colitis",
-    "Hepatitis",
-    "Low blood counts"
+    "Phlebitis may occur.",
+    "Nausea, vomiting and diarrhoea may occur.",
+    "A rash may appear.",
+    "Seizures can occur.",
+    "Anaphylaxis can occur.",
+    "Clostridioides difficile colitis can follow.",
+    "Hepatitis can occur.",
+    "Blood counts can fall."
    ],
    "monitor": [
-    "Seizures",
-    "Creatinine, with a dose change as soon as it rises",
-    "Liver tests and blood count in long courses"
+    "Watch for seizures.",
+    "Check creatinine, and change the dose as soon as it rises.",
+    "Check liver tests and the blood count in long courses."
    ],
    "special": [
-    "Brain lesion, previous seizures or kidney impairment: the risk of seizures is higher"
+    "Seizures are more likely with a brain lesion, previous seizures or kidney impairment."
    ],
    "refs": [
     "r9_imipenem"
@@ -41659,7 +41659,7 @@
     "ais-reperfusion"
    ],
    "pd": [
-    "Binds soluble amyloid-beta protofibrils and plaque, and marks them for clearance by immune cells."
+    "It binds soluble amyloid-beta protofibrils and plaque, and marks them for clearance by immune cells."
    ],
    "pk": [
     [
@@ -41705,30 +41705,30 @@
     ]
    ],
    "contra": [
-    "Serious hypersensitivity to lecanemab",
-    "Anticoagulation, or bleeding disorder not controlled (UK label)"
+    "Do not give it after serious hypersensitivity to lecanemab.",
+    "Do not give it with anticoagulation or an uncontrolled bleeding disorder (UK label)."
    ],
    "interactions": [
-    "Thrombolytics: fatal brain haemorrhage reported",
-    "Anticoagulants: more haemorrhage; the UK label excludes them"
+    "Fatal brain haemorrhage has been reported with thrombolytics.",
+    "Anticoagulants add to haemorrhage, and the UK label excludes them."
    ],
    "adverse": [
-    "Infusion reactions: fever, chills, aches",
-    "Headache",
-    "ARIA, usually without symptoms",
-    "ARIA-E (brain oedema) and ARIA-H (microbleeds, superficial siderosis)",
-    "Intracerebral haemorrhage over 1 cm, sometimes fatal",
-    "Seizures or status from ARIA",
-    "Anaphylaxis"
+    "Infusion reactions cause fever, chills and aches.",
+    "Headache may occur.",
+    "ARIA may occur, usually without symptoms.",
+    "ARIA-E is brain oedema. ARIA-H is microbleeds and superficial siderosis.",
+    "Intracerebral haemorrhage over 1 cm can occur and is sometimes fatal.",
+    "ARIA can cause seizures or status epilepticus.",
+    "Anaphylaxis can occur."
    ],
    "monitor": [
-    "MRI within the year before starting",
-    "MRI at about 1, 2, 3 and 6 months (before the 3rd, 5th, 7th and 14th infusions)",
-    "New headache, confusion, visual change or focal signs: urgent MRI with blood-sensitive sequences"
+    "Have an MRI from within the year before starting.",
+    "Repeat MRI at about 1, 2, 3 and 6 months (before the 3rd, 5th, 7th and 14th infusions).",
+    "For new headache, confusion, visual change or focal signs do an urgent MRI with blood-sensitive sequences."
    ],
    "special": [
-    "ApoE e4 homozygotes: much more ARIA (not licensed for them in the UK)",
-    "More than 4 microbleeds, superficial siderosis or a past large haemorrhage on MRI"
+    "People with two ApoE e4 copies have much more ARIA. In the UK it is not licensed for them.",
+    "Take care if MRI shows more than 4 microbleeds, superficial siderosis or a past large haemorrhage."
    ],
    "refs": [
     "r7_leqembi"
@@ -41761,7 +41761,7 @@
     "neuro-oncology"
    ],
    "pd": [
-    "Enters cells as an active folate, bypassing the enzyme that methotrexate and pyrimethamine block, so DNA building can restart."
+    "It enters cells as an active folate and bypasses the enzyme that methotrexate and pyrimethamine block, so cells can make DNA again."
    ],
    "pk": [
     [
@@ -41843,28 +41843,28 @@
     ]
    ],
    "contra": [
-    "Pernicious anaemia or B12 deficiency alone: blood improves while nerve damage progresses",
-    "Hypersensitivity"
+    "Do not use it alone in pernicious anaemia or B12 deficiency. The blood improves while nerve damage progresses.",
+    "Do not give it to a patient with hypersensitivity to it."
    ],
    "interactions": [
-    "Phenytoin, phenobarbital and primidone: levels can fall and seizures return",
-    "Fluorouracil: stronger effect and toxicity",
-    "Co-trimoxazole for Pneumocystis: treatment failure"
+    "Phenytoin, phenobarbital and primidone levels can fall, and seizures can return.",
+    "It strengthens the effect and toxicity of fluorouracil.",
+    "With co-trimoxazole for Pneumocystis, treatment can fail."
    ],
    "adverse": [
-    "Few at rescue doses",
-    "Nausea",
-    "Allergic reactions, including anaphylaxis",
-    "Seizures, mostly in people with epilepsy or brain metastases",
-    "Death or severe neurotoxicity if given intrathecally"
+    "Side effects are few at rescue doses.",
+    "Nausea may occur.",
+    "Allergic reactions, including anaphylaxis, can occur.",
+    "Seizures occur mostly in people with epilepsy or brain metastases.",
+    "Given intrathecally, it causes death or severe neurotoxicity."
    ],
    "monitor": [
-    "Methotrexate level at 24, 48 and 72 hours and until cleared",
-    "Creatinine, urine pH and output",
-    "Blood count and mucositis"
+    "Check the methotrexate level at 24, 48 and 72 hours, and until it has cleared.",
+    "Check creatinine, urine pH and urine output.",
+    "Check the blood count, and look for mucositis."
    ],
    "special": [
-    "Levoleucovorin is given at half the dose"
+    "Levoleucovorin is given at half the dose."
    ],
    "refs": [
     "r6_leucovorin",
@@ -42198,7 +42198,7 @@
     "awake-craniotomy"
    ],
    "pd": [
-    "Blocks voltage-gated sodium channels in nerve membranes, stopping impulses. Pain fibres are blocked before motor fibres at low strength."
+    "It blocks voltage-gated sodium channels in nerve membranes, which stops impulses. At low strength it blocks pain fibres before motor fibres."
    ],
    "pk": [
     [
@@ -42275,27 +42275,27 @@
     ]
    ],
    "contra": [
-    "IV regional anaesthesia (Bier block)",
-    "Paracervical block in obstetrics",
-    "Hypersensitivity to amide local anaesthetics",
-    "Severe hypotension, for epidural use"
+    "Do not give it for IV regional anaesthesia (Bier block).",
+    "Do not give it for paracervical block in obstetrics.",
+    "Do not give it after hypersensitivity to amide local anaesthetics.",
+    "Do not give it by epidural in severe hypotension."
    ],
    "interactions": [
-    "Other local anaesthetics and class I antiarrhythmics: additive toxicity",
-    "Strong CYP3A4 or CYP1A2 inhibitors may raise levels"
+    "Other local anaesthetics and class I antiarrhythmics add to its toxicity.",
+    "Strong CYP3A4 or CYP1A2 inhibitors may raise its level."
    ],
    "adverse": [
-    "Hypotension and nausea with central blocks",
-    "Dizziness",
-    "Local anaesthetic systemic toxicity: tingling, seizures, arrhythmia, cardiac arrest",
-    "Nerve injury, total spinal"
+    "With central blocks blood pressure may fall and nausea may occur.",
+    "Dizziness may occur.",
+    "Local anaesthetic systemic toxicity causes tingling, seizures, arrhythmia and cardiac arrest.",
+    "A nerve can be injured, or a spinal block can become total."
    ],
    "monitor": [
-    "ECG, blood pressure and speech during and after injection",
-    "At least 30 minutes of observation after large blocks"
+    "During and after the injection check the ECG, blood pressure and speech.",
+    "After large blocks observe for at least 30 minutes."
    ],
    "special": [
-    "Heart block, liver disease, epilepsy"
+    "Take care in heart block, liver disease and epilepsy."
    ],
    "refs": [
     "r5_levobupi",
@@ -42490,7 +42490,7 @@
    "class": "Fluoroquinolone antibiotic",
    "topics": [],
    "pd": [
-    "Blocks bacterial DNA gyrase and topoisomerase IV, stopping DNA copying."
+    "It blocks bacterial DNA gyrase and topoisomerase IV, which stops DNA copying."
    ],
    "pk": [
     [
@@ -42549,36 +42549,36 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to a quinolone"
+    "Do not give it after hypersensitivity to a quinolone."
    ],
    "interactions": [
-    "NSAIDs: more seizures",
-    "Warfarin: INR may rise",
-    "Antidiabetic drugs: glucose swings",
-    "Other QT-prolonging drugs",
-    "Antacids, iron and zinc: separate oral doses by at least 2 hours"
+    "NSAIDs add to the risk of seizures.",
+    "With warfarin the INR may rise.",
+    "With antidiabetic drugs glucose can swing up or down.",
+    "Other drugs that prolong the QT interval add to the risk.",
+    "Separate oral doses from antacids, iron and zinc by at least 2 hours."
    ],
    "adverse": [
-    "Nausea, diarrhoea",
-    "Headache, insomnia",
-    "Seizures, delirium",
-    "Tendon rupture",
-    "Peripheral neuropathy",
-    "Myasthenic crisis",
-    "QT prolongation",
-    "High or low blood glucose",
-    "Aortic aneurysm rupture, C. difficile colitis"
+    "Nausea and diarrhoea are common.",
+    "Headache and poor sleep may occur.",
+    "Seizures and delirium can occur.",
+    "A tendon can rupture.",
+    "Peripheral neuropathy can occur.",
+    "It can bring on a myasthenic crisis.",
+    "The QT interval can lengthen.",
+    "Blood glucose can rise or fall.",
+    "An aortic aneurysm can rupture, and C. difficile colitis can follow."
    ],
    "monitor": [
-    "Mental state and seizures",
-    "Tendon pain or tingling: stop",
-    "ECG, glucose, kidney function"
+    "Follow mental state, and watch for seizures.",
+    "Stop it if a tendon hurts or the limbs tingle.",
+    "Check the ECG, glucose and kidney function."
    ],
    "special": [
-    "Myasthenia gravis: avoid",
-    "Epilepsy",
-    "Known aortic aneurysm",
-    "A course given for presumed pneumonia can hide tuberculosis"
+    "Avoid it in myasthenia gravis.",
+    "Take care in epilepsy.",
+    "Take care in a known aortic aneurysm.",
+    "A course given for presumed pneumonia can hide tuberculosis."
    ],
    "refs": [
     "r6_levoflox",
@@ -43296,7 +43296,7 @@
     "headache-prevention"
    ],
    "pd": [
-    "Acts on second-messenger systems, including inositol phosphate and GSK-3 signalling. How this steadies mood is not fully known."
+    "It acts on second-messenger systems, including inositol phosphate and GSK-3 signalling. How this steadies mood is not fully known."
    ],
    "pk": [
     [
@@ -43355,34 +43355,34 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity",
-    "Severe kidney impairment, dehydration or sodium depletion",
-    "Brugada syndrome"
+    "Do not give it to a patient with hypersensitivity to it.",
+    "Do not give it in severe kidney impairment, dehydration or sodium depletion.",
+    "Do not give it in Brugada syndrome."
    ],
    "interactions": [
-    "NSAIDs, ACE inhibitors, ARBs and thiazides raise the level",
-    "Mannitol, acetazolamide and high sodium intake lower it",
-    "Antipsychotics, carbamazepine and phenytoin: neurotoxicity even at normal levels",
-    "Serotonergic drugs: serotonin syndrome",
-    "Neuromuscular blockers: longer paralysis"
+    "NSAIDs, ACE inhibitors, ARBs and thiazides raise its level.",
+    "Mannitol, acetazolamide and high sodium intake lower its level.",
+    "Antipsychotics, carbamazepine and phenytoin can make it toxic to the nervous system even at normal levels.",
+    "Serotonergic drugs can cause serotonin syndrome with it.",
+    "Neuromuscular blockers paralyse for longer."
    ],
    "adverse": [
-    "Fine tremor",
-    "Thirst, passing more urine",
-    "Nausea, weight gain",
-    "Toxicity: coarse tremor, ataxia, slurred speech, confusion, seizures",
-    "Lasting cerebellar damage after severe toxicity",
-    "Nephrogenic diabetes insipidus with hypernatraemia",
-    "Kidney impairment, hypothyroidism, hypercalcaemia",
-    "Bradycardia"
+    "A fine tremor is common.",
+    "Thirst and passing more urine are common.",
+    "Nausea and weight gain may occur.",
+    "Toxicity causes coarse tremor, ataxia, slurred speech, confusion and seizures.",
+    "Severe toxicity can damage the cerebellum for good.",
+    "Nephrogenic diabetes insipidus can occur, with high sodium.",
+    "Kidney impairment, hypothyroidism and hypercalcaemia can occur.",
+    "Bradycardia can occur."
    ],
    "monitor": [
-    "12-hour level after 3 days (US label), then regularly until stable; 1.5 mmol/L or more is toxic",
-    "Creatinine, sodium, calcium and thyroid function every 6 months",
-    "Tremor, gait and speech"
+    "Check a 12-hour level after 3 days (US label), and then regularly until stable. A level of 1.5 mmol/L or more is toxic.",
+    "Check creatinine, sodium, calcium and thyroid function every 6 months.",
+    "Look for tremor, and check gait and speech."
    ],
    "special": [
-    "Vomiting, diarrhoea, fever or fasting for surgery: the level can climb quickly"
+    "In vomiting, diarrhoea, fever or fasting for surgery the level can climb quickly."
    ],
    "refs": [
     "r6_lithium",
@@ -43411,7 +43411,7 @@
     "neuro-oncology"
    ],
    "pd": [
-    "Adds alkyl groups to DNA and RNA and forms cross-links between strands, stopping cell division. Tumours with a methylated MGMT promoter respond better."
+    "It adds alkyl groups to DNA and RNA and cross-links the strands, which stops cell division. Tumours with a methylated MGMT promoter respond better."
    ],
    "pk": [
     [
@@ -43470,29 +43470,29 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to nitrosoureas"
+    "Do not give it after hypersensitivity to nitrosoureas."
    ],
    "interactions": [
-    "Other marrow-suppressing drugs: deeper, longer cytopenias",
-    "Live vaccines: avoid"
+    "Other drugs that suppress the marrow make cytopenias deeper and longer.",
+    "Avoid live vaccines."
    ],
    "adverse": [
-    "Nausea and vomiting 3 to 6 hours after the dose",
-    "Fatigue",
-    "Low platelets, then low white cells",
-    "Delayed marrow suppression at 4 to 6 weeks, lasting 1 to 2 weeks and cumulative",
-    "Lung fibrosis, mostly above a total of 1100 mg/m²",
-    "Second cancers (leukaemia)",
-    "Kidney and liver injury"
+    "Nausea and vomiting come 3 to 6 hours after the dose.",
+    "Tiredness may occur.",
+    "Platelets fall first, and then white cells.",
+    "The marrow is suppressed late, at 4 to 6 weeks, for 1 to 2 weeks. The effect is cumulative.",
+    "Lung fibrosis can occur, mostly above a total of 1100 mg/m².",
+    "Second cancers such as leukaemia can occur.",
+    "The kidney and liver can be injured."
    ],
    "monitor": [
-    "Full blood count weekly for at least 6 weeks after each dose",
-    "Lung function at baseline and during treatment",
-    "Liver and kidney tests; total lifetime dose"
+    "Check the full blood count every week for at least 6 weeks after each dose.",
+    "Check lung function at baseline and during treatment.",
+    "Check liver and kidney tests, and keep a total of the lifetime dose."
    ],
    "special": [
-    "Low blood counts",
-    "Existing lung disease or low lung function"
+    "Take care when blood counts are low.",
+    "Take care in lung disease or when lung function is low."
    ],
    "refs": [
     "r5_gleostine",
@@ -43782,7 +43782,7 @@
    "class": "Osmotic laxative",
    "topics": [],
    "pd": [
-    "Holds water in the bowel, softening and enlarging the stool."
+    "It holds water in the bowel, which softens and enlarges the stool."
    ],
    "pk": [
     [
@@ -43829,26 +43829,26 @@
     ]
    ],
    "contra": [
-    "Bowel obstruction or perforation, ileus",
-    "Severe inflammatory bowel disease, toxic megacolon"
+    "Do not give it in bowel obstruction, perforation or ileus.",
+    "Do not give it in severe inflammatory bowel disease or toxic megacolon."
    ],
    "interactions": [
-    "Starch-based thickeners turn thin: aspiration risk in dysphagia",
-    "Antiepileptic absorption may fall briefly during impaction doses"
+    "It thins starch-based thickeners, so patients with dysphagia can aspirate.",
+    "During impaction doses antiseizure medicines may be absorbed less for a short time."
    ],
    "adverse": [
-    "Bloating, cramps, diarrhoea",
-    "Nausea",
-    "Electrolyte disturbance with impaction doses",
-    "Aspiration if swallowing is unsafe"
+    "Bloating, cramps and diarrhoea may occur.",
+    "Nausea may occur.",
+    "Impaction doses can disturb electrolytes.",
+    "If swallowing is unsafe the patient can aspirate it."
    ],
    "monitor": [
-    "Bowel chart",
-    "Electrolytes in impaction treatment"
+    "Keep a bowel chart.",
+    "During impaction treatment check electrolytes."
    ],
    "special": [
-    "Dysphagia or reduced consciousness: give by tube",
-    "Heart failure: not more than 2 sachets in an hour"
+    "In dysphagia or reduced consciousness give it by tube.",
+    "In heart failure give no more than 2 sachets in an hour."
    ],
    "refs": [
     "r8_macrogol"
@@ -44568,7 +44568,7 @@
    "class": "Long-acting opioid and NMDA antagonist",
    "topics": [],
    "pd": [
-    "Mu-opioid agonist that also blocks NMDA receptors and slows serotonin and noradrenaline reuptake."
+    "It is a mu-opioid agonist that also blocks NMDA receptors and slows the reuptake of serotonin and noradrenaline."
    ],
    "pk": [
     [
@@ -44627,32 +44627,32 @@
     ]
    ],
    "contra": [
-    "Significant respiratory depression",
-    "Severe asthma without monitoring",
-    "Bowel obstruction or ileus"
+    "Do not give it in significant respiratory depression.",
+    "Do not give it in severe asthma without monitoring.",
+    "Do not give it in bowel obstruction or ileus."
    ],
    "interactions": [
-    "Carbamazepine, phenytoin, phenobarbital and rifampicin: withdrawal within days",
-    "Azoles, macrolides and fluvoxamine raise the level; it rises when an inducer is stopped",
-    "Benzodiazepines, gabapentinoids and other sedatives: respiratory depression",
-    "QT-prolonging drugs such as haloperidol and ondansetron"
+    "Carbamazepine, phenytoin, phenobarbital and rifampicin can bring on withdrawal within days.",
+    "Azoles, macrolides and fluvoxamine raise its level. It also rises when an enzyme inducer is stopped.",
+    "Benzodiazepines, gabapentinoids and other sedatives add to respiratory depression.",
+    "Drugs that prolong the QT interval, such as haloperidol and ondansetron, add to the risk."
    ],
    "adverse": [
-    "Constipation, sweating",
-    "Sleepiness, nausea",
-    "Late respiratory depression, peaking after the pain relief",
-    "QT prolongation and torsades de pointes",
-    "Low blood glucose with fast dose rises",
-    "Serotonin syndrome, dependence"
+    "Constipation and sweating are common.",
+    "Sleepiness and nausea may occur.",
+    "Respiratory depression comes late, and peaks after the pain relief does.",
+    "The QT interval can lengthen, and torsades de pointes can follow.",
+    "Blood glucose can fall when the dose is raised fast.",
+    "Serotonin syndrome and dependence can occur."
    ],
    "monitor": [
-    "ECG before starting, after 30 days and yearly",
-    "Breathing and sedation, especially in the first 3 to 5 days"
+    "Record an ECG before starting, after 30 days and every year.",
+    "Watch breathing and sedation, especially in the first 3 to 5 days."
    ],
    "special": [
-    "QTc above 450 ms: weigh the risk; above 500 ms: reduce or change",
-    "Raised ICP or head injury",
-    "Sleep apnoea"
+    "With a QTc above 450 ms, weigh the risk. Above 500 ms, reduce it or change to another drug.",
+    "Take care in raised ICP or head injury.",
+    "Take care in sleep apnoea."
    ],
    "refs": [
     "r6_methadone"
@@ -44903,7 +44903,7 @@
     "nms-serotonin"
    ],
    "pd": [
-    "Changed to leucomethylene blue by NADPH, which turns methaemoglobin back to haemoglobin. This needs G6PD, so it fails and causes haemolysis when G6PD is deficient."
+    "NADPH changes it to leucomethylene blue, which turns methaemoglobin back to haemoglobin. This needs G6PD, so in G6PD deficiency it fails and causes haemolysis."
    ],
    "pk": [
     [
@@ -44972,30 +44972,30 @@
     ]
    ],
    "contra": [
-    "G6PD deficiency",
-    "Severe hypersensitivity"
+    "Do not give it in G6PD deficiency.",
+    "Do not give it after severe hypersensitivity to it."
    ],
    "interactions": [
-    "SSRIs, SNRIs, MAO inhibitors, tricyclics and serotonergic opioids: serotonin syndrome, sometimes fatal",
-    "Fluoxetine: the risk lasts for weeks after stopping"
+    "SSRIs, SNRIs, MAO inhibitors, tricyclics and serotonergic opioids can cause serotonin syndrome with it, sometimes fatal.",
+    "With fluoxetine the risk lasts for weeks after stopping."
    ],
    "adverse": [
-    "Blue-green urine and skin",
-    "Limb pain, sweating",
-    "Dizziness, headache, nausea",
-    "Serotonin syndrome",
-    "Haemolysis",
-    "Anaphylaxis",
-    "Methaemoglobinaemia from too high a dose"
+    "Urine and skin turn blue-green.",
+    "Limb pain and sweating may occur.",
+    "Dizziness, headache and nausea may occur.",
+    "Serotonin syndrome can occur.",
+    "Haemolysis can occur.",
+    "Anaphylaxis can occur.",
+    "Too high a dose itself causes methaemoglobinaemia."
    ],
    "monitor": [
-    "Methaemoglobin by co-oximetry: pulse oximetry reads falsely low",
-    "ECG and blood pressure",
-    "Clonus, agitation and temperature for at least 4 hours",
-    "Haemoglobin"
+    "Measure methaemoglobin by co-oximetry, because pulse oximetry reads falsely low.",
+    "Monitor ECG and blood pressure.",
+    "Watch for clonus, agitation and fever for at least 4 hours.",
+    "Check haemoglobin."
    ],
    "special": [
-    "Exchange transfusion or hyperbaric oxygen are alternatives in G6PD deficiency"
+    "In G6PD deficiency exchange transfusion or hyperbaric oxygen are alternatives."
    ],
    "refs": [
     "r6_provayblue"
@@ -46205,7 +46205,7 @@
    "class": "Tetracycline antibiotic",
    "topics": [],
    "pd": [
-    "Binds the bacterial 30S ribosome and stops protein synthesis."
+    "It binds the bacterial 30S ribosome and stops protein synthesis."
    ],
    "pk": [
     [
@@ -46256,28 +46256,28 @@
     ]
    ],
    "contra": [
-    "Tetracycline allergy"
+    "Do not give it in tetracycline allergy."
    ],
    "interactions": [
-    "Isotretinoin and other retinoids: more raised ICP",
-    "Antacids, iron and calcium block absorption",
-    "Warfarin: INR may rise"
+    "Isotretinoin and other retinoids add to raised ICP.",
+    "Antacids, iron and calcium block its absorption.",
+    "With warfarin the INR may rise."
    ],
    "adverse": [
-    "Dizziness, vertigo",
-    "Nausea",
-    "Skin or gum darkening with long use",
-    "Raised ICP with visual loss",
-    "Autoimmune hepatitis or lupus",
-    "DRESS"
+    "Dizziness and vertigo are common.",
+    "Nausea may occur.",
+    "Long use can darken the skin or gums.",
+    "Raised ICP can cause visual loss.",
+    "Autoimmune hepatitis or lupus can occur.",
+    "DRESS can occur."
    ],
    "monitor": [
-    "Headache or blurred vision: check for papilloedema",
-    "Liver tests and ANA in long courses"
+    "If headache or blurred vision appears, check for papilloedema.",
+    "In long courses check liver tests and ANA."
    ],
    "special": [
-    "Past idiopathic intracranial hypertension",
-    "Children under 8 years"
+    "Take care after idiopathic intracranial hypertension.",
+    "Take care in children under 8 years."
    ],
    "refs": [
     "r8_minocin"
@@ -46300,7 +46300,7 @@
    "class": "Wakefulness-promoting medicine",
    "topics": [],
    "pd": [
-    "Blocks dopamine reuptake and indirectly raises noradrenaline, histamine and orexin signalling in wake-promoting areas."
+    "It blocks dopamine reuptake and indirectly raises noradrenaline, histamine and orexin signalling in areas that promote wakefulness."
    ],
    "pk": [
     [
@@ -46368,33 +46368,33 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to modafinil or armodafinil",
-    "Uncontrolled hypertension or arrhythmia (European label)"
+    "Do not give it after hypersensitivity to modafinil or armodafinil.",
+    "Do not give it in uncontrolled hypertension or arrhythmia (European label)."
    ],
    "interactions": [
-    "Hormonal contraceptives: reduced effect during and for 1 month after treatment; use another method",
-    "Raises phenytoin, diazepam and warfarin effect (CYP2C19 and 2C9)",
-    "Lowers ciclosporin and other CYP3A4 substrates"
+    "It weakens hormonal contraceptives during treatment and for 1 month after. Use another method.",
+    "It raises phenytoin, diazepam and the effect of warfarin (CYP2C19 and 2C9).",
+    "It lowers ciclosporin and other CYP3A4 substrates."
    ],
    "adverse": [
-    "Headache",
-    "Nausea",
-    "Anxiety, insomnia",
-    "Dizziness",
-    "Stevens-Johnson syndrome and DRESS",
-    "Psychosis, mania, suicidal thoughts",
-    "Raised blood pressure, palpitations",
-    "Angioedema, anaphylaxis"
+    "Headache is common.",
+    "Nausea may occur.",
+    "Anxiety and poor sleep may occur.",
+    "Dizziness may occur.",
+    "Stevens-Johnson syndrome and DRESS can occur.",
+    "Psychosis, mania and suicidal thoughts can occur.",
+    "Blood pressure can rise, and palpitations can occur.",
+    "Angioedema and anaphylaxis can occur."
    ],
    "monitor": [
-    "Rash, especially in the first 6 weeks: stop at once",
-    "Blood pressure and pulse",
-    "Mood and sleep"
+    "Look for a rash, especially in the first 6 weeks, and stop it at once if one appears.",
+    "Check blood pressure and pulse.",
+    "Ask about mood and sleep."
    ],
    "special": [
-    "Left ventricular hypertrophy or mitral prolapse with previous stimulant symptoms",
-    "History of psychosis or drug misuse",
-    "Older people: consider a lower dose"
+    "Take care in left ventricular hypertrophy, or in mitral prolapse if stimulants have caused symptoms before.",
+    "Take care after psychosis or drug misuse.",
+    "In older people consider a lower dose."
    ],
    "refs": [
     "r5_provigil"
@@ -47433,7 +47433,7 @@
     "sci-acute"
    ],
    "pd": [
-    "Blocks L-type calcium channels in artery walls, widening arteries with little effect on heart conduction."
+    "It blocks L-type calcium channels in artery walls, which widens arteries with little effect on conduction in the heart."
    ],
    "pk": [
     [
@@ -47509,31 +47509,31 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity",
-    "Cardiogenic shock",
-    "Short-acting capsules for hypertensive emergencies or stroke"
+    "Do not give it to a patient with hypersensitivity to it.",
+    "Do not give it in cardiogenic shock.",
+    "Do not use short-acting capsules for hypertensive emergencies or stroke."
    ],
    "interactions": [
-    "Phenytoin, carbamazepine, phenobarbital and rifampicin: marked loss of effect; avoid",
-    "Azoles, macrolides and grapefruit raise the level",
-    "IV magnesium: deeper hypotension",
-    "Sildenafil within 24 hours: severe hypotension, so ask before treating dysreflexia"
+    "Phenytoin, carbamazepine, phenobarbital and rifampicin greatly reduce its effect, so avoid them together.",
+    "Azoles, macrolides and grapefruit raise its level.",
+    "IV magnesium deepens hypotension.",
+    "Sildenafil within 24 hours can cause severe hypotension, so ask before treating dysreflexia."
    ],
    "adverse": [
-    "Headache, flushing",
-    "Ankle swelling",
-    "Dizziness",
-    "Severe hypotension, stroke or myocardial infarction with short-acting capsules",
-    "Worsening angina",
-    "Gum overgrowth with long use"
+    "Headache and flushing are common.",
+    "Ankles may swell.",
+    "Dizziness may occur.",
+    "Short-acting capsules can cause severe hypotension, stroke or myocardial infarction.",
+    "Angina can worsen.",
+    "Gums can overgrow with long use."
    ],
    "monitor": [
-    "Blood pressure and pulse",
-    "Every 2 to 5 minutes during dysreflexia"
+    "Check blood pressure and pulse.",
+    "During dysreflexia check them every 2 to 5 minutes."
    ],
    "special": [
-    "Severe aortic stenosis",
-    "Bowel narrowing with the extended-release tablet"
+    "Take care in severe aortic stenosis.",
+    "The extended-release tablet can lodge where the bowel is narrowed."
    ],
    "refs": [
     "r6_nifedipine",
@@ -48195,7 +48195,7 @@
    "class": "Antisense oligonucleotide (SMN2)",
    "topics": [],
    "pd": [
-    "Binds SMN2 messenger RNA and changes its splicing so that more full-length survival motor neuron protein is made."
+    "It binds SMN2 messenger RNA and changes its splicing, so that more full-length survival motor neuron protein is made."
    ],
    "pk": [
     [
@@ -48233,27 +48233,27 @@
     ]
    ],
    "contra": [
-    "No absolute contraindication in the US label; hypersensitivity (UK label)"
+    "The US label lists no absolute contraindication. The UK label lists hypersensitivity."
    ],
    "interactions": [
-    "Anticoagulants and antiplatelets: manage as for any lumbar puncture"
+    "Manage anticoagulants and antiplatelets as for any lumbar puncture."
    ],
    "adverse": [
-    "Headache, back pain and vomiting after lumbar puncture",
-    "Respiratory infection",
-    "Constipation, fever",
-    "Low platelets and bleeding",
-    "Kidney toxicity with proteinuria",
-    "Meningitis or hydrocephalus (reported)"
+    "Headache, back pain and vomiting may follow the lumbar puncture.",
+    "Respiratory infection may occur.",
+    "Constipation and fever may occur.",
+    "Platelets can fall, and bleeding can occur.",
+    "The kidney can be injured, with proteinuria.",
+    "Meningitis or hydrocephalus has been reported."
    ],
    "monitor": [
-    "Platelets, clotting tests and urine protein before every dose",
-    "Motor function scales"
+    "Before every dose check platelets, clotting tests and urine protein.",
+    "Follow motor function scales."
    ],
    "special": [
-    "Infection at the puncture site or raised ICP",
-    "Scoliosis or spinal fusion: may need image guidance",
-    "Ventriculoperitoneal shunt: little evidence"
+    "Take care with infection at the puncture site or raised ICP.",
+    "In scoliosis or spinal fusion image guidance may be needed.",
+    "There is little evidence with a ventriculoperitoneal shunt."
    ],
    "refs": [
     "r7_spinraza"
@@ -48521,7 +48521,7 @@
    "class": "Anti-CD20 monoclonal antibody (subcutaneous)",
    "topics": [],
    "pd": [
-    "Binds CD20 on B cells and destroys them, lowering relapses and new MRI lesions."
+    "It binds CD20 on B cells and destroys them, which lowers relapses and new MRI lesions."
    ],
    "pk": [
     [
@@ -48568,31 +48568,31 @@
     ]
    ],
    "contra": [
-    "Active hepatitis B",
-    "Previous life-threatening reaction to ofatumumab"
+    "Do not give it in active hepatitis B.",
+    "Do not give it after a life-threatening reaction to ofatumumab."
    ],
    "interactions": [
-    "Other immunosuppressants, including steroids: more infection",
-    "Live vaccines: finish at least 4 weeks before; inactivated at least 2 weeks before"
+    "Other immunosuppressants, including steroids, add to infection.",
+    "Finish live vaccines at least 4 weeks before starting, and inactivated vaccines at least 2 weeks before."
    ],
    "adverse": [
-    "Upper respiratory infection",
-    "Injection reactions: fever, headache, aches",
-    "Local redness",
-    "Serious infection",
-    "Hepatitis B reactivation",
-    "PML (reported with this class)",
-    "Low immunoglobulins",
-    "Liver injury"
+    "Upper respiratory infection is common.",
+    "Fever, headache and aches may follow an injection.",
+    "The site may redden.",
+    "Serious infection can occur.",
+    "Hepatitis B can reactivate.",
+    "PML has been reported with this class.",
+    "Immunoglobulins can fall.",
+    "The liver can be injured."
    ],
    "monitor": [
-    "Before starting: hepatitis B, immunoglobulins, liver tests",
-    "Immunoglobulins during treatment and after stopping",
-    "New neurological signs: MRI for PML"
+    "Before starting check hepatitis B, immunoglobulins and liver tests.",
+    "Check immunoglobulins during treatment and after stopping.",
+    "For new neurological signs do an MRI to look for PML."
    ],
    "special": [
-    "Active infection: delay",
-    "Severe immunosuppression (UK label: contraindicated)"
+    "In active infection delay it.",
+    "Take care in severe immunosuppression, which the UK label lists as a contraindication."
    ],
    "refs": [
     "r7_kesimpta"
@@ -48611,7 +48611,7 @@
     "delirium"
    ],
    "pd": [
-    "Blocks dopamine D2, serotonin 5-HT2A and 5-HT3, histamine and muscarinic receptors."
+    "It blocks dopamine D2, serotonin 5-HT2A and 5-HT3, histamine and muscarinic receptors."
    ],
    "pk": [
     [
@@ -48687,36 +48687,36 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity",
-    "Risk of narrow-angle glaucoma (UK label)"
+    "Do not give it to a patient with hypersensitivity to it.",
+    "Do not give it when there is a risk of narrow-angle glaucoma (UK label)."
    ],
    "interactions": [
-    "IM olanzapine with an injected benzodiazepine: heart and breathing arrest reported; do not give together",
-    "Carbamazepine lowers its level, as does smoking",
-    "Fluvoxamine raises its level",
-    "Levodopa and dopamine agonists: opposes them"
+    "Do not give the IM form with an injected benzodiazepine. The heart and breathing have stopped with this combination.",
+    "Carbamazepine and smoking lower its level.",
+    "Fluvoxamine raises its level.",
+    "It opposes levodopa and dopamine agonists."
    ],
    "adverse": [
-    "Weight gain",
-    "Sleepiness",
-    "Dry mouth, constipation",
-    "Dizziness",
-    "Diabetes and ketoacidosis",
-    "Neuroleptic malignant syndrome",
-    "Stroke in older people with dementia",
-    "Tardive dyskinesia",
-    "DRESS",
-    "Seizures"
+    "Weight gain is common.",
+    "Sleepiness is common.",
+    "Dry mouth and constipation may occur.",
+    "Dizziness may occur.",
+    "Diabetes and ketoacidosis can occur.",
+    "Neuroleptic malignant syndrome can occur.",
+    "Older people with dementia can have a stroke.",
+    "Tardive dyskinesia can occur.",
+    "DRESS can occur.",
+    "Seizures can occur."
    ],
    "monitor": [
-    "Weight, glucose, lipids",
-    "Blood pressure after IM doses",
-    "Movement, temperature and rigidity"
+    "Check weight, glucose and lipids.",
+    "After IM doses check blood pressure.",
+    "Watch movement, temperature and rigidity."
    ],
    "special": [
-    "Parkinson's disease or Lewy body dementia: worsens movement and hallucinations",
-    "Seizures or low seizure threshold",
-    "Diabetes"
+    "In Parkinson's disease or Lewy body dementia it worsens movement and hallucinations.",
+    "Take care after seizures or when the threshold is low.",
+    "Take care in diabetes."
    ],
    "refs": [
     "r7_zyprexa",
@@ -49308,7 +49308,7 @@
    "class": "Antimuscarinic (bladder)",
    "topics": [],
    "pd": [
-    "Blocks M3 muscarinic receptors on the bladder muscle and relaxes it directly, so it fills to a larger volume at lower pressure."
+    "It blocks M3 muscarinic receptors on the bladder muscle and also relaxes it directly. The bladder then fills to a larger volume at lower pressure."
    ],
    "pk": [
     [
@@ -49368,34 +49368,34 @@
     ]
    ],
    "contra": [
-    "Urinary retention that is not managed by catheter",
-    "Gastric retention or bowel obstruction",
-    "Uncontrolled angle-closure glaucoma",
-    "Myasthenia gravis (UK label)"
+    "Do not give it in urinary retention that is not managed by catheter.",
+    "Do not give it in gastric retention or bowel obstruction.",
+    "Do not give it in uncontrolled angle-closure glaucoma.",
+    "Do not give it in myasthenia gravis (UK label)."
    ],
    "interactions": [
-    "Other anticholinergics (amitriptyline, trihexyphenidyl): additive",
-    "Cholinesterase inhibitors for dementia: oppose each other",
-    "Azoles and macrolides raise the level"
+    "Amitriptyline, trihexyphenidyl and other anticholinergics add to its effects.",
+    "Cholinesterase inhibitors for dementia and oxybutynin oppose each other.",
+    "Azoles and macrolides raise its level."
    ],
    "adverse": [
-    "Dry mouth, constipation",
-    "Blurred vision",
-    "Dizziness, sleepiness",
-    "Urinary retention",
-    "Confusion, hallucinations, memory loss",
-    "Heat stroke from reduced sweating",
-    "Acute angle-closure glaucoma",
-    "Angioedema"
+    "Dry mouth and constipation are common.",
+    "Vision may blur.",
+    "Dizziness and sleepiness may occur.",
+    "Urine can be retained.",
+    "Confusion, hallucinations and memory loss can occur.",
+    "Reduced sweating can lead to heat stroke.",
+    "Acute angle-closure glaucoma can occur.",
+    "Angioedema can occur."
    ],
    "monitor": [
-    "Residual volume, before and after starting",
-    "Bowels and cognition",
-    "Urodynamics and kidney ultrasound in neurogenic bladder"
+    "Measure the residual volume before and after starting.",
+    "Ask about the bowels, and check cognition.",
+    "In neurogenic bladder do urodynamics and a kidney ultrasound."
    ],
    "special": [
-    "Dementia or Parkinson's disease",
-    "Spinal injury at T6 or above: a full bladder can trigger dysreflexia, so confirm emptying"
+    "Take care in dementia or Parkinson's disease.",
+    "In spinal injury at T6 or above a full bladder can trigger dysreflexia, so confirm that it empties."
    ],
    "refs": [
     "r7_oxybutynin"
@@ -49564,7 +49564,7 @@
     "ponv-craniotomy"
    ],
    "pd": [
-    "Blocks 5-HT3 receptors on vagal nerves and in the brain's vomiting centre, binding more tightly and for longer than ondansetron."
+    "It blocks 5-HT3 receptors on vagal nerves and in the brain's vomiting centre. It binds more tightly and for longer than ondansetron."
    ],
    "pk": [
     [
@@ -49611,25 +49611,25 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to palonosetron"
+    "Do not give it after hypersensitivity to palonosetron."
    ],
    "interactions": [
-    "Apomorphine: avoid with any 5-HT3 antagonist (severe hypotension)",
-    "SSRIs, SNRIs, fentanyl, tramadol: serotonin syndrome, rare"
+    "Avoid apomorphine with any 5-HT3 antagonist, because severe hypotension can occur.",
+    "SSRIs, SNRIs, fentanyl and tramadol rarely cause serotonin syndrome with it."
    ],
    "adverse": [
-    "Headache",
-    "Constipation",
-    "Hypersensitivity",
-    "Serotonin syndrome with other serotonergic drugs"
+    "Headache may occur.",
+    "Constipation may occur.",
+    "Hypersensitivity can occur.",
+    "Serotonin syndrome can occur with other serotonergic drugs."
    ],
    "monitor": [
-    "Nausea and need for rescue",
-    "Bowel function"
+    "Follow nausea and the need for rescue drugs.",
+    "Follow bowel function."
    ],
    "special": [
-    "Can hide bowel obstruction after surgery",
-    "Do not repeat, or add another 5-HT3 antagonist, on the same day"
+    "It can hide bowel obstruction after surgery.",
+    "Do not repeat it, or add another 5-HT3 antagonist, on the same day."
    ],
    "refs": [
     "r6_palo",
@@ -49661,7 +49661,7 @@
    "class": "Non-depolarising neuromuscular blocker (long-acting)",
    "topics": [],
    "pd": [
-    "Competes with acetylcholine at the muscle endplate. It also blocks cardiac muscarinic receptors, which causes the fast pulse."
+    "It competes with acetylcholine at the muscle endplate. It also blocks cardiac muscarinic receptors, which causes the fast pulse."
    ],
    "pk": [
     [
@@ -49716,28 +49716,28 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to pancuronium or bromide"
+    "Do not give it after hypersensitivity to pancuronium or bromide."
    ],
    "interactions": [
-    "Volatile anaesthetics, aminoglycosides, magnesium and lithium: longer block",
-    "Long-term phenytoin or carbamazepine: shorter block, larger doses",
-    "Tricyclics with halothane: arrhythmias"
+    "Volatile anaesthetics, aminoglycosides, magnesium and lithium prolong the block.",
+    "Long-term phenytoin or carbamazepine shortens the block, so larger doses are needed.",
+    "Tricyclics together with halothane can cause arrhythmias."
    ],
    "adverse": [
-    "Fast pulse, raised blood pressure",
-    "Salivation",
-    "Residual paralysis and breathing failure",
-    "Lasting weakness after long ICU use, more so with steroids",
-    "Anaphylaxis"
+    "The pulse and blood pressure rise.",
+    "Saliva may increase.",
+    "Paralysis can remain and breathing can fail.",
+    "Weakness can last after long use in the ICU, more so with steroids.",
+    "Anaphylaxis can occur."
    ],
    "monitor": [
-    "Train-of-four; ratio 0.9 or more before extubation",
-    "Heart rate, blood pressure, temperature"
+    "Monitor with train-of-four, and confirm a ratio of 0.9 or more before extubation.",
+    "Check heart rate, blood pressure and temperature."
    ],
    "special": [
-    "Myasthenia gravis or Lambert-Eaton: extreme sensitivity",
-    "Coronary disease, or an aneurysm not yet secured: the pulse and pressure rise is unwelcome",
-    "Will hide seizures: use EEG"
+    "Patients with myasthenia gravis or Lambert-Eaton syndrome are extremely sensitive to it.",
+    "The rise in pulse and pressure is unwelcome in coronary disease, or before an aneurysm is secured.",
+    "It hides seizures, so use EEG."
    ],
    "refs": [
     "r7_pancuronium"
@@ -50657,7 +50657,7 @@
    "class": "Opioid (short-acting)",
    "topics": [],
    "pd": [
-    "Mu- and kappa-opioid agonist with anticholinergic action and weak serotonin reuptake block. Its kappa and alpha-2 effects may explain why it stops shivering."
+    "It is a mu- and kappa-opioid agonist with anticholinergic action and a weak block of serotonin reuptake. Its kappa and alpha-2 effects may explain why it stops shivering."
    ],
    "pk": [
     [
@@ -50725,34 +50725,34 @@
     ]
    ],
    "contra": [
-    "MAO inhibitor now or in the last 14 days",
-    "Significant respiratory depression",
-    "Severe kidney impairment (UK label)",
-    "Raised ICP or head injury (UK label)"
+    "Do not give it with an MAO inhibitor or within 14 days of one.",
+    "Do not give it in significant respiratory depression.",
+    "The UK label excludes severe kidney impairment.",
+    "The UK label also excludes raised ICP and head injury."
    ],
    "interactions": [
-    "MAO inhibitors, including selegiline and rasagiline, within 14 days: contraindicated, deaths reported",
-    "SSRIs, SNRIs, linezolid and methylene blue: serotonin syndrome",
-    "Benzodiazepines and other sedatives: respiratory depression",
-    "Phenytoin and phenobarbital: more norpethidine"
+    "It is contraindicated within 14 days of an MAO inhibitor, including selegiline and rasagiline. Deaths have been reported.",
+    "SSRIs, SNRIs, linezolid and methylene blue can cause serotonin syndrome with it.",
+    "Benzodiazepines and other sedatives add to respiratory depression.",
+    "Phenytoin and phenobarbital raise norpethidine."
    ],
    "adverse": [
-    "Nausea, sleepiness",
-    "Dry mouth, fast pulse",
-    "Dizziness",
-    "Norpethidine toxicity: tremor, myoclonus, agitation, seizures",
-    "Respiratory depression",
-    "Serotonin syndrome",
-    "Hypotension"
+    "Nausea and sleepiness are common.",
+    "The mouth may be dry and the pulse fast.",
+    "Dizziness may occur.",
+    "Norpethidine toxicity causes tremor, myoclonus, agitation and seizures.",
+    "Respiratory depression can occur.",
+    "Serotonin syndrome can occur.",
+    "Blood pressure can fall."
    ],
    "monitor": [
-    "Breathing, sedation and oxygen saturation",
-    "Tremor, twitching or agitation: stop"
+    "Watch breathing, sedation and oxygen saturation.",
+    "Stop it if tremor, twitching or agitation appears."
    ],
    "special": [
-    "Epilepsy",
-    "Sickle cell disease: more seizures",
-    "Not for long-term or patient-controlled use"
+    "Take care in epilepsy.",
+    "Seizures are more likely in sickle cell disease.",
+    "Do not use it long term or for patient-controlled analgesia."
    ],
    "refs": [
     "r6_pethidine_uk",
@@ -50912,7 +50912,7 @@
     "bp-targets"
    ],
    "pd": [
-    "Blocks alpha-1 and alpha-2 receptors, reversing vasoconstriction. Local infiltration restores skin blood flow within minutes."
+    "It blocks alpha-1 and alpha-2 receptors and so reverses vasoconstriction. Infiltrated locally, it restores blood flow to the skin within minutes."
    ],
    "pk": [
     [
@@ -50989,27 +50989,27 @@
     ]
    ],
    "contra": [
-    "Myocardial infarction (past or present), angina or coronary artery disease",
-    "Hypersensitivity"
+    "Do not give it in past or present myocardial infarction, angina or coronary artery disease.",
+    "Do not give it to a patient with hypersensitivity to it."
    ],
    "interactions": [
-    "Antihypertensives and PDE5 inhibitors: deeper hypotension",
-    "Adrenaline: blood pressure can fall further; use noradrenaline if a pressor is needed"
+    "Antihypertensives and PDE5 inhibitors deepen the hypotension.",
+    "With adrenaline the blood pressure can fall further. Use noradrenaline if a pressor is needed."
    ],
    "adverse": [
-    "Hypotension",
-    "Tachycardia, flushing",
-    "Nasal stuffiness, nausea",
-    "Myocardial infarction",
-    "Stroke or cerebral vasospasm, usually with marked hypotension",
-    "Arrhythmia"
+    "Blood pressure may fall.",
+    "Tachycardia and flushing may occur.",
+    "The nose may feel blocked, and nausea may occur.",
+    "Myocardial infarction can occur.",
+    "Stroke or cerebral vasospasm can occur, usually with marked hypotension.",
+    "Arrhythmia can occur."
    ],
    "monitor": [
-    "Blood pressure and heart rate every few minutes",
-    "Skin colour and perfusion; blanching should clear at once"
+    "Check blood pressure and heart rate every few minutes.",
+    "Look at skin colour and perfusion. Blanching should clear at once."
    ],
    "special": [
-    "Brain injury and vasospasm: a fall in blood pressure lowers cerebral perfusion"
+    "In brain injury and vasospasm a fall in blood pressure lowers cerebral perfusion."
    ],
    "refs": [
     "r5_phentolamine",
@@ -51910,7 +51910,7 @@
     "evd-shunt"
    ],
    "pd": [
-    "Binds lipopolysaccharide in the outer membrane of Gram-negative bacteria and breaks up the membrane, so the cell leaks and dies."
+    "It binds lipopolysaccharide in the outer membrane of Gram-negative bacteria and breaks up the membrane, so the cell leaks and dies."
    ],
    "pk": [
     [
@@ -51978,28 +51978,28 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to polymyxins"
+    "Do not give it after hypersensitivity to a polymyxin."
    ],
    "interactions": [
-    "Neuromuscular blockers: prolonged paralysis",
-    "Aminoglycosides, vancomycin, amphotericin and other nephrotoxic drugs: more kidney injury"
+    "Neuromuscular blockers can cause prolonged paralysis with it.",
+    "Aminoglycosides, vancomycin, amphotericin and other nephrotoxic drugs add to kidney injury."
    ],
    "adverse": [
-    "Pain at IM sites (avoid IM)",
-    "Numbness around the mouth or limbs",
-    "Darkening of the skin",
-    "Kidney injury",
-    "Neuromuscular block and respiratory paralysis",
-    "Seizures or meningeal irritation after intrathecal doses"
+    "IM sites hurt, so avoid the IM route.",
+    "The mouth or limbs may feel numb.",
+    "The skin may darken.",
+    "The kidney can be injured.",
+    "Neuromuscular block and respiratory paralysis can occur.",
+    "Intrathecal doses can cause seizures or meningeal irritation."
    ],
    "monitor": [
-    "Creatinine and urine output daily",
-    "Breathing and limb strength",
-    "CSF cell count, glucose and culture"
+    "Check creatinine and urine output every day.",
+    "Check breathing and limb strength.",
+    "Follow CSF cell count, glucose and culture."
    ],
    "special": [
-    "Myasthenia gravis",
-    "Not interchangeable with colistin: the units differ"
+    "Take care in myasthenia gravis.",
+    "It is not interchangeable with colistin, because the units differ."
    ],
    "refs": [
     "r5_polymyxin",
@@ -52043,7 +52043,7 @@
    "class": "Triazole antifungal (broad spectrum)",
    "topics": [],
    "pd": [
-    "Blocks fungal lanosterol demethylase, stopping ergosterol production."
+    "It blocks fungal lanosterol demethylase, which stops ergosterol production."
    ],
    "pk": [
     [
@@ -52098,29 +52098,29 @@
     ]
    ],
    "contra": [
-    "Azole allergy",
-    "The drugs named above as contraindicated"
+    "Do not give it in azole allergy.",
+    "Do not give it with the drugs named above as contraindicated."
    ],
    "interactions": [
-    "Vincristine: severe neurotoxicity; only if no alternative",
-    "Phenytoin and rifabutin lower its level: avoid",
-    "Statins (simvastatin, atorvastatin), ergots and sirolimus: contraindicated",
-    "Raises midazolam, fentanyl, tacrolimus"
+    "Vincristine can cause severe neurotoxicity with it, so combine them only if there is no alternative.",
+    "Phenytoin and rifabutin lower its level, so avoid them.",
+    "It is contraindicated with simvastatin, atorvastatin, ergots and sirolimus.",
+    "It raises midazolam, fentanyl and tacrolimus."
    ],
    "adverse": [
-    "Nausea, diarrhoea",
-    "Low potassium",
-    "Headache",
-    "Liver injury",
-    "QT prolongation",
-    "High blood pressure with low potassium (pseudoaldosteronism)"
+    "Nausea and diarrhoea are common.",
+    "Potassium may fall.",
+    "Headache may occur.",
+    "The liver can be injured.",
+    "The QT interval can lengthen.",
+    "High blood pressure with low potassium (pseudoaldosteronism) can occur."
    ],
    "monitor": [
-    "Trough after 5 to 7 days: above 1 mg/L for treatment",
-    "Potassium, magnesium, ECG, liver tests"
+    "Check the trough after 5 to 7 days. For treatment aim for above 1 mg/L.",
+    "Check potassium, magnesium, ECG and liver tests."
    ],
    "special": [
-    "QT prolongation or low potassium or magnesium"
+    "Take care in QT prolongation, and when potassium or magnesium is low."
    ],
    "refs": [
     "r8_posaconazole"
@@ -54709,7 +54709,7 @@
    "class": "Specific immunoglobulin (passive immunisation)",
    "topics": [],
    "pd": [
-    "Neutralises rabies virus in the wound before it enters nerve endings."
+    "It neutralises rabies virus in the wound before the virus enters nerve endings."
    ],
    "pk": [
     [
@@ -54739,26 +54739,26 @@
     ]
    ],
    "contra": [
-    "Previous full rabies vaccination",
-    "More than 7 days after the first vaccine dose"
+    "Do not give it after full rabies vaccination in the past.",
+    "Do not give it more than 7 days after the first vaccine dose."
    ],
    "interactions": [
-    "More than the calculated dose weakens the vaccine response",
-    "Live vaccines (measles, varicella): delay by about 3 to 4 months after HRIG"
+    "More than the calculated dose weakens the response to the vaccine.",
+    "After the human form (HRIG) delay live vaccines (measles, varicella) by about 3 to 4 months."
    ],
    "adverse": [
-    "Pain and swelling at the wound",
-    "Mild fever",
-    "Anaphylaxis (more with equine)",
-    "Serum sickness about a week later (equine)",
-    "Compartment syndrome if too much is forced into a finger or toe"
+    "The wound may hurt and swell.",
+    "A mild fever may occur.",
+    "Anaphylaxis can occur, more often with the equine form.",
+    "With the equine form serum sickness can occur about a week later.",
+    "If too much is forced into a finger or toe compartment syndrome can occur."
    ],
    "monitor": [
-    "Watch for 30 to 60 minutes after ERIG",
-    "Finger and toe circulation"
+    "After the equine form (ERIG) watch for 30 to 60 minutes.",
+    "Check the circulation in the finger or toe."
    ],
    "special": [
-    "Horse allergy or past horse serum: use human product or monoclonal antibody"
+    "In horse allergy or after horse serum use the human product or a monoclonal antibody."
    ],
    "refs": [
     "r8_who_rabies",
@@ -54824,7 +54824,7 @@
    "class": "Inactivated viral vaccine (cell culture)",
    "topics": [],
    "pd": [
-    "Killed rabies virus makes the body produce neutralising antibody before the virus travels along nerves to the brain."
+    "It contains killed rabies virus. The body then makes neutralising antibody before the virus travels along nerves to the brain."
    ],
    "pk": [
     [
@@ -54870,26 +54870,26 @@
     ]
    ],
    "contra": [
-    "None after exposure"
+    "After exposure there is no contraindication."
    ],
    "interactions": [
-    "Immunosuppressants and steroids weaken the response: use the full IM course, add immunoglobulin and check antibody",
-    "Never in the same syringe or site as rabies immunoglobulin"
+    "Immunosuppressants and steroids weaken the response. Use the full IM course, add immunoglobulin and check antibody.",
+    "Never give it in the same syringe or site as rabies immunoglobulin."
    ],
    "adverse": [
-    "Pain, redness and itch at the site",
-    "Headache, fever, tiredness",
-    "Anaphylaxis (rare)",
-    "Guillain-Barré syndrome (very rare reports)"
+    "The site may hurt, redden and itch.",
+    "Headache, fever and tiredness may occur.",
+    "Anaphylaxis is rare.",
+    "Guillain-Barré syndrome has been reported very rarely."
    ],
    "monitor": [
-    "That every dose is given on time",
-    "Observe the dog or cat for 10 days; stop if it stays healthy and local policy allows",
-    "Antibody level in immunosuppressed patients"
+    "Make sure that every dose is given on time.",
+    "Observe the dog or cat for 10 days. If it stays healthy and local policy allows, stop the course.",
+    "In immunosuppressed patients check the antibody level."
    ],
    "special": [
-    "Immunosuppressed patients: intramuscular route and expert advice",
-    "Severe allergy to a past dose: give with resuscitation ready, or change brand type"
+    "In immunosuppressed patients use the IM route and ask for expert advice.",
+    "After a severe allergy to a past dose give it with resuscitation ready, or change to another type of vaccine."
    ],
    "refs": [
     "r8_ncdc_rabies",
@@ -55176,7 +55176,7 @@
    "class": "Ultra-short-acting benzodiazepine (IV)",
    "topics": [],
    "pd": [
-    "Enhances GABA-A receptor activity. An ester side chain lets tissue enzymes switch it off quickly, so recovery does not lengthen much with longer infusions."
+    "It enhances GABA-A receptor activity. An ester side chain lets tissue enzymes switch it off quickly, so recovery takes little longer after a longer infusion."
    ],
    "pk": [
     [
@@ -55218,28 +55218,28 @@
     ]
    ],
    "contra": [
-    "Severe hypersensitivity to dextran 40, which the powder contains"
+    "Do not give it after severe hypersensitivity to dextran 40, which the powder contains."
    ],
    "interactions": [
-    "Opioids: profound sedation and breathing depression; reduce both",
-    "Propofol, midazolam, alcohol: additive"
+    "With opioids it can cause profound sedation and depressed breathing, so reduce both.",
+    "Propofol, midazolam and alcohol add to its effect."
    ],
    "adverse": [
-    "High or low blood pressure",
-    "Low oxygen saturation",
-    "Bradycardia or tachycardia",
-    "Nausea",
-    "Respiratory depression",
-    "Anaphylaxis",
-    "Re-sedation after flumazenil"
+    "Blood pressure may rise or fall.",
+    "Oxygen saturation may fall.",
+    "The heart may slow or race.",
+    "Nausea may occur.",
+    "Respiratory depression can occur.",
+    "Anaphylaxis can occur.",
+    "Sedation can return after flumazenil wears off."
    ],
    "monitor": [
-    "Oxygen saturation, capnography, blood pressure, sedation depth",
-    "Recovery until fully alert"
+    "Monitor oxygen saturation, capnography, blood pressure and depth of sedation.",
+    "Watch the patient until fully alert."
    ],
    "special": [
-    "Older or frail patients",
-    "Difficult airway"
+    "Take care in older or frail patients.",
+    "Take care when the airway is difficult."
    ],
    "refs": [
     "r5_byfavo"
@@ -55501,7 +55501,7 @@
     "headache-prevention"
    ],
    "pd": [
-    "Blocks the receptor for calcitonin gene-related peptide, a peptide released from trigeminal nerve endings during migraine."
+    "It blocks the receptor for calcitonin gene-related peptide, which trigeminal nerve endings release during migraine."
    ],
    "pk": [
     [
@@ -55547,26 +55547,26 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to rimegepant"
+    "Do not give it after hypersensitivity to rimegepant."
    ],
    "interactions": [
-    "Strong CYP3A4 inhibitors (clarithromycin, itraconazole): avoid",
-    "Moderate CYP3A4 or strong P-gp inhibitors: no second dose within 48 hours",
-    "CYP3A4 inducers (carbamazepine, phenytoin, rifampicin): avoid, loss of effect"
+    "Avoid clarithromycin, itraconazole and other strong CYP3A4 inhibitors.",
+    "With moderate CYP3A4 or strong P-gp inhibitors do not repeat it within 48 hours.",
+    "Avoid carbamazepine, phenytoin, rifampicin and other CYP3A4 inducers, because it stops working."
    ],
    "adverse": [
-    "Nausea",
-    "Abdominal pain and indigestion",
-    "Hypersensitivity, including breathlessness and severe rash, sometimes days after the dose",
-    "New or worse hypertension",
-    "Raynaud's phenomenon"
+    "Nausea may occur.",
+    "Abdominal pain and indigestion may occur.",
+    "Hypersensitivity can cause breathlessness and severe rash, sometimes days after the dose.",
+    "Hypertension can appear or worsen.",
+    "Raynaud's phenomenon can occur."
    ],
    "monitor": [
-    "Headache days per month and days of acute medicine use",
-    "Blood pressure"
+    "Count headache days each month and days of acute medicine use.",
+    "Check blood pressure."
    ],
    "special": [
-    "Recent major cardiovascular events: little trial experience"
+    "There is little trial experience after recent major cardiovascular events."
    ],
    "refs": [
     "r5_nurtec"
@@ -55583,7 +55583,7 @@
    "class": "SMN2 splicing modifier",
    "topics": [],
    "pd": [
-    "Small molecule that corrects SMN2 splicing in the nervous system and other tissues, raising survival motor neuron protein."
+    "It is a small molecule that corrects SMN2 splicing in the nervous system and other tissues, which raises survival motor neuron protein."
    ],
    "pk": [
     [
@@ -55621,24 +55621,24 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity (UK label)"
+    "Do not give it to a patient with hypersensitivity to it (UK label)."
    ],
    "interactions": [
-    "May raise metformin and other MATE-transported drugs"
+    "It may raise metformin and other drugs that MATE transports."
    ],
    "adverse": [
-    "Fever, rash",
-    "Diarrhoea, vomiting",
-    "Chest infection, constipation in infants",
-    "Skin vasculitis (rare)",
-    "Possible reduced male fertility"
+    "Fever and rash may occur.",
+    "Diarrhoea and vomiting may occur.",
+    "Infants may have chest infection and constipation.",
+    "Vasculitis of the skin is rare.",
+    "It may reduce male fertility."
    ],
    "monitor": [
-    "Weight and age at every review, as the dose changes",
-    "Motor, swallowing and breathing function"
+    "Check weight and age at every review, because the dose changes.",
+    "Follow motor, swallowing and breathing function."
    ],
    "special": [
-    "Men planning a family: discuss sperm storage first"
+    "With men who plan a family discuss storing sperm first."
    ],
    "refs": [
     "r7_evrysdi"
@@ -56682,7 +56682,7 @@
     "stroke-secondary"
    ],
    "pd": [
-    "Blocks cholesterol production in the liver, which then clears more LDL from blood."
+    "It blocks cholesterol production in the liver, which then clears more LDL from blood."
    ],
    "pk": [
     [
@@ -56729,31 +56729,31 @@
     ]
    ],
    "contra": [
-    "Acute liver failure or decompensated cirrhosis"
+    "Do not give it in acute liver failure or decompensated cirrhosis."
    ],
    "interactions": [
-    "Ciclosporin: maximum 5 mg",
-    "Gemfibrozil: avoid; otherwise maximum 10 mg",
-    "Antacids: 2 hours apart",
-    "Warfarin: INR rises"
+    "With ciclosporin give no more than 5 mg.",
+    "Avoid gemfibrozil. If it must be used, give no more than 10 mg.",
+    "Take antacids 2 hours apart from it.",
+    "With warfarin the INR rises."
    ],
    "adverse": [
-    "Muscle aches, headache",
-    "Nausea, constipation",
-    "Rhabdomyolysis",
-    "Liver injury",
-    "New diabetes",
-    "Protein in urine at 40 mg",
-    "Immune-mediated myopathy; worsening myasthenia (rare)"
+    "Muscle aches and headache may occur.",
+    "Nausea and constipation may occur.",
+    "Rhabdomyolysis can occur.",
+    "The liver can be injured.",
+    "Diabetes can appear.",
+    "At 40 mg protein can appear in the urine.",
+    "Immune-mediated myopathy and worsening of myasthenia are rare."
    ],
    "monitor": [
-    "LDL at 4 to 12 weeks",
-    "CK only if muscle symptoms",
-    "Liver tests at baseline"
+    "Check LDL at 4 to 12 weeks.",
+    "Check CK only if muscle symptoms appear.",
+    "Check liver tests at baseline."
    ],
    "special": [
-    "Hypothyroidism, older age, kidney disease",
-    "Recent lobar brain haemorrhage: weigh benefit"
+    "Take care in hypothyroidism, older age and kidney disease.",
+    "After a recent lobar brain haemorrhage, weigh the benefit."
    ],
    "refs": [
     "r8_rosuvastatin"
@@ -56778,7 +56778,7 @@
     "pd-treatment"
    ],
    "pd": [
-    "Stimulates D3, D2 and D1 dopamine receptors, replacing some of the lost dopamine signal in the striatum. The patch gives a steady level over 24 hours."
+    "It stimulates D3, D2 and D1 dopamine receptors, which replaces some of the lost dopamine signal in the striatum. The patch gives a steady level over 24 hours."
    ],
    "pk": [
     [
@@ -56836,32 +56836,32 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to rotigotine or the patch components"
+    "Do not give it after hypersensitivity to rotigotine or the parts of the patch."
    ],
    "interactions": [
-    "Antipsychotics and metoclopramide: oppose its effect",
-    "Alcohol and sedatives: additive sleepiness",
-    "Levodopa: more dyskinesia; the levodopa dose may need reducing"
+    "Antipsychotics and metoclopramide oppose its effect.",
+    "Alcohol and sedatives add to sleepiness.",
+    "With levodopa dyskinesia is more likely, and the levodopa dose may need reducing."
    ],
    "adverse": [
-    "Application-site reactions",
-    "Nausea and vomiting",
-    "Sleepiness, dizziness",
-    "Ankle oedema",
-    "Sudden sleep onset",
-    "Hallucinations and psychosis",
-    "Impulse control disorders",
-    "Postural hypotension",
-    "Withdrawal syndrome if stopped abruptly"
+    "The skin under the patch may react.",
+    "Nausea and vomiting are common.",
+    "Sleepiness and dizziness may occur.",
+    "The ankles may swell.",
+    "Sleep can come on suddenly.",
+    "Hallucinations and psychosis can occur.",
+    "Impulse control disorders can occur.",
+    "Blood pressure can fall on standing.",
+    "Stopping it suddenly can cause a withdrawal syndrome."
    ],
    "monitor": [
-    "Lying and standing blood pressure",
-    "Sleepiness, hallucinations and compulsive behaviour",
-    "Skin at the patch site"
+    "Check blood pressure lying and standing.",
+    "Ask about sleepiness, hallucinations and compulsive behaviour.",
+    "Look at the skin under the patch."
    ],
    "special": [
-    "Contains sodium metabisulfite: allergic reactions in sulfite-sensitive people",
-    "Delirium or psychosis: worsens confusion"
+    "It contains sodium metabisulfite, which can cause allergic reactions in people sensitive to sulfite.",
+    "In delirium or psychosis it worsens confusion."
    ],
    "refs": [
     "r5_neupro",
@@ -56882,7 +56882,7 @@
     "pd-treatment"
    ],
    "pd": [
-    "Reversibly blocks MAO-B, prolonging the action of dopamine, and blocks sodium channels, which reduces glutamate release."
+    "It reversibly blocks MAO-B, which prolongs the action of dopamine. It also blocks sodium channels, which reduces glutamate release."
    ],
    "pk": [
     [
@@ -56920,34 +56920,34 @@
     ]
    ],
    "contra": [
-    "Severe liver impairment",
-    "The drugs listed under interactions; wait 14 days after stopping before pethidine or another MAO inhibitor",
-    "Albinism, retinal degeneration, uveitis or severe diabetic retinopathy (UK label)"
+    "Do not give it in severe liver impairment.",
+    "Do not give it with the drugs listed as contraindicated under interactions. After stopping it wait 14 days before pethidine or another MAO inhibitor.",
+    "Do not give it in albinism, retinal degeneration, uveitis or severe diabetic retinopathy (UK label)."
    ],
    "interactions": [
-    "Pethidine, tramadol and methadone: contraindicated",
-    "SNRIs, tricyclics, St John's wort and dextromethorphan: contraindicated",
-    "SSRIs: lowest effective dose, watch closely",
-    "Linezolid and other MAO inhibitors: contraindicated"
+    "Pethidine, tramadol and methadone are contraindicated.",
+    "SNRIs, tricyclics, St John's wort and dextromethorphan are contraindicated.",
+    "With an SSRI use the lowest effective dose and watch closely.",
+    "Linezolid and other MAO inhibitors are contraindicated."
    ],
    "adverse": [
-    "Dyskinesia",
-    "Falls, nausea",
-    "Insomnia or sleepiness",
-    "Serotonin syndrome",
-    "Hypertension",
-    "Hallucinations, impulse control disorders",
-    "Sudden sleep onset",
-    "Retinal damage (seen in animals)"
+    "Dyskinesia is common.",
+    "Falls and nausea may occur.",
+    "Poor sleep or sleepiness may occur.",
+    "Serotonin syndrome can occur.",
+    "Blood pressure can rise.",
+    "Hallucinations and impulse control disorders can occur.",
+    "Sleep can come on suddenly.",
+    "Retinal damage was seen in animals."
    ],
    "monitor": [
-    "Blood pressure",
-    "Dyskinesia: the levodopa dose may need lowering",
-    "Eyes, if there is retinal disease"
+    "Check blood pressure.",
+    "Watch for dyskinesia, because the levodopa dose may need lowering.",
+    "Check the eyes if there is retinal disease."
    ],
    "special": [
-    "Tell the anaesthetist before surgery",
-    "Psychosis"
+    "Tell the anaesthetist before surgery.",
+    "Take care in psychosis."
    ],
    "refs": [
     "r7_xadago"
@@ -56966,7 +56966,7 @@
     "ms-nmosd-relapse"
    ],
    "pd": [
-    "Blocks soluble and membrane-bound interleukin-6 receptors, lowering plasmablast survival and aquaporin-4 antibody production. It is recycled, which gives a long effect."
+    "It blocks soluble and membrane-bound interleukin-6 receptors, so fewer plasmablasts survive and less aquaporin-4 antibody is made. The body recycles it, which gives a long effect."
    ],
    "pk": [
     [
@@ -57013,33 +57013,33 @@
     ]
    ],
    "contra": [
-    "Active hepatitis B",
-    "Active or untreated latent tuberculosis",
-    "Hypersensitivity"
+    "Do not give it in active hepatitis B.",
+    "Do not give it in active or untreated latent tuberculosis.",
+    "Do not give it to a patient with hypersensitivity to it."
    ],
    "interactions": [
-    "Live vaccines: avoid during treatment; give at least 4 weeks before starting",
-    "Non-live vaccines: give at least 2 weeks before starting where possible",
-    "Other immunosuppressants: more infection risk"
+    "Avoid live vaccines during treatment. Give them at least 4 weeks before starting.",
+    "Give non-live vaccines at least 2 weeks before starting where possible.",
+    "Other immunosuppressants add to infection."
    ],
    "adverse": [
-    "Colds and headache",
-    "Joint or limb pain",
-    "Rash",
-    "Nausea, fatigue",
-    "Serious infections, including hepatitis B and tuberculosis reactivation",
-    "Raised liver enzymes",
-    "Neutropenia",
-    "Hypersensitivity"
+    "Colds and headache are common.",
+    "Joints or limbs may hurt.",
+    "A rash may appear.",
+    "Nausea and tiredness may occur.",
+    "Serious infections can occur, and hepatitis B and tuberculosis can reactivate.",
+    "Liver enzymes can rise.",
+    "Neutrophils can fall.",
+    "Hypersensitivity can occur."
    ],
    "monitor": [
-    "Liver enzymes every 4 weeks for 3 months, then every 3 months for a year",
-    "Neutrophils 4 to 8 weeks after starting, then regularly",
-    "Signs of infection"
+    "Check liver enzymes every 4 weeks for 3 months, and then every 3 months for a year.",
+    "Check neutrophils 4 to 8 weeks after starting, and then regularly.",
+    "Look for signs of infection."
    ],
    "special": [
-    "Any active infection: delay the dose",
-    "C-reactive protein can stay normal during infection"
+    "In any active infection delay the dose.",
+    "C-reactive protein can stay normal during infection."
    ],
    "refs": [
     "r5_enspryng"
@@ -57059,7 +57059,7 @@
     "pd-treatment"
    ],
    "pd": [
-    "Irreversibly blocks monoamine oxidase B, slowing the breakdown of dopamine in the brain."
+    "It irreversibly blocks monoamine oxidase B, which slows the breakdown of dopamine in the brain."
    ],
    "pk": [
     [
@@ -57110,31 +57110,31 @@
     ]
    ],
    "contra": [
-    "Use with pethidine, and by extension other serotonergic opioids",
-    "Hypersensitivity",
-    "Phaeochromocytoma (patch and some labels)"
+    "Do not give it with pethidine and, by extension, other serotonergic opioids.",
+    "Do not give it to a patient with hypersensitivity to it.",
+    "Do not give it in phaeochromocytoma (patch and some labels)."
    ],
    "interactions": [
-    "Pethidine: contraindicated (rigidity, agitation, hyperthermia, death); also avoid tramadol, methadone and dextromethorphan",
-    "SSRIs, SNRIs and tricyclics: serotonin syndrome",
-    "Ephedrine and other indirect sympathomimetics: severe hypertension; use small doses of direct agents such as phenylephrine instead"
+    "Pethidine is contraindicated, because it can cause rigidity, agitation, hyperthermia and death. Also avoid tramadol, methadone and dextromethorphan.",
+    "SSRIs, SNRIs and tricyclics can cause serotonin syndrome with it.",
+    "Ephedrine and other indirect sympathomimetics can cause severe hypertension. Use small doses of a direct drug such as phenylephrine instead."
    ],
    "adverse": [
-    "Nausea, dry mouth",
-    "Insomnia (hence no evening dose)",
-    "Dizziness, postural hypotension",
-    "More dyskinesia with levodopa",
-    "Serotonin syndrome with interacting drugs",
-    "Hypertensive crisis above the recommended dose or, rarely, with tyramine-rich food",
-    "Hallucinations, impulse control disorders"
+    "Nausea and dry mouth may occur.",
+    "Sleep may be poor, so do not give an evening dose.",
+    "Dizziness may occur, and blood pressure may fall on standing.",
+    "Dyskinesia from levodopa may increase.",
+    "Interacting drugs can cause serotonin syndrome.",
+    "A hypertensive crisis can occur above the recommended dose or, rarely, with food rich in tyramine.",
+    "Hallucinations and impulse control disorders can occur."
    ],
    "monitor": [
-    "Blood pressure, lying and standing",
-    "Dyskinesia, hallucinations, sleep"
+    "Check blood pressure lying and standing.",
+    "Watch for dyskinesia, hallucinations and poor sleep."
    ],
    "special": [
-    "Tell the anaesthetist before any surgery",
-    "Psychosis or dementia"
+    "Tell the anaesthetist before any surgery.",
+    "Take care in psychosis or dementia."
    ],
    "refs": [
     "r5_selegiline"
@@ -57933,7 +57933,7 @@
    "class": "Antimuscarinic (bladder, M3-selective)",
    "topics": [],
    "pd": [
-    "Blocks M3 receptors on bladder muscle, so it contracts less during filling."
+    "It blocks M3 receptors on bladder muscle, so the bladder contracts less while it fills."
    ],
    "pk": [
     [
@@ -57980,31 +57980,31 @@
     ]
    ],
    "contra": [
-    "Urinary or gastric retention",
-    "Uncontrolled narrow-angle glaucoma",
-    "Myasthenia gravis (UK label)"
+    "Do not give it in urinary or gastric retention.",
+    "Do not give it in uncontrolled narrow-angle glaucoma.",
+    "Do not give it in myasthenia gravis (UK label)."
    ],
    "interactions": [
-    "Strong CYP3A4 blockers (ketoconazole, clarithromycin): maximum 5 mg",
-    "Other anticholinergics: additive",
-    "Cholinesterase inhibitors: oppose each other"
+    "With ketoconazole, clarithromycin or another strong CYP3A4 blocker the maximum is 5 mg.",
+    "Other anticholinergics add to its effects.",
+    "Cholinesterase inhibitors and solifenacin oppose each other."
    ],
    "adverse": [
-    "Dry mouth, constipation",
-    "Blurred vision",
-    "Urinary retention",
-    "Confusion",
-    "QT prolongation",
-    "Angioedema",
-    "Bowel obstruction"
+    "Dry mouth and constipation are common.",
+    "Vision may blur.",
+    "Urine can be retained.",
+    "Confusion can occur.",
+    "The QT interval can lengthen.",
+    "Angioedema can occur.",
+    "The bowel can obstruct."
    ],
    "monitor": [
-    "Residual volume",
-    "Bowels, cognition"
+    "Measure the residual volume.",
+    "Ask about the bowels, and check cognition."
    ],
    "special": [
-    "Dementia",
-    "Long QT"
+    "Take care in dementia.",
+    "Take care in long QT."
    ],
    "refs": [
     "r8_solifenacin"
@@ -58908,7 +58908,7 @@
    "class": "Glycopeptide antibiotic",
    "topics": [],
    "pd": [
-    "Binds the D-Ala-D-Ala end of cell-wall building blocks, stopping wall formation in Gram-positive bacteria."
+    "It binds the D-Ala-D-Ala end of the building blocks of the cell wall, which stops Gram-positive bacteria forming a wall."
    ],
    "pk": [
     [
@@ -58966,27 +58966,27 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to teicoplanin"
+    "Do not give it after hypersensitivity to teicoplanin."
    ],
    "interactions": [
-    "Aminoglycosides, amphotericin and loop diuretics: more kidney or ear toxicity"
+    "Aminoglycosides, amphotericin and loop diuretics add to damage to the kidney or ear."
    ],
    "adverse": [
-    "Rash, itch",
-    "Fever, injection-site pain",
-    "Anaphylaxis",
-    "Low platelets, mostly with high doses",
-    "Kidney injury",
-    "Hearing loss",
-    "Severe skin reactions"
+    "Rash and itching may occur.",
+    "Fever and pain at the injection site may occur.",
+    "Anaphylaxis can occur.",
+    "Platelets can fall, mostly with high doses.",
+    "The kidney can be injured.",
+    "Hearing can be lost.",
+    "Severe skin reactions can occur."
    ],
    "monitor": [
-    "Trough after loading, by immunoassay: at least 15 mg/L; 20 mg/L or more in bone infection; 30 mg/L or more in endocarditis",
-    "Weekly trough in long courses",
-    "Creatinine, blood count, hearing"
+    "After loading check the trough by immunoassay. Aim for at least 15 mg/L, for 20 mg/L or more in bone infection, and for 30 mg/L or more in endocarditis.",
+    "In long courses check the trough every week.",
+    "Check creatinine, the blood count and hearing."
    ],
    "special": [
-    "Vancomycin allergy: cross-reaction possible; past flushing alone is not a bar"
+    "A patient with vancomycin allergy may react to it. Past flushing alone is not a bar."
    ],
    "refs": [
     "r7_teicoplanin"
@@ -60124,7 +60124,7 @@
    "class": "Glycylcycline antibiotic (reserve)",
    "topics": [],
    "pd": [
-    "Binds the bacterial 30S ribosome and avoids the usual tetracycline resistance pumps."
+    "It binds the bacterial 30S ribosome and escapes the pumps that make bacteria resistant to other tetracyclines."
    ],
    "pk": [
     [
@@ -60170,27 +60170,27 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity, including to tetracyclines"
+    "Do not give it after hypersensitivity to it or to a tetracycline."
    ],
    "interactions": [
-    "Warfarin: check INR",
-    "Ciclosporin and tacrolimus: levels rise"
+    "With warfarin check the INR.",
+    "Ciclosporin and tacrolimus levels rise."
    ],
    "adverse": [
-    "Nausea and vomiting in about a quarter",
-    "Diarrhoea",
-    "Higher overall mortality",
-    "Low fibrinogen and bleeding",
-    "Pancreatitis",
-    "Liver injury"
+    "Nausea and vomiting occur in about a quarter.",
+    "Diarrhoea may occur.",
+    "Overall mortality is higher.",
+    "Fibrinogen can fall and bleeding can follow.",
+    "Pancreatitis can occur.",
+    "The liver can be injured."
    ],
    "monitor": [
-    "Fibrinogen and clotting tests before and during treatment",
-    "Liver tests, lipase if abdominal pain"
+    "Check fibrinogen and clotting tests before and during treatment.",
+    "Check liver tests, and lipase if there is abdominal pain."
    ],
    "special": [
-    "Bacteraemia: blood levels are low",
-    "Ventilator pneumonia: worse outcomes"
+    "In bacteraemia its blood levels are low.",
+    "Outcomes are worse in ventilator pneumonia."
    ],
    "refs": [
     "r8_tigecycline"
@@ -60441,7 +60441,7 @@
     "status-refractory"
    ],
    "pd": [
-    "Blocks both the soluble and membrane forms of the interleukin-6 receptor, damping inflammation."
+    "It blocks both the soluble and membrane forms of the interleukin-6 receptor, which damps inflammation."
    ],
    "pk": [
     [
@@ -60530,32 +60530,32 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity",
-    "Active severe infection (UK label)"
+    "Do not give it to a patient with hypersensitivity to it.",
+    "Do not give it in active severe infection (UK label)."
    ],
    "interactions": [
-    "As inflammation settles, CYP enzymes recover: warfarin, ciclosporin and similar levels may fall",
-    "Live vaccines: avoid",
-    "Other biologics: avoid"
+    "As inflammation settles, CYP enzymes recover. Levels of warfarin, ciclosporin and similar drugs may then fall.",
+    "Avoid live vaccines.",
+    "Avoid other biologics."
    ],
    "adverse": [
-    "Colds, headache",
-    "Raised blood pressure and cholesterol",
-    "Raised liver enzymes",
-    "Serious infection, including tuberculosis",
-    "Bowel perforation",
-    "Liver injury",
-    "Low neutrophils or platelets",
-    "Anaphylaxis"
+    "Colds and headache are common.",
+    "Blood pressure and cholesterol may rise.",
+    "Liver enzymes may rise.",
+    "Serious infection can occur, including tuberculosis.",
+    "The bowel can perforate.",
+    "The liver can be injured.",
+    "Neutrophils or platelets can fall.",
+    "Anaphylaxis can occur."
    ],
    "monitor": [
-    "Neutrophils, platelets, liver tests every 4 to 8 weeks at first",
-    "Lipids",
-    "Infection by examination and cultures: CRP is unreliable"
+    "Check neutrophils, platelets and liver tests every 4 to 8 weeks at first.",
+    "Check lipids.",
+    "Look for infection by examination and cultures, because CRP is unreliable."
    ],
    "special": [
-    "Diverticulitis or steroid use: perforation",
-    "Do not start with neutrophils under 2000/mm³, platelets under 100,000/mm³ or ALT or AST above 1.5 times normal (not applied to cytokine release)"
+    "In diverticulitis or with steroids the bowel may perforate.",
+    "Do not start it with neutrophils under 2000/mm³, platelets under 100,000/mm³, or ALT or AST above 1.5 times normal. These limits are not applied to cytokine release."
    ],
    "refs": [
     "r7_actemra",
@@ -61545,7 +61545,7 @@
     "bells-palsy"
    ],
    "pd": [
-    "Turned into aciclovir, which viral thymidine kinase activates. The active form blocks viral DNA polymerase."
+    "The body turns it into aciclovir, which viral thymidine kinase activates. The active form blocks viral DNA polymerase."
    ],
    "pk": [
     [
@@ -61616,26 +61616,26 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to valaciclovir or aciclovir"
+    "Do not give it after hypersensitivity to valaciclovir or aciclovir."
    ],
    "interactions": [
-    "Other nephrotoxic drugs",
-    "Probenecid and cimetidine raise the level slightly",
-    "Mycophenolate: both levels rise in kidney impairment"
+    "Other nephrotoxic drugs add to kidney injury.",
+    "Probenecid and cimetidine raise its level slightly.",
+    "In kidney impairment it and mycophenolate raise each other's levels."
    ],
    "adverse": [
-    "Headache",
-    "Nausea, abdominal pain",
-    "Confusion, hallucinations, myoclonus and coma, mostly with kidney impairment or age",
-    "Kidney injury",
-    "TTP/HUS in severe immunosuppression at high dose"
+    "Headache is common.",
+    "Nausea and abdominal pain may occur.",
+    "Confusion, hallucinations, myoclonus and coma can occur, mostly in kidney impairment or older age.",
+    "The kidney can be injured.",
+    "At high doses in severe immunosuppression TTP or HUS can occur."
    ],
    "monitor": [
-    "Kidney function before and during treatment",
-    "Mental state in older people"
+    "Check kidney function before and during treatment.",
+    "In older people follow mental state."
    ],
    "special": [
-    "Older people and kidney impairment: new confusion may be the drug, not encephalitis"
+    "In older people and in kidney impairment new confusion may come from the drug and not from encephalitis."
    ],
    "refs": [
     "r6_valtrex",
@@ -62345,7 +62345,7 @@
     "neuro-oncology"
    ],
    "pd": [
-    "Binds tubulin and stops microtubules forming, halting cell division. The same effect on axons causes neuropathy."
+    "It binds tubulin and stops microtubules forming, which halts cell division. The same effect on axons causes neuropathy."
    ],
    "pk": [
     [
@@ -62408,30 +62408,30 @@
     ]
    ],
    "contra": [
-    "Intrathecal or any route other than IV",
-    "Demyelinating Charcot-Marie-Tooth disease"
+    "Do not give it into the CSF or by any route other than IV.",
+    "Do not give it in demyelinating Charcot-Marie-Tooth disease."
    ],
    "interactions": [
-    "Itraconazole, voriconazole and posaconazole: severe neurotoxicity; avoid",
-    "Phenytoin and carbamazepine lower its level, and it can lower phenytoin"
+    "Avoid itraconazole, voriconazole and posaconazole, which make it severely toxic to nerves.",
+    "Phenytoin and carbamazepine lower its level, and it can lower phenytoin."
    ],
    "adverse": [
-    "Peripheral neuropathy: tingling, lost ankle jerks, foot drop",
-    "Constipation, jaw pain",
-    "Hair loss",
-    "Paralytic ileus",
-    "Cranial nerve palsy, vocal cord paralysis",
-    "SIADH and hyponatraemia with seizures",
-    "Tissue death if it leaks",
-    "Liver veno-occlusive disease in children"
+    "Peripheral neuropathy causes tingling, lost ankle jerks and foot drop.",
+    "Constipation and jaw pain may occur.",
+    "Hair may fall out.",
+    "Paralytic ileus can occur.",
+    "A cranial nerve or the vocal cords can be paralysed.",
+    "SIADH and hyponatraemia can cause seizures.",
+    "Tissue dies if it leaks from the vein.",
+    "In children veno-occlusive disease of the liver can occur."
    ],
    "monitor": [
-    "Neuropathy and bowels before each dose",
-    "Sodium, blood count, bilirubin"
+    "Before each dose check for neuropathy and ask about the bowels.",
+    "Check sodium, the blood count and bilirubin."
    ],
    "special": [
-    "Existing neuropathy or other neurotoxic drugs",
-    "Radiation field that includes the liver"
+    "Take care in existing neuropathy or with other neurotoxic drugs.",
+    "Take care when the radiation field includes the liver."
    ],
    "refs": [
     "r7_vincristine",
@@ -62573,7 +62573,7 @@
     "neuro-oncology"
    ],
    "pd": [
-    "Blocks mutant IDH1 and IDH2 enzymes, lowering 2-hydroxyglutarate, the abnormal metabolite that keeps tumour cells immature and dividing."
+    "It blocks mutant IDH1 and IDH2 enzymes. This lowers 2-hydroxyglutarate, the abnormal metabolite that keeps tumour cells immature and dividing."
    ],
    "pk": [
     [
@@ -62611,27 +62611,27 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity"
+    "Do not give it to a patient with hypersensitivity to it."
    ],
    "interactions": [
-    "CYP1A2 inhibitors (fluvoxamine, ciprofloxacin): avoid, raised level",
-    "CYP1A2 inducers and tobacco smoking: avoid, lower level",
-    "Hormonal contraceptives may fail: use a non-hormonal method",
-    "May lower levels of CYP3A4 substrates"
+    "Avoid fluvoxamine, ciprofloxacin and other CYP1A2 inhibitors, which raise its level.",
+    "Avoid CYP1A2 inducers and tobacco smoking, which lower its level.",
+    "Hormonal contraceptives may fail, so use a non-hormonal method.",
+    "It may lower levels of CYP3A4 substrates."
    ],
    "adverse": [
-    "Fatigue, headache",
-    "Musculoskeletal pain",
-    "Diarrhoea, nausea",
-    "Liver injury with raised transaminases",
-    "Seizures (also part of the disease)"
+    "Tiredness and headache are common.",
+    "Muscles and joints may hurt.",
+    "Diarrhoea and nausea may occur.",
+    "The liver can be injured, with raised transaminases.",
+    "Seizures can occur, and are also part of the disease."
    ],
    "monitor": [
-    "Liver tests before starting, every 2 weeks for 2 months, monthly for 2 years, then as needed",
-    "MRI and seizure control"
+    "Check liver tests before starting, every 2 weeks for 2 months, every month for 2 years, and then as needed.",
+    "Follow the MRI and seizure control."
    ],
    "special": [
-    "Existing liver disease"
+    "Take care in existing liver disease."
    ],
    "refs": [
     "r5_voranigo",
@@ -63053,7 +63053,7 @@
     "spinal-emergencies"
    ],
    "pd": [
-    "Sticks to bone and blocks farnesyl pyrophosphate synthase in osteoclasts, stopping bone breakdown."
+    "It sticks to bone and blocks farnesyl pyrophosphate synthase in osteoclasts, which stops them breaking down bone."
    ],
    "pk": [
     [
@@ -63116,31 +63116,31 @@
     ]
    ],
    "contra": [
-    "Hypersensitivity to any bisphosphonate",
-    "Low calcium that is not corrected (osteoporosis product)"
+    "Do not give it after hypersensitivity to any bisphosphonate.",
+    "Do not give the osteoporosis product until low calcium is corrected."
    ],
    "interactions": [
-    "Aminoglycosides and loop diuretics: low calcium",
-    "NSAIDs, contrast and other kidney-toxic drugs: more kidney injury"
+    "Aminoglycosides and loop diuretics add to low calcium.",
+    "NSAIDs, contrast and other drugs that harm the kidney add to kidney injury."
    ],
    "adverse": [
-    "Fever, aches and flu-like illness for up to 3 days, mostly after the first dose",
-    "Bone pain, nausea",
-    "Low phosphate or calcium",
-    "Kidney injury, more so if infused too fast",
-    "Osteonecrosis of the jaw",
-    "Severe low calcium with seizures or arrhythmia",
-    "Atypical thigh fractures"
+    "Fever, aches and a flu-like illness may last up to 3 days, mostly after the first dose.",
+    "Bone pain and nausea may occur.",
+    "Phosphate or calcium may fall.",
+    "The kidney can be injured, more so if it is infused too fast.",
+    "Osteonecrosis of the jaw can occur.",
+    "Calcium can fall severely and cause seizures or arrhythmia.",
+    "The thigh bone can break in an atypical way."
    ],
    "monitor": [
-    "Creatinine before every dose",
-    "Calcium, phosphate, magnesium",
-    "Dental check before starting"
+    "Check creatinine before every dose.",
+    "Check calcium, phosphate and magnesium.",
+    "Have the teeth checked before starting."
    ],
    "special": [
-    "Dental surgery during treatment: avoid",
-    "Dehydration",
-    "Aspirin-sensitive asthma"
+    "Avoid dental surgery during treatment.",
+    "Take care in dehydration.",
+    "Take care in aspirin-sensitive asthma."
    ],
    "refs": [
     "r7_zoledronic"
@@ -63170,7 +63170,7 @@
     "acute-migraine"
    ],
    "pd": [
-    "Stimulates 5-HT1B and 5-HT1D receptors, narrowing dilated cranial vessels and blocking release of CGRP from trigeminal nerves."
+    "It stimulates 5-HT1B and 5-HT1D receptors. This narrows dilated cranial vessels and blocks CGRP release from trigeminal nerves."
    ],
    "pk": [
     [
@@ -63220,34 +63220,34 @@
     ]
    ],
    "contra": [
-    "Coronary disease or vasospasm",
-    "Past stroke or TIA; hemiplegic or basilar migraine",
-    "Peripheral vascular or ischaemic bowel disease",
-    "Uncontrolled hypertension",
-    "Accessory-pathway arrhythmia"
+    "Do not give it in coronary disease or vasospasm.",
+    "Do not give it after a stroke or TIA, or in hemiplegic or basilar migraine.",
+    "Do not give it in peripheral vascular or ischaemic bowel disease.",
+    "Do not give it in uncontrolled hypertension.",
+    "Do not give it in arrhythmia with an accessory pathway."
    ],
    "interactions": [
-    "Another triptan or an ergot within 24 hours: contraindicated",
-    "MAO-A inhibitors within 2 weeks: contraindicated",
-    "Cimetidine: maximum 2.5 mg per dose and 5 mg/day",
-    "SSRIs and SNRIs: watch for serotonin syndrome"
+    "Another triptan or an ergot within 24 hours is contraindicated.",
+    "An MAO-A inhibitor within 2 weeks is contraindicated.",
+    "With cimetidine the maximum is 2.5 mg per dose and 5 mg/day.",
+    "With SSRIs and SNRIs watch for serotonin syndrome."
    ],
    "adverse": [
-    "Odd taste (spray)",
-    "Tingling, dizziness, sleepiness",
-    "Tightness in the neck, throat or chest",
-    "Coronary spasm, myocardial infarction",
-    "Stroke",
-    "Bowel ischaemia",
-    "Serotonin syndrome",
-    "Medication-overuse headache"
+    "The spray may leave an odd taste.",
+    "Tingling, dizziness and sleepiness may occur.",
+    "The neck, throat or chest may feel tight.",
+    "Coronary spasm and myocardial infarction can occur.",
+    "Stroke can occur.",
+    "The bowel can become ischaemic.",
+    "Serotonin syndrome can occur.",
+    "Overuse can cause medication-overuse headache."
    ],
    "monitor": [
-    "Use on fewer than 10 days a month",
-    "Chest symptoms after the first dose"
+    "Keep use to fewer than 10 days a month.",
+    "Ask about chest symptoms after the first dose."
    ],
    "special": [
-    "Several cardiovascular risk factors: assess the heart first"
+    "If there are several cardiovascular risk factors, assess the heart first."
    ],
    "refs": [
     "r7_zomig",

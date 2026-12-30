@@ -90,21 +90,21 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No change in kidney failure alone",
-  "Severe kidney impairment: neurotoxicity reported; consider dose reduction",
-  "Not removed by dialysis; no extra dose needed"
+  "No change is needed in kidney failure alone.",
+  "Neurotoxicity has been reported in severe kidney impairment, so consider a lower dose.",
+  "Dialysis does not remove it, so no extra dose is needed."
  ],
  "hepatic": [
-  "No change with liver impairment alone",
-  "Combined kidney and liver impairment: maximum 2 g a day"
+  "No change is needed in liver impairment alone.",
+  "When both kidney and liver are impaired give no more than 2 g a day."
  ],
  "pregnancy": [
-  "Widely used; no fetal harm shown; avoid near term only if neonatal jaundice is a concern"
+  "It is widely used, with no harm shown to the fetus. Avoid it near term only if jaundice in the newborn is a concern."
  ],
  "lactation": [
   "Levels in milk are low, and it is compatible with breastfeeding"
  ],
- "moa": "Binds penicillin-binding proteins and blocks cell-wall synthesis. Covers pneumococci, meningococci, Haemophilus and many Enterobacterales, and penetrates inflamed meninges. No useful activity against Listeria, Pseudomonas, enterococci or MRSA.",
+ "moa": "It binds penicillin-binding proteins and blocks cell-wall synthesis. It covers pneumococci, meningococci, Haemophilus and many Enterobacterales, and penetrates inflamed meninges. It has no useful activity against Listeria, Pseudomonas, enterococci or MRSA.",
  "adverse": {
   "common": [
    "Diarrhoea and rash are common.",

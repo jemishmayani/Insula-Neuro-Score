@@ -61,13 +61,13 @@
   "The label gives no dose change, so titrate to effect"
  ],
  "pregnancy": [
-  "Limited data show no rise in birth defects or adverse outcomes",
-  "Do not withhold it in life-threatening hypotension because of fetal concerns"
+  "Limited data show no rise in birth defects or adverse outcomes.",
+  "Do not withhold it in life-threatening hypotension because of concern for the fetus."
  ],
  "lactation": [
-  "No data; short half-life and poor oral absorption mean infant exposure is not expected"
+  "There are no data. Its half-life is short and it is poorly absorbed by mouth, so the infant is not expected to be exposed."
  ],
- "moa": "Stimulates alpha-1 receptors, causing strong arterial and venous constriction that raises MAP, with moderate beta-1 stimulation that supports contractility. Reflex vagal slowing usually offsets any rise in heart rate.",
+ "moa": "It stimulates alpha-1 receptors, which strongly constricts arteries and veins and raises MAP. It moderately stimulates beta-1 receptors, which supports contractility. Reflex vagal slowing usually offsets any rise in heart rate.",
  "adverse": {
   "common": [
    "Hypertension with a reflex slowing of the heart may occur.",

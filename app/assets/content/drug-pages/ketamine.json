@@ -83,17 +83,17 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "Hepatic metabolism (CYP2B6, CYP3A4): use caution and titrate",
-  "Repeated or long-term use can cause cholestatic liver injury"
+  "The liver metabolises it (CYP2B6 and CYP3A4), so use caution and titrate.",
+  "Repeated or long-term use can cause cholestatic liver injury."
  ],
  "pregnancy": [
-  "Human data are limited",
-  "Repeated or prolonged anaesthetic exposure in the third trimester may affect fetal brain development (FDA class warning)"
+  "Human data are limited.",
+  "Repeated or prolonged anaesthetic exposure in the third trimester may affect fetal brain development (FDA class warning)."
  ],
  "lactation": [
-  "No adequate data; breastfeeding can usually resume once the mother has recovered from anaesthesia"
+  "There are no adequate data. Breastfeeding can usually resume once the mother has recovered from anaesthesia."
  ],
- "moa": "Non-competitive NMDA receptor antagonist, giving dissociative anaesthesia and strong analgesia. Indirect sympathomimetic effects raise heart rate and blood pressure; direct myocardial depression shows when catecholamines are depleted.",
+ "moa": "It is a non-competitive NMDA receptor antagonist that gives dissociative anaesthesia and strong analgesia. It indirectly stimulates the sympathetic system, which raises heart rate and blood pressure. When catecholamines are depleted, its direct depression of the heart shows instead.",
  "adverse": {
   "common": [
    "Vivid dreams, confusion or agitation may occur during waking.",

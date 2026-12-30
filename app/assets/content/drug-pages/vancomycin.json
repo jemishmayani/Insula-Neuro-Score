@@ -91,20 +91,20 @@
  ],
  "paeds_note": "",
  "renal": [
-  "First dose at least 15 mg/kg whatever the kidney function",
-  "Then adjust dose and interval to levels",
-  "Anuria: about 15 mg/kg, then redose by level"
+  "Give a first dose of at least 15 mg/kg whatever the kidney function.",
+  "Then adjust the dose and interval to levels.",
+  "In anuria give about 15 mg/kg, then repeat by level."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "No harm seen in second and third trimester data; use when needed and monitor levels"
+  "Data from the second and third trimesters show no harm. Use it when it is needed and monitor levels."
  ],
  "lactation": [
-  "Passes into milk but poorly absorbed orally by the infant; generally compatible"
+  "It passes into milk, but the infant absorbs little by mouth, so it is generally compatible."
  ],
- "moa": "Binds the D-alanyl-D-alanine end of cell-wall precursors and blocks cell-wall synthesis. Active only against Gram-positive organisms, including MRSA; penetrates CSF poorly unless meninges are inflamed.",
+ "moa": "It binds the D-alanyl-D-alanine end of cell-wall precursors and blocks cell-wall synthesis. It works only against Gram-positive organisms, including MRSA. It penetrates CSF poorly unless the meninges are inflamed.",
  "adverse": {
   "common": [
    "A fast infusion causes flushing, itching and hypotension.",

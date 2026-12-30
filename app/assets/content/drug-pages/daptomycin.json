@@ -1,5 +1,5 @@
 {
- "summary": "Once-daily IV option for MRSA and enterococcal bacteraemia and spinal infection when vancomycin fails or harms the kidneys. Lung surfactant inactivates it, so never for pneumonia. Watch CK.",
+ "summary": "Daptomycin is a once-daily IV option for MRSA and enterococcal bacteraemia and spinal infection when vancomycin fails or harms the kidneys. Lung surfactant inactivates it, so never use it for pneumonia. Watch CK.",
  "adult": [
   {
    "for": "Complicated skin infection",
@@ -41,46 +41,46 @@
   "CrCl under 30 mL/min or dialysis: same dose every 48 hours, after dialysis"
  ],
  "hepatic": [
-  "No change in mild or moderate impairment"
+  "No change is needed in mild or moderate impairment."
  ],
  "pregnancy": [
-  "Limited data; use if needed"
+  "Data are limited, so use it if needed."
  ],
  "lactation": [
-  "Low levels in milk"
+  "Low levels enter milk."
  ],
- "moa": "Inserts into the bacterial membrane with calcium and causes rapid loss of its electrical charge.",
+ "moa": "With calcium it inserts into the bacterial membrane, which quickly loses its electrical charge.",
  "adverse": {
   "common": [
-   "Diarrhoea, headache",
-   "Raised CK"
+   "Diarrhoea and headache may occur.",
+   "CK may rise."
   ],
   "serious": [
-   "Myopathy and rhabdomyolysis",
-   "Eosinophilic pneumonia",
-   "Peripheral neuropathy",
-   "DRESS"
+   "Myopathy and rhabdomyolysis can occur.",
+   "Eosinophilic pneumonia can occur.",
+   "Peripheral neuropathy can occur.",
+   "DRESS can occur."
   ]
  },
  "interactions": [
-  "Statins: consider pausing",
-  "Falsely raises INR with some reagents: sample just before the dose"
+  "Consider pausing statins.",
+  "It falsely raises the INR with some reagents, so take the sample just before the dose."
  ],
  "contra": [
-  "Hypersensitivity"
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Pneumonia: does not work",
-  "Left-sided endocarditis: not established"
+  "It does not work in pneumonia.",
+  "Its use in left-sided endocarditis is not established."
  ],
  "admin": [
-  "Injection over 2 minutes or infusion over 30 minutes in adults",
-  "Mix only with sodium chloride 0.9%, not glucose, for most products"
+  "In adults inject it over 2 minutes, or infuse it over 30 minutes.",
+  "Mix most products only with sodium chloride 0.9%, not with glucose."
  ],
  "monitor": [
-  "CK weekly; stop if over 1000 U/L with symptoms, or over 2000 U/L",
-  "Kidney function",
-  "New cough or fever after 2 weeks"
+  "Check CK every week. Stop it if CK is over 1000 U/L with symptoms, or over 2000 U/L.",
+  "Check kidney function.",
+  "After 2 weeks watch for new cough or fever."
  ],
  "refs": [
   "r8_daptomycin"

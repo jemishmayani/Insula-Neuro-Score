@@ -1,5 +1,5 @@
 {
- "summary": "Somatostatin analogue used in acromegaly (after non-curative surgery), TSH-secreting adenomas and neuroendocrine tumours. In ICU it is used for variceal bleeding and sulfonylurea-induced hypoglycaemia.",
+ "summary": "Octreotide is a somatostatin analogue for acromegaly that surgery did not cure, TSH-secreting adenomas and neuroendocrine tumours. In ICU it treats variceal bleeding and hypoglycaemia caused by a sulfonylurea.",
  "adult": [
   {
    "for": "Acromegaly",
@@ -58,60 +58,60 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy in children are not established. Specialist use only (for example congenital hyperinsulinism, chylothorax).",
  "renal": [
-  "Dialysis-dependent kidney failure: start LAR at 10 mg every 4 weeks"
+  "In kidney failure on dialysis start LAR at 10 mg every 4 weeks."
  ],
  "hepatic": [
-  "Cirrhosis: start LAR at 10 mg every 4 weeks"
+  "In cirrhosis start LAR at 10 mg every 4 weeks."
  ],
  "pregnancy": [
-  "Limited data; stop if pregnancy occurs unless clearly needed"
+  "Data are limited. Stop it if pregnancy occurs unless it is clearly needed."
  ],
  "lactation": [
   "This is not known, so avoid breastfeeding"
  ],
- "moa": "Binds somatostatin receptors (mainly SSTR2 and SSTR5) to inhibit growth hormone, TSH, insulin, glucagon and gut hormone secretion. It also reduces splanchnic blood flow and portal pressure.",
+ "moa": "It binds somatostatin receptors, mainly SSTR2 and SSTR5, and inhibits growth hormone, TSH, insulin, glucagon and gut hormones. It also reduces splanchnic blood flow and portal pressure.",
  "adverse": {
   "common": [
-   "Gastrointestinal: diarrhoea, abdominal pain, nausea, flatulence, fat malabsorption",
-   "Metabolic: hyper- or hypoglycaemia",
-   "Local: pain at injection site",
-   "Headache"
+   "Diarrhoea, abdominal pain, nausea, wind and poor fat absorption may occur.",
+   "Blood glucose may rise or fall.",
+   "The injection site may hurt.",
+   "Headache may occur."
   ],
   "serious": [
-   "Gallstones and biliary sludge with long-term use",
-   "Bradycardia and conduction disturbance",
-   "Hypothyroidism",
-   "Pancreatitis",
-   "Vitamin B12 deficiency with long use"
+   "Long-term use can cause gallstones and biliary sludge.",
+   "Bradycardia and conduction disturbance can occur.",
+   "Hypothyroidism can occur.",
+   "Pancreatitis can occur.",
+   "Long use can cause vitamin B12 deficiency."
   ]
  },
  "interactions": [
-  "Ciclosporin: absorption falls, levels drop",
-  "Insulin and oral hypoglycaemics: dose changes needed",
-  "Beta blockers and calcium channel blockers: added bradycardia",
-  "Bromocriptine: levels rise"
+  "It reduces ciclosporin absorption, so levels drop.",
+  "Doses of insulin and oral hypoglycaemic drugs need changing.",
+  "Beta blockers and calcium channel blockers add to bradycardia.",
+  "It raises bromocriptine levels."
  ],
  "contra": [
-  "Hypersensitivity to octreotide or excipients"
+  "Do not give it after hypersensitivity to octreotide or its excipients."
  ],
  "cautions": [
-  "Gallbladder disease",
-  "Diabetes",
-  "Bradycardia or conduction disease",
-  "Routine pre-operative use in acromegaly is not advised except in severe airway or cardiac disease"
+  "Take care in gallbladder disease.",
+  "Take care in diabetes.",
+  "Take care in bradycardia or conduction disease.",
+  "Routine use before surgery for acromegaly is not advised, except in severe airway or cardiac disease."
  ],
  "boxed": [],
  "admin": [
-  "SC: rotate sites; warm to room temperature",
-  "LAR: reconstitute and give deep gluteal IM by trained staff; never IV or SC",
-  "Short-acting ampoules (50 and 100 micrograms) and LAR are available in India",
-  "Do not confuse Sandostatin with Sandimmune (ciclosporin)"
+  "For SC use rotate sites, and warm it to room temperature.",
+  "LAR is reconstituted and given by trained staff as a deep gluteal IM injection, never IV or SC.",
+  "Short-acting ampoules (50 and 100 micrograms) and LAR are available in India.",
+  "Do not confuse Sandostatin with Sandimmune (ciclosporin)."
  ],
  "monitor": [
-  "GH and IGF-1 at 3 months and after dose changes",
-  "Glucose, thyroid function, heart rate",
-  "Gallbladder ultrasound if symptoms",
-  "Vitamin B12 periodically on long-term use"
+  "Check GH and IGF-1 at 3 months and after dose changes.",
+  "Check glucose, thyroid function and heart rate.",
+  "If there are symptoms do a gallbladder ultrasound.",
+  "On long-term use check vitamin B12 periodically."
  ],
  "refs": [
   "ne_sandostatin_lar_pi",

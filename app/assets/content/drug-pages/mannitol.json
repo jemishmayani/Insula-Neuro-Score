@@ -53,20 +53,20 @@
  ],
  "paeds_note": "",
  "renal": [
-  "It is contraindicated in anuria",
-  "With poor urine output, give a test dose first; stop if output does not rise",
-  "Accumulates in kidney failure and can itself cause acute kidney injury; check the osmolar gap before each dose"
+  "It is contraindicated in anuria.",
+  "When urine output is poor, give a test dose first, and stop if output does not rise.",
+  "It accumulates in kidney failure and can itself cause acute kidney injury. Check the osmolar gap before each dose."
  ],
  "hepatic": [
   "No dose change is needed."
  ],
  "pregnancy": [
-  "Use only if clearly needed; human data are limited"
+  "Human data are limited, so use it only if it is clearly needed."
  ],
  "lactation": [
-  "Unknown whether it passes into breast milk; short courses are unlikely to harm a breastfed infant"
+  "It is not known whether it passes into breast milk. Short courses are unlikely to harm a breastfed infant."
  ],
- "moa": "Raises plasma osmolality so water moves out of brain tissue where the blood-brain barrier is intact. It also lowers blood viscosity at once, improving flow, which lowers ICP before the diuresis begins.",
+ "moa": "It raises plasma osmolality, so water moves out of brain tissue where the blood-brain barrier is intact. It also lowers blood viscosity at once and improves flow, which lowers ICP before the diuresis begins.",
  "adverse": {
   "common": [
    "Sodium first falls and then rises as the diuresis removes water. Potassium falls.",

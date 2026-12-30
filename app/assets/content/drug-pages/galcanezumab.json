@@ -1,5 +1,5 @@
 {
- "summary": "Humanised monoclonal antibody that binds the CGRP ligand. Given by monthly subcutaneous injection to prevent migraine and, at a higher dose, to cut attack frequency in episodic cluster headache.",
+ "summary": "Galcanezumab is a humanised monoclonal antibody that binds CGRP itself. A monthly SC injection prevents migraine. A higher dose cuts attacks in episodic cluster headache.",
  "adult": [
   {
    "for": "Migraine prevention",
@@ -30,56 +30,56 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy in children have not been established.",
  "renal": [
-  "No dose change is needed in mild or moderate impairment",
-  "Not studied when CrCl is below 30 mL/min"
+  "No dose change is needed in mild or moderate impairment.",
+  "It has not been studied when CrCl is below 30 mL/min."
  ],
  "hepatic": [
   "No dose change is expected to be needed, although this has not been formally studied"
  ],
  "pregnancy": [
-  "No adequate human data; animal studies showed no harm",
-  "SIGN 155 advises avoiding in pregnancy and stopping 6 months before conception"
+  "There are no adequate human data. Animal studies showed no harm.",
+  "SIGN 155 advises avoiding it in pregnancy and stopping it 6 months before conception."
  ],
  "lactation": [
-  "No data on transfer into milk; SIGN 155 advises avoiding while breastfeeding"
+  "There are no data on transfer into milk. SIGN 155 advises avoiding it while breastfeeding."
  ],
- "moa": "Binds circulating CGRP and stops it reaching its receptor, reducing trigeminovascular activation. Unlike erenumab, it targets the ligand, not the receptor.",
+ "moa": "It binds circulating CGRP and stops it reaching its receptor, which reduces activation of the trigeminal system and its vessels. Erenumab blocks the receptor instead.",
  "adverse": {
   "common": [
-   "Local: injection-site pain and redness (most common)",
-   "Skin: itching at the site",
-   "Dizziness and constipation, less often"
+   "Pain and redness at the injection site are the most common effects.",
+   "The site may itch.",
+   "Dizziness and constipation are less common."
   ],
   "serious": [
-   "Hypersensitivity: urticaria, dyspnoea, anaphylaxis, sometimes days later",
-   "Constipation with serious complications",
-   "New or worse hypertension",
-   "Raynaud's phenomenon; stop if it appears"
+   "Hypersensitivity can cause urticaria, breathlessness or anaphylaxis, sometimes days later.",
+   "Constipation can lead to serious complications.",
+   "Hypertension can appear or worsen.",
+   "Raynaud's phenomenon can occur. Stop it if this appears."
   ]
  },
  "interactions": [
-  "Cleared like endogenous IgG, so cytochrome P450 interactions are not expected",
-  "Drugs that raise blood pressure: watch for hypertension",
-  "Opioids and anticholinergics: watch for constipation"
+  "The body clears it like its own IgG, so cytochrome P450 interactions are not expected.",
+  "With drugs that raise blood pressure watch for hypertension.",
+  "With opioids and anticholinergics watch for constipation."
  ],
  "contra": [
-  "Serious hypersensitivity to galcanezumab or an excipient"
+  "Do not give it after serious hypersensitivity to galcanezumab or an excipient."
  ],
  "cautions": [
-  "Check the indication and pen strength: migraine and cluster doses differ",
-  "Raynaud's phenomenon or vasospastic disease",
-  "Uncontrolled hypertension"
+  "Migraine and cluster doses differ, so check the indication and pen strength.",
+  "Take care in Raynaud's phenomenon or vasospastic disease.",
+  "Take care in uncontrolled hypertension."
  ],
  "boxed": [],
  "admin": [
-  "Leave at room temperature for 30 minutes before injecting; do not warm or shake",
-  "Sites: abdomen, thigh, back of upper arm or buttock",
-  "Missed dose: give as soon as possible, then monthly from that date"
+  "Leave it at room temperature for 30 minutes before injecting. Do not warm or shake it.",
+  "Inject it into the abdomen, thigh, back of the upper arm or buttock.",
+  "If a dose is missed, give it as soon as possible, and then every month from that date."
  ],
  "monitor": [
-  "Blood pressure",
-  "Symptoms of Raynaud's phenomenon and constipation",
-  "Headache or cluster attack diary"
+  "Check blood pressure.",
+  "Ask about symptoms of Raynaud's phenomenon and constipation.",
+  "Follow a headache or cluster attack diary."
  ],
  "refs": [
   "mi_emgality",

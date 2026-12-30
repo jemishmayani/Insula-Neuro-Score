@@ -1,5 +1,5 @@
 {
- "summary": "Oral purine antimetabolite used as a steroid-sparing immunosuppressant in myasthenia gravis, NMOSD and other neuroimmune disease. Full effect takes 6 to 18 months; check TPMT and monitor blood counts.",
+ "summary": "Azathioprine is an oral purine antimetabolite that spares steroids in myasthenia gravis, NMOSD and other neuroimmune disease. Its full effect takes 6 to 18 months. Check TPMT and monitor blood counts.",
  "adult": [
   {
    "for": "Myasthenia gravis, NMOSD and other neuroimmune disease (off-label)",
@@ -31,62 +31,62 @@
  "paeds": [],
  "paeds_note": "Used by paediatric specialists at similar mg/kg doses; no neurological licence.",
  "renal": [
-  "Consider a lower dose and monitor blood counts closely"
+  "Consider a lower dose, and monitor blood counts closely."
  ],
  "hepatic": [
-  "Consider a lower dose; check liver tests often"
+  "Consider a lower dose, and check liver tests often."
  ],
  "pregnancy": [
-  "Crosses the placenta; use only if benefit outweighs risk",
-  "Often continued in pregnancy for autoimmune disease under specialist care"
+  "It crosses the placenta. Use it only if the benefit outweighs the risk.",
+  "In autoimmune disease it is often continued in pregnancy under specialist care."
  ],
  "lactation": [
-  "Small amounts of metabolite enter milk; often considered compatible; check the infant's blood count if concerned"
+  "A small amount of metabolite enters milk. It is often considered compatible. If you are concerned, check the infant's blood count."
  ],
- "moa": "A prodrug of 6-mercaptopurine. Its thioguanine nucleotides block purine synthesis and induce apoptosis of activated T and B lymphocytes, reducing autoantibody production.",
+ "moa": "It is a prodrug of 6-mercaptopurine. Its thioguanine nucleotides block purine synthesis and kill activated T and B lymphocytes, so fewer autoantibodies are made.",
  "adverse": {
   "common": [
-   "Gut: nausea, vomiting (take with food)",
-   "Blood: leucopenia",
-   "Flu-like hypersensitivity: fever, rash, myalgia in the first weeks"
+   "Nausea and vomiting are common, so take it with food.",
+   "White cells may fall.",
+   "In the first weeks a flu-like hypersensitivity may cause fever, rash and muscle pain."
   ],
   "serious": [
-   "Bone marrow suppression, including aplastic anaemia",
-   "Serious infections, including viral and opportunistic",
-   "Hepatotoxicity, including non-cirrhotic portal hypertension",
-   "Pancreatitis",
-   "Skin cancer and lymphoma with long-term use",
-   "Progressive multifocal leukoencephalopathy (very rare)"
+   "The marrow can be suppressed, and aplastic anaemia can occur.",
+   "Serious infections can occur, including viral and opportunistic ones.",
+   "The liver can be injured, and portal hypertension can occur without cirrhosis.",
+   "Pancreatitis can occur.",
+   "Long-term use can lead to skin cancer and lymphoma.",
+   "Progressive multifocal leukoencephalopathy is very rare."
   ]
  },
  "interactions": [
-  "Allopurinol and febuxostat: severe myelosuppression; reduce dose to 25% with allopurinol, avoid febuxostat",
-  "Other myelosuppressants and co-trimoxazole: additive marrow toxicity",
-  "Aminosalicylates (mesalazine, sulfasalazine): may need lower azathioprine doses",
-  "Warfarin: effect may fall",
-  "Non-depolarising neuromuscular blockers: effect opposed; suxamethonium potentiated",
-  "Live vaccines: avoid during treatment and for 3 months after"
+  "Allopurinol and febuxostat cause severe myelosuppression. With allopurinol reduce the dose to 25%, and avoid febuxostat.",
+  "Other myelosuppressants and co-trimoxazole add to marrow toxicity.",
+  "With mesalazine and sulfasalazine the azathioprine dose may need to be lower.",
+  "The effect of warfarin may fall.",
+  "It opposes non-depolarising neuromuscular blockers and strengthens suxamethonium.",
+  "Avoid live vaccines during treatment and for 3 months after."
  ],
  "contra": [
-  "Hypersensitivity to azathioprine or 6-mercaptopurine"
+  "Do not give it after hypersensitivity to azathioprine or 6-mercaptopurine."
  ],
  "cautions": [
-  "Low TPMT or NUDT15 activity",
-  "Hepatitis B carriers and patients without varicella immunity",
-  "Sun exposure: use sun protection"
+  "Take care when TPMT or NUDT15 activity is low.",
+  "Take care in hepatitis B carriers and patients without immunity to varicella.",
+  "Protect the skin from the sun."
  ],
  "boxed": [
-  "US label: long-term immunosuppression raises the risk of malignancy, including lymphoma and hepatosplenic T-cell lymphoma"
+  "The US label warns that long-term immunosuppression raises the risk of malignancy, including lymphoma and hepatosplenic T-cell lymphoma."
  ],
  "admin": [
-  "Take with or after food; swallow whole and do not split",
-  "Handle as a cytotoxic drug"
+  "Take it with or after food. Swallow it whole and do not split it.",
+  "Handle it as a cytotoxic drug."
  ],
  "monitor": [
-  "Full blood count weekly for 8 weeks, then at least every 3 months",
-  "Liver tests regularly",
-  "TPMT (and NUDT15 where available) before starting",
-  "Skin checks with long-term use"
+  "Check the full blood count every week for 8 weeks, and then at least every 3 months.",
+  "Check liver tests regularly.",
+  "Check TPMT, and NUDT15 where available, before starting.",
+  "Check the skin in long-term use."
  ],
  "refs": [
   "r3n_azathioprine",

@@ -1,5 +1,5 @@
 {
- "summary": "Calcium-channel blocker that slows AV conduction. In neurology it is the main preventive for cluster headache (off-label) and is given intra-arterially for cerebral vasospasm; otherwise used for hypertension, angina and arrhythmias.",
+ "summary": "Verapamil is a calcium-channel blocker that slows AV conduction. In neurology it is the main drug to prevent cluster headache (off-label), and it is given into the artery for cerebral vasospasm. It also treats hypertension, angina and arrhythmias.",
  "adult": [
   {
    "for": "Cluster headache prevention (off-label)",
@@ -43,67 +43,67 @@
  "paeds": [],
  "paeds_note": "No paediatric headache dose; use in children (mainly for arrhythmia) is specialist only.",
  "renal": [
-  "No routine dose change; use with care",
-  "Haemodialysis does not remove it"
+  "No routine dose change is needed. Use it with care.",
+  "Haemodialysis does not remove it."
  ],
  "hepatic": [
-  "Clearance falls and half-life lengthens",
-  "Start at the lowest dose and increase slowly"
+  "Clearance falls and its half-life lengthens.",
+  "Start at the lowest dose and increase it slowly."
  ],
  "pregnancy": [
-  "Crosses the placenta; use only if the benefit is clear, avoiding the first trimester where possible"
+  "It crosses the placenta. Use it only if the benefit is clear, and avoid the first trimester where possible."
  ],
  "lactation": [
-  "Passes into breast milk; use only if essential"
+  "It passes into breast milk, so use it only if it is essential."
  ],
- "moa": "Blocks L-type calcium channels in the heart and arterial smooth muscle, slowing the sinus and AV nodes and dilating arteries. How it prevents cluster attacks is unclear; a hypothalamic or circadian effect is proposed.",
+ "moa": "It blocks L-type calcium channels in the heart and arteries, which slows the sinus and AV nodes and dilates arteries. How it prevents cluster attacks is unclear. An effect on the hypothalamus or body clock is proposed.",
  "adverse": {
   "common": [
-   "Gut: constipation (very common)",
-   "Cardiovascular: bradycardia, hypotension, ankle oedema",
-   "Nervous system: dizziness, headache, flushing",
-   "Mouth: gingival hyperplasia with long use"
+   "Constipation is very common.",
+   "Bradycardia, low blood pressure and ankle swelling may occur.",
+   "Dizziness, headache and flushing may occur.",
+   "In long use the gums may overgrow."
   ],
   "serious": [
-   "AV block of any degree, sometimes appearing months into high-dose treatment",
-   "Heart failure worsening",
-   "Severe hypotension, especially with IV or intra-arterial use",
-   "Raised liver enzymes, rarely hepatitis"
+   "AV block of any degree can occur, sometimes months into high-dose treatment.",
+   "Heart failure can worsen.",
+   "Severe hypotension can occur, especially with IV or intra-arterial use.",
+   "Liver enzymes can rise, rarely with hepatitis."
   ]
  },
  "interactions": [
-  "Beta-blockers: AV block and bradycardia; never give IV beta-blockers with verapamil",
-  "Carbamazepine: levels rise, causing ataxia and diplopia",
-  "Simvastatin, atorvastatin, lovastatin: higher statin levels, myopathy",
-  "Digoxin, ciclosporin, tacrolimus, colchicine: levels rise",
-  "Dabigatran and other DOACs: more bleeding",
-  "Rifampicin, phenytoin: lower verapamil levels",
-  "Lithium: neurotoxicity",
-  "Grapefruit juice: raises levels"
+  "Beta-blockers add to AV block and bradycardia. Never give an IV beta-blocker with it.",
+  "It raises carbamazepine levels, which causes ataxia and double vision.",
+  "It raises simvastatin, atorvastatin and lovastatin levels, which can cause myopathy.",
+  "It raises digoxin, ciclosporin, tacrolimus and colchicine levels.",
+  "With dabigatran and other DOACs bleeding is more likely.",
+  "Rifampicin and phenytoin lower its level.",
+  "Lithium with it can be toxic to the nervous system.",
+  "Grapefruit juice raises its level."
  ],
  "contra": [
-  "Cardiogenic shock, or acute MI with hypotension, bradycardia or heart failure",
-  "Second or third degree AV block or sick sinus syndrome without a pacemaker",
-  "Uncompensated heart failure",
-  "Heart rate under 50/min or systolic BP under 90 mmHg",
-  "AF or flutter with an accessory pathway (WPW)",
-  "With ivabradine"
+  "Do not give it in cardiogenic shock, or in acute MI with hypotension, bradycardia or heart failure.",
+  "Do not give it in second or third degree AV block or sick sinus syndrome without a pacemaker.",
+  "Do not give it in uncompensated heart failure.",
+  "Do not give it when the heart rate is under 50/min or systolic BP is under 90 mmHg.",
+  "Do not give it in AF or flutter with an accessory pathway (WPW).",
+  "Do not give it with ivabradine."
  ],
  "cautions": [
-  "First degree AV block",
-  "Neuromuscular disease (myasthenia, Duchenne): may worsen weakness",
-  "Long-term high doses: AV block can appear late, so keep checking ECGs"
+  "Take care in first degree AV block.",
+  "In myasthenia, Duchenne dystrophy and other neuromuscular disease weakness may worsen.",
+  "In long-term high-dose treatment AV block can appear late, so keep checking ECGs."
  ],
  "boxed": [],
  "admin": [
-  "Swallow modified-release tablets whole",
-  "For cluster headache, immediate-release tablets in 3 doses are often used for titration",
-  "Avoid grapefruit juice"
+  "Swallow modified-release tablets whole.",
+  "For cluster headache immediate-release tablets in 3 doses are often used for titration.",
+  "Avoid grapefruit juice."
  ],
  "monitor": [
-  "ECG at baseline, before each dose rise and periodically on maintenance (PR interval)",
-  "Heart rate and blood pressure",
-  "Carbamazepine level if taken together"
+  "Check the ECG (PR interval) at baseline, before each dose rise and periodically on maintenance.",
+  "Check heart rate and blood pressure.",
+  "With carbamazepine check its level."
  ],
  "refs": [
   "r3n_securon",

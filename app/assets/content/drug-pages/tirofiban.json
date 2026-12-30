@@ -1,5 +1,5 @@
 {
- "summary": "Short-acting IV glycoprotein IIb/IIIa platelet blocker. Licensed for acute coronary syndrome; used off-label as rescue for thrombus during neurointervention.",
+ "summary": "Tirofiban is a short-acting IV blocker of platelet glycoprotein IIb/IIIa. It is licensed for acute coronary syndrome, and used off-label as rescue for thrombus during neurointervention.",
  "adult": [
   {
    "for": "Non-ST-elevation acute coronary syndrome (label)",
@@ -29,50 +29,50 @@
  "paeds_note": "Not established in children.",
  "renal": [
   "Creatinine clearance 60 mL/min or less: keep the bolus, halve the infusion to 0.075 mcg/kg/min",
-  "Haemodialysis removes it"
+  "Haemodialysis removes it."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Limited human data; use only if needed"
+  "Human data are limited, so use it only if needed."
  ],
  "lactation": [
-  "No data; avoid breastfeeding during infusion"
+  "There are no data. Avoid breastfeeding during the infusion."
  ],
- "moa": "Blocks the platelet glycoprotein IIb/IIIa receptor so fibrinogen cannot link platelets, stopping aggregation whatever the trigger. The block reverses within hours of stopping.",
+ "moa": "It blocks the platelet glycoprotein IIb/IIIa receptor, so fibrinogen cannot link platelets and aggregation stops whatever the trigger. The block reverses within hours of stopping.",
  "adverse": {
   "common": [
-   "Minor bleeding at access sites",
-   "Bradycardia, dizziness"
+   "Access sites may bleed slightly.",
+   "Bradycardia and dizziness may occur."
   ],
   "serious": [
-   "Major and intracranial bleeding",
-   "Acute profound thrombocytopenia"
+   "Major and intracranial bleeding can occur.",
+   "Platelets can fall suddenly and severely."
   ]
  },
  "interactions": [
-  "Heparin, antiplatelets, thrombolytics and anticoagulants: more bleeding"
+  "Heparin, antiplatelets, thrombolytics and anticoagulants add to bleeding."
  ],
  "contra": [
-  "Active bleeding or bleeding diathesis",
-  "Major surgery or severe trauma in the past month",
-  "Thrombocytopenia with previous glycoprotein IIb/IIIa exposure",
-  "Hypersensitivity"
+  "Do not give it during active bleeding or in a patient with a bleeding tendency.",
+  "Do not give it within a month of major surgery or severe trauma.",
+  "Do not give it if a glycoprotein IIb/IIIa blocker has caused thrombocytopenia before.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Recent stroke or intracranial haemorrhage",
-  "Severe uncontrolled hypertension"
+  "Take care after a recent stroke or intracranial haemorrhage.",
+  "Take care in severe uncontrolled hypertension."
  ],
  "boxed": [],
  "admin": [
-  "Use the premixed bag; calculate by weight",
-  "Bolus from the infusion bag or vial, not by mixing"
+  "Use the premixed bag, and calculate the dose by weight.",
+  "Give the bolus from the infusion bag or vial, not by mixing."
  ],
  "monitor": [
-  "Platelet count within 6 hours and daily",
-  "Haemoglobin",
-  "ACT or aPTT with heparin"
+  "Check the platelet count within 6 hours and every day.",
+  "Check haemoglobin.",
+  "With heparin check the ACT or aPTT."
  ],
  "refs": [
   "r4_aggrastat",

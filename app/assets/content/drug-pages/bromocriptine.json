@@ -1,5 +1,5 @@
 {
- "summary": "Short-acting ergot dopamine agonist used for hyperprolactinaemia (especially when pregnancy is planned), acromegaly and Parkinson's disease. Also used off-label for neuroleptic malignant syndrome.",
+ "summary": "Bromocriptine is a short-acting ergot dopamine agonist. It treats high prolactin, especially when pregnancy is planned, acromegaly and Parkinson's disease. It is also used off-label for neuroleptic malignant syndrome.",
  "adult": [
   {
    "for": "Hyperprolactinaemia",
@@ -58,59 +58,59 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "Mainly liver-metabolised: use lower doses in liver impairment"
+  "The liver metabolises most of it, so use lower doses in liver impairment."
  ],
  "pregnancy": [
-  "Most pregnancy data of the dopamine agonists; usually stopped once pregnancy is confirmed",
-  "Restart if a macroprolactinoma enlarges symptomatically in pregnancy"
+  "Of the dopamine agonists it has the most pregnancy data. It is usually stopped once pregnancy is confirmed.",
+  "Restart it if a macroprolactinoma grows and causes symptoms in pregnancy."
  ],
  "lactation": [
-  "Suppresses lactation; avoid if breastfeeding (not used for routine postpartum suppression)"
+  "It suppresses lactation, so avoid it during breastfeeding. It is not used routinely to stop milk after birth."
  ],
- "moa": "Stimulates D2 receptors, lowering prolactin and paradoxically lowering growth hormone in acromegaly. In NMS it restores dopamine tone in the hypothalamus and basal ganglia.",
+ "moa": "It stimulates D2 receptors, which lowers prolactin and, in acromegaly, also growth hormone. In neuroleptic malignant syndrome it restores dopamine tone in the hypothalamus and basal ganglia.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea, vomiting, constipation",
-   "Neurological: headache, dizziness, drowsiness",
-   "Cardiovascular: postural hypotension, especially with the first dose",
-   "Nasal congestion"
+   "Nausea, vomiting and constipation are common.",
+   "Headache, dizziness and drowsiness may occur.",
+   "Blood pressure may fall on standing, especially with the first dose.",
+   "The nose may be blocked."
   ],
   "serious": [
-   "Hypertension, stroke, seizures and MI in the postpartum period",
-   "Psychosis, hallucinations and confusion",
-   "Pleuropulmonary and retroperitoneal fibrosis with long use",
-   "Impulse control disorders",
-   "CSF rhinorrhoea with large tumours"
+   "After childbirth hypertension, stroke, seizures and MI can occur.",
+   "Psychosis, hallucinations and confusion can occur.",
+   "Long use can cause pleuropulmonary and retroperitoneal fibrosis.",
+   "Impulse control disorders can occur.",
+   "With large tumours CSF can leak from the nose."
   ]
  },
  "interactions": [
-  "Antipsychotics and metoclopramide: reduce effect",
-  "Macrolides and CYP3A4 inhibitors: raise levels",
-  "Other ergot alkaloids and triptans: vasospasm",
-  "Alcohol: poorer tolerance"
+  "Antipsychotics and metoclopramide reduce its effect.",
+  "Macrolides and CYP3A4 inhibitors raise its level.",
+  "Other ergot alkaloids and triptans can cause vasospasm with it.",
+  "Alcohol makes it harder to tolerate."
  ],
  "contra": [
-  "Uncontrolled hypertension",
-  "Hypersensitivity to ergot alkaloids",
-  "Hypertensive disorders of pregnancy and postpartum period",
-  "Severe psychotic disorders"
+  "Do not give it in uncontrolled hypertension.",
+  "Do not give it after hypersensitivity to ergot alkaloids.",
+  "Do not give it in hypertensive disorders of pregnancy or after childbirth.",
+  "Do not give it in severe psychotic disorders."
  ],
  "cautions": [
-  "Cardiovascular disease, psychiatric history",
-  "Peptic ulcer",
-  "Visual field checks through pregnancy in macroadenoma"
+  "Take care in cardiovascular disease and with a psychiatric history.",
+  "Take care in peptic ulcer.",
+  "In macroadenoma check visual fields through pregnancy."
  ],
  "boxed": [],
  "admin": [
-  "Always with food; start at bedtime",
-  "Increase slowly to limit nausea and dizziness",
-  "Patients resistant or intolerant should usually switch to cabergoline"
+  "Always give it with food, and start at bedtime.",
+  "Increase it slowly to limit nausea and dizziness.",
+  "Patients who do not respond to it or cannot tolerate it should usually switch to cabergoline."
  ],
  "monitor": [
-  "Prolactin or IGF-1 and GH after dose changes",
-  "Blood pressure, including postural",
-  "Visual fields and MRI in macroadenoma",
-  "Mental state"
+  "After dose changes check prolactin, or IGF-1 and GH.",
+  "Check blood pressure, including on standing.",
+  "In macroadenoma check visual fields and MRI.",
+  "Follow mental state."
  ],
  "refs": [
   "p3_strawn2007",

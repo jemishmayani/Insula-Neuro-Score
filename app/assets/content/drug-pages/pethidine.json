@@ -1,5 +1,5 @@
 {
- "summary": "Short-acting opioid that is no longer a first choice for pain because its metabolite causes seizures. Small doses still treat shivering, including during temperature control.",
+ "summary": "Pethidine is a short-acting opioid that is no longer a first choice for pain, because its metabolite causes seizures. Small doses still treat shivering, including during temperature control.",
  "adult": [
   {
    "for": "Acute pain",
@@ -66,61 +66,61 @@
   }
  ],
  "renal": [
-  "Avoid: norpethidine builds up and causes seizures"
+  "Avoid it, because norpethidine builds up and causes seizures."
  ],
  "hepatic": [
-  "Lower doses and longer intervals"
+  "Use lower doses and longer intervals."
  ],
  "pregnancy": [
-  "Used in labour; the newborn may breathe slowly"
+  "It is used in labour, and the newborn may breathe slowly."
  ],
  "lactation": [
-  "Avoid repeated doses: sedates the infant"
+  "Avoid repeated doses, because it sedates the infant."
  ],
- "moa": "Mu- and kappa-opioid agonist with anticholinergic action and weak serotonin reuptake block. Its kappa and alpha-2 effects may explain why it stops shivering.",
+ "moa": "It is a mu- and kappa-opioid agonist with anticholinergic action and a weak block of serotonin reuptake. Its kappa and alpha-2 effects may explain why it stops shivering.",
  "adverse": {
   "common": [
-   "Nausea, sleepiness",
-   "Dry mouth, fast pulse",
-   "Dizziness"
+   "Nausea and sleepiness are common.",
+   "The mouth may be dry and the pulse fast.",
+   "Dizziness may occur."
   ],
   "serious": [
-   "Norpethidine toxicity: tremor, myoclonus, agitation, seizures",
-   "Respiratory depression",
-   "Serotonin syndrome",
-   "Hypotension"
+   "Norpethidine toxicity causes tremor, myoclonus, agitation and seizures.",
+   "Respiratory depression can occur.",
+   "Serotonin syndrome can occur.",
+   "Blood pressure can fall."
   ]
  },
  "interactions": [
-  "MAO inhibitors, including selegiline and rasagiline, within 14 days: contraindicated, deaths reported",
-  "SSRIs, SNRIs, linezolid and methylene blue: serotonin syndrome",
-  "Benzodiazepines and other sedatives: respiratory depression",
-  "Phenytoin and phenobarbital: more norpethidine"
+  "It is contraindicated within 14 days of an MAO inhibitor, including selegiline and rasagiline. Deaths have been reported.",
+  "SSRIs, SNRIs, linezolid and methylene blue can cause serotonin syndrome with it.",
+  "Benzodiazepines and other sedatives add to respiratory depression.",
+  "Phenytoin and phenobarbital raise norpethidine."
  ],
  "contra": [
-  "MAO inhibitor now or in the last 14 days",
-  "Significant respiratory depression",
-  "Severe kidney impairment (UK label)",
-  "Raised ICP or head injury (UK label)"
+  "Do not give it with an MAO inhibitor or within 14 days of one.",
+  "Do not give it in significant respiratory depression.",
+  "The UK label excludes severe kidney impairment.",
+  "The UK label also excludes raised ICP and head injury."
  ],
  "cautions": [
-  "Epilepsy",
-  "Sickle cell disease: more seizures",
-  "Not for long-term or patient-controlled use"
+  "Take care in epilepsy.",
+  "Seizures are more likely in sickle cell disease.",
+  "Do not use it long term or for patient-controlled analgesia."
  ],
  "boxed": [
-  "Respiratory depression",
-  "Addiction, abuse and misuse",
-  "Dangerous interaction with MAO inhibitors",
-  "Deaths with benzodiazepines or other sedatives"
+  "It can cause respiratory depression.",
+  "It can lead to addiction, abuse and misuse.",
+  "Its interaction with MAO inhibitors is dangerous.",
+  "Deaths have occurred with benzodiazepines or other sedatives."
  ],
  "admin": [
-  "Inject IV slowly, diluted",
-  "Naloxone reverses breathing depression but not norpethidine seizures: use a benzodiazepine for those"
+  "Dilute it and inject it IV slowly.",
+  "Naloxone reverses the depressed breathing but not norpethidine seizures. Treat those with a benzodiazepine."
  ],
  "monitor": [
-  "Breathing, sedation and oxygen saturation",
-  "Tremor, twitching or agitation: stop"
+  "Watch breathing, sedation and oxygen saturation.",
+  "Stop it if tremor, twitching or agitation appears."
  ],
  "refs": [
   "r6_pethidine_uk",

@@ -1,5 +1,5 @@
 {
- "summary": "Long-acting opioid for opioid dependence and severe pain, sometimes chosen for nerve pain. It builds up over days, so late breathing depression is the main danger.",
+ "summary": "Methadone is a long-acting opioid for opioid dependence and severe pain, and is sometimes chosen for nerve pain. It builds up over days, so late depression of breathing is the main danger.",
  "adult": [
   {
    "for": "Severe pain, not on opioids",
@@ -40,62 +40,62 @@
  ],
  "paeds_note": "Not established in children; specialist use only.",
  "renal": [
-  "Start lower with longer intervals"
+  "Start lower, with longer intervals."
  ],
  "hepatic": [
-  "Start lower and raise slowly; avoid in severe disease"
+  "Start lower and raise the dose slowly. Avoid it in severe disease."
  ],
  "pregnancy": [
-  "Used for opioid dependence in pregnancy; the newborn needs monitoring for withdrawal"
+  "It is used for opioid dependence in pregnancy, and the newborn needs monitoring for withdrawal."
  ],
  "lactation": [
-  "Usually compatible at stable doses; watch the infant for sleepiness"
+  "It is usually compatible with breastfeeding at stable doses. Watch the infant for sleepiness."
  ],
- "moa": "Mu-opioid agonist that also blocks NMDA receptors and slows serotonin and noradrenaline reuptake.",
+ "moa": "It is a mu-opioid agonist that also blocks NMDA receptors and slows the reuptake of serotonin and noradrenaline.",
  "adverse": {
   "common": [
-   "Constipation, sweating",
-   "Sleepiness, nausea"
+   "Constipation and sweating are common.",
+   "Sleepiness and nausea may occur."
   ],
   "serious": [
-   "Late respiratory depression, peaking after the pain relief",
-   "QT prolongation and torsades de pointes",
-   "Low blood glucose with fast dose rises",
-   "Serotonin syndrome, dependence"
+   "Respiratory depression comes late, and peaks after the pain relief does.",
+   "The QT interval can lengthen, and torsades de pointes can follow.",
+   "Blood glucose can fall when the dose is raised fast.",
+   "Serotonin syndrome and dependence can occur."
   ]
  },
  "interactions": [
-  "Carbamazepine, phenytoin, phenobarbital and rifampicin: withdrawal within days",
-  "Azoles, macrolides and fluvoxamine raise the level; it rises when an inducer is stopped",
-  "Benzodiazepines, gabapentinoids and other sedatives: respiratory depression",
-  "QT-prolonging drugs such as haloperidol and ondansetron"
+  "Carbamazepine, phenytoin, phenobarbital and rifampicin can bring on withdrawal within days.",
+  "Azoles, macrolides and fluvoxamine raise its level. It also rises when an enzyme inducer is stopped.",
+  "Benzodiazepines, gabapentinoids and other sedatives add to respiratory depression.",
+  "Drugs that prolong the QT interval, such as haloperidol and ondansetron, add to the risk."
  ],
  "contra": [
-  "Significant respiratory depression",
-  "Severe asthma without monitoring",
-  "Bowel obstruction or ileus"
+  "Do not give it in significant respiratory depression.",
+  "Do not give it in severe asthma without monitoring.",
+  "Do not give it in bowel obstruction or ileus."
  ],
  "cautions": [
-  "QTc above 450 ms: weigh the risk; above 500 ms: reduce or change",
-  "Raised ICP or head injury",
-  "Sleep apnoea"
+  "With a QTc above 450 ms, weigh the risk. Above 500 ms, reduce it or change to another drug.",
+  "Take care in raised ICP or head injury.",
+  "Take care in sleep apnoea."
  ],
  "boxed": [
-  "Life-threatening respiratory depression",
-  "QT prolongation",
-  "Addiction, abuse and misuse",
-  "Deaths with benzodiazepines or other sedatives",
-  "Newborn withdrawal syndrome",
-  "Accidental ingestion by children"
+  "It can cause life-threatening respiratory depression.",
+  "It can prolong the QT interval.",
+  "It can lead to addiction, abuse and misuse.",
+  "Deaths have occurred with benzodiazepines or other sedatives.",
+  "The newborn can have a withdrawal syndrome.",
+  "Children have been poisoned by swallowing it by accident."
  ],
  "admin": [
-  "Not for as-needed pain relief",
-  "Check liquid strengths: 1 mg/mL and 10 mg/mL both exist",
-  "Consider take-home naloxone; naloxone may need an infusion because methadone outlasts it"
+  "Do not use it for as-needed pain relief.",
+  "Check the strength of the liquid, because 1 mg/mL and 10 mg/mL both exist.",
+  "Consider take-home naloxone. Methadone outlasts naloxone, so reversal may need an infusion."
  ],
  "monitor": [
-  "ECG before starting, after 30 days and yearly",
-  "Breathing and sedation, especially in the first 3 to 5 days"
+  "Record an ECG before starting, after 30 days and every year.",
+  "Watch breathing and sedation, especially in the first 3 to 5 days."
  ],
  "refs": [
   "r6_methadone"

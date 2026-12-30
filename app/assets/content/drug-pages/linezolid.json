@@ -1,5 +1,5 @@
 {
- "summary": "Oxazolidinone active against MRSA, VRE and other resistant Gram-positives, with good CSF and oral penetration. An alternative to vancomycin for staphylococcal ventriculitis and shunt infection.",
+ "summary": "Linezolid is active against MRSA, VRE and other resistant Gram-positive bacteria. It enters CSF well and is well absorbed by mouth. It is an alternative to vancomycin for staphylococcal ventriculitis and shunt infection.",
  "adult": [
   {
    "for": "Ventriculitis, meningitis or shunt infection (CNS dose, off-label)",
@@ -54,60 +54,60 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change; metabolites accumulate in severe impairment",
-  "Haemodialysis: give the dose after dialysis",
-  "More thrombocytopenia in severe kidney impairment"
+  "No dose change is needed. Metabolites accumulate in severe impairment.",
+  "On haemodialysis give the dose after dialysis.",
+  "Thrombocytopenia is more frequent in severe kidney impairment."
  ],
  "hepatic": [
-  "No dose change; more thrombocytopenia in moderate to severe liver impairment"
+  "No dose change is needed. Thrombocytopenia is more frequent in moderate to severe liver impairment."
  ],
  "pregnancy": [
-  "No drug-related birth defects identified in case reports; use if needed"
+  "Case reports have shown no birth defects from it. Use it if needed."
  ],
  "lactation": [
-  "Passes into milk (about 6 to 9% of an infant dose); watch the infant for diarrhoea and vomiting"
+  "It passes into milk, and the infant receives about 6 to 9% of an infant dose. Watch for diarrhoea and vomiting."
  ],
- "moa": "Binds the 50S ribosomal subunit and blocks formation of the initiation complex, stopping protein synthesis. Bacteriostatic against staphylococci and enterococci; a weak reversible MAO inhibitor.",
+ "moa": "It binds the 50S ribosomal subunit and stops the initiation complex forming, so bacteria cannot make proteins. It stops staphylococci and enterococci growing without killing them. It is also a weak, reversible MAO inhibitor.",
  "adverse": {
   "common": [
-   "Gastrointestinal: diarrhoea, nausea",
-   "Nervous system: headache",
-   "Laboratory: raised liver enzymes"
+   "Diarrhoea and nausea are common.",
+   "Headache may occur.",
+   "Liver enzymes may rise."
   ],
   "serious": [
-   "Myelosuppression (thrombocytopenia, anaemia), more after 2 weeks",
-   "Peripheral and optic neuropathy, mainly beyond 28 days",
-   "Serotonin syndrome with serotonergic drugs",
-   "Lactic acidosis",
-   "Seizures, hyponatraemia (SIADH) and hypoglycaemia in diabetes"
+   "Platelets and haemoglobin can fall, more often after 2 weeks.",
+   "Peripheral and optic neuropathy can occur, mainly beyond 28 days.",
+   "Serotonin syndrome can occur with serotonergic drugs.",
+   "Lactic acidosis can occur.",
+   "Seizures, hyponatraemia (SIADH) and, in diabetes, hypoglycaemia can occur."
   ]
  },
  "interactions": [
-  "SSRIs, SNRIs, tricyclics, triptans, pethidine, methylene blue: serotonin syndrome",
-  "Sympathomimetics and vasopressors (pseudoephedrine, dopamine, adrenaline): blood pressure rise; titrate carefully",
-  "Large amounts of tyramine-rich food: pressor response",
-  "Rifampicin: lowers linezolid levels",
-  "Insulin and oral hypoglycaemics: hypoglycaemia"
+  "SSRIs, SNRIs, tricyclics, triptans, pethidine and methylene blue can cause serotonin syndrome with it.",
+  "With sympathomimetics and vasopressors (pseudoephedrine, dopamine and adrenaline) blood pressure rises, so titrate them carefully.",
+  "Large amounts of food rich in tyramine can raise blood pressure.",
+  "Rifampicin lowers its level.",
+  "With insulin and oral hypoglycaemic drugs glucose can fall too low."
  ],
  "contra": [
-  "Taking an MAO inhibitor or within 2 weeks of one",
-  "Known hypersensitivity"
+  "Do not give it with an MAO inhibitor or within 2 weeks of one.",
+  "Do not give it to a patient with known hypersensitivity to it."
  ],
  "cautions": [
-  "Existing myelosuppression",
-  "Uncontrolled hypertension, phaeochromocytoma, carcinoid, thyrotoxicosis",
-  "Courses over 28 days: check vision"
+  "Take care in existing myelosuppression.",
+  "Take care in uncontrolled hypertension, phaeochromocytoma, carcinoid and thyrotoxicosis.",
+  "Check vision in courses over 28 days."
  ],
  "boxed": [],
  "admin": [
-  "IV over 30 to 120 minutes; no dose change when switching to oral",
-  "Do not add other drugs to the bag; flush shared lines"
+  "Infuse it IV over 30 to 120 minutes. The dose stays the same when changing to oral.",
+  "Do not add other drugs to the bag, and flush shared lines."
  ],
  "monitor": [
-  "Full blood count weekly",
-  "Visual acuity and colour vision on courses beyond 28 days",
-  "Sodium, glucose and lactate when indicated",
-  "Signs of serotonin toxicity with serotonergic drugs"
+  "Check the full blood count every week.",
+  "Check visual acuity and colour vision on courses beyond 28 days.",
+  "Check sodium, glucose and lactate when there is a reason.",
+  "With serotonergic drugs look for signs of serotonin toxicity."
  ],
  "refs": [
   "ab_idsa2017",

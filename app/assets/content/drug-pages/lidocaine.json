@@ -1,5 +1,5 @@
 {
- "summary": "Intermediate-acting amide local anaesthetic used for scalp and pin-site infiltration, nerve blocks and epidurals. A separate IV product is an antiarrhythmic, and IV doses before intubation in head injury lack outcome evidence.",
+ "summary": "Lidocaine is an intermediate-acting amide local anaesthetic for scalp and pin-site infiltration, nerve blocks and epidurals. A separate IV product is an antiarrhythmic. IV doses before intubation in head injury have no evidence of better outcome.",
  "adult": [
   {
    "for": "Scalp block, pin-site and wound infiltration",
@@ -84,62 +84,62 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Kinetics of lidocaine itself are unchanged",
-  "Metabolites can accumulate with repeated doses or infusions"
+  "The kidney does not change the kinetics of lidocaine itself.",
+  "Metabolites can accumulate with repeated doses or infusions."
  ],
  "hepatic": [
-  "Half-life can double or more",
-  "Moderate to severe impairment: reduce the dose and watch closely for toxicity"
+  "Its half-life can double or more.",
+  "In moderate to severe impairment reduce the dose and watch closely for toxicity."
  ],
  "pregnancy": [
-  "Decades of use show no link with birth defects or miscarriage",
-  "Neuraxial use can cause maternal hypotension; monitor the fetal heart"
+  "Decades of use show no link with birth defects or miscarriage.",
+  "Neuraxial use can cause hypotension in the mother, so monitor the fetal heart."
  ],
  "lactation": [
-  "Small amounts in milk and poor oral absorption by the infant; compatible with breastfeeding"
+  "Small amounts enter milk, and the infant absorbs little by mouth. It is compatible with breastfeeding."
  ],
- "moa": "Blocks voltage-gated sodium channels from inside the nerve membrane, stopping impulse generation and conduction. Adding adrenaline slows absorption, prolongs the block and raises the safe maximum dose.",
+ "moa": "It blocks voltage-gated sodium channels from inside the nerve membrane, so impulses cannot start or travel. Adding adrenaline slows its absorption, prolongs the block and raises the safe maximum dose.",
  "adverse": {
   "common": [
-   "Local: pain, bruising or swelling at the injection site",
-   "Nervous system: transient perioral tingling, light-headedness at higher levels",
-   "Cardiovascular: hypotension and bradycardia after neuraxial block"
+   "The injection site may hurt, bruise or swell.",
+   "At higher levels tingling around the mouth and light-headedness may occur for a short time.",
+   "After a neuraxial block blood pressure and heart rate may fall."
   ],
   "serious": [
-   "Local anaesthetic systemic toxicity: tinnitus, metallic taste, confusion, seizures, then bradycardia, arrhythmia and cardiac arrest",
-   "Blood: methaemoglobinaemia",
-   "Immune: allergic reactions (rare)",
-   "Neuraxial: high or total spinal block after accidental intrathecal injection",
-   "Joint: chondrolysis with intra-articular infusions (unapproved use)"
+   "Local anaesthetic systemic toxicity causes tinnitus, a metallic taste, confusion and seizures. Bradycardia, arrhythmia and cardiac arrest can follow.",
+   "Methaemoglobinaemia can occur.",
+   "Allergic reactions are rare.",
+   "An accidental intrathecal injection can cause a high or total spinal block.",
+   "Infusions into a joint, which are not approved, can destroy cartilage."
   ]
  },
  "interactions": [
-  "Other local anaesthetics: toxicity is additive; count every source",
-  "Beta blockers and cimetidine: reduce lidocaine clearance",
-  "Class I antiarrhythmics: additive cardiac effects",
-  "Drugs that cause methaemoglobinaemia (nitrates, dapsone, sulfonamides): higher risk"
+  "The toxicity of all local anaesthetics adds up, so count every source.",
+  "Beta blockers and cimetidine reduce its clearance.",
+  "Class I antiarrhythmics add to its effects on the heart.",
+  "Nitrates, dapsone and sulfonamides also cause methaemoglobinaemia and add to the risk."
  ],
  "contra": [
-  "Hypersensitivity to amide local anaesthetics or other product components"
+  "Do not give it after hypersensitivity to amide local anaesthetics or other parts of the product."
  ],
  "cautions": [
-  "Heart block, severe bradycardia or shock",
-  "Liver disease",
-  "Adrenaline-containing solutions in end-artery sites (digits, penis) per local practice",
-  "G6PD deficiency or methaemoglobinaemia risk"
+  "Take care in heart block, severe bradycardia or shock.",
+  "Take care in liver disease.",
+  "For the fingers, toes and penis follow local practice on solutions with adrenaline.",
+  "Take care in G6PD deficiency or a risk of methaemoglobinaemia."
  ],
  "boxed": [],
  "admin": [
-  "Calculate the maximum dose in mg before starting",
-  "Aspirate before injecting and give in small increments",
-  "Multi-dose vials (methylparaben) are not for epidural or caudal use; no formulation is for intrathecal use",
-  "Solutions with adrenaline contain sodium metabisulfite",
-  "Keep 20% lipid emulsion available: 1.5 mL/kg IV over 2 to 3 minutes, then 15 mL/kg/hour, for systemic toxicity"
+  "Work out the maximum dose in mg before starting.",
+  "Aspirate before injecting, and give it in small increments.",
+  "Multi-dose vials (methylparaben) are not for epidural or caudal use. No formulation is for intrathecal use.",
+  "Solutions with adrenaline contain sodium metabisulfite.",
+  "Keep 20% lipid emulsion available. For systemic toxicity give 1.5 mL/kg IV over 2 to 3 minutes, then 15 mL/kg/hour."
  ],
  "monitor": [
-  "Talk to the patient and watch for early CNS symptoms",
-  "ECG, blood pressure and oxygen saturation with larger doses",
-  "Block level and haemodynamics after neuraxial use"
+  "Talk to the patient, and watch for early CNS symptoms.",
+  "With larger doses monitor the ECG, blood pressure and oxygen saturation.",
+  "After neuraxial use check the block level and haemodynamics."
  ],
  "refs": [
   "ga_xylocaine",

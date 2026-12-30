@@ -1,5 +1,5 @@
 {
- "summary": "Glutamate release inhibitor that modestly extends survival or time to ventilation in amyotrophic lateral sclerosis. Started by motor neurone disease specialists.",
+ "summary": "Riluzole reduces glutamate release. In amyotrophic lateral sclerosis it modestly extends survival or the time to ventilation. Motor neurone disease specialists start it.",
  "adult": [
   {
    "for": "Amyotrophic lateral sclerosis",
@@ -18,57 +18,57 @@
  "paeds": [],
  "paeds_note": "Not recommended in children: no safety or efficacy data.",
  "renal": [
-  "Not recommended: repeated-dose studies not done"
+  "It is not recommended, because repeated doses have not been studied."
  ],
  "hepatic": [
-  "Contraindicated in liver disease or with baseline transaminases above 3 times the upper limit",
-  "Stop if ALT reaches 5 times the upper limit"
+  "It is contraindicated in liver disease or when baseline transaminases are above 3 times the upper limit.",
+  "Stop it if ALT reaches 5 times the upper limit."
  ],
  "pregnancy": [
-  "Contraindicated in the UK SmPC; no human data"
+  "The UK label contraindicates it. There are no human data."
  ],
  "lactation": [
-  "Contraindicated; unknown whether it passes into milk"
+  "It is contraindicated. It is not known whether it passes into milk."
  ],
- "moa": "Thought to reduce presynaptic glutamate release, block voltage-gated sodium channels and interfere with postsynaptic excitatory amino acid effects, lessening excitotoxic injury to motor neurones.",
+ "moa": "It is thought to reduce glutamate release, block voltage-gated sodium channels and interfere with the effects of excitatory amino acids. This lessens excitotoxic injury to motor neurones.",
  "adverse": {
   "common": [
-   "General: asthenia",
-   "Gut: nausea, abdominal pain, diarrhoea",
-   "Liver: raised ALT, usually in the first 3 months",
-   "Nervous system: dizziness, circumoral paraesthesia, somnolence"
+   "Weakness is common.",
+   "Nausea, abdominal pain and diarrhoea may occur.",
+   "ALT may rise, usually in the first 3 months.",
+   "Dizziness, tingling around the mouth and sleepiness may occur."
   ],
   "serious": [
-   "Hepatitis and marked transaminase rise",
-   "Severe neutropenia (rare)",
-   "Interstitial lung disease",
-   "Pancreatitis (rare)"
+   "Hepatitis and a marked rise in transaminases can occur.",
+   "Severe neutropenia is rare.",
+   "Interstitial lung disease can occur.",
+   "Pancreatitis is rare."
   ]
  },
  "interactions": [
-  "CYP1A2 inhibitors (fluvoxamine, ciprofloxacin, theophylline, caffeine in high doses): may raise levels",
-  "CYP1A2 inducers (smoking, rifampicin, omeprazole, charcoal-grilled food): may lower levels",
-  "Hepatotoxic drugs: additive liver risk"
+  "Fluvoxamine, ciprofloxacin, theophylline and high doses of caffeine inhibit CYP1A2 and may raise its level.",
+  "Smoking, rifampicin, omeprazole and charcoal-grilled food induce CYP1A2 and may lower its level.",
+  "Drugs that harm the liver add to the risk."
  ],
  "contra": [
-  "Liver disease or baseline transaminases above 3 times the upper limit",
-  "Pregnancy and breastfeeding",
-  "Hypersensitivity"
+  "Do not give it in liver disease or when baseline transaminases are above 3 times the upper limit.",
+  "Do not give it in pregnancy or breastfeeding.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "History of abnormal liver tests",
-  "Fever: check white count for neutropenia",
-  "New dry cough or breathlessness: image the chest"
+  "Take care after abnormal liver tests.",
+  "In fever check the white count for neutropenia.",
+  "For a new dry cough or breathlessness image the chest."
  ],
  "boxed": [],
  "admin": [
-  "Take at the same times each day",
-  "US label: at least 1 hour before or 2 hours after a meal; high-fat food lowers absorption"
+  "Take it at the same times each day.",
+  "The US label says at least 1 hour before or 2 hours after a meal. High-fat food lowers its absorption."
  ],
  "monitor": [
-  "ALT monthly for 3 months, every 3 months for the rest of year 1, then periodically",
-  "White cell count if febrile",
-  "Chest imaging if respiratory symptoms appear"
+  "Check ALT every month for 3 months, every 3 months for the rest of year 1, and then periodically.",
+  "In fever check the white cell count.",
+  "If respiratory symptoms appear image the chest."
  ],
  "refs": [
   "r3n_riluzole",

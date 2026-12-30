@@ -1,5 +1,5 @@
 {
- "summary": "Improves walking speed in some people with multiple sclerosis. It does not alter the disease. Seizure risk rises steeply with dose or poor kidney function, so 10 mg twice daily is the ceiling.",
+ "summary": "Fampridine improves walking speed in some people with multiple sclerosis. It does not change the disease. Seizures become much more likely with a higher dose or poor kidney function, so 10 mg twice daily is the ceiling.",
  "adult": [
   {
    "for": "Walking difficulty in multiple sclerosis",
@@ -21,48 +21,48 @@
   "CrCl 51 to 80 mL/min: seizure risk may be higher; weigh carefully"
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "pregnancy": [
-  "Harmful in animals; avoid"
+  "It was harmful in animals, so avoid it."
  ],
  "lactation": [
-  "Not recommended"
+  "It is not recommended."
  ],
- "moa": "Blocks potassium channels exposed on demyelinated axons, so the action potential lasts longer and conducts further.",
+ "moa": "It blocks potassium channels that demyelination exposes on axons. The action potential then lasts longer and travels further.",
  "adverse": {
   "common": [
-   "Urinary tract infection",
-   "Insomnia, dizziness, headache",
-   "Unsteadiness, back pain"
+   "Urinary tract infection is common.",
+   "Poor sleep, dizziness and headache may occur.",
+   "Unsteadiness and back pain may occur."
   ],
   "serious": [
-   "Seizures",
-   "Anaphylaxis",
-   "Trigeminal neuralgia (reported)"
+   "Seizures can occur.",
+   "Anaphylaxis can occur.",
+   "Trigeminal neuralgia has been reported."
   ]
  },
  "interactions": [
-  "Other forms of 4-aminopyridine, and amifampridine: do not combine",
-  "Cimetidine and other OCT2 blockers raise the level (contraindicated in the UK)"
+  "Do not combine it with other forms of 4-aminopyridine or with amifampridine.",
+  "Cimetidine and other OCT2 blockers raise its level, and are contraindicated in the UK."
  ],
  "contra": [
-  "Any past seizure",
-  "CrCl 50 mL/min or less",
-  "Hypersensitivity to 4-aminopyridine"
+  "Do not give it to a patient who has ever had a seizure.",
+  "Do not give it when CrCl is 50 mL/min or less.",
+  "Do not give it after hypersensitivity to 4-aminopyridine."
  ],
  "cautions": [
-  "Drugs that lower the seizure threshold",
-  "Older age: kidney function is often lower than creatinine suggests"
+  "Take care with drugs that lower the seizure threshold.",
+  "In older age kidney function is often lower than creatinine suggests."
  ],
  "admin": [
-  "Swallow whole: never crush, split or chew",
-  "Do not double up after a missed dose"
+  "Swallow it whole, and never crush, split or chew it.",
+  "Do not double the dose after a missed one."
  ],
  "monitor": [
-  "CrCl before starting and at least yearly",
-  "Timed 25-foot walk before and after",
-  "Stop for good if a seizure occurs"
+  "Check CrCl before starting and at least once a year.",
+  "Time a 25-foot walk before and after starting.",
+  "If a seizure occurs, stop it for good."
  ],
  "refs": [
   "r7_ampyra"

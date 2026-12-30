@@ -18,19 +18,19 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy under 18 years are not established in the UK SmPC.",
  "renal": [
-  "No dose change is needed",
-  "Kidney impairment raises dabigatran levels, so rebound is more likely; recheck clotting"
+  "No dose change is needed.",
+  "Kidney impairment raises dabigatran levels, so the effect is more likely to rebound. Check clotting again."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "No data; may be used if the expected benefit outweighs risk"
+  "There are no data. It may be used if the expected benefit outweighs the risk."
  ],
  "lactation": [
   "It is not known whether it enters milk"
  ],
- "moa": "Binds dabigatran and its active metabolites about 300 times more tightly than dabigatran binds thrombin, neutralising it at once. It has no effect on other anticoagulants.",
+ "moa": "It binds dabigatran and its active metabolites about 300 times more tightly than dabigatran binds thrombin, and neutralises it at once. It has no effect on other anticoagulants.",
  "adverse": {
   "common": [
    "The trials found no side effect that was clearly due to the drug.",

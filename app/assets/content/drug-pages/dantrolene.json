@@ -61,21 +61,21 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change is needed",
-  "Each 20 mg vial contains 3 g mannitol, which adds diuresis; count it if mannitol is given for myoglobinuria"
+  "No dose change is needed.",
+  "Each 20 mg vial contains 3 g of mannitol, which adds to diuresis. Count it if you give mannitol for myoglobinuria."
  ],
  "hepatic": [
-  "No dose change for crisis use",
-  "Hepatotoxicity is linked to dose and duration; avoid long courses in liver disease"
+  "No dose change is needed in a crisis.",
+  "Liver toxicity depends on dose and duration, so avoid long courses in liver disease."
  ],
  "pregnancy": [
-  "Crosses the placenta; limited data",
-  "Do not withhold in an MH crisis"
+  "It crosses the placenta, and data are limited.",
+  "Do not withhold it in an MH crisis."
  ],
  "lactation": [
-  "Enters milk; stop breastfeeding and restart 60 hours after the last dose (UK SmPC)"
+  "It enters milk. The UK label advises stopping breastfeeding and restarting 60 hours after the last dose."
  ],
- "moa": "Binds the ryanodine receptor (RyR1) in skeletal muscle and reduces calcium release from the sarcoplasmic reticulum. This stops the runaway muscle metabolism, heat and CO2 production of MH. It has little effect on the heart.",
+ "moa": "It binds the ryanodine receptor (RyR1) in skeletal muscle, so less calcium leaves the sarcoplasmic reticulum. This stops the runaway muscle metabolism, heat and CO2 production of malignant hyperthermia (MH). It has little effect on the heart.",
  "adverse": {
   "common": [
    "Muscle weakness and a weak grip last for a day or two.",

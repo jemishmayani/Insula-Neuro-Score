@@ -1,5 +1,5 @@
 {
- "summary": "Once-daily fluoroquinolone with good lung and CSF levels. It is important in drug-resistant tuberculosis, including tuberculous meningitis, and shares the class risks of seizures and worse myasthenia.",
+ "summary": "Levofloxacin is a once-daily fluoroquinolone that reaches good levels in lung and CSF. It is important in drug-resistant tuberculosis, including tuberculous meningitis. Like the other quinolones it can cause seizures and worsen myasthenia.",
  "adult": [
   {
    "for": "Pneumonia and other serious infection",
@@ -44,60 +44,60 @@
   "CrCl 10 to 19 mL/min or dialysis: 750 mg once, then 500 mg every 48 hours"
  ],
  "hepatic": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "pregnancy": [
-  "Avoid when there is an alternative"
+  "Avoid it when there is an alternative."
  ],
  "lactation": [
-  "Short courses acceptable with monitoring"
+  "Short courses are acceptable with monitoring."
  ],
- "moa": "Blocks bacterial DNA gyrase and topoisomerase IV, stopping DNA copying.",
+ "moa": "It blocks bacterial DNA gyrase and topoisomerase IV, which stops DNA copying.",
  "adverse": {
   "common": [
-   "Nausea, diarrhoea",
-   "Headache, insomnia"
+   "Nausea and diarrhoea are common.",
+   "Headache and poor sleep may occur."
   ],
   "serious": [
-   "Seizures, delirium",
-   "Tendon rupture",
-   "Peripheral neuropathy",
-   "Myasthenic crisis",
-   "QT prolongation",
-   "High or low blood glucose",
-   "Aortic aneurysm rupture, C. difficile colitis"
+   "Seizures and delirium can occur.",
+   "A tendon can rupture.",
+   "Peripheral neuropathy can occur.",
+   "It can bring on a myasthenic crisis.",
+   "The QT interval can lengthen.",
+   "Blood glucose can rise or fall.",
+   "An aortic aneurysm can rupture, and C. difficile colitis can follow."
   ]
  },
  "interactions": [
-  "NSAIDs: more seizures",
-  "Warfarin: INR may rise",
-  "Antidiabetic drugs: glucose swings",
-  "Other QT-prolonging drugs",
-  "Antacids, iron and zinc: separate oral doses by at least 2 hours"
+  "NSAIDs add to the risk of seizures.",
+  "With warfarin the INR may rise.",
+  "With antidiabetic drugs glucose can swing up or down.",
+  "Other drugs that prolong the QT interval add to the risk.",
+  "Separate oral doses from antacids, iron and zinc by at least 2 hours."
  ],
  "contra": [
-  "Hypersensitivity to a quinolone"
+  "Do not give it after hypersensitivity to a quinolone."
  ],
  "cautions": [
-  "Myasthenia gravis: avoid",
-  "Epilepsy",
-  "Known aortic aneurysm",
-  "A course given for presumed pneumonia can hide tuberculosis"
+  "Avoid it in myasthenia gravis.",
+  "Take care in epilepsy.",
+  "Take care in a known aortic aneurysm.",
+  "A course given for presumed pneumonia can hide tuberculosis."
  ],
  "boxed": [
-  "Tendinitis and tendon rupture",
-  "Peripheral neuropathy",
-  "Central nervous system effects",
-  "Worsening of myasthenia gravis: avoid if there is a history"
+  "It can cause tendinitis and tendon rupture.",
+  "It can cause peripheral neuropathy.",
+  "It can affect the central nervous system.",
+  "It can worsen myasthenia gravis, so avoid it if there is a history of this."
  ],
  "admin": [
-  "Oral and IV doses are the same",
-  "Name confusion with levetiracetam: check the indication"
+  "Oral and IV doses are the same.",
+  "Its name is easily confused with levetiracetam, so check the indication."
  ],
  "monitor": [
-  "Mental state and seizures",
-  "Tendon pain or tingling: stop",
-  "ECG, glucose, kidney function"
+  "Follow mental state, and watch for seizures.",
+  "Stop it if a tendon hurts or the limbs tingle.",
+  "Check the ECG, glucose and kidney function."
  ],
  "refs": [
   "r6_levoflox",

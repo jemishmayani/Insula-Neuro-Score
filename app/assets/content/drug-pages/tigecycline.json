@@ -1,5 +1,5 @@
 {
- "summary": "Broad reserve drug for resistant abdominal and skin infection, including Acinetobacter and MRSA. Deaths were slightly higher than with other antibiotics, so use only when better options are gone. Poor for blood, urine and CSF.",
+ "summary": "Tigecycline is a broad reserve drug for resistant abdominal and skin infection, including Acinetobacter and MRSA. Slightly more patients died than on other antibiotics, so use it only when better options are gone. It is poor for infection of the blood, urine and CSF.",
  "adult": [
   {
    "for": "Complicated abdominal or skin infection",
@@ -16,51 +16,51 @@
  ],
  "paeds_note": "Avoid under 8 years (teeth and bone). Older children only when nothing else works.",
  "renal": [
-  "No change"
+  "No change is needed."
  ],
  "hepatic": [
   "Child-Pugh C: 100 mg once, then 25 mg every 12 hours"
  ],
  "pregnancy": [
-  "Avoid: affects teeth and bone"
+  "Avoid it, because it affects teeth and bone."
  ],
  "lactation": [
-  "Avoid longer courses"
+  "Avoid longer courses."
  ],
- "moa": "Binds the bacterial 30S ribosome and avoids the usual tetracycline resistance pumps.",
+ "moa": "It binds the bacterial 30S ribosome and escapes the pumps that make bacteria resistant to other tetracyclines.",
  "adverse": {
   "common": [
-   "Nausea and vomiting in about a quarter",
-   "Diarrhoea"
+   "Nausea and vomiting occur in about a quarter.",
+   "Diarrhoea may occur."
   ],
   "serious": [
-   "Higher overall mortality",
-   "Low fibrinogen and bleeding",
-   "Pancreatitis",
-   "Liver injury"
+   "Overall mortality is higher.",
+   "Fibrinogen can fall and bleeding can follow.",
+   "Pancreatitis can occur.",
+   "The liver can be injured."
   ]
  },
  "interactions": [
-  "Warfarin: check INR",
-  "Ciclosporin and tacrolimus: levels rise"
+  "With warfarin check the INR.",
+  "Ciclosporin and tacrolimus levels rise."
  ],
  "contra": [
-  "Hypersensitivity, including to tetracyclines"
+  "Do not give it after hypersensitivity to it or to a tetracycline."
  ],
  "cautions": [
-  "Bacteraemia: blood levels are low",
-  "Ventilator pneumonia: worse outcomes"
+  "In bacteraemia its blood levels are low.",
+  "Outcomes are worse in ventilator pneumonia."
  ],
  "boxed": [
-  "Higher all-cause mortality than comparators: keep for when alternatives are unsuitable"
+  "More patients died of any cause than on comparator drugs. Keep it for when alternatives are unsuitable."
  ],
  "admin": [
-  "Infuse over 30 to 60 minutes",
-  "Solution should be yellow to orange"
+  "Infuse it over 30 to 60 minutes.",
+  "The solution should be yellow to orange."
  ],
  "monitor": [
-  "Fibrinogen and clotting tests before and during treatment",
-  "Liver tests, lipase if abdominal pain"
+  "Check fibrinogen and clotting tests before and during treatment.",
+  "Check liver tests, and lipase if there is abdominal pain."
  ],
  "refs": [
   "r8_tigecycline"

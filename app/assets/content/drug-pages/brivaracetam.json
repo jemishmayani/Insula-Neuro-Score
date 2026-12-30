@@ -1,5 +1,5 @@
 {
- "summary": "SV2A ligand related to levetiracetam, with higher binding affinity and faster brain entry. Used for focal seizures orally or IV at the same dose, and sometimes when levetiracetam causes behavioural side effects.",
+ "summary": "Brivaracetam is closely related to levetiracetam. It binds the same target more tightly and enters the brain faster. It is used for focal seizures, by mouth or IV at the same dose, and sometimes when levetiracetam has caused behavioural side effects.",
  "adult": [
   {
    "for": "Focal seizures (monotherapy or add-on)",
@@ -43,58 +43,58 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No change for any stage short of dialysis",
-  "End-stage kidney disease on dialysis: not recommended (no data)"
+  "No dose change is needed at any stage short of dialysis.",
+  "It is not recommended in end-stage kidney disease on dialysis, because there are no data."
  ],
  "hepatic": [
-  "Any stage of liver impairment: start 25 mg twice daily; maximum 75 mg twice daily",
-  "Children: lower weight-based starting and maximum doses per label"
+  "At any stage of liver impairment, start at 25 mg twice daily and give no more than 75 mg twice daily.",
+  "Children need lower weight-based starting and maximum doses, as the label sets out."
  ],
  "pregnancy": [
-  "Human data are too limited to judge risk; animal studies showed harm only above clinical exposure"
+  "Human data are too limited to judge the risk. Animal studies showed harm only above the exposure reached in patients."
  ],
  "lactation": [
-  "Present in breast milk; effects on the infant unknown, so watch for drowsiness"
+  "It is present in breast milk and its effects on the infant are unknown, so watch for drowsiness."
  ],
- "moa": "Binds synaptic vesicle protein 2A (SV2A) with about 15 to 30 times the affinity of levetiracetam, reducing abnormal neurotransmitter release. Enters the brain within minutes.",
+ "moa": "It binds synaptic vesicle protein 2A (SV2A) with about 15 to 30 times the affinity of levetiracetam, which reduces abnormal neurotransmitter release. It enters the brain within minutes.",
  "adverse": {
   "common": [
-   "Neurological: somnolence, sedation, dizziness, fatigue",
-   "Gastrointestinal: nausea and vomiting",
-   "Psychiatric: irritability and anxiety (less often than with levetiracetam)"
+   "Sleepiness, sedation, dizziness and fatigue are common.",
+   "Nausea and vomiting may occur.",
+   "Irritability and anxiety occur, though less often than with levetiracetam."
   ],
   "serious": [
-   "Psychiatric: psychosis, aggression, depression and suicidal thoughts",
-   "Allergy: bronchospasm and angioedema",
-   "Skin: serious dermatological reactions (SJS, TEN)",
-   "Withdrawal seizures if stopped suddenly"
+   "Psychosis, aggression, depression and suicidal thoughts can occur.",
+   "Bronchospasm and angioedema have been reported.",
+   "Serious skin reactions include Stevens-Johnson syndrome (SJS) and toxic epidermal necrolysis (TEN).",
+   "Stopping it suddenly can cause withdrawal seizures."
   ]
  },
  "interactions": [
-  "Rifampicin lowers levels: double the brivaracetam dose",
-  "Raises carbamazepine-epoxide: reduce carbamazepine if poorly tolerated",
-  "Can raise phenytoin levels: monitor",
-  "No added benefit when given with levetiracetam",
-  "Alcohol and CNS depressants: additive drowsiness"
+  "Rifampicin lowers its level, so double the brivaracetam dose.",
+  "It raises carbamazepine-epoxide. Reduce carbamazepine if the patient tolerates it poorly.",
+  "It can raise the phenytoin level, so check it.",
+  "Giving it together with levetiracetam adds no benefit.",
+  "Alcohol and other CNS depressants add to the drowsiness."
  ],
  "contra": [
-  "Hypersensitivity to brivaracetam (bronchospasm and angioedema reported)"
+  "Do not give it after hypersensitivity to brivaracetam, which has caused bronchospasm and angioedema."
  ],
  "cautions": [
-  "History of psychiatric illness",
-  "Driving and machinery until effects are known",
-  "Withdraw gradually"
+  "Take care in a patient with a history of psychiatric illness.",
+  "Advise against driving or using machinery until its effects are known.",
+  "Withdraw it gradually."
  ],
  "boxed": [],
  "admin": [
-  "Oral and IV doses are the same; IV over 2 to 15 minutes",
-  "IV can be given undiluted or in sodium chloride 0.9%, glucose 5% or Ringer's lactate",
-  "Can be switched directly from levetiracetam in most patients"
+  "Oral and IV doses are the same. Give the IV dose over 2 to 15 minutes.",
+  "It can be given IV undiluted, or in sodium chloride 0.9%, glucose 5% or Ringer's lactate.",
+  "Most patients can change to it directly from levetiracetam."
  ],
  "monitor": [
-  "Mood and behaviour",
-  "Sedation",
-  "Phenytoin levels when combined"
+  "Ask about mood and behaviour.",
+  "Look for sedation.",
+  "Check the phenytoin level when the two are combined."
  ],
  "refs": [
   "sa_briviact_pi",

@@ -1,5 +1,5 @@
 {
- "summary": "Bactericidal first-line TB drug that enters the CSF well, so it is central to tuberculous meningitis treatment. Always given with other TB drugs; give pyridoxine to prevent neuropathy.",
+ "summary": "Isoniazid is a first-line TB drug that kills bacilli and enters the CSF well, so it is central to treating tuberculous meningitis. Always give it with other TB drugs, and give pyridoxine to prevent neuropathy.",
  "adult": [
   {
    "for": "Tuberculosis, all forms",
@@ -85,70 +85,70 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change is needed",
-  "On haemodialysis, give after the session",
-  "Give pyridoxine: kidney failure raises the neuropathy risk"
+  "No dose change is needed.",
+  "On haemodialysis give it after the session.",
+  "Give pyridoxine, because kidney failure raises the risk of neuropathy."
  ],
  "hepatic": [
-  "Avoid in acute liver disease",
-  "In stable chronic liver disease, use with frequent liver tests or a regimen with fewer hepatotoxic drugs",
-  "Stop if ALT is above 3 times normal with symptoms or jaundice, or above 5 times without symptoms"
+  "Avoid it in acute liver disease.",
+  "In stable chronic liver disease use it with frequent liver tests, or choose a regimen with fewer drugs that harm the liver.",
+  "Stop it if ALT is above 3 times normal with symptoms or jaundice, or above 5 times without symptoms."
  ],
  "pregnancy": [
-  "Safe and recommended; give pyridoxine with it"
+  "It is safe and recommended. Give pyridoxine with it."
  ],
  "lactation": [
-  "Compatible with breastfeeding; give the mother pyridoxine and watch the infant for jaundice"
+  "It is compatible with breastfeeding. Give the mother pyridoxine, and watch the infant for jaundice."
  ],
- "moa": "A prodrug activated by mycobacterial KatG. The active form blocks InhA and stops mycolic acid synthesis, killing actively dividing bacilli. It is metabolised by acetylation, which varies by genotype.",
+ "moa": "It is a prodrug that mycobacterial KatG activates. The active form blocks InhA and stops mycolic acid synthesis, which kills actively dividing bacilli. The body clears it by acetylation, at a speed that depends on genotype.",
  "adverse": {
   "common": [
-   "Liver: asymptomatic rise in transaminases",
-   "Nerves: tingling and numbness in hands and feet",
-   "Gut: nausea, epigastric discomfort",
-   "Skin: rash, acne"
+   "Transaminases often rise without symptoms.",
+   "Hands and feet may tingle or feel numb.",
+   "Nausea and discomfort in the upper abdomen may occur.",
+   "A rash or acne may appear."
   ],
   "serious": [
-   "Hepatitis, sometimes fatal; higher with age, alcohol, slow acetylation, HIV and malnutrition",
-   "Peripheral neuropathy",
-   "Seizures, especially in overdose (treat with pyridoxine)",
-   "Optic neuritis (rare); drug-induced lupus",
-   "Severe skin reactions (Stevens-Johnson syndrome, TEN, DRESS)"
+   "Hepatitis can occur and is sometimes fatal. The risk is higher with age, alcohol, slow acetylation, HIV and malnutrition.",
+   "Peripheral neuropathy can occur.",
+   "Seizures can occur, especially in overdose. Treat them with pyridoxine.",
+   "Optic neuritis is rare. Drug-induced lupus can occur.",
+   "Severe skin reactions include Stevens-Johnson syndrome, TEN and DRESS."
   ]
  },
  "interactions": [
-  "Phenytoin: metabolism inhibited, toxicity",
-  "Carbamazepine: levels can rise markedly; monitor and reduce",
-  "Valproate: higher risk of liver injury (monitor liver tests)",
-  "Rifampicin: more liver injury",
-  "Disulfiram: behavioural and coordination changes",
-  "Azole antifungals: azole levels fall",
-  "Paracetamol in regular high doses: more hepatotoxicity",
-  "Tyramine and histamine-rich foods: flushing, headache, palpitations"
+  "It slows phenytoin metabolism, so phenytoin becomes toxic.",
+  "Carbamazepine levels can rise markedly, so monitor and reduce it.",
+  "With valproate liver injury is more likely, so monitor liver tests.",
+  "Rifampicin adds to liver injury.",
+  "Disulfiram with it can change behaviour and coordination.",
+  "Levels of azole antifungals fall.",
+  "Regular high doses of paracetamol are more toxic to the liver.",
+  "Foods rich in tyramine and histamine can cause flushing, headache and palpitations."
  ],
  "contra": [
-  "Previous isoniazid-induced liver injury",
-  "Acute liver disease",
-  "Hypersensitivity"
+  "Do not give it if isoniazid has injured the liver before.",
+  "Do not give it in acute liver disease.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Alcohol misuse, HIV, diabetes, malnutrition, kidney failure",
-  "Epilepsy: important interactions with phenytoin and carbamazepine",
-  "Older age"
+  "Take care in alcohol misuse, HIV, diabetes, malnutrition and kidney failure.",
+  "In epilepsy it interacts strongly with phenytoin and carbamazepine.",
+  "Take care in older age."
  ],
  "boxed": [
-  "US label: severe and sometimes fatal hepatitis; risk rises with age and daily alcohol use"
+  "The US label warns of severe and sometimes fatal hepatitis. The risk rises with age and daily alcohol use."
  ],
  "admin": [
-  "Give on an empty stomach, 1 hour before or 2 hours after food, at the same time each day",
-  "Give pyridoxine 10 mg daily (NTEP)",
-  "In unconscious patients, crush the FDC and give by nasogastric tube"
+  "Give it on an empty stomach, 1 hour before or 2 hours after food, at the same time each day.",
+  "Give pyridoxine 10 mg daily (NTEP).",
+  "In an unconscious patient crush the fixed-dose combination (FDC) and give it by nasogastric tube."
  ],
  "monitor": [
-  "Liver tests at baseline and whenever symptoms occur; regularly in high-risk patients",
-  "Symptoms of neuropathy",
-  "Antiseizure medicine levels",
-  "Weight each month, to adjust the FDC band"
+  "Check liver tests at baseline and whenever symptoms occur, and regularly in high-risk patients.",
+  "Ask about symptoms of neuropathy.",
+  "Check antiseizure medicine levels.",
+  "Check weight each month to adjust the FDC band."
  ],
  "refs": [
   "r3n_isoniazid",

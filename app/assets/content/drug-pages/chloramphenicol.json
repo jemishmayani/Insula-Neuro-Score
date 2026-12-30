@@ -1,5 +1,5 @@
 {
- "summary": "Old drug with excellent brain and CSF entry. Now a fallback for bacterial meningitis or brain abscess when severe allergy rules out beta-lactams. Rare, unpredictable aplastic anaemia limits it.",
+ "summary": "Chloramphenicol is an old drug that enters the brain and CSF very well. It is now a fallback for bacterial meningitis or brain abscess when severe allergy rules out beta-lactams. Its use is limited by aplastic anaemia, which is rare and unpredictable.",
  "adult": [
   {
    "for": "Meningitis or serious infection when safer drugs cannot be used",
@@ -29,52 +29,52 @@
   }
  ],
  "renal": [
-  "No set change; watch the blood count"
+  "There is no set change. Watch the blood count."
  ],
  "hepatic": [
-  "Lower the dose and check levels"
+  "Lower the dose and check levels."
  ],
  "pregnancy": [
-  "Avoid near birth (grey baby syndrome)"
+  "Avoid it near birth, because of the grey baby syndrome."
  ],
  "lactation": [
-  "Avoid"
+  "Avoid it."
  ],
- "moa": "Binds the bacterial 50S ribosome and stops protein synthesis. It kills the common meningitis bacteria.",
+ "moa": "It binds the bacterial 50S ribosome and stops protein synthesis. It kills the common meningitis bacteria.",
  "adverse": {
   "common": [
-   "Nausea, diarrhoea",
-   "Dose-related, reversible marrow suppression"
+   "Nausea and diarrhoea may occur.",
+   "Higher doses suppress the marrow, and this reverses."
   ],
   "serious": [
-   "Aplastic anaemia, not dose-related, often fatal",
-   "Grey baby syndrome",
-   "Optic and peripheral neuropathy in long courses"
+   "Aplastic anaemia does not depend on the dose and is often fatal.",
+   "Newborns can develop the grey baby syndrome.",
+   "Long courses can cause optic and peripheral neuropathy."
   ]
  },
  "interactions": [
-  "Raises phenytoin and warfarin",
-  "Phenobarbital and rifampicin lower its level",
-  "Other marrow-suppressing drugs: avoid"
+  "It raises phenytoin and warfarin.",
+  "Phenobarbital and rifampicin lower its level.",
+  "Avoid other drugs that suppress the marrow."
  ],
  "contra": [
-  "Past reaction to chloramphenicol",
-  "Minor infections or prophylaxis"
+  "Do not give it after a reaction to chloramphenicol.",
+  "Do not give it for minor infections or prophylaxis."
  ],
  "cautions": [
-  "Newborns",
-  "G6PD deficiency"
+  "Take care in newborns.",
+  "Take care in G6PD deficiency."
  ],
  "boxed": [
-  "Serious and fatal blood disorders, including aplastic anaemia, after short or long courses"
+  "Serious and fatal blood disorders, including aplastic anaemia, have followed short and long courses."
  ],
  "admin": [
-  "IV injection over at least 1 minute as a 10% solution"
+  "Inject it IV over at least 1 minute, as a 10% solution."
  ],
  "monitor": [
-  "Blood count before and every 2 days",
-  "Peak level about 10 to 20 mg/L in newborns and long courses",
-  "Vision in long courses"
+  "Check the blood count before treatment and every 2 days.",
+  "In newborns and long courses aim for a peak level of about 10 to 20 mg/L.",
+  "Check vision in long courses."
  ],
  "refs": [
   "r8_chloramphenicol"

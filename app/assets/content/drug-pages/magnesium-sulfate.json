@@ -1,5 +1,5 @@
 {
- "summary": "First-line drug to prevent and treat eclamptic seizures, ahead of antiseizure medicines. Also replaces low magnesium and treats torsades de pointes. Routine IV magnesium to prevent delayed ischaemia after aneurysmal SAH is not recommended.",
+ "summary": "Magnesium sulfate is the first-line drug to prevent and treat eclamptic seizures, ahead of antiseizure medicines. It also replaces low magnesium and treats torsades de pointes. Routine IV magnesium to prevent delayed ischaemia after aneurysmal SAH is not recommended.",
  "adult": [
   {
    "for": "Severe pre-eclampsia and eclampsia",
@@ -48,62 +48,62 @@
  "paeds": [],
  "paeds_note": "The cited labels give no paediatric doses. Resuscitation guidelines use 25 to 50 mg/kg IV (maximum 2 g) for torsades and severe asthma; follow the local paediatric protocol.",
  "renal": [
-  "Reduce dose and monitor levels in any kidney impairment",
-  "Eclampsia with severe kidney impairment: maximum 20 g per 48 hours",
-  "Contraindicated in severe kidney failure for replacement"
+  "Reduce the dose and monitor levels in any kidney impairment.",
+  "In eclampsia with severe kidney impairment give no more than 20 g in 48 hours.",
+  "It is contraindicated for replacement in severe kidney failure."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Used in eclampsia because benefit is clear",
-  "Continuous use beyond 5 to 7 days linked to fetal hypocalcaemia and bone demineralisation"
+  "It is used in eclampsia because the benefit is clear.",
+  "Continuous use beyond 5 to 7 days is linked to low calcium and loss of bone mineral in the fetus."
  ],
  "lactation": [
-  "Milk magnesium rises only briefly after intrapartum use; compatible"
+  "Milk magnesium rises only briefly after use in labour, so it is compatible with breastfeeding."
  ],
- "moa": "Blocks calcium entry at NMDA receptors and calcium channels, raising the seizure threshold and relaxing smooth muscle. It stabilises cardiac membranes, which suppresses torsades.",
+ "moa": "It blocks calcium entry at NMDA receptors and calcium channels, which raises the seizure threshold and relaxes smooth muscle. It also stabilises cardiac membranes, which suppresses torsades.",
  "adverse": {
   "common": [
-   "Vascular: flushing, warmth, sweating",
-   "Cardiovascular: mild hypotension",
-   "Local: pain at IM site and burning at the IV site",
-   "Nausea, drowsiness"
+   "Flushing, warmth and sweating are common.",
+   "Blood pressure may fall slightly.",
+   "The IM site may hurt, and the IV site may burn.",
+   "Nausea and drowsiness may occur."
   ],
   "serious": [
-   "Magnesium toxicity: loss of tendon reflexes, then respiratory depression, heart block and cardiac arrest",
-   "Hypocalcaemia",
-   "Neonatal hypotonia and respiratory depression after maternal use near delivery"
+   "In magnesium toxicity tendon reflexes go first. Respiratory depression, heart block and cardiac arrest follow.",
+   "Calcium can fall.",
+   "Use near delivery can make the newborn floppy and depress breathing."
   ]
  },
  "interactions": [
-  "Non-depolarising neuromuscular blockers: prolonged block",
-  "Nifedipine and other calcium channel blockers: hypotension and muscle weakness",
-  "Aminoglycosides: added neuromuscular block",
-  "Opioids, barbiturates, sedatives: respiratory depression"
+  "It prolongs the block from non-depolarising neuromuscular blockers.",
+  "Nifedipine and other calcium channel blockers can cause hypotension and muscle weakness with it.",
+  "Aminoglycosides add to the neuromuscular block.",
+  "Opioids, barbiturates and sedatives add to respiratory depression."
  ],
  "contra": [
-  "Heart block or myocardial damage",
-  "Severe kidney failure (replacement use)",
-  "Myasthenia gravis (can precipitate crisis)"
+  "Do not give it in heart block or myocardial damage.",
+  "Do not use it for replacement in severe kidney failure.",
+  "Do not give it in myasthenia gravis, where it can bring on a crisis."
  ],
  "cautions": [
-  "Kidney impairment",
-  "Neuromuscular disease",
-  "Avoid giving within 2 hours of delivery where possible; monitor fetal heart rate"
+  "Take care in kidney impairment.",
+  "Take care in neuromuscular disease.",
+  "Avoid it within 2 hours of delivery where possible, and monitor the fetal heart rate."
  ],
  "boxed": [],
  "admin": [
-  "Dilute 50% to 20% or less for IV use",
-  "IV rate usually no faster than 150 mg/min except in eclampsia",
-  "IM 50% may be given undiluted in adults (deep gluteal, often with lidocaine); dilute to 20% for children",
-  "Keep calcium gluconate 10% at the bedside"
+  "For IV use dilute the 50% solution to 20% or less.",
+  "The IV rate is usually no faster than 150 mg/min, except in eclampsia.",
+  "In adults the 50% solution may be given IM undiluted, deep into the buttock and often with lidocaine. Dilute it to 20% for children.",
+  "Keep calcium gluconate 10% at the bedside."
  ],
  "monitor": [
-  "Before each dose in eclampsia: patellar reflex present, respiratory rate at least 16 per minute, urine output at least 30 mL/h over 4 hours (WHO)",
-  "Serum magnesium in kidney impairment or long infusions",
-  "Fetal heart rate",
-  "Toxicity: stop and give calcium gluconate 1 g IV"
+  "Before each dose in eclampsia confirm that the patellar reflex is present, that the respiratory rate is at least 16 per minute and that urine output is at least 30 mL/h over 4 hours (WHO).",
+  "Check serum magnesium in kidney impairment or during long infusions.",
+  "Monitor the fetal heart rate.",
+  "If toxicity appears, stop it and give calcium gluconate 1 g IV."
  ],
  "refs": [
   "el_mgso4",

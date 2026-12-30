@@ -1,5 +1,5 @@
 {
- "summary": "Used with low-dose aspirin to prevent another stroke after a non-cardioembolic stroke or TIA. Headache in the first weeks is the main reason people stop it.",
+ "summary": "Dipyridamole is used with low-dose aspirin to prevent another stroke after a non-cardioembolic stroke or TIA. Headache in the first weeks is the main reason why people stop it.",
  "adult": [
   {
    "for": "Prevention after ischaemic stroke or TIA",
@@ -44,52 +44,52 @@
  ],
  "paeds_note": "Not established in children for stroke prevention.",
  "renal": [
-  "Combination with aspirin: avoid when CrCl is under 10 mL/min"
+  "Avoid the combination with aspirin when CrCl is under 10 mL/min."
  ],
  "hepatic": [
-  "Combination with aspirin: avoid in severe impairment"
+  "Avoid the combination with aspirin in severe impairment."
  ],
  "pregnancy": [
-  "Little data; avoid the aspirin combination in the third trimester"
+  "There are few data. Avoid the aspirin combination in the third trimester."
  ],
  "lactation": [
-  "Small amounts in milk; weigh benefit against risk"
+  "Small amounts pass into milk. Weigh the benefit against the risk."
  ],
- "moa": "Blocks phosphodiesterase and adenosine uptake, raising cyclic AMP in platelets and widening vessels.",
+ "moa": "It blocks phosphodiesterase and adenosine uptake, which raises cyclic AMP in platelets and widens vessels.",
  "adverse": {
   "common": [
-   "Headache",
-   "Dizziness, flushing",
-   "Diarrhoea, nausea"
+   "Headache is common.",
+   "Dizziness and flushing may occur.",
+   "Diarrhoea and nausea may occur."
   ],
   "serious": [
-   "Bleeding with aspirin",
-   "Worse angina or fast heart rate",
-   "Hypotension",
-   "Worse myasthenia gravis"
+   "Bleeding can occur with aspirin.",
+   "Angina can worsen, and the heart can race.",
+   "Blood pressure can fall.",
+   "Myasthenia gravis can worsen."
   ]
  },
  "interactions": [
-  "Adenosine: much stronger effect; avoid or cut the adenosine dose sharply",
-  "Cholinesterase inhibitors such as pyridostigmine: may be opposed, so myasthenia can worsen",
-  "Anticoagulants and other antiplatelets: bleeding"
+  "It greatly strengthens adenosine. Avoid adenosine or cut its dose sharply.",
+  "It may oppose cholinesterase inhibitors such as pyridostigmine, so myasthenia can worsen.",
+  "Anticoagulants and other antiplatelets add to bleeding."
  ],
  "contra": [
-  "Hypersensitivity",
-  "Combination product: aspirin allergy, or asthma with nasal polyps"
+  "Do not give it to a patient with hypersensitivity to it.",
+  "Do not give the combination product in aspirin allergy, or in asthma with nasal polyps."
  ],
  "cautions": [
-  "Unstable angina, recent infarction or aortic outflow obstruction",
-  "Stop 24 to 48 hours before a dipyridamole or adenosine stress test"
+  "Take care in unstable angina, after a recent infarction and in aortic outflow obstruction.",
+  "Stop it 24 to 48 hours before a dipyridamole or adenosine stress test."
  ],
  "admin": [
-  "Swallow extended-release capsules whole",
-  "The combination capsule cannot be replaced by separate standard tablets"
+  "Swallow extended-release capsules whole.",
+  "Separate standard tablets cannot replace the combination capsule."
  ],
  "monitor": [
-  "Headache in the first month",
-  "Bleeding",
-  "Blood pressure and angina"
+  "Ask about headache in the first month.",
+  "Look for bleeding.",
+  "Check blood pressure, and ask about angina."
  ],
  "refs": [
   "r6_aggrenox",

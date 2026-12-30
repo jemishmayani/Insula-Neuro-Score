@@ -61,24 +61,24 @@
  ],
  "paeds_note": "US label: efficacy in paediatric status epilepticus not established; guideline dosing is shown.",
  "renal": [
-  "Single doses: no change",
-  "Label does not recommend it in kidney failure",
-  "Propylene glycol and polyethylene glycol in the vehicle can accumulate with repeated doses or infusions"
+  "No change is needed for single doses.",
+  "The label does not recommend it in kidney failure.",
+  "Propylene glycol and polyethylene glycol in the vehicle can accumulate with repeated doses or infusions."
  ],
  "hepatic": [
-  "Glucuronidated, no CYP metabolism or active metabolite, so often preferred in liver disease",
-  "Use lower doses in severe impairment; label advises against use in hepatic failure",
-  "Can precipitate hepatic encephalopathy"
+  "It is cleared by glucuronidation, with no CYP metabolism and no active metabolite, so it is often preferred in liver disease.",
+  "Use lower doses in severe impairment. The label advises against its use in hepatic failure.",
+  "It can bring on hepatic encephalopathy."
  ],
  "pregnancy": [
-  "Late-pregnancy use can cause neonatal sedation, floppiness and withdrawal",
-  "Parenteral use in labour is not recommended; status epilepticus in pregnancy should still be treated"
+  "Use late in pregnancy can cause sedation, floppiness and withdrawal in the newborn.",
+  "The injection is not recommended in labour, but status epilepticus in pregnancy should still be treated."
  ],
  "lactation": [
-  "It passes into milk",
-  "Single doses are compatible; watch the infant for sedation and poor feeding with repeated doses"
+  "It passes into milk.",
+  "Single doses are compatible with breastfeeding. With repeated doses, watch the infant for sedation and poor feeding."
  ],
- "moa": "Positive allosteric modulator of GABA-A receptors: increases how often the chloride channel opens, hyperpolarising neurons. Lower lipid solubility than diazepam keeps it in the brain longer.",
+ "moa": "It enhances the action of GABA at GABA-A receptors, so the chloride channel opens more often and neurons are harder to excite. It is less fat-soluble than diazepam, which keeps it in the brain longer.",
  "adverse": {
   "common": [
    "Sedation, dizziness, unsteadiness and loss of memory for events are common.",
@@ -108,8 +108,8 @@
   "In status epilepticus, give the full dose. Small repeated doses fail."
  ],
  "boxed": [
-  "US class warning: with opioids, profound sedation, respiratory depression, coma and death",
-  "US class warning: abuse, misuse and addiction; dependence and life-threatening withdrawal if stopped abruptly"
+  "Taken with an opioid, a benzodiazepine can cause profound sedation, respiratory depression, coma and death (US class warning).",
+  "Benzodiazepines can lead to abuse, misuse and addiction. Dependence develops, and stopping suddenly can cause life-threatening withdrawal (US class warning)."
  ],
  "admin": [
   "Dilute the IV dose with an equal volume of sodium chloride 0.9% just before use.",

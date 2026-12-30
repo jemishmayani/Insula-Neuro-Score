@@ -27,22 +27,22 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy under 18 years are not established.",
  "renal": [
-  "No dose change; under 1% excreted unchanged",
-  "With the IV form, monitor kidney function if on nephrotoxic drugs"
+  "No dose change is needed. Under 1% is excreted unchanged.",
+  "With the IV form, monitor kidney function if the patient is on nephrotoxic drugs."
  ],
  "hepatic": [
-  "Cirrhosis: 30 mg every 4 hours orally",
-  "Monitor blood pressure and pulse closely"
+  "In cirrhosis give 30 mg every 4 hours by mouth.",
+  "Monitor blood pressure and pulse closely."
  ],
  "pregnancy": [
-  "Animal studies show fetal harm; no adequate human data",
-  "Use only when the maternal benefit justifies it; SAH treatment usually does"
+  "Animal studies show fetal harm, and there are no adequate human data.",
+  "Use it only when the benefit to the mother justifies it. In SAH it usually does."
  ],
  "lactation": [
-  "Passes into milk at levels near maternal plasma",
-  "UK advice is not to breastfeed during treatment"
+  "It passes into milk at levels near those in the mother's plasma.",
+  "UK advice is not to breastfeed during treatment."
  ],
- "moa": "Blocks L-type calcium channels, with a stronger effect on brain arteries because it is lipophilic. It improves outcome after SAH without reliably reversing angiographic vasospasm, so neuroprotection is the likely mechanism.",
+ "moa": "It blocks L-type calcium channels and acts more on brain arteries, because it is fat-soluble. It improves outcome after SAH without reliably reversing vasospasm on angiography, so it probably works by protecting neurons.",
  "adverse": {
   "common": [
    "Hypotension (about 5%), flushing and headache are the usual effects.",

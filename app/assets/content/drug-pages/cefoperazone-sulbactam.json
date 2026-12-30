@@ -1,5 +1,5 @@
 {
- "summary": "Broad cover for hospital-acquired Gram-negative infection, including many Pseudomonas and Acinetobacter strains. It enters CSF poorly and unpredictably, so it is not a drug for meningitis or brain abscess. Its special risk in neurosurgery is bleeding from vitamin K deficiency.",
+ "summary": "Cefoperazone-sulbactam gives broad cover for hospital-acquired Gram-negative infection, including many Pseudomonas and Acinetobacter strains. It enters CSF poorly and unpredictably, so it is not a drug for meningitis or brain abscess. Its special risk in neurosurgery is bleeding from vitamin K deficiency.",
  "adult": [
   {
    "for": "Hospital-acquired pneumonia, abdominal, urinary or soft-tissue infection",
@@ -39,49 +39,49 @@
  "renal": [
   "CrCl 15 to 30 mL/min: no more than 1 g of sulbactam every 12 hours",
   "CrCl under 15 mL/min: no more than 500 mg of sulbactam every 12 hours",
-  "Give the dose after haemodialysis"
+  "Give the dose after haemodialysis."
  ],
  "hepatic": [
-  "Severe liver disease with kidney impairment: no more than 2 g of cefoperazone a day unless levels are measured"
+  "In severe liver disease with kidney impairment give no more than 2 g of cefoperazone a day, unless levels are measured."
  ],
  "pregnancy": [
-  "Both drugs cross the placenta. Use only when clearly needed"
+  "Both drugs cross the placenta, so use it only when it is clearly needed."
  ],
  "lactation": [
-  "Small amounts pass into milk. Use with caution"
+  "Small amounts pass into milk, so use it with caution."
  ],
  "moa": "Cefoperazone blocks bacterial cell wall synthesis. Sulbactam protects it from many beta-lactamases and is itself active against Acinetobacter.",
  "adverse": {
   "common": [
-   "Diarrhoea, nausea and vomiting",
-   "Rash and itching",
-   "Phlebitis and fever"
+   "Diarrhoea, nausea and vomiting may occur.",
+   "Rash and itching may occur.",
+   "Phlebitis and fever may occur."
   ],
   "serious": [
-   "Bleeding from low vitamin K, sometimes fatal",
-   "Anaphylaxis",
-   "Clostridioides difficile colitis",
-   "Low neutrophils or platelets"
+   "Low vitamin K can cause bleeding, which is sometimes fatal.",
+   "Anaphylaxis can occur.",
+   "Clostridioides difficile colitis can follow.",
+   "Neutrophils or platelets can fall."
   ]
  },
  "interactions": [
-  "Alcohol: flushing, sweating and a fast pulse, up to 5 days after the last dose",
-  "Warfarin and other anticoagulants: more bleeding"
+  "Alcohol causes flushing, sweating and a fast pulse, up to 5 days after the last dose.",
+  "Warfarin and other anticoagulants add to bleeding."
  ],
  "contra": [
-  "Allergy to cefoperazone, sulbactam or any other beta-lactam"
+  "Do not give it in allergy to cefoperazone, sulbactam or any other beta-lactam."
  ],
  "cautions": [
-  "Poor nutrition, long courses, liver disease or recent craniotomy: the risk of bleeding is higher"
+  "The risk of bleeding is higher with poor nutrition, long courses, liver disease or recent craniotomy."
  ],
  "admin": [
-  "Dissolve in sterile water first. Ringer lactate cannot be used for the first step",
-  "Infuse over 15 to 60 minutes, or inject over at least 3 minutes"
+  "Dissolve it in sterile water first. Ringer lactate cannot be used for this step.",
+  "Infuse it over 15 to 60 minutes, or inject it over at least 3 minutes."
  ],
  "monitor": [
-  "Prothrombin time (INR) twice a week and before any procedure",
-  "Give vitamin K if the INR rises or the patient is not eating",
-  "Blood count in long courses"
+  "Check the prothrombin time (INR) twice a week and before any procedure.",
+  "Give vitamin K if the INR rises or the patient is not eating.",
+  "Check the blood count in long courses."
  ],
  "refs": [
   "r9_magnex"

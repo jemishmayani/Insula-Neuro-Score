@@ -1,5 +1,5 @@
 {
- "summary": "Once-daily selective COX-2 inhibitor for arthritis, acute gout and short-term pain, often prescribed in India for back pain. It is not FDA approved and is contraindicated after stroke or TIA and in uncontrolled hypertension.",
+ "summary": "Etoricoxib is a once-daily selective COX-2 inhibitor for arthritis, acute gout and short-term pain. In India it is often prescribed for back pain. It is not FDA approved. It is contraindicated after stroke or TIA and in uncontrolled hypertension.",
  "adult": [
   {
    "for": "Osteoarthritis",
@@ -53,61 +53,61 @@
   "CrCl under 30 mL/min: contraindicated"
  ],
  "hepatic": [
-  "Child-Pugh 5 to 6: maximum 60 mg/day",
-  "Child-Pugh 7 to 9: maximum 30 mg/day",
-  "Child-Pugh 10 or more: contraindicated"
+  "At Child-Pugh 5 to 6 the maximum is 60 mg/day.",
+  "At Child-Pugh 7 to 9 the maximum is 30 mg/day.",
+  "At Child-Pugh 10 or more it is contraindicated."
  ],
  "pregnancy": [
-  "Contraindicated throughout pregnancy (UK SmPC)"
+  "The UK label contraindicates it throughout pregnancy."
  ],
  "lactation": [
-  "Contraindicated during breastfeeding (UK SmPC)"
+  "The UK label contraindicates it during breastfeeding."
  ],
- "moa": "Selectively inhibits COX-2, giving analgesic and anti-inflammatory effects with less gastric injury and no platelet effect at usual doses. Loss of COX-2 prostacyclin may tip the balance toward thrombosis and raise blood pressure.",
+ "moa": "It selectively inhibits COX-2 and relieves pain and inflammation. It injures the stomach less and does not affect platelets at usual doses. The loss of COX-2 prostacyclin may favour thrombosis and raise blood pressure.",
  "adverse": {
   "common": [
-   "Cardiovascular: hypertension, oedema",
-   "Gastrointestinal: dyspepsia, abdominal pain, diarrhoea",
-   "Nervous system: dizziness, headache",
-   "Liver: raised transaminases"
+   "Blood pressure may rise, and oedema may occur.",
+   "Indigestion, abdominal pain and diarrhoea may occur.",
+   "Dizziness and headache may occur.",
+   "Transaminases may rise."
   ],
   "serious": [
-   "Cardiovascular: myocardial infarction and stroke, rising with dose and duration",
-   "Gastrointestinal: ulceration and bleeding (less than non-selective NSAIDs)",
-   "Renal: acute kidney injury",
-   "Skin and immune: anaphylaxis, angioedema, severe skin reactions"
+   "Myocardial infarction and stroke can occur, and the risk rises with dose and duration.",
+   "The gut can ulcerate and bleed, less often than with non-selective NSAIDs.",
+   "Acute kidney injury can occur.",
+   "Anaphylaxis, angioedema and severe skin reactions can occur."
   ]
  },
  "interactions": [
-  "Warfarin: INR may rise",
-  "ACE inhibitors, ARBs and diuretics: weaker effect and renal risk",
-  "Lithium and methotrexate: raised levels and toxicity",
-  "Low-dose aspirin: more GI complications; do not stop aspirin used for prevention",
-  "Rifampicin: lowers etoricoxib levels"
+  "With warfarin the INR may rise.",
+  "It weakens ACE inhibitors, ARBs and diuretics, and the kidney is at risk.",
+  "It raises lithium and methotrexate levels and makes them more toxic.",
+  "With low-dose aspirin GI complications are more frequent. Do not stop aspirin used for prevention.",
+  "Rifampicin lowers its level."
  ],
  "contra": [
-  "Ischaemic heart disease, peripheral arterial disease or cerebrovascular disease (including previous stroke or TIA)",
-  "Heart failure NYHA II to IV",
-  "Hypertension persistently above 140/90 mmHg",
-  "Active peptic ulcer or GI bleeding; inflammatory bowel disease",
-  "CrCl under 30 mL/min; severe hepatic dysfunction",
-  "Pregnancy and breastfeeding",
-  "Aspirin- or NSAID-induced asthma, urticaria or angioedema"
+  "Do not give it in ischaemic heart disease, peripheral arterial disease or cerebrovascular disease (including previous stroke or TIA).",
+  "Do not give it in heart failure NYHA II to IV.",
+  "Do not give it when blood pressure stays above 140/90 mmHg.",
+  "Do not give it in active peptic ulcer or GI bleeding, or in inflammatory bowel disease.",
+  "Do not give it when CrCl is under 30 mL/min or in severe hepatic dysfunction.",
+  "Do not give it in pregnancy or breastfeeding.",
+  "Do not give it if aspirin or an NSAID has caused asthma, urticaria or angioedema."
  ],
  "cautions": [
-  "Cardiovascular risk factors (diabetes, smoking, high cholesterol)",
-  "Dehydration",
-  "Not FDA approved; doses follow the UK SmPC"
+  "Take care in diabetes, smoking and high cholesterol, which raise the cardiovascular risk.",
+  "Take care in dehydration.",
+  "It is not FDA approved, and the doses here follow the UK label."
  ],
  "boxed": [],
  "admin": [
-  "Once daily, with or without food",
-  "Use the lowest dose for the shortest time and review the need regularly"
+  "Give it once daily, with or without food.",
+  "Use the lowest dose for the shortest time, and review the need regularly."
  ],
  "monitor": [
-  "Blood pressure within 2 weeks of starting and periodically",
-  "Creatinine",
-  "Cardiovascular risk factors"
+  "Check blood pressure within 2 weeks of starting and periodically.",
+  "Check creatinine.",
+  "Review cardiovascular risk factors."
  ],
  "refs": [
   "an_etoricoxib"

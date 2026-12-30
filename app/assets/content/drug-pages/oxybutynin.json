@@ -1,5 +1,5 @@
 {
- "summary": "Calms an overactive bladder, including neurogenic detrusor overactivity after spinal cord injury, multiple sclerosis or spina bifida. It crosses into the brain and can worsen memory, so older people need care.",
+ "summary": "Oxybutynin calms an overactive bladder, including neurogenic detrusor overactivity after spinal cord injury, multiple sclerosis or spina bifida. It crosses into the brain and can worsen memory, so older people need care.",
  "adult": [
   {
    "for": "Overactive or neurogenic bladder",
@@ -41,55 +41,55 @@
   }
  ],
  "renal": [
-  "No set change; use with care"
+  "There is no set change. Use it with care."
  ],
  "hepatic": [
-  "No set change; use with care"
+  "There is no set change. Use it with care."
  ],
  "pregnancy": [
-  "Little data; avoid unless needed"
+  "There are few data, so avoid it unless it is needed."
  ],
  "lactation": [
-  "Not known; may reduce milk supply"
+  "It is not known whether it enters milk. It may reduce the milk supply."
  ],
- "moa": "Blocks M3 muscarinic receptors on the bladder muscle and relaxes it directly, so it fills to a larger volume at lower pressure.",
+ "moa": "It blocks M3 muscarinic receptors on the bladder muscle and also relaxes it directly. The bladder then fills to a larger volume at lower pressure.",
  "adverse": {
   "common": [
-   "Dry mouth, constipation",
-   "Blurred vision",
-   "Dizziness, sleepiness"
+   "Dry mouth and constipation are common.",
+   "Vision may blur.",
+   "Dizziness and sleepiness may occur."
   ],
   "serious": [
-   "Urinary retention",
-   "Confusion, hallucinations, memory loss",
-   "Heat stroke from reduced sweating",
-   "Acute angle-closure glaucoma",
-   "Angioedema"
+   "Urine can be retained.",
+   "Confusion, hallucinations and memory loss can occur.",
+   "Reduced sweating can lead to heat stroke.",
+   "Acute angle-closure glaucoma can occur.",
+   "Angioedema can occur."
   ]
  },
  "interactions": [
-  "Other anticholinergics (amitriptyline, trihexyphenidyl): additive",
-  "Cholinesterase inhibitors for dementia: oppose each other",
-  "Azoles and macrolides raise the level"
+  "Amitriptyline, trihexyphenidyl and other anticholinergics add to its effects.",
+  "Cholinesterase inhibitors for dementia and oxybutynin oppose each other.",
+  "Azoles and macrolides raise its level."
  ],
  "contra": [
-  "Urinary retention that is not managed by catheter",
-  "Gastric retention or bowel obstruction",
-  "Uncontrolled angle-closure glaucoma",
-  "Myasthenia gravis (UK label)"
+  "Do not give it in urinary retention that is not managed by catheter.",
+  "Do not give it in gastric retention or bowel obstruction.",
+  "Do not give it in uncontrolled angle-closure glaucoma.",
+  "Do not give it in myasthenia gravis (UK label)."
  ],
  "cautions": [
-  "Dementia or Parkinson's disease",
-  "Spinal injury at T6 or above: a full bladder can trigger dysreflexia, so confirm emptying"
+  "Take care in dementia or Parkinson's disease.",
+  "In spinal injury at T6 or above a full bladder can trigger dysreflexia, so confirm that it empties."
  ],
  "admin": [
-  "Swallow extended-release tablets whole",
-  "Often paired with clean intermittent catheterisation"
+  "Swallow extended-release tablets whole.",
+  "It is often combined with clean intermittent catheterisation."
  ],
  "monitor": [
-  "Residual volume, before and after starting",
-  "Bowels and cognition",
-  "Urodynamics and kidney ultrasound in neurogenic bladder"
+  "Measure the residual volume before and after starting.",
+  "Ask about the bowels, and check cognition.",
+  "In neurogenic bladder do urodynamics and a kidney ultrasound."
  ],
  "refs": [
   "r7_oxybutynin"

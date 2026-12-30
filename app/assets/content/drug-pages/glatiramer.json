@@ -1,5 +1,5 @@
 {
- "summary": "Synthetic polypeptide injected subcutaneously for relapsing multiple sclerosis. It has no important drug interactions and can be used in pregnancy and breastfeeding.",
+ "summary": "Glatiramer acetate is a synthetic polypeptide injected SC for relapsing multiple sclerosis. It has no important drug interactions and can be used in pregnancy and breastfeeding.",
  "adult": [
   {
    "for": "Relapsing MS",
@@ -22,51 +22,51 @@
  "paeds": [],
  "paeds_note": "Not recommended under 12 years; limited data in adolescents suggest a safety profile similar to adults.",
  "renal": [
-  "Not studied; monitor kidney function in impairment"
+  "It has not been studied. In impairment monitor kidney function."
  ],
  "hepatic": [
-  "Not studied; stop if significant liver injury occurs"
+  "It has not been studied. Stop it if significant liver injury occurs."
  ],
  "pregnancy": [
-  "Can be used if clinically needed (UK SmPC)"
+  "It can be used if it is clinically needed (UK label)."
  ],
  "lactation": [
-  "Can be used while breastfeeding (UK SmPC)"
+  "It can be used while breastfeeding (UK label)."
  ],
- "moa": "A random polymer of four amino acids resembling myelin basic protein. It shifts T cells towards a regulatory, anti-inflammatory type that dampens inflammation in the CNS.",
+ "moa": "It is a random polymer of four amino acids and resembles myelin basic protein. It shifts T cells towards a regulatory type that dampens inflammation in the CNS.",
  "adverse": {
   "common": [
-   "Injection site: redness, pain, lumps, itching",
-   "Immediate post-injection reaction: flushing, chest tightness, palpitations, breathlessness for minutes",
-   "Lipoatrophy at injection sites",
-   "Rash, anxiety"
+   "The injection site may redden, hurt, itch or form lumps.",
+   "Just after an injection flushing, chest tightness, palpitations and breathlessness may occur for minutes.",
+   "Fat may be lost at injection sites.",
+   "Rash and anxiety may occur."
   ],
   "serious": [
-   "Anaphylaxis, which can occur months to years after starting",
-   "Skin necrosis at injection sites",
-   "Drug-induced liver injury (rare)"
+   "Anaphylaxis can occur, even months to years after starting.",
+   "The skin can die at injection sites.",
+   "Liver injury is rare."
   ]
  },
  "interactions": [
-  "No important pharmacokinetic interactions described"
+  "No important pharmacokinetic interactions are described."
  ],
  "contra": [
-  "Hypersensitivity to glatiramer acetate or mannitol"
+  "Do not give it after hypersensitivity to glatiramer acetate or mannitol."
  ],
  "cautions": [
-  "Previous severe post-injection reaction",
-  "Heart disease (the post-injection reaction can mimic angina)",
-  "Liver disease"
+  "Take care after a severe reaction to an earlier injection.",
+  "Take care in heart disease, because the reaction after an injection can look like angina.",
+  "Take care in liver disease."
  ],
  "boxed": [],
  "admin": [
-  "Rotate sites (abdomen, thigh, arm, hip); let the syringe warm first",
-  "Warn patients that the post-injection reaction is self-limiting; stop if it is severe"
+  "Rotate sites (abdomen, thigh, arm, hip), and let the syringe warm first.",
+  "Tell patients that the reaction after an injection passes by itself. Stop the drug if it is severe."
  ],
  "monitor": [
-  "Injection sites",
-  "Liver tests if symptoms suggest liver injury",
-  "Kidney function in kidney impairment"
+  "Look at the injection sites.",
+  "If symptoms suggest liver injury check liver tests.",
+  "In kidney impairment check kidney function."
  ],
  "refs": [
   "r3n_copaxone",

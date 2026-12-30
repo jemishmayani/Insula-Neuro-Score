@@ -1,5 +1,5 @@
 {
- "summary": "Tricyclic-like centrally acting muscle relaxant for short-term relief of muscle spasm with acute painful musculoskeletal conditions such as acute low back pain. Not a treatment for spasticity.",
+ "summary": "Cyclobenzaprine is a muscle relaxant that acts in the brain and is similar to a tricyclic. It gives short-term relief of muscle spasm in acute painful conditions such as low back pain. It does not treat spasticity.",
  "adult": [
   {
    "for": "Acute muscle spasm, including acute low back pain",
@@ -32,56 +32,56 @@
   "It has not been studied, so use it with care"
  ],
  "hepatic": [
-  "Mild impairment: start 5 mg, increase slowly",
-  "Moderate to severe impairment: not recommended"
+  "In mild impairment start with 5 mg and increase it slowly.",
+  "It is not recommended in moderate to severe impairment."
  ],
  "pregnancy": [
-  "Animal studies show no harm; human data are limited, so use only if needed"
+  "Animal studies show no harm, but human data are limited. Use it only if needed."
  ],
  "lactation": [
-  "Unknown; closely related amitriptyline enters milk, so use with caution"
+  "It is not known whether it enters milk. Amitriptyline, which is closely related, does, so use it with caution."
  ],
- "moa": "Acts in the brainstem to reduce tonic somatic motor activity, mainly through serotonergic and noradrenergic pathways. Structurally it is almost identical to amitriptyline.",
+ "moa": "It acts in the brainstem to reduce constant motor activity, mainly through serotonergic and noradrenergic pathways. Its structure is almost identical to that of amitriptyline.",
  "adverse": {
   "common": [
-   "Nervous system: drowsiness, dizziness, fatigue, poor concentration",
-   "Anticholinergic: dry mouth, constipation, blurred vision",
-   "Gut: nausea"
+   "Drowsiness, dizziness, tiredness and poor concentration are common.",
+   "Dry mouth, constipation and blurred vision are common.",
+   "Nausea may occur."
   ],
   "serious": [
-   "Arrhythmia, conduction delay and tachycardia",
-   "Serotonin syndrome with serotonergic drugs",
-   "Seizures",
-   "Urinary retention and angle-closure glaucoma"
+   "Arrhythmia, conduction delay and tachycardia can occur.",
+   "Serotonergic drugs with it can cause serotonin syndrome.",
+   "Seizures can occur.",
+   "Urinary retention and angle-closure glaucoma can occur."
   ]
  },
  "interactions": [
-  "MAO inhibitors: contraindicated",
-  "SSRIs, SNRIs, TCAs, tramadol, triptans: serotonin syndrome",
-  "Alcohol, opioids, benzodiazepines: additive sedation",
-  "Anticholinergic drugs: additive effects",
-  "Tramadol and bupropion: seizures"
+  "MAO inhibitors are contraindicated.",
+  "SSRIs, SNRIs, tricyclics, tramadol and triptans can cause serotonin syndrome with it.",
+  "Alcohol, opioids and benzodiazepines add to sedation.",
+  "Anticholinergic drugs add to its anticholinergic effects.",
+  "Tramadol and bupropion can cause seizures with it."
  ],
  "contra": [
-  "MAO inhibitor now or within 14 days",
-  "Recovery phase of myocardial infarction",
-  "Arrhythmia, heart block or conduction disturbance",
-  "Heart failure",
-  "Hyperthyroidism"
+  "Do not give it with an MAO inhibitor or within 14 days of one.",
+  "Do not give it in the recovery phase of myocardial infarction.",
+  "Do not give it in arrhythmia, heart block or conduction disturbance.",
+  "Do not give it in heart failure.",
+  "Do not give it in hyperthyroidism."
  ],
  "cautions": [
-  "Older adults: falls and confusion; avoid where possible",
-  "Angle-closure glaucoma, urinary retention",
-  "Not for spasticity: use baclofen or tizanidine"
+  "Older adults may fall or become confused, so avoid it where possible.",
+  "Take care in angle-closure glaucoma and urinary retention.",
+  "For spasticity use baclofen or tizanidine instead."
  ],
  "boxed": [],
  "admin": [
-  "Short courses only",
-  "Taking most of the day's dose at night reduces daytime sedation"
+  "Give short courses only.",
+  "Taking most of the day's dose at night reduces daytime sedation."
  ],
  "monitor": [
-  "Sedation and confusion",
-  "Heart rate in cardiac disease"
+  "Watch for sedation and confusion.",
+  "Check the heart rate in cardiac disease."
  ],
  "refs": [
   "pn_cyclobenzaprine_us",

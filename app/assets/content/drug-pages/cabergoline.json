@@ -1,5 +1,5 @@
 {
- "summary": "Long-acting ergot-derived dopamine agonist, first-line treatment for most prolactinomas, including macroadenomas with visual loss. Also used to stop lactation and as adjunct therapy in acromegaly.",
+ "summary": "Cabergoline is a long-acting ergot dopamine agonist. It is the first-line treatment for most prolactinomas, including macroadenomas with visual loss. It also stops lactation and is added to other treatment in acromegaly.",
  "adult": [
   {
    "for": "Hyperprolactinaemia and prolactinoma",
@@ -34,59 +34,59 @@
   "No dose change is needed"
  ],
  "hepatic": [
-  "Use lower doses in severe liver impairment (Child-Pugh C); UK SmPC lists hepatic insufficiency as a contraindication"
+  "Use lower doses in severe liver impairment (Child-Pugh C). The UK label lists hepatic insufficiency as a contraindication."
  ],
  "pregnancy": [
-  "Stop when pregnancy is confirmed unless a macroadenoma needs ongoing control; UK advises stopping a month before planned conception"
+  "Stop it when pregnancy is confirmed, unless a macroadenoma still needs control. The UK advice is to stop a month before planned conception."
  ],
  "lactation": [
-  "Suppresses lactation; women who wish to breastfeed should not take it"
+  "It suppresses lactation, so women who wish to breastfeed should not take it."
  ],
- "moa": "Stimulates D2 receptors on pituitary lactotrophs, suppressing prolactin secretion and shrinking prolactinomas. Its long half-life allows weekly dosing.",
+ "moa": "It stimulates D2 receptors on the pituitary cells that make prolactin, which lowers prolactin and shrinks prolactinomas. Its long half-life allows weekly dosing.",
  "adverse": {
   "common": [
-   "Gastrointestinal: nausea, constipation, abdominal pain",
-   "Neurological: headache, dizziness, fatigue",
-   "Cardiovascular: postural hypotension",
-   "Mood change, depression"
+   "Nausea, constipation and abdominal pain are common.",
+   "Headache, dizziness and tiredness may occur.",
+   "Blood pressure may fall on standing.",
+   "Mood may change, and depression may occur."
   ],
   "serious": [
-   "Cardiac valve fibrosis (mainly at Parkinson's disease doses)",
-   "Pulmonary, pleural, pericardial or retroperitoneal fibrosis",
-   "Impulse control disorders (gambling, hypersexuality)",
-   "CSF rhinorrhoea after shrinkage of invasive macroadenomas",
-   "Sudden sleep onset"
+   "Heart valves can become fibrosed, mainly at the doses used in Parkinson's disease.",
+   "Lung, pleural, pericardial or retroperitoneal fibrosis can occur.",
+   "Impulse control disorders such as gambling or hypersexuality can occur.",
+   "When an invasive macroadenoma shrinks, CSF can leak from the nose.",
+   "Sleep can come on suddenly."
   ]
  },
  "interactions": [
-  "Dopamine antagonists (antipsychotics, metoclopramide): reduce effect",
-  "Macrolides and other CYP3A4 inhibitors: higher levels",
-  "Other ergot alkaloids: avoid",
-  "Antihypertensives: more postural hypotension"
+  "Antipsychotics, metoclopramide and other dopamine antagonists reduce its effect.",
+  "Macrolides and other CYP3A4 inhibitors raise its level.",
+  "Avoid other ergot alkaloids.",
+  "Antihypertensives add to the fall in blood pressure on standing."
  ],
  "contra": [
-  "Hypersensitivity to ergot derivatives",
-  "Cardiac valvulopathy on echocardiography (long-term use)",
-  "History of fibrotic disorders",
-  "Uncontrolled hypertension or pre-eclampsia",
-  "Puerperal psychosis history"
+  "Do not give it after hypersensitivity to ergot derivatives.",
+  "Do not give it long term when echocardiography shows valve disease.",
+  "Do not give it after fibrotic disorders.",
+  "Do not give it in uncontrolled hypertension or pre-eclampsia.",
+  "Do not give it after puerperal psychosis."
  ],
  "cautions": [
-  "Raynaud's, peptic ulcer, psychiatric history",
-  "Invasive macroadenoma: warn about clear nasal drip",
-  "Warn about impulse control symptoms"
+  "Take care in Raynaud's phenomenon, peptic ulcer and psychiatric history.",
+  "In invasive macroadenoma warn the patient about a clear nasal drip.",
+  "Warn about symptoms of poor impulse control."
  ],
  "boxed": [],
  "admin": [
-  "With food to reduce nausea; start at bedtime",
-  "Dose is weekly, not daily: Indian brands (for example Cabgolin) come as 0.25 and 0.5 mg tablets",
-  "Echocardiogram at baseline and periodically on long-term treatment"
+  "Give it with food to reduce nausea, and start at bedtime.",
+  "The dose is weekly, not daily. Indian brands (for example Cabgolin) come as 0.25 and 0.5 mg tablets.",
+  "On long-term treatment do an echocardiogram at baseline and periodically."
  ],
  "monitor": [
-  "Prolactin 1 month after each dose change",
-  "MRI at about 3 months for macroadenomas; visual fields if chiasm involved",
-  "Echocardiogram every 1 to 2 years on prolonged treatment",
-  "Mood and impulse control"
+  "Check prolactin 1 month after each dose change.",
+  "For macroadenomas do an MRI at about 3 months. Check visual fields if the chiasm is involved.",
+  "On prolonged treatment do an echocardiogram every 1 to 2 years.",
+  "Ask about mood and impulse control."
  ],
  "refs": [
   "ne_dostinex_pi",

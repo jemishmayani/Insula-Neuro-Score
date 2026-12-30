@@ -1,5 +1,5 @@
 {
- "summary": "Short-acting IV hypnotic with outstanding haemodynamic stability, used for induction and RSI when blood pressure must be protected, including head injury. A single dose suppresses adrenal steroid synthesis for hours.",
+ "summary": "Etomidate is a short-acting IV hypnotic that keeps blood pressure very stable. It is used for induction and rapid sequence intubation when blood pressure must be protected, including in head injury. A single dose suppresses adrenal steroid synthesis for hours.",
  "adult": [
   {
    "for": "Induction of anaesthesia or RSI",
@@ -29,52 +29,52 @@
  ],
  "paeds_note": "US label: not recommended under 10 years for lack of data, although 0.3 mg/kg is widely used for paediatric RSI.",
  "renal": [
-  "No set adjustment; lower protein binding in uraemia may increase free drug, so titrate"
+  "There is no set adjustment. Protein binding falls in uraemia and may raise the free drug, so titrate the dose."
  ],
  "hepatic": [
-  "Cirrhosis prolongs half-life; recovery may be slower"
+  "Cirrhosis prolongs its half-life, so recovery may be slower."
  ],
  "pregnancy": [
-  "Limited human data; use if the benefit justifies the risk"
+  "Human data are limited. Use it if the benefit justifies the risk."
  ],
  "lactation": [
-  "Unknown passage into milk; breastfeeding can usually resume after recovery"
+  "It is not known whether it passes into milk. Breastfeeding can usually resume after recovery."
  ],
- "moa": "Imidazole hypnotic that enhances GABA-A receptor function with no analgesic effect. Lowers cerebral blood flow and oxygen use and moderately lowers ICP, with little change in cardiac output or blood pressure.",
+ "moa": "It is an imidazole hypnotic that enhances GABA-A receptor function and has no analgesic effect. It lowers cerebral blood flow and oxygen use and moderately lowers ICP, with little change in cardiac output or blood pressure.",
  "adverse": {
   "common": [
-   "Musculoskeletal: myoclonus and involuntary movements (about a third)",
-   "Local: pain on injection",
-   "Gastrointestinal: postoperative nausea and vomiting"
+   "Myoclonus and involuntary movements occur in about a third of patients.",
+   "The injection may be painful.",
+   "Nausea and vomiting may follow surgery."
   ],
   "serious": [
-   "Adrenal suppression: cortisol and aldosterone fall for about 6 to 8 hours after one dose",
-   "Apnoea, hypoventilation or laryngospasm",
-   "Seizure-like activity in patients with epilepsy"
+   "Cortisol and aldosterone fall for about 6 to 8 hours after one dose, because it suppresses the adrenal glands.",
+   "Apnoea, hypoventilation or laryngospasm can occur.",
+   "Seizure-like activity can occur in patients with epilepsy."
   ]
  },
  "interactions": [
-  "Opioids, benzodiazepines and other sedatives: additive sedation and apnoea",
-  "Antihypertensives and other anaesthetics: additive hypotension"
+  "Opioids, benzodiazepines and other sedatives add to sedation and apnoea.",
+  "Antihypertensives and other anaesthetics add to hypotension."
  ],
  "contra": [
-  "Hypersensitivity to etomidate"
+  "Do not give it after hypersensitivity to etomidate."
  ],
  "cautions": [
-  "Septic shock or adrenal insufficiency: weigh the adrenal effect; consider steroid cover",
-  "Never use as a long-term infusion",
-  "Pre-existing epilepsy: myoclonus can be mistaken for seizures"
+  "In septic shock or adrenal insufficiency weigh its effect on the adrenal glands, and consider steroid cover.",
+  "Never use it as a long-term infusion.",
+  "In a patient with epilepsy the myoclonus can be mistaken for seizures."
  ],
  "boxed": [],
  "admin": [
-  "Give into a large vein over 30 to 60 seconds",
-  "Formulations: 2 mg/mL in propylene glycol, or a lipid emulsion that hurts less on injection",
-  "An opioid or benzodiazepine before induction reduces myoclonus"
+  "Give it into a large vein over 30 to 60 seconds.",
+  "It comes as 2 mg/mL in propylene glycol, or as a lipid emulsion that hurts less on injection.",
+  "An opioid or a benzodiazepine before induction reduces the myoclonus."
  ],
  "monitor": [
-  "Blood pressure and heart rate",
-  "Airway and oxygen saturation",
-  "Consider adrenal insufficiency if shock persists after a dose"
+  "Watch blood pressure and heart rate.",
+  "Watch the airway and oxygen saturation.",
+  "Consider adrenal insufficiency if shock persists after a dose."
  ],
  "refs": [
   "ga_etomidate"

@@ -1,5 +1,5 @@
 {
- "summary": "Long-acting amide local anaesthetic (pure S-enantiomer) for scalp blocks, nerve blocks, epidurals and long postoperative infusions. It is somewhat less cardiotoxic than bupivacaine, but toxicity still occurs.",
+ "summary": "Ropivacaine is a long-acting amide local anaesthetic (pure S-enantiomer) for scalp blocks, nerve blocks, epidurals and long infusions after surgery. It is somewhat less toxic to the heart than bupivacaine, but toxicity still occurs.",
  "adult": [
   {
    "for": "Scalp block, infiltration and field block",
@@ -50,58 +50,58 @@
  "paeds": [],
  "paeds_note": "The US label says safety in children is not established. Paediatric caudal and epidural doses exist in some European labels but are specialist anaesthetic practice.",
  "renal": [
-  "Drug and metabolites are renally excreted: start at the low end and watch for toxicity"
+  "The kidney excretes the drug and its metabolites, so start at the low end and watch for toxicity."
  ],
  "hepatic": [
-  "Metabolised in the liver: use cautiously, especially with repeat doses or infusions in severe liver disease"
+  "The liver metabolises it. Use it cautiously, especially with repeat doses or infusions in severe liver disease."
  ],
  "pregnancy": [
-  "Widely used for labour epidurals; local anaesthetics cross the placenta",
-  "Watch for maternal hypotension; use left lateral tilt and fetal heart monitoring"
+  "It is widely used for labour epidurals. Local anaesthetics cross the placenta.",
+  "Watch for hypotension in the mother. Use left lateral tilt and monitor the fetal heart."
  ],
  "lactation": [
-  "Low levels found in milk with no infant reactions; compatible with breastfeeding"
+  "Low levels were found in milk with no reactions in infants, so it is compatible with breastfeeding."
  ],
- "moa": "Blocks voltage-gated sodium channels in nerve membranes. As the pure S-enantiomer it has less cardiac sodium-channel affinity than bupivacaine, with a slightly greater separation between sensory and motor block.",
+ "moa": "It blocks voltage-gated sodium channels in nerve membranes. As the pure S-enantiomer it binds cardiac sodium channels less than bupivacaine does. It also spares movement slightly more for the same sensory block.",
  "adverse": {
   "common": [
-   "Cardiovascular: hypotension, bradycardia",
-   "Gastrointestinal: nausea, vomiting",
-   "Nervous system: paraesthesia, headache",
-   "Other: fever, urinary retention, back pain"
+   "Blood pressure and heart rate may fall.",
+   "Nausea and vomiting may occur.",
+   "Tingling and headache may occur.",
+   "Fever, urinary retention and back pain may occur."
   ],
   "serious": [
-   "Local anaesthetic systemic toxicity: seizures, arrhythmia and cardiac arrest after accidental intravascular injection",
-   "Blood: methaemoglobinaemia",
-   "Neuraxial: high block, nerve injury",
-   "Joint: chondrolysis with intra-articular infusions"
+   "If it enters a vessel by accident, local anaesthetic systemic toxicity can cause seizures, arrhythmia and cardiac arrest.",
+   "Methaemoglobinaemia can occur.",
+   "A neuraxial block can rise too high, or a nerve can be injured.",
+   "Infusions into a joint can destroy cartilage."
   ]
  },
  "interactions": [
-  "Fluvoxamine and other strong CYP1A2 inhibitors: clearance falls by up to 70%; avoid long infusions",
-  "Other local anaesthetics: additive toxicity",
-  "Class III antiarrhythmics (amiodarone): additive cardiac effects"
+  "Fluvoxamine and other strong CYP1A2 inhibitors cut its clearance by up to 70%, so avoid long infusions.",
+  "Other local anaesthetics add to its toxicity.",
+  "Amiodarone and other class III antiarrhythmics add to its effects on the heart."
  ],
  "contra": [
-  "Hypersensitivity to ropivacaine or other amide local anaesthetics",
-  "IV regional anaesthesia (Bier block)"
+  "Do not give it after hypersensitivity to ropivacaine or other amide local anaesthetics.",
+  "Do not give it for IV regional anaesthesia (Bier block)."
  ],
  "cautions": [
-  "Impaired cardiovascular function or heart block",
-  "Severe liver disease",
-  "Infusions longer than about 70 hours in debilitated patients"
+  "Take care in impaired heart function or heart block.",
+  "Take care in severe liver disease.",
+  "Take care with infusions longer than about 70 hours in debilitated patients."
  ],
  "boxed": [],
  "admin": [
-  "Aspirate and inject in increments; use a test dose for epidurals",
-  "Single-use, preservative-free: discard unused solution",
-  "Label epidural lines and pumps clearly",
-  "Have lipid emulsion available (see lidocaine)"
+  "Aspirate and inject it in increments, and use a test dose for epidurals.",
+  "It is single-use and preservative-free, so discard unused solution.",
+  "Label epidural lines and pumps clearly.",
+  "Have lipid emulsion available (see lidocaine)."
  ],
  "monitor": [
-  "Blood pressure and heart rate",
-  "Early signs of toxicity during and after large blocks",
-  "Block level and motor function during epidural infusions"
+  "Check blood pressure and heart rate.",
+  "During and after large blocks watch for early signs of toxicity.",
+  "During an epidural infusion check block level and motor function."
  ],
  "refs": [
   "ga_naropin",

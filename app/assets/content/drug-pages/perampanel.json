@@ -1,5 +1,5 @@
 {
- "summary": "Non-competitive AMPA glutamate receptor antagonist taken once daily at bedtime, used as add-on for focal and generalised tonic-clonic seizures. Dose-related aggression and hostility carry a boxed warning in the US.",
+ "summary": "Perampanel is taken once daily at bedtime as add-on treatment for focal and generalised tonic-clonic seizures. It blocks AMPA glutamate receptors. It can cause aggression and hostility as the dose rises, which carries a boxed warning in the US.",
  "adult": [
   {
    "for": "Focal seizures (4 years and over in US) and generalised tonic-clonic seizures (12 years and over)",
@@ -36,63 +36,63 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Mild: no change",
-  "Moderate: monitor closely and titrate slowly",
-  "Severe or haemodialysis: not recommended"
+  "No change is needed in mild impairment.",
+  "In moderate impairment monitor closely and raise the dose slowly.",
+  "It is not recommended in severe impairment or on haemodialysis."
  ],
  "hepatic": [
-  "Mild: maximum 6 mg/day (US) or 8 mg/day (UK); moderate: maximum 4 mg/day (US) or 8 mg/day (UK)",
-  "Titrate no faster than every 2 weeks; severe: not recommended"
+  "In mild impairment the maximum is 6 mg/day (US) or 8 mg/day (UK). In moderate impairment it is 4 mg/day (US) or 8 mg/day (UK).",
+  "Raise the dose no faster than every 2 weeks. It is not recommended in severe impairment."
  ],
  "pregnancy": [
-  "Human data are too limited to judge risk",
-  "Can lower levonorgestrel levels: use a non-hormonal method too"
+  "Human data are too limited to judge the risk.",
+  "It can lower levonorgestrel levels, so use a non-hormonal method as well."
  ],
  "lactation": [
-  "No human data; present in animal milk. Weigh benefits and watch the infant for sedation"
+  "There are no human data, but it is present in animal milk. Weigh the benefits, and watch the infant for sedation."
  ],
- "moa": "Blocks AMPA-type glutamate receptors non-competitively, reducing fast excitatory transmission. Very long half-life (about 105 hours) shortened by enzyme inducers.",
+ "moa": "It blocks AMPA-type glutamate receptors without competing with glutamate, which reduces fast excitatory transmission. Its very long half-life (about 105 hours) is shortened by enzyme inducers.",
  "adverse": {
   "common": [
-   "Neurological: dizziness, somnolence, ataxia, gait disturbance, fatigue",
-   "Psychiatric: irritability",
-   "Metabolic: weight gain",
-   "Falls"
+   "Dizziness, sleepiness, ataxia, unsteady gait and fatigue are common.",
+   "Patients may become irritable.",
+   "Weight may increase.",
+   "Falls may occur."
   ],
   "serious": [
-   "Psychiatric: aggression, hostility, anger and homicidal ideation (dose-related)",
-   "Suicidal thoughts",
-   "Falls with injury, especially in the elderly",
-   "Skin: DRESS and SJS",
-   "Abuse potential (controlled drug in the US)"
+   "Aggression, hostility, anger and homicidal thoughts can occur, more often at higher doses.",
+   "Suicidal thoughts can occur.",
+   "Falls can cause injury, especially in older patients.",
+   "DRESS and SJS have been reported.",
+   "It can be abused, and is a controlled drug in the US."
   ]
  },
  "interactions": [
-  "Carbamazepine (about 3-fold), phenytoin and oxcarbazepine (about 2-fold) lower levels",
-  "Rifampicin and St John's wort lower levels",
-  "Levonorgestrel contraceptives: about 40% lower at 12 mg/day; add a barrier method during use and for 1 month after",
-  "Alcohol: worse mood, anger and impairment"
+  "Enzyme inducers lower its level. Carbamazepine does so about 3-fold, and phenytoin and oxcarbazepine about 2-fold.",
+  "Rifampicin and St John's wort also lower its level.",
+  "At 12 mg/day it lowers levonorgestrel by about 40%. Add a barrier method during use and for 1 month after.",
+  "Alcohol worsens mood, anger and impairment."
  ],
  "contra": [
-  "Known hypersensitivity"
+  "Do not give it to a patient with known hypersensitivity to it."
  ],
  "cautions": [
-  "Psychiatric history or aggression",
-  "Elderly: falls",
-  "Substance misuse"
+  "Take care in a patient with a psychiatric history or a history of aggression.",
+  "Older patients are prone to falls.",
+  "Take care in a patient with a history of substance misuse."
  ],
  "boxed": [
-  "US: serious psychiatric and behavioural reactions, including aggression, hostility and homicidal ideation; reduce or stop if they occur"
+  "The US label warns of serious psychiatric and behavioural reactions, including aggression, hostility and homicidal thoughts. Reduce or stop it if they occur."
  ],
  "admin": [
-  "Give once daily at bedtime",
-  "Shake the suspension; use the oral syringe supplied",
-  "Warn patient and family about mood and behaviour changes before starting"
+  "Give it once daily at bedtime.",
+  "Shake the suspension, and measure it with the oral syringe supplied.",
+  "Warn the patient and family about changes in mood and behaviour before starting."
  ],
  "monitor": [
-  "Mood and behaviour, asking carers too, especially during titration",
-  "Falls risk",
-  "Weight"
+  "Ask about mood and behaviour, and ask carers too, especially during titration.",
+  "Assess the risk of falls.",
+  "Follow weight."
  ],
  "refs": [
   "d01_fycompa_pi",

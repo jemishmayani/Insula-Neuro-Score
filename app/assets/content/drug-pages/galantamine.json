@@ -1,5 +1,5 @@
 {
- "summary": "Treats symptoms of mild to moderate Alzheimer's disease, like donepezil and rivastigmine. It does not slow the disease, and it is not for mild cognitive impairment.",
+ "summary": "Galantamine treats the symptoms of mild to moderate Alzheimer's disease, like donepezil and rivastigmine. It does not slow the disease, and it is not for mild cognitive impairment.",
  "adult": [
   {
    "for": "Mild to moderate Alzheimer's disease",
@@ -27,52 +27,52 @@
   "CrCl under 9 mL/min: do not use"
  ],
  "hepatic": [
-  "Moderate impairment: maximum 16 mg/day",
-  "Severe impairment: do not use"
+  "In moderate impairment the maximum is 16 mg a day.",
+  "Do not use it in severe impairment."
  ],
  "pregnancy": [
-  "Animal data suggest possible harm"
+  "Animal data suggest possible harm."
  ],
  "lactation": [
-  "No data; not recommended"
+  "There are no data, and it is not recommended."
  ],
- "moa": "Reversibly blocks acetylcholinesterase and boosts nicotinic receptors, strengthening cholinergic signalling.",
+ "moa": "It reversibly blocks acetylcholinesterase and boosts nicotinic receptors, which strengthens cholinergic signalling.",
  "adverse": {
   "common": [
-   "Nausea, vomiting",
-   "Loss of appetite and weight",
-   "Dizziness"
+   "Nausea and vomiting are common.",
+   "Appetite and weight may fall.",
+   "Dizziness may occur."
   ],
   "serious": [
-   "Bradycardia, heart block, syncope",
-   "Gastrointestinal bleeding",
-   "Seizures",
-   "Severe skin reactions",
-   "More deaths in mild cognitive impairment trials"
+   "Bradycardia, heart block and syncope can occur.",
+   "Gastrointestinal bleeding can occur.",
+   "Seizures can occur.",
+   "Severe skin reactions can occur.",
+   "More patients died in trials of mild cognitive impairment."
   ]
  },
  "interactions": [
-  "Beta blockers, digoxin and diltiazem: bradycardia",
-  "Suxamethonium: longer paralysis; tell the anaesthetist",
-  "Anticholinergics: oppose each other",
-  "Paroxetine, fluoxetine and ketoconazole raise the level"
+  "Beta blockers, digoxin and diltiazem add to bradycardia.",
+  "Suxamethonium paralysis lasts longer, so tell the anaesthetist.",
+  "Anticholinergics and galantamine oppose each other.",
+  "Paroxetine, fluoxetine and ketoconazole raise its level."
  ],
  "contra": [
-  "Hypersensitivity"
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Sick sinus syndrome or conduction disease",
-  "Asthma or COPD",
-  "Peptic ulcer, urinary obstruction, epilepsy"
+  "Take care in sick sinus syndrome or conduction disease.",
+  "Take care in asthma or COPD.",
+  "Take care in peptic ulcer, urinary obstruction and epilepsy."
  ],
  "admin": [
-  "Take with food and enough fluid",
-  "If stopped for more than 3 days, restart at the lowest dose"
+  "Take it with food and enough fluid.",
+  "If it has been stopped for more than 3 days, restart at the lowest dose."
  ],
  "monitor": [
-  "Pulse, fainting and falls",
-  "Weight",
-  "Benefit after 3 to 6 months; stop if there is none"
+  "Check the pulse, and ask about fainting and falls.",
+  "Check weight.",
+  "Judge the benefit after 3 to 6 months, and stop it if there is none."
  ],
  "refs": [
   "r6_galantamine"

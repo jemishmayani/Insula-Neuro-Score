@@ -1,5 +1,5 @@
 {
- "summary": "Once-daily oral disease-modifying therapy for relapsing multiple sclerosis, widely used in India. It is teratogenic and stays in the body for up to 2 years unless washed out.",
+ "summary": "Teriflunomide is a once-daily oral treatment that reduces relapses in multiple sclerosis, and it is widely used in India. It causes birth defects and stays in the body for up to 2 years unless it is washed out.",
  "adult": [
   {
    "for": "Relapsing MS",
@@ -41,68 +41,68 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No change if not on dialysis",
-  "Contraindicated in severe kidney impairment on dialysis"
+  "No change is needed if the patient is not on dialysis.",
+  "It is contraindicated in severe kidney impairment on dialysis."
  ],
  "hepatic": [
-  "No dose change is needed in mild or moderate impairment",
-  "Contraindicated in severe impairment (Child-Pugh C)"
+  "No dose change is needed in mild or moderate impairment.",
+  "It is contraindicated in severe impairment (Child-Pugh C)."
  ],
  "pregnancy": [
-  "Contraindicated; exclude pregnancy before starting and use reliable contraception",
-  "Before conception, confirm plasma level below 0.02 mg/L on 2 tests 14 days apart, or do accelerated elimination"
+  "It is contraindicated. Exclude pregnancy before starting, and use reliable contraception.",
+  "Before conception confirm a plasma level below 0.02 mg/L on 2 tests 14 days apart, or do accelerated elimination."
  ],
  "lactation": [
-  "It is contraindicated"
+  "It is contraindicated."
  ],
  "moa": "The active metabolite of leflunomide. It inhibits dihydroorotate dehydrogenase, blocking de novo pyrimidine synthesis, so rapidly dividing activated T and B cells proliferate less.",
  "adverse": {
   "common": [
-   "Liver: raised ALT",
-   "Hair thinning, mostly in the first 6 months",
-   "Gut: diarrhoea, nausea",
-   "Blood pressure rise; paraesthesia"
+   "ALT may rise.",
+   "Hair may thin, mostly in the first 6 months.",
+   "Diarrhoea and nausea are common.",
+   "Blood pressure may rise, and tingling may occur."
   ],
   "serious": [
-   "Drug-induced liver injury",
-   "Peripheral neuropathy",
-   "Interstitial lung disease",
-   "Severe skin reactions (Stevens-Johnson syndrome, TEN, DRESS)",
-   "Serious infections, including TB reactivation"
+   "The liver can be injured.",
+   "Peripheral neuropathy can occur.",
+   "Interstitial lung disease can occur.",
+   "Severe skin reactions include Stevens-Johnson syndrome, TEN and DRESS.",
+   "Serious infections can occur, and TB can reactivate."
   ]
  },
  "interactions": [
-  "Rifampicin and other strong inducers: exposure about 40% lower",
-  "Warfarin: INR falls; monitor",
-  "Rosuvastatin: halve the dose",
-  "Oral contraceptives: hormone levels rise",
-  "Leflunomide: do not combine",
-  "Colestyramine or charcoal: lower levels (unless washout is intended)"
+  "Rifampicin and other strong inducers lower its exposure by about 40%.",
+  "With warfarin the INR falls, so monitor it.",
+  "Halve the rosuvastatin dose.",
+  "It raises hormone levels from oral contraceptives.",
+  "Do not combine it with leflunomide.",
+  "Colestyramine and charcoal lower its level, so avoid them unless washout is intended."
  ],
  "contra": [
-  "Pregnancy, and women not using reliable contraception",
-  "Breastfeeding",
-  "Severe liver impairment",
-  "Severe immunodeficiency, marked cytopenias or severe active infection",
-  "Severe kidney impairment on dialysis; severe hypoproteinaemia"
+  "Do not give it in pregnancy, or to a woman who does not use reliable contraception.",
+  "Do not give it during breastfeeding.",
+  "Do not give it in severe liver impairment.",
+  "Do not give it in severe immunodeficiency, marked cytopenias or severe active infection.",
+  "Do not give it in severe kidney impairment on dialysis or in severe hypoproteinaemia."
  ],
  "cautions": [
-  "Latent TB: screen and treat first",
-  "Hypertension",
-  "Diabetes or other risk of neuropathy"
+  "Screen for latent TB and treat it first.",
+  "Take care in hypertension.",
+  "Take care in diabetes or other causes of neuropathy."
  ],
  "boxed": [
-  "US label: hepatotoxicity and embryofetal toxicity"
+  "The US label warns of toxicity to the liver, embryo and fetus."
  ],
  "admin": [
-  "Once daily at the same time",
-  "Wait about 3.5 months after stopping before another DMT, unless accelerated elimination is used"
+  "Take it once daily at the same time.",
+  "After stopping it wait about 3.5 months before another disease-modifying drug, unless accelerated elimination is used."
  ],
  "monitor": [
-  "ALT every 4 weeks for the first 6 months, then regularly",
-  "Blood pressure",
-  "Full blood count before starting and as indicated",
-  "Latent TB screening before starting"
+  "Check ALT every 4 weeks for the first 6 months, and then regularly.",
+  "Check blood pressure.",
+  "Check the full blood count before starting and as needed.",
+  "Screen for latent TB before starting."
  ],
  "refs": [
   "r3n_teriflunomide",

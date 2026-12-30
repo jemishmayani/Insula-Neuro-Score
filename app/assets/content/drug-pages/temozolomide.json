@@ -1,5 +1,5 @@
 {
- "summary": "Oral alkylating chemotherapy that crosses the blood-brain barrier. It is the standard drug given with radiotherapy and then as maintenance for glioblastoma (the Stupp protocol).",
+ "summary": "Temozolomide is an oral alkylating drug that crosses the blood-brain barrier. It is the standard drug for glioblastoma, given with radiotherapy and then as maintenance (the Stupp protocol).",
  "adult": [
   {
    "for": "Newly diagnosed glioblastoma, with radiotherapy",
@@ -41,52 +41,52 @@
  "paeds": [],
  "paeds_note": "Not licensed for children in the US; paediatric neuro-oncology protocols set the dose.",
  "renal": [
-  "No dose change for creatinine clearance above 36 mL/min; not studied in severe impairment or dialysis"
+  "No dose change is needed for creatinine clearance above 36 mL/min. It has not been studied in severe impairment or dialysis."
  ],
  "hepatic": [
-  "No change in mild to moderate impairment; use with caution in severe impairment"
+  "No change is needed in mild to moderate impairment. Use it with caution in severe impairment."
  ],
  "pregnancy": [
-  "Can harm the fetus: avoid, and use effective contraception during treatment and for months afterwards (women and men)"
+  "It can harm the fetus, so avoid it. Women and men need effective contraception during treatment and for months afterwards."
  ],
  "lactation": [
-  "Stop breastfeeding during treatment and for at least a week after the last dose"
+  "Stop breastfeeding during treatment and for at least a week after the last dose."
  ],
- "moa": "Breaks down without enzymes into MTIC, which methylates guanine in DNA. Unrepaired O6-methylguanine triggers cell death, so tumours that cannot repair it (MGMT promoter methylated) respond better.",
+ "moa": "It breaks down without enzymes into MTIC, which methylates guanine in DNA. Unrepaired O6-methylguanine triggers cell death, so tumours that cannot repair it (MGMT promoter methylated) respond better.",
  "adverse": {
   "common": [
-   "Gut: nausea, vomiting, constipation",
-   "General: fatigue, headache, alopecia",
-   "Blood: lymphopenia"
+   "Nausea, vomiting and constipation are common.",
+   "Tiredness, headache and hair loss may occur.",
+   "Lymphocytes may fall."
   ],
   "serious": [
-   "Thrombocytopenia and neutropenia",
-   "Pneumocystis pneumonia",
-   "Hepatotoxicity",
-   "Myelodysplasia and secondary leukaemia"
+   "Platelets and neutrophils can fall.",
+   "Pneumocystis pneumonia can occur.",
+   "The liver can be injured.",
+   "Myelodysplasia and secondary leukaemia can occur."
   ]
  },
  "interactions": [
-  "Valproate slightly reduces clearance",
-  "Other marrow-suppressing drugs add to toxicity",
-  "Avoid live vaccines"
+  "Valproate slightly reduces its clearance.",
+  "Other drugs that suppress the marrow add to toxicity.",
+  "Avoid live vaccines."
  ],
  "contra": [
-  "Hypersensitivity to temozolomide or dacarbazine"
+  "Do not give it after hypersensitivity to temozolomide or dacarbazine."
  ],
  "cautions": [
-  "Older patients and women have more marrow toxicity",
-  "Long steroid courses raise the infection risk"
+  "Marrow toxicity is more frequent in older patients and women.",
+  "Long steroid courses raise the risk of infection."
  ],
  "boxed": [],
  "admin": [
-  "Take on an empty stomach at the same time each day, often at bedtime",
-  "Give an antiemetic before each dose",
-  "Swallow capsules whole; do not open or chew them"
+  "Take it on an empty stomach at the same time each day, often at bedtime.",
+  "Give an antiemetic before each dose.",
+  "Swallow capsules whole, and do not open or chew them."
  ],
  "monitor": [
-  "Blood count weekly during the concurrent phase and before each cycle",
-  "Liver function before and during treatment"
+  "Check the blood count every week during the concurrent phase and before each cycle.",
+  "Check liver tests before and during treatment."
  ],
  "refs": [
   "r4_temodar",

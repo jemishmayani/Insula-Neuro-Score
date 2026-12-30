@@ -1,5 +1,5 @@
 {
- "summary": "Active only against aerobic Gram-negative bacteria, including Pseudomonas. It is the usual choice when a patient with a severe penicillin allergy needs Gram-negative cover. With ceftazidime-avibactam it treats infections that make metallo-beta-lactamase (NDM), which are common in India.",
+ "summary": "Aztreonam works only against aerobic Gram-negative bacteria, including Pseudomonas. It is the usual choice when a patient with a severe penicillin allergy needs Gram-negative cover. With ceftazidime-avibactam it treats infections that make metallo-beta-lactamase (NDM), which are common in India.",
  "adult": [
   {
    "for": "Severe or life-threatening infection, or Pseudomonas",
@@ -64,49 +64,49 @@
  "renal": [
   "CrCl 10 to 30 mL/min: a normal first dose, then half the dose",
   "CrCl under 10 mL/min or haemodialysis: a normal first dose, then a quarter of the dose",
-  "In serious infection add one eighth of the first dose after each dialysis"
+  "In serious infection add one eighth of the first dose after each dialysis."
  ],
  "hepatic": [
   "No routine dose change is needed"
  ],
  "pregnancy": [
-  "Crosses the placenta. Use only when clearly needed"
+  "It crosses the placenta, so use it only when it is clearly needed."
  ],
  "lactation": [
-  "Less than 1% of the blood level reaches milk"
+  "Less than 1% of the blood level reaches milk."
  ],
- "moa": "Binds penicillin-binding protein 3 of Gram-negative bacteria and stops the cell wall from forming. Metallo-beta-lactamases cannot break it down, but other enzymes can.",
+ "moa": "It binds penicillin-binding protein 3 of Gram-negative bacteria and stops the cell wall from forming. Metallo-beta-lactamases cannot break it down, but other enzymes can.",
  "adverse": {
   "common": [
-   "Phlebitis and pain at the injection site",
-   "Diarrhoea, nausea",
-   "Rash",
-   "Low neutrophils in children under 2 years"
+   "Phlebitis and pain at the injection site may occur.",
+   "Diarrhoea and nausea may occur.",
+   "A rash may appear.",
+   "Neutrophils may fall in children under 2 years."
   ],
   "serious": [
-   "Anaphylaxis (rare)",
-   "Clostridioides difficile colitis",
-   "Toxic epidermal necrolysis (rare)",
-   "Seizures"
+   "Anaphylaxis is rare.",
+   "Clostridioides difficile colitis can follow.",
+   "Toxic epidermal necrolysis is rare.",
+   "Seizures can occur."
   ]
  },
  "interactions": [
-  "Imipenem and cefoxitin induce enzymes that destroy it. Do not combine them",
-  "Aminoglycosides: watch the kidney function"
+  "Imipenem and cefoxitin induce enzymes that destroy it, so do not combine them.",
+  "With aminoglycosides watch the kidney function."
  ],
  "contra": [
-  "Allergy to aztreonam"
+  "Do not give it in allergy to aztreonam."
  ],
  "cautions": [
-  "Severe allergy to ceftazidime: the two share a side chain, so cross-reaction is possible"
+  "It shares a side chain with ceftazidime, so a patient with a severe allergy to ceftazidime may react to it."
  ],
  "admin": [
-  "Inject over 3 to 5 minutes, or infuse over 20 to 60 minutes",
-  "Do not mix with metronidazole"
+  "Inject it over 3 to 5 minutes, or infuse it over 20 to 60 minutes.",
+  "Do not mix it with metronidazole."
  ],
  "monitor": [
-  "Creatinine",
-  "Liver tests and blood count in long courses"
+  "Check creatinine.",
+  "Check liver tests and the blood count in long courses."
  ],
  "refs": [
   "r9_aztreonam",

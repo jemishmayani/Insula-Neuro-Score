@@ -1,5 +1,5 @@
 {
- "summary": "Plasma-derived colloid (4 to 5% and 20 to 25%) used for hypovolaemia in selected patients, large-volume paracentesis and hypoalbuminaemia with oedema. Avoid for resuscitation in traumatic brain injury (higher mortality in SAFE-TBI).",
+ "summary": "Human albumin is a colloid made from plasma. It is used for hypovolaemia in selected patients, large-volume paracentesis, and low albumin with oedema. Avoid it for resuscitation in traumatic brain injury, where mortality was higher in SAFE-TBI.",
  "adult": [
   {
    "for": "Hypovolaemia (not TBI)",
@@ -68,56 +68,56 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change; watch for fluid overload"
+  "No dose change is needed. Watch for fluid overload."
  ],
  "hepatic": [
-  "No dose change; main uses in cirrhosis follow hepatology guidance"
+  "No dose change is needed. Its main uses in cirrhosis follow hepatology guidance."
  ],
  "pregnancy": [
-  "No data; use when clearly needed"
+  "There are no data, so use it when it is clearly needed."
  ],
  "lactation": [
-  "No data; a normal plasma protein"
+  "There are no data. It is a normal plasma protein."
  ],
- "moa": "Raises plasma oncotic pressure and holds fluid in the circulation. The 20 to 25% solution draws in about 3 to 4 times its own volume from tissue fluid.",
+ "moa": "It raises plasma oncotic pressure and holds fluid in the circulation. The 20 to 25% solution draws in about 3 to 4 times its own volume from tissue fluid.",
  "adverse": {
   "common": [
-   "Fever, chills, flushing",
-   "Nausea",
-   "Urticaria"
+   "Fever, chills and flushing may occur.",
+   "Nausea may occur.",
+   "Urticaria may appear."
   ],
   "serious": [
-   "Fluid overload and pulmonary oedema",
-   "Anaphylaxis",
-   "Haemolysis if diluted with sterile water",
-   "Higher mortality when used for resuscitation in TBI"
+   "Fluid overload and pulmonary oedema can occur.",
+   "Anaphylaxis can occur.",
+   "Diluting it with sterile water causes haemolysis.",
+   "Mortality was higher when it was used for resuscitation in TBI."
   ]
  },
  "interactions": [
-  "Few drug interactions",
-  "Highly protein-bound drugs: free fraction may fall when albumin rises"
+  "It has few drug interactions.",
+  "When albumin rises, less of a highly protein-bound drug is free."
  ],
  "contra": [
-  "Hypersensitivity to albumin or its stabilisers",
-  "Severe anaemia or heart failure with normal or high blood volume"
+  "Do not give it after hypersensitivity to albumin or its stabilisers.",
+  "Do not give it in severe anaemia, or in heart failure with a normal or high blood volume."
  ],
  "cautions": [
-  "Traumatic brain injury: avoid for resuscitation",
-  "Aneurysmal SAH: American Heart Association 2023 notes dose-related cardiac complications",
-  "Heart failure, pulmonary oedema",
-  "Plasma-derived product"
+  "Avoid it for resuscitation in traumatic brain injury.",
+  "In aneurysmal SAH the American Heart Association 2023 guideline notes cardiac complications that depend on the dose.",
+  "Take care in heart failure and pulmonary oedema.",
+  "It is made from plasma, so it may transmit infection."
  ],
  "boxed": [],
  "admin": [
-  "Never dilute 20 to 25% with sterile water (fatal haemolysis); use sodium chloride 0.9% or glucose 5%",
-  "20 to 25% no faster than 1 mL/min in normovolaemic patients",
-  "Use within 4 hours of opening",
-  "India mainly stocks 20% (100 mL = 20 g) and 5%; costly, so reserve for evidence-based uses"
+  "Never dilute the 20 to 25% solution with sterile water, which causes fatal haemolysis. Use sodium chloride 0.9% or glucose 5%.",
+  "In a patient with normal blood volume give the 20 to 25% solution no faster than 1 mL/min.",
+  "Use it within 4 hours of opening.",
+  "India mainly stocks 20% (100 mL = 20 g) and 5%. It is costly, so keep it for uses with evidence."
  ],
  "monitor": [
-  "Blood pressure, heart rate and signs of fluid overload",
-  "Haemoglobin (dilution)",
-  "Serum albumin when used for hypoalbuminaemia"
+  "Check blood pressure and heart rate, and look for fluid overload.",
+  "Check haemoglobin, which falls by dilution.",
+  "Check serum albumin when you are treating a low albumin."
  ],
  "refs": [
   "el_flexbumin",

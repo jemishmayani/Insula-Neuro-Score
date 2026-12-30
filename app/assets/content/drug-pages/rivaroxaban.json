@@ -1,5 +1,5 @@
 {
- "summary": "Direct oral factor Xa inhibitor taken once daily for most indications. The 15 and 20 mg tablets must be taken with food. Licensed for AF, VTE treatment and prevention, vascular disease with aspirin, and VTE in children.",
+ "summary": "Rivaroxaban is a direct oral factor Xa inhibitor, taken once daily for most indications. The 15 and 20 mg tablets must be taken with food. It is licensed for AF, for preventing and treating VTE, for vascular disease with aspirin, and for VTE in children.",
  "adult": [
   {
    "for": "Stroke prevention in non-valvular AF",
@@ -79,61 +79,61 @@
  "paeds_note": "",
  "renal": [
   "AF: 15 mg once daily at CrCl 50 mL/min or less",
-  "VTE treatment and prophylaxis: avoid at CrCl below 15 mL/min; caution at 15 to 29",
+  "For VTE treatment and prevention avoid it when CrCl is below 15 mL/min, and use caution at 15 to 29.",
   "Children 1 year and over: avoid if eGFR is below 50 mL/min/1.73 m2"
  ],
  "hepatic": [
-  "Avoid in Child-Pugh B or C or any liver disease with coagulopathy"
+  "Avoid it in Child-Pugh B or C, and in any liver disease with coagulopathy."
  ],
  "pregnancy": [
-  "Crosses the placenta; avoid and use LMWH"
+  "It crosses the placenta, so avoid it and use LMWH."
  ],
  "lactation": [
-  "Present in breast milk; generally avoided"
+  "It is present in breast milk and is generally avoided."
  ],
- "moa": "Directly blocks free and clot-bound factor Xa, reducing thrombin generation.",
+ "moa": "It directly blocks free and clot-bound factor Xa, which reduces thrombin generation.",
  "adverse": {
   "common": [
-   "Bleeding: nose, gums, bruising, heavy periods",
-   "Back or abdominal pain, dizziness",
-   "Children: cough, vomiting, gastroenteritis"
+   "The nose and gums may bleed, bruises appear and periods may be heavy.",
+   "Back or abdominal pain and dizziness may occur.",
+   "Children may have cough, vomiting and gastroenteritis."
   ],
   "serious": [
-   "Major bleeding, including intracranial",
-   "Spinal or epidural haematoma with neuraxial procedures (boxed)",
-   "Thrombosis after early stopping (boxed)",
-   "Liver injury (rare)"
+   "Major bleeding can occur, including inside the skull.",
+   "Neuraxial procedures can cause a spinal or epidural haematoma.",
+   "Stopping early can lead to thrombosis.",
+   "Liver injury is rare."
   ]
  },
  "interactions": [
-  "Combined strong CYP3A4 and P-gp inhibitors (ketoconazole, ritonavir): avoid",
-  "Combined inducers (rifampicin, carbamazepine, phenytoin, phenobarbital): avoid",
-  "Antiplatelets, NSAIDs, SSRIs: more bleeding",
-  "Dialysis does not remove it"
+  "Avoid combined strong CYP3A4 and P-gp inhibitors (ketoconazole and ritonavir).",
+  "Avoid combined inducers (rifampicin, carbamazepine, phenytoin and phenobarbital).",
+  "Antiplatelets, NSAIDs and SSRIs add to bleeding.",
+  "Dialysis does not remove it."
  ],
  "contra": [
-  "Active pathological bleeding",
-  "Severe hypersensitivity to rivaroxaban"
+  "Do not give it during active pathological bleeding.",
+  "Do not give it after severe hypersensitivity to rivaroxaban."
  ],
  "cautions": [
-  "Mechanical valves: not recommended",
-  "Triple-positive antiphospholipid syndrome: avoid",
-  "Neuraxial catheters: remove at least 2 half-lives after the last dose; next dose 6 hours after removal"
+  "It is not recommended with a mechanical valve.",
+  "Avoid it in triple-positive antiphospholipid syndrome.",
+  "Remove a neuraxial catheter at least 2 half-lives after the last dose, and give the next dose 6 hours after removal."
  ],
  "boxed": [
-  "Stopping early raises the risk of thrombotic events",
-  "Spinal or epidural haematoma with neuraxial anaesthesia or spinal puncture"
+  "Stopping it early raises the risk of thrombotic events.",
+  "A spinal or epidural haematoma can follow neuraxial anaesthesia or spinal puncture."
  ],
  "admin": [
-  "15 and 20 mg with food; 2.5 and 10 mg with or without food",
-  "Tablets may be crushed into water or applesauce, or given via nasogastric tube followed by feed",
-  "Before surgery: stop at least 24 hours before; neurosurgery usually needs longer",
-  "Reversal: andexanet alfa where available, or 4-factor PCC 50 units/kg (Neurocritical Care Society 2016)"
+  "Take the 15 and 20 mg tablets with food. The 2.5 and 10 mg tablets can be taken with or without food.",
+  "Tablets may be crushed into water or applesauce, or given by nasogastric tube and followed by feed.",
+  "Stop it at least 24 hours before surgery. Neurosurgery usually needs longer.",
+  "Reverse it with andexanet alfa where available, or 4-factor PCC 50 units/kg (Neurocritical Care Society 2016)."
  ],
  "monitor": [
-  "Creatinine clearance at start and periodically",
-  "Liver function if symptoms",
-  "Rivaroxaban-calibrated anti-Xa if urgent surgery or thrombolysis is considered"
+  "Check creatinine clearance at the start and from time to time.",
+  "Check liver function if symptoms appear.",
+  "Measure anti-Xa calibrated for rivaroxaban if urgent surgery or thrombolysis is considered."
  ],
  "refs": [
   "r3a_xarelto",

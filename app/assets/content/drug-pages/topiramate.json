@@ -1,5 +1,5 @@
 {
- "summary": "Broad-spectrum antiseizure medicine and migraine preventive that also weakly inhibits carbonic anhydrase. Cognitive slowing, acidosis, stones, angle-closure glaucoma and fetal risk limit its use.",
+ "summary": "Topiramate is a broad-spectrum antiseizure medicine that also prevents migraine and weakly inhibits carbonic anhydrase. Its use is limited by slowed thinking, acidosis, kidney stones, angle-closure glaucoma and harm to the fetus.",
  "adult": [
   {
    "for": "Epilepsy, monotherapy",
@@ -77,65 +77,65 @@
  "paeds_note": "",
  "renal": [
   "CrCl below 70 mL/min/1.73 m2: use half the usual dose",
-  "Haemodialysis removes it fast: a supplementary dose may be needed"
+  "Haemodialysis removes it fast, so a supplementary dose may be needed."
  ],
  "hepatic": [
-  "Clearance falls; use with caution"
+  "Clearance falls, so use it with caution."
  ],
  "pregnancy": [
-  "Oral clefts, small-for-gestational-age babies and a possible 2 to 3 times higher risk of neurodevelopmental disorders",
-  "UK 2024: pregnancy prevention programme; not for migraine prevention in pregnancy or in women not using effective contraception"
+  "It is linked to oral clefts, babies who are small for gestational age and a possible 2 to 3 times higher risk of neurodevelopmental disorders.",
+  "Since 2024 the UK has a pregnancy prevention programme for it. It must not be used to prevent migraine in pregnancy, or in women who are not using effective contraception."
  ],
  "lactation": [
-  "Passes into milk in moderate amounts; watch the infant for diarrhoea, drowsiness and poor weight gain"
+  "It passes into milk in moderate amounts. Watch the infant for diarrhoea, drowsiness and poor weight gain."
  ],
- "moa": "Blocks sodium channels, enhances GABA-A activity, blocks AMPA and kainate glutamate receptors and weakly inhibits carbonic anhydrase. Mostly excreted unchanged in urine.",
+ "moa": "It blocks sodium channels, enhances GABA-A activity, blocks AMPA and kainate glutamate receptors and weakly inhibits carbonic anhydrase. Most of it is excreted unchanged in urine.",
  "adverse": {
   "common": [
-   "Neurological: cognitive slowing, word-finding difficulty, poor concentration",
-   "Sensory: paraesthesia",
-   "Metabolic: weight loss and poor appetite",
-   "Psychiatric: low mood, irritability",
-   "Taste change for fizzy drinks"
+   "Thinking slows, words are hard to find and concentration is poor.",
+   "Tingling is common.",
+   "Appetite and weight fall.",
+   "Mood may be low or irritable.",
+   "Fizzy drinks taste different."
   ],
   "serious": [
-   "Eye: acute myopia and secondary angle-closure glaucoma, usually in the first month",
-   "Metabolic acidosis",
-   "Kidney stones",
-   "Reduced sweating and hyperthermia, mainly in children",
-   "Hyperammonaemia, especially with valproate",
-   "Fetal harm"
+   "Acute myopia with secondary angle-closure glaucoma can occur, usually in the first month.",
+   "Metabolic acidosis can develop.",
+   "Kidney stones can form.",
+   "Reduced sweating can cause hyperthermia, mainly in children.",
+   "Ammonia can rise, especially with valproate.",
+   "It harms the fetus."
   ]
  },
  "interactions": [
-  "Valproate: hyperammonaemic encephalopathy and hypothermia",
-  "Hormonal contraceptives: less effective, especially above 200 mg/day",
-  "Acetazolamide, zonisamide and the ketogenic diet: more acidosis and stones",
-  "Phenytoin and carbamazepine lower topiramate levels",
-  "Lithium and metformin: monitor at higher doses"
+  "With valproate it can cause hyperammonaemic encephalopathy and hypothermia.",
+  "Hormonal contraceptives are less effective, especially above 200 mg/day.",
+  "Acetazolamide, zonisamide and the ketogenic diet add to acidosis and stones.",
+  "Phenytoin and carbamazepine lower its level.",
+  "Monitor lithium and metformin when topiramate is given at higher doses."
  ],
  "contra": [
-  "Known hypersensitivity",
-  "UK: pregnancy for migraine prevention; women who could become pregnant outside the prevention programme"
+  "Do not give it to a patient with known hypersensitivity to it.",
+  "In the UK it is contraindicated for migraine prevention in pregnancy, and in women who could become pregnant and are outside the prevention programme."
  ],
  "cautions": [
-  "Kidney stones, metabolic acidosis or angle-closure glaucoma",
-  "Depression",
-  "Children in hot weather: keep hydrated"
+  "Take care in a patient who has had kidney stones, metabolic acidosis or angle-closure glaucoma.",
+  "Take care in depression.",
+  "Keep children well hydrated in hot weather."
  ],
  "boxed": [],
  "admin": [
-  "Oral twice daily; swallow tablets whole, or open sprinkle capsules onto soft food",
-  "Titrate slowly to limit cognitive effects",
-  "Encourage good fluid intake",
-  "Withdraw gradually"
+  "Give it by mouth twice daily. Swallow tablets whole, or open sprinkle capsules onto soft food.",
+  "Raise the dose slowly to limit the effect on thinking.",
+  "Encourage a good fluid intake.",
+  "Withdraw it gradually."
  ],
  "monitor": [
-  "Serum bicarbonate at baseline and periodically",
-  "Cognition and mood",
-  "Weight and growth in children",
-  "Sudden eye pain or blurred vision: stop and refer urgently",
-  "Pregnancy status"
+  "Check serum bicarbonate at baseline and from time to time.",
+  "Ask about thinking and mood.",
+  "Follow weight and growth in children.",
+  "If the eye becomes painful or vision blurs suddenly, stop it and refer urgently.",
+  "Check whether the patient could be pregnant."
  ],
  "refs": [
   "sa_topamax_pi",

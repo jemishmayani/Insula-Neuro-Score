@@ -1,5 +1,5 @@
 {
- "summary": "Peripheral COMT inhibitor taken with every levodopa dose to prolong its effect in Parkinson's disease with end-of-dose wearing off.",
+ "summary": "Entacapone is a COMT inhibitor that acts outside the brain. It is taken with every levodopa dose to prolong its effect in Parkinson's disease when each dose wears off too soon.",
  "adult": [
   {
    "for": "Parkinson's disease with end-of-dose fluctuations",
@@ -24,60 +24,60 @@
  "paeds": [],
  "paeds_note": "No paediatric indication.",
  "renal": [
-  "No dose change; a longer dosing interval may be needed on dialysis"
+  "No dose change is needed. On dialysis a longer interval between doses may be needed."
  ],
  "hepatic": [
-  "Contraindicated in hepatic impairment"
+  "It is contraindicated in hepatic impairment."
  ],
  "pregnancy": [
-  "Not recommended; no adequate human data"
+  "It is not recommended, because there are no adequate human data."
  ],
  "lactation": [
-  "Passes into milk in animals; avoid breastfeeding"
+  "It passes into milk in animals, so avoid breastfeeding."
  ],
- "moa": "Reversibly inhibits catechol-O-methyltransferase in the gut and periphery, cutting conversion of levodopa to 3-O-methyldopa. More levodopa reaches the brain for longer, smoothing its effect.",
+ "moa": "It reversibly inhibits catechol-O-methyltransferase in the gut and other tissues, so less levodopa becomes 3-O-methyldopa. More levodopa reaches the brain for longer, and its effect is smoother.",
  "adverse": {
   "common": [
-   "Motor: dyskinesia",
-   "Gut: nausea, diarrhoea, abdominal pain",
-   "Urine: harmless reddish-brown discolouration",
-   "Sleep: insomnia, somnolence"
+   "Dyskinesia is common.",
+   "Nausea, diarrhoea and abdominal pain may occur.",
+   "Urine may turn reddish-brown, which is harmless.",
+   "Poor sleep or sleepiness may occur."
   ],
   "serious": [
-   "Severe persistent diarrhoea and colitis",
-   "Hallucinations and confusion",
-   "Neuroleptic malignant syndrome or rhabdomyolysis after abrupt withdrawal",
-   "Hepatitis",
-   "Impulse control disorders"
+   "Severe persistent diarrhoea and colitis can occur.",
+   "Hallucinations and confusion can occur.",
+   "Stopping it suddenly can cause neuroleptic malignant syndrome or rhabdomyolysis.",
+   "Hepatitis can occur.",
+   "Impulse control disorders can occur."
   ]
  },
  "interactions": [
-  "Non-selective MAO inhibitors: contraindicated",
-  "Selegiline above 10 mg/day: avoid",
-  "Adrenaline, noradrenaline, dopamine, isoprenaline, apomorphine: effects may be enhanced",
-  "Iron: separate by at least 2 to 3 hours",
-  "Warfarin: monitor INR"
+  "Non-selective MAO inhibitors are contraindicated with it.",
+  "Avoid selegiline above 10 mg a day.",
+  "It may strengthen adrenaline, noradrenaline, dopamine, isoprenaline and apomorphine.",
+  "Separate it from iron by at least 2 to 3 hours.",
+  "With warfarin check the INR."
  ],
  "contra": [
-  "Hepatic impairment",
-  "Phaeochromocytoma",
-  "Non-selective MAO inhibitors",
-  "Previous neuroleptic malignant syndrome or non-traumatic rhabdomyolysis",
-  "Hypersensitivity"
+  "Do not give it in hepatic impairment.",
+  "Do not give it in phaeochromocytoma.",
+  "Do not give it with a non-selective MAO inhibitor.",
+  "Do not give it after neuroleptic malignant syndrome or rhabdomyolysis that was not due to injury.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Ischaemic heart disease",
-  "Anorexia, weight loss or ongoing diarrhoea"
+  "Take care in ischaemic heart disease.",
+  "Take care with poor appetite, weight loss or ongoing diarrhoea."
  ],
  "boxed": [],
  "admin": [
-  "Take at the same time as each levodopa dose, with or without food",
-  "Taper rather than stop abruptly"
+  "Take it at the same time as each levodopa dose, with or without food.",
+  "Taper it rather than stopping suddenly."
  ],
  "monitor": [
-  "Dyskinesia and levodopa dose",
-  "Weight and bowel habit",
-  "Liver function if weight loss or anorexia"
+  "Watch for dyskinesia and adjust the levodopa dose.",
+  "Follow weight and bowel habit.",
+  "Check liver tests if the patient loses weight or appetite."
  ],
  "refs": [
   "r3n_entacapone",

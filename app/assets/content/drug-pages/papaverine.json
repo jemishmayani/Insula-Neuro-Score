@@ -1,5 +1,5 @@
 {
- "summary": "Direct smooth muscle relaxant. Neurosurgeons apply it topically to cerebral arteries in spasm during surgery; intra-arterial use for vasospasm after SAH has largely given way to calcium channel blockers.",
+ "summary": "Papaverine relaxes smooth muscle directly. Neurosurgeons apply it to cerebral arteries in spasm during surgery. Intra-arterial use for vasospasm after SAH has largely given way to calcium channel blockers.",
  "adult": [
   {
    "for": "Arterial spasm (label)",
@@ -43,46 +43,46 @@
   "There is no specific guidance"
  ],
  "hepatic": [
-  "Use with caution; can cause hepatic hypersensitivity"
+  "It can cause hypersensitivity in the liver, so use it with caution."
  ],
  "pregnancy": [
-  "Safety has not been established"
+  "Its safety has not been established."
  ],
  "lactation": [
   "There are no data, so avoid it unless it is needed"
  ],
- "moa": "Inhibits phosphodiesterase in smooth muscle, raising cyclic AMP and GMP, so arteries dilate directly. The effect lasts only hours.",
+ "moa": "It inhibits phosphodiesterase in smooth muscle, which raises cyclic AMP and GMP, so arteries dilate directly. The effect lasts only hours.",
  "adverse": {
   "common": [
-   "Flushing, sweating, nausea",
-   "Hypotension"
+   "Flushing, sweating and nausea may occur.",
+   "Blood pressure may fall."
   ],
   "serious": [
-   "Arrhythmia with rapid IV injection",
-   "Hepatic hypersensitivity with jaundice",
-   "After intra-arterial use: raised ICP, seizures, mydriasis, visual loss, brainstem depression"
+   "A rapid IV injection can cause arrhythmia.",
+   "Hypersensitivity in the liver can cause jaundice.",
+   "Intra-arterial use can raise ICP and cause seizures, mydriasis, visual loss and brainstem depression."
   ]
  },
  "interactions": [
-  "Levodopa: effect may be reduced",
-  "Antihypertensives: more hypotension"
+  "It may reduce the effect of levodopa.",
+  "Antihypertensives add to hypotension."
  ],
  "contra": [
-  "Complete AV block (IV use)",
-  "Hypersensitivity"
+  "Do not give it IV in complete AV block.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Glaucoma",
-  "Recent myocardial infarction or conduction disease"
+  "Take care in glaucoma.",
+  "Take care after a recent myocardial infarction and in conduction disease."
  ],
  "boxed": [],
  "admin": [
-  "Do not mix with lactated Ringer's (precipitates)",
-  "Inject IV slowly"
+  "Do not mix it with lactated Ringer's, because it precipitates.",
+  "Inject it IV slowly."
  ],
  "monitor": [
-  "Blood pressure and ECG",
-  "ICP and neurological state during intra-arterial use"
+  "Monitor blood pressure and ECG.",
+  "Monitor ICP and neurological state during intra-arterial use."
  ],
  "refs": [
   "r4_papaverine",

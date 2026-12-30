@@ -1,5 +1,5 @@
 {
- "summary": "Reserve antibiotic for carbapenem-resistant Klebsiella (KPC and OXA-48 types) and resistant Pseudomonas. It fails against NDM enzymes, common in India, unless aztreonam is added. Use with microbiology advice.",
+ "summary": "Ceftazidime-avibactam is a reserve antibiotic for carbapenem-resistant Klebsiella (KPC and OXA-48 types) and resistant Pseudomonas. It fails against NDM enzymes, which are common in India, unless aztreonam is added. Use it with microbiology advice.",
  "adult": [
   {
    "for": "Abdominal (with metronidazole), urinary or hospital-acquired chest infection",
@@ -43,42 +43,42 @@
   "CrCl 6 to 15 mL/min: 0.94 g every 24 hours"
  ],
  "hepatic": [
-  "No change"
+  "No change is needed."
  ],
  "pregnancy": [
-  "Limited data; use if needed"
+  "Data are limited, so use it if needed."
  ],
  "lactation": [
-  "Ceftazidime passes in small amounts"
+  "Small amounts of ceftazidime pass into milk."
  ],
  "moa": "Ceftazidime blocks cell-wall synthesis. Avibactam blocks class A, class C and some class D beta-lactamases, but not metallo-enzymes such as NDM.",
  "adverse": {
   "common": [
-   "Diarrhoea, nausea, vomiting",
-   "Positive Coombs test"
+   "Diarrhoea, nausea and vomiting may occur.",
+   "The Coombs test may be positive."
   ],
   "serious": [
-   "Encephalopathy, jerks and seizures if not reduced in kidney failure",
-   "Anaphylaxis",
-   "C. difficile colitis"
+   "If the dose is not reduced in kidney failure, encephalopathy, jerks and seizures can occur.",
+   "Anaphylaxis can occur.",
+   "C. difficile colitis can follow."
   ]
  },
  "interactions": [
-  "Probenecid: avoid",
-  "Can give false urine glucose readings with copper tests"
+  "Avoid probenecid.",
+  "Copper tests can give falsely high urine glucose readings."
  ],
  "contra": [
-  "Serious cephalosporin allergy"
+  "Do not give it in serious cephalosporin allergy."
  ],
  "cautions": [
-  "Changing kidney function: check daily and re-dose"
+  "When kidney function is changing, check it every day and adjust the dose."
  ],
  "admin": [
-  "Always over 2 hours"
+  "Always give it over 2 hours."
  ],
  "monitor": [
-  "Creatinine daily while unstable",
-  "Sensitivity report, including enzyme type"
+  "Check creatinine every day while the patient is unstable.",
+  "Check the sensitivity report, including the enzyme type."
  ],
  "refs": [
   "r8_avycaz"

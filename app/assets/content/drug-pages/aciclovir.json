@@ -77,12 +77,12 @@
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Registry data show no rise in birth defects; give when indicated, as HSE is life-threatening"
+  "Registry data show no rise in birth defects. Give it when it is indicated, because herpes simplex encephalitis is life-threatening."
  ],
  "lactation": [
-  "Passes into milk at low infant doses; generally compatible"
+  "It passes into milk at low doses for the infant and is generally compatible with breastfeeding."
  ],
- "moa": "Phosphorylated by viral thymidine kinase, then by host enzymes, to aciclovir triphosphate. This blocks viral DNA polymerase and ends the DNA chain, so it acts mainly in infected cells.",
+ "moa": "Viral thymidine kinase and then host enzymes phosphorylate it to aciclovir triphosphate, which blocks viral DNA polymerase and ends the DNA chain. It therefore acts mainly in infected cells.",
  "adverse": {
   "common": [
    "Nausea, vomiting and rash may occur.",

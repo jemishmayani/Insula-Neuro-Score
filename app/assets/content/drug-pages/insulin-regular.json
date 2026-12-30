@@ -1,5 +1,5 @@
 {
- "summary": "Short-acting human insulin given IV by infusion in ICU hyperglycaemia and DKA, SC before meals, and IV with glucose for hyperkalaemia. In the neuro ICU, aim for 140 to 180 mg/dL and avoid hypoglycaemia.",
+ "summary": "Regular insulin is short-acting human insulin. It is infused IV for high glucose in the ICU and for DKA, given SC before meals, and given IV with glucose for hyperkalaemia. In the neuro ICU aim for 140 to 180 mg/dL and avoid hypoglycaemia.",
  "adult": [
   {
    "for": "ICU hyperglycaemia (including stroke, TBI, SAH)",
@@ -69,58 +69,58 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Less insulin is cleared; lower doses and closer glucose checks"
+  "Less insulin is cleared, so use lower doses and check glucose more often."
  ],
  "hepatic": [
-  "Less gluconeogenesis and insulin clearance; higher hypoglycaemia risk"
+  "The liver makes less glucose and clears less insulin, so hypoglycaemia is more likely."
  ],
  "pregnancy": [
-  "Insulin is the preferred glucose-lowering treatment in pregnancy"
+  "Insulin is the preferred glucose-lowering treatment in pregnancy."
  ],
  "lactation": [
-  "Compatible; needs often fall after delivery"
+  "It is compatible with breastfeeding. The dose needed often falls after delivery."
  ],
- "moa": "Binds insulin receptors to move glucose and potassium into cells, stop hepatic glucose output and suppress lipolysis and ketone formation.",
+ "moa": "It binds insulin receptors, which moves glucose and potassium into cells, stops the liver releasing glucose, and suppresses lipolysis and ketone formation.",
  "adverse": {
   "common": [
-   "Metabolic: hypoglycaemia, hypokalaemia",
-   "Local: lipodystrophy and site reactions with SC use",
-   "Weight gain, oedema"
+   "Glucose and potassium may fall too low.",
+   "SC use can cause lipodystrophy and reactions at the site.",
+   "Weight gain and oedema may occur."
   ],
   "serious": [
-   "Severe hypoglycaemia with seizures, coma or brain injury",
-   "Severe hypokalaemia with arrhythmia during IV therapy",
-   "Anaphylaxis (rare)",
-   "Cerebral oedema in children with DKA (linked to fluids and treatment)"
+   "Severe hypoglycaemia can cause seizures, coma or brain injury.",
+   "During IV therapy severe hypokalaemia can cause arrhythmia.",
+   "Anaphylaxis is rare.",
+   "Children with DKA can develop cerebral oedema, which is linked to fluids and treatment."
   ]
  },
  "interactions": [
-  "Corticosteroids, adrenaline, thiazides: raise glucose",
-  "Beta blockers: mask hypoglycaemia",
-  "Sulfonylureas, alcohol, quinolones: more hypoglycaemia",
-  "Dextrose-containing feeds: stopping feeds on an infusion causes hypoglycaemia"
+  "Corticosteroids, adrenaline and thiazides raise glucose.",
+  "Beta blockers mask hypoglycaemia.",
+  "Sulfonylureas, alcohol and quinolones add to hypoglycaemia.",
+  "If feeds or dextrose stop while the infusion runs, glucose falls."
  ],
  "contra": [
-  "Hypoglycaemia",
-  "Hypersensitivity to the product"
+  "Do not give it in hypoglycaemia.",
+  "Do not give it after hypersensitivity to the product."
  ],
  "cautions": [
-  "Kidney or liver impairment",
-  "Enteral or parenteral feeds interrupted",
-  "Brain-injured patients tolerate hypoglycaemia poorly"
+  "Take care in kidney or liver impairment.",
+  "Take care when enteral or parenteral feeds are interrupted.",
+  "Brain-injured patients tolerate hypoglycaemia poorly."
  ],
  "boxed": [],
  "admin": [
-  "Prescribe in units, never mL; write units in full",
-  "India sells U-40 and U-100 vials: match the syringe to the strength",
-  "Prime IV tubing with the infusion to saturate binding",
-  "SC 30 minutes before meals"
+  "Prescribe it in units, never in mL, and write the word units in full.",
+  "India sells U-40 and U-100 vials, so match the syringe to the strength.",
+  "Prime the IV tubing with the infusion, because insulin binds to it.",
+  "Give SC doses 30 minutes before meals."
  ],
  "monitor": [
-  "Capillary glucose hourly on IV infusion, every 2 hours when stable",
-  "Potassium every 2 to 4 hours in DKA and on infusion",
-  "Ketones and venous gas in DKA",
-  "Feeds and steroid timing"
+  "On an IV infusion check capillary glucose every hour, and every 2 hours when stable.",
+  "In DKA and on an infusion check potassium every 2 to 4 hours.",
+  "In DKA check ketones and venous gas.",
+  "Note the timing of feeds and steroids."
  ],
  "refs": [
   "el_humulin",

@@ -1,5 +1,5 @@
 {
- "summary": "MAO-B inhibitor used with levodopa in Parkinson's disease when the response is wearing off. A higher-dose skin patch is licensed for depression in the US.",
+ "summary": "Selegiline is an MAO-B inhibitor given with levodopa in Parkinson's disease when the response is wearing off. In the US a higher-dose skin patch is licensed for depression.",
  "adult": [
   {
    "for": "Parkinson's disease, with levodopa",
@@ -34,52 +34,52 @@
  ],
  "paeds_note": "Not for children under 12; not established in Parkinson's disease in children.",
  "renal": [
-  "Disintegrating tablet: no change in mild or moderate impairment; avoid in severe impairment"
+  "For the disintegrating tablet no change is needed in mild or moderate impairment. Avoid it in severe impairment."
  ],
  "hepatic": [
-  "Disintegrating tablet: 1.25 mg/day in mild or moderate impairment; avoid in severe impairment"
+  "For the disintegrating tablet give 1.25 mg/day in mild or moderate impairment. Avoid it in severe impairment."
  ],
  "pregnancy": [
-  "Too little human data; avoid unless clearly needed"
+  "There are too few human data, so avoid it unless it is clearly needed."
  ],
  "lactation": [
-  "Not recommended"
+  "It is not recommended."
  ],
- "moa": "Irreversibly blocks monoamine oxidase B, slowing the breakdown of dopamine in the brain.",
+ "moa": "It irreversibly blocks monoamine oxidase B, which slows the breakdown of dopamine in the brain.",
  "adverse": {
   "common": [
-   "Nausea, dry mouth",
-   "Insomnia (hence no evening dose)",
-   "Dizziness, postural hypotension",
-   "More dyskinesia with levodopa"
+   "Nausea and dry mouth may occur.",
+   "Sleep may be poor, so do not give an evening dose.",
+   "Dizziness may occur, and blood pressure may fall on standing.",
+   "Dyskinesia from levodopa may increase."
   ],
   "serious": [
-   "Serotonin syndrome with interacting drugs",
-   "Hypertensive crisis above the recommended dose or, rarely, with tyramine-rich food",
-   "Hallucinations, impulse control disorders"
+   "Interacting drugs can cause serotonin syndrome.",
+   "A hypertensive crisis can occur above the recommended dose or, rarely, with food rich in tyramine.",
+   "Hallucinations and impulse control disorders can occur."
   ]
  },
  "interactions": [
-  "Pethidine: contraindicated (rigidity, agitation, hyperthermia, death); also avoid tramadol, methadone and dextromethorphan",
-  "SSRIs, SNRIs and tricyclics: serotonin syndrome",
-  "Ephedrine and other indirect sympathomimetics: severe hypertension; use small doses of direct agents such as phenylephrine instead"
+  "Pethidine is contraindicated, because it can cause rigidity, agitation, hyperthermia and death. Also avoid tramadol, methadone and dextromethorphan.",
+  "SSRIs, SNRIs and tricyclics can cause serotonin syndrome with it.",
+  "Ephedrine and other indirect sympathomimetics can cause severe hypertension. Use small doses of a direct drug such as phenylephrine instead."
  ],
  "contra": [
-  "Use with pethidine, and by extension other serotonergic opioids",
-  "Hypersensitivity",
-  "Phaeochromocytoma (patch and some labels)"
+  "Do not give it with pethidine and, by extension, other serotonergic opioids.",
+  "Do not give it to a patient with hypersensitivity to it.",
+  "Do not give it in phaeochromocytoma (patch and some labels)."
  ],
  "cautions": [
-  "Tell the anaesthetist before any surgery",
-  "Psychosis or dementia"
+  "Tell the anaesthetist before any surgery.",
+  "Take care in psychosis or dementia."
  ],
  "admin": [
-  "Give the second dose no later than lunch",
-  "Levodopa may need reducing by 10 to 30% after 2 to 3 days"
+  "Give the second dose no later than lunch.",
+  "After 2 to 3 days levodopa may need reducing by 10 to 30%."
  ],
  "monitor": [
-  "Blood pressure, lying and standing",
-  "Dyskinesia, hallucinations, sleep"
+  "Check blood pressure lying and standing.",
+  "Watch for dyskinesia, hallucinations and poor sleep."
  ],
  "refs": [
   "r5_selegiline"

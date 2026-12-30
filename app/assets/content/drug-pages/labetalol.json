@@ -83,21 +83,21 @@
  ],
  "paeds_note": "Not licensed for children; doses are from the American Academy of Pediatrics 2017 guideline.",
  "renal": [
-  "No dose change; half-life is not altered and dialysis removes under 1%",
-  "Transient rises in urea and creatinine can occur"
+  "No dose change is needed. The half-life does not change, and dialysis removes under 1%.",
+  "Urea and creatinine can rise for a short time."
  ],
  "hepatic": [
-  "Use with caution; metabolism is reduced",
-  "Rare severe hepatocellular injury: stop if jaundice or raised transaminases appear"
+  "Metabolism is reduced, so use it with caution.",
+  "Severe liver cell injury is rare. Stop it if jaundice or raised transaminases appear."
  ],
  "pregnancy": [
-  "First-line agent for severe hypertension in pregnancy",
-  "Neonates may have bradycardia, hypotension, hypoglycaemia and breathing depression; observe after birth"
+  "It is a first-line drug for severe hypertension in pregnancy.",
+  "The newborn may have bradycardia, hypotension, hypoglycaemia and depressed breathing, so observe the baby after birth."
  ],
  "lactation": [
-  "Very small amounts enter milk; compatible with breastfeeding"
+  "Very small amounts enter milk, so it is compatible with breastfeeding."
  ],
- "moa": "Blocks alpha-1 receptors (vasodilatation) and beta-1 and beta-2 receptors (no reflex tachycardia). The beta to alpha ratio is about 7 to 1 IV. Cerebral blood flow and ICP are little affected.",
+ "moa": "It blocks alpha-1 receptors, which dilates vessels, and beta-1 and beta-2 receptors, which prevents a reflex tachycardia. IV, the ratio of beta to alpha effect is about 7 to 1. It hardly affects cerebral blood flow and ICP.",
  "adverse": {
   "common": [
    "Blood pressure falls on standing, very often after an IV dose, and causes dizziness.",

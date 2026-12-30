@@ -70,18 +70,18 @@
   "CrCl 26 to 50 mL/min: full dose every 12 hours",
   "CrCl 10 to 25 mL/min: half dose every 12 hours",
   "CrCl under 10 mL/min: half dose every 24 hours",
-  "Dialysis data are limited; give the dose after haemodialysis"
+  "Data on dialysis are limited. Give the dose after haemodialysis."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Human data insufficient; no malformations in animals; use when clearly needed"
+  "Human data are insufficient, and it caused no malformations in animals. Use it when it is clearly needed."
  ],
  "lactation": [
-  "Passes into milk; weigh benefit; watch the infant for diarrhoea"
+  "It passes into milk. Weigh the benefit, and watch the infant for diarrhoea."
  ],
- "moa": "Cell-wall synthesis inhibitor stable to most ESBLs and AmpC enzymes. Covers Pseudomonas, Acinetobacter (variable), Enterobacterales and anaerobes; not MRSA, Enterococcus faecium or carbapenemase producers.",
+ "moa": "It inhibits cell-wall synthesis and resists most ESBLs and AmpC enzymes. It covers Pseudomonas, Enterobacterales, anaerobes and some Acinetobacter. It does not cover MRSA, Enterococcus faecium or bacteria that make carbapenemase.",
  "adverse": {
   "common": [
    "Diarrhoea, nausea, rash and itching may occur.",

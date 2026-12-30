@@ -1,5 +1,5 @@
 {
- "summary": "Ultra-short-acting opioid broken down by blood and tissue esterases, so its effect ends within minutes whatever the duration. Ideal for neuroanaesthesia when a fast neurological assessment is needed.",
+ "summary": "Remifentanil is an ultra-short-acting opioid that esterases in blood and tissue break down, so its effect ends within minutes however long the infusion has run. This makes it ideal for neuroanaesthesia when the patient must be examined soon after waking.",
  "adult": [
   {
    "for": "Induction of anaesthesia",
@@ -55,59 +55,59 @@
  ],
  "paeds_note": "UK SmPCs restrict use in young infants; follow local paediatric anaesthetic guidance.",
  "renal": [
-  "No dose change: esterase metabolism; the acid metabolite has negligible activity"
+  "No dose change is needed. Esterases break it down, and its acid metabolite has negligible activity."
  ],
  "hepatic": [
-  "No dose change; patients with severe liver disease may be more sensitive to respiratory depression"
+  "No dose change is needed, but patients with severe liver disease may be more sensitive to respiratory depression."
  ],
  "pregnancy": [
-  "Crosses the placenta; used in labour PCA in some units with one-to-one monitoring"
+  "It crosses the placenta. Some units use it for patient-controlled analgesia in labour with one-to-one monitoring."
  ],
  "lactation": [
-  "Unknown passage into milk, but very short half-life; breastfeeding can resume after recovery"
+  "It is not known whether it passes into milk, but its half-life is very short. Breastfeeding can resume after recovery."
  ],
- "moa": "Selective mu-opioid agonist with an ester link hydrolysed by non-specific esterases. Context-sensitive half-time stays about 3 to 4 minutes regardless of infusion length.",
+ "moa": "It is a selective mu-opioid agonist with an ester link that non-specific esterases hydrolyse. Its context-sensitive half-time stays at about 3 to 4 minutes whatever the length of the infusion.",
  "adverse": {
   "common": [
-   "Cardiovascular: bradycardia, hypotension",
-   "Gastrointestinal: nausea and vomiting",
-   "Shivering on emergence"
+   "Bradycardia and hypotension are common.",
+   "Nausea and vomiting may occur.",
+   "Patients may shiver on waking."
   ],
   "serious": [
-   "Respiratory depression and apnoea",
-   "Muscle rigidity with boluses",
-   "Rebound pain and opioid-induced hyperalgesia without transition analgesia",
-   "Acute tolerance with high-dose infusions"
+   "Respiratory depression and apnoea can occur.",
+   "A bolus can cause muscle rigidity.",
+   "Pain rebounds, with opioid-induced hyperalgesia, if no longer-acting analgesic is given before it stops.",
+   "High-dose infusions can cause acute tolerance."
   ]
  },
  "interactions": [
-  "Propofol, volatile agents and benzodiazepines: additive respiratory depression and hypotension; reduce doses",
-  "Beta blockers and calcium-channel blockers: more bradycardia and hypotension"
+  "Propofol, volatile agents and benzodiazepines add to respiratory depression and hypotension, so reduce the doses.",
+  "Beta blockers and calcium-channel blockers add to bradycardia and hypotension."
  ],
  "contra": [
-  "Epidural or intrathecal use (contains glycine)",
-  "Sole agent for induction",
-  "Hypersensitivity to remifentanil or fentanyl analogues"
+  "Never give it by the epidural or intrathecal route, because it contains glycine.",
+  "Do not use it as the only agent for induction.",
+  "Do not give it after hypersensitivity to remifentanil or a fentanyl analogue."
  ],
  "cautions": [
-  "Plan longer-acting analgesia before stopping",
-  "Older adults: halve starting doses",
-  "Obesity: dose on ideal body weight"
+  "Plan longer-acting pain relief before stopping it.",
+  "Halve the starting dose in older adults.",
+  "In obesity calculate the dose on ideal body weight."
  ],
  "boxed": [
-  "US class warning: addiction, abuse and misuse; life-threatening respiratory depression",
-  "US class warning: risk with benzodiazepines or other CNS depressants"
+  "The US label of every opioid warns of addiction, abuse and misuse, and of life-threatening respiratory depression.",
+  "Benzodiazepines and other CNS depressants add to the danger (US class warning)."
  ],
  "admin": [
-  "Reconstitute and dilute to 20 to 250 micrograms/mL; often 50 micrograms/mL in adults",
-  "Give by infusion pump into a fast-flowing line close to the cannula",
-  "Flush or remove the line after stopping to avoid an accidental bolus",
-  "Check concentration and pump units: rates are in micrograms/kg/min"
+  "Reconstitute it and dilute it to 20 to 250 micrograms/mL. Adults often receive 50 micrograms/mL.",
+  "Give it by infusion pump into a fast-flowing line close to the cannula.",
+  "Flush or remove the line after stopping, so that no bolus is given by accident.",
+  "Check the concentration and the pump units. Rates are in micrograms/kg/min."
  ],
  "monitor": [
-  "Continuous ECG, blood pressure, oxygen saturation and end-tidal CO2",
-  "Pain on emergence",
-  "Muscle rigidity after boluses"
+  "Monitor ECG, blood pressure, oxygen saturation and end-tidal CO2 continuously.",
+  "Ask about pain on waking.",
+  "Look for muscle rigidity after a bolus."
  ],
  "refs": [
   "op_remi_us",

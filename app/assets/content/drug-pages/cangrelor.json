@@ -1,5 +1,5 @@
 {
- "summary": "IV antiplatelet that works at once and wears off within an hour. Licensed for coronary stenting. Neurointervention teams use it off-label for emergency carotid or intracranial stents, when bleeding may force a quick stop.",
+ "summary": "Cangrelor is an IV antiplatelet that works at once and wears off within an hour. It is licensed for coronary stenting. Neurointervention teams use it off-label for emergency carotid or intracranial stents, when bleeding may force a quick stop.",
  "adult": [
   {
    "for": "Coronary intervention (label)",
@@ -38,48 +38,48 @@
  ],
  "paeds_note": "Not established in children.",
  "renal": [
-  "No change"
+  "No change is needed."
  ],
  "hepatic": [
-  "No change"
+  "No change is needed."
  ],
  "pregnancy": [
-  "Little data; stop 1 hour before birth or neuraxial block"
+  "There are few data. Stop it 1 hour before birth or a neuraxial block."
  ],
  "lactation": [
-  "Not known"
+  "It is not known whether it enters milk."
  ],
- "moa": "Reversibly blocks the platelet P2Y12 receptor for ADP.",
+ "moa": "It reversibly blocks the platelet P2Y12 receptor for ADP.",
  "adverse": {
   "common": [
-   "Bleeding",
-   "Breathlessness"
+   "Bleeding is common.",
+   "Breathlessness may occur."
   ],
   "serious": [
-   "Intracranial or major bleeding",
-   "Anaphylaxis",
-   "Stent clot if the oral drug is late"
+   "Intracranial or other major bleeding can occur.",
+   "Anaphylaxis can occur.",
+   "A stent can clot if the oral drug is given late."
   ]
  },
  "interactions": [
-  "Clopidogrel and prasugrel do not work if given during the infusion",
-  "Heparin and other antithrombotics: more bleeding"
+  "Clopidogrel and prasugrel do not work if they are given during the infusion.",
+  "Heparin and other antithrombotics add to bleeding."
  ],
  "contra": [
-  "Significant active bleeding",
-  "Hypersensitivity",
-  "Past stroke or TIA (European label)"
+  "Do not give it during significant active bleeding.",
+  "Do not give it to a patient with hypersensitivity to it.",
+  "The European label excludes past stroke or TIA."
  ],
  "cautions": [
-  "Recent infarct or haemorrhage"
+  "Take care after a recent infarct or haemorrhage."
  ],
  "admin": [
-  "Dedicated line",
-  "Usual dilution 200 micrograms/mL"
+  "Give it through a dedicated line.",
+  "The usual dilution is 200 micrograms/mL."
  ],
  "monitor": [
-  "Neurological checks",
-  "Platelet function test if available"
+  "Examine the nervous system repeatedly.",
+  "Use a platelet function test if available."
  ],
  "refs": [
   "r8_cangrelor"

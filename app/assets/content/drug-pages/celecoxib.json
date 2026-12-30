@@ -1,5 +1,5 @@
 {
- "summary": "Selective COX-2 inhibitor used as the NSAID part of multimodal analgesia after spine surgery and craniotomy, and for arthritis and acute pain. It does not affect platelets but carries the NSAID cardiovascular and GI boxed warnings.",
+ "summary": "Celecoxib is a selective COX-2 inhibitor. It is the NSAID part of combined pain relief after spine surgery and craniotomy, and it treats arthritis and acute pain. It does not affect platelets, but it carries the NSAID boxed warnings for the heart and gut.",
  "adult": [
   {
    "for": "Acute pain, including after spine surgery or craniotomy",
@@ -55,66 +55,66 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Avoid in advanced renal disease unless the benefit outweighs the risk",
-  "Correct dehydration first; monitor creatinine"
+  "In advanced renal disease avoid it unless the benefit outweighs the risk.",
+  "Correct dehydration first, and monitor creatinine."
  ],
  "hepatic": [
-  "Moderate impairment (Child-Pugh B): halve the daily dose",
-  "Severe impairment: not recommended"
+  "In moderate impairment (Child-Pugh B) halve the daily dose.",
+  "It is not recommended in severe impairment."
  ],
  "pregnancy": [
-  "20 to 30 weeks: only if needed, lowest dose, shortest time",
-  "Avoid from about 30 weeks"
+  "From 20 to 30 weeks use it only if needed, at the lowest dose for the shortest time.",
+  "Avoid it from about 30 weeks."
  ],
  "lactation": [
-  "Small amounts pass into milk; limited data show no infant harm"
+  "Small amounts pass into milk. Limited data show no harm to the infant."
  ],
- "moa": "Selectively inhibits COX-2, reducing inflammatory prostaglandins with less gastric injury and no platelet effect at usual doses. It is metabolised mainly by CYP2C9.",
+ "moa": "It selectively inhibits COX-2, which reduces inflammatory prostaglandins. It injures the stomach less and does not affect platelets at usual doses. CYP2C9 metabolises most of it.",
  "adverse": {
   "common": [
-   "Gastrointestinal: dyspepsia, abdominal pain, diarrhoea",
-   "Cardiovascular: hypertension, peripheral oedema",
-   "Nervous system: headache, dizziness",
-   "Skin: rash"
+   "Indigestion, abdominal pain and diarrhoea may occur.",
+   "Blood pressure may rise, and the ankles may swell.",
+   "Headache and dizziness may occur.",
+   "A rash may appear."
   ],
   "serious": [
-   "Cardiovascular: myocardial infarction and stroke",
-   "Gastrointestinal: ulceration and bleeding",
-   "Renal: acute kidney injury",
-   "Skin: Stevens-Johnson syndrome, DRESS",
-   "Blood: disseminated intravascular coagulation in systemic-onset juvenile arthritis"
+   "Myocardial infarction and stroke can occur.",
+   "The gut can ulcerate and bleed.",
+   "Acute kidney injury can occur.",
+   "Severe skin reactions include Stevens-Johnson syndrome and DRESS.",
+   "In systemic-onset juvenile arthritis disseminated intravascular coagulation can occur."
   ]
  },
  "interactions": [
-  "Warfarin, antiplatelets, SSRIs and SNRIs: higher bleeding risk",
-  "Fluconazole (CYP2C9 inhibitor): doubles levels; start at the lowest dose",
-  "ACE inhibitors, ARBs, beta blockers and diuretics: weaker effect and renal risk",
-  "Lithium: raised levels",
-  "Methotrexate and ciclosporin: more toxicity",
-  "Raises levels of CYP2D6 substrates (some antidepressants, metoprolol)"
+  "Warfarin, antiplatelets, SSRIs and SNRIs add to bleeding.",
+  "Fluconazole (CYP2C9 inhibitor) doubles its level, so start at the lowest dose.",
+  "It weakens ACE inhibitors, ARBs, beta blockers and diuretics, and the kidney is at risk.",
+  "It raises lithium levels.",
+  "It makes methotrexate and ciclosporin more toxic.",
+  "It raises levels of CYP2D6 substrates (some antidepressants, metoprolol)."
  ],
  "contra": [
-  "Hypersensitivity to celecoxib",
-  "Allergic reactions to sulfonamides",
-  "Asthma, urticaria or allergic reactions after aspirin or another NSAID",
-  "Pain around CABG surgery"
+  "Do not give it after hypersensitivity to celecoxib.",
+  "Do not give it after an allergic reaction to a sulfonamide.",
+  "Do not give it if aspirin or another NSAID has caused asthma, urticaria or an allergic reaction.",
+  "Do not give it for pain around CABG surgery."
  ],
  "cautions": [
-  "CYP2C9 poor metabolisers: start at half the lowest dose",
-  "Cardiovascular disease or risk factors",
-  "Previous GI bleeding"
+  "In CYP2C9 poor metabolisers start at half the lowest dose.",
+  "Take care in cardiovascular disease or with its risk factors.",
+  "Take care after GI bleeding."
  ],
  "boxed": [
-  "US class boxed warning: higher risk of serious cardiovascular thrombotic events (heart attack, stroke) and of serious GI bleeding, ulceration and perforation; contraindicated for pain around CABG surgery"
+  "The US class warning is for serious cardiovascular thrombotic events (heart attack, stroke) and serious GI bleeding, ulceration and perforation. It is contraindicated for pain around CABG surgery."
  ],
  "admin": [
-  "Take with or without food",
-  "Use the lowest effective dose for the shortest time"
+  "Take it with or without food.",
+  "Use the lowest effective dose for the shortest time."
  ],
  "monitor": [
-  "Blood pressure",
-  "Creatinine",
-  "Signs of GI bleeding"
+  "Check blood pressure.",
+  "Check creatinine.",
+  "Look for signs of GI bleeding."
  ],
  "refs": [
   "an_celecoxib",

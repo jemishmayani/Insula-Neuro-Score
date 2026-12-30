@@ -1,5 +1,5 @@
 {
- "summary": "Oxime that reactivates acetylcholinesterase inhibited by organophosphorus compounds, given with atropine for nicotinic weakness. Its benefit in pesticide poisoning is uncertain, but Indian practice often uses it.",
+ "summary": "Pralidoxime is an oxime that reactivates acetylcholinesterase after organophosphorus poisoning. It is given with atropine for nicotinic weakness. Its benefit in pesticide poisoning is uncertain, but Indian practice often uses it.",
  "adult": [
   {
    "for": "Organophosphorus poisoning (label)",
@@ -56,56 +56,56 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Excreted in urine: reduce the dose in kidney impairment"
+  "It is excreted in urine, so reduce the dose in kidney impairment."
  ],
  "hepatic": [
-  "No dose change is stated"
+  "No dose change is stated."
  ],
  "pregnancy": [
-  "No animal or human data; give if clearly needed, as untreated poisoning is far more dangerous"
+  "There are no animal or human data. Give it if it is clearly needed, because untreated poisoning is far more dangerous."
  ],
  "lactation": [
-  "Unknown; use with caution"
+  "It is not known whether it enters milk, so use it with caution."
  ],
- "moa": "Binds the phosphorylated enzyme and pulls off the organophosphate, restoring acetylcholinesterase before the bond 'ages'. It acts mainly at the neuromuscular junction, so it helps weakness that atropine cannot.",
+ "moa": "It binds the phosphorylated enzyme and pulls off the organophosphate, which restores acetylcholinesterase before the bond 'ages'. It acts mainly at the neuromuscular junction, so it helps the weakness that atropine cannot.",
  "adverse": {
   "common": [
-   "CNS: dizziness, headache, drowsiness, blurred vision, diplopia",
-   "Gastrointestinal: nausea",
-   "Local pain after IM injection",
-   "Transient rise in liver enzymes and CK"
+   "Dizziness, headache, drowsiness, blurred vision and double vision may occur.",
+   "Nausea may occur.",
+   "An IM injection may hurt.",
+   "Liver enzymes and CK may rise for a short time."
   ],
   "serious": [
-   "Rapid injection: laryngospasm, muscle rigidity, tachycardia and cardiac arrest",
-   "Hypertension",
-   "Possible harm in some trials (Sri Lanka)"
+   "A rapid injection can cause laryngospasm, muscle rigidity, tachycardia and cardiac arrest.",
+   "Blood pressure can rise.",
+   "Some trials in Sri Lanka suggested possible harm."
   ]
  },
  "interactions": [
-  "Atropine: atropinisation appears sooner; titrate atropine carefully",
-  "Succinylcholine: prolonged paralysis after organophosphate exposure",
-  "Avoid morphine, theophylline, aminophylline, reserpine and phenothiazines in organophosphate poisoning",
-  "Barbiturates are potentiated; use with care for seizures"
+  "With atropine, atropinisation appears sooner, so titrate atropine carefully.",
+  "Succinylcholine causes prolonged paralysis after organophosphate exposure.",
+  "Avoid morphine, theophylline, aminophylline, reserpine and phenothiazines in organophosphate poisoning.",
+  "Barbiturates act more strongly, so use them with care for seizures."
  ],
  "contra": [
-  "No absolute contraindication (label)"
+  "The label gives no absolute contraindication."
  ],
  "cautions": [
-  "Myasthenia gravis: may trigger a crisis",
-  "Carbamate poisoning, especially carbaryl: not indicated",
-  "Not effective for inorganic phosphorus or organophosphates without anticholinesterase activity"
+  "It may trigger a crisis in myasthenia gravis.",
+  "It is not indicated in carbamate poisoning, especially with carbaryl.",
+  "It does not work for inorganic phosphorus, or for organophosphates without anticholinesterase activity."
  ],
  "boxed": [],
  "admin": [
-  "Start early, ideally before ageing occurs, after atropine and airway care",
-  "Dilute in saline and infuse; use a slow 5-minute injection of 50 mg/mL only if infusion is not possible",
-  "Continue supportive ventilation; the oxime does not replace it"
+  "Start it early, ideally before ageing occurs, after atropine and care of the airway.",
+  "Dilute it in saline and infuse it. Give a slow 5-minute injection of 50 mg/mL only if an infusion is not possible.",
+  "Continue to support ventilation, because the oxime does not replace it."
  ],
  "monitor": [
-  "Neck flexion power, breathing and need for ventilation",
-  "Heart rate and blood pressure during infusion",
-  "Red cell cholinesterase where available",
-  "Watch for the intermediate syndrome 1 to 4 days after exposure"
+  "Test neck flexion, breathing and the need for ventilation.",
+  "Check heart rate and blood pressure during the infusion.",
+  "Check red cell cholinesterase where available.",
+  "Watch for the intermediate syndrome 1 to 4 days after exposure."
  ],
  "refs": [
   "r3a_protopam",

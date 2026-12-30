@@ -1,5 +1,5 @@
 {
- "summary": "Reduces fractures and bone pain from spinal metastases and myeloma, and treats cancer-related high calcium and osteoporosis. Check the kidneys, calcium and teeth first.",
+ "summary": "Zoledronic acid reduces fractures and bone pain from spinal metastases and myeloma. It also treats osteoporosis and high calcium in cancer. Check the kidneys, calcium and teeth first.",
  "adult": [
   {
    "for": "Bone metastases or myeloma",
@@ -39,55 +39,55 @@
  ],
  "paeds_note": "Not established in children; specialist use only.",
  "renal": [
-  "Metastases or myeloma: CrCl 50 to 60 mL/min 3.5 mg; 40 to 49 mL/min 3.3 mg; 30 to 39 mL/min 3 mg",
+  "For metastases or myeloma give 3.5 mg at CrCl 50 to 60 mL/min, 3.3 mg at 40 to 49 mL/min and 3 mg at 30 to 39 mL/min.",
   "CrCl under 30 mL/min: not recommended",
-  "Osteoporosis product: contraindicated if CrCl is under 35 mL/min"
+  "The osteoporosis product is contraindicated if CrCl is under 35 mL/min."
  ],
  "hepatic": [
-  "No set change"
+  "There is no set change."
  ],
  "pregnancy": [
-  "Can harm the fetus; stays in bone for years"
+  "It can harm the fetus, and it stays in bone for years."
  ],
  "lactation": [
-  "Not recommended"
+  "It is not recommended."
  ],
- "moa": "Sticks to bone and blocks farnesyl pyrophosphate synthase in osteoclasts, stopping bone breakdown.",
+ "moa": "It sticks to bone and blocks farnesyl pyrophosphate synthase in osteoclasts, which stops them breaking down bone.",
  "adverse": {
   "common": [
-   "Fever, aches and flu-like illness for up to 3 days, mostly after the first dose",
-   "Bone pain, nausea",
-   "Low phosphate or calcium"
+   "Fever, aches and a flu-like illness may last up to 3 days, mostly after the first dose.",
+   "Bone pain and nausea may occur.",
+   "Phosphate or calcium may fall."
   ],
   "serious": [
-   "Kidney injury, more so if infused too fast",
-   "Osteonecrosis of the jaw",
-   "Severe low calcium with seizures or arrhythmia",
-   "Atypical thigh fractures"
+   "The kidney can be injured, more so if it is infused too fast.",
+   "Osteonecrosis of the jaw can occur.",
+   "Calcium can fall severely and cause seizures or arrhythmia.",
+   "The thigh bone can break in an atypical way."
   ]
  },
  "interactions": [
-  "Aminoglycosides and loop diuretics: low calcium",
-  "NSAIDs, contrast and other kidney-toxic drugs: more kidney injury"
+  "Aminoglycosides and loop diuretics add to low calcium.",
+  "NSAIDs, contrast and other drugs that harm the kidney add to kidney injury."
  ],
  "contra": [
-  "Hypersensitivity to any bisphosphonate",
-  "Low calcium that is not corrected (osteoporosis product)"
+  "Do not give it after hypersensitivity to any bisphosphonate.",
+  "Do not give the osteoporosis product until low calcium is corrected."
  ],
  "cautions": [
-  "Dental surgery during treatment: avoid",
-  "Dehydration",
-  "Aspirin-sensitive asthma"
+  "Avoid dental surgery during treatment.",
+  "Take care in dehydration.",
+  "Take care in aspirin-sensitive asthma."
  ],
  "admin": [
-  "Never faster than 15 minutes",
-  "Do not mix with calcium-containing fluids such as Ringer's lactate",
-  "Paracetamol helps the flu-like reaction"
+  "Never infuse it faster than 15 minutes.",
+  "Do not mix it with fluids that contain calcium, such as Ringer's lactate.",
+  "Paracetamol helps the flu-like reaction."
  ],
  "monitor": [
-  "Creatinine before every dose",
-  "Calcium, phosphate, magnesium",
-  "Dental check before starting"
+  "Check creatinine before every dose.",
+  "Check calcium, phosphate and magnesium.",
+  "Have the teeth checked before starting."
  ],
  "refs": [
   "r7_zoledronic"

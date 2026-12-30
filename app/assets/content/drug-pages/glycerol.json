@@ -1,5 +1,5 @@
 {
- "summary": "Osmotic agent that can be given by mouth or vein. In stroke trials it lowered early deaths but not later death or disability, so guidelines do not support routine use. Mannitol and hypertonic saline are better studied for raised ICP.",
+ "summary": "Glycerol is an osmotic agent given by mouth or vein. In stroke trials it lowered early deaths but not later death or disability, so guidelines do not support routine use. Mannitol and hypertonic saline are better studied for raised ICP.",
  "adult": [
   {
    "for": "Cerebral oedema or raised ICP (off-label, unit protocol)",
@@ -44,51 +44,51 @@
  ],
  "paeds_note": "WHO 2025 advises against routine glycerol in bacterial meningitis.",
  "renal": [
-  "Avoid in anuria or severe kidney failure"
+  "Avoid it in anuria or severe kidney failure."
  ],
  "hepatic": [
-  "Slower metabolism; watch glucose"
+  "It is metabolised more slowly, so watch glucose."
  ],
  "pregnancy": [
-  "Little data; use only if needed"
+  "There are few data, so use it only if needed."
  ],
  "lactation": [
-  "No data"
+  "There are no data."
  ],
- "moa": "Raises blood osmolality and draws water out of brain and eye. Some enters the brain and is used as fuel, which may blunt its effect.",
+ "moa": "It raises blood osmolality and draws water out of the brain and eye. Some enters the brain and is used as fuel, which may blunt its effect.",
  "adverse": {
   "common": [
-   "Nausea, vomiting, headache (oral)",
-   "High blood glucose"
+   "By mouth it causes nausea, vomiting and headache.",
+   "Blood glucose may rise."
   ],
   "serious": [
-   "Haemolysis with blood in the urine (IV)",
-   "Kidney injury",
-   "Hyperosmolar state",
-   "Fluid overload",
-   "Rebound rise in ICP"
+   "IV use can cause haemolysis with blood in the urine.",
+   "The kidney can be injured.",
+   "A hyperosmolar state can develop.",
+   "Fluid overload can occur.",
+   "ICP can rebound."
   ]
  },
  "interactions": [
-  "Other osmotic agents and loop diuretics: more dehydration",
-  "Insulin and other diabetes medicines: glucose rises"
+  "Other osmotic agents and loop diuretics add to dehydration.",
+  "It raises glucose, so insulin and other diabetes medicines may need adjusting."
  ],
  "contra": [
-  "Anuria, severe dehydration or pulmonary oedema",
-  "Active intracranial bleeding outside surgery is a listed bar for osmotic agents on some labels"
+  "Do not give it in anuria, severe dehydration or pulmonary oedema.",
+  "Some labels bar osmotic agents during active intracranial bleeding outside surgery."
  ],
  "cautions": [
-  "Diabetes",
-  "Heart or kidney failure"
+  "Take care in diabetes.",
+  "Take care in heart or kidney failure."
  ],
  "admin": [
-  "Use only a sterile IV product made for infusion, 10% in saline or saline with glucose",
-  "Mix oral glycerol with juice to hide the sweetness"
+  "IV, use only a sterile product made for infusion, 10% in saline or in saline with glucose.",
+  "Mix oral glycerol with juice to hide the sweetness."
  ],
  "monitor": [
-  "Urine colour, haemoglobin and creatinine",
-  "Glucose, sodium and osmolality",
-  "Fluid balance"
+  "Check urine colour, haemoglobin and creatinine.",
+  "Check glucose, sodium and osmolality.",
+  "Follow fluid balance."
  ],
  "refs": [
   "r8_glycerol",

@@ -1,5 +1,5 @@
 {
- "summary": "Potent arterial and venous dilator with onset and offset within minutes, used for hypertensive crisis and controlled hypotension. Cyanide and thiocyanate toxicity limit dose and duration.",
+ "summary": "Sodium nitroprusside is a potent dilator of arteries and veins that starts and stops working within minutes. It is used for hypertensive crisis and controlled hypotension. Cyanide and thiocyanate toxicity limit its dose and duration.",
  "adult": [
   {
    "for": "Hypertensive crisis",
@@ -45,66 +45,66 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Thiocyanate accumulates; half-life of about 3 days doubles or triples in kidney failure",
-  "In anuria, limit prolonged infusions to 1 microgram/kg/min",
-  "Dialysis removes thiocyanate but not cyanide"
+  "Thiocyanate accumulates. Its half-life of about 3 days doubles or triples in kidney failure.",
+  "In anuria limit prolonged infusions to 1 microgram/kg/min.",
+  "Dialysis removes thiocyanate but not cyanide."
  ],
  "hepatic": [
-  "Use with caution; cyanide is cleared in the liver"
+  "The liver clears cyanide, so use it with caution."
  ],
  "pregnancy": [
-  "Crosses the placenta; fetal cyanide risk in animals",
-  "Use only if clearly needed and briefly"
+  "It crosses the placenta, and in animals the fetus is at risk of cyanide toxicity.",
+  "Use it only briefly, and only if it is clearly needed."
  ],
  "lactation": [
-  "Unknown whether it enters milk; decide between drug and breastfeeding"
+  "It is not known whether it enters milk. Choose between the drug and breastfeeding."
  ],
- "moa": "Reacts with haemoglobin to release nitric oxide, relaxing arterial and venous smooth muscle. Preload and afterload fall within a minute. The reaction also releases cyanide, converted to thiocyanate using thiosulfate.",
+ "moa": "It reacts with haemoglobin to release nitric oxide, which relaxes arterial and venous smooth muscle. Preload and afterload fall within a minute. The reaction also releases cyanide, which the body converts to thiocyanate using thiosulfate.",
  "adverse": {
   "common": [
-   "Cardiovascular: excessive hypotension, reflex tachycardia",
-   "Nausea, sweating, headache, restlessness, muscle twitching when pressure falls fast"
+   "Blood pressure can fall too far, with a reflex tachycardia.",
+   "When pressure falls fast, nausea, sweating, headache, restlessness and muscle twitching occur."
   ],
   "serious": [
-   "Cyanide toxicity: lactic acidosis, high venous oxygen, confusion, death",
-   "Thiocyanate toxicity: tinnitus, confusion, seizures",
-   "Rise in intracranial pressure",
-   "Methaemoglobinaemia",
-   "Irreversible ischaemia from sudden falls in pressure"
+   "Cyanide toxicity causes lactic acidosis, high venous oxygen, confusion and death.",
+   "Thiocyanate toxicity causes tinnitus, confusion and seizures.",
+   "Intracranial pressure can rise.",
+   "Methaemoglobinaemia can occur.",
+   "A sudden fall in pressure can cause irreversible ischaemia."
   ]
  },
  "interactions": [
-  "Other antihypertensives and inhalational anaesthetics: additive hypotension",
-  "Sildenafil and other PDE5 inhibitors: marked hypotension",
-  "Sodium thiosulfate may slightly enhance its effect"
+  "Other antihypertensives and inhalational anaesthetics add to hypotension.",
+  "Sildenafil and other PDE5 inhibitors can cause marked hypotension with it.",
+  "Sodium thiosulfate may slightly strengthen its effect."
  ],
  "contra": [
-  "Compensatory hypertension (coarctation, arteriovenous shunt)",
-  "Controlled hypotension with inadequate cerebral circulation",
-  "Leber's optic atrophy or tobacco amblyopia",
-  "Acute heart failure with low systemic resistance"
+  "Do not give it in compensatory hypertension, as in coarctation or an arteriovenous shunt.",
+  "Do not use it for controlled hypotension when cerebral circulation is inadequate.",
+  "Do not give it in Leber's optic atrophy or tobacco amblyopia.",
+  "Do not give it in acute heart failure with low systemic resistance."
  ],
  "cautions": [
-  "Raised ICP: use with extreme caution",
-  "Older patients and those on other antihypertensives are more sensitive",
-  "B12 deficiency and hypothyroidism"
+  "Use it with extreme caution when ICP is raised.",
+  "Older patients and those on other antihypertensives are more sensitive.",
+  "Take care in B12 deficiency and hypothyroidism."
  ],
  "boxed": [
-  "Never inject undiluted; dilute in 5% glucose",
-  "Can drop blood pressure precipitously; monitor continuously",
-  "Produces cyanide above 2 micrograms/kg/min; maximum rate for 10 minutes only"
+  "Never inject it undiluted. Dilute it in 5% glucose.",
+  "Blood pressure can drop suddenly, so monitor it continuously.",
+  "Above 2 micrograms/kg/min it produces cyanide. Give the maximum rate for no more than 10 minutes."
  ],
  "admin": [
-  "Dilute 50 mg in 250 to 1,000 mL 5% glucose",
-  "Protect the bag from light; tubing need not be covered",
-  "Discard blue, green or red solutions; use within 24 hours",
-  "Volumetric pump only, ideally with an arterial line"
+  "Dilute 50 mg in 250 to 1,000 mL of 5% glucose.",
+  "Protect the bag from light. The tubing need not be covered.",
+  "Discard a blue, green or red solution, and use it within 24 hours.",
+  "Use a volumetric pump only, ideally with an arterial line."
  ],
  "monitor": [
-  "Continuous arterial blood pressure",
-  "Lactate, acid-base and venous oxygen saturation",
-  "Thiocyanate level if infused for more than 2 to 3 days or in kidney failure",
-  "Neurological status and ICP where measured"
+  "Monitor arterial blood pressure continuously.",
+  "Check lactate, acid-base balance and venous oxygen saturation.",
+  "Check the thiocyanate level if it is infused for more than 2 to 3 days, or in kidney failure.",
+  "Follow neurological status, and ICP where it is measured."
  ],
  "refs": [
   "r3a_snp",

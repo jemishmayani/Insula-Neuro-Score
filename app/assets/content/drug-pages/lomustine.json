@@ -1,5 +1,5 @@
 {
- "summary": "Oral nitrosourea for primary brain tumours, given as a single dose every 6 weeks. It is a standard option for recurrent glioblastoma and part of the PCV regimen for oligodendroglioma.",
+ "summary": "Lomustine (CCNU) is an oral nitrosourea for primary brain tumours, given as a single dose every 6 weeks. It is a standard option for recurrent glioblastoma and part of the PCV regimen for oligodendroglioma.",
  "adult": [
   {
    "for": "Brain tumours, single agent",
@@ -51,55 +51,55 @@
   }
  ],
  "renal": [
-  "Reduce or avoid in significant impairment: active metabolites are passed by the kidney"
+  "In significant impairment reduce or avoid it, because the kidney passes its active metabolites."
  ],
  "hepatic": [
-  "No set adjustment; monitor liver tests"
+  "There is no set adjustment. Monitor liver tests."
  ],
  "pregnancy": [
-  "Can harm the fetus: avoid, and use effective contraception"
+  "It can harm the fetus. Avoid it, and use effective contraception."
  ],
  "lactation": [
-  "Do not breastfeed"
+  "Do not breastfeed."
  ],
- "moa": "Adds alkyl groups to DNA and RNA and forms cross-links between strands, stopping cell division. Tumours with a methylated MGMT promoter respond better.",
+ "moa": "It adds alkyl groups to DNA and RNA and cross-links the strands, which stops cell division. Tumours with a methylated MGMT promoter respond better.",
  "adverse": {
   "common": [
-   "Nausea and vomiting 3 to 6 hours after the dose",
-   "Fatigue",
-   "Low platelets, then low white cells"
+   "Nausea and vomiting come 3 to 6 hours after the dose.",
+   "Tiredness may occur.",
+   "Platelets fall first, and then white cells."
   ],
   "serious": [
-   "Delayed marrow suppression at 4 to 6 weeks, lasting 1 to 2 weeks and cumulative",
-   "Lung fibrosis, mostly above a total of 1100 mg/m²",
-   "Second cancers (leukaemia)",
-   "Kidney and liver injury"
+   "The marrow is suppressed late, at 4 to 6 weeks, for 1 to 2 weeks. The effect is cumulative.",
+   "Lung fibrosis can occur, mostly above a total of 1100 mg/m².",
+   "Second cancers such as leukaemia can occur.",
+   "The kidney and liver can be injured."
   ]
  },
  "interactions": [
-  "Other marrow-suppressing drugs: deeper, longer cytopenias",
-  "Live vaccines: avoid"
+  "Other drugs that suppress the marrow make cytopenias deeper and longer.",
+  "Avoid live vaccines."
  ],
  "contra": [
-  "Hypersensitivity to nitrosoureas"
+  "Do not give it after hypersensitivity to nitrosoureas."
  ],
  "cautions": [
-  "Low blood counts",
-  "Existing lung disease or low lung function"
+  "Take care when blood counts are low.",
+  "Take care in lung disease or when lung function is low."
  ],
  "boxed": [
-  "Delayed, dose-related and cumulative marrow suppression, which can be fatal",
-  "Fatal overdose has happened when doses were repeated early: prescribe and dispense only one dose at a time"
+  "Marrow suppression is delayed, depends on the dose, is cumulative and can be fatal.",
+  "Fatal overdose has happened when doses were repeated early. Prescribe and dispense only one dose at a time."
  ],
  "admin": [
-  "Take on an empty stomach at bedtime, with an antiemetic first",
-  "A single dose may combine capsules of different strengths: explain that they are all taken once",
-  "Cytotoxic: do not open capsules"
+  "Take it on an empty stomach at bedtime, with an antiemetic first.",
+  "A single dose may combine capsules of different strengths. Explain that they are all taken once.",
+  "It is cytotoxic, so do not open the capsules."
  ],
  "monitor": [
-  "Full blood count weekly for at least 6 weeks after each dose",
-  "Lung function at baseline and during treatment",
-  "Liver and kidney tests; total lifetime dose"
+  "Check the full blood count every week for at least 6 weeks after each dose.",
+  "Check lung function at baseline and during treatment.",
+  "Check liver and kidney tests, and keep a total of the lifetime dose."
  ],
  "refs": [
   "r5_gleostine",

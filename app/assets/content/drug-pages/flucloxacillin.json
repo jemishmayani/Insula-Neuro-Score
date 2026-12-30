@@ -1,5 +1,5 @@
 {
- "summary": "First choice for infection with penicillinase-producing but methicillin-sensitive Staphylococcus aureus (MSSA), including spinal infection. Cloxacillin is the usual equivalent in India. It has no action against MRSA.",
+ "summary": "Flucloxacillin is the first choice for methicillin-sensitive Staphylococcus aureus (MSSA) that makes penicillinase, including in spinal infection. Cloxacillin is the usual equivalent in India. It has no action against MRSA.",
  "adult": [
   {
    "for": "Usual infections",
@@ -71,54 +71,54 @@
   "CrCl under 10 mL/min: lower the dose or give every 8 to 12 hours"
  ],
  "hepatic": [
-  "No set change; avoid if it has ever caused jaundice"
+  "There is no set change. Avoid it if it has ever caused jaundice."
  ],
  "pregnancy": [
-  "Used in pregnancy when needed"
+  "It is used in pregnancy when needed."
  ],
  "lactation": [
-  "Compatible with breastfeeding"
+  "It is compatible with breastfeeding."
  ],
- "moa": "Blocks bacterial cell-wall cross-linking and resists staphylococcal penicillinase.",
+ "moa": "It blocks the cross-linking of the bacterial cell wall and resists staphylococcal penicillinase.",
  "adverse": {
   "common": [
-   "Nausea, diarrhoea",
-   "Rash",
-   "Vein irritation"
+   "Nausea and diarrhoea may occur.",
+   "A rash may appear.",
+   "The vein may be irritated."
   ],
   "serious": [
-   "Cholestatic jaundice, up to 2 months after stopping",
-   "Anaphylaxis",
-   "Kidney inflammation",
-   "High anion gap acidosis with paracetamol",
-   "Seizures at very high doses",
-   "Low potassium"
+   "Cholestatic jaundice can appear up to 2 months after stopping.",
+   "Anaphylaxis can occur.",
+   "The kidney can become inflamed.",
+   "With paracetamol it can cause acidosis with a high anion gap.",
+   "Very high doses can cause seizures.",
+   "Potassium can fall."
   ]
  },
  "interactions": [
-  "Regular paracetamol, especially with sepsis, malnutrition or kidney disease: pyroglutamic acidosis",
-  "Methotrexate: cleared more slowly",
-  "Probenecid raises its level",
-  "Warfarin: INR may fall",
-  "Voriconazole: level may fall"
+  "Regular paracetamol can cause pyroglutamic acidosis with it, especially in sepsis, malnutrition or kidney disease.",
+  "Methotrexate is cleared more slowly.",
+  "Probenecid raises its level.",
+  "With warfarin the INR may fall.",
+  "The voriconazole level may fall."
  ],
  "contra": [
-  "Penicillin allergy",
-  "Past jaundice or liver injury with flucloxacillin"
+  "Do not give it in penicillin allergy.",
+  "Do not give it if flucloxacillin has caused jaundice or liver injury before."
  ],
  "cautions": [
-  "Over 55 years or more than 14 days: more jaundice",
-  "Each gram carries about 2.3 mmol of sodium"
+  "Jaundice is more likely over 55 years or after more than 14 days.",
+  "Each gram carries about 2.3 mmol of sodium."
  ],
  "admin": [
-  "Oral: 1 hour before or 2 hours after food",
-  "IV injection over 3 to 4 minutes, or infusion",
-  "Do not mix with aminoglycosides"
+  "Take the oral form 1 hour before or 2 hours after food.",
+  "Inject it IV over 3 to 4 minutes, or infuse it.",
+  "Do not mix it with aminoglycosides."
  ],
  "monitor": [
-  "Liver tests in courses over 2 weeks",
-  "Creatinine and potassium",
-  "Unexplained acidosis: stop paracetamol and check"
+  "Check liver tests in courses over 2 weeks.",
+  "Check creatinine and potassium.",
+  "If acidosis is unexplained, stop paracetamol and check for this cause."
  ],
  "refs": [
   "r7_fluclox"

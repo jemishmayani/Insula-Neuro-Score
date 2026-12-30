@@ -1,5 +1,5 @@
 {
- "summary": "Esterase-metabolised benzodiazepine for procedural sedation, with fast recovery and less hypotension than propofol. Flumazenil reverses it.",
+ "summary": "Remimazolam is a benzodiazepine for procedural sedation that tissue esterases break down quickly. Recovery is fast, and hypotension is less than with propofol. Flumazenil reverses it.",
  "adult": [
   {
    "for": "Procedural sedation, 30 minutes or less",
@@ -28,53 +28,53 @@
  ],
  "paeds_note": "Not established in children.",
  "renal": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "hepatic": [
-  "Severe impairment: titrate carefully, fewer top-ups"
+  "In severe impairment titrate it carefully and give fewer top-ups."
  ],
  "pregnancy": [
-  "Use only if needed; benzodiazepines near delivery can sedate the newborn"
+  "Use it only if needed. A benzodiazepine near delivery can sedate the newborn."
  ],
  "lactation": [
-  "Consider expressing and discarding milk for 5 hours after a dose (US label)"
+  "The US label suggests expressing and discarding milk for 5 hours after a dose."
  ],
- "moa": "Enhances GABA-A receptor activity. An ester side chain lets tissue enzymes switch it off quickly, so recovery does not lengthen much with longer infusions.",
+ "moa": "It enhances GABA-A receptor activity. An ester side chain lets tissue enzymes switch it off quickly, so recovery takes little longer after a longer infusion.",
  "adverse": {
   "common": [
-   "High or low blood pressure",
-   "Low oxygen saturation",
-   "Bradycardia or tachycardia",
-   "Nausea"
+   "Blood pressure may rise or fall.",
+   "Oxygen saturation may fall.",
+   "The heart may slow or race.",
+   "Nausea may occur."
   ],
   "serious": [
-   "Respiratory depression",
-   "Anaphylaxis",
-   "Re-sedation after flumazenil"
+   "Respiratory depression can occur.",
+   "Anaphylaxis can occur.",
+   "Sedation can return after flumazenil wears off."
   ]
  },
  "interactions": [
-  "Opioids: profound sedation and breathing depression; reduce both",
-  "Propofol, midazolam, alcohol: additive"
+  "With opioids it can cause profound sedation and depressed breathing, so reduce both.",
+  "Propofol, midazolam and alcohol add to its effect."
  ],
  "contra": [
-  "Severe hypersensitivity to dextran 40, which the powder contains"
+  "Do not give it after severe hypersensitivity to dextran 40, which the powder contains."
  ],
  "cautions": [
-  "Older or frail patients",
-  "Difficult airway"
+  "Take care in older or frail patients.",
+  "Take care when the airway is difficult."
  ],
  "boxed": [
-  "Only trained staff who are not doing the procedure should give it, with continuous monitoring and airway support",
-  "Profound sedation, respiratory depression and death with opioids or other depressants"
+  "Only trained staff who are not doing the procedure should give it, with continuous monitoring and airway support.",
+  "With opioids or other depressants it can cause profound sedation, respiratory depression and death."
  ],
  "admin": [
-  "Reconstitute a 20 mg vial with 8.2 mL sodium chloride 0.9% to 2.5 mg/mL",
-  "Do not mix with Ringer's lactate or acetate: it precipitates"
+  "Reconstitute a 20 mg vial with 8.2 mL of sodium chloride 0.9% to make 2.5 mg/mL.",
+  "Do not mix it with Ringer's lactate or acetate, because it precipitates."
  ],
  "monitor": [
-  "Oxygen saturation, capnography, blood pressure, sedation depth",
-  "Recovery until fully alert"
+  "Monitor oxygen saturation, capnography, blood pressure and depth of sedation.",
+  "Watch the patient until fully alert."
  ],
  "refs": [
   "r5_byfavo"

@@ -1,5 +1,5 @@
 {
- "summary": "Gabapentinoid used first line for neuropathic pain (diabetic neuropathy, post-herpetic neuralgia, spinal cord injury pain) and as add-on treatment for focal seizures. Dose by kidney function.",
+ "summary": "Pregabalin is a gabapentinoid. It is used first line for neuropathic pain from diabetic neuropathy, post-herpetic neuralgia and spinal cord injury. It is also an add-on for focal seizures. Set the dose by kidney function.",
  "adult": [
   {
    "for": "Diabetic peripheral neuropathy",
@@ -70,59 +70,59 @@
   "CrCl 30 to 60 mL/min: 75 to 300 mg/day in 2 or 3 doses",
   "CrCl 15 to 30: 25 to 150 mg/day in 1 or 2 doses",
   "CrCl under 15: 25 to 75 mg once daily",
-  "Haemodialysis: add a single supplementary dose after each 4-hour session"
+  "On haemodialysis add a single supplementary dose after each 4-hour session."
  ],
  "hepatic": [
-  "No dose change; not metabolised by the liver"
+  "No dose change is needed, because the liver does not metabolise it."
  ],
  "pregnancy": [
-  "A Nordic study of over 2,700 first-trimester exposures found slightly more major malformations (MHRA 2022)",
-  "Avoid unless clearly needed; use effective contraception and the lowest effective dose"
+  "A Nordic study of over 2,700 first-trimester exposures found slightly more major malformations (MHRA 2022).",
+  "Avoid it unless it is clearly needed. Use effective contraception and the lowest effective dose."
  ],
  "lactation": [
-  "Passes into breast milk; breastfeeding is not recommended in the label"
+  "It passes into breast milk, and the label does not recommend breastfeeding."
  ],
- "moa": "Binds the alpha-2-delta subunit of presynaptic voltage-gated calcium channels and reduces release of glutamate, substance P and noradrenaline from overactive neurones. It does not act on GABA receptors.",
+ "moa": "It binds the alpha-2-delta subunit of presynaptic voltage-gated calcium channels. Overactive neurones then release less glutamate, substance P and noradrenaline. It does not act on GABA receptors.",
  "adverse": {
   "common": [
-   "Nervous system: dizziness, somnolence, ataxia, blurred vision, poor concentration",
-   "Fluid and weight: peripheral oedema, weight gain",
-   "Mood: euphoria, irritability",
-   "Gut: dry mouth, constipation"
+   "Dizziness, sleepiness, ataxia, blurred vision and poor concentration are common.",
+   "The ankles may swell, and weight may increase.",
+   "Euphoria or irritability may occur.",
+   "Dry mouth and constipation may occur."
   ],
   "serious": [
-   "Respiratory depression, especially with opioids, in older people or with lung disease",
-   "Angioedema and hypersensitivity",
-   "Misuse, dependence and withdrawal on abrupt stopping",
-   "Suicidal thoughts (antiseizure medicine class warning)",
-   "Heart failure worsening from oedema"
+   "Breathing can be depressed, especially with opioids, in older people or in lung disease.",
+   "Angioedema and hypersensitivity can occur.",
+   "Misuse and dependence can occur, and stopping it suddenly causes withdrawal.",
+   "Suicidal thoughts can occur (class warning for antiseizure medicines).",
+   "Oedema can worsen heart failure."
   ]
  },
  "interactions": [
-  "Opioids, benzodiazepines, alcohol and other CNS depressants: sedation and respiratory depression, sometimes fatal",
-  "ACE inhibitors: possible additive angioedema risk",
-  "Pioglitazone: more oedema and weight gain",
-  "Pharmacokinetic interactions are minimal"
+  "Opioids, benzodiazepines, alcohol and other CNS depressants cause sedation and respiratory depression, which is sometimes fatal.",
+  "ACE inhibitors may add to the risk of angioedema.",
+  "Pioglitazone adds to oedema and weight gain.",
+  "It has very few pharmacokinetic interactions."
  ],
  "contra": [
-  "Hypersensitivity to pregabalin, including past angioedema"
+  "Do not give it after hypersensitivity to pregabalin, including past angioedema."
  ],
  "cautions": [
-  "History of substance misuse",
-  "Older people: falls from dizziness and sedation",
-  "Heart failure (NYHA III or IV)",
-  "Do not stop abruptly; taper over at least 1 week"
+  "Take care after substance misuse.",
+  "Older people may fall from dizziness and sedation.",
+  "Take care in heart failure (NYHA III or IV).",
+  "Do not stop it suddenly. Taper it over at least 1 week."
  ],
  "boxed": [],
  "admin": [
-  "Take with or without food",
-  "Check total daily dose when given in Indian fixed-dose combinations (for example with methylcobalamin or nortriptyline)",
-  "Taper over at least 1 week when stopping"
+  "Take it with or without food.",
+  "In Indian fixed-dose combinations, such as those with methylcobalamin or nortriptyline, check the total daily dose.",
+  "Taper it over at least 1 week when stopping."
  ],
  "monitor": [
-  "Creatinine clearance before starting and when kidney function changes",
-  "Sedation and breathing with opioids",
-  "Mood, misuse and weight"
+  "Check creatinine clearance before starting and when kidney function changes.",
+  "With opioids watch sedation and breathing.",
+  "Ask about mood and misuse, and check weight."
  ],
  "refs": [
   "opd_lyrica",

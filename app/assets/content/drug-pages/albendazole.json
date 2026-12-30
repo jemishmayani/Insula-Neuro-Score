@@ -1,5 +1,5 @@
 {
- "summary": "Benzimidazole anthelmintic used for viable parenchymal neurocysticercosis, given with corticosteroids, and for hydatid disease. Never start it before raised intracranial pressure is controlled.",
+ "summary": "Albendazole is an anthelmintic for viable parenchymal neurocysticercosis, given with corticosteroids, and for hydatid disease. Never start it before raised intracranial pressure is controlled.",
  "adult": [
   {
    "for": "Neurocysticercosis, 1 or 2 viable parenchymal cysts",
@@ -75,61 +75,61 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No dose change is described"
+  "No dose change is described."
  ],
  "hepatic": [
-  "Higher levels and more hepatotoxicity; check liver tests closely and stop if enzymes rise markedly"
+  "Levels are higher and liver toxicity is more likely. Check liver tests closely, and stop it if enzymes rise markedly."
  ],
  "pregnancy": [
-  "Avoid: teratogenic in animals",
-  "Do a pregnancy test before treatment and use effective contraception during and after it"
+  "Avoid it, because it causes malformations in animals.",
+  "Do a pregnancy test before treatment, and use effective contraception during and after it."
  ],
  "lactation": [
-  "Small amounts enter milk; single deworming doses are acceptable, and longer courses need specialist judgement"
+  "Small amounts enter milk. A single deworming dose is acceptable, and longer courses need a specialist's judgement."
  ],
- "moa": "Binds parasite beta-tubulin and blocks microtubule assembly, so glucose uptake fails and the parasite dies. Its active metabolite, albendazole sulfoxide, reaches the brain and cysts.",
+ "moa": "It binds parasite beta-tubulin and blocks the assembly of microtubules, so the parasite cannot take up glucose and dies. Its active metabolite, albendazole sulfoxide, reaches the brain and cysts.",
  "adverse": {
   "common": [
-   "Neurological: headache and dizziness, often from cyst inflammation",
-   "Gut: abdominal pain, nausea",
-   "Liver: raised enzymes",
-   "Hair: reversible thinning with long courses"
+   "Headache and dizziness are common, often from inflammation around the cysts.",
+   "Abdominal pain and nausea may occur.",
+   "Liver enzymes may rise.",
+   "Hair may thin with long courses and grows back."
   ],
   "serious": [
-   "Seizures, raised intracranial pressure or new deficit as cysts die",
-   "Bone marrow suppression (agranulocytosis, pancytopenia), including fatal cases",
-   "Hepatitis",
-   "Retinal damage when retinal cysts are present",
-   "Severe skin reactions (rare)"
+   "As cysts die, seizures, raised intracranial pressure or a new deficit can occur.",
+   "Bone marrow suppression (agranulocytosis and pancytopenia) can occur and has been fatal.",
+   "Hepatitis can occur.",
+   "The retina can be damaged when it holds cysts.",
+   "Severe skin reactions are rare."
   ]
  },
  "interactions": [
-  "Dexamethasone: albendazole sulfoxide levels about 56% higher",
-  "Praziquantel: sulfoxide exposure about 50% higher",
-  "Cimetidine: higher levels in bile and cyst fluid",
-  "Carbamazepine, phenytoin and phenobarbital: may lower levels",
-  "Theophylline: check levels"
+  "Dexamethasone raises albendazole sulfoxide levels by about 56%.",
+  "Praziquantel raises exposure to the sulfoxide by about 50%.",
+  "Cimetidine raises levels in bile and cyst fluid.",
+  "Carbamazepine, phenytoin and phenobarbital may lower its level.",
+  "Check theophylline levels."
  ],
  "contra": [
-  "Hypersensitivity to benzimidazoles",
-  "Neurocysticercosis with untreated hydrocephalus or diffuse cerebral oedema (Infectious Diseases Society of America)"
+  "Do not give it after hypersensitivity to a benzimidazole.",
+  "Do not give it for neurocysticercosis with untreated hydrocephalus or diffuse cerebral oedema (Infectious Diseases Society of America)."
  ],
  "cautions": [
-  "Liver disease",
-  "Low blood counts",
-  "Ocular cysticercosis: examine the fundi first; eye cysts need surgery"
+  "Take care in liver disease.",
+  "Take care when blood counts are low.",
+  "Examine the fundi first. Cysts in the eye need surgery."
  ],
  "boxed": [],
  "admin": [
-  "Take with a fatty meal to improve absorption",
-  "Tablets may be crushed or chewed for children",
-  "Continue antiseizure medicine throughout"
+  "Take it with a fatty meal, which improves absorption.",
+  "Tablets may be crushed or chewed for children.",
+  "Continue the antiseizure medicine throughout."
  ],
  "monitor": [
-  "Fundoscopy before treatment",
-  "Full blood count and liver tests at the start and every 2 weeks on long courses",
-  "Neurological status and seizures during treatment",
-  "Repeat MRI at about 6 months to judge cyst resolution"
+  "Examine the fundi before treatment.",
+  "Check the full blood count and liver tests at the start, and every 2 weeks on long courses.",
+  "Follow neurological status and seizures during treatment.",
+  "Repeat the MRI at about 6 months to judge whether the cysts have resolved."
  ],
  "refs": [
   "r3n_albenza",

@@ -1,5 +1,5 @@
 {
- "summary": "Polymyxin (colistimethate) reserved for carbapenem-resistant Gram-negative infection such as Acinetobacter. For ventriculitis it is given intraventricularly as well as IV because CSF penetration is poor.",
+ "summary": "Colistin is a polymyxin, given as colistimethate. It is reserved for carbapenem-resistant Gram-negative infection such as Acinetobacter. It penetrates CSF poorly, so in ventriculitis it is given into the ventricle as well as IV.",
  "adult": [
   {
    "for": "Carbapenem-resistant ventriculitis or meningitis (with IV therapy)",
@@ -53,61 +53,61 @@
  ],
  "paeds_note": "No paediatric intraventricular dose is given in the SmPC; specialist microbiology advice only.",
  "renal": [
-  "Give the full loading dose whatever the kidney function",
+  "Give the full loading dose whatever the kidney function.",
   "CrCl 30 to 49 mL/min: 5.5 to 7.5 million IU a day",
   "CrCl 10 to 29 mL/min: 4.5 to 5.5 million IU a day; under 10 mL/min: 3.5 million IU a day",
-  "Haemodialysis and CRRT: follow the polymyxin consensus doses and give after dialysis"
+  "On haemodialysis or CRRT follow the polymyxin consensus doses, and give it after dialysis."
  ],
  "hepatic": [
   "There are no data, so use it with care"
  ],
  "pregnancy": [
-  "Crosses the placenta; possible fetal toxicity; use only for life-threatening infection"
+  "It crosses the placenta and may harm the fetus, so use it only for life-threatening infection."
  ],
  "lactation": [
-  "Passes into milk; use only if clearly needed"
+  "It passes into milk, so use it only if it is clearly needed."
  ],
- "moa": "Cationic polypeptide that binds lipopolysaccharide and disrupts the Gram-negative outer and inner membranes. Colistimethate is an inactive prodrug converted slowly to colistin.",
+ "moa": "It is a positively charged peptide that binds lipopolysaccharide and breaks up the outer and inner membranes of Gram-negative bacteria. Colistimethate is an inactive prodrug that is slowly converted to colistin.",
  "adverse": {
   "common": [
-   "Kidney: rising creatinine",
-   "Nervous system: perioral and limb paraesthesia, dizziness",
-   "Local: pain at injection site"
+   "Creatinine often rises.",
+   "The mouth and limbs may tingle, and dizziness may occur.",
+   "The injection site may hurt."
   ],
   "serious": [
-   "Acute kidney injury (about 20 to 50%), dose-related and usually reversible",
-   "Neuromuscular blockade with apnoea, more in kidney impairment and myasthenia",
-   "Confusion, slurred speech, visual disturbance, psychosis",
-   "Chemical ventriculitis with intraventricular use",
-   "Pseudo-Bartter syndrome"
+   "Acute kidney injury occurs in about 20 to 50%. It depends on the dose and usually reverses.",
+   "Neuromuscular block with apnoea can occur, more often in kidney impairment and myasthenia.",
+   "Confusion, slurred speech, visual disturbance and psychosis can occur.",
+   "Intraventricular use can cause chemical ventriculitis.",
+   "Pseudo-Bartter syndrome can occur."
   ]
  },
  "interactions": [
-  "Neuromuscular blockers: prolonged block and apnoea",
-  "Aminoglycosides: avoid; additive kidney and neuromuscular toxicity",
-  "Vancomycin, amphotericin B, contrast, cephalosporins: more kidney injury",
-  "Macrolides and fluoroquinolones: caution in myasthenia"
+  "Neuromuscular blockers can cause a prolonged block and apnoea with it.",
+  "Avoid aminoglycosides, which add to toxicity to the kidney and neuromuscular junction.",
+  "Vancomycin, amphotericin B, contrast and cephalosporins add to kidney injury.",
+  "In myasthenia take care with macrolides and fluoroquinolones."
  ],
  "contra": [
-  "Hypersensitivity to colistimethate or polymyxin B"
+  "Do not give it after hypersensitivity to colistimethate or polymyxin B."
  ],
  "cautions": [
-  "Myasthenia gravis: use with great caution",
-  "Units cause errors: million IU (UK, EU, India) versus mg CBA (US); 1 million IU is about 33 mg CBA",
-  "Never prescribe in mg of colistimethate sodium",
-  "Polymyxin B is preferred for systemic use where available; colistin for lower urinary infection"
+  "Use it with great caution in myasthenia gravis.",
+  "Units cause errors. The UK, EU and India use million IU, and the US uses mg CBA. 1 million IU is about 33 mg CBA.",
+  "Never prescribe it in mg of colistimethate sodium.",
+  "Prefer polymyxin B for systemic use where it is available, and colistin for lower urinary infection."
  ],
  "boxed": [],
  "admin": [
-  "IV infusion over 30 to 60 minutes in 50 mL sodium chloride 0.9%",
-  "Bolus up to 2 million IU over 5 minutes only through an implanted port",
-  "Intraventricular: preservative-free, small volume, aseptic technique, by trained staff"
+  "Infuse it IV over 30 to 60 minutes in 50 mL of sodium chloride 0.9%.",
+  "A bolus of up to 2 million IU over 5 minutes is allowed only through an implanted port.",
+  "For intraventricular use trained staff give a small volume of a preservative-free product with aseptic technique."
  ],
  "monitor": [
-  "Creatinine and urine output daily",
-  "Neurological symptoms, muscle power and breathing effort",
-  "Electrolytes",
-  "CSF cultures and cell counts during intraventricular therapy"
+  "Check creatinine and urine output every day.",
+  "Check neurological symptoms, muscle power and breathing effort.",
+  "Check electrolytes.",
+  "During intraventricular treatment follow CSF cultures and cell counts."
  ],
  "refs": [
   "v42_ema_colistin",

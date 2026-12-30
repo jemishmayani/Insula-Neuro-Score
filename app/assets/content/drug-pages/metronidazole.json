@@ -68,20 +68,20 @@
  ],
  "paeds_note": "",
  "renal": [
-  "No routine reduction, including anuria",
-  "Haemodialysis: give the dose after the session"
+  "No routine reduction is needed, even in anuria.",
+  "On haemodialysis give the dose after the session."
  ],
  "hepatic": [
-  "Severe impairment or hepatic encephalopathy: reduce the dose and monitor levels if available",
-  "Cockayne syndrome: severe, sometimes fatal liver failure"
+  "In severe impairment or hepatic encephalopathy reduce the dose, and monitor levels if available.",
+  "In Cockayne syndrome it has caused severe and sometimes fatal liver failure."
  ],
  "pregnancy": [
-  "Crosses the placenta; no teratogenicity shown; use when clearly needed"
+  "It crosses the placenta, with no malformations shown. Use it when it is clearly needed."
  ],
  "lactation": [
-  "Milk levels similar to plasma; the UK SmPC advises stopping breastfeeding or the drug"
+  "Milk levels are similar to those in plasma. The UK label advises stopping either breastfeeding or the drug."
  ],
- "moa": "Reduced inside anaerobic cells to reactive intermediates that break DNA. Kills anaerobic bacteria and protozoa; no activity against aerobes.",
+ "moa": "Inside anaerobic cells it is reduced to reactive intermediates that break DNA. It kills anaerobic bacteria and protozoa and has no activity against aerobes.",
  "adverse": {
   "common": [
    "A metallic taste, nausea and loss of appetite are common.",
@@ -113,7 +113,7 @@
   "Take care in active disease of the brain, epilepsy and severe liver disease."
  ],
  "boxed": [
-  "Carcinogenic in mice and rats: avoid unnecessary use and keep to recognised indications"
+  "It causes cancer in mice and rats, so avoid unnecessary use and keep to recognised indications."
  ],
  "admin": [
   "Infuse 500 mg in 100 mL over 20 to 60 minutes. No dilution is needed.",

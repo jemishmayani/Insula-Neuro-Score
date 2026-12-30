@@ -1,5 +1,5 @@
 {
- "summary": "Intermediate-acting aminosteroid neuromuscular blocker with almost no histamine release or cardiovascular effect. It is supplied as a powder, and its active metabolite can accumulate during long ICU infusions.",
+ "summary": "Vecuronium is an intermediate-acting aminosteroid neuromuscular blocker with almost no histamine release or effect on the circulation. It is supplied as a powder. Its active metabolite can accumulate during long ICU infusions.",
  "adult": [
   {
    "for": "Intubation",
@@ -49,62 +49,62 @@
  ],
  "paeds_note": "",
  "renal": [
-  "Well tolerated in patients prepared by dialysis",
-  "Anephric patients in emergencies: consider a lower first dose",
-  "The active metabolite accumulates with long ICU infusions in kidney failure"
+  "Patients prepared by dialysis tolerate it well.",
+  "In an emergency consider a lower first dose for a patient without kidneys.",
+  "Its active metabolite accumulates during long ICU infusions in kidney failure."
  ],
  "hepatic": [
-  "Cirrhosis or cholestasis prolongs recovery, which may double; no specific dose guidance"
+  "Cirrhosis or cholestasis can double the recovery time. There is no specific dose guidance."
  ],
  "pregnancy": [
-  "Use it only if it is clearly needed",
-  "At caesarean after suxamethonium, 0.04 to 0.08 mg/kg was used with good Apgar scores",
-  "Magnesium for eclampsia enhances the block"
+  "Use it only if it is clearly needed.",
+  "At caesarean section 0.04 to 0.08 mg/kg after suxamethonium was used with good Apgar scores.",
+  "Magnesium for eclampsia strengthens the block."
  ],
  "lactation": [
   "It is not known whether it enters milk, so use it with caution"
  ],
- "moa": "Competitive nicotinic antagonist at the motor end plate, with intermediate duration and minimal histamine release. Its 3-desacetyl metabolite is about half as potent and is renally excreted.",
+ "moa": "It competes with acetylcholine at nicotinic receptors on the motor end plate. It has an intermediate duration and releases very little histamine. Its 3-desacetyl metabolite is about half as potent and is excreted by the kidney.",
  "adverse": {
   "common": [
-   "Usually haemodynamically neutral",
-   "Residual weakness after surgery if not fully reversed"
+   "It usually has no effect on the circulation.",
+   "Weakness can remain after surgery if it is not fully reversed."
   ],
   "serious": [
-   "Long ICU use: prolonged paralysis, muscle weakness and atrophy",
-   "Immune: anaphylaxis",
-   "Residual paralysis and respiratory compromise",
-   "Awareness if sedation is inadequate"
+   "Long use in the ICU can cause prolonged paralysis, muscle weakness and atrophy.",
+   "Anaphylaxis can occur.",
+   "Paralysis can remain and compromise breathing.",
+   "The patient may be aware if sedation is inadequate."
   ]
  },
  "interactions": [
-  "Aminoglycosides, tetracyclines, polymyxins and colistin: prolonged block",
-  "Magnesium salts: enhanced block",
-  "Volatile anaesthetics: enhanced block",
-  "Chronic phenytoin or carbamazepine: likely shorter block; monitor with a nerve stimulator",
-  "Do not mix with alkaline solutions such as thiopental"
+  "Aminoglycosides, tetracyclines, polymyxins and colistin prolong the block.",
+  "Magnesium salts strengthen the block.",
+  "Volatile anaesthetics strengthen the block.",
+  "Long-term phenytoin or carbamazepine is likely to shorten the block. Monitor with a nerve stimulator.",
+  "Do not mix it with alkaline solutions such as thiopental."
  ],
  "contra": [
-  "Hypersensitivity to vecuronium or bromide",
-  "No means to ventilate and secure the airway"
+  "Do not give it after hypersensitivity to vecuronium or bromide.",
+  "Do not give it without the means to ventilate and secure the airway."
  ],
  "cautions": [
-  "Myasthenia gravis and Lambert-Eaton syndrome: profound effect from small doses",
-  "Liver disease",
-  "Severe obesity: airway and ventilation difficulty",
-  "Stop before clinical brain death testing (Society of Critical Care Medicine)"
+  "Small doses have a profound effect in myasthenia gravis and Lambert-Eaton syndrome.",
+  "Take care in liver disease.",
+  "In severe obesity the airway and ventilation may be difficult.",
+  "Stop it before clinical brain death testing, as the Society of Critical Care Medicine advises."
  ],
  "boxed": [],
  "admin": [
-  "Reconstitute the powder to 1 mg/mL with sterile water; use within 24 hours (refrigerated)",
-  "Vials reconstituted with bacteriostatic water contain benzyl alcohol and are not for newborns",
-  "Do not give in the same line as alkaline drugs",
-  "Store segregated with a paralysing agent warning label"
+  "Reconstitute the powder to 1 mg/mL with sterile water, keep it refrigerated and use it within 24 hours.",
+  "Vials reconstituted with bacteriostatic water contain benzyl alcohol and are not for newborns.",
+  "Do not give it in the same line as alkaline drugs.",
+  "Store it apart from other drugs, with a warning label for a paralysing agent."
  ],
  "monitor": [
-  "Train-of-four",
-  "Depth of sedation",
-  "Kidney and liver function with long infusions"
+  "Monitor with train-of-four.",
+  "Check the depth of sedation.",
+  "Check kidney and liver function during long infusions."
  ],
  "refs": [
   "nmb_vec",

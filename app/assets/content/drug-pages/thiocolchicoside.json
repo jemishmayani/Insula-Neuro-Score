@@ -1,5 +1,5 @@
 {
- "summary": "Muscle relaxant used for short courses as an add-on for painful muscle contracture in acute spinal conditions. EU limits it to 7 days orally or 5 days IM because a metabolite damages dividing cells.",
+ "summary": "Thiocolchicoside is a muscle relaxant. Short courses are added to other treatment for painful muscle contracture in acute spinal conditions. The EU limits it to 7 days orally or 5 days IM, because a metabolite damages dividing cells.",
  "adult": [
   {
    "for": "Painful muscle contracture in acute spinal pathology (16 years and older)",
@@ -24,58 +24,58 @@
  "paeds": [],
  "paeds_note": "Contraindicated under 16 years.",
  "renal": [
-  "No data; keep to the short course and lowest dose"
+  "There are no data. Keep to the short course and the lowest dose."
  ],
  "hepatic": [
-  "Avoid in liver disease; hepatitis has been reported, mostly with NSAIDs or paracetamol"
+  "Avoid it in liver disease. Hepatitis has been reported, mostly with NSAIDs or paracetamol."
  ],
  "pregnancy": [
-  "Contraindicated throughout pregnancy (aneuploidy risk)",
-  "Women of childbearing potential must use effective contraception"
+  "It is contraindicated throughout pregnancy, because of the aneuploidy risk.",
+  "Women who could become pregnant must use effective contraception."
  ],
  "lactation": [
-  "It is contraindicated"
+  "It is contraindicated."
  ],
- "moa": "Acts as a GABA-A receptor modulator with a myorelaxant effect; it also antagonises glycine receptors, which explains its proconvulsant risk. Its metabolite 3-demethylthiocolchicine can cause abnormal chromosome numbers in dividing cells.",
+ "moa": "It modulates GABA-A receptors and relaxes muscle. It also blocks glycine receptors, which explains why it can cause seizures. Its metabolite 3-demethylthiocolchicine can give dividing cells an abnormal number of chromosomes.",
  "adverse": {
   "common": [
-   "Gut: diarrhoea and stomach pain, also nausea and vomiting",
-   "Nervous system: drowsiness",
-   "Skin: itching, urticaria"
+   "Diarrhoea and stomach pain are common. Nausea and vomiting may occur.",
+   "Drowsiness may occur.",
+   "Itching and urticaria may occur."
   ],
   "serious": [
-   "Seizures, especially in epilepsy or brain injury",
-   "Angioedema and anaphylaxis, mainly after IM injection",
-   "Vasovagal syncope after IM injection",
-   "Cytolytic or cholestatic hepatitis"
+   "Seizures can occur, especially in epilepsy or brain injury.",
+   "Angioedema and anaphylaxis can occur, mainly after an IM injection.",
+   "The patient can faint after an IM injection.",
+   "Cytolytic or cholestatic hepatitis can occur."
   ]
  },
  "interactions": [
-  "NSAIDs and paracetamol: severe hepatitis reported with combined use (Indian label)",
-  "Other sedatives and alcohol: more drowsiness"
+  "Severe hepatitis has been reported with NSAIDs and paracetamol (Indian label).",
+  "Other sedatives and alcohol add to drowsiness."
  ],
  "contra": [
-  "Pregnancy and breastfeeding",
-  "Women of childbearing potential without contraception",
-  "Under 16 years",
-  "Hypersensitivity"
+  "Do not give it in pregnancy or breastfeeding.",
+  "Do not give it to a woman who could become pregnant without contraception.",
+  "Do not give it under 16 years.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Epilepsy, recent craniotomy or head injury: avoid or use with great care",
-  "Men: possible effect on fertility from aneuploidy",
-  "Indian fixed-dose combinations with aceclofenac or etoricoxib: check the course length"
+  "In epilepsy, recent craniotomy or head injury avoid it or use it with great care.",
+  "In men aneuploidy may affect fertility.",
+  "Indian fixed-dose combinations contain aceclofenac or etoricoxib, so check the course length."
  ],
  "boxed": [
-  "European Medicines Agency 2013: restricted to short courses at limited doses because a metabolite causes aneuploidy, a risk for birth defects, miscarriage, reduced male fertility and cancer"
+  "In 2013 the European Medicines Agency restricted it to short courses at limited doses. A metabolite causes aneuploidy, which risks birth defects, miscarriage, reduced male fertility and cancer."
  ],
  "admin": [
-  "Stop if diarrhoea develops",
-  "Confirm a woman is not pregnant before starting"
+  "Stop it if diarrhoea develops.",
+  "Confirm that a woman is not pregnant before starting."
  ],
  "monitor": [
-  "Pregnancy status",
-  "Seizures in at-risk patients",
-  "Liver symptoms if combined with an NSAID or paracetamol"
+  "Check pregnancy status.",
+  "Watch for seizures in patients at risk.",
+  "With an NSAID or paracetamol ask about liver symptoms."
  ],
  "refs": [
   "pn_ema_tcc",

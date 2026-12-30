@@ -1,5 +1,5 @@
 {
- "summary": "P2Y12 antagonist antiplatelet. Used with aspirin for 21 days after minor stroke or high-risk TIA, alone for secondary stroke prevention, and around carotid or intracranial stenting and flow diversion.",
+ "summary": "Clopidogrel is an antiplatelet that blocks P2Y12. It is given with aspirin for 21 days after a minor stroke or high-risk TIA, and alone for secondary stroke prevention. It is also used around carotid or intracranial stenting and flow diversion.",
  "adult": [
   {
    "for": "Minor stroke (NIHSS 3 or less) or high-risk TIA (ABCD2 4 or more), within 24 hours",
@@ -51,61 +51,61 @@
  "paeds": [],
  "paeds_note": "Safety and efficacy in children have not been established; specialist use only.",
  "renal": [
-  "No dose change; limited experience in severe impairment, so watch for bleeding"
+  "No dose change is needed. Experience in severe impairment is limited, so watch for bleeding."
  ],
  "hepatic": [
-  "Moderate impairment: use with caution (bleeding tendency)",
-  "Severe impairment: contraindicated in the UK and EU SmPC"
+  "In moderate impairment use it with caution, because the patient may bleed easily.",
+  "The UK and EU labels contraindicate it in severe impairment."
  ],
  "pregnancy": [
-  "Limited human data; avoid unless clearly needed"
+  "Human data are limited, so avoid it unless it is clearly needed."
  ],
  "lactation": [
-  "Unknown in humans; UK SmPC advises stopping breastfeeding"
+  "It is not known whether it enters human milk. The UK label advises stopping breastfeeding."
  ],
- "moa": "A prodrug activated mainly by CYP2C19 in the liver. The active metabolite irreversibly blocks the platelet P2Y12 ADP receptor for the life of the platelet, about 7 to 10 days.",
+ "moa": "It is a prodrug that CYP2C19 in the liver activates. The active metabolite irreversibly blocks the platelet P2Y12 ADP receptor for the life of the platelet, about 7 to 10 days.",
  "adverse": {
   "common": [
-   "Bleeding: bruising, nosebleeds, GI bleeding",
-   "Gut: diarrhoea, dyspepsia, abdominal pain",
-   "Skin: rash, itching"
+   "Bruising, nosebleeds and gastrointestinal bleeding are common.",
+   "Diarrhoea, dyspepsia and abdominal pain may occur.",
+   "Rash and itching may occur."
   ],
   "serious": [
-   "Major bleeding, including intracranial haemorrhage",
-   "Thrombotic thrombocytopenic purpura, rarely fatal",
-   "Severe neutropenia or agranulocytosis (rare)",
-   "Hypersensitivity cross-reacting with other thienopyridines"
+   "Major bleeding can occur, including intracranial haemorrhage.",
+   "Thrombotic thrombocytopenic purpura can occur and is rarely fatal.",
+   "Severe neutropenia or agranulocytosis is rare.",
+   "A patient who reacted to another thienopyridine may react to it too."
   ]
  },
  "interactions": [
-  "Omeprazole and esomeprazole (CYP2C19 inhibitors): weaker effect; use pantoprazole instead",
-  "Opioids (morphine): delayed and reduced absorption",
-  "Repaglinide: levels rise several-fold; avoid",
-  "Aspirin, NSAIDs, anticoagulants, SSRIs and SNRIs: bleeding",
-  "Fluconazole, fluvoxamine, moclobemide: less activation"
+  "Omeprazole and esomeprazole inhibit CYP2C19 and weaken its effect, so use pantoprazole.",
+  "Opioids such as morphine delay and reduce its absorption.",
+  "Repaglinide levels rise several-fold, so avoid it.",
+  "Aspirin, NSAIDs, anticoagulants, SSRIs and SNRIs add to bleeding.",
+  "Fluconazole, fluvoxamine and moclobemide reduce its activation."
  ],
  "contra": [
-  "Active pathological bleeding, such as peptic ulcer or intracranial haemorrhage",
-  "Severe liver impairment (UK SmPC)",
-  "Hypersensitivity"
+  "Do not give it during active pathological bleeding, such as peptic ulcer or intracranial haemorrhage.",
+  "The UK label excludes severe liver impairment.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Not for routine use when anticoagulation is needed",
-  "Premature stopping after a stent raises stent thrombosis and stroke risk: discuss with the interventionist",
-  "Elective surgery: stop 5 days before when antiplatelet effect is not wanted"
+  "It is not for routine use when anticoagulation is needed.",
+  "Stopping it early after a stent raises the risk of stent thrombosis and stroke, so discuss it with the interventionist.",
+  "Stop it 5 days before elective surgery when its antiplatelet effect is not wanted."
  ],
  "boxed": [
-  "Weaker effect in CYP2C19 poor metabolisers (two loss-of-function alleles); consider another P2Y12 inhibitor when known"
+  "It works less well in CYP2C19 poor metabolisers, who carry two loss-of-function alleles. Consider another P2Y12 inhibitor when this is known."
  ],
  "admin": [
-  "Take with or without food",
-  "Tablets can be crushed for nasogastric use",
-  "Indian aspirin plus clopidogrel combination tablets: confirm both doses and the plan to stop aspirin at 21 days"
+  "Take it with or without food.",
+  "Tablets can be crushed for a nasogastric tube.",
+  "With Indian tablets that combine aspirin and clopidogrel, confirm both doses and the plan to stop aspirin at 21 days."
  ],
  "monitor": [
-  "Signs of bleeding and haemoglobin",
-  "Platelet count if TTP suspected",
-  "Adherence after stenting"
+  "Look for signs of bleeding, and check haemoglobin.",
+  "Check the platelet count if TTP is suspected.",
+  "After stenting, confirm that the patient takes it."
  ],
  "refs": [
   "opd_plavix",

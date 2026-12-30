@@ -1,5 +1,5 @@
 {
- "summary": "Triptan with a nasal spray, which helps when vomiting makes tablets useless. The nasal route is also used for cluster headache attacks when injected sumatriptan is not possible.",
+ "summary": "Zolmitriptan is a triptan with a nasal spray, which helps when vomiting makes tablets useless. The spray is also used for cluster headache attacks when injected sumatriptan is not possible.",
  "adult": [
   {
    "for": "Acute migraine",
@@ -47,56 +47,56 @@
  ],
  "paeds_note": "Tablets are not established under 18.",
  "renal": [
-  "No dose change; care if CrCl is under 15 mL/min"
+  "No dose change is needed. Take care if CrCl is under 15 mL/min."
  ],
  "hepatic": [
-  "Moderate or severe impairment: 1.25 mg by mouth, not above 5 mg/day in severe disease",
-  "Nasal spray not recommended"
+  "In moderate or severe impairment give 1.25 mg by mouth, and not above 5 mg/day in severe disease.",
+  "The nasal spray is not recommended."
  ],
  "pregnancy": [
-  "Less evidence than sumatriptan, which is preferred"
+  "There is less evidence than for sumatriptan, which is preferred."
  ],
  "lactation": [
   "Sumatriptan is preferred"
  ],
- "moa": "Stimulates 5-HT1B and 5-HT1D receptors, narrowing dilated cranial vessels and blocking release of CGRP from trigeminal nerves.",
+ "moa": "It stimulates 5-HT1B and 5-HT1D receptors. This narrows dilated cranial vessels and blocks CGRP release from trigeminal nerves.",
  "adverse": {
   "common": [
-   "Odd taste (spray)",
-   "Tingling, dizziness, sleepiness",
-   "Tightness in the neck, throat or chest"
+   "The spray may leave an odd taste.",
+   "Tingling, dizziness and sleepiness may occur.",
+   "The neck, throat or chest may feel tight."
   ],
   "serious": [
-   "Coronary spasm, myocardial infarction",
-   "Stroke",
-   "Bowel ischaemia",
-   "Serotonin syndrome",
-   "Medication-overuse headache"
+   "Coronary spasm and myocardial infarction can occur.",
+   "Stroke can occur.",
+   "The bowel can become ischaemic.",
+   "Serotonin syndrome can occur.",
+   "Overuse can cause medication-overuse headache."
   ]
  },
  "interactions": [
-  "Another triptan or an ergot within 24 hours: contraindicated",
-  "MAO-A inhibitors within 2 weeks: contraindicated",
-  "Cimetidine: maximum 2.5 mg per dose and 5 mg/day",
-  "SSRIs and SNRIs: watch for serotonin syndrome"
+  "Another triptan or an ergot within 24 hours is contraindicated.",
+  "An MAO-A inhibitor within 2 weeks is contraindicated.",
+  "With cimetidine the maximum is 2.5 mg per dose and 5 mg/day.",
+  "With SSRIs and SNRIs watch for serotonin syndrome."
  ],
  "contra": [
-  "Coronary disease or vasospasm",
-  "Past stroke or TIA; hemiplegic or basilar migraine",
-  "Peripheral vascular or ischaemic bowel disease",
-  "Uncontrolled hypertension",
-  "Accessory-pathway arrhythmia"
+  "Do not give it in coronary disease or vasospasm.",
+  "Do not give it after a stroke or TIA, or in hemiplegic or basilar migraine.",
+  "Do not give it in peripheral vascular or ischaemic bowel disease.",
+  "Do not give it in uncontrolled hypertension.",
+  "Do not give it in arrhythmia with an accessory pathway."
  ],
  "cautions": [
-  "Several cardiovascular risk factors: assess the heart first"
+  "If there are several cardiovascular risk factors, assess the heart first."
  ],
  "admin": [
-  "Take early in the headache, not during aura alone",
-  "Prime nothing: each nasal device holds one dose"
+  "Take it early in the headache, not during aura alone.",
+  "Do not prime the nasal device, because each one holds one dose."
  ],
  "monitor": [
-  "Use on fewer than 10 days a month",
-  "Chest symptoms after the first dose"
+  "Keep use to fewer than 10 days a month.",
+  "Ask about chest symptoms after the first dose."
  ],
  "refs": [
   "r7_zomig",

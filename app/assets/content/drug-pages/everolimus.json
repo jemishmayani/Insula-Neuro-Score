@@ -1,5 +1,5 @@
 {
- "summary": "Shrinks subependymal giant cell astrocytoma and reduces focal seizures in tuberous sclerosis, guided by blood level. It slows wound healing, so stop it around surgery. Antiseizure enzyme inducers cut its level sharply.",
+ "summary": "Everolimus shrinks subependymal giant cell astrocytoma and reduces focal seizures in tuberous sclerosis, guided by blood level. It slows wound healing, so stop it around surgery. Antiseizure drugs that induce enzymes cut its level sharply.",
  "adult": [
   {
    "for": "SEGA in tuberous sclerosis, not suitable for curative resection",
@@ -51,57 +51,57 @@
   }
  ],
  "renal": [
-  "No dose change"
+  "No dose change is needed."
  ],
  "hepatic": [
-  "SEGA or seizures, severe impairment: start 2.5 mg/m²",
-  "Cancer or angiomyolipoma: lower dose by severity"
+  "For SEGA or seizures in severe impairment start with 2.5 mg/m².",
+  "For cancer or angiomyolipoma lower the dose by severity."
  ],
  "pregnancy": [
-  "Can harm the fetus: contraception during and for 8 weeks after"
+  "It can harm the fetus. Use contraception during treatment and for 8 weeks after."
  ],
  "lactation": [
-  "Do not breastfeed until 2 weeks after stopping"
+  "Do not breastfeed until 2 weeks after stopping."
  ],
- "moa": "Blocks mTORC1, which is overactive when TSC1 or TSC2 is lost, and so slows cell growth and abnormal excitability.",
+ "moa": "It blocks mTORC1, which is overactive when TSC1 or TSC2 is lost. This slows cell growth and abnormal excitability.",
  "adverse": {
   "common": [
-   "Mouth ulcers",
-   "Infections, fever",
-   "Diarrhoea, rash, tiredness"
+   "Mouth ulcers are common.",
+   "Infections and fever may occur.",
+   "Diarrhoea, rash and tiredness may occur."
   ],
   "serious": [
-   "Non-infectious pneumonitis",
-   "Serious infection",
-   "Kidney failure, proteinuria",
-   "Poor wound healing",
-   "High glucose and lipids",
-   "Low blood counts",
-   "Angioedema, more so with ACE inhibitors"
+   "Pneumonitis without infection can occur.",
+   "Serious infection can occur.",
+   "Kidney failure and proteinuria can occur.",
+   "Wounds can heal poorly.",
+   "Glucose and lipids can rise.",
+   "Blood counts can fall.",
+   "Angioedema can occur, more often with ACE inhibitors."
   ]
  },
  "interactions": [
-  "Phenytoin, carbamazepine, phenobarbital and rifampicin: may need double the dose; recheck the trough",
-  "Azoles, macrolides and verapamil raise the level; cannabidiol does too",
-  "Live vaccines: avoid"
+  "With phenytoin, carbamazepine, phenobarbital or rifampicin it may need double the dose. Check the trough again.",
+  "Azoles, macrolides, verapamil and cannabidiol raise its level.",
+  "Avoid live vaccines."
  ],
  "contra": [
-  "Hypersensitivity to everolimus, sirolimus or temsirolimus"
+  "Do not give it after hypersensitivity to everolimus, sirolimus or temsirolimus."
  ],
  "cautions": [
-  "Active infection, including hepatitis B",
-  "Before surgery: see how to give"
+  "Take care in active infection, including hepatitis B.",
+  "Before surgery follow the advice under how to give it."
  ],
  "admin": [
-  "Same time daily, always with or always without food",
-  "Never mix the two tablet forms to make up a dose",
-  "Stop at least 1 week before planned surgery; wait at least 2 weeks after major surgery and until healed"
+  "Take it at the same time daily, always with or always without food.",
+  "Never mix the two tablet forms to make up a dose.",
+  "Stop it at least 1 week before planned surgery. After major surgery wait at least 2 weeks and until the wound has healed."
  ],
  "monitor": [
-  "Trough 1 to 2 weeks after starting or any change in dose, form or interacting drug",
-  "Blood count, creatinine, urine protein, glucose, lipids",
-  "New cough or breathlessness",
-  "MRI for SEGA size"
+  "Check the trough 1 to 2 weeks after starting or after any change in dose, form or interacting drug.",
+  "Check the blood count, creatinine, urine protein, glucose and lipids.",
+  "Ask about new cough or breathlessness.",
+  "Follow SEGA size with MRI."
  ],
  "refs": [
   "r7_afinitor"

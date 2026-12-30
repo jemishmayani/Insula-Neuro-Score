@@ -1,5 +1,5 @@
 {
- "summary": "Old antihistamine that also blocks serotonin. It is the usual oral antidote for moderate serotonin syndrome, and an option for preventing migraine in children.",
+ "summary": "Cyproheptadine is an old antihistamine that also blocks serotonin. It is the usual oral antidote for moderate serotonin syndrome, and an option for preventing migraine in children.",
  "adult": [
   {
    "for": "Serotonin syndrome (off-label)",
@@ -53,52 +53,52 @@
   }
  ],
  "renal": [
-  "Use with care: clearance falls"
+  "Clearance falls, so use it with care."
  ],
  "hepatic": [
-  "Lower doses"
+  "Use lower doses."
  ],
  "pregnancy": [
-  "Limited data; use only if needed"
+  "Data are limited, so use it only if needed."
  ],
  "lactation": [
-  "Avoid: sedates the infant and may lower milk supply"
+  "Avoid it. It sedates the infant and may lower the milk supply."
  ],
- "moa": "Blocks serotonin 5-HT1A and 5-HT2A receptors and histamine H1 receptors, with mild anticholinergic action.",
+ "moa": "It blocks serotonin 5-HT1A and 5-HT2A receptors and histamine H1 receptors, and has a mild anticholinergic action.",
  "adverse": {
   "common": [
-   "Sleepiness",
-   "Dry mouth",
-   "Increased appetite and weight gain"
+   "Sleepiness is common.",
+   "The mouth may be dry.",
+   "Appetite and weight increase."
   ],
   "serious": [
-   "Delirium, urinary retention",
-   "Paradoxical excitement in children",
-   "Seizures in overdose"
+   "Delirium and urinary retention can occur.",
+   "Children can become excited instead of sleepy.",
+   "An overdose can cause seizures."
   ]
  },
  "interactions": [
-  "MAO inhibitors: contraindicated by the label (stronger anticholinergic effects)",
-  "Alcohol and sedatives: additive",
-  "Makes SSRIs less effective"
+  "The label contraindicates it with MAO inhibitors, which strengthen its anticholinergic effects.",
+  "Alcohol and sedatives add to the sleepiness.",
+  "It makes SSRIs less effective."
  ],
  "contra": [
-  "Newborns and premature infants, and breastfeeding",
-  "Narrow-angle glaucoma",
-  "Urinary retention or bowel obstruction",
-  "Use with an MAO inhibitor (label)"
+  "Do not give it to newborns, premature infants or breastfeeding mothers.",
+  "Do not give it in narrow-angle glaucoma.",
+  "Do not give it in urinary retention or bowel obstruction.",
+  "The label contraindicates it with an MAO inhibitor."
  ],
  "cautions": [
-  "Older people: falls and confusion",
-  "Its anticholinergic action can hide or worsen fever from anticholinergic poisoning, which looks similar"
+  "Older people are prone to falls and confusion.",
+  "Anticholinergic poisoning looks similar, and cyproheptadine can hide or worsen its fever."
  ],
  "admin": [
-  "Crush tablets for a feeding tube",
-  "Stop the serotonergic drug first and give benzodiazepines: this is an add-on"
+  "Crush the tablets for a feeding tube.",
+  "It is an add-on. Stop the serotonergic drug first and give benzodiazepines."
  ],
  "monitor": [
-  "Temperature, clonus, tone and heart rate",
-  "Sedation and urine output"
+  "Follow temperature, clonus, tone and heart rate.",
+  "Watch sedation and urine output."
  ],
  "refs": [
   "r6_cypro",

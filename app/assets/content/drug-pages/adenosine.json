@@ -1,5 +1,5 @@
 {
- "summary": "Ultra-short-acting antiarrhythmic given as a rapid IV bolus. It converts supraventricular tachycardia and, in larger doses, gives seconds of asystole to soften an aneurysm during clipping.",
+ "summary": "Adenosine is an ultra-short-acting antiarrhythmic given as a rapid IV bolus. It converts supraventricular tachycardia. In larger doses it gives seconds of asystole, which softens an aneurysm during clipping.",
  "adult": [
   {
    "for": "Paroxysmal supraventricular tachycardia",
@@ -49,46 +49,46 @@
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Endogenous compound; used for SVT in pregnancy when needed"
+  "The body makes it naturally. It is used for SVT in pregnancy when needed."
  ],
  "lactation": [
-  "Very short half-life; no special precautions"
+  "Its half-life is very short, so no special precautions are needed."
  ],
- "moa": "Activates A1 receptors in the AV node, briefly blocking conduction, and A2A receptors on vessels, causing vasodilation. Cleared from blood within seconds.",
+ "moa": "It activates A1 receptors in the AV node, which briefly blocks conduction, and A2A receptors on vessels, which dilates them. Blood clears it within seconds.",
  "adverse": {
   "common": [
-   "Flushing, chest tightness, dyspnoea",
-   "Headache, light-headedness",
-   "Brief sense of impending doom"
+   "Flushing, chest tightness and breathlessness are common.",
+   "Headache and light-headedness may occur.",
+   "Patients may briefly feel that they are about to die, so warn them."
   ],
   "serious": [
-   "Prolonged asystole or heart block",
-   "Bronchospasm",
-   "Atrial fibrillation or ventricular arrhythmia"
+   "Asystole or heart block can be prolonged.",
+   "Bronchospasm can occur.",
+   "Atrial fibrillation or a ventricular arrhythmia can occur."
   ]
  },
  "interactions": [
-  "Dipyridamole: greatly enhances effect",
-  "Theophylline and caffeine: block effect",
-  "Carbamazepine: more heart block"
+  "Dipyridamole greatly strengthens its effect.",
+  "Theophylline and caffeine block its effect.",
+  "Carbamazepine adds to heart block."
  ],
  "contra": [
-  "Second- or third-degree AV block or sick sinus syndrome without a pacemaker",
-  "Hypersensitivity"
+  "Do not give it in second- or third-degree AV block or sick sinus syndrome without a pacemaker.",
+  "Do not give it to a patient with hypersensitivity to it."
  ],
  "cautions": [
-  "Asthma or COPD with bronchospasm",
-  "Heart transplant recipients are very sensitive"
+  "Take care in asthma or COPD with bronchospasm.",
+  "Heart transplant recipients are very sensitive to it."
  ],
  "boxed": [],
  "admin": [
-  "Give as fast as possible into a large vein, then flush with 20 mL saline",
-  "Record a rhythm strip during the dose"
+  "Give it as fast as possible into a large vein, then flush with 20 mL of saline.",
+  "Record a rhythm strip during the dose."
  ],
  "monitor": [
-  "Continuous ECG",
-  "Blood pressure",
-  "Defibrillator and pacing ready"
+  "Monitor the ECG continuously.",
+  "Check blood pressure.",
+  "Have a defibrillator and pacing ready."
  ],
  "refs": [
   "r4_adenosine",

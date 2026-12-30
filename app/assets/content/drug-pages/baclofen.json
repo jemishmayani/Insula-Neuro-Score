@@ -1,5 +1,5 @@
 {
- "summary": "GABA-B agonist muscle relaxant for spasticity of spinal or cerebral origin, given orally or by intrathecal pump. Never stop it suddenly.",
+ "summary": "Baclofen is a GABA-B agonist that relaxes muscle. It treats spasticity of spinal or cerebral origin, by mouth or by intrathecal pump. Never stop it suddenly.",
  "adult": [
   {
    "for": "Spasticity (multiple sclerosis, spinal cord injury, cerebral origin)",
@@ -40,66 +40,66 @@
  ],
  "paeds_note": "Data under 1 year are very limited. Intrathecal use in children is specialist only.",
  "renal": [
-  "Mostly excreted unchanged: impairment or haemodialysis, start about 5 mg/day",
-  "End-stage kidney disease: only if benefit clearly outweighs risk; toxicity seen even at 5 mg/day",
-  "Haemodialysis can be used to treat severe toxicity"
+  "The kidney excretes most of it unchanged. In impairment or on haemodialysis start with about 5 mg/day.",
+  "In end-stage kidney disease use it only if the benefit clearly outweighs the risk. Toxicity has occurred even at 5 mg/day.",
+  "Haemodialysis can treat severe toxicity."
  ],
  "hepatic": [
-  "No dose change expected; liver plays little role",
-  "Can raise liver enzymes, so use with caution"
+  "No dose change is expected, because the liver plays little role.",
+  "It can raise liver enzymes, so use it with caution."
  ],
  "pregnancy": [
-  "Use only if vital, especially in the first trimester",
-  "Neonatal withdrawal, including seizures, after use through pregnancy"
+  "Use it only if it is vital, especially in the first trimester.",
+  "After use through pregnancy the newborn can have withdrawal, including seizures."
  ],
  "lactation": [
-  "Passes into milk in very small amounts; no infant effects expected"
+  "Very small amounts pass into milk, and no effect on the infant is expected."
  ],
- "moa": "Activates GABA-B receptors in the spinal cord, reducing calcium entry and release of excitatory transmitters, which inhibits mono- and polysynaptic reflexes and lowers tone.",
+ "moa": "It activates GABA-B receptors in the spinal cord, which reduces calcium entry and the release of excitatory transmitters. This inhibits mono- and polysynaptic reflexes and lowers tone.",
  "adverse": {
   "common": [
-   "Nervous system: drowsiness, dizziness, confusion, headache",
-   "Musculoskeletal: hypotonia and weakness that can impair walking",
-   "Gut: nausea, constipation",
-   "Urinary frequency or retention"
+   "Drowsiness, dizziness, confusion and headache are common.",
+   "Low tone and weakness may impair walking.",
+   "Nausea and constipation may occur.",
+   "The patient may pass urine often or retain it."
   ],
   "serious": [
-   "Withdrawal on abrupt stopping or pump failure: hallucinations, seizures, high fever, rebound spasticity, rhabdomyolysis, multiorgan failure, death",
-   "Overdose or renal accumulation: encephalopathy, coma, respiratory depression",
-   "Lowered seizure threshold",
-   "Hallucinations and psychosis, more in older people"
+   "Sudden stopping or pump failure can cause hallucinations, seizures, high fever, rebound spasticity, rhabdomyolysis, multiorgan failure and death.",
+   "Overdose, or accumulation in kidney impairment, can cause encephalopathy, coma and respiratory depression.",
+   "The seizure threshold can fall.",
+   "Hallucinations and psychosis can occur, more often in older people."
   ]
  },
  "interactions": [
-  "Alcohol, opioids, benzodiazepines, gabapentinoids: additive sedation and respiratory depression",
-  "Antihypertensives: additive hypotension",
-  "Tricyclic antidepressants: more hypotonia",
-  "Nephrotoxic drugs or falling kidney function: accumulation"
+  "Alcohol, opioids, benzodiazepines and gabapentinoids add to sedation and respiratory depression.",
+  "Antihypertensives add to hypotension.",
+  "Tricyclic antidepressants lower tone further.",
+  "With nephrotoxic drugs or falling kidney function it accumulates."
  ],
  "contra": [
-  "Hypersensitivity to baclofen",
-  "Intrathecal: active infection or IV administration"
+  "Do not give it after hypersensitivity to baclofen.",
+  "Do not give the intrathecal form in active infection, and never give it IV."
  ],
  "cautions": [
-  "Kidney impairment",
-  "Epilepsy",
-  "Psychosis or confusion",
-  "Respiratory disease",
-  "Spasticity that helps posture or transfers: excessive relaxation can reduce function"
+  "Take care in kidney impairment.",
+  "Take care in epilepsy.",
+  "Take care in psychosis or confusion.",
+  "Take care in respiratory disease.",
+  "If spasticity helps posture or transfers, too much relaxation can reduce function."
  ],
  "boxed": [
-  "Intrathecal baclofen: abrupt withdrawal from any cause can progress to rhabdomyolysis, multiorgan failure and death"
+  "Suddenly stopping intrathecal baclofen, from any cause, can progress to rhabdomyolysis, multiorgan failure and death."
  ],
  "admin": [
-  "Give with food or milk to reduce nausea",
-  "On admission or when nil by mouth, keep doses going by tube where possible",
-  "Stop by tapering over 1 to 2 weeks"
+  "Give it with food or milk to reduce nausea.",
+  "On admission or when the patient is nil by mouth, keep doses going by tube where possible.",
+  "Taper it over 1 to 2 weeks when stopping."
  ],
  "monitor": [
-  "Tone, function and falls",
-  "Kidney function",
-  "Sedation and confusion",
-  "Pump patients: refill dates, reservoir volume and early withdrawal signs"
+  "Check tone and function, and ask about falls.",
+  "Check kidney function.",
+  "Watch for sedation and confusion.",
+  "In pump patients check refill dates, reservoir volume and early signs of withdrawal."
  ],
  "refs": [
   "d09_lioresal_uk",

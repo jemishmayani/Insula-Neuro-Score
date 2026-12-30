@@ -1,5 +1,5 @@
 {
- "summary": "Potent parenteral NSAID for short-term moderately severe pain, giving analgesia close to a moderate opioid dose. Treatment is capped at 5 days, and the label contraindicates it in cerebrovascular bleeding and before major surgery.",
+ "summary": "Ketorolac is a potent injected NSAID for short-term, moderately severe pain. Its pain relief is close to that of a moderate opioid dose. Treatment stops at 5 days. The label contraindicates it in cerebrovascular bleeding and before major surgery.",
  "adult": [
   {
    "for": "Short-term moderately severe postoperative pain, under 65 years",
@@ -57,81 +57,81 @@
  "paeds": [],
  "paeds_note": "The US label says ketorolac is not indicated in children; safety below 17 years is not established.",
  "renal": [
-  "Contraindicated in advanced renal impairment or risk of renal failure from volume depletion",
-  "Moderately raised creatinine: use the reduced dose (15 mg every 6 hours, maximum 60 mg/day)",
-  "Correct hypovolaemia before the first dose"
+  "It is contraindicated in advanced renal impairment, or when volume depletion puts the kidney at risk of failure.",
+  "When creatinine is moderately raised use the reduced dose (15 mg every 6 hours, maximum 60 mg/day).",
+  "Correct hypovolaemia before the first dose."
  ],
  "hepatic": [
-  "Use with caution in liver disease",
-  "Stop if signs of liver disease, eosinophilia or rash develop"
+  "Use it with caution in liver disease.",
+  "Stop it if signs of liver disease, eosinophilia or a rash develop."
  ],
  "pregnancy": [
-  "Avoid from about 30 weeks (premature ductal closure)",
-  "20 to 30 weeks: limit dose and duration",
-  "Contraindicated during labour and delivery"
+  "Avoid it from about 30 weeks, because the ductus can close early.",
+  "From 20 to 30 weeks limit the dose and duration.",
+  "It is contraindicated during labour and delivery."
  ],
  "lactation": [
-  "Passes into milk in low amounts (about 0.4% of the maternal dose); use with caution"
+  "Low amounts pass into milk (about 0.4% of the maternal dose). Use it with caution."
  ],
- "moa": "Strongly inhibits COX-1 and COX-2, blocking prostaglandin synthesis. It inhibits platelet function, and its renal and GI toxicity rise with dose, duration, age and volume depletion.",
+ "moa": "It strongly inhibits COX-1 and COX-2, which blocks prostaglandin synthesis. It inhibits platelets. Harm to the kidney and gut rises with dose, duration, age and volume depletion.",
  "adverse": {
   "common": [
-   "Gastrointestinal: abdominal pain, dyspepsia, nausea",
-   "Nervous system: headache, drowsiness, dizziness",
-   "Fluid: oedema",
-   "Local: injection site pain"
+   "Abdominal pain, indigestion and nausea are common.",
+   "Headache, drowsiness and dizziness may occur.",
+   "Oedema may occur.",
+   "The injection site may hurt."
   ],
   "serious": [
-   "Bleeding: surgical-site and postoperative bleeding",
-   "Gastrointestinal: ulceration, bleeding and perforation",
-   "Renal: acute kidney injury",
-   "Cardiovascular: thrombotic events, hypertension",
-   "Immune: anaphylactoid reactions, bronchospasm, severe skin reactions"
+   "The surgical site can bleed, and bleeding can follow surgery.",
+   "The gut can ulcerate, bleed and perforate.",
+   "Acute kidney injury can occur.",
+   "Thrombotic events and hypertension can occur.",
+   "Anaphylactoid reactions, bronchospasm and severe skin reactions can occur."
   ]
  },
  "interactions": [
-  "Aspirin and other NSAIDs: contraindicated",
-  "Probenecid and pentoxifylline: contraindicated",
-  "Anticoagulants, therapeutic heparin, antiplatelets, SSRIs and SNRIs: higher bleeding risk",
-  "ACE inhibitors, ARBs and diuretics: renal impairment",
-  "Lithium and methotrexate: raised levels and toxicity"
+  "Aspirin and other NSAIDs are contraindicated.",
+  "Probenecid and pentoxifylline are contraindicated.",
+  "Anticoagulants, therapeutic heparin, antiplatelets, SSRIs and SNRIs add to bleeding.",
+  "ACE inhibitors, ARBs and diuretics with it can impair the kidney.",
+  "It raises lithium and methotrexate levels and makes them more toxic."
  ],
  "contra": [
-  "Suspected or confirmed cerebrovascular bleeding, bleeding disorder, incomplete haemostasis or high bleeding risk",
-  "Prophylactic analgesia before any major surgery",
-  "Active or previous peptic ulcer or GI bleeding",
-  "Advanced renal impairment or volume depletion",
-  "Pain around CABG surgery",
-  "Aspirin, other NSAIDs, probenecid or pentoxifylline",
-  "Intrathecal or epidural use",
-  "Labour and delivery",
-  "Aspirin- or NSAID-induced allergy"
+  "Do not give it in suspected or confirmed cerebrovascular bleeding, a bleeding disorder, incomplete haemostasis or a high bleeding risk.",
+  "Do not give it to prevent pain before any major surgery.",
+  "Do not give it in active or previous peptic ulcer or GI bleeding.",
+  "Do not give it in advanced renal impairment or volume depletion.",
+  "Do not give it for pain around CABG surgery.",
+  "Do not give it with aspirin, other NSAIDs, probenecid or pentoxifylline.",
+  "Do not give it into the CSF or epidural space.",
+  "Do not give it during labour and delivery.",
+  "Do not give it if aspirin or an NSAID has caused an allergy."
  ],
  "cautions": [
-  "Age 65 or over, weight under 50 kg",
-  "After cranial surgery: PROSPECT could not conclude on safety after craniotomy",
-  "Name confusion with ketamine (Ketalar): check drug and strength"
+  "Take care at age 65 or over and at a weight under 50 kg.",
+  "The PROSPECT group could not conclude whether it is safe after craniotomy.",
+  "Its name is easily confused with ketamine (Ketalar), so check the drug and strength."
  ],
  "boxed": [
-  "Maximum 5 days of injection and tablets combined",
-  "GI bleeding, ulceration and perforation",
-  "Cardiovascular thrombotic events; contraindicated around CABG",
-  "Renal failure risk; correct hypovolaemia first",
-  "Bleeding risk; contraindicated in cerebrovascular bleeding and before major surgery",
-  "Lower doses at 65 years or older, under 50 kg, or with raised creatinine",
-  "Hypersensitivity reactions; not for intrathecal or epidural use"
+  "Give it for at most 5 days, injection and tablets combined.",
+  "It can cause GI bleeding, ulceration and perforation.",
+  "It can cause cardiovascular thrombotic events and is contraindicated around CABG.",
+  "It can cause renal failure, so correct hypovolaemia first.",
+  "It can cause bleeding. It is contraindicated in cerebrovascular bleeding and before major surgery.",
+  "Use lower doses at 65 years or older, under 50 kg, or with raised creatinine.",
+  "Hypersensitivity reactions can occur. It is not for intrathecal or epidural use."
  ],
  "admin": [
-  "IV: bolus over at least 15 seconds",
-  "IM: slowly and deep into the muscle",
-  "Do not give intrathecally or epidurally (contains alcohol)",
-  "Record the start date and stop by day 5"
+  "Give an IV bolus over at least 15 seconds.",
+  "Give an IM dose slowly and deep into the muscle.",
+  "Do not give it intrathecally or epidurally, because it contains alcohol.",
+  "Record the start date, and stop by day 5."
  ],
  "monitor": [
-  "Creatinine, urine output and potassium",
-  "Wound and drain output",
-  "Signs of GI bleeding",
-  "Number of days of treatment"
+  "Check creatinine, urine output and potassium.",
+  "Check the wound and drain output.",
+  "Look for signs of GI bleeding.",
+  "Count the days of treatment."
  ],
  "refs": [
   "an_ketorolac",

@@ -1,5 +1,5 @@
 {
- "summary": "Reversible oral P2Y12 antagonist that does not need liver activation. Used with aspirin for a short course after minor stroke or high-risk TIA, and for acute coronary syndrome.",
+ "summary": "Ticagrelor is an oral antiplatelet that blocks P2Y12 reversibly and does not need activation in the liver. It is used with aspirin for a short course after a minor stroke or high-risk TIA, and for acute coronary syndrome.",
  "adult": [
   {
    "for": "Minor ischaemic stroke (NIHSS 5 or less) or high-risk TIA",
@@ -42,68 +42,68 @@
  "paeds": [],
  "paeds_note": "Not established in children; a trial in sickle cell disease did not show benefit.",
  "renal": [
-  "No dose change is needed",
-  "Not studied in dialysis; exposure is higher on haemodialysis and it is not dialysable"
+  "No dose change is needed.",
+  "It has not been studied in dialysis. Exposure is higher on haemodialysis, which does not remove it."
  ],
  "hepatic": [
-  "Avoid it in severe impairment",
-  "Moderate impairment: limited data, higher exposure; weigh risk and benefit",
-  "Mild: no change"
+  "Avoid it in severe impairment.",
+  "In moderate impairment data are limited and exposure is higher, so weigh the risk and benefit.",
+  "No change is needed in mild impairment."
  ],
  "pregnancy": [
-  "Human data limited to case reports; animal studies showed harm at high doses",
-  "Use only if the benefit is clear"
+  "Human data are limited to case reports. Animal studies showed harm at high doses.",
+  "Use it only if the benefit is clear."
  ],
  "lactation": [
-  "Breastfeeding is not recommended (label)"
+  "The label does not recommend breastfeeding."
  ],
- "moa": "Binds the platelet P2Y12 ADP receptor reversibly and blocks ADP-driven activation. It acts directly and also through an active metabolite. Platelet function returns as the drug clears, over 3 to 5 days.",
+ "moa": "It binds the platelet P2Y12 ADP receptor reversibly and blocks activation by ADP. It acts directly and through an active metabolite. Platelet function returns as the drug clears, over 3 to 5 days.",
  "adverse": {
   "common": [
-   "Respiratory: dyspnoea in about 14 to 21%, usually mild and self-limiting",
-   "Haematological: bruising, epistaxis, minor bleeding",
-   "CNS: dizziness; gastrointestinal: nausea, diarrhoea",
-   "Raised uric acid and creatinine"
+   "Breathlessness occurs in about 14 to 21%. It is usually mild and settles by itself.",
+   "Bruising, nosebleeds and minor bleeding are common.",
+   "Dizziness, nausea and diarrhoea may occur.",
+   "Uric acid and creatinine may rise."
   ],
   "serious": [
-   "Major and fatal bleeding, including intracranial haemorrhage",
-   "Ventricular pauses, bradyarrhythmia and AV block",
-   "Central sleep apnoea and Cheyne-Stokes breathing"
+   "Major and fatal bleeding can occur, including intracranial haemorrhage.",
+   "Ventricular pauses, bradyarrhythmia and AV block can occur.",
+   "Central sleep apnoea and Cheyne-Stokes breathing can occur."
   ]
  },
  "interactions": [
-  "Strong CYP3A inhibitors (clarithromycin, ketoconazole, ritonavir): avoid",
-  "Strong CYP3A inducers (rifampicin, phenytoin, carbamazepine, phenobarbital): avoid; effect becomes unreliable",
-  "Aspirin above 100 mg daily: reduces benefit",
-  "Simvastatin or lovastatin above 40 mg daily: avoid; rosuvastatin levels rise",
-  "Digoxin: monitor levels",
-  "Morphine and other opioids: slower, weaker absorption",
-  "Anticoagulants, other antiplatelets, NSAIDs: more bleeding"
+  "Avoid strong CYP3A inhibitors (clarithromycin, ketoconazole and ritonavir).",
+  "Avoid strong CYP3A inducers (rifampicin, phenytoin, carbamazepine and phenobarbital), because its effect becomes unreliable.",
+  "Aspirin above 100 mg daily reduces its benefit.",
+  "Avoid simvastatin or lovastatin above 40 mg daily. Rosuvastatin levels rise.",
+  "Monitor digoxin levels.",
+  "Morphine and other opioids slow and weaken its absorption.",
+  "Anticoagulants, other antiplatelets and NSAIDs add to bleeding."
  ],
  "contra": [
-  "History of intracranial haemorrhage",
-  "Active pathological bleeding",
-  "Hypersensitivity to ticagrelor"
+  "Do not give it after any intracranial haemorrhage.",
+  "Do not give it during active pathological bleeding.",
+  "Do not give it after hypersensitivity to ticagrelor."
  ],
  "cautions": [
-  "Sick sinus syndrome or high-grade AV block without a pacemaker",
-  "Asthma or COPD (dyspnoea)",
-  "Can give falsely negative functional tests for heparin-induced thrombocytopenia"
+  "Take care in sick sinus syndrome or high-grade AV block without a pacemaker.",
+  "It causes breathlessness, so take care in asthma or COPD.",
+  "It can make functional tests for heparin-induced thrombocytopenia falsely negative."
  ],
  "boxed": [
   "Significant, sometimes fatal, bleeding. Do not use with active bleeding or prior intracranial haemorrhage. Do not start before urgent CABG.",
   "Aspirin doses above 100 mg daily reduce its effectiveness."
  ],
  "admin": [
-  "With or without food",
-  "Tablets can be crushed in water and swallowed or given through a nasogastric tube",
-  "Missed dose: take the next one at the usual time",
-  "Stop 5 days before surgery with major bleeding risk where possible; restart once haemostasis is secure"
+  "Take it with or without food.",
+  "Tablets can be crushed in water and swallowed, or given through a nasogastric tube.",
+  "If a dose is missed, take the next one at the usual time.",
+  "Where possible stop it 5 days before surgery with a major risk of bleeding. Restart it once haemostasis is secure."
  ],
  "monitor": [
-  "Signs of bleeding; haemoglobin if suspected",
-  "Heart rate and rhythm in those at risk of bradycardia",
-  "Breathlessness"
+  "Look for signs of bleeding, and check haemoglobin if you suspect it.",
+  "Check heart rate and rhythm in patients at risk of bradycardia.",
+  "Ask about breathlessness."
  ],
  "refs": [
   "r3a_brilinta",

@@ -49,57 +49,57 @@
   "CrCl 30 to 59 mL/min: 400 to 1400 mg/day in 2 doses",
   "CrCl 15 to 29: 200 to 700 mg once daily",
   "CrCl 15 or below: 100 to 300 mg once daily, less if lower",
-  "Haemodialysis: supplementary 125 to 350 mg after each 4 hours of dialysis"
+  "On haemodialysis give a supplementary 125 to 350 mg after each 4 hours of dialysis."
  ],
  "hepatic": [
   "No dose change is needed, because it is not metabolised"
  ],
  "pregnancy": [
-  "Cohort data do not show a clear rise in major malformations",
-  "Neonatal withdrawal reported when combined with opioids near delivery"
+  "Cohort data do not show a clear rise in major malformations.",
+  "Withdrawal in the newborn has been reported when it was combined with opioids near delivery."
  ],
  "lactation": [
-  "Passes into breast milk; effects on the infant unknown, so watch for sedation"
+  "It passes into breast milk, and its effects on the infant are unknown. Watch for sedation."
  ],
- "moa": "Binds the alpha-2-delta subunit of voltage-gated calcium channels and reduces release of excitatory neurotransmitters. Despite its name, it has no direct action at GABA receptors.",
+ "moa": "It binds the alpha-2-delta subunit of voltage-gated calcium channels and reduces the release of excitatory neurotransmitters. Despite its name, it has no direct action at GABA receptors.",
  "adverse": {
   "common": [
-   "Nervous system: dizziness, somnolence, ataxia, fatigue",
-   "Peripheral oedema and weight gain",
-   "Vision: blurring, diplopia",
-   "Children 3 to 12: emotional lability, hostility, hyperkinesia"
+   "Dizziness, sleepiness, ataxia and tiredness are common.",
+   "The ankles may swell, and weight may increase.",
+   "Vision may blur or double.",
+   "Children aged 3 to 12 may have mood swings, hostility or overactivity."
   ],
   "serious": [
-   "Respiratory depression with opioids or lung disease",
-   "DRESS and multiorgan hypersensitivity",
-   "Anaphylaxis and angioedema",
-   "Misuse and dependence; seizures on abrupt stopping",
-   "Suicidal thoughts (class warning)"
+   "With opioids or in lung disease breathing can be depressed.",
+   "DRESS and hypersensitivity of several organs can occur.",
+   "Anaphylaxis and angioedema can occur.",
+   "Misuse and dependence can occur. Stopping it suddenly can cause seizures.",
+   "Suicidal thoughts can occur (class warning)."
   ]
  },
  "interactions": [
-  "Opioids and other CNS depressants: sedation and respiratory depression; morphine raises gabapentin levels",
-  "Aluminium or magnesium antacids: lower absorption; give gabapentin at least 2 hours after",
-  "No cytochrome P450 interactions"
+  "Opioids and other CNS depressants add to sedation and respiratory depression. Morphine raises gabapentin levels.",
+  "Aluminium or magnesium antacids lower its absorption, so give it at least 2 hours after them.",
+  "It has no cytochrome P450 interactions."
  ],
  "contra": [
-  "Hypersensitivity to gabapentin"
+  "Do not give it after hypersensitivity to gabapentin."
  ],
  "cautions": [
-  "Older people and those on opioids: start low",
-  "History of substance misuse",
-  "Taper over at least 1 week when stopping"
+  "In older people and those on opioids start low.",
+  "Take care after substance misuse.",
+  "Taper it over at least 1 week when stopping."
  ],
  "boxed": [],
  "admin": [
-  "Three doses a day are needed because of the short half-life",
-  "Can be taken with or without food",
-  "Higher single doses are absorbed less well, so split large doses"
+  "Give it three times a day, because its half-life is short.",
+  "Take it with or without food.",
+  "Higher single doses are absorbed less well, so split large doses."
  ],
  "monitor": [
-  "Kidney function",
-  "Sedation and breathing with opioids",
-  "Mood and behaviour, especially in children"
+  "Check kidney function.",
+  "With opioids watch sedation and breathing.",
+  "Watch mood and behaviour, especially in children."
  ],
  "refs": [
   "opd_neurontin",

@@ -1,5 +1,5 @@
 {
- "summary": "Anti-pseudomonal penicillin with a beta-lactamase inhibitor for hospital pneumonia, intra-abdominal and soft tissue infection. Not recommended for meningitis or ventriculitis.",
+ "summary": "Piperacillin-tazobactam is a penicillin with a beta-lactamase inhibitor that covers Pseudomonas. It treats hospital pneumonia and intra-abdominal and soft tissue infection. It is not recommended for meningitis or ventriculitis.",
  "adult": [
   {
    "for": "CNS infection",
@@ -68,57 +68,57 @@
  "renal": [
   "CrCl 20 to 40 mL/min: 2.25 g every 6 hours (pneumonia 3.375 g every 6 hours)",
   "CrCl under 20 mL/min: 2.25 g every 8 hours (pneumonia 2.25 g every 6 hours)",
-  "Haemodialysis: 2.25 g every 12 hours (pneumonia every 8 hours) plus 0.75 g after each session"
+  "On haemodialysis give 2.25 g every 12 hours (every 8 hours in pneumonia), plus 0.75 g after each session."
  ],
  "hepatic": [
   "No dose change is needed"
  ],
  "pregnancy": [
-  "Crosses the placenta; human data limited; penicillins are generally used when needed"
+  "It crosses the placenta, and human data are limited. Penicillins are generally used when needed."
  ],
  "lactation": [
-  "Piperacillin passes into milk in small amounts; generally compatible"
+  "Small amounts of piperacillin pass into milk, and it is generally compatible with breastfeeding."
  ],
- "moa": "Piperacillin blocks cell-wall synthesis; tazobactam inhibits many beta-lactamases. Covers Pseudomonas, Enterobacterales, anaerobes and enterococci (ampicillin-sensitive); unreliable for ESBL bacteraemia.",
+ "moa": "Piperacillin blocks cell-wall synthesis, and tazobactam inhibits many beta-lactamases. The pair covers Pseudomonas, Enterobacterales, anaerobes and ampicillin-sensitive enterococci. It is unreliable for ESBL bacteraemia.",
  "adverse": {
   "common": [
-   "Gastrointestinal: diarrhoea, nausea",
-   "Skin: rash",
-   "Laboratory: hypokalaemia, raised liver enzymes",
-   "Local: phlebitis"
+   "Diarrhoea and nausea are common.",
+   "A rash may appear.",
+   "Potassium may fall, and liver enzymes may rise.",
+   "Phlebitis may occur."
   ],
   "serious": [
-   "Anaphylaxis and severe skin reactions",
-   "Clostridioides difficile infection",
-   "Seizures or neuromuscular excitability at high doses in kidney impairment",
-   "Bleeding, leukopenia or neutropenia on long courses",
-   "Acute kidney injury in critical illness, more with vancomycin",
-   "Haemophagocytic lymphohistiocytosis (rare)"
+   "Anaphylaxis and severe skin reactions can occur.",
+   "Clostridioides difficile infection can follow.",
+   "High doses in kidney impairment can cause seizures or overexcite nerve and muscle.",
+   "Long courses can cause bleeding, leukopenia or neutropenia.",
+   "Acute kidney injury can occur in critical illness, more often with vancomycin.",
+   "Haemophagocytic lymphohistiocytosis is rare."
   ]
  },
  "interactions": [
-  "Vancomycin: more acute kidney injury",
-  "Non-depolarising neuromuscular blockers (vecuronium): prolonged block",
-  "Methotrexate: reduced clearance",
-  "Heparin and oral anticoagulants: check coagulation more often",
-  "Aminoglycosides: inactivated if mixed in the same bag"
+  "Vancomycin adds to acute kidney injury.",
+  "It prolongs the block from non-depolarising neuromuscular blockers such as vecuronium.",
+  "It reduces methotrexate clearance.",
+  "With heparin and oral anticoagulants check coagulation more often.",
+  "Aminoglycosides are inactivated if they are mixed in the same bag."
  ],
  "contra": [
-  "Allergy to penicillins, cephalosporins or beta-lactamase inhibitors"
+  "Do not give it in allergy to penicillins, cephalosporins or beta-lactamase inhibitors."
  ],
  "cautions": [
-  "Sodium load: 2.84 mmol per gram of piperacillin",
-  "Choose by local antibiogram; very widely used in Indian hospitals"
+  "It carries 2.84 mmol of sodium per gram of piperacillin.",
+  "It is very widely used in Indian hospitals, so choose by the local antibiogram."
  ],
  "boxed": [],
  "admin": [
-  "IV infusion over 30 minutes; extended infusion by local protocol",
-  "Give aminoglycosides separately"
+  "Infuse it IV over 30 minutes, or longer by local protocol.",
+  "Give aminoglycosides separately."
  ],
  "monitor": [
-  "Kidney function, especially with vancomycin",
-  "Blood count on courses over 21 days",
-  "Electrolytes, including potassium and sodium"
+  "Check kidney function, especially with vancomycin.",
+  "Check the blood count on courses over 21 days.",
+  "Check electrolytes, including potassium and sodium."
  ],
  "refs": [
   "ab_piptaz_pi",
