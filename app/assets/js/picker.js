@@ -40,8 +40,8 @@
   function place() {
     if (!open) return;
     var vv = global.visualViewport, H = vv ? vv.height : innerHeight, W = innerWidth, r = open.sel.getBoundingClientRect(), box = open.box, pad = 12;
-    var w = Math.min(W - 2 * pad, Math.max(r.width, open.long ? 300 : 200)), x = Math.max(pad, Math.min(r.left, W - w - pad));
-    var below = H - r.bottom - 8 - pad, above = r.top - 8 - pad, need = Math.min(open.want || 420, 460);
+    var w = Math.min(W - 2 * pad, Math.max(r.width, open.long ? 340 : 200)), x = Math.max(pad, Math.min(r.left, W - w - pad));
+    var below = H - r.bottom - 8 - pad, above = r.top - 8 - pad, need = Math.min(open.want || 460, 460);
     var up = below < need && above > below, room = Math.max(up ? above : below, 0);
     box.style.width = w + "px"; box.style.left = x + "px";
     if (room < Math.min(need, 260)) { box.style.top = pad + "px"; box.style.bottom = "auto"; room = H - 2 * pad; }   // a keyboard, or a very small screen
@@ -60,9 +60,9 @@
         return '<div class="dd-g' + (on ? " is-open" : "") + '" role="group" aria-label="' + esc(g.label) + '"><button type="button" class="dd-h" aria-expanded="' + on + '"><span class="dd-t">' + esc(g.label) + '</span><span class="dd-n">' + g.items.length + "</span>" + UI.icon("chevron") + '</button><div class="dd-b"><div class="dd-in">' + g.items.map(optHTML).join("") + "</div></div></div>";
       }).join("") + '<p class="dd-none" hidden>Nothing matches</p></div></div>';
     (sel.closest("dialog[open]") || document.body).appendChild(el);
-    open = { sel: sel, el: el, box: el.querySelector(".dd"), long: n >= SEARCH_FROM || named.length > 0 }; sel.setAttribute("data-dd-open", "");
+    open = { sel: sel, el: el, box: el.querySelector(".dd"), long: n >= SEARCH_FROM || named.length > 0 || [].some.call(sel.options, function (o) { return o.textContent.length > 22; }) }; sel.setAttribute("data-dd-open", "");
     if (el.showPopover) { el.setAttribute("popover", "manual"); try { el.showPopover(); } catch (e) {} }   // above everything, dialogs included
-    open.want = open.box.scrollHeight + (open.long ? 60 : 4); place(); window.addEventListener("resize", place); if (global.visualViewport) global.visualViewport.onresize = place;
+    open.want = 0; place(); open.want = open.box.scrollHeight + (named.length ? 60 : 4); place(); window.addEventListener("resize", place); if (global.visualViewport) global.visualViewport.onresize = place;
     var cur = el.querySelector('.dd-o[aria-selected="true"]'), list = el.querySelector(".dd-list");
     if (cur) { list.scrollTop = cur.getBoundingClientRect().top - list.getBoundingClientRect().top - list.clientHeight / 2 + 24; }
     (keys ? cur || el.querySelector(".dd-o, .dd-h") : open.box).focus({ preventScroll: true });
