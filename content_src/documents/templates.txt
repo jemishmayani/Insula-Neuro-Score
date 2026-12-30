@@ -1,0 +1,772 @@
+=== admission
+title: Neurosurgical history and examination
+section: Admission
+summary: Full admission note, from history to plan.
+---
+# Patient
+Name:
+Age and sex:
+UHID / IP no.:
+Date and time:
+Informant: [patient | relative | referral letter]
+# Presenting complaint
+Complaint and duration:
+# History
+Onset and course: [sudden | gradual | progressive | fluctuating | static]
+Headache, vomiting, blurred vision:
+Loss of consciousness:
+Seizures:
+Weakness or numbness:
+Speech, swallowing, vision or hearing:
+Bladder and bowel:
+Trauma, with mechanism and time:
+# Past history
+Diabetes, hypertension, heart, lung, kidney, liver:
+Previous surgery or anaesthetic problems:
+Medicines, with last dose of blood thinner:
+Allergies: [none known]
+Tobacco, alcohol:
+# General examination
+Pulse, BP, SpO2, temperature, respiratory rate:
+Airway and breathing: [own airway | oxygen | intubated and ventilated]
+Glucose:
+Scalp, spine, other injuries:
+# Neurological examination
+GCS:
+Pupils: [equal and reacting | right larger | left larger | right not reacting | left not reacting | both not reacting]
+Higher functions and speech: [normal | dysarthria | expressive aphasia | receptive aphasia | cannot be tested]
+Fundus: [normal | papilloedema | not seen]
+Cranial nerves:
+Tone:
+Power, right upper and lower limb:
+Power, left upper and lower limb:
+Reflexes:
+Plantars: [both flexor | right extensor | left extensor | both extensor | mute]
+Sensation, with level if any:
+Coordination and gait:
+Neck stiffness: [absent | present | not tested]
+Bladder: [continent | retention | catheterised | incontinent]
+# Investigations
+CT or MRI:
+Blood results:
+# Impression
+Diagnosis:
+Score or grade:
+# Plan
+Plan:
+Discussed with:
+Relatives informed about:
+Doctor and signature:
+
+=== progress-ward
+title: Ward progress note
+section: Progress notes
+summary: Daily ward round note, problem by problem.
+---
+Date and time:
+Day of admission / day after surgery:
+Diagnosis and operation:
+# Subjective
+Complaints: [none | headache | vomiting | pain | fever | weakness]
+Overnight events:
+# Objective
+Pulse, BP, SpO2, temperature:
+Intake and output:
+GCS:
+Pupils: [equal and reacting | unequal | not reacting]
+Power: [unchanged | better | worse]
+New deficit: [none]
+Wound: [clean and dry | soaked | swollen | CSF leak]
+Drain: [none | in place | removed]
+Bladder and bowel:
+Results today:
+# Assessment
+Assessment: [stable | improving | worse]
+# Plan
+Medicines changed:
+Steroid and antiseizure plan:
+DVT prevention: [mechanical | medicine | on hold]
+Feeding and mobility:
+Investigations due:
+Planned discharge:
+Doctor and signature:
+
+=== progress-icu
+title: ICU progress note
+section: Progress notes
+summary: System-by-system note for the neuro ICU.
+---
+Date and time:
+Day in ICU / day after surgery:
+Diagnosis and operation:
+Events in the last 24 hours:
+# Neurological
+GCS, and whether sedated:
+Sedation and analgesia, with rates:
+Pupils: [equal and reacting | unequal | not reacting]
+Motor:
+Seizures or EEG:
+ICP and CPP:
+EVD: [none | open | clamped] level, output and colour:
+Last CT:
+# Respiratory
+Airway: [own | endotracheal tube | tracheostomy]
+Mode, FiO2, PEEP, rate:
+Blood gas:
+Chest:
+# Cardiovascular
+Rhythm, BP, MAP target:
+Vasopressor and rate:
+# Fluids, kidneys, metabolic
+Balance and urine output:
+Sodium, potassium, creatinine:
+Glucose:
+# Infection
+Temperature, WBC, cultures:
+Antibiotics and day:
+Lines and days:
+# Gut, blood, skin
+Feeding:
+Haemoglobin, platelets, INR:
+DVT prevention: [mechanical | medicine | on hold]
+Pressure areas:
+# Plan
+Targets for the next 24 hours:
+Plan:
+Family update:
+Doctor and signature:
+
+=== progress-postop
+title: First postoperative note
+section: Progress notes
+summary: Assessment in the first hours after surgery.
+---
+Date and time:
+Operation and time finished:
+Anaesthesia: [extubated | kept ventilated]
+# On arrival
+GCS now, and before surgery:
+Pupils: [equal and reacting | unequal | not reacting]
+Limb movement: [all four as before | new weakness]
+New deficit: [none]
+Pulse, BP, SpO2, temperature:
+Pain:
+Wound and drain:
+Urine output:
+# Orders
+Observations every:
+BP target:
+Head up: [30 degrees | flat]
+CT after surgery: [planned | done | only if worse]
+Antibiotic, steroid, antiseizure medicine:
+Fluids and when to feed:
+When to restart blood thinners:
+Call me if:
+Doctor and signature:
+
+=== op-craniotomy
+title: Craniotomy for tumour
+section: Operative notes
+summary: Supratentorial or posterior fossa tumour surgery.
+---
+Date, start and end time:
+Surgeon, assistant, anaesthetist:
+Diagnosis before surgery:
+Operation:
+Side checked: [right | left | midline]
+Anaesthesia and position: [general | awake] [supine | lateral | prone | sitting]
+Head fixation and navigation:
+Antibiotic, mannitol, dexamethasone, antiseizure medicine:
+# Findings
+Dura and brain: [slack | full | tense]
+Tumour, consistency, blood supply, plane:
+Relation to vessels and nerves:
+# Procedure
+Incision and flap:
+Burr holes and bone flap:
+Dural opening:
+Corridor and removal:
+Extent of removal: [gross total | near total | subtotal | biopsy]
+Monitoring: [none | stable | changed]
+Haemostasis:
+Dural closure: [watertight | graft | left open]
+Bone flap: [fixed | left out]
+Drain and closure:
+# End of operation
+Specimens sent:
+Blood loss and transfusion:
+Complications: [none]
+Counts: [correct]
+Condition: [extubated | ventilated]
+Plan after surgery:
+Surgeon and signature:
+
+=== op-asdh
+title: Craniotomy or craniectomy for acute haematoma
+section: Operative notes
+summary: Extradural, subdural or contusion evacuation, with or without the bone flap.
+---
+Date, start and end time:
+Surgeon, assistant, anaesthetist:
+Diagnosis and side:
+GCS and pupils before surgery:
+Time from injury to incision:
+Operation: [extradural evacuation | subdural evacuation | contusion evacuation | decompressive craniectomy]
+Position and head support:
+# Findings
+Skull: [intact | fracture]
+Dura: [slack | tense | torn]
+Clot, site and thickness:
+Source of bleeding:
+Brain after evacuation: [pulsatile and slack | full | bulging]
+# Procedure
+Incision and flap:
+Bone flap size:
+Temporal decompression to the middle fossa floor: [yes | no]
+Dural opening and evacuation:
+Haemostasis:
+Dura: [closed | duroplasty | hitched]
+Bone flap: [replaced | in abdomen | in bone bank | discarded]
+ICP monitor or EVD:
+Drain and closure:
+# End of operation
+Blood loss and transfusion:
+Complications: [none]
+Pupils at the end:
+Condition: [extubated | ventilated]
+Plan after surgery:
+Surgeon and signature:
+
+=== op-csdh
+title: Burr holes for chronic subdural haematoma
+section: Operative notes
+summary: One or two burr holes with a drain.
+---
+Date, start and end time:
+Surgeon, assistant, anaesthetist:
+Diagnosis and side: [right | left | both]
+Blood thinner stopped or reversed:
+Anaesthesia: [local with sedation | general]
+Position:
+# Procedure
+Incision and burr holes:
+Dura opened, fluid: [dark, under pressure | mixed | clear]
+Irrigation until clear:
+Membranes:
+Brain expansion: [good | partial | poor]
+Drain: [subdural | subgaleal | none]
+Closure:
+# End of operation
+Specimen: [none | fluid | membrane]
+Complications: [none]
+Condition:
+Plan for drain, posture and blood thinner:
+Surgeon and signature:
+
+=== op-vpshunt
+title: Ventriculoperitoneal shunt
+section: Operative notes
+summary: Shunt type, setting and the check of flow.
+---
+Date, start and end time:
+Surgeon, assistant, anaesthetist:
+Diagnosis:
+Side and entry point: [right | left] [Kocher | Keen | Frazier]
+Position and antibiotic:
+Shunt make, valve and setting:
+# Procedure
+Scalp incision and burr hole:
+Ventricle entered at depth:
+CSF: [clear | blood-stained | turbid | under pressure]
+CSF sent for:
+Tunnelling:
+Abdominal entry:
+Flow at the lower end seen: [yes]
+Connections tied: [yes]
+Closure:
+# End of operation
+Complications: [none]
+Plan for posture, scan and valve:
+Surgeon and signature:
+
+=== op-acdf
+title: Anterior cervical discectomy and fusion
+section: Operative notes
+summary: Level, implant and the check of level.
+---
+Date, start and end time:
+Surgeon, assistant, anaesthetist:
+Diagnosis and level:
+Position and neck support:
+Side of approach: [right | left]
+Level confirmed on X-ray: [yes]
+# Procedure
+Dissection and retraction:
+Disc removed:
+Posterior ligament: [opened | left]
+Osteophytes and foramina:
+Cord and roots at the end: [free]
+Implant, type and size:
+Plate and screws:
+Final X-ray: [satisfactory]
+Haemostasis, drain and closure:
+# End of operation
+Monitoring: [none | stable | changed]
+Dural tear: [none | repaired]
+Blood loss:
+Complications: [none]
+Voice, swallowing and limb power on waking:
+Plan and collar:
+Surgeon and signature:
+
+=== op-lumbar
+title: Lumbar discectomy or decompression
+section: Operative notes
+summary: Micro, endoscopic or open decompression.
+---
+Date, start and end time:
+Surgeon, assistant, anaesthetist:
+Diagnosis, level and side:
+Position: [prone, abdomen free]
+Level confirmed on X-ray: [yes]
+Technique: [open | microscope | endoscope]
+# Procedure
+Incision and exposure:
+Bone removal:
+Ligamentum flavum:
+Root found: [compressed | swollen | adherent]
+Disc: [contained | extruded | sequestrated]
+Root at the end: [free and mobile]
+Dural tear: [none | repaired]
+Haemostasis, drain and closure:
+# End of operation
+Blood loss:
+Specimen:
+Complications: [none]
+Leg power and bladder on waking:
+Plan and mobilisation:
+Surgeon and signature:
+
+=== op-fixation
+title: Posterior spinal decompression and fixation
+section: Operative notes
+summary: Trauma, instability or tumour, with screws and rods.
+---
+Date, start and end time:
+Surgeon, assistant, anaesthetist:
+Diagnosis, level and ASIA grade before surgery:
+Position:
+Levels confirmed on X-ray: [yes]
+# Procedure
+Exposure:
+Screws, level, side and size:
+Screw check: [X-ray | CT | navigation | stimulation]
+Decompression levels:
+Dura and cord:
+Reduction and rods:
+Bone graft:
+Interbody device:
+Final X-ray: [satisfactory]
+Haemostasis, drain and closure:
+# End of operation
+Monitoring: [none | stable | changed]
+Dural tear: [none | repaired]
+Blood loss and transfusion:
+Complications: [none]
+Limb power on waking:
+Plan, brace and mobilisation:
+Surgeon and signature:
+
+=== counsel-guarded
+title: Counselling: guarded prognosis
+section: Counselling
+summary: Record of a talk with the family when the outlook is poor or uncertain.
+---
+Date, time and place:
+Present, with relation to the patient:
+Language, and interpreter if used:
+# What was explained
+Diagnosis in plain words:
+Condition now: [critical | unstable | stable but serious]
+What the scan and examination show:
+Treatment being given:
+What we expect, and how sure we are:
+The chance of death was explained: [yes]
+The chance of lasting disability was explained: [yes]
+What could still change the outlook:
+Options, with what each involves:
+# What the family said
+Their understanding, in their own words:
+Questions and answers:
+What matters most to the patient, as the family knows it:
+Decision or next step:
+Next meeting:
+# Signatures
+Doctor:
+Family member:
+Witness:
+
+=== counsel-surgery
+title: Counselling: surgical risks
+section: Counselling
+summary: Record of the talk before an operation. The consent form is separate.
+---
+Date, time and place:
+Present, with relation to the patient:
+Language, and interpreter if used:
+# What was explained
+Diagnosis and why surgery is advised:
+Operation, in plain words:
+What it is expected to achieve, and what it will not:
+Common risks discussed:
+Serious risks discussed: [bleeding | infection | stroke | new weakness | speech loss | seizures | CSF leak | need for another operation | death]
+Risks particular to this patient:
+Other choices, including no operation:
+Recovery, ICU stay and likely time in hospital:
+# Response
+Questions and answers:
+Understanding checked by asking them to explain it back: [yes]
+Decision: [wants surgery | wants time | declines | wants a second opinion]
+Consent form completed: [yes | not yet]
+Doctor:
+Patient or family member:
+
+=== counsel-status
+title: Counselling: neurological status update
+section: Counselling
+summary: Short record of a daily update to the family.
+---
+Date and time:
+Present, with relation to the patient:
+Condition today: [better | the same | worse]
+Awake and responding:
+Movement and speech:
+On the ventilator: [yes | no]
+What changed since the last talk:
+What we are watching for:
+Plan for the next day:
+Questions and answers:
+Doctor:
+Family member:
+
+=== discharge-summary
+title: Discharge summary
+section: Discharge
+summary: Diagnosis, course, condition at discharge and follow-up.
+---
+Name, age, sex, UHID:
+Admitted on / discharged on:
+Consultant:
+# Diagnosis
+Diagnosis:
+Other conditions:
+# Hospital course
+Presentation, with GCS and deficit on admission:
+Main investigations:
+Operation and date:
+Course after surgery:
+Complications: [none]
+Histology or culture: [awaited]
+# At discharge
+GCS and orientation:
+Deficit remaining:
+Walking: [independent | with help | bed-bound]
+Wound: [clean and dry]
+Bladder: [normal | catheter]
+Modified Rankin Scale:
+# Treatment
+Medicines, dose and how long:
+Steroid taper:
+Blood thinner, restart date:
+# Follow-up
+Suture removal on:
+Clinic on:
+Scan or test before the visit:
+Reports still awaited:
+Come back at once for:
+Emergency phone number:
+Doctor and signature:
+
+=== discharge-head
+title: Going home after a head injury
+section: Discharge
+summary: Written advice for the patient and family.
+---
+Name and date:
+You have had a head injury. The doctors have examined you and it is safe to go home. A responsible adult should stay with you for the next 24 hours.
+# Come back to hospital at once if there is
+- More sleepiness, or it is hard to wake the person
+- Headache that keeps getting worse
+- Repeated vomiting
+- A fit
+- Weakness or numbness of an arm or leg, or trouble speaking or walking
+- Confusion or strange behaviour
+- Clear fluid or blood from the nose or ear
+# For the next few days
+- Rest. Headache, tiredness and poor concentration are common and usually settle.
+- Do not drink alcohol. Do not take sleeping tablets unless a doctor has said so.
+- Do not drive, ride or work at heights until you feel fully well and your doctor agrees.
+- Do not return to contact sport until a doctor agrees.
+# Your medicines and visit
+Medicine for pain:
+Blood thinner: [none | stop until reviewed | continue]
+Next visit:
+Emergency phone number:
+
+=== discharge-cranial
+title: Going home after brain surgery
+section: Discharge
+summary: Written advice after a craniotomy, burr hole or shunt.
+---
+Name and date:
+Operation:
+# Come back to hospital at once if there is
+- A fit
+- Worse headache, vomiting or sleepiness
+- New weakness, numbness, or trouble speaking or seeing
+- Fever or neck stiffness
+- Redness, swelling, pus or clear fluid from the wound
+- Pain, redness or swelling of the calf, or sudden breathlessness
+# Looking after yourself
+Keep the wound dry until:
+Suture removal on:
+- Take antiseizure medicine at the same time each day. Do not stop it on your own.
+- Do not stop steroid tablets suddenly. Follow the written plan.
+Steroid plan:
+Bone removed: [no | yes, protect that side of the head]
+Driving: [not until your doctor agrees]
+# Your next visit
+Clinic on:
+Bring:
+Emergency phone number:
+
+=== discharge-spine
+title: Going home after spine surgery
+section: Discharge
+summary: Written advice after a discectomy, decompression or fixation.
+---
+Name and date:
+Operation:
+# Come back to hospital at once if there is
+- New or worse weakness or numbness of the legs or arms
+- Numbness around the genitals or back passage
+- Trouble passing urine, or loss of control of urine or stool
+- Fever, or redness, pus or clear fluid from the wound
+- Headache that is worse when you sit up
+- Pain, redness or swelling of the calf, or sudden breathlessness
+# Looking after yourself
+Keep the wound dry until:
+Suture removal on:
+Brace or collar: [none | when out of bed | all the time]
+Walking: [start short walks today and build up]
+Lifting limit and for how long:
+Return to work:
+# Your next visit
+Clinic on:
+Physiotherapy:
+Emergency phone number:
+
+=== referral
+title: Interdepartmental consultation
+section: Referral
+summary: Request to another department, with the question first.
+---
+To department:
+From, with phone:
+Date and time:
+Urgency: [now | today | within 24 hours | routine]
+Patient, age, sex, ward and bed:
+# The question
+What we would like you to do or answer:
+# Background
+Diagnosis and operation:
+Current state, with GCS and vitals:
+Relevant history and medicines:
+Blood thinner and last dose:
+Relevant results:
+What has been done so far:
+# Reply
+Seen by, date and time:
+Findings:
+Advice:
+Review again: [yes | no]
+
+=== handover-icu
+title: ICU handover
+section: Handover
+summary: One patient, in a fixed order, with if-then plans.
+---
+Bed, name, age:
+Illness severity: [stable | watch closely | unstable]
+Diagnosis, operation and day:
+# State now
+GCS, pupils, motor:
+Sedation and rates:
+ICP, CPP and EVD level:
+Airway and ventilator:
+BP target and vasopressor:
+Sodium and fluid plan:
+Glucose:
+Temperature, cultures, antibiotic day:
+Lines and drains:
+DVT prevention: [mechanical | medicine | on hold]
+Feeding:
+# To do this shift
+Tasks, with who and when:
+Results to chase:
+# If this happens, do this
+If ICP is above:
+If GCS falls by 2 or a pupil changes:
+If BP is outside target:
+If there is a fit:
+# Family and limits
+Family told about:
+Treatment limits: [full treatment | see note]
+Read back by the person taking over: [yes]
+Given by / taken by:
+
+=== handover-ward
+title: Ward handover
+section: Handover
+summary: Short handover for each ward patient.
+---
+Bed, name, age:
+Illness severity: [stable | watch closely | unstable]
+Situation, in one line:
+Background, operation and day:
+GCS and deficit now: [unchanged from morning | changed]
+Wound, drain, catheter:
+Blood thinner and DVT plan:
+To do overnight:
+Results to chase:
+If this happens, do this:
+Fasting for theatre: [no | yes, from]
+Read back by the person taking over: [yes]
+Given by / taken by:
+
+=== proc-evd
+title: External ventricular drain
+section: Procedures
+summary: Bedside or theatre EVD, with drain settings.
+---
+Date, time and place:
+Operator, assistant:
+Indication: [hydrocephalus | intraventricular haemorrhage | raised ICP | infection]
+Consent from:
+Platelets, INR, blood thinner:
+Time-out done: [yes]
+Side and entry point: [right | left] [Kocher]
+Anaesthesia: [local | sedation | general]
+Antibiotic:
+# Procedure
+Skin preparation and full drapes: [yes]
+Burr hole and dura:
+Passes:
+Depth at the skull:
+CSF: [clear | blood-stained | turbid | under pressure]
+Opening pressure:
+Tunnelled length and fixation:
+Closed system connected: [yes]
+# After
+Drain level above the reference point:
+Drain: [open | clamped]
+Hourly output limit:
+CSF sent for:
+Complications: [none]
+Pupils and GCS after:
+Scan after placement:
+Operator and signature:
+
+=== proc-cvc
+title: Central line
+section: Procedures
+summary: Site, ultrasound, aseptic steps and position check.
+---
+Date, time and place:
+Operator, supervisor:
+Indication:
+Consent from:
+Platelets, INR:
+Site and side: [internal jugular | subclavian | femoral] [right | left]
+Time-out done: [yes]
+# Procedure
+Hand hygiene, cap, mask, gown, gloves, full drape: [yes]
+Skin: [chlorhexidine in alcohol, dried]
+Local anaesthetic:
+Ultrasound used: [yes | no]
+Passes:
+Wire seen in the vein before dilating: [yes]
+Catheter, lumens and length fixed at:
+Blood drawn from and flush through every lumen: [yes]
+Guidewire removed and seen whole: [yes]
+Sutured and dressed: [yes]
+# After
+Chest X-ray: [tip in good position | not needed | awaited]
+Pneumothorax: [none seen]
+Complications: [none]
+Safe to use: [yes]
+Review need for the line on:
+Operator and signature:
+
+=== proc-lp
+title: Lumbar puncture
+section: Procedures
+summary: Opening pressure, tests sent and safety checks.
+---
+Date, time and place:
+Operator, supervisor:
+Indication:
+Consent from:
+Scan before the puncture: [no mass effect | not indicated]
+Platelets, INR, blood thinner and last dose:
+Position: [lateral | sitting]
+# Procedure
+Aseptic technique: [yes]
+Level: [L3-L4 | L4-L5]
+Needle, type and size:
+Attempts:
+Opening pressure, cm of CSF, lying on the side:
+CSF: [clear | turbid | blood-stained | xanthochromic]
+Volume removed:
+Closing pressure:
+Stylet replaced before the needle came out: [yes]
+# Tests sent
+CSF for: [cells | protein | glucose | Gram stain and culture | TB PCR | viral PCR | cytology | oligoclonal bands]
+Blood glucose at the same time:
+# After
+Complications: [none]
+Leg power and sensation: [normal]
+Advice given on headache: [yes]
+Operator and signature:
+
+=== proc-trache
+title: Tracheostomy
+section: Procedures
+summary: Surgical or percutaneous, with tube details.
+---
+Date, time and place:
+Operator, assistant, airway doctor:
+Indication: [long ventilation | airway protection | upper airway obstruction]
+Consent from:
+Platelets, INR, blood thinner:
+Neck and cervical spine: [clear | unstable, neck kept neutral]
+Technique: [surgical | percutaneous]
+# Procedure
+Position and FiO2:
+Incision and dissection:
+Tracheal rings:
+Bronchoscope or ultrasound used: [yes | no]
+Tube, make and size:
+Cuff and depth:
+Position confirmed by capnography: [yes]
+Both lungs heard: [yes]
+Fixation: [sutures and tapes | tapes]
+Stay sutures: [none | placed]
+# After
+Lowest SpO2 and any drop in BP or rise in ICP:
+Bleeding: [none]
+Complications: [none]
+Chest X-ray:
+First tube change not before:
+Spare tubes and dilator at the bedside: [yes]
+Operator and signature:

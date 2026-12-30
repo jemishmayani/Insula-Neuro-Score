@@ -66,7 +66,7 @@ async def main():
                 await pg.goto(U + "#/drugs/d/" + d["id"]); await pg.wait_for_selector(".drug-summary")
                 secs = [x.replace("acc-", "") for x in await pg.locator(".drug-page details.acc").evaluate_all("es => es.map(e => e.id)")]
                 ok = all(k in secs for k in MUST) and secs == [k for k in ORDER if k in secs]
-                ok &= await pg.locator(".phead .dose-btn").count() == 1
+                ok &= await pg.locator(".phead button.dose-btn").count() == 1
                 ok &= (await pg.locator(".mono-hero .status-pill").count()) == 1 and (await pg.locator(".mono-hero [data-ptab]").count()) == 0
                 ok &= await pg.locator(".drug-page details.acc[open]").evaluate_all("es => es.map(e => e.id)") == ["acc-uses", "acc-adult"]
                 ok &= (await pg.locator(".mono-hero .alert-chip").count()) == (1 if d["alerts"] else 0)

@@ -1,0 +1,116 @@
+=== gl-btf
+title: Brain Trauma Foundation
+area: Guidelines
+summary: Which guideline covers what in head injury, the thresholds to remember, and where the app uses them.
+keywords: btf, brain trauma foundation, guidelines, severe tbi, thresholds, icp 22, cpp 60-70
+protocols: tbi-initial, icp-tiers, osmotherapy, asm-prophylaxis, open-skull-fracture
+exam: ns-tbi-classification-btf4, ns-traumatic-haematoma-surgery, nc-tbi-secondary-insults-btf
+library: tr-decra, tr-rescueicp, tr-besttrip, tr-crash, tr-polar
+scores: cpp, gcs, marshall
+---
+The Brain Trauma Foundation writes the guidelines most often asked about in neurotrauma. They set thresholds. They do not give a step-by-step protocol, which is why the Seattle consensus tiers were written.
+
+Table: Which document to open [btf4,p4_bullock2006,v42_btf_ped,ns_btf_pbi2]
+| Document | Year | Covers |
+| Severe injury in adults, 4th edition | 2016, print 2017 | Monitoring, thresholds, treatments |
+| Surgery for traumatic lesions | 2006 | When to remove extradural, subdural, contusion, posterior fossa and depressed fractures |
+| Severe injury in children, 3rd edition | 2019 | Age-based thresholds and a tiered plan |
+| Penetrating injury, 2nd edition | 2026 | Gunshot and stab injury |
+
+# Numbers to remember, adults
+- Treat intracranial pressure above 22 mmHg. [btf4]
+- Cerebral perfusion pressure 60 to 70 mmHg. Do not push it above 70 with fluids and vasopressors. [btf4]
+- Systolic pressure at least 100 mmHg at age 50 to 69, and at least 110 mmHg at 15 to 49 or over 70. [btf4]
+- High-dose steroids are not recommended. [btf4]
+- Phenytoin lowers early seizures in the first 7 days. It does not prevent late ones. [btf4]
+- Early cooling is not recommended for diffuse injury. [btf4]
+
+# Numbers for surgery
+- Extradural: remove if over 30 mL, whatever the GCS. [ns_edh2006]
+- Acute subdural: remove if thicker than 10 mm or shift over 5 mm, whatever the GCS. [ns_sdh2006]
+
+# How to use it
+- Thresholds are for severe injury with a monitor in place. They are not targets for the ward.
+- Craniectomy advice was updated in 2020, after RESCUEicp.
+
+=== gl-aha
+title: American Heart Association and Stroke Association
+area: Guidelines
+summary: The stroke guidelines in use, their dates, and the page in the app that follows each one.
+keywords: aha, asa, stroke guidelines, ischaemic stroke guideline, ich guideline, sah guideline, secondary prevention
+protocols: ais-reperfusion, ich-management, sah-management, stroke-secondary, stroke-early-care, bp-targets, cvt
+exam: nl-thrombolysis, nl-thrombectomy, ns-aneurysmal-sah
+library: tr-dawn, tr-defuse3, tr-destiny2, tr-interact3, tr-enrich, tr-isat
+scores: nihss, aspects, ich, wfns
+---
+Table: Which document to open [aha_ais,aha_ich26,aha_ich,aha_sah,lib_aha_sp]
+| Subject | Latest used here | Page in the app |
+| Early ischaemic stroke | 2026 | Ischaemic stroke: reperfusion |
+| Intracerebral haemorrhage | 2026, with the 2022 edition for detail | Brain haemorrhage |
+| Aneurysmal subarachnoid haemorrhage | 2023 | Subarachnoid haemorrhage |
+| Preventing another stroke | 2021 | Stroke: secondary prevention |
+
+# How to read a recommendation
+- Class says how strong the advice is: 1 is "should", 2a "reasonable", 2b "may be considered", 3 "no benefit" or "harm".
+- Level says how good the evidence is: A is several good trials, B one trial or good non-randomised studies, C limited data or opinion.
+- A Class 1, Level C statement is firm advice with weak evidence. Examiners like to ask this.
+
+# How to use it
+- Check the year. Late thrombectomy and tenecteplase changed the ischaemic stroke guideline within a few years.
+- Follow the drug doses approved in India where they differ.
+- For numbers, open the linked protocol. This page is only the map.
+
+=== gl-ncs
+title: Neurocritical Care Society
+area: Guidelines
+summary: Guidelines for the neuro ICU: status epilepticus, osmotherapy, reversal, drains, clots and prognosis.
+keywords: ncs, neurocritical care society, status epilepticus guideline, cerebral oedema guideline, reversal guideline, evd guideline
+protocols: status, status-refractory, osmotherapy, reversal, evd-shunt, vte-neuro, asm-prophylaxis, post-arrest
+exam: nc-convulsive-status-epilepticus, nc-osmotherapy, nc-anticoagulant-reversal
+scores: stess, cpp
+library: gl-btf, gl-aha
+---
+Table: Which document to open [ncs_se,cook2020,frontera2016,ncs_rev26,p4_fried2016,nc_ncsvte,v42_ncs_sz]
+| Subject | Year | Page in the app |
+| Status epilepticus | 2012 | Status epilepticus |
+| Cerebral oedema | 2020 | Osmotherapy |
+| Reversal of blood thinners | 2016, focused update 2026 | Reverse anticoagulants |
+| External ventricular drains | 2016 | Drains and shunts |
+| Preventing venous thrombosis | 2016 | Venous thrombosis in neuro patients |
+| Seizure prevention in brain injury | 2024 | Seizure prevention |
+
+# Points often asked
+- Status: treat at 5 minutes. A benzodiazepine first, in a full dose, then a second drug without waiting. [ncs_se]
+- Oedema: hypertonic saline or mannitol by bolus. Neither is given on a fixed schedule for prevention. [cook2020]
+- Drains: antibiotic-coated catheters are suggested, and long courses of antibiotics while the drain is in are not. [p4_fried2016]
+
+# How to use it
+- Many statements are "conditional". The evidence is thin, and the unit's own protocol may differ for good reason.
+- The status guideline is from 2012. Read it with the American Epilepsy Society guideline of 2016 and the later trial of second-line drugs.
+
+=== gl-eano
+title: European Association of Neuro-Oncology
+area: Guidelines
+summary: Guidelines for glioma, meningioma and vestibular schwannoma, and how they sit beside the 2021 WHO classification.
+keywords: eano, neuro-oncology guideline, glioma guideline, meningioma guideline, vestibular schwannoma guideline, who cns5
+protocols: neuro-oncology, brain-metastases
+exam: ns-glioma-management, ns-meningioma, ns-vestibular-schwannoma, ns-who-cns5
+library: tr-stupp, tr-ef14, hp-tumours, hp-markers
+scores: simpson, koos, kps
+---
+Table: Which document to open [ns_eano_glioma,ns_eano_mening,ns_eano_vs,ns_cns5]
+| Subject | Year | What it decides |
+| Diffuse glioma in adults | 2021 | Surgery, radiotherapy and drugs by molecular type |
+| Meningioma | 2021 | When to watch, operate or irradiate, by grade and removal |
+| Vestibular schwannoma | 2020 | Watch, surgery or radiosurgery by size and hearing |
+| WHO classification of CNS tumours | 2021 | Names and grades. It is not a treatment guideline |
+
+# Points often asked
+- Molecular type now decides treatment. "Glioblastoma" means IDH-wildtype. An IDH-mutant tumour of grade 4 is astrocytoma, IDH-mutant, grade 4. [ns_cns5]
+- Aim for the greatest removal that is safe. A new deficit costs the patient more than a small remnant.
+- Test IDH, 1p/19q, MGMT and, in the right case, TERT, EGFR and CDKN2A. [ns_eano_glioma]
+- A small meningioma with no symptoms can be watched with MRI. [ns_eano_mening]
+
+# How to use it
+- Where molecular tests are not on site, send tissue early and write the treatment plan as provisional.
+- Discuss each new tumour at a joint meeting with oncology, radiology and pathology.

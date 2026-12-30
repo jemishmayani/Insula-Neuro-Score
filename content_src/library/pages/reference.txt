@@ -1,0 +1,582 @@
+=== lab-spectrum-organism
+title: Antibiotic cover by organism
+area: Antibiotics
+summary: The germ is known or suspected: which drugs usually cover it, and which do not. Culture results always win.
+keywords: antibiotic spectrum, spectrum chart, organism, mrsa, mssa, pseudomonas, acinetobacter, klebsiella, esbl, enterococcus, anaerobes, listeria, coverage
+protocols: meningitis, brain-abscess, spinal-infection, prophylaxis, vancomycin-levels
+drugs: vancomycin, meropenem, ceftriaxone, cloxacillin, linezolid, colistin
+exam: nc-meningitis-ventriculitis-icu, ns-brain-abscess
+library: lab-spectrum-drug, lab-values
+specs: ns nl cc
+---
+This chart shows usual activity, not a prescription. Resistance differs between hospitals, and in India it is high in Gram-negative germs. Use your own antibiogram, and narrow treatment once the culture is back. [lib_icmr]
+
+Table: Gram-positive [lib_harrison,lib_icmr]
+| Organism | Usually active | Do not rely on |
+| MSSA | Cloxacillin, cefazolin | Vancomycin is weaker than these |
+| MRSA | Vancomycin, teicoplanin, linezolid, daptomycin (not for lung) | All ordinary beta-lactams |
+| Coagulase-negative staphylococci | Vancomycin, linezolid | Beta-lactams, unless tested |
+| Pneumococcus | Ceftriaxone; add vancomycin in meningitis until tested | Penicillin, until tested |
+| Streptococci | Penicillin, ampicillin, ceftriaxone | Aminoglycosides alone |
+| Enterococcus faecalis | Ampicillin, vancomycin | All cephalosporins |
+| Enterococcus faecium | Vancomycin; linezolid if resistant | Ampicillin, cephalosporins |
+| Listeria | Ampicillin, co-trimoxazole | All cephalosporins |
+| Clostridioides difficile | Oral vancomycin, fidaxomicin | Intravenous vancomycin |
+
+Table: Gram-negative [lib_harrison,lib_idsa_amr]
+| Organism | Usually active | Do not rely on |
+| Meningococcus | Ceftriaxone, penicillin | |
+| Haemophilus influenzae | Ceftriaxone, amoxicillin-clavulanate | Ampicillin, until tested |
+| E. coli, Klebsiella (sensitive) | Ceftriaxone, piperacillin-tazobactam | Ampicillin. Klebsiella is always resistant |
+| ESBL producers | Meropenem | Cephalosporins; piperacillin-tazobactam in serious infection |
+| Enterobacter cloacae | Cefepime, meropenem | Ceftriaxone, which can fail during treatment |
+| Carbapenem-resistant Enterobacterales | Ceftazidime-avibactam, with aztreonam for NDM; colistin when nothing else will do | Meropenem |
+| Pseudomonas | Ceftazidime, cefepime, piperacillin-tazobactam, meropenem, amikacin | Ceftriaxone, ertapenem |
+| Acinetobacter | Sulbactam in high dose, colistin, meropenem if tested sensitive | Ceftriaxone, ertapenem |
+| Stenotrophomonas | Co-trimoxazole, levofloxacin | Meropenem |
+
+Table: Others [lib_harrison]
+| Organism | Usually active | Do not rely on |
+| Mouth anaerobes | Metronidazole, amoxicillin-clavulanate, meropenem | Metronidazole for Actinomyces and Cutibacterium |
+| Bacteroides | Metronidazole, meropenem, piperacillin-tazobactam | Ceftriaxone |
+| Nocardia | Co-trimoxazole, with amikacin or meropenem | |
+| Atypical (Mycoplasma, Legionella) | Azithromycin, doxycycline, levofloxacin | All beta-lactams |
+
+# Getting into the brain
+- Good with inflamed meninges: ceftriaxone, cefotaxime, ceftazidime, meropenem, ampicillin in high dose, vancomycin at full dose.
+- Good even without inflammation: metronidazole, linezolid, co-trimoxazole, rifampicin.
+- Poor: cefazolin, aminoglycosides, colistin, daptomycin, piperacillin-tazobactam. Some are given into the ventricle for this reason. [nc_idsa17]
+
+verify: Match this chart to your hospital's own antibiogram before anyone uses it at the bedside.
+
+=== lab-spectrum-drug
+title: Antibiotic cover by drug
+area: Antibiotics
+summary: The drug is running: what it covers, and the gaps to remember.
+keywords: antibiotic spectrum, spectrum chart, gram positive, gram negative, anaerobe cover, pseudomonas cover, csf penetration
+protocols: meningitis, prophylaxis
+drugs: cefazolin, ceftriaxone, piperacillin-tazobactam, meropenem, vancomycin, metronidazole, amikacin
+library: lab-spectrum-organism
+specs: ns nl cc
+---
+"Yes" means usual activity, "some" means variable or needs testing, "no" means do not rely on it. [lib_harrison,lib_icmr]
+
+Table: Which drug covers what [lib_harrison,lib_icmr]
+| Drug | MSSA | MRSA | Enterococcus | Gut Gram-negatives | Pseudomonas | Anaerobes |
+| Cefazolin | Yes | No | No | Some | No | No |
+| Cloxacillin | Yes | No | No | No | No | No |
+| Ampicillin | No | No | Yes | Some | No | Some |
+| Amoxicillin-clavulanate | Yes | No | Yes | Some | No | Yes |
+| Ceftriaxone | Yes | No | No | Some | No | No |
+| Ceftazidime | No | No | No | Some | Yes | No |
+| Cefepime | Yes | No | No | Yes | Yes | No |
+| Piperacillin-tazobactam | Yes | No | Yes | Some | Yes | Yes |
+| Meropenem | Yes | No | No | Yes | Yes | Yes |
+| Ertapenem | Yes | No | No | Yes | No | Yes |
+| Vancomycin | Yes | Yes | Yes | No | No | No |
+| Linezolid | Yes | Yes | Yes | No | No | No |
+| Amikacin | Some | No | No | Yes | Yes | No |
+| Ciprofloxacin | Some | No | No | Some | Yes | No |
+| Metronidazole | No | No | No | No | No | Yes |
+| Colistin | No | No | No | Yes | Yes | No |
+
+# Gaps that catch people out
+- No cephalosporin here covers enterococcus or listeria. Add ampicillin for meningitis in the over-50s, in pregnancy and in weak immunity.
+- Meropenem does not cover MRSA.
+- Vancomycin covers nothing Gram-negative.
+- Metronidazole never works alone for a mixed infection.
+- Colistin does not cover Proteus, Serratia or Burkholderia.
+- Ciprofloxacin, meropenem and cefepime can lower the seizure threshold. Meropenem also drops valproate levels within a day.
+
+verify: Match this chart to your hospital's own antibiogram before anyone uses it at the bedside.
+
+=== lab-values
+title: Normal laboratory values
+area: Laboratory
+summary: Adult reference ranges in both unit systems, for the tests a neuro ward uses most.
+keywords: normal values, reference range, laboratory, sodium, potassium, creatinine, haemoglobin, inr, osmolality, lab reference
+protocols: electrolytes, sodium, acid-base
+scores: osmolality
+library: lab-convert, lab-csf
+specs: ns nl cc an
+---
+Ranges differ a little between laboratories. Your own report's range comes first. [lib_harrison]
+
+Table: Electrolytes and kidney [lib_harrison]
+| Test | Common units | SI units |
+| Sodium | 136 to 146 mEq/L | 136 to 146 mmol/L |
+| Potassium | 3.5 to 5.0 mEq/L | 3.5 to 5.0 mmol/L |
+| Chloride | 102 to 109 mEq/L | 102 to 109 mmol/L |
+| Bicarbonate | 22 to 30 mEq/L | 22 to 30 mmol/L |
+| Urea nitrogen (BUN) | 7 to 20 mg/dL | 2.5 to 7.1 mmol/L |
+| Urea | 15 to 43 mg/dL | 2.5 to 7.1 mmol/L |
+| Creatinine | 0.5 to 1.2 mg/dL | 44 to 106 micromol/L |
+| Glucose, fasting | 75 to 100 mg/dL | 4.2 to 5.6 mmol/L |
+| Calcium, total | 8.7 to 10.2 mg/dL | 2.2 to 2.6 mmol/L |
+| Magnesium | 1.5 to 2.3 mg/dL | 0.62 to 0.95 mmol/L |
+| Phosphate | 2.5 to 4.3 mg/dL | 0.81 to 1.4 mmol/L |
+| Osmolality, serum | 275 to 295 mOsm/kg | 275 to 295 mmol/kg |
+
+Table: Blood gas, arterial [lib_harrison]
+| Test | Common units | SI units |
+| pH | 7.35 to 7.45 | 7.35 to 7.45 |
+| PaCO2 | 35 to 45 mmHg | 4.7 to 6.0 kPa |
+| PaO2, on air | 75 to 100 mmHg | 10 to 13.3 kPa |
+| Lactate | 5 to 14 mg/dL | 0.5 to 1.6 mmol/L |
+
+Table: Blood count and clotting [lib_harrison]
+| Test | Range |
+| Haemoglobin, men | 13.3 to 16.2 g/dL |
+| Haemoglobin, women | 12.0 to 15.8 g/dL |
+| White cells | 3.5 to 9.1 x 10^9/L |
+| Platelets | 165 to 415 x 10^9/L |
+| INR, not on warfarin | 0.9 to 1.1 |
+| aPTT | About 26 to 39 seconds |
+| Fibrinogen | About 230 to 500 mg/dL |
+
+Table: Liver, protein and others [lib_harrison]
+| Test | Common units | SI units |
+| Bilirubin, total | 0.3 to 1.3 mg/dL | 5 to 22 micromol/L |
+| ALT | 7 to 41 U/L | |
+| AST | 12 to 38 U/L | |
+| Albumin | 3.5 to 5.0 g/dL | 35 to 50 g/L |
+| Creatine kinase | About 40 to 300 U/L, higher in men | |
+| Vitamin B12 | About 200 to 900 pg/mL | 150 to 660 pmol/L |
+| TSH | 0.3 to 4.3 mIU/L | |
+| Cortisol, 8 am | 5 to 25 mcg/dL | 140 to 690 nmol/L |
+| Prolactin | Up to about 20 ng/mL, higher in women | |
+
+# Levels in neurosurgery
+- Drains and lumbar puncture: most units want platelets above 50 and an INR under about 1.4 to 1.5. Craniotomy: platelets above 100. Follow your own policy.
+- Sodium is corrected for a high glucose: add about 2 for every 100 mg/dL above 100. Some use 1.6.
+
+=== lab-convert
+title: Unit converter
+area: Laboratory
+summary: Change a laboratory result between mg/dL and mmol/L and other common pairs.
+keywords: unit conversion, converter, mg/dl to mmol/l, si units, glucose conversion, creatinine micromol, bun urea
+library: lab-values
+specs: ns nl cc an
+---
+Type in either box. Check that the unit on the report is the one you typed in. [lib_si]
+
+{live:convert}
+
+Table: The factors used [lib_si]
+| Test | From | Multiply by | To |
+| Glucose | mg/dL | 0.0555 | mmol/L |
+| Creatinine | mg/dL | 88.4 | micromol/L |
+| Urea nitrogen (BUN) | mg/dL | 0.357 | mmol/L urea |
+| Urea | mg/dL | 0.1665 | mmol/L |
+| Calcium | mg/dL | 0.2495 | mmol/L |
+| Magnesium | mg/dL | 0.4114 | mmol/L |
+| Phosphate | mg/dL | 0.3229 | mmol/L |
+| Bilirubin | mg/dL | 17.1 | micromol/L |
+| Lactate | mg/dL | 0.111 | mmol/L |
+| Cholesterol | mg/dL | 0.02586 | mmol/L |
+| Cortisol | mcg/dL | 27.59 | nmol/L |
+| Vitamin B12 | pg/mL | 0.7378 | pmol/L |
+| Phenytoin | mg/L | 3.964 | micromol/L |
+| Valproate | mg/L | 6.934 | micromol/L |
+| Carbon dioxide or oxygen pressure | mmHg | 0.1333 | kPa |
+
+# Two traps
+- Urea and urea nitrogen are different numbers. Urea is about 2.14 times BUN. Indian laboratories may report either.
+- For sodium, potassium, chloride and bicarbonate, 1 mEq/L is 1 mmol/L. For calcium and magnesium it is not: 1 mmol/L is 2 mEq/L.
+
+=== lab-csf
+title: Cerebrospinal fluid
+area: Laboratory
+summary: Normal values, the patterns of meningitis, and how to read a bloody tap.
+keywords: csf, lumbar puncture, meningitis csf, protein, glucose ratio, cell count, traumatic tap, xanthochromia, opening pressure
+protocols: meningitis, tb-meningitis, encephalitis, crypto-meningitis, sah-management
+consent: lumbar-puncture
+drugs: ceftriaxone
+library: lab-values
+exam: nl-tb-meningitis
+specs: ns nl cc
+---
+Table: Normal adult values [lib_harrison,nl_adams]
+| Test | Normal |
+| Opening pressure, lying on the side | About 10 to 20 cm of CSF; up to 25 can be normal |
+| Appearance | Clear, no colour |
+| White cells | Up to 5 per mm3, all lymphocytes or monocytes |
+| Red cells | None |
+| Protein | 15 to 50 mg/dL; up to about 60 in older people |
+| Glucose | 40 to 70 mg/dL, about 60% of blood glucose taken at the same time |
+
+Table: Patterns of infection [nl_adams,lib_harrison]
+| | Cells per mm3 | Main cell | Protein | Glucose |
+| Bacterial | 100 to 10,000 | Neutrophils | High, over 100 | Low |
+| Tuberculous | 50 to 500 | Lymphocytes; neutrophils early | High, 100 to 500 | Low |
+| Viral | 10 to 500 | Lymphocytes | Slightly high | Normal |
+| Cryptococcal | 0 to 200 | Lymphocytes | Raised | Low or normal |
+| Partly treated bacterial | Raised | Mixed | Raised | Low or normal |
+
+- High protein with few cells: Guillain-Barré syndrome, a block above the needle, or a tumour.
+- Raised cells after a neurosurgical operation or a bleed are common. Look at the trend, the glucose and the culture.
+
+# A bloody tap
+- A needle injury clears from the first tube to the last, and the fluid is colourless once spun.
+- Blood from a bleed stays the same in every tube. The fluid turns yellow after about 12 hours, and stays so for about 2 weeks.
+- Allow about 1 white cell for every 500 to 1,000 red cells, and about 1 mg/dL of protein for every 1,000 red cells.
+
+! Do not wait for the CSF before the first antibiotic dose in suspected bacterial meningitis. Take blood cultures and treat.
+
+# Send
+Cells, protein, glucose with a paired blood sample, Gram stain and culture, and what the story suggests: TB molecular test, HSV PCR, cryptococcal antigen, cytology (a large volume, sent fast), oligoclonal bands with serum. Keep one spare tube.
+
+=== th-instruments
+title: Neurosurgical instruments
+area: Theatre
+summary: Names, what each one is for, and the danger to remember. With a drawing of twelve you will be asked to identify.
+keywords: instruments, surgical instruments atlas, kerrison, rongeur, penfield, hudson brace, gigli saw, raney clip, bipolar, frazier suction, mayfield, leksell, dissector, retractor
+consent: general-craniotomy, general-spine
+exam: ns-surgical-approaches
+library: th-implants-spine, th-implants-cranial
+specs: ns
+---
+{figure:instrument-sheet}
+
+Table: Opening the scalp and skull [lib_connolly]
+| Instrument | Use | Remember |
+| Raney clips | Stop bleeding from the scalp edge | Take off one by one while closing |
+| Periosteal elevator | Strip muscle and periosteum | Stay on bone |
+| Hudson brace, perforator and burr | Burr hole by hand | The perforator makes a cone. The burr widens it. Stop when the bit begins to catch |
+| Power perforator | Burr hole | Clutch stops it once through. Hold it upright and do not lean |
+| Gigli saw and guide | Join two burr holes | Keep the ends wide apart. The guide protects the dura |
+| Craniotome with foot plate | Cut the flap | Free the dura first, above all over a sinus and in older people |
+| Double-action rongeur (Leksell) | Bite thick bone | Do not twist |
+
+Table: Dura, brain and spine [lib_connolly]
+| Instrument | Use | Remember |
+| Kerrison punch | Bite bone and ligament from below | Named by angle and by width in mm. Free the dura before each bite |
+| Disc (pituitary) rongeur | Take disc or tumour | Know the depth. The great vessels lie in front of a lumbar disc |
+| Penfield dissectors, 1 to 5 | Separate dura, root and tumour | Number 4 is the usual one for spine |
+| Bipolar forceps | Seal small vessels | Irrigate, keep the tips clean and slightly apart |
+| Frazier suction tube | Suction, gentle retraction | The thumb hole sets the force |
+| Brain retractor | Hold a corridor open | Least force, shortest time |
+| Self-retaining retractor | Hold muscle or scalp | Release it from time to time |
+| Nerve hook, root retractor | Feel and hold a root | Hold gently, let go often |
+| Cobb elevator | Strip muscle from the lamina | Do not slip between laminae |
+
+Table: Holding and seeing [lib_connolly]
+| Equipment | Use | Remember |
+| Three-pin head clamp | Hold the head | Avoid the thin temporal bone and the frontal sinus. Not in small children. Expect a jump in blood pressure as the pins go in |
+| Operating microscope | Light and depth | Balance it before draping |
+| Ultrasonic aspirator | Break up and suck tumour | Low power near vessels and nerves |
+| High-speed drill | Thin bone | Irrigate against heat. Diamond burr near nerves |
+| Navigation | Find the way | Check accuracy on bone. It is out once the brain shifts |
+
+=== th-implants-spine
+title: Spinal implants
+area: Theatre
+summary: Screws, cages, plates and rods: the job each one does, where it goes, and how it fails.
+keywords: implants, pedicle screw, lateral mass screw, cage, tlif, plate, rod, odontoid screw, fixation, fusion, peek, titanium
+consent: lumbar-fusion, spine-fracture-fixation, acdf, cvj-fixation
+exam: ns-spinal-trauma-classification, ns-cvj
+scores: tlics, slic
+library: th-instruments, th-implants-cranial
+specs: ns
+---
+{figure:implant-sheet}
+
+Metal holds the spine only until bone heals. Without fusion, every construct loosens or breaks in the end. [ns_greenberg]
+
+Table: What goes where [ns_greenberg,lib_connolly]
+| Implant | Where | Why |
+| Pedicle screw and rod | Thoracic to sacral, C2, C7 | Holds all three columns from behind |
+| Lateral mass screw | C3 to C6 | Pedicles there are small and close to the vertebral artery |
+| Pars or pedicle screw, C2 | With a C1 lateral mass screw | Instability at C1 to C2 |
+| Odontoid screw | Front of the neck, up through C2 | Recent type II fracture, ligament intact |
+| Interbody cage | Disc space, packed with graft | Height, foramen, load in front |
+| Anterior cervical plate | C3 to C7 | Stops the graft moving, limits motion |
+| Expandable cage | After removing a vertebra | Tumour, infection, burst fracture |
+| Percutaneous screws | Through small cuts | Less muscle damage. No fusion unless added |
+| Cement | Into the body, or round a screw | Weak bone. It can leak |
+
+# Principles
+- Long lever, long construct: a fracture-dislocation usually needs two levels above and below.
+- Most of the grip of a screw is in the pedicle. A bigger diameter helps more than a longer screw.
+- Put the load in front (cage) and the tension behind (screws and rods).
+- Contour the rod to the spine. Do not pull the spine to a badly bent rod.
+- Active infection does not forbid titanium after a good clean-out. [ns_greenberg]
+
+# Material
+- Titanium: strong, fair on MRI, grows onto bone.
+- PEEK: near the stiffness of bone, seen through on X-ray, joins bone less well.
+- Steel: strong, poor on MRI. Do not mix it with titanium.
+
+# How they fail
+Table: Early and late failure [ns_greenberg]
+| Problem | Clue |
+| Screw in the canal or foramen | New leg pain or weakness on waking: CT the same day |
+| Loosening | Dark halo round the screw |
+| Rod breaks | Late pain: suspect a failed fusion |
+| Cage sinks or moves | Lost height, new root pain |
+| Next level wears out | New symptoms years later |
+| Infection | Pain and CRP that rise again after the first week |
+
+=== th-implants-cranial
+title: Cranial implants and shunts
+area: Theatre
+summary: Clips, coils, plates, cranioplasty materials and shunt valves, with the MRI question answered for each.
+keywords: aneurysm clip, coil, stent, flow diverter, cranioplasty, titanium mesh, peek, shunt valve, programmable valve, mri safety, dbs, vns
+consent: aneurysm-clipping, coiling, vp-shunt, cranioplasty, cranioplasty-custom, dbs, vns
+exam: ns-hydrocephalus-shunts, ns-cranioplasty, ns-aneurysmal-sah
+scores: raymondroy
+protocols: evd-shunt, inr-anaes
+library: th-instruments, th-implants-spine
+specs: ns
+---
+{figure:implant-sheet}
+
+Table: What it is for, and MRI [ns_greenberg]
+| Implant | Use | MRI |
+| Aneurysm clip | Closes the neck | Modern titanium and cobalt alloy clips are usually conditional. Old steel clips are not safe. Find the record first |
+| Coils | Fill the sac | Usually conditional, soon after |
+| Stent, flow diverter | Bridge or divert at the neck | Usually conditional. Needs two antiplatelet drugs |
+| Titanium plates and mesh | Hold or replace bone | Conditional, small shadow |
+| PEEK or acrylic plate | Replace bone | No heating, no shadow |
+| Fixed-pressure shunt valve | Drains above a set pressure | Conditional |
+| Programmable valve | Setting changed by a magnet | Check the setting again after every MRI |
+| Deep brain, vagus nerve stimulator | Electrical treatment | Only under the maker's conditions |
+
+"Conditional" means safe at a stated field strength and setting. Check the implant card or the theatre record, not memory.
+
+# Clips
+- Temporary clips close with less force than permanent ones. Never leave one in place.
+- Choose a blade about one and a half times the width of the neck, because the neck spreads as it closes. [ns_greenberg]
+
+# Shunts
+- Parts: ventricular catheter, valve, often a reservoir and an anti-siphon part, lower catheter.
+- Low, medium or high pressure, or programmable. Lower pressure drains more.
+- Too much drainage: headache on standing, subdural collections. Too little: the old symptoms return.
+- Reservoir that empties and does not refill: blocked at the top. Hard to press: blocked lower down. This test is not reliable, so image. [ns_greenberg]
+
+# Replacing the skull
+- The patient's own bone costs least, but it can be absorbed, above all in children, and it can be infected.
+- Titanium mesh is cheap and strong. It can wear through thin skin.
+- PEEK fits best and costs most.
+
+=== np-eeg
+title: EEG
+area: Neurophysiology
+summary: What a normal trace shows, the patterns to recognise, and when to ask for one at night.
+keywords: eeg, electroencephalogram, spike wave, triphasic, burst suppression, periodic discharges, lpd, gpd, alpha, non-convulsive status
+consent: eeg
+protocols: status, status-refractory, encephalitis, first-seizure, post-arrest
+exam: nc-continuous-eeg, nl-epilepsy-classification
+scores: stess
+library: np-evoked, np-ncs-emg
+specs: nl cc ns an
+---
+{figure:eeg-patterns}
+
+# Rhythms
+Table: Frequency bands [nl_adams]
+| Band | Per second | Normal in |
+| Beta | Over 13 | Awake; more with benzodiazepines |
+| Alpha | 8 to 13 | Awake, eyes closed, at the back of the head |
+| Theta | 4 to 7 | Drowsy, children |
+| Delta | Under 4 | Deep sleep. Abnormal when awake |
+
+# Patterns and meaning
+Table: Patterns to know [lib_acns,nl_adams]
+| Pattern | Think of |
+| 3 per second spike and wave | Absence epilepsy |
+| Spikes over one temporal lobe | Temporal lobe epilepsy |
+| Slowing over one area | A lesion there. Image it |
+| Slowing everywhere | Encephalopathy, any cause |
+| Triphasic waves | Liver, kidney, cefepime. Can look like seizures |
+| Periodic discharges, one side | Herpes encephalitis, acute stroke, abscess. High risk of seizures |
+| Burst suppression | Deep anaesthesia, or severe brain injury |
+| No activity | Deep sedation, cold, or death of the brain. EEG alone does not prove brain death |
+
+# When to ask urgently
+- Still not awake 30 to 60 minutes after a convulsion stops.
+- Unexplained coma, or a level of consciousness that swings.
+- Twitching of the eyes, face or fingers in a sedated patient.
+- To guide an anaesthetic infusion in refractory status.
+
+# Limits
+- A normal EEG does not exclude epilepsy. One routine record misses about half.
+- Spikes do not prove that a blackout was a seizure.
+- Sharp waves that are normal variants are often over-read.
+
+=== np-ncs-emg
+title: Nerve conduction and EMG
+area: Neurophysiology
+summary: Axon or myelin, nerve or muscle, root or plexus: how to read the report.
+keywords: ncs, ncv, emg, nerve conduction, demyelination, axonal, conduction block, f wave, h reflex, fibrillation, motor unit, repetitive stimulation, decrement
+consent: emg-ncs
+protocols: gbs-acute, cidp, mg-management, neuromuscular
+exam: nl-ncs-emg-basics, ns-nerve-injury-classification
+scores: seddon, sunderland, egris
+library: pn-median, pn-ulnar, np-evoked
+specs: nl ns cc
+---
+{figure:ncs-patterns}
+
+# Conduction
+Table: Axon or myelin [nl_preston]
+| | Axon loss | Demyelination |
+| Size of response | Small | Kept, or lost across a block |
+| Speed | Normal or slightly slow | Very slow, under about 75% of the lower limit |
+| Delay at the end of the nerve | Normal | Long |
+| F wave | Normal or lost | Late or lost |
+
+- Typical adult lower limits: arm nerves about 50 m/s, leg nerves about 40 m/s. Cold limbs slow conduction, so warm the limb first.
+- Sensory response normal in a numb limb: the lesion is above the dorsal root ganglion, at the root.
+- Sensory response lost: plexus or nerve.
+- In early Guillain-Barré syndrome the first signs are lost H reflexes, late or absent F waves and a normal sural response with abnormal arm sensory responses.
+
+# Needle EMG
+{figure:emg-patterns}
+
+Table: Needle findings [nl_preston]
+| | Neurogenic | Myopathic |
+| At rest | Fibrillations, sharp waves | Sometimes, mainly in inflammation |
+| Unit size | Large, long | Small, short |
+| Recruitment | Few, firing fast | Many, early |
+
+# The junction
+- Slow repetitive stimulation: a fall of more than 10% by the fourth response supports myasthenia.
+- A small response that more than doubles after exercise suggests Lambert-Eaton syndrome.
+
+# Timing after injury
+- Day 0 to 3: tells you only where a block is.
+- About day 10: the far end of a cut nerve no longer conducts. This separates a block from a cut.
+- Three to four weeks: fibrillations show in the muscle. This is the best time for a first full study. [nl_preston]
+
+# Common mistakes
+- Asking for it in the first week and calling the nerve intact.
+- Needling deep muscles in a patient on a blood thinner.
+
+=== np-evoked
+title: Evoked potentials and monitoring in theatre
+area: Neurophysiology
+summary: SSEP, MEP and BAEP: what each pathway is, what changes matter, and what to do when a signal falls.
+keywords: ssep, mep, baep, baer, evoked potential, intraoperative monitoring, ionm, alarm criteria, d wave, n20, wave v, free-running emg
+protocols: neuromonitoring-anaes, spine-anaes, post-arrest
+exam: na-neuromonitoring
+consent: intradural-tumour, cpa-tumour
+library: np-eeg, np-ncs-emg
+specs: ns an cc nl
+---
+{figure:evoked-potentials}
+
+Table: Three tests, three pathways [lib_mep,ns_greenberg]
+| Test | Pathway | Used for | Warning sign |
+| SSEP | Dorsal columns to sensory cortex | Spine, aneurysm, carotid | Height down by 50%, or delay up by 10% |
+| MEP | Corticospinal tract | Spine, tumours near motor areas | Loss, or a large fall. No single agreed number |
+| BAEP | VIII nerve to midbrain | Cerebellopontine angle, microvascular decompression | Wave V later by about 1 ms, or height down by 50% |
+| Free-running EMG | Root or cranial nerve | Screws, facial nerve | Long trains of discharges |
+
+- SSEP can stay normal while the front of the cord is injured. Use MEP with it when power is at risk.
+- Wave V is the last to go. Wave I with no wave V means a block between the nerve and the brainstem.
+- N20 lost on both sides at 24 hours or more after cardiac arrest, with no sedation effect, is one of the strongest signs of a poor outcome. It is not used alone.
+
+# Anaesthesia
+- Volatile agents and nitrous oxide weaken MEP and cortical SSEP. Use propofol and an opioid.
+- No muscle relaxant after intubation if MEP or EMG is needed.
+- Keep temperature, blood pressure and depth steady. BAEP is little affected.
+
+# When the signal falls
+1. Stop. Tell the whole team.
+2. Surgeon: undo the last step, release distraction or retraction, remove the last screw or clip, irrigate with warm saline.
+3. Anaesthetist: raise the mean pressure, correct haemoglobin, CO2, temperature, and check whether a drug was just given.
+4. Monitoring team: check electrodes and impedance, repeat on both sides.
+5. If it does not return: consider a wake-up test, imaging, or stopping.
+
+# Common mistakes
+- Blaming the machine first. Act as if it is real while you check.
+- No baseline before positioning the neck or turning prone.
+
+=== hp-tumours
+title: Brain and spine tumours under the microscope
+area: Histopathology
+summary: One line for each common tumour: what the pathologist sees and the stain or gene that settles it.
+keywords: histopathology, histology, glioblastoma, oligodendroglioma, meningioma, schwannoma, medulloblastoma, ependymoma, pilocytic, craniopharyngioma, fried egg, rosenthal fibres, verocay, psammoma
+exam: ns-who-cns5, ns-glioma-management, ns-meningioma, ns-paediatric-posterior-fossa
+protocols: neuro-oncology
+consent: brain-biopsy, craniotomy-tumour
+library: hp-markers, gl-eano
+scores: simpson
+specs: ns nl
+---
+Table: Gliomas and glioneuronal tumours [ns_cns5,nl_adams]
+| Tumour | Under the microscope | Settled by |
+| Glioblastoma, IDH-wildtype | Atypical cells, new vessels, necrosis with cells lined up round it | IDH-wildtype, with necrosis or new vessels, or TERT, EGFR, or +7/-10 |
+| Astrocytoma, IDH-mutant | Spindly atypical nuclei in a fibrillary background | IDH mutation, ATRX loss, p53 |
+| Oligodendroglioma | Round nuclei with clear halos ("fried egg"), chicken-wire vessels, calcium | IDH mutation with 1p/19q loss |
+| Pilocytic astrocytoma | Two textures, Rosenthal fibres, granular bodies | BRAF fusion |
+| Ependymoma | Cells ringed round vessels with a clear zone; true rosettes | Site and gene: ZFTA, PFA, PFB, MYCN |
+| Ganglioglioma | Odd large neurones with glial cells | BRAF V600E |
+
+Table: Meninges, nerve, embryonal and sellar [ns_cns5,nl_adams]
+| Tumour | Under the microscope | Settled by |
+| Meningioma | Whorls, psammoma bodies | EMA, SSTR2A |
+| Schwannoma | Packed (Antoni A) and loose (Antoni B) areas, Verocay bodies | S100, SOX10, strong and even |
+| Medulloblastoma | Small blue cells, Homer Wright rosettes | WNT, SHH, or non-WNT non-SHH |
+| Atypical teratoid rhabdoid tumour | Rhabdoid cells | INI1 lost |
+| Craniopharyngioma, adamantinomatous | Wet keratin, palisades, calcium, dark oily fluid | CTNNB1 |
+| Craniopharyngioma, papillary | Papillae of flat cells, no calcium | BRAF V600E |
+| Pituitary tumour | Sheets of one cell type, reticulin network broken | Transcription factors: PIT1, TPIT, SF1 |
+| Haemangioblastoma | Foamy cells between many vessels | Inhibin; look for von Hippel-Lindau disease |
+| Lymphoma | Large cells packed round vessels | CD20 |
+| Germinoma | Large clear cells with lymphocytes | OCT4, KIT |
+| Metastasis | Sharp edge with the brain | Cytokeratin, then an organ marker |
+
+# Helping the pathologist
+- Send the story, age, site and scan with the sample.
+- Give steroids after the biopsy if lymphoma is possible, unless the patient is in danger. They can hide the diagnosis.
+- Send some tissue fresh or frozen as well as in formalin. Do not let it dry on gauze.
+- A frozen section tells you if there is lesional tissue. It does not give the final name.
+
+=== hp-markers
+title: Stains and molecular markers
+area: Histopathology
+summary: What each antibody and gene means in a neuro-oncology report, and what it changes.
+keywords: ihc, immunohistochemistry, idh, mgmt, 1p19q, tert, egfr, cdkn2a, atrx, h3 k27m, braf, ki-67, gfap, synaptophysin, molecular markers
+exam: ns-who-cns5, ns-glioma-management
+protocols: neuro-oncology
+drugs: temozolomide, bevacizumab
+library: hp-tumours, gl-eano, tr-stupp
+specs: ns nl
+---
+# Stains
+Table: Antibodies [ns_cns5,nl_adams]
+| Stain | Marks |
+| GFAP, OLIG2 | Glial cells |
+| Synaptophysin, NeuN | Neurones |
+| S100, SOX10 | Schwann cells, melanocytes, glia |
+| EMA, SSTR2A | Meningioma. EMA dots also in ependymoma |
+| Cytokeratin | Carcinoma |
+| TTF-1; GATA3; CDX2; PAX8 | Lung or thyroid; breast or bladder; bowel; kidney or thyroid |
+| HMB45, Melan-A | Melanoma |
+| CD20, CD3 | B cells, T cells |
+| INI1, H3 K27me3 | Loss is the abnormal result |
+| Ki-67 | Share of cells dividing. Supports a grade and does not set it alone |
+
+# Genes that change the plan
+Table: Molecular markers [ns_cns5,ns_eano_glioma]
+| Marker | Means | Changes |
+| IDH1 or IDH2 mutation | Astrocytoma or oligodendroglioma, slower | Name, outlook, new targeted drugs |
+| 1p/19q loss, both whole arms | Oligodendroglioma | Best response to radiotherapy with drugs |
+| MGMT promoter methylated | Temozolomide works better | Drug choice in older patients |
+| TERT promoter, EGFR gain, +7/-10 | Glioblastoma even if it looks low grade | Grade 4 treatment |
+| CDKN2A/B both copies lost | Grade 4 in IDH-mutant astrocytoma, grade 3 in meningioma | Closer treatment and follow-up |
+| ATRX loss | Astrocytoma, not oligodendroglioma | 1p/19q test usually not needed |
+| H3 K27-altered | Diffuse midline glioma, grade 4 | Poor outlook wherever the biopsy came from |
+| BRAF fusion | Pilocytic astrocytoma | Good outlook |
+| BRAF V600E | Ganglioglioma, papillary craniopharyngioma, others | A target for drugs |
+
+# Reading a report
+1. Find the integrated diagnosis on the top line. It joins histology, grade and genes.
+2. "NOS" means the tests were not done. "NEC" means they were done and the result does not fit a named type.
+3. The IDH1 R132H stain finds about nine in ten IDH mutations. If it is negative in a patient under 55, ask for sequencing. [ns_cns5]
+
+# Common mistakes
+- Treating a "low-grade glioma" in a 65-year-old as benign without testing TERT and EGFR.
+- Calling MGMT a test that decides whether to treat a younger patient. It mostly does not.

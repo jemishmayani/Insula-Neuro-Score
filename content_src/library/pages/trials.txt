@@ -1,0 +1,757 @@
+=== tr-decra
+title: DECRA (2011): early craniectomy for diffuse head injury
+area: Neurotrauma
+summary: Early bifrontal craniectomy lowered pressure but left more patients with a poor outcome at 6 months.
+keywords: decra, decompressive craniectomy, tbi, icp, bifrontal, cooper
+protocols: icp-tiers
+consent: dc-evacuation
+exam: ns-decompressive-craniectomy, nc-decompressive-craniectomy-tbi
+library: tr-rescueicp, tr-rescueasdh, gl-btf
+scores: gose, marshall
+---
+Early bifrontal craniectomy for a modest rise in pressure does not help, and may harm. [ns_decra]
+
+Table: At a glance [ns_decra]
+| | |
+| Published | N Engl J Med, 2011 |
+| Patients | 155 adults with severe diffuse injury and raised pressure despite first-tier care, within 72 hours |
+| Intervention | Wide bifrontotemporoparietal craniectomy |
+| Compared with | Standard intensive care |
+| Outcome | Extended Glasgow Outcome Scale at 6 months |
+| Method | Randomised, multicentre, 2002 to 2010 |
+
+# What it found
+- Worse outcome score after surgery: odds ratio 1.84 (95% CI 1.05 to 3.24, p = 0.03). [ns_decra]
+- Unfavourable outcome more often: odds ratio 2.21 (1.14 to 4.26, p = 0.02). [ns_decra]
+- Deaths were alike: 19% with surgery, 18% without. [ns_decra]
+- Surgery did lower intracranial pressure and shorten intensive care. [ns_decra]
+
+# Limits
+- Pressure only had to be above 20 mmHg for 15 minutes in an hour, which many units would not call refractory.
+- More patients in the surgery group had unreactive pupils at the start (27% against 12%).
+- Patients with mass lesions were left out.
+
+# At the bedside
+- Do not use it to argue against late, last-tier surgery. That is a different question, answered by RESCUEicp.
+- Lower pressure is not the same as a better outcome.
+
+=== tr-rescueicp
+title: RESCUEicp (2016): last-tier craniectomy
+area: Neurotrauma
+summary: Craniectomy as a last resort saved lives, but many survivors were severely disabled.
+keywords: rescueicp, decompressive craniectomy, refractory icp, hutchinson
+protocols: icp-tiers
+consent: dc-evacuation
+exam: ns-decompressive-craniectomy
+library: tr-decra, gl-btf
+scores: gose
+---
+Late craniectomy trades death for survival, often with severe disability. [ns_rescueicp]
+
+Table: At a glance [ns_rescueicp]
+| | |
+| Published | N Engl J Med, 2016 |
+| Patients | 408 patients aged 10 to 65, pressure above 25 mmHg despite first and second-tier care |
+| Intervention | Craniectomy, bifrontal or one-sided |
+| Compared with | Continued medical care, barbiturates allowed |
+| Outcome | Extended Glasgow Outcome Scale at 6 months |
+| Method | Randomised, multicentre, 2004 to 2014 |
+
+# What it found
+- Deaths at 6 months: 26.9% with surgery, 48.9% with medical care. [ns_rescueicp]
+- Vegetative state: 8.5% against 2.1%. [ns_rescueicp]
+- Lower severe disability, dependent at home: 21.9% against 14.4%. Upper severe disability: 15.4% against 8.0%. [ns_rescueicp]
+- Moderate disability or good recovery was similar: 27.4% against 26.6%. [ns_rescueicp]
+- Adverse events were more common with surgery: 16.3% against 9.2%. [ns_rescueicp]
+
+# Limits
+- About a third of the medical group later had a craniectomy.
+- "Upper severe disability", independent at home, was counted as favourable in one planned analysis. That choice changes the message.
+
+# At the bedside
+- Tell the family both halves: more people live, and more of those who live depend on others.
+- For every 100 patients operated on, about 22 more survive: about 6 in a vegetative state, 8 dependent on others at home, and 8 at least independent at home.
+
+verify: The outcome percentages are from the 2016 paper; the abstract page could not be reopened while this page was written.
+
+=== tr-rescueasdh
+title: RESCUE-ASDH (2023): bone flap in or out
+area: Neurotrauma
+summary: For acute subdural haematoma, replacing the bone gave the same outcome as leaving it out.
+keywords: rescue-asdh, acute subdural, craniotomy, craniectomy, bone flap
+protocols: tbi-initial
+consent: craniotomy-haematoma, dc-evacuation
+exam: ns-traumatic-haematoma-surgery
+library: tr-decra, tr-rescueicp
+---
+If the brain is slack after the clot is out, put the bone back. [ns_rescueasdh]
+
+Table: At a glance [ns_rescueasdh]
+| | |
+| Published | N Engl J Med, 2023 |
+| Patients | 450 adults having surgery for a traumatic acute subdural haematoma |
+| Intervention | Craniectomy, bone flap left out (222) |
+| Compared with | Craniotomy, bone flap replaced (228) |
+| Outcome | Extended Glasgow Outcome Scale at 12 months |
+| Method | Randomised in theatre after the clot was out; 40 centres, 11 countries |
+
+# What it found
+- No difference: common odds ratio 0.85 (95% CI 0.60 to 1.18, p = 0.32). [ns_rescueasdh]
+- Deaths at 12 months: 30.2% with the bone replaced, 32.2% with it left out. [ns_rescueasdh]
+- More wound problems with craniectomy, and more early repeat surgery with craniotomy. [ns_rescueasdh]
+
+# Limits
+- Surgeons left out patients whose brain was so swollen that the bone could not go back.
+- The bone flap was large in both groups, with a median of 13 cm. The result does not apply to a small flap.
+
+# At the bedside
+- If the brain is swollen, leave it out. The trial does not argue against that.
+- Make a large flap either way.
+
+=== tr-crash
+title: CRASH (2004): steroids after head injury
+area: Neurotrauma
+summary: High-dose methylprednisolone increased deaths. Steroids are not a treatment for head injury.
+keywords: crash, corticosteroids, methylprednisolone, steroids head injury, mrc crash
+protocols: steroids, tbi-initial
+exam: ns-tbi-classification-btf4
+library: tr-crash3, gl-btf
+---
+Do not give steroids for head injury. The harm was about 1 extra death in every 31 patients treated. [ns_crash]
+
+Table: At a glance [ns_crash]
+| | |
+| Published | Lancet, 2004 |
+| Patients | 10,008 adults, GCS 14 or less, within 8 hours of injury |
+| Intervention | Methylprednisolone infusion for 48 hours |
+| Compared with | Placebo |
+| Outcome | Death within 2 weeks; death or disability at 6 months |
+| Method | Randomised, blinded, international; stopped early |
+
+# What it found
+- Deaths within 2 weeks: 21.1% with steroid, 17.9% with placebo. Relative risk 1.18 (95% CI 1.09 to 1.27, p = 0.0001). [ns_crash]
+- The harm did not depend on how severe the injury was. [ns_crash]
+
+# Limits
+- The cause of the extra deaths was not found.
+- It tested one very high dose of one steroid, not dexamethasone at tumour doses.
+
+# At the bedside
+- Patients who already take steroids still need their usual or stress dose.
+- It does not apply to oedema around a tumour.
+
+=== tr-crash3
+title: CRASH-3 (2019): tranexamic acid in head injury
+area: Neurotrauma
+summary: Safe within 3 hours, with a possible small benefit in mild and moderate injury.
+keywords: crash-3, tranexamic acid, txa, tbi, antifibrinolytic
+protocols: tbi-initial, reversal
+drugs: tranexamic-acid
+exam: nc-tbi-txa-coagulopathy-seizures
+library: tr-crash
+---
+If you use it, give it early. After 3 hours there is no reason to. [ns_crash3]
+
+Table: At a glance [ns_crash3]
+| | |
+| Published | Lancet, 2019 |
+| Patients | 9,127 patients treated within 3 hours; GCS 12 or less, or any bleeding on CT, and no major bleeding elsewhere |
+| Intervention | Tranexamic acid 1 g over 10 minutes, then 1 g over 8 hours |
+| Compared with | Placebo |
+| Outcome | Head-injury death in hospital within 28 days |
+| Method | Randomised, blinded, international |
+
+# What it found
+- Head-injury deaths: 18.5% with the drug, 19.8% with placebo. Risk ratio 0.94 (95% CI 0.86 to 1.02), so not significant. [ns_crash3]
+- Leaving out patients with GCS 3 or both pupils fixed: 12.5% against 14.0%, risk ratio 0.89 (0.80 to 1.00). [ns_crash3]
+- Vascular events and seizures were not increased. [ns_crash3]
+
+# Limits
+- The main result was neutral. The benefit in milder injury comes from a planned subgroup.
+- Disability among survivors did not differ.
+
+# At the bedside
+- It is an addition to surgery and reversal, not a substitute.
+- Severe injury with fixed pupils is unlikely to benefit.
+
+=== tr-besttrip
+title: BEST-TRIP (2012): pressure monitor or clinical care
+area: Neurotrauma
+summary: Care guided by a pressure monitor was not better than care guided by examination and CT.
+keywords: best-trip, icp monitoring, bolivia, ecuador, chesnut
+protocols: icp-tiers
+consent: icp-monitor
+exam: nc-icp-monitoring-indications
+library: gl-btf
+---
+Where there is no monitor, a strict protocol of examination and CT is a fair alternative. [nc_besttrip]
+
+Table: At a glance [nc_besttrip]
+| | |
+| Published | N Engl J Med, 2012 |
+| Patients | 324 patients aged 13 or over with severe head injury, in Bolivia and Ecuador |
+| Intervention | Treatment guided by an intracranial pressure monitor |
+| Compared with | Treatment guided by examination and repeated CT |
+| Outcome | A composite of 21 measures of survival and function at 6 months |
+| Method | Randomised, multicentre |
+
+# What it found
+- No difference in the composite score: 56 against 53 (p = 0.49). [nc_besttrip]
+- Deaths at 6 months: 39% with the monitor, 41% without. [nc_besttrip]
+- The clinical group had more days of brain-directed treatment. [nc_besttrip]
+
+# Limits
+- It compared two ways of guiding treatment. It did not compare treatment with none.
+- Care before hospital was limited, so the results may not carry over to every system.
+
+# At the bedside
+- It is not a reason to ignore raised pressure.
+- It is relevant to many Indian hospitals, where monitors are scarce.
+
+verify: The figures are from the 2012 paper and were not reopened while this page was written.
+
+=== tr-dawn
+title: DAWN (2018): thrombectomy at 6 to 24 hours
+area: Ischaemic stroke
+summary: In late or wake-up stroke with a small core and a severe deficit, thrombectomy gave a very large benefit.
+keywords: dawn, thrombectomy, late window, wake-up stroke, mismatch, trevo
+protocols: ais-reperfusion
+consent: thrombectomy
+exam: nl-thrombectomy
+library: tr-defuse3, gl-aha
+scores: nihss, aspects, mrs
+---
+Time alone does not rule out thrombectomy up to 24 hours. Ask for vessel and core imaging. [nl_dawn]
+
+Table: At a glance [nl_dawn]
+| | |
+| Published | N Engl J Med, 2018 |
+| Patients | 206 patients, last well 6 to 24 hours ago, with internal carotid or M1 occlusion and a severe deficit for a small infarct |
+| Intervention | Thrombectomy with standard care |
+| Compared with | Standard care |
+| Outcome | Utility-weighted Rankin score and functional independence at 90 days |
+| Method | Randomised, open, outcome assessors blinded; stopped early for benefit |
+
+# What it found
+- Functional independence at 90 days: 49% with thrombectomy, 13% without, a difference of 36 points. [nl_dawn]
+- Deaths and symptomatic bleeding did not differ significantly. [nl_dawn]
+
+# Limits
+- Highly selected: small core on perfusion or diffusion imaging. It says nothing about large cores.
+- Stopping early can make the effect look larger than it is.
+
+# At the bedside
+- About one more independent patient for every three treated.
+- Transfer first, and do not wait for improvement.
+
+=== tr-defuse3
+title: DEFUSE 3 (2018): thrombectomy at 6 to 16 hours
+area: Ischaemic stroke
+summary: With perfusion mismatch, late thrombectomy improved function and lowered deaths.
+keywords: defuse 3, thrombectomy, perfusion, mismatch, late window
+protocols: ais-reperfusion
+consent: thrombectomy
+exam: nl-thrombectomy
+library: tr-dawn, gl-aha
+scores: nihss, aspects, mrs
+---
+It widened the choice beyond DAWN: about four in ten of its patients would not have qualified for DAWN. [nl_defuse3]
+
+Table: At a glance [nl_defuse3]
+| | |
+| Published | N Engl J Med, 2018 |
+| Patients | 182 patients, 6 to 16 hours, internal carotid or M1 occlusion, core under 70 mL and tissue still to save |
+| Intervention | Thrombectomy with medical care (92) |
+| Compared with | Medical care (90) |
+| Outcome | Rankin score at 90 days |
+| Method | Randomised, 38 US centres; stopped early for benefit |
+
+# What it found
+- Functional independence: 45% against 17%. Risk ratio 2.67 (95% CI 1.60 to 4.48). [nl_defuse3]
+- Deaths at 90 days: 14% against 26%. [nl_defuse3]
+- Serious adverse events did not differ: 43% against 53% (p = 0.18). [nl_defuse3]
+
+# Limits
+- Small, and stopped early.
+- Needs perfusion software. Many centres now choose with plain CT and CT angiography.
+
+# At the bedside
+- The two trials together set the 6 to 24 hour window in guidelines.
+
+=== tr-destiny2
+title: DESTINY II (2014): hemicraniectomy over 60
+area: Ischaemic stroke
+summary: Surgery doubled survival without the worst disability, but no survivor was independent.
+keywords: destiny ii, hemicraniectomy, malignant mca, elderly, stroke craniectomy
+protocols: stroke-early-care
+consent: dc-stroke
+exam: nc-malignant-mca-infarction
+library: gl-aha
+scores: nihss, mrs
+---
+Over 60, surgery is a choice between death and dependent survival. The patient's own values decide. [ns_destiny2]
+
+Table: At a glance [ns_destiny2]
+| | |
+| Published | N Engl J Med, 2014 |
+| Patients | 112 patients aged 61 or over (median 70) with malignant middle cerebral artery infarction |
+| Intervention | Hemicraniectomy within 48 hours |
+| Compared with | Intensive care without surgery |
+| Outcome | Survival without severe disability (Rankin 0 to 4) at 6 months |
+| Method | Randomised, 13 German centres; stopped early |
+
+# What it found
+- Survived with Rankin 0 to 4: 38% with surgery, 18% without. Odds ratio 2.91 (95% CI 1.06 to 7.49, p = 0.04). [ns_destiny2]
+- Deaths: 33% with surgery, 70% without. [ns_destiny2]
+- Nobody reached Rankin 0 to 2. Few reached 3. Most survivors needed help with walking and personal care. [ns_destiny2]
+
+# Limits
+- Rankin 4 was counted as a success. Many families would not agree.
+- Small, and not blinded.
+
+# At the bedside
+- Under 60, earlier trials showed a better balance, with some patients independent.
+- Have the talk before the swelling, within the first day.
+
+=== tr-stich
+title: STICH (2005): early surgery for brain haemorrhage
+area: Intracerebral haemorrhage
+summary: Early surgery for all did no better than starting with medical care.
+keywords: stich, intracerebral haemorrhage surgery, craniotomy, mendelow
+protocols: ich-management
+consent: craniotomy-haematoma
+library: tr-stich2, tr-mistie3, tr-enrich
+scores: ich, ichvolume, gcs
+---
+It does not support routine early craniotomy for every bleed. [lib_stich]
+
+Table: At a glance [lib_stich]
+| | |
+| Published | Lancet, 2005 |
+| Patients | 1,033 patients with supratentorial haemorrhage, within 72 hours, when the surgeon was unsure |
+| Intervention | Early surgery, within 24 hours of randomisation |
+| Compared with | Medical care first, surgery later if needed |
+| Outcome | Prognosis-based Glasgow Outcome Scale at 6 months |
+| Method | Randomised, 83 centres, 27 countries |
+
+# What it found
+- Favourable outcome: 26% with early surgery, 24% with medical care first (p = 0.41). [lib_stich]
+- 26% of the medical group had surgery later, mostly because they got worse. [lib_stich]
+
+# Limits
+- Only patients in whom the surgeon was unsure were entered. Those who clearly needed surgery were not.
+- Crossover makes the two groups more alike.
+- Most surgery was open craniotomy, often more than a day after the bleed.
+
+# At the bedside
+- A deteriorating patient with an accessible clot was never the question. Surgery to save life remains an option.
+- Cerebellar bleeds were not studied. They follow their own rule.
+
+=== tr-stich2
+title: STICH II (2013): lobar bleeds near the surface
+area: Intracerebral haemorrhage
+summary: In awake patients with a superficial lobar clot, early surgery was safe but not clearly better.
+keywords: stich ii, lobar haemorrhage, early surgery, superficial
+protocols: ich-management
+consent: craniotomy-haematoma
+library: tr-stich, tr-enrich
+scores: ich, ichvolume
+---
+An alert patient with a lobar clot can be watched closely, with surgery ready if the GCS falls. [lib_stich2]
+
+Table: At a glance [lib_stich2]
+| | |
+| Published | Lancet, 2013 |
+| Patients | 601 conscious patients, lobar clot of 10 to 100 mL within 1 cm of the surface, no ventricular blood, within 48 hours |
+| Intervention | Surgery within 12 hours of randomisation |
+| Compared with | Medical care first |
+| Outcome | Prognosis-based Extended Glasgow Outcome Scale at 6 months |
+| Method | Randomised, 78 centres, 27 countries |
+
+# What it found
+- Unfavourable outcome: 59% with early surgery, 62% without. Difference 3.7 points (95% CI -4.3 to 11.6), odds ratio 0.86 (0.62 to 1.20, p = 0.37). [lib_stich2]
+- The authors describe a possible small survival advantage. [lib_stich2]
+
+# Limits
+- About one in five of the medical group later had surgery.
+- Awake patients do fairly well anyway, which leaves little room to show a gain.
+
+# At the bedside
+- The best group for surgery may be those with a GCS of 9 to 12.
+
+=== tr-mistie3
+title: MISTIE III (2019): catheter and alteplase
+area: Intracerebral haemorrhage
+summary: Draining the clot through a catheter was safe, but function at one year was not better overall.
+keywords: mistie iii, minimally invasive, alteplase, catheter evacuation, hanley
+protocols: ich-management
+drugs: alteplase
+library: tr-enrich, tr-stich
+scores: ichvolume, mrs
+---
+If the clot is to be removed through a catheter, how much is left matters. [p4_mistie3]
+
+Table: At a glance [p4_mistie3]
+| | |
+| Published | Lancet, 2019 |
+| Patients | 506 patients with a supratentorial clot of 30 mL or more |
+| Intervention | Catheter into the clot, aspiration, then alteplase in doses |
+| Compared with | Standard medical care |
+| Outcome | Rankin 0 to 3 at 365 days |
+| Method | Randomised, open, outcome assessors blinded; 78 hospitals |
+
+# What it found
+- Rankin 0 to 3: 45% against 41%. Adjusted difference 4 points (95% CI -4 to 12, p = 0.33). [p4_mistie3]
+- Deaths at 7 days: 1% against 4% (p = 0.02). [p4_mistie3]
+
+# Limits
+- Many procedures did not reach the target of 15 mL or less left behind. Patients who did reach it seemed to do better, but that comparison was not randomised.
+
+# At the bedside
+- It does not support routine use, and it needs a trained team.
+
+=== tr-enrich
+title: ENRICH (2024): early port surgery
+area: Intracerebral haemorrhage
+summary: The first trial to show better function after surgery for brain haemorrhage, with the gain in lobar clots.
+keywords: enrich, minimally invasive parafascicular surgery, port, brainpath, lobar
+protocols: ich-management
+consent: craniotomy-haematoma
+library: tr-mistie3, tr-stich2
+scores: ichvolume, ich, mrs
+---
+Consider early removal in a lobar clot of 30 to 80 mL, where the skill and equipment exist. [p4_enrich]
+
+Table: At a glance [p4_enrich]
+| | |
+| Published | N Engl J Med, 2024 |
+| Patients | 300 patients, lobar or front basal ganglia clot of 30 to 80 mL, last well within 24 hours |
+| Intervention | Removal through a narrow port between the folds of the brain, with medical care |
+| Compared with | Medical care |
+| Outcome | Utility-weighted Rankin score at 180 days |
+| Method | Randomised, adaptive design, Bayesian analysis |
+
+# What it found
+- Mean score 0.458 with surgery, 0.374 without. Difference 0.084 (95% credible interval 0.005 to 0.163), with a 98.1% probability that surgery is better. [p4_enrich]
+- The benefit seemed to come from lobar clots. Entry of deep clots was stopped during the trial. [p4_enrich]
+
+# Limits
+- Paid for by the maker of the port.
+- Deep clots did not show a benefit.
+- Trained surgeons, with surgery inside 24 hours, are part of the result.
+
+# At the bedside
+- Refer early. After 24 hours this evidence no longer applies.
+- Do not extend the result to the thalamus, the brainstem or the cerebellum.
+
+=== tr-interact3
+title: INTERACT3 (2023): a care bundle
+area: Intracerebral haemorrhage
+summary: A simple bundle started within an hour improved recovery in hospitals with few resources.
+keywords: interact3, care bundle, blood pressure, intracerebral haemorrhage, glucose, fever
+protocols: ich-management, bp-targets, reversal
+exam: nc-ich-bp-lowering
+library: gl-aha
+scores: ich, mrs
+---
+Treat blood pressure, glucose, fever and clotting together, in the first hour. [nc_interact3]
+
+Table: At a glance [nc_interact3]
+| | |
+| Published | Lancet, 2023 |
+| Patients | 7,036 adults within 6 hours of the bleed, mainly in low and middle-income countries |
+| Intervention | Bundle: systolic under 140 mmHg, glucose control, fever control, reversal of warfarin |
+| Compared with | Usual care |
+| Outcome | Rankin score at 6 months |
+| Method | Stepped-wedge, randomised by hospital |
+
+# What it found
+- Lower odds of a poor outcome with the bundle: common odds ratio 0.86 (95% CI 0.76 to 0.97, p = 0.015). [nc_interact3]
+- Fewer serious adverse events with the bundle. [nc_interact3]
+
+# Limits
+- You cannot tell which part of the bundle did the work.
+- Randomised by hospital and not blinded.
+
+# At the bedside
+- India took part, so the setting is close to yours.
+
+verify: Odds ratio 0.86 and its interval are from the 2023 paper; only the country-adjusted figure (0.84, 0.73 to 0.97) was reopened.
+
+=== tr-switch
+title: SWITCH (2024): craniectomy for deep bleeds
+area: Intracerebral haemorrhage
+summary: Weak evidence that craniectomy without removing the clot saves some patients from death or the worst disability.
+keywords: switch, decompressive craniectomy, deep intracerebral haemorrhage, basal ganglia
+protocols: ich-management
+consent: dc-stroke
+library: tr-enrich, tr-destiny2
+scores: ich, ichvolume, mrs
+---
+An option to discuss when a large deep bleed is threatening life. It is not a standard. [lib_switch]
+
+Table: At a glance [lib_switch]
+| | |
+| Published | Lancet, 2024 |
+| Patients | 197 adults aged 18 to 75, severe bleed in the basal ganglia or thalamus, median 57 mL |
+| Intervention | Craniectomy without clot removal, with medical care |
+| Compared with | Medical care |
+| Outcome | Rankin 5 to 6 at 180 days |
+| Method | Randomised, 42 European centres; stopped early for lack of funds |
+
+# What it found
+- Rankin 5 to 6: 44% with surgery, 58% without. Adjusted difference -13 points (95% CI -26 to 0, p = 0.057). [lib_switch]
+- Severe adverse events: 41% with surgery, 44% without. [lib_switch]
+
+# Limits
+- Smaller than planned, and just short of significance.
+- Survivors in both groups were severely disabled.
+
+# At the bedside
+- Be plain about the likely disability.
+
+=== tr-isat
+title: ISAT (2002): clip or coil
+area: Subarachnoid haemorrhage
+summary: For ruptured aneurysms suitable for both, coiling gave better survival free of disability at one year.
+keywords: isat, clipping, coiling, aneurysm, subarachnoid haemorrhage, molyneux
+protocols: sah-management
+consent: aneurysm-clipping, coiling
+exam: ns-aneurysmal-sah
+scores: wfns, hunthess, mfisher
+library: gl-aha
+---
+If both are possible, coil first. The decision belongs to a team that can do both. [ns_isat2002]
+
+Table: At a glance [ns_isat2002]
+| | |
+| Published | Lancet, 2002 |
+| Patients | 2,143 patients with a ruptured aneurysm judged suitable for either treatment |
+| Intervention | Coiling (1,073) |
+| Compared with | Clipping (1,070) |
+| Outcome | Dead or dependent (Rankin 3 to 6) at 1 year |
+| Method | Randomised, 43 centres; stopped early |
+
+# What it found
+- Dead or dependent at 1 year: 23.7% after coiling, 30.6% after clipping (p = 0.0019). [ns_isat2002]
+- At 5 years, death was less likely after coiling (relative risk 0.77, 95% CI 0.61 to 0.98), but independence among survivors was the same: 83% and 82%. [lib_isat2009]
+- Late rebleeding from the treated aneurysm was rare but more frequent after coiling: ten against three. [lib_isat2009]
+
+# Limits
+- Most of the patients screened were not entered.
+- Mostly small aneurysms of the front circulation in patients in good grade. Few middle cerebral aneurysms.
+- Coils and surgery have both changed since.
+
+# At the bedside
+- Clip when there is a large clot to remove, a wide neck, or a middle cerebral aneurysm that suits surgery.
+- After coiling, plan follow-up imaging.
+
+=== tr-stupp
+title: Stupp trial (2005): temozolomide for glioblastoma
+area: Neuro-oncology
+summary: Adding temozolomide to radiotherapy extended survival and set the standard of care.
+keywords: stupp, temozolomide, glioblastoma, radiotherapy, eortc 26981, mgmt
+protocols: neuro-oncology
+drugs: temozolomide
+exam: ns-glioma-management
+consent: craniotomy-tumour
+library: tr-ef14, gl-eano, hp-markers
+scores: kps, ecog
+---
+The usual plan after surgery in a fit adult is still this one. [ns_stupp2005]
+
+Table: At a glance [ns_stupp2005]
+| | |
+| Published | N Engl J Med, 2005 |
+| Patients | 573 patients aged 18 to 70 with new glioblastoma |
+| Intervention | Radiotherapy 60 Gy with daily temozolomide, then six monthly cycles |
+| Compared with | Radiotherapy alone |
+| Outcome | Overall survival |
+| Method | Randomised, 85 centres |
+
+# What it found
+- Median survival 14.6 months against 12.1 months. Hazard ratio for death 0.63 (95% CI 0.52 to 0.75). [ns_stupp2005]
+- Alive at 2 years: 26.5% against 10.4%. [ns_stupp2005]
+- Severe blood toxicity in 7% of those given temozolomide. [ns_stupp2005]
+
+# Limits
+- Patients over 70 and those in poor general condition were left out.
+- Before the 2021 classification, so some tumours would have another name today.
+
+# At the bedside
+- MGMT promoter methylation predicts more benefit, and guides choices in older patients.
+- Give prophylaxis against Pneumocystis during combined treatment, and check blood counts.
+
+verify: The 2-year survival and toxicity figures are from the 2005 paper and were not reopened.
+
+=== tr-ef14
+title: EF-14 (2017): tumour-treating fields
+area: Neuro-oncology
+summary: Electric fields worn on the scalp with maintenance temozolomide added about five months.
+keywords: ef-14, tumour treating fields, ttfields, optune, glioblastoma
+protocols: neuro-oncology
+exam: ns-glioma-management
+library: tr-stupp, gl-eano
+scores: kps
+---
+An option where it is available and affordable. Cost and shaving the head limit its use in India. [ns_ef14]
+
+Table: At a glance [ns_ef14]
+| | |
+| Published | JAMA, 2017 |
+| Patients | 695 patients with glioblastoma who had finished chemoradiotherapy |
+| Intervention | Tumour-treating fields with temozolomide (466) |
+| Compared with | Temozolomide alone (229) |
+| Outcome | Progression-free survival; overall survival |
+| Method | Randomised 2 to 1, open, 83 centres |
+
+# What it found
+- Median survival from randomisation: 20.9 months against 16.0 months. Hazard ratio 0.63 (95% CI 0.53 to 0.76). [ns_ef14]
+- Progression-free survival: 6.7 months against 4.0 months. Hazard ratio 0.63 (0.52 to 0.76). [ns_ef14]
+- Skin irritation under the pads was the main side effect. [ns_ef14]
+
+# Limits
+- No sham device, so patients and doctors knew the treatment.
+- Survival is counted from randomisation, about 4 months after diagnosis. Do not compare it directly with the Stupp figures.
+- Paid for by the maker.
+
+# At the bedside
+- Benefit goes with hours of wear, so ask whether the patient would accept 18 hours a day.
+
+=== tr-patchell1990
+title: Patchell (1990): surgery for a single brain metastasis
+area: Neuro-oncology
+summary: Removing a single metastasis before radiotherapy lengthened life and independence.
+keywords: patchell, brain metastasis, single metastasis, surgery, whole brain radiotherapy
+protocols: brain-metastases
+consent: craniotomy-tumour
+exam: ns-brain-metastases
+library: tr-patchell2005, gl-eano
+scores: gpa, kps
+---
+Remove a single accessible metastasis in a patient whose general disease is controlled. [ns_patchell1990]
+
+Table: At a glance [ns_patchell1990]
+| | |
+| Published | N Engl J Med, 1990 |
+| Patients | 48 patients with a single brain metastasis |
+| Intervention | Surgery, then whole-brain radiotherapy |
+| Compared with | Needle biopsy, then whole-brain radiotherapy |
+| Outcome | Recurrence, survival and quality of life |
+| Method | Randomised, single centre |
+
+# What it found
+- Median survival 40 weeks with surgery, 15 weeks without. [ns_patchell1990]
+- Return at the same site: 20% against 52%. [ns_patchell1990]
+- Independent for a median of 38 weeks against 8 weeks. [ns_patchell1990]
+
+# Limits
+- Very small.
+- In 6 of the 54 patients first entered, biopsy showed something other than metastasis.
+- Before radiosurgery and modern drugs.
+
+# At the bedside
+- Get tissue. A single lesion in a person with cancer is not always a metastasis.
+- Focused radiotherapy to the cavity is now preferred to whole-brain treatment in most patients.
+
+verify: The figures are from the 1990 paper and were not reopened while this page was written.
+
+=== tr-patchell2005
+title: Patchell (2005): surgery for cord compression by cancer
+area: Spine
+summary: Surgery before radiotherapy let more patients walk, and for longer.
+keywords: patchell, metastatic spinal cord compression, mscc, decompression, radiotherapy, walking
+protocols: spinal-emergencies
+consent: thoracic-corpectomy
+exam: ns-mscc
+library: tr-patchell1990, cmp-conus-cauda
+scores: sins, rtokuhashi, tomita, frankel
+---
+Think of surgery early in a fit patient with one level, a solid tumour or an unstable spine. [p4_patchell2005]
+
+Table: At a glance [p4_patchell2005]
+| | |
+| Published | Lancet, 2005 |
+| Patients | 101 patients with one site of cord compression, expected to live over 3 months, not paraplegic for more than 48 hours |
+| Intervention | Direct surgery to free the cord, then radiotherapy |
+| Compared with | Radiotherapy alone |
+| Outcome | Ability to walk |
+| Method | Randomised, seven centres; stopped early for benefit |
+
+# What it found
+- Able to walk after treatment: 84% with surgery, 57% with radiotherapy alone. Odds ratio 6.2 (95% CI 2.0 to 19.8, p = 0.001). [p4_patchell2005]
+- Walked for a median of 122 days against 13 days (p = 0.003). [p4_patchell2005]
+
+# Limits
+- Took ten years to enter 101 patients, so they were highly selected.
+- Very radiosensitive tumours were left out.
+- Surgery meant removing the compression directly, usually from the front, with fixation. Laminectomy alone is not the same.
+
+# At the bedside
+- Start dexamethasone and get a whole-spine MRI while you arrange it.
+- Lymphoma, myeloma and germ cell tumours usually go to radiotherapy or drugs first.
+
+=== tr-eurotherm
+title: Eurotherm3235 (2015): cooling for raised pressure
+area: Neurocritical care
+summary: Cooling lowered pressure but made outcome worse. It is not a second-tier treatment.
+keywords: eurotherm3235, hypothermia, icp, tbi, cooling, andrews
+protocols: icp-tiers
+exam: nc-temperature-brain-injury
+library: tr-polar, gl-btf
+scores: gose
+---
+Do not cool early to control pressure. [nc_eurotherm]
+
+Table: At a glance [nc_eurotherm]
+| | |
+| Published | N Engl J Med, 2015 |
+| Patients | 387 patients with head injury and pressure above 20 mmHg despite first-tier care |
+| Intervention | Cooling to 32 to 35 °C, with standard care |
+| Compared with | Standard care |
+| Outcome | Extended Glasgow Outcome Scale at 6 months |
+| Method | Randomised, 47 centres, 18 countries; stopped early for safety |
+
+# What it found
+- Worse outcome with cooling: adjusted common odds ratio 1.53 (95% CI 1.02 to 2.30, p = 0.04). [nc_eurotherm]
+- Favourable outcome: 26% with cooling, 37% without. [nc_eurotherm]
+- Barbiturates and craniectomy were needed less often in the cooled group. [nc_eurotherm]
+
+# Limits
+- Cooling came before osmotic treatment in the plan. That is earlier than most units would use it.
+- Not blinded.
+
+# At the bedside
+- If it is used at all, it belongs in the last tier.
+- Prevent fever. That is a different aim, and it is still sound care.
+
+=== tr-polar
+title: POLAR (2018): preventive cooling
+area: Neurocritical care
+summary: Cooling started early to protect the brain made no difference at 6 months.
+keywords: polar, prophylactic hypothermia, tbi, cooper, cooling
+protocols: icp-tiers, tbi-initial
+exam: nc-temperature-brain-injury
+library: tr-eurotherm, gl-btf
+scores: gose
+---
+Do not cool a head-injured patient to protect the brain. [nc_polar]
+
+Table: At a glance [nc_polar]
+| | |
+| Published | JAMA, 2018 |
+| Patients | 511 adults with severe head injury |
+| Intervention | Early cooling to 33 to 35 °C for at least 72 hours, up to 7 days, then slow rewarming |
+| Compared with | Normal temperature at 37 °C |
+| Outcome | Extended Glasgow Outcome Scale of 5 to 8 at 6 months |
+| Method | Randomised, 6 countries, started before hospital or in emergency; assessors blinded |
+
+# What it found
+- Favourable outcome: 48.8% with cooling, 49.1% without. [nc_polar]
+- Pneumonia was more common with cooling. [nc_polar]
+
+# Limits
+- Some patients in the cooling group never reached the target temperature or were cooled for a short time.
+
+# At the bedside
+- With Eurotherm3235, the message is the same: keep the temperature normal and treat fever.

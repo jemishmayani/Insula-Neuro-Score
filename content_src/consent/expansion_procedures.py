@@ -408,7 +408,7 @@ add("temporal-lobectomy", "functional", "Anterior temporal lobectomy / selective
      "टेम्पोरल लोब से शुरू होने वाली मिर्गी जो दवाओं से काबू में नहीं (ड्रग-रेज़िस्टेंट टेम्पोरल लोब एपिलेप्सी, जैसे हिप्पोकैम्पल स्क्लेरोसिस)",
      "टेम्पोरल लोबमधून सुरू होणारी, औषधांनी आटोक्यात न येणारी फिट (ड्रग-रेझिस्टंट टेम्पोरल लोब एपिलेप्सी, उदा. हिप्पोकॅम्पल स्क्लेरोसिस)",
      "ટેમ્પોરલ લોબમાંથી શરૂ થતી, દવાથી કાબૂમાં ન આવતી વાઈ (ડ્રગ-રેઝિસ્ટન્ટ ટેમ્પોરલ લોબ એપિલેપ્સી, જેમ કે હિપોકેમ્પલ સ્ક્લેરોસિસ)"),
-    ["seizures", "symptoms", "death"], ["Driving after surgery depends on being seizure-free; explain the local rules."], ["ATL", "SAH", "amygdalohippocampectomy", "temporal lobectomy"])
+    ["seizures", "symptoms", "death"], ["Driving after surgery depends on being seizure-free; explain the local rules."], ["ATL", "amygdalohippocampectomy", "temporal lobectomy"])
 
 add("callosotomy", "functional", "Corpus callosotomy", ["control_seizures"],
     pl("The skull is opened and the band of nerve fibres joining the two halves of the brain is divided, to stop fits spreading and causing sudden falls.",

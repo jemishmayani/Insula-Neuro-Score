@@ -62,7 +62,7 @@ async def main():
             check("startup default = Home", await hashof(pg) == "#/home")
             await pg.screenshot(path=f"{SHOTS}/01_home_light.png")
             check("Home: urgent protocols, today's read, tools, then priority groups (an empty section stays hidden; favourites and recents have their own tiles)",
-                  await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e=>e.id)") == ["home-urgent", "home-read", "home-tools", "home-priorityGroups"] and await pg.locator(".home-tile").count() == 6)
+                  await pg.evaluate("[...document.querySelectorAll('#page-body > .section[id^=home-]')].map(e=>e.id)") == ["home-urgent", "home-read", "home-tools", "home-priorityGroups"] and await pg.locator(".home-tile").count() == 9)
             await pg.goto(U + "#/favorites"); await pg.wait_for_selector("#home-favorites")
             check("Favourites screen: favourite scores and guides", await pg.locator("#home-favoriteGuides").count() == 1)
             check("empty favourites shows EmptyState", await pg.locator("#home-favorites .empty-state").count() == 1)

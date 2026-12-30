@@ -25,6 +25,8 @@
       d.drugById = {}; d.drugs.forEach(function (m) { d.drugById[m.id] = m; });
       d.families = d.families || []; d.familyById = {}; d.families.forEach(function (f) { d.familyById[f.id] = f; });
       d.clusterOf = {}; (d.clusters || []).forEach(function (c) { c.topics.forEach(function (id) { d.clusterOf[id] = c; }); });
+      d.drugs.forEach(function (m) { global.Find.learn([m.name].concat(m.synonyms || [], m.tags || []).join(" ")); });
+      d.topics.forEach(function (t) { global.Find.learn(t.title + " " + (t.keywords || []).join(" ")); });
       DATA = d; buildLinker(); return d;
     }).catch(function (e) { LOADING = null; throw e; });
     return LOADING;
@@ -86,12 +88,11 @@
   }
 
   /* ---------------- protocols: urgent first, then clinical themes (v0.36) ---------------- */
-  /* Same list as content_src/drugs/clusters.py (a test compares them); kept here so Home can show it before the drug data loads. */
-  var URGENT = [["status", "Status epilepticus", "seizure"], ["icp-tiers", "Raised ICP", "tbi"], ["ais-reperfusion", "Ischaemic stroke", "stroke"], ["ich-management", "Brain haemorrhage", "ich"],
-    ["sah-management", "Subarachnoid haemorrhage", "sah"], ["tbi-initial", "Head injury", "skull"], ["sci-acute", "Spinal cord injury", "spine"], ["reversal", "Reverse anticoagulants", "flask"]];
-  function urgentGrid() {
-    return '<div class="urgent-grid">' + URGENT.map(function (u) {
-      return '<a class="urgent-card" href="#/drugs/t/' + u[0] + '" data-nav><span class="urgent-i" aria-hidden="true">' + UI.icon(u[2]) + "</span><span>" + esc(u[1]) + "</span></a>"; }).join("") + "</div>";
+  /* Same list as content_src/drugs/clusters.py (a test compares them); kept in store.js so Home can show it before the drug data loads. */
+  var URGENT = global.Store ? global.Store.URGENT.map(function (u) { return [u.id, u.n, u.g]; }) : [];
+  function urgentGrid(list) {   // list: the user's own choice (Home); the default set elsewhere
+    return '<div class="urgent-grid">' + (list || URGENT.map(function (u) { return { id: u[0], n: u[1], g: u[2] }; })).map(function (u) {
+      return '<a class="urgent-card" href="#/drugs/t/' + esc(u.id) + '" data-nav><span class="urgent-i" aria-hidden="true">' + UI.icon(u.g) + "</span><span>" + esc(u.n) + "</span></a>"; }).join("") + "</div>";
   }
   function protocolsBody() {
     var tools = Object.keys(TOOLS);
@@ -99,7 +100,7 @@
       UI.Section({ id: "urgent", title: "Urgent", body: urgentGrid() }) +
       UI.Section({ id: "themes", title: "All protocols", action: '<span class="result-n">' + DATA.topics.length + "</span>", body: UI.AccGroup(DATA.clusters.map(function (c) {
         return UI.Acc("th-" + c.id, c.title, '<ul class="card-list">' + c.topics.map(function (id) { return card(DATA.byId[id]); }).join("") + "</ul>", false, c.topics.length, null, c.glyph); }).join(""), false) }) +
-      UI.Section({ id: "drug-tools", title: "Dose calculators", body: '<ul class="card-list">' + tools.map(toolCard).join("") + "</ul>" }) +
+      UI.Section({ id: "drug-tools", title: "Dose calculators", body: '<ul class="card-list">' + row("#/infusion", "drip", "Infusions: pump rate, dilution, loading dose", "mL/h from a dose, or the dose from mL/h, with limits and a second check.") + tools.map(toolCard).join("") + "</ul>" }) +
       note("Drawn from the cited guidelines and product information. Pending pharmacist review. Follow your hospital protocol.") + "</div>";
   }
 
@@ -139,14 +140,15 @@
     if (!t._hay) t._hay = [t.title, t.summary, t.group].concat(t.keywords, UI.articleText(t.body)).join(" | ").toLowerCase();
     return t._hay;
   }
-  function match(q) { q = String(q || "").trim().toLowerCase(); return q && DATA ? DATA.topics.filter(function (t) { return hay(t).indexOf(q) >= 0; }) : []; }
+  function plus(list, ranked) { ranked.forEach(function (h) { if (!h.item.toolId && list.indexOf(h.item) < 0) list.push(h.item); }); return list; }   // then synonyms and corrected spelling (find.js)
+  function match(q) { q = String(q || "").trim().toLowerCase(); return q && DATA ? plus(DATA.topics.filter(function (t) { return hay(t).indexOf(q) >= 0; }), rankTopics(q)) : []; }
   function indText(m) { return (m.indications || []).map(function (g) { return g.area + " " + g.items.map(function (x) { return x.text; }).join(" "); }).join(" "); }
   function drugHay(m) { if (!m._hay) m._hay = [m.name, m["class"], indText(m)].concat(m.synonyms || [], m.tags || [], m.pd || [], m.moa || []).join(" | ").toLowerCase(); return m._hay; }
   function matchDrugs(q) {
     q = String(q || "").trim().toLowerCase(); if (!q || !DATA) return [];
     var name = [], other = [];
     DATA.drugs.forEach(function (m) { if ((m.name + " " + (m.synonyms || []).join(" ")).toLowerCase().indexOf(q) >= 0) name.push(m); else if (drugHay(m).indexOf(q) >= 0) other.push(m); });
-    return name.concat(other);
+    return plus(name.concat(other), rankDrugs(q));
   }
   function matchTools(q) { q = String(q || "").trim().toLowerCase(); return q ? Object.keys(TOOLS).filter(function (id) { return (TOOLS[id].title + " " + TOOLS[id].sub).toLowerCase().indexOf(q) >= 0; }) : []; }
   /* Ranked matches for the app-wide search (shared scale with scores: 0 exact name, 1 name starts with, 2 a word starts with,
@@ -159,7 +161,7 @@
     var r = 99; (list || []).forEach(function (x) { x = String(x).toLowerCase(); r = Math.min(r, x === q ? 0 : x.indexOf(q) === 0 ? 4 : x.indexOf(q) >= 0 ? 6 : 99); });
     return r;
   }
-  function rankDrugs(q) {
+  function rankDrugs0(q) {
     q = String(q || "").trim().toLowerCase(); if (!q || !DATA) return [];
     var short = q.length < 3, out = [];
     DATA.drugs.forEach(function (m) {
@@ -172,7 +174,8 @@
     });
     return out.sort(function (a, b) { return a.r - b.r || a.item.name.localeCompare(b.item.name); });
   }
-  function rankTopics(q) {
+  var rankDrugs = global.Find.wrap(rankDrugs0);
+  function rankTopics0(q) {
     q = String(q || "").trim().toLowerCase(); if (!q || !DATA) return [];
     var short = q.length < 3, out = [];
     DATA.topics.forEach(function (t) {
@@ -190,6 +193,7 @@
     });
     return out.sort(function (a, b) { return a.r - b.r || a.item.title.localeCompare(b.item.title); });
   }
+  var rankTopics = global.Find.wrap(rankTopics0, function (x) { return x.item.toolId || x.item; });
   function rowFor(x) { return x.toolId ? toolCard(x.toolId) : card(x); }   // a protocol topic has its own "tool" field, so calculators use toolId
   function renderSearch(q) {
     var res = document.getElementById("drug-results"), body = document.getElementById("page-body"), clear = document.querySelector(".searchbar .clear");
@@ -415,7 +419,7 @@
     var pg = PAGES[m.id], fam = DATA.familyById[m.family], self = m.id;
     var status = m.status === "verified" ? '<span class="status-pill is-ok">Verified</span>' : '<span class="status-pill"><span class="rv-dot" aria-hidden="true"></span>Pending review</span>';
     var head = UI.PageHead({ cls: "mono-hero", kicker: fam ? fam.title : "Medicine", title: m.name, sub: m["class"] + (m.synonyms && m.synonyms.length ? " · also " + m.synonyms.slice(0, 3).join(", ") : ""),
-      meta: status + (pg ? '<button type="button" class="dose-btn" data-dose-open="' + esc(m.id) + '">' + UI.icon("calculate") + "Dose calculator</button>" : ""), extra: alertChips(m) });
+      meta: status + (pg ? '<button type="button" class="dose-btn" data-dose-open="' + esc(m.id) + '">' + UI.icon("calculate") + "Dose calculator</button>" : "") + (pg && global.Infusion && global.Infusion.has(m.id) ? '<a class="dose-btn" href="#/infusion/d/' + esc(m.id) + '" data-nav>' + UI.icon("drip") + "Infusion</a>" : ""), extra: alertChips(m) });
     if (!pg) return '<div class="drug-topic mono">' + head + UI.LoadingState({ message: "Loading…", rows: 4 }) + "</div>";
     var refs = pg.refs.concat(m.refs || []).filter(function (x, i, a) { return a.indexOf(x) === i && DATA.sources[x]; });
     var secs = [

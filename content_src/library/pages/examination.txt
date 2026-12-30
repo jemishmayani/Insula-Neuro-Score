@@ -1,0 +1,969 @@
+=== hm-mental-state
+title: Mental state and cognition
+area: Higher mental functions
+summary: A ten-minute bedside check of alertness, attention, memory, language, space and judgement, in an order that keeps each test fair.
+keywords: cognition, higher mental functions, memory, attention, orientation, delirium, dementia, neglect, apraxia, frontal lobe
+scores: gcs, kps
+protocols: delirium, wernicke
+exam: nl-dementia
+library: hm-speech-aphasia
+---
+Test in this order: alertness, attention, language, memory, then the rest. A drowsy or inattentive patient fails every later test, and an aphasic patient fails every spoken one. [lib_dejong]
+
+# Before you start
+- Note handedness, first language, schooling, hearing and glasses.
+- Ask a relative what has changed, and how fast. This is often worth more than the tests.
+
+# How to test
+Table: Bedside tests [lib_dejong]
+| Function | What to ask | Points to |
+| Orientation | Day, date, month, year, place | Global, or memory |
+| Attention | Months backwards, or serial sevens; repeat digits, normal is about 6 forwards | Delirium, frontal, drugs |
+| Short-term memory | Repeat three words, recall them after 5 minutes | Medial temporal lobes |
+| Long-term memory | Events you can check | Diffuse disease |
+| Naming, repetition | Watch and its parts; a short sentence | Left hemisphere |
+| Calculation, right and left, fingers | Simple sums; "show me your left index finger" | Left parietal lobe |
+| Drawing, neglect | Copy a cube, draw a clock, bisect lines, touch both sides together | Right parietal lobe |
+| Praxis | "Show me how you use a comb" | Left parietal or frontal lobe |
+| Frontal | Words starting with one letter in a minute, fist-edge-palm, proverbs | Frontal lobes |
+
+# Reading the result
+- Poor attention that comes and goes over hours is delirium until shown otherwise. Look for infection, drugs, low sodium, hypoxia, pain and withdrawal.
+- Lost recent memory with good attention suggests medial temporal disease. With confusion and an eye movement problem, treat for Wernicke's encephalopathy at once.
+- Agraphia, acalculia, finger agnosia and right-left confusion together (Gerstmann syndrome) point to the left angular gyrus. [nl_adams]
+- Ignoring the left side points to the right parietal lobe.
+- Apathy or disinhibition with fair test scores suggests a frontal lesion, such as a meningioma.
+
+# Common mistakes
+- Calling aphasia confusion. If the words are wrong but behaviour is sensible, test language first.
+- Recording "oriented" after asking only the name.
+- Using a published questionnaire without checking its licence and the patient's schooling.
+
+=== hm-speech-aphasia
+title: Speech and aphasia
+area: Higher mental functions
+summary: Separate a voice, articulation or language problem, then name the aphasia with three tests: fluency, understanding and repetition.
+keywords: aphasia, dysphasia, dysarthria, dysphonia, broca, wernicke, conduction aphasia, global aphasia, language, speech
+scores: nihss, fasted
+protocols: ais-reperfusion, awake-craniotomy
+consent: awake-craniotomy
+library: hm-mental-state
+---
+First decide which of three things is wrong: the voice (dysphonia), the articulation (dysarthria) or the language itself (aphasia). An aphasic patient usually cannot write normally either. A dysarthric one can. [lib_dejong]
+
+{figure:language-areas}
+
+# How to test
+1. Listen to free speech: "Tell me how you came to hospital." Judge fluency and effort.
+2. Understanding: one step, then three steps, without gestures. Then yes and no questions.
+3. Repetition: a single word, then a short sentence.
+4. Naming: a watch, its strap, its buckle.
+5. Reading aloud and for meaning, then writing a sentence.
+
+# Name the aphasia
+Table: Aphasia types [lib_dejong,nl_adams]
+| Type | Fluent | Understands | Repeats | Usual site |
+| Broca | No | Mostly | No | Inferior frontal |
+| Wernicke | Yes, wrong words | No | No | Superior temporal, back part |
+| Conduction | Yes | Yes | No | Arcuate fasciculus, supramarginal gyrus |
+| Global | No | No | No | Large left middle cerebral area |
+| Transcortical motor | No | Yes | Yes | In front of Broca area |
+| Transcortical sensory | Yes | No | Yes | Behind Wernicke area |
+| Anomic | Yes, with pauses | Yes | Yes | Poor localising value |
+
+# Name the dysarthria
+- Spastic, strained and slow: both corticobulbar tracts. Look for a brisk jaw jerk.
+- Flaccid, nasal and breathy: lower cranial nerves or muscle. If it fades as the patient counts, think of myasthenia.
+- Ataxic, slurred with uneven stress: cerebellum.
+- Quiet, flat and fast: parkinsonism.
+- Useful sounds: "pa" for lips (VII), "ta" for tongue tip (XII), "ka" for palate and tongue base (IX and X).
+
+# Common mistakes
+- Missing Wernicke aphasia because the patient talks freely, and calling it psychosis.
+- Giving commands with a gesture, which tests vision and not language.
+
+=== cn-1-2
+title: Smell and vision (I and II)
+area: Cranial nerves
+summary: Smell in each nostril, then acuity, colour, fields, pupils and fundus. Most missed frontal and pituitary tumours are missed here.
+keywords: olfactory, optic, cranial nerve 1, cranial nerve 2, anosmia, acuity, visual field, papilloedema, fundus, rapd, foster kennedy
+scores: pupils
+exam: nl-optic-neuritis-papilloedema, nl-pupils-horner
+library: no-pupils, no-fields
+protocols: iih, giant-cell-arteritis
+---
+# I: smell
+- Close one nostril and offer coffee or soap with the eyes shut. Do not use ammonia or spirit, which irritate the fifth nerve.
+- Loss on both sides is most often a cold, smoking, a viral illness or head injury. Loss on one side needs imaging of the anterior fossa for an olfactory groove meningioma. [nl_adams]
+
+# II: the five parts
+1. Acuity: each eye alone, with glasses or a pinhole, on a chart at the right distance. If the chart cannot be read, count fingers, hand movements, then light.
+2. Colour: red desaturation. A red top that looks washed out in one eye suggests optic nerve disease.
+3. Fields: by confrontation, each eye alone, all four quarters, then both sides together for neglect.
+4. Pupils: light, swinging light, then near.
+5. Fundus: disc edge, colour, vessels, venous pulsation, haemorrhages.
+
+# What the findings mean
+Table: Optic nerve and disc [lib_liu]
+| Finding | Think of |
+| Poor acuity, colour loss and a relative afferent pupil defect, disc normal | Retrobulbar neuritis, compression |
+| Swollen disc, acuity kept until late, enlarged blind spot | Papilloedema from raised pressure |
+| Swollen disc, acuity poor early | Optic neuritis, or ischaemic neuropathy in the over-50s |
+| Pale disc | Old neuritis, long-standing compression or pressure |
+| Pale disc on one side, swollen on the other, with loss of smell | Subfrontal tumour (Foster Kennedy) |
+
+! In anyone over 50 with new visual loss, ask about jaw pain, scalp tenderness and headache, and check ESR and CRP the same day for giant cell arteritis.
+
+# Common mistakes
+- Testing both eyes together.
+- Calling a refractive error a nerve lesion because the pinhole was not used.
+- Relying on absent venous pulsation, which is missing in some healthy people.
+
+=== cn-3-4-6
+title: Eye movements and lids (III, IV and VI)
+area: Cranial nerves
+summary: Look at the lids and resting position, run the H test, then ask one question: nerve, muscle, junction or brainstem?
+keywords: oculomotor, trochlear, abducens, cranial nerve 3, cranial nerve 4, cranial nerve 6, diplopia, ptosis, third nerve palsy, sixth nerve palsy, ophthalmoplegia
+exam: nl-cranial-nerve-palsies
+library: no-movements, no-pupils
+protocols: mg-management, pituitary-apoplexy, sah-management
+---
+{figure:eye-movements}
+
+# How to test
+1. Look: lids, head tilt, resting eye position, proptosis.
+2. Ask if there is double vision, and in which direction it is worst.
+3. H test: hold the head still and move a target slowly. Stop at each end and ask about double vision.
+4. In the worst direction, cover each eye in turn. The outer image belongs to the weak eye.
+5. Hold upgaze for a minute. Drifting lids suggest myasthenia.
+
+# One nerve at a time
+Table: Ocular motor nerve palsies [lib_liu]
+| Nerve | Eye | Complaint | Causes to remember |
+| III | Down and out, lid down; pupil large if compressed | Double vision in most directions | Posterior communicating aneurysm, uncal herniation, diabetes |
+| IV | Sits high, worse looking down and in | Trouble reading and on stairs; tilts the head away | Head injury, congenital |
+| VI | Does not turn out | Side-by-side images, worse at distance | Raised pressure, diabetes, skull base disease |
+
+! A painful third nerve palsy with a large pupil is a compressing aneurysm until a CT or MR angiogram says otherwise.
+
+# More than one nerve
+- III, IV, VI and the first division of V: cavernous sinus or superior orbital fissure.
+- The same with poor vision: orbital apex.
+- Both sixth nerves: raised pressure, or meningeal disease.
+- Any pattern that varies through the day, with normal pupils: myasthenia.
+
+# Common mistakes
+- Trusting the "pupil-sparing" rule when the palsy is partial. Only a complete palsy with a fully normal pupil is likely to be from small vessel disease. [lib_liu]
+- Calling a sixth nerve palsy localising. It can be a false sign of raised pressure.
+
+=== cn-5-7
+title: Face: feeling and movement (V and VII)
+area: Cranial nerves
+summary: Three areas of facial feeling, the corneal reflex and the jaw, then the forehead test that separates a stroke from Bell's palsy.
+keywords: trigeminal, facial nerve, cranial nerve 5, cranial nerve 7, corneal reflex, bell's palsy, jaw jerk, facial weakness, umn facial, lmn facial
+scores: hb
+protocols: bells-palsy, trigeminal-neuralgia
+consent: mvd, cpa-tumour
+exam: ns-trigeminal-neuralgia, ns-vestibular-schwannoma
+library: cn-8
+---
+# V: trigeminal
+- Feeling: light touch and pin on the forehead (V1), cheek (V2) and chin (V3), side against side. The angle of the jaw is C2 and C3, not V.
+- Corneal reflex: touch the cornea, not the white, with a wisp of cotton coming from the side. In by V1, out by VII. Watch both eyes blink.
+- Motor: clench and feel masseter and temporalis, then open against resistance. The jaw moves towards the weak side.
+- Jaw jerk: brisk means a lesion above the mid-pons.
+
+# VII: facial
+Ask for each: raise the eyebrows, screw the eyes shut, show the teeth, puff the cheeks. Then ask about taste, a dry eye and loud sounds.
+
+{figure:facial-weakness}
+
+# Reading the result
+Table: Which facial weakness [lib_dejong]
+| Finding | Central | Peripheral |
+| Forehead | Moves | Weak |
+| Eye closure | Nearly full | Weak, eye rolls up |
+| Emotional smile | May be spared | Weak |
+| Taste, tears, loud sounds | Normal | May be affected |
+| Usual cause | Stroke, tumour | Bell's palsy, zoster, tumour, fracture |
+
+- Pain or numbness of the face with hearing loss points to the cerebellopontine angle.
+- Facial weakness with a sixth nerve palsy and weakness of the opposite limbs is a pontine lesion.
+- Loss of pain on one side of the face and the other side of the body is a lateral medullary lesion.
+
+# Common mistakes
+- Touching the sclera, or approaching from in front so that the patient blinks at the sight of the cotton.
+- Calling Bell's palsy without looking in the ear, the parotid and at the other cranial nerves.
+- Missing weakness of both sides because the face is symmetrical.
+
+=== cn-8
+title: Hearing and balance (VIII)
+area: Cranial nerves
+summary: Whisper, Weber and Rinne for hearing; nystagmus, head impulse and skew to separate the ear from the brainstem.
+keywords: vestibulocochlear, cranial nerve 8, hearing, weber, rinne, vertigo, nystagmus, hints, head impulse, skew, dix-hallpike
+scores: gr, koos
+protocols: acute-vertigo
+consent: cpa-tumour, translab
+exam: ns-vestibular-schwannoma
+library: no-movements
+---
+# Hearing
+- Whisper numbers at arm's length behind the patient while you rub the other ear.
+- Weber: 512 Hz fork on the forehead. Rinne: compare air with bone at each ear.
+
+Table: Tuning fork tests [lib_dejong]
+| | Weber goes to | Rinne on the bad side |
+| Conductive loss | Bad ear | Bone louder than air |
+| Nerve loss | Good ear | Air louder than bone, both reduced |
+
+- Slow loss of hearing in one ear, with poor speech understanding, needs an MRI for vestibular schwannoma.
+
+# Balance: is it the ear or the brain?
+Use the three-part eye test only while the patient is dizzy and has nystagmus. [p7_grace3]
+
+Table: Continuous vertigo with nystagmus [p7_grace3]
+| Test | Inner ear | Brainstem or cerebellum |
+| Head impulse | Eyes slip, then catch up | Normal |
+| Nystagmus | One direction only | Changes direction, or vertical |
+| Cover test | No vertical shift | Vertical skew |
+
+! One central sign is enough to suspect a stroke, even with a normal CT. New hearing loss with vertigo can also be a stroke.
+
+- Vertigo for under a minute on turning in bed: do the Dix-Hallpike test. After a few seconds, nystagmus that beats up and twists towards the lower ear, and then fades, is benign positional vertigo.
+
+# Common mistakes
+- Doing the head impulse test on someone who is not dizzy, when a normal result means nothing.
+- Turning the neck sharply after trauma or with neck disease.
+
+=== cn-9-12
+title: Throat, neck and tongue (IX to XII)
+area: Cranial nerves
+summary: Voice, cough, palate, shoulder and tongue. These decide whether a patient can keep the airway safe.
+keywords: glossopharyngeal, vagus, accessory, hypoglossal, cranial nerve 9, cranial nerve 10, cranial nerve 11, cranial nerve 12, bulbar palsy, pseudobulbar, gag, tongue, swallowing
+protocols: mg-management, gbs-acute, posterior-fossa-anaes
+exam: nl-brainstem-syndromes, nl-mnd
+library: hm-speech-aphasia
+---
+# How to test
+1. Voice and cough. A hoarse voice and a weak, bovine cough suggest the vagus nerve.
+2. "Say ah": the palate rises evenly. A weak side does not lift, and the uvula moves away from it.
+3. Swallow a teaspoon of water only if the patient is alert and sitting up. Watch for a cough or a wet voice.
+4. Gag: touch each side of the throat. Many healthy people have none, so it says little about safe swallowing. [lib_dejong]
+5. XI: shrug against resistance, then turn the head. The left sternomastoid turns the head to the right.
+6. XII: look at the tongue at rest for wasting and flicker, then ask the patient to put it out. It moves towards the weak side in a nerve lesion.
+
+# Reading the result
+Table: Bulbar or pseudobulbar [nl_adams]
+| | Bulbar (lower motor neurone) | Pseudobulbar (upper) |
+| Tongue | Wasted, flickering | Small, stiff, slow |
+| Jaw jerk | Normal or absent | Brisk |
+| Speech | Nasal | Strained, slow |
+| Emotion | Normal | Sudden laughing or crying |
+| Causes | Motor neurone disease, Guillain-Barré syndrome, myasthenia, brainstem lesion | Strokes on both sides, motor neurone disease |
+
+- IX, X and XI together: jugular foramen. Add XII: a lesion just below it, near the carotid.
+- Hoarseness, Horner syndrome and a falling limb on one side with loss of pain on the other: lateral medulla.
+
+! Weak cough, pooled saliva or a nasal voice that is getting worse is an airway warning. Measure vital capacity and call critical care.
+
+# Common mistakes
+- Judging tongue flicker while it is out. Look with the tongue resting in the mouth.
+- Taking a present gag to mean that swallowing is safe.
+
+=== mo-power-tone
+title: Bulk, tone and power
+area: Motor system
+summary: Look, feel, then test. The pattern of weakness localises better than the grade.
+keywords: motor examination, power, tone, bulk, wasting, spasticity, rigidity, mrc grade, fasciculation, pronator drift, upper motor neurone, lower motor neurone
+scores: mrc, mrcss, mas, mts, clonus
+exam: nl-lesion-localisation, nl-myopathies
+library: mo-reflexes, sp-myotomes, cmp-umn-lmn
+---
+# Look and feel
+- Undress enough to see. Look for wasting, flicker of muscle, scars, posture and tremor.
+- Pronator drift: arms out, palms up, eyes shut for 20 seconds. The arm that turns in and sinks has a mild upper motor neurone weakness. Upward drift suggests parietal or cerebellar disease.
+
+# Tone
+- Arm: hold the hand as if to shake it, then turn and bend the elbow and wrist at varied speeds.
+- Leg: roll the thigh, then lift the knee quickly off the bed. In spasticity the heel comes up too.
+
+Table: Increased tone [lib_dejong]
+| | Spasticity | Rigidity |
+| Feel | Catch, then gives way | Even all through, or cog-wheel |
+| Speed | Worse with speed | Same at any speed |
+| Muscles | Arm flexors, leg extensors | All |
+| Site | Corticospinal | Basal ganglia |
+
+# Power
+Test one joint at a time, side against side. Fix the joint above, show the movement, and match your strength to the patient's. Record the MRC grade for each movement. [lib_aids]
+
+# Reading the pattern
+Table: Where is the lesion? [lib_dejong,nl_adams]
+| Pattern | Site |
+| Arm extensors and leg flexors weakest, one side | Opposite corticospinal tract |
+| Both legs, with a sensory level | Spinal cord |
+| One root's muscles, with neck or back pain | Root |
+| One nerve's muscles | Nerve |
+| Far muscles, both sides, with sensory loss | Neuropathy |
+| Near muscles, both sides, no sensory loss | Muscle |
+| Varies, worse with use | Neuromuscular junction |
+| Wasting and brisk reflexes in the same limb | Motor neurone disease, or cervical cord with root |
+
+# Common mistakes
+- Grading pain as weakness. Write "limited by pain".
+- Missing foot drop because the patient was examined only in bed.
+- Writing "power 5/5" for all limbs in a drowsy patient. Describe the movement you saw.
+
+=== mo-reflexes
+title: Reflexes and plantar response
+area: Motor system
+summary: A fair tap on a relaxed muscle, levels for each reflex, and what brisk, absent and inverted reflexes mean.
+keywords: reflex, jerk, babinski, plantar, clonus, hoffmann, inverted reflex, areflexia, hyperreflexia, jendrassik
+scores: dtr, plantar, clonus
+protocols: cervical-myelopathy, gbs-acute
+library: mo-power-tone, sp-cervical
+---
+{figure:reflex-levels}
+
+# How to test
+- Support the limb, get the muscle relaxed, and let the hammer fall. Compare the two sides one after the other.
+- If a reflex seems absent, test again while the patient clenches the teeth or pulls the hooked fingers apart. Only then write "absent".
+- Clonus: bend the knee slightly and push the foot up sharply. More than about three beats is abnormal.
+- Plantar: firm stroke along the outer sole and across the ball of the foot. Watch the first movement of the big toe.
+- Hoffmann: flick the tip of the middle finger down. A bend of the thumb suggests a cord lesion above C5 to C8, mainly if it is one-sided or new.
+
+# Reading the result
+Table: Patterns [lib_dejong]
+| Finding | Think of |
+| Brisk on one side with an upgoing toe | Opposite hemisphere or same-sided cord |
+| Brisk below a level, normal above | Cord at that level |
+| Absent biceps with a brisk triceps or finger bend (inverted) | Cord and root at C5 to C6 |
+| All absent, weakness rising over days | Guillain-Barré syndrome |
+| Absent ankles only | S1 root, neuropathy, or old age |
+| Absent ankles with upgoing toes | B12 deficiency, conus, motor neurone disease, Friedreich ataxia |
+| Slow to relax | Hypothyroidism |
+| Pendular | Cerebellar disease |
+
+# Common mistakes
+- Calling brisk reflexes abnormal when both sides match and the plantars go down.
+- Stroking too close to the arch, which causes withdrawal.
+- Expecting brisk reflexes early in acute cord injury. In spinal shock they are absent. [lib_dejong]
+
+=== se-modalities
+title: Testing sensation
+area: Sensory system
+summary: Two pathways, two tests each. Ask first, map second, and keep it short.
+keywords: sensory examination, pinprick, temperature, vibration, proprioception, joint position, light touch, romberg, spinothalamic, dorsal column
+exam: nl-spinal-cord-syndromes, nl-b12-sacd
+protocols: b12-deficiency
+library: se-localise, sp-dermatomes
+---
+Ask the patient to outline the numb area first. That tells you which edges to test.
+
+# The two pathways
+Table: What to test and why [lib_dejong]
+| Pathway | Test | Crosses |
+| Spinothalamic | Pin, temperature | In the cord, within a level or two |
+| Dorsal column | Vibration, joint position | In the medulla |
+| Both | Light touch | Both, so it localises poorly |
+
+# How to test
+1. Show each stimulus on the breastbone first, then eyes closed.
+2. Pin: use a fresh disposable pin and throw it away. Ask "sharp or dull?" and move from numb to normal.
+3. Cold: the side of a tuning fork is enough to find a level.
+4. Vibration: 128 Hz fork on the big toe, then ankle, knee and hip until it is felt.
+5. Position: hold the sides of the big toe and move it a few millimetres up or down.
+6. Cortical: name a coin in the hand, a number drawn on the palm, touch both sides together. This counts only if simple touch is normal.
+7. Romberg: feet together, eyes open and then shut. Falling only with the eyes shut is a loss of position sense, not cerebellar disease.
+
+# Common mistakes
+- Testing everything. Test what the story points to.
+- Leading the patient: "Is this sharper?" gives an answer you suggested.
+- Forgetting the back and the saddle area in anyone with leg weakness or bladder trouble.
+
+=== se-localise
+title: Localising sensory loss
+area: Sensory system
+summary: Six patterns that take you from the skin to the cortex.
+keywords: sensory level, stocking glove, hemisensory, brown-sequard, syringomyelia, cape, saddle anaesthesia, dissociated sensory loss
+protocols: sci-acute, spinal-emergencies
+exam: nl-spinal-cord-syndromes, ns-cauda-equina
+library: se-modalities, sp-dermatomes, cmp-conus-cauda
+---
+{figure:sensory-patterns}
+
+Table: Pattern and site [lib_dejong,nl_adams]
+| Pattern | Site |
+| One nerve's area, clear edge | Single nerve |
+| One strip, with pain down the limb | Root |
+| Feet first, then hands, both sides | Length-dependent neuropathy |
+| Everything below a line on the trunk | Cord at or above that line |
+| Position lost on one side, pain on the other, below a level | Half cord (Brown-Séquard) |
+| Pain and temperature lost over shoulders and arms, touch kept | Centre of the cord, as in a syrinx |
+| Saddle area | Conus or cauda equina |
+| Face on one side, body on the other | Lateral medulla |
+| Whole of one side, face included | Thalamus or its fibres |
+| Loss of naming by touch, simple feeling kept | Parietal cortex |
+
+# Using a level
+- The cord lesion may lie one or more segments above the level you find on the skin. Image above it.
+- A cord segment sits higher than the vertebra of the same number. In the lower thoracic spine the gap is about two levels, and the cord ends near L1 to L2.
+- Check both sides and the back. A level that stops only at the front is unlikely to be real.
+
+! A new sensory level with leg weakness or bladder change is an emergency. Get an MRI of the whole spine now.
+
+# When it does not fit
+Loss that stops exactly at the midline, or vibration felt on one half of the skull only, may be functional. Say so carefully, and still look for disease beneath it.
+
+=== ce-coordination
+title: Coordination
+area: Cerebellum
+summary: Finger, heel, rapid movements, eyes and speech. Limb signs are on the same side as the lesion.
+keywords: cerebellum, cerebellar, ataxia, finger nose, heel shin, dysdiadochokinesis, dysmetria, intention tremor, nystagmus, rebound
+protocols: acute-vertigo, phenytoin-levels
+exam: ns-paediatric-posterior-fossa
+library: ce-gait, no-movements
+---
+Check power and position sense first. A weak or numb limb is clumsy without any cerebellar disease.
+
+# How to test
+1. Speech: ask for "British constitution" or a local tongue-twister. Listen for slurring and uneven stress.
+2. Eyes: nystagmus on gaze to each side, broken pursuit, and jumps that overshoot.
+3. Finger to nose: make the patient reach fully, and move your finger. Look for a tremor that grows near the target, and past-pointing.
+4. Rapid alternating movement: tap one palm with the front and back of the other hand.
+5. Heel to shin: lift the heel, touch the knee, slide down. Watch the lift as well as the slide.
+6. Rebound: arms out, press down and let go. The affected arm swings past.
+7. Sitting: ask the patient to sit without support, then stand and walk.
+
+# Reading the result
+Table: Which part of the cerebellum [lib_dejong]
+| Part | Signs | Causes |
+| Midline (vermis) | Trunk sways, wide gait, limbs nearly normal | Alcohol, medulloblastoma |
+| Hemisphere | Limb signs on the same side | Stroke, metastasis, abscess, demyelination |
+| Flocculonodular | Vertigo, nystagmus, falls | Tumour of the fourth ventricle |
+| Whole | Everything | Phenytoin, alcohol, degeneration, paraneoplastic |
+
+! Sudden vertigo, vomiting and inability to sit or walk is a cerebellar stroke or bleed until imaged. Swelling can block the fourth ventricle within hours, so watch the level of consciousness.
+
+# Common mistakes
+- Testing in bed only. A midline lesion shows only when the patient sits or walks.
+- Holding the target too close, so that the arm never straightens.
+
+=== ce-gait
+title: Gait
+area: Cerebellum
+summary: Watch the patient walk, turn, tandem walk and stand. The gait often gives the diagnosis before the couch.
+keywords: gait, walking, hemiplegic gait, steppage, spastic gait, ataxic gait, parkinsonian, waddling, trendelenburg, romberg, tandem
+scores: nurick, mjoa, hoehnyahr
+protocols: nph, cervical-myelopathy, pd-treatment
+library: ce-coordination, sp-lumbar
+---
+Stay within reach of the patient. Ask for ten steps, a turn, heel-to-toe walking, then walking on heels (L5) and toes (S1).
+
+Table: Gaits and their causes [lib_dejong,nl_adams]
+| Gait | What you see | Site |
+| Hemiplegic | Stiff leg swings out, arm bent | Corticospinal, one side |
+| Spastic (scissoring) | Both legs stiff, knees cross | Cord, or both hemispheres |
+| Cerebellar | Wide base, uneven steps, falls to the side of the lesion | Cerebellum |
+| Sensory | Wide base, stamps, watches the floor, worse in the dark | Dorsal columns, neuropathy |
+| High-stepping | Foot drops and slaps | L5, common peroneal nerve, neuropathy |
+| Parkinsonian | Short steps, stooped, little arm swing, many steps to turn | Basal ganglia |
+| Magnetic | Feet stick to the floor, upright, arms swing | Hydrocephalus, frontal disease |
+| Waddling | Pelvis drops on each step | Hip muscles, muscle disease |
+| Painful | Short time on the painful leg | Hip, back, root |
+
+# Useful checks
+- Rise from a chair with arms folded: hip muscle weakness.
+- Pull test from behind: more than two steps back, or a fall, is abnormal in parkinsonism.
+- Slow, stiff walking with clumsy hands in middle age: examine for cervical myelopathy.
+- Slow, wide, magnetic gait with urgency and slow thinking: think of normal pressure hydrocephalus.
+
+# Common mistakes
+- Not testing gait at all before discharge after a head injury or dizziness.
+- Calling a sensory gait cerebellar. Ask the patient to close the eyes.
+
+=== sp-myotomes
+title: Myotomes
+area: Spine
+summary: One movement for each root, with the reflex that goes with it.
+keywords: myotome, root, c5, c6, c7, c8, t1, l2, l3, l4, l5, s1, key muscles
+scores: mrc, mrcss
+library: sp-dermatomes, sp-cervical, sp-lumbar, mo-reflexes
+exam: ns-spinal-trauma-classification
+---
+Most muscles have two or more roots. The table gives the movement that is most useful for each level.
+
+Table: Arms [lib_aids,lib_dejong]
+| Root | Movement | Reflex |
+| C5 | Shoulder abduction, elbow flexion | Biceps |
+| C6 | Wrist extension | Brachioradialis |
+| C7 | Elbow extension, finger extension | Triceps |
+| C8 | Finger flexion | Finger jerk |
+| T1 | Finger spreading | None |
+
+Table: Legs [lib_aids,lib_dejong]
+| Root | Movement | Reflex |
+| L2 | Hip flexion | None |
+| L3 | Knee extension | Knee |
+| L4 | Ankle up and in | Knee |
+| L5 | Big toe up, hip abduction | None reliable |
+| S1 | Ankle down, foot out | Ankle |
+
+# Root or nerve?
+Table: Three pairs that look alike [lib_aids]
+| Question | Root | Nerve |
+| Foot drop | L5: turning the foot in and hip abduction are weak too | Common peroneal: both are normal |
+| Wrist drop | C7: elbow extension weak, triceps jerk lost | Radial nerve in the arm: brachioradialis weak, C7 wrist flexion normal |
+| Weak small hand muscles | T1 or C8: includes the thumb muscles and inner forearm | Ulnar: spares the thumb muscles that lift it from the palm |
+
+# Common mistakes
+- Recording only "legs 4/5". Give a grade for each movement so that a change can be seen.
+- Missing L5 weakness because ankle and not big toe was tested.
+
+=== sp-dermatomes
+title: Dermatomes
+area: Spine
+summary: One landmark for each level, and how to use them.
+keywords: dermatome, sensory level, landmarks, nipple t4, umbilicus t10, groin l1
+library: se-localise, sp-myotomes
+protocols: sci-acute
+exam: ns-acute-sci
+---
+{figure:dermatome-landmarks}
+
+# How to use them
+- Start with pin, in the numb area, and move up. Mark the skin where it becomes sharp, on both sides, and write the time.
+- On the trunk, C4 lies just above T2 at the front of the chest. A level "at T2" can therefore be a neck lesion. Always test the arms. [lib_dejong]
+- Neighbouring areas overlap. Cutting one root may leave only a small patch of loss.
+- Test the saddle area: S2 at the back of the thigh, S3 to S5 around the anus.
+
+Table: Points on the back and saddle [lib_dejong]
+| Level | Point |
+| C2 | Back of the head |
+| C4 | Top of the shoulder |
+| T1 | Inner side of the elbow |
+| T6 | Tip of the breastbone |
+| S1 | Outer heel |
+| S2 | Back of the knee |
+| S4, S5 | Around the anus |
+
+! For a spinal cord injury use the full international examination on its own form, including the anal reflex and deep anal pressure. This page does not replace it.
+
+# Common mistakes
+- Writing a level from the front only.
+- Using touch and not pin, which can hide a crossed loss of pain.
+
+=== sp-cervical
+title: Neck: special tests
+area: Spine
+summary: Tests for a root, for the cord and for the shoulder that mimics both.
+keywords: spurling, lhermitte, hoffmann, cervical radiculopathy, cervical myelopathy, finger escape, grip release, neck examination, shoulder abduction relief
+scores: mjoa, nurick, nexus, ccsr
+protocols: cervical-myelopathy, sci-acute
+consent: acdf, cervical-laminoplasty
+exam: ns-cervical-myelopathy
+library: mo-reflexes, sp-myotomes, cmp-myelopathy-mnd
+---
+! After trauma do not move the neck until the injury has been cleared by rule or by imaging.
+
+# Is it a root?
+- Spurling: tilt the head back and to the painful side, then press down gently. Arm pain, and not just neck pain, is positive. It is specific but often negative in true root disease. [ns_greenberg]
+- Relief on resting the hand on the head suggests a C5 to C6 root.
+- Pulling the head up gently may ease root pain.
+
+# Is it the cord?
+- Hand function: open and close the fist quickly for 10 seconds. Fewer than about 20 is slow.
+- Finger escape: with the fingers held out and together, the little finger drifts away.
+- Hoffmann sign, inverted brachioradialis reflex, brisk knees, clonus, upgoing toes.
+- Lhermitte: bending the neck sends an electric feeling down the back.
+- Gait: heel-to-toe walking is lost early.
+
+# Is it something else?
+- Shoulder: a painful arc or weak external rotation suggests the rotator cuff.
+- Carpal tunnel: numb fingers at night, with Phalen and Tinel at the wrist. It can coexist with a root lesion.
+- Wasted hands with brisk legs and no sensory loss: think of motor neurone disease.
+
+Table: Common roots [ns_greenberg]
+| Disc | Root | Weak | Numb | Reflex lost |
+| C4-C5 | C5 | Shoulder abduction | Outer upper arm | Biceps |
+| C5-C6 | C6 | Wrist extension, biceps | Thumb | Biceps, brachioradialis |
+| C6-C7 | C7 | Triceps | Middle finger | Triceps |
+| C7-T1 | C8 | Finger flexion | Little finger | Finger jerk |
+
+# Common mistakes
+- Examining the arm and not the legs. Myelopathy hides there.
+- Doing Spurling's test when the cord may be compressed or the neck unstable.
+
+=== sp-lumbar
+title: Back and leg: special tests
+area: Spine
+summary: Straight leg raise done properly, the roots of the leg, and the red flags to ask every time.
+keywords: straight leg raise, slr, lasegue, femoral stretch, sciatica, cauda equina, lumbar examination, red flags, faber
+protocols: sciatica, spinal-emergencies, spinal-infection
+consent: lumbar-discectomy
+exam: ns-lumbar-disc, ns-cauda-equina
+scores: pfirrmann, schizas, meyerding
+library: sp-myotomes, cmp-conus-cauda, pn-leg
+---
+! Ask everyone: trouble passing urine, numb saddle, loss of bowel control, both legs affected, fever, cancer, weight loss, trauma. Any new bladder or saddle change needs an MRI today.
+
+# Nerve stretch tests
+- Straight leg raise: patient flat, knee straight, lift by the heel. Pain below the knee between 30 and 70 degrees is positive. Back pain alone is not. [ns_greenberg]
+- Pushing the foot up at that angle makes true root pain worse.
+- Crossed test: lifting the good leg brings on pain in the bad one. It is less often present, but more specific for a disc.
+- Femoral stretch: patient face down, bend the knee and lift the thigh. Pain in the front of the thigh points to L2 to L4.
+
+# The roots
+Table: Lumbar disc and root [ns_greenberg]
+| Disc | Root usually caught | Weak | Numb | Reflex |
+| L3-L4 | L4 | Knee extension, ankle up | Inner shin | Knee |
+| L4-L5 | L5 | Big toe up, hip abduction | Top of the foot | None reliable |
+| L5-S1 | S1 | Ankle down | Outer foot | Ankle |
+
+A disc that comes out far to the side catches the root above: L4 at L4-L5.
+
+# Is it the hip, the vessels or the canal?
+- Hip: groin pain on turning the thigh in.
+- Canal stenosis: leg pain on standing and walking, eased by sitting or bending forward, pulses normal.
+- Vessels: pain eased by standing still, pulses weak.
+- Sacroiliac joint: pain with the hip bent, turned out and pressed down.
+
+# Saddle and bladder
+- Test pin around the anus on both sides, and anal squeeze, with consent and a chaperone.
+- Scan the bladder after voiding. A large residual supports cauda equina syndrome, and a small one makes it less likely.
+
+=== pn-median
+title: Median nerve
+area: Peripheral nerves
+summary: Thumb lift, pinch and the index fingertip. Carpal tunnel at the wrist, anterior interosseous in the forearm.
+keywords: median nerve, carpal tunnel, thenar, phalen, tinel, anterior interosseous, ok sign, pronator
+scores: levineedwards, seddon, sunderland
+consent: carpal-tunnel
+exam: ns-carpal-tunnel, ns-nerve-injury-classification
+library: pn-ulnar, pn-radial, np-ncs-emg
+---
+{figure:hand-sensation}
+
+# How to test
+- Thumb abduction: hand flat, palm up, lift the thumb to the ceiling against resistance. This is the best single test of the median nerve in the hand. [lib_aids]
+- Pinch: make an O with the thumb and index finger. If the tips cannot bend and the pads meet flat, the anterior interosseous branch is weak.
+- Feeling: tip of the index finger. The skin over the ball of the thumb is spared in carpal tunnel syndrome, because its branch passes outside the tunnel.
+- Phalen: wrists bent fully for 60 seconds. Tinel: tap over the wrist crease. Tingling in the median fingers is positive.
+
+# Where is the lesion?
+Table: Level of a median lesion [lib_aids]
+| Site | Weak | Numb |
+| Wrist | Thumb abduction | Fingers, palm spared |
+| Anterior interosseous | Bending the tips of thumb and index | None |
+| Elbow or above | The above, with wrist flexion and forearm turning in; the index stays straight on making a fist | Fingers and palm |
+
+# What else could it be?
+- C6 or C7 root: neck pain, weak wrist extension or triceps, a lost reflex.
+- Both hands: ask about pregnancy, diabetes, thyroid disease and rheumatoid arthritis.
+- Wasted thumb muscles and wasted interossei together: C8 or T1, lower plexus, or motor neurone disease.
+
+# Common mistakes
+- Asking the patient to press the thumb down or across, which tests the ulnar nerve.
+- Accepting a positive Tinel sign as proof. It is common in healthy hands.
+
+=== pn-ulnar
+title: Ulnar nerve
+area: Peripheral nerves
+summary: Finger spread, the paper test and the little finger. Elbow first, wrist second.
+keywords: ulnar nerve, cubital tunnel, froment, claw hand, interossei, wartenberg, guyon, tinel elbow
+consent: ulnar-decompression, ulnar-transposition
+exam: ns-nerve-injury-classification
+scores: seddon, sunderland
+library: pn-median, np-ncs-emg
+---
+{figure:hand-sensation}
+
+# How to test
+- Look at the web behind the thumb for wasting, and for a claw of the ring and little fingers.
+- Spread the fingers and push the index finger in: first dorsal interosseous.
+- Froment: hold paper between the thumb and the side of the index finger. If the thumb tip bends, the adductor is weak and the median nerve is helping.
+- Bend the tip of the little finger against resistance: weak only if the lesion is at the elbow or above.
+- Feeling: tip of the little finger. Then the back of the hand on that side.
+- Elbow: bend fully for 60 seconds, and tap behind the inner bone. Feel for a nerve that slips.
+
+# Where is the lesion?
+Table: Level of an ulnar lesion [lib_aids]
+| Site | Little fingertip bend | Back of the hand | Claw |
+| Elbow | Weak | Numb | Mild |
+| Wrist | Normal | Normal | More marked |
+| Deep branch in the palm | Normal | Normal, and the finger may be too | Present, no numbness |
+
+# What else could it be?
+- C8 or T1 root, or lower plexus: thumb abduction is weak too, and the inner forearm is numb. If the forearm is numb, it is not the ulnar nerve.
+- With a small pupil and droopy lid on the same side: apex of the lung.
+- Thickened nerve with patches of numb skin: leprosy, which is still seen in India.
+
+# Common mistakes
+- Testing finger spread with the wrist bent.
+- Calling a severe claw a high lesion. A low lesion claws more, because the long flexors still pull.
+
+=== pn-radial
+title: Radial nerve
+area: Peripheral nerves
+summary: Wrist drop: the triceps and brachioradialis tell you how high the damage is.
+keywords: radial nerve, wrist drop, finger drop, posterior interosseous, saturday night palsy, humerus fracture
+consent: radial-tunnel
+exam: ns-nerve-injury-classification
+scores: seddon, sunderland
+library: pn-median, sp-myotomes
+---
+# How to test
+- Elbow extension with gravity removed.
+- Brachioradialis: bend the elbow with the thumb pointing up, and feel the muscle.
+- Wrist extension, then finger extension at the knuckles with the wrist held straight.
+- Feeling: the web between thumb and index finger, on the back.
+
+# Where is the lesion?
+Table: Level of a radial lesion [lib_aids]
+| Site | Triceps | Brachioradialis | Wrist | Fingers | Numb web |
+| Armpit (crutch) | Weak | Weak | Drops | Drop | Yes |
+| Mid-arm (fracture, sleep) | Normal | Weak | Drops | Drop | Yes |
+| Posterior interosseous | Normal | Normal | Extends, drifts to the thumb side | Drop | No |
+| Wrist (cuff, plaster) | Normal | Normal | Normal | Normal | Yes |
+
+# What else could it be?
+- C7 root: triceps weak and its jerk lost, but brachioradialis normal, and wrist flexion may be weak.
+- A small cortical stroke in the hand area: fingers and wrist weak, with brisk reflexes and no numb web.
+- Several nerves in turn: vasculitis, leprosy, lead.
+
+# Common mistakes
+- Testing finger spread while the wrist hangs down, and finding a false ulnar weakness. Rest the hand flat on a table first.
+- Asking for finger extension at the end joints, which the ulnar and median nerves can do.
+
+=== pn-leg
+title: Nerves of the leg
+area: Peripheral nerves
+summary: Femoral, sciatic, common peroneal and tibial: which movement, which skin, and foot drop solved in three tests.
+keywords: common peroneal, fibular, foot drop, femoral nerve, sciatic nerve, tibial nerve, tarsal tunnel, meralgia, lateral cutaneous nerve of thigh
+consent: tarsal-tunnel
+exam: ns-nerve-injury-classification
+protocols: sciatica
+library: sp-lumbar, sp-myotomes, ce-gait
+---
+Table: Four nerves [lib_aids]
+| Nerve | Weak | Numb | Reflex | Usual cause |
+| Femoral | Knee extension; hip flexion too if the lesion is in the pelvis | Front of thigh, inner shin | Knee | Pelvic surgery, psoas bleed, diabetes |
+| Sciatic | Knee flexion, everything below the knee | Below the knee, inner shin spared | Ankle | Hip surgery, injection, fracture |
+| Common peroneal | Foot up and out, toes up | Outer shin, top of the foot | None | Pressure at the fibular neck, squatting, plaster |
+| Tibial | Foot down and in, toes down | Sole | Ankle | Knee injury, tarsal tunnel |
+
+# Foot drop in three tests
+1. Turn the foot in. Weak: L5 root or sciatic nerve. Normal: common peroneal nerve.
+2. Lift the leg out sideways. Weak: L5 root. Normal: a nerve below the hip.
+3. Ankle jerk and plantar. Ankle jerk lost: sciatic or S1. Upgoing toe: brain or cord.
+
+# Two purely sensory traps
+- Numb, burning outer thigh with normal power: lateral cutaneous nerve of the thigh. Ask about belts, weight and pregnancy.
+- Burning sole, worse at night, with Tinel behind the inner ankle: tarsal tunnel.
+
+# Common mistakes
+- Injecting the buttock anywhere but the upper outer quarter.
+- Blaming a disc for foot drop before pressing at the fibular neck.
+- Forgetting a psoas bleed in a patient on a blood thinner with new thigh weakness.
+
+=== no-pupils
+title: Pupils
+area: Neuro-ophthalmology
+summary: Size in light and dark, reaction, then the swinging light. Six patterns explain almost everything.
+keywords: pupil, anisocoria, horner, adie, rapd, marcus gunn, argyll robertson, third nerve, blown pupil, pinpoint
+scores: pupils, gcsp
+exam: nl-pupils-horner, nc-onsd-pupillometry
+protocols: icp-tiers, opioid-reversal
+library: cn-3-4-6, co-exam
+---
+{figure:pupil-patterns}
+
+# How to test
+1. Measure both in ordinary light, then in a dim room, with the patient looking far away.
+2. Shine a bright light in each eye. Watch that eye, then the other.
+3. Swing the light: two seconds on each. If a pupil widens as the light reaches it, that eye or its optic nerve is damaged (relative afferent defect).
+4. If the light reaction is poor, test near.
+
+# Unequal pupils: which one is wrong?
+Table: Compare light and dark [lib_liu]
+| Gap is larger in | Wrong pupil | Think of |
+| Bright light | The large one does not shrink | Third nerve, Adie pupil, drops, injury |
+| The dark | The small one does not widen | Horner syndrome |
+| Same in both | Neither | Normal variation, up to about 1 mm |
+
+! A pupil that becomes large and slow in a drowsy patient is herniation until shown otherwise. Treat the pressure while the scan is arranged.
+
+# Horner syndrome: three questions
+- Sweating lost over the whole side: the lesion is in the brain or cord.
+- Arm pain or a wasted hand: the top of the lung or the lower plexus.
+- Neck or face pain with a recent start: carotid dissection. Image the vessels today.
+
+# Reacts to near but not to light
+Midbrain disease, a large Adie pupil, long-standing diabetes, or neurosyphilis (small and irregular).
+
+# Common mistakes
+- Checking pupils through a bright ceiling light. Darken the room.
+- Forgetting drops, nebulised ipratropium, a glass eye and cataract surgery.
+- Writing "PERLA" when near was not tested.
+
+=== no-fields
+title: Visual fields
+area: Neuro-ophthalmology
+summary: Confrontation done one eye at a time, and the six lesions to recognise.
+keywords: visual field, hemianopia, quadrantanopia, bitemporal, homonymous, confrontation, optic chiasm, optic tract, macular sparing
+exam: ns-pituitary-adenoma
+protocols: pituitary-apoplexy, prolactinoma
+consent: transsphenoidal, temporal-lobectomy
+library: cn-1-2
+---
+{figure:visual-fields}
+
+# How to test
+1. Sit an arm's length away, eyes level. Cover one eye; the patient looks at your open eye.
+2. Ask for one, two or five fingers in each quarter.
+3. Bring a red pin in from each corner. Ask when it looks red. This finds a chiasm lesion that finger counting misses.
+4. Find the blind spot, just outside the centre.
+5. Both eyes open: fingers on both sides together. Missing one side only then is neglect, not field loss.
+6. If the patient cannot follow, watch for a blink to a hand moved quickly from each side, without a draught.
+
+# Reading the result
+Table: Field loss and site [lib_liu]
+| Loss | Site | Causes |
+| One eye only | Retina or optic nerve | Neuritis, ischaemia, compression |
+| Both outer halves | Chiasm | Pituitary tumour (upper quarters first), craniopharyngioma (lower first) |
+| Same half, unequal in the two eyes | Tract | Tumour, stroke |
+| Same upper quarter | Temporal lobe | Tumour, temporal lobe surgery |
+| Same lower quarter | Parietal lobe | Tumour, stroke |
+| Same half, equal, centre spared | Occipital lobe | Posterior cerebral artery stroke |
+
+A lesion in front of the chiasm affects one eye. A lesion behind it affects the same side of both.
+
+! Sudden headache with field loss or an eye movement palsy in someone with a pituitary tumour may be apoplexy. Give hydrocortisone first and image.
+
+# Common mistakes
+- Skipping fields because the patient "sees well". Hemianopia is often not noticed.
+- Relying on confrontation for follow-up. Ask for a formal field chart.
+
+=== no-movements
+title: Gaze, nystagmus and brainstem eye signs
+area: Neuro-ophthalmology
+summary: Beyond single nerves: gaze palsies, internuclear ophthalmoplegia and what each nystagmus tells you.
+keywords: nystagmus, internuclear ophthalmoplegia, ino, gaze palsy, parinaud, skew, saccade, pursuit, ocular bobbing, downbeat
+exam: nl-brainstem-syndromes, ns-pineal-tumours
+protocols: acute-vertigo, wernicke
+library: cn-3-4-6, cn-8
+---
+# How to test
+- Pursuit: follow a slow target side to side, then up and down.
+- Saccades: look from your nose to your finger and back, quickly. Watch speed and accuracy.
+- Head turning: if the eyes will not move to command but move when you turn the head, the nerves and muscles work and the lesion is above them.
+
+# Gaze problems
+Table: Gaze and site [lib_liu]
+| Finding | Site |
+| Both eyes turn towards the lesion, away from the weak limbs | Frontal lobe stroke |
+| Both eyes turn away from the lesion, towards the weak limbs | Pons |
+| Eyes turn towards jerking limbs, or away from the lesion | Seizure focus |
+| Eye does not turn in; the other eye jerks on looking out; turning in for near is kept | Medial longitudinal fasciculus |
+| Upgaze lost, lids pulled back, pupils react to near only | Top of the midbrain: pineal tumour, hydrocephalus |
+| Downgaze slow, falls backwards | Progressive supranuclear palsy |
+
+# Nystagmus
+Table: Direction and meaning [lib_liu]
+| Type | Meaning |
+| One direction, with a twist, less when looking at a target | Inner ear or its nerve |
+| Changes direction with gaze | Cerebellum, or drugs such as phenytoin |
+| Beats down | Craniocervical junction: Chiari malformation, lithium |
+| Beats up | Medulla or midbrain |
+| See-saw | Chiasm region |
+| Fine jerks at the very end of gaze | Normal |
+
+- Internuclear ophthalmoplegia on both sides in a young adult suggests multiple sclerosis. On one side in an older adult it is usually a stroke.
+- Confusion, unsteady gait and any eye sign: give thiamine before glucose.
+
+# Common mistakes
+- Holding the target too far to the side, which causes jerks in healthy people.
+- Calling an internuclear ophthalmoplegia a partial third nerve palsy. Look for the nystagmus in the other eye.
+
+=== co-exam
+title: Examining the comatose patient
+area: Comatose patient
+summary: Safety first, then five things in five minutes: response, breathing, pupils, eyes, limbs.
+keywords: coma, unconscious, brainstem reflexes, doll's eye, oculocephalic, caloric, corneal, posturing, decerebrate, decorticate, unresponsive
+scores: gcs, gcsp, pupils
+protocols: icp-tiers, brain-death, status, glucose-brain
+exam: nc-brainstem-death-india
+library: co-patterns, no-pupils
+---
+! Airway, breathing, circulation and glucose come first. Protect the neck if trauma is possible. Give thiamine with glucose if the patient may be malnourished or drinks heavily.
+
+# Five things
+1. Response. Speak, then shake, then press on the nail bed, the trapezius and above the eye. Record eye, verbal and motor separately.
+2. Breathing pattern and smell.
+3. Pupils: size, shape and light.
+4. Eyes: resting position, roving, then head turning or cold water.
+5. Limbs: tone, response to pain on each side, reflexes, plantars.
+
+Then look for neck stiffness (not before the neck is cleared), a rash, needle marks, a bitten tongue, bruising behind the ear and a fundus with blood.
+
+# The brainstem reflexes
+{figure:coma-levels}
+
+- Head turning: only if the neck is safe. The eyes should stay looking up as the head turns. If they move with the head, the brainstem is failing, or drugs are the cause.
+- Cold water: check the drum is whole, raise the head to 30 degrees, and run in ice water. Both eyes should drift slowly to that side. In a light or feigned coma there is brisk nystagmus away from it.
+- Corneal: a wisp of cotton, both sides.
+- Cough: a suction catheter down the tube.
+
+# Motor response
+{figure:posturing}
+
+Purposeful movement across the midline is localising. Posture is a sign of depth, not a precise level. [lib_posner]
+
+# What can fool you
+- Sedation, muscle relaxants, low temperature and low blood pressure all abolish responses. Check each before you draw a conclusion.
+- Locked-in patients are awake. Ask every silent patient to look up and to blink.
+- Subtle twitching of the eyes or fingers: get an EEG for non-convulsive seizures.
+
+# Common mistakes
+- Giving a total GCS alone. Write E, V and M, and what each limb did.
+- Pressing hard on the breastbone again and again, which bruises. Nail bed and trapezius are enough.
+
+=== co-patterns
+title: Coma: metabolic, above or below the tentorium
+area: Comatose patient
+summary: Four patterns that point to the cause, and how herniation unfolds.
+keywords: coma, herniation, uncal, central herniation, tonsillar, cushing response, cheyne-stokes, metabolic coma, breathing pattern
+protocols: icp-tiers, osmotherapy, hepatic-encephalopathy, glucose-brain, neurotoxic-poisoning
+exam: nc-monro-kellie-icp-waveform
+scores: gcs, marshall
+library: co-exam, no-pupils
+---
+Table: Four patterns [lib_posner]
+| Pattern | Pupils | Eyes | Limbs | Think of |
+| Metabolic or toxic | Small, react | Full movement on head turning | Same on both sides; tremor, jerks | Glucose, sodium, liver, kidney, drugs, sepsis |
+| Mass above the tentorium | One becomes large | Third nerve palsy later | Weak on one side first | Haematoma, tumour, stroke, abscess |
+| Brainstem lesion | Pinpoint, or mid-sized and fixed | Lost from the start | Weak on both sides, crossed signs | Basilar occlusion, pontine bleed |
+| Feigned or psychiatric | Normal | Nystagmus with cold water | Avoids the face when the arm is dropped | Exclude disease first |
+
+Pupils that still react when other reflexes are lost suggest a metabolic cause.
+
+# How herniation unfolds
+Table: Two sequences [lib_posner]
+| | Uncal | Central |
+| First | One pupil enlarges | Drowsy, sighing, small pupils |
+| Then | Third nerve palsy, weakness usually on the other side | Abnormal flexion |
+| Late | Extension, both pupils fixed | Pupils mid-sized and fixed, extension |
+
+- The weakness is sometimes on the same side as the mass, because the opposite cerebral peduncle is pressed on the tentorium. Trust the pupil and the scan.
+- Tonsillar herniation: neck pain and stiffness, then sudden loss of breathing. Do not do a lumbar puncture when a mass may be present.
+- High blood pressure, slow pulse and irregular breathing (Cushing response) are late signs.
+
+# Breathing
+Table: Pattern and site [lib_posner]
+| Pattern | Meaning |
+| Waxing and waning (Cheyne-Stokes) | Both hemispheres, heart failure |
+| Fast and deep | Acidosis, hypoxia; rarely the midbrain |
+| Pause at full breath in | Pons |
+| Irregular in rate and depth | Medulla. Arrest is near |
+
+! Herniation is treated before it is imaged: airway, head up, mannitol or hypertonic saline, then CT and the neurosurgeon.

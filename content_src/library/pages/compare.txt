@@ -1,0 +1,273 @@
+=== cmp-umn-lmn
+title: Upper or lower motor neurone
+area: Signs
+summary: The first question of localisation, side by side.
+keywords: umn, lmn, upper motor neurone, lower motor neurone, comparison, spastic, flaccid
+library: mo-power-tone, mo-reflexes
+exam: nl-lesion-localisation
+specs: nl ns cc
+---
+Table: Upper and lower motor neurone [lib_dejong]
+| | Upper | Lower |
+| Wasting | Late and mild | Early and marked |
+| Flicker of muscle | No | Yes |
+| Tone | High (low at first) | Low |
+| Weakness | Arm extensors, leg flexors | Muscles of a root or nerve |
+| Reflexes | Brisk, clonus | Lost |
+| Plantar | Up | Down or none |
+| Sites | Brain, brainstem, cord | Anterior horn, root, nerve |
+
+- Both together: motor neurone disease, cervical cord with roots, B12 deficiency with neuropathy, conus lesion.
+- Neither, with weakness: muscle or neuromuscular junction.
+- In the first days after a stroke or cord injury an upper lesion can look lower.
+
+=== cmp-conus-cauda
+title: Conus medullaris or cauda equina
+area: Spine
+summary: Two emergencies of the lower canal, and why both need a scan today.
+keywords: conus, cauda equina, saddle anaesthesia, bladder, comparison
+protocols: spinal-emergencies
+exam: ns-cauda-equina
+library: se-localise, sp-lumbar
+specs: ns nl
+---
+Table: Conus and cauda equina [ns_greenberg,nl_adams]
+| | Conus | Cauda equina |
+| Start | Sudden, both sides | Often gradual, one side first |
+| Pain | Mild, in the back | Severe, down the legs |
+| Weakness | Mild, even | Marked, uneven |
+| Reflexes | Ankle lost, knee kept | Knee and ankle may be lost |
+| Plantar | May go up | Down or none |
+| Saddle | Both sides, pain lost more than touch | Uneven, all kinds |
+| Bladder | Early | Later, but can be sudden |
+| Causes | Injury at T12 to L1, tumour, infarct | Large L4-L5 or L5-S1 disc, tumour, abscess |
+
+! Do not spend time on telling them apart. MRI at once, and call the spinal surgeon. Bladder function before surgery is the best guide to recovery.
+
+=== cmp-myelopathy-mnd
+title: Cervical myelopathy or motor neurone disease
+area: Spine
+summary: Wasted hands with stiff legs: the features that stop the wrong operation.
+keywords: cervical myelopathy, motor neurone disease, als, comparison, wasted hands
+protocols: cervical-myelopathy
+exam: ns-cervical-myelopathy, nl-mnd
+library: sp-cervical, cn-9-12, np-ncs-emg
+scores: mjoa
+specs: ns nl
+---
+Table: Two causes of wasted hands and stiff legs [nl_adams]
+| | Cervical myelopathy | Motor neurone disease |
+| Numbness | Usual | None |
+| Neck pain | Common | Uncommon |
+| Bladder | Often late | Spared |
+| Tongue, speech | Normal | Often affected |
+| Jaw jerk | Normal | May be brisk |
+| Flicker of muscle | Arms, at the level | Many areas, tongue |
+| EMG | Changes at one level | Changes in three or more regions |
+| MRI | Cord pressed, signal change | Normal, or spondylosis by chance |
+
+- Spondylosis on MRI is common over 60. It does not prove the cause.
+- If the tongue is wasted or there is no sensory change at all, get EMG before surgery.
+- The two can coexist.
+
+=== cmp-gbs-mg
+title: Guillain-Barré, myasthenia, botulism or cord
+area: Weakness
+summary: Rapid weakness in all four limbs: five questions that sort it out while you check the breathing.
+keywords: gbs, myasthenia, botulism, transverse myelitis, acute flaccid paralysis, comparison, snake bite, hypokalaemia
+protocols: gbs-acute, mg-management, neurotoxic-poisoning, hypokalaemia
+exam: nl-gbs-cidp, nl-myasthenia, nc-neurotoxic-snakebite
+library: np-ncs-emg, se-localise
+scores: egris, gbsds, mgfa
+specs: nl cc
+---
+Table: Rapid weakness [nl_adams]
+| | Guillain-Barré | Myasthenia | Botulism, krait bite | Cord |
+| Starts | Legs, moves up | Eyes, throat | Eyes, throat, moves down | At a level |
+| Varies in the day | No | Yes | No | No |
+| Reflexes | Lost | Kept | Kept or low | Lost first, then brisk |
+| Feeling | Mild loss, pain | Normal | Normal | A level |
+| Pupils | Normal | Normal | Large and fixed in botulism | Normal |
+| Bladder | Late, mild | Normal | Retention | Early |
+| First test | Clinical, then CSF and nerve tests | Antibodies, repetitive stimulation | Story, bite mark | MRI now |
+
+- Check potassium in everyone. Low or high potassium can paralyse, and is quick to treat.
+- In rural India, ptosis on waking after sleeping on the floor is krait bite until shown otherwise. There may be no mark.
+
+! Measure vital capacity every few hours. Under 20 mL/kg, or falling fast, call critical care. Oxygen saturation falls late.
+
+=== cmp-sodium
+title: SIADH, cerebral salt wasting or diabetes insipidus
+area: Neurocritical care
+summary: Sodium trouble after brain injury, told apart by volume and urine.
+keywords: siadh, csw, cerebral salt wasting, diabetes insipidus, hyponatraemia, hypernatraemia, comparison
+protocols: sodium, di-siadh, hypernatraemia
+drugs: desmopressin, tolvaptan, fludrocortisone
+exam: nc-sodium-siadh-csw-di
+library: lab-values
+specs: cc ns nl
+---
+Table: Three disorders of water and salt [ns_greenberg,nl_adams]
+| | SIADH | Salt wasting | Diabetes insipidus |
+| Sodium | Low | Low | High, or normal if drinking |
+| Volume | Normal | Low | Low if not drinking |
+| Urine amount | Low or normal | High | Very high, often over 250 mL an hour |
+| Urine osmolality | Over 100, usually over 300 | Over 100, usually over 300 | Low, under 300 |
+| Urine sodium | Over 30 to 40 mmol/L | Over 30 to 40 mmol/L | Low or variable |
+| Weight | Same or up | Down | Down |
+| Treatment | Restrict fluid; salt if severe | Give salt and fluid | Water and desmopressin |
+
+! Do not restrict fluid in subarachnoid haemorrhage. It risks a stroke from vasospasm.
+
+- Look for cortisol lack and hypothyroidism before you name SIADH. Hydrocortisone lack can also hide diabetes insipidus.
+- After pituitary surgery, watch for three phases: too much urine, then low sodium at about day 5 to 10, then too much urine again.
+- Correct low sodium slowly: no more than about 8 to 10 mmol/L in 24 hours.
+
+=== cmp-osmotics
+title: Mannitol or hypertonic saline
+area: Neurocritical care
+summary: Both lower pressure. The patient's blood pressure, sodium and kidneys choose for you.
+keywords: mannitol, hypertonic saline, osmotherapy, comparison, icp
+protocols: osmotherapy, icp-tiers
+drugs: mannitol, hypertonic-saline
+exam: nc-osmotherapy
+library: gl-ncs, gl-btf
+specs: cc ns an
+---
+Table: Two osmotic drugs [cook2020,ns_greenberg]
+| | Mannitol 20% | Hypertonic saline |
+| Blood volume | Falls after the urine flows | Rises |
+| Better when | Overloaded, or only a drip in the hand | Low blood pressure, trauma, low sodium |
+| Avoid when | Shock, kidney failure | Sodium already very high, heart failure |
+| Line | Peripheral, through a filter | 3% can go peripherally for a short time; stronger needs a central line |
+| Watch | Osmolar gap, kidney function, volume | Sodium, chloride, volume |
+| Stop or pause at | Osmolar gap over 20 mOsm/kg | Sodium over about 155 to 160 mmol/L |
+
+- Neither has been shown to give a better outcome than the other.
+- Replace the fluid lost after mannitol.
+- Do not swing between the two without checking sodium and osmolality.
+
+=== cmp-asm-status
+title: Levetiracetam, valproate or phenytoin
+area: Seizures
+summary: The second drug in status epilepticus: equal in the trial, different in the patient.
+keywords: levetiracetam, valproate, phenytoin, fosphenytoin, esett, status epilepticus, comparison, second line
+protocols: status, epilepsy-asm
+drugs: levetiracetam, valproate, phenytoin, fosphenytoin
+exam: nc-convulsive-status-epilepticus, nl-status-epilepticus
+library: np-eeg
+specs: nl cc ns
+---
+In a blinded trial of three drugs after a benzodiazepine, each stopped seizures in about half of patients, with no clear winner. [esett]
+
+Table: Which one for this patient [aes2016,ncs_se]
+| | Levetiracetam | Valproate | Phenytoin |
+| Load | 60 mg/kg, maximum 4,500 mg | 40 mg/kg, maximum 3,000 mg | 20 mg/kg |
+| Time | About 10 to 15 min | About 10 min | At most 50 mg/min, so about 30 min |
+| Heart and pressure | Little effect | Little effect | Falls in pressure, slow rhythm: needs a monitor |
+| Liver | Safe | Avoid | Care |
+| Kidney | Lower the later doses | Safe | Watch free level |
+| Pregnancy | Preferred | Avoid | Avoid if possible |
+| With warfarin, DOAC, chemotherapy | Few interactions | Some | Many |
+| Main trouble | Irritability | Low platelets, high ammonia | Skin damage if it leaks, rash |
+
+- Do not give valproate with meropenem.
+- Do not give phenytoin for absence or myoclonic status, which it can worsen.
+
+=== cmp-blackout
+title: Seizure, faint or functional event
+area: Seizures
+summary: The witness tells you more than the scan.
+keywords: syncope, seizure, dissociative, pnes, functional seizure, blackout, comparison
+protocols: first-seizure
+exam: nl-epilepsy-classification
+library: np-eeg
+specs: nl cc
+---
+Table: Three kinds of blackout [nl_adams]
+| | Epileptic seizure | Faint | Functional event |
+| Trigger | Often none; sleep loss | Standing, pain, heat | Often stress, may be none |
+| Before | Odd smell, rising feeling, déjà vu | Light-headed, grey vision, sweating | Panic, or nothing |
+| Length | 1 to 3 minutes | Under 30 seconds | Often over 5 minutes, comes and goes |
+| Movement | Stiff, then jerks that slow down | A few brief jerks are common | Side to side, out of step, pelvis moves |
+| Eyes | Open | Open, rolled up | Usually closed, resist opening |
+| Colour | Blue | Pale | Normal |
+| Tongue | Bitten at the side | Tip, if at all | Tip, if at all |
+| After | Confused for many minutes | Clear within a minute | Variable, may cry |
+
+! A blackout during exercise, lying down, with palpitations or with a family history of sudden death is cardiac until shown otherwise. Do an ECG on everyone.
+
+- A functional event is real and not put on. It needs a clear explanation and treatment, not more antiseizure medicine.
+- Ask for a phone video of the next one.
+
+=== cmp-ring
+title: Ring-enhancing lesions
+area: Imaging
+summary: Abscess, tuberculoma, cysticercosis, metastasis or glioblastoma: clues before the biopsy.
+keywords: ring enhancing lesion, abscess, tuberculoma, neurocysticercosis, metastasis, glioblastoma, toxoplasmosis, comparison
+protocols: brain-abscess, neurocysticercosis, toxoplasmosis, brain-metastases
+exam: ns-brain-abscess, ns-tuberculoma-ncc, ns-brain-metastases
+library: hp-tumours, lab-spectrum-organism
+specs: ns nl
+---
+Table: Five common causes in India [ns_greenberg,nl_adams]
+| | Clues | Diffusion MRI | Ring |
+| Abscess | Fever may be absent; ear, sinus, heart source | Centre bright, low ADC | Thin, smooth, thinner towards the ventricle |
+| Tuberculoma | TB elsewhere, base of brain | Variable; often dark on T2 | Thick, may join together, over 20 mm |
+| Cysticercosis | Seizure, well otherwise | Fluid, not bright | Small, under 20 mm, a dot inside |
+| Metastasis | Known cancer, edge of grey and white matter | Centre usually not bright | Variable, often many, much swelling |
+| Glioblastoma | Over 50, crosses the midline | Wall may be bright, centre usually not | Thick, uneven |
+
+- Weak immunity: think of toxoplasmosis (many, basal ganglia) and lymphoma.
+- Also: demyelination (an open ring towards the cortex), a healing haematoma, a stroke at 2 to 4 weeks, radiation damage.
+- MR spectroscopy with a lipid peak favours tuberculoma. Amino acids favour an abscess.
+
+! Do not give steroids before tissue if lymphoma is likely and the patient is safe.
+
+=== cmp-cpa
+title: Cerebellopontine angle masses
+area: Imaging
+summary: Schwannoma, meningioma or epidermoid.
+keywords: cpa, cerebellopontine angle, vestibular schwannoma, meningioma, epidermoid, comparison
+consent: cpa-tumour, translab
+exam: ns-vestibular-schwannoma, ns-epidermoid-dermoid, ns-meningioma
+scores: koos, gr, hb
+library: cn-8, cn-5-7
+specs: ns nl
+---
+Table: Three masses of the angle [ns_greenberg]
+| | Vestibular schwannoma | Meningioma | Epidermoid |
+| Share | About 8 in 10 | About 1 in 10 | About 1 in 20 |
+| First complaint | Hearing loss | Hearing often kept; face pain or numbness | Face pain, hearing |
+| Ear canal | Widened, tumour inside | Normal, tumour sits off centre | Normal |
+| Angle with the bone | Sharp | Wide, with a tail | Moulds into spaces |
+| Contrast | Strong; cysts common | Strong and even | None |
+| Special clue | Both sides: NF2-related schwannomatosis | Calcium, thick bone | Bright on diffusion |
+
+- In a schwannoma the facial nerve usually runs in front of the tumour. In a meningioma its place varies.
+- An arachnoid cyst looks like an epidermoid but is dark on diffusion.
+
+=== cmp-haematoma
+title: Extradural, subdural or subarachnoid blood
+area: Imaging
+summary: Shape, source, story and what it means for the next hour.
+keywords: extradural, subdural, subarachnoid, epidural, ct, haematoma, comparison
+protocols: tbi-initial, sah-management, csdh
+exam: ns-traumatic-haematoma-surgery, ns-chronic-subdural
+scores: marshall, rotterdam, markwalder
+library: tr-rescueasdh, gl-btf
+consent: craniotomy-haematoma, burr-hole-sdh
+specs: ns cc
+---
+Table: Blood outside the brain [ns_greenberg]
+| | Extradural | Acute subdural | Traumatic subarachnoid |
+| Shape on CT | Lens | Crescent | In the grooves and cisterns |
+| Sutures | Does not cross | Crosses | Follows the grooves |
+| Midline folds | May cross | Does not cross | Not limited |
+| Source | Middle meningeal artery, sinus, bone | Bridging veins, torn cortex | Small surface vessels |
+| Story | Young, temple blow, may talk then fade | High speed, or older on blood thinner | Any |
+| Brain beneath | Often fair | Often badly hurt | Variable |
+| Outcome | Good if early | Poor | By the main injury |
+
+- Blood in the basal cisterns after a fall or crash: did an aneurysm bleed first? Ask for a CT angiogram.
+- Blood that is the same grey as the brain is easy to miss at 1 to 3 weeks, and in severe anaemia. Look for lost grooves and shift.

@@ -150,5 +150,5 @@
     [].forEach.call(fig.querySelectorAll("[data-v]"), function (e) { e.classList.toggle("is-hl", !!vals[e.getAttribute("data-v")]); });
     [].forEach.call(fig.querySelectorAll("[data-k]"), function (e) { e.classList.toggle("is-hl", e.getAttribute("data-k") === focusKey); });
   }
-  global.Diagrams = { has: function (id) { return !!D[id]; }, title: function (id) { return D[id] ? D[id].title : ""; }, html: html, sync: sync, add: function (id, d) { D[id] = d; } };
+  global.Diagrams = { has: function (id) { return !!D[id]; }, get: function (id) { return D[id]; }, title: function (id) { return D[id] ? D[id].title : ""; }, html: html, sync: sync, add: function (id, d) { D[id] = d; } };
 })(window);

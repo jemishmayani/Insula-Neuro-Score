@@ -75,6 +75,10 @@
     seizure: '<path d="M2 12h3l1.500-4 2.500 9 2.500-13 2.500 13 2-7 1.500 2H22"/>',
     neurology: '<circle cx="12" cy="8" r="3"/><path d="M12 11v4M12 15l-4.5 5M12 15l4.5 5M9.5 6.5L6 4M14.5 6.5L18 4M9 9.5L5 11M15 9.5l4 1.5"/>',
     exam: '<path d="M14.5 3.5l6 6-2.5 2.5-6-6z"/><path d="M13.25 7.25L4 16.5 7.5 20l9.25-9.25"/>',
+    library: '<path d="M4 4.5h4v15H4zM8 4.5h4v15H8z"/><path d="m13.2 5.6 3.8-1 3.8 14.4-3.8 1z"/><path d="M4 8h8"/>',
+    drip: '<path d="M8 3h8v8a4 4 0 0 1-8 0z"/><path d="M8 7.5h8"/><path d="M12 15v2.5"/><path d="M12 17.5c0 2 4 1 4 3.5"/><path d="M10 3V1.8h4V3"/>',
+    doc: '<path d="M6 3h8.5L19 7.5V20a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v5h5"/><path d="M8.5 12h7M8.5 15.5h7"/>',
+    history: '<path d="M4 12a8 8 0 1 1 2.4 5.7"/><path d="M4 6v4h4"/><path d="M12 8v4.2l3 1.8"/>',
     viva: '<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/><path d="M10 8.2a2 2 0 1 1 2.6 1.9c-.4.2-.6.5-.6.9v.4"/><path d="M12 13.4v.1"/>'
   };
   var STATE_ICON = {
@@ -582,7 +586,13 @@
     var longest = Math.max.apply(null, t.rows.map(function (r) { return r.join("").length; })), stack = t.cols.length >= 4 || (t.cols.length === 3 && longest > 84);
     // the label column of a stacked table is as wide as its longest single word, so a label never runs into its value
     var word = Math.max.apply(null, t.cols.slice(1).join(" ").split(/[\s\/-]+/).map(function (w) { return w.length; })), lab = Math.min(9.5, Math.max(6.5, word * 0.54));
-    return '<figure class="art-table' + (stack ? ' is-stack" style="--lab:' + lab.toFixed(1) + 'rem' : "") + '"><figcaption>' + Glue(esc(t.title), Cite(t.src, o.order, o.sources)) + '</figcaption><div class="table-scroll"><table><thead><tr>' +
+    // a yes / some / no table is a chart: it stays a grid, with a mark in each cell
+    var MARK = { Yes: ["yes", ""], Some: ["some", ""], No: ["no", ""] }, matrix = t.cols.length > 3 && t.rows.every(function (r) { return r.slice(1).every(function (c) { return MARK[c]; }); });
+    if (matrix) return '<figure class="art-table is-matrix"><figcaption>' + Glue(esc(t.title), Cite(t.src, o.order, o.sources)) + '</figcaption><table><thead><tr>' + t.cols.map(function (c, i) { return '<th scope="col">' + (i ? "<span>" + esc(c) + "</span>" : esc(c)) + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      t.rows.map(function (r) { return "<tr>" + r.map(function (c, i) { return i ? '<td><span class="mx mx-' + MARK[c][0] + '" role="img" aria-label="' + c + '">' + MARK[c][1] + "</span></td>" : '<th scope="row">' + o.cell(c, true) + "</th>"; }).join("") + "</tr>"; }).join("") +
+      '</tbody></table><p class="art-note"><span class="mx mx-yes"></span> yes &nbsp; <span class="mx mx-some"></span> some &nbsp; <span class="mx mx-no"></span> no</p></figure>';
+    var bare = t.cols.every(function (c) { return !c; });
+    return '<figure class="art-table' + (bare ? " is-bare" : "") + (stack ? ' is-stack" style="--lab:' + lab.toFixed(1) + 'rem' : "") + '"><figcaption>' + Glue(esc(t.title), Cite(t.src, o.order, o.sources)) + '</figcaption><div class="table-scroll"><table><thead><tr>' +
       t.cols.map(function (c) { return '<th scope="col">' + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
       t.rows.map(function (r) { return "<tr>" + r.map(function (c, i) { return i ? '<td data-label="' + esc(t.cols[i]) + '">' + o.cell(units(c)) + "</td>" : '<th scope="row">' + o.cell(units(c), true) + "</th>"; }).join("") + "</tr>"; }).join("") +
       "</tbody></table></div>" + (t.note ? '<p class="art-note">' + esc(t.note) + "</p>" : "") + "</figure>";
@@ -597,6 +607,8 @@
       else if (b.ul || b.ol) { var k = b.ul ? "ul" : "ol"; out += "<" + k + ">" + b[k].map(function (x) { return "<li>" + artSegs(x, o) + "</li>"; }).join("") + "</" + k + ">"; }
       else if (b.w) { if (!warn) { out += '<div class="art-warn" role="note" aria-label="Caution">'; warn = true; } out += "<p>" + artSegs(b.w, o) + "</p>"; }
       else if (b.t) out += ArtTable(b.t, o);
+      else if (b.fig) out += global.Diagrams ? global.Diagrams.html(b.fig) : "";
+      else if (b.live) out += o.live && o.live[b.live] || "";
       else if (b.tool) out += o.tool || "";
     });
     return '<div class="art">' + out + (warn ? "</div>" : "") + "</div>";
@@ -611,7 +623,29 @@
     var seg = function (x) { return x.map(function (s) { return s[0]; }).join(" "); };
     return body.map(function (b) { return b.h || (b.p || b.w ? seg(b.p || b.w) : b.ul || b.ol ? (b.ul || b.ol).map(seg).join(" ") : b.t ? b.t.title + " " + b.t.rows.map(function (r) { return r.join(" "); }).join(" ") : ""); }).join(" | ");
   }
-  global.UI = { Article: Article, ArticleJumps: ArticleJumps, articleText: articleText, units: units, esc: esc, refreshSegs: refreshSegs, copyText: copyText, shareText: shareText, icon: icon, stateIcon: stateIcon, TONE_LABEL: TONE_LABEL,
+  /** Prints one A4 sheet (an .print-sheet article): built in memory only when asked, and removed after printing.
+      The sheet always prints black on white: its colours are the fixed --print-* tokens and the print CSS forces a light
+      page, so the app's theme is left alone (switching it made a dark-mode screen flash light before the PDF opened). */
+  function printHTML(html, title) {
+    var host = document.getElementById("print-root");
+    if (!host) { host = document.createElement("div"); host.id = "print-root"; document.body.appendChild(host); }
+    host.innerHTML = html;
+    var done = false, cleanup = function () {
+      if (done) return; done = true;
+      host.innerHTML = "";
+      global.removeEventListener("afterprint", cleanup); document.removeEventListener("visibilitychange", onVis);
+    };
+    var onVis = function () { if (document.visibilityState === "visible") setTimeout(cleanup, 400); };
+    global.addEventListener("afterprint", cleanup);
+    setTimeout(function () { document.addEventListener("visibilitychange", onVis); }, 300);
+    setTimeout(cleanup, 600000);   // names never linger in the page
+    try {
+      if (global.Android && global.Android.print) global.Android.print(title);
+      else global.print();
+    } catch (e) { cleanup(); return false; }
+    return true;
+  }
+  global.UI = { printHTML: printHTML, Article: Article, ArticleJumps: ArticleJumps, articleText: articleText, units: units, esc: esc, refreshSegs: refreshSegs, copyText: copyText, shareText: shareText, icon: icon, stateIcon: stateIcon, TONE_LABEL: TONE_LABEL,
     AppBar: AppBar, IconButton: IconButton, BottomNavigation: BottomNavigation, SearchBar: SearchBar, StatusBadge: StatusBadge,
     ScoreCard: ScoreCard, CardList: CardList, ScaleMeter: ScaleMeter, Collapsible: Collapsible, InsightCard: InsightCard, InsightSection: InsightSection, StateCard: StateCard, INSIGHT_TYPES: INSIGHT_TYPES, CategoryCard: CategoryCard, ResultCard: ResultCard, SectionCard: SectionCard,
     PrimaryButton: PrimaryButton, SecondaryButton: SecondaryButton, Toggle: Toggle, Segmented: Segmented,

@@ -2,7 +2,8 @@
    Insula Neuro Score — Local persistence (schema v3)
    One versioned record in localStorage. Stores preferences, score ids and
    timestamps only — never calculator inputs or any patient data. (Hospital and doctor names and hospital
-   letterhead images saved in Settings are preferences, not patient data.)
+   letterhead images saved in Settings are preferences, not patient data. Personal notes on reference pages and the
+   user's own document templates are the user's study text: both say on screen that patient details do not belong there.)
    ========================================================================= */
 (function (global) {
   "use strict";
@@ -13,6 +14,11 @@
   var HOME_SECTIONS = ["priorityGroups", "priorityScores"];
   var V2_DEFAULT_ORDER = ["priorityScores", "priorityGroups", "favorites", "recentCalc", "recentGuide"];
 
+  /* Urgent shortcuts on Home: protocol id, short name and icon. The user can remove, add and reorder them. */
+  var URGENT = [["status", "Status epilepticus", "seizure"], ["icp-tiers", "Raised ICP", "tbi"], ["ais-reperfusion", "Ischaemic stroke", "stroke"], ["ich-management", "Brain haemorrhage", "ich"],
+    ["sah-management", "Subarachnoid haemorrhage", "sah"], ["tbi-initial", "Head injury", "skull"], ["sci-acute", "Spinal cord injury", "spine"], ["reversal", "Reverse anticoagulants", "flask"]]
+    .map(function (u) { return { id: u[0], n: u[1], g: u[2] }; });
+  var URGENT_MAX = 12, NOTE_MAX = 4000, NOTES_MAX = 300;
   function defaults() {
     return {
       v: VERSION,
@@ -28,6 +34,10 @@
       priorityGroups: ["quick-exam", "neurotrauma", "vascular"],   // groups promoted to Home; defaults = catalog.defaultPriorityGroups
       hiddenGroups: [], groupOrder: [],
       homeSections: HOME_SECTIONS.map(function (id) { return { id: id, visible: true }; }),
+      urgent: URGENT.map(function (u) { return { id: u.id, n: u.n, g: u.g }; }),
+      pageNotes: {},            // personal notes on reference pages: { "t:status": {t: text, at, n: page name} }
+      docTemplates: {},         // document templates the user has changed: { "admission": text }
+      timers: [],               // running timers: [{id, p: preset id, start, held}] (no typed text)
       consentLang: "en",        // language for consent wording (a code from content/consent.json)
       consentLangsOff: [],      // consent languages switched off in Settings (codes); at least one stays on
       savedDoctors: [], savedHospitals: [],   // names typed in Settings for the consent forms (never patient details)
@@ -68,6 +78,20 @@
     if (isStrArr(raw.consentLangsOff)) s.consentLangsOff = uniq(raw.consentLangsOff.filter(function (c) { return /^[a-z]{2,3}$/.test(c); }));
     ["favorites", "favoriteGuides", "favoriteRefs", "priorityScores", "priorityGroups", "hiddenGroups", "groupOrder"].forEach(function (k) { if (isStrArr(raw[k])) s[k] = uniq(raw[k]); });
     s.recentCalc = recents(raw.recentCalc); s.recentGuide = recents(raw.recentGuide); s.recentConsent = recents(raw.recentConsent); s.recentRefs = recents(raw.recentRefs);
+    if (Array.isArray(raw.urgent)) {
+      var us = {};
+      s.urgent = raw.urgent.filter(function (u) { var ok = u && typeof u.id === "string" && /^[a-z0-9-]{1,60}$/.test(u.id) && typeof u.n === "string" && u.n && !us[u.id]; if (ok) us[u.id] = 1; return ok; })
+        .slice(0, URGENT_MAX).map(function (u) { return { id: u.id, n: u.n.slice(0, 80), g: typeof u.g === "string" && /^[a-z]{1,20}$/.test(u.g) ? u.g : "guide" }; });
+    }
+    if (raw.pageNotes && typeof raw.pageNotes === "object") Object.keys(raw.pageNotes).slice(0, NOTES_MAX).forEach(function (k) {
+      var v = raw.pageNotes[k];
+      if (/^[a-z]:[a-z0-9-]{1,80}$/.test(k) && v && typeof v.t === "string" && v.t.trim()) s.pageNotes[k] = { t: v.t.slice(0, NOTE_MAX), at: typeof v.at === "number" && isFinite(v.at) ? v.at : 0, n: typeof v.n === "string" ? v.n.slice(0, 120) : "" };
+    });
+    if (raw.docTemplates && typeof raw.docTemplates === "object") Object.keys(raw.docTemplates).slice(0, 60).forEach(function (k) {
+      var v = raw.docTemplates[k]; if (/^[a-z0-9-]{1,40}$/.test(k) && typeof v === "string" && v.trim()) s.docTemplates[k] = v.slice(0, 12000);
+    });
+    if (Array.isArray(raw.timers)) s.timers = raw.timers.filter(function (t) { return t && typeof t.id === "string" && /^[a-z0-9-]{1,40}$/.test(t.id) && typeof t.p === "string" && /^[a-z0-9-]{1,40}$/.test(t.p) && typeof t.start === "number" && isFinite(t.start); })
+      .slice(0, 6).map(function (t) { return { id: t.id, p: t.p, start: t.start, held: typeof t.held === "number" && isFinite(t.held) ? t.held : null }; });
     if (Array.isArray(raw.homeSections)) {
       var seen = {}, out = [];
       raw.homeSections.forEach(function (h) { if (h && HOME_SECTIONS.indexOf(h.id) >= 0 && !seen[h.id]) { seen[h.id] = 1; out.push({ id: h.id, visible: h.visible !== false }); } });
@@ -187,7 +211,7 @@
     },
     snapshot: function (keys) { var o = {}; keys.forEach(function (k) { o[k] = JSON.parse(JSON.stringify(state[k])); }); return o; },
     restore: function (snap) { return Store.update(function (d) { Object.keys(snap).forEach(function (k) { d[k] = snap[k]; }); return d; }); },
-    HOME_SECTIONS: HOME_SECTIONS, RECENT_MAX: RECENT_MAX, KEY: KEY, _sanitize: sanitize, _migrateV2: migrateV2, _migrateLegacy: migrateLegacy
+    HOME_SECTIONS: HOME_SECTIONS, RECENT_MAX: RECENT_MAX, URGENT: URGENT, URGENT_MAX: URGENT_MAX, NOTE_MAX: NOTE_MAX, KEY: KEY, _sanitize: sanitize, _migrateV2: migrateV2, _migrateLegacy: migrateLegacy
   };
   global.Store = Store;
 })(window);

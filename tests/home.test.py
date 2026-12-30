@@ -34,11 +34,11 @@ async def main():
             # ---------- today's read ----------
             await pg.wait_for_selector(".read-card"); reads = json.load(open(os.path.join(ROOT, "content", "reads.json"), encoding="utf-8"))
             want = await pg.evaluate("n => Math.floor(Date.UTC(new Date().getFullYear(), new Date().getMonth(), new Date().getDate()) / 864e5) % n", len(reads))
-            check("Today's read shows one page, picked by the date", await pg.locator(".read-card").count() == 1 and await pg.get_attribute(".read-card", "href") == reads[want][0], str(reads[want][:1]))
-            check("Today's read says what it is and how long it takes", reads[want][2] in await pg.inner_text(".read-card") and "min read" in await pg.inner_text(".read-card"))
-            await pg.click(".read-card"); await pg.wait_for_selector(".art"); check("the card opens the page", await pg.evaluate("location.hash") == reads[want][0])
-            ids = {"#/drugs/t/" + t["id"] for t in json.load(open(os.path.join(ROOT, "content", "drugs.json"), encoding="utf-8"))["topics"]} | {"#/exam/t/" + t["id"] for t in json.load(open(os.path.join(ROOT, "content", "exam.json"), encoding="utf-8"))["topics"]}
-            check("every protocol and exam note comes up in turn, once each", len(reads) == len(ids) and {r[0] for r in reads} == ids, f"{len(reads)} of {len(ids)}")
+            check("Today's read shows one page, picked by the date", await pg.locator(".read-card").count() == 1 and await pg.get_attribute(".read-card .read-open", "href") == reads[want][0], str(reads[want][:1]))
+            check("Today's read says what it is and how long it takes", reads[want][2] in await pg.inner_text(".read-card") and " min" in await pg.inner_text(".read-card"))
+            await pg.click(".read-card .read-open"); await pg.wait_for_selector(".art"); check("the card opens the page", await pg.evaluate("location.hash") == reads[want][0])
+            ids = {"#/drugs/t/" + t["id"] for t in json.load(open(os.path.join(ROOT, "content", "drugs.json"), encoding="utf-8"))["topics"]} | {"#/exam/t/" + t["id"] for t in json.load(open(os.path.join(ROOT, "content", "exam.json"), encoding="utf-8"))["topics"]} | {"#/library/t/" + t["id"] for t in json.load(open(os.path.join(ROOT, "content", "library.json"), encoding="utf-8"))["topics"] if t["specialty"] in ("examination", "evidence", "compare") and not t["id"].startswith("gl-")}
+            check("every protocol, exam note and readable library page comes up in turn, once each", len(reads) == len(ids) and {r[0] for r in reads} == ids, f"{len(reads)} of {len(ids)}")
             check("nothing about the read is stored", "read" not in " ".join(await pg.evaluate("Object.keys(JSON.parse(localStorage.getItem(Object.keys(localStorage)[0]) || '{}'))")).lower().replace("already", ""))
             # ---------- share, in About ----------
             await go(pg, "#/settings/about", "#s-share"); msg = await pg.locator("#s-share").inner_text()

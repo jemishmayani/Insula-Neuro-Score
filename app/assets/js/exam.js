@@ -1,22 +1,26 @@
 /* =========================================================================
-   Insula Neuro Score — Exam & viva
-   Specialties → the protocols, medicines and scores most asked in vivas (ranked lists that open the app's own
-   pages) and revision notes grouped by area → note page: an article with its own headings, then links, points to verify and sources, folded.
-   Content: content/exam.json (built by content_src/exam/build_exam.py). Nothing is stored.
+   Insula Neuro Score — note collections: Exam & viva, and the Library
+   One module, two sets of content (make() at the end):
+   Exam     content/exam.json: specialties → the protocols, medicines and scores most asked in vivas, and revision notes.
+   Library  content/library.json: clinical examination, landmark trials, guidelines, laboratory and theatre guides, comparisons, patient leaflets.
+   A page is an article with its own headings and drawings, then links, points to verify and sources, folded.
+   Built by content_src/exam/build_exam.py and content_src/library/build_library.py. Nothing is stored.
    ========================================================================= */
 (function (global) {
   "use strict";
   var UI = global.UI, esc = UI.esc;
+  function make(C) {
   var DATA = null, LOADING = null, NAMES = { scores: {}, drugs: {}, protocols: {}, consent: {} };
   var GLYPH = { neurology: "neurology", neurosurgery: "tbi", neuroanaesthesia: "consciousness", neurocritical: "icu" };
 
   function load(loadJSON) {
     if (DATA) return Promise.resolve(DATA);
-    if (!LOADING) LOADING = loadJSON("content/exam.json").then(function (d) {
+    if (!LOADING) LOADING = loadJSON(C.file).then(function (d) {
       if (!d || !Array.isArray(d.topics) || !Array.isArray(d.specialties)) throw new Error("Exam topics format is invalid");
       d.byId = {}; d.topics.forEach(function (t) { d.byId[t.id] = t; });
       d.specById = {}; d.specialties.forEach(function (s) { d.specById[s.id] = s; });
       d.sources = d.sources || {};
+      d.topics.forEach(function (t) { global.Find.learn(t.title + " " + t.area + " " + (t.keywords || []).join(" ")); });
       DATA = d; return d;
     }).catch(function (e) { LOADING = null; throw e; });
     return LOADING;
@@ -27,14 +31,14 @@
 
   function row(t, withSpec) {
     var sub = (withSpec && DATA.specById[t.specialty] ? DATA.specById[t.specialty].name + " · " : "") + t.summary;
-    return '<li class="score-card"><a class="open" href="#/exam/t/' + esc(t.id) + '" data-nav><span class="row-icon" aria-hidden="true">' + UI.icon("viva") +
+    return '<li class="score-card"><a class="open" href="' + C.base + '/t/' + esc(t.id) + '" data-nav><span class="row-icon" aria-hidden="true">' + UI.icon((DATA.specById[t.specialty] || {}).icon || C.icon) +
       '</span><span class="text"><span class="title">' + esc(t.title) + '</span><span class="sub">' + esc(sub) + "</span></span>" + UI.icon("chevron", "chev") + "</a></li>";
   }
   function blk(title, body, cls) { return '<section class="blk' + (cls ? " " + cls : "") + '">' + (title ? '<h3 class="blk-h">' + esc(title) + "</h3>" : "") + body + "</section>"; }
   function pending(txt) { return '<span class="rv"><span class="rv-dot" aria-hidden="true"></span>' + esc(txt) + "</span>"; }
   function note(txt) { return '<p class="drug-note">' + esc(txt) + "</p>"; }
   function searchBlock() {
-    return UI.SearchBar({ id: "exam-search", placeholder: "Search revision notes", label: "Search exam revision notes" }) + '<div id="exam-results" aria-live="polite"></div>';
+    return UI.SearchBar({ id: C.search, placeholder: C.searchText, label: C.searchLabel }) + '<div id="' + C.results + '" aria-live="polite"></div>';
   }
 
   /* ---------------- lists ---------------- */
@@ -42,10 +46,10 @@
     var cards = DATA.specialties.map(function (s) {
       var e = s.essentials || {}, n = (e.protocols || []).length + (e.drugs || []).length;
       return UI.CategoryCard({ category: { id: s.id, name: s.name, glyph: s.glyph || GLYPH[s.id] || "guide", description: n ? "Most-asked protocols, medicines and scores, and revision notes" : s.blurb },
-        href: "#/exam/s/" + s.id, count: topicsIn(s.id).length, noun: "note" });
+        href: C.base + "/s/" + s.id, count: topicsIn(s.id).length, noun: s.noun || "note" });
     }).join("");
-    return searchBlock() + '<div id="page-body"><p class="lede">The protocols, medicines and scores examiners ask about most, and short revision notes.</p>' +
-      (DATA.specialties.length ? UI.Section({ id: "exam-specs", title: "Specialties", body: '<div class="category-grid">' + cards + "</div>" })
+    return searchBlock() + '<div id="page-body"><p class="lede">' + C.lede + '</p>' +
+      (DATA.specialties.length ? UI.Section({ id: C.key + "-specs", title: C.group, body: '<div class="category-grid">' + cards + "</div>" })
         : '<div class="section">' + UI.EmptyState({ icon: "viva", title: "No topics yet", message: "Exam topics will appear here." }) + "</div>") +
       note(DATA.disclaimer) + "</div>";
   }
@@ -64,22 +68,23 @@
     }).join("");
     var notes = areas.map(function (a, i) {
       var in_ = ts.filter(function (t) { return t.area === a; });
-      return in_.length ? UI.Acc("area-" + i, a, '<ul class="card-list exam-list">' + in_.map(function (t) { return row(t); }).join("") + "</ul>", false, in_.length) : "";
+      return in_.length ? UI.Acc("area-" + i, a, '<ul class="card-list exam-list">' + in_.map(function (t) { return row(t); }).join("") + "</ul>", areas.length === 1 || !!sp.open && i === 0, in_.length) : "";
     }).join("");
-    return '<div class="acc-page exam-spec">' + UI.PageHead({ kicker: "Exam & viva", title: sp.name, sub: sp.blurb, meta: "<span>" + ts.length + " revision note" + (ts.length === 1 ? "" : "s") + "</span>" }) +
+    return '<div class="acc-page exam-spec">' + UI.PageHead({ kicker: C.title, title: sp.name, sub: sp.blurb, meta: "<span>" + ts.length + " " + (sp.noun || "revision note") + (ts.length === 1 ? "" : "s") + "</span>" }) +
       searchBlock() + '<div id="page-body">' +
       (secs ? '<h3 class="sub-h group-h">Most asked in vivas</h3>' + UI.AccGroup(secs, false) + (DATA.essentials_note ? note(DATA.essentials_note) : "") : "") +
-      (ts.length ? '<h3 class="sub-h group-h">Revision notes</h3>' + UI.AccGroup(notes) : (secs ? "" : UI.EmptyState({ icon: "viva", title: "No topics yet", message: "Topics for " + sp.name + " will appear here." }))) +
+      (ts.length ? (secs ? '<h3 class="sub-h group-h">Revision notes</h3>' : "") + UI.AccGroup(notes) : (secs ? "" : UI.EmptyState({ icon: "viva", title: "No topics yet", message: "Topics for " + sp.name + " will appear here." }))) +
       "</div></div>";
   }
 
   /* ---------------- note page ---------------- */
   var REL = [["scores", "Scores", function (id) { return "#/guide/s/" + id; }], ["drugs", "Drugs", function (id) { return "#/drugs/d/" + id; }],
-             ["protocols", "Protocols", function (id) { return "#/drugs/t/" + id; }], ["consent", "Consent", function (id) { return "#/consent/p/" + id; }]];
+             ["protocols", "Protocols", function (id) { return "#/drugs/t/" + id; }], ["consent", "Consent", function (id) { return "#/consent/p/" + id; }],
+             ["library", "Library", function (id) { return "#/library/t/" + id; }], ["exam", "Exam notes", function (id) { return "#/exam/t/" + id; }]];
   function related(t) {
     var r = t.related || {}, rows = REL.filter(function (k) { return (r[k[0]] || []).length; }).map(function (k) {
       return '<div class="exam-rel"><span class="exam-rel-k">' + k[1] + '</span><div class="drug-chips">' + r[k[0]].map(function (id) {
-        return '<a class="chip-link" href="' + k[2](id) + '" data-nav>' + esc(NAMES[k[0]][id] || id.replace(/-/g, " ")) + "</a>"; }).join("") + "</div></div>";
+        return '<a class="chip-link" href="' + k[2](id) + '" data-nav>' + esc((NAMES[k[0]] || {})[id] || id.replace(/-/g, " ")) + "</a>"; }).join("") + "</div></div>";
     });
     return rows.join("");
   }
@@ -90,7 +95,7 @@
       UI.Acc("sources", "Sources", '<ol class="drug-sources">' + t.src.map(function (s) { return "<li>" + esc(DATA.sources[s] || s) + "</li>"; }).join("") + "</ol>" + note(DATA.disclaimer), false, t.src.length);
     return '<div class="drug-topic exam-topic acc-page art-page">' + UI.PageHead({ cls: "mono-hero", kicker: sp.name + " · " + t.area, title: t.title, sub: t.summary,
         meta: pending("Pending clinical review") + "<span>" + t.src.length + " source" + (t.src.length === 1 ? "" : "s") + "</span>" }) +
-      UI.ArticleJumps(t.body) + UI.Article({ body: t.body, order: t.src, sources: DATA.sources }) + '<div class="art-end">' + UI.AccGroup(secs, false) + "</div></div>";
+      UI.ArticleJumps(t.body) + UI.Article({ body: t.body, order: t.src, sources: DATA.sources, live: C.live && C.live(t) }) + '<div class="art-end">' + UI.AccGroup(secs, false) + "</div></div>";
   }
 
   /* ---------------- search (app-wide and inside this section) ---------------- */
@@ -100,7 +105,7 @@
   }
   /** Same scale as the other kinds: 0 exact title, 1 starts with, 2 a word starts with, 3 title contains, 4 keyword,
       5 area, 6 keyword contains, 7 summary, 8 anywhere. Two-letter queries match titles and keywords only. */
-  function rank(q, spec) {
+  function rank0(q, spec) {
     q = String(q || "").trim().toLowerCase(); if (!q || !DATA) return [];
     var short = q.length < 3, out = [];
     DATA.topics.forEach(function (t) {
@@ -114,17 +119,39 @@
     });
     return out.sort(function (a, b) { return a.r - b.r || a.item.title.localeCompare(b.item.title); });
   }
+  var rank = global.Find.wrap(rank0);
   function renderSearch(q, spec) {
-    var res = document.getElementById("exam-results"), body = document.getElementById("page-body"), clear = document.querySelector(".searchbar .clear");
+    var res = document.getElementById(C.results), body = document.getElementById("page-body"), clear = document.querySelector(".searchbar .clear");
     if (clear) clear.hidden = !q;
     if (!res) return;
     if (!String(q || "").trim()) { res.innerHTML = ""; if (body) body.hidden = false; return; }
     var hits = rank(q, spec); if (body) body.hidden = true;
-    res.innerHTML = UI.Section({ id: "exam-hits", title: hits.length + " topic" + (hits.length === 1 ? "" : "s"),
+    res.innerHTML = UI.Section({ id: C.key + "-hits", title: hits.length + " topic" + (hits.length === 1 ? "" : "s"),
       body: hits.length ? UI.CardList(hits.map(function (h) { return row(h.item, !spec); }), "Exam topics found")
-        : UI.EmptyState({ icon: "search", title: "No matching topics", message: "Try a condition (status epilepticus), a test (nerve conduction) or a drug (mannitol)." }) });
+        : UI.EmptyState({ icon: "search", title: "No matching topics", message: C.hint }) });
   }
 
-  global.Exam = { load: load, data: function () { return DATA; }, setNames: setNames, rootBody: rootBody, specialtyBody: specialtyBody, topicBody: topicBody,
-    row: row, rank: rank, renderSearch: renderSearch };
+  return { load: load, data: function () { return DATA; }, setNames: setNames, rootBody: rootBody, specialtyBody: specialtyBody, topicBody: topicBody,
+    row: row, rank: rank, renderSearch: renderSearch, cfg: C };
+  }
+  global.Exam = make({ key: "exam", file: "content/exam.json", base: "#/exam", icon: "viva", title: "Exam & viva", group: "Specialties", search: "exam-search", results: "exam-results",
+    searchText: "Search revision notes", searchLabel: "Search exam revision notes", lede: "The protocols, medicines and scores examiners ask about most, and short revision notes.",
+    hint: "Try a condition (status epilepticus), a test (nerve conduction) or a drug (mannitol)." });
+  /* Unit converter on the Library page: two boxes, either one can be typed in. Nothing is kept. */
+  var CONV = [["Glucose", "mg/dL", "mmol/L", 0.0555], ["Creatinine", "mg/dL", "micromol/L", 88.4], ["Urea nitrogen (BUN) to urea", "mg/dL", "mmol/L", 0.357], ["Urea", "mg/dL", "mmol/L", 0.1665], ["Calcium", "mg/dL", "mmol/L", 0.2495], ["Magnesium", "mg/dL", "mmol/L", 0.4114], ["Phosphate", "mg/dL", "mmol/L", 0.3229],
+    ["Bilirubin", "mg/dL", "micromol/L", 17.1], ["Lactate", "mg/dL", "mmol/L", 0.111], ["Cholesterol", "mg/dL", "mmol/L", 0.02586], ["Cortisol", "mcg/dL", "nmol/L", 27.59], ["Vitamin B12", "pg/mL", "pmol/L", 0.7378], ["Phenytoin", "mg/L", "micromol/L", 3.964], ["Valproate", "mg/L", "micromol/L", 6.934], ["Gas pressure (PaCO2, PaO2)", "mmHg", "kPa", 0.1333]];
+  function convertHTML() {
+    var box = function (k, u) { return '<div class="inf-f"><label for="cv-' + k + '" data-cvu="' + k + '">' + u + '</label><div class="input-shell"><input id="cv-' + k + '" data-cv="' + k + '" type="text" inputmode="decimal" autocomplete="off"></div></div>'; };
+    return '<div class="inf cv"><div class="inf-f"><label for="cv-t">Test</label><select id="cv-t" class="inf-drug" data-cv="t">' + CONV.map(function (c, i) { return '<option value="' + i + '">' + esc(c[0]) + "</option>"; }).join("") + '</select></div><div class="inf-grid">' + box("a", CONV[0][1]) + box("b", CONV[0][2]) + "</div></div>";
+  }
+  function convertRun(from) {
+    var I = global.InfusionCalc, $ = function (id) { return document.getElementById(id); }, c = CONV[Number($("cv-t").value)], src = $("cv-" + from), dst = $("cv-" + (from === "a" ? "b" : "a")), n = I.num(src.value);
+    dst.value = n >= 0 ? I.fmt(from === "a" ? n * c[3] : n / c[3]) : "";
+  }
+  document.addEventListener("input", function (ev) { var k = ev.target && ev.target.dataset && ev.target.dataset.cv; if (k === "a" || k === "b") convertRun(k); });
+  document.addEventListener("change", function (ev) { if (!ev.target || !ev.target.dataset || ev.target.dataset.cv !== "t") return; var c = CONV[Number(ev.target.value)];
+    document.querySelector('[data-cvu="a"]').textContent = c[1]; document.querySelector('[data-cvu="b"]').textContent = c[2]; document.getElementById("cv-b").value = ""; if (document.getElementById("cv-a").value) convertRun("a"); });
+  global.Library = make({ live: function (t) { return t.id === "lab-convert" ? { convert: convertHTML() } : null; }, conv: CONV, key: "library", file: "content/library.json", base: "#/library", icon: "library", title: "Library", group: "Sections", search: "library-search", results: "library-results",
+    searchText: "Search the library", searchLabel: "Search the library", lede: "How to examine, what the trials showed, and the reference tables you look up on a ward round.",
+    hint: "Try a sign (Babinski), a nerve (ulnar), a trial (DECRA) or an organism (Pseudomonas)." });
 })(window);

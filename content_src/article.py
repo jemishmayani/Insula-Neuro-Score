@@ -11,6 +11,8 @@ A file is a header of `key: value` lines, a line with `---`, and the body:
     | Column | Column |
     | cell   | cell   |
     Note: a line under the table
+    {figure:id}         a drawing from js/diagrams.js or js/figures.js
+    {live:id}           a working part built by the page (a converter)
     {tool}              where the page's calculator goes (default: at the end)
     verify: something the reader should check for themselves (collected in one folded list at the end)
 
@@ -62,6 +64,7 @@ def parse(raw, where=""):
         elif re.match(r"\d+\. ", ln): add("ol", segments(ln.split(". ", 1)[1]))
         elif ln.startswith("! "): add("w", segments(ln[2:]))
         elif ln.startswith("verify: "): verify.append(ln[8:].strip())
+        elif re.match(r"\{(figure|live):[a-z0-9-]+\}$", ln): blocks.append({"fig" if ln[1] == "f" else "live": ln[1:-1].split(":")[1]})
         elif ln == "{tool}": blocks.append({"tool": True})
         elif ln.startswith("Table: "):
             segs = segments(ln[7:]); src = [x for _, s in segs for x in s]

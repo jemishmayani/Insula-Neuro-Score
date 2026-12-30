@@ -1,0 +1,11 @@
+const test = require("node:test"), assert = require("node:assert"), F = require("../../app/assets/js/engine/find.js");
+const items = ["Mannitol", "Aneurysmal subarachnoid haemorrhage", "Status epilepticus", "Levetiracetam", "Head injury: first steps", "Steroids in head injury", "Lumbar puncture", "Brain tumour"].map((t, i) => ({ t, i }));
+items.forEach(x => F.learn(x.t));
+const rank = F.wrap(q => items.map(x => { const n = x.t.toLowerCase(), r = n === q ? 0 : n.indexOf(q) === 0 ? 1 : n.indexOf(q) >= 0 ? 3 : 99; return { item: x, r }; }).filter(x => x.r < 99));
+const first = q => (rank(q)[0] || { item: {} }).item.t;
+test("abbreviations and synonyms", () => { assert.equal(first("SAH"), "Aneurysmal subarachnoid haemorrhage"); assert.equal(first("keppra"), "Levetiracetam"); assert.equal(first("LP"), "Lumbar puncture"); });
+test("US and UK spelling", () => { assert.equal(first("subarachnoid hemorrhage"), "Aneurysmal subarachnoid haemorrhage"); assert.equal(first("brain tumor"), "Brain tumour"); });
+test("spelling mistakes, only when nothing matches", () => { assert.equal(first("manitol"), "Mannitol"); assert.equal(first("levitiracetam"), "Levetiracetam"); assert.equal(first("epilpticus"), "Status epilepticus"); assert.equal(F.correct("mannitol"), null); assert.equal(rank("zzqqxx").length, 0); });
+test("words in any order", () => assert.equal(first("injury steroids"), "Steroids in head injury"));
+test("an exact match stays ahead of a synonym", () => assert.equal(rank("head injury")[0].r < 2, true));
+test("nothing for an empty query, and odd characters are safe", () => { for (const q of ["", " ", "(", "[a", "\\", "*"]) rank(q); assert.deepEqual(rank("  "), []); });

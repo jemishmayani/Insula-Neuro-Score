@@ -21,24 +21,24 @@ async def main():
             # ---- hero ----
             check("hero header: wordmark INSULA / NEURO SCORE, settings at top right", await pg.locator(".hero .wm-a").inner_text() == "INSULA" and await pg.locator(".hero .wm-b").inner_text() == "NEURO SCORE"
                   and await pg.locator(".hero .hero-top a[aria-label=Settings]").count() == 1)
-            check("headline 'Your pocket neuro companion.' with 'neuro' highlighted", (await pg.locator(".hero-line").inner_text()).replace("\n", " ") == "Your pocket neuro companion." and await pg.locator(".hero-line .hl").inner_text() == "neuro")
+            check("headline 'Your pocket neuro companion.' with 'neuro' highlighted", (await pg.locator(".hero-line").text_content()).replace("\n", " ") == "Your pocket neuro companion." and await pg.locator(".hero-line .hl").text_content() == "neuro")
             fam = await pg.evaluate("[getComputedStyle(document.querySelector('.wm-a')).fontFamily, getComputedStyle(document.querySelector('.hero-line')).fontFamily, getComputedStyle(document.body).fontFamily]")
             check("fonts: Bebas Neue wordmark, Poppins headings, Noto Sans body", fam[0].startswith('"Bebas Neue"') and fam[1].startswith("Poppins") and fam[2].startswith('"Noto Sans"'), str(fam))
             loaded = await pg.evaluate("[...document.fonts].filter(f => f.status === 'loaded').map(f => f.family.replace(/\"/g, ''))")
             check("bundled fonts load offline (Poppins, Noto Sans, Bebas Neue)", all(any(n == x for x in loaded) for n in ["Poppins", "Noto Sans", "Bebas Neue"]), str(sorted(set(loaded))))
             # ---- tiles ----
             labels = [t.strip() for t in await pg.locator(".home-tile .tile-label").all_inner_texts()]
-            check("six tool tiles: only what the bottom bar does not open, headings only", labels == ["Quick exam", "Case notes", "Exam & viva", "Favourites", "Recents", "Score guides"] and await pg.locator(".home-tile .sub, .home-tile p").count() == 0, str(labels))
+            check("nine tool tiles: only what the bottom bar does not open, headings only", labels == ["Infusions", "Library", "Documents", "Case notes", "Quick exam", "Exam & viva", "Timers", "Favourites", "Recents"] and await pg.locator(".home-tile .sub, .home-tile p").count() == 0, str(labels))
             await pg.wait_for_timeout(600)
             sizes = await pg.locator(".home-tile:not(.is-wide)").evaluate_all("els => els.map(e => [Math.round(e.getBoundingClientRect().height), getComputedStyle(e).borderRadius, getComputedStyle(e).backgroundColor])")
             check("all tiles share one design (same height, shape and colour), three per row on a phone", len(set(map(tuple, sizes))) == 1 and await pg.locator(".home-tile.is-wide").count() == 0, str(sizes))
             check("no favourites or recents lists under the tiles", await pg.locator("#page-body #home-favorites, #page-body #home-recentCalc, #page-body #home-recentGuide").count() == 0)
             check("tiles give press feedback (scale on :active)", "home-tile:active { transform: scale(0.96)" in open(os.path.join(ROOT, "css", "components.css")).read())
             await pg.screenshot(path=f"{SHOTS}/v17_home_light.png")
-            await pg.click('.home-tile[data-tile="guide"]'); await pg.wait_for_timeout(60)
+            await pg.click('.home-tile[data-tile="exam"]'); await pg.wait_for_timeout(60)
             check("tapping a tile zooms (a veil grows out of the tile)", await pg.locator(".zoom-veil.is-open").count() == 1)
             await pg.wait_for_timeout(700)
-            check("…then opens the section, and the veil is gone", await h() == "#/guide" and await pg.locator(".zoom-veil").count() == 0)
+            check("…then opens the section, and the veil is gone", await h() == "#/exam" and await pg.locator(".zoom-veil").count() == 0)
             await pg.goto(U + "#/home"); await pg.wait_for_selector(".home-tiles")
             await pg.click('.home-tile[data-tile="favorites"]'); await pg.wait_for_timeout(700)
             check("Favourites tile opens favourite scores and guides", await h() == "#/favorites" and await pg.locator("#home-favorites").count() == 1 and await pg.locator("#home-favoriteGuides").count() == 1)
@@ -132,8 +132,8 @@ async def main():
             # ---- reduced motion: no zoom ----
             rm = await b.new_context(viewport={"width": 392, "height": 860}, reduced_motion="reduce"); q = await rm.new_page()
             await q.goto(U + "#/home"); await q.wait_for_selector(".home-tiles")
-            await q.click('.home-tile[data-tile="guide"]'); await q.wait_for_timeout(80)
-            check("reduced motion: tiles open at once without the zoom", await q.evaluate("location.hash") == "#/guide" and await q.locator(".zoom-veil").count() == 0)
+            await q.click('.home-tile[data-tile="exam"]'); await q.wait_for_timeout(80)
+            check("reduced motion: tiles open at once without the zoom", await q.evaluate("location.hash") == "#/exam" and await q.locator(".zoom-veil").count() == 0)
             await rm.close()
             # ---- v0.20.1: nested panel closes, refusal witness option, case-note sites ----
             await pg.goto(U + "#/consent/p/vertebroplasty"); await pg.wait_for_selector(".cs-refusal-sec", state="attached")

@@ -15,6 +15,9 @@ jobs:
           python3 content_src/consent/build_consent.py
           python3 content_src/drugs/build_drugs.py
           python3 content_src/exam/build_exam.py
+          python3 content_src/library/build_library.py
+          python3 content_src/drugs/build_infusions.py
+          python3 content_src/documents/build_documents.py
           python3 tools/build_reads.py
           git diff --exit-code app/assets/content/
           test -z "$(git status --porcelain app/assets/content/)" || { git status --porcelain app/assets/content/; exit 1; }

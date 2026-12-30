@@ -56,6 +56,7 @@ public class MainActivity extends Activity {
     static final String ORIGIN = "https://" + HOST + "/";
     /** The only address the app ever contacts, and only when the user taps Check for updates in Settings → About. */
     static final String LATEST_RELEASE = "https://api.github.com/repos/jemishmayani/Insula-Neuro-Score/releases/latest";
+    private static final String OPEN_PAGE = "open";   // shortcut intent: the page to open, "#/calculate/s/gcs"
     private WebView web;
     // Android 15+ draws apps edge to edge (behind the status and navigation bars) and ignores bar colours.
     // The WebView sits inside the bars' insets; the frame paints the navigation-bar area and statusBg the
@@ -148,6 +149,32 @@ public class MainActivity extends Activity {
                 try { startActivityForResult(i, SAVE_FILE); }
                 catch (Exception e) { pendingSave = null; savedResult(false); }
             }});
+        }
+        /** Long-press shortcuts on the app icon (Android 7.1+): up to four pages, given as [{"id","label","hash"}].
+            Only the app's own page addresses are accepted. The API is reached by reflection, as the app compiles against an older platform. */
+        @JavascriptInterface public void setShortcuts(final String json) {
+            if (Build.VERSION.SDK_INT < 25) return;
+            try {
+                org.json.JSONArray a = new org.json.JSONArray(json);
+                java.util.ArrayList<Object> list = new java.util.ArrayList<Object>();
+                Class<?> builder = Class.forName("android.content.pm.ShortcutInfo$Builder");
+                for (int i = 0; i < a.length() && list.size() < 4; i++) {
+                    JSONObject o = a.getJSONObject(i);
+                    String hash = o.getString("hash"), label = o.getString("label");
+                    if (!hash.matches("#/[a-z0-9/-]{1,80}") || label.isEmpty()) continue;
+                    Intent in = new Intent(Intent.ACTION_VIEW, null, MainActivity.this, MainActivity.class);
+                    in.putExtra(OPEN_PAGE, hash);
+                    in.setFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+                    Object b = builder.getConstructor(Context.class, String.class).newInstance(MainActivity.this, o.getString("id"));
+                    builder.getMethod("setShortLabel", CharSequence.class).invoke(b, label);
+                    builder.getMethod("setIcon", android.graphics.drawable.Icon.class).invoke(b, android.graphics.drawable.Icon.createWithResource(MainActivity.this, R.mipmap.ic_launcher));
+                    builder.getMethod("setRank", int.class).invoke(b, list.size());
+                    builder.getMethod("setIntent", Intent.class).invoke(b, in);
+                    list.add(builder.getMethod("build").invoke(b));
+                }
+                Object sm = getSystemService("shortcut");
+                if (sm != null) sm.getClass().getMethod("setDynamicShortcuts", java.util.List.class).invoke(sm, list);
+            } catch (Exception ignored) { }   // a launcher without shortcuts, or too many changes at once: the old set stays
         }
         @JavascriptInterface public void setSystemBars(final boolean dark) {
             runOnUiThread(new Runnable() { public void run() { applyBars(dark); }});
@@ -326,7 +353,18 @@ public class MainActivity extends Activity {
         if (Build.VERSION.SDK_INT >= 36) registerBack();
         setContentView(frame);
         if (savedInstanceState != null) web.restoreState(savedInstanceState);
-        else web.loadUrl(ORIGIN + "index.html");
+        else web.loadUrl(ORIGIN + "index.html" + page(getIntent()));
+    }
+
+    private static String page(Intent i) {
+        String h = i == null ? null : i.getStringExtra(OPEN_PAGE);
+        return h != null && h.matches("#/[a-z0-9/-]{1,80}") ? h : "";
+    }
+    /** A shortcut tapped while the app is already open: go to its page. */
+    @Override protected void onNewIntent(Intent i) {
+        super.onNewIntent(i);
+        String h = page(i);
+        if (web != null && !h.isEmpty()) web.evaluateJavascript("location.hash=" + JSONObject.quote(h), null);
     }
 
     private void savedResult(final boolean ok) {

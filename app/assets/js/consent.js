@@ -20,6 +20,7 @@
       d.byId = {}; d.procedures.forEach(function (p) { d.byId[p.id] = p; });
       d.specById = {}; d.specialties.forEach(function (s) { d.specById[s.id] = s; });
       d.groupOf = {}; d.specialties.forEach(function (s) { (s.groups || []).forEach(function (g) { g.members.forEach(function (m) { d.groupOf[m] = g; }); }); });
+      d.procedures.forEach(function (p) { global.Find.learn(p.name + " " + p.aliases.join(" ")); });
       DATA = d; return d;
     }).catch(function (e) { LOADING = null; throw e; });
     return LOADING;
@@ -54,15 +55,17 @@
   /* ---------------- search ---------------- */
   function search(q) {
     q = q.trim().toLowerCase(); if (!q) return [];
-    return DATA.procedures.map(function (p) {
+    var out = DATA.procedures.map(function (p) {
       var name = p.name.toLowerCase(), al = p.aliases.join(" | ").toLowerCase(), sp = DATA.specById[p.specialty].name.toLowerCase(), r = 99;
       if (name.indexOf(q) === 0) r = 0; else if (name.indexOf(q) >= 0) r = 1; else if (al.indexOf(q) >= 0) r = 2; else if (sp.indexOf(q) >= 0) r = 3;
       return { p: p, r: r };
     }).filter(function (x) { return x.r < 99; }).sort(function (a, b) { return a.r - b.r || (a.p.name < b.p.name ? -1 : 1); }).map(function (x) { return x.p; });
+    rank(q).forEach(function (h) { if (out.indexOf(h.item) < 0) out.push(h.item); });   // synonyms and corrected spelling
+    return out;
   }
   /* Ranked matches for the app-wide search (same scale as scores and drugs: 0 exact name or abbreviation, 1 starts with,
      2 a word starts with, 3 name contains, 5 sub-specialty, 6 alias contains). Two-letter queries keep 0-2 only. */
-  function rank(q) {
+  function rank0(q) {
     q = String(q || "").trim().toLowerCase(); if (!q || !DATA) return [];
     var out = [];
     DATA.procedures.forEach(function (p) {
@@ -73,6 +76,7 @@
     });
     return out.sort(function (a, b) { return a.r - b.r || a.item.name.localeCompare(b.item.name); });
   }
+  var rank = global.Find.wrap(rank0);
   function procRow(p, withSpec) {
     var n = p.risks.length;
     return '<li class="score-card cs-row"><a class="open" href="#/consent/p/' + esc(p.id) + '" data-nav><span class="text"><span class="title cs-title">' + esc(p.name) + "</span>" +
@@ -352,27 +356,7 @@
     var note = kind === "refusal" ? '<p class="ps-note">' + esc(DATA.refusal.doctorNote) + "</p>" : "";
     return '<article class="print-sheet" data-kind="' + kind + '">' + head + body + note + "</article>";
   }
-  function printSheet(p, lc, kind) {
-    var host = document.getElementById("print-root");
-    if (!host) { host = document.createElement("div"); host.id = "print-root"; document.body.appendChild(host); }
-    host.innerHTML = printHTML(p, lc, kind);
-    // The sheet always prints black on white: its colours are the fixed --print-* tokens and the print CSS forces a light
-    // page, so the app's theme is left alone (switching it made a dark-mode screen flash light before the PDF opened).
-    var done = false, cleanup = function () {
-      if (done) return; done = true;
-      host.innerHTML = "";
-      global.removeEventListener("afterprint", cleanup); document.removeEventListener("visibilitychange", onVis);
-    };
-    var onVis = function () { if (document.visibilityState === "visible") setTimeout(cleanup, 400); };
-    global.addEventListener("afterprint", cleanup);
-    setTimeout(function () { document.addEventListener("visibilitychange", onVis); }, 300);
-    setTimeout(cleanup, 600000);   // names never linger in the page
-    try {
-      if (global.Android && global.Android.print) global.Android.print(opName(p, form(p)));
-      else global.print();
-    } catch (e) { cleanup(); return false; }
-    return true;
-  }
+  function printSheet(p, lc, kind) { return UI.printHTML(printHTML(p, lc, kind), opName(p, form(p))); }
 
 
   /* ---- form controls ---- */
