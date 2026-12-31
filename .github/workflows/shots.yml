@@ -1,0 +1,18 @@
+name: shots (temporary, never merge)
+on: { push: { branches: [shots-0.47] } }
+permissions: { contents: write }
+jobs:
+  shots:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install playwright && python3 -m playwright install --with-deps chromium
+      - run: |
+          git worktree add ../old bffd728
+          python3 tools/shots47.py ../old/app/assets out/before 8821 & python3 tools/shots47.py app/assets out/after 8822 & wait
+      - run: |
+          git config user.name shots; git config user.email shots@users.noreply.github.com
+          git checkout --orphan shots-0.47-pictures && git rm -rfq --cached . && git add -f out && git commit -qm "Pictures for review" && git push -f origin shots-0.47-pictures
