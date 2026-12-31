@@ -1956,6 +1956,9 @@ select[data-dd-open] { outline: 2px solid var(--color-primary); outline-offset: 
 .chart-sel select { min-height: 48px; border: 0; border-radius: 12px; background-color: var(--color-surface-sunken); font-weight: 600; } .chart-sel.is-set select, .chart-sel.is-saved select { background-color: var(--color-primary-container); color: var(--color-primary-text); }
 .jumpbar.is-az .jump, .jumpbar.is-az .jump:first-child { min-width: 48px; }
 /* Answers from earlier are still in the calculator (v0.47) */
-.stale-note { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2) var(--space-3); margin-bottom: var(--space-3); padding: var(--space-3) var(--space-4); border-radius: 18px; background: var(--color-surface); box-shadow: var(--elev-card); }
+.stale-note { display: flex; margin-top: var(--space-4); flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2) var(--space-3); margin-bottom: var(--space-3); padding: var(--space-3) var(--space-4); border-radius: 18px; background: var(--color-surface); box-shadow: var(--elev-card); }
 .stale-note p { margin: 0; flex: 1 1 12rem; }
 :root[data-contrast="high"] .stale-note { border: 1px solid var(--color-border-strong); }
+/* A typed strength of five figures is never cut off, also on the narrowest phones */
+.ds-hand .ds-in { gap: var(--space-1); } .ds-hand #ds-sA { flex: 3 1 4.75rem; min-width: 4.75rem; } .ds-hand #ds-sV { flex: 1 1 2.5rem; min-width: 2.25rem; } .ds-hand select { flex: 0 1 auto; min-width: 0; text-overflow: ellipsis; }
+.drug-tool-grid { align-items: end; }

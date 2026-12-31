@@ -16,6 +16,7 @@ async def main():
             if await g.locator("#ds-sS").count(): await g.select_option("#ds-sS", "x")
             await g.fill("#ds-sA", "25,000"); await g.select_option("#ds-sU", "units"); await g.fill("#ds-sV", "5"); t = await txt(".ds-out")
             check("a strength of 25,000 is never read as 25", "two ways" in t and "mL" not in t, t[:200])
+            await g.set_viewport_size({"width": 320, "height": 568}); check("the whole strength can be read on a small phone", await g.evaluate("(() => { const i = document.getElementById('ds-sA'); return i.scrollWidth <= i.clientWidth && document.getElementById('dose-sheet').scrollWidth <= innerWidth; })()")); await g.set_viewport_size({"width": 390, "height": 844})
             await g.fill("#ds-sA", "25000"); t = await txt(".ds-out"); check("typed without the comma it gives the volume", "1.12 mL" in t and "1120" not in t.replace(",", ""), t[:300])
             # a maximum with a comma in the loading dose
             await go("#/infusion", "#inf-drug"); await g.click('[data-inf=view][data-v=load]')
