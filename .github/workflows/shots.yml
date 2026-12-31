@@ -1,12 +1,12 @@
 name: shots (temporary, never merge)
-on: { push: { branches: [shots-0.47] } }
+on: { push: { branches: [fixes] } }
 permissions: { contents: read }
 jobs:
   suite:
     runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
-      matrix: { s: [shell, calculator, home, library, guide, journey, consent, redesign, drugs, search, exam, backup, toolkit, fixes] }
+      matrix: { s: [fixes] }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
