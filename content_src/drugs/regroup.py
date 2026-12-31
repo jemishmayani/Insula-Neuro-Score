@@ -12,8 +12,8 @@ CLASSES = [
     ("polymyxins", "Polymyxins", ["colistin", "polymyxin-b"]),
     ("macrolides", "Macrolides and lincosamides", ["azithromycin", "erythromycin", "clindamycin"]),
     ("tetracyclines", "Tetracyclines and glycylcyclines", ["doxycycline", "minocycline", "tigecycline"]),
-    ("quinolones", "Fluoroquinolones", ["ciprofloxacin", "levofloxacin"]),
-    ("other_antibacterials", "Other antibacterials", ["metronidazole", "co-trimoxazole", "chloramphenicol", "fosfomycin", "sulfadiazine", "rifaximin", "fidaxomicin"]),
+    ("quinolones", "Fluoroquinolones", ["ciprofloxacin", "levofloxacin", "moxifloxacin"]),
+    ("other_antibacterials", "Other antibacterials", ["metronidazole", "co-trimoxazole", "chloramphenicol", "fosfomycin", "sulfadiazine", "rifaximin", "fidaxomicin", "nitrofurantoin"]),
     ("antifungals", "Antifungals", ["amphotericin-b-liposomal", "amphotericin-b", "flucytosine", "fluconazole", "voriconazole", "posaconazole", "caspofungin"]),
     ("antivirals", "Antivirals", ["aciclovir", "valaciclovir", "ganciclovir", "foscarnet"]),
     # what "supportive care" really held
@@ -23,7 +23,7 @@ CLASSES = [
     ("antiemetics", "Antiemetics and vertigo medicines", ["ondansetron", "granisetron", "palonosetron", "aprepitant", "metoclopramide", "domperidone", "prochlorperazine", "droperidol", "betahistine"]),
     ("acid", "Acid suppressants", ["pantoprazole", "esomeprazole", "famotidine"]),
     ("laxatives", "Laxatives", ["lactulose", "macrogol"]),
-    ("bladder", "Bladder medicines (antimuscarinics)", ["oxybutynin", "solifenacin"]),
+    ("bladder", "Bladder medicines", ["oxybutynin", "solifenacin", "tamsulosin"]),
     ("neuroprotectants", "Neuroprotectants", ["citicoline"]),
     ("bone", "Bone and calcium medicines", ["zoledronic-acid", "pamidronate", "denosumab", "calcitonin", "calcium-oral", "cholecalciferol", "calcitriol"]),
 ]

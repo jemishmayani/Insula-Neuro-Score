@@ -1,0 +1,89 @@
+{
+ "summary": "Ciclosporin is a steroid-sparing medicine for myasthenia gravis when azathioprine or mycophenolate has failed. Kidney damage and high blood pressure limit it. It interacts with very many medicines, including most older antiseizure drugs. Brands are not interchangeable, so keep the patient on one.",
+ "adult": [
+  {
+   "for": "Myasthenia gravis, steroid-sparing (off-label)",
+   "routes": [
+    {
+     "route": "Oral, modified form",
+     "lines": [
+      "Start 2.5 to 3 mg/kg a day in 2 divided doses",
+      "Increase slowly if needed, up to 5 mg/kg a day in 2 divided doses",
+      "Aim for the lowest dose that works, guided by the trough level"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Rheumatoid arthritis or psoriasis",
+   "routes": [
+    {
+     "route": "Oral, modified form",
+     "lines": [
+      "2.5 mg/kg a day in 2 divided doses",
+      "Maximum 4 mg/kg a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Children's doses are set by the specialist team and by blood levels.",
+ "renal": [
+  "Do not use it for autoimmune disease when kidney function is abnormal.",
+  "If creatinine rises 25% or more above the patient's own baseline, cut the dose by 25 to 50%."
+ ],
+ "hepatic": [
+  "Lower doses are needed. Follow levels."
+ ],
+ "pregnancy": [
+  "It is used when needed. Blood pressure and growth of the baby need watching."
+ ],
+ "lactation": [
+  "It passes into milk. Decide with a specialist."
+ ],
+ "moa": "It binds cyclophilin and blocks calcineurin. T cells then cannot make interleukin-2, and the immune response falls.",
+ "adverse": {
+  "common": [
+   "High blood pressure, tremor, extra hair, swollen gums and headache are common."
+  ],
+  "serious": [
+   "Kidney damage can be lasting.",
+   "Posterior reversible encephalopathy and seizures can occur.",
+   "Infection, lymphoma and skin cancer are more likely.",
+   "High potassium and low magnesium can occur."
+  ]
+ },
+ "interactions": [
+  "Phenytoin, carbamazepine, phenobarbital and rifampicin lower its level sharply.",
+  "Azole antifungals, macrolides, diltiazem, verapamil and grapefruit raise its level.",
+  "NSAIDs, aminoglycosides, amphotericin B and vancomycin add to kidney damage.",
+  "Statins: more muscle damage. Do not give simvastatin.",
+  "Avoid live vaccines."
+ ],
+ "contra": [
+  "Do not give it for autoimmune disease with abnormal kidneys, uncontrolled blood pressure or cancer."
+ ],
+ "cautions": [
+  "A new headache, blurred vision or seizure with high blood pressure suggests PRES. Get an MRI."
+ ],
+ "admin": [
+  "Give it 12 hours apart, at the same times each day and in the same relation to food.",
+  "Take the trough level just before the morning dose.",
+  "Do not switch brands without checking levels."
+ ],
+ "monitor": [
+  "Check blood pressure and creatinine every 2 weeks for 3 months, then each month.",
+  "Follow potassium, magnesium, lipids and trough level."
+ ],
+ "boxed": [
+  "Infection and lymphoma, high blood pressure and kidney damage. Brands are not equal."
+ ],
+ "refs": [
+  "r12_neoral"
+ ],
+ "check": [
+  "The myasthenia dose comes from trials and practice. It was not read from a label",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "paeds": []
+}

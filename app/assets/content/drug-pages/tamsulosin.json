@@ -1,0 +1,80 @@
+{
+ "summary": "Tamsulosin relaxes the bladder neck and prostate. In neuroscience wards it is used in men who cannot pass urine after surgery, to help the catheter come out. It has less effect on blood pressure than older alpha-blockers, but dizziness on standing still occurs. It opposes midodrine.",
+ "adult": [
+  {
+   "for": "Enlarged prostate",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "0.4 mg once a day, about half an hour after the same meal",
+      "After 2 to 4 weeks it can be raised to 0.8 mg once a day",
+      "If missed for several days, start again at 0.4 mg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Retention of urine in men, before removing a catheter (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "0.4 mg once a day, started 1 to 3 days before"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "It did not work in a trial in children with a neuropathic bladder, and is not licensed for them.",
+ "renal": [
+  "No change down to a CrCl of 10 mL/min. It was not studied below that."
+ ],
+ "hepatic": [
+  "No change in moderate disease. It was not studied in severe disease."
+ ],
+ "pregnancy": [
+  "It is not licensed for women."
+ ],
+ "lactation": [
+  "It is not licensed for women."
+ ],
+ "moa": "It blocks alpha-1A receptors in the smooth muscle of the prostate and bladder neck, which lets urine flow.",
+ "adverse": {
+  "common": [
+   "Dizziness, headache, a blocked nose and changes in ejaculation may occur."
+  ],
+  "serious": [
+   "Fainting can occur on standing, mainly with the first dose.",
+   "A painful lasting erection can occur, rarely.",
+   "The iris can become floppy during cataract surgery."
+  ]
+ },
+ "interactions": [
+  "Do not give it with strong CYP3A4 inhibitors, such as ketoconazole.",
+  "Do not combine it with another alpha-blocker.",
+  "Sildenafil and similar medicines add to low blood pressure.",
+  "It opposes midodrine and other alpha agonists."
+ ],
+ "contra": [
+  "Do not give it in allergy to tamsulosin."
+ ],
+ "cautions": [
+  "New retention with leg weakness or saddle numbness is a cord or cauda equina problem until shown otherwise.",
+  "Tell the eye surgeon before a cataract operation, even if it was stopped long ago."
+ ],
+ "admin": [
+  "Swallow the capsule whole. Do not crush or open it, so it is not for a feeding tube."
+ ],
+ "monitor": [
+  "Measure blood pressure on standing, and the urine left after voiding."
+ ],
+ "refs": [
+  "r12_tamsulosin"
+ ],
+ "paeds": [],
+ "boxed": [],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

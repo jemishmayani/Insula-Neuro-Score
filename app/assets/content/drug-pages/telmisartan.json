@@ -1,0 +1,85 @@
+{
+ "summary": "Telmisartan is a once-daily tablet for blood pressure, much used in India after stroke and in diabetes. It must not be taken in pregnancy. Check potassium and creatinine after starting it. Stop it when the patient is dehydrated or in shock.",
+ "adult": [
+  {
+   "for": "High blood pressure",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 40 mg once a day",
+      "If the patient is dry or on a diuretic, start with 20 mg",
+      "Usual range 40 to 80 mg once a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "To lower heart and stroke risk when an ACE inhibitor is not tolerated",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "80 mg once a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Safety in children is not established.",
+ "renal": [
+  "No change to the first dose. Watch potassium and creatinine closely.",
+  "Dialysis does not remove it, and low blood pressure is more likely."
+ ],
+ "hepatic": [
+  "Start low and increase slowly in blocked bile flow or liver disease."
+ ],
+ "pregnancy": [
+  "Stop it as soon as pregnancy is known. It can injure or kill the fetus."
+ ],
+ "lactation": [
+  "The US label advises against breastfeeding while taking it."
+ ],
+ "moa": "It blocks the AT1 receptor, so angiotensin II can no longer narrow arteries or release aldosterone.",
+ "adverse": {
+  "common": [
+   "Back pain, sinusitis and diarrhoea may occur."
+  ],
+  "serious": [
+   "High potassium can occur.",
+   "Kidney failure can follow in narrowed kidney arteries or dehydration.",
+   "Angioedema can occur, rarely."
+  ]
+ },
+ "interactions": [
+  "Do not combine it with an ACE inhibitor.",
+  "Do not give aliskiren with it in diabetes.",
+  "Potassium, spironolactone and heparin raise potassium further.",
+  "NSAIDs weaken it and can harm the kidneys.",
+  "It raises digoxin and lithium levels."
+ ],
+ "contra": [
+  "Do not give it in pregnancy.",
+  "Do not give it in allergy to telmisartan.",
+  "Do not give it with aliskiren in diabetes."
+ ],
+ "cautions": [
+  "Correct dehydration before starting it.",
+  "It can cause marked low blood pressure under anaesthesia. Many teams stop it 24 hours before surgery."
+ ],
+ "admin": [
+  "Give it with or without food.",
+  "Keep the tablet in its strip until use, because it takes up moisture."
+ ],
+ "monitor": [
+  "Check creatinine and potassium before starting and after 1 to 2 weeks."
+ ],
+ "refs": [
+  "r12_telmisartan"
+ ],
+ "paeds": [],
+ "boxed": [],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

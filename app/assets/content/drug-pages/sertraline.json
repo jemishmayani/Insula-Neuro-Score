@@ -1,0 +1,103 @@
+{
+ "summary": "Sertraline treats depression, anxiety, panic, obsessive-compulsive disorder and post-traumatic stress. It is often preferred when there is heart disease or stroke, because it has less effect on the QT interval than escitalopram. Like all SSRIs it can lower sodium and add to bleeding.",
+ "adult": [
+  {
+   "for": "Depression, obsessive-compulsive disorder",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 50 mg once a day",
+      "Increase by 25 to 50 mg each week if needed",
+      "Maximum 200 mg a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Panic, post-traumatic stress, social anxiety",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 25 mg once a day, then 50 mg after 1 week",
+      "Maximum 200 mg a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Obsessive-compulsive disorder",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "6 to 12 years: start 25 mg once a day",
+      "13 to 17 years: start 50 mg once a day",
+      "Maximum 200 mg a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "It is licensed in children only for obsessive-compulsive disorder.",
+ "renal": [
+  "No change is needed."
+ ],
+ "hepatic": [
+  "Mild disease: half the usual dose.",
+  "Moderate or severe disease: not advised."
+ ],
+ "pregnancy": [
+  "Weigh the risk of untreated depression. Late use can cause breathing trouble in the newborn."
+ ],
+ "lactation": [
+  "Very little passes into milk. It is often the first choice."
+ ],
+ "moa": "It blocks the serotonin transporter, so more serotonin stays in the synapse. It has a weak effect on dopamine.",
+ "adverse": {
+  "common": [
+   "Nausea, loose stools, tremor, sweating and sexual problems may occur."
+  ],
+  "serious": [
+   "Low sodium can occur.",
+   "Bleeding can occur.",
+   "Serotonin syndrome can occur.",
+   "Seizures can occur, rarely."
+  ]
+ },
+ "interactions": [
+  "Never give it with an MAO inhibitor or within 14 days of one. Linezolid and IV methylene blue count as MAO inhibitors.",
+  "Pimozide must not be given with it.",
+  "Tramadol, triptans and lithium add to serotonin effects.",
+  "Aspirin, NSAIDs and anticoagulants add to bleeding.",
+  "Phenytoin levels may rise."
+ ],
+ "contra": [
+  "Do not give it with an MAO inhibitor or pimozide."
+ ],
+ "cautions": [
+  "Check sodium early after brain injury or pituitary surgery.",
+  "It can start mania in bipolar disorder."
+ ],
+ "admin": [
+  "Give it once a day, morning or evening.",
+  "Dilute the oral concentrate just before use.",
+  "Stop it slowly over weeks."
+ ],
+ "monitor": [
+  "Check sodium after 2 to 4 weeks in older patients.",
+  "Review mood and suicidal thoughts in the first month."
+ ],
+ "boxed": [
+  "Antidepressants raise suicidal thoughts in people under 25. Watch closely in the first weeks and after a dose change."
+ ],
+ "refs": [
+  "r12_sertraline"
+ ],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

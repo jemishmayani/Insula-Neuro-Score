@@ -1,0 +1,83 @@
+{
+ "summary": "Amlodipine is a once-daily tablet for long-term blood pressure control, including after a stroke. It starts slowly and lasts for days, so it is not for an emergency. Swollen ankles are the usual reason to stop. It does not replace nimodipine after subarachnoid haemorrhage.",
+ "adult": [
+  {
+   "for": "High blood pressure, angina",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 5 mg once a day",
+      "Small, frail or older patients, or liver disease: start 2.5 mg once a day",
+      "Wait 7 to 14 days between increases",
+      "Maximum 10 mg once a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "High blood pressure, 6 to 17 years",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "2.5 to 5 mg once a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Its effect under 6 years is not known. More than 5 mg a day has not been studied in children.",
+ "renal": [
+  "No change is needed. Dialysis does not remove it."
+ ],
+ "hepatic": [
+  "Start with 2.5 mg once a day and increase slowly."
+ ],
+ "pregnancy": [
+  "There are few data. Labetalol and nifedipine are better known."
+ ],
+ "lactation": [
+  "It passes into milk in small amounts. No harm has been reported."
+ ],
+ "moa": "It blocks calcium entry into the smooth muscle of arteries, which relaxes them and lowers blood pressure. It has little effect on the heart rate or on conduction.",
+ "adverse": {
+  "common": [
+   "Ankle swelling occurs, more often at higher doses.",
+   "Flushing, headache, palpitations and tiredness may occur."
+  ],
+  "serious": [
+   "Low blood pressure can occur, mainly in severe aortic stenosis.",
+   "Angina can worsen when it is started or increased, rarely."
+  ]
+ },
+ "interactions": [
+  "Simvastatin: do not exceed 20 mg a day.",
+  "Strong CYP3A4 inhibitors, such as clarithromycin and itraconazole, raise its level.",
+  "Carbamazepine, phenytoin, phenobarbital and rifampicin may lower its level.",
+  "It can raise ciclosporin and tacrolimus levels."
+ ],
+ "contra": [
+  "Do not give it in allergy to amlodipine."
+ ],
+ "cautions": [
+  "Take care in severe aortic stenosis.",
+  "It cannot be adjusted quickly in unstable patients. Use a short-acting IV medicine instead."
+ ],
+ "admin": [
+  "Give it at the same time each day, with or without food.",
+  "The tablet can be crushed for a feeding tube."
+ ],
+ "monitor": [
+  "Follow blood pressure after 1 to 2 weeks and look for ankle swelling."
+ ],
+ "refs": [
+  "r12_amlodipine"
+ ],
+ "boxed": [],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

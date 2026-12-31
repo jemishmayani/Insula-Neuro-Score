@@ -1,0 +1,76 @@
+{
+ "summary": "Mirtazapine treats depression and also helps sleep and appetite. This makes it useful in thin, sleepless patients after stroke, cancer or long illness. It causes less nausea and fewer sexual problems than an SSRI. Weight gain and morning drowsiness are the price.",
+ "adult": [
+  {
+   "for": "Depression",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 15 mg once a day at night",
+      "Increase no faster than every 1 to 2 weeks",
+      "Maximum 45 mg once a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "It is not approved in children.",
+ "renal": [
+  "Clearance falls by about 30% in moderate and 50% in severe disease. Increase slowly."
+ ],
+ "hepatic": [
+  "Clearance falls by about 30%. Increase slowly."
+ ],
+ "pregnancy": [
+  "Data are limited but do not show a clear risk of defects."
+ ],
+ "lactation": [
+  "Small amounts pass into milk. Watch the baby for sleepiness."
+ ],
+ "moa": "It blocks alpha-2 receptors, which releases more noradrenaline and serotonin. It also blocks 5-HT2, 5-HT3 and histamine H1 receptors, which explains the sleep, appetite and lack of nausea.",
+ "adverse": {
+  "common": [
+   "Sleepiness, hunger, weight gain and dizziness are the most common."
+  ],
+  "serious": [
+   "Very low white cells can occur, rarely.",
+   "Low sodium can occur.",
+   "A severe drug rash with organ damage (DRESS) can occur.",
+   "QT prolongation can occur in overdose or with other QT medicines."
+  ]
+ },
+ "interactions": [
+  "Never give it with an MAO inhibitor or within 14 days of one.",
+  "Carbamazepine, phenytoin and rifampicin lower its level.",
+  "Cimetidine and strong CYP3A inhibitors raise it.",
+  "Benzodiazepines and alcohol add to drowsiness.",
+  "It can raise the INR with warfarin."
+ ],
+ "contra": [
+  "Do not give it with an MAO inhibitor."
+ ],
+ "cautions": [
+  "Take care in delirium and in a patient at risk of falls.",
+  "It can start mania in bipolar disorder."
+ ],
+ "admin": [
+  "Give it at night.",
+  "Lower doses can be more sedating than higher ones.",
+  "Stop it slowly."
+ ],
+ "monitor": [
+  "Follow weight and sodium.",
+  "Check a blood count if there is fever or a sore throat."
+ ],
+ "boxed": [
+  "Antidepressants raise suicidal thoughts in people under 25. Watch closely in the first weeks and after a dose change."
+ ],
+ "refs": [
+  "r12_mirtazapine"
+ ],
+ "paeds": [],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

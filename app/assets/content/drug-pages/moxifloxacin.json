@@ -1,0 +1,88 @@
+{
+ "summary": "Moxifloxacin matters in neurology because it enters the CSF well and acts on tuberculosis. Specialists use it in tuberculous meningitis when the strain is resistant or the usual drugs are not tolerated. It lengthens the QT interval, can cause seizures, and worsens myasthenia gravis. It is not reliable for urine infection.",
+ "adult": [
+  {
+   "for": "Bacterial infection with a sensitive germ",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "400 mg once a day",
+      "Length depends on the site: 5 to 21 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Tuberculous meningitis, resistant strain or intolerance (specialist use, off-label)",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "400 mg once a day",
+      "800 mg once a day has been used in trials, because rifampicin lowers the level"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "It is not licensed under 18 years. In resistant tuberculosis a specialist sets the child's dose.",
+ "renal": [
+  "No change is needed, on dialysis too."
+ ],
+ "hepatic": [
+  "The US label advises no change. The UK label advises against it in severe liver disease."
+ ],
+ "pregnancy": [
+  "Avoid it, except for resistant tuberculosis on specialist advice."
+ ],
+ "lactation": [
+  "Avoid it. It probably passes into milk."
+ ],
+ "moa": "It blocks DNA gyrase and topoisomerase IV, so bacteria cannot copy their DNA.",
+ "adverse": {
+  "common": [
+   "Nausea, diarrhoea, headache and dizziness occur in 3% or more."
+  ],
+  "serious": [
+   "QT prolongation and torsades can occur.",
+   "Seizures, confusion and raised intracranial pressure can occur.",
+   "Tendon rupture and lasting neuropathy can occur.",
+   "Liver injury, low or high glucose, and aortic tear can occur."
+  ]
+ },
+ "interactions": [
+  "Avoid it with other medicines that lengthen the QT interval, such as amiodarone, haloperidol and ondansetron in high dose.",
+  "Rifampicin lowers its level.",
+  "Antacids, iron, zinc and sucralfate block its absorption. Give it 4 hours before or 8 hours after them.",
+  "It can raise the INR with warfarin."
+ ],
+ "contra": [
+  "Do not give it in allergy to any fluoroquinolone.",
+  "Do not give it with a long QT interval or uncorrected low potassium."
+ ],
+ "cautions": [
+  "Avoid it in myasthenia gravis.",
+  "Take care in epilepsy, because it lowers the seizure threshold."
+ ],
+ "admin": [
+  "Give each IV dose over 60 minutes.",
+  "It can be given with or without food."
+ ],
+ "monitor": [
+  "Check the ECG, potassium and magnesium before and during a long course.",
+  "Follow liver tests."
+ ],
+ "boxed": [
+  "Tendon rupture, neuropathy, effects on the brain, and worsening of myasthenia gravis."
+ ],
+ "refs": [
+  "r12_moxifloxacin",
+  "r12_moxifloxacin_uk"
+ ],
+ "check": [
+  "The dose in tuberculous meningitis is not settled. Use the national programme's regimen and a specialist",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "paeds": []
+}

@@ -1,0 +1,89 @@
+{
+ "summary": "Escitalopram treats depression and anxiety, both common after stroke, head injury, epilepsy and Parkinson's disease. It has few interactions, which helps in patients on many medicines. It can lower sodium, lengthen the QT interval, and add to bleeding with an antiplatelet. Its benefit takes 2 to 4 weeks.",
+ "adult": [
+  {
+   "for": "Depression or generalised anxiety",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 mg once a day",
+      "May increase to 20 mg after at least 1 week",
+      "Maximum 20 mg once a day",
+      "Over 65 years: 10 mg once a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Depression from 12 years, generalised anxiety from 7 years",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 mg once a day, up to 20 mg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Start and follow it with a child psychiatrist.",
+ "renal": [
+  "No change in mild or moderate disease. Take care when CrCl is under 20 mL/min."
+ ],
+ "hepatic": [
+  "10 mg once a day."
+ ],
+ "pregnancy": [
+  "Weigh the risk of untreated depression. Late use can cause breathing trouble and jitteriness in the newborn."
+ ],
+ "lactation": [
+  "It passes into milk. Watch the baby for sleepiness and poor feeding."
+ ],
+ "moa": "It blocks the serotonin transporter, so more serotonin stays in the synapse. It is the active half of citalopram.",
+ "adverse": {
+  "common": [
+   "Nausea, poor sleep or sleepiness, sweating and sexual problems may occur."
+  ],
+  "serious": [
+   "Low sodium can occur, mostly in older people and with diuretics.",
+   "Bleeding can occur.",
+   "QT prolongation can occur with higher doses.",
+   "Serotonin syndrome can occur with other serotonergic medicines."
+  ]
+ },
+ "interactions": [
+  "Never give it with an MAO inhibitor or within 14 days of one. Linezolid and IV methylene blue count as MAO inhibitors.",
+  "Pimozide must not be given with it.",
+  "Tramadol, triptans, fentanyl and lithium add to serotonin effects.",
+  "Aspirin, NSAIDs and anticoagulants add to bleeding.",
+  "Omeprazole and cimetidine raise its level."
+ ],
+ "contra": [
+  "Do not give it with an MAO inhibitor or pimozide.",
+  "Do not give it in allergy to citalopram."
+ ],
+ "cautions": [
+  "Low sodium matters after subarachnoid haemorrhage and pituitary surgery. Check it early.",
+  "Seizures are uncommon, but watch in epilepsy."
+ ],
+ "admin": [
+  "Give it once a day, with or without food.",
+  "Stop it slowly over weeks, never suddenly."
+ ],
+ "monitor": [
+  "Check sodium after 2 to 4 weeks in older patients.",
+  "Take an ECG if there is heart disease or another QT medicine."
+ ],
+ "boxed": [
+  "Antidepressants raise suicidal thoughts in people under 25. Watch closely in the first weeks and after a dose change."
+ ],
+ "refs": [
+  "r12_escitalopram"
+ ],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "summary": "Midodrine raises blood pressure for 2 to 3 hours after each tablet. In neuroscience it is used for falls in blood pressure on standing, as after spinal cord injury or in autonomic failure. It is also used, off-label, to help patients come off a vasopressor. The main danger is high blood pressure when lying flat, so the last dose is at least 4 hours before bed.",
+ "adult": [
+  {
+   "for": "Low blood pressure on standing",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 2.5 mg three times a day",
+      "Increase each week as needed",
+      "Usual full dose 10 mg three times a day, about every 4 hours while upright",
+      "Maximum 30 mg a day in most patients"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Weaning from an IV vasopressor (off-label)",
+   "routes": [
+    {
+     "route": "Oral or by tube",
+     "lines": [
+      "10 mg every 8 hours, adjusted to blood pressure",
+      "Trials disagree on whether it shortens the ICU stay"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Safety in children is not established.",
+ "renal": [
+  "Start with 2.5 mg a dose, because the active form is cleared by the kidney.",
+  "Do not use it in acute kidney disease. It is removed by dialysis."
+ ],
+ "hepatic": [
+  "There are few data. Use it with care."
+ ],
+ "pregnancy": [
+  "There are no good data. Use it only if clearly needed."
+ ],
+ "lactation": [
+  "It is not known whether it passes into milk."
+ ],
+ "moa": "The body changes it into desglymidodrine, which tightens arteries and veins through alpha-1 receptors. It does not cross into the brain and does not speed the heart.",
+ "adverse": {
+  "common": [
+   "Goose bumps and tingling or itching of the scalp are usual.",
+   "Trouble passing urine may occur."
+  ],
+  "serious": [
+   "Systolic pressure above 200 mmHg when lying flat was seen in 22% of patients on 10 mg.",
+   "A slow pulse can occur by reflex."
+  ]
+ },
+ "interactions": [
+  "Other vasoconstrictors, decongestants and ergots add to the rise in pressure.",
+  "Fludrocortisone adds to high pressure when lying flat.",
+  "Digoxin and beta-blockers add to a slow pulse.",
+  "Alpha-blockers, such as tamsulosin, oppose it."
+ ],
+ "contra": [
+  "Do not give it in severe heart disease, acute kidney disease or retention of urine.",
+  "Do not give it in phaeochromocytoma or thyrotoxicosis.",
+  "Do not give it if pressure is already high when lying flat."
+ ],
+ "cautions": [
+  "In cord injury above T6, a sudden high pressure may be autonomic dysreflexia. Look for a blocked catheter first."
+ ],
+ "admin": [
+  "Give it while the patient is up, such as morning, midday and late afternoon.",
+  "Do not give it within 4 hours of bedtime.",
+  "Raise the head of the bed at night."
+ ],
+ "monitor": [
+  "Measure blood pressure lying and standing.",
+  "Look for a full bladder."
+ ],
+ "boxed": [
+  "High blood pressure when lying flat. Continue it only if the patient feels clearly better."
+ ],
+ "refs": [
+  "r12_midodrine",
+  "r12_midodrine_uk"
+ ],
+ "check": [
+  "The dose for vasopressor weaning comes from practice and trials, and not from a label",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "paeds": []
+}

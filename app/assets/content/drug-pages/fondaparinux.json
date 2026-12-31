@@ -1,0 +1,102 @@
+{
+ "summary": "Fondaparinux prevents and treats clots with one injection a day. It is chosen most often when heparin has caused low platelets. Its long half-life and the lack of a true antidote make it a poor choice near brain or spine surgery. The kidney clears it, so it is not used below a clearance of 30 mL/min.",
+ "adult": [
+  {
+   "for": "Preventing deep vein thrombosis",
+   "routes": [
+    {
+     "route": "Under the skin",
+     "lines": [
+      "2.5 mg once a day",
+      "First dose no earlier than 6 to 8 hours after surgery, once bleeding has stopped",
+      "Usual course 5 to 9 days",
+      "Do not use for prevention under 50 kg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Treating deep vein thrombosis or pulmonary embolism",
+   "routes": [
+    {
+     "route": "Under the skin",
+     "lines": [
+      "Under 50 kg: 5 mg once a day",
+      "50 to 100 kg: 7.5 mg once a day",
+      "Over 100 kg: 10 mg once a day",
+      "Give for at least 5 days, until warfarin has the INR at 2 to 3"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Treating venous thrombosis, 10 kg and over",
+   "routes": [
+    {
+     "route": "Under the skin",
+     "lines": [
+      "0.1 mg/kg once a day, up to 7.5 mg a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Confirm the child's dose and age limits with a haematologist.",
+ "renal": [
+  "CrCl 30 to 50 mL/min: use it with care, because it builds up.",
+  "CrCl under 30 mL/min: do not use it."
+ ],
+ "hepatic": [
+  "No change in mild or moderate disease. Watch for bleeding in severe disease."
+ ],
+ "pregnancy": [
+  "Small amounts cross the placenta. It is used by specialists when heparin cannot be given."
+ ],
+ "lactation": [
+  "It is not known whether it passes into milk."
+ ],
+ "moa": "It binds antithrombin and makes it block factor Xa about 300 times faster. It does not act on thrombin, and it very rarely causes low platelets.",
+ "adverse": {
+  "common": [
+   "Bleeding is the main side effect.",
+   "Anaemia and bruising may occur."
+  ],
+  "serious": [
+   "Bleeding into the brain or around the spinal cord can occur.",
+   "Low platelets can occur, rarely."
+  ]
+ },
+ "interactions": [
+  "Antiplatelets, NSAIDs and other anticoagulants add to bleeding."
+ ],
+ "contra": [
+  "Do not give it with active major bleeding.",
+  "Do not give it when CrCl is under 30 mL/min.",
+  "Do not give it in bacterial endocarditis."
+ ],
+ "cautions": [
+  "Protamine does not reverse it. For severe bleeding, ask a haematologist early about factor concentrates.",
+  "After an intracranial bleed or craniotomy, most teams choose a shorter-acting heparin."
+ ],
+ "admin": [
+  "Inject it under the skin of the abdomen, and change the site each day.",
+  "Do not push the air bubble out of the prefilled syringe.",
+  "Do not inject it into muscle."
+ ],
+ "monitor": [
+  "Follow creatinine, haemoglobin and platelets.",
+  "Routine clotting tests do not measure it. Use an anti-Xa test made for fondaparinux."
+ ],
+ "boxed": [
+  "Bleeding around the spinal cord can follow spinal or epidural anaesthesia or lumbar puncture, with lasting paralysis."
+ ],
+ "refs": [
+  "r12_fondaparinux"
+ ],
+ "check": [
+  "Time to wait before a lumbar puncture or spinal anaesthesia: follow your regional anaesthesia guideline",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

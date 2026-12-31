@@ -1,0 +1,84 @@
+{
+ "summary": "Caffeine is offered in the first day of a headache after lumbar puncture, spinal anaesthesia or an accidental dural puncture, with simple painkillers. It eases the pain for a while but does not close the leak. A blood patch is the treatment when the headache is severe. Count all the coffee, tea and tablets when adding up the daily dose.",
+ "adult": [
+  {
+   "for": "Headache after dural puncture, first 24 hours",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Up to 300 mg a dose",
+      "No more than 900 mg in 24 hours",
+      "Breastfeeding: no more than 200 mg in 24 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "The same, when the patient cannot drink (off-label)",
+   "routes": [
+    {
+     "route": "IV, caffeine sodium benzoate",
+     "lines": [
+      "500 mg of the compound once, which holds 250 mg of caffeine",
+      "Usually in 1 litre of 0.9% saline over 1 hour",
+      "It can be repeated once after 4 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Caffeine citrate for apnoea of prematurity is a different product with its own dose. It is not covered here.",
+ "renal": [
+  "No change is described."
+ ],
+ "hepatic": [
+  "It lasts longer in liver disease. Use less."
+ ],
+ "pregnancy": [
+  "Keep the total from all sources under 200 mg a day."
+ ],
+ "lactation": [
+  "Keep the total under 200 mg a day, and watch the baby for poor sleep."
+ ],
+ "moa": "It blocks adenosine receptors. In the brain this narrows vessels that have widened to make up for lost CSF.",
+ "adverse": {
+  "common": [
+   "Poor sleep, tremor, palpitations and passing more urine may occur."
+  ],
+  "serious": [
+   "Seizures and fast heart rhythms can occur with high doses."
+  ]
+ },
+ "interactions": [
+  "Ciprofloxacin and fluvoxamine raise its level.",
+  "It adds to other stimulants and to theophylline.",
+  "It can lower lithium levels."
+ ],
+ "contra": [
+  "Avoid it with uncontrolled seizures or a serious fast heart rhythm."
+ ],
+ "cautions": [
+  "Take care in epilepsy and in high blood pressure of pregnancy.",
+  "A headache that is not worse on standing, a fever, a focal sign or a seizure needs imaging, for venous thrombosis among others."
+ ],
+ "admin": [
+  "A cup of coffee holds roughly 80 to 100 mg. Tablets are more exact.",
+  "Avoid evening doses."
+ ],
+ "monitor": [
+  "Ask about sleep and palpitations.",
+  "Review the headache each day, and offer a blood patch if the patient cannot function."
+ ],
+ "refs": [
+  "r12_pdph",
+  "r12_caffeine"
+ ],
+ "check": [
+  "The evidence for benefit is weak and short-lived",
+  "The IV form is hard to find in India",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "paeds": [],
+ "boxed": []
+}

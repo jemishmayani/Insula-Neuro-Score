@@ -1,0 +1,88 @@
+{
+ "summary": "Rufinamide is added to other medicines in Lennox-Gastaut syndrome. It works best on drop attacks. It must be taken with food. Unusually, it shortens the QT interval, so it is not given in familial short QT syndrome. Valproate raises its level, so start lower.",
+ "adult": [
+  {
+   "for": "Lennox-Gastaut syndrome, add-on",
+   "routes": [
+    {
+     "route": "Oral, with food",
+     "lines": [
+      "Start 400 to 800 mg a day in 2 divided doses",
+      "Increase by 400 to 800 mg every other day",
+      "Maximum 3200 mg a day",
+      "On valproate: start below 400 mg a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Lennox-Gastaut syndrome, 1 year and older, add-on",
+   "routes": [
+    {
+     "route": "Oral, with food",
+     "lines": [
+      "Start 10 mg/kg a day in 2 divided doses",
+      "Increase by 10 mg/kg a day every other day",
+      "Target 45 mg/kg a day in 2 divided doses, up to 3200 mg a day",
+      "On valproate: start below 10 mg/kg a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "No change is needed. Dialysis removes about 30%, so the dose may need to be raised on those days."
+ ],
+ "hepatic": [
+  "Use it with care in mild or moderate disease.",
+  "It is not advised in severe disease."
+ ],
+ "pregnancy": [
+  "Data are few. Discuss it before pregnancy, and give folic acid."
+ ],
+ "lactation": [
+  "It probably passes into milk."
+ ],
+ "moa": "It keeps sodium channels in their inactive state for longer, which limits repeated firing.",
+ "adverse": {
+  "common": [
+   "Sleepiness, headache, dizziness, tiredness and nausea occur in 10% or more."
+  ],
+  "serious": [
+   "The QT interval shortens.",
+   "A severe allergic reaction with rash, fever and organ damage can occur.",
+   "Suicidal thoughts can occur, as with all antiseizure medicines."
+  ]
+ },
+ "interactions": [
+  "Valproate raises its level by up to 70%, most in children.",
+  "Phenytoin, carbamazepine, phenobarbital and primidone lower its level.",
+  "It weakens hormonal contraceptives.",
+  "It can raise phenytoin levels."
+ ],
+ "contra": [
+  "Do not give it in familial short QT syndrome."
+ ],
+ "cautions": [
+  "Take care with other medicines that shorten the QT interval, such as digoxin.",
+  "Never stop it suddenly."
+ ],
+ "admin": [
+  "Always give it with food.",
+  "Tablets can be halved or crushed. Shake the suspension (40 mg/mL)."
+ ],
+ "monitor": [
+  "Follow seizures, sleepiness and rash.",
+  "Take an ECG before starting if there is a family history of sudden death."
+ ],
+ "refs": [
+  "r12_rufinamide"
+ ],
+ "boxed": [],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "paeds_note": ""
+}

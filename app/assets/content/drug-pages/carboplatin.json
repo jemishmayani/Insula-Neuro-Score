@@ -1,0 +1,93 @@
+{
+ "summary": "Carboplatin is used with vincristine for low-grade glioma in children, and for recurrent glioma, medulloblastoma and germ cell tumours. The dose is set from kidney function with the Calvert formula, and not only from body size. Low platelets about 3 weeks later limit the dose. It harms hearing and kidneys less than cisplatin.",
+ "adult": [
+  {
+   "for": "Recurrent glioma, with vincristine (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "AUC 5 or 6 on day 1, every 28 days",
+      "Dose in mg = target AUC x (GFR + 25)",
+      "Cap the GFR at 125 mL/min: AUC 5 gives at most 750 mg, AUC 6 at most 900 mg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Low-grade glioma, with vincristine (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "175 mg/m2 once a week for 4 weeks, repeated in 6-week cycles",
+      "Follow the trial protocol for rests and for the number of cycles"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Give it only in a children's cancer protocol.",
+ "renal": [
+  "The Calvert formula already allows for kidney function.",
+  "If dosed by body size: CrCl 41 to 59 mL/min, 250 mg/m2; 16 to 40 mL/min, 200 mg/m2.",
+  "Under 15 mL/min there are no safe data."
+ ],
+ "hepatic": [
+  "No change is described."
+ ],
+ "pregnancy": [
+  "It can harm the fetus. Use effective contraception."
+ ],
+ "lactation": [
+  "Do not breastfeed during treatment."
+ ],
+ "moa": "It forms platinum links within and between strands of DNA, which stops the cell from copying it.",
+ "adverse": {
+  "common": [
+   "Low platelets, white cells and red cells are expected.",
+   "Nausea and vomiting are common.",
+   "Potassium, magnesium and sodium can fall."
+  ],
+  "serious": [
+   "Allergy, even anaphylaxis, becomes more likely after several courses.",
+   "Bleeding or infection can follow low counts.",
+   "Hearing loss can occur, more in children."
+  ]
+ },
+ "interactions": [
+  "Aminoglycosides and loop diuretics add to harm to the ears and kidneys.",
+  "Phenytoin levels can fall during chemotherapy.",
+  "Avoid live vaccines."
+ ],
+ "contra": [
+  "Do not give it after a severe allergy to platinum.",
+  "Do not give it with severe bone marrow depression or serious bleeding."
+ ],
+ "cautions": [
+  "A creatinine that is falsely low, as in wasted patients, gives a dose that is too high."
+ ],
+ "admin": [
+  "Infuse it over at least 15 minutes, usually 30 to 60.",
+  "Dilute it in 5% glucose or 0.9% saline to 0.5 to 4 mg/mL.",
+  "Do not use needles or sets with aluminium parts.",
+  "Handle it as a cytotoxic."
+ ],
+ "monitor": [
+  "Check blood counts each week.",
+  "Check creatinine, electrolytes and magnesium before each dose, and hearing in children."
+ ],
+ "boxed": [
+  "Bone marrow suppression with bleeding or infection. Vomiting. Anaphylaxis within minutes of the dose."
+ ],
+ "refs": [
+  "r12_carboplatin",
+  "r12_carboplatin_cco",
+  "r12_carboplatin_aep"
+ ],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

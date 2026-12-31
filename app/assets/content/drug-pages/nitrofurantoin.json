@@ -1,0 +1,106 @@
+{
+ "summary": "Nitrofurantoin treats infection of the bladder only, by mouth. It is useful in catheterised and spinal injury patients, because many resistant E. coli are still sensitive. It does not treat kidney infection or sepsis. It can cause neuropathy, so avoid it when the kidneys are weak or a neuropathy is already present.",
+ "adult": [
+  {
+   "for": "Bladder infection",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Modified-release capsule: 100 mg twice a day for 5 to 7 days",
+      "Ordinary capsule: 50 to 100 mg four times a day for 7 days"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Preventing repeated infection",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "50 to 100 mg at night"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Bladder infection, over 1 month",
+   "routes": [
+    {
+     "route": "Oral, ordinary form",
+     "lines": [
+      "5 to 7 mg/kg a day in 4 divided doses, up to 400 mg a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Prevention, over 1 month",
+   "routes": [
+    {
+     "route": "Oral, ordinary form",
+     "lines": [
+      "1 to 2 mg/kg a day in 1 or 2 doses, up to 100 mg a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Do not give it under 1 month of age.",
+ "renal": [
+  "The label says not to use it when CrCl is under 60 mL/min.",
+  "Many guidelines allow a short course down to 30 to 45 mL/min."
+ ],
+ "hepatic": [
+  "Do not give it after jaundice from an earlier course."
+ ],
+ "pregnancy": [
+  "Do not give it from 38 weeks or in labour, because the baby's red cells can break down."
+ ],
+ "lactation": [
+  "Small amounts pass into milk. Avoid it with a baby under 1 month or with G6PD deficiency."
+ ],
+ "moa": "Bacteria change it into reactive forms that damage their own DNA, ribosomes and enzymes. Several targets are hit at once, so resistance is uncommon.",
+ "adverse": {
+  "common": [
+   "Nausea and loss of appetite are common.",
+   "The urine turns brown."
+  ],
+  "serious": [
+   "Fever, cough and breathlessness can start within days. Long use can scar the lungs.",
+   "Neuropathy can be severe and lasting.",
+   "Hepatitis can occur.",
+   "Red cell breakdown can occur in G6PD deficiency."
+  ]
+ },
+ "interactions": [
+  "Magnesium trisilicate antacids reduce its absorption.",
+  "Probenecid raises its blood level and lowers its urine level."
+ ],
+ "contra": [
+  "Do not give it with little or no urine output.",
+  "Do not give it in G6PD deficiency.",
+  "Do not give it under 1 month of age or at the end of pregnancy."
+ ],
+ "cautions": [
+  "Proteus, Pseudomonas and Serratia are resistant.",
+  "Bacteria in the urine of a catheterised patient without symptoms do not need treatment."
+ ],
+ "admin": [
+  "Give it with food, which improves absorption and reduces nausea."
+ ],
+ "monitor": [
+  "On long courses, ask about breathlessness and tingling, and check liver tests and creatinine."
+ ],
+ "refs": [
+  "r12_nitrofurantoin",
+  "r12_nitrofurantoin_nz"
+ ],
+ "boxed": [],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

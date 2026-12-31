@@ -1,0 +1,97 @@
+{
+ "summary": "Procarbazine is the P in PCV, given with lomustine and vincristine for oligodendroglioma and some other gliomas. It enters the brain well. It is also a weak MAO inhibitor, so some foods, alcohol and many medicines are unsafe with it. Low blood counts and a rash are the common reasons to change the dose.",
+ "adult": [
+  {
+   "for": "Glioma, as part of PCV (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "60 mg/m2 once a day on days 8 to 21 of each 6-week cycle",
+      "Round to the nearest 50 mg capsule"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Hodgkin lymphoma, in combination",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "100 mg/m2 once a day for 14 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Hodgkin lymphoma, in combination",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "100 mg/m2 once a day for 14 days"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Give it only in a children's cancer protocol.",
+ "renal": [
+  "Use it with care. Toxicity is greater in kidney disease."
+ ],
+ "hepatic": [
+  "Use it with care. Toxicity is greater in liver disease."
+ ],
+ "pregnancy": [
+  "It can harm the fetus. Use effective contraception."
+ ],
+ "lactation": [
+  "Do not breastfeed during treatment."
+ ],
+ "moa": "Its products add methyl groups to DNA and break it. Like temozolomide, it works better when the tumour has lost MGMT.",
+ "adverse": {
+  "common": [
+   "Nausea, vomiting and tiredness are common.",
+   "Low white cells and platelets come 2 to 8 weeks after the start."
+  ],
+  "serious": [
+   "A rash with fever or lung inflammation can occur. Stop it.",
+   "Confusion, neuropathy and seizures can occur.",
+   "Infertility and second cancers can follow."
+  ]
+ },
+ "interactions": [
+  "Avoid alcohol. It can cause flushing, vomiting and headache.",
+  "Avoid foods rich in tyramine, such as aged cheese, yeast extract and fermented soy.",
+  "Do not give it with SSRIs, tricyclics, pethidine, tramadol, linezolid or decongestants.",
+  "Enzyme-inducing antiseizure medicines may make allergy more likely."
+ ],
+ "contra": [
+  "Do not give it in allergy to procarbazine.",
+  "Do not give it with a poor bone marrow reserve."
+ ],
+ "cautions": [
+  "Take care in G6PD deficiency.",
+  "Tell the anaesthetist before any operation, because of the MAO effect."
+ ],
+ "admin": [
+  "Give it at night with an antiemetic.",
+  "Write the start and stop dates on the prescription.",
+  "Handle it as a cytotoxic."
+ ],
+ "monitor": [
+  "Check blood counts each week, and liver and kidney tests before each cycle."
+ ],
+ "refs": [
+  "r12_procarbazine",
+  "r12_procarbazine_cco"
+ ],
+ "check": [
+  "Days 8 to 21 is the usual PCV timing. Confirm it against your protocol",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "boxed": []
+}

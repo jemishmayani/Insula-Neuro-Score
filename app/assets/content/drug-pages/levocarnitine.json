@@ -1,0 +1,116 @@
+{
+ "summary": "Levocarnitine carries fatty acids into mitochondria. Valproate uses it up, which can raise ammonia and cause drowsiness or coma. It is given for valproate poisoning or for valproate encephalopathy with high ammonia, along with stopping valproate. The evidence is limited, so speak to a poisons centre. Severe poisoning may need dialysis.",
+ "adult": [
+  {
+   "for": "Valproate poisoning or encephalopathy with high ammonia (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Loading dose 100 mg/kg, up to 6 g",
+      "Then 50 mg/kg every 8 hours, up to 3 g a dose",
+      "Another regimen: 15 mg/kg every 4 hours after the same loading dose",
+      "Continue until ammonia falls and the patient wakes"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Carnitine deficiency",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 mg/kg a day, divided every 4 to 6 hours in a crisis"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "On dialysis",
+   "routes": [
+    {
+     "route": "IV, after each session",
+     "lines": [
+      "10 to 20 mg/kg dry weight"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Valproate poisoning or encephalopathy with high ammonia (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "Loading dose 100 mg/kg, up to 6 g",
+      "Then 15 mg/kg every 4 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Carnitine deficiency",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 mg/kg a day, divided every 4 to 6 hours in a crisis"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Children under 2 years on several antiseizure medicines are at the highest risk of valproate toxicity.",
+ "renal": [
+  "Give the dialysis dose after each session.",
+  "Long use of high oral doses is not advised in kidney failure."
+ ],
+ "hepatic": [
+  "No change is described."
+ ],
+ "pregnancy": [
+  "Animal studies showed no harm. Do not delay it in poisoning."
+ ],
+ "lactation": [
+  "It is a normal part of milk."
+ ],
+ "moa": "It carries long-chain fatty acids across the inner mitochondrial membrane and helps to clear toxic valproate products. This lets the urea cycle remove ammonia again.",
+ "adverse": {
+  "common": [
+   "Nausea, vomiting and diarrhoea may occur.",
+   "A fishy body smell may occur."
+  ],
+  "serious": [
+   "More seizures have been reported in people with epilepsy.",
+   "Allergy can occur, rarely."
+  ]
+ },
+ "interactions": [
+  "It may raise the INR with warfarin."
+ ],
+ "contra": [
+  "None is listed in the US label. Do not give it after an earlier allergic reaction."
+ ],
+ "cautions": [
+  "High ammonia without symptoms on valproate does not always need treatment. Treat the patient and not the number."
+ ],
+ "admin": [
+  "Give it undiluted over 2 to 3 minutes, or in 0.9% saline over 10 to 30 minutes.",
+  "The 1 g vial holds 5 mL (200 mg/mL)."
+ ],
+ "monitor": [
+  "Follow ammonia, valproate level, liver tests, lactate, glucose and alertness."
+ ],
+ "refs": [
+  "r12_levocarnitine",
+  "r12_carnitine_vpa"
+ ],
+ "check": [
+  "Regimens differ between poisons centres. Agree the dose with one",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "boxed": []
+}

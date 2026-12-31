@@ -1,0 +1,80 @@
+{
+ "summary": "Melatonin helps to set the body clock. It is used for poor sleep in older people, for acting out dreams (REM sleep behaviour disorder), and for sleep trouble in children with autism or cerebral palsy. It is safer than a benzodiazepine in hospital. Trials do not show clearly that it prevents delirium.",
+ "adult": [
+  {
+   "for": "Poor sleep, 55 years and older",
+   "routes": [
+    {
+     "route": "Oral, prolonged-release",
+     "lines": [
+      "2 mg once a day, 1 to 2 hours before bed and after food",
+      "For up to 13 weeks"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "REM sleep behaviour disorder (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 3 mg at night",
+      "Increase by 3 mg steps, up to 15 mg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "It is widely used in children with autism or cerebral palsy, with products and doses that differ. Follow a paediatric formulary.",
+ "renal": [
+  "It has not been studied. Use it with care."
+ ],
+ "hepatic": [
+  "It is not advised in liver disease, because the level rises."
+ ],
+ "pregnancy": [
+  "It is not advised, for lack of data."
+ ],
+ "lactation": [
+  "It is not advised, for lack of data."
+ ],
+ "moa": "It acts on MT1 and MT2 receptors in the body clock of the hypothalamus, and signals that it is night.",
+ "adverse": {
+  "common": [
+   "Headache, sleepiness and vivid dreams may occur."
+  ],
+  "serious": [
+   "Serious effects are rare."
+  ]
+ },
+ "interactions": [
+  "Fluvoxamine raises its level greatly. Do not combine them.",
+  "Oestrogens and quinolones raise its level.",
+  "Carbamazepine, rifampicin and smoking lower it.",
+  "Alcohol, benzodiazepines and zolpidem add to drowsiness."
+ ],
+ "contra": [
+  "Do not give it in allergy to melatonin."
+ ],
+ "cautions": [
+  "Many products are sold as supplements, and the true content varies.",
+  "Reports in epilepsy conflict. Watch seizure control."
+ ],
+ "admin": [
+  "Swallow the prolonged-release tablet whole.",
+  "Give it at the same time each night, with the lights low and screens off."
+ ],
+ "monitor": [
+  "Review the need after 3 weeks."
+ ],
+ "refs": [
+  "r12_melatonin"
+ ],
+ "check": [
+  "The dose for REM sleep behaviour disorder comes from practice and small trials",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "paeds": [],
+ "boxed": []
+}

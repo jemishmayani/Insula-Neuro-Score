@@ -991,6 +991,35 @@
   "r11_idsa_amr": "Tamma PD, Heil EL, Justo JA, et al. Infectious Diseases Society of America 2024 guidance on the treatment of antimicrobial-resistant Gram-negative infections. Clin Infect Dis. 2024.",
   "r11_sulbactam": "Sulbactam for carbapenem-resistant Acinetobacter baumannii infections: a literature review. JAC Antimicrob Resist. 2025;7(2):dlaf055.",
   "r11_crab_csf": "Ampicillin-sulbactam for treatment of carbapenem-resistant Acinetobacter baumannii meningitis. Cureus. 2025. doi:10.7759/cureus.97017 (single case).",
+  "r12_midodrine": "Midodrine hydrochloride tablets, US prescribing information (DailyMed setid 1c2e8707-550f-430f-87f3-4bb3d55f4aba, updated January 2026).",
+  "r12_midodrine_uk": "Midodrine 2.5 mg tablets, UK summary of product characteristics (emc 101003), updated June 2025.",
+  "r12_amlodipine": "Norvasc (amlodipine besylate) tablets, US prescribing information, Pfizer.",
+  "r12_telmisartan": "Telmisartan tablets, US prescribing information (DailyMed setid 56a72ddf-c2a2-45ce-91b1-1fcfbff52c10, updated November 2026).",
+  "r12_fondaparinux": "Arixtra (fondaparinux sodium) injection, US prescribing information, updated January 2025.",
+  "r12_levocarnitine": "Levocarnitine injection, US prescribing information (DailyMed setid cc4da2c3-f939-444d-9b5b-a57b6051c190, updated June 2023).",
+  "r12_carnitine_vpa": "Levocarnitine antidote pages: Queensland Poisons Information Centre (July 2023) and CIUSSS de la Capitale-Nationale, Quebec.",
+  "r12_procarbazine": "Matulane (procarbazine hydrochloride) capsules, US prescribing information, updated October 2026.",
+  "r12_procarbazine_cco": "Procarbazine drug monograph (PCV regimen dose), Cancer Care Ontario Drug Formulary.",
+  "r12_moxifloxacin": "Moxifloxacin tablets, US prescribing information (DailyMed setid 5c2a9116-d6e4-429e-88bb-bb6bfedac2f0, updated October 2026).",
+  "r12_moxifloxacin_uk": "Moxifloxacin 400 mg tablets, UK summary of product characteristics (emc 6771).",
+  "r12_nitrofurantoin": "Macrobid and Macrodantin (nitrofurantoin) capsules, US prescribing information.",
+  "r12_nitrofurantoin_nz": "Macrobid capsules data sheet, Medsafe New Zealand.",
+  "r12_pdph": "Uppal V, Russell R, Sondekoppam R, et al. Evidence-based clinical practice guidelines on postdural puncture headache: a consensus report from a multisociety international working group. Reg Anesth Pain Med. 2024;49(7):471-501.",
+  "r12_caffeine": "Caffeine and sodium benzoate injection, epocrates dosing record (125 mg caffeine base in each 250 mg of the compound).",
+  "r12_neoral": "Neoral (cyclosporine) capsules and oral solution, US prescribing information, Novartis.",
+  "r12_escitalopram": "Escitalopram tablets, US prescribing information (DailyMed setid 155e973a-f4ff-4e5a-b937-09f1e106fe39, updated May 2026).",
+  "r12_sertraline": "Sertraline tablets, US prescribing information (DailyMed setid 205ecf52-8138-44a7-ad9a-b3aa7f4fa11a, updated December 2026).",
+  "r12_mirtazapine": "Mirtazapine tablets, US prescribing information (DailyMed setid beaa0678-e4b9-4241-8b08-e69e2e49530f, revised November 2025).",
+  "r12_risperidone": "Risperidone tablets, US prescribing information (DailyMed setid 43aa2a4f-1123-4f86-800b-9218882f7bcd, updated March 2026).",
+  "r12_rufinamide": "Banzel (rufinamide) tablets and oral suspension, US prescribing information, Eisai.",
+  "r12_carboplatin": "Carboplatin injection, US prescribing information.",
+  "r12_carboplatin_cco": "Carboplatin with vincristine for glioma (CRBPVNCR regimen), Cancer Care Ontario.",
+  "r12_carboplatin_aep": "Carboplatino, Pediamecum, Asociacion Espanola de Pediatria (paediatric glioma schedule).",
+  "r12_siponimod": "Mayzent (siponimod) tablets, US prescribing information, Novartis, 2026.",
+  "r12_siponimod_eu": "Mayzent (siponimod) film-coated tablets, EU summary of product characteristics (European Medicines Agency).",
+  "r12_tamsulosin": "Tamsulosin hydrochloride capsules, US prescribing information (DailyMed setid 8150a710-aee5-4841-ae1b-7d2e61281a8f, updated July 2025).",
+  "r12_metformin": "Glucophage (metformin hydrochloride) tablets, US prescribing information (DailyMed setid 4a0166c7-7097-4e4a-9036-6c9a60d08fc6).",
+  "r12_melatonin": "Circadin (melatonin) 2 mg prolonged-release tablets, EU summary of product characteristics, updated July 2025.",
   "d01_mannitol_dm": "Mannitol injection (Osmitrol) prescribing information. DailyMed, US National Library of Medicine; label revised 2023.",
   "d01_dexa_dm": "Dexamethasone sodium phosphate injection prescribing information, Fresenius Kabi USA, revised Oct 2024 (DailyMed setid 4fedef4f-ec96-4f36-b2f0-01e243e3b89e).",
   "d01_solumedrol_pi": "Solu-Medrol (methylprednisolone sodium succinate for injection) prescribing information, Pfizer (pfizermedical.com), accessed Dec 2026.",
@@ -1124,7 +1153,8 @@
     "cenobamate",
     "primidone",
     "eslicarbazepine",
-    "cannabidiol"
+    "cannabidiol",
+    "rufinamide"
    ]
   },
   {
@@ -1215,7 +1245,9 @@
     "phentolamine",
     "digoxin",
     "diltiazem",
-    "nifedipine"
+    "nifedipine",
+    "amlodipine",
+    "telmisartan"
    ]
   },
   {
@@ -1354,7 +1386,8 @@
     "dobutamine",
     "milrinone",
     "ephedrine",
-    "levosimendan"
+    "levosimendan",
+    "midodrine"
    ]
   },
   {
@@ -1373,7 +1406,8 @@
     "indometacin",
     "rimegepant",
     "dihydroergotamine",
-    "zolmitriptan"
+    "zolmitriptan",
+    "caffeine"
    ]
   },
   {
@@ -1388,7 +1422,8 @@
     "dabigatran",
     "argatroban",
     "edoxaban",
-    "bivalirudin"
+    "bivalirudin",
+    "fondaparinux"
    ]
   },
   {
@@ -1436,7 +1471,8 @@
     "tacrolimus",
     "amifampridine",
     "satralizumab",
-    "tocilizumab"
+    "tocilizumab",
+    "ciclosporin"
    ]
   },
   {
@@ -1452,7 +1488,8 @@
     "ocrelizumab",
     "cladribine",
     "ofatumumab",
-    "fampridine"
+    "fampridine",
+    "siponimod"
    ]
   },
   {
@@ -1512,7 +1549,8 @@
     "cyproheptadine",
     "methylene-blue",
     "leucovorin",
-    "acetylcysteine"
+    "acetylcysteine",
+    "levocarnitine"
    ]
   },
   {
@@ -1527,7 +1565,9 @@
     "lomustine",
     "vorasidenib",
     "vincristine",
-    "everolimus"
+    "everolimus",
+    "procarbazine",
+    "carboplatin"
    ]
   },
   {
@@ -1543,7 +1583,8 @@
    "id": "wakefulness",
    "title": "Sleep and wakefulness",
    "drugs": [
-    "modafinil"
+    "modafinil",
+    "melatonin"
    ]
   },
   {
@@ -1553,7 +1594,11 @@
     "lithium",
     "clozapine",
     "fluoxetine",
-    "olanzapine"
+    "olanzapine",
+    "escitalopram",
+    "sertraline",
+    "mirtazapine",
+    "risperidone"
    ]
   },
   {
@@ -1561,6 +1606,13 @@
    "title": "Bronchodilators",
    "drugs": [
     "salbutamol"
+   ]
+  },
+  {
+   "id": "diabetes",
+   "title": "Diabetes medicines",
+   "drugs": [
+    "metformin"
    ]
   },
   {
@@ -1649,7 +1701,8 @@
    "title": "Fluoroquinolones",
    "drugs": [
     "ciprofloxacin",
-    "levofloxacin"
+    "levofloxacin",
+    "moxifloxacin"
    ]
   },
   {
@@ -1662,7 +1715,8 @@
     "fosfomycin",
     "sulfadiazine",
     "rifaximin",
-    "fidaxomicin"
+    "fidaxomicin",
+    "nitrofurantoin"
    ]
   },
   {
@@ -1755,10 +1809,11 @@
   },
   {
    "id": "bladder",
-   "title": "Bladder medicines (antimuscarinics)",
+   "title": "Bladder medicines",
    "drugs": [
     "oxybutynin",
-    "solifenacin"
+    "solifenacin",
+    "tamsulosin"
    ]
   },
   {
@@ -8267,6 +8322,7 @@
     "levetiracetam",
     "oxcarbazepine",
     "prednisolone",
+    "rufinamide",
     "valproate",
     "vigabatrin",
     "zonisamide"
@@ -12701,6 +12757,7 @@
     "p7_pdph2024"
    ],
    "drugs": [
+    "caffeine",
     "paracetamol"
    ],
    "scores": [],
@@ -13559,6 +13616,7 @@
    ],
    "drugs": [
     "azathioprine",
+    "ciclosporin",
     "eculizumab",
     "efgartigimod",
     "ivig",
@@ -13953,11 +14011,13 @@
    "drugs": [
     "aminolevulinic-acid",
     "bevacizumab",
+    "carboplatin",
     "co-trimoxazole",
     "dexamethasone",
     "leucovorin",
     "lomustine",
     "methotrexate",
+    "procarbazine",
     "temozolomide",
     "vincristine",
     "vorasidenib"
@@ -19927,6 +19987,7 @@
     "hydralazine",
     "lidocaine",
     "methylprednisolone",
+    "midodrine",
     "nifedipine",
     "noradrenaline"
    ],
@@ -22343,6 +22404,7 @@
     "p4_nascet"
    ],
    "drugs": [
+    "amlodipine",
     "apixaban",
     "aspirin",
     "atorvastatin",
@@ -22351,8 +22413,10 @@
     "dabigatran",
     "dipyridamole",
     "edoxaban",
+    "metformin",
     "rivaroxaban",
     "rosuvastatin",
+    "telmisartan",
     "ticagrelor",
     "warfarin"
    ],
@@ -22682,6 +22746,7 @@
     "dexamethasone",
     "ethambutol",
     "isoniazid",
+    "moxifloxacin",
     "prednisolone",
     "pyrazinamide",
     "pyridoxine",
@@ -24031,6 +24096,7 @@
    ],
    "drugs": [
     "enoxaparin",
+    "fondaparinux",
     "heparin"
    ],
    "scores": [],
@@ -26355,6 +26421,99 @@
    "family": "neuropathic",
    "terms": [
     "amitriptyline"
+   ]
+  },
+  {
+   "id": "amlodipine",
+   "name": "Amlodipine",
+   "class": "Dihydropyridine calcium-channel blocker (long-acting)",
+   "topics": [
+    "stroke-secondary"
+   ],
+   "pd": [
+    "It blocks calcium entry into the smooth muscle of arteries, which relaxes them and lowers blood pressure. It has little effect on the heart rate or on conduction."
+   ],
+   "pk": [
+    [
+     "Peak",
+     "6 to 12 h"
+    ],
+    [
+     "Half-life",
+     "30 to 50 h; longer in older people and liver disease"
+    ],
+    [
+     "Protein binding",
+     "About 93%"
+    ],
+    [
+     "Metabolism",
+     "Liver, by CYP3A4"
+    ],
+    [
+     "Excretion",
+     "Urine, mostly as inactive products"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "High blood pressure",
+       "note": null
+      },
+      {
+       "text": "Stable and vasospastic angina",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Blood pressure control after stroke",
+       "note": "long term"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "High blood pressure, angina",
+     "Start 5 mg once a day; Small, frail or older patients, or liver disease: start 2.5 mg once a day; Wait 7 to 14 days between increases; Maximum 10 mg once a day"
+    ]
+   ],
+   "contra": [
+    "Do not give it in allergy to amlodipine."
+   ],
+   "interactions": [
+    "Simvastatin: do not exceed 20 mg a day.",
+    "Strong CYP3A4 inhibitors, such as clarithromycin and itraconazole, raise its level.",
+    "Carbamazepine, phenytoin, phenobarbital and rifampicin may lower its level.",
+    "It can raise ciclosporin and tacrolimus levels."
+   ],
+   "adverse": [
+    "Ankle swelling occurs, more often at higher doses.",
+    "Flushing, headache, palpitations and tiredness may occur.",
+    "Low blood pressure can occur, mainly in severe aortic stenosis.",
+    "Angina can worsen when it is started or increased, rarely."
+   ],
+   "monitor": [
+    "Follow blood pressure after 1 to 2 weeks and look for ankle swelling."
+   ],
+   "special": [
+    "Take care in severe aortic stenosis.",
+    "It cannot be adjusted quickly in unstable patients. Use a short-acting IV medicine instead."
+   ],
+   "refs": [
+    "r12_amlodipine"
+   ],
+   "alerts": [],
+   "family": "vascular",
+   "terms": [
+    "amlodipine"
    ]
   },
   {
@@ -30092,6 +30251,86 @@
    ]
   },
   {
+   "id": "caffeine",
+   "name": "Caffeine",
+   "class": "Methylxanthine; adenosine receptor blocker",
+   "topics": [
+    "low-pressure-headache"
+   ],
+   "pd": [
+    "It blocks adenosine receptors. In the brain this narrows vessels that have widened to make up for lost CSF."
+   ],
+   "pk": [
+    [
+     "Absorption",
+     "Nearly complete; peak 30 to 60 min"
+    ],
+    [
+     "Half-life",
+     "About 5 h in adults; much longer in newborns and late pregnancy"
+    ],
+    [
+     "Metabolism",
+     "Liver, by CYP1A2"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Headache after dural puncture",
+       "note": "first 24 hours, with painkillers"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Headache after dural puncture, first 24 hours",
+     "Up to 300 mg a dose; No more than 900 mg in 24 hours; Breastfeeding: no more than 200 mg in 24 hours"
+    ],
+    [
+     "The same, when the patient cannot drink (off-label)",
+     "500 mg of the compound once, which holds 250 mg of caffeine; Usually in 1 litre of 0.9% saline over 1 hour; It can be repeated once after 4 hours"
+    ]
+   ],
+   "contra": [
+    "Avoid it with uncontrolled seizures or a serious fast heart rhythm."
+   ],
+   "interactions": [
+    "Ciprofloxacin and fluvoxamine raise its level.",
+    "It adds to other stimulants and to theophylline.",
+    "It can lower lithium levels."
+   ],
+   "adverse": [
+    "Poor sleep, tremor, palpitations and passing more urine may occur.",
+    "Seizures and fast heart rhythms can occur with high doses."
+   ],
+   "monitor": [
+    "Ask about sleep and palpitations.",
+    "Review the headache each day, and offer a blood patch if the patient cannot function."
+   ],
+   "special": [
+    "Take care in epilepsy and in high blood pressure of pregnancy.",
+    "A headache that is not worse on standing, a fever, a focal sign or a seizure needs imaging, for venous thrombosis among others."
+   ],
+   "refs": [
+    "r12_pdph",
+    "r12_caffeine"
+   ],
+   "alerts": [
+    {
+     "type": "dose_unit",
+     "text": "Caffeine sodium benzoate 500 mg holds only 250 mg of caffeine. It is not the same as caffeine citrate."
+    }
+   ],
+   "family": "migraine",
+   "terms": [
+    "caffeine"
+   ]
+  },
+  {
    "id": "calcitonin",
    "name": "Calcitonin (salmon)",
    "class": "Calcium-lowering hormone",
@@ -31330,6 +31569,128 @@
     "Tegretol",
     "Mazetol",
     "CBZ"
+   ]
+  },
+  {
+   "id": "carboplatin",
+   "name": "Carboplatin",
+   "class": "Platinum chemotherapy",
+   "topics": [
+    "neuro-oncology"
+   ],
+   "pd": [
+    "It forms platinum links within and between strands of DNA, which stops the cell from copying it."
+   ],
+   "pk": [
+    [
+     "Protein binding",
+     "Low at first; platinum then binds slowly"
+    ],
+    [
+     "Half-life",
+     "2.6 to 5.9 h when kidneys are normal"
+    ],
+    [
+     "Excretion",
+     "About 65% in urine within 12 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Low-grade glioma in children",
+       "note": "with vincristine, off-label"
+      },
+      {
+       "text": "Recurrent glioma, medulloblastoma, germ cell tumour",
+       "note": "off-label"
+      }
+     ]
+    },
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Ovarian cancer",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Recurrent glioma, with vincristine (off-label)",
+     "AUC 5 or 6 on day 1, every 28 days; Dose in mg = target AUC x (GFR + 25); Cap the GFR at 125 mL/min: AUC 5 gives at most 750 mg, AUC 6 at most 900 mg"
+    ]
+   ],
+   "contra": [
+    "Do not give it after a severe allergy to platinum.",
+    "Do not give it with severe bone marrow depression or serious bleeding."
+   ],
+   "interactions": [
+    "Aminoglycosides and loop diuretics add to harm to the ears and kidneys.",
+    "Phenytoin levels can fall during chemotherapy.",
+    "Avoid live vaccines."
+   ],
+   "adverse": [
+    "Low platelets, white cells and red cells are expected.",
+    "Nausea and vomiting are common.",
+    "Potassium, magnesium and sodium can fall.",
+    "Allergy, even anaphylaxis, becomes more likely after several courses.",
+    "Bleeding or infection can follow low counts.",
+    "Hearing loss can occur, more in children."
+   ],
+   "monitor": [
+    "Check blood counts each week.",
+    "Check creatinine, electrolytes and magnesium before each dose, and hearing in children."
+   ],
+   "special": [
+    "A creatinine that is falsely low, as in wasted patients, gives a dose that is too high."
+   ],
+   "refs": [
+    "r12_carboplatin",
+    "r12_carboplatin_cco",
+    "r12_carboplatin_aep"
+   ],
+   "strengths": [
+    {
+     "t": "Vial 150 mg/15 mL",
+     "a": 150,
+     "u": "mg",
+     "v": 15,
+     "f": "!"
+    },
+    {
+     "t": "Vial 450 mg/45 mL",
+     "a": 450,
+     "u": "mg",
+     "v": 45,
+     "f": "!"
+    }
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Chemotherapy is an ISMP high-alert class. Prescribe, prepare and give it only with trained staff and an independent double check."
+    },
+    {
+     "type": "lasa",
+     "text": "CARBOplatin can be confused with CISplatin (ISMP). Their doses are very different."
+    },
+    {
+     "type": "boxed",
+     "text": "Bone marrow suppression, vomiting and anaphylaxis."
+    },
+    {
+     "type": "pregnancy",
+     "text": "It can harm the fetus. Use effective contraception."
+    }
+   ],
+   "family": "neuro_onc",
+   "terms": [
+    "carboplatin"
    ]
   },
   {
@@ -32873,6 +33234,130 @@
    "terms": [
     "cholecalciferol",
     "vitamin d3"
+   ]
+  },
+  {
+   "id": "ciclosporin",
+   "name": "Ciclosporin",
+   "class": "Calcineurin inhibitor",
+   "topics": [
+    "mg-management"
+   ],
+   "pd": [
+    "It binds cyclophilin and blocks calcineurin. T cells then cannot make interleukin-2, and the immune response falls."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "10 to 90%; steadier with the modified form"
+    ],
+    [
+     "Half-life",
+     "About 8 h (5 to 18)"
+    ],
+    [
+     "Protein binding",
+     "About 90%"
+    ],
+    [
+     "Metabolism",
+     "Liver, by CYP3A4"
+    ],
+    [
+     "Excretion",
+     "Bile"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Myasthenia gravis",
+       "note": "steroid-sparing, off-label"
+      }
+     ]
+    },
+    {
+     "area": "Immunology and rheumatology",
+     "items": [
+      {
+       "text": "Prevention of transplant rejection",
+       "note": null
+      },
+      {
+       "text": "Rheumatoid arthritis and psoriasis",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Myasthenia gravis, steroid-sparing (off-label)",
+     "Start 2.5 to 3 mg/kg a day in 2 divided doses; Increase slowly if needed, up to 5 mg/kg a day in 2 divided doses; Aim for the lowest dose that works, guided by the trough level"
+    ],
+    [
+     "Rheumatoid arthritis or psoriasis",
+     "2.5 mg/kg a day in 2 divided doses; Maximum 4 mg/kg a day"
+    ]
+   ],
+   "contra": [
+    "Do not give it for autoimmune disease with abnormal kidneys, uncontrolled blood pressure or cancer."
+   ],
+   "interactions": [
+    "Phenytoin, carbamazepine, phenobarbital and rifampicin lower its level sharply.",
+    "Azole antifungals, macrolides, diltiazem, verapamil and grapefruit raise its level.",
+    "NSAIDs, aminoglycosides, amphotericin B and vancomycin add to kidney damage.",
+    "Statins: more muscle damage. Do not give simvastatin.",
+    "Avoid live vaccines."
+   ],
+   "adverse": [
+    "High blood pressure, tremor, extra hair, swollen gums and headache are common.",
+    "Kidney damage can be lasting.",
+    "Posterior reversible encephalopathy and seizures can occur.",
+    "Infection, lymphoma and skin cancer are more likely.",
+    "High potassium and low magnesium can occur."
+   ],
+   "monitor": [
+    "Check blood pressure and creatinine every 2 weeks for 3 months, then each month.",
+    "Follow potassium, magnesium, lipids and trough level."
+   ],
+   "special": [
+    "A new headache, blurred vision or seizure with high blood pressure suggests PRES. Get an MRI."
+   ],
+   "refs": [
+    "r12_neoral"
+   ],
+   "strengths": [
+    {
+     "t": "Solution 100 mg/mL",
+     "a": 100,
+     "u": "mg",
+     "v": 1,
+     "f": "o"
+    }
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Infection, lymphoma, high blood pressure and kidney damage."
+    },
+    {
+     "type": "dose_unit",
+     "text": "Brands are not equal. Prescribe by brand and check levels after any change."
+    },
+    {
+     "type": "lasa",
+     "text": "cycloSPORINE can be confused with cycloSERINE and cyclophosphamide (ISMP)."
+    }
+   ],
+   "family": "neuroimmunology",
+   "terms": [
+    "ciclosporin",
+    "cyclosporine",
+    "cyclosporin",
+    "ciclosporine"
    ]
   },
   {
@@ -40142,6 +40627,102 @@
    ]
   },
   {
+   "id": "escitalopram",
+   "name": "Escitalopram",
+   "class": "Selective serotonin reuptake inhibitor (SSRI)",
+   "topics": [],
+   "pd": [
+    "It blocks the serotonin transporter, so more serotonin stays in the synapse. It is the active half of citalopram."
+   ],
+   "pk": [
+    [
+     "Peak",
+     "About 5 h"
+    ],
+    [
+     "Half-life",
+     "27 to 32 h; about 50% longer in older people"
+    ],
+    [
+     "Protein binding",
+     "About 56%"
+    ],
+    [
+     "Metabolism",
+     "Liver, by CYP2C19, CYP3A4 and CYP2D6"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Psychiatry",
+     "items": [
+      {
+       "text": "Depression",
+       "note": null
+      },
+      {
+       "text": "Generalised anxiety",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Depression after stroke or brain injury",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Depression or generalised anxiety",
+     "10 mg once a day; May increase to 20 mg after at least 1 week; Maximum 20 mg once a day; Over 65 years: 10 mg once a day"
+    ]
+   ],
+   "contra": [
+    "Do not give it with an MAO inhibitor or pimozide.",
+    "Do not give it in allergy to citalopram."
+   ],
+   "interactions": [
+    "Never give it with an MAO inhibitor or within 14 days of one. Linezolid and IV methylene blue count as MAO inhibitors.",
+    "Pimozide must not be given with it.",
+    "Tramadol, triptans, fentanyl and lithium add to serotonin effects.",
+    "Aspirin, NSAIDs and anticoagulants add to bleeding.",
+    "Omeprazole and cimetidine raise its level."
+   ],
+   "adverse": [
+    "Nausea, poor sleep or sleepiness, sweating and sexual problems may occur.",
+    "Low sodium can occur, mostly in older people and with diuretics.",
+    "Bleeding can occur.",
+    "QT prolongation can occur with higher doses.",
+    "Serotonin syndrome can occur with other serotonergic medicines."
+   ],
+   "monitor": [
+    "Check sodium after 2 to 4 weeks in older patients.",
+    "Take an ECG if there is heart disease or another QT medicine."
+   ],
+   "special": [
+    "Low sodium matters after subarachnoid haemorrhage and pituitary surgery. Check it early.",
+    "Seizures are uncommon, but watch in epilepsy."
+   ],
+   "refs": [
+    "r12_escitalopram"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Antidepressants raise suicidal thoughts in people under 25. Watch closely in the first weeks and after a dose change."
+    }
+   ],
+   "family": "mood",
+   "terms": [
+    "escitalopram"
+   ]
+  },
+  {
    "id": "eslicarbazepine",
    "name": "Eslicarbazepine acetate",
    "class": "Antiseizure medicine (sodium-channel blocker)",
@@ -42916,6 +43497,129 @@
    "terms": [
     "folic acid",
     "folate"
+   ]
+  },
+  {
+   "id": "fondaparinux",
+   "name": "Fondaparinux",
+   "class": "Synthetic factor Xa inhibitor (injected)",
+   "topics": [
+    "vte-neuro"
+   ],
+   "pd": [
+    "It binds antithrombin and makes it block factor Xa about 300 times faster. It does not act on thrombin, and it very rarely causes low platelets."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "100% under the skin"
+    ],
+    [
+     "Peak",
+     "About 2 h"
+    ],
+    [
+     "Half-life",
+     "17 to 21 h"
+    ],
+    [
+     "Excretion",
+     "Unchanged in urine"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Prevention and treatment of venous thrombosis",
+       "note": null
+      },
+      {
+       "text": "Heparin-induced thrombocytopenia",
+       "note": "off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Preventing deep vein thrombosis",
+     "2.5 mg once a day; First dose no earlier than 6 to 8 hours after surgery, once bleeding has stopped; Usual course 5 to 9 days; Do not use for prevention under 50 kg"
+    ],
+    [
+     "Treating deep vein thrombosis or pulmonary embolism",
+     "Under 50 kg: 5 mg once a day; 50 to 100 kg: 7.5 mg once a day; Over 100 kg: 10 mg once a day; Give for at least 5 days, until warfarin has the INR at 2 to 3"
+    ]
+   ],
+   "contra": [
+    "Do not give it with active major bleeding.",
+    "Do not give it when CrCl is under 30 mL/min.",
+    "Do not give it in bacterial endocarditis."
+   ],
+   "interactions": [
+    "Antiplatelets, NSAIDs and other anticoagulants add to bleeding."
+   ],
+   "adverse": [
+    "Bleeding is the main side effect.",
+    "Anaemia and bruising may occur.",
+    "Bleeding into the brain or around the spinal cord can occur.",
+    "Low platelets can occur, rarely."
+   ],
+   "monitor": [
+    "Follow creatinine, haemoglobin and platelets.",
+    "Routine clotting tests do not measure it. Use an anti-Xa test made for fondaparinux."
+   ],
+   "special": [
+    "Protamine does not reverse it. For severe bleeding, ask a haematologist early about factor concentrates.",
+    "After an intracranial bleed or craniotomy, most teams choose a shorter-acting heparin."
+   ],
+   "refs": [
+    "r12_fondaparinux"
+   ],
+   "strengths": [
+    {
+     "t": "Syringe 2.5 mg/0.5 mL",
+     "a": 2.5,
+     "u": "mg",
+     "v": 0.5,
+     "f": "="
+    },
+    {
+     "t": "Syringe 5 mg/0.4 mL",
+     "a": 5,
+     "u": "mg",
+     "v": 0.4,
+     "f": "="
+    },
+    {
+     "t": "Syringe 7.5 mg/0.6 mL",
+     "a": 7.5,
+     "u": "mg",
+     "v": 0.6,
+     "f": "="
+    },
+    {
+     "t": "Syringe 10 mg/0.8 mL",
+     "a": 10,
+     "u": "mg",
+     "v": 0.8,
+     "f": "="
+    }
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Anticoagulants are ISMP high-alert medicines. Check the weight, kidney function and dose with a second person."
+    },
+    {
+     "type": "boxed",
+     "text": "Bleeding around the spinal cord after spinal or epidural anaesthesia or lumbar puncture."
+    }
+   ],
+   "family": "anticoag",
+   "terms": [
+    "fondaparinux"
    ]
   },
   {
@@ -49526,6 +50230,119 @@
    ]
   },
   {
+   "id": "levocarnitine",
+   "name": "Levocarnitine",
+   "class": "Carnitine replacement; antidote in valproate toxicity",
+   "topics": [],
+   "pd": [
+    "It carries long-chain fatty acids across the inner mitochondrial membrane and helps to clear toxic valproate products. This lets the urea cycle remove ammonia again."
+   ],
+   "pk": [
+    [
+     "Protein binding",
+     "None"
+    ],
+    [
+     "Metabolism",
+     "Little after an IV dose"
+    ],
+    [
+     "Excretion",
+     "Mostly unchanged in urine"
+    ],
+    [
+     "Dialysis",
+     "Removed easily"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Valproate encephalopathy with high ammonia",
+       "note": "off-label"
+      }
+     ]
+    },
+    {
+     "area": "Emergency medicine",
+     "items": [
+      {
+       "text": "Valproate poisoning",
+       "note": "off-label"
+      }
+     ]
+    },
+    {
+     "area": "Renal, fluids and metabolic",
+     "items": [
+      {
+       "text": "Carnitine deficiency",
+       "note": "inherited, or on dialysis"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Valproate poisoning or encephalopathy with high ammonia (off-label)",
+     "Loading dose 100 mg/kg, up to 6 g; Then 50 mg/kg every 8 hours, up to 3 g a dose; Another regimen: 15 mg/kg every 4 hours after the same loading dose; Continue until ammonia falls and the patient wakes"
+    ],
+    [
+     "Carnitine deficiency",
+     "50 mg/kg a day, divided every 4 to 6 hours in a crisis"
+    ],
+    [
+     "On dialysis",
+     "10 to 20 mg/kg dry weight"
+    ]
+   ],
+   "contra": [
+    "None is listed in the US label. Do not give it after an earlier allergic reaction."
+   ],
+   "interactions": [
+    "It may raise the INR with warfarin."
+   ],
+   "adverse": [
+    "Nausea, vomiting and diarrhoea may occur.",
+    "A fishy body smell may occur.",
+    "More seizures have been reported in people with epilepsy.",
+    "Allergy can occur, rarely."
+   ],
+   "monitor": [
+    "Follow ammonia, valproate level, liver tests, lactate, glucose and alertness."
+   ],
+   "special": [
+    "High ammonia without symptoms on valproate does not always need treatment. Treat the patient and not the number."
+   ],
+   "refs": [
+    "r12_levocarnitine",
+    "r12_carnitine_vpa"
+   ],
+   "strengths": [
+    {
+     "t": "Vial 1 g/5 mL",
+     "a": 1000,
+     "u": "mg",
+     "v": 5,
+     "f": "="
+    }
+   ],
+   "alerts": [
+    {
+     "type": "lasa",
+     "text": "levOCARNitine can be confused with levETIRAcetam (ISMP). Check the indication."
+    }
+   ],
+   "family": "antidote",
+   "terms": [
+    "levocarnitine",
+    "L-carnitine",
+    "carnitine"
+   ]
+  },
+  {
    "id": "levodopa-carbidopa",
    "name": "Levodopa with carbidopa",
    "class": "Dopamine precursor with peripheral decarboxylase inhibitor",
@@ -51496,6 +52313,87 @@
    ]
   },
   {
+   "id": "melatonin",
+   "name": "Melatonin",
+   "class": "Pineal hormone; sleep and body-clock medicine",
+   "topics": [],
+   "pd": [
+    "It acts on MT1 and MT2 receptors in the body clock of the hypothalamus, and signals that it is night."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 15%, and varies widely"
+    ],
+    [
+     "Half-life",
+     "About 45 min plain; 3.5 to 4 h prolonged-release"
+    ],
+    [
+     "Metabolism",
+     "Liver, by CYP1A2"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "REM sleep behaviour disorder",
+       "note": "off-label"
+      }
+     ]
+    },
+    {
+     "area": "Psychiatry",
+     "items": [
+      {
+       "text": "Poor sleep",
+       "note": "55 years and older"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Poor sleep, 55 years and older",
+     "2 mg once a day, 1 to 2 hours before bed and after food; For up to 13 weeks"
+    ],
+    [
+     "REM sleep behaviour disorder (off-label)",
+     "Start 3 mg at night; Increase by 3 mg steps, up to 15 mg"
+    ]
+   ],
+   "contra": [
+    "Do not give it in allergy to melatonin."
+   ],
+   "interactions": [
+    "Fluvoxamine raises its level greatly. Do not combine them.",
+    "Oestrogens and quinolones raise its level.",
+    "Carbamazepine, rifampicin and smoking lower it.",
+    "Alcohol, benzodiazepines and zolpidem add to drowsiness."
+   ],
+   "adverse": [
+    "Headache, sleepiness and vivid dreams may occur.",
+    "Serious effects are rare."
+   ],
+   "monitor": [
+    "Review the need after 3 weeks."
+   ],
+   "special": [
+    "Many products are sold as supplements, and the true content varies.",
+    "Reports in epilepsy conflict. Watch seizure control."
+   ],
+   "refs": [
+    "r12_melatonin"
+   ],
+   "alerts": [],
+   "family": "wakefulness",
+   "terms": [
+    "melatonin"
+   ]
+  },
+  {
    "id": "memantine",
    "name": "Memantine",
    "class": "NMDA receptor antagonist",
@@ -51756,6 +52654,97 @@
    "family": "carbapenems",
    "terms": [
     "meropenem"
+   ]
+  },
+  {
+   "id": "metformin",
+   "name": "Metformin",
+   "class": "Biguanide; first-line in type 2 diabetes",
+   "topics": [
+    "stroke-secondary"
+   ],
+   "pd": [
+    "It lowers glucose output from the liver and makes tissues more sensitive to insulin. It does not cause low glucose on its own."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "50 to 60%"
+    ],
+    [
+     "Half-life",
+     "About 6 h in plasma"
+    ],
+    [
+     "Protein binding",
+     "Almost none"
+    ],
+    [
+     "Metabolism",
+     "None"
+    ],
+    [
+     "Excretion",
+     "Unchanged in urine"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Endocrine",
+     "items": [
+      {
+       "text": "Type 2 diabetes",
+       "note": "first line"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Type 2 diabetes",
+     "Start 500 mg twice a day, or 850 mg once a day; Increase by 500 mg each week, or by 850 mg every 2 weeks; Maximum 2550 mg a day in divided doses; Extended-release form: up to 2000 mg once a day with the evening meal"
+    ]
+   ],
+   "contra": [
+    "Do not give it when eGFR is under 30.",
+    "Do not give it in metabolic acidosis, including ketoacidosis."
+   ],
+   "interactions": [
+    "Iodinated contrast can harm the kidneys and let it build up.",
+    "Topiramate, zonisamide and acetazolamide add to acidosis.",
+    "Cimetidine and dolutegravir raise its level.",
+    "Alcohol raises the risk of lactic acidosis."
+   ],
+   "adverse": [
+    "Diarrhoea, nausea, wind and a metallic taste are common at first.",
+    "Lactic acidosis is rare but can kill.",
+    "Vitamin B12 can fall with long use, causing anaemia or neuropathy."
+   ],
+   "monitor": [
+    "Check eGFR at least once a year, and more often in older patients.",
+    "Check vitamin B12 every 2 to 3 years, or sooner with neuropathy."
+   ],
+   "special": [
+    "Stop it at the time of contrast if eGFR is 30 to 60, in liver disease, heart failure or alcohol excess, or if the contrast goes into an artery, as in cerebral angiography.",
+    "Check eGFR 48 hours after contrast, and restart it if stable.",
+    "Stop it while the patient is fasting for surgery."
+   ],
+   "refs": [
+    "r12_metformin"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Lactic acidosis, mostly when the kidneys fail."
+    },
+    {
+     "type": "lasa",
+     "text": "metFORMIN can be confused with metroNIDAZOLE (ISMP)."
+    }
+   ],
+   "family": "diabetes",
+   "terms": [
+    "metformin"
    ]
   },
   {
@@ -53261,6 +54250,107 @@
    ]
   },
   {
+   "id": "midodrine",
+   "name": "Midodrine",
+   "class": "Oral alpha-1 agonist (prodrug)",
+   "topics": [
+    "sci-acute"
+   ],
+   "pd": [
+    "The body changes it into desglymidodrine, which tightens arteries and veins through alpha-1 receptors. It does not cross into the brain and does not speed the heart."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "93% as the active form, desglymidodrine"
+    ],
+    [
+     "Peak effect",
+     "About 1 h"
+    ],
+    [
+     "Duration",
+     "2 to 3 h"
+    ],
+    [
+     "Half-life",
+     "Active form 3 to 4 h"
+    ],
+    [
+     "Excretion",
+     "Urine; the active form is secreted by the kidney"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Low blood pressure on standing",
+       "note": "autonomic failure, spinal cord injury"
+      }
+     ]
+    },
+    {
+     "area": "Critical care and anaesthesia",
+     "items": [
+      {
+       "text": "Weaning from a vasopressor",
+       "note": "off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Low blood pressure on standing",
+     "Start 2.5 mg three times a day; Increase each week as needed; Usual full dose 10 mg three times a day, about every 4 hours while upright; Maximum 30 mg a day in most patients"
+    ],
+    [
+     "Weaning from an IV vasopressor (off-label)",
+     "10 mg every 8 hours, adjusted to blood pressure; Trials disagree on whether it shortens the ICU stay"
+    ]
+   ],
+   "contra": [
+    "Do not give it in severe heart disease, acute kidney disease or retention of urine.",
+    "Do not give it in phaeochromocytoma or thyrotoxicosis.",
+    "Do not give it if pressure is already high when lying flat."
+   ],
+   "interactions": [
+    "Other vasoconstrictors, decongestants and ergots add to the rise in pressure.",
+    "Fludrocortisone adds to high pressure when lying flat.",
+    "Digoxin and beta-blockers add to a slow pulse.",
+    "Alpha-blockers, such as tamsulosin, oppose it."
+   ],
+   "adverse": [
+    "Goose bumps and tingling or itching of the scalp are usual.",
+    "Trouble passing urine may occur.",
+    "Systolic pressure above 200 mmHg when lying flat was seen in 22% of patients on 10 mg.",
+    "A slow pulse can occur by reflex."
+   ],
+   "monitor": [
+    "Measure blood pressure lying and standing.",
+    "Look for a full bladder."
+   ],
+   "special": [
+    "In cord injury above T6, a sudden high pressure may be autonomic dysreflexia. Look for a blocked catheter first."
+   ],
+   "refs": [
+    "r12_midodrine",
+    "r12_midodrine_uk"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "High blood pressure when lying flat. Do not give it within 4 hours of bedtime."
+    }
+   ],
+   "family": "vasoactive",
+   "terms": [
+    "midodrine"
+   ]
+  },
+  {
    "id": "milrinone",
    "name": "Milrinone",
    "class": "Phosphodiesterase-3 inhibitor (inodilator)",
@@ -53492,6 +54582,92 @@
    "family": "tetracyclines",
    "terms": [
     "minocycline"
+   ]
+  },
+  {
+   "id": "mirtazapine",
+   "name": "Mirtazapine",
+   "class": "Noradrenergic and specific serotonergic antidepressant",
+   "topics": [],
+   "pd": [
+    "It blocks alpha-2 receptors, which releases more noradrenaline and serotonin. It also blocks 5-HT2, 5-HT3 and histamine H1 receptors, which explains the sleep, appetite and lack of nausea."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 50%"
+    ],
+    [
+     "Peak",
+     "About 2 h"
+    ],
+    [
+     "Half-life",
+     "20 to 40 h"
+    ],
+    [
+     "Protein binding",
+     "About 85%"
+    ],
+    [
+     "Metabolism",
+     "Liver, by CYP2D6, CYP1A2 and CYP3A4"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Psychiatry",
+     "items": [
+      {
+       "text": "Depression",
+       "note": "with poor sleep or appetite"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Depression",
+     "Start 15 mg once a day at night; Increase no faster than every 1 to 2 weeks; Maximum 45 mg once a day"
+    ]
+   ],
+   "contra": [
+    "Do not give it with an MAO inhibitor."
+   ],
+   "interactions": [
+    "Never give it with an MAO inhibitor or within 14 days of one.",
+    "Carbamazepine, phenytoin and rifampicin lower its level.",
+    "Cimetidine and strong CYP3A inhibitors raise it.",
+    "Benzodiazepines and alcohol add to drowsiness.",
+    "It can raise the INR with warfarin."
+   ],
+   "adverse": [
+    "Sleepiness, hunger, weight gain and dizziness are the most common.",
+    "Very low white cells can occur, rarely.",
+    "Low sodium can occur.",
+    "A severe drug rash with organ damage (DRESS) can occur.",
+    "QT prolongation can occur in overdose or with other QT medicines."
+   ],
+   "monitor": [
+    "Follow weight and sodium.",
+    "Check a blood count if there is fever or a sore throat."
+   ],
+   "special": [
+    "Take care in delirium and in a patient at risk of falls.",
+    "It can start mania in bipolar disorder."
+   ],
+   "refs": [
+    "r12_mirtazapine"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Antidepressants raise suicidal thoughts in people under 25. Watch closely in the first weeks and after a dose change."
+    }
+   ],
+   "family": "mood",
+   "terms": [
+    "mirtazapine"
    ]
   },
   {
@@ -53809,6 +54985,117 @@
     "morphine",
     "morphine sulphate",
     "morphine sulfate"
+   ]
+  },
+  {
+   "id": "moxifloxacin",
+   "name": "Moxifloxacin",
+   "class": "Fluoroquinolone antibacterial",
+   "topics": [
+    "tb-meningitis"
+   ],
+   "pd": [
+    "It blocks DNA gyrase and topoisomerase IV, so bacteria cannot copy their DNA."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 90%"
+    ],
+    [
+     "Half-life",
+     "About 12 h"
+    ],
+    [
+     "CSF",
+     "Enters well"
+    ],
+    [
+     "Metabolism",
+     "Liver, by conjugation; not by CYP enzymes"
+    ],
+    [
+     "Excretion",
+     "Urine and faeces"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Pneumonia, skin and abdominal infection",
+       "note": "when other choices do not fit"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Tuberculous meningitis",
+       "note": "resistant strain or intolerance; specialist use"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Bacterial infection with a sensitive germ",
+     "400 mg once a day; Length depends on the site: 5 to 21 days"
+    ],
+    [
+     "Tuberculous meningitis, resistant strain or intolerance (specialist use, off-label)",
+     "400 mg once a day; 800 mg once a day has been used in trials, because rifampicin lowers the level"
+    ]
+   ],
+   "contra": [
+    "Do not give it in allergy to any fluoroquinolone.",
+    "Do not give it with a long QT interval or uncorrected low potassium."
+   ],
+   "interactions": [
+    "Avoid it with other medicines that lengthen the QT interval, such as amiodarone, haloperidol and ondansetron in high dose.",
+    "Rifampicin lowers its level.",
+    "Antacids, iron, zinc and sucralfate block its absorption. Give it 4 hours before or 8 hours after them.",
+    "It can raise the INR with warfarin."
+   ],
+   "adverse": [
+    "Nausea, diarrhoea, headache and dizziness occur in 3% or more.",
+    "QT prolongation and torsades can occur.",
+    "Seizures, confusion and raised intracranial pressure can occur.",
+    "Tendon rupture and lasting neuropathy can occur.",
+    "Liver injury, low or high glucose, and aortic tear can occur."
+   ],
+   "monitor": [
+    "Check the ECG, potassium and magnesium before and during a long course.",
+    "Follow liver tests."
+   ],
+   "special": [
+    "Avoid it in myasthenia gravis.",
+    "Take care in epilepsy, because it lowers the seizure threshold."
+   ],
+   "refs": [
+    "r12_moxifloxacin",
+    "r12_moxifloxacin_uk"
+   ],
+   "strengths": [
+    {
+     "t": "Bag 400 mg/250 mL",
+     "a": 400,
+     "u": "mg",
+     "v": 250,
+     "f": ""
+    }
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Tendon rupture, neuropathy, effects on the brain, and worsening of myasthenia gravis."
+    }
+   ],
+   "family": "quinolones",
+   "terms": [
+    "moxifloxacin"
    ]
   },
   {
@@ -54942,6 +56229,96 @@
    "family": "vascular",
    "terms": [
     "nimodipine"
+   ]
+  },
+  {
+   "id": "nitrofurantoin",
+   "name": "Nitrofurantoin",
+   "class": "Urinary antibacterial",
+   "topics": [],
+   "pd": [
+    "Bacteria change it into reactive forms that damage their own DNA, ribosomes and enzymes. Several targets are hit at once, so resistance is uncommon."
+   ],
+   "pk": [
+    [
+     "Urine",
+     "High levels, about 35 to 40% of the dose"
+    ],
+    [
+     "Blood",
+     "Too low to treat infection outside the bladder"
+    ],
+    [
+     "Half-life",
+     "Under 1 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Bladder infection",
+       "note": null
+      },
+      {
+       "text": "Prevention of repeated bladder infection",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Bladder infection",
+     "Modified-release capsule: 100 mg twice a day for 5 to 7 days; Ordinary capsule: 50 to 100 mg four times a day for 7 days"
+    ],
+    [
+     "Preventing repeated infection",
+     "50 to 100 mg at night"
+    ]
+   ],
+   "contra": [
+    "Do not give it with little or no urine output.",
+    "Do not give it in G6PD deficiency.",
+    "Do not give it under 1 month of age or at the end of pregnancy."
+   ],
+   "interactions": [
+    "Magnesium trisilicate antacids reduce its absorption.",
+    "Probenecid raises its blood level and lowers its urine level."
+   ],
+   "adverse": [
+    "Nausea and loss of appetite are common.",
+    "The urine turns brown.",
+    "Fever, cough and breathlessness can start within days. Long use can scar the lungs.",
+    "Neuropathy can be severe and lasting.",
+    "Hepatitis can occur.",
+    "Red cell breakdown can occur in G6PD deficiency."
+   ],
+   "monitor": [
+    "On long courses, ask about breathlessness and tingling, and check liver tests and creatinine."
+   ],
+   "special": [
+    "Proteus, Pseudomonas and Serratia are resistant.",
+    "Bacteria in the urine of a catheterised patient without symptoms do not need treatment."
+   ],
+   "refs": [
+    "r12_nitrofurantoin",
+    "r12_nitrofurantoin_nz"
+   ],
+   "strengths": [
+    {
+     "t": "Suspension 25 mg/5 mL",
+     "a": 25,
+     "u": "mg",
+     "v": 5,
+     "f": "o"
+    }
+   ],
+   "alerts": [],
+   "family": "other_antibacterials",
+   "terms": [
+    "nitrofurantoin"
    ]
   },
   {
@@ -60731,6 +62108,111 @@
    ]
   },
   {
+   "id": "procarbazine",
+   "name": "Procarbazine",
+   "class": "Alkylating agent; weak MAO inhibitor",
+   "topics": [
+    "neuro-oncology"
+   ],
+   "pd": [
+    "Its products add methyl groups to DNA and break it. Like temozolomide, it works better when the tumour has lost MGMT."
+   ],
+   "pk": [
+    [
+     "Absorption",
+     "Rapid and complete"
+    ],
+    [
+     "Half-life",
+     "About 1 h"
+    ],
+    [
+     "CSF",
+     "Reaches the same level as blood quickly"
+    ],
+    [
+     "Metabolism",
+     "Liver, to active products"
+    ],
+    [
+     "Excretion",
+     "Urine, about 70% in 24 h"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Oligodendroglioma and other gliomas",
+       "note": "part of PCV, off-label"
+      }
+     ]
+    },
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Hodgkin lymphoma",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Glioma, as part of PCV (off-label)",
+     "60 mg/m2 once a day on days 8 to 21 of each 6-week cycle; Round to the nearest 50 mg capsule"
+    ],
+    [
+     "Hodgkin lymphoma, in combination",
+     "100 mg/m2 once a day for 14 days"
+    ]
+   ],
+   "contra": [
+    "Do not give it in allergy to procarbazine.",
+    "Do not give it with a poor bone marrow reserve."
+   ],
+   "interactions": [
+    "Avoid alcohol. It can cause flushing, vomiting and headache.",
+    "Avoid foods rich in tyramine, such as aged cheese, yeast extract and fermented soy.",
+    "Do not give it with SSRIs, tricyclics, pethidine, tramadol, linezolid or decongestants.",
+    "Enzyme-inducing antiseizure medicines may make allergy more likely."
+   ],
+   "adverse": [
+    "Nausea, vomiting and tiredness are common.",
+    "Low white cells and platelets come 2 to 8 weeks after the start.",
+    "A rash with fever or lung inflammation can occur. Stop it.",
+    "Confusion, neuropathy and seizures can occur.",
+    "Infertility and second cancers can follow."
+   ],
+   "monitor": [
+    "Check blood counts each week, and liver and kidney tests before each cycle."
+   ],
+   "special": [
+    "Take care in G6PD deficiency.",
+    "Tell the anaesthetist before any operation, because of the MAO effect."
+   ],
+   "refs": [
+    "r12_procarbazine",
+    "r12_procarbazine_cco"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Chemotherapy is an ISMP high-alert class. Prescribe, prepare and give it only with trained staff and an independent double check."
+    },
+    {
+     "type": "pregnancy",
+     "text": "It can harm the fetus. Use effective contraception."
+    }
+   ],
+   "family": "neuro_onc",
+   "terms": [
+    "procarbazine"
+   ]
+  },
+  {
    "id": "prochlorperazine",
    "name": "Prochlorperazine",
    "class": "Phenothiazine dopamine D2 receptor antagonist (antiemetic)",
@@ -63440,6 +64922,122 @@
    ]
   },
   {
+   "id": "risperidone",
+   "name": "Risperidone",
+   "class": "Second-generation antipsychotic",
+   "topics": [],
+   "pd": [
+    "It blocks dopamine D2 and serotonin 5-HT2A receptors. It also blocks alpha-1 receptors, which lowers blood pressure on standing."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 70%"
+    ],
+    [
+     "Half-life",
+     "About 20 h with its active form"
+    ],
+    [
+     "Protein binding",
+     "About 90%"
+    ],
+    [
+     "Metabolism",
+     "Liver, by CYP2D6, to 9-hydroxyrisperidone"
+    ],
+    [
+     "Excretion",
+     "Urine"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Psychiatry",
+     "items": [
+      {
+       "text": "Schizophrenia",
+       "note": null
+      },
+      {
+       "text": "Mania",
+       "note": null
+      },
+      {
+       "text": "Irritability in autism",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Dangerous agitation",
+       "note": "low dose, short term, off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Schizophrenia",
+     "Start 2 mg a day, in 1 or 2 doses; Usual range 4 to 8 mg a day; Increase by 1 to 2 mg a day at least 24 hours apart"
+    ],
+    [
+     "Mania",
+     "Start 2 to 3 mg once a day; Range 1 to 6 mg a day"
+    ],
+    [
+     "Frail or older patients",
+     "Start 0.5 mg twice a day, or less"
+    ]
+   ],
+   "contra": [
+    "Do not give it in allergy to risperidone or paliperidone."
+   ],
+   "interactions": [
+    "Carbamazepine and other enzyme inducers lower its level by about half.",
+    "Fluoxetine and paroxetine raise its level.",
+    "It opposes levodopa and dopamine agonists.",
+    "Other QT medicines and sedatives add to its effects."
+   ],
+   "adverse": [
+    "Stiffness, restlessness, tremor, sleepiness and weight gain are common.",
+    "Prolactin rises, with breast changes or loss of periods.",
+    "Stroke and death can occur in older people with dementia.",
+    "Neuroleptic malignant syndrome can occur.",
+    "Tardive dyskinesia can occur with long use.",
+    "Seizures and low white cells can occur."
+   ],
+   "monitor": [
+    "Follow weight, glucose, lipids and movement signs.",
+    "Check blood pressure lying and standing."
+   ],
+   "special": [
+    "Avoid it in Parkinson's disease and Lewy body dementia.",
+    "It confuses the follow-up of a prolactinoma, because it raises prolactin.",
+    "Take care in epilepsy and after a stroke."
+   ],
+   "refs": [
+    "r12_risperidone"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Higher risk of death in older people with dementia-related psychosis."
+    },
+    {
+     "type": "lasa",
+     "text": "risperiDONE can be confused with rOPINIRole (ISMP)."
+    }
+   ],
+   "family": "mood",
+   "terms": [
+    "risperidone"
+   ]
+  },
+  {
    "id": "rituximab",
    "name": "Rituximab",
    "class": "Anti-CD20 monoclonal antibody (B-cell depleting)",
@@ -64620,6 +66218,96 @@
    ]
   },
   {
+   "id": "rufinamide",
+   "name": "Rufinamide",
+   "class": "Antiseizure medicine (triazole; sodium channel)",
+   "topics": [
+    "epilepsy-asm"
+   ],
+   "pd": [
+    "It keeps sodium channels in their inactive state for longer, which limits repeated firing."
+   ],
+   "pk": [
+    [
+     "Absorption",
+     "At least 85% with food"
+    ],
+    [
+     "Peak",
+     "4 to 6 h"
+    ],
+    [
+     "Half-life",
+     "6 to 10 h"
+    ],
+    [
+     "Metabolism",
+     "By carboxylesterases; not by CYP enzymes"
+    ],
+    [
+     "Excretion",
+     "Urine, as an inactive product"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Lennox-Gastaut syndrome",
+       "note": "add-on"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Lennox-Gastaut syndrome, add-on",
+     "Start 400 to 800 mg a day in 2 divided doses; Increase by 400 to 800 mg every other day; Maximum 3200 mg a day; On valproate: start below 400 mg a day"
+    ]
+   ],
+   "contra": [
+    "Do not give it in familial short QT syndrome."
+   ],
+   "interactions": [
+    "Valproate raises its level by up to 70%, most in children.",
+    "Phenytoin, carbamazepine, phenobarbital and primidone lower its level.",
+    "It weakens hormonal contraceptives.",
+    "It can raise phenytoin levels."
+   ],
+   "adverse": [
+    "Sleepiness, headache, dizziness, tiredness and nausea occur in 10% or more.",
+    "The QT interval shortens.",
+    "A severe allergic reaction with rash, fever and organ damage can occur.",
+    "Suicidal thoughts can occur, as with all antiseizure medicines."
+   ],
+   "monitor": [
+    "Follow seizures, sleepiness and rash.",
+    "Take an ECG before starting if there is a family history of sudden death."
+   ],
+   "special": [
+    "Take care with other medicines that shorten the QT interval, such as digoxin.",
+    "Never stop it suddenly."
+   ],
+   "refs": [
+    "r12_rufinamide"
+   ],
+   "strengths": [
+    {
+     "t": "Suspension 40 mg/mL",
+     "a": 40,
+     "u": "mg",
+     "v": 1,
+     "f": "o"
+    }
+   ],
+   "alerts": [],
+   "family": "antiseizure",
+   "terms": [
+    "rufinamide"
+   ]
+  },
+  {
    "id": "safinamide",
    "name": "Safinamide",
    "class": "Reversible MAO-B inhibitor",
@@ -64990,6 +66678,109 @@
    ]
   },
   {
+   "id": "sertraline",
+   "name": "Sertraline",
+   "class": "Selective serotonin reuptake inhibitor (SSRI)",
+   "topics": [],
+   "pd": [
+    "It blocks the serotonin transporter, so more serotonin stays in the synapse. It has a weak effect on dopamine."
+   ],
+   "pk": [
+    [
+     "Peak",
+     "4.5 to 8.5 h"
+    ],
+    [
+     "Half-life",
+     "About 24 h"
+    ],
+    [
+     "Protein binding",
+     "98%"
+    ],
+    [
+     "Metabolism",
+     "Liver, by several enzymes"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Psychiatry",
+     "items": [
+      {
+       "text": "Depression, anxiety and panic",
+       "note": null
+      },
+      {
+       "text": "Obsessive-compulsive disorder",
+       "note": null
+      },
+      {
+       "text": "Post-traumatic stress disorder",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Depression after stroke or in epilepsy",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Depression, obsessive-compulsive disorder",
+     "Start 50 mg once a day; Increase by 25 to 50 mg each week if needed; Maximum 200 mg a day"
+    ],
+    [
+     "Panic, post-traumatic stress, social anxiety",
+     "Start 25 mg once a day, then 50 mg after 1 week; Maximum 200 mg a day"
+    ]
+   ],
+   "contra": [
+    "Do not give it with an MAO inhibitor or pimozide."
+   ],
+   "interactions": [
+    "Never give it with an MAO inhibitor or within 14 days of one. Linezolid and IV methylene blue count as MAO inhibitors.",
+    "Pimozide must not be given with it.",
+    "Tramadol, triptans and lithium add to serotonin effects.",
+    "Aspirin, NSAIDs and anticoagulants add to bleeding.",
+    "Phenytoin levels may rise."
+   ],
+   "adverse": [
+    "Nausea, loose stools, tremor, sweating and sexual problems may occur.",
+    "Low sodium can occur.",
+    "Bleeding can occur.",
+    "Serotonin syndrome can occur.",
+    "Seizures can occur, rarely."
+   ],
+   "monitor": [
+    "Check sodium after 2 to 4 weeks in older patients.",
+    "Review mood and suicidal thoughts in the first month."
+   ],
+   "special": [
+    "Check sodium early after brain injury or pituitary surgery.",
+    "It can start mania in bipolar disorder."
+   ],
+   "refs": [
+    "r12_sertraline"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Antidepressants raise suicidal thoughts in people under 25. Watch closely in the first weeks and after a dose change."
+    }
+   ],
+   "family": "mood",
+   "terms": [
+    "sertraline"
+   ]
+  },
+  {
    "id": "sevoflurane",
    "name": "Sevoflurane",
    "class": "Volatile inhalational anaesthetic",
@@ -65122,6 +66913,99 @@
    "terms": [
     "sevoflurane",
     "sevo"
+   ]
+  },
+  {
+   "id": "siponimod",
+   "name": "Siponimod",
+   "class": "Sphingosine-1-phosphate receptor modulator (S1P1, S1P5)",
+   "topics": [],
+   "pd": [
+    "It holds lymphocytes in the lymph nodes, so fewer reach the brain. It also enters the brain and may act on glial cells."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 84%"
+    ],
+    [
+     "Half-life",
+     "About 30 h"
+    ],
+    [
+     "Protein binding",
+     "Over 99.9%"
+    ],
+    [
+     "Metabolism",
+     "Liver, by CYP2C9 mainly"
+    ],
+    [
+     "Excretion",
+     "Bile and faeces"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Relapsing multiple sclerosis",
+       "note": "including active secondary progressive disease"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Multiple sclerosis, usual CYP2C9 types",
+     "Days 1 and 2: 0.25 mg; Day 3: 0.5 mg; Day 4: 0.75 mg; Day 5: 1.25 mg; From day 6: 2 mg"
+    ],
+    [
+     "Multiple sclerosis, CYP2C9 *1/*3 or *2/*3",
+     "Days 1 and 2: 0.25 mg; Day 3: 0.5 mg; Day 4: 0.75 mg; From day 5: 1 mg"
+    ]
+   ],
+   "contra": [
+    "Do not give it with CYP2C9 *3/*3.",
+    "Do not give it within 6 months of a heart attack, unstable angina, stroke, TIA or severe heart failure.",
+    "Do not give it with second-degree type II or third-degree heart block without a pacemaker."
+   ],
+   "interactions": [
+    "Fluconazole and other CYP2C9 or CYP3A4 blockers raise its level. They are not advised with it.",
+    "Rifampicin and carbamazepine lower its level.",
+    "Beta-blockers, diltiazem, verapamil and digoxin add to a slow pulse.",
+    "Avoid live vaccines."
+   ],
+   "adverse": [
+    "Headache, high blood pressure and raised liver enzymes are common.",
+    "A slow pulse or heart block can follow the first doses.",
+    "Macular swelling can occur.",
+    "Serious infection can occur, including cryptococcal meningitis and PML.",
+    "Skin cancer can occur."
+   ],
+   "monitor": [
+    "Before starting: CYP2C9 type, blood count, ECG, liver tests, eye examination, varicella antibody.",
+    "Then follow blood count, blood pressure, liver tests, eyes and skin."
+   ],
+   "special": [
+    "If a dose is missed during the first 6 days, start the build-up again.",
+    "If 4 or more doses in a row are missed later, start the build-up again.",
+    "Multiple sclerosis can flare badly after stopping it."
+   ],
+   "refs": [
+    "r12_siponimod",
+    "r12_siponimod_eu"
+   ],
+   "alerts": [
+    {
+     "type": "pregnancy",
+     "text": "It can harm the fetus. Use contraception during treatment and for 10 days after."
+    }
+   ],
+   "family": "ms_dmt",
+   "terms": [
+    "siponimod"
    ]
   },
   {
@@ -67062,6 +68946,92 @@
    ]
   },
   {
+   "id": "tamsulosin",
+   "name": "Tamsulosin",
+   "class": "Alpha-1A blocker (prostate and bladder neck)",
+   "topics": [],
+   "pd": [
+    "It blocks alpha-1A receptors in the smooth muscle of the prostate and bladder neck, which lets urine flow."
+   ],
+   "pk": [
+    [
+     "Absorption",
+     "Over 90% when fasting"
+    ],
+    [
+     "Half-life",
+     "14 to 15 h in older men"
+    ],
+    [
+     "Protein binding",
+     "94 to 99%"
+    ],
+    [
+     "Metabolism",
+     "Liver, by CYP3A4 and CYP2D6"
+    ],
+    [
+     "Excretion",
+     "76% in urine"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Enlarged prostate",
+       "note": null
+      },
+      {
+       "text": "Retention of urine in men after surgery",
+       "note": "off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Enlarged prostate",
+     "0.4 mg once a day, about half an hour after the same meal; After 2 to 4 weeks it can be raised to 0.8 mg once a day; If missed for several days, start again at 0.4 mg"
+    ],
+    [
+     "Retention of urine in men, before removing a catheter (off-label)",
+     "0.4 mg once a day, started 1 to 3 days before"
+    ]
+   ],
+   "contra": [
+    "Do not give it in allergy to tamsulosin."
+   ],
+   "interactions": [
+    "Do not give it with strong CYP3A4 inhibitors, such as ketoconazole.",
+    "Do not combine it with another alpha-blocker.",
+    "Sildenafil and similar medicines add to low blood pressure.",
+    "It opposes midodrine and other alpha agonists."
+   ],
+   "adverse": [
+    "Dizziness, headache, a blocked nose and changes in ejaculation may occur.",
+    "Fainting can occur on standing, mainly with the first dose.",
+    "A painful lasting erection can occur, rarely.",
+    "The iris can become floppy during cataract surgery."
+   ],
+   "monitor": [
+    "Measure blood pressure on standing, and the urine left after voiding."
+   ],
+   "special": [
+    "New retention with leg weakness or saddle numbness is a cord or cauda equina problem until shown otherwise.",
+    "Tell the eye surgeon before a cataract operation, even if it was stopped long ago."
+   ],
+   "refs": [
+    "r12_tamsulosin"
+   ],
+   "alerts": [],
+   "family": "bladder",
+   "terms": [
+    "tamsulosin"
+   ]
+  },
+  {
    "id": "tapentadol",
    "name": "Tapentadol",
    "class": "Opioid agonist with noradrenaline reuptake inhibition",
@@ -67284,6 +69254,107 @@
    "family": "gram_positive",
    "terms": [
     "teicoplanin"
+   ]
+  },
+  {
+   "id": "telmisartan",
+   "name": "Telmisartan",
+   "class": "Angiotensin II receptor blocker (ARB)",
+   "topics": [
+    "stroke-secondary"
+   ],
+   "pd": [
+    "It blocks the AT1 receptor, so angiotensin II can no longer narrow arteries or release aldosterone."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 24 h"
+    ],
+    [
+     "Protein binding",
+     "Over 99.5%"
+    ],
+    [
+     "Metabolism",
+     "Joined to glucuronide; not by CYP enzymes"
+    ],
+    [
+     "Excretion",
+     "Over 97% in faeces through bile"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "High blood pressure",
+       "note": null
+      },
+      {
+       "text": "Lowering cardiovascular risk",
+       "note": "when an ACE inhibitor is not tolerated"
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Blood pressure control after stroke",
+       "note": "long term"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "High blood pressure",
+     "Start 40 mg once a day; If the patient is dry or on a diuretic, start with 20 mg; Usual range 40 to 80 mg once a day"
+    ],
+    [
+     "To lower heart and stroke risk when an ACE inhibitor is not tolerated",
+     "80 mg once a day"
+    ]
+   ],
+   "contra": [
+    "Do not give it in pregnancy.",
+    "Do not give it in allergy to telmisartan.",
+    "Do not give it with aliskiren in diabetes."
+   ],
+   "interactions": [
+    "Do not combine it with an ACE inhibitor.",
+    "Do not give aliskiren with it in diabetes.",
+    "Potassium, spironolactone and heparin raise potassium further.",
+    "NSAIDs weaken it and can harm the kidneys.",
+    "It raises digoxin and lithium levels."
+   ],
+   "adverse": [
+    "Back pain, sinusitis and diarrhoea may occur.",
+    "High potassium can occur.",
+    "Kidney failure can follow in narrowed kidney arteries or dehydration.",
+    "Angioedema can occur, rarely."
+   ],
+   "monitor": [
+    "Check creatinine and potassium before starting and after 1 to 2 weeks."
+   ],
+   "special": [
+    "Correct dehydration before starting it.",
+    "It can cause marked low blood pressure under anaesthesia. Many teams stop it 24 hours before surgery."
+   ],
+   "refs": [
+    "r12_telmisartan"
+   ],
+   "alerts": [
+    {
+     "type": "pregnancy",
+     "text": "It can injure or kill the fetus. Stop it as soon as pregnancy is known."
+    }
+   ],
+   "family": "vascular",
+   "terms": [
+    "telmisartan"
    ]
   },
   {

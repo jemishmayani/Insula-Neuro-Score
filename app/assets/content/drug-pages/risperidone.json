@@ -1,0 +1,113 @@
+{
+ "summary": "Risperidone treats schizophrenia, mania and severe irritability in autism. In neurology it is used in low doses for short periods when agitation is dangerous. It blocks dopamine strongly, so avoid it in Parkinson's disease and Lewy body dementia. In older people with dementia it raises the risk of stroke and death.",
+ "adult": [
+  {
+   "for": "Schizophrenia",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 2 mg a day, in 1 or 2 doses",
+      "Usual range 4 to 8 mg a day",
+      "Increase by 1 to 2 mg a day at least 24 hours apart"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Mania",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 2 to 3 mg once a day",
+      "Range 1 to 6 mg a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Frail or older patients",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 0.5 mg twice a day, or less"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Irritability in autism, 5 years and older",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Under 20 kg: start 0.25 mg a day, then 0.5 mg a day after 4 days",
+      "20 kg and over: start 0.5 mg a day, then 1 mg a day after 4 days",
+      "Range 0.5 to 3 mg a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "It needs a specialist. Do not use it in autism under 15 kg without advice.",
+ "renal": [
+  "CrCl under 30 mL/min: start 0.5 mg twice a day. Above 1.5 mg twice a day, wait at least a week between steps."
+ ],
+ "hepatic": [
+  "Severe disease: start 0.5 mg twice a day and increase slowly."
+ ],
+ "pregnancy": [
+  "Late use can cause stiffness, tremor and poor feeding in the newborn."
+ ],
+ "lactation": [
+  "It passes into milk. Watch the baby for sleepiness and stiffness."
+ ],
+ "moa": "It blocks dopamine D2 and serotonin 5-HT2A receptors. It also blocks alpha-1 receptors, which lowers blood pressure on standing.",
+ "adverse": {
+  "common": [
+   "Stiffness, restlessness, tremor, sleepiness and weight gain are common.",
+   "Prolactin rises, with breast changes or loss of periods."
+  ],
+  "serious": [
+   "Stroke and death can occur in older people with dementia.",
+   "Neuroleptic malignant syndrome can occur.",
+   "Tardive dyskinesia can occur with long use.",
+   "Seizures and low white cells can occur."
+  ]
+ },
+ "interactions": [
+  "Carbamazepine and other enzyme inducers lower its level by about half.",
+  "Fluoxetine and paroxetine raise its level.",
+  "It opposes levodopa and dopamine agonists.",
+  "Other QT medicines and sedatives add to its effects."
+ ],
+ "contra": [
+  "Do not give it in allergy to risperidone or paliperidone."
+ ],
+ "cautions": [
+  "Avoid it in Parkinson's disease and Lewy body dementia.",
+  "It confuses the follow-up of a prolactinoma, because it raises prolactin.",
+  "Take care in epilepsy and after a stroke."
+ ],
+ "admin": [
+  "Give it with or without food.",
+  "Use the lowest dose for the shortest time in agitation."
+ ],
+ "monitor": [
+  "Follow weight, glucose, lipids and movement signs.",
+  "Check blood pressure lying and standing."
+ ],
+ "boxed": [
+  "Older people with dementia-related psychosis have a higher risk of death on antipsychotics. It is not approved for this use in the US."
+ ],
+ "refs": [
+  "r12_risperidone"
+ ],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

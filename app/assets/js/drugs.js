@@ -116,7 +116,7 @@
     ["Heart, stroke and clotting", ["antiplatelets", "anticoag", "thrombolytic", "haemostasis", "vascular", "vasoactive", "lipid", "diuretics"]],
     ["Antimicrobials", ["penicillins", "cephalosporins", "carbapenems", "gram_positive", "aminoglycosides", "polymyxins", "macrolides", "tetracyclines", "quinolones", "other_antibacterials", "antifungals", "antivirals", "antitb", "antiparasitic"]],
     ["Stomach, bowel, bladder and bone", ["antiemetics", "acid", "laxatives", "bladder", "bone"]],
-    ["Hormones and tumours", ["steroid", "neuroendo", "neuro_onc"]]];
+    ["Hormones and tumours", ["steroid", "neuroendo", "diabetes", "neuro_onc"]]];
   function famRow(f) { var n = f.drugs.filter(function (id) { return DATA.drugById[id]; }).length;
     return '<li class="score-card is-line"><a class="open" href="#/drugs/f/' + f.id + '" data-nav><span class="text"><span class="title">' + esc(f.title) + '</span></span><span class="line-n">' + n + "</span>" + UI.icon("chevron", "chev") + "</a></li>"; }
   function drugViews(on) {

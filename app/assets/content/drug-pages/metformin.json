@@ -1,0 +1,91 @@
+{
+ "summary": "Metformin is the usual first medicine for type 2 diabetes and is common in stroke patients. In hospital the main questions are when to stop it and when to restart. Stop it in acute illness, low oxygen, shock, a falling eGFR, or around contrast in patients at risk. Long use can cause vitamin B12 deficiency, which can look like diabetic neuropathy.",
+ "adult": [
+  {
+   "for": "Type 2 diabetes",
+   "routes": [
+    {
+     "route": "Oral, with meals",
+     "lines": [
+      "Start 500 mg twice a day, or 850 mg once a day",
+      "Increase by 500 mg each week, or by 850 mg every 2 weeks",
+      "Maximum 2550 mg a day in divided doses",
+      "Extended-release form: up to 2000 mg once a day with the evening meal"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Type 2 diabetes, 10 years and older",
+   "routes": [
+    {
+     "route": "Oral, with meals",
+     "lines": [
+      "Start 500 mg twice a day",
+      "Increase by 500 mg each week",
+      "Maximum 2000 mg a day in 2 divided doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "renal": [
+  "eGFR 45 or more: no change.",
+  "eGFR 30 to 45: do not start it. If already taken, weigh the risk and consider half the dose.",
+  "eGFR under 30: stop it."
+ ],
+ "hepatic": [
+  "Avoid it, because lactate is cleared poorly."
+ ],
+ "pregnancy": [
+  "It is widely used. It crosses the placenta."
+ ],
+ "lactation": [
+  "Small amounts pass into milk. It is generally accepted."
+ ],
+ "moa": "It lowers glucose output from the liver and makes tissues more sensitive to insulin. It does not cause low glucose on its own.",
+ "adverse": {
+  "common": [
+   "Diarrhoea, nausea, wind and a metallic taste are common at first."
+  ],
+  "serious": [
+   "Lactic acidosis is rare but can kill.",
+   "Vitamin B12 can fall with long use, causing anaemia or neuropathy."
+  ]
+ },
+ "interactions": [
+  "Iodinated contrast can harm the kidneys and let it build up.",
+  "Topiramate, zonisamide and acetazolamide add to acidosis.",
+  "Cimetidine and dolutegravir raise its level.",
+  "Alcohol raises the risk of lactic acidosis."
+ ],
+ "contra": [
+  "Do not give it when eGFR is under 30.",
+  "Do not give it in metabolic acidosis, including ketoacidosis."
+ ],
+ "cautions": [
+  "Stop it at the time of contrast if eGFR is 30 to 60, in liver disease, heart failure or alcohol excess, or if the contrast goes into an artery, as in cerebral angiography.",
+  "Check eGFR 48 hours after contrast, and restart it if stable.",
+  "Stop it while the patient is fasting for surgery."
+ ],
+ "admin": [
+  "Give it with food to reduce stomach upset.",
+  "Do not crush the extended-release tablet."
+ ],
+ "monitor": [
+  "Check eGFR at least once a year, and more often in older patients.",
+  "Check vitamin B12 every 2 to 3 years, or sooner with neuropathy."
+ ],
+ "boxed": [
+  "Lactic acidosis. Suspect it with unexplained drowsiness, fast breathing, abdominal pain or low temperature."
+ ],
+ "refs": [
+  "r12_metformin"
+ ],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "paeds_note": ""
+}
