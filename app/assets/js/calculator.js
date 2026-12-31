@@ -245,6 +245,12 @@
   }
 
   /* ---------------- mount ---------------- */
+  /** Draws the calculator again in a new, empty copy of its box, so the old box takes its listeners with it.
+      (Mounting twice in the same box made every tap count twice: + added 2.) Returns the new box. */
+  function remount(el, score, answers, opts) {
+    if (!el.parentNode) return el;   // the page was left; the answers are kept for the next visit
+    var box = el.cloneNode(false); el.parentNode.replaceChild(box, el); mount(box, score, answers, opts); return box;
+  }
   /** mount(el, score, answers, opts) — answers object is mutated in place (session memory only). */
   function mount(el, score, answers, opts) {
     opts = opts || {};
@@ -406,9 +412,9 @@
       var act = b.getAttribute("data-act");
       if (act === "calc-reset") {
         var snap = JSON.parse(JSON.stringify(answers));
-        Object.keys(answers).forEach(function (k) { delete answers[k]; }); mount(el, score, answers, opts);
-        if (opts.toast) opts.toast("Inputs cleared", { label: "Undo", run: function () { Object.keys(snap).forEach(function (k) { answers[k] = snap[k]; }); mount(el, score, answers, opts); } });
-        var first = el.querySelector("[data-input]"); if (first) first.focus({ preventScroll: true }); window.scrollTo(0, 0);
+        Object.keys(answers).forEach(function (k) { delete answers[k]; }); var now = remount(el, score, answers, opts);
+        if (opts.toast) opts.toast("Inputs cleared", { label: "Undo", run: function () { Object.keys(answers).forEach(function (k) { delete answers[k]; }); Object.keys(snap).forEach(function (k) { answers[k] = snap[k]; }); now = remount(now, score, answers, opts); } });
+        var first = now.querySelector("[data-input]"); if (first) first.focus({ preventScroll: true }); window.scrollTo(0, 0);
       }
       else if (act === "calc-copy" && last) UI.copyText(shareText(score, last), function (ok) { if (opts.toast) opts.toast(ok ? "Result copied" : "Copy failed"); });
       else if (act === "calc-share" && last) UI.shareText(shareText(score, last), function (ok) { if (opts.toast) opts.toast(ok ? "Result copied" : "Copy failed"); });
@@ -598,5 +604,5 @@
       '<div class="section guide-nav bottom" data-block="guide-nav-bottom">' + UI.PrimaryButton({ label: "Calculate this score", icon: "calculate", href: calcHref, replace: true, block: true }) + "</div>";
   }
   guideHTML.SECTIONS = GUIDE;
-  global.Calculator = { mount: mount, guideHTML: guideHTML };
+  global.Calculator = { remount: remount, mount: mount, guideHTML: guideHTML };
 })(window);

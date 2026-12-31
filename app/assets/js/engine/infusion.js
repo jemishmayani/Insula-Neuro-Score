@@ -10,11 +10,7 @@
   var AMOUNT = { "micrograms": ["mass", 1], "mg": ["mass", 1000], "g": ["mass", 1000000], "nanograms": ["mass", 0.001], "units": ["units", 1], "mmol": ["mmol", 1] };
   var DOSE_UNITS = ["micrograms/kg/min", "micrograms/kg/h", "mg/kg/h", "micrograms/min", "micrograms/h", "mg/min", "mg/h", "units/kg/h", "units/min", "units/h", "mmol/h"];
 
-  function num(v) {   // a plain number, or NaN: "1,5" is a decimal comma; "1,000" is refused because it can be read two ways
-    if (typeof v === "number") return isFinite(v) ? v : NaN;
-    var s = String(v == null ? "" : v).trim(); if (/^\d{1,3},\d{3}$/.test(s)) return NaN;
-    s = s.replace(",", "."); return /^(\d+(\.\d*)?|\.\d+)$/.test(s) ? parseFloat(s) : NaN;
-  }
+  var Num = typeof module !== "undefined" && module.exports ? require("./number.js") : root.Num, num = Num.read;
   function unit(u) {
     var p = String(u).split("/"), a = AMOUNT[p[0]]; if (!a) return null;
     var perKg = p.indexOf("kg") > 0, t = p[p.length - 1]; if (t !== "min" && t !== "h") return null;
@@ -62,6 +58,15 @@
     return { dose: x, steps: steps };
   }
   function agrees(a, b) { return a > 0 && b > 0 && Math.abs(a - b) / b < 0.001; }
+  /** An amount written in another unit of the same kind, one step of 1000 at a time as on paper (kept apart from the sums above). */
+  function step(x, from, to) {
+    var ladder = ["g", "mg", "micrograms", "nanograms"], i = ladder.indexOf(from), j = ladder.indexOf(to); if (i < 0 || j < 0) return from === to ? x : NaN;
+    while (i < j) { x *= 1000; i++; } while (i > j) { x /= 1000; i--; } return x;
+  }
+  /** Does the volume drawn up hold the amount that was asked for? {held: amount in it, unit, ok} */
+  function checkPrepare(o, draw) { var x = step(draw * num(o.stock.amount) / num(o.stock.volume), o.stock.unit, o.unit); return { held: x, unit: o.unit, ok: agrees(x, num(o.amount)) }; }
+  /** Does the loading volume hold the dose that was asked for, or the maximum where that is lower? */
+  function checkLoad(o, ml) { var x = step(ml * num(o.mix.amount) / num(o.mix.volume), o.mix.unit, o.unit), want = num(o.dose) * (o.perKg ? num(o.kg) : 1), max = num(o.max); if (max > 0 && want > max) want = max; return { held: x, unit: o.unit, ok: agrees(x, want) }; }
   /** Dilution: what to draw from the ampoule and what to add. */
   function prepare(o) {   // {amount, unit, volume, stock: {amount, unit, volume}}
     var want = num(o.amount), v = num(o.volume), s = o.stock || {};
@@ -78,6 +83,7 @@
     var d = num(o.dose), kg = num(o.kg), m = num(o.minutes); if (!(d > 0) || !AMOUNT[o.unit]) return err("Enter the loading dose");
     if (o.perKg && !(kg > 0)) return err("Enter the weight in kg");
     if (o.perKg && (kg < 0.3 || kg > 300)) return err("Weight must be between 0.3 and 300 kg");
+    if (String(o.max == null ? "" : o.max).trim() && !(num(o.max) > 0)) return err(Num.hint(o.max) || "Check the maximum: use numbers only, or leave it empty");
     if (kindOf(o.unit) !== kindOf(o.mix.unit)) return err("The dose and the syringe must use the same kind of unit");
     var c = conc(o.mix); if (!(c > 0)) return err("Enter how much drug is in the syringe or bag, and its final volume");
     var total = d * (o.perKg ? kg : 1), capped = false; if (num(o.max) > 0 && total > num(o.max)) { total = num(o.max); capped = true; }
@@ -110,7 +116,7 @@
     var k = kindOf(u); if (k !== "mass") return fmt(c) + " " + u + "/mL";
     return c >= 1000 ? fmt(c / 1000) + " mg/mL" : fmt(c) + " micrograms/mL";
   }
-  var api = { num: num, unit: unit, kindOf: kindOf, sameKind: sameKind, conc: conc, rate: rate, dose: dose, convert: convert, check: check, agrees: agrees, prepare: prepare, load: load, limits: limits, fmt: fmt, pump: pump, concText: concText,
+  var api = { num: num, unit: unit, kindOf: kindOf, sameKind: sameKind, conc: conc, rate: rate, dose: dose, convert: convert, check: check, agrees: agrees, checkPrepare: checkPrepare, checkLoad: checkLoad, prepare: prepare, load: load, limits: limits, fmt: fmt, pump: pump, concText: concText,
     AMOUNTS: Object.keys(AMOUNT), DOSE_UNITS: DOSE_UNITS };
   if (typeof module !== "undefined" && module.exports) module.exports = api; else root.InfusionCalc = api;
 })(typeof window !== "undefined" ? window : this);

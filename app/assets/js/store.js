@@ -171,7 +171,7 @@
        reinstall can get it back (Android backups are off). It holds preferences, saved hospital and doctor names,
        letterheads, favourites and recents: never patient details, which the app does not store. */
     exportJSON: function (now) {
-      return JSON.stringify({ app: "Insula Neuro Score", kind: "settings", version: VERSION, exported: new Date(now || Date.now()).toISOString(), settings: state });
+      return JSON.stringify({ app: "Insula Neuro Score", kind: "settings", version: VERSION, exported: new Date(now || Date.now()).toISOString(), settings: Object.assign({}, state, { timers: [] }) });   // a running timer belongs to the moment, not to a backup
     },
     /* Replaces the settings with a backup file's. Returns {ok:true} or {ok:false, error}. Every value is checked as on
        start-up (sanitize), so a damaged or edited file cannot store anything the app would not. If the new settings
@@ -182,7 +182,7 @@
         return { ok: false, error: "This file is not an Insula Neuro Score settings backup." };
       if (typeof raw.version === "number" && raw.version > VERSION) return { ok: false, error: "This backup is from a newer version of the app. Update the app, then import it." };
       var before = state, wasOk = storageOk;
-      state = sanitize(raw.settings); persist(state);
+      state = sanitize(Object.assign({}, raw.settings, { timers: before.timers })); persist(state);   // the timers running now stay; old ones in the file never come back
       if (!storageOk && wasOk) { state = before; persist(state); return { ok: false, error: "Not enough space on this device for these settings. Remove a letterhead and try again." }; }
       listeners.forEach(function (l) { l(state); });
       return { ok: true };

@@ -185,10 +185,16 @@
     DATA.refusal.risks.forEach(function (x) { by[x.id] = x; });
     return on.map(function (id) { return by[id]; }).filter(Boolean).concat(DATA.refusal.risks.filter(function (x) { return on.indexOf(x.id) < 0; }));
   }
+  /** Names saved in Settings after the form was opened are offered in it too, unless something was typed there. */
+  function freshNames(f, st) {
+    [["doctor", "docMode", "savedDoctors", "defaultDoctor"], ["hospital", "hospMode", "savedHospitals", "defaultHospital"]].forEach(function (k) {
+      var n = (st[k[2]] || []).length; if (n > (f.had[k[0]] || 0) && !f[k[0]].trim()) { f[k[1]] = "list"; f[k[0]] = st[k[3]] || ""; } f.had[k[0]] = n; });
+    return f;
+  }
   function form(p) {
-    if (FORMS[p.id]) return FORMS[p.id];
-    var rf = DATA.refusal || { risks: [], warn: [] }, st = prefs();
-    return (FORMS[p.id] = { doctor: st.defaultDoctor || "", hospital: st.defaultHospital || "", docMode: (st.savedDoctors || []).length ? "list" : "type", hospMode: (st.savedHospitals || []).length ? "list" : "type", patient: "", cdate: "", pprefix: "", opname: "", side: "", signer: "both", nrel: 2, interpreter: false, ilang: "", iname: "", irel: "",
+    var st = prefs(); if (FORMS[p.id]) return freshNames(FORMS[p.id], st);
+    var rf = DATA.refusal || { risks: [], warn: [] };
+    return (FORMS[p.id] = { had: { doctor: (st.savedDoctors || []).length, hospital: (st.savedHospitals || []).length }, doctor: st.defaultDoctor || "", hospital: st.defaultHospital || "", docMode: (st.savedDoctors || []).length ? "list" : "type", hospMode: (st.savedHospitals || []).length ? "list" : "type", patient: "", cdate: "", pprefix: "", opname: "", side: "", signer: "both", nrel: 2, interpreter: false, ilang: "", iname: "", irel: "",
       witness: true, blood: true, extension: true, emergency: !!p.emergency, dx: {}, plain: {},
       rfMode: "refuse", rfUrgent: true, rfWitness: true, rfDecider: "patient", rfDname: "", rfDrel: "", rfAlt: "", rfOther: "", rfReason: "",
       rfRisks: rfRiskDefaults(p), rfWarn: defaultsFor(rf.warn, p.specialty) });
@@ -220,7 +226,8 @@
     .replace(/\u0005/g, '<b class="cs-title-b">').replace(/\u0006/g, "</b>"); }
   function textFill(s) { return s.replace(/\u0001/g, "[").replace(/\u0002/g, "]").replace(/[\u0003\u0004\u0005\u0006]/g, ""); }
   function bold(t) { return t ? "\u0005" + t + "\u0006" : ""; }
-  function cleanDoctor(v) { return v.trim().replace(/^(dr\.?|डॉ\.?|ડૉ\.?)\s*/i, ""); }
+  /** The name without its title. The title needs a full stop or a space after it, so Drashti and Drishti stay whole. */
+  function cleanDoctor(v) { return v.trim().replace(/^(?:dr|डॉ|ડૉ)(?:\.\s*|\s+|$)/i, ""); }
   function baseVals(p, f, lc) {
     return { operation: opName(p, f), plain: fieldVal(f, "plain", lc, plainDefault(p, lc)).trim(), diagnosis: fieldVal(f, "dx", lc, dxDefault(p, lc)).trim(),
       doctor: cleanDoctor(f.doctor), patient: f.patient.trim(), side: f.side.trim(), language: f.ilang.trim(), interpreter: f.iname.trim(), relation: f.irel.trim() };
@@ -421,9 +428,19 @@
   }
   function outputButtons(p, kind) {
     return '<div class="btn-row cs-copy-row">' + UI.PrimaryButton({ label: "Copy text", icon: "copy", act: "consent-copy", data: { id: p.id, kind: kind } }) +
-      UI.SecondaryButton({ label: "Print / PDF", icon: "print", act: "consent-print", data: { id: p.id, kind: kind } }) + "</div>";
+      UI.SecondaryButton({ label: "Print / PDF", icon: "print", act: "consent-print", data: { id: p.id, kind: kind } }) +
+      UI.SecondaryButton({ label: "Clear the form", icon: "close", act: "consent-clear", data: { id: p.id } }) + "</div>";
   }
-  var MEMO = '<p class="cs-form-note">' + UI.icon("info") + "<span>What you type stays on this screen only. It is not saved on the device and is cleared when the app closes.</span></p>";
+  /** Empties everything typed for this procedure, for the next patient. Returns a function that puts it back. */
+  function clearForm(id) {
+    var p = DATA.byId[id], keep = FORMS[id], draw = function () {
+      [["cs-paper-sec", paperHTML], ["cs-refusal-sec", refusalHTML]].forEach(function (s) {
+        var pad = document.querySelector('[data-proc="' + id + '"] .' + s[0] + ".is-open > .cl-body > .cl-inner > .cl-pad"), shut = !pad && document.querySelector('[data-proc="' + id + '"] .' + s[0] + " > .cl-body > .cl-inner > .cl-pad");
+        if (pad || shut && shut.innerHTML) (pad || shut).innerHTML = s[1](p, currentLang(global.Store));
+      }); if (UI.refreshSegs) UI.refreshSegs(); };
+    delete FORMS[id]; draw(); return function () { FORMS[id] = keep; draw(); };
+  }
+  var MEMO = '<p class="cs-form-note">' + UI.icon("info") + "<span>What you type stays on this screen only. It is not saved on the device and is cleared when the app closes. Use Clear the form before the next patient.</span></p>";
   function paperHTML(p, lc) {
     var f = form(p), ph = DATA.pattern.placeholders;
     var details = '<div class="cs-form">' + MEMO + namesFields(f, "") + opField(p, f, "", "Name of the operation") +
@@ -457,7 +474,7 @@
       '<p class="cs-field-hint">Use it when, after a full explanation, the patient or the family decline the treatment advised (for example, evacuation of an extradural haematoma, or an EVD for acute hydrocephalus), or decide to leave against medical advice. Keep trying to help: the decision can be changed at any time.</p>' +
       namesFields(f, "-rf") + opField(p, f, "-rf", "Name of the treatment advised") +
       input("dx-rf", "Diagnosis in simple words (" + langOf(lc).name + ")", fieldVal(f, "dx", lc, dxDefault(p, lc)), { key: "dx", multiline: true, lang: lc }) +
-      input("plain-rf", "Treatment advised, in simple words (" + langOf(lc).name + ")", fieldVal(f, "plain", lc, plainDefault(p, lc)), { key: "plain", multiline: true, lang: lc }) +
+      input("plain-rf", "Treatment advised, in simple words (" + langOf(lc).name + ")", fieldVal(f, "plain", lc, plainDefault(p, lc)), { key: "plain", multiline: true, lang: lc }) + dateField(f) +
       '<div class="cs-checks">' + check("rfUrgent", "Treatment is needed urgently", f.rfUrgent) + "</div>" +
       '<div class="cs-field"><span class="cs-field-l">Risks of refusing or delaying, explained</span><span class="cs-field-hint">Ticked: the usual risks for this procedure. Tick or untick to match what you explained.</span>' + risks +
         input("rf-other", "Other risks explained (" + langOf(lc).name + ", optional)", f.rfOther, { key: "rfOther", lang: lc }) + "</div>" +
@@ -526,7 +543,7 @@
     var c = ctx(ev.target); if (!c) return;
     if (k === "dx" || k === "plain") c.f[k][c.lc] = ev.target.value; else c.f[k] = ev.target.value;
     // the same detail appears in both forms: keep the other copy in step
-    document.querySelectorAll('[data-cs-field="' + k + '"]').forEach(function (x) { if (x !== ev.target && x.value !== ev.target.value) x.value = ev.target.value; });
+    document.querySelectorAll('[data-cs-field="' + k + '"]').forEach(function (x) { if (x !== ev.target && x.value !== ev.target.value) { x.value = ev.target.value; if (x.closest(".when")) x.dispatchEvent(new Event("input", { bubbles: true })); } });   // a date shows its words beside the box: let it redraw them
     refreshPreview(c);
   });
   document.addEventListener("change", function (ev) {
@@ -569,7 +586,7 @@
     refreshPreview(c);
   });
 
-  global.Consent = { load: load, rootBody: rootBody, specialtyBody: specialtyBody, procedureBody: procedureBody, checklistBody: checklistBody,
+  global.Consent = { cleanDoctor: cleanDoctor, clearForm: clearForm, load: load, rootBody: rootBody, specialtyBody: specialtyBody, procedureBody: procedureBody, checklistBody: checklistBody,
     renderSearch: renderSearch, rank: rank, procRow: procRow, paperText: paperText, printHTML: printHTML, enabledLangs: enabledLangs, currentLang: currentLang,
     data: function () { return DATA; }, langOf: function (c) { return langOf(c); } };
 })(window);

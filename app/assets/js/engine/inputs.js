@@ -11,10 +11,10 @@
      any input with notTestable: { nt: true, reason?: string }
    ========================================================================= */
 (function (root, factory) {
-  var api = factory();
+  var api = factory(typeof module === "object" && module.exports ? require("./number.js") : root.Num);
   if (typeof module === "object" && module.exports) module.exports = api;
   else { root.InsulaEngine = root.InsulaEngine || {}; root.InsulaEngine.inputs = api; }
-})(typeof self !== "undefined" ? self : this, function () {
+})(typeof self !== "undefined" ? self : this, function (Num) {
   "use strict";
 
   function isEmpty(raw) {
@@ -32,8 +32,8 @@
   function toNumber(raw) {
     if (typeof raw === "number") return raw;
     if (typeof raw !== "string") return NaN;
-    var s = raw.trim().replace(",", ".");
-    return /^[-+]?(\d+\.?\d*|\.\d+)$/.test(s) ? Number(s) : NaN;
+    var s = raw.trim(), neg = s.charAt(0) === "-"; if (/^[-+]/.test(s)) s = s.slice(1);
+    var n = Num.read(s); return neg ? -n : n;
   }
   function decimalsOf(n) { var s = String(n); var i = s.indexOf("."); return i < 0 ? 0 : s.length - i - 1; }
   function bandPoints(def, v) {
@@ -82,7 +82,7 @@
   function numeric(kind) {
     return function (def, raw) {
       var n = toNumber(raw);
-      if (isNaN(n)) return invalid("Enter a number.");
+      if (isNaN(n)) return invalid(Num.hint(raw) || "Enter a number.");
       if (kind === "integer" && n % 1 !== 0) return invalid("Enter a whole number.");
       if (kind === "decimal" && def.decimals != null && decimalsOf(n) > def.decimals) return invalid("Use at most " + def.decimals + " decimal place" + (def.decimals === 1 ? "" : "s") + ".");
       if ((def.min != null && n < def.min) || (def.max != null && n > def.max)) return invalid(rangeMsg(def, def.unit));
@@ -96,7 +96,7 @@
     for (var i = 0; i < def.units.length; i++) if (def.units[i].id === (raw.unit || def.units[0].id)) unit = def.units[i];
     if (!unit) return invalid("Choose a unit.");
     var n = toNumber(raw.value);
-    if (isNaN(n)) return invalid("Enter a number.");
+    if (isNaN(n)) return invalid(Num.hint(raw.value) || "Enter a number.");
     var canonical = n * (unit.factor == null ? 1 : unit.factor) + (unit.offset || 0);
     canonical = Math.round(canonical * 1e6) / 1e6;
     if ((def.min != null && canonical < def.min) || (def.max != null && canonical > def.max))

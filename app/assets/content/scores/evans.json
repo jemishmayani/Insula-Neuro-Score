@@ -94,8 +94,8 @@
    "max": 1
   },
   "formula": "{fh} ÷ {sk}",
-  "display": "{fixed(total, 2)}",
-  "share": "Evans index {fixed(total, 2)} (frontal horns {fh} mm, inner skull {sk} mm)"
+  "display": "{fixed(total, total != 0.3 && total != 0.25 && min(abs(total - 0.3), abs(total - 0.25)) < 0.0051 ? 3 : 2)}",
+  "share": "Evans index {fixed(total, total != 0.3 && total != 0.25 && min(abs(total - 0.3), abs(total - 0.25)) < 0.0051 ? 3 : 2)} (frontal horns {fh} mm, inner skull {sk} mm)"
  },
  "interpretationRules": [
   {
