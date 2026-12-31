@@ -53,7 +53,7 @@ async def main():
             s = await store(); check("Drashti and Drishti keep their names", s["savedDoctors"] == ["Drashti Patel"] and s["savedHospitals"] == ["Drishti Eye Hospital"], str(s["savedDoctors"]))
             check("the title is still taken off", await g.evaluate("['Dr. Shah', 'Dr Shah', 'dr.Shah', 'डॉ. शाह', 'Drew'].map(Consent.cleanDoctor).join('|')") == "Shah|Shah|Shah|शाह|Drew")
             # consent
-            await go("#/consent", ".score-card"); pid = await g.evaluate("(async () => { await Consent.load(p => fetch(p).then(r => r.json())); return Consent.data().procedures[3].id; })()")
+            await go("#/consent", "#consent-search"); pid = await g.evaluate("(async () => { await Consent.load(p => fetch(p).then(r => r.json())); return Consent.data().procedures[3].id; })()")
             await hop("#/consent/p/" + pid, ".cs-page"); await g.evaluate("document.querySelectorAll('.cs-page details').forEach(d => d.open = true)"); await g.locator(".cs-paper-sec > .cl-h .cl-btn").click(); await g.locator(".cs-refusal-sec > .cl-h .cl-btn").click()
             await g.fill("#csf-patient", "ZZPATIENT"); check("the paper names the doctor in full", "Drashti Patel" in await txt("#cs-preview")); check("the refusal form has the date", await g.locator('.cs-refusal-sec [data-cs-field=cdate]').count() == 1)
             await g.fill('.cs-refusal-sec [data-cs-field=cdate]', "2026-12-31T09:05"); check("one date serves both sheets", "31 Dec 2026" in await txt(".cs-paper-sec .when-v"))
