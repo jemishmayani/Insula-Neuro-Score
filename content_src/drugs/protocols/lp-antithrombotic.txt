@@ -1,0 +1,44 @@
+title: Lumbar puncture and spinal procedures on blood thinners
+group: Perioperative neurosurgery
+summary: How long to wait after each blood thinner before a lumbar puncture, lumbar drain, spinal or epidural, and when to start it again.
+keywords: lumbar puncture, lp, spinal tap, lumbar drain, spinal anaesthesia, epidural, neuraxial, blood thinner, anticoagulant, antiplatelet, enoxaparin before lp, clopidogrel lp, spinal haematoma, asra
+drugs: warfarin, acenocoumarol, heparin, enoxaparin, dalteparin, fondaparinux, apixaban, rivaroxaban, edoxaban, dabigatran, aspirin, clopidogrel, prasugrel, ticagrelor, cangrelor, alteplase, tenecteplase, platelet-transfusion
+---
+A haematoma in the spinal canal is rare, but it can paralyse. The times below come from guidance for spinal and epidural anaesthesia. [asra25] Most units use them for an elective lumbar puncture or lumbar drain too, because a drain uses a large needle and stays in place.
+
+Table: Time to wait, with normal kidneys [asra25,asra_tab]
+| Medicine | Before the needle | Start again after a single puncture |
+| Aspirin, NSAIDs | No wait, if it is the only one | At once |
+| Clopidogrel | 5 to 7 days | At once without a loading dose; 6 h with one |
+| Ticagrelor | 5 to 7 days | 6 h |
+| Prasugrel | 7 to 10 days | 6 h |
+| Cangrelor | 3 h | 8 h |
+| Warfarin | 5 days, and a normal INR | Same day |
+| Acenocoumarol | 3 days, and a normal INR | Same day |
+| Heparin infusion | 4 to 6 h, and a normal aPTT | 1 h |
+| Heparin 5000 units under the skin | 4 to 6 h | 1 h |
+| Enoxaparin 40 mg or dalteparin 5000 units once a day | 12 h | 12 h |
+| Enoxaparin or dalteparin, treatment dose | 24 h | 24 h |
+| Apixaban, rivaroxaban, edoxaban, full dose | 72 h | 6 h |
+| Dabigatran, CrCl 50 or more | 72 h | 6 h |
+| Dabigatran, CrCl 30 to 49 | 120 h | 6 h |
+| Fondaparinux | Avoid; about 3 to 4 days at the least | 6 h |
+| Alteplase, tenecteplase | Avoid; 48 h at the least, with normal fibrinogen | No fixed time |
+Note: Wait longer with poor kidneys, older age or low weight. After a bloody or repeated puncture, wait 24 hours before a treatment dose.
+
+# When it cannot wait
+Suspected bacterial meningitis is the usual case.
+1. Take blood cultures and give the antibiotics now. The lumbar puncture can follow.
+2. Ask whether the result will change what you do today. Often the treatment can go on without it.
+3. If it is truly needed, correct what can be corrected: vitamin K and PCC for warfarin, idarucizumab for dabigatran, protamine for heparin. Weigh this against the clot the medicine was preventing.
+4. Let the most experienced person do it, with the smallest needle.
+
+# A lumbar drain or epidural catheter
+Take the catheter out at the low point: at least 12 hours after a preventive dose of low molecular weight heparin. Give the next dose no sooner than 4 hours after it comes out. Do not give treatment doses of any blood thinner while it is in place. [asra25]
+
+# Afterwards
+Check leg power, saddle feeling and bladder every 4 hours for 24 hours in any patient who takes a blood thinner.
+
+! New leg weakness, numbness or back pain after the procedure is a spinal haematoma until an MRI shows otherwise. Recovery is best when it is removed within 8 to 12 hours.
+verify: The times were read from hospital tables that follow the ASRA guideline, and not from the full fifth edition (2025). That edition also gives shorter times for low-dose direct oral anticoagulants, and accepts a drug level instead of a fixed time.
+verify: The restart times for ticagrelor, prasugrel, cangrelor and fondaparinux, and the wait for fondaparinux, differ between guidelines.

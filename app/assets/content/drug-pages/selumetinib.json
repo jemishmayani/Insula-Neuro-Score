@@ -1,0 +1,86 @@
+{
+ "summary": "Selumetinib shrinks plexiform neurofibromas in neurofibromatosis type 1 that cause symptoms and cannot be removed. Most children respond within a year, with less pain. The heart, the eyes and the skin need regular checks.",
+ "adult": [
+  {
+   "for": "Plexiform neurofibroma in neurofibromatosis type 1",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "25 mg/m2 twice a day, up to 50 mg a dose",
+      "Continue while it helps"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Plexiform neurofibroma in neurofibromatosis type 1, 1 year and older",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "25 mg/m2 twice a day, up to 50 mg a dose",
+      "Capsules by surface area: 0.55 to 0.69 m2, 20 mg morning and 10 mg evening",
+      "0.70 to 0.89 m2, 20 mg twice a day",
+      "0.90 to 1.09 m2, 25 mg twice a day",
+      "1.10 to 1.29 m2, 30 mg twice a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Capsules must be swallowed whole. Granules are for younger children.",
+ "renal": [
+  "No change is needed."
+ ],
+ "hepatic": [
+  "Moderate disease: 20 mg/m2 twice a day.",
+  "Severe disease: no dose is known."
+ ],
+ "pregnancy": [
+  "It can harm the fetus. Use effective contraception."
+ ],
+ "lactation": [
+  "Do not breastfeed during treatment or for 1 week after."
+ ],
+ "moa": "Loss of neurofibromin leaves the RAS pathway switched on. Selumetinib blocks MEK, further down that pathway, and slows growth.",
+ "adverse": {
+  "common": [
+   "Vomiting, diarrhoea, rash, dry skin and sore nails are common."
+  ],
+  "serious": [
+   "The heart can pump less well, often without symptoms.",
+   "Fluid under the retina or a blocked retinal vein can take sight.",
+   "Muscle damage can occur."
+  ]
+ },
+ "interactions": [
+  "Fluconazole, clarithromycin, itraconazole and grapefruit raise its level. Reduce the dose.",
+  "Carbamazepine, phenytoin and rifampicin lower its level. Avoid them.",
+  "The capsules hold vitamin E, which adds to bleeding with warfarin or aspirin."
+ ],
+ "contra": [
+  "None is listed in the US label."
+ ],
+ "cautions": [
+  "Blurred vision needs an eye examination within days."
+ ],
+ "admin": [
+  "Give it every 12 hours. The current US label allows it with or without food."
+ ],
+ "monitor": [
+  "Echocardiogram before, every 3 months in the first year, then every 6 months.",
+  "Eye examination before and regularly after.",
+  "Check creatine kinase before and if muscles hurt."
+ ],
+ "refs": [
+  "r13_selumetinib",
+  "r13_selumetinib_eu"
+ ],
+ "boxed": [],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

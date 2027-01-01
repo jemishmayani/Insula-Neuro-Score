@@ -1,0 +1,101 @@
+{
+ "summary": "Bisacodyl makes the large bowel contract. In neurosurgery it prevents straining on opioids, and the suppository starts a planned bowel routine after spinal cord injury. It is not for a blocked bowel.",
+ "adult": [
+  {
+   "for": "Constipation",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "5 to 10 mg at night"
+     ]
+    },
+    {
+     "route": "Rectal",
+     "lines": [
+      "One 10 mg suppository in the morning"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Bowel routine after spinal cord injury",
+   "routes": [
+    {
+     "route": "Rectal",
+     "lines": [
+      "One 10 mg suppository at the same time each day or every second day",
+      "Follow it with digital stimulation if reflexes are present"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Constipation, 4 to 10 years, on medical advice",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "5 mg at night"
+     ]
+    },
+    {
+     "route": "Rectal",
+     "lines": [
+      "One 5 mg suppository in the morning"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "From 10 years the adult dose is used. Do not use it under 4 years.",
+ "renal": [
+  "No change is needed."
+ ],
+ "hepatic": [
+  "No change is needed."
+ ],
+ "pregnancy": [
+  "Occasional use is accepted when diet and macrogol fail."
+ ],
+ "lactation": [
+  "It does not pass into milk in amounts that matter."
+ ],
+ "moa": "Bacteria and enzymes in the bowel change it into a form that stimulates nerves in the wall and draws water into the bowel.",
+ "adverse": {
+  "common": [
+   "Cramps, diarrhoea and nausea may occur."
+  ],
+  "serious": [
+   "Low potassium and dehydration can follow long use.",
+   "Fainting has been reported."
+  ]
+ },
+ "interactions": [
+  "Milk, antacids and acid suppressants can dissolve the coating too early. Leave 1 hour between them.",
+  "Diuretics and steroids add to low potassium."
+ ],
+ "contra": [
+  "Do not give it in a blocked bowel, acute abdomen or severe dehydration."
+ ],
+ "cautions": [
+  "In cord injury above T6, rectal treatment can set off autonomic dysreflexia. Use lidocaine gel, and watch the blood pressure.",
+  "In a flaccid bowel (conus or cauda equina) the suppository often does not work."
+ ],
+ "admin": [
+  "Swallow the tablet whole. Do not crush it for a feeding tube.",
+  "Place the suppository against the bowel wall and not inside stool."
+ ],
+ "monitor": [
+  "Keep a stool chart, and check potassium in long use."
+ ],
+ "refs": [
+  "r13_bisacodyl"
+ ],
+ "boxed": [],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

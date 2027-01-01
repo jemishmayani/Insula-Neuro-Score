@@ -1,14 +1,15 @@
 title: Antithrombotic drugs before and after neurosurgery
 group: Perioperative neurosurgery
 summary: When to stop and restart warfarin, direct oral anticoagulants, heparin and antiplatelet drugs around intracranial and spinal surgery.
-keywords: antithrombotic, anticoagulant, antiplatelet, bridging, stop before surgery, warfarin, apixaban, rivaroxaban, dabigatran, doac, noac, clopidogrel, aspirin, ticagrelor, prasugrel, lmwh, perioperative
-drugs: warfarin, apixaban, rivaroxaban, dabigatran, aspirin, clopidogrel, ticagrelor, prasugrel, heparin, enoxaparin, vitamin-k, edoxaban
+keywords: antithrombotic, blood thinner, acenocoumarol, dalteparin, anticoagulant, antiplatelet, bridging, stop before surgery, warfarin, apixaban, rivaroxaban, dabigatran, doac, noac, clopidogrel, aspirin, ticagrelor, prasugrel, lmwh, perioperative
+drugs: acenocoumarol, dalteparin, warfarin, apixaban, rivaroxaban, dabigatran, aspirin, clopidogrel, ticagrelor, prasugrel, heparin, enoxaparin, vitamin-k, edoxaban
 ---
 Bleeding inside the skull or spinal canal causes injury at a volume that would be harmless elsewhere, so intracranial and spinal surgery and neuraxial procedures all count as high bleeding risk. [p3_douketis2022] For every patient, weigh the risk of thrombosis without the drug against the risk of bleeding with it, and write down who decided and when the drug will restart.
 
 Table: Stopping before high-bleeding-risk surgery (normal kidney function) [p3_douketis2022]
 | Drug | Last dose before surgery | Restart after |
 | Warfarin | At least 5 days | 12–24 h if haemostasis secure (often later after craniotomy) |
+| Acenocoumarol | 2–3 days | As for warfarin |
 | Apixaban, rivaroxaban, edoxaban | 2 days off (last dose day -3) | 48–72 h |
 | Dabigatran, GFR 50 or more | 2 days off | 48–72 h |
 | Dabigatran, GFR under 50 | 4 days off | 48–72 h |

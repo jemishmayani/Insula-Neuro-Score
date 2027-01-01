@@ -1,0 +1,83 @@
+{
+ "summary": "Nalbuphine is about as strong as morphine for pain, but its effect on breathing levels off at about 30 mg. It is widely used in Indian theatres. It blocks the mu receptor, so it can undo fentanyl or morphine and start withdrawal in someone who takes opioids. Sedation can hide a change in consciousness.",
+ "adult": [
+  {
+   "for": "Moderate to severe pain",
+   "routes": [
+    {
+     "route": "IV, IM or under the skin",
+     "lines": [
+      "10 mg for a 70 kg adult, every 3 to 6 hours as needed",
+      "No more than 20 mg a dose and 160 mg a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Added to general anaesthesia",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "0.3 to 3 mg/kg over 10 to 15 minutes at induction",
+      "Then 0.25 to 0.5 mg/kg as needed"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "The US label gives no established dose under 18 years.",
+ "renal": [
+  "Use less, and watch for sedation."
+ ],
+ "hepatic": [
+  "Use less, because the liver clears it."
+ ],
+ "pregnancy": [
+  "Use near delivery can slow the baby's breathing and heart."
+ ],
+ "lactation": [
+  "Small amounts pass into milk. Watch the baby for sleepiness."
+ ],
+ "moa": "It relieves pain through kappa receptors. It blocks mu receptors, which limits its effect on breathing and lets it reverse itching from other opioids.",
+ "adverse": {
+  "common": [
+   "Sleepiness is the most common (36%).",
+   "Sweating, nausea, dizziness and a dry mouth may occur."
+  ],
+  "serious": [
+   "Breathing can slow or stop, most with other sedatives.",
+   "Withdrawal can start in people who depend on opioids."
+  ]
+ },
+ "interactions": [
+  "Benzodiazepines, propofol, alcohol and other sedatives add to slow breathing.",
+  "It weakens fentanyl, morphine and other mu opioids.",
+  "Serotonergic medicines can add to serotonin syndrome."
+ ],
+ "contra": [
+  "Do not give it in severe respiratory depression or severe asthma.",
+  "Do not give it in a blocked bowel."
+ ],
+ "cautions": [
+  "With raised intracranial pressure, carbon dioxide from slow breathing raises it further.",
+  "Do not give it to a patient on regular opioids."
+ ],
+ "admin": [
+  "Inject it slowly.",
+  "Keep naloxone ready. It reverses nalbuphine."
+ ],
+ "monitor": [
+  "Watch breathing rate, oxygen, sedation and pupils."
+ ],
+ "boxed": [
+  "Slow breathing, addiction, and deep sedation with benzodiazepines."
+ ],
+ "refs": [
+  "r13_nalbuphine"
+ ],
+ "paeds": [],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

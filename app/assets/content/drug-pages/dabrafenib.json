@@ -1,0 +1,106 @@
+{
+ "summary": "Dabrafenib is given with trametinib for tumours that carry the BRAF V600E mutation, including glioma in children. In low-grade glioma the pair worked better than carboplatin with vincristine. Test the tumour first. It makes a tumour without the mutation grow faster. Fever is the usual problem.",
+ "adult": [
+  {
+   "for": "BRAF V600E tumour, with trametinib",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "150 mg twice a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "BRAF V600E glioma, 1 year and older, with trametinib: capsules",
+   "routes": [
+    {
+     "route": "Oral, twice a day",
+     "lines": [
+      "26 to 37 kg: 75 mg a dose",
+      "38 to 50 kg: 100 mg a dose",
+      "51 kg and over: 150 mg a dose"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "The same: 10 mg dispersible tablets",
+   "routes": [
+    {
+     "route": "Oral, twice a day",
+     "lines": [
+      "8 to 9 kg: 20 mg a dose",
+      "10 to 13 kg: 30 mg a dose",
+      "14 to 17 kg: 40 mg a dose",
+      "18 to 21 kg: 50 mg a dose",
+      "22 to 25 kg: 60 mg a dose",
+      "26 to 29 kg: 70 mg a dose",
+      "30 to 33 kg: 80 mg a dose",
+      "34 to 37 kg: 90 mg a dose",
+      "38 to 41 kg: 100 mg a dose",
+      "42 to 45 kg: 110 mg a dose",
+      "46 to 50 kg: 130 mg a dose",
+      "51 kg and over: 150 mg a dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Capsules and dispersible tablets are not exchanged milligram for milligram.",
+ "renal": [
+  "No change in mild or moderate disease."
+ ],
+ "hepatic": [
+  "No change in mild disease. It was not studied beyond that."
+ ],
+ "pregnancy": [
+  "It can harm the fetus. Use effective contraception. It weakens hormonal contraceptives."
+ ],
+ "lactation": [
+  "Do not breastfeed during treatment or for 2 weeks after."
+ ],
+ "moa": "It blocks the mutated BRAF enzyme, which otherwise signals the cell to divide without stopping.",
+ "adverse": {
+  "common": [
+   "Fever, tiredness, rash, headache and joint pain are common."
+  ],
+  "serious": [
+   "Severe fever with low blood pressure can occur.",
+   "New skin cancers can occur.",
+   "Bleeding can occur, in the brain too.",
+   "High glucose and inflammation in the eye can occur."
+  ]
+ },
+ "interactions": [
+  "It lowers dexamethasone, hormonal contraceptives, warfarin and many other medicines.",
+  "Ketoconazole, clarithromycin and gemfibrozil raise its level.",
+  "Phenytoin, carbamazepine and rifampicin lower its level. Levetiracetam does not."
+ ],
+ "contra": [
+  "Do not give it for a tumour without a BRAF V600 mutation."
+ ],
+ "cautions": [
+  "Stop it during fever, and start again when the fever has gone for 24 hours.",
+  "Take care in G6PD deficiency."
+ ],
+ "admin": [
+  "Give it on an empty stomach: 1 hour before or 2 hours after food.",
+  "Do not open or crush the capsule."
+ ],
+ "monitor": [
+  "Skin check before and every 2 months.",
+  "Glucose, echocardiogram (with trametinib) and eyes."
+ ],
+ "refs": [
+  "r13_dabrafenib",
+  "r13_dabrafenib_eu"
+ ],
+ "boxed": [],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

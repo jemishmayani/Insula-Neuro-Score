@@ -40,6 +40,14 @@ aciclovir p {a<1} | Under 34 weeks: 20 mg/kg every 12 hours for 21 days
      20-20 mg/kg/dose n2,2 {a<7.8}
 aciclovir p {a<144} | 20 mg/kg every 8 hours for 7 days
      20-20 mg/kg/dose n3,3
+activated-pcc a | 20 units/kg once
+     20-20 units/kg/dose
+activated-pcc a | 50 units/kg once
+     50-50 units/kg/dose
+activated-pcc a | 50 to 100 units/kg every 6 to 12 hours, by site of bleeding
+     50-100 units/kg/dose n2,4
+activated-pcc a | No more than 100 units/kg a dose and 200 units/kg a day
+     LIMIT 100-100 units/kg/dose  ;  200-200 units/kg/day
 adenosine a | About 0.3 to 0.4 mg/kg ideal body weight
      0.3-0.4 mg/kg/dose
 adenosine p | Under 50 kg: 0.05 to 0.1 mg/kg, increased by 0.05 to 0.1 mg/kg steps to a maximum single dose of 0.3 mg/kg (label)
@@ -86,6 +94,10 @@ amikacin p {a<1} | Preterm: 7.5 mg/kg every 12 hours
      7.5-7.5 mg/kg/dose n2,2 {a<1}
 amikacin p | 22.5 mg/kg a day in 3 doses (every 8 hours), with levels (Infectious Diseases Society of America 2017)
      22.5-22.5 mg/kg/day n3,3
+aminocaproic-acid p | 100 mg/kg in the first hour, up to 5 g
+     100-100 mg/kg/dose cap5g/
+aminocaproic-acid p | Then 33.3 mg/kg an hour
+     33.3-33.3 mg/kg/h
 aminolevulinic-acid a | 20 mg/kg dissolved in 50 mL of water
      20-20 mg/kg/dose
 amiodarone a | 5 mg/kg over 20 minutes to 2 hours
@@ -400,6 +412,18 @@ cyproheptadine a | Maximum 0.5 mg/kg/day
      LIMIT 0.5-0.5 mg/kg/day
 penicillamine p | About 20 mg/kg/day in 2 to 3 doses, rounded to the nearest 250 mg (guideline)
      20-20 mg/kg/day n2,3
+dalteparin a | 200 units/kg once a day, up to 18000 units a day
+     200-200 units/kg/dose n1,1 cap18000units/day
+dalteparin a | Higher risk of bleeding: 100 units/kg twice a day
+     100-100 units/kg/dose n2,2
+dalteparin a | In cancer: 200 units/kg once a day for 30 days, then 150 units/kg once a day, up to 18000 units a day
+     200-200 units/kg/dose n1,1 cap18000units/day  ;  150-150 units/kg/dose n1,1 cap18000units/day
+dalteparin p | Birth to under 2 years: 150 units/kg a dose
+     150-150 units/kg/dose {a<24}
+dalteparin p | 2 to under 8 years: 125 units/kg a dose
+     125-125 units/kg/dose {a>=24a<96}
+dalteparin p | 8 to under 17 years: 100 units/kg a dose
+     100-100 units/kg/dose {a>=96a<204}
 dantrolene a | 2 to 2.5 mg/kg actual body weight as a rapid bolus, maximum 300 mg per dose (European Malignant Hyperthermia Group, 2024)
      2-2.5 mg/kg/dose cap300mg/dose
 dantrolene a | Older British guidance (Association of Anaesthetists, 2020) repeated 1 mg/kg every 5 minutes
@@ -750,6 +774,8 @@ indocyanine-green a | 0.2 to 0.5 mg/kg, often 25 mg, through a central or large 
      0.2-0.5 mg/kg/dose
 indocyanine-green a | Keep the total below about 2 mg/kg per day
      LIMIT 2-2 mg/kg/day
+insulin-glargine a | 0.2 units/kg once a day, up to 10 units
+     0.2-0.2 units/kg/dose n1,1 cap10units/
 insulin-regular a | Fixed rate 0.1 units/kg/h after fluids are started
      0.1-0.1 units/kg/h
 insulin-regular a | When glucose falls below 250 mg/dL (13.9 mmol/L), add 5 to 10% glucose and reduce to 0.05 units/kg/h
@@ -1030,6 +1056,10 @@ morphine p {a>=156a<216} | 2.5 to 10 mg over at least 5 minutes; infusion 20 mic
      20-20 micrograms/kg/h
 mycophenolate-mofetil p {a>=24a<228} | 600 mg/m2 twice daily; maximum 2 g a day
      600-600 mg/m2/dose n2,2 cap2g/day
+nalbuphine a | 0.3 to 3 mg/kg over 10 to 15 minutes at induction
+     0.3-3 mg/kg/dose
+nalbuphine a | Then 0.25 to 0.5 mg/kg as needed
+     0.25-0.5 mg/kg/dose
 naloxone p | 0.01 mg/kg; if no response give 0.1 mg/kg (US label)
      0.01-0.01 mg/kg/dose  ;  0.1-0.1 mg/kg/dose
 naloxone p | 0.005 to 0.01 mg/kg every 2 to 3 minutes until breathing recovers
@@ -1300,6 +1330,16 @@ rabies-immunoglobulin a | Human (HRIG): up to 20 IU/kg
      LIMIT 20-20 IU/kg/dose
 rabies-immunoglobulin a | Equine (ERIG): up to 40 IU/kg
      LIMIT 40-40 IU/kg/dose
+factor-viia a | 90 micrograms/kg every 2 hours until bleeding stops
+     90-90 micrograms/kg/dose n12,12
+factor-viia a | 15 to 30 micrograms/kg every 4 to 6 hours
+     15-30 micrograms/kg/dose n4,6
+factor-viia a | 90 micrograms/kg every 2 to 6 hours
+     90-90 micrograms/kg/dose n4,12
+factor-viia a | 90 micrograms/kg once
+     90-90 micrograms/kg/dose
+factor-viia p | 90 micrograms/kg every 2 hours until bleeding stops
+     90-90 micrograms/kg/dose n12,12
 remifentanil a | 0.5 to 1 microgram/kg/min with a hypnotic
      0.5-1 micrograms/kg/min
 remifentanil a | Optional bolus 1 microgram/kg over at least 30 seconds
@@ -1366,6 +1406,10 @@ rufinamide p {a>=12} | Target 45 mg/kg a day in 2 divided doses, up to 3200 mg a
      45-45 mg/kg/day n2,2 cap3200mg/day
 rufinamide p {a>=12} | On valproate: start below 10 mg/kg a day
      10-10 mg/kg/day
+selumetinib a | 25 mg/m2 twice a day, up to 50 mg a dose
+     25-25 mg/m2/dose n2,2 cap50mg/dose
+selumetinib p {a>=12} | 25 mg/m2 twice a day, up to 50 mg a dose
+     25-25 mg/m2/dose n2,2 cap50mg/dose
 sodium-bicarbonate a | 1 to 2 mmol/kg, repeated every 5 minutes to narrow the QRS
      1-2 mmol/kg/dose
 sodium-bicarbonate a | Aim for arterial pH 7.45 to 7.55; maximum about 6 mmol/kg
@@ -1500,6 +1544,16 @@ tirofiban a | 25 mcg/kg over 5 minutes or less
      25-25 micrograms/kg/dose
 tirofiban a | Then 0.15 mcg/kg/min for up to 18 hours
      0.15-0.15 micrograms/kg/min
+tobramycin a | 1 mg/kg every 8 hours
+     1-1 mg/kg/dose n3,3
+tobramycin a | Life-threatening infection: up to 1.66 mg/kg every 8 hours, then reduce
+     LIMIT 1.66-1.66 mg/kg/dose n3,3
+tobramycin a | No more than 5 mg/kg a day unless levels are checked
+     LIMIT 5-5 mg/kg/day
+tobramycin p {a>=0.2} | 2 to 2.5 mg/kg every 8 hours
+     2-2.5 mg/kg/dose n3,3
+tobramycin p {a<0.2} | Up to 4 mg/kg a day in 2 divided doses
+     LIMIT 4-4 mg/kg/day n2,2
 tocilizumab a | 6 mg/kg every 4 weeks; maximum 600 mg
      6-6 mg/kg/dose cap600mg/
 tocilizumab a | 30 kg or more: 8 mg/kg over 1 hour; maximum 800 mg
@@ -1629,4 +1683,4 @@ sodium-bicarbonate | Same mmol/kg doses as adults
 tacrolimus | Weight-based dose by organ, often higher per kg than adults, adjusted to trough level
 vasopressin | Add when noradrenaline reaches 0.25 to 0.5 micrograms/kg/minute (Surviving Sepsis Campaign 2021)
 vecuronium | 10 to 16 years: adult mg/kg doses
-984 amounts
+1013 amounts

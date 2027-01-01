@@ -1,0 +1,102 @@
+{
+ "summary": "Dalteparin prevents and treats clots, like enoxaparin, but is measured in units and not in milligrams. In neurosurgery it is used mainly for prevention, once the surgeon agrees. Protamine reverses only about 60% of it.",
+ "adult": [
+  {
+   "for": "Preventing deep vein thrombosis, medical patients and surgery",
+   "routes": [
+    {
+     "route": "Under the skin",
+     "lines": [
+      "5000 units once a day",
+      "Lower risk surgery: 2500 units once a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Treating venous thrombosis",
+   "routes": [
+    {
+     "route": "Under the skin",
+     "lines": [
+      "200 units/kg once a day, up to 18000 units a day",
+      "Higher risk of bleeding: 100 units/kg twice a day",
+      "In cancer: 200 units/kg once a day for 30 days, then 150 units/kg once a day, up to 18000 units a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Treating venous thrombosis",
+   "routes": [
+    {
+     "route": "Under the skin, twice a day",
+     "lines": [
+      "Birth to under 2 years: 150 units/kg a dose",
+      "2 to under 8 years: 125 units/kg a dose",
+      "8 to under 17 years: 100 units/kg a dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Adjust to the anti-Xa level. Vials that contain benzyl alcohol must not be used in newborns.",
+ "renal": [
+  "CrCl under 30 mL/min: check the anti-Xa level and lower the dose, or use unfractionated heparin."
+ ],
+ "hepatic": [
+  "Use it with care in severe disease."
+ ],
+ "pregnancy": [
+  "It does not cross the placenta and is widely used. Avoid vials with benzyl alcohol."
+ ],
+ "lactation": [
+  "Very little passes into milk."
+ ],
+ "moa": "It strengthens antithrombin, which then blocks factor Xa and, less, thrombin.",
+ "adverse": {
+  "common": [
+   "Bleeding and bruising at the injection site are common.",
+   "Liver enzymes may rise for a time."
+  ],
+  "serious": [
+   "Bleeding in the brain or round the spinal cord can occur.",
+   "Heparin-induced thrombocytopenia can occur."
+  ]
+ },
+ "interactions": [
+  "Antiplatelets, NSAIDs, SSRIs and other anticoagulants add to bleeding.",
+  "ACE inhibitors, ARBs and spironolactone add to high potassium."
+ ],
+ "contra": [
+  "Do not give it with active major bleeding.",
+  "Do not give it after heparin-induced thrombocytopenia.",
+  "Do not give treatment doses around spinal or epidural anaesthesia."
+ ],
+ "cautions": [
+  "To reverse it: protamine 1 mg for each 100 units given in the last 8 hours, up to 50 mg, by slow IV injection.",
+  "If bleeding goes on, a second dose of 0.5 mg for each 100 units can be given."
+ ],
+ "admin": [
+  "Inject it under the skin, and change the site each day.",
+  "Do not inject it into muscle.",
+  "Do not swap it unit for unit with another heparin."
+ ],
+ "monitor": [
+  "Follow platelets, haemoglobin and creatinine.",
+  "If an anti-Xa level is needed, take it 4 to 6 hours after the third or fourth dose."
+ ],
+ "boxed": [
+  "Bleeding round the spinal cord can follow spinal or epidural anaesthesia or lumbar puncture, with lasting paralysis."
+ ],
+ "refs": [
+  "r13_dalteparin",
+  "r13_dalteparin_uk",
+  "frontera2016"
+ ],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

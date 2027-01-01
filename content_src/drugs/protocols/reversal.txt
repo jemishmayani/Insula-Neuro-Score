@@ -1,8 +1,8 @@
 title: Reversing antithrombotic drugs in intracranial haemorrhage
 group: Neurocritical care
-summary: What to give, how much and how fast for warfarin, direct oral anticoagulants, heparins and antiplatelet drugs, and tranexamic acid after head injury.
-keywords: reversal, warfarin, pcc, vitamin k, dabigatran, idarucizumab, apixaban, rivaroxaban, andexanet, tranexamic, txa, protamine, desmopressin, platelet
-drugs: andexanet, apixaban, aspirin, clopidogrel, cryoprecipitate, dabigatran, desmopressin, edoxaban, fibrinogen-concentrate, fresh-frozen-plasma, heparin, idarucizumab, platelet-transfusion, prasugrel, protamine, pcc, rivaroxaban, ticagrelor, tranexamic-acid, vitamin-k, warfarin
+summary: What to give, how much and how fast for warfarin and acenocoumarol, direct oral anticoagulants, heparins, fondaparinux, thrombolytics and antiplatelet drugs, and tranexamic acid after head injury.
+keywords: reversal, blood thinner, antidote, high inr, acenocoumarol, dalteparin, fondaparinux, alteplase, thrombolytic, tirofiban, warfarin, pcc, vitamin k, dabigatran, idarucizumab, apixaban, rivaroxaban, andexanet, tranexamic, txa, protamine, desmopressin, platelet
+drugs: acenocoumarol, activated-pcc, factor-viia, aminocaproic-acid, dalteparin, enoxaparin, fondaparinux, argatroban, bivalirudin, alteplase, tenecteplase, tirofiban, eptifibatide, cangrelor, andexanet, apixaban, aspirin, clopidogrel, cryoprecipitate, dabigatran, desmopressin, edoxaban, fibrinogen-concentrate, fresh-frozen-plasma, heparin, idarucizumab, platelet-transfusion, prasugrel, protamine, pcc, rivaroxaban, ticagrelor, tranexamic-acid, vitamin-k, warfarin
 ---
 A haematoma expands fastest in the first hours, and an anticoagulant prolongs that period. Reversal therefore starts within 60 minutes of arrival, before every result is back. [aha_ich26] In the first few minutes:
 1. Stop the drug.
@@ -10,8 +10,8 @@ A haematoma expands fastest in the first hours, and an anticoagulant prolongs th
 3. Send INR, aPTT, platelet count, fibrinogen and creatinine, and an anti-Xa level if it is available quickly.
 4. Order the reversal agent at the same time as the CT.
 
-# Warfarin
-With an INR of 2.0 or more, 4-factor prothrombin complex concentrate (PCC) is recommended over plasma, because it corrects the INR within minutes in a small volume. With an INR of 1.3 to 1.9, PCC may be reasonable. [aha_ich26] Vitamin K 10 mg is given once by slow intravenous infusion straight afterwards. The factors in PCC last only 6 to 24 hours, and without vitamin K the INR rises again. Repeat the INR 15 to 60 minutes after the dose and again at 6 to 8 hours. [frontera2016]
+# Warfarin and acenocoumarol
+The two are reversed in the same way. With an INR of 2.0 or more, 4-factor prothrombin complex concentrate (PCC) is recommended over plasma, because it corrects the INR within minutes in a small volume. With an INR of 1.3 to 1.9, PCC may be reasonable. [aha_ich26] Vitamin K 10 mg is given once by slow intravenous infusion straight afterwards. The factors in PCC last only 6 to 24 hours, and without vitamin K the INR rises again. Repeat the INR 15 to 60 minutes after the dose and again at 6 to 8 hours. [frontera2016]
 
 Table: Doses for reversal (adults) [d04_kcentra,frontera2016,aha_ich26,ncs_rev26]
 | Drug or situation | Give |
@@ -24,20 +24,37 @@ Table: Doses for reversal (adults) [d04_kcentra,frontera2016,aha_ich26,ncs_rev26
 | Unfractionated heparin | Protamine 1 mg per 100 units given in the last 2 to 3 h, maximum 50 mg |
 | Enoxaparin, within 8 h | Protamine 1 mg per 1 mg of enoxaparin, maximum 50 mg |
 | Enoxaparin, after 8 h or a second dose | Protamine 0.5 mg per 1 mg of enoxaparin |
+| Dalteparin, within 8 h | Protamine 1 mg per 100 units of dalteparin, maximum 50 mg |
+| Fondaparinux | Activated PCC 20 units/kg; if it cannot be given, recombinant factor VIIa 90 mcg/kg. Protamine does not work |
+| Argatroban, bivalirudin | Stop the infusion. There is no antidote, and the effect fades within hours |
+| Alteplase, tenecteplase within 24 h | Cryoprecipitate 10 units, then to a fibrinogen of 150 mg/dL or more. If it cannot be given, tranexamic acid 10 to 15 mg/kg over 20 min, or aminocaproic acid 4 to 5 g |
+| Tirofiban, eptifibatide, cangrelor | Stop the infusion. The effect of cangrelor fades in about 1 h and of the others in 4 to 8 h |
 Note: PCC doses for warfarin are those of the Kcentra label, by actual weight up to 100 kg. Products differ, so check the vial and the local protocol.
 
 Plasma is slower than PCC, corrects the INR less completely and carries a volume of about a litre in an adult, which can precipitate heart failure. Give it only when PCC is not available, and order PCC from a nearby centre at the same time if transfer will take long.
 
+# High INR without bleeding
+Table: Warfarin or acenocoumarol, no bleeding, no surgery planned [ash_vka18]
+| INR | What to do |
+| Above range, under 4.5 | Lower or miss a dose |
+| 4.5 to 10 | Miss 1 or 2 doses. Vitamin K is not needed as a routine |
+| Above 10 | Stop it, and give vitamin K 2.5 to 5 mg by mouth |
+
+Repeat the INR within 24 hours. Look for the cause, which is often a new antibiotic or poor intake. A head injury or a new headache with a high INR needs a CT, whatever the INR.
+
 # Direct oral anticoagulants
-Factor Xa inhibitors have no simple bedside test, so treatment is based on the time of the last dose and on kidney function. The 2026 Neurocritical Care Society guideline suggests 4-factor PCC over andexanet in both spontaneous and traumatic haemorrhage. [ncs_rev26,aha_ich26] In ANNEXA-I andexanet gave better haemostasis than usual care, but with more thrombotic events and no gain in function. [annexa_i] Dabigatran has a specific antidote, idarucizumab, and can also be removed by haemodialysis. Activated charcoal helps when the last dose was taken within 2 hours. [frontera2016]
+Factor Xa inhibitors have no simple bedside test, so treatment is based on the time of the last dose and on kidney function. The 2026 Neurocritical Care Society guideline suggests 4-factor PCC over andexanet in both spontaneous and traumatic haemorrhage. [ncs_rev26,aha_ich26] In ANNEXA-I andexanet gave better haemostasis than usual care, but with more thrombotic events and no gain in function. [annexa_i] Its sale in the United States ended in December 2025, and it is not approved in India. [fda_andex25] Dabigatran has a specific antidote, idarucizumab, and can also be removed by haemodialysis. Activated charcoal helps when the last dose was taken within 2 hours. [frontera2016]
 
 # Heparins
 Protamine neutralises unfractionated heparin completely. It neutralises only about 60% of the anti-Xa activity of enoxaparin. Inject it slowly, because fast injection causes hypotension, bradycardia and pulmonary hypertension. If about 30 minutes have passed since the heparin stopped, half the dose may be enough. [frontera2016]
 
 # Antiplatelet drugs
-Do not transfuse platelets in spontaneous haemorrhage when no operation is planned. In the PATCH trial transfusion increased death and dependence. [ncs_rev26,aha_ich26,nc_patch] Platelets are suggested for a patient on aspirin who is going for neurosurgery for spontaneous haemorrhage. In traumatic haemorrhage the 2026 Neurocritical Care Society update makes no recommendation either way. [ncs_rev26,aha_ich26] The benefit of desmopressin is uncertain. The 2016 Neurocritical Care Society guideline used 0.4 mcg/kg IV once. [ncs_rev26,aha_ich26,frontera2016]
+No drug reverses aspirin, clopidogrel, prasugrel or ticagrelor. Do not transfuse platelets in spontaneous haemorrhage when no operation is planned. In the PATCH trial transfusion increased death and dependence. [ncs_rev26,aha_ich26,nc_patch] Platelets are suggested for a patient on aspirin who is going for neurosurgery for spontaneous haemorrhage. In traumatic haemorrhage the 2026 Neurocritical Care Society update makes no recommendation either way. [ncs_rev26,aha_ich26] The benefit of desmopressin is uncertain. The 2016 Neurocritical Care Society guideline used 0.4 mcg/kg IV once. [ncs_rev26,aha_ich26,frontera2016]
 
 # Traumatic haemorrhage
 Tranexamic acid is given within 3 hours of a head injury, as 1 g IV over 10 minutes and then 1 g over 8 hours. The benefit is greatest when it is given early. [crash3] When clotting is abnormal, treatment guided by viscoelastic tests (TEG or ROTEM) is suggested where they are available. [ncs_rev26]
 
 ! Every reversal agent leaves the patient at risk of the thrombosis for which the drug was prescribed. Start mechanical prophylaxis at once, and plan when to restart anticoagulation before discharge from intensive care.
+
+verify: The tranexamic acid dose after thrombolysis, the protamine dose for dalteparin and the doses for fondaparinux follow the 2016 Neurocritical Care Society guideline. Check them against your haematology protocol.
+verify: The oral vitamin K dose for a high INR without bleeding differs between guidelines (2.5 to 5 mg).

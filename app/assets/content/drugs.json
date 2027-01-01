@@ -82,7 +82,9 @@
    "topics": [
     "reversal",
     "periop-antithrombotic",
-    "vte-neuro"
+    "lp-antithrombotic",
+    "vte-neuro",
+    "hit"
    ]
   },
   {
@@ -349,6 +351,12 @@
   "p3_berge2021": "Berge E, Whiteley W, Audebert H, et al. European Stroke Organisation (ESO) guidelines on intravenous thrombolysis for acute ischaemic stroke. Eur Stroke J. 2021;6(1):I-LXII.",
   "p3_boyer2005": "Boyer EW, Shannon M. The serotonin syndrome. N Engl J Med. 2005;352(11):1112-1120.",
   "p3_donovan2023": "Donovan J, Bang ND, Imran D, et al. Adjunctive dexamethasone for tuberculous meningitis in HIV-positive adults (ACT HIV). N Engl J Med. 2023;389(15):1357-1367.",
+  "asra25": "Kopp SL, Vandermeulen E, McBane RD, et al. Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy: American Society of Regional Anesthesia and Pain Medicine evidence-based guidelines (fifth edition). Reg Anesth Pain Med. 2025.",
+  "asra_tab": "Neuraxial timing tables that follow the ASRA guideline: University of Washington (April 2024) and NYSORA.",
+  "ash_hit18": "Cuker A, Arepally GM, Chong BH, et al. American Society of Hematology 2018 guidelines for management of venous thromboembolism: heparin-induced thrombocytopenia. Blood Adv. 2018;2(22):3360-3392.",
+  "ts4": "4Ts scoring system, Table 1. Hematology Am Soc Hematol Educ Program. 2013;2013:668-674. doi:10.1182/asheducation-2013.1.668",
+  "ash_vka18": "Witt DM, Nieuwlaat R, Clark NP, et al. American Society of Hematology 2018 guidelines for management of venous thromboembolism: optimal management of anticoagulation therapy. Blood Adv. 2018;2(22):3257-3291.",
+  "fda_andex25": "US Food and Drug Administration. Safety communication on andexanet alfa: end of US sales on 22 December 2025.",
   "p3_douketis2022": "Douketis JD, Spyropoulos AC, Murad MH, et al. Perioperative management of antithrombotic therapy: an American College of Chest Physicians clinical practice guideline. Chest. 2022;162(5):e207-e243.",
   "p3_dunkley2003": "Dunkley EJC, Isbister GK, Sibbritt D, Dawson AH, Whyte IM. The Hunter Serotonin Toxicity Criteria: simple and accurate diagnostic decision rules for serotonin toxicity. QJM. 2003;96(9):635-642.",
   "p3_eddleston2008": "Eddleston M, Buckley NA, Eyer P, Dawson AH. Management of acute organophosphorus pesticide poisoning. Lancet. 2008;371(9612):597-607.",
@@ -1020,6 +1028,28 @@
   "r12_tamsulosin": "Tamsulosin hydrochloride capsules, US prescribing information (DailyMed setid 8150a710-aee5-4841-ae1b-7d2e61281a8f, updated July 2025).",
   "r12_metformin": "Glucophage (metformin hydrochloride) tablets, US prescribing information (DailyMed setid 4a0166c7-7097-4e4a-9036-6c9a60d08fc6).",
   "r12_melatonin": "Circadin (melatonin) 2 mg prolonged-release tablets, EU summary of product characteristics, updated July 2025.",
+  "r13_aceno": "Acenocoumarol 1 mg tablets, UK summary of product characteristics (emc 2058), updated July 2025.",
+  "r13_aceno_in": "Acenocoumarol: a review. J Assoc Physicians India (pharmacokinetics and Indian dosing).",
+  "r13_dalteparin": "Dalteparin sodium injection, US prescribing information (DailyMed setid 23527b8b-9b28-4e6d-9751-33b143975ac7).",
+  "r13_dalteparin_uk": "Dalteparin sodium 100,000 IU/4 mL multidose vial, UK summary of product characteristics (emc 4253).",
+  "r13_apcc": "Anti-inhibitor coagulant complex (activated prothrombin complex concentrate), AHFS monograph.",
+  "r13_apcc_rev": "Awad NI, Cocchio C. Activated prothrombin complex concentrates for the reversal of anticoagulant-associated coagulopathy. P T. 2013;38(11):696-701.",
+  "r13_fviia": "Coagulation factor VIIa (recombinant) injection, US prescribing information, Novo Nordisk.",
+  "r13_eaca": "Aminocaproic acid injection, US prescribing information, and AHFS monograph.",
+  "r13_glargine": "Insulin glargine 100 units/mL injection, US prescribing information, 2026.",
+  "r13_nalbuphine": "Nalbuphine hydrochloride injection, US prescribing information (DailyMed setid 6025e8d4-5083-4c3a-58a0-050e7b0b6150).",
+  "r13_bisacodyl": "Bisacodyl 5 mg tablets and 10 mg suppositories, Medsafe New Zealand data sheet, April 2024; UK summary of product characteristics (emc 2341).",
+  "r13_venlafaxine": "Venlafaxine extended-release capsules, US prescribing information (DailyMed setid d962f5af-7642-4c6e-b7be-3e089fe48873), updated October 2025.",
+  "r13_aripiprazole": "Aripiprazole tablets, US prescribing information (DailyMed setid 52cc86ba-2c4f-1aba-e063-6294a90a844e), updated May 2026.",
+  "r13_tobramycin": "Tobramycin injection, US prescribing information, Pfizer; UK summary of product characteristics (emc 10194).",
+  "r13_idsa17": "Tunkel AR, Hasbun R, Bhimraj A, et al. 2017 Infectious Diseases Society of America's clinical practice guidelines for healthcare-associated ventriculitis and meningitis. Clin Infect Dis. 2017;64(6):e34-e65.",
+  "r13_selumetinib": "Selumetinib capsules and oral granules, US prescribing information, 2026.",
+  "r13_selumetinib_eu": "Selumetinib hard capsules, EU summary of product characteristics (European Medicines Agency).",
+  "r13_dabrafenib": "Dabrafenib capsules and tablets for oral suspension, US prescribing information, 2026.",
+  "r13_dabrafenib_eu": "Dabrafenib 10 mg dispersible tablets, EU summary of product characteristics (European Medicines Agency).",
+  "r13_trametinib": "Trametinib tablets and oral solution, US prescribing information, 2026.",
+  "r13_opicapone": "Opicapone capsules, US prescribing information, updated February 2025.",
+  "r13_inebilizumab": "Inebilizumab injection, US prescribing information, and EU summary of product characteristics (European Medicines Agency).",
   "d01_mannitol_dm": "Mannitol injection (Osmitrol) prescribing information. DailyMed, US National Library of Medicine; label revised 2023.",
   "d01_dexa_dm": "Dexamethasone sodium phosphate injection prescribing information, Fresenius Kabi USA, revised Oct 2024 (DailyMed setid 4fedef4f-ec96-4f36-b2f0-01e243e3b89e).",
   "d01_solumedrol_pi": "Solu-Medrol (methylprednisolone sodium succinate for injection) prescribing information, Pfizer (pfizermedical.com), accessed Dec 2026.",
@@ -1214,7 +1244,10 @@
     "cryoprecipitate",
     "platelet-transfusion",
     "fibrinogen-concentrate",
-    "etamsylate"
+    "etamsylate",
+    "activated-pcc",
+    "factor-viia",
+    "aminocaproic-acid"
    ]
   },
   {
@@ -1308,7 +1341,8 @@
     "sufentanil",
     "alfentanil",
     "methadone",
-    "pethidine"
+    "pethidine",
+    "nalbuphine"
    ]
   },
   {
@@ -1423,7 +1457,9 @@
     "argatroban",
     "edoxaban",
     "bivalirudin",
-    "fondaparinux"
+    "fondaparinux",
+    "acenocoumarol",
+    "dalteparin"
    ]
   },
   {
@@ -1454,7 +1490,8 @@
     "selegiline",
     "galantamine",
     "lecanemab",
-    "safinamide"
+    "safinamide",
+    "opicapone"
    ]
   },
   {
@@ -1472,7 +1509,8 @@
     "amifampridine",
     "satralizumab",
     "tocilizumab",
-    "ciclosporin"
+    "ciclosporin",
+    "inebilizumab"
    ]
   },
   {
@@ -1567,7 +1605,10 @@
     "vincristine",
     "everolimus",
     "procarbazine",
-    "carboplatin"
+    "carboplatin",
+    "selumetinib",
+    "dabrafenib",
+    "trametinib"
    ]
   },
   {
@@ -1598,7 +1639,9 @@
     "escitalopram",
     "sertraline",
     "mirtazapine",
-    "risperidone"
+    "risperidone",
+    "venlafaxine",
+    "aripiprazole"
    ]
   },
   {
@@ -1612,7 +1655,8 @@
    "id": "diabetes",
    "title": "Diabetes medicines",
    "drugs": [
-    "metformin"
+    "metformin",
+    "insulin-glargine"
    ]
   },
   {
@@ -1667,7 +1711,8 @@
    "title": "Aminoglycosides",
    "drugs": [
     "amikacin",
-    "gentamicin"
+    "gentamicin",
+    "tobramycin"
    ]
   },
   {
@@ -1804,15 +1849,22 @@
    "title": "Laxatives",
    "drugs": [
     "lactulose",
-    "macrogol"
+    "macrogol",
+    "bisacodyl"
    ]
   },
   {
    "id": "bladder",
-   "title": "Bladder medicines",
+   "title": "Bladder medicines (antimuscarinics)",
    "drugs": [
     "oxybutynin",
-    "solifenacin",
+    "solifenacin"
+   ]
+  },
+  {
+   "id": "alphablock",
+   "title": "Bladder medicines (alpha blockers)",
+   "drugs": [
     "tamsulosin"
    ]
   },
@@ -2909,6 +2961,7 @@
    ],
    "drugs": [
     "alteplase",
+    "aminocaproic-acid",
     "aspirin",
     "clopidogrel",
     "labetalol",
@@ -9681,6 +9734,7 @@
    "drugs": [
     "dexamethasone",
     "glucose-iv",
+    "insulin-glargine",
     "insulin-regular",
     "thiamine"
    ],
@@ -9891,6 +9945,7 @@
     "rimegepant",
     "sumatriptan",
     "topiramate",
+    "venlafaxine",
     "verapamil",
     "zolmitriptan"
    ],
@@ -10151,6 +10206,236 @@
    "scores": [
     "gcs"
    ],
+   "consent": []
+  },
+  {
+   "id": "hit",
+   "group": "Neurocritical care",
+   "title": "Heparin-induced thrombocytopenia",
+   "summary": "Platelets fall 5 to 10 days after heparin and clots form. Score it, stop every source of heparin, and change to another anticoagulant.",
+   "keywords": [
+    "hit",
+    "hitt",
+    "heparin induced thrombocytopenia",
+    "low platelets on heparin",
+    "4ts",
+    "4t score",
+    "pf4",
+    "argatroban",
+    "platelet fall"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Antibodies to heparin and platelet factor 4 switch platelets on. The count falls, but the danger is clotting and not bleeding: a third to a half of patients form a clot.",
+       [
+        "ash_hit18"
+       ]
+      ],
+      [
+       "Any dose of any heparin can cause it, including line flushes, heparin in angiography and coated catheters. Unfractionated heparin causes it more often than low molecular weight heparin.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "How likely is it?"
+    },
+    {
+     "t": {
+      "title": "The 4Ts score",
+      "cols": [
+       "Feature",
+       "2 points",
+       "1 point",
+       "0 points"
+      ],
+      "rows": [
+       [
+        "Thrombocytopenia",
+        "Fall over 50%, and lowest count 20 or more",
+        "Fall 30 to 50%, or lowest count 10 to 19",
+        "Fall under 30%, or lowest count under 10"
+       ],
+       [
+        "Timing",
+        "Clear start on day 5 to 10, or within 1 day if heparin was given in the last 30 days",
+        "Fits day 5 to 10 but not clear, after day 10, or within 1 day if heparin was given 30 to 100 days ago",
+        "Before day 4 with no recent heparin"
+       ],
+       [
+        "Thrombosis",
+        "New clot, skin necrosis, or a reaction to an IV dose",
+        "Growing or repeated clot, red skin lesions, or a clot suspected",
+        "None"
+       ],
+       [
+        "Other cause",
+        "None seen",
+        "Possible",
+        "Definite"
+       ]
+      ],
+      "src": [
+       "ts4",
+       "ash_hit18"
+      ],
+      "note": "Counts are in thousands per microlitre (20 means 20,000). 0 to 3 is low, 4 to 5 is intermediate, 6 to 8 is high."
+     }
+    },
+    {
+     "ul": [
+      [
+       [
+        "A low score makes it very unlikely. Do not send the antibody test and do not change the treatment.",
+        [
+         "ash_hit18"
+        ]
+       ]
+      ],
+      [
+       [
+        "After a craniotomy or subarachnoid haemorrhage other causes are common: blood loss, dilution, sepsis, valproate, antibiotics. Score again each day.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "If the score is 4 or more"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Stop all heparin: infusion, low molecular weight heparin, flushes and coated lines. Write it on the allergy chart.",
+        []
+       ]
+      ],
+      [
+       [
+        "Start another anticoagulant, even without a clot, unless the bleeding risk forbids it. Agree this with the neurosurgeon and haematologist.",
+        [
+         "ash_hit18"
+        ]
+       ]
+      ],
+      [
+       [
+        "Send the PF4 antibody test, and a functional test if it is positive.",
+        []
+       ]
+      ],
+      [
+       [
+        "Scan the leg veins.",
+        []
+       ]
+      ],
+      [
+       [
+        "Do not give warfarin or acenocoumarol until the platelets are 150 or more. Early use can cause gangrene of a limb. If one was already started, give vitamin K.",
+        []
+       ]
+      ],
+      [
+       [
+        "Do not transfuse platelets unless there is bleeding or an operation.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Which anticoagulant?"
+    },
+    {
+     "t": {
+      "title": "Choices",
+      "cols": [
+       "Medicine",
+       "Suits",
+       "Watch"
+      ],
+      "rows": [
+       [
+        "Argatroban",
+        "Critically ill, kidney failure, surgery may be needed",
+        "Lower dose in liver disease; raises the INR"
+       ],
+       [
+        "Bivalirudin",
+        "Critically ill, endovascular procedure",
+        "Kidney function"
+       ],
+       [
+        "Fondaparinux",
+        "Stable patient with good kidneys",
+        "Lasts about 3 days, with no true antidote"
+       ],
+       [
+        "Rivaroxaban, apixaban",
+        "Stable patient who can swallow",
+        "Not with a major clot that may need a procedure"
+       ]
+      ],
+      "src": [
+       "ash_hit18"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "Just after neurosurgery a short-acting infusion is usually preferred, because it can be stopped. Doses are on the drug pages.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Later"
+    },
+    {
+     "p": [
+      [
+       "Continue for at least until the platelets recover, and about 3 months if there was a clot. Avoid heparin for life where possible. Tell the cath lab, the dialysis unit and the patient.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Falling platelets and a new deficit on heparin: think of stroke or cerebral venous thrombosis, and not only of bleeding.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The choice and the start time of an anticoagulant after recent neurosurgery are judgement. No trial covers it."
+   ],
+   "src": [
+    "ash_hit18",
+    "ts4"
+   ],
+   "drugs": [
+    "acenocoumarol",
+    "apixaban",
+    "argatroban",
+    "bivalirudin",
+    "dalteparin",
+    "enoxaparin",
+    "fondaparinux",
+    "heparin",
+    "platelet-transfusion",
+    "rivaroxaban",
+    "vitamin-k",
+    "warfarin"
+   ],
+   "scores": [],
    "consent": []
   },
   {
@@ -12764,6 +13049,243 @@
    "consent": []
   },
   {
+   "id": "lp-antithrombotic",
+   "group": "Perioperative neurosurgery",
+   "title": "Lumbar puncture and spinal procedures on blood thinners",
+   "summary": "How long to wait after each blood thinner before a lumbar puncture, lumbar drain, spinal or epidural, and when to start it again.",
+   "keywords": [
+    "lumbar puncture",
+    "lp",
+    "spinal tap",
+    "lumbar drain",
+    "spinal anaesthesia",
+    "epidural",
+    "neuraxial",
+    "blood thinner",
+    "anticoagulant",
+    "antiplatelet",
+    "enoxaparin before lp",
+    "clopidogrel lp",
+    "spinal haematoma",
+    "asra"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "A haematoma in the spinal canal is rare, but it can paralyse. The times below come from guidance for spinal and epidural anaesthesia.",
+       [
+        "asra25"
+       ]
+      ],
+      [
+       "Most units use them for an elective lumbar puncture or lumbar drain too, because a drain uses a large needle and stays in place.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Time to wait, with normal kidneys",
+      "cols": [
+       "Medicine",
+       "Before the needle",
+       "Start again after a single puncture"
+      ],
+      "rows": [
+       [
+        "Aspirin, NSAIDs",
+        "No wait, if it is the only one",
+        "At once"
+       ],
+       [
+        "Clopidogrel",
+        "5 to 7 days",
+        "At once without a loading dose; 6 h with one"
+       ],
+       [
+        "Ticagrelor",
+        "5 to 7 days",
+        "6 h"
+       ],
+       [
+        "Prasugrel",
+        "7 to 10 days",
+        "6 h"
+       ],
+       [
+        "Cangrelor",
+        "3 h",
+        "8 h"
+       ],
+       [
+        "Warfarin",
+        "5 days, and a normal INR",
+        "Same day"
+       ],
+       [
+        "Acenocoumarol",
+        "3 days, and a normal INR",
+        "Same day"
+       ],
+       [
+        "Heparin infusion",
+        "4 to 6 h, and a normal aPTT",
+        "1 h"
+       ],
+       [
+        "Heparin 5000 units under the skin",
+        "4 to 6 h",
+        "1 h"
+       ],
+       [
+        "Enoxaparin 40 mg or dalteparin 5000 units once a day",
+        "12 h",
+        "12 h"
+       ],
+       [
+        "Enoxaparin or dalteparin, treatment dose",
+        "24 h",
+        "24 h"
+       ],
+       [
+        "Apixaban, rivaroxaban, edoxaban, full dose",
+        "72 h",
+        "6 h"
+       ],
+       [
+        "Dabigatran, CrCl 50 or more",
+        "72 h",
+        "6 h"
+       ],
+       [
+        "Dabigatran, CrCl 30 to 49",
+        "120 h",
+        "6 h"
+       ],
+       [
+        "Fondaparinux",
+        "Avoid; about 3 to 4 days at the least",
+        "6 h"
+       ],
+       [
+        "Alteplase, tenecteplase",
+        "Avoid; 48 h at the least, with normal fibrinogen",
+        "No fixed time"
+       ]
+      ],
+      "src": [
+       "asra25",
+       "asra_tab"
+      ],
+      "note": "Wait longer with poor kidneys, older age or low weight. After a bloody or repeated puncture, wait 24 hours before a treatment dose."
+     }
+    },
+    {
+     "h": "When it cannot wait"
+    },
+    {
+     "p": [
+      [
+       "Suspected bacterial meningitis is the usual case.",
+       []
+      ]
+     ]
+    },
+    {
+     "ol": [
+      [
+       [
+        "Take blood cultures and give the antibiotics now. The lumbar puncture can follow.",
+        []
+       ]
+      ],
+      [
+       [
+        "Ask whether the result will change what you do today. Often the treatment can go on without it.",
+        []
+       ]
+      ],
+      [
+       [
+        "If it is truly needed, correct what can be corrected: vitamin K and PCC for warfarin, idarucizumab for dabigatran, protamine for heparin. Weigh this against the clot the medicine was preventing.",
+        []
+       ]
+      ],
+      [
+       [
+        "Let the most experienced person do it, with the smallest needle.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "A lumbar drain or epidural catheter"
+    },
+    {
+     "p": [
+      [
+       "Take the catheter out at the low point: at least 12 hours after a preventive dose of low molecular weight heparin. Give the next dose no sooner than 4 hours after it comes out. Do not give treatment doses of any blood thinner while it is in place.",
+       [
+        "asra25"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Afterwards"
+    },
+    {
+     "p": [
+      [
+       "Check leg power, saddle feeling and bladder every 4 hours for 24 hours in any patient who takes a blood thinner.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "New leg weakness, numbness or back pain after the procedure is a spinal haematoma until an MRI shows otherwise. Recovery is best when it is removed within 8 to 12 hours.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The times were read from hospital tables that follow the ASRA guideline, and not from the full fifth edition (2025). That edition also gives shorter times for low-dose direct oral anticoagulants, and accepts a drug level instead of a fixed time.",
+    "The restart times for ticagrelor, prasugrel, cangrelor and fondaparinux, and the wait for fondaparinux, differ between guidelines."
+   ],
+   "src": [
+    "asra25",
+    "asra_tab"
+   ],
+   "drugs": [
+    "acenocoumarol",
+    "alteplase",
+    "apixaban",
+    "aspirin",
+    "cangrelor",
+    "clopidogrel",
+    "dabigatran",
+    "dalteparin",
+    "edoxaban",
+    "enoxaparin",
+    "fondaparinux",
+    "heparin",
+    "platelet-transfusion",
+    "prasugrel",
+    "rivaroxaban",
+    "tenecteplase",
+    "ticagrelor",
+    "warfarin"
+   ],
+   "scores": [],
+   "consent": []
+  },
+  {
    "id": "malignant-hyperthermia",
    "group": "Neuro anaesthesia",
    "title": "Malignant hyperthermia",
@@ -14013,12 +14535,15 @@
     "bevacizumab",
     "carboplatin",
     "co-trimoxazole",
+    "dabrafenib",
     "dexamethasone",
     "leucovorin",
     "lomustine",
     "methotrexate",
     "procarbazine",
+    "selumetinib",
     "temozolomide",
+    "trametinib",
     "vincristine",
     "vorasidenib"
    ],
@@ -16299,6 +16824,7 @@
     "ibuprofen",
     "ketorolac",
     "morphine",
+    "nalbuphine",
     "oxycodone",
     "paracetamol",
     "ropivacaine",
@@ -16727,6 +17253,7 @@
     "domperidone",
     "entacapone",
     "levodopa-carbidopa",
+    "opicapone",
     "pramipexole",
     "quetiapine",
     "rasagiline",
@@ -16998,6 +17525,9 @@
    "summary": "When to stop and restart warfarin, direct oral anticoagulants, heparin and antiplatelet drugs around intracranial and spinal surgery.",
    "keywords": [
     "antithrombotic",
+    "blood thinner",
+    "acenocoumarol",
+    "dalteparin",
     "anticoagulant",
     "antiplatelet",
     "bridging",
@@ -17044,6 +17574,11 @@
         "Warfarin",
         "At least 5 days",
         "12–24 h if haemostasis secure (often later after craniotomy)"
+       ],
+       [
+        "Acenocoumarol",
+        "2–3 days",
+        "As for warfarin"
        ],
        [
         "Apixaban, rivaroxaban, edoxaban",
@@ -17169,10 +17704,12 @@
     "icu_ncs_vte"
    ],
    "drugs": [
+    "acenocoumarol",
     "apixaban",
     "aspirin",
     "clopidogrel",
     "dabigatran",
+    "dalteparin",
     "edoxaban",
     "enoxaparin",
     "heparin",
@@ -18972,9 +19509,18 @@
    "id": "reversal",
    "group": "Neurocritical care",
    "title": "Reversing antithrombotic drugs in intracranial haemorrhage",
-   "summary": "What to give, how much and how fast for warfarin, direct oral anticoagulants, heparins and antiplatelet drugs, and tranexamic acid after head injury.",
+   "summary": "What to give, how much and how fast for warfarin and acenocoumarol, direct oral anticoagulants, heparins, fondaparinux, thrombolytics and antiplatelet drugs, and tranexamic acid after head injury.",
    "keywords": [
     "reversal",
+    "blood thinner",
+    "antidote",
+    "high inr",
+    "acenocoumarol",
+    "dalteparin",
+    "fondaparinux",
+    "alteplase",
+    "thrombolytic",
+    "tirofiban",
     "warfarin",
     "pcc",
     "vitamin k",
@@ -19034,12 +19580,12 @@
      ]
     },
     {
-     "h": "Warfarin"
+     "h": "Warfarin and acenocoumarol"
     },
     {
      "p": [
       [
-       "With an INR of 2.0 or more, 4-factor prothrombin complex concentrate (PCC) is recommended over plasma, because it corrects the INR within minutes in a small volume. With an INR of 1.3 to 1.9, PCC may be reasonable.",
+       "The two are reversed in the same way. With an INR of 2.0 or more, 4-factor prothrombin complex concentrate (PCC) is recommended over plasma, because it corrects the INR within minutes in a small volume. With an INR of 1.3 to 1.9, PCC may be reasonable.",
        [
         "aha_ich26"
        ]
@@ -19095,6 +19641,26 @@
        [
         "Enoxaparin, after 8 h or a second dose",
         "Protamine 0.5 mg per 1 mg of enoxaparin"
+       ],
+       [
+        "Dalteparin, within 8 h",
+        "Protamine 1 mg per 100 units of dalteparin, maximum 50 mg"
+       ],
+       [
+        "Fondaparinux",
+        "Activated PCC 20 units/kg; if it cannot be given, recombinant factor VIIa 90 mcg/kg. Protamine does not work"
+       ],
+       [
+        "Argatroban, bivalirudin",
+        "Stop the infusion. There is no antidote, and the effect fades within hours"
+       ],
+       [
+        "Alteplase, tenecteplase within 24 h",
+        "Cryoprecipitate 10 units, then to a fibrinogen of 150 mg/dL or more. If it cannot be given, tranexamic acid 10 to 15 mg/kg over 20 min, or aminocaproic acid 4 to 5 g"
+       ],
+       [
+        "Tirofiban, eptifibatide, cangrelor",
+        "Stop the infusion. The effect of cangrelor fades in about 1 h and of the others in 4 to 8 h"
        ]
       ],
       "src": [
@@ -19115,6 +19681,43 @@
      ]
     },
     {
+     "h": "High INR without bleeding"
+    },
+    {
+     "t": {
+      "title": "Warfarin or acenocoumarol, no bleeding, no surgery planned",
+      "cols": [
+       "INR",
+       "What to do"
+      ],
+      "rows": [
+       [
+        "Above range, under 4.5",
+        "Lower or miss a dose"
+       ],
+       [
+        "4.5 to 10",
+        "Miss 1 or 2 doses. Vitamin K is not needed as a routine"
+       ],
+       [
+        "Above 10",
+        "Stop it, and give vitamin K 2.5 to 5 mg by mouth"
+       ]
+      ],
+      "src": [
+       "ash_vka18"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "Repeat the INR within 24 hours. Look for the cause, which is often a new antibiotic or poor intake. A head injury or a new headache with a high INR needs a CT, whatever the INR.",
+       []
+      ]
+     ]
+    },
+    {
      "h": "Direct oral anticoagulants"
     },
     {
@@ -19130,6 +19733,12 @@
        "In ANNEXA-I andexanet gave better haemostasis than usual care, but with more thrombotic events and no gain in function.",
        [
         "annexa_i"
+       ]
+      ],
+      [
+       "Its sale in the United States ended in December 2025, and it is not approved in India.",
+       [
+        "fda_andex25"
        ]
       ],
       [
@@ -19159,7 +19768,7 @@
     {
      "p": [
       [
-       "Do not transfuse platelets in spontaneous haemorrhage when no operation is planned. In the PATCH trial transfusion increased death and dependence.",
+       "No drug reverses aspirin, clopidogrel, prasugrel or ticagrelor. Do not transfuse platelets in spontaneous haemorrhage when no operation is planned. In the PATCH trial transfusion increased death and dependence.",
        [
         "ncs_rev26",
         "aha_ich26",
@@ -19211,26 +19820,42 @@
      ]
     }
    ],
-   "verify": [],
+   "verify": [
+    "The tranexamic acid dose after thrombolysis, the protamine dose for dalteparin and the doses for fondaparinux follow the 2016 Neurocritical Care Society guideline. Check them against your haematology protocol.",
+    "The oral vitamin K dose for a high INR without bleeding differs between guidelines (2.5 to 5 mg)."
+   ],
    "src": [
     "aha_ich26",
     "frontera2016",
     "d04_kcentra",
     "ncs_rev26",
+    "ash_vka18",
     "annexa_i",
+    "fda_andex25",
     "nc_patch",
     "crash3"
    ],
    "drugs": [
+    "acenocoumarol",
+    "activated-pcc",
+    "alteplase",
+    "aminocaproic-acid",
     "andexanet",
     "apixaban",
+    "argatroban",
     "aspirin",
+    "bivalirudin",
+    "cangrelor",
     "clopidogrel",
     "cryoprecipitate",
     "dabigatran",
+    "dalteparin",
     "desmopressin",
     "edoxaban",
+    "enoxaparin",
+    "eptifibatide",
     "fibrinogen-concentrate",
+    "fondaparinux",
     "fresh-frozen-plasma",
     "heparin",
     "idarucizumab",
@@ -19238,8 +19863,11 @@
     "prasugrel",
     "protamine",
     "pcc",
+    "factor-viia",
     "rivaroxaban",
+    "tenecteplase",
     "ticagrelor",
+    "tirofiban",
     "tranexamic-acid",
     "vitamin-k",
     "warfarin"
@@ -24095,6 +24723,7 @@
     "icu_chest_ufh"
    ],
    "drugs": [
+    "dalteparin",
     "enoxaparin",
     "fondaparinux",
     "heparin"
@@ -24510,6 +25139,129 @@
   }
  ],
  "drugs": [
+  {
+   "id": "acenocoumarol",
+   "name": "Acenocoumarol",
+   "class": "Vitamin K antagonist (short-acting)",
+   "topics": [
+    "reversal",
+    "periop-antithrombotic",
+    "hit",
+    "lp-antithrombotic"
+   ],
+   "pd": [
+    "It blocks vitamin K epoxide reductase, so the liver makes inactive factors II, VII, IX and X and proteins C and S."
+   ],
+   "pk": [
+    [
+     "Peak",
+     "1 to 3 h"
+    ],
+    [
+     "Half-life",
+     "8 to 11 h"
+    ],
+    [
+     "Protein binding",
+     "About 98%"
+    ],
+    [
+     "Metabolism",
+     "Liver, mainly by CYP2C9"
+    ],
+    [
+     "Effect on the INR",
+     "Begins in 1 to 2 days; fades about 2 days after stopping"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Treatment and prevention of venous thrombosis",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Atrial fibrillation",
+       "note": null
+      },
+      {
+       "text": "Mechanical heart valve",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Atrial fibrillation, venous thrombosis, mechanical valve",
+     "Start 2 to 4 mg once a day, with no loading dose; Adjust by the INR; most people need 1 to 8 mg a day; Target INR 2 to 3; higher for some mechanical valves; Lower starting doses in older, frail or malnourished patients"
+    ],
+    [
+     "Intracranial haemorrhage on acenocoumarol",
+     "Stop it; INR 2 or more: 4-factor prothrombin complex concentrate by INR and weight; Vitamin K 10 mg IV once, straight after; Repeat the INR at 15 to 60 minutes and at 6 to 8 hours"
+    ]
+   ],
+   "contra": [
+    "Do not give it in pregnancy.",
+    "Do not give it with active bleeding.",
+    "Do not give it just before or after surgery on the brain, spine or eye."
+   ],
+   "interactions": [
+    "Azoles, metronidazole, co-trimoxazole, macrolides, quinolones and amiodarone raise the INR.",
+    "Carbamazepine, phenobarbital, phenytoin and rifampicin lower it.",
+    "Antiplatelets, NSAIDs and SSRIs add to bleeding without changing the INR."
+   ],
+   "adverse": [
+    "Minor bleeding and bruising are common.",
+    "Major bleeding can occur, including in the brain.",
+    "Skin necrosis can occur in the first days, rarely."
+   ],
+   "monitor": [
+    "Check the INR every day at first, and then at least once a month.",
+    "Check it after any new antibiotic or antiseizure medicine."
+   ],
+   "special": [
+    "1 mg of acenocoumarol is not equal to 1 mg of warfarin. Never swap tablet for tablet.",
+    "Falls, age and uncontrolled blood pressure raise the risk of bleeding in the brain."
+   ],
+   "refs": [
+    "r13_aceno",
+    "r13_aceno_in",
+    "frontera2016",
+    "p3_douketis2022"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Anticoagulants are ISMP high-alert medicines. Check the drug, the dose and the weight with a second person."
+    },
+    {
+     "type": "dose_unit",
+     "text": "1 mg of acenocoumarol is not equal to 1 mg of warfarin."
+    },
+    {
+     "type": "pregnancy",
+     "text": "It can harm the fetus."
+    },
+    {
+     "type": "boxed",
+     "text": "Major or fatal bleeding. Check the INR regularly."
+    }
+   ],
+   "family": "anticoag",
+   "terms": [
+    "acenocoumarol",
+    "nicoumalone",
+    "acenocumarol"
+   ]
+  },
   {
    "id": "acetazolamide",
    "name": "Acetazolamide",
@@ -24933,6 +25685,110 @@
    "terms": [
     "acyclovir",
     "aciclovir"
+   ]
+  },
+  {
+   "id": "activated-pcc",
+   "name": "Activated prothrombin complex concentrate",
+   "class": "Clotting factor concentrate (factors II, IX, X and activated VII)",
+   "topics": [
+    "reversal"
+   ],
+   "pd": [
+    "It supplies factors that act after factor VIII in the clotting chain, some of them already active, so thrombin is made directly."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "15 to 30 min"
+    ],
+    [
+     "Effect",
+     "About 8 to 12 h"
+    ],
+    [
+     "Source",
+     "Human plasma, treated against viruses"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Haemophilia with inhibitors",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Intracranial haemorrhage on fondaparinux",
+       "note": "off-label"
+      },
+      {
+       "text": "Intracranial haemorrhage on dabigatran",
+       "note": "when idarucizumab is not available, off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Intracranial haemorrhage on fondaparinux (off-label)",
+     "20 units/kg once"
+    ],
+    [
+     "Intracranial haemorrhage on dabigatran, when idarucizumab is not available (off-label)",
+     "50 units/kg once"
+    ],
+    [
+     "Haemophilia with inhibitors",
+     "50 to 100 units/kg every 6 to 12 hours, by site of bleeding; No more than 100 units/kg a dose and 200 units/kg a day"
+    ]
+   ],
+   "contra": [
+    "Do not give it in DIC.",
+    "Do not give it with a fresh clot or embolism, unless the bleeding threatens life."
+   ],
+   "interactions": [
+    "Tranexamic acid and aminocaproic acid add to the risk of clots. Leave 6 to 12 hours between them.",
+    "With emicizumab it has caused clots and thrombotic microangiopathy."
+   ],
+   "adverse": [
+    "Headache, dizziness, nausea and rash may occur.",
+    "Stroke, heart attack, pulmonary embolism and DIC can occur, mostly above 200 units/kg a day.",
+    "Allergy can occur."
+   ],
+   "monitor": [
+    "Watch for chest pain, breathlessness and new deficits.",
+    "Repeat the CT to judge the effect. The clotting tests do not follow it well."
+   ],
+   "special": [
+    "Every agent that reverses a blood thinner can cause a clot, in an artery or a vein.",
+    "Write the full name. Staff have confused it with 4-factor prothrombin complex concentrate."
+   ],
+   "refs": [
+    "r13_apcc",
+    "r13_apcc_rev",
+    "frontera2016"
+   ],
+   "alerts": [
+    {
+     "type": "lasa",
+     "text": "It can be confused with ordinary 4-factor prothrombin complex concentrate. The doses and uses differ."
+    },
+    {
+     "type": "boxed",
+     "text": "Clots in arteries and veins."
+    }
+   ],
+   "family": "haemostasis",
+   "terms": [
+    "activated prothrombin complex concentrate",
+    "aPCC"
    ]
   },
   {
@@ -25495,7 +26351,9 @@
    "topics": [
     "cerebrovascular",
     "ais-reperfusion",
-    "ich-management"
+    "ich-management",
+    "lp-antithrombotic",
+    "reversal"
    ],
    "pd": [
     "Converts fibrin-bound plasminogen to plasmin, which lyses the occluding thrombus."
@@ -26018,6 +26876,104 @@
    "family": "aminoglycosides",
    "terms": [
     "amikacin"
+   ]
+  },
+  {
+   "id": "aminocaproic-acid",
+   "name": "Aminocaproic acid",
+   "class": "Antifibrinolytic",
+   "topics": [
+    "reversal",
+    "ais-reperfusion"
+   ],
+   "pd": [
+    "It fills the lysine sites of plasminogen, so plasmin cannot attach to fibrin and dissolve it."
+   ],
+   "pk": [
+    [
+     "Absorption",
+     "Complete by mouth"
+    ],
+    [
+     "Peak",
+     "About 1.2 h"
+    ],
+    [
+     "Half-life",
+     "About 2 h"
+    ],
+    [
+     "Excretion",
+     "Mostly unchanged in urine"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Bleeding from excess fibrinolysis",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Bleeding in the brain after a thrombolytic",
+       "note": "off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Bleeding in the brain after a thrombolytic (off-label)",
+     "4 to 5 g over 1 hour; Then 1 g an hour for 8 hours or until bleeding is controlled; No more than 30 g in 24 hours"
+    ],
+    [
+     "Bleeding from excess fibrinolysis",
+     "5 g in the first hour; Then 1 to 1.25 g an hour for about 8 hours; No more than 30 g in 24 hours"
+    ]
+   ],
+   "contra": [
+    "Do not give it with an active clotting process such as DIC.",
+    "Do not give it with bleeding from the upper urinary tract, because clots can block it."
+   ],
+   "interactions": [
+    "Prothrombin complex concentrates and factor IX add to the risk of clots."
+   ],
+   "adverse": [
+    "Nausea, diarrhoea, a blocked nose and low blood pressure may occur.",
+    "Clots can occur.",
+    "Muscle damage can occur with long use.",
+    "Seizures can occur with fast injection or high doses."
+   ],
+   "monitor": [
+    "Check fibrinogen, creatinine and creatine kinase on longer courses."
+   ],
+   "special": [
+    "Every agent that reverses a blood thinner can cause a clot, in an artery or a vein."
+   ],
+   "refs": [
+    "r13_eaca",
+    "frontera2016"
+   ],
+   "strengths": [
+    {
+     "t": "Vial 250 mg/mL",
+     "a": 250,
+     "u": "mg",
+     "v": 1,
+     "f": "!"
+    }
+   ],
+   "alerts": [],
+   "family": "haemostasis",
+   "terms": [
+    "aminocaproic acid",
+    "epsilon-aminocaproic acid"
    ]
   },
   {
@@ -27291,6 +28247,8 @@
    "class": "Direct oral factor Xa inhibitor",
    "topics": [
     "reversal",
+    "hit",
+    "lp-antithrombotic",
     "periop-antithrombotic",
     "stroke-secondary"
    ],
@@ -27618,7 +28576,10 @@
    "id": "argatroban",
    "name": "Argatroban",
    "class": "Direct thrombin inhibitor (IV)",
-   "topics": [],
+   "topics": [
+    "hit",
+    "reversal"
+   ],
    "pd": [
     "It binds directly and reversibly to the active site of thrombin, free and clot-bound, without needing antithrombin."
    ],
@@ -27754,6 +28715,115 @@
    "family": "anticoag",
    "terms": [
     "argatroban"
+   ]
+  },
+  {
+   "id": "aripiprazole",
+   "name": "Aripiprazole",
+   "class": "Antipsychotic (partial dopamine agonist)",
+   "topics": [],
+   "pd": [
+    "It partly stimulates dopamine D2 and serotonin 5-HT1A receptors and blocks 5-HT2A receptors. It calms an overactive dopamine system without shutting it down."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "87%"
+    ],
+    [
+     "Half-life",
+     "75 h; active form 94 h; longer in CYP2D6 poor metabolisers"
+    ],
+    [
+     "Protein binding",
+     "Over 99%"
+    ],
+    [
+     "Metabolism",
+     "Liver, by CYP2D6 and CYP3A4"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Psychiatry",
+     "items": [
+      {
+       "text": "Schizophrenia",
+       "note": null
+      },
+      {
+       "text": "Mania",
+       "note": null
+      },
+      {
+       "text": "Irritability in autism",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Tourette disorder",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Schizophrenia",
+     "10 to 15 mg once a day; Maximum 30 mg a day"
+    ],
+    [
+     "Mania",
+     "15 mg once a day, or 10 to 15 mg with lithium or valproate; Maximum 30 mg a day"
+    ],
+    [
+     "Depression, added to an antidepressant",
+     "Start 2 to 5 mg once a day; Usual 5 to 10 mg, maximum 15 mg a day"
+    ]
+   ],
+   "contra": [
+    "Do not give it in allergy to aripiprazole."
+   ],
+   "interactions": [
+    "Carbamazepine and other CYP3A4 inducers: double the dose over 1 to 2 weeks.",
+    "Strong CYP2D6 or CYP3A4 inhibitors, such as paroxetine and clarithromycin: halve the dose.",
+    "It opposes levodopa."
+   ],
+   "adverse": [
+    "Restlessness, poor sleep, headache and nausea are common.",
+    "Stroke and death can occur in older people with dementia.",
+    "Neuroleptic malignant syndrome and tardive dyskinesia can occur.",
+    "Strong urges to gamble, eat or spend can appear.",
+    "Seizures can occur."
+   ],
+   "monitor": [
+    "Follow weight, glucose, lipids and restlessness."
+   ],
+   "special": [
+    "Known CYP2D6 poor metabolisers need half the dose.",
+    "It takes about 2 weeks to reach a steady level, so do not change the dose quickly.",
+    "Avoid it in Parkinson's disease where you can."
+   ],
+   "refs": [
+    "r13_aripiprazole"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Higher risk of death in older people with dementia-related psychosis."
+    },
+    {
+     "type": "lasa",
+     "text": "ARIPiprazole can be confused with RABEprazole (ISMP)."
+    }
+   ],
+   "family": "mood",
+   "terms": [
+    "aripiprazole"
    ]
   },
   {
@@ -27955,6 +29025,7 @@
     "cerebrovascular",
     "reversal",
     "ais-reperfusion",
+    "lp-antithrombotic",
     "periop-antithrombotic",
     "stroke-early-care",
     "stroke-secondary"
@@ -29388,10 +30459,101 @@
    ]
   },
   {
+   "id": "bisacodyl",
+   "name": "Bisacodyl",
+   "class": "Stimulant laxative",
+   "topics": [],
+   "pd": [
+    "Bacteria and enzymes in the bowel change it into a form that stimulates nerves in the wall and draws water into the bowel."
+   ],
+   "pk": [
+    [
+     "Onset by mouth",
+     "6 to 12 h"
+    ],
+    [
+     "Onset of suppository",
+     "About 20 min (10 to 30)"
+    ],
+    [
+     "Absorption",
+     "Very little"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Surgery and perioperative care",
+     "items": [
+      {
+       "text": "Constipation",
+       "note": null
+      },
+      {
+       "text": "Emptying the bowel before a procedure",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Bowel routine after spinal cord injury",
+       "note": "suppository"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Constipation (Oral)",
+     "5 to 10 mg at night"
+    ],
+    [
+     "Constipation (Rectal)",
+     "One 10 mg suppository in the morning"
+    ],
+    [
+     "Bowel routine after spinal cord injury",
+     "One 10 mg suppository at the same time each day or every second day; Follow it with digital stimulation if reflexes are present"
+    ]
+   ],
+   "contra": [
+    "Do not give it in a blocked bowel, acute abdomen or severe dehydration."
+   ],
+   "interactions": [
+    "Milk, antacids and acid suppressants can dissolve the coating too early. Leave 1 hour between them.",
+    "Diuretics and steroids add to low potassium."
+   ],
+   "adverse": [
+    "Cramps, diarrhoea and nausea may occur.",
+    "Low potassium and dehydration can follow long use.",
+    "Fainting has been reported."
+   ],
+   "monitor": [
+    "Keep a stool chart, and check potassium in long use."
+   ],
+   "special": [
+    "In cord injury above T6, rectal treatment can set off autonomic dysreflexia. Use lidocaine gel, and watch the blood pressure.",
+    "In a flaccid bowel (conus or cauda equina) the suppository often does not work."
+   ],
+   "refs": [
+    "r13_bisacodyl"
+   ],
+   "alerts": [],
+   "family": "laxatives",
+   "terms": [
+    "bisacodyl"
+   ]
+  },
+  {
    "id": "bivalirudin",
    "name": "Bivalirudin",
    "class": "Direct thrombin inhibitor (IV)",
-   "topics": [],
+   "topics": [
+    "hit",
+    "reversal"
+   ],
    "pd": [
     "It binds thrombin directly at two sites, including thrombin already in a clot, without needing antithrombin."
    ],
@@ -31031,7 +32193,9 @@
    "name": "Cangrelor",
    "class": "P2Y12 receptor antagonist (IV)",
    "topics": [
-    "inr-anaes"
+    "inr-anaes",
+    "lp-antithrombotic",
+    "reversal"
    ],
    "pd": [
     "It reversibly blocks the platelet P2Y12 receptor for ADP."
@@ -34595,6 +35759,7 @@
     "cerebrovascular",
     "reversal",
     "ais-reperfusion",
+    "lp-antithrombotic",
     "periop-antithrombotic",
     "stroke-secondary"
    ],
@@ -36190,6 +37355,7 @@
    "topics": [
     "reversal",
     "cvt",
+    "lp-antithrombotic",
     "periop-antithrombotic",
     "stroke-secondary"
    ],
@@ -36316,6 +37482,238 @@
    "terms": [
     "dabigatran",
     "Pradaxa"
+   ]
+  },
+  {
+   "id": "dabrafenib",
+   "name": "Dabrafenib",
+   "class": "BRAF inhibitor",
+   "topics": [
+    "neuro-oncology"
+   ],
+   "pd": [
+    "It blocks the mutated BRAF enzyme, which otherwise signals the cell to divide without stopping."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "95%"
+    ],
+    [
+     "Half-life",
+     "About 8 h"
+    ],
+    [
+     "Protein binding",
+     "Over 99%"
+    ],
+    [
+     "Metabolism",
+     "Liver, by CYP2C8 and CYP3A4; it speeds up CYP3A4"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Glioma with BRAF V600E",
+       "note": "children, with trametinib"
+      }
+     ]
+    },
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Melanoma, lung and thyroid cancer with BRAF V600E",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "BRAF V600E tumour, with trametinib",
+     "150 mg twice a day"
+    ]
+   ],
+   "contra": [
+    "Do not give it for a tumour without a BRAF V600 mutation."
+   ],
+   "interactions": [
+    "It lowers dexamethasone, hormonal contraceptives, warfarin and many other medicines.",
+    "Ketoconazole, clarithromycin and gemfibrozil raise its level.",
+    "Phenytoin, carbamazepine and rifampicin lower its level. Levetiracetam does not."
+   ],
+   "adverse": [
+    "Fever, tiredness, rash, headache and joint pain are common.",
+    "Severe fever with low blood pressure can occur.",
+    "New skin cancers can occur.",
+    "Bleeding can occur, in the brain too.",
+    "High glucose and inflammation in the eye can occur."
+   ],
+   "monitor": [
+    "Skin check before and every 2 months.",
+    "Glucose, echocardiogram (with trametinib) and eyes."
+   ],
+   "special": [
+    "Stop it during fever, and start again when the fever has gone for 24 hours.",
+    "Take care in G6PD deficiency."
+   ],
+   "refs": [
+    "r13_dabrafenib",
+    "r13_dabrafenib_eu"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Cancer medicines are an ISMP high-alert class. Prescribe and give it only with trained staff and a double check."
+    },
+    {
+     "type": "pregnancy",
+     "text": "It can harm the fetus. Use effective contraception."
+    }
+   ],
+   "family": "neuro_onc",
+   "terms": [
+    "dabrafenib"
+   ]
+  },
+  {
+   "id": "dalteparin",
+   "name": "Dalteparin",
+   "class": "Low molecular weight heparin",
+   "topics": [
+    "vte-neuro",
+    "reversal",
+    "hit",
+    "lp-antithrombotic",
+    "periop-antithrombotic"
+   ],
+   "pd": [
+    "It strengthens antithrombin, which then blocks factor Xa and, less, thrombin."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 87% under the skin"
+    ],
+    [
+     "Peak",
+     "3 to 5 h"
+    ],
+    [
+     "Half-life",
+     "3 to 5 h; longer in kidney failure"
+    ],
+    [
+     "Excretion",
+     "Urine"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Prevention and treatment of venous thrombosis",
+       "note": null
+      },
+      {
+       "text": "Thrombosis in cancer",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Cardiovascular",
+     "items": [
+      {
+       "text": "Unstable angina",
+       "note": "with aspirin"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Preventing deep vein thrombosis, medical patients and surgery",
+     "5000 units once a day; Lower risk surgery: 2500 units once a day"
+    ],
+    [
+     "Treating venous thrombosis",
+     "200 units/kg once a day, up to 18000 units a day; Higher risk of bleeding: 100 units/kg twice a day; In cancer: 200 units/kg once a day for 30 days, then 150 units/kg once a day, up to 18000 units a day"
+    ]
+   ],
+   "contra": [
+    "Do not give it with active major bleeding.",
+    "Do not give it after heparin-induced thrombocytopenia.",
+    "Do not give treatment doses around spinal or epidural anaesthesia."
+   ],
+   "interactions": [
+    "Antiplatelets, NSAIDs, SSRIs and other anticoagulants add to bleeding.",
+    "ACE inhibitors, ARBs and spironolactone add to high potassium."
+   ],
+   "adverse": [
+    "Bleeding and bruising at the injection site are common.",
+    "Liver enzymes may rise for a time.",
+    "Bleeding in the brain or round the spinal cord can occur.",
+    "Heparin-induced thrombocytopenia can occur."
+   ],
+   "monitor": [
+    "Follow platelets, haemoglobin and creatinine.",
+    "If an anti-Xa level is needed, take it 4 to 6 hours after the third or fourth dose."
+   ],
+   "special": [
+    "To reverse it: protamine 1 mg for each 100 units given in the last 8 hours, up to 50 mg, by slow IV injection.",
+    "If bleeding goes on, a second dose of 0.5 mg for each 100 units can be given."
+   ],
+   "refs": [
+    "r13_dalteparin",
+    "r13_dalteparin_uk",
+    "frontera2016"
+   ],
+   "strengths": [
+    {
+     "t": "Syringe 2500 units/0.2 mL",
+     "a": 2500,
+     "u": "units",
+     "v": 0.2,
+     "f": "="
+    },
+    {
+     "t": "Syringe 5000 units/0.2 mL",
+     "a": 5000,
+     "u": "units",
+     "v": 0.2,
+     "f": "="
+    },
+    {
+     "t": "Vial 25000 units/mL",
+     "a": 25000,
+     "u": "units",
+     "v": 1,
+     "f": "="
+    }
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Anticoagulants are ISMP high-alert medicines. Check the drug, the dose and the weight with a second person."
+    },
+    {
+     "type": "dose_unit",
+     "text": "It is ordered in units, and enoxaparin in milligrams. They are not exchanged."
+    },
+    {
+     "type": "boxed",
+     "text": "Bleeding round the spinal cord after spinal or epidural anaesthesia or lumbar puncture."
+    }
+   ],
+   "family": "anticoag",
+   "terms": [
+    "dalteparin"
    ]
   },
   {
@@ -39534,7 +40932,8 @@
    "topics": [
     "stroke-secondary",
     "periop-antithrombotic",
-    "reversal"
+    "reversal",
+    "lp-antithrombotic"
    ],
    "pd": [
     "It blocks factor Xa directly, which reduces thrombin generation and clot formation."
@@ -39767,7 +41166,10 @@
    "topics": [
     "cvt",
     "gbs-acute",
+    "hit",
+    "lp-antithrombotic",
     "periop-antithrombotic",
+    "reversal",
     "sci-acute",
     "stroke-early-care",
     "vte-neuro"
@@ -40172,7 +41574,8 @@
    "name": "Eptifibatide",
    "class": "Glycoprotein IIb/IIIa inhibitor",
    "topics": [
-    "inr-anaes"
+    "inr-anaes",
+    "reversal"
    ],
    "pd": [
     "It reversibly blocks the platelet IIb/IIIa receptor, the final step that links platelets through fibrinogen."
@@ -43504,7 +44907,10 @@
    "name": "Fondaparinux",
    "class": "Synthetic factor Xa inhibitor (injected)",
    "topics": [
-    "vte-neuro"
+    "vte-neuro",
+    "hit",
+    "lp-antithrombotic",
+    "reversal"
    ],
    "pd": [
     "It binds antithrombin and makes it block factor Xa about 300 times faster. It does not act on thrombin, and it very rarely causes low platelets."
@@ -45794,7 +47200,9 @@
     "reversal",
     "cvt",
     "gbs-acute",
+    "hit",
     "inr-anaes",
+    "lp-antithrombotic",
     "periop-antithrombotic",
     "sah-management",
     "stroke-early-care",
@@ -47743,6 +49151,199 @@
    "terms": [
     "indometacin",
     "indomethacin"
+   ]
+  },
+  {
+   "id": "inebilizumab",
+   "name": "Inebilizumab",
+   "class": "Anti-CD19 B-cell depleting antibody",
+   "topics": [],
+   "pd": [
+    "It binds CD19 on B cells and plasmablasts and marks them for destruction. This reaches some antibody-making cells that rituximab misses."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 18 days"
+    ],
+    [
+     "Effect",
+     "B cells stay low for 6 months or more"
+    ],
+    [
+     "Metabolism",
+     "Broken down like other antibodies"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Neuromyelitis optica spectrum disorder",
+       "note": "aquaporin-4 positive"
+      },
+      {
+       "text": "Generalised myasthenia gravis",
+       "note": "AChR or MuSK positive"
+      }
+     ]
+    },
+    {
+     "area": "Immunology and rheumatology",
+     "items": [
+      {
+       "text": "IgG4-related disease",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Neuromyelitis optica, myasthenia gravis, IgG4-related disease",
+     "300 mg on day 1; 300 mg on day 15; Then 300 mg every 6 months, counted from the first dose"
+    ]
+   ],
+   "contra": [
+    "Do not give it with active hepatitis B.",
+    "Do not give it with active or untreated latent tuberculosis.",
+    "Do not give it after a life-threatening infusion reaction to it."
+   ],
+   "interactions": [
+    "Other medicines that lower immunity add to infection.",
+    "Give live vaccines at least 4 weeks before the first dose, and none during treatment."
+   ],
+   "adverse": [
+    "Urine infection, joint pain, headache and infusion reactions are common.",
+    "Serious infection can occur.",
+    "Hepatitis B can return.",
+    "PML is possible.",
+    "Immunoglobulins fall with time."
+   ],
+   "monitor": [
+    "Watch for 1 hour after each infusion.",
+    "Follow immunoglobulins, blood count and infections."
+   ],
+   "special": [
+    "Delay a dose while there is an active infection."
+   ],
+   "refs": [
+    "r13_inebilizumab"
+   ],
+   "alerts": [],
+   "family": "neuroimmunology",
+   "terms": [
+    "inebilizumab"
+   ]
+  },
+  {
+   "id": "insulin-glargine",
+   "name": "Insulin glargine",
+   "class": "Long-acting insulin",
+   "topics": [
+    "glucose-brain"
+   ],
+   "pd": [
+    "It forms tiny crystals under the skin that release insulin slowly. Insulin moves glucose into muscle and fat and stops the liver from making more."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "1 to 2 h"
+    ],
+    [
+     "Peak",
+     "Almost none"
+    ],
+    [
+     "Duration",
+     "About 24 h"
+    ],
+    [
+     "Metabolism",
+     "Broken down under the skin to active products"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Endocrine",
+     "items": [
+      {
+       "text": "Type 1 diabetes",
+       "note": "with short-acting insulin"
+      },
+      {
+       "text": "Type 2 diabetes",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Type 2 diabetes, first insulin",
+     "0.2 units/kg once a day, up to 10 units"
+    ],
+    [
+     "Type 1 diabetes",
+     "About one third of the total daily insulin, once a day; Give the rest as short-acting insulin with meals"
+    ],
+    [
+     "Changing from twice-daily isophane insulin",
+     "80% of the total daily isophane dose, once a day"
+    ]
+   ],
+   "contra": [
+    "Do not give it during low glucose."
+   ],
+   "interactions": [
+    "Steroids, such as dexamethasone, raise the need for insulin.",
+    "Beta-blockers can hide the signs of low glucose.",
+    "ACE inhibitors, quinolones and salicylates can lower glucose further."
+   ],
+   "adverse": [
+    "Low glucose is the main side effect.",
+    "Weight gain and lumps at the injection site may occur.",
+    "Severe low glucose can cause seizures, coma and brain injury.",
+    "Low potassium can occur."
+   ],
+   "monitor": [
+    "Check glucose at least 4 times a day, and every 4 to 6 hours on tube feeds."
+   ],
+   "special": [
+    "When steroids are reduced, cut the insulin at the same time.",
+    "If tube feeding stops, start 10% glucose and check glucose each hour."
+   ],
+   "refs": [
+    "r13_glargine"
+   ],
+   "strengths": [
+    {
+     "t": "Vial or pen 100 units/mL",
+     "a": 100,
+     "u": "units",
+     "v": 1,
+     "f": "="
+    }
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Insulins are ISMP high-alert medicines. Check the drug, the dose and the weight with a second person."
+    },
+    {
+     "type": "route",
+     "text": "Under the skin only. Given IV it causes severe low glucose."
+    },
+    {
+     "type": "dose_unit",
+     "text": "Write units in full. The 100 and 300 units/mL forms are not exchanged."
+    }
+   ],
+   "family": "diabetes",
+   "terms": [
+    "insulin glargine"
    ]
   },
   {
@@ -55242,6 +56843,115 @@
    ]
   },
   {
+   "id": "nalbuphine",
+   "name": "Nalbuphine",
+   "class": "Opioid (kappa agonist, mu antagonist)",
+   "topics": [
+    "pain-neurosurgery"
+   ],
+   "pd": [
+    "It relieves pain through kappa receptors. It blocks mu receptors, which limits its effect on breathing and lets it reverse itching from other opioids."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "2 to 3 min IV; under 15 min IM"
+    ],
+    [
+     "Duration",
+     "3 to 6 h"
+    ],
+    [
+     "Half-life",
+     "About 5 h"
+    ],
+    [
+     "Metabolism",
+     "Liver"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Critical care and anaesthesia",
+     "items": [
+      {
+       "text": "Moderate to severe pain",
+       "note": null
+      },
+      {
+       "text": "Part of general anaesthesia",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Moderate to severe pain",
+     "10 mg for a 70 kg adult, every 3 to 6 hours as needed; No more than 20 mg a dose and 160 mg a day"
+    ],
+    [
+     "Added to general anaesthesia",
+     "0.3 to 3 mg/kg over 10 to 15 minutes at induction; Then 0.25 to 0.5 mg/kg as needed"
+    ]
+   ],
+   "contra": [
+    "Do not give it in severe respiratory depression or severe asthma.",
+    "Do not give it in a blocked bowel."
+   ],
+   "interactions": [
+    "Benzodiazepines, propofol, alcohol and other sedatives add to slow breathing.",
+    "It weakens fentanyl, morphine and other mu opioids.",
+    "Serotonergic medicines can add to serotonin syndrome."
+   ],
+   "adverse": [
+    "Sleepiness is the most common (36%).",
+    "Sweating, nausea, dizziness and a dry mouth may occur.",
+    "Breathing can slow or stop, most with other sedatives.",
+    "Withdrawal can start in people who depend on opioids."
+   ],
+   "monitor": [
+    "Watch breathing rate, oxygen, sedation and pupils."
+   ],
+   "special": [
+    "With raised intracranial pressure, carbon dioxide from slow breathing raises it further.",
+    "Do not give it to a patient on regular opioids."
+   ],
+   "refs": [
+    "r13_nalbuphine"
+   ],
+   "strengths": [
+    {
+     "t": "Ampoule 10 mg/mL",
+     "a": 10,
+     "u": "mg",
+     "v": 1,
+     "f": "="
+    },
+    {
+     "t": "Ampoule 20 mg/mL",
+     "a": 20,
+     "u": "mg",
+     "v": 1,
+     "f": "="
+    }
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Opioids are ISMP high-alert medicines. Check the drug, the dose and the weight with a second person."
+    },
+    {
+     "type": "boxed",
+     "text": "Slow breathing, addiction, and deep sedation with benzodiazepines."
+    }
+   ],
+   "family": "opioid",
+   "terms": [
+    "nalbuphine"
+   ]
+  },
+  {
    "id": "naloxone",
    "name": "Naloxone",
    "class": "Opioid antagonist",
@@ -57642,6 +59352,85 @@
    "family": "antiemetics",
    "terms": [
     "ondansetron"
+   ]
+  },
+  {
+   "id": "opicapone",
+   "name": "Opicapone",
+   "class": "COMT inhibitor (once daily)",
+   "topics": [
+    "pd-treatment"
+   ],
+   "pd": [
+    "It blocks the enzyme COMT outside the brain for more than a day, so more levodopa reaches the brain."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "1 to 2 h; the effect on the enzyme lasts over 24 h"
+    ],
+    [
+     "Protein binding",
+     "Over 99%"
+    ],
+    [
+     "Metabolism",
+     "Sulphation"
+    ],
+    [
+     "Excretion",
+     "Mostly faeces"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Parkinson's disease with off periods",
+       "note": "added to levodopa"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Parkinson's disease with off periods, added to levodopa",
+     "50 mg once a day at bedtime"
+    ]
+   ],
+   "contra": [
+    "Do not give it with a non-selective MAO inhibitor.",
+    "Do not give it in phaeochromocytoma or paraganglioma.",
+    "The EU label adds past neuroleptic malignant syndrome or non-traumatic muscle breakdown."
+   ],
+   "interactions": [
+    "Do not give it with a non-selective MAO inhibitor. Rasagiline and selegiline in usual doses are allowed.",
+    "Adrenaline, noradrenaline, dobutamine and isoprenaline may act more strongly.",
+    "Iron should be taken at a different time."
+   ],
+   "adverse": [
+    "Dyskinesia is the most common.",
+    "Constipation, dry mouth and weight loss may occur.",
+    "Low blood pressure and fainting can occur.",
+    "Hallucinations and strong urges can appear.",
+    "Falling asleep suddenly can occur."
+   ],
+   "monitor": [
+    "Review dyskinesia in the first weeks, and lower levodopa if needed.",
+    "Check blood pressure lying and standing."
+   ],
+   "special": [
+    "Do not stop it suddenly. Fever and rigidity like neuroleptic malignant syndrome can follow.",
+    "Tell the anaesthetist, because of the effect on adrenaline."
+   ],
+   "refs": [
+    "r13_opicapone"
+   ],
+   "alerts": [],
+   "family": "neurodegen",
+   "terms": [
+    "opicapone"
    ]
   },
   {
@@ -60534,7 +62323,9 @@
    "name": "Platelet transfusion",
    "class": "Blood component (pooled or apheresis platelets)",
    "topics": [
-    "reversal"
+    "reversal",
+    "hit",
+    "lp-antithrombotic"
    ],
    "pd": [
     "Replaces platelets in thrombocytopenia or platelet dysfunction to prevent or stop bleeding.",
@@ -61316,6 +63107,7 @@
    "class": "Irreversible P2Y12 receptor antagonist (thienopyridine prodrug)",
    "topics": [
     "reversal",
+    "lp-antithrombotic",
     "periop-antithrombotic"
    ],
    "pd": [
@@ -64072,6 +65864,117 @@
    ]
   },
   {
+   "id": "factor-viia",
+   "name": "Recombinant factor VIIa",
+   "class": "Activated clotting factor",
+   "topics": [
+    "reversal"
+   ],
+   "pd": [
+    "It binds to tissue factor at the injury and to active platelets, and makes thrombin directly."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 2 to 3 h"
+    ],
+    [
+     "Onset",
+     "Within 10 min"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Haematology and bleeding",
+     "items": [
+      {
+       "text": "Haemophilia with inhibitors",
+       "note": null
+      },
+      {
+       "text": "Factor VII deficiency",
+       "note": null
+      },
+      {
+       "text": "Glanzmann thrombasthenia",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Intracranial haemorrhage on fondaparinux",
+       "note": "second choice, off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Haemophilia with inhibitors",
+     "90 micrograms/kg every 2 hours until bleeding stops"
+    ],
+    [
+     "Factor VII deficiency",
+     "15 to 30 micrograms/kg every 4 to 6 hours"
+    ],
+    [
+     "Glanzmann thrombasthenia when platelets do not work",
+     "90 micrograms/kg every 2 to 6 hours"
+    ],
+    [
+     "Intracranial haemorrhage on fondaparinux, when activated prothrombin complex concentrate cannot be given (off-label)",
+     "90 micrograms/kg once"
+    ]
+   ],
+   "contra": [
+    "None is listed in the US label. Do not give it after an allergy to it."
+   ],
+   "interactions": [
+    "Do not give it together with prothrombin complex concentrates.",
+    "Antifibrinolytics add to the risk of clots."
+   ],
+   "adverse": [
+    "Fever and pain at the injection site may occur.",
+    "Heart attack, stroke and other arterial clots can occur, more in older people.",
+    "Venous clots can occur."
+   ],
+   "monitor": [
+    "Watch for clots, and judge the effect by the bleeding and the CT."
+   ],
+   "special": [
+    "Every agent that reverses a blood thinner can cause a clot, in an artery or a vein.",
+    "It corrects the INR in the laboratory without replacing the other factors, so a normal INR can mislead."
+   ],
+   "refs": [
+    "r13_fviia",
+    "frontera2016"
+   ],
+   "strengths": [
+    {
+     "t": "Made up to 1 mg/mL",
+     "a": 1,
+     "u": "mg",
+     "v": 1,
+     "f": "="
+    }
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Serious clots in arteries and veins."
+    }
+   ],
+   "family": "haemostasis",
+   "terms": [
+    "recombinant factor viia",
+    "factor VIIa",
+    "rFVIIa"
+   ]
+  },
+  {
    "id": "remifentanil",
    "name": "Remifentanil",
    "class": "Ultra-short-acting synthetic opioid agonist (esterase-metabolised)",
@@ -65200,6 +67103,8 @@
    "class": "Direct oral factor Xa inhibitor",
    "topics": [
     "reversal",
+    "hit",
+    "lp-antithrombotic",
     "periop-antithrombotic",
     "stroke-secondary"
    ],
@@ -66675,6 +68580,92 @@
    "family": "neurodegen",
    "terms": [
     "selegiline"
+   ]
+  },
+  {
+   "id": "selumetinib",
+   "name": "Selumetinib",
+   "class": "MEK1 and MEK2 inhibitor",
+   "topics": [
+    "neuro-oncology"
+   ],
+   "pd": [
+    "Loss of neurofibromin leaves the RAS pathway switched on. Selumetinib blocks MEK, further down that pathway, and slows growth."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "About 62%"
+    ],
+    [
+     "Half-life",
+     "About 6 h"
+    ],
+    [
+     "Protein binding",
+     "About 98%"
+    ],
+    [
+     "Metabolism",
+     "Liver, by CYP3A4 and others"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Plexiform neurofibroma in neurofibromatosis type 1",
+       "note": "cannot be removed, with symptoms"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Plexiform neurofibroma in neurofibromatosis type 1",
+     "25 mg/m2 twice a day, up to 50 mg a dose; Continue while it helps"
+    ]
+   ],
+   "contra": [
+    "None is listed in the US label."
+   ],
+   "interactions": [
+    "Fluconazole, clarithromycin, itraconazole and grapefruit raise its level. Reduce the dose.",
+    "Carbamazepine, phenytoin and rifampicin lower its level. Avoid them.",
+    "The capsules hold vitamin E, which adds to bleeding with warfarin or aspirin."
+   ],
+   "adverse": [
+    "Vomiting, diarrhoea, rash, dry skin and sore nails are common.",
+    "The heart can pump less well, often without symptoms.",
+    "Fluid under the retina or a blocked retinal vein can take sight.",
+    "Muscle damage can occur."
+   ],
+   "monitor": [
+    "Echocardiogram before, every 3 months in the first year, then every 6 months.",
+    "Eye examination before and regularly after.",
+    "Check creatine kinase before and if muscles hurt."
+   ],
+   "special": [
+    "Blurred vision needs an eye examination within days."
+   ],
+   "refs": [
+    "r13_selumetinib",
+    "r13_selumetinib_eu"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Cancer medicines are an ISMP high-alert class. Prescribe and give it only with trained staff and a double check."
+    },
+    {
+     "type": "pregnancy",
+     "text": "It can harm the fetus. Use effective contraception."
+    }
+   ],
+   "family": "neuro_onc",
+   "terms": [
+    "selumetinib"
    ]
   },
   {
@@ -69026,7 +71017,7 @@
     "r12_tamsulosin"
    ],
    "alerts": [],
-   "family": "bladder",
+   "family": "alphablock",
    "terms": [
     "tamsulosin"
    ]
@@ -69485,7 +71476,9 @@
    "class": "Recombinant tissue plasminogen activator (modified)",
    "topics": [
     "cerebrovascular",
-    "ais-reperfusion"
+    "ais-reperfusion",
+    "lp-antithrombotic",
+    "reversal"
    ],
    "pd": [
     "Genetically modified tPA with greater fibrin specificity, resistance to PAI-1 and a longer half-life, so it can be given as one bolus."
@@ -70372,6 +72365,7 @@
    "class": "Reversible P2Y12 receptor antagonist (cyclopentyltriazolopyrimidine)",
    "topics": [
     "reversal",
+    "lp-antithrombotic",
     "periop-antithrombotic",
     "stroke-secondary"
    ],
@@ -70573,7 +72567,8 @@
    "name": "Tirofiban",
    "class": "Reversible non-peptide glycoprotein IIb/IIIa receptor antagonist",
    "topics": [
-    "inr-anaes"
+    "inr-anaes",
+    "reversal"
    ],
    "pd": [
     "Blocks fibrinogen binding to the platelet glycoprotein IIb/IIIa receptor, the final common step in platelet aggregation.",
@@ -70789,6 +72784,116 @@
    "family": "neuropathic",
    "terms": [
     "tizanidine"
+   ]
+  },
+  {
+   "id": "tobramycin",
+   "name": "Tobramycin",
+   "class": "Aminoglycoside antibacterial",
+   "topics": [],
+   "pd": [
+    "It binds the 30S ribosome, so bacteria make faulty proteins and die. The higher the peak, the faster the kill."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 2 h; much longer in kidney failure"
+    ],
+    [
+     "Protein binding",
+     "Almost none"
+    ],
+    [
+     "CSF",
+     "Poor, even with inflamed meninges"
+    ],
+    [
+     "Excretion",
+     "Unchanged in urine"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Infection",
+     "items": [
+      {
+       "text": "Serious Gram-negative infection",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Gram-negative ventriculitis",
+       "note": "into the ventricle, off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Serious Gram-negative infection",
+     "1 mg/kg every 8 hours; Life-threatening infection: up to 1.66 mg/kg every 8 hours, then reduce; No more than 5 mg/kg a day unless levels are checked"
+    ],
+    [
+     "Ventriculitis, with an IV antibiotic (off-label)",
+     "5 to 20 mg once a day, by ventricle size and drain output; Use only a preservative-free product, and clamp the drain for 15 to 60 minutes"
+    ]
+   ],
+   "contra": [
+    "Do not give it in allergy to any aminoglycoside."
+   ],
+   "interactions": [
+    "Vancomycin, amphotericin B, NSAIDs, contrast and furosemide add to kidney or ear damage.",
+    "It prolongs muscle relaxants.",
+    "Penicillins inactivate it in the same bag or line."
+   ],
+   "adverse": [
+    "Creatinine may rise.",
+    "Kidney damage can occur, usually reversible.",
+    "Loss of hearing or balance can be lasting.",
+    "Muscle weakness and stopped breathing can occur."
+   ],
+   "monitor": [
+    "Check creatinine every 1 to 2 days, and peak and trough levels.",
+    "Ask about hearing and balance each day."
+   ],
+   "special": [
+    "Avoid it in myasthenia gravis.",
+    "In obesity, use lean weight plus 40% of the excess."
+   ],
+   "refs": [
+    "r13_tobramycin",
+    "r13_idsa17"
+   ],
+   "strengths": [
+    {
+     "t": "Vial 80 mg/2 mL",
+     "a": 80,
+     "u": "mg",
+     "v": 2,
+     "f": "!"
+    }
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Damage to the kidney, hearing and balance, and blocked breathing muscles."
+    },
+    {
+     "type": "route",
+     "text": "Into the ventricle: preservative-free product only."
+    },
+    {
+     "type": "pregnancy",
+     "text": "It can damage the hearing of the fetus."
+    }
+   ],
+   "family": "aminoglycosides",
+   "terms": [
+    "tobramycin"
    ]
   },
   {
@@ -71507,6 +73612,102 @@
    "family": "opioid",
    "terms": [
     "tramadol"
+   ]
+  },
+  {
+   "id": "trametinib",
+   "name": "Trametinib",
+   "class": "MEK1 and MEK2 inhibitor",
+   "topics": [
+    "neuro-oncology"
+   ],
+   "pd": [
+    "It blocks MEK, the next step after BRAF. Blocking both delays resistance and reduces skin cancers from the BRAF inhibitor alone."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "72%"
+    ],
+    [
+     "Half-life",
+     "About 4 to 5 days"
+    ],
+    [
+     "Protein binding",
+     "97%"
+    ],
+    [
+     "Metabolism",
+     "Mostly by hydrolysis, and not by CYP enzymes"
+    ],
+    [
+     "Excretion",
+     "Faeces"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Glioma with BRAF V600E",
+       "note": "children, with dabrafenib"
+      }
+     ]
+    },
+    {
+     "area": "Oncology and supportive care",
+     "items": [
+      {
+       "text": "Melanoma, lung and thyroid cancer with BRAF V600E",
+       "note": null
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "BRAF V600E tumour, with dabrafenib",
+     "2 mg once a day"
+    ]
+   ],
+   "contra": [
+    "None is listed in the US label."
+   ],
+   "interactions": [
+    "It has few interactions of its own. Those of dabrafenib apply."
+   ],
+   "adverse": [
+    "Rash, diarrhoea, swelling, fever and tiredness are common.",
+    "The heart can pump less well.",
+    "A blocked retinal vein or detached retina can take sight.",
+    "Lung inflammation, bleeding and clots can occur."
+   ],
+   "monitor": [
+    "Echocardiogram before, after 1 month, then every 2 to 3 months.",
+    "Blood pressure, eyes and skin."
+   ],
+   "special": [
+    "A blocked retinal vein means stopping it for good.",
+    "Stop it during fever, with dabrafenib."
+   ],
+   "refs": [
+    "r13_trametinib"
+   ],
+   "alerts": [
+    {
+     "type": "high_alert",
+     "text": "Cancer medicines are an ISMP high-alert class. Prescribe and give it only with trained staff and a double check."
+    },
+    {
+     "type": "pregnancy",
+     "text": "It can harm the fetus. Use effective contraception."
+    }
+   ],
+   "family": "neuro_onc",
+   "terms": [
+    "trametinib"
    ]
   },
   {
@@ -72526,6 +74727,111 @@
    ]
   },
   {
+   "id": "venlafaxine",
+   "name": "Venlafaxine",
+   "class": "Serotonin and noradrenaline reuptake inhibitor (SNRI)",
+   "topics": [
+    "headache-prevention"
+   ],
+   "pd": [
+    "It blocks the serotonin transporter, and at higher doses the noradrenaline transporter too."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 5 h; active form 11 h"
+    ],
+    [
+     "Protein binding",
+     "About 27%"
+    ],
+    [
+     "Metabolism",
+     "Liver, by CYP2D6, to desvenlafaxine"
+    ],
+    [
+     "Excretion",
+     "Urine"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Psychiatry",
+     "items": [
+      {
+       "text": "Depression",
+       "note": null
+      },
+      {
+       "text": "Generalised and social anxiety, panic",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Migraine prevention",
+       "note": "off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Depression, generalised anxiety, panic",
+     "Start 37.5 to 75 mg once a day with food; Increase by up to 75 mg, at least 4 days apart; Maximum 225 mg a day"
+    ],
+    [
+     "Social anxiety",
+     "75 mg once a day"
+    ],
+    [
+     "Migraine prevention (off-label)",
+     "Start 37.5 mg once a day; Increase each week to 75 to 150 mg once a day"
+    ]
+   ],
+   "contra": [
+    "Do not give it with an MAO inhibitor."
+   ],
+   "interactions": [
+    "Never give it with an MAO inhibitor or within 14 days of one. Linezolid and IV methylene blue count as MAO inhibitors.",
+    "After stopping it, wait 7 days before an MAO inhibitor.",
+    "Tramadol, triptans and lithium add to serotonin effects.",
+    "Aspirin, NSAIDs and anticoagulants add to bleeding."
+   ],
+   "adverse": [
+    "Nausea, sweating, dry mouth, poor sleep and dizziness are common.",
+    "Blood pressure can rise for as long as it is taken.",
+    "Low sodium can occur.",
+    "Bleeding can occur.",
+    "Serotonin syndrome can occur.",
+    "Seizures and arrhythmia can occur in overdose."
+   ],
+   "monitor": [
+    "Follow blood pressure and sodium.",
+    "Review mood and suicidal thoughts in the first month."
+   ],
+   "special": [
+    "Control blood pressure before starting it.",
+    "It can start mania in bipolar disorder."
+   ],
+   "refs": [
+    "r13_venlafaxine"
+   ],
+   "alerts": [
+    {
+     "type": "boxed",
+     "text": "Antidepressants raise suicidal thoughts in people under 25. Watch closely in the first weeks and after a dose change."
+    }
+   ],
+   "family": "mood",
+   "terms": [
+    "venlafaxine"
+   ]
+  },
+  {
    "id": "verapamil",
    "name": "Verapamil",
    "class": "Phenylalkylamine calcium-channel blocker",
@@ -72900,6 +75206,7 @@
    "class": "Vitamin / coagulation cofactor",
    "topics": [
     "reversal",
+    "hit",
     "ich-management",
     "periop-antithrombotic"
    ],
@@ -73240,6 +75547,8 @@
    "topics": [
     "reversal",
     "cvt",
+    "hit",
+    "lp-antithrombotic",
     "periop-antithrombotic",
     "stroke-secondary"
    ],

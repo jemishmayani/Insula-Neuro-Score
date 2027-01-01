@@ -1,0 +1,43 @@
+title: Heparin-induced thrombocytopenia
+group: Neurocritical care
+summary: Platelets fall 5 to 10 days after heparin and clots form. Score it, stop every source of heparin, and change to another anticoagulant.
+keywords: hit, hitt, heparin induced thrombocytopenia, low platelets on heparin, 4ts, 4t score, pf4, argatroban, platelet fall
+drugs: heparin, enoxaparin, dalteparin, argatroban, bivalirudin, fondaparinux, rivaroxaban, apixaban, warfarin, acenocoumarol, platelet-transfusion, vitamin-k
+---
+Antibodies to heparin and platelet factor 4 switch platelets on. The count falls, but the danger is clotting and not bleeding: a third to a half of patients form a clot. [ash_hit18] Any dose of any heparin can cause it, including line flushes, heparin in angiography and coated catheters. Unfractionated heparin causes it more often than low molecular weight heparin.
+
+# How likely is it?
+Table: The 4Ts score [ts4,ash_hit18]
+| Feature | 2 points | 1 point | 0 points |
+| Thrombocytopenia | Fall over 50%, and lowest count 20 or more | Fall 30 to 50%, or lowest count 10 to 19 | Fall under 30%, or lowest count under 10 |
+| Timing | Clear start on day 5 to 10, or within 1 day if heparin was given in the last 30 days | Fits day 5 to 10 but not clear, after day 10, or within 1 day if heparin was given 30 to 100 days ago | Before day 4 with no recent heparin |
+| Thrombosis | New clot, skin necrosis, or a reaction to an IV dose | Growing or repeated clot, red skin lesions, or a clot suspected | None |
+| Other cause | None seen | Possible | Definite |
+Note: Counts are in thousands per microlitre (20 means 20,000). 0 to 3 is low, 4 to 5 is intermediate, 6 to 8 is high.
+
+- A low score makes it very unlikely. Do not send the antibody test and do not change the treatment. [ash_hit18]
+- After a craniotomy or subarachnoid haemorrhage other causes are common: blood loss, dilution, sepsis, valproate, antibiotics. Score again each day.
+
+# If the score is 4 or more
+1. Stop all heparin: infusion, low molecular weight heparin, flushes and coated lines. Write it on the allergy chart.
+2. Start another anticoagulant, even without a clot, unless the bleeding risk forbids it. Agree this with the neurosurgeon and haematologist. [ash_hit18]
+3. Send the PF4 antibody test, and a functional test if it is positive.
+4. Scan the leg veins.
+5. Do not give warfarin or acenocoumarol until the platelets are 150 or more. Early use can cause gangrene of a limb. If one was already started, give vitamin K.
+6. Do not transfuse platelets unless there is bleeding or an operation.
+
+# Which anticoagulant?
+Table: Choices [ash_hit18]
+| Medicine | Suits | Watch |
+| Argatroban | Critically ill, kidney failure, surgery may be needed | Lower dose in liver disease; raises the INR |
+| Bivalirudin | Critically ill, endovascular procedure | Kidney function |
+| Fondaparinux | Stable patient with good kidneys | Lasts about 3 days, with no true antidote |
+| Rivaroxaban, apixaban | Stable patient who can swallow | Not with a major clot that may need a procedure |
+
+Just after neurosurgery a short-acting infusion is usually preferred, because it can be stopped. Doses are on the drug pages.
+
+# Later
+Continue for at least until the platelets recover, and about 3 months if there was a clot. Avoid heparin for life where possible. Tell the cath lab, the dialysis unit and the patient.
+
+! Falling platelets and a new deficit on heparin: think of stroke or cerebral venous thrombosis, and not only of bleeding.
+verify: The choice and the start time of an anticoagulant after recent neurosurgery are judgement. No trial covers it.

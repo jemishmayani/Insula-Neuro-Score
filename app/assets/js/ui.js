@@ -594,7 +594,9 @@
       t.rows.map(function (r) { return "<tr>" + r.map(function (c, i) { return i ? '<td><span class="mx mx-' + MARK[c][0] + '" role="img" aria-label="' + c + '">' + MARK[c][1] + "</span></td>" : '<th scope="row">' + o.cell(c, true) + "</th>"; }).join("") + "</tr>"; }).join("") +
       '</tbody></table><p class="art-note"><span class="mx mx-yes"></span> yes &nbsp; <span class="mx mx-some"></span> some &nbsp; <span class="mx mx-no"></span> no</p></figure>';
     var bare = t.cols.every(function (c) { return !c; });
-    return '<figure class="art-table' + (bare ? " is-bare" : "") + (stack ? ' is-stack" style="--lab:' + lab.toFixed(1) + 'rem' : "") + '"><figcaption>' + Glue(esc(t.title), Cite(t.src, o.order, o.sources)) + '</figcaption><div class="table-scroll"><table><thead><tr>' +
+    // a long drug name in the first of three columns gets a wider column, so it never touches the next one
+    var wide1 = !stack && t.cols.length === 3 && t.rows.some(function (r) { return r[0].split(/[\s\/-]+/).some(function (w) { return w.length > 11; }); });
+    return '<figure class="art-table' + (bare ? " is-bare" : "") + (wide1 ? " is-wide1" : "") + (stack ? ' is-stack" style="--lab:' + lab.toFixed(1) + 'rem' : "") + '"><figcaption>' + Glue(esc(t.title), Cite(t.src, o.order, o.sources)) + '</figcaption><div class="table-scroll"><table><thead><tr>' +
       t.cols.map(function (c) { return '<th scope="col">' + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
       t.rows.map(function (r) { return "<tr>" + r.map(function (c, i) { return i ? '<td data-label="' + esc(t.cols[i]) + '"><span class="td-v">' + o.cell(units(c)) + "</span></td>" : '<th scope="row">' + o.cell(units(c), true) + "</th>"; }).join("") + "</tr>"; }).join("") +
       "</tbody></table></div>" + (t.note ? '<p class="art-note">' + esc(t.note) + "</p>" : "") + "</figure>";

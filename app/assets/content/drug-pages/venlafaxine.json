@@ -1,0 +1,101 @@
+{
+ "summary": "Venlafaxine treats depression and anxiety, and is also used to prevent migraine. It raises blood pressure as the dose goes up, which matters after a stroke or haemorrhage. It causes more withdrawal symptoms than most antidepressants, so a missed dose can look like a new illness.",
+ "adult": [
+  {
+   "for": "Depression, generalised anxiety, panic",
+   "routes": [
+    {
+     "route": "Oral, extended-release",
+     "lines": [
+      "Start 37.5 to 75 mg once a day with food",
+      "Increase by up to 75 mg, at least 4 days apart",
+      "Maximum 225 mg a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Social anxiety",
+   "routes": [
+    {
+     "route": "Oral, extended-release",
+     "lines": [
+      "75 mg once a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Migraine prevention (off-label)",
+   "routes": [
+    {
+     "route": "Oral, extended-release",
+     "lines": [
+      "Start 37.5 mg once a day",
+      "Increase each week to 75 to 150 mg once a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "It is not approved in children.",
+ "renal": [
+  "Reduce the daily dose by 25 to 50%.",
+  "Severe disease or dialysis: by 50% or more."
+ ],
+ "hepatic": [
+  "Mild or moderate disease: half the dose.",
+  "Severe disease or cirrhosis: less than half."
+ ],
+ "pregnancy": [
+  "Late use can cause breathing trouble and jitteriness in the newborn. It may raise the risk of high blood pressure in the mother."
+ ],
+ "lactation": [
+  "It passes into milk. Watch the baby for sleepiness and weight."
+ ],
+ "moa": "It blocks the serotonin transporter, and at higher doses the noradrenaline transporter too.",
+ "adverse": {
+  "common": [
+   "Nausea, sweating, dry mouth, poor sleep and dizziness are common."
+  ],
+  "serious": [
+   "Blood pressure can rise for as long as it is taken.",
+   "Low sodium can occur.",
+   "Bleeding can occur.",
+   "Serotonin syndrome can occur.",
+   "Seizures and arrhythmia can occur in overdose."
+  ]
+ },
+ "interactions": [
+  "Never give it with an MAO inhibitor or within 14 days of one. Linezolid and IV methylene blue count as MAO inhibitors.",
+  "After stopping it, wait 7 days before an MAO inhibitor.",
+  "Tramadol, triptans and lithium add to serotonin effects.",
+  "Aspirin, NSAIDs and anticoagulants add to bleeding."
+ ],
+ "contra": [
+  "Do not give it with an MAO inhibitor."
+ ],
+ "cautions": [
+  "Control blood pressure before starting it.",
+  "It can start mania in bipolar disorder."
+ ],
+ "admin": [
+  "Swallow the capsule whole with food. Do not crush it.",
+  "Stop it slowly over weeks."
+ ],
+ "monitor": [
+  "Follow blood pressure and sodium.",
+  "Review mood and suicidal thoughts in the first month."
+ ],
+ "boxed": [
+  "Antidepressants raise suicidal thoughts in people under 25. Watch closely in the first weeks and after a dose change."
+ ],
+ "refs": [
+  "r13_venlafaxine"
+ ],
+ "check": [
+  "The migraine dose comes from trials and guidelines, and not from a label",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "paeds": []
+}

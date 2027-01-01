@@ -1,0 +1,72 @@
+{
+ "summary": "Inebilizumab lowers relapses in neuromyelitis optica spectrum disorder with aquaporin-4 antibodies. It is also licensed for generalised myasthenia gravis and IgG4-related disease. After two starting doses it is given only twice a year. Screen for hepatitis B, tuberculosis and low immunoglobulins first.",
+ "adult": [
+  {
+   "for": "Neuromyelitis optica, myasthenia gravis, IgG4-related disease",
+   "routes": [
+    {
+     "route": "IV infusion",
+     "lines": [
+      "300 mg on day 1",
+      "300 mg on day 15",
+      "Then 300 mg every 6 months, counted from the first dose"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Safety in children is not established.",
+ "renal": [
+  "No change is needed."
+ ],
+ "hepatic": [
+  "No change is needed."
+ ],
+ "pregnancy": [
+  "It can lower the baby's B cells. Use contraception during treatment and for 6 months after."
+ ],
+ "lactation": [
+  "It is not known whether it passes into milk."
+ ],
+ "moa": "It binds CD19 on B cells and plasmablasts and marks them for destruction. This reaches some antibody-making cells that rituximab misses.",
+ "adverse": {
+  "common": [
+   "Urine infection, joint pain, headache and infusion reactions are common."
+  ],
+  "serious": [
+   "Serious infection can occur.",
+   "Hepatitis B can return.",
+   "PML is possible.",
+   "Immunoglobulins fall with time."
+  ]
+ },
+ "interactions": [
+  "Other medicines that lower immunity add to infection.",
+  "Give live vaccines at least 4 weeks before the first dose, and none during treatment."
+ ],
+ "contra": [
+  "Do not give it with active hepatitis B.",
+  "Do not give it with active or untreated latent tuberculosis.",
+  "Do not give it after a life-threatening infusion reaction to it."
+ ],
+ "cautions": [
+  "Delay a dose while there is an active infection."
+ ],
+ "admin": [
+  "Give methylprednisolone 80 to 125 mg IV 30 minutes before, and an antihistamine and paracetamol 30 to 60 minutes before.",
+  "Dilute 300 mg in 250 mL of 0.9% saline.",
+  "Rate: 42 mL/h for 30 minutes, 125 mL/h for 30 minutes, then 333 mL/h to the end."
+ ],
+ "monitor": [
+  "Watch for 1 hour after each infusion.",
+  "Follow immunoglobulins, blood count and infections."
+ ],
+ "refs": [
+  "r13_inebilizumab"
+ ],
+ "paeds": [],
+ "boxed": [],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

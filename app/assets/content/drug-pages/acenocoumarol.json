@@ -1,0 +1,91 @@
+{
+ "summary": "Acenocoumarol works like warfarin and is used for the same reasons, often in India. It is steered by the INR. It leaves the body faster, so it is stopped for a shorter time before surgery. A missed dose shows sooner. Bleeding into the brain is reversed exactly as with warfarin, with prothrombin complex concentrate and vitamin K.",
+ "adult": [
+  {
+   "for": "Atrial fibrillation, venous thrombosis, mechanical valve",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 2 to 4 mg once a day, with no loading dose",
+      "Adjust by the INR; most people need 1 to 8 mg a day",
+      "Target INR 2 to 3; higher for some mechanical valves",
+      "Lower starting doses in older, frail or malnourished patients"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Intracranial haemorrhage on acenocoumarol",
+   "routes": [
+    {
+     "route": "Reversal",
+     "lines": [
+      "Stop it",
+      "INR 2 or more: 4-factor prothrombin complex concentrate by INR and weight",
+      "Vitamin K 10 mg IV once, straight after",
+      "Repeat the INR at 15 to 60 minutes and at 6 to 8 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Children need specialist dosing with frequent INR checks.",
+ "renal": [
+  "Use it with care. It is not advised in severe disease if the risk of bleeding is higher than the benefit."
+ ],
+ "hepatic": [
+  "Liver disease raises the effect. It is not used in severe disease."
+ ],
+ "pregnancy": [
+  "It is contraindicated. It can harm the fetus, as warfarin does."
+ ],
+ "lactation": [
+  "Very little passes into milk. Give the baby vitamin K as advised locally."
+ ],
+ "moa": "It blocks vitamin K epoxide reductase, so the liver makes inactive factors II, VII, IX and X and proteins C and S.",
+ "adverse": {
+  "common": [
+   "Minor bleeding and bruising are common."
+  ],
+  "serious": [
+   "Major bleeding can occur, including in the brain.",
+   "Skin necrosis can occur in the first days, rarely."
+  ]
+ },
+ "interactions": [
+  "Azoles, metronidazole, co-trimoxazole, macrolides, quinolones and amiodarone raise the INR.",
+  "Carbamazepine, phenobarbital, phenytoin and rifampicin lower it.",
+  "Antiplatelets, NSAIDs and SSRIs add to bleeding without changing the INR."
+ ],
+ "contra": [
+  "Do not give it in pregnancy.",
+  "Do not give it with active bleeding.",
+  "Do not give it just before or after surgery on the brain, spine or eye."
+ ],
+ "cautions": [
+  "1 mg of acenocoumarol is not equal to 1 mg of warfarin. Never swap tablet for tablet.",
+  "Falls, age and uncontrolled blood pressure raise the risk of bleeding in the brain."
+ ],
+ "admin": [
+  "Give it at the same time each day.",
+  "Before elective neurosurgery it is usually stopped 2 to 3 days ahead, with an INR check the day before."
+ ],
+ "monitor": [
+  "Check the INR every day at first, and then at least once a month.",
+  "Check it after any new antibiotic or antiseizure medicine."
+ ],
+ "boxed": [
+  "It can cause major or fatal bleeding, so the INR must be checked regularly."
+ ],
+ "refs": [
+  "r13_aceno",
+  "r13_aceno_in",
+  "frontera2016",
+  "p3_douketis2022"
+ ],
+ "paeds": [],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

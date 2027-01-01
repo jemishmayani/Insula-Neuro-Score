@@ -1,0 +1,96 @@
+{
+ "summary": "Trametinib is the partner of dabrafenib for BRAF V600E tumours, including glioma in children. It lasts for days, so it is given once a day and side effects fade slowly. Watch the heart and the eyes.",
+ "adult": [
+  {
+   "for": "BRAF V600E tumour, with dabrafenib",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "2 mg once a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "BRAF V600E glioma, 1 year and older, with dabrafenib: tablets",
+   "routes": [
+    {
+     "route": "Oral, once a day",
+     "lines": [
+      "26 to 37 kg: 1 mg",
+      "38 to 50 kg: 1.5 mg",
+      "51 kg and over: 2 mg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "The same: oral solution 0.05 mg/mL",
+   "routes": [
+    {
+     "route": "Oral, once a day",
+     "lines": [
+      "8 kg: 0.3 mg (6 mL)",
+      "9 to 10 kg: 0.35 mg (7 mL)",
+      "11 kg: 0.4 mg (8 mL)",
+      "12 to 13 kg: 0.45 mg (9 mL)",
+      "14 to 17 kg: 0.55 mg (11 mL)"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "For the solution from 18 kg up, use the table in the label.",
+ "renal": [
+  "No change in mild or moderate disease."
+ ],
+ "hepatic": [
+  "No change in mild disease. There is no agreed dose beyond that."
+ ],
+ "pregnancy": [
+  "It can harm the fetus. Use effective contraception."
+ ],
+ "lactation": [
+  "Do not breastfeed during treatment or for 4 months after."
+ ],
+ "moa": "It blocks MEK, the next step after BRAF. Blocking both delays resistance and reduces skin cancers from the BRAF inhibitor alone.",
+ "adverse": {
+  "common": [
+   "Rash, diarrhoea, swelling, fever and tiredness are common."
+  ],
+  "serious": [
+   "The heart can pump less well.",
+   "A blocked retinal vein or detached retina can take sight.",
+   "Lung inflammation, bleeding and clots can occur."
+  ]
+ },
+ "interactions": [
+  "It has few interactions of its own. Those of dabrafenib apply."
+ ],
+ "contra": [
+  "None is listed in the US label."
+ ],
+ "cautions": [
+  "A blocked retinal vein means stopping it for good.",
+  "Stop it during fever, with dabrafenib."
+ ],
+ "admin": [
+  "Give it on an empty stomach: 1 hour before or 2 hours after food.",
+  "Give it with one of the two dabrafenib doses.",
+  "Keep the tablets in a refrigerator, in their own bottle."
+ ],
+ "monitor": [
+  "Echocardiogram before, after 1 month, then every 2 to 3 months.",
+  "Blood pressure, eyes and skin."
+ ],
+ "refs": [
+  "r13_trametinib"
+ ],
+ "boxed": [],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

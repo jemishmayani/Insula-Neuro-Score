@@ -10,7 +10,7 @@ CLUSTERS = [
     ("spine", "Spine", "spine", ["sci-acute", "spinal-emergencies", "spinal-infection", "cervical-myelopathy", "sciatica"]),
     ("seizures", "Seizures and epilepsy", "seizure", ["status", "status-refractory", "first-seizure", "epilepsy-asm", "asm-prophylaxis", "eclampsia", "phenytoin-levels"]),
     ("infection", "Infection", "infection", ["meningitis", "brain-abscess", "encephalitis", "tb-meningitis", "crypto-meningitis", "neurocysticercosis", "cerebral-malaria", "toxoplasmosis", "tetanus", "vancomycin-levels", "prophylaxis"]),
-    ("clotting", "Bleeding and clotting", "ich", ["reversal", "periop-antithrombotic", "vte-neuro"]),
+    ("clotting", "Bleeding and clotting", "ich", ["reversal", "periop-antithrombotic", "lp-antithrombotic", "vte-neuro", "hit"]),
     ("fluids", "Fluids and electrolytes", "flask", ["fluid-therapy", "child-fluids", "sodium", "hypernatraemia", "di-siadh", "hypokalaemia", "hyperkalaemia", "electrolytes",
                                                      "hypocalcaemia", "hypercalcaemia", "refeeding", "acid-base", "glucose-brain"]),
     ("hormones", "Hormones and steroids", "pill", ["steroids", "steroid-cover", "pituitary-apoplexy", "prolactinoma"]),

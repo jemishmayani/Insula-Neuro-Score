@@ -1,0 +1,95 @@
+{
+ "summary": "Activated prothrombin complex concentrate already contains active factor VII, so it can start clotting when factor VIII cannot be used. It is made for haemophilia with inhibitors. In intracranial haemorrhage it is a second choice for dabigatran when idarucizumab is not available, and the suggested agent for fondaparinux. It is not the same as ordinary 4-factor prothrombin complex concentrate.",
+ "adult": [
+  {
+   "for": "Intracranial haemorrhage on fondaparinux (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "20 units/kg once"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Intracranial haemorrhage on dabigatran, when idarucizumab is not available (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 units/kg once"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Haemophilia with inhibitors",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "50 to 100 units/kg every 6 to 12 hours, by site of bleeding",
+      "No more than 100 units/kg a dose and 200 units/kg a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Children with haemophilia and inhibitors are treated by a haematologist with the same dose for each kg.",
+ "renal": [
+  "No change is described."
+ ],
+ "hepatic": [
+  "Clotting and DIC are more likely. Take specialist advice."
+ ],
+ "pregnancy": [
+  "Use it only when clearly needed."
+ ],
+ "lactation": [
+  "There are no data."
+ ],
+ "moa": "It supplies factors that act after factor VIII in the clotting chain, some of them already active, so thrombin is made directly.",
+ "adverse": {
+  "common": [
+   "Headache, dizziness, nausea and rash may occur."
+  ],
+  "serious": [
+   "Stroke, heart attack, pulmonary embolism and DIC can occur, mostly above 200 units/kg a day.",
+   "Allergy can occur."
+  ]
+ },
+ "interactions": [
+  "Tranexamic acid and aminocaproic acid add to the risk of clots. Leave 6 to 12 hours between them.",
+  "With emicizumab it has caused clots and thrombotic microangiopathy."
+ ],
+ "contra": [
+  "Do not give it in DIC.",
+  "Do not give it with a fresh clot or embolism, unless the bleeding threatens life."
+ ],
+ "cautions": [
+  "Every agent that reverses a blood thinner can cause a clot, in an artery or a vein.",
+  "Write the full name. Staff have confused it with 4-factor prothrombin complex concentrate."
+ ],
+ "admin": [
+  "Give it by slow IV injection or infusion, no faster than 2 units/kg a minute.",
+  "Use a plastic syringe, and give it within 3 hours of mixing."
+ ],
+ "monitor": [
+  "Watch for chest pain, breathlessness and new deficits.",
+  "Repeat the CT to judge the effect. The clotting tests do not follow it well."
+ ],
+ "boxed": [
+  "Clots in arteries and veins, mostly with high doses or in people at risk."
+ ],
+ "refs": [
+  "r13_apcc",
+  "r13_apcc_rev",
+  "frontera2016"
+ ],
+ "check": [
+  "Supply in India is limited and mostly for haemophilia centres",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "paeds": []
+}

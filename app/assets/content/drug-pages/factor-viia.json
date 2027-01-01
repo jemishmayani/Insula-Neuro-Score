@@ -1,0 +1,113 @@
+{
+ "summary": "Recombinant factor VIIa treats bleeding in haemophilia with inhibitors, factor VII deficiency and Glanzmann thrombasthenia. In ordinary intracerebral haemorrhage it slowed growth of the haematoma but did not improve outcome, and it caused more arterial clots. It is not advised for warfarin or for direct thrombin inhibitors. It is a fallback for fondaparinux.",
+ "adult": [
+  {
+   "for": "Haemophilia with inhibitors",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "90 micrograms/kg every 2 hours until bleeding stops"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Factor VII deficiency",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "15 to 30 micrograms/kg every 4 to 6 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Glanzmann thrombasthenia when platelets do not work",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "90 micrograms/kg every 2 to 6 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Intracranial haemorrhage on fondaparinux, when activated prothrombin complex concentrate cannot be given (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "90 micrograms/kg once"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Haemophilia with inhibitors",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "90 micrograms/kg every 2 hours until bleeding stops"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "It is given by a haematologist.",
+ "renal": [
+  "No change is described."
+ ],
+ "hepatic": [
+  "Clots are more likely in severe disease."
+ ],
+ "pregnancy": [
+  "Use it only when clearly needed. Clots have been reported after delivery."
+ ],
+ "lactation": [
+  "There are no data."
+ ],
+ "moa": "It binds to tissue factor at the injury and to active platelets, and makes thrombin directly.",
+ "adverse": {
+  "common": [
+   "Fever and pain at the injection site may occur."
+  ],
+  "serious": [
+   "Heart attack, stroke and other arterial clots can occur, more in older people.",
+   "Venous clots can occur."
+  ]
+ },
+ "interactions": [
+  "Do not give it together with prothrombin complex concentrates.",
+  "Antifibrinolytics add to the risk of clots."
+ ],
+ "contra": [
+  "None is listed in the US label. Do not give it after an allergy to it."
+ ],
+ "cautions": [
+  "Every agent that reverses a blood thinner can cause a clot, in an artery or a vein.",
+  "It corrects the INR in the laboratory without replacing the other factors, so a normal INR can mislead."
+ ],
+ "admin": [
+  "Give it as an IV injection over 2 to 5 minutes, within 3 hours of mixing.",
+  "Do not mix it with other infusions."
+ ],
+ "monitor": [
+  "Watch for clots, and judge the effect by the bleeding and the CT."
+ ],
+ "boxed": [
+  "Serious clots in arteries and veins can follow it."
+ ],
+ "refs": [
+  "r13_fviia",
+  "frontera2016"
+ ],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

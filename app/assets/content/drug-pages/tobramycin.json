@@ -1,0 +1,108 @@
+{
+ "summary": "Tobramycin acts on Gram-negative germs and is a little stronger than gentamicin against Pseudomonas. It barely enters the CSF. In ventriculitis it is given straight into the ventricle, along with an IV antibiotic. It can damage the kidney, hearing and balance.",
+ "adult": [
+  {
+   "for": "Serious Gram-negative infection",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "1 mg/kg every 8 hours",
+      "Life-threatening infection: up to 1.66 mg/kg every 8 hours, then reduce",
+      "No more than 5 mg/kg a day unless levels are checked"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Ventriculitis, with an IV antibiotic (off-label)",
+   "routes": [
+    {
+     "route": "Into the ventricle",
+     "lines": [
+      "5 to 20 mg once a day, by ventricle size and drain output",
+      "Use only a preservative-free product, and clamp the drain for 15 to 60 minutes"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Serious Gram-negative infection, over 1 week of age",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "2 to 2.5 mg/kg every 8 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Newborn, under 1 week",
+   "routes": [
+    {
+     "route": "IV or IM",
+     "lines": [
+      "Up to 4 mg/kg a day in 2 divided doses"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Adjust to levels.",
+ "renal": [
+  "Give a normal first dose, then lengthen the interval by levels."
+ ],
+ "hepatic": [
+  "No change is needed."
+ ],
+ "pregnancy": [
+  "It can damage the hearing of the fetus. Avoid it."
+ ],
+ "lactation": [
+  "Small amounts pass into milk, and little is absorbed."
+ ],
+ "moa": "It binds the 30S ribosome, so bacteria make faulty proteins and die. The higher the peak, the faster the kill.",
+ "adverse": {
+  "common": [
+   "Creatinine may rise."
+  ],
+  "serious": [
+   "Kidney damage can occur, usually reversible.",
+   "Loss of hearing or balance can be lasting.",
+   "Muscle weakness and stopped breathing can occur."
+  ]
+ },
+ "interactions": [
+  "Vancomycin, amphotericin B, NSAIDs, contrast and furosemide add to kidney or ear damage.",
+  "It prolongs muscle relaxants.",
+  "Penicillins inactivate it in the same bag or line."
+ ],
+ "contra": [
+  "Do not give it in allergy to any aminoglycoside."
+ ],
+ "cautions": [
+  "Avoid it in myasthenia gravis.",
+  "In obesity, use lean weight plus 40% of the excess."
+ ],
+ "admin": [
+  "Give each IV dose in 50 to 100 mL over 20 to 60 minutes."
+ ],
+ "monitor": [
+  "Check creatinine every 1 to 2 days, and peak and trough levels.",
+  "Ask about hearing and balance each day."
+ ],
+ "boxed": [
+  "Damage to the kidney, hearing and balance, and blocked breathing muscles. Harm to the fetus."
+ ],
+ "refs": [
+  "r13_tobramycin",
+  "r13_idsa17"
+ ],
+ "check": [
+  "Many units give one large daily dose of 5 to 7 mg/kg guided by levels. This is practice, and not the label",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

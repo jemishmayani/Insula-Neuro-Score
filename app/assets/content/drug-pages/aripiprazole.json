@@ -1,0 +1,120 @@
+{
+ "summary": "Aripiprazole treats schizophrenia, mania and the tics of Tourette disorder. It causes less weight gain than olanzapine and does not raise prolactin, so it suits patients with a prolactinoma better than risperidone. Restlessness is the usual complaint. It can still worsen Parkinson's disease.",
+ "adult": [
+  {
+   "for": "Schizophrenia",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "10 to 15 mg once a day",
+      "Maximum 30 mg a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Mania",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "15 mg once a day, or 10 to 15 mg with lithium or valproate",
+      "Maximum 30 mg a day"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Depression, added to an antidepressant",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "Start 2 to 5 mg once a day",
+      "Usual 5 to 10 mg, maximum 15 mg a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Tourette disorder, 6 years and older",
+   "routes": [
+    {
+     "route": "Oral, once a day",
+     "lines": [
+      "Under 50 kg: start 2 mg, then 5 mg, maximum 10 mg",
+      "50 kg and over: start 2 mg, then 10 mg, maximum 20 mg"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Irritability in autism, 6 years and older",
+   "routes": [
+    {
+     "route": "Oral, once a day",
+     "lines": [
+      "Start 2 mg, then 5 to 10 mg, maximum 15 mg"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "It needs a specialist.",
+ "renal": [
+  "No change is needed."
+ ],
+ "hepatic": [
+  "No change is needed."
+ ],
+ "pregnancy": [
+  "Late use can cause stiffness, tremor and poor feeding in the newborn."
+ ],
+ "lactation": [
+  "It passes into milk and may reduce the supply."
+ ],
+ "moa": "It partly stimulates dopamine D2 and serotonin 5-HT1A receptors and blocks 5-HT2A receptors. It calms an overactive dopamine system without shutting it down.",
+ "adverse": {
+  "common": [
+   "Restlessness, poor sleep, headache and nausea are common."
+  ],
+  "serious": [
+   "Stroke and death can occur in older people with dementia.",
+   "Neuroleptic malignant syndrome and tardive dyskinesia can occur.",
+   "Strong urges to gamble, eat or spend can appear.",
+   "Seizures can occur."
+  ]
+ },
+ "interactions": [
+  "Carbamazepine and other CYP3A4 inducers: double the dose over 1 to 2 weeks.",
+  "Strong CYP2D6 or CYP3A4 inhibitors, such as paroxetine and clarithromycin: halve the dose.",
+  "It opposes levodopa."
+ ],
+ "contra": [
+  "Do not give it in allergy to aripiprazole."
+ ],
+ "cautions": [
+  "Known CYP2D6 poor metabolisers need half the dose.",
+  "It takes about 2 weeks to reach a steady level, so do not change the dose quickly.",
+  "Avoid it in Parkinson's disease where you can."
+ ],
+ "admin": [
+  "Give it once a day, with or without food."
+ ],
+ "monitor": [
+  "Follow weight, glucose, lipids and restlessness."
+ ],
+ "boxed": [
+  "Older people with dementia-related psychosis have a higher risk of death on antipsychotics.",
+  "Antidepressants raise suicidal thoughts in people under 25. Watch closely in the first weeks and after a dose change."
+ ],
+ "refs": [
+  "r13_aripiprazole"
+ ],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

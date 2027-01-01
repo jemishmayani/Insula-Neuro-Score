@@ -1,0 +1,95 @@
+{
+ "summary": "Aminocaproic acid stops clots from dissolving, like tranexamic acid, but is about ten times weaker. Its place in neuroscience is bleeding in the brain after alteplase or tenecteplase, when cryoprecipitate cannot be given or is not enough. Early use in subarachnoid haemorrhage lowered rebleeding in older studies but has not been shown to improve outcome.",
+ "adult": [
+  {
+   "for": "Bleeding in the brain after a thrombolytic (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "4 to 5 g over 1 hour",
+      "Then 1 g an hour for 8 hours or until bleeding is controlled",
+      "No more than 30 g in 24 hours"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Bleeding from excess fibrinolysis",
+   "routes": [
+    {
+     "route": "Oral or IV",
+     "lines": [
+      "5 g in the first hour",
+      "Then 1 to 1.25 g an hour for about 8 hours",
+      "No more than 30 g in 24 hours"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Bleeding from excess fibrinolysis (off-label)",
+   "routes": [
+    {
+     "route": "IV",
+     "lines": [
+      "100 mg/kg in the first hour, up to 5 g",
+      "Then 33.3 mg/kg an hour"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "The label gives no established dose for children. Ask a haematologist.",
+ "renal": [
+  "It builds up. Reduce the dose and watch for muscle damage and seizures."
+ ],
+ "hepatic": [
+  "No change is described."
+ ],
+ "pregnancy": [
+  "Use it only when clearly needed."
+ ],
+ "lactation": [
+  "It is not known whether it passes into milk."
+ ],
+ "moa": "It fills the lysine sites of plasminogen, so plasmin cannot attach to fibrin and dissolve it.",
+ "adverse": {
+  "common": [
+   "Nausea, diarrhoea, a blocked nose and low blood pressure may occur."
+  ],
+  "serious": [
+   "Clots can occur.",
+   "Muscle damage can occur with long use.",
+   "Seizures can occur with fast injection or high doses."
+  ]
+ },
+ "interactions": [
+  "Prothrombin complex concentrates and factor IX add to the risk of clots."
+ ],
+ "contra": [
+  "Do not give it with an active clotting process such as DIC.",
+  "Do not give it with bleeding from the upper urinary tract, because clots can block it."
+ ],
+ "cautions": [
+  "Every agent that reverses a blood thinner can cause a clot, in an artery or a vein."
+ ],
+ "admin": [
+  "Dilute 4 to 5 g in 250 mL and give it over 1 hour. Never inject it fast.",
+  "Use 0.9% saline or 5% glucose."
+ ],
+ "monitor": [
+  "Check fibrinogen, creatinine and creatine kinase on longer courses."
+ ],
+ "refs": [
+  "r13_eaca",
+  "frontera2016"
+ ],
+ "check": [
+  "Tranexamic acid is easier to get in India and is used in the same way",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "boxed": []
+}

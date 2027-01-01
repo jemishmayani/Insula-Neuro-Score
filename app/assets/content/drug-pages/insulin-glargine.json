@@ -1,0 +1,92 @@
+{
+ "summary": "Insulin glargine gives a steady background of insulin for about a day from one injection. In the neuro ICU it is used once feeding and glucose are steady, to come off an insulin infusion. It is never given into a vein. Low glucose harms the injured brain, so start low when feeding may stop.",
+ "adult": [
+  {
+   "for": "Type 2 diabetes, first insulin",
+   "routes": [
+    {
+     "route": "Under the skin",
+     "lines": [
+      "0.2 units/kg once a day, up to 10 units"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Type 1 diabetes",
+   "routes": [
+    {
+     "route": "Under the skin",
+     "lines": [
+      "About one third of the total daily insulin, once a day",
+      "Give the rest as short-acting insulin with meals"
+     ]
+    }
+   ]
+  },
+  {
+   "for": "Changing from twice-daily isophane insulin",
+   "routes": [
+    {
+     "route": "Under the skin",
+     "lines": [
+      "80% of the total daily isophane dose, once a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Children are started by a specialist, with about one third of the daily insulin as glargine in type 1 diabetes.",
+ "renal": [
+  "Needs fall as the kidneys fail. Start lower and check glucose more often."
+ ],
+ "hepatic": [
+  "Needs may fall. Start lower and check glucose more often."
+ ],
+ "pregnancy": [
+  "It is used in pregnancy. Needs change with each trimester."
+ ],
+ "lactation": [
+  "It is safe to use. Needs may fall."
+ ],
+ "moa": "It forms tiny crystals under the skin that release insulin slowly. Insulin moves glucose into muscle and fat and stops the liver from making more.",
+ "adverse": {
+  "common": [
+   "Low glucose is the main side effect.",
+   "Weight gain and lumps at the injection site may occur."
+  ],
+  "serious": [
+   "Severe low glucose can cause seizures, coma and brain injury.",
+   "Low potassium can occur."
+  ]
+ },
+ "interactions": [
+  "Steroids, such as dexamethasone, raise the need for insulin.",
+  "Beta-blockers can hide the signs of low glucose.",
+  "ACE inhibitors, quinolones and salicylates can lower glucose further."
+ ],
+ "contra": [
+  "Do not give it during low glucose."
+ ],
+ "cautions": [
+  "When steroids are reduced, cut the insulin at the same time.",
+  "If tube feeding stops, start 10% glucose and check glucose each hour."
+ ],
+ "admin": [
+  "Give it once a day at the same time.",
+  "Do not mix or dilute it, and never give it IV or by pump.",
+  "Always write units in full.",
+  "The 300 units/mL form is different and is not exchanged unit for unit."
+ ],
+ "monitor": [
+  "Check glucose at least 4 times a day, and every 4 to 6 hours on tube feeds."
+ ],
+ "refs": [
+  "r13_glargine"
+ ],
+ "paeds": [],
+ "boxed": [],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

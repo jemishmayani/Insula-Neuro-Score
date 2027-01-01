@@ -1727,7 +1727,8 @@ table.breakdown.outcomes { border-collapse: separate; border-spacing: 0; }
 .art-table th:last-child, .art-table td:last-child { padding-right: 0; }
 .art-table tbody tr:last-child > * { border-bottom: 0; }
 .art-table thead th { font-size: var(--text-sm); font-weight: 600; color: var(--color-text-muted); vertical-align: bottom; }
-.art-table tbody th { font-weight: 600; }
+.art-table tbody th { font-weight: 600; overflow-wrap: break-word; }
+.art-table.is-wide1 th:first-child { width: 40%; }
 .art-table .art-note, .art-note { margin: var(--space-2) 0 0; font-size: var(--text-sm); line-height: 1.5; color: var(--color-text-muted); }
 @media (max-width: 640px) {
   .art-table.is-stack thead { display: none; }

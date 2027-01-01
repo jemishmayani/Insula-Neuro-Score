@@ -1,0 +1,71 @@
+{
+ "summary": "Opicapone makes each dose of levodopa last longer, and so shortens the off time in Parkinson's disease. It is taken once at night, where entacapone is taken with every levodopa dose. More movement (dyskinesia) is the usual side effect, and is treated by lowering levodopa.",
+ "adult": [
+  {
+   "for": "Parkinson's disease with off periods, added to levodopa",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "50 mg once a day at bedtime"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "It is not used in children.",
+ "renal": [
+  "No change down to a CrCl of 15 mL/min. Avoid it in end-stage disease."
+ ],
+ "hepatic": [
+  "Moderate disease: 25 mg once a day.",
+  "Severe disease: avoid it."
+ ],
+ "pregnancy": [
+  "There are few data."
+ ],
+ "lactation": [
+  "It is not known whether it passes into milk."
+ ],
+ "moa": "It blocks the enzyme COMT outside the brain for more than a day, so more levodopa reaches the brain.",
+ "adverse": {
+  "common": [
+   "Dyskinesia is the most common.",
+   "Constipation, dry mouth and weight loss may occur."
+  ],
+  "serious": [
+   "Low blood pressure and fainting can occur.",
+   "Hallucinations and strong urges can appear.",
+   "Falling asleep suddenly can occur."
+  ]
+ },
+ "interactions": [
+  "Do not give it with a non-selective MAO inhibitor. Rasagiline and selegiline in usual doses are allowed.",
+  "Adrenaline, noradrenaline, dobutamine and isoprenaline may act more strongly.",
+  "Iron should be taken at a different time."
+ ],
+ "contra": [
+  "Do not give it with a non-selective MAO inhibitor.",
+  "Do not give it in phaeochromocytoma or paraganglioma.",
+  "The EU label adds past neuroleptic malignant syndrome or non-traumatic muscle breakdown."
+ ],
+ "cautions": [
+  "Do not stop it suddenly. Fever and rigidity like neuroleptic malignant syndrome can follow.",
+  "Tell the anaesthetist, because of the effect on adrenaline."
+ ],
+ "admin": [
+  "Take it at bedtime, at least 1 hour away from food and from levodopa."
+ ],
+ "monitor": [
+  "Review dyskinesia in the first weeks, and lower levodopa if needed.",
+  "Check blood pressure lying and standing."
+ ],
+ "refs": [
+  "r13_opicapone"
+ ],
+ "paeds": [],
+ "boxed": [],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}
