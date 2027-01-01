@@ -1,0 +1,42 @@
+title: New or changed headache: red flags and first tests
+group: Headache
+summary: Which headaches need a scan today, which blood tests find vasculitis, and when a lumbar puncture is needed.
+keywords: headache red flags, snnoop10, secondary headache, new headache, esr headache, when to scan headache, headache over 50, headache with fever, cancer headache
+drugs: paracetamol, prednisolone, ceftriaxone, aciclovir, acetazolamide, enoxaparin
+---
+Most headaches are migraine or tension-type and need no scan. The story tells you which are not.
+
+# Red flags
+Table: Ask, and act [p10_snnoop]
+| Flag | Think of | First test |
+| Sudden, worst within a minute | Bleed, vasoconstriction, dissection, venous thrombosis | CT and CT angiography at once |
+| Fever, neck stiffness, rash | Meningitis, encephalitis | Blood cultures, antibiotics, CT, lumbar puncture |
+| New after 50 | Giant cell arteritis, tumour | ESR, CRP, platelets; scan |
+| Focal sign, confusion, seizure | Mass, stroke, infection, vasculitis | MRI with contrast and vessels |
+| Cancer, HIV, weak immunity | Metastasis, abscess, lymphoma | MRI with contrast |
+| Worse lying, on coughing or straining | Raised pressure, Chiari malformation | MRI, and look at the discs |
+| Worse standing | Low pressure from a leak | MRI of brain and spine with contrast |
+| Pregnancy or after birth | Venous thrombosis, pre-eclampsia, vasoconstriction | Blood pressure, MRI with venogram |
+| Painful red eye, halos | Angle-closure glaucoma | Eye pressure |
+| After an injury | Haematoma, dissection | CT, CT angiography of the neck |
+| Steadily worse over weeks, or a new pattern | Mass, venous thrombosis, vasculitis | MRI |
+| Too many painkillers | Medication-overuse headache | Diary |
+
+# When to think of vasculitis
+- A new dull headache over weeks with slow thinking, and then small strokes or seizures.
+- Weight loss, fever, mouth or genital ulcers, skin lesions, blocked bleeding nose, asthma, blood in the urine, or foot drop.
+- Strokes in more than one artery at different times.
+- CSF with cells and protein, and no germ.
+
+See the page on headache from vasculitis.
+
+# Everyone with a red flag
+1. Temperature, blood pressure, GCS, neck, fundi, visual fields, eye movements, gait.
+2. Over 50: feel the temporal arteries, and ask about the jaw and vision.
+3. Blood count, ESR, CRP, creatinine, glucose, urine for blood and protein.
+
+# No scan needed
+A long history of the same headache, a normal examination, and no flag. Explain, treat, and review.
+
+! New headache over 50 with jaw pain or visual loss: give steroids today, before the tests. See giant cell arteritis.
+verify: A single flag is often harmless. Judge the whole story.

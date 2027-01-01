@@ -1,0 +1,52 @@
+title: Neurogenic bladder: medicines, botulinum toxin and what comes next
+group: Spine
+summary: Which medicine for which problem, doses to start, and when to move on.
+keywords: neurogenic bladder treatment, overactive bladder, detrusor overactivity, antimuscarinic, mirabegron, botulinum bladder, sacral neuromodulation, bladder augmentation, nocturia, dyssynergia
+drugs: oxybutynin, solifenacin, tolterodine, trospium, darifenacin, mirabegron, onabotulinumtoxina, tamsulosin, alfuzosin, desmopressin, baclofen, bethanechol
+---
+Aim for three things in this order: safe kidneys, dry clothes, and a routine the patient can live with. [p9_eauneuro,p9_auatreat]
+
+# Before any medicine
+1. Measure the urine left after voiding. If it is over about 100 to 150 mL, a medicine that relaxes the bladder can cause retention. Add intermittent catheterisation first.
+2. Treat infection and constipation.
+3. Drinks: about 1.5 to 2 litres a day, less caffeine, less in the evening.
+4. Voiding by the clock, every 2 to 4 hours, and a toilet that can be reached.
+5. Cord lesion, spina bifida, or raised creatinine: pressure studies first.
+
+# Match the treatment to the problem
+Table: Problem and treatment [p9_eauneuro,p9_panicker]
+| Problem | First | Then |
+| Overactive, empties well | Antimuscarinic or mirabegron | Botulinum toxin |
+| Overactive, does not empty | The same, with intermittent catheterisation | Botulinum toxin, with catheterisation |
+| Sphincter tightens during voiding | Intermittent catheterisation | Alpha blocker, toxin into the sphincter, surgery |
+| Underactive | Intermittent catheterisation | Suprapubic catheter if hands fail |
+| Leaks on coughing, weak sphincter | Pelvic floor training if some nerve is left | Sling or artificial sphincter |
+| Passes much urine at night | Evening fluids, raise the legs by day | Desmopressin under 65 years, with sodium checks |
+
+# Medicines to start
+Table: Adult doses
+| Medicine | Start | Think of |
+| Oxybutynin | 2.5 to 5 mg two or three times a day | Dry mouth, confusion. Avoid in poor memory |
+| Solifenacin | 5 mg once a day | Long QT |
+| Tolterodine | 2 mg twice a day, or 4 mg long-acting | CYP3A4 blockers |
+| Trospium | 20 mg twice a day before food | Little enters the brain |
+| Darifenacin | 7.5 mg once a day | Constipation |
+| Mirabegron | 25 mg once a day, then 50 mg | Blood pressure; no dry mouth |
+Note: Judge each after 4 to 6 weeks. If one fails, try one other, or add mirabegron to an antimuscarinic.
+
+Older people, Parkinson's disease with poor memory, and dementia: prefer mirabegron or trospium. Count all antimuscarinic medicines in the chart.
+
+# Botulinum toxin into the bladder wall
+- For overactivity that medicines do not control. Onabotulinum toxin 200 units in cord injury or multiple sclerosis.
+- Works in about 1 to 2 weeks and lasts about 9 months. Repeat when symptoms return.
+- The patient must be able and willing to use intermittent catheterisation, because many will need it.
+- Treat infection first. Take care in myasthenia gravis and motor neurone disease.
+
+# When these fail
+Tibial nerve stimulation in multiple sclerosis, sacral neuromodulation in chosen patients, enlarging the bladder with bowel, a channel to the skin for the catheter, sphincterotomy in men who cannot catheterise, or a urine stoma. This is work for a neuro-urology team.
+
+# Danger signs: refer soon
+Dilated kidneys, rising creatinine, pressure over 40 cmH2O, repeated infection with fever, stones, blood in the urine, or dysreflexia.
+
+! A bladder that has become "dry" on medicine may be full and not cured. Scan it.
+verify: Oxybutynin, solifenacin and desmopressin doses are on their own pages. The botulinum figures come from the licence and trials, and not from the 2026 guideline text.

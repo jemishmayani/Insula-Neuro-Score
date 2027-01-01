@@ -1,0 +1,54 @@
+title: Spinal cord stimulation for pain: who should be referred
+group: Spine
+summary: Which pains respond, the trial period, and what the evidence does and does not show.
+keywords: scs, spinal cord stimulation, failed back surgery, persistent spinal pain, crps, painful diabetic neuropathy, neuropathic pain implant, dorsal column stimulator
+drugs: pregabalin, gabapentin, duloxetine, amitriptyline, tramadol, aspirin, clopidogrel, warfarin, cefazolin
+---
+# Which pain?
+Table: Who may gain
+| More likely | Less likely |
+| Leg or arm pain after spinal surgery, with nerve features | Back pain alone |
+| Complex regional pain syndrome | Widespread pain |
+| Painful diabetic neuropathy that medicines do not control | Complete loss of feeling in the painful area |
+| | Pain from a fault that surgery can fix |
+
+NICE supports it for nerve pain of 50 or more out of 100, for at least 6 months in spite of good treatment, after a successful trial. It does not support it for pain from poor blood flow, outside research. [p9_ta159]
+
+# What the evidence shows
+- PROCESS, leg pain after back surgery: half the pain or less at 6 months in 48% with a stimulator and 9% without. [p9_process]
+- Painful diabetic neuropathy, high-frequency: half the pain or less in most patients with a stimulator and in few without. [p9_senza]
+- Both trials were open, so hope may explain part of the gain.
+- Low back pain: a Cochrane review found that it probably gives no benefit over placebo at about 6 months. [p9_coch]
+
+Say this to the patient. It lowers pain in some people, and it does not remove the cause.
+
+# Before the trial
+1. Name the pain: nerve pain or not? Examine, and repeat the MRI to exclude something to fix.
+2. Medicines, physiotherapy and a pain psychologist first.
+3. Look for what predicts failure: untreated depression, active drug misuse, smoking, high opioid dose, and a pending claim.
+4. MRI of the thoracic spine before a lead goes there. A narrow canal is a danger.
+5. HbA1c, skin check, and nasal Staphylococcus screening where used.
+6. Stop blood thinners as for an epidural. See the lumbar puncture page.
+
+# The trial
+A temporary lead for about 5 to 10 days. Go on if pain falls by half and the patient does more. Some centres now implant in one stage, because the trial has not been shown to improve results.
+
+Table: Where the lead goes
+| Pain | Usual level of the tip |
+| Foot and leg | T10 to T12 |
+| Back and leg | T8 to T10 |
+| Arm and hand | C3 to C5 |
+
+# Risks
+- Lead moves or breaks: the commonest problem, about 1 in 10 or more.
+- Infection in about 2 to 5%. Removal is usually needed.
+- Dural leak with headache.
+- Epidural haematoma: rare, and an emergency.
+- Loss of effect over years. About 1 in 10 ask for removal.
+- MRI and diathermy rules for life. Battery change.
+
+# Not suitable
+Active infection, clotting that cannot be corrected, pain with a cord or root that needs decompression, and a patient who cannot use the remote.
+
+! New leg weakness or severe back pain after a lead is placed needs a scan at once.
+verify: Lead levels and complication rates are typical ranges. Trials funded by makers report better results than independent ones.

@@ -1,0 +1,42 @@
+title: Infections that cause vasculitis and stroke
+group: Infection
+summary: Tuberculosis, varicella zoster, syphilis, fungus and endocarditis: find them before you give steroids for vasculitis.
+keywords: infectious vasculitis, vzv vasculopathy, shingles stroke, tb vasculitis, neurosyphilis, mycotic aneurysm, endocarditis stroke, aspergillus stroke, hiv stroke, post varicella arteriopathy
+drugs: aciclovir, prednisolone, dexamethasone, isoniazid, rifampicin, aspirin, benzylpenicillin, ceftriaxone, voriconazole, amphotericin-b-liposomal, vancomycin, gentamicin
+---
+In India infection is a commoner cause of inflamed brain arteries than autoimmune disease. Immune treatment for the wrong one can kill.
+
+Table: Clues
+| Infection | Who and when | Pattern |
+| Tuberculous meningitis | Weeks of fever and headache | Infarcts in the basal ganglia and capsule; thick basal meninges; hydrocephalus |
+| Varicella zoster | After shingles of the face, or chickenpox in a child, by weeks to months | Infarcts at the grey-white edge and deep; can have no rash |
+| Syphilis | Any age, often with HIV | Headache and mood change for weeks, and then a middle cerebral artery stroke |
+| Fungus | Diabetes, steroids, COVID-19, weak immunity | Sinus or orbit first; carotid occlusion, bleeding |
+| Endocarditis | Fever, murmur, several infarcts and bleeds | Mycotic aneurysms on far branches |
+| HIV | Low CD4 | Wide or narrow arteries, aneurysms |
+| Cysticercosis | Cysts in the basal cisterns | Small deep infarcts |
+
+# Tests
+1. Blood cultures three times, before antibiotics. HIV, syphilis serology, glucose.
+2. MRI with contrast and vessels. Look at the sinuses and the orbit.
+3. CSF: cells, glucose, protein, TB PCR and culture, varicella zoster PCR and antibody, VDRL, cryptococcal antigen, fungal tests.
+4. In varicella zoster disease the antibody in CSF is positive more often than the PCR. Ask for both. [p10_vzv]
+5. Echocardiogram, through the gullet if suspicion is high.
+
+# Treatment
+Table: First treatment in an adult [p10_vzv]
+| Infection | Medicine | Also |
+| Tuberculosis | See tuberculous meningitis | Dexamethasone from day 1. Aspirin is used in some centres |
+| Varicella zoster | Aciclovir 10 to 15 mg/kg IV every 8 hours for 14 days | Many add prednisolone 1 mg/kg for 5 days |
+| Syphilis | Benzylpenicillin 18 to 24 million units a day IV, in 6 doses or as an infusion, for 10 to 14 days | Repeat the CSF at 6 months |
+| Aspergillus | Voriconazole | Surgery to the sinus |
+| Mucormycosis | Liposomal amphotericin B | Urgent surgery; stop steroids; control glucose |
+| Endocarditis | By culture, 4 to 6 weeks | Heart surgeon early |
+
+# Endocarditis with a stroke
+- No thrombolysis. Thrombectomy can be done for a large artery.
+- Avoid starting an anticoagulant. Stop one for a mechanical valve only after joint advice.
+- CT angiography for a mycotic aneurysm. Treat it with a coil or clip if it is large, growing or has bled.
+
+! Headache, stroke and a black crust in the nose or palate in a person with diabetes is mucormycosis. Call the surgeon the same hour.
+verify: Doses need adjustment to kidney function. Follow the pages for each medicine and the advice of an infection specialist.

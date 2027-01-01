@@ -49,8 +49,7 @@
     "spinal-infection",
     "transverse-myelitis",
     "cervical-myelopathy",
-    "sciatica",
-    "neurogenic-bladder-bowel"
+    "sciatica"
    ]
   },
   {
@@ -178,7 +177,6 @@
     "acute-migraine",
     "headache-prevention",
     "trigeminal-neuralgia",
-    "giant-cell-arteritis",
     "low-pressure-headache",
     "iih",
     "acute-vertigo",
@@ -190,6 +188,32 @@
     "b12-deficiency",
     "hepatic-encephalopathy",
     "wilson"
+   ]
+  },
+  {
+   "id": "bladder",
+   "title": "Bladder and bowel",
+   "glyph": "flask",
+   "topics": [
+    "urinary-retention",
+    "neurogenic-bladder-medicines",
+    "catheter-infection",
+    "neurogenic-bladder-bowel"
+   ]
+  },
+  {
+   "id": "vasculitis",
+   "title": "Vasculitis and secondary headache",
+   "glyph": "neurology",
+   "topics": [
+    "headache-red-flags",
+    "thunderclap-headache",
+    "vasculitis-headache",
+    "giant-cell-arteritis",
+    "cns-vasculitis",
+    "systemic-vasculitis-neuro",
+    "infectious-vasculitis",
+    "pachymeningitis"
    ]
   },
   {
@@ -205,6 +229,18 @@
     "pain-neurosurgery",
     "local-anaesthetic",
     "ponv-craniotomy"
+   ]
+  },
+  {
+   "id": "implants",
+   "title": "Stimulators and pumps",
+   "glyph": "nerve",
+   "topics": [
+    "implanted-stimulator",
+    "stimulator-problems",
+    "itb-emergency",
+    "dbs-selection",
+    "scs-selection"
    ]
   },
   {
@@ -263,6 +299,39 @@
  ],
  "disclaimer": "Educational ranges from the cited sources; follow your hospital protocol and the product information.",
  "sources": {
+  "p10_snnoop": "Do TP, Remmers A, Schytz HW, et al. Red and orange flags for secondary headaches in clinical practice: SNNOOP10 list. Neurology. 2019;92(3):134-144.",
+  "p10_thunder": "Ducros A, Bousser MG. Thunderclap headache. BMJ. 2013;346:e8557.",
+  "p10_perry": "Perry JJ, Stiell IG, Sivilotti ML, et al. Sensitivity of computed tomography performed within six hours of onset of headache for diagnosis of subarachnoid haemorrhage: prospective cohort study. BMJ. 2011;343:d4277.",
+  "p10_singhal": "Singhal AB, Topcuoglu MA, Fok JW, et al. Reversible cerebral vasoconstriction syndromes and primary angiitis of the central nervous system: clinical, imaging, and angiographic comparison. Ann Neurol. 2016;79(6):882-894.",
+  "p10_rcvs2": "Rocha EA, Topcuoglu MA, Silva GS, Singhal AB. RCVS2 score and diagnostic approach for reversible cerebral vasoconstriction syndrome. Neurology. 2019;92(7):e639-e647.",
+  "p10_salv": "Salvarani C, Brown RD Jr, Hunder GG. Adult primary central nervous system vasculitis. Lancet. 2012;380(9843):767-777.",
+  "p10_esopacns": "Pascarella R, Antonenko K, Boulouis G, et al. European Stroke Organisation (ESO) guidelines on primary angiitis of the central nervous system (PACNS). Eur Stroke J. 2023;8(4):842-879.",
+  "p10_calab": "Calabrese LH, Mallek JA. Primary angiitis of the central nervous system: report of 8 new cases, review of the literature, and proposal for diagnostic criteria. Medicine (Baltimore). 1988;67(1):20-39.",
+  "p10_pnsvasc": "Collins MP, Dyck PJB, Gronseth GS, et al. Peripheral Nerve Society guideline on the classification, diagnosis, investigation, and immunosuppressive therapy of non-systemic vasculitic neuropathy. J Peripher Nerv Syst. 2010;15(3):176-184.",
+  "p10_eularanca": "Hellmich B, Sanchez-Alamo B, Schirmer JH, et al. EULAR recommendations for the management of ANCA-associated vasculitis: 2022 update. Ann Rheum Dis. 2024;83(1):30-47.",
+  "p10_eularbehcet": "Hatemi G, Christensen R, Bang D, et al. 2018 update of the EULAR recommendations for the management of Behcet's syndrome. Ann Rheum Dis. 2018;77(6):808-818.",
+  "p10_vzv": "Nagel MA, Cohrs RJ, Mahalingam R, et al. The varicella zoster virus vasculopathies: clinical, CSF, imaging, and virologic features. Neurology. 2008;70(11):853-860.",
+  "p10_pachy": "Kupersmith MJ, Martin V, Heller G, Shah A, Mitnick HJ. Idiopathic hypertrophic pachymeningitis. Neurology. 2004;62(5):686-694.",
+  "p9_eauneuro": "European Association of Urology. EAU guidelines on neuro-urology. Arnhem: EAU Guidelines Office; limited update March 2026 (general advice; the full text was not read for this page).",
+  "p9_auatreat": "Ginsberg DA, Boone TB, Cameron AP, et al. The AUA/SUFU guideline on adult neurogenic lower urinary tract dysfunction: treatment and follow-up. J Urol. 2021;206(5):1106-1113.",
+  "p9_idsacath": "Hooton TM, Bradley SF, Cardenas DD, et al. Diagnosis, prevention, and treatment of catheter-associated urinary tract infection in adults: 2009 international clinical practice guidelines from the Infectious Diseases Society of America. Clin Infect Dis. 2010;50(5):625-663.",
+  "p9_panicker": "Panicker JN, Fowler CJ, Kessler TM. Lower urinary tract dysfunction in the neurological patient: clinical assessment and management. Lancet Neurol. 2015;14(7):720-732.",
+  "p9_apsf": "Anesthesia Patient Safety Foundation. Recommendations for managing non-cardiac implantable electrical devices during non-neurologic surgery and procedures. APSF Newsletter. 2025;40(1).",
+  "p9_vns": "Broderick L, Tuohy G, Solymos O, et al. Management of vagus nerve stimulation therapy in the peri-operative period: guidelines from the Association of Anaesthetists. Anaesthesia. 2023;78(6):747-757.",
+  "p9_nutt": "Nutt JG, Anderson VC, Peacock JH, Hammerstad JP, Burchiel KJ. DBS and diathermy interaction induces severe CNS damage. Neurology. 2001;56(10):1384-1386.",
+  "p9_dbswd": "Azar J, Elinav H, Safadi R, Soliman M. Malignant deep brain stimulator withdrawal syndrome. BMJ Case Rep. 2019;12(5):e229122.",
+  "p9_dbsrate": "Retrospective multicentre analysis of withdrawal syndrome in Parkinson's disease patients after cessation of deep brain stimulation (210 patients). Diagnostics. 2026;16(4):644 (read as the abstract).",
+  "p9_watve": "Watve SV, Sivan M, Raza WA, Jamil FF. Management of acute overdose or withdrawal state in intrathecal baclofen therapy. Spinal Cord. 2012;50(2):107-111.",
+  "p9_ross": "Ross JC, Cook AM, Stewart GL, Fahy BG. Acute intrathecal baclofen withdrawal: a brief review of treatment options. Neurocrit Care. 2011;14(1):103-108.",
+  "p9_itbproc": "Medtronic. Intrathecal baclofen emergency procedures: overdose and withdrawal.",
+  "p9_bron": "Bronstein JM, Tagliati M, Alterman RL, et al. Deep brain stimulation for Parkinson disease: an expert consensus and review of key issues. Arch Neurol. 2011;68(2):165-171.",
+  "p9_cnsdbs": "Rughani A, Schwalb JM, Sidiropoulos C, et al. Congress of Neurological Surgeons systematic review and evidence-based guideline on subthalamic nucleus and globus pallidus internus deep brain stimulation for the treatment of patients with Parkinson's disease. Neurosurgery. 2018;82(6):753-756.",
+  "p9_early": "Schuepbach WMM, Rau J, Knudsen K, et al. Neurostimulation for Parkinson's disease with early motor complications (EARLYSTIM). N Engl J Med. 2013;368(7):610-622.",
+  "p9_521": "Wagle Shukla A, Bange M, Muthuraman M. Patient, target, device, and program selection for DBS in Parkinson's disease: advancing toward precision care. NPJ Parkinsons Dis. 2025.",
+  "p9_ta159": "National Institute for Health and Care Excellence. Spinal cord stimulation for chronic pain of neuropathic or ischaemic origin (TA159). London: NICE; 2008.",
+  "p9_process": "Kumar K, Taylor RS, Jacques L, et al. Spinal cord stimulation versus conventional medical management for neuropathic pain (PROCESS). Pain. 2007;132(1-2):179-188.",
+  "p9_coch": "Traeger AC, Gilbert SE, Harris IA, Maher CG. Spinal cord stimulation for low back pain. Cochrane Database Syst Rev. 2023;(3):CD014789.",
+  "p9_senza": "Petersen EA, Stauss TG, Scowcroft JA, et al. Effect of high-frequency (10-kHz) spinal cord stimulation in patients with painful diabetic neuropathy: a randomized clinical trial. JAMA Neurol. 2021;78(6):687-698.",
   "p8_edlow": "Edlow JA, Rabinstein A, Traub SJ, Wijdicks EFM. Diagnosis of reversible causes of coma. Lancet. 2014;384(9959):2064-2076.",
   "p8_rcuk": "Resuscitation Council UK. Emergency treatment of anaphylaxis: guidelines for healthcare providers. London: RCUK; May 2021.",
   "p8_periop": "Resuscitation Council UK and Association of Anaesthetists. Perioperative anaphylaxis: treatment algorithm. 2021.",
@@ -1136,6 +1205,12 @@
   "r13_trametinib": "Trametinib tablets and oral solution, US prescribing information, 2026.",
   "r13_opicapone": "Opicapone capsules, US prescribing information, updated February 2025.",
   "r13_inebilizumab": "Inebilizumab injection, US prescribing information, and EU summary of product characteristics (European Medicines Agency).",
+  "r14_mirabegron": "Mirabegron extended-release tablets, US prescribing information (DailyMed), and EU and UK summaries of product characteristics, 2026.",
+  "r14_trospium": "Trospium chloride 20 mg tablets, US prescribing information (DailyMed setid 48d1b484-ee0a-4d66-9b45-4ba34e65ed13).",
+  "r14_tolterodine": "Tolterodine tartrate tablets and extended-release capsules, US prescribing information.",
+  "r14_darifenacin": "Darifenacin extended-release tablets, US prescribing information.",
+  "r14_bethanechol": "Bethanechol chloride tablets, US prescribing information.",
+  "r14_alfuzosin": "Alfuzosin extended-release tablets, US prescribing information.",
   "d01_mannitol_dm": "Mannitol injection (Osmitrol) prescribing information. DailyMed, US National Library of Medicine; label revised 2023.",
   "d01_dexa_dm": "Dexamethasone sodium phosphate injection prescribing information, Fresenius Kabi USA, revised Oct 2024 (DailyMed setid 4fedef4f-ec96-4f36-b2f0-01e243e3b89e).",
   "d01_solumedrol_pi": "Solu-Medrol (methylprednisolone sodium succinate for injection) prescribing information, Pfizer (pfizermedical.com), accessed Dec 2026.",
@@ -1944,14 +2019,26 @@
    "title": "Bladder medicines (antimuscarinics)",
    "drugs": [
     "oxybutynin",
-    "solifenacin"
+    "solifenacin",
+    "tolterodine",
+    "trospium",
+    "darifenacin"
    ]
   },
   {
    "id": "alphablock",
    "title": "Bladder medicines (alpha blockers)",
    "drugs": [
-    "tamsulosin"
+    "tamsulosin",
+    "alfuzosin"
+   ]
+  },
+  {
+   "id": "bladderother",
+   "title": "Bladder medicines (beta-3 agonist, cholinergic)",
+   "drugs": [
+    "mirabegron",
+    "bethanechol"
    ]
   },
   {
@@ -3457,7 +3544,8 @@
         []
        ]
       ]
-     ]
+     ],
+     "n": 3
     },
     {
      "p": [
@@ -6685,6 +6773,223 @@
    ]
   },
   {
+   "id": "catheter-infection",
+   "group": "Infection",
+   "title": "Urine infection with a catheter or neurogenic bladder",
+   "summary": "When bacteria matter, how to take the sample, how long to treat, and how to prevent the next one.",
+   "keywords": [
+    "cauti",
+    "catheter infection",
+    "urinary tract infection",
+    "asymptomatic bacteriuria",
+    "blocked catheter",
+    "neurogenic bladder uti",
+    "proteus",
+    "bladder stone",
+    "intermittent catheter infection"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "After about a month every catheter carries bacteria. A positive culture alone is not an infection, and treating it only breeds resistance.",
+       [
+        "p9_idsacath"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Is it an infection?"
+    },
+    {
+     "t": {
+      "title": "Signs that count",
+      "cols": [
+       "With normal feeling",
+       "With a cord lesion"
+      ],
+      "rows": [
+       [
+        "Fever, loin pain, pain over the bladder",
+        "Fever, more spasm, new leaking"
+       ],
+       [
+        "Burning, after the catheter is out",
+        "Dysreflexia, unease, sweating"
+       ],
+       [
+        "Confusion with fever or other signs",
+        "Blood in the urine"
+       ]
+      ],
+      "src": [],
+      "note": "Cloudy or smelly urine and white cells on the strip do not prove infection."
+     }
+    },
+    {
+     "h": "What to do"
+    },
+    {
+     "ol": [
+      [
+       [
+        "If the catheter has been in for over 2 weeks, change it, and take the sample from the new one.",
+        [
+         "p9_idsacath"
+        ]
+       ]
+      ],
+      [
+       [
+        "Blood cultures if there is fever.",
+        []
+       ]
+      ],
+      [
+       [
+        "Scan the kidneys if there is fever, loin pain, sepsis, or a stone is possible.",
+        []
+       ]
+      ],
+      [
+       [
+        "Start an antibiotic by local resistance, and narrow it at 48 to 72 hours.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "How long?",
+      "cols": [
+       "State",
+       "Days"
+      ],
+      "rows": [
+       [
+        "Quick improvement",
+        "7"
+       ],
+       [
+        "Slow improvement",
+        "10 to 14"
+       ],
+       [
+        "Woman under 65, mild, catheter removed",
+        "3"
+       ]
+      ],
+      "src": [
+       "p9_idsacath"
+      ],
+      "note": "Nitrofurantoin and oral fosfomycin treat only the bladder. Do not use them when there is fever or loin pain."
+     }
+    },
+    {
+     "h": "When to treat bacteria with no signs"
+    },
+    {
+     "p": [
+      [
+       "Only in pregnancy, and before a urology procedure that will make the lining bleed. Not before a routine catheter change, and not as a routine before spinal surgery.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Blocked catheter"
+    },
+    {
+     "p": [
+      [
+       "Kink, constipation, clot, or crystals from Proteus. Do not force fluid in. Change it. If it blocks again and again, look for a bladder stone. In a lesion at T6 or above, a blocked catheter is an emergency.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Prevent"
+    },
+    {
+     "ul": [
+      [
+       [
+        "The best way is no catheter. Ask each day whether it is still needed.",
+        []
+       ]
+      ],
+      [
+       [
+        "Intermittent catheterisation causes fewer infections than a catheter left in. Single-use or coated catheters if infections repeat.",
+        []
+       ]
+      ],
+      [
+       [
+        "Empty often enough: volumes under 400 to 500 mL.",
+        []
+       ]
+      ],
+      [
+       [
+        "Closed system, bag below the bladder, hands washed.",
+        []
+       ]
+      ],
+      [
+       [
+        "Change a long-term catheter every 4 to 12 weeks by need.",
+        []
+       ]
+      ],
+      [
+       [
+        "No long-term antibiotic as a routine. It may be tried for some months in frequent severe infection, with a urologist.",
+        []
+       ]
+      ],
+      [
+       [
+        "Repeated infection: check residual urine, technique, stones and bladder pressure.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Fever, rigors and a neurogenic bladder: think of an obstructed infected kidney. Scan today, because it needs drainage and not only antibiotics.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "Choose the antibiotic from your hospital's antibiogram. Resistance to quinolones and cephalosporins is common in India."
+   ],
+   "src": [
+    "p9_idsacath"
+   ],
+   "drugs": [
+    "amikacin",
+    "ceftriaxone",
+    "ciprofloxacin",
+    "co-trimoxazole",
+    "fosfomycin",
+    "meropenem",
+    "nitrofurantoin",
+    "piperacillin-tazobactam"
+   ],
+   "scores": [],
+   "consent": [
+    "urinary-catheter"
+   ]
+  },
+  {
    "id": "cerebral-malaria",
    "group": "Infection",
    "title": "Cerebral malaria",
@@ -8254,6 +8559,269 @@
    ]
   },
   {
+   "id": "cns-vasculitis",
+   "group": "Headache",
+   "title": "Primary angiitis of the central nervous system",
+   "summary": "A rare disease with many imitators: how to prove it, how to treat it, and what to do if treatment fails.",
+   "keywords": [
+    "pacns",
+    "primary angiitis",
+    "cns vasculitis",
+    "cerebral vasculitis",
+    "isolated angiitis",
+    "brain biopsy vasculitis",
+    "calabrese criteria",
+    "amyloid beta related angiitis"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Inflammation of the vessels of the brain and cord, and of no other organ. It affects about 2 to 3 people in a million each year. Most people sent with this label have something else.",
+       [
+        "p10_salv"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Suspect it"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Headache over weeks (about 60%), slow thinking (about half), and then strokes, seizures or a deficit.",
+        [
+         "p10_salv"
+        ]
+       ]
+      ],
+      [
+       [
+        "Strokes in several territories and of different ages, with no cause in the heart or neck.",
+        []
+       ]
+      ],
+      [
+       [
+        "No fever, weight loss or rash as a rule. If present, look for a systemic disease.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Prove it"
+    },
+    {
+     "t": {
+      "title": "What each test shows",
+      "cols": [
+       "Test",
+       "Usual result",
+       "Limit"
+      ],
+      "rows": [
+       [
+        "ESR, CRP",
+        "Normal",
+        "High: think of systemic disease"
+       ],
+       [
+        "MRI",
+        "Abnormal in over 90%: infarcts, white matter change, enhancement, small bleeds",
+        "Not specific"
+       ],
+       [
+        "CSF",
+        "Cells or protein raised in 80 to 90%, mild",
+        "Over 250 cells suggests infection"
+       ],
+       [
+        "Angiography",
+        "Beading, narrowings",
+        "Normal in small vessel disease. Same picture in vasoconstriction"
+       ],
+       [
+        "Brain and meningeal biopsy",
+        "Inflammation in the vessel wall",
+        "Misses about 1 in 4 or more, because it is patchy"
+       ]
+      ],
+      "src": [
+       "p10_salv",
+       "p10_esopacns"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "Old criteria ask for an unexplained deficit, a typical angiogram or biopsy, and no other disease.",
+       [
+        "p10_calab"
+       ]
+      ],
+      [
+       "A biopsy is the only real proof, and it often finds another disease that needs other treatment. Take dura, leptomeninges, cortex and white matter, from an enhancing spot if it is safe.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Exclude first"
+    },
+    {
+     "t": {
+      "title": "Imitators",
+      "cols": [
+       "Group",
+       "Examples"
+      ],
+      "rows": [
+       [
+        "Spasm",
+        "Reversible vasoconstriction, drugs"
+       ],
+       [
+        "Wall disease",
+        "Atherosclerosis, moyamoya, dissection, radiation"
+       ],
+       [
+        "Infection",
+        "Varicella zoster, tuberculosis, syphilis, HIV, fungus, endocarditis"
+       ],
+       [
+        "Clotting",
+        "Antiphospholipid syndrome, heart emboli"
+       ],
+       [
+        "Tumour",
+        "Lymphoma inside the vessels, lymphoma"
+       ],
+       [
+        "Others",
+        "Sarcoidosis, Susac syndrome, CADASIL, amyloid"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "h": "Vasoconstriction or vasculitis?"
+    },
+    {
+     "p": [
+      [
+       "A score of features separates them well: thunderclap headache 5 points, a trigger 3, woman 1, subarachnoid blood 1, and minus 2 if the carotid inside the skull is involved. Five or more points to vasoconstriction. Two or less makes it unlikely.",
+       [
+        "p10_rcvs2"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Treat"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Methylprednisolone 1 g IV a day for 3 to 5 days.",
+        []
+       ]
+      ],
+      [
+       [
+        "Prednisolone 1 mg/kg a day, up to 60 to 80 mg, for about 4 weeks. Then reduce over 6 to 12 months.",
+        []
+       ]
+      ],
+      [
+       [
+        "Add cyclophosphamide in most patients with strokes or biopsy proof: for example 0.75 g/m2 IV once a month for 6 months, adjusted to age, kidneys and white cells.",
+        [
+         "p10_esopacns"
+        ]
+       ]
+      ],
+      [
+       [
+        "Then azathioprine or mycophenolate for 2 years or more.",
+        []
+       ]
+      ],
+      [
+       [
+        "If it fails: rituximab.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Protect the patient: co-trimoxazole against Pneumocystis, calcium and vitamin D, stomach protection, tuberculosis and hepatitis B screening, and fertility advice before cyclophosphamide. Aspirin is often added when large arteries are narrow.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Follow"
+    },
+    {
+     "p": [
+      [
+       "MRI at 4 to 6 weeks, then every 3 to 4 months in the first year. A new infarct on treatment means: is it active, is it an infection, or was the diagnosis wrong? About a quarter to a third relapse.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Do not start cyclophosphamide on an angiogram alone.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "Evidence is from case series. The 2023 European guideline rests mostly on expert opinion, and was not read in full for this page."
+   ],
+   "src": [
+    "p10_salv",
+    "p10_esopacns",
+    "p10_calab",
+    "p10_rcvs2"
+   ],
+   "drugs": [
+    "aspirin",
+    "azathioprine",
+    "calcium-oral",
+    "cholecalciferol",
+    "co-trimoxazole",
+    "cyclophosphamide",
+    "levetiracetam",
+    "methylprednisolone",
+    "mycophenolate-mofetil",
+    "prednisolone",
+    "rituximab"
+   ],
+   "scores": [
+    "nihss",
+    "mrs"
+   ],
+   "consent": [
+    "brain-biopsy",
+    "dsa",
+    "lumbar-puncture"
+   ]
+  },
+  {
    "id": "coma",
    "group": "Neurocritical care",
    "title": "The unconscious patient",
@@ -9452,6 +10020,270 @@
    ],
    "scores": [],
    "consent": []
+  },
+  {
+   "id": "dbs-selection",
+   "group": "Neurology & stroke",
+   "title": "Deep brain stimulation: who should be referred",
+   "summary": "Who gains, who does not, which target, and what to tell the patient about risk.",
+   "keywords": [
+    "dbs selection",
+    "deep brain stimulation candidate",
+    "levodopa challenge",
+    "stn or gpi",
+    "essential tremor surgery",
+    "dystonia surgery",
+    "capsit",
+    "focused ultrasound",
+    "parkinson surgery"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "It treats symptoms and does not slow the disease. The best result comes from choosing the right patient: in one review over 30% of failures came from a wrong indication.",
+       [
+        "p9_bron"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Parkinson's disease"
+    },
+    {
+     "p": [
+      [
+       "One rule explains most of it: what levodopa improves, the stimulator improves. Tremor is the exception, and can respond even when levodopa fails.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Good or poor candidate",
+      "cols": [
+       "",
+       "Refer",
+       "Think again"
+      ],
+      "rows": [
+       [
+        "Diagnosis",
+        "Parkinson's disease, usually 5 years or more",
+        "Atypical parkinsonism, or under 5 years without clear fluctuations"
+       ],
+       [
+        "Levodopa test",
+        "Motor score better by 30% or more",
+        "Poor response, except tremor"
+       ],
+       [
+        "Main trouble",
+        "Off time, dyskinesia, tremor",
+        "Falls, speech, swallowing or freezing while \"on\""
+       ],
+       [
+        "Mind",
+        "Normal or near normal",
+        "Dementia, active psychosis, severe depression"
+       ],
+       [
+        "Age",
+        "Under about 70 to 75, by fitness",
+        "Frail, or serious illness"
+       ],
+       [
+        "Brain MRI",
+        "Normal for age",
+        "Severe shrinkage or many infarcts"
+       ],
+       [
+        "Support",
+        "Family, and can come for programming",
+        "Cannot attend"
+       ]
+      ],
+      "src": [
+       "p9_bron",
+       "p9_521"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "A simple signal to refer is 5-2-1: levodopa 5 or more times a day, 2 hours or more of off time, or 1 hour or more of troublesome dyskinesia.",
+       [
+        "p9_521"
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Do not wait until the end. In EARLYSTIM, patients with early fluctuations had better quality of life with stimulation than with medicines alone.",
+       [
+        "p9_early"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Before the decision"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Neurologist, neurosurgeon and psychologist see the patient together.",
+        []
+       ]
+      ],
+      [
+       [
+        "Levodopa test: motor score after 12 hours without medicine, and again after a dose larger than the usual morning one.",
+        []
+       ]
+      ],
+      [
+       [
+        "Memory and mood tests. Ask about suicide, gambling and other strong urges.",
+        []
+       ]
+      ],
+      [
+       [
+        "MRI. Blood pressure under control. Plan for aspirin, clopidogrel and anticoagulants.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Which target?"
+    },
+    {
+     "t": {
+      "title": "Target by disease",
+      "cols": [
+       "Disease",
+       "Target",
+       "Note"
+      ],
+      "rows": [
+       [
+        "Parkinson's disease",
+        "Subthalamic nucleus or internal pallidum",
+        "Equal for movement. Subthalamic when the aim is less medicine; pallidum often when dyskinesia, mood or memory is the worry"
+       ],
+       [
+        "Essential tremor",
+        "Ventral intermediate thalamus",
+        "After propranolol and primidone fail"
+       ],
+       [
+        "Dystonia",
+        "Internal pallidum",
+        "Genetic and isolated types do best. Gain builds over months"
+       ]
+      ],
+      "src": [
+       "p9_cnsdbs",
+       "p9_bron"
+      ]
+     }
+    },
+    {
+     "h": "What to tell the patient"
+    },
+    {
+     "ul": [
+      [
+       [
+        "More good hours in the day, less tremor and dyskinesia. Not a cure.",
+        []
+       ]
+      ],
+      [
+       [
+        "Bleeding in the brain in about 1 to 2%, lasting harm in fewer. Infection in about 2 to 5%.",
+        []
+       ]
+      ],
+      [
+       [
+        "Speech and balance can become worse. Mood can change, and suicide has been reported, so the family should watch.",
+        []
+       ]
+      ],
+      [
+       [
+        "Programming takes 3 to 6 months and many visits.",
+        []
+       ]
+      ],
+      [
+       [
+        "Battery change every 3 to 5 years, or a rechargeable one. Cost and distance matter.",
+        []
+       ]
+      ],
+      [
+       [
+        "Rules for MRI and diathermy for life.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Other choices"
+    },
+    {
+     "p": [
+      [
+       "Levodopa gel into the bowel, apomorphine infusion, and focused ultrasound or radiofrequency lesioning on one side. A lesion needs no device, but it is permanent.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "A poor response to a proper levodopa dose is the strongest reason not to operate.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "Age limits, scores and risks vary between centres. Use your own centre's results when you counsel."
+   ],
+   "src": [
+    "p9_bron",
+    "p9_521",
+    "p9_early",
+    "p9_cnsdbs"
+   ],
+   "drugs": [
+    "apomorphine",
+    "clopidogrel",
+    "levodopa-carbidopa",
+    "primidone",
+    "propranolol",
+    "trihexyphenidyl",
+    "warfarin"
+   ],
+   "scores": [
+    "hoehnyahr"
+   ],
+   "consent": [
+    "dbs",
+    "lesioning"
+   ]
   },
   {
    "id": "delirium",
@@ -11212,7 +12044,8 @@
         []
        ]
       ]
-     ]
+     ],
+     "n": 4
     },
     {
      "h": "Simple or complex?"
@@ -13002,6 +13835,211 @@
     "venlafaxine",
     "verapamil",
     "zolmitriptan"
+   ],
+   "scores": [],
+   "consent": []
+  },
+  {
+   "id": "headache-red-flags",
+   "group": "Headache",
+   "title": "New or changed headache: red flags and first tests",
+   "summary": "Which headaches need a scan today, which blood tests find vasculitis, and when a lumbar puncture is needed.",
+   "keywords": [
+    "headache red flags",
+    "snnoop10",
+    "secondary headache",
+    "new headache",
+    "esr headache",
+    "when to scan headache",
+    "headache over 50",
+    "headache with fever",
+    "cancer headache"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Most headaches are migraine or tension-type and need no scan. The story tells you which are not.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Red flags"
+    },
+    {
+     "t": {
+      "title": "Ask, and act",
+      "cols": [
+       "Flag",
+       "Think of",
+       "First test"
+      ],
+      "rows": [
+       [
+        "Sudden, worst within a minute",
+        "Bleed, vasoconstriction, dissection, venous thrombosis",
+        "CT and CT angiography at once"
+       ],
+       [
+        "Fever, neck stiffness, rash",
+        "Meningitis, encephalitis",
+        "Blood cultures, antibiotics, CT, lumbar puncture"
+       ],
+       [
+        "New after 50",
+        "Giant cell arteritis, tumour",
+        "ESR, CRP, platelets; scan"
+       ],
+       [
+        "Focal sign, confusion, seizure",
+        "Mass, stroke, infection, vasculitis",
+        "MRI with contrast and vessels"
+       ],
+       [
+        "Cancer, HIV, weak immunity",
+        "Metastasis, abscess, lymphoma",
+        "MRI with contrast"
+       ],
+       [
+        "Worse lying, on coughing or straining",
+        "Raised pressure, Chiari malformation",
+        "MRI, and look at the discs"
+       ],
+       [
+        "Worse standing",
+        "Low pressure from a leak",
+        "MRI of brain and spine with contrast"
+       ],
+       [
+        "Pregnancy or after birth",
+        "Venous thrombosis, pre-eclampsia, vasoconstriction",
+        "Blood pressure, MRI with venogram"
+       ],
+       [
+        "Painful red eye, halos",
+        "Angle-closure glaucoma",
+        "Eye pressure"
+       ],
+       [
+        "After an injury",
+        "Haematoma, dissection",
+        "CT, CT angiography of the neck"
+       ],
+       [
+        "Steadily worse over weeks, or a new pattern",
+        "Mass, venous thrombosis, vasculitis",
+        "MRI"
+       ],
+       [
+        "Too many painkillers",
+        "Medication-overuse headache",
+        "Diary"
+       ]
+      ],
+      "src": [
+       "p10_snnoop"
+      ]
+     }
+    },
+    {
+     "h": "When to think of vasculitis"
+    },
+    {
+     "ul": [
+      [
+       [
+        "A new dull headache over weeks with slow thinking, and then small strokes or seizures.",
+        []
+       ]
+      ],
+      [
+       [
+        "Weight loss, fever, mouth or genital ulcers, skin lesions, blocked bleeding nose, asthma, blood in the urine, or foot drop.",
+        []
+       ]
+      ],
+      [
+       [
+        "Strokes in more than one artery at different times.",
+        []
+       ]
+      ],
+      [
+       [
+        "CSF with cells and protein, and no germ.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "See the page on headache from vasculitis.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Everyone with a red flag"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Temperature, blood pressure, GCS, neck, fundi, visual fields, eye movements, gait.",
+        []
+       ]
+      ],
+      [
+       [
+        "Over 50: feel the temporal arteries, and ask about the jaw and vision.",
+        []
+       ]
+      ],
+      [
+       [
+        "Blood count, ESR, CRP, creatinine, glucose, urine for blood and protein.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "No scan needed"
+    },
+    {
+     "p": [
+      [
+       "A long history of the same headache, a normal examination, and no flag. Explain, treat, and review.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "New headache over 50 with jaw pain or visual loss: give steroids today, before the tests. See giant cell arteritis.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "A single flag is often harmless. Judge the whole story."
+   ],
+   "src": [
+    "p10_snnoop"
+   ],
+   "drugs": [
+    "acetazolamide",
+    "aciclovir",
+    "ceftriaxone",
+    "enoxaparin",
+    "paracetamol",
+    "prednisolone"
    ],
    "scores": [],
    "consent": []
@@ -15496,6 +16534,499 @@
    ]
   },
   {
+   "id": "implanted-stimulator",
+   "group": "Perioperative neurosurgery",
+   "title": "Patient with an implanted stimulator: surgery, MRI and anaesthesia",
+   "summary": "What to ask, what to switch off, what must never be used, and the check before the patient leaves.",
+   "keywords": [
+    "dbs",
+    "deep brain stimulator",
+    "scs",
+    "spinal cord stimulator",
+    "vns",
+    "vagus nerve stimulator",
+    "rns",
+    "neurostimulator",
+    "mri safety",
+    "diathermy",
+    "cautery",
+    "pacemaker",
+    "anaesthesia with stimulator"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "The stimulator itself rarely causes harm. Heat in the wires does, and so does a treatment that was switched off and forgotten.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Ask before anything else"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Which device, which maker and model? Look at the patient's card. An X-ray shows the generator if the card is lost.",
+        []
+       ]
+      ],
+      [
+       [
+        "What does it treat, and what happens when it is off?",
+        []
+       ]
+      ],
+      [
+       [
+        "Where are the generator and the wires? The chest for deep brain and vagus nerve stimulators, the buttock, flank or abdomen for spinal cord stimulators, the skull for responsive stimulators.",
+        []
+       ]
+      ],
+      [
+       [
+        "When was it last checked? Battery level and lead impedance.",
+        []
+       ]
+      ],
+      [
+       [
+        "Does the patient have the remote or magnet here?",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Call the implanting team early. They know the safe settings.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Never"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Short-wave, microwave or ultrasound diathermy from physiotherapy or any clinic, anywhere on the body, even if the device is off. Heat at the electrode has destroyed brain tissue.",
+        [
+         "p9_nutt"
+        ]
+       ]
+      ],
+      [
+       [
+        "MRI without reading the maker's conditions for that exact model.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Which treatments are safe?"
+    },
+    {
+     "t": {
+      "title": "Hospital equipment",
+      "cols": [
+       "Treatment",
+       "What to do"
+      ],
+      "rows": [
+       [
+        "Cautery",
+        "Bipolar. If monopolar cannot be avoided: lowest power, short bursts, and a pad placed so that the current does not cross the device"
+       ],
+       [
+        "MRI",
+        "Only if the whole system is MRI-conditional and the impedance is normal. Use the MRI mode, and restore the settings after"
+       ],
+       [
+        "CT, X-ray, ultrasound imaging",
+        "Safe. Keep the probe moving over the generator"
+       ],
+       [
+        "Defibrillation",
+        "Never delay it. Pads as far from the device as possible. Check the device after"
+       ],
+       [
+        "Nerve stimulator for a block",
+        "Avoid for the arm with a deep brain or cranial nerve device. Use ultrasound guidance"
+       ],
+       [
+        "Spinal or epidural",
+        "With a spinal cord stimulator, see the X-ray first and go in below the lead"
+       ],
+       [
+        "Motor evoked potentials",
+        "Debated. Agree with the implanting team"
+       ],
+       [
+        "Radiotherapy",
+        "Keep the generator out of the beam"
+       ],
+       [
+        "Shock-wave lithotripsy",
+        "Do not aim near the generator"
+       ]
+      ],
+      "src": [
+       "p9_apsf"
+      ]
+     }
+    },
+    {
+     "h": "Before an anaesthetic"
+    },
+    {
+     "t": {
+      "title": "By device",
+      "cols": [
+       "Device",
+       "Plan"
+      ],
+      "rows": [
+       [
+        "Deep brain",
+        "Switch off after induction if cautery is used, and not before, because tremor or rigidity returns. Give Parkinson's medicines on time"
+       ],
+       [
+        "Spinal cord",
+        "Switch off on the morning of surgery. Expect more pain"
+       ],
+       [
+        "Vagus nerve",
+        "Usually safer off for general or spinal anaesthesia. Expect vocal cord movement, aspiration and sleep apnoea"
+       ],
+       [
+        "Responsive",
+        "Switch off stimulation. Keep antiseizure medicines going"
+       ]
+      ],
+      "src": [
+       "p9_apsf",
+       "p9_vns"
+      ],
+      "note": "A passing magnet makes a vagus nerve stimulator fire. Held in place, it stops most models only while it stays there. Confirm \"off\" on the programmer."
+     }
+    },
+    {
+     "ul": [
+      [
+       [
+        "With a heart pacemaker as well, both devices need a check.",
+        []
+       ]
+      ],
+      [
+       [
+        "Avoid metoclopramide and haloperidol in Parkinson's disease. Use ondansetron.",
+        []
+       ]
+      ],
+      [
+       [
+        "The ECG and EEG can show regular spikes from the stimulator.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Before the patient wakes, and before leaving"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Switch the device on again. In Parkinson's disease do it before the tube comes out.",
+        []
+       ]
+      ],
+      [
+       [
+        "Check the settings against the record from before.",
+        []
+       ]
+      ],
+      [
+       [
+        "Look at the skin over the generator and the pad for burns.",
+        []
+       ]
+      ],
+      [
+       [
+        "Write in the notes: on or off, who checked, and when.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "A patient with Parkinson's disease who is rigid, hot or does not wake after surgery may simply have the stimulator switched off.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "MRI rules differ by maker, model and lead, and change with new devices. Read the current manual each time."
+   ],
+   "src": [
+    "p9_nutt",
+    "p9_apsf",
+    "p9_vns"
+   ],
+   "drugs": [
+    "apomorphine",
+    "domperidone",
+    "haloperidol",
+    "levetiracetam",
+    "levodopa-carbidopa",
+    "metoclopramide",
+    "ondansetron",
+    "propofol"
+   ],
+   "scores": [],
+   "consent": [
+    "dbs",
+    "scs",
+    "vns",
+    "rns"
+   ]
+  },
+  {
+   "id": "infectious-vasculitis",
+   "group": "Infection",
+   "title": "Infections that cause vasculitis and stroke",
+   "summary": "Tuberculosis, varicella zoster, syphilis, fungus and endocarditis: find them before you give steroids for vasculitis.",
+   "keywords": [
+    "infectious vasculitis",
+    "vzv vasculopathy",
+    "shingles stroke",
+    "tb vasculitis",
+    "neurosyphilis",
+    "mycotic aneurysm",
+    "endocarditis stroke",
+    "aspergillus stroke",
+    "hiv stroke",
+    "post varicella arteriopathy"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "In India infection is a commoner cause of inflamed brain arteries than autoimmune disease. Immune treatment for the wrong one can kill.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Clues",
+      "cols": [
+       "Infection",
+       "Who and when",
+       "Pattern"
+      ],
+      "rows": [
+       [
+        "Tuberculous meningitis",
+        "Weeks of fever and headache",
+        "Infarcts in the basal ganglia and capsule; thick basal meninges; hydrocephalus"
+       ],
+       [
+        "Varicella zoster",
+        "After shingles of the face, or chickenpox in a child, by weeks to months",
+        "Infarcts at the grey-white edge and deep; can have no rash"
+       ],
+       [
+        "Syphilis",
+        "Any age, often with HIV",
+        "Headache and mood change for weeks, and then a middle cerebral artery stroke"
+       ],
+       [
+        "Fungus",
+        "Diabetes, steroids, COVID-19, weak immunity",
+        "Sinus or orbit first; carotid occlusion, bleeding"
+       ],
+       [
+        "Endocarditis",
+        "Fever, murmur, several infarcts and bleeds",
+        "Mycotic aneurysms on far branches"
+       ],
+       [
+        "HIV",
+        "Low CD4",
+        "Wide or narrow arteries, aneurysms"
+       ],
+       [
+        "Cysticercosis",
+        "Cysts in the basal cisterns",
+        "Small deep infarcts"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "h": "Tests"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Blood cultures three times, before antibiotics. HIV, syphilis serology, glucose.",
+        []
+       ]
+      ],
+      [
+       [
+        "MRI with contrast and vessels. Look at the sinuses and the orbit.",
+        []
+       ]
+      ],
+      [
+       [
+        "CSF: cells, glucose, protein, TB PCR and culture, varicella zoster PCR and antibody, VDRL, cryptococcal antigen, fungal tests.",
+        []
+       ]
+      ],
+      [
+       [
+        "In varicella zoster disease the antibody in CSF is positive more often than the PCR. Ask for both.",
+        [
+         "p10_vzv"
+        ]
+       ]
+      ],
+      [
+       [
+        "Echocardiogram, through the gullet if suspicion is high.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Treatment"
+    },
+    {
+     "t": {
+      "title": "First treatment in an adult",
+      "cols": [
+       "Infection",
+       "Medicine",
+       "Also"
+      ],
+      "rows": [
+       [
+        "Tuberculosis",
+        "See tuberculous meningitis",
+        "Dexamethasone from day 1. Aspirin is used in some centres"
+       ],
+       [
+        "Varicella zoster",
+        "Aciclovir 10 to 15 mg/kg IV every 8 hours for 14 days",
+        "Many add prednisolone 1 mg/kg for 5 days"
+       ],
+       [
+        "Syphilis",
+        "Benzylpenicillin 18 to 24 million units a day IV, in 6 doses or as an infusion, for 10 to 14 days",
+        "Repeat the CSF at 6 months"
+       ],
+       [
+        "Aspergillus",
+        "Voriconazole",
+        "Surgery to the sinus"
+       ],
+       [
+        "Mucormycosis",
+        "Liposomal amphotericin B",
+        "Urgent surgery; stop steroids; control glucose"
+       ],
+       [
+        "Endocarditis",
+        "By culture, 4 to 6 weeks",
+        "Heart surgeon early"
+       ]
+      ],
+      "src": [
+       "p10_vzv"
+      ]
+     }
+    },
+    {
+     "h": "Endocarditis with a stroke"
+    },
+    {
+     "ul": [
+      [
+       [
+        "No thrombolysis. Thrombectomy can be done for a large artery.",
+        []
+       ]
+      ],
+      [
+       [
+        "Avoid starting an anticoagulant. Stop one for a mechanical valve only after joint advice.",
+        []
+       ]
+      ],
+      [
+       [
+        "CT angiography for a mycotic aneurysm. Treat it with a coil or clip if it is large, growing or has bled.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Headache, stroke and a black crust in the nose or palate in a person with diabetes is mucormycosis. Call the surgeon the same hour.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "Doses need adjustment to kidney function. Follow the pages for each medicine and the advice of an infection specialist."
+   ],
+   "src": [
+    "p10_vzv"
+   ],
+   "drugs": [
+    "aciclovir",
+    "amphotericin-b-liposomal",
+    "aspirin",
+    "benzylpenicillin",
+    "ceftriaxone",
+    "dexamethasone",
+    "gentamicin",
+    "isoniazid",
+    "prednisolone",
+    "rifampicin",
+    "vancomycin",
+    "voriconazole"
+   ],
+   "scores": [],
+   "consent": [
+    "lumbar-puncture"
+   ]
+  },
+  {
    "id": "inr-anaes",
    "group": "Neuro anaesthesia",
    "title": "Anaesthesia for thrombectomy and coiling",
@@ -15687,6 +17218,312 @@
    ],
    "scores": [],
    "consent": []
+  },
+  {
+   "id": "itb-emergency",
+   "group": "Neurocritical care",
+   "title": "Baclofen pump emergency: withdrawal and overdose",
+   "summary": "Rigid, hot and itching means too little. Floppy and sleepy means too much. What to do in the first hour.",
+   "keywords": [
+    "baclofen pump",
+    "intrathecal baclofen",
+    "itb",
+    "baclofen withdrawal",
+    "baclofen overdose",
+    "pump failure",
+    "pump refill",
+    "pump alarm",
+    "spasticity crisis"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "The pump gives micrograms into the spinal fluid. Oral baclofen barely reaches it. So the two treatments cannot replace each other.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Which one is it?",
+      "cols": [
+       "",
+       "Withdrawal",
+       "Overdose"
+      ],
+      "rows": [
+       [
+        "Muscles",
+        "Spasm and rigidity, worse than before the pump",
+        "Floppy"
+       ],
+       [
+        "Mind",
+        "Agitated, hallucinating",
+        "Sleepy, then coma"
+       ],
+       [
+        "Skin",
+        "Itching with no rash",
+        "Normal"
+       ],
+       [
+        "Temperature",
+        "High",
+        "Normal or low"
+       ],
+       [
+        "Pulse and pressure",
+        "Fast, and swinging",
+        "Slow and low"
+       ],
+       [
+        "Breathing",
+        "Fast",
+        "Weak"
+       ],
+       [
+        "Seizures",
+        "Yes",
+        "Yes"
+       ],
+       [
+        "Usual time",
+        "Near the refill date, or after a fall or surgery",
+        "Within hours of a refill, bolus or new setting"
+       ]
+      ],
+      "src": [
+       "p9_watve",
+       "opd_baclofen_it"
+      ]
+     }
+    },
+    {
+     "h": "Withdrawal"
+    },
+    {
+     "p": [
+      [
+       "Causes: missed refill, kinked, broken or slipped catheter, flat battery, wrong setting, or a pump removed for infection. It can go on to muscle breakdown, clotting failure, organ failure and death.",
+       [
+        "p9_watve"
+       ]
+      ]
+     ]
+    },
+    {
+     "ol": [
+      [
+       [
+        "Call the pump team now. The real treatment is baclofen back into the spinal fluid.",
+        []
+       ]
+      ],
+      [
+       [
+        "Monitored bed or intensive care. Oxygen, fluids, cooling. Creatine kinase, potassium, kidney function, clotting.",
+        []
+       ]
+      ],
+      [
+       [
+        "Bridge, and do not wait for the cause:",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "ul": [
+      [
+       [
+        "Baclofen by mouth or tube, for example 20 mg every 6 to 8 hours. It is not enough by itself.",
+        [
+         "p9_watve",
+         "p9_itbproc"
+        ]
+       ]
+      ],
+      [
+       [
+        "A benzodiazepine: diazepam 5 to 10 mg IV, repeated, or a midazolam infusion.",
+        []
+       ]
+      ],
+      [
+       [
+        "Cyproheptadine 4 to 8 mg by mouth every 6 to 8 hours can help itching, fever and spasm.",
+        [
+         "p9_ross"
+        ]
+       ]
+      ],
+      [
+       [
+        "Propofol with a secured airway if rigidity threatens breathing. Dantrolene for severe rigidity with fever.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "ol": [
+      [
+       [
+        "Find the fault: ask the pump (programmer), volume left against volume expected, X-ray of the abdomen and spine for the catheter, then a dye study.",
+        []
+       ]
+      ],
+      [
+       [
+        "Refill, reprogram or repair. If that takes hours, a specialist can give intrathecal baclofen by lumbar puncture or through a temporary catheter.",
+        []
+       ]
+      ]
+     ],
+     "n": 4
+    },
+    {
+     "p": [
+      [
+       "Look for other causes at the same time: sepsis, autonomic dysreflexia, neuroleptic malignant syndrome, serotonin syndrome, and meningitis from the pump.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Overdose"
+    },
+    {
+     "p": [
+      [
+       "Most follow a refill, a bolus or a setting error. In a review of 29 patients, 26 were caused by staff.",
+       [
+        "p9_watve"
+       ]
+      ]
+     ]
+    },
+    {
+     "ol": [
+      [
+       [
+        "Airway and breathing first. Intubate early. Patients recover fully if they are supported.",
+        []
+       ]
+      ],
+      [
+       [
+        "Stop the pump with the programmer. If nobody can, empty the reservoir with the correct needle and record the volume.",
+        [
+         "p9_itbproc"
+        ]
+       ]
+      ],
+      [
+       [
+        "In severe overdose remove 30 to 40 mL of CSF, by lumbar puncture or from the catheter port, if it is safe.",
+        [
+         "p9_itbproc"
+        ]
+       ],
+       [
+        "Do it early. Know where the catheter lies before you put in a needle.",
+        []
+       ]
+      ],
+      [
+       [
+        "Atropine for a slow pulse, fluids and a vasopressor for low pressure, a benzodiazepine for seizures.",
+        []
+       ]
+      ],
+      [
+       [
+        "There is no antidote. Physostigmine is not recommended.",
+        [
+         "p9_watve"
+        ]
+       ],
+       [
+        "Flumazenil does not work.",
+        []
+       ]
+      ],
+      [
+       [
+        "Restart within 48 hours at a lower rate, or withdrawal follows.",
+        [
+         "p9_watve"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "MRI, lumbar puncture and surgery"
+    },
+    {
+     "ul": [
+      [
+       [
+        "The magnet stops many pumps and they start again after. Check the pump on the programmer after every MRI.",
+        []
+       ]
+      ],
+      [
+       [
+        "A lumbar puncture can cut the catheter. Look at the X-ray and go in away from it.",
+        []
+       ]
+      ],
+      [
+       [
+        "Never use the catheter port without removing its contents first. Flushing it gives a bolus.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Itching, rising tone and fever in a patient with a pump is withdrawal until the pump has been checked.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "No trial has set the doses for withdrawal. The oral baclofen, diazepam and cyproheptadine doses here are common adult starting doses. Reduce baclofen in kidney failure."
+   ],
+   "src": [
+    "p9_watve",
+    "opd_baclofen_it",
+    "p9_itbproc",
+    "p9_ross"
+   ],
+   "drugs": [
+    "atropine",
+    "baclofen",
+    "cyproheptadine",
+    "dantrolene",
+    "diazepam",
+    "lorazepam",
+    "midazolam",
+    "noradrenaline",
+    "propofol"
+   ],
+   "scores": [
+    "mas"
+   ],
+   "consent": [
+    "itb-pump",
+    "lumbar-puncture"
+   ]
   },
   {
    "id": "local-anaesthetic",
@@ -18892,15 +20729,278 @@
     "lactulose",
     "lidocaine",
     "macrogol",
+    "mirabegron",
     "nitrofurantoin",
     "onabotulinumtoxina",
     "oxybutynin",
     "solifenacin",
-    "tamsulosin"
+    "tamsulosin",
+    "tolterodine",
+    "trospium"
    ],
    "scores": [],
    "consent": [
     "urinary-catheter"
+   ]
+  },
+  {
+   "id": "neurogenic-bladder-medicines",
+   "group": "Spine",
+   "title": "Neurogenic bladder: medicines, botulinum toxin and what comes next",
+   "summary": "Which medicine for which problem, doses to start, and when to move on.",
+   "keywords": [
+    "neurogenic bladder treatment",
+    "overactive bladder",
+    "detrusor overactivity",
+    "antimuscarinic",
+    "mirabegron",
+    "botulinum bladder",
+    "sacral neuromodulation",
+    "bladder augmentation",
+    "nocturia",
+    "dyssynergia"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Aim for three things in this order: safe kidneys, dry clothes, and a routine the patient can live with.",
+       [
+        "p9_eauneuro",
+        "p9_auatreat"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Before any medicine"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Measure the urine left after voiding. If it is over about 100 to 150 mL, a medicine that relaxes the bladder can cause retention. Add intermittent catheterisation first.",
+        []
+       ]
+      ],
+      [
+       [
+        "Treat infection and constipation.",
+        []
+       ]
+      ],
+      [
+       [
+        "Drinks: about 1.5 to 2 litres a day, less caffeine, less in the evening.",
+        []
+       ]
+      ],
+      [
+       [
+        "Voiding by the clock, every 2 to 4 hours, and a toilet that can be reached.",
+        []
+       ]
+      ],
+      [
+       [
+        "Cord lesion, spina bifida, or raised creatinine: pressure studies first.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Match the treatment to the problem"
+    },
+    {
+     "t": {
+      "title": "Problem and treatment",
+      "cols": [
+       "Problem",
+       "First",
+       "Then"
+      ],
+      "rows": [
+       [
+        "Overactive, empties well",
+        "Antimuscarinic or mirabegron",
+        "Botulinum toxin"
+       ],
+       [
+        "Overactive, does not empty",
+        "The same, with intermittent catheterisation",
+        "Botulinum toxin, with catheterisation"
+       ],
+       [
+        "Sphincter tightens during voiding",
+        "Intermittent catheterisation",
+        "Alpha blocker, toxin into the sphincter, surgery"
+       ],
+       [
+        "Underactive",
+        "Intermittent catheterisation",
+        "Suprapubic catheter if hands fail"
+       ],
+       [
+        "Leaks on coughing, weak sphincter",
+        "Pelvic floor training if some nerve is left",
+        "Sling or artificial sphincter"
+       ],
+       [
+        "Passes much urine at night",
+        "Evening fluids, raise the legs by day",
+        "Desmopressin under 65 years, with sodium checks"
+       ]
+      ],
+      "src": [
+       "p9_eauneuro",
+       "p9_panicker"
+      ]
+     }
+    },
+    {
+     "h": "Medicines to start"
+    },
+    {
+     "t": {
+      "title": "Adult doses",
+      "cols": [
+       "Medicine",
+       "Start",
+       "Think of"
+      ],
+      "rows": [
+       [
+        "Oxybutynin",
+        "2.5 to 5 mg two or three times a day",
+        "Dry mouth, confusion. Avoid in poor memory"
+       ],
+       [
+        "Solifenacin",
+        "5 mg once a day",
+        "Long QT"
+       ],
+       [
+        "Tolterodine",
+        "2 mg twice a day, or 4 mg long-acting",
+        "CYP3A4 blockers"
+       ],
+       [
+        "Trospium",
+        "20 mg twice a day before food",
+        "Little enters the brain"
+       ],
+       [
+        "Darifenacin",
+        "7.5 mg once a day",
+        "Constipation"
+       ],
+       [
+        "Mirabegron",
+        "25 mg once a day, then 50 mg",
+        "Blood pressure; no dry mouth"
+       ]
+      ],
+      "src": [],
+      "note": "Judge each after 4 to 6 weeks. If one fails, try one other, or add mirabegron to an antimuscarinic."
+     }
+    },
+    {
+     "p": [
+      [
+       "Older people, Parkinson's disease with poor memory, and dementia: prefer mirabegron or trospium. Count all antimuscarinic medicines in the chart.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Botulinum toxin into the bladder wall"
+    },
+    {
+     "ul": [
+      [
+       [
+        "For overactivity that medicines do not control. Onabotulinum toxin 200 units in cord injury or multiple sclerosis.",
+        []
+       ]
+      ],
+      [
+       [
+        "Works in about 1 to 2 weeks and lasts about 9 months. Repeat when symptoms return.",
+        []
+       ]
+      ],
+      [
+       [
+        "The patient must be able and willing to use intermittent catheterisation, because many will need it.",
+        []
+       ]
+      ],
+      [
+       [
+        "Treat infection first. Take care in myasthenia gravis and motor neurone disease.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "When these fail"
+    },
+    {
+     "p": [
+      [
+       "Tibial nerve stimulation in multiple sclerosis, sacral neuromodulation in chosen patients, enlarging the bladder with bowel, a channel to the skin for the catheter, sphincterotomy in men who cannot catheterise, or a urine stoma. This is work for a neuro-urology team.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Danger signs: refer soon"
+    },
+    {
+     "p": [
+      [
+       "Dilated kidneys, rising creatinine, pressure over 40 cmH2O, repeated infection with fever, stones, blood in the urine, or dysreflexia.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "A bladder that has become \"dry\" on medicine may be full and not cured. Scan it.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "Oxybutynin, solifenacin and desmopressin doses are on their own pages. The botulinum figures come from the licence and trials, and not from the 2026 guideline text."
+   ],
+   "src": [
+    "p9_eauneuro",
+    "p9_auatreat",
+    "p9_panicker"
+   ],
+   "drugs": [
+    "alfuzosin",
+    "baclofen",
+    "bethanechol",
+    "darifenacin",
+    "desmopressin",
+    "mirabegron",
+    "onabotulinumtoxina",
+    "oxybutynin",
+    "solifenacin",
+    "tamsulosin",
+    "tolterodine",
+    "trospium"
+   ],
+   "scores": [],
+   "consent": [
+    "botox"
    ]
   },
   {
@@ -21047,6 +23147,198 @@
    "consent": []
   },
   {
+   "id": "pachymeningitis",
+   "group": "Headache",
+   "title": "Hypertrophic pachymeningitis",
+   "summary": "Daily headache with cranial nerve palsies and thick enhancing dura: causes, biopsy and treatment.",
+   "keywords": [
+    "pachymeningitis",
+    "thick dura",
+    "dural enhancement",
+    "igg4",
+    "tolosa hunt",
+    "cavernous sinus syndrome",
+    "cranial neuropathies",
+    "idiopathic hypertrophic pachymeningitis"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Thick, inflamed dura causes a steady daily headache, and then palsies of cranial nerves one after another. Vision is at risk.",
+       [
+        "p10_pachy"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "On MRI"
+    },
+    {
+     "p": [
+      [
+       "Smooth or lumpy thickening of the dura with strong contrast uptake, mostly over the tentorium, falx, skull base or cavernous sinus.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Causes",
+      "cols": [
+       "Group",
+       "Examples",
+       "Clue"
+      ],
+      "rows": [
+       [
+        "Immune",
+        "IgG4 disease, granulomatosis with polyangiitis, rheumatoid, sarcoidosis",
+        "Raised IgG4, ANCA; lacrimal or salivary swelling"
+       ],
+       [
+        "Infection",
+        "Tuberculosis, syphilis, fungus, ear or sinus spread",
+        "Fever, ear discharge, diabetes"
+       ],
+       [
+        "Tumour",
+        "En plaque meningioma, metastasis, lymphoma",
+        "Bone change, known cancer"
+       ],
+       [
+        "Low pressure",
+        "CSF leak",
+        "Smooth, thin, everywhere; headache on standing"
+       ],
+       [
+        "None found",
+        "Idiopathic",
+        "After all others are excluded"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "p": [
+      [
+       "Do not miss low pressure. It looks similar, and steroids and biopsy are wrong for it.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Work-up"
+    },
+    {
+     "ol": [
+      [
+       [
+        "ESR, CRP, ANCA, IgG4, ANA, rheumatoid factor, ACE, syphilis, HIV, TB tests, glucose.",
+        []
+       ]
+      ],
+      [
+       [
+        "Chest CT. PET shows an easier place for biopsy.",
+        []
+       ]
+      ],
+      [
+       [
+        "CSF: cells, protein, cytology, TB and fungal tests.",
+        []
+       ]
+      ],
+      [
+       [
+        "Biopsy of the dura, when the cause is not clear or tuberculosis, fungus or tumour is possible. Do it before steroids if vision is not falling.",
+        []
+       ]
+      ],
+      [
+       [
+        "Visual acuity and fields at each visit.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Treat"
+    },
+    {
+     "ul": [
+      [
+       [
+        "The cause, if found. Tuberculosis is common in India: treat it with steroids as cover.",
+        []
+       ]
+      ],
+      [
+       [
+        "Immune or idiopathic: prednisolone 1 mg/kg a day for 4 weeks, then a slow fall over months. Falling vision: methylprednisolone 1 g IV a day for 3 to 5 days first.",
+        []
+       ]
+      ],
+      [
+       [
+        "Relapse on the way down is common. Add rituximab, above all in IgG4 and ANCA disease, or methotrexate or azathioprine.",
+        []
+       ]
+      ],
+      [
+       [
+        "Surgery to free an optic nerve or the cord if it is squeezed.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Painful eye that does not move"
+    },
+    {
+     "p": [
+      [
+       "Tolosa-Hunt syndrome is inflammation in the cavernous sinus. Pain falls within 1 to 3 days of steroids. But lymphoma and infection also improve at first, so repeat the MRI until it is normal.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Falling vision is an emergency here. Do not wait for the biopsy report.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "There are no trials. Doses follow case series."
+   ],
+   "src": [
+    "p10_pachy"
+   ],
+   "drugs": [
+    "azathioprine",
+    "isoniazid",
+    "methotrexate",
+    "methylprednisolone",
+    "prednisolone",
+    "rifampicin",
+    "rituximab"
+   ],
+   "scores": [],
+   "consent": [
+    "brain-biopsy"
+   ]
+  },
+  {
    "id": "pain-neurosurgery",
    "group": "Perioperative neurosurgery",
    "title": "Pain after craniotomy and spinal surgery",
@@ -21561,7 +23853,8 @@
         ]
        ]
       ]
-     ]
+     ],
+     "n": 2
     },
     {
      "h": "Hallucinations and other non-motor problems"
@@ -25804,6 +28097,276 @@
    ]
   },
   {
+   "id": "scs-selection",
+   "group": "Spine",
+   "title": "Spinal cord stimulation for pain: who should be referred",
+   "summary": "Which pains respond, the trial period, and what the evidence does and does not show.",
+   "keywords": [
+    "scs",
+    "spinal cord stimulation",
+    "failed back surgery",
+    "persistent spinal pain",
+    "crps",
+    "painful diabetic neuropathy",
+    "neuropathic pain implant",
+    "dorsal column stimulator"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "h": "Which pain?"
+    },
+    {
+     "t": {
+      "title": "Who may gain",
+      "cols": [
+       "More likely",
+       "Less likely"
+      ],
+      "rows": [
+       [
+        "Leg or arm pain after spinal surgery, with nerve features",
+        "Back pain alone"
+       ],
+       [
+        "Complex regional pain syndrome",
+        "Widespread pain"
+       ],
+       [
+        "Painful diabetic neuropathy that medicines do not control",
+        "Complete loss of feeling in the painful area"
+       ],
+       [
+        "",
+        "Pain from a fault that surgery can fix"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "p": [
+      [
+       "NICE supports it for nerve pain of 50 or more out of 100, for at least 6 months in spite of good treatment, after a successful trial. It does not support it for pain from poor blood flow, outside research.",
+       [
+        "p9_ta159"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "What the evidence shows"
+    },
+    {
+     "ul": [
+      [
+       [
+        "PROCESS, leg pain after back surgery: half the pain or less at 6 months in 48% with a stimulator and 9% without.",
+        [
+         "p9_process"
+        ]
+       ]
+      ],
+      [
+       [
+        "Painful diabetic neuropathy, high-frequency: half the pain or less in most patients with a stimulator and in few without.",
+        [
+         "p9_senza"
+        ]
+       ]
+      ],
+      [
+       [
+        "Both trials were open, so hope may explain part of the gain.",
+        []
+       ]
+      ],
+      [
+       [
+        "Low back pain: a Cochrane review found that it probably gives no benefit over placebo at about 6 months.",
+        [
+         "p9_coch"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "Say this to the patient. It lowers pain in some people, and it does not remove the cause.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Before the trial"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Name the pain: nerve pain or not? Examine, and repeat the MRI to exclude something to fix.",
+        []
+       ]
+      ],
+      [
+       [
+        "Medicines, physiotherapy and a pain psychologist first.",
+        []
+       ]
+      ],
+      [
+       [
+        "Look for what predicts failure: untreated depression, active drug misuse, smoking, high opioid dose, and a pending claim.",
+        []
+       ]
+      ],
+      [
+       [
+        "MRI of the thoracic spine before a lead goes there. A narrow canal is a danger.",
+        []
+       ]
+      ],
+      [
+       [
+        "HbA1c, skin check, and nasal Staphylococcus screening where used.",
+        []
+       ]
+      ],
+      [
+       [
+        "Stop blood thinners as for an epidural. See the lumbar puncture page.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "The trial"
+    },
+    {
+     "p": [
+      [
+       "A temporary lead for about 5 to 10 days. Go on if pain falls by half and the patient does more. Some centres now implant in one stage, because the trial has not been shown to improve results.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Where the lead goes",
+      "cols": [
+       "Pain",
+       "Usual level of the tip"
+      ],
+      "rows": [
+       [
+        "Foot and leg",
+        "T10 to T12"
+       ],
+       [
+        "Back and leg",
+        "T8 to T10"
+       ],
+       [
+        "Arm and hand",
+        "C3 to C5"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "h": "Risks"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Lead moves or breaks: the commonest problem, about 1 in 10 or more.",
+        []
+       ]
+      ],
+      [
+       [
+        "Infection in about 2 to 5%. Removal is usually needed.",
+        []
+       ]
+      ],
+      [
+       [
+        "Dural leak with headache.",
+        []
+       ]
+      ],
+      [
+       [
+        "Epidural haematoma: rare, and an emergency.",
+        []
+       ]
+      ],
+      [
+       [
+        "Loss of effect over years. About 1 in 10 ask for removal.",
+        []
+       ]
+      ],
+      [
+       [
+        "MRI and diathermy rules for life. Battery change.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Not suitable"
+    },
+    {
+     "p": [
+      [
+       "Active infection, clotting that cannot be corrected, pain with a cord or root that needs decompression, and a patient who cannot use the remote.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "New leg weakness or severe back pain after a lead is placed needs a scan at once.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "Lead levels and complication rates are typical ranges. Trials funded by makers report better results than independent ones."
+   ],
+   "src": [
+    "p9_ta159",
+    "p9_process",
+    "p9_senza",
+    "p9_coch"
+   ],
+   "drugs": [
+    "amitriptyline",
+    "aspirin",
+    "cefazolin",
+    "clopidogrel",
+    "duloxetine",
+    "gabapentin",
+    "pregabalin",
+    "tramadol",
+    "warfarin"
+   ],
+   "scores": [],
+   "consent": [
+    "scs",
+    "pns"
+   ]
+  },
+  {
    "id": "sepsis-neuro",
    "group": "Neurocritical care",
    "title": "Sepsis and septic shock in the brain-injured patient",
@@ -27937,6 +30500,281 @@
    "consent": []
   },
   {
+   "id": "stimulator-problems",
+   "group": "Perioperative neurosurgery",
+   "title": "Problems with an implanted stimulator",
+   "summary": "Infection, broken wire, flat battery, and sudden loss of effect.",
+   "keywords": [
+    "dbs infection",
+    "hardware infection",
+    "lead fracture",
+    "impedance",
+    "battery depletion",
+    "ipg",
+    "scs infection",
+    "lead migration",
+    "dbs withdrawal",
+    "akinetic crisis",
+    "exposed hardware"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "h": "Sort it in five minutes"
+    },
+    {
+     "t": {
+      "title": "What do you see?",
+      "cols": [
+       "Problem",
+       "First step"
+      ],
+      "rows": [
+       [
+        "Fever, red or open skin over the device",
+        "Treat as infection today"
+       ],
+       [
+        "Sudden return of all symptoms",
+        "Is it on? Is the battery flat?"
+       ],
+       [
+        "Effect lost on one side, or shocks",
+        "Wire fault. Impedance and X-rays"
+       ],
+       [
+        "New weakness or severe back pain after a spinal lead",
+        "Haematoma or abscess. Scan today"
+       ],
+       [
+        "Confusion, seizure or deficit after a brain lead",
+        "CT at once"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "h": "Infection"
+    },
+    {
+     "p": [
+      [
+       "Most are Staphylococcus aureus in the first 3 months, at the generator.",
+       []
+      ]
+     ]
+    },
+    {
+     "ol": [
+      [
+       [
+        "Blood cultures, CRP, and an image of the pocket. Do not put a needle into the pocket in the clinic.",
+        []
+       ]
+      ],
+      [
+       [
+        "CT or MRI of the head, if allowed, when there is fever with a brain lead, or headache or deficit.",
+        []
+       ]
+      ],
+      [
+       [
+        "Start an antibiotic that covers Staphylococcus, with vancomycin where MRSA is common. Take samples first if the patient is stable.",
+        []
+       ]
+      ],
+      [
+       [
+        "Surgery:",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "How much must come out?",
+      "cols": [
+       "Site",
+       "Usual plan"
+      ],
+      "rows": [
+       [
+        "Redness of the skin only, device not exposed",
+        "Antibiotics, and review in 48 hours"
+       ],
+       [
+        "Generator pocket",
+        "Remove the generator and the extension wire. Brain leads may stay if the head is clean"
+       ],
+       [
+        "Wire visible at any point",
+        "That part is infected. Remove it"
+       ],
+       [
+        "Scalp, skull or brain; meningitis",
+        "Remove everything"
+       ],
+       [
+        "Spinal lead with abscess",
+        "Remove everything, and drain"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "ol": [
+      [
+       [
+        "New device after about 3 months, when the infection has gone.",
+        []
+       ]
+      ]
+     ],
+     "n": 5
+    },
+    {
+     "h": "Sudden loss of deep brain stimulation"
+    },
+    {
+     "p": [
+      [
+       "In most people only the old symptoms return. In 210 patients a severe withdrawal syndrome was uncommon.",
+       [
+        "p9_dbsrate"
+       ]
+      ],
+      [
+       "But with advanced Parkinson's disease and many years of subthalamic stimulation it can kill: rigidity, fever, sweating, confusion and raised creatine kinase, like neuroleptic malignant syndrome.",
+       [
+        "p9_dbswd"
+       ]
+      ]
+     ]
+    },
+    {
+     "ol": [
+      [
+       [
+        "Check the device with the programmer. Was it switched off by a magnet, a shop gate or an operation?",
+        []
+       ]
+      ],
+      [
+       [
+        "Battery flat, or generator removed: give levodopa by mouth or tube at once. The dose often has to go well above the usual one, and the response can be poor.",
+        []
+       ]
+      ],
+      [
+       [
+        "Add apomorphine or amantadine with a neurologist.",
+        []
+       ]
+      ],
+      [
+       [
+        "Fluids, cooling, creatine kinase, kidney function, and intensive care if there is fever or trouble breathing.",
+        []
+       ]
+      ],
+      [
+       [
+        "Replace the generator as an emergency, within a day or two. Medicines alone may not be enough.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "With dystonia, sudden loss can cause a dystonic storm. See that page.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Wire or battery"
+    },
+    {
+     "ul": [
+      [
+       [
+        "High impedance: broken or loose wire. Low impedance: short circuit.",
+        []
+       ]
+      ],
+      [
+       [
+        "X-rays of the skull, neck, chest or spine along the whole path. Compare with the first films.",
+        []
+       ]
+      ],
+      [
+       [
+        "Spinal leads move most in the first weeks. Change the programme first, then reposition.",
+        []
+       ]
+      ],
+      [
+       [
+        "Plan a battery change when the programmer warns, and not when it is empty. A rechargeable device that stays flat for weeks may fail for good.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "After a new spinal lead"
+    },
+    {
+     "p": [
+      [
+       "Severe back pain, or new leg weakness or numbness, is an epidural haematoma until proven otherwise. Scan at once (CT if MRI is not allowed) and decompress within hours.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Ask for the stimulator's state before you call it progression of Parkinson's disease.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "How much hardware to keep in an infection is decided case by case, and centres differ. The levodopa dose after loss of stimulation must be set by a neurologist."
+   ],
+   "src": [
+    "p9_dbsrate",
+    "p9_dbswd"
+   ],
+   "drugs": [
+    "amantadine",
+    "apomorphine",
+    "cefazolin",
+    "clonidine",
+    "flucloxacillin",
+    "levetiracetam",
+    "levodopa-carbidopa",
+    "meropenem",
+    "midazolam",
+    "vancomycin"
+   ],
+   "scores": [],
+   "consent": [
+    "dbs",
+    "scs",
+    "infected-flap-washout"
+   ]
+  },
+  {
    "id": "stroke-early-care",
    "group": "Neurology & stroke",
    "title": "Ischaemic stroke: first days and brain swelling",
@@ -28388,6 +31226,270 @@
     "toast"
    ],
    "consent": []
+  },
+  {
+   "id": "systemic-vasculitis-neuro",
+   "group": "Neurology & stroke",
+   "title": "Systemic vasculitis, Behçet disease and lupus in neurology",
+   "summary": "Foot drop, strokes, thick dura and brainstem disease from a general illness: patterns and first treatment.",
+   "keywords": [
+    "mononeuritis multiplex",
+    "vasculitic neuropathy",
+    "anca",
+    "granulomatosis with polyangiitis",
+    "egpa",
+    "polyarteritis nodosa",
+    "neuro-behcet",
+    "behçet",
+    "neuropsychiatric lupus",
+    "takayasu",
+    "antiphospholipid",
+    "sjogren"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "h": "Painful foot drop, then the other hand"
+    },
+    {
+     "p": [
+      [
+       "One nerve after another over days to weeks, with burning pain: this is mononeuritis multiplex. Vasculitis is the cause to find today.",
+       []
+      ]
+     ]
+    },
+    {
+     "ol": [
+      [
+       [
+        "Nerve conduction: loss of axons, patchy, and different on the two sides.",
+        []
+       ]
+      ],
+      [
+       [
+        "ESR, CRP, eosinophils, creatinine, urine, ANCA, ANA, rheumatoid factor, cryoglobulins, hepatitis B and C, HIV, glucose.",
+        []
+       ]
+      ],
+      [
+       [
+        "In India think of leprosy: thick nerves and numb skin patches. Steroids alone are wrong there.",
+        []
+       ]
+      ],
+      [
+       [
+        "Biopsy of a nerve with muscle, chosen by the nerve tests.",
+        []
+       ]
+      ],
+      [
+       [
+        "Start steroids as soon as the samples are safe. Lost axons do not come back quickly.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "p": [
+      [
+       "If only nerves are affected, it is non-systemic vasculitic neuropathy. Steroids are first, with cyclophosphamide, azathioprine or methotrexate if it moves fast.",
+       [
+        "p10_pnsvasc"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Patterns"
+    },
+    {
+     "t": {
+      "title": "Disease and nervous system",
+      "cols": [
+       "Disease",
+       "Nerves",
+       "Brain and dura",
+       "Elsewhere"
+      ],
+      "rows": [
+       [
+        "Granulomatosis with polyangiitis",
+        "Common",
+        "Thick dura, cranial nerves, pituitary",
+        "Nose, lung, kidney; PR3-ANCA"
+       ],
+       [
+        "Eosinophilic granulomatosis",
+        "In over half",
+        "Rare stroke",
+        "Asthma, eosinophils; MPO-ANCA"
+       ],
+       [
+        "Microscopic polyangiitis",
+        "Common",
+        "Bleed or infarct",
+        "Kidney, lung; MPO-ANCA"
+       ],
+       [
+        "Polyarteritis nodosa",
+        "In over half",
+        "Stroke late",
+        "Gut, skin, kidney arteries; hepatitis B"
+       ],
+       [
+        "Takayasu arteritis",
+        "No",
+        "Stroke, fainting, visual loss",
+        "Weak pulses"
+       ],
+       [
+        "Sjögren syndrome",
+        "Loss of feeling, trigeminal numbness",
+        "Myelitis",
+        "Dry eyes and mouth"
+       ],
+       [
+        "Cryoglobulinaemia",
+        "Common, painful",
+        "Rare",
+        "Purpura, hepatitis C"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "h": "ANCA vasculitis: first treatment"
+    },
+    {
+     "p": [
+      [
+       "With nerve, brain, kidney or lung disease: steroids with rituximab (375 mg/m2 a week for 4 weeks) or cyclophosphamide. Then rituximab or azathioprine for 2 years or more.",
+       [
+        "p10_eularanca"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Behçet disease"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Brain type, about 4 in 5: swelling of brainstem, thalamus and basal ganglia in a young adult, with headache, weakness, double vision and slurred speech.",
+        []
+       ]
+      ],
+      [
+       [
+        "Vein type, about 1 in 5: thrombosis of the sinuses with raised pressure.",
+        []
+       ]
+      ],
+      [
+       [
+        "CSF has cells, often neutrophils at first. Look for ulcers in the mouth and genitals, scars, and the eyes.",
+        []
+       ]
+      ],
+      [
+       [
+        "Brain type: methylprednisolone 1 g a day for 3 to 7 days, slow prednisolone taper, and azathioprine. Severe or relapsing: an anti-TNF antibody. Avoid ciclosporin, which can bring on brain disease.",
+        [
+         "p10_eularbehcet"
+        ]
+       ]
+      ],
+      [
+       [
+        "Vein type: steroids, with an anticoagulant for a short time after looking for aneurysms in the lungs.",
+        [
+         "p10_eularbehcet"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Lupus"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Headache alone is not proof of active lupus. Treat it as the type it looks like.",
+        []
+       ]
+      ],
+      [
+       [
+        "Strokes are mostly from clotting: test for antiphospholipid antibodies. If they are positive, use warfarin and not a direct oral anticoagulant.",
+        []
+       ]
+      ],
+      [
+       [
+        "Confusion, seizures or myelitis: exclude infection, PRES and medicines first. Then methylprednisolone with cyclophosphamide.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Before strong treatment"
+    },
+    {
+     "p": [
+      [
+       "Tuberculosis, hepatitis B, HIV and Strongyloides, vaccines, pregnancy test, and co-trimoxazole to prevent Pneumocystis.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Foot drop with fever, weight loss or blood in the urine needs admission and not a splint and a clinic date.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "Doses are usual adult starting points. The plan belongs to a rheumatologist, a nephrologist and a neurologist together."
+   ],
+   "src": [
+    "p10_pnsvasc",
+    "p10_eularanca",
+    "p10_eularbehcet"
+   ],
+   "drugs": [
+    "amitriptyline",
+    "aspirin",
+    "azathioprine",
+    "co-trimoxazole",
+    "cyclophosphamide",
+    "ivig",
+    "methotrexate",
+    "methylprednisolone",
+    "mycophenolate-mofetil",
+    "prednisolone",
+    "pregabalin",
+    "rituximab",
+    "tocilizumab",
+    "warfarin"
+   ],
+   "scores": [],
+   "consent": [
+    "nerve-biopsy",
+    "emg-ncs"
+   ]
   },
   {
    "id": "tb-meningitis",
@@ -29443,6 +32545,177 @@
    "consent": [
     "spine-fracture-fixation",
     "vertebroplasty"
+   ]
+  },
+  {
+   "id": "thunderclap-headache",
+   "group": "Headache",
+   "title": "Thunderclap headache",
+   "summary": "Worst headache within a minute: the order of tests, and the causes a normal CT does not exclude.",
+   "keywords": [
+    "thunderclap headache",
+    "worst headache",
+    "sudden headache",
+    "sah",
+    "rcvs",
+    "lumbar puncture xanthochromia",
+    "coital headache",
+    "sentinel headache"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "It reaches full strength within one minute. About one in four of these patients has a serious cause, and subarachnoid haemorrhage is the one to exclude first.",
+       [
+        "p10_thunder"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "In this order"
+    },
+    {
+     "ol": [
+      [
+       [
+        "CT of the head at once. Within 6 hours of onset, on a modern scanner and read by a radiologist, a normal CT almost excludes subarachnoid haemorrhage in an alert patient with no deficit.",
+        [
+         "p10_perry"
+        ]
+       ]
+      ],
+      [
+       [
+        "CT angiography of head and neck in the same visit.",
+        []
+       ]
+      ],
+      [
+       [
+        "Lumbar puncture if the CT was done after 6 hours, or if doubt remains. Best at 12 hours or more, for yellow colour (xanthochromia). Measure the opening pressure.",
+        []
+       ]
+      ],
+      [
+       [
+        "MRI with vessels and venogram if everything is normal.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Causes"
+    },
+    {
+     "t": {
+      "title": "What to look for",
+      "cols": [
+       "Cause",
+       "Clue"
+      ],
+      "rows": [
+       [
+        "Aneurysmal subarachnoid haemorrhage",
+        "Single event, loss of consciousness, stiff neck"
+       ],
+       [
+        "Reversible cerebral vasoconstriction",
+        "Several attacks over 1 to 3 weeks; after sex, effort, bathing; nasal decongestants, triptans, cannabis; after birth"
+       ],
+       [
+        "Dissection",
+        "Neck pain, Horner syndrome"
+       ],
+       [
+        "Venous thrombosis",
+        "Pregnancy, pill, dehydration"
+       ],
+       [
+        "Pituitary apoplexy",
+        "Visual loss, double vision, low sodium"
+       ],
+       [
+        "Low pressure from a leak",
+        "Worse standing"
+       ],
+       [
+        "Very high blood pressure, PRES",
+        "Seizures, visual loss"
+       ],
+       [
+        "Colloid cyst, acute hydrocephalus",
+        "With change of position, fainting"
+       ],
+       [
+        "Meningitis",
+        "Fever"
+       ],
+       [
+        "Heart attack",
+        "With effort, risk factors"
+       ]
+      ],
+      "src": [
+       "p10_thunder"
+      ]
+     }
+    },
+    {
+     "p": [
+      [
+       "Vasculitis very rarely starts this way. A thunderclap headache points away from it.",
+       [
+        "p10_singhal"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Repeated thunderclap with a normal first scan"
+    },
+    {
+     "p": [
+      [
+       "This is vasoconstriction until proven otherwise. The first CT angiogram can be normal in the first week, so repeat it. Stop the trigger, rest, and keep blood pressure steady. Nimodipine or verapamil may help the headache. Do not give steroids.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Never call it migraine on the first attack.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "The 6-hour rule does not hold in severe anaemia, in a late or doubtful onset, or on an old scanner."
+   ],
+   "src": [
+    "p10_thunder",
+    "p10_perry",
+    "p10_singhal"
+   ],
+   "drugs": [
+    "labetalol",
+    "nicardipine",
+    "nimodipine",
+    "paracetamol",
+    "verapamil"
+   ],
+   "scores": [
+    "ottawasah",
+    "wfns"
+   ],
+   "consent": [
+    "lumbar-puncture",
+    "dsa"
    ]
   },
   {
@@ -30589,6 +33862,238 @@
    ]
   },
   {
+   "id": "urinary-retention",
+   "group": "Perioperative neurosurgery",
+   "title": "Urine retention in a neurology or neurosurgery patient",
+   "summary": "Is it cauda equina, medicine, pain or prostate? How to drain safely and when to take the catheter out.",
+   "keywords": [
+    "urinary retention",
+    "retention of urine",
+    "cannot pass urine",
+    "post void residual",
+    "pvr",
+    "bladder scan",
+    "twoc",
+    "trial without catheter",
+    "post obstructive diuresis",
+    "catheter after surgery"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "Pain with a tense bladder is easy to see. In nerve disease the bladder can be full with no pain at all. Scan it.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "First question: is it the cord or the cauda equina?"
+    },
+    {
+     "p": [
+      [
+       "Ask about saddle numbness, both legs, new bowel trouble, loss of the feeling of filling, and back pain. Test the saddle area, anal tone, ankle jerks and leg power. If anything fits, get an MRI of the spine now.",
+       []
+      ]
+     ]
+    },
+    {
+     "t": {
+      "title": "Common causes",
+      "cols": [
+       "Group",
+       "Examples"
+      ],
+      "rows": [
+       [
+        "Nerve",
+        "Cauda equina syndrome, cord injury or myelitis, Guillain-Barré syndrome, sacral herpes, multiple system atrophy, first days after a stroke"
+       ],
+       [
+        "Medicine",
+        "Opioids, antimuscarinics, tricyclics, antihistamines, antipsychotics, spinal or epidural anaesthesia"
+       ],
+       [
+        "Outlet",
+        "Enlarged prostate, stricture, clot, pelvic mass, full rectum"
+       ],
+       [
+        "Situation",
+        "Pain, bed rest, sedation, privacy"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "h": "How much is too much?"
+    },
+    {
+     "t": {
+      "title": "Bladder scan",
+      "cols": [
+       "Volume",
+       "Act"
+      ],
+      "rows": [
+       [
+        "After voiding under 100 mL",
+        "Normal for most adults"
+       ],
+       [
+        "100 to 200 mL",
+        "Repeat, and treat the bowels and pain"
+       ],
+       [
+        "Over 200 mL after voiding",
+        "Abnormal. Look for the cause"
+       ],
+       [
+        "Over 400 to 500 mL and cannot void",
+        "Catheterise"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "h": "Drain it"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Catheter of 12 to 16 Fr, with lidocaine gel. Record the volume in the first 15 minutes: it is a test result.",
+        []
+       ]
+      ],
+      [
+       [
+        "Let it empty fully. Clamping in steps does not prevent bleeding or low pressure.",
+        []
+       ]
+      ],
+      [
+       [
+        "After long retention with raised creatinine, watch for a flood of urine: over 200 mL an hour for 2 hours, or over 3 litres a day. Replace about half of it, and check sodium and potassium twice a day.",
+        []
+       ]
+      ],
+      [
+       [
+        "Cannot pass it: do not force. Call urology for a suprapubic catheter.",
+        []
+       ]
+      ],
+      [
+       [
+        "In an injury at T6 or above, watch the blood pressure while you do it.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "After spinal or cranial surgery"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Take the catheter out as early as the patient can sit, best within 24 to 48 hours.",
+        []
+       ]
+      ],
+      [
+       [
+        "Scan 4 to 6 hours later, and sooner if there is discomfort.",
+        []
+       ]
+      ],
+      [
+       [
+        "Over 400 mL: one in-out catheter, and scan again. Two failures: leave it in for some days, or start intermittent catheterisation.",
+        []
+       ]
+      ],
+      [
+       [
+        "New retention after lumbar surgery with leg or saddle change is a haematoma until an MRI shows otherwise.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Help it to come out"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Stop or reduce medicines that cause it. Treat constipation and pain.",
+        []
+       ]
+      ],
+      [
+       [
+        "Men with a large prostate: tamsulosin or alfuzosin for at least 2 to 3 days before the trial. Watch standing pressure.",
+        []
+       ]
+      ],
+      [
+       [
+        "Bethanechol is not advised. It rarely works.",
+        [
+         "p9_eauneuro"
+        ]
+       ]
+      ],
+      [
+       [
+        "If the nerve is the cause, teach clean intermittent catheterisation early.",
+        [
+         "p9_panicker"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Painless retention of over 500 mL with leg or saddle signs is cauda equina syndrome until proven otherwise.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "Volumes for action differ between hospitals. These are common values."
+   ],
+   "src": [
+    "p9_eauneuro",
+    "p9_panicker"
+   ],
+   "drugs": [
+    "alfuzosin",
+    "amitriptyline",
+    "bethanechol",
+    "bisacodyl",
+    "lidocaine",
+    "macrogol",
+    "morphine",
+    "oxybutynin",
+    "tamsulosin"
+   ],
+   "scores": [],
+   "consent": [
+    "urinary-catheter"
+   ]
+  },
+  {
    "id": "vae",
    "group": "Neuro anaesthesia",
    "title": "Venous air embolism",
@@ -30892,6 +34397,266 @@
    ],
    "scores": [],
    "consent": []
+  },
+  {
+   "id": "vasculitis-headache",
+   "group": "Headache",
+   "title": "Headache from vasculitis: which vessel, which test",
+   "summary": "Large, medium and small vessel disease in the head, the clues outside the head, and the tests in order.",
+   "keywords": [
+    "vasculitis headache",
+    "headache attributed to vasculitis",
+    "angiitis",
+    "temporal arteritis",
+    "pacns",
+    "autoimmune headache",
+    "anca",
+    "behcet headache",
+    "lupus headache",
+    "takayasu"
+   ],
+   "tool": null,
+   "body": [
+    {
+     "p": [
+      [
+       "The headache has no special quality. It is usually dull and grows over weeks. The company it keeps makes the diagnosis.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Which disease?"
+    },
+    {
+     "t": {
+      "title": "By size of vessel",
+      "cols": [
+       "Disease",
+       "Age and person",
+       "Headache",
+       "Clue"
+      ],
+      "rows": [
+       [
+        "Giant cell arteritis",
+        "Over 50",
+        "Temple, scalp",
+        "Jaw pain, visual loss, high ESR and CRP"
+       ],
+       [
+        "Takayasu arteritis",
+        "Woman under 40",
+        "Neck and head",
+        "Weak pulses, arm pressures differ, bruits"
+       ],
+       [
+        "Polyarteritis nodosa",
+        "Middle age",
+        "Uncommon",
+        "Foot drop, hypertension, weight loss, hepatitis B"
+       ],
+       [
+        "Primary vasculitis of the brain",
+        "40 to 60",
+        "Dull, over weeks",
+        "Slow thinking, small strokes. ESR normal"
+       ],
+       [
+        "ANCA vasculitis",
+        "Middle age",
+        "Sinus or dural pain",
+        "Nose, lungs, kidney; several nerves"
+       ],
+       [
+        "Behçet disease",
+        "20 to 40",
+        "Migraine-like, or from venous thrombosis",
+        "Mouth and genital ulcers, uveitis"
+       ],
+       [
+        "Lupus",
+        "Young woman",
+        "Any; often plain migraine",
+        "Rash, joints, kidney, antiphospholipid antibodies"
+       ],
+       [
+        "Infection",
+        "Any",
+        "With fever, or after shingles",
+        "Tuberculosis, syphilis, varicella zoster, fungus"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "h": "Tests in order"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Blood: count, ESR, CRP, creatinine, liver, urine for blood and protein, blood cultures.",
+        []
+       ]
+      ],
+      [
+       [
+        "Infection: HIV, hepatitis B and C, syphilis, and tuberculosis tests. Do these before any strong treatment.",
+        []
+       ]
+      ],
+      [
+       [
+        "Immune: ANA, dsDNA, ANCA, complement, antiphospholipid antibodies.",
+        []
+       ]
+      ],
+      [
+       [
+        "MRI of the brain with contrast, blood-sensitive and diffusion images, and MR angiography. Add vessel wall images if you can.",
+        []
+       ]
+      ],
+      [
+       [
+        "Lumbar puncture: cells, protein, glucose, cultures, TB and varicella zoster PCR, varicella antibody, cytology.",
+        []
+       ]
+      ],
+      [
+       [
+        "CT or catheter angiography.",
+        []
+       ]
+      ],
+      [
+       [
+        "Tissue: temporal artery, nerve, skin, kidney, or brain and meninges.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Reading the results together"
+    },
+    {
+     "t": {
+      "title": "What fits",
+      "cols": [
+       "Finding",
+       "Points to"
+      ],
+      "rows": [
+       [
+        "ESR and CRP very high, over 50",
+        "Giant cell arteritis"
+       ],
+       [
+        "ESR normal, CSF with cells, infarcts of different ages",
+        "Primary vasculitis of the brain"
+       ],
+       [
+        "Thunderclap, CSF normal, beaded arteries",
+        "Vasoconstriction, and not vasculitis"
+       ],
+       [
+        "One artery, old patient, risk factors",
+        "Atherosclerosis"
+       ],
+       [
+        "Thick enhancing dura",
+        "Pachymeningitis: IgG4, ANCA, tuberculosis"
+       ],
+       [
+        "Brainstem swelling in a young man with ulcers",
+        "Behçet disease"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "p": [
+      [
+       "Normal MRI and normal CSF together make vasculitis of the brain very unlikely.",
+       [
+        "p10_salv"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "When to treat before proof"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Giant cell arteritis: the same day.",
+        []
+       ]
+      ],
+      [
+       [
+        "Others: exclude infection first, if the patient is stable. Steroids make lymphoma, tuberculosis and sarcoidosis harder to find.",
+        []
+       ]
+      ],
+      [
+       [
+        "Falling fast with infection unlikely: methylprednisolone 1 g IV a day for 3 to 5 days while tests go on.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Treating the headache"
+    },
+    {
+     "p": [
+      [
+       "It settles as the disease settles, often within days of steroids. Use paracetamol. Avoid triptans and ergots while vessels are inflamed. Repeat imaging if the headache returns on a falling dose.",
+       []
+      ]
+     ]
+    },
+    {
+     "w": [
+      [
+       "Beaded arteries on an angiogram are not a diagnosis. Vasoconstriction, atherosclerosis and infection look the same.",
+       []
+      ]
+     ]
+    }
+   ],
+   "verify": [
+    "This page is standard teaching with few trials behind it. Share these patients with a rheumatologist."
+   ],
+   "src": [
+    "p10_salv"
+   ],
+   "drugs": [
+    "aspirin",
+    "azathioprine",
+    "co-trimoxazole",
+    "cyclophosphamide",
+    "methotrexate",
+    "methylprednisolone",
+    "mycophenolate-mofetil",
+    "prednisolone",
+    "rituximab",
+    "tocilizumab"
+   ],
+   "scores": [],
+   "consent": [
+    "temporal-artery-biopsy",
+    "dsa",
+    "lumbar-puncture"
+   ]
   },
   {
    "id": "ventilation-brain",
@@ -31791,6 +35556,7 @@
    "class": "Carbonic anhydrase inhibitor (sulfonamide)",
    "topics": [
     "acid-base",
+    "headache-red-flags",
     "iih",
     "periodic-paralysis"
    ],
@@ -32044,6 +35810,8 @@
     "bells-palsy",
     "coma",
     "encephalitis",
+    "headache-red-flags",
+    "infectious-vasculitis",
     "meningitis",
     "transverse-myelitis"
    ],
@@ -32872,6 +36640,78 @@
    ]
   },
   {
+   "id": "alfuzosin",
+   "name": "Alfuzosin",
+   "class": "Alpha-1 blocker (prostate and bladder neck)",
+   "topics": [
+    "urinary-retention",
+    "neurogenic-bladder-medicines"
+   ],
+   "pd": [
+    "It blocks alpha-1 receptors in the smooth muscle of the bladder neck and prostate."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 10 h"
+    ],
+    [
+     "Metabolism",
+     "Liver, by CYP3A4"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Urology",
+     "items": [
+      {
+       "text": "Enlarged prostate",
+       "note": null
+      },
+      {
+       "text": "Acute retention in men, before the catheter comes out",
+       "note": "off-label in some countries"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Enlarged prostate; acute retention in men, around catheter removal (off-label in some countries)",
+     "10 mg once a day, after the same meal each day"
+    ]
+   ],
+   "contra": [
+    "Do not give it with a strong CYP3A4 blocker.",
+    "Do not give it in moderate or severe liver disease."
+   ],
+   "interactions": [
+    "Ketoconazole, itraconazole and ritonavir: do not give them together.",
+    "Blood pressure medicines and sildenafil add to low pressure."
+   ],
+   "adverse": [
+    "Dizziness and tiredness are common.",
+    "Fainting on standing can occur, most with the first doses.",
+    "The iris can be floppy in cataract surgery.",
+    "A painful lasting erection is rare."
+   ],
+   "monitor": [
+    "Blood pressure lying and standing.",
+    "Residual urine after the catheter comes out."
+   ],
+   "special": [
+    "Take care in cord injury and autonomic failure, and with a long QT interval."
+   ],
+   "refs": [
+    "r14_alfuzosin"
+   ],
+   "alerts": [],
+   "family": "alphablock",
+   "terms": [
+    "alfuzosin"
+   ]
+  },
+  {
    "id": "alteplase",
    "name": "Alteplase",
    "class": "Recombinant tissue plasminogen activator",
@@ -33104,7 +36944,8 @@
    "name": "Amantadine",
    "class": "Dopaminergic and weak NMDA antagonist (antiparkinsonian, antiviral)",
    "topics": [
-    "pd-treatment"
+    "pd-treatment",
+    "stimulator-problems"
    ],
    "pd": [
     "Increases dopamine release and blocks NMDA glutamate receptors; used in Parkinson's disease, particularly for levodopa-induced dyskinesia.",
@@ -33291,7 +37132,9 @@
    "id": "amikacin",
    "name": "Amikacin",
    "class": "Aminoglycoside antibiotic",
-   "topics": [],
+   "topics": [
+    "catheter-infection"
+   ],
    "pd": [
     "Concentration-dependent bactericidal aminoglycoside that binds the bacterial 30S ribosome; resistant to many aminoglycoside-modifying enzymes, so it often covers gentamicin-resistant Gram-negative bacteria."
    ],
@@ -33777,7 +37620,10 @@
    "topics": [
     "headache-prevention",
     "neuropathic-spasticity",
-    "sciatica"
+    "sciatica",
+    "scs-selection",
+    "systemic-vasculitis-neuro",
+    "urinary-retention"
    ],
    "pd": [
     "Inhibits reuptake of noradrenaline and serotonin; at low doses the analgesic effect in neuropathic pain and headache prophylaxis is separate from its antidepressant effect.",
@@ -34125,7 +37971,8 @@
    "name": "Amphotericin B (liposomal)",
    "class": "Polyene antifungal (lipid formulation)",
    "topics": [
-    "crypto-meningitis"
+    "crypto-meningitis",
+    "infectious-vasculitis"
    ],
    "pd": [
     "Binds ergosterol in the fungal cell membrane, forming pores that cause leakage of cell contents and fungal death.",
@@ -34924,7 +38771,10 @@
    "name": "Apomorphine",
    "class": "Non-ergot dopamine agonist (D1 and D2)",
    "topics": [
-    "pd-treatment"
+    "dbs-selection",
+    "implanted-stimulator",
+    "pd-treatment",
+    "stimulator-problems"
    ],
    "pd": [
     "Stimulates D1 and D2 receptors in the striatum; given subcutaneously it rescues an 'off' period within minutes.",
@@ -35561,12 +39411,17 @@
     "ais-reperfusion",
     "carotid-stenosis",
     "cervical-dissection",
+    "cns-vasculitis",
+    "infectious-vasculitis",
     "lp-antithrombotic",
     "moyamoya",
     "periop-antithrombotic",
+    "scs-selection",
     "stroke-early-care",
     "stroke-secondary",
-    "unruptured-aneurysm"
+    "systemic-vasculitis-neuro",
+    "unruptured-aneurysm",
+    "vasculitis-headache"
    ],
    "pd": [
     "Irreversibly acetylates platelet cyclo-oxygenase, blocking thromboxane A2 formation; the effect lasts for the life of the platelet.",
@@ -36005,6 +39860,7 @@
    "name": "Atropine",
    "class": "Antimuscarinic (tertiary amine belladonna alkaloid)",
    "topics": [
+    "itb-emergency",
     "neurotoxic-poisoning",
     "posterior-fossa-anaes"
    ],
@@ -36157,7 +40013,11 @@
    "class": "Purine antimetabolite immunosuppressant (prodrug of 6-mercaptopurine)",
    "topics": [
     "cidp",
-    "mg-management"
+    "cns-vasculitis",
+    "mg-management",
+    "pachymeningitis",
+    "systemic-vasculitis-neuro",
+    "vasculitis-headache"
    ],
    "pd": [
     "Converted to 6-mercaptopurine and then to thioguanine nucleotides, which block purine synthesis and the proliferation of T and B lymphocytes.",
@@ -36510,6 +40370,8 @@
    "class": "Centrally acting muscle relaxant (GABA-B agonist)",
    "topics": [
     "cervical-myelopathy",
+    "itb-emergency",
+    "neurogenic-bladder-medicines",
     "neuropathic-spasticity",
     "status-dystonicus",
     "trigeminal-neuralgia"
@@ -36661,7 +40523,8 @@
    "name": "Benzylpenicillin (penicillin G)",
    "class": "Penicillin antibiotic (IV or IM)",
    "topics": [
-    "meningitis"
+    "meningitis",
+    "infectious-vasculitis"
    ],
    "pd": [
     "It binds penicillin-binding proteins and stops the cell wall cross-linking, so growing bacteria burst."
@@ -36889,6 +40752,73 @@
    ]
   },
   {
+   "id": "bethanechol",
+   "name": "Bethanechol",
+   "class": "Muscarinic agonist",
+   "topics": [
+    "urinary-retention",
+    "neurogenic-bladder-medicines"
+   ],
+   "pd": [
+    "It stimulates muscarinic receptors on the bladder and bowel. Cholinesterase does not break it down."
+   ],
+   "pk": [
+    [
+     "Onset",
+     "30 to 90 min by mouth"
+    ],
+    [
+     "Duration",
+     "About 1 h, longer with large doses"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Urology",
+     "items": [
+      {
+       "text": "Retention of urine without obstruction",
+       "note": "little evidence that it helps"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Retention without obstruction",
+     "10 to 50 mg three or four times a day"
+    ]
+   ],
+   "contra": [
+    "Do not give it if the bladder outlet or bowel is blocked.",
+    "Do not give it in asthma, peptic ulcer, a slow pulse, low blood pressure, coronary disease, epilepsy or Parkinson's disease."
+   ],
+   "interactions": [
+    "Antimuscarinics block it.",
+    "Donepezil, neostigmine and pyridostigmine add to it."
+   ],
+   "adverse": [
+    "Cramps, sweating, flushing, drooling and urgency are common.",
+    "Wheeze can occur.",
+    "Low blood pressure and a slow or fast pulse can occur."
+   ],
+   "monitor": [
+    "Residual urine, pulse and breathing."
+   ],
+   "special": [
+    "If the sphincter tightens at the same time, it can push urine back to the kidneys."
+   ],
+   "refs": [
+    "r14_bethanechol",
+    "p9_eauneuro"
+   ],
+   "alerts": [],
+   "family": "bladderother",
+   "terms": [
+    "bethanechol"
+   ]
+  },
+  {
    "id": "bevacizumab",
    "name": "Bevacizumab",
    "class": "Anti-VEGF-A humanised monoclonal antibody",
@@ -37004,7 +40934,8 @@
    "class": "Stimulant laxative",
    "topics": [
     "neurogenic-bladder-bowel",
-    "nutrition-neuro"
+    "nutrition-neuro",
+    "urinary-retention"
    ],
    "pd": [
     "Bacteria and enzymes in the bowel change it into a form that stimulates nerves in the wall and draws water into the bowel."
@@ -38528,6 +42459,7 @@
    "name": "Calcium, oral",
    "class": "Calcium supplement",
    "topics": [
+    "cns-vasculitis",
     "giant-cell-arteritis",
     "hypocalcaemia",
     "thoracolumbar-fracture"
@@ -39519,7 +43451,9 @@
     "prophylaxis",
     "evd-shunt",
     "open-skull-fracture",
-    "spinal-infection"
+    "scs-selection",
+    "spinal-infection",
+    "stimulator-problems"
    ],
    "pd": [
     "Bactericidal: inhibits bacterial cell-wall synthesis by binding penicillin-binding proteins.",
@@ -40211,9 +44145,12 @@
    "class": "Third-generation cephalosporin",
    "topics": [
     "brain-abscess",
+    "catheter-infection",
     "cerebral-malaria",
     "coma",
     "febrile-seizure",
+    "headache-red-flags",
+    "infectious-vasculitis",
     "meningitis",
     "open-skull-fracture",
     "spinal-infection"
@@ -40871,6 +44808,7 @@
    "name": "Cholecalciferol (vitamin D3)",
    "class": "Vitamin D",
    "topics": [
+    "cns-vasculitis",
     "giant-cell-arteritis",
     "hypocalcaemia",
     "thoracolumbar-fracture"
@@ -41175,7 +45113,9 @@
    "id": "ciprofloxacin",
    "name": "Ciprofloxacin",
    "class": "Fluoroquinolone antibiotic",
-   "topics": [],
+   "topics": [
+    "catheter-infection"
+   ],
    "pd": [
     "It blocks bacterial DNA gyrase and topoisomerase IV, which stops DNA copying."
    ],
@@ -42206,7 +46146,8 @@
    "class": "Central alpha-2 adrenergic agonist (antihypertensive)",
    "topics": [
     "psh",
-    "status-dystonicus"
+    "status-dystonicus",
+    "stimulator-problems"
    ],
    "pd": [
     "Stimulates alpha-2 receptors in the brainstem, lowering sympathetic outflow, heart rate and blood pressure; also sedative.",
@@ -42320,9 +46261,11 @@
     "ais-reperfusion",
     "carotid-stenosis",
     "cervical-dissection",
+    "dbs-selection",
     "lp-antithrombotic",
     "mild-head-injury",
     "periop-antithrombotic",
+    "scs-selection",
     "stroke-secondary",
     "unruptured-aneurysm"
    ],
@@ -42793,8 +46736,12 @@
    "name": "Co-trimoxazole (trimethoprim with sulfamethoxazole)",
    "class": "Folate antagonist antibacterial combination",
    "topics": [
+    "catheter-infection",
+    "cns-vasculitis",
     "neuro-oncology",
-    "toxoplasmosis"
+    "systemic-vasculitis-neuro",
+    "toxoplasmosis",
+    "vasculitis-headache"
    ],
    "pd": [
     "Sequential blockade of bacterial folate synthesis: sulfamethoxazole inhibits dihydropteroate synthase and trimethoprim inhibits dihydrofolate reductase.",
@@ -43547,8 +47494,11 @@
    "name": "Cyclophosphamide",
    "class": "Alkylating agent (nitrogen mustard prodrug)",
    "topics": [
+    "cns-vasculitis",
     "encephalitis",
-    "transverse-myelitis"
+    "systemic-vasculitis-neuro",
+    "transverse-myelitis",
+    "vasculitis-headache"
    ],
    "pd": [
     "Prodrug activated in the liver to phosphoramide mustard, which cross-links DNA and kills dividing cells, including activated lymphocytes.",
@@ -43696,7 +47646,8 @@
    "name": "Cyproheptadine",
    "class": "Antihistamine and serotonin antagonist",
    "topics": [
-    "nms-serotonin"
+    "nms-serotonin",
+    "itb-emergency"
    ],
    "pd": [
     "It blocks serotonin 5-HT1A and 5-HT2A receptors and histamine H1 receptors, and has a mild anticholinergic action."
@@ -44289,6 +48240,7 @@
    "name": "Dantrolene",
    "class": "Direct-acting skeletal muscle relaxant (ryanodine receptor antagonist)",
    "topics": [
+    "itb-emergency",
     "malignant-hyperthermia",
     "nms-serotonin"
    ],
@@ -44537,6 +48489,90 @@
    "family": "gram_positive",
    "terms": [
     "daptomycin"
+   ]
+  },
+  {
+   "id": "darifenacin",
+   "name": "Darifenacin",
+   "class": "Antimuscarinic (bladder, M3-selective)",
+   "topics": [
+    "neurogenic-bladder-medicines"
+   ],
+   "pd": [
+    "It blocks the M3 receptor, which makes the bladder muscle contract."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "About 13 to 19 h"
+    ],
+    [
+     "Protein binding",
+     "98%"
+    ],
+    [
+     "Metabolism",
+     "Liver, by CYP2D6 and CYP3A4"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Urology",
+     "items": [
+      {
+       "text": "Overactive bladder",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Neurogenic detrusor overactivity",
+       "note": "off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Overactive bladder; neurogenic overactivity (off-label)",
+     "7.5 mg once a day; After 2 weeks, 15 mg once a day if needed"
+    ]
+   ],
+   "contra": [
+    "Do not give it in urine retention, unless the bladder is emptied by catheter.",
+    "Do not give it in gastric retention or uncontrolled narrow-angle glaucoma."
+   ],
+   "interactions": [
+    "Ketoconazole, clarithromycin and other strong CYP3A4 blockers: no more than 7.5 mg a day.",
+    "It raises flecainide and tricyclic antidepressants.",
+    "Other antimuscarinics, such as amitriptyline and trihexyphenidyl, add to dry mouth, constipation and confusion.",
+    "It opposes donepezil and rivastigmine."
+   ],
+   "adverse": [
+    "Dry mouth, constipation and blurred vision are common.",
+    "Urine retention can occur.",
+    "Confusion can occur, above all in older people.",
+    "Angioedema is rare."
+   ],
+   "monitor": [
+    "Check residual urine at 2 to 4 weeks, and bowels and memory at each visit."
+   ],
+   "special": [
+    "Measure the urine left after voiding before and after starting.",
+    "In spinal injury at T6 or above, a full bladder can cause dysreflexia.",
+    "Treat constipation before starting it."
+   ],
+   "refs": [
+    "r14_darifenacin",
+    "p9_eauneuro"
+   ],
+   "alerts": [],
+   "family": "bladder",
+   "terms": [
+    "darifenacin"
    ]
   },
   {
@@ -44881,6 +48917,7 @@
     "brain-death",
     "di-siadh",
     "hypernatraemia",
+    "neurogenic-bladder-medicines",
     "pituitary-anaes",
     "pituitary-apoplexy"
    ],
@@ -45029,6 +49066,7 @@
     "coma",
     "csdh",
     "glucose-brain",
+    "infectious-vasculitis",
     "meningitis",
     "neuro-oncology",
     "neurocysticercosis",
@@ -45551,6 +49589,7 @@
     "alcohol-withdrawal",
     "child-neuro-emergencies",
     "febrile-seizure",
+    "itb-emergency",
     "neurotoxic-poisoning",
     "nms-serotonin",
     "status-dystonicus",
@@ -46576,7 +50615,8 @@
    "name": "Domperidone",
    "class": "Dopamine D2 antagonist (outside the brain)",
    "topics": [
-    "pd-treatment"
+    "pd-treatment",
+    "implanted-stimulator"
    ],
    "pd": [
     "It blocks D2 receptors in the gut and in the vomiting centre, which lies outside the blood-brain barrier."
@@ -47166,7 +51206,8 @@
    "name": "Duloxetine",
    "class": "Serotonin–noradrenaline reuptake inhibitor (SNRI)",
    "topics": [
-    "neuropathic-spasticity"
+    "neuropathic-spasticity",
+    "scs-selection"
    ],
    "pd": [
     "Inhibits serotonin and noradrenaline reuptake, enhancing descending inhibitory pain pathways in the spinal cord.",
@@ -47748,6 +51789,7 @@
     "cspine-clearance",
     "cvt",
     "gbs-acute",
+    "headache-red-flags",
     "hit",
     "lp-antithrombotic",
     "periop-antithrombotic",
@@ -50471,7 +54513,8 @@
    "name": "Flucloxacillin",
    "class": "Penicillinase-resistant penicillin",
    "topics": [
-    "spinal-infection"
+    "spinal-infection",
+    "stimulator-problems"
    ],
    "pd": [
     "It blocks the cross-linking of the bacterial cell wall and resists staphylococcal penicillinase."
@@ -51757,7 +55800,9 @@
    "id": "fosfomycin",
    "name": "Fosfomycin (intravenous)",
    "class": "Phosphonic acid antibacterial",
-   "topics": [],
+   "topics": [
+    "catheter-infection"
+   ],
    "pd": [
     "Blocks the first step of cell wall synthesis (the enzyme MurA), so there is no cross-resistance with beta-lactams."
    ],
@@ -52351,6 +56396,7 @@
     "gbs-acute",
     "neuropathic-spasticity",
     "psh",
+    "scs-selection",
     "status-dystonicus",
     "trigeminal-neuralgia"
    ],
@@ -52801,6 +56847,7 @@
    "name": "Gentamicin",
    "class": "Aminoglycoside antibiotic",
    "topics": [
+    "infectious-vasculitis",
     "myelomeningocele"
    ],
    "pd": [
@@ -53631,6 +57678,7 @@
    "topics": [
     "alcohol-withdrawal",
     "delirium",
+    "implanted-stimulator",
     "nms-serotonin",
     "pd-nbm",
     "ponv-craniotomy",
@@ -56254,7 +60302,8 @@
     "encephalitis",
     "gbs-acute",
     "mg-management",
-    "status-refractory"
+    "status-refractory",
+    "systemic-vasculitis-neuro"
    ],
    "pd": [
     "Several immunomodulatory actions: Fc-receptor blockade, neutralisation of pathogenic autoantibodies (anti-idiotypes), complement inhibition and cytokine modulation."
@@ -56522,6 +60571,8 @@
    "name": "Isoniazid",
    "class": "First-line antituberculosis drug (mycolic acid synthesis inhibitor)",
    "topics": [
+    "infectious-vasculitis",
+    "pachymeningitis",
     "spinal-infection",
     "tb-meningitis"
    ],
@@ -57019,7 +61070,8 @@
     "ich-management",
     "pres-rcvs",
     "sah-management",
-    "stroke-early-care"
+    "stroke-early-care",
+    "thunderclap-headache"
    ],
    "pd": [
     "Blocks alpha-1 and beta receptors (beta:alpha about 7:1 IV), lowering blood pressure without reflex tachycardia; little effect on intracranial pressure."
@@ -58009,13 +62061,16 @@
     "brain-metastases",
     "cerebral-malaria",
     "child-neuro-emergencies",
+    "cns-vasculitis",
     "epilepsy-asm",
     "epilepsy-pregnancy",
     "febrile-seizure",
     "first-seizure",
+    "implanted-stimulator",
     "moyamoya",
     "post-arrest",
     "pres-rcvs",
+    "stimulator-problems",
     "tbi-initial",
     "toxoplasmosis",
     "unruptured-aneurysm"
@@ -58579,9 +62634,12 @@
    "name": "Levodopa with carbidopa",
    "class": "Dopamine precursor with peripheral decarboxylase inhibitor",
    "topics": [
+    "dbs-selection",
+    "implanted-stimulator",
     "pd-nbm",
     "pd-treatment",
-    "status-dystonicus"
+    "status-dystonicus",
+    "stimulator-problems"
    ],
    "pd": [
     "Levodopa crosses the blood–brain barrier and is converted to dopamine, replacing the striatal dopamine lost in Parkinson's disease.",
@@ -59095,7 +63153,8 @@
     "neurogenic-bladder-bowel",
     "rsi-brain",
     "sci-acute",
-    "trigeminal-neuralgia"
+    "trigeminal-neuralgia",
+    "urinary-retention"
    ],
    "pd": [
     "Blocks voltage-gated sodium channels in nerve membranes, stopping impulse initiation and conduction.",
@@ -59771,6 +63830,7 @@
     "epilepsy-pregnancy",
     "febrile-seizure",
     "first-seizure",
+    "itb-emergency",
     "nms-serotonin"
    ],
    "pd": [
@@ -60025,7 +64085,8 @@
    "name": "Macrogol 3350 (polyethylene glycol)",
    "class": "Osmotic laxative",
    "topics": [
-    "neurogenic-bladder-bowel"
+    "neurogenic-bladder-bowel",
+    "urinary-retention"
    ],
    "pd": [
     "It holds water in the bowel, which softens and enlarges the stool."
@@ -60753,10 +64814,12 @@
    "class": "Carbapenem",
    "topics": [
     "brain-abscess",
+    "catheter-infection",
     "evd-shunt",
     "meningitis",
     "sepsis-neuro",
-    "spinal-infection"
+    "spinal-infection",
+    "stimulator-problems"
    ],
    "pd": [
     "Bactericidal cell-wall synthesis inhibitor, stable to most extended-spectrum beta-lactamases (ESBL).",
@@ -61109,7 +65172,10 @@
    "name": "Methotrexate",
    "class": "Antifolate (dihydrofolate reductase inhibitor); antimetabolite and immunosuppressant",
    "topics": [
-    "neuro-oncology"
+    "neuro-oncology",
+    "pachymeningitis",
+    "systemic-vasculitis-neuro",
+    "vasculitis-headache"
    ],
    "pd": [
     "Inhibits dihydrofolate reductase, blocking purine and thymidine synthesis, so dividing cells stop making DNA; at low weekly doses it also has anti-inflammatory effects.",
@@ -61489,12 +65555,16 @@
     "steroids",
     "brain-death",
     "cidp",
+    "cns-vasculitis",
     "encephalitis",
     "giant-cell-arteritis",
     "ms-nmosd-relapse",
+    "pachymeningitis",
     "sci-acute",
     "status-refractory",
-    "transverse-myelitis"
+    "systemic-vasculitis-neuro",
+    "transverse-myelitis",
+    "vasculitis-headache"
    ],
    "pd": [
     "Glucocorticoid receptor agonist (as dexamethasone) with potency about 5 times hydrocortisone and minimal mineralocorticoid activity.",
@@ -61652,6 +65722,7 @@
    "class": "Dopamine D2 receptor antagonist (antiemetic and prokinetic)",
    "topics": [
     "acute-migraine",
+    "implanted-stimulator",
     "nutrition-neuro",
     "pd-nbm",
     "status-dystonicus"
@@ -62221,10 +66292,12 @@
     "febrile-seizure",
     "icp-tiers",
     "icu-sedation",
+    "itb-emergency",
     "neurotoxic-poisoning",
     "rabies",
     "status-dystonicus",
     "status-refractory",
+    "stimulator-problems",
     "tetanus",
     "ventilation-brain"
    ],
@@ -62842,6 +66915,91 @@
    ]
   },
   {
+   "id": "mirabegron",
+   "name": "Mirabegron",
+   "class": "Beta-3 agonist (bladder)",
+   "topics": [
+    "neurogenic-bladder-medicines",
+    "neurogenic-bladder-bowel"
+   ],
+   "pd": [
+    "It stimulates beta-3 receptors on the bladder muscle. This raises cyclic AMP and relaxes the wall during filling."
+   ],
+   "pk": [
+    [
+     "Peak",
+     "About 3.5 h"
+    ],
+    [
+     "Half-life",
+     "About 50 h"
+    ],
+    [
+     "Metabolism",
+     "Several routes; it blocks CYP2D6"
+    ],
+    [
+     "Excretion",
+     "Urine and faeces"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Urology",
+     "items": [
+      {
+       "text": "Overactive bladder",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Neurogenic detrusor overactivity",
+       "note": "licensed from 3 years in children; off-label in adults"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Overactive bladder; neurogenic overactivity (off-label in adults)",
+     "25 mg once a day; After 4 to 8 weeks, 50 mg once a day if needed"
+    ]
+   ],
+   "contra": [
+    "Do not give it with severe uncontrolled high blood pressure."
+   ],
+   "interactions": [
+    "It raises metoprolol, flecainide, desipramine and other CYP2D6 medicines.",
+    "Start digoxin at the lowest dose and check its level."
+   ],
+   "adverse": [
+    "Raised blood pressure, headache, a cold and urine infection may occur.",
+    "Very high blood pressure can occur.",
+    "Urine retention can occur, more with an antimuscarinic.",
+    "Angioedema is rare."
+   ],
+   "monitor": [
+    "Blood pressure before and regularly after.",
+    "Residual urine, above all with an antimuscarinic."
+   ],
+   "special": [
+    "It is not advised in severe high blood pressure, including uncontrolled dysreflexia."
+   ],
+   "refs": [
+    "r14_mirabegron",
+    "p9_eauneuro"
+   ],
+   "alerts": [],
+   "family": "bladderother",
+   "terms": [
+    "mirabegron"
+   ]
+  },
+  {
    "id": "mirtazapine",
    "name": "Mirtazapine",
    "class": "Noradrenergic and specific serotonergic antidepressant",
@@ -63054,7 +67212,8 @@
     "psh",
     "rabies",
     "tetanus",
-    "thoracolumbar-fracture"
+    "thoracolumbar-fracture",
+    "urinary-retention"
    ],
    "pd": [
     "Full agonist at mu-opioid receptors in the brain and spinal cord: analgesia, sedation, respiratory depression, miosis, reduced gut motility.",
@@ -63362,7 +67521,10 @@
    "name": "Mycophenolate mofetil",
    "class": "Inosine monophosphate dehydrogenase inhibitor (immunosuppressant)",
    "topics": [
-    "mg-management"
+    "cns-vasculitis",
+    "mg-management",
+    "systemic-vasculitis-neuro",
+    "vasculitis-headache"
    ],
    "pd": [
     "Prodrug of mycophenolic acid, which inhibits inosine monophosphate dehydrogenase and so blocks the de novo purine synthesis on which T and B lymphocytes depend.",
@@ -64170,7 +68332,8 @@
     "ich-management",
     "pres-rcvs",
     "sah-management",
-    "stroke-early-care"
+    "stroke-early-care",
+    "thunderclap-headache"
    ],
    "pd": [
     "Arterial vasodilator through L-type calcium-channel blockade; titratable infusion for acute blood pressure control."
@@ -64422,6 +68585,7 @@
     "inr-anaes",
     "pres-rcvs",
     "sah-management",
+    "thunderclap-headache",
     "unruptured-aneurysm"
    ],
    "pd": [
@@ -64608,6 +68772,7 @@
    "name": "Nitrofurantoin",
    "class": "Urinary antibacterial",
    "topics": [
+    "catheter-infection",
     "neurogenic-bladder-bowel"
    ],
    "pd": [
@@ -64813,6 +68978,7 @@
     "anaphylaxis",
     "bp-targets",
     "brain-death",
+    "itb-emergency",
     "moyamoya",
     "post-arrest",
     "pulmonary-embolism",
@@ -65706,7 +69872,8 @@
    "class": "Botulinum neurotoxin type A (acetylcholine release inhibitor)",
    "topics": [
     "headache-prevention",
-    "neurogenic-bladder-bowel"
+    "neurogenic-bladder-bowel",
+    "neurogenic-bladder-medicines"
    ],
    "pd": [
     "Binds to motor and autonomic nerve terminals and cleaves SNAP-25, blocking acetylcholine release and producing partial chemical denervation of the injected muscle.",
@@ -65881,6 +70048,7 @@
    "class": "Serotonin 5-HT3 receptor antagonist (antiemetic)",
    "topics": [
     "acute-vertigo",
+    "implanted-stimulator",
     "mild-head-injury",
     "pd-nbm",
     "ponv-craniotomy"
@@ -66358,7 +70526,9 @@
    "class": "Antimuscarinic (bladder)",
    "topics": [
     "myelomeningocele",
-    "neurogenic-bladder-bowel"
+    "neurogenic-bladder-bowel",
+    "neurogenic-bladder-medicines",
+    "urinary-retention"
    ],
    "pd": [
     "It blocks M3 muscarinic receptors on the bladder muscle and also relaxes it directly. The bladder then fills to a larger volume at lower pressure."
@@ -67181,6 +71351,7 @@
     "cspine-clearance",
     "febrile-seizure",
     "fever-neuro",
+    "headache-red-flags",
     "ich-management",
     "low-pressure-headache",
     "mild-head-injury",
@@ -67188,7 +71359,8 @@
     "myelomeningocele",
     "pain-neurosurgery",
     "sciatica",
-    "thoracolumbar-fracture"
+    "thoracolumbar-fracture",
+    "thunderclap-headache"
    ],
    "pd": [
     "Central analgesic and antipyretic action; the exact mechanism is not fully established (central COX inhibition and descending serotonergic pathways are proposed).",
@@ -68818,6 +72990,7 @@
    "name": "Piperacillin-tazobactam",
    "class": "Anti-pseudomonal penicillin with beta-lactamase inhibitor",
    "topics": [
+    "catheter-infection",
     "sepsis-neuro"
    ],
    "pd": [
@@ -70017,16 +74190,22 @@
     "asm-rash",
     "bells-palsy",
     "cidp",
+    "cns-vasculitis",
     "epilepsy-asm",
     "giant-cell-arteritis",
     "headache-prevention",
+    "headache-red-flags",
     "hypercalcaemia",
+    "infectious-vasculitis",
     "mg-management",
     "ms-nmosd-relapse",
     "neurocysticercosis",
+    "pachymeningitis",
     "steroid-cover",
+    "systemic-vasculitis-neuro",
     "tb-meningitis",
-    "transverse-myelitis"
+    "transverse-myelitis",
+    "vasculitis-headache"
    ],
    "pd": [
     "Glucocorticoid receptor agonist: alters gene transcription, suppressing cytokines, prostaglandins, T-cell activation and antibody production.",
@@ -70258,7 +74437,9 @@
    "class": "Gabapentinoid (alpha-2-delta calcium-channel ligand)",
    "topics": [
     "cervical-myelopathy",
-    "neuropathic-spasticity"
+    "neuropathic-spasticity",
+    "scs-selection",
+    "systemic-vasculitis-neuro"
    ],
    "pd": [
     "Binds the alpha-2-delta subunit of voltage-gated calcium channels in the central nervous system, reducing release of excitatory neurotransmitters from hyperexcited neurones.",
@@ -70527,7 +74708,9 @@
    "id": "primidone",
    "name": "Primidone",
    "class": "Barbiturate antiseizure medicine",
-   "topics": [],
+   "topics": [
+    "dbs-selection"
+   ],
    "pd": [
     "Acts itself and through its two active metabolites, phenobarbital (GABA-A potentiation) and phenylethylmalonamide.",
     "Also a first-line drug for essential tremor, at doses much lower than for epilepsy."
@@ -70897,7 +75080,9 @@
     "fever-neuro",
     "icp-tiers",
     "icu-sedation",
+    "implanted-stimulator",
     "inr-anaes",
+    "itb-emergency",
     "malignant-hyperthermia",
     "neuromonitoring-anaes",
     "nutrition-neuro",
@@ -71155,6 +75340,7 @@
    "name": "Propranolol",
    "class": "Non-selective beta-adrenoceptor blocker",
    "topics": [
+    "dbs-selection",
     "headache-prevention",
     "periodic-paralysis",
     "psh"
@@ -72943,6 +77129,8 @@
    "name": "Rifampicin",
    "class": "Rifamycin antituberculosis drug (RNA polymerase inhibitor)",
    "topics": [
+    "infectious-vasculitis",
+    "pachymeningitis",
     "spinal-infection",
     "tb-meningitis"
    ],
@@ -73664,9 +77852,13 @@
    "class": "Anti-CD20 monoclonal antibody (B-cell depleting)",
    "topics": [
     "cidp",
+    "cns-vasculitis",
     "encephalitis",
     "mg-management",
-    "transverse-myelitis"
+    "pachymeningitis",
+    "systemic-vasculitis-neuro",
+    "transverse-myelitis",
+    "vasculitis-headache"
    ],
    "pd": [
     "Chimeric monoclonal antibody against CD20 on B lymphocytes; it depletes circulating B cells by antibody- and complement-mediated killing.",
@@ -76553,7 +80745,8 @@
    "name": "Solifenacin",
    "class": "Antimuscarinic (bladder, M3-selective)",
    "topics": [
-    "neurogenic-bladder-bowel"
+    "neurogenic-bladder-bowel",
+    "neurogenic-bladder-medicines"
    ],
    "pd": [
     "It blocks M3 receptors on bladder muscle, so the bladder contracts less while it fills."
@@ -77673,7 +81866,9 @@
    "name": "Tamsulosin",
    "class": "Alpha-1A blocker (prostate and bladder neck)",
    "topics": [
-    "neurogenic-bladder-bowel"
+    "neurogenic-bladder-bowel",
+    "neurogenic-bladder-medicines",
+    "urinary-retention"
    ],
    "pd": [
     "It blocks alpha-1A receptors in the smooth muscle of the prostate and bladder neck, which lets urine flow."
@@ -79644,7 +83839,9 @@
    "class": "Interleukin-6 receptor antibody",
    "topics": [
     "status-refractory",
-    "giant-cell-arteritis"
+    "giant-cell-arteritis",
+    "systemic-vasculitis-neuro",
+    "vasculitis-headache"
    ],
    "pd": [
     "It blocks both the soluble and membrane forms of the interleukin-6 receptor, which damps inflammation."
@@ -79915,6 +84112,86 @@
    "family": "neuropathic",
    "terms": [
     "tolperisone"
+   ]
+  },
+  {
+   "id": "tolterodine",
+   "name": "Tolterodine",
+   "class": "Antimuscarinic (bladder)",
+   "topics": [
+    "neurogenic-bladder-medicines",
+    "neurogenic-bladder-bowel"
+   ],
+   "pd": [
+    "It blocks muscarinic receptors on the bladder muscle, so it contracts less during filling."
+   ],
+   "pk": [
+    [
+     "Half-life",
+     "2 to 4 h; about 10 h in poor CYP2D6 metabolisers"
+    ],
+    [
+     "Metabolism",
+     "Liver, by CYP2D6, to an active form, and CYP3A4"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Urology",
+     "items": [
+      {
+       "text": "Overactive bladder",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Neurogenic detrusor overactivity",
+       "note": "off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Overactive bladder; neurogenic overactivity (off-label)",
+     "2 mg twice a day; Or 4 mg extended-release once a day; Reduce to 1 mg twice a day or 2 mg extended-release if not tolerated"
+    ]
+   ],
+   "contra": [
+    "Do not give it in urine retention, unless the bladder is emptied by catheter.",
+    "Do not give it in gastric retention or uncontrolled narrow-angle glaucoma."
+   ],
+   "interactions": [
+    "Ketoconazole, clarithromycin and other strong CYP3A4 blockers: halve the dose.",
+    "Other antimuscarinics, such as amitriptyline and trihexyphenidyl, add to dry mouth, constipation and confusion.",
+    "It opposes donepezil and rivastigmine."
+   ],
+   "adverse": [
+    "Dry mouth, constipation and blurred vision are common.",
+    "Urine retention can occur.",
+    "Confusion can occur, above all in older people.",
+    "Angioedema is rare."
+   ],
+   "monitor": [
+    "Check residual urine at 2 to 4 weeks, and bowels and memory at each visit."
+   ],
+   "special": [
+    "Measure the urine left after voiding before and after starting.",
+    "In spinal injury at T6 or above, a full bladder can cause dysreflexia.",
+    "It can prolong the QT interval slightly."
+   ],
+   "refs": [
+    "r14_tolterodine",
+    "p9_eauneuro"
+   ],
+   "alerts": [],
+   "family": "bladder",
+   "terms": [
+    "tolterodine"
    ]
   },
   {
@@ -80201,7 +84478,8 @@
    "class": "Weak opioid agonist with serotonin and noradrenaline reuptake inhibition",
    "topics": [
     "opioid-reversal",
-    "pain-neurosurgery"
+    "pain-neurosurgery",
+    "scs-selection"
    ],
    "pd": [
     "Racemic tramadol inhibits serotonin and noradrenaline reuptake; its CYP2D6 metabolite O-desmethyltramadol (M1) is the main mu-opioid agonist.",
@@ -80756,6 +85034,7 @@
    "name": "Trihexyphenidyl (benzhexol)",
    "class": "Centrally acting antimuscarinic",
    "topics": [
+    "dbs-selection",
     "pd-treatment",
     "status-dystonicus"
    ],
@@ -80842,6 +85121,90 @@
    "terms": [
     "trihexyphenidyl",
     "benzhexol"
+   ]
+  },
+  {
+   "id": "trospium",
+   "name": "Trospium",
+   "class": "Antimuscarinic (bladder, does not enter the brain easily)",
+   "topics": [
+    "neurogenic-bladder-medicines",
+    "neurogenic-bladder-bowel"
+   ],
+   "pd": [
+    "It blocks muscarinic receptors on the bladder muscle."
+   ],
+   "pk": [
+    [
+     "Bioavailability",
+     "Under 10%; less with food"
+    ],
+    [
+     "Half-life",
+     "About 20 h"
+    ],
+    [
+     "Excretion",
+     "Mostly unchanged in urine"
+    ]
+   ],
+   "indications": [
+    {
+     "area": "Urology",
+     "items": [
+      {
+       "text": "Overactive bladder",
+       "note": null
+      }
+     ]
+    },
+    {
+     "area": "Neurology and neurosurgery",
+     "items": [
+      {
+       "text": "Neurogenic detrusor overactivity",
+       "note": "off-label"
+      }
+     ]
+    }
+   ],
+   "dosing": [
+    [
+     "Overactive bladder; neurogenic overactivity (off-label in some countries)",
+     "20 mg twice a day; 75 years and older: 20 mg once a day if not tolerated"
+    ]
+   ],
+   "contra": [
+    "Do not give it in urine retention, unless the bladder is emptied by catheter.",
+    "Do not give it in gastric retention or uncontrolled narrow-angle glaucoma."
+   ],
+   "interactions": [
+    "Metformin may lower its level.",
+    "Other medicines that leave by the kidney tubules may compete with it.",
+    "Other antimuscarinics, such as amitriptyline and trihexyphenidyl, add to dry mouth, constipation and confusion.",
+    "It opposes donepezil and rivastigmine."
+   ],
+   "adverse": [
+    "Dry mouth, constipation and blurred vision are common.",
+    "Urine retention can occur.",
+    "Confusion can occur, above all in older people.",
+    "Angioedema is rare."
+   ],
+   "monitor": [
+    "Check residual urine at 2 to 4 weeks, and bowels and memory at each visit."
+   ],
+   "special": [
+    "Measure the urine left after voiding before and after starting.",
+    "In spinal injury at T6 or above, a full bladder can cause dysreflexia."
+   ],
+   "refs": [
+    "r14_trospium",
+    "p9_eauneuro"
+   ],
+   "alerts": [],
+   "family": "bladder",
+   "terms": [
+    "trospium"
    ]
   },
   {
@@ -81029,10 +85392,12 @@
     "brain-abscess",
     "evd-shunt",
     "fever-neuro",
+    "infectious-vasculitis",
     "meningitis",
     "open-skull-fracture",
     "sepsis-neuro",
     "spinal-infection",
+    "stimulator-problems",
     "vancomycin-levels"
    ],
    "pd": [
@@ -81589,7 +85954,8 @@
     "headache-prevention",
     "inr-anaes",
     "moyamoya",
-    "sah-management"
+    "sah-management",
+    "thunderclap-headache"
    ],
    "pd": [
     "Blocks L-type calcium channels in heart and vascular smooth muscle, slowing AV conduction and heart rate and dilating arteries.",
@@ -82138,7 +86504,9 @@
    "id": "voriconazole",
    "name": "Voriconazole",
    "class": "Triazole antifungal",
-   "topics": [],
+   "topics": [
+    "infectious-vasculitis"
+   ],
    "pd": [
     "Inhibits fungal CYP51 (lanosterol 14-alpha-demethylase), blocking ergosterol synthesis. Active against Aspergillus, Candida (including some fluconazole-resistant species), Scedosporium and Fusarium; not Mucorales.",
     "Good CNS penetration makes it the first choice for cerebral aspergillosis."
@@ -82302,12 +86670,15 @@
     "reversal",
     "cervical-dissection",
     "cvt",
+    "dbs-selection",
     "hit",
     "lp-antithrombotic",
     "mild-head-injury",
     "periop-antithrombotic",
     "pulmonary-embolism",
-    "stroke-secondary"
+    "scs-selection",
+    "stroke-secondary",
+    "systemic-vasculitis-neuro"
    ],
    "pd": [
     "Inhibits vitamin K epoxide reductase (VKORC1), so the liver makes inactive forms of factors II, VII, IX and X and of proteins C and S.",

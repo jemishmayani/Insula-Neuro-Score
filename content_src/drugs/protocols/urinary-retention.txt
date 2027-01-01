@@ -1,0 +1,47 @@
+title: Urine retention in a neurology or neurosurgery patient
+group: Perioperative neurosurgery
+summary: Is it cauda equina, medicine, pain or prostate? How to drain safely and when to take the catheter out.
+keywords: urinary retention, retention of urine, cannot pass urine, post void residual, pvr, bladder scan, twoc, trial without catheter, post obstructive diuresis, catheter after surgery
+drugs: tamsulosin, alfuzosin, bethanechol, oxybutynin, amitriptyline, morphine, lidocaine, bisacodyl, macrogol
+---
+Pain with a tense bladder is easy to see. In nerve disease the bladder can be full with no pain at all. Scan it.
+
+# First question: is it the cord or the cauda equina?
+Ask about saddle numbness, both legs, new bowel trouble, loss of the feeling of filling, and back pain. Test the saddle area, anal tone, ankle jerks and leg power. If anything fits, get an MRI of the spine now.
+
+Table: Common causes
+| Group | Examples |
+| Nerve | Cauda equina syndrome, cord injury or myelitis, Guillain-Barré syndrome, sacral herpes, multiple system atrophy, first days after a stroke |
+| Medicine | Opioids, antimuscarinics, tricyclics, antihistamines, antipsychotics, spinal or epidural anaesthesia |
+| Outlet | Enlarged prostate, stricture, clot, pelvic mass, full rectum |
+| Situation | Pain, bed rest, sedation, privacy |
+
+# How much is too much?
+Table: Bladder scan
+| Volume | Act |
+| After voiding under 100 mL | Normal for most adults |
+| 100 to 200 mL | Repeat, and treat the bowels and pain |
+| Over 200 mL after voiding | Abnormal. Look for the cause |
+| Over 400 to 500 mL and cannot void | Catheterise |
+
+# Drain it
+1. Catheter of 12 to 16 Fr, with lidocaine gel. Record the volume in the first 15 minutes: it is a test result.
+2. Let it empty fully. Clamping in steps does not prevent bleeding or low pressure.
+3. After long retention with raised creatinine, watch for a flood of urine: over 200 mL an hour for 2 hours, or over 3 litres a day. Replace about half of it, and check sodium and potassium twice a day.
+4. Cannot pass it: do not force. Call urology for a suprapubic catheter.
+5. In an injury at T6 or above, watch the blood pressure while you do it.
+
+# After spinal or cranial surgery
+- Take the catheter out as early as the patient can sit, best within 24 to 48 hours.
+- Scan 4 to 6 hours later, and sooner if there is discomfort.
+- Over 400 mL: one in-out catheter, and scan again. Two failures: leave it in for some days, or start intermittent catheterisation.
+- New retention after lumbar surgery with leg or saddle change is a haematoma until an MRI shows otherwise.
+
+# Help it to come out
+- Stop or reduce medicines that cause it. Treat constipation and pain.
+- Men with a large prostate: tamsulosin or alfuzosin for at least 2 to 3 days before the trial. Watch standing pressure.
+- Bethanechol is not advised. It rarely works. [p9_eauneuro]
+- If the nerve is the cause, teach clean intermittent catheterisation early. [p9_panicker]
+
+! Painless retention of over 500 mL with leg or saddle signs is cauda equina syndrome until proven otherwise.
+verify: Volumes for action differ between hospitals. These are common values.

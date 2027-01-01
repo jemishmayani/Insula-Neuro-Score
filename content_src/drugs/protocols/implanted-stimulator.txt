@@ -1,0 +1,55 @@
+title: Patient with an implanted stimulator: surgery, MRI and anaesthesia
+group: Perioperative neurosurgery
+summary: What to ask, what to switch off, what must never be used, and the check before the patient leaves.
+keywords: dbs, deep brain stimulator, scs, spinal cord stimulator, vns, vagus nerve stimulator, rns, neurostimulator, mri safety, diathermy, cautery, pacemaker, anaesthesia with stimulator
+drugs: levodopa-carbidopa, apomorphine, ondansetron, domperidone, levetiracetam, metoclopramide, haloperidol, propofol
+---
+The stimulator itself rarely causes harm. Heat in the wires does, and so does a treatment that was switched off and forgotten.
+
+# Ask before anything else
+1. Which device, which maker and model? Look at the patient's card. An X-ray shows the generator if the card is lost.
+2. What does it treat, and what happens when it is off?
+3. Where are the generator and the wires? The chest for deep brain and vagus nerve stimulators, the buttock, flank or abdomen for spinal cord stimulators, the skull for responsive stimulators.
+4. When was it last checked? Battery level and lead impedance.
+5. Does the patient have the remote or magnet here?
+
+Call the implanting team early. They know the safe settings.
+
+# Never
+- Short-wave, microwave or ultrasound diathermy from physiotherapy or any clinic, anywhere on the body, even if the device is off. Heat at the electrode has destroyed brain tissue. [p9_nutt]
+- MRI without reading the maker's conditions for that exact model.
+
+# Which treatments are safe?
+Table: Hospital equipment [p9_apsf]
+| Treatment | What to do |
+| Cautery | Bipolar. If monopolar cannot be avoided: lowest power, short bursts, and a pad placed so that the current does not cross the device |
+| MRI | Only if the whole system is MRI-conditional and the impedance is normal. Use the MRI mode, and restore the settings after |
+| CT, X-ray, ultrasound imaging | Safe. Keep the probe moving over the generator |
+| Defibrillation | Never delay it. Pads as far from the device as possible. Check the device after |
+| Nerve stimulator for a block | Avoid for the arm with a deep brain or cranial nerve device. Use ultrasound guidance |
+| Spinal or epidural | With a spinal cord stimulator, see the X-ray first and go in below the lead |
+| Motor evoked potentials | Debated. Agree with the implanting team |
+| Radiotherapy | Keep the generator out of the beam |
+| Shock-wave lithotripsy | Do not aim near the generator |
+
+# Before an anaesthetic
+Table: By device [p9_apsf,p9_vns]
+| Device | Plan |
+| Deep brain | Switch off after induction if cautery is used, and not before, because tremor or rigidity returns. Give Parkinson's medicines on time |
+| Spinal cord | Switch off on the morning of surgery. Expect more pain |
+| Vagus nerve | Usually safer off for general or spinal anaesthesia. Expect vocal cord movement, aspiration and sleep apnoea |
+| Responsive | Switch off stimulation. Keep antiseizure medicines going |
+Note: A passing magnet makes a vagus nerve stimulator fire. Held in place, it stops most models only while it stays there. Confirm "off" on the programmer.
+
+- With a heart pacemaker as well, both devices need a check.
+- Avoid metoclopramide and haloperidol in Parkinson's disease. Use ondansetron.
+- The ECG and EEG can show regular spikes from the stimulator.
+
+# Before the patient wakes, and before leaving
+1. Switch the device on again. In Parkinson's disease do it before the tube comes out.
+2. Check the settings against the record from before.
+3. Look at the skin over the generator and the pad for burns.
+4. Write in the notes: on or off, who checked, and when.
+
+! A patient with Parkinson's disease who is rigid, hot or does not wake after surgery may simply have the stimulator switched off.
+verify: MRI rules differ by maker, model and lead, and change with new devices. Read the current manual each time.

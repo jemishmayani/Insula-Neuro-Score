@@ -1,0 +1,70 @@
+{
+ "summary": "Trospium carries a charge, so little of it enters the brain. It is a good choice when memory matters, and it has few interactions because the liver enzymes do not handle it. It must be taken on an empty stomach.",
+ "adult": [
+  {
+   "for": "Overactive bladder; neurogenic overactivity (off-label in some countries)",
+   "routes": [
+    {
+     "route": "Oral, on an empty stomach",
+     "lines": [
+      "20 mg twice a day",
+      "75 years and older: 20 mg once a day if not tolerated"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "The dose in children is not established.",
+ "renal": [
+  "CrCl under 30 mL/min: 20 mg once a day at bedtime."
+ ],
+ "hepatic": [
+  "Use it with care in moderate or severe disease."
+ ],
+ "pregnancy": [
+  "Use it only when clearly needed."
+ ],
+ "lactation": [
+  "It is not known whether it passes into human milk."
+ ],
+ "moa": "It blocks muscarinic receptors on the bladder muscle.",
+ "adverse": {
+  "common": [
+   "Dry mouth, constipation and blurred vision are common."
+  ],
+  "serious": [
+   "Urine retention can occur.",
+   "Confusion can occur, above all in older people.",
+   "Angioedema is rare."
+  ]
+ },
+ "interactions": [
+  "Metformin may lower its level.",
+  "Other medicines that leave by the kidney tubules may compete with it.",
+  "Other antimuscarinics, such as amitriptyline and trihexyphenidyl, add to dry mouth, constipation and confusion.",
+  "It opposes donepezil and rivastigmine."
+ ],
+ "contra": [
+  "Do not give it in urine retention, unless the bladder is emptied by catheter.",
+  "Do not give it in gastric retention or uncontrolled narrow-angle glaucoma."
+ ],
+ "cautions": [
+  "Measure the urine left after voiding before and after starting.",
+  "In spinal injury at T6 or above, a full bladder can cause dysreflexia."
+ ],
+ "admin": [
+  "Give it with water at least 1 hour before a meal."
+ ],
+ "monitor": [
+  "Check residual urine at 2 to 4 weeks, and bowels and memory at each visit."
+ ],
+ "refs": [
+  "r14_trospium",
+  "p9_eauneuro"
+ ],
+ "paeds": [],
+ "boxed": [],
+ "check": [
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ]
+}

@@ -1,0 +1,250 @@
+=== nb-physiology
+title: How the bladder works
+area: Bladder and nerves
+summary: Storing and emptying, the three nerves, the receptors, and the normal numbers.
+keywords: bladder physiology, micturition, detrusor, pontine micturition centre, barrington, onuf, pelvic nerve, pudendal, hypogastric, guarding reflex, compliance, voiding reflex
+library: nb-levels, nb-urodynamics, nb-assessment
+protocols: neurogenic-bladder-medicines, urinary-retention
+exam: nl-neurogenic-bladder
+specs: ns nl an
+---
+For more than 99% of the day the bladder stores. It empties only when the brain allows it. Both states are held by reflexes, and the brainstem switches between them. [nb_fowler]
+
+{figure:bladder-nerves}
+
+# The parts
+- Detrusor: the smooth muscle of the wall.
+- Bladder neck, or inner sphincter: smooth muscle. In men it also closes during ejaculation.
+- Outer sphincter: striated muscle, under the will.
+
+# The three nerves
+Table: What each does [nb_fowler]
+| Nerve | Root | Type | Job |
+| Hypogastric | T10 to L2 | Sympathetic | Relaxes the wall (beta-3), closes the neck (alpha-1) |
+| Pelvic | S2 to S4 | Parasympathetic | Contracts the wall (muscarinic M3) |
+| Pudendal | S2 to S4, Onuf's nucleus | Somatic | Closes the outer sphincter (nicotinic) |
+
+The feeling of filling runs mainly in the pelvic nerve, in thin myelinated A-delta fibres. C fibres are silent in health. They carry pain and cold, and wake up after a cord injury.
+
+# Storing
+1. The wall stretches with almost no rise in pressure. This is compliance.
+2. Sympathetic nerves keep the wall loose and the neck shut.
+3. The outer sphincter tightens as the bladder fills. This is the guarding reflex.
+4. The frontal lobe holds the pontine centre back.
+
+# Emptying
+1. The midbrain (periaqueductal grey) tells the brain that the bladder is full.
+2. The frontal lobe decides that time and place are right, and lets go.
+3. The pontine micturition centre fires. First the outer sphincter goes silent.
+4. A second or so later the detrusor contracts and the neck opens.
+5. The contraction holds until the bladder is empty.
+
+So the pons gives timing: sphincter off, bladder on. Cut the cord below the pons, and that timing is lost.
+
+# Normal numbers in an adult
+Table: Typical values [nb_ics,ns_greenberg]
+| Measure | Normal |
+| First feeling of filling | 150 to 250 mL |
+| Strong wish to go | 350 to 450 mL |
+| Capacity | 400 to 600 mL |
+| Pressure rise during filling | Under 10 to 15 cmH2O |
+| Detrusor pressure on voiding | About 20 to 40 cmH2O in women, 30 to 60 in men |
+| Peak flow | Over 15 mL/s in men, over 20 in women |
+| Left after voiding | Under 50 mL; up to 100 mL in older people |
+| Times a day | Up to 7, and once at night |
+Note: Capacity in a child is about (age in years + 1) x 30 mL, up to adult size.
+
+# The baby and the injured cord
+In a baby the bladder empties by reflex when full. Control by the brain comes at about 3 to 5 years. After a cord injury a new reflex appears within weeks to months, carried by C fibres through the sacral cord. It is strong, badly timed, and does not ask the brain.
+
+# Where medicines act
+Table: Receptor and medicine
+| Receptor | Effect of the medicine | Example |
+| M3, M2 in the wall | Blocked: wall relaxes | Oxybutynin, solifenacin, trospium |
+| Beta-3 in the wall | Stimulated: wall relaxes | Mirabegron |
+| Alpha-1 at the neck | Blocked: neck opens | Tamsulosin, alfuzosin |
+| Release of acetylcholine | Blocked for months | Botulinum toxin |
+| Spinal GABA-B | Stimulated: outer sphincter softens | Baclofen |
+| V2 in the kidney | Stimulated: less urine | Desmopressin |
+
+verify: Normal values differ with age, sex and method. Use the range of your own laboratory.
+
+=== nb-levels
+title: Neurogenic bladder by the level of the lesion
+area: Bladder and nerves
+summary: Above the pons, between pons and sacral cord, or at the sacral cord and roots: three patterns from one rule.
+keywords: neurogenic bladder types, upper motor neurone bladder, lower motor neurone bladder, detrusor sphincter dyssynergia, spastic bladder, flaccid bladder, autonomous bladder, spinal shock
+library: nb-physiology, nb-urodynamics, nb-diseases, cmp-conus-cauda
+protocols: neurogenic-bladder-bowel, neurogenic-bladder-medicines, sci-acute
+exam: nl-neurogenic-bladder
+specs: ns nl
+---
+One rule gives the whole table. Above the pons, timing is kept and control is lost. Between the pons and the sacral cord, both are lost. At the sacral cord or roots, the reflex itself is lost. [p9_panicker,nb_fowler]
+
+Table: Three levels [p9_panicker,nb_ics]
+| | Above the pons | Pons to sacral cord | Sacral cord, cauda equina, nerves |
+| Bladder wall | Overactive | Overactive | Underactive or silent |
+| Outer sphincter | Opens in time | Tightens at the wrong time (dyssynergia) | Weak, or fixed |
+| Feeling | Kept | Reduced or lost | Reduced or lost |
+| Complaint | Urgency, leaking, night visits | Urgency, leaking, and cannot empty | Retention, dribbling, straining |
+| Left after voiding | Small | Large | Large |
+| Danger to the kidneys | Low | High | Low to moderate; high if the wall becomes stiff |
+| Bulbocavernosus reflex | Present | Present | Lost |
+| Examples | Stroke, dementia, Parkinson's disease, hydrocephalus, frontal tumour | Cord injury, multiple sclerosis, myelitis, cervical myelopathy | Disc prolapse, spina bifida, pelvic surgery, diabetes |
+
+# Two traps
+- Spinal shock. For days to weeks after a cord injury, and at times up to 3 months, every bladder is floppy. The pattern shows only later.
+- Mixed lesions. Conus injury, spina bifida and multiple sclerosis often give a mixture. Test the pressure, and do not guess from the scan.
+
+# Above T6
+A full bladder sends a storm of sympathetic reflexes: very high pressure, headache, sweating above the lesion and a slow pulse. This is autonomic dysreflexia, and it can kill. Empty the bladder first.
+
+# Old words, and what they meant
+Table: Names in older books
+| Old name | Meaning |
+| Uninhibited bladder | Lesion above the pons |
+| Reflex, automatic or spastic bladder | Lesion of the cord above the sacral part |
+| Autonomous or flaccid bladder | Lesion of the sacral cord or roots |
+| Motor paralytic bladder | Only the motor side is lost |
+| Sensory paralytic bladder | Only the feeling is lost, as in diabetes or tabes |
+
+=== nb-diseases
+title: The bladder in each neurological disease
+area: Bladder and nerves
+summary: What to expect in stroke, Parkinson's disease, multiple system atrophy, multiple sclerosis, hydrocephalus and others.
+keywords: bladder in multiple sclerosis, msa bladder, parkinson bladder, stroke incontinence, nph incontinence, diabetic cystopathy, gbs bladder, spina bifida bladder, tuberculous myelopathy bladder, fowler syndrome, elsberg
+library: nb-levels, nb-assessment
+protocols: pd-treatment, nph, neurogenic-bladder-bowel, myelomeningocele, transverse-myelitis, gbs-acute
+exam: nl-neurogenic-bladder
+specs: ns nl
+---
+Table: Brain [p9_panicker]
+| Disease | Usual pattern | Remember |
+| Stroke | Retention in the first days, then urgency | Leaking at one week predicts a worse recovery |
+| Parkinson's disease | Urgency and night visits, years after the tremor | Little is left after voiding |
+| Multiple system atrophy | Early and severe; urgency and then retention | Over 100 mL left, open bladder neck, erectile failure first. Avoid prostate surgery |
+| Normal pressure hydrocephalus | Urgency, then leaking without concern | Comes after the gait |
+| Dementia | Urgency, and later cannot find or use the toilet | Antimuscarinics worsen memory |
+| Frontal tumour | Urgency, or leaking without shame | Can be the first sign |
+
+Table: Cord and roots [p9_panicker,ns_greenberg]
+| Disease | Usual pattern | Remember |
+| Cord injury | Floppy, then overactive with dyssynergia | Kidney watch for life |
+| Multiple sclerosis | Urgency in most; about half do not empty | The bladder follows the legs. Kidneys are seldom harmed |
+| Transverse myelitis | Retention at first | May stay when the legs recover |
+| Cervical myelopathy | Late urgency | Early loss suggests another cause |
+| Tuberculosis of the spine | Retention with weak legs | A sign for early decompression |
+| Spina bifida | Mixed, stiff wall | Most dangerous for the kidneys. Start catheterisation in infancy |
+| Cauda equina syndrome | Painless retention | Loss of feeling comes before retention |
+| Tethered cord | New leaking in a growing child | Repeat pressure studies |
+
+Table: Nerves and others
+| Disease | Usual pattern | Remember |
+| Diabetes | Slow loss of feeling, very large bladder | Void by the clock |
+| Guillain-Barré syndrome | Retention in about a quarter | Early and severe trouble suggests a cord lesion |
+| Sacral herpes | Sudden retention with sore skin | Recovers in weeks. Give aciclovir |
+| Myasthenia gravis | Normal | Look for another cause |
+| Motor neurone disease | Mostly normal | Onuf's nucleus is spared |
+| Young woman with sudden retention, normal MRI | Sphincter that does not relax (Fowler's syndrome) | Sacral neuromodulation can help |
+| Pelvic surgery | Retention after rectal or uterine surgery | Often improves in 6 months |
+
+! Early and severe bladder failure in "Parkinson's disease" should make you think of multiple system atrophy.
+verify: Proportions come from reviews and vary between studies.
+
+=== nb-assessment
+title: Assessing a neurogenic bladder
+area: Bladder and nerves
+summary: Questions, a three-day diary, the saddle examination, the residual volume, and who needs more.
+keywords: bladder history, bladder diary, frequency volume chart, post void residual, bulbocavernosus reflex, anal wink, saddle, continence assessment, risk stratification
+library: nb-levels, nb-urodynamics, nb-diseases, pt-catheter
+protocols: urinary-retention, catheter-infection, neurogenic-bladder-medicines
+exam: nl-neurogenic-bladder
+specs: ns nl
+---
+Patients seldom speak of it. Ask everyone with a cord, root, movement or memory disorder.
+
+# Five questions
+1. Do you feel when it is full?
+2. Can you hold it? How long?
+3. Can you start when you want, and does it flow well?
+4. Does it feel empty after?
+5. Do you leak: on the way, on coughing, or without knowing?
+
+Then ask about bowels, erection, infections, blood in the urine, medicines, hand use, and who helps at home.
+
+# Diary
+Three days: time and volume of each void, drinks, leaks. Small volumes often mean overactivity. Large volumes, seldom, mean loss of feeling. More than a third of the day's urine at night is a fluid problem, and not a bladder one.
+
+# Examination
+Table: The sacral segments
+| Test | Root | How |
+| Saddle feeling | S3 to S5 | Pinprick and light touch, both sides |
+| Anal tone and squeeze | S2 to S4 | Gloved finger: rest, then "squeeze" |
+| Bulbocavernosus reflex | S2 to S4 | Squeeze the glans or clitoris, or tug the catheter: the anus tightens |
+| Anal wink | S2 to S4 | Stroke the skin beside the anus |
+| Ankle jerk | S1 | Lost in root lesions |
+
+Look also at the back (hair, dimple, scar), the feet (high arch), the abdomen, the prostate, and blood pressure standing.
+
+# Tests for everyone
+- Urine strip, and culture if it fits.
+- Residual volume by scan, straight after voiding, on two occasions.
+- Creatinine. In muscle loss it looks better than it is; cystatin C helps.
+
+# Who needs pressure studies and a kidney scan?
+Table: Risk [nb_auaeval]
+| Lower risk | Needs full tests |
+| Lesion above the pons, such as stroke or Parkinson's disease | Cord injury, spina bifida, myelitis, advanced multiple sclerosis |
+| Empties well, no infections | Large residual, repeated infection, stones |
+| Normal kidneys | Raised creatinine or dilated kidneys |
+
+After a cord injury wait until spinal shock has passed, usually about 3 months. Then repeat the kidney scan every year, or every 6 months at high risk. Repeat pressure studies when anything changes.
+
+! New bladder trouble with back pain or leg signs is not a clinic problem. It needs an MRI today.
+
+=== nb-urodynamics
+title: Reading a urodynamic study
+area: Bladder and nerves
+summary: What is measured, five patterns, and the one number that protects the kidneys.
+keywords: urodynamics, cystometry, detrusor leak point pressure, compliance, emg sphincter, videourodynamics, dyssynergia, vesicoureteric reflux, pressure flow
+library: nb-physiology, nb-levels, nb-assessment
+protocols: neurogenic-bladder-medicines, sci-acute
+exam: nl-neurogenic-bladder
+specs: ns nl
+---
+A thin catheter fills the bladder and measures pressure. A second one in the rectum measures the abdomen. Detrusor pressure is bladder minus abdomen. Patches record the outer sphincter. With X-ray contrast it is called video-urodynamics. [nb_ics]
+
+{figure:bladder-pressure}
+
+# Read it in order
+1. Filling: first feeling, capacity, any contractions, and the slope of the pressure.
+2. Leak: at what volume and pressure?
+3. Voiding: is there a contraction? Does the sphincter go quiet?
+4. Flow, and what is left.
+5. X-ray: shape of the bladder, an open neck, urine going back to the kidneys.
+
+# Words
+Table: Terms [nb_ics]
+| Term | Meaning |
+| Detrusor overactivity | Contractions during filling that the patient cannot stop |
+| Dyssynergia | The outer sphincter tightens while the bladder contracts |
+| Compliance | Change in volume divided by change in pressure. Under 20 mL for each cmH2O is low; some use 10 to 12 in nerve disease |
+| Detrusor leak point pressure | Lowest pressure at which urine leaks with no contraction or strain |
+| Underactivity | Weak or short contraction |
+
+# The number 40
+In children with spina bifida, a leak point pressure over 40 cmH2O went with damage to the upper tract; below it, damage was rare. [nb_mcguire] The rule is used for all neurogenic bladders: keep the pressure under 40 during storage. Time spent at high pressure also matters, and not only the peak.
+
+# What to do with the result
+Table: Finding and next step
+| Finding | Next step |
+| Overactive, low pressure, empties | Medicine |
+| Overactive, high pressure, dyssynergia | Medicine or botulinum toxin, with intermittent catheterisation |
+| Stiff wall, pressure over 40 | Medicine, catheterise more often, toxin; if it fails, enlarge the bladder |
+| No contraction | Intermittent catheterisation |
+| Urine going back to the kidneys | Lower the pressure first |
+
+# Before the test
+Exclude infection. In a lesion at T6 or above measure blood pressure during filling, and stop and drain if it jumps.
+
+verify: The cut-off of 40 comes from one small study of children. It is a warning line and not a guarantee of safety below it.

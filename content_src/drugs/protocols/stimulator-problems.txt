@@ -1,0 +1,55 @@
+title: Problems with an implanted stimulator
+group: Perioperative neurosurgery
+summary: Infection, broken wire, flat battery, and sudden loss of effect.
+keywords: dbs infection, hardware infection, lead fracture, impedance, battery depletion, ipg, scs infection, lead migration, dbs withdrawal, akinetic crisis, exposed hardware
+drugs: levodopa-carbidopa, apomorphine, amantadine, vancomycin, flucloxacillin, cefazolin, meropenem, clonidine, midazolam, levetiracetam
+---
+# Sort it in five minutes
+Table: What do you see?
+| Problem | First step |
+| Fever, red or open skin over the device | Treat as infection today |
+| Sudden return of all symptoms | Is it on? Is the battery flat? |
+| Effect lost on one side, or shocks | Wire fault. Impedance and X-rays |
+| New weakness or severe back pain after a spinal lead | Haematoma or abscess. Scan today |
+| Confusion, seizure or deficit after a brain lead | CT at once |
+
+# Infection
+Most are Staphylococcus aureus in the first 3 months, at the generator.
+
+1. Blood cultures, CRP, and an image of the pocket. Do not put a needle into the pocket in the clinic.
+2. CT or MRI of the head, if allowed, when there is fever with a brain lead, or headache or deficit.
+3. Start an antibiotic that covers Staphylococcus, with vancomycin where MRSA is common. Take samples first if the patient is stable.
+4. Surgery:
+
+Table: How much must come out?
+| Site | Usual plan |
+| Redness of the skin only, device not exposed | Antibiotics, and review in 48 hours |
+| Generator pocket | Remove the generator and the extension wire. Brain leads may stay if the head is clean |
+| Wire visible at any point | That part is infected. Remove it |
+| Scalp, skull or brain; meningitis | Remove everything |
+| Spinal lead with abscess | Remove everything, and drain |
+
+5. New device after about 3 months, when the infection has gone.
+
+# Sudden loss of deep brain stimulation
+In most people only the old symptoms return. In 210 patients a severe withdrawal syndrome was uncommon. [p9_dbsrate] But with advanced Parkinson's disease and many years of subthalamic stimulation it can kill: rigidity, fever, sweating, confusion and raised creatine kinase, like neuroleptic malignant syndrome. [p9_dbswd]
+
+1. Check the device with the programmer. Was it switched off by a magnet, a shop gate or an operation?
+2. Battery flat, or generator removed: give levodopa by mouth or tube at once. The dose often has to go well above the usual one, and the response can be poor.
+3. Add apomorphine or amantadine with a neurologist.
+4. Fluids, cooling, creatine kinase, kidney function, and intensive care if there is fever or trouble breathing.
+5. Replace the generator as an emergency, within a day or two. Medicines alone may not be enough.
+
+With dystonia, sudden loss can cause a dystonic storm. See that page.
+
+# Wire or battery
+- High impedance: broken or loose wire. Low impedance: short circuit.
+- X-rays of the skull, neck, chest or spine along the whole path. Compare with the first films.
+- Spinal leads move most in the first weeks. Change the programme first, then reposition.
+- Plan a battery change when the programmer warns, and not when it is empty. A rechargeable device that stays flat for weeks may fail for good.
+
+# After a new spinal lead
+Severe back pain, or new leg weakness or numbness, is an epidural haematoma until proven otherwise. Scan at once (CT if MRI is not allowed) and decompress within hours.
+
+! Ask for the stimulator's state before you call it progression of Parkinson's disease.
+verify: How much hardware to keep in an infection is decided case by case, and centres differ. The levodopa dose after loss of stimulation must be set by a neurologist.

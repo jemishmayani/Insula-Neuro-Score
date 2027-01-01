@@ -1,0 +1,46 @@
+title: Urine infection with a catheter or neurogenic bladder
+group: Infection
+summary: When bacteria matter, how to take the sample, how long to treat, and how to prevent the next one.
+keywords: cauti, catheter infection, urinary tract infection, asymptomatic bacteriuria, blocked catheter, neurogenic bladder uti, proteus, bladder stone, intermittent catheter infection
+drugs: nitrofurantoin, fosfomycin, co-trimoxazole, ceftriaxone, piperacillin-tazobactam, meropenem, amikacin, ciprofloxacin
+---
+After about a month every catheter carries bacteria. A positive culture alone is not an infection, and treating it only breeds resistance. [p9_idsacath]
+
+# Is it an infection?
+Table: Signs that count
+| With normal feeling | With a cord lesion |
+| Fever, loin pain, pain over the bladder | Fever, more spasm, new leaking |
+| Burning, after the catheter is out | Dysreflexia, unease, sweating |
+| Confusion with fever or other signs | Blood in the urine |
+Note: Cloudy or smelly urine and white cells on the strip do not prove infection.
+
+# What to do
+1. If the catheter has been in for over 2 weeks, change it, and take the sample from the new one. [p9_idsacath]
+2. Blood cultures if there is fever.
+3. Scan the kidneys if there is fever, loin pain, sepsis, or a stone is possible.
+4. Start an antibiotic by local resistance, and narrow it at 48 to 72 hours.
+
+Table: How long? [p9_idsacath]
+| State | Days |
+| Quick improvement | 7 |
+| Slow improvement | 10 to 14 |
+| Woman under 65, mild, catheter removed | 3 |
+Note: Nitrofurantoin and oral fosfomycin treat only the bladder. Do not use them when there is fever or loin pain.
+
+# When to treat bacteria with no signs
+Only in pregnancy, and before a urology procedure that will make the lining bleed. Not before a routine catheter change, and not as a routine before spinal surgery.
+
+# Blocked catheter
+Kink, constipation, clot, or crystals from Proteus. Do not force fluid in. Change it. If it blocks again and again, look for a bladder stone. In a lesion at T6 or above, a blocked catheter is an emergency.
+
+# Prevent
+- The best way is no catheter. Ask each day whether it is still needed.
+- Intermittent catheterisation causes fewer infections than a catheter left in. Single-use or coated catheters if infections repeat.
+- Empty often enough: volumes under 400 to 500 mL.
+- Closed system, bag below the bladder, hands washed.
+- Change a long-term catheter every 4 to 12 weeks by need.
+- No long-term antibiotic as a routine. It may be tried for some months in frequent severe infection, with a urologist.
+- Repeated infection: check residual urine, technique, stones and bladder pressure.
+
+! Fever, rigors and a neurogenic bladder: think of an obstructed infected kidney. Scan today, because it needs drainage and not only antibiotics.
+verify: Choose the antibiotic from your hospital's antibiogram. Resistance to quinolones and cephalosporins is common in India.

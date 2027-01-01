@@ -231,3 +231,113 @@ The scan shows a lump in the brain. There are many kinds. Some grow slowly and c
 - ખેંચ, સખત માથાનો દુખાવો, વારંવાર ઊલટી, વધુ ઊંઘ કે નવી નબળાઈ આવે તો તરત આવો.
 
 verify: The Hindi, Marathi and Gujarati text needs a check by a clinician who speaks the language.
+
+=== pt-implants
+title: Can a chip make me walk again?
+area: Leaflets
+summary: Honest answers about brain and spine implants after paralysis.
+keywords: patient education, brain chip, paralysis, spinal cord injury, implant, leaflet, hindi, marathi, gujarati, लकवा, चिप, અપંગ, ચિપ
+library: nt-brain-spine, nt-candidates
+protocols: neurogenic-bladder-bowel
+specs: ns nl
+---
+For a patient with a cord injury, or the family, who has seen it in the news. Ask first what they hope to do. [nt_lorach,nt_moritz]
+
+# English | Brain and spine implants
+Doctors are testing devices that send small electric signals to the spinal cord, or that read signals from the brain. A few people with paralysis have stood, taken steps or moved a hand with them. This is still research. It is not a cure, and it is not ready for everyone.
+
+- The device does not repair the spinal cord. It works together with months of hard exercise.
+- People who walked mostly needed a frame, crutches or a helper.
+- There are risks: infection, bleeding, a wire that moves, and another operation.
+- Do not pay anyone who promises that you will walk. A real trial does not charge you for the test treatment, and it has a registration number.
+- Keep your body ready: care for skin, bladder, bowel and joints every day.
+- Ask your doctor what can help you now, such as treatment for stiffness, hand surgery or a better wheelchair.
+
+# हिन्दी | दिमाग़ और रीढ़ के इम्प्लांट
+डॉक्टर ऐसे उपकरणों की जाँच कर रहे हैं जो रीढ़ की नस को हल्के बिजली के संकेत देते हैं, या दिमाग़ के संकेत पढ़ते हैं। इनकी मदद से लकवे वाले कुछ लोग खड़े हुए हैं, कुछ कदम चले हैं या हाथ हिला पाए हैं। यह अभी शोध है। यह पक्का इलाज नहीं है और अभी सबके लिए तैयार नहीं है।
+
+- यह उपकरण रीढ़ की नस को ठीक नहीं करता। इसके साथ महीनों तक कड़ी कसरत करनी पड़ती है।
+- जो लोग चले, उन्हें ज़्यादातर वॉकर, बैसाखी या किसी की मदद की ज़रूरत पड़ी।
+- इसमें ख़तरे हैं: संक्रमण, खून बहना, तार का खिसकना और दोबारा ऑपरेशन।
+- जो चलाने का वादा करके पैसे माँगे, उसे पैसे न दें। असली शोध में जाँचे जा रहे इलाज के पैसे नहीं लिए जाते और उसका पंजीकरण नंबर होता है।
+- शरीर को तैयार रखें: त्वचा, पेशाब, शौच और जोड़ों की रोज़ देखभाल करें।
+- डॉक्टर से पूछें कि अभी क्या मदद मिल सकती है, जैसे अकड़न का इलाज, हाथ का ऑपरेशन या बेहतर व्हीलचेयर।
+
+# मराठी | मेंदू आणि मणक्याचे इम्प्लांट
+डॉक्टर अशा उपकरणांची चाचणी करत आहेत जी मज्जारज्जूला सौम्य विद्युत संकेत देतात किंवा मेंदूचे संकेत वाचतात. त्यांच्या मदतीने पक्षाघात झालेले काही लोक उभे राहिले, काही पावले चालले किंवा हात हलवू शकले. हे अजून संशोधन आहे. हा खात्रीचा इलाज नाही आणि तो अजून सर्वांसाठी तयार नाही.
+
+- हे उपकरण मज्जारज्जू दुरुस्त करत नाही. त्यासोबत अनेक महिने कठोर व्यायाम करावा लागतो.
+- जे चालले त्यांना बहुतेक वेळा वॉकर, कुबड्या किंवा कोणाची तरी मदत लागली.
+- यात धोके आहेत: जंतुसंसर्ग, रक्तस्राव, तार सरकणे आणि पुन्हा ऑपरेशन.
+- चालवण्याचे वचन देऊन पैसे मागणाऱ्याला पैसे देऊ नका. खऱ्या संशोधनात चाचणीच्या उपचाराचे पैसे घेत नाहीत आणि त्याला नोंदणी क्रमांक असतो.
+- शरीर तयार ठेवा: त्वचा, लघवी, शौच आणि सांध्यांची रोज काळजी घ्या.
+- आत्ता काय मदत होऊ शकते ते डॉक्टरांना विचारा, जसे ताठरपणावर उपचार, हाताचे ऑपरेशन किंवा चांगली व्हीलचेअर.
+
+# ગુજરાતી | મગજ અને કરોડરજ્જુના ઇમ્પ્લાન્ટ
+ડૉક્ટરો એવાં સાધનોની તપાસ કરી રહ્યા છે જે કરોડરજ્જુને હળવા વીજ સંકેત આપે છે, અથવા મગજના સંકેત વાંચે છે. તેની મદદથી લકવાવાળા થોડા લોકો ઊભા રહ્યા છે, થોડાં પગલાં ચાલ્યા છે અથવા હાથ હલાવી શક્યા છે. આ હજી સંશોધન છે. આ પાકો ઇલાજ નથી અને હજી બધા માટે તૈયાર નથી.
+
+- આ સાધન કરોડરજ્જુને સાજી કરતું નથી. તેની સાથે મહિનાઓ સુધી સખત કસરત કરવી પડે છે.
+- જે લોકો ચાલ્યા, તેમને મોટે ભાગે વૉકર, ઘોડી કે કોઈની મદદની જરૂર પડી.
+- તેમાં જોખમ છે: ચેપ, લોહી વહેવું, તાર ખસી જવો અને ફરી ઓપરેશન.
+- ચાલતા કરી દેવાનું વચન આપીને પૈસા માગે તેને પૈસા ન આપો. સાચા સંશોધનમાં તપાસ હેઠળની સારવારના પૈસા લેવાતા નથી અને તેનો નોંધણી નંબર હોય છે.
+- શરીરને તૈયાર રાખો: ચામડી, પેશાબ, ઝાડો અને સાંધાની રોજ સંભાળ રાખો.
+- હમણાં શું મદદ મળી શકે તે ડૉક્ટરને પૂછો, જેમ કે જડતાની સારવાર, હાથનું ઓપરેશન કે વધુ સારી વ્હીલચેર.
+
+verify: The Hindi, Marathi and Gujarati text needs a check by a clinician who speaks the language.
+
+=== pt-catheter
+title: Emptying the bladder with a catheter yourself
+area: Leaflets
+summary: Clean intermittent self-catheterisation at home, step by step.
+keywords: patient education, self catheterisation, cisc, catheter at home, bladder care, leaflet, hindi, marathi, gujarati, पेशाब, कैथेटर, लघवी, પેશાબ, કેથેટર
+library: nb-assessment
+protocols: neurogenic-bladder-bowel, catheter-infection
+specs: ns nl
+---
+Teach it in person first. Give this sheet for home. Write the times and the catheter size for the patient. [p9_panicker]
+
+# English | Emptying the bladder with a catheter
+Your bladder does not empty by itself. A thin tube passed a few times a day empties it. This protects your kidneys and keeps you dry.
+
+- Wash your hands and the area with soap and water.
+- Put gel on the catheter. Pass it gently until urine flows. Then go in 2 to 3 cm more.
+- Let all the urine come out. Take the tube out slowly.
+- Do it every 4 to 6 hours, and before sleep. The amount should stay under 500 mL each time.
+- Never push hard. If it does not go in, rest, breathe and try again.
+- Come to hospital for fever, shivering, much blood, no urine, or a tube that will not pass.
+- If your injury is in the neck or upper back and you get a pounding headache and sweating, sit up and empty the bladder at once. If it does not settle, come to hospital.
+
+# हिन्दी | कैथेटर से ख़ुद पेशाब निकालना
+आपका मूत्राशय अपने आप ख़ाली नहीं होता। दिन में कुछ बार पतली नली डालकर उसे ख़ाली किया जाता है। इससे गुर्दे सुरक्षित रहते हैं और कपड़े सूखे रहते हैं।
+
+- हाथ और पेशाब की जगह साबुन और पानी से धोएँ।
+- नली पर जेल लगाएँ। धीरे से डालें जब तक पेशाब आने लगे। फिर 2 से 3 सेंटीमीटर और अंदर करें।
+- सारा पेशाब निकलने दें। नली धीरे से बाहर निकालें।
+- हर 4 से 6 घंटे में और सोने से पहले करें। एक बार में पेशाब 500 मिलीलीटर से कम रहना चाहिए।
+- कभी ज़ोर न लगाएँ। नली न जाए तो रुकें, साँस लें और फिर कोशिश करें।
+- बुख़ार, कँपकँपी, ज़्यादा खून, पेशाब न आना या नली न जाना: तुरंत अस्पताल आएँ।
+- अगर चोट गर्दन या पीठ के ऊपरी हिस्से में है और तेज़ सिरदर्द के साथ पसीना आए, तो बैठ जाएँ और तुरंत मूत्राशय ख़ाली करें। ठीक न हो तो अस्पताल आएँ।
+
+# मराठी | कॅथेटरने स्वतः लघवी काढणे
+तुमचे मूत्राशय आपोआप रिकामे होत नाही. दिवसातून काही वेळा पातळ नळी घालून ते रिकामे केले जाते. यामुळे मूत्रपिंड सुरक्षित राहतात आणि कपडे कोरडे राहतात.
+
+- हात आणि लघवीची जागा साबण आणि पाण्याने धुवा.
+- नळीला जेल लावा. लघवी येईपर्यंत हळूवार आत घाला. मग आणखी 2 ते 3 सेंटीमीटर आत घाला.
+- सर्व लघवी बाहेर येऊ द्या. नळी हळूच बाहेर काढा.
+- दर 4 ते 6 तासांनी आणि झोपण्यापूर्वी करा. एका वेळी लघवी 500 मिलिलिटरपेक्षा कमी असावी.
+- कधीही जोर लावू नका. नळी गेली नाही तर थांबा, श्वास घ्या आणि पुन्हा प्रयत्न करा.
+- ताप, थंडी वाजणे, जास्त रक्त, लघवी न येणे किंवा नळी न जाणे: लगेच रुग्णालयात या.
+- दुखापत मानेत किंवा पाठीच्या वरच्या भागात असेल आणि तीव्र डोकेदुखीसह घाम आला, तर बसा आणि लगेच मूत्राशय रिकामे करा. बरे न वाटल्यास रुग्णालयात या.
+
+# ગુજરાતી | કેથેટરથી જાતે પેશાબ કાઢવો
+તમારું મૂત્રાશય પોતાની મેળે ખાલી થતું નથી. દિવસમાં થોડી વાર પાતળી નળી નાખીને તેને ખાલી કરાય છે. તેનાથી કિડની સુરક્ષિત રહે છે અને કપડાં સૂકાં રહે છે.
+
+- હાથ અને પેશાબની જગ્યા સાબુ અને પાણીથી ધોઓ.
+- નળી પર જેલ લગાવો. પેશાબ આવે ત્યાં સુધી ધીમેથી અંદર નાખો. પછી બીજા 2 થી 3 સેન્ટિમીટર અંદર કરો.
+- બધો પેશાબ નીકળવા દો. નળી ધીમેથી બહાર કાઢો.
+- દર 4 થી 6 કલાકે અને સૂતા પહેલાં કરો. એક વખતે પેશાબ 500 મિલીલીટરથી ઓછો રહેવો જોઈએ.
+- કદી જોર ન કરો. નળી ન જાય તો થોભો, શ્વાસ લો અને ફરી પ્રયત્ન કરો.
+- તાવ, ધ્રુજારી, વધુ લોહી, પેશાબ ન આવવો કે નળી ન જવી: તરત હોસ્પિટલ આવો.
+- ઈજા ગરદન કે પીઠના ઉપરના ભાગમાં હોય અને સખત માથાના દુખાવા સાથે પરસેવો થાય, તો બેસી જાઓ અને તરત મૂત્રાશય ખાલી કરો. સારું ન થાય તો હોસ્પિટલ આવો.
+
+verify: The Hindi, Marathi and Gujarati text needs a check by a clinician who speaks the language.

@@ -23,8 +23,9 @@ CLASSES = [
     ("antiemetics", "Antiemetics and vertigo medicines", ["ondansetron", "granisetron", "palonosetron", "aprepitant", "metoclopramide", "domperidone", "prochlorperazine", "droperidol", "betahistine"]),
     ("acid", "Acid suppressants", ["pantoprazole", "esomeprazole", "famotidine"]),
     ("laxatives", "Laxatives", ["lactulose", "macrogol", "bisacodyl"]),
-    ("bladder", "Bladder medicines (antimuscarinics)", ["oxybutynin", "solifenacin"]),
-    ("alphablock", "Bladder medicines (alpha blockers)", ["tamsulosin"]),
+    ("bladder", "Bladder medicines (antimuscarinics)", ["oxybutynin", "solifenacin", "tolterodine", "trospium", "darifenacin"]),
+    ("alphablock", "Bladder medicines (alpha blockers)", ["tamsulosin", "alfuzosin"]),
+    ("bladderother", "Bladder medicines (beta-3 agonist, cholinergic)", ["mirabegron", "bethanechol"]),
     ("neuroprotectants", "Neuroprotectants", ["citicoline"]),
     ("bone", "Bone and calcium medicines", ["zoledronic-acid", "pamidronate", "denosumab", "calcitonin", "calcium-oral", "cholecalciferol", "calcitriol"]),
 ]

@@ -1,0 +1,83 @@
+{
+ "summary": "Mirabegron relaxes the bladder wall so that it holds more. It does not cause dry mouth, constipation or confusion, so it suits older people and those with Parkinson's disease or poor memory. It can raise blood pressure.",
+ "adult": [
+  {
+   "for": "Overactive bladder; neurogenic overactivity (off-label in adults)",
+   "routes": [
+    {
+     "route": "Oral, extended-release",
+     "lines": [
+      "25 mg once a day",
+      "After 4 to 8 weeks, 50 mg once a day if needed"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds": [
+  {
+   "for": "Neurogenic detrusor overactivity, 3 years and older, 35 kg or more",
+   "routes": [
+    {
+     "route": "Oral, extended-release, with food",
+     "lines": [
+      "25 mg once a day",
+      "After 4 to 8 weeks, 50 mg once a day if needed"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "Under 35 kg an oral suspension is used, by weight. Read its label.",
+ "renal": [
+  "eGFR 15 to 29: no more than 25 mg a day.",
+  "End-stage disease: not advised."
+ ],
+ "hepatic": [
+  "Moderate disease: no more than 25 mg a day.",
+  "Severe disease: not advised."
+ ],
+ "pregnancy": [
+  "There are few data."
+ ],
+ "lactation": [
+  "It is not known whether it passes into milk."
+ ],
+ "moa": "It stimulates beta-3 receptors on the bladder muscle. This raises cyclic AMP and relaxes the wall during filling.",
+ "adverse": {
+  "common": [
+   "Raised blood pressure, headache, a cold and urine infection may occur."
+  ],
+  "serious": [
+   "Very high blood pressure can occur.",
+   "Urine retention can occur, more with an antimuscarinic.",
+   "Angioedema is rare."
+  ]
+ },
+ "interactions": [
+  "It raises metoprolol, flecainide, desipramine and other CYP2D6 medicines.",
+  "Start digoxin at the lowest dose and check its level."
+ ],
+ "contra": [
+  "Do not give it with severe uncontrolled high blood pressure."
+ ],
+ "cautions": [
+  "It is not advised in severe high blood pressure, including uncontrolled dysreflexia."
+ ],
+ "admin": [
+  "Swallow it whole. Do not crush it or give it by tube."
+ ],
+ "monitor": [
+  "Blood pressure before and regularly after.",
+  "Residual urine, above all with an antimuscarinic."
+ ],
+ "refs": [
+  "r14_mirabegron",
+  "p9_eauneuro"
+ ],
+ "check": [
+  "Use in adults with neurogenic bladder is off-label",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "boxed": []
+}

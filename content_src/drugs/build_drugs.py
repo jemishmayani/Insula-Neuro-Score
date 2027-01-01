@@ -12,7 +12,7 @@ import strengths as ST
 import importlib
 # Further monograph batches (v0.27+): each module has SOURCES, DRUGS, IND, ALERTS, TERMS and FAMILIES
 # (family id, title or None to join an existing family, [drug ids]).
-BATCHES = [importlib.import_module(m) for m in ("more_antimicrobials", "more_steroids_asm", "more_opd", "more_analgesics", "more_opioids", "more_anaesthesia", "more_nmb", "more_electrolytes", "more_neuroendo", "more_vasoactive", "more_migraine", "more_pain", "more_icu", "more_neuro_misc", "more_r3_neurology", "more_r3_neuroinfect", "more_r3_anaes", "more_r3_critical", "more_r4_viva", "more_r5_gaps", "more_r6_named", "more_r7_specialist", "more_r8_classes", "more_r9_india", "more_r10_fluids", "more_r11_spectrum", "more_r12_common", "more_r13_batch") if os.path.exists(os.path.join(HERE, m + ".py"))]
+BATCHES = [importlib.import_module(m) for m in ("more_antimicrobials", "more_steroids_asm", "more_opd", "more_analgesics", "more_opioids", "more_anaesthesia", "more_nmb", "more_electrolytes", "more_neuroendo", "more_vasoactive", "more_migraine", "more_pain", "more_icu", "more_neuro_misc", "more_r3_neurology", "more_r3_neuroinfect", "more_r3_anaes", "more_r3_critical", "more_r4_viva", "more_r5_gaps", "more_r6_named", "more_r7_specialist", "more_r8_classes", "more_r9_india", "more_r10_fluids", "more_r11_spectrum", "more_r12_common", "more_r13_batch", "more_r14_bladder") if os.path.exists(os.path.join(HERE, m + ".py"))]
 
 
 # Full drug pages (v0.30): detail/d01.py ... each has SOURCES and DETAIL {drug id: page}. Every drug must have one.

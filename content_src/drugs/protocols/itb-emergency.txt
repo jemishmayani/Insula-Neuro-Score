@@ -1,0 +1,51 @@
+title: Baclofen pump emergency: withdrawal and overdose
+group: Neurocritical care
+summary: Rigid, hot and itching means too little. Floppy and sleepy means too much. What to do in the first hour.
+keywords: baclofen pump, intrathecal baclofen, itb, baclofen withdrawal, baclofen overdose, pump failure, pump refill, pump alarm, spasticity crisis
+drugs: baclofen, diazepam, midazolam, propofol, cyproheptadine, dantrolene, atropine, noradrenaline, lorazepam
+---
+The pump gives micrograms into the spinal fluid. Oral baclofen barely reaches it. So the two treatments cannot replace each other.
+
+Table: Which one is it? [p9_watve,opd_baclofen_it]
+| | Withdrawal | Overdose |
+| Muscles | Spasm and rigidity, worse than before the pump | Floppy |
+| Mind | Agitated, hallucinating | Sleepy, then coma |
+| Skin | Itching with no rash | Normal |
+| Temperature | High | Normal or low |
+| Pulse and pressure | Fast, and swinging | Slow and low |
+| Breathing | Fast | Weak |
+| Seizures | Yes | Yes |
+| Usual time | Near the refill date, or after a fall or surgery | Within hours of a refill, bolus or new setting |
+
+# Withdrawal
+Causes: missed refill, kinked, broken or slipped catheter, flat battery, wrong setting, or a pump removed for infection. It can go on to muscle breakdown, clotting failure, organ failure and death. [p9_watve]
+
+1. Call the pump team now. The real treatment is baclofen back into the spinal fluid.
+2. Monitored bed or intensive care. Oxygen, fluids, cooling. Creatine kinase, potassium, kidney function, clotting.
+3. Bridge, and do not wait for the cause:
+- Baclofen by mouth or tube, for example 20 mg every 6 to 8 hours. It is not enough by itself. [p9_watve,p9_itbproc]
+- A benzodiazepine: diazepam 5 to 10 mg IV, repeated, or a midazolam infusion.
+- Cyproheptadine 4 to 8 mg by mouth every 6 to 8 hours can help itching, fever and spasm. [p9_ross]
+- Propofol with a secured airway if rigidity threatens breathing. Dantrolene for severe rigidity with fever.
+4. Find the fault: ask the pump (programmer), volume left against volume expected, X-ray of the abdomen and spine for the catheter, then a dye study.
+5. Refill, reprogram or repair. If that takes hours, a specialist can give intrathecal baclofen by lumbar puncture or through a temporary catheter.
+
+Look for other causes at the same time: sepsis, autonomic dysreflexia, neuroleptic malignant syndrome, serotonin syndrome, and meningitis from the pump.
+
+# Overdose
+Most follow a refill, a bolus or a setting error. In a review of 29 patients, 26 were caused by staff. [p9_watve]
+
+1. Airway and breathing first. Intubate early. Patients recover fully if they are supported.
+2. Stop the pump with the programmer. If nobody can, empty the reservoir with the correct needle and record the volume. [p9_itbproc]
+3. In severe overdose remove 30 to 40 mL of CSF, by lumbar puncture or from the catheter port, if it is safe. [p9_itbproc] Do it early. Know where the catheter lies before you put in a needle.
+4. Atropine for a slow pulse, fluids and a vasopressor for low pressure, a benzodiazepine for seizures.
+5. There is no antidote. Physostigmine is not recommended. [p9_watve] Flumazenil does not work.
+6. Restart within 48 hours at a lower rate, or withdrawal follows. [p9_watve]
+
+# MRI, lumbar puncture and surgery
+- The magnet stops many pumps and they start again after. Check the pump on the programmer after every MRI.
+- A lumbar puncture can cut the catheter. Look at the X-ray and go in away from it.
+- Never use the catheter port without removing its contents first. Flushing it gives a bolus.
+
+! Itching, rising tone and fever in a patient with a pump is withdrawal until the pump has been checked.
+verify: No trial has set the doses for withdrawal. The oral baclofen, diazepam and cyproheptadine doses here are common adult starting doses. Reduce baclofen in kidney failure.

@@ -2,7 +2,7 @@ title: Bladder and bowel care after spinal cord injury
 group: Spine
 summary: From the indwelling catheter to self-catheterisation, a daily bowel routine, and how to protect the kidneys.
 keywords: neurogenic bladder, neurogenic bowel, intermittent catheterisation, cisc, retention, post void residual, cauda equina bladder, constipation, bowel programme, uti
-drugs: oxybutynin, solifenacin, onabotulinumtoxina, tamsulosin, bisacodyl, macrogol, lactulose, nitrofurantoin, lidocaine
+drugs: oxybutynin, solifenacin, trospium, tolterodine, mirabegron, onabotulinumtoxina, tamsulosin, bisacodyl, macrogol, lactulose, nitrofurantoin, lidocaine
 ---
 Kidney failure used to be the main cause of death after spinal injury. Good bladder care changed that.
 

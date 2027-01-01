@@ -1,0 +1,48 @@
+title: Systemic vasculitis, Behçet disease and lupus in neurology
+group: Neurology & stroke
+summary: Foot drop, strokes, thick dura and brainstem disease from a general illness: patterns and first treatment.
+keywords: mononeuritis multiplex, vasculitic neuropathy, anca, granulomatosis with polyangiitis, egpa, polyarteritis nodosa, neuro-behcet, behçet, neuropsychiatric lupus, takayasu, antiphospholipid, sjogren
+drugs: methylprednisolone, prednisolone, cyclophosphamide, rituximab, azathioprine, mycophenolate-mofetil, methotrexate, warfarin, aspirin, tocilizumab, co-trimoxazole, amitriptyline, pregabalin, ivig
+---
+# Painful foot drop, then the other hand
+One nerve after another over days to weeks, with burning pain: this is mononeuritis multiplex. Vasculitis is the cause to find today.
+
+1. Nerve conduction: loss of axons, patchy, and different on the two sides.
+2. ESR, CRP, eosinophils, creatinine, urine, ANCA, ANA, rheumatoid factor, cryoglobulins, hepatitis B and C, HIV, glucose.
+3. In India think of leprosy: thick nerves and numb skin patches. Steroids alone are wrong there.
+4. Biopsy of a nerve with muscle, chosen by the nerve tests.
+5. Start steroids as soon as the samples are safe. Lost axons do not come back quickly.
+
+If only nerves are affected, it is non-systemic vasculitic neuropathy. Steroids are first, with cyclophosphamide, azathioprine or methotrexate if it moves fast. [p10_pnsvasc]
+
+# Patterns
+Table: Disease and nervous system
+| Disease | Nerves | Brain and dura | Elsewhere |
+| Granulomatosis with polyangiitis | Common | Thick dura, cranial nerves, pituitary | Nose, lung, kidney; PR3-ANCA |
+| Eosinophilic granulomatosis | In over half | Rare stroke | Asthma, eosinophils; MPO-ANCA |
+| Microscopic polyangiitis | Common | Bleed or infarct | Kidney, lung; MPO-ANCA |
+| Polyarteritis nodosa | In over half | Stroke late | Gut, skin, kidney arteries; hepatitis B |
+| Takayasu arteritis | No | Stroke, fainting, visual loss | Weak pulses |
+| Sjögren syndrome | Loss of feeling, trigeminal numbness | Myelitis | Dry eyes and mouth |
+| Cryoglobulinaemia | Common, painful | Rare | Purpura, hepatitis C |
+
+# ANCA vasculitis: first treatment
+With nerve, brain, kidney or lung disease: steroids with rituximab (375 mg/m2 a week for 4 weeks) or cyclophosphamide. Then rituximab or azathioprine for 2 years or more. [p10_eularanca]
+
+# Behçet disease
+- Brain type, about 4 in 5: swelling of brainstem, thalamus and basal ganglia in a young adult, with headache, weakness, double vision and slurred speech.
+- Vein type, about 1 in 5: thrombosis of the sinuses with raised pressure.
+- CSF has cells, often neutrophils at first. Look for ulcers in the mouth and genitals, scars, and the eyes.
+- Brain type: methylprednisolone 1 g a day for 3 to 7 days, slow prednisolone taper, and azathioprine. Severe or relapsing: an anti-TNF antibody. Avoid ciclosporin, which can bring on brain disease. [p10_eularbehcet]
+- Vein type: steroids, with an anticoagulant for a short time after looking for aneurysms in the lungs. [p10_eularbehcet]
+
+# Lupus
+- Headache alone is not proof of active lupus. Treat it as the type it looks like.
+- Strokes are mostly from clotting: test for antiphospholipid antibodies. If they are positive, use warfarin and not a direct oral anticoagulant.
+- Confusion, seizures or myelitis: exclude infection, PRES and medicines first. Then methylprednisolone with cyclophosphamide.
+
+# Before strong treatment
+Tuberculosis, hepatitis B, HIV and Strongyloides, vaccines, pregnancy test, and co-trimoxazole to prevent Pneumocystis.
+
+! Foot drop with fever, weight loss or blood in the urine needs admission and not a splint and a clinic date.
+verify: Doses are usual adult starting points. The plan belongs to a rheumatologist, a nephrologist and a neurologist together.

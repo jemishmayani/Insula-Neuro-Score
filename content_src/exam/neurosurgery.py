@@ -8,6 +8,16 @@ SPECIALTY = {"id": "neurosurgery", "name": "Neurosurgery",
              "blurb": "Trauma, vascular, tumours, spine, CSF, paediatric, functional, peripheral nerve, surgical anatomy and infection, as asked in MCh, DNB and FRCS (SN) vivas."}
 
 SOURCES = {
+    "nt_lorach": "Lorach H, Galvez A, Spagnolo V, et al. Walking naturally after spinal cord injury using a brain-spine interface. Nature. 2023;618(7963):126-133.",
+    "nt_rowald": "Rowald A, Komi S, Demesmaeker R, et al. Activity-dependent spinal cord neuromodulation rapidly restores trunk and leg motor functions after complete paralysis. Nat Med. 2022;28(2):260-271.",
+    "nt_wagner": "Wagner FB, Mignardot JB, Le Goff-Mignardot CG, et al. Targeted neurotechnology restores walking in humans with spinal cord injury. Nature. 2018;563(7729):65-71.",
+    "nt_angeli": "Angeli CA, Boakye M, Morton RA, et al. Recovery of over-ground walking after chronic motor complete spinal cord injury. N Engl J Med. 2018;379(13):1244-1250.",
+    "nt_moritz": "Moritz C, Field-Fote EC, Tefertiller C, et al. Non-invasive spinal cord electrical stimulation for arm and hand function in chronic tetraplegia: a safety and efficacy trial. Nat Med. 2024;30(5):1276-1283.",
+    "nt_card": "Card NS, Wairagkar M, Iacobacci C, et al. An accurate and rapidly calibrating speech neuroprosthesis. N Engl J Med. 2024;391(7):609-618.",
+    "nt_willett": "Willett FR, Kunz EM, Fan C, et al. A high-performance speech neuroprosthesis. Nature. 2023;620(7976):1031-1036.",
+    "nt_switch": "Mitchell P, Lee SCM, Yoo PE, et al. Assessment of safety of a fully implanted endovascular brain-computer interface for severe paralysis in 4 patients: the SWITCH study. JAMA Neurol. 2023;80(3):270-278.",
+    "nt_neo": "China National Medical Products Administration. Approval of an implantable brain-computer interface for hand motor function, 13 March 2026 (read as news reports and a company summary, not as the approval text).",
+    "nt_status": "Status of implanted brain-computer interfaces and of spinal stimulation devices, from trade and news reports of 2026 and ClinicalTrials.gov records, read on 1 January 2027.",
     # Textbooks
     "ns_garcia2014": "Garcia HH, Gonzales I, Lescano AG, et al. Efficacy of combined antiparasitic therapy with praziquantel and albendazole for neurocysticercosis: a double-blind, randomised controlled trial. Lancet Infect Dis. 2014;14(8):687-695.",
     "ns_greenberg": "Greenberg MS, Agarwal N, editors. Greenberg's Handbook of Neurosurgery. 11th ed. New York: Thieme; 2027.",

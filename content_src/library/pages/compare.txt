@@ -271,3 +271,28 @@ Table: Blood outside the brain [ns_greenberg]
 
 - Blood in the basal cisterns after a fall or crash: did an aneurysm bleed first? Ask for a CT angiogram.
 - Blood that is the same grey as the brain is easy to miss at 1 to 3 weeks, and in severe anaemia. Look for lost grooves and shift.
+
+=== cmp-vasculitis-rcvs
+title: Vasculitis, vasoconstriction or atherosclerosis
+area: Imaging
+summary: Three causes of narrow brain arteries on an angiogram, and how the story, the CSF and time separate them.
+keywords: pacns or rcvs, beaded arteries, string of beads, cerebral vasculitis, vasospasm, intracranial atherosclerosis, comparison
+protocols: cns-vasculitis, pres-rcvs, vasculitis-headache, thunderclap-headache
+exam: nl-cns-vasculitis
+specs: ns nl
+---
+The angiogram can look the same in all three. The headache and the CSF do most of the work. [p10_singhal]
+
+Table: Side by side [p10_singhal,p10_salv]
+| | Vasculitis of the brain | Reversible vasoconstriction | Atherosclerosis |
+| Person | 40 to 60, either sex | 20 to 50, more women | Over 55, risk factors |
+| Headache | Dull, over weeks | Thunderclap, repeated | None as a rule |
+| Trigger | None | Sex, effort, medicines, after birth | None |
+| Start | Slow, step by step | Sudden | With the stroke |
+| CSF | Cells, protein raised | Normal or nearly so | Normal |
+| First MRI | Infarcts of different ages, enhancement | Normal, or bleed over the surface, or watershed infarct | Infarct in one territory |
+| Vessel wall MRI | Even ring, bright | Little or no uptake | One-sided plaque |
+| At 3 months | Still there or worse | Back to normal | Unchanged |
+| Steroids | Needed | Harmful | No use |
+
+Repeat the angiogram at 3 months when you are not sure. That is the best single test for vasoconstriction.

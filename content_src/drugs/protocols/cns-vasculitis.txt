@@ -1,0 +1,51 @@
+title: Primary angiitis of the central nervous system
+group: Headache
+summary: A rare disease with many imitators: how to prove it, how to treat it, and what to do if treatment fails.
+keywords: pacns, primary angiitis, cns vasculitis, cerebral vasculitis, isolated angiitis, brain biopsy vasculitis, calabrese criteria, amyloid beta related angiitis
+drugs: methylprednisolone, prednisolone, cyclophosphamide, mycophenolate-mofetil, azathioprine, rituximab, co-trimoxazole, aspirin, calcium-oral, cholecalciferol, levetiracetam
+---
+Inflammation of the vessels of the brain and cord, and of no other organ. It affects about 2 to 3 people in a million each year. Most people sent with this label have something else. [p10_salv]
+
+# Suspect it
+- Headache over weeks (about 60%), slow thinking (about half), and then strokes, seizures or a deficit. [p10_salv]
+- Strokes in several territories and of different ages, with no cause in the heart or neck.
+- No fever, weight loss or rash as a rule. If present, look for a systemic disease.
+
+# Prove it
+Table: What each test shows [p10_salv,p10_esopacns]
+| Test | Usual result | Limit |
+| ESR, CRP | Normal | High: think of systemic disease |
+| MRI | Abnormal in over 90%: infarcts, white matter change, enhancement, small bleeds | Not specific |
+| CSF | Cells or protein raised in 80 to 90%, mild | Over 250 cells suggests infection |
+| Angiography | Beading, narrowings | Normal in small vessel disease. Same picture in vasoconstriction |
+| Brain and meningeal biopsy | Inflammation in the vessel wall | Misses about 1 in 4 or more, because it is patchy |
+
+Old criteria ask for an unexplained deficit, a typical angiogram or biopsy, and no other disease. [p10_calab] A biopsy is the only real proof, and it often finds another disease that needs other treatment. Take dura, leptomeninges, cortex and white matter, from an enhancing spot if it is safe.
+
+# Exclude first
+Table: Imitators
+| Group | Examples |
+| Spasm | Reversible vasoconstriction, drugs |
+| Wall disease | Atherosclerosis, moyamoya, dissection, radiation |
+| Infection | Varicella zoster, tuberculosis, syphilis, HIV, fungus, endocarditis |
+| Clotting | Antiphospholipid syndrome, heart emboli |
+| Tumour | Lymphoma inside the vessels, lymphoma |
+| Others | Sarcoidosis, Susac syndrome, CADASIL, amyloid |
+
+# Vasoconstriction or vasculitis?
+A score of features separates them well: thunderclap headache 5 points, a trigger 3, woman 1, subarachnoid blood 1, and minus 2 if the carotid inside the skull is involved. Five or more points to vasoconstriction. Two or less makes it unlikely. [p10_rcvs2]
+
+# Treat
+1. Methylprednisolone 1 g IV a day for 3 to 5 days.
+2. Prednisolone 1 mg/kg a day, up to 60 to 80 mg, for about 4 weeks. Then reduce over 6 to 12 months.
+3. Add cyclophosphamide in most patients with strokes or biopsy proof: for example 0.75 g/m2 IV once a month for 6 months, adjusted to age, kidneys and white cells. [p10_esopacns]
+4. Then azathioprine or mycophenolate for 2 years or more.
+5. If it fails: rituximab.
+
+Protect the patient: co-trimoxazole against Pneumocystis, calcium and vitamin D, stomach protection, tuberculosis and hepatitis B screening, and fertility advice before cyclophosphamide. Aspirin is often added when large arteries are narrow.
+
+# Follow
+MRI at 4 to 6 weeks, then every 3 to 4 months in the first year. A new infarct on treatment means: is it active, is it an infection, or was the diagnosis wrong? About a quarter to a third relapse.
+
+! Do not start cyclophosphamide on an angiogram alone.
+verify: Evidence is from case series. The 2023 European guideline rests mostly on expert opinion, and was not read in full for this page.

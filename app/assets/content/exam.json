@@ -405,6 +405,11 @@
   }
  ],
  "sources": {
+  "p10_singhal": "Singhal AB, Topcuoglu MA, Fok JW, et al. Reversible cerebral vasoconstriction syndromes and primary angiitis of the central nervous system: clinical, imaging, and angiographic comparison. Ann Neurol. 2016;79(6):882-894.",
+  "p10_salv": "Salvarani C, Brown RD Jr, Hunder GG. Adult primary central nervous system vasculitis. Lancet. 2012;380(9843):767-777.",
+  "p10_esopacns": "Pascarella R, Antonenko K, Boulouis G, et al. European Stroke Organisation (ESO) guidelines on primary angiitis of the central nervous system (PACNS). Eur Stroke J. 2023;8(4):842-879.",
+  "p10_eularbehcet": "Hatemi G, Christensen R, Bang D, et al. 2018 update of the EULAR recommendations for the management of Behcet's syndrome. Ann Rheum Dis. 2018;77(6):808-818.",
+  "p9_panicker": "Panicker JN, Fowler CJ, Kessler TM. Lower urinary tract dysfunction in the neurological patient: clinical assessment and management. Lancet Neurol. 2015;14(7):720-732.",
   "na_emhg": "Glahn K, Girard T, Hellblom A, et al; European Malignant Hyperthermia Group. Recognising and managing a malignant hyperthermia crisis (v2024). EMHG guideline, published 4 November 2024 (emhg.org); updates Glahn KPE et al. Br J Anaesth. 2010;105(4):417-420.",
   "nc_aan23": "Greer DM, Kirschen MP, Lewis A, et al. Pediatric and adult brain death/death by neurologic criteria consensus guideline: report of the AAN Guidelines Subcommittee, AAP, CNS, and SCCM. Neurology. 2023;101(24):1112-1132.",
   "nc_chesnut93": "Chesnut RM, Marshall LF, Klauber MR, et al. The role of secondary brain injury in determining outcome from severe head injury. J Trauma. 1993;34(2):216-222.",
@@ -452,6 +457,9 @@
   "v42_ema_colistin": "European Medicines Agency. Polymyxin-based products: recommendations for safe use of colistimethate sodium in serious infections, with doses in international units. 2014.",
   "v42_hb_meta": "Liberal versus restrictive transfusion in acute brain injury: systematic review and meta-analysis of five randomised trials (2,364 patients). BMJ Open. 2025 (PMC12718594).",
   "v42_icmr_eptb": "Indian Council of Medical Research and Central TB Division. Standard Treatment Workflow: extrapulmonary tuberculosis in adults, including spinal tuberculosis.",
+  "nb_fowler": "Fowler CJ, Griffiths D, de Groat WC. The neural control of micturition. Nat Rev Neurosci. 2008;9(6):453-466.",
+  "nb_mcguire": "McGuire EJ, Woodside JR, Borden TA, Weiss RM. Prognostic value of urodynamic testing in myelodysplastic patients. J Urol. 1981;126(2):205-209.",
+  "nb_ics": "Gajewski JB, Schurch B, Hamid R, et al. An International Continence Society report on the terminology for adult neurogenic lower urinary tract dysfunction. Neurourol Urodyn. 2018;37(3):1152-1161.",
   "nl_adams": "Ropper AH, Samuels MA, Klein JP, Prasad S. Adams and Victor's Principles of Neurology. 12th ed. New York: McGraw Hill; 2023.",
   "nl_preston": "Preston DC, Shapiro BE. Electromyography and Neuromuscular Disorders: Clinical-Electrophysiologic-Ultrasound Correlations. 4th ed. Philadelphia: Elsevier; 2020.",
   "nl_liu": "Liu GT, Volpe NJ, Galetta SL. Liu, Volpe, and Galetta's Neuro-Ophthalmology: Diagnosis and Management. 3rd ed. Philadelphia: Elsevier; 2019.",
@@ -574,6 +582,12 @@
   "nl_hunt_b12": "Hunt A, Harrington D, Robinson S. Vitamin B12 deficiency. BMJ. 2014;349:g5226.",
   "nl_efns_we": "Galvin R, Brathen G, Ivashynka A, Hillbom M, Tanasescu R, Leone MA. EFNS guidelines for diagnosis, therapy and prevention of Wernicke encephalopathy. Eur J Neurol. 2010;17(12):1408-1418.",
   "nl_caine": "Caine D, Halliday GM, Kril JJ, Harper CG. Operational criteria for the classification of chronic alcoholics: identification of Wernicke's encephalopathy. J Neurol Neurosurg Psychiatry. 1997;62(1):51-60.",
+  "nt_lorach": "Lorach H, Galvez A, Spagnolo V, et al. Walking naturally after spinal cord injury using a brain-spine interface. Nature. 2023;618(7963):126-133.",
+  "nt_rowald": "Rowald A, Komi S, Demesmaeker R, et al. Activity-dependent spinal cord neuromodulation rapidly restores trunk and leg motor functions after complete paralysis. Nat Med. 2022;28(2):260-271.",
+  "nt_moritz": "Moritz C, Field-Fote EC, Tefertiller C, et al. Non-invasive spinal cord electrical stimulation for arm and hand function in chronic tetraplegia: a safety and efficacy trial. Nat Med. 2024;30(5):1276-1283.",
+  "nt_card": "Card NS, Wairagkar M, Iacobacci C, et al. An accurate and rapidly calibrating speech neuroprosthesis. N Engl J Med. 2024;391(7):609-618.",
+  "nt_neo": "China National Medical Products Administration. Approval of an implantable brain-computer interface for hand motor function, 13 March 2026 (read as news reports and a company summary, not as the approval text).",
+  "nt_status": "Status of implanted brain-computer interfaces and of spinal stimulation devices, from trade and news reports of 2026 and ClinicalTrials.gov records, read on 1 January 2027.",
   "ns_garcia2014": "Garcia HH, Gonzales I, Lescano AG, et al. Efficacy of combined antiparasitic therapy with praziquantel and albendazole for neurocysticercosis: a double-blind, randomised controlled trial. Lancet Infect Dis. 2014;14(8):687-695.",
   "ns_greenberg": "Greenberg MS, Agarwal N, editors. Greenberg's Handbook of Neurosurgery. 11th ed. New York: Thieme; 2027.",
   "ns_gcs": "Teasdale G, Jennett B. Assessment of coma and impaired consciousness. A practical scale. Lancet. 1974;2(7872):81-84.",
@@ -8266,6 +8280,440 @@
     ],
     "protocols": [
      "electrolytes"
+    ]
+   }
+  },
+  {
+   "id": "nl-neurogenic-bladder",
+   "specialty": "neurology",
+   "area": "Spinal cord",
+   "title": "Neurogenic bladder",
+   "summary": "The pathway, the three patterns, the tests and the treatment, in the order an examiner asks.",
+   "keywords": [
+    "neurogenic bladder",
+    "micturition pathway",
+    "pontine micturition centre",
+    "detrusor sphincter dyssynergia",
+    "urodynamics",
+    "msa bladder",
+    "viva"
+   ],
+   "body": [
+    {
+     "p": [
+      [
+       "Start with the pathway. Every pattern follows from it.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Describe the control of the bladder"
+    },
+    {
+     "p": [
+      [
+       "The frontal lobe and midbrain decide. The pontine micturition centre gives the timing. The cord carries the signal. Sympathetic fibres from T10 to L2 store. Parasympathetic fibres from S2 to S4 empty. The pudendal nerve, from Onuf's nucleus at S2 to S4, holds the outer sphincter.",
+       [
+        "nb_fowler"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "What are the three patterns?"
+    },
+    {
+     "t": {
+      "title": "By level",
+      "cols": [
+       "Level",
+       "Bladder",
+       "Sphincter",
+       "Residual"
+      ],
+      "rows": [
+       [
+        "Above the pons",
+        "Overactive",
+        "In time",
+        "Small"
+       ],
+       [
+        "Pons to sacral cord",
+        "Overactive",
+        "Dyssynergic",
+        "Large"
+       ],
+       [
+        "Sacral cord and below",
+        "Underactive",
+        "Weak or fixed",
+        "Large"
+       ]
+      ],
+      "src": [
+       "p9_panicker",
+       "nb_ics"
+      ]
+     }
+    },
+    {
+     "h": "What is dyssynergia, and why is it dangerous?"
+    },
+    {
+     "p": [
+      [
+       "The outer sphincter tightens while the bladder contracts. Pressure rises and passes back to the kidneys. It means a lesion between the pons and the sacral cord.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "How do you examine the sacral segments?"
+    },
+    {
+     "p": [
+      [
+       "Saddle feeling, anal tone, voluntary squeeze, bulbocavernosus reflex and anal wink. A lost bulbocavernosus reflex after the first days means a lesion of the sacral arc, or spinal shock that has not ended.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Which single bedside test would you choose?"
+    },
+    {
+     "p": [
+      [
+       "Residual volume by scan after voiding.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "What does the number 40 mean?"
+    },
+    {
+     "p": [
+      [
+       "A detrusor leak point pressure above 40 cmH2O goes with damage to the kidneys.",
+       [
+        "nb_mcguire"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "How does the bladder separate multiple system atrophy from Parkinson's disease?"
+    },
+    {
+     "p": [
+      [
+       "In multiple system atrophy it fails early, over 100 mL is left, the bladder neck is open at rest, and erectile failure often comes first. In Parkinson's disease urgency comes late and emptying is good.",
+       [
+        "p9_panicker"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Treatment in one minute"
+    },
+    {
+     "ol": [
+      [
+       [
+        "Protect the kidneys: low pressure and regular emptying.",
+        []
+       ]
+      ],
+      [
+       [
+        "Clean intermittent catheterisation if it does not empty.",
+        []
+       ]
+      ],
+      [
+       [
+        "Antimuscarinic or mirabegron for overactivity.",
+        []
+       ]
+      ],
+      [
+       [
+        "Botulinum toxin 200 units if that fails.",
+        []
+       ]
+      ],
+      [
+       [
+        "Surgery for the few who are left.",
+        []
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Which medicine would you avoid?"
+    },
+    {
+     "p": [
+      [
+       "Oxybutynin in dementia or Parkinson's disease with poor memory. Alpha blockers with low standing pressure. Any antimuscarinic with a large residual and no catheter plan.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "A patient with T4 paraplegia has a headache and sweats. What do you do?"
+    },
+    {
+     "p": [
+      [
+       "Sit the patient up, loosen clothes, and look for a blocked catheter or a full bladder. Then check the rectum. Lower the pressure with a short-acting medicine if it stays high.",
+       []
+      ]
+     ]
+    }
+   ],
+   "src": [
+    "nb_fowler",
+    "p9_panicker",
+    "nb_ics",
+    "nb_mcguire"
+   ],
+   "related": {
+    "drugs": [
+     "oxybutynin",
+     "solifenacin",
+     "trospium",
+     "mirabegron",
+     "onabotulinumtoxina",
+     "tamsulosin"
+    ],
+    "protocols": [
+     "neurogenic-bladder-medicines",
+     "neurogenic-bladder-bowel",
+     "urinary-retention",
+     "catheter-infection"
+    ],
+    "consent": [
+     "urinary-catheter"
+    ]
+   }
+  },
+  {
+   "id": "nl-cns-vasculitis",
+   "specialty": "neurology",
+   "area": "Stroke",
+   "title": "Vasculitis of the nervous system",
+   "summary": "When to suspect it, how to prove it, the imitators, and treatment, in viva order.",
+   "keywords": [
+    "cns vasculitis",
+    "pacns",
+    "angiitis",
+    "mononeuritis multiplex",
+    "behcet",
+    "anca",
+    "rcvs",
+    "vasculitis headache",
+    "viva"
+   ],
+   "body": [
+    {
+     "p": [
+      [
+       "Say first that it is rare and that most suspected cases turn out to be something else. Then show how you would exclude them.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "How do you classify it?"
+    },
+    {
+     "t": {
+      "title": "By place",
+      "cols": [
+       "Group",
+       "Examples"
+      ],
+      "rows": [
+       [
+        "Brain and cord only",
+        "Primary angiitis"
+       ],
+       [
+        "Part of a general vasculitis",
+        "Giant cell arteritis, Takayasu, polyarteritis nodosa, ANCA disease, Behçet"
+       ],
+       [
+        "With connective tissue disease",
+        "Lupus, Sjögren, rheumatoid"
+       ],
+       [
+        "Infection",
+        "Tuberculosis, varicella zoster, syphilis, HIV, fungus"
+       ],
+       [
+        "Medicines and tumour",
+        "Cocaine, checkpoint inhibitors, lymphoma"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "h": "What is the headache like?"
+    },
+    {
+     "p": [
+      [
+       "Dull, and growing over weeks. A thunderclap onset points to vasoconstriction.",
+       [
+        "p10_singhal"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "When do you suspect primary angiitis?"
+    },
+    {
+     "p": [
+      [
+       "Headache, slow thinking and strokes in several territories, with normal ESR and abnormal CSF.",
+       [
+        "p10_salv"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Is a normal angiogram enough to exclude it?"
+    },
+    {
+     "p": [
+      [
+       "No. Small vessel disease lies below its resolution. Normal MRI with normal CSF makes it very unlikely.",
+       [
+        "p10_salv"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Is an abnormal angiogram enough to prove it?"
+    },
+    {
+     "p": [
+      [
+       "No. Beading is also seen in vasoconstriction, atherosclerosis, infection and after radiation.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "What is the gold standard, and its limit?"
+    },
+    {
+     "p": [
+      [
+       "Biopsy of brain and meninges. It is patchy, so about a quarter or more are missed. It often finds lymphoma or infection.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "How do you treat it?"
+    },
+    {
+     "p": [
+      [
+       "Methylprednisolone for 3 to 5 days, prednisolone 1 mg/kg, and cyclophosphamide for 6 months in most, then azathioprine or mycophenolate. Rituximab if it fails. Protect against Pneumocystis, bone loss and infertility.",
+       [
+        "p10_esopacns"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "A patient has foot drop, then a wrist drop, with pain. What next?"
+    },
+    {
+     "p": [
+      [
+       "This is mononeuritis multiplex. Test for vasculitis, and in India for leprosy and hepatitis. Confirm by nerve conduction and a nerve and muscle biopsy, and start steroids early.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Brainstem disease in a young man with mouth ulcers?"
+    },
+    {
+     "p": [
+      [
+       "Behçet disease. Ask about genital ulcers and the eyes. Avoid ciclosporin.",
+       [
+        "p10_eularbehcet"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Common mistakes"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Steroids for thunderclap headache with beaded arteries.",
+        []
+       ]
+      ],
+      [
+       [
+        "Cyclophosphamide before HIV, tuberculosis and hepatitis B tests.",
+        []
+       ]
+      ],
+      [
+       [
+        "Waiting for a biopsy in giant cell arteritis.",
+        []
+       ]
+      ]
+     ]
+    }
+   ],
+   "src": [
+    "p10_singhal",
+    "p10_salv",
+    "p10_esopacns",
+    "p10_eularbehcet"
+   ],
+   "related": {
+    "drugs": [
+     "methylprednisolone",
+     "prednisolone",
+     "cyclophosphamide",
+     "rituximab",
+     "azathioprine",
+     "mycophenolate-mofetil"
+    ],
+    "protocols": [
+     "cns-vasculitis",
+     "vasculitis-headache",
+     "giant-cell-arteritis",
+     "systemic-vasculitis-neuro",
+     "infectious-vasculitis",
+     "pres-rcvs"
+    ],
+    "consent": [
+     "brain-biopsy",
+     "nerve-biopsy"
     ]
    }
   },
@@ -16564,6 +17012,232 @@
      "dbs",
      "lesioning",
      "itb-pump"
+    ]
+   }
+  },
+  {
+   "id": "ns-neurotechnology",
+   "specialty": "neurosurgery",
+   "area": "Functional and epilepsy surgery",
+   "title": "Brain-computer and brain-spine interfaces",
+   "summary": "Viva questions on implants that read the brain or drive the cord, with short answers.",
+   "keywords": [
+    "brain computer interface",
+    "brain spine interface",
+    "bci",
+    "neuroprosthesis",
+    "epidural stimulation",
+    "spinal cord injury",
+    "neuralink",
+    "stentrode",
+    "viva"
+   ],
+   "body": [
+    {
+     "p": [
+      [
+       "Examiners ask this to see whether you can separate proof from headlines. Say the number of people in each study.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "What is the difference from deep brain stimulation?"
+    },
+    {
+     "p": [
+      [
+       "Deep brain stimulation sends pulses into a circuit. A brain-computer interface reads activity, decodes it and drives something else. A brain-spine interface does both: it reads the motor cortex and stimulates the cord.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Name the parts of a brain-spine interface"
+    },
+    {
+     "p": [
+      [
+       "Recording grid over the leg motor cortex, decoder, pulse generator, and a paddle over the lumbosacral cord.",
+       [
+        "nt_lorach"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "How does stimulation of the cord produce movement?"
+    },
+    {
+     "p": [
+      [
+       "It excites large sensory fibres in the dorsal roots as they enter. These raise the excitability of motor neurones through spinal reflexes, so that weak descending signals become effective. It does not stimulate the muscle or the motor neurone directly.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Why does an injury called complete respond at all?"
+    },
+    {
+     "p": [
+      [
+       "Many such injuries leave a few intact fibres that are too weak to show on examination.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Where can the recording electrode sit?"
+    },
+    {
+     "t": {
+      "title": "Risk and signal",
+      "cols": [
+       "Place",
+       "Signal",
+       "Risk"
+      ],
+      "rows": [
+       [
+        "Scalp",
+        "Poorest",
+        "None"
+       ],
+       [
+        "Outside the dura",
+        "Fair",
+        "Infection"
+       ],
+       [
+        "Under the dura",
+        "Good",
+        "Infection, subdural blood"
+       ],
+       [
+        "Superior sagittal sinus",
+        "Fair",
+        "Sinus thrombosis"
+       ],
+       [
+        "In the cortex",
+        "Best",
+        "Bleeding, scar and loss of signal"
+       ]
+      ],
+      "src": []
+     }
+    },
+    {
+     "h": "What is the evidence?"
+    },
+    {
+     "ul": [
+      [
+       [
+        "Brain to spine: one person with an incomplete C5 to C6 injury walked with crutches by his own wish. One implant was infected.",
+        [
+         "nt_lorach"
+        ]
+       ]
+      ],
+      [
+       [
+        "Epidural stimulation: three people with complete loss stood and stepped within a day, with support.",
+        [
+         "nt_rowald"
+        ]
+       ]
+      ],
+      [
+       [
+        "Through the skin: 72% of 60 people gained arm strength and function, with no sham group.",
+        [
+         "nt_moritz"
+        ]
+       ]
+      ],
+      [
+       [
+        "Speech: one man reached 97.5% of words right.",
+        [
+         "nt_card"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "Who would you not refer?"
+    },
+    {
+     "p": [
+      [
+       "A conus or cauda equina injury, because the motor neurones or roots to be driven are lost. Also active infection or pressure sores, severe osteoporosis, and a patient who expects a cure.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Which complications would you quote?"
+    },
+    {
+     "p": [
+      [
+       "Infection, haemorrhage, lead movement or fracture, loss of signal, seizures, CSF leak, falls and fractures in training, and removal of the device.",
+       []
+      ]
+     ]
+    },
+    {
+     "h": "Is any of it approved?"
+    },
+    {
+     "p": [
+      [
+       "One implant for grasp was approved in China in March 2026. None for movement or speech has full approval in the United States, as checked on 1 January 2027.",
+       [
+        "nt_neo",
+        "nt_status"
+       ]
+      ]
+     ]
+    },
+    {
+     "h": "What are the ethical questions?"
+    },
+    {
+     "p": [
+      [
+       "False hope, privacy of brain data, who maintains the device when the trial or company ends, fair access, and a consent that a severely paralysed person can give freely.",
+       []
+      ]
+     ]
+    }
+   ],
+   "src": [
+    "nt_lorach",
+    "nt_rowald",
+    "nt_moritz",
+    "nt_card",
+    "nt_neo",
+    "nt_status"
+   ],
+   "verify": [
+    "Approvals change quickly. Check them in the week of the examination."
+   ],
+   "related": {
+    "scores": [
+     "frankel"
+    ],
+    "protocols": [
+     "implanted-stimulator",
+     "sci-acute",
+     "dbs-selection"
+    ],
+    "consent": [
+     "scs",
+     "dbs"
     ]
    }
   },

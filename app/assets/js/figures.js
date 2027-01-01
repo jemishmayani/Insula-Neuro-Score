@@ -300,4 +300,74 @@
   sheet("instrument-sheet", "Instruments", ["kerrison", "rongeur", "leksell", "penfield", "elevator", "hudson", "gigli", "raney", "bipolar", "suction", "weitlaner", "clamp"]);
   sheet("implant-spine", "Spinal implants", ["pedicle", "cage", "cplate"]);
   sheet("implant-cranial", "Cranial implants", ["clip", "shunt", "miniplate"]);
+
+  /* ---- bladder: nerves and pressure ---- */
+  add("bladder-nerves", 340, 410, "Nerves of the bladder", "Solid line: parasympathetic. Dashed line: sympathetic. Dotted line: somatic.",
+    "The frontal lobe holds the pontine micturition centre in check. From the cord at T10 to L2 the hypogastric nerve relaxes the bladder wall and closes the neck. From S2 to S4 the pelvic nerve contracts the bladder, and the pudendal nerve closes the outer sphincter.",
+    function () {
+      var o = p("M20 46C20 18 54 8 82 14C108 18 120 40 110 58C100 72 40 74 28 66C22 62 20 54 20 46Z", "fg-skin") + '<rect class="fg-metal" x="58" y="74" width="28" height="26" rx="7"/>';
+      o += p("M65 100V300C65 312 79 312 79 300V100Z", "fg-cord") + '<rect class="fg-uln" x="63" y="168" width="18" height="46" rx="4"/><rect class="fg-med" x="63" y="254" width="18" height="40" rx="4"/>';
+      o += p("M46 50C50 64 56 70 62 76", "fg-arrow") + p("M55 74L63 77L62 68", "fg-arrow");
+      o += p("M250 228C286 228 300 256 292 284C286 304 268 314 258 322H242C232 314 214 304 208 284C200 256 214 228 250 228Z", "fg-skin") + p("M242 322V372M258 322V372", "fg-l");
+      o += p("M230 316H242M258 316H270", "fg-bar") + '<rect class="fg-rad" x="226" y="342" width="16" height="16" rx="3"/><rect class="fg-rad" x="258" y="342" width="16" height="16" rx="3"/>';
+      o += p("M81 190C150 190 196 200 218 236", "fg-arc") + p("M208 230L220 240L221 225", "fg-arrow") + p("M150 196C178 226 196 280 226 312", "fg-arc");
+      o += p("M81 268C120 262 160 258 202 264", "fg-l") + p("M193 257L204 264L194 270", "fg-l");
+      o += '<path class="fg-l" stroke-dasharray="1.5 5" d="M81 284C120 330 170 352 222 350"/>' + p("M213 343L224 350L214 357", "fg-l");
+      o += t(124, 30, "Frontal lobe: says \"not yet\"") + t(94, 86, "Pons: switches between") + t(94, 100, "storing and emptying");
+      o += t(4, 186, "T10", "dg-small") + t(4, 199, "to L2", "dg-small") + t(4, 270, "S2", "dg-small") + t(4, 283, "to S4", "dg-small");
+      o += t(92, 166, "Hypogastric nerve: relaxes the wall,") + t(92, 180, "closes the neck") + t(88, 238, "Pelvic nerve:") + t(88, 252, "contracts") + t(84, 372, "Pudendal nerve:") + t(84, 386, "closes the outer sphincter");
+      return o + t(250, 272, "Bladder", "", "middle") + t(282, 354, "Outer", "dg-small");
+    });
+  add("bladder-pressure", 340, 440, "Filling tests: five patterns", "Drawn patterns, not recordings. Upper line: pressure from the bladder muscle. Lower line: outer sphincter. The dashed line is 40 cmH2O.",
+    "Five patterns. Normal: low pressure on filling, one contraction on voiding with a quiet sphincter. Overactive: contractions during filling. Overactive with sphincter dyssynergia: high contractions while the sphincter also contracts. Poor compliance: steady rise above 40. Underactive: no contraction on voiding.",
+    function () {
+      var emg = function (y, parts) { var d = "M6 " + y, x = 6; parts.forEach(function (q) { for (; x < q[0]; x += 3) d += "L" + x + " " + (y + (((x / 3) | 0) % 2 ? 1 : -1) * q[1]); }); return p(d + "L334 " + y, "fg-trace"); };
+      var rows = [
+        ["1  Normal", "M6 60C80 60 170 59 226 57C244 57 248 32 266 30C286 30 290 58 306 60H334", [[226, 2.5], [306, 0.3], [334, 2]]],
+        ["2  Overactive, sphincter works in time", "M6 60H70C80 60 82 38 90 38C98 38 100 60 110 60H150C160 60 162 30 172 30C182 30 184 60 194 60H226C240 58 246 28 262 28C282 28 288 60 306 60H334", [[76, 2], [106, 0.4], [156, 2], [190, 0.4], [226, 2.2], [306, 0.4], [334, 2]]],
+        ["3  Overactive, sphincter fights back", "M6 60H70C80 60 82 26 92 26C102 26 104 60 114 60H150C160 60 162 20 174 20C186 20 188 60 198 60H226C238 58 244 16 264 16C288 16 292 60 310 60H334", [[76, 1.6], [110, 6], [156, 1.6], [194, 6], [226, 1.8], [306, 7], [334, 1.8]]],
+        ["4  Stiff wall, poor compliance", "M6 60C80 56 160 38 226 18C250 12 270 16 284 24C300 34 310 52 334 58", [[334, 1.4]]],
+        ["5  Underactive", "M6 60C90 60 180 59 334 57", [[334, 1]]]];
+      var o = t(110, 12, "Filling", "dg-small dg-m", "middle") + t(270, 12, "Passing urine", "dg-small dg-m", "middle") + p("M226 18V434", "fg-lead");
+      rows.forEach(function (r, i) { var y = 16 + i * 84; o += '<g transform="translate(0 ' + y + ')">' + t(6, 12, r[0]) + '<path class="fg-lead" stroke-dasharray="3 4" d="M6 32H334"/>' + p(r[1], "fg-l") + emg(74, r[2]) + "</g>"; });
+      return o;
+    });
+
+  /* ---- implants that read the brain or drive the cord ---- */
+  function num(x, y, n) { return c(x, y, 9, "fg-hole") + t(x, y + 4, n, "dg-small", "middle"); }
+  add("brain-spine-interface", 340, 372, "Brain-spine interface: the digital bridge", "Seen from behind. The signal goes round the injury and not through it.",
+    "A brain with a recording implant over each motor cortex. The signal passes without a wire to a worn computer, which decodes the wish to move, and then to a pulse generator in the abdomen. A wire runs from the generator to a paddle electrode over the lumbosacral cord, below the injury in the neck.",
+    function () {
+      var o = p("M92 22C60 18 34 40 36 68C38 92 64 100 92 96C120 100 146 92 148 68C150 40 124 18 92 22Z", "fg-skin") + p("M92 22V96", "fg-thin");
+      [[50, 46], [56, 72], [134, 46], [128, 72]].forEach(function (g) { o += p("M" + g[0] + " " + g[1] + "q10 -7 20 0".replace("20", g[0] > 92 ? "-20" : "20").replace("10", g[0] > 92 ? "-10" : "10"), "fg-thin"); });
+      [64, 102].forEach(function (x) { o += '<rect class="fg-metal" x="' + x + '" y="28" width="18" height="18" rx="4"/>'; [5, 13].forEach(function (a) { [5, 13].forEach(function (b) { o += c(x + a, 28 + b, 1.7, "fg-dot"); }); }); });
+      o += p("M85 96V236C80 244 79 262 84 276L92 300L100 276C105 262 104 244 99 236V96Z", "fg-cord");
+      [-9, -4, 0, 4, 9].forEach(function (d) { o += p("M" + (92 + d * 0.5) + " " + (d ? 284 : 300) + "L" + (92 + d * 1.8) + " 344", "fg-thin"); });
+      o += p("M80 132L90 126L94 136L104 130L104 142L94 148L90 138L80 144Z", "fg-dark");
+      o += '<rect class="fg-metal" x="82" y="240" width="20" height="38" rx="4"/>'; [247, 255, 263, 271].forEach(function (y) { o += c(88, y, 1.8, "fg-dot") + c(96, y, 1.8, "fg-dot"); });
+      o += p("M102 270C130 288 140 300 162 300", "fg-l") + '<rect class="fg-metal" x="162" y="284" width="40" height="30" rx="8"/>';
+      o += '<rect class="fg-metal" x="184" y="118" width="48" height="32" rx="6"/>' + p("M193 134h6l4 -8l6 15l4 -10l3 3h8", "fg-trace");
+      o += p("M124 42C164 50 192 78 204 112", "fg-arc") + p("M198 104L205 114L209 102", "fg-arrow") + p("M212 154C236 196 232 246 192 279", "fg-arc") + p("M194 266L190 280L205 279", "fg-arrow");
+      o += num(162, 26, "1") + num(246, 110, "2") + num(216, 290, "3") + num(122, 250, "4");
+      o += t(176, 24, "Recording implant over the") + t(176, 38, "leg area, one on each side");
+      o += t(240, 138, "Worn computer") + t(240, 152, "decodes intent");
+      o += t(212, 322, "Pulse generator") + t(212, 336, "in the abdomen") + t(114, 132, "Injury") + t(114, 146, "C5 to C6") + t(136, 246, "Electrode") + t(136, 260, "on the cord") + t(112, 344, "Nerves to the legs", "dg-small dg-m");
+      return o;
+    });
+  add("bci-layers", 340, 268, "Where the electrodes sit", "Cut through the top of the head. The closer to the cells, the clearer the signal and the greater the risk.",
+    "Layers from outside in: scalp, skull, dura and cortex. 1, electrode on the scalp. 2, grid between skull and dura. 3, stent electrode inside the superior sagittal sinus. 4, grid under the dura on the cortex. 5, needles in the cortex.",
+    function () {
+      var o = '<rect class="fg-skin" x="4" y="36" width="332" height="16"/><rect class="fg-metal" x="4" y="52" width="332" height="24"/>';
+      o += p("M4 104C20 92 40 92 54 104C60 112 66 112 72 104C86 92 106 92 120 104C128 112 140 106 150 104L164 112V166H4Z", "fg-cord") + p("M336 104C320 92 300 92 286 104C280 112 274 112 268 104C254 92 234 92 220 104C212 112 200 106 190 104L176 112V166H336Z", "fg-cord");
+      o += p("M4 86H152L170 116L188 86H336", "fg-l") + p("M152 86H188", "fg-l") + p("M170 116V166", "fg-l");
+      o += '<rect class="fg-metal" x="22" y="28" width="24" height="8" rx="3"/>' + '<rect class="fg-metal" x="72" y="77" width="52" height="7" rx="2"/>';
+      [80, 92, 104, 116].forEach(function (x) { o += c(x, 82, 1.8, "fg-dot"); });
+      o += c(170, 95, 7, "fg-hole") + [0, 1, 2, 3, 4, 5].map(function (i) { return c(170 + 7 * Math.cos(i * 1.047), 95 + 7 * Math.sin(i * 1.047), 1.8, "fg-dot"); }).join("");
+      o += '<rect class="fg-metal" x="222" y="88" width="42" height="6" rx="2"/>'; [229, 238, 247, 256].forEach(function (x) { o += c(x, 93, 1.8, "fg-dot"); });
+      o += '<rect class="fg-metal" x="292" y="88" width="26" height="6" rx="2"/>'; [295, 300, 305, 310, 315].forEach(function (x) { o += p("M" + x + " 94V110", "fg-l"); });
+      o += num(34, 14, "1") + p("M34 23V28", "fg-lead") + num(98, 14, "2") + p("M98 23V77", "fg-lead") + num(170, 14, "3") + p("M170 23V86", "fg-lead") + num(243, 14, "4") + p("M243 23V88", "fg-lead") + num(305, 14, "5") + p("M305 23V88", "fg-lead");
+      o += t(8, 48, "Scalp", "dg-small") + t(8, 68, "Skull", "dg-small") + t(8, 83, "Dura", "dg-small") + t(8, 158, "Cortex", "dg-small");
+      [["1  On the scalp (EEG)", 4, 190], ["2  Outside the dura", 4, 210], ["3  Inside the sagittal sinus", 4, 230], ["4  Under the dura, on the cortex", 4, 250], ].forEach(function (r) { o += t(r[1], r[2], r[0]); });
+      return o + t(190, 190, "5  Needles in the cortex");
+    });
 })(window);

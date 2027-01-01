@@ -1,0 +1,51 @@
+title: Headache from vasculitis: which vessel, which test
+group: Headache
+summary: Large, medium and small vessel disease in the head, the clues outside the head, and the tests in order.
+keywords: vasculitis headache, headache attributed to vasculitis, angiitis, temporal arteritis, pacns, autoimmune headache, anca, behcet headache, lupus headache, takayasu
+drugs: prednisolone, methylprednisolone, cyclophosphamide, rituximab, mycophenolate-mofetil, azathioprine, methotrexate, tocilizumab, aspirin, co-trimoxazole
+---
+The headache has no special quality. It is usually dull and grows over weeks. The company it keeps makes the diagnosis.
+
+# Which disease?
+Table: By size of vessel
+| Disease | Age and person | Headache | Clue |
+| Giant cell arteritis | Over 50 | Temple, scalp | Jaw pain, visual loss, high ESR and CRP |
+| Takayasu arteritis | Woman under 40 | Neck and head | Weak pulses, arm pressures differ, bruits |
+| Polyarteritis nodosa | Middle age | Uncommon | Foot drop, hypertension, weight loss, hepatitis B |
+| Primary vasculitis of the brain | 40 to 60 | Dull, over weeks | Slow thinking, small strokes. ESR normal |
+| ANCA vasculitis | Middle age | Sinus or dural pain | Nose, lungs, kidney; several nerves |
+| Behçet disease | 20 to 40 | Migraine-like, or from venous thrombosis | Mouth and genital ulcers, uveitis |
+| Lupus | Young woman | Any; often plain migraine | Rash, joints, kidney, antiphospholipid antibodies |
+| Infection | Any | With fever, or after shingles | Tuberculosis, syphilis, varicella zoster, fungus |
+
+# Tests in order
+1. Blood: count, ESR, CRP, creatinine, liver, urine for blood and protein, blood cultures.
+2. Infection: HIV, hepatitis B and C, syphilis, and tuberculosis tests. Do these before any strong treatment.
+3. Immune: ANA, dsDNA, ANCA, complement, antiphospholipid antibodies.
+4. MRI of the brain with contrast, blood-sensitive and diffusion images, and MR angiography. Add vessel wall images if you can.
+5. Lumbar puncture: cells, protein, glucose, cultures, TB and varicella zoster PCR, varicella antibody, cytology.
+6. CT or catheter angiography.
+7. Tissue: temporal artery, nerve, skin, kidney, or brain and meninges.
+
+# Reading the results together
+Table: What fits
+| Finding | Points to |
+| ESR and CRP very high, over 50 | Giant cell arteritis |
+| ESR normal, CSF with cells, infarcts of different ages | Primary vasculitis of the brain |
+| Thunderclap, CSF normal, beaded arteries | Vasoconstriction, and not vasculitis |
+| One artery, old patient, risk factors | Atherosclerosis |
+| Thick enhancing dura | Pachymeningitis: IgG4, ANCA, tuberculosis |
+| Brainstem swelling in a young man with ulcers | Behçet disease |
+
+Normal MRI and normal CSF together make vasculitis of the brain very unlikely. [p10_salv]
+
+# When to treat before proof
+- Giant cell arteritis: the same day.
+- Others: exclude infection first, if the patient is stable. Steroids make lymphoma, tuberculosis and sarcoidosis harder to find.
+- Falling fast with infection unlikely: methylprednisolone 1 g IV a day for 3 to 5 days while tests go on.
+
+# Treating the headache
+It settles as the disease settles, often within days of steroids. Use paracetamol. Avoid triptans and ergots while vessels are inflamed. Repeat imaging if the headache returns on a falling dose.
+
+! Beaded arteries on an angiogram are not a diagnosis. Vasoconstriction, atherosclerosis and infection look the same.
+verify: This page is standard teaching with few trials behind it. Share these patients with a rheumatologist.

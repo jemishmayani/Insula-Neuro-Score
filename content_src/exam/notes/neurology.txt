@@ -1411,3 +1411,101 @@ This is the lasting result of late or missed treatment. The patient cannot form 
 - Waiting for blood thiamine levels or MRI before treating.
 
 verify: Higher-dose UK regimens rest on Royal College of Physicians guidance not cited here.
+
+=== nl-neurogenic-bladder
+title: Neurogenic bladder
+area: Spinal cord
+summary: The pathway, the three patterns, the tests and the treatment, in the order an examiner asks.
+keywords: neurogenic bladder, micturition pathway, pontine micturition centre, detrusor sphincter dyssynergia, urodynamics, msa bladder, viva
+drugs: oxybutynin, solifenacin, trospium, mirabegron, onabotulinumtoxina, tamsulosin
+protocols: neurogenic-bladder-medicines, neurogenic-bladder-bowel, urinary-retention, catheter-infection
+consent: urinary-catheter
+---
+Start with the pathway. Every pattern follows from it.
+
+# Describe the control of the bladder
+The frontal lobe and midbrain decide. The pontine micturition centre gives the timing. The cord carries the signal. Sympathetic fibres from T10 to L2 store. Parasympathetic fibres from S2 to S4 empty. The pudendal nerve, from Onuf's nucleus at S2 to S4, holds the outer sphincter. [nb_fowler]
+
+# What are the three patterns?
+Table: By level [p9_panicker,nb_ics]
+| Level | Bladder | Sphincter | Residual |
+| Above the pons | Overactive | In time | Small |
+| Pons to sacral cord | Overactive | Dyssynergic | Large |
+| Sacral cord and below | Underactive | Weak or fixed | Large |
+
+# What is dyssynergia, and why is it dangerous?
+The outer sphincter tightens while the bladder contracts. Pressure rises and passes back to the kidneys. It means a lesion between the pons and the sacral cord.
+
+# How do you examine the sacral segments?
+Saddle feeling, anal tone, voluntary squeeze, bulbocavernosus reflex and anal wink. A lost bulbocavernosus reflex after the first days means a lesion of the sacral arc, or spinal shock that has not ended.
+
+# Which single bedside test would you choose?
+Residual volume by scan after voiding.
+
+# What does the number 40 mean?
+A detrusor leak point pressure above 40 cmH2O goes with damage to the kidneys. [nb_mcguire]
+
+# How does the bladder separate multiple system atrophy from Parkinson's disease?
+In multiple system atrophy it fails early, over 100 mL is left, the bladder neck is open at rest, and erectile failure often comes first. In Parkinson's disease urgency comes late and emptying is good. [p9_panicker]
+
+# Treatment in one minute
+1. Protect the kidneys: low pressure and regular emptying.
+2. Clean intermittent catheterisation if it does not empty.
+3. Antimuscarinic or mirabegron for overactivity.
+4. Botulinum toxin 200 units if that fails.
+5. Surgery for the few who are left.
+
+# Which medicine would you avoid?
+Oxybutynin in dementia or Parkinson's disease with poor memory. Alpha blockers with low standing pressure. Any antimuscarinic with a large residual and no catheter plan.
+
+# A patient with T4 paraplegia has a headache and sweats. What do you do?
+Sit the patient up, loosen clothes, and look for a blocked catheter or a full bladder. Then check the rectum. Lower the pressure with a short-acting medicine if it stays high.
+
+=== nl-cns-vasculitis
+title: Vasculitis of the nervous system
+area: Stroke
+summary: When to suspect it, how to prove it, the imitators, and treatment, in viva order.
+keywords: cns vasculitis, pacns, angiitis, mononeuritis multiplex, behcet, anca, rcvs, vasculitis headache, viva
+drugs: methylprednisolone, prednisolone, cyclophosphamide, rituximab, azathioprine, mycophenolate-mofetil
+protocols: cns-vasculitis, vasculitis-headache, giant-cell-arteritis, systemic-vasculitis-neuro, infectious-vasculitis, pres-rcvs
+consent: brain-biopsy, nerve-biopsy
+---
+Say first that it is rare and that most suspected cases turn out to be something else. Then show how you would exclude them.
+
+# How do you classify it?
+Table: By place
+| Group | Examples |
+| Brain and cord only | Primary angiitis |
+| Part of a general vasculitis | Giant cell arteritis, Takayasu, polyarteritis nodosa, ANCA disease, Behçet |
+| With connective tissue disease | Lupus, Sjögren, rheumatoid |
+| Infection | Tuberculosis, varicella zoster, syphilis, HIV, fungus |
+| Medicines and tumour | Cocaine, checkpoint inhibitors, lymphoma |
+
+# What is the headache like?
+Dull, and growing over weeks. A thunderclap onset points to vasoconstriction. [p10_singhal]
+
+# When do you suspect primary angiitis?
+Headache, slow thinking and strokes in several territories, with normal ESR and abnormal CSF. [p10_salv]
+
+# Is a normal angiogram enough to exclude it?
+No. Small vessel disease lies below its resolution. Normal MRI with normal CSF makes it very unlikely. [p10_salv]
+
+# Is an abnormal angiogram enough to prove it?
+No. Beading is also seen in vasoconstriction, atherosclerosis, infection and after radiation.
+
+# What is the gold standard, and its limit?
+Biopsy of brain and meninges. It is patchy, so about a quarter or more are missed. It often finds lymphoma or infection.
+
+# How do you treat it?
+Methylprednisolone for 3 to 5 days, prednisolone 1 mg/kg, and cyclophosphamide for 6 months in most, then azathioprine or mycophenolate. Rituximab if it fails. Protect against Pneumocystis, bone loss and infertility. [p10_esopacns]
+
+# A patient has foot drop, then a wrist drop, with pain. What next?
+This is mononeuritis multiplex. Test for vasculitis, and in India for leprosy and hepatitis. Confirm by nerve conduction and a nerve and muscle biopsy, and start steroids early.
+
+# Brainstem disease in a young man with mouth ulcers?
+Behçet disease. Ask about genital ulcers and the eyes. Avoid ciclosporin. [p10_eularbehcet]
+
+# Common mistakes
+- Steroids for thunderclap headache with beaded arteries.
+- Cyclophosphamide before HIV, tuberculosis and hepatitis B tests.
+- Waiting for a biopsy in giant cell arteritis.

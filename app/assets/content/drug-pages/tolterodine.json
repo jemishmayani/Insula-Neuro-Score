@@ -1,0 +1,73 @@
+{
+ "summary": "Tolterodine calms an overactive bladder. It enters the brain less than oxybutynin, and dry mouth is milder.",
+ "adult": [
+  {
+   "for": "Overactive bladder; neurogenic overactivity (off-label)",
+   "routes": [
+    {
+     "route": "Oral",
+     "lines": [
+      "2 mg twice a day",
+      "Or 4 mg extended-release once a day",
+      "Reduce to 1 mg twice a day or 2 mg extended-release if not tolerated"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "It is not established in children.",
+ "renal": [
+  "CrCl 10 to 30 mL/min: 1 mg twice a day, or 2 mg extended-release once a day."
+ ],
+ "hepatic": [
+  "Mild or moderate disease: 1 mg twice a day, or 2 mg extended-release once a day.",
+  "Severe disease: avoid the extended-release form."
+ ],
+ "pregnancy": [
+  "Use it only when clearly needed."
+ ],
+ "lactation": [
+  "Avoid it. There are no data."
+ ],
+ "moa": "It blocks muscarinic receptors on the bladder muscle, so it contracts less during filling.",
+ "adverse": {
+  "common": [
+   "Dry mouth, constipation and blurred vision are common."
+  ],
+  "serious": [
+   "Urine retention can occur.",
+   "Confusion can occur, above all in older people.",
+   "Angioedema is rare."
+  ]
+ },
+ "interactions": [
+  "Ketoconazole, clarithromycin and other strong CYP3A4 blockers: halve the dose.",
+  "Other antimuscarinics, such as amitriptyline and trihexyphenidyl, add to dry mouth, constipation and confusion.",
+  "It opposes donepezil and rivastigmine."
+ ],
+ "contra": [
+  "Do not give it in urine retention, unless the bladder is emptied by catheter.",
+  "Do not give it in gastric retention or uncontrolled narrow-angle glaucoma."
+ ],
+ "cautions": [
+  "Measure the urine left after voiding before and after starting.",
+  "In spinal injury at T6 or above, a full bladder can cause dysreflexia.",
+  "It can prolong the QT interval slightly."
+ ],
+ "admin": [
+  "Swallow the extended-release capsule whole."
+ ],
+ "monitor": [
+  "Check residual urine at 2 to 4 weeks, and bowels and memory at each visit."
+ ],
+ "refs": [
+  "r14_tolterodine",
+  "p9_eauneuro"
+ ],
+ "check": [
+  "Dose not checked line by line against the current label",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "paeds": [],
+ "boxed": []
+}

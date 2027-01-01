@@ -1,0 +1,67 @@
+{
+ "summary": "Bethanechol makes the bladder muscle contract. It is licensed for retention after surgery and for a floppy neurogenic bladder, but it rarely helps patients empty, and guidelines do not support it. Catheterisation is better. It is listed here because it is still prescribed.",
+ "adult": [
+  {
+   "for": "Retention without obstruction",
+   "routes": [
+    {
+     "route": "Oral, on an empty stomach",
+     "lines": [
+      "10 to 50 mg three or four times a day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "It is not established in children.",
+ "renal": [
+  "No change is described."
+ ],
+ "hepatic": [
+  "No change is described."
+ ],
+ "pregnancy": [
+  "Use it only when clearly needed."
+ ],
+ "lactation": [
+  "It is not known whether it passes into milk."
+ ],
+ "moa": "It stimulates muscarinic receptors on the bladder and bowel. Cholinesterase does not break it down.",
+ "adverse": {
+  "common": [
+   "Cramps, sweating, flushing, drooling and urgency are common."
+  ],
+  "serious": [
+   "Wheeze can occur.",
+   "Low blood pressure and a slow or fast pulse can occur."
+  ]
+ },
+ "interactions": [
+  "Antimuscarinics block it.",
+  "Donepezil, neostigmine and pyridostigmine add to it."
+ ],
+ "contra": [
+  "Do not give it if the bladder outlet or bowel is blocked.",
+  "Do not give it in asthma, peptic ulcer, a slow pulse, low blood pressure, coronary disease, epilepsy or Parkinson's disease."
+ ],
+ "cautions": [
+  "If the sphincter tightens at the same time, it can push urine back to the kidneys."
+ ],
+ "admin": [
+  "Give it 1 hour before or 2 hours after food, to avoid vomiting.",
+  "Never inject it into a muscle or vein. Keep atropine ready."
+ ],
+ "monitor": [
+  "Residual urine, pulse and breathing."
+ ],
+ "refs": [
+  "r14_bethanechol",
+  "p9_eauneuro"
+ ],
+ "check": [
+  "Dose not checked line by line against the current label",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "paeds": [],
+ "boxed": []
+}

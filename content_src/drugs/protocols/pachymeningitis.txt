@@ -1,0 +1,39 @@
+title: Hypertrophic pachymeningitis
+group: Headache
+summary: Daily headache with cranial nerve palsies and thick enhancing dura: causes, biopsy and treatment.
+keywords: pachymeningitis, thick dura, dural enhancement, igg4, tolosa hunt, cavernous sinus syndrome, cranial neuropathies, idiopathic hypertrophic pachymeningitis
+drugs: prednisolone, methylprednisolone, rituximab, methotrexate, azathioprine, isoniazid, rifampicin
+---
+Thick, inflamed dura causes a steady daily headache, and then palsies of cranial nerves one after another. Vision is at risk. [p10_pachy]
+
+# On MRI
+Smooth or lumpy thickening of the dura with strong contrast uptake, mostly over the tentorium, falx, skull base or cavernous sinus.
+
+Table: Causes
+| Group | Examples | Clue |
+| Immune | IgG4 disease, granulomatosis with polyangiitis, rheumatoid, sarcoidosis | Raised IgG4, ANCA; lacrimal or salivary swelling |
+| Infection | Tuberculosis, syphilis, fungus, ear or sinus spread | Fever, ear discharge, diabetes |
+| Tumour | En plaque meningioma, metastasis, lymphoma | Bone change, known cancer |
+| Low pressure | CSF leak | Smooth, thin, everywhere; headache on standing |
+| None found | Idiopathic | After all others are excluded |
+
+Do not miss low pressure. It looks similar, and steroids and biopsy are wrong for it.
+
+# Work-up
+1. ESR, CRP, ANCA, IgG4, ANA, rheumatoid factor, ACE, syphilis, HIV, TB tests, glucose.
+2. Chest CT. PET shows an easier place for biopsy.
+3. CSF: cells, protein, cytology, TB and fungal tests.
+4. Biopsy of the dura, when the cause is not clear or tuberculosis, fungus or tumour is possible. Do it before steroids if vision is not falling.
+5. Visual acuity and fields at each visit.
+
+# Treat
+- The cause, if found. Tuberculosis is common in India: treat it with steroids as cover.
+- Immune or idiopathic: prednisolone 1 mg/kg a day for 4 weeks, then a slow fall over months. Falling vision: methylprednisolone 1 g IV a day for 3 to 5 days first.
+- Relapse on the way down is common. Add rituximab, above all in IgG4 and ANCA disease, or methotrexate or azathioprine.
+- Surgery to free an optic nerve or the cord if it is squeezed.
+
+# Painful eye that does not move
+Tolosa-Hunt syndrome is inflammation in the cavernous sinus. Pain falls within 1 to 3 days of steroids. But lymphoma and infection also improve at first, so repeat the MRI until it is normal.
+
+! Falling vision is an emergency here. Do not wait for the biopsy report.
+verify: There are no trials. Doses follow case series.

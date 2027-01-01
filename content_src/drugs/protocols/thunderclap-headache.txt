@@ -1,0 +1,35 @@
+title: Thunderclap headache
+group: Headache
+summary: Worst headache within a minute: the order of tests, and the causes a normal CT does not exclude.
+keywords: thunderclap headache, worst headache, sudden headache, sah, rcvs, lumbar puncture xanthochromia, coital headache, sentinel headache
+drugs: nimodipine, labetalol, nicardipine, paracetamol, verapamil
+---
+It reaches full strength within one minute. About one in four of these patients has a serious cause, and subarachnoid haemorrhage is the one to exclude first. [p10_thunder]
+
+# In this order
+1. CT of the head at once. Within 6 hours of onset, on a modern scanner and read by a radiologist, a normal CT almost excludes subarachnoid haemorrhage in an alert patient with no deficit. [p10_perry]
+2. CT angiography of head and neck in the same visit.
+3. Lumbar puncture if the CT was done after 6 hours, or if doubt remains. Best at 12 hours or more, for yellow colour (xanthochromia). Measure the opening pressure.
+4. MRI with vessels and venogram if everything is normal.
+
+# Causes
+Table: What to look for [p10_thunder]
+| Cause | Clue |
+| Aneurysmal subarachnoid haemorrhage | Single event, loss of consciousness, stiff neck |
+| Reversible cerebral vasoconstriction | Several attacks over 1 to 3 weeks; after sex, effort, bathing; nasal decongestants, triptans, cannabis; after birth |
+| Dissection | Neck pain, Horner syndrome |
+| Venous thrombosis | Pregnancy, pill, dehydration |
+| Pituitary apoplexy | Visual loss, double vision, low sodium |
+| Low pressure from a leak | Worse standing |
+| Very high blood pressure, PRES | Seizures, visual loss |
+| Colloid cyst, acute hydrocephalus | With change of position, fainting |
+| Meningitis | Fever |
+| Heart attack | With effort, risk factors |
+
+Vasculitis very rarely starts this way. A thunderclap headache points away from it. [p10_singhal]
+
+# Repeated thunderclap with a normal first scan
+This is vasoconstriction until proven otherwise. The first CT angiogram can be normal in the first week, so repeat it. Stop the trigger, rest, and keep blood pressure steady. Nimodipine or verapamil may help the headache. Do not give steroids.
+
+! Never call it migraine on the first attack.
+verify: The 6-hour rule does not hold in severe anaemia, in a late or doubtful onset, or on an old scanner.

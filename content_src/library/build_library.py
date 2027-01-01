@@ -17,6 +17,8 @@ COLLECTIONS = [
     ("bench", "Laboratory and antibiotics", "flask", "flask", "page", "Antibiotic cover, normal values, a unit converter and cerebrospinal fluid.", ["reference:lab-"], ["Antibiotics", "Laboratory"], "ns nl cc an"),
     ("tests", "Neurophysiology and histopathology", "target", "neurology", "page", "EEG, nerve conduction, evoked potentials, tumour histology and markers.", ["reference:np-,hp-"], ["Neurophysiology", "Histopathology"], "ns nl"),
     ("theatre", "Instruments and implants", "skull", "skull", "page", "What it is called, what it is for, and how it goes wrong.", ["reference:th-"], ["Theatre"], "ns"),
+    ("neurotech", "Brain and spine implants", "target", "neurology", "page", "Brain-spine and brain-computer interfaces and spinal stimulation: how they work, what was shown, and for whom.", ["neurotech"], ["Brain and spine implants"], "ns nl"),
+    ("neurobladder", "Bladder and nerves", "flask", "neurology", "page", "How the bladder works, neurogenic bladder by level and disease, assessment and urodynamics.", ["bladder"], ["Bladder and nerves"], "ns nl"),
     ("patients", "For patients and families", "consent", "consent", "leaflet", "Plain explanations in English, Hindi, Marathi and Gujarati.", ["patient"], ["Leaflets"], "ns nl"),
 ]
 SOURCES = {

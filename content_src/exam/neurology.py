@@ -12,6 +12,10 @@ SPECIALTY = {
 }
 
 SOURCES = {
+    "nb_fowler": "Fowler CJ, Griffiths D, de Groat WC. The neural control of micturition. Nat Rev Neurosci. 2008;9(6):453-466.",
+    "nb_mcguire": "McGuire EJ, Woodside JR, Borden TA, Weiss RM. Prognostic value of urodynamic testing in myelodysplastic patients. J Urol. 1981;126(2):205-209.",
+    "nb_ics": "Gajewski JB, Schurch B, Hamid R, et al. An International Continence Society report on the terminology for adult neurogenic lower urinary tract dysfunction. Neurourol Urodyn. 2018;37(3):1152-1161.",
+    "nb_auaeval": "Ginsberg DA, Boone TB, Cameron AP, et al. The AUA/SUFU guideline on adult neurogenic lower urinary tract dysfunction: diagnosis and evaluation. J Urol. 2021;206(5):1097-1105.",
     # Textbooks
     "nl_bradley": "Jankovic J, Mazziotta JC, Pomeroy SL, Newman NJ, eds. Bradley and Daroff's Neurology in Clinical Practice. 8th ed. Philadelphia: Elsevier; 2022.",
     "nl_adams": "Ropper AH, Samuels MA, Klein JP, Prasad S. Adams and Victor's Principles of Neurology. 12th ed. New York: McGraw Hill; 2023.",

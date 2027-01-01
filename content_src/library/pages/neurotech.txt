@@ -1,0 +1,219 @@
+=== nt-brain-spine
+title: Brain-spine interface: how it works
+area: Brain and spine implants
+summary: A recording implant over the motor cortex drives a stimulator on the cord, round the injury.
+keywords: brain spine interface, brain-spine implant, digital bridge, bsi, paralysis chip, walking implant, courtine, bloch, spinal cord injury, epidural stimulation
+library: nt-brain-computer, nt-spinal-stimulation, nt-trials, nt-candidates, pt-implants
+protocols: sci-acute, implanted-stimulator
+exam: ns-neurotechnology, ns-acute-sci
+consent: scs
+specs: ns nl an
+---
+After most cord injuries the brain above and the cord below still work. The link between them is lost. A brain-spine interface replaces that link with a signal that goes round the injury. It is research, and not a treatment that can be ordered. [nt_lorach,nt_status]
+
+{figure:brain-spine-interface}
+
+# The four parts
+1. Recording implant. A grid of electrodes sits on the dura over the leg area of the motor cortex, one on each side. It picks up activity when the person tries to move.
+2. Decoder. A computer worn on the body reads the pattern and predicts the movement that is wanted.
+3. Pulse generator, under the skin of the abdomen.
+4. Paddle electrode over the back of the lumbosacral cord. It stimulates the dorsal roots where they enter, and these drive the motor neurones by reflex pathways.
+
+The stimulus does not move the muscle directly. It brings the cord close to its firing point, so the weak signals that remain can act.
+
+# The first person
+Table: What was done and what was seen [nt_lorach]
+| | |
+| Person | Man of 38, incomplete injury at C5 to C6, 10 years earlier |
+| Before | Had already had spinal stimulation and training, and had reached a plateau |
+| Brain implant | Two grids of 64 electrodes, outside the dura |
+| Set-up | Working within minutes, and stable for about a year |
+| With it on | Stood, walked with crutches, climbed stairs and ramps, and chose when to step |
+| With it off | After training, he could also walk a little with crutches, which he could not do before |
+| Trouble | One brain implant was removed for a Staphylococcus aureus infection at about 5 months, and later replaced |
+
+# What it does not show
+- It was one person, with some fibres across the injury still intact.
+- He still needed crutches, and had years of training.
+- Nobody knows yet how it works in a complete injury, a recent injury or an older person.
+- It does not restore feeling, the bladder or the bowel.
+
+# What comes next
+Trials are now joining a brain implant to spinal stimulators in a few more people, for the legs and for the arms. [nt_status] The aims are a smaller implant, no worn computer, and control of blood pressure and the hand.
+
+verify: This field changes within months. The page was checked on 1 January 2027.
+
+=== nt-brain-computer
+title: Brain-computer interfaces: types and what they can do
+area: Brain and spine implants
+summary: From scalp electrodes to needles in the cortex: what each records, what people have done with it, and where approval stands.
+keywords: brain computer interface, bci, neuralink, synchron, stentrode, neuracle, neo, paradromics, blackrock, utah array, ecog, speech neuroprosthesis, brain chip, als, locked-in
+library: nt-brain-spine, nt-trials, nt-candidates, np-eeg
+exam: ns-neurotechnology
+specs: ns nl an
+---
+A brain-computer interface records brain activity, decodes it, and turns it into an action: a cursor, a voice, a robotic glove or a stimulator. Deep brain stimulation is different. It sends pulses in and does not read a wish.
+
+{figure:bci-layers}
+
+# Five places for the electrode
+Table: Types
+| Place | Signal | Operation | Main worry |
+| Scalp (EEG) | Weak and blurred | None | Slow, set up each day |
+| Outside the dura | Fair | Small opening in the skull | Infection |
+| On the cortex, under the dura | Good | Craniotomy | Infection, subdural blood |
+| In the superior sagittal sinus | Fair | Catheter through the neck vein | Clot in the sinus; antiplatelets needed |
+| Needles in the cortex | Best, single cells | Craniotomy | Bleeding, scar; signal fades over years |
+
+# What people have done
+- Speech: a man with motor neurone disease spoke through a computer with 97.5% of words right over 8 months, at about 32 words a minute. He had 256 needles in the speech motor cortex. [nt_card]
+- Speech: another person reached 62 words a minute, with more mistakes. [nt_willett]
+- Computer control from inside a vein: 4 people used messages and email at home. None had a serious problem from the device in 12 months. [nt_switch]
+- Hand: an implant outside the dura drives an air-filled glove, so that a person with a neck injury can grasp. [nt_neo]
+
+# Where approval stands
+Table: Checked on 1 January 2027 [nt_neo,nt_status]
+| System | Place | Status |
+| NEO (Neuracle) | Outside the dura | Approved in China in March 2026: age 18 to 60, injury at C2 to C6, some arm movement but no grasp |
+| Neuralink | Needles in the cortex | Trials. 21 people by January 2026, by the company's count |
+| Stentrode (Synchron) | In the sagittal sinus | Early trials finished. A larger trial is being prepared |
+| Connexus (Paradromics) | Needles in the cortex | First long-term trial implant in June 2026 |
+| Any system for movement or speech in the United States | | No full approval yet |
+
+So a patient who asks for one today can usually get it only inside a trial.
+
+# Problems that are not surgical
+- The decoder needs new training as the signal drifts.
+- Who owns the brain data, and who may read it?
+- Who pays for repairs if the company closes? This has happened with other implants.
+- False hope, and pressure on families to pay.
+
+verify: Company numbers and approval dates come from news and company reports. Check again before you quote them.
+
+=== nt-spinal-stimulation
+title: Spinal stimulation after cord injury
+area: Brain and spine implants
+summary: Electrodes on the cord or on the skin, with training, can bring back some movement. Who was helped, and how much.
+keywords: epidural electrical stimulation, ees, transcutaneous stimulation, arc-ex, spinal cord injury recovery, walking after paralysis, tetraplegia hand function, neuromodulation
+library: nt-brain-spine, nt-trials, nt-candidates
+protocols: sci-acute, neurogenic-bladder-bowel, scs-selection, implanted-stimulator
+exam: ns-acute-sci, ns-neurotechnology
+consent: scs
+scores: frankel
+specs: ns nl
+---
+Even an injury called complete often leaves a few fibres across it. They are too weak to move a muscle. Stimulation of the cord below the injury raises its readiness, and training then teaches it to use them.
+
+Table: Two ways [nt_rowald,nt_moritz,nt_status]
+| | Implanted, on the dura | Through the skin |
+| Target | Lumbosacral cord, for trunk and legs | Cervical cord, for arm and hand |
+| Operation | Laminectomy or needle | None |
+| Strength | Precise, and can be timed to each step | Broad |
+| Where used | Trials; pain stimulators used outside their licence | In clinics in some countries, with therapy |
+| Status | Not approved for walking | Authorised in the United States in December 2024 for hand function |
+| Main risks | Infection, moved lead, haematoma, falls and fractures | Skin redness, spasm, tingling |
+
+# Implanted: what was seen
+- Three men with complete loss of movement and feeling stood, walked with support, cycled and moved the trunk within a day of switching on. Useful walking outside needed months of training. [nt_rowald]
+- In an earlier trial, 2 of 4 people with no leg movement walked over ground with a frame or poles, after many months. One had a hip fracture in training. [nt_angeli]
+- People with some movement left gained more, and kept part of it with the device off. [nt_wagner]
+
+# Through the skin: what was seen
+60 people with a neck injury for 1 to 34 years had 2 months of therapy alone, and then 2 months of therapy with stimulation. In 72%, both strength and function improved. No serious harm came from the device. [nt_moritz] There was no sham group, so part of the gain may be from hope and extra practice.
+
+# Other effects under study
+Blood pressure on sitting up, trunk balance, spasm, and bladder control. For some patients these matter more than walking.
+
+# Tell the patient
+- It is stimulation and hard training together. Neither works alone.
+- "Walking" in the news usually means a frame, a harness or a helper, for a short distance.
+- It does not repair the cord, and it is not stem cell treatment.
+- Skin, bladder, bones and lungs must be in good order first.
+
+! An electrode clinic that promises walking, asks for money and shows no trial number is not a trial.
+verify: Approval for the skin device in the United States was read from trade reports. I did not find approval in India.
+
+=== nt-trials
+title: Brain and spine implants: the trials side by side
+area: Brain and spine implants
+summary: How many people, what improved, and what went wrong.
+keywords: bci trials, brain spine interface trial, stimo, up-lift, switch trial, epidural stimulation trial, evidence, spinal cord injury trials
+library: nt-brain-spine, nt-brain-computer, nt-spinal-stimulation
+exam: ns-neurotechnology
+specs: ns nl
+---
+Look at the number of people first. All but two of these studies had five people or fewer.
+
+Table: To move [nt_angeli,nt_wagner,nt_rowald,nt_lorach,nt_moritz,nt_neo]
+| Study | People | What improved | Trouble and limits |
+| Angeli 2018, implanted | 4, no leg movement | 2 walked over ground with aids; all 4 stood | A hip fracture; months of training |
+| Wagner 2018, implanted | 3, weak legs | Walking with support, some gain with the device off | All had some function before |
+| Rowald 2022, implanted | 3, complete loss | Stood, stepped and cycled within a day | Support needed; training for months |
+| Lorach 2023, brain to spine | 1, incomplete | Walked by his own wish, with crutches | One implant infected and replaced |
+| Moritz 2024, through the skin | 60, arm and hand | 72% gained strength and function | No sham group; paid for by the maker |
+| NEO, brain to glove | 36 | Could grasp with a glove at home | Full report not yet read; maker's summary |
+
+Table: To speak or use a computer [nt_switch,nt_willett,nt_card]
+| Study | People | What improved | Trouble and limits |
+| SWITCH 2023, in a vein | 4 | Messages and email by thought | Simple clicks only; 12 months |
+| Willett 2023, needles | 1 | 62 words a minute | About 1 word in 4 wrong with a large vocabulary |
+| Card 2024, needles | 1 | 97.5% of words right | Plugs through the skin; needs helpers |
+
+# How to read the next headline
+1. How many people, and how were they chosen?
+2. Was the injury complete? What could they do before?
+3. With the device on, or off?
+4. Was there a control or a sham?
+5. What was lost: infection, removal, fracture, money, time?
+6. Who paid?
+
+# What would change practice
+A randomised trial with a control group, results at 1 year or more, and a gain that the patient feels: washing, eating, moving from bed to chair, a dry night.
+
+verify: Figures were read from abstracts or parts of the papers. Check the paper before you quote it.
+
+=== nt-candidates
+title: Who might be suitable, and how to answer the request
+area: Brain and spine implants
+summary: Usual trial criteria, reasons to say no, and a safe way to refer.
+keywords: trial eligibility, who can get brain implant, bci candidate, spinal cord injury trial india, ctri, informed consent trial, false hope
+library: nt-brain-spine, nt-spinal-stimulation, nt-brain-computer, pt-implants
+protocols: sci-acute, neurogenic-bladder-bowel, neuropathic-spasticity
+scores: frankel
+exam: ns-neurotechnology
+specs: ns nl
+---
+There is no agreed list. These are the conditions that most trials share. [nt_status,nt_moritz,nt_rowald]
+
+Table: Usual criteria
+| | Often accepted | Often refused |
+| Time since injury | Over 1 year and stable | Recent, still changing |
+| Age | 18 to 60 or 65 | Children, frail older people |
+| Level, for legs | Above the lumbosacral cord, which must be intact | Conus or cauda equina injury |
+| Level, for hand | C2 to C8 with some arm movement | No working muscle to train |
+| Brain, for a recording implant | Normal motor cortex | Large stroke or injury there |
+| Skin and infection | Clear | Pressure sore, urine infection, osteomyelitis |
+| Bones and joints | Free movement | Severe osteoporosis, fixed joints |
+| Other devices | None | Pacemaker, pump, in many trials |
+| Mind and support | Understands, has a helper | Untreated depression, drug misuse |
+
+Why not the cauda equina? The stimulator needs living motor neurones in the lower cord. If they or the roots are destroyed, there is nothing to drive.
+
+# A patient asks: "Can I get the chip?"
+1. Ask what they hope to do. It is often the hand, the bladder or sitting, and not walking.
+2. Examine, and write the level and grade.
+3. Say plainly: it is research, few people have had it, and it has risks.
+4. Look for what can be treated now: spasm, pain, sores, bladder, tendon transfer, orthoses, wheelchair, work.
+5. Search for a real trial: ClinicalTrials.gov, and the Clinical Trials Registry of India (CTRI).
+6. Send the scan and the examination to the trial team, and not to an agent.
+
+# Signs of a false offer
+- The patient pays for the trial treatment.
+- No registration number, or no ethics committee.
+- Promises of walking, or only videos as proof.
+- Stem cells and a chip sold together.
+
+# Before a patient signs
+The consent form of the trial is separate from the hospital form. It should say who removes the device if the trial or the company ends, who treats an infection in 5 years, and what happens to the brain recordings.
+
+verify: Criteria differ for each trial. Read the record of the trial itself.

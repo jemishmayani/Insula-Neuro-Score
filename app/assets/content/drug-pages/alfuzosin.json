@@ -1,0 +1,67 @@
+{
+ "summary": "Alfuzosin relaxes the bladder neck and prostate. In men it makes it more likely that a catheter can come out after acute retention. It lowers blood pressure, which matters after cord injury and in multiple system atrophy.",
+ "adult": [
+  {
+   "for": "Enlarged prostate; acute retention in men, around catheter removal (off-label in some countries)",
+   "routes": [
+    {
+     "route": "Oral, extended-release",
+     "lines": [
+      "10 mg once a day, after the same meal each day"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "It is not for children.",
+ "renal": [
+  "CrCl under 30 mL/min: use it with care."
+ ],
+ "hepatic": [
+  "Moderate or severe disease: do not give it."
+ ],
+ "pregnancy": [
+  "It is not for women."
+ ],
+ "lactation": [
+  "It is not for women."
+ ],
+ "moa": "It blocks alpha-1 receptors in the smooth muscle of the bladder neck and prostate.",
+ "adverse": {
+  "common": [
+   "Dizziness and tiredness are common."
+  ],
+  "serious": [
+   "Fainting on standing can occur, most with the first doses.",
+   "The iris can be floppy in cataract surgery.",
+   "A painful lasting erection is rare."
+  ]
+ },
+ "interactions": [
+  "Ketoconazole, itraconazole and ritonavir: do not give them together.",
+  "Blood pressure medicines and sildenafil add to low pressure."
+ ],
+ "contra": [
+  "Do not give it with a strong CYP3A4 blocker.",
+  "Do not give it in moderate or severe liver disease."
+ ],
+ "cautions": [
+  "Take care in cord injury and autonomic failure, and with a long QT interval."
+ ],
+ "admin": [
+  "Swallow it whole after food."
+ ],
+ "monitor": [
+  "Blood pressure lying and standing.",
+  "Residual urine after the catheter comes out."
+ ],
+ "refs": [
+  "r14_alfuzosin"
+ ],
+ "check": [
+  "Dose not checked line by line against the current label",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "paeds": [],
+ "boxed": []
+}

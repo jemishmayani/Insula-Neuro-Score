@@ -1638,6 +1638,58 @@ The ideal candidate has:
 # Risks and alternatives
 Haemorrhage, infection of the hardware, misplaced leads and mood change are the main risks. MR-guided focused ultrasound thalamotomy reduces hand tremor in essential tremor without an incision, but it is a permanent lesion. [ns_elias2016]
 
+=== ns-neurotechnology
+title: Brain-computer and brain-spine interfaces
+area: Functional and epilepsy surgery
+summary: Viva questions on implants that read the brain or drive the cord, with short answers.
+keywords: brain computer interface, brain spine interface, bci, neuroprosthesis, epidural stimulation, spinal cord injury, neuralink, stentrode, viva
+scores: frankel
+protocols: implanted-stimulator, sci-acute, dbs-selection
+consent: scs, dbs
+---
+Examiners ask this to see whether you can separate proof from headlines. Say the number of people in each study.
+
+# What is the difference from deep brain stimulation?
+Deep brain stimulation sends pulses into a circuit. A brain-computer interface reads activity, decodes it and drives something else. A brain-spine interface does both: it reads the motor cortex and stimulates the cord.
+
+# Name the parts of a brain-spine interface
+Recording grid over the leg motor cortex, decoder, pulse generator, and a paddle over the lumbosacral cord. [nt_lorach]
+
+# How does stimulation of the cord produce movement?
+It excites large sensory fibres in the dorsal roots as they enter. These raise the excitability of motor neurones through spinal reflexes, so that weak descending signals become effective. It does not stimulate the muscle or the motor neurone directly.
+
+# Why does an injury called complete respond at all?
+Many such injuries leave a few intact fibres that are too weak to show on examination.
+
+# Where can the recording electrode sit?
+Table: Risk and signal
+| Place | Signal | Risk |
+| Scalp | Poorest | None |
+| Outside the dura | Fair | Infection |
+| Under the dura | Good | Infection, subdural blood |
+| Superior sagittal sinus | Fair | Sinus thrombosis |
+| In the cortex | Best | Bleeding, scar and loss of signal |
+
+# What is the evidence?
+- Brain to spine: one person with an incomplete C5 to C6 injury walked with crutches by his own wish. One implant was infected. [nt_lorach]
+- Epidural stimulation: three people with complete loss stood and stepped within a day, with support. [nt_rowald]
+- Through the skin: 72% of 60 people gained arm strength and function, with no sham group. [nt_moritz]
+- Speech: one man reached 97.5% of words right. [nt_card]
+
+# Who would you not refer?
+A conus or cauda equina injury, because the motor neurones or roots to be driven are lost. Also active infection or pressure sores, severe osteoporosis, and a patient who expects a cure.
+
+# Which complications would you quote?
+Infection, haemorrhage, lead movement or fracture, loss of signal, seizures, CSF leak, falls and fractures in training, and removal of the device.
+
+# Is any of it approved?
+One implant for grasp was approved in China in March 2026. None for movement or speech has full approval in the United States, as checked on 1 January 2027. [nt_neo,nt_status]
+
+# What are the ethical questions?
+False hope, privacy of brain data, who maintains the device when the trial or company ends, fair access, and a consent that a severely paralysed person can give freely.
+
+verify: Approvals change quickly. Check them in the week of the examination.
+
 === ns-epilepsy-surgery
 title: Epilepsy surgery work-up
 area: Functional and epilepsy surgery

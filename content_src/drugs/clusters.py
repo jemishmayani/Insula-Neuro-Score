@@ -7,7 +7,7 @@ theme or in two, or if a linked score or consent procedure does not exist."""
 CLUSTERS = [
     ("stroke", "Stroke and vascular", "stroke", ["ais-reperfusion", "stroke-early-care", "ich-management", "sah-management", "cvt", "pres-rcvs", "cerebrovascular", "bp-targets", "stroke-secondary", "carotid-stenosis", "cervical-dissection", "unruptured-aneurysm", "avm-cavernoma", "moyamoya"]),
     ("trauma", "Head injury and raised ICP", "tbi", ["tbi-initial", "mild-head-injury", "icp-tiers", "osmotherapy", "csdh", "open-skull-fracture", "child-neuro-emergencies", "psh"]),
-    ("spine", "Spine", "spine", ["sci-acute", "cspine-clearance", "thoracolumbar-fracture", "spinal-emergencies", "spinal-infection", "transverse-myelitis", "cervical-myelopathy", "sciatica", "neurogenic-bladder-bowel"]),
+    ("spine", "Spine", "spine", ["sci-acute", "cspine-clearance", "thoracolumbar-fracture", "spinal-emergencies", "spinal-infection", "transverse-myelitis", "cervical-myelopathy", "sciatica"]),
     ("seizures", "Seizures and epilepsy", "seizure", ["status", "status-refractory", "first-seizure", "epilepsy-asm", "asm-prophylaxis", "febrile-seizure", "epilepsy-pregnancy", "eclampsia", "asm-rash", "phenytoin-levels"]),
     ("infection", "Infection", "infection", ["meningitis", "brain-abscess", "encephalitis", "tb-meningitis", "crypto-meningitis", "neurocysticercosis", "cerebral-malaria", "toxoplasmosis", "tetanus", "rabies", "vancomycin-levels", "prophylaxis"]),
     ("clotting", "Bleeding and clotting", "ich", ["reversal", "periop-antithrombotic", "lp-antithrombotic", "vte-neuro", "pulmonary-embolism", "hit", "transfusion-brain"]),
@@ -16,8 +16,11 @@ CLUSTERS = [
     ("hormones", "Hormones and steroids", "pill", ["steroids", "steroid-cover", "pituitary-apoplexy", "prolactinoma", "acromegaly-cushing"]),
     ("icu", "Neurocritical care", "icu", ["coma", "ventilation-brain", "sepsis-neuro", "fever-neuro", "nutrition-neuro", "anaphylaxis", "icu-sedation", "delirium", "alcohol-withdrawal", "nms-serotonin", "status-dystonicus", "opioid-reversal", "neurotoxic-poisoning", "post-arrest", "brain-death"]),
     ("neuromuscular", "Neuromuscular and immune", "nerve", ["neuromuscular", "gbs-acute", "mg-management", "cidp", "periodic-paralysis", "ms-nmosd-relapse"]),
-    ("neurology", "Headache, movement and general neurology", "neurology", ["acute-migraine", "headache-prevention", "trigeminal-neuralgia", "giant-cell-arteritis", "low-pressure-headache", "iih", "acute-vertigo", "pd-treatment", "pd-nbm", "neuropathic-spasticity", "bells-palsy", "wernicke", "b12-deficiency", "hepatic-encephalopathy", "wilson"]),
+    ("neurology", "Headache, movement and general neurology", "neurology", ["acute-migraine", "headache-prevention", "trigeminal-neuralgia", "low-pressure-headache", "iih", "acute-vertigo", "pd-treatment", "pd-nbm", "neuropathic-spasticity", "bells-palsy", "wernicke", "b12-deficiency", "hepatic-encephalopathy", "wilson"]),
+    ("bladder", "Bladder and bowel", "flask", ["urinary-retention", "neurogenic-bladder-medicines", "catheter-infection", "neurogenic-bladder-bowel"]),
+    ("vasculitis", "Vasculitis and secondary headache", "neurology", ["headache-red-flags", "thunderclap-headache", "vasculitis-headache", "giant-cell-arteritis", "cns-vasculitis", "systemic-vasculitis-neuro", "infectious-vasculitis", "pachymeningitis"]),
     ("surgery", "Neurosurgery: around the operation", "skull", ["evd-shunt", "nph", "myelomeningocele", "neuro-oncology", "brain-metastases", "pain-neurosurgery", "local-anaesthetic", "ponv-craniotomy"]),
+    ("implants", "Stimulators and pumps", "nerve", ["implanted-stimulator", "stimulator-problems", "itb-emergency", "dbs-selection", "scs-selection"]),
     ("anaesthesia", "Neuro anaesthesia", "anaes", ["rsi-brain", "craniotomy-anaes", "awake-craniotomy", "aneurysm-anaes", "posterior-fossa-anaes", "pituitary-anaes", "spine-anaes", "inr-anaes",
                                                 "neuromonitoring-anaes", "anaes-brain-physiology", "vae", "malignant-hyperthermia"]),
 ]
@@ -27,6 +30,8 @@ URGENT = [("status", "Status epilepticus"), ("icp-tiers", "Raised ICP"), ("ais-r
           ("sah-management", "Subarachnoid haemorrhage"), ("tbi-initial", "Head injury"), ("sci-acute", "Spinal cord injury"), ("reversal", "Reverse anticoagulants")]
 
 SCORES = {
+    "thunderclap-headache": ["ottawasah", "wfns"], "cns-vasculitis": ["nihss", "mrs"],
+    "dbs-selection": ["hoehnyahr"], "itb-emergency": ["mas"],
     "coma": ["gcs", "gcsp", "pupils"], "mild-head-injury": ["gcs", "cchr", "pecarnu2", "pecarn2"], "cspine-clearance": ["nexus", "ccsr", "andersondalonzo", "slic"], "thoracolumbar-fracture": ["tlics", "mrc"], "sepsis-neuro": ["sofa"],
     "unruptured-aneurysm": ["phases"], "avm-cavernoma": ["spetzler"], "moyamoya": ["suzuki"], "acromegaly-cushing": ["knosp", "hardy"], "transverse-myelitis": ["mrc"], "cervical-dissection": ["nihss"], "carotid-stenosis": ["abcd2", "nihss"],
     "nph": ["evans"], "cervical-myelopathy": ["mjoa", "nurick"], "sciatica": ["pfirrmann", "mrc"], "brain-metastases": ["gpa", "kps", "ecog"], "cerebral-malaria": ["gcs"], "toxoplasmosis": ["gcs"],
@@ -40,6 +45,9 @@ SCORES = {
     "rsi-brain": ["mallampati", "cormack", "gcs"], "neuropathic-spasticity": ["mas", "mts"], "post-arrest": ["gcs"], "evd-shunt": ["evans", "fohr"], "brain-abscess": ["gcs"], "spinal-infection": ["frankel", "mrc"], "open-skull-fracture": ["gcs"], "child-neuro-emergencies": ["gcs", "pecarnu2", "pecarn2", "cpp"], "spine-anaes": ["mallampati"],
 }
 CONSENT = {
+    "cns-vasculitis": ["brain-biopsy", "dsa", "lumbar-puncture"], "thunderclap-headache": ["lumbar-puncture", "dsa"], "vasculitis-headache": ["temporal-artery-biopsy", "dsa", "lumbar-puncture"], "systemic-vasculitis-neuro": ["nerve-biopsy", "emg-ncs"], "infectious-vasculitis": ["lumbar-puncture"], "pachymeningitis": ["brain-biopsy"],
+    "urinary-retention": ["urinary-catheter"], "catheter-infection": ["urinary-catheter"], "neurogenic-bladder-medicines": ["botox"],
+    "implanted-stimulator": ["dbs", "scs", "vns", "rns"], "stimulator-problems": ["dbs", "scs", "infected-flap-washout"], "itb-emergency": ["itb-pump", "lumbar-puncture"], "dbs-selection": ["dbs", "lesioning"], "scs-selection": ["scs", "pns"],
     "unruptured-aneurysm": ["aneurysm-clipping", "coiling", "dsa"], "avm-cavernoma": ["avm-excision", "cavernoma", "srs", "dsa"], "carotid-stenosis": ["cea", "cas"], "moyamoya": ["moyamoya-edas", "ecic-bypass"], "acromegaly-cushing": ["transsphenoidal"], "myelomeningocele": ["mmc-repair", "vp-shunt", "etv-cpc"],
     "ventilation-brain": ["tracheostomy", "perc-tracheostomy", "intubation"], "transfusion-brain": ["transfusion"], "thoracolumbar-fracture": ["spine-fracture-fixation", "vertebroplasty"], "cspine-clearance": ["cvj-fixation", "spine-fracture-fixation"], "transverse-myelitis": ["lumbar-puncture", "plasma-exchange"], "neurogenic-bladder-bowel": ["urinary-catheter"], "febrile-seizure": ["lumbar-puncture"], "nutrition-neuro": ["ng-tube"], "status-dystonicus": ["dbs", "itb-pump"],
     "nph": ["vp-shunt", "lumbar-drain", "va-vpl-shunt"], "cervical-myelopathy": ["acdf", "cervical-laminectomy", "cervical-laminoplasty"], "sciatica": ["lumbar-discectomy"], "trigeminal-neuralgia": ["mvd", "percutaneous-tn", "srs"],

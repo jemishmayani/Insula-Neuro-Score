@@ -1,0 +1,73 @@
+{
+ "summary": "Darifenacin acts mainly on the M3 receptor of the bladder and spares memory in short studies. Constipation is its weak point, which matters in a neurogenic bowel.",
+ "adult": [
+  {
+   "for": "Overactive bladder; neurogenic overactivity (off-label)",
+   "routes": [
+    {
+     "route": "Oral, extended-release",
+     "lines": [
+      "7.5 mg once a day",
+      "After 2 weeks, 15 mg once a day if needed"
+     ]
+    }
+   ]
+  }
+ ],
+ "paeds_note": "It is not established in children.",
+ "renal": [
+  "No change is needed."
+ ],
+ "hepatic": [
+  "Moderate disease: no more than 7.5 mg a day.",
+  "Severe disease: not advised."
+ ],
+ "pregnancy": [
+  "Use it only when clearly needed."
+ ],
+ "lactation": [
+  "It is not known whether it passes into milk."
+ ],
+ "moa": "It blocks the M3 receptor, which makes the bladder muscle contract.",
+ "adverse": {
+  "common": [
+   "Dry mouth, constipation and blurred vision are common."
+  ],
+  "serious": [
+   "Urine retention can occur.",
+   "Confusion can occur, above all in older people.",
+   "Angioedema is rare."
+  ]
+ },
+ "interactions": [
+  "Ketoconazole, clarithromycin and other strong CYP3A4 blockers: no more than 7.5 mg a day.",
+  "It raises flecainide and tricyclic antidepressants.",
+  "Other antimuscarinics, such as amitriptyline and trihexyphenidyl, add to dry mouth, constipation and confusion.",
+  "It opposes donepezil and rivastigmine."
+ ],
+ "contra": [
+  "Do not give it in urine retention, unless the bladder is emptied by catheter.",
+  "Do not give it in gastric retention or uncontrolled narrow-angle glaucoma."
+ ],
+ "cautions": [
+  "Measure the urine left after voiding before and after starting.",
+  "In spinal injury at T6 or above, a full bladder can cause dysreflexia.",
+  "Treat constipation before starting it."
+ ],
+ "admin": [
+  "Swallow it whole."
+ ],
+ "monitor": [
+  "Check residual urine at 2 to 4 weeks, and bowels and memory at each visit."
+ ],
+ "refs": [
+  "r14_darifenacin",
+  "p9_eauneuro"
+ ],
+ "check": [
+  "Dose not checked line by line against the current label",
+  "Only the dose sections of the label were re-read for this page. Check the rest against the label"
+ ],
+ "paeds": [],
+ "boxed": []
+}

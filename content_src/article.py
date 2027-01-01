@@ -17,7 +17,7 @@ A file is a header of `key: value` lines, a line with `---`, and the body:
     verify: something the reader should check for themselves (collected in one folded list at the end)
 
 parse() returns (meta, body, verify, sources used in reading order). Body blocks, as shipped in the JSON:
-    {"h": text}  {"p": segments}  {"ul": [segments]}  {"ol": [segments]}  {"w": segments}
+    {"h": text}  {"p": segments}  {"ul": [segments]}  {"ol": [segments], "n": first number if not 1}  {"w": segments}
     {"t": {title, cols, rows, src, note}}  {"tool": true}
 where segments is a list of [text, [source ids]]."""
 import re
@@ -61,7 +61,9 @@ def parse(raw, where=""):
         if not ln: gap = True; continue
         if ln.startswith("# "): blocks.append({"h": ln[2:].strip()})
         elif ln.startswith("- "): add("ul", segments(ln[2:]))
-        elif re.match(r"\d+\. ", ln): add("ol", segments(ln.split(". ", 1)[1]))
+        elif re.match(r"\d+\. ", ln):
+            had = len(blocks); add("ol", segments(ln.split(". ", 1)[1])); n = int(ln.split(".", 1)[0])
+            if len(blocks) > had and n > 1: blocks[-1]["n"] = n   # the list goes on after a table or bullets: keep its number
         elif ln.startswith("! "): add("w", segments(ln[2:]))
         elif ln.startswith("verify: "): verify.append(ln[8:].strip())
         elif re.match(r"\{(figure|live):[a-z0-9-]+\}$", ln): blocks.append({"fig" if ln[1] == "f" else "live": ln[1:-1].split(":")[1]})

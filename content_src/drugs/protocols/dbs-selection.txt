@@ -1,0 +1,51 @@
+title: Deep brain stimulation: who should be referred
+group: Neurology & stroke
+summary: Who gains, who does not, which target, and what to tell the patient about risk.
+keywords: dbs selection, deep brain stimulation candidate, levodopa challenge, stn or gpi, essential tremor surgery, dystonia surgery, capsit, focused ultrasound, parkinson surgery
+drugs: levodopa-carbidopa, apomorphine, propranolol, primidone, trihexyphenidyl, clopidogrel, warfarin
+---
+It treats symptoms and does not slow the disease. The best result comes from choosing the right patient: in one review over 30% of failures came from a wrong indication. [p9_bron]
+
+# Parkinson's disease
+One rule explains most of it: what levodopa improves, the stimulator improves. Tremor is the exception, and can respond even when levodopa fails.
+
+Table: Good or poor candidate [p9_bron,p9_521]
+| | Refer | Think again |
+| Diagnosis | Parkinson's disease, usually 5 years or more | Atypical parkinsonism, or under 5 years without clear fluctuations |
+| Levodopa test | Motor score better by 30% or more | Poor response, except tremor |
+| Main trouble | Off time, dyskinesia, tremor | Falls, speech, swallowing or freezing while "on" |
+| Mind | Normal or near normal | Dementia, active psychosis, severe depression |
+| Age | Under about 70 to 75, by fitness | Frail, or serious illness |
+| Brain MRI | Normal for age | Severe shrinkage or many infarcts |
+| Support | Family, and can come for programming | Cannot attend |
+
+A simple signal to refer is 5-2-1: levodopa 5 or more times a day, 2 hours or more of off time, or 1 hour or more of troublesome dyskinesia. [p9_521]
+
+Do not wait until the end. In EARLYSTIM, patients with early fluctuations had better quality of life with stimulation than with medicines alone. [p9_early]
+
+# Before the decision
+1. Neurologist, neurosurgeon and psychologist see the patient together.
+2. Levodopa test: motor score after 12 hours without medicine, and again after a dose larger than the usual morning one.
+3. Memory and mood tests. Ask about suicide, gambling and other strong urges.
+4. MRI. Blood pressure under control. Plan for aspirin, clopidogrel and anticoagulants.
+
+# Which target?
+Table: Target by disease [p9_cnsdbs,p9_bron]
+| Disease | Target | Note |
+| Parkinson's disease | Subthalamic nucleus or internal pallidum | Equal for movement. Subthalamic when the aim is less medicine; pallidum often when dyskinesia, mood or memory is the worry |
+| Essential tremor | Ventral intermediate thalamus | After propranolol and primidone fail |
+| Dystonia | Internal pallidum | Genetic and isolated types do best. Gain builds over months |
+
+# What to tell the patient
+- More good hours in the day, less tremor and dyskinesia. Not a cure.
+- Bleeding in the brain in about 1 to 2%, lasting harm in fewer. Infection in about 2 to 5%.
+- Speech and balance can become worse. Mood can change, and suicide has been reported, so the family should watch.
+- Programming takes 3 to 6 months and many visits.
+- Battery change every 3 to 5 years, or a rechargeable one. Cost and distance matter.
+- Rules for MRI and diathermy for life.
+
+# Other choices
+Levodopa gel into the bowel, apomorphine infusion, and focused ultrasound or radiofrequency lesioning on one side. A lesion needs no device, but it is permanent.
+
+! A poor response to a proper levodopa dose is the strongest reason not to operate.
+verify: Age limits, scores and risks vary between centres. Use your own centre's results when you counsel.

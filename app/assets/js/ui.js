@@ -608,7 +608,7 @@
       if (warn && !b.w) { out += "</div>"; warn = false; }
       if (b.h) out += '<h3 class="art-h" id="art-' + (++n) + '">' + esc(b.h) + "</h3>";
       else if (b.p) { out += "<p" + (lead ? ' class="art-lead"' : "") + ">" + artSegs(b.p, o) + "</p>"; lead = false; }
-      else if (b.ul || b.ol) { var k = b.ul ? "ul" : "ol"; out += "<" + k + ">" + b[k].map(function (x) { return "<li>" + artSegs(x, o) + "</li>"; }).join("") + "</" + k + ">"; }
+      else if (b.ul || b.ol) { var k = b.ul ? "ul" : "ol"; out += "<" + k + (b.n ? ' start="' + b.n + '" style="counter-reset:step ' + (b.n - 1) + '"' : "") + ">" + b[k].map(function (x) { return "<li>" + artSegs(x, o) + "</li>"; }).join("") + "</" + k + ">"; }
       else if (b.w) { if (!warn) { out += '<div class="art-warn" role="note" aria-label="Caution">'; warn = true; } out += "<p>" + artSegs(b.w, o) + "</p>"; }
       else if (b.t) out += ArtTable(b.t, o);
       else if (b.fig) out += global.Diagrams ? global.Diagrams.html(b.fig) : "";
