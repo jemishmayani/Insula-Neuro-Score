@@ -3,6 +3,19 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.50.0] - 2027-01-01
+
+### Added
+- **Brain and spine implants:** Library pages on the brain-spine interface, brain-computer interfaces, spinal stimulation after cord injury, the trials side by side and who may be suitable, with two drawings. Protocols for a patient with an implanted stimulator, stimulator problems, the baclofen pump emergency, and referral for deep brain and spinal cord stimulation.
+- **Bladder:** Library pages on how the bladder works, neurogenic bladder by level and by disease, assessment and urodynamics, with two drawings. Protocols for urine retention, bladder medicines and botulinum toxin, and catheter infection.
+- **Vasculitis and secondary headache:** protocols for headache red flags, thunderclap headache, headache from vasculitis, primary angiitis of the central nervous system, systemic vasculitis with Behçet disease and lupus, infections that cause vasculitis, and hypertrophic pachymeningitis. A comparison of vasculitis, vasoconstriction and atherosclerosis.
+- **6 medicines (405 in all):** mirabegron, tolterodine, trospium, darifenacin, bethanechol, alfuzosin.
+- **3 viva notes** and **2 leaflets** in four languages: "Can a chip make me walk again?" and emptying the bladder with a catheter yourself.
+- Now 149 protocols in 16 themes and 94 Library pages.
+
+### Fixed
+- In some protocols the step numbers started again at 1 after a table or a list. They now go on.
+
 ## [0.49.0] - 2027-01-01
 
 ### Added
