@@ -3,6 +3,18 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.48.0] - 2027-01-01
+
+### Added
+- **36 medicines (399 in all):** amlodipine, telmisartan, midodrine, fondaparinux, moxifloxacin, nitrofurantoin, levocarnitine, caffeine, escitalopram, sertraline, mirtazapine, risperidone, melatonin, rufinamide, procarbazine, carboplatin, ciclosporin, siponimod, tamsulosin, metformin, acenocoumarol, dalteparin, activated prothrombin complex concentrate, recombinant factor VIIa, aminocaproic acid, insulin glargine, nalbuphine, bisacodyl, venlafaxine, aripiprazole, tobramycin, selumetinib, dabrafenib, trametinib, opicapone, inebilizumab.
+- **Reversing antithrombotic drugs:** rows for dalteparin, fondaparinux, argatroban, bivalirudin, alteplase, tenecteplase, tirofiban, eptifibatide and cangrelor. Acenocoumarol is reversed as warfarin. A table for a high INR without bleeding. The page now says that andexanet left the US market in December 2025.
+- **Heparin-induced thrombocytopenia:** a new protocol with the 4Ts score as a table, what to stop and what to give in its place.
+- **Lumbar puncture and spinal procedures on blood thinners:** a new protocol with when to stop and restart each medicine.
+
+### Changed
+- New groups: diabetes medicines, and bladder medicines (alpha blockers).
+- In protocol tables a long drug name no longer touches the next column.
+
 ## [0.47.0] - 2026-12-31
 
 ### Fixed: could have given a wrong amount
