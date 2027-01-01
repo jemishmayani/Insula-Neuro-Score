@@ -3,6 +3,17 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.49.0] - 2027-01-01
+
+### Added
+- **26 protocols (134 in all).**
+- **Neurocritical care:** the unconscious patient, ventilation and tracheostomy, sepsis, fever, feeding and stress ulcer prevention, anaphylaxis, alcohol withdrawal, acute dystonia and status dystonicus.
+- **Head injury and spine:** mild head injury and concussion, clearing the cervical spine, thoracic and lumbar fractures, transverse myelitis, bladder and bowel care after spinal cord injury.
+- **Stroke and vascular:** unruptured aneurysm, brain AVM and cavernoma, carotid stenosis, carotid and vertebral dissection, moyamoya disease.
+- **Seizures:** febrile seizure, epilepsy in pregnancy, rash on an antiseizure medicine.
+- **Others:** animal bite and rabies, blood transfusion, pulmonary embolism after neurosurgery, acromegaly and Cushing disease, newborn with myelomeningocele.
+- Each page links to its medicines, scores and consent forms where the app has them.
+
 ## [0.48.0] - 2027-01-01
 
 ### Added
