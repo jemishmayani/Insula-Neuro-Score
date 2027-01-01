@@ -1,0 +1,54 @@
+title: Brain AVM and cavernoma
+group: Stroke
+summary: What to do after a bleed, when to leave it alone, and the real yearly risk of bleeding.
+keywords: avm, arteriovenous malformation, cavernoma, cavernous malformation, spetzler martin, aruba, radiosurgery, brainstem cavernoma, dural fistula
+drugs: levetiracetam, lamotrigine, mannitol, labetalol, nicardipine, dexamethasone
+---
+# Arteriovenous malformation
+Table: Yearly risk of bleeding [p8_ahaavm]
+| State | Each year |
+| Never bled | About 2% |
+| Has bled | About 4 to 5%, higher in the first year |
+| Deep site, deep drainage, aneurysm on a feeder | Higher |
+Note: Rough lifetime risk in percent is 105 minus the age in years, if it has never bled.
+
+# AVM after a bleed
+1. Treat as an intracerebral haemorrhage: blood pressure, intracranial pressure and seizures.
+2. CT angiography at once, then catheter angiography. A haematoma can hide the lesion, so repeat it after 6 to 12 weeks if the first is negative in a young patient.
+3. Life in danger: remove the clot, and leave the lesion alone unless it is small and on the surface. Plan the rest later.
+4. Stable: definite treatment is often planned after 4 to 6 weeks. Secure an aneurysm that bled early.
+
+# AVM: which treatment?
+Table: By Spetzler-Martin grade [p8_ahaavm]
+| Grade | Usual plan |
+| 1 and 2 | Surgery, if the patient is fit |
+| 3 | Decide case by case: surgery, radiosurgery, or both with embolisation |
+| 4 and 5 | Mostly leave alone. Treat an aneurysm or repeated bleeding |
+
+Radiosurgery suits small, deep lesions under 3 cm. It takes 2 to 3 years to work, and bleeding can happen until then. Embolisation rarely cures alone.
+
+# AVM that never bled
+In the ARUBA trial, treatment led to more strokes and deaths than medical care alone, and the gap remained at 50 months. [p8_aruba] Few low-grade lesions had surgery in that trial, and follow-up was short for a lifelong risk. So for a young patient with a small, easy lesion, treatment is still reasonable. For most others, control seizures and blood pressure, and watch.
+
+# After AVM removal
+Keep systolic pressure at 100 to 140 mmHg for some days, because the brain around it can swell or bleed.
+
+# Cavernoma
+A cluster of thin-walled vessels with slow flow. Angiography is normal. MRI with a blood-sensitive sequence shows a popcorn shape with a dark rim. Many lesions suggest a family form: offer genetic advice.
+
+Table: Risk of bleeding over 5 years [p8_horne]
+| First seen with | Not in the brainstem | In the brainstem |
+| No bleed or deficit | 4% | 8% |
+| Bleed or deficit | 18% | 31% |
+
+The risk falls after the first 2 years.
+
+- Silent: leave it. MRI if something changes.
+- Seizures: an antiseizure medicine first. Surgery early if they go on and the lesion is the cause; remove the stained rim where safe.
+- A bleed at a place that can be reached: consider surgery.
+- Brainstem: surgery after a second bleed, or one severe bleed, when it reaches the surface. In skilled hands only.
+- Leave a neighbouring developmental venous anomaly alone. It drains normal brain.
+- Aspirin and anticoagulants are probably safe when there is a good reason. [p8_ccm]
+
+! Young patient, lobar haematoma, no high blood pressure: look for a vascular lesion before you call it hypertensive.
+verify: The 2025 cavernous malformation guideline was seen as its abstract only. Check its advice on surgery and medicines.

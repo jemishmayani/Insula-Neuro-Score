@@ -1,0 +1,52 @@
+title: Rash on an antiseizure medicine
+group: Epilepsy
+summary: Is it mild, Stevens-Johnson syndrome or DRESS? What to stop, and what to give in its place.
+keywords: rash, stevens johnson, sjs, ten, toxic epidermal necrolysis, dress, drug hypersensitivity, phenytoin rash, carbamazepine rash, lamotrigine rash, hla b 1502
+drugs: phenytoin, carbamazepine, lamotrigine, oxcarbazepine, phenobarbital, levetiracetam, clobazam, lorazepam, valproate, prednisolone, ciclosporin, lacosamide
+---
+Phenytoin is given to many neurosurgical patients, and a rash follows in about 1 in 20. Most are mild. A few kill.
+
+# Look for danger today
+Stop the medicine at once and admit if there is any of these:
+- Fever, facial swelling or swollen glands.
+- Sores in the mouth, eyes or genitals.
+- Painful skin, blisters, dark target spots, or skin that slides off when rubbed.
+- Raised eosinophils, liver enzymes or creatinine.
+
+Table: Three patterns [p8_sjs,p8_dress]
+| | Mild rash | SJS or TEN | DRESS |
+| Starts after | 1 to 2 weeks | 4 days to 4 weeks | 2 to 8 weeks |
+| Skin | Flat pink, itchy | Dark painful spots, blisters, peeling | Widespread, swollen face |
+| Mouth and eyes | Clear | Two or more sites sore | Mild or clear |
+| Organs | Normal | Lungs, kidneys, sepsis | Liver, kidney, heart, lung |
+| Deaths | None | About 1 in 10; 1 in 3 or more when over 30% of skin is lost | About 1 in 20 |
+Note: SJS is Stevens-Johnson syndrome. TEN is toxic epidermal necrolysis, the same disease with more skin lost. DRESS is a drug reaction with eosinophilia and systemic signs.
+
+# Which medicines?
+High risk: phenytoin, carbamazepine, lamotrigine, oxcarbazepine, phenobarbital, zonisamide. They cross-react, so never change from one to another of these.
+Low risk: levetiracetam, clobazam, valproate, gabapentin, pregabalin, topiramate.
+
+# What to do
+1. Stop the medicine the same day, even if seizures are a risk.
+2. Cover with lorazepam or clobazam, and load levetiracetam.
+3. Avoid valproate while the liver is inflamed. It also doubles the level of lamotrigine.
+4. Blood count with eosinophils, liver, kidney, glucose. Photograph the skin.
+5. Call a dermatologist. Call an eye doctor the same day for sore eyes.
+
+# Severe skin loss
+- Care as for a burn: warm room, clean sheets, non-stick dressings, little handling.
+- Fluids by urine output. Feed by tube. Good pain relief.
+- No preventive antibiotics. Culture and treat infection early.
+- Ciclosporin is used in many centres. The value of steroids and immunoglobulin is not settled. [p8_sjs]
+
+# DRESS
+Prednisolone 0.5 to 1 mg/kg a day when organs are affected, reduced over 6 to 12 weeks. It comes back if stopped early. Check the liver, heart and thyroid for months. [p8_dress]
+
+# Prevent it
+- Test HLA-B*15:02 before carbamazepine in people of Asian origin where the test exists. If it is positive, avoid carbamazepine, oxcarbazepine and phenytoin. [p8_hla]
+- Raise lamotrigine slowly, and at half the speed with valproate.
+- Prefer levetiracetam for short prevention after surgery. Stop it on time.
+- Write the allergy on the chart, and give the patient a card. Warn relatives.
+
+! Radiotherapy to the head with phenytoin can cause a severe rash that starts on the scalp. Change the medicine first.
+verify: How common HLA-B*15:02 is varies between regions of India. Ask whether your laboratory offers the test.

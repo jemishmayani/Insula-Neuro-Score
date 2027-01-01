@@ -1,0 +1,51 @@
+title: Acute transverse myelitis
+group: Spine
+summary: Rule out compression first. Then tell inflammation from a cord stroke, and start steroids early.
+keywords: transverse myelitis, acute myelopathy, paraplegia non traumatic, letm, cord infarct, spinal stroke, aquaporin 4, mog, acute flaccid paralysis
+drugs: methylprednisolone, prednisolone, rituximab, cyclophosphamide, aciclovir, pantoprazole, enoxaparin
+---
+Weak legs, a level on the trunk and bladder trouble that grow over hours to days. The first job is to prove that nothing is pressing on the cord.
+
+# First day
+1. MRI of the whole spine with contrast, at once. Compression needs a surgeon and not a steroid.
+2. If there is no compression: MRI of the brain with contrast.
+3. Lumbar puncture: cells, protein, glucose, oligoclonal bands, viral PCR, and TB tests.
+4. Blood before treatment: aquaporin-4 and MOG antibodies by cell-based assay, B12, HIV, syphilis, ANA, and copper if the diet or surgery suggests it.
+
+# How fast did it come?
+Table: Time to the worst point [p8_tmcwg]
+| Time | Think of |
+| Under 4 hours | Stroke of the cord, or bleeding |
+| 4 hours to 21 days | Inflammation (myelitis) |
+| Over 21 days | Tumour, fistula, B12 or copper lack, sarcoid, HIV |
+
+# What the MRI suggests
+Table: Pattern and cause
+| MRI | Likely |
+| Short, at the edge, one side | Multiple sclerosis |
+| Three vertebrae or more, central, swollen | NMOSD with aquaporin-4 |
+| Long, or in the conus, sometimes H-shaped | MOG antibody disease |
+| Front of the cord, two bright dots, sudden onset | Stroke of the cord |
+| Flow voids behind the cord, slow onset | Dural fistula. Steroids can make it worse |
+| Long, with enhancement at the back | Sarcoidosis |
+
+# Treatment
+1. Methylprednisolone 1 g IV once a day for 3 to 5 days. In a child 30 mg/kg, up to 1 g. Do not wait for antibody results. [p8_aantm]
+2. Give aciclovir too until PCR is negative if there is fever, a rash or many cells.
+3. Plasma exchange, 5 to 7 sessions, if there is no clear gain in 3 to 5 days. Start it at once in severe weakness or likely NMOSD. [p8_aantm]
+4. Then oral prednisolone with a slow taper in NMOSD and MOG disease.
+5. NMOSD needs long-term prevention from the first attack. Start planning in hospital.
+
+In India also test for tuberculosis before and during high-dose steroids, and treat worms (Strongyloides) where likely.
+
+# Care of the cord patient
+- Bladder: scan, and a catheter if over 400 to 500 mL is held.
+- Breathing: vital capacity in a cervical lesion.
+- Blood pressure: low in high lesions, and sudden surges later.
+- Skin, bowels and prevention of clots from day one.
+
+# Outlook
+About one third recover well, one third partly and one third little. Rapid onset, severe pain and no movement at the worst point are bad signs. Most gain comes in the first 3 months.
+
+! In a child with sudden floppy weakness, report acute flaccid paralysis to the polio surveillance officer.
+verify: MRI patterns overlap. Antibody tests can be negative after steroids or plasma exchange, so take blood first.

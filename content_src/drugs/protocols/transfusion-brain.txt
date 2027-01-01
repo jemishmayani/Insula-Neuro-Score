@@ -1,0 +1,45 @@
+title: Blood transfusion in brain injury and neurosurgery
+group: Neurocritical care
+summary: Haemoglobin targets after three recent trials, and platelet and plasma thresholds before surgery.
+keywords: transfusion, haemoglobin, anaemia, packed cells, prbc, platelets, plasma, threshold, hemotion, train, sahara, massive transfusion
+drugs: platelet-transfusion, fresh-frozen-plasma, cryoprecipitate, tranexamic-acid, calcium-gluconate, fibrinogen-concentrate, vitamin-k
+---
+In most intensive care patients a haemoglobin of 7 g/dL is safe. An injured brain may need more, because it cannot increase its blood flow.
+
+# Red cells: what the trials found
+Table: Higher or lower haemoglobin in acute brain injury [p8_hemotion,p8_train,p8_sahara]
+| Trial | Compared | Poor outcome, higher and lower target |
+| Head injury, 742 patients | 10 and 7 g/dL | 68.4% and 73.5%; not significant |
+| Head injury, subarachnoid and intracerebral haemorrhage, 850 patients | 9 and 7 g/dL | 62.6% and 72.6%; significant |
+| Subarachnoid haemorrhage, 742 patients | 10 and 8 g/dL | 33.5% and 37.7%; not significant |
+
+All three lean the same way. A fair reading is to keep haemoglobin at 9 g/dL or more in the first days of a severe brain injury, if the heart and lungs can take the volume.
+
+# How to give red cells
+- One unit at a time if there is no bleeding. Each raises haemoglobin by about 1 g/dL in an adult. In a child give 10 mL/kg.
+- Each unit over 2 to 3 hours, and never over 4 hours from the fridge.
+- Watch for overload and lung injury in the next 6 hours, above all after subarachnoid haemorrhage.
+- Take fewer and smaller blood samples. Give iron where it is lacking.
+
+# Platelets and clotting before a procedure
+Table: Usual lowest values [p8_bsh_plt]
+| Procedure | Platelets | Clotting |
+| Craniotomy, spinal surgery inside the canal | 100 | INR 1.4 or less |
+| External ventricular drain or pressure monitor | 100 | INR 1.4 or less |
+| Lumbar puncture | 40 to 50 | INR 1.4 or less |
+| Central line | 20 | INR under 3 with ultrasound |
+| No bleeding, no procedure | 10 | No plasma for a number alone |
+Note: Platelets are in thousands per microlitre. One adult dose raises them by about 30.
+
+# When bleeding is heavy
+1. Call for the massive transfusion pack. Give red cells, plasma and platelets close to 1 to 1 to 1.
+2. Keep fibrinogen over 150 to 200 mg/dL with cryoprecipitate.
+3. Tranexamic acid 1 g over 10 minutes within 3 hours of an injury.
+4. Keep the patient warm. Give calcium: each few units of blood bind it.
+5. In a child, know the blood volume: about 80 mL/kg, and 90 mL/kg in a newborn. Craniosynostosis and tumour surgery can use much of it.
+
+# If a reaction starts
+Stop the transfusion, keep the line with saline, check the name and the bag, and call the blood bank. Fever, back pain and dark urine mean the wrong blood. Wheeze and low pressure mean anaphylaxis. Breathlessness means overload or lung injury.
+
+! Do not give platelets for spontaneous intracerebral haemorrhage on aspirin when no surgery is planned. See the reversal page.
+verify: The reading of 9 g/dL is a summary of the trials and not a guideline quotation. Some guidelines accept lower platelet counts for a lumbar puncture.

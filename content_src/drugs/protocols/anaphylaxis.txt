@@ -1,0 +1,41 @@
+title: Anaphylaxis, in the ward and in theatre
+group: Neurocritical care
+summary: Adrenaline first. Doses by age, what to do if it fails, and the usual causes in neurosurgery.
+keywords: anaphylaxis, allergy, allergic reaction, adrenaline, epinephrine, contrast reaction, drug reaction, tryptase, perioperative anaphylaxis
+drugs: adrenaline, noradrenaline, vasopressin, hydrocortisone, salbutamol, sodium-chloride-iv, ringers-lactate
+---
+Think of it when the airway, breathing or circulation fails suddenly after a drug, contrast, food or sting. Skin signs are absent in up to one patient in five, and hidden under drapes in theatre. [p8_rcuk]
+
+# On the ward
+1. Stop the trigger and call for help. Lay the patient flat with the legs raised. If breathing is hard, let them sit.
+2. Give adrenaline into the muscle of the outer thigh.
+3. Give high-flow oxygen and a fast IV fluid bolus: 500 to 1000 mL in an adult, 10 mL/kg in a child.
+4. If there is no improvement after 5 minutes, repeat the adrenaline.
+
+Table: Adrenaline into the muscle, 1 mg/mL (1 in 1000) [p8_rcuk]
+| Age | Dose | Volume |
+| Over 12 years and adults | 500 mcg | 0.5 mL |
+| 6 to 12 years | 300 mcg | 0.3 mL |
+| 6 months to 6 years | 150 mcg | 0.15 mL |
+| Under 6 months | 100 to 150 mcg | 0.1 to 0.15 mL |
+
+# In theatre, with monitoring
+1. Stop anaesthetic drugs that may be the cause, keep a light volatile, and give 100% oxygen.
+2. Adrenaline IV: 50 mcg in an adult or a child over 12 years (0.5 mL of 0.1 mg/mL). Under 12 years, 1 mcg/kg. [p8_periop]
+3. Repeat as needed. Start CPR if systolic pressure stays under 50 mmHg or there is no output.
+4. Cover an open brain or spine, and turn a prone patient early if the pressure does not recover.
+
+# If two doses fail
+Start an adrenaline infusion with expert help: 1 mg in 100 mL of 0.9% saline, at 0.5 to 1 mL/kg an hour through a peripheral line, adjusted to the response. [p8_rcuk] Keep giving the IM dose every 5 minutes until it runs. Give more fluid. Add noradrenaline or vasopressin. In a patient on a beta-blocker, give glucagon 1 mg IV. [p8_periop]
+
+Antihistamines treat only the itch. Steroids are not part of the first treatment. Neither should delay adrenaline. [p8_rcuk]
+
+# Usual causes in neurosurgery
+Muscle relaxants, antibiotics such as cefazolin, chlorhexidine (also on coated lines), contrast, protamine, blood products, latex and topical haemostats. Latex matters in children with spina bifida.
+
+# Afterwards
+- Tryptase: as soon as treatment allows, again at 1 to 2 hours and no later than 4 hours, and a baseline after 24 hours.
+- Watch for at least 6 hours, and for 12 hours or more after a severe reaction or two doses.
+- Write the suspected agents in the notes, refer to an allergy clinic, and tell the patient in writing.
+
+! Raised intracranial pressure is not a reason to hold back adrenaline. Low blood pressure harms the brain more.

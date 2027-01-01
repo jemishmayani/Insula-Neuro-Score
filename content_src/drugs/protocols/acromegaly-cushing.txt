@@ -1,0 +1,50 @@
+title: Acromegaly and Cushing disease
+group: Neurosurgery
+summary: How to prove the diagnosis, what to do before surgery, how to judge a cure, and which medicines follow.
+keywords: acromegaly, cushing, igf-1, growth hormone, acth, dexamethasone suppression, ipss, bipss, pituitary adenoma, hypercortisolism
+drugs: octreotide, lanreotide, pasireotide, pegvisomant, cabergoline, metyrapone, osilodrostat, hydrocortisone, dexamethasone, enoxaparin, spironolactone
+---
+# Acromegaly
+Growing hands and feet, a changed face, sweating, snoring, joint pain, carpal tunnel syndrome, diabetes and high pressure. The diagnosis is often 5 to 10 years late.
+
+1. IGF-1, compared with the range for age. Normal: the disease is very unlikely.
+2. Raised or doubtful: oral glucose test. Growth hormone that does not fall under 1 mcg/L (0.4 mcg/L with a sensitive test) supports it. [p8_acro]
+3. MRI of the pituitary, other pituitary hormones, visual fields.
+4. Glucose, echocardiogram, sleep study, colonoscopy.
+
+Treatment: surgery through the nose first. It cures about 8 in 10 small tumours and about half of large ones. If disease remains: octreotide or lanreotide, cabergoline if IGF-1 is only a little raised, then pegvisomant or pasireotide. Radiosurgery works over years. Aim for a normal IGF-1 for age, first checked at 12 weeks. [p8_acro]
+
+# Cushing syndrome: is it real?
+Ask about steroid tablets, creams, inhalers, joint injections and herbal medicines first. They are the commonest cause.
+
+Table: Screening tests; two should be abnormal [p8_cush]
+| Test | Abnormal |
+| 1 mg dexamethasone at 11 pm, cortisol at 8 am | Cortisol over 1.8 mcg/dL (50 nmol/L) |
+| Late-night saliva cortisol, twice | Above the laboratory range |
+| 24-hour urine free cortisol, twice | Above the range |
+Note: Oestrogen, phenytoin, carbamazepine and rifampicin give false results with dexamethasone. Alcohol, depression and severe illness raise cortisol.
+
+# Where is it coming from?
+1. ACTH low: adrenal. Scan the adrenals.
+2. ACTH normal or high: pituitary, or rarely another tumour. MRI of the pituitary.
+3. Adenoma of 10 mm or more: pituitary disease. None, or under 6 mm: sample the petrosal sinuses. Between these, decide case by case. [p8_cush]
+4. Petrosal to blood ACTH ratio of 2 or more before, or 3 or more after stimulation: pituitary.
+
+# Before surgery for Cushing disease
+- Cortisol makes clots, infection and poor healing. Give heparin around the operation.
+- Control potassium, glucose and pressure. Spironolactone helps.
+- Very high cortisol with psychosis, infection or low potassium: lower it first with metyrapone or osilodrostat.
+- Prevent Pneumocystis with co-trimoxazole when cortisol is very high.
+- Expect thin skin, weak bones and a difficult airway.
+
+# After surgery
+Table: Was it cured?
+| | Acromegaly | Cushing disease |
+| First days | Growth hormone under 1 mcg/L on day 1 or 2 is a good sign | Morning cortisol under 2 to 5 mcg/dL means remission |
+| Steroid | Only if cortisol is low | Needed for 6 to 12 months, until the axis wakes |
+| Later | IGF-1 at 12 weeks | Yearly test for life; 1 in 5 or more come back |
+
+Teach sick-day rules, and give a steroid card. If Cushing disease remains: surgery again, medicines, radiosurgery, or removal of both adrenals.
+
+! Low cortisol after surgery for Cushing disease is the aim. Missing the replacement is an adrenal crisis.
+verify: Cut-offs depend on the laboratory method. Agree the plan with an endocrinologist.

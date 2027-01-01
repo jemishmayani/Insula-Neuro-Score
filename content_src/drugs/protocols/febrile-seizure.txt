@@ -1,0 +1,49 @@
+title: Febrile seizure
+group: Epilepsy
+summary: Simple or complex, who needs a lumbar puncture, how to stop it, and what to tell the parents.
+keywords: febrile seizure, febrile convulsion, fever fit, child seizure, lumbar puncture in febrile seizure, clobazam prophylaxis
+drugs: midazolam, lorazepam, diazepam, clobazam, paracetamol, ibuprofen, levetiracetam, ceftriaxone
+---
+A seizure with fever between 6 months and 5 years of age, with no infection of the brain and no earlier seizure without fever. It affects 2 to 5% of children. [p8_aap11]
+
+# Stop it
+1. Turn the child on the side. Nothing in the mouth. Note the time.
+2. Most stop by themselves within 5 minutes.
+3. At 5 minutes give a benzodiazepine:
+- No line: midazolam 0.2 to 0.3 mg/kg into the cheek or nose, up to 10 mg.
+- With a line: lorazepam 0.1 mg/kg IV, up to 4 mg.
+4. Check glucose. If it goes on, follow the page on status epilepticus.
+
+# Simple or complex?
+Table: The difference [p8_aap11,p8_aocn22]
+| | Simple | Complex |
+| Type | Generalised | Focal, or weakness afterwards |
+| Length | Under 15 minutes | 15 minutes or more |
+| In 24 hours | Once | More than once |
+| Share | About 70% | About 30% |
+
+# Is it meningitis?
+This is the only question that matters on the first day. Lumbar puncture for: [p8_aap11,p8_aocn22]
+- Neck stiffness, a full fontanelle, a rash that does not fade, or a child who stays drowsy or irritable.
+- A baby of 6 to 12 months who has not had Hib and pneumococcal vaccines, or where this is not known.
+- A child already on antibiotics, because they hide the signs.
+- Fever with a prolonged seizure and slow recovery.
+
+If you are in doubt, or the child is ill, give ceftriaxone first.
+
+# Other tests
+A simple febrile seizure needs no CT, MRI, EEG or routine blood tests. Look for the source of the fever: ear, throat, chest, urine, and malaria or dengue in season. MRI and EEG are for focal signs, slow development or repeated complex seizures.
+
+# What to tell parents
+- It looks terrible, but it does not harm the brain or lower intelligence.
+- About 1 in 3 will have another. The risk is higher under 18 months, with a family history, with low fever, and with a short fever before the seizure.
+- Epilepsy follows in about 1 to 2% after a simple seizure, and in about 5 to 10% after complex ones.
+- Paracetamol makes the child comfortable. It does not prevent seizures.
+- Vaccines should go on as planned.
+- Teach first aid, and when to come: over 5 minutes, a second seizure, or a child who does not wake.
+
+# Is prevention needed?
+No daily medicine for simple febrile seizures. Clobazam during fever, for 2 to 3 days, is an option in children with frequent or prolonged seizures, or far from a hospital. [p8_aocn22] Give the family midazolam for the cheek or nose if a seizure has lasted over 5 minutes.
+
+! A child who is not back to normal within an hour does not have a simple febrile seizure.
+verify: The Indian consensus was read as its summary. Check the clobazam dose on its page and with a paediatrician.

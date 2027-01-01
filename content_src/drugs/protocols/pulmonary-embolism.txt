@@ -1,0 +1,46 @@
+title: Pulmonary embolism after neurosurgery or brain haemorrhage
+group: Perioperative neurosurgery
+summary: How to confirm it, how to treat it when the brain may bleed, and when to use a filter or a catheter.
+keywords: pulmonary embolism, pe, dvt, breathless after craniotomy, ctpa, ivc filter, thrombolysis, anticoagulation after surgery
+drugs: heparin, enoxaparin, apixaban, rivaroxaban, alteplase, noradrenaline, protamine, warfarin
+---
+Suspect it with sudden breathlessness, chest pain, a fall in oxygen, fainting or a fast pulse that nothing else explains. In a ventilated patient the clue may be a fall in end-tidal carbon dioxide. D-dimer does not help after surgery.
+
+# Confirm it
+1. CT pulmonary angiogram. Do a CT of the head in the same visit.
+2. Too unstable to move: echocardiogram for a strained right heart, and ultrasound of the legs.
+3. Troponin, natriuretic peptide and lactate to judge severity.
+
+# How severe?
+The 2026 American guideline uses five categories. [p8_pe26]
+Table: Categories and treatment [p8_pe26]
+| Category | Patient | Usual treatment |
+| A | No symptoms | Anticoagulant |
+| B | Symptoms, low risk score | Anticoagulant, early discharge |
+| C | High risk score, strained heart or raised markers | Anticoagulant in hospital |
+| D | Heart and lungs about to fail | Anticoagulant; consider removing the clot |
+| E | Shock or arrest | Remove or dissolve the clot |
+
+# The neurosurgical problem
+No trial tells us when full anticoagulation is safe after a craniotomy or a haemorrhage. Decide together: neurosurgeon, intensivist, physician and family. Weigh the size of the clot against the day since surgery, the residual blood, the blood pressure and the last CT.
+
+- Small clot, and surgery or bleeding within days: a filter in the vena cava, or close watch with leg scans, until anticoagulation is safe.
+- Anticoagulation agreed: unfractionated heparin infusion with no bolus and a low aPTT target. It can be stopped and reversed.
+- CT of the head before starting, and again about 24 hours after the target is reached.
+- Later, once stable: low molecular weight heparin, then a direct oral anticoagulant.
+- A filter must have a date for removal, as soon as anticoagulation has started.
+
+# Shock
+1. Oxygen, and noradrenaline to hold the pressure. Give only 250 to 500 mL of fluid, because the right heart is already full.
+2. Avoid intubation if you can. If you cannot, have noradrenaline running first.
+3. Do not give systemic thrombolysis after recent brain or spinal surgery or haemorrhage, unless death is certain without it.
+4. Remove the clot by catheter suction, or by surgery. Call that team early.
+
+# How long?
+At least 3 months when surgery was the cause. Longer with a glioma or other active cancer, for as long as the cancer is active.
+
+# Prevent the next one
+Compression devices from the day of admission, and heparin as soon as the neurosurgeon agrees. See the page on venous thrombosis.
+
+! A sudden fall in GCS on heparin: stop it, give protamine and repeat the CT at once.
+verify: Each unit has its own first safe day for full anticoagulation, often 1 to 2 weeks. Write yours down.

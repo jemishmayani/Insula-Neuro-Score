@@ -1,0 +1,51 @@
+title: Carotid stenosis: endarterectomy, stent or medicine
+group: Stroke
+summary: Symptomatic disease needs surgery within two weeks. What recent trials say about silent stenosis.
+keywords: carotid stenosis, endarterectomy, cea, carotid stent, cas, asymptomatic carotid, crest-2, tia carotid, hyperperfusion, amaurosis fugax
+drugs: aspirin, clopidogrel, atorvastatin, rosuvastatin, heparin, labetalol, nicardipine, protamine
+---
+# Is it symptomatic?
+Yes, if a TIA, a stroke or loss of vision in one eye happened on that side in the last 6 months. Dizziness and fainting do not count.
+
+Measure it on CT or MR angiography, and confirm by ultrasound. Use the NASCET way: narrowest point against the normal artery above it.
+
+# Symptomatic stenosis
+Table: What to do [p8_esocar]
+| Stenosis | Plan |
+| 70 to 99% | Endarterectomy, recommended |
+| 50 to 69% | Endarterectomy, suggested. Men, older people and recent stroke gain most |
+| Under 50% | Medicine only |
+| Closed, or a thread of flow | Medicine only, as a rule |
+
+- Do it early, best within 2 weeks of the last event. [p8_esocar] After a large infarct, or with bleeding, wait.
+- Stent in place of surgery: under 70 years, or a hostile neck, earlier radiotherapy or a high lesion. Over 70, surgery is safer.
+- The team's rate of stroke and death should be under 6%.
+- After thrombolysis, most wait about 6 days. [p8_esvs]
+
+# Silent stenosis
+Medicine is the base for everyone. In the CREST-2 trials of stenosis of 70% or more, all patients had intensive medical treatment. Over 4 years: [p8_crest2]
+- Adding a stent lowered stroke and death from 6.0% to 2.8%.
+- Adding endarterectomy did not lower it by a clear margin (5.3% and 3.7%).
+
+Most of these patients do well without a procedure. Consider one for a fit patient with severe or growing stenosis, silent infarcts, or small emboli on ultrasound, and where the team's risk is under 3%.
+
+# Medicine for all
+1. Aspirin 75 to 100 mg, or clopidogrel 75 mg. After a TIA or minor stroke, both for 21 days, and then one. Ask the surgeon about the time around the operation.
+2. High-dose statin: atorvastatin 40 to 80 mg. LDL under 70 mg/dL, and lower if possible.
+3. Blood pressure under 130/80 in the long term. Do not lower it quickly with a tight stenosis on both sides.
+4. Stop smoking. Treat diabetes.
+
+# Around the procedure
+- Continue aspirin. A stent needs aspirin and clopidogrel for at least 4 weeks.
+- Keep systolic pressure at 100 to 140 mmHg afterwards, and under 160 always.
+- Check at once after waking: speech, arm, face, tongue, voice.
+
+Table: Trouble afterwards
+| Problem | Clue | Act |
+| Stroke in the first hours | New deficit | CT angiography at once; reopen if the artery is closed |
+| Neck haematoma | Swelling, noisy breathing | Open the wound at the bedside, then intubate |
+| Hyperperfusion, days 1 to 7 | Headache on that side, seizure, high pressure | Lower pressure to under 140 |
+| Slow pulse and low pressure | During or after a stent | Atropine, fluid, vasopressor |
+
+! Headache and high pressure in the week after a carotid procedure can end in a brain haemorrhage. Tell the patient to come back.
+verify: Guidelines written before CREST-2 do not include its results. Expect the advice on silent stenosis to change.

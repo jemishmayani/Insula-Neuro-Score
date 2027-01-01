@@ -1,0 +1,63 @@
+title: Mild head injury and concussion
+group: Neurosurgery
+summary: Who needs a CT, how long to observe, when to send home, and how to return to work and sport.
+keywords: mild head injury, concussion, minor head injury, ct head criteria, discharge, post concussion, return to play, gcs 15, child head injury
+drugs: paracetamol, ondansetron, tranexamic-acid, warfarin, apixaban, clopidogrel
+---
+Most people with a GCS of 13 to 15 recover fully. The task is to find the few with a haematoma.
+
+# CT in an adult, from 16 years of age
+Scan within 1 hour for any one of these: [p8_ng232]
+- GCS 12 or less on first look, or under 15 after 2 hours.
+- Suspected open or depressed fracture, or any sign of a skull base fracture.
+- A seizure, or a focal deficit.
+- More than one vomit.
+
+With loss of consciousness or amnesia, scan within 8 hours of the injury if there is also any one of these: [p8_ng232]
+- Age 65 or over.
+- A past bleeding or clotting disorder.
+- A dangerous mechanism: hit by a vehicle, thrown from one, or a fall over 1 m or 5 stairs.
+- More than 30 minutes of amnesia for events before the injury.
+
+If 8 hours have already passed, scan within 1 hour. Consider a CT for anyone on an anticoagulant or an antiplatelet other than aspirin alone, even with no other sign. [p8_ng232]
+
+# CT in a child, under 16 years
+Scan within 1 hour for any one of these: [p8_ng232]
+- Possible abuse.
+- A seizure, with no epilepsy.
+- GCS under 14 on first look, under 15 in a baby under 1 year, or under 15 after 2 hours.
+- Open or depressed fracture, tense fontanelle, skull base signs, or a focal deficit.
+- Under 1 year: a bruise, swelling or cut over 5 cm on the head.
+
+Scan within 1 hour for two or more of these. With only one, observe for at least 4 hours from the injury: [p8_ng232]
+- Loss of consciousness over 5 minutes.
+- Abnormal drowsiness.
+- Three or more vomits.
+- A dangerous mechanism.
+- Amnesia over 5 minutes.
+
+# Observe
+GCS, pupils, limb power, pulse, pressure, breathing and oxygen: every half hour for 2 hours, then every hour for 4 hours, then every 2 hours. Repeat the CT for a fall in GCS, a growing headache, more vomiting or a new deficit.
+
+# Admit if
+- The CT shows a new injury.
+- GCS is not back to 15, or to what is usual for that person.
+- Vomiting or severe headache goes on.
+- Drugs, alcohol, other injuries or possible abuse cloud the picture.
+- Nobody can stay with the patient at home.
+
+# Send home with
+A written sheet, an adult for 24 hours, and a clear list of reasons to return: drowsiness, worse headache, repeated vomiting, a seizure, weakness, confusion, or fluid from the nose or ear. Paracetamol for pain. No alcohol or driving until well. Tell people on blood thinners that late bleeding is rare but possible.
+
+# Concussion: back to work and sport
+Rest relatively for 24 to 48 hours, and not longer. Walking and light screen use are allowed. Then build up in steps: [p8_amsterdam]
+1. Daily activity that does not worsen symptoms much.
+2. Light, then moderate, aerobic exercise.
+3. Exercise for the sport, with no risk to the head.
+4. Training without contact, once symptoms at rest and on effort have gone.
+5. Full training, after medical clearance.
+6. Play.
+
+Each step takes at least 24 hours. Go back a step if symptoms return. Return to school or work comes before full sport. Most adults are well in 2 weeks and most children in 4. If symptoms last longer, look at sleep, mood, neck, balance and medicine overuse.
+
+! Nobody with a suspected concussion plays again on the same day.

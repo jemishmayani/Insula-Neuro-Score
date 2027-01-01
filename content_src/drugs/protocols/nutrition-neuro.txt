@@ -1,0 +1,44 @@
+title: Feeding and stress ulcer prevention in the neuro intensive care unit
+group: Neurocritical care
+summary: When to start, how much to give, what to do when feeds are not tolerated, and who needs a stomach-protecting medicine.
+keywords: nutrition, tube feeding, enteral, ryles tube, nasogastric, calories, protein, gastric residual, peg, stress ulcer, ppi, dysphagia
+drugs: pantoprazole, esomeprazole, famotidine, metoclopramide, erythromycin, phenytoin, propofol, thiamine, lactulose, bisacodyl
+---
+# Before the first mouthful or tube
+- Screen the swallow before any food, drink or tablet after stroke, posterior fossa surgery or extubation.
+- With a fracture of the skull base, pass the tube through the mouth and not the nose.
+- Confirm the position of every new tube by X-ray or gastric pH.
+- Check the risk of refeeding. If it is high, give thiamine first, start low, and check phosphate every day.
+
+# How much, and when
+Table: Targets in an adult [p8_espen23]
+| Time | Energy | Protein |
+| First 24 to 48 h | Start by tube if stable | Start low |
+| Days 1 to 3 | Not more than 70% of need | Build up slowly |
+| After day 3 | Build up to 80 to 100% of need, about 20 to 25 kcal/kg a day | Up to 1.3 g/kg a day |
+| Recovery | 25 to 30 kcal/kg a day | 1.3 g/kg a day or more, with exercise |
+Note: Propofol 1% gives 1.1 kcal in each mL as fat. Count it.
+
+Delay feeding while shock is uncontrolled, or with a blocked or ischaemic bowel.
+
+# If feeds are not tolerated
+1. Keep the head up 30 to 45 degrees.
+2. Check for constipation, opioids, low potassium and raised intracranial pressure.
+3. Continue unless the residual is over 500 mL in 6 hours. [p8_espen23]
+4. Then give erythromycin 100 to 250 mg IV three times a day, or metoclopramide 10 mg IV three times a day, for up to 3 days.
+5. If that fails, place the tube beyond the stomach.
+
+Metoclopramide can cause dystonia and worsens Parkinson's disease. Avoid it there.
+
+# Medicines through the tube
+- Feeds bind phenytoin. Stop the feed for 1 to 2 hours before and after each dose, or give it IV, and check levels.
+- Do not crush extended-release or coated tablets.
+- Flush with water before and after.
+
+# Long-term feeding
+Plan a gastrostomy if tube feeding will be needed for more than about 4 weeks. After stroke, early gastrostomy had no advantage over a nasogastric tube in the first weeks. [p8_food]
+
+# Stress ulcer prevention
+Give it to patients on a ventilator, and with a clotting problem, shock or liver disease. Severe brain injury adds to the risk. Pantoprazole 40 mg IV once a day lowered important bleeding in ventilated patients from 3.5% to 1.0%, with no change in deaths. [p8_revise] An H2 blocker is the other choice. Stop it when the risk has gone and before leaving intensive care. [p8_sup24]
+
+verify: Energy needs vary widely after brain injury. Posturing, fever and seizures raise them; deep sedation lowers them. Measure by calorimetry if you can.

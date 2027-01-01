@@ -1,0 +1,50 @@
+title: Clearing the cervical spine after injury
+group: Spine
+summary: When imaging can be skipped, what to do when the patient is unconscious, and how the main fractures are treated.
+keywords: cervical spine, neck injury, collar, clearance, nexus, canadian c-spine rule, odontoid, jefferson, hangman, facet dislocation, whiplash
+drugs: paracetamol, ibuprofen, enoxaparin
+---
+Treat every injured neck as unstable until it is cleared. But take the collar off as soon as you can: it causes sores, makes intubation harder and can raise intracranial pressure.
+
+# Awake patient: is imaging needed?
+Two tested rules. Use one of them fully, and do not mix them. Both are in Scores.
+
+Table: No imaging if all are true (NEXUS) [p8_nexus]
+| Check | Must be |
+| Midline tenderness | None |
+| Focal deficit | None |
+| Alertness | Normal |
+| Intoxication | None |
+| Painful injury elsewhere that distracts | None |
+
+The Canadian rule scans for age 65 or over, a dangerous mechanism or tingling in the limbs. If none is present and there is a low-risk sign, ask the patient to turn the head 45 degrees to each side. If they can, no imaging is needed. [p8_ccr]
+
+# Which imaging?
+1. CT from the skull base to T1, in thin slices. Plain films miss too much.
+2. MRI for any deficit, for a fracture with possible ligament or disc injury, and before reducing a dislocation in a patient who cannot be examined.
+3. CT angiography for a fracture of C1 to C3, a fracture into the vertebral canal, a dislocation, or a deficit that the CT does not explain.
+4. Found one fracture? Scan the whole spine.
+
+# Awake, CT normal, neck still painful
+Keep the collar for comfort and examine again in 7 to 14 days. MRI is the other choice.
+
+# Unconscious patient
+A normal CT of high quality, read by a radiologist, is enough to remove the collar in most adults after blunt injury. In a review of 1,718 such patients none had an unstable injury that was missed. [p8_east15] Do an MRI first if there was any movement deficit, or ankylosing spondylitis.
+
+# Common fractures
+Table: First plan
+| Injury | Usual treatment |
+| C1 ring, ligament intact | Rigid collar |
+| C1 ring, ligament torn | Halo or C1 to C2 fusion |
+| Odontoid type I or III | Rigid collar |
+| Odontoid type II | Under 50 and in line: collar or halo. Older, or displaced by 5 mm or more: consider fusion. Frail: collar |
+| C2 pars (hangman), little displaced | Rigid collar |
+| Facet dislocation with a deficit | Reduce at once, then fix |
+| Burst or teardrop with cord compression | Decompress and fix within 24 hours |
+| Ankylosed spine, any fracture | Unstable. Long fixation |
+
+# Children
+Under 9 years most injuries are at the top, from the skull to C3. Use a board with a dip for the large head. Movement of C2 on C3 up to 3 mm can be normal. A normal X-ray and CT with a deficit needs an MRI.
+
+! In ankylosing spondylitis a small fall can break the neck. Keep the usual bent position, and never force it straight.
+verify: The fracture table is a starting point. The spinal surgeon decides, by displacement, angle, age and bone quality.

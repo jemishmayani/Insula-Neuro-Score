@@ -1,0 +1,44 @@
+title: Fever in the neuro intensive care unit
+group: Neurocritical care
+summary: Why fever harms the brain, how to find the cause, how to cool, and when to call it central.
+keywords: fever, pyrexia, temperature, normothermia, central fever, neurogenic fever, cooling, shivering, targeted temperature
+drugs: paracetamol, ibuprofen, dexmedetomidine, pethidine, magnesium-sulfate, propofol, cefepime, vancomycin
+---
+Fever is common after stroke, haemorrhage and head injury, and goes with a worse outcome. Look for infection first, and bring the temperature down while you look.
+
+# What is the target?
+- Head injury with raised pressure: controlled normal temperature, 36.0 to 37.5 C. [p8_ttctbi]
+- Stroke and haemorrhage: treat fever from 37.5 to 38 C. Strict prevention with a surface device lowered the fever burden but did not improve recovery at 3 months. [p8_intrepid]
+- Early preventive hypothermia after head injury does not help. [p8_polar]
+- After cardiac arrest: see that page.
+
+# Look for the cause
+1. Examine the chest, lines, wound, drain site, calves, skin and sinuses.
+2. Cultures of blood, sputum and urine. Chest X-ray.
+3. CSF if there is a ventricular drain, a shunt, recent cranial or spinal surgery, or a leak.
+4. Leg ultrasound. A clot can cause fever.
+5. Review the medicines: phenytoin, beta-lactams, and recent transfusion.
+
+Table: Fever that is not an infection
+| Cause | Clue |
+| Blood in the ventricles or subarachnoid space | First 3 days, cultures negative |
+| Drug fever | Patient looks well, rash or eosinophils, about 1 to 3 weeks after starting |
+| Deep vein thrombosis | Low fever, swollen leg |
+| Paroxysmal sympathetic hyperactivity | Comes in bouts with fast pulse, sweating and posturing |
+| Serotonin or neuroleptic malignant syndrome | Rigid or jerking, new medicine |
+| Adrenal failure or thyroid storm | Low pressure, or very fast pulse |
+| Chemical meningitis | After posterior fossa or epidermoid surgery |
+
+Central fever is a label for the end of the search. It is more likely with early onset, blood in the ventricles, a high steady temperature and negative cultures. Do not stop looking because the label fits.
+
+# Cool in steps
+1. Paracetamol 1 g every 6 hours, up to 4 g a day; less under 50 kg or in liver disease.
+2. Uncover, fan, and cool the skin with water.
+3. Cold 0.9% saline IV can start cooling, if the heart allows.
+4. Surface or intravascular device with feedback, when fever goes on and the brain is at risk.
+
+# Stop shivering
+Shivering uses oxygen and raises intracranial pressure. Warm the hands, feet and face. Then add magnesium, dexmedetomidine or a small dose of pethidine. Deepen sedation if needed, and use a muscle relaxant last.
+
+! New fever with a ventricular drain is ventriculitis until CSF shows otherwise.
+verify: NSAIDs lower fever well but can add to bleeding and kidney harm after a haemorrhage or surgery. Ask the neurosurgeon first.

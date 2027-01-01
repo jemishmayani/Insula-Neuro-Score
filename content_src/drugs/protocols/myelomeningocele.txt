@@ -1,0 +1,53 @@
+title: Newborn with myelomeningocele
+group: Neurosurgery
+summary: Care from delivery to closure, hydrocephalus, Chiari II, and prevention in the next pregnancy.
+keywords: myelomeningocele, mmc, spina bifida, neural tube defect, newborn, meningocele, chiari ii, tethered cord, folic acid, hydrocephalus newborn, latex
+drugs: folic-acid, ampicillin, gentamicin, cefotaxime, oxybutynin, vitamin-k, paracetamol
+---
+# At birth
+1. Deliver in a hospital with neurosurgery if it was seen before birth.
+2. Lay the baby on the front or the side, and never on the back.
+3. Cover the sac with sterile gauze wet with warm saline, and then a plastic sheet. Do not let it dry. No iodine on the open cord.
+4. Latex-free care from the first minute. Latex allergy is common later.
+5. Keep warm, give vitamin K and IV fluids. Nothing by mouth if surgery is today.
+6. Ampicillin with gentamicin, above all if it leaks or closure is delayed.
+
+# Examine
+Table: The lowest working muscle predicts walking
+| Level | Movement present | Likely walking |
+| Thoracic | None in the legs | Wheelchair |
+| L1 to L2 | Hip bends | Short distances with braces as a child |
+| L3 | Knee straightens | With braces and crutches |
+| L4 to L5 | Foot lifts, knee bends | With ankle braces |
+| Sacral | Foot pushes down | Yes |
+
+Also look at head size and fontanelle, breathing and cry, hips and feet, anus, and other birth defects. Ultrasound of the head and kidneys. Echocardiogram if there is a murmur.
+
+# Closing the back
+- Plan it within 24 to 72 hours, most often within 48 hours. Proof that 48 hours is a limit is weak. If it must wait longer, give antibiotics. [p8_cnsmmc]
+- Free the cord, rebuild the tube, and close dura, muscle and skin without tension.
+- Watch for CSF leak. A leak usually means hydrocephalus.
+
+# Hydrocephalus
+It needs treatment in about 8 in 10 after closure at birth. [p8_moms] Measure the head every day.
+- Treat for a tense fontanelle, a head that crosses centiles, a wound leak, or signs of Chiari II. Large ventricles alone can be watched.
+- A shunt, or endoscopic third ventriculostomy with cautery of the choroid plexus in trained hands.
+- Keep the shunt away from an infected back.
+
+# Chiari II can kill
+Noisy breathing, weak cry, choking, pauses in breathing, or arched back. First check the ventricles or the shunt. If they are working and the signs go on, decompress the neck early.
+
+# Repair before birth
+In a trial of repair before 26 weeks, the need for a shunt fell from 82% to 40%, and more children walked. Early birth and a weak scar in the womb were the price. [p8_moms] Offer a visit to a fetal centre if found in time.
+
+# For life
+1. Bladder: intermittent catheterisation from the first weeks if it does not empty. Kidney scan and pressure studies. This saves the kidneys.
+2. Bowel routine, skin care, hips, feet and spine.
+3. Any loss of walking, new bladder trouble, back pain or growing scoliosis: check the shunt first, then look for a tethered cord.
+4. School: most have normal intelligence when infection is avoided.
+
+# The next pregnancy
+Folic acid 4 to 5 mg a day from at least 1 month before conception until 12 weeks. The risk of another is about 2 to 4%. For all other women, 0.4 mg a day.
+
+! A child with a shunt who gets worse in any way has a blocked shunt until proven otherwise.
+verify: Gentamicin dose and timing depend on the baby's age and weight. Follow the newborn unit's chart.

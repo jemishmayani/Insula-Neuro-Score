@@ -1,0 +1,46 @@
+title: Bladder and bowel care after spinal cord injury
+group: Spine
+summary: From the indwelling catheter to self-catheterisation, a daily bowel routine, and how to protect the kidneys.
+keywords: neurogenic bladder, neurogenic bowel, intermittent catheterisation, cisc, retention, post void residual, cauda equina bladder, constipation, bowel programme, uti
+drugs: oxybutynin, solifenacin, onabotulinumtoxina, tamsulosin, bisacodyl, macrogol, lactulose, nitrofurantoin, lidocaine
+---
+Kidney failure used to be the main cause of death after spinal injury. Good bladder care changed that.
+
+# Two types of bladder and bowel
+Table: The level of the lesion decides [p8_bladder]
+| | Above the conus (T12 and up) | Conus or cauda equina |
+| Bladder | Overactive, squeezes against a tight sphincter | Floppy, overflows |
+| Danger | High pressure and kidney damage | Retention and infection |
+| Bowel | Reflex; suppository and stimulation work | Flaccid; needs removal by hand |
+| Anal tone and reflex | Present or strong | Lost |
+Note: In the first weeks after an injury every bladder is floppy.
+
+# Bladder, step by step
+1. First days: indwelling catheter, while fluids are running and the patient is unstable.
+2. When urine is under about 2 litres a day: clean intermittent catheterisation every 4 to 6 hours. Keep each volume under 500 mL.
+3. Teach the patient, or a relative, before discharge.
+4. Check creatinine, ultrasound and pressure studies at about 3 months, then ultrasound every year.
+5. Overactive bladder: oxybutynin or solifenacin. If that fails, botulinum toxin into the bladder wall.
+6. If hands are too weak: suprapubic catheter, which is kinder than a long-term urethral one.
+
+Do not press on the abdomen to empty the bladder above a tight sphincter. It pushes urine back to the kidneys.
+
+# After lumbar surgery or cauda equina syndrome
+- Scan the bladder after the first void. Over 200 mL left is abnormal. Over 400 to 500 mL needs a catheter.
+- Retention with saddle numbness is cauda equina syndrome until an MRI shows otherwise.
+
+# Urine infection
+Bacteria are always present with a catheter. Treat only symptoms: fever, more spasm, new leaking, dysreflexia, or blood. Change the catheter first and then take the sample. Do not give long-term antibiotics as a routine.
+
+# Bowel routine
+Table: A daily plan, at the same time each day, 20 to 30 minutes after a meal [p8_bowel]
+| Step | Reflex bowel | Flaccid bowel |
+| Stool aim | Soft and formed | Firm |
+| By mouth | Fibre, water, macrogol if hard | Fibre, little laxative |
+| To start | Bisacodyl suppository, then a gloved finger in circles | Straining with care, belly massage |
+| To finish | Until the bowel is empty | Gentle removal by hand, once or twice a day |
+
+If it fails for 3 days, examine for impaction. Overflow can look like diarrhoea.
+
+! In a lesion at T6 or above, a full bladder or bowel causes autonomic dysreflexia: pounding headache, sweating and very high pressure. Sit the patient up and empty the bladder first.
+verify: Volumes and review dates follow common practice. Your spinal unit may use others.

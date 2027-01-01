@@ -1,0 +1,46 @@
+title: The unconscious patient
+group: Neurocritical care
+summary: What to do in the first minutes, what the pupils and eyes tell you, and which tests find the treatable causes.
+keywords: coma, unconscious, unresponsive, low gcs, altered sensorium, drowsy, found down, stupor, encephalopathy
+drugs: glucose-iv, thiamine, naloxone, lorazepam, mannitol, hypertonic-saline, ceftriaxone, aciclovir, dexamethasone
+---
+Coma needs damage to the brainstem, to both hemispheres, or a toxic or metabolic cause. Treat what kills first, and look for the cause at the same time. [p8_edlow]
+
+# First ten minutes
+1. Open the airway, give oxygen, and protect the neck if there may be an injury.
+2. Check glucose. If it is under 70 mg/dL (3.9 mmol/L), give 150 to 200 mL of 10% glucose IV. Give thiamine with it in alcohol use or poor nutrition.
+3. Record the GCS in its three parts, the pupils and the movement of each limb before any sedation.
+4. Slow breathing with small pupils: give naloxone in small steps.
+5. Twitching, eye deviation or a known seizure: treat as status epilepticus.
+6. One fixed wide pupil, or extensor posturing: treat raised intracranial pressure now, and then scan.
+7. Intubate if the airway is not safe, the patient vomits, or breathing fails. A GCS of 8 or less usually needs it.
+
+# What the examination points to
+Table: Signs and the likely site or cause [p8_edlow,nl_bradley]
+| Sign | Think of |
+| One wide fixed pupil | Uncal herniation, aneurysm of the posterior communicating artery |
+| Pinpoint pupils that react | Opioids, pontine haemorrhage, organophosphates |
+| Mid-size fixed pupils | Midbrain damage |
+| Small reactive pupils | Metabolic cause, or a lesion of the thalamus |
+| Both eyes turned to one side | Stroke on that side, or seizure on the other side |
+| Eyes that do not move with the head | Brainstem lesion, or deep sedation |
+| Neck stiffness | Meningitis, subarachnoid haemorrhage |
+| Flapping tremor or jerks before coma | Liver, kidney or carbon dioxide |
+Note: Pupils that still react in deep coma suggest a metabolic cause. Do not turn the head if the neck may be injured.
+
+# Tests
+- At once: glucose, blood gas with lactate and carbon monoxide, sodium, calcium, kidney and liver tests, blood count, clotting, ECG.
+- CT of the head without contrast. Add CT angiography if there is no clear cause or any brainstem sign, because basilar occlusion is treatable and easy to miss.
+- Lumbar puncture if there is fever or no cause, after the CT. Give antibiotics and aciclovir first.
+- EEG if the patient does not wake as expected. Seizures without movement are common in the intensive care unit.
+- Where it fits: malaria film, ammonia, thyroid function, cortisol, drug screen.
+- MRI when everything above is normal.
+
+# Causes that are often missed
+Basilar artery occlusion, seizures without movement, cerebral venous thrombosis, herpes encephalitis, low sodium, carbon dioxide retention, Wernicke encephalopathy, adrenal crisis, and bleeding on both sides of the brain that looks symmetrical on CT.
+
+# It may not be coma
+Locked-in patients are awake and can move the eyes up and down. Ask them to look up. Also think of catatonia, severe Guillain-Barré syndrome and lasting muscle relaxants.
+
+! A normal first CT does not exclude basilar occlusion, meningitis or seizures without movement.
+verify: The pupil and eye signs point to a cause and do not prove it. Sedatives, atropine, old eye surgery and hypothermia all change them.

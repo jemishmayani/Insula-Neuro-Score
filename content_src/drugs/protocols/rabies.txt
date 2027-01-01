@@ -1,0 +1,55 @@
+title: Animal bite and rabies
+group: Infection
+summary: Wash, vaccinate and infiltrate the wound in time. How rabies looks when it is too late.
+keywords: rabies, dog bite, animal bite, monkey bite, bat, hydrophobia, anti rabies vaccine, arv, immunoglobulin, paralytic rabies
+drugs: rabies-vaccine, rabies-immunoglobulin, tetanus-immunoglobulin, co-amoxiclav, midazolam, morphine, haloperidol, glycopyrrolate
+---
+Rabies kills almost everyone once symptoms start. Treatment after a bite prevents almost every case. Never wait to see what happens to the animal.
+
+# How bad is the contact?
+Table: Category and action [p8_ncdcrab]
+| Category | Contact | Action |
+| I | Touching or feeding, licks on whole skin | Nothing |
+| II | Nibbles on bare skin, small scratches with no bleeding | Wash and vaccine |
+| III | Any bite or scratch through the skin, licks on broken skin or in the mouth or eye, wild animal | Wash, vaccine and immunoglobulin |
+Note: With weak immunity, treat category II as III.
+
+# The wound
+1. Wash with soap under running water for 15 minutes, even after some days.
+2. Apply povidone-iodine.
+3. Do not stitch. If you must, infiltrate immunoglobulin first and stitch loosely.
+4. Tetanus cover. Antibiotic such as co-amoxiclav for deep wounds and for the hand or face.
+
+# Vaccine
+Table: Schedules in India [p8_ncdcrab]
+| Patient | Into the skin | Into the muscle |
+| Never vaccinated | 0.1 mL at 2 sites on days 0, 3, 7 and 28 | One dose on days 0, 3, 7, 14 and 28 |
+| Full course before | 0.1 mL at 1 site on days 0 and 3 | One dose on days 0 and 3 |
+Note: Use the deltoid, or the outer thigh in small children. Never the buttock. Pregnancy and breastfeeding are not a reason to hold back.
+
+# Immunoglobulin for category III
+- Human 20 IU/kg, or equine 40 IU/kg, once. [p8_ncdcrab]
+- Put as much as will fit into and around every wound. If the wounds are many, dilute it with saline.
+- Give it on day 0. It can still be given up to day 7 after the first vaccine dose, and not later.
+- It is not needed after a full earlier course.
+- Keep adrenaline ready with the equine type.
+
+If a dog or cat is healthy after 10 days of watching, the later doses may be changed by the clinic. Start treatment first.
+
+# When rabies has started
+It begins 1 to 3 months after the bite, sometimes years. Tingling at the healed wound is the first clue.
+
+Table: Two forms
+| | Furious, about 80% | Paralytic, about 20% |
+| Signs | Fear of water and of air, spasms, agitation with clear periods, drooling | Weakness from the bitten limb upward |
+| Mistaken for | Psychosis, tetanus, alcohol withdrawal | Guillain-Barré syndrome |
+| Clue | Spasm of the throat on a puff of air | Fever, early bladder trouble, sensation kept, drumstick swelling of muscle on percussion |
+
+- Test saliva, a skin biopsy from the nape, and CSF by PCR. One negative test does not exclude it.
+- MRI may show faint change in the brainstem.
+- Care is for comfort in a quiet, dark room: midazolam, morphine, haloperidol, and glycopyrrolate for saliva.
+- Staff wear gloves, mask and eye cover. Vaccinate staff and family who had contact with saliva.
+- Notify the case. No organ or cornea is to be donated.
+
+! In any rapid paralysis or strange encephalitis in India, ask about a dog bite in the last year.
+verify: Local clinics may follow updated schedules. Check the current national guideline.

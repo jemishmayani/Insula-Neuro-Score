@@ -1,0 +1,44 @@
+title: Ventilation, extubation and tracheostomy after brain injury
+group: Neurocritical care
+summary: Ventilator settings that protect both brain and lung, when to extubate, and when to do a tracheostomy.
+keywords: ventilator, mechanical ventilation, tidal volume, peep, paco2, pao2, ards, weaning, extubation, tracheostomy, hyperventilation, visage
+drugs: propofol, fentanyl, midazolam, rocuronium, dexamethasone, salbutamol
+---
+Carbon dioxide controls the width of the brain's vessels, so the ventilator is a brain treatment as well as a lung treatment.
+
+# Settings to start with
+Table: First settings in an adult [p8_esicmvent]
+| Setting | Aim |
+| Tidal volume | 6 to 8 mL/kg of predicted body weight |
+| PaCO2 | 35 to 45 mmHg |
+| PaO2 | 80 to 120 mmHg |
+| PEEP | 5 cmH2O, then as in any other patient if intracranial pressure allows |
+| Plateau pressure | Under 30 cmH2O |
+| Head of the bed | 30 degrees, neck straight |
+Note: Predicted weight is 50 kg for men or 45.5 kg for women, plus 0.91 kg for each cm of height over 152.4 cm.
+
+- Use capnography all the time, and check it against a blood gas.
+- Too much oxygen also harms. Reduce FiO2 once the target is met.
+- Hyperventilate only for minutes, as a bridge when herniation is happening. Long hyperventilation causes ischaemia.
+
+# When the lungs fail too
+1. Raise PEEP in small steps. Watch intracranial pressure and blood pressure. PEEP raises intracranial pressure mostly when it lowers blood pressure.
+2. Keep the tidal volume low. Raise the rate to hold PaCO2.
+3. If PaCO2 must rise, do it slowly with an intracranial pressure monitor in place.
+4. Prone position can be used in severe ARDS when intracranial pressure is controlled. [p8_esicmvent]
+5. Think of neurogenic pulmonary oedema within hours of a haemorrhage.
+
+# Lower the risk of pneumonia
+Head up, mouth care, cuff pressure 20 to 30 cmH2O, daily review of sedation, early feeding and early movement. A single dose of ceftriaxone 2 g within 12 hours of intubation lowered early pneumonia in one trial of brain injury. [p8_prophyvap]
+
+# Can the tube come out?
+The patient need not obey commands. Check the lungs, the cough, secretions and a breathing trial first. Four signs favour success: age under 40, GCS over 10, eyes that follow, and attempts to swallow. With three or more, about 90% succeed. [p8_visage]
+
+- Do a cuff leak test after neck or posterior fossa surgery, or a long intubation.
+- Be careful with lower cranial nerve palsy, a high cord injury and poor cough.
+- Agree before extubation what happens if it fails.
+
+# Tracheostomy
+Consider it after 7 to 14 days if the patient will not be ready soon, and earlier in high cord injury. In severe stroke, doing it within 5 days did not improve recovery compared with waiting until day 10. [p8_setpoint2] Hold anticoagulants first, watch intracranial pressure, and avoid a rise in PaCO2 during the procedure.
+
+verify: The early antibiotic dose is not yet routine in most units. Follow your infection control policy.

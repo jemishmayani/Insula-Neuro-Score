@@ -1,0 +1,45 @@
+title: Alcohol withdrawal and delirium tremens
+group: Neurocritical care
+summary: Recognise it on day 2 or 3 after admission, give benzodiazepines and thiamine, and do not miss a subdural haematoma.
+keywords: alcohol withdrawal, delirium tremens, dts, rum fits, ciwa, tremor, agitation, alcoholic, thiamine
+drugs: diazepam, lorazepam, midazolam, phenobarbital, dexmedetomidine, thiamine, magnesium-sulfate, phosphate, haloperidol, propofol
+---
+A patient admitted for trauma or surgery stops drinking without anyone noticing. Ask every patient, and ask the family: how much, how often, and when was the last drink?
+
+Table: Timing after the last drink [p8_asam]
+| Time | What happens |
+| 6 to 24 h | Tremor, sweating, anxiety, vomiting, fast pulse |
+| 6 to 48 h | Seizures, usually brief and generalised |
+| 12 to 48 h | Hallucinations with a clear mind |
+| 48 to 96 h | Delirium tremens: confusion, fever, high pressure, agitation |
+
+# First, is it only withdrawal?
+People who drink fall, bleed and get infections. Do a CT for a head injury, a focal sign, a first seizure, a seizure that is focal or prolonged, or confusion that does not clear. Check glucose, sodium, magnesium, phosphate, potassium, liver tests, clotting and ammonia. Look for pneumonia and meningitis.
+
+# Treatment
+1. Thiamine before or with glucose. Give 200 to 500 mg IV three times a day if Wernicke encephalopathy is possible.
+2. A benzodiazepine, by symptoms or by the clock:
+
+Table: Benzodiazepines in an adult [p8_asam]
+| State | Medicine |
+| Mild to moderate | Diazepam 10 mg by mouth, repeated every 1 to 2 hours until calm |
+| Older, or liver disease | Lorazepam 1 to 2 mg by mouth or IV, repeated as needed |
+| After a seizure | Lorazepam 2 mg IV once; it lowers the chance of another |
+| Delirium tremens | Diazepam 5 to 10 mg IV every 5 to 10 minutes, or lorazepam 2 to 4 mg IV every 15 to 20 minutes, until calm but rousable |
+
+3. Replace magnesium, phosphate and potassium. Give fluids.
+4. If large doses fail, move to intensive care. Add phenobarbital, or use propofol with a secured airway. Dexmedetomidine calms but does not prevent seizures, so never use it alone.
+5. Haloperidol only as an addition for hallucinations. It lowers the seizure threshold and prolongs QT.
+
+Phenytoin does not prevent withdrawal seizures. Long-term antiseizure medicine is not needed for them.
+
+# After neurosurgery
+- Benzodiazepines hide a fall in GCS. Agree a light target, and repeat the CT if the patient does not wake between doses.
+- Start treatment before surgery in a patient at risk.
+- High pressure and agitation raise the risk of rebleeding. Treat early.
+
+# Before discharge
+Reduce the dose over 3 to 7 days. Give oral thiamine 100 mg a day. Offer help to stop drinking.
+
+! Drowsiness that grows on day 2 or 3 is a haematoma until the CT shows otherwise.
+verify: Doses need to be matched to age, liver and breathing. Large doses need a monitored bed.

@@ -1,0 +1,45 @@
+title: Thoracic and lumbar fractures
+group: Spine
+summary: Is it stable, does it need surgery, is a brace needed, and when to look for weak bone.
+keywords: thoracolumbar fracture, burst fracture, wedge compression, chance fracture, spine fracture, tlics, brace, osteoporotic fracture, l1 fracture
+drugs: paracetamol, morphine, enoxaparin, zoledronic-acid, denosumab, calcium-oral, cholecalciferol
+---
+Most are at T11 to L2, where the stiff chest meets the mobile back. A fall from a height and a road accident are the usual causes.
+
+# First assessment
+1. Log-roll, and feel for a step, a gap or bruising. Examine power, sensation with the saddle area, anal tone and bladder.
+2. CT of the whole spine.
+3. MRI for a deficit, or when the ligaments behind may be torn.
+4. Look for a second fracture, and for injury to the bowel, kidney, aorta, chest and heel bones.
+
+# What type is it?
+Table: Patterns
+| Pattern | What fails | Stability |
+| Wedge compression | Front of the body | Usually stable |
+| Burst | Front and back wall, with bone in the canal | Depends on ligaments and nerves |
+| Flexion-distraction (Chance) | Bone or ligament pulled apart from behind | Unstable; check the abdomen |
+| Fracture-dislocation | Everything | Unstable, most have a deficit |
+
+# Surgery or not?
+The TLICS score adds the type of fracture, the state of the ligaments behind, and the nerves. Up to 3 points: no surgery. Four: either. Five or more: surgery. [p8_tlics] The score is in Scores.
+
+- No deficit and ligaments intact: treat without surgery. Results match surgery in a stable burst fracture. [p8_wood]
+- Incomplete deficit with compression: decompress and fix early, within 24 hours if possible.
+- Complete deficit: fix so that the patient can sit up early.
+- Bone in the canal without a deficit is not by itself a reason to operate. It shrinks with time.
+- Deformity that grows, or pain that stops walking: reconsider.
+
+# Is a brace needed?
+For a stable burst fracture, recovery is the same with or without one. [p8_brace] It may help pain. Let the patient walk as soon as pain allows, and take a standing X-ray before discharge.
+
+# Care in the first days
+- Good pain relief, and early sitting and walking.
+- Expect a slow bowel for 2 to 5 days. Start a laxative.
+- Prevention of clots: compression at once, heparin within 72 hours if there is no bleeding.
+- With a deficit, hold mean pressure as on the spinal cord injury page. Check the bladder.
+
+# The older patient with a small fall
+Exclude cancer and infection: night pain, weight loss, fever, past cancer, raised CRP. Then treat the osteoporosis, because the next fracture comes soon: calcium, vitamin D, and zoledronic acid or denosumab. Most pain settles in 6 to 8 weeks. Cement (vertebroplasty) is for severe pain that does not settle, and trials do not agree on its value.
+
+! New bladder trouble, saddle numbness or leg weakness after a fracture needs an MRI the same day.
+verify: TLICS of 4 and burst fractures with much height loss are judged differently by surgeons.

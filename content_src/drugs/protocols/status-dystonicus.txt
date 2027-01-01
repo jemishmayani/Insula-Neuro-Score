@@ -1,0 +1,37 @@
+title: Acute dystonia and status dystonicus
+group: Neurocritical care
+summary: The quick reaction to an antiemetic or antipsychotic, and the rare dystonic storm that needs intensive care.
+keywords: dystonia, acute dystonic reaction, oculogyric crisis, status dystonicus, dystonic storm, metoclopramide reaction, torticollis, creatine kinase
+drugs: trihexyphenidyl, diazepam, midazolam, clonidine, baclofen, gabapentin, tetrabenazine, dexmedetomidine, propofol, metoclopramide, haloperidol, levodopa-carbidopa
+---
+# Acute reaction to a medicine
+It starts within hours to 5 days of metoclopramide, prochlorperazine, haloperidol or another dopamine blocker, mostly in young people. The neck twists, the eyes roll up, the jaw locks or the tongue sticks out. The mind is clear. It is often called a seizure, tetanus or hysteria.
+
+1. Stop the medicine.
+2. Check the airway. Spasm of the larynx is rare but dangerous.
+3. Give an anticholinergic by injection: promethazine 25 to 50 mg IM, or benzatropine 1 to 2 mg IM or IV. It works within 10 to 30 minutes. Repeat once if needed.
+4. If it does not settle, give diazepam 5 to 10 mg slowly IV, and think again about the diagnosis.
+5. Continue trihexyphenidyl 2 mg two or three times a day for 2 to 3 days, or it may come back.
+6. Write the reaction in the notes. Use ondansetron or domperidone next time.
+
+# Status dystonicus
+This is frequent or continuous severe spasm, mostly in a child with cerebral palsy, a genetic dystonia, Wilson disease or a failed deep brain stimulator. Infection, pain, constipation or a change in medicines is the usual trigger. It kills through breathing failure, muscle breakdown and kidney failure. [p8_dystonia]
+
+Table: How severe is it? [p8_dystonia]
+| Grade | Patient | Act |
+| 1 to 2 | Sits or lies with discomfort | Review medicines within days |
+| 3 | Cannot lie down, sleep is broken | Admit and look for a trigger |
+| 4 | As 3, with fever, dehydration or raised creatine kinase | High dependency care |
+| 5 | Airway, breathing or kidneys failing | Intensive care, intubate |
+
+# Treat in parallel
+1. Airway, oxygen, fluids, cooling. Creatine kinase, potassium, kidney function and urine, and repeat creatine kinase at 24 and 48 hours.
+2. Remove the trigger: infection, pain, reflux, constipation, fracture, blocked shunt, flat stimulator battery or a broken lead.
+3. Help the child sleep. Clonidine is the usual first choice, then a midazolam infusion in a monitored bed.
+4. Add medicines for the dystonia: trihexyphenidyl, baclofen, gabapentin, tetrabenazine. They take days to weeks. Try levodopa once if the cause is not known.
+5. If spasms go on: intubate, propofol for a short time, then a muscle relaxant.
+6. Call the functional neurosurgery team early. Deep brain stimulation of the pallidum or intrathecal baclofen can end a storm that medicines cannot.
+
+! Sudden loss of stimulation or of an intrathecal baclofen pump is an emergency. Check the device first.
+verify: Doses for children come from specialist units and vary widely. Agree clonidine, midazolam and gabapentin doses with a paediatric neurologist.
+verify: Promethazine should not be used under 2 years of age. Benzatropine may not be stocked.

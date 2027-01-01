@@ -1,0 +1,52 @@
+title: Unruptured intracranial aneurysm
+group: Stroke
+summary: Which ones to treat, which to watch, and what the patient can do to lower the risk.
+keywords: unruptured aneurysm, incidental aneurysm, uia, phases, aneurysm follow up, aneurysm screening, coiling or clipping, third nerve palsy
+drugs: aspirin, clopidogrel, amlodipine, telmisartan, nimodipine, levetiracetam
+---
+About 3 in 100 adults have one. [p8_esouia] Most never bleed. Treatment has its own risk, so the decision weighs one against the other.
+
+# First, is it truly silent?
+Table: Signs that make it urgent
+| Sign | Meaning |
+| Sudden severe headache, even days ago | May have bled. Do a CT, then a lumbar puncture or CT angiography |
+| New third nerve palsy with a wide pupil | Growing aneurysm of the posterior communicating artery. Treat within days |
+| Growth or a new bleb on a scan | Higher risk in the next year |
+| Visual loss, or weakness from a large aneurysm | Pressure or clot |
+
+# What raises the risk of bleeding?
+- Size: small risk under 5 mm, clearly higher from 7 mm, high from 10 mm.
+- Site: posterior communicating, anterior communicating and back circulation more than the middle cerebral artery. Inside the cavernous sinus the risk is very small.
+- An earlier bleed from another aneurysm.
+- High blood pressure, age over 70, and Japanese or Finnish origin.
+- Irregular shape or a daughter sac, smoking, and two or more close relatives with a bleed.
+
+Six of these make the PHASES score, which gives a 5-year risk from 0.4% to over 15%. [p8_phases]
+
+# Treat or watch?
+The European guideline suggests repair when the 5-year risk of rupture is higher than the risk of the treatment. It asks for a team decision, in a centre that treats many. [p8_esouia]
+
+Table: Leans
+| Towards repair | Towards watching |
+| Under 60, long life ahead | Older, or serious illness |
+| 7 mm or larger, or irregular | Under 5 mm and smooth |
+| Growing, or causing signs | Stable on two scans |
+| Earlier bleed, or family history | In the cavernous sinus |
+| Severe worry after full explanation | High risk from treatment |
+
+# How?
+Coiling has less early harm. Clipping lasts longer and suits the middle cerebral artery and younger people. Flow diverters are for when the others do not fit; they need two antiplatelets for 3 to 6 months. Show the patient the numbers of your own centre.
+
+# If you watch
+1. MR angiography at 6 to 12 months, then each year for a few years, then every 2 to 5 years if stable. Compare with the first scan side by side.
+2. Stop smoking. This is the strongest thing the patient can do.
+3. Blood pressure under 140/90, or under 130/80 if tolerated.
+4. Aspirin, and anticoagulants with a good reason, can go on. They do not seem to raise the risk of rupture.
+5. Normal life, exercise, flying and sex are allowed. Avoid cocaine and amphetamines.
+6. Pregnancy and vaginal delivery do not clearly raise the risk.
+
+# Who should be screened?
+People with two or more close relatives who bled, and adults with polycystic kidney disease, above all with a family history. Use MR angiography, and repeat it about every 5 years.
+
+! A new headache with a known aneurysm: a normal CT after 6 hours is not enough.
+verify: The size limits and scan dates are common practice. Trials that compare repair with watching are not finished.

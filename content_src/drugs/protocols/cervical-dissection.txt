@@ -1,0 +1,48 @@
+title: Carotid and vertebral artery dissection
+group: Stroke
+summary: A leading cause of stroke in the young. How to see it, and aspirin or anticoagulant.
+keywords: dissection, carotid dissection, vertebral dissection, stroke in young, neck pain stroke, horner, blunt cerebrovascular injury, bcvi, neck manipulation
+drugs: aspirin, clopidogrel, heparin, enoxaparin, warfarin, apixaban, dabigatran, alteplase, tenecteplase
+---
+A tear in the inner wall lets blood into the wall. The artery narrows, closes or sends clots to the brain. It causes up to one in four strokes under 50 years of age. [p8_ahadis]
+
+# Suspect it
+- New pain in the neck, face or head, on one side, with or before a stroke.
+- Small pupil and droopy lid (Horner syndrome): carotid.
+- Vertigo, lateral medullary signs: vertebral.
+- Pulsing noise in the ear, or a weak tongue.
+- Trigger in the last weeks: injury, sport, coughing, neck manipulation. Often none.
+- Flexible joints, fibromuscular dysplasia, or a family history.
+
+# See it
+1. CT angiography from the aortic arch to the head. Look for a tapering artery, a flap or a pouch.
+2. MRI with fat-suppressed T1 shows a bright crescent in the wall, after the first 2 to 3 days.
+3. Look at all four arteries. More than one is torn in about 15%.
+4. Does it reach inside the skull? That part can bleed.
+
+# The acute stroke
+Treat it as any other ischaemic stroke. Thrombolysis within 4.5 hours is reasonable when the tear is outside the skull. Thrombectomy is done as usual. [p8_ahadis]
+
+# Aspirin or anticoagulant?
+Two trials compared them, and neither was clearly better. In CADISS stroke was rare with both. In TREAT-CAD aspirin could not be shown to be as good. [p8_cadiss,p8_treatcad] Choose by the picture:
+
+Table: Leans [p8_ahadis]
+| Towards an anticoagulant | Towards an antiplatelet |
+| Closed or very tight artery | Small tear, good flow |
+| Clot floating in the artery | Large infarct, risk of bleeding |
+| Repeated emboli on aspirin | Reaches inside the skull |
+| | Other injury or planned surgery |
+
+- Antiplatelet: aspirin 75 to 300 mg a day. After a TIA or minor stroke, add clopidogrel for 21 days.
+- Anticoagulant: heparin, then warfarin, or a direct oral one.
+- Go on for 3 to 6 months. [p8_ahadis] Then scan again. If healed, stop, or keep a low dose of aspirin.
+- A stent is for falling flow or new strokes in spite of medicine.
+
+# After injury: who to screen?
+CT angiography for a fracture of C1 to C3 or through the transverse foramen, a dislocation, a fracture of the skull base into the carotid canal, a severe face fracture, a near-hanging, a neck haematoma, or a deficit that the brain CT does not explain. Start aspirin or heparin as soon as other injuries allow. Most strokes come in the first 72 hours.
+
+# Advice
+No contact sport, heavy lifting or neck manipulation for 3 to 6 months. A second dissection is rare, about 1% a year. Pregnancy later is usually safe.
+
+! A dissection inside the skull with subarachnoid blood is treated as a ruptured aneurysm. Do not anticoagulate.
+verify: The evidence is weak and doses follow common practice. Agree the choice with a stroke physician.

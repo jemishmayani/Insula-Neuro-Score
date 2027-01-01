@@ -1,0 +1,53 @@
+title: Moyamoya disease
+group: Stroke
+summary: Stroke in a child or young adult with narrowed carotids. Medicines, bypass, and how to keep the brain safe in any operation.
+keywords: moyamoya, puff of smoke, edas, bypass, sta mca, suzuki, child stroke, hyperventilation tia, sickle
+drugs: aspirin, levetiracetam, verapamil, sodium-chloride-iv, noradrenaline, paracetamol
+---
+The ends of both carotid arteries slowly close. Small vessels grow in the base of the brain and look like a puff of smoke. Children have ischaemia. Adults have ischaemia or haemorrhage.
+
+# Suspect it
+- TIA or stroke in a child, above all after crying, blowing, hot food or hyperventilation.
+- Haemorrhage in the basal ganglia or ventricles in a young adult with normal blood pressure.
+- Morning headaches, seizures, sudden odd movements, or falling school marks.
+- With Down syndrome, neurofibromatosis type 1, sickle cell disease, earlier radiotherapy to the head, or thyroid disease.
+
+# Confirm it
+1. MRI and MR angiography: narrow ends of the carotids, and flow voids in the basal ganglia.
+2. Catheter angiography of six vessels before surgery. Suzuki stages run from 1 to 6.
+3. A blood flow study, with acetazolamide if you have it, shows who has no reserve.
+
+# Medicine
+- Aspirin for ischaemic disease. Not after a haemorrhage, as a rule.
+- Treat headache, seizures, anaemia and thyroid disease.
+- Do not lower blood pressure hard.
+- Warfarin and long-term double antiplatelets are not used.
+
+# Surgery
+It is advised for repeated ischaemia with poor reserve, and for most children with symptoms. [p8_ahamoya]
+
+Table: Types of bypass
+| Type | How | Suits |
+| Direct: scalp artery to brain artery | Flow at once | Adults |
+| Indirect: EDAS and others | New vessels grow over 3 to 6 months | Children, small vessels |
+| Both | | Many adults |
+
+After a haemorrhage, bypass lowered further bleeding and other bad events from 8.2% to 3.2% a year in a Japanese trial. [p8_jam]
+
+# Any anaesthetic, any operation
+Most strokes around surgery come from five things. Avoid them all: [p8_ahamoya]
+1. Low PaCO2. Keep it at 38 to 42 mmHg. Do not hyperventilate, and prevent crying in a child.
+2. Low pressure. Keep it at or above the usual awake level.
+3. Dryness. Give IV fluid from the evening before, at 1 to 1.5 times maintenance.
+4. Anaemia. Keep haemoglobin around 10 g/dL.
+5. Fever and pain. Treat both early.
+
+Continue aspirin until the day before or through surgery, as the surgeon decides. Spare the scalp artery when you plan any craniotomy or a drain.
+
+# After a bypass
+- New deficit on days 2 to 7 can be ischaemia or too much flow. MRI with perfusion tells them apart, and the treatment is opposite: raise the pressure in one, lower it in the other.
+- Watch the wound. The skin has lost part of its supply.
+- Angiography or MR angiography at 6 to 12 months. Check the other side.
+
+! A child with a TIA on crying needs an MR angiogram and not reassurance.
+verify: Pressure and fluid targets come from expert centres. Fit them to the patient's heart and usual pressure.

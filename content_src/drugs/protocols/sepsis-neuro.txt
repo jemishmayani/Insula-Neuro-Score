@@ -1,0 +1,42 @@
+title: Sepsis and septic shock in the brain-injured patient
+group: Neurocritical care
+summary: The first hours of sepsis treatment, and what changes when the brain is injured.
+keywords: sepsis, septic shock, infection, hypotension, lactate, noradrenaline, antibiotics within one hour, surviving sepsis
+drugs: noradrenaline, vasopressin, hydrocortisone, meropenem, piperacillin-tazobactam, vancomycin, cefepime, plasma-lyte, sodium-chloride-iv, albumin, adrenaline
+---
+Confusion may be the first sign of sepsis, and a brain injury hides it. Suspect it with new fever, fast breathing, low pressure or a fall in GCS that the CT does not explain.
+
+# First hour
+1. Lactate, blood cultures, blood count, kidney and liver tests, clotting. Culture sputum, urine and, where there is a drain or recent surgery, CSF.
+2. Antibiotics. With shock, or when sepsis is likely, give them at once and within 1 hour. If sepsis is only possible and there is no shock, look quickly and give them within 3 hours if the worry stays. [p8_ssc26]
+3. Crystalloid: at least 30 mL/kg in the first 3 hours for low pressure or poor perfusion, with a check after each bolus. [p8_ssc26]
+4. Noradrenaline if the pressure stays low. Start it through a good peripheral vein and do not wait for a central line. [p8_ssc26]
+5. Find the source and drain it.
+
+# What changes with an injured brain
+Table: Sepsis care and brain care [p8_ssc26,p7_oddo2018,btf4]
+| Item | Usual in sepsis | With an acute brain injury |
+| Mean arterial pressure | 65 mmHg; 60 to 65 from 65 years of age | Higher when intracranial pressure is raised, to keep CPP at 60 to 70 mmHg |
+| Fluid | Balanced crystalloid | Isotonic only. Avoid Ringer's lactate and 5% glucose when there is swelling |
+| Albumin | Possible after much crystalloid | Avoid in head injury |
+| Carbon dioxide | May be allowed to rise | Keep PaCO2 at 35 to 45 mmHg |
+| Temperature | Fever often accepted | Treat fever |
+| Sodium | Less critical | Do not let it fall |
+
+# If shock goes on
+- Add vasopressin when the dose of noradrenaline is rising.
+- Hydrocortisone 200 mg a day IV when vasopressors are still needed.
+- Echocardiogram. Stress cardiomyopathy is common after subarachnoid haemorrhage and needs an inotrope and not more fluid.
+- Think of adrenal failure after pituitary surgery, long steroid use or etomidate.
+
+# Where to look in neurosurgery
+Ventilator pneumonia, urine, central lines, the external ventricular drain or shunt, the wound and bone flap, meningitis, sinusitis from a nasal tube, pressure sores, and Clostridioides difficile.
+
+# Antibiotics and the brain
+- Cefepime and high doses of other beta-lactams can cause confusion and seizures without movement, above all in kidney failure.
+- Carbapenems make the level of valproate fall within a day. Use another antiseizure medicine.
+- Use doses that reach the CSF when the source may be in the head.
+- Review at 48 to 72 hours and narrow the cover.
+
+verify: The pressure target above 65 mmHg comes from brain injury guidance and not from sepsis trials. Set it with the intensive care team.
+verify: The advice on hydrocortisone and vasopressin is long-standing. The wording of the 2026 guideline was read from its summaries and not in full.

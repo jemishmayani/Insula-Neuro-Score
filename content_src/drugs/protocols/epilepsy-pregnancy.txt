@@ -1,0 +1,48 @@
+title: Epilepsy before, during and after pregnancy
+group: Epilepsy
+summary: Which medicines are safer, folic acid, checking levels, labour, and breastfeeding.
+keywords: epilepsy pregnancy, antiseizure pregnancy, valproate pregnancy, folic acid, lamotrigine level, teratogenic, breastfeeding, contraception
+drugs: lamotrigine, levetiracetam, oxcarbazepine, valproate, topiramate, carbamazepine, folic-acid, vitamin-k, lorazepam, magnesium-sulfate, phenobarbital
+---
+Most women with epilepsy have healthy babies. The best time to change a medicine is before pregnancy. The worst mistake is to stop it suddenly when the test is positive.
+
+# Before pregnancy
+1. Is it epilepsy, and is the medicine still needed?
+2. Use one medicine, at the lowest dose that controls convulsions.
+3. Prefer lamotrigine or levetiracetam. Oxcarbazepine is the third choice in the guideline. [p8_aanpreg]
+4. Avoid valproate: malformations in about 1 in 10, lower IQ and more autism. Avoid topiramate too, because of cleft lip and small babies. [p8_aanpreg]
+5. Folic acid at least 0.4 mg a day, from before conception. [p8_aanpreg] Many units in India and the UK give 5 mg a day.
+6. Measure the level of her medicine while she is well. This is her own target.
+7. Contraception: carbamazepine, phenytoin, phenobarbital, oxcarbazepine and topiramate weaken the pill. Oestrogen lowers lamotrigine.
+
+# She is already pregnant
+- Do not stop the medicine. A convulsion can kill mother and baby.
+- See a neurologist within days. Changing from valproate may still be worthwhile, but not in a hurry.
+- Detailed scan at 18 to 20 weeks.
+
+# During pregnancy
+Table: Levels fall as pregnancy goes on [p8_monead]
+| Medicine | Fall in level | What to do |
+| Lamotrigine | Large, often by half or more | Check every month; raise the dose early |
+| Levetiracetam | Large, from the first trimester | Check each trimester; raise the dose |
+| Oxcarbazepine | Moderate | Check each trimester |
+| Phenytoin, valproate | Total falls, free level less | Use the free level |
+| Carbamazepine | Small | Check if seizures return |
+
+With level checks and dose changes, seizures do not become more frequent than in women who are not pregnant. [p8_monead] Sleep loss, vomiting and missed doses cause most breakthrough seizures.
+
+# Labour
+- Plan a normal delivery in a hospital. Epilepsy alone is not a reason for a caesarean.
+- Keep giving the medicine on time, IV if she vomits. Use an epidural early for pain. Avoid pethidine.
+- A seizure in labour: lorazepam 4 mg IV, turn her to the left, give oxygen.
+- After 20 weeks, if it is not clearly her usual seizure, treat as eclampsia with magnesium.
+
+# After delivery
+1. Vitamin K 1 mg IM for the baby at birth.
+2. Bring raised doses back down over 2 to 3 weeks, lamotrigine first, or she becomes toxic.
+3. Breastfeeding is encouraged with almost all of these medicines. Watch a baby of a mother on phenobarbital or a benzodiazepine for sleepiness.
+4. Safety: change the baby on the floor, do not bathe the baby alone, share the night feeds.
+5. Watch for depression.
+
+! Missed doses and sudden stopping are the main cause of seizure deaths in pregnancy.
+verify: The best dose of folic acid is not known. The guideline says at least 0.4 mg; higher doses are common practice.
