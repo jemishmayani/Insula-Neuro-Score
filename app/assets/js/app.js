@@ -8,7 +8,7 @@
   var UI = window.UI, Store = window.Store, esc = UI.esc;
   var Android = window.Android || null;
   var root = document.getElementById("app"), live = document.getElementById("live");
-  var CATALOG = null, SCORE_CACHE = {}, SESSION_ANSWERS = {};   // answers live only in memory (no patient data persisted)
+  var CATALOG = null, SCORE_CACHE = {}, SESSION_ANSWERS = {}, SESSION_SEEN = {};   // answers live only in memory (no patient data persisted); SEEN: when they last changed
   function loadJSON(path) {
     return fetch(path, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); });
   }
@@ -51,7 +51,7 @@
     recentCalc: { title: "Recently used calculators", kind: "score", emptyTitle: "No recent calculations.", empty: "Scores you calculate appear here. Only the score and time are kept on this device, never your inputs.", icon: "clock", recent: true },
     recentGuide: { title: "Recently viewed guides", kind: "guide", emptyTitle: "No recently viewed guides.", empty: "Guides you open appear here.", icon: "clock", recent: true },
     recentConsent: { title: "Recently opened consents", kind: "consent", emptyTitle: "No recently opened consents.", empty: "Consent pages you open appear here. Only the procedure and the time are kept, never names typed into the forms.", icon: "clock", recent: true },
-    recentRefs: { title: "Recently opened pages", kind: "ref", emptyTitle: "No recently opened pages.", empty: "Protocols, drugs and library pages you open appear here.", icon: "clock", recent: true },
+    recentRefs: { title: "Recently opened pages", kind: "ref", emptyTitle: "No recently opened pages.", empty: "Protocols, drugs, library and exam pages you open appear here.", icon: "clock", recent: true },
     favoriteRefs: { title: "Favourite pages", kind: "ref", emptyTitle: "No favourite pages yet.", empty: "Tap the star on a protocol, drug, library or exam page, or on Today's read, to keep it here.", icon: "star" },
     priorityScores: { title: "Priority scores", kind: "score", emptyTitle: "No priority scores yet.", empty: "Promote the scores you use most so they appear on Home in your order.", icon: "pin",
                  action: { label: "Choose priority scores", href: "#/settings/pick/priorityScores", icon: "plus" }, editable: true, picker: "priorityScores" },
@@ -234,6 +234,7 @@
     if (window.Picker && window.Picker.close()) return true;
     if (UI.closeAlert && UI.closeAlert()) return true;
     if (window.DoseSheet && window.DoseSheet.close()) return true;
+    var crop = document.querySelector(".crop-modal"); if (crop) { crop.remove(); return true; }
     if (depth > 0) { depth--; goingBack = true; history.back(); return true; }
     var p = parentOf(route); if (p) { goingBack = true; replaceTo(p); return true; }
     return false;
@@ -428,7 +429,21 @@
      Drugs, consent and exam data load on the first search that needs them. The Calculate tab searches scores only. */
   var SEARCH_KINDS = [{ id: "scores", label: "Scores", chip: "Scores", sec: "results" }, { id: "drugs", label: "Drugs", chip: "Drugs", sec: "results-meds" },
     { id: "protocols", label: "Protocols & calculators", chip: "Protocols", sec: "results-protocols" }, { id: "consent", label: "Consent", chip: "Consent", sec: "results-consent" },
-    { id: "library", label: "Library", chip: "Library", sec: "results-library" }, { id: "exam", label: "Exam & viva", chip: "Exam", sec: "results-exam" }];
+    { id: "library", label: "Library", chip: "Library", sec: "results-library" }, { id: "exam", label: "Exam & viva", chip: "Exam", sec: "results-exam" }, { id: "tools", label: "Tools & templates", chip: "Tools", sec: "results-tools" }];
+  /* The app's own tools, found by what they do: [name, what it is, address, icon, words]. Document templates are added once their list has loaded. */
+  var APP_TOOLS = [["Infusions", "Pump rate, dilution and loading dose", "#/infusion", "drip", "infusion|syringe pump|pump rate|drip rate|dilution|ml/h|loading dose"],
+    ["Timers", "Emergencies, theatre, ICU and exam practice", "#/timers", "clock", "timer|stopwatch|cpr|temporary clip|apnoea test|osce station|viva station|door to needle"],
+    ["Documents", "Templates for ward writing", "#/documents", "doc", "document|template|note|letter"],
+    ["Case notes", "Results you saved for this patient", "#/notes", "notes", "case notes|patient notes|saved results"],
+    ["Consent forms", "Choose the procedure. The refusal and LAMA form is under On paper", "#/consent", "consent", "consent|refusal|refuses treatment|lama|dama|against medical advice"],
+    ["Settings", "Theme, languages, saved names, backup and updates", "#/settings", "settings", "settings|dark mode|theme|backup|export|import|letterhead|hospital name|doctor name|update|reset"]];
+  var rankTools = window.Find.wrap(function (q) {
+    var T = window.Documents.data() ? window.Documents.data().templates.map(function (t) { return { href: "#/documents/t/" + t.id, name: t.title, kind: t.section + " template", icon: "doc", w: [t.section, t.section.replace(/ notes?$/i, "") + " note"] }; }) : [];
+    return APP_TOOLS.map(function (a) { return { href: a[2], name: a[0], kind: a[1], icon: a[3], w: a[4].split("|") }; }).concat(T).map(function (x) {
+      var n = x.name.toLowerCase(), w = x.w.map(function (y) { return y.toLowerCase(); });
+      return { item: x, r: n === q ? 0 : n.indexOf(q) === 0 ? 1 : w.indexOf(q) >= 0 ? 1.5 : (" " + n).indexOf(" " + q) >= 0 ? 2 : q.length > 2 && n.indexOf(q) >= 0 ? 3 : q.length > 2 && w.some(function (y) { return y.indexOf(q) === 0; }) ? 4 : 99 };
+    }).filter(function (x) { return x.r < 99; }).sort(function (a, b) { return a.r - b.r; });
+  }, function (x) { return x.item.href; });
   /* Specialty filter: what each kind of result belongs to. An item with no specialty of its own counts for all of them. */
   var SPECIALTIES = [{ id: "ns", label: "Neurosurgery" }, { id: "nl", label: "Neurology" }, { id: "cc", label: "Critical care" }, { id: "an", label: "Anaesthesia" }];
   var SPEC_THEME = { stroke: "ns nl cc", trauma: "ns cc", spine: "ns", seizures: "nl cc", infection: "ns nl cc", clotting: "ns cc an", fluids: "cc an ns", hormones: "ns cc", icu: "cc", neuromuscular: "nl cc", neurology: "nl", surgery: "ns an", anaesthesia: "an" };
@@ -475,10 +490,12 @@
     var collect = function (text) {
       var rows = function (kind, hits, item, html) { return hits.filter(function (h) { any = true; return inSpec(kind, item(h)); }).map(function (h) { return { r: h.r, html: html(h) }; }); };
       var it = function (h) { return h.item; };
-      G = { scores: [], drugs: [], protocols: [], consent: [], library: [], exam: [] };
+      G = { scores: [], drugs: [], protocols: [], consent: [], library: [], exam: [], tools: [] };
       G.scores = rows("scores", searchRanked(text), function (h) { return h.s; }, function (x) { return route.tab === "home" ? homeRow(x.s, "score") : scoreCard(x.s, tab, { withCategory: true, why: x.why }); });
       if (text.length < 2) return;
       var D = searchSource("Drugs", "drugs", q), C = searchSource("Consent", "consent", q), E = searchSource("Exam", "exam", q), L = searchSource("Library", "library", q);
+      searchSource("Documents", "documents", q);
+      G.tools = rows("tools", rankTools(text), it, function (h) { return linkRow(h.item); });
       waiting = !D && !SEARCH_FAILED.drugs || !C && !SEARCH_FAILED.consent || !E && !SEARCH_FAILED.exam || !L && !SEARCH_FAILED.library;
       if (D) { G.drugs = rows("drugs", D.rankDrugs(text), it, function (h) { return D.drugCard(h.item); }); G.protocols = rows("protocols", D.rankTopics(text), it, function (h) { return D.rowFor(h.item); }); }
       if (C) G.consent = rows("consent", C.rank(text), it, function (h) { return C.procRow(h.item, true); });
@@ -763,7 +780,9 @@
           // Record use only for a completed calculation (score id + time only; inputs are never stored).
           if ((r.status === "complete" || r.status === "not-interpretable") && !recorded) { recorded = true; Store.pushRecent("recentCalc", id); }
           if (r.status === "incomplete") recorded = false;
+          var j = JSON.stringify(answers), was = SESSION_SEEN[id]; if (!was || was.j !== j) SESSION_SEEN[id] = { j: j, at: Date.now(), blank: j === JSON.stringify(window.InsulaEngine.engine.initialAnswers(sc)) };
         } });
+        staleNote();
         document.body.classList.add("has-result-bar");
       } else {
         // Score content is immutable for the session, so the generated Guide is cached per score.
@@ -776,6 +795,16 @@
       if (host) host.innerHTML = UI.ErrorState({ title: s.abbreviation + " could not be loaded", message: e.message, action: UI.SecondaryButton({ label: "Back to " + c.name, href: "#/" + tab + "/c/" + c.id, icon: "back" }) });
     });
   }
+  /* Answers stay while the app is open, so a calculator can still hold the last patient's. After five minutes the page says so,
+     with a button that clears them. Checked when a calculator opens and when the app comes back to the front. */
+  var STALE_MS = 5 * 60000;
+  function staleNote() {
+    var host = document.getElementById("score-host"), seen = route.tab === "calculate" && route.kind === "s" ? SESSION_SEEN[route.id] : null, old = document.getElementById("stale-note");
+    if (old) old.remove();
+    if (!host || !seen || seen.blank || Date.now() - seen.at < STALE_MS) return;
+    host.insertAdjacentHTML("beforebegin", '<div class="stale-note" id="stale-note" role="status"><p>Answers from ' + esc(relTime(seen.at)) + " are still filled in.</p>" + UI.SecondaryButton({ label: "Start fresh", icon: "reset", act: "calc-fresh" }) + "</div>");
+  }
+  document.addEventListener("visibilitychange", function () { if (document.visibilityState === "visible") staleNote(); });
   function calcShell(s) {
     var rows = ""; for (var i = 1; i <= 3; i++) rows += '<div class="row"><span class="dot" aria-hidden="true"></span>Component ' + i + " (pending verification)</div>";
     var why = UI.WarningBanner({ title: "Calculator not available yet", message: "This is a placeholder in the app shell. Scoring criteria are added only after the published version, sources and licensing are verified." });
@@ -911,7 +940,7 @@
     if (r.kind === "t") {
       var t = data.byId[r.id]; if (!t) return notFound("This page is not in " + C.title + ".");
       examNames(E);
-      if (lib) Store.pushRecent("recentRefs", "l:" + t.id, 0, t.title);
+      Store.pushRecent("recentRefs", (lib ? "l:" : "e:") + t.id, 0, t.title);
       // names of linked drugs, protocols, consent procedures and notes come from their own data: load it once, then redraw
       var rel = t.related || {}, need = [];
       [["Drugs", ["drugs", "protocols"]], ["Consent", ["consent"]], ["Exam", ["exam"]], ["Library", ["library"]]].forEach(function (m) {
@@ -1013,7 +1042,7 @@
       if (!window.confirm("Replace all your current settings, saved names and letterheads with the ones in this file?")) return;
       var r = Store.importJSON(String(rd.result || ""));
       if (!r.ok) { toast(r.error); return; }
-      applyTheme(); settingsScreen(); toast("Settings imported");
+      applyTheme(); window.Timers.start(); settingsScreen(); toast("Settings imported");
     };
     rd.onerror = function () { toast("The file could not be read"); };
     rd.readAsText(file);
@@ -1059,8 +1088,10 @@
         '<li class="reorder-row"><span class="text"><span class="label">Recently viewed guides</span><span class="desc">' + st.recentGuide.length + " item" + (st.recentGuide.length === 1 ? "" : "s") + "</span></span>" +
           UI.SecondaryButton({ label: "Clear", act: "clear-recent", data: { key: "recentGuide" }, disabled: !st.recentGuide.length }) + "</li>" +
         '<li class="reorder-row"><span class="text"><span class="label">Recently opened consents</span><span class="desc">' + st.recentConsent.length + " item" + (st.recentConsent.length === 1 ? "" : "s") + "</span></span>" +
-          UI.SecondaryButton({ label: "Clear", act: "clear-recent", data: { key: "recentConsent" }, disabled: !st.recentConsent.length }) + "</li></ul>" +
-        '<div style="margin-top:var(--space-3)">' + UI.SecondaryButton({ label: "Clear all history", icon: "clock", act: "clear-recent", data: { key: "all" }, block: true, disabled: !st.recentCalc.length && !st.recentGuide.length && !st.recentConsent.length }) + "</div>" }) +
+          UI.SecondaryButton({ label: "Clear", act: "clear-recent", data: { key: "recentConsent" }, disabled: !st.recentConsent.length }) + "</li>" +
+        '<li class="reorder-row"><span class="text"><span class="label">Recently opened pages</span><span class="desc">' + st.recentRefs.length + " item" + (st.recentRefs.length === 1 ? "" : "s") + "</span></span>" +
+          UI.SecondaryButton({ label: "Clear", act: "clear-recent", data: { key: "recentRefs" }, disabled: !st.recentRefs.length }) + "</li></ul>" +
+        '<div style="margin-top:var(--space-3)">' + UI.SecondaryButton({ label: "Clear all history", icon: "clock", act: "clear-recent", data: { key: "all" }, block: true, disabled: !st.recentCalc.length && !st.recentGuide.length && !st.recentConsent.length && !st.recentRefs.length }) + "</div>" }) +
       UI.Section({ id: "s-notes", title: "My notes and templates", body: '<ul class="settings-list"><li class="reorder-row"><span class="text"><span class="label">Notes on pages</span><span class="desc">' + Object.keys(st.pageNotes).length + ' saved. They are listed in Favourites.</span></span></li><li class="reorder-row"><span class="text"><span class="label">Document templates you changed</span><span class="desc">' + Object.keys(st.docTemplates).length + '</span></span></li></ul>' +
         (Object.keys(st.pageNotes).length ? '<div class="btn-row" style="margin-top:var(--space-3)">' + UI.SecondaryButton({ label: "Delete all my notes", icon: "close", act: "clear-notes" }) + "</div>" : "") }) +
       UI.Section({ id: "s-backup", title: "Back up or move settings", body: '<p class="lede">Save your settings to a file, then import it on a new phone or after reinstalling. The file holds your preferences, saved hospitals and doctors with their letterheads, favourites, recent items, your notes and your own document templates. The app adds no patient details to it. Android backups do not include this app, so keep the file somewhere safe.</p>' +
@@ -1095,7 +1126,7 @@
     paint(frame({ title: page.title, tab: "", back: true, noSettings: true, body: body }), { title: page.title, focusMain: false });
   }
   /* ---------------- About: version, update check, contents ---------------- */
-  var APP_VERSION = "0.46.1";   // fallback when the page runs outside the Android app; tools/consistency_check.py keeps it equal to the manifest
+  var APP_VERSION = "0.47.0";   // fallback when the page runs outside the Android app; tools/consistency_check.py keeps it equal to the manifest
   var REPO = "jemishmayani/Insula-Neuro-Score", RELEASES_URL = "https://github.com/" + REPO + "/releases";
   var UPDATE = { state: "idle" };   // idle | checking | latest | available | error (memory only)
   function appVersion() { try { var v = window.Android && window.Android.appVersion && window.Android.appVersion(); if (v) return String(v); } catch (e) {} return APP_VERSION; }
@@ -1233,9 +1264,11 @@
       body = '<ul class="settings-list">' + orderedCategories(true).map(function (c) {
         return "<li>" + UI.Toggle({ id: "p-" + c.id, label: c.name, description: scoresIn(c.id).length + " items", checked: st.priorityGroups.indexOf(c.id) >= 0, act: "pick", data: { key: key, id: c.id } }) + "</li>"; }).join("") + "</ul>";
     } else {
+      var shown = {};   // a score listed in two groups has a switch in each: each needs its own id, and they move together
       body = orderedCategories(true).map(function (c) {
         return UI.Section({ id: "pk-" + c.id, title: c.name, body: '<ul class="settings-list">' + scoresIn(c.id).map(function (s) {
-          return "<li>" + UI.Toggle({ id: "p-" + s.id, label: s.abbreviation, description: sub(s), checked: st[key].indexOf(s.id) >= 0, act: "pick", data: { key: key, id: s.id } }) + "</li>"; }).join("") + "</ul>" });
+          var again = shown[s.id]; shown[s.id] = 1;
+          return "<li>" + UI.Toggle({ id: "p-" + s.id + (again ? "-in-" + c.id : ""), label: s.abbreviation, description: sub(s), checked: st[key].indexOf(s.id) >= 0, act: "pick", data: { key: key, id: s.id } }) + "</li>"; }).join("") + "</ul>" });
       }).join("");
     }
     paint(frame({ title: titles[key], tab: "", back: true, noSettings: true, body: '<p class="lede">Selected items appear on Home. ' + (key === "urgent" ? "Up to " + Store.URGENT_MAX + ". Tap Edit on Home to change their order." : "Reorder them in Settings.") + "</p>" + body }), { title: titles[key], focusMain: false });
@@ -1376,7 +1409,7 @@
         Store.update(function (x) { keys.forEach(function (k) { x[k] = []; }); return x; });
         var redraw = function () { if (route.tab === "home") homeScreen(); else if (route.tab === "recents") recentsScreen(); else if (route.tab === "settings" && route.kind === "data") refocusAfterRender(settingsScreen, "#s-history-h"); };
         redraw();
-        toast(d.key === "all" ? "History cleared" : d.key === "recentCalc" ? "Recent calculators cleared" : d.key === "recentConsent" ? "Recent consents cleared" : d.key === "recentRefs" ? "Recent protocols and drugs cleared" : "Recent guides cleared", { label: "Undo", run: function () { Store.restore(snap); redraw(); announce("History restored"); } });
+        toast(d.key === "all" ? "History cleared" : d.key === "recentCalc" ? "Recent calculators cleared" : d.key === "recentConsent" ? "Recent consents cleared" : d.key === "recentRefs" ? "Recently opened pages cleared" : "Recent guides cleared", { label: "Undo", run: function () { Store.restore(snap); redraw(); announce("History restored"); } });
         break;
       }
       case "home-edit": homeEdit[d.key] = !homeEdit[d.key]; refocusAfterRender(homeScreen, '[data-act="home-edit"][data-key="' + d.key + '"]'); announce(homeEdit[d.key] ? "Editing " + HOME_SECTION_META[d.key].title : "Done"); break;
@@ -1419,13 +1452,19 @@
       case "open-update": openExternal(d.url); break;
       case "open-releases": openExternal(RELEASES_URL); break;
       case "timer-start": case "timer-hold": case "timer-again": case "timer-off":
-        window.Timers.click(act, d); refocusAfterRender(function () { paint(frame({ title: "Timers", tab: "home", back: true, body: window.Timers.body() }), { title: "Timers" }); }, act === "timer-start" ? "#timers-on-h" : '[data-act="' + act + '"][data-id="' + d.id + '"]'); if (act === "timer-start") window.scrollTo(0, 0); break;
+        if (window.Timers.click(act, d) === false) { toast("Up to " + window.Timers.MAX + " timers can run. Remove one first."); announce("Not started. Remove a timer first."); break; }
+        refocusAfterRender(function () { paint(frame({ title: "Timers", tab: "home", back: true, body: window.Timers.body() }), { title: "Timers" }); }, act === "timer-start" ? "#timers-on-h" : '[data-act="' + act + '"][data-id="' + d.id + '"]'); if (act === "timer-start") window.scrollTo(0, 0); break;
       case "clear-notes": {
         var nsnap = Store.snapshot(["pageNotes"]);
         Store.update(function (x) { x.pageNotes = {}; return x; }); refocusAfterRender(settingsScreen, "#s-notes-h");
         toast("My notes deleted", { label: "Undo", run: function () { Store.restore(nsnap); settingsScreen(); } }); break;
       }
       case "share-app": UI.shareText(shareMessage(), function (ok) { toast(ok ? "Message copied" : "Could not share or copy the message"); }); break;
+      case "calc-fresh": { var rs = document.querySelector('#score-host [data-act="calc-reset"]'), sn = document.getElementById("stale-note"); if (sn) sn.remove(); if (rs) rs.click(); break; }
+      case "consent-clear": {
+        var undoC = window.Consent.clearForm(d.id); announce("Cleared");
+        toast("Form cleared", { label: "Undo", run: function () { undoC(); announce("Restored"); } }); break;
+      }
       case "consent-copy": {
         var cp2 = window.Consent.data().byId[d.id], txt = window.Consent.paperText(cp2, window.Consent.currentLang(Store), d.kind || "consent");
         UI.copyText(txt, function (ok) { toast(ok ? (d.kind === "refusal" ? "Refusal text copied" : "Consent text copied") : "Copy failed"); });
@@ -1443,7 +1482,7 @@
         toast("Case notes cleared", { label: "Undo", run: function () { CASE = keep; CASE_FREE = keepFree; notesScreen(); } }); break;
       }
       case "names-add": {
-        var inpN = document.getElementById(d.input), nm = inpN ? inpN.value.trim().replace(/^(dr\.?)\s*/i, "").slice(0, 120) : "";
+        var inpN = document.getElementById(d.input), nm = inpN ? (d.key === "savedDoctors" ? window.Consent.cleanDoctor(inpN.value) : inpN.value.trim()).slice(0, 120) : "";
         if (!nm) { if (inpN) inpN.focus(); break; }
         Store.update(function (x) { if (x[d.key].indexOf(nm) < 0) x[d.key].push(nm); if (!x[d.def]) x[d.def] = nm; return x; });
         refocusAfterRender(settingsScreen, "#" + d.input); toast("Saved"); break;
@@ -1456,7 +1495,7 @@
       case "export-settings": exportSettings(); break;
       case "import-settings": { var fi = document.getElementById("import-file"); if (fi) { fi.value = ""; fi.click(); } break; }
       case "reset-all":
-        if (window.confirm("Reset everything to defaults? This also deletes favourites, my notes and your own document templates.")) { Store.reset(); applyTheme(); settingsScreen(); toast("Settings reset"); }
+        if (window.confirm("Reset everything to defaults? This also deletes favourites, my notes and your own document templates.")) { Store.reset(); applyTheme(); window.Timers.start(); settingsScreen(); toast("Settings reset"); }   // Timers.start also clears the vibrations already set on the phone
         break;
     }
   });
@@ -1556,7 +1595,10 @@
       });
       if (full) { t.checked = false; toast("Up to " + Store.URGENT_MAX + " shortcuts fit. Turn one off first."); }
     }
-    else if (act === "pick") { Store.toggleIn(t.dataset.key, t.dataset.id); }
+    else if (act === "pick") {
+      Store.update(function (x) { var a = x[t.dataset.key], i = a.indexOf(t.dataset.id); if (t.checked && i < 0) a.push(t.dataset.id); if (!t.checked && i >= 0) a.splice(i, 1); return x; });
+      document.querySelectorAll('[data-act="pick"][data-id="' + t.dataset.id + '"]').forEach(function (o) { o.checked = t.checked; });
+    }
     else if (act === "toggle-consent-lang") {
       var code = t.dataset.code, langs = window.Consent.data().languages, off = Store.get().consentLangsOff.slice();
       if (!t.checked && langs.filter(function (l) { return off.indexOf(l.code) < 0; }).length <= 1) { t.checked = true; toast("At least one language stays on"); return; }

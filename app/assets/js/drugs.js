@@ -252,7 +252,10 @@
   var SOLUTIONS = [{ id: "nacl3", label: "3% NaCl", na: 513, osm: 1027 }, { id: "nacl5", label: "5% NaCl", na: 856, osm: 1711 }, { id: "nacl75", label: "7.5% NaCl", na: 1283, osm: 2567 },
                    { id: "nacl234", label: "23.4% NaCl", na: 4004, osm: 8008 }, { id: "man20", label: "20% mannitol", na: 0, osm: 1098 }, { id: "man10", label: "10% mannitol", na: 0, osm: 549 }];
   function fmt(n) { return n >= 100 ? String(Math.round(n)) : n >= 10 ? n.toFixed(1).replace(/\.0$/, "") : n.toFixed(2).replace(/0$/, "").replace(/\.0$/, ""); }
-  function num(id) { var el = document.getElementById(id); var v = el ? parseFloat(String(el.value).replace(",", ".")) : NaN; return isFinite(v) ? v : NaN; }
+  function num(id) { var el = document.getElementById(id); return el ? global.Num.read(el.value) : NaN; }
+  /** Albumin in g/L, whichever unit was typed: no patient has 7 g/L or less, and no patient has more than 7 g/dL. said: what it was read as. */
+  function albumin(id) { var v = num(id), dl = v > 0 && v <= 7, g = dl ? v * 10 : v; return { g: g, bad: g > 70, said: dl ? "Albumin was read as " + fmt(v) + " g/dL (" + fmt(g) + " g/L). " : "" }; }
+  var ALB_BAD = '<p class="field-help">Check the albumin: it is asked for in g/L, for example 28.</p>';
   function sel(id, list, label) { return '<div class="cs-field"><label for="' + id + '">' + label + '</label><div class="select-wrap"><select id="' + id + '" data-drug-tool>' + list.map(function (o) { return '<option value="' + o.id + '">' + esc(o.label) + "</option>"; }).join("") + "</select>" + UI.icon("down", "select-chev") + "</div></div>"; }
   function inp(id, label, unit, ph) { return '<div class="cs-field"><label for="' + id + '">' + label + (unit ? " (" + unit + ")" : "") + '</label><input id="' + id + '" type="text" inputmode="decimal" autocomplete="off" data-drug-tool placeholder="' + (ph || "") + '"></div>'; }
   var TOOLS = {
@@ -308,37 +311,38 @@
       title: "Albumin-adjusted calcium", sub: "Adjust total calcium for a low or high albumin, in mg/dL or mmol/L.", drugs: ["calcium-gluconate"],
       html: function () { return '<div class="drug-tool-grid">' + sel("ca-unit", [{ id: "mg", label: "mg/dL" }, { id: "mmol", label: "mmol/L" }], "Calcium unit") + inp("ca-tot", "Total calcium", "", "e.g. 7.2") + inp("ca-alb", "Albumin", "g/L", "e.g. 28") + "</div>"; },
       run: function () {
-        var c = num("ca-tot"), al = num("ca-alb"), mg = (document.getElementById("ca-unit") || {}).value !== "mmol";
+        var c = num("ca-tot"), A = albumin("ca-alb"), al = A.g, mg = (document.getElementById("ca-unit") || {}).value !== "mmol";
         if (!(c > 0) || !(al > 0)) return "";
         if (mg ? c > 25 || c < 3 : c > 6 || c < 0.7) return '<p class="field-help">Check the unit: ' + fmt(c) + (mg ? " mg/dL" : " mmol/L") + " is outside the possible range.</p>";
-        if (al <= 7) al *= 10;   // typed in g/dL
+        if (A.bad) return ALB_BAD;
         var mm = (mg ? c / 4.008 : c) + 0.02 * (40 - al);
         return "<ul><li><b>Adjusted calcium:</b> " + mm.toFixed(2) + " mmol/L (" + (mm * 4.008).toFixed(1) + " mg/dL)</li></ul>" +
-          '<p class="field-help">Adds 0.02 mmol/L (0.8 mg/dL for each 1 g/dL) for each g/L that albumin is below 40. Unreliable in critical illness: measure ionised calcium.</p>';
+          '<p class="field-help">' + A.said + 'Adds 0.02 mmol/L (0.8 mg/dL for each 1 g/dL) for each g/L that albumin is below 40. Unreliable in critical illness: measure ionised calcium.</p>';
       }
     },
     aniongap: {
       title: "Anion gap and expected PaCO2", sub: "Anion gap adjusted for albumin, and whether breathing matches a metabolic acidosis.", drugs: ["sodium-bicarbonate"],
       html: function () { return '<div class="drug-tool-grid">' + inp("ag-na", "Sodium", "mmol/L", "e.g. 140") + inp("ag-cl", "Chloride", "mmol/L", "e.g. 104") + inp("ag-bi", "Bicarbonate", "mmol/L", "e.g. 12") + inp("ag-alb", "Albumin, optional", "g/L", "e.g. 28") + "</div>"; },
       run: function () {
-        var na = num("ag-na"), cl = num("ag-cl"), b = num("ag-bi"), al = num("ag-alb");
+        var na = num("ag-na"), cl = num("ag-cl"), b = num("ag-bi"), A = albumin("ag-alb"), al = A.g;
         if (!(na > 0) || !(cl > 0) || !(b > 0)) return "";
-        if (al > 0 && al <= 7) al *= 10;   // typed in g/dL
+        if (A.bad) return ALB_BAD;
         var g = na - cl - b, e = 1.5 * b + 8;
         return "<ul><li><b>Anion gap:</b> " + (Math.round(g * 10) / 10) + " mmol/L</li>" + (al > 0 ? "<li><b>Adjusted for albumin:</b> " + (Math.round((g + 0.25 * (40 - al)) * 10) / 10) + " mmol/L</li>" : "") +
           (b < 22 ? "<li><b>Expected PaCO2 in metabolic acidosis:</b> " + Math.round(e - 2) + " to " + Math.round(e + 2) + " mmHg</li>" : "") + "</ul>" +
-          '<p class="field-help">Without potassium. About 8 to 12 mmol/L is normal in most laboratories. A PaCO2 above the expected range means ventilation is failing too.</p>';
+          '<p class="field-help">' + A.said + 'Without potassium. About 8 to 12 mmol/L is normal in most laboratories. A PaCO2 above the expected range means ventilation is failing too.</p>';
       }
     },
     phenytoin: {
       title: "Albumin-corrected phenytoin (estimate)", sub: "Estimate the total phenytoin level at normal albumin (Winter–Tozer and revised).", drugs: ["phenytoin", "fosphenytoin"],
       html: function () { return '<div class="drug-tool-grid">' + inp("ph-level", "Measured total phenytoin", "mg/L", "e.g. 8") + inp("ph-alb", "Albumin", "g/L", "e.g. 25") + "</div>"; },
       run: function () {
-        var lv = num("ph-level"), al = num("ph-alb");
+        var lv = num("ph-level"), A = albumin("ph-alb"), al = A.g;
         if (!(lv > 0) || !(al > 0)) return "";
-        var g = al > 10 ? al / 10 : al;   // accepts g/L or g/dL
+        if (A.bad) return ALB_BAD;
+        var g = al / 10;   // the formula takes g/dL
         return "<ul><li><b>Winter–Tozer (0.2):</b> " + fmt(lv / (0.2 * g + 0.1)) + " mg/L</li><li><b>Revised, trauma/elderly (0.25):</b> " + fmt(lv / (0.25 * g + 0.1)) + " mg/L</li></ul>" +
-          '<p class="field-help">Estimates of the total level you would expect at normal albumin; compare with 10–20 mg/L. Measure free phenytoin when you can, and in kidney failure.</p>';
+          '<p class="field-help">' + A.said + 'Estimates of the total level you would expect at normal albumin; compare with 10–20 mg/L. Measure free phenytoin when you can, and in kidney failure.</p>';
       }
     }
   };
@@ -348,7 +352,9 @@
   }
   function runTool(root) {
     var box = root.querySelector(".drug-tool"); if (!box) return;
-    box.querySelector(".drug-tool-out").innerHTML = TOOLS[box.getAttribute("data-tool")].run();
+    // a number that can be read two ways, or is not a number, is said and never used
+    var vals = [].map.call(box.querySelectorAll('input[type="text"]'), function (i) { return i.value; }), h = global.Num.hintIn(vals), odd = vals.some(function (v) { return v.trim() && isNaN(global.Num.read(v)); });
+    box.querySelector(".drug-tool-out").innerHTML = h || odd ? '<p class="field-help">' + esc(h || "Use numbers only.") + "</p>" : TOOLS[box.getAttribute("data-tool")].run();
   }
   document.addEventListener("input", function (ev) { if (ev.target.hasAttribute && ev.target.hasAttribute("data-drug-tool")) runTool(document); });
   document.addEventListener("change", function (ev) { if (ev.target.hasAttribute && ev.target.hasAttribute("data-drug-tool")) runTool(document); });

@@ -100,8 +100,8 @@
    "max": 4000
   },
   "formula": "{a} × {b} × {c} / 2",
-  "display": "{fixed(total, 1)} mL",
-  "share": "ICH volume (ABC/2) {fixed(total, 1)} mL"
+  "display": "{fixed(total, total != 30 && abs(total - 30) < 0.05 ? 2 : 1)} mL",
+  "share": "ICH volume (ABC/2) {fixed(total, total != 30 && abs(total - 30) < 0.05 ? 2 : 1)} mL"
  },
  "interpretationRules": [
   {
@@ -116,7 +116,7 @@
   {
    "id": "lt30",
    "tone": "informational",
-   "label": "{fixed(total, 1)} mL",
+   "label": "{fixed(total, total != 30 && abs(total - 30) < 0.05 ? 2 : 1)} mL",
    "summary": "Estimated haematoma volume below 30 mL.",
    "range": "<30 mL",
    "detail": "Volume is one predictor of outcome; correlate with location, GCS, IVH and age."
@@ -124,7 +124,7 @@
   {
    "id": "ge30",
    "tone": "informational",
-   "label": "{fixed(total, 1)} mL",
+   "label": "{fixed(total, total != 30 && abs(total - 30) < 0.05 ? 2 : 1)} mL",
    "summary": "Estimated haematoma volume of 30 mL or more (the ICH Score volume threshold).",
    "range": "≥30 mL",
    "detail": "Volume is one predictor of outcome; correlate with location, GCS, IVH and age."

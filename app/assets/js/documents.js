@@ -48,8 +48,10 @@
       return VITALS.some(function (v) { if (v.re.test(p) && p) { ids.push(v.id); return true; } }); });
     return ok && ids.length ? ids : null;
   }
+  /** Written with a point for decimals and no thousands comma: "37,2" is 37.2 and "1,500" is 1500. */
+  function NOTE(s) { return global.Num.note(s); }
   function vitalText(id, x, blanks) {
-    var v = VBY[id], u = (x && x.u) || v.u[0], sep = /^(%|\/1)/.test(u) ? "" : " ", a = x && x.a, b = x && x.b;
+    var v = VBY[id], u = (x && x.u) || v.u[0], sep = /^(%|\/1)/.test(u) ? "" : " ", a = x && NOTE(x.a), b = x && NOTE(x.b);
     if (!a && !b) return blanks ? v.n + " ______" + (v.two ? " / ______" : "") + sep + u : "";
     return v.n + " " + (v.two ? (a || "?") + "/" + (b || "?") : a) + sep + u + (x.on ? " " + x.on : "");
   }
@@ -61,7 +63,7 @@
   function drainText(v) {
     if (!drainOn(v)) return [];
     var L = (v.d || []).filter(function (d) { return d.site || d.ml || d.look; });
-    var one = L.map(function (d, i) { var a = [d.ml ? d.ml + " mL " + (d.per || DRAIN_PER[0]) : "", d.look].filter(Boolean).join(", "), n = (d.site || "").trim(); return (L.length > 1 ? (i + 1) + ") " : "") + n + (n && a ? ": " : "") + a; });
+    var one = L.map(function (d, i) { var a = [d.ml ? NOTE(d.ml) + " mL " + (d.per || DRAIN_PER[0]) : "", d.look].filter(Boolean).join(", "), n = (d.site || "").trim(); return (L.length > 1 ? (i + 1) + ") " : "") + n + (n && a ? ": " : "") + a; });
     return one.length ? [one.join("; ")] : [];
   }
   function drainHTML(i, v, noun) {
@@ -69,7 +71,7 @@
     var L = v.d = v.d && v.d.length ? v.d : [{}], pick = function (n, k, list, cur, first, l) { return '<select aria-label="' + l + '" data-row="' + i + '" data-dr="' + n + '" data-k="' + k + '">' + (first ? '<option value="" hidden>' + first + "</option>" : "") + list.map(function (o) { return "<option" + (o === cur ? " selected" : "") + ">" + o + "</option>"; }).join("") + "</select>"; };
     return L.map(function (d, n) {
       return '<div class="vit dr"><div class="dr-h"><span>' + noun + (L.length > 1 ? " " + (n + 1) : "") + "</span>" + (L.length > 1 ? '<button type="button" class="dr-x" data-doc="drain-less" data-i="' + i + '" data-n="' + n + '" aria-label="Remove drain ' + (n + 1) + '">' + UI.icon("close") + "</button>" : "") + '</div><div class="vit-r"><span class="vit-n">Site or type</span><span class="vit-i"><input type="text" class="is-wide" autocomplete="off" maxlength="60" placeholder="' + (noun === "EVD" ? "Right frontal, level 10 cm" : "Subgaleal, left") + '" aria-label="Site or type" data-row="' + i + '" data-dr="' + n + '" data-k="site" value="' + esc(d.site || "") + '"></span></div>' +
-        '<div class="vit-r"><span class="vit-n">Amount</span><span class="vit-i"><input type="text" inputmode="decimal" maxlength="5" autocomplete="off" aria-label="Amount in mL" data-row="' + i + '" data-dr="' + n + '" data-k="ml" value="' + esc(d.ml || "") + '"><span class="vit-u">mL</span>' + pick(n, "per", DRAIN_PER, d.per, "", "Over what time") + '</span></div><div class="vit-r"><span class="vit-n">Fluid</span><span class="vit-i">' + pick(n, "look", DRAIN_LOOK, d.look, "Choose", "Fluid") + "</span></div></div>";
+        '<div class="vit-r"><span class="vit-n">Amount</span><span class="vit-i"><input type="text" inputmode="decimal" maxlength="9" autocomplete="off" aria-label="Amount in mL" data-row="' + i + '" data-dr="' + n + '" data-k="ml" value="' + esc(d.ml || "") + '"><span class="vit-u">mL</span>' + pick(n, "per", DRAIN_PER, d.per, "", "Over what time") + '</span></div><div class="vit-r"><span class="vit-n">Fluid</span><span class="vit-i">' + pick(n, "look", DRAIN_LOOK, d.look, "Choose", "Fluid") + "</span></div></div>";
     }).join("") + (L.length < 6 ? '<button type="button" class="btn-link dr-add" data-doc="drain-more" data-i="' + i + '">' + UI.icon("plus") + "Add another drain</button>" : "");
   }
   function drawDrains(id, i) { var h = document.querySelector('.doc [data-drains="' + i + '"]'); if (h) h.innerHTML = drainHTML(i, ((FILLED[id] || {})[i]) || {}, h.dataset.noun); }
@@ -77,7 +79,7 @@
   function vitalsHTML(i, v, asked) {
     var t = v.t || {}, show = vitalsIn(v, asked), more = asked.length > 1;
     return '<div class="vit" role="group">' + show.map(function (id) {
-      var d = VBY[id], x = t[id] || {}, box = function (k, l) { return '<input type="text" inputmode="decimal" maxlength="5" autocomplete="off" aria-label="' + l + '" data-vit="' + id + '" data-k="' + k + '" data-row="' + i + '" value="' + esc(x[k] || "") + '">'; };
+      var d = VBY[id], x = t[id] || {}, box = function (k, l) { return '<input type="text" inputmode="decimal" maxlength="' + (d.two ? 7 : 6) + '" autocomplete="off" aria-label="' + l + '" data-vit="' + id + '" data-k="' + k + '" data-row="' + i + '" value="' + esc(x[k] || "") + '">'; };
       var sel = function (k, opts, cur, l) { return '<select aria-label="' + l + '" data-vit="' + id + '" data-k="' + k + '" data-row="' + i + '">' + opts.map(function (o) { return '<option value="' + esc(o[0]) + '"' + (o[0] === (cur || "") ? " selected" : "") + ">" + esc(o[1]) + "</option>"; }).join("") + "</select>"; };
       return '<div class="vit-r"><span class="vit-n">' + d.n + '</span><span class="vit-i">' + (d.two ? box("a", "Systolic") + '<span class="vit-s" aria-hidden="true">/</span>' + box("b", "Diastolic") : box("a", d.n)) +
         (d.u.length > 1 ? sel("u", d.u.map(function (u) { return [u, u]; }), x.u || d.u[0], d.n + " unit") : '<span class="vit-u">' + d.u[0] + "</span>") + (d.on ? sel("on", [["", "Air or oxygen?"]].concat(d.on.map(function (o) { return [o, o.charAt(0).toUpperCase() + o.slice(1)]; })), x.on, "Breathing") : "") + "</span></div>";
@@ -153,12 +155,28 @@
       var x = parse(textOf(id))[o.row], box = t.closest(".vit"), host = box.parentNode; box.outerHTML = vitalsHTML(+o.row, v, vitalsOf(x.label));
       var f = host.querySelector('[data-vit="' + added + '"]'); if (f) f.focus(); return;
     }
-    if (o.dr) { if (o.k === "ml") { var mm = t.value.replace(/[^\d.]/g, ""); if (mm !== t.value) t.value = mm; } v.d[+o.dr][o.k] = t.value; return; }
+    if (o.dr) { if (o.k === "ml") { var mm = t.value.replace(/[^\d.,\u2013-]/g, ""); if (mm !== t.value) t.value = mm; } v.d[+o.dr][o.k] = t.value; return; }
     var r = (v.t = v.t || {})[o.vit] = v.t[o.vit] || {};
-    if (o.k === "a" || o.k === "b") { var c = t.value.replace(/,/g, ".").replace(/[^\d.]/g, ""); if (c !== t.value) t.value = c; }
+    if (o.k === "a" && VBY[o.vit].two && t.value.indexOf("/") >= 0) {   // "120/80" typed or pasted in the first box fills both
+      var pr = t.value.split("/"), dia = t.parentNode.querySelector('[data-k="b"]'); t.value = pr[0]; if (pr[1].replace(/\D/g, "") || !dia.value) { dia.value = pr[1].replace(/\D/g, ""); r.b = dia.value; } dia.focus();
+    }
+    if (o.k === "a" || o.k === "b") { var c = t.value.replace(/[^\d.,]/g, ""); if (c !== t.value) t.value = c; }
     r[o.k] = t.value;
     // 37 is never Fahrenheit and 99 is never Celsius: the unit follows the number
-    if (o.vit === "temp" && o.k === "a" && t.value) { var n = +t.value, u = n >= 25 && n <= 45 ? "°C" : n >= 77 && n <= 115 ? "°F" : null; if (u) { r.u = u; t.parentNode.querySelector('[data-k="u"]').value = u; } }
+    if (o.vit === "temp" && o.k === "a" && t.value) { var n = +NOTE(t.value), u = n >= 25 && n <= 45 ? "°C" : n >= 77 && n <= 115 ? "°F" : null; if (u) { r.u = u; t.parentNode.querySelector('[data-k="u"]').value = u; } }
+  }
+  /** After a template changes, moves what was filled in to the lines that still ask for it. Returns how many filled lines have no place now. */
+  function carry(id, before) {
+    var F = FILLED[id]; if (!F) return 0;
+    var next = parse(textOf(id)), taken = {}, out = {}, lost = 0;
+    Object.keys(F).forEach(function (i) {
+      var was = before[i], v = F[i], had = value(id, i, was); if (!was || !had) return;
+      var j = next.map(function (x, k) { return k; }).filter(function (k) { return !taken[k] && next[k].k === "f" && next[k].label.toLowerCase() === was.label.toLowerCase(); })[0];
+      if (j == null) { lost++; return; }
+      taken[j] = 1; if (v.c) v.c = v.c.filter(function (o) { return next[j].options.indexOf(o) >= 0; }); out[j] = v;
+    });
+    if (Object.keys(out).length) FILLED[id] = out; else delete FILLED[id];
+    return lost;
   }
   /** Clicks on a document page; api = {id's page redraw, toast, caseText} from app.js. Returns true when handled. */
   function click(b, api) {
@@ -178,10 +196,11 @@
     else if (a === "doc-clear") { var keep = FILLED[id]; delete FILLED[id]; api.open(id, false); api.toast("Cleared", { label: "Undo", run: function () { FILLED[id] = keep; api.open(id, false); } }); }
     else if (a === "doc-save") {
       var txt = document.getElementById("doc-text").value.trim(); if (!txt) { api.toast("The template is empty"); return true; }
-      global.Store.update(function (x) { if (txt === DATA.byId[id].text) delete x.docTemplates[id]; else x.docTemplates[id] = txt; return x; }); delete FILLED[id]; api.open(id, false); api.toast("Template saved");
+      var pre = parse(textOf(id)); global.Store.update(function (x) { if (txt === DATA.byId[id].text) delete x.docTemplates[id]; else x.docTemplates[id] = txt; return x; });
+      var gone = carry(id, pre); api.open(id, false); api.toast("Template saved" + (gone ? ". " + gone + " filled line" + (gone === 1 ? " is" : "s are") + " no longer in it" : ""));
     } else if (a === "doc-original") {
-      var old = global.Store.get().docTemplates[id]; global.Store.update(function (x) { delete x.docTemplates[id]; return x; }); delete FILLED[id]; api.open(id, true);
-      api.toast("Original template restored", old ? { label: "Undo", run: function () { global.Store.update(function (x) { x.docTemplates[id] = old; return x; }); api.open(id, true); } } : null);
+      var old = global.Store.get().docTemplates[id], mineL = parse(textOf(id)), snap = FILLED[id] && JSON.parse(JSON.stringify(FILLED[id])); global.Store.update(function (x) { delete x.docTemplates[id]; return x; }); carry(id, mineL); api.open(id, true);
+      api.toast("Original template restored", old ? { label: "Undo", run: function () { global.Store.update(function (x) { x.docTemplates[id] = old; return x; }); if (snap) FILLED[id] = snap; api.open(id, true); } } : null);
     } else return false;
     return true;
   }

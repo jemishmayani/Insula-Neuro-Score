@@ -67,16 +67,19 @@
     });
   }
   function start() { plan(); if (!iv && global.Store.get().timers.length) iv = setInterval(tick, 500); }
+  var MAX = 6;
+  /** Returns false, and changes nothing, when a seventh timer is asked for: a running timer is never dropped to make room. */
   function click(act, d) {
+    if (act === "timer-start" && global.Store.get().timers.length >= MAX) return false;
     global.Store.update(function (x) {
-      if (act === "timer-start") { if (x.timers.length >= 6) x.timers.shift(); x.timers.unshift({ id: "t" + Date.now().toString(36), p: d.p, start: Date.now(), held: null }); }
+      if (act === "timer-start") x.timers.unshift({ id: "t" + Date.now().toString(36) + Math.floor(Math.random() * 1296).toString(36), p: d.p, start: Date.now(), held: null });
       x.timers.forEach(function (t) { if (t.id !== d.id) return; delete last[t.id];
         if (act === "timer-hold") { if (t.held != null) { t.start += Date.now() - t.held; t.held = null; } else t.held = Date.now(); }
         if (act === "timer-again") { t.start = Date.now(); t.held = null; } });
       if (act === "timer-off") x.timers = x.timers.filter(function (t) { return t.id !== d.id; });
       return x;
     });
-    start();
+    start(); return true;
   }
-  global.Timers = { body: body, click: click, start: start, setBuzz: setBuzz, coming: coming, hook: function (h) { HOOK = h; }, presets: P, clock: clock };
+  global.Timers = { MAX: MAX, body: body, click: click, start: start, setBuzz: setBuzz, coming: coming, hook: function (h) { HOOK = h; }, presets: P, clock: clock };
 })(window);

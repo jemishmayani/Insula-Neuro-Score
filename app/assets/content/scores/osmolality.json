@@ -142,8 +142,8 @@
    "max": 650
   },
   "formula": "2 × {na} + {fixed(glu, 1)} + {fixed(urea, 1)}",
-  "display": "{round(total)} mOsm/kg{isnull(meas) ? '' : ' · gap ' + round(gap)}",
-  "share": "Calculated osmolality {round(total)} mOsm/kg{isnull(meas) ? '' : '; measured ' + meas + ', gap ' + round(gap)}"
+  "display": "{round(total)} mOsm/kg{isnull(meas) ? '' : ' · gap ' + round(gap, 1)}",
+  "share": "Calculated osmolality {round(total)} mOsm/kg{isnull(meas) ? '' : '; measured ' + meas + ', gap ' + round(gap, 1)}"
  },
  "interpretationRules": [
   {
@@ -165,7 +165,7 @@
   {
    "id": "gap",
    "tone": "moderate",
-   "label": "Osmolar gap {round(gap)}",
+   "label": "Osmolar gap {round(gap, 1)}",
    "summary": "Measured osmolality exceeds the calculated value by more than 10 mOsm/kg.",
    "detail": "Unmeasured osmoles (e.g. mannitol, alcohols) raise the gap; interpret with the clinical context and laboratory method."
   }

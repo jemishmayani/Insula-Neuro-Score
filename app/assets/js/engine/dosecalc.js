@@ -8,6 +8,7 @@
    ========================================================================= */
 (function (root) {
   "use strict";
+  var Num = typeof module !== "undefined" && module.exports ? require("./number.js") : root.Num;
   var MIN_KG = 0.3, MAX_KG = 300;
 
   function round(n) {
@@ -17,17 +18,14 @@
   }
   function fmt(n) { return String(round(n)); }
   function parseKg(v) {
-    if (typeof v === "number") return v;
-    var s = String(v == null ? "" : v).trim().replace(",", ".");
-    if (!/^\d+(\.\d+)?$/.test(s)) return NaN;
-    return parseFloat(s);
+    return Num.read(v);
   }
   function pair(x) { return Array.isArray(x) ? [x[0], x[1]] : [x, x]; }
 
   /** compute(rule, weight) → { ok, error?, kg, lines: [{label, value, unit}], capped, low, high, unit, volLow, volHigh } */
   function compute(rule, weight) {
     var kg = parseKg(weight);
-    if (!isFinite(kg)) return { ok: false, error: "Enter weight in kg (numbers only)" };
+    if (!isFinite(kg)) return { ok: false, error: Num.hint(weight) || "Enter weight in kg (numbers only)" };
     if (kg < MIN_KG || kg > MAX_KG) return { ok: false, error: "Weight must be between " + MIN_KG + " and " + MAX_KG + " kg" };
     if (rule.maxKg != null && kg >= rule.maxKg) return { ok: false, error: "From " + rule.maxKg + " kg use the adult dose", overKg: true };
     var out = { ok: true, kg: kg, lines: [], capped: false };

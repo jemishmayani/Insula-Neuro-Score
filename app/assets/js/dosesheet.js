@@ -8,7 +8,7 @@
   var UI = global.UI, D = global.DoseText, esc = UI.esc;
   var cur = null, P = blank(), btn = null;
   function blank() { return { who: "", age: "", ageU: "y", kg: "", cm: "", sex: "", cr: "", crU: "mg", sA: "", sS: "", sU: "mg", sV: "" }; }
-  function n(v) { var s = String(v == null ? "" : v).trim().replace(",", "."); return /^\d+(\.\d+)?$/.test(s) ? parseFloat(s) : null; }
+  function n(v) { var x = global.Num.read(v); return isNaN(x) ? null : x; }   // "25,000" is refused: it could be 25
   function el() {
     var d = document.getElementById("dose-sheet"); if (d) return d;
     d = document.createElement("dialog"); d.id = "dose-sheet"; d.className = "alert-dialog dose-sheet"; d.setAttribute("aria-labelledby", "dose-sheet-h");
@@ -64,7 +64,8 @@
   function rowsHTML(rows) { return rows.map(function (r) { return '<div class="ds-row"><span>' + esc(r.label) + "</span><b>" + esc(r.value) + "</b></div>"; }).join(""); }
   function patient() {
     var a = n(P.age), kg = n(P.kg), o = { bad: "" };
-    if (P.age.trim() && a == null || P.kg.trim() && kg == null) { o.bad = "Use numbers only."; return o; }
+    var typed = [P.kg, P.age, P.cm, P.cr].concat(!cur.S || P.sS === "x" ? [P.sA, P.sV] : []), unsure = global.Num.hintIn(typed); if (unsure) { o.bad = unsure; return o; }
+    if (typed.some(function (v) { return v.trim() && n(v) == null; })) { o.bad = "Use numbers only."; return o; }
     if (kg == null && cur.byWeight) return o;
     o.months = a == null ? null : P.ageU === "y" ? a * 12 : P.ageU === "m" ? a : a / 30.4375; o.kg = kg;
     if (o.months > 1440) o.bad = "Check the age."; else if (kg != null && (kg < 0.3 || kg > 300)) o.bad = "Weight must be between 0.3 and 300 kg.";
