@@ -186,6 +186,7 @@
     var st = Store.get(), dark = st.theme === "dark" || (st.theme === "system" && !!(mq && mq.matches));
     var el = document.documentElement;
     el.setAttribute("data-theme", dark ? "dark" : "light");
+    el.setAttribute("data-units", st.units);
     if (st.highContrast) el.setAttribute("data-contrast", "high"); else el.removeAttribute("data-contrast");
     try { if (Android && Android.setSystemBars) Android.setSystemBars(dark); } catch (e) {}
   }
@@ -1017,7 +1018,7 @@
     return list + '<div style="margin-top:var(--space-3)">' + UI.SecondaryButton({ label: addLabel, icon: "plus", href: "#/settings/pick/" + key, block: true }) + "</div>";
   }
   var SETTINGS_PAGES = [
-    { id: "appearance", title: "Appearance", icon: "eye", sub: "Theme (system, light, dark) and high contrast", sections: ["s-appearance"] },
+    { id: "appearance", title: "Appearance", icon: "eye", sub: "Theme, high contrast and which units show first", sections: ["s-appearance", "s-units"] },
     { id: "home", title: "Home and startup", icon: "home", sub: "Startup screen, Home layout, priority scores and groups", sections: ["s-startup", "s-home", "s-priority", "s-pgroups"] },
     { id: "favourites", title: "Favourites", icon: "star", sub: "Favourite scores and guides", sections: ["s-favorites", "s-favguides"] },
     { id: "groups", title: "Score groups", icon: "list", sub: "Order and show or hide groups in Scores", sections: ["s-groups"] },
@@ -1053,6 +1054,8 @@
     var appearance = UI.Segmented({ label: "Appearance", act: "set-pref", key: "theme", value: st.theme, options: [{ value: "system", label: "System" }, { value: "light", label: "Light" }, { value: "dark", label: "Dark" }] }) +
       '<ul class="settings-list" style="margin-top:var(--space-3)"><li>' + UI.Toggle({ id: "hc", label: "High contrast", description: "Stronger borders and text", checked: st.highContrast, act: "toggle-contrast" }) + "</li></ul>" +
       '<p class="lede" style="margin-top:var(--space-2)">Text size follows your device font size setting.</p>';
+    var unitPref = UI.Segmented({ label: "Units shown first", act: "set-pref", key: "units", value: st.units, options: [{ value: "si", label: "International (SI)" }, { value: "cv", label: "Conventional" }] }) +
+      '<p class="lede" style="margin-top:var(--space-2)">For normal values and the Numbers pages, for example mmol/L or mg/dL. Both are always shown. Drug doses and calculators do not change.</p>';
     var startup = UI.Segmented({ label: "Startup screen", act: "set-pref", key: "startup", value: st.startup, options: [{ value: "home", label: "Home" }, { value: "calculate", label: "Scores" }, { value: "protocols", label: "Protocols" }, { value: "drugs", label: "Drugs" }, { value: "consent", label: "Consent" }].concat(st.startup === "guide" ? [{ value: "guide", label: "Guides" }] : []) });
     var homeLayout = '<ul class="settings-list">' + st.homeSections.map(function (h, i) {
       return reorderRow({ key: "homeSections", id: h.id, index: i, count: st.homeSections.length, label: HOME_SECTION_META[h.id].title, hidden: !h.visible,
@@ -1071,6 +1074,7 @@
     lastMoved = null;
     var all =
       UI.Section({ id: "s-appearance", title: "Appearance", body: appearance }) +
+      UI.Section({ id: "s-units", title: "Units shown first", body: unitPref }) +
       UI.Section({ id: "s-startup", title: "Startup screen", body: startup }) +
       UI.Section({ id: "s-consent-langs", title: "Consent languages", body: consentLangsBody(st) }) +
       UI.Section({ id: "s-consent-names", title: "Consent forms: hospitals and doctors", body: '<p class="lede">Names saved here can be picked from a list on the consent and refusal forms; the default is filled in for you. Each hospital can have its own header image (letterhead), printed at the top of the PDF. Only these names and headers are saved, never patients\' details.</p>' +

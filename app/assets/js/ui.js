@@ -580,12 +580,31 @@
     return String(text == null ? "" : text).replace(/(\d) (?=(?:mg|g|kg|mcg|mL|L|mmol|mOsm|mEq|units|unit|mmHg|cmH2O|cm|mm|kPa|ppm|MAC|°C|PE)\b|[µ]g|°C)/g, "$1\u00a0")
       .replace(/([A-Za-z0-9²])\/(?=(?:kg|min|h|hour|day|dL|mL|L|mm3|m2|m²|g|24)\b)/g, "$1/\u2060");
   }
+  /* A value in two unit systems, written in a table cell as {{SI ~ conventional}} (v0.51). Both are always shown, one under the
+     other; <html data-units> says which comes first (Settings, Appearance, or the switch on the page). */
+  var DUAL = /\{\{(.+?) ~ (.+?)\}\}/g;
+  function dualText(t) { return String(t).replace(DUAL, "$1 ($2)"); }
+  function cellHTML(c, o, head) {
+    var out = "", at = 0, one = function (x) { return x ? o.cell(units(x), head) : ""; };
+    String(c).replace(DUAL, function (m, si, cv, i) {
+      out += one(c.slice(at, i)) + '<span class="du"><span class="du-si">' + esc(units(si)) + '</span><span class="du-cv">' + esc(units(cv)) + "</span></span>"; at = i + m.length;
+    });
+    return out + one(c.slice(at));
+  }
+  function UnitSwitch() {
+    var u = global.Store && global.Store.get().units === "cv" ? "cv" : "si";
+    return '<div class="unit-sw"><span class="unit-sw-l" id="unit-sw-l">Show first</span><div class="segmented" role="group" aria-labelledby="unit-sw-l">' + [["si", "International (SI)"], ["cv", "Conventional"]].map(function (x) {
+      return '<button type="button" data-units-set="' + x[0] + '" aria-pressed="' + (x[0] === u) + '">' + x[1] + "</button>"; }).join("") + "</div></div>";
+  }
   function artSegs(segs, o) {
     return segs.map(function (s) { var html = o.link(units(s[0])); return Glue(html, Cite(s[1], o.order, o.sources)); }).join(" ");
   }
   function ArtTable(t, o) {
     // on a phone a wide table becomes one short block per row; two-column and brief three-column tables stay tables
-    var longest = Math.max.apply(null, t.rows.map(function (r) { return r.join("").length; })), stack = t.cols.length >= 4 || (t.cols.length === 3 && longest > 84);
+    var longest = Math.max.apply(null, t.rows.map(function (r) { return r.join("").replace(DUAL, "$1").length; })), stack = t.cols.length >= 4 || (t.cols.length === 3 && longest > 84),
+      // four columns of short figures read best as a grid (v0.51)
+      grid = t.cols.length === 4 && !!t.cols[0] && t.cols.slice(1).every(function (c) { return c.length < 16; }) && t.rows.every(function (r) { return r[0].length < 29 && !/[^\s\/-]{13,}/.test(r[0]) && r.slice(1).every(function (c) { return c.length < 15 && !/[^\s\/-]{10,}/.test(c); }); });
+    if (grid) stack = false;
     // the label column of a stacked table is as wide as its longest single word, so a label never runs into its value
     var word = Math.max.apply(null, t.cols.slice(1).join(" ").split(/[\s\/-]+/).map(function (w) { return w.length; })), lab = Math.min(9.5, Math.max(6.5, word * 0.54));
     // a yes / some / no table is a chart: it stays a grid, with a mark in each cell
@@ -596,9 +615,9 @@
     var bare = t.cols.every(function (c) { return !c; });
     // a long drug name in the first of three columns gets a wider column, so it never touches the next one
     var wide1 = !stack && t.cols.length === 3 && t.rows.some(function (r) { return r[0].split(/[\s\/-]+/).some(function (w) { return w.length > 11; }); });
-    return '<figure class="art-table' + (bare ? " is-bare" : "") + (wide1 ? " is-wide1" : "") + (stack ? ' is-stack" style="--lab:' + lab.toFixed(1) + 'rem' : "") + '"><figcaption>' + Glue(esc(t.title), Cite(t.src, o.order, o.sources)) + '</figcaption><div class="table-scroll"><table><thead><tr>' +
+    return '<figure class="art-table' + (bare ? " is-bare" : "") + (wide1 ? " is-wide1" : "") + (grid ? " is-grid4" : "") + (stack ? ' is-stack" style="--lab:' + lab.toFixed(1) + 'rem' : "") + '"><figcaption>' + Glue(esc(t.title), Cite(t.src, o.order, o.sources)) + '</figcaption><div class="table-scroll"><table><thead><tr>' +
       t.cols.map(function (c) { return '<th scope="col">' + esc(c) + "</th>"; }).join("") + "</tr></thead><tbody>" +
-      t.rows.map(function (r) { return "<tr>" + r.map(function (c, i) { return i ? '<td data-label="' + esc(t.cols[i]) + '"><span class="td-v">' + o.cell(units(c)) + "</span></td>" : '<th scope="row">' + o.cell(units(c), true) + "</th>"; }).join("") + "</tr>"; }).join("") +
+      t.rows.map(function (r) { return "<tr>" + r.map(function (c, i) { return i ? "<td" + (c ? "" : ' class="is-none"') + ' data-label="' + esc(t.cols[i]) + '"><span class="td-v">' + cellHTML(c, o) + "</span></td>" : '<th scope="row">' + cellHTML(c, o, true) + "</th>"; }).join("") + "</tr>"; }).join("") +
       "</tbody></table></div>" + (t.note ? '<p class="art-note">' + esc(t.note) + "</p>" : "") + "</figure>";
   }
   function Article(o) {
@@ -651,7 +670,7 @@
   /** All the words of an article, for search. */
   function articleText(body) {
     var seg = function (x) { return x.map(function (s) { return s[0]; }).join(" "); };
-    return body.map(function (b) { return b.h || (b.p || b.w ? seg(b.p || b.w) : b.ul || b.ol ? (b.ul || b.ol).map(seg).join(" ") : b.t ? b.t.title + " " + b.t.rows.map(function (r) { return r.join(" "); }).join(" ") : ""); }).join(" | ");
+    return body.map(function (b) { return b.h || (b.p || b.w ? seg(b.p || b.w) : b.ul || b.ol ? (b.ul || b.ol).map(seg).join(" ") : b.t ? b.t.title + " " + dualText(b.t.rows.map(function (r) { return r.join(" "); }).join(" ")) : ""); }).join(" | ");
   }
   /** Prints one A4 sheet (an .print-sheet article): built in memory only when asked, and removed after printing.
       The sheet always prints black on white: its colours are the fixed --print-* tokens and the print CSS forces a light
@@ -675,7 +694,7 @@
     } catch (e) { cleanup(); return false; }
     return true;
   }
-  global.UI = { WhenField: WhenField, whenText: whenText, printHTML: printHTML, Article: Article, ArticleJumps: ArticleJumps, articleText: articleText, units: units, esc: esc, refreshSegs: refreshSegs, copyText: copyText, shareText: shareText, icon: icon, stateIcon: stateIcon, TONE_LABEL: TONE_LABEL,
+  global.UI = { WhenField: WhenField, whenText: whenText, printHTML: printHTML, Article: Article, ArticleJumps: ArticleJumps, articleText: articleText, UnitSwitch: UnitSwitch, units: units, esc: esc, refreshSegs: refreshSegs, copyText: copyText, shareText: shareText, icon: icon, stateIcon: stateIcon, TONE_LABEL: TONE_LABEL,
     AppBar: AppBar, IconButton: IconButton, BottomNavigation: BottomNavigation, SearchBar: SearchBar, StatusBadge: StatusBadge,
     ScoreCard: ScoreCard, CardList: CardList, ScaleMeter: ScaleMeter, Collapsible: Collapsible, InsightCard: InsightCard, InsightSection: InsightSection, StateCard: StateCard, INSIGHT_TYPES: INSIGHT_TYPES, CategoryCard: CategoryCard, ResultCard: ResultCard, SectionCard: SectionCard,
     PrimaryButton: PrimaryButton, SecondaryButton: SecondaryButton, Toggle: Toggle, Segmented: Segmented,

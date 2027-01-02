@@ -17,6 +17,8 @@ COLLECTIONS = [
     ("bench", "Laboratory and antibiotics", "flask", "flask", "page", "Antibiotic cover, normal values, a unit converter and cerebrospinal fluid.", ["reference:lab-"], ["Antibiotics", "Laboratory"], "ns nl cc an"),
     ("tests", "Neurophysiology and histopathology", "target", "neurology", "page", "EEG, nerve conduction, evoked potentials, tumour histology and markers.", ["reference:np-,hp-"], ["Neurophysiology", "Histopathology"], "ns nl"),
     ("theatre", "Instruments and implants", "skull", "skull", "page", "What it is called, what it is for, and how it goes wrong.", ["reference:th-"], ["Theatre"], "ns"),
+    ("numbers", "Numbers at a glance", "flask", "guide", "page", "Normal values, limits, sizes and time targets in both unit systems, from newborn to adult.", ["numbers"],
+     ["Body and growth", "Brain and nerves", "Imaging, spine and surgery", "Critical care", "Units and sizes"], "ns nl cc an"),
     ("neurotech", "Brain and spine implants", "target", "neurology", "page", "Brain-spine and brain-computer interfaces and spinal stimulation: how they work, what was shown, and for whom.", ["neurotech"], ["Brain and spine implants"], "ns nl"),
     ("neurobladder", "Bladder and nerves", "flask", "neurology", "page", "How the bladder works, neurogenic bladder by level and disease, assessment and urodynamics.", ["bladder"], ["Bladder and nerves"], "ns nl"),
     ("patients", "For patients and families", "consent", "consent", "leaflet", "Plain explanations in English, Hindi, Marathi and Gujarati.", ["patient"], ["Leaflets"], "ns nl"),
@@ -39,6 +41,40 @@ SOURCES = {
     "lib_connolly": "Connolly ES Jr, McKhann GM 2nd, Huang J, et al. Fundamentals of Operative Techniques in Neurosurgery. 2nd ed. New York: Thieme; 2010.",
     "lib_acns": "Hirsch LJ, Fong MWK, Leitinger M, et al. American Clinical Neurophysiology Society's Standardized Critical Care EEG Terminology: 2021 version. J Clin Neurophysiol. 2021;38(1):1-29.",
     "lib_mep": "Macdonald DB, Skinner S, Shils J, Yingling C. Intraoperative motor evoked potential monitoring: a position statement by the American Society of Neurophysiological Monitoring. Clin Neurophysiol. 2013;124(12):2291-2316.",
+    "num_pals": "American Heart Association. Pediatric Advanced Life Support provider manual: vital signs in children. Dallas: AHA; 2020.",
+    "num_micro": "Hutchinson PJ, Jalloh I, Helmy A, et al. Consensus statement from the 2014 International Microdialysis Forum. Intensive Care Med. 2015;41(9):1517-1528.",
+    "num_avery": "Avery RA, Shah SS, Licht DJ, et al. Reference range for cerebrospinal fluid opening pressure in children. N Engl J Med. 2010;363(9):891-893.",
+    "num_kesten": "Kestenbaum LA, Ebberson J, Zorc JJ, Hodinka RL, Shah SS. Defining cerebrospinal fluid white blood cell count reference values in neonates and young infants. Pediatrics. 2010;125(2):257-264.",
+    "num_shah": "Shah SS, Ebberson J, Kestenbaum LA, Hodinka RL, Zorc JJ. Age-specific reference values for cerebrospinal fluid protein concentration in neonates and young infants. J Hosp Med. 2011;6(1):22-27.",
+    "num_osborn": "Osborn AG, Hedlund GL, Salzman KL. Osborn's Brain: Imaging, Pathology, and Anatomy. 2nd ed. Philadelphia: Elsevier; 2018.",
+    "num_tsunoda": "Tsunoda A, Okuda O, Sato K. MR height of the pituitary gland as a function of age and sex. AJNR Am J Neuroradiol. 1997;18(3):551-554.",
+    "num_mikulis": "Mikulis DJ, Diaz O, Egglin TK, Sanchez R. Variance of the position of the cerebellar tonsils with age: preliminary report. Radiology. 1992;183(3):725-728.",
+    "num_bajwa": "Bajwa NS, Toy JO, Young EY, Ahn NU. Establishment of parameters for congenital stenosis of the cervical spine: an anatomic descriptive analysis of 1,066 cadaveric specimens. Eur Spine J. 2012;21(12):2467-2474.",
+    "num_rojas": "Rojas CA, Bertozzi JC, Martinez CR, Whitlow J. Reassessment of the craniocervical junction: normal values on CT. AJNR Am J Neuroradiol. 2007;28(9):1819-1823.",
+    "num_vach": "Vachhrajani S, Sen AN, Satyan K, et al. Estimation of normal computed tomography measurements for the upper cervical spine in the pediatric age group. J Neurosurg Pediatr. 2014;14(4):425-433.",
+    "num_morone": "Morone PJ, Dewan MC, Zuckerman SL, Tubbs RS, Singer RJ. Craniometrics and ventricular access: a review of Kocher's, Kaufman's, Paine's, Menovksy's, Tubbs', Keen's, Frazier's, Dandy's, and Sanchez's points. Oper Neurosurg. 2020;18(5):461-469.",
+    "num_kwon": "Kwon BJ, Han MH, Lee SR, et al. Measurement of normal intracranial artery diameter using three-dimensional reconstruction rotational angiogram. J Korean Radiol Soc. 2004;50(2):95-100.",
+    "num_naqvi": "Naqvi J, Yap KH, Ahmad G, Ghosh J. Transcranial Doppler ultrasound: a review of the physical principles and major applications in critical care. Int J Vasc Med. 2013;2013:629378.",
+    "num_grant": "Grant EG, Benson CB, Moneta GL, et al. Carotid artery stenosis: gray-scale and Doppler US diagnosis. Society of Radiologists in Ultrasound consensus conference. Radiology. 2003;229(2):340-346.",
+    "num_stop": "Adams RJ, McKie VC, Hsu L, et al. Prevention of a first stroke by transfusions in children with sickle cell anemia and abnormal results on transcranial Doppler ultrasonography. N Engl J Med. 1998;339(1):5-11.",
+    "num_chen": "Chen S, Andary M, Buschbacher R, et al. Electrodiagnostic reference values for upper and lower limb nerve conduction studies in adult populations. Muscle Nerve. 2016;54(3):371-377.",
+    "num_chiappa": "Aminoff MJ, ed. Aminoff's Electrodiagnosis in Clinical Neurology. 6th ed. Philadelphia: Elsevier Saunders; 2012.",
+    "num_who": "World Health Organization. WHO Child Growth Standards: head circumference, weight and length or height for age, birth to 5 years. Geneva: WHO; 2006-2007.",
+    "num_whomotor": "WHO Multicentre Growth Reference Study Group. WHO Motor Development Study: windows of achievement for six gross motor development milestones. Acta Paediatr Suppl. 2006;450:86-95.",
+    "num_cdc": "Zubler JM, Wiggins LD, Macias MM, et al. Evidence-informed milestones for developmental surveillance tools. Pediatrics. 2022;149(3):e2021052138.",
+    "num_kiesler": "Kiesler J, Ricer R. The abnormal fontanel. Am Fam Physician. 2003;67(12):2547-2552.",
+    "num_apls": "Advanced Life Support Group. Advanced Paediatric Life Support: A Practical Approach to Emergencies. 6th ed. Chichester: Wiley; 2016.",
+    "num_rcpath": "Royal College of Pathologists. The communication of critical and unexpected pathology results. London: RCPath; October 2017.",
+    "num_mosteller": "Mosteller RD. Simplified calculation of body-surface area. N Engl J Med. 1987;317(17):1098.",
+    "num_devine": "Acute Respiratory Distress Syndrome Network. Ventilation with lower tidal volumes (predicted body weight formula). N Engl J Med. 2000;342(18):1301-1308.",
+    "num_whobmi": "WHO Expert Consultation. Appropriate body-mass index for Asian populations and its implications for policy and intervention strategies. Lancet. 2004;363(9403):157-163.",
+    "num_cockcroft": "Cockcroft DW, Gault MH. Prediction of creatinine clearance from serum creatinine. Nephron. 1976;16(1):31-41.",
+    "num_iso5": "International Organization for Standardization. ISO 10555-5: Intravascular catheters, over-needle peripheral catheters. Geneva: ISO; 2013.",
+    "num_iso9": "International Organization for Standardization. ISO 6009: Hypodermic needles for single use, colour coding for identification. Geneva: ISO; 2016.",
+    "num_maker": "Manufacturers' printed product data for peripheral cannulas and bladder catheters. Values vary by maker.",
+    "num_usp": "United States Pharmacopeia. General chapter 861: Sutures, diameter. Rockville: USP.",
+    "num_ismp": "Institute for Safe Medication Practices. ISMP list of error-prone abbreviations, symbols, and dose designations. Plymouth Meeting: ISMP.",
+    "num_si": "International Bureau of Weights and Measures. The International System of Units (SI). 9th ed. Sevres: BIPM; 2019.",
 }
 LINKS = ("scores", "drugs", "protocols", "consent", "exam", "library")
 need = build_exam.need
@@ -71,6 +107,7 @@ def build():
                 for s in used: need(s in src, f"{w}: unknown source {s}")
                 for x in article.words(body): need("\u2014" not in x, f"{w}: use no em dash")
                 for b in body:
+                    need("{{" not in " ".join(sum(([x[0] for x in v] if v and isinstance(v[0][0], str) else [y[0] for x in v for y in x] for k, v in b.items() if k in ("p", "ul", "ol", "w")), [])), f"{w}: a value in two units belongs in a table cell")
                     if "fig" in b: need(b["fig"] in figs, f"{w}: no drawing {b['fig']}")
                     if "t" in b: need(all(len(r) == len(b["t"]["cols"]) for r in b["t"]["rows"]), f"{w}: table '{b['t']['title']}' has uneven rows")
                 t = {"id": tid, "specialty": cid, "area": meta["area"], "title": meta["title"], "summary": meta["summary"], "keywords": [k.strip() for k in meta.get("keywords", "").split(",") if k.strip()],

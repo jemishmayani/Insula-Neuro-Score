@@ -176,19 +176,50 @@
     hint: "Try a condition (status epilepticus), a test (nerve conduction) or a drug (mannitol)." });
   /* Unit converter on the Library page: two boxes, either one can be typed in. Nothing is kept. */
   var CONV = [["Glucose", "mg/dL", "mmol/L", 0.0555], ["Creatinine", "mg/dL", "micromol/L", 88.4], ["Urea nitrogen (BUN) to urea", "mg/dL", "mmol/L", 0.357], ["Urea", "mg/dL", "mmol/L", 0.1665], ["Calcium", "mg/dL", "mmol/L", 0.2495], ["Magnesium", "mg/dL", "mmol/L", 0.4114], ["Phosphate", "mg/dL", "mmol/L", 0.3229],
-    ["Bilirubin", "mg/dL", "micromol/L", 17.1], ["Lactate", "mg/dL", "mmol/L", 0.111], ["Cholesterol", "mg/dL", "mmol/L", 0.02586], ["Cortisol", "mcg/dL", "nmol/L", 27.59], ["Vitamin B12", "pg/mL", "pmol/L", 0.7378], ["Phenytoin", "mg/L", "micromol/L", 3.964], ["Valproate", "mg/L", "micromol/L", 6.934], ["Gas pressure (PaCO2, PaO2)", "mmHg", "kPa", 0.1333]];
+    ["Bilirubin", "mg/dL", "micromol/L", 17.1], ["Lactate", "mg/dL", "mmol/L", 0.111], ["Cholesterol", "mg/dL", "mmol/L", 0.02586], ["Cortisol", "mcg/dL", "nmol/L", 27.59], ["Vitamin B12", "pg/mL", "pmol/L", 0.7378], ["Phenytoin", "mg/L", "micromol/L", 3.964], ["Valproate", "mg/L", "micromol/L", 6.934], ["Gas pressure (PaCO2, PaO2)", "mmHg", "kPa", 0.1333],
+    ["Haemoglobin", "g/dL", "g/L", 10], ["Haemoglobin, in mmol/L", "g/dL", "mmol/L", 0.6206], ["Albumin", "g/dL", "g/L", 10], ["Brain or CSF pressure", "cm of water", "mmHg", 0.7356],
+    ["Temperature", "°F", "°C", 5 / 9, -160 / 9], ["Weight", "lb", "kg", 0.4536], ["Height or length", "in", "cm", 2.54], ["Energy", "kcal", "kJ", 4.184]];   // [name, from, to, multiply by, then add]
   function convertHTML() {
     var box = function (k, u) { return '<div class="inf-f"><label for="cv-' + k + '" data-cvu="' + k + '">' + u + '</label><div class="input-shell"><input id="cv-' + k + '" data-cv="' + k + '" type="text" inputmode="decimal" autocomplete="off"></div></div>'; };
-    return '<div class="inf cv"><div class="inf-f"><label for="cv-t">Test</label><select id="cv-t" class="inf-drug" data-cv="t">' + CONV.map(function (c, i) { return '<option value="' + i + '">' + esc(c[0]) + "</option>"; }).join("") + '</select></div><div class="inf-grid">' + box("a", CONV[0][1]) + box("b", CONV[0][2]) + "</div></div>";
+    return '<div class="inf cv"><div class="inf-f"><label for="cv-t">What to convert</label><select id="cv-t" class="inf-drug" data-cv="t">' + CONV.map(function (c, i) { return '<option value="' + i + '">' + esc(c[0]) + "</option>"; }).join("") + '</select></div><div class="inf-grid">' + box("a", CONV[0][1]) + box("b", CONV[0][2]) + "</div></div>";
   }
   function convertRun(from) {
     var I = global.InfusionCalc, $ = function (id) { return document.getElementById(id); }, c = CONV[Number($("cv-t").value)], src = $("cv-" + from), dst = $("cv-" + (from === "a" ? "b" : "a")), n = I.num(src.value);
-    dst.value = n >= 0 ? I.fmt(from === "a" ? n * c[3] : n / c[3]) : "";
+    dst.value = n >= 0 ? I.fmt(from === "a" ? n * c[3] + (c[4] || 0) : (n - (c[4] || 0)) / c[3]) : "";
   }
   document.addEventListener("input", function (ev) { var k = ev.target && ev.target.dataset && ev.target.dataset.cv; if (k === "a" || k === "b") convertRun(k); });
   document.addEventListener("change", function (ev) { if (!ev.target || !ev.target.dataset || ev.target.dataset.cv !== "t") return; var c = CONV[Number(ev.target.value)];
     document.querySelector('[data-cvu="a"]').textContent = c[1]; document.querySelector('[data-cvu="b"]').textContent = c[2]; document.getElementById("cv-b").value = ""; if (document.getElementById("cv-a").value) convertRun("a"); });
-  global.Library = make({ leaflet: true, live: function (t) { return t.id === "lab-convert" ? { convert: convertHTML() } : null; }, conv: CONV, key: "library", file: "content/library.json", base: "#/library", icon: "library", title: "Library", group: "Sections", search: "library-search", results: "library-results",
+  /* Which unit system shows first: the switch on a page with values in two units. The choice is saved (Settings, Appearance). */
+  document.addEventListener("click", function (ev) {
+    var b = ev.target.closest && ev.target.closest("[data-units-set]"); if (!b) return;
+    var u = b.dataset.unitsSet; global.Store.update(function (s) { s.units = u; return s; });
+    document.documentElement.setAttribute("data-units", u);
+    b.parentNode.querySelectorAll("[data-units-set]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+  });
+  /* Body size from height and weight, on the Body formulas page. Adults; nothing is kept. */
+  function bodySize(cm, kg, sex) {
+    var ibw = (sex === "f" ? 45.5 : 50) + 0.91 * (cm - 152.4);
+    return { bmi: kg / Math.pow(cm / 100, 2), bsa: Math.sqrt(cm * kg / 3600), ibw: cm >= 152.4 ? ibw : NaN, adj: cm >= 152.4 && kg > ibw ? ibw + 0.4 * (kg - ibw) : NaN };
+  }
+  function bodyHTML() {
+    var box = function (k, l) { return '<div class="inf-f"><label for="bs-' + k + '">' + l + '</label><div class="input-shell"><input id="bs-' + k + '" data-bs="' + k + '" type="text" inputmode="decimal" autocomplete="off"></div></div>'; };
+    return '<div class="inf cv" id="body-size"><div class="inf-grid">' + box("cm", "Height, cm") + box("kg", "Weight, kg") + '</div><div class="segmented" role="group" aria-label="Sex, for ideal weight"><button type="button" data-bs-sex="m" aria-pressed="true">Man</button><button type="button" data-bs-sex="f" aria-pressed="false">Woman</button></div>' +
+      '<div id="bs-out" aria-live="polite"><p class="field-help">Adults. Type the height and weight. Nothing is saved.</p></div></div>';
+  }
+  function bodyRun() {
+    var I = global.InfusionCalc, v = function (k) { return I.num(document.getElementById("bs-" + k).value); }, cm = v("cm"), kg = v("kg"), out = document.getElementById("bs-out");
+    if (!(cm > 0 && kg > 0)) { out.innerHTML = '<p class="field-help">Adults. Type the height and weight. Nothing is saved.</p>'; return; }
+    if (cm < 120 || cm > 250 || kg < 25 || kg > 350) { out.innerHTML = '<p class="field-help">Check the numbers: height 120 to 250 cm, weight 25 to 350 kg.</p>'; return; }
+    var r = bodySize(cm, kg, document.querySelector('[data-bs-sex="f"]').getAttribute("aria-pressed") === "true" ? "f" : "m"), row = function (l, x) { return "<div><dt>" + l + "</dt><dd>" + x + "</dd></div>"; };
+    out.innerHTML = '<dl class="bs-list">' + row("Body mass index", r.bmi.toFixed(1) + " kg/m²") + row("Surface area", r.bsa.toFixed(2) + " m²") +
+      row("Ideal (predicted) weight", isNaN(r.ibw) ? "Not valid under 152 cm" : r.ibw.toFixed(1) + " kg") + (isNaN(r.adj) ? "" : row("Adjusted weight", r.adj.toFixed(1) + " kg")) +
+      (isNaN(r.ibw) ? "" : row("Tidal volume at 6 to 8 mL/kg", Math.round(r.ibw * 6) + " to " + Math.round(r.ibw * 8) + " mL")) + "</dl>";
+  }
+  document.addEventListener("input", function (ev) { if (ev.target && ev.target.dataset && ev.target.dataset.bs) bodyRun(); });
+  document.addEventListener("click", function (ev) { var b = ev.target.closest && ev.target.closest("[data-bs-sex]"); if (!b) return;
+    b.parentNode.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); bodyRun(); });
+  global.Library = make({ leaflet: true, bodySize: bodySize, live: function (t) { return { convert: t.id === "lab-convert" ? convertHTML() : "", body: t.id === "num-formulas" ? bodyHTML() : "", units: UI.UnitSwitch() }; }, conv: CONV, key: "library", file: "content/library.json", base: "#/library", icon: "library", title: "Library", group: "Sections", search: "library-search", results: "library-results",
     searchText: "Search the library", searchLabel: "Search the library", lede: "How to examine, what the trials showed, and the reference tables you look up on a ward round.",
     hint: "Try a sign (Babinski), a nerve (ulnar), a trial (DECRA) or an organism (Pseudomonas)." });
 })(window);

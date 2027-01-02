@@ -1,0 +1,972 @@
+=== num-vitals
+title: Vital signs by age
+area: Body and growth
+summary: Pulse, breathing, blood pressure and temperature, from newborn to adult.
+keywords: vital signs, normal pulse, heart rate, respiratory rate, blood pressure, hypotension, children, paediatric vitals, temperature, fever, oxygen saturation
+protocols: tbi-initial, child-neuro-emergencies, bp-targets
+library: num-growth, num-icu
+specs: ns nl cc an
+---
+{live:units}
+
+Table: Pulse and breathing, per minute [num_pals]
+| Age | Pulse, awake | Pulse, asleep | Breathing |
+| Newborn, under 28 days | 100 to 205 | 90 to 160 | 30 to 53 |
+| 1 to 12 months | 100 to 190 | 90 to 160 | 30 to 53 |
+| 1 to 2 years | 98 to 140 | 80 to 120 | 22 to 37 |
+| 3 to 5 years | 80 to 120 | 65 to 100 | 20 to 28 |
+| 6 to 11 years | 75 to 118 | 58 to 90 | 18 to 25 |
+| 12 to 15 years | 60 to 100 | 50 to 90 | 12 to 20 |
+| Adult | 60 to 100 | | 12 to 20 |
+
+Table: Blood pressure, mmHg [num_pals,v42_pals]
+| Age | Systolic | Diastolic | Too low, under |
+| Newborn, 4 days | 67 to 84 | 35 to 53 | 60 |
+| 1 to 12 months | 72 to 104 | 37 to 56 | 70 |
+| 1 to 2 years | 86 to 106 | 42 to 63 | 70 + 2 x age |
+| 3 to 5 years | 89 to 112 | 46 to 72 | 70 + 2 x age |
+| 6 to 9 years | 97 to 115 | 57 to 76 | 70 + 2 x age |
+| 10 to 12 years | 102 to 120 | 61 to 80 | 90 |
+| 12 to 15 years | 110 to 131 | 64 to 83 | 90 |
+| Adult | 90 to 120 | 60 to 80 | 90 |
+Note: Age is in years. "Too low" is for systolic pressure. It is the 5th percentile, the lowest edge of normal. The middle value for a child is about 90 + 2 x age.
+
+Blood pressure is measured in mmHg in almost every country, so it is not converted here. 1 mmHg is 0.133 kPa.
+
+- Severe head injury needs more than the limit for shock: systolic at least 100 at 50 to 69 years, and at least 110 at 15 to 49 years and over 70. [btf4]
+- A slow pulse with a rising blood pressure and irregular breathing is a late sign of raised intracranial pressure. [ns_greenberg]
+
+Table: Temperature and oxygen [lib_harrison]
+| Measure | Value |
+| Normal, by mouth | {{36.1 to 37.2 °C ~ 97.0 to 99.0 °F}} |
+| Fever, commonly used limit | {{38.0 °C or more ~ 100.4 °F or more}} |
+| Hypothermia | {{Under 35.0 °C ~ Under 95.0 °F}} |
+| Core (rectal) against mouth | {{About 0.4 °C higher ~ About 0.7 °F higher}} |
+| Oxygen saturation, sea level | 95 to 100% |
+
+verify: PALS ranges are reissued with each update. Compare these with your current course card.
+
+=== num-brain
+title: Brain pressure and blood flow
+area: Brain and nerves
+summary: Intracranial and perfusion pressure, blood flow limits, brain oxygen and microdialysis.
+keywords: icp, intracranial pressure, cpp, cerebral perfusion pressure, cbf, cerebral blood flow, cmro2, autoregulation, pbto2, brain oxygen, sjvo2, microdialysis, lactate pyruvate ratio, onsd, ischaemic threshold, monro-kellie
+protocols: icp-tiers, anaes-brain-physiology
+scores: cpp
+exam: nc-monro-kellie-icp-waveform, nc-brain-oxygen-sjvo2, nc-onsd-pupillometry
+library: num-csf, num-imaging
+specs: ns nl cc an
+---
+{live:units}
+
+Table: Intracranial pressure, lying flat [ns_greenberg,btf4,v42_btf_ped]
+| Who | mmHg | cm of water |
+| Adult and older child | Under 10 to 15 | Under 14 to 20 |
+| Young child | 3 to 7 | 4 to 10 |
+| Term baby | 1.5 to 6 | 2 to 8 |
+| Treat, adult head injury | Above 22 | Above 30 |
+| Treat, child head injury | 20 or more | 27 or more |
+Note: 1 mmHg is 1.36 cm of water. Check which of the two your drain or monitor shows.
+
+Table: Cerebral perfusion pressure, mmHg [btf4,v42_btf_ped]
+| Who | Target |
+| Adult, severe head injury | 60 to 70 |
+| Child | At least 40; 40 to 50 by age |
+Note: Perfusion pressure is mean arterial pressure minus intracranial pressure. Zero both at the ear.
+
+Table: Blood flow and oxygen use, adult [na_miller]
+| Measure | Normal |
+| Whole brain blood flow | About 50 mL per 100 g per minute |
+| Grey matter | 75 to 80 mL per 100 g per minute |
+| White matter | About 20 mL per 100 g per minute |
+| Total flow | About 700 mL per minute, 15% of the heart's output |
+| Oxygen use (CMRO2) | 3.0 to 3.8 mL per 100 g per minute |
+| Brain weight | About 1,350 g, 2% of the body |
+
+Table: When flow falls, mL per 100 g per minute [na_miller]
+| Flow | What happens |
+| Under 20 to 25 | Slow waves on EEG |
+| 15 to 20 | Flat EEG; evoked potentials fade |
+| 10 to 15 | Cells stop working but can still recover (penumbra) |
+| Under 10 | Cells die within minutes |
+
+Table: What changes flow [na_miller]
+| Change | Effect on flow |
+| PaCO2, for each 1 mmHg (0.13 kPa) between 20 and 80 mmHg | 2 to 4% in the same direction |
+| PaO2 under 60 mmHg (8 kPa) | Rises steeply |
+| Mean pressure 60 or 70 to 150 mmHg | Steady in a healthy brain |
+| Temperature, for each 1 °C fall | Falls 6 to 7%, with oxygen use |
+
+Table: Monitoring limits [btf4,num_micro,ns_greenberg]
+| Measure | Normal | Act |
+| Brain tissue oxygen (PbtO2) | {{3.3 to 4.7 kPa ~ 25 to 35 mmHg}} | {{Under 2.7 kPa ~ Under 20 mmHg}} |
+| Jugular vein saturation (SjvO2) | 55 to 75% | Under 50% |
+| Microdialysis glucose | {{Over 0.8 mmol/L ~ Over 14 mg/dL}} | {{Under 0.2 mmol/L ~ Under 4 mg/dL}} |
+| Lactate to pyruvate ratio | Under 25 | Over 40 |
+| Optic nerve sheath | Up to about 5 mm | Over 5 to 6 mm suggests raised pressure |
+
+! These are limits for groups of patients. A trend and the patient in front of you matter more than one number.
+
+verify: Lower limit of autoregulation: older books say 50 mmHg, current ones say 60 to 70 and that it varies between people.
+
+=== num-csf
+title: CSF by the numbers
+area: Brain and nerves
+summary: Volume, daily production, pressure and contents of cerebrospinal fluid, by age.
+keywords: csf volume, csf production, opening pressure, csf pressure children, neonatal csf, csf protein newborn, lumbar puncture, csf composition, evd output
+protocols: evd-shunt, meningitis, iih, low-pressure-headache
+consent: lumbar-puncture
+library: lab-csf, num-brain
+specs: ns nl cc an
+---
+{live:units}
+
+Table: Volume and production [ns_greenberg,nl_adams]
+| Measure | Newborn | Adult |
+| Total volume | About 50 mL | About 150 mL |
+| In the ventricles | About 5 mL | About 25 mL |
+| Made each day | About 25 mL | 450 to 500 mL |
+| Made each hour | About 1 mL | About 20 mL |
+| Made each minute | | 0.3 to 0.35 mL |
+| Whole volume replaced | | About 3 times a day |
+
+Table: Opening pressure, lying on the side [num_avery,nl_adams,ns_greenberg]
+| Who | cm of water | mmHg |
+| Adult, usual | 10 to 20 | 7 to 15 |
+| Adult, raised | Over 25 | Over 18 |
+| Child 1 to 18 years, usual | 11.5 to 28 | 8.5 to 21 |
+| Child, raised | Over 28 | Over 21 |
+| Low | Under 6 | Under 4.4 |
+Note: Between 20 and 25 cm in an adult is a grey area. Straining, crying and a tight curl raise the reading.
+
+Table: White cells and protein by age [num_kesten,num_shah,nl_adams]
+| Age | White cells per mm3, upper limit | Protein, upper limit |
+| Up to 28 days | 19 | {{1.15 g/L ~ 115 mg/dL}} |
+| 29 to 56 days | 9 | {{0.89 g/L ~ 89 mg/dL}} |
+| Older child and adult | 5 | {{0.45 to 0.5 g/L ~ 45 to 50 mg/dL}} |
+Note: For babies the limit is the 95th percentile of babies without meningitis.
+
+Table: CSF against blood, adult [ns_greenberg,nl_adams]
+| Content | CSF | Blood |
+| Sodium | 138 mmol/L | 138 mmol/L |
+| Potassium | 2.8 mmol/L | 4.5 mmol/L |
+| Chloride | 119 mmol/L | 102 mmol/L |
+| Glucose | {{3.3 mmol/L ~ 60 mg/dL}} | {{5.0 mmol/L ~ 90 mg/dL}} |
+| Protein | {{0.35 g/L ~ 35 mg/dL}} | {{70 g/L ~ 7,000 mg/dL}} |
+| pH | 7.33 | 7.41 |
+| Osmolality | 295 mOsm/kg | 295 mOsm/kg |
+
+- CSF glucose is normally about 60% of blood glucose. Under 40% is low. [nl_adams]
+- A drain set correctly in an adult gives up to about 10 to 20 mL an hour. A sudden larger flow risks over-drainage. [ns_greenberg]
+
+verify: Published adult production and total volume vary with the method. Newer MRI studies find larger volumes than the 150 mL in textbooks.
+
+=== num-imaging
+title: Brain scan measurements
+area: Imaging, spine and surgery
+summary: Density on CT, ventricle size, shift, pituitary, tonsils and the sizes that change treatment.
+keywords: hounsfield units, hu, ct density, window, third ventricle, evans index, ventricle size, midline shift, pituitary height, sella size, tonsil position, chiari, callosal angle, temporal horn, haematoma volume, surgical thresholds
+protocols: tbi-initial, ich-management, nph
+scores: evans, fohr, ichvolume, marshall, rotterdam, chiari
+library: num-spine, num-arteries, cmp-haematoma
+specs: ns nl cc
+---
+Table: CT density, Hounsfield units [num_osborn,ns_greenberg]
+| Tissue | HU |
+| Air | -1,000 |
+| Fat | -100 to -50 |
+| Water | 0 |
+| CSF | 0 to 15 |
+| White matter | 20 to 30 |
+| Grey matter | 37 to 45 |
+| Fresh clot | 50 to 80 |
+| Calcium | Over 100 |
+| Bone | 300 to over 1,000 |
+Note: Flowing blood is about 40 to 50. In severe anaemia a fresh clot can look as grey as brain.
+
+Table: CT windows [num_osborn]
+| Window | Width | Level |
+| Brain | 80 | 40 |
+| Early stroke | 40 | 40 |
+| Subdural | 200 | 75 |
+| Bone | 2,500 | 500 |
+
+Table: Ventricles [ns_greenberg,num_osborn]
+| Measure | Normal | Enlarged |
+| Evans index | Under 0.3 | Over 0.3 |
+| Third ventricle, child | Under 5 mm | 5 mm or more |
+| Third ventricle, under 60 years | Under 7 mm | 7 mm or more |
+| Third ventricle, 60 and over | Under 9 mm | 9 mm or more |
+| Temporal horns | Barely seen | 2 mm or more on both sides |
+| Callosal angle | 100 to 120 degrees | Under 90 degrees suggests normal pressure hydrocephalus |
+
+Table: Pituitary height on MRI [num_osborn,num_tsunoda]
+| Who | Usual upper limit |
+| Child under 12 years | 6 mm |
+| Men, and women after the menopause | 8 mm |
+| Women of child-bearing age | 10 mm |
+| Late pregnancy and after birth | 12 mm |
+| Stalk, at its widest | About 4 mm |
+Note: The average adult gland is about 5 mm high. At puberty it can reach 10 mm with a domed top.
+
+Table: Cerebellar tonsils: too low, mm below the foramen magnum [num_mikulis]
+| Age | More than |
+| 0 to 9 years | 6 mm |
+| 10 to 29 years | 5 mm |
+| 30 to 79 years | 4 mm |
+| 80 years and over | 3 mm |
+Note: Position alone does not make a Chiari malformation. Look at the shape, the crowding and the symptoms.
+
+Table: Sizes that change treatment in adults [p4_bullock2006,aha_ich,ns_greenberg]
+| Finding | Usual limit for surgery |
+| Extradural haematoma | Over 30 mL, whatever the GCS |
+| Acute subdural haematoma | Thicker than 10 mm, or shift over 5 mm |
+| Midline shift, any cause | 5 mm or more is significant |
+| Cerebellar haemorrhage | 15 mL or more, brainstem compression or hydrocephalus |
+| Cerebellar haemorrhage, across | About 3 cm |
+
+Table: Perfusion scans in stroke [num_osborn]
+| Measure | Usual limit |
+| Core | Blood flow under 30% of the other side |
+| At risk | Tmax over 6 seconds |
+| Core on MRI | ADC under 620 x 10^-6 mm²/s |
+
+verify: Ventricle widths come from CT studies with different methods. Use them with the whole picture.
+
+=== num-spine
+title: Skull base and spine measurements
+area: Imaging, spine and surgery
+summary: Canal width, joint gaps, alignment, and where the cord and the landmarks sit.
+keywords: spinal canal diameter, canal stenosis, torg pavlov ratio, atlantodental interval, adi, basion dens interval, powers ratio, mcgregor, chamberlain, basilar invagination, prevertebral soft tissue, conus level, sagittal balance, pelvic incidence, lordosis, rule of spence
+protocols: cervical-myelopathy, cspine-clearance, thoracolumbar-fracture, sci-acute
+scores: slic, tlics, meyerding, schizas
+library: num-imaging, num-landmarks
+exam: ns-cvj
+specs: ns nl an
+---
+Table: Canal, front to back [num_bajwa,ns_greenberg]
+| Level | Normal | Narrow | Severe |
+| Neck | 14 to 23 mm | Under 13 mm | Under 10 mm |
+| Lower back | 15 to 25 mm | Under 12 mm | Under 10 mm |
+| Lateral recess | Over 4 mm | 3 mm or less | Under 2 mm |
+| Lumbar sac area | Over 100 mm² | 75 to 100 mm² | Under 75 mm² |
+Note: The average canal in the neck is 17 to 18 mm. Canals are smaller in some Asian populations. The state of the cord matters more than the ruler.
+
+- Canal to vertebral body ratio (Torg-Pavlov) under 0.8 on a side view suggests a narrow canal from birth. [ns_greenberg]
+- The adult cord in the neck is about 6 to 8 mm from front to back. [ns_greenberg]
+
+Table: Joint between skull and neck [num_rojas,num_vach,ns_greenberg]
+| Measure | Adult | Child |
+| Front gap, atlas to dens (ADI) | 3 mm or less; on CT 2 mm | 5 mm or less; on CT about 3 mm |
+| Space for the cord, behind the dens | 14 mm or more | |
+| Basion to dens (BDI) | X-ray 12 mm or less; CT 8.5 mm or less | On CT about 7.5 mm before the dens is fully bone |
+| Skull to atlas joint gap | CT 1.4 mm or less | CT about 3 mm or less |
+| Powers ratio | Under 1 | Under 1 |
+| Side overhang of C1 on C2, both sides added | Under 7 mm | |
+Note: An overhang of 7 mm or more suggests a torn transverse ligament. MRI shows the ligament itself.
+
+Table: Basilar invagination: tip of the dens [ns_greenberg]
+| Line | Abnormal |
+| McGregor | Over 4.5 mm above |
+| Chamberlain | Over 3 mm above; over 5 mm is clear |
+| McRae | Any part above |
+
+Table: Soft tissue in front of the spine, side X-ray [ns_greenberg]
+| Level | Adult | Child |
+| C2 to C3 | Up to 7 mm | Up to 7 mm |
+| C6 | Up to 22 mm | Up to 14 mm |
+
+Table: Unstable neck below C2 [ns_greenberg]
+| Sign | Limit |
+| Slip forward or back | Over 3.5 mm |
+| Angle against the next level | Over 11 degrees |
+
+Table: Alignment, adult standing [ns_greenberg]
+| Measure | Usual |
+| Neck lordosis | 20 to 40 degrees |
+| Chest kyphosis | 20 to 50 degrees |
+| Lumbar lordosis | 40 to 60 degrees |
+| Pelvic incidence | About 50 degrees, 35 to 85 |
+| Pelvic tilt | Under 20 degrees |
+| Sagittal vertical axis | Under 5 cm |
+| Pelvic incidence minus lumbar lordosis | Within 10 degrees |
+| Scoliosis | Cobb angle of 10 degrees or more |
+
+Table: Where things sit [ns_greenberg,nl_adams]
+| Structure | Level |
+| End of the cord, adult | L1 to L2 disc |
+| End of the cord, newborn | L2 to L3 |
+| End of the cord, tethered | Below L2 after infancy |
+| End of the dural sac | S2 |
+| Cord length | About 45 cm in men, 42 to 43 cm in women |
+| Spinal nerves | 31 pairs: 8, 12, 5, 5 and 1 |
+
+Table: Levels you can feel [ns_greenberg,na_miller]
+| Landmark | Level |
+| Hyoid | C3 |
+| Top of the thyroid cartilage | C4 |
+| Cricoid, carotid tubercle | C6 |
+| Most prominent bone at the base of the neck | C7 |
+| Spine of the scapula | T3 |
+| Lower tip of the scapula | T7 |
+| Line across the iliac crests | L4, or L4 to L5 |
+| Dimples over the pelvis | S2 |
+Note: Felt levels are often wrong by one or two. Confirm with X-ray before an incision.
+
+verify: Many of these limits were set on plain X-rays. CT gives smaller values.
+
+=== num-landmarks
+title: Surgical landmarks
+area: Imaging, spine and surgery
+summary: Entry points, catheter depth and the surface lines of the brain, in centimetres and inches.
+keywords: kocher point, keen point, frazier point, dandy point, paine point, entry point, evd depth, ventricular catheter, pterion, asterion, central sulcus, motor strip, sylvian fissure, craniometry, craniectomy size, lumbar puncture depth
+protocols: evd-shunt, icp-tiers
+consent: lumbar-puncture
+library: num-spine, th-instruments
+specs: ns an
+---
+{live:units}
+
+Table: Ways into the ventricle, adult [num_morone,ns_greenberg]
+| Point | Where | Used for |
+| Kocher | {{10 to 11 cm behind the nasion, 2.5 to 3 cm from the midline ~ 3.9 to 4.3 in behind the nasion, 1.0 to 1.2 in from the midline}} | Frontal horn: drain, monitor, endoscope |
+| Keen | {{2.5 to 3 cm above and behind the top of the ear ~ 1.0 to 1.2 in above and behind the top of the ear}} | Atrium: shunt |
+| Frazier | {{6 cm above the inion, 3 to 4 cm from the midline ~ 2.4 in above the inion, 1.2 to 1.6 in from the midline}} | Occipital horn: shunt, posterior fossa surgery |
+| Dandy | {{3 cm above the inion, 2 cm from the midline ~ 1.2 in above the inion, 0.8 in from the midline}} | Occipital horn: risks the visual cortex |
+| Paine | {{2.5 cm above the frontal floor and 2.5 cm ahead of the sylvian fissure ~ 1.0 in above the frontal floor and 1.0 in ahead of the sylvian fissure}} | Frontal horn, through an open pterional flap |
+Note: Kocher's point must stay at least 1 cm in front of the coronal suture, to miss the motor strip.
+
+Table: Frontal drain [ns_greenberg]
+| Step | Distance |
+| CSF usually reached, from the brain surface | {{4 to 5 cm ~ 1.6 to 2.0 in}} |
+| Usual final depth, from the brain surface | {{5 to 6 cm ~ 2.0 to 2.4 in}} |
+| Do not go deeper than, from the skull | {{7 cm ~ 2.8 in}} |
+| Tunnel under the scalp | {{5 cm or more ~ 2.0 in or more}} |
+
+! No CSF by 6 to 7 cm means the direction is wrong. Take it out and aim again. Do not push deeper.
+
+Table: Brain under the skull, adult [ns_greenberg]
+| Structure | Where to find it |
+| Coronal suture, midline | {{About 13 cm behind the nasion ~ About 5.1 in behind the nasion}} |
+| Motor strip, upper end | {{4 to 5.4 cm behind the coronal suture ~ 1.6 to 2.1 in behind the coronal suture}} |
+| Central sulcus, upper end | {{2 cm behind the midpoint from nasion to inion ~ 0.8 in behind the midpoint from nasion to inion}} |
+| Central sulcus, lower end | {{5 cm straight above the ear canal ~ 2.0 in straight above the ear canal}} |
+| Sylvian fissure | Line from the corner of the eye to the point three quarters of the way from nasion to inion |
+| Pterion | {{About 4 cm above the cheek arch, 3 cm behind the edge of the eye socket ~ About 1.6 in above the cheek arch, 1.2 in behind the edge of the eye socket}} |
+| Asterion | Just behind the ear, over the bend from transverse to sigmoid sinus |
+| Transverse sinus | Line from the cheek arch to the inion |
+Note: These vary from person to person. Use navigation or ultrasound where you have it.
+
+Table: Limits in surgery [btf4,ns_greenberg]
+| Step | Size |
+| Decompressive flap, adult head injury | {{At least 12 x 15 cm, or 15 cm across ~ At least 4.7 x 5.9 in, or 5.9 in across}} |
+| Temporal lobe removal, dominant side | {{4 to 5 cm from the tip ~ 1.6 to 2.0 in from the tip}} |
+| Temporal lobe removal, other side | {{6 to 7 cm from the tip ~ 2.4 to 2.8 in from the tip}} |
+| Lumbar puncture depth, adult | {{Usually 4 to 7 cm ~ Usually 1.6 to 2.8 in}} |
+| Lumbar puncture depth, child | {{About 0.03 x height in cm ~ About 0.03 x height in inches}} |
+
+verify: Entry points are described a little differently in each book. Recent CT work puts the best frontal point 11 to 12 cm behind the nasion and up to 4 cm from the midline.
+
+=== num-arteries
+title: Arteries, aneurysms and Doppler
+area: Imaging, spine and surgery
+summary: Normal vessel width, aneurysm size groups, and flow speeds on ultrasound.
+keywords: artery diameter, middle cerebral artery size, basilar diameter, aneurysm size, giant aneurysm, transcranial doppler, tcd, mean flow velocity, lindegaard ratio, pulsatility index, vasospasm, carotid stenosis, peak systolic velocity, sickle cell
+protocols: sah-management, unruptured-aneurysm, carotid-stenosis
+scores: phases, wfns
+exam: nc-transcranial-doppler, ns-cavernous-sinus-circle-willis
+library: num-imaging, num-brain
+specs: ns nl cc an
+---
+Table: Width of the channel, adult [num_kwon,ns_greenberg]
+| Artery | Average |
+| Internal carotid, cavernous | 4.3 to 4.6 mm |
+| Internal carotid, above the clinoid | 3.4 to 3.6 mm |
+| Middle cerebral, M1 | 2.3 to 2.4 mm; up to 3 on other scans |
+| Anterior cerebral, A1 | About 1.8 mm |
+| Basilar | About 3 to 4 mm |
+| Vertebral, inside the skull | About 3 mm; one side is often smaller |
+| Posterior cerebral, P1 | About 2 mm |
+Note: Women's arteries are slightly smaller. Basilar over 4.5 mm is called enlarged.
+
+Table: Aneurysm size [ns_greenberg,ns_isuia]
+| Group | Across |
+| Small | Under 7 mm |
+| Medium | 7 to 12 mm |
+| Large | 13 to 24 mm |
+| Giant | 25 mm or more |
+Note: These are the groups of the ISUIA study. Other books use under 10, 10 to 24 and 25 or more.
+
+Table: Risk of rupture over 5 years, no earlier bleed [ns_isuia]
+| Size | Front arteries | Back arteries and posterior communicating |
+| Under 7 mm | 0% | 2.5% |
+| 7 to 12 mm | 2.6% | 14.5% |
+| 13 to 24 mm | 14.5% | 18.4% |
+| 25 mm or more | 40% | 50% |
+Note: ISUIA 2003. Later Japanese data show a real, small risk under 7 mm. Use PHASES for one patient.
+
+Table: Transcranial Doppler, adult [num_naqvi]
+| Artery | Depth, mm | Speed, cm/s | Flow |
+| Middle cerebral | 30 to 65 | 55 ± 12 | Towards |
+| Anterior cerebral | 60 to 75 | 50 ± 11 | Away |
+| Posterior cerebral | 60 to 70 | 40 ± 10 | P1 to, P2 away |
+| Vertebral | 60 to 80 | 38 ± 10 | Away |
+| Basilar | 80 to 120 | 41 ± 10 | Away |
+Note: Mean speed. Flow is towards or away from the probe. Pulsatility index is normally about 0.5 to 1.1. It rises with intracranial pressure.
+
+Table: Spasm of the middle cerebral artery [num_naqvi]
+| Mean speed | Lindegaard ratio | Meaning |
+| Over 120 cm/s | Under 3 | High flow, not spasm |
+| 120 to 200 cm/s | 3 to 6 | Mild to moderate spasm |
+| Over 200 cm/s | Over 6 | Severe spasm |
+Note: Lindegaard ratio is the speed in the middle cerebral artery divided by the speed in the same carotid in the neck. Basilar: over 85 cm/s with a ratio over 3 is severe.
+
+Table: Carotid narrowing on Doppler [num_grant]
+| Narrowing | Peak systolic speed | Ratio to common carotid |
+| Under 50% | Under 125 cm/s | Under 2 |
+| 50 to 69% | 125 to 230 cm/s | 2 to 4 |
+| 70% or more | Over 230 cm/s | Over 4 |
+Note: With near occlusion the speed can be normal, low or absent.
+
+Table: Sickle cell disease in children: middle cerebral or carotid [num_stop]
+| Mean speed | Group |
+| Under 170 cm/s | Normal |
+| 170 to 199 cm/s | Conditional: repeat soon |
+| 200 cm/s or more | High stroke risk: transfusion prevents stroke |
+
+verify: Doppler limits for spasm in the anterior, posterior and basilar arteries are less reliable and differ between laboratories.
+
+=== num-nerves
+title: Nerve tests and brain waves
+area: Brain and nerves
+summary: Conduction limits, late responses, evoked potentials and EEG bands for adults.
+keywords: nerve conduction normal values, conduction velocity, distal latency, amplitude, f wave, h reflex, sural, median nerve, vep p100, baep, sep n20, p37, eeg frequency, alpha, theta, decrement, fibre speed
+protocols: neuromonitoring-anaes, gbs-acute
+exam: nl-ncs-emg-basics, na-neuromonitoring
+library: np-ncs-emg, np-evoked, np-eeg
+specs: nl ns an
+---
+Table: Motor nerves, adult limits [num_chen]
+| Nerve | Delay, up to | Height, over | Speed, over |
+| Median, to thumb | 4.5 ms | 4.1 mV | 49 m/s |
+| Ulnar, to little finger | 3.7 ms | 7.9 mV | 52 m/s |
+| Ulnar, across the elbow | | | 43 m/s |
+| Peroneal (fibular), to foot | 6.5 ms | 1.3 mV | 38 m/s |
+| Tibial, to big toe | 6.1 ms | 4.4 mV | 39 m/s |
+
+Table: Sensory nerves, adult limits [num_chen]
+| Nerve | Peak, up to | Height, µV | Distance |
+| Median, index finger | 4.0 ms | 11 or more | 14 cm |
+| Ulnar, little finger | 4.0 ms | 10 or more | 14 cm |
+| Superficial radial | 2.8 ms | 7 or more | 10 cm |
+| Sural | 4.5 ms | 4 or more | 14 cm |
+Note: µV is microvolts. AANEM 2016, all adult ages together. Younger adults should do better than these. Tall people have slower legs.
+
+- Warm the limb first: hand above 32 °C, foot above 30 °C. A cold nerve looks slow. [nl_preston]
+- A drop in ulnar speed of more than 15 m/s across the elbow suggests trapping there. [num_chen]
+- Newborn speeds are about half of adult speeds. They reach adult values by 3 to 5 years. [nl_preston]
+
+Table: Late responses and muscle tests [nl_preston]
+| Test | Limit |
+| F wave, median | 31 ms or less |
+| F wave, ulnar | 32 ms or less |
+| F wave, peroneal and tibial | 56 ms or less |
+| H reflex, calf | 34 ms or less; sides within 1.5 ms |
+| Slow repeated stimulation | Fall over 10%: junction disorder |
+| After brief exercise | Rise over 100%: Lambert-Eaton |
+
+Table: Evoked potentials, adult [num_chiappa,lib_mep]
+| Test | Usual | Abnormal |
+| Visual, P100 | About 100 ms | Over about 115 ms, or sides differ by over 10 ms |
+| Hearing, wave I to V | About 4.0 ms | Over about 4.5 ms |
+| Wrist, N20 | About 19 to 20 ms | Over about 22 ms; varies with height |
+| Ankle, P37 | About 37 to 39 ms | Over about 45 ms; varies with height |
+| In surgery, sensory | | Height down 50% or delay up 10% |
+
+Table: EEG bands [num_chiappa]
+| Band | Waves per second | Normally seen |
+| Delta | Under 4 | Deep sleep, babies |
+| Theta | 4 to under 8 | Drowsiness, children |
+| Alpha | 8 to 13 | Awake, eyes closed, at the back |
+| Beta | Over 13 | Alert; benzodiazepines |
+Note: The rhythm at the back is about 3 to 4 at 4 months, 5 to 6 at 1 year, 8 at 3 years and 9 to 10 in adults.
+
+Table: How fast fibres carry [nl_preston]
+| Fibre | Speed | Carries |
+| A-alpha, A-beta | 35 to 120 m/s | Movement, position, touch |
+| A-delta | 5 to 30 m/s | Sharp pain, cold |
+| C | 0.5 to 2 m/s | Dull pain, warmth |
+
+! Each laboratory should use its own normal limits. Use these when none are given.
+
+=== num-growth
+title: Child growth and milestones
+area: Body and growth
+summary: Weight, length, head size, fontanelles, blood volume and the age a child learns to move.
+keywords: head circumference, growth, who growth standards, weight by age, milestones, development, fontanelle closure, macrocephaly, microcephaly, blood volume, estimated weight, suture, walking age
+protocols: child-fluids, child-neuro-emergencies, myelomeningocele
+consent: lumbar-puncture
+library: num-vitals, num-icu
+specs: ns nl cc an
+---
+{live:units}
+
+Table: Head size, middle value [num_who]
+| Age | Boys | Girls |
+| Birth | {{34.5 cm ~ 13.6 in}} | {{33.9 cm ~ 13.3 in}} |
+| 3 months | {{40.5 cm ~ 15.9 in}} | {{39.5 cm ~ 15.6 in}} |
+| 6 months | {{43.3 cm ~ 17.0 in}} | {{42.2 cm ~ 16.6 in}} |
+| 1 year | {{46.1 cm ~ 18.1 in}} | {{44.9 cm ~ 17.7 in}} |
+| 2 years | {{48.3 cm ~ 19.0 in}} | {{47.2 cm ~ 18.6 in}} |
+| 3 years | {{49.5 cm ~ 19.5 in}} | {{48.5 cm ~ 19.1 in}} |
+| 5 years | {{50.7 cm ~ 20.0 in}} | {{49.9 cm ~ 19.6 in}} |
+Note: One standard deviation is about 1.2 to 1.5 cm. Too big or too small means more than 2 away from the middle.
+
+- In the first year the head grows about 2 cm a month for 3 months, 1 cm a month for the next 3, then 0.5 cm a month. [ns_greenberg]
+- Faster than about 1.25 cm a week, or crossing the lines on the chart, needs a scan. [ns_greenberg]
+
+Table: Weight and length, middle value for boys [num_who]
+| Age | Weight | Length or height |
+| Birth | {{3.3 kg ~ 7.3 lb}} | {{49.9 cm ~ 19.6 in}} |
+| 3 months | {{6.4 kg ~ 14.1 lb}} | {{61.4 cm ~ 24.2 in}} |
+| 6 months | {{7.9 kg ~ 17.4 lb}} | {{67.6 cm ~ 26.6 in}} |
+| 1 year | {{9.6 kg ~ 21.2 lb}} | {{75.7 cm ~ 29.8 in}} |
+| 2 years | {{12.2 kg ~ 26.9 lb}} | {{87.1 cm ~ 34.3 in}} |
+| 3 years | {{14.3 kg ~ 31.5 lb}} | {{96.1 cm ~ 37.8 in}} |
+| 5 years | {{18.3 kg ~ 40.3 lb}} | {{110.0 cm ~ 43.3 in}} |
+Note: Girls are about 0.1 to 0.7 kg lighter and 1 to 2 cm shorter at each age.
+
+Table: Guess the weight when you cannot weigh [num_apls]
+| Age | Weight in kg |
+| 1 to 12 months | Half the age in months, plus 4 |
+| 1 to 5 years | Twice the age in years, plus 8 |
+| 6 to 12 years | 3 times the age in years, plus 7 |
+
+! A guessed weight is for the first minutes only. Weigh the child before any dose that matters.
+
+Table: Skull closing [num_kiesler,ns_greenberg]
+| Part | Usual age |
+| Soft spot at the back | By 2 months |
+| Soft spot in front | Middle age 14 months; normal from 4 to 26 |
+| Metopic suture | 3 to 9 months |
+| Other sutures | Start in the twenties or later |
+
+Table: Blood volume [na_miller]
+| Age | mL for each kg |
+| Premature baby | 90 to 100 |
+| Term baby | 80 to 90 |
+| 3 months to 1 year | 70 to 80 |
+| Child | 70 to 75 |
+| Adult man | 70 to 75 |
+| Adult woman | 60 to 65 |
+
+Table: Age of moving, normal window [num_whomotor]
+| Skill | 1 in 100 by | 99 in 100 by |
+| Sits alone | 4 months | 9 months |
+| Stands with help | 5 months | 11 months |
+| Crawls on hands and knees | 5 months | 13.5 months |
+| Walks with help | 6 months | 14 months |
+| Stands alone | 7 months | 17 months |
+| Walks alone | 8 months | 18 months |
+Note: WHO study in six countries. Some healthy children never crawl.
+
+Table: Most children can, by this age [num_cdc]
+| Age | Talking and playing | Moving |
+| 2 months | Smiles at people | Holds the head up on the tummy |
+| 4 months | Makes cooing sounds | Holds the head steady |
+| 6 months | Laughs, takes turns making sounds | Rolls from tummy to back |
+| 9 months | Babbles, looks when called by name | Sits alone, passes things between hands |
+| 12 months | Says mama or dada, waves | Pulls up to stand, pincer grip |
+| 18 months | Three or more words, points | Walks alone |
+| 2 years | Two words together | Runs, kicks a ball |
+| 3 years | Is understood most of the time | Copies a circle |
+Note: CDC 2022 list: skills that at least 3 in 4 children have by that age.
+
+! Loss of a skill the child already had is always abnormal. Look for the cause now.
+
+=== num-icu
+title: Critical care numbers
+area: Critical care
+summary: Urine, fluids, calories, ventilator limits, circulation and airway sizes.
+keywords: urine output, oliguria, maintenance fluid, 4-2-1 rule, calories, protein, tidal volume, plateau pressure, driving pressure, pf ratio, ards, cardiac output, map, endotracheal tube size, ett depth, cuff pressure, children tube size, lactate
+protocols: fluid-therapy, child-fluids, nutrition-neuro, ventilation-brain, transfusion-brain, glucose-brain
+scores: sofa2
+library: num-vitals, num-formulas, num-sizes
+specs: cc an ns nl
+---
+{live:units}
+
+Table: Urine [lib_harrison,na_miller]
+| Who | Expected |
+| Adult | At least 0.5 mL/kg/h |
+| Child | At least 1 mL/kg/h |
+| Baby | 1 to 2 mL/kg/h |
+| Diabetes insipidus: suspect | Over 250 to 300 mL/h for 2 hours in an adult, or over 3 to 4 mL/kg/h |
+
+Table: Water and salts each day, adult [na_miller,lib_harrison]
+| Need | Amount |
+| Water | 25 to 30 mL/kg |
+| Sodium | 1 to 2 mmol/kg |
+| Potassium | 1 mmol/kg |
+| Glucose, to prevent starvation | 50 to 100 g |
+| Loss through skin and breath | 500 to 800 mL, more with fever |
+
+Table: Hourly fluid by weight, child [na_miller]
+| Weight | Rate |
+| First 10 kg | 4 mL/kg/h |
+| Next 10 kg | Add 2 mL/kg/h |
+| Each kg over 20 | Add 1 mL/kg/h |
+Note: A 25 kg child: 40 + 20 + 5 = 65 mL/h. Use an isotonic fluid in neurosurgical patients.
+
+Table: Feeding in intensive care [p8_espen23]
+| Need | Amount |
+| Energy, first week | {{Build up to about 85 to 105 kJ/kg/day ~ Build up to about 20 to 25 kcal/kg/day}} |
+| Energy, recovery | {{105 to 125 kJ/kg/day ~ 25 to 30 kcal/kg/day}} |
+| Protein | About 1.3 g/kg/day, reached in steps |
+
+Table: Ventilator [p8_esicmvent,na_miller]
+| Setting | Target |
+| Tidal volume | 6 to 8 mL/kg of predicted weight |
+| Plateau pressure | 30 cm of water or less |
+| Driving pressure | Under 15 cm of water |
+| PaCO2 with a brain injury | {{4.7 to 6.0 kPa ~ 35 to 45 mmHg}} |
+| PaO2 with a brain injury | {{10.7 to 16.0 kPa ~ 80 to 120 mmHg}} |
+| Tube cuff pressure | 20 to 30 cm of water |
+
+Table: Oxygenation: PaO2 divided by FiO2 [lib_harrison]
+| Lung injury | Ratio |
+| Normal | {{Over 53 kPa ~ Over 400 mmHg}} |
+| Mild ARDS | {{26.7 to 40 kPa ~ 200 to 300 mmHg}} |
+| Moderate ARDS | {{13.3 to 26.7 kPa ~ 100 to 200 mmHg}} |
+| Severe ARDS | {{13.3 kPa or less ~ 100 mmHg or less}} |
+
+Table: Circulation, adult [lib_harrison,na_miller]
+| Measure | Normal |
+| Mean arterial pressure | 70 to 100 mmHg; at least 65 in septic shock |
+| Cardiac output | 4 to 8 L/min |
+| Cardiac index | 2.5 to 4.0 L/min/m² |
+| Central venous pressure | 2 to 8 mmHg |
+| Lactate | {{Under 2 mmol/L ~ Under 18 mg/dL}} |
+| Mixed venous saturation | 65 to 75% |
+
+Table: Breathing tube, adult [na_miller]
+| Who | Inner width | Depth at the teeth |
+| Woman | 7.0 to 7.5 mm | 21 cm |
+| Man | 7.5 to 8.0 mm | 23 cm |
+
+Table: Breathing tube, child [na_miller]
+| Age | With cuff | Without cuff | Lip depth |
+| Term baby | 3.0 mm | 3.5 mm | 9 to 10 cm |
+| 2 years | 4.0 mm | 4.5 mm | 13 cm |
+| 4 years | 4.5 mm | 5.0 mm | 14 cm |
+| 6 years | 5.0 mm | 5.5 mm | 15 cm |
+| 8 years | 5.5 mm | 6.0 mm | 16 cm |
+| 10 years | 6.0 mm | 6.5 mm | 17 cm |
+Note: From 2 years: with cuff, age divided by 4 plus 3.5; without cuff, plus 4; depth, age divided by 2 plus 12. Keep one size above and below ready, and confirm with carbon dioxide and an X-ray.
+
+verify: Energy and protein targets differ between the European and American guidelines. Follow your dietitian.
+
+=== num-times
+title: Time limits
+area: Critical care
+summary: How long you have: stroke, bleeding, seizures, cord compression, infection and more.
+keywords: time window, golden hour, door to needle, thrombolysis window, thrombectomy window, status epilepticus time, cord compression, cauda equina, meningitis antibiotics, aneurysm timing, vasospasm days, tranexamic acid, time is brain
+protocols: ais-reperfusion, ich-management, sah-management, status, sci-acute, spinal-emergencies, meningitis, sepsis-neuro, bells-palsy
+library: num-alerts
+specs: ns nl cc an
+---
+Every time is counted from when the patient was last known to be well, unless it says otherwise.
+
+Table: Ischaemic stroke [aha_ais,nc_ahaais19]
+| Step | Time |
+| Scan | Within 20 minutes of arrival |
+| Start thrombolysis | Within 60 minutes of arrival; good units reach 30 |
+| Thrombolysis window | 4.5 hours; 9 hours or more with a perfusion or MRI mismatch |
+| Thrombectomy window | 6 hours; up to 24 hours in chosen patients |
+| Groin puncture | Quality target: within 90 minutes of arrival |
+| Decompression for a large infarct | Within 48 hours, before the patient worsens |
+
+Table: Brain haemorrhage [aha_ich26,aha_sah,aha_ich]
+| Step | Time |
+| Start to lower blood pressure | Within 2 hours of onset; at target within 1 hour |
+| Reverse an anticoagulant | Started within 60 minutes of arrival |
+| Most growth of a brain bleed | First 6 hours, and up to 24 |
+| Secure a burst aneurysm | As early as possible, within 24 hours |
+| Nimodipine | 21 days |
+| Vasospasm | Days 4 to 14, worst around day 7 |
+| CT misses very few aneurysm bleeds | Within 6 hours of the headache |
+| Yellow CSF after a bleed | From 12 hours to about 2 weeks |
+
+Table: Seizures [nc_ilaese,ncs_se]
+| Step | Time |
+| Convulsion: treat as status | 5 minutes |
+| Convulsion: lasting harm likely | 30 minutes |
+| Focal seizure with reduced awareness: treat | 10 minutes |
+| Focal seizure with reduced awareness: harm possible | Over 60 minutes |
+| Second drug | By 20 minutes |
+| Anaesthetic drug | By 40 to 60 minutes |
+
+Table: Injury [btf4,p4_bullock2006,ns_greenberg]
+| Step | Time |
+| Brain without oxygen | Harm begins after 4 to 5 minutes |
+| Extradural haematoma with a blown pupil | Theatre at once; aim under 70 minutes from the pupil change |
+| Tranexamic acid | Within 3 hours of injury |
+| Seizure medicine after severe injury | For 7 days |
+| Acute cord injury, decompress | Within 24 hours |
+
+Table: Spine and nerve [ns_greenberg,nl_adams]
+| Step | Time |
+| Cauda equina with bladder changes | Emergency scan; operate as soon as possible, within 24 to 48 hours |
+| Tumour pressing on the cord | Within 24 hours; walking now predicts walking later |
+| Spinal epidural abscess with weakness | Same day; recovery is unlikely after 36 hours of paralysis |
+| Bell's palsy, steroid | Within 72 hours |
+| Guillain-Barré, immunoglobulin or plasma exchange | Best within 2 weeks; plasma exchange up to 4 |
+| Clean nerve cut, repair | Within 72 hours |
+
+Table: Infection [nc_idsa04,p8_ssc26,ns_greenberg]
+| Step | Time |
+| Bacterial meningitis, first antibiotic | Within 1 hour. Do not wait for the scan |
+| Dexamethasone | Before or with the first antibiotic |
+| Septic shock, antibiotic | Within 1 hour |
+| Herpes encephalitis, aciclovir | As soon as suspected, within 6 hours |
+
+! A late patient is not a lost patient. Ask the specialist before saying the time has passed.
+
+=== num-alerts
+title: Results that cannot wait
+area: Critical care
+summary: Laboratory results that need action now, in both unit systems.
+keywords: critical values, panic values, alert values, critical results, severe hyponatraemia, hyperkalaemia, hypoglycaemia, low platelets, high inr, lactate
+protocols: sodium, hyperkalaemia, hypokalaemia, hypocalcaemia, hypercalcaemia, glucose-brain, acid-base, reversal
+library: lab-values, num-times
+specs: cc ns nl an
+---
+{live:units}
+
+Table: Salts and sugar [num_rcpath]
+| Test | Low | High | Think of |
+| Potassium | 2.5 mmol/L or less | 6.5 mmol/L or more | Heart rhythm: ECG now |
+| Sodium | 120 mmol/L or less | 160 mmol/L or more | Seizures, coma; correct slowly |
+| Glucose | {{2.5 mmol/L or less ~ 45 mg/dL or less}} | {{25 mmol/L or more ~ 450 mg/dL or more}} | Looks like a stroke; treat first |
+| Calcium, adjusted | {{1.8 mmol/L or less ~ 7.2 mg/dL or less}} | {{3.5 mmol/L or more ~ 14.0 mg/dL or more}} | Spasm and seizures; or drowsiness |
+| Magnesium | {{0.4 mmol/L or less ~ 1.0 mg/dL or less}} | | Seizures, rhythm problems |
+| Phosphate | {{0.3 mmol/L or less ~ 0.9 mg/dL or less}} | | Weak breathing; refeeding |
+Note: With brain injury act earlier. A sodium under 130 or falling fast already makes brain swelling worse.
+
+Table: Kidney and blood gas [num_rcpath,lib_harrison]
+| Test | Act when |
+| Creatinine | {{354 micromol/L or more ~ 4.0 mg/dL or more}} |
+| Urea | {{30 mmol/L or more ~ 180 mg/dL or more}} |
+| pH | Under 7.2 or over 7.6 |
+| PaCO2, not long-standing | {{Over 8 kPa ~ Over 60 mmHg}} |
+| PaO2 | {{Under 8 kPa ~ Under 60 mmHg}} |
+| Lactate | {{4 mmol/L or more ~ 36 mg/dL or more}} |
+
+Table: Blood and clotting [num_rcpath,p8_bsh_plt,ns_greenberg]
+| Test | Act when | In neurosurgery |
+| Haemoglobin | {{Under 70 g/L ~ Under 7.0 g/dL}} | Many keep it higher after brain injury |
+| Platelets | Under 50 x 10^9/L | Keep over 100 for brain surgery |
+| INR | Over 5, or over 1.4 with a brain bleed | Under 1.4 before surgery |
+| Fibrinogen | {{Under 1 g/L ~ Under 100 mg/dL}} | Keep over 1.5 to 2 g/L (150 to 200 mg/dL) when bleeding |
+| Neutrophils | Under 0.5 x 10^9/L | Fever is an emergency |
+
+! One strange result in a well patient may be a bad sample. Repeat it, but do not delay treatment if the patient is unwell.
+
+verify: These follow United Kingdom laboratory advice where it exists. Other countries use slightly different limits, such as potassium over 6.0 or sodium over 155. Your laboratory's list comes first.
+
+=== num-formulas
+title: Body formulas
+area: Body and growth
+summary: A quick body size calculator, and the everyday formulas in both unit systems.
+keywords: bmi, body mass index, bsa, body surface area, ideal body weight, predicted body weight, creatinine clearance, cockcroft gault, corrected sodium, corrected calcium, anion gap, water deficit, osmolality, map, formula, calculator
+protocols: sodium, hypernatraemia, acid-base
+scores: osmolality, cpp
+library: lab-convert, num-units, num-icu
+specs: cc an ns nl
+---
+{live:body}
+
+Table: Body size [num_mosteller,num_devine]
+| Result | How |
+| Body mass index, kg/m² | Weight in kg ÷ (height in m)² |
+| Surface area, m² | Square root of (height in cm x weight in kg ÷ 3,600) |
+| Ideal (predicted) weight, man | 50 + 0.91 x (height in cm − 152.4) |
+| Ideal (predicted) weight, woman | 45.5 + 0.91 x (height in cm − 152.4) |
+| Adjusted weight | Ideal + 0.4 x (actual − ideal) |
+Note: Ventilator volumes use the predicted weight. The formula is for adults over 152 cm (5 ft).
+
+Table: Body mass index groups [num_whobmi]
+| Group | International | Asian action points |
+| Underweight | Under 18.5 | Under 18.5 |
+| Healthy | 18.5 to 24.9 | 18.5 to 22.9 |
+| Increased risk | 25 to 29.9 | 23 to 27.4 |
+| High risk | 30 or more | 27.5 or more |
+
+Table: Kidney and salts [num_cockcroft,lib_harrison]
+| Result | SI units | Conventional units |
+| Creatinine clearance, man, mL/min | (140 − age) x kg x 1.23 ÷ creatinine in micromol/L | (140 − age) x kg ÷ (72 x creatinine in mg/dL) |
+| Creatinine clearance, woman | Use 1.04 in place of 1.23 | Multiply by 0.85 |
+| Sodium corrected for glucose | Add 0.3 to 0.4 for each 1 mmol/L of glucose above 5.6 | Add 1.6 to 2.4 for each 100 mg/dL above 100 |
+| Calcium corrected for albumin | Add 0.02 x (40 − albumin in g/L) | Add 0.8 x (4.0 − albumin in g/dL) |
+| Serum osmolality | 2 x sodium + glucose + urea | 2 x sodium + glucose ÷ 18 + BUN ÷ 2.8 |
+| Anion gap | Sodium − chloride − bicarbonate: 8 to 12 | The same |
+| Water deficit, L | 0.6 x kg x (sodium ÷ 140 − 1); woman 0.5 | The same |
+
+Table: Pressure and oxygen [na_miller]
+| Result | How |
+| Mean arterial pressure | Diastolic + one third of (systolic − diastolic) |
+| Cerebral perfusion pressure | Mean arterial pressure − intracranial pressure |
+| Oxygen ratio | PaO2 ÷ FiO2, with FiO2 as 0.21 to 1.0 |
+| Expected PaCO2 in metabolic acidosis, mmHg | 1.5 x bicarbonate + 8, within 2 |
+| Clot volume, mL | Length x width x height in cm ÷ 2 |
+
+! A formula is an estimate. Creatinine clearance is wrong when kidney function is changing, and in very thin or very large people.
+
+=== num-sizes
+title: Needles, tubes and sutures
+area: Units and sizes
+summary: Gauge and French in millimetres, with the international colours.
+keywords: gauge, french, cannula colour, needle colour, spinal needle, catheter size, foley size, suture size, usp, metric suture, iso 6009, iso 10555, flow rate, drain size, hypodermic needle
+library: num-units, th-instruments
+specs: an ns cc nl
+---
+Gauge runs backwards: a bigger number is a thinner needle. French runs forwards: a bigger number is a wider tube, and French divided by 3 is the outside width in mm.
+
+Table: Vein cannula [num_iso5,num_maker]
+| Gauge | Colour | Width | Flow, mL/min |
+| 14 | Orange | 2.1 mm | 240 to 300 |
+| 16 | Grey | 1.7 mm | 180 to 200 |
+| 18 | Green | 1.3 mm | 75 to 120 |
+| 20 | Pink | 1.1 mm | 40 to 65 |
+| 22 | Blue | 0.9 mm | 35 to 45 |
+| 24 | Yellow | 0.7 mm | 18 to 25 |
+| 26 | Violet | 0.6 mm | 10 to 15 |
+Note: Width is the outside. Flow is for water. For fast fluid, two short wide cannulas beat a long central line.
+
+Table: Needle for injection or spinal tap [num_iso9]
+| Gauge | Colour | Outside width |
+| 18 | Pink | 1.2 mm |
+| 19 | Cream | 1.1 mm |
+| 20 | Yellow | 0.9 mm |
+| 21 | Green | 0.8 mm |
+| 22 | Black | 0.7 mm |
+| 23 | Blue | 0.6 mm |
+| 24 | Purple | 0.55 mm |
+| 25 | Orange | 0.5 mm |
+| 26 | Brown | 0.45 mm |
+| 27 | Grey | 0.4 mm |
+
+! Needles and cannulas use different colours. Green is 18 gauge on a cannula and 21 on a needle. Pink is 20 on a cannula and 18 on a needle. Read the number.
+
+- Lumbar puncture: a 22 to 25 gauge pencil-point needle gives fewer headaches than a cutting needle. [nl_adams]
+- To measure pressure or drain thick fluid, 20 to 22 gauge is quicker. [nl_adams]
+
+Table: French to millimetres [ns_greenberg]
+| French | Outside width | Common use |
+| 5 | 1.7 mm | Angiography catheter |
+| 6 | 2.0 mm | Sheath for clot removal: 6 to 9 |
+| 8 | 2.7 mm | Child's bladder catheter |
+| 10 | 3.3 mm | Wound drain; suction in a child |
+| 12 | 4.0 mm | Fine feeding tube is 8 to 12 |
+| 14 | 4.7 mm | Adult bladder catheter, woman; suction |
+| 16 | 5.3 mm | Adult bladder catheter, man; stomach tube |
+| 18 | 6.0 mm | Stomach tube for drainage |
+| 24 | 8.0 mm | Chest drain, air |
+| 32 | 10.7 mm | Chest drain, blood |
+Note: A ventricular catheter is about 2.5 to 3.5 mm wide, 8 to 10 French.
+
+Table: Bladder catheter colours [num_maker]
+| French | Colour |
+| 8 | Light blue |
+| 10 | Black |
+| 12 | White |
+| 14 | Green |
+| 16 | Orange |
+| 18 | Red |
+| 20 | Yellow |
+| 22 | Violet |
+| 24 | Blue |
+Note: Followed by most makers. Read the number too.
+
+Table: Suture thread [num_usp]
+| USP size | Metric number | Used in |
+| 10-0 | 0.2 | Very small vessels, nerve bundles |
+| 9-0 | 0.3 | Small vessels, nerve |
+| 8-0 | 0.4 | Nerve, larger vessels |
+| 7-0 | 0.5 | Carotid, fine dura |
+| 6-0 | 0.7 | Carotid, face |
+| 5-0 | 1 | Dura, face |
+| 4-0 | 1.5 | Dura, skin |
+| 3-0 | 2 | Scalp, skin, drains |
+| 2-0 | 3 | Scalp, muscle |
+| 0 | 3.5 | Fascia |
+| 1 | 4 | Fascia |
+Note: Synthetic thread. The metric number is the width in tenths of a millimetre.
+
+verify: Colours and flow are printed on the packet. Makers can differ, above all for 24 to 27 gauge spinal needles.
+
+=== num-units
+title: Writing numbers safely
+area: Units and sizes
+summary: How to write a number so that no one in any country reads it wrongly, and the common conversions.
+keywords: units, si units, prefixes, conversion, celsius fahrenheit, mmhg kpa, cmh2o, pounds kilograms, inches, decimal point, trailing zero, error prone abbreviations, date format, 24 hour time, how to write doses
+library: lab-convert, num-formulas
+specs: ns nl cc an
+---
+Table: Write it this way [num_ismp,num_si]
+| Write | Not | Why |
+| 0.5 mg | .5 mg | The point is missed: 5 mg |
+| 5 mg | 5.0 mg | The point is missed: 50 mg |
+| 10,000 units or 10 000 units | 10000 | Zeros are miscounted |
+| units | U or IU | Read as 0 or as IV |
+| micrograms | µg | Read as mg: 1,000 times too much |
+| mL | cc | Read as 00 |
+| daily | OD or QD | Read as right eye, or four times |
+| 2 Jan 2027 | 02/01/27 | 2 January or 1 February |
+| 14:30 | 2.30 | Morning or afternoon |
+| Left, Right | L, R | Misread on a scan or a consent form |
+| Full drug name | Short form | TXA, MTX and others are mixed up |
+
+Many countries use a comma for the decimal: 0,5 is 0.5. Check which one a foreign report uses. This app always uses a point.
+
+Table: Prefixes [num_si]
+| Prefix | Means | Example |
+| kilo | 1,000 | 1 kg is 1,000 g |
+| deci | A tenth | 1 dL is 100 mL |
+| centi | A hundredth | 1 cm is 10 mm |
+| milli | A thousandth | 1 g is 1,000 mg |
+| micro | A millionth | 1 mg is 1,000 micrograms |
+| nano | A billionth | 1 microgram is 1,000 nanograms |
+| pico | A million-millionth | 1 nanogram is 1,000 picograms |
+
+Table: Common conversions [num_si]
+| From | To | Multiply by |
+| kg | lb | 2.205 |
+| cm | in | 0.394 |
+| mmHg | cm of water | 1.36 |
+| mmHg | kPa | 0.133 |
+| kcal | kJ | 4.184 |
+| g/dL | g/L | 10 |
+| % solution | mg/mL | 10 |
+
+Table: Temperature [num_si]
+| Celsius | Fahrenheit |
+| 32 °C | 89.6 °F |
+| 35 °C | 95.0 °F |
+| 36 °C | 96.8 °F |
+| 37 °C | 98.6 °F |
+| 38 °C | 100.4 °F |
+| 39 °C | 102.2 °F |
+| 40 °C | 104.0 °F |
+Note: Fahrenheit is Celsius x 1.8, plus 32.
+
+Table: Strengths written as a ratio [num_ismp]
+| Ratio | Same as |
+| 1 in 1,000 | 1 mg/mL |
+| 1 in 10,000 | 0.1 mg/mL |
+| 1 in 100,000 | 10 micrograms/mL |
+| 1 in 200,000 | 5 micrograms/mL |
+Note: Write adrenaline in mg/mL, never as a ratio.
+
+- To change one value now, use the unit converter.
+- To choose which units the app shows first, go to Settings, then Appearance.

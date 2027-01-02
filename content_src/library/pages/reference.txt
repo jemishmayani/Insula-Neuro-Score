@@ -97,65 +97,70 @@ summary: Adult reference ranges in both unit systems, for the tests a neuro ward
 keywords: normal values, reference range, laboratory, sodium, potassium, creatinine, haemoglobin, inr, osmolality, lab reference
 protocols: electrolytes, sodium, acid-base
 scores: osmolality
-library: lab-convert, lab-csf
+library: lab-convert, lab-csf, num-alerts
 specs: ns nl cc an
 ---
 Ranges differ a little between laboratories. Your own report's range comes first. [lib_harrison]
 
+{live:units}
+
 Table: Electrolytes and kidney [lib_harrison]
-| Test | Common units | SI units |
-| Sodium | 136 to 146 mEq/L | 136 to 146 mmol/L |
-| Potassium | 3.5 to 5.0 mEq/L | 3.5 to 5.0 mmol/L |
-| Chloride | 102 to 109 mEq/L | 102 to 109 mmol/L |
-| Bicarbonate | 22 to 30 mEq/L | 22 to 30 mmol/L |
-| Urea nitrogen (BUN) | 7 to 20 mg/dL | 2.5 to 7.1 mmol/L |
-| Urea | 15 to 43 mg/dL | 2.5 to 7.1 mmol/L |
-| Creatinine | 0.5 to 1.2 mg/dL | 44 to 106 micromol/L |
-| Glucose, fasting | 75 to 100 mg/dL | 4.2 to 5.6 mmol/L |
-| Calcium, total | 8.7 to 10.2 mg/dL | 2.2 to 2.6 mmol/L |
-| Magnesium | 1.5 to 2.3 mg/dL | 0.62 to 0.95 mmol/L |
-| Phosphate | 2.5 to 4.3 mg/dL | 0.81 to 1.4 mmol/L |
-| Osmolality, serum | 275 to 295 mOsm/kg | 275 to 295 mmol/kg |
+| Test | Normal, adult |
+| Sodium | {{136 to 146 mmol/L ~ 136 to 146 mEq/L}} |
+| Potassium | {{3.5 to 5.0 mmol/L ~ 3.5 to 5.0 mEq/L}} |
+| Chloride | {{102 to 109 mmol/L ~ 102 to 109 mEq/L}} |
+| Bicarbonate | {{22 to 30 mmol/L ~ 22 to 30 mEq/L}} |
+| Urea nitrogen (BUN) | {{2.5 to 7.1 mmol/L ~ 7 to 20 mg/dL}} |
+| Urea | {{2.5 to 7.1 mmol/L ~ 15 to 43 mg/dL}} |
+| Creatinine | {{44 to 106 micromol/L ~ 0.5 to 1.2 mg/dL}} |
+| Glucose, fasting | {{4.2 to 5.6 mmol/L ~ 75 to 100 mg/dL}} |
+| Calcium, total | {{2.2 to 2.6 mmol/L ~ 8.7 to 10.2 mg/dL}} |
+| Calcium, ionised | {{1.12 to 1.32 mmol/L ~ 4.5 to 5.3 mg/dL}} |
+| Magnesium | {{0.62 to 0.95 mmol/L ~ 1.5 to 2.3 mg/dL}} |
+| Phosphate | {{0.81 to 1.4 mmol/L ~ 2.5 to 4.3 mg/dL}} |
+| Osmolality, serum | 275 to 295 mOsm/kg |
 
 Table: Blood gas, arterial [lib_harrison]
-| Test | Common units | SI units |
-| pH | 7.35 to 7.45 | 7.35 to 7.45 |
-| PaCO2 | 35 to 45 mmHg | 4.7 to 6.0 kPa |
-| PaO2, on air | 75 to 100 mmHg | 10 to 13.3 kPa |
-| Lactate | 5 to 14 mg/dL | 0.5 to 1.6 mmol/L |
+| Test | Normal, adult |
+| pH | 7.35 to 7.45 |
+| PaCO2 | {{4.7 to 6.0 kPa ~ 35 to 45 mmHg}} |
+| PaO2, on air | {{10 to 13.3 kPa ~ 75 to 100 mmHg}} |
+| Base excess | -2 to +2 mmol/L |
+| Lactate | {{0.5 to 1.6 mmol/L ~ 5 to 14 mg/dL}} |
 
 Table: Blood count and clotting [lib_harrison]
-| Test | Range |
-| Haemoglobin, men | 13.3 to 16.2 g/dL |
-| Haemoglobin, women | 12.0 to 15.8 g/dL |
-| White cells | 3.5 to 9.1 x 10^9/L |
-| Platelets | 165 to 415 x 10^9/L |
+| Test | Normal, adult |
+| Haemoglobin, men | {{133 to 162 g/L ~ 13.3 to 16.2 g/dL}} |
+| Haemoglobin, women | {{120 to 158 g/L ~ 12.0 to 15.8 g/dL}} |
+| White cells | {{3.5 to 9.1 x 10^9/L ~ 3,500 to 9,100 per mm3}} |
+| Platelets | {{165 to 415 x 10^9/L ~ 165,000 to 415,000 per mm3}} |
 | INR, not on warfarin | 0.9 to 1.1 |
 | aPTT | About 26 to 39 seconds |
-| Fibrinogen | About 230 to 500 mg/dL |
+| Fibrinogen | {{About 2.3 to 5.0 g/L ~ About 230 to 500 mg/dL}} |
 
 Table: Liver, protein and others [lib_harrison]
-| Test | Common units | SI units |
-| Bilirubin, total | 0.3 to 1.3 mg/dL | 5 to 22 micromol/L |
-| ALT | 7 to 41 U/L | |
-| AST | 12 to 38 U/L | |
-| Albumin | 3.5 to 5.0 g/dL | 35 to 50 g/L |
-| Creatine kinase | About 40 to 300 U/L, higher in men | |
-| Vitamin B12 | About 200 to 900 pg/mL | 150 to 660 pmol/L |
-| TSH | 0.3 to 4.3 mIU/L | |
-| Cortisol, 8 am | 5 to 25 mcg/dL | 140 to 690 nmol/L |
-| Prolactin | Up to about 20 ng/mL, higher in women | |
+| Test | Normal, adult |
+| Bilirubin, total | {{5 to 22 micromol/L ~ 0.3 to 1.3 mg/dL}} |
+| ALT | 7 to 41 units/L |
+| AST | 12 to 38 units/L |
+| Albumin | {{35 to 50 g/L ~ 3.5 to 5.0 g/dL}} |
+| Creatine kinase | About 40 to 300 units/L, higher in men |
+| Vitamin B12 | {{150 to 660 pmol/L ~ About 200 to 900 pg/mL}} |
+| TSH | 0.3 to 4.3 milliunits/L |
+| Cortisol, 8 am | {{140 to 690 nmol/L ~ 5 to 25 micrograms/dL}} |
+| Prolactin | {{Up to about 20 micrograms/L ~ Up to about 20 ng/mL}} |
+Note: Lakh style counts: 1.5 lakh platelets is 150 x 10^9/L.
 
 # Levels in neurosurgery
 - Drains and lumbar puncture: most units want platelets above 50 and an INR under about 1.4 to 1.5. Craniotomy: platelets above 100. Follow your own policy.
-- Sodium is corrected for a high glucose: add about 2 for every 100 mg/dL above 100. Some use 1.6.
+- Sodium is corrected for a high glucose: add about 2 for every 100 mg/dL (5.6 mmol/L) above normal. Some use 1.6.
 
 === lab-convert
 title: Unit converter
 area: Laboratory
-summary: Change a laboratory result between mg/dL and mmol/L and other common pairs.
-keywords: unit conversion, converter, mg/dl to mmol/l, si units, glucose conversion, creatinine micromol, bun urea
-library: lab-values
+summary: Change laboratory results, pressure, temperature, weight and height between unit systems.
+keywords: unit conversion, converter, mg/dl to mmol/l, si units, glucose conversion, creatinine micromol, bun urea, fahrenheit to celsius, pounds to kg, cmh2o to mmhg, inches to cm
+library: lab-values, num-units
 specs: ns nl cc an
 ---
 Type in either box. Check that the unit on the report is the one you typed in. [lib_si]
@@ -179,6 +184,14 @@ Table: The factors used [lib_si]
 | Phenytoin | mg/L | 3.964 | micromol/L |
 | Valproate | mg/L | 6.934 | micromol/L |
 | Carbon dioxide or oxygen pressure | mmHg | 0.1333 | kPa |
+| Haemoglobin | g/dL | 10 | g/L |
+| Haemoglobin | g/dL | 0.6206 | mmol/L |
+| Albumin | g/dL | 10 | g/L |
+| Brain or CSF pressure | cm of water | 0.7356 | mmHg |
+| Weight | lb | 0.4536 | kg |
+| Height or length | in | 2.54 | cm |
+| Energy | kcal | 4.184 | kJ |
+Note: Temperature: take 32 from Fahrenheit, then divide by 1.8.
 
 # Two traps
 - Urea and urea nitrogen are different numbers. Urea is about 2.14 times BUN. Indian laboratories may report either.
@@ -192,23 +205,26 @@ keywords: csf, lumbar puncture, meningitis csf, protein, glucose ratio, cell cou
 protocols: meningitis, tb-meningitis, encephalitis, crypto-meningitis, sah-management
 consent: lumbar-puncture
 drugs: ceftriaxone
-library: lab-values
+library: lab-values, num-csf
 exam: nl-tb-meningitis
 specs: ns nl cc
 ---
+{live:units}
+
 Table: Normal adult values [lib_harrison,nl_adams]
 | Test | Normal |
-| Opening pressure, lying on the side | About 10 to 20 cm of CSF; up to 25 can be normal |
+| Opening pressure, lying on the side | About 10 to 20 cm of CSF (7 to 15 mmHg); up to 25 can be normal |
 | Appearance | Clear, no colour |
 | White cells | Up to 5 per mm3, all lymphocytes or monocytes |
 | Red cells | None |
-| Protein | 15 to 50 mg/dL; up to about 60 in older people |
-| Glucose | 40 to 70 mg/dL, about 60% of blood glucose taken at the same time |
+| Protein | {{0.15 to 0.5 g/L ~ 15 to 50 mg/dL}} |
+| Glucose | {{2.2 to 3.9 mmol/L ~ 40 to 70 mg/dL}} |
+Note: Protein can reach 0.6 g/L (60 mg/dL) in older people. Glucose is about 60% of blood glucose taken at the same time.
 
 Table: Patterns of infection [nl_adams,lib_harrison]
 | | Cells per mm3 | Main cell | Protein | Glucose |
-| Bacterial | 100 to 10,000 | Neutrophils | High, over 100 | Low |
-| Tuberculous | 50 to 500 | Lymphocytes; neutrophils early | High, 100 to 500 | Low |
+| Bacterial | 100 to 10,000 | Neutrophils | High, over {{1 g/L ~ 100 mg/dL}} | Low |
+| Tuberculous | 50 to 500 | Lymphocytes; neutrophils early | High, {{1 to 5 g/L ~ 100 to 500 mg/dL}} | Low |
 | Viral | 10 to 500 | Lymphocytes | Slightly high | Normal |
 | Cryptococcal | 0 to 200 | Lymphocytes | Raised | Low or normal |
 | Partly treated bacterial | Raised | Mixed | Raised | Low or normal |

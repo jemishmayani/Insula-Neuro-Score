@@ -22,7 +22,8 @@
   function defaults() {
     return {
       v: VERSION,
-      theme: "system", highContrast: false, startup: "home",
+      theme: "system", highContrast: false, units: "si",   // units: which system shows first in tables (si, cv)
+       startup: "home",
       favorites: [],            // favourite scores (open calculator; guide also one tap away)
       favoriteGuides: [],       // favourite guides
       recentCalc: [],           // [{id, at}] completed calculations, newest first
@@ -66,6 +67,7 @@
     if (!raw || typeof raw !== "object") return s;
     if (["system", "light", "dark"].indexOf(raw.theme) >= 0) s.theme = raw.theme;
     s.highContrast = raw.highContrast === true;
+    if (raw.units === "cv") s.units = "cv";
     if (["home", "calculate", "guide", "protocols", "drugs", "consent"].indexOf(raw.startup) >= 0) s.startup = raw.startup;
     if (typeof raw.consentLang === "string" && /^[a-z]{2,3}$/.test(raw.consentLang)) s.consentLang = raw.consentLang;
     var names = function (a) { return isStrArr(a) ? uniq(a.map(function (x) { return x.trim().slice(0, 120); }).filter(Boolean)).slice(0, 30) : []; };
