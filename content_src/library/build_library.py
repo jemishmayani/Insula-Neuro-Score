@@ -74,6 +74,11 @@ SOURCES = {
     "num_maker": "Manufacturers' printed product data for peripheral cannulas and bladder catheters. Values vary by maker.",
     "num_usp": "United States Pharmacopeia. General chapter 861: Sutures, diameter. Rockville: USP.",
     "num_ismp": "Institute for Safe Medication Practices. ISMP list of error-prone abbreviations, symbols, and dose designations. Plymouth Meeting: ISMP.",
+    "num_thirdv": "CT study of third and fourth ventricle size in South Indian subjects. Natl J Clin Anat. 2017.",
+    "num_align": "StatPearls. Sagittal balance of the spine: normal values. Treasure Island: StatPearls Publishing. Accessed January 2027.",
+    "num_pterion": "Anatomical study of the pterion in 50 adult Indian skulls: distances from the zygomatic arch and the frontozygomatic suture. PMC6952692.",
+    "num_ces": "Chau AM, Xu LL, Pelzer NR, Gragnaniello C. Timing of surgical intervention in cauda equina syndrome: a systematic critical review. World Neurosurg. 2014;81(3-4):640-650.",
+    "num_mscc": "National Institute for Health and Care Excellence. Spinal metastases and metastatic spinal cord compression (NG234). London: NICE; 2023.",
     "num_si": "International Bureau of Weights and Measures. The International System of Units (SI). 9th ed. Sevres: BIPM; 2019.",
 }
 LINKS = ("scores", "drugs", "protocols", "consent", "exam", "library")

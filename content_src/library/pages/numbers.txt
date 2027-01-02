@@ -74,21 +74,21 @@ Table: Cerebral perfusion pressure, mmHg [btf4,v42_btf_ped]
 | Child | At least 40; 40 to 50 by age |
 Note: Perfusion pressure is mean arterial pressure minus intracranial pressure. Zero both at the ear.
 
-Table: Blood flow and oxygen use, adult [na_miller]
+Table: Blood flow and oxygen use, adult [na_miller,ns_greenberg]
 | Measure | Normal |
 | Whole brain blood flow | About 50 mL per 100 g per minute |
 | Grey matter | 75 to 80 mL per 100 g per minute |
-| White matter | About 20 mL per 100 g per minute |
+| White matter | 20 to 30 mL per 100 g per minute |
 | Total flow | About 700 mL per minute, 15% of the heart's output |
 | Oxygen use (CMRO2) | 3.0 to 3.8 mL per 100 g per minute |
 | Brain weight | About 1,350 g, 2% of the body |
 
-Table: When flow falls, mL per 100 g per minute [na_miller]
+Table: When flow falls, mL per 100 g per minute [na_miller,ns_greenberg]
 | Flow | What happens |
 | Under 20 to 25 | Slow waves on EEG |
-| 15 to 20 | Flat EEG; evoked potentials fade |
-| 10 to 15 | Cells stop working but can still recover (penumbra) |
-| Under 10 | Cells die within minutes |
+| 16 to 18 | EEG goes flat |
+| 10 to 15 | Cells stop working but can still recover (penumbra); evoked potentials fade |
+| Under 10 | Cells start to die |
 
 Table: What changes flow [na_miller]
 | Change | Effect on flow |
@@ -104,6 +104,7 @@ Table: Monitoring limits [btf4,num_micro,ns_greenberg]
 | Microdialysis glucose | {{Over 0.8 mmol/L ~ Over 14 mg/dL}} | {{Under 0.2 mmol/L ~ Under 4 mg/dL}} |
 | Lactate to pyruvate ratio | Under 25 | Over 40 |
 | Optic nerve sheath | Up to about 5 mm | Over 5 to 6 mm suggests raised pressure |
+Note: The Brain Trauma Foundation acts when brain oxygen is under 15 mmHg (2 kPa); many units act under 20.
 
 ! These are limits for groups of patients. A trend and the patient in front of you matter more than one number.
 
@@ -125,7 +126,7 @@ Table: Volume and production [ns_greenberg,nl_adams]
 | Measure | Newborn | Adult |
 | Total volume | About 50 mL | About 150 mL |
 | In the ventricles | About 5 mL | About 25 mL |
-| Made each day | About 25 mL | 450 to 500 mL |
+| Made each day | About 25 mL | About 450 to 500 mL |
 | Made each hour | About 1 mL | About 20 mL |
 | Made each minute | | 0.3 to 0.35 mL |
 | Whole volume replaced | | About 3 times a day |
@@ -137,7 +138,7 @@ Table: Opening pressure, lying on the side [num_avery,nl_adams,ns_greenberg]
 | Child 1 to 18 years, usual | 11.5 to 28 | 8.5 to 21 |
 | Child, raised | Over 28 | Over 21 |
 | Low | Under 6 | Under 4.4 |
-Note: Between 20 and 25 cm in an adult is a grey area. Straining, crying and a tight curl raise the reading.
+Note: Books differ: some call an adult raised above 18 to 20 cm. Between 20 and 25 is a grey area. Straining, crying and a tight curl raise the reading.
 
 Table: White cells and protein by age [num_kesten,num_shah,nl_adams]
 | Age | White cells per mm3, upper limit | Protein, upper limit |
@@ -191,14 +192,18 @@ Table: CT windows [num_osborn]
 | Subdural | 200 | 75 |
 | Bone | 2,500 | 500 |
 
-Table: Ventricles [ns_greenberg,num_osborn]
+Table: Ventricles [ns_greenberg,num_thirdv]
 | Measure | Normal | Enlarged |
-| Evans index | Under 0.3 | Over 0.3 |
-| Third ventricle, child | Under 5 mm | 5 mm or more |
-| Third ventricle, under 60 years | Under 7 mm | 7 mm or more |
-| Third ventricle, 60 and over | Under 9 mm | 9 mm or more |
+| Evans index | 0.20 to 0.25; up to 0.3 is borderline | Over 0.3 |
+| Third ventricle | A slit; average 4 to 5 mm in adults | Rounded walls; no agreed limit |
 | Temporal horns | Barely seen | 2 mm or more on both sides |
-| Callosal angle | 100 to 120 degrees | Under 90 degrees suggests normal pressure hydrocephalus |
+| Callosal angle | Over 90 degrees | 90 degrees or less suggests normal pressure hydrocephalus |
+Note: Ventricles grow with age. Compare with an old scan, and look for tight sulci.
+
+Table: Sella on a side X-ray, adult [ns_greenberg]
+| Measure | Average | Range |
+| Depth | 8 mm | 4 to 12 mm |
+| Front to back | 11 mm | 5 to 16 mm |
 
 Table: Pituitary height on MRI [num_osborn,num_tsunoda]
 | Who | Usual upper limit |
@@ -231,7 +236,7 @@ Table: Perfusion scans in stroke [num_osborn]
 | At risk | Tmax over 6 seconds |
 | Core on MRI | ADC under 620 x 10^-6 mm²/s |
 
-verify: Ventricle widths come from CT studies with different methods. Use them with the whole picture.
+verify: The pituitary height limits are teaching figures. Measured averages are 5 to 6 mm.
 
 === num-spine
 title: Skull base and spine measurements
@@ -246,74 +251,78 @@ specs: ns nl an
 ---
 Table: Canal, front to back [num_bajwa,ns_greenberg]
 | Level | Normal | Narrow | Severe |
-| Neck | 14 to 23 mm | Under 13 mm | Under 10 mm |
-| Lower back | 15 to 25 mm | Under 12 mm | Under 10 mm |
-| Lateral recess | Over 4 mm | 3 mm or less | Under 2 mm |
+| Neck | 15 to 18 mm | Under 13 mm | 10 mm or less |
+| Lower back | 11.5 mm or more | Under 11.5 mm | Under 10 mm |
+| Lateral recess | Over 4 mm | Under 3 mm | Under 2 mm |
 | Lumbar sac area | Over 100 mm² | 75 to 100 mm² | Under 75 mm² |
-Note: The average canal in the neck is 17 to 18 mm. Canals are smaller in some Asian populations. The state of the cord matters more than the ruler.
+Note: Neck on X-ray, lower back on CT. Canals are smaller in some Asian populations. The state of the cord matters more than the ruler.
 
 - Canal to vertebral body ratio (Torg-Pavlov) under 0.8 on a side view suggests a narrow canal from birth. [ns_greenberg]
 - The adult cord in the neck is about 6 to 8 mm from front to back. [ns_greenberg]
 
 Table: Joint between skull and neck [num_rojas,num_vach,ns_greenberg]
 | Measure | Adult | Child |
-| Front gap, atlas to dens (ADI) | 3 mm or less; on CT 2 mm | 5 mm or less; on CT about 3 mm |
+| Front gap, atlas to dens (ADI) | 3 mm or less; women 2.5 mm | 4 to 5 mm or less; on CT about 3 mm |
 | Space for the cord, behind the dens | 14 mm or more | |
 | Basion to dens (BDI) | X-ray 12 mm or less; CT 8.5 mm or less | On CT about 7.5 mm before the dens is fully bone |
-| Skull to atlas joint gap | CT 1.4 mm or less | CT about 3 mm or less |
+| Skull to atlas joint gap | CT 1.4 mm or less | CT 2.5 to 4 mm or less, by method |
 | Powers ratio | Under 1 | Under 1 |
 | Side overhang of C1 on C2, both sides added | Under 7 mm | |
-Note: An overhang of 7 mm or more suggests a torn transverse ligament. MRI shows the ligament itself.
+Note: The overhang rule misses many torn ligaments and is no longer advised on its own. Use MRI.
 
 Table: Basilar invagination: tip of the dens [ns_greenberg]
 | Line | Abnormal |
 | McGregor | Over 4.5 mm above |
-| Chamberlain | Over 3 mm above; over 5 mm is clear |
+| Chamberlain | Over 3 mm above; 6 mm is clear |
 | McRae | Any part above |
 
 Table: Soft tissue in front of the spine, side X-ray [ns_greenberg]
 | Level | Adult | Child |
-| C2 to C3 | Up to 7 mm | Up to 7 mm |
-| C6 | Up to 22 mm | Up to 14 mm |
+| C2 to C4 | Up to 7 mm | Up to 7 mm |
+| C5 to C7 | Up to 22 mm | Up to 14 mm |
+Note: On adult CT the limit at C5 to C7 is 18 mm. A normal width does not rule out an injury.
 
 Table: Unstable neck below C2 [ns_greenberg]
 | Sign | Limit |
 | Slip forward or back | Over 3.5 mm |
 | Angle against the next level | Over 11 degrees |
 
-Table: Alignment, adult standing [ns_greenberg]
+Table: Alignment, adult standing [ns_greenberg,num_align]
 | Measure | Usual |
 | Neck lordosis | 20 to 40 degrees |
 | Chest kyphosis | 20 to 50 degrees |
 | Lumbar lordosis | 40 to 60 degrees |
 | Pelvic incidence | About 50 degrees, 35 to 85 |
-| Pelvic tilt | Under 20 degrees |
+| Pelvic tilt | 10 to 25 degrees; aim under 20 after surgery |
 | Sagittal vertical axis | Under 5 cm |
 | Pelvic incidence minus lumbar lordosis | Within 10 degrees |
 | Scoliosis | Cobb angle of 10 degrees or more |
 
 Table: Where things sit [ns_greenberg,nl_adams]
 | Structure | Level |
-| End of the cord, adult | L1 to L2 disc |
-| End of the cord, newborn | L2 to L3 |
-| End of the cord, tethered | Below L2 after infancy |
+| End of the cord, adult | Lower L1 on average; T12 to L3 |
+| End of the cord, newborn | By L2 to L3; adult level within months |
+| End of the cord, too low | Below the L2 to L3 disc, at any age |
 | End of the dural sac | S2 |
 | Cord length | About 45 cm in men, 42 to 43 cm in women |
 | Spinal nerves | 31 pairs: 8, 12, 5, 5 and 1 |
 
 Table: Levels you can feel [ns_greenberg,na_miller]
 | Landmark | Level |
-| Hyoid | C3 |
-| Top of the thyroid cartilage | C4 |
-| Cricoid, carotid tubercle | C6 |
+| Hyoid | C3 to C4 |
+| Thyroid cartilage | C4 to C5 |
+| Carotid tubercle | C6 |
+| Cricoid | C6 to C7 |
 | Most prominent bone at the base of the neck | C7 |
-| Spine of the scapula | T3 |
-| Lower tip of the scapula | T7 |
+| Spine of the scapula | T2 to T3 |
+| Lower tip of the scapula | T6 to T7 |
 | Line across the iliac crests | L4, or L4 to L5 |
 | Dimples over the pelvis | S2 |
 Note: Felt levels are often wrong by one or two. Confirm with X-ray before an incision.
 
 verify: Many of these limits were set on plain X-rays. CT gives smaller values.
+verify: Lumbar lordosis: books range from 20 to 40 up to an average of 60 degrees. It should match the pelvic incidence of that patient.
+verify: The lumbar sac areas (100 and 75 mm²) come from older CT work and are not in the current handbook.
 
 === num-landmarks
 title: Surgical landmarks
@@ -331,29 +340,30 @@ Table: Ways into the ventricle, adult [num_morone,ns_greenberg]
 | Point | Where | Used for |
 | Kocher | {{10 to 11 cm behind the nasion, 2.5 to 3 cm from the midline ~ 3.9 to 4.3 in behind the nasion, 1.0 to 1.2 in from the midline}} | Frontal horn: drain, monitor, endoscope |
 | Keen | {{2.5 to 3 cm above and behind the top of the ear ~ 1.0 to 1.2 in above and behind the top of the ear}} | Atrium: shunt |
-| Frazier | {{6 cm above the inion, 3 to 4 cm from the midline ~ 2.4 in above the inion, 1.2 to 1.6 in from the midline}} | Occipital horn: shunt, posterior fossa surgery |
+| Frazier | {{6 to 7 cm above the inion, 3 to 4 cm from the midline ~ 2.4 to 2.8 in above the inion, 1.2 to 1.6 in from the midline}} | Occipital horn: shunt, posterior fossa surgery |
 | Dandy | {{3 cm above the inion, 2 cm from the midline ~ 1.2 in above the inion, 0.8 in from the midline}} | Occipital horn: risks the visual cortex |
 | Paine | {{2.5 cm above the frontal floor and 2.5 cm ahead of the sylvian fissure ~ 1.0 in above the frontal floor and 1.0 in ahead of the sylvian fissure}} | Frontal horn, through an open pterional flap |
 Note: Kocher's point must stay at least 1 cm in front of the coronal suture, to miss the motor strip.
 
 Table: Frontal drain [ns_greenberg]
 | Step | Distance |
-| CSF usually reached, from the brain surface | {{4 to 5 cm ~ 1.6 to 2.0 in}} |
-| Usual final depth, from the brain surface | {{5 to 6 cm ~ 2.0 to 2.4 in}} |
-| Do not go deeper than, from the skull | {{7 cm ~ 2.8 in}} |
-| Tunnel under the scalp | {{5 cm or more ~ 2.0 in or more}} |
+| CSF reached, normal ventricles | {{4 to 5 cm ~ 1.6 to 2.0 in}} |
+| CSF reached, large ventricles | {{3 to 4 cm ~ 1.2 to 1.6 in}} |
+| Then pass the soft catheter | {{1 cm further ~ 0.4 in further}} |
+| Never deeper than | {{7 cm ~ 2.8 in}} |
+| Tunnel under the scalp | {{At least 2 cm; many use 5 ~ At least 0.8 in; many use 2.0}} |
 
-! No CSF by 6 to 7 cm means the direction is wrong. Take it out and aim again. Do not push deeper.
+! No CSF by 7 cm means the direction is wrong. Take it out and aim again. Do not push deeper: the tip would lie in the cistern in front of the brainstem. Stop after three passes.
 
-Table: Brain under the skull, adult [ns_greenberg]
+Table: Brain under the skull, adult [ns_greenberg,num_pterion]
 | Structure | Where to find it |
 | Coronal suture, midline | {{About 13 cm behind the nasion ~ About 5.1 in behind the nasion}} |
-| Motor strip, upper end | {{4 to 5.4 cm behind the coronal suture ~ 1.6 to 2.1 in behind the coronal suture}} |
+| Motor strip | {{4 to 5.4 cm behind the coronal suture ~ 1.6 to 2.1 in behind the coronal suture}} |
 | Central sulcus, upper end | {{2 cm behind the midpoint from nasion to inion ~ 0.8 in behind the midpoint from nasion to inion}} |
 | Central sulcus, lower end | {{5 cm straight above the ear canal ~ 2.0 in straight above the ear canal}} |
 | Sylvian fissure | Line from the corner of the eye to the point three quarters of the way from nasion to inion |
-| Pterion | {{About 4 cm above the cheek arch, 3 cm behind the edge of the eye socket ~ About 1.6 in above the cheek arch, 1.2 in behind the edge of the eye socket}} |
-| Asterion | Just behind the ear, over the bend from transverse to sigmoid sinus |
+| Pterion | {{About 3.7 cm above the cheek arch, 2.8 cm behind the edge of the eye socket ~ About 1.5 in above the cheek arch, 1.1 in behind the edge of the eye socket}} |
+| Asterion | Behind the ear, near the bend from transverse to sigmoid sinus; not always exact |
 | Transverse sinus | Line from the cheek arch to the inion |
 Note: These vary from person to person. Use navigation or ultrasound where you have it.
 
@@ -468,8 +478,7 @@ Note: µV is microvolts. AANEM 2016, all adult ages together. Younger adults sho
 
 Table: Late responses and muscle tests [nl_preston]
 | Test | Limit |
-| F wave, median | 31 ms or less |
-| F wave, ulnar | 32 ms or less |
+| F wave, median and ulnar | 32 ms or less |
 | F wave, peroneal and tibial | 56 ms or less |
 | H reflex, calf | 34 ms or less; sides within 1.5 ms |
 | Slow repeated stimulation | Fall over 10%: junction disorder |
@@ -477,7 +486,7 @@ Table: Late responses and muscle tests [nl_preston]
 
 Table: Evoked potentials, adult [num_chiappa,lib_mep]
 | Test | Usual | Abnormal |
-| Visual, P100 | About 100 ms | Over about 115 ms, or sides differ by over 10 ms |
+| Visual, P100 | About 100 ms | Over about 115 ms, or sides differ by over 7 ms |
 | Hearing, wave I to V | About 4.0 ms | Over about 4.5 ms |
 | Wrist, N20 | About 19 to 20 ms | Over about 22 ms; varies with height |
 | Ankle, P37 | About 37 to 39 ms | Over about 45 ms; varies with height |
@@ -498,6 +507,8 @@ Table: How fast fibres carry [nl_preston]
 | C | 0.5 to 2 m/s | Dull pain, warmth |
 
 ! Each laboratory should use its own normal limits. Use these when none are given.
+
+verify: The limits for hearing waves, N20 and P37 are usual textbook figures and were not matched to one published table. They depend on height, age and equipment.
 
 === num-growth
 title: Child growth and milestones
@@ -546,8 +557,8 @@ Table: Guess the weight when you cannot weigh [num_apls]
 
 Table: Skull closing [num_kiesler,ns_greenberg]
 | Part | Usual age |
-| Soft spot at the back | By 2 months |
-| Soft spot in front | Middle age 14 months; normal from 4 to 26 |
+| Soft spot at the back | By 2 to 3 months |
+| Soft spot in front | Usually 13 to 24 months; can be 4 to 26 |
 | Metopic suture | 3 to 9 months |
 | Other sutures | Start in the twenties or later |
 
@@ -679,25 +690,25 @@ Every time is counted from when the patient was last known to be well, unless it
 
 Table: Ischaemic stroke [aha_ais,nc_ahaais19]
 | Step | Time |
-| Scan | Within 20 minutes of arrival |
+| Scan | Within 25 minutes of arrival; best units 15 to 20 |
 | Start thrombolysis | Within 60 minutes of arrival; good units reach 30 |
 | Thrombolysis window | 4.5 hours; 9 hours or more with a perfusion or MRI mismatch |
 | Thrombectomy window | 6 hours; up to 24 hours in chosen patients |
-| Groin puncture | Quality target: within 90 minutes of arrival |
+| First pass of the clot device | Quality target: within 90 minutes of arrival |
 | Decompression for a large infarct | Within 48 hours, before the patient worsens |
 
 Table: Brain haemorrhage [aha_ich26,aha_sah,aha_ich]
 | Step | Time |
-| Start to lower blood pressure | Within 2 hours of onset; at target within 1 hour |
+| Lower blood pressure | First drug within 60 minutes of arrival; at target 30 minutes later |
 | Reverse an anticoagulant | Started within 60 minutes of arrival |
-| Most growth of a brain bleed | First 6 hours, and up to 24 |
+| Most growth of a brain bleed | First 6 hours; rare after 24 |
 | Secure a burst aneurysm | As early as possible, within 24 hours |
 | Nimodipine | 21 days |
 | Vasospasm | Days 4 to 14, worst around day 7 |
 | CT misses very few aneurysm bleeds | Within 6 hours of the headache |
 | Yellow CSF after a bleed | From 12 hours to about 2 weeks |
 
-Table: Seizures [nc_ilaese,ncs_se]
+Table: Seizures [nc_ilaese,ncs_se,aes2016]
 | Step | Time |
 | Convulsion: treat as status | 5 minutes |
 | Convulsion: lasting harm likely | 30 minutes |
@@ -709,16 +720,16 @@ Table: Seizures [nc_ilaese,ncs_se]
 Table: Injury [btf4,p4_bullock2006,ns_greenberg]
 | Step | Time |
 | Brain without oxygen | Harm begins after 4 to 5 minutes |
-| Extradural haematoma with a blown pupil | Theatre at once; aim under 70 minutes from the pupil change |
+| Extradural haematoma with a blown pupil | Theatre at once: every minute counts |
 | Tranexamic acid | Within 3 hours of injury |
 | Seizure medicine after severe injury | For 7 days |
 | Acute cord injury, decompress | Within 24 hours |
 
-Table: Spine and nerve [ns_greenberg,nl_adams]
+Table: Spine and nerve [ns_greenberg,nl_adams,num_ces,num_mscc]
 | Step | Time |
-| Cauda equina with bladder changes | Emergency scan; operate as soon as possible, within 24 to 48 hours |
-| Tumour pressing on the cord | Within 24 hours; walking now predicts walking later |
-| Spinal epidural abscess with weakness | Same day; recovery is unlikely after 36 hours of paralysis |
+| Cauda equina with bladder changes | Emergency scan and surgery. No delay is known to be safe; results are worse after 48 hours |
+| Tumour pressing on the cord | Scan within 24 hours, treat within 24 hours of the scan; little recovers after 48 hours without movement |
+| Spinal epidural abscess with weakness | Same day; recovery is unlikely once paralysis has lasted more than about a day |
 | Bell's palsy, steroid | Within 72 hours |
 | Guillain-Barré, immunoglobulin or plasma exchange | Best within 2 weeks; plasma exchange up to 4 |
 | Clean nerve cut, repair | Within 72 hours |
@@ -729,6 +740,8 @@ Table: Infection [nc_idsa04,p8_ssc26,ns_greenberg]
 | Dexamethasone | Before or with the first antibiotic |
 | Septic shock, antibiotic | Within 1 hour |
 | Herpes encephalitis, aciclovir | As soon as suspected, within 6 hours |
+
+verify: The nerve repair, abscess and plasma exchange times are teaching figures, not guideline limits.
 
 ! A late patient is not a lost patient. Ask the specialist before saying the time has passed.
 
