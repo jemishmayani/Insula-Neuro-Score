@@ -1977,3 +1977,4 @@ select[data-dd-open] { outline: 2px solid var(--color-primary); outline-offset: 
 .bs-list dt { color: var(--color-text-muted); } .bs-list dd { margin: 0; font-weight: 600; text-align: right; }
 @media (max-width: 350px) { .art-table th, .art-table td { overflow-wrap: anywhere; } }
 .art-table.is-grid4 table { font-size: 0.875rem; } .art-table.is-grid4 :is(th, td) { padding-right: var(--space-2); } .art-table.is-grid4 th:first-child { width: 32%; }
+.settings-list > li.is-first { border-top: 0; }

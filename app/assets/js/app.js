@@ -52,7 +52,7 @@
     recentGuide: { title: "Recently viewed guides", kind: "guide", emptyTitle: "No recently viewed guides.", empty: "Guides you open appear here.", icon: "clock", recent: true },
     recentConsent: { title: "Recently opened consents", kind: "consent", emptyTitle: "No recently opened consents.", empty: "Consent pages you open appear here. Only the procedure and the time are kept, never names typed into the forms.", icon: "clock", recent: true },
     recentRefs: { title: "Recently opened pages", kind: "ref", emptyTitle: "No recently opened pages.", empty: "Protocols, drugs, library and exam pages you open appear here.", icon: "clock", recent: true },
-    favoriteRefs: { title: "Favourite pages", kind: "ref", emptyTitle: "No favourite pages yet.", empty: "Tap the star on a protocol, drug, library or exam page, or on Today's read, to keep it here.", icon: "star" },
+    favoriteRefs: { title: "Favourite pages", kind: "ref", emptyTitle: "No favourite pages yet.", empty: "Tap the star on a protocol, drug, consent, library, exam or document page to keep it here.", icon: "star" },
     priorityScores: { title: "Priority scores", kind: "score", emptyTitle: "No priority scores yet.", empty: "Promote the scores you use most so they appear on Home in your order.", icon: "pin",
                  action: { label: "Choose priority scores", href: "#/settings/pick/priorityScores", icon: "plus" }, editable: true, picker: "priorityScores" },
     urgent: { title: "Urgent protocols", kind: "protocol" },
@@ -211,7 +211,7 @@
       if (r.kind === "s") { var s = score(r.id); return "#/" + r.tab + (s ? "/c/" + s.category : ""); }
       if (r.kind === "c") return "#/" + r.tab;
     }
-    if (r.tab === "settings" && r.kind === "pick") return "#/settings/" + ({ favorites: "favourites", favoriteGuides: "favourites" }[r.id] || "home");
+    if (r.tab === "settings" && r.kind === "pick") return "#/settings/" + (/^(favorites|favoriteGuides|ref-[a-z])$/.test(r.id) ? "favourites" : "home");
     if (r.tab === "settings" && r.kind === "gallery") return "#/settings/about";
     if (r.tab === "settings" && r.kind) return "#/settings";
     if (r.tab === "consent" && r.kind) {
@@ -596,7 +596,8 @@
   }
   function favoritesScreen() {
     var st = Store.get();
-    paint(frame({ title: "Favourites", tab: "home", back: true, body: homeSection("favorites", st) + homeSection("favoriteRefs", st) + homeSection("favoriteGuides", st) + myNotesSection(st) }), { title: "Favourites" });
+    paint(frame({ title: "Favourites", tab: "home", back: true, body: homeSection("favorites", st) + homeSection("favoriteRefs", st) + homeSection("favoriteGuides", st) +
+      '<div class="section">' + UI.SecondaryButton({ label: "Add or arrange favourites", icon: "plus", href: "#/settings/favourites", block: true }) + "</div>" + myNotesSection(st) }), { title: "Favourites" });
   }
   function recentsScreen() {
     var st = Store.get();
@@ -619,14 +620,20 @@
     paint(frame({ title: "Case notes", tab: "home", back: true, body: body }), { title: "Case notes" });
   }
   /* A reference page by its stored id: "t:status" protocol, "d:mannitol" drug, "e:nl-migraine" exam note, "l:cn-vii" library page, "g:gcs" score guide. */
-  var REF_KIND = { t: ["Drugs", "#/drugs/t/", "Protocol", "guide"], d: ["Drugs", "#/drugs/d/", "Drug", "pill"], e: ["Exam", "#/exam/t/", "Exam note", "viva"], l: ["Library", "#/library/t/", "Library", "library"], g: [null, "#/guide/s/", "Score guide", "guide"] };
+  var REF_KIND = { t: ["Drugs", "#/drugs/t/", "Protocol", "guide"], d: ["Drugs", "#/drugs/d/", "Drug", "pill"], e: ["Exam", "#/exam/t/", "Exam note", "viva"], l: ["Library", "#/library/t/", "Library", "library"], g: [null, "#/guide/s/", "Score guide", "guide"],
+    c: ["Consent", "#/consent/p/", "Consent", "consent"], w: ["Documents", "#/documents/t/", "Document template", "doc"], i: ["InfusionNames", "#/infusion/d/", "Infusion", "drip"] };
+  window.InfusionNames = (function () { var d = null; return { data: function () { return d; }, load: function (get) { return d ? Promise.resolve(d) : get("content/infusions.json").then(function (x) { x.byId = {}; x.drugs.forEach(function (m) { x.byId[m.id] = m; }); return d = x; }); } }; })();
+  /* What can be kept in Favourites, in the order shown: [list key, name, what it is called, icon]. "ref-t" is the "t:" part of favoriteRefs. */
+  var FAV_KINDS = [["favorites", "Scores", "calculate"], ["favoriteGuides", "Score guides", "guide"], ["ref-t", "Protocols", "guide"], ["ref-d", "Drugs", "pill"], ["ref-i", "Infusions", "drip"],
+    ["ref-c", "Consent procedures", "consent"], ["ref-l", "Library pages", "library"], ["ref-e", "Exam notes", "viva"], ["ref-w", "Document templates", "doc"]];
+  function favsOf(st, key) { var k = key.slice(0, 4) === "ref-" && key.slice(4) + ":"; return k ? st.favoriteRefs.filter(function (x) { return x.indexOf(k) === 0; }) : st[key].filter(score); }
   function refOf(href) { var m = /^#\/(drugs|exam|library)\/([td])\/([a-z0-9-]+)$/.exec(href || ""); return m ? (m[1] === "drugs" ? m[2] : m[1] === "exam" ? "e" : "l") + ":" + m[3] : null; }
   function refInfo(ref, names) {
     var k = ref.slice(0, 1), id = ref.slice(2), K = REF_KIND[k], D = window.Drugs; if (!K) return null;
     var dd = K[0] ? window[K[0]].data() : true;
     var x = k === "g" ? score(id) : dd && (k === "d" ? dd.drugById[id] : dd.byId[id]);
     if (dd && !x) return null;
-    var nm = !x ? (names || {})[ref] || "Loading…" : k === "t" ? D.topicShort(x) : k === "d" ? x.name : k === "g" ? x.abbreviation : x.title;
+    var nm = !x ? (names || {})[ref] || "Loading…" : k === "t" ? D.topicShort(x) : k === "d" || k === "c" || k === "i" ? x.name : k === "g" ? x.abbreviation : x.title;
     return { href: K[1] + id, name: nm, kind: K[2], icon: K[3] };
   }
   /** Loads the data behind stored references that have no name yet, then runs again(). */
@@ -852,7 +859,7 @@
     if (r.kind === "p") {
       var p = data.byId[r.id]; if (!p) return notFound("This procedure is not in the consent guide.");
       Store.pushRecent("recentConsent", p.id, 0, p.name);   // procedure id and time only
-      return paint(frame({ title: "Consent", tab: "consent", back: true, body: C.procedureBody(p, Store) }), { title: p.name });
+      return paint(frame({ title: "Consent", tab: "consent", back: true, body: C.procedureBody(p, Store), actions: [refStar("c:" + p.id)] }), { title: p.name });
     }
     notFound("This page does not exist.");
   }
@@ -964,7 +971,7 @@
     }
     if (!r.kind) return paint(frame({ title: "Documents", tab: "home", back: true, body: X.listBody() }), { title: "Documents" });
     var b = r.kind === "t" && X.page(r.id, edit, CASE.length > 0); if (!b) return notFound("This template does not exist.");
-    paint(frame({ title: "Documents", tab: "home", back: true, body: b }), { title: X.data().byId[r.id].title }); X.after();
+    paint(frame({ title: "Documents", tab: "home", back: true, body: b, actions: [refStar("w:" + r.id)] }), { title: X.data().byId[r.id].title }); X.after();
   }
   document.addEventListener("click", function (ev) {
     var b = ev.target.closest && ev.target.closest(".doc [data-doc], .doc [data-act]");
@@ -1017,10 +1024,24 @@
     }).join("") + "</ul>" : UI.EmptyState({ compact: true, icon: "inbox", title: "None selected", message: emptyMsg });
     return list + '<div style="margin-top:var(--space-3)">' + UI.SecondaryButton({ label: addLabel, icon: "plus", href: "#/settings/pick/" + key, block: true }) + "</div>";
   }
+  function favSec(key) { return { favorites: "s-favorites", favoriteGuides: "s-favguides" }[key] || "s-fav-" + key.slice(4); }
+  /** Settings, Favourites: one row for every kind of page, then a list, in order, for each kind that has something in it. */
+  function favSections(st) {
+    needRefs(st.favoriteRefs, {}, function () { if (route.tab === "settings" && route.kind === "favourites") settingsScreen(); });
+    var add = '<ul class="card-list settings-index">' + FAV_KINDS.map(function (k) { var n = favsOf(st, k[0]).length;
+      return '<li class="score-card"><a class="open" href="#/settings/pick/' + k[0] + '" data-nav><span class="row-icon" aria-hidden="true">' + UI.icon(k[2]) + '</span><span class="text"><span class="title">' + k[1] + '</span><span class="sub">' + (n ? n + " saved" : "None yet") + "</span></span>" + UI.icon("plus", "chev") + "</a></li>"; }).join("") + "</ul>";
+    return UI.Section({ id: "s-favadd", title: "Add favourites", body: '<p class="lede">Choose from a list here, or tap the star at the top of any page.</p>' + add }) +
+      FAV_KINDS.map(function (k) {
+        var ref = k[0].slice(0, 4) === "ref-", list = favsOf(st, k[0]); if (!list.length) return "";
+        var rows = list.map(function (id, i) { var x = ref ? refInfo(id) : score(id); if (!x) return "";
+          return reorderRow({ key: k[0], id: id, index: i, count: list.length, label: ref ? x.name : x.abbreviation, desc: ref ? "" : sub(x), remove: true, moved: lastMoved && lastMoved.key === k[0] && lastMoved.index === i }); }).join("");
+        return rows && UI.Section({ id: favSec(k[0]), title: k[1], body: '<ul class="settings-list">' + rows + "</ul>" });
+      }).join("");
+  }
   var SETTINGS_PAGES = [
     { id: "appearance", title: "Appearance", icon: "eye", sub: "Theme, high contrast and which units show first", sections: ["s-appearance", "s-units"] },
     { id: "home", title: "Home and startup", icon: "home", sub: "Startup screen, Home layout, priority scores and groups", sections: ["s-startup", "s-home", "s-priority", "s-pgroups"] },
-    { id: "favourites", title: "Favourites", icon: "star", sub: "Favourite scores and guides", sections: ["s-favorites", "s-favguides"] },
+    { id: "favourites", title: "Favourites", icon: "star", sub: "Scores, protocols, drugs, consent, library and more", sections: ["s-favadd"].concat(FAV_KINDS.map(function (k) { return favSec(k[0]); })) },
     { id: "groups", title: "Score groups", icon: "list", sub: "Order and show or hide groups in Scores", sections: ["s-groups"] },
     { id: "consent", title: "Consent forms", icon: "consent", sub: "Languages, hospitals with their headers, doctors", sections: ["s-consent-langs", "s-consent-names"] },
     { id: "data", title: "History and data", icon: "clock", sub: "Recent items, my notes, back up or move settings, reset", sections: ["s-history", "s-notes", "s-backup", "s-data"] },
@@ -1062,8 +1083,6 @@
         visibility: h.visible, visibilityAct: "toggle-section", moved: lastMoved && lastMoved.key === "homeSections" && lastMoved.index === i });
     }).join("") + "</ul>";
     var sc = function (x) { return x.abbreviation; }, sd = function (x) { return sub(x); };
-    var favs = managedList("favorites", st.favorites.map(score).filter(Boolean), sc, sd, "Add favourite scores", "No favourite scores yet. Add a score to Favourites for one-tap access.");
-    var favGuides = managedList("favoriteGuides", st.favoriteGuides.map(score).filter(Boolean), sc, sd, "Add favourite guides", "No favourite guides yet. Save a guide to Favourites to reopen it in one tap.");
     var prio = managedList("priorityScores", st.priorityScores.map(score).filter(Boolean), sc, sd, "Choose priority scores", "Priority scores appear first on Home.");
     var groups = managedList("priorityGroups", st.priorityGroups.map(category).filter(Boolean), function (c) { return c.name; }, function (c) { return scoresIn(c.id).length + " items"; }, "Choose priority groups", "Priority groups appear as shortcuts on Home.");
     var allCats = orderedCategories(true);
@@ -1080,8 +1099,7 @@
       UI.Section({ id: "s-consent-names", title: "Consent forms: hospitals and doctors", body: '<p class="lede">Names saved here can be picked from a list on the consent and refusal forms; the default is filled in for you. Each hospital can have its own header image (letterhead), printed at the top of the PDF. Only these names and headers are saved, never patients\' details.</p>' +
         namesList("savedHospitals", "defaultHospital", "Hospital", st) + namesList("savedDoctors", "defaultDoctor", "Doctor", st) }) +
       UI.Section({ id: "s-home", title: "Home layout", body: '<p class="lede">Order and show or hide the sections below the tiles on Home. Favourites and recents have their own tiles.</p>' + homeLayout }) +
-      UI.Section({ id: "s-favorites", title: "Favourite scores", body: favs }) +
-      UI.Section({ id: "s-favguides", title: "Favourite guides", body: favGuides }) +
+      favSections(st) +
       UI.Section({ id: "s-priority", title: "Priority scores", body: prio }) +
       UI.Section({ id: "s-pgroups", title: "Priority groups", body: groups }) +
       UI.Section({ id: "s-groups", title: "Score groups", body: '<p class="lede">Order the groups and choose which are visible. Hidden groups are also left out of Home.</p>' + groupVis }) +
@@ -1252,8 +1270,34 @@
         return "<li>" + UI.Toggle({ id: "cl-" + l.code, label: l.native, description: l.name + (on && onCount === 1 ? " · always on while it is the only one" : ""), checked: on, act: "toggle-consent-lang", data: { code: l.code } }) + "</li>";
       }).join("") + "</ul>";
   }
+  /** The list to choose favourites from, for one kind of page, with a filter box. */
+  function refPicker(k) {
+    var c = k[0].slice(4), M = window[REF_KIND[c][0]], d = M.data(), st = Store.get(), groups = [], body, D = window.Drugs;
+    if (!d) { M.load(loadJSON).then(function () { if (route.kind === "pick" && route.id === k[0]) refPicker(k); }).catch(function () {}); body = UI.LoadingState({ message: "Loading…" }); }
+    else {
+      var by = function (list, name, text) { var at = {}; list.forEach(function (x) { var g = name(x); if (!at[g]) groups.push(at[g] = { t: g, l: [] }); at[g].l.push([x.id, text(x)]); }); };
+      var nm = function (x) { return x.name; }, ti = function (x) { return x.title; }, sp = function (x) { return (d.specById[x.specialty] || {}).name || ""; };
+      if (c === "t") d.clusters.forEach(function (g) { groups.push({ t: g.title, l: g.topics.map(function (id) { return [id, D.topicShort(d.byId[id])]; }) }); });
+      else if (c === "d") by(Object.keys(d.drugById).map(function (id) { return d.drugById[id]; }).sort(function (a, b) { return a.name.localeCompare(b.name); }), function (x) { return x.name.charAt(0).toUpperCase(); }, nm);
+      else if (c === "i") by(d.drugs, function (x) { return x.group; }, nm);
+      else if (c === "c") by(d.procedures, sp, nm);
+      else if (c === "w") by(d.templates, function (x) { return x.section; }, ti);
+      else by(d.topics, sp, ti);
+      body = UI.SearchBar({ id: "fav-filter", placeholder: "Filter " + k[1].toLowerCase(), label: "Filter " + k[1].toLowerCase() }) + '<p class="field-help" id="fav-none" role="status" hidden>Nothing matches.</p>' + groups.map(function (g, i) {
+        return UI.Section({ id: "pk-" + i, title: g.t, body: '<ul class="settings-list">' + g.l.map(function (x) { var id = c + ":" + x[0];
+          return "<li>" + UI.Toggle({ id: "p-" + i + "-" + x[0], label: x[1], checked: st.favoriteRefs.indexOf(id) >= 0, act: "pick", data: { key: "favoriteRefs", id: id } }) + "</li>"; }).join("") + "</ul>" }); }).join("");
+    }
+    paint(frame({ title: k[1], tab: "", back: true, noSettings: true, body: '<p class="lede">Selected items appear in Favourites.</p>' + body }), { title: k[1], focusMain: false });
+    var f = document.getElementById("fav-filter");
+    if (f) f.addEventListener("input", function () {
+      var q = f.value.trim().toLowerCase(), any = false, cl = document.querySelector(".searchbar .clear"); if (cl) cl.hidden = !q;
+      document.querySelectorAll('main [id^="pk-"]').forEach(function (sec) { if (!sec.querySelector("li")) return; var n = 0; sec.querySelectorAll("li").forEach(function (li) { li.hidden = !!q && li.textContent.toLowerCase().indexOf(q) < 0; li.classList.toggle("is-first", !li.hidden && !n); if (!li.hidden) n++; }); sec.hidden = !n; if (n) any = true; });
+      document.getElementById("fav-none").hidden = any;
+    });
+  }
   function pickerScreen(key) {
-    var st = Store.get(), titles = { favorites: "Favourite scores", favoriteGuides: "Favourite guides", priorityScores: "Priority scores", priorityGroups: "Priority groups", urgent: "Urgent protocols" };
+    var st = Store.get(), titles = { favorites: "Favourite scores", favoriteGuides: "Favourite guides", priorityScores: "Priority scores", priorityGroups: "Priority groups", urgent: "Urgent protocols" }, refKey = /^ref-[a-z]$/.test(key) && FAV_KINDS.filter(function (k) { return k[0] === key; })[0];
+    if (refKey) return refPicker(refKey);
     if (!titles[key]) return notFound("Unknown list.");
     var body, D = window.Drugs;
     if (key === "urgent") {
@@ -1275,7 +1319,7 @@
           return "<li>" + UI.Toggle({ id: "p-" + s.id + (again ? "-in-" + c.id : ""), label: s.abbreviation, description: sub(s), checked: st[key].indexOf(s.id) >= 0, act: "pick", data: { key: key, id: s.id } }) + "</li>"; }).join("") + "</ul>" });
       }).join("");
     }
-    paint(frame({ title: titles[key], tab: "", back: true, noSettings: true, body: '<p class="lede">Selected items appear on Home. ' + (key === "urgent" ? "Up to " + Store.URGENT_MAX + ". Tap Edit on Home to change their order." : "Reorder them in Settings.") + "</p>" + body }), { title: titles[key], focusMain: false });
+    paint(frame({ title: titles[key], tab: "", back: true, noSettings: true, body: '<p class="lede">' + (/^favorite/.test(key) ? "Selected items appear in Favourites. " : "Selected items appear on Home. ") + (key === "urgent" ? "Up to " + Store.URGENT_MAX + ". Tap Edit on Home to change their order." : "Reorder them in Settings.") + "</p>" + body }), { title: titles[key], focusMain: false });
   }
   function galleryScreen() {
     var tones = ["normal", "low", "mild", "moderate", "high", "critical", "info", "incomplete"];
@@ -1366,7 +1410,7 @@
         window.scrollTo({ top: 0, behavior: smooth ? "smooth" : "auto" });
         setTimeout(function () { sInp.focus({ preventScroll: true }); }, smooth ? 380 : 0); break;
       }
-      case "clear-search": var inp = document.getElementById(d.for); inp.value = ""; if (d.for === "consent-search") window.Consent.renderSearch(""); else if (d.for === "drug-search") window.Drugs.renderSearch(""); else if (d.for === "exam-search" || d.for === "library-search") (d.for === "exam-search" ? window.Exam : window.Library).renderSearch("", route.kind === "s" ? route.id : null); else renderSearch(""); inp.focus(); break;
+      case "clear-search": var inp = document.getElementById(d.for); inp.value = ""; if (d.for === "fav-filter") { inp.dispatchEvent(new Event("input")); inp.focus(); break; } if (d.for === "consent-search") window.Consent.renderSearch(""); else if (d.for === "drug-search") window.Drugs.renderSearch(""); else if (d.for === "exam-search" || d.for === "library-search") (d.for === "exam-search" ? window.Exam : window.Library).renderSearch("", route.kind === "s" ? route.id : null); else renderSearch(""); inp.focus(); break;
       case "search-filter": {
         SEARCH_UI.filter = d.value; var sq = document.getElementById("search"); renderSearch(sq ? sq.value : "");
         var fc = document.querySelector('[data-act="search-filter"][data-value="' + d.value + '"]'); if (fc) fc.focus({ preventScroll: true });
@@ -1401,13 +1445,14 @@
       case "move": {
         var key = d.key, i = Number(d.index), delta = Number(d.delta), sel;
         if (key === "groupOrder") Store.update(function (s) { var order = orderedCategories(true).map(function (c) { return c.id; }); var j = i + delta; var t = order[i]; order[i] = order[j]; order[j] = t; s.groupOrder = order; return s; });
+        else if (key.slice(0, 4) === "ref-") Store.update(function (s) { var l = favsOf(s, key), a = s.favoriteRefs.indexOf(l[i]), b = s.favoriteRefs.indexOf(l[i + delta]); s.favoriteRefs[a] = l[i + delta]; s.favoriteRefs[b] = l[i]; return s; });
         else Store.move(key, i, delta);
         lastMoved = { key: key, index: i + delta };
         sel = '[data-act="move"][data-key="' + key + '"][data-index="' + (i + delta) + '"][data-delta="' + delta + '"]';
         refocusAfterRender(settingsScreen, sel, '[data-act="move"][data-key="' + key + '"][data-index="' + (i + delta) + '"][data-delta="' + (-delta) + '"]');
         announce("Moved to position " + (i + delta + 1)); break;
       }
-      case "remove": Store.removeFrom(d.key, d.id); refocusAfterRender(settingsScreen, "#s-" + ({ favorites: "favorites", favoriteGuides: "favguides", priorityScores: "priority" }[d.key] || "pgroups") + "-h"); toast("Removed"); break;
+      case "remove": { var isRef = d.key.slice(0, 4) === "ref-"; Store.removeFrom(isRef ? "favoriteRefs" : d.key, d.id); refocusAfterRender(settingsScreen, "#" + (isRef || /^favorite/.test(d.key) ? favSec(d.key) : d.key === "priorityScores" ? "s-priority" : "s-pgroups") + "-h", "#s-favadd-h"); } toast("Removed"); break;
       case "clear-recent": {
         var keys = d.key === "all" ? ["recentCalc", "recentGuide", "recentConsent", "recentRefs"] : [d.key], snap = Store.snapshot(keys);
         Store.update(function (x) { keys.forEach(function (k) { x[k] = []; }); return x; });
