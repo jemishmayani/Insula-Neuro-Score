@@ -236,6 +236,7 @@ Table: Perfusion scans in stroke [num_osborn]
 | At risk | Tmax over 6 seconds |
 | Core on MRI | ADC under 620 x 10^-6 mm²/s |
 
+verify: The CT window settings and the perfusion limits were not confirmed against a source. Software makers use different limits.
 verify: The pituitary height limits are teaching figures. Measured averages are 5 to 6 mm.
 
 === num-spine
@@ -322,7 +323,7 @@ Note: Felt levels are often wrong by one or two. Confirm with X-ray before an in
 
 verify: Many of these limits were set on plain X-rays. CT gives smaller values.
 verify: Lumbar lordosis: books range from 20 to 40 up to an average of 60 degrees. It should match the pelvic incidence of that patient.
-verify: The lumbar sac areas (100 and 75 mm²) come from older CT work and are not in the current handbook.
+verify: The lumbar sac areas (100 and 75 mm²) come from older CT work and were not confirmed.
 
 === num-landmarks
 title: Surgical landmarks
@@ -375,6 +376,7 @@ Table: Limits in surgery [btf4,ns_greenberg]
 | Lumbar puncture depth, adult | {{Usually 4 to 7 cm ~ Usually 1.6 to 2.8 in}} |
 | Lumbar puncture depth, child | {{About 0.03 x height in cm ~ About 0.03 x height in inches}} |
 
+verify: The lumbar puncture depths and Paine's point are usual teaching figures and were not confirmed against a source.
 verify: Entry points are described a little differently in each book. Recent CT work puts the best frontal point 11 to 12 cm behind the nasion and up to 4 cm from the midline.
 
 === num-arteries
@@ -675,6 +677,7 @@ Table: Breathing tube, child [na_miller]
 | 10 years | 6.0 mm | 6.5 mm | 17 cm |
 Note: From 2 years: with cuff, age divided by 4 plus 3.5; without cuff, plus 4; depth, age divided by 2 plus 12. Keep one size above and below ready, and confirm with carbon dioxide and an X-ray.
 
+verify: The adult urine, daily needs, circulation and tube size values are usual textbook figures and were not each confirmed against a source.
 verify: Energy and protein targets differ between the European and American guidelines. Follow your dietitian.
 
 === num-times

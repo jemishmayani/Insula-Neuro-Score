@@ -3,6 +3,19 @@
 All notable changes to Insula Neuro Score. Versions follow the Android `versionName`.
 The app is **not clinically ready** in any version listed here; see [docs/MEDICAL-CONTENT-AUDIT.md](docs/MEDICAL-CONTENT-AUDIT.md).
 
+## [0.51.0] - 2027-01-02
+
+### Added
+- **Numbers at a glance:** 15 Library pages. Vital signs by age, brain pressure and blood flow, CSF, brain scan measurements, skull base and spine, surgical landmarks, arteries and Doppler, nerve tests and brain waves, child growth and milestones, critical care, time limits, results that cannot wait, body formulas, needle, tube and suture sizes, and writing numbers safely.
+- **Two unit systems side by side:** values such as mmol/L and mg/dL are shown together, here and on the laboratory and CSF pages. Choose which comes first on the page or in Settings, Appearance. Drug doses do not change.
+- **Body size calculator:** body mass index, surface area, ideal and adjusted weight, and tidal volume.
+- **Unit converter:** temperature, weight, height, haemoglobin, albumin, CSF pressure and energy.
+- **Favourites for everything:** protocols, drugs, infusions, consent, library pages, exam notes and document templates, as well as scores and guides. Each has a list with a filter, and can be put in order in Settings. Consent and document pages now have a star.
+- Now 109 Library pages.
+
+### Changed
+- Tables of short figures in four columns now show as a grid on a phone.
+
 ## [0.50.0] - 2027-01-01
 
 ### Added
